@@ -1,0 +1,132 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 2 ⭐⭐⭐ : suite homographique, signe d'une différence, suite auxiliaire géométrique et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn suppose uₙ < 2. Quelle égalité permet de conclure que uₙ₊₁ < 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − 2 = (2 − uₙ)/(4 − uₙ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − 2 = (uₙ − 2)/(4 − uₙ)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − 2 = (−3uₙ − 2)/(4 − uₙ)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − 2 = (uₙ + 2)/(4 − uₙ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − 2 = (6 − uₙ − 2(4 − uₙ))/(4 − uₙ) = (uₙ − 2)/(4 − uₙ). Si uₙ < 2, le numérateur est négatif et le dénominateur 4 − uₙ est positif : uₙ₊₁ − 2 < 0 ✓. L'initialisation est u₀ = 0 < 2. Le terme −2 × (−uₙ) vaut +2uₙ et se combine avec −uₙ pour donner +uₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet que uₙ < 2 pour tout n. Quelle expression de uₙ₊₁ − uₙ, avec quelle conclusion, est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) > 0 : (uₙ) est croissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) < 0 : (uₙ) est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) > 0 : (uₙ) est croissante",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) < 0 : (uₙ) est décroissante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₁ − uₙ = (6 − uₙ − uₙ(4 − uₙ))/(4 − uₙ) = (uₙ² − 5uₙ + 6)/(4 − uₙ) = (uₙ − 2)(uₙ − 3)/(4 − uₙ). Puisque uₙ < 2, les facteurs uₙ − 2 et uₙ − 3 sont négatifs, donc leur produit est positif, et 4 − uₙ est positif : la suite est croissante ✓. Le signe moins placé devant uₙ(4 − uₙ) porte sur les deux termes du produit développé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet qu'elle est croissante et que uₙ < 2. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle converge vers un réel ℓ tel que ℓ > 2"
+        },
+        {
+          "id": "b",
+          "text": "Elle diverge vers +∞, car elle est croissante"
+        },
+        {
+          "id": "c",
+          "text": "Elle converge vers un réel ℓ tel que ℓ ≤ 2"
+        },
+        {
+          "id": "d",
+          "text": "Elle converge vers un réel ℓ tel que ℓ < 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Croissante et majorée par 2, la suite converge vers un réel ℓ ; le passage à la limite dans uₙ < 2 donne ℓ ≤ 2 ✓ (l'inégalité devient large). Étant croissante à partir de u₀ = 0, la suite a une limite ℓ ≥ 0. Une suite croissante et majorée ne tend pas vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère la suite définie, pour tout entier naturel n, par\nuₙ = 6(1 − (1/2)ⁿ)/(3 − 2 × (1/2)ⁿ).\nQuelle est sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme −1 < 1/2 < 1, (1/2)ⁿ tend vers 0. Le numérateur tend vers 6 × 1 = 6 et le dénominateur vers 3 − 0 = 3, donc uₙ tend vers 6/3 = 2 ✓. La valeur 0 traite (1/2)ⁿ comme s'il entraînait toute la fraction ; 6 oublie le dénominateur ; 3 est la limite du dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ), avec u₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n,\nsert à construire la suite auxiliaire vₙ = (2uₙ − 6)/(uₙ − 2). En étudiant le rapport de deux termes consécutifs de (vₙ), quelle formule explicite trouve-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = 3 × (1/2)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = 6 × 2ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = 6 × (1/2)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = 3 × 2ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − 3 = (2uₙ − 6)/(4 − uₙ) et uₙ₊₁ − 2 = (uₙ − 2)/(4 − uₙ). Ainsi vₙ₊₁ = 2(uₙ₊₁ − 3)/(uₙ₊₁ − 2) = 2 × (2uₙ − 6)/(uₙ − 2) = 2vₙ. La suite (vₙ) est géométrique de raison 2 et v₀ = (−6)/(−2) = 3, donc vₙ = 3 × 2ⁿ ✓. Une raison 1/2 inverse le quotient, et v₀ est 3, pas 6.",
+      "difficulty": 3
+    }
+  ]
+}

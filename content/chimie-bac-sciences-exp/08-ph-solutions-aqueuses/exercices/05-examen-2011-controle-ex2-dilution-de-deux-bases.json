@@ -1,0 +1,210 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 2 ⭐⭐⭐ : deux solutions basiques de même pH",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "On prélève 5 mL d'une solution basique et l'on complète avec de l'eau distillée jusqu'à 100 mL. Quelle opération réalise-t-on, et avec quelle verrerie pour travailler avec précision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un dosage, avec une pipette jaugée de 5 mL et une fiole jaugée de 100 mL"
+        },
+        {
+          "id": "b",
+          "text": "Une dilution, avec une éprouvette graduée de 10 mL et un erlenmeyer de 100 mL"
+        },
+        {
+          "id": "c",
+          "text": "Un dosage, avec une éprouvette graduée de 10 mL et un bécher de 100 mL"
+        },
+        {
+          "id": "d",
+          "text": "Une dilution, avec une pipette jaugée de 5 mL et une fiole jaugée de 100 mL"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ajouter de l'eau sans ajouter de soluté est une dilution. La prise se mesure à la pipette jaugée et le volume final s'ajuste au trait de jauge d'une fiole jaugée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), une solution basique a un pH de 11,1. Quelle quantité d'ions OH⁻ contient un prélèvement de 5 mL de cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻¹⁴ mol",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "6,3·10⁻⁶ mol"
+        },
+        {
+          "id": "c",
+          "text": "1,3·10⁻³ mol",
+          "misconceptionTag": "phys.av.concentration-prise-pour-quantite"
+        },
+        {
+          "id": "d",
+          "text": "6,3·10⁻³ mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[OH⁻] = 10^(11,1 − 14) = 1,26·10⁻³ mol·L⁻¹, puis n = [OH⁻]·V = 1,26·10⁻³ × 5·10⁻³ = 6,3·10⁻⁶ mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on prélève V₀ = 5 mL de deux solutions basiques (S₁) et (S₂), toutes deux de pH 11,1, et l'on complète chaque prélèvement à 100 mL. Les solutions obtenues ont pour pH 9,8 pour (S′₁) et 10,4 pour (S′₂). On note n₀ la quantité d'ions OH⁻ d'un prélèvement, n₁ et n₂ celles des solutions diluées. Quelle comparaison est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n₁ ≈ n₀ et n₂ ≈ n₀"
+        },
+        {
+          "id": "b",
+          "text": "n₁ ≈ 4 n₀ et n₂ ≈ n₀"
+        },
+        {
+          "id": "c",
+          "text": "n₁ ≈ n₀/20 et n₂ ≈ n₀/5"
+        },
+        {
+          "id": "d",
+          "text": "n₁ ≈ n₀ et n₂ ≈ 4 n₀"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut multiplier chaque [OH⁻] = 10^(pH − 14) par son propre volume : 100 mL après dilution, 5 mL avant. n₁/n₀ = 10^(9,8 − 11,1) × 20 ≈ 1 et n₂/n₀ = 10^(10,4 − 11,1) × 20 ≈ 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux solutions basiques de même pH 11,1 à 25 °C sont diluées 20 fois (log 20 = 1,3). Le pH de (S′₁), solution diluée de la base B₁, vaut 9,8 ; celui de (S′₂), de la base B₂, vaut 10,4. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ est faible et B₂ forte : la base forte est celle dont le pH baisse le moins"
+        },
+        {
+          "id": "b",
+          "text": "B₁ est forte et B₂ faible : seul le pH de (S′₁) a baissé de log 20"
+        },
+        {
+          "id": "c",
+          "text": "B₁ et B₂ sont fortes : avant dilution, les deux solutions ont le même pH"
+        },
+        {
+          "id": "d",
+          "text": "B₁ et B₂ sont faibles : la dilution a fait baisser le pH des deux solutions"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Diluée n fois, une monobase forte voit son pH baisser de log n : 11,1 − 9,8 = 1,3 = log 20, donc B₁ est forte. Pour B₂ la baisse n'est que de 0,7 : la dilution a fait réagir davantage de base avec l'eau, B₂ est faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle équation traduit la réaction de l'ammoniac NH₃ avec l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NH₃ + H₂O → NH₄⁺ + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "NH₃ + H₂O ⇄ NH₂⁻ + H₃O⁺",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "c",
+          "text": "NH₃ + H₂O ⇄ NH₄⁺ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "NH₃ + H⁺ ⇄ NH₄⁺",
+          "misconceptionTag": "phys.acba.proton-libre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ammoniac est une base : elle capte un H⁺ de l'eau et libère OH⁻. C'est une base faible, la réaction est limitée et s'écrit avec une double flèche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'ammoniac de concentration C₂ = 0,1 mol·L⁻¹ a un pH de 11,1 à 25 °C (pKₑ = 14). Quelle expression donne le taux d'avancement final τ_f de la réaction de NH₃ avec l'eau, et quelle est sa valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = 10^(−pH) / C₂ ≈ 7,9·10⁻¹¹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = 10^(pH − pKₑ) / C₂ ≈ 0,013"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = C₂ / 10^(pH − pKₑ) ≈ 79",
+          "misconceptionTag": "phys.av.taux-rapport-inverse"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = 10^(pKₑ − pH) / C₂ ≈ 7,9·10³",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "τ_f = [OH⁻]_f / C₂ avec [OH⁻]_f = 10^(pH − pKₑ) = 1,26·10⁻³ mol·L⁻¹ : τ_f ≈ 0,013, très inférieur à 1. L'ammoniac est faiblement ionisé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'ammoniac de concentration C₂ = 0,1 mol·L⁻¹, faiblement ionisée, a un pH de 11,1 à 25 °C. En notant τ_f son taux d'avancement final, quelle relation lie [H₃O⁺] à la constante Kₐ du couple NH₄⁺/NH₃, et quel pKₐ en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[H₃O⁺] = Kₐ·τ_f, d'où pKₐ ≈ 9,2"
+        },
+        {
+          "id": "b",
+          "text": "[H₃O⁺] = Kₐ/τ_f, d'où pKₐ ≈ 13,0"
+        },
+        {
+          "id": "c",
+          "text": "[H₃O⁺] = Kₐ·τ_f, d'où pKₐ ≈ 13,0"
+        },
+        {
+          "id": "d",
+          "text": "[H₃O⁺] = Kₐ/τ_f, d'où pKₐ ≈ 9,2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Kₐ = [H₃O⁺]·[NH₃] / [NH₄⁺], avec [NH₄⁺] = [OH⁻] et [NH₃] ≈ C₂. Donc Kₐ = [H₃O⁺]·C₂ / [OH⁻], soit [H₃O⁺] = Kₐ·[OH⁻]/C₂, et [OH⁻]/C₂ est τ_f. Numériquement Kₐ = 10⁻¹¹·¹ × 0,1 / 10⁻²·⁹ ≈ 6,3·10⁻¹⁰, soit pKₐ ≈ 9,2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dilue 20 fois une solution d'ammoniac de concentration 0,1 mol·L⁻¹ et de pH 11,1 : la solution obtenue a un pH de 10,4 à 25 °C. Que vaut le nouveau taux d'avancement final τ′_f, et quel est l'effet de la dilution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ′_f ≈ 2,5·10⁻³ : la dilution favorise l'ionisation de NH₃"
+        },
+        {
+          "id": "b",
+          "text": "τ′_f ≈ 5,0·10⁻² : la dilution freine l'ionisation de NH₃"
+        },
+        {
+          "id": "c",
+          "text": "τ′_f ≈ 5,0·10⁻² : la dilution favorise l'ionisation de NH₃"
+        },
+        {
+          "id": "d",
+          "text": "τ′_f ≈ 2,5·10⁻³ : la dilution freine l'ionisation de NH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après dilution, C′ = 0,1/20 = 5·10⁻³ mol·L⁻¹ et [OH⁻] = 10^(10,4 − 14) = 2,5·10⁻⁴ mol·L⁻¹, donc τ′_f ≈ 5,0·10⁻². Le rapport τ′_f/τ_f vaut 20 × 10^(10,4 − 11,1) ≈ 4 : la dilution favorise l'ionisation.",
+      "difficulty": 3
+    }
+  ]
+}

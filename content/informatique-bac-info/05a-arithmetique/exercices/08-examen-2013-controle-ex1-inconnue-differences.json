@@ -1,0 +1,110 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 1 ⭐⭐⭐ : La fonction Inconnue et ses différences",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nLes paramètres A et B sont des entiers strictement positifs. Quel est le type de retour de Inconnue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réel"
+        },
+        {
+          "id": "b",
+          "text": "Entier"
+        },
+        {
+          "id": "c",
+          "text": "Booléen"
+        },
+        {
+          "id": "d",
+          "text": "Chaîne de caractères"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le cas A = B rend A, qui est entier. Les autres cas multiplient un résultat entier par un entier, puis appliquent DIV, le quotient entier : le résultat reste entier ✓. L'erreur typique est de voir une division et de choisir Réel : DIV n'est pas la division /.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nA et B sont strictement positifs ; * et DIV se font de gauche à droite. Quelle expression le premier appel Inconnue (10, 25) doit-il calculer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inconnue (15, 25) * 10 DIV 15"
+        },
+        {
+          "id": "b",
+          "text": "Inconnue (10, 15) * 10 DIV 15"
+        },
+        {
+          "id": "c",
+          "text": "Inconnue (10, 15) * 25 DIV 15"
+        },
+        {
+          "id": "d",
+          "text": "Inconnue (10, 15) * 15 DIV 25"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A = 10 est plus petit que B = 25 : on prend la dernière branche. Elle appelle Inconnue (A, B − A) = Inconnue (10, 15), puis multiplie par B = 25 et divise par B − A = 15 ✓. Multiplier par 10 applique le facteur de la branche A > B. Appeler (15, 25) remplace le mauvais paramètre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nA et B sont strictement positifs ; * et DIV se font de gauche à droite. Combien d'appels, le premier compris, lance Inconnue (14, 4) ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "appels"
+      },
+      "explanation": "Les couples sont (14, 4), (10, 4), (6, 4), (2, 4), puis (2, 2), qui arrête la récursivité : 5 appels ✓. À chaque appel, on retranche le plus petit du plus grand. L'erreur typique est d'oublier le premier ou le dernier appel et de répondre 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nA et B sont strictement positifs ; * et DIV se font de gauche à droite. Dérouler la trace : quelle valeur rend Inconnue (6, 15) ?",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "Appels : (6, 15), (6, 9), (6, 3), puis (3, 3) qui rend 3. On remonte : (6, 3) rend 3 × 6 DIV 3 = 6 ; (6, 9) rend 6 × 9 DIV 3 = 18 ; (6, 15) rend 18 × 15 DIV 9 = 30 ✓. L'erreur typique est de s'arrêter à la valeur du cas A = B.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nA et B sont strictement positifs ; * et DIV se font de gauche à droite. Dérouler la trace : quelle valeur rend Inconnue (8, 3) ?",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "Appels : (8, 3), (5, 3), (2, 3), (2, 1), puis (1, 1) qui rend 1. On remonte : (2, 1) rend 1 × 2 DIV 1 = 2 ; (2, 3) rend 2 × 3 DIV 1 = 6 ; (5, 3) rend 6 × 5 DIV 2 = 15 ; (8, 3) rend 15 × 8 DIV 5 = 24 ✓. L'erreur typique est de calculer A DIV (A − B) avant la multiplication : 8 DIV 5 = 1 fausse le résultat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "0) DEF FN Inconnue (A, B : Entier)\n1) Si A = B Alors Inconnue ← A\n   Sinon Si A > B Alors Inconnue ← FN Inconnue (A−B, B) * A DIV (A−B)\n   Sinon Inconnue ← FN Inconnue (A, B−A) * B DIV (B−A)\n   Fin Si\n2) Fin Inconnue\n\nA et B sont strictement positifs ; * et DIV se font de gauche à droite. Quel est le rôle de Inconnue (A, B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le PGCD de A et de B"
+        },
+        {
+          "id": "b",
+          "text": "Calculer le PPCM de A et de B"
+        },
+        {
+          "id": "c",
+          "text": "Calculer le produit A × B"
+        },
+        {
+          "id": "d",
+          "text": "Calculer le quotient du plus grand par le plus petit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour (4, 6) : (4, 2) puis (2, 2) rend 2 ; (4, 2) rend 2 × 4 DIV 2 = 4 ; (4, 6) rend 4 × 6 DIV 2 = 12. 12 est le plus petit commun multiple (PPCM) de 4 et 6 ✓. Le PGCD vaut 2 et le produit 24. La fonction suit les différences du PGCD, mais elle reconstruit un multiple en remontant.",
+      "difficulty": 3
+    }
+  ]
+}
