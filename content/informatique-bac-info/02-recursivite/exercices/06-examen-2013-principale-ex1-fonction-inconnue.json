@@ -1,0 +1,175 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 1 ⭐⭐ : Déchiffrer la fonction Inconnue",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nQuel est le type du résultat de Inconnue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaîne"
+        },
+        {
+          "id": "b",
+          "text": "Entier"
+        },
+        {
+          "id": "c",
+          "text": "Booléen"
+        },
+        {
+          "id": "d",
+          "text": "Caractère"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction rend n, ou n plus le résultat d'un autre appel. n est un nombre entier, donc le résultat aussi ✓. Le paramètre ch est une chaîne, mais le résultat n'en est pas une : l'erreur typique est de confondre le type du paramètre et le type retourné.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nOn appelle Inconnue(\"12+8+5\"). Que vaut ch au moment du premier appel récursif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"+8+5\""
+        },
+        {
+          "id": "b",
+          "text": "\"12+8+5\""
+        },
+        {
+          "id": "c",
+          "text": "\"8+5\""
+        },
+        {
+          "id": "d",
+          "text": "\"+5\""
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pos(\"+\", ch) vaut 3. Efface(ch, 1, 3) supprime « 12+ » : il reste \"8+5\" ✓. Supprimer deux caractères laisserait le signe + en tête. Supprimer quatre caractères enlèverait aussi le 8. La chaîne ne reste pas intacte, car Efface la modifie.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nAssocier à chaque argument la valeur rendue par Inconnue.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Inconnue(\"7\")"
+        },
+        {
+          "id": "l2",
+          "text": "Inconnue(\"14+7\")"
+        },
+        {
+          "id": "l3",
+          "text": "Inconnue(\"3+14+7\")"
+        },
+        {
+          "id": "l4",
+          "text": "Inconnue(\"5+3+14+7\")"
+        },
+        {
+          "id": "r1",
+          "text": "24"
+        },
+        {
+          "id": "r2",
+          "text": "7"
+        },
+        {
+          "id": "r3",
+          "text": "29"
+        },
+        {
+          "id": "r4",
+          "text": "21"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le cas particulier Inconnue(\"7\") rend 7. Puis on remonte : 14 + 7 = 21, 3 + 21 = 24, 5 + 24 = 29 ✓. Chaque appel ajoute le nombre placé avant le premier signe + à la valeur rendue par l'appel suivant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nCombien d'appels de Inconnue, le premier compris, sont lancés pour ch = \"10+2+30\" ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les arguments sont \"10+2+30\", \"2+30\" puis \"30\". Le dernier n'a plus de + : il s'arrête. Soit 3 appels ✓. L'erreur typique est de compter les caractères ou les signes + seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nQuel est le rôle de Inconnue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compter les nombres écrits dans la chaîne"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la somme des entiers séparés par des signes +"
+        },
+        {
+          "id": "c",
+          "text": "Additionner tous les chiffres de la chaîne, un par un"
+        },
+        {
+          "id": "d",
+          "text": "Coller les nombres les uns aux autres sans les signes +"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque appel convertit le nombre placé avant le premier +, l'ajoute au reste, et le cas particulier rend le dernier nombre : la fonction additionne les entiers séparés par + ✓. Un nombre à deux chiffres reste entier : il n'est pas coupé en chiffres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nOn supprime l'instruction Efface du code. Que se passe-t-il pour ch = \"2+3\" ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fonction rend encore 5, comme avant"
+        },
+        {
+          "id": "b",
+          "text": "La fonction rend 2 et s'arrête"
+        },
+        {
+          "id": "c",
+          "text": "La fonction rend 4 et s'arrête"
+        },
+        {
+          "id": "d",
+          "text": "Les appels ne s'arrêtent jamais"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans Efface, ch garde la valeur \"2+3\" à chaque appel. La condition Pos(\"+\", ch) = 0 n'est jamais vraie : l'arrêt n'est pas atteint et la pile finit par déborder ✓. Efface est l'instruction qui fait converger les appels vers le cas particulier.",
+      "difficulty": 2
+    }
+  ]
+}

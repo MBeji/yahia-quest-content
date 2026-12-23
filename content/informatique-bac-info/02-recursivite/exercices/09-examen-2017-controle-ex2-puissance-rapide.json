@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Exercice 2 ⭐⭐⭐ : La fonction F et ses appels",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuelle est la trace de F(3, 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(3, 2) = F(9, 1) = 9 × F(81, 0) = 9"
+        },
+        {
+          "id": "b",
+          "text": "F(3, 2) = F(3, 1) = 3 × F(9, 0) = 3"
+        },
+        {
+          "id": "c",
+          "text": "F(3, 2) = F(9, 1) = 9 × F(9, 0) = 9"
+        },
+        {
+          "id": "d",
+          "text": "F(3, 2) = F(9, 1) = 3 × F(81, 0) = 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n = 2 est pair : on passe à F(9, 1). n = 1 est impair : 9 × F(81, 0), et F(81, 0) = 1, soit 9 ✓. L'erreur typique est d'oublier que a devient a×a à chaque appel, ou d'employer l'ancienne valeur de a devant le dernier appel.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuelle valeur rend F(2, 3) ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "n = 3 est impair : 2 × F(4, 1). Puis F(4, 1) = 4 × F(16, 0) = 4. Donc F(2, 3) = 2 × 4 = 8 ✓. L'erreur typique est d'oublier le facteur a du premier appel et de répondre 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuel est le rôle de F(a, n), pour a ≥ 1 et n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer a × n"
+        },
+        {
+          "id": "b",
+          "text": "Calculer a puissance n"
+        },
+        {
+          "id": "c",
+          "text": "Calculer a puissance (n div 2)"
+        },
+        {
+          "id": "d",
+          "text": "Calculer n puissance a"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À chaque appel, le carré de a remplace deux facteurs a, et le facteur isolé est gardé quand n est impair : F(a, n) vaut a puissance n ✓. Par exemple, F(5, 2) = F(25, 1) = 25. L'erreur typique est de ne regarder que la division par 2 de n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuel corps d'algorithme récursif est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← a × F(a×a, (n−1) div 2)"
+        },
+        {
+          "id": "b",
+          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← F(a×a, (n−1) div 2)"
+        },
+        {
+          "id": "c",
+          "text": "Si n = 0 Alors F ← 0 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← a × F(a×a, (n−1) div 2)"
+        },
+        {
+          "id": "d",
+          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a, n div 2) Sinon F ← a × F(a, (n−1) div 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le cas n = 0 rend 1 ; les deux autres suivent la définition, avec a×a et le facteur a quand n est impair ✓. Sans ce facteur, le résultat reste 1. Avec F ← 0 au départ, tout est nul. Sans le carré, a ne change jamais et les résultats sont faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nCombien d'appels, le premier compris, lance F(3, 13) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "n vaut successivement 13, 6, 3, 1, puis 0 : 5 appels ✓. n est divisé par 2 à chaque appel, alors qu'une version qui retire 1 à chaque fois lancerait 14 appels.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nOn lance F(2, 5). Quelle est la valeur du premier paramètre lors du dernier appel, celui où n vaut 0 ?",
+      "answerKey": {
+        "value": 256
+      },
+      "explanation": "Les appels sont F(2, 5), F(4, 2), F(16, 1), puis F(256, 0). Le premier paramètre est élevé au carré à chaque appel : 2, 4, 16, 256 ✓. L'erreur typique est de le doubler à la place.",
+      "difficulty": 3
+    }
+  ]
+}
