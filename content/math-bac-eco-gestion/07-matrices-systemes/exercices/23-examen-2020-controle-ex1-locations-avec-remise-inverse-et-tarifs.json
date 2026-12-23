@@ -1,0 +1,153 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 1 ⭐⭐⭐ : termes d'un déterminant, matrice inverse, tarifs avec remise et résolution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "On développe par la première colonne le déterminant de A = (3 1 2 ; 1 2 3 ; 2 3 1). Associer chaque élément à sa valeur, signe du développement compris.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "terme du coefficient 3 (ligne 1)"
+        },
+        {
+          "id": "l2",
+          "text": "terme du coefficient 1 (ligne 2)"
+        },
+        {
+          "id": "l3",
+          "text": "terme du coefficient 2 (ligne 3)"
+        },
+        {
+          "id": "l4",
+          "text": "déterminant de A"
+        },
+        {
+          "id": "r1",
+          "text": "−21"
+        },
+        {
+          "id": "r2",
+          "text": "5"
+        },
+        {
+          "id": "r3",
+          "text": "−2"
+        },
+        {
+          "id": "r4",
+          "text": "−18"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Les signes sont + − +. On a 3 × |2 3 ; 3 1| = −21, puis −1 × |1 2 ; 3 1| = 5 et 2 × |1 2 ; 2 3| = −2. La somme vaut −18, non nul : A est inversible.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit A = (3 1 2 ; 1 2 3 ; 2 3 1) et B = (7 −5 1 ; −5 1 7 ; 1 7 −5). Parmi ces égalités, lesquelles sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × B = 18 I₃"
+        },
+        {
+          "id": "b",
+          "text": "A⁻¹ = (1/18) × B"
+        },
+        {
+          "id": "c",
+          "text": "B × A = 18 I₃"
+        },
+        {
+          "id": "d",
+          "text": "A⁻¹ = 18 × B"
+        },
+        {
+          "id": "e",
+          "text": "A × B = I₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne 21 − 5 + 2 = 18, et au total A × B = 18 I₃. Donc A⁻¹ = (1/18) × B, et l'inverse commute avec A : B × A = 18 I₃ aussi.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une agence loue des voitures de types V₁, V₂, V₃, aux tarifs journaliers initiaux x, y, z dinars. Pour une même voiture, chaque journée à partir de la 4e est réduite de 25 %. Un client loue V₁, V₂ et V₃ pendant 3, 7 et 11 jours successifs et paie 1818 dinars. Quelle équation traduit ce paiement avant simplification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x + 7y + 11z = 1818"
+        },
+        {
+          "id": "b",
+          "text": "2,25x + 5,25y + 8,25z = 1818"
+        },
+        {
+          "id": "c",
+          "text": "3x + 6y + 9z = 1818"
+        },
+        {
+          "id": "d",
+          "text": "3x + 6y + 9z = 606"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les 3 premiers jours sont au plein tarif, les suivants à 0,75 fois le tarif. Pour 7 jours : 3 + 4 × 0,75 = 6 ; pour 11 jours : 3 + 8 × 0,75 = 9. D'où 3x + 6y + 9z = 1818, soit x + 2y + 3z = 606. Réduire tous les jours, ou appliquer 0,75 à la durée entière, fausse les coefficients.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une agence loue des voitures de types V₁, V₂, V₃, aux tarifs journaliers initiaux x, y, z dinars. Pour une même voiture, chaque journée à partir de la 4e est réduite de 25 %. Le client C₁ loue V₁, V₂, V₃ pendant 11, 3 et 7 jours successifs, le client C₂ pendant 3, 7 et 11 jours, le client C₃ pendant 7, 11 et 3 jours ; ils paient 1584, 1818 et 1566 dinars. Une autre personne paie 2092,5 dinars pour louer une même voiture 30 jours successifs. Quels sont les tarifs (x ; y ; z) et quel type a-t-elle choisi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(66 ; 90 ; 120), et la voiture est de type V₃"
+        },
+        {
+          "id": "b",
+          "text": "(66 ; 90 ; 120), et la voiture est de type V₂"
+        },
+        {
+          "id": "c",
+          "text": "(90 ; 66 ; 120), et la voiture est de type V₁"
+        },
+        {
+          "id": "d",
+          "text": "(90 ; 66 ; 120), et la voiture est de type V₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après remise, les trois paiements donnent un système A × X = V, dont la solution est (66 ; 90 ; 120). La location de 30 jours équivaut à 23,25 journées : 2092,5 ÷ 23,25 = 90 dinars, le tarif y de V₂.",
+      "difficulty": 3
+    }
+  ]
+}

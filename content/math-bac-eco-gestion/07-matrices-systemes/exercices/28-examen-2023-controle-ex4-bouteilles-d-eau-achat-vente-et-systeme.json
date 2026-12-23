@@ -1,0 +1,166 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 4 ⭐⭐ : termes d'un déterminant, produit de matrices, achat et vente de bouteilles",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 28,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "On développe par la première colonne le déterminant de A = (1 1 1 ; 6 10 15 ; 3 4 5). Associer chaque élément à sa valeur, signe du développement compris.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "terme du coefficient 1 (ligne 1)"
+        },
+        {
+          "id": "l2",
+          "text": "terme du coefficient 6 (ligne 2)"
+        },
+        {
+          "id": "l3",
+          "text": "terme du coefficient 3 (ligne 3)"
+        },
+        {
+          "id": "l4",
+          "text": "déterminant de A"
+        },
+        {
+          "id": "r1",
+          "text": "−10"
+        },
+        {
+          "id": "r2",
+          "text": "−6"
+        },
+        {
+          "id": "r3",
+          "text": "15"
+        },
+        {
+          "id": "r4",
+          "text": "−1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Les signes sont + − +. On a 1 × |10 15 ; 4 5| = −10, puis −6 × |1 1 ; 4 5| = −6 et 3 × |1 1 ; 10 15| = 15. La somme vaut −1, non nul : A est inversible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit A = (1 1 1 ; 6 10 15 ; 3 4 5) et B = (10 1 −5 ; −15 −2 9 ; 6 1 −4). Que vaut A × B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−I₃"
+        },
+        {
+          "id": "b",
+          "text": "(10 1 −5 ; −90 −20 135 ; 18 4 −20)"
+        },
+        {
+          "id": "c",
+          "text": "O"
+        },
+        {
+          "id": "d",
+          "text": "I₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne 1 de A par les colonnes de B donne 10 − 15 + 6 = 1, puis 0 et 0 ; les autres lignes suivent : A × B = I₃, donc A⁻¹ = B. Le signe du déterminant ne s'ajoute pas au produit, et multiplier case par case n'est pas un produit de matrices.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3, 0,5 et 0,75 dinar, les prix de vente 0,6, 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Quelle équation traduit le prix de vente total des bouteilles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,6x + 0,8y + z = 2172"
+        },
+        {
+          "id": "b",
+          "text": "0,6x + 0,8y + z = 5664"
+        },
+        {
+          "id": "c",
+          "text": "0,3x + 0,5y + 0,75z = 5664"
+        },
+        {
+          "id": "d",
+          "text": "0,3x + 0,5y + 0,75z = 2172"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La recette vaut le prix d'achat augmenté du bénéfice : 3492 + 2172 = 5664 dinars, avec les prix de vente en coefficients : 0,6x + 0,8y + z = 5664. En multipliant par 10, on obtient 6x + 8y + 10z = 56640.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La troisième équation d'un système est 6x + 8y + 10z = m, où m est un réel. On écrit un système équivalent A × U = V, avec U = (x ; y ; z), et la troisième ligne de A est (3 4 5). Quel est le troisième coefficient de V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m/2"
+        },
+        {
+          "id": "b",
+          "text": "2m"
+        },
+        {
+          "id": "c",
+          "text": "m/3"
+        },
+        {
+          "id": "d",
+          "text": "m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La ligne (3 4 5) s'obtient en divisant par 2 les coefficients 6, 8 et 10. Pour garder des équations équivalentes, on divise les deux membres : 3x + 4y + 5z = m/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3, 0,5 et 0,75 dinar, les prix de vente 0,6, 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Combien de bouteilles de 0,5 L, 1,5 L et 2 L a-t-il achetées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5400, 1440 et 480"
+        },
+        {
+          "id": "b",
+          "text": "480, 5400 et 1440"
+        },
+        {
+          "id": "c",
+          "text": "1440, 5400 et 480"
+        },
+        {
+          "id": "d",
+          "text": "1440, 480 et 5400"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec 1440, 5400 et 480 bouteilles : 7320 au total, achat 432 + 2700 + 360 = 3492 dinars et bénéfice 432 + 1620 + 120 = 2172 dinars. On le calcule par U = A⁻¹ × V. Les autres répartitions ne redonnent pas le prix d'achat.",
+      "difficulty": 2
+    }
+  ]
+}

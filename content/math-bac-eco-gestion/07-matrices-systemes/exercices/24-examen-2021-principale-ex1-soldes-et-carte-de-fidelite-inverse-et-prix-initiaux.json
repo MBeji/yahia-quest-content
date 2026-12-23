@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 1 ⭐⭐⭐ : déterminant, matrice inverse, système et prix initiaux avec réductions successives",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit A = (32 21 12 ; 20 7 12 ; 12 21 9) et B = (189 −63 −168 ; 36 −144 144 ; −336 420 196). On calcule A × B = 2772 I₃. Que valent dét(A) et A⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) = 2772 et A⁻¹ = (1/2772) × B"
+        },
+        {
+          "id": "b",
+          "text": "dét(A) = −2772 et A⁻¹ = (1/2772) × B"
+        },
+        {
+          "id": "c",
+          "text": "dét(A) = −2772 et A⁻¹ = −(1/2772) × B"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) = 2772 et A⁻¹ = −(1/2772) × B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par la première colonne : 32 × (−189) − 20 × (−63) + 12 × 168 = −2772. L'inverse se lit sur le produit : A × ((1/2772) × B) = I₃. Le signe du déterminant n'est pas à reporter devant B, et 2772 n'est pas le déterminant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel système a pour écriture matricielle A = (32 21 12 ; 20 7 12 ; 12 21 9) multipliée par (x ; y ; z), égale à (3500 ; 2180 ; 2460) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32x + 20y + 12z = 3500 ; 21x + 7y + 21z = 2180 ; 12x + 12y + 9z = 2460"
+        },
+        {
+          "id": "b",
+          "text": "32x + 21y + 12z = 2460 ; 20x + 7y + 12z = 2180 ; 12x + 21y + 9z = 3500"
+        },
+        {
+          "id": "c",
+          "text": "32x + 20y + 12z = 2460 ; 21x + 7y + 21z = 2180 ; 12x + 12y + 9z = 3500"
+        },
+        {
+          "id": "d",
+          "text": "32x + 21y + 12z = 3500 ; 20x + 7y + 12z = 2180 ; 12x + 21y + 9z = 2460"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque ligne de A donne les coefficients d'une équation, dans l'ordre x, y, z, et le coefficient de même rang de la colonne de droite est son second membre. Lire les colonnes de A change le système.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin réduit de 20 % le prix d'une chemise, de 30 % celui d'un pantalon et de 40 % celui d'un pull. La carte de fidélité ajoute une réduction de 10 % sur le prix soldé. Le client C₃, muni de la carte, achète 5 chemises, 10 pantalons et 5 pulls pour 738 dinars. Avec x, y, z les prix initiaux, quelle équation traduit cet achat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,6x + 6,3y + 2,7z = 738"
+        },
+        {
+          "id": "b",
+          "text": "3,5x + 6y + 2,5z = 738"
+        },
+        {
+          "id": "c",
+          "text": "4x + 7y + 3z = 738"
+        },
+        {
+          "id": "d",
+          "text": "0,9 × (5x + 10y + 5z) = 738"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux réductions se multiplient : une chemise coûte 0,8 × 0,9 = 0,72 fois son prix, un pantalon 0,7 × 0,9 = 0,63, un pull 0,6 × 0,9 = 0,54. Donc 3,6x + 6,3y + 2,7z = 738. Additionner les pourcentages donnerait 30 %, 40 % et 50 % de réduction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin réduit de 20 % le prix d'une chemise, de 30 % celui d'un pantalon et de 40 % celui d'un pull. La carte de fidélité ajoute une réduction de 10 % sur le prix soldé. Sans carte, C₁ achète 4 chemises, 3 pantalons et 2 pulls pour 350 dinars, et C₂ 5 chemises, 2 pantalons et 4 pulls pour 436 dinars. Avec la carte, C₃ achète 5, 10 et 5 de ces articles pour 738 dinars. Quels sont les prix initiaux d'une chemise, d'un pantalon et d'un pull ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32, 42 et 48 dinars"
+        },
+        {
+          "id": "b",
+          "text": "40, 80 et 60 dinars"
+        },
+        {
+          "id": "c",
+          "text": "40, 60 et 80 dinars"
+        },
+        {
+          "id": "d",
+          "text": "28,8, 37,8 et 43,2 dinars"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois achats se ramènent à 32x + 21y + 12z = 3500, 20x + 7y + 12z = 2180 et 12x + 21y + 9z = 2460, de solution (40 ; 60 ; 80). Contrôle sur C₁ : 4 × 32 + 3 × 42 + 2 × 48 = 350. Les valeurs 32, 42 et 48 sont les prix soldés, 28,8 ; 37,8 et 43,2 les prix avec carte.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 3 ⭐⭐ : déterminant, matrice inverse, durées à convertir et nombres de pièces",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. L'atelier utilise 7280 kg d'acier et 1870 kg de peinture. Quelle équation traduit l'emploi de l'acier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8x + 3y + 8,5z = 7280"
+        },
+        {
+          "id": "b",
+          "text": "8x + 4y + 10z = 7280"
+        },
+        {
+          "id": "c",
+          "text": "8x + 4y + 10z = 1870"
+        },
+        {
+          "id": "d",
+          "text": "8x + 3y + 8,5z = 1870"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque pièce consomme sa propre masse d'acier : 8 kg, 4 kg et 10 kg, pour un total de 7280 kg. Les nombres 8, 3 et 8,5 décrivent la seule pièce P₁ (acier, peinture, heures), et 1870 est la masse de peinture.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit A = (4 2 5 ; 3 1 2 ; 170 85 215) et B = (−45 5 1 ; 305 −10 −7 ; −85 0 2). On calcule A × B = 5 I₃. Que valent dét(A) et A⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) = 5 et A⁻¹ = (1/5) × B"
+        },
+        {
+          "id": "b",
+          "text": "dét(A) = −5 et A⁻¹ = −(1/5) × B"
+        },
+        {
+          "id": "c",
+          "text": "dét(A) = −5 et A⁻¹ = (1/5) × B"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) = 5 et A⁻¹ = −(1/5) × B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par la première colonne : 4 × (215 − 170) − 3 × (430 − 425) + 170 × (4 − 5) = 180 − 15 − 170 = −5. L'inverse se lit sur le produit : A × ((1/5) × B) = I₃. Le déterminant n'est pas le nombre 5 de ce produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. La durée totale de travail est de 7785 heures. Quelle équation la traduit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,3x + 4,15y + 10,45z = 7785"
+        },
+        {
+          "id": "b",
+          "text": "8,5x + 4,25y + 10,75z = 155700"
+        },
+        {
+          "id": "c",
+          "text": "8,3x + 4,15y + 10,45z = 155700"
+        },
+        {
+          "id": "d",
+          "text": "8,5x + 4,25y + 10,75z = 7785"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On convertit les minutes en fraction d'heure : 30 min = 0,5 h, 15 min = 0,25 h et 45 min = 0,75 h, d'où 8,5x + 4,25y + 10,75z = 7785. En multipliant l'équation par 20, on obtient 170x + 85y + 215z = 155700.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. Avec 7280 kg d'acier, 1870 kg de peinture et 7785 heures de travail, combien de pièces P₁, P₂, P₃ sont fabriquées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "250, 320 et 400"
+        },
+        {
+          "id": "b",
+          "text": "320, 250 et 400"
+        },
+        {
+          "id": "c",
+          "text": "250, 400 et 320"
+        },
+        {
+          "id": "d",
+          "text": "400, 320 et 250"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec 250, 320 et 400 pièces : acier 2000 + 1280 + 4000 = 7280 kg, peinture 750 + 320 + 800 = 1870 kg et travail 2125 + 1360 + 4300 = 7785 heures. On le calcule par X = A⁻¹ × V.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 2 ⭐⭐⭐ : déterminant à paramètre, matrice inverse et mélanges d'une confiserie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "Soit A = (5 4 6 ; 4 2 1 ; 1 4 3) et B = (2 12 −8 ; −11 9 19 ; 14 −16 −6). Le produit A × B est de la forme k I₃. Quelle est A⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A⁻¹ = 50 × B"
+        },
+        {
+          "id": "b",
+          "text": "A⁻¹ = (1/50) × B"
+        },
+        {
+          "id": "c",
+          "text": "A⁻¹ = (1/138) × B"
+        },
+        {
+          "id": "d",
+          "text": "A⁻¹ = 138 × B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne 10 − 44 + 84 = 50, donc A × B = 50 I₃ et A⁻¹ = (1/50) × B. Additionner sans le signe moins donne 138.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une confiserie veut utiliser tout son stock : 146 kg d'amandes, 72 kg de noix de cajou et 82 kg de noisettes, pour remplir des sacs de trois mélanges. Un sac G₁ contient 500 g d'amandes, 400 g de cajou et 100 g de noisettes ; un sac G₂ : 400 g, 200 g et 400 g ; un sac G₃ : 600 g, 100 g et 300 g. On note x, y, z les nombres de sacs G₁, G₂, G₃. Quelle équation traduit, en grammes, l'emploi de tout le stock de noix de cajou ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "400x + 200y + 100z = 72000"
+        },
+        {
+          "id": "b",
+          "text": "400x + 200y + 400z = 72000"
+        },
+        {
+          "id": "c",
+          "text": "400x + 200y + 100z = 72"
+        },
+        {
+          "id": "d",
+          "text": "400x + 200y + 400z = 72"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On additionne la masse de cajou des trois sortes de sacs : 400x + 200y + 100z, et le stock de 72 kg vaut 72000 g. Les nombres 400, 200 et 400 sont la composition d'un sac G₂. En divisant par 100, on obtient 4x + 2y + z = 720.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une confiserie veut utiliser tout son stock : 146 kg d'amandes, 72 kg de noix de cajou et 82 kg de noisettes, pour remplir des sacs de trois mélanges. Un sac G₁ contient 500 g d'amandes, 400 g de cajou et 100 g de noisettes ; un sac G₂ : 400 g, 200 g et 400 g ; un sac G₃ : 600 g, 100 g et 300 g. On note x, y, z les nombres de sacs G₁, G₂, G₃. Combien de sacs G₁, G₂ et G₃ la confiserie peut-elle remplir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "120, 100 et 80"
+        },
+        {
+          "id": "b",
+          "text": "80, 120 et 100"
+        },
+        {
+          "id": "c",
+          "text": "100, 80 et 120"
+        },
+        {
+          "id": "d",
+          "text": "100, 120 et 80"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les trois stocks conduisent à un système A × X = V : 5x + 4y + 6z = 1460 ; 4x + 2y + z = 720 ; x + 4y + 3z = 820. Sa solution est (100 ; 120 ; 80). Contrôle : 500 + 480 + 480 = 1460, 400 + 240 + 80 = 720 et 100 + 480 + 240 = 820.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit M = (5 4 6 ; α 2 1 ; 1 4 3), où α est un réel. Que vaut dét(M), et pour quels α la matrice M est-elle inversible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(M) = 12α + 2 ; inversible pour α ≠ 1/6"
+        },
+        {
+          "id": "b",
+          "text": "dét(M) = 2 − 12α ; inversible pour α ≠ 1/6"
+        },
+        {
+          "id": "c",
+          "text": "dét(M) = 12α + 2 ; inversible pour α ≠ −1/6"
+        },
+        {
+          "id": "d",
+          "text": "dét(M) = 2 − 12α ; inversible pour α ≠ −1/6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par la première colonne : 5 × 2 − α × (−12) + 1 × (−8) = 12α + 2. La matrice est inversible si et seulement si ce déterminant est non nul, soit α ≠ −2/12 = −1/6.",
+      "difficulty": 3
+    }
+  ]
+}
