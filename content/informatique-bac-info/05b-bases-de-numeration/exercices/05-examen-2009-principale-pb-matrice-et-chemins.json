@@ -1,0 +1,160 @@
+{
+  "title": "🏛️ Bac 2009 principale · Problème ⭐⭐⭐ : Matrice binaire et chemins rectilignes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Les indices i et j d'une matrice vont au plus jusqu'à 32. On les écrit en base 2 pour les comparer position par position.\nCombien de bits faut-il pour écrire le plus grand indice possible, 32 ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "32 = 2⁵ s'écrit 100000 : un 1 suivi de cinq 0, soit 6 bits ✓. L'erreur typique est de répondre 5, l'exposant de 2. Avec 5 bits, on ne dépasse pas 2⁵ − 1 = 31.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nQuelles cellules contiennent 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[10, 5]"
+        },
+        {
+          "id": "b",
+          "text": "M[12, 6]"
+        },
+        {
+          "id": "c",
+          "text": "M[7, 8]"
+        },
+        {
+          "id": "d",
+          "text": "M[13, 3]"
+        },
+        {
+          "id": "e",
+          "text": "M[17, 14]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "12 = 1100 et 6 = 0110 : un 1 commun à la 3ᵉ position depuis la droite ✓. 13 = 1101 et 3 = 0011 : un 1 commun à la 1ʳᵉ position ✓. 10 = 1010 et 5 = 0101 : aucun 1 commun. 7 = 0111 et 8 = 1000 : aucun. 17 = 10001 et 14 = 01110 : aucun. L'erreur typique est d'aligner les écritures à gauche : 1010 et 101 semblent alors avoir un 1 commun.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nOn complète la fonction suivante, avec a ≥ 1 et b ≥ 1.\ntrouve ← Faux\nRépéter\n  Si ……… Alors trouve ← Vrai FinSi\n  a ← a Div 2\n  b ← b Div 2\nJusqu'à (trouve) ou (a = 0) ou (b = 0)\nQuelle condition faut-il écrire pour que trouve donne la valeur de M[a, b] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a Mod 2) = (b Mod 2)"
+        },
+        {
+          "id": "b",
+          "text": "(a Mod 2 = 1) ou (b Mod 2 = 1)"
+        },
+        {
+          "id": "c",
+          "text": "(a Mod 2 = 1) et (b Mod 2 = 1)"
+        },
+        {
+          "id": "d",
+          "text": "(a + b) Mod 2 = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a Mod 2 est le bit de droite de a, et a Div 2 supprime ce bit. Il faut que les deux bits examinés valent 1 en même temps ✓. L'égalité des deux restes accepte aussi deux 0 : pour 9 et 4, elle répond Vrai à tort. Le « ou » se contente d'un seul 1. La parité de a + b détecte deux bits différents.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nOn prend p = 8 et q = 10. Parmi les colonnes j = 2 à j = 6, lesquelles sont des chemins rectilignes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "j = 2"
+        },
+        {
+          "id": "b",
+          "text": "j = 3"
+        },
+        {
+          "id": "c",
+          "text": "j = 4"
+        },
+        {
+          "id": "d",
+          "text": "j = 5"
+        },
+        {
+          "id": "e",
+          "text": "j = 6"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On lit chaque colonne de la ligne 1 à la ligne 8. j = 2 : 0 1 1 0 0 1 1 0, deux 0 se suivent. j = 3 : 1 1 1 0 1 1 1 0, aucun doublet ✓. j = 4 : 0 0 0 1 1 1 1 0, des 0 se suivent. j = 5 : 1 0 1 1 1 1 1 0 ✓. j = 6 : 0 1 1 1 1 1 1 0 ✓. L'erreur typique est d'écarter une colonne dès qu'elle contient deux 0, même séparés.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nLa matrice M ne contient que des 0 et des 1, et p ≥ 5. On teste la colonne j :\nchemin ← Vrai\nPour i de 1 à p − 1 Faire\n  Si ……… Alors chemin ← Faux FinSi\nFin Pour\nQuelle condition faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(M[i, j] = 0) et (M[i + 1, j] = 0)"
+        },
+        {
+          "id": "b",
+          "text": "(M[i, j] = 0) ou (M[i + 1, j] = 0)"
+        },
+        {
+          "id": "c",
+          "text": "M[i, j] = M[i + 1, j]"
+        },
+        {
+          "id": "d",
+          "text": "M[i, j] = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La colonne est refusée seulement si deux cellules voisines valent 0 toutes les deux ✓. Le « ou » refuse la colonne dès le premier 0 rencontré. L'égalité des voisines refuse aussi deux 1 qui se suivent. Le test M[i, j] = 0 refuse un 0 isolé. L'arrêt à p − 1 évite de sortir de la matrice avec i + 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nLe fichier chemins.txt contient : une première ligne « p q », puis le numéro de chaque chemin trouvé (un par ligne), puis le nombre de chemins trouvés.\nPour p = 5 et q = 6, quelles sont ses lignes, dans l'ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« 5 6 », « 3 », « 5 », « 6 », « 3 »"
+        },
+        {
+          "id": "b",
+          "text": "« 5 6 », « 1 », « 3 », « 5 », « 3 »"
+        },
+        {
+          "id": "c",
+          "text": "« 6 5 », « 1 », « 3 », « 5 », « 6 », « 4 »"
+        },
+        {
+          "id": "d",
+          "text": "« 5 6 », « 1 », « 3 », « 5 », « 6 », « 4 »"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Colonnes lues sur les lignes 1 à 5 : j = 1 donne 10101, chemin ; j = 2 donne 01100, refusée ; j = 3 donne 11101, chemin ; j = 4 donne 00011, refusée ; j = 5 donne 10111, chemin ; j = 6 donne 01111, chemin. On écrit « 5 6 », les numéros 1, 3, 5, 6, puis leur nombre 4 ✓. Les erreurs typiques sont d'écarter une colonne à deux 0 séparés, de refuser une colonne qui commence par un 0, ou d'inverser p et q.",
+      "difficulty": 3
+    }
+  ]
+}

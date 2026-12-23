@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 5 ⭐⭐ : Décrypter un message binaire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nCombien de bits contiennent, au total, les lignes du fichier pour le message « Bac info juin 2012 » ?",
+      "answerKey": {
+        "value": 120
+      },
+      "explanation": "Les mots comptent 3, 4, 4 et 4 caractères, soit 15. 15 × 8 = 120 bits ✓. Les espaces séparent les mots, mais le découpage en lignes les remplace : elles ne sont pas codées. L'erreur typique compte les 18 caractères du message, soit 144.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nUne ligne du fichier commence par les bits 01101010. Quel est le code ASCII, en base 10, de son premier caractère ?",
+      "answerKey": {
+        "value": 102
+      },
+      "explanation": "Les bits à 1 ont les poids 64, 32, 4 et 2 : 64 + 32 + 4 + 2 = 102 ✓. C'est le code de la lettre « f ». L'erreur typique est de donner les poids à partir de la gauche, ce qui donne la même valeur que si l'on lisait le bloc à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nLes codes des chiffres « 0 » à « 9 » vont de 48 à 57.\nQuel mot est codé par la ligne 0011011100110011 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "5551"
+        },
+        {
+          "id": "c",
+          "text": "73"
+        },
+        {
+          "id": "d",
+          "text": "3733"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On découpe en blocs de 8 : 00110111 vaut 55 et 00110011 vaut 51. Le code 55 est celui du caractère « 7 » et le code 51 celui du caractère « 3 » : le mot est « 73 » ✓. La réponse 5551 écrit les codes au lieu des caractères. La réponse 37 inverse les deux blocs. La réponse 3733 lit les groupes de 4 bits comme des chiffres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nPour décrypter la ligne lue, on traite ses caractères un par un, avec i allant de 1 à Long (ligne) Div 8. Sous_chaîne (ligne, d, n) donne n caractères à partir de la position d.\nQuelle instruction extrait les 8 bits du i-ème caractère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1) + i, 8)"
+        },
+        {
+          "id": "b",
+          "text": "bloc ← Sous_chaîne (ligne, 8 * i, 8)"
+        },
+        {
+          "id": "c",
+          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1), 8)"
+        },
+        {
+          "id": "d",
+          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1) + 1, 8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les blocs commencent aux positions 1, 9, 17… soit 8 × (i − 1) + 1 ✓. La position 8 × (i − 1) + i se décale d'un bit de plus à chaque tour. La position 8 × i commence au dernier bit du bloc voulu. La position 8 × (i − 1) commence un bit trop tôt.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nOn affiche le message décrypté avec :\nmot ← \"\"\nPour chaque ligne du fichier Faire\n  Pour chaque bloc de 8 bits de la ligne Faire\n    mot ← mot + caractère du bloc\n  Fin Pour\n  Écrire (mot, \" \")\nFin Pour\nLe fichier code les deux mots « Bac » et « info ». Qu'affiche ce traitement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bac info"
+        },
+        {
+          "id": "b",
+          "text": "Bac Bacinfo"
+        },
+        {
+          "id": "c",
+          "text": "Bac infoBac"
+        },
+        {
+          "id": "d",
+          "text": "Bacinfo info"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "mot est vidé une seule fois, avant la boucle des lignes. Après la 1ʳᵉ ligne, on affiche « Bac ». La 2ᵉ ligne s'ajoute à mot, qui vaut alors « Bacinfo » : l'écran montre « Bac Bacinfo » ✓. L'affichage « Bac info » demande de placer mot ← \"\" dans la boucle des lignes.",
+      "difficulty": 3
+    }
+  ]
+}

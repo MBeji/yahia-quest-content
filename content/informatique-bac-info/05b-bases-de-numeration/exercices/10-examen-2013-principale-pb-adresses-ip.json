@@ -1,0 +1,149 @@
+{
+  "title": "🏛️ Bac 2013 principale · Problème ⭐⭐⭐ : Classer et convertir des adresses IP",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La classe d'une adresse IPV4 W.X.Y.Z dépend des premiers bits de gauche de W écrit sur 8 bits : 0 pour la classe A, 10 pour B, 110 pour C, 1110 pour D, 1111 pour E.\nQuelles valeurs de W donnent une adresse de classe B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "130"
+        },
+        {
+          "id": "c",
+          "text": "191"
+        },
+        {
+          "id": "d",
+          "text": "192"
+        },
+        {
+          "id": "e",
+          "text": "10"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "130 (10000010) et 191 (10111111) ont pour bits de gauche 1 puis 0 ✓. 192 = 11000000 commence par 110 : classe C. 100 = 01100100 et 10 = 00001010 commencent par 0 : classe A. L'erreur typique est d'écrire 100 sur 7 bits, 1100100, et de lire 110.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une adresse IPV4 W.X.Y.Z (quatre entiers de 0 à 255, un octet chacun) devient en IPV6 un bloc de 32 bits écrit en hexadécimal : les conversions de W, X, Y et Z sont mises bout à bout, avec « : » au milieu.\nQuel bloc obtient-on pour l'adresse 192.168.10.5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C0A8:A5"
+        },
+        {
+          "id": "b",
+          "text": "C0A8:A050"
+        },
+        {
+          "id": "c",
+          "text": "0C8A:A050"
+        },
+        {
+          "id": "d",
+          "text": "C0A8:0A05"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "192 = C0, 168 = A8, 10 = 0A et 5 = 05 : chaque octet tient sur 2 chiffres, soit C0A8:0A05 ✓. Sans les zéros de tête, on n'a plus 8 chiffres, donc plus 32 bits. Compléter à droite change les valeurs : A0 vaut 160. La forme 0C8A:A050 inverse les deux chiffres de chaque octet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une adresse IPV4 W.X.Y.Z (quatre entiers de 0 à 255, un octet chacun) devient en IPV6 un bloc de 32 bits écrit en hexadécimal : les conversions de W, X, Y et Z sont mises bout à bout, avec « : » au milieu.\nQuelle adresse IPV4 le bloc 0A64:FF01 représente-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10.64.255.1"
+        },
+        {
+          "id": "b",
+          "text": "10.100.255.1"
+        },
+        {
+          "id": "c",
+          "text": "160.70.255.16"
+        },
+        {
+          "id": "d",
+          "text": "10.100.30.1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On découpe en paires : 0A, 64, FF, 01. 0A = 10, 64 = 6 × 16 + 4 = 100, FF = 15 × 16 + 15 = 255 et 01 = 1, soit 10.100.255.1 ✓. La réponse avec 64 lit cette paire comme un nombre décimal. La réponse 160.70.255.16 inverse les chiffres de chaque paire. La réponse avec 30 additionne 15 et 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La classe d'une adresse IPV4 W.X.Y.Z dépend des premiers bits de gauche de W écrit sur 8 bits : 0 pour la classe A, 10 pour B, 110 pour C, 1110 pour D, 1111 pour E.\nUn programme convertit W en binaire par divisions successives, sans compléter à 8 bits, puis applique la règle aux premiers bits de la chaîne obtenue.\nPour l'adresse 10.0.0.1, que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il annonce la classe B, alors que l'adresse est de classe A"
+        },
+        {
+          "id": "b",
+          "text": "Il annonce la classe A, qui est bien la classe de l'adresse"
+        },
+        {
+          "id": "c",
+          "text": "Il annonce la classe C, alors que l'adresse est de classe A"
+        },
+        {
+          "id": "d",
+          "text": "Il annonce la classe B, qui est bien la classe de l'adresse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les divisions successives donnent 10 = 1010. Le programme lit « 10 » au début et annonce B. Sur 8 bits, 10 = 00001010 commence par 0 : la classe est A ✓. Il faut compléter la chaîne par des 0 à gauche jusqu'à 8 caractères avant le test.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Convert (v) donne le chiffre hexadécimal (0 à 9, A à F) d'une valeur v de 0 à 15. On veut une fonction Hex2 (n) qui écrit un octet n, de 0 à 255, sur exactement 2 chiffres hexadécimaux.\nQuelle instruction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hex2 ← Convert (n Mod 16) + Convert (n Div 16)"
+        },
+        {
+          "id": "b",
+          "text": "Hex2 ← Convert (n Div 10) + Convert (n Mod 10)"
+        },
+        {
+          "id": "c",
+          "text": "Hex2 ← Convert (n Div 16) + Convert (n Mod 16)"
+        },
+        {
+          "id": "d",
+          "text": "Hex2 ← Convert (n Div 16) + Convert (n Mod 10)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = 16 × (n Div 16) + (n Mod 16) : le quotient est le chiffre de gauche et le reste celui de droite ✓. Les deux valent au plus 15, et un quotient nul donne le zéro de tête. Mettre le reste à gauche inverse les chiffres. La division par 10 donne l'écriture décimale. Avec Mod 10, l'octet 26 donne « 16 » au lieu de « 1A ».",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La classe d'une adresse IPV4 W.X.Y.Z dépend des premiers bits de gauche de W écrit sur 8 bits : 0 pour la classe A, 10 pour B, 110 pour C, 1110 pour D, 1111 pour E.\nPour tester la classe sans construire la chaîne binaire, on compare W à des bornes.\nQuelle est la plus grande valeur de W de la classe C ?",
+      "answerKey": {
+        "value": 223
+      },
+      "explanation": "La classe C regroupe les octets 110xxxxx. Le plus grand a ses cinq derniers bits à 1 : 11011111 = 128 + 64 + 16 + 8 + 4 + 2 + 1 = 223 ✓. L'erreur typique est de répondre 239, la plus grande valeur qui commence par 11 puis 10.",
+      "difficulty": 3
+    }
+  ]
+}
