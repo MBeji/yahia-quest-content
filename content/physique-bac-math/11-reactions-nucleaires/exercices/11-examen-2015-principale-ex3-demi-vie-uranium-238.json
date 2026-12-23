@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2015 principale · Physique, exercice 3 ⭐⭐ : document sur la demi-vie et l'activité de l'uranium 238",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Texte « La demi-vie d'un radioélément » (La Recherche, 2009) : la période de l'uranium 238 est d'environ 4,5 milliards d'années. Si l'on suivait un échantillon pendant 100 ans, quelle fraction de ses noyaux d'uranium 238 se serait désintégrée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 2,2 × 10⁻⁸"
+        },
+        {
+          "id": "b",
+          "text": "Environ 1,5 × 10⁻⁸"
+        },
+        {
+          "id": "c",
+          "text": "Environ 1,1 × 10⁻⁸"
+        },
+        {
+          "id": "d",
+          "text": "Environ 1,5 × 10⁻⁶"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fraction désintégrée vaut 1 − e^(−λt), voisine de λt quand λt est très petit : λt = 0,693 × 100/(4,5 × 10⁹) = 1,5 × 10⁻⁸ ✓. L'activité ne baisse donc pas de façon mesurable à l'échelle d'une vie : la période ne peut pas être lue sur une courbe de décroissance. 2,2 × 10⁻⁸ est t/T, sans ln 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Texte « La demi-vie d'un radioélément » (La Recherche, 2009) : « L'activité de l'échantillon, c'est-à-dire le nombre de désintégrations qui s'y produisent par seconde ». Si N est le nombre de noyaux radioactifs présents à l'instant t, quelle expression traduit cette définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = dN/dt"
+        },
+        {
+          "id": "b",
+          "text": "A = N/t"
+        },
+        {
+          "id": "c",
+          "text": "A = −N × dt"
+        },
+        {
+          "id": "d",
+          "text": "A = −dN/dt"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pendant la durée dt, N varie de dN, négatif : le nombre de noyaux désintégrés est −dN. Par unité de temps, A = −dN/dt, grandeur positive ✓. N/t est le nombre de noyaux présents divisé par la date, sans rapport avec les désintégrations.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Texte « La demi-vie d'un radioélément » (La Recherche, 2009) : « l'activité A […] est inversement proportionnelle à la demi-vie T » et « proportionnelle au nombre N d'atomes ». Quel enchaînement établit que A ≈ 0,69·N/T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = λ·N, avec λ = ln 2/T"
+        },
+        {
+          "id": "b",
+          "text": "A = λ·N, avec λ = T/ln 2"
+        },
+        {
+          "id": "c",
+          "text": "A = N/λ, avec λ = ln 2/T"
+        },
+        {
+          "id": "d",
+          "text": "A = N/T, avec T = 1/ln 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La loi de décroissance N = N₀e^(−λt) donne A = −dN/dt = λN. La période vérifie N(T) = N₀/2, soit λ = ln 2/T. Donc A = N·ln 2/T ≈ 0,69·N/T ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Texte « La demi-vie d'un radioélément » (La Recherche, 2009) : « un gramme d'uranium 238 pur, contenant 2,53·10²¹ atomes, produit 12400 désintégrations par seconde ». Quelle constante radioactive λ se déduit de cette mesure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ ≈ 3,4 × 10⁻¹⁸ s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "λ ≈ 2,0 × 10¹⁷ s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "λ ≈ 4,9 × 10⁻¹⁸ s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "λ ≈ 1,5 × 10⁻¹⁰ s⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A = λN, donc λ = A/N = 12400/(2,53 × 10²¹) = 4,9 × 10⁻¹⁸ s⁻¹ ✓. On en tire T = ln 2/λ = 1,41 × 10¹⁷ s, soit environ 4,5 × 10⁹ ans (1 an = 31,536 × 10⁶ s), comme l'annonce le texte. 2,0 × 10¹⁷ est le rapport inverse N/A ; 1,5 × 10⁻¹⁰ serait exprimée par an.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Texte « La demi-vie d'un radioélément » (La Recherche, 2009) : la mesure de l'activité d'un échantillon donne accès à la période par A ≈ 0,69·N/T, avec N le nombre d'atomes d'uranium 238. Si l'échantillon contient en plus une impureté radioactive que l'appareil détecte aussi, comment la période calculée sera-t-elle faussée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trop longue, car A est surestimée"
+        },
+        {
+          "id": "b",
+          "text": "Trop courte, car A est surestimée"
+        },
+        {
+          "id": "c",
+          "text": "Trop courte, car A est sous-estimée"
+        },
+        {
+          "id": "d",
+          "text": "Trop longue, car A est sous-estimée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'impureté ajoute ses désintégrations à celles de l'uranium : l'activité attribuée à l'uranium est trop grande. Comme T = 0,69·N/A, la période calculée est alors trop petite ✓. D'où la nécessité, soulignée par le texte, d'un échantillon pur et d'un appareil sélectif.",
+      "difficulty": 2
+    }
+  ]
+}
