@@ -166,7 +166,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 16 % | 5/13 | — pas d'examen national | compléter la fiche ; écrire 8 chapitre(s) |
+| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 82 % (2026-12-23 : les 13 chapitres sont transcrits et relus R-7 ; le reste est le théâtre des autres sections) | 5/13 | — pas d'examen national | écrire 8 chapitre(s) |
 | anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
@@ -200,7 +200,7 @@ Lecture des colonnes :
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ⏳ 22 sujets d'algorithmique 2009-2019 transcrits · 19 missions sur 84 (chapitres 01a, 02, 05a, 07a), fusionnées, publication en production à faire | missions d'examen des chapitres 01b, 03, 04, 05b et 06 ; épreuve Bases de données sans mission (matière sans fiche) ; aucune étiquette d'erreur d'informatique au registre |
-| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ⏳ 31 sujets 2009-2024 transcrits · 10 missions sur 124 | missions d'examen des chapitres restants (registre `web-bac-eco-gestion-mathematiques/gisement.json`) |
+| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ⏳ 31 sujets 2009-2024 transcrits · 22 missions sur 124 | missions d'examen des chapitres restants (registre `web-bac-eco-gestion-mathematiques/gisement.json`) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | en cours : 30 sujets 2009-2023 transcrits · 19 missions sur 121 | missions d'examen restantes ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
