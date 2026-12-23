@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 4 ⭐⭐ : suite à coefficients faisant intervenir e, sens de variation et suite auxiliaire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nQuelles sont les valeurs exactes de u₁ et u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ = 3e/2 et u₂ = 3e/4"
+        },
+        {
+          "id": "b",
+          "text": "u₁ = 3e et u₂ = 4e"
+        },
+        {
+          "id": "c",
+          "text": "u₁ = 3e/2 et u₂ = 5e/4"
+        },
+        {
+          "id": "d",
+          "text": "u₁ = 2e et u₂ = 3e/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u₁ = (2e + e)/2 = 3e/2, puis u₂ = (3e/2 + e)/2 = 5e/4 ✓. Oublier le terme e dans le second calcul donne 3e/4, ne pas diviser par 2 donne 3e et 4e, et prendre u₀ pour u₁ décale les rangs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn veut prouver par récurrence que uₙ > e. Quelle rédaction de l'hérédité convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si uₙ > e, alors uₙ + e > 2e, donc uₙ₊₁ = (uₙ + e)/2 > e"
+        },
+        {
+          "id": "b",
+          "text": "Si uₙ > e, alors uₙ + e > e, donc uₙ₊₁ = (uₙ + e)/2 > e"
+        },
+        {
+          "id": "c",
+          "text": "Si uₙ > e, alors uₙ + e > 2e, donc uₙ₊₁ = (uₙ + e)/2 > 2e"
+        },
+        {
+          "id": "d",
+          "text": "Si uₙ₊₁ > e, alors uₙ + e > 2e, donc uₙ > e à tous les rangs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De uₙ > e on tire uₙ + e > 2e, puis en divisant par 2 : uₙ₊₁ > e ✓ ; avec u₀ = 2e > e, la récurrence conclut. Obtenir seulement uₙ + e > e ne permet pas de dépasser e après division par 2 ; diviser 2e par 2 donne e et non 2e ; partir de uₙ₊₁ suppose le résultat.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet que uₙ > e. Quelle égalité permet d'étudier le sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (uₙ − e)/2"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (e − uₙ)/2"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = −uₙ/2"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = e/2 − uₙ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = (uₙ + e − 2uₙ)/2 = (e − uₙ)/2, négatif puisque uₙ > e : la suite est décroissante ✓. Il faut réduire uₙ au même dénominateur et garder le terme e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn pose vₙ = uₙ − e. Quelle affirmation est correcte pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = 2e × (1/2)ⁿ et uₙ = 2e × (1/2)ⁿ + e"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = e × (1/2)ⁿ et uₙ = e × (1/2)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = 2e × (1/2)ⁿ et uₙ = 2e × (1/2)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = e × (1/2)ⁿ et uₙ = e × (1/2)ⁿ + e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = (uₙ + e)/2 − e = (uₙ − e)/2 = vₙ/2 : (vₙ) est géométrique de raison 1/2, de premier terme v₀ = 2e − e = e. Donc vₙ = e × (1/2)ⁿ et uₙ = vₙ + e ✓. Le premier terme de (vₙ) n'est pas u₀, et revenir à uₙ demande d'ajouter e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet qu'elle converge. Quelle est sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e/2"
+        },
+        {
+          "id": "c",
+          "text": "e"
+        },
+        {
+          "id": "d",
+          "text": "2e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La limite ℓ vérifie ℓ = (ℓ + e)/2, soit 2ℓ = ℓ + e et ℓ = e ✓. La limite 0 oublie le terme e ; e/2 ne garde que le terme e/2 sans ℓ ; 2e est le premier terme.",
+      "difficulty": 2
+    }
+  ]
+}
