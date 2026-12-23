@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 1 ⭐⭐ : suite définie par une courbe, suite de la forme exponentielle d'une suite arithmétique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Pour tout entier naturel n, on pose\nuₙ = 2n + 3 et vₙ = e^(uₙ).\nQuelle est la limite de la suite (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e³"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "e⁵"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand n tend vers +∞, l'exposant 2n + 3 tend vers +∞, et eˣ tend vers +∞ quand x tend vers +∞. Par composition, vₙ = e^(2n + 3) tend vers +∞ ✓. Les valeurs e³ = v₀ et e⁵ = v₁ sont des termes de la suite, pas sa limite ; eˣ ne tend vers 0 que lorsque x tend vers −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose\nuₙ = 2n + 3 et vₙ = e^(uₙ).\nQuel est le sens de variation de (vₙ), avec quelle justification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constante, car la différence uₙ₊₁ − uₙ est la même à chaque rang"
+        },
+        {
+          "id": "b",
+          "text": "Croissante, car la différence vₙ₊₁ − vₙ est égale à e², positive"
+        },
+        {
+          "id": "c",
+          "text": "Croissante, car (uₙ) croît et l'exponentielle est croissante"
+        },
+        {
+          "id": "d",
+          "text": "Non monotone, car l'exposant 2n + 3 ne prend que des valeurs impaires"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La suite (uₙ) est arithmétique de raison 2, donc uₙ₊₁ > uₙ. La fonction exponentielle étant strictement croissante, e^(uₙ₊₁) > e^(uₙ), soit vₙ₊₁ > vₙ ✓. La différence e^(2n + 5) − e^(2n + 3) n'est pas e² : une différence d'exponentielles n'est pas l'exponentielle de la différence. Une différence constante pour (uₙ) ne rend pas (vₙ) constante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Question à choix multiple du sujet. Pour tout entier naturel n, on pose uₙ = 2n + 3. La suite (vₙ) définie par vₙ = e^(uₙ) :",
+      "options": [
+        {
+          "id": "a",
+          "text": "est géométrique"
+        },
+        {
+          "id": "b",
+          "text": "est arithmétique"
+        },
+        {
+          "id": "c",
+          "text": "n'est ni arithmétique ni géométrique"
+        },
+        {
+          "id": "d",
+          "text": "est à la fois arithmétique et géométrique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On calcule le quotient : vₙ₊₁/vₙ = e^(2n + 5)/e^(2n + 3) = e², qui ne dépend pas de n. La suite (vₙ) est donc géométrique de raison e² et de premier terme v₀ = e³ ✓. Elle n'est pas arithmétique, car vₙ₊₁ − vₙ = (e² − 1) × e^(2n + 3) change avec n : la nature arithmétique de (uₙ) ne passe pas à (vₙ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Question à choix multiple du sujet. La courbe ci-dessous représente une fonction f définie sur les réels strictement positifs. La suite (uₙ) est définie par\nu₀ = 1 et uₙ₊₁ = f(uₙ).\n<svg viewBox=\"0 0 340 230\"><title>Courbe de f, positive sur les abscisses strictement positives, sur un quadrillage de pas 1 ; elle passe par les points (1 ; 2) et (2 ; 1)</title><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"300\" y1=\"30\" x2=\"300\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"210\" x2=\"300\" y2=\"210\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"90\" x2=\"300\" y2=\"90\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><line x1=\"50\" y1=\"180\" x2=\"325\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">1</text><text x=\"150\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">2</text><text x=\"200\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">3</text><text x=\"250\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">4</text><text x=\"300\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\">5</text><text x=\"44\" y=\"214\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">−1</text><text x=\"44\" y=\"154\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">1</text><text x=\"44\" y=\"124\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">2</text><text x=\"44\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">3</text><text x=\"44\" y=\"64\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">4</text><text x=\"44\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">5</text><text x=\"44\" y=\"194\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\">0</text><polyline points=\"70.0,30.0 75.0,60.0 80.0,80.0 85.0,94.3 90.0,105.0 95.0,113.3 100.0,120.0 105.0,125.5 110.0,130.0 115.0,133.8 120.0,137.1 125.0,140.0 130.0,142.5 135.0,144.7 140.0,146.7 145.0,148.4 150.0,150.0 155.0,151.4 160.0,152.7 165.0,153.9 170.0,155.0 175.0,156.0 180.0,156.9 185.0,157.8 190.0,158.6 195.0,159.3 200.0,160.0 205.0,160.6 210.0,161.2 215.0,161.8 220.0,162.4 225.0,162.9 230.0,163.3 235.0,163.8 240.0,164.2 245.0,164.6 250.0,165.0 255.0,165.4 260.0,165.7 265.0,166.0 270.0,166.4 275.0,166.7 280.0,167.0 285.0,167.2 290.0,167.5 295.0,167.8 300.0,168.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"120\" r=\"3.5\" fill=\"#0f6e56\"/><circle cx=\"150\" cy=\"150\" r=\"3.5\" fill=\"#0f6e56\"/></svg>\nLa suite (uₙ) est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "décroissante"
+        },
+        {
+          "id": "b",
+          "text": "croissante"
+        },
+        {
+          "id": "c",
+          "text": "à la fois croissante et décroissante"
+        },
+        {
+          "id": "d",
+          "text": "ni croissante ni décroissante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On lit sur la courbe u₁ = f(1) = 2, puis u₂ = f(2) = 1. On a donc u₁ > u₀ puis u₂ < u₁ : la suite monte puis redescend, elle n'est ni croissante ni décroissante ✓. Que la fonction f soit décroissante ne veut pas dire que la suite l'est : la variation de f compare les images de deux réels, pas directement deux termes consécutifs de la suite.",
+      "difficulty": 2
+    }
+  ]
+}

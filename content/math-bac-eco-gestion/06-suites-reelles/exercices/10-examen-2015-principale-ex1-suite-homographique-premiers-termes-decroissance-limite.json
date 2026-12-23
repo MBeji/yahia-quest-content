@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2015 · session principale · Exercice 1 ⭐⭐ : suite récurrente rationnelle, positivité, sens de variation et limite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nQuelles sont les valeurs de u₁ et u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ = 3 et u₂ = 3/7"
+        },
+        {
+          "id": "b",
+          "text": "u₁ = 1/3 et u₂ = 1/9"
+        },
+        {
+          "id": "c",
+          "text": "u₁ = 3 et u₂ = 7/3"
+        },
+        {
+          "id": "d",
+          "text": "u₁ = 1/3 et u₂ = 1/5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u₁ = u₀/(1 + 2u₀) = 1/3. Puis u₂ = u₁/(1 + 2u₁) = (1/3)/(5/3) = 1/5 ✓. Le dénominateur de u₂ se calcule avec u₁, et non avec u₀ ; inverser le quotient donne des termes plus grands que 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut prouver par récurrence que uₙ > 0, où\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nUn élève écrit seulement : « Si uₙ > 0, alors uₙ et 1 + 2uₙ sont positifs, donc uₙ₊₁ > 0. » Que manque-t-il à sa preuve ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vérification que u₁ est strictement positif"
+        },
+        {
+          "id": "b",
+          "text": "La vérification que u₀ = 1 est strictement positif"
+        },
+        {
+          "id": "c",
+          "text": "La vérification que 1 + 2uₙ ne s'annule pour aucun entier n"
+        },
+        {
+          "id": "d",
+          "text": "La vérification que la suite converge vers 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La rédaction donne l'hérédité ; une récurrence exige aussi l'initialisation u₀ = 1 > 0 ✓. Sans elle, la propriété pourrait être héréditaire sans être vraie au départ. La positivité de 1 + 2uₙ est déjà dans la rédaction, et la limite ne sert pas ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nOn admet que uₙ > 0. Quelle est la valeur de uₙ₊₁ − uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2uₙ²/(1 + 2uₙ)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "b",
+          "text": "−2uₙ²/(1 + 2uₙ)"
+        },
+        {
+          "id": "c",
+          "text": "−2uₙ²/(1 − 2uₙ)"
+        },
+        {
+          "id": "d",
+          "text": "2uₙ/(1 + 2uₙ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = (uₙ − uₙ(1 + 2uₙ))/(1 + 2uₙ) = −2uₙ²/(1 + 2uₙ) ✓. Le signe moins porte sur tout le produit uₙ(1 + 2uₙ) = uₙ + 2uₙ². La différence est négative puisque uₙ > 0 : elle annonce une suite décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nOn admet qu'elle est décroissante et que uₙ > 0. Un élève écrit : « Elle est minorée par 0, donc sa limite ℓ vaut 0. » Que penser de cet argument ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est insuffisant : la suite converge, mais uₙ > 0 assure seulement ℓ ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "Il est juste : toute suite décroissante et minorée par m a pour limite m"
+        },
+        {
+          "id": "c",
+          "text": "Il est faux : une suite décroissante n'a jamais de limite finie"
+        },
+        {
+          "id": "d",
+          "text": "Il est faux : si uₙ > 0 pour tout n, la limite est strictement positive elle aussi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une suite décroissante et minorée converge ✓. En passant à la limite dans uₙ > 0, on obtient ℓ ≥ 0, sans plus : un minorant n'est pas forcément la limite, et l'inégalité stricte devient large. Il faut un autre calcul pour trouver ℓ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nOn admet qu'elle converge vers un réel ℓ tel que ℓ = ℓ/(1 + 2ℓ). Quelle est la valeur de ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = −1"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 1/2"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 0"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On multiplie par 1 + 2ℓ : ℓ(1 + 2ℓ) = ℓ, soit 2ℓ² = 0, donc ℓ = 0 ✓. Les valeurs −1 et 1/2 ne vérifient pas l'équation de départ. La valeur 1 est le premier terme de la suite, pas sa limite.",
+      "difficulty": 2
+    }
+  ]
+}

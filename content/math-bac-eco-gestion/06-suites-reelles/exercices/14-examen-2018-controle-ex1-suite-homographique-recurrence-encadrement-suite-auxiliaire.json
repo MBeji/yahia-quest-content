@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 1 ⭐⭐ : encadrement par récurrence, convergence et suite auxiliaire géométrique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn pose g(x) = 4x/(1 + x), fonction strictement croissante sur [1 ; 3]. Quel encadrement obtient-on en appliquant g à 1 ≤ uₙ < 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ≤ uₙ₊₁ < 3"
+        },
+        {
+          "id": "b",
+          "text": "5 ≤ uₙ₊₁ < 15"
+        },
+        {
+          "id": "c",
+          "text": "1/3 < uₙ₊₁ ≤ 1/2"
+        },
+        {
+          "id": "d",
+          "text": "4 ≤ uₙ₊₁ < 12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fonction g étant croissante, 1 ≤ uₙ < 3 donne g(1) ≤ g(uₙ) < g(3), soit 2 ≤ uₙ₊₁ < 3, donc 1 ≤ uₙ₊₁ < 3 ✓. Avec u₀ = 1, la récurrence est complète. g(1) = 4/2 = 2 et g(3) = 12/4 = 3. Lire 4x/1 + x donne 5 et 15, inverser le quotient donne 1/2 et 1/3, et multiplier les bornes par 4 oublie le dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn admet que 1 ≤ uₙ < 3 et que\nuₙ₊₁ − uₙ = uₙ(3 − uₙ)/(1 + uₙ).\nQuelle conclusion est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Décroissante, donc convergente puisqu'elle est minorée par 1"
+        },
+        {
+          "id": "b",
+          "text": "Croissante, donc convergente puisqu'elle est minorée par 1"
+        },
+        {
+          "id": "c",
+          "text": "Croissante, donc convergente puisqu'elle est majorée par 3"
+        },
+        {
+          "id": "d",
+          "text": "Décroissante, donc convergente puisqu'elle est majorée par 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme 1 ≤ uₙ < 3, les facteurs uₙ, 3 − uₙ et 1 + uₙ sont positifs : uₙ₊₁ − uₙ > 0, la suite est croissante. Croissante et majorée par 3, elle converge ✓. Pour une suite croissante, la minoration ne sert à rien ; pour une suite décroissante, c'est la majoration qui serait inutile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn pose vₙ = (3 − uₙ)/uₙ. Quel calcul montre correctement que uₙ = 3/(1 + vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + vₙ = (4 − uₙ)/uₙ, donc 3/(1 + vₙ) = 3uₙ/(4 − uₙ) = uₙ"
+        },
+        {
+          "id": "b",
+          "text": "1 + vₙ = (3 + uₙ)/uₙ, donc 3/(1 + vₙ) = 3uₙ/(3 + uₙ) = uₙ"
+        },
+        {
+          "id": "c",
+          "text": "1 + vₙ = 3 − uₙ/uₙ = 2, donc 3/(1 + vₙ) = 3/2 = uₙ"
+        },
+        {
+          "id": "d",
+          "text": "1 + vₙ = 3/uₙ, donc 3/(1 + vₙ) = 3 × uₙ/3 = uₙ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "1 + vₙ = uₙ/uₙ + (3 − uₙ)/uₙ = 3/uₙ, donc 3/(1 + vₙ) = uₙ ✓. Pour ajouter 1 à un quotient, on écrit 1 = uₙ/uₙ : ajouter 1 au seul numérateur est faux, et on ne simplifie pas un terme de la différence 3 − uₙ avec le dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn pose vₙ = (3 − uₙ)/uₙ, et on rappelle que uₙ = 3/(1 + vₙ). La suite (vₙ) est géométrique. Quelle est sa raison, et quelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raison 1/4 et limite 0"
+        },
+        {
+          "id": "b",
+          "text": "Raison 1/4 et limite 3"
+        },
+        {
+          "id": "c",
+          "text": "Raison 4 et limite 0"
+        },
+        {
+          "id": "d",
+          "text": "Raison 4 et limite 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "vₙ₊₁ = (3 − uₙ₊₁)/uₙ₊₁ = ((3 − uₙ)/(1 + uₙ)) × ((1 + uₙ)/(4uₙ)) = vₙ/4. La raison est 1/4, donc vₙ tend vers 0 et uₙ = 3/(1 + vₙ) tend vers 3 ✓. La limite 0 est celle de (vₙ), et une raison 4 inverse le quotient.",
+      "difficulty": 2
+    }
+  ]
+}

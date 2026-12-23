@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2014 principale · Exercice 2 ⭐⭐⭐ : Le rang d'entrée dans le cycle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La suite U part d'un entier U₀ (3 ≤ U₀ < 40). Si le terme précédent u est pair, le suivant est u div 2 ; sinon c'est 3 × u + 1. Elle finit dans le cycle 4, 2, 1.\nAvec U₀ = 7, quel est le terme U₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "34"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "7 est impair : U₁ = 22. 22 est pair : U₂ = 11. 11 est impair : U₃ = 3 × 11 + 1 = 34 ✓. L'erreur typique est de lire U₂ ou de passer au terme suivant, 17, qui est U₄.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U part d'un entier U₀ (3 ≤ U₀ < 40). Si le terme précédent u est pair, le suivant est u div 2 ; sinon c'est 3 × u + 1. Elle finit dans le cycle 4, 2, 1.\nConvention du sujet : U₀ est le 1er terme. Le rang est la position du premier 4 qui ouvre le cycle. Par exemple, pour U₀ = 3 (3, 10, 5, 16, 8, 4), le rang est 6.\nQuel est le rang pour U₀ = 13 ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Les termes sont 13, 40, 20, 10, 5, 16, 8, 4. Le 4 est le 8e terme : rang = 8 ✓. L'erreur typique est de répondre 7, car on compte les étapes de calcul au lieu des termes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U part d'un entier U₀ (3 ≤ U₀ < 40). Si le terme précédent u est pair, le suivant est u div 2 ; sinon c'est 3 × u + 1. Elle finit dans le cycle 4, 2, 1.\nConvention du sujet : U₀ est le 1er terme. Le rang est la position du premier 4 qui ouvre le cycle. Par exemple, pour U₀ = 3 (3, 10, 5, 16, 8, 4), le rang est 6.\nRang(u) donne le rang pour un premier terme u. Quel cas particulier convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si u = 4 Alors Rang ← 0"
+        },
+        {
+          "id": "b",
+          "text": "Si u = 1 Alors Rang ← 1"
+        },
+        {
+          "id": "c",
+          "text": "Si u = 4 Alors Rang ← u"
+        },
+        {
+          "id": "d",
+          "text": "Si u = 4 Alors Rang ← 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand u vaut 4, on est au début du cycle et ce terme est le 1er : Rang ← 1 ✓. Avec 0, tous les rangs perdent 1. Attendre u = 1 compte deux termes de trop, car le cycle commence à 4. Rendre u ajoute 4 au lieu de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U part d'un entier U₀ (3 ≤ U₀ < 40). Si le terme précédent u est pair, le suivant est u div 2 ; sinon c'est 3 × u + 1. Elle finit dans le cycle 4, 2, 1.\nConvention du sujet : U₀ est le 1er terme. Le rang est la position du premier 4 qui ouvre le cycle. Par exemple, pour U₀ = 3 (3, 10, 5, 16, 8, 4), le rang est 6.\nDans la fonction récursive Rang(u), le cas d'arrêt est déjà écrit. Quelle suite « Sinon … » traite correctement les autres cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si u mod 2 = 0 Alors Rang ← Rang(u div 2) Sinon Rang ← Rang(3 × u + 1)"
+        },
+        {
+          "id": "b",
+          "text": "Si u mod 2 = 0 Alors Rang ← 1 + Rang(3 × u + 1) Sinon Rang ← 1 + Rang(u div 2)"
+        },
+        {
+          "id": "c",
+          "text": "Si u mod 2 = 0 Alors Rang ← 1 + Rang(u div 2) Sinon Rang ← 1 + Rang(3 × u + 1)"
+        },
+        {
+          "id": "d",
+          "text": "Si u mod 2 = 0 Alors Rang ← 1 + Rang(u div 2) Sinon Rang ← 1 + Rang(3 × u)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque appel ajoute 1 pour le terme courant, puis continue avec le terme suivant : u div 2 si u est pair, 3 × u + 1 sinon ✓. Sans « 1 + », le nombre de termes n'est pas compté. Échanger les deux règles ou oublier « + 1 » change la suite et l'arrêt n'est plus garanti.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La suite U part d'un entier U₀ (3 ≤ U₀ < 40). Si le terme précédent u est pair, le suivant est u div 2 ; sinon c'est 3 × u + 1. Elle finit dans le cycle 4, 2, 1.\nConvention du sujet : U₀ est le 1er terme. Le rang est la position du premier 4 qui ouvre le cycle. Par exemple, pour U₀ = 3 (3, 10, 5, 16, 8, 4), le rang est 6.\nParmi ces valeurs de U₀, lesquelles ont un rang inférieur ou égal à 5 ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        },
+        {
+          "id": "e",
+          "text": "8"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "10, 5, 16, 8, 4 : rang 5. 32, 16, 8, 4 : rang 4. 8, 4 : rang 2 ✓. Pour 6 (6, 3, 10, 5, 16, 8, 4) le rang est 7, pour 12 il est 8. L'erreur typique est de croire qu'un petit U₀ donne forcément un petit rang.",
+      "difficulty": 3
+    }
+  ]
+}
