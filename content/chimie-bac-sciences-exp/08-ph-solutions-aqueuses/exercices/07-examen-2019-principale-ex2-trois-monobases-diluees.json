@@ -1,0 +1,141 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 2 ⭐⭐⭐ : trois monobases diluées cinq fois",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Une monobase faible, faiblement ionisée, de concentration C, a un taux d'avancement final τ_f ; les ions de l'eau sont négligés. Quelle expression de sa constante de basicité K_b obtient-on, en fonction du pH de la solution, de pKₑ et de C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K_b = 10^(pH − pKₑ) / C"
+        },
+        {
+          "id": "b",
+          "text": "K_b = 10^(2(pH − pKₑ)) × C"
+        },
+        {
+          "id": "c",
+          "text": "K_b = 10^(2(pH − pKₑ)) / C"
+        },
+        {
+          "id": "d",
+          "text": "K_b = 10^(−2 pH) / C",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "τ_f = [OH⁻]/C = 10^(pH − pKₑ)/C. Pour une base faiblement ionisée, K_b = τ_f²·C, donc K_b = [OH⁻]²/C = 10^(2(pH − pKₑ))/C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), trois solutions de même concentration C₀ contiennent les monobases B₁, B₂, B₃ ; on les dilue 5 fois. Leurs pH passent de 10,95 à 10,60 pour (S₁), de 12,70 à 12,00 pour (S₂) et de 10,10 à 9,75 pour (S₃). Quelle monobase est forte, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₂ : son pH avant dilution est le plus élevé des trois"
+        },
+        {
+          "id": "b",
+          "text": "B₂ : 10^(12,70 − 12,00) ≈ 5, qui est le facteur de dilution"
+        },
+        {
+          "id": "c",
+          "text": "B₁ et B₃ : leur pH est celui qui varie le moins à la dilution"
+        },
+        {
+          "id": "d",
+          "text": "B₂ : son pH diminue quand on dilue la solution cinq fois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour une monobase forte, pH = pKₑ + log C : diluée n fois, son pH baisse de log n, soit n = 10^(pH − pH′). Seule (S₂) vérifie 10^0,70 ≈ 5. Un pH élevé ou qui baisse ne suffit pas à conclure.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution de monobase B₂ de concentration C₀ a un pH de 12,70 ; diluée 5 fois, elle a un pH de 12,00. Calculer C₀, en 10⁻² mol·L⁻¹, au dixième près.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.1
+      },
+      "explanation": "La baisse de pH, 0,70 = log 5, montre que B₂ est forte : pH = pKₑ + log C₀. Donc C₀ = 10^(12,70 − 14) = 10^(−1,30) = 5,0·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), trois solutions de même concentration C₀ contiennent les monobases B₁, B₂, B₃ ; on les dilue 5 fois. Leurs pH passent de 10,95 à 10,60 pour (S₁), de 12,70 à 12,00 pour (S₂) et de 10,10 à 9,75 pour (S₃). Que montrent les mesures sur les monobases B₁ et B₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont fortes : leur pH baisse quand on dilue les solutions"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont faibles et faiblement ionisées : leur pH baisse de ½ log 5"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont faibles : leur pH baisse davantage que celui d'une base forte"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont fortes : leur pH reste inférieur à pKₑ avant comme après"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "10,95 − 10,60 = 10,10 − 9,75 = 0,35, soit la moitié de log 5 ≈ 0,70. C'est la signature d'une base faible faiblement ionisée, dont le pH vaut ½ (pKₑ + pKₐ + log C), aussi bien avant qu'après la dilution.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), trois solutions de même concentration C₀ contiennent les monobases B₁, B₂, B₃ ; on les dilue 5 fois. Leurs pH passent de 10,95 à 10,60 pour (S₁), de 12,70 à 12,00 pour (S₂) et de 10,10 à 9,75 pour (S₃). Que valent les constantes de basicité K_b1 et K_b3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K_b1 ≈ 7,9·10⁻⁷ et K_b3 ≈ 1,6·10⁻⁸"
+        },
+        {
+          "id": "b",
+          "text": "K_b1 ≈ 4,0·10⁻⁸ et K_b3 ≈ 7,9·10⁻¹⁰"
+        },
+        {
+          "id": "c",
+          "text": "K_b1 ≈ 1,6·10⁻⁵ et K_b3 ≈ 3,2·10⁻⁷"
+        },
+        {
+          "id": "d",
+          "text": "K_b1 ≈ 3,2·10⁻⁶ et K_b3 ≈ 6,3·10⁻⁸"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La base forte B₂ donne C₀ = 10^(−1,30) mol·L⁻¹. Puis K_b = [OH⁻]²/C₀ avec les pH avant dilution : K_b1 = (10^(−3,05))² / C₀ ≈ 1,6·10⁻⁵ et K_b3 = (10^(−3,90))² / C₀ ≈ 3,2·10⁻⁷.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, deux solutions de même concentration contiennent les monobases B₁ et B₃ : leurs pH sont 10,95 et 10,10. Après dilution 5 fois, ils deviennent 10,60 et 9,75. Quelle base est la plus forte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ : à concentration égale, son pH est le plus élevé"
+        },
+        {
+          "id": "b",
+          "text": "B₃ : à concentration égale, son pH est le plus faible"
+        },
+        {
+          "id": "c",
+          "text": "Elles ont la même force : leur pH baisse de la même valeur"
+        },
+        {
+          "id": "d",
+          "text": "Elles ont la même force : leur concentration est la même"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À concentration égale, la base la plus forte réagit davantage avec l'eau : elle donne plus d'ions OH⁻, donc le pH le plus élevé. La même baisse de pH à la dilution montre seulement que les deux bases se comportent de la même façon quand on les dilue.",
+      "difficulty": 2
+    }
+  ]
+}
