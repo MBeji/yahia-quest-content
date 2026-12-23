@@ -1,0 +1,91 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 2 ⭐⭐ : déterminant, matrice inverse et coûts horaires de trois postes de travail",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Soit A = (4 5 7 ; 3 3 5 ; 6 5 9). Que vaut dét(A), et que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) = 62, donc A est inversible"
+        },
+        {
+          "id": "b",
+          "text": "dét(A) = 244, donc A est inversible"
+        },
+        {
+          "id": "c",
+          "text": "dét(A) = 2, donc A est inversible"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) = 0, donc A n'est pas inversible"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par la première colonne : 4 × (3 × 9 − 5 × 5) − 3 × (5 × 9 − 7 × 5) + 6 × (5 × 5 − 7 × 3) = 8 − 30 + 24 = 2. Il n'est pas nul : A est inversible. Additionner les trois termes sans alterner les signes donne 62.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit A = (4 5 7 ; 3 3 5 ; 6 5 9) et B = (2 −10 4 ; 3 −6 1 ; −3 10 −3). Calculer A × B, puis donner le coefficient de la ligne 1 et de la colonne 2 de A⁻¹.",
+      "answerKey": {
+        "value": -5
+      },
+      "explanation": "A × B = 2I₃, donc A⁻¹ = (1/2) × B. Le coefficient de B en ligne 1, colonne 2 est −10, d'où −5 pour A⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un menuisier fabrique trois modèles d'argentières, qui passent par les postes p₁, p₂, p₃. Le modèle 1 demande 8 h, 10 h et 14 h ; le modèle 2 : 6 h, 6 h et 10 h ; le modèle 3 : 12 h, 10 h et 18 h. Leurs coûts de fabrication sont 500, 350 et 650 dinars. On note x, y, z les coûts horaires des postes p₁, p₂, p₃. Quelle équation traduit le coût du modèle 3, avant toute simplification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14x + 10y + 18z = 650"
+        },
+        {
+          "id": "b",
+          "text": "12x + 10y + 18z = 650"
+        },
+        {
+          "id": "c",
+          "text": "12x + 10y + 18z = 325"
+        },
+        {
+          "id": "d",
+          "text": "14x + 10y + 18z = 325"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le modèle 3 passe 12 h au poste p₁, 10 h au poste p₂ et 18 h au poste p₃, pour un coût de 650 dinars. Les nombres 14, 10 et 18 sont les heures du poste p₃ pour les trois modèles. En divisant toute l'équation par 2, on obtient 6x + 5y + 9z = 325.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un menuisier fabrique trois modèles d'argentières, qui passent par les postes p₁, p₂, p₃. Le modèle 1 demande 8 h, 10 h et 14 h ; le modèle 2 : 6 h, 6 h et 10 h ; le modèle 3 : 12 h, 10 h et 18 h. Leurs coûts de fabrication sont 500, 350 et 650 dinars. On note x, y, z les coûts horaires des postes p₁, p₂, p₃. Quels sont les coûts horaires (x ; y ; z), en dinars ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(25 ; 12,5 ; 12,5)"
+        },
+        {
+          "id": "b",
+          "text": "(12,5 ; 25 ; 12,5)"
+        },
+        {
+          "id": "c",
+          "text": "(50 ; 25 ; 25)"
+        },
+        {
+          "id": "d",
+          "text": "(12,5 ; 12,5 ; 25)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le triplet (25 ; 12,5 ; 12,5) redonne les trois coûts de fabrication ; pour le modèle 1 : 8 × 25 + 10 × 12,5 + 14 × 12,5 = 500. En divisant chaque équation par 2, on écrit A × X = V avec A = (4 5 7 ; 3 3 5 ; 6 5 9) et V = (250 ; 175 ; 325), puis X = A⁻¹ × V.",
+      "difficulty": 2
+    }
+  ]
+}

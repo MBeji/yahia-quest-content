@@ -67,7 +67,7 @@
         },
         {
           "id": "c",
-          "text": "Les stations émettent toutes exactement à la même fréquence porteuse"
+          "text": "Les stations émettent toutes exactement à la même fréquence"
         },
         {
           "id": "d",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'antenne capte en même temps les ondes de tous les émetteurs : le poste doit isoler la porteuse de la station voulue et atténuer les autres, ce qui est le rôle du circuit accordé et du filtre ✓. Le piège courant : penser que l'antenne choisit seule la station.",
+      "explanation": "L'antenne capte en même temps les ondes de tous les émetteurs : le poste doit isoler le signal de la station voulue et atténuer les autres, ce qui est le rôle du circuit accordé et du filtre ✓. Le piège courant : penser que l'antenne choisit seule la station.",
       "difficulty": 2
     },
     {
-      "prompt": "Document « Le filtrage ». Pour « capter une émission » parmi toutes celles qui occupent les ondes, quel filtre le récepteur utilise-t-il ?",
+      "prompt": "Document « Le filtrage ». Pour « capter une émission » parmi toutes celles qui occupent les ondes, il faut savoir que chaque station émet autour d'une haute fréquence qui lui est propre, sa porteuse. Quel filtre le récepteur utilise-t-il ?",
       "options": [
         {
           "id": "a",
@@ -99,31 +99,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Chaque station occupe une bande étroite autour de sa porteuse. Seul un passe-bande centré sur cette porteuse rejette à la fois les stations de fréquences plus basses et celles de fréquences plus hautes ✓. Le piège courant : filtrer les fréquences audibles avant la démodulation, alors que le signal reçu est encore en haute fréquence.",
+      "explanation": "Chaque station occupe une bande étroite autour de sa porteuse. Seul un passe-bande centré sur cette porteuse rejette à la fois les stations de fréquences plus basses et celles de fréquences plus hautes ✓. Le piège courant : filtrer les fréquences audibles alors que le signal reçu par l'antenne est en haute fréquence.",
       "difficulty": 2
     },
     {
-      "prompt": "Document « Le filtrage ». « Un poste de radio » doit isoler une station parmi toutes. Une station de porteuse 954 kHz transmet des sons jusqu'à 4,5 kHz en modulation d'amplitude (valeurs d'illustration). Quelle bande de fréquences son signal occupe-t-il ?",
+      "prompt": "Document « Le filtrage ». « Un poste de radio » doit isoler une station parmi toutes. Le signal d'une station occupe la bande de 949,5 kHz à 958,5 kHz (valeurs d'illustration). Quel facteur de qualité Q donner à un passe-bande RLC centré sur 954 kHz pour que sa bande passante soit juste celle-là ?",
       "options": [
         {
           "id": "a",
-          "text": "De 954,0 kHz à 958,5 kHz"
+          "text": "Q = 212"
         },
         {
           "id": "b",
-          "text": "De 949,5 kHz à 958,5 kHz"
+          "text": "Q = 106"
         },
         {
           "id": "c",
-          "text": "De 945 kHz à 963 kHz"
+          "text": "Q = 53"
         },
         {
           "id": "d",
-          "text": "De 0 kHz à 4,5 kHz"
+          "text": "Q ≈ 0,0094"
         }
       ],
       "correctOption": "b",
-      "explanation": "En modulation d'amplitude, le spectre comporte la porteuse et deux raies latérales à N_p − N et N_p + N : avec N jusqu'à 4,5 kHz, la bande va de 954 − 4,5 à 954 + 4,5, soit de 949,5 kHz à 958,5 kHz ✓. Le piège courant : croire que le signal modulé occupe encore les fréquences du son.",
+      "explanation": "La bande a pour largeur ΔN = 958,5 − 949,5 = 9 kHz. Pour un passe-bande RLC, ΔN = N₀/Q, donc Q = 954/9 = 106 ✓ : un filtre très sélectif. Le piège courant : prendre pour ΔN la demi-largeur, 4,5 kHz.",
       "difficulty": 2
     },
     {

@@ -76,7 +76,7 @@ A l'aide d'un générateur basse fréquence, on applique à l'entrée du quadrip
 
 [**Figures 5a et 5b** (« Fig.5a », « Fig.5b ») : deux écrans de 5 grands carreaux horizontaux (subdivisés) ; axe des temps au milieu. Un grand carreau = **0,5 ms** horizontalement et **2 V** verticalement. Deux sinusoïdes, 𝒞₁ et 𝒞₂ ; 𝒞₂ est en retard sur 𝒞₁.
 – 5a : période **2 ms** (4 carreaux) ; 𝒞₁ : amplitude **5 V** (2,5 carreaux), nulle et croissante à t = 0 ; 𝒞₂ : amplitude ≈ **3,6 V**, en retard d'environ 0,25 ms.
-– 5b : période ≈ **1,33 ms** (≈ 2,65 carreaux) ; 𝒞₁ : amplitude **5 V**, nulle et croissante à t = 0 ; 𝒞₂ : amplitude ≈ **2,8 V**, en retard d'environ 0,22 ms.]
+– 5b : période **1,25 ms** (2,5 carreaux ; deux périodes sur les 5 carreaux) ; 𝒞₁ : amplitude **5 V**, nulle et croissante à t = 0 ; 𝒞₂ : amplitude ≈ **2,8 V**, en retard d'environ 0,21 ms.]
 
 **1- a-** Justifier que la courbe **𝒞₁** correspond à **u_E(t)**.
   **b-** Déterminer les valeurs des fréquences **N₁** et **N₂** du générateur.
@@ -91,7 +91,7 @@ A l'aide d'un générateur basse fréquence, on applique à l'entrée du quadrip
 
 On considère le convertisseur numérique-analogique **(C.N.A.)** à **4 bits** schématisé par la figure **6**. L'amplificateur opérationnel, supposé idéal, est polarisé entre **± 15 V**. Un générateur de tension réglable impose une tension de référence **E_ref**.
 
-[**Figure 6** (« Fig.6 ») : à gauche, un registre vertical de quatre cases **a₀, a₁, a₂, a₃** (de haut en bas), chaque case commandant (trait pointillé) l'interrupteur de même rang **K₀, K₁, K₂, K₃**. Quatre branches parallèles, chacune : interrupteur K_j en série avec un résistor, de valeurs **8R** (K₀), **4R** (K₁), **2R** (K₂), **R** (K₃), courants **I₀, I₁, I₂, I₃** fléchés vers la droite. À gauche, les branches sont reliées à un générateur continu **E_ref** (flèche vers le bas) dont l'autre borne est à la masse. À droite, elles se rejoignent à l'entrée inverseuse (−) de l'amplificateur opérationnel. Résistor **R'** (courant **I** fléché vers la droite) entre l'entrée (−) et la sortie ; entrée non inverseuse (+) à la masse ; **u_S(t)** entre la sortie et la masse (flèche vers le haut).]
+[**Figure 6** (« Fig.6 ») : à gauche, un registre vertical de quatre cases **a₀, a₁, a₂, a₃** (de haut en bas), chaque case commandant (trait pointillé) l'interrupteur de même rang **K₀, K₁, K₂, K₃**. Quatre branches parallèles, chacune : interrupteur K_j en série avec un résistor, de valeurs **8R** (K₀), **4R** (K₁), **2R** (K₂), **R** (K₃), courants **I₀, I₁, I₂, I₃** fléchés vers la droite. À gauche, les branches sont reliées à un générateur continu **E_ref** (flèche vers le bas ; plaque courte, borne −, côté branches ; plaque longue, borne +, côté masse : le fil commun des branches est au potentiel −E_ref). À droite, elles se rejoignent à l'entrée inverseuse (−) de l'amplificateur opérationnel. Résistor **R'** (courant **I** fléché vers la droite) entre l'entrée (−) et la sortie ; entrée non inverseuse (+) à la masse ; **u_S(t)** entre la sortie et la masse (flèche vers le haut).]
 
 L'état de chaque interrupteur **K_j** du montage est commandé par la valeur **a_j** du bit correspondant, de sorte que pour **a_j = 0**, l'interrupteur **K_j** est ouvert et pour **a_j = 1**, l'interrupteur **K_j** est fermé.
 On note **I_j** l'intensité du courant relatif au bit **a_j**. Le mot binaire de l'entrée du convertisseur est **[N] = [a₃ a₂ a₁ a₀]**, avec **N = 2³a₃ + 2²a₂ + 2¹a₁ + 2⁰a₀** le nombre décimal qui lui correspond.

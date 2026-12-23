@@ -31,51 +31,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un filtre est formé d'un amplificateur opérationnel idéal, d'un résistor R₁ à l'entrée, et d'un résistor R₂ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son entrée reçoit u_E(t) = U_Em·sin(2πNt) et sa sortie délivre u_S(t) = U_Sm·sin(2πNt + φ). On montre que (R₁/R₂)·u_S + R₁C·du_S/dt = −u_E. Dans la construction de Fresnel en tensions maximales, V₁ est associé à (R₁/R₂)·u_S et V₂ à R₁C·du_S/dt. Que vaut le module de V₂, et comment est-il placé par rapport à V₁ ?",
+      "prompt": "Un filtre est formé d'un amplificateur opérationnel idéal, d'un résistor R₁ à l'entrée, et d'un résistor R₂ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son entrée reçoit u_E(t) = U_Em·sin(2πNt) et sa sortie délivre u_S(t) = U_Sm·sin(2πNt + φ). On montre que (R₁/R₂)·u_S + R₁C·du_S/dt = −u_E. Dans la construction de Fresnel en tensions maximales, V₁ est associé à (R₁/R₂)·u_S et V₂ à R₁C·du_S/dt. Pour quelle fréquence V₁ et V₂ ont-ils la même longueur, et comment u_S est-elle alors placée par rapport à −u_E ?",
       "options": [
         {
           "id": "a",
-          "text": "Module 2πN·R₁C·U_Sm, en retard de π/2 sur V₁"
+          "text": "N = 1/(2πR₂C) ; u_S en avance de π/4"
         },
         {
           "id": "b",
-          "text": "Module R₁C·U_Sm/(2πN), en avance de π/2 sur V₁"
+          "text": "N = 1/(2πR₁C) ; u_S en avance de π/4"
         },
         {
           "id": "c",
-          "text": "Module R₁C·U_Sm/(2πN), en retard de π/2 sur V₁"
+          "text": "N = 1/(2πR₁C) ; u_S en retard de π/4"
         },
         {
           "id": "d",
-          "text": "Module 2πN·R₁C·U_Sm, en avance de π/2 sur V₁"
+          "text": "N = 1/(2πR₂C) ; u_S en retard de π/4"
         }
       ],
       "correctOption": "d",
-      "explanation": "Dériver une grandeur sinusoïdale de pulsation ω = 2πN multiplie son amplitude par 2πN et avance sa phase de π/2 : V₂ a pour module 2πN·R₁C·U_Sm et il est en avance de π/2 sur V₁ ✓. La somme des deux vecteurs représente −u_E, de module U_Em. Le piège courant : appliquer à la dérivée les règles de l'intégrale.",
+      "explanation": "V₁ a pour longueur (R₁/R₂)·U_Sm ; V₂, en avance de π/2, a pour longueur 2πN·R₁C·U_Sm. Elles sont égales si 2πN·R₂C = 1. La somme V₁ + V₂, qui représente −u_E, est alors en avance de π/4 sur V₁ : u_S est en retard de π/4 sur −u_E ✓. Le piège courant : placer V₂ en retard, comme pour une intégrale.",
       "difficulty": 2
     },
     {
-      "prompt": "Un filtre est formé d'un amplificateur opérationnel idéal, d'un résistor R₁ à l'entrée, et d'un résistor R₂ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son entrée reçoit u_E(t) = U_Em·sin(2πNt) et sa sortie délivre u_S(t) = U_Sm·sin(2πNt + φ). Sa transmittance est T = T₀ / √(1 + (2πN·R₂C)²), avec T₀ = R₂/R₁. Quelle étude des basses et des hautes fréquences montre qu'il s'agit d'un filtre passe-bas ?",
+      "prompt": "Un filtre est formé d'un amplificateur opérationnel idéal, d'un résistor R₁ à l'entrée, et d'un résistor R₂ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son entrée reçoit u_E(t) = U_Em·sin(2πNt) et sa sortie délivre u_S(t) = U_Sm·sin(2πNt + φ). Sa transmittance est T = T₀ / √(1 + (2πN·R₂C)²), avec T₀ = R₂/R₁. Aux très hautes fréquences, 1 est négligeable devant (2πN·R₂C)². À quoi se réduit alors T, et que devient-elle quand N est multipliée par 10 ?",
       "options": [
         {
           "id": "a",
-          "text": "T tend vers R₂/R₁ aux basses fréquences et vers 0 aux hautes"
+          "text": "T ≈ 1/(2πN·R₁C) : elle est divisée par 10"
         },
         {
           "id": "b",
-          "text": "T tend vers 0 aux basses fréquences et vers R₂/R₁ aux hautes"
+          "text": "T ≈ 1/(2πN·R₁C) : elle est divisée par 100"
         },
         {
           "id": "c",
-          "text": "T tend vers R₁/R₂ aux basses fréquences et vers 0 aux hautes"
+          "text": "T ≈ 1/(2πN·R₂C) : elle est divisée par 10"
         },
         {
           "id": "d",
-          "text": "T tend vers 0 aux basses fréquences et vers R₁/R₂ aux hautes"
+          "text": "T ≈ 1/(2πN·R₂C) : elle est divisée par 100"
         }
       ],
       "correctOption": "a",
-      "explanation": "Quand N tend vers 0, le terme (2πN·R₂C)² disparaît et T tend vers T₀ = R₂/R₁ ; quand N devient très grande, le dénominateur devient très grand et T tend vers 0. Le filtre laisse passer les basses fréquences et atténue les hautes ✓. Le piège courant : raisonner sur le seul condensateur sans lire la formule.",
+      "explanation": "Le dénominateur se réduit à 2πN·R₂C, d'où T ≈ (R₂/R₁)/(2πN·R₂C) = 1/(2πN·R₁C) : R₂ se simplifie, et T, inversement proportionnelle à N, est divisée par 10 ✓. Elle tend vers 0 : le filtre atténue les hautes fréquences, c'est un passe-bas. Le piège courant : oublier la racine carrée et diviser T par 100.",
       "difficulty": 2
     },
     {
