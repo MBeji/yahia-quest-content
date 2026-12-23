@@ -1,0 +1,83 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Machine sportive ⭐⭐⭐ : vis du vérin et moteur d'oscillation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Machine d'activités sportives : un vérin électrique à vis-écrou incline le plateau.\nLa course maximale de la tige, 150 mm, correspond à 37,5 tours de la vis. Le pas apparent, distance entre deux crêtes de filet voisines, vaut 2 mm.\nCombien de filets la vis possède-t-elle ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "La course par tour vaut 150 / 37,5 = 4 mm. Elle est égale au nombre de filets multiplié par le pas apparent : 4 / 2 = 2 filets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine d'activités sportives : un vérin électrique à vis-écrou incline le plateau.\nLe constructeur a choisi une vis à plusieurs filets. Pour quelle raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rendre la liaison vis-écrou plus irréversible qu'avec un seul filet"
+        },
+        {
+          "id": "b",
+          "text": "Avancer davantage à chaque tour, sans agrandir le pas apparent"
+        },
+        {
+          "id": "c",
+          "text": "Doubler la poussée sur la cale sans changer le couple du moteur"
+        },
+        {
+          "id": "d",
+          "text": "Supprimer le jeu entre vis et écrou à chaque inversion du sens"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec k filets, la tige avance de k × p par tour : elle va plus vite à vitesse de vis égale. La poussée, elle, ne s'en trouve pas augmentée, et la vis devient moins irréversible.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Oscillation du plateau : le moteur MT2 entraîne la roue (35), qui mène (36) ; la roue conique (37), sur le même arbre que (36), mène (38) ; la poulie (39) mène la poulie (14) par courroie crantée.\nZ36 = 4 × Z35 ; Z37 = Z38 ; r39-14 = 1/4, avec r = N menée / N menante.\n<svg viewBox=\"0 0 340 222\"><title>Schéma cinématique du réducteur : roue 35 du moteur, roue 36, roues coniques 37 et 38, poulies 39 et 14</title><rect x=\"96\" y=\"44\" width=\"190\" height=\"156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"294\" y=\"154\" width=\"42\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"315\" y=\"175\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">MT2</text><line x1=\"248\" y1=\"172\" x2=\"294\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"248\" y1=\"142\" x2=\"248\" y2=\"194\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"232\" y=\"188\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(35)</text><line x1=\"241\" y1=\"142\" x2=\"255\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"48\" x2=\"248\" y2=\"142\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><text x=\"270\" y=\"68\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(36)</text><line x1=\"248\" y1=\"95\" x2=\"178\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"178\" y1=\"70\" x2=\"178\" y2=\"120\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"172\" y1=\"64\" x2=\"184\" y2=\"76\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"172\" y1=\"126\" x2=\"184\" y2=\"114\" stroke=\"#c2410c\" stroke-width=\"3\"/><text x=\"196\" y=\"134\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(37)</text><line x1=\"122\" y1=\"70\" x2=\"172\" y2=\"70\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"116\" y1=\"76\" x2=\"128\" y2=\"64\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"120\" y=\"98\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(38)</text><line x1=\"147\" y1=\"70\" x2=\"147\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"127\" y1=\"24\" x2=\"167\" y2=\"24\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"188\" y=\"28\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(39)</text><line x1=\"20\" y1=\"24\" x2=\"72\" y2=\"24\" stroke=\"#1d4ed8\" stroke-width=\"5\"/><line x1=\"46\" y1=\"24\" x2=\"46\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\"/><text x=\"46\" y=\"68\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(14)</text><line x1=\"46\" y1=\"19\" x2=\"147\" y2=\"19\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><text x=\"96\" y=\"13\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">courroie crantée</text><line x1=\"96\" y1=\"200\" x2=\"96\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"82\" y1=\"208\" x2=\"112\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"216\" x2=\"88\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"90\" y1=\"216\" x2=\"98\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"100\" y1=\"216\" x2=\"108\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nCalcule le rapport global r = N14 / N35, sous forme décimale.",
+      "answerKey": {
+        "value": 0.0625,
+        "tolerance": 0.0006
+      },
+      "explanation": "Les rapports se multiplient : Z35 / Z36 = 1/4, Z37 / Z38 = 1, puis 1/4 pour les poulies. r = 1/4 × 1 × 1/4 = 0,0625.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Oscillation du plateau : le moteur MT2 entraîne la roue (35), qui mène (36) ; la roue conique (37), sur le même arbre que (36), mène (38) ; la poulie (39) mène la poulie (14) par courroie crantée.\nLe cahier des charges impose sur la poulie (14) une puissance Ps = 760 W ; le rendement du réducteur vaut η = 0,7.\nQuelle puissance le moteur MT2 doit-il fournir, en W (à l'unité) ?",
+      "answerKey": {
+        "value": 1086,
+        "tolerance": 1.5
+      },
+      "explanation": "Le moteur fournit plus que ce qui arrive à la poulie : Pm = Ps / η = 760 / 0,7 ≈ 1 086 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Oscillation du plateau : le moteur MT2 entraîne la roue (35), qui mène (36) ; la roue conique (37), sur le même arbre que (36), mène (38) ; la poulie (39) mène la poulie (14) par courroie crantée.\nZ36 = 4 × Z35 ; Z37 = Z38 ; r39-14 = 1/4, avec r = N menée / N menante.\n<svg viewBox=\"0 0 340 222\"><title>Schéma cinématique du réducteur : roue 35 du moteur, roue 36, roues coniques 37 et 38, poulies 39 et 14</title><rect x=\"96\" y=\"44\" width=\"190\" height=\"156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"294\" y=\"154\" width=\"42\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"315\" y=\"175\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">MT2</text><line x1=\"248\" y1=\"172\" x2=\"294\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"248\" y1=\"142\" x2=\"248\" y2=\"194\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"232\" y=\"188\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(35)</text><line x1=\"241\" y1=\"142\" x2=\"255\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"48\" x2=\"248\" y2=\"142\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><text x=\"270\" y=\"68\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(36)</text><line x1=\"248\" y1=\"95\" x2=\"178\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"178\" y1=\"70\" x2=\"178\" y2=\"120\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"172\" y1=\"64\" x2=\"184\" y2=\"76\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"172\" y1=\"126\" x2=\"184\" y2=\"114\" stroke=\"#c2410c\" stroke-width=\"3\"/><text x=\"196\" y=\"134\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(37)</text><line x1=\"122\" y1=\"70\" x2=\"172\" y2=\"70\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"116\" y1=\"76\" x2=\"128\" y2=\"64\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"120\" y=\"98\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(38)</text><line x1=\"147\" y1=\"70\" x2=\"147\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"127\" y1=\"24\" x2=\"167\" y2=\"24\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"188\" y=\"28\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(39)</text><line x1=\"20\" y1=\"24\" x2=\"72\" y2=\"24\" stroke=\"#1d4ed8\" stroke-width=\"5\"/><line x1=\"46\" y1=\"24\" x2=\"46\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\"/><text x=\"46\" y=\"68\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(14)</text><line x1=\"46\" y1=\"19\" x2=\"147\" y2=\"19\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><text x=\"96\" y=\"13\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">courroie crantée</text><line x1=\"96\" y1=\"200\" x2=\"96\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"82\" y1=\"208\" x2=\"112\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"216\" x2=\"88\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"90\" y1=\"216\" x2=\"98\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"100\" y1=\"216\" x2=\"108\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nLa poulie (14) doit tourner à N14 = 58 tr/min. À quelle vitesse doit tourner MT2, en tr/min ?",
+      "answerKey": {
+        "value": 928,
+        "tolerance": 1
+      },
+      "explanation": "Nm = N14 / r avec r = Z35/Z36 × Z37/Z38 × r39-14 = 1/16. Donc Nm = 58 × 16 = 928 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Oscillation du plateau : le moteur MT2 entraîne la roue (35), qui mène (36) ; la roue conique (37), sur le même arbre que (36), mène (38) ; la poulie (39) mène la poulie (14) par courroie crantée.\nLa poulie (14) reçoit Ps = 760 W et tourne à N14 = 58 tr/min.\nProlongement du sujet : quel couple la poulie (14) transmet-elle, en N·m (à l'unité) ?",
+      "answerKey": {
+        "value": 125,
+        "tolerance": 0.6
+      },
+      "explanation": "ω = 2π × N / 60 = 2π × 58 / 60 ≈ 6,07 rad/s, puis C = P / ω = 760 / 6,07 ≈ 125 N·m.",
+      "difficulty": 3
+    }
+  ]
+}

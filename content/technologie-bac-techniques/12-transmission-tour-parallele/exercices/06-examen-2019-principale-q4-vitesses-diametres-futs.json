@@ -1,0 +1,73 @@
+{
+  "title": "🏛️ Bac 2019 principale · Unité de fûts ⭐⭐⭐ : vitesses de la boîte et diamètres des fûts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts. Le moteur MP tourne à Nm = 1 400 tr/min. Il entraîne la vis sans fin et sa couronne (r1-17 = 1/40), puis l'engrenage (22, 20) (r22-20 = 2), où r = N sortie / N entrée.\nÀ quelle vitesse tourne le pignon arbré (20), en tr/min ?",
+      "answerKey": {
+        "value": 70
+      },
+      "explanation": "On multiplie les rapports : N20 = 1 400 × 1/40 × 2 = 70 tr/min. La vis réduit fortement, l'engrenage (22, 20) multiplie ensuite par 2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts. La vitesse linéaire au diamètre extérieur du fût en sertissage doit rester V = 2,75 m/s ; le fût tourne avec le plateau.\nChaîne : moteur MP (Nm = 1 400 tr/min), vis et couronne (r1-17 = 1/40), engrenage (22, 20) (r22-20 = 2), un des trois couples du baladeur, puis le couple conique (64, 61) (r = 1) jusqu'au plateau.\nCouples possibles, dents de la menante sur (20) / de la menée sur le baladeur : (51, 45a) : 35 / 35 ; (50, 46) : 30 / 40 ; (49, 45b) : 40 / 30.\nCalcule N1, la plus faible des trois vitesses du plateau, en tr/min (au dixième).",
+      "answerKey": {
+        "value": 52.5,
+        "tolerance": 0.1
+      },
+      "explanation": "La plus faible vient du plus petit rapport, 30 / 40. N1 = 1 400 × 1/40 × 2 × 30/40 × 1 = 52,5 tr/min.\n<svg viewBox=\"0 0 340 190\"><title>Schéma de principe au point mort : arbre 20 et ses roues 51, 50, 49 ; arbre 40 et le baladeur 45a, 46, 45b</title><line x1=\"12\" y1=\"146.0\" x2=\"328\" y2=\"146.0\" stroke=\"#475569\" stroke-width=\"5\"/><line x1=\"12\" y1=\"62\" x2=\"328\" y2=\"62\" stroke=\"#475569\" stroke-width=\"5\"/><rect x=\"39\" y=\"125.0\" width=\"18\" height=\"42.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"48\" y=\"182.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(51)</text><rect x=\"139\" y=\"128.0\" width=\"18\" height=\"36.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"148\" y=\"179.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(50)</text><rect x=\"239\" y=\"122.0\" width=\"18\" height=\"48.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"248\" y=\"185.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(49)</text><rect x=\"83\" y=\"41.0\" width=\"18\" height=\"42.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"92\" y=\"34.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(45a)</text><rect x=\"183\" y=\"38.0\" width=\"18\" height=\"48.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"192\" y=\"31.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(46)</text><rect x=\"283\" y=\"44.0\" width=\"18\" height=\"36.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"292\" y=\"37.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(45b)</text><text x=\"331\" y=\"82\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">(40)</text><text x=\"331\" y=\"136.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">(20)</text></svg>",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Poste de sertissage de fûts, boîte à baladeur : Nm = 1 400 tr/min ; r1-17 = 1/40 ; r22-20 = 2 ; r61-64 = 1 (r = N sortie / N entrée).\nLe baladeur offre les couples (51, 45a) = 35/35, (50, 46) = 30/40 et (49, 45b) = 40/30, écrits menante / menée.\n<svg viewBox=\"0 0 340 190\"><title>Schéma de principe au point mort : arbre 20 et ses roues 51, 50, 49 ; arbre 40 et le baladeur 45a, 46, 45b</title><line x1=\"12\" y1=\"146.0\" x2=\"328\" y2=\"146.0\" stroke=\"#475569\" stroke-width=\"5\"/><line x1=\"12\" y1=\"62\" x2=\"328\" y2=\"62\" stroke=\"#475569\" stroke-width=\"5\"/><rect x=\"39\" y=\"125.0\" width=\"18\" height=\"42.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"48\" y=\"182.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(51)</text><rect x=\"139\" y=\"128.0\" width=\"18\" height=\"36.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"148\" y=\"179.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(50)</text><rect x=\"239\" y=\"122.0\" width=\"18\" height=\"48.0\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"248\" y=\"185.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(49)</text><rect x=\"83\" y=\"41.0\" width=\"18\" height=\"42.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"92\" y=\"34.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(45a)</text><rect x=\"183\" y=\"38.0\" width=\"18\" height=\"48.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"192\" y=\"31.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(46)</text><rect x=\"283\" y=\"44.0\" width=\"18\" height=\"36.0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"292\" y=\"37.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(45b)</text><text x=\"331\" y=\"82\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">(40)</text><text x=\"331\" y=\"136.0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">(20)</text></svg>\nÀ quelle vitesse maximale la boîte peut-elle faire tourner le plateau, en tr/min (au dixième) ?",
+      "answerKey": {
+        "value": 93.33,
+        "tolerance": 0.15
+      },
+      "explanation": "La vitesse maximale vient du plus grand rapport, 40 / 30. N3 = 1 400 × 1/40 × 2 × 40/30 × 1 ≈ 93,33 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de fabrication de fûts. La vitesse linéaire au diamètre extérieur du fût en sertissage doit rester V = 2,75 m/s ; le fût tourne avec le plateau.\nChaîne : moteur MP (Nm = 1 400 tr/min), vis et couronne (r1-17 = 1/40), engrenage (22, 20) (r22-20 = 2), un des trois couples du baladeur, puis le couple conique (64, 61) (r = 1) jusqu'au plateau.\nCouples possibles, dents de la menante sur (20) / de la menée sur le baladeur : (51, 45a) : 35 / 35 ; (50, 46) : 30 / 40 ; (49, 45b) : 40 / 30.\nLes vitesses N1 < N2 < N3 du plateau correspondent à trois séries de fûts de diamètres d1, d2 et d3. Quels sont ces diamètres, en mm (d1 ; d2 ; d3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 ; 375 ; 281"
+        },
+        {
+          "id": "b",
+          "text": "563 ; 750 ; 1 000"
+        },
+        {
+          "id": "c",
+          "text": "1 000 ; 750 ; 563"
+        },
+        {
+          "id": "d",
+          "text": "105 ; 79 ; 59"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V = ω × d/2 avec ω = 2π × N / 60, d'où d = 60 × V / (π × N). On obtient 1000, 750 puis 563 mm : le diamètre diminue quand la vitesse augmente.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts. La vitesse linéaire au diamètre extérieur du fût en sertissage doit rester V = 2,75 m/s ; le fût tourne avec le plateau.\nChaîne : moteur MP (Nm = 1 400 tr/min), vis et couronne (r1-17 = 1/40), engrenage (22, 20) (r22-20 = 2), un des trois couples du baladeur, puis le couple conique (64, 61) (r = 1) jusqu'au plateau.\nCouples possibles, dents de la menante sur (20) / de la menée sur le baladeur : (51, 45a) : 35 / 35 ; (50, 46) : 30 / 40 ; (49, 45b) : 40 / 30.\nProlongement du sujet : la vitesse linéaire restant la même, combien de fois le diamètre de la plus grosse série de fûts contient-il celui de la plus petite (au centième) ?",
+      "answerKey": {
+        "value": 1.78,
+        "tolerance": 0.01
+      },
+      "explanation": "d est inversement proportionnel à N : d maxi / d mini = N3 / N1 = (40/30) / (30/40) = 16/9 ≈ 1,78.",
+      "difficulty": 3
+    }
+  ]
+}
