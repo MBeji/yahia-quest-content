@@ -107,7 +107,7 @@ En exploitant cette courbe, déterminer :
   **a-** la valeur de l'amplitude **U_Emax** de la tension d'entrée ;
   **b-** la fréquence de coupure **N_C** du filtre. En déduire la valeur de la capacité **C** du condensateur.
 
-[Figure 5 (annexe) : U_Smax (V) en fonction de N (Hz), échelle horizontale logarithmique (repères 10 ; 10² ; 10³ ; 10⁴, jusqu'à environ 7.10⁴). Ordonnées 0 à 4 (graduées 1 ; 2 ; 3 ; 4 ; quadrillage tous les 0,2 V). Palier à 4 V aux basses fréquences, puis décroissance : environ 3,8 V à 300 Hz, 3,4 V à 600 Hz, 2,8 V vers 10³ Hz, 1,6 V à 2.10³ Hz, 0,35 V à 10⁴ Hz, voisine de 0 au-delà de 5.10⁴ Hz.]
+[Figure 5 (annexe) : U_Smax (V) en fonction de N (Hz), échelle horizontale logarithmique (repères 10 ; 10² ; 10³ ; 10⁴, jusqu'à environ 7.10⁴). Ordonnées 0 à 4 (graduées 1 ; 2 ; 3 ; 4 ; quadrillage tous les 0,2 V). Palier à 4 V aux basses fréquences, puis décroissance : environ 3,8 V à 300 Hz, 3,3 V à 600 Hz, 2,8 V à 900 Hz, 2,7 V à 10³ Hz, 1,6 V à 2.10³ Hz, 0,35 V à 10⁴ Hz, voisine de 0 au-delà de 5.10⁴ Hz.]
 
 ## Physique — Exercice 3 (2,5 points)
 
