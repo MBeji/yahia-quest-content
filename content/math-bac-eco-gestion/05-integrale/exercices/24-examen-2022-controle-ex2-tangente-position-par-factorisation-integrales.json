@@ -103,51 +103,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On vérifie que f(x) = eˣ + f′(x). Quelle est, en unités d'aire, l'aire du domaine limité par (C), l'axe des abscisses et les droites x = 0 et x = 1, sachant que f ≥ 0 sur [0 ; 1] ?",
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On vérifie que f(x) = eˣ + f′(x). L'aire du domaine limité par (C), l'axe des abscisses et les droites x = 0 et x = 1 est donc P + Q, où P et Q sont les intégrales de eˣ et de f′(x) entre 0 et 1. Que valent P et Q ?",
       "options": [
         {
           "id": "a",
-          "text": "e − 1"
+          "text": "P = e − 1 et Q = 1"
         },
         {
           "id": "b",
-          "text": "e"
+          "text": "P = e + 1 et Q = −1"
         },
         {
           "id": "c",
-          "text": "e − 2"
+          "text": "P = e − 1 et Q = −1"
         },
         {
           "id": "d",
-          "text": "2 − e"
+          "text": "P = e + 1 et Q = 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "Par linéarité, l'aire est la somme de l'intégrale de eˣ, égale à e − 1, et de celle de f′, égale à f(1) − f(0) = −1. Elle vaut e − 2 ✓. Une aire ne peut pas être négative.",
+      "explanation": "Une primitive de eˣ est eˣ : P = e¹ − e⁰ = e − 1. Une primitive de f′ est f : Q = f(1) − f(0) = 0 − 1 = −1 ✓. L'aire vaut P + Q = e − 2. Additionner les valeurs aux bornes donne P = e + 1 ; inverser les bornes donne Q = 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On note (T) la tangente à (C) au point d'abscisse 1, et y l'ordonnée du point de (T) d'abscisse x. Quel argument prouve que (C) est au-dessous de (T) sur ℝ ?",
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On note (T) la tangente à (C) au point A d'abscisse 1, et y l'ordonnée du point de (T) d'abscisse x. En factorisant f(x) − y, que trouve-t-on pour la position de (C) par rapport à (T) ?",
       "options": [
         {
           "id": "a",
-          "text": "f(x) − y = (1 − x)(eˣ − e), produit de facteurs de signes contraires"
+          "text": "f(x) − y = (1 − x)(eˣ − e) : (C) est au-dessous de (T) sur ℝ"
         },
         {
           "id": "b",
-          "text": "f(x) − y = (1 − x)(eˣ − e), produit de facteurs toujours négatifs"
+          "text": "f(x) − y = (1 − x)(eˣ − e) : (C) est au-dessus de (T) avant A, au-dessous après"
         },
         {
           "id": "c",
-          "text": "f(x) − y = (1 − x)(eˣ + e), produit de facteurs de signes contraires"
+          "text": "f(x) − y = (1 − x)(eˣ + e) : (C) est au-dessous de (T) sur ℝ"
         },
         {
           "id": "d",
-          "text": "f(x) − y = (x − 1)(eˣ − e), produit de facteurs de signes contraires"
+          "text": "f(x) − y = (1 − x)(eˣ + e) : (C) est au-dessus de (T) avant A, au-dessous après"
         }
       ],
       "correctOption": "a",
-      "explanation": "f(x) − e (1 − x) = (1 − x)(eˣ − e). Si x < 1, 1 − x > 0 et eˣ − e < 0 ; si x > 1, c'est l'inverse. Le produit est donc toujours négatif ou nul ✓. Les deux facteurs ne sont pas négatifs en même temps.",
+      "explanation": "f(x) − e (1 − x) = (1 − x)(eˣ − e). Si x < 1, 1 − x > 0 et eˣ − e < 0 ; si x > 1, c'est l'inverse. Le produit est donc toujours négatif ou nul ✓. Oublier que eˣ − e change de signe en 1 fait croire que (C) traverse (T) en A ; une erreur de signe sur y donne le facteur eˣ + e.",
       "difficulty": 3
     }
   ]
