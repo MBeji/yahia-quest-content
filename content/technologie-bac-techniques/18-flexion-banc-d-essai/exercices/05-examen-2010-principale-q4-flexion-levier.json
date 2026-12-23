@@ -1,0 +1,102 @@
+{
+  "title": "🏛️ Bac 2010 principale · Cadreuse automatique ⭐⭐⭐ : flexion du levier porte couteau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\n‖F_A‖ = 3 000 N (vers le haut, en A), ‖F_C‖ = 4 125 N (vers le bas, en C), ‖F_B‖ = 1 125 N (vers le haut, en B) ; AC = 75 mm et CB = 200 mm.\nL'abscisse x est mesurée en mm à partir de A. Quelles sont les expressions de |Mf| (en N·mm) entre A et C, puis entre C et B ?\n<svg viewBox=\"0 0 360 170\"><title>Poutre A-C-B avec F_A vers le haut en A, F_C vers le bas en C et F_B vers le haut en B</title><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#bfdbfe\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"115\" x2=\"40\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,74 36,82 44,82\" fill=\"#c2410c\"/><text x=\"24\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">A</tspan></text><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"66\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"115,66 111,58 119,58\" fill=\"#c2410c\"/><text x=\"136\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">C</tspan></text><line x1=\"315\" y1=\"115\" x2=\"315\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"315,74 311,82 319,82\" fill=\"#c2410c\"/><text x=\"335\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">B</tspan></text><text x=\"40\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"315\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"40\" y1=\"122\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"122\" x2=\"115\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"315\" y1=\"122\" x2=\"315\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"134\" x2=\"315\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"77\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 mm</text><text x=\"215\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">200 mm</text><line x1=\"40\" y1=\"155\" x2=\"75\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"80,155 72,151 72,159\" fill=\"#0f172a\"/><text x=\"86\" y=\"159\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "AC : 3 000 × (75 − x) ; CB : 1 125 × (275 − x)"
+        },
+        {
+          "id": "b",
+          "text": "AC : 3 000 × x ; CB : 1 125 × (x − 75)"
+        },
+        {
+          "id": "c",
+          "text": "AC : 3 000 × x ; CB : 1 125 × (275 − x)"
+        },
+        {
+          "id": "d",
+          "text": "AC : 3 000 × (75 − x) ; CB : 1 125 × (x − 75)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Entre A et C, on garde les forces de gauche : seule F_A, à la distance x. Entre C et B, on prend la droite : seule F_B, à la distance 275 − x. Le moment est nul en A comme en B.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\n‖F_A‖ = 3 000 N (vers le haut, en A), ‖F_C‖ = 4 125 N (vers le bas, en C), ‖F_B‖ = 1 125 N (vers le haut, en B) ; AC = 75 mm et CB = 200 mm.\nQuelle est la valeur maximale du moment fléchissant |Mf|, en N·m ?\n<svg viewBox=\"0 0 360 170\"><title>Poutre A-C-B avec F_A vers le haut en A, F_C vers le bas en C et F_B vers le haut en B</title><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#bfdbfe\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"115\" x2=\"40\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,74 36,82 44,82\" fill=\"#c2410c\"/><text x=\"24\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">A</tspan></text><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"66\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"115,66 111,58 119,58\" fill=\"#c2410c\"/><text x=\"136\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">C</tspan></text><line x1=\"315\" y1=\"115\" x2=\"315\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"315,74 311,82 319,82\" fill=\"#c2410c\"/><text x=\"335\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">B</tspan></text><text x=\"40\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"315\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"40\" y1=\"122\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"122\" x2=\"115\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"315\" y1=\"122\" x2=\"315\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"134\" x2=\"315\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"77\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 mm</text><text x=\"215\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">200 mm</text><line x1=\"40\" y1=\"155\" x2=\"75\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"80,155 72,151 72,159\" fill=\"#0f172a\"/><text x=\"86\" y=\"159\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>",
+      "answerKey": {
+        "value": 225,
+        "tolerance": 0.5,
+        "unit": "N·m"
+      },
+      "explanation": "Le moment croît de A à C puis décroît jusqu'à B : il est maximal en C. |Mf| = 3 000 × 75 = 225 000 N·mm = 225 N·m, et 1 125 × 200 donne la même valeur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\nSection rectangulaire : largeur b = 15 mm (suivant Gz), hauteur h = 50 mm (suivant la direction des efforts).\nCalcule le moment quadratique I_GZ de cette section, en mm⁴.",
+      "answerKey": {
+        "value": 156250,
+        "tolerance": 1,
+        "unit": "mm⁴"
+      },
+      "explanation": "I_GZ = b × h³ / 12 = 15 × 50³ / 12 = 156 250 mm⁴. La hauteur, dans la direction des efforts, est celle qui est élevée au cube.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\nLe levier est en acier de limite élastique Re = 250 N/mm², avec un coefficient de sécurité s = 4. Calcule la résistance pratique Rp, en N/mm².",
+      "answerKey": {
+        "value": 62.5,
+        "tolerance": 0.1,
+        "unit": "N/mm²"
+      },
+      "explanation": "Rp = Re / s = 250 / 4 = 62,5 N/mm².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\n‖F_A‖ = 3 000 N (vers le haut, en A), ‖F_C‖ = 4 125 N (vers le bas, en C), ‖F_B‖ = 1 125 N (vers le haut, en B) ; AC = 75 mm et CB = 200 mm.\nSection rectangulaire : largeur b = 15 mm (suivant Gz), hauteur h = 50 mm (suivant la direction des efforts).\nCalcule la contrainte normale maximale |σmax|, en N/mm².\n<svg viewBox=\"0 0 360 170\"><title>Poutre A-C-B avec F_A vers le haut en A, F_C vers le bas en C et F_B vers le haut en B</title><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#bfdbfe\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"115\" x2=\"40\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,74 36,82 44,82\" fill=\"#c2410c\"/><text x=\"24\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">A</tspan></text><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"66\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"115,66 111,58 119,58\" fill=\"#c2410c\"/><text x=\"136\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">C</tspan></text><line x1=\"315\" y1=\"115\" x2=\"315\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"315,74 311,82 319,82\" fill=\"#c2410c\"/><text x=\"335\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">B</tspan></text><text x=\"40\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"315\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"40\" y1=\"122\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"122\" x2=\"115\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"315\" y1=\"122\" x2=\"315\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"134\" x2=\"315\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"77\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 mm</text><text x=\"215\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">200 mm</text><line x1=\"40\" y1=\"155\" x2=\"75\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"80,155 72,151 72,159\" fill=\"#0f172a\"/><text x=\"86\" y=\"159\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>",
+      "answerKey": {
+        "value": 36,
+        "tolerance": 0.2,
+        "unit": "N/mm²"
+      },
+      "explanation": "|Mf|max = 225 000 N·mm, I_GZ = 15 × 50³ / 12 = 156 250 mm⁴ et v = h / 2 = 25 mm, donc |σmax| = 225 000 × 25 / 156 250 = 36 N/mm².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cadreuse automatique : le levier porte couteau (25), assimilé à une poutre, subit une flexion plane simple.\n‖F_A‖ = 3 000 N (vers le haut, en A), ‖F_C‖ = 4 125 N (vers le bas, en C), ‖F_B‖ = 1 125 N (vers le haut, en B) ; AC = 75 mm et CB = 200 mm.\nSection rectangulaire : largeur b = 15 mm (suivant Gz), hauteur h = 50 mm (suivant la direction des efforts).\nAcier : Re = 250 N/mm², coefficient de sécurité s = 4. Le levier résiste-t-il à la flexion, et pour quelle raison ?\n<svg viewBox=\"0 0 360 170\"><title>Poutre A-C-B avec F_A vers le haut en A, F_C vers le bas en C et F_B vers le haut en B</title><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#bfdbfe\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"115\" x2=\"40\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,74 36,82 44,82\" fill=\"#c2410c\"/><text x=\"24\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">A</tspan></text><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"66\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"115,66 111,58 119,58\" fill=\"#c2410c\"/><text x=\"136\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">C</tspan></text><line x1=\"315\" y1=\"115\" x2=\"315\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"315,74 311,82 319,82\" fill=\"#c2410c\"/><text x=\"335\" y=\"112\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F<tspan font-size=\"8\" dy=\"2\">B</tspan></text><text x=\"40\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"103\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"315\" y=\"60\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"40\" y1=\"122\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"122\" x2=\"115\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"315\" y1=\"122\" x2=\"315\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"134\" x2=\"315\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"77\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 mm</text><text x=\"215\" y=\"130\" font-size=\"10\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">200 mm</text><line x1=\"40\" y1=\"155\" x2=\"75\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"80,155 72,151 72,159\" fill=\"#0f172a\"/><text x=\"86\" y=\"159\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car σmax reste sous Rp = Re / s"
+        },
+        {
+          "id": "b",
+          "text": "Oui, car σmax reste sous Re, sans besoin de s"
+        },
+        {
+          "id": "c",
+          "text": "Non, car σmax dépasse Rp = Re / s"
+        },
+        {
+          "id": "d",
+          "text": "Non, car σmax dépasse même la limite Re"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition de résistance est |σmax| ≤ Rp = Re / s. Ici 36 N/mm² est inférieur à 62,5 N/mm² : le levier résiste en toute sécurité. Comparer à Re seul oublie la marge imposée par s.",
+      "difficulty": 3
+    }
+  ]
+}
