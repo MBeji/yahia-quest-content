@@ -31,51 +31,51 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Que peut-on affirmer sur les parcours qui empruntent chaque arc une fois et une seule ?",
+      "prompt": "Un graphe orienté connexe G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Un élève écrit : « Il sort 8 arcs en tout et il en entre 8, donc G admet un cycle orienté eulérien. » Que faut-il en penser ?",
       "options": [
         {
           "id": "a",
-          "text": "Pas de cycle, mais une chaîne orientée de B vers E"
+          "text": "Conclusion fausse : l'égalité est exigée en chaque sommet, et deux sommets y manquent"
         },
         {
           "id": "b",
-          "text": "Pas de cycle, mais une chaîne orientée de E vers B"
+          "text": "Conclusion juste : avec 8 arcs, un nombre pair, un cycle orienté eulérien existe"
         },
         {
           "id": "c",
-          "text": "Un cycle, car il y a autant d'arcs sortants qu'entrants"
+          "text": "Conclusion juste : l'égalité des deux totaux suffit si le graphe est connexe"
         },
         {
           "id": "d",
-          "text": "Aucune chaîne, car les sommets B et E sont déséquilibrés"
+          "text": "Conclusion fausse : G admet une chaîne orientée eulérienne de E vers B, et non un cycle"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les sommets A, C et D ont autant d'arcs sortants que d'arcs entrants. De B sort un arc de plus qu'il n'en entre, et c'est l'inverse en E. Le graphe étant connexe, il n'a pas de cycle orienté eulérien mais une chaîne orientée eulérienne de B vers E. L'égalité des deux totaux est vraie dans tout graphe orienté et ne suffit pas.",
+      "explanation": "Chaque arc sort d'un sommet et entre dans un sommet : les deux totaux sont égaux dans tout graphe orienté, et cela ne prouve rien. Un cycle orienté eulérien exige d⁺ = d⁻ en chaque sommet. Or il sort de B un arc de plus qu'il n'en entre, et c'est l'inverse en E. G admet donc une chaîne orientée eulérienne de B vers E, mais aucun cycle.",
       "difficulty": 2
     },
     {
-      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Laquelle de ces suites de sommets est une chaîne orientée eulérienne de G ?",
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On veut représenter G. Quelle liste donne tous ses arcs ?",
       "options": [
         {
           "id": "a",
-          "text": "B-D-A-E-B-A-D-C-E"
+          "text": "A vers B, D ; B vers E ; C vers A ; D vers B, C ; E vers A, D"
         },
         {
           "id": "b",
-          "text": "B-A-C-D-A-E-B-D-E"
+          "text": "A vers C, E ; B vers A, D ; C vers D ; D vers A, E ; E vers B"
         },
         {
           "id": "c",
-          "text": "B-A-C-E-A-D-B-D-E"
+          "text": "A vers C, E ; B vers A, C ; C vers D ; D vers A, B ; E vers B"
         },
         {
           "id": "d",
-          "text": "B-D-E-B-A-E-B-D-E"
+          "text": "A vers B, D ; B vers E ; C vers A ; D vers A, C ; E vers A, D"
         }
       ],
       "correctOption": "b",
-      "explanation": "La matrice donne huit arcs : A vers C et E, B vers A et D, C vers D, D vers A et E, E vers B. La suite B, A, C, D, A, E, B, D, E les emprunte chacun une seule fois, dans leur sens : elle compte donc neuf sommets.",
+      "explanation": "La ligne désigne l'origine de l'arc et la colonne son extrémité. La ligne A porte un 1 en colonnes C et E : deux arcs partent de A, vers C et vers E. On lit de même les autres lignes, et l'on trouve huit arcs. Lire les colonnes comme des origines donnerait le graphe aux sens inversés. Une chaîne orientée eulérienne de G est B-A-C-D-A-E-B-D-E.",
       "difficulty": 2
     },
     {

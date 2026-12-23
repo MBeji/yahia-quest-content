@@ -11,7 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "G est connexe, avec une chaîne eulérienne et aussi un cycle"
+          "text": "G est connexe, avec une chaîne eulérienne et un cycle eulérien"
         },
         {
           "id": "b",
@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "G est connexe, avec une chaîne eulérienne mais aucun cycle"
+          "text": "G est connexe, avec une chaîne eulérienne sans cycle eulérien"
         },
         {
           "id": "d",
@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le graphe G ci-dessous, d'ordre 6, a pour sommets A, B, C, D, E et F. Parmi les suites suivantes, laquelle n'est pas une chaîne de longueur 3 reliant C à F ?\n<svg viewBox=\"0 0 380 285\"><title>Graphe G d'ordre 6 : sommets A, B, C, D, E, F et dix arêtes</title><line x1=\"190\" y1=\"30\" x2=\"70\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"30\" x2=\"200\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"30\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"140\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"80\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"110\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"110\" x2=\"140\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"180\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"180\" x2=\"80\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"190\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"70\" cy=\"110\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"200\" cy=\"110\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"140\" cy=\"180\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"184.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"330\" cy=\"125\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"330\" y=\"129.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"80\" cy=\"250\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"80\" y=\"254.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "prompt": "Le graphe G ci-dessous, d'ordre 6, a pour sommets A, B, C, D, E et F. Laquelle de ces suites de sommets est une chaîne de longueur 3 reliant C à F ?\n<svg viewBox=\"0 0 380 285\"><title>Graphe G d'ordre 6 : sommets A, B, C, D, E, F et dix arêtes</title><line x1=\"190\" y1=\"30\" x2=\"70\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"30\" x2=\"200\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"30\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"140\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"110\" x2=\"80\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"110\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"110\" x2=\"140\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"180\" x2=\"330\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"180\" x2=\"80\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"190\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"70\" cy=\"110\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"200\" cy=\"110\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"114.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"140\" cy=\"180\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"184.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"330\" cy=\"125\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"330\" y=\"129.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"80\" cy=\"250\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"80\" y=\"254.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "C-D-B-F"
-        },
-        {
-          "id": "b",
           "text": "C-E-B-F"
         },
         {
+          "id": "b",
+          "text": "C-D-B-F"
+        },
+        {
           "id": "c",
-          "text": "C-F-B-F"
+          "text": "C-B-D-F"
         },
         {
           "id": "d",
-          "text": "C-E-C-F"
+          "text": "C-E-A-F"
         }
       ],
       "correctOption": "b",
-      "explanation": "Dans une chaîne, deux sommets consécutifs sont adjacents. E et B ne le sont pas : C-E-B-F n'est pas une chaîne. Les autres suites suivent des arêtes, quitte à repasser par une arête ou un sommet, ce qu'une chaîne permet.",
+      "explanation": "Dans une chaîne, deux sommets consécutifs sont adjacents. C-D, D-B et B-F sont trois arêtes de G : C-D-B-F est une chaîne de longueur 3. Les autres suites empruntent E-B, D-F ou A-F, qui ne sont pas des arêtes.",
       "difficulty": 2
     },
     {
