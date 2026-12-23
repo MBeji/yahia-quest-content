@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2017 principale · Fauteuil roulant ⭐⭐⭐ : transmission, frein et choix du moteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nNomenclature (extrait) : (2) arbre moteur ; (8) pignon arbré ; (24) roue dentée ; (25) pignon arbré intermédiaire ; (27) roue dentée ; (30) arbre de sortie, qui porte la roue du fauteuil. Les étages sont (8, 24) puis (25, 27).\nEn position embrayée, complète la chaîne : (2) → ? → ? → (25) → ? → ? → roue du fauteuil.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avant (25) : (24) puis (8) ; après (25) : (27) puis (30)"
+        },
+        {
+          "id": "b",
+          "text": "Avant (25) : (8) puis (24) ; après (25) : (27) puis (30)"
+        },
+        {
+          "id": "c",
+          "text": "Avant (25) : (8) puis (24) ; après (25) : (30) puis (27)"
+        },
+        {
+          "id": "d",
+          "text": "Avant (25) : (24) puis (8) ; après (25) : (30) puis (27)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'arbre moteur entraîne le pignon (8), menant du premier étage, qui mène la roue (24) montée sur (25). Puis (25), menant du second étage, mène la roue (27), qui entraîne l'arbre de sortie (30).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique, débrayage d'une roue arrière. La roue dentée (27) est montée sur l'arbre de sortie (30) par l'intermédiaire de quatre billes (29), logées dans des perçages radiaux de (30). En position embrayée, un piston (39) maintient les billes engagées dans (27). L'accompagnateur agit sur le levier (45) : le piston se déplace et les billes se rapprochent de l'axe.\nQuelle est alors la liaison entre la roue (27) et l'arbre (30) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une liaison encastrement"
+        },
+        {
+          "id": "b",
+          "text": "Une liaison glissière"
+        },
+        {
+          "id": "c",
+          "text": "Une liaison pivot"
+        },
+        {
+          "id": "d",
+          "text": "Une liaison hélicoïdale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les billes ne sont plus engagées dans (27) : elles ne lient plus la roue à l'arbre en rotation. La roue reste en place et peut tourner autour de (30) : c'est une liaison pivot. Les roues du fauteuil se poussent alors librement, sans entraîner le réducteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique, frein à manque de courant. L'arbre (8), guidé par un roulement dans le corps (10), porte à son extrémité le disque (12). Moteur à l'arrêt, des ressorts (22) poussent le plateau (14) : le disque (12) est serré entre deux garnitures, contre le corps (10).\nDans cette position freinée, quelle est la liaison équivalente entre l'arbre (8) et le corps (10) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une liaison pivot glissant"
+        },
+        {
+          "id": "b",
+          "text": "Une liaison pivot"
+        },
+        {
+          "id": "c",
+          "text": "Une liaison glissière"
+        },
+        {
+          "id": "d",
+          "text": "Une liaison encastrement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le serrage empêche le disque, donc l'arbre (8), de tourner par rapport au corps (10), et le roulement l'arrête déjà en translation. Aucun mouvement relatif ne reste : la liaison équivaut à un encastrement, obtenu par adhérence.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nLe fauteuil roule à sa vitesse maximale V = 6 km/h ; diamètre de la roue arrière dR = 350 mm, roulement sans glissement.\nCalcule la vitesse angulaire ωR de la roue arrière, en rad/s, arrondie au centième.",
+      "answerKey": {
+        "value": 9.52,
+        "tolerance": 0.03,
+        "unit": "rad/s"
+      },
+      "explanation": "V = 6 / 3,6 ≈ 1,667 m/s et R = dR / 2 = 0,175 m. De V = ω × R : ωR = 1,667 / 0,175 ≈ 9,52 rad/s.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nEngrenages : (8, 24) avec Z8 = 13 et Z24 = 80 dents ; (25, 27) avec Z25 = 12 et Z27 = 52 dents.\nCalcule le rapport global rg = N roue / N moteur, sous forme décimale à quatre chiffres après la virgule.",
+      "answerKey": {
+        "value": 0.0375,
+        "tolerance": 0.0002,
+        "unit": "sans unité"
+      },
+      "explanation": "rg = (Z8 / Z24) × (Z25 / Z27) = (13 / 80) × (12 / 52) = 0,0375. C'est un réducteur : le rapport est très inférieur à 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nPour rouler à la vitesse maximale, la roue doit recevoir PRoue = 140 W. Le rendement du réducteur est η = 0,72.\nCalcule la puissance minimale Pmin que le moteur doit fournir, en W, arrondie au dixième.",
+      "answerKey": {
+        "value": 194.4,
+        "tolerance": 0.11,
+        "unit": "W"
+      },
+      "explanation": "Le rendement est le quotient de la puissance de sortie par la puissance d'entrée : Pmin = PRoue / η = 140 / 0,72 ≈ 194,4 W. Le moteur fournit plus que ce que reçoit la roue, à cause des pertes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nLe fauteuil roule à sa vitesse maximale V = 6 km/h ; diamètre de la roue arrière dR = 350 mm, roulement sans glissement.\nEngrenages : (8, 24) avec Z8 = 13 et Z24 = 80 dents ; (25, 27) avec Z25 = 12 et Z27 = 52 dents.\nCalcule la vitesse de rotation Nm du moteur à cette vitesse du fauteuil, en tr/min, arrondie à l'unité.",
+      "answerKey": {
+        "value": 2425,
+        "tolerance": 3,
+        "unit": "tr/min"
+      },
+      "explanation": "On passe par la roue : NR = 60 × V / (π × dR), avec V en m/s et dR en m. Puis Nm = NR / rg, où rg = (13 / 80) × (12 / 52). Le calcul donne Nm ≈ 2425 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nLe fauteuil roule à sa vitesse maximale V = 6 km/h ; diamètre de la roue arrière dR = 350 mm, roulement sans glissement.\nEngrenages : (8, 24) avec Z8 = 13 et Z24 = 80 dents ; (25, 27) avec Z25 = 12 et Z27 = 52 dents.\nLa roue doit recevoir 140 W ; rendement du réducteur η = 0,72 ; batterie de 24 V.\nExtrait du tableau constructeur (type : puissance utile ; vitesse ; tension) :\nMBT 65 L : 90 W ; 2 400 tr/min ; 24 V\nMBT 82 S : 150 W ; 2 500 tr/min ; 24 V\nMBT 82 M : 200 W ; 2 500 tr/min ; 24 V\nMBT 82 L : 250 W ; 3 000 tr/min ; 24 V\nOn retient le moteur le moins puissant qui fournit la puissance nécessaire et permet d'atteindre la vitesse du fauteuil. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MBT 82 L"
+        },
+        {
+          "id": "b",
+          "text": "MBT 82 S"
+        },
+        {
+          "id": "c",
+          "text": "MBT 65 L"
+        },
+        {
+          "id": "d",
+          "text": "MBT 82 M"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut tenir compte des pertes (puissance à la roue divisée par η), puis de la vitesse moteur imposée par le réducteur. Les moteurs MBT 65 L et MBT 82 S n'ont pas assez de puissance ; le MBT 82 L convient mais il est surdimensionné. Le MBT 82 M est le plus petit qui satisfait les deux exigences sous 24 V.",
+      "difficulty": 3
+    }
+  ]
+}
