@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 2 ⭐⭐⭐ : graphe orienté, arcs sortants et entrants, parcours eulériens, matrice associée et puissances",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "On considère le graphe orienté G ci-dessous, de sommets A, B, C, D et E. On range les sommets dans l'ordre A, B, C, D, E ; d⁺ est le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. Quel tableau est le bon ?\n<svg viewBox=\"0 0 340 290\"><title>Graphe orienté G de sommets A, B, C, D, E à sept arcs</title><path d=\"M 102.6 41.7 Q 175 23 247.4 41.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"247.4,41.7 237.7,43.4 239.7,35.6\" fill=\"#0f172a\"/><path d=\"M 247.4 48.3 Q 175 67 102.6 48.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"102.6,48.3 112.3,46.6 110.3,54.4\" fill=\"#0f172a\"/><line x1=\"260\" y1=\"58\" x2=\"260\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"260,232 256,223 264,223\" fill=\"#0f172a\"/><line x1=\"247\" y1=\"245\" x2=\"103\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,245 112,241 112,249\" fill=\"#0f172a\"/><line x1=\"84.2\" y1=\"233.4\" x2=\"45.8\" y2=\"156.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"45.8,156.6 53.4,162.9 46.3,166.5\" fill=\"#0f172a\"/><line x1=\"45.8\" y1=\"133.4\" x2=\"84.2\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"84.2,56.6 83.7,66.5 76.6,62.9\" fill=\"#0f172a\"/><line x1=\"90\" y1=\"58\" x2=\"90\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"90,232 86,223 94,223\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"260\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"40\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"90\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "d⁺ : 2, 2, 1, 1, 1 et d⁻ : 2, 1, 1, 2, 1"
+        },
+        {
+          "id": "b",
+          "text": "d⁺ : 2, 1, 1, 2, 1 et d⁻ : 2, 2, 1, 1, 1"
+        },
+        {
+          "id": "c",
+          "text": "d⁺ : 2, 2, 1, 1, 1 et d⁻ : 2, 2, 1, 1, 1"
+        },
+        {
+          "id": "d",
+          "text": "d⁺ : 2, 1, 1, 2, 1 et d⁻ : 2, 1, 1, 2, 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On compte, sommet par sommet, les arcs sortants à leur origine et les arcs entrants à leur extrémité. La somme de chaque liste vaut 7, le nombre d'arcs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère le graphe orienté G ci-dessous, de sommets A, B, C, D et E. Pour les parcours qui empruntent chaque arc une fois et une seule, quelle réponse est correcte ?\n<svg viewBox=\"0 0 340 290\"><title>Graphe orienté G de sommets A, B, C, D, E à sept arcs</title><path d=\"M 102.6 41.7 Q 175 23 247.4 41.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"247.4,41.7 237.7,43.4 239.7,35.6\" fill=\"#0f172a\"/><path d=\"M 247.4 48.3 Q 175 67 102.6 48.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"102.6,48.3 112.3,46.6 110.3,54.4\" fill=\"#0f172a\"/><line x1=\"260\" y1=\"58\" x2=\"260\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"260,232 256,223 264,223\" fill=\"#0f172a\"/><line x1=\"247\" y1=\"245\" x2=\"103\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,245 112,241 112,249\" fill=\"#0f172a\"/><line x1=\"84.2\" y1=\"233.4\" x2=\"45.8\" y2=\"156.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"45.8,156.6 53.4,162.9 46.3,166.5\" fill=\"#0f172a\"/><line x1=\"45.8\" y1=\"133.4\" x2=\"84.2\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"84.2,56.6 83.7,66.5 76.6,62.9\" fill=\"#0f172a\"/><line x1=\"90\" y1=\"58\" x2=\"90\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"90,232 86,223 94,223\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"260\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"40\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"90\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cycle B-E-D-C-A-D-A-B"
+        },
+        {
+          "id": "b",
+          "text": "La chaîne B-E-D-A-B-A-C-D"
+        },
+        {
+          "id": "c",
+          "text": "La chaîne B-A-B-E-D-C-A-D"
+        },
+        {
+          "id": "d",
+          "text": "Le cycle B-A-B-E-D-C-A-B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De B sort un arc de plus qu'il n'en entre et c'est l'inverse en D : G n'a pas de cycle orienté eulérien, mais une chaîne orientée eulérienne de B vers D. La suite B, A, B, E, D, C, A, D emprunte les sept arcs une seule fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le graphe orienté G ci-dessous, de sommets A, B, C, D et E. Quelle est sa matrice associée, les sommets étant rangés dans l'ordre alphabétique ?\n<svg viewBox=\"0 0 340 290\"><title>Graphe orienté G de sommets A, B, C, D, E à sept arcs</title><path d=\"M 102.6 41.7 Q 175 23 247.4 41.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"247.4,41.7 237.7,43.4 239.7,35.6\" fill=\"#0f172a\"/><path d=\"M 247.4 48.3 Q 175 67 102.6 48.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"102.6,48.3 112.3,46.6 110.3,54.4\" fill=\"#0f172a\"/><line x1=\"260\" y1=\"58\" x2=\"260\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"260,232 256,223 264,223\" fill=\"#0f172a\"/><line x1=\"247\" y1=\"245\" x2=\"103\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,245 112,241 112,249\" fill=\"#0f172a\"/><line x1=\"84.2\" y1=\"233.4\" x2=\"45.8\" y2=\"156.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"45.8,156.6 53.4,162.9 46.3,166.5\" fill=\"#0f172a\"/><line x1=\"45.8\" y1=\"133.4\" x2=\"84.2\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"84.2,56.6 83.7,66.5 76.6,62.9\" fill=\"#0f172a\"/><line x1=\"90\" y1=\"58\" x2=\"90\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"90,232 86,223 94,223\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"260\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"40\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"90\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 1 1 0 0 ; 1 0 0 0 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0)"
+        },
+        {
+          "id": "b",
+          "text": "(0 1 1 1 0 ; 1 0 0 0 1 ; 1 0 0 1 0 ; 1 0 1 0 1 ; 0 1 0 1 0)"
+        },
+        {
+          "id": "c",
+          "text": "(0 1 0 1 0 ; 1 0 0 0 1 ; 1 0 0 0 0 ; 0 0 1 0 0 ; 0 1 0 0 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0 1 0 1 0 ; 1 0 0 0 1 ; 1 0 0 0 0 ; 0 0 1 0 0 ; 0 0 0 1 0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne désigne l'origine et la colonne l'extrémité : A vers B et D ; B vers A et E ; C vers A ; D vers C ; E vers D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice associée M d'un graphe orienté de sommets A, B, C, D, E (dans cet ordre) vérifie M³ = (1 1 0 2 0 ; 1 0 2 0 1 ; 1 0 1 0 1 ; 0 1 0 1 0 ; 1 0 0 0 0). Combien de chaînes orientées de longueur 3 arrivent au sommet B, tous départs confondus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les chaînes qui arrivent en B se comptent dans la colonne de B : 1 + 0 + 0 + 1 + 0 = 2. La ligne de B compterait celles qui partent de B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le graphe orienté G ci-dessous, de sommets A, B, C, D et E. On donne M³ = (1 1 0 2 0 ; 1 0 2 0 1 ; 1 0 1 0 1 ; 0 1 0 1 0 ; 1 0 0 0 0) et M⁴ = (1 1 2 1 1 ; 2 1 0 2 0 ; 1 1 0 2 0 ; 1 0 1 0 1 ; 0 1 0 1 0). Combien de chaînes orientées de longueur 7 vont de E à C, et quelles sont-elles ?\n<svg viewBox=\"0 0 340 290\"><title>Graphe orienté G de sommets A, B, C, D, E à sept arcs</title><path d=\"M 102.6 41.7 Q 175 23 247.4 41.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"247.4,41.7 237.7,43.4 239.7,35.6\" fill=\"#0f172a\"/><path d=\"M 247.4 48.3 Q 175 67 102.6 48.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"102.6,48.3 112.3,46.6 110.3,54.4\" fill=\"#0f172a\"/><line x1=\"260\" y1=\"58\" x2=\"260\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"260,232 256,223 264,223\" fill=\"#0f172a\"/><line x1=\"247\" y1=\"245\" x2=\"103\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,245 112,241 112,249\" fill=\"#0f172a\"/><line x1=\"84.2\" y1=\"233.4\" x2=\"45.8\" y2=\"156.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"45.8,156.6 53.4,162.9 46.3,166.5\" fill=\"#0f172a\"/><line x1=\"45.8\" y1=\"133.4\" x2=\"84.2\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"84.2,56.6 83.7,66.5 76.6,62.9\" fill=\"#0f172a\"/><line x1=\"90\" y1=\"58\" x2=\"90\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"90,232 86,223 94,223\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"260\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"40\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"90\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 : E-D-C-A-B-A-D-C et E-D-C-A-B-E-D-C"
+        },
+        {
+          "id": "b",
+          "text": "1 seule, à savoir E-D-C-A-B-A-D-C"
+        },
+        {
+          "id": "c",
+          "text": "2 : E-D-C-A-B-A-D-C et E-D-C-A-D-E-D-C"
+        },
+        {
+          "id": "d",
+          "text": "3 : E-D-C-A-B-A-D-C, E-D-C-A-B-E-D-C et E-D-C-A-D-E-D-C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M⁷ = M⁴ × M³ : le coefficient (E ; C) est le produit de la ligne E de M⁴, (0 1 0 1 0), par la colonne C de M³, (0 2 1 0 0), soit 2. Depuis E on passe forcément par D, C puis A ; il reste à gagner C en quatre arcs : B-A-D-C ou B-E-D-C.",
+      "difficulty": 3
+    }
+  ]
+}
