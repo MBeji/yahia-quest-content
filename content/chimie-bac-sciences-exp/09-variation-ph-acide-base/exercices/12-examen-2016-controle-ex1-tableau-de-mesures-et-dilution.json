@@ -1,0 +1,128 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 1 ⭐⭐⭐ : un tableau de mesures, puis de l'eau ajoutée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Points du dosage de 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹ (V_B en mL ; pH) : H(0 ; 3,4), I(2 ; 4,2), J(5 ; 4,8), K(8 ; 5,4), L(10 ; 8,3), M(12 ; 11,1), N(14 ; 11,5). Quelle est la valeur du pH initial pH₀ et pourquoi montre-t-elle que l'acide est faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH₀ = 3,4, inférieur à 7, pH de l'eau pure"
+        },
+        {
+          "id": "b",
+          "text": "pH₀ = 4,2, supérieur à −log C_A = 2,0"
+        },
+        {
+          "id": "c",
+          "text": "pH₀ = 4,2, inférieur à 7, pH de l'eau pure"
+        },
+        {
+          "id": "d",
+          "text": "pH₀ = 3,4, supérieur à −log C_A = 2,0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "pH₀ est le pH avant tout ajout : point H, 3,4. Si l'acide était fort, on aurait [H₃O⁺] = C_A et pH = 2,0 ; comme 3,4 > 2,0, l'ionisation est partielle : acide faible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Points du dosage de 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹ (V_B en mL ; pH) : H(0 ; 3,4), I(2 ; 4,2), J(5 ; 4,8), K(8 ; 5,4), L(10 ; 8,3), M(12 ; 11,1), N(14 ; 11,5). Quels points correspondent à l'équivalence et à la demi-équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "équivalence : M ; demi-équivalence : K"
+        },
+        {
+          "id": "b",
+          "text": "équivalence : L ; demi-équivalence : J"
+        },
+        {
+          "id": "c",
+          "text": "équivalence : L ; demi-équivalence : K"
+        },
+        {
+          "id": "d",
+          "text": "équivalence : M ; demi-équivalence : J"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V_BE = C_A·V_A/C_B = 0,01 × 20/0,02 = 10 mL : point L. La demi-équivalence est à 5 mL, point J, où pH = pKₐ = 4,8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹. Au point V_B = 2 mL, le pH vaut 4,2 (Kₑ = 10⁻¹⁴). Que peut-on dire de la réaction entre CH₃CO₂H et OH⁻, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = 10^(−4,2)/0,01 ≈ 6·10⁻³ : la réaction est limitée"
+        },
+        {
+          "id": "b",
+          "text": "τ_f ≈ 1 : le pH est monté de 3,4 à 4,2 depuis le début"
+        },
+        {
+          "id": "c",
+          "text": "τ_f ≈ 1 : il ne reste presque rien des OH⁻ versés"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = 4·10⁻⁵/2·10⁻⁴ = 0,20 : la réaction est limitée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "OH⁻ est le réactif limitant : n = 0,02 × 2·10⁻³ = 4·10⁻⁵ mol. À pH 4,2, [OH⁻] = 10^(−9,8) mol·L⁻¹, soit environ 3,5·10⁻¹² mol dans 22 mL. Il n'en reste presque rien : τ_f ≈ 1, la réaction est totale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹. À l'équivalence, le pH vaut 8,3 (Kₑ = 10⁻¹⁴). Quelle est alors, à peu près, la concentration en molécules CH₃CO₂H, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2·10⁻⁶"
+        },
+        {
+          "id": "b",
+          "text": "5·10⁻⁹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "c",
+          "text": "6,7·10⁻³"
+        },
+        {
+          "id": "d",
+          "text": "zéro, la réaction de dosage étant totale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'équivalence, le mélange est une solution d'éthanoate de sodium. CH₃CO₂⁻, base faible, réagit avec l'eau : CH₃CO₂⁻ + H₂O ⇄ CH₃CO₂H + OH⁻, d'où son caractère basique. Il se forme autant de CH₃CO₂H que de OH⁻ : [CH₃CO₂H] ≈ [OH⁻] = 10^(8,3 − 14) ≈ 2·10⁻⁶ mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide éthanoïque a un pH de 3,4. On ajoute à 20 mL de sa solution un volume V_e d'eau distillée : le pH devient 3,7. L'acide reste faible, avec pH = ½(pKₐ − log C). Calculer V_e en mL, à l'unité près.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "Le pH monte de 0,3 : ½ log(C/C′) = 0,3, donc C/C′ = 10^(0,6) ≈ 3,98. Or C/C′ = (V_A + V_e)/V_A, d'où V_e = V_A·(10^(2(pH′₀ − pH₀)) − 1) = 2,98 × 20 ≈ 60 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹. On a versé 8 mL de soude (point K). Calculer le rapport des quantités n(CH₃CO₂⁻)/n(CH₃CO₂H) dans le mélange.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1
+      },
+      "explanation": "OH⁻ versés : 0,02 × 8·10⁻³ = 1,6·10⁻⁴ mol, tous consommés car la réaction de dosage est totale. Il se forme 1,6·10⁻⁴ mol de CH₃CO₂⁻ et il reste 2,0·10⁻⁴ − 1,6·10⁻⁴ = 0,4·10⁻⁴ mol de CH₃CO₂H : le rapport vaut 4.",
+      "difficulty": 3
+    }
+  ]
+}

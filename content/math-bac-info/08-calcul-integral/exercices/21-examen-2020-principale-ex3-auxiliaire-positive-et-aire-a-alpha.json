@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : signe d'une auxiliaire, asymptote et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "g(x) = 1 − (2x + 1)e^(−2x), avec g′(x) = 4x·e^(−2x).\nQue peut-on affirmer sur g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) ≤ 0 sur ℝ, et g(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "g(x) ≥ 0 sur ℝ, et g(0) = 0"
+        },
+        {
+          "id": "c",
+          "text": "g est négative avant 0, positive après 0"
+        },
+        {
+          "id": "d",
+          "text": "g est positive avant 0, négative après 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g′ a le signe de x : g décroît puis croît, son minimum est g(0) = 1 − 1 = 0 ✓. Le signe de g′ n'est pas celui de g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour courbe (C), et D : y = x + 1.\nQuel argument prouve que D est asymptote à (C) en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) et x + 1 tendent vers +∞"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x tend vers 1 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "(x + 1)e^(−2x) tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "e^(−2x) reste toujours positif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "D est asymptote quand l'écart f(x) − (x + 1) tend vers 0. Ici il vaut x·e^(−2x) + e^(−2x), dont les deux termes tendent vers 0 ✓. Avoir f(x)/x → 1 donne seulement une direction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′(x) = g(x), avec g(x) ≥ 0 sur ℝ et g nulle seulement en 0.\nQue peut-on en déduire sur f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle admet un minimum local en x = 0"
+        },
+        {
+          "id": "b",
+          "text": "elle est strictement croissante sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "elle décroît avant 0 puis croît après"
+        },
+        {
+          "id": "d",
+          "text": "elle admet un maximum local en x = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante ✓. En 0, f′ s'annule sans changer de signe : ce n'est pas un extremum.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour α > −1, A_α est l'aire entre la courbe de f(x) = x + 1 + (x + 1)e^(−2x), la droite y = x + 1 et les droites x = −1 et x = α.\nQuelle est l'expression de A_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²/4 + (α/2 + 3/4)e^(−2α)"
+        },
+        {
+          "id": "b",
+          "text": "e²/2 − (α + 3/2)e^(−2α)"
+        },
+        {
+          "id": "c",
+          "text": "e²/4 − (α/2 + 3/4)e^(−2α)"
+        },
+        {
+          "id": "d",
+          "text": "e²/4 − (α/2 + 1/2)e^(−2α)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'écart (x + 1)e^(−2x) est positif. Par parties (u = x + 1, v = −e^(−2x)/2), une primitive est −(x/2 + 3/4)e^(−2x). Entre −1 et α : e²/4 − (α/2 + 3/4)e^(−2α) ✓. Le crochet seul oublie l'intégrale restante.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2015 principale · Exercice 1 ⭐⭐⭐ : ammoniac et éthanamine, ionisation puis dosages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), une solution (S₁) d'ammoniac à 1,0·10⁻² mol·L⁻¹ a un pH de 10,6. Pour juger la force de NH₃ : quel pH aurait une solution de même concentration d'une monobase forte ?",
+      "answerKey": {
+        "value": 12.0,
+        "tolerance": 0.05
+      },
+      "explanation": "Une base forte réagit totalement avec l'eau : [OH⁻] = C = 10⁻² mol·L⁻¹ et pH = 14 + log C = 12. Le pH de (S₁), 10,6, est plus petit : NH₃ forme moins d'ions OH⁻, c'est une base faible, et NH₃ + H₂O ⇄ NH₄⁺ + OH⁻.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution d'ammoniac de concentration C₁ a un taux d'avancement final τ_f ; à 25 °C, son pH vaut 10,6 et C₁ = 1,0·10⁻² mol·L⁻¹. Quelle expression et quelle valeur obtient-on pour Kₐ₁ du couple NH₄⁺/NH₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kₐ₁ = Kₑ·(1 − τ_f)/(C₁·τ_f), soit environ 2,4·10⁻¹¹"
+        },
+        {
+          "id": "b",
+          "text": "Kₐ₁ = C₁·τ_f²/(1 − τ_f), soit environ 1,7·10⁻⁵"
+        },
+        {
+          "id": "c",
+          "text": "Kₐ₁ = C₁·τ_f/(1 − τ_f), soit environ 4,2·10⁻⁴"
+        },
+        {
+          "id": "d",
+          "text": "Kₐ₁ = Kₑ·(1 − τ_f)/(C₁·τ_f²), soit environ 6·10⁻¹⁰"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "K_b = [NH₄⁺][OH⁻]/[NH₃] = C₁·τ_f²/(1 − τ_f), et Kₐ₁ = Kₑ/K_b. Avec τ_f = 10^(−3,4)/10⁻² ≈ 0,040, Kₐ₁ = 10⁻¹⁴ × 0,96/(10⁻² × 1,6·10⁻³) ≈ 6·10⁻¹⁰.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose séparément 20 mL d'ammoniac et 20 mL d'éthanamine C₂H₅NH₂, deux solutions à 1,0·10⁻² mol·L⁻¹, par de l'acide chlorhydrique à 1,0·10⁻² mol·L⁻¹. Quel volume d'acide amène chacun à l'équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 mL pour les deux : seules les quantités de base comptent"
+        },
+        {
+          "id": "b",
+          "text": "plus de 20 mL pour la base la plus forte, qui réagit davantage avec l'eau"
+        },
+        {
+          "id": "c",
+          "text": "moins de 20 mL pour les deux, car chaque base n'est que peu ionisée"
+        },
+        {
+          "id": "d",
+          "text": "20 mL pour les deux, car les deux bases ont la même force"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La réaction de dosage, par exemple C₂H₅NH₂ + H₃O⁺ → C₂H₅NH₃⁺ + H₂O, est totale : elle consomme toute la base, ionisée ou non. V_AE = C_b·V_b/C_a = 20 mL dans les deux cas, quelle que soit la force de la base.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose 20 mL d'éthanamine C₂H₅NH₂ à 1,0·10⁻² mol·L⁻¹ par de l'acide chlorhydrique à 1,0·10⁻² mol·L⁻¹. Après 10 mL d'acide, le pH vaut 10,8. Que contient alors le mélange, à peu près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻⁴ mol de C₂H₅NH₂ et 1,0·10⁻⁴ mol de H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻⁴ mol de C₂H₅NH₂ et 1,0·10⁻⁴ mol de H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10⁻⁴ mol de C₂H₅NH₂ et autant de C₂H₅NH₃⁺"
+        },
+        {
+          "id": "d",
+          "text": "2,0·10⁻⁴ mol de C₂H₅NH₃⁺ et presque plus de C₂H₅NH₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a 2,0·10⁻⁴ mol de base et l'on verse 1,0·10⁻⁴ mol de H₃O⁺, réactif limitant d'une réaction totale : il reste 1,0·10⁻⁴ mol de C₂H₅NH₂ et il s'en forme autant de C₂H₅NH₃⁺. Les deux formes à parts égales, pH = pKₐ du couple : c'est la demi-équivalence.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on dose une solution (S₂) d'éthanamine à 1,0·10⁻² mol·L⁻¹ ; pKₐ du couple C₂H₅NH₃⁺/C₂H₅NH₂ : 10,8. Avec la relation approchée pH = ½(pKₑ + pKₐ + log C), calculer le pH initial, au dixième près.",
+      "answerKey": {
+        "value": 11.4,
+        "tolerance": 0.1
+      },
+      "explanation": "pH = ½(14 + 10,8 − 2) = 11,4. La relation est ici approchée : l'éthanamine est assez fortement ionisée, et le calcul exact donne environ 11,35.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, l'ammoniac à 1,0·10⁻² mol·L⁻¹ a un pH de 10,6. L'éthanamine a un couple acide/base de pKₐ = 10,8. Laquelle des deux bases est la plus forte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'ammoniac : à cette concentration, son pH 10,6 est le plus proche de 7"
+        },
+        {
+          "id": "b",
+          "text": "aucune : à la même concentration, elles ont la même force"
+        },
+        {
+          "id": "c",
+          "text": "l'éthanamine : le pKₐ de son acide conjugué est le plus grand"
+        },
+        {
+          "id": "d",
+          "text": "l'ammoniac : le pKₐ de son acide conjugué est le plus petit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Plus le pKₐ de l'acide conjugué est grand, plus la base est forte. Le pKₐ de NH₄⁺/NH₃, tiré du pH et de la concentration de l'ammoniac, est inférieur à 10,8 : l'éthanamine est la plus forte.",
+      "difficulty": 3
+    }
+  ]
+}
