@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 4 ⭐⭐⭐ : tangente, dérivabilité à droite en 0 et branche infinie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Soit f une fonction définie sur [0 ; +∞[ dont la courbe 𝒞 passe par A(1 ; 1) ; la tangente à 𝒞 en A a pour équation y = x.\nQue valent f(1) et f′(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) = 1 et f′(1) = 0"
+        },
+        {
+          "id": "b",
+          "text": "f(1) = 0 et f′(1) = 1"
+        },
+        {
+          "id": "c",
+          "text": "f(1) = 1 et f′(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f(1) = 0 et f′(1) = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A(1 ; 1) est sur 𝒞, donc f(1) = 1. f′(1) est le coefficient directeur de la tangente y = x, qui vaut 1 ✓. L'ordonnée à l'origine de cette tangente, 0, n'est ni f(1) ni f′(1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x²(1 − ln x) si x > 0, et f(0) = 0.\nQue vaut f(√e) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e/2"
+        },
+        {
+          "id": "c",
+          "text": "√e/2"
+        },
+        {
+          "id": "d",
+          "text": "3e/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ln √e = 1/2 et (√e)² = e, donc f(√e) = e × (1 − 1/2) = e/2 ✓. Il faut élever √e au carré, et ln √e n'est pas égal à 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x²(1 − ln x) si x > 0, et f(0) = 0.\nQuelle branche infinie la courbe de f admet-elle au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une asymptote horizontale, car f(x) a une limite finie"
+        },
+        {
+          "id": "b",
+          "text": "Une branche parabolique de direction (Ox), car f(x)/x → 0"
+        },
+        {
+          "id": "c",
+          "text": "Une asymptote oblique ayant la même direction que la droite y = x"
+        },
+        {
+          "id": "d",
+          "text": "Une branche parabolique de direction (Oy), car f(x)/x → −∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) → −∞ car x² → +∞ et 1 − ln x → −∞. De plus f(x)/x = x(1 − ln x) → −∞ : la courbe admet une branche parabolique de direction l'axe des ordonnées ✓. La tangente y = x au point d'abscisse 1 ne dit rien du comportement à l'infini.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x²(1 − ln x) si x > 0, et f(0) = 0.\nQue peut-on dire de f en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable à droite en 0 : demi-tangente horizontale"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable à droite : demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à droite en 0 : demi-tangente sur y = x"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas dérivable en 0, car le nombre ln 0 n'est pas défini"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le taux (f(x) − f(0))/x = x(1 − ln x) = x − x ln x tend vers 0 quand x → 0⁺, puisque x ln x → 0. f est donc dérivable à droite en 0, de nombre dérivé 0 : la courbe y admet une demi-tangente horizontale ✓. La valeur f(0) est définie à part, sans ln 0.",
+      "difficulty": 3
+    }
+  ]
+}

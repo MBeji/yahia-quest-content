@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 3 ⭐⭐⭐ : suite à facteur exponentiel variable et logarithme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit (Uₙ) la suite définie sur ℕ par U₀ = 1 et Uₙ₊₁ = e^(−n) × Uₙ.\nQue vaut U₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e⁻²"
+        },
+        {
+          "id": "b",
+          "text": "e⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "e⁻³"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "U₁ = e⁰ × U₀ = 1, puis U₂ = e⁻¹ × U₁ = e⁻¹ ✓. Le facteur utilisé pour passer de U₁ à U₂ correspond à n = 1, l'indice du terme de départ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (Uₙ) la suite définie sur ℕ par U₀ = 1 et Uₙ₊₁ = e^(−n) × Uₙ. On a Uₙ > 0 pour tout n.\nQuelle affirmation sur le sens de variation est exacte et justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strictement décroissante, car e^(−n) < 1 pour tout entier n"
+        },
+        {
+          "id": "b",
+          "text": "Croissante, car l'exponentielle est une fonction croissante"
+        },
+        {
+          "id": "c",
+          "text": "Décroissante au sens large, car e^(−n) ≤ 1 et Uₙ > 0"
+        },
+        {
+          "id": "d",
+          "text": "Géométrique décroissante, de raison constante égale à e⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Uₙ₊₁/Uₙ = e^(−n) ≤ 1 et Uₙ > 0 : la suite est décroissante. Pour n = 0 le facteur vaut 1, donc U₁ = U₀ : la décroissance n'est pas stricte à ce rang ✓. Le facteur dépend de n, la suite n'est pas géométrique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (Uₙ) la suite définie sur ℕ par U₀ = 1 et Uₙ₊₁ = e^(−n) × Uₙ. On a Uₙ > 0 et l'on pose Vₙ = ln(Uₙ), si bien que Vₙ₊₁ − Vₙ = −n.\nEn additionnant ces écarts à partir de V₀, quelle formule obtient-on pour Vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vₙ = −n(n − 1)/2"
+        },
+        {
+          "id": "b",
+          "text": "Vₙ = −n(n + 1)/2"
+        },
+        {
+          "id": "c",
+          "text": "Vₙ = −n²"
+        },
+        {
+          "id": "d",
+          "text": "Vₙ = −n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V₀ = ln 1 = 0 et Vₙ = V₀ − (0 + 1 + … + (n − 1)) = −n(n − 1)/2 ✓. La somme s'arrête au dernier écart, d'indice n − 1. La différence Vₙ₊₁ − Vₙ n'est pas constante : la suite (Vₙ) n'est pas arithmétique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (Uₙ) la suite définie sur ℕ par U₀ = 1 et Uₙ₊₁ = e^(−n) × Uₙ. On a Uₙ > 0 pour tout n.\nQuelle est la limite de (Uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "e⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour n ≥ 1, e^(−n) ≤ e⁻¹, donc 0 < Uₙ₊₁ ≤ e⁻¹ × Uₙ. Par récurrence, 0 < Uₙ ≤ (e⁻¹)ⁿ⁻¹, qui tend vers 0 : la limite est 0 ✓. Une suite décroissante et positive converge, mais 1 et e⁻¹ sont déjà dépassés par les premiers termes.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 4 ⭐⭐⭐ : branche infinie, bijection, suite récurrente et accroissements finis",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x.\nQuelles sont les limites de f en 1⁺ puis en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en 1⁺ et +∞ en +∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞ en 1⁺ et 0 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "+∞ en 1⁺ et +∞ en +∞"
+        },
+        {
+          "id": "d",
+          "text": "1 en 1⁺ et +∞ en +∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand x → 1⁺, ln x → 0 par valeurs positives et x → 1 : f(x) → +∞. En +∞, f(x) = 1/((ln x)/x), avec (ln x)/x → 0 par valeurs positives, donc f(x) → +∞ ✓. Le signe de ln x à droite de 1 décide la première limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. On a f′(x) = (ln x − 1)/(ln x)².\nQuel argument montre que f réalise une bijection de [e ; +∞[ sur [e ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(e) = e, et une fonction qui fixe une borne est bijective"
+        },
+        {
+          "id": "b",
+          "text": "f continue et strictement croissante, f(e) = e, f(x) → +∞"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) ne s'annule en aucun point de l'intervalle [e ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f est continue sur [e ; +∞[ et tend vers +∞ en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x > e, ln x > 1, donc f′(x) > 0 : f est continue et strictement croissante sur [e ; +∞[. Son image est [f(e) ; lim f[ = [e ; +∞[ ✓. La continuité seule n'assure pas l'unicité des antécédents, et f′(e) = 0 en la borne ne gêne pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On a uₙ ≥ e pour tout n.\nPourquoi la suite (uₙ) est-elle décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = uₙ(1 − ln uₙ)/ln uₙ, négatif ou nul"
+        },
+        {
+          "id": "b",
+          "text": "La fonction f est croissante sur [e ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = uₙ(ln uₙ − 1)/ln uₙ, négatif ou nul"
+        },
+        {
+          "id": "d",
+          "text": "Tous les termes uₙ sont minorés par le nombre e"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₁ − uₙ = uₙ/ln uₙ − uₙ = uₙ(1 − ln uₙ)/ln uₙ. Comme uₙ ≥ e, ln uₙ ≥ 1 : le numérateur est négatif ou nul et le dénominateur positif ✓. La croissance de f ne fixe pas à elle seule le sens de la suite, et un minorant non plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. On admet que f′(x) = 1/4 − (1/4)(1 − 2/ln x)².\nPour x ≥ e, quel raisonnement donne 0 ≤ f′(x) ≤ 1/4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 2/ln x est positif, donc son carré est inférieur à 1"
+        },
+        {
+          "id": "b",
+          "text": "(1 − 2/ln x)² est positif, donc f′(x) est compris entre 0 et 1/4"
+        },
+        {
+          "id": "c",
+          "text": "−1 ≤ 1 − 2/ln x < 1, donc son carré est entre 0 et 1"
+        },
+        {
+          "id": "d",
+          "text": "ln x ≥ 1, donc 1 − 2/ln x ≥ 1 et son carré dépasse 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x ≥ e donne ln x ≥ 1, donc 0 < 2/ln x ≤ 2 et −1 ≤ 1 − 2/ln x < 1. Le carré est entre 0 et 1, et f′(x) = 1/4 − (1/4) × carré est entre 0 et 1/4 ✓. La positivité du carré ne donne que la majoration, et 1 − 2/ln x change de signe en x = e².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On a uₙ ≥ e pour tout n, et 0 ≤ f′(x) ≤ 1/4 sur [e ; +∞[.\nQu'obtient-on en appliquant l'inégalité des accroissements finis entre e et uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|uₙ₊₁ − uₙ| ≤ (1/4)|uₙ − e|"
+        },
+        {
+          "id": "b",
+          "text": "|uₙ₊₁ − e| ≤ (1/4)|uₙ − e|"
+        },
+        {
+          "id": "c",
+          "text": "|uₙ₊₁ − e| ≥ (1/4)|uₙ − e|"
+        },
+        {
+          "id": "d",
+          "text": "|uₙ − e| ≤ (1/4)|uₙ₊₁ − e|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|f′| ≤ 1/4 sur [e ; +∞[ donne |f(uₙ) − f(e)| ≤ (1/4)|uₙ − e|. Or f(uₙ) = uₙ₊₁ et f(e) = e/ln e = e, d'où |uₙ₊₁ − e| ≤ (1/4)|uₙ − e| ✓. L'inégalité compare les écarts des images aux écarts des antécédents, dans ce sens.",
+      "difficulty": 3
+    }
+  ]
+}

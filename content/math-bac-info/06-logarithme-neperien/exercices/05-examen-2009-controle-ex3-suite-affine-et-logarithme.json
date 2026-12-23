@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 3 ⭐⭐⭐ : convergence et suite auxiliaire logarithmique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 6 et uₙ₊₁ = uₙ/3 + 2. On a uₙ > 3 pour tout n. On pose vₙ = ln(uₙ − 3).\nPourquoi vₙ existe-t-il pour tout entier n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que uₙ − 3 est strictement positif pour tout entier n"
+        },
+        {
+          "id": "b",
+          "text": "Parce que uₙ est lui-même strictement positif pour tout entier n"
+        },
+        {
+          "id": "c",
+          "text": "Parce que la fonction ln est définie sur ℝ tout entier"
+        },
+        {
+          "id": "d",
+          "text": "Parce que uₙ − 3 n'est égal à zéro pour aucun entier n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ln X n'existe que pour X > 0. Ici X = uₙ − 3, et uₙ > 3 donne X > 0 ✓. La positivité de uₙ ne suffit pas (uₙ = 1 donnerait ln(−2)), et être différent de zéro n'empêche pas d'être négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 6 et uₙ₊₁ = uₙ/3 + 2. On admet que (uₙ) est décroissante et que uₙ > 3 pour tout n.\nAvant tout calcul de limite, que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) converge vers 0, comme toute suite décroissante et positive"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) converge vers un réel ℓ tel que ℓ > 3"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) converge vers un réel ℓ tel que ℓ ≥ 3"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) tend vers −∞, puisqu'elle ne cesse de décroître"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une suite décroissante et minorée converge. À la limite, l'inégalité uₙ > 3 devient large : ℓ ≥ 3 ✓. Une suite décroissante et positive converge, mais pas forcément vers 0, et l'inégalité stricte n'est pas conservée en général.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 6 et uₙ₊₁ = uₙ/3 + 2. On a uₙ > 3 pour tout n et l'on pose vₙ = ln(uₙ − 3).\nQue vaut vₙ₊₁ en fonction de vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ − ln 9"
+        },
+        {
+          "id": "b",
+          "text": "vₙ/ln 3"
+        },
+        {
+          "id": "c",
+          "text": "vₙ − 3"
+        },
+        {
+          "id": "d",
+          "text": "vₙ − ln 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − 3 = uₙ/3 − 1 = (uₙ − 3)/3. Donc vₙ₊₁ = ln((uₙ − 3)/3) = ln(uₙ − 3) − ln 3 = vₙ − ln 3 ✓ : la suite est arithmétique. Le logarithme d'un quotient est la différence des logarithmes du numérateur et du dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 6 et uₙ₊₁ = uₙ/3 + 2. On a uₙ > 3 pour tout n et l'on pose vₙ = ln(uₙ − 3).\nQuelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 3¹⁻ⁿ",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = 3 + 3¹⁻ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 3 + 3ⁿ⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 3 + 3(1 − n)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − 3 = (uₙ − 3)/3, donc (vₙ) est arithmétique de raison −ln 3 et de premier terme ln 3 : vₙ = (1 − n) ln 3 = ln(3¹⁻ⁿ). Ainsi uₙ − 3 = 3¹⁻ⁿ et uₙ = 3 + 3¹⁻ⁿ ✓. Contrôle : n = 0 donne 6. On retrouve que uₙ tend vers 3.",
+      "difficulty": 3
+    }
+  ]
+}
