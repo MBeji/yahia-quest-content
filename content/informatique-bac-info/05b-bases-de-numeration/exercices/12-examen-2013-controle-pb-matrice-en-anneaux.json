@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un fichier codé remplace chaque lettre majuscule par son code ASCII écrit en hexadécimal, suivi de « # ». Le code de « A » est 65 et les lettres se suivent dans l'ordre alphabétique.\nUn abonné reçoit la ligne 4B#5A#4E#46#. Quelles lettres représente-t-elle ?",
+      "prompt": "Un fichier codé remplace chaque lettre majuscule par son code ASCII écrit en hexadécimal, suivi de « # ». Le code de « A » est 65 et les lettres se suivent dans l'ordre alphabétique.\nUn abonné reçoit la ligne 4B#59#4E#46#. Quelles lettres représente-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "JZNF"
+          "text": "JYNF"
         },
         {
           "id": "b",
-          "text": "KZMF"
+          "text": "KYMF"
         },
         {
           "id": "c",
-          "text": "JZMF"
+          "text": "JYMF"
         },
         {
           "id": "d",
-          "text": "KZNF"
+          "text": "KYNF"
         }
       ],
       "correctOption": "d",
-      "explanation": "4B = 4 × 16 + 11 = 75, soit K. 5A = 90, soit Z. 4E = 4 × 16 + 14 = 78, soit N. 46 = 70, soit F. La ligne code KZNF ✓. L'erreur typique est de décaler la valeur des lettres hexadécimales, par exemple de compter B pour 10 ou E pour 13.",
+      "explanation": "4B = 4 × 16 + 11 = 75, soit K. 59 = 5 × 16 + 9 = 89, soit Y. 4E = 4 × 16 + 14 = 78, soit N. 46 = 70, soit F. La ligne code KYNF ✓. L'erreur typique est de décaler la valeur des lettres hexadécimales, par exemple de compter B pour 10 ou E pour 13.",
       "difficulty": 2
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Le fichier F_Inter.txt reçoit une ligne par anneau de M, du bord vers le centre : chaque anneau est lu dans le sens des aiguilles d'une montre, depuis son coin haut gauche. F_Code.txt contient d'abord une ligne pour N, puis le codage de chaque ligne de F_Inter.txt.\nCombien de lignes F_Code.txt compte-t-il pour N = 9 ?",
+      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Le fichier F_Inter.txt reçoit une ligne par anneau de M, du bord vers le centre : chaque anneau est lu dans le sens des aiguilles d'une montre, depuis son coin haut gauche. Si N est impair, la case centrale forme à elle seule le dernier anneau. F_Code.txt contient d'abord une ligne pour N, puis le codage de chaque ligne de F_Inter.txt.\nCombien de lignes F_Code.txt compte-t-il pour N = 9 ?",
       "answerKey": {
         "value": 6
       },

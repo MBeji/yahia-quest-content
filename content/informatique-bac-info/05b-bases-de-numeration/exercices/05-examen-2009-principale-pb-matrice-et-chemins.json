@@ -75,27 +75,27 @@
     },
     {
       "type": "multi",
-      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nOn prend p = 8 et q = 10. Parmi les colonnes j = 2 à j = 6, lesquelles sont des chemins rectilignes ?",
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nOn prend p = 8 et q = 14. Parmi les colonnes j = 10 à j = 14, lesquelles sont des chemins rectilignes ?",
       "options": [
         {
           "id": "a",
-          "text": "j = 2"
+          "text": "j = 10"
         },
         {
           "id": "b",
-          "text": "j = 3"
+          "text": "j = 11"
         },
         {
           "id": "c",
-          "text": "j = 4"
+          "text": "j = 12"
         },
         {
           "id": "d",
-          "text": "j = 5"
+          "text": "j = 13"
         },
         {
           "id": "e",
-          "text": "j = 6"
+          "text": "j = 14"
         }
       ],
       "answerKey": {
@@ -105,7 +105,7 @@
           "e"
         ]
       },
-      "explanation": "On lit chaque colonne de la ligne 1 à la ligne 8. j = 2 : 0 1 1 0 0 1 1 0, deux 0 se suivent. j = 3 : 1 1 1 0 1 1 1 0, aucun doublet ✓. j = 4 : 0 0 0 1 1 1 1 0, des 0 se suivent. j = 5 : 1 0 1 1 1 1 1 0 ✓. j = 6 : 0 1 1 1 1 1 1 0 ✓. L'erreur typique est d'écarter une colonne dès qu'elle contient deux 0, même séparés.",
+      "explanation": "On lit chaque colonne de la ligne 1 à la ligne 8. j = 10 est refusée : les lignes 4 et 5 valent 0. j = 12 est refusée : les lignes 1 et 2 valent 0. Les colonnes j = 11, j = 13 et j = 14 n'ont jamais deux 0 voisins ✓. L'erreur typique est d'écarter une colonne dès qu'elle contient un 0, même isolé.",
       "difficulty": 3
     },
     {

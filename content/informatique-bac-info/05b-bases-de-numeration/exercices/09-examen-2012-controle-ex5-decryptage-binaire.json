@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nCombien de bits contiennent, au total, les lignes du fichier pour le message « Bac info juin 2012 » ?",
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur. Les espaces entre les mots ne sont pas écrites dans le fichier.\nCombien de bits contiennent, au total, les lignes du fichier pour le message « Bac info juin 2012 » ?",
       "answerKey": {
         "value": 120
       },
@@ -19,9 +19,9 @@
       "type": "numeric",
       "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nUne ligne du fichier commence par les bits 01101010. Quel est le code ASCII, en base 10, de son premier caractère ?",
       "answerKey": {
-        "value": 102
+        "value": 106
       },
-      "explanation": "Les bits à 1 ont les poids 64, 32, 4 et 2 : 64 + 32 + 4 + 2 = 102 ✓. C'est le code de la lettre « f ». L'erreur typique est de donner les poids à partir de la gauche, ce qui donne la même valeur que si l'on lisait le bloc à l'envers.",
+      "explanation": "Les bits à 1 ont les poids 64, 32, 8 et 2 : 64 + 32 + 8 + 2 = 106 ✓. C'est le code de la lettre « j ». L'erreur typique est de donner les poids à partir de la gauche, ce qui donne 86.",
       "difficulty": 2
     },
     {
