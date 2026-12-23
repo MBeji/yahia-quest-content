@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**122 subjects · 1289 chapters · 7086 exercises · 6 themes · 0 stub(s)**
+**122 subjects · 1289 chapters · 7108 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -115,7 +115,7 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 73 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 84 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 120 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 82 | 13 |
@@ -123,7 +123,7 @@
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
 | `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
-| `physique-bac-math` | Physique | bac-math | fr | 11 | 56 | 11 |
+| `physique-bac-math` | Physique | bac-math | fr | 11 | 67 | 11 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 83 | 13 |
