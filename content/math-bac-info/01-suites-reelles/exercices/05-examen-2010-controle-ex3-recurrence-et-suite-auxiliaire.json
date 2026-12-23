@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 3 ⭐⭐ : récurrence, monotonie, convergence et suite auxiliaire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3.\nOn veut montrer par récurrence que uₙ < 6 pour tout n de ℕ. L'initialisation est faite. Quel raisonnement établit l'hérédité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On suppose uₙ₊₁ < 6 ; alors uₙ/2 < 3, d'où uₙ < 6"
+        },
+        {
+          "id": "b",
+          "text": "On calcule u₁ = 4 puis u₂ = 5, tous deux inférieurs à 6 comme u₀"
+        },
+        {
+          "id": "c",
+          "text": "On suppose uₙ < 6 pour un entier n ; alors uₙ₊₁ = uₙ/2 + 3 < 6"
+        },
+        {
+          "id": "d",
+          "text": "On suppose uₙ < 6 pour tout n ; alors uₙ₊₁ < 6 aussi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'hérédité part de l'hypothèse au rang n, pour un entier n fixé, et aboutit au rang n + 1 : uₙ < 6 donne uₙ/2 < 3, donc uₙ₊₁ = uₙ/2 + 3 < 6 ✓. Partir de uₙ₊₁ < 6 suppose ce qu'il faut démontrer ; quelques termes calculés ne prouvent rien pour tous les entiers ; supposer la propriété vraie pour tout n la tient déjà pour acquise.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3. On admet que uₙ < 6 pour tout n.\nQuel calcul permet de conclure sur le sens de variation de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 6)/2 < 0 : la suite est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (6 − uₙ)/2 > 0 : la suite est croissante"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (uₙ + 6)/2 > 0 : la suite est croissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁/uₙ = 1/2 < 1 : la suite est décroissante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = uₙ/2 + 3 − uₙ = 3 − uₙ/2 = (6 − uₙ)/2. Comme uₙ < 6, cette différence est strictement positive : (uₙ) est croissante ✓. Le rapport uₙ₊₁/uₙ ne vaut pas 1/2, car le terme + 3 ne se simplifie pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3. On admet que (uₙ) converge vers un réel ℓ.\nQuelle est la valeur de ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = 3"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 2"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 0"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = 6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La suite uₙ₊₁ tend aussi vers ℓ. En passant à la limite dans uₙ₊₁ = uₙ/2 + 3, on obtient ℓ = ℓ/2 + 3, soit ℓ/2 = 3 et ℓ = 6 ✓. 2 n'est que le premier terme, 3 le terme constant de la relation, et ℓ = 0 oublierait ce terme constant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3. On pose vₙ = uₙ − 6.\nQuelles sont la raison q et le premier terme v₀ de la suite géométrique (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "q = 1/2 et v₀ = −4"
+        },
+        {
+          "id": "b",
+          "text": "q = 1/2 et v₀ = −6"
+        },
+        {
+          "id": "c",
+          "text": "q = 3 et v₀ = −4"
+        },
+        {
+          "id": "d",
+          "text": "q = 3 et v₀ = −6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "vₙ₊₁ = uₙ₊₁ − 6 = uₙ/2 − 3 = (uₙ − 6)/2 = vₙ/2 : la raison est 1/2. Et v₀ = u₀ − 6 = 2 − 6 = −4 ✓. La constante 3 de la relation n'est pas une raison, et il ne faut pas oublier u₀ dans le calcul de v₀.",
+      "difficulty": 2
+    }
+  ]
+}
