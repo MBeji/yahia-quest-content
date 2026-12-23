@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 4 ⭐⭐⭐ : dérivée, valeur en une solution non explicite, demi-tangente et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ. Quelle est l'expression de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1 − x eˣ"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1 − eˣ"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = −x eˣ"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1 + (2 − x) eˣ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dérivée de x est 1, et celle du produit (1 − x) eˣ est −eˣ + (1 − x) eˣ = −x eˣ. Donc f′(x) = 1 − x eˣ ✓. Multiplier les deux dérivées du produit donne 1 − eˣ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. En écrivant, pour x > 0, f(x) = x [1 + (1/x − 1) eˣ], quelle est la limite de f en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1/x − 1 tend vers −1, donc (1/x − 1) eˣ tend vers −∞, et le crochet aussi. Multiplié par x, qui tend vers +∞, on obtient −∞ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Comment la courbe se comporte-t-elle en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)/x → −1 : asymptote oblique de coefficient directeur −1"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x → 0 : branche parabolique de direction (O, i⃗)"
+        },
+        {
+          "id": "c",
+          "text": "f(x)/x → 1 : branche parabolique de direction y = x"
+        },
+        {
+          "id": "d",
+          "text": "f(x)/x → −∞ : branche parabolique de direction (O, j⃗)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x)/x = 1 + (1/x − 1) eˣ tend vers −∞. Un quotient infini donne une branche parabolique de direction l'axe des ordonnées ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Quelle est une équation de la demi-tangente T à (C) au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x + 1"
+        },
+        {
+          "id": "b",
+          "text": "y = x + 1"
+        },
+        {
+          "id": "c",
+          "text": "y = x"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(0) = 0 + 1 × 1 = 1. f′(x) = 1 − eˣ + (1 − x) eˣ = 1 − x eˣ, donc f′(0) = 1. La demi-tangente a pour équation y = x + 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On note α l'unique réel positif tel que α e^α = 1. Quelle égalité donne f(α) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(α) = (α² + α − 1)/α"
+        },
+        {
+          "id": "b",
+          "text": "f(α) = 2α − α²"
+        },
+        {
+          "id": "c",
+          "text": "f(α) = (α² − α + 1)/α"
+        },
+        {
+          "id": "d",
+          "text": "f(α) = 1/α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "α e^α = 1 donne e^α = 1/α. Alors f(α) = α + (1 − α)/α = (α² − α + 1)/α ✓. Remplacer e^α par α au lieu de son inverse donne 2α − α².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On note α l'unique réel positif tel que α e^α = 1. Quel est le sens de variation de f sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur [0 ; α], décroissante sur [α ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Décroissante sur [0 ; α], croissante sur [α ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Croissante sur [0 ; 1], décroissante sur [1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Décroissante sur [0 ; 1], croissante sur [1 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = 1 − x eˣ. Cette expression décroît, vaut 1 en 0 et s'annule en α : f′ est positive avant α et négative après ✓. En 1, f′ vaut 1 − e, ce n'est pas là qu'elle s'annule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f définie sur [0 ; +∞[ par f(x) = x + (1 − x) eˣ, de courbe (C) dans un repère orthonormé. La fonction F(x) = (2 − x) eˣ + x²/2 est une primitive de f. Quelle est l'aire, en unités d'aire, du domaine limité par (C), l'axe des abscisses et les droites x = 0 et x = 1, sachant que f > 0 sur [0 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e + 1/2"
+        },
+        {
+          "id": "b",
+          "text": "e − 1/2"
+        },
+        {
+          "id": "c",
+          "text": "e − 5/2"
+        },
+        {
+          "id": "d",
+          "text": "e − 3/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'aire vaut F(1) − F(0) = (e + 1/2) − 2 = e − 3/2 ✓. F(0) vaut 2, et non 0 : s'arrêter à F(1) donne e + 1/2.",
+      "difficulty": 3
+    }
+  ]
+}
