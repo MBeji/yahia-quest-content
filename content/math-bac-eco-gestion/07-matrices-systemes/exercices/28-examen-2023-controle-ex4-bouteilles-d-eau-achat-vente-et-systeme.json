@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 4 ⭐⭐ : termes d'un déterminant, produit de matrices, achat et vente de bouteilles",
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 4 ⭐⭐ : déterminants de deux matrices, produit de matrices, achat et vente de bouteilles",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,63 +7,27 @@
   "displayOrder": 28,
   "questions": [
     {
-      "type": "matching",
-      "prompt": "On développe par la première colonne le déterminant de A = (1 1 1 ; 6 10 15 ; 3 4 5). Associer chaque élément à sa valeur, signe du développement compris.",
+      "prompt": "Soit A = (1 1 1 ; 6 10 15 ; 3 4 5) et C = (1 1 1 ; 6 10 15 ; 6 8 10). Que valent dét(A) et dét(C) ?",
       "options": [
         {
-          "id": "l1",
-          "text": "terme du coefficient 1 (ligne 1)"
+          "id": "a",
+          "text": "dét(A) = −1 et dét(C) = −1"
         },
         {
-          "id": "l2",
-          "text": "terme du coefficient 6 (ligne 2)"
+          "id": "b",
+          "text": "dét(A) = 11 et dét(C) = 22"
         },
         {
-          "id": "l3",
-          "text": "terme du coefficient 3 (ligne 3)"
+          "id": "c",
+          "text": "dét(A) = 11 et dét(C) = 11"
         },
         {
-          "id": "l4",
-          "text": "déterminant de A"
-        },
-        {
-          "id": "r1",
-          "text": "−10"
-        },
-        {
-          "id": "r2",
-          "text": "−6"
-        },
-        {
-          "id": "r3",
-          "text": "15"
-        },
-        {
-          "id": "r4",
-          "text": "−1"
+          "id": "d",
+          "text": "dét(A) = −1 et dét(C) = −2"
         }
       ],
-      "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r1"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r3"
-          ],
-          [
-            "l4",
-            "r4"
-          ]
-        ]
-      },
-      "explanation": "Les signes sont + − +. On a 1 × |10 15 ; 4 5| = −10, puis −6 × |1 1 ; 4 5| = −6 et 3 × |1 1 ; 10 15| = 15. La somme vaut −1, non nul : A est inversible.",
+      "correctOption": "d",
+      "explanation": "Par la première colonne, dét(A) = 1 × (−10) − 6 × 1 + 3 × 5 = −1 et dét(C) = 1 × (−20) − 6 × 2 + 6 × 5 = −2. Les deux sont non nuls : A et C sont inversibles. La ligne 3 de C est le double de celle de A, mais les deux déterminants ne sont pas égaux. Additionner sans alterner les signes donne 11 et 22.",
       "difficulty": 2
     },
     {
@@ -91,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3, 0,5 et 0,75 dinar, les prix de vente 0,6, 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Quelle équation traduit le prix de vente total des bouteilles ?",
+      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3 ; 0,5 et 0,75 dinar, les prix de vente 0,6 ; 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Quelle équation traduit le prix de vente total des bouteilles ?",
       "options": [
         {
           "id": "a",
@@ -135,11 +99,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La ligne (3 4 5) s'obtient en divisant par 2 les coefficients 6, 8 et 10. Pour garder des équations équivalentes, on divise les deux membres : 3x + 4y + 5z = m/2.",
+      "explanation": "La ligne (3 4 5) s'obtient en divisant par 2 les coefficients 6, 8 et 10. Pour garder des équations équivalentes, on divise les deux membres : 3x + 4y + 5z = m/2. Avec m = 56640, on obtient 28320.",
       "difficulty": 2
     },
     {
-      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3, 0,5 et 0,75 dinar, les prix de vente 0,6, 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Combien de bouteilles de 0,5 L, 1,5 L et 2 L a-t-il achetées ?",
+      "prompt": "Un commerçant achète 7320 bouteilles d'eau de 0,5 L, 1,5 L et 2 L, en nombres x, y, z. Les prix d'achat unitaires sont 0,3 ; 0,5 et 0,75 dinar, les prix de vente 0,6 ; 0,8 et 1 dinar. Il paie 3492 dinars et réalise un bénéfice de 2172 dinars. Combien de bouteilles de 0,5 L, 1,5 L et 2 L a-t-il achetées ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +111,7 @@
         },
         {
           "id": "b",
-          "text": "480, 5400 et 1440"
+          "text": "5400, 480 et 1440"
         },
         {
           "id": "c",

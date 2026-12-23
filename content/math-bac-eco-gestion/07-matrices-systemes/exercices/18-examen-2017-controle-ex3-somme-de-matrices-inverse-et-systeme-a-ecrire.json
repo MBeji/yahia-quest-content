@@ -51,31 +51,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Par définition, C est l'inverse de A lorsque A × C = I₃, et une seule de ces deux égalités suffit pour des matrices carrées. Que A et C soient chacune inversibles ne les lie pas l'une à l'autre, et C − B = A ne fait que répéter la définition de C.",
+      "explanation": "Par définition, C est l'inverse de A lorsque A × C = C × A = I₃, et une seule de ces deux égalités suffit pour des matrices carrées. Que A et C soient chacune inversibles ne les lie pas l'une à l'autre, et C − B = A ne fait que répéter la définition de C.",
       "difficulty": 1
     },
     {
-      "prompt": "Soit A = (1 1 −1/2 ; 1/2 3 2 ; 0 1 1). En développant dét(A) par rapport à la première colonne, quelle égalité est correcte ?",
+      "prompt": "Soit A = (1 1 −1/2 ; 1/2 3 2 ; 0 1 1), X = (x ; y ; z) et V une colonne de trois réels. Calculer dét(A). Combien de solutions le système A × X = V a-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "dét(A) = 1 × 1 + (1/2) × (3/2) + 0 = 7/4"
+          "text": "Une seule, car dét(A) = 7/4"
         },
         {
           "id": "b",
-          "text": "dét(A) = 1 × 5 − (1/2) × (3/2) + 0 = 17/4"
+          "text": "Cela dépend de V, car dét(A) = 7/4"
         },
         {
           "id": "c",
-          "text": "dét(A) = 1 × 1 − (1/2) × (1/2) + 0 = 3/4"
+          "text": "Cela dépend de V, car dét(A) = 1/4"
         },
         {
           "id": "d",
-          "text": "dét(A) = 1 × 1 − (1/2) × (3/2) + 0 = 1/4"
+          "text": "Une seule, car dét(A) = 1/4"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les mineurs utiles sont |3 2 ; 1 1| = 3 − 2 = 1 et |1 −1/2 ; 1 1| = 1 + 1/2 = 3/2, avec les signes + −. On obtient 1 − 3/4 = 1/4, non nul : A est inversible.",
+      "explanation": "Par la première colonne : dét(A) = 1 × |3 2 ; 1 1| − (1/2) × |1 −1/2 ; 1 1| + 0 = 1 − (1/2) × (3/2) = 1/4. Il est non nul, donc A est inversible et X = A⁻¹ × V est la seule solution, quelle que soit la colonne V. Oublier le signe − du deuxième terme donne 7/4.",
       "difficulty": 2
     },
     {

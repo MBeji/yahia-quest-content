@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2024 · session principale · Exercice 3 ⭐⭐ : déterminant, matrice inverse, durées à convertir et nombres de pièces",
+  "title": "🏛️ Bac 2024 · session principale · Exercice 3 ⭐⭐ : matrice inverse, solution d'un système, durées à convertir et nombres de pièces",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit A = (4 2 5 ; 3 1 2 ; 170 85 215) et B = (−45 5 1 ; 305 −10 −7 ; −85 0 2). On calcule A × B = 5 I₃. Que valent dét(A) et A⁻¹ ?",
+      "prompt": "Soit A = (4 2 5 ; 3 1 2 ; 170 85 215), B = (−45 5 1 ; 305 −10 −7 ; −85 0 2), X = (x ; y ; z) et V une colonne de trois réels. Calculer A × B, puis exprimer la solution X du système A × X = V.",
       "options": [
         {
           "id": "a",
-          "text": "dét(A) = 5 et A⁻¹ = (1/5) × B"
+          "text": "X = (1/5) × V × B"
         },
         {
           "id": "b",
-          "text": "dét(A) = −5 et A⁻¹ = −(1/5) × B"
+          "text": "X = 5 × B × V"
         },
         {
           "id": "c",
-          "text": "dét(A) = −5 et A⁻¹ = (1/5) × B"
+          "text": "X = (1/5) × B × V"
         },
         {
           "id": "d",
-          "text": "dét(A) = 5 et A⁻¹ = −(1/5) × B"
+          "text": "X = 5 × V × B"
         }
       ],
       "correctOption": "c",
-      "explanation": "Par la première colonne : 4 × (215 − 170) − 3 × (430 − 425) + 170 × (4 − 5) = 180 − 15 − 170 = −5. L'inverse se lit sur le produit : A × ((1/5) × B) = I₃. Le déterminant n'est pas le nombre 5 de ce produit.",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne −180 + 610 − 425 = 5, et au total A × B = 5 I₃. Donc A est inversible, d'inverse (1/5) × B, et X = A⁻¹ × V = (1/5) × B × V. V × B n'existe pas : une colonne d'ordre 3 × 1 ne se multiplie pas par une matrice d'ordre 3 × 3. Le déterminant se calcule par la première colonne : 4 × 45 − 3 × 5 + 170 × (−1) = −5. Il est non nul, mais ce n'est pas le nombre 5 du produit.",
       "difficulty": 2
     },
     {
@@ -75,7 +75,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On convertit les minutes en fraction d'heure : 30 min = 0,5 h, 15 min = 0,25 h et 45 min = 0,75 h, d'où 8,5x + 4,25y + 10,75z = 7785. En multipliant l'équation par 20, on obtient 170x + 85y + 215z = 155700.",
+      "explanation": "On convertit les minutes en fraction d'heure : 30 min = 0,5 h, 15 min = 0,25 h et 45 min = 0,75 h, d'où 8,5x + 4,25y + 10,75z = 7785.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. Pour 7280 kg d'acier, 1870 kg de peinture et 7785 heures de travail, on écrit les équations de l'acier, de la peinture et de la durée, en kilogrammes et en heures. On veut obtenir A × X = V avec A = (4 2 5 ; 3 1 2 ; 170 85 215) et X = (x ; y ; z). Que faut-il faire aux équations de l'acier et de la durée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser l'acier par 2 et multiplier la durée par 60"
+        },
+        {
+          "id": "b",
+          "text": "Multiplier l'acier par 2 et multiplier la durée par 20"
+        },
+        {
+          "id": "c",
+          "text": "Diviser l'acier par 2 et multiplier la durée par 20"
+        },
+        {
+          "id": "d",
+          "text": "Multiplier l'acier par 2 et multiplier la durée par 60"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acier donne 8x + 4y + 10z = 7280 : on divise par 2 pour obtenir la ligne (4 2 5). La durée donne 8,5x + 4,25y + 10,75z = 7785 : on multiplie par 20 pour obtenir (170 85 215). La peinture ne change pas, et V = (3640 ; 1870 ; 155700). Multiplier la durée par 60 donnerait des minutes, soit 510 pour le premier coefficient.",
       "difficulty": 2
     },
     {
@@ -95,7 +119,7 @@
         },
         {
           "id": "d",
-          "text": "400, 320 et 250"
+          "text": "320, 400 et 250"
         }
       ],
       "correctOption": "a",

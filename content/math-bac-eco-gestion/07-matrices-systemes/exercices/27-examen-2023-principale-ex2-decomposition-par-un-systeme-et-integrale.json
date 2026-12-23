@@ -50,7 +50,7 @@
         },
         {
           "id": "b",
-          "text": "a(x − 1)² + b(x + 2)(x − 1) + c"
+          "text": "a(x − 1) + b(x + 2)(x − 1)² + c(x + 2)"
         },
         {
           "id": "c",
@@ -114,7 +114,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Calculer l'intégrale de 3 à 6 de la fonction définie par f(x) = (2x² − 6x − 11)/((x + 2)(x − 1)²).",
+      "prompt": "Soit f(x) = (2x² − 6x − 11)/((x + 2)(x − 1)²) pour x > 1. On admet qu'il existe trois réels a, b, c tels que f(x) = a/(x + 2) + b/(x − 1) + c/(x − 1)² pour tout x > 1. Calculer l'intégrale de f de 3 à 6.",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On décompose f en trois fractions simples dont les coefficients se calculent par un système, puis on prend une primitive de chacune. Entre 3 et 6, les logarithmes donnent ln 8 + ln 5 − ln 5 − ln 2 = 2 ln 2, et le terme en 1/(x − 1) donne −3/2.",
+      "explanation": "En réduisant au même dénominateur, on trouve a = 1, b = 1 et c = −5. Une primitive de f est donc ln(x + 2) + ln(x − 1) + 5/(x − 1). Entre 3 et 6, les logarithmes donnent ln 8 + ln 5 − ln 5 − ln 2 = 2 ln 2, et le dernier terme donne 1 − 5/2 = −3/2. L'intégrale vaut 2 ln 2 − 3/2.",
       "difficulty": 3
     }
   ]

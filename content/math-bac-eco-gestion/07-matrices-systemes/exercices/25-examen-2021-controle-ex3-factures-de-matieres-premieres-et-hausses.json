@@ -7,7 +7,7 @@
   "displayOrder": 25,
   "questions": [
     {
-      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5, 2,5 et 4 mille dinars. Avec Q = (20 30 10 ; 20 10 40 ; 30 20 30) et P = (5 ; 2,5 ; 4), que donnent le produit Q × P et le coût mensuel total, en milliers de dinars ?",
+      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5 ; 2,5 et 4 mille dinars. Avec Q = (20 30 10 ; 20 10 40 ; 30 20 30) et P = (5 ; 2,5 ; 4), que donnent le produit Q × P et le coût mensuel total, en milliers de dinars ?",
       "options": [
         {
           "id": "a",
@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5, 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quelle équation traduit directement la hausse de la facture de F₂, en milliers de dinars ?",
+      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5 ; 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quelle équation traduit directement la hausse de la facture de F₂, en milliers de dinars ?",
       "options": [
         {
           "id": "a",
@@ -80,15 +80,39 @@
         },
         {
           "id": "d",
-          "text": "x + 0,25y + 1,6z = 292"
+          "text": "100x + 25y + 160z = 292"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour F₂, la hausse sur M₁ vaut 20 × 5 × x/100 = x, sur M₂ 10 × 2,5 × y/100 = 0,25y et sur M₃ 40 × 4 × z/100 = 1,6z. Leur somme est 7. En multipliant par 20, on obtient 20x + 5y + 32z = 140.",
+      "explanation": "Pour F₂, la hausse sur M₁ vaut 20 × 5 × x/100 = x, sur M₂ 10 × 2,5 × y/100 = 0,25y et sur M₃ 40 × 4 × z/100 = 1,6z. Leur somme est 7.",
       "difficulty": 2
     },
     {
-      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5, 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quels sont les pourcentages (x ; y ; z) de hausse ?",
+      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5 ; 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. On écrit une équation par fournisseur, dans l'ordre F₁, F₂, F₃, puis on multiplie certaines équations pour obtenir A × X = V, avec A = (20 15 8 ; 20 5 32 ; 15 5 12) et X = (x ; y ; z). Quelle est la colonne V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(120 ; 140 ; 160)"
+        },
+        {
+          "id": "b",
+          "text": "(60 ; 70 ; 80)"
+        },
+        {
+          "id": "c",
+          "text": "(120 ; 140 ; 80)"
+        },
+        {
+          "id": "d",
+          "text": "(60 ; 70 ; 160)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les hausses donnent x + 0,75y + 0,4z = 6 pour F₁, x + 0,25y + 1,6z = 7 pour F₂ et 1,5x + 0,5y + 1,2z = 8 pour F₃. Pour retrouver les lignes de A, on multiplie les deux premières équations par 20 et la troisième par 10 : V = (120 ; 140 ; 80). Multiplier les trois par 20 donnerait 160 au lieu de 80.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5 ; 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quels sont les pourcentages (x ; y ; z) de hausse ?",
       "options": [
         {
           "id": "a",
@@ -96,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "(2,5 ; 4 ; 2)"
+          "text": "(4 ; 2,5 ; 2)"
         },
         {
           "id": "c",
@@ -112,7 +136,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5, 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quel est le coût mensuel total des trois matières après les hausses, en milliers de dinars ?",
+      "prompt": "Une usine reçoit chaque mois de trois fournisseurs F₁, F₂, F₃ les matières M₁, M₂, M₃. En tonnes, F₁ livre 20, 30 et 10 ; F₂ livre 20, 10 et 40 ; F₃ livre 30, 20 et 30. La tonne coûte 5 ; 2,5 et 4 mille dinars. Après des hausses de x % sur M₁, y % sur M₂ et z % sur M₃, les factures de F₁, F₂, F₃ augmentent de 6, 7 et 8 mille dinars. Quel est le coût mensuel total des trois matières après les hausses, en milliers de dinars ?",
       "options": [
         {
           "id": "a",
