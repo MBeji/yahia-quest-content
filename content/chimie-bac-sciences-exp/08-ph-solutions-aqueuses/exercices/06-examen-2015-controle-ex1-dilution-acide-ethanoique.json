@@ -1,0 +1,176 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Exercice 1 ⭐⭐⭐ : un acide éthanoïque qu'on dilue, puis l'acide méthanoïque",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une solution (S₁) d'acide éthanoïque de concentration C₁ = 0,2 mol·L⁻¹ a un taux d'avancement final τ_f1 = 9·10⁻³. Quelle proposition justifie que l'acide est faible et écrit correctement sa réaction avec l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faible, car τ_f1 < 1 : CH₃CO₂H + H₂O ⇄ CH₃CO₂⁻ + H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "Faible, car τ_f1 < 1 : CH₃CO₂H + H₂O → CH₃CO₂⁻ + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Faible, car C₁ < 1 mol·L⁻¹ : CH₃CO₂H + H₂O ⇄ CH₃CO₂⁻ + H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "Faible, car C₁ < 1 mol·L⁻¹ : CH₃CO₂H + H₂O → CH₃CO₂⁻ + H₃O⁺"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un taux d'avancement final inférieur à 1 signifie que la réaction avec l'eau est limitée : on l'écrit avec une double flèche. La concentration de la solution ne dit rien de la force de l'acide.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution d'acide éthanoïque a une concentration C₁ et un taux d'avancement final τ_f1 ; les ions de l'eau sont négligés. Quelle expression du pKₐ₁ du couple CH₃CO₂H/CH₃CO₂⁻ obtient-on, et avec quelle approximation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ₁ = −log(τ_f1²·C₁), en supposant τ_f1 voisin de 1"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ₁ = −log(τ_f1²·C₁), en négligeant τ_f1 devant 1"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ₁ = −log(τ_f1·C₁), en négligeant τ_f1 devant 1"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ₁ = −log(τ_f1·C₁), en supposant τ_f1 voisin de 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[H₃O⁺] = [CH₃CO₂⁻] = τ_f1·C₁ et [CH₃CO₂H] = C₁·(1 − τ_f1). Donc Kₐ₁ = C₁·τ_f1² / (1 − τ_f1) ≈ C₁·τ_f1² quand τ_f1 est négligeable devant 1. Avec C₁ = 0,2 mol·L⁻¹ et τ_f1 = 9·10⁻³, on obtient pKₐ₁ ≈ 4,79. Le sujet annonce 4,75 : τ_f1 y est arrondi à un seul chiffre (9,4·10⁻³ donnerait 4,75).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution (S₁) d'acide éthanoïque de concentration C₁ = 0,2 mol·L⁻¹ a un taux d'avancement final τ_f1 = 9·10⁻³. Calculer son pH, noté pH₁, au centième près (les ions de l'eau sont négligés).",
+      "answerKey": {
+        "value": 2.74,
+        "tolerance": 0.015
+      },
+      "explanation": "La concentration en ions H₃O⁺ est la part de l'acide qui a réagi : [H₃O⁺] = 9·10⁻³ × 0,2 = 1,8·10⁻³ mol·L⁻¹, d'où pH₁ ≈ 2,74.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dilue une solution d'acide éthanoïque de concentration C₁ et de taux d'avancement final τ_f1 ; la solution obtenue, de concentration C, reste faiblement ionisée. Quelle expression donne son taux d'avancement final τ_f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = τ_f1·√(C/C₁)"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = τ_f1·C₁/C"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = τ_f1·√(C₁/C)"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = τ_f1·C/C₁"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La température est inchangée, donc Kₐ garde sa valeur. Pour un acide faiblement ionisé, Kₐ ≈ C·τ_f² avant comme après : C·τ_f² = C₁·τ_f1², d'où τ_f = τ_f1·√(C₁/C).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution (S₁) d'acide éthanoïque (C₁ = 0,2 mol·L⁻¹, τ_f1 = 9·10⁻³) est diluée : à un volume V₁ de (S₁) on ajoute un volume d'eau pure égal à 3 V₁. L'acide reste faiblement ionisé. Quels sont le pH et le taux d'avancement final de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH ≈ 3,05 et τ_f ≈ 3,6·10⁻²"
+        },
+        {
+          "id": "b",
+          "text": "pH ≈ 3,05 et τ_f ≈ 1,8·10⁻²"
+        },
+        {
+          "id": "c",
+          "text": "pH ≈ 3,35 et τ_f ≈ 1,8·10⁻²"
+        },
+        {
+          "id": "d",
+          "text": "pH ≈ 3,35 et τ_f ≈ 3,6·10⁻²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le volume final est 4 V₁, donc C₁/C = 4. Pour un acide faible, le pH augmente de ½ log 4 ≈ 0,30, soit pH ≈ 3,05, et τ_f est multiplié par √4 = 2, soit 1,8·10⁻².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ajoute de l'eau pure à une solution d'acide éthanoïque, à température constante. L'acide reste faiblement ionisé. Quel est l'effet de cette dilution sur la constante Kₐ du couple et sur le pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kₐ augmente et le pH augmente"
+        },
+        {
+          "id": "b",
+          "text": "Kₐ est inchangée et le pH s'abaisse",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "c",
+          "text": "Kₐ augmente et le pH diminue"
+        },
+        {
+          "id": "d",
+          "text": "Kₐ est inchangée et le pH augmente"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Kₐ ne dépend que de la température : la dilution ne la change pas. La concentration diminue, [H₃O⁺] aussi, et le pH augmente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution (S₂) d'acide méthanoïque HCO₂H, faiblement dissocié, de concentration C₂ = 0,1 mol·L⁻¹, a un pH de 2,37. Calculer le pKₐ₂ du couple HCO₂H/HCO₂⁻, au centième près.",
+      "answerKey": {
+        "value": 3.74,
+        "tolerance": 0.025
+      },
+      "explanation": "Pour un acide faible faiblement ionisé, pH = ½ (pKₐ − log C), donc pKₐ₂ = 2 × 2,37 + log 0,1 = 4,74 − 1 = 3,74, soit environ 3,75.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le couple de l'acide éthanoïque a un pKₐ de 4,75 à 25 °C. Une solution d'acide méthanoïque, faiblement dissocié, de concentration 0,1 mol·L⁻¹, a un pH de 2,37. Lequel des deux acides est le plus fort, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide méthanoïque : son pKₐ est le plus petit des deux"
+        },
+        {
+          "id": "b",
+          "text": "L'acide éthanoïque : son pKₐ est le plus grand des deux",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        },
+        {
+          "id": "c",
+          "text": "L'acide éthanoïque : sa molécule est la plus longue des deux"
+        },
+        {
+          "id": "d",
+          "text": "L'acide méthanoïque : sa molécule est la plus courte des deux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La relation pKₐ = 2 pH + log C donne pour l'acide méthanoïque un pKₐ inférieur à 4,75. Le plus petit pKₐ désigne l'acide le plus fort ; la taille de la molécule n'est pas un critère.",
+      "difficulty": 2
+    }
+  ]
+}
