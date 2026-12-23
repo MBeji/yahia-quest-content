@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 4 ⭐⭐⭐ : PGCD des solutions et carrés modulo 3",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit (a ; b) un couple d'entiers vérifiant 5a − 7b = 3, et d = a ∧ b. Quelles sont exactement les valeurs que d peut prendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 seulement"
+        },
+        {
+          "id": "b",
+          "text": "1 ou 3"
+        },
+        {
+          "id": "c",
+          "text": "3 seulement"
+        },
+        {
+          "id": "d",
+          "text": "1, 5 ou 7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "d divise a et b, donc il divise 5a − 7b = 3 : d vaut 1 ou 3. Les deux cas se produisent : (2 ; 1) a pour PGCD 1 et (9 ; 6) a pour PGCD 3 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (x ; y) un couple d'entiers vérifiant 5x² − 7y² = 3. Quelle congruence modulo 3 en découle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² ≡ y² [3]"
+        },
+        {
+          "id": "b",
+          "text": "2x² ≡ y² + 1 [3]"
+        },
+        {
+          "id": "c",
+          "text": "2x ≡ y [3]"
+        },
+        {
+          "id": "d",
+          "text": "2x² ≡ y² [3]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Modulo 3, 5 ≡ 2, 7 ≡ 1 et 3 ≡ 0. L'égalité devient 2x² − y² ≡ 0, soit 2x² ≡ y² [3] ✓. Le second membre 3 est congru à 0, et non à 1 ; on ne supprime pas les carrés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche, pour chacune des valeurs que peut prendre a ∧ b, un exemple de solution (a ; b) de 5a − 7b = 3. Quelle paire de couples convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 1) et (16 ; 11)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 1) et (6 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 1) et (9 ; 6)"
+        },
+        {
+          "id": "d",
+          "text": "(9 ; 6) et (30 ; 21)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(2 ; 1) : 10 − 7 = 3 et PGCD 1. (9 ; 6) : 45 − 42 = 3 et PGCD 3 ✓. Le couple (16 ; 11) est une solution de PGCD 1, comme (2 ; 1) ; (30 ; 21) est de PGCD 3, comme (9 ; 6) ; (6 ; 3) n'est pas une solution, car 30 − 21 = 9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un carré d'entier est congru à 0 ou à 1 modulo 3. Pourquoi l'équation suivante n'a-t-elle aucune solution (x ; y) dans ℤ × ℤ ?\n5x² − 7y² = 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il faut x ≡ y ≡ 0 [3], or 9 ne divise pas 3"
+        },
+        {
+          "id": "b",
+          "text": "Aucun couple de carrés ne convient modulo 3"
+        },
+        {
+          "id": "c",
+          "text": "L'équation 5x − 7y = 3 n'a pas de solution"
+        },
+        {
+          "id": "d",
+          "text": "La différence 5 − 7 = −2 ne divise pas 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Modulo 3, l'équation donne 2x² ≡ y². Avec x², y² dans {0 ; 1}, seul x² ≡ y² ≡ 0 convient, donc 3 divise x et y. Alors 9 divise x² et y², donc 5x² − 7y², c'est-à-dire 3 : impossible ✓. Le couple nul modulo 3 passe le test, il faut donc aller jusqu'à 9.",
+      "difficulty": 3
+    }
+  ]
+}

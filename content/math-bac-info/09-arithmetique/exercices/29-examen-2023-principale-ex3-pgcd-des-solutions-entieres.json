@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 3 ⭐⭐⭐ : PGCD des solutions d'une équation entière",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Quel argument prouve que 3 ne divise pas b = 7 × 5²⁰²³ + 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b ≡ 7 × 1 + 3 ≡ 1 [3], car 5² ≡ 1 [3]"
+        },
+        {
+          "id": "b",
+          "text": "3 ne divise ni 5 ni 7, et cela suffit pour b"
+        },
+        {
+          "id": "c",
+          "text": "b ≡ 7 × 2 + 3 ≡ 2 [3], car 2023 est impair"
+        },
+        {
+          "id": "d",
+          "text": "3 divise le terme 3, donc pas la somme entière"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "5 ≡ 2 et 5² ≡ 1 [3] ; l'exposant 2023 est impair, donc 5²⁰²³ ≡ 2. Alors b ≡ 7 × 2 + 3 = 17 ≡ 2 [3] ✓ : le reste n'est pas nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit k un entier. À quel entier 7k + 3 est-il congru modulo 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2k"
+        },
+        {
+          "id": "b",
+          "text": "k + 1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "k"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "7 ≡ 1 et 3 ≡ 0 [3], donc 7k + 3 ≡ k [3] ✓. Ainsi 3 divise 7k + 3 exactement quand 3 divise k.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut le PGCD des deux nombres suivants ?\n6 × 5²⁰²³ + 3 et 7 × 5²⁰²³ + 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En notant a et b ces nombres, 7a − 6b = 21 − 18 = 3 : le PGCD vaut 1 ou 3. Or 5 ≡ 2 [3] et 2023 est impair, donc b ≡ 14 + 3 ≡ 2 [3] : 3 ne divise pas b, le PGCD vaut 1 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les solutions entières de 7x − 6y = 3 sont les couples (6k + 3 ; 7k + 3), k ∈ ℤ. Quel ensemble est exactement celui des solutions telles que x ∧ y = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(36p + 3 ; 42p + 3), p ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(18p + 3 ; 21p + 3), p ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(6p + 3 ; 7p + 3), p ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(18p + 9 ; 21p + 10), p ∈ ℤ}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x = 3(2k + 1) est toujours multiple de 3, et le PGCD divise 7x − 6y = 3 : il vaut 3 exactement quand 3 divise y = 7k + 3, soit 3 | k. Avec k = 3p, on obtient (18p + 3 ; 21p + 3) ✓. La famille en 36p oublie par exemple (21 ; 24).",
+      "difficulty": 3
+    }
+  ]
+}

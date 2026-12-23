@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 2 ⭐⭐⭐ : deux congruences et un partage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 30,
+  "questions": [
+    {
+      "prompt": "Pour un couple (u ; v) vérifiant 11u + 13v = 1, on pose N = 88u + 130v, qui est égal à 10 − 22u. Quelle valeur de N donne le couple (−7 ; 6) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "164"
+        },
+        {
+          "id": "b",
+          "text": "−144"
+        },
+        {
+          "id": "c",
+          "text": "174"
+        },
+        {
+          "id": "d",
+          "text": "1396"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N = 10 − 22 × (−7) = 10 + 154 = 164 ✓, ce que confirme 88 × (−7) + 130 × 6 = −616 + 780. La valeur −144 perd le signe de u.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des entiers u et v vérifient 11u + 13v = 1 et N = 88u + 130v. Quel argument prouve que N ≡ 8 [13] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "130 ≡ 0 et 88 ≡ 10, donc N ≡ 10 − 2 modulo 13"
+        },
+        {
+          "id": "b",
+          "text": "88 ≡ 0 et 130 ≡ 9, donc N ≡ 9v modulo 11"
+        },
+        {
+          "id": "c",
+          "text": "130 ≡ 0 et 88u = 8 × 11u ≡ 8 modulo 13"
+        },
+        {
+          "id": "d",
+          "text": "88 + 130 = 218 ≡ 10, donc N ≡ 8 modulo 13"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "130 = 13 × 10, et 11u = 1 − 13v ≡ 1 [13], donc 88u = 8 × 11u ≡ 8. Ainsi N ≡ 8 [13] ✓. On ne remplace pas 88u par 88 en oubliant u, ni N par la somme des coefficients.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère les entiers n tels que n ≡ 10 [11] et n ≡ 8 [13]. Quel est l'ensemble de TOUS ces entiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{143p + 21, p ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{143p + 21, p ∈ ℕ}"
+        },
+        {
+          "id": "c",
+          "text": "{286p + 21, p ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{143p − 21, p ∈ ℤ}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'entier 164 vérifie les deux congruences. Si n les vérifie aussi, 11 et 13 divisent n − 164 ; comme 11 ∧ 13 = 1, 143 le divise. La réciproque est vraie, et 164 = 143 + 21 : n = 143p + 21 avec p ∈ ℤ ✓. Se limiter à p ∈ ℕ oublie les solutions négatives, comme −122.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une somme en dinars, entre 460 et 730, partagée entre 13 petits-fils à parts entières égales, laisse 8 dinars. Partagée entre 11 d'entre eux, elle en laisse 10. Quelle est la part de chacun des 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "53"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "66"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La somme n vérifie n ≡ 8 [13] et n ≡ 10 [11], donc n = 143p + 21. Entre 460 et 730, on trouve n = 593, puis (593 − 10)/11 = 53 ✓. La valeur 45 est la part dans le partage entre 13.",
+      "difficulty": 3
+    }
+  ]
+}

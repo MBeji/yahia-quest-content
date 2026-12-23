@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 3 ⭐⭐⭐ : deux suites d'entiers et leur PGCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Deux suites d'entiers vérifient, pour tout n ∈ ℕ, xₙ = 4 × 3ⁿ + 1 et 5xₙ − 4yₙ = 21. Quelle est l'expression de yₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 × 3ⁿ − 4"
+        },
+        {
+          "id": "b",
+          "text": "5 × 3ⁿ + 4"
+        },
+        {
+          "id": "c",
+          "text": "4 × 3ⁿ − 4"
+        },
+        {
+          "id": "d",
+          "text": "5 × 3ⁿ − 16"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "4yₙ = 5xₙ − 21 = 20 × 3ⁿ + 5 − 21 = 20 × 3ⁿ − 16, donc yₙ = 5 × 3ⁿ − 4 ✓. Il faut diviser les deux termes par 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (xₙ) la suite définie par x₀ = 5 et xₙ₊₁ = 3xₙ − 2. Pour montrer qu'un diviseur commun à xₙ et xₙ₊₁ divise 2, quelle combinaison calcule-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "xₙ₊₁ − xₙ"
+        },
+        {
+          "id": "b",
+          "text": "xₙ₊₁ + 3xₙ"
+        },
+        {
+          "id": "c",
+          "text": "3xₙ₊₁ − xₙ"
+        },
+        {
+          "id": "d",
+          "text": "3xₙ − xₙ₊₁"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "3xₙ − xₙ₊₁ = 3xₙ − (3xₙ − 2) = 2 : un diviseur commun à xₙ et xₙ₊₁ divise donc 2 ✓. Les trois autres expressions dépendent encore de xₙ, et ne bornent rien.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose xₙ = 4 × 3ⁿ + 1 et yₙ = 5 × 3ⁿ − 4, qui vérifient 5xₙ − 4yₙ = 21. Quelles sont exactement les valeurs prises par xₙ ∧ yₙ quand n décrit ℕ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 3, 7 et 21"
+        },
+        {
+          "id": "b",
+          "text": "1 et 7"
+        },
+        {
+          "id": "c",
+          "text": "7 seulement"
+        },
+        {
+          "id": "d",
+          "text": "1 et 21"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le PGCD divise 21. Or 3 ne divise pas xₙ (x₀ = 5, et xₙ ≡ 1 [3] pour n ≥ 1), ce qui écarte 3 et 21. Les deux valeurs restantes sont atteintes : n = 0 donne 5 ∧ 1 = 1, et n = 5 donne 973 ∧ 1211 = 7 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose xₙ = 4 × 3ⁿ + 1 et yₙ = 5 × 3ⁿ − 4. Que vaut x₂₀₁₈ ∧ y₂₀₁₈ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le PGCD divise 5xₙ − 4yₙ = 21 et 3 ne divise pas xₙ : il vaut 1 ou 7. Les puissances de 3 modulo 7 ont la période 6 et 2018 = 6 × 336 + 2, donc 3²⁰¹⁸ ≡ 2 et x₂₀₁₈ ≡ 9 ≡ 2 [7] : 7 ne divise pas x₂₀₁₈, le PGCD vaut 1 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

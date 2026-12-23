@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 2 ⭐⭐⭐ : puissances modulo 11 et PGCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "À laquelle de ces puissances de 5 le nombre 5²⁰¹⁹ est-il congru modulo 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "5⁴"
+        },
+        {
+          "id": "c",
+          "text": "5²"
+        },
+        {
+          "id": "d",
+          "text": "5³"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "5⁵ = 3125 = 11 × 284 + 1, donc 5⁵ ≡ 1 [11]. Comme 2019 = 5 × 403 + 4, on a 5²⁰¹⁹ ≡ 5⁴ = 625 ≡ 9 [11] ✓. On réduit l'exposant modulo la période 5, pas modulo 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose N = 3 × 16²⁰¹⁹ + 1. Lequel de ces entiers est divisible par 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N − 6"
+        },
+        {
+          "id": "b",
+          "text": "N − 4"
+        },
+        {
+          "id": "c",
+          "text": "N + 6"
+        },
+        {
+          "id": "d",
+          "text": "N − 10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "16 ≡ 5 [11], donc 16²⁰¹⁹ ≡ 5²⁰¹⁹ ≡ 9 (car 5⁵ ≡ 1 et 2019 = 5 × 403 + 4). Alors N ≡ 3 × 9 + 1 = 28 ≡ 6 [11], donc 11 divise N − 6 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (a ; b) un couple d'entiers vérifiant 5a − 3b = 11. À quelle condition a-t-on a ∧ b = 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a ≡ 1 [11]"
+        },
+        {
+          "id": "b",
+          "text": "a ≡ 0 [3]"
+        },
+        {
+          "id": "c",
+          "text": "a ≡ 0 [11]"
+        },
+        {
+          "id": "d",
+          "text": "a ≡ 0 [5]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si a ∧ b = 11, alors 11 divise a. Réciproquement, si 11 divise a, il divise 3b = 5a − 11, donc b (car 11 ∧ 3 = 1) ; le PGCD, qui divise 5a − 3b = 11, vaut alors 11 ✓. Par exemple (22 ; 33).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose a = 3 × 16²⁰¹⁹ + 1 et b = 5 × 16²⁰¹⁹ − 2. Que peut-on affirmer sur ces deux entiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "leur PGCD est égal à 11"
+        },
+        {
+          "id": "b",
+          "text": "leur PGCD est égal à 3"
+        },
+        {
+          "id": "c",
+          "text": "le nombre a est un diviseur de b"
+        },
+        {
+          "id": "d",
+          "text": "ils sont premiers entre eux"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "5a − 3b = 5 + 6 = 11 : le PGCD vaut 1 ou 11. Or a ≡ 3 × 9 + 1 = 28 ≡ 6 [11], car 16 ≡ 5 et 5⁵ ≡ 1 : 11 ne divise pas a. Le PGCD vaut donc 1 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
