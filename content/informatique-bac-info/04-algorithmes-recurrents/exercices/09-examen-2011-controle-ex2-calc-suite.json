@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 2 ⭐⭐ : La fonction Calc_Suite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "La suite U est définie par : U₀ = 1 + 1/m (m entier strictement positif) et Uₙ = 1 + 1/Uₙ₋₁ pour n ≥ 1.\nLa fonction Calc_Suite (m, n) retourne le terme Uₙ.\nQuel est l'en-tête qui convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DEF FN Calc_Suite (m, n : entier) : entier"
+        },
+        {
+          "id": "b",
+          "text": "DEF FN Calc_Suite (m, n : réel) : entier"
+        },
+        {
+          "id": "c",
+          "text": "DEF FN Calc_Suite (m, n : entier) : réel"
+        },
+        {
+          "id": "d",
+          "text": "DEF FN Calc_Suite (m : entier) : réel"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les paramètres m et n sont deux entiers reçus du programme appelant. Les termes comme 1 + 1/m ne sont pas entiers en général : le résultat est réel ✓. Un résultat entier perdrait la partie décimale. Sans le paramètre n, la fonction ne sait pas quel terme calculer.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₀ = 1 + 1/m (m entier strictement positif) et Uₙ = 1 + 1/Uₙ₋₁ pour n ≥ 1.\nLa fonction Calc_Suite (m, n) retourne le terme Uₙ.\nCalculer Calc_Suite (2, 2).",
+      "answerKey": {
+        "value": 1.6
+      },
+      "explanation": "U₀ = 1 + 1/2 = 3/2. Puis U₁ = 1 + 2/3 = 5/3. Enfin U₂ = 1 + 3/5 = 8/5, soit 1,6 ✓. L'erreur typique est de s'arrêter à U₁ ou d'inverser la fraction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U est définie par : U₀ = 1 + 1/m (m entier strictement positif) et Uₙ = 1 + 1/Uₙ₋₁ pour n ≥ 1.\nLa fonction Calc_Suite (m, n) retourne le terme Uₙ.\nLa fonction commence par U ← 1 + 1/m. Quelle boucle la complète pour obtenir Uₙ dans U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour i de 1 à n Faire U ← U + 1/U"
+        },
+        {
+          "id": "b",
+          "text": "Pour i de 1 à n Faire U ← 1 + 1/U"
+        },
+        {
+          "id": "c",
+          "text": "Pour i de 1 à n − 1 Faire U ← 1 + 1/U"
+        },
+        {
+          "id": "d",
+          "text": "Pour i de 1 à n Faire U ← 1 + 1/i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque passe remplace U par le terme suivant, 1 + 1/U, et il faut n passes pour aller de U₀ à Uₙ ✓. U + 1/U ajoute l'ancien terme au lieu de 1. Avec n − 1 passes, on obtient Uₙ₋₁. 1 + 1/i n'utilise plus le terme précédent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U est définie par : U₀ = 1 + 1/m (m entier strictement positif) et Uₙ = 1 + 1/Uₙ₋₁ pour n ≥ 1.\nLa fonction Calc_Suite (m, n) retourne le terme Uₙ.\nLequel de ces calculs a le même ordre de récurrence que cette suite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le terme de la suite de Fibonacci"
+        },
+        {
+          "id": "b",
+          "text": "Une case intérieure du triangle de Pascal"
+        },
+        {
+          "id": "c",
+          "text": "La suite W(n) = W(n−1) × W(n−2)"
+        },
+        {
+          "id": "d",
+          "text": "Le cumul S ← S + T[i] sur un tableau T"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Uₙ se calcule à partir du seul terme Uₙ₋₁ : l'ordre est 1, comme pour le cumul, qui ne relit que l'ancien S ✓. Les trois autres calculs ont besoin de deux résultats précédents : ils sont d'ordre 2. Le paramètre m n'est pas un résultat précédent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₀ = 1 + 1/m (m entier strictement positif) et Uₙ = 1 + 1/Uₙ₋₁ pour n ≥ 1.\nLa fonction Calc_Suite (m, n) retourne le terme Uₙ.\nOn prend m = 1. On calcule les termes jusqu'à ce que |Uₙ − Uₙ₋₁| < 0,05. À quel rang n s'arrête-t-on ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Les termes sont U₀ = 2, U₁ = 1,5, U₂ ≈ 1,6667, U₃ = 1,6 et U₄ = 1,625. Les écarts successifs sont 0,5, puis 0,1667, 0,0667 et 0,025. Le premier écart inférieur à 0,05 apparaît au rang 4 ✓. Il faut la valeur absolue : la suite monte et descend.",
+      "difficulty": 3
+    }
+  ]
+}
