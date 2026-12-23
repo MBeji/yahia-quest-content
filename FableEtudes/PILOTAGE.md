@@ -208,7 +208,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
-| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
+| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 18 missions (sessions 2009-2011, publiées le 2026-12-23) sur 66 exercices de physique (22 sujets 2009-2019) | missions des sessions 2012-2019 |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
