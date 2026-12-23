@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 4 ⭐⭐⭐ : somme télescopique et suite à facteurs exponentiels",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Soit (Uₙ) la suite définie par U₁ = 1/2 et, pour tout n ≥ 2, Uₙ = Uₙ₋₁ + 1/(n(n + 1)).\nEn calculant de proche en proche, quel nombre trouve-t-on pour U₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "7/12"
+        },
+        {
+          "id": "c",
+          "text": "3/4"
+        },
+        {
+          "id": "d",
+          "text": "1/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U₂ = 1/2 + 1/6 = 2/3, puis U₃ = 2/3 + 1/12 = 3/4 ✓. 2/3 n'est que U₂, 7/12 oublie le terme 1/6 et 1/12 est le dernier terme ajouté.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (Uₙ) la suite définie par U₁ = 1/2 et, pour tout n ≥ 2, Uₙ = Uₙ₋₁ + 1/(n(n + 1)).\nQuelle décomposition de 1/(n(n + 1)) permet de simplifier la somme Uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/n − 1/(n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "1/n + 1/(n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "1/(n + 1) − 1/n"
+        },
+        {
+          "id": "d",
+          "text": "1/n − 1/(n − 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1/n − 1/(n + 1) = ((n + 1) − n)/(n(n + 1)) = 1/(n(n + 1)) ✓. Chaque terme négatif s'élimine alors avec le terme positif suivant. L'ordre des deux fractions fixe le signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (Vₙ) la suite définie par V₁ = 1 et, pour tout n ≥ 1, Vₙ₊₁ = e^(−1/(n(n+1))) × Vₙ. On a Vₙ > 0 pour tout n.\nPourquoi la suite (Vₙ) est-elle décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque Vₙ est positif, donc la suite ne peut que descendre"
+        },
+        {
+          "id": "b",
+          "text": "Vₙ₊₁ − Vₙ = −1/(n(n + 1)), qui est négatif"
+        },
+        {
+          "id": "c",
+          "text": "L'exposant −1/(n(n + 1)) se rapproche de zéro quand n grandit"
+        },
+        {
+          "id": "d",
+          "text": "Vₙ₊₁/Vₙ = e^(−1/(n(n+1))) est inférieur à 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les termes sont positifs et Vₙ₊₁/Vₙ = e^(−1/(n(n+1))). L'exposant est strictement négatif, donc ce rapport est inférieur à 1 : (Vₙ) est décroissante ✓. L'exponentielle est un facteur, pas un terme ajouté, et la positivité seule ne dit rien du sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (Vₙ) la suite définie par V₁ = 1 et, pour tout n ≥ 1, Vₙ₊₁ = e^(−1/(n(n+1))) × Vₙ.\nQue vaut V₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−1/6)"
+        },
+        {
+          "id": "b",
+          "text": "e^(−2/3)"
+        },
+        {
+          "id": "c",
+          "text": "e^(1/12)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−1/2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V₂ = e^(−1/2) × V₁ = e^(−1/2), puis V₃ = e^(−1/6) × V₂ = e^(−1/6 − 1/2) = e^(−2/3) ✓. Dans un produit d'exponentielles, les exposants s'ajoutent : ils ne se multiplient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose Uₙ = 1/(1 × 2) + 1/(2 × 3) + … + 1/(n(n + 1)) pour n ≥ 1, et (Vₙ) vérifie Vₙ = e^(−Uₙ₋₁) pour tout n ≥ 2.\nQuelle est la limite de (Vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "e⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "e^(−1/2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme télescopique Uₙ tend vers 1, donc Uₙ₋₁ aussi. La fonction exponentielle est continue : Vₙ = e^(−Uₙ₋₁) tend vers e⁻¹ ✓. Une suite positive et décroissante converge, sans que sa limite soit forcément 0.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 3 ⭐⭐⭐ : encadrement, monotonie et suite auxiliaire logarithmique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et uₙ₊₁ = √(1 + uₙ) − 1. On suppose que 0 ≤ uₙ ≤ 1 pour un entier n.\nQuel encadrement de uₙ₊₁ en tire-t-on directement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ≤ uₙ₊₁ ≤ √2"
+        },
+        {
+          "id": "b",
+          "text": "√2 − 1 ≤ uₙ₊₁ ≤ 1"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ uₙ₊₁ ≤ √2 − 1"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ uₙ₊₁ ≤ 1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 ≤ 1 + uₙ ≤ 2, donc 1 ≤ √(1 + uₙ) ≤ √2, puis 0 ≤ uₙ₊₁ ≤ √2 − 1 ✓. Comme √2 − 1 < 1, le terme suivant reste bien dans [0 ; 1]. Il faut retrancher 1 aux deux bornes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et uₙ₊₁ = √(1 + uₙ) − 1. On a uₙ ≥ 0 et uₙ₊₁ − uₙ = √(1 + uₙ) × (1 − √(1 + uₙ)).\nQuel argument sur le second facteur, 1 − √(1 + uₙ), donne le sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(1 + uₙ) ≤ 1, donc ce facteur est positif ou nul : (uₙ) est croissante"
+        },
+        {
+          "id": "b",
+          "text": "√(1 + uₙ) ≥ 1, donc ce facteur est négatif ou nul : (uₙ) est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "√(1 + uₙ) ≥ 0, donc ce facteur est positif ou nul : (uₙ) est croissante"
+        },
+        {
+          "id": "d",
+          "text": "√(1 + uₙ) ≤ 1, donc ce facteur est négatif ou nul : (uₙ) est décroissante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ ≥ 0 donne √(1 + uₙ) ≥ 1. Le premier facteur est positif et le second négatif ou nul : la différence est négative ou nulle, la suite est décroissante ✓. La différence ne s'annule que si uₙ = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et uₙ₊₁ = √(1 + uₙ) − 1. La suite (uₙ) converge vers un réel ℓ ≥ 0.\nPar passage à la limite, quelle équation obtient-on pour ℓ, et que vaut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ² + ℓ = 0, donc ℓ = 0"
+        },
+        {
+          "id": "b",
+          "text": "ℓ² + ℓ = 0, donc ℓ = −1"
+        },
+        {
+          "id": "c",
+          "text": "ℓ² − 3ℓ = 0, donc ℓ = 0"
+        },
+        {
+          "id": "d",
+          "text": "ℓ² − 3ℓ = 0, donc ℓ = 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ℓ = √(1 + ℓ) − 1 s'écrit ℓ + 1 = √(1 + ℓ), d'où (ℓ + 1)² = 1 + ℓ, soit ℓ² + ℓ = 0. Comme ℓ ≥ 0, la solution −1 est exclue : ℓ = 0 ✓. Il faut ajouter 1 des deux côtés avant d'élever au carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et uₙ₊₁ = √(1 + uₙ) − 1. On a uₙ ≥ 0 et l'on pose vₙ = ln(1 + uₙ).\nEn étudiant la suite (vₙ), quelle égalité obtient-on pour tout entier n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 + uₙ)^(2ⁿ) = ln 2"
+        },
+        {
+          "id": "b",
+          "text": "(1 + uₙ)ⁿ = 2"
+        },
+        {
+          "id": "c",
+          "text": "1 + uₙ = 2^(2ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "(1 + uₙ)^(2ⁿ) = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "1 + uₙ₊₁ = √(1 + uₙ), donc vₙ₊₁ = vₙ/2 et vₙ = (ln 2)/2ⁿ. Ainsi 2ⁿ × ln(1 + uₙ) = ln 2, soit (1 + uₙ)^(2ⁿ) = 2 ✓, ou encore uₙ = 2^(1/2ⁿ) − 1. Contrôle : n = 1 donne (√2)² = 2.",
+      "difficulty": 3
+    }
+  ]
+}
