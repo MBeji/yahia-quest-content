@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 1 ⭐⭐⭐ : vrai ou faux sur un graphe pondéré : matrice, parcours eulériens, coloration et plus courte chaîne",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Le graphe pondéré G ci-dessous a pour sommets A, B, C, D et E, pris dans cet ordre. L'affirmation « le graphe G est complet » est-elle vraie ou fausse ?\n<svg viewBox=\"0 0 350 270\"><title>Graphe pondéré de sommets A, B, C, D, E à huit arêtes, avec le poids écrit à côté de chaque arête</title><line x1=\"300\" y1=\"40\" x2=\"50\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"175\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><text x=\"291.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"41.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"168\" y=\"148.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">8</text><text x=\"78.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"244.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"95.3\" y=\"207.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"208.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"300\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"125\" cy=\"160\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"125\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : une chaîne relie A à C en passant par B"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : chaque sommet est au moins de degré 2"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : un graphe complet n'a que des sommets de degré pair"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : A et C ne sont reliés par aucune arête"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un graphe est complet si deux sommets distincts quelconques sont adjacents. A et C ne le sont pas : G n'est pas complet. Il est seulement connexe, ce qui autorise à relier A à C par une chaîne. La parité des degrés n'a rien à voir avec la complétude.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le graphe pondéré G ci-dessous a pour sommets A, B, C, D et E, pris dans cet ordre. On propose pour G la matrice associée M = (0 1 0 1 0 ; 1 0 1 0 1 ; 0 1 0 1 1 ; 1 0 1 0 1 ; 0 1 1 1 0). Qu'en est-il ?\n<svg viewBox=\"0 0 350 270\"><title>Graphe pondéré de sommets A, B, C, D, E à huit arêtes, avec le poids écrit à côté de chaque arête</title><line x1=\"300\" y1=\"40\" x2=\"50\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"175\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><text x=\"291.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"41.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"168\" y=\"148.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">8</text><text x=\"78.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"244.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"95.3\" y=\"207.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"208.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"300\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"125\" cy=\"160\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"125\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est fausse : l'arête B-D n'y figure pas"
+        },
+        {
+          "id": "b",
+          "text": "Elle est vraie : elle est carrée et symétrique"
+        },
+        {
+          "id": "c",
+          "text": "Elle est fausse : sa diagonale devrait porter des 1"
+        },
+        {
+          "id": "d",
+          "text": "Elle est fausse : l'arête B-E n'y figure pas"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B et D sont reliés par une arête : les coefficients de la ligne B colonne D et de la ligne D colonne B doivent valoir 1, or ils valent 0 dans M. Une matrice peut être carrée et symétrique sans décrire le bon graphe, et la diagonale reste nulle quand il n'y a pas de boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe pondéré G ci-dessous a pour sommets A, B, C, D et E, pris dans cet ordre. Que valent les deux affirmations « G admet un cycle eulérien » et « G admet une chaîne eulérienne » ?\n<svg viewBox=\"0 0 350 270\"><title>Graphe pondéré de sommets A, B, C, D, E à huit arêtes, avec le poids écrit à côté de chaque arête</title><line x1=\"300\" y1=\"40\" x2=\"50\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"175\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><text x=\"291.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"41.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"168\" y=\"148.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">8</text><text x=\"78.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"244.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"95.3\" y=\"207.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"208.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"300\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"125\" cy=\"160\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"125\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cycle : vrai ; la chaîne : vrai"
+        },
+        {
+          "id": "b",
+          "text": "Le cycle : faux ; la chaîne : vrai"
+        },
+        {
+          "id": "c",
+          "text": "Le cycle : faux ; la chaîne : faux"
+        },
+        {
+          "id": "d",
+          "text": "Le cycle : vrai ; la chaîne : faux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les degrés sont A : 2, B : 4, C : 3, D : 4 et E : 3. Le graphe est connexe avec exactement deux sommets de degré impair, C et E : il possède une chaîne eulérienne d'extrémités C et E, mais pas de cycle eulérien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe pondéré G ci-dessous a pour sommets A, B, C, D et E, pris dans cet ordre. L'affirmation « le nombre chromatique de G est égal à 4 » est-elle vraie ou fausse ?\n<svg viewBox=\"0 0 350 270\"><title>Graphe pondéré de sommets A, B, C, D, E à huit arêtes, avec le poids écrit à côté de chaque arête</title><line x1=\"300\" y1=\"40\" x2=\"50\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"175\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><text x=\"291.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"41.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"168\" y=\"148.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">8</text><text x=\"78.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"244.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"95.3\" y=\"207.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"208.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"300\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"125\" cy=\"160\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"125\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fausse : le plus grand degré est 4, il faut donc 5 couleurs pour colorier G"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : B, C, E forment un triangle, donc 3 couleurs suffisent pour tout G"
+        },
+        {
+          "id": "c",
+          "text": "Vraie : B, C, D, E sont deux à deux adjacents et 4 couleurs suffisent"
+        },
+        {
+          "id": "d",
+          "text": "Vraie : dans tout graphe, γ est égal au plus grand degré, ici 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "B, C, D et E sont deux à deux adjacents : ce sous-graphe complet d'ordre 4 impose γ ≥ 4. On donne quatre couleurs à B, C, D, E, puis à A la couleur de C, car A n'est adjacent qu'à B et D. Donc γ = 4. Le plus grand degré fournit seulement la majoration γ ≤ Δ + 1 = 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le graphe pondéré G ci-dessous a pour sommets A, B, C, D et E, pris dans cet ordre. L'affirmation « la plus courte chaîne de A à C a pour poids 11 » est-elle vraie ou fausse ?\n<svg viewBox=\"0 0 350 270\"><title>Graphe pondéré de sommets A, B, C, D, E à huit arêtes, avec le poids écrit à côté de chaque arête</title><line x1=\"300\" y1=\"40\" x2=\"50\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"300\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"230\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"175\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><text x=\"291.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"41.8\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"168\" y=\"148.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">8</text><text x=\"78.2\" y=\"110.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"244.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"95.3\" y=\"207.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"208.3\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"300\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"230\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"234.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"125\" cy=\"160\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"125\" y=\"164.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fausse : une chaîne de A à C pèse 10"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : une chaîne de A à C pèse 9"
+        },
+        {
+          "id": "c",
+          "text": "Vraie : aucune chaîne de A à C ne pèse moins de 11"
+        },
+        {
+          "id": "d",
+          "text": "Vraie : la chaîne A-B-C n'a que 2 arêtes et pèse 11"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La chaîne A-B-C pèse 7 + 4 = 11, mais la chaîne A-B-E-C pèse 7 + 2 + 1 = 10, qui est moins. Par Dijkstra depuis A, C est retenu avec la distance 10 : l'affirmation est fausse. Une chaîne qui compte moins d'arêtes n'est pas forcément la plus légère.",
+      "difficulty": 3
+    }
+  ]
+}

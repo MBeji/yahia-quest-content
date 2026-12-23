@@ -59,3 +59,5 @@ l'auditeur a comparé les missions entre elles et aux missions des autres sectio
   fausse ; 5 majeurs et 16 mineurs, tous corrigés et revérifiés.
 - **Tranche 8 (2026-12-23)** : chapitre 09, 13 missions, 55 questions. Audit indépendant : 0 clé
   fausse ; 3 majeurs et 9 mineurs, tous corrigés et revérifiés.
+- **Tranche 9 (2026-12-23)** : chapitre 10, missions 05 à 17, 65 questions. Audit indépendant : 0 clé
+  fausse ; 4 majeurs et 8 mineurs, tous corrigés et revérifiés.
