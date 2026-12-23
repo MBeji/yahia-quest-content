@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 2 ⭐⭐⭐ : réciproque et aire dépendant d'un paramètre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "f(x) = e^(2x) − 2eˣ et g est sa restriction à [0 ; +∞[, strictement croissante.\nQuel est l'intervalle J = g([0 ; +∞[) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[−2 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g(0) = 1 − 2 = −1, atteint, et g(x) = eˣ(eˣ − 2) → +∞ : J = [−1 ; +∞[ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, g(x) = (eˣ − 1)² − 1 réalise une bijection sur [−1 ; +∞[.\nQue vaut g⁻¹(x) pour x de [−1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(1 − √(x + 1))"
+        },
+        {
+          "id": "b",
+          "text": "ln(√(x + 1)) + 1"
+        },
+        {
+          "id": "c",
+          "text": "ln(1 + √(x + 1))"
+        },
+        {
+          "id": "d",
+          "text": "ln(√(x + 1) − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On résout y = (eˣ − 1)² − 1 avec eˣ ≥ 1 : eˣ − 1 = √(y + 1), donc x = ln(1 + √(y + 1)) ✓. La racine négative donnerait eˣ ≤ 1, hors de [0 ; +∞[.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = e^(2x) − 2eˣ est négative sur ]−∞ ; 0]. Pour a < 0, A(a) est l'aire limitée par la courbe de f, les axes du repère et la droite x = a.\nQuelle est l'expression de A(a) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2 − e^(2a)/2 + 2eᵃ"
+        },
+        {
+          "id": "b",
+          "text": "3/2 + e^(2a)/2 − 2eᵃ"
+        },
+        {
+          "id": "c",
+          "text": "1 + e^(2a) − 2eᵃ"
+        },
+        {
+          "id": "d",
+          "text": "−3/2 − e^(2a)/2 + 2eᵃ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A(a) = −∫ₐ⁰ f = −[e^(2x)/2 − 2eˣ]ₐ⁰ = 3/2 + e^(2a)/2 − 2eᵃ ✓. Contrôle : quand la borne vaut 0, l'expression s'annule. La primitive de e^(2x) garde le facteur 1/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = e^(2x) − 2eˣ est négative sur ]−∞ ; 0]. Pour a < 0, on considère l'aire limitée par sa courbe, les axes du repère et la droite x = a.\nPour quelle valeur de a cette aire vaut-elle 1/2 u.a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = ln(2 + √2)"
+        },
+        {
+          "id": "b",
+          "text": "a = −ln 2"
+        },
+        {
+          "id": "c",
+          "text": "a = ln(2 − √2)"
+        },
+        {
+          "id": "d",
+          "text": "a = ln(√2 − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Cette aire vaut −∫ₐ⁰ f = 3/2 + e^(2a)/2 − 2eᵃ. Avec t = eᵃ, l'équation devient t² − 4t + 2 = 0, soit t = 2 ± √2. Comme a < 0, il faut t < 1 : t = 2 − √2 et a = ln(2 − √2) ✓. La racine 2 + √2 donne a > 0.",
+      "difficulty": 3
+    }
+  ]
+}

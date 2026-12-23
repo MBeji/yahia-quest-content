@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 4 ⭐⭐⭐ : intégration par parties, inflexion et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "f(x) = 2x·e^(1−x) est définie sur ℝ.\nQuelle est l'équation de la tangente à sa courbe au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x"
+        },
+        {
+          "id": "b",
+          "text": "y = 2e·x"
+        },
+        {
+          "id": "c",
+          "text": "y = e·x"
+        },
+        {
+          "id": "d",
+          "text": "y = −2e·x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = 2e^(1−x) − 2x·e^(1−x) = 2(1 − x)e^(1−x), donc f′(0) = 2e et f(0) = 0 : y = 2e·x ✓. Le facteur e vient de e^(1−0) = e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = 2x·e^(1−x) a pour dérivée f′(x) = 2(1 − x)e^(1−x).\nPourquoi le point d'abscisse 2 est-il un point d'inflexion de la courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f″ s'annule en 2 en changeant de signe"
+        },
+        {
+          "id": "b",
+          "text": "f″ s'annule en 2 sans changer de signe"
+        },
+        {
+          "id": "c",
+          "text": "f″ est positive sur tout l'intervalle ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f′ atteint en 2 sa plus grande valeur sur ℝ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f″(x) = 2(x − 2)e^(1−x), qui passe de négative à positive en 2 : la concavité change ✓. En 2, f′ atteint un minimum. Le changement de signe de f′, qui donne un extremum, se produit en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour calculer I = ∫₀¹ x·e^(1−x) dx par parties, un élève pose u = x et v′ = e^(1−x).\nQuelle égalité obtient-il sans erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = [−x·e^(1−x)]₀¹ − ∫₀¹ e^(1−x) dx"
+        },
+        {
+          "id": "b",
+          "text": "I = [x·e^(1−x)]₀¹ − ∫₀¹ e^(1−x) dx"
+        },
+        {
+          "id": "c",
+          "text": "I = [x·e^(1−x)]₀¹ + ∫₀¹ e^(1−x) dx"
+        },
+        {
+          "id": "d",
+          "text": "I = [−x·e^(1−x)]₀¹ + ∫₀¹ e^(1−x) dx"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une primitive de e^(1−x) est v = −e^(1−x). La formule [uv] − ∫u′v donne alors [−x·e^(1−x)]₀¹ − ∫₀¹ (−e^(1−x)) dx, d'où le signe plus ✓. Prendre v = e^(1−x) oublie le facteur −1 de l'exposant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = 2x·e^(1−x) est positive sur [0 ; 1], et ∫₀¹ x·e^(1−x) dx = e − 2.\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes du repère et la droite x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2e − 2"
+        },
+        {
+          "id": "b",
+          "text": "e − 2"
+        },
+        {
+          "id": "c",
+          "text": "2e − 4"
+        },
+        {
+          "id": "d",
+          "text": "4 − e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f ≥ 0, donc l'aire est ∫₀¹ f = 2∫₀¹ x·e^(1−x) dx = 2(e − 2) = 2e − 4 ✓. La valeur e − 2 oublie le facteur 2 ; 2e − 2 ne garde que 2∫₀¹ e^(1−x) dx sans le crochet.",
+      "difficulty": 3
+    }
+  ]
+}
