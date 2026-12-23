@@ -49,8 +49,70 @@ Toutes les expériences sont réalisées à la température **25°C**. La mesure
   **b)** Montrer que la constante d'acidité **K_a** s'exprime en fonction de la concentration **C** et du taux d'avancement final **τ_f** par K_a = C·τ_f² / (1 − τ_f) et calculer les **pKa** des couples acide-base mis en jeu respectivement par l'acide benzoïque et l'acide éthanoïque.
   **c)** Comparer les forces des acides **C₆H₅COOH** et **CH₃COOH** et montrer que le résultat trouvé est prévisible.
 
-## Physique — Exercice 1 (6 points) — non transcrit (nature d'un dipôle et établissement du courant dans un dipôle RL ; oscillations électriques forcées d'un circuit RLC)
+## Physique — Exercice 1 (6 points)
 
-## Physique — Exercice 2 (3,5 points) — non transcrit (niveaux d'énergie et spectre de l'atome d'hydrogène)
+*Les parties A et B sont indépendantes*
 
-## Physique — Exercice 3 (3,5 points) — non transcrit (radioactivité de l'argent 108, période radioactive)
+**A –** On se propose de déterminer la nature exacte d'un dipôle électrique D qui peut être soit une bobine d'inductance **L** et de résistance **r**, soit un condensateur de capacité **C**. On réalise alors le circuit schématisé sur la figure 1. Ce circuit comporte un générateur délivrant entre ses bornes une tension électrique **E = 6 V**, un résistor de résistance **R₀ = 100 Ω**, le dipôle D et un interrupteur K, montés tous en série.
+
+[Figure 1 : circuit série en une seule maille : générateur E à gauche (flèche de tension vers le haut), interrupteur K en haut, point C en haut à droite, dipôle D (rectangle) entre C et B, résistor R₀ entre B et A, A en bas à droite relié à la borne − du générateur.]
+
+**1.** A la fermeture du circuit, on visualise à l'aide d'un oscilloscope à mémoire la tension **u_BA** aux bornes du résistor. On obtient alors le chronogramme représenté sur la figure 2.
+  **a)** Reproduire le schéma de la figure 1 et représenter les connexions à faire avec l'oscilloscope.
+  **b)** Montrer que le dipôle D est une bobine et expliquer le retard à l'établissement du régime permanent dans le circuit.
+
+[Figure 2 : oscillogramme quadrillé (8 divisions horizontales), sensibilité verticale : 1 V/div ; sensibilité horizontale : 5 ms/div. Courbe croissante partant de l'origine, de type exponentielle, qui rejoint une asymptote horizontale (trait épais) située à environ 5,45 divisions (entre la 5ᵉ et la 6ᵉ ligne) ; la courbe vaut environ 3,5 V à t = 1 div. Δ : tangente à la courbe à t = 0 (pointillés), qui coupe l'asymptote à l'abscisse 1 div.]
+
+**2. a)** En appliquant la loi des mailles au circuit, montrer que la tension **u_BA** aux bornes du résistor vérifie l'équation différentielle : **du_BA/dt + (1/τ) u_BA = (R₀/L) E**, où **τ = L/R** désigne la constante de temps du dipôle **RL**, avec **R = R₀ + r**.
+  **b)** Sachant que **u_BA = (R₀/(R₀ + r)) E (1 − e^(−t/τ))**, déterminer graphiquement la valeur de **τ**.
+  **c)** Déterminer les valeurs de la résistance **r** et de l'inductance **L** de la bobine.
+
+**B -** On réalise maintenant un autre circuit comportant en série une bobine d'inductance **L' = 0,2 H** et de résistance **r'**, un condensateur de capacité **C'**, un résistor de résistance **R'₀ = 90 Ω** et un générateur BF délivrant à ses bornes une tension sinusoïdale **u(t) = U_m sin2πNt**, de fréquence **N** réglable.
+On fixe la fréquence **N** du GBF à une valeur **N₁**, on ferme le circuit et on visualise simultanément à l'aide d'un oscilloscope la tension **u(t)** et la tension **u_R'₀(t)** aux bornes du résistor. On obtient les chronogrammes de la figure 3.
+**1. a)** Déterminer, à partir du graphe, la fréquence **N₁** et les valeurs maximales **U_m1** de la courbe 1 et **U_m2** de la courbe 2.
+  **b)** En justifiant la réponse, identifier parmi les courbes 1 et 2, celle qui représente **u(t)**.
+  **c)** Montrer graphiquement que le circuit réalisé est le siège d'une résonance d'intensité.
+  **d)** Déterminer l'expression de l'intensité **i(t)** du courant qui circule dans le circuit.
+**2.** Montrer que **R'₀** est liée à **r'** par la relation (**r'/R'₀ = 1/9**) et calculer **r'**.
+**3.** Calculer la valeur de la capacité **C'** du condensateur.
+
+[Figure 3 : deux sinusoïdes en phase (mêmes zéros), partant de 0 à t = 0 en croissant ; sensibilités verticales : 5 V/div pour la courbe 1, 3 V/div pour la courbe 2 ; sensibilité horizontale : 0,5 ms/div pour les deux courbes. Courbe 1 (trait épais) : amplitude 2 divisions. Courbe 2 (trait fin) : amplitude 3 divisions. Période 4 divisions (maxima à 1, 5 et 9 divisions).]
+
+## Physique — Exercice 2 (3,5 points)
+
+[hors programme en vigueur : niveaux d'énergie et spectre de l'atome d'hydrogène, exercice entier]
+
+On rappelle que dans un état donné, l'atome d'hydrogène possède l'énergie : **E_n = − 13,6/n²**, avec **n ∈ IN\*** et **E_n** exprimée en **eV**.
+**1. a)** Définir l'état fondamental d'un atome.
+  **b)** Calculer l'énergie de l'atome d'hydrogène dans son état fondamental.
+**2.** Montrer que lorsqu'il passe d'un niveau d'énergie **E_q** à un niveau d'énergie **E_p** tel que **p** et [sic] inférieur à **q**, l'atome d'hydrogène libère de l'énergie sous une forme que l'on précisera.
+**3.** Dans le cas où le niveau inférieur **E_p** de la transition est caractérisé par **p = 2** :
+  **a)** Montrer que la lumière émise par l'atome d'hydrogène a une longueur d'onde : **λ = 0,365/(1 − 4/q²)** en **µm**, avec **q entier ≥ 3**
+  **b)** Sachant que toute radiation visible a une longueur d'onde **λ** telle que **λ_Vi ≤ λ ≤ λ_R** où :
+    **λ_Vi = 0,400 µm** pour la lumière violette,
+    **λ_R = 0,750 µm** pour la lumière rouge,
+  montrer que le spectre d'émission de l'atome d'hydrogène renferme des raies visibles pour quatre valeurs de **q** que l'on déterminera.
+**4.** Effectivement, les raies visibles du spectre d'émission de l'atome d'hydrogène sont au nombre de quatre et correspondent aux radiations de longueurs d'onde :
+  **λ_a = 0,657 µm**, **λ_b = 0,486 µm**, **λ_c = 0,434 µm** et **λ_d = 0,410 µm**.
+  **a)** Préciser, en justifiant la réponse, si l'atome d'hydrogène pris dans son état excité **E₂** est capable d'absorber une radiation monochromatique de longueur d'onde **λ = 0,434 µm**.
+  **b)** Dans l'affirmative, identifier le nouvel état excité **E_q** par la détermination de **q**.
+
+On donne : **1 eV = 1,6.10⁻¹⁹ J** ; célérité de la lumière dans le vide : **c = 3.10⁸ m.s⁻¹** ; constante de Planck : **h = 6,62.10⁻³⁴ J.s**
+
+## Physique — Exercice 3 (3,5 points)
+
+[hors programme en vigueur : noyau et radioactivité, exercice entier]
+
+**1.** L'argent 108 (¹⁰⁸₄₇Ag) se désintègre spontanément en un noyau de cadmium ¹⁰⁸₄₈Cd. La transformation nucléaire s'accompagne de l'émission d'une particule **X**.
+  **a)** Ecrire l'équation de la réaction nucléaire et préciser les lois utilisées ainsi que la nature de la particule **X**.
+  **b)** La réaction nucléaire considérée est-elle provoquée ou spontanée ?
+  **c)** Expliquer l'origine de la particule **X**.
+**2.** Dans le but de déterminer la période radioactive **T** de l'argent 108, on étudie expérimentalement l'évolution de l'activité **A** d'un échantillon d'argent 108 au cours du temps. Les résultats obtenus ont permis de tracer le graphe **Log A = f(t)** de la figure ci-contre. Sachant que l'activité **A** s'écrit sous la forme **A = A₀e^(−λt)**, où **A₀** est l'activité de l'échantillon à l'instant **t = 0** et **λ** est la constante radioactive de l'argent 108 :
+  **a)** en déterminant l'expression théorique de **LogA** en fonction du temps, expliquer l'allure de la courbe de la figure ci-contre.
+  **b)** définir la période d'une substance radioactive et déterminer son expression en fonction de la constante **λ**.
+  **c)** déterminer à partir du graphe **Log A = f(t)**, la constante radioactive **λ** et en déduire la valeur de la période radioactive **T** de l'argent 108.
+**3.** Déterminer l'activité initiale **A₀** de l'argent 108 et en déduire le nombre **N₀** de noyaux initialement présents dans l'échantillon d'argent 108.
+
+On donne : proton : ¹₁p ; neutron : ¹₀n ; électron : ⁰₋₁e
+
+[Figure : droite décroissante Log A en fonction de t (min). Ordonnées 0 à 5 (graduation 1, demi-graduations en pointillés) ; abscisses 0 à 8. La droite part de Log A = 4,5 à t = 0 et passe par (3 ; 3,5), (6 ; 2,5) et (7,5 ; 2).]

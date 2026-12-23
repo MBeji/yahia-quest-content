@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 1 ⭐⭐⭐ : un condensateur inconnu sous trois épreuves",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Un générateur de courant débite une intensité constante I dans un condensateur initialement déchargé, de capacité C. L'armature A reçoit le courant et porte la charge q_A. Quelle expression de la tension u_C aux bornes du condensateur en résulte à la date t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_C = C·I·t"
+        },
+        {
+          "id": "b",
+          "text": "u_C = I·t/C"
+        },
+        {
+          "id": "c",
+          "text": "u_C = I/(C·t)"
+        },
+        {
+          "id": "d",
+          "text": "u_C = C/(I·t)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tension vérifie u_C = q_A/C et, le courant étant constant, q_A = I·t. Donc u_C = I·t/C : la courbe u_C(t) est une droite passant par l'origine, de pente I/C.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un condensateur de capacité C, chargé sous E = 7,2 V, est fermé à t = 0 sur une bobine d'inductance L = 1,0 H, de résistance nulle, en série avec un résistor R = 10 Ω. La tension u_C oscille et son amplitude décroît. Cocher les qualificatifs qui conviennent à ces oscillations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Libres"
+        },
+        {
+          "id": "b",
+          "text": "Forcées"
+        },
+        {
+          "id": "c",
+          "text": "Pseudo-périodiques"
+        },
+        {
+          "id": "d",
+          "text": "Périodiques"
+        },
+        {
+          "id": "e",
+          "text": "Amorties"
+        },
+        {
+          "id": "f",
+          "text": "Non amorties"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Aucun générateur n'entretient le circuit : les oscillations sont libres, et non forcées. La résistance dissipe de l'énergie : elles sont amorties. La tension ne reprend pas les mêmes valeurs d'une oscillation à l'autre : le régime est pseudo-périodique et non périodique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur de tension constante E, un interrupteur K, un conducteur ohmique de résistance R et un condensateur C sont montés en série. On veut observer E sur la voie A et la tension u_C sur la voie B d'un oscilloscope. Quel branchement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Masse entre R et C ; voie A au pôle + ; voie B au point commun à C et au pôle −"
+        },
+        {
+          "id": "b",
+          "text": "Masse au point commun à C et au pôle − ; voie A entre R et C ; voie B au pôle +"
+        },
+        {
+          "id": "c",
+          "text": "Masse au pôle + ; voie A au point commun à C et au pôle − ; voie B entre R et C"
+        },
+        {
+          "id": "d",
+          "text": "Masse au point commun à C et au pôle − ; voie A au pôle + ; voie B entre R et C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque voie mesure la tension entre son entrée et la masse, qui est unique. La masse se place donc au point commun au générateur et au condensateur : le pôle − relié à C. La voie A, au pôle +, affiche E ; la voie B, entre R et C, affiche u_C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur initialement déchargé est chargé à travers R = 200 Ω par un générateur de tension constante E = 7,2 V. La figure donne E, u_C(t) et la tangente à l'origine (en tirets). Déterminer la constante de temps τ du dipôle RC, en ms. <svg viewBox=\"0 0 380 270\"><title>Tension E du générateur, tension u_C pendant la charge et tangente à l'origine</title><line x1=\"65.1\" y1=\"26.0\" x2=\"65.1\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"82.2\" y1=\"26.0\" x2=\"82.2\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"99.3\" y1=\"26.0\" x2=\"99.3\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"116.4\" y1=\"26.0\" x2=\"116.4\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"133.6\" y1=\"26.0\" x2=\"133.6\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"150.7\" y1=\"26.0\" x2=\"150.7\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"167.8\" y1=\"26.0\" x2=\"167.8\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"184.9\" y1=\"26.0\" x2=\"184.9\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"26.0\" x2=\"202.0\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"219.1\" y1=\"26.0\" x2=\"219.1\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"236.2\" y1=\"26.0\" x2=\"236.2\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"253.3\" y1=\"26.0\" x2=\"253.3\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"270.4\" y1=\"26.0\" x2=\"270.4\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"287.6\" y1=\"26.0\" x2=\"287.6\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"304.7\" y1=\"26.0\" x2=\"304.7\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"321.8\" y1=\"26.0\" x2=\"321.8\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"338.9\" y1=\"26.0\" x2=\"338.9\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"356.0\" y1=\"26.0\" x2=\"356.0\" y2=\"240.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"226.6\" x2=\"356.0\" y2=\"226.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"213.2\" x2=\"356.0\" y2=\"213.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"199.9\" x2=\"356.0\" y2=\"199.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"186.5\" x2=\"356.0\" y2=\"186.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"173.1\" x2=\"356.0\" y2=\"173.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"159.8\" x2=\"356.0\" y2=\"159.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"146.4\" x2=\"356.0\" y2=\"146.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"133.0\" x2=\"356.0\" y2=\"133.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"119.6\" x2=\"356.0\" y2=\"119.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"106.2\" x2=\"356.0\" y2=\"106.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"92.9\" x2=\"356.0\" y2=\"92.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"79.5\" x2=\"356.0\" y2=\"79.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"66.1\" x2=\"356.0\" y2=\"66.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"52.8\" x2=\"356.0\" y2=\"52.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"39.4\" x2=\"356.0\" y2=\"39.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"240.0\" x2=\"370.0\" y2=\"240.0\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"374.0,240.0 366.6,243.1 366.6,236.9\" fill=\"#0f172a\"/><line x1=\"48.0\" y1=\"240.0\" x2=\"48.0\" y2=\"16.0\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"48.0,12.0 51.1,19.4 44.9,19.4\" fill=\"#0f172a\"/><line x1=\"82.2\" y1=\"237.0\" x2=\"82.2\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"82.2222\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">20</text><line x1=\"116.4\" y1=\"237.0\" x2=\"116.4\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.444\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">40</text><line x1=\"150.7\" y1=\"237.0\" x2=\"150.7\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.667\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">60</text><line x1=\"184.9\" y1=\"237.0\" x2=\"184.9\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"184.889\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">80</text><line x1=\"219.1\" y1=\"237.0\" x2=\"219.1\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"219.111\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">100</text><line x1=\"253.3\" y1=\"237.0\" x2=\"253.3\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.333\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">120</text><line x1=\"287.6\" y1=\"237.0\" x2=\"287.6\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"287.556\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">140</text><line x1=\"321.8\" y1=\"237.0\" x2=\"321.8\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"321.778\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">160</text><line x1=\"356.0\" y1=\"237.0\" x2=\"356.0\" y2=\"243.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"356\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">180</text><line x1=\"45.0\" y1=\"213.2\" x2=\"51.0\" y2=\"213.2\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"217.25\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">1</text><line x1=\"45.0\" y1=\"186.5\" x2=\"51.0\" y2=\"186.5\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"190.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">2</text><line x1=\"45.0\" y1=\"159.8\" x2=\"51.0\" y2=\"159.8\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"163.75\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">3</text><line x1=\"45.0\" y1=\"133.0\" x2=\"51.0\" y2=\"133.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"137\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">4</text><line x1=\"45.0\" y1=\"106.2\" x2=\"51.0\" y2=\"106.2\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"110.25\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">5</text><line x1=\"45.0\" y1=\"79.5\" x2=\"51.0\" y2=\"79.5\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"83.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">6</text><line x1=\"45.0\" y1=\"47.4\" x2=\"51.0\" y2=\"47.4\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"51.4\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">7,2</text><polyline points=\"48.0,47.4 49.3,47.4 50.6,47.4 51.9,47.4 53.1,47.4 54.4,47.4 55.7,47.4 57.0,47.4 58.3,47.4 59.5,47.4 60.8,47.4 62.1,47.4 63.4,47.4 64.7,47.4 66.0,47.4 67.2,47.4 68.5,47.4 69.8,47.4 71.1,47.4 72.4,47.4 73.7,47.4 75.0,47.4 76.2,47.4 77.5,47.4 78.8,47.4 80.1,47.4 81.4,47.4 82.7,47.4 83.9,47.4 85.2,47.4 86.5,47.4 87.8,47.4 89.1,47.4 90.3,47.4 91.6,47.4 92.9,47.4 94.2,47.4 95.5,47.4 96.8,47.4 98.0,47.4 99.3,47.4 100.6,47.4 101.9,47.4 103.2,47.4 104.5,47.4 105.8,47.4 107.0,47.4 108.3,47.4 109.6,47.4 110.9,47.4 112.2,47.4 113.5,47.4 114.7,47.4 116.0,47.4 117.3,47.4 118.6,47.4 119.9,47.4 121.2,47.4 122.4,47.4 123.7,47.4 125.0,47.4 126.3,47.4 127.6,47.4 128.8,47.4 130.1,47.4 131.4,47.4 132.7,47.4 134.0,47.4 135.3,47.4 136.6,47.4 137.8,47.4 139.1,47.4 140.4,47.4 141.7,47.4 143.0,47.4 144.2,47.4 145.5,47.4 146.8,47.4 148.1,47.4 149.4,47.4 150.7,47.4 151.9,47.4 153.2,47.4 154.5,47.4 155.8,47.4 157.1,47.4 158.4,47.4 159.7,47.4 160.9,47.4 162.2,47.4 163.5,47.4 164.8,47.4 166.1,47.4 167.3,47.4 168.6,47.4 169.9,47.4 171.2,47.4 172.5,47.4 173.8,47.4 175.1,47.4 176.3,47.4 177.6,47.4 178.9,47.4 180.2,47.4 181.5,47.4 182.8,47.4 184.0,47.4 185.3,47.4 186.6,47.4 187.9,47.4 189.2,47.4 190.4,47.4 191.7,47.4 193.0,47.4 194.3,47.4 195.6,47.4 196.9,47.4 198.2,47.4 199.4,47.4 200.7,47.4 202.0,47.4 203.3,47.4 204.6,47.4 205.8,47.4 207.1,47.4 208.4,47.4 209.7,47.4 211.0,47.4 212.3,47.4 213.6,47.4 214.8,47.4 216.1,47.4 217.4,47.4 218.7,47.4 220.0,47.4 221.2,47.4 222.5,47.4 223.8,47.4 225.1,47.4 226.4,47.4 227.7,47.4 228.9,47.4 230.2,47.4 231.5,47.4 232.8,47.4 234.1,47.4 235.4,47.4 236.7,47.4 237.9,47.4 239.2,47.4 240.5,47.4 241.8,47.4 243.1,47.4 244.3,47.4 245.6,47.4 246.9,47.4 248.2,47.4 249.5,47.4 250.8,47.4 252.1,47.4 253.3,47.4 254.6,47.4 255.9,47.4 257.2,47.4 258.5,47.4 259.8,47.4 261.0,47.4 262.3,47.4 263.6,47.4 264.9,47.4 266.2,47.4 267.4,47.4 268.7,47.4 270.0,47.4 271.3,47.4 272.6,47.4 273.9,47.4 275.1,47.4 276.4,47.4 277.7,47.4 279.0,47.4 280.3,47.4 281.6,47.4 282.9,47.4 284.1,47.4 285.4,47.4 286.7,47.4 288.0,47.4 289.3,47.4 290.6,47.4 291.8,47.4 293.1,47.4 294.4,47.4 295.7,47.4 297.0,47.4 298.2,47.4 299.5,47.4 300.8,47.4 302.1,47.4 303.4,47.4 304.7,47.4 305.9,47.4 307.2,47.4 308.5,47.4 309.8,47.4 311.1,47.4 312.4,47.4 313.6,47.4 314.9,47.4 316.2,47.4 317.5,47.4 318.8,47.4 320.1,47.4 321.4,47.4 322.6,47.4 323.9,47.4 325.2,47.4 326.5,47.4 327.8,47.4 329.1,47.4 330.3,47.4 331.6,47.4 332.9,47.4 334.2,47.4 335.5,47.4 336.8,47.4 338.0,47.4 339.3,47.4 340.6,47.4 341.9,47.4 343.2,47.4 344.4,47.4 345.7,47.4 347.0,47.4 348.3,47.4 349.6,47.4 350.9,47.4 352.1,47.4 353.4,47.4 354.7,47.4 356.0,47.4\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"48.0,240.0 49.3,232.9 50.6,226.1 51.9,219.5 53.1,213.2 54.4,207.1 55.7,201.2 57.0,195.5 58.3,190.1 59.5,184.8 60.8,179.8 62.1,174.9 63.4,170.2 64.7,165.7 66.0,161.3 67.2,157.1 68.5,153.1 69.8,149.2 71.1,145.5 72.4,141.9 73.7,138.4 75.0,135.0 76.2,131.8 77.5,128.7 78.8,125.7 80.1,122.8 81.4,120.0 82.7,117.4 83.9,114.8 85.2,112.3 86.5,109.9 87.8,107.6 89.1,105.4 90.3,103.3 91.6,101.2 92.9,99.2 94.2,97.3 95.5,95.5 96.8,93.7 98.0,92.0 99.3,90.4 100.6,88.8 101.9,87.3 103.2,85.8 104.5,84.4 105.8,83.0 107.0,81.7 108.3,80.5 109.6,79.2 110.9,78.1 112.2,76.9 113.5,75.8 114.7,74.8 116.0,73.8 117.3,72.8 118.6,71.9 119.9,71.0 121.2,70.1 122.4,69.3 123.7,68.5 125.0,67.7 126.3,67.0 127.6,66.2 128.8,65.5 130.1,64.9 131.4,64.2 132.7,63.6 134.0,63.0 135.3,62.4 136.6,61.9 137.8,61.4 139.1,60.8 140.4,60.3 141.7,59.9 143.0,59.4 144.2,59.0 145.5,58.5 146.8,58.1 148.1,57.7 149.4,57.4 150.7,57.0 151.9,56.6 153.2,56.3 154.5,56.0 155.8,55.7 157.1,55.3 158.4,55.1 159.7,54.8 160.9,54.5 162.2,54.2 163.5,54.0 164.8,53.7 166.1,53.5 167.3,53.3 168.6,53.1 169.9,52.9 171.2,52.7 172.5,52.5 173.8,52.3 175.1,52.1 176.3,51.9 177.6,51.8 178.9,51.6 180.2,51.4 181.5,51.3 182.8,51.2 184.0,51.0 185.3,50.9 186.6,50.8 187.9,50.6 189.2,50.5 190.4,50.4 191.7,50.3 193.0,50.2 194.3,50.1 195.6,50.0 196.9,49.9 198.2,49.8 199.4,49.7 200.7,49.6 202.0,49.5 203.3,49.5 204.6,49.4 205.8,49.3 207.1,49.2 208.4,49.2 209.7,49.1 211.0,49.0 212.3,49.0 213.6,48.9 214.8,48.9 216.1,48.8 217.4,48.8 218.7,48.7 220.0,48.7 221.2,48.6 222.5,48.6 223.8,48.5 225.1,48.5 226.4,48.4 227.7,48.4 228.9,48.4 230.2,48.3 231.5,48.3 232.8,48.3 234.1,48.2 235.4,48.2 236.7,48.2 237.9,48.1 239.2,48.1 240.5,48.1 241.8,48.1 243.1,48.0 244.3,48.0 245.6,48.0 246.9,48.0 248.2,48.0 249.5,47.9 250.8,47.9 252.1,47.9 253.3,47.9 254.6,47.9 255.9,47.8 257.2,47.8 258.5,47.8 259.8,47.8 261.0,47.8 262.3,47.8 263.6,47.8 264.9,47.7 266.2,47.7 267.4,47.7 268.7,47.7 270.0,47.7 271.3,47.7 272.6,47.7 273.9,47.7 275.1,47.7 276.4,47.6 277.7,47.6 279.0,47.6 280.3,47.6 281.6,47.6 282.9,47.6 284.1,47.6 285.4,47.6 286.7,47.6 288.0,47.6 289.3,47.6 290.6,47.6 291.8,47.6 293.1,47.5 294.4,47.5 295.7,47.5 297.0,47.5 298.2,47.5 299.5,47.5 300.8,47.5 302.1,47.5 303.4,47.5 304.7,47.5 305.9,47.5 307.2,47.5 308.5,47.5 309.8,47.5 311.1,47.5 312.4,47.5 313.6,47.5 314.9,47.5 316.2,47.5 317.5,47.5 318.8,47.5 320.1,47.5 321.4,47.5 322.6,47.5 323.9,47.5 325.2,47.5 326.5,47.5 327.8,47.5 329.1,47.5 330.3,47.5 331.6,47.4 332.9,47.4 334.2,47.4 335.5,47.4 336.8,47.4 338.0,47.4 339.3,47.4 340.6,47.4 341.9,47.4 343.2,47.4 344.4,47.4 345.7,47.4 347.0,47.4 348.3,47.4 349.6,47.4 350.9,47.4 352.1,47.4 353.4,47.4 354.7,47.4 356.0,47.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"48.0,240.0 48.1,239.4 48.2,238.9 48.3,238.3 48.4,237.8 48.5,237.2 48.6,236.6 48.7,236.1 48.8,235.5 48.9,234.9 49.0,234.4 49.1,233.8 49.2,233.3 49.3,232.7 49.4,232.1 49.5,231.6 49.6,231.0 49.7,230.5 49.8,229.9 49.9,229.3 50.0,228.8 50.1,228.2 50.2,227.6 50.3,227.1 50.4,226.5 50.5,226.0 50.6,225.4 50.7,224.8 50.8,224.3 50.9,223.7 51.0,223.1 51.1,222.6 51.2,222.0 51.3,221.5 51.4,220.9 51.5,220.3 51.6,219.8 51.7,219.2 51.8,218.7 51.9,218.1 52.0,217.5 52.1,217.0 52.2,216.4 52.3,215.8 52.4,215.3 52.5,214.7 52.6,214.2 52.7,213.6 52.8,213.0 52.9,212.5 53.0,211.9 53.1,211.4 53.2,210.8 53.3,210.2 53.4,209.7 53.5,209.1 53.6,208.5 53.7,208.0 53.8,207.4 53.9,206.9 54.0,206.3 54.1,205.7 54.2,205.2 54.3,204.6 54.4,204.0 54.5,203.5 54.6,202.9 54.7,202.4 54.8,201.8 54.9,201.2 55.0,200.7 55.1,200.1 55.2,199.6 55.3,199.0 55.4,198.4 55.5,197.9 55.6,197.3 55.7,196.7 55.8,196.2 55.9,195.6 56.0,195.1 56.1,194.5 56.2,193.9 56.3,193.4 56.4,192.8 56.5,192.3 56.6,191.7 56.7,191.1 56.8,190.6 56.9,190.0 57.0,189.4 57.1,188.9 57.2,188.3 57.3,187.8 57.4,187.2 57.5,186.6 57.6,186.1 57.7,185.5 57.8,184.9 57.9,184.4 58.0,183.8 58.1,183.3 58.2,182.7 58.3,182.1 58.4,181.6 58.5,181.0 58.6,180.5 58.7,179.9 58.8,179.3 58.9,178.8 59.0,178.2 59.1,177.6 59.2,177.1 59.3,176.5 59.4,176.0 59.5,175.4 59.6,174.8 59.7,174.3 59.8,173.7 59.9,173.2 60.0,172.6 60.1,172.0 60.2,171.5 60.3,170.9 60.4,170.3 60.5,169.8 60.6,169.2 60.7,168.7 60.8,168.1 60.9,167.5 61.0,167.0 61.1,166.4 61.2,165.8 61.3,165.3 61.4,164.7 61.5,164.2 61.6,163.6 61.7,163.0 61.8,162.5 61.9,161.9 62.0,161.4 62.1,160.8 62.2,160.2 62.3,159.7 62.4,159.1 62.5,158.5 62.6,158.0 62.7,157.4 62.8,156.9 62.9,156.3 63.0,155.7 63.1,155.2 63.2,154.6 63.3,154.1 63.4,153.5 63.5,152.9 63.6,152.4 63.7,151.8 63.8,151.2 63.9,150.7 64.0,150.1 64.1,149.6 64.2,149.0 64.3,148.4 64.4,147.9 64.5,147.3 64.6,146.7 64.7,146.2 64.8,145.6 64.9,145.1 65.0,144.5 65.1,143.9 65.2,143.4 65.3,142.8 65.4,142.3 65.5,141.7 65.6,141.1 65.7,140.6 65.8,140.0 65.9,139.4 66.0,138.9 66.1,138.3 66.2,137.8 66.3,137.2 66.4,136.6 66.5,136.1 66.6,135.5 66.7,135.0 66.8,134.4 66.9,133.8 67.0,133.3 67.1,132.7 67.2,132.1 67.3,131.6 67.4,131.0 67.5,130.5 67.6,129.9 67.7,129.3 67.8,128.8 67.9,128.2 68.0,127.6 68.1,127.1 68.2,126.5 68.3,126.0 68.4,125.4 68.5,124.8 68.6,124.3 68.7,123.7 68.8,123.2 68.9,122.6 69.0,122.0 69.1,121.5 69.2,120.9 69.3,120.3 69.4,119.8 69.5,119.2 69.6,118.7 69.7,118.1 69.8,117.5 69.9,117.0 70.0,116.4 70.1,115.9 70.2,115.3 70.3,114.7 70.4,114.2 70.5,113.6 70.6,113.0 70.7,112.5 70.8,111.9 70.9,111.4 71.0,110.8 71.1,110.2 71.2,109.7 71.3,109.1 71.4,108.6 71.5,108.0 71.6,107.4 71.7,106.9 71.8,106.3 71.9,105.7 72.0,105.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"372\" y=\"233\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">t (ms)</text><text x=\"54\" y=\"14\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\">tensions (V)</text><text x=\"304.667\" y=\"61.4\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">E</text><text x=\"176.333\" y=\"66.125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">u_C</text></svg>",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 1.5,
+        "unit": "ms"
+      },
+      "explanation": "La tangente à l'origine, prolongée, atteint E = 7,2 V vers t = 20 ms : elle vaut 5 V à 14 ms, donc 7,2 V à 14 × 7,2/5 ≈ 20 ms. Contrôle : à 20 ms, u_C ≈ 4,5 V, soit 63 % de 7,2 V. τ = RC ≈ 20 ms.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur de capacité C, chargé sous E = 7,2 V, est fermé à t = 0 sur une bobine d'inductance L = 1,0 H, de résistance nulle, en série avec un résistor R = 10 Ω. La tension u_C oscille et son amplitude décroît. On mesure 5T = 0,314 s, T étant la pseudo-période, prise égale à la période propre du circuit (LC). Calculer C, en µF.",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 1.5,
+        "unit": "µF"
+      },
+      "explanation": "T = 0,314/5 = 0,0628 s. De T = 2π·√(LC) on tire C = T²/(4π²L) = 0,0628²/(4π² × 1,0) ≈ 1,0·10⁻⁴ F = 100 µF.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur de capacité C, chargé sous E = 7,2 V, est fermé à t = 0 sur une bobine d'inductance L = 1,0 H, de résistance nulle, en série avec un résistor R = 10 Ω. La tension u_C oscille et son amplitude décroît. On note E₀ l'énergie totale du circuit à t = 0 et E₁ celle à t₁ = 1,5 T, T étant la pseudo-période. À t₁, u_C passe par un minimum. Sachant que E₁ = 0,39 E₀, déterminer u_C à t₁, en volts, avec son signe (au dixième près).",
+      "answerKey": {
+        "value": -4.5,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Aux extrema de u_C l'intensité est nulle : toute l'énergie est dans le condensateur. Donc ½C·U₁² = 0,39 × ½C·E², soit |U₁| = E·√0,39 = 7,2 × 0,6245 ≈ 4,5 V. À un minimum, la tension est négative : u_C(t₁) ≈ −4,5 V.",
+      "difficulty": 3
+    }
+  ]
+}
