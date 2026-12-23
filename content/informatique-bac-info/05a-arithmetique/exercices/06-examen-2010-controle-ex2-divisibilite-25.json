@@ -117,32 +117,32 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pourquoi les deux chiffres les plus à droite suffisent-ils pour savoir si un entier n est divisible par 25 ?",
+      "prompt": "Pour n = 679775, on teste la divisibilité par 25 sur les seuls chiffres 75. Pourquoi peut-on ignorer la part de n apportée par les autres chiffres, soit 679700 ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que 10 est un multiple de 5, et 25 est égal à 5 × 5"
+          "text": "Cette part est un multiple de 10, donc aussi un multiple de 25"
         },
         {
           "id": "b",
-          "text": "Parce que la partie de gauche est un multiple de 100, donc de 25"
+          "text": "Cette part est un multiple de 100, donc un multiple de 25"
         },
         {
           "id": "c",
-          "text": "Parce que la somme des chiffres de gauche est toujours un multiple de 25"
+          "text": "La somme de ces autres chiffres est un multiple de 25"
         },
         {
           "id": "d",
-          "text": "Parce que la partie de gauche est toujours un multiple de 25"
+          "text": "Le nombre 6797 qu'ils forment est un multiple de 25"
         }
       ],
       "correctOption": "b",
-      "explanation": "On écrit n = 100 × q + r, où r est formé par les deux derniers chiffres. Comme 100 = 4 × 25, le terme 100 × q est toujours divisible par 25 : seul r décide ✓. La partie de gauche q elle-même n'a pas besoin d'être un multiple de 25 : pour 679775, q = 6797.",
+      "explanation": "679700 = 100 × 6797. Comme 100 = 4 × 25, cette part est toujours divisible par 25 : seuls les deux derniers chiffres décident ✓. Ni 6797 ni la somme 6 + 7 + 9 + 7 = 29 n'a besoin d'être un multiple de 25. Un multiple de 10 n'est pas forcément un multiple de 25 : 30 ne l'est pas.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "Un élève écrit la fonction suivante pour un entier n ≥ 10 :\nr ← n mod 10\nVerif ← r ∈ [0, 25, 50, 75]\nPour quelles valeurs de n la réponse rendue est-elle fausse ?",
+      "prompt": "Un élève écrit la fonction suivante pour un entier n ≥ 10 :\nr ← n mod 10\nVerif ← r ∈ [0, 25, 50, 75]\nPour quelles valeurs de n la fonction se trompe-t-elle ?",
       "options": [
         {
           "id": "a",

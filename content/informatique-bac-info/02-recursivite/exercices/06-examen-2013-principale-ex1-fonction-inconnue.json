@@ -7,7 +7,7 @@
   "displayOrder": 6,
   "questions": [
     {
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nQuel est le type du résultat de Inconnue ?",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nQuel est le type du résultat de Inconnue ?",
       "options": [
         {
           "id": "a",
@@ -27,11 +27,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La fonction rend n, ou n plus le résultat d'un autre appel : c'est une somme de nombres entiers, donc un entier ✓. Le paramètre ch est une chaîne, mais le résultat n'en est pas une : l'erreur typique est de confondre le type du paramètre et le type retourné.",
+      "explanation": "La fonction rend n, ou n plus le résultat d'un autre appel. n est un nombre entier, donc le résultat aussi ✓. Le paramètre ch est une chaîne, mais le résultat n'en est pas une : l'erreur typique est de confondre le type du paramètre et le type retourné.",
       "difficulty": 1
     },
     {
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nOn appelle Inconnue(\"12+8+5\"). Que vaut ch au moment du premier appel récursif ?",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nOn appelle Inconnue(\"12+8+5\"). Que vaut ch au moment du premier appel récursif ?",
       "options": [
         {
           "id": "a",
@@ -56,7 +56,7 @@
     },
     {
       "type": "matching",
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nAssocier à chaque argument la valeur rendue par Inconnue.",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nAssocier à chaque argument la valeur rendue par Inconnue.",
       "options": [
         {
           "id": "l1",
@@ -116,7 +116,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nCombien d'appels de Inconnue, le premier compris, sont lancés pour ch = \"10+2+30\" ?",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nCombien d'appels de Inconnue, le premier compris, sont lancés pour ch = \"10+2+30\" ?",
       "answerKey": {
         "value": 3
       },
@@ -124,7 +124,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nQuel est le rôle de Inconnue ?",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nQuel est le rôle de Inconnue ?",
       "options": [
         {
           "id": "a",
@@ -148,7 +148,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p.\nOn supprime l'instruction Efface du code. Que se passe-t-il pour ch = \"2+3\" ?",
+      "prompt": "DEF FN Inconnue (ch : Chaîne)\nSi Pos(\"+\", ch) = 0 Alors\n    Valeur(ch, n, e) ; Inconnue ← n\nSinon\n    Valeur(Sous_chaîne(ch, 1, Pos(\"+\", ch) − 1), n, e)\n    Efface(ch, 1, Pos(\"+\", ch))\n    Inconnue ← n + FN Inconnue(ch)\nFinSi\nValeur(s, n, e) range dans n le nombre écrit dans la chaîne s. Efface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(\"+\", ch) rend la position du premier + dans ch, ou 0 s'il n'y en a pas. Sous_chaîne(ch, p, k) rend k caractères de ch à partir de la position p.\nOn supprime l'instruction Efface du code. Que se passe-t-il pour ch = \"2+3\" ?",
       "options": [
         {
           "id": "a",

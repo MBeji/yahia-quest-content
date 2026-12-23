@@ -32,11 +32,11 @@
         },
         {
           "id": "d",
-          "text": "aucune : la longueur est paire"
+          "text": "n'importe laquelle"
         }
       ],
       "correctOption": "c",
-      "explanation": "ABCAB contient A deux fois, B deux fois et C une fois. Les paires se placent de part et d'autre ; C, seule, occupe le centre : ABCBA ou BACAB ✓. La longueur vaut 5 : elle est impaire, il y a bien un centre.",
+      "explanation": "ABCAB contient A deux fois, B deux fois et C une fois. Les paires se placent de part et d'autre ; C, seule, occupe le centre : ABCBA ou BACAB ✓. Mettre A ou B au centre laisserait l'autre A ou l'autre B sans vis-à-vis.",
       "difficulty": 2
     },
     {
@@ -94,7 +94,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nLa fonction suivante reçoit une chaîne transformable :\nDEF FN Trans(ch : Chaîne) : Chaîne\nSi Long(ch) < 2 Alors Trans ← ch\nSinon\n    c ← ch[1] ; Efface(ch, 1, 1) ; p ← Pos(c, ch)\n    Si p ≠ 0 Alors Efface(ch, p, 1) ; Trans ← c + FN Trans(ch) + c\n    Sinon Trans ← …\n    FinSi\nFinSi\nLa lettre c n'a alors pas de paire. Quelle expression complète « Sinon Trans ← … » ?",
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nLa fonction suivante reçoit une chaîne transformable :\nDEF FN Trans(ch : Chaîne) : Chaîne\nSi Long(ch) < 2 Alors Trans ← ch\nSinon\n    c ← ch[1] ; Efface(ch, 1, 1) ; p ← Pos(c, ch)\n    Si p ≠ 0 Alors Efface(ch, p, 1) ; Trans ← c + FN Trans(ch) + c\n    Sinon Trans ← …\n    FinSi\nFinSi\nEfface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(c, ch) rend la position de c dans ch, ou 0 si c n'y est pas.\nDans la branche à compléter, la lettre c n'a pas de paire. Quelle expression complète « Sinon Trans ← … » ?",
       "options": [
         {
           "id": "a",

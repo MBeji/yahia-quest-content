@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nChaque déplacement affiché est enregistré dans un fichier, dans le même ordre. Pour deux disques, l'appel est Hanoi (2, 'D', 'A', 'I'). Dresser le contenu complet du fichier, du premier au dernier enregistrement.",
+      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nUn élève enregistre les déplacements dans un fichier. Il place par erreur le bloc qui enregistre le déplacement (D, A) après les deux appels récursifs, au lieu d'entre les deux. Pour l'appel Hanoi (2, 'D', 'A', 'I'), quel est le contenu du fichier, du premier au dernier enregistrement ?",
       "options": [
         {
           "id": "a",
@@ -146,18 +146,18 @@
           "text": "(D, A), (D, A), (I, A)"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le premier appel, Hanoi (1, D, I, A), écrit (D, I). La procédure écrit ensuite (D, A). Enfin Hanoi (1, I, A, D) écrit (I, A) ✓. Écrire avant les deux appels donne (D, A) en premier. Écrire après les deux appels le donne en dernier.",
+      "correctOption": "b",
+      "explanation": "Hanoi (1, D, I, A) écrit (D, I), puis Hanoi (1, I, A, D) écrit (I, A). Le bloc placé à la fin écrit (D, A) en dernier ✓. Avec le bloc entre les deux appels, (D, A) serait en deuxième position : c'est l'ordre correct du jeu.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nChaque déplacement affiché est enregistré dans un fichier vide au départ. Combien d'enregistrements contient-il après un appel avec N = 6 ?",
+      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nChaque déplacement affiché est enregistré à la suite dans un fichier. Le programme appelant crée ce fichier une seule fois, puis lance Hanoi (4, 'D', 'A', 'I') et ensuite Hanoi (3, 'A', 'D', 'I'). Combien d'enregistrements contient-il à la fin ?",
       "answerKey": {
-        "value": 63,
+        "value": 22,
         "unit": "enregistrements"
       },
-      "explanation": "Le fichier reçoit un enregistrement par déplacement, soit 2⁶ − 1 = 63 ✓. L'erreur typique est d'oublier le « − 1 » et de répondre 64.",
+      "explanation": "Le premier appel écrit 2⁴ − 1 = 15 enregistrements, le second 2³ − 1 = 7, à la suite : 15 + 7 = 22 ✓. L'erreur typique est de calculer 2⁷ − 1 = 127, comme pour 7 disques.",
       "difficulty": 3
     }
   ]

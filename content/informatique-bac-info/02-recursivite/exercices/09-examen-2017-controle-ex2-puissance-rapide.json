@@ -64,15 +64,6 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nCombien d'appels, le premier compris, lance F(3, 13) ?",
-      "answerKey": {
-        "value": 5
-      },
-      "explanation": "n vaut successivement 13, 6, 3, 1, puis 0 : 5 appels ✓. n est divisé par 2 à chaque appel, alors qu'une version qui retire 1 à chaque fois lancerait 14 appels.",
-      "difficulty": 3
-    },
-    {
       "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuel corps d'algorithme récursif est correct ?",
       "options": [
         {
@@ -94,6 +85,15 @@
       ],
       "correctOption": "a",
       "explanation": "Le cas n = 0 rend 1 ; les deux autres suivent la définition, avec a×a et le facteur a quand n est impair ✓. Sans ce facteur, le résultat reste 1. Avec F ← 0 au départ, tout est nul. Sans le carré, a ne change jamais et les résultats sont faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nCombien d'appels, le premier compris, lance F(3, 13) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "n vaut successivement 13, 6, 3, 1, puis 0 : 5 appels ✓. n est divisé par 2 à chaque appel, alors qu'une version qui retire 1 à chaque fois lancerait 14 appels.",
       "difficulty": 3
     },
     {

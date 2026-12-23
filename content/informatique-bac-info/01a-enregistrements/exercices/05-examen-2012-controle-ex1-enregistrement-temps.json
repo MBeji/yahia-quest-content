@@ -7,27 +7,33 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nT1 et T2 sont deux variables de ce type. Quelle instruction recopie le contenu de T1 dans T2 ?",
+      "type": "multi",
+      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nT1 et T2 sont deux variables de ce type. Quelles écritures recopient tout le contenu de T1 dans T2 ? (plusieurs réponses)",
       "options": [
         {
           "id": "a",
-          "text": "T1 ← T2"
-        },
-        {
-          "id": "b",
           "text": "T2 ← T1"
         },
         {
+          "id": "b",
+          "text": "T1 ← T2"
+        },
+        {
           "id": "c",
-          "text": "T2 ← T1.Heures"
+          "text": "T2.Heures ← T1.Heures ; T2.Minutes ← T1.Minutes ; T2.Secondes ← T1.Secondes"
         },
         {
           "id": "d",
-          "text": "T2.Heures ← T1"
+          "text": "T2.Heures ← T1.Minutes ; T2.Minutes ← T1.Heures ; T2.Secondes ← T1.Secondes"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Deux variables du même type enregistrement s'affectent en une fois : T2 ← T1 recopie les trois champs ✓. Le membre de gauche reçoit la valeur : T1 ← T2 fait la copie dans le mauvais sens. T1.Heures est un entier, pas un enregistrement complet, et T2.Heures ne peut pas recevoir une fiche entière.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "T2 ← T1 recopie les trois champs en une fois ; les affecter un par un donne le même résultat ✓. T1 ← T2 fait la copie dans le mauvais sens. La dernière écriture échange les heures et les minutes.",
       "difficulty": 1
     },
     {

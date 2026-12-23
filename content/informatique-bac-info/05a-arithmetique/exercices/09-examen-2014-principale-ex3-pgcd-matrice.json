@@ -7,6 +7,30 @@
   "displayOrder": 9,
   "questions": [
     {
+      "prompt": "On calcule le PGCD de N entiers positifs rangés dans la ligne 1 de la matrice M. Chaque case d'une ligne L ≥ 2 reçoit le PGCD des cases M[L−1, C] et M[L−1, C+1]. La case M[N, 1] contient le résultat.\nUne fonction PGCD est disponible. Quelle instruction placer dans les boucles sur L et C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[L, C] ← PGCD (M[L, C], M[L, C+1])"
+        },
+        {
+          "id": "b",
+          "text": "M[L, C] ← PGCD (M[L−1, C], M[L−1, C−1])"
+        },
+        {
+          "id": "c",
+          "text": "M[L, C] ← PGCD (M[L−1, C], M[L−1, C+1])"
+        },
+        {
+          "id": "d",
+          "text": "M[L, C] ← PGCD (M[L−1, C], M[L, C+1])"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La case (L, C) combine la case située au-dessus et la voisine de droite de celle-ci, toutes deux sur la ligne L − 1 ✓. Lire la ligne L emploie des cases pas encore remplies. La colonne C − 1 n'existe pas quand C = 1.",
+      "difficulty": 1
+    },
+    {
       "type": "numeric",
       "prompt": "On calcule le PGCD de N entiers positifs rangés dans la ligne 1 de la matrice M. Chaque case d'une ligne L ≥ 2 reçoit le PGCD des cases M[L−1, C] et M[L−1, C+1]. La case M[N, 1] contient le résultat.\nLa ligne 1 contient 60, 48, 16 et 34. Quelle valeur reçoit M[3, 1] ?",
       "answerKey": {
@@ -37,30 +61,6 @@
       ],
       "correctOption": "b",
       "explanation": "La ligne 1 a N cases et chaque ligne en perd une : la ligne L en a N − L + 1 ✓. Pour L = N, il reste bien la seule case M[N, 1]. S'arrêter à N − L laisse cette dernière ligne vide. Aller jusqu'à N − L + 2 ou jusqu'à N lit des cases jamais remplies.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "On calcule le PGCD de N entiers positifs rangés dans la ligne 1 de la matrice M. Chaque case d'une ligne L ≥ 2 reçoit le PGCD des cases M[L−1, C] et M[L−1, C+1]. La case M[N, 1] contient le résultat.\nUne fonction PGCD est disponible. Quelle instruction placer dans les boucles sur L et C ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "M[L, C] ← PGCD (M[L, C], M[L, C+1])"
-        },
-        {
-          "id": "b",
-          "text": "M[L, C] ← PGCD (M[L−1, C], M[L−1, C−1])"
-        },
-        {
-          "id": "c",
-          "text": "M[L, C] ← PGCD (M[L−1, C], M[L−1, C+1])"
-        },
-        {
-          "id": "d",
-          "text": "M[L, C] ← PGCD (M[L−1, C], M[L, C+1])"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La case (L, C) combine la case située au-dessus et la voisine de droite de celle-ci, toutes deux sur la ligne L − 1 ✓. Lire la ligne L emploie des cases pas encore remplies. La colonne C − 1 n'existe pas quand C = 1.",
       "difficulty": 2
     },
     {
