@@ -1,0 +1,176 @@
+{
+  "title": "🏛️ Bac 2011 principale · Exercice 1 ⭐⭐ : La fonction Inconnue et ses restes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nDe quel type est la valeur renvoyée par Inconnue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entier long (LongInt)"
+        },
+        {
+          "id": "b",
+          "text": "Chaîne de caractères"
+        },
+        {
+          "id": "c",
+          "text": "Caractère (un seul)"
+        },
+        {
+          "id": "d",
+          "text": "Nombre réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Inconnue reçoit la valeur de ch, qui commence vide et grandit par concaténation : c'est une chaîne de caractères ✓. Le type entier ne peut pas contenir une lettre. Un caractère ne contient qu'un seul signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQue renvoie Inconnue (2, 13) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1011"
+        },
+        {
+          "id": "b",
+          "text": "101"
+        },
+        {
+          "id": "c",
+          "text": "1101"
+        },
+        {
+          "id": "d",
+          "text": "01101"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n vaut 13 : reste 1, puis n = 6 ; reste 0, puis n = 3 ; reste 1, puis n = 1 ; reste 1, puis n = 0. Chaque reste est placé à gauche : 1101 ✓. La réponse 1011 place les restes à droite. La réponse 101 s'arrête quand n vaut 1. La réponse 01101 fait un tour de trop.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQue renvoie Inconnue (16, 163) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3A"
+        },
+        {
+          "id": "b",
+          "text": "103"
+        },
+        {
+          "id": "c",
+          "text": "310"
+        },
+        {
+          "id": "d",
+          "text": "A3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "163 Mod 16 = 3 et 163 Div 16 = 10 : ch = \"3\". Puis 10 Mod 16 = 10, écrit \"A\", et n = 0 : ch = \"A3\" ✓. La réponse 3A place le second reste à droite. La réponse 103 écrit le reste 10 avec deux chiffres. La réponse 310 cumule les deux erreurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQuelles déclarations sont correctes pour les objets locaux de cette fonction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r : entier"
+        },
+        {
+          "id": "b",
+          "text": "s : chaîne de caractères"
+        },
+        {
+          "id": "c",
+          "text": "ch : chaîne de caractères"
+        },
+        {
+          "id": "d",
+          "text": "r : caractère"
+        },
+        {
+          "id": "e",
+          "text": "s : entier"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "r reçoit n Mod b : c'est un entier ✓. s reçoit \"A\" à \"F\" ou le résultat de Convch : c'est une chaîne ✓. ch est construite par concaténation : c'est une chaîne ✓. Un caractère ne peut pas recevoir le résultat d'un Mod, et un entier ne peut pas recevoir \"A\". b et n sont des paramètres, pas des objets locaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nPour 2 ≤ b ≤ 16 et n ≥ 0, quel est le rôle de Inconnue (b, n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convertir n, écrit en base b, vers la base 10"
+        },
+        {
+          "id": "b",
+          "text": "Écrire en base b l'entier n donné en base 10"
+        },
+        {
+          "id": "c",
+          "text": "Compter les chiffres de n écrit dans la base b"
+        },
+        {
+          "id": "d",
+          "text": "Additionner les chiffres de n écrit dans la base b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction divise n par b jusqu'à un quotient nul et range chaque reste devant les précédents : elle donne l'écriture de n en base b ✓. La conversion inverse multiplierait les chiffres par des puissances de b. Aucun compteur et aucune somme ne figurent dans l'algorithme.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nPour quels couples (b, n) le résultat contient-il au moins une lettre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(16, 30)"
+        },
+        {
+          "id": "b",
+          "text": "(16, 32)"
+        },
+        {
+          "id": "c",
+          "text": "(12, 23)"
+        },
+        {
+          "id": "d",
+          "text": "(8, 15)"
+        },
+        {
+          "id": "e",
+          "text": "(11, 21)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Une lettre apparaît quand un reste atteint 10. (16, 30) donne 1E ✓. (12, 23) donne 1B ✓. (11, 21) donne 1A ✓. (16, 32) donne 20 : les deux restes valent 0 et 2. (8, 15) donne 17 : en base 8, un reste ne dépasse pas 7. L'erreur typique est de juger sur la base seule.",
+      "difficulty": 3
+    }
+  ]
+}
