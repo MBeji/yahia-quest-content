@@ -1,0 +1,117 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 2 ⭐⭐⭐ : la solution remplacée et ce qu'elle change",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Pile (P) : Co | Co²⁺ (C₁) || Ni²⁺ (C₂) | Ni, à 25 °C. Avec Π = [Co²⁺]/[Ni²⁺], on a E = E° − 0,03 log Π. Quel argument conduit à E = 0,03 log(K/Π) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pile usée : E = 0 et Π = K, donc E° = 0,03 log K"
+        },
+        {
+          "id": "b",
+          "text": "Pile usée : E = E° et Π = K, donc log K = 0",
+          "misconceptionTag": "phys.pile.usee-fem-standard"
+        },
+        {
+          "id": "c",
+          "text": "Pile usée : E = 0 et Π = 1, donc E° = 0"
+        },
+        {
+          "id": "d",
+          "text": "Pile neuve : E = E° et Π = K, donc E° = 0,03 log K"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une pile usée est à l'équilibre : E = 0 et Π = K. La loi donne 0 = E° − 0,03 log K, donc E° = 0,03 log K et E = 0,03 log K − 0,03 log Π = 0,03 log(K/Π).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile (P) : Co | Co²⁺ (C₁) || Ni²⁺ (C₂) | Ni, à 25 °C. On donne E°(Co²⁺/Co) = −0,28 V et E°(Ni²⁺/Ni) = −0,26 V. Calculer la constante d'équilibre K de l'équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, au centième.",
+      "answerKey": {
+        "value": 4.64,
+        "tolerance": 0.03
+      },
+      "explanation": "E° = −0,26 − (−0,28) = +0,02 V, puis K = 10^(E°/0,03) = 10^(2/3) ≈ 4,64.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On reprend la pile Co | Co²⁺ || Ni²⁺ | Ni à 25 °C avec des concentrations telles que sa f.é.m. initiale vaut E = +0,01 V. On la ferme sur un résistor : quel est le sens de déplacement des porteurs de charge dans le circuit extérieur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courant : Co vers Ni ; électrons : Ni vers Co"
+        },
+        {
+          "id": "b",
+          "text": "Courant : Ni vers Co ; électrons : Ni vers Co"
+        },
+        {
+          "id": "c",
+          "text": "Courant : Ni vers Co ; électrons : Co vers Ni"
+        },
+        {
+          "id": "d",
+          "text": "Courant : Co vers Ni ; électrons : Co vers Ni"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = V_D − V_G > 0 : la borne + est la lame de nickel, à droite. Dans le circuit extérieur, le courant va de la borne + à la borne −, et les électrons circulent en sens inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a une f.é.m. initiale de −0,01 V à 25 °C. On remplace l'une des deux solutions par le même volume d'une solution du même sel, plus diluée : la f.é.m. initiale devient +0,01 V. Que peut-on en déduire, avec Π = [Co²⁺]/[Ni²⁺] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π < K : la solution de nickel a été diluée"
+        },
+        {
+          "id": "b",
+          "text": "Π > K : la solution de cobalt a été diluée"
+        },
+        {
+          "id": "c",
+          "text": "Π > K : la solution de nickel a été diluée"
+        },
+        {
+          "id": "d",
+          "text": "Π < K : la solution de cobalt a été diluée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La nouvelle f.é.m., E = 0,03 log(K/Π), est positive : Π < K. Elle a augmenté, donc Π a diminué. Comme une dilution abaisse une concentration, c'est celle du numérateur, [Co²⁺], qui a diminué.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni débite, avec des solutions de même volume. Quelle relation reste vraie au cours du temps (a est une constante), et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Ni²⁺] × [Co²⁺] = a : car leur produit fixe K"
+        },
+        {
+          "id": "b",
+          "text": "[Ni²⁺] + [Co²⁺] = a : un ion formé par ion consommé"
+        },
+        {
+          "id": "c",
+          "text": "[Co²⁺] / [Ni²⁺] = a : le rapport reste égal à K"
+        },
+        {
+          "id": "d",
+          "text": "[Co²⁺] − [Ni²⁺] = a : les deux ions varient ensemble"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux couples échangent 2 électrons : chaque fois qu'un ion d'un métal est réduit, un ion de l'autre métal se forme. Les volumes étant égaux, l'une des concentrations baisse de ce que l'autre gagne : la somme est constante, égale à la somme initiale.",
+      "difficulty": 3
+    }
+  ]
+}

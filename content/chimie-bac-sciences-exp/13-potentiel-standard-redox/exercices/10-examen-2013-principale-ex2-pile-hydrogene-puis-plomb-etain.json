@@ -1,0 +1,119 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 2 ⭐⭐⭐ : l'électrode à hydrogène, puis la pile plomb-étain",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Un élève annote le schéma de la pile Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || Pb²⁺ (1 mol·L⁻¹) | Pb. Laquelle de ses annotations est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À gauche : une lame de platine platiné recevant H₂"
+        },
+        {
+          "id": "b",
+          "text": "Au milieu : un pont salin reliant les solutions"
+        },
+        {
+          "id": "c",
+          "text": "À gauche : une solution acide de pH égal à 1"
+        },
+        {
+          "id": "d",
+          "text": "À droite : une lame de plomb plongeant dans Pb²⁺"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La demi-pile de gauche est l'électrode normale à hydrogène : [H₃O⁺] = 1 mol·L⁻¹, soit pH = 0, et non pH = 1. Les trois autres annotations sont correctes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P₁) : Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || Pb²⁺ (1 mol·L⁻¹) | Pb, à 25 °C, de f.é.m. E₁ = −0,13 V. Pourquoi peut-on écrire E°(Pb²⁺/Pb) = −0,13 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gauche est l'E.N.H. et Π = 1 à droite"
+        },
+        {
+          "id": "b",
+          "text": "La gauche est l'E.N.H. et la lame est isolée"
+        },
+        {
+          "id": "c",
+          "text": "La pile est usée et Π = K à l'équilibre"
+        },
+        {
+          "id": "d",
+          "text": "La gauche est l'E.N.H. et E₁ est négative"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le potentiel standard d'un couple est la f.é.m. de la pile formée de l'E.N.H. à gauche et de la demi-pile du couple à droite, dans les conditions où Π = 1. C'est le cas de (P₁) : E°(Pb²⁺/Pb) = E₁.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P₂) : Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, à 25 °C. La mesure initiale donne E₂ = −0,04 V. Quelle est la polarité de la pile, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Borne + : Sn, car E₂ est négative"
+        },
+        {
+          "id": "b",
+          "text": "Borne + : Sn, car elle est à droite",
+          "misconceptionTag": "phys.pile.borne-plus-supposee-a-droite"
+        },
+        {
+          "id": "c",
+          "text": "Borne + : Pb, car elle est à gauche"
+        },
+        {
+          "id": "d",
+          "text": "Borne + : Pb, car E₂ est négative"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E₂ = V_Sn − V_Pb < 0 : le potentiel de la lame de plomb est le plus élevé. Le plomb est la borne +, l'étain la borne −.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'association d'une demi-pile au plomb (à gauche) et d'une demi-pile à l'étain (à droite) a une f.é.m. standard de −0,01 V. Le tableau indique −0,13 V pour le couple Pb²⁺/Pb. Quel potentiel standard, en volts et au centième, en déduit-on pour le couple Sn²⁺/Sn ?",
+      "answerKey": {
+        "value": -0.14,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "La f.é.m. standard est celle de droite moins celle de gauche : −0,01 = E°(Sn²⁺/Sn) − (−0,13), donc E°(Sn²⁺/Sn) = −0,14 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P₂) : Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, à 25 °C. La pile a débité jusqu'à s'user. Sans changer les volumes, on dissout alors des cristaux de SnCl₂ dans la demi-pile de droite. Que valent le signe de la nouvelle f.é.m. E₃ et la réaction spontanée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E₃ > 0 ; Sn + Pb²⁺ → Sn²⁺ + Pb"
+        },
+        {
+          "id": "b",
+          "text": "E₃ > 0 ; Pb + Sn²⁺ → Pb²⁺ + Sn"
+        },
+        {
+          "id": "c",
+          "text": "E₃ < 0 ; Pb + Sn²⁺ → Pb²⁺ + Sn"
+        },
+        {
+          "id": "d",
+          "text": "E₃ < 0 ; Sn + Pb²⁺ → Sn²⁺ + Pb",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pile usée avait Π = [Pb²⁺]/[Sn²⁺] = K. L'ajout augmente [Sn²⁺] : Π < K, donc E₃ > 0 et la réaction directe de l'équation associée Pb + Sn²⁺ ⇄ Pb²⁺ + Sn a lieu.",
+      "difficulty": 3
+    }
+  ]
+}
