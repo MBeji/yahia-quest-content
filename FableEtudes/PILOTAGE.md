@@ -200,7 +200,7 @@ Lecture des colonnes :
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
-| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ⏳ 31 sujets 2009-2024 transcrits · 10 missions sur 124 | missions d'examen des chapitres restants (registre `web-bac-eco-gestion-mathematiques/gisement.json`) |
+| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | en cours : 30 sujets 2009-2023 transcrits · 19 missions sur 121 | missions d'examen restantes ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
@@ -208,7 +208,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
-| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 18 missions (sessions 2009-2011, mergées, à publier en production) sur 66 exercices de physique (22 sujets 2009-2019) | missions des sessions 2012-2019 |
+| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 18 missions (ch.01-06, 08, 09) | missions d'examen 2013-2019, puis publication |

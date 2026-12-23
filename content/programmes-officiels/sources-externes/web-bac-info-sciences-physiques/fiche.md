@@ -1,4 +1,4 @@
-# Bac section sciences de l'informatique — sciences physiques (chimie et physique) : missions des examens nationaux (étude 36)
+# Bac section sciences de l'informatique — sciences physiques (partie chimie) : missions des examens nationaux (étude 36)
 
 ```yaml
 # en-tête de provenance — examen national, corpus officiel (méthode R-2)
@@ -13,9 +13,9 @@ regime: corpus officiel — reprise fidèle et citée
 ## Échantillon
 
 Les sessions **2009 à 2019**, principale et contrôle : 22 sujets, tous porteurs de l'en-tête du
-Ministère. Chaque sujet compte un exercice de chimie (5 points, sujet `chimie-bac-info`) et trois exercices de
-physique (15 points, sujet `physique-bac-info`), dont le troisième est l'étude d'un document
-scientifique. La physique est transcrite et reprise depuis le 2026-12-23, par tranches de sessions. Dans le sujet de contrôle 2016, la page 5 (annexe de physique)
+Ministère. Chaque sujet ne compte qu'un exercice de chimie (5 points), seul repris ici : la physique
+relève d'un autre sujet de la plateforme. Les transcriptions donnent la chimie en entier et la
+physique en une ligne par exercice. Dans le sujet de contrôle 2016, la page 5 (annexe de physique)
 manque, sans effet sur la chimie.
 
 Items hors programme en vigueur, marqués dans les transcriptions : 2013 contrôle partie II (dosage
@@ -42,16 +42,3 @@ celles des auteurs, re-résolues.
   angle propre (exercices parallèles voulus).
 - Étiquettes d'erreur propres à l'électrochimie absentes du registre (liste dans le rapport de
   campagne) : options laissées sans étiquette.
-
-## Physique (depuis le 2026-12-23)
-
-- Une mission par exercice, au chapitre le plus avancé qu'il mobilise ; exercices 1 et 2 en boss d3,
-  exercice 3 (document scientifique) en practice d2. Registre : `gisement.json` (`#physique-N`).
-- L'index du Drive ne contient aucune session au-delà de 2019 pour cette section.
-- Corrigés ré-hébergés non ouverts : explications re-résolues par les auteurs.
-- Figures de sujets incohérentes, redessinées physiquement justes, sans question sur la partie en cause :
-  2009 contrôle ex. 1 (gain au-delà de 1 kHz), 2010 principale ex. 2 (arcs de u_C), 2011 principale
-  ex. 2 (phase de u_S), 2011 contrôle ex. 2 (symbole de la pile contraire à la flèche U_réf).
-- 2010 contrôle ex. 1 : R₀ placée du côté de la masse pour que le branchement de l'oscilloscope soit possible.
-- 2010 principale ex. 2 (calcul de R₂) porte les mêmes nombres que `08/03-revision.json` Q2, antérieure :
-  les données sont celles du sujet, la question publiée n'a pas été touchée.
