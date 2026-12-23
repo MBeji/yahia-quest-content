@@ -61,8 +61,68 @@ La mesure du pH de ces deux solutions est consignée dans le tableau suivant :
   **b-** Préciser, en le justifiant, le caractère (acide, basique ou neutre) du mélange obtenu à l'équivalence.
   **c-** Le volume de la solution d'hydroxyde de sodium ajouté à l'équivalence est de **10 mL**. Déterminer la valeur de **C_A**.
 
-## Physique (13 points) — Exercice 1 (5,5 points) — non transcrit (pendule élastique : oscillations libres non amorties)
+## Physique (13 points) — Exercice 1 (5,5 points)
 
-## Physique — Exercice 2 (5 points) — non transcrit (onde mécanique progressive le long d'une corde)
+Un pendule élastique est constitué d'un solide **(S)** de masse **m** pouvant coulisser, sans frottement, sur une tige horizontale **(T)**. Le solide **(S)** est attaché à un ressort, à spires non jointives, de masse négligeable et de raideur **k**. La position du centre d'inertie **G** de **(S)** est repérée par son abscisse **x(t)** sur un axe horizontal **x'Ox**. L'origine **O** des abscisses est confondue avec la position de **G** lorsque **(S)** est à l'équilibre.
+Ecarté de sa position d'équilibre, puis abandonné à l'instant de date **t = 0s**, le solide **(S)** se met à osciller de part et d'autre du point **O**.
+A un instant de date **t**, le système est représenté comme l'indique la **figure 1**.
 
-## Physique — Exercice 3 (2,5 points) — non transcrit (étude d'un document scientifique : « Un exemple d'application d'un circuit RC : le pacemaker »)
+[Figure 1 : ressort (R) fixé à un support à gauche, solide (S) coulissant sur la tige horizontale (T) ; en dessous, axe x'x d'origine O, vecteur unitaire i⃗, et abscisse x(t) > 0 du centre de (S), à droite de O.]
+
+**1) a-** Représenter sur la **figure 1** de la **feuille annexe** (**page 5/5**) les forces extérieures exercées sur **(S)** à l'instant de date **t**.
+  **b-** Etablir l'équation différentielle qui régit l'évolution de l'abscisse **x(t)** du centre d'inertie **G**. En déduire la nature de son mouvement.
+**2)** A l'aide d'un dispositif approprié, on enregistre l'évolution de l'abscisse **x(t)** et celle de la vitesse **v(t)** de **G**. On obtient les courbes **𝒞₁** et **𝒞₂** de la **figure 2**.
+
+[Figure 2 : « x (10⁻³ m) ; v (10⁻³ m.s⁻¹) » en fonction de t (s), sans graduation de temps ; deux sinusoïdes de même période. 𝒞₁ : amplitude 212 ; à t = 0 elle vaut environ 183 et décroît ; maxima suivants après environ une période. 𝒞₂ : amplitude 27 ; à t = 0 elle vaut 13,5 et croît (son premier maximum, 27, a lieu là où 𝒞₁ s'annule en descendant). Pointillés repérant les valeurs 212, 27 et 13,5.]
+
+  **a-** Montrer que la courbe **𝒞₁** correspond à **v(t)**.
+  **b-** A partir des courbes, déterminer les amplitudes respectives **X_max** et **V_max** de **x(t)** et de **v(t)**. En déduire la valeur de la pulsation propre **ω₀**.
+  **c-** Déterminer la phase initiale **φ_x** de **x(t)**.
+**3)** L'énergie totale **E** du système {ressort+solide} est constante, **E = 3,645.10⁻³ J**.
+  **a-** Donner l'expression de **E** en fonction de **k** et **X_max**.
+  **b-** En déduire les valeurs de **k** et **m**.
+
+[Annexe — Figure 1 : reprise du schéma de la figure 1, à compléter par les forces.]
+
+## Physique — Exercice 2 (5 points)
+
+Un vibreur provoque à l'extrémité **S** d'une corde élastique un mouvement vibratoire sinusoïdal d'équation: **y_S(t) = a sin(2πNt + φ)** ; **a**, **N** et **φ** désignent respectivement, l'amplitude, la fréquence et la phase initiale de **S**.
+La source **S** débute son mouvement à l'instant de date **t₀ = 0s**.
+On néglige toute atténuation de l'amplitude et toute réflexion de l'onde issue de **S**.
+**1) a-** Qu'appelle-t-on onde?
+  **b-** L'onde se propageant le long de la corde est-elle transversale ou longitudinale?
+**2)** A l'instant **t₁ = 2.10⁻² s**, le point **M₁** de la corde d'abscisse **x₁ = 10 cm** entre en vibration. Montrer que la célérité de l'onde le long de la corde est **v = 5 m.s⁻¹**.
+**3)** La courbe représentant l'aspect de la corde à un instant **t₂** est donnée par la **figure3**.
+
+[Figure 3 : y (mm) en fonction de x (cm) ; amplitude 5 mm. La corde part de y = 0 en x = 0 vers les valeurs négatives et décrit 2,5 longueurs d'onde jusqu'à x = 25 cm (creux à x = 2,5 ; 12,5 ; 22,5 cm ; crêtes à 7,5 et 17,5 cm ; zéros tous les 5 cm) ; au-delà de 25 cm, la corde est au repos (y = 0). Seule l'abscisse 25 est écrite.]
+
+  **a-** En exploitant cette courbe, déterminer les valeurs de:
+   - l'amplitude **a**,
+   - la longueur d'onde **λ**,
+   - l'instant **t₂**.
+  **b-** Déterminer la valeur de la fréquence **N**.
+  **c-** Montrer que la phase initiale **φ** de **S** est égale à **π** rad.
+**4) a-** Représenter, sur la **figure 4** de la **feuille annexe (page 5/5)**, le diagramme du mouvement du point **M₁**.
+  **b-** Préciser le signe de la vitesse de ce point à l'instant **t₂**.
+  **c-** Déterminer, à l'instant **t₂**, les abscisses des points de la corde ayant la même élongation et la même vitesse que **M₁**.
+
+[Annexe — Figure 4 : repère vierge quadrillé y (mm) en fonction de t (10⁻² s) ; y = 5 repéré ; le point t = 2 est marqué sur l'axe des temps, à 4 carreaux de l'origine (1 carreau = 0,5.10⁻² s).]
+
+## Physique — Exercice 3 (2,5 points)
+
+**Document scientifique**
+
+**Un exemple d'application d'un circuit RC: le pacemaker**
+
+Le cœur humain bat avec une fréquence normale moyenne de 75 fois par minute grâce à un stimulateur naturel : le nœud sinusal. Lorsque celui-ci ne remplit plus correctement son rôle, la chirurgie permet d'implanter aujourd'hui dans la cage thoracique un appareil appelé **pacemaker**. Ce dernier va forcer le muscle cardiaque à battre régulièrement en lui envoyant de petites impulsions électriques par l'intermédiaire des électrodes appelées sondes. Un pacemaker peut être modélisé par le circuit électrique de la **figure 5**, qui comprend un condensateur de capacité **C = 0,40 µF**, un conducteur ohmique de résistance **R = 2 MΩ**, un interrupteur **K** et une pile spéciale de fem **E = 5,6 V** et de résistance **r**. La valeur de **r** est très faible de telle sorte que le condensateur se charge très rapidement lorsque **K** est en position **1**. Lorsque la charge est terminée, **K** bascule en position **2,** le condensateur se décharge lentement à travers la résistance **R** jusqu'à une valeur limite **U_limite = 0,37E**. A cet instant, le circuit envoie par l'intermédiaire des sondes une impulsion vers le cœur : on obtient alors un battement. Cette opération terminée, **K** bascule à nouveau en position **1**. Le processus recommence…
+
+*Site internet*
+
+**1)** D'après le texte, quel est le rôle d'un pacemaker ?
+**2)** Expliquer pourquoi la charge du condensateur est très rapide, alors que sa décharge est lente.
+**3)** La durée séparant deux impulsions successives est **T = 0,8 s**.
+  **a-** Déterminer la fréquence des battements générés.
+  **b-** Vérifier que ce résultat est compatible avec la fréquence cardiaque normale moyenne.
+**4)** Quelle est l'énergie fournie par le pacemaker pour produire un battement cardiaque ?
+
+[Figure 5 : trois branches parallèles : en haut la « Pile spéciale » (E en série avec r), reliée à la borne 1 ; au milieu le condensateur C en série avec l'interrupteur inverseur K (bornes 1 et 2) ; en bas le résistor R, relié à la borne 2, avec deux sorties « Vers le circuit de déclenchement ».]
