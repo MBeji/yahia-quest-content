@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 1 ⭐⭐⭐ : nuage de points, lecture graphique, ajustement exponentiel et comparaison",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Le chiffre d'affaires d'une société, en milliers de dinars, est relevé de 2014 à 2021. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Chiffres yᵢ : 4 ; 5 ; 8 ; 12,5 ; 18 ; 27,5 ; 40 ; 55. Les points M₂ et M₆ du nuage sont placés ci-dessous. Laquelle des croix marque le point M₄ qu'il faut ajouter ?\n<svg viewBox=\"0 0 360 260\"><title>Repère avec les points M₂(2 ; 5) et M₆(6 ; 27,5) et quatre positions marquées P, Q, R, S</title><line x1=\"83.6\" y1=\"30\" x2=\"83.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"115.1\" y1=\"30\" x2=\"115.1\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"178.2\" y1=\"30\" x2=\"178.2\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"209.8\" y1=\"30\" x2=\"209.8\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.9\" y1=\"30\" x2=\"272.9\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"304.4\" y1=\"30\" x2=\"304.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"336.0\" y1=\"30\" x2=\"336.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"185.0\" x2=\"336\" y2=\"185.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"154.0\" x2=\"336\" y2=\"154.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"123.0\" x2=\"336\" y2=\"123.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"92.0\" x2=\"336\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"61.0\" x2=\"336\" y2=\"61.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"83.6\" y1=\"216\" x2=\"83.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"83.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"115.1\" y1=\"216\" x2=\"115.1\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"115.1\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"146.7\" y1=\"216\" x2=\"146.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"146.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"178.2\" y1=\"216\" x2=\"178.2\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"178.2\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"209.8\" y1=\"216\" x2=\"209.8\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"209.8\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"241.3\" y1=\"216\" x2=\"241.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"272.9\" y1=\"216\" x2=\"272.9\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"272.9\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"304.4\" y1=\"216\" x2=\"304.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"304.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"336.0\" y1=\"216\" x2=\"336.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"336.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">9</text><line x1=\"48\" y1=\"185.0\" x2=\"52\" y2=\"185.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"189.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"154.0\" x2=\"52\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"158.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">10</text><line x1=\"48\" y1=\"123.0\" x2=\"52\" y2=\"123.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"127.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">15</text><line x1=\"48\" y1=\"92.0\" x2=\"52\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"96.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">20</text><line x1=\"48\" y1=\"61.0\" x2=\"52\" y2=\"61.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"65.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">25</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">30</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang de l'année</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">chiffre d'affaires</text><circle cx=\"115.1\" cy=\"185.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"241.3\" cy=\"45.5\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M174.2 134.5 L182.2 142.5 M174.2 142.5 L182.2 134.5\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"166.2\" y=\"138.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><path d=\"M205.8 134.5 L213.8 142.5 M205.8 142.5 L213.8 134.5\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"221.8\" y=\"142.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text><path d=\"M174.2 103.5 L182.2 111.5 M174.2 111.5 L182.2 103.5\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"166.2\" y=\"107.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">R</text><path d=\"M205.8 103.5 L213.8 111.5 M205.8 111.5 L213.8 103.5\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"221.8\" y=\"107.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">S</text><text x=\"45\" y=\"220\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La croix Q"
+        },
+        {
+          "id": "b",
+          "text": "La croix R"
+        },
+        {
+          "id": "c",
+          "text": "La croix P"
+        },
+        {
+          "id": "d",
+          "text": "La croix S"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M₄ a pour abscisse son rang, 4, et pour ordonnée le chiffre d'affaires de ce rang, 12,5, à mi-chemin entre les graduations 10 et 15. Les autres croix se trompent sur le rang, sur la graduation de l'ordonnée, ou sur les deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La droite D de régression de y en x du chiffre d'affaires y, en milliers de dinars, selon le rang x des années (2014 de rang 1) est tracée ci-dessous avec deux points du nuage. Quel chiffre d'affaires, lu sur le graphique, estime-t-elle pour 2023 ?\n<svg viewBox=\"0 0 360 260\"><title>Droite D de régression de y en x et points M₂(2 ; 5) et M₆(6 ; 27,5)</title><line x1=\"75.7\" y1=\"30\" x2=\"75.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"99.3\" y1=\"30\" x2=\"99.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"123.0\" y1=\"30\" x2=\"123.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"170.3\" y1=\"30\" x2=\"170.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"30\" x2=\"194.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"217.7\" y1=\"30\" x2=\"217.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"288.7\" y1=\"30\" x2=\"288.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"312.3\" y1=\"30\" x2=\"312.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"336.0\" y1=\"30\" x2=\"336.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"202.7\" x2=\"336\" y2=\"202.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"189.4\" x2=\"336\" y2=\"189.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"176.1\" x2=\"336\" y2=\"176.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"162.9\" x2=\"336\" y2=\"162.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"149.6\" x2=\"336\" y2=\"149.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.3\" x2=\"336\" y2=\"136.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"123.0\" x2=\"336\" y2=\"123.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"109.7\" x2=\"336\" y2=\"109.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"96.4\" x2=\"336\" y2=\"96.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"83.1\" x2=\"336\" y2=\"83.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"69.9\" x2=\"336\" y2=\"69.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"56.6\" x2=\"336\" y2=\"56.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"43.3\" x2=\"336\" y2=\"43.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"75.7\" y1=\"216\" x2=\"75.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"75.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"99.3\" y1=\"216\" x2=\"99.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"99.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"123.0\" y1=\"216\" x2=\"123.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"146.7\" y1=\"216\" x2=\"146.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"146.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"170.3\" y1=\"216\" x2=\"170.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"170.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"194.0\" y1=\"216\" x2=\"194.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"194.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"217.7\" y1=\"216\" x2=\"217.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"217.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"241.3\" y1=\"216\" x2=\"241.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"265.0\" y1=\"216\" x2=\"265.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">9</text><line x1=\"288.7\" y1=\"216\" x2=\"288.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"288.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">10</text><line x1=\"312.3\" y1=\"216\" x2=\"312.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"312.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">11</text><line x1=\"336.0\" y1=\"216\" x2=\"336.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"336.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">12</text><line x1=\"48\" y1=\"202.7\" x2=\"52\" y2=\"202.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"206.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"189.4\" x2=\"52\" y2=\"189.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"193.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">10</text><line x1=\"48\" y1=\"176.1\" x2=\"52\" y2=\"176.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"180.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">15</text><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"166.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">20</text><line x1=\"48\" y1=\"149.6\" x2=\"52\" y2=\"149.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"153.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">25</text><line x1=\"48\" y1=\"136.3\" x2=\"52\" y2=\"136.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"140.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">30</text><line x1=\"48\" y1=\"123.0\" x2=\"52\" y2=\"123.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"127.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">35</text><line x1=\"48\" y1=\"109.7\" x2=\"52\" y2=\"109.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"113.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">40</text><line x1=\"48\" y1=\"96.4\" x2=\"52\" y2=\"96.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"100.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">45</text><line x1=\"48\" y1=\"83.1\" x2=\"52\" y2=\"83.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"87.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">50</text><line x1=\"48\" y1=\"69.9\" x2=\"52\" y2=\"69.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"73.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">55</text><line x1=\"48\" y1=\"56.6\" x2=\"52\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"60.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">60</text><line x1=\"48\" y1=\"43.3\" x2=\"52\" y2=\"43.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"47.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">65</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">70</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang de l'année</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">chiffre d'affaires</text><line x1=\"87.6\" y1=\"216.0\" x2=\"321.1\" y2=\"30.0\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"99.3\" cy=\"202.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"194.0\" cy=\"142.9\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"45\" y=\"220\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 60 milliers de dinars"
+        },
+        {
+          "id": "b",
+          "text": "Environ 46 milliers de dinars"
+        },
+        {
+          "id": "c",
+          "text": "Environ 32 milliers de dinars"
+        },
+        {
+          "id": "d",
+          "text": "Environ 53 milliers de dinars"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'année 2014 a le rang 1, donc 2023 a le rang 10. On monte à la verticale de l'abscisse 10 jusqu'à la droite D, puis on lit l'ordonnée : environ 60. Les valeurs 53 et 46 se lisent aux rangs 9 et 8, soit en 2022 et 2021, et 32 au rang 6, celui du point M₆.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le chiffre d'affaires d'une société, en milliers de dinars, est relevé de 2014 à 2021. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Chiffres yᵢ : 4 ; 5 ; 8 ; 12,5 ; 18 ; 27,5 ; 40 ; 55. On pose z = ln y, arrondi au centième. On donne x̄ = 4,5 ; V(x) = 5,25 ; cov(x, z) ≈ 2,049 ; z̄ ≈ 2,689. Quelles sont la droite (Δ) de régression de z en x et l'expression de y qui en découle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 2,05x − 6,53 et y = −6,53 e^(2,05x)"
+        },
+        {
+          "id": "b",
+          "text": "z = 0,39x + 0,93 et y = 0,93 e^(0,39x)"
+        },
+        {
+          "id": "c",
+          "text": "z = 2,05x − 6,53 et y = 0,0015 e^(2,05x)"
+        },
+        {
+          "id": "d",
+          "text": "z = 0,39x + 0,93 et y = 2,53 e^(0,39x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a = cov(x, z)/V(x) ≈ 2,049/5,25 ≈ 0,39 et b = z̄ − a x̄ ≈ 0,93. De ln y = ax + b on tire y = e^b × e^(ax), avec e^(0,93) ≈ 2,53. Placer b devant l'exponentielle oublie de prendre e^b ; la pente 2,05 est la covariance, non divisée par V(x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le chiffre d'affaires d'une société, en milliers de dinars, est relevé de 2014 à 2021. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Chiffres yᵢ : 4 ; 5 ; 8 ; 12,5 ; 18 ; 27,5 ; 40 ; 55. En 2023, le chiffre d'affaires réel a été de 100 milliers de dinars. On compare la droite de régression de y en x au modèle exponentiel tiré de la régression de z = ln y en x, coefficients au centième. Lequel est le plus pertinent, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite : l'exponentiel donne 125, qui dépasse la valeur réelle"
+        },
+        {
+          "id": "b",
+          "text": "L'exponentiel : son 125 est bien plus près de 100 que la droite"
+        },
+        {
+          "id": "c",
+          "text": "La droite : l'exponentiel donne 12, très loin de la valeur réelle"
+        },
+        {
+          "id": "d",
+          "text": "L'exponentiel : son 125 est plus grand que celui de la droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au rang 10, le modèle exponentiel prévoit environ 125 milliers de dinars, soit 25 d'écart avec 100 ; la droite s'en écarte davantage. L'exponentiel est donc le plus pertinent, parce que son écart est plus petit : ni le dépassement ni la grandeur de la prévision ne décident. La valeur 12 traite l'exponentielle comme une expression affine.",
+      "difficulty": 3
+    }
+  ]
+}

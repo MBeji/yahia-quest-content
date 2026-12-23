@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 3 ⭐⭐⭐ : changement de variable logarithmique, point moyen, droite de régression et modèle exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La dépense annuelle moyenne par personne, en dinars, est relevée par périodes de cinq ans de 1970 à 2005 (source INS). Rangs x des périodes : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Dépense y : 147 ; 248 ; 471 ; 716 ; 966 ; 1329 ; 1820. On pose z = ln y. Le tableau de (x, z), arrondi au centième, contient déjà z = 6,87 pour x = 5. Quelles valeurs inscrit-on pour x = 2 et x = 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,39 et 3,12"
+        },
+        {
+          "id": "b",
+          "text": "5,51 et 7,19"
+        },
+        {
+          "id": "c",
+          "text": "0,69 et 1,79"
+        },
+        {
+          "id": "d",
+          "text": "5,51 et 7,51"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule le logarithme népérien de la dépense : ln 248 ≈ 5,51 et ln 1329 ≈ 7,19. Les valeurs 2,39 et 3,12 sont des logarithmes décimaux ; 0,69 et 1,79 sont les logarithmes des rangs ; et 7,51 est la valeur de la colonne x = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour étudier une dépense y, on pose z = ln y puis on obtient par les moindres carrés la droite z = ax + b, où x est le rang de la période. Quelle écriture de y = α e^(βx) en résulte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = b et β = a"
+        },
+        {
+          "id": "b",
+          "text": "α = e^b et β = e^a"
+        },
+        {
+          "id": "c",
+          "text": "α = b et β = e^a"
+        },
+        {
+          "id": "d",
+          "text": "α = e^b et β = a"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De ln y = ax + b on tire y = e^(ax + b) = e^b × e^(ax). En identifiant avec α e^(βx), on obtient α = e^b et β = a. Écrire α = b oublie de repasser par l'exponentielle ; écrire β = e^a l'applique à un nombre qui reste dans l'exposant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La dépense annuelle moyenne par personne, en dinars, est relevée par périodes de cinq ans de 1970 à 2005 (source INS). Rangs x des périodes : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Dépense y : 147 ; 248 ; 471 ; 716 ; 966 ; 1329 ; 1820. On pose z = ln y. Les valeurs de z étant arrondies au centième, on donne V(x) = 4 et cov(x, z) ≈ 1,663. Quels sont le point moyen G du nuage (x, z) et la droite (D) de régression de z en x, les résultats étant arrondis au centième, b étant calculé avant tout arrondi de a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(4 ; 6,70) et z = 1,66x + 0,05"
+        },
+        {
+          "id": "b",
+          "text": "G(4 ; 6,70) et z = 0,42x + 5,04"
+        },
+        {
+          "id": "c",
+          "text": "G(4 ; 6,40) et z = 0,42x + 4,74"
+        },
+        {
+          "id": "d",
+          "text": "G(4 ; 6,40) et z = 1,66x − 0,25"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x̄ = 28/7 = 4 et z̄, moyenne des sept logarithmes, vaut environ 6,40. Le coefficient directeur est a = cov(x, z)/V(x) ≈ 1,663/4 ≈ 0,42 et, a n'étant pas encore arrondi, b = z̄ − a x̄ ≈ 4,74. La valeur 6,70 est le logarithme de la moyenne des dépenses, qui n'est pas la moyenne des logarithmes ; 1,66 est la covariance, non divisée par V(x).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La dépense annuelle moyenne par personne, en dinars, est relevée par périodes de cinq ans de 1970 à 2005 (source INS). Rangs x des périodes : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Dépense y : 147 ; 248 ; 471 ; 716 ; 966 ; 1329 ; 1820. On pose z = ln y. On modélise par y = α e^(βx), tiré de la droite de régression de z = ln y en x : β est son coefficient directeur arrondi au centième, et α = e^b, où son ordonnée à l'origine b, calculée avant tout arrondi de β, est arrondie au centième. Quelle dépense par personne estime-t-on pour la période [2010, 2015[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 5 014 dinars"
+        },
+        {
+          "id": "b",
+          "text": "Environ 3 294 dinars"
+        },
+        {
+          "id": "c",
+          "text": "Environ 7 631 dinars"
+        },
+        {
+          "id": "d",
+          "text": "Environ 8,52 dinars"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La période [2010, 2015[ a le rang 9, puisque [1970, 1975[ a le rang 1 et que les périodes durent cinq ans. On détermine β et b par la régression de z en x avec les arrondis demandés, puis on calcule α e^(9β), soit environ 5 014 dinars. Le rang 8 est celui de [2005, 2010[ et le rang 10 celui de la période suivante ; 8,52 est la valeur de z, qu'il faut encore passer à l'exponentielle.",
+      "difficulty": 3
+    }
+  ]
+}
