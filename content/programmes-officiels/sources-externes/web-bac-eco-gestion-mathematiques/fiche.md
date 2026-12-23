@@ -35,3 +35,12 @@ celles des auteurs, re-résolues par un auditeur indépendant.
 Une mission par exercice officiel, au chapitre le plus avancé qu'il mobilise : logarithme et
 exponentielles 10, intégrale 22, suites 12, matrices et systèmes 25, statistiques 17, probabilités
 13, graphes 25. État mission par mission : `gisement.json`.
+
+Paires proches signalées par `content:tranche` : elles viennent surtout de l'énoncé officiel redonné
+dans chaque question d'une même mission (autonomie exigée par le donjon) ; les tâches diffèrent, et
+l'auditeur a comparé les missions entre elles et aux missions des autres sections.
+
+## Tranches
+
+- **Tranche 1 (2026-12-23)** : 31 transcriptions et chapitre 04, 10 missions, 70 questions. Audit
+  indépendant : 0 clé fausse ; 5 majeurs et 10 mineurs, tous corrigés et revérifiés.
