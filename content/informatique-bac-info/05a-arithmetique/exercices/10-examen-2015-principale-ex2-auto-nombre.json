@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2015 principale · Exercice 2 ⭐⭐⭐ : Vérifier un auto-nombre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Quel nombre N le choix M = 48 permet-il d'écrire ainsi ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "La somme des chiffres de 48 est 4 + 8 = 12. Donc N = 48 + 12 = 60 ✓ : 60 n'est pas un auto-nombre. L'erreur typique est de répondre 12, la seule somme des chiffres.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Parmi ces entiers, lesquels sont des auto-nombres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "42"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "32 = 25 + 2 + 5 et 44 = 40 + 4 + 0 : ces deux nombres s'écrivent ainsi. Pour 31 et 42, aucun M plus petit ne convient ✓. L'erreur typique est de n'essayer que quelques M proches de N.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le module Som (x) rend la somme des chiffres de l'entier x > 0. Remettre ses instructions dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ← x div 10 ; Fin Tant que"
+        },
+        {
+          "id": "b",
+          "text": "S ← 0"
+        },
+        {
+          "id": "c",
+          "text": "Som ← S"
+        },
+        {
+          "id": "d",
+          "text": "S ← S + x mod 10"
+        },
+        {
+          "id": "e",
+          "text": "Tant que x ≠ 0 Faire"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "d", "a", "c"]
+      },
+      "explanation": "On initialise S, puis on boucle tant qu'il reste des chiffres. On ajoute le chiffre des unités avant de le supprimer par x div 10. Le résultat se rend après la boucle ✓. Diviser avant d'ajouter perd le dernier chiffre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Le module Verif_auto_nombre essaie des valeurs de M, avec N > 0. Quel intervalle de valeurs de M garantit une réponse juste sans essai inutile au-delà de N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M de 1 à 9"
+        },
+        {
+          "id": "b",
+          "text": "M de 1 à N div 2"
+        },
+        {
+          "id": "c",
+          "text": "M de 1 à N − 1"
+        },
+        {
+          "id": "d",
+          "text": "M de N à 2 × N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme des chiffres de M est positive, donc M + somme dépasse M. Il faut M < N, et tout M de 1 à N − 1 peut convenir ✓. Pour N = 45, la valeur M = 36 convient (36 + 3 + 6) : N div 2 la manque. Les valeurs M ≥ N donnent toujours plus que N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Som (M) rend la somme des chiffres de M, et N > 0.\nM ← 1\nTant que (M < N) et (M + Som (M) ≠ N) Faire\n   M ← M + 1\nFin Tant que\nAuto ← ……\nQuelle condition donne la bonne valeur à Auto ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M < N"
+        },
+        {
+          "id": "b",
+          "text": "M = N"
+        },
+        {
+          "id": "c",
+          "text": "M = N − 1"
+        },
+        {
+          "id": "d",
+          "text": "M > N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle s'arrête soit sur un M qui convient, avec M < N, soit quand M atteint N sans rien trouver. N est un auto-nombre dans le second cas : Auto ← (M = N) ✓. M < N dit le contraire. M > N n'est jamais vrai.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Un élève écrit :\nPour M de 1 à N − 1 Faire\n   Si M + Som (M) = N Alors Auto ← Faux\n   Sinon Auto ← Vrai\n   Fin Si\nFin Pour\nPour quelle valeur de N cet algorithme se trompe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "53"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque tour écrase Auto : seul le dernier essai, M = N − 1, compte. Pour N = 21, M = 15 convient, mais M = 20 donne 22 : Auto finit à Vrai, à tort ✓. Pour 2, le dernier essai M = 1 convient : Faux, c'est juste. Pour 9 et 53, aucun M ne convient : Vrai est juste. Il faut initialiser Auto à Vrai et ne jamais l'y remettre dans la boucle.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien d'entiers M vérifient M + (somme des chiffres de M) = 101 ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "M = 91 donne 91 + 9 + 1 = 101. M = 100 donne 100 + 1 + 0 + 0 = 101. Ce sont les seuls : il y en a 2 ✓. Un module de vérification peut donc s'arrêter au premier M trouvé.",
+      "difficulty": 3
+    }
+  ]
+}
