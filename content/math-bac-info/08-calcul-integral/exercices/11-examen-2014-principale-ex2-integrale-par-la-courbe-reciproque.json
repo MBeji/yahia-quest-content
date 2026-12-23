@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 2 ⭐⭐⭐ : bijection, aire et symétrie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "f(x) = (1 − ln x)² est définie sur ]0 ; +∞[, avec f′(x) = −(2/x)(1 − ln x). g est la restriction de f à ]0 ; e].\nVers quel intervalle J la fonction g est-elle une bijection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "d",
+          "text": "[1 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g est continue et décroissante sur ]0 ; e] (f′ < 0 avant e), avec g(x) → +∞ en 0 et g(e) = 0, atteint : J = [0 ; +∞[ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (1 − ln x)² est positive sur [1 ; e] et F(x) = x(5 + ln² x − 4 ln x) en est une primitive.\nQuelle est, en u.a, l'aire 𝒜 limitée par la courbe de f, l'axe des abscisses et les droites x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2e"
+        },
+        {
+          "id": "b",
+          "text": "2e − 5"
+        },
+        {
+          "id": "c",
+          "text": "2e + 5"
+        },
+        {
+          "id": "d",
+          "text": "e − 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F(e) = e(5 + 1 − 4) = 2e et F(1) = 5, donc 𝒜 = 2e − 5 ✓. Ne garder que F(e) suppose F(1) = 0, ce qui est faux : ln 1 = 0 laisse le terme 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "g(x) = (1 − ln x)² sur ]0 ; e] a pour réciproque g⁻¹(x) = e^(1−√x) ; on a g⁻¹(0) = e et g⁻¹(1) = 1. Une primitive de g est F(x) = x(5 + ln² x − 4 ln x).\nQue vaut I = ∫₀¹ e^(−√x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − 5/e"
+        },
+        {
+          "id": "b",
+          "text": "2e − 4"
+        },
+        {
+          "id": "c",
+          "text": "1 − 1/e"
+        },
+        {
+          "id": "d",
+          "text": "2 − 4/e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'aire sous la courbe de g entre 1 et e vaut F(e) − F(1) = 2e − 5. Par symétrie par rapport à y = x, c'est l'aire comprise entre la courbe de g⁻¹ et la droite y = 1 sur [0 ; 1] : ∫₀¹ g⁻¹ = 2e − 5 + 1 = 2e − 4. Comme g⁻¹(x) = e·e^(−√x), I = (2e − 4)/e ✓.",
+      "difficulty": 3
+    }
+  ]
+}

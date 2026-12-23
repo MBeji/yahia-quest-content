@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 3 ⭐⭐⭐ : minimum, branche parabolique et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "f(x) = x − e·ln x est définie sur ]0 ; +∞[, et f′(x) = (x − e)/x.\nQue peut-on en déduire pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≤ e·ln x"
+        },
+        {
+          "id": "b",
+          "text": "x ≥ e + ln x"
+        },
+        {
+          "id": "c",
+          "text": "ln x ≥ x/e"
+        },
+        {
+          "id": "d",
+          "text": "x ≥ e·ln x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f admet un minimum en e, qui vaut f(e) = e − e·ln e = 0. Donc f(x) ≥ 0, c'est-à-dire x ≥ e·ln x ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x − e·ln x est définie sur ]0 ; +∞[ et Δ a pour équation y = x.\nQuelle paire de limites en +∞ prouve une branche parabolique de direction celle de Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)/x → 1 et f(x) − x → 0"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x → 0 et f(x) → +∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x)/x → 1 et f(x) − x → −∞"
+        },
+        {
+          "id": "d",
+          "text": "f(x)/x → +∞ et f(x) − x → −∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x)/x = 1 − e·(ln x)/x → 1 donne la direction y = x, et f(x) − x = −e·ln x → −∞ exclut une asymptote ✓. Si f(x) − x tendait vers 0, Δ serait asymptote.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, f(x) = x − e·ln x, et F(x) = x·ln x − x est une primitive de ln. La droite Δ : y = x est au-dessus de la courbe de f pour x > 1.\nQuelle est, en u.a, l'aire comprise entre Δ et la courbe de f, entre les droites x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "e(e − 1)"
+        },
+        {
+          "id": "d",
+          "text": "(e² − 1)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'écart est x − f(x) = e·ln x ≥ 0 sur [1 ; e], donc l'aire vaut e∫₁ᵉ ln x dx = e[F(x)]₁ᵉ = e·(0 − (−1)) = e ✓. La valeur 1 oublie le facteur e, et (e² − 1)/2 est l'aire sous Δ seule.",
+      "difficulty": 3
+    }
+  ]
+}
