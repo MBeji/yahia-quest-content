@@ -1,0 +1,104 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 2 ⭐⭐ : un gain mesuré point par point",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). Pourquoi ce filtre est-il linéaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce qu'il contient un amplificateur opérationnel alimenté"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'une entrée sinusoïdale donne une sortie sinusoïdale de même fréquence"
+        },
+        {
+          "id": "c",
+          "text": "Parce que son amplitude de sortie reste proportionnelle à la fréquence du signal"
+        },
+        {
+          "id": "d",
+          "text": "Parce qu'il contient seulement des composants passifs en série"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un filtre linéaire répond à une tension sinusoïdale par une tension sinusoïdale de même fréquence ; seules l'amplitude et la phase changent. La présence de l'A.O. rend le filtre actif, ce qui est une autre propriété.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). On rappelle G = 20 log T et on écrit G = G₀ − 10 log[1 + (2πNR₁C)²], où G₀ est la valeur maximale de G. Que vaut G₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G₀ = 20 log(R₂/R₁)"
+        },
+        {
+          "id": "b",
+          "text": "G₀ = 10 log(R₁/R₂)"
+        },
+        {
+          "id": "c",
+          "text": "G₀ = R₁/R₂"
+        },
+        {
+          "id": "d",
+          "text": "G₀ = 20 log(R₁/R₂)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T = (R₁/R₂)/√(1 + (2πNR₁C)²), donc G = 20 log(R₁/R₂) − 10 log[1 + (2πNR₁C)²]. Le maximum est obtenu quand N tend vers 0 : G₀ = 20 log(R₁/R₂), en décibels.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). Des mesures donnent : N = 20 Hz : G = 6,0 dB ; N = 200 Hz : G = 5,8 dB ; N = 400 Hz : G = 5,2 dB ; N = 700 Hz : G = 4,0 dB ; N = 900 Hz : G = 3,0 dB ; N = 1000 Hz : G = 2,5 dB ; N = 3000 Hz : G = −5,0 dB. Le filtre est passant si G ≥ G₀ − 3 dB. Que valent G₀ et la fréquence de coupure N_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G₀ = 6,0 dB et N_C = 900 Hz"
+        },
+        {
+          "id": "b",
+          "text": "G₀ = 6,0 dB et N_C ≈ 2000 Hz"
+        },
+        {
+          "id": "c",
+          "text": "G₀ = 3,0 dB et N_C = 900 Hz"
+        },
+        {
+          "id": "d",
+          "text": "G₀ = 3,0 dB et N_C ≈ 2000 Hz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Aux basses fréquences le gain reste à 6,0 dB : c'est G₀. La coupure est à G₀ − 3 = 3,0 dB, atteint à 900 Hz. Chercher G = −3 dB revient à compter les 3 dB à partir de 0 dB et non du maximum.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). On donne R₁ = 150 Ω et, aux très basses fréquences, G = 6,0 dB (10^0,3 ≈ 2,0). Calculer la résistance R₂, en ohms.",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 2,
+        "unit": "Ω"
+      },
+      "explanation": "G₀ = 20 log(R₁/R₂) = 6,0 dB, donc log(R₁/R₂) = 0,30 et R₁/R₂ = 2,0. D'où R₂ = 150/2,0 = 75 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). On donne R₁ = 150 Ω. Des mesures donnent : N = 20 Hz : G = 6,0 dB ; N = 200 Hz : G = 5,8 dB ; N = 400 Hz : G = 5,2 dB ; N = 700 Hz : G = 4,0 dB ; N = 900 Hz : G = 3,0 dB ; N = 1000 Hz : G = 2,5 dB ; N = 3000 Hz : G = −5,0 dB. Calculer la capacité C, en microfarads (arrondir au centième).",
+      "answerKey": {
+        "value": 1.18,
+        "tolerance": 0.04,
+        "unit": "µF"
+      },
+      "explanation": "G₀ = 6,0 dB et G = G₀ − 3 = 3,0 dB à 900 Hz : c'est N_C. Comme N_C = 1/(2πR₁C), C = 1/(2π × 150 × 900) ≈ 1,18·10⁻⁶ F, soit 1,18 µF. La coupure dépend de R₁, résistance en parallèle avec C, et non de R₂.",
+      "difficulty": 3
+    }
+  ]
+}
