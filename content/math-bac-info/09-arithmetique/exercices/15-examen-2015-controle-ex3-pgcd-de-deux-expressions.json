@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 3 ⭐⭐⭐ : PGCD de deux expressions et grandes puissances",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "On pose p = n + 5, q = 2n + 3 et d = p ∧ q, avec n entier naturel. Un élève écrit : « d divise 2p − q = 7, donc d = 7. »\nQuelle remarque est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La conclusion est juste : 7 est le plus grand diviseur de 7"
+        },
+        {
+          "id": "b",
+          "text": "La conclusion est fausse : n = 0 donne d = 1"
+        },
+        {
+          "id": "c",
+          "text": "La différence est fausse : 2p − q vaut 13"
+        },
+        {
+          "id": "d",
+          "text": "La conclusion est fausse : d vaut toujours 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2p − q = 2n + 10 − 2n − 3 = 7, donc d divise 7 : il vaut 1 OU 7. Pour n = 0, p = 5 et q = 3 sont premiers entre eux ✓. « d divise 7 » n'entraîne pas « d = 7 » ; et d n'est pas toujours 1 non plus, car n = 2 donne p = q = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit n un entier naturel, p = n + 5 et q = 2n + 3. Pour quels entiers n les nombres p et q ne sont-ils PAS premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 2 [7]"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 5 [7]"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 4 [7]"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 0 [7]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Tout diviseur commun divise 2p − q = 7 : p et q ne sont pas premiers entre eux exactement quand p ∧ q = 7. Alors 7 | n + 5, donc n ≡ −5 ≡ 2 [7]. Réciproquement, si n ≡ 2 [7], p est multiple de 7, et q = 2p − 7 aussi ✓. Écrire n ≡ 5 [7] oublie le signe en isolant n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le reste de la division euclidienne par 7 du nombre suivant ?\n6²⁰¹⁴ + 7²⁰¹⁵",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "6 ≡ −1 [7] et 2014 est pair, donc 6²⁰¹⁴ ≡ 1 ; et 7 ≡ 0 [7], donc 7²⁰¹⁵ ≡ 0. La somme a pour reste 1 ✓. Le reste 6 vient d'un exposant pris pour impair ; le reste 2 confond 7 avec 8 ≡ 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose p = n + 5 et q = 2n + 3. Pour lequel de ces entiers n les nombres p et q ne sont-ils PAS premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6²⁰¹⁴ + 7²⁰¹⁵"
+        },
+        {
+          "id": "b",
+          "text": "6²⁰¹⁵ + 8²⁰¹⁴"
+        },
+        {
+          "id": "c",
+          "text": "6²⁰¹⁴ + 8²⁰¹⁵"
+        },
+        {
+          "id": "d",
+          "text": "6²⁰¹⁵ + 7²⁰¹⁴"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme 2p − q = 7, p et q ont un diviseur commun autre que 1 exactement quand 7 les divise tous deux, c'est-à-dire quand n ≡ 2 [7]. Modulo 7, on a 6 ≡ −1, 8 ≡ 1 et 7 ≡ 0, donc 6²⁰¹⁴ + 8²⁰¹⁵ ≡ 1 + 1 = 2 ✓. Les trois autres nombres ont pour restes 1, 0 et 6.",
+      "difficulty": 3
+    }
+  ]
+}

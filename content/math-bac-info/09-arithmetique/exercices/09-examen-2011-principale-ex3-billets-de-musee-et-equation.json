@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 3 ⭐⭐⭐ : billets de musée et équation dans ℤ × ℤ",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit (x ; y) un couple d'entiers vérifiant :\n8x + 5y = 100\nQuel argument prouve que x est un multiple de 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 divise 5(20 − y) = 8x et 5 ∧ 8 = 1"
+        },
+        {
+          "id": "b",
+          "text": "5 divise 5(20 − y) = 8x et 5 est inférieur à 8"
+        },
+        {
+          "id": "c",
+          "text": "8 divise 100 − 5y et 8 ∧ 5 = 1"
+        },
+        {
+          "id": "d",
+          "text": "8 ∧ 100 = 4 et 4 ne divise pas 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On isole 8x = 100 − 5y = 5(20 − y) : 5 divise 8x. Comme 5 ∧ 8 = 1, le lemme de Gauss donne 5 | x ✓. Une simple comparaison de taille entre 5 et 8 ne permet pas de simplifier une divisibilité : c'est le PGCD qui compte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel ensemble est exactement celui de TOUTES les solutions entières de l'équation suivante ?\n8x + 5y = 100",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(10k ; 20 − 16k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(5k ; 20 − 8k), k ∈ ℕ}"
+        },
+        {
+          "id": "c",
+          "text": "{(5k ; 20 − 8k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(5k ; 8k − 20), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x est un multiple de 5 (lemme de Gauss appliqué à 8x = 5(20 − y)) : x = 5k avec k ∈ ℤ, puis y = 20 − 8k ✓. La famille en 10k ne donne que des solutions, mais oublie par exemple (5 ; 12) ; se limiter à k ∈ ℕ oublie (−5 ; 28).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les frais d'entrée d'un groupe d'élèves à un musée s'élèvent à 100 dinars : 8 dinars par lycéen et 5 dinars par collégien. Le groupe peut ne compter qu'une seule des deux catégories.\nQuelles sont toutes les compositions (lycéens ; collégiens) possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 ; 12), (10 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 20), (5 ; 12), (10 ; 4)"
+        },
+        {
+          "id": "c",
+          "text": "(20 ; 0), (12 ; 5), (4 ; 10)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 20), (5 ; 12), (10 ; 4), (15 ; 0)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les solutions entières de 8x + 5y = 100 sont (5k ; 20 − 8k). Les effectifs sont des entiers naturels : 5k ≥ 0 et 20 − 8k ≥ 0 donnent k ∈ {0 ; 1 ; 2}, soit (0 ; 20), (5 ; 12) et (10 ; 4) ✓. Le couple (15 ; 0) coûterait 120 dinars, et oublier k = 0 perd le groupe formé de 20 collégiens.",
+      "difficulty": 3
+    }
+  ]
+}

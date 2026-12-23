@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 3 ⭐⭐⭐ : somme de puissances et prix d'ordinateurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Pour un entier naturel n, on pose :\nSₙ = 1 + 4 + 4² + … + 4ⁿ\nQuelle est l'expression de Sₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4ⁿ − 1)/3"
+        },
+        {
+          "id": "b",
+          "text": "(4ⁿ⁺¹ − 1)/3"
+        },
+        {
+          "id": "c",
+          "text": "(4ⁿ⁺¹ − 4)/3"
+        },
+        {
+          "id": "d",
+          "text": "(4ⁿ⁺¹ − 1)/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sₙ est la somme des n + 1 premiers termes d'une suite géométrique de premier terme 1 et de raison 4 : Sₙ = (4ⁿ⁺¹ − 1)/(4 − 1) ✓. Contrôle : S₁ = 5 = 15/3. L'erreur fréquente est de compter n termes au lieu de n + 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions de l'équation suivante dans ℤ × ℤ, k décrivant ℤ ?\n256x − 85y = 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(85k + 3 ; 256k + 1)}"
+        },
+        {
+          "id": "b",
+          "text": "{(256k + 1 ; 85k + 3)}"
+        },
+        {
+          "id": "c",
+          "text": "{(85k + 1 ; 256k + 3)}"
+        },
+        {
+          "id": "d",
+          "text": "{(85k + 1 ; 3 − 256k)}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec 256 = 4⁴ et 85 = 1 + 4 + 4² + 4³, l'égalité 4⁴ − 3 × 85 = 1 donne la solution (1 ; 3). Alors 256(x − 1) = 85(y − 3), et 256 ∧ 85 = 1 : Gauss donne x = 1 + 85k puis y = 3 + 256k ✓. Ici les deux termes en k ont le même signe, car l'équation comporte une différence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le prix de 256 ordinateurs de bureau, diminué de 5 dinars, est égal au prix de 85 ordinateurs portables. Les prix sont des nombres entiers de dinars, et un ordinateur de bureau coûte entre 400 et 500 dinars.\nQuels sont les prix d'un ordinateur de bureau et d'un portable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "bureau : 430, portable : 1295"
+        },
+        {
+          "id": "b",
+          "text": "bureau : 426, portable : 1283"
+        },
+        {
+          "id": "c",
+          "text": "bureau : 420, portable : 1265"
+        },
+        {
+          "id": "d",
+          "text": "bureau : 430, portable : 1280"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec x le prix du poste de bureau et y celui du portable : 256x − 85y = 5. La solution (1 ; 3) de 256x − 85y = 1, multipliée par 5, donne (5 ; 15), d'où x = 5 + 85k et y = 15 + 256k. L'encadrement 400 ≤ x ≤ 500 impose k = 5 : x = 430 et y = 1295 ✓. Le prix 426 vient d'un second membre laissé à 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 1 ⭐⭐ : juger des raisonnements d'arithmétique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Pour une solution entière de 5x − 6y = 6, un élève écrit : « 5x = 6(y + 1), donc 6 divise 5x. Comme 6 ne divise pas 5, 6 divise x. »\nQue faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raisonnement complet : 6 ne divise pas 5 suffit"
+        },
+        {
+          "id": "b",
+          "text": "Conclusion fausse : x est un multiple de 5"
+        },
+        {
+          "id": "c",
+          "text": "Conclusion juste, mais il faut invoquer 6 ∧ 5 = 1"
+        },
+        {
+          "id": "d",
+          "text": "Conclusion fausse : il faudrait aussi que 6 divise y"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le lemme de Gauss exige que 6 soit premier avec 5 : c'est le cas, donc 6 | x ✓. « 6 ne divise pas 5 » ne suffit pas en général : 6 divise 3 × 4 sans diviser ni 3 ni 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que peut-on dire des solutions dans ℤ × ℤ de l'équation suivante, et pourquoi ?\n3x + 6y = 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune : 8 est plus petit que la somme 3 + 6"
+        },
+        {
+          "id": "b",
+          "text": "Une infinité : 3 ∧ 6 = 3 est un entier non nul"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : 3x + 6y est multiple de 3, pas 8"
+        },
+        {
+          "id": "d",
+          "text": "Une infinité : 8 ∧ 6 = 2 est un diviseur de 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3x + 6y = 3(x + 2y) est toujours un multiple de 3 = 3 ∧ 6. Or 8 ne l'est pas : il n'y a aucune solution ✓. C'est la condition « a ∧ b divise c » qui décide, et non la taille du second membre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève écrit : « 2014 ≡ 4 [5], donc 3²⁰¹⁴ ≡ 3⁴ ≡ 1 [5]. »\nQuelle est la correction juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La période de 3 est 3 : le reste cherché est 3"
+        },
+        {
+          "id": "b",
+          "text": "Le calcul est juste : le reste cherché est 1"
+        },
+        {
+          "id": "c",
+          "text": "L'exposant est pair : le reste cherché est 1"
+        },
+        {
+          "id": "d",
+          "text": "La période de 3 est 4 : le reste cherché est 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Modulo 5, les puissances de 3 valent 3, 4, 2, 1 : la période est 4. Comme 2014 = 4 × 503 + 2, on a 3²⁰¹⁴ ≡ 3² = 9 ≡ 4 [5] ✓. On réduit l'exposant modulo la période, jamais modulo le module.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On suppose n ≡ 1 [2] et n ≡ 1 [3]. Laquelle de ces preuves établit que n ≡ 1 [6] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 et 3 divisent n − 1, et 2 ∧ 3 = 1"
+        },
+        {
+          "id": "b",
+          "text": "n = 7 vérifie les trois congruences à la fois"
+        },
+        {
+          "id": "c",
+          "text": "On additionne : 2n ≡ 2 [6], donc n ≡ 1 [6]"
+        },
+        {
+          "id": "d",
+          "text": "On multiplie : n² ≡ 1 [6], donc n ≡ 1 [6]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les hypothèses disent que 2 et 3 divisent n − 1 ; comme ils sont premiers entre eux, leur produit 6 divise n − 1 ✓. Un exemple ne prouve rien pour tout n ; on n'additionne pas des congruences de modules différents, et n² ≡ 1 [6] n'entraîne pas n ≡ 1 [6] (n = 5).",
+      "difficulty": 2
+    }
+  ]
+}
