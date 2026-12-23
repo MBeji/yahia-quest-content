@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 2 ⭐⭐⭐ : clientèle d'un magasin, suite récurrente à partir du rang 1 et seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Soit (Uₙ) la suite définie par\nU₁ = 800 et Uₙ₊₁ = 0,7Uₙ + 300, pour tout entier naturel n non nul.\nUn élève veut prouver que Uₙ ≤ 1000 et écrit : « U₁ = 800, U₂ = 860 et U₃ = 902 sont inférieurs à 1000, donc la propriété est vraie pour tout n. » Que manque-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prouver que U₄ et U₅ sont aussi inférieurs à 1000"
+        },
+        {
+          "id": "b",
+          "text": "Prouver que Uₙ ≤ 1000 entraîne Uₙ₊₁ ≤ 1000"
+        },
+        {
+          "id": "c",
+          "text": "Prouver que la propriété est vraie aussi au rang 0"
+        },
+        {
+          "id": "d",
+          "text": "Prouver que la suite (Uₙ) n'est pas arithmétique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Tester des termes ne prouve rien pour tous les rangs. La récurrence demande l'initialisation (U₁ ≤ 1000, acquise, la suite commençant au rang 1) et l'hérédité : si Uₙ ≤ 1000, alors Uₙ₊₁ = 0,7Uₙ + 300 ≤ 700 + 300 = 1000 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (Uₙ) la suite définie par\nU₁ = 800 et Uₙ₊₁ = 0,7Uₙ + 300, pour tout entier naturel n non nul.\nOn admet que Uₙ ≤ 1000. Quelle justification montre que (Uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uₙ₊₁ − Uₙ = 300 − 0,3Uₙ = 0,3 × (1000 − Uₙ), positif ou nul"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ₊₁ − Uₙ = 300 + 0,3Uₙ = 0,3 × (1000 + Uₙ), positif ou nul"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ₊₁ − Uₙ = 300 − 0,7Uₙ = 0,7 × (1000 − Uₙ), positif ou nul"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ₊₁ − Uₙ = 300 + 0,7Uₙ = 0,7 × (1000 + Uₙ), positif ou nul"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Uₙ₊₁ − Uₙ = 0,7Uₙ + 300 − Uₙ = 300 − 0,3Uₙ = 0,3 × (1000 − Uₙ). Comme Uₙ ≤ 1000, cette différence est positive ou nulle : la suite est croissante ✓. Retrancher Uₙ à 0,7Uₙ donne −0,3Uₙ, et non 0,7Uₙ ni +0,3Uₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin compte 800 clients le premier mois. Chaque mois, 70 % des clients du mois précédent reviennent et 300 nouveaux s'ajoutent. On note Uₙ le nombre de clients du n-ième mois ; on admet que (Uₙ) est croissante et majorée par 1000.\nQue prévoit ce modèle à long terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une clientèle qui grandit de 300 personnes par mois, sans aucune limite"
+        },
+        {
+          "id": "b",
+          "text": "Une clientèle qui grandit puis s'éteint, car 30 % partent chaque mois"
+        },
+        {
+          "id": "c",
+          "text": "Une clientèle qui grandit, puis se stabilise vers 1000 clients"
+        },
+        {
+          "id": "d",
+          "text": "Une clientèle qui grandit, puis se stabilise vers 800 clients environ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Croissante et majorée, la suite converge vers ℓ, avec ℓ = 0,7ℓ + 300, soit ℓ = 1000 : la clientèle se rapproche de 1000 clients ✓. Les 300 arrivées sont en partie compensées par les départs de 30 %, qui croissent avec la clientèle ; 800 est le point de départ d'une suite croissante, qui ne peut y rester.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin compte 800 clients le premier mois ; le nombre Uₙ du n-ième mois vérifie Uₙ₊₁ = 0,7Uₙ + 300. On donne 0,7⁸ ≈ 0,0576 ; 0,7⁹ ≈ 0,0404 ; 0,7¹² ≈ 0,0138 et 0,7¹³ ≈ 0,0097.\nQuelle est l'expression de Uₙ, et à partir de quel mois le magasin a-t-il plus de 990 clients ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uₙ = 1000 − 200 × 0,7ⁿ⁻¹, et le 9ᵉ mois"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ = 1000 − 800 × 0,7ⁿ⁻¹, et le 14ᵉ mois"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ = 1000 − 800 × 0,7ⁿ⁻¹, et le 13ᵉ mois"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ = 1000 − 200 × 0,7ⁿ⁻¹, et le 10ᵉ mois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec Vₙ = 1000 − Uₙ, Vₙ₊₁ = 700 − 0,7Uₙ = 0,7Vₙ et V₁ = 200, donc Vₙ = 200 × 0,7ⁿ⁻¹ et Uₙ = 1000 − 200 × 0,7ⁿ⁻¹ = 200(5 − 0,7ⁿ⁻¹). On a Uₙ > 990 lorsque 0,7ⁿ⁻¹ < 0,05, soit n − 1 ≥ 9 : c'est à partir du 10ᵉ mois ✓. L'exposant n − 1 vient du départ au rang 1, et le premier terme de (Vₙ) est 1000 − 800, pas 800.",
+      "difficulty": 3
+    }
+  ]
+}

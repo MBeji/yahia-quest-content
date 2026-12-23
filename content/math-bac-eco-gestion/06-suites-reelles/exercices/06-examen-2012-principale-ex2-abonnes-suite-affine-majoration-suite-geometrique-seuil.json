@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 2 ⭐⭐⭐ : récurrence, suite auxiliaire géométrique et seuil d'abonnés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 40 et uₙ₊₁ = 0,75uₙ + 30, pour tout entier naturel n.\nOn veut montrer par récurrence que uₙ ≤ 120. L'initialisation u₀ = 40 ≤ 120 est acquise. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si uₙ ≤ 120, alors uₙ₊₁ ≤ 0,75 × 120, soit uₙ₊₁ ≤ 90, donc uₙ₊₁ ≤ 120"
+        },
+        {
+          "id": "b",
+          "text": "On a u₁ = 60 et u₂ = 75, qui sont inférieurs à 120, donc il en est de même à tout rang"
+        },
+        {
+          "id": "c",
+          "text": "Si uₙ ≤ 120, alors 0,75uₙ + 30 ≤ 0,75 × 120 + 30, donc uₙ₊₁ ≤ 120"
+        },
+        {
+          "id": "d",
+          "text": "Si uₙ₊₁ ≤ 120, alors 0,75uₙ ≤ 90, donc uₙ ≤ 120 : la propriété passe d'un rang à l'autre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On suppose uₙ ≤ 120 et on cherche à établir uₙ₊₁ ≤ 120. Multiplier par 0,75, positif, conserve l'ordre : 0,75uₙ ≤ 90 ; ajouter 30 donne uₙ₊₁ ≤ 120 ✓. Borner seulement par 0,75 × 120 en oubliant le + 30 donne une inégalité qui n'est pas vraie pour uₙ₊₁. Vérifier des termes ne prouve rien pour tous les rangs, et partir de uₙ₊₁ suppose ce qu'il faut démontrer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 40 et uₙ₊₁ = 0,75uₙ + 30, pour tout entier naturel n.\nOn admet que uₙ ≤ 120 pour tout n. Quelle égalité justifie le sens de variation, et quelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0, et la limite est 120"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0, et la limite est 40"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0, et la limite est 120"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0, et la limite est 40"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ − uₙ = 30 − 0,25uₙ = 0,25 × (120 − uₙ), positif ou nul puisque uₙ ≤ 120 : la suite est croissante. Croissante et majorée, elle converge vers ℓ tel que ℓ = 0,75ℓ + 30, soit 0,25ℓ = 30 et ℓ = 120 ✓. La valeur 40 résout 0,75ℓ = 30, en oubliant le terme ℓ du premier membre ; c'est aussi le premier terme, qu'une suite croissante dépasse ensuite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 40 et uₙ₊₁ = 0,75uₙ + 30, pour tout entier naturel n.\nOn pose vₙ = uₙ − 120. Quelle affirmation est correcte pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(vₙ) est géométrique de raison 0,75 et uₙ = 120 + 40 × 0,75ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "(vₙ) est géométrique de raison 0,25 et uₙ = 120 − 80 × 0,25ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "(vₙ) est géométrique de raison 0,25 et uₙ = 120 + 40 × 0,25ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "(vₙ) est géométrique de raison 0,75 et uₙ = 120 − 80 × 0,75ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = uₙ₊₁ − 120 = 0,75uₙ + 30 − 120 = 0,75uₙ − 90 = 0,75 × (uₙ − 120) = 0,75vₙ. La suite (vₙ) est géométrique de raison 0,75 et de premier terme v₀ = 40 − 120 = −80, d'où vₙ = −80 × 0,75ⁿ et uₙ = 120 − 80 × 0,75ⁿ ✓. Le premier terme de (vₙ) n'est pas u₀ = 40, et la raison est le coefficient de uₙ, non son complément à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une salle de sport compte 40 abonnés en 2011. Chaque année, 75 % des abonnés se réabonnent et 30 nouveaux s'inscrivent. On note uₙ le nombre d'abonnés n années après 2011. Au bout de combien d'années ce nombre dépasse-t-il 100 pour la première fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 années"
+        },
+        {
+          "id": "b",
+          "text": "3 années"
+        },
+        {
+          "id": "c",
+          "text": "5 années"
+        },
+        {
+          "id": "d",
+          "text": "6 années"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le modèle est u₀ = 40 et uₙ₊₁ = 0,75uₙ + 30. En avançant année par année : u₁ = 60, u₂ = 75, u₃ = 86,25, u₄ ≈ 94,69 et u₅ ≈ 101,02. Le seuil de 100 est franchi pour la première fois au bout de 5 années, soit en 2016 ✓. Au bout de 4 années, on est encore sous 100. Compter 3 années revient à ajouter 30 abonnés par an sans aucune perte, et au bout de 6 années le seuil est déjà dépassé depuis un an.",
+      "difficulty": 3
+    }
+  ]
+}

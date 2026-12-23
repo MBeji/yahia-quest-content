@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : encadrement par récurrence, croissance, suite auxiliaire et terme général",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n.\nOn suppose 0 ≤ uₙ ≤ 1. Quelle justification prouve que 0 ≤ uₙ₊₁ ≤ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ ≥ 0 comme quotient de positifs, et uₙ₊₁ − 1 = 2(uₙ − 1)/(uₙ + 4) ≤ 0"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ ≥ 0 comme quotient de positifs, et uₙ₊₁ − 1 = 2(uₙ + 1)/(uₙ + 4) ≤ 0"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ ≤ 0 comme quotient de négatifs, et uₙ₊₁ − 1 = 2(uₙ − 1)/(uₙ + 4) ≤ 0"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ ≤ 0 comme quotient de négatifs, et uₙ₊₁ − 1 = 2(uₙ + 1)/(uₙ + 4) ≤ 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numérateur 3uₙ + 2 et le dénominateur uₙ + 4 sont positifs, donc uₙ₊₁ ≥ 0. De plus uₙ₊₁ − 1 = (3uₙ + 2 − uₙ − 4)/(uₙ + 4) = (2uₙ − 2)/(uₙ + 4) = 2(uₙ − 1)/(uₙ + 4), négatif ou nul car uₙ ≤ 1 ✓. Avec u₀ = 0, la récurrence est complète. Un numérateur uₙ + 1 serait positif et ne pourrait pas donner une différence négative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n.\nOn admet que 0 ≤ uₙ ≤ 1. Quelle égalité et quelle conclusion sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (uₙ + 2)(uₙ − 1)/(uₙ + 4) : la suite décroît et converge"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (uₙ + 2)(1 − uₙ)/(uₙ + 4) : la suite croît et converge"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(1 − uₙ)/(uₙ + 4) : la suite décroît et converge"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 1)/(uₙ + 4) : la suite croît et converge"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = (3uₙ + 2 − uₙ² − 4uₙ)/(uₙ + 4) = (2 − uₙ − uₙ²)/(uₙ + 4) = (uₙ + 2)(1 − uₙ)/(uₙ + 4). Avec 0 ≤ uₙ ≤ 1, chaque facteur est positif ou nul : la suite est croissante ; majorée par 1, elle converge ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n.\nOn pose vₙ = (uₙ − 1)/(uₙ + 2). Quelle expression de uₙ en fonction de n est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (2 + 2 × (2/5)ⁿ)/(2 − (2/5)ⁿ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (2 − 2 × (5/2)ⁿ)/(2 + (5/2)ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (2 + 2 × (5/2)ⁿ)/(2 − (5/2)ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = (uₙ₊₁ − 1)/(uₙ₊₁ + 2) = 2(uₙ − 1)/(3uₙ + 2 + 2uₙ + 8) = (2/5) × vₙ, avec v₀ = −1/2, donc vₙ = −(1/2) × (2/5)ⁿ. Puis uₙ = (1 + 2vₙ)/(1 − vₙ) = (1 − (2/5)ⁿ)/(1 + (1/2)(2/5)ⁿ), soit en multipliant par 2 : (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ) ✓. La raison est 2/5, et v₀ est négatif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour la suite définie par u₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n,\nl'équation des points fixes ℓ = (3ℓ + 2)/(ℓ + 4) admet des solutions, et la convergence est acquise avec 0 ≤ uₙ ≤ 1. Quelle valeur est la limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2/3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La limite ℓ vérifie ℓ = (3ℓ + 2)/(ℓ + 4), soit ℓ² + ℓ − 2 = 0, de solutions 1 et −2. Comme 0 ≤ uₙ ≤ 1, la limite est dans [0 ; 1] : c'est 1 ✓. La solution −2 sort de cet intervalle, 0 est le premier terme et 2/3 n'est pas solution de l'équation.",
+      "difficulty": 3
+    }
+  ]
+}

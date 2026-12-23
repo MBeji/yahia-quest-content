@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 4 ⭐⭐⭐ : suite non monotone, encadrement, suite auxiliaire de raison négative et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n.\nCalculer u₁ et u₂ permet de conclure sur le sens de variation. Laquelle de ces affirmations est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ = 2 et u₂ = 2/3 : la suite n'est pas monotone"
+        },
+        {
+          "id": "b",
+          "text": "u₁ = 2 et u₂ = 2/3 : la suite est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "u₁ = 2 et u₂ = 6 : la suite est strictement croissante"
+        },
+        {
+          "id": "d",
+          "text": "u₁ = 1 et u₂ = 1 : la suite est constante à partir de u₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u₁ = 2/(1 + 0) = 2 et u₂ = 2/(1 + 2) = 2/3. On a u₀ < u₁ puis u₁ > u₂ : la suite n'est ni croissante ni décroissante ✓. Il faut comparer au moins trois termes : regarder seulement u₁ et u₂ laisserait croire à une décroissance, mais u₁ > u₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n.\nOn suppose 0 ≤ uₙ ≤ 2. Quel enchaînement prouve que 0 ≤ uₙ₊₁ ≤ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ≤ 1 + uₙ ≤ 3, donc 2 ≤ 2/(1 + uₙ) ≤ 6"
+        },
+        {
+          "id": "b",
+          "text": "1 ≤ 1 + uₙ ≤ 3, donc 2 ≤ 2/(1 + uₙ) ≤ 2/3"
+        },
+        {
+          "id": "c",
+          "text": "1 ≤ 1 + uₙ ≤ 3, donc 2/3 ≤ 2/(1 + uₙ) ≤ 2"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ 1 + uₙ ≤ 2, donc 0 ≤ 2/(1 + uₙ) ≤ 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a 1 ≤ 1 + uₙ ≤ 3. L'inverse renverse l'ordre : 1/3 ≤ 1/(1 + uₙ) ≤ 1, puis en multipliant par 2 : 2/3 ≤ uₙ₊₁ ≤ 2, ce qui donne bien 0 ≤ uₙ₊₁ ≤ 2 ✓. Avec u₀ = 0, la récurrence est complète. Passer à l'inverse sans retourner l'ordre produit un encadrement impossible, et multiplier les bornes par 2 oublie l'inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les termes de la suite définie par u₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n oscillent autour de 1. Pour les suivre, on introduit\nvₙ = (uₙ − 1)/(uₙ + 2).\nQue vaut vₙ en fonction du rang n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = −(−1/2)ⁿ⁺¹"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = (−1/2)ⁿ⁺¹"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = −(1/2)ⁿ⁺¹"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = (1/2)ⁿ⁺¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "vₙ₊₁ = (2/(1 + uₙ) − 1)/(2/(1 + uₙ) + 2) = (1 − uₙ)/(4 + 2uₙ) = −(1/2) × vₙ. La suite est géométrique de raison −1/2 et v₀ = (0 − 1)/(0 + 2) = −1/2, donc vₙ = (−1/2) × (−1/2)ⁿ = (−1/2)ⁿ⁺¹ ✓ ; comme −1 < −1/2 < 1, vₙ tend vers 0. La raison est négative et v₀ aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n.\nOn pose vₙ = (uₙ − 1)/(uₙ + 2) et on admet que vₙ tend vers 0. Quelle expression de uₙ et quelle limite obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (1 − 2vₙ)/(1 − vₙ), de limite 1",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (1 + 2vₙ)/(vₙ − 1), de limite −1"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (1 − 2vₙ)/(vₙ − 1), de limite −1"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (1 + 2vₙ)/(1 − vₙ), de limite 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De vₙ(uₙ + 2) = uₙ − 1 on tire uₙ vₙ − uₙ = −1 − 2vₙ, puis uₙ(1 − vₙ) = 1 + 2vₙ, soit uₙ = (1 + 2vₙ)/(1 − vₙ). Comme vₙ tend vers 0, uₙ tend vers 1 ✓ : la suite converge sans être monotone. Changer un signe en transposant, ou diviser par vₙ − 1 sans changer les deux signes, donne une autre expression.",
+      "difficulty": 3
+    }
+  ]
+}
