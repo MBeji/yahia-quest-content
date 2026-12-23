@@ -153,7 +153,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabe-1ere-sec`) | ⚠️ partielle 48 % | ❌ 0/8 | — pas d'examen national | compléter la fiche ; écrire la matière |
+| arabe (`arabe-1ere-sec`) | ✅ validée R-7 | ❌ 0/8 | — pas d'examen national | écrire la matière (en cours) |
 | chimie (`chimie-1ere-sec`) | ✅ validée R-7 | 11/11 | — pas d'examen national | — |
 | anglais (`english-1ere-sec`) | ✅ validée R-7 | 35/35 | — pas d'examen national | vérifier sur le manuel papier deux détails (ch.23 *fussy*, ch.24 salaire) |
 | francais (`french-1ere-sec`) | ✅ validée R-7 | 7/7 | — pas d'examen national | — |

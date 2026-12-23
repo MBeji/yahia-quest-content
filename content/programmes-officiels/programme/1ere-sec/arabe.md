@@ -19,7 +19,7 @@
 >
 > **Langue** : `ar`. **gradeSlug** : `1ere-sec`. **subject id** : `arabe-1ere-sec`.
 >
-> **Statut : profondeur de génération.** @@R7@@
+> **Statut : profondeur de génération.** Relecture indépendante (R-7) du 2026-12-23 : environ 360 pages sur 404 comparées à l'image, tous les encadrés et vers de ces pages à 100 %, 235 corrections environ. Non comparées : p.1-11, 23 pages des ch.1-2 (32, 36, 42, 45, 47, 54, 58, 62, 66, 74, 83-87, 92-93, 120-122, 135, 145-146), 217, 225-227, 232 ; p.129 survolée. Résumés de récits des ch.4-5 réécrits, puis relus une seconde fois. Verdict : fidèle après correction.
 >
 > **Ce qui est repris (R-2)** : l'appareil pédagogique du manuel et les textes anciens ou du domaine public (شعر جميل
 > وقيس وعمر، كليلة ودمنة، الشّابّي، شوقي) sont transcrits ; les textes d'auteurs récents (أقاصيص, درويش, طوقان,
@@ -6592,15 +6592,16 @@ vase rouge et bleu — figure non rendue.)_
 
 **Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** sur le trottoir de « شارع السّلسبيل », les marchands
 ambulants (الباعة الجوّالون) s'alignent et étalent des marchandises disparates (sucreries, cravates, cartes de
-visite, pantalons d'enfants…), hélant les passants de cris entremêlés. Rien ne trouble leur vie sinon le
-policier chargé de traquer ce commerce hors-la-loi : le « الشّاويش جاد الله ». Mais les marchands ont développé
+visite, pantalons d'enfants…), hélant les passants de cris entremêlés. Rien ne trouble leur vie sinon les
+policiers, qui se relaient dans la rue pour traquer ce commerce hors-la-loi ; quand vient son tour, le « الشّاويش جاد
+الله » jure de réussir là où ses collègues ont échoué. Mais les marchands ont développé
 un « sixième sens » — « تشمّم الشرطيّ » — devenu un radar qui capte les nouvelles du policier à la vitesse de
 l'éclair : quand il paraît, la rue est vide. Parmi eux, un garçon bossu et misérable (غلام قميء أحدب), dix
 ans tout au plus, qui vend une sucrerie nommée **نبّوت الخفير**, portée dans une boîte de carton suspendue à son cou.
 Il vit sous la tutelle d'un « معلّم » — un vieil homme repoussant, ivrogne, qui le bat avec un bâton et qui
 fabrique lui-même ces sucreries à ses heures perdues. Le garçon vante sa marchandise en criant « يا أحلى من
-الشّهد يا نبّوت الخفير ! » alors qu'il n'a jamais goûté au miel de sa vie — sauf une fois, où, ayant porté à sa
-langue un morceau de sa propre marchandise, il reçut du « المعلّم » une volée de coups qui le priva de sommeil
+الشّهد يا نبّوت الخفير ! » alors qu'il n'a jamais goûté au miel de sa vie, ni à sa propre marchandise — sauf une fois, où, ayant
+porté un نبّوت à sa langue, il reçut du « المعلّم » une volée de coups qui le priva de sommeil
 et l'empêcha de s'asseoir plusieurs jours. Un jour, assoupi contre un mur, sa boîte près de lui, il rêve qu'il
 broie ses sucreries entre ses molaires — bruit de pierres concassées qui se révèle être le pas du « الشّاويش ».
 Il se roule en boule sur sa boîte et file ; course-poursuite entre la « دودة » et le « حذاء » noir ; il trébuche, il
@@ -6799,8 +6800,8 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 - 6- يناغي (يكاغي)
 
 **Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** récit à la **première personne, au féminin**
-(une السّاردة). Revenue au village après trente ans d'absence, la narratrice — devenue universitaire, engagée
-dans la recherche scientifique — assiste aux condoléances pour la mort du frère aîné de « نادر ». Elle
+(une السّاردة). Revenue au village après trente ans d'absence, la narratrice — connue pour son activité
+scientifique (« نشاطي العلميّ ») — assiste aux condoléances pour la mort du frère aîné de « نادر ». Elle
 **savait de science sûre qu'il serait là** : ni les menaces antérieures venues de toutes parts, ni le nouveau « الحزام الأمنيّ »
 passé comme une corde de potence autour du cou du Sud (« الجنوب »), et qui fait de « جورة السنديان » un
 étranglement, ne l'en empêcheront. C'est lui qui la reçoit. Leurs regards se croisent brièvement ; il a gardé sa prestance et
@@ -6811,15 +6812,17 @@ sortie de la vie ordinaire de « الجورة ». La narratrice, prenant l'enfan
 « vaut l'ambition du monde » et que rien n'égale, en valeur, la naissance d'un enfant. Le contact de l'enfant
 la fait basculer : la petite pièce devient une **machine à voyager dans le temps** qui la transporte hors du
 lieu et du temps.
-**Analepse (trente ans plus tôt)** : elle revoit نادر enfant, chevauchant son cheval de roseau au bout du
-« الزّاروب », lançant son cri « توت، توت » ; il est le second garçon de la famille, chef de la bande des petits ;
+**Analepse (l'enfance, puis la séparation, trente ans plus tôt)** : elle revoit نادر enfant, chevauchant son cheval de roseau au bout du
+« الزّاروب », lançant son cri « توت، توت » ; il est le deuxième enfant de la famille (« الرّقم الثّاني في العائلة »), chef de la bande des petits ;
 sa mère l'appelle depuis le balcon de leur belle demeure aux façades ornées et treillagées de jasmin et de
-roses — institutrice venue de l'extérieur, qui a choisi « فرّاج سامر » (dixit la voisine « أمّ هاني »), dont la
-langue diffère de celle des autres mères, et dont l'œil surveille sans cesse un fils qui « ne fait pas la différence entre les
+roses — institutrice venue de l'extérieur, qui a choisi « فرّاج سامر » (dixit la voisine « أمّ هاني »), dont le
+parler diffère de celui des autres mères, et dont l'œil surveille sans cesse un fils qui « ne fait pas la différence entre les
 classes ». Une fois, نادر la hisse en croupe sur son cheval de roseau — devenu, à l'adolescence, un vrai
-cheval acheté par son père — puis, plus tard, cheveux longs et chemise blanche, il lui confie s'être enfui de
-la maison parce que « الماما » voulait qu'il les coupe : il veut « être différent » ; elle, à l'inverse, aime
-ses cheveux courts et refuse les tresses des autres filles. Il vient un jour à l'internat où elle réside,
+cheval acheté par son père. Un autre jour, toujours enfant, en culotte courte et chemise blanche, il lui confie s'être enfui de
+la maison parce que « الماما » veut lui faire couper les cheveux, qu'il aime longs : il veut « être différent » ; elle, à l'inverse, aime
+ses cheveux courts et refuse les tresses des autres filles. Jeune homme, il vient sur son vrai cheval lui demander de l'accompagner : elle le
+fuit, et il revient chaque soir rôder autour de la maison, alors qu'elle a quitté « الجورة », portée par son ambition.
+Il vient un jour à l'internat où elle réside,
 demandant à la suivre « jusqu'au bout du monde » ; par pitié et par fermeté, elle le renvoie à sa mère pour
 qu'elle lui cherche une fille convenable, « فتاة ملائمة، وتليق بالمقام », et le somme de rester « فارسا » sans
 supplier personne. Il repart, tête basse. Puis les nouvelles lui parviennent : il s'est marié, sa mère lui a
@@ -7355,7 +7358,7 @@ des tortues, ne regardant ni devant ni autour, allant comme vont les bêtes qui 
 l'avoir foulée. Ils n'ont jamais réfléchi à leur journée — pourquoi le feraient-ils ? tous leurs jours se
 ressemblent : à **8 h** ils entrent, à **11 h** ils déjeunent, à **15 h** ils sortent. Leur seul espoir, pendant
 le travail, est que les aiguilles de la **grande horloge** fixée dans la vaste cour de l'atelier tournent vite
-jusqu'à 15 h, pour qu'ils s'en aillent en rendant grâce et se reposent ensuite tant qu'ils voudront. Ils
+jusqu'à 15 h, pour qu'ils s'en aillent en rendant grâce ; après quoi les aiguilles peuvent bien se reposer tant qu'elles voudront. Ils
 regardent leur atelier comme une **prison** hideuse — et ils sont bien excusables : ses hauts murs extérieurs,
 ses fenêtres garnies de **barreaux de fer**, ne rappellent que les prisons. Ils franchissent la grande porte («
 فدَلَفُوا »), le visage couvert de poussière (« غَبْرَةٌ ») ; ils n'aiment pas leur travail, et sans le besoin
@@ -7364,13 +7367,13 @@ pas à la dureté du travail — s'il ne s'était agi que du travail, l'affaire 
 auraient aimé le lieu : ils ne travaillent pour ainsi dire pas, et ce qui les atteint n'est pas la fatigue. Ils
 ont pris le lieu en haine pour ce qu'ils y ont vu d'**anormal** — d'abord tenu pour étrange, puis répété au fil
 des jours jusqu'à leur faire détester le travail et **mal augurer de la vie** (« يُسيئون الظنّ بالحياة ») : ils
-ont vu **le faux régner, le flatteur dominer, le titulaire d'un droit piétiné, un chef disposer des biens comme
-un héritier dilapide ceux de ses pères**. Un dialogue entre deux ouvriers l'illustre : l'un demande à l'autre
+ont vu **le faux régner, le flatteur dominer, le titulaire d'un droit piétiné, un chef se conduire comme
+un héritier dans les domaines de ses pères**. Un dialogue entre deux ouvriers l'illustre : l'un demande à l'autre
 pourquoi il est venu aujourd'hui, s'il a fini le travail **chez l'ingénieur** ; l'autre répond qu'il n'a pas
 fini mais est venu chercher **colle et clous** ; la menuiserie de **la chambre à coucher** n'est pas terminée
-parce que l'ingénieur lui a ordonné de **la peindre** ; « هنيئا لك ? » — « ستُحتسب لك أيّام الجمع » ; « أتحسدني
+parce que l'ingénieur lui a ordonné de **la peindre** ; « هنيئا لك ? » — « لماذا ؟ » — « ستُحتسب لك أيّام الجمع » — « أتحسدني
 على شيء سبقتني في الحصول على مثله ? » — « لا أحسدك على شيء ». Devant la porte de l'atelier, le **chef des
-ouvriers** est assis derrière une grande caisse de **jetons de cuivre ronds** gravés au numéro de chaque ouvrier
+ouvriers** se tient avec, devant lui, une grande caisse de **jetons de cuivre ronds** gravés au numéro de chaque ouvrier
 : chacun prend le sien et va l'accrocher au **tableau de présence**, sur le clou qui lui est propre, pour
 attester sa présence. Un ouvrier s'avance et en prend **deux**, qu'il accroche à **deux clous** : ainsi
 **l'absent devient présent** et sa journée lui est comptée — « وبارك اللهُ في الحكُومة ». Les ouvriers passent
@@ -8299,7 +8302,7 @@ yeux la grue (الونش) qui en porta les pièces, mais les jeunes ne le croien
 طاسة, lance la حدّافة, l'insulte quand elle refuse, la supplie, la cajole. Taciturne, il ne parle que d'elle. Sa
 vie y tient entière : sa femme est morte depuis longtemps, et son fils شحاتة, à qui il voulait transmettre le
 métier, a mal tourné et travaille sur une charrette au البندر. **الحاجّ طه** n'est pas le propriétaire mais le
-**locataire** de la مكنة (le propriétaire vit au البندر, et elle a souvent changé de mains) ; il pèse les مقاطف
+**locataire** de la مكنة (le propriétaire possède des maisons et des machines au البندر, et elle a souvent changé de mains) ; il pèse les مقاطف
 et les أجولة et cherche à tromper les clients sur la mesure. Mal payé, l'أسطى ne réclame jamais d'augmentation,
 par fierté ; les gens le croient orgueilleux ou malade.
 
@@ -8499,7 +8502,8 @@ Récit à la 3ᵉ personne, au plus près des pensées de la mère, coupé de lo
    en fait, la mère réserve les bonnes à son fils. Avant la messe, elle attire أمين dans sa chambre, l'étreint
    et éclate en sanglots : « نسيتني ! » Il répond qu'il l'aime.
 4. **l.91-111, la messe.** Sur la neige, أوديت reproche à son mari la laine offerte ; il répond avec fermeté : «
-   بلى، أنا قدّمته إليها. هذه أمّي. » La mère lui met son propre châle. Devant la crèche, elle a oublié son
+   بلى، أنا قدّمته إليها. هذه أمّي. » Il couvre sa femme de son manteau ; la mère noue alors son propre châle au cou de
+   son fils. Devant la crèche, elle a oublié son
    offrande ; elle compare sa douleur à celle de Marie, à qui l'on prendra son enfant, puis en demande pardon et
    prie.
 5. **l.112-135, le miroir.** Au retour, elle entend أوديت railler sa toilette, et son fils la défendre trop
@@ -8608,8 +8612,8 @@ qu'à la fin.
    renonça (« خلاص.. في دومة.. ما فيش مشروع »).
 3. **l.58-74, les rêves.** Un homme, puis une femme racontent leur rêve : chacun, homme ou femme, enfant ou
    vieillard, y voit la دومة.
-4. **l.75-91, la première station.** Au début du **العهد الوطني**, un موظّف annonce une محطّة pour la باخرة, à
-   la place de la دومة. Le bateau passerait le mercredi après-midi, à l'heure de la visite hebdomadaire au ضريح
+4. **l.75-91, la première station.** Au début du **العهد الوطني**, un موظّف annonce une محطّة pour la باخرة, au
+   pied de la دومة (« عند الدومة »), seul endroit qui convienne. Le bateau passerait le mercredi après-midi, à l'heure de la visite hebdomadaire au ضريح
    ; il répond en riant : « إذًا غيّروا يوم الزيارة ». Les hommes manquent de le tuer ; le vieillard le sauve en
    le mettant sur un âne.
 5. **l.92-117, la maladie.** On soigne seul les petits maux ; pour les cas graves, on va à la دومة. Une voisine,
@@ -8635,7 +8639,7 @@ qu'à la fin.
 ##### التعريف بالكاتب (ص346) — transcrit VERBATIM
 
 > **الطيب صالح**
-> روائيّ سوداني من ألمع وجوه القصّة العربيّة اليوم ولد سنة 1929 بإحدى قرى الشمال السودانيّ حيث عاش طفولته وجزءا من شبابه ثم انتقل إلى الخرطوم وأكمل دراسته الجامعيّة فيها متحصّلا على بكالوريوس العلوم ثمّ انتقل إلى لندن ودرس بجامعتها وتخرّج منها مختصّا في الشؤون الدوليّة ثمّ عمل بالإذاعة البريطانيّة ورأس قسم الدراما فيها.
+> روائيّ سوداني من ألمع وجوه القصّة العربيّة اليوم ولد سنة 1929 بإحدى قرى الشمال السودانيّ حيث عاش طفولته وجزءا من شبابه ثم انتقل إلى الخرطوم وأكمل دراسته الجامعيّة فيها متحصّلا على بكالريوس `[sic]` العلوم ثمّ انتقل إلى لندن ودرس بجامعتها وتخرّج منها مختصّا في الشؤون الدوليّة ثمّ عمل بالإذاعة البريطانيّة ورأس قسم الدراما فيها.
 > عاد إلى السودان حيث عمل مديرا للإذاعة الوطنيّة وتزوّج من امرأة بريطانيّة وأنجبت له ثلاث بنات. عمل في قطر وكيلا لوزارة الإعلام ثم التحق بالجامعة العربيّة ليعمل في المنظمة العربيّة للتربيّة `[sic]` والثقافة والعلوم.
 > **من أعماله** :
 > ـ عرس الزّين (الرّواية الأولى).
@@ -8925,7 +8929,7 @@ les portefaix (ص366) :
 > يشروا له ان شاء الله كرّيطة — وجرد بغيلة باش يرتاح
 
 **أمّ عيشة est la mère** du vieux, et non sa femme. Restée au الجبل الأحمر, elle doit être amenée le lendemain
-sur la charrette. Mariée avant ses seize ans, née « من مواليد الخطرة » (l'occupation), elle est la mémoire de la
+sur la charrette. Mariée, dit-elle, à seize ans au plus, née « من مواليد الخطرة » (l'occupation) ou un an après, elle est la mémoire de la
 tribu, « النّاطقة الرّاتقة » ; elle lit dans les lignes de ses deux paumes les chiffres de **1881**. Elle a juré
 de ne pas mourir avant la fin de l'été, son fils lui ayant promis deux mois au bord de l'eau.
 
@@ -8941,8 +8945,8 @@ La **« البرّاكة »**, la cabane de planches qu'il a achetée quelques j
 plage, « كالمئذنة بلا مصلّى ». Pendant qu'il y porte ses affaires, un **موظّف البلديّة** lui ordonne de partir :
 la cabane **رقم 18** doit être enlevée **le jour même**, sinon on l'enlèvera d'office. Le terrain appartient à
 une **شركة سياحيّة** qui va y bâtir un **حيّ سياحيّ** (hôtel, piscine, dancing, terrain de jeux, café, théâtre)
-« بعد شهر أو بضع شهر ». En vain le vieux plaide qu'il a payé de son travail (« مال العرق.. مال الجبين ») ; il
-sait que « **الحوت يأكل الحوت، وأنّ قليل الجهد يموت** ». L'agent reconnaît l'injustice (« هذه مظلمة لكن ما شأني
+« بعد شهر أو بضع شهر ». En vain le vieux plaide qu'il a payé de son travail (« مال العرق.. مال الجبين »).
+L'agent regrette, mais sait que « **الحوت يأكل الحوت، وأنّ قليل الجهد يموت** » ; il reconnaît l'injustice (« هذه مظلمة لكن ما شأني
 أنا.. (...) هذه سنّة الكون ») mais s'en tient à : « **القانون هو القانون** ». Le vieux, qui craint la loi « منذ
 حداثة سنّه », se soumet. Il sourit même : dans le numéro 18, il reconnaît les deux chiffres de أمّ عيشة.
 
