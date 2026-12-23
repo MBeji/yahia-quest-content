@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 2 ⭐⭐ : graphe probabiliste de spots lumineux, matrice de transition, état à un instant donné et état stable",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Dans une salle de fête, tous les spots s'allument à 19 heures. Toutes les 15 minutes, au hasard, 20 % des spots allumés s'éteignent et 60 % des spots éteints s'allument. On suit un spot ; A : « le spot est allumé », B : « le spot est éteint ». Quelle est la matrice de transition M du graphe probabiliste, les états étant pris dans l'ordre A, B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,8 0,6 ; 0,2 0,4)"
+        },
+        {
+          "id": "b",
+          "text": "(0,8 0,2 ; 0,6 0,4)"
+        },
+        {
+          "id": "c",
+          "text": "(0,8 0,2 ; 0,4 0,6)"
+        },
+        {
+          "id": "d",
+          "text": "(0,8 0,6 ; 0,4 0,2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne de A décrit un spot allumé : il s'éteint avec la probabilité 0,2 et reste allumé avec 0,8. La ligne de B décrit un spot éteint : il s'allume avec 0,6 et reste éteint avec 0,4. Chaque ligne a pour somme 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une salle de fête, tous les spots s'allument à 19 heures. Toutes les 15 minutes, au hasard, 20 % des spots allumés s'éteignent et 60 % des spots éteints s'allument. On suit un spot ; A : « le spot est allumé », B : « le spot est éteint ». On note pₙ = (aₙ bₙ) l'état du spot au n-ième intervalle de 15 minutes compté à partir de 19 heures. Qu'est-ce qui justifie que a₁ = 1 et b₁ = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un spot allumé reste allumé avec une probabilité égale à 1"
+        },
+        {
+          "id": "b",
+          "text": "Les spots éteints s'allument tous au bout d'un intervalle"
+        },
+        {
+          "id": "c",
+          "text": "La somme a₁ + b₁ vaut 1, ce qui impose a₁ = 1 et b₁ = 0"
+        },
+        {
+          "id": "d",
+          "text": "Le premier intervalle commence à 19 h, spots tous allumés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le premier intervalle est celui qui commence à 19 heures. À cet instant tous les spots viennent de s'allumer : le spot suivi est allumé avec certitude, d'où p₁ = (1 0). La somme a₁ + b₁ = 1 laisserait libres d'autres valeurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un spot a pour matrice de transition M, états « allumé » puis « éteint », et les changements ont lieu toutes les 15 minutes. L'état du premier intervalle, de 19 h à 19 h 15, est p₁ = (1 0). On donne, pour n ≥ 1, Mⁿ = (3/4 + (1/4)(1/5)ⁿ   1/4 − (1/4)(1/5)ⁿ ; 3/4 − (3/4)(1/5)ⁿ   1/4 + (3/4)(1/5)ⁿ). Quelle est la probabilité que le spot soit éteint à 20 h 13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/4) × (1 − (1/5)⁵)"
+        },
+        {
+          "id": "b",
+          "text": "(3/4) × (1 − (1/5)⁴)"
+        },
+        {
+          "id": "c",
+          "text": "(1/4) × (1 − (1/5)⁴)"
+        },
+        {
+          "id": "d",
+          "text": "(3/4) × (1 − (1/5)⁵)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De 19 h à 20 h 13 s'écoulent 73 minutes : 20 h 13 est dans le 5ᵉ intervalle, qui commence à 20 h. Or p₅ = p₁ × M⁴, soit la première ligne de M⁴. La probabilité d'être éteint est son second coefficient : 1/4 − (1/4)(1/5)⁴.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Toutes les 15 minutes, 20 % des spots allumés s'éteignent et 60 % des spots éteints s'allument. Quelle matrice ligne P, dans l'ordre (allumé, éteint), traduit l'état stable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3/4 1/4)"
+        },
+        {
+          "id": "b",
+          "text": "(1/4 3/4)"
+        },
+        {
+          "id": "c",
+          "text": "(0,8 0,2)"
+        },
+        {
+          "id": "d",
+          "text": "(1/2 1/2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La matrice de transition est M = (0,8 0,2 ; 0,6 0,4), sans coefficient nul. L'état stable P = (x y) vérifie P × M = P et x + y = 1 : x = 0,8x + 0,6y donne 0,2x = 0,6y, soit x = 3y. Donc y = 1/4 et x = 3/4.",
+      "difficulty": 2
+    }
+  ]
+}

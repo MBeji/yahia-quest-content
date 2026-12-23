@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 2 ⭐⭐ : graphe orienté défini par sa matrice, arcs sortants et entrants, parcours eulériens et carré de la matrice",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. Que valent les couples (d⁺ ; d⁻) des sommets A et E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : (2 ; 2) et E : (2 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "A : (2 ; 1) et E : (1 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "A : (2 ; 2) et E : (1 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "A : (2 ; 1) et E : (2 ; 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme de la ligne d'un sommet donne d⁺, celle de sa colonne donne d⁻. La ligne A et la colonne A contiennent chacune deux 1 : (2 ; 2). La ligne E contient un seul 1 et la colonne E deux : (1 ; 2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe orienté connexe G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Un élève écrit : « Il sort 8 arcs en tout et il en entre 8, donc G admet un cycle orienté eulérien. » Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conclusion fausse : l'égalité est exigée en chaque sommet, et deux sommets y manquent"
+        },
+        {
+          "id": "b",
+          "text": "Conclusion juste : avec 8 arcs, un nombre pair, un cycle orienté eulérien existe"
+        },
+        {
+          "id": "c",
+          "text": "Conclusion juste : l'égalité des deux totaux suffit si le graphe est connexe"
+        },
+        {
+          "id": "d",
+          "text": "Conclusion fausse : G admet une chaîne orientée eulérienne de E vers B, et non un cycle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque arc sort d'un sommet et entre dans un sommet : les deux totaux sont égaux dans tout graphe orienté, et cela ne prouve rien. Un cycle orienté eulérien exige d⁺ = d⁻ en chaque sommet. Or il sort de B un arc de plus qu'il n'en entre, et c'est l'inverse en E. G admet donc une chaîne orientée eulérienne de B vers E, mais aucun cycle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On veut représenter G. Quelle liste donne tous ses arcs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A vers B, D ; B vers E ; C vers A ; D vers B, C ; E vers A, D"
+        },
+        {
+          "id": "b",
+          "text": "A vers C, E ; B vers A, D ; C vers D ; D vers A, E ; E vers B"
+        },
+        {
+          "id": "c",
+          "text": "A vers C, E ; B vers A, C ; C vers D ; D vers A, B ; E vers B"
+        },
+        {
+          "id": "d",
+          "text": "A vers B, D ; B vers E ; C vers A ; D vers A, C ; E vers A, D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne désigne l'origine de l'arc et la colonne son extrémité. La ligne A porte un 1 en colonnes C et E : deux arcs partent de A, vers C et vers E. On lit de même les autres lignes, et l'on trouve huit arcs. Lire les colonnes comme des origines donnerait le graphe aux sens inversés. Une chaîne orientée eulérienne de G est B-A-C-D-A-E-B-D-E.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On donne M² = (0 1 0 1 0 ; 1 0 1 0 2 ; 1 0 0 0 1 ; 0 1 1 0 1 ; 1 0 0 1 0). Combien de chaînes de longueur 2 relient le sommet B au sommet E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nombre de chaînes de longueur 2 de B à E est le coefficient de M² placé sur la ligne de B et la colonne de E : il vaut 2. Ce sont B-A-E et B-D-E.",
+      "difficulty": 2
+    }
+  ]
+}

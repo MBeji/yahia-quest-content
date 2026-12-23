@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 4 ⭐⭐ : graphe orienté défini par sa matrice, représentation, parcours eulériens et chaînes de longueur 4",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 27,
+  "questions": [
+    {
+      "prompt": "La matrice associée à un graphe connexe G de sommets A, B, C, D et E, pris dans cet ordre, est M = (1 1 0 0 1 ; 1 0 1 0 0 ; 0 1 0 1 0 ; 0 0 1 1 0 ; 0 0 0 1 1). Quel fait montre que G est orienté, et combien d'arcs compte-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un arc va de D vers E sans retour ; il y a 11 arcs"
+        },
+        {
+          "id": "b",
+          "text": "Un arc va de E vers D sans retour ; il y a 8 arcs"
+        },
+        {
+          "id": "c",
+          "text": "Un arc va de D vers E sans retour ; il y a 8 arcs"
+        },
+        {
+          "id": "d",
+          "text": "Un arc va de E vers D sans retour ; il y a 11 arcs"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le coefficient de la ligne E et de la colonne D vaut 1, celui de la ligne D et de la colonne E vaut 0 : la matrice n'est pas symétrique. Le nombre d'arcs est le nombre de 1, soit 11, les trois boucles de la diagonale comprises.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La matrice associée à un graphe connexe G de sommets A, B, C, D et E, pris dans cet ordre, est M = (1 1 0 0 1 ; 1 0 1 0 0 ; 0 1 0 1 0 ; 0 0 1 1 0 ; 0 0 0 1 1). De quel sommet à quel sommet va une chaîne orientée eulérienne de G, et quel arc ajouter pour obtenir un graphe orienté eulérien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De A vers D ; ajouter l'arc de A vers D"
+        },
+        {
+          "id": "b",
+          "text": "De A vers D ; ajouter l'arc de D vers A"
+        },
+        {
+          "id": "c",
+          "text": "De D vers A ; ajouter l'arc de D vers A"
+        },
+        {
+          "id": "d",
+          "text": "De D vers A ; ajouter l'arc de A vers D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les sommes des lignes sont 3, 2, 2, 2, 2 et celles des colonnes 2, 2, 2, 3, 2. Il sort de A un arc de plus qu'il n'en entre, et il entre en D un arc de plus qu'il n'en sort : la chaîne eulérienne va de A à D, et il n'y a pas de cycle orienté eulérien. Un arc de D vers A rétablit l'équilibre en chaque sommet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice associée à un graphe connexe G de sommets A, B, C, D et E, pris dans cet ordre, est M = (1 1 0 0 1 ; 1 0 1 0 0 ; 0 1 0 1 0 ; 0 0 1 1 0 ; 0 0 0 1 1). Laquelle des figures ci-dessous représente G ?\n<svg viewBox=\"0 0 460 505\"><title>Quatre graphes orientés de sommets A, B, C, D, E disposés en pentagone, nommés Figure 1 à Figure 4</title><path d=\"M 123 62.2 Q 145.4 90.9 179.7 102.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"179.7,102.8 169.9,103.6 172.5,96\" fill=\"#0f172a\"/><path d=\"M 184 96.8 Q 161.6 68.1 127.3 56.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"127.3,56.2 137.1,55.4 134.5,63\" fill=\"#0f172a\"/><path d=\"M 184.2 117.4 Q 164.3 143.9 163.4 177\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"163.4,177 159.6,167.9 167.6,168.1\" fill=\"#0f172a\"/><path d=\"M 170.8 179.6 Q 190.7 153.1 191.6 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"191.6,120 195.4,129.1 187.4,128.9\" fill=\"#0f172a\"/><path d=\"M 150.5 186.4 Q 115 176 79.5 186.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"79.5,186.4 87,180 89.2,187.7\" fill=\"#0f172a\"/><path d=\"M 79.5 193.6 Q 115 204 150.5 193.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"150.5,193.6 143,200 140.8,192.3\" fill=\"#0f172a\"/><line x1=\"42.3\" y1=\"119.3\" x2=\"62.7\" y2=\"177.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.7,177.7 56,170.6 63.5,167.9\" fill=\"#0f172a\"/><line x1=\"48.6\" y1=\"99.4\" x2=\"104.4\" y2=\"59.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"104.4,59.6 99.4,68 94.8,61.5\" fill=\"#0f172a\"/><path d=\"M 108.9 40.5 C 86.1 15 143.9 15 121.1 40.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"121.1,40.5 124.1,31.1 130.1,36.5\" fill=\"#0f172a\"/><path d=\"M 25.3 109.9 C -5.3 125.4 9.7 69.5 28.5 98.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"28.5,98.1 20.2,92.8 26.9,88.4\" fill=\"#0f172a\"/><path d=\"M 64.7 202.8 C 67 237 21.4 201.4 55.1 195.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"55.1,195.3 47,200.8 45.6,192.9\" fill=\"#0f172a\"/><circle cx=\"115\" cy=\"52\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"115\" y=\"56.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"107\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"192\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"163\" cy=\"190\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"163\" y=\"194.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"67\" cy=\"190\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"67\" y=\"194.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"38\" cy=\"107\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"38\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"115\" y=\"242\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">Figure 1</text><path d=\"M 353 62.2 Q 375.4 90.9 409.7 102.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"409.7,102.8 399.9,103.6 402.5,96\" fill=\"#0f172a\"/><path d=\"M 414 96.8 Q 391.6 68.1 357.3 56.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"357.3,56.2 367.1,55.4 364.5,63\" fill=\"#0f172a\"/><path d=\"M 414.2 117.4 Q 394.3 143.9 393.4 177\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"393.4,177 389.6,167.9 397.6,168.1\" fill=\"#0f172a\"/><path d=\"M 400.8 179.6 Q 420.7 153.1 421.6 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"421.6,120 425.4,129.1 417.4,128.9\" fill=\"#0f172a\"/><path d=\"M 380.5 186.4 Q 345 176 309.5 186.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"309.5,186.4 317,180 319.2,187.7\" fill=\"#0f172a\"/><path d=\"M 309.5 193.6 Q 345 204 380.5 193.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"380.5,193.6 373,200 370.8,192.3\" fill=\"#0f172a\"/><line x1=\"272.3\" y1=\"119.3\" x2=\"292.7\" y2=\"177.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"292.7,177.7 286,170.6 293.5,167.9\" fill=\"#0f172a\"/><line x1=\"334.4\" y1=\"59.6\" x2=\"278.6\" y2=\"99.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"278.6,99.4 283.6,91 288.2,97.5\" fill=\"#0f172a\"/><path d=\"M 338.9 40.5 C 316.1 15 373.9 15 351.1 40.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"351.1,40.5 354.1,31.1 360.1,36.5\" fill=\"#0f172a\"/><path d=\"M 255.3 109.9 C 224.7 125.4 239.7 69.5 258.5 98.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"258.5,98.1 250.2,92.8 256.9,88.4\" fill=\"#0f172a\"/><path d=\"M 294.7 202.8 C 297 237 251.4 201.4 285.1 195.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"285.1,195.3 277,200.8 275.6,192.9\" fill=\"#0f172a\"/><circle cx=\"345\" cy=\"52\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"345\" y=\"56.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"422\" cy=\"107\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"422\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"393\" cy=\"190\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"393\" y=\"194.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"297\" cy=\"190\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"297\" y=\"194.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"268\" cy=\"107\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"268\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"345\" y=\"242\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">Figure 2</text><path d=\"M 123 312.2 Q 145.4 340.9 179.7 352.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"179.7,352.8 169.9,353.6 172.5,346\" fill=\"#0f172a\"/><path d=\"M 184 346.8 Q 161.6 318.1 127.3 306.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"127.3,306.2 137.1,305.4 134.5,313\" fill=\"#0f172a\"/><path d=\"M 184.2 367.4 Q 164.3 393.9 163.4 427\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"163.4,427 159.6,417.9 167.6,418.1\" fill=\"#0f172a\"/><path d=\"M 170.8 429.6 Q 190.7 403.1 191.6 370\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"191.6,370 195.4,379.1 187.4,378.9\" fill=\"#0f172a\"/><path d=\"M 150.5 436.4 Q 115 426 79.5 436.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"79.5,436.4 87,430 89.2,437.7\" fill=\"#0f172a\"/><path d=\"M 79.5 443.6 Q 115 454 150.5 443.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"150.5,443.6 143,450 140.8,442.3\" fill=\"#0f172a\"/><line x1=\"42.3\" y1=\"369.3\" x2=\"62.7\" y2=\"427.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.7,427.7 56,420.6 63.5,417.9\" fill=\"#0f172a\"/><line x1=\"48.6\" y1=\"349.4\" x2=\"104.4\" y2=\"309.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"104.4,309.6 99.4,318 94.8,311.5\" fill=\"#0f172a\"/><path d=\"M 108.9 290.5 C 86.1 265 143.9 265 121.1 290.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"121.1,290.5 124.1,281.1 130.1,286.5\" fill=\"#0f172a\"/><path d=\"M 25.3 359.9 C -5.3 375.4 9.7 319.5 28.5 348.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"28.5,348.1 20.2,342.8 26.9,338.4\" fill=\"#0f172a\"/><circle cx=\"115\" cy=\"302\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"115\" y=\"306.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"192\" cy=\"357\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"192\" y=\"361.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"163\" cy=\"440\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"163\" y=\"444.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"67\" cy=\"440\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"67\" y=\"444.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"38\" cy=\"357\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"38\" y=\"361.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"115\" y=\"492\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">Figure 3</text><path d=\"M 353 312.2 Q 375.4 340.9 409.7 352.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"409.7,352.8 399.9,353.6 402.5,346\" fill=\"#0f172a\"/><path d=\"M 414 346.8 Q 391.6 318.1 357.3 306.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"357.3,306.2 367.1,305.4 364.5,313\" fill=\"#0f172a\"/><path d=\"M 414.2 367.4 Q 394.3 393.9 393.4 427\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"393.4,427 389.6,417.9 397.6,418.1\" fill=\"#0f172a\"/><path d=\"M 400.8 429.6 Q 420.7 403.1 421.6 370\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"421.6,370 425.4,379.1 417.4,378.9\" fill=\"#0f172a\"/><path d=\"M 380.5 436.4 Q 345 426 309.5 436.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"309.5,436.4 317,430 319.2,437.7\" fill=\"#0f172a\"/><path d=\"M 309.5 443.6 Q 345 454 380.5 443.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"380.5,443.6 373,450 370.8,442.3\" fill=\"#0f172a\"/><line x1=\"292.7\" y1=\"427.7\" x2=\"272.3\" y2=\"369.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"272.3,369.3 279,376.4 271.5,379.1\" fill=\"#0f172a\"/><line x1=\"334.4\" y1=\"309.6\" x2=\"278.6\" y2=\"349.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"278.6,349.4 283.6,341 288.2,347.5\" fill=\"#0f172a\"/><path d=\"M 338.9 290.5 C 316.1 265 373.9 265 351.1 290.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"351.1,290.5 354.1,281.1 360.1,286.5\" fill=\"#0f172a\"/><path d=\"M 255.3 359.9 C 224.7 375.4 239.7 319.5 258.5 348.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"258.5,348.1 250.2,342.8 256.9,338.4\" fill=\"#0f172a\"/><path d=\"M 294.7 452.8 C 297 487 251.4 451.4 285.1 445.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"285.1,445.3 277,450.8 275.6,442.9\" fill=\"#0f172a\"/><circle cx=\"345\" cy=\"302\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"345\" y=\"306.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"422\" cy=\"357\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"422\" y=\"361.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"393\" cy=\"440\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"393\" y=\"444.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"297\" cy=\"440\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"297\" y=\"444.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"268\" cy=\"357\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"268\" y=\"361.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"345\" y=\"492\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">Figure 4</text><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"490\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"10\" y1=\"252\" x2=\"450\" y2=\"252\" stroke=\"#cbd5e1\" stroke-width=\"1\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Figure 2"
+        },
+        {
+          "id": "b",
+          "text": "La Figure 1"
+        },
+        {
+          "id": "c",
+          "text": "La Figure 3"
+        },
+        {
+          "id": "d",
+          "text": "La Figure 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La matrice impose des boucles en A, D et E, les doubles sens A-B, B-C et C-D, et les arcs à sens unique de A vers E et de E vers D. Seule la Figure 2 porte ces onze arcs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice associée à un graphe connexe G de sommets A, B, C, D et E, pris dans cet ordre, est M = (1 1 0 0 1 ; 1 0 1 0 0 ; 0 1 0 1 0 ; 0 0 1 1 0 ; 0 0 0 1 1). On donne M⁴ = (6 5 7 10 7 ; 4 6 3 7 5 ; 4 2 6 5 2 ; 2 4 4 6 1 ; 1 2 5 7 1). Combien de chaînes orientées de longueur 4 relient D à A, et laquelle en est une ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 chaînes, dont D-D-C-B-A"
+        },
+        {
+          "id": "b",
+          "text": "2 chaînes, dont D-E-A-B-A"
+        },
+        {
+          "id": "c",
+          "text": "2 chaînes, dont D-D-C-B-A"
+        },
+        {
+          "id": "d",
+          "text": "10 chaînes, dont D-E-A-B-A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit le coefficient de la ligne D et de la colonne A de M⁴ : 2. La chaîne D-D-C-B-A emprunte la boucle en D puis les arcs D vers C, C vers B et B vers A. Il n'y a pas d'arc de D vers E.",
+      "difficulty": 2
+    }
+  ]
+}
