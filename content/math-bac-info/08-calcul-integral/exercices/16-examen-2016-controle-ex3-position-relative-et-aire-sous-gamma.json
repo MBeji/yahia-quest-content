@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 3 ⭐⭐⭐ : réciproque, position relative et aire par u′/u",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "f(x) = eˣ − 1 est définie sur ℝ.\nQuelle est l'expression de sa réciproque f⁻¹(x), et sur quel intervalle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(x) + 1, sur ]0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "ln(x − 1), sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "ln(x + 1), sur [−1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "ln(x + 1), sur ]−1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(ℝ) = ]−1 ; +∞[, et y = eˣ − 1 donne eˣ = y + 1, soit x = ln(y + 1) ✓. Le domaine de f⁻¹ est l'image de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On compare f(x) = eˣ − 1 et g(x) = eˣ − 1 + 1/(eˣ + 1).\nQuelle affirmation sur leurs courbes est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C est au-dessus de Γ et leur écart tend vers 0 en +∞"
+        },
+        {
+          "id": "b",
+          "text": "Γ est au-dessus de C et leur écart tend vers 0 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "Γ est au-dessus de C et leur écart tend vers 1 en +∞"
+        },
+        {
+          "id": "d",
+          "text": "C et Γ se coupent une fois, au point d'abscisse 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) − g(x) = −1/(eˣ + 1) < 0 pour tout x, donc Γ, courbe de g, est au-dessus de C, courbe de f. Cet écart tend vers 0 quand x → +∞ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "g(x) = eˣ − 1 + 1/(eˣ + 1) est positive sur [0 ; 1] et s'écrit aussi g(x) = eˣ − eˣ/(eˣ + 1).\nQuelle est, en u.a, l'aire limitée par sa courbe, l'axe des abscisses et les droites x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e − 1 − ln(e + 1)"
+        },
+        {
+          "id": "b",
+          "text": "e − ln((e + 1)/2)"
+        },
+        {
+          "id": "c",
+          "text": "e − 1 − ln((e + 1)/2)"
+        },
+        {
+          "id": "d",
+          "text": "e − 1 + ln((e + 1)/2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "eˣ/(eˣ + 1) a la forme u′/u, de primitive ln(eˣ + 1). L'aire est [eˣ − ln(eˣ + 1)]₀¹ = (e − 1) − (ln(e + 1) − ln 2) ✓. La borne 0 donne ln 2 et non 0.",
+      "difficulty": 3
+    }
+  ]
+}
