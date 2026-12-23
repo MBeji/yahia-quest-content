@@ -11,7 +11,7 @@
 >   Fichier `201203P00.pdf` — **288 pages**. **Pages lues** : voir §6.
 >
 > **Transcrit le** : 2026-07-30 (C1–C5), **2026-12-23** (C6–C13). **Chapitrage re-grainé le** : 2026-07-30.
-> **Statut** : transcription fidèle à **profondeur de génération** des **13 chapitres** du §4 — chaque texte,
+> **Statut** : `partielle` au registre pour la seule plage hors scope ; transcription fidèle à **profondeur de génération** des **13 chapitres** du §4 — chaque texte,
 > chaque rubrique du جهاز البيداغوجي, encadrés et ورقات منهجيّة verbatim, bornes ✅/⛔. Non lu, à dessein : le
 > المحور الخامس des autres sections (tome 2, p.174–237, ⛔ hors scope). Le registre
 > `suivi/2eme-sec-lettres.json` est la source de vérité de la couverture.
