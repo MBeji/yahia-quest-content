@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 4 ⭐⭐⭐ : dérivabilité, équation et aire entre courbe et droite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "f(x) = x² − 2x·ln x pour x > 0 et f(0) = 0.\nQu'admet la courbe de f au point O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une demi-tangente verticale"
+        },
+        {
+          "id": "b",
+          "text": "une demi-tangente horizontale"
+        },
+        {
+          "id": "c",
+          "text": "une demi-tangente d'équation y = x"
+        },
+        {
+          "id": "d",
+          "text": "une asymptote verticale x = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = x − 2 ln x → +∞ quand x → 0⁺ : f n'est pas dérivable à droite en 0, et la demi-tangente est verticale ✓. f est continue en 0, il n'y a pas d'asymptote.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "h(x) = f(x) − x s'annule en un réel α > 1. On place le point B(α ; α).\nPourquoi B est-il sur la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(α) = 0 signifie f(α) = 0"
+        },
+        {
+          "id": "b",
+          "text": "B est sur la droite y = x, donc sur la courbe"
+        },
+        {
+          "id": "c",
+          "text": "h(α) = 0 signifie f(α) = α"
+        },
+        {
+          "id": "d",
+          "text": "α > 1 entraîne f(α) = α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h(α) = f(α) − α = 0 donne f(α) = α : le point (α ; f(α)) est B ✓. Être sur la droite y = x ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x² − 2x·ln x (x > 0), f(0) = 0, est continue, strictement croissante sur [0 ; +∞[ et tend vers +∞.\nQue peut-on dire de l'équation f(x) = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sa seule solution est x = 1"
+        },
+        {
+          "id": "b",
+          "text": "elle n'a aucune solution sur [0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "elle a deux solutions, dont x = 1"
+        },
+        {
+          "id": "d",
+          "text": "sa seule solution est x = e"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(1) = 1 − 0 = 1. Une fonction strictement croissante prend chaque valeur au plus une fois : 1 est l'unique solution ✓. f(e) = e² − 2e n'est pas égal à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "H(x) = x³/3 − x²·ln x est une primitive de h(x) = f(x) − x, et h < 0 sur ]1 ; α[.\nQuelle est l'aire, en u.a, entre la courbe de f et la droite y = x, de x = 1 à x = α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α³/3 − α²·ln α − 1/3"
+        },
+        {
+          "id": "b",
+          "text": "α²·ln α − α³/3"
+        },
+        {
+          "id": "c",
+          "text": "1/3 − α³/3 + α²·ln α"
+        },
+        {
+          "id": "d",
+          "text": "α³/3 − α²·ln α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h < 0, l'aire vaut H(1) − H(α) = 1/3 − α³/3 + α²·ln α ✓. H(1) = 1/3 n'est pas nul.",
+      "difficulty": 3
+    }
+  ]
+}

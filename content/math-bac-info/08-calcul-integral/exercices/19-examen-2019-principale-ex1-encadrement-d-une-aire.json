@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 1 ⭐⭐⭐ : inflexion, intégrale par parties et encadrement d'aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "f(x) = ln(1 + x²) sur [0 ; +∞[.\nQuelle branche infinie sa courbe admet-elle en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Branche parabolique de direction (Ox)"
+        },
+        {
+          "id": "b",
+          "text": "Branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote horizontale d'équation y = 0"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote oblique d'équation y = x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) → +∞ et f(x)/x → 0 : branche parabolique de direction l'axe des abscisses ✓. Il n'y a pas d'asymptote horizontale, puisque f n'a pas de limite finie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = ln(1 + x²) a pour dérivée seconde f″(x) = 2(1 − x²)/(1 + x²)².\nPourquoi le point A(1 ; ln 2) est-il un point d'inflexion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f″ s'annule en 1 sans changer de signe"
+        },
+        {
+          "id": "b",
+          "text": "la dérivée f′ s'annule en x = 1"
+        },
+        {
+          "id": "c",
+          "text": "f″ s'annule en 1 en changeant de signe"
+        },
+        {
+          "id": "d",
+          "text": "la fonction f change de signe en 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f″ a le signe de 1 − x² : positive avant 1, négative après ✓. Ici f′(x) = 2x/(1 + x²) vaut 1 en 1, elle ne s'annule pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On calcule I = ∫₀¹ ln(1 + x) dx par parties.\nQue vaut I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2 − 1/2"
+        },
+        {
+          "id": "b",
+          "text": "2 ln 2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "2 ln 2"
+        },
+        {
+          "id": "d",
+          "text": "ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u = ln(1 + x) et v = x + 1 : I = [(x + 1)ln(1 + x)]₀¹ − ∫₀¹ 1 dx = 2 ln 2 − 1 ✓. Oublier l'intégrale restante donne 2 ln 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; 1], la courbe de f(x) = ln(1 + x²) est au-dessus de sa tangente T : y = x − 1 + ln 2. S est l'aire entre elles sur [0 ; 1] ; T coupe les axes en E(0 ; ln 2 − 1) et K(1 − ln 2 ; 0).\nPourquoi S est-elle au moins égale à l'aire du triangle OKE ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce triangle est situé entièrement au-dessus de la courbe de f"
+        },
+        {
+          "id": "b",
+          "text": "ce triangle est inclus dans le domaine d'aire S"
+        },
+        {
+          "id": "c",
+          "text": "la droite T est en dessous de l'axe des abscisses sur [0 ; 1]"
+        },
+        {
+          "id": "d",
+          "text": "les deux domaines ont le même sommet A(1 ; ln 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour 0 ≤ x ≤ 1 − ln 2, on a x − 1 + ln 2 ≤ 0 ≤ f(x) : le triangle, entre T et l'axe, est inclus dans le domaine d'aire S ✓. T passe au-dessus de l'axe après K.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = ln(1 + x²) vérifie f(x) ≤ ln(1 + x) sur [0 ; 1], et T : y = x − 1 + ln 2 est sous sa courbe. S est l'aire entre la courbe et T sur [0 ; 1].\nQuel majorant de S obtient-on en remplaçant f(x) par ln(1 + x) dans l'intégrale qui donne S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2 − 1/2"
+        },
+        {
+          "id": "b",
+          "text": "2 ln 2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "ln 2 + 1/2"
+        },
+        {
+          "id": "d",
+          "text": "3 ln 2 − 3/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S = ∫₀¹ f − ∫₀¹ (x − 1 + ln 2) dx ≤ ∫₀¹ ln(1 + x) dx − (ln 2 − 1/2) = (2 ln 2 − 1) − ln 2 + 1/2 = ln 2 − 1/2 ✓. Un nombre plus grand majore aussi S, mais ce n'est pas celui que donne ce remplacement.",
+      "difficulty": 3
+    }
+  ]
+}
