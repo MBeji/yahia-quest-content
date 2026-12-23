@@ -40,7 +40,7 @@
         },
         {
           "id": "b",
-          "text": "le mélange où les volumes d'acide et de base versés sont égaux"
+          "text": "le mélange où le volume d'acide et le volume de base introduits sont égaux"
         },
         {
           "id": "c",
@@ -66,7 +66,7 @@
         },
         {
           "id": "b",
-          "text": "A₂H est fort, car la courbe (C′) part d'un pH supérieur à 13"
+          "text": "A₂H est fort, car la courbe de son dosage présente un saut de pH"
         },
         {
           "id": "c",
@@ -93,7 +93,7 @@
           "f"
         ]
       },
-      "explanation": "Le pH à l'équivalence renseigne sur la force de l'acide : 7 pour un acide fort (E′), supérieur à 7 pour un acide faible (E), dont la base conjuguée réagit avec l'eau. Le pH de départ de (C′) est celui de la soude et les volumes équivalents dépendent des concentrations : aucun ne renseigne sur la force.",
+      "explanation": "Le pH à l'équivalence renseigne sur la force de l'acide : 7 pour un acide fort (E′), supérieur à 7 pour un acide faible (E), dont la base conjuguée réagit avec l'eau. Un saut de pH existe aussi pour un acide faible et les volumes équivalents dépendent des concentrations : aucun ne renseigne sur la force.",
       "difficulty": 3
     },
     {
@@ -123,29 +123,14 @@
       "difficulty": 2
     },
     {
-      "prompt": "La courbe (C) est le dosage d'un acide par la soude, avec équivalence à 12 mL. On y lit pH ≈ 2,9 à 0 mL, 4,75 à 6 mL, 8,78 à 12 mL et 12,5 à 20 mL. Quel est le pKₐ du couple de cet acide ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "8,78 : pH lu à 12 mL",
-          "misconceptionTag": "phys.ab.pka-lu-equivalence"
-        },
-        {
-          "id": "b",
-          "text": "2,9 : pH lu à 0 mL"
-        },
-        {
-          "id": "c",
-          "text": "7,00 : pH de la neutralité à 25 °C"
-        },
-        {
-          "id": "d",
-          "text": "4,75 : pH lu à 6 mL"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La demi-équivalence est à V_E/2 = 6 mL : la moitié de l'acide est transformée, l'acide et sa base conjuguée sont en quantités égales, donc pH = pKₐ = 4,75.",
-      "difficulty": 2
+      "type": "numeric",
+      "prompt": "On dose 24 mL d'une solution d'acide faible à 0,10 mol·L⁻¹ par de la soude à 0,2 mol·L⁻¹ ; la courbe donne l'équivalence E (12 mL ; 8,78). Sans lire la demi-équivalence, retrouver le pKₐ du couple avec pH_E = ½(pKₑ + pKₐ + log C), C étant la concentration de la base conjuguée en E (pKₑ = 14). Répondre au centième.",
+      "answerKey": {
+        "value": 4.75,
+        "tolerance": 0.03
+      },
+      "explanation": "En E, la quantité de base conjuguée est 0,10 × 24·10⁻³ = 2,4·10⁻³ mol dans 36 mL : C = 6,7·10⁻² mol·L⁻¹. Alors pKₐ = 2 × 8,78 − 14 − log C = 17,56 − 14 + 1,18 ≈ 4,74, en accord avec la lecture à la demi-équivalence, 4,75.",
+      "difficulty": 3
     }
   ]
 }

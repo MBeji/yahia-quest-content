@@ -11,22 +11,22 @@
       "options": [
         {
           "id": "a",
-          "text": "pH₀ = 4,2, inférieur à 7, pH de l'eau pure"
-        },
-        {
-          "id": "b",
-          "text": "pH₀ = 3,4, supérieur à −log C_A = 2,0"
-        },
-        {
-          "id": "c",
           "text": "pH₀ = 3,4, inférieur à 7, pH de l'eau pure"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "pH₀ = 4,2, supérieur à −log C_A = 2,0"
+        },
+        {
+          "id": "c",
+          "text": "pH₀ = 4,2, inférieur à 7, pH de l'eau pure"
+        },
+        {
+          "id": "d",
+          "text": "pH₀ = 3,4, supérieur à −log C_A = 2,0"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "pH₀ est le pH avant tout ajout : point H, 3,4. Si l'acide était fort, on aurait [H₃O⁺] = C_A et pH = 2,0 ; comme 3,4 > 2,0, l'ionisation est partielle : acide faible.",
       "difficulty": 1
     },
@@ -35,22 +35,22 @@
       "options": [
         {
           "id": "a",
-          "text": "équivalence : M ; demi-équivalence : J"
-        },
-        {
-          "id": "b",
           "text": "équivalence : M ; demi-équivalence : K"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "équivalence : L ; demi-équivalence : J"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "équivalence : L ; demi-équivalence : K"
+        },
+        {
+          "id": "d",
+          "text": "équivalence : M ; demi-équivalence : J"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "explanation": "V_BE = C_A·V_A/C_B = 0,01 × 20/0,02 = 10 mL : point L. La demi-équivalence est à 5 mL, point J, où pH = pKₐ = 4,8.",
       "difficulty": 2
     },
@@ -59,49 +59,49 @@
       "options": [
         {
           "id": "a",
-          "text": "les OH⁻ restants sont négligeables devant les 4·10⁻⁵ mol versés : τ_f ≈ 1"
-        },
-        {
-          "id": "b",
-          "text": "τ_f = 4·10⁻⁵/2·10⁻⁴ = 0,20 : la réaction est limitée"
-        },
-        {
-          "id": "c",
           "text": "τ_f = 10^(−4,2)/0,01 ≈ 6·10⁻³ : la réaction est limitée"
         },
         {
+          "id": "b",
+          "text": "τ_f ≈ 1 : le pH est monté de 3,4 à 4,2 depuis le début"
+        },
+        {
+          "id": "c",
+          "text": "τ_f ≈ 1 : il ne reste presque rien des OH⁻ versés"
+        },
+        {
           "id": "d",
-          "text": "τ_f = 10^(−9,8)/0,02 ≈ 8·10⁻⁹ : la réaction est limitée"
+          "text": "τ_f = 4·10⁻⁵/2·10⁻⁴ = 0,20 : la réaction est limitée"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "OH⁻ est le réactif limitant : n = 0,02 × 2·10⁻³ = 4·10⁻⁵ mol. À pH 4,2, [OH⁻] = 10^(−9,8) mol·L⁻¹, soit environ 3,5·10⁻¹² mol dans 22 mL. Il n'en reste presque rien : τ_f ≈ 1, la réaction est totale.",
       "difficulty": 3
     },
     {
-      "prompt": "À l'équivalence du dosage de l'acide éthanoïque par la soude, à 25 °C, le mélange est basique. Quelle en est la raison ?",
+      "prompt": "On dose 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹. À l'équivalence, le pH vaut 8,3 (Kₑ = 10⁻¹⁴). Quelle est alors, à peu près, la concentration en molécules CH₃CO₂H, en mol·L⁻¹ ?",
       "options": [
         {
           "id": "a",
-          "text": "l'acide éthanoïque n'a réagi qu'en partie avec les ions OH⁻ versés"
+          "text": "2·10⁻⁶"
         },
         {
           "id": "b",
-          "text": "l'ion CH₃CO₂⁻ réagit avec l'eau : CH₃CO₂⁻ + H₂O ⇄ CH₃CO₂H + OH⁻"
+          "text": "5·10⁻⁹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
         },
         {
           "id": "c",
-          "text": "l'ion Na⁺ apporté par la soude rend à lui seul la solution basique",
-          "misconceptionTag": "phys.base.cation-responsable-basicite"
+          "text": "6,7·10⁻³"
         },
         {
           "id": "d",
-          "text": "il reste un excès de soude, qui n'a trouvé aucun acide à neutraliser"
+          "text": "zéro, la réaction de dosage étant totale"
         }
       ],
-      "correctOption": "b",
-      "explanation": "À l'équivalence, tout s'est transformé en éthanoate de sodium. Na⁺ est inerte ; CH₃CO₂⁻, base faible, réagit avec l'eau et forme des ions OH⁻ : le pH dépasse 7.",
-      "difficulty": 2
+      "correctOption": "a",
+      "explanation": "À l'équivalence, le mélange est une solution d'éthanoate de sodium. CH₃CO₂⁻, base faible, réagit avec l'eau : CH₃CO₂⁻ + H₂O ⇄ CH₃CO₂H + OH⁻, d'où son caractère basique. Il se forme autant de CH₃CO₂H que de OH⁻ : [CH₃CO₂H] ≈ [OH⁻] = 10^(8,3 − 14) ≈ 2·10⁻⁶ mol·L⁻¹.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -119,23 +119,23 @@
       "options": [
         {
           "id": "a",
-          "text": "10 mL ; 5,1 ; 8,6"
-        },
-        {
-          "id": "b",
-          "text": "40 mL ; 4,8 ; 8,1",
-          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
-        },
-        {
-          "id": "c",
           "text": "10 mL ; 4,8 ; 8,6"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "10 mL ; 4,8 ; 8,1"
+        },
+        {
+          "id": "c",
+          "text": "10 mL ; 5,1 ; 8,6"
+        },
+        {
+          "id": "d",
+          "text": "40 mL ; 4,8 ; 8,1",
+          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "explanation": "L'eau n'apporte aucune quantité d'acide : V_BE reste 10 mL. À la demi-équivalence, pH = pKₐ, inchangé (4,8). À l'équivalence, l'éthanoate est plus dilué : le pH_E baisse, à environ 8,1.",
       "difficulty": 2
     }
