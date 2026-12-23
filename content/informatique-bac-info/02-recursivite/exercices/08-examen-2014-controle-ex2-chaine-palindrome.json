@@ -1,0 +1,121 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Exercice 2 ⭐⭐⭐ : Fabriquer un palindrome",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nDans \"TOUTE\", combien de lettres différentes apparaissent un nombre impair de fois ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "T apparaît 2 fois (pair). O, U et E apparaissent 1 fois chacune. Il y a donc 3 lettres à effectif impair ✓. L'erreur typique est de compter T, qui apparaît deux fois.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nPour \"ABCAB\", quelle lettre se trouve forcément au centre d'un palindrome formé avec toutes ces lettres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A"
+        },
+        {
+          "id": "b",
+          "text": "B"
+        },
+        {
+          "id": "c",
+          "text": "C"
+        },
+        {
+          "id": "d",
+          "text": "aucune : la longueur est paire"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ABCAB contient A deux fois, B deux fois et C une fois. Les paires se placent de part et d'autre ; C, seule, occupe le centre : ABCBA ou BACAB ✓. La longueur vaut 5 : elle est impaire, il y a bien un centre.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nPour \"ZIAZA\", quelles chaînes le module peut-il afficher ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"AZIZA\""
+        },
+        {
+          "id": "b",
+          "text": "\"ZAZIA\""
+        },
+        {
+          "id": "c",
+          "text": "\"ZAIAZ\""
+        },
+        {
+          "id": "d",
+          "text": "\"IZAAZ\""
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La réponse doit garder les mêmes lettres que ZIAZA et se lire pareil dans les deux sens : AZIZA et ZAIAZ ✓. ZAZIA et IZAAZ ont les bonnes lettres mais, lues à l'envers, donnent une autre chaîne. Le sujet accepte toute transformation correcte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nOn calcule NbImp, le nombre de lettres qui apparaissent un nombre impair de fois. Quelle condition doit afficher « transformation impossible » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NbImp ≠ 0"
+        },
+        {
+          "id": "b",
+          "text": "NbImp = 1"
+        },
+        {
+          "id": "c",
+          "text": "NbImp > 1"
+        },
+        {
+          "id": "d",
+          "text": "NbImp > 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un palindrome accepte au plus une lettre seule, au centre : il est impossible dès que NbImp > 1 ✓. Avec NbImp ≠ 0, on refuse AAB, qui est pourtant transformable (ABA). Avec NbImp > 2, on accepte AB, qui ne l'est pas. NbImp = 1 refuse justement le cas permis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nLa fonction suivante reçoit une chaîne transformable :\nDEF FN Trans(ch : Chaîne) : Chaîne\nSi Long(ch) < 2 Alors Trans ← ch\nSinon\n    c ← ch[1] ; Efface(ch, 1, 1) ; p ← Pos(c, ch)\n    Si p ≠ 0 Alors Efface(ch, p, 1) ; Trans ← c + FN Trans(ch) + c\n    Sinon Trans ← …\n    FinSi\nFinSi\nLa lettre c n'a alors pas de paire. Quelle expression complète « Sinon Trans ← … » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FN Trans(ch)"
+        },
+        {
+          "id": "b",
+          "text": "c + FN Trans(ch)"
+        },
+        {
+          "id": "c",
+          "text": "c + FN Trans(ch) + c"
+        },
+        {
+          "id": "d",
+          "text": "FN Trans(ch + c)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On replace c à la fin et l'on continue : les autres lettres forment les paires, et c finit seule au centre, là où Long(ch) < 2 la rend ✓. Sans c, la lettre disparaît. c placée en tête casse la symétrie. Ajouter c des deux côtés la double.",
+      "difficulty": 3
+    }
+  ]
+}

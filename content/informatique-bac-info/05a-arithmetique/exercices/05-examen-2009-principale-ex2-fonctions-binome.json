@@ -1,0 +1,144 @@
+{
+  "title": "🏛️ Bac 2009 principale · Exercice 2 ⭐⭐⭐ : Deux fonctions inconnues et le binôme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "0) Fonction inconnu1 (x : Réel ; n : Entier) : Réel\n1) Si (n = 0) Alors inconnu1 ← 1\n   Sinon inconnu1 ← x * inconnu1 (x, n − 1)\n   Fin Si\n2) Fin inconnu1\n\n0) Fonction inconnu2 (n, p : Entier) : Entier\n1) Si (p = 0) ou (p = n) Alors inconnu2 ← 1\n   Sinon inconnu2 ← inconnu2 (n − 1, p) + inconnu2 (n − 1, p − 1)\n   Fin Si\n2) Fin inconnu2\n\nUne récurrence est d'ordre p quand un résultat dépend de p résultats précédents. Quel est l'ordre de chacune de ces deux fonctions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "inconnu1 : ordre 1 ; inconnu2 : ordre 1"
+        },
+        {
+          "id": "b",
+          "text": "inconnu1 : ordre 1 ; inconnu2 : ordre 2"
+        },
+        {
+          "id": "c",
+          "text": "inconnu1 : ordre 2 ; inconnu2 : ordre 1"
+        },
+        {
+          "id": "d",
+          "text": "inconnu1 : ordre 2 ; inconnu2 : ordre 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "inconnu1 (x, n) utilise un seul résultat précédent, inconnu1 (x, n − 1) : ordre 1. inconnu2 (n, p) additionne deux résultats précédents, inconnu2 (n − 1, p) et inconnu2 (n − 1, p − 1) : ordre 2 ✓. L'erreur typique est de compter les paramètres au lieu des résultats précédents utilisés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) Fonction inconnu1 (x : Réel ; n : Entier) : Réel\n1) Si (n = 0) Alors inconnu1 ← 1\n   Sinon inconnu1 ← x * inconnu1 (x, n − 1)\n   Fin Si\n2) Fin inconnu1\n\nExécuter à la main : quelle valeur rend inconnu1 (2, 3) ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "inconnu1 (2, 3) = 2 × inconnu1 (2, 2) = 2 × 2 × inconnu1 (2, 1) = 2 × 2 × 2 × inconnu1 (2, 0). Le cas n = 0 rend 1, donc le résultat est 8 ✓. L'erreur typique est de multiplier x par n et de répondre 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) Fonction inconnu2 (n, p : Entier) : Entier\n1) Si (p = 0) ou (p = n) Alors inconnu2 ← 1\n   Sinon inconnu2 ← inconnu2 (n − 1, p) + inconnu2 (n − 1, p − 1)\n   Fin Si\n2) Fin inconnu2\n\nExécuter à la main : quelle valeur rend inconnu2 (3, 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "inconnu2 (3, 2) = inconnu2 (2, 2) + inconnu2 (2, 1). Le premier terme vaut 1, car p = n. Le second vaut inconnu2 (1, 1) + inconnu2 (1, 0) = 1 + 1 = 2. Le total est 3 ✓. La valeur 2 oublie le terme inconnu2 (2, 2). La valeur 6 calcule A₃², le nombre d'arrangements, au lieu de dérouler la fonction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) Fonction inconnu1 (x : Réel ; n : Entier) : Réel\n1) Si (n = 0) Alors inconnu1 ← 1\n   Sinon inconnu1 ← x * inconnu1 (x, n − 1)\n   Fin Si\n2) Fin inconnu1\n\nQuel est le rôle de inconnu1 (x, n), pour n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le produit x × n"
+        },
+        {
+          "id": "b",
+          "text": "Calculer x à la puissance n"
+        },
+        {
+          "id": "c",
+          "text": "Calculer n à la puissance x"
+        },
+        {
+          "id": "d",
+          "text": "Calculer x à la puissance n − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque appel multiplie par x et retire 1 à n. On obtient n facteurs égaux à x, puis le 1 du cas n = 0 : le résultat est x à la puissance n ✓. Par exemple, inconnu1 (5, 2) = 5 × 5 × 1 = 25. L'erreur typique est de confondre multiplications répétées et produit x × n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) Fonction inconnu2 (n, p : Entier) : Entier\n1) Si (p = 0) ou (p = n) Alors inconnu2 ← 1\n   Sinon inconnu2 ← inconnu2 (n − 1, p) + inconnu2 (n − 1, p − 1)\n   Fin Si\n2) Fin inconnu2\n\nQuel est le rôle de inconnu2 (n, p), pour 0 ≤ p ≤ n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer Aₙᵖ, le nombre d'arrangements"
+        },
+        {
+          "id": "b",
+          "text": "Calculer Cₙᵖ, le nombre de combinaisons"
+        },
+        {
+          "id": "c",
+          "text": "Calculer n!, la factorielle de l'entier n"
+        },
+        {
+          "id": "d",
+          "text": "Calculer pⁿ, la puissance n de l'entier p"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les cas particuliers p = 0 et p = n rendent 1. Sinon, la fonction additionne les valeurs pour (n − 1, p) et (n − 1, p − 1) : c'est la relation récursive de Cₙᵖ ✓. Par exemple, inconnu2 (4, 1) rend 4. L'erreur typique est de confondre avec Aₙᵖ, qui vaut 12 pour n = 4 et p = 2, alors que la fonction rend 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut afficher le développement de (x + 1)ⁿ :\n(x + 1)ⁿ = Cₙ⁰ x⁰ + Cₙ¹ x¹ + … + Cₙⁿ xⁿ\nLa fonction Comb (n, k) rend Cₙᵏ. Le terme en xᵏ s'affiche sous la forme x^k, précédé de son coefficient et suivi d'un espace. Quelle boucle convient dans la procédure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour k de 1 à n Faire\n   Ecrire (Comb (n, k), \"x^\", k, \" \")\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "Pour k de 0 à n − 1 Faire\n   Ecrire (Comb (n, k), \"x^\", k, \" \")\nFin Pour"
+        },
+        {
+          "id": "c",
+          "text": "Pour k de 0 à n Faire\n   Ecrire (Comb (n, k), \"x^\", n, \" \")\nFin Pour"
+        },
+        {
+          "id": "d",
+          "text": "Pour k de 0 à n Faire\n   Ecrire (Comb (n, k), \"x^\", k, \" \")\nFin Pour"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le développement a n + 1 termes, de k = 0 à k = n, et le terme numéro k porte x^k ✓. Commencer à 1 perd le terme en x⁰. S'arrêter à n − 1 perd le terme en xⁿ. Écrire x^n donne le même exposant à tous les termes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut afficher le développement de (x + 1)ⁿ :\n(x + 1)ⁿ = Cₙ⁰ x⁰ + Cₙ¹ x¹ + … + Cₙⁿ xⁿ\nQuel coefficient est affiché devant x^4 quand n = 6 ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "Le coefficient de x⁴ est C₆⁴ = 6! / (4! × 2!) = 720 / (24 × 2) = 15 ✓. L'erreur typique est de calculer l'arrangement A₆⁴ = 360, sans diviser par 4!.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 1 ⭐⭐ : Un enregistrement Temps",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nT1 et T2 sont deux variables de ce type. Quelle instruction recopie le contenu de T1 dans T2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T1 ← T2"
+        },
+        {
+          "id": "b",
+          "text": "T2 ← T1"
+        },
+        {
+          "id": "c",
+          "text": "T2 ← T1.Heures"
+        },
+        {
+          "id": "d",
+          "text": "T2.Heures ← T1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux variables du même type enregistrement s'affectent en une fois : T2 ← T1 recopie les trois champs ✓. Le membre de gauche reçoit la valeur : T1 ← T2 fait la copie dans le mauvais sens. T1.Heures est un entier, pas un enregistrement complet, et T2.Heures ne peut pas recevoir une fiche entière.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nOn déclare chaque champ par un type intervalle. Quelle déclaration respecte les bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heures : 0..23 ; Minutes : 0..59 ; Secondes : 0..59"
+        },
+        {
+          "id": "b",
+          "text": "Heures : 0..24 ; Minutes : 0..60 ; Secondes : 0..60"
+        },
+        {
+          "id": "c",
+          "text": "Heures : 1..23 ; Minutes : 1..59 ; Secondes : 1..59"
+        },
+        {
+          "id": "d",
+          "text": "Heures : 0..59 ; Minutes : 0..23 ; Secondes : 0..59"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les bornes sont incluses : Heures : 0..23, Minutes : 0..59, Secondes : 0..59 ✓. Aller jusqu'à 24 ou 60 ajoute une valeur interdite. Commencer à 1 supprime la valeur 0, qui est permise. La dernière erreur classique est d'échanger les bornes des heures et des minutes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le champ T1.Heures, entier, doit être saisi entre 0 et 23 (bornes comprises). Quelle saisie contrôlée convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures < 0) Ou (T1.Heures > 23)"
+        },
+        {
+          "id": "b",
+          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures ≥ 0) Ou (T1.Heures ≤ 23)"
+        },
+        {
+          "id": "c",
+          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures > 0) Et (T1.Heures < 23)"
+        },
+        {
+          "id": "d",
+          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures ≥ 0) Et (T1.Heures ≤ 23)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On répète tant que la valeur est mauvaise : on s'arrête quand elle est à la fois ≥ 0 et ≤ 23 ✓. Avec Ou, toute valeur vérifie au moins un des deux tests : rien n'est contrôlé. Avec < 0 Ou > 23, la boucle s'arrête sur une valeur interdite. Avec des inégalités strictes, on refuse 0 et 23.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On saisit le champ T1.Minutes : Répéter Lire(T1.Minutes) Jusqu'à (T1.Minutes dans [0..59]).\nL'utilisateur tape, dans l'ordre : 75, 60, −3, 59, 0. Combien de valeurs sont lues avant la sortie de la boucle ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "75 est refusé (plus de 59), puis 60 (la borne est 59), puis −3 (négatif). La valeur 59 est dans l'intervalle : la boucle s'arrête. Cela fait 4 lectures ✓, et 0 n'est jamais lu. L'erreur classique est d'accepter 60.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nT2 est une variable Temps. Parmi ces écritures, lesquelles affichent correctement ses trois valeurs ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire(T2.Heures, ':', T2.Minutes, ':', T2.Secondes)"
+        },
+        {
+          "id": "b",
+          "text": "Ecrire(Temps.Heures, ':', Temps.Minutes, ':', Temps.Secondes)"
+        },
+        {
+          "id": "c",
+          "text": "Avec T2 Faire Ecrire(Heures, ':', Minutes, ':', Secondes) Fin Avec"
+        },
+        {
+          "id": "d",
+          "text": "Ecrire(T2)"
+        },
+        {
+          "id": "e",
+          "text": "Ecrire(Heures, ':', Minutes, ':', Secondes)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Un champ s'écrit par variable.champ, ou par son nom seul à l'intérieur de Avec T2 Faire ✓. Temps est le nom du type, pas d'une variable. Une fiche ne s'affiche pas en bloc : on affiche champ par champ. Sans Avec, le nom Heures seul ne désigne aucune variable.",
+      "difficulty": 2
+    }
+  ]
+}

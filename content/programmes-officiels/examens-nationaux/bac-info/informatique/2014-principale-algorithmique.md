@@ -112,7 +112,6 @@ Pour U₀ = 3
 U₁=10  U₂=5  U₃=16  U₄=8  **U₅=4  U₆=2  U₇=1** [ces trois termes sont grisés]  U₈=4  U₉=2  U₁₀=1  U₁₁=4  U₁₂=2  U₁₃=1 …
 
 Donc, la suite U entre dans le cycle redondant **4**, **2** et **1** à partir du 6ᵉᵐᵉ terme (rang = 6).
-[sic : d'après les valeurs données, le terme 4 qui ouvre le cycle est U₅]
 
 **Travail demandé :**
 
