@@ -1,0 +1,67 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Remplissage de flacons ⭐⭐⭐ : torsion d'un manchon creux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Unité de remplissage de flacons : le manchon (23), de section circulaire creuse supposée constante avec D = 2d, travaille en torsion simple sous le couple Ct = 121,5 N·m. Reg = 180 N/mm² ; coefficient de sécurité s = 2.\nQuel est le module de torsion minimal (I₀/v)min que la section doit offrir pour résister, en mm³ ?\n<svg viewBox=\"0 0 170 140\"><title>Section creuse du manchon : couronne de diamètre extérieur D et intérieur d, avec D égal à 2d</title><circle cx=\"85\" cy=\"65\" r=\"52\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"65\" r=\"26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"33\" y1=\"65\" x2=\"33\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"137\" y1=\"65\" x2=\"137\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"122\" x2=\"137\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"33,122 41.0,126.0 41.0,118.0\" fill=\"#0f172a\"/><polygon points=\"137,122 129.0,118.0 129.0,126.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"136\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"59\" y1=\"65\" x2=\"111\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"59,65 67.0,69.0 67.0,61.0\" fill=\"#0f172a\"/><polygon points=\"111,65 103.0,61.0 103.0,69.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"58\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>",
+      "answerKey": {
+        "value": 1350,
+        "tolerance": 5,
+        "unit": "mm³"
+      },
+      "explanation": "Rpg = Reg / s = 180 / 2 = 90 N/mm². La condition Ct / (I₀/v) ≤ Rpg donne (I₀/v)min = 121 500 / 90 = 1 350 mm³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de remplissage de flacons : le manchon (23), de section circulaire creuse supposée constante avec D = 2d, travaille en torsion simple sous le couple Ct = 121,5 N·m. Reg = 180 N/mm² ; coefficient de sécurité s = 2.\nOn donne I₀ = π × (D⁴ − d⁴) / 32 et v = D / 2.\nQuelle expression du module de torsion I₀/v obtient-on en fonction du seul diamètre intérieur d ?\n<svg viewBox=\"0 0 170 140\"><title>Section creuse du manchon : couronne de diamètre extérieur D et intérieur d, avec D égal à 2d</title><circle cx=\"85\" cy=\"65\" r=\"52\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"65\" r=\"26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"33\" y1=\"65\" x2=\"33\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"137\" y1=\"65\" x2=\"137\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"122\" x2=\"137\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"33,122 41.0,126.0 41.0,118.0\" fill=\"#0f172a\"/><polygon points=\"137,122 129.0,118.0 129.0,126.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"136\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"59\" y1=\"65\" x2=\"111\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"59,65 67.0,69.0 67.0,61.0\" fill=\"#0f172a\"/><polygon points=\"111,65 103.0,61.0 103.0,69.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"58\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "π × d³ / 32"
+        },
+        {
+          "id": "b",
+          "text": "15π × d³ / 16"
+        },
+        {
+          "id": "c",
+          "text": "π × d³ / 16"
+        },
+        {
+          "id": "d",
+          "text": "15π × d³ / 32"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D⁴ − d⁴ = (2d)⁴ − d⁴ = 15 d⁴, et v = D / 2 = d. Donc I₀/v = π × 15 d⁴ / (32 × d) = 15π × d³ / 32. Ne pas confondre (2d)⁴ − d⁴ avec (2d − d)⁴.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de remplissage de flacons : le manchon (23), de section circulaire creuse supposée constante avec D = 2d, travaille en torsion simple sous le couple Ct = 121,5 N·m. Reg = 180 N/mm² ; coefficient de sécurité s = 2.\nOn donne I₀ = π × (D⁴ − d⁴) / 32 et v = D / 2.\nQuel diamètre intérieur minimal d le manchon doit-il avoir pour respecter la condition de résistance, en mm, arrondi au centième par excès ?\n<svg viewBox=\"0 0 170 140\"><title>Section creuse du manchon : couronne de diamètre extérieur D et intérieur d, avec D égal à 2d</title><circle cx=\"85\" cy=\"65\" r=\"52\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"65\" r=\"26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"33\" y1=\"65\" x2=\"33\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"137\" y1=\"65\" x2=\"137\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"122\" x2=\"137\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"33,122 41.0,126.0 41.0,118.0\" fill=\"#0f172a\"/><polygon points=\"137,122 129.0,118.0 129.0,126.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"136\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"59\" y1=\"65\" x2=\"111\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"59,65 67.0,69.0 67.0,61.0\" fill=\"#0f172a\"/><polygon points=\"111,65 103.0,61.0 103.0,69.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"58\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>",
+      "answerKey": {
+        "value": 9.72,
+        "tolerance": 0.03,
+        "unit": "mm"
+      },
+      "explanation": "(I₀/v)min = 121 500 / 90 mm³ et I₀/v = 15π × d³ / 32. D'où d³ ≥ 32 × (121 500 / 90) / (15π) ≈ 916,7 mm³ et d ≥ 9,72 mm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de remplissage de flacons : le manchon (23), de section circulaire creuse supposée constante avec D = 2d, travaille en torsion simple sous le couple Ct = 121,5 N·m. Reg = 180 N/mm² ; coefficient de sécurité s = 2.\nUn arbre PLEIN de même diamètre extérieur D a pour module de torsion π × D³ / 16. On donne I₀ = π × (D⁴ − d⁴) / 32 et v = D / 2.\nQuel pourcentage du module de torsion de cet arbre plein le manchon conserve-t-il, arrondi au centième ?\n<svg viewBox=\"0 0 170 140\"><title>Section creuse du manchon : couronne de diamètre extérieur D et intérieur d, avec D égal à 2d</title><circle cx=\"85\" cy=\"65\" r=\"52\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"65\" r=\"26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"33\" y1=\"65\" x2=\"33\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"137\" y1=\"65\" x2=\"137\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"122\" x2=\"137\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"33,122 41.0,126.0 41.0,118.0\" fill=\"#0f172a\"/><polygon points=\"137,122 129.0,118.0 129.0,126.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"136\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"59\" y1=\"65\" x2=\"111\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"59,65 67.0,69.0 67.0,61.0\" fill=\"#0f172a\"/><polygon points=\"111,65 103.0,61.0 103.0,69.0\" fill=\"#0f172a\"/><text x=\"85\" y=\"58\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>",
+      "answerKey": {
+        "value": 93.75,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "Pour le manchon : I₀/v = π × (D⁴ − (D/2)⁴) / (16 × D) = (π × D³ / 16) × (1 − 1/16). Il conserve 15/16, soit 93,75 %, alors que sa section ne vaut que 75 % de la section pleine : la matière proche de l'axe travaille peu.",
+      "difficulty": 3
+    }
+  ]
+}

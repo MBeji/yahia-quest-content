@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Remplissage de flacons ⭐⭐⭐ : chaîne de la vis d'alimentation et temps de remplissage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Unité de remplissage de flacons, entraînement de la vis d'alimentation.\nNomenclature (extrait) : (01) moteur ; (02) arbre moteur ; (05), (07) plateaux et (06) pièces intercalées ; (10) arbre d'entrée ; (16) couronne dentée ; (20) arbre de sortie ; (22) goupilles ; (23) manchon ; (25) vis d'alimentation ; (33) roue dentée ; (37) pignon arbré.\nF.A.S.T. de « alimenter la chambre de dosage en produit » : associe chaque fonction technique à son processeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Transformer l'énergie électrique en rotation"
+        },
+        {
+          "id": "l2",
+          "text": "Transmettre la rotation de l'arbre (02) à l'arbre (10)"
+        },
+        {
+          "id": "l3",
+          "text": "Transmettre la rotation de l'arbre (20) à la vis (25)"
+        },
+        {
+          "id": "l4",
+          "text": "Transférer le produit de la trémie à la chambre"
+        },
+        {
+          "id": "r1",
+          "text": "Vis d'alimentation (25)"
+        },
+        {
+          "id": "r2",
+          "text": "Moteur (01)"
+        },
+        {
+          "id": "r3",
+          "text": "Accouplement rigide : manchon (23) et goupilles (22)"
+        },
+        {
+          "id": "r4",
+          "text": "Accouplement élastique : (05), (06), (07)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le moteur convertit l'énergie. L'accouplement élastique relie l'arbre moteur à l'arbre d'entrée. Le manchon goupillé lie l'arbre de sortie à la vis, et la vis d'Archimède déplace le produit.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de remplissage de flacons, entraînement de la vis d'alimentation.\nRéducteur : le pignon de (10), Z10 = 18, mène la roue (33), Z33 = 84 ; le pignon (37), Z37 = 14, solidaire de (33), mène la couronne (16), Z16 = 40, par contact intérieur.\nCalcule le rapport global rg = N vis / N moteur, arrondi au millième.\n<svg viewBox=\"0 0 220 190\"><title>Vue de face : pignon 10 et roue 33 en contact extérieur ; pignon 37, coaxial à 33, en contact intérieur avec la couronne 16</title><circle cx=\"116.5\" cy=\"100\" r=\"63\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"100\" r=\"13.5\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"14\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"34\" y=\"78\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10)</text><text x=\"116.5\" y=\"52\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(33)</text><text x=\"90.5\" y=\"126\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(37)</text><text x=\"198.5\" y=\"70\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(16)</text></svg>",
+      "answerKey": {
+        "value": 0.075,
+        "tolerance": 0.0005
+      },
+      "explanation": "rg = (Z10 / Z33) × (Z37 / Z16) = (18/84) × (14/40) = 0,075.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Unité de remplissage de flacons, entraînement de la vis d'alimentation.\nRéducteur : le pignon de (10), Z10 = 18, mène la roue (33), Z33 = 84 ; le pignon (37), Z37 = 14, solidaire de (33), mène la couronne (16), Z16 = 40, par contact intérieur.\nOn veut remplir la chambre de dosage plus vite, la vis (25) faisant toujours le même nombre de tours. On change UNE seule donnée à la fois. Quels changements raccourcissent le remplissage ?\n<svg viewBox=\"0 0 220 190\"><title>Vue de face : pignon 10 et roue 33 en contact extérieur ; pignon 37, coaxial à 33, en contact intérieur avec la couronne 16</title><circle cx=\"116.5\" cy=\"100\" r=\"63\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"100\" r=\"13.5\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"14\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"34\" y=\"78\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10)</text><text x=\"116.5\" y=\"52\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(33)</text><text x=\"90.5\" y=\"126\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(37)</text><text x=\"198.5\" y=\"70\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(16)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un pignon (10) de plus de 18 dents"
+        },
+        {
+          "id": "b",
+          "text": "Une roue (33) de plus de 84 dents"
+        },
+        {
+          "id": "c",
+          "text": "Un pignon (37) de plus de 14 dents"
+        },
+        {
+          "id": "d",
+          "text": "Une couronne (16) de plus de 40 dents"
+        },
+        {
+          "id": "e",
+          "text": "Un moteur tournant à plus de 950 tr/min"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "N vis = N moteur × (Z10 / Z33) × (Z37 / Z16). Le remplissage est plus court si la vis tourne plus vite : moteur plus rapide ou pignons menants (10) et (37) plus grands. Agrandir une roue menée, (33) ou (16), la ralentit.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de remplissage de flacons, entraînement de la vis d'alimentation.\nRéducteur : le pignon de (10), Z10 = 18, mène la roue (33), Z33 = 84 ; le pignon (37), Z37 = 14, solidaire de (33), mène la couronne (16), Z16 = 40, par contact intérieur.\nLe moteur tourne à 950 tr/min et la vis (25) doit faire 15 tours pour remplir la chambre de dosage. Combien de temps dure le remplissage, en secondes, arrondi au dixième ?\n<svg viewBox=\"0 0 220 190\"><title>Vue de face : pignon 10 et roue 33 en contact extérieur ; pignon 37, coaxial à 33, en contact intérieur avec la couronne 16</title><circle cx=\"116.5\" cy=\"100\" r=\"63\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"100\" r=\"13.5\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"14\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"116.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"142.5\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"34\" y=\"78\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10)</text><text x=\"116.5\" y=\"52\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(33)</text><text x=\"90.5\" y=\"126\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(37)</text><text x=\"198.5\" y=\"70\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(16)</text></svg>",
+      "answerKey": {
+        "value": 12.6,
+        "tolerance": 0.15,
+        "unit": "s"
+      },
+      "explanation": "Le moteur fait 15 × (84 × 40) / (18 × 14) tours à 950 tr/min. En divisant ce nombre de tours par 950 puis en multipliant par 60, on trouve environ 12,6 s.",
+      "difficulty": 3
+    }
+  ]
+}
