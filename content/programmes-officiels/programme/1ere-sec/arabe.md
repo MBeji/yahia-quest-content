@@ -1056,8 +1056,7 @@ Page-divider pleine page (rendue **correctement**, pas de miroir) :
   grandes civilisations s'y installent.
 - **Mutation sociale** : un large développement se produit dans la vie du Hedjaz. Ses fils —
   surtout قريش — deviennent « سادةَ العالم ». Ils frottent fortement aux peuples étrangers
-  asservis, qu'ils ramènent avec eux à مكّة et المدينة, lesquelles se transforment de fond en
-  comble. Les deux grandes cités ne le cèdent en rien aux villes de بحر الرّوم, s'immergeant dans
+  asservis, qu'ils ramènent avec eux à مكّة et المدينة « لينهضوا بهما في جميع جوانب الحياة ». Les deux grandes cités ne le cèdent en rien aux villes de بحر الرّوم, s'immergeant dans
   les civilisations étrangères. Le transfert du **califat à دمشق** à l'époque **الأمويّ** leur a
   laissé le loisir de s'y adonner. Un écart profond sépare les **الصّحابة** de leurs fils : les
   premiers ont vécu à l'époque جاهليّة et dans la rudesse de la vie ; leurs fils vivent un âge
@@ -1095,17 +1094,17 @@ en pleine page. **Titre imprimé sous la carte** :
 
 **Source imprimée sous la légende** (typographie très fine — lecture partielle) :
 
-> رجيس بلاشير
-> من كتاب تاريخ الأدب العربي ج 2 . ص 248 **[?]**
-> نقله إلى العربيّة د. إبراهيم الكيلاني **[?]**
-> نشر الدار التونسيّة للنشر . المؤسّسة الوطنيّة للكتاب . تونس . الجزائر **[?]**
+> رجيس بلاشير .
+> من كتاب تاريخ الأدب العربي ج 2 . ص 248
+> 1960 **[?]** . نقله إلى العربيّة د . إبراهيم الكيلاني
+> نشر الدار التونسيّة للنشر . المؤسّسة الوطنيّة للكتاب . تونس . الجزائر . 1986 **[?]**
 
-> ⚠ **Figure non rendue intégralement.** Les toponymes lisibles à 150 DPI : فارس، نجد، الحجاز،
-> تهامة **[?]**، حضرموت، اليمن، المحيط الهندي، البحر الأبيض المتوسّط، دمشق، حمص، الكوفة، البصرة،
-> تبوك، خيبر، المدينة، مكّة، الطائف، نجران، مأرب، صنعاء، جدّة، العقبة **[?]**. Les **noms de
-> tribus dans les rectangles** et les **dates de la source** sont **sous le seuil de lisibilité**
-> du rendu et ne sont **pas** transcrits — je ne les devine pas. À recadrer à haute résolution si
-> le contenu de cette carte doit être exploité.
+> **Contenu relu à 330 DPI.** Régions et mers : فارس، نجد، تهامة، حضرموت، اليمن، البحرين، عُمان،
+> الدّهناء، الرّبع الخالي، وادي القرى، المحيط الهندي، البحر الأبيض المتوسّط، البحر الأحمر ; fleuves : دجلة،
+> الفرات. Villes : دمشق، حمص، حلب، الموصل، بغداد، الكوفة، البصرة، القدس، غزّة، العقبة، تبوك، خيبر،
+> المدينة (يثرب)، مكّة، نجران، مأرب، صنعاء. Tribus (rectangles) lisibles : كلب، تغلب، شيبان، بكر،
+> عبد قيس، الأوس، الخزرج، قريش، هذيل، أسد، عبس، ذبيان، سليم، حجر، حنيفة، تميم. ⚠ Deux ou trois autres
+> rectangles restent illisibles ; ne rien tirer de cette carte au-delà de cette liste.
 
 ##### 8.3 p.16 — النص 2 : « أسباب حياة اللّهو في الحجاز » — طه حسين
 
@@ -1123,7 +1122,7 @@ en pleine page. **Titre imprimé sous la carte** :
 
 **Iconographie** : portrait (dessin au crayon) de طه حسين, aux lunettes noires — non légendé.
 
-**محاور الاهتمام**, **verbatim** :
+**محورا الاهتمام**, **verbatim** :
 
 > 1- التغيير الطارئ على مركز الحجاز السياسيّ .
 > 2- أسباب إسراف الحجازيّين في اللّهو .
@@ -1190,8 +1189,8 @@ domaine public ; le résumé reste néanmoins la règle de la fiche.)
   de la nature — le شعر par الألفاظ والمعاني, la موسيقى par الأنغام والألحان — « وكلاهما في الأصل
   شيء واحد ».
 - **Poésie ≠ versification (الفرق بين الشعر والنظم)** : c'est là la définition du شعر
-  « في حقيقته » ; mais **علماء العروض** chez les Arabes veulent dire par شعر « الكلامَ الموزونَ
-  المُقفَّى » — et cela, dit le texte, « هو تعريف للنظم لا للشعر … وبينهما فرقٌ كبيرٌ ». Un homme
+  « في حقيقته » ; mais **علماء العروض** chez les Arabes veulent dire par شعر « الكلامَ المُقفَّى
+  الموزونَ » — et cela, dit le texte, « هو تعريف للنظم لا للشعر … وبينهما فرقٌ كبيرٌ ». Un homme
   peut être **شاعرا** sans bien maîtriser النظم, et être **ناظما** sans qu'il y ait de شعر dans ses
   vers. Le mètre et la rime ajoutent au شعر « طلاوة ووقعا في النفس » : « فالنظم هو القالب الذي
   يُسبكُ فيه الشعر ، ويجوز سبكُهُ في النثر . »
@@ -1202,7 +1201,7 @@ domaine public ; le résumé reste néanmoins la règle de la fiche.)
 - **Conclusion** : définir le شعر et lui donner « حدودا جامعة مانعة » comme on définit الصرف أو
   النحو أو الفَلَك est « من أصعب الأمور ». Le critère proposé est **expérientiel** : si tu lis un
   propos où il y a خيال شعريّ, tu y reconnais الشاعريّة, tu ressens « بلذّة ذلك التعرّف » et tu es
-  transporté (وطرِبْتُ له) ; coulé dans un moule poétique, il gagne « رونقا وطلاوة » ; chanté sur des
+  transporté (وطرِبْتَ له) ; coulé dans un moule poétique, il gagne « رونقا وطلاوة » ; chanté sur des
   mélodies, l'émotion redouble. Donc **le mètre ajoute au شعر une saveur relevant du التوقيع
   الموسيقيّ dans الألفاظ والحركات, non du sens** (« لا من قبيل المعنى »).
 
@@ -1255,7 +1254,7 @@ Légende imprimée verticalement dans la marge droite, **verbatim** :
 **ركن « التمهيد »** (encadré orange, onglet vertical **تمهيد**), **verbatim** :
 
 > يعرّف البعض الحبّ بأنّه اتّصال بين أجزاء النفوس المقسومة في العالم العلويّ ويعرّفه البعض الآخر
-> بأنّه اتّصال بين الأرواح التي تُشبْه الأكر المقسومة فيظلّ كلّ نصف يبحث عن النصف الّذي يشاكله إذ
+> بأنّه اتّصال بين الأرواح الّتي تُشْبِه الأكر المقسومة فيظلّ كلّ نصف يبحث عن النصف الّذي يشاكله إذ
 > الشّكل دأبا يستدعي شكله والمِثْلُ إلى مِثْله ساكن ويستشهد على ذلك بقوله تعالى :
 > « هُوَ الّذي خَلَقَكُمْ مِنْ نَفْسٍ واحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إلَيْهَا » ( الأعراف 189 ) .
 
@@ -1265,13 +1264,21 @@ Légende imprimée, **verbatim** : > تعلَّقَ رُوحي رُوحَهَا 
 **Le poème** : **10 vers numérotés 1 → 10**, disposés en deux colonnes (صدر à droite, عجز à gauche).
 Mètre : **البحر الطويل** (donné par la ومضة عروضيّة de la p.22).
 
-_(جميل بن معمر, † 701 — domaine public. Citation tenue sobre : matlaʿ + vers-titre.)_
+_(جميل بن معمر, † 701 — domaine public. Poème transcrit en entier à la relecture R-7, sur l'image à 330 DPI ; le vers 10 est la source du titre.)_
 
-- **Vers 1** : أبَى القلبُ إلاّ حبَّ بثْنَةَ لَمْ يـرُدِ *** سـواهَا ، وحـبُّ القَلْبِ بثنَـةَ لا يُجْـدي
-- **Vers 10** (source du titre) : أفِي النّاسِ أمثالي أحبُّوا ، فحالهُـم *** كـحالي : أمْ أحببتُ مِنْ بينهِم وحْدي؟
+> 1 أَبَى القلبُ إلاّ حُبَّ بَثْنَةَ لَمْ يُرِد \*\*\* سِوَاهَا ، وَحُبُّ الْقَلْبِ بَثْنَةَ لاَ يُجْدِي
+> 2 تَعلَّقَ رُوحِي رُوحَهَا قَبْل خَلْقِنا \*\*\* ومِنْ بَعْدِ مَا كُنَّا نِطَافًا وَفِي الْمَهْدِ
+> 3 فَزَادَ كَمَا زِدْنَا فَأَصْبَحَ نَامِيًا \*\*\* وَلَيْسَ إِذَا مُتْنَا بِمُنتقَضِ العَهْدِ
+> 4 ولكنّهُ بَاقٍ على كُلِّ حالةٍ \*\*\* وزائرُنا في ظُلْمَةِ القَبْرِ واللَّحْدِ
+> 5 لَقَدْ لاَمَنِي فِيهَا أخٌ ذو قَرَابَةٍ \*\*\* حبيبٌ إليه في ملامَتِه رُشْدِي
+> 6 وَقَالَ : أَفِقْ ، حَتَّى متَى أَنْتَ هَائِم \*\*\* بِبَثْنَةَ ، فيها قدْ تُعيد وقدْ تُبْدي ؟
+> 7 فقلتُ لهُ : فيها قَضَى اللّه ما تَرَى \*\*\* عَلَيَّ ، وهَل في ما قَضَى اللّهُ مِنْ ردِّ ؟
+> 8 لَقَدْ لجَّ ميثاقٌ مِنَ اللّه بَيْنَنَا \*\*\* وَلَيْسَ لِمَنْ لَمْ يُوفِ للّهِ مِن عَهْدِ
+> 9 فَما زَادَهَا الواشُون إلاّ كرامةً \*\*\* عليَّ ، وما زالت مَوَدّتُها عِندي
+> 10 أفِي النّاسِ أمثالي أحبُّوا ، فحالهُم \*\*\* كحالِيَ : أمْ أحببتُ مِنْ بينهِم وَحْدي ؟
 
 **Contenu** : le cœur n'a voulu que بثنة ; les deux âmes se sont liées **avant même la création**
-(vers 2 : تعلَّقَ رُوحي رُوحَهَا قَبْلَ خَلْقِنـا) ; l'amour a grandi avec eux et durera au-delà de
+(vers 2) ; l'amour a grandi avec eux et durera au-delà de
 la mort (وزائرُنا في ظُلْمةِ القَبرِ واللَّحْد) ; un parent (أخٌ ذو قرابة) le blâme et l'exhorte à
 en finir, le poète répond que c'est **قضاء الله** et invoque un **ميثاق من الله** entre eux ; les
 **واشون** n'ont fait qu'accroître son attachement. Le vers final pose la question du titre :
@@ -1281,8 +1288,8 @@ son amour est-il comme celui des autres, ou aime-t-il seul de son espèce ?
 
 | #   | Mot glosé (surligné dans le texte)         | Glose   |
 | --- | ------------------------------------------ | ------- |
-| 1   | مُنتقَض (وليس إذا مُتنا بمُنتقَضٍ العهْدِ) | منحلَّ  |
-| 2   | لجَّ (لَقَدْ لجَّ ميثاقٌ من اللّه بيْنَنا) | أُبْرِم |
+| 1   | بِمُنتقَضِ (v.3)                           | منحلّ   |
+| 2   | لجَّ (v.8)                                 | أُبْرِمَ |
 
 **Référence imprimée**, **verbatim** :
 
@@ -1326,7 +1333,7 @@ _(Concordance vérifiée avec le فهرس الومضات p.10, qui annonce pour 
 
 **ومضة عروضيّة — البحر الطويل** — scansion du **vers 2** :
 
-| تعلَّـ | ـقَ رُوحي رو | رُ حَها قبـ | ـلَ خَلْقِنا | ومن بعـ | ـد ما كنّا | نطافا | وفي المهد |
+| تعلّـ | ـق روحي رو | حها قبـ | ـل خلقنا | ومن بعـ | ـد ما كنّا | نطافا | وفي المهد |
 | ------ | ------------ | ----------- | ------------ | ------- | ---------- | ----- | --------- |
 | فعولُ  | مفاعيلن      | فعولن       | مفاعلن       | فعولن   | مفاعيلن    | فعولن | مفاعيلن   |
 
@@ -1342,9 +1349,9 @@ _(Concordance vérifiée avec le فهرس الومضات p.10, qui annonce pour 
 
 **ومضة بلاغيّة — الاستعارة**, **verbatim** :
 
-> « . . . وزائرنا في ظلمة القبر واللَحد »
+> « . . . زائرنا في ظلمة القبر واللّحد »
 > يتعلّق الكلام بالحبّ الّذي يشدّ الشّاعر إلى حبيبته . والحبّ ليس ذاتا ماديّة تقوم بفعل الزيارة ،
-> لذلك نقول إنّ الشّاعر تخيّل للحبّ هيئة أضفى عليها صفة الإنسان ، وهذا يُسَمَّى استعارة .
+> لذلك نقول إنّ الشّاعر تخيّل للحبّ هيئة أضفى بها عليه صفة الإنسان ، وهذا يُسَمَّى استعارة .
 > – ابحث في النصّ عن استعارات أخرى .
 
 **Encadré « فائدة »** (orange) — **encadré de règle, verbatim** :
@@ -1383,7 +1390,7 @@ Présentée sur un fond de **parchemin**. **Verbatim** :
 **وظيفة التفسير :**
 
 > مثال ذلك قول عمر بن أبي ربيعة لتقريب الصورة من الذهن :
-> شفَّ عنها مُرَقَّقٌ جَنَديٌّ *** فهي كالشّمس من خلال السَّحَاب
+> شَفَّ عنها مُرَقَّق جَنَدِيٌّ *** فهي كالشّمس من خلال السَّحَاب
 > شبّه الشّاعر الحبيبة في ثوبها الشّفاف بالشمس من خلال السحاب ، وذلك لتقريب الصورة من ذهن المتلقّي .
 
 **وظيفة التأثير :**
@@ -1407,8 +1414,8 @@ lune. Légende imprimée, **verbatim** :
 
 **Distique imprimé sous l'illustration** (il annonce le texte suivant, dont il forme les vers 1–2) :
 
-> وآخرُ عَهْدٍ لي بها يَوم ودَّعت *** ولاَحَ لها خدٌّ مليـحٌ ومحْجَـرُ
-> عشيّةَ قالت : « لا تُذيعَنّ سِرّنا *** إذا غِبْتَ عنّا وارْعَه حين تُدْبِرُ »
+> وآخرُ عَهْدٍ لي بها يَوم وَدَّعت \*\*\* وَلاَحَ لها خَدٌّ مليحٌ ومِحْجَرُ
+> عَشِيّةَ قالت : « لا تُذِيعَنّ سِرّنا \*\*\* إذا غِبْتَ عنّا وارْعَه حين تُدْبِرُ »
 
 ---
 
@@ -1418,38 +1425,52 @@ lune. Légende imprimée, **verbatim** :
 
 **ركن « التمهيد »**, **verbatim** :
 
-> يشترط ابن حزم على المحبَّيْن أن يحفظ كلّ محبّ عهد محبوبه ويرعى غيْبته ويطوي شرَّه وينشر خيره
-> ويغطّيَ على عيوبه ويحسّنَ أفعاله ، ومنها كتمان السرّ وإظهار الصبّر والتّمويه على غير ذي الحسّ اللطيف .
+> يشترط ابن حزم على المحبَّيْن أن يحفظ كلّ محبّ عهد محبوبه ويرعى غيْبته ويطويَ شرَّه وينشر خيره
+> ويغطّيَ على عيوبه ويحسّنَ أفعاله ، ومنها كتمان السرّ وإظهار الصّبر والتّمويه على غير ذي الحسّ اللطيف .
 > فهل التزم جميل هذه الشروط ؟
 
 **Illustration** : peinture en camaïeu de bleus — visage aux grands yeux, drapé.
 Légende imprimée, **verbatim** : > « عين اليقين » لمنصف المانسي
 
 **Le poème** : **12 vers numérotés 1 → 12**, deux colonnes. Mètre : **البحر الطويل** (ومضة p.27).
-Les vers 1–2 sont ceux déjà donnés en épigraphe p.24.
+Les vers 1–2 sont ceux déjà donnés en épigraphe p.24. _(Domaine public ; transcrit en entier à la relecture R-7, sur l'image à 330 DPI.)_
+
+> 1 وآخرُ عَهْدٍ لِي بِهَا يومَ وَدَّعَت \*\*\* وَلاَحَ لها خدٌّ مليحٌ ومِحْجَرُ
+> 2 عَشيّةَ قَالَتْ لا تُذِيعَنَّ سِرَّنا \*\*\* إذَا غبتَ عَنَّا وارْعَهُ حينَ تُدْبِرُ
+> 3 وطرفَكَ إمّا جِئْتَنا فاحفَظَنَّهُ \*\*\* فَزَيْغُ الهَوَى بادٍ لِمَن يَتَبصَّرُ
+> 4 وأعْرِضْ إذا لاقيْتَ عينًا تخَافُها \*\*\* وظاهِرْ بِبُغضٍ إنّ ذلكَ أسْتَرُ
+> 5 فإنّكَ إنْ عَرَّضْتَ بِي فِي مَقَالةٍ \*\*\* يَزِدْ فِي الّذي قَدْ قُلتَ واشٍ وَيُكْثِرُ
+> 6 وَيَنْشُرُ سِرًّا فِي الصّديقِ وغيْرِه \*\*\* يَعِزّ عَلَيْنا نَشْرُه حينَ يُنْشَرُ
+> 7 وَمَازِلْتَ فِي إعْمَالِ طَرْفِكَ نَحْوَنَا \*\*\* إذَا جِئْتَ حَتَّى كَادَ حُبُّكَ يَظْهَرُ
+> 8 لأهليَ حتّى لامَني كُلُّ ناصِحٍ \*\*\* وَإنّي لأعْصي نَهْيَهُمْ حِينَ أُزْجَرُ
+> 9 فقُلتُ لَهَا يا بَثْنُ أوْصَيْتِ حافِظًا \*\*\* وكلُّ امرِئٍ لَمْ يَرْعَهُ اللّه مُعْوِرُ
+> 10 سَأَمْنَحُ طَرْفي حينَ ألقاكِ غيرَكُمْ \*\*\* لِكَيْما يَرَوْا أَنَّ الهَوَى حيثُ أنْظُرُ
+> 11 وأكْنِي بأسْمَاء سِوَاكِ وأتَّقِي \*\*\* زِيَارَتَكُمْ ، والحُبُّ لاَ يَتَغيَّرُ
+> 12 فَكَمْ قَدْ رأينا واجِدًا بِحَبِيبِهِ \*\*\* إذَا خَافَ يُبْدِي بُغْضَهُ حينَ يَظْهَرُ
 
 **Contenu** : le poète évoque le **dernier adieu** ; elle lui a recommandé de **ne pas divulguer
-leur secret** (لا تُذيعَنّ سِرّنا) et de le garder même en son absence. Il édicte alors une
-**conduite de dissimulation** : détourner le regard s'il croise un œil qu'elle redoute, feindre
-l'aversion (وظاهِرْ ببُغضٍ) — « إنّ ذلك أستـرُ ». Mais il avoue avoir **manqué** à la consigne :
-son regard n'a cessé de trahir (ومازِلْت في إعْمال طرْفِك نحوَنـا), au point que les proches l'ont
-blâmé et que le **واشٍ** a répandu la chose. Il promet (vers 9–11) de **tenir parole**, de
-détourner les yeux et de la **nommer d'un autre nom** (وأُكْنـي بأسْمـاء سِـواك) — le vers 12
-conclut que bien des amants ont été vus se trahissant eux-mêmes.
+leur secret** (لا تُذِيعَنَّ سِرَّنا). **Les vers 2 à 8 sont les paroles de بثينة** : elle édicte une
+**conduite de dissimulation** — surveiller son regard, se détourner s'il croise un œil qu'il redoute, feindre
+l'aversion (وظاهِرْ بِبُغضٍ) — « إنّ ذلكَ أسْتَرُ » ; la moindre allusion serait grossie et répandue par un
+**واشٍ** (vers 5–6). Elle lui **reproche** de n'avoir cessé de porter les yeux vers elle, au point que son amour
+a failli se montrer aux siens et que chacun l'a blâmée, elle (vers 7–8). Il répond (vers 9–11, فقُلتُ لَهَا) qu'il
+**gardera le secret** : il posera les yeux sur d'autres, la **nommera d'un autre nom** (وأكْنِي بأسْمَاء
+سِوَاكِ) et évitera de la visiter — le vers 12 conclut que bien des amants épris affichent, quand ils ont peur,
+l'aversion pour l'être aimé.
 
 **شرح المفردات** (gloses numérotées, mots surlignés en rouge dans le texte), **verbatim** :
 
 | #   | Mot glosé       | Glose                |
 | --- | --------------- | -------------------- |
-| 1   | محْجَرُ         | ما يحيط بالعين       |
-| 2   | جِئْتِنـا       | إذا ما جئتنا         |
-| 3   | فَزيْغُ الهـوَى | انكشافه              |
-| 4   | عَرَّضْتَ بي    | لمّحت إليّ           |
-| 5   | مَعْوُرٌ        | قبيح السيرة          |
-| 6   | وأُكْنـي        | أن أسمّي غيرك وأعنيك |
-| 7   | واجِداً         | الّذي اشتد به الحبّ  |
+| 1   | مِحْجَرُ        | ما يحيط بالعين       |
+| 2   | إمّا جِئْتَنا   | إذا ما جئتنا         |
+| 3   | فَزَيْغُ الهَوَى | انكشافه             |
+| 4   | عَرَّضْتَ بِي   | لمّحت إليّ           |
+| 5   | مُعْوِرُ        | قبيح السيرة          |
+| 6   | وأكْنِي         | أن أسمِّيَ غيركِ وأعنيك |
+| 7   | واجِدًا         | الّذي اشتد به الحبّ  |
 
-> La glose 6 est imprimée sur **deux lignes** dans la marge (« أن أسمّي غيرك » puis « وأعنيك ») :
+> La glose 6 est imprimée sur **deux lignes** dans la marge (« أن أسمِّيَ غيركِ » puis « وأعنيك ») :
 > il s'agit d'**une seule** glose continue, restituée ici en une ligne.
 
 **Référence imprimée**, **verbatim** :
@@ -1464,7 +1485,7 @@ conclut que bien des amants ont été vus se trahissant eux-mêmes.
 
 > 1- يمكن تقسيم القصيدة إلى مقطعين . بيّن حدودهما وعلّل ذلك .
 > 2- استخرج أفعال كلّ واحد من القسمين وبيّن الصّيغ المتواترة الّتي وردت فيها هذه الأفعال . ماذا تستنتج ؟
-> 3- إلامَ تُرجع خوف الحبيبة حسب ما جاء في النصّ ؟
+> 3- إلام تُرجع خوف الحبيبة حسب ما جاء في النصّ ؟
 > 4- استنتج من النصّ أخلاق البيئة البدويّة في الحجاز في القرن الأوّل للهجرة .
 
 **ركن « أناقش »**, **verbatim** :
@@ -1476,7 +1497,7 @@ conclut que bien des amants ont été vus se trahissant eux-mêmes.
 
 > 1- يرضى المحبّ العذريّ بتحمّل مرارة البعد ووطأة الحرمان . فهل يعود رضاه إلى قوّة فيه أم إلى ضعف ؟
 > حرّر في ذلك فقرة من خمسة أسطر .
-> 2 - بما أنّ جميلا يؤمن من أنّ حبّه بثينة قضاء وقدر ، وأنّ روحيهما قد تعلّقا ببعضهما قبل الخلق ،
+> 2 - بما أنّ جميلا يؤمن أنّ حبّه بثينة قضاء وقدر ، وأنّ روحيهما قد تعلّقا ببعضهما قبل الخلق ،
 > ففيم الخوف من الواشي والاحتياط من المجتمع ؟ حرّر في ذلك فقرة من ستة أسطر .
 
 **ركن « بمناسبة هذا النصّ »**, **verbatim** :
@@ -1486,7 +1507,7 @@ conclut que bien des amants ont été vus se trahissant eux-mêmes.
 | **القراءة**        | هل تستطيع أن تقرأ البيت الثّاني مستقلاّ عن البيت الأوّل وأن تقرأ البيت الثّامن مستقلاّ عن البيت السّابع ؟ علّل جوابك . |
 | **الحقل الدلاليّ** | ابحث عن الحقل الدلاليّ لكلمة « الهَوَى »                                                                               |
 | **الحقل المعجميّ** | استخرج من النصّ الكلمات الّتي تنتمي إلى حقل « النّظر »                                                                 |
-| **المعجم**         | حدّد جذور كلّ كلمة ممّا يلي ثم ابحث عن معناها في أحد المعاجم : يتبصّرَ ، أُزْجَرُ ، يبدي                               |
+| **المعجم**         | حدّد جذور كلّ كلمة ممّا يلي ثم ابحث عن معناها في أحد المعاجم : يتبصّر ، أُزْجَرُ ، يبدي                               |
 
 ##### 12.3 p.27 — ركن « أعرف » : 3 ومضات
 
