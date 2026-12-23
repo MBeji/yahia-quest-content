@@ -55,3 +55,10 @@ celles des auteurs, re-résolues.
 - 2010 contrôle ex. 1 : R₀ placée du côté de la masse pour que le branchement de l'oscilloscope soit possible.
 - 2010 principale ex. 2 (calcul de R₂) porte les mêmes nombres que `08/03-revision.json` Q2, antérieure :
   les données sont celles du sujet, la question publiée n'a pas été touchée.
+- 2012 contrôle ex. 1 : figure 3 redessinée en régime établi exact ; seuils ±3 V gardés, sans mention de R₁ = R₂ (qui donnerait ±2 V).
+- 2012 principale ex. 1 : oscillogrammes tracés d'après la physique, aucune question sur le déphasage à 250 Hz.
+- 2013 contrôle ex. 2 : « 1 carreau » ambigu sur la figure 7 (deux trames) ; petit carreau retenu, grille à trame unique dans la mission.
+- 2014 contrôle ex. 2 : front à 4,25 λ absent de la figure, question 5 du sujet non posée.
+- 2014 principale ex. 2 : u(t) redessinée autour de 0 et enveloppe de 250 µs.
+- 2015 contrôle ex. 1 et 2 : r non négligeable et T₀ redessinées justes ; ni la cause de l'amortissement ni la lecture de T₀ ne sont posées.
+- 2015 principale ex. 2 : la formule imprimée T₁ = RC·Log(1 + R₂/R₁) est fausse avec les seuils ±12 V ; la mission emploie Log(1 + 2R₂/R₁).

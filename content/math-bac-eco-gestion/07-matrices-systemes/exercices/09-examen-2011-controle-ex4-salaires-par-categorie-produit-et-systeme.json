@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 4 ⭐⭐ : déterminant, produit et matrice inverse, salaires par catégorie",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (1 1 1 ; 1 2 4 ; 1 3 9). Que vaut dét(A), et que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) = 14, donc A est inversible"
+        },
+        {
+          "id": "b",
+          "text": "dét(A) = 2, donc A est inversible"
+        },
+        {
+          "id": "c",
+          "text": "dét(A) = 0, donc A n'est pas inversible"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) = 6, donc A est inversible"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par la première colonne : dét(A) = 1 × |2 4 ; 3 9| − 1 × |1 1 ; 3 9| + 1 × |1 1 ; 2 4| = 6 − 6 + 2 = 2. Comme dét(A) ≠ 0, A est inversible. La valeur 14 vient d'un signe + devant le deuxième terme ; la valeur 6 s'arrête au premier terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A = (1 1 1 ; 1 2 4 ; 1 3 9) et B = (3 −3 1 ; −2,5 4 −1,5 ; 0,5 −1 0,5). Que vaut A × B, et que dit ce résultat de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × B = 2I₃, donc A⁻¹ = (1/2) × B"
+        },
+        {
+          "id": "b",
+          "text": "A × B = (3 −3 1 ; −2,5 8 −6 ; 0,5 −3 4,5), donc B n'est pas l'inverse"
+        },
+        {
+          "id": "c",
+          "text": "A × B = O, donc A n'est pas inversible"
+        },
+        {
+          "id": "d",
+          "text": "A × B = I₃, donc B est l'inverse de A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ligne 1 de A par les colonnes de B : 3 − 2,5 + 0,5 = 1, puis −3 + 4 − 1 = 0 et 1 − 1,5 + 0,5 = 0. Les deux autres lignes donnent de même (0 1 0) et (0 0 1). Ainsi A × B = I₃ et A⁻¹ = B. La matrice aux coefficients décimaux vient d'un produit case par case.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise a trois équipes. La première compte un ingénieur, un technicien supérieur et un ouvrier, pour un salaire mensuel total de 2300 DT ; la deuxième un ingénieur, deux techniciens supérieurs et quatre ouvriers, pour 4200 DT ; la troisième un ingénieur, trois techniciens supérieurs et neuf ouvriers, pour 6900 DT. Les employés d'une même catégorie ont le même salaire. On range les inconnues dans l'ordre X = (z ; y ; x), où z, y et x sont les salaires d'un ouvrier, d'un technicien supérieur et d'un ingénieur. Avec une ligne par équipe, quelle est la matrice du système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 1 1 ; 1 2 4 ; 1 3 9)"
+        },
+        {
+          "id": "b",
+          "text": "(9 3 1 ; 4 2 1 ; 1 1 1)"
+        },
+        {
+          "id": "c",
+          "text": "(1 1 1 ; 4 2 1 ; 9 3 1)"
+        },
+        {
+          "id": "d",
+          "text": "(1 4 9 ; 1 2 3 ; 1 1 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque colonne suit une inconnue : d'abord le nombre d'ouvriers, puis de techniciens, puis d'ingénieurs. La première équipe donne (1 1 1), la deuxième (4 2 1), la troisième (9 3 1). La matrice (1 1 1 ; 1 2 4 ; 1 3 9) correspond à l'ordre ingénieur, technicien, ouvrier ; les deux autres renversent les lignes ou échangent lignes et colonnes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise a trois équipes. La première compte un ingénieur, un technicien supérieur et un ouvrier, pour un salaire mensuel total de 2300 DT ; la deuxième un ingénieur, deux techniciens supérieurs et quatre ouvriers, pour 4200 DT ; la troisième un ingénieur, trois techniciens supérieurs et neuf ouvriers, pour 6900 DT. Les employés d'une même catégorie ont le même salaire. Quels sont les salaires mensuels d'un ingénieur, d'un technicien supérieur et d'un ouvrier, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1200, 700 et 400"
+        },
+        {
+          "id": "b",
+          "text": "1200, 400 et 700"
+        },
+        {
+          "id": "c",
+          "text": "1000, 900 et 400"
+        },
+        {
+          "id": "d",
+          "text": "1300, 600 et 400"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les trois sommes sont à retrouver : 1200 + 700 + 400 = 2300, puis 1200 + 1400 + 1600 = 4200 et 1200 + 2100 + 3600 = 6900. On obtient ces salaires avec X = A⁻¹ × S, où S est la colonne des totaux. Les autres réponses satisfont la première équipe mais pas les suivantes.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 1 ⭐⭐⭐ : équation, orthogonalité, losange et équidistance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit l'équation z² − (√3 + 3i)z − 2 + 2i√3 = 0. On rappelle que (√3 − i)² = 2 − 2i√3.\nLaquelle de ces descriptions de ses deux solutions est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont conjuguées l'une de l'autre"
+        },
+        {
+          "id": "b",
+          "text": "Une seule des deux est imaginaire pure"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont opposées l'une de l'autre"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont toutes deux imaginaires pures"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = (√3 + 3i)² − 4(−2 + 2i√3) = 2 − 2i√3. Donc z = (√3 + 3i ± (√3 − i))/2, soit √3 + i ou 2i ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C ont pour affixes 2i, √3 + i et √3 + 3i. On a conj(zC) × (zB − zA) = −4i√3.\nQue peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(OC) ⟂ (AB)"
+        },
+        {
+          "id": "b",
+          "text": "(OC) ∥ (AB)"
+        },
+        {
+          "id": "c",
+          "text": "OC = AB"
+        },
+        {
+          "id": "d",
+          "text": "(OA) ⟂ (OB)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "zC est l'affixe de OC⃗ et zB − zA celle de AB⃗. Le produit conj(zC) × (zB − zA) est un imaginaire pur non nul : ces deux vecteurs sont orthogonaux ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C ont pour affixes 2i, √3 + i et √3 + 3i.\nQuel argument prouve que le quadrilatère OACB est un losange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "zC = zA + zB et OA = OC"
+        },
+        {
+          "id": "b",
+          "text": "zC = zB − zA et OA = OB"
+        },
+        {
+          "id": "c",
+          "text": "zC = zA + zB et OC = AB"
+        },
+        {
+          "id": "d",
+          "text": "zC = zA + zB et OA = OB"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "zC = zA + zB donne OC⃗ = OA⃗ + OB⃗ : OACB est un parallélogramme. Ses côtés consécutifs vérifient OA = |2i| = 2 et OB = |√3 + i| = 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C ont pour affixes 2i, √3 + i et √3 + 3i. Soit F l'ensemble des points M d'affixe z tels que |z − 2i| = |z − √3 − i|.\nQuelle justification établit que F est la droite (OC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F est la médiatrice de [OC] ; A et B sont équidistants de O et C"
+        },
+        {
+          "id": "b",
+          "text": "F est la médiatrice de [AB] ; elle passe par A et par C"
+        },
+        {
+          "id": "c",
+          "text": "F est la médiatrice de [AB] ; O et C sont équidistants de A et B"
+        },
+        {
+          "id": "d",
+          "text": "F est le cercle de centre O et de rayon OC ; il passe par A et B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|z − 2i| = |z − √3 − i| signifie MA = MB. Or |0 − zA| = |0 − zB| = 2 et |zC − zA| = |zC − zB| = 2 : O et C, distincts, sont sur la médiatrice de [AB], qui est donc la droite (OC) ✓.",
+      "difficulty": 3
+    }
+  ]
+}

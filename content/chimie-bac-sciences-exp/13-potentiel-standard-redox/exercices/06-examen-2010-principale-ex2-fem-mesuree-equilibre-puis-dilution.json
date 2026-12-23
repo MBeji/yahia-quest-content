@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 principale · Exercice 2 ⭐⭐⭐ : d'une f.é.m. mesurée à l'équilibre, puis à la dilution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une mesure sur la pile Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni, à 25 °C, donne une f.é.m. de 0,05 V. Sachant que E°(Co²⁺/Co) = −0,28 V, en déduire le potentiel standard E°(Ni²⁺/Ni), en volts, au centième.",
+      "answerKey": {
+        "value": -0.26,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E = E° − 0,03 log([Co²⁺]/[Ni²⁺]), donc E° = 0,05 + 0,03 log(10⁻³/10⁻²) = 0,02 V. Puis E° = E°(Ni²⁺/Ni) − E°(Co²⁺/Co), d'où E°(Ni²⁺/Ni) = 0,02 − 0,28 = −0,26 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni a une f.é.m. initiale mesurée E = 0,05 V. Quelle réaction spontanée se produit en circuit fermé, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ni + Co²⁺ → Ni²⁺ + Co, car E > 0"
+        },
+        {
+          "id": "b",
+          "text": "Co + Ni²⁺ → Co²⁺ + Ni, car E > 0"
+        },
+        {
+          "id": "c",
+          "text": "Co + Ni²⁺ → Co²⁺ + Ni, car le symbole l'impose",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "d",
+          "text": "Ni + Co²⁺ → Ni²⁺ + Co, car [Ni²⁺] > [Co²⁺]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'équation associée est Co + Ni²⁺ ⇄ Co²⁺ + Ni. E > 0 : c'est la réaction directe qui a lieu. Le symbole seul ne fixe que l'écriture de l'équation, pas le sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni a une f.é.m. initiale mesurée E = 0,05 V. On admet que les volumes des deux solutions sont égaux, qu'ils ne changent pas et qu'aucune électrode ne disparaît. La pile cesse de débiter. Quelles sont alors les concentrations, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Co²⁺] = 1,95·10⁻³ et [Ni²⁺] = 9,05·10⁻³",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "[Co²⁺] = 8,05·10⁻³ et [Ni²⁺] = 1,95·10⁻³"
+        },
+        {
+          "id": "c",
+          "text": "[Co²⁺] = 9,05·10⁻³ et [Ni²⁺] = 1,95·10⁻³"
+        },
+        {
+          "id": "d",
+          "text": "[Co²⁺] = 9,05·10⁻³ et [Ni²⁺] = 8,05·10⁻³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E° = 0,05 − 0,03 = 0,02 V, donc K = 10^(0,02/0,03) ≈ 4,64. L'avancement volumique y vérifie (10⁻³ + y)/(10⁻² − y) = 4,64, soit y ≈ 8,05·10⁻³ mol·L⁻¹ : [Co²⁺] ≈ 9,05·10⁻³ et [Ni²⁺] ≈ 1,95·10⁻³ mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a débité jusqu'à l'équilibre à 25 °C. Sans changer l'autre compartiment, on double par ajout d'eau distillée le volume de la solution d'ions Ni²⁺. Calculer la f.é.m. juste après la dilution, en volts, au millième.",
+      "answerKey": {
+        "value": -0.009,
+        "tolerance": 0.0006,
+        "unit": "V"
+      },
+      "explanation": "Avant l'ajout, E = 0 et Π = [Co²⁺]/[Ni²⁺] = K. La dilution divise [Ni²⁺] par 2, donc Π = 2K et E = 0,03 log(K/Π) = −0,03 log 2 ≈ −0,009 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a débité jusqu'à l'équilibre à 25 °C. Sans changer l'autre compartiment, on double par ajout d'eau distillée le volume de la solution d'ions Ni²⁺. Quel est l'effet de cet ajout sur l'équilibre Co + Ni²⁺ ⇄ Co²⁺ + Ni ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il se déplace dans le sens direct"
+        },
+        {
+          "id": "b",
+          "text": "Il ne se déplace pas, car K est inchangée"
+        },
+        {
+          "id": "c",
+          "text": "Il ne se déplace pas, car aucun ion n'est ajouté"
+        },
+        {
+          "id": "d",
+          "text": "Il se déplace dans le sens inverse"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "[Ni²⁺] diminue, donc Π = [Co²⁺]/[Ni²⁺] devient supérieure à K (inchangée à 25 °C) : la réaction inverse a lieu, du nickel passe en solution jusqu'à un nouvel équilibre.",
+      "difficulty": 3
+    }
+  ]
+}
