@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2016 principale · Physique, exercice 2 ⭐⭐⭐ : fer 59, énergie libérée et activité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "L'activité A d'un échantillon de fer 59 est mesurée tous les dix jours : on trouve A(t)/A(t + 10) = 1,17, avec t en jours. Quelle part de son activité l'échantillon perd-il en trente jours ? (question ajoutée au sujet)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 44 %"
+        },
+        {
+          "id": "b",
+          "text": "Environ 51 %"
+        },
+        {
+          "id": "c",
+          "text": "Environ 62 %"
+        },
+        {
+          "id": "d",
+          "text": "Environ 38 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Trente jours font trois intervalles de dix jours, et l'activité est divisée par 1,17 à chaque intervalle : A/A₀ = 1/1,17³ = 1/1,60 = 0,62. Il reste 62 % de l'activité, donc 38 % sont perdus ✓. 44 % ajoute trois fois la baisse du premier intervalle, alors que chaque baisse porte sur ce qui reste ; 51 % vaut 3 × 17 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fer 59 (⁵⁹₂₆Fe), radioactif, se désintègre spontanément en cobalt ⁵⁹₂₇Co en émettant une particule X. On note m(Fe) et m(Co) les masses des deux noyaux et m(X) celle de la particule. Quelle expression donne l'énergie W libérée par la désintégration d'un noyau, comptée positivement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W = [m(Fe) − m(Co) + m(X)]·c²"
+        },
+        {
+          "id": "b",
+          "text": "W = [m(Fe) − m(Co) − m(X)]·c²"
+        },
+        {
+          "id": "c",
+          "text": "W = [m(Co) − m(Fe) − m(X)]·c²"
+        },
+        {
+          "id": "d",
+          "text": "W = [m(Co) − m(Fe) + m(X)]·c²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse perdue est la masse du noyau père moins celle de tous les produits : m(Fe) − [m(Co) + m(X)], donc W = [m(Fe) − m(Co) − m(X)]·c² ✓. L'expression opposée est négative. Remarque : avec les valeurs imprimées au sujet, ce calcul donne 1,05 MeV. Le sujet les appelle masses de noyaux, mais ce sont des masses d'atomes ; l'énergie réelle est voisine de 1,57 MeV.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'activité A d'un échantillon de fer 59 est mesurée tous les dix jours : on trouve A(t)/A(t + 10) = 1,17, avec t en jours. Quelle est la constante radioactive λ du fer 59, en jour⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ ≈ 1,57 × 10⁻² j⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "λ ≈ 1,70 × 10⁻² j⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "λ ≈ 6,82 × 10⁻³ j⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "λ ≈ 1,57 × 10⁻¹ j⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A(t) = A₀e^(−λt), donc A(t)/A(t + 10) = e^(10λ) = 1,17, quelle que soit la date t. D'où λ = ln 1,17/10 = 1,57 × 10⁻² j⁻¹ ✓. 1,70 × 10⁻² suppose une baisse régulière, 6,82 × 10⁻³ emploie le logarithme décimal et 1,57 × 10⁻¹ oublie les dix jours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'activité A d'un échantillon de fer 59 est mesurée tous les dix jours : on trouve A(t)/A(t + 10) = 1,17, avec t en jours. Quelle est la période T du fer 59 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T ≈ 64 jours"
+        },
+        {
+          "id": "b",
+          "text": "T ≈ 41 jours"
+        },
+        {
+          "id": "c",
+          "text": "T ≈ 44 jours"
+        },
+        {
+          "id": "d",
+          "text": "T ≈ 102 jours"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e^(10λ) = 1,17 donne λ = 0,0157 j⁻¹, puis T = ln 2/λ = 0,693/0,0157 = 44 jours ✓. 64 jours est 1/λ, sans ln 2 ; 41 jours vient de λ = 0,17/10 ; 102 jours d'un logarithme décimal.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'activité A d'un échantillon de fer 59 est mesurée tous les dix jours : on trouve A(t)/A(t + 10) = 1,17, avec t en jours. À t = 0, l'échantillon a une masse m₀ = 1 mg de fer 59 (masse d'un noyau : 58,935 u ; 1 u = 1,66 × 10⁻²⁷ kg). Quelle est l'activité initiale A₀ de l'échantillon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₀ ≈ 1,6 × 10¹⁷ Bq"
+        },
+        {
+          "id": "b",
+          "text": "A₀ ≈ 1,9 × 10¹² Bq"
+        },
+        {
+          "id": "c",
+          "text": "A₀ ≈ 1,9 × 10¹⁵ Bq"
+        },
+        {
+          "id": "d",
+          "text": "A₀ ≈ 1,0 × 10¹⁹ Bq"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N₀ = 10⁻⁶/(58,935 × 1,66 × 10⁻²⁷) = 1,02 × 10¹⁹ noyaux. λ = ln 1,17/10 = 0,0157 j⁻¹ = 1,82 × 10⁻⁷ s⁻¹. A₀ = λN₀ = 1,9 × 10¹² Bq ✓. 1,6 × 10¹⁷ garde λ en j⁻¹ ; 1,9 × 10¹⁵ prend 1 g au lieu de 1 mg ; 1,0 × 10¹⁹ est le nombre de noyaux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'activité A d'un échantillon de fer 59 est mesurée tous les dix jours : on trouve A(t)/A(t + 10) = 1,17, avec t en jours. À t = 0, l'échantillon contient m₀ = 1 mg de fer 59. Quelle masse de fer 59 s'est désintégrée à la date t₁ = 10 jours ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 0,85 mg"
+        },
+        {
+          "id": "b",
+          "text": "Environ 0,17 mg"
+        },
+        {
+          "id": "c",
+          "text": "Environ 0,066 mg"
+        },
+        {
+          "id": "d",
+          "text": "Environ 0,15 mg"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La masse de fer 59 restante décroît comme l'activité : m = m₀e^(−10λ) = m₀/1,17 = 0,855 mg. La masse désintégrée est m_d = 1 − 0,855 = 0,15 mg ✓. 0,85 mg est ce qui reste ; 0,17 mg reprend l'excès du rapport 1,17 ; 0,066 mg emploie le logarithme décimal.",
+      "difficulty": 3
+    }
+  ]
+}
