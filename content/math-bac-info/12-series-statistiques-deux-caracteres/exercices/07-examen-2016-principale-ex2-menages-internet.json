@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2016 · session principale · Exercice 2 ⭐⭐⭐ : point moyen, corrélation et limites d'une prévision",
+  "title": "🏛️ Bac 2016 · session principale · Exercice 2 ⭐⭐⭐ : point moyen, covariance et limites d'une prévision",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nQuel argument justifie un ajustement affine de ce nuage ?",
+      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nQuelle est la covariance de la série (x, y), arrondie à l'unité ?",
       "options": [
         {
           "id": "a",
-          "text": "Le coefficient r, environ 0,99, dépasse 0,75"
+          "text": "17"
         },
         {
           "id": "b",
-          "text": "Les hausses annuelles de yᵢ sont toutes égales"
+          "text": "94"
         },
         {
           "id": "c",
-          "text": "Les quotients yᵢ/xᵢ sont tous égaux"
+          "text": "119"
         },
         {
           "id": "d",
-          "text": "Le point moyen G est l'un des points du nuage"
+          "text": "20"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le calcul donne r ≈ 0,99. Comme |r| ≥ 0,75, la corrélation linéaire est forte et un ajustement affine est justifié ✓. Les hausses vont de 2,8 à 6,8 points : elles ne sont pas égales, et les points ne sont pas exactement alignés.",
+      "explanation": "La moyenne des produits xᵢyᵢ est 659,5/7 ≈ 94,21 et x̄ × ȳ = 4 × 135,2/7 ≈ 77,26. Donc cov(x ; y) ≈ 94,21 − 77,26 ≈ 17 ✓. Le nombre 94 oublie de retrancher le produit des moyennes, et 119 est la somme des produits d'écarts, non divisée par 7.",
       "difficulty": 2
     },
     {

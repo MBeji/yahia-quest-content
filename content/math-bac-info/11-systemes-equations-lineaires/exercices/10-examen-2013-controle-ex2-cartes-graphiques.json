@@ -7,30 +7,6 @@
   "displayOrder": 10,
   "questions": [
     {
-      "prompt": "Soit les matrices P = (5 7 9 ; 1 2 3 ; 2 2 3) et Q = (0 −3 3 ; 3 −3 t ; −2 4 3), où t est un réel.\nPour quelle valeur de t a-t-on P × Q = 3 × I₃ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "t = 6"
-        },
-        {
-          "id": "b",
-          "text": "t = −3"
-        },
-        {
-          "id": "c",
-          "text": "t = −6"
-        },
-        {
-          "id": "d",
-          "text": "t = −2"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La ligne 1 de P par la colonne 3 de Q doit donner 0 : 5 × 3 + 7 × t + 9 × 3 = 0, soit 7t = −42 et t = −6. La ligne 2 le confirme : 3 + 2 × (−6) + 9 = 0 ✓.",
-      "difficulty": 2
-    },
-    {
       "prompt": "Une usine fabrique trois modèles de cartes graphiques A, B et C avec des circuits C₁, C₂ et C₃. Un modèle A demande 5 circuits C₁, 1 circuit C₂ et 2 circuits C₃ ; un modèle B en demande 7, 2 et 2 ; un modèle C en demande 9, 3 et 3. En une journée, l'usine utilise 235 circuits C₁, 65 circuits C₂ et 80 circuits C₃. On note p, q et r les nombres de cartes A, B et C fabriquées.\nQuelle écriture matricielle traduit la situation ?",
       "options": [
         {
@@ -52,6 +28,30 @@
       ],
       "correctOption": "d",
       "explanation": "Chaque équation compte un type de circuit : 5p + 7q + 9r = 235 pour C₁, p + 2q + 3r = 65 pour C₂ et 2p + 2q + 3r = 80 pour C₃. Une ligne de la matrice correspond donc à un type de circuit, une colonne à un modèle, et la colonne des inconnues est (p ; q ; r) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit les matrices P = (5 7 9 ; 1 2 3 ; 2 2 3) et Q = (0 −3 3 ; 3 −3 −6 ; −2 4 3). On admet que P × Q = 3 × I₃.\nQue vaut Q × P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/3) × I₃"
+        },
+        {
+          "id": "b",
+          "text": "9 × I₃"
+        },
+        {
+          "id": "c",
+          "text": "3 × I₃"
+        },
+        {
+          "id": "d",
+          "text": "Une autre matrice, car P × Q ≠ Q × P"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De P × Q = 3 × I₃ on tire P⁻¹ = (1/3) × Q. Une matrice et son inverse commutent : ((1/3) × Q) × P = I₃, donc Q × P = 3 × I₃ ✓. Le produit n'est pas commutatif en général, mais il l'est ici.",
       "difficulty": 2
     },
     {
