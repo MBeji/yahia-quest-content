@@ -273,7 +273,7 @@ retenue pour la génération : **la règle courante**, sans exercice sur le poin
 | 202 | الترجّي classé إنشاء طلبيّ | souvent rangé en غير طلبيّ ; ne pas tester la classe du الترجّي |
 | 141 | verset mal vocalisé | citer d'un مصحف, ou ne pas citer |
 | 285 | « المعطوف » pour une proposition non coordonnée ; وجوب non justifié | ne pas tester |
-| 286 | نصب sans réserve après حاشا/عدا/خلا | avec ما : نصب ; sans ما : نصب ou جرّ |
+| 286 | « يكون المستثنى بعدها منصوبا », corrigé deux lignes plus bas (sans ما : نصب ou جرّ) | avec ما : نصب ; sans ما : نصب ou جرّ |
 | 287 | exemple de تبئير خارجي raconté en « نحن » | prendre un autre exemple |
 | 362 / 372 | deux listes de وظائف non superposables | suivre p.362 |
 | 81, 82, 155–157, 159, 208, 209, 213 | dates douteuses (كعب بن زهير، مصطفى كامل، محاضرة الشّابّي datée de 1927، الجارم، البلهوان، طوقان ; درويش donné vivant) ; « القرن الثاني » pour le premier | ne pas tester ces dates |
@@ -468,7 +468,7 @@ qu'imprimées**.
    تونس **1983** » ; notice de l'auteur, **même page**, « دار ابن رشد بيروت **1980** ».
 7. **p.377 — « خلاصة »** (sans article) vs « **الخلاصة** » partout ailleurs.
 8. **p.379, p.389, p.402 — وضعيات sans encadré الخلاصة** (vérifié au zoom : réellement absent).
-9. **p.372 — « 1- أ- » et « 3- أ- » sans « ب- »** : aucune sous-question ب n'est imprimée.
+9. **p.372** : consignes numérotées « 1- », « 2- », « 3- », sans sous-question (le « أ- » d'une lecture antérieure n'est pas imprimé).
 10. **فهرس p.9 ↔ pages 389–391** : le فهرس indexe les **سندات**, les pages portent les **وضعيات** — les
     deux découpages ne se superposent pas (§2.6).
 11. **Renvoi interne en défaut ? (p.382)** — la fiche renvoie à « الورقة المنهجيّة الخاصّة بذلك في كتابك
@@ -504,7 +504,7 @@ n'est reproduite ici ; elles sont **décrites, jamais reconstituées**.
   « فرصة لم تعد متاحة » (p.254) · « اليأس وقد اقتعد » (p.260) · corrida (p.262) · atelier (p.275).
 - **محور 4 / النصّ الطّويل + المسائل الحضاريّة** (p.316–404) : **15 illustrations, toutes rendues et
   lisibles**. **13 des 15 ne portent AUCUNE légende** ; seules **p.351** (« المباغتة » / سمير أبي راشد),
-  **p.384** (رؤوف الكرّاي) et **p.400** (« طقطوقة » لعلي الفرماسي) sont créditées.
+  **p.384** (رؤوف الكرّاي) et **p.400** (« طقطوقة » لعلي الڤرماسي) sont créditées.
   ⚠️ Les attributions « Degas » (p.399) et « Les Temps modernes » (p.383) apparaissant dans la tranche 5
   sont des **rapprochements iconographiques de l'agent, PAS des mentions du manuel** — **ne pas les
   reprendre comme si le manuel les portait.**
@@ -514,9 +514,7 @@ n'est reproduite ici ; elles sont **décrites, jamais reconstituées**.
 | Page      | Imprimé                                                   | Remarque — **non arbitré**                                                                                                                   |
 | --------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | 233       | « يسوقها الكاتب إلى القرّاء **لسيترشدوا** بها »           | Lecture confirmée à 150 dpi. Attendu « ليسترشدوا ». Transcrit tel qu'imprimé.                                                                |
-| 239       | « **في** دي موباسان » (Guy De Maupassant)                 | Le prénom _Guy_ est habituellement translittéré « غي ». Imprimé « في » aux **deux** occurrences (corps + note). Transcrit tel quel.          |
-| 241       | « **وأحْص** عدد الأطفال »                                 | Attendu « وأحصِ ». Transcrit tel qu'imprimé.                                                                                                 |
-| 243       | « غير وسوى اسْمَا استثناء **يكوِنانِ** مع المستثنى »      | La shadda de « يكوّنان » n'est pas nette au rendu. Signalé, non corrigé.                                                                     |
+| 239       | « ڤي دي **موبسان** » (note ; Guy De Maupassant)           | Le corps imprime « موباسان ». « ڤي » (trois points) aux deux occurrences. |
 | 252       | « المعنى **االمعجميّ** للكلمة »                           | Alif apparemment **doublé**. Signalé, non corrigé.                                                                                           |
 | 253       | « **ويسمّى هذا** اللّواحق **المتمّمةَ** »                 | Accord/genre incohérent (attendu « وتسمّى هذه اللّواحق المتمّمة »). Signalé, non arbitré.                                                    |
 | 254       | « الجوانب الفنيّة والقضايا المضمونيّة **التاليّة** »      | Attendu « التالية ». Transcrit tel qu'imprimé.                                                                                               |
@@ -538,6 +536,7 @@ n'est reproduite ici ; elles sont **décrites, jamais reconstituées**.
 | 371  | **ادب** الرحلات                       | أدب                              |
 | 377  | encadré « **خلاصة** »                 | الخلاصة (comme partout ailleurs) |
 | 384  | الأسئلة **التاليّة**                  | التالية                          |
+| 393  | الحجج **الّي** يستند                  | الّتي                            |
 | 393  | **ايت** بحجج أخرى                     | ائت / هات                        |
 | 393  | ويكفينا في **الصّدد هذا**             | في هذا الصّدد                    |
 
@@ -553,10 +552,10 @@ n'est reproduite ici ; elles sont **décrites, jamais reconstituées**.
    ص372 : الموجّه / المستفيد / الباحث / المبحوث عنه = « **سبب التّحفيز** ». Définitions **non superposables**.
 4. **ص362 — cellule « الأمثلة » de الفاعل أو الباحث** : au lieu d'un exemple, une négation dont la fin
    (« موجهة بواسطة قوى تتجاوزها **قدرة** ») paraît **tronquée/agrammaticale**. Transcrite telle quelle.
-5. **ص372 — « 1- أ- » et « 3- أ- » sans « ب- »** : aucune sous-question ب n'est imprimée sur la page.
+5. **ص372** : sans objet, voir ci-dessus (pas de « أ- » imprimé).
 6. **ص375 — « المسألة الحضاريّة » (singulier)** sur le divider, vs « المسائل الحضاريّة » (pluriel) dans le plan
    général et le فهرس.
-7. **ص379 — seule وضعية sans encadré الخلاصة** (vérifié au zoom : page vide après le point 6). De même **ص389**
+7. **ص379 — seule وضعية sur texte sans encadré الخلاصة** (vérifié au zoom : page vide après le point 6). De même **ص389**
    (اجتماع, ni مداخل ni خلاصة) et **ص402** (dernière page, pas de خلاصة).
 8. **ص403-404 blanches vs فهرس ص9** qui y annonce « بحث وتحقيق — الموسيقى والغناء — ص404 ». **Voir XXIX.**
 9. **ص392 — « الرّياضات "العنيفة" »** dans le corps ; le cadrage signale « **الرّياضيات** العنيفة » `[sic]` au
@@ -6525,7 +6524,7 @@ style est le produit naturel des **trois éléments essentiels** sur lesquels re
 
 > \* الأعلام :
 > فرانك أوكونور (O'connor) هو ميخائيل أودونوفان (O'donovan) الملقّب بفرانك كاتب إيرلندي ولد سنة 1903
-> وتوفي بدوبليـن Dublin سنة 1966، اشتهر بكتابة القصّة والشعرّ وترجمة الشعرّ الإيرلندي التقليدي.
+> وتوفيّ بدوبلين Dublin سنة 1966، اشتهر بكتابة القصّة والشعرّ وترجمة الشعرّ [sic] الإيرلندي التقليدي.
 
 **Encadré « محاور الاهتمام » (p.231), verbatim :**
 
@@ -6565,8 +6564,8 @@ style est le produit naturel des **trois éléments essentiels** sur lesquels re
 > محمّد الرّميحي
 > كتاب العربيّ عدد 1998/31 ص 3
 
-_(Illustration en médaillon à côté de l'encadré : petit dessin naïf de sucettes/bonbons colorés dans un
-récipient — figure non rendue.)_
+_(Illustration en médaillon à côté de l'encadré : petit dessin naïf de trois fleurs rouges dans un
+vase rouge et bleu — figure non rendue.)_
 
 **شرح المفردات — gloses marginales numérotées (verbatim, format « n- glose (mot glosé) ») :**
 
@@ -6592,29 +6591,32 @@ récipient — figure non rendue.)_
 - 20- التنفّس من الحلق لامتلاء المعدة (تجشّؤات)
 
 **Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** sur le trottoir de « شارع السّلسبيل », les marchands
-ambulants (الباعة الجوّالون) s'alignent et étalent des marchandises disparates (sucreries, rubans, cartes de
+ambulants (الباعة الجوّالون) s'alignent et étalent des marchandises disparates (sucreries, cravates, cartes de
 visite, pantalons d'enfants…), hélant les passants de cris entremêlés. Rien ne trouble leur vie sinon le
 policier chargé de traquer ce commerce hors-la-loi : le « الشّاويش جاد الله ». Mais les marchands ont développé
 un « sixième sens » — « تشمّم الشرطيّ » — devenu un radar qui capte les nouvelles du policier à la vitesse de
-l'éclair : quand il paraît, la rue est vide. Parmi eux, un garçon bossu et misérable (غلام قميء أحدب), moins de
-dix ans, qui vend une sucrerie nommée **نبّوت الخفير**, portée dans une boîte de carton suspendue à son cou.
+l'éclair : quand il paraît, la rue est vide. Parmi eux, un garçon bossu et misérable (غلام قميء أحدب), dix
+ans tout au plus, qui vend une sucrerie nommée **نبّوت الخفير**, portée dans une boîte de carton suspendue à son cou.
 Il vit sous la tutelle d'un « معلّم » — un vieil homme repoussant, ivrogne, qui le bat avec un bâton et qui
 fabrique lui-même ces sucreries à ses heures perdues. Le garçon vante sa marchandise en criant « يا أحلى من
 الشّهد يا نبّوت الخفير ! » alors qu'il n'a jamais goûté au miel de sa vie — sauf une fois, où, ayant porté à sa
 langue un morceau de sa propre marchandise, il reçut du « المعلّم » une volée de coups qui le priva de sommeil
-et l'empêcha de s'asseoir plusieurs jours. Un jour, assoupi contre un mur, il rêve de ses sucreries broyées
-entre les dents d'une meule — bruit qui se révèle être le pas du « الشّاويش ». Trop tard : il est pris. Le
-policier furieux l'empoigne par le col. Le garçon, en larmes, jure n'avoir rien fait ; la foule s'attroupe,
-s'apitoie (« هذا ولد مسكين يتيم، يستحقّ الرّحمة »), plaide sa cause entre supplication et menace ; gêné, le
-policier finit par le relâcher (« عفوتُ عنك هذه المرّة… »). Libéré et joyeux, l'enfant traîne dans les rues
-jusqu'à la nuit, puis rentre à contrecœur. Le « المعلّم » l'attend : où est la boîte de sucreries ? où est
-l'argent ? L'enfant répond que le « الشّاويش » a tout jeté à la poubelle — et le bâton s'abat de nouveau sur
-lui. Il passe des nuits sans dormir, sans pouvoir s'asseoir. Mais il ne s'en soucie pas : chaque fois que la
-nostalgie le prend, il revient goûter à ses « نبابيته السّكّريّة » en racontant au « معلّم » l'histoire du
-policier — avec force enjolivements et enthousiasme — et reçoit en retour la volée de bâton, « شواظا من
-الجحيم ». Il se retire alors dans un coin de la maison en essuyant ses larmes et en laissant échapper des
-renvois où il retrouve le goût du bonbon, un large sourire sur le visage : car il connaît **maintenant** le goût
-du « الشّهد », et sa voix s'élève, sincère, pour répéter : « يا أحلى من الشّهد يا نبّوت الخفير… ».
+et l'empêcha de s'asseoir plusieurs jours. Un jour, assoupi contre un mur, sa boîte près de lui, il rêve qu'il
+broie ses sucreries entre ses molaires — bruit de pierres concassées qui se révèle être le pas du « الشّاويش ».
+Il se roule en boule sur sa boîte et file ; course-poursuite entre la « دودة » et le « حذاء » noir ; il trébuche, il
+est pris. Le garçon, en larmes, jure n'avoir rien fait ; le policier cherche la marchandise : **elle a
+disparu**. La foule murmure que l'enfant ne portait rien, pendant qu'il **s'essuie la bouche des restes des
+نبابيت qu'il vient de dévorer à l'insu de tous** ; elle s'apitoie (« هذا ولد مسكين يتيم، يستحقّ الرّحمة »),
+réclame sa libération entre supplication et menace ; gêné, le policier finit par le relâcher (« عفوتُ عنك هذه
+المرّة… »). Libéré et joyeux, l'enfant traîne dans les rues jusqu'à la nuit, puis rentre à contrecœur. Le «
+المعلّم » l'attend : où est la boîte de sucreries ? où est l'argent ? L'enfant **ment** : le « الشّاويش » a
+**tout dévoré** et jeté la boîte à la poubelle — et le bâton s'abat de nouveau sur lui. Il passe des nuits sans
+dormir, sans pouvoir s'asseoir. Mais il ne s'en soucie pas : chaque fois que l'envie de goûter ses « نبابيته
+السّكّريّة » le prend, il ressert au « معلّم » l'histoire du **policier glouton** (« الشّرطيّ المنهوم »), avec
+enjolivements et enthousiasme — et reçoit en retour la volée de bâton, « شواظا من الجحيم ». Il se retire alors
+dans un coin de la maison en essuyant ses larmes et en laissant échapper des renvois où il retrouve le goût du
+bonbon, un large sourire sur le visage : car il connaît **maintenant** le goût du « الشّهد », et sa voix
+s'élève, sincère, pour répéter : « يا أحلى من الشّهد يا نبّوت الخفير… ».
 
 _(Illustration p.238, légendée verbatim : **وسُرْعانَ ما ينْتحي ركْنَ الدّارِ، وهْوَ يمْسحُ مآقيه** — figure non
 rendue : peinture d'un jeune garçon assis, tête baissée.)_
@@ -6625,12 +6627,12 @@ rendue : peinture d'un jeune garçon assis, tête baissée.)_
 > أديب مصريّ معاصر وُلد سنة 1894 وتوفّيَ سنة 1973 من أسرة اشتهرت بميلها إلى الأدب إذ كان أخوه محمّد تيمور
 > (1892-1921) كاتبا قصصيّا وكانت عمّته عائشة التيموريّة شاعرة. اختصّ محمود تيمور في علوم الزراعة لكنّه تخلّى
 > عنها لأسباب صحيّة. سافر إلى أوروبا واطّلع هناك على ألوان أدبيّة عديدة لعلّ أكثرها تأثيرا في نفسه فنّ
-> الأقصوصة كما نظّر له كلٌّ من «في دي موباسان»\* (1850-1893) وتشيخوف\*\* (1860-1904)
+> الأقصوصة كما نظّر له كلٌّ من «ڤي دي موباسان»\* (1850-1893) وتشيخوف\*\* (1860-1904)
 > ألّف تيمور ما يزيد على الأربعمائة أقصوصة نشرت في مجموعات عديدة منها : الشيخ جمعة (1925) الحاج شلبي
 > (1928) فرعون الصغير (1939) قال الرّاوي (1942) كلّ عام وأنتم بخير (1950) نبّوت الخفير (1958) انتصار الحياة
 > (1963) البارونة أمّ أحمد (1967) كما ألّف خمس عشرة مسرحيّة وستّ روايات وعدّة كتب في الخواطر والنقد الأدبيّ.
 >
-> \* في دي موباسان : (Guy De Maupassant) (1850 - 1893) كاتب فرنسي يعدّ من روّاد الأقصوصة في الأدب الغربيّ
+> \* ڤي دي موبسان [sic] : (Guy De Maupassant) (1850 - 1893) كاتب فرنسي يعدّ من روّاد الأقصوصة في الأدب الغربيّ
 > \*\* تشيخوف : (Anton Pavlovitch Tchekhov) (1860 - 1904) كاتب روسيّ، من روّاد فنّ الأقصوصة إبداعا وتنظيرا
 > ومن المجدّدين في الكتابة المسرحيّة.
 
@@ -6641,25 +6643,25 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 > 1- يمكن تقسيم هذه الأقصوصة إلى أربعة مقاطع قصصيّة باعتماد ثلاثة معايير اذكر منها معيارين على الأقلّ ثمّ
 > بيّن العلاقة بين المقطعين الأوّل والثّالث والمقطعين الثّاني والرّابع ؟
 > 2- ما هو المدى الزّمني الّذي استغرقته أحداث كلّ مقطع ؟ بمَ تفسّر امتداده في البداية وتقلّصه في النّهاية ؟
-> 3- ما هو النّقص الّذي كان يعانيه الشاويش جاد الله ؟ وكيف أصلحه ؟ ما هو الافتقار الّذي كان يعانيه الصبّيّ ؟
+> 3- ما هو النّقص الّذي كان يعانيه الشاويش جاد الله ؟ وكيف أصلحه ؟ ما هو الافتقار الّذي كان يعانيه الصّبيّ ؟
 > كيف تداركه ؟
-> 4- كيف وصف السّارد كلاّ من الشّاويش والصبّيّ والمعلّم ؟ بمَ تفسّر الهيئة الّتي أخرج فيها كلّ شخصيّة ؟
+> 4- كيف وصف السّارد كلاّ من الشّاويش والصّبيّ والمعلّم ؟ بمَ تفسّر الهيئة الّتي أخرج فيها كلّ شخصيّة ؟
 > 5- في المقطع الثّاني استرجاع لأحداث عاشها الصبيّ، ما هي ؟ وما موقعها من بقيّة الأحداث ؟
 > 6- اجتاز الصبيّ في آخر الأقصوصة عدّة اختبارات اذكرها وبيّن نتائجها.
-> 7- أصبح الصبّي في آخر الأقصوصة بطلا ذا كفاءة جديدة، فما الّذي جعله يتحلّى بهذه الكفاءة ؟
+> 7- أصبح الصّبيّ في آخر الأقصوصة بطلا ذا كفاءة جديدة، فما الّذي جعله يتحلّى بهذه الكفاءة ؟
 > 8- ما هو الانطباع الّذي تركته خاتمة الأقصوصة في نفسك ؟
 
 ##### 3.4 — « أناقش » (p.240) — 2 sujets, verbatim
 
-> ■ تحمّس بعض الحاضرين عند القبض على الصبّيّ وقال : «هذا ولد مسكين يتيم، يستحقّ الرّحمة» فهل توافقه على ذلك
+> ■ تحمّس بعض الحاضرين عند القبض على الصّبيّ وقال : «هذا ولد مسكين يتيم، يستحقّ الرّحمة» فهل توافقه على ذلك
 > أم ترى الأولويّة لتطبيق القانون وتنظيم الشارع والحركة التجاريّة به؟ علّل جوابك.
-> ■ يعيش الصبّيّ في هذه الأقصوصة تحت طائلة سلطتين قاسيتين هما سلطة الشرطة في الشّارع وسلطة «المعلّم» في
+> ■ يعيش الصّبيّ في هذه الأقصوصة تحت طائلة سلطتين قاسيتين هما سلطة الشرطة في الشّارع وسلطة «المعلّم» في
 > البيت. اقترح حلاّ يتحرّر به من هاتين السّلطتين.
 
 ##### 3.5 — « أُحَرِّرُ » (p.240) — 3 sujets, verbatim
 
 > 1- حدّد المقاطع الوصفيّة في الأقصوصة واذكر مواضيعها وكيفيّة ارتباطها بالمقاطع السّرديّة.
-> 2- أعدِ كتابة الأقصوصة وأنت تسقط منها المقاطع الوصفيّة، ماذا تلاحظ ؟
+> 2- أعِدْ كتابة الأقصوصة وأنت تسقط منها المقاطع الوصفيّة، ماذا تلاحظ ؟
 > 3- اجعل هذه القصّة القصيرة أقصوصتين تقوم الأولى على المقطعين الأوّل والثّالث وتقوم الثّانيّة على المقطعين
 > الثّاني والرّابع واجعل لكلّ واحدة منهما نهاية تقوم على المفاجأة.
 
@@ -6668,7 +6670,7 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 | Rubrique       | Consigne                                                                                                                                                                                                       |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | القراءة        | تعاون مع زملائك فيتقمّص كلّ واحد شخصيّة من شخصيّات الأقصوصة (فرديّة أو جماعيّة) لقراءة المقاطع الحواريّة وفقا لمقتضيات كلّ مقام.                                                                               |
-| تحقيق          | زر سوقا شعبيّة أو بعض الأنهج ذات الحركة التجاريّة وأحْص عدد الأطفال من بين الباعة وأنواع البضائع الّتي يعرضونها. بماذا يمكنك أن تعلّق على ذلك ؟                                                                |
+| تحقيق          | زر سوقا شعبيّة أو بعض الأنهج ذات الحركة التجاريّة وأحْصِ عدد الأطفال من بين الباعة وأنواع البضائع الّتي يعرضونها. بماذا يمكنك أن تعلّق على ذلك ؟                                                                |
 | الحقل المعجمي  | استخرج من النصّ جميع المفردات المتّصلة بالحالة النّفسيّة للإنسان في حالتي الخوف والفرح.                                                                                                                        |
 | الحقل الدلاليّ | ابحث عن المعاني الّتي تفيدها كلمة : «الخفير».                                                                                                                                                                  |
 | لغة            | «عذر الغلام أنّه لم يذق الشّهد مرّة في حياته إلاّ إذا استثنينا مرّة امتدّت فيها أصابعه إلى نبّوت فأدناه إلى لسانه الخشن بغية أن يتعرّف ما هو» تحدّث بهذه العبارة عن الاثنين وجماعة الذكور وغيّر ما يجب تغييره. |
@@ -6677,20 +6679,20 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 
 **Exemples imprimés (mot souligné en gras dans le manuel — ici en **gras**), verbatim :**
 
-> – «ولكنْ منْ أينَ لهُ أنْ يعلمَ بأمرِ هذا الرّاصدِ .. الّذي ينقلُ إليهِمْ وقْعَ خطاهُ **الثّقيلة**».
-> – «وكان بينَ هذه المجموعة غلامٌ **قميءٌ**».
-> – «هذا الغلامُ **الأحدبُ** يعيشُ في كَفالةِ مُعلّمِه».
-> – «وعُذْرُ الغلامِ **واضحٌ** في هذا الثّناءِ».
-> – «... يعتمدُ في سيرهِ عصًا **ضخمةً**».
+> – «ولكنْ منْ أينَ لهُ أنْ يعلمَ بأمرِ هذا الرَّاصِدِ ... الّذي ينقلُ إليهِمْ وقْعَ خُطَاهُ **الثّقيلةِ**».
+> – «وكان بينَ هذهِ المجموعةِ غلامٌ **قميءٌ**».
+> – «هذا الغلامُ **الأحدبُ** يعيشُ في كَفَالةِ مُعلّمِهِ».
+> – «وعُذْرُ الغلامِ **واضحٌ** في هذا الثَّناءِ».
+> – «... يعتمدُ في سيرِهِ عصًا **ضخمةً**».
 
 **Tableau d'analyse, verbatim :**
 
 | الكلمات المسطّرة | الصيغة الصرفيّة | الوزن    | الجذر   | الأفعال المتّصلة بها           |
 | ---------------- | --------------- | -------- | ------- | ------------------------------ |
-| الثقيلَة         | صفة مشبّهة      | الفعيلة  | ث، ق، ل | ثَقُلَ : فعل لازم يدلّ على صفة |
-| قَميءٌ           | صفة مشبّهة      | فَعيل    | ق، م، ء | قَمُؤَ : فعل لازم يدلّ على صفة |
-| الأحْدَب         | صفة مشبّهة      | الأفْعَل | ح، د، ب | حَدِبَ : فعل لازم يدلّ على صفة |
-| واضِحُ           | صفة مشبّهة      | فاعل     | و، ض، ح | وَضُحَ : فعل لازم يدلّ على صفة |
+| الثّقيلَةِ       | صفة مشبّهة      | الفعيلة  | ث، ق، ل | ثَقُلَ : فعل لازم يدلّ على صفة |
+| قَميءٌ           | صفة مشبّهة      | فَعيل    | ق، م، ء | قَمُؤ : فعل لازم يدلّ على صفة |
+| الأحْدَب         | صفة مشبّهة      | الأفْعَلُ | ح، د، ب | حَدِبَ : فعل لازم يدلّ على صفة |
+| واضِحُ           | صفة مشبّهة      | فاعِل    | و، ض، ح | وَضُحَ : فعل لازم يدلّ على صفة |
 | ضخمة             | صفة مشبّهة      | فَعْلَة  | ض،خ،م   | ضَخُمَ : فعل لازم يدلّ على صفة |
 
 **Encadré de règle (verbatim) :**
@@ -6708,19 +6710,19 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 > \* حريّة المرأة الّتي خلقت مواضيع جديدة صالحة للكتابة.
 > \* حركة الترجمة.
 >
-> 2- بناءُ التداول تقنيّةٌ قصصيّةٌ تتمثّلُ في تناوبِ القصِّ بين عرْضِ أحداثِ قصّتيْن يوجَدُ بينُهما حدٌّ أدنى
+> 2- بناءُ التداولِ تقنيّةٌ قصَصِيّةٌ تتمثّلُ في تناوبِ القِصِّ [sic] بين عرْضِ أحداثِ قصّتيْن يوجَدُ بينُهما حدٌّ أدنى
 > من التّداخلِ في الأحداثِ أو الشّخصيّاتِ.
 
 ##### 3.9 — « ورقة لغويّة » (p.243) : (غير وسوى)
 
 **Corpus d'exemples analysés, verbatim :**
 
-> – أفلتَ الباعةُ المتجوّلونَ من قبضةِ الشُّرطيٍّ سوى الغلامِ الأحدبِ.
+> – أفلتَ الباعةُ المتجوّلونَ من قبضةِ الشُّرطيِّ سوى الغلامِ الأحدبِ.
 > ● الباعة المتجوّلون سوى الغلام الأحدب : مركّب بالاستثناء، فاعل
 > ● الباعة المتجوّلون : مركّب نعتي وظيفته مستثنى منه
 > ● سوى الغلامِ الأحدبِ : مركّب بالإضافة وظيفتُه مستثنى.
 > ● الغلامِ الأحدبِ : مركّب بالنعت، مضاف إليه.
-> – لم يجدْ على الطّوَارِ غيرَ الذاهبينَ والآيبينَ.
+> – لم يجدْ على الطِّوَارِ غيرَ الذاهبينَ والآيبينَ.
 > ● غيرَ الذاهبين والآيبين : مركّب بالإضافة وظيفتُه مفعول به.
 > – لا يحمل الغلام سوى حجارةٍ ثقيلةٍ
 > ● سوى حجارةٍ ثقيلةٍ : مركّب بالإضافة وظيفتُه مفعول به.
@@ -6731,7 +6733,7 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 
 **Encadré de règle (verbatim) :**
 
-> غير وسوى اسْمَا استثناء يكوِنانِ [sic] مع المستثنى مركّبًا إضافيًّا يحتلُّ من الجملة مختلفَ المحلاّتِ الإعرابيّةِ
+> غير وسِوى اسْمَا استثناء يكوِّنان مع المستثنى مركّبًا إضافيًّا يحتلُّ من الجملة مختلفَ المحلاّتِ الإعرابيّةِ
 
 **Encadré « تطبيق » (verbatim) :**
 
@@ -6778,10 +6780,11 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 
 **Encadré « تمهيد » (p.245), verbatim :**
 
-> تقومُ دراسةُ التّرتيب الزمنيّ للنصّ القصصيّ على المقارنة بين ترتيب الأحداث في النص القصصيّ وترتيب تتابُع
-> الأحداثِ في الحكاية. وهذا النّوعُ من التحليلِ مفيدٌ جدًّا لفهم الطّريقةِ الّتي يُدخل بها المؤلّفُ الاضطراب
-> عن قصد على المرجعِ الزّمنيّ منظّمًا نصَّهُ القصصيَّ لا حسَبَ تسلسلِ أحداثِ الحكايةِ كما جرت في الواقع
-> المَعيشِ بل بالاعتماد على تصوّرٍ جماليٍّ يجعلهُ يتصرّفُ في تنظيمِ هذه الأحداثِ في نطاقِ نصّهِ القصصيّ.
+> تقومُ دراسةُ التّرتيبِ الزمنيّ للنصّ القصصيّ على المقارنةِ بين ترتيبِ الأحداثِ في النصِّ القصصيِّ وترتيبِ
+> تتابُعِ الأحداثِ في الحكايةِ. وهذا النّوعُ من التحليلِ مفيدٌ جدًّا لفهم الطّريقةِ الّتي يُدخِل بها المؤلّفُ
+> الاضطراب عن قصد على المرجعِ الزّمنيّ منظّمًا نصَّهُ القصصيَّ لا حَسَبَ تسلسلِ أحداثِ الحكايةِ كما جرتْ في
+> الواقعِ المَعِيشِ بل بالاعتمادِ على تصوّرٍ جماليٍّ يجعلُه يتصرّفُ في تنظيمِ هذهِ الأحداثِ في نطاقِ نصّهِ
+> القصصيّ.
 > عن سمير المرزوقي وجميل شاكر
 > مدخل إلى نظريّة القصّة
 > د ت ن 1985 ص 79
@@ -6798,9 +6801,9 @@ _(Photographie de محمود تيمور — figure non rendue.)_
 **Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** récit à la **première personne, au féminin**
 (une السّاردة). Revenue au village après trente ans d'absence, la narratrice — devenue universitaire, engagée
 dans la recherche scientifique — assiste aux condoléances pour la mort du frère aîné de « نادر ». Elle
-doutait qu'il vienne : ni les menaces antérieures venues de toutes parts, ni le nouveau « الحزام الأمنيّ »
+**savait de science sûre qu'il serait là** : ni les menaces antérieures venues de toutes parts, ni le nouveau « الحزام الأمنيّ »
 passé comme une corde de potence autour du cou du Sud (« الجنوب »), et qui fait de « جورة السنديان » un
-étranglement, ne l'en empêcheront. Il vient. Leurs regards se croisent brièvement ; il a gardé sa prestance et
+étranglement, ne l'en empêcheront. C'est lui qui la reçoit. Leurs regards se croisent brièvement ; il a gardé sa prestance et
 son élégance aristocratique, et l'éclair enfoui reste vivant. Elle passe à la salle des femmes ; l'épouse de
 نادر, sa sœur et la veuve du défunt l'accueillent avec effusion. La fille de نادر la conduit dans une pièce
 voisine où dort son nouveau-né et lui confie qu'elle suit son activité scientifique et admire qu'elle soit
@@ -6811,14 +6814,14 @@ lieu et du temps.
 **Analepse (trente ans plus tôt)** : elle revoit نادر enfant, chevauchant son cheval de roseau au bout du
 « الزّاروب », lançant son cri « توت، توت » ; il est le second garçon de la famille, chef de la bande des petits ;
 sa mère l'appelle depuis le balcon de leur belle demeure aux façades ornées et treillagées de jasmin et de
-roses — c'est « أمّ هاني », institutrice venue de l'extérieur, épouse de « فرّاج سامر », dont la langue diffère
-de celle des autres mères, et dont l'œil surveille sans cesse un fils qui « ne fait pas la différence entre les
+roses — institutrice venue de l'extérieur, qui a choisi « فرّاج سامر » (dixit la voisine « أمّ هاني »), dont la
+langue diffère de celle des autres mères, et dont l'œil surveille sans cesse un fils qui « ne fait pas la différence entre les
 classes ». Une fois, نادر la hisse en croupe sur son cheval de roseau — devenu, à l'adolescence, un vrai
 cheval acheté par son père — puis, plus tard, cheveux longs et chemise blanche, il lui confie s'être enfui de
 la maison parce que « الماما » voulait qu'il les coupe : il veut « être différent » ; elle, à l'inverse, aime
 ses cheveux courts et refuse les tresses des autres filles. Il vient un jour à l'internat où elle réside,
 demandant à la suivre « jusqu'au bout du monde » ; par pitié et par fermeté, elle le renvoie à sa mère pour
-qu'elle lui cherche une fille convenable, « قامة ملائمة وتليق بالمقام », et le somme de rester « فارسا » sans
+qu'elle lui cherche une fille convenable, « فتاة ملائمة، وتليق بالمقام », et le somme de rester « فارسا » sans
 supplier personne. Il repart, tête basse. Puis les nouvelles lui parviennent : il s'est marié, sa mère lui a
 choisi une épouse à la mesure — « بنت عائلة، وبينرفع بها الرأس » ; d'autres nouvelles, contraires, parlent d'un
 désaccord qui a failli mener au divorce — mais « الجورة » reste capable de contenir ses propres événements.
@@ -6827,7 +6830,7 @@ désaccord qui a failli mener au divorce — mais « الجورة » reste capab
 « تحمل شتّى المعاني، وبوسعه أن يفسّرها مثلما يريد », et par « الشّكر لله ». Le temps, dit-il, glisse comme le
 vif-argent et fuit entre les doigts ; elle va de nouveau s'enfuir. Elle rend l'enfant à sa mère et gagne la
 salle : elle **s'est enfuie**. Elle repart vers l'ermitage de solitude et de travail qu'elle s'est bâti, très
-loin de son monde à lui. La voiture attend ; il la porte, la salue ; sa main la presse un instant, ne voulant
+loin de son monde à lui. La voiture attend et l'emporte, tandis que la main de نادر fait adieu ; cette main la presse un instant, ne voulant
 pas se détacher, « وكأنّما تستجدي فرصةً لمْ تعُدْ متاحةً ».
 
 _(Photographie de إيميلي نصر الله — figure non rendue, p.250.)_
@@ -6851,7 +6854,7 @@ _(Photographie de إيميلي نصر الله — figure non rendue, p.250.)_
 > 4- نقلت السّاردة حوارا دار بينها وبين نادر أيّام الشباب. بيّن مضمون هذا الحوار وادرس من خلاله العلاقة بين
 > المتحاورَيْن.
 > 5- ينازع السّاردة شعوران نحو (نادر) : شعورها نحوه بعد زواجه وشعورها نحوه في المقاطع المسترجعة. بيّن طبيعة
-> الشعورين هذيْن ودورهما في تحديد ملامح شخصيّة السّاردة.
+> هذيْن الشعورين ودورهما في تحديد ملامح شخصيّة السّاردة.
 > 6- لماذا وسمت الكاتبة أقصوصتها بالأرض المستحيلة في نظرك ؟
 > 7- الاحتلال الاسرائيلي لجنوب لبنان – الموت والتعزية – البحث العلمي – الحبّ. هل ترى علاقة بين هذه المعطيات
 > في النّصّ؟ وضّح ذلك.
@@ -6874,7 +6877,7 @@ _(Photographie de إيميلي نصر الله — figure non rendue, p.250.)_
 
 | Rubrique       | Consigne                                                                                                                                                  |
 | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| القراءة        | أدّ مع بعض أصدقائك الحوار الوارد بعد قول السّاردة : «وجاءني يوما إلى المعهد الدّاخليّ ..» وأنتم تبرزون طبيعة العلاقة بين المتحاورين من خلال لهجة التخاطب. |
+| القراءة        | أدِّ مع بعض أصدقائك الحوار الوارد بعد قول السّاردة : «وجاءني يوما إلى المعهد الدّاخليّ ..» وأنتم تبرزون طبيعة العلاقة بين المتحاورين من خلال لهجة التخاطب. |
 | الحقل المعجميّ | استخرج الكلمات الّتي تنتمي إلى مجال «الحبّ»                                                                                                               |
 | الحقل الدلاليّ | بين المعاني الّتي يفيدها فعل (أقْلَعَ)                                                                                                                    |
 | المعجم         | ابحث عن معاني الكلمات الآتية في أحد المعاجم : الأرستقراطيّة – ممتطيا – تستجدي.                                                                            |
@@ -6897,9 +6900,9 @@ _(Photographie de إيميلي نصر الله — figure non rendue, p.250.)_
 
 ##### 4.9 — « ورقة منهجيّة » (p.253) : السّوابق واللّواحق — encadré intégral, verbatim
 
-> **السّوابقِ واللّواحقِ**
+> **السّوابِق واللّواحِق**
 > السّابقة عمليّة سرديّة تتمثّل في إيراد حدث آت أو الإشارة إليه مُسْبَقًا، وهذه العمليّة تسمّى في النّقد
-> التّقليدي بسَبْق الأحدَاث. أمّا اللاّحقة فعمليّة سرديّة تتمثّل في إيراد حدث سابق للنّقطة الّتي بلغها السّرد
+> التّقليدي بسَبْق الأحدَاث. أمّا اللاّحِقة فعمليّة سرديّة تتمثّل في إيراد حدث سابق للنّقطة الّتي بلغها السّرد
 > وتسمّى كذلك هذه العمليّة الاستذكار أي الارتداد إلى ما تجاوزه القصّ واسترجاعه لإعطاء معلومات عن ماضي عنصر
 > من عناصر الحكاية (شخصيّة – إطار – عقدة) أو سدّ ثغرة حصلت في النصّ القصصيّ ويسمّى هذا اللّواحق المتمّمةَ. [sic]
 >
@@ -6943,9 +6946,9 @@ femme de dos face à un rivage au couchant.)_
 
 **Encadré « تمهيد » (p.255), verbatim :**
 
-> «الشّخصيّةُ القصصيّةُ عالم معقّد التّركيب، متعدّدُ الأنواع والأصناف وهي كائن لغويّ أو كائن منْ ورق، أي أنّها
+> «الشّخصيّةُ القصصيّة عالم معقّد التّركيبِ، متعدّدُ الأنواع والأصناف وهي كائن لغويّ أو كائن منْ ورق، أي أنّها
 > عنصر فنّيّ لا يعكس بالضّرورة شخصا مدنيّا بعينه يعيش في المجتمع وهي إلى ذلك الشّيء الوحيد الّذي تتميّز به
-> الأعمالُ السّرديّةُ عن أجناس الأدب الأخرى، فلو ذهبت الشخصيّة من أيّ قصّة لصنّفت في جنس المقالة».
+> الأعمالُ السّرديّةُ عن أجناس الأدبِ الأخرى، فلو ذهبت الشخصيّة من أيّ قصّة لصنّفت في جنس المقالة».
 > عبد الملك مرتاض : نظريّة الرّواية
 > عالم المعرفة عدد 240 – 1998 ص 99
 
@@ -6971,22 +6974,22 @@ lui, sa famille et ses hôtes, à la maison ou dehors, dans la voiture ou hors d
 ne prenne rien de ce à quoi il n'a pas droit ; (5) qu'il se garde de la débauche ; (6) **qu'il ne mente pas**,
 « ولو هدّدوه بقطع لسانه » — car il n'est rien qu'il déteste plus que le mensonge, même dans les choses les plus
 futiles. À ces conditions, il sera traité comme un membre de la famille ; sinon, qu'il s'éloigne. Le visage de
-صادق s'illumine : « جرّبني يا سيّدي. وما أظنّك تكون إلاّ راضيا ». Un an passe ; l'avocat est presque satisfait,
-et صادق, se rappelant la nuit du suicide, en rit dans son cœur et remercie son Seigneur : son obstination
+صادق s'illumine : « جرّبني يا سيّدي. وما أظنّك تكون إلاّ راضيا ». Un an et quelque passent ; صادق a peine à
+croire qu'il a enfin trouvé son droit à la vie ; se rappelant la nuit du suicide, il en rit dans son cœur et remercie son Seigneur : son obstination
 était « ضرب من العمى والكفر بالله » ; avoir appris à conduire et obtenu ce noble patron fut « وحيا من السّماء ».
 Un beau jour de printemps, l'avocat et sa famille sortent en promenade ; au retour, l'avocat veut conduire
 lui-même et écarte صادق. Alors qu'ils traversent un verger dans la banlieue, **un enfant surgit brusquement sur
 la route en poursuivant un moineau** : le conducteur ne peut l'éviter et **l'écrase** (« رهسه »). صادق crie,
 épouvanté : « لقد رهست الولد يا سيّدي توقّف ولنحمله إلى المستشفى ». Mais l'avocat **accélère follement** et,
 rentré chez lui, ordonne que **nul ne souffle mot** de ce qui s'est passé. Or le **jardinier** avait relevé le
-numéro de la voiture coupable : on la retrouve et on la remet à la police. Au matin, les journaux paraissent :
+numéro de la voiture coupable, l'avait noté et transmis à la police. Au matin, les journaux paraissent :
 le chauffeur de la voiture de maître Untel avait pris le véhicule **à l'insu de son propriétaire** et était
 sorti en promenade **avec sa maîtresse** ; il roulait à vive allure, a écrasé un enfant, ne s'est pas arrêté et
 a poursuivi sa course — « ويُقال إنّه كان في حالة سُكْر ». **Trois mois plus tard**, les journaux publient la
 nouvelle suivante : « وُجد السجين صادق الضّايع سائق السيّارة الّتي رهست ولدا منذ ثلاثة شهور مشنوقًا في زنزانته
 وكان قد حُكم عليه بالسجن عشر سنوات » ; l'enquête a établi qu'il s'agissait d'un **suicide**, et l'on a trouvé
 dans la poche du pendu un papier portant cette phrase, écrite d'une écriture à peine lisible :
-**« تبًّا لدُنْيا لا مَجَالَ فيهَا لصَادقٍ »**.
+**« تَبًّا لِدُنْيَا لاَ مَجَالَ فِيهَا لِصَادِقٍ »**.
 
 ##### 5.2 — « التّعريف بالكاتب » (p.257) — verbatim
 
@@ -7017,12 +7020,12 @@ _(Photographie de ميخائيل نعيمة — figure non rendue.)_
 
 > ■ فسّر صادق فشله في الحياة بسوء الحظّ. فهل تشاطره الرّأي؟ لماذا؟
 > ■ لو اقترف أحد أصدقائك ذَنْبًا وكنتَ شاهدا عليه في ذلك فما هو الموقف الّذي تتّخذه منه؟
-> ■ قارن بين شخصيّة الصبّيّ في «نبّوت الخفير» وشخصيّة «صادق». إلى أيّهما تميل أكثر؟ علّل جوابك.
+> ■ قارن بين شخصيّة الصّبيّ في «نبّوت الخفير» وشخصيّة «صادق». إلى أيّهما تميل أكثر؟ علّل جوابك.
 
 ##### 5.5 — « أُحَرِّرُ » (p.258) — 3 sujets, verbatim
 
-> 1- لو كان «صادق» واحدا من أصدقائك وعبّر لك عن ضيقه بالحياة ويأسه منها فبمَ كنت تنصحه ؟ ابنِ حوارا من عشرْ
-> مخاطبات في الغرض. أو حرّر في ذلك نصّا من عَشَرَة أسطر.
+> 1- لو كان «صادق» واحدا من أصدقائك وعبّر لك عن ضيقه بالحياة ويأسه منها فبمَ كنت تنصحه ؟ ابن حوارا من عَشْرِ
+> مخاطبات في الغرض. أو حرّر في ذلك نصّا من عَشَرَةِ أسطر.
 > 2- بين وقوع حادث المرور والإعلان عنه في الصّحف وقعت أحداث لم يذكرها الكاتب. اذكرها مع المحافظة على نفس
 > البناء القصصي. (انظر الورقة المنهجيّة الخاصّة بالزّمن القصصي)
 > 3- تولّ دور قاضي التّحقيق واجعل القصّة تنتهي بانكشاف الحقيقة وافتضاح أمر المحامي. حرّر في ذلك فقرة من سبعة
@@ -7042,7 +7045,7 @@ _(Photographie de ميخائيل نعيمة — figure non rendue.)_
 > 1- «قرأ في بعض الصحف أنّ محاميًا يفتّش عن سائق».
 >
 > - «أصبح صادقٌ يعمل سائقَ مُحامٍ».
-> - «مُشَغَّلُ صادقٍ مُحامٍ مشهورٌ».
+> - «مُشَغِّلُ صادقٍ مُحامٍ مشهورٌ».
 >   \* (مُحامٍ) : اسمٌ منقوص نكرة يرد على هذه الصّورة في حالتي الرفع والجرّ. وتظهر الياء المفتوحة في حالة النصب :
 >   (مُحاميًا).
 > - أدخل على الاسم المنقوص (مُحامٍ) أداة التعريف (ال) في الجمل السابقة.
@@ -7069,14 +7072,15 @@ _(Photographie de ميخائيل نعيمة — figure non rendue.)_
 ##### 5.8 — « فائدة » (p.260) : الحوار الباطنيّ — encadré intégral, verbatim
 
 > **الحوار الباطنيّ**
-> يقْتضى الحوارُ وجودَ طرفيْنِ حاضريْنِ في مشهدٍ واحدٍ، ويتمُّ بيْنَهُمَا تبادلُ الاضطلاعِ بالقولِ فيكونُ كلٌّ
-> منهُما مخاطِبًا حينا ومخاطَبًا حينا آخرَ. والحوارُ الباطنيُّ أيضًا محتاجٌ إلى طرفيْنِ هما «الأنا» المخاطِبُ
-> و«الأنا» الذي يقنع بالتّقبّلِ، ويتركُ مجالَ القولِ كلَّه للشخصيّة المخاطِبة. والشخصيّةُ القصصيّةُ لحظةَ
-> اضطلاعِها بالحوارِ الباطنيّ تُجرِّدُ من ذاتِها «مخاطَبَا» تتوجَّهُ إليه بالقولِ ومنْ هذه الزّاويةِ عُرِّفَ
-> الحوارُ الباطنيُّ بكونه «خطابًا تُكلِّمُ فيه الشخصيّةُ ذاتَها» فنحنُ في هذه الحالةِ إزاءَ وجهيْنِ منَ
-> الشخصيّةِ أو إزاءَ شخصيّتيْنِ موحّدتيْنِ الأصلِ لانتسابِهما إلى ذاتٍ واحدةٍ لكنّهما مُختلفتانِ في كلّ ماعدَا
-> ذلكَ (الملامح – الأحاسيس) ولهذا كثيرا ما يكونُ الحوارُ الباطنيُّ الذي تُجريهِ الشخصيّةُ في لحظةٍ مَا مع
-> وجهٍ لها مَضَى تعميقًا للإحساسِ بالتّصادُمِ بين هُويّتيْنِ هويّةِ الشخصيّةِ ماضيًا وهويّتِها حاضرًا.
+> يقْتضى [sic] الحوارُ وجودَ طرفيْنِ حاضريْنِ في مشهدٍ واحدٍ، ويتمُّ بَيْنَهُمَا تبادلُ الاضطِلاَعِ بالقولِ
+> فيكونُ كلٌّ منهُما مخاطِبًا حينا ومخَاطَبًا حينا آخرَ. والحوارُ الباطنيُّ أيضًا محتاجٌ إلى طرفيْنِ هما
+> «الأنا» المخاطِبُ و«الأنا» الّذي يقنع بالتّقبّل، ويتركُ مجالَ القول كلّه للشخصيّةِ المخاطِبَةِ. والشخصيّةُ
+> القصصيّةُ لحظةَ اضطلاعِهَا بالحوارِ الباطنِيّ تُجرِّدُ من ذاتِهَا «مخاطَبا» تتوجَّهُ إليهِ بالقولِ ومنْ هذهِ
+> الزّاويةِ عُرِّفَ الحوارُ الباطنيُّ بكونه «خطابًا تُكلِّمُ فيه الشخصيّةُ ذاتَها» فنحنُ في هذهِ الحالة إزاءَ
+> وجهيْن منَ الشخصيّةِ أو إزاءَ شخصيّتينِ موحّدتيْ الأصلِ لانتسابِهما إلى ذاتٍ واحدةٍ لكنّهما مُختلِفتَان في
+> كلّ ماعدَا ذلِكَ (الملامح – الأحاسيس) ولهذا كثيرا ما يكونُ الحوارُ الباطنيُّ الذي تُجْريهِ الشخصيّةُ في
+> لحظةٍ مَا مع وجهٍ لها مَضَى تعميقًا للإحساسِ بالتَّصادُمِ بين هُوِيتيْن هويّةِ الشخصيّةِ ماضِيًا وهويّتِها
+> حاضرًا.
 >
 > عن الصّادق قسومة
 > طرائق تحليل القصّة
@@ -7088,7 +7092,7 @@ banc devant des jets d'eau.)_
 ##### 5.9 — « ورقة منهجيّة » (p.261) : الشخصيّة القصصيّة — encadré intégral, verbatim
 
 > **الشّخصيّة القصصيّة**
-> الشّخصيّةُ القصصيّةُ هي شخص خياليّ، وهي عنصر فنّيّ ضروريّ لبناء العالم القصصيّ لأنّها هي الّتي تنجز الأعمال
+> الشّخصيّة القصصيّة هي شخص خياليّ، وهي عنصر فنّيّ ضروريّ لبناء العالم القصصيّ لأنّها هي الّتي تنجز الأعمال
 > والأقوال وتتجسّم فيها الأحوال، وعبر هذا جميعه يتحقّق فعل القراءة لهذا يخصّ الكتاب الشّخصيّة القصصيّة
 > بالاهتمام في عدّة مستويات نذكر منها :
 >
@@ -7121,9 +7125,9 @@ banc devant des jets d'eau.)_
 
 **Encadré « تمهيد » (p.262), verbatim :**
 
-> «الواقعيّةُ» هي تصويرُ الواقع وتفسيرُه وكشفُ أسراره ... لذلك اعتبر الكاتبُ الفرنسيُّ بلزاك (1799 / 1850)
-> نفسه «سكرتير مُجتمعه» واعتبر الكاتبُ الرّوسيُّ تولستوي (1828/1910) أحبَّ أبطال قصصِه إلى نفسِه هو
-> «الحقيقة». لكن أين الواقعيُّ منَ المتخيّل الحكائيّ في أقصوصة «المروّضُ والثورُ»؟
+> «الواقعيّةُ» هي تصويرُ الواقع وتفسيرُه وكشفُ أسراره ... لذلك اعتبرَ الكاتبُ الفرنسيُّ بلزاك (1799 / 1850)
+> نفسه «سكرتيرَ مُجتَمعِهِ» واعتبرَ الكاتبُ الروسيُّ تولستوي (1910/1828) أحبّ أبطالِ قصصهِ إلى نفسِهِ هو
+> «الحقيقة». لكن أين الواقعيُّ منَ المتخيّلِ الحكائيِّ في أقصوصةِ «المروّضُ والثّورُ»؟
 > عن الطاهر الهمّامي. مع الواقعيّة في الأدب والفنّ.
 > دار النشر للمغرب العربيّ. 1984 ص 58
 
@@ -7133,12 +7137,12 @@ l'arène — figure non rendue.)_
 **شرح المفردات — gloses marginales, verbatim :**
 
 - 1- موته (حتفه)
-- 2- مزدانة بالرَّيش (المُراشة)
+- 2- مزدانة بالرّيش (المُراشة)
 - 3- الأماكن الخشنة (الأحْراش)
-- 4- الحسان (المَطْهَمات)
+- 4- الحِسان (المُطَهَّمات)
 - 5- مغطّيَين (مُجلّلَيْن)
 - 6- ما يُصلح (ما يُرتَق)
-- 7- بالغوارب طعنه (أثخنوا)
+- 7- بالغوا في طعنه (أثخنوا)
 - 8- ما بين الظهر والعنق (غاربه)
 - 9- مأخوذا (مسْهُوبًا)
 - 10- مُترنّحا (ثمِلاً)
@@ -7147,61 +7151,55 @@ l'arène — figure non rendue.)_
 - 13- غطّى (وخَط)
 - 14- رعبا (فرَقًا)
 
-**Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** dans une ville d'**Andalousie** vivait un
-**مروّض** (dompteur/torero) d'exception, célèbre pour l'art avec lequel il jouait des cornes du taureau et
-l'affaiblissait par degrés, jusqu'à ce que la bête vienne d'elle-même au-devant de sa mort (« لاقتطاف حتفه »).
-Son nom attirait les amateurs des confins du pays des semaines à l'avance, et les assemblées ne parlaient que
-de lui pendant tout ce temps. Lors d'une de ces corridas, les sièges sont pleins, l'arène comble, la reine a
-pris place à la tribune d'honneur ; le **شيخ المدينة** jette dans l'arène la clef du **الدّاموس**, et le
-héros — **المروّض**, coiffé de sa large toque emplumée (« المُراشة ») — relève le gant ; le verrou est levé et
-**le taureau** s'élance, noir de jais, fuyant l'obscurité et l'étroitesse, et s'avance dans l'arène. Le
-narrateur rappelle qu'on l'a fait venir du désert, où les taureaux de combat naissent libres, mis bas par
-leurs mères en pleine liberté, achevant leur croissance et prenant leurs muscles à se balancer parmi herbes,
-broussailles (« الأحراش ») et femelles superbes (« المطهّمات ») — et qu'à six ou sept ans leur vie heureuse
-s'achève par un combat fameux, après qu'ils s'en sont défendus avec fierté et orgueil. Le taureau montre à
-l'épreuve sa férocité et sa lenteur calculée : il fait halte devant chaque mouvement — noblesse de sa race —,
-gardée pour une joute de ce rang. Debout au milieu de l'arène, il hume l'air, caresse ses jarrets de sa longue
-queue, éprouve l'espace. Deux **cavaliers** bardés le provoquent de leurs lances : il ne bronche pas, puis
-charge et renverse l'un ; une poussière monte, le cheval se dérobe, ses entrailles pendent, bleuâtres, dans la
-poussière ; le taureau manque d'éventrer le cavalier et de le rejoindre, n'était l'autre cavalier qui le
-détourne. Les coups de lance se succèdent entre ses épaules ; les cavaliers sont désarçonnés ; **huit** de leurs
-montures sont abattues — irréparables (« ما يُرتَق ») — et l'on doit tirer les mules hors de l'arène. Les
-cavaliers se retirent après avoir criblé son garrot (« أثخنوا غاربه ») de coups ; viennent alors les
-**رّاجلون** (piétons), trois d'entre eux : l'un agite la bannière rouge, la folie prend le taureau (« فجُنّ
-جُنونه ») qui le charge et l'atteint ; les banderilles volent ; il en reçoit de légères et de plantées ; ses
-naseaux s'élargissent, ses yeux blanchissent, il devient une masse de nerfs tendus, poursuivant la bannière
-d'une obstination animale stupide, ne voyant qu'elle, **مسْهُوبًا** par sa couleur rouge, indifférent à la
-personne qui la lui plante, jusqu'à ce que quatre harpons se dressent entre ses épaules et que son sang coule.
-**Le héros** — المروّض — observe et mesure ses mouvements ; le voyant **ثمِلاً** (titubant) de douleur et
-d'épuisement, il s'avance, mince, élégant dans son costume brodé et son pantalon ajusté ; le public le salue
-par une tempête d'applaudissements ; il se tourne vers son adversaire, **ثابت الجنان**, maîtrisant ses gestes,
-une courte épée acérée dans la main droite, la **حريرة** (l'étoffe rouge) dans la gauche : la rencontre doit
-laisser l'un des deux mort hors de l'arène — au taureau la force, à l'homme la raison. Il déploie l'étoffe,
-d'un rouge sang, à sa droite, et la meut ; la bête charge ; l'étoffe voltige et se dérobe, le fauve la
-poursuit, et l'homme trace des cercles et des passes agiles, la bête à ses trousses, tandis que le sang lui
-zèbre (« وخَط ») les yeux. Il fond sur elle, pose doucement son bras sur son échine puis l'écarte : sa fureur
-en redouble ; ses mouvements deviennent une folie désespérée, tout en elle bouge et halète, tout sauf la
-raison — elle est absente, alors que devant elle **المروّض** se tient fixe, immobile, sans un geste, tout en
-elle au repos **sauf** la raison, qui veille, aux aguets. **Le taureau ne bouge plus.** Il lève vers l'homme
-**deux yeux humains, intelligents** — et l'homme prend peur (« فارتاع الرّجل »). La bête est revenue à sa
-raison ; il se dit qu'elle a acquis ce qui a manqué à ses jours : une raison ; et que, pour ce qu'il a commis
-dans sa vie de bestialité, elle ne se soucie plus de l'étoffe rouge, mais de celui qui la tient. La raison de
-l'homme s'envole, ses nerfs le lâchent, il agite l'étoffe de gestes fébriles — et **voit le taureau sourire**,
-le regard porté à sa poitrine, pointant sur lui ses deux cornes meurtrières. Il crie : **« – به عقلٌ، به
-عقلٌ. »** Il jette l'étoffe à terre, déclare qu'il ne combattra pas **ce** taureau-là, que **le jeu est fini** et
-que sa vie sportive l'est avec lui. Le **شيخ المدينة** et le **comité de la fête** accourent, lui demandent ce
-qu'il a — la peur l'aurait-elle effleuré ? Il répond : **« – أي نعم. »** Et il ajoute : les six quintaux de
-muscle et de nerf n'auraient pas suffi à le faire reculer, n'était ce qu'il a vu en eux **de raison**. Il leur
-demande de laisser sortir le taureau, contre le prix entier de la bête, estimé **quatre mille riyals**. Ils
-acceptent. On lui demande d'en dire plus : le taureau lui cligne de l'œil — « هيّا بنا » — et **tous deux
-disparaissent dans les replis de la montagne, en conversant**.
+**Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** dans une ville d'**Andalousie** vivait un **مروّض**
+(torero) d'exception, célèbre pour l'art avec lequel il **jouait des émotions des taureaux** (« التّلاعب
+بعواطفها ») et les affaiblissait par degrés, jusqu'à ce que la bête vienne docilement au-devant de sa mort («
+لاقتطاف حتفه »). Son nom attirait les amateurs des confins du pays des semaines à l'avance. Lors d'une de ces
+corridas, l'arène est comble, la reine est à la tribune d'honneur et autorise le combat ; le **شيخ المدينة**
+jette la clef du **الدّاموس**, que le héros attrape dans son large chapeau emplumé (« المُراشة ») ; la porte est
+levée et **le taureau**, noir, s'élance, fuyant l'obscurité et l'étroitesse. Le narrateur rappelle d'où il vient
+: de la steppe (« الفلاة »), où les taureaux de combat grandissent libres, parmi herbes, broussailles (« الأحراش
+») et belles femelles (« المطهّمات ») ; à six ou sept ans leur vie heureuse s'achève dans un combat mémorable,
+après qu'ils l'ont défendue avec fierté. Celui-ci a montré à l'épreuve une férocité et une violence
+particulières à chaque mouvement : on l'a compté parmi les plus nobles de sa race et réservé à un combat de ce
+rang. Il voit deux **cavaliers** caparaçonnés le provoquer de leurs lances : aussitôt il baisse la tête et
+charge ; la poussière retombée, un cheval gît éventré sur son cavalier, les entrailles se tordant à terre «
+comme des serpents bleus ». Il achèverait l'homme si l'autre cavalier ne l'attirait ; tandis qu'il soulève
+celui-ci et sa monture sur ses cornes, le cavalier lui porte le premier coup entre les épaules. Les cavaliers se
+succèdent ; il abat **huit** de leurs chevaux, que des mules traînent hors de l'arène pour qu'on y recouse ce
+qui peut l'être (« ما يُرتَق »). Les cavaliers se retirent après lui avoir criblé le garrot (« أثخنوا غاربه ») ;
+viennent les **راجلون** (hommes à pied), trois : l'un agite la bannière rouge, le taureau devient fou (« فجُنّ
+جُنونه ») et la frappe ; elle s'envole, légère, au-dessus de son front, et l'homme plante sa pique. Naseaux
+dilatés, yeux blancs, il poursuit la bannière avec une obstination animale stupide, ne voyant qu'elle,
+**مسْهُوبًا** par sa couleur, indifférent à celui qui lui plante le fer, jusqu'à ce que quatre piques pendent
+entre ses épaules.
+**Le héros** observe et mesure ses mouvements ; le voyant **ثمِلاً** (titubant) de douleur et d'épuisement, il
+s'avance, mince, élégant, salue le public, qui applaudit ; il fait face à son adversaire, **ثابت الجنان**, une
+courte épée dans la main droite, la **حريرة** dans la gauche : l'un des deux sortira mort. « للثّور القوّة
+وللإنسان العقل ». Il déploie l'étoffe, d'un rouge sang, et la meut ; la bête charge ; l'étoffe trace croissants
+(« أهلّة »), cercles et feintes, la bête à ses trousses, le sang lui couvrant (« وخَط ») les yeux. Elle fond sur
+l'étoffe : l'homme lève doucement le bras et l'étoffe la caresse de la tête à la queue, ce qui ranime sa rage.
+Tout en elle bouge, halète et souffle, **sauf la raison**, absente ; devant elle, le مروّض est immobile, tout en
+lui est au repos **sauf la raison**, éveillée et prête.
+**Puis le taureau ne bouge plus.** Il lève vers l'homme **deux yeux humains, intelligents** — et l'homme prend
+peur (« فارتاع الرّجل »). La bête est revenue à la raison : **elle se souvient qu'elle en avait une autrefois,
+car c'est un être humain métamorphosé (« ممسوخ ») pour une faute commise dans sa vie humaine**. Elle ne se
+soucie plus de l'étoffe rouge, mais de celui qui la tient. L'homme perd la tête de frayeur (« فرَقًا »), agite
+nerveusement l'étoffe, **voit le taureau sourire** et regarder sa poitrine, les deux cornes pointées sur lui. Il
+crie : **« به عقلٌ، به عقلٌ. »** Il jette l'étoffe, déclare qu'il ne combattra pas **ce** taureau-là, que **le
+jeu est fini** et sa vie sportive avec lui. Le **شيخ المدينة** et le **comité de la fête** accourent : la
+lâcheté l'aurait-elle effleuré ? Il répond : **« أي نعم. »** Et il ajoute que les six quintaux de muscles et de
+nerfs ne l'auraient pas fait reculer, n'était la raison qu'il y a vue. Il les prie de le laisser sortir avec le
+taureau **contre toute sa fortune à lui**, estimée à **quatre mille mille (quatre millions) de riyals** (« أربعة
+آلاف ألف من الرّيالات »). Ils acceptent. On lui demande d'en dire plus ; le taureau lui cligne de l'œil : « هيّا
+بنا » — et **tous deux disparaissent dans les replis de la montagne, en conversant**.
 
 ##### 6.2 — « التّعريف بالكاتب » (p.264–265) : « خريّف يحدّثك عن نفسه »
 
 **Nature** : autoportrait **à la première personne**, extrait d'une lettre — donc œuvre sous droits :
 **résumé fidèle** ci-dessous, référence et notes transcrites verbatim.
 
-Né le **4-10-1917 à نفطة**, d'un père de Nefta et d'une mère tunisoise. Études à **مدرسة السلام القرآنية**
+Né le **10 avril 1917 à نفطة** (imprimé « 10-4 من سنة 1917 »), d'un père de Nefta et d'une mère tunisoise. Études à **مدرسة السلام القرآنية**
 puis au **مكتب دار الجلد** jusqu'au certificat d'études primaires en **1932** ; entre à la **المدرسة العلويّة**,
 en est **renvoyé au bout de deux ans**, et se replie sur l'écriture pour se distraire — projets de pièces de
 théâtre et articles. Exerce divers métiers : fabrication de **boîtes de حلقوم**, fabrication de la
@@ -7277,8 +7275,8 @@ _(Photographie de البشير خريّف — figure non rendue.)_
 
 ##### 6.7 — « أعرف » → « ومضة بلاغيّة » (p.267) : المجاز العقليّ — verbatim
 
-> – «فجُنَّ جُنونُ الثّور وطعن الرّاية الحمراء».
-> أسنَدَ الكاتب فعل «يُجنَّ» إلى المصدر «جنون» بدلا من إسناده إلى الثّور. وهذا الإسناد المجازيّ يسمّى «مجازا
+> – «فجُنّ جُنون الثّور وطعن الرّاية الحمراء».
+> أسنَدَ الكاتب فعل «يُجنّ» إلى المصدر «جنون» بدلا من إسناده إلى الثّور. وهذا الإسناد المجازيّ يسمّى «مجازا
 > عقليًّا».
 > والّذي سوّغ هذا الإسناد هو العلاقة المصدريّة بين الفعل «جُنّ» والمصدر «جنون».
 
@@ -7346,85 +7344,84 @@ _(Photographie de البشير خريّف — figure non rendue.)_
 **شرح المفردات — gloses marginales, verbatim :**
 
 - 1- تقدّموا ببطء (فدَلَفُوا)
-- 2- الغُبار (غِبْرَةٌ)
+- 2- الغُبار (غَبْرَةٌ)
 - 3- الشأن أو الأمر صغر أو عظم (الخَطْب)
 - 4- أظهر له العداوة (المجنّ)
 
 **Résumé de l'أقصوصة (droits d'auteur — non recopiée) :** le train atteint un **service gouvernemental** et
-déverse ses passagers — tous des **ouvriers** — comme un arbre laisse tomber ses feuilles un jour de grand
-vent. Ils marchent en bourdonnant comme des abeilles, sur le même chemin parcouru des milliers de fois,
-rampant comme des tortues, ne regardant ni devant ni autour, allant comme vont les bêtes qui connaissent leur
-route à force de l'avoir foulée. Ils n'ont jamais réfléchi à leur journée — pourquoi le feraient-ils ? tous
-leurs jours se ressemblent : à **8 h** ils entrent, à **11 h** ils déjeunent, à **15 h** ils sortent. Leur seul
-espoir, pendant le travail, est que les aiguilles de la **grande horloge** fixée dans la vaste cour de
-l'atelier tournent vite jusqu'à 15 h, pour qu'ils s'en aillent en rendant grâce et se reposent ensuite tant
-qu'ils voudront. Ils regardent leur atelier comme une **prison** hideuse — et ils sont bien excusables : ses
-hauts murs extérieurs, ses fenêtres garnies de **barreaux de fer**, ne rappellent que les prisons. Ils
-franchissent la grande porte (« فدَلَفُوا »), le visage couvert de poussière (« غِبْرَةٌ ») ; ils n'aiment pas
-leur travail, et sans le besoin des quelques piastres qu'ils touchent, ils n'auraient jamais passé cette
-porte odieuse. Leur aversion ne tient pas à la dureté du travail — s'il ne s'était agi que du travail,
-l'affaire (« الخَطْب ») eût été légère et ils auraient aimé le lieu : ils ne travaillent pour ainsi dire pas,
-et ce qui les atteint n'est pas la fatigue. Ils ont pris le lieu en haine pour ce qu'ils y ont vu
-d'**anormal** — d'abord tenu pour étrange, puis répété au fil des jours jusqu'à leur faire détester le travail
-et **désespérer de la vie** : ils ont vu **le faux régner, le flatteur dominer, le titulaire d'un droit
-piétiné, un chef disposer des biens comme un héritier dilapide ceux de ses pères**.
-Un dialogue entre deux ouvriers l'illustre : l'un demande à l'autre pourquoi il est venu aujourd'hui, s'il a
-fini le travail **chez l'ingénieur** ; l'autre répond qu'il n'a pas fini mais est venu chercher **colle et
-clous** ; la menuiserie de **la chambre à coucher** n'est pas terminée parce que l'ingénieur lui a ordonné de
-**la peindre** ; « هنيئا لك ? » — « ستُحتسب لك أيّام الجمع » ; « أتحسدني على شيء سبقتني في الحصول على مثله ? » —
-« لا أحسدك على شيء ». Devant la porte de l'atelier, le **chef des ouvriers** est assis derrière une grande
-caisse de **jetons de cuivre ronds** gravés au numéro de chaque ouvrier : chacun prend le sien et va
-l'accrocher au **tableau de présence**, sur le clou qui lui est propre, pour attester sa présence. Un ouvrier
-s'avance et en prend **deux**, qu'il accroche à **deux clous** : ainsi **l'absent devient présent** et sa journée
-lui est comptée — « وبارك اللهُ في الحكُومة ». Les ouvriers passent leurs vêtements propres pour le **bleu de
-travail**, gagnent leurs postes, s'y tiennent debout à bavarder **sans travailler**, tandis que le **رقيب**
-(guetteur) fait le **guet** : le guetteur est un ouvrier **élu chaque jour**, chargé de surveiller les voies et
-les fenêtres ; s'il aperçoit **l'ingénieur** ou **le directeur**, il donne le signal d'alarme et la vie
-s'anime dans l'atelier. Vers 10 h, le guetteur voit l'ingénieur approcher, se pavanant dans son costume de
-soie blanche, une **rose rouge** à la poitrine, relevant la main de temps à autre pour rajuster son beau nœud
-de cravate ou les pans du mouchoir qui pend de sa poche : il siffle l'alerte — un **sifflement long et
-étiré** — et souffle à ceux de l'atelier « ميمي .. ميمي », sobriquet convenu pour l'élégant ingénieur. Chacun
-se hâte à son poste, l'un se précipite sur les boutons électriques : les machines tournent, le vacarme monte,
-les **rabots** montent et descendent sur les pièces de fer fixées dans les **étaux (المناجل)**, les **scies**
-se meuvent à l'unisson, comme un **orchestre**. L'ingénieur entre, de haute taille, en vêtements de soie
-propres, marchant avec superbe comme une **oie gâtée**, évitant d'approcher machines et ouvriers de peur de
-souiller ses habits — que diraient les fiancées qui l'attendent à la sortie si elles voyaient une tache d'huile
-défigurer le costume qu'il a mis tant d'art à composer ? Il promène son regard, voit un mouvement continu, se
-rassure, constate que le travail va **على ما يُرام وما يشتهي**, et regagne son bureau pour passer le reste de
-sa journée entre le café, les conversations téléphoniques et la réception des amis. L'ingénieur parti, un
-ouvrier court aux boutons et les coupe : les machines se taisent, les ouvriers reprennent leurs plaisanteries,
-certains cherchant un coin tranquille où s'abandonner au sommeil. Tout a une fin **sauf** le travail de cet
-atelier, qui n'en a pas. La journée touche à sa fin : les regards guettent l'horloge — la grande aiguille va
-achever son troisième tour après midi ; l'ennui paraît sur les visages, il leur semble qu'elle **retarde
-exprès**, voire s'arrête. Enfin elle a pitié, achève son tour, et **la cloche de la sortie** sonne : ils se
-précipitent, se bousculant des épaules, chacun voulant devancer son compagnon ; une joie inconnue le matin
-paraît sur les visages, une activité qui ne les avait jamais habités avant l'heure. Ils sortent **aussi vite
-qu'ils étaient entrés lentement**. La grande porte est **fermée** ; seul un **guichet** y est ouvert, ne
-laissant passer un homme que courbé, tête baissée, jambe levée, membres repliés. À la porte se tient un
-**garde** qui **palpe les poches des ouvriers** avant leur départ, pour vérifier qu'ils n'ont rien pris avec
-eux. Il s'acquitte de sa tâche en dévisageant : **l'ami passe en paix** ; qui n'est pas un ami subit **la
-fouille minutieuse**, et l'image de la fermeté et de la résolution se dessine sur le visage du **garde fidèle**.
-Un ouvrier s'avance, **rassuré** — il était du nombre des amis — sans se douter que le garde lui a **retourné
-sa veste (قد قَلَبَ له ظهر المجنّ)** : il lui avait déplu que l'ouvrier passe devant son café en compagnie
-d'amis sans lui présenter les salutations dues à son rang, ni faire ce que doit un obligé envers son
+déverse ses passagers — tous des **ouvriers** — comme un arbre laisse tomber ses feuilles un jour de grand vent.
+Ils marchent en bourdonnant comme des abeilles, sur le même chemin parcouru des milliers de fois, rampant comme
+des tortues, ne regardant ni devant ni autour, allant comme vont les bêtes qui connaissent leur route à force de
+l'avoir foulée. Ils n'ont jamais réfléchi à leur journée — pourquoi le feraient-ils ? tous leurs jours se
+ressemblent : à **8 h** ils entrent, à **11 h** ils déjeunent, à **15 h** ils sortent. Leur seul espoir, pendant
+le travail, est que les aiguilles de la **grande horloge** fixée dans la vaste cour de l'atelier tournent vite
+jusqu'à 15 h, pour qu'ils s'en aillent en rendant grâce et se reposent ensuite tant qu'ils voudront. Ils
+regardent leur atelier comme une **prison** hideuse — et ils sont bien excusables : ses hauts murs extérieurs,
+ses fenêtres garnies de **barreaux de fer**, ne rappellent que les prisons. Ils franchissent la grande porte («
+فدَلَفُوا »), le visage couvert de poussière (« غَبْرَةٌ ») ; ils n'aiment pas leur travail, et sans le besoin
+des quelques piastres qu'ils touchent, ils n'auraient jamais passé cette porte odieuse. Leur aversion ne tient
+pas à la dureté du travail — s'il ne s'était agi que du travail, l'affaire (« الخَطْب ») eût été légère et ils
+auraient aimé le lieu : ils ne travaillent pour ainsi dire pas, et ce qui les atteint n'est pas la fatigue. Ils
+ont pris le lieu en haine pour ce qu'ils y ont vu d'**anormal** — d'abord tenu pour étrange, puis répété au fil
+des jours jusqu'à leur faire détester le travail et **mal augurer de la vie** (« يُسيئون الظنّ بالحياة ») : ils
+ont vu **le faux régner, le flatteur dominer, le titulaire d'un droit piétiné, un chef disposer des biens comme
+un héritier dilapide ceux de ses pères**. Un dialogue entre deux ouvriers l'illustre : l'un demande à l'autre
+pourquoi il est venu aujourd'hui, s'il a fini le travail **chez l'ingénieur** ; l'autre répond qu'il n'a pas
+fini mais est venu chercher **colle et clous** ; la menuiserie de **la chambre à coucher** n'est pas terminée
+parce que l'ingénieur lui a ordonné de **la peindre** ; « هنيئا لك ? » — « ستُحتسب لك أيّام الجمع » ; « أتحسدني
+على شيء سبقتني في الحصول على مثله ? » — « لا أحسدك على شيء ». Devant la porte de l'atelier, le **chef des
+ouvriers** est assis derrière une grande caisse de **jetons de cuivre ronds** gravés au numéro de chaque ouvrier
+: chacun prend le sien et va l'accrocher au **tableau de présence**, sur le clou qui lui est propre, pour
+attester sa présence. Un ouvrier s'avance et en prend **deux**, qu'il accroche à **deux clous** : ainsi
+**l'absent devient présent** et sa journée lui est comptée — « وبارك اللهُ في الحكُومة ». Les ouvriers passent
+leurs vêtements propres pour le **bleu de travail**, gagnent leurs postes, s'y tiennent debout à bavarder **sans
+travailler**, tandis que le **رقيب** (guetteur) fait le **guet** : le guetteur est un ouvrier **élu chaque
+jour**, chargé de surveiller les voies et les fenêtres ; s'il aperçoit **l'ingénieur** ou **le directeur**, il
+donne le signal d'alarme et la vie s'anime dans l'atelier. Vers 10 h, le guetteur voit l'ingénieur approcher, se
+pavanant dans son costume de soie blanche, une **rose rouge** à la poitrine, relevant la main de temps à autre
+pour rajuster son beau nœud de cravate ou les pans du mouchoir qui pend de sa poche : il siffle l'alerte — un
+**sifflement long et étiré** — et l'on chuchote dans l'atelier « ميمي .. ميمي », sobriquet convenu pour
+l'élégant ingénieur. Chacun se hâte à son poste, l'un se précipite sur les boutons électriques : les machines
+tournent, le vacarme monte, les **limes** (المبارد) montent et descendent sur les pièces de fer fixées dans les
+**étaux (المناجل)**, les **scies** se meuvent à l'unisson, comme un **orchestre**. L'ingénieur entre, de haute
+taille, en vêtements de soie propres, marchant avec superbe comme une **belle coquette** (« غادة مدلّة معجبة »),
+évitant d'approcher machines et ouvriers de peur de souiller ses habits — que dirait sa fiancée, qu'il doit
+retrouver à la sortie, si elle voyait une tache d'huile défigurer le costume qu'il a mis tant d'art à composer ?
+Il promène son regard, voit un mouvement continu, se rassure, constate que le travail va **على ما يُرام وما
+يشتهي**, et regagne son bureau pour passer le reste de sa journée entre le café, les conversations téléphoniques
+et la réception des amis. L'ingénieur parti, un ouvrier court aux boutons et les coupe : les machines se
+taisent, les ouvriers reprennent leurs plaisanteries, certains cherchant un coin tranquille où s'abandonner au
+sommeil. Tout a une fin **sauf** le travail de cet atelier, qui n'en a pas. La journée touche à sa fin : les
+regards guettent l'horloge — la grande aiguille va achever son troisième tour après midi ; l'ennui paraît sur
+les visages, il leur semble qu'elle **retarde exprès**, voire s'arrête. Enfin elle a pitié, achève son tour, et
+**la cloche de la sortie** sonne : ils se précipitent, se bousculant des épaules, chacun voulant devancer son
+compagnon ; une joie inconnue le matin paraît sur les visages, une activité qui ne les avait jamais habités
+avant l'heure. Ils sortent **aussi vite qu'ils étaient entrés lentement**. La grande porte est **fermée** ; seul
+un **guichet** y est ouvert, ne laissant passer un homme que courbé, tête baissée, jambe levée, membres repliés.
+À la porte se tient un **garde** qui **palpe les poches des ouvriers** avant leur départ, pour vérifier qu'ils
+n'ont rien pris avec eux. Il s'acquitte de sa tâche en dévisageant : **l'ami passe en paix** ; qui n'est pas un
+ami subit **la fouille minutieuse**, et l'image de la fermeté et de la résolution se dessine sur le visage du
+**garde fidèle**. Un ouvrier s'avance, **rassuré** — il était du nombre des amis — sans se douter que le garde
+est **devenu son ennemi (قد قَلَبَ له ظهر المجنّ)** : il lui avait déplu que l'ouvrier passe devant son café en
+compagnie d'amis sans lui présenter les salutations dues à son rang, ni faire ce que doit un obligé envers son
 bienfaiteur ; il en a fait le secret de son cœur, a attendu l'occasion — et l'occasion s'offre enfin de lui
-faire connaître sa mesure. Le garde **l'arrête**, se renfrogne, palpe ses poches, y sent quelque chose, y
-plonge la main et **en sort un entonnoir de fer-blanc (قمعًا من الصفيح)**. L'ouvrier ne se trouble pas : il
-sourit, croyant que le garde le **taquine** comme à l'accoutumée, et lui arrache l'entonnoir en le rabrouant
-pour rire : « – هات ياابن الكلب القمعَ. » Mais le garde reste sombre et dit avec rigueur : « – جناية أخرى.
-اعتداءٌ على موظّف أثناء تأدية وظيفته والله لأبلغنَّ كلّ هذا المدير. » Il exécute son serment ; l'affaire
-parvient au directeur ; l'ouvrier se tient **tremblant** ; le directeur l'injurie, le maudit, le menace. Suit
-un dialogue : « – سامحني يابك. كانت غلطةً، أقسم أنّي لن أعود إليها أبدًا. » — « – لن أسامحك أبدًا. تسرق قمعًا
-... قمعًا؟ يا لصّ ... يا قذر. » — « – ما سرقتُه. » — « – اخرسْ. والله لأُبلغنَّ الأمر للنّيابة. » L'ouvrier
-pleure et supplie, demandant au directeur de lui infliger n'importe quelle peine **sauf** d'en référer au
-parquet ; le directeur refuse, tend la main vers le téléphone, le décroche et dit : « – لو أنّك اقترفت أيّ ذنب
-إلاّ السّرقة لغفرتُ لك. ولعفوتُ عنك، أمّا السّرقةُ فلا أعفو عنها أبدًا ... أبدًا يا لصّ. يا دنيء. » L'ouvrier
-est **livré au parquet**, et le garde reçoit la **promesse d'une prime**, pour être un **bon exemple** à ses
-collègues les gardes. Le garde se poste alors à la grande porte, **les veines gonflées d'orgueil**, tortillant
-ses moustaches — et il aperçoit la **luxueuse voiture du directeur** qui approche, suivie d'**une autre voiture
-bourrée des biens du service (غاصّة بخيرات المصلحة)**. Il ouvre **les deux battants** de la porte et **s'incline
-jusqu'à ce que son front touche presque le sol** ; les deux voitures sortent **en paix**, vers la maison du
-directeur, **florissante des biens du gouvernement**. Dernière ligne (l. 100) : **« وبَارك اللهُ في الحكُومة. »**
+faire connaître sa mesure. Le garde **l'arrête**, se renfrogne, palpe ses poches, y sent quelque chose, y plonge
+la main et **en sort un entonnoir de fer-blanc (قمعًا من الصفيح)**. L'ouvrier ne se trouble pas : il sourit,
+croyant que le garde le **taquine** comme à l'accoutumée, et lui arrache l'entonnoir en le rabrouant pour rire :
+« – هات ياابن الكلب القمعَ. » Mais le garde reste sombre et dit avec rigueur : « – جناية أخرى. اعتداءٌ على موظّف
+أثناء تأدية وظيفته والله لأبلغنَّ كلّ هذا المدير. » Il exécute son serment ; l'affaire parvient au directeur ;
+l'ouvrier se tient **tremblant** ; le directeur l'injurie, le maudit, le menace. Suit un dialogue : « – سامحني
+يابك. كانت غلطةً، أقسم أنّي لن أعود إليها أبدًا. » — « – لن أسامحك أبدًا. تسرق قمعًا ... قمعًا؟ يا لصّ ... يا
+قذر. » — « – ما سرقتُه. » — « – اخرسْ. والله لأُبلغنَّ الأمر للنّيابة. » L'ouvrier pleure et supplie, demandant
+au directeur de lui infliger n'importe quelle peine **sauf** d'en référer au parquet ; le directeur refuse, tend
+la main vers le téléphone, le décroche et dit : « – لو أنّك اقترفت أيّ ذنب إلاّ السّرقة لغفرتُ لك. ولعفوتُ عنك،
+أمّا السّرقةُ فلا أعفو عنها أبدًا ... أبدًا يا لصّ. يا دنيء. » L'ouvrier est **livré au parquet**, et le garde
+reçoit la **promesse d'une prime**, pour être un **bon exemple** à ses collègues les gardes. Le garde se poste
+alors à la grande porte, **les veines gonflées d'orgueil**, tortillant ses moustaches — et il aperçoit la
+**luxueuse voiture du directeur** qui approche, suivie d'**une autre voiture bourrée des biens du service (غاصّة
+بخيرات المصلحة)**. Il ouvre **les deux battants** de la porte et **s'incline jusqu'à ce que son front touche
+presque le sol** ; les deux voitures sortent **en paix**, vers la maison du directeur, **florissante des biens
+du gouvernement**. Dernière ligne (l. 100) : **« وبَارك اللهُ في الحكُومة. »**
 
 ##### 7.2 — « التّعريف بالكاتب » (p.274) — verbatim
 
@@ -8200,13 +8197,13 @@ Deux consignes, chacune dans un ovale blanc :
 
 8 مؤشّرات rayonnant autour du noyau (transcrits verbatim) :
 
-1. التعريف بالكتاب من الناحيتين الشكلية والمطبعية
+1. التعريف بالكتاب من الناحيتين الشكليّة والمطبعيّة
 2. الكشف عن البرنامج السّرديّ في الأثر
-3. التعرّف إلى محاور الاهتمام الرّئيسية في الأثر
+3. التعرّف إلى محاور الاهتمام االرّئيسيّة `[sic]` في الأثر
 4. تلخيص الأثر
 5. استخلاص الاتجاه الفكري أو المذهبي للأثر
-6. دراسة الشخصيات من حيث أصنافها ووظائفها والعلاقات بينها
-7. دراسة شخصيات الأثر من الناحية الاجتماعية
+6. دراسة الشخصيّات من حيث أصنافها ووظائفها والعلاقات بينها
+7. دراسة شخصيّات الأثر من الناحيّة `[sic]` الاجتماعيّة
 8. التعرّف إلى المقطع القصصيّ
 
 ---
@@ -8226,7 +8223,7 @@ Structure : un bloc central portant le titre, relié par flèches à 4 encadrés
 > \* ما توحي به الرّسوم على الغلاف إن وجدت.
 > \* ما في الرّسوم من صدى لمحتويات الأثر.
 > \* نوع الرّسوم أو الصّور على الغلاف إن وجدت.
-> \* علاقة العنوان بالصّور.
+> \* علاقة العنوان بالصوّر `[sic]`.
 
 ###### Encadré 3 — l'appareil liminaire (5 questions fermées)
 
@@ -8294,43 +8291,46 @@ photographique de l'auteur (ص324).
 
 ##### Résumé de l'أقصوصة (établi sur les 5 pages lues)
 
-Dans une bourgade rurale, la « مكنة » (la machine/le moulin à moteur) est perçue par les villageois comme un
-talisman incompréhensible ; ils attendent patiemment son bon vouloir et remercient Dieu de l'avoir près d'eux.
-Nul ne sait quand ni comment elle fut construite, sinon que le vieux cheikh الهادي en apporta les pièces.
-**الأسطى محمّد** en est le machiniste : taciturne, méticuleux, il en connaît chaque humeur, la nettoie, la graisse,
-l'allume, et ne parle jamais que d'elle ; hors de ce sujet, il se tait. Sa vie tient entière dans cette machine —
-il n'a plus d'épouse (morte), et son fils, qu'il voulait former au métier, a mal tourné et travaille désormais sur
-une charrette au البندر. Le propriétaire du moulin est **الحاجّ طه**, locataire de la machine, qui pèse les
-مقاطف et أجولة des clients dans la chambre à farine et cherche à les gruger sur la mesure.
+Dans une bourgade rurale, mettre en marche la « مكنة » (le moulin à moteur) passe pour un mystère que nul ne
+comprend ; les villageois attendent pourtant ce moment avec **impatience** (« بصبر فارغ ») et remercient Dieu
+d'avoir une مكنة toute proche. Nul ne sait quand elle fut bâtie ; le vieux cheikh الهادي prétend avoir vu de ses
+yeux la grue (الونش) qui en porta les pièces, mais les jeunes ne le croient pas.
+**الأسطى محمّد** en est le machiniste : méticuleux, il caresse la vieille mécanique, la graisse, chauffe la
+طاسة, lance la حدّافة, l'insulte quand elle refuse, la supplie, la cajole. Taciturne, il ne parle que d'elle. Sa
+vie y tient entière : sa femme est morte depuis longtemps, et son fils شحاتة, à qui il voulait transmettre le
+métier, a mal tourné et travaille sur une charrette au البندر. **الحاجّ طه** n'est pas le propriétaire mais le
+**locataire** de la مكنة (le propriétaire vit au البندر, et elle a souvent changé de mains) ; il pèse les مقاطف
+et les أجولة et cherche à tromper les clients sur la mesure. Mal payé, l'أسطى ne réclame jamais d'augmentation,
+par fierté ; les gens le croient orgueilleux ou malade.
 
-Un jour, **محمّد, le fils du الحاجّ طه**, entre dans la chambre du moteur et tente de toucher la grande volante
-(الحدّافة) ; l'أسطى le saisit brutalement par l'oreille et le chasse. L'enfant va se plaindre à son père, qui accourt,
-furieux, et congédie l'أسطى (« يا أسطى محمد... شوف لك شغله تانية »). Sans se révolter, l'أسطى boit son thé, arrête
-la machine, rassemble ses affaires et s'en va. Les villageois se pressent alors autour du حاجّ pour le faire revenir
-sur sa décision : en vain. La machine s'arrête ; le silence de la مكنة laisse le village sans farine, et l'on doit
-emprunter la دقيق. Le الحاجّ ramène successivement d'autres أسطاوات (trois, puis d'autres), tous mis en échec,
-et le village se moque d'eux et prédit leur départ ; l'أسطى محمّد, lui, savoure sa revanche et redevient un homme
-que l'on écoute et que l'on plaisante — pour la première fois on le trouve sympathique.
+Un jour, l'أسطى surprend le fils du الحاجّ طه qui essaie de toucher la حدّافة en marche ; voyant que la courroie
+va happer le vêtement de l'enfant, il le tire dehors par l'oreille. L'enfant va pleurer chez son père, qui
+accourt, furieux, et congédie l'أسطى (« يا أسطى محمد.... شوف لك شغله تانية... »). Sans se révolter, celui-ci
+boit son thé, arrête la machine, rassemble ses affaires et s'en va. Les villageois supplient en vain le حاجّ de
+revenir sur sa décision, puis l'أسطى de s'excuser : il refuse, certain que le حاجّ viendra bientôt le chercher.
+La مكنة se tait. Un premier أسطى, amené dès le lendemain du البندر, échoue ; puis trois autres, qui
+s'embrouillent et se disputent. L'أسطى محمّد rit et plaisante ; les gens découvrent un homme aimable et prennent
+son parti, bien qu'ils manquent de farine et doivent s'en prêter.
 
-Puis le حاجّ prend le train pour مصر et revient le même jour avec un jeune أسطى en bleu de travail
-(عفريته زرقاء). Les gens raillent sa jeunesse et sa peau lisse, et lui prédisent l'échec de ses prédécesseurs.
-L'أسطى محمّد, assis sur le pont de la ترعة, pérore devant l'assistance, sûr que ce صبيّ n'y arrivera pas.
-Puis la machine démarre : une تكتكة violente, puis le silence. L'assurance de l'أسطى se fissure ; malgré lui,
-ses pieds le ramènent vers la مكنة. Il s'assoit au bord du مصلّى, tendu, guettant le bruit du vapeur, un sourire
-incrédule aux lèvres — sourire qui s'élargit en voyant le jeune homme peiner sur la حدّافة, **puis s'éteint tout à fait**
-quand la machine s'emballe, tourne à pleine vitesse et que la cheminée lance ses ronds de fumée réguliers.
-N'y tenant plus, l'أسطى محمّد bondit, debout, incrédule à ce qu'il voit et entend. Le jeune مكانيسيان sort de la
-chambre, glorieux ; la foule l'entoure, le salue, le félicite, congratule le حاجّ et lui serre la main.
-**L'أسطى محمّد reste seul, planté à sa place**, ignoré, invisible aux yeux de tous. Avant de partir, il arrache de sa
-poitrine un long soupir brûlant, grommelle de dépit — tel un mari dont l'épouse a été surprise en flagrant délit
-d'infidélité — et lâche : « اللّه يلعن أبو صحابك.. » puis crache à pleine bouche.
+Puis le حاجّ prend le train pour مصر et revient le même jour avec un jeune أسطى en combinaison bleue (عفريته
+زرقاء). Les gens remarquent sa jeunesse et sa peau lisse, et lui prédisent l'échec de ses prédécesseurs. L'أسطى
+محمّد, assis sur le talus de la ترعة, assure que la مكنة jettera ce صبيّ dans le canal. Soudain éclate une تكتكة
+violente, puis elle cesse. L'inquiétude le gagne ; malgré lui, ses pieds le ramènent vers la مكنة. Il s'assoit
+au bord du مصلّى, un sourire incertain aux lèvres ; ce sourire s'élargit quand il voit le jeune homme se faire
+aider du حاجّ pour lancer la حدّافة, **puis s'éteint tout à fait** quand le piston tourne sans s'arrêter et que
+la cheminée lance ses ronds de fumée réguliers. Il bondit, refusant de croire ce qu'il voit et entend. Le jeune
+أسطى sort de la chambre, radieux ; la foule l'entoure, le salue, et félicite le حاجّ. **L'أسطى محمّد reste seul,
+planté à sa place**, sans que personne le remarque. Avant de partir, il pousse un long soupir brûlant, grommelle
+de dégoût — tel un mari qui surprend sa femme en train de le trahir — et lâche : « اللّه يلعن أبو صحابك.. »,
+puis crache à pleine bouche.
 
-_(Le même juron ferme et rouvre le texte : il est déjà prononcé, ص320, devant la machine récalcitrante.)_
+_(Le même juron est déjà prononcé p.320 (« اللّه يلعن أبو أصحابك... »), mais une fois la machine lancée, « بكلّ
+الحقد الرؤوف الّذي في قلبه عليها » : tendresse au début, dépit à la fin.)_
 
 ##### شرح المفردات (ص324) — appareil pédagogique, transcrit VERBATIM
 
 Note de lecture : les mots glosés sont imprimés **en rouge dans le texte**, affectés d'un exposant 1→14.
-La liste des gloses est imprimée en rouge, en pied de texte (ص324) :
+La liste des gloses est imprimée en bleu, en pied de texte (ص324) :
 
 > 1- الآلة الرّافعة 2- شجرة يشبه ثمرها التين من أصل إفريقي تتميّز بجودة خشبها 3- وعاء القاز لتسخين رأس الوابور 4- أداة الدّفع 5- الإسطوانة 6- الشمْع 7- الدّخان الخارج من المكنة 8- قطعة من قماش قطنيّ 9- مضخّة الماء 10- العجلة التي تدير السّير 11- أوعية للحبوب 12- أصول المهنة 13- صناديق الفاكهة 14- لباس أزرق تتصل فيه السّترة بالبنطال.
 
@@ -8348,10 +8348,10 @@ La liste des gloses est imprimée en rouge, en pied de texte (ص324) :
 | 8   | الأصطبة                            | 320 (l.28)  | قطعة من قماش قطنيّ                                     |
 | 9   | طلمبة                              | 321 (l.40)  | مضخّة الماء                                            |
 | 10  | الطارة                             | 321 (l.41)  | العجلة التي تدير السّير                                |
-| 11  | المقاطف والأجولة                   | 321 (l.52)  | أوعية للحبوب                                           |
+| 11  | المقاطف والأجولة                   | 321 (l.53)  | أوعية للحبوب                                           |
 | 12  | الكار                              | 321 (l.57)  | أصول المهنة                                            |
-| 13  | الأقفاص                            | 322 (l.62)  | صناديق الفاكهة                                         |
-| 14  | عفريته                             | 323 (l.107) | لباس أزرق تتصل فيه السّترة بالبنطال                    |
+| 13  | الأقفاص                            | 322 (l.63)  | صناديق الفاكهة                                         |
+| 14  | عفريته                             | 323 (l.108) | لباس أزرق تتصل فيه السّترة بالبنطال                    |
 
 ##### التعريف بالكاتب (ص324) — transcrit VERBATIM
 
@@ -8444,12 +8444,12 @@ Transcrit VERBATIM (ص325 puis ص326) :
 #### VII. ورقة منهجيّة — التعرّف إلى المحاور الأساسيّة الواردة في الأثر — ص327
 
 **Titre** : **التعرّف إلى المحاور الأساسيّة الواردة في الأثر**
-Noyau : **التعرّف إلى المحاور الأساسية الواردة في الأثر**. 6 bulles/encadrés, verbatim :
+Noyau : **التعرّف إلى المحاور الأساسيّة الواردة في الأثر**. 6 bulles/encadrés, verbatim :
 
-> – استخراج الحقول المعجمية المتواترة في الأثر.
-> – التّمييز بين الحقول المعجمية من ناحية الانتشار على الفضاء الورقيّ ومن ناحية عدد الكلمات ثمّ وضع عنوان لكلّ حقل من الحقول.
+> – استخراج الحقول المعجميّة المتواترة في الأثر.
+> – التّمييز بين الحقول المعجميّة من ناحية الانتشار على الفضاء الورقيّ ومن ناحية عدد الكلمات ثمّ وضع عنوان لكلّ حقل من الحقول.
 > – تصنيف الموضوعات وفق معايير محدّدة.
-> – استغلال الحقول المعجمية لتحديد الموضوعات المطروقة في الأثر.
+> – استغلال الحقول المعجميّة لتحديد الموضوعات المطروقة في الأثر.
 > – إبراز العلاقات بين الموضوعات المطروقة بواسطة خطاطة أو ترسيمة
 > – إسناد عنوان إلى كلّ موضوع.
 
@@ -8462,10 +8462,10 @@ Noyau : **التعرّف إلى المحاور الأساسية الواردة �
 > **1** — التعرّف إلى أزمنة القصّ وطرائق استعمالها.
 > **2** — تنظيم الأحداث على خطّ الزّمن
 > **3** — التّمييز بين ما هو أساسي وما هو كماليّ في القصّ
-> **4** — التّمييز بين قصّة الحدث وقصّة الشّخصية
-> **5** — التركيز في قصّة الحدث على أطوار الأحداث وكيفية وقوعها في الزّمان والمكان وخاصة عندما تكون هناك تحوّلات من وضع إلى آخر وتغيير في الشّخصيّات القصصيّة
+> **4** — التّمييز بين قصّة الحدث وقصّة الشّخصيّة
+> **5** — التركيز في قصّة الحدث على أطوار الأحداث وكيفية وقوعها في الزّمان والمكان وخاصّة عندما تكون هناك تحوّلات من وضع إلى آخر وتغيير في الشّخصيّات القصصيّة
 > **6** — الحرص في تلخيص هذا النوع من القصص على حذف التّكرار بأنواعه وعلى تقليص الوصف إلى أدنى درجاته.
-> **7** — التركيز في قصّة الشّخصية على الشّخصيّات من حيث مميّزاتها وخصائصها الحسّية والنفسية والتحوّلات التي تطرأ عليها والأعمال التي تنجزها كلّ واحدة منها.
+> **7** — التركيز في قصّة الشّخصيّة على الشّخصيّات من حيث مميّزاتها وخصائصها الحسيّة والنفسيّة والتحوّلات التي تطرأ عليها والأعمال التي تنجزها كلّ واحدة منها.
 
 ---
 
@@ -8476,29 +8476,47 @@ Noyau : **التعرّف إلى المحاور الأساسية الواردة �
 
 > توفيق يوسف عوّاد — قميص الصّوف — سيراس للنّشر تونس 1998 — ص ص 3-21
 
-**Présentation matérielle** : texte ligné de 5 en 5 (jusqu'à la ligne ~215), ص329→336, découpé en séquences
+**Présentation matérielle** : texte ligné de 5 en 5 (jusqu'à la ligne ~223), ص329→336, découpé en séquences
 séparées par des astérisques `***`. **Aucun mot glosé en rouge** dans ce texte (contrairement à « المكنة ») :
-**pas de شرح المفردات**. Illustration : composition en tête de ص329.
+**pas de شرح المفردات**. Illustration (ص329) : photographie d'une vieille femme au foulard violet, penchée sur un ouvrage au crochet.
 
 ⛔ **Verbatim non reproduit (œuvre sous droits — توفيق يوسف عوّاد, 1911-1989).**
 
 ##### Résumé de l'أقصوصة
 
-Dans un village de montagne libanais, une vieille mère veuve, **أم أمين**, attend la venue de son fils **أمين**
-et de sa jeune épouse (**كنّتها**), qui vivent à Beyrouth, pour la veillée de Noël. Elle a tricoté de ses mains,
-avec la laine de ses brebis, un **قميص من الصّوف** destiné à son fils — c'est le cadeau où tient tout son amour.
-Elle prépare la maison, allume le feu, fait griller les **بلّوط**/châtaignes et cuit ce qu'elle a de meilleur.
+Récit à la 3ᵉ personne, au plus près des pensées de la mère, coupé de longs retours en arrière.
 
-Le couple arrive. L'épouse, citadine, s'ennuie et se montre distante ; la maison de pierre, la fumée, la
-nourriture rustique et les usages du village lui déplaisent, et la mère perçoit ce mépris. Le fils, tiraillé,
-ménage sa femme. À la **قدّاس** de minuit, la mère prie et médite sur la Vierge et l'Enfant.
-Au moment d'offrir le قميص الصّوف, le cadeau tombe à plat : la belle-fille le trouve grossier, indigne d'être
-porté à la ville ; le fils, gêné devant sa femme, ne le défend pas. La mère mesure alors la distance
-irréversible qui la sépare de son fils. Le couple repart pour Beyrouth ; la mère reste seule avec le vêtement
-refusé, symbole d'un amour tissé à la main que le monde de la ville ne sait plus recevoir.
-
-⚠ **Réserve de fidélité** : ce résumé restitue la ligne narrative telle que lue sur les rendus ص329-336.
-Le détail des dialogues et des ellipses n'y est pas repris (droits d'auteur).
+1. **l.1-27, l'attente.** Dans un village de montagne libanais, la veille de Noël, une veuve prépare la chambre
+   de son fils unique **أمين** et de sa femme **أوديت**, une citadine élégante. Les deux lits lui rappellent son
+   mari mort ; devant le miroir, elle compare les photos du père et du fils, qui se ressemblent.
+2. **l.28-58, le tricot.** Elle reprend un **قميص** de laine blanche. La laine est le **cadeau de Noël que أمين
+   lui a envoyé**, à elle, contre le froid du village ; elle y voit la preuve qu'il l'aime encore. Elle a tué
+   son unique coq en l'honneur du fils, qui n'est pas venu depuis un an. Le soir avance ; elle craint un
+   accident, ou que sa bru l'ait retenu. Elle ne sait pas lire et tient sa lettre à l'envers, mais le papier la
+   rassure. Ils arrivent quand elle vient de se coucher.
+3. **l.59-90, la veillée.** La mère grille des châtaignes apportées de Beyrouth. أوديت se moque du بلّوط («
+   مأكول الخنازير »), des doigts rugueux de sa belle-mère, et l'accuse de lui choisir les mauvaises châtaignes ;
+   en fait, la mère réserve les bonnes à son fils. Avant la messe, elle attire أمين dans sa chambre, l'étreint
+   et éclate en sanglots : « نسيتني ! » Il répond qu'il l'aime.
+4. **l.91-111, la messe.** Sur la neige, أوديت reproche à son mari la laine offerte ; il répond avec fermeté : «
+   بلى، أنا قدّمته إليها. هذه أمّي. » La mère lui met son propre châle. Devant la crèche, elle a oublié son
+   offrande ; elle compare sa douleur à celle de Marie, à qui l'on prendra son enfant, puis en demande pardon et
+   prie.
+5. **l.112-135, le miroir.** Au retour, elle entend أوديت railler sa toilette, et son fils la défendre trop
+   mollement. Devant la glace, elle constate qu'elle a vieilli.
+6. **l.136-172, les souvenirs.** Son mariage par enlèvement, moins de deux ans d'un amour soumis, la mort du
+   mari un mois avant la naissance d'أمين ; les prétendants refusés, le fils élevé seule et jalousement ; son
+   départ pour un emploi à Beyrouth, ses fiançailles ; l'essai de vie commune en ville, la dispute où il donna
+   raison à sa femme, et le retour humilié au village.
+7. **l.173-199, la nuit.** Elle se glisse dans la chambre du couple pour embrasser son fils endormi ; dans le
+   noir, elle baise son pied en croyant baiser son front, et repart en étouffant ses larmes.
+8. **l.200-213, le départ.** Au matin, le couple se promène sans l'inviter. Seule, elle achève en hâte la
+   seconde manche. Ils reviennent en voiture : ils repartent déjà. Elle écoute sans y croire les excuses de son
+   fils.
+9. **l.214-223, chute.** À la voiture, elle lui remet un paquet, « هديّة عيد الملاد `[sic]` من أمّك » : c'est le
+   قميص, fait de la laine qu'il lui avait donnée **pour elle**. أوديت fait signe au chauffeur ; le dernier
+   baiser se perd dans l'air. La mère rentre comme si elle revenait d'enterrer son mari : « كأنّها ترمّلت مرّة
+   ثانيّة `[sic]`. »
 
 #### 15. Reprise des p.337-338 (« قميص الصّوف »), relues à 280 dpi
 
@@ -8570,46 +8588,55 @@ Titre imprimé : « التّعرّف إلى المحاور الأساسيّة ا
 > الطّيّب صالح — دومة ود حامد — دار الطّليعة بيروت 1970 — ص ص 33-52
 
 **Présentation matérielle** : texte ligné de 5 en 5 (lignes 1→~182), ص340→346.
-Illustrations : portrait photographique de l'auteur (ص346) + une peinture (scène de rive, femmes portant des
-jarres, cavalier — ص346, non légendée).
+Illustrations : une peinture (coupole blanche parmi les palmiers — ص340), le portrait photographique de l'auteur
+et une peinture de rive (femmes portant des jarres, femme sur un âne — ص346) ; aucune n'est légendée.
 
 ⛔ **Verbatim non reproduit (œuvre sous droits — الطيّب صالح, 1929-2009).**
 
 ##### Résumé de l'أقصوصة
 
-Un vieil homme du village raconte à un jeune visiteur (« يا بنيّ ») l'histoire de la **دومة** (le palmier-doum)
-de **ود حامد**, arbre immense planté sur la rive, dont nul ne sait qui l'a planté ni quand — « ما من أحد زرعها »
-— et sous lequel se trouve le **ضريح** du saint ود حامد. L'arbre projette son ombre sur le fleuve le soir et
-jusqu'au cimetière le matin ; les villageois le tiennent pour sacré. Le vieillard rapporte les rêves et les
-guérisons attribués au saint : quiconque, homme ou femme, enfant ou vieillard, rêve une nuit, y voit
-دومة ود حامد ; une voisine mourante de fièvre s'y est traînée à l'aube, a imploré le saint, et fut guérie.
-Le village n'a ni médecin ni hôpital : « في الأمور الصّغيرة… نلزم الأسرّة حتّى نشفى. وفي المعضلات نذهب إلى الدّومة ».
+Un vieil homme d'un village du Nil parle à un jeune visiteur de la ville (« يا بنيّ »), qui ne prend la parole
+qu'à la fin.
 
-Le vieillard raconte ensuite les épisodes politiques : la تنظيم d'un premier **مشروع زراعي** et d'une **مكنة ماء**,
-que le gouvernement voulait installer à l'emplacement même de la دومة — le village s'y opposa et le projet fut
-abandonné (« خلاص.. في دومة.. ما فيش مشروع »). Puis, au **العهد الوطني**, un **موظّف** vint annoncer une
-**محطّة** pour la باخرة, à établir **sous la دومة** : les hommes se soulevèrent, le fonctionnaire faillit être
-lynché, et le vieillard dut le sauver en le mettant sur son âne. Vingt hommes du village furent arrêtés et
-emprisonnés un mois ; l'affaire devint une **قضيّة nationale** — l'opposition s'en empara, la presse publia
-l'incident, le premier ministre prononça un discours au parlement contre « الطّغيان » de ce gouvernement qui
-touche aux choses les plus sacrées des gens, cinq **نوّاب** retirèrent leur soutien, **le gouvernement tomba**
-et l'ancien revint au pouvoir ; le premier journal du pays titra : « إنّ دومة ود حامد أصبحت رمزا ليقظة الشّعب ».
-Depuis, plus personne ne les visite : ni eau, ni projet agricole, ni station de bateau — mais la دومة demeure.
-
-À la fin, le vieillard, interrogé « ومتى تقيمون طلمبة الماء والمشروع الزّراعي ومحطّة الباخرة ؟ », répond
-« حين ينام النّاس فلا يرون الدّومة في أحلامهم » — c'est-à-dire jamais de son vivant. Il évoque son petit-fils,
-scolarisé au البندر : quand il sortira de l'école et que les jeunes étrangers d'esprit se multiplieront parmi
-eux, alors peut-être la station et la pompe s'installeront **sous** la دومة. Interrogé « وهل تظنّ أنّ الدّومة
-ستقطع يوما ؟ », il refuse la nécessité du choix : « **لن تكون ثمّة ضرورة لقطع الدّومة. ليس ثمّة داع لإزالة
-الضّريح. الأمر الذي فات على هؤلاء النّاس جميعا أنّ المكان يتّسع لكلّ هذه الأشياء — يتّسع للدّومة والضّريح
-ومكنة الماء ومحطّة الباخرة** ». Il conclut par un adieu : « أنت لا شكّ راحل عنّا غدا. فإذا وصلت إلى حيث تقصد،
-فاذكرنا بالخير، ولا تقسُ في حكمك علينا ».
+1. **l.1-31, un village rude.** L'hiver, les nuées de « نمتّة » ; l'été, les taons ; ni hôpital, ni école, ni
+   électricité, ni routes. Les villageois aiment pourtant cette vie et ne s'attendent pas à ce qu'un étranger
+   reste. Un prédicateur envoyé par le gouvernement est reparti malade au bout de quelques jours.
+2. **l.32-57, la دومة.** Ils arrivent à l'arbre de **ود حامد** (un palmier-doum), dressé sur une hauteur de
+   pierre au bord du fleuve ; son ombre passe l'eau l'après-midi et va jusqu'au cimetière le matin. Personne ne
+   l'a planté (« ما من أحد زرعها »). **Sous la domination étrangère**, le gouvernement voulut le couper pour
+   installer une مكنة ماء et un projet agricole : le village se souleva, les taons aidèrent, et l'inspecteur
+   renonça (« خلاص.. في دومة.. ما فيش مشروع »).
+3. **l.58-74, les rêves.** Un homme, puis une femme racontent leur rêve : chacun, homme ou femme, enfant ou
+   vieillard, y voit la دومة.
+4. **l.75-91, la première station.** Au début du **العهد الوطني**, un موظّف annonce une محطّة pour la باخرة, à
+   la place de la دومة. Le bateau passerait le mercredi après-midi, à l'heure de la visite hebdomadaire au ضريح
+   ; il répond en riant : « إذًا غيّروا يوم الزيارة ». Les hommes manquent de le tuer ; le vieillard le sauve en
+   le mettant sur un âne.
+5. **l.92-117, la maladie.** On soigne seul les petits maux ; pour les cas graves, on va à la دومة. Une voisine,
+   alitée deux mois, la gorge enflée, s'y traîna une nuit, implora ود حامد et rentra guérie.
+6. **l.118-132, la légende.** ود حامد, saint homme esclave d'un maître impie, pria Dieu de le délivrer ; son
+   tapis de prière le porta sur l'eau jusqu'au lieu de la دومة. Nul ne sait comment sont nés le village et
+   l'arbre.
+7. **l.133-171, la seconde station et la crise.** Quatre ans plus tôt, un **nouveau** gouvernement renvoya un
+   موظّف et deux soldats ; les villageois les jetèrent à l'eau. **Vingt hommes**, dont le vieillard, furent
+   emprisonnés un mois. L'opposition s'empara de l'affaire : la presse la publia, et **l'ancien chef du
+   gouvernement, renversé**, dénonça au parlement le « طغيان » du pouvoir. **Cinquante نوّاب** retirèrent leur
+   soutien, le gouvernement tomba et le précédent revint. Les prisonniers furent fêtés ; le nouveau رئيس الوزراء
+   posa la première pierre du monument, de la coupole et de la grille. Un journal écrivit : « إنّ دومة ود حامد
+   أصبحت رمزا ليقظة الشّعب ». Puis tout redevint comme avant : ni eau, ni projet, ni station.
+8. **l.172-182, chute.** Le visiteur demande : « ومتى تقيمون طلمبة الماء والمشروع الزّراعي ومحطّة الباخرة ؟ » —
+   « حين ينام النّاس فلا يرون الدومة في أحلامهم ». Le **fils** du vieillard s'est enfui à l'école du البندر ;
+   quand son **petit-fils** en sortira et que les jeunes « الغرباء الرّوح » seront nombreux, le bateau
+   s'arrêtera peut-être sous la دومة. L'arbre sera-t-il coupé ? « لن تكون ثمّة ضرورة لقطع الدومة. ليس ثمّة داع
+   لإزالة الضّريح. الأمر الّذي فات على هؤلاء النّاس جميعا أنّ المكان يتّسع لكلّ هذه الأشياء – يتّسع للدّومة
+   والضّريح ومكنة الماء ومحطّة الباخرة ». Il prend congé : « فإذا وصلت إلى حيث تقصد، فاذكرنا بالخير ولا تقسُ في
+   حكمك علينا ».
 
 ##### التعريف بالكاتب (ص346) — transcrit VERBATIM
 
 > **الطيب صالح**
-> روائيّ سودانيّ من ألمع وجوه القصّة العربيّة اليوم ولد سنة 1929 بإحدى قرى الشمال السودانيّ حيث عاش طفولته وجزءا من شبابه ثم انتقل إلى الخرطوم وأكمل دراسته الجامعيّة فيها متحصّلا على بكالوريوس العلوم ثمّ انتقل إلى لندن ودرس بجامعتها وتخرّج منها مختصّا في الشؤون الدوليّة ثمّ عمل بالإذاعة البريطانيّة ورأس قسم الدراما فيها.
-> عاد إلى السودان حيث عمل مديرا للإذاعة الوطنيّة وتزوّج من امرأة بريطانيّة وأنجبت له ثلاث بنات. عمل في قطر وكيلا لوزارة الإعلام ثم التحق بالجامعة العربيّة ليعمل في المنظمة العربيّة للتربية والثقافة والعلوم.
+> روائيّ سوداني من ألمع وجوه القصّة العربيّة اليوم ولد سنة 1929 بإحدى قرى الشمال السودانيّ حيث عاش طفولته وجزءا من شبابه ثم انتقل إلى الخرطوم وأكمل دراسته الجامعيّة فيها متحصّلا على بكالوريوس العلوم ثمّ انتقل إلى لندن ودرس بجامعتها وتخرّج منها مختصّا في الشؤون الدوليّة ثمّ عمل بالإذاعة البريطانيّة ورأس قسم الدراما فيها.
+> عاد إلى السودان حيث عمل مديرا للإذاعة الوطنيّة وتزوّج من امرأة بريطانيّة وأنجبت له ثلاث بنات. عمل في قطر وكيلا لوزارة الإعلام ثم التحق بالجامعة العربيّة ليعمل في المنظمة العربيّة للتربيّة `[sic]` والثقافة والعلوم.
 > **من أعماله** :
 > ـ عرس الزّين (الرّواية الأولى).
 > ـ موسم الهجرة إلى الشّمال (رواية).
@@ -8635,7 +8662,7 @@ Encadré **مدخل إلى القراءة**, transcrit VERBATIM :
 > أ- وظيفة القصّ
 > ب- وظيفة التّواصل (كالمخاطبة وكلّ ما يشير إلى وجود مسرود له )
 > ج- وظيفة الشّهادة (كإصدار حكم أو تقييم موقف)
-> د- الوظيفة الإيديولوجيّة (ويقصد بها تدخّلات السّارد التي تحيل على ثقافة معيّنة أو عقيدة محدّدة أو موقف فكريّ ما ).
+> د- الوظيفة الإيديولوجييّة `[sic]` (ويقصد بها تدخّلات السّارد التي تحيل على ثقافة معيّنة أو عقيدة محدّدة أو موقف فكريّ ما ).
 > هـ - وظيفة التّفسير (كتفسير نظام مؤسّسة أو توضيح أسباب وقوع حدث)
 > – بيّن علاقة السارد بعالم الحكاية أو المغامرة.
 > أ- هل هو سارد مشارك في المغامرة؟ إن كان مشاركا هل تعتبر مشاركته أساسيّة أم ثانويّة؟
@@ -8663,9 +8690,9 @@ Bandeau supérieur (orange), verbatim : **أنواعها : بشريّة – حي
 | صنف                                    | Exemples imprimés                                                                                                     |
 | -------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | شخصيّات ذات مرجعيّة تاريخيّة           | "صقر قريش" / "العباسة أخت الرّشيد" لجرجي زيدان                                                                        |
-| شخصيّات ذات مرجعيّة أسطوريّة           | (خلوب وزبرجد في أقصوصة بنت الشيطان — راموسي وحابي في أقصوصة "ابنة إيزيس" وكلّها لمحمود تيمور)                         |
+| شخصيّات ذات مرجعيّة أسطوريّة           | (خلوب وزبرجد في أقصوصة بنت الشيطان" `[sic]` راموسي وحابي في أقصوصة "ابنة إيزيس" وكلّها لمحمود تيمور)                         |
 | شخصيّات ذات مرجعيّة اجتماعيّة          | (الأسطى محمّد والحاج طه في "المكنة" ليوسف إدريس (الشّاويش جاد اللّه في "نبوت الخفير" لمحمود تيمور)                    |
-| شخصيّات ذات مرجعيّة ذهنيّة             | (عمر الحمزاوي في رواية "الشّحّاذ" لنجيب محفوظ )                                                                       |
+| شخصيّات ذات مرجعيّة ذهنيّة             | (عمر الحمزاوي في رواية "الشّحّاذ" لنجيب محفوظ" `[sic]` )                                                                       |
 | شخصيّات ذات مرجعيّة نفسيّة             | (كمال رؤبة لاظ في رواية "السّراب" لنجيب محفوظ) (العبيط في أقصوصة "عبيط عبيط") والابن في أقصوصة "أب وابن" لمحمود تيمور |
 | شخصيّات ذات مرجعيّة متّصلة بشخص الكاتب | (محسن في "عودة الرّوح" لتوفيق الحكيم)                                                                                 |
 
@@ -8676,7 +8703,7 @@ Bandeau supérieur (orange), verbatim : **أنواعها : بشريّة – حي
 Page ne portant qu'un bloc **ملاحظات** (le reste de la page est vide), transcrit VERBATIM :
 
 > **ملاحظات**
-> 1- هذه الوظائف قد لا تظهر مجتمعة في العمل القصصيَ الواحد وإنّما يكتفي منها السّارد ببعضها دون البعض الآخر.
+> 1- هذه الوظائف قد لا تظهر مجتمعة في العمل القصصيّ الواحد وإنّما يكتفي منها السّارد ببعضها دون البعض الآخر.
 > 2- قد تقوم الشّخصيّة الواحدة بأكثر من وظيفة من هذه الوظائف وذلك بحسب تطوّر الأحداث.
 > 3- قد تقوم أكثر من شخصيّة واحدة بنفس الوظيفة.
 > 4- قد تكون الحوافز على إنجاز الأعمال داخليّة (حبّ – انتقام – إصلاح...) أو خارجيّة (شخصيّات أخرى تدفع إلى ذلك).
@@ -8693,7 +8720,7 @@ en ص362**. La transcription n'a pas autorité pour réordonner le manuel : le f
 **Titre** : **دراسة الشّخصيّات من النّاحية الاجتماعيّة** · Noyau (encadré rose) : **دراسة الشّخصيّات من النّاحية الاجتماعيّة**
 3 bulles, verbatim :
 
-> – بناء جدول تميّز فيه الشّخصيّات الرّئيسيّة من الشّخصيّات الثّانوية والشّخصيّات المفردة من الشّخصيّات الجماعيّة والشّخصيّات المشاركة في الأحداث من الشّخصيّات غير المشاركة.
+> – بناء جدول تميّز فيه الشّخصيّات الرّئيسيّة من الشّخصيّات الثّانويّة والشّخصيّات المفردة من الشّخصيّات الجماعيّة والشّخصيّات المشاركة في الأحداث من الشّخصيّات غير المشاركة.
 
 > – تحديد خصائص الشّخصيّات من النّاحية الاجتماعيّة / النّفوذ / درجة الثّراء...)
 
@@ -8722,45 +8749,44 @@ en ص362**. La transcription n'a pas autorité pour réordonner le manuel : le f
 
 ##### Résumé de l'أقصوصة
 
-Récit à la 1ʳᵉ personne. Le narrateur se souvient de son enfance de **طفل مهان** ouvrier dans un **معمل**
-artisanal produisant la **راحة الحلقوم** (loukoum), à l'époque du camp de réfugiés (**المخيّم**). Il y travaillait
-aux côtés d'**انتصار**, une jeune fille au « وجه رائق » et aux « عينان صامتتان », cheveux toujours cachés sous un
-foulard rouge — « **تلك المرأة الوردة** » qu'il grandira des années durant à aimer en secret.
-Le monde du معمل est celui de l'exploitation : le **مدير المعمل** siège en surplomb, interdit de parler à son
-voisin, d'aller aux toilettes plus d'une fois par jour, de goûter un seul morceau de la confiserie qu'on emballe ;
-le patron, **الرّجل الثّور**, fouille les ouvriers à la sortie et retient sur leur journée. Les enfants du camp
-attendent à la porte une chance d'embauche. Le travail devant le four est écrasant : seuls tiennent ceux qui
-sortent de la « دورة الكمال الجسماني » ; les maigres comme le narrateur s'évanouissent après quelques heures.
+Récit à la 1ʳᵉ personne : l'adulte se souvient de l'enfant pauvre et humilié qu'il était, dans un camp de
+réfugiés (**المخيّم**), un été de travail.
 
-Un jour de fête, le narrateur apporte à انتصار une **خبرا سارّا** : un **عرس** se tiendra dans leur maison
-(une parente de sa mère se marie). Elle s'illumine, l'interroge sans fin sur la mariée, les bijoux, la robe.
-Le même jour court la rumeur que **الرّجل الثّور est mort** — nouvelle qui réjouit ; صابر, le beau jeune homme
-à la belle voix, distribue le sucre du معمل, et les ouvriers, libres un instant, chantent, dansent et se
-couvrent de sucre en poudre comme des enfants nus sous une averse.
-
-Au soir de la noce, انتصار vient au bras d'un vieil homme, vêtue de rouge, châle de laine sur les épaules,
-lèvres peintes. Elle est d'abord seule dans la **حلبة الرّقص** ; puis elle danse — et sa danse fascine
-l'assistance. **La fête bascule** : une **امرأة حامل** hurle que ses **أساور الذّهبيّة** ont disparu et accuse
-انتصار, « هذه المرأة حراميّة سرّاقة… جاءت من خارج مخيّمنا هذه النوريّة لكي تسرق أساورنا ». On fouille toutes
-les invitées, humiliation à laquelle aucune ne s'oppose. انتصار, saisie par les cheveux, crie que les bracelets
-sont les siens, « اشتريتها من عرق جبيني » — en vain : la mère de la mariée la traîne dehors et referme la porte,
-« الحمد للّه.. لقد ظهرت السّرقة ». La fête reprend, mais la زغرودة de la mère du narrateur sort « شاحبة ومجروحة ».
-À l'aube, la femme enceinte revient en pleurs : **elle a retrouvé ses bracelets dans le tiroir de son armoire**
-— « لقد ظلمت تلك الفتاة ليلة أمس » — et demande pardon, se disant enceinte et incapable de porter la
-**دعوة مظلوم**. Le narrateur, lui, ne comprend pas le silence de انتصار : « لماذا صمتت انتصار.. لماذا لم تهدّ
-الجبال وتزلزل أركان الدّنيا ».
-
-Le lendemain matin — « **الصّباح الأخير** » — le narrateur porte au معمل le bracelet et le châle blanc.
-Le patron n'est pas mort : **الرّجل الثّور est bien là**, debout, une barre de fer à la main, entouré de gardes
-neufs ; il tient une **محاكمة** pour retrouver qui a distribué le sucre. Personne ne dénonce. Il fait alors venir
-l'ancien gardien, puis frappe : quand صابر s'avance et avoue, la barre s'abat sur son épaule et il s'effondre.
-انتصار jette le sac qu'elle tient, se rue, griffe le visage du الرّجل الثّور ; les gardes la maîtrisent, la
-traînent par les cheveux et la jettent dehors ; elle crache, insulte, et sa voix décroît derrière la porte de
-cuivre. Les deux enfants repartent ensemble, muets. **Au carrefour**, انتصار s'arrête, rajuste ses cheveux et
-regarde le narrateur : il faut se séparer. Elle lui rend le bracelet et le châle blanc, tend la main —
-« ذلك العصفور السّاخن الّذي ينبض في كفّي » — puis lui tourne le dos et s'en va. De retour au **مخيّم**, il ne
-reste sur la place que le **شجرة التّين اليابسة** cramponnée à la vie et une vieille femme qui étend sur ses
-branches des langes de nourrisson.
+1. **l.1-35, le récit annoncé.** Une ouverture résume d'avance toute l'histoire : la nouvelle heureuse, la noce,
+   l'accusation de vol, le retour du patron, l'explosion de la « rose ».
+2. **l.36-62, le معمل.** L'enfant travaille pendant les vacances dans une fabrique artisanale de **راحة
+   الحلقوم**, à côté d'**انتصار**, plus âgée que lui de plusieurs années : « وجه رائق », « عينان صامتتان », les
+   cheveux cachés sous un foulard rouge. Le directeur et propriétaire, surnommé **الرّجل الثّور**, surveille
+   tout d'une estrade : interdit de parler, de goûter une friandise, d'aller aux toilettes plus d'une fois par
+   jour ; il fouille, gifle, retient la journée. Le travail au four est si dur que les maigres s'y évanouissent.
+3. **l.63-83, le déjeuner et la fête du sucre.** Ils partagent un repas, puis font chaque jour route ensemble
+   jusqu'au carrefour. Un jour, le patron n'est pas là : **صابر**, beau jeune homme, chante, tous l'imitent,
+   mangent des friandises et se couvrent de sucre en poudre. Au carrefour, انتصار serre la main de l'enfant pour
+   la première fois.
+4. **l.84-128, la nouvelle.** Le lendemain, il lui annonce un **عرس** chez lui, celui d'une parente de sa mère ;
+   elle rayonne et pose mille questions. Le patron est toujours absent, et le bruit court qu'il est mort : ce
+   mot l'assombrit. صابر réclame qu'on leur paie leurs droits, puis ouvre un sac et **distribue le sucre** aux
+   ouvriers. Invitée à la noce, انتصار hésite, puis demande le chemin.
+5. **l.129-177, la noce.** Elle arrive en robe rouge, un châle de laine sur les épaules, accompagnée d'un vieil
+   homme qu'elle présente comme son père. La mère de la mariée l'entraîne au milieu de la **حلبة** ; sa danse,
+   tour à tour violente et douce, fascine l'assistance.
+6. **l.178-207, l'accusation.** Une **امرأة حامل** crie que sa أسوارة d'or a disparu. On fouille toutes les
+   invitées ; elle trouve un bracelet dans le sac d'انتصار, la saisit par les cheveux : « هذه المرأة حراميّة
+   سرّاقة .. لقد جاءت من خارج مخيّمنا هذه النوريّة لكي تسرق أساورنا ». انتصار répond : « إنّها أسوارتي...
+   اشتريتها من عرق جبيني ». L'enfant lui fait signe qu'il la croit, sans oser parler. La mère de la mariée la
+   pousse dehors : « الحمد للّه.. لقد ظهرت السّرقة ». La زغرودة de la mère du narrateur sort « شاحبة ومجروحة ».
+7. **l.208-221, le remords.** À l'aube, la femme enceinte revient en pleurs : son propre bracelet était dans un
+   tiroir de son armoire (« لقد ظلمت تلك الفتاة ليلة أمس »). Elle confie à l'enfant celui d'انتصار et demande
+   pardon, craignant la « دعوة مظلوم ».
+8. **l.222-259, « الصّباح الأخير ».** Il porte au معمل le bracelet et le châle blanc. Le patron est vivant ;
+   entouré de gardes nouveaux, une barre de fer à la main, il veut savoir qui a pris le sucre. Il frappe à la
+   tête **l'ancien gardien**, qui tombe ; صابر s'avance, il le frappe à l'épaule, et صابر tombe à son tour.
+   Alors انتصار explose : elle crie et plante ses ongles dans le visage du patron. Les gardes la tirent par les
+   cheveux et la jettent dehors ; l'enfant la suit.
+9. **l.260-271, la séparation.** Ils marchent en silence. Pourquoi s'est-elle tue la veille ? Au carrefour, elle
+   lui fait comprendre d'un regard qu'il faut se quitter. **Il lui rend le bracelet et le châle** ; elle lui
+   tend la main, « ذلك العصفور السّاخن الّذي ينبض في كفّي », et s'en va. Au camp, le figuier desséché s'accroche
+   encore à la vie ; une vieille femme étend sur ses branches les langes d'un nourrisson.
 
 ##### التعريف بالكاتب (ص360) — transcrit VERBATIM
 
@@ -8805,7 +8831,7 @@ englobent l'adjectif) — transcrit tel quel `[sic]`.
 
 ###### Tableau 1 — les 4 entrées d'analyse (bandeau seul, sans corps)
 
-| وظائفها | أحوالها | خصائصها | هويتها |
+| هويتها | خصائصها | أحوالها | وظائفها |
 | ------- | ------- | ------- | ------ |
 
 ###### Tableau 2 — grille d'analyse à remplir (cellules VIDES dans le manuel)
@@ -8887,47 +8913,57 @@ famille et enfants suivant, panneau « الشاطئ »).
 
 ##### Résumé de l'أقصوصة
 
-Tunis, années 1960. **الشّيخ مفتاح**, vieux **حمّال**/العتّالي septuagénaire du **الجبل الأحمر**, tire à bras une
-**عربة** (une « برويطة ») chargée de tout l'avoir de sa tribu (**العشيرة**) : sa femme **أمّ عيشة**, ses enfants et
-petits-enfants, leurs hardes, leurs bêtes. Ils descendent vers **الشّاطئ** — ils ont « موعدا وأكثر من موعد »
-avec la mer. Le récit suit cette **مسيرة تاريخيّة** à travers la ville : la sueur, la **حمّالة** de chanvre qui
-scie l'épaule, le compagnon **« الكدرون »**, le chien **« زائلة بكماء »**, les chants dialectaux qu'il improvise.
+Tunis, années 1960. **الشّيخ مفتاح**, portefaix de soixante-dix ans venu du **الجبل الأحمر**, tire à bras une
+petite **عربة** à deux roues (la « برويطة ») chargée des affaires de toute la tribu (**العشيرة**). Sa femme
+**أمّ الزّين** la pousse dans les montées ; les enfants et les petits-enfants suivent, précédés du chien («
+**زائلة بكماء** »). Ils vont à la plage : « إنّ لهم مع البحر موعدا وأكثر من موعد ». Le récit suit cette «
+**مسيرة تاريخيّة** » : la sueur, la **حمّالة** de chanvre qui barre la poitrine du vieux, son vieux vêtement
+grossier, le **« كدرون »**, « رفيق الشّيخ في غدوّه ورواحه », et la chanson qu'il a composée, reprise par tous
+les portefaix (ص366) :
 
-**أمّ عيشة**, mariée avant ses 16 ans, née « من مواليد الخطرة » (l'occupation), est la mémoire et la voix de la
-tribu : « النّاطقة الرّاتقة », superstitieuse et indomptable, lisant l'année de l'occupation — **1881** — dans
-les lignes de ses paumes, persuadée que Dieu l'y a écrite. Elle refuse d'être une charge et jure qu'elle ne
-mourra pas avant la fin de l'été.
+> القسم على اللّه م البرويطــة — وصابونة ركبة مفتـــاح
+> يشروا له ان شاء الله كرّيطة — وجرد بغيلة باش يرتاح
 
-En chemin, incidents : une **سيّارة** manque d'écraser le chien, dispute avec le chauffeur, intervention des
-**أعوان المرور** qui se querellent pour savoir si la charrette est un véhicule ou un piéton ; une voiture de
-secours renverse la brouette et disperse les biens de la famille sur la chaussée. À la **قنطرة قرطاج**, le
-vieil homme s'assoit face au **cimetière** (« مدينة الأموات ») et voit un tronçon de pont neuf, suspendu entre
-terre et ciel, « قطعة من طريق لا بداية لها ولا نهاية.. هبّت من العدم وتقصد إلى عدم » — d'où **le titre** et sa
-méditation : « معلقة.. لا هي متزوجة ولا هي مطلّقة.. هذي عبرة للأموات.. القنطرة.. **هي الحياة**. يا ويح الغافل
-يا ويحه.. ويح من مات لا فقيدا ولا مفقودا ».
+**أمّ عيشة est la mère** du vieux, et non sa femme. Restée au الجبل الأحمر, elle doit être amenée le lendemain
+sur la charrette. Mariée avant ses seize ans, née « من مواليد الخطرة » (l'occupation), elle est la mémoire de la
+tribu, « النّاطقة الرّاتقة » ; elle lit dans les lignes de ses deux paumes les chiffres de **1881**. Elle a juré
+de ne pas mourir avant la fin de l'été, son fils lui ayant promis deux mois au bord de l'eau.
 
-Arrivés au rivage, les enfants se ruent vers la mer ; le vieux respire et goûte un instant de bonheur.
-Sa **« البرّاكة »** (la cabane de planches qu'il a achetée quelques jours plus tôt) est là, seule sur la plage
-comme un minaret. Mais un **موظّف بلديّة** survient avec une sommation : la cabane **رقم 18** doit être enlevée
-**le jour même**, sinon elle sera enlevée d'office ; le terrain est concédé à une **شركة سياحيّة** qui va bâtir
-un **حيّ سياحيّ** — hôtel de plage, piscine, dancing, terrain de jeux, café, théâtre — « في بضع شهر ».
-En vain le vieux plaide qu'il a payé de sa sueur (« مال العرق ») et qu'il a été berné par le vendeur ;
-l'agent répond « **القانون هو القانون** » et le vieux, qui craint la loi « منذ حداثة سنّه » comme on craint le
-destin, se soumet : « هذه سنّة الكون ». Il connaît la règle du monde — « **الحوت يأكل الحوت، وأنّ قليل الجهد
-يموت** ».
+En chemin, un **trolley** manque d'écraser le chien : dispute avec le chauffeur, puis entre les **أعوان المرور**
+eux-mêmes, qui se demandent si la charrette est un véhicule ou un piéton. Une ambulance la heurte et une partie
+des affaires se répand sur la chaussée. À la **قنطرة قرطاج**, le vieil homme s'assoit ; il voit les tombes du
+**الجلاّز** (« مدينة الأموات ») et un tronçon de pont neuf suspendu entre terre et ciel, « قطعة من طريق لا بداية
+لها ولا نهاية .. هبّت من العدم وتقصد إلى عدم », d'où **le titre** : « معلقة .. لا هي متزوجة ولا هي مطلّقة.. هذي
+عبرة للأموات.. القنطرة.. **هي الحياة**. يا ويح الغافل يا ويحه .. ويح من مات لا فقيدا ولا مفقودا.. ».
 
-Le vieux promet d'enlever la cabane avant le coucher du soleil et se met à arracher les clous, aidé des
-enfants qui portent les planches une à une vers la charrette. Puis le convoi **remonte** vers le Jbel Ahmar,
-la charrette alourdie, les enfants poussant. Devant la cabane démontée, أمّ عيشة se dresse, **debout, hautaine,
-figée** ; le vieux la taquine (« تابعة يا أمّ عيشة، واللّه تابعة… كلّ المصائب من الرقمين ») et lui chante un
-couplet en dialectal. Elle ne bouge pas, puis parle après un long silence : « **البحر، يا وليدي مفتاح، في عيون
-الهادي وابراهيم والطويل. البحر في قلب المؤمنين** », et lui lance les vers de la résolution :
+Au rivage, les enfants se ruent vers la mer ; le vieux se baigne avec eux dans son كدرون, heureux mais inquiet.
+La **« البرّاكة »**, la cabane de planches qu'il a achetée quelques jours plus tôt, est maintenant seule sur la
+plage, « كالمئذنة بلا مصلّى ». Pendant qu'il y porte ses affaires, un **موظّف البلديّة** lui ordonne de partir :
+la cabane **رقم 18** doit être enlevée **le jour même**, sinon on l'enlèvera d'office. Le terrain appartient à
+une **شركة سياحيّة** qui va y bâtir un **حيّ سياحيّ** (hôtel, piscine, dancing, terrain de jeux, café, théâtre)
+« بعد شهر أو بضع شهر ». En vain le vieux plaide qu'il a payé de son travail (« مال العرق.. مال الجبين ») ; il
+sait que « **الحوت يأكل الحوت، وأنّ قليل الجهد يموت** ». L'agent reconnaît l'injustice (« هذه مظلمة لكن ما شأني
+أنا.. (...) هذه سنّة الكون ») mais s'en tient à : « **القانون هو القانون** ». Le vieux, qui craint la loi « منذ
+حداثة سنّه », se soumet. Il sourit même : dans le numéro 18, il reconnaît les deux chiffres de أمّ عيشة.
 
-> لا تيَس لا تكون ضعيــف — شي ما خسرنا يا مفتاح؟
-> اللّي ما يصلح للصيــف — ينفع في البرد الجـراح
+Il arrache les clous ; les enfants portent une à une les planches sur la charrette, et le convoi **remonte**
+vers le الجبل الأحمر. Sur le seuil du **كوخ** familial, أمّ عيشة attend, « في وقفة شامخة متعالية ». Les enfants
+racontent ; elle reste muette. Son fils la taquine (ص369) :
+
+> تابعة يا أم عيشة، واللّه تابعة... كلّ المصائب من الرقمين
+> يا امّيمه بغينا ندّيك
+> تتخلّع في البحر .. تعوم
+> ياخي البحر طلب يجيك
+> آش ندنّوبيه اليوم ؟
+
+Après un long silence, elle répond : « **البحر، يا وليدي مفتاح، في عيون الهادي وابراهيم والطويل. البحر في قلب
+المؤمنين.** », puis lui dit ces vers :
+
+> لا تيّس لا تكون ضعيــف — شي ما خسرنا يا مفتاح؟
+> اللّي ما يصلح للصيــف — ينفع في البرد الجـــرّاح
 > خوذ الفاس وكون خفيف — كسّرها يا اللّه وارتـاح
 
-Il conclut : « يا اللّه، يا وليدي مفتاح.. كسّر الأخشاب وشمّر عن سواعد الجدّ، واترك الهلس والنزهة والأعيان..
+C'est encore elle qui conclut (les planches serviront à se chauffer l'hiver) : « يا اللّه، يا وليدي مفتاح.. كسّر الأخشاب وشمّر عن سواعد الجدّ، واترك الهلس والنزهة والأعيان..
 فكّر في اللّيالي السّود.. فكّر في البرد.. في المطر.. في الضّباب. »
 
 ##### التعريف بالكاتب (ص370-371) — transcrit VERBATIM
@@ -8979,13 +9015,13 @@ Il conclut : « يا اللّه، يا وليدي مفتاح.. كسّر الأخ
 **Titre imprimé (4 lignes)** :
 
 > **المقطع القصصيّ**
-> **وظائف الشخصيات**
+> **وظائف الشّخصيات**
 > **في أقصوصة القنطرة هي الحياة لمصطفى الفارسي**
 > **مدخل إلى قراءة الأقصوصة**
 
 ###### Consigne 1 — tableau à remplir (cellules VIDES dans le manuel)
 
-> **1- أ- أكمل تعمير الجدول التّالي :**
+> **1- أكمل تعمير الجدول التّالي :**
 
 | I- زمن ما قبل التحوّل             | II- زمن التحوّل |            |           | III- زمن ما بعد التحوّل           |
 | --------------------------------- | --------------- | ---------- | --------- | --------------------------------- |
@@ -8999,7 +9035,7 @@ Il conclut : « يا اللّه، يا وليدي مفتاح.. كسّر الأخ
 
 ###### Consigne 3 — tableau des وظائف à remplir (colonne « الشّخصيّة أو الفاعل » VIDE)
 
-> **3- أ- أكمل تعمير الجدول التّالي والخاصّ بوظائف الشّخصيات**
+> **3- أكمل تعمير الجدول التّالي والخاصّ بوظائف الشّخصيات**
 
 | الوظيفة     | التّفسير                                                        | الشّخصيّة أو الفاعل |
 | ----------- | --------------------------------------------------------------- | ------------------- |
@@ -9008,10 +9044,8 @@ Il conclut : « يا اللّه، يا وليدي مفتاح.. كسّر الأخ
 | الباحث      | الّذي ينجز العمل                                                | _(vide)_            |
 | المبحوث عنه | سبب التّحفيز                                                    | _(vide)_            |
 | المعارض     | الّذي يعطّل الباحث                                              | _(vide)_            |
-| المساعد     | المعاونون على تحقيق المهمّة                                     | _(vide)_            |
+| المساعد     | المعاون على تحقيق المهمّة                                     | _(vide)_            |
 
-**Note de fidélité** : les consignes 1 et 3 sont numérotées « **1- أ-** » et « **3- أ-** » mais **aucune sous-question
-« ب- » n'est imprimée** sur la page — anomalie de la source, signalée et non arbitrée `[?]`.
 **Note terminologique** : la nomenclature actantielle de ص372 (**الموجّه / المستفيد / الباحث / المبحوث عنه /
 المعارض / المساعد**) est la forme **courte** de celle de ص362 (المرسل أو الموجّه / المرسل إليه أو المستفيد /
 الفاعل أو الباحث / المبحوث عنه أو المسعيّ في حظّه / المعارض / المساعد). Les définitions diffèrent aussi
@@ -9022,12 +9056,12 @@ légèrement (ص372 : « المبحوث عنه = **سبب التّحفيز** » 
 
 #### XXIII. مداخل تكميلية — ص373
 
-Bloc **مداخل تكميلية** (fin du المحور الرابع / النصّ الطّويل), transcrit VERBATIM :
+Bloc **مداخل تكميليّة** (fin du المحور الرابع / النصّ الطّويل), transcrit VERBATIM :
 
 > 1- ما هو السّبب الّذي منع الشيخ مفتاح من تحقيق حاجته ؟
 > 2- ما هي أوجه التّقابل القائمة بين :
 > – البرّاكة (في الحاضر) والنّزل (في المستقبل) .
-> – الشّيخ مفتاح وعائلته (في الحاضر) والسيّاح (في المستقبل) .
+> – الشّيخ مفتاح وعائلته (في الحاضر) والسّيّاح (في المستقبل) .
 > – الجبل الأحمر والشاطىء.
 > 3- استخلص ممّا سبق نظرة الكاتب إلى التحوّلات الاجتماعيّة والاقتصاديّة في ستّينات القرن الماضي بتونس.
 > 4- لماذا تعتبر هذه الأقصوصة من الأدب الواقعيّ ؟
@@ -9116,7 +9150,7 @@ inconnues des pères et des grands-pères. La civilisation s'est compliquée, le
 l'homme sent qu'il doit toutes les satisfaire alors que sa capacité et ses moyens sont limités — d'où
 l'écrasement et l'effondrement nerveux. Le **budget domestique** est complexe : le revenu est fixe et limité,
 les demandes illimitées — frais de scolarité, cherté de la nourriture, besoins vestimentaires de l'épouse et
-des enfants, dépenses propres du père (du billet de transport au tabac et à la boisson) ; le salaire n'y suffit
+des enfants, dépenses propres du père (transport et tabac, « شُرب دخان ») ; le salaire n'y suffit
 pas : « فيُنفق ما يستطيع منه والباقي يُنفقه من أعصابه ». L'employé, à son bureau, entend sans cesse parler
 d'échelons et de promotions, ce qui excite ses ambitions — malheur à ses nerfs si ses espoirs sont déçus.
 Tout système de la vie est compliqué : le mariage est une chaîne d'ennuis (خطبة، مهر، جهاز، عقْد، حفلات),
@@ -9126,7 +9160,7 @@ mangé son argent, les affaires sont portées en justice, **une seule affaire s'
 les exigences se multiplient sur lui.
 **Le texte se clôt sur la question qui ouvre le débat (ص377, verbatim)** :
 
-> « والقضيّة الواحدة تطولُ ويتفرّعُ عن القضيّة عشرُ قضايا والمطالبُ عليه تتكاثرُ. **ما الحلُّ ؟** »
+> « والقضيّة الواحدة تطولُ ويتفرّع عن القضيّة عشرُ قضايا والمطالبُ عليه تتكاثر. **ما الحلُّ ؟** »
 
 **مداخل إلى المسألة** (ص377, verbatim) :
 
@@ -9157,24 +9191,22 @@ de la section impriment « **الخلاصة** ». Relevé tel quel.
 - **الموضوع** : أسباب السّعادة ودواعي الاكتئاب.
 - **سند الانطلاق** : نص لنجيب محفوظ
 
-**Le نصّ (ص378-379) — résumé** ⛔ (œuvre sous droits — نجيب محفوظ, 1911-2006 ; aucune référence
-bibliographique imprimée) : un homme se plie **volontairement** au vœu de son père — « اهتمّ بنفسك تسلم ولا شأن
-لك بالآخرين » — au lieu d'être son prolongement par choix et par amour. Alors que le milieu étudiant bouillonne
-de séismes, il reste dans un coin tranquille, observe et sourit ; savoir en quoi les autres divergent ou vers
-quoi ils courent ne l'intéresse nullement. Il se consacre à cultiver son moi, le polissant de science, de sport,
-de culture et d'art. Il fait de brillantes études de médecine, obtient son doctorat en Angleterre, occupe un
-poste au ministère de la Santé puis devient **وكيل وزارة الصّحّة**. Il épouse la fille d'un pacha, laquelle
-remplit les conditions de beauté, de prestance, d'éducation et de bonnes manières. Il mène une vie paisible et
-heureuse entre la maison, le travail et le club, comme vacciné contre l'agitation de l'époque, ses soubresauts
-et ses tempêtes. Il a deux fils excellents et prospères — il ne peut, certes, les couler dans son propre moule
-comme son père l'avait fait avec lui, mais ils comblent ses rêves les plus hauts : tous deux médecins, mariés à
-deux jeunes filles d'un niveau et d'une famille égaux aux leurs. Il est mis à la retraite **à la date légale**
-pour accueillir une vie neuve, pleine d'affections et de joies. **C'est vraiment l'homme heureux.**
-Mais alors — pourquoi perd-il le goût de tout ce qui est doux ? Pourquoi les plaintes s'accumulent-elles sans
-qu'aucune n'ait d'objet ? Pire : les piliers mêmes sur lesquels reposait son bonheur s'effondrent — le club…
-les amitiés… l'épouse… la nourriture… le sport… Avant de s'avouer vaincu et de se rendre au désespoir, il va,
-contraint, chez le **الطّبيب النفسيّ** — un ami intime et un vieux camarade. Les médicaments produisent leur
-effet : il revient à la santé et sort de sa longue léthargie.
+**Le نصّ (ص378-379) — résumé** ⛔ (œuvre sous droits — نجيب محفوظ, 1911-2006 ; aucune référence bibliographique
+imprimée) : un homme choisit **de son plein gré**, par amour, d'être le prolongement de son père, qui lui a dit
+: « اهتمّ بنفسك تسلم ولا شأن لك بالآخرين ». Le milieu étudiant est secoué de séismes ; lui reste dans un coin
+tranquille, observe et sourit, sans chercher à savoir sur quoi les autres se divisent ni pourquoi ils se
+révoltent. Il cultive son moi par la science, le sport, la culture et l'art. Il étudie brillamment la médecine,
+obtient son doctorat en Angleterre, puis occupe un poste au ministère de la Santé. Il épouse la fille du pacha
+**وكيل وزارة الصّحّة** (le titre est celui du beau-père), qui réunit la beauté, la prestance, l'instruction et
+les bonnes manières. Il mène une vie paisible et heureuse entre la maison, le travail et le club, comme vacciné
+contre l'agitation et les tempêtes de l'époque. Il a deux fils excellents : il n'a pas pu les couler dans son
+moule comme son père l'avait fait avec lui, mais ils comblent ses rêves, tous deux médecins, mariés à deux
+jeunes filles qui valent leur mère par le niveau et le mérite. Il part à la retraite **à la date légale**, pour
+une vie neuve, pleine d'affections et de joies. **C'est vraiment l'homme heureux.** Mais que s'est-il passé
+ensuite ? Pourquoi tout ce qui est beau perd-il son goût ? Pourquoi les plaintes s'accumulent-elles sans un seul
+motif de plainte ? Pire : **il se met à rejeter** les piliers de son bonheur, le club, les amitiés, l'épouse, la
+nourriture, le sport. Avant de s'avouer vaincu, il va, presque contraint, chez le **الطبيب النفسيّ**, un ami
+intime et ancien camarade. Les médicaments font leur effet : il guérit et sort de sa longue léthargie.
 
 **La chute du texte (ص379) — dialogue final, transcrit VERBATIM** (résolution du débat, appareil du cours) :
 
@@ -9202,7 +9234,7 @@ effet : il revient à la santé et sort de sa longue léthargie.
 > 5- السّعادة والمنزلة الاجتماعيّة
 > 6- هل السّعادة دائمة أم ظرفيّة ؟
 
-**⚠ Pas de خلاصة** : c'est la **seule** وضعية des 3 محاور dépourvue d'encadré الخلاصة (vérifié au zoom 300 dpi :
+**⚠ Pas de خلاصة** : c'est la seule وضعية **sur texte** dépourvue d'encadré الخلاصة ; p.389 et p.402, sans texte, n'en ont pas non plus (vérifié au zoom 300 dpi :
 la page s'arrête après le point 6 ; le reste est vide). Relevé, non arbitré.
 
 ##### وضعية 3 — اختلاف الثّقافات بين الأجيال (ص380-381)
@@ -9222,26 +9254,26 @@ la page s'arrête après le point 6 ; le reste est vide). Relevé, non arbitré.
 
 **Le نصّ (ص380-381) — résumé** ⛔ (aucune référence bibliographique imprimée) : un homme venu du fin fond de la
 ville demande : « ألستَ تُعاني مثلي من هذا الجيل العجيب ؟ أنا حائر، حائر فيه. ابني لا يفهمني ولا أفهمه ». Il
-énumère les malentendus : on ne mange plus ensemble, on n'a plus les mêmes goûts, le fils ne porte pas ce que
-l'on choisit, il piétine le pain qu'on lui offre, il rit à gorge déployée de nos usages ; nous et nos enfants
-vivons « **كأنّما نعيش في قارّات متباعدة، في كرات منفصلة من الزّجاج** » — on se voit sans jamais s'entendre,
-« ولو انشقّت الحناجر ». Des siècles d'écart nous séparent au point de rendre nos langues différentes. Le père
-énumère ce qu'il aurait souhaité faire pour son fils si les vœux se réalisaient : lui cueillir la lune, lui
-faire des étoiles des jouets de poche, être le bâton de guidage qui ne s'égare jamais, lui rassembler dans son
-expérience le savoir, le monde, les gens — « وصفة أمان لو… لو كانت الأماني بالتمنّي ». Mais pour le fils, il
-n'est **rien de plus qu'une source d'argent et d'agacement** ; il refuse même d'accepter avec bonne grâce la
-satisfaction de ses besoins matériels — comme s'il était le bienfaiteur, le donateur ; il s'emporte si l'on
-touche à son repas par une simple remarque, s'il est critiqué pour la laideur de sa chemise, si l'on déteste ses
-chaussures de bois ; et l'hostilité devient totale si l'on tente de le rejoindre — surtout si l'on a émis un
-avis politique, une doctrine intellectuelle ou une position de vie.
-**La thèse et la chute (ص381)** : si l'on revenait à nous-mêmes, le secret nous apparaîtrait en deux choses —
-si l'une est innée (غريزيّة), l'autre est sans doute **l'une des malédictions de l'époque** : nos enfants ne
-sont plus, en réalité, nos enfants — ils sont les enfants des **وسائل الإعلام** qui ont dévoré la famille,
-détruit tous ses concepts et ses usages ; les radios qui émettent des centaines d'heures par jour, le cinéma qui
-ouvre à toute heure les yeux sur une couleur nouvelle de la vie, les magazines par tonnes et sur les trottoirs
-qui parlent de ce qu'ils veulent et imaginent. Et par-dessus tout, **« الجهاز الشّيطانيّ الّذي تصدّر كلّ بيت
-يربّي الأسرة كلّها على هواه : «التلفزيون» »**. Il a arraché à l'école, à la famille et à la société les rênes de
-la société et s'en est allé avec elles ; il veut de la génération du télévision ce qu'il veut, lui.
+énumère les malentendus : même à table, le fils n'aime pas ce que l'on aime ; il ne porte pas ce que l'on
+choisit, il piétine le pain qu'on lui offre, il rit à gorge déployée de nos usages ; nous et nos enfants vivons
+« **كأنّما نعيش في قارّات متباعدة، في كرات منفصلة من الزّجاج** » — on se voit sans jamais s'entendre, « ولو
+انشقّت الحناجر ». Des siècles d'écart nous séparent au point de rendre nos langues différentes. Le père énumère
+ce qu'il aurait souhaité faire pour son fils si les vœux se réalisaient : lui cueillir la lune, lui faire des
+étoiles des jouets de poche, être le bâton de guidage qui ne s'égare jamais, lui rassembler dans son expérience
+le savoir, le monde, les gens — « وصفة أمان لو… لو كانت الأماني بالتمنّي ». Mais pour le fils, il n'est **rien
+de plus qu'une source d'argent et d'agacement** ; il refuse même d'accepter avec bonne grâce la satisfaction de
+ses besoins matériels — comme s'il était le bienfaiteur, le donateur ; il s'emporte si l'on touche à son repas
+par une simple remarque, s'il est critiqué pour la laideur de sa chemise, si l'on déteste ses chaussures de bois
+; et l'hostilité devient totale si l'on tente, malgré tous ses efforts, de s'accorder avec lui sur un avis
+politique, une doctrine intellectuelle ou une position de vie.
+**La thèse et la chute (ص381)** : si l'on revenait à nous-mêmes, le secret nous apparaîtrait en deux choses — si
+l'une est innée (غريزيّة), l'autre est sans doute **l'une des malédictions de l'époque** : nos enfants ne sont
+plus, en réalité, nos enfants — ils sont les enfants des **وسائل الإعلام** qui ont dévoré la famille, détruit
+tous ses concepts et ses usages ; les radios qui émettent des centaines d'heures par jour, le cinéma qui ouvre à
+toute heure les yeux sur une couleur nouvelle de la vie, les magazines par tonnes jusque sur les trottoirs. Et
+par-dessus tout, **« ذلك الجهازُ الشّيطانيُّ الّذي تصدّر كلّ بيت يربّي الأسرة كلّها على هواه : «التلفزيون» »**.
+À la place de l'école et de la famille, il a pris les rênes de la société et l'a égarée ; et **nous** voudrions
+que la génération de la télévision soit ce que **nous** voulons (« ونريد من جيل التلفزيون أن يكون ما نريد »).
 **Conclusion imprimée** : « أما قلت لكم **إنّ أولادنا ليسوا بأولادنا ولن يكونوا !** »
 
 > **د. شاكر مصطفى**
@@ -9287,13 +9319,12 @@ contrôle TV** avec deux techniciens devant un mur de moniteurs.
 
 **Le سند تكميليّ (ص382-383) — نصّ لجون فورستياي — résumé** ⛔ : en Occident, les choses se sont tellement
 brouillées que la notion même de **التقدّم**, comme d'autres, est devenue objet de suspicion et de défiance chez
-la plupart des penseurs ; certains d'entre eux — « موركياك » et « ديهمال » [transcription du manuel] — n'ont
+la plupart des penseurs ; certains d'entre eux — « مورياك » et « ديهمال » [transcription du manuel] — n'ont
 cessé de répéter dans les colonnes des journaux et dans les livres que **l'heure de l'humanité a sonné**. En
 vérité, ces penseurs se sont hâtés dans leurs jugements : ils s'appuyaient sur les horreurs qui ont frappé
 l'humanité **dans une phase de transition** de cette époque. Aucun d'eux n'a su apprécier ce qu'est devenu le
 monde grâce à des transformations qui semblaient minimes, ni prêter attention à la valeur du saut qu'elles ont
-accompli — faire passer l'humanité d'une vie primitive fondée sur l'effort corporel à une vie qui n'en demande
-presque plus. Nul ne rappelle les **famines**, qui ont disparu du monde occidental sans retour, et nul n'exprime
+accompli — faire passer l'humanité d'une vie primitive à une vie qui demande un effort physique bien moindre. Nul ne rappelle les **famines**, qui ont disparu du monde occidental sans retour, et nul n'exprime
 sa fierté de ce que le progrès a réalisé en matière de moyens de connaissance et d'accès d'un grand nombre à
 l'enseignement supérieur.
 **La chute (ص383)** : « **يا للعجب !** » — cet homme, à qui il n'était pas donné, deux cents ans plus tôt, ne
@@ -9353,7 +9384,7 @@ transcrites VERBATIM) :
 **Images (ص384)** : 2 illustrations. (a) En haut à gauche, une **affiche de la Ligue contre le cancer** portant
 en caractères latins **« il faut choisir »** : deux poumons stylisés, l'un criblé de cigarettes, l'autre sain
 avec un soleil. (b) En bas à gauche, une composition — une **cigarette géante nouée**, un crâne et des poumons ;
-**légende imprimée** : > **« للفنّان التونسي رؤوف الكرّاي »**
+**légende imprimée** : > **« للفنّان التّونسي رؤوف الكرّاي »**
 
 **Note de fidélité** : « الأسئلة **التاليّة** » — shadda surnuméraire, imprimé ainsi `[sic]` (même coquille qu'en
 ص347).
@@ -9381,13 +9412,13 @@ avec un soleil. (b) En bas à gauche, une composition — une **cigarette géant
 « مفكّرا لحظة », « يفكّر مردّدا », « للوزير », « صائحا في عزم »).
 
 **Trame** : le قاضي soutient qu'il est un signe de gloire que **le sultan se soumette à la loi comme le commun
-des gens** ; le وزير objecte que si le juge obéit à la loi comme le justiciable y est soumis, c'est une
-**مجازفة كبرى** en ce domaine — car la politique du pouvoir a ses méthodes propres et gouverner les hommes exige
+des gens** ; le وزير trouve beau que le gouvernant obéisse à la loi comme le gouverné, mais y voit une
+**مجازفة كبرى**, car la politique du pouvoir a ses méthodes propres et gouverner les hommes exige
 d'autres moyens. Le قاضي répond qu'il n'entend rien à la politique ni au métier de gouverner. Le سلطان tranche
 d'abord pour son camp : « إنّها مهنتُنا نحن… دعنا إذن نمارسْها بوسائلنا الخاصّة ». Le قاضي rétorque qu'il n'a
 pas lié les mains du sultan : celui-ci a **toute liberté** d'exercer son pouvoir comme il l'entend.
-Le sultan demande alors ce qu'il doit faire. Le juge attire son attention sur **l'épée** que le sultan porte à
-la ceinture : celle-ci n'est pas de bois, ce n'est pas un jouet — c'est une vraie épée, faite pour servir, et
+Le sultan déclare alors voir ce qu'il doit faire. **C'est lui** qui compare : le juge n'a pas d'épée à la ceinture,
+seulement une langue habile ; lui porte **une épée**, qu'il montre du doigt : elle n'est pas de bois, ce n'est pas un jouet — c'est une vraie épée, faite pour servir, et
 son existence doit avoir une raison. « هذا…؟ للزّينة أم للعمل ؟ » Le وزير répond « للعمل ». Pressé, le قاضي
 formule **l'alternative centrale de la scène** : « لك أن تجعلَه للعمل، ولك أن تجعله للزّينة… » — il reconnaît
 la force certaine de l'épée, son action rapide et décisive, **mais l'épée donne le droit au plus fort**, et qui
@@ -9404,7 +9435,7 @@ Le وزير, sommé de choisir à sa place, se dérobe : il redoute **les consé
 الطريق الخطأ… ويالها يومئذ من كارثة »), avoue « لست أجرُؤ… وليس من حقّي » et rappelle « أنت مولانا وحاكمنا ».
 Le sultan formule alors sa solitude — « **وتلك ساعتي المخيفة… السّاعة المخيفة لكلّ حاكم… ساعة يصدر القرار
 الأخير، القرار الذي يغيّر مجرى الأمور… الاختيار الّذي يقرّر المصير** » — arpente la scène, le silence tombe,
-et il répète : « القانون أم السّيف ؟… السّيف أم القانون ؟ ». Puis, relevant la tête avec force :
+et il répète : « السيف أم القانون ؟ … القانون أم السّيف ؟ ». Puis, relevant la tête avec force :
 **« لقد قرّرت… قرّرت أن أختار… أن أختارَ… »** — et, criant avec résolution :
 
 > **السلطان : «صائحا في عزم» : القانون… اخترت القانون…**
@@ -9413,7 +9444,7 @@ et il répète : « القانون أم السّيف ؟… السّيف أم ا�
 
 > 1- قراءة النّص المسرحي ثلاث مرّات على الأقل من قبل ثلاث مجموعات مختلفة من التلاميذ .
 > 2- تعديل القراءة في الإبّان كلّما كانت غير مستجيبة لأحد مكوّنات الكفاية المذكورة .
-> 3- السّعي إلى حفظ النّص المسرحيّ وتأديته مشخّصا بقاعة الدّرس
+> 3- السّعي إلى حفظ النّصّ المسرحي وتأديته مشخّصا بقاعة الدّرس
 > 4- تخصيص جزء من الحصّة لمناقشته .
 
 **مداخل إلى المسألة** (ص388, verbatim) :
@@ -9433,15 +9464,15 @@ et il répète : « القانون أم السّيف ؟… السّيف أم ا�
 
 > 1- المشاركة إيجابيّا بأخذ الكلمة لطرح فكرة
 > 2- الإصغاء إلى الآخر وأخذ تقييدات حول ما يستمع إليه .
-> 3- التخطيط للتدخّل .
+> 3- التّخطيط للتّدخّل .
 > 4- تسيير الاجتماع (بالنّسبة إلى البعض)
 
 - **وضعيّة التّواصل** : **اجتماع** _(unique dans la section)_
 - **المحور** : الرّياضة والقيم
-- **الموضوع** : البحث في أسباب إقبال البعض على حصص التّربية البدنيّة والنّجاح فيها وإحجام البعض الآخر عنها وإعفاء نفسه والنّظر في بعض المشاكل في هذا المضمار وصوغها في شكل توصيات واقتراحات إلى إدارة المعهد .
+- **الموضوع** : البحث في أسباب إقبال البعض على حصص التّربية البدنيّة والنّجاح فيها وإحجام البعض الآخر عنها وإعفاء نفسه منها والنّظر في بعض المشاكل في هذا المضمار وصوغها في شكل توصيات واقتراحات إلى إدارة المعهد .
 - **سند الانطلاق** : شهادات تلاميذ الفصل عن صلة كلّ واحد منهم بالرّياضة والتّربية البدنيّة. أو تقديم كلّ تلميذ نفسه من النّاحية الرّياضيّة فقط .
 
-**من تقنيات تنظيم الاجتماع التقييمي** (transcrit VERBATIM — protocole d'animation) :
+**من تقنيات تنظيم الاجتماع التّقييمي** (transcrit VERBATIM — protocole d'animation) :
 
 > 1- الإعداد المادّي للاجتماع : تنظيم المقاعد في شكل نصف دائرة
 > 2- إعداد جدول أعمال في ضوء الموضوع المقترح .
@@ -9449,7 +9480,7 @@ et il répète : « القانون أم السّيف ؟… السّيف أم ا�
 > يمكن دعوة أستاذ التّربية البدنيّة للمشاركة أو لمجرّد الاستماع (الحوار بالفصحى)
 
 **⚠ Pas de encadré الخلاصة** sur cette fiche (ni مداخل إلى المسألة) : c'est un اجتماع, pas un حوار sur نصّ.
-**Image (ص389)** : photographie couleur — jeune femme pensive, stylo à la bouche. Non légendée.
+**Image (ص389)** : photographie couleur — jeune femme pensive, stylo au menton. Non légendée.
 
 ##### وضعية 2 — لماذا الرّياضة ؟ (ص390-391)
 
@@ -9489,21 +9520,21 @@ fil, il ne put se rendormir : il se sentit soudain **concerné** par ce qui se p
 n'eut de cesse, dès lors, que de se renseigner sur la date du prochain match du Maroc, jour et heure.
 **La rencontre suivante** opposait le Maroc à l'Angleterre — et il la lit comme une série d'antithèses :
 « الجنوب ضدّ الشّمال، الدّفء ضدّ البرد، الشّمس ضدّ الضّباب. العاطفة ضدّ المنطق… وإرادة الانتصار ضدّ التّقنية ».
-Il regarda ce match, vibra, le suivit avec passion, trembla, éprouva de la chaleur, présent avec ses onze
+Il regarda ce match, vibra, le suivit avec passion, eut peur, éprouva de la chaleur, présent avec ses onze
 compatriotes sur le terrain mexicain — car pour eux, **même un match nul est une victoire** : « نحن قوم
-متواضعون، ولا نملك الوسائل الّتي تملكه الفرق الاحترافيّة الكبرى ». Il dit « **نحن** », précise-t-il, parce
+متواضعون، ولا نملك الوسائل الّتي تملكه `[sic]` الفرق الاحترافيّة الكبرى ». Il dit « **نحن** », précise-t-il, parce
 qu'il ressentit une fierté véritable : il fut heureux et fier devant le spectacle du Maroc couronné de lauriers,
 et depuis lors il ne manqua plus un seul match d'une équipe arabe.
 **La chute — les deux questions ouvertes du texte (ص391)** :
 
-> « إلامَ يعود هذا الاهتمام المباغت ؟ أتراه شكلا جديدا من أشكال الشّعور الوطني ؟ »
+> « إلام يعود هذا الاهتمام المباغت ؟ أتراه شكلا جديدا من أشكال الشّعور الوطني ؟ »
 >
-> **الطّاهر بن جلّون**
+> **الطّاهر بن جلون** `[sic]` (sans shadda, contre « جلّون » p.390)
 
 **مداخل إلى المسألة** (ص391, verbatim) :
 
 > 1- بم تفسّر التّحوّل الّذي طرأ على الكاتب من وضع اللاّمبالي بالرّياضة إلى الحريص على متابعة منافسات كأس العالم ؟
-> 2- ما هي الدّورات العالميّة الّتي شاركت فيها تونس في اختصاصي كرة القدم وكرة اليد والكرة الطّائرة وألعاب القوى…؟
+> 2- ما هي الدّورات العالميّة الّتي شاركت فيها تونس في اختصاصي كرة القدم وكرة اليد والكرة الطّائرة وألعاب القوى؟…
 > 3- هل تابعت مشاركات تونس الرّياضيّة على المستوى الدّولي ؟ علّل جوابك .
 > 4- صف مقطعا من مقابلة دوليّة كانت فيها تونس طرفا وبيّن المشاعر الّتي كانت تختلج في صدرك في ذلك الوقت .
 > 5- أجب عن آخر سؤال ختم به الكاتب نصّه .
@@ -9528,28 +9559,28 @@ et depuis lors il ne manqua plus un seul match d'une équipe arabe.
 **Le نصّ (ص392-393) — résumé** ⛔ **Attribution imprimée en fin de texte (ص393)** : > **مجموعة من المؤلّفين الرّوس**
 
 Texte **argumentatif à deux thèses** sur la **الملاكمة** (la boxe).
-**Thèse pro** : la boxe est une **رياضة متكاملة** — elle aide à développer les possibilités motrices du
-sportif, construit sa force et son adresse, renforce sa capacité d'endurance, lui donne confiance en lui, lui
-enseigne le sens de la constance (الثّبات), de la hardiesse et de l'ouverture à la vie sans peur ni hésitation,
-lui apprend la fermeté, la noblesse, la bravoure, le souci de protéger le faible et de ne pas fuir devant les
-difficultés de la vie ; elle développe aussi les capacités **mentales** de qui la pratique, car le combat exige
-une attention intense, une mémoire forte, et la réflexion dans les situations difficiles pour trouver les
-bonnes solutions à des problèmes rétifs **en quelques secondes** — « لهذا استحقّت الملاكمة أعلى تقدير باعتبارها
-رياضة رجوليّة متكاملة ».
+**Thèse pro** : la boxe est une **رياضة متكاملة** — elle aide à développer les possibilités motrices du sportif,
+construit sa force et son adresse, renforce sa capacité d'endurance, lui donne confiance en lui, lui enseigne le
+sens de la constance (الثّبات), de la hardiesse et de l'ouverture à la vie sans peur ni hésitation, lui apprend
+la fermeté, la noblesse, la bravoure, le souci de protéger le faible et de ne pas fuir devant les difficultés de
+la vie ; elle développe aussi les capacités **mentales** de qui la pratique, car le combat exige une attention
+intense, une mémoire forte, et la réflexion dans les situations difficiles pour trouver les bonnes solutions à
+des problèmes rétifs **en quelques secondes** — « لهذا استحقّت الملاكمة أعلى تقدير باعتبارها رياضة رجوليّة
+متكاملة ».
 **Thèse contra** : malgré ces qualités, beaucoup de foules rejettent ce sport et se font ses adversaires,
 arguant que **c'est un sport violent, sans autre fin que de blesser l'adversaire** de dommages fatals pouvant
 coûter la vie. Nul ne réfute cet argument, qui est juste — mais la violence issue de l'usage de la force ne se
 trouve pas que dans ce sport. Les adversaires de la boxe soutiennent encore que le boxeur **ne vit pas
 longtemps** et passe ses jours à souffrir des séquelles de ses blessures.
 **La réfutation par le contre-exemple chiffré (ص393)** : « والحقّ أنّ هذه مزاعم لا أساس صحيحا لها، ويكفينا في
-الصّدد هذا مثال واحد نردّ به على هؤلاء الخصوم » — **وليْم هاريسون**, champion du monde de boxe **entre
-1919-1926**, **vécut plus de 82 ans**, et put une fois poursuivre deux voleurs qui avaient arraché le portefeuille
-de sa femme sur la voie publique : il en **écrasa** un et récupéra le portefeuille après que les deux ravisseurs
-se furent rendus à la police. « فما رأي الخصوم في هذا ؟ »
+الصّدد هذا مثال واحد نردّ به على هؤلاء الخصوم » — **ولْيم هاريسون**, champion du monde de boxe **entre
+1919-1926**, **vécut plus de 82 ans** et put un jour **écraser les deux voleurs** (« أن يهرس لصّين ») qui
+avaient arraché le portefeuille de sa femme sur la voie publique ; il récupéra le portefeuille après que les
+deux se furent rendus à la police. « فما رأي الخصوم في هذا ؟ »
 
 **مداخل إلى المسألة** (ص393, verbatim — **7 items**) :
 
-> 1- ما هي الحجج الّتي يستند إليها كلّ من أنصار رياضة الملاكمة ومعارضيها ؟
+> 1- ما هي الحجج الّي `[sic]` يستند إليها كلّ من أنصار رياضة الملاكمة ومعارضيها ؟
 > 2- ايت بحجج أخرى تدعم بها هذا الفريق أو ذاك .
 > 3- هل تؤمن بروح المنافسة في الرّياضة ؟ لماذا ؟
 > 4- صغ مفهومين متقابلين للرّياضة .
@@ -9591,7 +9622,7 @@ Non légendée. Consigne imprimée dessous : > **علّق على الصّورة*
 > 1- الألعاب الأولمبيّة قديما .
 > 2- الألعاب الأولمبيّة حديثا .
 > 3- دلالة الرّمز المرسوم على العلم الأولمبي .
-> 4- القسَم الأولمبي .
+> 4- القَسَم الأولمبي .
 > 5- وثائق حول آخر دورة للألعاب الأولمبيّة .
 > 6- صور لرياضيّين أصحاب أرقام قياسيّة
 > 7- أرقام قياسيّة في بعض الرّياضات من قبيل : السّباحة – العدو – رمي الصّحن – الوثب – القفز…
@@ -9599,7 +9630,7 @@ Non légendée. Consigne imprimée dessous : > **علّق على الصّورة*
 **الخلاصة** (verbatim) : > **الخلاصة : دور الرياضة في التّقريب بين الشّعوب .**
 
 **Image (ص394)** : photographie couleur d'une **cérémonie d'ouverture olympique** — piste d'athlétisme, gradins
-combles, délégations en blanc portant des **drapeaux à anneaux olympiques**. Non légendée.
+combles, huit porteurs en blanc tenant à plat le **drapeau aux anneaux olympiques**, délégations rangées derrière. Non légendée.
 
 ##### وضعية 5 — الرّياضة بين الهواية والاحتراف (ص395) — fiche sur **une seule page**
 
@@ -9624,14 +9655,14 @@ déclaré que **les salaires fixés pour les sportifs sont bien inférieurs à c
 réellement** — ce qui a conduit un chercheur à déclarer que les salaires annoncés des joueurs professionnels ne
 sont **qu'une espèce de mirage ou d'illusion (السّراب أو الوهم)**, car les contrats conclus comportent de
 nombreuses clauses qui **réduisent** le montant effectivement touché par le joueur, en plus des **commissions**
-versées à des tiers tels que **l'avocat, l'agent et le courtier (المحامي والوكيل والسّمسار)**, et des
+versées à des tiers tels que **l'avocat, l'agent et le courtier (المحامي والسّمسار والوكيل)**, et des
 **impôts** et autres frais.
 
 > **أمين أنور الخولي**
 
 **مداخل إلى المسألة** (verbatim) :
 
-> 1- لمَ اعتبر الكاتب المداخيل المرتفعة لبعض الرّياضيّين ضربا من الوهم ؟
+> 1- لِمَ اعتبر الكاتب المداخيل المرتفعة لبعض الرّياضيّين ضربا من الوهم ؟
 > 2- من هي الأطراف المتدخّلة في إبرام عقود الرّياضيّين وهل هي ضروريّة لذلك ؟
 > 3- ما الحاجة إلى الاحتراف في الرّياضة ؟
 > 4- هل تقف إلى جانب دعاة الاحتراف في الرّياضة أم إلى جانب أنصار الهواية فيها ؟ علّل جوابك .
@@ -9655,7 +9686,7 @@ versées à des tiers tels que **l'avocat, l'agent et le courtier (المحام�
 
 **Le نصّ (ص396-397) — résumé** ⛔ **Attribution imprimée (ص397)** :
 
-> **نصّ مترجم عن موسوعة "أنكارتا الرّقميّة"**
+> **نصّ مترجم عن موسوعة "أنكارتا الرّقميّة** `[sic]` (guillemet non refermé)
 > **ترجمة المؤلّفين**
 
 Il n'est point d'être humain, sportif ou non, qui ne soit poussé à chercher à améliorer ses performances. Aussi
@@ -9664,7 +9695,7 @@ les tentatives d'usage de **المنشّطات** (produits dopants) sont-elles a
 à base de **chair de chèvre, de sang de taureau** ou de certaines herbes, pour fortifier les muscles et
 renouveler le sang. Aucun pays n'échappa au phénomène : **les Chinois** consommaient de grandes quantités de
 **thé** ; **les Indiens d'Amérique du Sud** résistaient au froid intense et à l'altitude en **mâchant des
-feuilles de coca** — pratique qui perdure aujourd'hui.
+feuilles de coca toute la journée** (« كامل اليوم »).
 **Le phénomène s'aggrava durant la cinquième décennie du XXᵉ siècle**, causant de nombreux **accidents mortels**.
 **Données chiffrées imprimées** :
 
@@ -9672,8 +9703,8 @@ feuilles de coca** — pratique qui perdure aujourd'hui.
 - **Le premier contrôle** en vertu de cette loi eut lieu **un an après sa promulgation**, à l'occasion du **Tour
   de France cycliste** — ce qui provoqua une **grève** dans les rangs des concurrents.
 - Cela n'empêcha pas la mort du cycliste **« طوم سيمبون »** [Tom Simpson] le **13 juillet 1967**, pendant le Tour
-  de France. Cet accident eut le plus grand retentissement dans la mobilisation de l'opinion publique
-  journalistique contre les dopants.
+  de France. Cet accident eut le plus grand retentissement : les journalistes mobilisèrent l'opinion publique
+  contre les dopants.
 - À la suite de cette campagne, **le Comité international olympique** décida de réaliser un programme visant à
   défendre l'éthique sportive, à préserver la santé des sportifs et à donner à tous des chances égales dans la
   compétition — sans que cela empêche la découverte de cas de temps à autre, ce qui conduit à **déchoir le
@@ -9717,22 +9748,20 @@ feuilles de coca** — pratique qui perdure aujourd'hui.
 - **سند الانطلاق** : نصّ لشكيب الجابري ووثيقة موسيقيّة صاخبة أو راقصة .
 
 **Le نصّ (ص398-399) — résumé** ⛔ (attribution imprimée : **شكيب الجابري** ; aucune référence bibliographique) :
-**إيلزا**, depuis qu'elle a quitté Berlin, a pris l'habitude, des années avant, d'assister aux saisons musicales
-de **سالزبورغ** — une habitude devenue règle générale : elle **économise sur sa nourriture et ses vêtements**
-quand l'argent lui manque, si bien qu'à l'ouverture de la saison elle est **la première à réserver sa place au
-théâtre**.
-**Le texte décrit alors, par gradation, l'effet du concert sur elle** : quand les lumières baissent, que le
-silence s'installe, que les souffles se taisent au point qu'on n'entend plus un murmure dans la salle, et que
-montent les notes des **cent vingt-sept instruments** de l'ouverture — les flancs de la jeune fille se
-détendent, peu à peu, puis tombe un voile limpide entre elle et le monde extérieur : la voici dans un monde
-neuf, plein de fraîcheur et de beauté, de recueillement, de majesté et d'une élévation sereine. Ses sens
-s'engourdissent, le sang afflue à ses joues, ses deux tempes pâlissent, elle est comme une **idole de cire**,
-et le temps tourne en elle en un tournoiement troublé et rapide : tantôt elle est au temps de la prime jeunesse,
-paissant dans un paradis de fleurs, de parfums et de lumière ; tantôt elle poursuit les papillons, court après
-les oiseaux, envahit les nids et les tanières, débordante d'une joie enfantine, pleine de gaieté et d'amour de
-la vie ; tantôt encore elle devance l'âge et se trouve dans un hiver noir et long, rampant sur une canne
-recourbée, chassant les visions du temps de la jeunesse et de la passion — « **حيث عرفت من اللّذائذ أمتعها ومن
-الألم أقساه** ».
+**إيلزا**, depuis qu'elle a quitté Berlin il y a des années, assiste **chaque année** aux saisons musicales de
+**سالزبورغ**. Elle économise un peu partout et, si l'argent ne suffit pas, **sur sa nourriture et ses
+vêtements**, si bien qu'à l'ouverture de la saison elle est **la première à réserver sa place au théâtre**.
+**Le texte décrit ensuite, par étapes, l'effet du concert sur elle.** Les lumières baissent, le silence
+s'installe, on n'entend plus un souffle, et des **cent vingt instruments** (« المائة والعشرين آلة ») montent les
+premières notes de l'ouverture, profondes, mélodieuses, saisissantes. Les **paupières** de la jeune fille se
+détendent peu à peu, puis tombent comme un voile **épais** (« حجابا صفيقا ») entre son regard et le monde
+extérieur : la voici dans un monde nouveau, de fraîcheur et de beauté, de recueillement et de majesté. Ses sens
+s'engourdissent doucement ; le sang afflue à ses joues, et pourtant elles sont creuses et pâles, comme celles
+d'une **idole de cire**. Le temps tourne dans son esprit, trouble et rapide : tantôt elle est au temps de la
+première jeunesse, dans un paradis de fleurs, de parfum et de lumière ; tantôt, petite fille joyeuse, elle
+poursuit les papillons et les oiseaux et pille les nids ; tantôt elle devance l'âge et se voit dans un hiver
+noir et long, appuyée sur une canne recourbée, où les visions s'ouvrent sur le temps de la passion, « **حيث عرفت
+من اللّذائذ أمتعها ومن الألم أقساه** ».
 
 > **شكيب الجابري**
 
@@ -9765,7 +9794,7 @@ danseuses** éclairés (iconographie « L'Orchestre de l'Opéra », Degas). **No
 
 - **وضعيّة التّواصل** : حوار متعدّد الأطراف .
 - **المحور** : موسيقى وأذواق
-- **الموضوع** : بين "السمفونيّة" و "الطقطوقة"
+- **الموضوع** : بين "السمفونيّة" و "الطّقطوقة"
 - **سند الانطلاق** : نصّ للبشير المجدوب
 
 **سند تكميليّ** (verbatim) :
@@ -9773,25 +9802,25 @@ danseuses** éclairés (iconographie « L'Orchestre de l'Opéra », Degas). **No
 > \* وثائق سمعيّة : مقطع من سمفونيّة ومقطع من "طقطوقة"
 > \* وثائق بصريّة : صور لعازفين منفردين أو لأركسترا .
 
-**Le نصّ (ص400-401) — résumé** ⛔ (attribution imprimée : **البشير المجدوب** ; aucune référence bibliographique) :
-**Thèse** : si beaucoup de gens fuient la **musique classique**, s'en détournent et la dédaignent, c'est pour
-**dissimuler qu'ils n'en saisissent ni le mérite ni la beauté** — car elle exige un mérite de regard, un
-raffinement de goût et un naturel cultivé (فطنة وروويّة).
-**Démonstration** : prends par exemple « **المعزوفة** » — tu ne t'élèves pas à sa splendeur, et tu ne perçois
-pas l'harmonie de son architecture à travers le chaos apparent des mélodies et la dissonance des airs, **à moins
-que tu ne t'efforces de suivre le fil** qui ordonne les bribes de sens et de mesures ; et si tu t'accroches à
-**la note-mère** et l'accompagnes au milieu des torrents de sons et du fracas de l'hymne… **Définition
+**Le نصّ (ص400-401) — résumé** ⛔ (attribution imprimée : **البشير المجدوب** ; aucune référence bibliographique)
+:
+**Thèse** : si beaucoup de gens fuient la **musique classique**, s'en détournent et la dédaignent, c'est parce
+que **son mérite est caché et sa beauté subtile** (« لخفاء فضلها ودقّة حُسنها ») : elle demande de l'attention,
+un goût en éveil, de la finesse et de la réflexion (« وإعمال فطنة ورويّة »).
+**Démonstration** : devant « **المعزوفة** », on ne s'élève à sa splendeur et on ne perçoit l'harmonie de son
+architecture, sous le chaos apparent des mélodies, **que si l'on s'efforce de suivre le fil** qui ordonne sens
+et mesures, et si l'on s'attache à **la note-mère** (« النّغمة الأمّ ») au milieu du flot des sons. **Définition
 proposée** : « إنّ الموسيقى الكلاسيكيّة **محاكاة بل تمثيل** لشتّى حركات النّفس والطّبيعة **عن طريق اللّمح
-والرّمز، والإشعار والإيحاء، لا الرّسم والتّحديد** » — de sorte que le texte musical devient, dans sa profondeur
-et sa fraîcheur, **plus proche du rêve** : tant qu'il te reste opaque, son secret ne se laisse pas élucider,
-si subtil et si fin soit-il — **et c'est là que sont la splendeur et l'enchantement (الرّوعة والسّحر)**.
-**L'expérience d'écoute (ص401)** : tu prêtes l'oreille au violon, tu sens le son proche de toi, comme s'il te
-traversait ; mais le plus étrange est que ce son se comporte **comme une langue étrangère aimée** qui se dresse
-devant toi et ne te livre rien, qui rôde autour de toi sans t'être offerte — tu la renies et elle t'affermit ;
-ton âme s'élance vers elle, éblouie, et tu ne peux croire ce que tu tiens, **tel le voyageur assoiffé qu'a
-saisi le mirage**.
-**La chute — l'antithèse (ص401)** : « **ما أبعد الفرق بين المعزوفة وبين الأغنية البسيطة أو "الطّقطوقة"** » —
-la mélodie de celle-ci te séduit et te captive quelques instants, puis ton goût s'assoupit et se lasse, comme si
+والرّمز، والإشعار والإيحاء، لا الرّسم والتّحديد** ». Le texte musical, par sa profondeur et sa fraîcheur,
+**ressemble alors au rêve** : tant qu'on y est, il se dérobe et ne livre pas son secret, **et c'est là que sont
+la splendeur et l'enchantement (الرّوعة والسّحر)**.
+**L'expérience d'écoute (ص401)** : on écoute le violon et on sent le son tout proche, comme une part de soi.
+Mais ce son est étrange : on dirait **une autre langue, dont l'étrangeté même se fait aimer** (« لغة أخرى
+مُحبّبة العُجمة »), qui se dresse devant vous, tourne autour de vous, puis monte en vous ; on la nie et on
+l'affirme, l'âme s'élance vers elle, éblouie, et l'on a peine à croire à tant de beauté, **tel le voyageur
+assoiffé pris par le mirage**.
+**La chute — l'antithèse (ص401)** : « **ما أبعد الفرق بين المعزوفة وبين الأغنية البسيطة أو "الطّقطوقة"** » — la
+mélodie de celle-ci te séduit et te captive quelques instants, puis ton goût s'assoupit et se lasse, comme si
 l'air avait été **vidé de son esprit et de son sens**, devenant **un son répété, ressassé en une régularité qui
 n'y ajoute qu'ennui et monotonie**.
 
@@ -9806,18 +9835,18 @@ n'y ajoute qu'ennui et monotonie**.
 
 **الخلاصة** (verbatim) : > **الخلاصة : هل اتّفاق الأذواق ضروري ؟**
 
-**Images (ص400-401)** — les deux seules images **légendées** du قسم :
+**Images (ص400-401)** — la première est **légendée**, l'autre non :
 
 - **ص400** : peinture naïve, tons ocre/bleu — une **assemblée d'hommes en chéchia** assis en cercle autour d'un
-  plateau, avec instruments et théière ; **légende imprimée** : > **« طقطوقة » للفنّان التونسيّ علي الفرماسي**
+  plateau, avec instruments et théière ; **légende imprimée** : > **« طقطوقة » للفنّان التونسيّ علي الڤرماسي**
 - **ص401** : photographie couleur d'un **orchestre symphonique** complet vu de haut (parquet clair, pupitres,
   timbales au fond). Non légendée.
   **Consigne imprimée dessous** (schéma à 3 flèches) :
   > **ادرس الصّورة من حيث :** ⟶ **عدد العازفين** / **أنواع الآلات** / **الهيئة والأزياء**
   > **قارن هذه الصّورة بصورة النصّ السّابق**
 
-**Note de fidélité** : le manuel écrit le mot tantôt « **الطقطوقة** » (ص400, ligne « الموضوع »), tantôt
-« **الطّقطوقة** » (ص400 سند تكميلي, ص401) — graphie flottante de la shadda, relevée telle quelle.
+**Note de fidélité** : « الطّقطوقة » porte la shadda aux deux endroits où le mot a l'article (ص400, ligne «
+الموضوع » ; ص401).
 
 ##### وضعية 3 — بين الموسيقى والغناء (ص402) — **dernière page imprimée du manuel**
 
