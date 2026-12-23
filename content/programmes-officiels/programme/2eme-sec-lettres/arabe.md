@@ -6654,7 +6654,7 @@ Les onze textes sont rangés sous **deux axes**, imprimés à la verticale dans 
   > يكون من لوازمهما مستأنسا بمبدأ العادة والعرف ومعوّلا على معرفة المرويّ له بذلك، وهذا العمل لا يثبّت  
   > الصورة في واقعها فحسب، بل يحيل المرويّ له والقارئ على ما شهده العالم ومصر من أوضاع صحيّة  
   > متردّية في النصف الأوّل من القرن العشرين، فينضاف إلى البعد الفنيّ بعد آخر توثيقيّ.  
-- `شذرات` — **سليمان الشطّي**, الرّمز والرّمزيّة في أدب نجيب محفوظ, ص ص 88–89 (الكويت 1976) : la famille fuit la mort et la trouve dans le quartier sûr : ironie ; la mort de رُشدي est « أشبه ما تكون بعمليّة انتقام », « بديل للقدر الإغريقيّ », annoncée par des signes : le passage des amants devant « مدينة القبور ».
+- `شذرات` — **سليمان الشطّي**, الرّمز والرّمزيّة في أدب نجيب محفوظ, ص ص 88–89 (الكويت 1976) : la famille fuit la mort et la trouve dans le quartier sûr : ironie ; « مُشكلة الموت التي تطرحها هذه الرّواية » (et non la mort de رُشدي) est « أشبه ما تكون بعمليّة انتقام » ; la mort « يأتي كأنّه بديل للقدر الإغريقيّ » (garder « كأنّه »), annoncée par des signes : le passage des amants devant « مدينة القبور ».
 - Image p.163 : مدافن القاهرة.
 
 ### نصوص مختارة — النصّ 11 (p.164–168)
