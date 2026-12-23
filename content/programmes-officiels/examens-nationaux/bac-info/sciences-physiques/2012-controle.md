@@ -68,6 +68,8 @@ Un oscilloscope bicourbe, convenablement branché, permet de visualiser, simulta
 – u_G : créneau à 4 V de t = 0 à t ≈ 0,333 ms, à 0 V de ≈ 0,333 ms à ≈ 0,667 ms, à 4 V de ≈ 0,667 ms à 1,0 ms.
 – u_C : part de ≈ 0,3 V à t = 0, croît (≈ 1,5 V à 0,05 ms ; ≈ 2,9 V à 0,2 ms) jusqu'à ≈ 3,3 V à t ≈ 0,333 ms ; décroît jusqu'à ≈ 0,3 V à t ≈ 0,667 ms ; recroît jusqu'à ≈ 3,3 V à 1,0 ms.]
 
+[Incohérence signalée : en régime établi, des créneaux symétriques entre 0 et 4 V imposent u_C min + u_C max = 4 V ; la figure donne ≈ 0,3 V et ≈ 3,3 V. Avec τ = 0,2 ms, on attend ≈ 0,64 V et ≈ 3,36 V.]
+
 [**Figure 4** (annexe) : « tension (v) » de 0 à 5 en fonction de t (ms), repères 0, 1, 2, 3 (axe prolongé jusqu'à ≈ 4 ms).
 – u_G : créneau à 4 V de 0 à 1 ms, à 0 V de 1 à 2 ms, à 4 V de 2 à 3 ms, puis à 0 V.
 – u_C : part de 0 V, croît exponentiellement et atteint pratiquement 4 V avant t = 1 ms ; décroît de 4 V à pratiquement 0 V entre 1 et 2 ms ; même motif de 2 à 4 ms.
