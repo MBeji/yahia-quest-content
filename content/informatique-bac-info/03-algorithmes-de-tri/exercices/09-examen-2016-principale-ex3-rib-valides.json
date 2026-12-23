@@ -121,7 +121,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nDans un tri par insertion d'un tableau T de RIB, on décale T[j] tant qu'un test entre T[j] et Tmp est vrai. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p ; Valeur (ch) rend le nombre écrit dans ch.\nCocher les tests qui rangent toujours les RIB selon l'ordre croissant du code de la banque.",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nDans un tri par insertion d'un tableau T de RIB, on décale T[j] tant qu'un test entre T[j] et Tmp est vrai. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p ; Valeur (ch) rend le nombre écrit dans ch.\nDeux chaînes se comparent caractère par caractère, de gauche à droite : le premier caractère différent décide.\nCocher les tests qui rangent toujours les RIB selon l'ordre croissant du code de la banque.",
       "options": [
         {
           "id": "a",
@@ -146,7 +146,7 @@
           "c"
         ]
       },
-      "explanation": "Le code de la banque occupe les positions 1 et 2, et il a toujours 2 chiffres : l'ordre des chaînes est alors celui des nombres ✓. Comparer les lignes entières convient aussi, car les chaînes se comparent caractère par caractère de gauche à droite : la banque est lue en premier ✓. La position 3 donne le code de l'agence, la position 19 la clé.",
+      "explanation": "Le code de la banque occupe les positions 1 et 2, et il a toujours 2 chiffres : l'ordre des chaînes est alors celui des nombres ✓. Comparer les lignes entières convient aussi : la banque y est écrite en tête ✓. La position 3 donne le code de l'agence, la position 19 la clé.",
       "difficulty": 3
     }
   ]
