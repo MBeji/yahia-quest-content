@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2016 principale · Physique, exercice 2 ⭐⭐ : document scientifique sur le filtrage",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Document « Le filtrage ». « La fonction la plus typique est la séparation de différents signaux qui utilisent le même canal de transmission. » Qu'est-ce qui permet à un filtre de les séparer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils ont des amplitudes maximales très différentes"
+        },
+        {
+          "id": "b",
+          "text": "Ils occupent des bandes de fréquences différentes"
+        },
+        {
+          "id": "c",
+          "text": "Ils sont émis à des instants différents"
+        },
+        {
+          "id": "d",
+          "text": "Ils ont des phases initiales différentes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La transmittance d'un filtre dépend de la fréquence : il transmet une bande et atténue le reste. Des signaux mêlés sur un même canal ne sont séparés que si leurs fréquences occupent des bandes différentes ✓. Le piège courant : croire qu'un filtre trie les signaux selon leur amplitude.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Le filtrage ». « Le filtrage permet aussi d'extraire le signal utile en éliminant les signaux parasites. » Une voix, entre 300 Hz et 3 400 Hz, est accompagnée d'un sifflement parasite à 8 kHz (valeurs d'illustration). Quel filtre convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un passe-haut de fréquence de coupure 4 kHz"
+        },
+        {
+          "id": "b",
+          "text": "Un passe-bas de fréquence de coupure 200 Hz"
+        },
+        {
+          "id": "c",
+          "text": "Un passe-bas de fréquence de coupure 4 kHz"
+        },
+        {
+          "id": "d",
+          "text": "Un passe-haut de fréquence de coupure 200 Hz"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut transmettre tout ce qui va jusqu'à 3 400 Hz et atténuer 8 kHz : un passe-bas dont la coupure est entre les deux, ici 4 kHz ✓. Le piège courant : choisir le filtre d'après le signal à supprimer et non d'après la bande à conserver.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Le filtrage ». « Sans l'utilisation de filtres, un poste de radio [...] ne parviendrait pas à capter une émission parmi toutes celles qui occupent les ondes. » Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'antenne reçoit à la fois les signaux de toutes les stations"
+        },
+        {
+          "id": "b",
+          "text": "L'antenne ne reçoit aucun signal tant qu'un filtre ne l'alimente pas"
+        },
+        {
+          "id": "c",
+          "text": "Les stations émettent toutes exactement à la même fréquence porteuse"
+        },
+        {
+          "id": "d",
+          "text": "Le haut-parleur ne fonctionne qu'avec des signaux de haute fréquence"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'antenne capte en même temps les ondes de tous les émetteurs : le poste doit isoler la porteuse de la station voulue et atténuer les autres, ce qui est le rôle du circuit accordé et du filtre ✓. Le piège courant : penser que l'antenne choisit seule la station.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Le filtrage ». Pour « capter une émission » parmi toutes celles qui occupent les ondes, quel filtre le récepteur utilise-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un passe-bande centré sur les fréquences audibles"
+        },
+        {
+          "id": "b",
+          "text": "Un passe-bas coupant juste au-dessus de la porteuse"
+        },
+        {
+          "id": "c",
+          "text": "Un passe-haut coupant juste au-dessous de la porteuse"
+        },
+        {
+          "id": "d",
+          "text": "Un passe-bande centré sur la porteuse de la station"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque station occupe une bande étroite autour de sa porteuse. Seul un passe-bande centré sur cette porteuse rejette à la fois les stations de fréquences plus basses et celles de fréquences plus hautes ✓. Le piège courant : filtrer les fréquences audibles avant la démodulation, alors que le signal reçu est encore en haute fréquence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Le filtrage ». « Un poste de radio » doit isoler une station parmi toutes. Une station de porteuse 954 kHz transmet des sons jusqu'à 4,5 kHz en modulation d'amplitude (valeurs d'illustration). Quelle bande de fréquences son signal occupe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 954,0 kHz à 958,5 kHz"
+        },
+        {
+          "id": "b",
+          "text": "De 949,5 kHz à 958,5 kHz"
+        },
+        {
+          "id": "c",
+          "text": "De 945 kHz à 963 kHz"
+        },
+        {
+          "id": "d",
+          "text": "De 0 kHz à 4,5 kHz"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En modulation d'amplitude, le spectre comporte la porteuse et deux raies latérales à N_p − N et N_p + N : avec N jusqu'à 4,5 kHz, la bande va de 954 − 4,5 à 954 + 4,5, soit de 949,5 kHz à 958,5 kHz ✓. Le piège courant : croire que le signal modulé occupe encore les fréquences du son.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Le filtrage ». La transmission simultanée de plusieurs conversations par le même câble est possible « parce qu'elles sont transposées par modulation dans des bandes de fréquences différentes ». Pourquoi ce recours à la modulation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans elle, les voix occuperaient la même bande et se mêleraient"
+        },
+        {
+          "id": "b",
+          "text": "Sans elle, les voix auraient des amplitudes égales sur le câble"
+        },
+        {
+          "id": "c",
+          "text": "Sans elle, les voix ne produiraient aucun courant dans le câble"
+        },
+        {
+          "id": "d",
+          "text": "Sans elle, les voix se propageraient à des vitesses différentes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Toutes les voix ont à peu près le même domaine de fréquences : superposées telles quelles, aucun filtre ne pourrait les distinguer. La modulation place chacune autour d'une porteuse différente, et le filtrage les sépare à la réception ✓. Le piège courant : attribuer à la modulation un rôle d'amplification.",
+      "difficulty": 2
+    }
+  ]
+}

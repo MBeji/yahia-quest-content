@@ -1,0 +1,151 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Physique, exercice 3 ⭐⭐ : document scientifique sur la transmission des signaux",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Document « Transmission des signaux ». Le texte présente « l'intérêt principal de la transmission hertzienne ». Cocher les propriétés qu'il lui attribue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle se passe de support matériel"
+        },
+        {
+          "id": "b",
+          "text": "Elle porte loin sans trop d'amortissement"
+        },
+        {
+          "id": "c",
+          "text": "Elle transmet directement les signaux B.F."
+        },
+        {
+          "id": "d",
+          "text": "Elle se contente d'une antenne de taille quelconque"
+        },
+        {
+          "id": "e",
+          "text": "Elle exige un câble entre les deux antennes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Le texte cite « l'absence de support matériel et la possibilité de transmission à longue portée sans trop d'amortissement » ✓. Il ajoute au contraire que la taille de l'antenne dépend de λ et que les signaux B.F. se transmettent mal directement. Le piège courant : prendre une limite de la transmission pour l'une de ses propriétés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Document « Transmission des signaux ». « La dimension de l'antenne est en général de l'ordre de λ/2. » Pour un signal de fréquence N = 150 MHz (valeur d'illustration), avec c = 3,00·10⁸ m·s⁻¹, calculer cette dimension, en mètres.",
+      "answerKey": {
+        "value": 1,
+        "tolerance": 0.05,
+        "unit": "m"
+      },
+      "explanation": "λ = c/N = 3,00·10⁸ / 1,5·10⁸ = 2 m, donc l'antenne mesure de l'ordre de λ/2 = 1 m ✓. Le piège courant : donner la longueur d'onde elle-même comme dimension de l'antenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Transmission des signaux ». « Pour les signaux basse fréquence [...] cela nécessiterait des antennes démesurées. » Quelle chaîne de raisonnement justifie cette affirmation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N petite, donc λ = c·N petite, donc antenne λ/2 très longue"
+        },
+        {
+          "id": "b",
+          "text": "N petite, donc λ = c/N grande, donc antenne 2/λ très longue"
+        },
+        {
+          "id": "c",
+          "text": "N petite, donc λ = c/N grande, donc antenne λ/2 très longue"
+        },
+        {
+          "id": "d",
+          "text": "N petite, donc λ = c·N grande, donc antenne 2/λ très longue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La longueur d'onde λ = c/N est d'autant plus grande que la fréquence est basse, et l'antenne a une dimension de l'ordre de λ/2 : pour un son, elle atteindrait des dizaines de kilomètres ✓. Le piège courant : faire varier λ comme la fréquence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Transmission des signaux ». « Le but de la modulation est de translater le spectre d'un signal B.F [...] vers les H.F. » Un son pur de 1 kHz module en amplitude une porteuse de 200 kHz (valeurs d'illustration). Quelles fréquences contient le signal modulé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "199 kHz, 200 kHz et 201 kHz"
+        },
+        {
+          "id": "b",
+          "text": "1 kHz, 200 kHz et 201 kHz"
+        },
+        {
+          "id": "c",
+          "text": "200 kHz, 201 kHz et 202 kHz"
+        },
+        {
+          "id": "d",
+          "text": "1 kHz, 199 kHz et 201 kHz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le spectre d'un signal modulé en amplitude comporte trois raies, N_p − N, N_p et N_p + N : ici 199, 200 et 201 kHz ✓. Aucune raie ne reste à 1 kHz : l'information a été translatée vers les hautes fréquences. Le piège courant : croire que le signal modulé est la simple somme du son et de la porteuse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Transmission des signaux ». Le texte évoque le « procédé de modulation ». Pour la modulation d'amplitude avec le montage à multiplieur ci-dessous, quelle annotation est correcte ? (u : signal B.F., U₀ : tension de décalage, u_p : porteuse, u_S : signal modulé)\n\n<svg viewBox=\"0 0 330 176\"><title>Montage à multiplieur : tensions numérotées 1 et 2 aux deux entrées, tension numérotée 3 à la sortie</title><rect x=\"140\" y=\"30\" width=\"56\" height=\"90\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"148.0\" y1=\"52.0\" x2=\"188.0\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"52.0\" x2=\"148.0\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"52.0\" x2=\"140.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"96.0\" y1=\"98.0\" x2=\"140.0\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"96.0\" cy=\"98.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"196.0\" y1=\"75.0\" x2=\"286.0\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"286.0\" cy=\"75.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"56.0\" y1=\"152.0\" x2=\"290.0\" y2=\"152.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"56.0\" cy=\"152.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"290.0\" cy=\"152.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"172.0\" y1=\"152.0\" x2=\"172.0\" y2=\"161.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"159.0\" y1=\"161.0\" x2=\"185.0\" y2=\"161.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.0\" y1=\"161.0\" x2=\"158.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"161.0\" x2=\"165.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"177.0\" y1=\"161.0\" x2=\"172.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"161.0\" x2=\"179.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"148.0\" x2=\"68.0\" y2=\"64.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"68.0,58.0 71.7,67.3 64.3,67.3\" fill=\"#2563eb\"/><text x=\"64.0\" y=\"40.0\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">①</text><line x1=\"112.0\" y1=\"148.0\" x2=\"112.0\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"112.0,104.0 115.7,113.3 108.3,113.3\" fill=\"#2563eb\"/><text x=\"122.0\" y=\"134.0\" text-anchor=\"start\" font-size=\"16\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">②</text><line x1=\"268.0\" y1=\"148.0\" x2=\"268.0\" y2=\"87.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"268.0,81.0 271.7,90.3 264.3,90.3\" fill=\"#2563eb\"/><text x=\"268.0\" y=\"62.0\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">③</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "① u + U₀ ; ② u_S ; ③ u_p"
+        },
+        {
+          "id": "b",
+          "text": "① u ; ② U₀ ; ③ u_p"
+        },
+        {
+          "id": "c",
+          "text": "① u_p ; ② u_S ; ③ u + U₀"
+        },
+        {
+          "id": "d",
+          "text": "① u + U₀ ; ② u_p ; ③ u_S"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le multiplieur reçoit à ses deux entrées le signal B.F. augmenté du décalage et la porteuse H.F. ; il délivre à sa sortie u_S = k·(u + U₀)·u_p, le signal modulé en amplitude ✓. Le piège courant : placer la porteuse ou le signal modulé du mauvais côté du multiplieur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Transmission des signaux ». « La radio, la télévision, les lignes téléphoniques utilisent ce procédé de modulation. » À l'arrivée, que doit faire le récepteur d'une station de radio pour restituer la parole ou la musique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moduler à nouveau pour remonter le signal vers les H.F."
+        },
+        {
+          "id": "b",
+          "text": "Démoduler pour séparer le signal B.F. de la porteuse"
+        },
+        {
+          "id": "c",
+          "text": "Amplifier la porteuse seule et l'envoyer au haut-parleur"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter une tension de décalage au signal de l'antenne"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le signal reçu oscille encore à la fréquence de la porteuse, inaudible. La démodulation en extrait le signal basse fréquence, que le haut-parleur convertit en son ✓. Le piège courant : croire qu'il suffit d'isoler la station pour entendre le son.",
+      "difficulty": 2
+    }
+  ]
+}
