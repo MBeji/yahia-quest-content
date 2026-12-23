@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 2 ⭐⭐⭐ : signe d'une différence, choix de la limite et recherche d'un rang",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = (3 + 5uₙ)/(5 + 3uₙ). On admet que 0 ≤ uₙ < 1 pour tout n, et l'on a l'égalité uₙ₊₁ − uₙ = 3(1 − uₙ²)/(5 + 3uₙ).\nQuel argument prouve que la suite (uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coefficient 3 est positif, et il impose à lui seul son signe à la différence"
+        },
+        {
+          "id": "b",
+          "text": "Comme 0 ≤ uₙ < 1, on a 1 − uₙ² > 0, et 5 + 3uₙ > 0"
+        },
+        {
+          "id": "c",
+          "text": "La différence u₁ − u₀ est positive, donc toutes les suivantes le sont aussi"
+        },
+        {
+          "id": "d",
+          "text": "Un carré est positif, donc 1 − uₙ² ≥ 1 pour tout réel uₙ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le signe d'un quotient dépend de chacun de ses facteurs. Ici 0 ≤ uₙ < 1 donne uₙ² < 1, donc 1 − uₙ² > 0 ; de plus 5 + 3uₙ ≥ 5 > 0. La différence est strictement positive pour tout n ✓. Retrancher un carré ne peut pas augmenter 1, et le signe au premier rang ne dit rien des suivants.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = (3 + 5uₙ)/(5 + 3uₙ). On admet que uₙ ≥ 0 pour tout n et l'on pose vₙ = (1 − uₙ)/(1 + uₙ).\nComment s'exprime uₙ à l'aide de vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (1 + vₙ)/(1 − vₙ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = 1 − vₙ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (vₙ − 1)/(vₙ + 1)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (1 − vₙ)/(1 + vₙ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ(1 + uₙ) = 1 − uₙ, soit vₙ + uₙvₙ = 1 − uₙ, donc uₙ(1 + vₙ) = 1 − vₙ et uₙ = (1 − vₙ)/(1 + vₙ) ✓. Il faut regrouper tous les termes en uₙ avant de factoriser : écrire uₙ = 1 − vₙ oublie le dénominateur 1 + uₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = (3 + 5uₙ)/(5 + 3uₙ). La suite est croissante, avec 0 ≤ uₙ < 1 : elle converge vers un réel ℓ.\nQuelle est la valeur de ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = 1"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = −1"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 3/5"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = 5/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le passage à la limite donne ℓ = (3 + 5ℓ)/(5 + 3ℓ), soit 5ℓ + 3ℓ² = 3 + 5ℓ, donc ℓ² = 1. L'équation a deux solutions, −1 et 1 ; l'encadrement 0 ≤ ℓ ≤ 1 écarte −1 : ℓ = 1 ✓. 3/5 n'est que le terme u₁, et 5/3 le quotient des coefficients de uₙ, qui ne donne pas la limite ici.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par uₙ = (4ⁿ − 1)/(4ⁿ + 1). Elle est croissante.\nQuel est le plus petit entier n tel que uₙ ≥ 0,99 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 3"
+        },
+        {
+          "id": "b",
+          "text": "n = 8"
+        },
+        {
+          "id": "c",
+          "text": "n = 4"
+        },
+        {
+          "id": "d",
+          "text": "n = 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "4ⁿ + 1 > 0, donc uₙ ≥ 0,99 ⟺ 4ⁿ − 1 ≥ 0,99 × 4ⁿ + 0,99 ⟺ 0,01 × 4ⁿ ≥ 1,99 ⟺ 4ⁿ ≥ 199. Or 4³ = 64 et 4⁴ = 256 : le premier rang est n = 4 ✓. Au rang 3, u₃ = 63/65 ≈ 0,969 reste sous le seuil.",
+      "difficulty": 3
+    }
+  ]
+}
