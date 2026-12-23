@@ -1,0 +1,145 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Exercice 1 ⭐⭐ : Lire, écrire et mesurer deux fichiers",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nF1 est ouvert et son pointeur désigne un élément. L'instruction Lire (F1) est refusée. Quelle écriture lit cet élément dans x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire (x, F1)"
+        },
+        {
+          "id": "b",
+          "text": "Lire (F1, x)"
+        },
+        {
+          "id": "c",
+          "text": "Lire (x)"
+        },
+        {
+          "id": "d",
+          "text": "Lire_nl (F1, x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La lecture dans un fichier nomme d'abord le fichier, puis la variable qui reçoit l'élément : Lire (F1, x) ✓. Lire (x) lit au clavier. L'ordre x puis F1 est inversé. Lire_nl est réservée aux fichiers texte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nOn exécute : Recréer (F2) ; x ← 45 ; Ecrire_nl (F2, x) ; x ← 7 ; Ecrire_nl (F2, x) ; Fermer (F2). Dans un fichier texte, un nombre est écrit sous forme de chiffres. Que contient le fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule ligne : 457"
+        },
+        {
+          "id": "b",
+          "text": "Deux lignes : 7, puis 45"
+        },
+        {
+          "id": "c",
+          "text": "Deux lignes : 45, puis 7"
+        },
+        {
+          "id": "d",
+          "text": "Une seule ligne : 7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un fichier texte accepte un entier : il est écrit sous forme de chiffres. Chaque Ecrire_nl ajoute ensuite une fin de ligne, et le pointeur avance. On obtient 45 sur la première ligne et 7 sur la seconde ✓. La seconde écriture n'efface pas la première.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est de type Entier. L'instruction x ← Taille_fichier (F2) doit donner le nombre d'éléments de F2. Avec quelle déclaration de F2 est-elle valide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F2 : Texte"
+        },
+        {
+          "id": "b",
+          "text": "F2 : Chaîne"
+        },
+        {
+          "id": "c",
+          "text": "F2 : Fichier d'entiers"
+        },
+        {
+          "id": "d",
+          "text": "F2 : Tableau de 10 entiers"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Taille_fichier compte les éléments d'un fichier de données, tous de même type et numérotés ✓. F2 déclaré en texte est fait de lignes de longueurs variables : la fonction ne s'y applique pas. Une chaîne et un tableau ne sont pas des fichiers.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nF1 contient 10, 20, 30, 40 et 50. On exécute : x ← 3 ; Ouvrir (F1) ; Pointer (F1, x) ; Lire (F1, x). Que vaut x à la fin ?",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "Les éléments sont numérotés à partir de 0. Pointer (F1, 3) désigne le quatrième élément, 40. Lire le range dans x, qui vaut alors 40 ✓. L'erreur typique est de compter à partir de 1 et de répondre 30.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nF1 est ouvert et contient 5 entiers. On exécute Pointer (F1, x), puis Lire (F1, x). Pour quelles valeurs de x cette lecture obtient-elle un élément du fichier ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −1"
+        },
+        {
+          "id": "b",
+          "text": "x = 0"
+        },
+        {
+          "id": "c",
+          "text": "x = 4"
+        },
+        {
+          "id": "d",
+          "text": "x = 5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Cinq éléments portent les numéros 0 à 4. La lecture n'est possible que si x ≥ 0 et x < Taille_fichier (F1), donc pour 0 et 4 ✓. Le numéro 5 désigne la fin du fichier : il sert à écrire, pas à lire. Le numéro −1 n'existe pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "F2 est un fichier texte, peut-être vide, déjà associé. x est un entier, ch une chaîne et c un caractère. Quelle suite, précédée de Ouvrir (F2), range toujours dans x le nombre de lignes de F2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ← 0\nTant que Non Fin_fichier (F2) Faire\n  Lire_nl (F2, ch) ; x ← x + 1\nFin Tant que"
+        },
+        {
+          "id": "b",
+          "text": "x ← 0\nRépéter\n  Lire_nl (F2, ch) ; x ← x + 1\nJusqu'à Fin_fichier (F2)"
+        },
+        {
+          "id": "c",
+          "text": "x ← 1\nTant que Non Fin_fichier (F2) Faire\n  Lire_nl (F2, ch) ; x ← x + 1\nFin Tant que"
+        },
+        {
+          "id": "d",
+          "text": "x ← 0\nTant que Non Fin_fichier (F2) Faire\n  Lire (F2, c) ; x ← x + 1\nFin Tant que"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On part de 0, on teste la fin avant chaque lecture, et chaque Lire_nl consomme une ligne ✓. La boucle Répéter compte 1 pour un fichier vide. Partir de 1 donne une ligne de trop. Lire un caractère à la fois compte des caractères, pas des lignes.",
+      "difficulty": 3
+    }
+  ]
+}

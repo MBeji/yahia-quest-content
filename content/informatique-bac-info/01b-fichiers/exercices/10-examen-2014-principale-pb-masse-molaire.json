@@ -1,0 +1,181 @@
+{
+  "title": "🏛️ Bac 2014 principale · Problème ⭐⭐⭐ : La masse molaire des molécules",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Le fichier Atomes.dat doit contenir, pour chacun des N atomes (N ≤ 50), son symbole (O, K, Fe…) et sa masse atomique, un réel (16 ; 39,1…). Quelle déclaration convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atome = Enregistrement (symbole : Caractère ; masse : Réel) ; FA = Fichier de Atome"
+        },
+        {
+          "id": "b",
+          "text": "Atome = Enregistrement (symbole : Chaîne[2] ; masse : Entier) ; FA = Fichier de Atome"
+        },
+        {
+          "id": "c",
+          "text": "Atome = Enregistrement (symbole : Chaîne[2] ; masse : Réel) ; FA = Fichier de Atome"
+        },
+        {
+          "id": "d",
+          "text": "FA = Fichier de Chaîne[2]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un symbole a une ou deux lettres : il faut une chaîne de 2 caractères. La masse est un réel. Le fichier a pour composants cet enregistrement ✓. Un Caractère ne peut pas contenir Fe, un Entier ne peut pas contenir 39,1, et un fichier de chaînes seules perd les masses.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La masse molaire d'une molécule est la somme des produits « nombre d'atomes × masse atomique ». On donne A(K) = 39,1, A(Cr) = 52 et A(O) = 16, en g/mol. Calculer la masse molaire de K2Cr1O4, en g/mol.",
+      "answerKey": {
+        "value": 194.2
+      },
+      "explanation": "K2Cr1O4 contient 2 atomes K, 1 atome Cr et 4 atomes O : 2 × 39,1 + 1 × 52 + 4 × 16 = 78,2 + 52 + 64 = 194,2 ✓. L'erreur typique est d'additionner les masses sans les multiplier par le nombre d'atomes.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Programme demandé : remplir Atomes.dat avec N atomes, puis ranger dans Resultats.dat le nom et la masse molaire de chaque molécule de Molecules.txt. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la masse molaire avec Atomes.dat"
+        },
+        {
+          "id": "b",
+          "text": "Lire une ligne de Molecules.txt (début de la boucle)"
+        },
+        {
+          "id": "c",
+          "text": "Saisir les N atomes dans Atomes.dat"
+        },
+        {
+          "id": "d",
+          "text": "Écrire le nom et la masse dans Resultats.dat (fin de la boucle)"
+        },
+        {
+          "id": "e",
+          "text": "Séparer le nom et la formule de la ligne"
+        },
+        {
+          "id": "f",
+          "text": "Ouvrir Atomes.dat et Molecules.txt, et recréer Resultats.dat"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "f",
+          "b",
+          "e",
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Atomes.dat est rempli en premier, car les calculs le consultent. On prépare ensuite les fichiers, une seule fois. Pour chaque ligne : lire, séparer, calculer, écrire ✓. L'erreur typique est de recréer Resultats.dat dans la boucle, ce qui efface les résultats précédents.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier texte « Molecules.txt » contient une molécule par ligne : son nom, le caractère *, puis sa formule. Pos (\"*\", ligne) rend la position du caractère * ; Sous_chaîne (ch, p, k) rend k caractères de ch à partir de la position p ; long (ch) rend sa longueur. Avec p ← Pos (\"*\", ligne), quelles instructions extraient le nom et la formule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nom ← Sous_chaîne (ligne, 1, p) ; formule ← Sous_chaîne (ligne, p + 1, long (ligne) − p)"
+        },
+        {
+          "id": "b",
+          "text": "nom ← Sous_chaîne (ligne, 1, p − 1) ; formule ← Sous_chaîne (ligne, p, long (ligne) − p + 1)"
+        },
+        {
+          "id": "c",
+          "text": "nom ← Sous_chaîne (ligne, 1, p − 1) ; formule ← Sous_chaîne (ligne, p + 1, long (ligne) − p − 1)"
+        },
+        {
+          "id": "d",
+          "text": "nom ← Sous_chaîne (ligne, 1, p − 1) ; formule ← Sous_chaîne (ligne, p + 1, long (ligne) − p)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nom occupe les positions 1 à p − 1, soit p − 1 caractères. La formule va de p + 1 à la fin, soit long (ligne) − p caractères ✓. Prendre p caractères ou partir de p garde l'astérisque. Retirer un caractère de trop perd la fin de la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une formule comme Fe2O3, chaque symbole est une majuscule, suivie parfois d'une minuscule, puis vient un nombre. Le symbole commence à la position i de la chaîne f, et le nombre qui le suit est toujours écrit. Quelle suite range le symbole dans s et place i sur le début du nombre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "s ← f[i] ; i ← i + 1"
+        },
+        {
+          "id": "b",
+          "text": "s ← f[i] + f[i+1] ; i ← i + 2"
+        },
+        {
+          "id": "c",
+          "text": "s ← f[i] ; i ← i + 1\nSi f[i] dans [\"A\"..\"Z\"] Alors s ← s + f[i] ; i ← i + 1 Fin Si"
+        },
+        {
+          "id": "d",
+          "text": "s ← f[i] ; i ← i + 1\nSi f[i] dans [\"a\"..\"z\"] Alors s ← s + f[i] ; i ← i + 1 Fin Si"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On prend la majuscule, puis on ajoute le caractère suivant seulement s'il est une minuscule. i se trouve alors sur le premier chiffre ✓. Prendre un seul caractère coupe Fe en F. Prendre toujours deux caractères avale un chiffre après O. Tester une majuscule n'ajoute jamais le e de Fe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la formule C12H22O11, un nombre peut avoir plusieurs chiffres. On part de nbr ← 0 et on lit les chiffres de gauche à droite ; c est la valeur entière du chiffre lu. Quelle instruction, répétée à chaque chiffre, donne le nombre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nbr ← nbr + c"
+        },
+        {
+          "id": "b",
+          "text": "nbr ← c * 10 + nbr"
+        },
+        {
+          "id": "c",
+          "text": "nbr ← nbr * 10 + c"
+        },
+        {
+          "id": "d",
+          "text": "nbr ← c"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque nouveau chiffre décale les précédents d'un rang : pour 12, nbr vaut 1, puis 1 × 10 + 2 = 12 ✓. nbr + c donne la somme des chiffres, 3. c * 10 + nbr donne 10 puis 30. nbr ← c ne garde que le dernier chiffre, 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Atomes.dat (nom logique FA) contient des enregistrements (symbole, masse), dans l'ordre de saisie. Il est ouvert au début du programme. Pour chaque symbole s d'une formule, présent dans le fichier, on veut obtenir son enregistrement a. Quelle suite convient à chaque recherche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter Lire (FA, a) Jusqu'à a.symbole = s"
+        },
+        {
+          "id": "b",
+          "text": "Pointer (FA, 0) ; Répéter Lire (FA, a) Jusqu'à a.symbole[1] = s[1]"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (FA, 0) ; Lire (FA, a)"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (FA, 0) ; Répéter Lire (FA, a) Jusqu'à a.symbole = s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque recherche repart du début, puis lit jusqu'à trouver le symbole entier ✓. Sans Pointer, la recherche reprend après l'atome précédent : un symbole rangé avant n'est plus trouvé, et la lecture dépasse la fin. Comparer la première lettre confond F et Fe. Une seule lecture rend toujours le premier atome.",
+      "difficulty": 3
+    }
+  ]
+}
