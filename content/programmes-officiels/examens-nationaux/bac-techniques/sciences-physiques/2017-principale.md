@@ -125,7 +125,7 @@ On donne les courbes (**𝒞₁**) et (**𝒞₂**) de la **figure 5**. L'une de
 
 [Figure 5 : deux courbes sinusoïdales d'amplitude 5 mm, l'une sous l'autre.
  𝒞₁ : y (mm) en fonction de x (cm), abscisses repérées 0 ; 12 ; 24 ; 36 ; 48 ; 60 ; 72 ; 84 (graduations intermédiaires tous les 6 cm). En x = 0, y = + 5 (crête) ; zéro à 6 cm, creux à 12, zéro à 18, crête à 24, zéro à 30, creux à 36, zéro à 42, crête à 48, retour à zéro à 54 cm, où la courbe s'arrête (corde au repos au-delà).
- 𝒞₂ : y (mm) en fonction de t (s), abscisses repérées 0,01 ; 0,02 ; … ; 0,07 (graduations intermédiaires tous les 0,005 s). y = 0 jusqu'à t = 0,015 s, puis part vers les valeurs positives : crête à 0,02 s, zéro à 0,025, creux à 0,03, zéro à 0,035, crête à 0,04, zéro à 0,045, creux à 0,05, zéro à 0,055, crête à 0,06, zéro à 0,065, puis descend jusqu'à environ 0,072 s.]
+ 𝒞₂ : y (mm) en fonction de t (s), abscisses repérées 0,01 ; 0,02 ; … ; 0,07 (graduations intermédiaires tous les 0,005 s). y = 0 jusqu'à t = 0,015 s, puis part vers les valeurs positives : crête à 0,02 s, zéro à 0,025, creux à 0,03, zéro à 0,035, crête à 0,04, zéro à 0,045, creux à 0,05, zéro à 0,055, crête à 0,06, zéro à 0,065, puis creux à 0,07 s, où la courbe s'arrête.]
 
 **1-** Identifier, parmi (**𝒞₁**) et (**𝒞₂**), celle qui correspond au diagramme du mouvement du point **A**. Justifier.
 **2- a-** En exploitant ces deux courbes, déterminer les valeurs de l'amplitude **a**, de la fréquence **N** et de la longueur d'onde **λ**.
