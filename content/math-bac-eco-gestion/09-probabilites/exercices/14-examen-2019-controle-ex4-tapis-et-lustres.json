@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 4 ⭐⭐ : arbre pondéré, réunion, loi et espérance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Une entreprise vend des tapis et des lustres ; un client achète au plus un tapis et un lustre. Il achète un tapis avec la probabilité 0,2 ; il achète un lustre avec la probabilité 0,7 s'il a acheté un tapis, et 0,1 sinon. T désigne « il achète un tapis » et L « il achète un lustre ».\nSur l'arbre ci-dessous, que porte la branche marquée ① ?\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré : T de poids 0,2 puis L de poids 0,7 ; contraire de T puis L de poids 0,1 ; la branche du contraire de T vers le contraire de L est marquée 1</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,7</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,1</text><text x=\"180\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">①</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">T</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">T̄</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">L</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">L̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">L</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">L̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(L̄/T̄) = 0,9"
+        },
+        {
+          "id": "b",
+          "text": "p(T̄ ∩ L̄) = 0,9"
+        },
+        {
+          "id": "c",
+          "text": "p(L̄/T̄) = 0,3"
+        },
+        {
+          "id": "d",
+          "text": "p(T̄ ∩ L̄) = 0,3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La branche ① part de T̄ : c'est la probabilité de L̄ sachant T̄, complément de 0,1 au même nœud, soit 0,9. Le nombre 0,3 complète l'autre nœud (1 − 0,7), et une intersection se lit sur un chemin entier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une entreprise vend des tapis et des lustres ; un client achète au plus un tapis et un lustre. Il achète un tapis avec la probabilité 0,2 ; il achète un lustre avec la probabilité 0,7 s'il a acheté un tapis, et 0,1 sinon. T désigne « il achète un tapis » et L « il achète un lustre ».\nQuelle est la probabilité que le client achète un tapis ou un lustre (au moins l'un des deux) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,90"
+        },
+        {
+          "id": "b",
+          "text": "0,14"
+        },
+        {
+          "id": "c",
+          "text": "0,28"
+        },
+        {
+          "id": "d",
+          "text": "0,376"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(T ∩ L) = 0,2 × 0,7 = 0,14 et p(L) = 0,14 + 0,8 × 0,1 = 0,22. Donc p(T ∪ L) = p(T) + p(L) − p(T ∩ L) = 0,2 + 0,22 − 0,14 = 0,28. La valeur 0,90 additionne une probabilité et une probabilité conditionnelle ; 0,376 retranche 0,2 × 0,22 comme si T et L étaient indépendants.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise vend des tapis et des lustres ; un client achète au plus un tapis et un lustre. Il achète un tapis avec la probabilité 0,2 ; il achète un lustre avec la probabilité 0,7 s'il a acheté un tapis, et 0,1 sinon. T désigne « il achète un tapis » et L « il achète un lustre ».\nUn tapis coûte 150 dinars et un lustre 50 dinars ; X est la dépense d'un client.\nX prend, dans cet ordre, les valeurs 0 ; 50 ; 150 ; 200. Quelles sont les probabilités correspondantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,72 ; 0,06 ; 0,08 ; 0,14"
+        },
+        {
+          "id": "b",
+          "text": "0,72 ; 0,08 ; 0,06 ; 0,14"
+        },
+        {
+          "id": "c",
+          "text": "0,624 ; 0,176 ; 0,156 ; 0,044"
+        },
+        {
+          "id": "d",
+          "text": "0,624 ; 0,156 ; 0,176 ; 0,044"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0 : rien, 0,8 × 0,9 = 0,72. 50 : un lustre seul, 0,8 × 0,1 = 0,08. 150 : un tapis seul, 0,2 × 0,3 = 0,06. 200 : les deux, 0,2 × 0,7 = 0,14. La somme vaut 1. Multiplier p(T) par p(L) supposerait les deux achats indépendants.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise vend des tapis et des lustres ; un client achète au plus un tapis et un lustre. Il achète un tapis avec la probabilité 0,2 ; il achète un lustre avec la probabilité 0,7 s'il a acheté un tapis, et 0,1 sinon. T désigne « il achète un tapis » et L « il achète un lustre ».\nUn tapis coûte 150 dinars et un lustre 50 dinars ; X est la dépense d'un client.\nQuelle recette totale, en dinars, l'entreprise peut-elle attendre en moyenne de 500 clients ?",
+      "answerKey": {
+        "value": 20500,
+        "tolerance": 0.5
+      },
+      "explanation": "La dépense d'un client suit la loi : 0 ; 50 ; 150 ; 200 avec les probabilités 0,72 ; 0,08 ; 0,06 ; 0,14. Donc E(X) = 4 + 9 + 28 = 41 dinars. Sur un grand nombre de clients, la dépense moyenne est proche de E(X) : pour 500 clients, on attend 500 × 41 = 20 500 dinars.",
+      "difficulty": 2
+    }
+  ]
+}

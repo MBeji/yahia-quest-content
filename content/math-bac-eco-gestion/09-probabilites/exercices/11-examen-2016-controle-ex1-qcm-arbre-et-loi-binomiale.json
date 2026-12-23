@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 1 ⭐⭐ : QCM sur un arbre pondéré et une loi binomiale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "On considère l'arbre pondéré ci-dessous.\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré : A de poids 0,2 puis B 0,3 ou contraire de B 0,7 ; contraire de A de poids 0,8 puis B 0,4 ou contraire de B 0,6</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"70\" y=\"174\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,3</text><text x=\"180\" y=\"100\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,7</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"180\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ā</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text></svg>\nLa probabilité de l'événement A ∩ B est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "0,3"
+        },
+        {
+          "id": "c",
+          "text": "0,06"
+        },
+        {
+          "id": "d",
+          "text": "0,32"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On multiplie le long du chemin A puis B : p(A ∩ B) = 0,2 × 0,3 = 0,06. La valeur 0,3 est p(B/A), et 0,5 additionne les deux poids du chemin ; 0,32 est le chemin qui passe par Ā.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère l'arbre pondéré ci-dessous.\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré : A de poids 0,2 puis B 0,3 ou contraire de B 0,7 ; contraire de A de poids 0,8 puis B 0,4 ou contraire de B 0,6</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"70\" y=\"174\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,3</text><text x=\"180\" y=\"100\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,7</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"180\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ā</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text></svg>\nLa probabilité de l'événement B̄ est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,62"
+        },
+        {
+          "id": "b",
+          "text": "0,14"
+        },
+        {
+          "id": "c",
+          "text": "0,48"
+        },
+        {
+          "id": "d",
+          "text": "0,38"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux chemins mènent à B̄ : p(B̄) = 0,2 × 0,7 + 0,8 × 0,6 = 0,14 + 0,48 = 0,62. Les valeurs 0,14 et 0,48 ne comptent qu'un chemin chacune, et 0,38 est la probabilité de B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "X est une variable aléatoire qui suit la loi binomiale de paramètres 5 et 0,3. L'espérance mathématique de X est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,1"
+        },
+        {
+          "id": "b",
+          "text": "1,05"
+        },
+        {
+          "id": "c",
+          "text": "3,5"
+        },
+        {
+          "id": "d",
+          "text": "1,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour une loi binomiale, E(X) = n × p = 5 × 0,3 = 1,5. Le produit 5 × 0,7 = 3,5 est le nombre moyen d'échecs ; 1,05 est la variance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "X est une variable aléatoire qui suit la loi binomiale de paramètres 5 et 0,3. La variance de X est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5"
+        },
+        {
+          "id": "b",
+          "text": "1,05"
+        },
+        {
+          "id": "c",
+          "text": "0,45"
+        },
+        {
+          "id": "d",
+          "text": "0,21"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V(X) = n × p × (1 − p) = 5 × 0,3 × 0,7 = 1,05. La valeur 1,5 est l'espérance n × p ; 0,45 multiplie n par p² ; 0,21 oublie le nombre n d'épreuves.",
+      "difficulty": 2
+    }
+  ]
+}

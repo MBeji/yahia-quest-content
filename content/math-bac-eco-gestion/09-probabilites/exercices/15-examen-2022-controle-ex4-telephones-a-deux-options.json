@@ -1,0 +1,116 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 4 ⭐⭐⭐ : conditionnement, arbre, loi d'un bénéfice et espérance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Des téléphones sont fabriqués avec ou sans deux options A et B : 50 % présentent l'option A, 60 % l'option B et 20 % les deux. On choisit un téléphone au hasard ; A désigne « il présente l'option A » et B « il présente l'option B ».\nSur l'arbre ci-dessous, on demande les poids ① de Ā, ② de B après A et ③ de B après Ā.\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré vierge : A et contraire de A, puis B et contraire de B ; trois branches marquées 1, 2 et 3</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"174\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">①</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">②</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">③</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ā</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "① 0,5 ; ② 0,4 ; ③ 0,8"
+        },
+        {
+          "id": "b",
+          "text": "① 0,5 ; ② 0,2 ; ③ 0,4"
+        },
+        {
+          "id": "c",
+          "text": "① 0,5 ; ② 0,4 ; ③ 0,4"
+        },
+        {
+          "id": "d",
+          "text": "① 0,5 ; ② 0,2 ; ③ 0,8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(Ā) = 1 − 0,5 = 0,5 et p(B/A) = p(A ∩ B)/p(A) = 0,2/0,5 = 0,4. De plus p(Ā ∩ B) = p(B) − p(A ∩ B) = 0,4, donc p(B/Ā) = 0,4/0,5 = 0,8. Les nombres 0,2 et 0,4 sont des intersections : elles se lisent sur un chemin, pas sur une branche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des téléphones sont fabriqués avec ou sans deux options A et B : 50 % présentent l'option A, 60 % l'option B et 20 % les deux. On choisit un téléphone au hasard ; A désigne « il présente l'option A » et B « il présente l'option B ».\nQue désigne l'événement B ∩ Ā, et quelle est sa probabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'option A sans l'option B ; 0,3"
+        },
+        {
+          "id": "b",
+          "text": "L'option B sans l'option A ; 0,3"
+        },
+        {
+          "id": "c",
+          "text": "L'option B sans l'option A ; 0,4"
+        },
+        {
+          "id": "d",
+          "text": "L'option A sans l'option B ; 0,4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "B ∩ Ā réunit les téléphones qui ont B et n'ont pas A. Comme p(B) = p(B ∩ A) + p(B ∩ Ā), on a p(B ∩ Ā) = 0,6 − 0,2 = 0,4. Le produit 0,6 × 0,5 = 0,3 supposerait B et Ā indépendants.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des téléphones sont fabriqués avec ou sans deux options A et B : 50 % présentent l'option A, 60 % l'option B et 20 % les deux. On choisit un téléphone au hasard ; A désigne « il présente l'option A » et B « il présente l'option B ».\nLe coût de revient est de 250 dinars sans option ; on ajoute 40 dinars pour l'option A seule, 60 dinars pour l'option B seule et 90 dinars pour les deux. La vente rapporte un bénéfice de 20 % du coût de revient total ; X est le bénéfice sur un téléphone.\nQuelles valeurs, en dinars, X peut-il prendre ? (sans option ; A seule ; B seule ; les deux)",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 ; 58 ; 62 ; 70"
+        },
+        {
+          "id": "b",
+          "text": "300 ; 348 ; 372 ; 408"
+        },
+        {
+          "id": "c",
+          "text": "300 ; 348 ; 372 ; 420"
+        },
+        {
+          "id": "d",
+          "text": "50 ; 58 ; 62 ; 68"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les coûts de revient sont 250, 290, 310 et 340 dinars ; le bénéfice vaut 20 % de chacun, soit 50, 58, 62 et 68. Avec les deux options le supplément est 90 dinars, et non 40 + 60 ; les nombres de l'ordre de 300 sont des prix de vente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des téléphones sont fabriqués avec ou sans deux options A et B : 50 % présentent l'option A, 60 % l'option B et 20 % les deux. On choisit un téléphone au hasard ; A désigne « il présente l'option A » et B « il présente l'option B ».\nLe coût de revient est de 250 dinars sans option ; on ajoute 40 dinars pour l'option A seule, 60 dinars pour l'option B seule et 90 dinars pour les deux. La vente rapporte un bénéfice de 20 % du coût de revient total ; X est le bénéfice sur un téléphone.\nDonner les probabilités des quatre valeurs de X, dans l'ordre : sans option ; A seule ; B seule ; les deux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,2 ; 0,3 ; 0,4 ; 0,1"
+        },
+        {
+          "id": "b",
+          "text": "0,1 ; 0,3 ; 0,4 ; 0,2"
+        },
+        {
+          "id": "c",
+          "text": "0,1 ; 0,4 ; 0,3 ; 0,2"
+        },
+        {
+          "id": "d",
+          "text": "0,2 ; 0,4 ; 0,3 ; 0,1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux options : 0,2. A seule : 0,5 − 0,2 = 0,3. B seule : 0,6 − 0,2 = 0,4. Sans option : 1 − (0,2 + 0,3 + 0,4) = 0,1. La somme des quatre probabilités vaut 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des téléphones sont fabriqués avec ou sans deux options A et B : 50 % présentent l'option A, 60 % l'option B et 20 % les deux. On choisit un téléphone au hasard ; A désigne « il présente l'option A » et B « il présente l'option B ».\nLe coût de revient est de 250 dinars sans option ; on ajoute 40 dinars pour l'option A seule, 60 dinars pour l'option B seule et 90 dinars pour les deux. La vente rapporte un bénéfice de 20 % du coût de revient total ; X est le bénéfice sur un téléphone.\nEstimer, en dinars, le bénéfice moyen réalisé sur la vente de 1 000 téléphones.",
+      "answerKey": {
+        "value": 60800,
+        "tolerance": 0.5
+      },
+      "explanation": "Le bénéfice vaut 50, 58, 62 ou 68 dinars avec les probabilités 0,1, 0,3, 0,4 et 0,2. E(X) = 5 + 17,4 + 24,8 + 13,6 = 60,8 dinars. Pour 1 000 téléphones, on estime le bénéfice à 1 000 × 60,8 = 60 800 dinars.",
+      "difficulty": 3
+    }
+  ]
+}
