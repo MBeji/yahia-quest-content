@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 2 ⭐⭐⭐ : limites, tangente, position d'une courbe par factorisation et aire par linéarité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Quelle est la dérivée de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = −eˣ"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = x eˣ"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = −x eˣ"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (2 − x) eˣ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Produit : f′(x) = −eˣ + (1 − x) eˣ = −x eˣ ✓. Les fonctions 1 − x et eˣ sont dérivables sur ℝ, donc f l'est aussi.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Quelles sont les branches infinies de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Asymptote y = 0 en −∞ ; direction (O, j⃗) en +∞"
+        },
+        {
+          "id": "b",
+          "text": "Asymptote x = 0 en −∞ ; direction (O, j⃗) en +∞"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote y = 0 en −∞ ; direction (O, i⃗) en +∞"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote x = 0 en −∞ ; direction (O, i⃗) en +∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En −∞, eˣ − x eˣ tend vers 0 : asymptote y = 0. En +∞, f(x)/x = (1/x − 1) eˣ tend vers −∞ : branche parabolique de direction l'axe des ordonnées ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Quel est le tableau de variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f décroît sur ]−∞ ; 0], croît ensuite ; minimum f(0) = 1"
+        },
+        {
+          "id": "b",
+          "text": "f croît sur ]−∞ ; 1], décroît ensuite ; maximum f(1) = 0"
+        },
+        {
+          "id": "c",
+          "text": "f décroît sur ]−∞ ; 1], croît ensuite ; minimum f(1) = 0"
+        },
+        {
+          "id": "d",
+          "text": "f croît sur ]−∞ ; 0], décroît ensuite ; maximum f(0) = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "eˣ > 0, donc f′ a le signe de −x : positive avant 0, négative après. Le maximum est f(0) = 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. Quelle est une équation de la tangente (T) à (C) au point A d'abscisse 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −e x − e"
+        },
+        {
+          "id": "b",
+          "text": "y = −e x + e"
+        },
+        {
+          "id": "c",
+          "text": "y = e x − e"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(1) = 0 et f′(1) = −e. La tangente a pour équation y = −e (x − 1), soit y = −e x + e ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On vérifie que f(x) = eˣ + f′(x). L'aire du domaine limité par (C), l'axe des abscisses et les droites x = 0 et x = 1 est donc P + Q, où P et Q sont les intégrales de eˣ et de f′(x) entre 0 et 1. Que valent P et Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P = e − 1 et Q = 1"
+        },
+        {
+          "id": "b",
+          "text": "P = e + 1 et Q = −1"
+        },
+        {
+          "id": "c",
+          "text": "P = e − 1 et Q = −1"
+        },
+        {
+          "id": "d",
+          "text": "P = e + 1 et Q = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de eˣ est eˣ : P = e¹ − e⁰ = e − 1. Une primitive de f′ est f : Q = f(1) − f(0) = 0 − 1 = −1 ✓. L'aire vaut P + Q = e − 2. Additionner les valeurs aux bornes donne P = e + 1 ; inverser les bornes donne Q = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = (1 − x) eˣ, de courbe (C) dans un repère orthonormé. On note (T) la tangente à (C) au point A d'abscisse 1, et y l'ordonnée du point de (T) d'abscisse x. En factorisant f(x) − y, que trouve-t-on pour la position de (C) par rapport à (T) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) − y = (1 − x)(eˣ − e) : (C) est au-dessous de (T) sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "f(x) − y = (1 − x)(eˣ − e) : (C) est au-dessus de (T) avant A, au-dessous après"
+        },
+        {
+          "id": "c",
+          "text": "f(x) − y = (1 − x)(eˣ + e) : (C) est au-dessous de (T) sur ℝ"
+        },
+        {
+          "id": "d",
+          "text": "f(x) − y = (1 − x)(eˣ + e) : (C) est au-dessus de (T) avant A, au-dessous après"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) − e (1 − x) = (1 − x)(eˣ − e). Si x < 1, 1 − x > 0 et eˣ − e < 0 ; si x > 1, c'est l'inverse. Le produit est donc toujours négatif ou nul ✓. Oublier que eˣ − e change de signe en 1 fait croire que (C) traverse (T) en A ; une erreur de signe sur y donne le facteur eˣ + e.",
+      "difficulty": 3
+    }
+  ]
+}

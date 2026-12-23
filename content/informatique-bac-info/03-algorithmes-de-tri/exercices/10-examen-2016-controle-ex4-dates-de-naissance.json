@@ -1,0 +1,121 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 4 ⭐⭐ : Trier des dates de naissance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On veut savoir laquelle de deux dates de naissance est la plus ancienne avec une seule comparaison « < ». Deux chaînes se comparent caractère par caractère, de gauche à droite : le premier caractère différent décide. Le jour et le mois sont toujours écrits sur deux chiffres, l'année sur quatre.\nQuelles représentations le permettent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une chaîne « jj/mm/aaaa »"
+        },
+        {
+          "id": "b",
+          "text": "Un entier aaaammjj"
+        },
+        {
+          "id": "c",
+          "text": "Un entier jjmmaaaa"
+        },
+        {
+          "id": "d",
+          "text": "Une chaîne « aaaa/mm/jj »"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La comparaison doit porter d'abord sur l'année, puis sur le mois, puis sur le jour. L'entier aaaammjj et la chaîne « aaaa/mm/jj » rangent les champs dans cet ordre ✓. Avec le jour en tête, 01/12/1999 paraît avant 02/11/1998, alors que la première date est la plus récente. Un enregistrement à trois champs peut aussi représenter une date, mais une seule comparaison « < » ne suffit plus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On trie un tableau T_DN de dates. Chaque date est un enregistrement : jour, mois, annee (entiers).\nLa fonction Apres (a, b) doit rendre vrai exactement quand la date a est postérieure à la date b. Dans une expression sans parenthèses, ET est évalué avant OU. Quelle expression convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a.annee > b.annee) OU (a.mois > b.mois) OU (a.jour > b.jour)"
+        },
+        {
+          "id": "b",
+          "text": "(a.annee > b.annee) OU (a.annee = b.annee) ET ((a.mois > b.mois) OU (a.mois = b.mois) ET (a.jour > b.jour))"
+        },
+        {
+          "id": "c",
+          "text": "(a.annee > b.annee) OU ((a.annee = b.annee) ET (a.mois > b.mois)) OU ((a.mois = b.mois) ET (a.jour > b.jour))"
+        },
+        {
+          "id": "d",
+          "text": "(a.annee > b.annee) ET (a.mois > b.mois) ET (a.jour > b.jour)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'année décide ; à année égale le mois décide ; à année et mois égaux le jour décide ✓. Avec trois ET, 10/11/2002 n'est pas reconnu postérieur à 20/07/2002. Avec trois OU, 14/04/1998 passe pour postérieur à 26/03/2001. Si le test du jour n'exige pas aussi des années égales, 21/07/1999 passe pour postérieur à 16/07/2001. Le ET est prioritaire sur le OU.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On trie un tableau T_DN de dates par ordre croissant avec un tri à bulles. Que contient T_DN après le premier passage, pour :\n[14/03/2001 ; 02/11/1999 ; 25/01/2001 ; 09/07/1998 ; 30/05/2000] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[02/11/1999 ; 14/03/2001 ; 09/07/1998 ; 30/05/2000 ; 25/01/2001]"
+        },
+        {
+          "id": "b",
+          "text": "[02/11/1999 ; 14/03/2001 ; 09/07/1998 ; 25/01/2001 ; 30/05/2000]"
+        },
+        {
+          "id": "c",
+          "text": "[09/07/1998 ; 02/11/1999 ; 30/05/2000 ; 25/01/2001 ; 14/03/2001]"
+        },
+        {
+          "id": "d",
+          "text": "[02/11/1999 ; 25/01/2001 ; 09/07/1998 ; 30/05/2000 ; 14/03/2001]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare les voisins : 14/03/2001 est postérieure à 02/11/1999, à 25/01/2001, à 09/07/1998 et à 30/05/2000. Elle est donc permutée à chaque fois et arrive en dernière case ✓. Un seul passage ne suffit pas à trier entièrement ce tableau. Comparer seulement les années laisse 14/03/2001 devant 25/01/2001. Comparer les jours d'abord ignore l'année.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On trie par sélection, en ordre croissant, les dates :\n[21/06/2002 ; 17/09/1999 ; 05/01/2003 ; 03/04/2002 ; 28/02/1999].\nOn n'échange que si le minimum n'est pas déjà en place. Combien d'échanges sont faits ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Étape 1 : 28/02/1999 va en case 1, échange. Étape 2 : 17/09/1999 est déjà en case 2, pas d'échange. Étape 3 : 03/04/2002 va en case 3, échange. Étape 4 : 21/06/2002 passe devant 05/01/2003, échange. Il y a 3 échanges ✓. Répondre 4 compte un échange à chaque étape. Chaque échange déplace l'enregistrement entier : jour, mois et année ensemble.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève trie des dates par sélection, mais il cherche le minimum sur le champ annee et écrit :\naux ← T[i].annee ; T[i].annee ← T[m].annee ; T[m].annee ← aux\nQue devient [14/03/2001 ; 02/11/1999 ; 25/01/1998] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[14/03/1998 ; 02/11/1999 ; 25/01/2001]"
+        },
+        {
+          "id": "b",
+          "text": "[14/03/2001 ; 02/11/1999 ; 25/01/1998]"
+        },
+        {
+          "id": "c",
+          "text": "[25/01/1998 ; 02/11/1999 ; 14/03/2001]"
+        },
+        {
+          "id": "d",
+          "text": "[02/01/1998 ; 14/03/1999 ; 25/11/2001]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seules les années changent de case. Étape 1 : 1998 et 2001 s'échangent, d'où [14/03/1998 ; 02/11/1999 ; 25/01/2001]. Étape 2 : 1999 est déjà en place ✓. Les dates obtenues n'existaient pas au départ : il faut échanger les enregistrements entiers. Le résultat attendu d'un tri correct aurait gardé 25/01 avec 1998.",
+      "difficulty": 2
+    }
+  ]
+}

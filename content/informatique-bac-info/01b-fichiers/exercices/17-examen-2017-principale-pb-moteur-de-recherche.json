@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2017 principale · Problème ⭐⭐⭐ : Un moteur de recherche local",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nQuelles déclarations conviennent à TM, à M et à un chemin ch ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TM : tableau [1..10] de chaîne ; M : tableau [1..100, 1..10] d'entiers ; ch : chaîne[80]"
+        },
+        {
+          "id": "b",
+          "text": "TM : tableau [1..100] de chaîne ; M : tableau [1..10, 1..100] d'entiers ; ch : chaîne[80]"
+        },
+        {
+          "id": "c",
+          "text": "TM : tableau [1..10] de caractères ; M : tableau [1..100, 1..10] d'entiers ; ch : chaîne[80]"
+        },
+        {
+          "id": "d",
+          "text": "TM : tableau [1..10] de chaîne ; M : tableau [1..100, 1..10] de booléens ; ch : chaîne[80]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il y a au plus 10 mots, qui sont des chaînes. M a une ligne par fichier (100 au plus) et une colonne par mot (10 au plus). Elle contient des nombres de lignes : des entiers ✓. Un caractère ne contient pas un mot, et un booléen ne compte rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nUn fichier contient quatre lignes : « Php et Html », « Php Php », « html » et « Cours Php ». Le mot cherché est « Php ». Quelle valeur reçoit sa case de M ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "On compte les lignes qui contiennent le mot, pas les apparitions. Les lignes 1, 2 et 4 contiennent « Php » ; la ligne « html » non. La case vaut 3 ✓. L'erreur typique est de compter 4 apparitions, la ligne 2 en ayant deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nPos (mot, ligne) rend la position de mot dans ligne, ou 0 s'il est absent. Pour un fichier G ouvert, un élève écrit :\nTant que Non Fin_fichier (G) Faire\n  Lire_nl (G, ligne)\n  M[i, j] ← 0\n  Si Pos (mot, ligne) ≠ 0 Alors M[i, j] ← M[i, j] + 1 Fin Si\nFin Tant que\nLes lignes de G sont, dans l'ordre : « Php », « Php », « Html », « Php », « Html ». Pour mot = « Php », que vaut M[i, j] à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M[i, j] est remis à 0 à chaque ligne : seule la dernière ligne compte. Elle contient « Html », pas « Php », donc M[i, j] = 0 ✓. La bonne valeur, 3, s'obtient en plaçant M[i, j] ← 0 avant la boucle. 5 est le nombre de lignes du fichier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nG est associé au fichier du chemin numéro i. Pour remplir la ligne i de M (cases déjà à 0), quelle organisation est correcte ? « Compter » signifie : lire chaque ligne avec Lire_nl et augmenter M[i, j] si elle contient TM[j].",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir (G)\nPour j de 1 à N : Tant que Non Fin_fichier (G), compter\nFermer (G)"
+        },
+        {
+          "id": "b",
+          "text": "Pour j de 1 à N :\n  Recréer (G)\n  Tant que Non Fin_fichier (G), compter\n  Fermer (G)"
+        },
+        {
+          "id": "c",
+          "text": "Pour j de 1 à N :\n  Ouvrir (G)\n  Tant que Non Fin_fichier (G), compter\n  Fermer (G)"
+        },
+        {
+          "id": "d",
+          "text": "Pour j de 1 à N :\n  Ouvrir (G)\n  Si Non Fin_fichier (G), compter\n  Fermer (G)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque mot exige de relire le fichier depuis le début : on l'ouvre dans la boucle sur j, puis on lit jusqu'à la fin ✓. Avec une seule ouverture, le pointeur reste à la fin après le premier mot. Recréer vide le fichier. Un Si ne lit que la première ligne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nUn mot saisi doit être non vide et formé uniquement de lettres. long (ch) rend la longueur de ch, et lettre (c) vaut Vrai si c est une lettre. On part de k ← 1. Quelle suite calcule toujours correctement ok ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ok ← Faux\nPour k de 1 à long (ch) : ok ← lettre (ch[k])\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "ok ← Faux\nPour k de 1 à long (ch) : Si lettre (ch[k]) Alors ok ← Vrai Fin Si\nFin Pour"
+        },
+        {
+          "id": "c",
+          "text": "ok ← (long (ch) > 0)\nSi ok Alors ok ← lettre (ch[1]) Fin Si"
+        },
+        {
+          "id": "d",
+          "text": "ok ← (long (ch) > 0)\nTant que (k ≤ long (ch)) ET ok : ok ← lettre (ch[k]) ; k ← k + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La boucle s'arrête au premier caractère qui n'est pas une lettre, et ok reste Faux ; un mot vide est refusé ✓. Garder le dernier test seul accepte « 2bac ». Passer à Vrai dès une lettre accepte « H2O ». Tester le premier caractère seul accepte « Bac2 ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nChemin.txt contient, dans l'ordre : matieres, programs, web, revision, Exercice (noms abrégés). La colonne du mot « Php » dans M vaut 0, 0, 4, 0, 10. Un élève affiche les fichiers ainsi :\nOuvrir (C)\nPour i de 1 à 5 Faire\n  Si M[i, j] > 0 Alors Lire_nl (C, ch) ; Ecrire (ch) Fin Si\nFin Pour\nQu'affiche ce programme pour « Php » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "web puis Exercice"
+        },
+        {
+          "id": "b",
+          "text": "matieres puis programs"
+        },
+        {
+          "id": "c",
+          "text": "matieres puis web"
+        },
+        {
+          "id": "d",
+          "text": "revision puis Exercice"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Lire_nl n'avance que lorsqu'il est exécuté. Il l'est deux fois (i = 3 et i = 5) et rend donc les deux premières lignes : matieres puis programs ✓. Pour afficher web et Exercice, il faut lire une ligne à chaque tour, avant le test, et n'écrire que si M[i, j] > 0.",
+      "difficulty": 3
+    }
+  ]
+}
