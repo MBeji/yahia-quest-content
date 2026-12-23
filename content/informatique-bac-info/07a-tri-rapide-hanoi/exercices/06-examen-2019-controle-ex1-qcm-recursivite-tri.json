@@ -1,0 +1,142 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Exercice 1 ⭐⭐ : QCM sur la récursivité et le partitionnement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Dans un algorithme récursif, que permet la condition d'arrêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De changer la valeur d'un paramètre"
+        },
+        {
+          "id": "b",
+          "text": "De stopper les appels récursifs"
+        },
+        {
+          "id": "c",
+          "text": "D'appeler le module autant de fois, dans son corps"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La condition d'arrêt désigne le cas résolu sans nouvel appel : elle stoppe la suite des appels ✓. Le changement d'un paramètre prépare l'appel suivant, ce n'est pas le rôle du test. Sans ce test, le module s'appellerait sans fin.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que permet le processus de partitionnement dans la méthode du tri rapide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De couper le tableau en trois parties contenant chacune le même nombre d'éléments"
+        },
+        {
+          "id": "b",
+          "text": "De fusionner en un seul tableau trié deux tableaux qui sont déjà triés"
+        },
+        {
+          "id": "c",
+          "text": "De placer les éléments inférieurs au pivot à sa gauche, les autres à sa droite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La partition sépare les valeurs par rapport au pivot, qui arrive à sa place définitive ✓. Les deux côtés n'ont pas forcément la même taille. La fusion de tableaux triés est le principe d'un autre tri.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On partitionne le tableau [12, 5, 20, 9, 3, 15] avec le pivot 12, sa première valeur. Lequel de ces tableaux respecte le résultat d'une partition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3, 5, 12, 9, 15, 20]"
+        },
+        {
+          "id": "b",
+          "text": "[9, 5, 3, 12, 20, 15]"
+        },
+        {
+          "id": "c",
+          "text": "[9, 5, 20, 12, 3, 15]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 9, 15, 12, 20]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans [9, 5, 3, 12, 20, 15], toutes les valeurs à gauche de 12 lui sont inférieures et toutes celles à droite lui sont supérieures ✓. Les côtés ne sont pas triés, et c'est normal. Dans les autres tableaux, une valeur est du mauvais côté du pivot.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après la partition d'un tableau de 9 éléments dans le tri rapide, le pivot est en case 4. Quelles sont les tailles des deux sous-tableaux qu'il reste à trier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 et 5"
+        },
+        {
+          "id": "b",
+          "text": "3 et 6"
+        },
+        {
+          "id": "c",
+          "text": "4 et 4"
+        },
+        {
+          "id": "d",
+          "text": "4 et 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les cases 1 à 3 forment le côté gauche (3 éléments) et les cases 5 à 9 le côté droit (5 éléments). Le pivot, à sa place, n'est plus trié : 3 + 1 + 5 = 9 ✓. L'erreur typique est de garder le pivot dans l'un des côtés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque fonction Fact reçoit n de type octet et doit rendre n!. Quel algorithme calcule la factorielle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si n = 0 Alors Fact ← n\nSinon Fact ← n * FN Fact (n − 1)\nFin Si"
+        },
+        {
+          "id": "b",
+          "text": "Si n > 1 Alors Fact ← n * FN Fact (n − 1)\nFin Si"
+        },
+        {
+          "id": "c",
+          "text": "F ← 1\nPour i de 2 à n Faire F ← F * i\nFin Pour\nFact ← F"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La boucle multiplie 1 par tous les entiers de 2 à n, et rend 1 quand n vaut 0 ou 1 ✓. Avec Fact ← n quand n = 0, le cas d'arrêt rend 0 et tous les produits valent 0. Avec le seul test n > 1, aucune valeur n'est donnée à Fact quand n vaut 0 ou 1. Un algorithme de factorielle n'est pas forcément récursif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le problème des tours de Hanoï, quel est le nombre minimal de déplacements nécessaire pour amener n disques à l'état final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ⁿ − 1"
+        },
+        {
+          "id": "b",
+          "text": "2ⁿ⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2ⁿ + 1"
+        },
+        {
+          "id": "d",
+          "text": "2 × n − 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque disque ajouté double le travail et ajoute un coup : u(n) = 2 × u(n − 1) + 1, avec u(1) = 1. On obtient 2ⁿ − 1 ✓. Pour n = 3, cela donne 7, alors que 2ⁿ⁻¹ donne 4, 2ⁿ + 1 donne 9 et 2 × n − 1 donne 5.",
+      "difficulty": 2
+    }
+  ]
+}

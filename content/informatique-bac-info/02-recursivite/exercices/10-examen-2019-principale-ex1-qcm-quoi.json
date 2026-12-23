@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 1 ⭐⭐ : Que fait Quoi ?",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel peut être le type du résultat de Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Octet"
+        },
+        {
+          "id": "b",
+          "text": "Booléen"
+        },
+        {
+          "id": "c",
+          "text": "Réel"
+        },
+        {
+          "id": "d",
+          "text": "Entier long"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction rend a ou le résultat d'un autre appel, et les paramètres sont réels : le résultat est réel ✓. Un type entier ne peut pas recevoir une valeur réelle. Booléen ne convient pas : la fonction rend un des deux nombres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle est la condition d'arrêt du traitement récursif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a − b) ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "(a − b) < 0"
+        },
+        {
+          "id": "c",
+          "text": "Quoi ← a"
+        },
+        {
+          "id": "d",
+          "text": "Quoi ← FN Quoi(b, a)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition d'arrêt est le test qui choisit le cas sans appel récursif : (a − b) ≥ 0 ✓. Quoi ← a est le traitement de ce cas, pas la condition. Quoi ← FN Quoi(b, a) est l'appel récursif. (a − b) < 0 est le cas qui continue.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle valeur rend l'appel Quoi(9, 12) ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "9 − 12 < 0 : on appelle Quoi(12, 9). 12 − 9 ≥ 0 : on rend 12 ✓. L'erreur typique est de s'arrêter au premier paramètre, 9, sans suivre l'échange des arguments.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nCombien d'appels, le premier compris, lance Quoi(3, 8) ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "3 − 8 < 0 : Quoi(8, 3) est appelée. 8 − 3 ≥ 0 : elle s'arrête. Soit 2 appels ✓. Jamais plus de deux : après l'échange, a − b est positif et la condition est vraie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel est le rôle de la fonction Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le PPCM de a et b"
+        },
+        {
+          "id": "b",
+          "text": "Calculer le PGCD de a et b"
+        },
+        {
+          "id": "c",
+          "text": "Calculer la différence de a et b"
+        },
+        {
+          "id": "d",
+          "text": "Rechercher le maximum de a et b"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si a est au moins égal à b, la fonction rend a ; sinon elle échange les arguments puis rend le plus grand : c'est le maximum ✓. Le test (a − b) peut faire penser à une différence ou à un PGCD par soustractions, mais aucun calcul n'est répété.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nOn remplace ≥ par > dans la condition. Quel appel ne s'arrête alors jamais ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quoi(7, 7)"
+        },
+        {
+          "id": "b",
+          "text": "Quoi(9, 12)"
+        },
+        {
+          "id": "c",
+          "text": "Quoi(12, 9)"
+        },
+        {
+          "id": "d",
+          "text": "Quoi(3, 8)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec a = b, 7 − 7 > 0 est faux : on appelle Quoi(7, 7) avec les mêmes valeurs, sans fin ✓. Pour deux valeurs différentes, l'échange des arguments rend le test vrai au plus au deuxième appel. L'égalité est le cas que ≥ sait arrêter.",
+      "difficulty": 2
+    }
+  ]
+}

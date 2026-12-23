@@ -1,0 +1,142 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 1 ⭐⭐⭐ : trois acides de même concentration, constante et dosage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "À 25 °C, trois solutions d'acides A₁H, A₂H et A₃H, de même concentration C = 5,0·10⁻² mol·L⁻¹, ont pour pH 2,55, 1,30 et 3,05. Quel acide est fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les trois, car les pH sont tous inférieurs à 7"
+        },
+        {
+          "id": "b",
+          "text": "A₁H seulement, car son pH est intermédiaire entre les deux autres"
+        },
+        {
+          "id": "c",
+          "text": "A₃H seulement, car son pH est le plus grand des trois"
+        },
+        {
+          "id": "d",
+          "text": "A₂H seulement, car [H₃O⁺] = 10⁻ᵖᴴ est égale à C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour A₂H, 10^(−1,30) = 5,0·10⁻² mol·L⁻¹ = C : l'ionisation est totale, l'acide est fort. Pour A₁H et A₃H, [H₃O⁺] ≈ 2,8·10⁻³ et 8,9·10⁻⁴ mol·L⁻¹, très inférieures à C : acides faibles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour une solution aqueuse d'un acide AH de concentration C, on dresse le tableau d'avancement volumique jusqu'à l'équilibre (taux final τ_f, ions de l'eau négligés). Que reporte-t-on dans Kₐ = [A⁻][H₃O⁺]/[AH] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[A⁻] = C·τ_f et [AH] = C·(1 − τ_f)"
+        },
+        {
+          "id": "b",
+          "text": "[A⁻] = C·τ_f et [AH] = C"
+        },
+        {
+          "id": "c",
+          "text": "[A⁻] = τ_f et [AH] = 1 − τ_f"
+        },
+        {
+          "id": "d",
+          "text": "[A⁻] = C·(1 − τ_f) et [AH] = C·τ_f"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par le tableau d'avancement volumique, l'avancement final vaut y_f = C·τ_f : [A⁻] = [H₃O⁺] = C·τ_f et [AH] = C − C·τ_f. En reportant dans Kₐ, avec [H₃O⁺] = 10⁻ᵖᴴ, on obtient Kₐ = 10⁻ᵖᴴ·τ_f/(1 − τ_f).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un acide faible de concentration C, on veut établir que pKₐ = 2 pH + log C à 25 °C. Quelles sont les deux approximations qui permettent d'y arriver ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f négligeable devant 1, et [H₃O⁺] voisine de la concentration C"
+        },
+        {
+          "id": "b",
+          "text": "τ_f voisin de 1, et [H₃O⁺] voisine de la concentration C"
+        },
+        {
+          "id": "c",
+          "text": "τ_f négligeable devant 1, et ions H₃O⁺ venant de l'eau négligés"
+        },
+        {
+          "id": "d",
+          "text": "τ_f voisin de 1, et ions H₃O⁺ venant de l'eau négligés"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On néglige les ions de l'eau : [A⁻] = [H₃O⁺]. L'acide étant faible et faiblement ionisé, τ_f est négligeable devant 1 et [AH] ≈ C. Alors Kₐ ≈ [H₃O⁺]²/C et, en prenant le logarithme, pKₐ = 2 pH + log C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, deux solutions d'acides faibles AH et A′H, de concentration C = 5,0·10⁻² mol·L⁻¹, ont respectivement pour pH 2,55 et 3,05. On admet pKₐ = 2 pH + log C. Que valent les pKₐ et quel acide est le plus fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,4 pour AH et 7,4 pour A′H : AH est le plus fort"
+        },
+        {
+          "id": "b",
+          "text": "6,4 pour AH et 7,4 pour A′H : A′H est le plus fort"
+        },
+        {
+          "id": "c",
+          "text": "3,8 pour AH et 4,8 pour A′H : AH est le plus fort"
+        },
+        {
+          "id": "d",
+          "text": "3,8 pour AH et 4,8 pour A′H : A′H est le plus fort",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "log(5,0·10⁻²) = −1,30 : pKₐ(AH) = 5,10 − 1,30 = 3,80 et pKₐ(A′H) = 6,10 − 1,30 = 4,80. Plus le pKₐ est petit, plus l'acide est fort : AH.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le flacon de soude n'a plus d'étiquette. Il en faut V_BE = 5 mL pour atteindre l'équivalence avec 10 mL d'un acide faible à 5,0·10⁻² mol·L⁻¹. Calculer la concentration C_B de la soude, en mol·L⁻¹.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "À l'équivalence, C_B·V_BE = C_A·V_A, soit C_B = 5,0·10⁻² × 10/5 = 0,1 mol·L⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le dosage d'un acide faible par la soude demande V_BE = 5 mL à l'équivalence. On a versé V_B = 2,5 mL : le pH de la solution (S) obtenue est 4,8. Comment nomme-t-on (S) et quelle est sa propriété caractéristique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une solution tampon : son pH varie très peu par ajout modéré d'acide, de base ou d'eau"
+        },
+        {
+          "id": "b",
+          "text": "une solution tampon : son pH reste exactement constant quel que soit l'ajout"
+        },
+        {
+          "id": "c",
+          "text": "une solution équivalente : son pH varie brusquement dès qu'on ajoute une goutte de soude"
+        },
+        {
+          "id": "d",
+          "text": "une solution tampon : son pH varie peu par ajout modéré d'eau, mais beaucoup par ajout modéré d'acide ou de base"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2,5 mL, c'est la moitié de V_BE : on est à la demi-équivalence, où l'acide faible et sa base conjuguée sont en quantités égales. C'est une solution tampon : son pH (ici égal au pKₐ) varie peu par ajout modéré d'un acide, d'une base ou par dilution modérée.",
+      "difficulty": 2
+    }
+  ]
+}

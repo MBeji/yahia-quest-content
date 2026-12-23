@@ -1,0 +1,119 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 2 ⭐⭐⭐ : un monoacide faible et son dosage par la soude",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une solution d'un monoacide AH de concentration C_A = 1,0·10⁻² mol·L⁻¹ a un pH de 3,4. Calculer son taux d'avancement final τ_f, en 10⁻², au centième près.",
+      "answerKey": {
+        "value": 3.98,
+        "tolerance": 0.05,
+        "unit": "10⁻²"
+      },
+      "explanation": "Les ions de l'eau négligés, τ_f = [H₃O⁺]/C_A = 10⁻ᵖᴴ/C_A = 10^(−3,4)/10⁻² ≈ 3,98·10⁻². Comme τ_f < 1, la réaction de AH avec l'eau est limitée : AH est un acide faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, une solution d'un monoacide faible AH a un pH de 3,4 et son couple AH/A⁻ a un pKₐ de 4,8. Que vaut [A⁻]/[AH] à l'équilibre, et qu'en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "environ 1,6·10⁻⁵ : le rapport est Kₐ, l'acide est presque intact"
+        },
+        {
+          "id": "b",
+          "text": "environ 0,71 : le rapport est pH/pKₐ, l'acide est modérément dissocié"
+        },
+        {
+          "id": "c",
+          "text": "environ 25 : la forme A⁻ domine, l'acide est très dissocié"
+        },
+        {
+          "id": "d",
+          "text": "environ 0,040 : inférieur à 0,05, l'acide est faiblement dissocié"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Kₐ = [A⁻][H₃O⁺]/[AH], donc [A⁻]/[AH] = Kₐ/[H₃O⁺] = 10^(pH − pKₐ) = 10^(3,4 − 4,8) ≈ 4,0·10⁻². Ce rapport est inférieur à 5·10⁻² : [A⁻] est négligeable devant [AH], AH est faiblement dissocié.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose par la soude une solution d'un monoacide faible AH. Quelle équation-bilan modélise la réaction du dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺ + OH⁻ → 2 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "AH + OH⁻ → A⁻ + H₂O"
+        },
+        {
+          "id": "c",
+          "text": "A⁻ + H₂O ⇄ AH + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "AH + H₂O ⇄ A⁻ + H₃O⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dosage met en jeu les molécules AH, majoritaires dans la solution d'un acide faible, et les ions OH⁻ de la soude : AH + OH⁻ → A⁻ + H₂O. La réaction est totale ; Na⁺ est spectateur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, on dose V_A = 20 mL d'une solution d'acide faible AH à 1,0·10⁻² mol·L⁻¹ par de la soude à 2,0·10⁻² mol·L⁻¹. À quelle solution le mélange obtenu à l'équivalence est-il équivalent, et quel est son caractère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une solution de NaA à 1,0·10⁻² mol·L⁻¹, basique",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "b",
+          "text": "une solution de NaA à 1,0·10⁻² mol·L⁻¹, neutre"
+        },
+        {
+          "id": "c",
+          "text": "une solution de NaA à 6,7·10⁻³ mol·L⁻¹, neutre",
+          "misconceptionTag": "phys.ab.equivalence-toujours-7"
+        },
+        {
+          "id": "d",
+          "text": "une solution de NaA à 6,7·10⁻³ mol·L⁻¹, basique"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V_BE = C_A·V_A/C_B = 10 mL, le volume total est 30 mL. La quantité de A⁻ formée, 2,0·10⁻⁴ mol, donne 6,7·10⁻³ mol·L⁻¹. A⁻ est une base faible, Na⁺ est inerte : le mélange est basique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose V_A = 20 mL d'un acide faible AH à 1,0·10⁻² mol·L⁻¹, de pKₐ 4,8, par de la soude à 2,0·10⁻² mol·L⁻¹. Sans calcul de concentrations, quel est le pH après avoir versé 5 mL de soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,4"
+        },
+        {
+          "id": "b",
+          "text": "4,8"
+        },
+        {
+          "id": "c",
+          "text": "7,0"
+        },
+        {
+          "id": "d",
+          "text": "8,3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'équivalence demande V_BE = 1,0·10⁻² × 20/2,0·10⁻² = 10 mL. Verser 5 mL, c'est la demi-équivalence : [AH] = [A⁻], donc pH = pKₐ = 4,8.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 4 ⭐⭐⭐ : fonction x e^(1−x), limites, variations et suite récurrente uₙ₊₁ = f(uₙ)",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQuelle est la limite de f en +∞ et comment l'interpréter sur sa courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite est 0 : la droite d'équation x = 0 est une asymptote verticale"
+        },
+        {
+          "id": "b",
+          "text": "La limite est 0 : la droite d'équation y = 0 est une asymptote horizontale"
+        },
+        {
+          "id": "c",
+          "text": "La limite est +∞ : la courbe admet une branche infinie de direction (Ox)"
+        },
+        {
+          "id": "d",
+          "text": "La limite est e : la droite d'équation y = e est une asymptote horizontale"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit f(x) = e × x/eˣ. Comme eˣ/x tend vers +∞ en +∞, x/eˣ tend vers 0, donc f(x) tend vers 0 : la droite y = 0 (l'axe des abscisses) est asymptote horizontale au voisinage de +∞ ✓. La forme ∞ × 0 ne se conclut pas en prenant +∞ pour le facteur x, et une asymptote verticale traduit une limite infinie en un réel, pas une limite en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nOn étudie la courbe de f au voisinage de −∞. Quel résultat est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) tend vers −∞ et f(x)/x vers +∞ : branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) tend vers −∞ et f(x)/x vers 0 : branche parabolique de direction (Ox)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) tend vers 0 et f(x)/x vers 0 : asymptote horizontale d'équation y = 0"
+        },
+        {
+          "id": "d",
+          "text": "f(x) tend vers +∞ et f(x)/x vers +∞ : branche parabolique de direction (Oy)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quand x tend vers −∞, 1 − x tend vers +∞, donc e^(1−x) tend vers +∞ ; multiplié par x négatif, f(x) tend vers −∞. Et f(x)/x = e^(1−x) tend vers +∞ : la courbe admet une branche parabolique de direction l'axe des ordonnées ✓. Le signe du produit est donné par celui de x, et e^(1−x) ne tend vers 0 qu'en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQuel argument établit que 0 ≤ f(x) ≤ 1 pour tout x de [0 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f'(x) = e^(1−x) est positive, donc f croît sur [0 ; 1], de f(0) = 0 à f(1) = 1"
+        },
+        {
+          "id": "b",
+          "text": "f'(x) = −e^(1−x) est négative, donc f décroît sur [0 ; 1], de f(0) = 1 à f(1) = 0"
+        },
+        {
+          "id": "c",
+          "text": "f'(x) = (1 + x) e^(1−x) est positive, donc f croît sur [0 ; 1], de f(0) = 0 à f(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f'(x) = (1 − x) e^(1−x) est positive, donc f croît sur [0 ; 1], de f(0) = 0 à f(1) = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dérivée d'un produit, avec la dérivée de e^(1−x) égale à −e^(1−x) : f'(x) = e^(1−x) − x e^(1−x) = (1 − x) e^(1−x). Sur [0 ; 1], 1 − x ≥ 0, donc f est croissante, de f(0) = 0 à f(1) = 1 : on a 0 ≤ f(x) ≤ 1 ✓. Oublier la règle du produit donne −e^(1−x) ou e^(1−x), et une erreur de signe sur la dérivée de 1 − x donne (1 + x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQuel est le maximum de f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, atteint en x = 1"
+        },
+        {
+          "id": "b",
+          "text": "e, atteint en x = 0"
+        },
+        {
+          "id": "c",
+          "text": "2/e, atteint en x = 2"
+        },
+        {
+          "id": "d",
+          "text": "−e², atteint en x = −1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On étudie le signe de f′ sur ℝ : f croît jusqu'en 1, puis décroît, donc son maximum est f(1) = 1 × e⁰ = 1 ✓. En 0, f vaut 0 et non e ; f(2) = 2/e est plus petit que 1, et f(−1) = −e² est négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction f(x) = x e^(1−x) et (uₙ) la suite définie par u₀ = a avec 0 < a < 1 et uₙ₊₁ = f(uₙ). On admet que 0 ≤ f(x) ≤ 1 pour tout x de [0 ; 1].\nQuel raisonnement prouve que 0 ≤ uₙ ≤ 1 pour tout n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₀ = a est dans [0 ; 1] ; donc u₁ = f(a) l'est aussi, et cela suffit pour tous les rangs"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout n, uₙ₊₁ = f(uₙ) est dans [0 ; 1], car f est à valeurs dans [0 ; 1] sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "u₀ est dans [0 ; 1] ; si uₙ y est, alors uₙ₊₁ = f(uₙ) est dans [0 ; 1] aussi"
+        },
+        {
+          "id": "d",
+          "text": "Si uₙ₊₁ = f(uₙ) est dans [0 ; 1], alors uₙ y est, et u₀ = a y est également"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut les deux temps de la récurrence. Initialisation : u₀ = a est dans [0 ; 1]. Hérédité : si uₙ est dans [0 ; 1], la propriété admise de f donne 0 ≤ f(uₙ) ≤ 1, c'est-à-dire 0 ≤ uₙ₊₁ ≤ 1 ✓. Un seul pas depuis u₀ ne prouve pas tous les rangs ; f n'est pas à valeurs dans [0 ; 1] sur ℝ tout entier, et remonter de uₙ₊₁ à uₙ inverse le sens de l'hérédité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = a avec 0 < a < 1 et uₙ₊₁ = uₙ e^(1−uₙ). On admet que 0 ≤ uₙ ≤ 1 pour tout n.\nQuelle justification montre que (uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − uₙ ≥ 0, donc e^(1−uₙ) ≥ 1, et uₙ ≥ 0, donc uₙ₊₁ ≥ uₙ"
+        },
+        {
+          "id": "b",
+          "text": "1 − uₙ ≥ 0, donc e^(1−uₙ) ≥ 0, et uₙ ≥ 0, donc uₙ₊₁ ≥ uₙ"
+        },
+        {
+          "id": "c",
+          "text": "1 − uₙ ≤ 1, donc e^(1−uₙ) ≤ e, et uₙ ≥ 0, donc uₙ₊₁ ≥ uₙ"
+        },
+        {
+          "id": "d",
+          "text": "e^(1−uₙ) est positive, donc uₙ₊₁ a le signe de uₙ et la suite croît"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme uₙ ≤ 1, on a 1 − uₙ ≥ 0, donc e^(1−uₙ) ≥ e⁰ = 1. En multipliant par uₙ, qui est positif, uₙ e^(1−uₙ) ≥ uₙ, soit uₙ₊₁ ≥ uₙ ✓. L'inégalité e^(1−uₙ) ≥ 0 est vraie mais trop faible pour comparer uₙ₊₁ à uₙ ; et le signe de uₙ₊₁ ne renseigne pas sur la variation. Majorer e^(1−uₙ) par e ne minore pas uₙ₊₁.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = a avec 0 < a < 1 et uₙ₊₁ = uₙ e^(1−uₙ). On admet que (uₙ) est croissante et que tous ses termes sont dans [0 ; 1].\nQuelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, car c'est une solution de l'équation ℓ = ℓ e^(1−ℓ) et uₙ ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "0 et 1, car ces deux réels vérifient ℓ = ℓ e^(1−ℓ)"
+        },
+        {
+          "id": "c",
+          "text": "a, car une suite croissante a pour limite son premier terme"
+        },
+        {
+          "id": "d",
+          "text": "1, car la limite vérifie ℓ = ℓ e^(1−ℓ) et ℓ ≥ a > 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La suite est croissante et majorée par 1 : elle converge vers ℓ, et ℓ = ℓ e^(1−ℓ). Cette équation s'écrit ℓ (e^(1−ℓ) − 1) = 0, soit ℓ = 0 ou ℓ = 1. La suite étant croissante, ℓ ≥ u₀ = a > 0, ce qui exclut 0 : la limite est 1 ✓. Une solution de l'équation n'est pas automatiquement la limite, et le premier terme d'une suite croissante est un minorant, pas sa limite.",
+      "difficulty": 3
+    }
+  ]
+}
