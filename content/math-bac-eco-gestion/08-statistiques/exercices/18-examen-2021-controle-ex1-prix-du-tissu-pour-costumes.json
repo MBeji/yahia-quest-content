@@ -1,0 +1,108 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 1 ⭐⭐⭐ : point moyen, corrélation, droite de régression et estimation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Le prix de vente du mètre carré d'un tissu pour costumes, en dinars, est relevé de 1995 à 2019. Années : 1995 ; 1997 ; 2000 ; 2004 ; 2010 ; 2013 ; 2019. Rangs xᵢ : 0 ; 2 ; 5 ; 9 ; 15 ; 18 ; 24. Prix yᵢ : 50 ; 55 ; 65 ; 75 ; 98 ; 105 ; 130. Quelles sont les coordonnées du point moyen G, à 10⁻¹ près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(10,4 ; 82,6)"
+        },
+        {
+          "id": "b",
+          "text": "G(12,2 ; 82,6)"
+        },
+        {
+          "id": "c",
+          "text": "G(10,4 ; 75,0)",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "G(12,2 ; 75,0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x̄ = 73/7 ≈ 10,4 et ȳ = 578/7 ≈ 82,6. Le rang 0 de 1995 compte dans l'effectif : diviser 73 par 6 l'oublie. Et 75 est le prix central de la série rangée, c'est-à-dire la médiane.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix de vente du mètre carré d'un tissu pour costumes, en dinars, est relevé de 1995 à 2019. Années : 1995 ; 1997 ; 2000 ; 2004 ; 2010 ; 2013 ; 2019. Rangs xᵢ : 0 ; 2 ; 5 ; 9 ; 15 ; 18 ; 24. Prix yᵢ : 50 ; 55 ; 65 ; 75 ; 98 ; 105 ; 130. On donne V(X) ≈ 67,673 ; V(Y) ≈ 739,673 ; cov(X, Y) ≈ 223,184. Quel est le coefficient de corrélation linéaire r, à 10⁻³, et que dit-il d'un ajustement affine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r ≈ 0,004 : il est exclu, r étant proche de 0",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "b",
+          "text": "r ≈ 0,004 : il est justifié, r étant positif"
+        },
+        {
+          "id": "c",
+          "text": "r ≈ 0,998 : il est justifié, r étant proche de 1"
+        },
+        {
+          "id": "d",
+          "text": "r ≈ 0,998 : il est exclu, r restant différent de 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "r = cov(X, Y)/√(V(X) × V(Y)) ≈ 0,998 : la corrélation est très forte et l'ajustement affine est justifié, sans qu'il soit nécessaire d'avoir r = 1. La valeur 0,004 divise la covariance par le produit des variances au lieu du produit des écarts types.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix de vente du mètre carré d'un tissu pour costumes, en dinars, est relevé de 1995 à 2019. Années : 1995 ; 1997 ; 2000 ; 2004 ; 2010 ; 2013 ; 2019. Rangs xᵢ : 0 ; 2 ; 5 ; 9 ; 15 ; 18 ; 24. Prix yᵢ : 50 ; 55 ; 65 ; 75 ; 98 ; 105 ; 130. On donne V(X) ≈ 67,673 ; V(Y) ≈ 739,673 ; cov(X, Y) ≈ 223,184. Un élève propose pour la droite D de régression de Y en X un coefficient directeur égal à 0,302. Quelle erreur a-t-il commise, et quelle est la bonne équation, coefficients à 10⁻³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a divisé par σ(Y) ; D : y = 3,298x − 261,9"
+        },
+        {
+          "id": "b",
+          "text": "Il a divisé par V(Y) ; D : y = 3,298x − 261,9"
+        },
+        {
+          "id": "c",
+          "text": "Il a divisé par σ(Y) ; D : y = 3,298x + 48,179"
+        },
+        {
+          "id": "d",
+          "text": "Il a divisé par V(Y) ; D : y = 3,298x + 48,179"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On vérifie que 223,184/739,673 ≈ 0,302 : l'élève a divisé par V(Y). La droite de Y en X exige V(X) : a = 223,184/67,673 ≈ 3,298, puis b = ȳ − a x̄ ≈ 48,179. Diviser par σ(Y) donnerait environ 8,2, pas 0,302. L'ordonnée −261,9 calcule x̄ − a ȳ, en échangeant les moyennes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le prix de vente du mètre carré d'un tissu pour costumes, en dinars, est relevé de 1995 à 2019. Années : 1995 ; 1997 ; 2000 ; 2004 ; 2010 ; 2013 ; 2019. Rangs xᵢ : 0 ; 2 ; 5 ; 9 ; 15 ; 18 ; 24. Prix yᵢ : 50 ; 55 ; 65 ; 75 ; 98 ; 105 ; 130. À l'aide de la droite de régression de Y en X, coefficients à 10⁻³, estimer au dinar près le prix de vente de 50 m² de ce tissu en 2022.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 7 026 dinars"
+        },
+        {
+          "id": "b",
+          "text": "Environ 6 861 dinars"
+        },
+        {
+          "id": "c",
+          "text": "Environ 6 037 dinars"
+        },
+        {
+          "id": "d",
+          "text": "Environ 137 dinars"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'année 1995 a le rang 0, donc 2022 a le rang 27 : la droite de régression y donne pour le mètre carré environ 137,22 dinars, et 50 m² environ 6 861 dinars. Le rang 28 compte 1995 comme rang 1 ; le rang 22 compte les années depuis 2000 ; et 137 est le prix d'un seul mètre carré.",
+      "difficulty": 3
+    }
+  ]
+}

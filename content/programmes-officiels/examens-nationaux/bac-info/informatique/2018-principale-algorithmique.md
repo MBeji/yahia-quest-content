@@ -237,6 +237,8 @@ Ci après, on propose l'algorithme **Diag** d'un module permettant de remplir le
 3) Fin Diag
 ```
 
+[sic : pour k = N, la première boucle lit M[N, 0] et M[0, N], cases hors du tableau ; la seconde boucle recalcule ensuite R[N].]
+
 **Travail demandé :**
 
 1. Proposer les déclarations des nouveaux types **Matrice** et **Tab** utilisés dans l'algorithme du module **Diag**.
