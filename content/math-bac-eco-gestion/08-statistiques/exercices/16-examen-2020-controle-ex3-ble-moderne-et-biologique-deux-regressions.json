@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 3 ⭐⭐⭐ : corrélation, droites de régression, prévisions et comparaison de deux cultures",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Une ferme cultive le même blé selon une méthode moderne et une méthode biologique. Rangs X des années 2012 à 2019 : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Bénéfice Y, en dinars par hectare, de la méthode moderne : 1800 ; 1700 ; 1600 ; 1550 ; 1420 ; 1400 ; 1300 ; 1200. Bénéfice Z de la méthode biologique : 780 ; 800 ; 850 ; 900 ; 950 ; 1000 ; 1012 ; 1060. Pour (X, Y), on donne x̄ = 4,5 ; Ȳ = 1496,25 ; V(X) = 5,25 ; V(Y) ≈ 36 098,44 ; cov(X, Y) = −433,125. Quels sont le coefficient r₁, à 10⁻³, et la droite D₁ de régression de Y en X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r₁ ≈ −0,995 et y = −82,5x + 1867,5"
+        },
+        {
+          "id": "b",
+          "text": "r₁ ≈ 0,995 et y = −82,5x + 1867,5"
+        },
+        {
+          "id": "c",
+          "text": "r₁ ≈ −0,995 et y = −82,5x + 1496,25"
+        },
+        {
+          "id": "d",
+          "text": "r₁ ≈ 0,995 et y = −82,5x + 1496,25"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "r₁ = cov(X, Y)/(σ(X) σ(Y)) ≈ −0,995 : il a le signe de la covariance. La droite D₁ a pour coefficient directeur cov(X, Y)/V(X) = −82,5 et pour ordonnée à l'origine Ȳ + 82,5 × 4,5 = 1867,5. Garder Ȳ comme ordonnée à l'origine oublie le terme en x̄.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ferme cultive le même blé selon une méthode moderne et une méthode biologique. Rangs X des années 2012 à 2019 : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Bénéfice Y, en dinars par hectare, de la méthode moderne : 1800 ; 1700 ; 1600 ; 1550 ; 1420 ; 1400 ; 1300 ; 1200. Bénéfice Z de la méthode biologique : 780 ; 800 ; 850 ; 900 ; 950 ; 1000 ; 1012 ; 1060. Pour (X, Z), on donne x̄ = 4,5 ; Z̄ = 919 ; V(X) = 5,25 ; V(Z) = 9332 ; cov(X, Z) = 220. Quels sont le coefficient r₂, à 10⁻³, et la droite D₂ de régression de Z en X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r₂ ≈ 0,994 et z = 41,905x + 919"
+        },
+        {
+          "id": "b",
+          "text": "r₂ ≈ 0,004 et z = 41,905x + 919"
+        },
+        {
+          "id": "c",
+          "text": "r₂ ≈ 0,994 et z = 41,905x + 730,429"
+        },
+        {
+          "id": "d",
+          "text": "r₂ ≈ 0,004 et z = 41,905x + 730,429",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "r₂ = cov(X, Z)/√(V(X) × V(Z)) = 220/√(5,25 × 9332) ≈ 0,994. La droite D₂ a pour coefficient directeur 220/5,25 ≈ 41,905 et pour ordonnée à l'origine Z̄ − a x̄ ≈ 730,429. La valeur 0,004 divise par le produit des variances sans prendre la racine carrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ferme cultive le même blé selon une méthode moderne et une méthode biologique. Rangs X des années 2012 à 2019 : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Bénéfice Y, en dinars par hectare, de la méthode moderne : 1800 ; 1700 ; 1600 ; 1550 ; 1420 ; 1400 ; 1300 ; 1200. Bénéfice Z de la méthode biologique : 780 ; 800 ; 850 ; 900 ; 950 ; 1000 ; 1012 ; 1060. On utilise les droites de régression de Y en X et de Z en X, coefficients arrondis à 10⁻³. En 2024, lequel des deux bénéfices estimés par hectare est le plus élevé, et de combien environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le moderne, de 356 dinars environ"
+        },
+        {
+          "id": "b",
+          "text": "Le moderne, de 480 dinars environ"
+        },
+        {
+          "id": "c",
+          "text": "Le biologique, de 356 dinars environ"
+        },
+        {
+          "id": "d",
+          "text": "Le biologique, de 480 dinars environ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'année 2024 a le rang 13. La droite de Y donne 795 dinars pour la méthode moderne et celle de Z environ 1275 dinars pour la méthode biologique : le biologique dépasse d'environ 480 dinars. Le rang 12, qui est celui de 2023, donnerait un écart de 356 dinars.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une ferme cultive le même blé selon une méthode moderne et une méthode biologique. Rangs X des années 2012 à 2019 : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Bénéfice Y, en dinars par hectare, de la méthode moderne : 1800 ; 1700 ; 1600 ; 1550 ; 1420 ; 1400 ; 1300 ; 1200. Bénéfice Z de la méthode biologique : 780 ; 800 ; 850 ; 900 ; 950 ; 1000 ; 1012 ; 1060. On utilise les droites de régression de Y en X et de Z en X, coefficients arrondis à 10⁻³. D'après ces deux droites, à partir de quelle année le bénéfice de la méthode biologique dépasse-t-il celui de la méthode moderne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À partir de 2020"
+        },
+        {
+          "id": "b",
+          "text": "À partir de 2021"
+        },
+        {
+          "id": "c",
+          "text": "À partir de 2022"
+        },
+        {
+          "id": "d",
+          "text": "À partir de 2040"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit que la valeur prévue par la droite de Z dépasse celle prévue par la droite de Y, puis on résout cette inéquation du premier degré : x > 9,14. Le premier rang entier est 10, et 2012 ayant le rang 1, le rang 10 est 2021. Le rang 9, soit 2020, est encore au-dessous ; 2022 compte 2012 comme rang 0 ; et 2040 vient d'une soustraction des deux coefficients directeurs au lieu de leur addition après transposition.",
+      "difficulty": 3
+    }
+  ]
+}

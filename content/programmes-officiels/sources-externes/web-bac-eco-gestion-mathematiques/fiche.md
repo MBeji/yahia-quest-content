@@ -55,3 +55,7 @@ l'auditeur a comparé les missions entre elles et aux missions des autres sectio
   appliqués et revérifiés.
 - **Tranche 6 (2026-12-23)** : chapitre 07, missions 18 à 29, 58 questions. Audit indépendant : 0 clé
   fausse ; 7 majeurs et 17 mineurs, tous corrigés et revérifiés.
+- **Tranche 7 (2026-12-23)** : chapitre 08, 17 missions, 75 questions. Audit indépendant : 0 clé
+  fausse ; 5 majeurs et 16 mineurs, tous corrigés et revérifiés.
+- **Tranche 8 (2026-12-23)** : chapitre 09, 13 missions, 55 questions. Audit indépendant : 0 clé
+  fausse ; 3 majeurs et 9 mineurs, tous corrigés et revérifiés.
