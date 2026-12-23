@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 3 ⭐⭐⭐ : PGCD de deux expressions en 6ⁿ",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "On pose aₙ = 7 + 3 × 6ⁿ et bₙ = 8 + 2 × 6ⁿ, qui vérifient −2aₙ + 3bₙ = 10. Quelles valeurs cette égalité, à elle seule, laisse-t-elle possibles pour le PGCD de aₙ et bₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2, 5 ou 10"
+        },
+        {
+          "id": "b",
+          "text": "1, 5 ou 10"
+        },
+        {
+          "id": "c",
+          "text": "10 seulement"
+        },
+        {
+          "id": "d",
+          "text": "2, 3, 5 ou 10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un diviseur commun à aₙ et bₙ divise −2aₙ + 3bₙ = 10 : le PGCD est l'un des diviseurs positifs de 10, soit 1, 2, 5 ou 10 ✓. L'égalité ne dit pas que le PGCD vaut 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un entier n ≥ 1, on pose aₙ = 7 + 3 × 6ⁿ et bₙ = 8 + 2 × 6ⁿ. Quels sont leurs restes respectifs dans la division par 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 et 3"
+        },
+        {
+          "id": "b",
+          "text": "0 et 3"
+        },
+        {
+          "id": "c",
+          "text": "0 et 0"
+        },
+        {
+          "id": "d",
+          "text": "2 et 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "6 ≡ 1 [5], donc 6ⁿ ≡ 1. Alors aₙ ≡ 7 + 3 = 10 ≡ 0 et bₙ ≡ 8 + 2 = 10 ≡ 0 [5] ✓. Oublier le terme en 6ⁿ laisse les restes de 7 ou de 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un entier n ≥ 1, quel est le reste de la division euclidienne de 7 + 3 × 6ⁿ par 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "6 × 6 = 36 ≡ 6 [10], donc par récurrence 6ⁿ ≡ 6 [10] pour n ≥ 1. Alors 7 + 3 × 6 = 25 ≡ 5 [10] ✓. Remplacer 6ⁿ par 1 donne 10 ≡ 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un entier n ≥ 1, que vaut le PGCD de 7 + 3 × 6ⁿ et de 8 + 2 × 6ⁿ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En notant aₙ et bₙ ces nombres, −2aₙ + 3bₙ = 10, et 6ⁿ ≡ 1 [5] montre que 5 les divise : le PGCD vaut 5 ou 10. Or aₙ ≡ 5 [10] est impair, donc 2 ne le divise pas : le PGCD vaut 5 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
