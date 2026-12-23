@@ -1,0 +1,147 @@
+{
+  "title": "🏛️ Bac 2015 principale · Problème ⭐⭐⭐ : La force des mots de passe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nUn des bonus vaut : nombre de caractères non alphabétiques × 5. Pour un caractère c du mot de passe, quelle condition permet de compter ces caractères ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NON (c dans [\"A\"..\"Z\", \"0\"..\"9\"])"
+        },
+        {
+          "id": "b",
+          "text": "NON (c dans [\"A\"..\"Z\"])"
+        },
+        {
+          "id": "c",
+          "text": "NON (c dans [\"A\"..\"Z\", \"a\"..\"z\"])"
+        },
+        {
+          "id": "d",
+          "text": "NON (c dans [\"a\"..\"z\"])"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un caractère non alphabétique est tout ce qui n'est pas une lettre, majuscule ou minuscule : on nie l'appartenance aux deux intervalles ✓. Nier un seul intervalle de lettres compte aussi les lettres de l'autre casse. Exclure les majuscules et les chiffres compte encore les minuscules et oublie les chiffres.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLe fichier texte Motspass.txt (nom logique T) contient un mot de passe par ligne. Le fichier ForceMDP.dat (nom logique FD) reçoit des enregistrements e formés des champs mot, score et force. Les fonctions Score (mot) et Force (score) sont écrites. Remettre dans l'ordre le corps de la boucle « Tant que Non Fin_fichier (T) ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "e.force ← FN Force (e.score)"
+        },
+        {
+          "id": "b",
+          "text": "Lire_nl (T, e.mot)"
+        },
+        {
+          "id": "c",
+          "text": "Ecrire (FD, e)"
+        },
+        {
+          "id": "d",
+          "text": "e.score ← FN Score (e.mot)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On lit d'abord la ligne dans le champ mot. Le score se calcule à partir du mot, puis la force à partir du score. L'enregistrement n'est écrit que lorsque ses trois champs sont remplis ✓. L'erreur typique est d'écrire e avant d'avoir calculé ses champs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nBonus : nombre de caractères × 4 ; (nombre de caractères − nombre de majuscules) × 2 ; (nombre de caractères − nombre de minuscules) × 3 ; nombre de caractères non alphabétiques × 5.\nPénalités : longueur de la plus longue séquence de minuscules × 2 ; longueur de la plus longue séquence de majuscules × 2.\nQuel est le score du mot de passe « Abc123 » ?",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "Il y a 6 caractères, 1 majuscule, 2 minuscules et 3 non alphabétiques. Bonus : 24 + 10 + 12 + 15 = 61. La plus longue séquence de minuscules est « bc » (2), celle de majuscules « A » (1). Pénalités : 4 + 2 = 6. Score : 61 − 6 = 55 ✓. L'erreur typique est d'oublier les pénalités.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLa force se déduit du score s. Un élève écrit cinq tests sans imbriquer les « Sinon » :\nSi s < 20 Alors force ← \"Très faible\" Fin Si\nSi s < 40 Alors force ← \"Faible\" Fin Si\nSi s < 60 Alors force ← \"Moyen\" Fin Si\nSi s < 80 Alors force ← \"Fort\"\nSinon force ← \"Très fort\" Fin Si\nQue vaut force pour s = 15 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Très faible"
+        },
+        {
+          "id": "b",
+          "text": "Faible"
+        },
+        {
+          "id": "c",
+          "text": "Moyen"
+        },
+        {
+          "id": "d",
+          "text": "Fort"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les tests sont indépendants : pour 15, les quatre conditions sont vraies l'une après l'autre. Chaque affectation écrase la précédente, et la dernière laisse « Fort » ✓. Le sujet demande « Sinon si » : un seul cas doit être exécuté, ici « Très faible ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLes pénalités dépendent de la plus longue séquence de minuscules consécutives (4 pour « juin » dans « B@cSI_juin2015 »). On part de l ← 0 et m ← 0, puis on parcourt les caractères c du mot. Quel traitement de chaque c donne toujours dans m la bonne longueur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si c dans [\"a\"..\"z\"] Alors l ← l + 1\n  Si l > m Alors m ← l Fin Si\nSinon l ← 0 Fin Si"
+        },
+        {
+          "id": "b",
+          "text": "Si c dans [\"a\"..\"z\"] Alors l ← l + 1\n  Si l > m Alors m ← l Fin Si\nFin Si"
+        },
+        {
+          "id": "c",
+          "text": "Si c dans [\"a\"..\"z\"] Alors l ← l + 1\nSinon\n  Si l > m Alors m ← l Fin Si\n  l ← 0\nFin Si"
+        },
+        {
+          "id": "d",
+          "text": "Si c dans [\"a\"..\"z\"] Alors l ← l + 1\n  Si l > m Alors m ← l Fin Si\nSinon l ← 0 ; m ← 0 Fin Si"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "l compte la séquence en cours et repart de 0 à la première autre nature de caractère ; m garde le maximum, mis à jour à chaque minuscule ✓. Sans remise à 0, on compte toutes les minuscules du mot. Une mise à jour faite seulement à la coupure oublie une séquence placée en fin de mot. Remettre m à 0 efface le maximum déjà trouvé.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nForceMDP.dat (nom logique FD), ouvert, contient un enregistrement (mot, score, force) par mot de passe. MDPfort.txt (nom logique M) doit recevoir les mots « Très fort », une ligne vide, puis les mots « Fort ».\nUn premier parcours de FD jusqu'à Fin_fichier (FD) écrit les « Très fort », puis on exécute Ecrire_nl (M, \"\"). Quelle instruction placer avant le second parcours de FD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recréer (FD)"
+        },
+        {
+          "id": "b",
+          "text": "Recréer (M)"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (FD, 0)"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (FD, Taille_fichier (FD))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après le premier parcours, le pointeur de FD est à la fin : la boucle suivante ne lirait rien. Pointer (FD, 0) le replace sur le premier enregistrement ✓. Recréer (FD) efface les données à relire. Recréer (M) efface la première liste. Pointer à la taille du fichier laisse le pointeur à la fin.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "title": "🏛️ Bac 2014 principale · Stockage de blé ⭐⭐⭐ : couple et résistance de l'arbre de sortie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21) tourne à 33 tr/min.\nQuel couple C21 cet arbre transmet-il, en N·m, arrondi à l'unité ?",
+      "answerKey": {
+        "value": 446,
+        "tolerance": 2,
+        "unit": "N·m"
+      },
+      "explanation": "Puissance à la sortie : P = η × Pm = 0,7 × 2 200 = 1 540 W. ω = 2π × 33 / 60 ≈ 3,456 rad/s. C21 = P / ω ≈ 446 N·m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21), poutre pleine de diamètre d = 30 mm, travaille en torsion simple ; sa résistance pratique au glissement est Rpg = 90 N/mm².\nIl tourne à 33 tr/min. Quelle contrainte tangentielle maximale subit-il, et résiste-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 84 N/mm² : non, car τmax dépasse Rpg"
+        },
+        {
+          "id": "b",
+          "text": "Environ 168 N/mm² : oui, car τmax reste sous Rpg"
+        },
+        {
+          "id": "c",
+          "text": "Environ 84 N/mm² : oui, car τmax reste sous Rpg"
+        },
+        {
+          "id": "d",
+          "text": "Environ 168 N/mm² : non, car τmax dépasse Rpg"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C21 = 0,7 × 2 200 / (2π × 33 / 60) N·m, à écrire en N·mm. τmax = 16 × C21 / (π × 30³) ≈ 84 N/mm², inférieure à 90 N/mm² : la condition est vérifiée, avec peu de marge. La valeur double vient de I₀/R pris égal à π d³ / 32.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21), poutre pleine de diamètre d = 30 mm, travaille en torsion simple ; sa résistance pratique au glissement est Rpg = 90 N/mm².\nL'arbre tourne à 33 tr/min et le rendement reste 0,7. Prolongement du sujet : quelle puissance moteur maximale pourrait-on installer sans que l'arbre dépasse Rpg, en W, arrondie à l'unité par défaut ?",
+      "answerKey": {
+        "value": 2355,
+        "tolerance": 10,
+        "unit": "W"
+      },
+      "explanation": "Couple admissible : C = Rpg × π × d³ / 16 = 90 × π × 27 000 / 16 ≈ 477 000 N·mm. Puissance en sortie : C × ω ≈ 477 × 3,456 ≈ 1 649 W. Puissance moteur : 1 649 / 0,7 ≈ 2 355 W. Au-delà, l'arbre dépasserait Rpg.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21), poutre pleine de diamètre d = 30 mm, travaille en torsion simple ; sa résistance pratique au glissement est Rpg = 90 N/mm².\nSituation de départ : arbre à 33 tr/min. On change UNE seule donnée à la fois par rapport à cette situation. Prolongement du sujet : dans quels cas la contrainte dépasse-t-elle Rpg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire tourner l'arbre (21) à 25 tr/min"
+        },
+        {
+          "id": "b",
+          "text": "Faire tourner l'arbre (21) à 40 tr/min"
+        },
+        {
+          "id": "c",
+          "text": "Réduire le diamètre de l'arbre à 25 mm"
+        },
+        {
+          "id": "d",
+          "text": "Porter le rendement du réducteur à 0,9"
+        },
+        {
+          "id": "e",
+          "text": "Monter un moteur de 1,5 kW"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "C = η × Pm / ω et τmax = 16 × C / (π × d³). Une vitesse plus basse ou un meilleur rendement augmentent le couple en sortie ; un diamètre plus petit augmente fortement la contrainte. Tourner plus vite ou monter un moteur moins puissant diminue le couple.",
+      "difficulty": 3
+    }
+  ]
+}

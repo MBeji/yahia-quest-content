@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 3 ⭐⭐⭐ : second degré à coefficient non réel, symétrie centrale et quadrilatère",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit dans ℂ l'équation (E) : (1 − i)z² + 2z + 4i = 0.\nQuel est son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 − 16i"
+        },
+        {
+          "id": "b",
+          "text": "4 − 16i"
+        },
+        {
+          "id": "c",
+          "text": "−12 − 16i"
+        },
+        {
+          "id": "d",
+          "text": "−12 + 16i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici a = 1 − i, b = 2 et c = 4i. Δ = b² − 4ac = 4 − 16i(1 − i) = 4 − 16i + 16i² = −12 − 16i ✓. Le coefficient de z² n'est pas 1 : il entre dans le produit ac, et i² vaut −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'équation (E) : (1 − i)z² + 2z + 4i = 0 admet la solution −2.\nQuelle factorisation de (1 − i)z² + 2z + 4i est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(z + 2)((1 − i)z + 2i)"
+        },
+        {
+          "id": "b",
+          "text": "(z + 2)(z − 1 + i)"
+        },
+        {
+          "id": "c",
+          "text": "(z − 2)((1 − i)z + 2i)"
+        },
+        {
+          "id": "d",
+          "text": "(z + 2)((1 − i)z − 2i)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit (z + 2)((1 − i)z + k). Le terme constant donne 2k = 4i, donc k = 2i. Contrôle sur le terme en z : 2(1 − i) + 2i = 2 ✓. Le coefficient de z² doit rester 1 − i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe, B a pour affixe −2 et I a pour affixe i. Le point D est le symétrique de B par rapport à I.\nQuelle est l'affixe de D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 + i"
+        },
+        {
+          "id": "b",
+          "text": "−4 − i"
+        },
+        {
+          "id": "c",
+          "text": "−1 + (1/2)i"
+        },
+        {
+          "id": "d",
+          "text": "2 + 2i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I est le milieu de [BD], donc zD = 2zI − zB = 2i − (−2) = 2 + 2i ✓. L'affixe zI − zB est celle du vecteur BI⃗, qu'il faut encore reporter à partir de I.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un parallélogramme du plan complexe. On a Aff(DA⃗) = −1 − 3i et Aff(DC⃗) = −3 + i.\nQuelle égalité montre que ABCD est un carré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aff(DA⃗) = −i × Aff(DC⃗)"
+        },
+        {
+          "id": "b",
+          "text": "Aff(DA⃗) = i × Aff(DC⃗)"
+        },
+        {
+          "id": "c",
+          "text": "Aff(DA⃗) = −Aff(DC⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Aff(DA⃗) = conj(Aff(DC⃗))"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i(−3 + i) = −3i + i² = −1 − 3i : l'égalité est vraie ✓. Elle donne DA = |i| × DC = DC, et le produit conj(Aff(DC⃗)) × Aff(DA⃗) = i × DC² est imaginaire pur, donc (DA) ⟂ (DC). Un parallélogramme qui a deux côtés consécutifs égaux et perpendiculaires est un carré.",
+      "difficulty": 3
+    }
+  ]
+}
