@@ -1,0 +1,117 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 1 ⭐⭐⭐ : termes d'un déterminant, matrice inverse, tarifs avec remise et résolution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "On développe par la première colonne le déterminant de A = (3 1 2 ; 1 2 3 ; 2 3 1). Quel est le signe de chacun des trois termes, une fois calculé, dans l'ordre des lignes, et que vaut dét(A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Signes − − −, et dét(A) = −28"
+        },
+        {
+          "id": "b",
+          "text": "Signes − + −, et dét(A) = −18"
+        },
+        {
+          "id": "c",
+          "text": "Signes + − +, et dét(A) = 18"
+        },
+        {
+          "id": "d",
+          "text": "Signes + − −, et dét(A) = 14"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les signes du développement sont + − +. On a 3 × |2 3 ; 3 1| = 3 × (−7) = −21, puis −1 × |1 2 ; 3 1| = −1 × (−5) = 5 et 2 × |1 2 ; 2 3| = 2 × (−1) = −2. Les termes sont de signes − + −, et leur somme vaut −18, non nul : A est inversible. Additionner sans alterner les signes donne −28 ; calculer bc − ad au lieu de ad − bc donne 18.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit A = (3 1 2 ; 1 2 3 ; 2 3 1) et B = (7 −5 1 ; −5 1 7 ; 1 7 −5). Parmi ces égalités, lesquelles sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × B = 18 I₃"
+        },
+        {
+          "id": "b",
+          "text": "A⁻¹ = (1/18) × B"
+        },
+        {
+          "id": "c",
+          "text": "B × A = 18 I₃"
+        },
+        {
+          "id": "d",
+          "text": "A⁻¹ = 18 × B"
+        },
+        {
+          "id": "e",
+          "text": "A × B = I₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne 21 − 5 + 2 = 18, et au total A × B = 18 I₃. Donc A⁻¹ = (1/18) × B, et l'inverse commute avec A : B × A = 18 I₃ aussi.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une agence loue des voitures de types V₁, V₂, V₃, aux tarifs journaliers initiaux x, y, z dinars. Pour un même type de voiture, chaque journée à partir de la 4e est réduite de 25 %. Un client loue V₁, V₂ et V₃ pendant 3, 7 et 11 jours successifs et paie 1818 dinars. Quelle équation traduit ce paiement avant simplification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x + 7y + 11z = 1818"
+        },
+        {
+          "id": "b",
+          "text": "2,25x + 5,25y + 8,25z = 1818"
+        },
+        {
+          "id": "c",
+          "text": "3x + 6y + 9z = 1818"
+        },
+        {
+          "id": "d",
+          "text": "x + 2y + 3z = 1818"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les 3 premiers jours sont au plein tarif, les suivants à 0,75 fois le tarif. Pour 7 jours : 3 + 4 × 0,75 = 6 ; pour 11 jours : 3 + 8 × 0,75 = 9. D'où 3x + 6y + 9z = 1818, soit x + 2y + 3z = 606. Oublier la remise, ou l'appliquer à tous les jours, fausse les coefficients.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une agence loue des voitures de types V₁, V₂, V₃, aux tarifs journaliers initiaux x, y, z dinars. Pour un même type de voiture, chaque journée à partir de la 4e est réduite de 25 %. Le client C₁ loue V₁, V₂, V₃ pendant 11, 3 et 7 jours successifs, le client C₂ pendant 3, 7 et 11 jours, le client C₃ pendant 7, 11 et 3 jours ; ils paient 1584, 1818 et 1566 dinars. Une autre personne paie 2092,5 dinars pour louer une même voiture 30 jours successifs. Quels sont les tarifs (x ; y ; z) et quel type a-t-elle choisi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(66 ; 90 ; 120), et la voiture est de type V₃"
+        },
+        {
+          "id": "b",
+          "text": "(66 ; 90 ; 120), et la voiture est de type V₂"
+        },
+        {
+          "id": "c",
+          "text": "(90 ; 66 ; 120), et la voiture est de type V₁"
+        },
+        {
+          "id": "d",
+          "text": "(90 ; 66 ; 120), et la voiture est de type V₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après remise, puis division par 3, les trois paiements donnent 3x + y + 2z = 528 ; x + 2y + 3z = 606 ; 2x + 3y + z = 522, de solution (66 ; 90 ; 120). La location de 30 jours équivaut à 23,25 journées : 2092,5 ÷ 23,25 = 90 dinars, le tarif y de V₂.",
+      "difficulty": 3
+    }
+  ]
+}

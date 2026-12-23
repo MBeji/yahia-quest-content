@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 2 ⭐⭐⭐ : déterminant d'une inverse, relation vérifiée par A et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (−3 4 2 ; −2 3 1 ; 2 −2 0).\nQue vaut det(A⁻¹) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/2"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "−1/18"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Suivant la première ligne : det(A) = −3 × (0 + 2) − 4 × (0 − 2) + 2 × (4 − 6) = −2. Ce nombre n'est pas nul, donc A est inversible et det(A⁻¹) = 1/det(A) = −1/2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la matrice A = (−3 4 2 ; −2 3 1 ; 2 −2 0).\nPour quel réel t a-t-on A² + A = t × I₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 1"
+        },
+        {
+          "id": "b",
+          "text": "t = −2"
+        },
+        {
+          "id": "c",
+          "text": "t = 2"
+        },
+        {
+          "id": "d",
+          "text": "t = 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La première ligne de A² est (5 −4 −2), et celle de A² + A est donc (2 0 0). Les deux autres lignes donnent de même (0 2 0) et (0 0 2) : A² + A = 2 × I₃ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le système : −3x + 4y + 2z = 1 ; −2x + 3y + z = −3 ; 2x − 2y = 4.\nQuelle est sa solution (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−7 ; −7 ; 8)"
+        },
+        {
+          "id": "b",
+          "text": "(−6 ; −10 ; 12)"
+        },
+        {
+          "id": "c",
+          "text": "(3 ; −2 ; 9)"
+        },
+        {
+          "id": "d",
+          "text": "(−3 ; −5 ; 6)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La troisième équation donne x = y + 2. La deuxième devient y + z = 1, et la première y + 2z = 7. Donc z = 6, y = −5 et x = −3. Contrôle : 9 − 20 + 12 = 1 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

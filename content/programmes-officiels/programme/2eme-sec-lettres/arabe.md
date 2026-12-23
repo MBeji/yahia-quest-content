@@ -2919,15 +2919,15 @@ p.224, illustration : « الحبّ الّذي يُشْعلُ الكوْن », d
 
 **III – العنف, سند 1 : « العنف حالة مزاجيّة »** · **عزّت حجازي** · « الشّباب العربيّ ومشكلاته », سلسلة كتب عالم المعرفة, العدد 06, ص ص 34–35 · **p.231**.
 
-- **Thèse** : la violence des jeunes a une racine dans l'instabilité de l'humeur, « من الشّعور الغامر بالسّعادة والرّاحة إلى الإحساس بالانقباض ».
-- **Causes** : les rêves éveillés d'un côté, « المخاوف والقلق والغيرة والحسد » de l'autre. Plus fort au **début** de la jeunesse qu'à la fin ; plus aigu chez les filles que chez les garçons, selon l'auteur, avec des motifs différents.
-- **Motifs selon l'âge** : أزمة الهويّة والارتقاء النّفسيّ والاجتماعيّ (premières années) → مشكلات العلاقات الاجتماعيّة والعاطفيّة والتحصيل الدّراسي → هموم الاستقرار في عمل والزّواج.
-- **Effets** : « حدّة في الطّبع تؤدّي إلى سُرعة الغضب، ورُبّما الثّورة على كلّ ما يُسبّب إحباطا » ; parfois la colère se tourne « نحو الذّات » ; aggravation quand le jeune ne maîtrise pas ses émotions.
+- **Thèse** : ce que le texte décrit chez les jeunes est **تقلّب الحالة المزاجيّة** (et non la violence elle-même, qui n'en est que la suite), « من الشّعور الغامر بالسّعادة والرّاحة إلى الإحساس بالانقباض ».
+- **Causes de ce تقلّب** (pas de la violence) : les rêves éveillés d'un côté, « المخاوف والقلق والغيرة والحسد » de l'autre. Plus fort au **début** de la jeunesse qu'à la fin ; plus aigu chez les filles que chez les garçons, selon l'auteur, avec des motifs différents.
+- **Motifs (دواعي) de ce تقلّب selon l'âge** : أزمة الهويّة والارتقاء النّفسيّ والاجتماعيّ (premières années) → مشكلات العلاقات الاجتماعيّة والعاطفيّة والتحصيل الدّراسي → هموم الاستقرار في عمل والزّواج.
+- **Effets du تقلّب** : « حدّة في الطّبع تؤدّي إلى سُرعة الغضب، ورُبّما الثّورة على كلّ ما يُسبّب إحباطا » ; parfois la colère se tourne « نحو الذّات » ; aggravation quand le jeune ne maîtrise pas ses émotions.
 
 **سند 2 : « المدرسة وظاهرة العنف »** · **عبد العزيز الهاني** · النّشرة التربويّة, العدد 11, جوان 1984 · **p.231–232**.
 
 - **Champ lexical** : un chercheur a recensé **douze** termes, « تبدأ بالغضب وتنتهي بالعصيان ».
-- **درجات العنف : ثلاثة** :
+- **درجات العنف : ثلاثة « عنده »**, c'est-à-dire chez « أحد الدّارسين » que الهاني rapporte sans le nommer ; ne pas attribuer ce classement à الهاني :
 
 | النّوع | التّعريف (نصّ الكتاب) |
 |---|---|
@@ -3098,7 +3098,7 @@ p.233, illustration : « القارئة » (**1776**), de **فراغونارد**
   3. **آداب الحوار ومعايير تقويمه** (p.226, 228, 230, 232, 236, 238, 241).
   4. **الحبّ بين المواقف** : ابن حزم et قباني (p.225–226).
   5. **الصّداقة والتّعاون** : définitions, traits, الحمامة المطوّقة (p.227–230).
-  6. **العنف** : causes, trois types, réponse par le dialogue (p.231–232).
+  6. **العنف** : le تقلّب de l'humeur et ses suites, trois degrés (rapportés d'« أحد الدّارسين »), réponse par le dialogue (p.231–232).
   7. **سلطة الصّورة** : effets, bienfaits, dangers (p.234–237).
   8. **المكتوب والمرئيّ : من الصّراع إلى التّكامل** (p.237–241).
 - **Concepts / notions** : ماهيّة الحبّ · اتّصال النفوس · ضروب المحبّة · الاعتماديّة المتبادلة · التقارب العمريّ · الإفصاح · التعاون / التواكل / التنافس · الحالة المزاجيّة · أزمة الهويّة · العنف اللفظيّ / الماديّ / السلوكيّ · ثقافة الصورة / ثقافة الكلمة · الواقع الافتراضيّ · المحاكاة · الموقف المانويّ · النصّ الأعلى · الإفراط في المعلومات · التكامل.
