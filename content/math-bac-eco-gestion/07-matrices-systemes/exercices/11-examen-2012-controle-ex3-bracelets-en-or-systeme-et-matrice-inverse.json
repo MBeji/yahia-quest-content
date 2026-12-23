@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 3 ⭐⭐ : mise en système, produit de matrices, matrice inverse et résolution",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Un bijoutier fabrique en une semaine 12 bracelets en or de trois modèles B₁, B₂, B₃, avec 150 g d'or et un coût total de 7900 DT. Les coûts de fabrication par bracelet sont 500, 600 et 1000 DT, et les masses 10, 10 et 20 g. On note x, y, z les nombres de bracelets des modèles B₁, B₂, B₃. On écrit le système sous la forme A × V = U, avec V = (x ; y ; z) et une ligne de A pour le coût, puis une pour la masse, puis une pour le nombre. Que représente le deuxième coefficient de la colonne A × V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse d'or utilisée en tout, en grammes"
+        },
+        {
+          "id": "b",
+          "text": "La masse d'un bracelet du modèle B₂, en grammes"
+        },
+        {
+          "id": "c",
+          "text": "La masse d'or des seuls modèles B₂, en grammes"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre de bracelets B₂ fabriqués"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le deuxième coefficient de A × V est la ligne des masses par la colonne des quantités : 10x + 10y + 20z. Il additionne les masses des trois modèles : c'est la masse totale d'or, qui doit valoir 150 g. Une ligne de A concerne une grandeur, pas un modèle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne A = (500 600 1000 ; 10 10 20 ; 1 1 1) et B = (−1 40 200 ; 1 −50 0 ; 0 10 −100). Le produit A × B vaut k I₃. Quelles sont la valeur de k et la matrice A⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = 100 et A⁻¹ = 100 × B"
+        },
+        {
+          "id": "b",
+          "text": "k = −100 et A⁻¹ = −(1/100) × B"
+        },
+        {
+          "id": "c",
+          "text": "k = 100 et A⁻¹ = (1/100) × B"
+        },
+        {
+          "id": "d",
+          "text": "k = −100 et A⁻¹ = −100 × B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne −500 + 600 + 0 = 100, et de même les deux autres coefficients diagonaux valent 100, les autres 0. Ainsi A × B = 100 I₃, donc A × ((1/100) × B) = I₃ et A⁻¹ = (1/100) × B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une matrice A d'ordre 3 est inversible. On cherche la colonne V telle que A × V = U, où U est une colonne donnée. Comment isoler V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multiplier à droite par A⁻¹ : V = U × A⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Multiplier à gauche par A : V = A × U"
+        },
+        {
+          "id": "c",
+          "text": "Diviser la colonne U par A : V = U / A"
+        },
+        {
+          "id": "d",
+          "text": "Multiplier à gauche par A⁻¹ : V = A⁻¹ × U"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En multipliant les deux membres à gauche par A⁻¹, on obtient A⁻¹ × A × V = I₃ × V = V, donc V = A⁻¹ × U. Le produit U × A⁻¹ n'existe pas pour une colonne d'ordre 3 × 1, et la division par une matrice n'est pas définie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bijoutier fabrique en une semaine 12 bracelets en or de trois modèles B₁, B₂, B₃, avec 150 g d'or et un coût total de 7900 DT. Les coûts de fabrication par bracelet sont 500, 600 et 1000 DT, et les masses 10, 10 et 20 g. On note x, y, z les nombres de bracelets des modèles B₁, B₂, B₃. Combien de bracelets de chaque modèle B₁, B₂, B₃ a-t-il fabriqués ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3, 4 et 5"
+        },
+        {
+          "id": "b",
+          "text": "5, 4 et 3"
+        },
+        {
+          "id": "c",
+          "text": "6, 3 et 3"
+        },
+        {
+          "id": "d",
+          "text": "4, 5 et 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec 5, 4 et 3 bracelets : coût 2500 + 2400 + 3000 = 7900 DT, masse 50 + 40 + 60 = 150 g et 5 + 4 + 3 = 12 bracelets. On le trouve par V = A⁻¹ × U. Les autres répartitions comptent bien 12 bracelets mais ne donnent pas un coût de 7900 DT.",
+      "difficulty": 2
+    }
+  ]
+}
