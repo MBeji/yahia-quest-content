@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 3 ⭐⭐⭐ : puissances de 5 modulo 7 et PGCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 28,
+  "questions": [
+    {
+      "prompt": "Le couple (3 ; −1) vérifie 2x − y = 7. Toute solution entière s'écrit avec x = 3 + k, où k ∈ ℤ. Que vaut alors y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 2k"
+        },
+        {
+          "id": "b",
+          "text": "2k − 1"
+        },
+        {
+          "id": "c",
+          "text": "k − 1"
+        },
+        {
+          "id": "d",
+          "text": "2k + 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "y = 2x − 7 = 2(3 + k) − 7 = 2k − 1 ✓. Pour k = 0, on retrouve y = −1. Le coefficient de x, ici 2, devient le coefficient de k dans y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit n un entier naturel tel que n ≡ 4 [6]. Quel est le reste de la division euclidienne de 5ⁿ par 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les restes de 5ⁿ par 7, pour n = 0 à 5, sont 1, 5, 4, 6, 2, 3, puis 5⁶ ≡ 1 et la suite recommence. Pour n ≡ 4 [6], le reste est celui de 5⁴, soit 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose aₙ = 5ⁿ + 3 et bₙ = 2 × 5ⁿ − 1, avec n entier naturel. Pour quels n le PGCD de aₙ et bₙ vaut-il 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 2 [6]"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 4 [6]"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 2 [7]"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 1 [6]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme 2aₙ − bₙ = 7, le PGCD vaut 7 exactement quand 7 divise aₙ, c'est-à-dire 5ⁿ ≡ 4 [7]. Les puissances de 5 ont la période 6 et 5² = 25 ≡ 4 : il faut n ≡ 2 [6] ✓. La période est 6, et non 7.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose aₙ = 5ⁿ + 3 et bₙ = 2 × 5ⁿ − 1. Que vaut le PGCD de a₂₀₂₂ et b₂₀₂₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2aₙ − bₙ = 7 : le PGCD vaut 1 ou 7. Or 2022 = 6 × 337, donc 5²⁰²² ≡ 1 [7] et a₂₀₂₂ ≡ 4 [7] : 7 ne le divise pas. Le PGCD vaut 1 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
