@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2016 · session contrôle · Exercice 2 ⭐⭐⭐ : graphe probabiliste de deux fournisseurs, état stable, puissance de la matrice et rang",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Chaque semaine, un commerçant commande auprès du fournisseur F₁ ou du fournisseur F₂. Le graphe probabiliste ci-dessous modélise le choix d'une semaine à l'autre. Quelle est la matrice de transition M, les sommets étant pris dans l'ordre F₁, F₂ ?\n<svg viewBox=\"0 0 340 220\"><title>Graphe probabiliste à deux sommets F₁ et F₂ : boucle sur F₁ 0,85, arc de F₁ vers F₂ 0,15, arc de F₂ vers F₁ 0,2, boucle sur F₂ 0,8</title><path d=\"M 100.4 92.8 Q 161.1 138.6 237 135.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,135.5 228.2,139.9 227.9,131.9\" fill=\"#0f172a\"/><path d=\"M 239.6 127.2 Q 178.9 81.4 103 84.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,84.5 111.8,80.1 112.1,88.1\" fill=\"#0f172a\"/><path d=\"M 77.6 81.2 C 43.4 79.3 84.3 38.4 86.2 72.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"86.2,72.6 81.7,63.8 89.7,63.4\" fill=\"#0f172a\"/><path d=\"M 262.4 138.8 C 296.6 140.7 255.7 181.6 253.8 147.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"253.8,147.4 258.3,156.2 250.3,156.6\" fill=\"#0f172a\"/><text x=\"53.9\" y=\"53.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,85</text><text x=\"286.1\" y=\"175.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,8</text><circle cx=\"90\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₁</text><circle cx=\"250\" cy=\"135\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₂</text><text x=\"161.6\" y=\"140.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,15</text><text x=\"178.4\" y=\"87.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,85 0,2 ; 0,15 0,8)"
+        },
+        {
+          "id": "b",
+          "text": "(0,85 0,15 ; 0,8 0,2)"
+        },
+        {
+          "id": "c",
+          "text": "(0,8 0,2 ; 0,15 0,85)"
+        },
+        {
+          "id": "d",
+          "text": "(0,85 0,15 ; 0,2 0,8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne de F₁ décrit les départs de F₁ : 0,85 pour rester (c'est la probabilité que la commande reste chez F₁) et 0,15 pour passer à F₂. La ligne de F₂ décrit les départs de F₂ : 0,2 vers F₁ et 0,8 pour rester. Chaque ligne a pour somme 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chaque semaine, un commerçant commande auprès du fournisseur F₁ ou du fournisseur F₂. Le graphe probabiliste ci-dessous (sommets F₁ puis F₂) modélise ce choix d'une semaine à l'autre. Quel calcul permet de vérifier que P = (4/7 3/7) est l'état stable ?\n<svg viewBox=\"0 0 340 220\"><title>Graphe probabiliste à deux sommets F₁ et F₂ : boucle sur F₁ 0,85, arc de F₁ vers F₂ 0,15, arc de F₂ vers F₁ 0,2, boucle sur F₂ 0,8</title><path d=\"M 100.4 92.8 Q 161.1 138.6 237 135.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,135.5 228.2,139.9 227.9,131.9\" fill=\"#0f172a\"/><path d=\"M 239.6 127.2 Q 178.9 81.4 103 84.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,84.5 111.8,80.1 112.1,88.1\" fill=\"#0f172a\"/><path d=\"M 77.6 81.2 C 43.4 79.3 84.3 38.4 86.2 72.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"86.2,72.6 81.7,63.8 89.7,63.4\" fill=\"#0f172a\"/><path d=\"M 262.4 138.8 C 296.6 140.7 255.7 181.6 253.8 147.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"253.8,147.4 258.3,156.2 250.3,156.6\" fill=\"#0f172a\"/><text x=\"53.9\" y=\"53.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,85</text><text x=\"286.1\" y=\"175.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,8</text><circle cx=\"90\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₁</text><circle cx=\"250\" cy=\"135\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₂</text><text x=\"161.6\" y=\"140.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,15</text><text x=\"178.4\" y=\"87.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4/7) × 0,85 + (3/7) × 0,2 redonne 4/7"
+        },
+        {
+          "id": "b",
+          "text": "(4/7) × 0,85 + (3/7) × 0,8 redonne 4/7"
+        },
+        {
+          "id": "c",
+          "text": "(4/7) × 0,15 + (3/7) × 0,2 redonne 4/7"
+        },
+        {
+          "id": "d",
+          "text": "(4/7) × 0,15 + (3/7) × 0,8 redonne 4/7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "P est stable si P × M = P, avec des coefficients de somme 1, où M est la matrice de transition lue sur le graphe. La première composante de P × M est le produit de la ligne P par la première colonne de M, formée des arcs qui arrivent en F₁ : (4/7) × 0,85 + (3/7) × 0,2 = 4/7. La somme des composantes de P vaut 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque semaine, un commerçant commande auprès du fournisseur F₁ ou du fournisseur F₂. On note aₙ et bₙ les probabilités que la commande de la semaine n soit passée chez F₁ et chez F₂, et Pₙ = (aₙ bₙ). On donne P₁ = (3/7 4/7), Pₙ = P₁ × Mⁿ⁻¹ et, pour tout n ≥ 1, Mⁿ = (1/7) × (4 + 3q   3 − 3q ; 4 − 4q   3 + 4q) avec q = (0,65)ⁿ. En posant r = (0,65)ⁿ⁻¹, que valent 7aₙ et aₙ − bₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7aₙ = 4 + r et aₙ − bₙ = (1 + 2r)/7"
+        },
+        {
+          "id": "b",
+          "text": "7aₙ = 4 − r et aₙ − bₙ = (1 − 2r)/7"
+        },
+        {
+          "id": "c",
+          "text": "7aₙ = 4 − r et aₙ − bₙ = 1/7",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "7aₙ = 4 + r et aₙ − bₙ = 1/7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans Mⁿ⁻¹, q devient r = (0,65)ⁿ⁻¹. La première composante de 7P₁Mⁿ⁻¹ est (3/7)(4 + 3r) + (4/7)(4 − 4r) = (28 − 7r)/7 = 4 − r, et la seconde vaut 3 + r. Donc aₙ − bₙ = ((4 − r) − (3 + r))/7 = (1 − 2r)/7. La relation reste vraie pour n = 1, où Mⁿ⁻¹ est l'identité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chaque semaine, un commerçant commande auprès du fournisseur F₁ ou du fournisseur F₂. Le graphe probabiliste ci-dessous modélise ce choix d'une semaine à l'autre, et la semaine 1 l'état est P₁ = (3/7 4/7), dans l'ordre F₁, F₂. À partir de quelle semaine la probabilité de commander chez F₁ dépasse-t-elle pour la première fois celle de commander chez F₂ ?\n<svg viewBox=\"0 0 340 220\"><title>Graphe probabiliste à deux sommets F₁ et F₂ : boucle sur F₁ 0,85, arc de F₁ vers F₂ 0,15, arc de F₂ vers F₁ 0,2, boucle sur F₂ 0,8</title><path d=\"M 100.4 92.8 Q 161.1 138.6 237 135.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,135.5 228.2,139.9 227.9,131.9\" fill=\"#0f172a\"/><path d=\"M 239.6 127.2 Q 178.9 81.4 103 84.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"103,84.5 111.8,80.1 112.1,88.1\" fill=\"#0f172a\"/><path d=\"M 77.6 81.2 C 43.4 79.3 84.3 38.4 86.2 72.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"86.2,72.6 81.7,63.8 89.7,63.4\" fill=\"#0f172a\"/><path d=\"M 262.4 138.8 C 296.6 140.7 255.7 181.6 253.8 147.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"253.8,147.4 258.3,156.2 250.3,156.6\" fill=\"#0f172a\"/><text x=\"53.9\" y=\"53.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,85</text><text x=\"286.1\" y=\"175.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,8</text><circle cx=\"90\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₁</text><circle cx=\"250\" cy=\"135\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"139.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F₂</text><text x=\"161.6\" y=\"140.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,15</text><text x=\"178.4\" y=\"87.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0,2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La semaine 2"
+        },
+        {
+          "id": "b",
+          "text": "La semaine 4"
+        },
+        {
+          "id": "c",
+          "text": "La semaine 3"
+        },
+        {
+          "id": "d",
+          "text": "La semaine 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F₁ l'emporte quand sa probabilité dépasse 0,5. P₁ donne 3/7 pour F₁, moins que 0,5. Puis a₂ = (3/7) × 0,85 + (4/7) × 0,2 = 67/140, encore inférieur à 0,5. Enfin a₃ = (67/140) × 0,85 + (73/140) × 0,2 = 1431/2800, supérieur à 0,5. La première semaine qui convient est la semaine 3.",
+      "difficulty": 3
+    }
+  ]
+}

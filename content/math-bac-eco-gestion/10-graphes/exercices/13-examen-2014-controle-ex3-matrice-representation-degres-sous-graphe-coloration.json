@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2014 · session contrôle · Exercice 3 ⭐⭐ : graphe défini par sa matrice, ordre, degrés, sous-graphe complet et coloration",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). Quelle raison permet de le considérer comme non orienté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La diagonale de M ne porte que des 0"
+        },
+        {
+          "id": "b",
+          "text": "M est carrée, d'ordre égal au nombre de sommets"
+        },
+        {
+          "id": "c",
+          "text": "M est symétrique par rapport à sa diagonale"
+        },
+        {
+          "id": "d",
+          "text": "M ne contient que des coefficients égaux à 0 ou 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans un graphe non orienté, une arête entre Sᵢ et Sⱼ compte dans les deux sens : aᵢⱼ = aⱼᵢ. M est symétrique par rapport à sa diagonale. Les trois autres remarques sont exactes mais valent aussi pour bien des graphes orientés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). Quelle représentation convient : ordre du graphe et liste de ses arêtes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 5 ; arêtes AE, BC, BE, CD, CE, DE"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 6 ; arêtes AE, BC, BE, CD, CE, DE"
+        },
+        {
+          "id": "c",
+          "text": "Ordre 5 ; arêtes AE, BC, BD, CD, CE, DE"
+        },
+        {
+          "id": "d",
+          "text": "Ordre 6 ; arêtes AE, BC, BD, CD, CE, DE"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ordre est le nombre de sommets : 5. Chaque 1 situé au-dessus de la diagonale donne une arête : ligne A, colonne E ; ligne B, colonnes C et E ; ligne C, colonnes D et E ; ligne D, colonne E. Il y a 6 arêtes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). Quels sont les degrés des sommets A, B, C, D et E, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ; 2 ; 4 ; 2 ; 3"
+        },
+        {
+          "id": "b",
+          "text": "2 ; 3 ; 4 ; 3 ; 5"
+        },
+        {
+          "id": "c",
+          "text": "2 ; 2 ; 4 ; 2 ; 3"
+        },
+        {
+          "id": "d",
+          "text": "1 ; 2 ; 3 ; 2 ; 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le degré d'un sommet est la somme de sa ligne dans la matrice d'un graphe non orienté sans boucle : 1, 2, 3, 2 et 4. Leur somme, 12, est le double du nombre d'arêtes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). Lequel de ces ensembles de sommets définit un sous-graphe complet d'ordre 3 de G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{B ; C ; D}"
+        },
+        {
+          "id": "b",
+          "text": "{B ; C ; E}"
+        },
+        {
+          "id": "c",
+          "text": "{A ; B ; E}"
+        },
+        {
+          "id": "d",
+          "text": "{A ; B ; D}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un sous-graphe complet d'ordre 3 est formé de trois sommets deux à deux adjacents. B, C et E le sont : BC, BE et CE sont des arêtes. Dans les autres ensembles, une paire manque : il manque BD dans B, C, D, et AB dans les deux ensembles qui contiennent A et B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). Comment justifier l'encadrement 3 ≤ γ(G) ≤ 5 du nombre chromatique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G contient un triangle et son plus petit degré est 1"
+        },
+        {
+          "id": "b",
+          "text": "G a un sommet de degré 3 et son plus grand degré est 4"
+        },
+        {
+          "id": "c",
+          "text": "G contient un triangle et son plus grand degré est 4"
+        },
+        {
+          "id": "d",
+          "text": "G a un sommet de degré 3 et son plus petit degré est 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "γ(G) est au moins égal à l'ordre d'un sous-graphe complet : un sous-graphe complet d'ordre 3 donne γ ≥ 3. Il est au plus égal à Δ + 1, où Δ = 4 est le plus grand degré, d'où γ ≤ 5. Le degré d'un seul sommet ne fournit pas de minorant du nombre chromatique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée M = (0 0 0 0 1 ; 0 0 1 0 1 ; 0 1 0 1 1 ; 0 0 1 0 1 ; 1 1 1 1 0). On classe les sommets par degré décroissant puis on colorie G dans cet ordre, à chaque fois avec la première couleur libre. Que trouve-t-on pour γ(G) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "γ(G) = 3, avec E seul d'une couleur et B, D d'une même autre"
+        },
+        {
+          "id": "b",
+          "text": "γ(G) = 3, avec A, E d'une couleur et B, D d'une même autre"
+        },
+        {
+          "id": "c",
+          "text": "γ(G) = 4, avec E, B, C, D de quatre couleurs différentes"
+        },
+        {
+          "id": "d",
+          "text": "γ(G) = 2, avec E d'une couleur et tous les autres d'une même autre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ordre est E (4), C (3), puis B, D (2) et A (1). E prend la couleur 1, C la couleur 2, B la couleur 3 car il est adjacent à E et à C, D la couleur 3 car il n'est pas adjacent à B, et A la couleur 2 car il n'est adjacent qu'à E. Trois couleurs suffisent et le triangle en exige trois : γ(G) = 3.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 2 ⭐⭐⭐ : graphe orienté défini par sa matrice, demi-degrés, chaîne eulérienne et chaînes de longueur 3",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Le graphe G, de sommets A, B, C et D pris dans cet ordre, a pour matrice associée M = (0 1 0 1 ; 1 0 1 0 ; 1 0 0 1 ; 0 0 1 0). On note aᵢⱼ le coefficient de la ligne i et de la colonne j de M. Quel couple de coefficients suffit à justifier que G est un graphe orienté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a₁₂ = 1 et a₂₁ = 1"
+        },
+        {
+          "id": "b",
+          "text": "a₁₁ = 0 et a₄₄ = 0"
+        },
+        {
+          "id": "c",
+          "text": "a₂₃ = 1 et a₃₂ = 0"
+        },
+        {
+          "id": "d",
+          "text": "a₃₄ = 1 et a₄₃ = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans un graphe non orienté, une arête place un 1 en (i, j) et en (j, i) : on aurait aᵢⱼ = aⱼᵢ pour tous i et j. Ici a₂₃ = 1 (un arc va de B vers C) alors que a₃₂ = 0 (aucun arc de C vers B) : G est orienté. Deux coefficients égaux ne prouvent rien, et des 0 sur la diagonale signalent seulement l'absence de boucles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le graphe G, de sommets A, B, C et D pris dans cet ordre, a pour matrice associée M = (0 1 0 1 ; 1 0 1 0 ; 1 0 0 1 ; 0 0 1 0). On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. Quelle ligne donne les couples (d⁺ ; d⁻) de A, B, C et D, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 2), (2 ; 1), (2 ; 2), (1 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 2), (1 ; 2), (2 ; 2), (2 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 2), (2 ; 2), (2 ; 2), (1 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 1), (2 ; 2), (2 ; 2), (1 ; 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La somme d'une ligne donne d⁺ : 2, 2, 2 et 1. La somme d'une colonne donne d⁻ : 2 pour A (arcs venant de B et de C), 1 pour B (arc venant de A), 2 pour C (de B et de D), 2 pour D (de A et de C). Chacune des deux sommes vaut 7, le nombre d'arcs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le graphe G, de sommets A, B, C et D pris dans cet ordre, a pour matrice associée M = (0 1 0 1 ; 1 0 1 0 ; 1 0 0 1 ; 0 0 1 0). Que peut-on affirmer sur les parcours orientés qui empruntent chaque arc de G une fois et une seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une chaîne existe, de D vers B, mais aucun cycle n'existe"
+        },
+        {
+          "id": "b",
+          "text": "Un cycle existe, et chaque sommet peut servir de départ"
+        },
+        {
+          "id": "c",
+          "text": "Aucune chaîne n'existe, car deux sommets sont déséquilibrés"
+        },
+        {
+          "id": "d",
+          "text": "Une chaîne existe, de B vers D, mais aucun cycle n'existe"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les sommes des lignes et des colonnes montrent que seuls les sommets B et D sont déséquilibrés : il sort de B un arc de plus qu'il n'en entre, et il entre en D un arc de plus qu'il n'en sort. Le graphe étant connexe, il admet une chaîne orientée eulérienne de B vers D. Un cycle exigerait d⁺ = d⁻ en chaque sommet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe G, de sommets A, B, C et D pris dans cet ordre, a pour matrice associée M = (0 1 0 1 ; 1 0 1 0 ; 1 0 0 1 ; 0 0 1 0). Laquelle de ces suites de sommets est une chaîne orientée eulérienne de G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B – A – D – C – A – B – D"
+        },
+        {
+          "id": "b",
+          "text": "B – A – B – C – A – D – C – D"
+        },
+        {
+          "id": "c",
+          "text": "B – A – B – C – A – D – C"
+        },
+        {
+          "id": "d",
+          "text": "D – C – D – A – C – B – A – B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les 7 arcs sont A→B, A→D, B→A, B→C, C→A, C→D et D→C. La suite B, A, B, C, A, D, C, D les utilise tous une seule fois : B→A, A→B, B→C, C→A, A→D, D→C, C→D. Une chaîne eulérienne compte donc 8 sommets, et chaque passage doit suivre le sens d'un arc qui existe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe G, de sommets A, B, C et D pris dans cet ordre, a pour matrice associée M = (0 1 0 1 ; 1 0 1 0 ; 1 0 0 1 ; 0 0 1 0). On donne M³ = (2 1 0 3 ; 1 1 3 1 ; 2 0 2 1 ; 0 1 1 1). Quelle liste contient exactement les chaînes orientées de longueur 3 qui relient B à C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B-A-B-C, B-A-D-C et B-C-A-C"
+        },
+        {
+          "id": "b",
+          "text": "B-A-B-C et B-A-D-C, sans autre chaîne"
+        },
+        {
+          "id": "c",
+          "text": "B-A-B-C, B-A-D-C et B-C-D-C"
+        },
+        {
+          "id": "d",
+          "text": "B-A-C, B-C-D et B-A-D, sans autre chaîne"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient de la ligne B et de la colonne C de M³ vaut 3 : il y a trois chaînes de longueur 3. On part de B vers A ou C. Par A : B-A-B-C et B-A-D-C. Par C : B-C-D-C, car l'autre suite possible, B-C-A, ne permet pas d'atteindre C ensuite (il n'y a pas d'arc de A vers C). Chaque chaîne comporte 3 arcs, donc 4 sommets.",
+      "difficulty": 3
+    }
+  ]
+}
