@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 3 ⭐⭐⭐ : corrélation linéaire, droite de régression et prévision",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Le pourcentage de chômeurs en Tunisie est relevé pendant neuf trimestres successifs à partir du premier trimestre de 2012 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Pourcentages yᵢ : 18,1 ; 17,6 ; 17 ; 16,7 ; 16,5 ; 15,9 ; 15,7 ; 15,3 ; 15,2. On donne x̄ = 5 ; ȳ ≈ 16,444 ; V(x) ≈ 6,667 ; V(y) ≈ 0,907 ; cov(x, y) ≈ −2,433. Quel est le coefficient de corrélation linéaire r, au centième, et que permet-il de dire d'un ajustement affine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r ≈ −0,99 : il est exclu, car r est un nombre négatif"
+        },
+        {
+          "id": "b",
+          "text": "r ≈ −0,99 : il est justifié, car |r| est proche de 1"
+        },
+        {
+          "id": "c",
+          "text": "r ≈ −0,40 : il est exclu, car |r| est loin de 1",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "d",
+          "text": "r ≈ −0,40 : il est justifié, car r est un nombre négatif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "r = cov(x, y)/(σ(x) σ(y)) = −2,433/√(6,667 × 0,907) ≈ −0,99. Comme |r| est très proche de 1, la corrélation linéaire est très forte et un ajustement affine est justifié. Le signe négatif indique seulement que y diminue quand x augmente. La valeur −0,40 divise par le produit des variances au lieu du produit des écarts types.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pourcentage de chômeurs en Tunisie est relevé pendant neuf trimestres successifs à partir du premier trimestre de 2012 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Pourcentages yᵢ : 18,1 ; 17,6 ; 17 ; 16,7 ; 16,5 ; 15,9 ; 15,7 ; 15,3 ; 15,2. On donne x̄ = 5 ; ȳ ≈ 16,444 ; V(x) ≈ 6,667 ; V(y) ≈ 0,907 ; cov(x, y) ≈ −2,433. Pour la droite de régression de y en x, d'équation y = ax + b, quels calculs donnent a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −2,433/6,667 puis b = 5 − 16,444a"
+        },
+        {
+          "id": "b",
+          "text": "a = −2,433/0,907 puis b = 5 − 16,444a"
+        },
+        {
+          "id": "c",
+          "text": "a = −2,433/0,907 puis b = 16,444 − 5a"
+        },
+        {
+          "id": "d",
+          "text": "a = −2,433/6,667 puis b = 16,444 − 5a"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite de y en x a pour coefficient directeur cov(x, y)/V(x), et elle passe par le point moyen : ȳ = a x̄ + b, donc b = ȳ − a x̄ = 16,444 − 5a. Diviser par V(y) est la formule de la droite de x en y, et 5 − 16,444a échange les deux moyennes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pourcentage de chômeurs en Tunisie est relevé pendant neuf trimestres successifs à partir du premier trimestre de 2012 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Pourcentages yᵢ : 18,1 ; 17,6 ; 17 ; 16,7 ; 16,5 ; 15,9 ; 15,7 ; 15,3 ; 15,2. Dans la droite de régression y = ax + b, que décrit le coefficient a, qui est ici négatif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La baisse moyenne du taux, en points, d'un trimestre au suivant"
+        },
+        {
+          "id": "b",
+          "text": "La baisse totale du taux, en points, sur les neuf trimestres relevés"
+        },
+        {
+          "id": "c",
+          "text": "La baisse moyenne du taux, en points, d'une année à la suivante"
+        },
+        {
+          "id": "d",
+          "text": "La baisse moyenne du nombre de chômeurs d'un trimestre au suivant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a mesure la variation de y quand x augmente de 1, c'est-à-dire d'un trimestre. Comme y est un pourcentage, cette variation s'exprime en points de pourcentage. La série ne donne pas d'effectif de chômeurs, et la baisse sur toute la période correspond à huit fois cette variation, environ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pourcentage de chômeurs en Tunisie est relevé pendant neuf trimestres successifs à partir du premier trimestre de 2012 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Pourcentages yᵢ : 18,1 ; 17,6 ; 17 ; 16,7 ; 16,5 ; 15,9 ; 15,7 ; 15,3 ; 15,2. On admet que la droite de régression de y en x reste valable. Quel pourcentage de chômeurs estime-t-on pour le deuxième trimestre de 2015, au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 13,52 %"
+        },
+        {
+          "id": "b",
+          "text": "Environ 14,62 %"
+        },
+        {
+          "id": "c",
+          "text": "Environ 13,16 %"
+        },
+        {
+          "id": "d",
+          "text": "Environ 17,54 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quatre trimestres de 2012 ont les rangs 1 à 4, ceux de 2013 les rangs 5 à 8, ceux de 2014 les rangs 9 à 12 : le deuxième trimestre de 2015 a le rang 14, où la droite de régression donne environ 13,16 %. Le rang 13 est le premier trimestre de 2015, le rang 10 suit seulement la dernière observation, et le rang 2 est le deuxième trimestre de 2012.",
+      "difficulty": 3
+    }
+  ]
+}

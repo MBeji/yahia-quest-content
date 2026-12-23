@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 2 ⭐⭐⭐ : point moyen, droite de régression et prévisions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Le coefficient budgétaire des dépenses de transport et de communications des ménages, en %, est relevé tous les cinq ans de 1975 à 2005. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Coefficients yᵢ : 4,7 ; 4,9 ; 7 ; 8,7 ; 9,1 ; 10 ; 10,3. Sur le nuage ci-dessous, quatre positions sont marquées d'une croix. Laquelle est le point moyen G ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des sept points (rang, coefficient budgétaire) et quatre positions marquées M, N, P, Q</title><line x1=\"87.5\" y1=\"30\" x2=\"87.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"123.0\" y1=\"30\" x2=\"123.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"158.5\" y1=\"30\" x2=\"158.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"30\" x2=\"194.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"229.5\" y1=\"30\" x2=\"229.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"300.5\" y1=\"30\" x2=\"300.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"189.4\" x2=\"336\" y2=\"189.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"162.9\" x2=\"336\" y2=\"162.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.3\" x2=\"336\" y2=\"136.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"109.7\" x2=\"336\" y2=\"109.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"83.1\" x2=\"336\" y2=\"83.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"56.6\" x2=\"336\" y2=\"56.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"87.5\" y1=\"216\" x2=\"87.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"87.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"123.0\" y1=\"216\" x2=\"123.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"158.5\" y1=\"216\" x2=\"158.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"158.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"194.0\" y1=\"216\" x2=\"194.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"194.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"229.5\" y1=\"216\" x2=\"229.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"229.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"265.0\" y1=\"216\" x2=\"265.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"300.5\" y1=\"216\" x2=\"300.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"48\" y1=\"189.4\" x2=\"52\" y2=\"189.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"193.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"166.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"136.3\" x2=\"52\" y2=\"136.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"140.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"48\" y1=\"109.7\" x2=\"52\" y2=\"109.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"113.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"48\" y1=\"83.1\" x2=\"52\" y2=\"83.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"87.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">9</text><line x1=\"48\" y1=\"56.6\" x2=\"52\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"60.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">10</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">11</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang x</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">coefficient y (%)</text><circle cx=\"87.5\" cy=\"197.4\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"123.0\" cy=\"192.1\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"158.5\" cy=\"136.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"194.0\" cy=\"91.1\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"229.5\" cy=\"80.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"265.0\" cy=\"56.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"300.5\" cy=\"48.6\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M190.0 110.6 L198.0 118.6 M190.0 118.6 L198.0 110.6\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"181.0\" y=\"118.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">M</text><path d=\"M213.7 110.6 L221.7 118.6 M213.7 118.6 L221.7 110.6\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"230.7\" y=\"119.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">N</text><path d=\"M190.0 76.0 L198.0 84.0 M190.0 84.0 L198.0 76.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"182.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><path d=\"M213.7 76.0 L221.7 84.0 M213.7 84.0 L221.7 76.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"227.7\" y=\"73.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La croix N"
+        },
+        {
+          "id": "b",
+          "text": "La croix P"
+        },
+        {
+          "id": "c",
+          "text": "La croix M"
+        },
+        {
+          "id": "d",
+          "text": "La croix Q"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x̄ = 28/7 = 4 et ȳ = 54,7/7 ≈ 7,81 : G est à l'abscisse 4 et un peu au-dessous de l'ordonnée 8. Les autres croix viennent d'une division par 6 au lieu de 7, sur les rangs, sur les coefficients, ou sur les deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coefficient budgétaire des dépenses de transport et de communications des ménages, en %, est relevé tous les cinq ans de 1975 à 2005. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Coefficients yᵢ : 4,7 ; 4,9 ; 7 ; 8,7 ; 9,1 ; 10 ; 10,3. On trace la droite de régression de y en x obtenue par les moindres carrés, coefficients arrondis au centième. Par quels points passe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; 3,66) et (7 ; 10,94)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 4,21) et (7 ; 10,51)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; 7,81) et (7 ; 14,11)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 7,81) et (7 ; 15,09)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient directeur est a = cov(x, y)/V(x) ≈ 1,04 et la droite passe par le point moyen, ce qui donne b ≈ 3,66. En x = 0 on lit donc 3,66, et en x = 7 : 1,04 × 7 + 3,66 = 10,94. Une ordonnée à l'origine égale à ȳ oublie le terme a x̄ ; une pente voisine de 0,90 vient d'une division de la covariance par V(y).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coefficient budgétaire des dépenses de transport et de communications des ménages, en %, est relevé tous les cinq ans de 1975 à 2005. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Coefficients yᵢ : 4,7 ; 4,9 ; 7 ; 8,7 ; 9,1 ; 10 ; 10,3. Dans la droite de régression y = ax + b de cette série, que mesure le coefficient a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La hausse moyenne des dépenses, en dinars, chaque année"
+        },
+        {
+          "id": "b",
+          "text": "La hausse moyenne du coefficient, en points, chaque année"
+        },
+        {
+          "id": "c",
+          "text": "La hausse moyenne des dépenses, en dinars, sur chaque période de cinq ans"
+        },
+        {
+          "id": "d",
+          "text": "La hausse moyenne du coefficient, en points, tous les cinq ans"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a est la variation de y quand x augmente d'une unité. Une unité de x est un rang, soit cinq ans d'après les dates relevées, et y est un coefficient budgétaire exprimé en pourcentage : a se lit en points de pourcentage pour cinq ans. La série ne contient aucun montant en dinars.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coefficient budgétaire des dépenses de transport et de communications des ménages, en %, est relevé tous les cinq ans de 1975 à 2005. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Coefficients yᵢ : 4,7 ; 4,9 ; 7 ; 8,7 ; 9,1 ; 10 ; 10,3. Avec la droite de régression tirée de ces données, on estime le coefficient de 2015 puis celui de 2030. Laquelle des deux estimations est la plus fiable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de 2030, car la tendance a eu plus de temps pour agir"
+        },
+        {
+          "id": "b",
+          "text": "Celle de 2015, car elle est moins loin des années observées"
+        },
+        {
+          "id": "c",
+          "text": "Les deux autant, car la même droite fournit les deux valeurs"
+        },
+        {
+          "id": "d",
+          "text": "Celle de 2015, car elle se situe entre deux années observées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les observations vont de 1975 à 2005 : 2015 et 2030 sont toutes deux des extrapolations. Une extrapolation est d'autant moins sûre qu'elle s'éloigne des données, puisqu'elle suppose que la tendance se maintient ; 2015 en est plus près que 2030. Un coefficient budgétaire ne peut d'ailleurs pas augmenter indéfiniment.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coefficient budgétaire des dépenses de transport et de communications des ménages, en %, est relevé tous les cinq ans de 1975 à 2005. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Coefficients yᵢ : 4,7 ; 4,9 ; 7 ; 8,7 ; 9,1 ; 10 ; 10,3. La droite de régression de y en x, coefficients arrondis au centième, sert à prévoir 2015 puis 2030. Quelles valeurs obtient-on pour ces deux années ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13,02 % puis 16,14 %"
+        },
+        {
+          "id": "b",
+          "text": "13,02 % puis 28,62 %"
+        },
+        {
+          "id": "c",
+          "text": "46,30 % puis 61,90 %"
+        },
+        {
+          "id": "d",
+          "text": "11,98 % puis 15,10 %"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les rangs avancent d'une unité tous les cinq ans : 2015 a le rang 9 et 2030 le rang 12. La droite de régression donne à ces rangs 13,02 % puis 16,14 %. Les autres réponses comptent les rangs 8 et 11, ajoutent un rang par année après 2015, ou prennent un rang par année depuis 1975.",
+      "difficulty": 3
+    }
+  ]
+}

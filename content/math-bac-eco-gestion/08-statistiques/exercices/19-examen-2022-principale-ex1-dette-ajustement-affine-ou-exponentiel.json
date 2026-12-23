@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 1 ⭐⭐⭐ : corrélation, droite de régression, modèle exponentiel et comparaison",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Le coefficient de corrélation linéaire de cette série vaut environ 0,978. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dette augmente d'environ 97,8 % d'une année à la suivante"
+        },
+        {
+          "id": "b",
+          "text": "Les six points du nuage sont exactement sur une même droite"
+        },
+        {
+          "id": "c",
+          "text": "Un ajustement affine est justifié, car r est très proche de 1"
+        },
+        {
+          "id": "d",
+          "text": "La droite de régression a un coefficient directeur égal à 0,978"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "r mesure la qualité de l'alignement des points : 0,978 est très proche de 1, un ajustement affine est donc justifié. r n'est ni un taux de croissance ni le coefficient directeur de la droite, et un alignement exact exigerait r = 1 ou r = −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Par les moindres carrés, avec des résultats arrondis au centième, quelle est la droite D de régression de y en x et quelle dette estime-t-elle pour 2022 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 8,64x + 38,26, soit 107,38 milliards"
+        },
+        {
+          "id": "b",
+          "text": "y = 8,64x + 68,49, soit 137,61 milliards"
+        },
+        {
+          "id": "c",
+          "text": "y = 8,64x + 68,49, soit 128,97 milliards"
+        },
+        {
+          "id": "d",
+          "text": "y = 8,64x + 38,26, soit 98,74 milliards"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = cov(x, y)/V(x) ≈ 8,64 et b = ȳ − a x̄ ≈ 38,26. L'année 2015 a le rang 1, donc 2022 a le rang 8 : y ≈ 8,64 × 8 + 38,26 = 107,38 milliards. Le rang 7 est celui de 2021, et une ordonnée à l'origine égale à ȳ oublie le terme a x̄.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Un ajustement exponentiel de cette série est y = 41,68 e^(0,13x). Selon lui, par quel nombre la dette est-elle environ multipliée d'une année à la suivante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par environ 41,68"
+        },
+        {
+          "id": "b",
+          "text": "Par environ 1,14"
+        },
+        {
+          "id": "c",
+          "text": "Par environ 1,13"
+        },
+        {
+          "id": "d",
+          "text": "Par environ 0,13"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Passer du rang x au rang x + 1 multiplie y par e^(0,13(x + 1))/e^(0,13x) = e^(0,13) ≈ 1,14, soit une hausse d'environ 14 % par an. Le nombre 1,13 remplace e^(0,13) par 1 + 0,13 ; 0,13 est l'exposant ; et 41,68 est la valeur du modèle au rang 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. La droite D de régression de y en x a des coefficients calculés à partir des données et arrondis au centième à la fin. La loi de finances projette une dette de 114,14 milliards en 2022. Entre D et le modèle y = 41,68 e^(0,13x), lequel est le plus pertinent pour cette année, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite : 117,9 dépasse la projection, donc l'exponentiel échoue"
+        },
+        {
+          "id": "b",
+          "text": "La droite : l'exponentiel prévoit 85,0, loin de la projection"
+        },
+        {
+          "id": "c",
+          "text": "L'exponentiel : 117,9 est plus grand que la prévision de D"
+        },
+        {
+          "id": "d",
+          "text": "L'exponentiel : 117,9 est plus près de la projection que D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 2022, de rang 8, l'exponentiel donne 41,68 e^(1,04) ≈ 117,9 milliards, soit environ 3,8 milliards d'écart avec 114,14 ; la droite D s'en écarte davantage. L'exponentiel est donc le plus pertinent, parce que son écart est le plus petit : ni le dépassement ni la grandeur de la valeur ne sont des critères. 85,0 = 41,68 × (1 + 1,04) remplace l'exponentielle par une expression affine.",
+      "difficulty": 3
+    }
+  ]
+}

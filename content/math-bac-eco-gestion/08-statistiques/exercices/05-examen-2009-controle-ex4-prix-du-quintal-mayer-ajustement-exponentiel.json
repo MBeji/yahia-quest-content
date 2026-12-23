@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 4 ⭐⭐⭐ : point moyen, droite de Mayer, ajustement exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. Quelles sont les coordonnées du point moyen G de la série (x, y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(3 ; 72,05)"
+        },
+        {
+          "id": "b",
+          "text": "G(2,5 ; 70,55)",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "c",
+          "text": "G(2,5 ; 72,05)"
+        },
+        {
+          "id": "d",
+          "text": "G(3 ; 70,55)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les six rangs ont pour somme 15, donc x̄ = 15/6 = 2,5 : le rang 0 compte dans l'effectif. La somme des six prix est 432,3, donc ȳ = 432,3/6 = 72,05. Diviser 15 par 5 oublie le rang 0, et 70,55 est la demi-somme des deux prix centraux, c'est-à-dire la médiane.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. La droite de Mayer de ce nuage, construite avec les trois premiers points puis les trois derniers, a pour équation y = 8,7x + 50,3. Quels sont les deux points moyens G₁ et G₂ qui la définissent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G₁(1 ; 59) et G₂(4 ; 85,1)"
+        },
+        {
+          "id": "b",
+          "text": "G₁(1 ; 59) et G₂(4 ; 84,6)"
+        },
+        {
+          "id": "c",
+          "text": "G₁(1,5 ; 59) et G₂(4 ; 84,6)"
+        },
+        {
+          "id": "d",
+          "text": "G₁(1,5 ; 59) et G₂(4 ; 85,1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Premier groupe : x = (0 + 1 + 2)/3 = 1 et y = (52,1 + 58,5 + 66,4)/3 = 59. Second groupe : x = (3 + 4 + 5)/3 = 4 et y = (74,7 + 84,6 + 96)/3 = 85,1. La droite (G₁G₂) a pour coefficient directeur (85,1 − 59)/3 = 8,7 et pour ordonnée à l'origine 59 − 8,7 = 50,3 ✓. L'abscisse 1,5 oublie de compter le rang 0, et 84,6 est le prix central du second groupe, pas sa moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. On ajuste ce nuage par la droite de Mayer d'équation y = 8,7x + 50,3. Quel prix du quintal cet ajustement prévoit-il pour 2009 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "52,2 dinars"
+        },
+        {
+          "id": "b",
+          "text": "93,8 dinars"
+        },
+        {
+          "id": "c",
+          "text": "111,2 dinars"
+        },
+        {
+          "id": "d",
+          "text": "102,5 dinars"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'année 2003 a le rang 0, donc 2009 a le rang 6. La droite donne 8,7 × 6 + 50,3 = 102,5 dinars. Le rang 5 est celui de 2008 et le rang 7 celui de 2010 ; 52,2 = 8,7 × 6 oublie l'ordonnée à l'origine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. On retient l'ajustement f(x) = 52,1 e^(0,12x), où x est le rang de l'année. Quel prix du quintal prévoit-il pour 2010, au dixième de dinar ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "111,2 dinars"
+        },
+        {
+          "id": "b",
+          "text": "120,7 dinars"
+        },
+        {
+          "id": "c",
+          "text": "136,1 dinars"
+        },
+        {
+          "id": "d",
+          "text": "95,9 dinars"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'année 2010 a le rang 2010 − 2003 = 7. On calcule f(7) = 52,1 e^(0,84) ≈ 120,7 dinars. Le rang 8 correspond à 2011 ; 111,2 = 8,7 × 7 + 50,3 emploie la droite de Mayer à la place de f. La valeur 95,9 = 52,1 × 1,84 confond e^(0,84) avec 1 + 0,84.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. En réalité, le quintal a coûté 106,8 dinars en 2009. On compare la droite y = 8,7x + 50,3 à l'ajustement f(x) = 52,1 e^(0,12x). Pour cette année-là, lequel est le plus pertinent, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f, car f(6) ≈ 107 est plus près de 106,8 que la droite"
+        },
+        {
+          "id": "b",
+          "text": "La droite, car f(6) ≈ 107 dépasse le prix réel de 106,8"
+        },
+        {
+          "id": "c",
+          "text": "La droite, car elle passe par le point moyen et f, non"
+        },
+        {
+          "id": "d",
+          "text": "La droite, car f(6) ≈ 89,6 est plus loin de 106,8 qu'elle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'année 2009 a le rang 6. On calcule f(6) = 52,1 e^(0,72) ≈ 107,0, soit environ 0,2 dinar d'écart avec 106,8. La droite de Mayer, au même rang, s'en écarte de plus de 4 dinars : f est nettement plus proche. La valeur 89,6 = 52,1 × (1 + 0,72) remplace l'exponentielle par une expression affine. Ce qui juge une prévision, c'est la taille de l'écart à la valeur observée, qu'il soit par excès ou par défaut.",
+      "difficulty": 3
+    }
+  ]
+}

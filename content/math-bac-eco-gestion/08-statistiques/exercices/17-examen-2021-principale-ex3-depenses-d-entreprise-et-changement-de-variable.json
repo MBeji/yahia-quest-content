@@ -1,0 +1,157 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 3 ⭐⭐⭐ : point moyen, corrélation, changement de variable et estimation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. Le nuage est tracé ci-dessous. Permet-il d'envisager un ajustement affine de y en x ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des huit points (rang de l'année, dépense en milliers de dinars)</title><line x1=\"83.6\" y1=\"30\" x2=\"83.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"115.1\" y1=\"30\" x2=\"115.1\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"178.2\" y1=\"30\" x2=\"178.2\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"209.8\" y1=\"30\" x2=\"209.8\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.9\" y1=\"30\" x2=\"272.9\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"304.4\" y1=\"30\" x2=\"304.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"189.4\" x2=\"336\" y2=\"189.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"162.9\" x2=\"336\" y2=\"162.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.3\" x2=\"336\" y2=\"136.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"109.7\" x2=\"336\" y2=\"109.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"83.1\" x2=\"336\" y2=\"83.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"56.6\" x2=\"336\" y2=\"56.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"83.6\" y1=\"216\" x2=\"83.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"83.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"115.1\" y1=\"216\" x2=\"115.1\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"115.1\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"146.7\" y1=\"216\" x2=\"146.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"146.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"178.2\" y1=\"216\" x2=\"178.2\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"178.2\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"209.8\" y1=\"216\" x2=\"209.8\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"209.8\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"241.3\" y1=\"216\" x2=\"241.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"272.9\" y1=\"216\" x2=\"272.9\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"272.9\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"304.4\" y1=\"216\" x2=\"304.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"304.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"48\" y1=\"189.4\" x2=\"52\" y2=\"189.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"193.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"166.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"48\" y1=\"136.3\" x2=\"52\" y2=\"136.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"140.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"48\" y1=\"109.7\" x2=\"52\" y2=\"109.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"113.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"48\" y1=\"83.1\" x2=\"52\" y2=\"83.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"87.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"56.6\" x2=\"52\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"60.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">7</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang x</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">dépense (milliers)</text><circle cx=\"83.6\" cy=\"56.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"115.1\" cy=\"123.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"146.7\" cy=\"146.9\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"178.2\" cy=\"157.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"209.8\" cy=\"162.9\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"241.3\" cy=\"168.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"272.9\" cy=\"170.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"304.4\" cy=\"173.5\" r=\"3.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : les points descendent tout au long d'une droite"
+        },
+        {
+          "id": "b",
+          "text": "Non : les points suivent une courbe qui s'aplatit"
+        },
+        {
+          "id": "c",
+          "text": "Oui : la dépense diminue d'année en année"
+        },
+        {
+          "id": "d",
+          "text": "Non : une dépense en baisse exclut toute droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dépense chute vite au début puis de moins en moins : les points dessinent une courbe, et aucune droite n'en reste proche d'un bout à l'autre. Une baisse continue ne suffit pas à justifier une droite, et elle ne l'interdit pas non plus : c'est la forme du nuage qui décide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. Sur le nuage ci-dessous, quatre positions sont marquées d'une croix. Laquelle est le point moyen G ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des huit points (rang, dépense) et quatre positions marquées M, N, P, Q</title><line x1=\"83.6\" y1=\"30\" x2=\"83.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"115.1\" y1=\"30\" x2=\"115.1\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"178.2\" y1=\"30\" x2=\"178.2\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"209.8\" y1=\"30\" x2=\"209.8\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.9\" y1=\"30\" x2=\"272.9\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"304.4\" y1=\"30\" x2=\"304.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"189.4\" x2=\"336\" y2=\"189.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"162.9\" x2=\"336\" y2=\"162.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.3\" x2=\"336\" y2=\"136.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"109.7\" x2=\"336\" y2=\"109.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"83.1\" x2=\"336\" y2=\"83.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"56.6\" x2=\"336\" y2=\"56.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"83.6\" y1=\"216\" x2=\"83.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"83.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"115.1\" y1=\"216\" x2=\"115.1\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"115.1\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"146.7\" y1=\"216\" x2=\"146.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"146.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"178.2\" y1=\"216\" x2=\"178.2\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"178.2\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"209.8\" y1=\"216\" x2=\"209.8\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"209.8\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"241.3\" y1=\"216\" x2=\"241.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"272.9\" y1=\"216\" x2=\"272.9\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"272.9\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"304.4\" y1=\"216\" x2=\"304.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"304.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"48\" y1=\"189.4\" x2=\"52\" y2=\"189.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"193.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"166.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"48\" y1=\"136.3\" x2=\"52\" y2=\"136.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"140.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"48\" y1=\"109.7\" x2=\"52\" y2=\"109.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"113.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"48\" y1=\"83.1\" x2=\"52\" y2=\"83.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"87.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"56.6\" x2=\"52\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"60.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">7</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang x</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">dépense (milliers)</text><circle cx=\"83.6\" cy=\"56.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"115.1\" cy=\"123.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"146.7\" cy=\"146.9\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"178.2\" cy=\"157.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"209.8\" cy=\"162.9\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"241.3\" cy=\"168.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"272.9\" cy=\"170.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"304.4\" cy=\"173.5\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M190.0 140.9 L198.0 148.9 M190.0 148.9 L198.0 140.9\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"181.0\" y=\"144.9\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">M</text><path d=\"M210.3 140.9 L218.3 148.9 M210.3 148.9 L218.3 140.9\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"227.3\" y=\"147.9\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">N</text><path d=\"M190.0 111.0 L198.0 119.0 M190.0 119.0 L198.0 111.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"182.0\" y=\"109.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><path d=\"M210.3 111.0 L218.3 119.0 M210.3 119.0 L218.3 111.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"226.3\" y=\"109.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La croix P"
+        },
+        {
+          "id": "b",
+          "text": "La croix Q"
+        },
+        {
+          "id": "c",
+          "text": "La croix N"
+        },
+        {
+          "id": "d",
+          "text": "La croix M"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x̄ = 36/8 = 4,5 et ȳ = 21,4/8 = 2,675. Les autres positions prennent pour abscisse 36/7, soit une division par le mauvais effectif, ou pour ordonnée 3,8, qui est la demi-somme de la plus grande et de la plus petite dépense et non la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. On donne V(X) = 5,25 ; V(Y) ≈ 1,912 ; cov(X, Y) = −2,65. Quel est le coefficient de corrélation linéaire r₁ de (X, Y), à 10⁻³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r₁ ≈ −0,836"
+        },
+        {
+          "id": "b",
+          "text": "r₁ ≈ −0,264",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "c",
+          "text": "r₁ ≈ 0,836"
+        },
+        {
+          "id": "d",
+          "text": "r₁ ≈ −0,505"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "r₁ = cov(X, Y)/√(V(X) × V(Y)) = −2,65/√(5,25 × 1,912) ≈ −0,836, de même signe que la covariance. La valeur −0,505 est cov/V(X), le coefficient directeur de la droite de régression ; −0,264 divise par le produit des variances.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. On pose T = 5/X. Quelles valeurs de T, à 10⁻³, inscrit-on pour les années de rangs 3 et 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,600 et 1,600"
+        },
+        {
+          "id": "b",
+          "text": "15 et 40"
+        },
+        {
+          "id": "c",
+          "text": "1,667 et 0,625"
+        },
+        {
+          "id": "d",
+          "text": "1,666 et 0,625",
+          "misconceptionTag": "math.num.arrondi-par-troncature"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "T = 5/X donne 5/3 ≈ 1,667 et 5/8 = 0,625. Les valeurs 0,600 et 1,600 calculent X/5, les valeurs 15 et 40 multiplient 5 par X, et 1,666 coupe l'écriture décimale de 5/3 au lieu de l'arrondir.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. On pose T = 5/X. On donne t̄ ≈ 1,699 ; V(T) ≈ 1,888 ; V(Y) ≈ 1,912 ; cov(T, Y) ≈ 1,900. Les résultats sont donnés à 10⁻³. Quels sont le coefficient r₂ de corrélation de (T, Y) et la droite de régression de Y en T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r₂ ≈ 1,000 et y = 1,006t + 2,675"
+        },
+        {
+          "id": "b",
+          "text": "r₂ ≈ 0,526 et y = 1,006t + 2,675"
+        },
+        {
+          "id": "c",
+          "text": "r₂ ≈ 0,526 et y = 1,006t + 0,966",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "d",
+          "text": "r₂ ≈ 1,000 et y = 1,006t + 0,966"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "r₂ = cov(T, Y)/√(V(T) × V(Y)) est égal à 1,000 à 10⁻³ près : après changement de variable, les points sont pratiquement alignés. La droite a pour coefficient directeur cov(T, Y)/V(T) ≈ 1,006 et pour ordonnée à l'origine ȳ − a t̄ ≈ 0,966. La valeur 0,526 divise par le produit des variances ; 2,675 garde la moyenne de Y sans retrancher a t̄.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les dépenses d'une entreprise, en milliers de dinars, sont relevées de 2012 à 2019. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Dépenses yᵢ : 6 ; 3,5 ; 2,6 ; 2,2 ; 2 ; 1,8 ; 1,7 ; 1,6. On pose T = 5/X. On donne t̄ ≈ 1,699 ; V(T) ≈ 1,888 ; V(Y) ≈ 1,912 ; cov(T, Y) ≈ 1,900. Les résultats sont donnés à 10⁻³. En utilisant la droite de régression de Y en T, quelle dépense, en milliers de dinars, estime-t-on pour 2022 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 12,03 milliers"
+        },
+        {
+          "id": "b",
+          "text": "Environ 1,42 millier"
+        },
+        {
+          "id": "c",
+          "text": "Environ 1,47 millier"
+        },
+        {
+          "id": "d",
+          "text": "Environ 1,06 millier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'année 2012 a le rang 1, donc 2022 a le rang 11 et t = 5/11. La droite de régression de Y en T donne pour ce t environ 1,42. Le rang 10 est celui de 2021 ; 1,06 prend t = 1/11 ; et 12,03 remplace t par le rang 11 sans changer de variable.",
+      "difficulty": 3
+    }
+  ]
+}

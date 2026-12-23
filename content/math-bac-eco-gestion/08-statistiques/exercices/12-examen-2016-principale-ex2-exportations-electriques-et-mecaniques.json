@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 2 ⭐⭐⭐ : point moyen, ajustement affine et estimation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Les exportations tunisiennes de produits électriques et mécaniques, en milliards de dinars, sont relevées de 2008 à 2014 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Montants yᵢ : 6,2 ; 6 ; 8,1 ; 9,3 ; 9,7 ; 10,4 ; 11,6. Quelles sont les coordonnées du point moyen G, au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(4 ; 8,76)"
+        },
+        {
+          "id": "b",
+          "text": "G(3,5 ; 8,76)"
+        },
+        {
+          "id": "c",
+          "text": "G(4 ; 9,30)",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "G(3,5 ; 9,30)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x̄ = 28/7 = 4 et ȳ = 61,3/7 ≈ 8,76. La valeur 9,30 est le montant central de la série rangée, c'est-à-dire la médiane ; 3,5 est la moitié du nombre d'années, pas la moyenne des rangs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les exportations tunisiennes de produits électriques et mécaniques, en milliards de dinars, sont relevées de 2008 à 2014 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Montants yᵢ : 6,2 ; 6 ; 8,1 ; 9,3 ; 9,7 ; 10,4 ; 11,6. Le nuage ci-dessous représente la série. Quel constat justifie que l'on envisage un ajustement affine ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des sept points (rang de l'année, exportations en milliards de dinars)</title><line x1=\"87.5\" y1=\"30\" x2=\"87.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"123.0\" y1=\"30\" x2=\"123.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"158.5\" y1=\"30\" x2=\"158.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"30\" x2=\"194.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"229.5\" y1=\"30\" x2=\"229.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"300.5\" y1=\"30\" x2=\"300.5\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"216.0\" x2=\"336\" y2=\"216.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"174.7\" x2=\"336\" y2=\"174.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"133.3\" x2=\"336\" y2=\"133.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"92.0\" x2=\"336\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"50.7\" x2=\"336\" y2=\"50.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"87.5\" y1=\"216\" x2=\"87.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"87.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"123.0\" y1=\"216\" x2=\"123.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"158.5\" y1=\"216\" x2=\"158.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"158.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"194.0\" y1=\"216\" x2=\"194.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"194.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"229.5\" y1=\"216\" x2=\"229.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"229.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"265.0\" y1=\"216\" x2=\"265.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"300.5\" y1=\"216\" x2=\"300.5\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.5\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"48\" y1=\"216.0\" x2=\"52\" y2=\"216.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"220.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"48\" y1=\"174.7\" x2=\"52\" y2=\"174.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"178.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"133.3\" x2=\"52\" y2=\"133.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"137.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"48\" y1=\"92.0\" x2=\"52\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"96.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">10</text><line x1=\"48\" y1=\"50.7\" x2=\"52\" y2=\"50.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"54.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">12</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang x</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">exportations (milliards)</text><circle cx=\"87.5\" cy=\"170.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"123.0\" cy=\"174.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"158.5\" cy=\"131.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"194.0\" cy=\"106.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"229.5\" cy=\"98.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"265.0\" cy=\"83.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"300.5\" cy=\"58.9\" r=\"3.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points sont tous exactement sur une même droite"
+        },
+        {
+          "id": "b",
+          "text": "Les montants augmentent d'une année à la suivante, sans exception"
+        },
+        {
+          "id": "c",
+          "text": "Les points restent voisins d'une même droite montante"
+        },
+        {
+          "id": "d",
+          "text": "Le montant de 2014 dépasse nettement celui de 2008"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ce qui justifie un ajustement affine est la forme allongée du nuage : les points restent proches d'une droite, sans y être tous. Comparer seulement la première et la dernière année ne dit rien de la forme. Et les montants n'augmentent pas sans exception : 2009 est un peu au-dessous de 2008.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les exportations tunisiennes de produits électriques et mécaniques, en milliards de dinars, sont relevées de 2008 à 2014 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Montants yᵢ : 6,2 ; 6 ; 8,1 ; 9,3 ; 9,7 ; 10,4 ; 11,6. On utilise la droite de régression tirée de ces données pour estimer les exportations de 2017. De quelle nature est cette estimation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une interpolation, car 2017 suit de près les années relevées"
+        },
+        {
+          "id": "b",
+          "text": "Une extrapolation, qui suppose que la tendance se maintient"
+        },
+        {
+          "id": "c",
+          "text": "Une interpolation, car la droite est calculée sur les données"
+        },
+        {
+          "id": "d",
+          "text": "Une extrapolation, sûre puisque la droite ajuste bien"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les données vont de 2008 à 2014 : 2017 est en dehors de cet intervalle, l'estimation est donc une extrapolation. Elle vaut tant que la tendance observée dure. Un bon ajustement sur le passé ne rend pas la prévision exacte, et la proximité de 2017 n'en fait pas une interpolation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les exportations tunisiennes de produits électriques et mécaniques, en milliards de dinars, sont relevées de 2008 à 2014 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Montants yᵢ : 6,2 ; 6 ; 8,1 ; 9,3 ; 9,7 ; 10,4 ; 11,6. Par la méthode des moindres carrés, avec les résultats arrondis au centième, quelle est la droite de régression de y en x et quelle estimation donne-t-elle pour 2017 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 0,95x + 4,96, soit 13,51 milliards"
+        },
+        {
+          "id": "b",
+          "text": "y = 0,95x + 8,76, soit 18,26 milliards"
+        },
+        {
+          "id": "c",
+          "text": "y = 0,95x + 8,76, soit 17,31 milliards"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,95x + 4,96, soit 14,46 milliards"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a = cov(x, y)/V(x) = 3,8/4 = 0,95 et b = ȳ − a x̄ ≈ 4,96. L'année 2008 ayant le rang 1, 2017 a le rang 10 : y ≈ 0,95 × 10 + 4,96 = 14,46 milliards de dinars. Le rang 9 est celui de 2016, et une ordonnée à l'origine égale à ȳ oublie le terme a x̄.",
+      "difficulty": 3
+    }
+  ]
+}

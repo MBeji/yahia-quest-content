@@ -1,0 +1,157 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 3 ⭐⭐⭐ : moyennes et écart type, changement de variable, corrélation et modèle exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. Quelles sont, au centième, les valeurs de ȳ et de l'écart type σ(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ȳ ≈ 11,22 et σ(x) ≈ 2,92",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "b",
+          "text": "ȳ ≈ 11,22 et σ(x) ≈ 1,71"
+        },
+        {
+          "id": "c",
+          "text": "ȳ ≈ 10,70 et σ(x) ≈ 1,71",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "ȳ ≈ 10,70 et σ(x) ≈ 2,92"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ȳ = 67,3/6 ≈ 11,22. Pour les rangs, x̄ = 3,5 et V(x) = 91/6 − 3,5² = 35/12 ≈ 2,92, d'où σ(x) = √V(x) ≈ 1,71. La valeur 2,92 est la variance, et 10,70 est la demi-somme des deux pourcentages centraux, c'est-à-dire la médiane.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour une série (x, z), la droite de régression de z en x obtenue par les moindres carrés a pour équation z = α x + β, avec σ(x) l'écart type de x et cov(x, z) la covariance. Quelles expressions donnent α et β ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = cov(x, z)/σ(x)² et β = x̄ − α z̄"
+        },
+        {
+          "id": "b",
+          "text": "α = cov(x, z)/σ(x) et β = x̄ − α z̄"
+        },
+        {
+          "id": "c",
+          "text": "α = cov(x, z)/σ(x) et β = z̄ − α x̄",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "d",
+          "text": "α = cov(x, z)/σ(x)² et β = z̄ − α x̄"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le coefficient directeur est la covariance divisée par la variance de x, c'est-à-dire par σ(x)². La droite passe par le point moyen (x̄ ; z̄), donc z̄ = α x̄ + β, soit β = z̄ − α x̄. Diviser par σ(x) confond l'écart type et la variance, et x̄ − α z̄ échange les rôles des deux variables.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. En posant z = ln y, on obtient la droite de régression z = 0,18x + 1,76. Sous la forme y = a e^(bx), quelles sont les valeurs de a et b, au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a ≈ 1,76 et b ≈ 1,20"
+        },
+        {
+          "id": "b",
+          "text": "a ≈ 5,81 et b ≈ 1,20"
+        },
+        {
+          "id": "c",
+          "text": "a ≈ 5,81 et b ≈ 0,18"
+        },
+        {
+          "id": "d",
+          "text": "a ≈ 1,20 et b ≈ 1,76"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De ln y = 0,18x + 1,76 on tire y = e^(1,76) × e^(0,18x). Donc a = e^(1,76) ≈ 5,81 et b = 0,18. Le nombre 1,20 est e^(0,18) : c'est le facteur annuel, pas l'exposant. Et 1,76 est ln a, pas a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. On pose z = ln y, arrondi au centième, et on complète le tableau (les valeurs 2,26 pour x = 3 et 2,80 pour x = 6 y figurent déjà). Quelles sont z̄ et cov(x, z), au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z̄ ≈ 2,37 et cov(x, z) ≈ 0,51"
+        },
+        {
+          "id": "b",
+          "text": "z̄ ≈ 2,42 et cov(x, z) ≈ 0,36"
+        },
+        {
+          "id": "c",
+          "text": "z̄ ≈ 2,37 et cov(x, z) ≈ 8,82"
+        },
+        {
+          "id": "d",
+          "text": "z̄ ≈ 2,42 et cov(x, z) ≈ 8,82"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les six valeurs de z sont 1,97 ; 2,07 ; 2,26 ; 2,47 ; 2,67 ; 2,80. Leur moyenne est z̄ ≈ 2,37. La covariance est la moyenne des produits moins le produit des moyennes : (Σxᵢzᵢ)/6 − x̄ z̄ ≈ 0,51. La valeur 8,82 s'arrête à la moyenne des produits ; 2,42 est ln ȳ, qui n'est pas la moyenne des logarithmes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. On pose z = ln y : zᵢ = 1,97 ; 2,07 ; 2,26 ; 2,47 ; 2,67 ; 2,80. Quelles valeurs de σ(z) et de r(x, z) trouve-t-on, et l'ajustement affine de z en x est-il justifié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "σ(z) ≈ 0,09 et r ≈ 0,996 : oui"
+        },
+        {
+          "id": "b",
+          "text": "σ(z) ≈ 0,30 et r ≈ 0,996 : oui"
+        },
+        {
+          "id": "c",
+          "text": "σ(z) ≈ 0,09 et r ≈ 0,583 : non"
+        },
+        {
+          "id": "d",
+          "text": "σ(z) ≈ 0,30 et r ≈ 0,583 : non"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "σ(z) est la racine carrée de V(z) ≈ 0,091, soit environ 0,30. Le coefficient de corrélation est r = cov(x, z)/(σ(x) σ(z)) ≈ 0,996 : il est très proche de 1, ce qui justifie l'ajustement affine de z en x. La valeur 0,09 est la variance de z ; 0,583 s'obtient en divisant par V(x) au lieu de σ(x).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. On ajuste z = ln y par la droite z = 0,18x + 1,76. Quel pourcentage de familles équipées cet ajustement prévoit-il pour 2015 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 3,74 %"
+        },
+        {
+          "id": "b",
+          "text": "Environ 35,2 %"
+        },
+        {
+          "id": "c",
+          "text": "Environ 13,1 %"
+        },
+        {
+          "id": "d",
+          "text": "Environ 42,1 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'année 2005 a le rang 1, donc 2015 a le rang 11. On obtient z = 0,18 × 11 + 1,76 = 3,74, puis y = e^(3,74) ≈ 42,1 %. S'arrêter à 3,74 donne z, et non y ; le rang 10 est celui de 2014 ; et e^(1,98) + e^(1,76) transforme à tort l'exponentielle d'une somme en somme d'exponentielles.",
+      "difficulty": 3
+    }
+  ]
+}

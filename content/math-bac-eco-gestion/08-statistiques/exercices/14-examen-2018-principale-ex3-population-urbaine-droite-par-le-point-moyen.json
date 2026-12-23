@@ -1,0 +1,108 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 3 ⭐⭐ : nuage de points, point moyen, droite d'ajustement et estimation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "La population tunisienne des milieux urbains, en millions, est relevée tous les dix ans de 1964 à 2014 (source INS). Rangs Xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Effectifs Yᵢ : 1,8 ; 2,7 ; 3,6 ; 5,4 ; 6,4 ; 7,4. Le nuage est tracé ci-dessous. Un élève refuse tout ajustement affine, car les hausses d'une décennie à l'autre ne sont pas toutes égales. Que lui répondre ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des six points (rang de la décennie, population urbaine en millions)</title><line x1=\"92.6\" y1=\"30\" x2=\"92.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"133.1\" y1=\"30\" x2=\"133.1\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"173.7\" y1=\"30\" x2=\"173.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"214.3\" y1=\"30\" x2=\"214.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"254.9\" y1=\"30\" x2=\"254.9\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295.4\" y1=\"30\" x2=\"295.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"336.0\" y1=\"30\" x2=\"336.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"195.3\" x2=\"336\" y2=\"195.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"174.7\" x2=\"336\" y2=\"174.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"154.0\" x2=\"336\" y2=\"154.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"133.3\" x2=\"336\" y2=\"133.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"112.7\" x2=\"336\" y2=\"112.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"92.0\" x2=\"336\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"71.3\" x2=\"336\" y2=\"71.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"50.7\" x2=\"336\" y2=\"50.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"92.6\" y1=\"216\" x2=\"92.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"92.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"133.1\" y1=\"216\" x2=\"133.1\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"133.1\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"173.7\" y1=\"216\" x2=\"173.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"173.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"214.3\" y1=\"216\" x2=\"214.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"214.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"254.9\" y1=\"216\" x2=\"254.9\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"254.9\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"295.4\" y1=\"216\" x2=\"295.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"295.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"336.0\" y1=\"216\" x2=\"336.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"336.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"48\" y1=\"195.3\" x2=\"52\" y2=\"195.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"199.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"48\" y1=\"174.7\" x2=\"52\" y2=\"174.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"178.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"48\" y1=\"154.0\" x2=\"52\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"158.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"48\" y1=\"133.3\" x2=\"52\" y2=\"133.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"137.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"48\" y1=\"112.7\" x2=\"52\" y2=\"112.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"116.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"48\" y1=\"92.0\" x2=\"52\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"96.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"71.3\" x2=\"52\" y2=\"71.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"75.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"48\" y1=\"50.7\" x2=\"52\" y2=\"50.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"54.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">9</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang X</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">population (millions)</text><circle cx=\"92.6\" cy=\"178.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"133.1\" cy=\"160.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"173.7\" cy=\"141.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"214.3\" cy=\"104.4\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"254.9\" cy=\"83.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"295.4\" cy=\"63.1\" r=\"3.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a raison : il faudrait des hausses toutes identiques"
+        },
+        {
+          "id": "b",
+          "text": "Il a tort : le nuage reste allongé le long d'une droite"
+        },
+        {
+          "id": "c",
+          "text": "Il a tort : une population qui croît suit toujours une droite"
+        },
+        {
+          "id": "d",
+          "text": "Il a raison : une hausse de 1,8 impose une courbe au nuage"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Des hausses toutes égales donneraient des points exactement alignés. Pour envisager un ajustement affine, il suffit que les points restent voisins d'une droite, ce que montre le nuage : les hausses valent 0,9 ; 0,9 ; 1,8 ; 1 ; 1. Une hausse isolée plus forte ne change pas l'allure d'ensemble, et la croissance seule ne prouverait rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La population tunisienne des milieux urbains, en millions, est relevée tous les dix ans de 1964 à 2014 (source INS). Rangs Xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Effectifs Yᵢ : 1,8 ; 2,7 ; 3,6 ; 5,4 ; 6,4 ; 7,4. Quelles sont les coordonnées du point moyen G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(3,5 ; 4,50)",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "b",
+          "text": "G(3 ; 4,50)"
+        },
+        {
+          "id": "c",
+          "text": "G(3 ; 4,55)"
+        },
+        {
+          "id": "d",
+          "text": "G(3,5 ; 4,55)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X̄ = 21/6 = 3,5 et Ȳ = 27,3/6 = 4,55. L'abscisse 3 divise la somme des rangs par 7, et 4,50 est la demi-somme des deux effectifs centraux, c'est-à-dire la médiane.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La population tunisienne des milieux urbains, en millions, est relevée tous les dix ans de 1964 à 2014 (source INS). Rangs Xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Effectifs Yᵢ : 1,8 ; 2,7 ; 3,6 ; 5,4 ; 6,4 ; 7,4. La droite (GP) passe par le point moyen G du nuage et par le point P(5 ; 6,4) ; son équation est calculée avec des valeurs exactes, les deux coefficients n'étant arrondis au centième qu'à la fin. Quelle est l'équation de (GP) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 1,23x + 0,23"
+        },
+        {
+          "id": "b",
+          "text": "y = 0,81x + 4,55"
+        },
+        {
+          "id": "c",
+          "text": "y = 1,23x + 4,55"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,81x + 1,71",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient directeur est le quotient de l'écart des ordonnées de P et G par l'écart de leurs abscisses, soit environ 1,23. L'ordonnée à l'origine s'obtient avec P : b = 6,4 − 5a ≈ 0,23. La valeur 0,81 est le quotient inverse, et 4,55 est une ordonnée du point moyen, pas l'ordonnée à l'origine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La population tunisienne des milieux urbains, en millions, est relevée tous les dix ans de 1964 à 2014 (source INS). Rangs Xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Effectifs Yᵢ : 1,8 ; 2,7 ; 3,6 ; 5,4 ; 6,4 ; 7,4. La droite (GP) passe par le point moyen G du nuage et par le point P(5 ; 6,4) ; son équation est calculée avec des valeurs exactes, les deux coefficients n'étant arrondis au centième qu'à la fin. Quelle population urbaine cette droite estime-t-elle pour 2034 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 8,9 millions"
+        },
+        {
+          "id": "b",
+          "text": "Environ 11,3 millions"
+        },
+        {
+          "id": "c",
+          "text": "Environ 10,1 millions"
+        },
+        {
+          "id": "d",
+          "text": "Environ 14,4 millions"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un rang représente dix ans et 2014 a le rang 6, donc 2034 a le rang 8. La droite (GP) donne à ce rang environ 10,1 millions. Le rang 7 est celui de 2024 et le rang 9 celui de 2044 ; 14,4 vient d'une ordonnée à l'origine prise égale à l'ordonnée de G.",
+      "difficulty": 2
+    }
+  ]
+}
