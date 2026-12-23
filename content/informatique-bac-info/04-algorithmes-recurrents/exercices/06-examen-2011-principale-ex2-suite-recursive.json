@@ -1,0 +1,120 @@
+{
+  "title": "🏛️ Bac 2011 principale · Exercice 2 ⭐⭐ : Une suite en récursif",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nOn écrit une fonction récursive Terme (n). Quels cas particuliers faut-il prévoir pour qu'elle s'arrête et soit juste pour tout n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seulement : si n = 0, Terme ← 0"
+        },
+        {
+          "id": "b",
+          "text": "Seulement : si n = 1, Terme ← −9"
+        },
+        {
+          "id": "c",
+          "text": "Si n = 0, Terme ← 0 ; si n = 1, Terme ← −9"
+        },
+        {
+          "id": "d",
+          "text": "Si n = 0, Terme ← −9 ; si n = 1, Terme ← 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le cas général utilise les deux termes précédents, il faut donc deux cas d'arrêt : U₀ = 0 et U₁ = −9 ✓. Avec le seul cas n = 0, l'appel pour n = 1 lance Terme (−1) et ne s'arrête pas. Avec le seul cas n = 1, l'appel pour n = 2 lance Terme (0), qui descend sans fin. Échanger les deux valeurs donne une autre suite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nDans la fonction récursive Terme (n), quelle instruction traduit le cas général ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Terme ← 6 × Terme (n − 2) − 9 × Terme (n − 1)"
+        },
+        {
+          "id": "b",
+          "text": "Terme ← 6 × Terme (n − 1) − 9 × Terme (n − 2)"
+        },
+        {
+          "id": "c",
+          "text": "Terme ← 6 × Terme (n − 1) − 9 × Terme (n − 1)"
+        },
+        {
+          "id": "d",
+          "text": "Terme ← 6 × (n − 1) − 9 × (n − 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le coefficient 6 multiplie le terme précédent et le coefficient 9 celui d'avant ✓. Avec les rangs échangés, U₂ vaudrait 81 au lieu de −54. Avec deux fois le rang n − 1, U₂ vaudrait 27. Sans appel de la fonction, on calcule avec les rangs et non avec les termes : U₂ vaudrait 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nLa fonction récursive Terme (n), écrite d'après cette définition avec ses cas d'arrêt, retourne Uₙ.\nQue retourne Terme (3) ?",
+      "answerKey": {
+        "value": -243
+      },
+      "explanation": "U₂ = 6 × (−9) − 9 × 0 = −54. Puis U₃ = 6 × (−54) − 9 × (−9) = −324 + 81 = −243 ✓. L'erreur typique est un signe perdu : −324 − 81 = −405.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nLa fonction récursive Terme (n), écrite d'après cette définition avec ses cas d'arrêt, retourne Uₙ.\nQuelles affirmations sur cette fonction sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est récurrente d'ordre 2"
+        },
+        {
+          "id": "b",
+          "text": "Elle est d'ordre 1, car elle ne rappelle qu'une seule fonction"
+        },
+        {
+          "id": "c",
+          "text": "Pour n ≥ 2, une exécution lance elle-même deux appels"
+        },
+        {
+          "id": "d",
+          "text": "Elle est d'ordre n, car les appels s'emboîtent sur n niveaux"
+        },
+        {
+          "id": "e",
+          "text": "Elle n'a pas besoin d'un tableau pour ranger les termes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le résultat pour n dépend des résultats pour n − 1 et pour n − 2 : l'ordre est 2 ✓. Le cas général demande ces deux résultats par deux appels ✓. Les termes passent par les retours des appels : aucun tableau n'est nécessaire ✓. L'ordre compte les résultats précédents nécessaires, ni les noms de fonctions ni la profondeur des appels.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nLa fonction récursive Terme (n), écrite d'après cette définition avec ses cas d'arrêt, retourne Uₙ.\nPour n ≥ 2, Terme (n) appelle la fonction une fois pour chaque terme dont sa formule a besoin. Les termes donnés par la définition sont retournés sans appel. On appelle Terme (5). En comptant tous les appels déclenchés, combien de fois la fonction est-elle exécutée avec n = 2 ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Terme (5) appelle Terme (4) et Terme (3). Terme (4) appelle Terme (3) et Terme (2). Chacune des deux exécutions de Terme (3) appelle Terme (2) une fois. On obtient 1 + 2 = 3 exécutions avec n = 2 ✓. L'erreur typique est de croire que chaque terme n'est calculé qu'une fois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nLes termes sont négatifs à partir de U₁ et grandissent vite en valeur absolue. Un Integer va de −32768 à 32767. Quel est le plus grand rang n pour lequel Uₙ tient dans un Integer ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Les termes sont 0, −9, −54, −243, −972, −3645, −13122, puis U₇ = −45927. Comme −45927 < −32768, le dernier rang possible est 6 ✓. L'erreur typique est de ne regarder que la borne positive.",
+      "difficulty": 3
+    }
+  ]
+}
