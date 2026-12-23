@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 4 ⭐⭐⭐ : lecture graphique, bijection et courbe de la réciproque, aire entre deux courbes symétriques",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "La courbe (C) ci-dessous représente une fonction f dérivable sur ℝ. Elle admet la droite y = 1/4 pour asymptote en −∞, une branche parabolique de direction l'axe des ordonnées en +∞ et une seule tangente horizontale, à l'origine. Elle coupe la droite y = x en O et au point d'abscisse α. Par lecture de la figure, que valent f(0) et f′(0) ?\n<svg viewBox=\"0 0 340 250\"><title>Courbe d'une fonction f avec la droite y = 1/4 asymptote à gauche, une tangente horizontale à l'origine, et la droite y = x coupée au point d'abscisse α</title><line x1=\"8\" y1=\"168.7\" x2=\"334\" y2=\"168.7\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"334,168.7 327,165.2 327,172.2\" fill=\"#0f172a\"/><line x1=\"181.8\" y1=\"244\" x2=\"181.8\" y2=\"6\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"181.8,6 178.3,13 185.3,13\" fill=\"#0f172a\"/><line x1=\"63.4\" y1=\"165.7\" x2=\"63.4\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"63.4\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"122.6\" y1=\"165.7\" x2=\"122.6\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"122.6\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"241.1\" y1=\"165.7\" x2=\"241.1\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.1\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"300.3\" y1=\"165.7\" x2=\"300.3\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.3\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"178.8\" y1=\"101.5\" x2=\"184.8\" y2=\"101.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"105.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"178.8\" y1=\"34.2\" x2=\"184.8\" y2=\"34.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"38.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"249.6\" y1=\"168.7\" x2=\"249.6\" y2=\"91.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"27.8\" y1=\"151.9\" x2=\"300.3\" y2=\"151.9\" stroke=\"#b45309\" stroke-width=\"1.6\"/><line x1=\"122.6\" y1=\"236.0\" x2=\"300.3\" y2=\"34.2\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"27.8,154.3 29.3,154.4 30.8,154.4 32.3,154.5 33.8,154.6 35.3,154.6 36.8,154.7 38.3,154.8 39.8,154.8 41.2,154.9 42.7,155.0 44.2,155.0 45.7,155.1 47.2,155.2 48.7,155.3 50.2,155.4 51.7,155.4 53.1,155.5 54.6,155.6 56.1,155.7 57.6,155.8 59.1,155.9 60.6,156.0 62.1,156.1 63.6,156.2 65.1,156.3 66.5,156.4 68.0,156.5 69.5,156.6 71.0,156.7 72.5,156.8 74.0,156.9 75.5,157.0 77.0,157.1 78.4,157.3 79.9,157.4 81.4,157.5 82.9,157.6 84.4,157.8 85.9,157.9 87.4,158.0 88.9,158.2 90.3,158.3 91.8,158.5 93.3,158.6 94.8,158.8 96.3,158.9 97.8,159.1 99.3,159.2 100.8,159.4 102.3,159.5 103.7,159.7 105.2,159.9 106.7,160.0 108.2,160.2 109.7,160.4 111.2,160.6 112.7,160.7 114.2,160.9 115.6,161.1 117.1,161.3 118.6,161.5 120.1,161.7 121.6,161.9 123.1,162.1 124.6,162.3 126.1,162.5 127.6,162.7 129.0,162.9 130.5,163.1 132.0,163.3 133.5,163.5 135.0,163.7 136.5,163.9 138.0,164.1 139.5,164.3 140.9,164.5 142.4,164.8 143.9,165.0 145.4,165.2 146.9,165.4 148.4,165.6 149.9,165.8 151.4,166.0 152.9,166.2 154.3,166.4 155.8,166.6 157.3,166.8 158.8,167.0 160.3,167.2 161.8,167.3 163.3,167.5 164.8,167.7 166.2,167.8 167.7,168.0 169.2,168.1 170.7,168.2 172.2,168.3 173.7,168.4 175.2,168.5 176.7,168.6 178.2,168.7 179.6,168.7 181.1,168.7 182.6,168.7 184.1,168.7 185.6,168.7 187.1,168.6 188.6,168.5 190.1,168.4 191.5,168.2 193.0,168.0 194.5,167.8 196.0,167.5 197.5,167.2 199.0,166.8 200.5,166.4 202.0,166.0 203.5,165.5 204.9,164.9 206.4,164.3 207.9,163.6 209.4,162.8 210.9,162.0 212.4,161.1 213.9,160.1 215.4,159.0 216.8,157.8 218.3,156.5 219.8,155.1 221.3,153.6 222.8,152.0 224.3,150.3 225.8,148.4 227.3,146.4 228.7,144.2 230.2,141.9 231.7,139.4 233.2,136.7 234.7,133.8 236.2,130.7 237.7,127.4 239.2,123.9 240.7,120.2 242.1,116.2 243.6,111.9 245.1,107.4 246.6,102.5 248.1,97.3 249.6,91.8 251.1,86.0 252.6,79.8 254.0,73.2 255.5,66.1 257.0,58.7 258.5,50.7 260.0,42.3 261.5,33.4 263.0,23.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"159.8\" y1=\"168.7\" x2=\"203.8\" y2=\"168.7\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"203.8,168.7 197.8,165.7 197.8,171.7\" fill=\"#b45309\"/><polygon points=\"159.8,168.7 165.8,165.7 165.8,171.7\" fill=\"#b45309\"/><text x=\"288.5\" y=\"143.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = 1/4</text><text x=\"297.3\" y=\"57.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = x</text><text x=\"250.0\" y=\"27.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(C)</text><text x=\"258.8\" y=\"188.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0) = 0 et f′(0) = 1"
+        },
+        {
+          "id": "b",
+          "text": "f(0) = 1/4 et f′(0) = 0"
+        },
+        {
+          "id": "c",
+          "text": "f(0) = 1/4 et f′(0) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f(0) = 0 et f′(0) = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe passe par l'origine, donc f(0) = 0. La tangente y est horizontale, donc f′(0) = 0 ✓. La pente 1 est celle de la droite y = x, et 1/4 l'ordonnée de l'asymptote.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe (C) ci-dessous représente une fonction f dérivable sur ℝ. Elle admet la droite y = 1/4 pour asymptote en −∞, une branche parabolique de direction l'axe des ordonnées en +∞ et une seule tangente horizontale, à l'origine. Elle coupe la droite y = x en O et au point d'abscisse α. Quelles sont les valeurs de lim f en −∞, de lim f en +∞ et de lim f(x)/x en +∞ ?\n<svg viewBox=\"0 0 340 250\"><title>Courbe d'une fonction f avec la droite y = 1/4 asymptote à gauche, une tangente horizontale à l'origine, et la droite y = x coupée au point d'abscisse α</title><line x1=\"8\" y1=\"168.7\" x2=\"334\" y2=\"168.7\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"334,168.7 327,165.2 327,172.2\" fill=\"#0f172a\"/><line x1=\"181.8\" y1=\"244\" x2=\"181.8\" y2=\"6\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"181.8,6 178.3,13 185.3,13\" fill=\"#0f172a\"/><line x1=\"63.4\" y1=\"165.7\" x2=\"63.4\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"63.4\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"122.6\" y1=\"165.7\" x2=\"122.6\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"122.6\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"241.1\" y1=\"165.7\" x2=\"241.1\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.1\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"300.3\" y1=\"165.7\" x2=\"300.3\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.3\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"178.8\" y1=\"101.5\" x2=\"184.8\" y2=\"101.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"105.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"178.8\" y1=\"34.2\" x2=\"184.8\" y2=\"34.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"38.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"249.6\" y1=\"168.7\" x2=\"249.6\" y2=\"91.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"27.8\" y1=\"151.9\" x2=\"300.3\" y2=\"151.9\" stroke=\"#b45309\" stroke-width=\"1.6\"/><line x1=\"122.6\" y1=\"236.0\" x2=\"300.3\" y2=\"34.2\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"27.8,154.3 29.3,154.4 30.8,154.4 32.3,154.5 33.8,154.6 35.3,154.6 36.8,154.7 38.3,154.8 39.8,154.8 41.2,154.9 42.7,155.0 44.2,155.0 45.7,155.1 47.2,155.2 48.7,155.3 50.2,155.4 51.7,155.4 53.1,155.5 54.6,155.6 56.1,155.7 57.6,155.8 59.1,155.9 60.6,156.0 62.1,156.1 63.6,156.2 65.1,156.3 66.5,156.4 68.0,156.5 69.5,156.6 71.0,156.7 72.5,156.8 74.0,156.9 75.5,157.0 77.0,157.1 78.4,157.3 79.9,157.4 81.4,157.5 82.9,157.6 84.4,157.8 85.9,157.9 87.4,158.0 88.9,158.2 90.3,158.3 91.8,158.5 93.3,158.6 94.8,158.8 96.3,158.9 97.8,159.1 99.3,159.2 100.8,159.4 102.3,159.5 103.7,159.7 105.2,159.9 106.7,160.0 108.2,160.2 109.7,160.4 111.2,160.6 112.7,160.7 114.2,160.9 115.6,161.1 117.1,161.3 118.6,161.5 120.1,161.7 121.6,161.9 123.1,162.1 124.6,162.3 126.1,162.5 127.6,162.7 129.0,162.9 130.5,163.1 132.0,163.3 133.5,163.5 135.0,163.7 136.5,163.9 138.0,164.1 139.5,164.3 140.9,164.5 142.4,164.8 143.9,165.0 145.4,165.2 146.9,165.4 148.4,165.6 149.9,165.8 151.4,166.0 152.9,166.2 154.3,166.4 155.8,166.6 157.3,166.8 158.8,167.0 160.3,167.2 161.8,167.3 163.3,167.5 164.8,167.7 166.2,167.8 167.7,168.0 169.2,168.1 170.7,168.2 172.2,168.3 173.7,168.4 175.2,168.5 176.7,168.6 178.2,168.7 179.6,168.7 181.1,168.7 182.6,168.7 184.1,168.7 185.6,168.7 187.1,168.6 188.6,168.5 190.1,168.4 191.5,168.2 193.0,168.0 194.5,167.8 196.0,167.5 197.5,167.2 199.0,166.8 200.5,166.4 202.0,166.0 203.5,165.5 204.9,164.9 206.4,164.3 207.9,163.6 209.4,162.8 210.9,162.0 212.4,161.1 213.9,160.1 215.4,159.0 216.8,157.8 218.3,156.5 219.8,155.1 221.3,153.6 222.8,152.0 224.3,150.3 225.8,148.4 227.3,146.4 228.7,144.2 230.2,141.9 231.7,139.4 233.2,136.7 234.7,133.8 236.2,130.7 237.7,127.4 239.2,123.9 240.7,120.2 242.1,116.2 243.6,111.9 245.1,107.4 246.6,102.5 248.1,97.3 249.6,91.8 251.1,86.0 252.6,79.8 254.0,73.2 255.5,66.1 257.0,58.7 258.5,50.7 260.0,42.3 261.5,33.4 263.0,23.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"159.8\" y1=\"168.7\" x2=\"203.8\" y2=\"168.7\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"203.8,168.7 197.8,165.7 197.8,171.7\" fill=\"#b45309\"/><polygon points=\"159.8,168.7 165.8,165.7 165.8,171.7\" fill=\"#b45309\"/><text x=\"288.5\" y=\"143.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = 1/4</text><text x=\"297.3\" y=\"57.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = x</text><text x=\"250.0\" y=\"27.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(C)</text><text x=\"258.8\" y=\"188.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4, puis +∞ et 1/4"
+        },
+        {
+          "id": "b",
+          "text": "0, puis +∞ et +∞"
+        },
+        {
+          "id": "c",
+          "text": "1/4, puis +∞ et +∞"
+        },
+        {
+          "id": "d",
+          "text": "0, puis +∞ et 1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'asymptote y = 1/4 donne lim f = 1/4 en −∞. À droite, la courbe monte sans borne et sa branche parabolique de direction l'axe des ordonnées impose f(x)/x → +∞ ✓. La droite y = x coupe (C) mais n'en est pas la direction asymptotique ; 0 est f(0), pas la limite en −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe (C) ci-dessous représente une fonction f dérivable sur ℝ. Elle admet la droite y = 1/4 pour asymptote en −∞, une branche parabolique de direction l'axe des ordonnées en +∞ et une seule tangente horizontale, à l'origine. Elle coupe la droite y = x en O et au point d'abscisse α. Soit g la restriction de f à [0 ; +∞[. Pourquoi g est-elle une bijection de [0 ; +∞[ sur [0 ; +∞[ ?\n<svg viewBox=\"0 0 340 250\"><title>Courbe d'une fonction f avec la droite y = 1/4 asymptote à gauche, une tangente horizontale à l'origine, et la droite y = x coupée au point d'abscisse α</title><line x1=\"8\" y1=\"168.7\" x2=\"334\" y2=\"168.7\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"334,168.7 327,165.2 327,172.2\" fill=\"#0f172a\"/><line x1=\"181.8\" y1=\"244\" x2=\"181.8\" y2=\"6\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"181.8,6 178.3,13 185.3,13\" fill=\"#0f172a\"/><line x1=\"63.4\" y1=\"165.7\" x2=\"63.4\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"63.4\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"122.6\" y1=\"165.7\" x2=\"122.6\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"122.6\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"241.1\" y1=\"165.7\" x2=\"241.1\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.1\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"300.3\" y1=\"165.7\" x2=\"300.3\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.3\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"178.8\" y1=\"101.5\" x2=\"184.8\" y2=\"101.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"105.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"178.8\" y1=\"34.2\" x2=\"184.8\" y2=\"34.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"38.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"249.6\" y1=\"168.7\" x2=\"249.6\" y2=\"91.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"27.8\" y1=\"151.9\" x2=\"300.3\" y2=\"151.9\" stroke=\"#b45309\" stroke-width=\"1.6\"/><line x1=\"122.6\" y1=\"236.0\" x2=\"300.3\" y2=\"34.2\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"27.8,154.3 29.3,154.4 30.8,154.4 32.3,154.5 33.8,154.6 35.3,154.6 36.8,154.7 38.3,154.8 39.8,154.8 41.2,154.9 42.7,155.0 44.2,155.0 45.7,155.1 47.2,155.2 48.7,155.3 50.2,155.4 51.7,155.4 53.1,155.5 54.6,155.6 56.1,155.7 57.6,155.8 59.1,155.9 60.6,156.0 62.1,156.1 63.6,156.2 65.1,156.3 66.5,156.4 68.0,156.5 69.5,156.6 71.0,156.7 72.5,156.8 74.0,156.9 75.5,157.0 77.0,157.1 78.4,157.3 79.9,157.4 81.4,157.5 82.9,157.6 84.4,157.8 85.9,157.9 87.4,158.0 88.9,158.2 90.3,158.3 91.8,158.5 93.3,158.6 94.8,158.8 96.3,158.9 97.8,159.1 99.3,159.2 100.8,159.4 102.3,159.5 103.7,159.7 105.2,159.9 106.7,160.0 108.2,160.2 109.7,160.4 111.2,160.6 112.7,160.7 114.2,160.9 115.6,161.1 117.1,161.3 118.6,161.5 120.1,161.7 121.6,161.9 123.1,162.1 124.6,162.3 126.1,162.5 127.6,162.7 129.0,162.9 130.5,163.1 132.0,163.3 133.5,163.5 135.0,163.7 136.5,163.9 138.0,164.1 139.5,164.3 140.9,164.5 142.4,164.8 143.9,165.0 145.4,165.2 146.9,165.4 148.4,165.6 149.9,165.8 151.4,166.0 152.9,166.2 154.3,166.4 155.8,166.6 157.3,166.8 158.8,167.0 160.3,167.2 161.8,167.3 163.3,167.5 164.8,167.7 166.2,167.8 167.7,168.0 169.2,168.1 170.7,168.2 172.2,168.3 173.7,168.4 175.2,168.5 176.7,168.6 178.2,168.7 179.6,168.7 181.1,168.7 182.6,168.7 184.1,168.7 185.6,168.7 187.1,168.6 188.6,168.5 190.1,168.4 191.5,168.2 193.0,168.0 194.5,167.8 196.0,167.5 197.5,167.2 199.0,166.8 200.5,166.4 202.0,166.0 203.5,165.5 204.9,164.9 206.4,164.3 207.9,163.6 209.4,162.8 210.9,162.0 212.4,161.1 213.9,160.1 215.4,159.0 216.8,157.8 218.3,156.5 219.8,155.1 221.3,153.6 222.8,152.0 224.3,150.3 225.8,148.4 227.3,146.4 228.7,144.2 230.2,141.9 231.7,139.4 233.2,136.7 234.7,133.8 236.2,130.7 237.7,127.4 239.2,123.9 240.7,120.2 242.1,116.2 243.6,111.9 245.1,107.4 246.6,102.5 248.1,97.3 249.6,91.8 251.1,86.0 252.6,79.8 254.0,73.2 255.5,66.1 257.0,58.7 258.5,50.7 260.0,42.3 261.5,33.4 263.0,23.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"159.8\" y1=\"168.7\" x2=\"203.8\" y2=\"168.7\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"203.8,168.7 197.8,165.7 197.8,171.7\" fill=\"#b45309\"/><polygon points=\"159.8,168.7 165.8,165.7 165.8,171.7\" fill=\"#b45309\"/><text x=\"288.5\" y=\"143.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = 1/4</text><text x=\"297.3\" y=\"57.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = x</text><text x=\"250.0\" y=\"27.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(C)</text><text x=\"258.8\" y=\"188.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue, strictement croissante, avec g(0) = 0 et g → +∞"
+        },
+        {
+          "id": "b",
+          "text": "g est continue, strictement croissante, de g(0) = 1/4 vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "g est continue et positive, avec une tangente horizontale en 0"
+        },
+        {
+          "id": "d",
+          "text": "g est continue, et g(0) = 0 avec g(α) = α montrent les deux valeurs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La courbe montre que g est continue et strictement croissante sur [0 ; +∞[, avec g(0) = 0 et lim g = +∞. Une fonction continue strictement monotone établit une bijection de l'intervalle sur son image, ici [0 ; +∞[ ✓. La positivité ou deux valeurs particulières n'assurent ni l'injectivité ni la surjectivité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe (C) ci-dessous représente une fonction f dérivable sur ℝ. Elle admet la droite y = 1/4 pour asymptote en −∞, une branche parabolique de direction l'axe des ordonnées en +∞ et une seule tangente horizontale, à l'origine. Elle coupe la droite y = x en O et au point d'abscisse α. On note g la restriction de f à [0 ; +∞[ et g⁻¹ sa réciproque. Comment se présente la courbe (C′) de g⁻¹ ?\n<svg viewBox=\"0 0 340 250\"><title>Courbe d'une fonction f avec la droite y = 1/4 asymptote à gauche, une tangente horizontale à l'origine, et la droite y = x coupée au point d'abscisse α</title><line x1=\"8\" y1=\"168.7\" x2=\"334\" y2=\"168.7\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"334,168.7 327,165.2 327,172.2\" fill=\"#0f172a\"/><line x1=\"181.8\" y1=\"244\" x2=\"181.8\" y2=\"6\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"181.8,6 178.3,13 185.3,13\" fill=\"#0f172a\"/><line x1=\"63.4\" y1=\"165.7\" x2=\"63.4\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"63.4\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"122.6\" y1=\"165.7\" x2=\"122.6\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"122.6\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"241.1\" y1=\"165.7\" x2=\"241.1\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.1\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"300.3\" y1=\"165.7\" x2=\"300.3\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"300.3\" y=\"182.7\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"178.8\" y1=\"101.5\" x2=\"184.8\" y2=\"101.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"105.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"178.8\" y1=\"34.2\" x2=\"184.8\" y2=\"34.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"174.8\" y=\"38.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"249.6\" y1=\"168.7\" x2=\"249.6\" y2=\"91.8\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"27.8\" y1=\"151.9\" x2=\"300.3\" y2=\"151.9\" stroke=\"#b45309\" stroke-width=\"1.6\"/><line x1=\"122.6\" y1=\"236.0\" x2=\"300.3\" y2=\"34.2\" stroke=\"#64748b\" stroke-width=\"1.6\"/><polyline points=\"27.8,154.3 29.3,154.4 30.8,154.4 32.3,154.5 33.8,154.6 35.3,154.6 36.8,154.7 38.3,154.8 39.8,154.8 41.2,154.9 42.7,155.0 44.2,155.0 45.7,155.1 47.2,155.2 48.7,155.3 50.2,155.4 51.7,155.4 53.1,155.5 54.6,155.6 56.1,155.7 57.6,155.8 59.1,155.9 60.6,156.0 62.1,156.1 63.6,156.2 65.1,156.3 66.5,156.4 68.0,156.5 69.5,156.6 71.0,156.7 72.5,156.8 74.0,156.9 75.5,157.0 77.0,157.1 78.4,157.3 79.9,157.4 81.4,157.5 82.9,157.6 84.4,157.8 85.9,157.9 87.4,158.0 88.9,158.2 90.3,158.3 91.8,158.5 93.3,158.6 94.8,158.8 96.3,158.9 97.8,159.1 99.3,159.2 100.8,159.4 102.3,159.5 103.7,159.7 105.2,159.9 106.7,160.0 108.2,160.2 109.7,160.4 111.2,160.6 112.7,160.7 114.2,160.9 115.6,161.1 117.1,161.3 118.6,161.5 120.1,161.7 121.6,161.9 123.1,162.1 124.6,162.3 126.1,162.5 127.6,162.7 129.0,162.9 130.5,163.1 132.0,163.3 133.5,163.5 135.0,163.7 136.5,163.9 138.0,164.1 139.5,164.3 140.9,164.5 142.4,164.8 143.9,165.0 145.4,165.2 146.9,165.4 148.4,165.6 149.9,165.8 151.4,166.0 152.9,166.2 154.3,166.4 155.8,166.6 157.3,166.8 158.8,167.0 160.3,167.2 161.8,167.3 163.3,167.5 164.8,167.7 166.2,167.8 167.7,168.0 169.2,168.1 170.7,168.2 172.2,168.3 173.7,168.4 175.2,168.5 176.7,168.6 178.2,168.7 179.6,168.7 181.1,168.7 182.6,168.7 184.1,168.7 185.6,168.7 187.1,168.6 188.6,168.5 190.1,168.4 191.5,168.2 193.0,168.0 194.5,167.8 196.0,167.5 197.5,167.2 199.0,166.8 200.5,166.4 202.0,166.0 203.5,165.5 204.9,164.9 206.4,164.3 207.9,163.6 209.4,162.8 210.9,162.0 212.4,161.1 213.9,160.1 215.4,159.0 216.8,157.8 218.3,156.5 219.8,155.1 221.3,153.6 222.8,152.0 224.3,150.3 225.8,148.4 227.3,146.4 228.7,144.2 230.2,141.9 231.7,139.4 233.2,136.7 234.7,133.8 236.2,130.7 237.7,127.4 239.2,123.9 240.7,120.2 242.1,116.2 243.6,111.9 245.1,107.4 246.6,102.5 248.1,97.3 249.6,91.8 251.1,86.0 252.6,79.8 254.0,73.2 255.5,66.1 257.0,58.7 258.5,50.7 260.0,42.3 261.5,33.4 263.0,23.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"159.8\" y1=\"168.7\" x2=\"203.8\" y2=\"168.7\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"203.8,168.7 197.8,165.7 197.8,171.7\" fill=\"#b45309\"/><polygon points=\"159.8,168.7 165.8,165.7 165.8,171.7\" fill=\"#b45309\"/><text x=\"288.5\" y=\"143.2\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = 1/4</text><text x=\"297.3\" y=\"57.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = x</text><text x=\"250.0\" y=\"27.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(C)</text><text x=\"258.8\" y=\"188.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Symétrique de (C) par rapport à y = x, avec une tangente horizontale en O"
+        },
+        {
+          "id": "b",
+          "text": "Symétrique de (C) par rapport à l'axe (Ox), avec une tangente verticale en O"
+        },
+        {
+          "id": "c",
+          "text": "Symétrique de (C) par rapport à l'axe (Ox), avec une tangente horizontale en O"
+        },
+        {
+          "id": "d",
+          "text": "Symétrique de (C) par rapport à la droite y = x, avec tangente verticale en O"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe d'une réciproque est le symétrique de la courbe par rapport à la droite y = x, et non par rapport à un axe. Cette symétrie change une tangente horizontale en O en une tangente verticale en O ✓. Elle garde les points O et (α ; α).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = ((eˣ − 1)/2)². Quelle égalité est vraie pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − f(x) = (4x + 1 − 2eˣ − e^(2x))/4",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "b",
+          "text": "x − f(x) = (4x − 1 + 2eˣ − e^(2x))/4"
+        },
+        {
+          "id": "c",
+          "text": "x − f(x) = (4x − 1 + eˣ − e^(2x))/4"
+        },
+        {
+          "id": "d",
+          "text": "x − f(x) = (4x + 1 − eˣ − e^(2x))/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = (e^(2x) − 2eˣ + 1)/4. Alors x − f(x) = (4x − e^(2x) + 2eˣ − 1)/4 ✓ : le signe moins change tous les termes, et le double produit du carré est 2eˣ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = ((eˣ − 1)/2)². La courbe (C) de f et la courbe (C′) de la réciproque de f restreinte à [0 ; +∞[ se coupent aux points d'abscisses 0 et α (avec α > 0), et (C) est sous la droite y = x entre 0 et α. Quelle est, en unités d'aire, l'aire du domaine limité par (C), (C′) et les droites x = 0 et x = α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/4)(4α² − 2α + 4e^α − e^(2α) − 3)"
+        },
+        {
+          "id": "b",
+          "text": "(1/8)(4α² − 2α + 4e^α − e^(2α) − 3)"
+        },
+        {
+          "id": "c",
+          "text": "(1/4)(4α² − 2α + 4e^α − e^(2α))"
+        },
+        {
+          "id": "d",
+          "text": "(1/8)(4α² − 2α + 4e^α − e^(2α))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par symétrie par rapport à y = x, l'aire est le double de celle entre la droite et (C) : 2 ∫ (x − f(x)) dx. Une primitive de x − f(x) est x²/2 − x/4 + eˣ/2 − e^(2x)/8, qui vaut 3/8 en 0. En doublant la différence, on obtient (1/4)(4α² − 2α + 4e^α − e^(2α) − 3) ✓. Sans le double, on a la moitié ; oublier la valeur en 0 supprime le −3.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 2 ⭐⭐⭐ : branches infinies, encadrement de deux solutions, primitive avec ln et calcul d'aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Quelles sont la limite de f à droite en 0 et celle de f(x)/x en +∞, avec leur interprétation graphique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞, asymptote x = 0 ; +∞, branche parabolique de direction (O, j⃗)"
+        },
+        {
+          "id": "b",
+          "text": "+∞, asymptote x = 0 ; +∞, branche parabolique de direction (O, j⃗)"
+        },
+        {
+          "id": "c",
+          "text": "+∞, asymptote x = 0 ; 1/4, asymptote oblique de coefficient 1/4"
+        },
+        {
+          "id": "d",
+          "text": "−∞, asymptote x = 0 ; 1/4, asymptote oblique de coefficient 1/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x → 0⁺, ln x → −∞, donc −2 ln x → +∞ et f(x) → +∞ : la droite x = 0 est asymptote. Ensuite f(x)/x = x/4 − 1/x − 2 (ln x)/x tend vers +∞ : branche parabolique de direction l'axe des ordonnées ✓. Le terme x/4 n'est pas constant : le quotient ne tend pas vers 1/4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Quel est le tableau de variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur ]0 ; 2], décroissante sur [2 ; +∞[, maximum f(2) = −2 ln 2"
+        },
+        {
+          "id": "b",
+          "text": "Décroissante sur ]0 ; 2], croissante sur [2 ; +∞[, minimum f(2) = −2 ln 2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "Décroissante sur ]0 ; 4], croissante sur [4 ; +∞[, minimum f(4) = 3 − 2 ln 4"
+        },
+        {
+          "id": "d",
+          "text": "Décroissante sur ]0 ; 2], croissante sur [2 ; +∞[, minimum f(2) = −2 ln 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = x/2 − 2/x = (x² − 4)/(2x) = (x − 2)(x + 2)/(2x). Sur ]0 ; +∞[, x + 2 et 2x sont positifs : f′(x) a le signe de x − 2. Le minimum est f(2) = 1 − 1 − 2 ln 2 = −2 ln 2 ✓. Avec f′(x) = x/2 − 2/x, le zéro est bien 2 et non 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Quel argument prouve que l'équation f(x) = 0 a exactement deux solutions dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(2) < 0 et f tend vers +∞ aux deux bornes : une solution sur chacun des deux intervalles"
+        },
+        {
+          "id": "b",
+          "text": "f(2) < 0 et f est continue et dérivable : un minimum négatif compte pour deux solutions"
+        },
+        {
+          "id": "c",
+          "text": "f change de sens en 2 et les limites sont égales : chaque valeur est atteinte deux fois"
+        },
+        {
+          "id": "d",
+          "text": "f(2) > 0 et f tend vers +∞ aux deux bornes : une solution sur chacun des deux intervalles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(2) = −2 ln 2 < 0. Sur ]0 ; 2], f est continue, strictement décroissante, de +∞ à f(2) : elle prend la valeur 0 une seule fois. Sur [2 ; +∞[, strictement croissante de f(2) à +∞ : encore une seule fois. Un changement de sens ne suffit pas : il faut que 0 soit entre les valeurs atteintes sur chaque intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. On donne ln 0,5 ≈ −0,693 ; ln 0,7 ≈ −0,357 ; ln 3,7 ≈ 1,308 et ln 3,9 ≈ 1,361. L'équation f(x) = 0 a deux solutions α < β. Quels encadrements ces valeurs permettent-elles de justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5 < α < 0,7 et 0,7 < β < 3,7"
+        },
+        {
+          "id": "b",
+          "text": "0,7 < α < 3,7 et 3,7 < β < 3,9"
+        },
+        {
+          "id": "c",
+          "text": "0,5 < α < 0,7 et 3,7 < β < 3,9"
+        },
+        {
+          "id": "d",
+          "text": "0,7 < α < 3,7 et 3,9 < β < 5,0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0,5) ≈ 0,0625 − 1 + 1,386 ≈ 0,45 > 0 et f(0,7) ≈ 0,1225 − 1 + 0,714 ≈ −0,16 < 0 : changement de signe entre 0,5 et 0,7. f(3,7) ≈ 3,4225 − 1 − 2,616 ≈ −0,19 < 0 et f(3,9) ≈ 3,8025 − 1 − 2,722 ≈ 0,08 > 0 : changement de signe entre 3,7 et 3,9. Comme f est strictement monotone autour de chaque solution, les deux encadrements sont établis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Soit F(x) = x³/12 + x − 2x ln x sur ]0 ; +∞[. Quel calcul montre que F est une primitive de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F′(x) = x²/4 + 1 − 2 ln x − 2, qui est égal à f(x)"
+        },
+        {
+          "id": "b",
+          "text": "F′(x) = x²/4 + 1 − 2 ln x, qui est égal à f(x)"
+        },
+        {
+          "id": "c",
+          "text": "F′(x) = x²/4 + 1 − 2/x, qui est égal à f(x)"
+        },
+        {
+          "id": "d",
+          "text": "F′(x) = x²/36 + 1 − 2 ln x − 2, qui est égal à f(x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le produit 2x ln x se dérive en 2 ln x + 2x × (1/x) = 2 ln x + 2. Donc F′(x) = x²/4 + 1 − 2 ln x − 2 = x²/4 − 1 − 2 ln x = f(x) ✓. Oublier le second terme de la dérivée du produit laisse + 1 au lieu de − 1 ; dériver x ln x en 1/x ne respecte pas la règle du produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. F(x) = x³/12 + x − 2x ln x est une primitive de f, et f est négative entre les deux points où (C) coupe l'axe des abscisses, d'abscisses α ≈ 0,6 et β ≈ 3,8. On donne ln 0,6 ≈ −0,511 et ln 3,8 ≈ 1,335. Quelle est, en cm², l'aire comprise entre (C), l'axe des abscisses et les droites x = α et x = β, en prenant ces valeurs approchées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 0,54 cm²"
+        },
+        {
+          "id": "b",
+          "text": "Environ 3,00 cm²"
+        },
+        {
+          "id": "c",
+          "text": "Environ 1,77 cm²"
+        },
+        {
+          "id": "d",
+          "text": "Environ 7,75 cm²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est négative sur l'intervalle, donc l'aire vaut F(α) − F(β). F(0,6) ≈ 0,018 + 0,6 + 0,613 ≈ 1,23 et F(3,8) ≈ 4,57 + 3,8 − 10,15 ≈ −1,77. L'aire vaut environ 1,23 − (−1,77) = 3,00 u.a., soit 3,00 cm² avec une unité de 1 cm ✓. S'arrêter à F(β) en valeur absolue donne 1,77 ; additionner les deux valeurs avec leurs signes donne −0,54, et oublier le terme en x ln x de la primitive donne environ 7,75.",
+      "difficulty": 3
+    }
+  ]
+}

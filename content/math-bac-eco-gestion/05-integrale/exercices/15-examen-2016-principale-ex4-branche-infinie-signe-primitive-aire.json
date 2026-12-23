@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 4 ⭐⭐⭐ : branche infinie, signe d'une fonction avec ln, primitive et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = x − 1 − ln x, de courbe (C) dans un repère orthonormé. Quelle est la limite de f à droite en 0, et que dit-elle de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : la droite x = 0 est asymptote à (C)"
+        },
+        {
+          "id": "b",
+          "text": "+∞ : la droite x = 0 est asymptote à (C)"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : la droite y = 0 est asymptote à (C)"
+        },
+        {
+          "id": "d",
+          "text": "−1 : (C) admet un point limite (0 ; −1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x → 0⁺, ln x → −∞, donc −ln x → +∞ : f(x) → +∞. La droite x = 0 est alors une asymptote verticale ✓. Oublier que −ln x devient positif inverse le signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = x − 1 − ln x, de courbe (C) dans un repère orthonormé. En +∞, f(x) tend vers +∞. Quelles sont les limites de f(x)/x et de f(x) − x, et quelle branche infinie obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 et −∞ : branche parabolique de direction y = x"
+        },
+        {
+          "id": "b",
+          "text": "1 et −1 : asymptote oblique d'équation y = x − 1"
+        },
+        {
+          "id": "c",
+          "text": "0 et −∞ : branche parabolique de direction (Ox)"
+        },
+        {
+          "id": "d",
+          "text": "1 et +∞ : branche parabolique de direction y = x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = 1 − 1/x − (ln x)/x → 1. f(x) − x = −1 − ln x → −∞. Le coefficient directeur 1 sans ordonnée à l'origine finie donne une branche parabolique de direction la droite y = x ✓. y = x − 1 n'est pas une asymptote : la différence est −ln x, qui ne tend pas vers 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = x − 1 − ln x, de courbe (C) dans un repère orthonormé. On a f′(x) = (x − 1)/x. Quel est le signe de f(x) sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) ≤ 0, et f(x) = 0 seulement pour x = 1"
+        },
+        {
+          "id": "b",
+          "text": "f(x) < 0 pour x < 1 et f(x) > 0 pour x > 1"
+        },
+        {
+          "id": "c",
+          "text": "f(x) > 0 pour x < 1 et f(x) < 0 pour x > 1"
+        },
+        {
+          "id": "d",
+          "text": "f(x) ≥ 0, et f(x) = 0 seulement pour x = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) a le signe de x − 1 : f décroît sur ]0 ; 1] puis croît sur [1 ; +∞[. Son minimum est f(1) = 1 − 1 − 0 = 0, donc f(x) ≥ 0, avec égalité en 1 seulement ✓. La courbe touche l'axe en (1 ; 0) sans le traverser. On en tire ln x ≤ x − 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g(x) = x ln x sur ]0 ; +∞[, de dérivée g′(x) = 1 + ln x. Parmi ces fonctions, laquelle est une primitive de f(x) = x − 1 − ln x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H(x) = x²/2 − x ln x − 2x",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "b",
+          "text": "H(x) = x²/2 − x − x ln x"
+        },
+        {
+          "id": "c",
+          "text": "H(x) = x²/2 − x ln x"
+        },
+        {
+          "id": "d",
+          "text": "H(x) = x²/2 − 1/x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme g′(x) = 1 + ln x, une primitive de ln x est x ln x − x. Alors H(x) = x²/2 − x − (x ln x − x) = x²/2 − x ln x ✓. Contrôle : H′(x) = x − ln x − 1 = f(x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = x − 1 − ln x, de courbe (C) dans un repère orthonormé. Quelle est, en unités d'aire, l'aire du domaine limité par (C), l'axe des abscisses et les droites x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e² − 2e − 1)/2"
+        },
+        {
+          "id": "b",
+          "text": "(e² − 2e + 1)/2"
+        },
+        {
+          "id": "c",
+          "text": "(e² − 4e − 1)/2"
+        },
+        {
+          "id": "d",
+          "text": "(e² − 4e + 3)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f ≥ 0 sur [1 ; e]. On sépare : l'intégrale de x − 1 vaut (e − 1)²/2 et celle de ln x vaut 1 (par parties). L'aire vaut (e − 1)²/2 − 1 = (e² − 2e − 1)/2 ≈ 0,48 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
