@@ -7,27 +7,27 @@
   "displayOrder": 12,
   "questions": [
     {
-      "prompt": "On note B = (2 −4 1 ; 0 1 −1 ; −1 1 1) la matrice inverse d'une matrice A d'ordre 3. Les prix unitaires X et les totaux T de trois commandes vérifient A × X = T. Quelle égalité donne les prix ?",
+      "prompt": "Un concessionnaire note les commandes de trois sociétés dans la matrice C = (2 1 1 ; 5 3 2 ; 3 2 2) : une ligne par modèle M₁, M₂, M₃ et une colonne par société 1, 2, 3. On note X la colonne des prix unitaires des trois modèles et T la colonne des montants payés par les trois sociétés. Comment obtenir, à partir de C, la matrice A telle que A × X = T ?",
       "options": [
         {
           "id": "a",
-          "text": "X = T × B"
+          "text": "Garder C sans changer ses coefficients"
         },
         {
           "id": "b",
-          "text": "X = A × T"
+          "text": "Calculer la matrice inverse de C, soit C⁻¹"
         },
         {
           "id": "c",
-          "text": "X = T × A"
+          "text": "Renverser l'ordre des trois lignes de C"
         },
         {
           "id": "d",
-          "text": "X = B × T"
+          "text": "Échanger les lignes et les colonnes de C"
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme B = A⁻¹, on multiplie A × X = T à gauche par B : B × A × X = X, donc X = B × T. Le produit T × B n'existe pas, puisque T est une colonne d'ordre 3 × 1, et A × T ne défait pas la multiplication par A.",
+      "explanation": "Chaque ligne de A × X doit donner le montant payé par une société : il faut donc une ligne par société et une colonne par modèle. Dans C, c'est l'inverse, les sociétés sont en colonnes. On échange lignes et colonnes : la première ligne de A est (2 5 3), les commandes de la société 1. Renverser l'ordre des lignes laisse les sociétés en colonnes.",
       "difficulty": 1
     },
     {

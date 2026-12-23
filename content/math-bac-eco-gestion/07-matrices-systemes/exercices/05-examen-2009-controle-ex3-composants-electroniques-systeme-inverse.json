@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une usine fabrique des téléviseurs, des lecteurs DVD et des chaînes stéréo avec des composants de types A, B et C. Un téléviseur demande 1 composant A, 4 composants B et 2 composants C ; un lecteur DVD, 2 A, 5 B et 4 C ; une chaîne stéréo, 2 A, 2 B et 5 C. Chaque jour, on consomme 150 composants A, 300 B et 330 C. On note a, b et c les nombres de téléviseurs, de lecteurs DVD et de chaînes stéréo produits en un jour. On écrit les équations dans l'ordre des composants A, B, C, avec la colonne des inconnues (a ; b ; c). Quelle est la troisième colonne de la matrice M du système ?",
+      "prompt": "Une usine fabrique des téléviseurs, des lecteurs DVD et des chaînes stéréo avec des composants de types A, B et C. Un téléviseur demande 1 composant A, 4 composants B et 2 composants C ; un lecteur DVD, 2 A, 5 B et 4 C ; une chaîne stéréo, 2 A, 2 B et 5 C. Chaque jour, on consomme 150 composants A, 300 B et 330 C. On note a, b et c les nombres de téléviseurs, de lecteurs DVD et de chaînes stéréo produits en un jour. Que compte le coefficient de la ligne 2 et de la colonne 3 de la matrice M du système ?",
       "options": [
         {
           "id": "a",
-          "text": "(2 ; 2 ; 5)"
+          "text": "Les composants de type C d'un lecteur DVD"
         },
         {
           "id": "b",
-          "text": "(2 ; 4 ; 5)"
+          "text": "Les composants de type B d'une chaîne stéréo"
         },
         {
           "id": "c",
-          "text": "(1 ; 4 ; 2)"
+          "text": "Les composants de type C d'une chaîne stéréo"
         },
         {
           "id": "d",
-          "text": "(2 ; 5 ; 4)"
+          "text": "Les composants de type B d'un lecteur DVD"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La troisième colonne de M porte les coefficients de la troisième inconnue c, c'est-à-dire les besoins d'une chaîne stéréo en composants A, B puis C : (2 ; 2 ; 5). La colonne (1 ; 4 ; 2) est celle du téléviseur, (2 ; 5 ; 4) celle du lecteur DVD, et (2 ; 4 ; 5) reprend les coefficients de l'équation du composant C, qui forment une ligne.",
+      "correctOption": "b",
+      "explanation": "Les lignes suivent les composants A, B, C et les colonnes les inconnues a, b, c. La ligne 2 est celle du composant B, la colonne 3 celle de la chaîne stéréo : ce coefficient compte les composants B d'une chaîne stéréo. Lire la colonne avant la ligne donne les composants C d'un lecteur DVD.",
       "difficulty": 1
     },
     {
@@ -71,7 +71,7 @@
         },
         {
           "id": "d",
-          "text": "(3 0 0) et (0 13 0), donc M n'a pas d'inverse"
+          "text": "(1 0 0) et (0 1 0), donc M⁻¹ = (1/3) × K"
         }
       ],
       "correctOption": "b",
