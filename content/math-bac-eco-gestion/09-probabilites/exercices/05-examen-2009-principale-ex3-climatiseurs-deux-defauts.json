@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 3 ⭐⭐ : arbre pondéré et probabilités totales",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Une usine fabrique des climatiseurs en grande série. Le défaut a touche 3 % d'entre eux ; le défaut b touche 8 % des climatiseurs ayant le défaut a et 2 % de ceux qui ne l'ont pas. On prélève un climatiseur au hasard ; A désigne « il présente le défaut a » et B « il présente le défaut b ».\nSur l'arbre ci-dessous, trois poids manquent, repérés par ①, ② et ③. Comment le compléter ?\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré : A de poids 0,03 puis B de poids 0,08 ; événement contraire de A puis B de poids 0,02 ; trois poids à compléter, numérotés 1, 2 et 3</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,03</text><text x=\"70\" y=\"174\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">①</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,08</text><text x=\"180\" y=\"100\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">②</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,02</text><text x=\"180\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">③</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ā</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "① 0,97 ; ② 0,92 ; ③ 0,92"
+        },
+        {
+          "id": "b",
+          "text": "① 0,97 ; ② 0,92 ; ③ 0,98"
+        },
+        {
+          "id": "c",
+          "text": "① 0,97 ; ② 0,97 ; ③ 0,98"
+        },
+        {
+          "id": "d",
+          "text": "① 0,97 ; ② 0,97 ; ③ 0,92"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les branches issues d'un même nœud ont une somme égale à 1. Ainsi p(Ā) = 1 − 0,03 = 0,97, p(B̄/A) = 1 − 0,08 = 0,92 et p(B̄/Ā) = 1 − 0,02 = 0,98. Chaque complément se prend au nœud d'où part la branche, avec le poids de sa voisine et non celui d'une autre branche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine fabrique des climatiseurs en grande série. Le défaut a touche 3 % d'entre eux ; le défaut b touche 8 % des climatiseurs ayant le défaut a et 2 % de ceux qui ne l'ont pas. On prélève un climatiseur au hasard ; A désigne « il présente le défaut a » et B « il présente le défaut b ». Donner la réponse avec quatre chiffres après la virgule.\nQuelle est la probabilité que ce climatiseur présente à la fois les deux défauts a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0800"
+        },
+        {
+          "id": "b",
+          "text": "0,1100"
+        },
+        {
+          "id": "c",
+          "text": "0,0194"
+        },
+        {
+          "id": "d",
+          "text": "0,0024"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par les probabilités composées, p(A ∩ B) = p(A) × p(B/A) = 0,03 × 0,08 = 0,0024. Le nombre 0,08 est la probabilité du défaut b sachant le défaut a ; il faut encore la multiplier par p(A).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine fabrique des climatiseurs en grande série. Le défaut a touche 3 % d'entre eux ; le défaut b touche 8 % des climatiseurs ayant le défaut a et 2 % de ceux qui ne l'ont pas. On prélève un climatiseur au hasard ; A désigne « il présente le défaut a » et B « il présente le défaut b ». Donner la réponse avec quatre chiffres après la virgule.\nQuelle est la probabilité que le climatiseur présente le défaut b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0500",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "b",
+          "text": "0,1000"
+        },
+        {
+          "id": "c",
+          "text": "0,0218"
+        },
+        {
+          "id": "d",
+          "text": "0,0224"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A et Ā forment une partition, donc p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā) = 0,03 × 0,08 + 0,97 × 0,02 = 0,0024 + 0,0194 = 0,0218. Chaque taux est pondéré par la part des climatiseurs auxquels il s'applique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique des climatiseurs en grande série. Le défaut a touche 3 % d'entre eux ; le défaut b touche 8 % des climatiseurs ayant le défaut a et 2 % de ceux qui ne l'ont pas. On prélève un climatiseur au hasard ; A désigne « il présente le défaut a » et B « il présente le défaut b ». Donner la réponse avec quatre chiffres après la virgule.\nQuelle est la probabilité que le climatiseur ne présente aucun défaut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,9506"
+        },
+        {
+          "id": "b",
+          "text": "0,9700"
+        },
+        {
+          "id": "c",
+          "text": "0,9500"
+        },
+        {
+          "id": "d",
+          "text": "0,9800"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« Aucun défaut » est l'événement Ā ∩ B̄, un seul chemin de l'arbre : p(Ā) × p(B̄/Ā) = 0,97 × 0,98 = 0,9506. La valeur 0,9700 ne garantit que l'absence du défaut a ; 0,9500 traite le taux de 2 % comme s'il portait sur toute la production ; 0,9800 est la probabilité de la seule dernière branche, sans la multiplier par p(Ā).",
+      "difficulty": 2
+    }
+  ]
+}

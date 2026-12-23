@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 4 ⭐⭐⭐ : tableau d'effectifs, conditionnelles et tirage d'un lot",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Une usine produit 20 000 pièces par mois dans deux ateliers, A₁ et A₂ ; 60 % de la production vient de l'atelier A₂. Sur le mois, 200 pièces sont défectueuses, dont 50 viennent de l'atelier A₁.\nOn range la production dans un tableau (atelier en colonne ; défectueuse ou non en ligne). Quels sont les effectifs de la ligne « non défectueuses » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁ : 11 950 ; A₂ : 7 850"
+        },
+        {
+          "id": "b",
+          "text": "A₁ : 8 000 ; A₂ : 12 000"
+        },
+        {
+          "id": "c",
+          "text": "A₁ : 7 950 ; A₂ : 11 850"
+        },
+        {
+          "id": "d",
+          "text": "A₁ : 7 800 ; A₂ : 11 800"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'atelier A₂ produit 60 % de 20 000, soit 12 000 pièces, et A₁ les 8 000 autres. A₁ a 50 pièces défectueuses, donc A₂ en a 200 − 50 = 150. Restent 8 000 − 50 = 7 950 et 12 000 − 150 = 11 850 pièces non défectueuses.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine produit 20 000 pièces par mois dans deux ateliers, A₁ et A₂ ; 60 % de la production vient de l'atelier A₂. Sur le mois, 200 pièces sont défectueuses, dont 50 viennent de l'atelier A₁. On prélève une pièce au hasard ; A désigne « elle vient de A₁ » et D « elle est défectueuse ».\nQue valent p(D/A) et p(D/Ā), dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,00625 ; 0,0125"
+        },
+        {
+          "id": "b",
+          "text": "0,0025 ; 0,0075"
+        },
+        {
+          "id": "c",
+          "text": "0,00417 ; 0,01875"
+        },
+        {
+          "id": "d",
+          "text": "0,005 ; 0,015"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A₁ fabrique 8 000 pièces et A₂ 12 000. Donc p(D/A) = 50/8 000 = 0,00625 et p(D/Ā) = 150/12 000 = 0,0125. On divise par l'effectif de l'atelier que l'on sait être celui de la pièce, et non par toute la production.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine produit 20 000 pièces par mois dans deux ateliers, A₁ et A₂ ; 60 % de la production vient de l'atelier A₂. Sur le mois, 200 pièces sont défectueuses, dont 50 viennent de l'atelier A₁. On prélève une pièce au hasard ; A désigne « elle vient de A₁ » et D « elle est défectueuse ».\nLa pièce prélevée est défectueuse. Quelle est la probabilité qu'elle vienne de l'atelier A₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,25"
+        },
+        {
+          "id": "b",
+          "text": "0,60"
+        },
+        {
+          "id": "c",
+          "text": "0,0075"
+        },
+        {
+          "id": "d",
+          "text": "0,75"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On restreint le monde aux 200 pièces défectueuses : 200 − 50 = 150 viennent de A₂, donc p(Ā/D) = 150/200 = 0,75. La valeur 0,60 est la part de A₂ dans toute la production, avant de savoir que la pièce est défectueuse ; 0,0075 est p(Ā ∩ D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine produit 20 000 pièces par mois dans deux ateliers, A₁ et A₂ ; 60 % de la production vient de l'atelier A₂. Sur le mois, 200 pièces sont défectueuses, dont 50 viennent de l'atelier A₁.\nLes pièces sont vendues par lots de dix. On assimile la composition d'un lot à dix tirages indépendants, la probabilité qu'une pièce soit défectueuse étant sa proportion dans la production du mois. Quelle est la probabilité, arrondie au millième, qu'un lot ne contienne aucune pièce défectueuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,900"
+        },
+        {
+          "id": "b",
+          "text": "0,904"
+        },
+        {
+          "id": "c",
+          "text": "0,096"
+        },
+        {
+          "id": "d",
+          "text": "0,990"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La proportion de pièces défectueuses est 200/20 000 = 0,01. Une pièce est bonne avec la probabilité 0,99, et les dix pièces sont indépendantes : p = 0,99¹⁰ ≈ 0,904. La valeur 0,900 calcule 1 − 10 × 0,01 comme si les événements étaient incompatibles ; 0,096 est la probabilité d'avoir au moins une pièce défectueuse ; 0,990 concerne une seule pièce.",
+      "difficulty": 3
+    }
+  ]
+}
