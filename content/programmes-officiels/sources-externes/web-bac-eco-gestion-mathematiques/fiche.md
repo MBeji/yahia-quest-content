@@ -1,0 +1,37 @@
+# Bac section économie et gestion — mathématiques : missions des examens nationaux (étude 36)
+
+```yaml
+# en-tête de provenance — examen national, corpus officiel (méthode R-2)
+couple: bac-eco-gestion/mathematiques
+titulaire: Ministère de l'Éducation, République tunisienne (sujets officiels du baccalauréat)
+lu_sur: devoir.tn (ré-hébergement ; portail du Ministère injoignable depuis le cloud)
+pdf: Drive cnp-officiel/examens-nationaux/bac/ (index.csv, SHA-256 de chaque fichier)
+consulte_le: 2026-11-13
+regime: corpus officiel — reprise fidèle et citée
+```
+
+## Échantillon
+
+Toutes les sessions servies au Drive : **2009 à 2024**, principale et contrôle, soit **31 sujets**
+(le contrôle 2024 n'y est pas) et **124 exercices**. L'en-tête du Ministère est constaté sur chacun,
+et chaque PDF est conforme à l'empreinte de l'index. Lecture à l'image (scans sans couche texte) ;
+2011 et 2014 contrôle ont une couche texte (lecture mixte). Sondage image de contrôle : 16 pages
+denses sur 108 (graphes, matrices, courbes, tableaux), **aucun écart**. Aucun passage illisible.
+
+Hors programme en vigueur : les nombres complexes (2009 principale et contrôle, exercice 1, items 1
+et 2), marqués dans les transcriptions et écartés des missions. Points du sujet lui-même à connaître :
+
+- 2013 principale, exercice 1 : le poids de l'arête A–D est flou (lu 6 ; un 8 ne changerait pas la
+  réponse demandée) ;
+- 2015 principale, exercice 3 : l'énoncé dit a, b, c « exprimés en dizaines », incompatible avec son
+  propre système (temps en heures) : la mission prend des unités.
+
+Les **corrigés** ré-hébergés n'ont pas été ouverts : sans en-tête du Ministère, leur origine reste à
+établir (fiche `web-devoir-tn` § 9), donc source tierce (R-2). Les explications des missions sont
+celles des auteurs, re-résolues par un auditeur indépendant.
+
+## Missions
+
+Une mission par exercice officiel, au chapitre le plus avancé qu'il mobilise : logarithme et
+exponentielles 10, intégrale 22, suites 12, matrices et systèmes 25, statistiques 17, probabilités
+13, graphes 25. État mission par mission : `gisement.json`.

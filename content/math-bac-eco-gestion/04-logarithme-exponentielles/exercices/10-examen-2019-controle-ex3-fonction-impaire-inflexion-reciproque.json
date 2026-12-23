@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On sait que f(x) et f(x)/x tendent vers +∞ quand x tend vers +∞. Que traduisent ces limites pour (C) en +∞ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Quelles sont les limites de f(x) et de f(x)/x en +∞, et que traduisent-elles pour (C) ?",
       "options": [
         {
           "id": "a",
-          "text": "une branche parabolique de direction (O, i⃗)"
+          "text": "+∞ et 0 : branche parabolique de direction (O, i⃗)"
         },
         {
           "id": "b",
-          "text": "une branche parabolique de direction y = x"
+          "text": "+∞ et 1 : branche parabolique de direction la droite y = x"
         },
         {
           "id": "c",
-          "text": "une asymptote oblique d'équation y = x"
+          "text": "+∞ et 1 : asymptote oblique d'équation y = x"
         },
         {
           "id": "d",
-          "text": "une branche parabolique de direction (O, j⃗)"
+          "text": "+∞ et +∞ : branche parabolique de direction (O, j⃗)"
         }
       ],
       "correctOption": "d",
-      "explanation": "Quand f(x) tend vers l'infini et que le quotient f(x)/x tend aussi vers l'infini, la courbe monte plus vite que toute droite : la branche est parabolique de direction l'axe des ordonnées. La direction de l'axe des abscisses correspondrait à un quotient tendant vers 0 ; la droite y = x demanderait un quotient tendant vers 1.",
+      "explanation": "En +∞, eˣ tend vers +∞ et e^(−x) vers 0, donc f(x) tend vers +∞ ; et f(x)/x = eˣ/x − e^(−x)/x + 1 tend vers +∞ par croissances comparées. Quand f(x) tend vers l'infini et que le quotient f(x)/x tend aussi vers l'infini, la courbe monte plus vite que toute droite : la branche est parabolique de direction l'axe des ordonnées. La direction de l'axe des abscisses correspondrait à un quotient tendant vers 0 ; la droite y = x demanderait un quotient tendant vers 1.",
       "difficulty": 2
     },
     {
@@ -83,7 +83,7 @@
       "options": [
         {
           "id": "a",
-          "text": "f″(0) = 0, et cela suffit à conclure sans étudier le signe"
+          "text": "f″(0) = 0, ce qui suffit pour avoir une inflexion en O"
         },
         {
           "id": "b",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "f(0) = 0 et f est impaire, ce qui suffit à toute courbe"
+          "text": "f(0) = 0 et f est impaire : O est centre de symétrie"
         }
       ],
       "correctOption": "c",
-      "explanation": "La dérivée seconde est f″(x) = eˣ − e^(−x). Elle est négative pour x < 0, nulle en 0 et positive pour x > 0 : elle s'annule en changeant de signe, donc O est un point d'inflexion. Un zéro de f″ sans changement de signe ne suffit pas, comme pour x⁴ ; une tangente oblique ne traverse pas forcément la courbe ; et une droite impaire passant par O n'a pas d'inflexion.",
+      "explanation": "La dérivée seconde est f″(x) = eˣ − e^(−x). Elle est négative pour x < 0, nulle en 0 et positive pour x > 0 : elle s'annule en changeant de signe, donc O est un point d'inflexion. Un zéro de f″ sans changement de signe ne suffit pas, comme pour x⁴ ; une tangente oblique ne traverse pas forcément la courbe ; et l'imparité ne suffit pas : x ↦ 2x est impaire et sa courbe, une droite, n'a pas d'inflexion.",
       "difficulty": 2
     },
     {
