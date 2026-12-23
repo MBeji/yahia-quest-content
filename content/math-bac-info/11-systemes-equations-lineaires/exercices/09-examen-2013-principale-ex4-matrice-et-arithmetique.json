@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 4 ⭐⭐⭐ : déterminant d'ordre 2, arithmétique et inversibilité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (m−2 n−1 ; 3 2), où m et n sont des entiers.\nQue vaut det(A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2m − 3n − 7"
+        },
+        {
+          "id": "b",
+          "text": "2m + 3n − 7"
+        },
+        {
+          "id": "c",
+          "text": "2m − 3n + 1"
+        },
+        {
+          "id": "d",
+          "text": "2m − 3n − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "det(A) = 2 × (m − 2) − 3 × (n − 1) = 2m − 4 − 3n + 3 = 2m − 3n − 1 ✓. Il faut distribuer le signe moins sur les deux termes de 3(n − 1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère dans ℤ² l'équation 2x − 3y = 1.\nPourquoi les entiers x et y d'une solution sont-ils premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les coefficients 2 et 3 sont premiers entre eux, donc x et y le sont aussi"
+        },
+        {
+          "id": "b",
+          "text": "Les entiers x et y d'une solution sont forcément deux nombres premiers"
+        },
+        {
+          "id": "c",
+          "text": "Un diviseur commun de x et y divise 2x − 3y, donc 1"
+        },
+        {
+          "id": "d",
+          "text": "Les entiers x et y d'une solution sont forcément tous les deux impairs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si d divise x et y, il divise la combinaison 2x − 3y, qui vaut 1. Donc d divise 1 : le PGCD de x et y est 1 (théorème de Bézout) ✓. Que 2 et 3 soient premiers entre eux ne suffit pas : 2 × 10 − 3 × 5 = 5, et 5 divise 10 et 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la matrice A = (m−2 n−1 ; 3 2), où m et n sont des entiers.\nQuel est l'ensemble des couples (m ; n) pour lesquels A n'est pas inversible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3k + 1 ; 2k + 1), avec k dans ℤ"
+        },
+        {
+          "id": "b",
+          "text": "(3k − 1 ; 2k − 1), avec k dans ℤ"
+        },
+        {
+          "id": "c",
+          "text": "(2k − 1 ; 3k − 1), avec k dans ℤ"
+        },
+        {
+          "id": "d",
+          "text": "Le seul couple (−1 ; −1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A n'est pas inversible lorsque 2m − 3n − 1 = 0, soit 2m − 3n = 1. Le couple (−1 ; −1) est une solution particulière. Alors 2(m + 1) = 3(n + 1) ; d'après le théorème de Gauss, m + 1 = 3k et n + 1 = 2k. Contrôle : 2(3k − 1) − 3(2k − 1) = 1 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit la matrice B = (2011×13²⁰¹³ 2015×11²⁰¹² ; 3 2).\nQuel est le reste de det(B) modulo 3, et que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le reste est 2 : B est inversible"
+        },
+        {
+          "id": "b",
+          "text": "Le reste est 0 : B n'est pas inversible"
+        },
+        {
+          "id": "c",
+          "text": "Le reste est 1 : B est inversible"
+        },
+        {
+          "id": "d",
+          "text": "Le reste est 0 : on ne peut pas conclure"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a 13 ≡ 1 [3] et 2011 ≡ 1 [3], donc a = 2011×13²⁰¹³ ≡ 1 [3]. De plus 11 ≡ 2 [3], 2²⁰¹² = 4¹⁰⁰⁶ ≡ 1 [3] et 2015 ≡ 2 [3], donc b = 2015×11²⁰¹² ≡ 2 [3]. Or det(B) = 2a − 3b ≡ 2 [3] : ce nombre n'est pas divisible par 3, il n'est donc pas nul et B est inversible ✓.",
+      "difficulty": 3
+    }
+  ]
+}

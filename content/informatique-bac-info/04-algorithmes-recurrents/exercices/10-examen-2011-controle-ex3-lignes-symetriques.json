@@ -1,0 +1,85 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 3 ⭐⭐ : Compter les lignes symétriques",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nQue retourne Nb_Lig_Sym pour cette matrice ?\nligne 1 : 3 8 5 8 3\nligne 2 : 4 1 7 1 4\nligne 3 : 2 6 9 6 5\nligne 4 : 7 0 2 4 7\n",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Les lignes 1 et 2 se lisent pareil dans les deux sens ✓. La ligne 3 oppose 2 et 5 aux extrémités. La ligne 4 oppose 0 et 4 en colonnes 2 et 4. On obtient 2. L'erreur typique est de ne comparer que les extrémités.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nPour tester la ligne l, on compare les paires pour c allant de 1 à une borne h. Quelle est la plus petite valeur de h, parmi celles-ci, qui reste correcte pour tout N ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(N div 2) − 1"
+        },
+        {
+          "id": "b",
+          "text": "(N − 1) div 2"
+        },
+        {
+          "id": "c",
+          "text": "M div 2"
+        },
+        {
+          "id": "d",
+          "text": "N div 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque paire réunit une colonne de la moitié gauche et son image à droite. Il y a N div 2 paires ; la colonne du milieu, si N est impair, est égale à elle-même ✓. (N div 2) − 1 oublie une paire. (N − 1) div 2 en oublie une quand N est pair. M est le nombre de lignes, il ne limite pas les colonnes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nLa fonction utilise un booléen Sym et un compteur Nb. Quel traitement de la ligne l est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+        },
+        {
+          "id": "b",
+          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Sym ← (Mat[l,c] = Mat[l,N−c+1])\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+        },
+        {
+          "id": "c",
+          "text": "Sym ← Faux\nPour c de 1 à N Faire\n  Si Mat[l,c] = Mat[l,N−c+1] Alors Sym ← Vrai\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+        },
+        {
+          "id": "d",
+          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\n  Si Sym Alors Nb ← Nb + 1\nFin Pour"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sym reste vrai seulement si aucune paire ne diffère, et on compte la ligne une fois, après la boucle ✓. Affecter à Sym chaque comparaison peut effacer une différence déjà trouvée. Partir de Faux et passer à Vrai accepte une seule paire égale. Compter dans la boucle compte plusieurs fois la même ligne.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nUn élève écrit, pour chaque ligne l :\nSym ← Vrai\nPour c de 1 à N Faire Sym ← (Mat[l, c] = Mat[l, N − c + 1])\nSi Sym Alors Nb ← Nb + 1\nQue vaut Nb, parti de 0, pour cette matrice ?\nligne 1 : 5 2 8 2 5\nligne 2 : 1 4 6 4 9\nligne 3 : 7 3 0 8 7\nligne 4 : 6 6 1 6 6\n",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Sym est réécrit à chaque passe : seule la dernière, c = N, décide. Elle compare la colonne 5 à la colonne 1. Ces deux cases sont égales aux lignes 1, 3 et 4, pas à la ligne 2. Nb vaut 3 ✓, alors que seules les lignes 1 et 4 sont symétriques.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nUn élève place Sym ← Vrai une seule fois, avant la boucle sur les lignes. Ensuite, pour chaque ligne, Sym passe à Faux dès qu'une paire diffère, puis la ligne est comptée si Sym est vrai. Que vaut Nb pour cette matrice ?\nligne 1 : 4 9 4 9 4\nligne 2 : 2 7 1 7 2\nligne 3 : 8 5 3 6 8\nligne 4 : 1 0 6 0 1\nligne 5 : 3 3 9 3 3\n",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Les lignes 1 et 2 sont comptées. La ligne 3 met Sym à Faux, et rien ne le remet à Vrai : les lignes 4 et 5, pourtant symétriques, sont perdues. Nb vaut 2 ✓ au lieu de 4. Sym doit être réinitialisé à chaque ligne.",
+      "difficulty": 3
+    }
+  ]
+}
