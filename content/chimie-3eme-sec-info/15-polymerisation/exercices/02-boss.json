@@ -1,0 +1,137 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le briseur de chaînes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Voici un morceau d'un polymère d'addition. Quel est son monomère ?\n<svg viewBox=\"0 0 340 130\"><title>Morceau d'une chaîne de polymère dont un carbone sur deux porte deux groupes</title><g stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"><path d=\"M2 65 H12\"/><path d=\"M47 65 H69\"/><path d=\"M103 65 H125\"/><path d=\"M159 65 H181\"/><path d=\"M215 65 H237\"/><path d=\"M271 65 H293\"/><path d=\"M327 65 H338\"/><path d=\"M86 54 V38\"/><path d=\"M86 76 V92\"/><path d=\"M198 54 V38\"/><path d=\"M198 76 V92\"/><path d=\"M310 54 V38\"/><path d=\"M310 76 V92\"/></g><g font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\"><text x=\"30\" y=\"70\">CH₂</text><text x=\"86\" y=\"70\">C</text><text x=\"142\" y=\"70\">CH₂</text><text x=\"198\" y=\"70\">C</text><text x=\"254\" y=\"70\">CH₂</text><text x=\"310\" y=\"70\">C</text><text x=\"86\" y=\"30\">CH₃</text><text x=\"86\" y=\"108\">Cl</text><text x=\"198\" y=\"30\">CH₃</text><text x=\"198\" y=\"108\">Cl</text><text x=\"310\" y=\"30\">CH₃</text><text x=\"310\" y=\"108\">Cl</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH=CHCl"
+        },
+        {
+          "id": "b",
+          "text": "CH₂=CH–CH₂Cl"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–CH(Cl)–CH₃",
+          "misconceptionTag": "phys.poly.monomere-sature"
+        },
+        {
+          "id": "d",
+          "text": "CH₂=C(Cl)–CH₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le motif est –CH₂–C(CH₃)(Cl)– : les deux carbones de chaîne portaient la double liaison, et CH₃ et Cl sont sur le même carbone. Le monomère est CH₂=C(Cl)–CH₃ ✓. Une molécule saturée ne se polymérise pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le pourcentage en masse de chlore dans le PVC, quel que soit son degré de polymérisation ? Données : M(H) = 1 ; M(C) = 12 ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "35,5 %"
+        },
+        {
+          "id": "b",
+          "text": "55,0 %"
+        },
+        {
+          "id": "c",
+          "text": "56,8 %"
+        },
+        {
+          "id": "d",
+          "text": "73,2 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le pourcentage est celui d'un motif C₂H₃Cl de 62,5 g·mol⁻¹ : 35,5 / 62,5 = 0,568, soit 56,8 % ✓. n se simplifie. 55,0 % vient du chloroéthane C₂H₅Cl, et 73,2 % d'un motif à deux chlores.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux sacs de même masse sont en polyéthène. Le sac A a un degré de polymérisation de 1 000, le sac B de 3 000. Compare leurs nombres de macromolécules.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A en contient 3 fois plus que B"
+        },
+        {
+          "id": "b",
+          "text": "B en contient 3 fois plus que A",
+          "misconceptionTag": "phys.poly.macromolecule-confondue-avec-motif"
+        },
+        {
+          "id": "c",
+          "text": "A et B en contiennent autant",
+          "misconceptionTag": "phys.poly.macromolecule-confondue-avec-motif"
+        },
+        {
+          "id": "d",
+          "text": "A en contient 9 fois plus que B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À masse égale, le nombre de chaînes vaut m / M(polymère). Les chaînes de B sont 3 fois plus lourdes, donc 3 fois moins nombreuses : A en contient 3 fois plus ✓. En revanche, les deux sacs ont le même nombre de motifs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On fabrique du nylon : 0,10 mol du diacide HOOC–(CH₂)₄–COOH réagit totalement avec la diamine H₂N–(CH₂)₆–NH₂. Les chaînes sont très longues. Quelle masse d'eau se forme, en g ? Données : M(H₂O) = 18 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3.6,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "Chaque motif vient d'un diacide et d'une diamine et forme 2 liaisons –CO–NH–, donc libère 2 molécules d'eau. Pour 0,10 mol de diacide : 0,20 mol d'eau, soit 0,20 × 18 = 3,6 g ✓. Ne compter qu'une eau par motif donne 1,8 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine dispose de 50 mol de styrène C₈H₈ et les polymérise totalement en polystyrène de degré de polymérisation 1 000. Combien de pinces à linge de 4 g peut-elle mouler avec ce polymère ? Données : M(H) = 1 ; M(C) = 12 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1300,
+        "unit": "pinces"
+      },
+      "explanation": "La masse de polystyrène égale la masse de styrène : 50 × 104 = 5 200 g. Nombre de pinces : 5200 / 4 = 1300 ✓. Le degré de polymérisation ne change pas cette masse.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un PMMA a pour masse molaire 150 000 g·mol⁻¹ ; son monomère est CH₂=C(CH₃)–COOCH₃. Coche toutes les affirmations exactes. Données : M(H) = 1 ; M(C) = 12 ; M(O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un motif a pour masse molaire 100 g·mol⁻¹."
+        },
+        {
+          "id": "b",
+          "text": "Son degré de polymérisation vaut 1 500."
+        },
+        {
+          "id": "c",
+          "text": "La chaîne principale compte cinq carbones par motif."
+        },
+        {
+          "id": "d",
+          "text": "Une macromolécule contient 3 000 atomes d'oxygène."
+        },
+        {
+          "id": "e",
+          "text": "Chaque motif garde une double liaison C=C."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Le monomère est C₅H₈O₂, soit 100 g·mol⁻¹, et n = 150 000 / 100 = 1 500. Chaque motif a 2 oxygènes, donc 3 000 au total. La chaîne principale n'a que les 2 carbones de la double liaison, devenue simple ; la double liaison C=O du groupe latéral n'est pas une C=C.",
+      "difficulty": 3
+    }
+  ]
+}

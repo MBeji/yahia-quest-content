@@ -1,0 +1,132 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : l'arbitre des duels",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Pour cinq métaux notés X, Y, Z, T et U, on sait seulement que X réduit les ions de Y, que Y réduit les ions de Z, et que T réduit les ions de Z et ceux de U. De quel essai connaît-on déjà le résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une lame de X dans les ions de Z"
+        },
+        {
+          "id": "b",
+          "text": "Une lame de X dans les ions de U"
+        },
+        {
+          "id": "c",
+          "text": "Une lame de Y dans les ions de T"
+        },
+        {
+          "id": "d",
+          "text": "Une lame de Z dans les ions de U"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X est avant Y et Y est avant Z, donc X est avant Z : X réduit les ions de Z. On sait seulement que T est avant Z et avant U : rien ne relie X à U, Y à T, ni Z à U.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Classification : Ca, Na, Mg, Al, Mn, Zn, Fe, Ni, Pb, H₂, Cu, Ag, Hg. Un métal M dégage du dihydrogène avec l'acide chlorhydrique, mais reste intact dans une solution d'ions Fe²⁺, même décapé. Quel peut être M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "Le nickel"
+        },
+        {
+          "id": "c",
+          "text": "Le cuivre",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M est avant H₂ et après le fer : le nickel convient. Le zinc et le magnésium réduiraient Fe²⁺, et le cuivre ne dégage pas de dihydrogène avec cet acide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux tubes contiennent chacun 20 mL du même acide chlorhydrique. On met dans l'un un excès de magnésium, dans l'autre un excès d'aluminium, et on attend la fin. Comment se comparent les volumes de dihydrogène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aluminium en donne 1,5 fois plus",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "Le magnésium en donne 1,5 fois plus"
+        },
+        {
+          "id": "c",
+          "text": "Les deux métaux en donnent autant"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium en donne 2 fois plus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le métal est en excès : l'acide est limitant. Dans les deux bilans, 2 ions H₃O⁺ donnent 1 H₂ (6 donnent 3 pour l'aluminium). La même quantité d'acide donne donc le même volume de gaz.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un effluent de 200 mL contient des ions Ag⁺ à 0,15 mol·L⁻¹ et des ions Cu²⁺ à 0,15 mol·L⁻¹. Quelle masse minimale d'aluminium, en g, faut-il pour réduire tous ces ions métalliques ? Donnée : M(Al) = 27 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.81,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(Ag⁺) = n(Cu²⁺) = 0,030 mol. Les ions captent 0,030 + 2 × 0,030 = 0,090 mol d'électrons. Chaque Al en cède 3 : n(Al) = 0,030 mol, soit m = 0,030 × 27 = 0,81 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un métal M, de masse molaire 52 g·mol⁻¹, disparaît dans un excès d'acide dilué : 1,04 g de M donnent 0,020 mol de H₂. Quel cation s'est formé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M⁺"
+        },
+        {
+          "id": "b",
+          "text": "M²⁺"
+        },
+        {
+          "id": "c",
+          "text": "M³⁺"
+        },
+        {
+          "id": "d",
+          "text": "M⁴⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(M) = 1,04 / 52 = 0,020 mol. Les 0,020 mol de H₂ ont capté 0,040 mol d'électrons, soit 2 électrons par atome de M : le cation est M²⁺.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poudre de 5,00 g contient du zinc, du cuivre et de l'argent. Un excès d'acide chlorhydrique dilué en laisse 3,00 g. Ce résidu, lavé, est agité dans un excès de nitrate d'argent jusqu'à disparition du cuivre : il se forme 4,32 g d'argent. Quel était le pourcentage massique d'argent dans la poudre de départ ? Données : M(Cu) = 63,5 ; M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 34.6,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "L'acide n'attaque que le zinc : le résidu de 3,00 g contient le cuivre et l'argent. Puis Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag : n(Ag formé) = 4,32 / 108 = 0,040 mol, donc n(Cu) = 0,020 mol, soit 1,27 g. L'argent de départ pesait 3,00 − 1,27 = 1,73 g : 1,73 / 5,00 × 100 = 34,6 %.",
+      "difficulty": 3
+    }
+  ]
+}

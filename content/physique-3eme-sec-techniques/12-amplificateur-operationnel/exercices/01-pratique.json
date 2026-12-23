@@ -1,0 +1,262 @@
+{
+  "title": "⭐ Exercice : Bornes, régimes et gestes de base",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe à chaque câblage d'un AO le nom du montage.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "u_e sur E⁺ ; S reliée à E⁻ par un fil"
+        },
+        {
+          "id": "l2",
+          "text": "u_e sur E⁺ ; R₁ de E⁻ à la masse, R₂ de S à E⁻"
+        },
+        {
+          "id": "l3",
+          "text": "u_e à travers R₁ sur E⁻ ; R₂ de S à E⁻, E⁺ à la masse"
+        },
+        {
+          "id": "l4",
+          "text": "u_e sur E⁺ ; E⁻ à la masse, S reliée à aucune entrée"
+        },
+        {
+          "id": "r1",
+          "text": "Suiveur"
+        },
+        {
+          "id": "r2",
+          "text": "Amplificateur non inverseur"
+        },
+        {
+          "id": "r3",
+          "text": "Amplificateur inverseur"
+        },
+        {
+          "id": "r4",
+          "text": "Comparateur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le suiveur boucle la sortie par un fil. Le non inverseur reçoit u_e sur E⁺ et une fraction de la sortie sur E⁻. L'inverseur reçoit u_e côté E⁻. Sans liaison entre S et E⁻, l'AO compare.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un montage non inverseur à AO idéal a R₁ = 2,0 kΩ et R₂ = 18 kΩ. La tension d'entrée est continue, u_e = 0,60 V, et la sortie n'est pas saturée. Calcule u_s, en volts.",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "u_s = (1 + R₂/R₁) u_e = (1 + 9) × 0,60 = 6 V. Oublier le 1 donnerait 5,4 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une même tension u est appliquée sur E⁺ d'un premier comparateur, dont E⁻ est à 2,0 V, et sur E⁻ d'un second, dont E⁺ est à 5,0 V. Pour quelles tensions u les deux sorties valent-elles +V_sat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inférieures à 2,0 V",
+          "misconceptionTag": "phys.ao.difference-entrees-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Entre 2,0 et 5,0 V"
+        },
+        {
+          "id": "c",
+          "text": "Supérieures à 5,0 V",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Aucune ne convient",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Premier comparateur : ε = u − 2,0 > 0, donc u > 2,0 V. Second : ε = 5,0 − u > 0, donc u < 5,0 V. Il faut les deux à la fois. « Inférieures à 2,0 V » inverse ε dans le premier, « supérieures à 5,0 V » dans le second ; inverser les deux donnerait u < 2,0 V et u > 5,0 V, ce qui est impossible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que peut-on dire du courant de sortie i_s d'un AO idéal qui alimente un résistor ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est nul, comme les courants i⁺ et i⁻",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Il est fixé par l'AO, pas par la charge"
+        },
+        {
+          "id": "c",
+          "text": "Il sort toujours par S"
+        },
+        {
+          "id": "d",
+          "text": "Il peut sortir par S ou y entrer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seuls les courants d'entrée sont nuls. La sortie débite ou absorbe le courant que demande la charge, grâce à l'alimentation. Son sens dépend du signe de la tension de sortie, et sa valeur dépend de la charge.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un AO de coefficient A_d = 200 000 fonctionne en régime linéaire. On relève v_S = −8,0 V et v_E⁻ = +15 µV. Calcule v_E⁺, en microvolts (avec son signe), à l'unité.",
+      "answerKey": {
+        "value": -25,
+        "tolerance": 0.5,
+        "unit": "µV"
+      },
+      "explanation": "ε = v_S / A_d = −8,0 / 200000 = −40 µV. Comme ε = v_E⁺ − v_E⁻, on a v_E⁺ = −40 + 15 = −25 µV. Prendre ε = v_E⁻ − v_E⁺ donnerait +55 µV.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un montage non inverseur à AO idéal (R₁ = 1,0 kΩ, R₂ = 4,0 kΩ) reçoit u_e = 1,2 V et ne sature pas. Que vaut le potentiel de l'entrée E⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V",
+          "misconceptionTag": "phys.ao.masse-virtuelle-partout"
+        },
+        {
+          "id": "b",
+          "text": "1,2 V"
+        },
+        {
+          "id": "c",
+          "text": "4,8 V"
+        },
+        {
+          "id": "d",
+          "text": "6,0 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ε = 0 : v_E⁻ = v_E⁺ = u_e = 1,2 V. La valeur 0 V n'est vraie que si E⁺ est à la masse. 6,0 V est la tension de sortie, et 4,8 V la tension aux bornes de R₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une charge de résistance R_ch est branchée sans suiveur aux bornes de R₁ d'un diviseur. Comment évolue la tension qu'elle reçoit quand on diminue R_ch ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue de plus en plus"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste fixée par R₁ et R₂",
+          "misconceptionTag": "phys.ao.charge-du-diviseur-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "Elle augmente de plus en plus"
+        },
+        {
+          "id": "d",
+          "text": "Elle tombe d'un coup à zéro"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La charge est en parallèle avec R₁ : plus R_ch est faible, plus la résistance équivalente l'est, et la part de U_e prise par cette association diminue progressivement. La formule R₁ U_e/(R₁ + R₂) ne vaut qu'à vide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un montage non inverseur d'amplification 4, à AO idéal saturant à ±14 V, reçoit une tension continue u_e = −5,0 V. Que vaut u_s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−20 V",
+          "misconceptionTag": "phys.ao.saturation-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "−15 V",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "−14 V"
+        },
+        {
+          "id": "d",
+          "text": "+14 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le calcul linéaire donne 4 × (−5,0) = −20 V, au-delà de la saturation : u_s = −14 V, du signe de l'entrée. −20 V ignore la saturation, −15 V prend 3 (R₂/R₁) comme amplification, +14 V inverse le signe alors que le montage n'inverse pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre la manipulation d'un montage à AO.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrêter l'alimentation ±15 V"
+        },
+        {
+          "id": "b",
+          "text": "Câbler le montage, alimentation à l'arrêt"
+        },
+        {
+          "id": "c",
+          "text": "Faire les observations et les mesures"
+        },
+        {
+          "id": "d",
+          "text": "Mettre en marche le générateur d'entrée"
+        },
+        {
+          "id": "e",
+          "text": "Arrêter le générateur d'entrée"
+        },
+        {
+          "id": "f",
+          "text": "Mettre en marche l'alimentation ±15 V"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "f",
+          "d",
+          "c",
+          "e",
+          "a"
+        ]
+      },
+      "explanation": "On câble hors tension, on alimente l'AO avant d'envoyer un signal à son entrée, on mesure, puis on coupe le signal avant l'alimentation : l'AO ne reçoit jamais de signal sans être alimenté.",
+      "difficulty": 2
+    }
+  ]
+}

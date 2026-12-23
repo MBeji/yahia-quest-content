@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐ Révision (Moyen) : le carnet d'entretien",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans une piqûre d'aluminium, en milieu salé, quel est le rôle du dioxygène dissous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il perce le film d'alumine"
+        },
+        {
+          "id": "b",
+          "text": "Il capte les électrons du métal"
+        },
+        {
+          "id": "c",
+          "text": "Il cède des électrons au métal",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Il précipite avec les ions Al³⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dioxygène est l'oxydant : il capte les électrons de l'aluminium et il est réduit en ions OH⁻. Ce sont les ions Cl⁻ qui percent le film d'alumine, et les ions OH⁻ qui précipitent avec Al³⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux grilles identiques, sans peinture, subissent la même humidité : l'une au bord de la mer, l'autre loin des côtes. Pourquoi la première rouille-t-elle plus vite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sel remplace le dioxygène comme oxydant",
+          "misconceptionTag": "phys.corr.sel-pris-pour-reactif"
+        },
+        {
+          "id": "b",
+          "text": "Le sel rend le fer moins réducteur"
+        },
+        {
+          "id": "c",
+          "text": "La brume marine dissout la rouille déjà formée"
+        },
+        {
+          "id": "d",
+          "text": "Les ions de la brume accélèrent l'attaque"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les ions, en particulier Cl⁻, accélèrent la corrosion. L'oxydant reste le dioxygène et l'eau reste nécessaire : le sel ne les remplace pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une électrode de magnésium a cédé 0,60 mol d'électrons en protégeant un réservoir. Quelle masse de magnésium, en g, a été rongée ? M(Mg) = 24 g·mol⁻¹.",
+      "answerKey": {
+        "value": 7.2,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "Mg → Mg²⁺ + 2 e⁻ : n(Mg) = 0,60 / 2 = 0,30 mol, soit 0,30 × 24 = 7,2 g.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une cuve de 6,0 m² de surface attaquée a perdu 4,8 kg de métal en 2 ans. Quelle est la perte, en kg, par mètre carré et par an ?",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.005,
+        "unit": "kg·m⁻²·an⁻¹"
+      },
+      "explanation": "Par mètre carré : 4,8 / 6,0 = 0,80 kg en 2 ans, donc 0,80 / 2 = 0,4 kg par an.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une fouille, les outils en fer sont presque entièrement rongés, alors que les statuettes en bronze (alliage de cuivre et d'étain) sont bien conservées. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fer, moins réducteur que le cuivre, s'est oxydé seul",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "Le bronze, sans fer, ne donne pas de rouille poreuse"
+        },
+        {
+          "id": "c",
+          "text": "Le bronze ne réagit ni avec l'air ni avec le sol humide",
+          "misconceptionTag": "phys.corr.metal-sans-rouille-cru-inerte"
+        },
+        {
+          "id": "d",
+          "text": "Le bronze s'est couvert de rouille, qui l'a protégé",
+          "misconceptionTag": "phys.corr.rouille-crue-protectrice"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La rouille ne se forme que sur le fer et ses alliages ; poreuse, elle laisse l'attaque continuer jusqu'au cœur de l'outil. Le bronze se corrode aussi, mais il ne rouille pas et résiste bien mieux.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les affirmations exactes sur la rouille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle contient du fer à l'état d'ions Fe³⁺"
+        },
+        {
+          "id": "b",
+          "text": "Elle se forme aussi sur une gouttière en zinc"
+        },
+        {
+          "id": "c",
+          "text": "Elle laisse passer l'eau et le dioxygène"
+        },
+        {
+          "id": "d",
+          "text": "Elle finit par protéger le fer situé dessous"
+        },
+        {
+          "id": "e",
+          "text": "Sa formation demande la présence d'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "La rouille est un mélange de composés du fer (III) hydratés, poreux : l'eau et le dioxygène la traversent. Elle ne se forme pas sans eau. Elle ne protège pas le fer, et le zinc ne rouille pas.",
+      "difficulty": 2
+    }
+  ]
+}
