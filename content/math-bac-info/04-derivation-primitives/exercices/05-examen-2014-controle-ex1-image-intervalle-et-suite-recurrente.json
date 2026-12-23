@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 1 ⭐⭐⭐ : variations, image d'un intervalle et suite récurrente uₙ₊₁ = f(uₙ)",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; 4] par f(x) = 4/(5 − x).\nQuel argument établit que f([1 ; 4]) = [1 ; 4] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) = 1 et f(4) = 4, ce qui suffit quel que soit le sens de variation de f"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −4/(5 − x)² < 0, donc f([1 ; 4]) = [f(4) ; f(1)]"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 4/(5 − x)² > 0, donc f([1 ; 4]) = [f(1) ; f(4)]"
+        },
+        {
+          "id": "d",
+          "text": "f est définie sur [1 ; 4], donc elle renvoie cet intervalle sur lui-même"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée de 4/v est −4v′/v². Avec v(x) = 5 − x et v′(x) = −1, on obtient f′(x) = 4/(5 − x)² > 0. f est continue et strictement croissante, donc f([1 ; 4]) = [f(1) ; f(4)] = [1 ; 4] ✓. Les seules images des bornes ne suffisent pas sans le sens de variation, et la dérivée de 5 − x vaut −1, non 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; 4] par f(x) = 4/(5 − x). Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On trace la courbe (C) de f et la droite Δ : y = x.\nComment placer, sans calcul, le point d'abscisse u₁ sur l'axe des abscisses à partir de celui d'abscisse u₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monter jusqu'à (C), rejoindre Δ horizontalement, puis descendre sur l'axe"
+        },
+        {
+          "id": "b",
+          "text": "Monter jusqu'à Δ, rejoindre (C) horizontalement, puis descendre sur l'axe"
+        },
+        {
+          "id": "c",
+          "text": "Monter jusqu'à (C), rejoindre Δ verticalement, puis descendre sur l'axe"
+        },
+        {
+          "id": "d",
+          "text": "Monter jusqu'à Δ, puis rejoindre horizontalement l'axe des ordonnées"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La verticale en u₀ coupe (C) à la hauteur f(u₀) = u₁. L'horizontale menée de ce point coupe Δ au point d'abscisse u₁, puisque y = x sur Δ ; la verticale ramène cette abscisse sur l'axe ✓. Passer d'abord par Δ puis par (C) cherche un antécédent de u₀ au lieu de son image.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; 4] par f(x) = 4/(5 − x). Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On admet que 1 ≤ uₙ ≤ 4 pour tout n.\nQuel raisonnement prouve que la suite (uₙ) est décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ = 2 est inférieur à u₀ = 3, donc la suite décroît à tous les rangs"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 1)(uₙ − 4)/(5 − uₙ), négatif ou nul"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (uₙ + 1)(uₙ + 4)/(5 − uₙ), négatif ou nul"
+        },
+        {
+          "id": "d",
+          "text": "f(uₙ) reste dans [1 ; 4], donc chaque terme est inférieur au précédent"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = [4 − uₙ(5 − uₙ)]/(5 − uₙ) = (uₙ² − 5uₙ + 4)/(5 − uₙ) = (uₙ − 1)(uₙ − 4)/(5 − uₙ). Sur [1 ; 4], uₙ − 1 ≥ 0, uₙ − 4 ≤ 0 et 5 − uₙ > 0 : la différence est négative ou nulle ✓. Un premier pas qui descend ne prouve rien pour les rangs suivants, et rester dans un intervalle ne donne aucun ordre entre deux termes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; 4] par f(x) = 4/(5 − x). Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). La suite (uₙ) est décroissante et vérifie 1 ≤ uₙ ≤ 4 pour tout n.\nQuelle est sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5/2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Décroissante et minorée, (uₙ) converge vers ℓ, et f est continue : ℓ = 4/(5 − ℓ), soit ℓ² − 5ℓ + 4 = 0, donc ℓ = 1 ou ℓ = 4. La suite décroît à partir de u₀ = 3, donc ℓ ≤ 3 : ℓ = 1 ✓. La solution 4 de l'équation est à écarter.",
+      "difficulty": 3
+    }
+  ]
+}
