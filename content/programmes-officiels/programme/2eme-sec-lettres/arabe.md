@@ -7468,6 +7468,8 @@ Règle encadrée par une flèche ← :
 
 #### معاني الأوزان (p.270–273)
 
+Le manuel titre « معاني » pour أفعل، فعّل، تفعّل، تفاعل، افتعل، انفعل، استفعل, et « **من معاني** » pour فاعل، افعلّ، افعالّ، افعوعل : pour ces quatre-là, la liste est déclarée incomplète.
+
 Les exemples de أفعل et de فعّل sont **soulignés** dans le manuel ; le reste de la ligne est la glose.
 
 **أفعل (p.270)**
@@ -7495,7 +7497,7 @@ Les exemples de أفعل et de فعّل sont **soulignés** dans le manuel ; le 
 
 « وتَشَيّعتَ » : vocalisation imprimée [sic].
 
-**فاعل (p.272)**
+**من معاني فاعل (p.272)**
 > - المشاركة: جَالَسْتُهُ، واسْتفدتُ كثيرًا مِنْ مُجَالَسَتِهِ أي شاركته الجلوس. (1)  
 
 Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفاعل :
@@ -7522,7 +7524,7 @@ Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفا
 > المطاوعة.  
 > - القيام بالفعل تلقائيّا: انْبَطَحَ السّبّاحُ ثُمّ انْقَلَبَ على بَطْنِهِ: أي أنّ السبّاحَ بطح نفسه ثمّ قلبها بصورة تلقائيّة.  
 
-**افعلّ (p.272)**
+**من معاني افعلّ (p.272)**
 > - الاتّصاف بلون أو عيب: نزَلَ الثّلْجُ فابْيَضّتِ الأرْضُ / اعْوَجَّ البَابُ  
 
 **استفعل (p.272–273)**
@@ -7531,10 +7533,10 @@ Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفا
 > - التحوّل من حالة إلى أخرى : اسْتَغْنَى الرّجُلُ بعدَ فقْرٍ: أي صار غنيّا.  
 > - التشبّه بالشيء : اسْتَأْسَدَ الجُنْدِيُّ : أي تشبّه في استبساله بالأسد.  
 
-**افعالّ (p.273)**
+**من معاني افعالّ (p.273)**
 > - الاتّصاف بلون أو عيب: احمارّ وجْهُهُ خجَلاً  
 
-**افعوعل (p.273)**
+**من معاني افعوعل (p.273)**
 > - المبالغة والتكثير: « اخْشَوْشَنُوا فإنّ الحضارةَ لا تدومُ.» (حديث)  
 > - الاتّصاف بصفة: احْدَوْدَبَ ظَهْرُهُ  
 
@@ -7597,7 +7599,9 @@ p.273, après les autres أوزان :
 | اعتبار الشيء على صفة | | | | | | | | | + | | |
 | التشبّه بالشّيء | | | | | | | | | + | | |
 
-> المطلوب : عدْ إلى الجدول وأدخل معاني المزيد المذكورة في جمل.  
+> المطلوب : عدْ إلى الجدول وأدخل معاني المزيد المذكورة في جمل.
+
+En-tête « افَعَلّ » : imprimé ainsi [sic], lire افْعَلَّ.  
 
 ⚠️ Le tableau ne coche « القيام بالفعل تلقائيّا » que pour انفعل, alors que la liste de p.272 l'attribue **aussi** à افتعل (« اجْتَمَعَ أفرادُ العائِلَةِ... »). Ne pas donner افتعل comme réponse fausse pour ce sens.
 
@@ -7814,6 +7818,14 @@ Noms **soulignés** (relevé à l'image) : **مُرَادُهُ · النّظْ�
 > لا يَعْشَقُ الّدّهْرَ إلاَّ ذِكْرَ مَعْرَكَةٍ — أوْ خَوْضَ مَهْلَكَةٍ أوْ ضَرْبَ هِنْدِيِّ  
 > فلَوْ بَصُرْتَ بِهِ يُصْغِي وأُنْشِدُهُ — قُلْتَ النّواسيُّ يُشْجِي قَلْبَ عُذْرِيِّ  
 
+⚠️ Points fragiles de la p.279, toujours avec le cadre « حسب الكتاب » ou hors question :
+
+- « سماء- سماويّ » est donné comme قلب الهمزة واوا, alors que la règle de la همزة منقلبة عن أصل dit « يرجّح إبقاؤها » (بناء- بنائيّ). Les deux formes sont admises : ne donner ni سمائيّ ni سماويّ comme réponse fausse.
+- « ماء » est donné pour une همزة أصليّة ; elle vient en réalité d'un هاء (م،و،ه). Ne pas bâtir d'item sur ce classement.
+- ياء مشدّدة : aucune règle formulée, trois exemples seulement (حيّ، نبيّ، عليّ) ; ne pas généraliser à كرسيّ ou شافعيّ.
+- مقصور dont l'alif est après la troisième lettre (nuance de l'auditeur, non sourcée) : la forme en واو est admise pour une alif quatrième à deuxième lettre ساكنة (مَلْهَى ← مَلْهِيّ / مَلْهَوِيّ) ; à partir de la cinquième, la règle classique est la chute, mais des formes en واو circulent (مُصْطَفَوِيّ).
+- Le manuel range سماء et يد parmi « الكلمات المسطّرة », mais « سماويًّا » et « اليَدَويّةِ » sont en gras, non soulignés.
+
 « عملهأو », « شاعرُ كوفيٌّ », « يتاء التأنيث », « االمنقوص », « بدرٌالدّين », « عربّيّ », « الّدّهْرَ » : imprimés ainsi [sic].
 
 #### 5-3 المصدر الصّناعي (p.281)
@@ -7926,6 +7938,7 @@ Noms **soulignés** (relevé à l'image) : **مُرَادُهُ · النّظْ�
 - **Bornes de scope** :
   - ✅ **INCLUS** : les règles, tableaux, exemples et exercices des p.267–283 ; les sens du مزيد **avec les exemples du manuel** ; les cas de نسبة et de تصغير listés.
   - ⛔ **EXCLU** :
+    - sans le cadre « حسب الكتاب » : le partage قياسيّة / سماعيّة (p.275), la نسبة au مقصور après la troisième lettre (p.279) ; et tout item sur سماء ou ماء (p.279) ;
     - tout corrigé présenté comme officiel : les exercices n'ont **aucune réponse imprimée** ;
     - les dérivés annoncés sans leçon propre : اسم الفاعل, اسم المفعول, المصدر (seulement définis ou cités, p.269–270), اسم الآلة, اسم الزمان والمكان ;
     - les sens du مزيد **hors liste** du manuel, présentés comme siens ; les أوزان rares (افعوّل…) ;
