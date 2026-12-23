@@ -67,17 +67,6 @@
     },
     {
       "type": "numeric",
-      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. L'engrenage cylindrique (36, 5) a un module m = 2 mm, un entraxe a = 58 mm et un rapport r = N5 / N36 = 11/18.\nCombien de dents la roue menante (36) a-t-elle ?",
-      "answerKey": {
-        "value": 22,
-        "tolerance": 0,
-        "unit": "dents"
-      },
-      "explanation": "a = m × (Z36 + Z5) / 2 donne Z36 + Z5 = 2 × 58 / 2 = 58. Comme r = Z36 / Z5 = 11/18, on a Z36 = 11k et Z5 = 18k avec 29k = 58, soit k = 2 et Z36 = 22.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
       "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\n<svg viewBox=\"0 0 340 190\"><title>Schéma de principe : engrenage 29-8 puis engrenage 36-5</title><line x1=\"40\" y1=\"25\" x2=\"90\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"5\" width=\"14\" height=\"40\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"90\" y=\"45\" width=\"14\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"85\" x2=\"230\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"63\" width=\"14\" height=\"44\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"107\" width=\"14\" height=\"72\" fill=\"#bbf7d0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"180\" y1=\"143\" x2=\"300\" y2=\"143\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"38\" y=\"16\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">moteur</text><text x=\"116\" y=\"20\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><text x=\"116\" y=\"115\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"222\" y=\"72\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">36</text><text x=\"222\" y=\"170\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"300\" y=\"135\" font-size=\"11\" font-weight=\"600\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">vis (19)</text></svg>\nCalcule le rapport global rg = N vis / N moteur, arrondi au millième.",
       "answerKey": {
         "value": 0.306,
@@ -97,6 +86,17 @@
       },
       "explanation": "nv = 131 × (25 / 50) × (11 / 18) ≈ 40 tours. La vis tourne moins que le moteur, dans le rapport global du réducteur.",
       "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. L'engrenage cylindrique (36, 5) a un module m = 2 mm, un entraxe a = 58 mm et un rapport r = N5 / N36 = 11/18.\nCombien de dents la roue menante (36) a-t-elle ?",
+      "answerKey": {
+        "value": 22,
+        "tolerance": 0,
+        "unit": "dents"
+      },
+      "explanation": "a = m × (Z36 + Z5) / 2 donne Z36 + Z5 = 2 × 58 / 2 = 58. Comme r = Z36 / Z5 = 11/18, on a Z36 = 11k et Z5 = 18k avec 29k = 58, soit k = 2 et Z36 = 22.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
