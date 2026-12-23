@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 2 ⭐⭐⭐ : sous-graphe, coloration, parcours eulérien, graphe orienté et puissance d'ordre 5",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Dans un manège, cinq appareils de jeux A, B, C, D, E sont reliés par des allées ; le graphe G ci-dessous les modélise. Quelle est la nature du sous-graphe formé par les sommets B, C et D, et quel est son ordre ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe non orienté des allées : sommets A, B, C, D, E et six arêtes</title><line x1=\"60\" y1=\"50\" x2=\"190\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"235\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"235\" x2=\"190\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 187.2 57.7 Q 168 145 187.2 232.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"45\" x2=\"320\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 312.8 155.8 Q 272.1 217.2 202.3 240.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complet, d'ordre 5"
+        },
+        {
+          "id": "b",
+          "text": "Complet, d'ordre 3"
+        },
+        {
+          "id": "c",
+          "text": "Non complet, d'ordre 3"
+        },
+        {
+          "id": "d",
+          "text": "Non complet, d'ordre 5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les trois sommets B, C et D sont deux à deux reliés (BC, CD et BD) : le sous-graphe est complet. Son ordre est son nombre de sommets, soit 3, et non celui du graphe entier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un manège, cinq appareils de jeux A, B, C, D, E sont reliés par des allées ; le graphe G ci-dessous les modélise. On éclaire les appareils de sorte que deux appareils reliés par une allée aient des couleurs différentes. Quel est le nombre minimal γ de couleurs, avec sa justification ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe non orienté des allées : sommets A, B, C, D, E et six arêtes</title><line x1=\"60\" y1=\"50\" x2=\"190\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"235\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"235\" x2=\"190\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 187.2 57.7 Q 168 145 187.2 232.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"45\" x2=\"320\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 312.8 155.8 Q 272.1 217.2 202.3 240.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "γ = 4 : le plus grand degré vaut 3, plus une couleur"
+        },
+        {
+          "id": "b",
+          "text": "γ = 2 : on alterne deux couleurs tout autour du plan"
+        },
+        {
+          "id": "c",
+          "text": "γ = 5 : les cinq appareils ont chacun leur couleur"
+        },
+        {
+          "id": "d",
+          "text": "γ = 3 : B, C, D en exigent trois, et trois suffisent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B, C et D sont deux à deux adjacents : γ ≥ 3. Le plus grand degré vaut 3 : γ ≤ 4. La coloration A : 1, B : 2, C : 3, D : 1, E : 2 n'utilise que trois couleurs, donc γ = 3. La majoration par Δ + 1 n'est pas toujours atteinte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un manège, cinq appareils de jeux A, B, C, D, E sont reliés par des allées ; le graphe G ci-dessous les modélise. Qu'est-ce qui justifie que l'on peut parcourir toutes les allées sans passer deux fois par la même ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe non orienté des allées : sommets A, B, C, D, E et six arêtes</title><line x1=\"60\" y1=\"50\" x2=\"190\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"235\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"235\" x2=\"190\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 187.2 57.7 Q 168 145 187.2 232.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"45\" x2=\"320\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 312.8 155.8 Q 272.1 217.2 202.3 240.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "G est connexe, et ses seuls sommets impairs sont B et D"
+        },
+        {
+          "id": "b",
+          "text": "G est connexe et tous ses sommets sont de degré pair"
+        },
+        {
+          "id": "c",
+          "text": "G contient un triangle qui relie B, C et D entre eux"
+        },
+        {
+          "id": "d",
+          "text": "La somme des degrés de G vaut 12, qui est un nombre pair"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les degrés de A, B, C, D et E sont 2, 3, 2, 3 et 2. Un graphe connexe qui a exactement deux sommets de degré impair admet une chaîne eulérienne, ici de B à D. La parité de la somme des degrés vaut pour tout graphe et ne prouve rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le plan de circulation des allées d'un manège. On note M sa matrice associée, sommets dans l'ordre alphabétique. Quelles sont la ligne et la colonne de D ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe orienté G′ de sommets A, B, C, D, E à dix arcs</title><line x1=\"73\" y1=\"49.5\" x2=\"177\" y2=\"45.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177,45.5 168.2,49.8 167.9,41.8\" fill=\"#0f172a\"/><path d=\"M 57.5 62.8 Q 42 142.5 57.5 222.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"57.5,222.2 51.9,214.2 59.7,212.6\" fill=\"#0f172a\"/><path d=\"M 62.5 222.2 Q 78 142.5 62.5 62.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.5,62.8 68.1,70.8 60.3,72.4\" fill=\"#0f172a\"/><path d=\"M 72.2 239.4 Q 123.6 257.9 177.2 247.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177.2,247.5 169.2,253.1 167.6,245.3\" fill=\"#0f172a\"/><path d=\"M 177.8 240.6 Q 126.4 222.1 72.8 232.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"72.8,232.5 80.8,226.9 82.4,234.7\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"58\" x2=\"190\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"190,232 186,223 194,223\" fill=\"#0f172a\"/><path d=\"M 198.4 55 Q 244 109.3 308.2 139.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"308.2,139.5 298.4,139.3 301.8,132\" fill=\"#0f172a\"/><path d=\"M 311.6 135 Q 266 80.7 201.8 50.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"201.8,50.5 211.6,50.7 208.2,58\" fill=\"#0f172a\"/><path d=\"M 308.2 150.5 Q 244 180.7 198.4 235\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"198.4,235 201.1,225.6 207.2,230.7\" fill=\"#0f172a\"/><path d=\"M 201.8 239.5 Q 266 209.3 311.6 155\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"311.6,155 308.9,164.4 302.8,159.3\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "ligne (0 1 1 0 1) ; colonne (0 0 1 0 1)"
+        },
+        {
+          "id": "b",
+          "text": "ligne (0 0 1 0 1) ; colonne (0 0 1 0 1)"
+        },
+        {
+          "id": "c",
+          "text": "ligne (0 0 1 0 1) ; colonne (0 1 1 0 1)"
+        },
+        {
+          "id": "d",
+          "text": "ligne (0 1 1 0 1) ; colonne (0 1 1 0 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne de D décrit les arcs qui partent de D, vers C et E : (0 0 1 0 1). La colonne de D décrit les arcs qui arrivent en D, depuis B, C et E : (0 1 1 0 1). L'arc entre B et D est à sens unique, de B vers D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le plan de circulation des allées d'un manège. Sa matrice associée M (ordre alphabétique) vérifie M⁵ = (1 6 9 6 10 ; 4 5 7 11 5 ; 4 6 6 11 5 ; 1 5 10 6 10 ; 6 5 5 14 2). Combien de chaînes de longueur 5 vont de D à B, et laquelle en est une ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe orienté G′ de sommets A, B, C, D, E à dix arcs</title><line x1=\"73\" y1=\"49.5\" x2=\"177\" y2=\"45.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177,45.5 168.2,49.8 167.9,41.8\" fill=\"#0f172a\"/><path d=\"M 57.5 62.8 Q 42 142.5 57.5 222.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"57.5,222.2 51.9,214.2 59.7,212.6\" fill=\"#0f172a\"/><path d=\"M 62.5 222.2 Q 78 142.5 62.5 62.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.5,62.8 68.1,70.8 60.3,72.4\" fill=\"#0f172a\"/><path d=\"M 72.2 239.4 Q 123.6 257.9 177.2 247.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177.2,247.5 169.2,253.1 167.6,245.3\" fill=\"#0f172a\"/><path d=\"M 177.8 240.6 Q 126.4 222.1 72.8 232.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"72.8,232.5 80.8,226.9 82.4,234.7\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"58\" x2=\"190\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"190,232 186,223 194,223\" fill=\"#0f172a\"/><path d=\"M 198.4 55 Q 244 109.3 308.2 139.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"308.2,139.5 298.4,139.3 301.8,132\" fill=\"#0f172a\"/><path d=\"M 311.6 135 Q 266 80.7 201.8 50.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"201.8,50.5 211.6,50.7 208.2,58\" fill=\"#0f172a\"/><path d=\"M 308.2 150.5 Q 244 180.7 198.4 235\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"198.4,235 201.1,225.6 207.2,230.7\" fill=\"#0f172a\"/><path d=\"M 201.8 239.5 Q 266 209.3 311.6 155\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"311.6,155 308.9,164.4 302.8,159.3\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "11 chaînes, dont D-C-B-D-C-B"
+        },
+        {
+          "id": "b",
+          "text": "5 chaînes, dont D-C-B-D-C-B"
+        },
+        {
+          "id": "c",
+          "text": "5 chaînes, dont D-B-C-D-C-B"
+        },
+        {
+          "id": "d",
+          "text": "11 chaînes, dont D-B-C-D-C-B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On lit le coefficient de la ligne D et de la colonne B de M⁵ : 5. La chaîne D-C-B-D-C-B suit les arcs D vers C, C vers B et B vers D, et compte bien cinq arcs. Il n'y a pas d'arc de D vers B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le plan de circulation des allées d'un manège. Sa matrice associée M vérifie M⁵ = (1 6 9 6 10 ; 4 5 7 11 5 ; 4 6 6 11 5 ; 1 5 10 6 10 ; 6 5 5 14 2). Combien de chaînes fermées de longueur 5 compte-t-on, tous points de départ confondus ?\n<svg viewBox=\"0 0 380 295\"><title>Graphe orienté G′ de sommets A, B, C, D, E à dix arcs</title><line x1=\"73\" y1=\"49.5\" x2=\"177\" y2=\"45.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177,45.5 168.2,49.8 167.9,41.8\" fill=\"#0f172a\"/><path d=\"M 57.5 62.8 Q 42 142.5 57.5 222.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"57.5,222.2 51.9,214.2 59.7,212.6\" fill=\"#0f172a\"/><path d=\"M 62.5 222.2 Q 78 142.5 62.5 62.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.5,62.8 68.1,70.8 60.3,72.4\" fill=\"#0f172a\"/><path d=\"M 72.2 239.4 Q 123.6 257.9 177.2 247.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"177.2,247.5 169.2,253.1 167.6,245.3\" fill=\"#0f172a\"/><path d=\"M 177.8 240.6 Q 126.4 222.1 72.8 232.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"72.8,232.5 80.8,226.9 82.4,234.7\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"58\" x2=\"190\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"190,232 186,223 194,223\" fill=\"#0f172a\"/><path d=\"M 198.4 55 Q 244 109.3 308.2 139.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"308.2,139.5 298.4,139.3 301.8,132\" fill=\"#0f172a\"/><path d=\"M 311.6 135 Q 266 80.7 201.8 50.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"201.8,50.5 211.6,50.7 208.2,58\" fill=\"#0f172a\"/><path d=\"M 308.2 150.5 Q 244 180.7 198.4 235\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"198.4,235 201.1,225.6 207.2,230.7\" fill=\"#0f172a\"/><path d=\"M 201.8 239.5 Q 266 209.3 311.6 155\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"311.6,155 308.9,164.4 302.8,159.3\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"190\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"320\" cy=\"145\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"149.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"190\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"60\" cy=\"235\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"239.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "160"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une chaîne fermée revient à son point de départ : on la compte sur la diagonale de M⁵. La somme des coefficients diagonaux est 1 + 5 + 6 + 6 + 2 = 20. Par exemple, D-E-A-B-C-D est une chaîne fermée de longueur 5.",
+      "difficulty": 3
+    }
+  ]
+}

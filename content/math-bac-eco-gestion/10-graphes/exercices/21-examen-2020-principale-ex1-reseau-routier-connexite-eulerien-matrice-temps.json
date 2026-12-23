@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 1 ⭐⭐⭐ : réseau routier pondéré, connexité, parcours eulériens, matrice associée et temps de trajet",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Chaque matin, un médecin part de son domicile D, passe par l'école E, le collège C, le lycée L et le lieu de travail T de sa femme, puis rejoint son hôpital H. Le graphe G ci-dessous représente les routes, avec les temps de parcours en minutes. Lequel de ces constats suffit à justifier que G est connexe ?\n<svg viewBox=\"0 0 400 310\"><title>Réseau routier : sommets D, E, C, L, T, H et neuf routes, avec la durée en minutes écrite à côté de chacune ; la route directe de D à H passe par le haut</title><path d=\"M 41.8 153.9 Q 200 -105 358.2 153.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"285\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"265\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"122.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"277.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"110.7\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"289.3\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">9</text><text x=\"176.7\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"223.3\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"176.7\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"223.3\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><circle cx=\"35\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"365\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"365\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">H</text><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"285\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"289.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">T</text><circle cx=\"135\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"265\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">L</text><text x=\"200\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">10</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chaîne D-E-C-T-L-E-H passe par les six sommets de G"
+        },
+        {
+          "id": "b",
+          "text": "Chaque sommet est l'extrémité d'au moins deux routes"
+        },
+        {
+          "id": "c",
+          "text": "La route D-H relie directement le domicile à l'hôpital"
+        },
+        {
+          "id": "d",
+          "text": "La somme des degrés, 18, est le double des 9 routes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un graphe est connexe si deux sommets quelconques sont reliés par une chaîne. Une chaîne qui passe par les six sommets le prouve. Deux routes par sommet n'excluent pas deux circuits séparés ; la route D-H ne concerne que deux sommets ; l'égalité sur la somme des degrés vaut pour tout graphe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chaque matin, un médecin part de son domicile D, passe par l'école E, le collège C, le lycée L et le lieu de travail T de sa femme, puis rejoint son hôpital H. Le graphe G ci-dessous représente les routes, avec les temps de parcours en minutes. Pourquoi G n'admet-il pas de cycle eulérien ?\n<svg viewBox=\"0 0 400 310\"><title>Réseau routier : sommets D, E, C, L, T, H et neuf routes, avec la durée en minutes écrite à côté de chacune ; la route directe de D à H passe par le haut</title><path d=\"M 41.8 153.9 Q 200 -105 358.2 153.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"285\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"265\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"122.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"277.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"110.7\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"289.3\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">9</text><text x=\"176.7\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"223.3\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"176.7\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"223.3\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><circle cx=\"35\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"365\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"365\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">H</text><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"285\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"289.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">T</text><circle cx=\"135\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"265\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">L</text><text x=\"200\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">10</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Car les sommets C et L sont de degré seulement 2"
+        },
+        {
+          "id": "b",
+          "text": "Car les six sommets n'ont pas tous le même degré"
+        },
+        {
+          "id": "c",
+          "text": "Car les deux sommets D et H sont de degré impair"
+        },
+        {
+          "id": "d",
+          "text": "Car une route directe relie déjà D au sommet H"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les degrés de C, D, E, H, L et T sont 2, 3, 4, 3, 2 et 4. Un cycle eulérien exige que tous les degrés soient pairs, ce qui n'est pas le cas de D et de H. Des degrés pairs mais différents, comme 2 et 4, ne posent aucun problème.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chaque matin, un médecin part de son domicile D, passe par l'école E, le collège C, le lycée L et le lieu de travail T de sa femme, puis rejoint son hôpital H. Le graphe G ci-dessous représente les routes, avec les temps de parcours en minutes. Laquelle de ces suites de sommets est une chaîne eulérienne de G ?\n<svg viewBox=\"0 0 400 310\"><title>Réseau routier : sommets D, E, C, L, T, H et neuf routes, avec la durée en minutes écrite à côté de chacune ; la route directe de D à H passe par le haut</title><path d=\"M 41.8 153.9 Q 200 -105 358.2 153.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"285\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"265\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"122.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"277.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"110.7\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"289.3\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">9</text><text x=\"176.7\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"223.3\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"176.7\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"223.3\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><circle cx=\"35\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"365\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"365\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">H</text><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"285\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"289.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">T</text><circle cx=\"135\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"265\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">L</text><text x=\"200\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">10</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "D-H-E-D-T-C-E-H-T-H"
+        },
+        {
+          "id": "b",
+          "text": "D-H-E-D-T-C-E-L-T-D"
+        },
+        {
+          "id": "c",
+          "text": "D-E-C-T-L-E-H-D-T-C"
+        },
+        {
+          "id": "d",
+          "text": "D-H-E-D-T-C-E-L-T-H"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une chaîne eulérienne emprunte chacune des 9 routes une fois et une seule : elle compte 10 sommets, et, D et H étant les seuls sommets de degré impair, elle va de l'un à l'autre. La suite D, H, E, D, T, C, E, L, T, H convient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque matin, un médecin part de son domicile D, passe par l'école E, le collège C, le lycée L et le lieu de travail T de sa femme, puis rejoint son hôpital H. Le graphe G ci-dessous représente les routes, avec les temps de parcours en minutes. On écrit la matrice associée à G, les sommets dans l'ordre C, D, E, H, L, T. Quelle est la ligne de H ?\n<svg viewBox=\"0 0 400 310\"><title>Réseau routier : sommets D, E, C, L, T, H et neuf routes, avec la durée en minutes écrite à côté de chacune ; la route directe de D à H passe par le haut</title><path d=\"M 41.8 153.9 Q 200 -105 358.2 153.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"285\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"265\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"122.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"277.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"110.7\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"289.3\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">9</text><text x=\"176.7\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"223.3\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"176.7\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"223.3\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><circle cx=\"35\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"365\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"365\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">H</text><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"285\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"289.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">T</text><circle cx=\"135\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"265\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">L</text><text x=\"200\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">10</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 1 1 1 0 1)"
+        },
+        {
+          "id": "b",
+          "text": "(0 1 1 0 0 1)"
+        },
+        {
+          "id": "c",
+          "text": "(0 0 1 0 0 1)"
+        },
+        {
+          "id": "d",
+          "text": "(0 0 1 1 0 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne de H porte un 1 pour chacun de ses voisins D, E et T, la route directe D-H comprise, et un 0 ailleurs : (0 1 1 0 0 1). Sans boucle, le coefficient de H avec lui-même est nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque matin, un médecin part de son domicile D, passe par l'école E, le collège C, le lycée L et le lieu de travail T de sa femme, puis rejoint son hôpital H. Le graphe G ci-dessous représente les routes, avec les temps de parcours en minutes. Il part à 7 h 25, doit atteindre H à 8 h 00 au plus tard, passe par E, C, L et T, et n'emprunte aucune route deux fois. Peut-il être à l'heure ?\n<svg viewBox=\"0 0 400 310\"><title>Réseau routier : sommets D, E, C, L, T, H et neuf routes, avec la durée en minutes écrite à côté de chacune ; la route directe de D à H passe par le haut</title><path d=\"M 41.8 153.9 Q 200 -105 358.2 153.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"165\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"285\" x2=\"365\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200\" y1=\"85\" x2=\"265\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"185\" x2=\"200\" y2=\"285\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"122.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"277.5\" y=\"139.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"110.7\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"289.3\" y=\"238.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">9</text><text x=\"176.7\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"223.3\" y=\"145.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><text x=\"176.7\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"223.3\" y=\"233.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7</text><circle cx=\"35\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"365\" cy=\"165\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"365\" y=\"169.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">H</text><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"89.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"285\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"289.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">T</text><circle cx=\"135\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"265\" cy=\"185\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"265\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">L</text><text x=\"200\" y=\"17\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f6e56\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">10</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : un trajet de 35 minutes le mène à H à 8 h 00 précises"
+        },
+        {
+          "id": "b",
+          "text": "Non : le trajet le plus court qui convient dure 39 minutes"
+        },
+        {
+          "id": "c",
+          "text": "Non : parcourir toutes les routes du réseau prend 60 minutes"
+        },
+        {
+          "id": "d",
+          "text": "Oui : un trajet de 10 minutes le mène à H dès 7 h 35"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il dispose de 35 minutes. La chaîne D-E-C-T-L-E-H passe par les quatre lieux sans reprendre de route et dure 6 + 6 + 5 + 7 + 6 + 5 = 35 minutes : il arrive à 8 h 00. Il n'est pas obligé d'emprunter toutes les routes, et la route directe D-H saute les lieux à desservir.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 2 ⭐⭐ : graphe orienté défini par sa matrice, arcs sortants et entrants, parcours eulériens et carré de la matrice",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. Que valent les couples (d⁺ ; d⁻) des sommets A et E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : (2 ; 2) et E : (2 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "A : (2 ; 1) et E : (1 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "A : (2 ; 2) et E : (1 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "A : (2 ; 1) et E : (2 ; 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme de la ligne d'un sommet donne d⁺, celle de sa colonne donne d⁻. La ligne A et la colonne A contiennent chacune deux 1 : (2 ; 2). La ligne E contient un seul 1 et la colonne E deux : (1 ; 2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Que peut-on affirmer sur les parcours qui empruntent chaque arc une fois et une seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pas de cycle, mais une chaîne orientée de B vers E"
+        },
+        {
+          "id": "b",
+          "text": "Pas de cycle, mais une chaîne orientée de E vers B"
+        },
+        {
+          "id": "c",
+          "text": "Un cycle, car il y a autant d'arcs sortants qu'entrants"
+        },
+        {
+          "id": "d",
+          "text": "Aucune chaîne, car les sommets B et E sont déséquilibrés"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les sommets A, C et D ont autant d'arcs sortants que d'arcs entrants. De B sort un arc de plus qu'il n'en entre, et c'est l'inverse en E. Le graphe étant connexe, il n'a pas de cycle orienté eulérien mais une chaîne orientée eulérienne de B vers E. L'égalité des deux totaux est vraie dans tout graphe orienté et ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). Laquelle de ces suites de sommets est une chaîne orientée eulérienne de G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B-D-A-E-B-A-D-C-E"
+        },
+        {
+          "id": "b",
+          "text": "B-A-C-D-A-E-B-D-E"
+        },
+        {
+          "id": "c",
+          "text": "B-A-C-E-A-D-B-D-E"
+        },
+        {
+          "id": "d",
+          "text": "B-D-E-B-A-E-B-D-E"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La matrice donne huit arcs : A vers C et E, B vers A et D, C vers D, D vers A et E, E vers B. La suite B, A, C, D, A, E, B, D, E les emprunte chacun une seule fois, dans leur sens : elle compte donc neuf sommets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, pris dans cet ordre, a pour matrice associée M = (0 0 1 0 1 ; 1 0 0 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 0 1 0 0 0). On donne M² = (0 1 0 1 0 ; 1 0 1 0 2 ; 1 0 0 0 1 ; 0 1 1 0 1 ; 1 0 0 1 0). Combien de chaînes de longueur 2 relient le sommet B au sommet E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nombre de chaînes de longueur 2 de B à E est le coefficient de M² placé sur la ligne de B et la colonne de E : il vaut 2. Ce sont B-A-E et B-D-E.",
+      "difficulty": 2
+    }
+  ]
+}
