@@ -1,0 +1,141 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 1 ⭐⭐⭐ : caractériser une bobine avec deux voies",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Un générateur de f.é.m. E, un interrupteur K, une bobine (L, r) et un résistor R = 80 Ω forment un circuit série. Le point A est entre K et la bobine, B entre la bobine et le résistor, M entre le résistor et la borne − du générateur. Un oscilloscope à mémoire, masse en M, a ses voies Y₁ en A et Y₂ en B. On ferme K à t = 0. Les deux courbes obtenues sont : C₁, qui part de 0 et monte jusqu'à un palier, et C₂, horizontale. Laquelle correspond à u_AM, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ : A et M sont aux bornes du résistor seul"
+        },
+        {
+          "id": "b",
+          "text": "C₂ : A et M sont aux bornes de la bobine seule"
+        },
+        {
+          "id": "c",
+          "text": "C₂ : A et M sont reliés au générateur"
+        },
+        {
+          "id": "d",
+          "text": "C₁ : A et M sont reliés au générateur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A est au pôle + du générateur (K fermé) et M au pôle − : u_AM = E, constante dès la fermeture. C'est la courbe horizontale C₂. La courbe C₁, elle, est u_BM.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur de f.é.m. E, un interrupteur K, une bobine (L, r) et un résistor R = 80 Ω forment un circuit série. Le point A est entre K et la bobine, B entre la bobine et le résistor, M entre le résistor et la borne − du générateur. Un oscilloscope à mémoire, masse en M, a ses voies Y₁ en A et Y₂ en B. On ferme K à t = 0. L'une des courbes permet de suivre l'intensité i du courant. Laquelle, et pour quelle raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_BM : elle vaut R·i, proportionnelle à i"
+        },
+        {
+          "id": "b",
+          "text": "u_BM : elle vaut (R + r)·i, proportionnelle à i"
+        },
+        {
+          "id": "c",
+          "text": "u_AM : elle vaut R·i, proportionnelle à i"
+        },
+        {
+          "id": "d",
+          "text": "u_AM : elle vaut (R + r)·i, proportionnelle à i"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La voie Y₂ mesure u_BM, la tension aux bornes du résistor : par la loi d'Ohm u_BM = R·i, de même allure que i. La bobine n'est pas entre B et M, donc r n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur de f.é.m. E, une bobine (L, r) et un résistor de résistance R sont en série ; on ferme K à t = 0. L'intensité vérifie E = (R + r)·i + L·di/dt. Que devient cette relation à l'instant t = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = (R + r)·i(0), car di/dt = 0"
+        },
+        {
+          "id": "b",
+          "text": "E = L·di/dt, car i(0) = 0"
+        },
+        {
+          "id": "c",
+          "text": "di/dt = 0, car i(0) = 0"
+        },
+        {
+          "id": "d",
+          "text": "E = (R + r)·E/R + L·di/dt, car i(0) = E/R"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La bobine s'oppose à toute variation brusque de i : i(0) = 0. Le terme (R + r)·i s'annule et E = L·di/dt, soit di/dt = E/L à l'origine. La relation di/dt = 0 décrirait le régime permanent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un générateur de f.é.m. E, une bobine (L, r) et un résistor R = 80 Ω sont en série ; on ferme K à t = 0. La tension aux bornes du générateur reste égale à 6,0 V et la tension aux bornes du résistor tend vers 5,0 V. Déterminer la résistance r de la bobine, en ohms.",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.4,
+        "unit": "Ω"
+      },
+      "explanation": "Régime permanent : I₀ = 5,0 / 80 = 62,5 mA. La maille donne E = (R + r)·I₀, donc r = (6,0 − 5,0) / I₀ = 1,0 / 0,0625 = 16 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur de f.é.m. E, un interrupteur K, une bobine (L, r) et un résistor R = 80 Ω forment un circuit série. Le point A est entre K et la bobine, B entre la bobine et le résistor, M entre le résistor et la borne − du générateur. Un oscilloscope à mémoire, masse en M, a ses voies Y₁ en A et Y₂ en B. On ferme K à t = 0. La figure donne les courbes et la tangente à C₁ à l'instant t = 0. Déterminer la constante de temps τ du circuit. <svg viewBox=\"0 0 340 230\"><title>Courbes C1 et C2 à la fermeture de K, et tangente à l'origine à C1</title><line x1=\"65.0\" y1=\"28\" x2=\"65.0\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"84.1\" y1=\"28\" x2=\"84.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103.1\" y1=\"28\" x2=\"103.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"122.1\" y1=\"28\" x2=\"122.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"141.1\" y1=\"28\" x2=\"141.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"160.2\" y1=\"28\" x2=\"160.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"179.2\" y1=\"28\" x2=\"179.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"198.2\" y1=\"28\" x2=\"198.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"217.2\" y1=\"28\" x2=\"217.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"236.3\" y1=\"28\" x2=\"236.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"255.3\" y1=\"28\" x2=\"255.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"274.3\" y1=\"28\" x2=\"274.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"293.4\" y1=\"28\" x2=\"293.4\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"312.4\" y1=\"28\" x2=\"312.4\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"200.0\" x2=\"320\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"175.4\" x2=\"320\" y2=\"175.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"150.9\" x2=\"320\" y2=\"150.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"126.3\" x2=\"320\" y2=\"126.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"101.7\" x2=\"320\" y2=\"101.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"77.1\" x2=\"320\" y2=\"77.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"52.6\" x2=\"320\" y2=\"52.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"28.0\" x2=\"320\" y2=\"28.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"200.0\" x2=\"332\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"200\" x2=\"46\" y2=\"12\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"336,200.0 328,196.0 328,204.0\" fill=\"#0f172a\"/><polygon points=\"46,8 42,16 50,16\" fill=\"#0f172a\"/><line x1=\"84.1\" y1=\"197.0\" x2=\"84.1\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"84.1\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10</text><line x1=\"122.1\" y1=\"197.0\" x2=\"122.1\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"122.1\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">20</text><line x1=\"160.2\" y1=\"197.0\" x2=\"160.2\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"160.2\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">30</text><line x1=\"198.2\" y1=\"197.0\" x2=\"198.2\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"198.2\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">40</text><line x1=\"236.3\" y1=\"197.0\" x2=\"236.3\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"236.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">50</text><line x1=\"274.3\" y1=\"197.0\" x2=\"274.3\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"274.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">60</text><line x1=\"312.4\" y1=\"197.0\" x2=\"312.4\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"312.4\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">70</text><line x1=\"43\" y1=\"175.4\" x2=\"49\" y2=\"175.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"179.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">1</text><line x1=\"43\" y1=\"150.9\" x2=\"49\" y2=\"150.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"154.9\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><line x1=\"43\" y1=\"126.3\" x2=\"49\" y2=\"126.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"130.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">3</text><line x1=\"43\" y1=\"101.7\" x2=\"49\" y2=\"101.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"105.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><line x1=\"43\" y1=\"77.1\" x2=\"49\" y2=\"77.1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"81.1\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">5</text><line x1=\"43\" y1=\"52.6\" x2=\"49\" y2=\"52.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"56.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">6</text><text x=\"334.0\" y=\"224.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (ms)</text><text x=\"55.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">tension (V)</text><polyline points=\"46.0,52.6 179.2,52.6 312.4,52.6\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"80.2\" y1=\"77.1\" x2=\"312.4\" y2=\"77.1\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><polyline points=\"46.0,200.0 47.1,196.5 48.2,193.0 49.3,189.7 50.4,186.5 51.5,183.3 52.7,180.3 53.8,177.3 54.9,174.4 56.0,171.6 57.1,168.9 58.2,166.3 59.3,163.7 60.4,161.2 61.5,158.8 62.6,156.5 63.8,154.2 64.9,152.0 66.0,149.8 67.1,147.7 68.2,145.7 69.3,143.7 70.4,141.8 71.5,140.0 72.6,138.2 73.7,136.4 74.9,134.7 76.0,133.0 77.1,131.4 78.2,129.9 79.3,128.4 80.4,126.9 81.5,125.5 82.6,124.1 83.7,122.7 84.8,121.4 86.0,120.1 87.1,118.9 88.2,117.7 89.3,116.5 90.4,115.4 91.5,114.3 92.6,113.2 93.7,112.2 94.8,111.2 95.9,110.2 97.1,109.3 98.2,108.3 99.3,107.4 100.4,106.6 101.5,105.7 102.6,104.9 103.7,104.1 104.8,103.3 105.9,102.6 107.0,101.8 108.2,101.1 109.3,100.4 110.4,99.8 111.5,99.1 112.6,98.5 113.7,97.9 114.8,97.3 115.9,96.7 117.0,96.1 118.1,95.6 119.3,95.1 120.4,94.5 121.5,94.0 122.6,93.6 123.7,93.1 124.8,92.6 125.9,92.2 127.0,91.8 128.1,91.3 129.2,90.9 130.4,90.5 131.5,90.1 132.6,89.8 133.7,89.4 134.8,89.1 135.9,88.7 137.0,88.4 138.1,88.1 139.2,87.7 140.3,87.4 141.5,87.1 142.6,86.9 143.7,86.6 144.8,86.3 145.9,86.0 147.0,85.8 148.1,85.5 149.2,85.3 150.3,85.1 151.4,84.8 152.6,84.6 153.7,84.4 154.8,84.2 155.9,84.0 157.0,83.8 158.1,83.6 159.2,83.4 160.3,83.2 161.4,83.1 162.5,82.9 163.7,82.7 164.8,82.6 165.9,82.4 167.0,82.3 168.1,82.1 169.2,82.0 170.3,81.8 171.4,81.7 172.5,81.6 173.6,81.4 174.8,81.3 175.9,81.2 177.0,81.1 178.1,81.0 179.2,80.9 180.3,80.7 181.4,80.6 182.5,80.5 183.6,80.4 184.7,80.3 185.9,80.3 187.0,80.2 188.1,80.1 189.2,80.0 190.3,79.9 191.4,79.8 192.5,79.8 193.6,79.7 194.7,79.6 195.8,79.5 197.0,79.5 198.1,79.4 199.2,79.3 200.3,79.3 201.4,79.2 202.5,79.2 203.6,79.1 204.7,79.0 205.8,79.0 206.9,78.9 208.1,78.9 209.2,78.8 210.3,78.8 211.4,78.7 212.5,78.7 213.6,78.6 214.7,78.6 215.8,78.6 216.9,78.5 218.0,78.5 219.2,78.4 220.3,78.4 221.4,78.4 222.5,78.3 223.6,78.3 224.7,78.3 225.8,78.2 226.9,78.2 228.0,78.2 229.1,78.1 230.3,78.1 231.4,78.1 232.5,78.1 233.6,78.0 234.7,78.0 235.8,78.0 236.9,78.0 238.0,77.9 239.1,77.9 240.2,77.9 241.4,77.9 242.5,77.8 243.6,77.8 244.7,77.8 245.8,77.8 246.9,77.8 248.0,77.8 249.1,77.7 250.2,77.7 251.3,77.7 252.5,77.7 253.6,77.7 254.7,77.7 255.8,77.6 256.9,77.6 258.0,77.6 259.1,77.6 260.2,77.6 261.3,77.6 262.4,77.6 263.6,77.5 264.7,77.5 265.8,77.5 266.9,77.5 268.0,77.5 269.1,77.5 270.2,77.5 271.3,77.5 272.4,77.5 273.5,77.5 274.7,77.4 275.8,77.4 276.9,77.4 278.0,77.4 279.1,77.4 280.2,77.4 281.3,77.4 282.4,77.4 283.5,77.4 284.6,77.4 285.8,77.4 286.9,77.4 288.0,77.4 289.1,77.3 290.2,77.3 291.3,77.3 292.4,77.3 293.5,77.3 294.6,77.3 295.7,77.3 296.8,77.3 298.0,77.3 299.1,77.3 300.2,77.3 301.3,77.3 302.4,77.3 303.5,77.3 304.6,77.3 305.7,77.3 306.8,77.3 307.9,77.3 309.1,77.3 310.2,77.3 311.3,77.3 312.4,77.3\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"95.5\" y2=\"40.3\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><text x=\"217.2\" y=\"45.2\" text-anchor=\"start\" font-size=\"12\" fill=\"#b91c1c\">(C₂)</text><text x=\"217.2\" y=\"91.9\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d4ed8\">(C₁)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 ms"
+        },
+        {
+          "id": "b",
+          "text": "30 ms"
+        },
+        {
+          "id": "c",
+          "text": "7,0 ms"
+        },
+        {
+          "id": "d",
+          "text": "10 ms"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La tangente à l'origine à u_BM coupe son asymptote, 5 V, à l'instant t = τ = 10 ms. L'intersection avec la droite à 6 V (12 ms) n'a pas de sens : ce n'est pas l'asymptote de la courbe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur de f.é.m. E, un interrupteur K, une bobine (L, r) et un résistor R = 80 Ω forment un circuit série. Le point A est entre K et la bobine, B entre la bobine et le résistor, M entre le résistor et la borne − du générateur. Un oscilloscope à mémoire, masse en M, a ses voies Y₁ en A et Y₂ en B. On ferme K à t = 0. La figure donne les courbes et la tangente à C₁ à l'instant t = 0. Déterminer l'inductance L de la bobine. <svg viewBox=\"0 0 340 230\"><title>Courbes C1 et C2 à la fermeture de K, et tangente à l'origine à C1</title><line x1=\"65.0\" y1=\"28\" x2=\"65.0\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"84.1\" y1=\"28\" x2=\"84.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103.1\" y1=\"28\" x2=\"103.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"122.1\" y1=\"28\" x2=\"122.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"141.1\" y1=\"28\" x2=\"141.1\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"160.2\" y1=\"28\" x2=\"160.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"179.2\" y1=\"28\" x2=\"179.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"198.2\" y1=\"28\" x2=\"198.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"217.2\" y1=\"28\" x2=\"217.2\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"236.3\" y1=\"28\" x2=\"236.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"255.3\" y1=\"28\" x2=\"255.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"274.3\" y1=\"28\" x2=\"274.3\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"293.4\" y1=\"28\" x2=\"293.4\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"312.4\" y1=\"28\" x2=\"312.4\" y2=\"200\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"200.0\" x2=\"320\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"175.4\" x2=\"320\" y2=\"175.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"150.9\" x2=\"320\" y2=\"150.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"126.3\" x2=\"320\" y2=\"126.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"101.7\" x2=\"320\" y2=\"101.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"77.1\" x2=\"320\" y2=\"77.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"52.6\" x2=\"320\" y2=\"52.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"28.0\" x2=\"320\" y2=\"28.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"200.0\" x2=\"332\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"200\" x2=\"46\" y2=\"12\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"336,200.0 328,196.0 328,204.0\" fill=\"#0f172a\"/><polygon points=\"46,8 42,16 50,16\" fill=\"#0f172a\"/><line x1=\"84.1\" y1=\"197.0\" x2=\"84.1\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"84.1\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10</text><line x1=\"122.1\" y1=\"197.0\" x2=\"122.1\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"122.1\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">20</text><line x1=\"160.2\" y1=\"197.0\" x2=\"160.2\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"160.2\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">30</text><line x1=\"198.2\" y1=\"197.0\" x2=\"198.2\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"198.2\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">40</text><line x1=\"236.3\" y1=\"197.0\" x2=\"236.3\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"236.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">50</text><line x1=\"274.3\" y1=\"197.0\" x2=\"274.3\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"274.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">60</text><line x1=\"312.4\" y1=\"197.0\" x2=\"312.4\" y2=\"203.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"312.4\" y=\"214.0\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">70</text><line x1=\"43\" y1=\"175.4\" x2=\"49\" y2=\"175.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"179.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">1</text><line x1=\"43\" y1=\"150.9\" x2=\"49\" y2=\"150.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"154.9\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><line x1=\"43\" y1=\"126.3\" x2=\"49\" y2=\"126.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"130.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">3</text><line x1=\"43\" y1=\"101.7\" x2=\"49\" y2=\"101.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"105.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><line x1=\"43\" y1=\"77.1\" x2=\"49\" y2=\"77.1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"81.1\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">5</text><line x1=\"43\" y1=\"52.6\" x2=\"49\" y2=\"52.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"56.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">6</text><text x=\"334.0\" y=\"224.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (ms)</text><text x=\"55.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">tension (V)</text><polyline points=\"46.0,52.6 179.2,52.6 312.4,52.6\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"80.2\" y1=\"77.1\" x2=\"312.4\" y2=\"77.1\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><polyline points=\"46.0,200.0 47.1,196.5 48.2,193.0 49.3,189.7 50.4,186.5 51.5,183.3 52.7,180.3 53.8,177.3 54.9,174.4 56.0,171.6 57.1,168.9 58.2,166.3 59.3,163.7 60.4,161.2 61.5,158.8 62.6,156.5 63.8,154.2 64.9,152.0 66.0,149.8 67.1,147.7 68.2,145.7 69.3,143.7 70.4,141.8 71.5,140.0 72.6,138.2 73.7,136.4 74.9,134.7 76.0,133.0 77.1,131.4 78.2,129.9 79.3,128.4 80.4,126.9 81.5,125.5 82.6,124.1 83.7,122.7 84.8,121.4 86.0,120.1 87.1,118.9 88.2,117.7 89.3,116.5 90.4,115.4 91.5,114.3 92.6,113.2 93.7,112.2 94.8,111.2 95.9,110.2 97.1,109.3 98.2,108.3 99.3,107.4 100.4,106.6 101.5,105.7 102.6,104.9 103.7,104.1 104.8,103.3 105.9,102.6 107.0,101.8 108.2,101.1 109.3,100.4 110.4,99.8 111.5,99.1 112.6,98.5 113.7,97.9 114.8,97.3 115.9,96.7 117.0,96.1 118.1,95.6 119.3,95.1 120.4,94.5 121.5,94.0 122.6,93.6 123.7,93.1 124.8,92.6 125.9,92.2 127.0,91.8 128.1,91.3 129.2,90.9 130.4,90.5 131.5,90.1 132.6,89.8 133.7,89.4 134.8,89.1 135.9,88.7 137.0,88.4 138.1,88.1 139.2,87.7 140.3,87.4 141.5,87.1 142.6,86.9 143.7,86.6 144.8,86.3 145.9,86.0 147.0,85.8 148.1,85.5 149.2,85.3 150.3,85.1 151.4,84.8 152.6,84.6 153.7,84.4 154.8,84.2 155.9,84.0 157.0,83.8 158.1,83.6 159.2,83.4 160.3,83.2 161.4,83.1 162.5,82.9 163.7,82.7 164.8,82.6 165.9,82.4 167.0,82.3 168.1,82.1 169.2,82.0 170.3,81.8 171.4,81.7 172.5,81.6 173.6,81.4 174.8,81.3 175.9,81.2 177.0,81.1 178.1,81.0 179.2,80.9 180.3,80.7 181.4,80.6 182.5,80.5 183.6,80.4 184.7,80.3 185.9,80.3 187.0,80.2 188.1,80.1 189.2,80.0 190.3,79.9 191.4,79.8 192.5,79.8 193.6,79.7 194.7,79.6 195.8,79.5 197.0,79.5 198.1,79.4 199.2,79.3 200.3,79.3 201.4,79.2 202.5,79.2 203.6,79.1 204.7,79.0 205.8,79.0 206.9,78.9 208.1,78.9 209.2,78.8 210.3,78.8 211.4,78.7 212.5,78.7 213.6,78.6 214.7,78.6 215.8,78.6 216.9,78.5 218.0,78.5 219.2,78.4 220.3,78.4 221.4,78.4 222.5,78.3 223.6,78.3 224.7,78.3 225.8,78.2 226.9,78.2 228.0,78.2 229.1,78.1 230.3,78.1 231.4,78.1 232.5,78.1 233.6,78.0 234.7,78.0 235.8,78.0 236.9,78.0 238.0,77.9 239.1,77.9 240.2,77.9 241.4,77.9 242.5,77.8 243.6,77.8 244.7,77.8 245.8,77.8 246.9,77.8 248.0,77.8 249.1,77.7 250.2,77.7 251.3,77.7 252.5,77.7 253.6,77.7 254.7,77.7 255.8,77.6 256.9,77.6 258.0,77.6 259.1,77.6 260.2,77.6 261.3,77.6 262.4,77.6 263.6,77.5 264.7,77.5 265.8,77.5 266.9,77.5 268.0,77.5 269.1,77.5 270.2,77.5 271.3,77.5 272.4,77.5 273.5,77.5 274.7,77.4 275.8,77.4 276.9,77.4 278.0,77.4 279.1,77.4 280.2,77.4 281.3,77.4 282.4,77.4 283.5,77.4 284.6,77.4 285.8,77.4 286.9,77.4 288.0,77.4 289.1,77.3 290.2,77.3 291.3,77.3 292.4,77.3 293.5,77.3 294.6,77.3 295.7,77.3 296.8,77.3 298.0,77.3 299.1,77.3 300.2,77.3 301.3,77.3 302.4,77.3 303.5,77.3 304.6,77.3 305.7,77.3 306.8,77.3 307.9,77.3 309.1,77.3 310.2,77.3 311.3,77.3 312.4,77.3\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"95.5\" y2=\"40.3\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><text x=\"217.2\" y=\"45.2\" text-anchor=\"start\" font-size=\"12\" fill=\"#b91c1c\">(C₂)</text><text x=\"217.2\" y=\"91.9\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d4ed8\">(C₁)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 H"
+        },
+        {
+          "id": "b",
+          "text": "0,96 H"
+        },
+        {
+          "id": "c",
+          "text": "1,15 H"
+        },
+        {
+          "id": "d",
+          "text": "0,16 H"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Palier u_BM = 5 V, donc I₀ = 5/80 = 62,5 mA et r = (6 − 5)/I₀ = 16 Ω. La tangente atteint 5 V à τ = 10 ms. Or τ = L/(R + r) : L = 0,010 × (80 + 16) = 0,96 H. Oublier r donne 0,80 H.",
+      "difficulty": 3
+    }
+  ]
+}

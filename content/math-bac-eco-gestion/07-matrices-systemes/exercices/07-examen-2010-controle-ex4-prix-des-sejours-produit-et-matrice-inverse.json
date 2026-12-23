@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 4 ⭐⭐ : prix par saison et par ville, produit de matrices, matrice inverse et composition d'un séjour",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Une chaîne d'hôtels de même catégorie affiche les prix en dinars d'une journée en pension complète, par personne. Les lignes de P sont les saisons (haute, moyenne, basse) et ses colonnes les villes (Tabarka, Sousse, Zarzis) : P = (100 140 60 ; 80 80 60 ; 40 40 40). Une agence veut retrouver la colonne M des nombres de jours passés dans chaque ville à partir de la colonne C des coûts d'un même séjour aux trois saisons, avec P × M = C et P inversible. Quelle écriture donne M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M = C × P⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "M = P × C"
+        },
+        {
+          "id": "c",
+          "text": "M = C⁻¹ × P"
+        },
+        {
+          "id": "d",
+          "text": "M = P⁻¹ × C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans P × M = C, on multiplie les deux membres à gauche par P⁻¹ : M = P⁻¹ × C. Le produit n'est pas commutatif et C × P⁻¹ n'existe pas, car C est d'ordre 3 × 1 et P⁻¹ d'ordre 3 × 3. P × C ne « défait » pas la multiplication par P.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une chaîne d'hôtels de même catégorie affiche les prix en dinars d'une journée en pension complète, par personne. Les lignes de P sont les saisons (haute, moyenne, basse) et ses colonnes les villes (Tabarka, Sousse, Zarzis) : P = (100 140 60 ; 80 80 60 ; 40 40 40). Soit Q = (−2 8 −9 ; 2 −4 3 ; 0 −4 8). Pour vérifier que P⁻¹ = (1/80) × Q, on calcule P × Q. Que doit-on trouver ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I₃"
+        },
+        {
+          "id": "b",
+          "text": "80 I₃"
+        },
+        {
+          "id": "c",
+          "text": "(1/80) I₃"
+        },
+        {
+          "id": "d",
+          "text": "(−200 1120 −540 ; 160 −320 180 ; 0 −160 320)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut P × ((1/80) × Q) = I₃, c'est-à-dire P × Q = 80 I₃. On le contrôle : la ligne 1 de P par la colonne 1 de Q donne −200 + 280 + 0 = 80, et par la colonne 2 elle donne 800 − 560 − 240 = 0. La matrice aux grands coefficients vient d'un produit case par case.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaîne d'hôtels de même catégorie affiche les prix en dinars d'une journée en pension complète, par personne. Les lignes de P sont les saisons (haute, moyenne, basse) et ses colonnes les villes (Tabarka, Sousse, Zarzis) : P = (100 140 60 ; 80 80 60 ; 40 40 40). Un client passe 4 jours à Tabarka, 4 jours à Sousse et 6 jours à Zarzis : M = (4 ; 4 ; 6). Il dispose de 900 dinars. Quels sont les coûts aux saisons haute, moyenne, basse, et quelles saisons sont à sa portée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1320, 1000 et 560 : la basse seulement"
+        },
+        {
+          "id": "b",
+          "text": "1320, 1000 et 560 : la moyenne et la basse"
+        },
+        {
+          "id": "c",
+          "text": "960, 1120 et 720 : la basse seulement"
+        },
+        {
+          "id": "d",
+          "text": "960, 1120 et 720 : la moyenne et la basse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "P × M multiplie chaque ligne de P (une saison) par la colonne M : 400 + 560 + 360 = 1320, puis 320 + 320 + 360 = 1000 et 160 + 160 + 240 = 560. Seul le dernier coût ne dépasse pas 900 dinars. Les valeurs 960, 1120 et 720 viennent d'un calcul par colonnes de P, qui mélange les saisons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaîne d'hôtels de même catégorie affiche les prix en dinars d'une journée en pension complète, par personne. Les lignes de P sont les saisons (haute, moyenne, basse) et ses colonnes les villes (Tabarka, Sousse, Zarzis) : P = (100 140 60 ; 80 80 60 ; 40 40 40). Une publicité annonce un séjour de 14 jours à 1080 dinars en haute saison, 920 en moyenne saison et 560 en basse saison. Comment ce séjour se compose-t-il, en jours à Tabarka, Sousse et Zarzis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10, 2 et 2"
+        },
+        {
+          "id": "b",
+          "text": "2, 10 et 2"
+        },
+        {
+          "id": "c",
+          "text": "2, 2 et 10"
+        },
+        {
+          "id": "d",
+          "text": "4, 4 et 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On cherche M telle que P × M = (1080 ; 920 ; 560). Avec 2 jours à Tabarka, 2 à Sousse et 10 à Zarzis : haute saison 200 + 280 + 600 = 1080, moyenne saison 160 + 160 + 600 = 920, basse saison 80 + 80 + 400 = 560, et 2 + 2 + 10 = 14 jours. Les autres répartitions ne redonnent pas les trois prix annoncés.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "🏛️ Bac 2018 principale · Problème ⭐⭐⭐ : La multiplication d'Ibn Al Banna",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nPour n chiffres, la matrice M compte 2n diagonales. Le tableau R est déclaré avec une taille fixe, valable pour toutes les valeurs permises de A et de B. Combien de cases lui faut-il au minimum ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "cases"
+      },
+      "explanation": "La plus grande valeur permise, 10000, s'écrit avec 5 chiffres : n peut atteindre 5. Il y a alors 2 × 5 = 10 diagonales, donc 10 cases ✓. La réponse 8 oublie que 10000 est permis. La réponse 5 compte une case par chiffre et non par diagonale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nLong (ch) rend le nombre de caractères de ch, et + colle deux chaînes. Quel traitement amène toujours CA et CB à la même longueur, sans changer les nombres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant que Long(CA) < Long(CB) Faire CA ← \"0\" + CA\nTant que Long(CB) < Long(CA) Faire CB ← \"0\" + CB"
+        },
+        {
+          "id": "b",
+          "text": "Tant que Long(CA) < Long(CB) Faire CA ← CA + \"0\"\nTant que Long(CB) < Long(CA) Faire CB ← CB + \"0\""
+        },
+        {
+          "id": "c",
+          "text": "Si Long(CA) < Long(CB) Alors CA ← \"0\" + CA\nSi Long(CB) < Long(CA) Alors CB ← \"0\" + CB"
+        },
+        {
+          "id": "d",
+          "text": "Tant que Long(CB) < Long(CA) Faire CB ← \"0\" + CB"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Des zéros placés à gauche ne changent pas la valeur. On ne sait pas laquelle des deux chaînes est la plus courte : il faut une boucle pour chacune ✓. Des zéros à droite multiplient le nombre par 10. Un Si n'ajoute qu'un seul zéro, insuffisant pour 7842 et 35. Une seule boucle sur CB échoue quand CA est la plus courte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nOrd (c) rend le code du caractère c ; les codes des chiffres de \"0\" à \"9\" se suivent. Quelle instruction remplit la case M[i, j] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[i,j] ← Ord(CA[i]) * Ord(CB[j])"
+        },
+        {
+          "id": "b",
+          "text": "M[i,j] ← Ord(CA[i]) * Ord(CB[j]) − Ord(\"0\")"
+        },
+        {
+          "id": "c",
+          "text": "M[i,j] ← (Ord(CA[i]) − Ord(\"1\")) * (Ord(CB[j]) − Ord(\"1\"))"
+        },
+        {
+          "id": "d",
+          "text": "M[i,j] ← (Ord(CA[i]) − Ord(\"0\")) * (Ord(CB[j]) − Ord(\"0\"))"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur d'un chiffre est son code diminué du code de \"0\". On convertit chacun des deux caractères avant de multiplier ✓. Multiplier les codes donne un nombre sans rapport avec les chiffres. Soustraire Ord(\"0\") une seule fois, après le produit, ne convertit rien. Soustraire Ord(\"1\") retire 1 à chaque chiffre.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nLa procédure Diag remplit R puis appelle elle-même MiseAjour, qui traite les retenues. Ordonner les modules du programme principal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplir la matrice M à partir de CA et CB"
+        },
+        {
+          "id": "b",
+          "text": "Saisir A et B dans [10, 10000]"
+        },
+        {
+          "id": "c",
+          "text": "Afficher le résultat formé à partir de R"
+        },
+        {
+          "id": "d",
+          "text": "Former CA et CB et les amener à la même longueur"
+        },
+        {
+          "id": "e",
+          "text": "Appeler Diag (M, n, R)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "e",
+          "c"
+        ]
+      },
+      "explanation": "Chaque module utilise le résultat du précédent : la saisie donne A et B ; on en tire CA, CB et n ; puis M ; puis Diag calcule R et ses retenues ; enfin on affiche ✓. Il n'y a pas d'appel séparé de MiseAjour, car Diag s'en charge.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nPour A = 7842 et B = 35, n = 4 et M vaut, ligne par ligne :\nligne 1 : 0 0 21 35\nligne 2 : 0 0 24 40\nligne 3 : 0 0 12 20\nligne 4 : 0 0 6 10\nChaque case donne son chiffre des dizaines d et son chiffre des unités u (21 : d = 2, u = 1). La diagonale n° k réunit les u des cases telles que i + j = 2n − k + 1 et les d des cases telles que i + j = 2n − k + 2. Que vaut la somme de la diagonale n° 4 ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "n = 4 et k = 4 : on prend les unités des cases avec i + j = 5, soit M[1,4], M[2,3], M[3,2], M[4,1] : 5 + 4 + 0 + 0. On ajoute les dizaines des cases avec i + j = 6, soit M[2,4], M[3,3], M[4,2] : 4 + 1 + 0. La somme est 14 ✓. L'erreur typique est d'additionner les produits entiers, ou d'oublier les dizaines.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nLa première boucle de Diag (N = n) contient :\ni ← N ; j ← k − i ; R[k] ← M[i,j] mod 10\nTant que (j < N) Faire\n   j ← j + 1\n   R[k] ← R[k] + M[i,j] div 10 + M[i−1,j] mod 10\n   i ← i − 1\nFin Tant que\nPour N = 4 et k = 6, quelles cases sont lues, dans l'ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[4,2], M[3,3], M[2,3], M[2,4], M[1,4]"
+        },
+        {
+          "id": "b",
+          "text": "M[4,2], M[4,3], M[3,3], M[3,4], M[2,4]"
+        },
+        {
+          "id": "c",
+          "text": "M[4,2], M[4,3], M[3,3], M[4,4], M[3,4]"
+        },
+        {
+          "id": "d",
+          "text": "M[4,3], M[4,4], M[3,4]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au départ i = 4 et j = 2 : on lit M[4,2]. Puis j = 3 : on lit M[4,3] et M[3,3], et i passe à 3. Puis j = 4 : on lit M[3,4] et M[2,4], et i passe à 2. La boucle s'arrête car j = N ✓. L'erreur typique est de diminuer i avant de lire, de le laisser à 4, ou de commencer à j = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Méthode d'Ibn Al Banna : on multiplie deux entiers A et B de [10, 10000]. CA et CB sont les chaînes de leurs chiffres, amenées à la même longueur n. M est la matrice n × n avec M[i, j] = (i-ème chiffre de CA) × (j-ème chiffre de CB). M est ensuite découpée en diagonales, et le tableau R reçoit une somme par diagonale.\nMiseAjour (R, N) reporte les retenues : à la fin, R[2], …, R[2N] sont compris entre 0 et 9, et le nombre lu dans R est conservé. Quel algorithme est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour i de 2*N à 2 (pas −1) Faire\n   R[i] ← R[i] mod 10\n   R[i−1] ← R[i−1] + R[i] div 10\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "Pour i de 2 à 2*N Faire\n   R[i−1] ← R[i−1] + R[i] div 10\n   R[i] ← R[i] mod 10\nFin Pour"
+        },
+        {
+          "id": "c",
+          "text": "Pour i de 2*N à 2 (pas −1) Faire\n   R[i−1] ← R[i−1] + R[i] div 10\n   R[i] ← R[i] mod 10\nFin Pour"
+        },
+        {
+          "id": "d",
+          "text": "Pour i de 2*N à 2 (pas −1) Faire\n   R[i−1] ← R[i] div 10\n   R[i] ← R[i] mod 10\nFin Pour"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On part de la case de droite. La retenue R[i] div 10 passe à la case de gauche, puis R[i] garde son chiffre R[i] mod 10 ✓. Réduire R[i] d'abord fait disparaître la retenue. Parcourir de gauche à droite peut recréer une case supérieure à 9, déjà traitée. Affecter la retenue sans l'ajouter efface la somme de la diagonale voisine.",
+      "difficulty": 3
+    }
+  ]
+}

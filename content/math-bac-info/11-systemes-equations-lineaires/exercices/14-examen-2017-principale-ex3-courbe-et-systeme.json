@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 3 ⭐⭐⭐ : inverse, branche parabolique, tangente, aire et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Soit les matrices A = (1 1 1 ; 1 −1 1 ; −3 2 −1) et B = (−1 3 2 ; −2 2 0 ; −1 −5 −2).\nEn calculant A × B, déterminez le coefficient de A⁻¹ situé à la ligne 3 et à la colonne 2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5/4"
+        },
+        {
+          "id": "b",
+          "text": "5/4"
+        },
+        {
+          "id": "c",
+          "text": "−5"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le calcul donne A × B = −4 × I₃, donc A⁻¹ = −(1/4) × B. Le coefficient de B à la ligne 3 et à la colonne 2 est −5 : celui de A⁻¹ vaut −(1/4) × (−5) = 5/4 ✓. Le signe moins du facteur compte autant que la division par 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe d'une fonction f définie sur ℝ admet une branche parabolique de direction (O ; j⃗) au voisinage de −∞, et f(x) tend vers +∞ quand x tend vers −∞.\nQue vaut la limite de f(x)/x en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "−∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−2e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une branche parabolique de direction (O ; j⃗) signifie que le quotient f(x)/x est infini. Ici f(x) > 0 et x < 0 au voisinage de −∞ : le quotient est négatif, donc il tend vers −∞ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (ax² + bx + c)e^(−x), avec f′(x) = (−ax² + (2a − b)x + (b − c))e^(−x). La tangente à la courbe de f au point d'abscisse −1 a pour équation y = −2e x − e.\nQuelle égalité traduit le coefficient directeur de cette tangente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−a + 2b − c = −2"
+        },
+        {
+          "id": "b",
+          "text": "−3a + 2b − c = −1"
+        },
+        {
+          "id": "c",
+          "text": "a − b + c = −2"
+        },
+        {
+          "id": "d",
+          "text": "−3a + 2b − c = −2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(−1) = (−a − (2a − b) + b − c)e = (−3a + 2b − c)e. Ce nombre est le coefficient directeur −2e, d'où −3a + 2b − c = −2 ✓. Il ne faut pas confondre f′(−1) avec f(−1), ni le coefficient directeur avec l'ordonnée à l'origine −e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F une primitive sur ℝ d'une fonction f positive sur [0 ; 1], avec F(0) = −4 et F(1) = −8e⁻¹.\nQuelle est l'aire, en unités d'aire, de la partie du plan limitée par la courbe de f, l'axe des abscisses et les droites d'équations x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 + 8e⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "8e⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "4 − 8e⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "8e⁻¹ − 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction f étant positive sur [0 ; 1], l'aire est l'intégrale de f de 0 à 1, soit F(1) − F(0) = −8e⁻¹ − (−4) = 4 − 8e⁻¹ ✓. Soustraire F(0) change son signe, et l'ordre F(1) − F(0) ne s'inverse pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (ax² + bx + c)e^(−x), où a, b et c sont des réels. On sait que f(1) = 3e⁻¹, f(−1) = e et f′(−1) = −2e.\nQuelle est l'expression de f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x² + x + 1)e^(−x)"
+        },
+        {
+          "id": "b",
+          "text": "(−x² + x + 3)e^(−x)"
+        },
+        {
+          "id": "c",
+          "text": "(2x² + x)e^(−x)"
+        },
+        {
+          "id": "d",
+          "text": "(x + 2)e^(−x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(1) = 3e⁻¹ donne a + b + c = 3 et f(−1) = e donne a − b + c = 1. La dérivée est (−ax² + (2a − b)x + (b − c))e^(−x), donc f′(−1) = −2e donne −3a + 2b − c = −2. Il vient b = 1, a + c = 2, puis −3a − c = −4, soit a = 1 et c = 1 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

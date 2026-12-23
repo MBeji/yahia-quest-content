@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 2 ⭐⭐⭐ : fonction auxiliaire, branches infinies, position par rapport à une droite et aire dépendant d'un réel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − x e^(−x), de courbe (C) dans un repère orthonormé. Quelles sont les limites de f en −∞ et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en −∞ et +∞ en +∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞ en −∞ et +∞ en +∞"
+        },
+        {
+          "id": "c",
+          "text": "+∞ en −∞ et 1 en +∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞ en −∞ et 1 en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En +∞, x e^(−x) = x/eˣ tend vers 0, donc f(x) tend vers +∞. En −∞, on écrit f(x) = x(1 − e^(−x)) : x tend vers −∞ et 1 − e^(−x) aussi, donc le produit tend vers +∞ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − x e^(−x), de courbe (C) dans un repère orthonormé. Quelle est la limite de f(x)/x en −∞, et que dit-elle de (C), sachant que f(x) → +∞ en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "b",
+          "text": "1 : branche parabolique de direction la droite y = x"
+        },
+        {
+          "id": "c",
+          "text": "−∞ : branche parabolique de direction l'axe des abscisses"
+        },
+        {
+          "id": "d",
+          "text": "0 : branche parabolique de direction l'axe des abscisses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = 1 − e^(−x). Quand x tend vers −∞, e^(−x) tend vers +∞, donc le quotient tend vers −∞. Avec f infinie et f(x)/x infini, (C) a une branche parabolique de direction l'axe des ordonnées ✓. La limite 1 est celle obtenue en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − x e^(−x), de courbe (C) dans un repère orthonormé. La droite Δ d'équation y = x est-elle asymptote en +∞, et comment (C) se place-t-elle par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui ; (C) est au-dessous de Δ pour x < 0 et au-dessus pour x > 0"
+        },
+        {
+          "id": "b",
+          "text": "Non ; (C) est au-dessus de Δ pour x < 0 et au-dessous pour x > 0"
+        },
+        {
+          "id": "c",
+          "text": "Oui ; (C) est au-dessus de Δ pour x < 0 et au-dessous pour x > 0"
+        },
+        {
+          "id": "d",
+          "text": "Non ; (C) est au-dessous de Δ pour x < 0 et au-dessus pour x > 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − x = −x e^(−x). Cette différence tend vers 0 en +∞ (car x/eˣ → 0) : Δ est asymptote. e^(−x) étant positif, le signe est celui de −x : positif pour x < 0, négatif pour x > 0 ✓, et les deux se coupent à l'origine.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − x e^(−x), de courbe (C) dans un repère orthonormé. On note A(α) l'aire du domaine limité par (C), la droite y = x et les droites x = 0 et x = α, avec α > 0. Quelle est l'expression de A(α), et sa limite quand α tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A(α) = (α + 1) e^(−α) − 1, de limite −1"
+        },
+        {
+          "id": "b",
+          "text": "A(α) = 1 − (α + 1) e^(−α), de limite 1"
+        },
+        {
+          "id": "c",
+          "text": "A(α) = 1 + (α − 1) e^(−α), de limite 1"
+        },
+        {
+          "id": "d",
+          "text": "A(α) = 1 − α e^(−α), de limite 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≥ 0, x − f(x) = x e^(−x) ≥ 0. Par parties, avec v(x) = x et u(x) = −e^(−x) : A(α) = [−x e^(−x)] + ∫ e^(−x) dx = 1 − (α + 1) e^(−α). Comme (α + 1) e^(−α) → 0, l'aire tend vers 1 ✓. Une aire ne peut pas être négative.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g(x) = (x − 1) e^(−x) + 1. La fonction g croît sur ]−∞ ; 2] puis décroît sur [2 ; +∞[, de g(2) = 1 + e^(−2) vers 1, et tend vers −∞ en −∞. Soit f(x) = x − x e^(−x) sur ℝ. Quel est le tableau de variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît sur ]−∞ ; 0] et décroît sur [0 ; +∞[ ; maximum f(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "f décroît sur ]−∞ ; 2] et croît sur [2 ; +∞[ ; minimum f(2) = 2 − 2e^(−2)"
+        },
+        {
+          "id": "c",
+          "text": "f décroît sur ]−∞ ; 1] et croît sur [1 ; +∞[ ; minimum f(1) = 1 − e^(−1)"
+        },
+        {
+          "id": "d",
+          "text": "f décroît sur ]−∞ ; 0] et croît sur [0 ; +∞[ ; minimum f(0) = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = 1 − e^(−x) + x e^(−x) = (x − 1) e^(−x) + 1 = g(x). Le signe de f′ est celui de g. Or g(0) = (−1) × 1 + 1 = 0 : d'après les variations de g, g est négative avant 0, et positive après (elle reste au-dessus de 1 au-delà de 2). f(0) = 0 est le minimum ✓. Les variations de g ne sont pas celles de f.",
+      "difficulty": 3
+    }
+  ]
+}

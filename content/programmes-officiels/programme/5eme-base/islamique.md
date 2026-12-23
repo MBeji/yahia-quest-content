@@ -175,9 +175,9 @@ Le guide organise la matière selon **3 مجالات** (mais le الجزء ال�
   2026-12-23). C'est le plan d'une école privée, relevé sur photos, sans trimestre 2. تربية إسلامية : T1 = توحيد, الرسل والكتب,
   إكرام الضيف, آداب الحديث, الوضوء ; T3 = التواضع (« التّوضع »), حسن الظنّ, الألفة. Cohérent avec le guide pour le début et la
   fin d'année ; les livres célestes y viennent plus tôt. Le guide CNP fait seul foi.
-- **Contenu application** : `education-islamique-5eme` **existe** et porte **12 chapitres sur 20** (état au
-  2026-09-02). Ce chapitrage n'est plus une proposition : il est **aligné sur du publié** pour 01→12, et reste
-  à produire pour 13→20 (matière en §7 ; blocage levé, §6).
+- **Contenu application** : `education-islamique-5eme` **existe** et porte **20 chapitres sur 20** (13 à 20 écrits le 2026-12-23 ; état antérieur : 12 au
+  2026-09-02). Ce chapitrage n'est plus une proposition : il est **aligné sur les chapitres écrits**, 01→20
+  (matière des ch. 13–20 en §7).
 - **Divergences signalées** : voir §6.
 
 ## 6. Incertitudes / à revérifier
@@ -650,7 +650,7 @@ _(Répartition du lecteur, le guide ne la fait pas : 1 = للفرد ; 2, 3, 4 = 
 > **Hadith apparenté, imprimé en entier dans un autre manuel CNP** (8ème, كتاب التربية الإسلامية, élève, `111807P00`, p.105 ;
 > relevé au zoom le 2026-12-23) :
 >
-> « عن أبي سعيد الخدري رضي اللّه عنه عن رسول اللّه صلّى اللّه عليه وسلّم قال : «أكمل المؤمنين إيمانا أحسنهم خلقا،الموطّؤون أكنافهم، الذين يألفون ويؤْلَفونَ ، ولا خير فيمن لا يَأْلَفْ ولا يُؤْلَف.» — أخرجه جلال الدّين السيوطي في الجامع الصغير »
+> « عن أبي سعيد الخدري رضي اللّه عنه عن رسول اللّه صلّى اللّه عليه وسلّم قال : «أكمل المؤمنين إيمانا أحسنهم خلقا،الموطّؤون أكنافهم، الذين يألفون ويؤْلَفونَ ، ولا خير فيمن لا يَأْلَفْ ولا يُؤْلف.» — أخرجه جلال الدّين السيوطي في الجامع الصغير »
 >
 > Gloses de la même page : « الموطّؤون : الموطّأ هو السّهل من الناس. » ; « أكناف : ج كنف، كَنَفَ الرّجل جعله في حفظه ورعايته. »
 >
