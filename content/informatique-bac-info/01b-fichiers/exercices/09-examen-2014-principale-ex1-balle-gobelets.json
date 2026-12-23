@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2014 principale · Exercice 1 ⭐⭐ : La balle sous les gobelets",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Un programme exécute N ← aléatoire (10) + 1, où aléatoire (10) rend un entier au hasard de 0 à 9. Quelles valeurs N peut-il prendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les entiers de 0 à 9"
+        },
+        {
+          "id": "b",
+          "text": "Les entiers de 0 à 10"
+        },
+        {
+          "id": "c",
+          "text": "Les entiers de 1 à 10"
+        },
+        {
+          "id": "d",
+          "text": "Les entiers de 1 à 11"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "aléatoire (10) va de 0 à 9. En ajoutant 1 aux deux bornes, N va de 1 à 10 ✓. L'erreur typique est d'oublier d'ajouter 1 à l'une des deux bornes.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nf est un fichier de booléens, ouvert, dont le pointeur désigne un élément. Quelles instructions permettent de remplir un champ de g3 ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire (g3.balle)"
+        },
+        {
+          "id": "b",
+          "text": "Lire (g3.couleur)"
+        },
+        {
+          "id": "c",
+          "text": "Lire (f, g3.balle)"
+        },
+        {
+          "id": "d",
+          "text": "Lire (f, g3.couleur)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Une chaîne se lit au clavier : Lire (g3.couleur) convient. Le fichier f contient des booléens : Lire (f, g3.balle) range l'élément pointé dans le champ balle ✓. Un booléen ne se lit pas au clavier. Un élément booléen ne peut pas être rangé dans une chaîne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nf est un fichier de booléens. Quelle instruction affiche à l'écran le contenu de la variable g1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire (g1.balle + g1.couleur)"
+        },
+        {
+          "id": "b",
+          "text": "Ecrire (g1)"
+        },
+        {
+          "id": "c",
+          "text": "Ecrire (f, g1.balle)"
+        },
+        {
+          "id": "d",
+          "text": "Ecrire (g1.balle, g1.couleur)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À l'écran, un enregistrement s'affiche champ par champ : on écrit le booléen puis la chaîne ✓. Ecrire (g1) est refusé. Ecrire (f, g1.balle) est une instruction permise, mais elle écrit dans le fichier f, pas à l'écran. Un booléen et une chaîne ne s'additionnent pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nQuel message est affiché pour N = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Balle sous gobelet 1"
+        },
+        {
+          "id": "b",
+          "text": "Balle sous gobelet 2"
+        },
+        {
+          "id": "c",
+          "text": "Balle sous gobelet 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au départ, la balle est sous g1. jeu1 (g1, g2) échange les deux champs, car ses paramètres sont passés par variable : la balle passe sous g2. jeu2 reçoit des copies : g2 et g3 ne changent pas. jeu1 (g3, g1) échange deux Faux. La balle reste sous le gobelet 2 ✓. L'erreur typique est de faire agir jeu2, ce qui conduit au gobelet 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nParmi les valeurs de N proposées, lesquelles font afficher « Balle sous gobelet 1 » ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "N = 2"
+        },
+        {
+          "id": "b",
+          "text": "N = 3"
+        },
+        {
+          "id": "c",
+          "text": "N = 6"
+        },
+        {
+          "id": "d",
+          "text": "N = 10"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "jeu2 ne modifie rien, car ses paramètres sont passés par valeur. En suivant les deux appels de jeu1 tour après tour, la balle retrouve sa place de départ, sous g1, au bout de 3 tours, et pas avant. Cela se reproduit pour N = 3 et N = 6 ✓. Pour 2 et 10, qui ne sont pas des multiples de 3, elle est ailleurs.",
+      "difficulty": 3
+    }
+  ]
+}

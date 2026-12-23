@@ -1,0 +1,160 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 1 ⭐⭐ : Vecteur, fichiers et type Jours",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nFa est un Fichier de Enreg, ouvert en écriture, et Avend est de type Enreg. L'instruction Ecrire (Fa, Avend.CodeArt) est refusée. Par quoi la remplacer pour enregistrer l'article Avend dans Fa ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire (Fa, Avend.QteVendue)"
+        },
+        {
+          "id": "b",
+          "text": "Ecrire (Fa, Avend)"
+        },
+        {
+          "id": "c",
+          "text": "Ecrire (Fa, Avend.Jrs)"
+        },
+        {
+          "id": "d",
+          "text": "Ecrire (Fa, Avend.CodeArt, Avend.QteVendue)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les composants de Fa sont de type Enreg : on écrit donc un enregistrement entier ✓. Un champ seul, qu'il soit un jour, une chaîne ou un réel, n'a pas le type attendu. Deux champs à la suite ne forment pas non plus un enregistrement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Fe est un Fichier d'entiers, ouvert en écriture, et R est de type Réel : l'instruction Ecrire (Fe, R) est refusée. En gardant Fe tel quel, quelle déclaration de R la rend valide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R : Chaîne"
+        },
+        {
+          "id": "b",
+          "text": "R : Booléen"
+        },
+        {
+          "id": "c",
+          "text": "R : Caractère"
+        },
+        {
+          "id": "d",
+          "text": "R : Entier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur écrite dans un fichier de données doit avoir le type de ses composants. Fe contient des entiers : R doit être de type Entier ✓. Avec la déclaration R : Réel, les types ne correspondent pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nVa est de type Vect et Cj de type Jours. Que dire de la boucle « Pour Cj de Mardi à Samedi Faire Va[Cj].Jrs ← Cj » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Invalide : le compteur d'une boucle Pour doit être un entier"
+        },
+        {
+          "id": "b",
+          "text": "Invalide : l'indice d'un vecteur doit être un entier à partir de 1"
+        },
+        {
+          "id": "c",
+          "text": "Valide : les cases Va[Mardi] à Va[Samedi] reçoivent leur jour"
+        },
+        {
+          "id": "d",
+          "text": "Valide : les cases Va[Lundi] à Va[Dimanche] reçoivent leur jour"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Jours est un type énuméré : ses valeurs sont ordonnées. Elles peuvent servir de compteur de boucle et d'indice de tableau. Le champ Jrs est de type Jours, comme Cj ✓. La boucle va de Mardi à Samedi seulement : Lundi et Dimanche ne sont pas touchés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nAvend est de type Enreg. Que dire de l'instruction Lire (Avend.Jrs), qui doit saisir un jour au clavier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Invalide : au clavier, on lit tout l'enregistrement Avend, jamais un seul champ"
+        },
+        {
+          "id": "b",
+          "text": "Invalide : une valeur d'un type énuméré ne se lit pas au clavier"
+        },
+        {
+          "id": "c",
+          "text": "Invalide : il manque le nom logique d'un fichier devant Avend.Jrs"
+        },
+        {
+          "id": "d",
+          "text": "Valide : l'utilisateur tape par exemple Lundi, qui est rangé dans le champ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Jrs est de type Jours, un type énuméré. Ses valeurs sont des noms internes au programme : Lire ne sait pas les saisir ✓, et Turbo Pascal refuse ReadLn sur une telle variable. Au clavier, on lit au contraire un champ à la fois. Sans nom de fichier, Lire désigne simplement le clavier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ft est de type Texte, ouvert en lecture, et Test est un booléen. Que dire de l'instruction Test ← Fin_fichier (Ft) = Faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valide : Test vaut Vrai quand la fin de Ft est atteinte"
+        },
+        {
+          "id": "b",
+          "text": "Invalide : Fin_fichier ne s'applique pas à un fichier texte"
+        },
+        {
+          "id": "c",
+          "text": "Invalide : ← et = ne peuvent pas figurer dans une même instruction"
+        },
+        {
+          "id": "d",
+          "text": "Valide : Test vaut Vrai tant que la fin de Ft n'est pas atteinte"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La comparaison Fin_fichier (Ft) = Faux est évaluée d'abord : elle donne un booléen, que ← range dans Test. Ce booléen est Vrai quand Fin_fichier rend Faux, donc avant la fin ✓. Fin_fichier s'applique aussi aux fichiers texte. Le signe = compare, le signe ← affecte.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nVa est de type Vect et Test est un booléen. Quelles instructions sont valides ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test ← Va[Lundi].QteVendue > Va[Jeudi].QteVendue"
+        },
+        {
+          "id": "b",
+          "text": "Test ← Va[Lundi] > Va[Jeudi]"
+        },
+        {
+          "id": "c",
+          "text": "Test ← Va.QteVendue[Lundi] > Va.QteVendue[Jeudi]"
+        },
+        {
+          "id": "d",
+          "text": "Test ← Va[Lundi].Jrs < Va[Jeudi].Jrs"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Deux réels se comparent, et deux valeurs d'un type énuméré aussi, car elles sont ordonnées ✓. Deux enregistrements entiers ne se comparent pas avec > ou < : il faut choisir un champ. L'indice se place juste après le nom du vecteur, avant le point : Va[Lundi].QteVendue.",
+      "difficulty": 3
+    }
+  ]
+}

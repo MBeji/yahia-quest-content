@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2010 principale · Exercice 1 ⭐⭐ : Des instructions sur trois fichiers",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nLe fichier texte « notes.txt » existe déjà sur le disque. On veut lire sa première ligne dans Ch, puis terminer. Remettre les instructions dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir (F2)"
+        },
+        {
+          "id": "b",
+          "text": "Fermer (F2)"
+        },
+        {
+          "id": "c",
+          "text": "Associer (F2, \"C:/Paie/notes.txt\")"
+        },
+        {
+          "id": "d",
+          "text": "Lire_nl (F2, Ch)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Associer relie d'abord le nom logique F2 au nom physique. Ouvrir ouvre ensuite le fichier existant et place le pointeur à 0. On lit alors, puis on ferme ✓. L'erreur typique est d'ouvrir un fichier qui n'est pas encore associé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nF1 est ouvert, il contient 10 employés et son pointeur vaut 2. On exécute Lire (F1, E). Que dire de cette instruction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Correcte : E reçoit l'élément n° 2, et le pointeur reste à 2"
+        },
+        {
+          "id": "b",
+          "text": "Incorrecte : il faut lire les champs Mat, Age et Genre un par un"
+        },
+        {
+          "id": "c",
+          "text": "Correcte : E reçoit l'élément n° 2, puis le pointeur passe à 3"
+        },
+        {
+          "id": "d",
+          "text": "Correcte : E reçoit l'élément n° 3, puis le pointeur passe à 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E a le type TEmploye, qui est le type des composants de F1 : l'instruction est correcte. Elle lit l'élément désigné par le pointeur, le n° 2, puis avance le pointeur à 3 ✓. E reçoit ainsi en une fois les trois champs de l'employé. L'erreur typique est d'avancer le pointeur avant de lire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nF est ouvert en écriture. Que dire de l'instruction Ecrire (F, Ch) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Correcte : la chaîne est rangée dans F, un caractère par élément"
+        },
+        {
+          "id": "b",
+          "text": "Incorrecte : F attend un enregistrement, et Ch est une chaîne"
+        },
+        {
+          "id": "c",
+          "text": "Incorrecte : Ecrire ne s'emploie qu'avec un fichier texte"
+        },
+        {
+          "id": "d",
+          "text": "Incorrecte : F attend un entier, et Ch est une chaîne"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F est de type FEnt, un fichier d'entiers : chacun de ses éléments est un entier. Ch est une chaîne, donc les types ne correspondent pas ✓. Aucun découpage en caractères n'a lieu. Ecrire s'emploie aussi avec un fichier de données, à condition de fournir une valeur du bon type.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nF2 est ouvert en lecture et contient plusieurs lignes. Que dire de l'instruction Pointer (F2, 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Correcte : le pointeur se place au début de la quatrième ligne"
+        },
+        {
+          "id": "b",
+          "text": "Incorrecte : un fichier texte n'a pas d'accès direct par numéro"
+        },
+        {
+          "id": "c",
+          "text": "Incorrecte : le numéro doit être rangé dans une variable, et non écrit en constante"
+        },
+        {
+          "id": "d",
+          "text": "Correcte : le pointeur se place sur le caractère n° 4 du fichier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pointer place le pointeur sur l'élément d'un numéro donné. Les lignes d'un fichier texte ont des longueurs variables : on ne les atteint pas par un numéro, on les lit les unes après les autres ✓. En Pascal, Seek est refusé sur un fichier Text. Un numéro écrit en constante est permis sur un fichier de données.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nF1 est ouvert et contient 10 employés. On veut donner l'âge 40 à l'employé n° 2, sans changer son matricule ni son genre. Quelle suite est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pointer (F1, 2) ; Lire (F1, E) ; E.Age ← 40 ; Ecrire (F1, E)"
+        },
+        {
+          "id": "b",
+          "text": "Pointer (F1, 2) ; Lire (F1, E) ; E.Age ← 40 ; Pointer (F1, 2) ; Ecrire (F1, E)"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (F1, 2) ; Lire (F1, E) ; E.Age ← 40 ; Pointer (F1, 2) ; Ecrire (F1, E.Age)"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (F1, 2) ; E.Age ← 40 ; Ecrire (F1, E)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On pointe l'employé n° 2 et on le lit : E contient ses trois champs, et le pointeur passe à 3. On modifie le champ Age, on revient au n° 2, puis on écrit l'enregistrement entier ✓. Sans le second Pointer, c'est le n° 3 qui est écrasé. Ecrire (F1, E.Age) est refusé : F1 attend un TEmploye, pas un Octet. Sans lecture préalable, le matricule et le genre sont remplacés par ce que E contenait avant.",
+      "difficulty": 3
+    }
+  ]
+}

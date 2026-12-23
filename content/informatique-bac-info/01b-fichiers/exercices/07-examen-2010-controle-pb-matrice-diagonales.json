@@ -1,0 +1,161 @@
+{
+  "title": "🏛️ Bac 2010 contrôle · Problème ⭐⭐⭐ : Une matrice de sommes et le fichier diagonal.txt",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La ligne 1 d'une matrice M doit recevoir des chiffres tirés au hasard, de 1 à 9. Aléa (k) rend un entier au hasard compris entre 0 et k − 1. Quelle instruction, placée dans la boucle sur c, convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[1, c] ← Aléa (9)"
+        },
+        {
+          "id": "b",
+          "text": "M[1, c] ← Aléa (10)"
+        },
+        {
+          "id": "c",
+          "text": "M[1, c] ← Aléa (9) + 1"
+        },
+        {
+          "id": "d",
+          "text": "M[1, c] ← Aléa (10) + 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aléa (9) rend un entier de 0 à 8 ; en ajoutant 1, on obtient un entier de 1 à 9 ✓. Aléa (9) seul peut rendre 0 et jamais 9. Aléa (10) peut rendre 0. Aléa (10) + 1 peut rendre 10, qui n'est pas un chiffre.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Programme demandé : remplir une matrice M, écrire ses diagonales dans le fichier texte « C:/diagonal.txt » (nom logique f), puis afficher les lignes de ce fichier qui ont au moins quatre chiffres différents. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplir les lignes 2 à n de M par des sommes"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir (f), puis lire chaque ligne et afficher celles qui conviennent"
+        },
+        {
+          "id": "c",
+          "text": "Remplir la ligne 1 de M au hasard"
+        },
+        {
+          "id": "d",
+          "text": "Fermer (f), après l'écriture"
+        },
+        {
+          "id": "e",
+          "text": "Recréer (f), puis écrire une ligne par diagonale"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "e",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "La ligne 1 sert à calculer les autres : elle vient en premier. On écrit ensuite le fichier, qu'on ferme. On le rouvre enfin pour le relire depuis le début ✓. L'erreur typique est de relire sans rouvrir : le pointeur est alors à la fin du fichier.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nAvec n = 6, la ligne 2 contient 20, 18, 13, 12 et 4. Que vaut M[3, 2] ?",
+      "answerKey": {
+        "value": 47
+      },
+      "explanation": "La ligne 3 a quatre cases, et M[3, 2] additionne la ligne 2 de la colonne 2 jusqu'à la colonne 5 : 18 + 13 + 12 + 4 = 47 ✓. L'erreur typique est d'additionner seulement les deux premières cases utiles, soit 31.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nPour chaque case M[l, c], on exécute S ← 0, puis une boucle sur k qui ajoute M[l−1, k] à S, puis M[l, c] ← S. Quelles sont les bornes de k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De c à n − l + 1"
+        },
+        {
+          "id": "b",
+          "text": "De 1 à n − l + 2"
+        },
+        {
+          "id": "c",
+          "text": "De c + 1 à n − l + 2"
+        },
+        {
+          "id": "d",
+          "text": "De c à n − l + 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne l − 1 a n − (l − 1) + 1 = n − l + 2 cases. On additionne de la colonne c jusqu'à cette dernière case ✓. S'arrêter à n − l + 1 oublie la dernière case. Partir de 1 reprend des cases à gauche de c. Partir de c + 1 oublie M[l−1, c].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nLa ligne k du fichier texte reçoit, de haut en bas, les éléments de la k-ième diagonale : M[1, k], puis M[2, k−1], et ainsi de suite jusqu'à M[k, 1]. Pour i de 1 à k, quel élément faut-il ajouter à la fin de la chaîne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[i, k − i + 1]"
+        },
+        {
+          "id": "b",
+          "text": "M[k − i + 1, i]"
+        },
+        {
+          "id": "c",
+          "text": "M[i, k − i]"
+        },
+        {
+          "id": "d",
+          "text": "M[k, k − i + 1]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour i = 1, on veut M[1, k] ; pour i = k, on veut M[k, 1]. La ligne vaut i et la colonne k − i + 1 ✓. Avec M[k − i + 1, i], la diagonale est parcourue de bas en haut. Avec M[i, k − i], la dernière colonne demandée est 0, qui n'existe pas. Avec M[k, k − i + 1], on reste sur la ligne k.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nUn élève écrit :\nPour l de 2 à n Faire\n  S ← 0\n  Pour c de 1 à n − l + 1 Faire\n    Pour k de c à n − l + 2 Faire S ← S + M[l−1, k]\n    M[l, c] ← S\n  Fin Pour\nFin Pour\nAvec n = 6 et la ligne 1 égale à 2, 5, 1, 8, 3, 1, quelle valeur ce programme range-t-il dans M[2, 2] ?",
+      "answerKey": {
+        "value": 38
+      },
+      "explanation": "Pour l = 2, c = 1 : S = 2 + 5 + 1 + 8 + 3 + 1 = 20. S n'est pas remise à 0. Pour c = 2, on ajoute 5 + 1 + 8 + 3 + 1 = 18 : M[2, 2] reçoit 20 + 18 = 38 ✓. La valeur attendue était 18 : S ← 0 doit précéder la boucle sur k, pour chaque case.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chaque ligne ch d'un fichier texte est formée de chiffres. On doit l'afficher seulement si elle contient au moins quatre chiffres différents. Pos (x, ch) rend la position du caractère x dans ch, ou 0 s'il est absent. Quelle méthode donne toujours la bonne décision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compter les chiffres x, de \"0\" à \"9\", tels que Pos (x, ch) ≠ 0, et exiger au moins 4"
+        },
+        {
+          "id": "b",
+          "text": "Compter les caractères de ch, et exiger une longueur supérieure ou égale à 4"
+        },
+        {
+          "id": "c",
+          "text": "Compter les positions i telles que ch[i] ≠ ch[i+1], et exiger au moins 3 changements"
+        },
+        {
+          "id": "d",
+          "text": "Compter les caractères qui apparaissent exactement une fois dans ch, et exiger au moins 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On teste les dix chiffres possibles : chacun compte une seule fois, même répété ✓. La longueur compte les répétitions : « 1112 » passerait. Les changements entre voisins comptent aussi les retours : « 1212 » en a 3, avec deux chiffres seulement. Ne garder que les chiffres uniques refuse « 1234411 », qui en a quatre différents.",
+      "difficulty": 3
+    }
+  ]
+}
