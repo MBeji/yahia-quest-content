@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 3 ⭐⭐ : système de production, matrice d'un système, produit de matrices et matrice inverse",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Une usine fabrique des téléviseurs, des lecteurs DVD et des chaînes stéréo avec des composants de types A, B et C. Un téléviseur demande 1 composant A, 4 composants B et 2 composants C ; un lecteur DVD, 2 A, 5 B et 4 C ; une chaîne stéréo, 2 A, 2 B et 5 C. Chaque jour, on consomme 150 composants A, 300 B et 330 C. On note a, b et c les nombres de téléviseurs, de lecteurs DVD et de chaînes stéréo produits en un jour. Quelle équation traduit la consommation journalière des composants de type C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2a + 2b + 5c = 330"
+        },
+        {
+          "id": "b",
+          "text": "2a + 4b + 5c = 300"
+        },
+        {
+          "id": "c",
+          "text": "2a + 4b + 5c = 330"
+        },
+        {
+          "id": "d",
+          "text": "2a + 2b + 5c = 300"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On suit un seul type de composant à travers les trois appareils : un téléviseur en demande 2, un lecteur DVD 4 et une chaîne stéréo 5 de type C. La consommation totale de ce type est 330, donc 2a + 4b + 5c = 330. Les nombres 2, 2 et 5 sont les besoins d'une seule chaîne stéréo en A, B et C : ils ne suivent pas l'ordre des inconnues.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine fabrique des téléviseurs, des lecteurs DVD et des chaînes stéréo avec des composants de types A, B et C. Un téléviseur demande 1 composant A, 4 composants B et 2 composants C ; un lecteur DVD, 2 A, 5 B et 4 C ; une chaîne stéréo, 2 A, 2 B et 5 C. Chaque jour, on consomme 150 composants A, 300 B et 330 C. On note a, b et c les nombres de téléviseurs, de lecteurs DVD et de chaînes stéréo produits en un jour. On écrit les équations dans l'ordre des composants A, B, C, avec la colonne des inconnues (a ; b ; c). Que compte le coefficient de la ligne 2 et de la colonne 3 de la matrice M du système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les composants de type C d'un lecteur DVD"
+        },
+        {
+          "id": "b",
+          "text": "Les composants de type B d'une chaîne stéréo"
+        },
+        {
+          "id": "c",
+          "text": "Les composants de type C d'une chaîne stéréo"
+        },
+        {
+          "id": "d",
+          "text": "Les composants de type B d'un lecteur DVD"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les lignes suivent les composants A, B, C et les colonnes les inconnues a, b, c. La ligne 2 est celle du composant B, la colonne 3 celle de la chaîne stéréo : ce coefficient compte les composants B d'une chaîne stéréo. Lire la colonne avant la ligne donne les composants C d'un lecteur DVD.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les deux premières lignes d'une matrice M d'ordre 3 sont (1 2 2) et (4 5 2). Soit la matrice K = (−17 2 6 ; 16 −1 −6 ; −6 0 3). On admet que la troisième ligne de M × K suit le même modèle que les deux autres. Que sont les deux premières lignes de M × K, et que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 0 0) et (0 3 0), donc M⁻¹ = 3 × K"
+        },
+        {
+          "id": "b",
+          "text": "(3 0 0) et (0 3 0), donc M⁻¹ = (1/3) × K"
+        },
+        {
+          "id": "c",
+          "text": "(1 0 0) et (0 1 0), donc M⁻¹ = K"
+        },
+        {
+          "id": "d",
+          "text": "(1 0 0) et (0 1 0), donc M⁻¹ = (1/3) × K"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour la première ligne : 1 × (−17) + 2 × 16 + 2 × (−6) = 3, puis 2 − 2 + 0 = 0 et 6 − 12 + 6 = 0. Pour la deuxième : −68 + 80 − 12 = 0, puis 8 − 5 + 0 = 3 et 24 − 30 + 6 = 0. Ainsi M × K = 3 I₃, donc M × ((1/3) × K) = I₃ : M est inversible et M⁻¹ = (1/3) × K.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique des téléviseurs, des lecteurs DVD et des chaînes stéréo avec des composants de types A, B et C. Un téléviseur demande 1 composant A, 4 composants B et 2 composants C ; un lecteur DVD, 2 A, 5 B et 4 C ; une chaîne stéréo, 2 A, 2 B et 5 C. Chaque jour, on consomme 150 composants A, 300 B et 330 C. On note a, b et c les nombres de téléviseurs, de lecteurs DVD et de chaînes stéréo produits en un jour. Quel est le nombre d'appareils produits en un jour, sous la forme (a ; b ; c) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(10 ; 30 ; 40)"
+        },
+        {
+          "id": "b",
+          "text": "(30 ; 120 ; 90)"
+        },
+        {
+          "id": "c",
+          "text": "(30 ; 90 ; 120)"
+        },
+        {
+          "id": "d",
+          "text": "(10 ; 40 ; 30)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le triplet (10 ; 40 ; 30) respecte les trois consommations : 10 + 80 + 60 = 150, puis 40 + 200 + 60 = 300 et 20 + 160 + 150 = 330. On l'obtient en multipliant l'inverse de la matrice du système par la colonne des consommations. Les autres triplets dépassent ou manquent au moins un total.",
+      "difficulty": 2
+    }
+  ]
+}
