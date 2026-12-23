@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 3 ⭐⭐ : produit avec paramètre, écriture matricielle et réduction d'un système de trois équations",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit le système (S) : x − 2y = −5 ; 4x + 3y = 13, avec X = (x ; y). Quelle est son écriture matricielle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X × (1 −2 ; 4 3) = (−5 ; 13)"
+        },
+        {
+          "id": "b",
+          "text": "(1 4 ; −2 3) × X = (−5 ; 13)"
+        },
+        {
+          "id": "c",
+          "text": "(1 −2 ; 4 3) × X = (−5 ; 13)"
+        },
+        {
+          "id": "d",
+          "text": "(1 −2 ; 4 3) × (−5 ; 13) = X"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les lignes de la matrice reprennent les coefficients de chaque équation : (1 −2) puis (4 3). La colonne X se place à droite de la matrice, et les seconds membres forment la colonne (−5 ; 13). La matrice (1 4 ; −2 3) échange lignes et colonnes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne A = (1 −2 ; 4 3) et B = (3 2 ; −4 a), où a est un réel. Pour quelle valeur de a a-t-on A × B = 11 I₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −1"
+        },
+        {
+          "id": "b",
+          "text": "a = 1"
+        },
+        {
+          "id": "c",
+          "text": "a = −8/3"
+        },
+        {
+          "id": "d",
+          "text": "a = 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le produit est A × B = (11 2−2a ; 0 8+3a). Il vaut 11 I₂ lorsque 2 − 2a = 0 et 8 + 3a = 11 : les deux conditions donnent a = 1. Prendre 8 + 3a = 0 met un zéro sur la diagonale, et 8 + a = 11 oublie le coefficient 3 de la ligne de A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (S') : x + y + z = 6 ; 2x − y + z = 1 ; 3x + 2y − z = 7. On veut le remplacer par un système équivalent formé de z = 6 − x − y et de deux équations en x et y. Quelle démarche est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer z par 6 − x − y dans les deux autres équations et garder z = 6 − x − y"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer z par 6 − x − y dans les deux autres équations et supprimer la première"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer z par 6 − x − y dans la première équation et garder les deux autres"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer z par 6 − x − y dans la deuxième équation et supprimer la troisième"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La première équation donne z = 6 − x − y. On reporte cette expression dans les deux autres équations, qui ne contiennent plus que x et y, et on conserve z = 6 − x − y : sans elle, z serait libre et les solutions changeraient. Reporter dans la première équation ne donne que 6 = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre le système (S') : x + y + z = 6 ; 2x − y + z = 1 ; 3x + 2y − z = 7. Quel est le triplet (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 1 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 3 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 2 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 3 ; 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec z = 6 − x − y, on se ramène à deux équations en x et y, que l'on résout avec la matrice inverse, puis on calcule z. Le triplet (1 ; 3 ; 2) vérifie les trois équations : 1 + 3 + 2 = 6, puis 2 − 3 + 2 = 1 et 3 + 6 − 2 = 7. Les autres triplets ont bien la somme 6 mais échouent à la deuxième équation.",
+      "difficulty": 2
+    }
+  ]
+}
