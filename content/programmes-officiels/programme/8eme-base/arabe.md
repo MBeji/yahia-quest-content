@@ -91,7 +91,7 @@ plusieurs أوزان, et un وزن peut servir plusieurs صيغ (« كاشترا
 
 ### القسم الأوّل : **علم الإعراب** (syntaxe — 24 دروس) · intercalaire p.7
 
-Le نحو de 8ème est bâti sur la **typologie des المركّبات** (دروس 2–16), encadrée par **النّصّ/الجملة/النّواة** (درس 1) en amont et **الجملة المركّبة** (دروس 17–23) + **اسم العدد** (درس 24) en aval. Chaque درس porte un encadré **« أهداف الدرس »** (relevé pour les دروس 1–2 lus ; trame identique pour les autres).
+Le نحو de 8ème est bâti sur la **typologie des المركّبات** (دروس 2–16), encadrée par **النّصّ/الجملة/النّواة** (درس 1) en amont et **الجملة المركّبة** (دروس 17–23) + **اسم العدد** (درس 24) en aval. Chaque درس porte un encadré **« أهداف الدرس »** (les 36 sont transcrits au § 2 septies).
 
 | درس | عنوان الدّرس (libellé الفهرست, fidèle)                                       | page (الفهرست) |
 | --- | ---------------------------------------------------------------------------- | -------------- |
@@ -143,7 +143,7 @@ Centré sur la **dérivation (الاشتقاق)** des noms dérivés à partir d
 >
 > - ✅ **INCLUS 8ème (collège — 2e année ; le نحو par les المركّبات + la phrase complexe + la dérivation)** :
 >   - **علم الإعراب** : **النّصّ/الجملة/النّواة** ; **typologie des المركّبات** : الفعليّ، الاسميّ، الحرفيّ، **الإسناديّ**، **الموصوليّ**، الإضافيّ، العطف، الجرّ، التّوكيديّ، النّعتيّ، البدليّ ; **المركّب شبه الإسناديّ** (القائم على : الصّفة المشبّهة، اسم الفاعل، اسم المفعول، اسم التّفضيل، المصدر) ; **الجملة المركّبة** et ses réalisations : **الجملة الإسميّة المركّبة** (المبتدأ/الخبر موصوليّا أو إسناديّا) et **الجملة الفعليّة المركّبة** (الفاعل/نائب الفاعل/المفعول به/المفعول لأجله/الحال comportant un مركّب موصوليّ ou إسناديّ) ; **اسم العدد**.
->   - **علم الصّرف (الاشتقاق)** : **المصدر** ; **اسم المرّة واسم الهيئة** ; **صيغ المبالغة** ; **اسم التّفضيل** ; **اسم الزّمان واسم المكان** ; **اسم الآلة** ; **النّسبة والمصدر الصّناعيّ** ; **التّصغير** ; **المذكّر والمؤنّث** ; **جمع التّكسير** ; **معاني المزيد** (sens des أوزان augmentées — cf. la table §3.2).
+>   - **علم الصّرف (الاشتقاق)** : **المصدر** ; **اسم المرّة واسم الهيئة** ; **صيغ المبالغة** ; **اسم التّفضيل** ; **اسم الزّمان واسم المكان** ; **اسم الآلة** ; **النّسبة والمصدر الصّناعيّ** ; **التّصغير** ; **المذكّر والمؤنّث** ; **جمع التّكسير** ; **معاني المزيد** (sens des أوزان augmentées — cf. la table au § 2 septies, درس 2·12).
 > - ⛔ **EXCLU (relève des classes voisines du collège)** :
 >   - **acquis du 7ème (NON repris ici comme objet neuf)** : l'entrée dans les **fonctions نحويّة** nommées (الفاعل، نائب الفاعل، المفعول به/المطلق/فيه/لأجله، الحال، التّمييز، الاستثناء والحصر) ; les **نواسخ** (كان وأخواتها، أفعال المقاربة والشّروع، إنّ وأخواتها) ; en صرف : الصّوت/المقطع، الجذر، تصريف المجرّد السّالم، اشتقاق المصدر/اسم الفاعل/اسم المفعول/الصّفة المشبّهة (introduction), المعتلّ (مثال/أجوف/ناقص/لفيف)، المضاعف، المهموز، رسم الهمزة، الرّباعيّ. (En 8ème ces مشتقّات **reviennent comme têtes de المركّب شبه الإسناديّ** côté إعراب, et la **dérivation est systématisée/élargie** côté صرف.)
 >   - **à venir (9ème+)** : البلاغة / النّقد الأدبيّ ; l'إعراب exhaustif de constructions plus complexes ; les chapitres de نحو non listés (p. ex. المنادى، التّعجّب… au-delà de ce sommaire). (À confirmer sur le sommaire 9ème.)
@@ -765,7 +765,7 @@ La المقدّمة se clôt (p.4) sur les remerciements — aux deux **مُقَ
 | 7 | أغنية البحر والصحراء | من مجلّة «العربي» | 139 |
 | 8 | أثر الموسيقى في إيلزا | شكيب الجابري | 142 |
 | 9 | حجّة دامغة | توفيق الحكيم | 145 |
-| 10 | السّيرك | وليام ساروبان | 149 |
+| 10 | السّيرك | وليام سارويان | 149 |
 | 11 | قبل المباراة | رضوان الكوني | 153 |
 | 12 | النغم الشجيّ | محمود تيمور | 156 |
 
@@ -883,7 +883,7 @@ Même mot, deux notions — le piège déjà payé sur « العدد » au §2 q
 | 5 أحلام ومطامح | 1 | — | « أعتقد أنّ أهمَّ خُطْوَةٍ في حياتي هيّ أنّني استطعْتُ أن أُحَدِّدَ هدفي من الحياة منذ الصِّبَا… » | توفيق الحكيم | نثر | 264 |
 | 5 | 2 | حُلُمٌ | « عندما دَخَلَ الطفلُ حُجْرتَهُ المُقفِرَهْ » | محمّد الغزّي | شعر حرّ (2 × 3 أسطر) | 264 |
 | 5 | 3 | — | « شَعَرَ فجْأةً بأنّ مَوْجَةً مِنَ الضِّياءِ تَغْمُرُ كيانَه … » | سهيل إدريس | نثر | 264 |
-| 5 | 4 | الطُّفُولةُ | « لِلَّهِ.. ما أحْلَى الطُّفولةَ إنّها حلم الحياةْ » | أبو القاسم الشّابّي | شعر عموديّ (6 أبيات) | 265 |
+| 5 | 4 | الطُّفُولةُ | « لِلَّهِ.. ما أحْلَى الطُّفولةَ إنّها حلم الحياةُ » | أبو القاسم الشّابّي | شعر عموديّ (6 أبيات) | 265 |
 
 - ✅ Le texte 5·4 ajoute une **troisième attestation du تعجّب** dans `101806` (« ما أحْلَى الطُّفولةَ »,
   صيغة « ما أفعلَ »), après p.85 et p.259. La صيغة « أفعِلْ به » reste absente.
@@ -953,12 +953,12 @@ et ces voies-là sont **إنّ** · **القسم** (« واللهِ، إنّ ن�
 المتكلّمُ في بعضِ المقامات بحسبِ حاجتِه، لِيَحْمِلَ المخاطَبَ على التّصديقِ بما يخبرُهُ به ».
 Les **مكوّنا المركّب التّوكيديّ** ne viennent qu'ensuite : « أرى اليابسةَ اليابسةَ » (répétition)
 et « الألمانُ أنفسُهُمْ يُصدّقون هذا الخبرَ ». ⚠️ **Le guide couvre donc bien les deux types que
-le chapitre servi appelle لفظيّ et معنويّ — mais il ne les nomme pas ainsi, et il y ajoute quatre
+le chapitre servi appelle لفظيّ et معنويّ — et il les nomme ainsi (p.44 : « توكيدا لفظيًّا », « توكيدًا معنويًا ») ; il y ajoute quatre
 procédés (إنّ، القسم، قد، المفعول المطلق) que le chapitre servi ne porte pas.**
 
 **درس 10 — المركّب البدليّ (p.57, lu à l'image).** Le guide donne un **tableau
 الجملة / المبدل منه / البدل / العلاقة المعنويّة** (الخليفة الأندلسي = عبد الرّحمان بن الحكم ·
-هذا = المغنّي · فائدتان = صقل الرّوح وتهذيب النّفس · القصيدة > مطلعها · زرياب > غناؤه), puis
+هذا = المغنّي · فائدتان = صقل الرّوح وتهذيب النّفس · القصيدة > مطلعها · زرياب > غنائِه), puis
 **nomme les trois types**, avec leurs équations : « ويسمّى البدلُ الذي يساوي المبدل منه ويطابقه
 **بَدَلَ مُطَابَقَةٍ** … [المبدل منه = البدل] » · « ويسمّى البدلُ الذي يكون جزءًا من المبدل منه
 **بدلَ جزءٍ من كُلٍّ** … [المبدل منه > البدل] » · « ويسمّى البدلُ الذي يكون من مشمولات المبدل منه
@@ -972,7 +972,7 @@ procédés (إنّ، القسم، قد، المفعول المطلق) que le cha
 استعمالا سليما ». Le درس entre par « **طرق التعبير عن كمّ الأشياء** » (المفرد → المثنّى → الجمع →
 اسم العدد), et note que l'usage précis est requis « في ضبط الأثمان والتّواريخ وأرقام الهاتف ».
 
-**درس 6 — مركّب العطف (p.32–36 ; p.35 lue à l'image).** « يرتبطُ المعطوفُ عليه والمعطوفُ
+**درس 6 — مركّب العطف (p.32–35 ; p.35 lue à l'image).** « يرتبطُ المعطوفُ عليه والمعطوفُ
 بواسطةِ حرفِ عطفٍ، ويستعملُ المتكلّمُ من **حروف العطف** بحسبِ التّناسبِ بين **معنى حرف العطف**
 والعلاقةِ بين المعطوف عليه والمعطوف. » Le guide passe ensuite **huit** حروف, chacun par son
 sens, avec exemple : **الواو** (« تصلح للرّبط بين عنصرين ترتيبُهما غير ضروريّ ») · **الفاء**
@@ -1004,7 +1004,8 @@ sur **trois** sources de 8ᵉ au lieu d'une.
 Les 2 pages qui répondent (**p.52 · p.53**) sont dans le درس du **المركّب النّعتيّ**, et
 « تعجّب » y est le **verbe** des phrases d'exercice : « **تعجّب** الابنُ من الغلام الذي وجده في
 الكوخ » · « … من الغلمان النّائمين » — un corpus construit pour faire varier le نعت en genre et
-en nombre. **Aucune صيغة تعجّب, aucun « ما أفعلَ », aucun « أفعِلْ به ».** Le guide **ne traite
+en nombre. **La صيغة « ما أفعلَ » apparaît deux fois comme phrase d'exemple (p.23, p.145), jamais nommée ni
+analysée ; aucun « أفعِلْ به ».** Le guide **ne traite
 pas** le التعجّب. C'est `101806` qui le traite (p.85 et p.259), et lui seul.
 
 ### 🔴 Ce que la datation donne, chapitre par chapitre
@@ -1013,18 +1014,19 @@ pas** le التعجّب. C'est `101806` qui le traite (p.85 et p.259), et lui se
 | --- | --- | --- | --- | --- | --- |
 | النعت | ✅ درس I·9, p.48 | 🟡 pré-requis (3 خلاصات) | ✅ **enseigné p.38** | — | **au programme de 8ᵉ**, par le canal نصوص |
 | التوكيد | ✅ درس I·8, p.43 | 🟡 pré-requis (p.14 · 52) | ⚠️ **لام التّوكيد seulement** (p.187) | — | pré-requis ; le servi vient du guide pré-2006 |
-| البدل | ✅ درس I·10, p.57 | 🟠 cité 1× (p.14) | ⛔ **0 / 6 graphies** | — | **le plus faible des quatre** |
+| البدل | ✅ درس I·10, p.55 | 🟠 cité 1× (p.14) | ⛔ **0 / 6 graphies** | — | **le plus faible des quatre** |
 | العطف | ✅ درس I·6, p.32 | 🟡 pré-requis (p.53 · 85) | ⛔ 0 comme notion (`معطف`, `تعطف` seuls) | — | pré-requis ; le servi vient du guide pré-2006 |
 | المنادى | ⛔ **0** | ⛔ | ⛔ | ✅ ص 29 | **notion de 9ᵉ** |
 | العدد | ✅ درس I·24, p.103 (أصليّ/رتبيّ، مطابقة، إعراب) | ⛔ (au sens du numéral) | 🟡 **كتابة العدد بالحروف, p.191** | ✅ ص 116 · 122 | **أحكام العدد = 9ᵉ ; كتابة العدد = 8ᵉ** |
-| التعجّب | ⛔ (le verbe seul) | ⛔ | ✅ **p.85 · p.259** | — | **au programme de 8ᵉ**, par le canal نصوص |
+| التعجّب | ⛔ (exemples p.23 · 145, notion jamais nommée) | ⛔ | ✅ **p.85 · p.259** | — | **au programme de 8ᵉ**, par le canal نصوص |
 
 **La conclusion de datation, et elle est nette** : **aucun des quatre chapitres التوابع servis ne
 suit le découpage d'une des deux éditions.** Le guide pré-2006 les enseigne comme **مركّبات** (نعتيّ ·
 توكيديّ · بدليّ · بالعطف), le manuel en vigueur les **suppose acquis**, et les chapitres servis les
-présentent dans la **taxonomie scolaire classique** — النّعت الحقيقيّ/السّببيّ, التوكيد
-اللفظيّ/المعنويّ, بدل الكلّ من الكلّ/البعض/الاشتمال, حروف العطف العشرة. **Cette taxonomie n'est
-imprimée dans aucun des trois documents CNP de 8ᵉ.** Elle vient des sources que les `chapter.json`
+présentent dans la **taxonomie scolaire classique** — النّعت الحقيقيّ/السّببيّ,
+بدل الكلّ من الكلّ/البعض/الاشتمال, حروف العطف التسعة. **Cette taxonomie n'est
+imprimée dans aucun des trois documents CNP de 8ᵉ** — sauf le couple التوكيد اللفظيّ/المعنويّ, imprimé
+p.44 du guide (corrigé par la R-7 du 2026-12-23). Elle vient des sources que les `chapter.json`
 citent eux-mêmes : `9raya.tn`, `devoir.tn`, `najahni.tn`, `tunisiecollege.net`, `scribd`. Deux
 appellations s'en approchent sans coïncider — le guide écrit **بَدَل مُطَابَقَةٍ** là où le
 chapitre écrit « بدل الكلّ من الكلّ (المطابق) », et **بدل جزء من كُلّ** là où il écrit « بدل
@@ -3103,7 +3105,7 @@ Cas de l'إضافة لفظيّة (p.29)
 
 **I – معنى اسم المرة** (p.119)
 - أ – ألْقَيْتُ عَلَى المَكَانِ **نَظْرَةً**. / ب – أدَامَ المُتَجَوِّلُ **النَّظَرَ** فِيمَا حَوْلَهُ. / ج – عَثَرَ المتجوّل **عَثْرَةً**. / د – تَسَبَّبَ **عَثْرُه** في خُدُوشٍ. / هـ – ظمئت فلم تَكْفِني **جَرْعَتَانِ**. / و – لَمْ يَنْفَعْه **جَرْعُ** الدَّوَاءِ.
-- « تتصّل كلمة "نَظْرَة" في الجملة (أ) بالجذر (ن ظ ر) ، وتدلّ على وقوع الحدث مرّةً واحدةً. فالمتكلّمُ ألقى على المكان نظْرَةً وَاحِدَةً لا نظرتيْن أو أكثرَ. أمّا المصدرُ "نَظَرَ" في الجملة (ب) فإنه يدلّ على مطلق الحدثِ دون تعيين عَدَدِ المرّاتِ التي وَقَعَ فيها. »
+- « تتصّل كلمة "نَظْرَة" في الجملة (أ) بالجذر (ن ظ ر) ، وتدلّ على وقوع الحدث مرّةً واحدةً. فالمتكلّمُ ألقى على المكان نظْرَةً وَاحِدَةً لا نظرتيْن أو أكثرَ. أمّا المصدرُ "نَظَرٌ" في الجملة (ب) فإنه يدلّ على مطلق الحدثِ دون تعيين عَدَدِ المرّاتِ التي وَقَعَ فيها. »
 - « وتَتَصِّلُ كلمة "عَثْرَة" في (ج) بالجذر (ع ث ر) ، وتدلُّ على وقوع الحدثِ مرّةً واحدةً. أمّا المصدر "عَثْرٌ" في (د) فإنه يدلّ على مُطْلَقِ الحَدَثِ دون تعيينِ عَدَدِ المرّات التي وقع فيها. »
 - « وتتّصل كلمة "جرعتان" و المفرد منها "جَرْعَة" في (هـ) بالجذر (ج ر ع) ، وتدلُّ على وقوع الحدث مرّتيْن. أمّا المصدر "جَرْعٌ" في (و) فإنه يدلّ على مطلق الحدث دون تعيين عدد المرّات التي وقع فيها. »
 - Définition : « ويسمّى الاسم المشتقُّ الذي يدلُّ على وقوعِ الحدثِ مرّةً واحدةً **اسم مرّة**. »
@@ -3980,7 +3982,7 @@ Seconde série d'exemples (p.156) : أ – 1 – قَطَعْتُ من الدف�
 ### 3.1 Architecture du guide (التّمهيد + corps)
 
 - **Deux أقسام** (= sections, pas أبواب) : **القسم الأوّل علم الإعراب** (p.7, 24 دروس) puis **القسم الثّاني علم الصّرف** (p.113, 12 دروس ; appelé « علم الاشتقاق » dans le تمهيد car centré sur la dérivation).
-- **Chaque درس** s'ouvre par un titre (souvent numéroté « أنواع المركّبات (1)(2)(3) » / « المركّب شبه الإسناديّ (1)…(6) » / « الجملة … المركّبة (1)…(4) »), un **encadré « أهداف الدرس »** (« يصبح المتعلّم قادرا على : … » — 3–4 objectifs comportementaux), puis un déroulé **inductif** : un **نصّ انطلاق** (texte-support, souvent سرديّ) → observation → règle → emploi. Exemples relevés des encadrés lus :
+- **Chaque درس** s'ouvre par un titre (souvent numéroté « أنواع المركّبات (1)(2)(3) » / « المركّب شبه الإسناديّ (1)…(6) » / « الجملة … المركّبة (1)…(4) »), un **encadré « أهداف الدرس »** (« يصبح المتعلّم قادرا على : … » — 2 à 7 objectifs comportementaux), puis un déroulé **inductif** : un **نصّ انطلاق** (texte-support, auquel le guide renvoie sans le reproduire) → observation → règle → emploi. Exemples relevés des encadrés lus :
   - **الدّرس 1 (النّصّ والجملة والنّواة, p.9)** : « يصبح المتعلّم قادرا على : إدراك مكوّنات النّصّ · تمييز المكوّنات الضّروريّة في الجملة من المكوّنات غير الضّروريّة فيها · معرفة شكل النّواة الإسناديّة الأساسيّة · تفكيك النّصّ إلى مكوّناته المباشرة. »
   - **الدّرس 2 (أنواع المركّبات (1), p.13)** : « يصبح المتعلّم قادرا على : التّمييز بين أنواع المركّبات (اسميّة/فعليّة/حرفيّة) · إدراك مكوّنات المركّبات · تعيين أنواع المركّبات في النّصّ. »
 - Le découpage **« أنواع المركّبات (1)(2)(3) »** (دروس 2–4), **« المركّب شبه الإسناديّ (1)…(6) »** (دروس 11–16) et **« الجملة الإسميّة/الفعليّة المركّبة (1)…(4) »** (دروس 18–23) montre que chaque grande notion est **étalée sur plusieurs دروس successifs**.
@@ -3990,8 +3992,7 @@ Seconde série d'exemples (p.156) : أ – 1 – قَطَعْتُ من الدف�
 - **L'unité pivot du نحو 8ème = le المركّب** : ensemble de كلمات groupées, classées en **مجموعة الأسماء / مجموعة الأفعال / مجموعة الحروف**, d'où **المركّب الاسميّ / المركّب الفعليّ / المركّب الحرفيّ** (corps درس 2, p.13). La **typologie complète** (avec définition formelle « tête + extension ») est posée dès le تمهيد (cf. §1 ci-dessus).
 - **Hiérarchie de composition** (corps درس 1, p.9, texte fidèle) : « الأصواتُ تكوّن المقاطعَ مباشرةً، والمقاطعُ تكوّن الكلماتِ مباشرةً، والكلماتُ تكوّن المركّبات والجملَ، والجملُ هي الوحدات النّحويّة التي تكوّن النّصّ مباشرةً. » → **أصوات → مقاطع → كلمات → مركّبات/جمل → نصّ**.
 - **النّواة الإسناديّة** + **المتمّمات** (utiles au sens, non indispensables à la structure) restent le socle hérité du 7ème ; le 8ème ajoute la **distinction مكوّن ضروريّ / غير ضروريّ** (درس 1) et la composition en **جملة بسيطة ↔ جملة مركّبة** (درس 17).
-- 🆕 **La table complète (21 sens × 11 أوزان, avec ses exemples) est au § 2 septies.** Résumé antérieur :
-- **Table de référence صرف — جدول تأليفيّ لمعاني المزيد** (page paysage p.165, support des دروس 11–12 « معاني المزيد ») : tableau croisant les **أوزان المزيد** (colonnes : **فَعَل · فَعَّل · تَفَعَّل · فاعَل · تَفاعَل · افْتَعَل · انْفَعَل · أَفْعَل · اسْتَفْعَل · افْعَلَّ**) × leurs **أهمّ معانيه** (lignes : التّعدية، الصّيرورة، الدّخول في الشّيء، المبالغة والتّكثير، الاجتهاد في الفعل، اختصار حكاية…، المقاومة، بذل الجهد في القيام بالفعل، تكثّر الفعل أو فعله تدريجيّا، انتقال الفاعل إلى حالة…، الانتساب إلى مذهب، الاتّخاذ، المشاركة، حصول الفعل بصورة متتالية، التّظاهر، اتّخاذ الفاعل المفعول لنفسه، القيام بالفعل لتلقّي…، الاتّصاف بصفة، الطّلب، اعتبار الشّيء على صفة، التّشبّع بالشّيء). **ملاحظة imprimée (bas de table)** : « جلّ هذه المعاني لا تتّضح إلّا بالسّياق والمقام. » (Exemples-types donnés en cellules : عَلِمَ، أجلس، أقعد، فتّق، شرّق، سبّح، أبيض، تابَب، تخطّف، تردّف، نمّر…) — **précieux pour générer des exemples fidèles de معاني المزيد**.
+- 🆕 **La table complète (21 sens × 11 أوزان, avec ses exemples) est au § 2 septies, درس 2·12.** (Le résumé qui figurait ici était faux ; retiré par la R-7 du 2026-12-23.)
 
 ### 3.3 Relation كتاب الأستاذ ↔ كتاب التّلميذ (التّمهيد §« في كتاب التلميذ / في كتاب الأستاذ », p.3–4)
 
@@ -4198,13 +4199,13 @@ C'est la **lam d'insistance**, pas le **التوكيد التابع** (اللف�
 chapitre. ⚠️ **Une session qui aurait compté ce hit comme une couverture se serait trompée** —
 c'est le miroir exact du piège « العدد » du §2 quater (même mot, deux notions).
 Le chapitre servi reste adossé au guide **pré-2006** (درس I·8, p.43), qui couvre bien les deux
-types mais **sous d'autres noms** et **avec quatre procédés en plus** (إنّ · القسم · قد ·
+types **sous les mêmes noms** (لفظيّ / معنويّ, p.44) et **avec quatre procédés en plus** (إنّ · القسم · قد ·
 المفعول المطلق) — §2 sexies.
 
 ### B6 — 🟠 `03-badal` : la notion la plus faiblement soutenue des sept
 
 `101808` : **une seule mention**, dans la liste de la خلاصة p.14. `101806` : **0** sur 6 graphies
-strictes. `501802` : **une leçon entière** (درس I·10, p.57), mais c'est l'édition **pré-2006**, et
+strictes. `501802` : **une leçon entière** (درس I·10, p.55), mais c'est l'édition **pré-2006**, et
 elle nomme les types **autrement** que le chapitre (بَدَل مُطَابَقَةٍ · بدل جزء من كُلّ · بدل
 اشتمال, contre « بدل الكلّ من الكلّ (المطابق) · بدل البعض من الكلّ · بدل الاشتمال »).
 → **Le chapitre est daté : il transcrit le découpage d'avant 2006.**
@@ -4263,7 +4264,7 @@ entières et elles sont à Mohamed :
 ## 6. Sources croisées
 
 - **Guide enseignant** : `501802P00` — « **النّحو العربي — للسّنة الثّامنة من التّعليم الأساسي · كتاب الأستاذ** » (المركز الوطني البيداغوجي, الرمز 501 802 ; auteurs سهام كباني · عمر بنّور · الصّادق الميساوي · محمد الشّاوش ; إشراف عبد القادر المهيري). **Autorité de scope نحو/صرف 8ème** : التّمهيد (objectifs p.3 + cadre المركّبات p.5–6) + **الفهرست intégral des 36 دروس avec pagination** (p.166–167) + corps des دروس (encadrés « أهداف الدرس », نصّ انطلاق, déroulés inductifs) + **جدول معاني المزيد** (p.165).
-- **Contenu application** : **`content/arabic-8eme/` n'existe pas encore** → §4 est une **proposition** (pas un alignement). À créer pour publier le contenu 8ème.
+- **Contenu application** : **`content/arabic-8eme/`, 23 chapitres publiés** (§4, §5) ; le tableau du §4 n'est qu'un index du guide.
 - **Sœur directe** : `programme/7eme-base/arabe.md` (`501701P00`, même collection/superviseur). La **7ème** entrait dans le نحو **par les fonctions** (en deux أبواب نحو/صرف) ; la **8ème refond le نحو par les المركّبات** (en deux أقسام) et **systématise la dérivation (الاشتقاق)** — c'est la **suite logique du collège** (7ème = fonctions & bases صرف → 8ème = composition syntaxique & dérivation des noms).
 - **Manuel élève 8ème RÉVISÉ** : **`101808P01/P02/P03` — téléchargé et LU INTÉGRALEMENT (158 p.) le 2026-09-21**, cf. §2 ter. C'est **l'autorité de scope en vigueur** pour ce niveau, le guide `501802` décrivant le découpage d'avant 2006. Les manuels du CNP ne sont **jamais** versionnés ici (LICENSE-CONTENT.md : on lie, on ne copie pas) ; ils se re-téléchargent par `npm run content:manuel:fetch -- 101808P01` dans un cache privé hors dépôt. NB : le dossier `c8/enseignant/` contient aussi `521802P00.pdf` et `541805P00.pdf` (autres matières/volumes, non examinés).
 - 🆕 **Manuel élève `101806P00` — « نزهة القراءة — كتاب النّصوص »** (272 p., المركز الوطني البيداغوجي ; تأليف مقطوف الظَّاهري · خير الدّين زَرّوق · يوسف بن عثمان · الشَّاذلي عمارة ; تقييم إبراهيم بن صالح · رضا بسباس) — **LU INTÉGRALEMENT le 2026-09-22** : فهرس p.270–272 et المقدّمة p.3–4 **à l'image**, les 272 pages **décodées** depuis la couche texte (§8), et **21 pages relues à l'image** pour toute citation. **C'est l'autorité de scope du canal قراءة / فهم / تواصل شفويّ / إنتاج كتابيّ / معجم**, et il porte aussi de la **langue** (rubrique أستفيد, dont التعجّب, النعت والحال, المفعول المطلق, اسم التفضيل, كتابة العدد بالحروف, العروض). §2 quinquies.
@@ -4297,7 +4298,7 @@ entières et elles sont à Mohamed :
 - **Libellés longs du الفهرست** : les sous-titres « : المبتدأ مركّبا موصوليّا », « : الخبر مركّبا إسناديّا أو مركّبا موصوليّا », etc. (دروس 18–23) sont relevés **fidèlement** de la colonne « عنوان الدّرس » (p.166–167, 300 dpi, nets).
 - **Séquençage trimestriel absent** : ce guide n'a **pas** de مخطّط سنوي / répartition par trimestre. Le « quand » devra venir d'un répartiteur 8ème (Taybah collège non fourni).
 - **Offset printed↔PDF ≈ 0** (page de garde = PDF 1 ; intercalaire القسم الأوّل p.7 = PDF 7 ; الفهرست p.166–167 = PDF 166–167 ; page de garde قسم 2 « علم الصّرف » annoncée p.113 par الفهرست). Pages citées = numéros **imprimés = PDF**.
-- **Vocalisation** : التّمهيد + دروس 1–2 + الفهرست lus à 300 dpi (nets) ; le جدول معاني المزيد lu à 300 dpi après rotation (lisible). Les **lexèmes, intitulés et structures** sont fiables.
+- **Vocalisation** : guide lu en entier à l'image, passages décisifs agrandis ; les harakat secondaires viennent du rendu à 130 dpi.
 
 ## 8. 🆕 Méthode — comment `101806` a été ouvert, et ce que la table de décodage vaut (2026-09-22)
 
