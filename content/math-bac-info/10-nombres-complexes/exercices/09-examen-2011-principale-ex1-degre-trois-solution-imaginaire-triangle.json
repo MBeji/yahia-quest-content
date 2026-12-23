@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 1 ⭐⭐⭐ : équation de degré 3, factorisation et triangle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit (E) : z³ + iz² − 2z + 4i = 0. Pour tester i, un élève écrit : i + i × i² − 2i + 4i = i − i − 2i + 4i = 2i, et conclut que i n'est pas solution.\nOù est l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans le deuxième terme : i × i² vaut i"
+        },
+        {
+          "id": "b",
+          "text": "Dans le premier terme : i³ vaut −i"
+        },
+        {
+          "id": "c",
+          "text": "Dans le troisième terme : −2z vaut ici 2i"
+        },
+        {
+          "id": "d",
+          "text": "Aucune : i n'est pas solution de (E)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i³ = i² × i = −i. Le calcul correct est −i − i − 2i + 4i = 0 : i est bien solution de (E) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre i est solution de (E) : z³ + iz² − 2z + 4i = 0. On écrit z³ + iz² − 2z + 4i = (z − i)(z² + bz + c).\nQuelles sont les valeurs de b et de c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b = 0 et c = −2"
+        },
+        {
+          "id": "b",
+          "text": "b = 2i et c = 4"
+        },
+        {
+          "id": "c",
+          "text": "b = −2i et c = −4"
+        },
+        {
+          "id": "d",
+          "text": "b = 2i et c = −4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En développant : (z − i)(z² + bz + c) = z³ + (b − i)z² + (c − ib)z − ic. On identifie : b − i = i donne b = 2i, et −ic = 4i donne c = −4. Contrôle sur le coefficient de z : c − ib = −4 + 2 = −2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre i est solution de (E) : z³ + iz² − 2z + 4i = 0. M et N sont les images des deux autres solutions.\nPar rapport à quoi M et N sont-ils symétriques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'axe des imaginaires"
+        },
+        {
+          "id": "b",
+          "text": "À l'axe des réels"
+        },
+        {
+          "id": "c",
+          "text": "À l'origine du repère"
+        },
+        {
+          "id": "d",
+          "text": "À la droite d'équation y = x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(E) équivaut à (z − i)(z² + 2iz − 4) = 0. Pour le trinôme, Δ = (2i)² + 16 = 12, donc z = (−2i ± 2√3)/2 = ±√3 − i : même ordonnée −1 et abscisses opposées ✓. Les coefficients ne sont pas tous réels, les solutions n'ont donc pas à être conjuguées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (E) : z³ + iz² − 2z + 4i = 0, dont i est une solution. A a pour affixe i ; B et C ont pour affixes les deux autres solutions.\nQuelle est la nature du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilatéral, avec AB = AC = BC = 2√3"
+        },
+        {
+          "id": "b",
+          "text": "Rectangle et isocèle en A, avec AB = √6"
+        },
+        {
+          "id": "c",
+          "text": "Isocèle en A, avec AB = √7 et BC = 2√3"
+        },
+        {
+          "id": "d",
+          "text": "Isocèle en B, avec BA = BC = 2√3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux autres solutions sont √3 − i et −√3 − i. AB = |√3 − 2i| = √7, AC = |−√3 − 2i| = √7 et BC = |−2√3| = 2√3. Le triangle est isocèle en A ✓ ; il n'est pas rectangle, car 7 + 7 ≠ 12.",
+      "difficulty": 3
+    }
+  ]
+}
