@@ -19,13 +19,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de couvercles en béton : l'arbre de sortie (15) du réducteur, plein et de section circulaire, travaille en torsion simple sous le couple C₁₅ = 30 N·m.\nDonnées : G = 80 000 N/mm², θmax = 1,5 °/m.\nPour la condition de déformation, quelle valeur minimale le moment quadratique polaire I₀ de la section doit-il avoir, en mm⁴, arrondie à la centaine ?",
+      "prompt": "Unité de couvercles en béton : l'arbre de sortie (15) du réducteur, plein et de section circulaire, travaille en torsion simple sous le couple C₁₅ = 30 N·m.\nDonnées : G = 80 000 N/mm², θmax = 1,5 °/m.\nPour la condition de déformation, quelle valeur minimale le moment quadratique polaire I₀ de la section doit-il avoir, en mm⁴, arrondie à la dizaine par excès ?",
       "answerKey": {
-        "value": 14300,
-        "tolerance": 60,
+        "value": 14330,
+        "tolerance": 20,
         "unit": "mm⁴"
       },
-      "explanation": "θmax = 1,5 × π / 180 000 ≈ 2,62 × 10⁻⁵ rad/mm. θ = Mt / (G × I₀) ≤ θmax donne I₀ ≥ 30 000 / (80 000 × 2,62 × 10⁻⁵) ≈ 14 324 mm⁴, soit environ 14 300 mm⁴.",
+      "explanation": "θmax = 1,5 × π / 180 000 ≈ 2,618 × 10⁻⁵ rad/mm. θ = Mt / (G × I₀) ≤ θmax donne I₀ ≥ 30 000 / (80 000 × 2,618 × 10⁻⁵) ≈ 14 324 mm⁴, soit 14 330 mm⁴ par excès.",
       "difficulty": 3
     },
     {
@@ -36,7 +36,7 @@
         "tolerance": 0.065,
         "unit": "mm"
       },
-      "explanation": "La déformation impose I₀ = π × d⁴ / 32 ≥ 14 324 mm⁴, soit d ≈ 19,55 mm. La résistance demande un diamètre plus petit. On retient le plus grand des deux minimums, arrondi par excès : 19,6 mm.",
+      "explanation": "Chaque condition fixe un diamètre minimal : d₁ = ∛(16 × Mt / (π × Rpg)) avec Rpg = Reg / s pour la résistance, et d₂ = ⁴√(32 × Mt / (π × G × θmax)) avec θmax en rad/mm pour la déformation. L'arbre doit respecter les deux : on garde le plus grand, arrondi au dixième par excès, soit 19,6 mm.",
       "difficulty": 3
     },
     {

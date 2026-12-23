@@ -212,7 +212,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
-| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ❌ à faire | missions d'examen |
+| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ⏳ 4 sujets 2009-2010 sur 22 transcrits · 9 missions (génie mécanique) | sessions 2011-2019 ; génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
