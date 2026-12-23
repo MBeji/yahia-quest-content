@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1275 chapters · 6829 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1275 chapters · 6872 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -116,7 +116,7 @@
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
 | `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 40 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
-| `math-bac-info` | Mathématiques | bac-info | fr | 13 | 71 | 13 |
+| `math-bac-info` | Mathématiques | bac-info | fr | 13 | 94 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 52 | 13 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 40 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
@@ -125,9 +125,9 @@
 | `physique-bac-math` | Physique | bac-math | fr | 11 | 44 | 11 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
-| `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 62 | 13 |
+| `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 72 | 13 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
-| `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 44 | 9 |
+| `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 54 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
 | `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 109 | 25 |
 
