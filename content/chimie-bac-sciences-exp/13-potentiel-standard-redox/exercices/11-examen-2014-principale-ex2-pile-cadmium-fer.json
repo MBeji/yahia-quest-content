@@ -1,0 +1,108 @@
+{
+  "title": "🏛️ Bac 2014 principale · Exercice 2 ⭐⭐⭐ : la pile cadmium-fer, de la mesure aux perturbations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Pour C₁ = 10 C₂, on mesure E = −0,07 V. Quelle f.é.m., en volts et au centième, mesurerait-on pour C₂ = 10 C₁ ?",
+      "answerKey": {
+        "value": -0.01,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E = E° − 0,03 log(C₁/C₂). La première mesure donne E° = −0,07 + 0,03 = −0,04 V. Pour C₂ = 10 C₁, log(C₁/C₂) = −1 et E = −0,04 + 0,03 = −0,01 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Pour C₁ = 10 C₂, E = −0,07 V, et E°(Fe²⁺/Fe) = −0,44 V. Que vaut E°(Cd²⁺/Cd), et quel métal est le réducteur le plus fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,40 V ; le cadmium",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "−0,40 V ; le fer"
+        },
+        {
+          "id": "c",
+          "text": "−0,48 V ; le cadmium",
+          "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
+        },
+        {
+          "id": "d",
+          "text": "−0,48 V ; le fer"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E° = −0,07 + 0,03 = −0,04 V = E°(Fe²⁺/Fe) − E°(Cd²⁺/Cd), donc E°(Cd²⁺/Cd) = −0,44 + 0,04 = −0,40 V. Le fer, du couple de plus petit potentiel, est le réducteur le plus fort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. La pile est fermée sur un résistor : le courant va, dans le circuit extérieur, de la lame de cadmium vers la lame de fer. Quelle est la borne − et quelle réaction a lieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cadmium ; Fe + Cd²⁺ → Fe²⁺ + Cd"
+        },
+        {
+          "id": "b",
+          "text": "Le fer ; Cd + Fe²⁺ → Cd²⁺ + Fe"
+        },
+        {
+          "id": "c",
+          "text": "Le fer ; Fe + Cd²⁺ → Fe²⁺ + Cd"
+        },
+        {
+          "id": "d",
+          "text": "Le cadmium ; Cd + Fe²⁺ → Cd²⁺ + Fe",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant sort de la borne + : c'est le cadmium, et le fer est la borne −. Le fer s'oxyde et les ions Cd²⁺ sont réduits.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Un essai préalable, avec C₁ = 10 C₂, a donné E = −0,07 V. On refait la pile avec 0,1 L de chaque solution et C₁ = 10⁻¹ mol·L⁻¹, C₂ étant inconnue. Fermée, elle donne un courant extérieur du cadmium vers le fer jusqu'à s'user, avec x_f = 9·10⁻³ mol. Calculer C₂ dans cette seconde pile, en mol·L⁻¹, au millième.",
+      "answerKey": {
+        "value": 0.125,
+        "tolerance": 0.003,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "L'essai donne E° = −0,07 + 0,03 = −0,04 V, donc K = 10^(−0,04/0,03) ≈ 4,64·10⁻². La réaction qui a lieu est Fe + Cd²⁺ → Fe²⁺ + Cd, avec x_f/V = 0,09 mol·L⁻¹ : [Cd²⁺]_f = 0,10 − 0,09 = 0,010 mol·L⁻¹. À l'équilibre [Cd²⁺]/[Fe²⁺] = K, donc [Fe²⁺]_f ≈ 0,215 mol·L⁻¹ et C₂ ≈ 0,215 − 0,09 ≈ 0,125 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. La pile est usée. Quel est le signe de la f.é.m. après chacun de ces deux essais, faits séparément dans le compartiment du fer : (1) dissolution d'un sel de fer (II) ; (2) ajout de quelques gouttes de soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1) E > 0 et (2) E < 0"
+        },
+        {
+          "id": "b",
+          "text": "(1) E < 0 et (2) E > 0",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "(1) E > 0 et (2) E > 0"
+        },
+        {
+          "id": "d",
+          "text": "(1) E < 0 et (2) E < 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La pile usée a Π = [Cd²⁺]/[Fe²⁺] = K. (1) [Fe²⁺] augmente, Π < K : E > 0. (2) La soude précipite l'hydroxyde de fer (II), [Fe²⁺] diminue, Π > K : E < 0.",
+      "difficulty": 3
+    }
+  ]
+}

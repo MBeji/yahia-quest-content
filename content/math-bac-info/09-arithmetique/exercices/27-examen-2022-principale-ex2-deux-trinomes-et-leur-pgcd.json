@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 2 ⭐⭐⭐ : PGCD de deux trinômes en n",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 27,
+  "questions": [
+    {
+      "prompt": "On pose aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4, avec n entier naturel. À quoi est égale la différence aₙ − bₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(n − 1)²"
+        },
+        {
+          "id": "b",
+          "text": "n² + 2n − 7"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)²"
+        },
+        {
+          "id": "d",
+          "text": "(n + 7)²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "aₙ − bₙ = (4 − 3)n² + (8 − 6)n + (−3 + 4) = n² + 2n + 1 = (n + 1)² ✓. Il faut changer le signe de −4 en retranchant bₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les entiers aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4 vérifient 3aₙ − 4bₙ = c pour un entier constant c, que leur PGCD divise donc. Que vaut c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "−25"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "3aₙ = 12n² + 24n − 9 et 4bₙ = 12n² + 24n − 16, donc 3aₙ − 4bₙ = −9 + 16 = 7 ✓. La valeur −25 retranche 16 au lieu de l'ajouter.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n = 0, 1, 2, 3, 4, 5, 6, on calcule le reste de (n + 1)² dans la division par 7. Quelle liste obtient-on, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, 1, 4, 2, 2, 4, 1"
+        },
+        {
+          "id": "b",
+          "text": "1, 4, 2, 2, 4, 1, 1"
+        },
+        {
+          "id": "c",
+          "text": "1, 4, 2, 2, 4, 1, 0"
+        },
+        {
+          "id": "d",
+          "text": "1, 4, 9, 16, 25, 36, 49"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les carrés 1, 4, 9, 16, 25, 36, 49 ont pour restes 1, 4, 2, 2, 4, 1, 0 ✓. La liste qui commence par 0 est celle de n², et une liste contenant 9 n'est pas faite de restes par 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose dₙ = PGCD(4n² + 8n − 3 ; 3n² + 6n − 4). Quelle description de dₙ est juste pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 si n ≡ 0 [7], et 1 sinon"
+        },
+        {
+          "id": "b",
+          "text": "7 si n ≡ 1 [7], et 1 sinon"
+        },
+        {
+          "id": "c",
+          "text": "1 pour tout entier n"
+        },
+        {
+          "id": "d",
+          "text": "7 si n ≡ 6 [7], et 1 sinon"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "dₙ divise 3aₙ − 4bₙ = 7, et aussi aₙ − bₙ = (n + 1)². Si dₙ = 7, alors 7 | n + 1, soit n ≡ 6. Réciproquement, n ≡ 6 [7] donne aₙ ≡ 4 − 8 − 3 = −7 ≡ 0 et bₙ ≡ 3 − 6 − 4 = −7 ≡ 0 [7] ✓.",
+      "difficulty": 3
+    }
+  ]
+}

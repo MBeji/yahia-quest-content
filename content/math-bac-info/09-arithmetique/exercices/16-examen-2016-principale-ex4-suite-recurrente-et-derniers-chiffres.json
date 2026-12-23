@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 4 ⭐⭐⭐ : suite récurrente, congruence et PGCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "On pose U₀ = 13 et Uₙ₊₁ = 5Uₙ − 2. Dans une preuve par récurrence, on suppose Uₙ ≡ 13 [50] pour un entier n.\nQuelle suite établit l'hérédité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₁ = 63 ≡ 13 [50], donc Uₙ₊₁ ≡ 13 [50]"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ₊₁ ≡ 5 × 13 − 2 = 63 ≡ 13 [50]"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ₊₁ = Uₙ + 50, donc Uₙ₊₁ ≡ 13 [50]"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ₊₁ ≡ Uₙ [5], donc Uₙ₊₁ ≡ 13 [50]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les congruences passent au produit et à la différence : Uₙ₊₁ = 5Uₙ − 2 ≡ 5 × 13 − 2 = 63 ≡ 13 [50] ✓. Un calcul sur U₁ ne vaut que pour un rang, Uₙ₊₁ − Uₙ = 4Uₙ − 2 ne vaut pas toujours 50, et une congruence modulo 5 ne donne rien modulo 50.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose U₀ = 13 et Uₙ₊₁ = 5Uₙ − 2. On sait que Uₙ ≡ 13 [50] pour tout entier naturel n.\nQuels sont les deux derniers chiffres de Uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "63 si n est pair, 13 si n est impair"
+        },
+        {
+          "id": "b",
+          "text": "13 pour tout entier naturel n"
+        },
+        {
+          "id": "c",
+          "text": "63 pour tout entier naturel n non nul"
+        },
+        {
+          "id": "d",
+          "text": "13 si n est pair, 63 si n est impair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Uₙ ≡ 13 [50] laisse deux possibilités modulo 100 : 13 ou 63. Si Uₙ ≡ 13 [100], alors Uₙ₊₁ ≡ 63 ; si Uₙ ≡ 63 [100], alors Uₙ₊₁ ≡ 5 × 63 − 2 = 313 ≡ 13. Partant de U₀ = 13, on alterne : 13 aux rangs pairs, 63 aux rangs impairs ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose U₀ = 13 et Uₙ₊₁ = 5Uₙ − 2 ; tous les termes sont impairs. Quel argument prouve que Uₙ et Uₙ₊₁ sont premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur diviseur commun divise 2, donc il vaut 2"
+        },
+        {
+          "id": "b",
+          "text": "Leur diviseur commun divise 2 et Uₙ est impair"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ et Uₙ₊₁ sont impairs, ce qui suffit à conclure"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ₊₁ − Uₙ est pair, donc leur PGCD vaut 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un diviseur commun d de Uₙ et Uₙ₊₁ divise 5Uₙ − Uₙ₊₁ = 2, donc d vaut 1 ou 2. Comme d divise le nombre impair Uₙ, d = 1 ✓. Deux impairs peuvent avoir un diviseur commun (9 et 15), et une différence paire ne dit rien à elle seule.",
+      "difficulty": 3
+    }
+  ]
+}
