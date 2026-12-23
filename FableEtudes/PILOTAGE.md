@@ -211,7 +211,7 @@ Lecture des colonnes :
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 8 missions (ch.01-05) | missions d'examen 2009-2012 (ch.06, 08, 09), puis 2013-2019 |
+| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 18 missions (ch.01-06, 08, 09) | missions d'examen 2013-2019, puis publication |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ❌ à faire | missions d'examen |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
