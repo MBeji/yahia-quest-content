@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 2 ⭐⭐ : coefficient de corrélation, régression et estimation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Chiffre d'affaires mondial de Microsoft, en milliards de dollars, de 2012 à 2019.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nyᵢ : 73,7 ; 77,9 ; 86,8 ; 93,6 ; 85,3 ; 90 ; 110,4 ; 125\nQuel est le coefficient de corrélation linéaire de la série (x, y), arrondi au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80"
+        },
+        {
+          "id": "b",
+          "text": "0,89"
+        },
+        {
+          "id": "c",
+          "text": "0,95"
+        },
+        {
+          "id": "d",
+          "text": "0,13"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cov(x ; y) ≈ 32,681, V(x) = 5,25 et V(y) ≈ 254,267, donc r = cov(x ; y)/(σ(x) σ(y)) ≈ 0,89 ✓. Le nombre 0,80 est le carré de r, et 0,13 est le coefficient directeur de la droite de x en y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chiffre d'affaires mondial de Microsoft, en milliards de dollars, de 2012 à 2019.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nyᵢ : 73,7 ; 77,9 ; 86,8 ; 93,6 ; 85,3 ; 90 ; 110,4 ; 125\nPourquoi peut-on envisager un ajustement affine de y en x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chiffre d'affaires augmente chaque année"
+        },
+        {
+          "id": "b",
+          "text": "Le coefficient r est exactement égal à 1"
+        },
+        {
+          "id": "c",
+          "text": "La valeur absolue de r dépasse 0,75"
+        },
+        {
+          "id": "d",
+          "text": "Les hausses d'une année à l'autre sont égales"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient de corrélation linéaire de cette série vérifie |r| ≥ 0,75 : la liaison linéaire est forte, on peut envisager un ajustement affine ✓. La série baisse entre 2015 et 2016, et ses variations annuelles ne sont pas égales.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chiffre d'affaires mondial de Microsoft, en milliards de dollars, de 2012 à 2019.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nyᵢ : 73,7 ; 77,9 ; 86,8 ; 93,6 ; 85,3 ; 90 ; 110,4 ; 125\nQuelle est la droite de régression de y en x, les coefficients étant arrondis au dixième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 6,2x + 64,8"
+        },
+        {
+          "id": "b",
+          "text": "y = 64,8x + 6,2"
+        },
+        {
+          "id": "c",
+          "text": "y = 6,2x + 92,8"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,1x − 7,4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La pente est cov(x ; y)/V(x) ≈ 32,681/5,25 ≈ 6,2 et l'ordonnée à l'origine ȳ − a x̄ ≈ 64,8, avec ȳ ≈ 92,8 et x̄ = 4,5 : y = 6,2x + 64,8 ✓. La droite de x en y est une autre droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chiffre d'affaires mondial de Microsoft, en milliards de dollars, de 2012 à 2019.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nyᵢ : 73,7 ; 77,9 ; 86,8 ; 93,6 ; 85,3 ; 90 ; 110,4 ; 125\nAvec la droite de régression de y en x, quel chiffre d'affaires, en milliards de dollars arrondis à l'unité, estime-t-on pour 2020 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "127"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "140"
+        },
+        {
+          "id": "d",
+          "text": "121"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'année 2020 a le rang 9. La droite est environ y = 6,2x + 64,8, d'où y ≈ 6,2 × 9 + 64,8 = 120,6, soit 121 milliards de dollars ✓. Le terme constant ne doit pas être oublié et le rang n'est pas 10.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 1 ⭐⭐ : carré d'une matrice, inverse par une relation et ordre des facteurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (−1 −2 1 ; 1 1 1 ; 2 −1 1).\nQuel est le coefficient de A² situé à la ligne 3 et à la colonne 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6"
+        },
+        {
+          "id": "b",
+          "text": "−4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On multiplie la ligne 3 de A, (2 −1 1), par sa colonne 2, (−2 ; 1 ; −1) : 2 × (−2) + (−1) × 1 + 1 × (−1) = −6 ✓. Élever au carré une matrice n'est pas élever au carré chaque coefficient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une matrice carrée A d'ordre 3 vérifie A³ − A² = −7 × I₃.\nQuelle est la matrice A⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/7) × (A² − A)"
+        },
+        {
+          "id": "b",
+          "text": "−(1/7) × (A − I₃)"
+        },
+        {
+          "id": "c",
+          "text": "−7 × (A² − A)"
+        },
+        {
+          "id": "d",
+          "text": "−(1/7) × (A² − A)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On met A en facteur : A × (A² − A) = −7 × I₃, donc A × (−(1/7) × (A² − A)) = I₃, et le produit dans l'autre ordre donne aussi I₃. Ainsi A⁻¹ = −(1/7) × (A² − A) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour résoudre A × X = K, où A est inversible, un élève écrit :\nligne 1 : A × X = K\nligne 2 : A⁻¹ × A × X = K × A⁻¹\nligne 3 : I₃ × X = K × A⁻¹\nligne 4 : X = K × A⁻¹\nQuelle est la première ligne fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On doit multiplier les deux membres du même côté : A⁻¹ × (A × X) = A⁻¹ × K. La ligne 2 multiplie à gauche d'un côté et à droite de l'autre : c'est la première erreur, et la solution correcte est X = A⁻¹ × K ✓. Le produit de matrices n'est pas commutatif.",
+      "difficulty": 2
+    }
+  ]
+}

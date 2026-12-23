@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2011 principale · Problème ⭐⭐⭐ : Les zones de concentration",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nLa saisie de DN est contrôlée par « Répéter Lire (DN) Jusqu'à (condition) », avec 1 ≤ DN ≤ N déjà vérifié. Quelle condition convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DN mod N = 0"
+        },
+        {
+          "id": "b",
+          "text": "N div DN = 0"
+        },
+        {
+          "id": "c",
+          "text": "N mod DN = 0"
+        },
+        {
+          "id": "d",
+          "text": "N mod DN ≠ 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "DN divise N quand le reste de la division de N par DN est nul : N mod DN = 0 ✓. L'écriture DN mod N = 0 n'accepte que DN = N. N div DN vaut au moins 1 quand DN ≤ N : la condition n'est jamais vraie. N mod DN ≠ 0 accepte les non-diviseurs.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nIci N = 9 et DN = 3. Les lignes 7 à 9 valent :\nligne 7 : 1 0 1 0 1 0 1 1 0\nligne 8 : 0 1 1 1 0 1 1 0 0\nligne 9 : 0 1 1 0 1 0 0 1 1\nCombien de 1 contient le carré dont la première case est (ligne 7, colonne 4) ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Le carré couvre les lignes 7 à 9 et les colonnes 4 à 6 : 0 1 0, puis 1 0 1, puis 0 1 0. Il contient 1 + 2 + 1 = 4 uns ✓. L'erreur typique est de compter les colonnes 3 à 5 ou 5 à 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nOn numérote les carrés d'une même colonne de carrés par i, de 0 à (N div DN) − 1. Quelle expression donne la ligne de la première case (en haut) du carré i, les lignes étant numérotées à partir de 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i × DN"
+        },
+        {
+          "id": "b",
+          "text": "(i + 1) × DN"
+        },
+        {
+          "id": "c",
+          "text": "i × (DN + 1)"
+        },
+        {
+          "id": "d",
+          "text": "i × DN + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le carré 0 commence à la ligne 1, et chaque carré suivant commence DN lignes plus bas : i × DN + 1 ✓. Avec DN = 3, on obtient 1, 4, 7. L'expression i × DN donne 0, 3, 6, avec une ligne 0 qui n'existe pas. (i + 1) × DN donne la dernière ligne, et i × (DN + 1) saute des lignes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nLa fonction Nb_Un (L, C) compte les 1 du carré dont la première case est (L, C). Quelles bornes faut-il donner à ses deux boucles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i de L à L + DN ; j de C à C + DN"
+        },
+        {
+          "id": "b",
+          "text": "i de 1 à DN ; j de 1 à DN, en lisant Espace[i, j]"
+        },
+        {
+          "id": "c",
+          "text": "i de L à L + DN − 1 ; j de C à C + DN − 1"
+        },
+        {
+          "id": "d",
+          "text": "i de L à DN ; j de C à DN"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un côté compte DN cases : de L à L + DN − 1 et de C à C + DN − 1 ✓. Aller jusqu'à L + DN ajoute une ligne et une colonne en trop. Parcourir de 1 à DN relit toujours le premier carré. Aller de L à DN donne une boucle vide pour les carrés éloignés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nLe programme parcourt tous les carrés et utilise un cumul S pour compter les 1 de chacun, puis compare S à Deg_Min. Où placer l'initialisation S ← 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule fois, avant le parcours des carrés"
+        },
+        {
+          "id": "b",
+          "text": "Au début du traitement de chaque carré, avant de parcourir ses cases"
+        },
+        {
+          "id": "c",
+          "text": "Au début de chaque ligne du carré traité, avant la boucle sur ses colonnes"
+        },
+        {
+          "id": "d",
+          "text": "Juste après le parcours des cases du carré, avant la comparaison"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S compte les 1 d'un seul carré : il repart de 0 pour chaque carré, puis cumule toutes ses cases ✓. Une seule initialisation additionne les carrés entre eux. Une remise à 0 à chaque ligne ne garde que la dernière ligne. Une remise à 0 avant la comparaison efface le résultat.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Espace est une matrice carrée d'ordre N remplie de 0 et de 1. DN est un diviseur de N. On découpe Espace en carrés de DN × DN. Un carré est une zone de concentration s'il contient au moins Deg_Min fois le chiffre 1.\nIci N = 9, DN = 3 et Deg_Min = 4. La matrice Espace est :\nligne 1 : 1 0 1 1 0 1 0 0 1\nligne 2 : 0 1 0 0 0 1 1 0 0\nligne 3 : 1 0 0 1 1 0 0 0 1\nligne 4 : 1 0 1 1 1 1 0 1 0\nligne 5 : 1 0 0 1 1 1 1 1 0\nligne 6 : 0 0 1 0 1 1 0 0 1\nligne 7 : 1 0 1 0 1 0 1 1 0\nligne 8 : 0 1 1 1 0 1 1 0 0\nligne 9 : 0 1 1 0 1 0 0 1 1\nUn élève teste « Si S > Deg_Min » au lieu de « Si S ≥ Deg_Min ». Combien de zones affiche-t-il ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Les neuf carrés contiennent : un carré à 3 uns, quatre carrés à 4 uns, et quatre carrés à 5, 8, 6 et 5 uns. Avec S > 4, seuls les quatre derniers sont retenus : 4 zones ✓. Le test correct, S ≥ 4, en retient 8. L'erreur typique est d'exclure les carrés qui atteignent juste le minimum.",
+      "difficulty": 3
+    }
+  ]
+}
