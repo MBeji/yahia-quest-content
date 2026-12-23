@@ -24,8 +24,10 @@ approché par balayage), 2017 principale ex. 2 (partie fractionnaire en base 2).
 l'intérieur d'une mission : voir les marques `[hors programme en vigueur]` et `[illisible]` des
 transcriptions.
 
-L'épreuve **Bases de données** est une autre matière de la section (sa fiche n'existe pas encore) :
-aucun chapitre du sujet ne l'enseigne, elle ne donne donc pas de mission.
+L'épreuve **Bases de données**, sessions 2009 à 2019 : 21 sujets transcrits
+(`<session>-bases-de-donnees.md`) ; la session principale de 2019 manque au Drive et sur devoir.tn.
+C'est une autre matière de la section, sans fiche ni chapitre : aucun chapitre du sujet ne l'enseigne,
+elle ne donne donc pas de mission.
 
 Les **corrigés** ré-hébergés n'ont pas été ouverts : leur origine reste à établir (R-2). Les
 explications des missions sont celles des auteurs, re-résolues ; algorithmes et traces exécutés.

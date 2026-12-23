@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 1 ⭐⭐ : graphe orienté : arcs sortants et entrants, chaîne et cycle eulériens, matrice associée",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. On a d⁺(A) = 2. Que valent d⁺(B), d⁺(C) et d⁺(D), dans cet ordre ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ; 1 ; 2"
+        },
+        {
+          "id": "b",
+          "text": "1 ; 2 ; 2"
+        },
+        {
+          "id": "c",
+          "text": "1 ; 1 ; 2"
+        },
+        {
+          "id": "d",
+          "text": "3 ; 3 ; 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les arcs sortants se comptent à leur origine. De B part l'arc vers D ; de C partent les arcs vers A et vers B ; de D partent les arcs vers A et vers C. Les valeurs cherchées de d⁺ sont 1 ; 2 ; 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. On a d⁻(C) = 1. Que valent d⁻(A), d⁻(B) et d⁻(D), dans cet ordre ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ; 1 ; 3"
+        },
+        {
+          "id": "b",
+          "text": "1 ; 1 ; 2"
+        },
+        {
+          "id": "c",
+          "text": "1 ; 2 ; 3"
+        },
+        {
+          "id": "d",
+          "text": "2 ; 2 ; 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les arcs entrants se comptent à leur extrémité, là où arrive la flèche. A reçoit les arcs venant de C et de D ; B ceux venant de A et de C ; D ceux venant de A et de B. Les valeurs cherchées de d⁻ sont 2 ; 2 ; 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. On considère les affirmations « (G) admet une chaîne orientée eulérienne » et « (G) admet un cycle orienté eulérien ». Qu'en est-il ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chaîne existe, de C vers B ; le cycle n'existe pas"
+        },
+        {
+          "id": "b",
+          "text": "La chaîne existe, de B vers C ; le cycle n'existe pas"
+        },
+        {
+          "id": "c",
+          "text": "La chaîne existe, de C vers B ; le cycle existe aussi"
+        },
+        {
+          "id": "d",
+          "text": "Aucune chaîne n'existe, donc aucun cycle non plus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le graphe est connexe. Seuls les sommets C et B sont déséquilibrés : il sort de C un arc de plus qu'il n'en entre, et il entre en B un arc de plus qu'il n'en sort. Il existe une chaîne orientée eulérienne de C vers B. Un cycle exigerait l'égalité d⁺ = d⁻ en chaque sommet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On propose pour matrice associée, sommets dans l'ordre alphabétique, N = (0 1 1 1 ; 0 0 0 1 ; 1 1 0 0 ; 1 0 1 0). Qu'en est-il ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fausse : la ligne C oublie l'arc qui va de D vers C"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : la matrice associée à un graphe est toujours symétrique"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : la ligne A compte un arc A vers C qui n'existe pas"
+        },
+        {
+          "id": "d",
+          "text": "Vraie : sa diagonale ne contient que des zéros, sans boucle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne A décrit les arcs qui partent de A : ils vont vers B et vers D, soit (0 1 0 1). Le 1 placé en colonne C est faux : l'arc entre A et C va de C vers A. L'arc de D vers C figure en ligne D, colonne C. Une matrice de graphe orienté n'a pas à être symétrique.",
+      "difficulty": 2
+    }
+  ]
+}

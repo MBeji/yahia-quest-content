@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2013 · session contrôle · Exercice 1 ⭐⭐ : QCM : primitive, dérivée d'une composée, suite d'intégrales et graphe orienté",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + ln x. Quelle expression est celle de la primitive F de f qui s'annule en e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = x ln x − x"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = x ln x − 2x + e"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = x ln x − e"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = x ln x − 2x − e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée de x ln x − x est ln x, donc une primitive de f est x ln x − 2x, et F(x) = x ln x − 2x + c. La condition F(e) = 0 donne e − 2e + c = 0, soit c = e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f une fonction dérivable sur ℝ telle que f′(x) = 1 + e^x, et g la fonction définie sur ℝ par g(x) = f(2x). Quelle est l'expression de g′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g′(x) = 1 + e^(2x)"
+        },
+        {
+          "id": "b",
+          "text": "g′(x) = e^(2x)"
+        },
+        {
+          "id": "c",
+          "text": "g′(x) = 2x(1 + e^(2x))"
+        },
+        {
+          "id": "d",
+          "text": "g′(x) = 2 + 2e^(2x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée d'une composée est g′(x) = (2x)′ × f′(2x). Ici (2x)′ = 2 et f′(2x) = 1 + e^(2x), donc g′(x) = 2 + 2e^(2x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose uₙ = ∫ de 0 à n de t e^(−2t) dt. Que peut-on dire de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est croissante"
+        },
+        {
+          "id": "b",
+          "text": "Elle est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'est pas monotone"
+        },
+        {
+          "id": "d",
+          "text": "Elle est constante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La différence uₙ₊₁ − uₙ est l'intégrale de t e^(−2t) de n à n + 1. Sur [n ; n + 1], la fonction est positive (t ≥ 0 et l'exponentielle est strictement positive), donc cette intégrale est positive. La suite est croissante, même si la fonction intégrée finit par décroître.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe orienté G de sommets A, B, C, D et E, dans cet ordre, a pour matrice associée (0 1 1 0 1 ; 0 0 1 1 0 ; 0 0 0 1 0 ; 1 0 0 0 1 ; 1 1 0 0 0). Lequel des graphes ci-dessous le représente ?\n<svg viewBox=\"0 0 460 420\"><title>Quatre graphes orientés de sommets A, B, C, D, E, nommés H₁, H₂, H₃ et H₄</title><path d=\"M 44.4 51.7 Q 24.7 92.6 32.7 137.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"32.7,137.2 27.2,129.1 35,127.6\" fill=\"#0f172a\"/><path d=\"M 40.6 138.3 Q 60.3 97.4 52.3 52.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"52.3,52.8 57.8,60.9 50,62.4\" fill=\"#0f172a\"/><line x1=\"122.3\" y1=\"24.7\" x2=\"62.7\" y2=\"37.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"62.7,37.3 70.7,31.5 72.4,39.4\" fill=\"#0f172a\"/><line x1=\"62.1\" y1=\"44.7\" x2=\"192.9\" y2=\"95.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"192.9,95.3 183,95.8 185.9,88.3\" fill=\"#0f172a\"/><line x1=\"123.4\" y1=\"163.8\" x2=\"56.6\" y2=\"51.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"56.6,51.2 64.7,56.9 57.8,61\" fill=\"#0f172a\"/><line x1=\"143.7\" y1=\"31.7\" x2=\"196.3\" y2=\"90.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"196.3,90.3 187.3,86.3 193.3,81\" fill=\"#0f172a\"/><line x1=\"127\" y1=\"32.2\" x2=\"43\" y2=\"139.8\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"43,139.8 45.4,130.2 51.7,135.1\" fill=\"#0f172a\"/><line x1=\"130.4\" y1=\"162\" x2=\"134.6\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"134.6,35 138.3,44.1 130.3,43.9\" fill=\"#0f172a\"/><line x1=\"47.5\" y1=\"146.3\" x2=\"192.5\" y2=\"103.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"192.5,103.7 185,110 182.8,102.4\" fill=\"#0f172a\"/><line x1=\"195.8\" y1=\"109.2\" x2=\"139.2\" y2=\"165.8\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"139.2,165.8 142.7,156.6 148.4,162.3\" fill=\"#0f172a\"/><line x1=\"47.6\" y1=\"153.3\" x2=\"117.4\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"117.4,171.7 107.7,173.3 109.7,165.5\" fill=\"#0f172a\"/><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"135\" cy=\"22\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"205\" cy=\"100\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"205\" y=\"104.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"35\" cy=\"150\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"35\" y=\"154.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"130\" cy=\"175\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"130\" y=\"179.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><text x=\"115\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">H₁</text><line x1=\"292.6\" y1=\"41.8\" x2=\"357.4\" y2=\"25.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"357.4,25.2 349.7,31.3 347.7,23.6\" fill=\"#0f172a\"/><line x1=\"292.4\" y1=\"49\" x2=\"422.6\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"422.6,91 412.8,92.1 415.3,84.4\" fill=\"#0f172a\"/><path d=\"M 273.1 56 Q 252.4 88.8 258.1 127.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"258.1,127.1 252.8,118.8 260.7,117.7\" fill=\"#0f172a\"/><path d=\"M 266.9 129 Q 287.6 96.2 281.9 57.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"281.9,57.9 287.2,66.2 279.3,67.3\" fill=\"#0f172a\"/><line x1=\"367.2\" y1=\"161.6\" x2=\"287.8\" y2=\"55.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"287.8,55.4 296.4,60.2 290,65\" fill=\"#0f172a\"/><line x1=\"268.9\" y1=\"130.5\" x2=\"361.1\" y2=\"31.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"361.1,31.5 357.9,40.8 352.1,35.4\" fill=\"#0f172a\"/><line x1=\"378.6\" y1=\"31.7\" x2=\"426.4\" y2=\"85.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"426.4,85.3 417.4,81.2 423.4,75.9\" fill=\"#0f172a\"/><line x1=\"370.4\" y1=\"35\" x2=\"374.6\" y2=\"159\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"374.6,159 370.3,150.1 378.3,149.9\" fill=\"#0f172a\"/><line x1=\"427\" y1=\"105.3\" x2=\"383\" y2=\"161.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"383,161.7 385.4,152.2 391.7,157.1\" fill=\"#0f172a\"/><line x1=\"362.5\" y1=\"168.5\" x2=\"272.5\" y2=\"143.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"272.5,143.5 282.3,142 280.1,149.8\" fill=\"#0f172a\"/><circle cx=\"280\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"280\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"370\" cy=\"22\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"370\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"435\" cy=\"95\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"435\" y=\"99.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"375\" cy=\"172\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"375\" y=\"176.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"345\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">H₂</text><line x1=\"230\" y1=\"6\" x2=\"230\" y2=\"204\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"62.6\" y1=\"251.8\" x2=\"127.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"127.4,235.2 119.7,241.3 117.7,233.6\" fill=\"#0f172a\"/><line x1=\"62.4\" y1=\"259\" x2=\"192.6\" y2=\"301\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"192.6,301 182.8,302.1 185.3,294.4\" fill=\"#0f172a\"/><line x1=\"46.7\" y1=\"267.6\" x2=\"33.3\" y2=\"317.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"33.3,317.4 31.8,307.7 39.5,309.8\" fill=\"#0f172a\"/><line x1=\"137.2\" y1=\"371.6\" x2=\"57.8\" y2=\"265.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"57.8,265.4 66.4,270.2 60,275\" fill=\"#0f172a\"/><line x1=\"39.7\" y1=\"321.4\" x2=\"130.3\" y2=\"240.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"130.3,240.6 126.2,249.6 120.9,243.6\" fill=\"#0f172a\"/><line x1=\"148.6\" y1=\"241.7\" x2=\"196.4\" y2=\"295.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"196.4,295.3 187.4,291.2 193.4,285.9\" fill=\"#0f172a\"/><line x1=\"140.4\" y1=\"245\" x2=\"144.6\" y2=\"369\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"144.6,369 140.3,360.1 148.3,359.9\" fill=\"#0f172a\"/><line x1=\"192.1\" y1=\"306.8\" x2=\"42.9\" y2=\"328.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"42.9,328.2 51.2,322.9 52.3,330.8\" fill=\"#0f172a\"/><line x1=\"197\" y1=\"315.3\" x2=\"153\" y2=\"371.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"153,371.7 155.4,362.2 161.7,367.1\" fill=\"#0f172a\"/><line x1=\"133.2\" y1=\"376.6\" x2=\"41.8\" y2=\"335.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"41.8,335.4 51.7,335.4 48.4,342.7\" fill=\"#0f172a\"/><circle cx=\"50\" cy=\"255\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"259.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"140\" cy=\"232\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"236.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"205\" cy=\"305\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"205\" y=\"309.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"145\" cy=\"382\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"145\" y=\"386.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"30\" cy=\"330\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"30\" y=\"334.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"115\" y=\"412\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">H₃</text><line x1=\"292.6\" y1=\"251.8\" x2=\"357.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"357.4,235.2 349.7,241.3 347.7,233.6\" fill=\"#0f172a\"/><line x1=\"292.4\" y1=\"259\" x2=\"422.6\" y2=\"301\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"422.6,301 412.8,302.1 415.3,294.4\" fill=\"#0f172a\"/><path d=\"M 273.1 266 Q 252.4 298.8 258.1 337.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"258.1,337.1 252.8,328.8 260.7,327.7\" fill=\"#0f172a\"/><path d=\"M 266.9 339 Q 287.6 306.2 281.9 267.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"281.9,267.9 287.2,276.2 279.3,277.3\" fill=\"#0f172a\"/><line x1=\"367.2\" y1=\"371.6\" x2=\"287.8\" y2=\"265.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"287.8,265.4 296.4,270.2 290,275\" fill=\"#0f172a\"/><line x1=\"268.9\" y1=\"340.5\" x2=\"361.1\" y2=\"241.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"361.1,241.5 357.9,250.8 352.1,245.4\" fill=\"#0f172a\"/><line x1=\"378.6\" y1=\"241.7\" x2=\"426.4\" y2=\"295.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"426.4,295.3 417.4,291.2 423.4,285.9\" fill=\"#0f172a\"/><line x1=\"370.4\" y1=\"245\" x2=\"374.6\" y2=\"369\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"374.6,369 370.3,360.1 378.3,359.9\" fill=\"#0f172a\"/><line x1=\"383\" y1=\"371.7\" x2=\"427\" y2=\"315.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"427,315.3 424.6,324.8 418.3,319.9\" fill=\"#0f172a\"/><line x1=\"362.5\" y1=\"378.5\" x2=\"272.5\" y2=\"353.5\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"272.5,353.5 282.3,352 280.1,359.8\" fill=\"#0f172a\"/><circle cx=\"280\" cy=\"255\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"280\" y=\"259.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"370\" cy=\"232\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"370\" y=\"236.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"435\" cy=\"305\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"435\" y=\"309.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"375\" cy=\"382\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"375\" y=\"386.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"260\" cy=\"350\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"354.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"345\" y=\"412\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">H₄</text><line x1=\"230\" y1=\"216\" x2=\"230\" y2=\"414\" stroke=\"#cbd5e1\" stroke-width=\"1\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le graphe H₁"
+        },
+        {
+          "id": "b",
+          "text": "Le graphe H₃"
+        },
+        {
+          "id": "c",
+          "text": "Le graphe H₂"
+        },
+        {
+          "id": "d",
+          "text": "Le graphe H₄"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La lecture ligne par ligne donne les arcs : A vers B, C et E ; B vers C et D ; C vers D ; D vers A et E ; E vers A et B. Il y en a 10. Chaque arc du dessin retenu doit suivre ces sens : une seule flèche inversée ou déplacée suffit à écarter un graphe.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session contrôle · Exercice 1 ⭐⭐ : QCM : ordre et parcours d'un graphe, monotonie et limite d'une suite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit G un graphe non orienté de matrice associée M = (0 1 1 0 1 ; 1 0 1 1 1 ; 1 1 0 0 0 ; 0 1 0 0 0 ; 1 1 0 0 0). À quoi est égal l'ordre du graphe G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ordre d'un graphe est son nombre de sommets, égal au nombre de lignes de sa matrice associée : ici 5. La somme des coefficients, 12, est la somme des degrés, et sa moitié, 6, le nombre d'arêtes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit G un graphe non orienté de matrice associée M = (0 1 1 0 1 ; 1 0 1 1 1 ; 1 1 0 0 0 ; 0 1 0 0 0 ; 1 1 0 0 0). Laquelle de ces propriétés le graphe G possède-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il admet une chaîne eulérienne"
+        },
+        {
+          "id": "b",
+          "text": "Il est complet"
+        },
+        {
+          "id": "c",
+          "text": "Il admet un cycle eulérien"
+        },
+        {
+          "id": "d",
+          "text": "Il peut être colorié avec deux couleurs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les degrés sont les sommes des lignes : 3, 4, 2, 1 et 2. Le graphe est connexe avec exactement deux sommets impairs : il admet une chaîne eulérienne mais pas de cycle. Il n'est pas complet, et les trois premiers sommets forment un triangle, qui exige trois couleurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par uₙ = −1 + (0,9)ⁿ. Quelle est sa monotonie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est croissante"
+        },
+        {
+          "id": "b",
+          "text": "Elle n'est pas monotone"
+        },
+        {
+          "id": "c",
+          "text": "Elle est constante"
+        },
+        {
+          "id": "d",
+          "text": "Elle est décroissante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − uₙ = (0,9)ⁿ⁺¹ − (0,9)ⁿ = (0,9)ⁿ × (0,9 − 1) = −0,1 × (0,9)ⁿ, qui est strictement négatif. La suite est donc décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par uₙ = −1 + (0,9)ⁿ. Quelle est la limite de uₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−0,1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme 0 < 0,9 < 1, la puissance (0,9)ⁿ tend vers 0 quand n tend vers +∞. Donc uₙ tend vers −1 + 0 = −1.",
+      "difficulty": 2
+    }
+  ]
+}

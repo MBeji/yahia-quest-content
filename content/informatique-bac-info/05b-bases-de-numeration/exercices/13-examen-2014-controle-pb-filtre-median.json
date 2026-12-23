@@ -1,0 +1,125 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Problème ⭐⭐⭐ : Filtrer une image codée en binaire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un pixel en niveaux de gris est codé sur 8 bits dans un fichier texte.\nQuelle valeur décimale range-t-on dans la matrice pour la ligne 10110101 ?",
+      "answerKey": {
+        "value": 181
+      },
+      "explanation": "Les poids, de gauche à droite, sont 128, 64, 32, 16, 8, 4, 2 et 1. On additionne ceux des bits à 1 : 128 + 32 + 16 + 4 + 1 = 181 ✓. L'erreur typique est de donner le poids 1 au bit de gauche, ce qui donne 173.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un pixel est codé sur 8 bits, de 0 (noir) à 255 (blanc).\nParmi ces codes, lesquels désignent un pixel strictement plus clair que le gris de valeur 128 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "01111111"
+        },
+        {
+          "id": "b",
+          "text": "10000001"
+        },
+        {
+          "id": "c",
+          "text": "10000000"
+        },
+        {
+          "id": "d",
+          "text": "11000000"
+        },
+        {
+          "id": "e",
+          "text": "00111111"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "10000001 vaut 129 et 11000000 vaut 192 : les deux dépassent 128 ✓. 10000000 vaut exactement 128, 01111111 vaut 127 et 00111111 vaut 63. L'erreur typique est de juger au nombre de bits à 1 : 01111111 en a sept, mais son bit de poids 128 vaut 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le filtre médian 3x3 remplace un pixel M[i, j] par la valeur du milieu des neuf valeurs de son voisinage, triées par ordre croissant (le pixel compris). Un voisin situé hors de l'image vaut 0.\nLe pixel M[4, 4], loin des bords, a pour voisinage, ligne par ligne : 40, 12, 35 ; 18, 90, 22 ; 41, 15, 30.\nQuelle valeur reçoit MF[4, 4] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les valeurs triées sont 12, 15, 18, 22, 30, 35, 40, 41, 90. La cinquième, au milieu, est 30 ✓. 90 est la case centrale du tableau avant le tri : c'est l'erreur typique. La moyenne, environ 34, n'est pas la médiane. 22 est la quatrième valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier ImageInit.txt décrit une image en niveaux de gris : la première ligne donne « HxL » (hauteur H, largeur L), puis chaque ligne code un pixel sur 8 bits. Les pixels sont rangés ligne par ligne de l'image, de gauche à droite.\nLa première ligne du fichier est « 200x180 ». À quelle ligne du fichier, comptée à partir de 1, se trouve le code du pixel M[3, 5] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "365"
+        },
+        {
+          "id": "b",
+          "text": "366"
+        },
+        {
+          "id": "c",
+          "text": "406"
+        },
+        {
+          "id": "d",
+          "text": "546"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne 1 donne les dimensions. Les deux premières lignes de l'image occupent 2 × 180 = 360 lignes. M[3, 5] est le cinquième pixel suivant : 1 + 360 + 5 = 366 ✓. L'erreur typique est d'oublier la ligne des dimensions (365) ou de prendre la hauteur 200 à la place de la largeur (406).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le filtre médian 3x3 remplace un pixel M[i, j] par la valeur du milieu des neuf valeurs de son voisinage, triées par ordre croissant (le pixel compris). Un voisin situé hors de l'image vaut 0.\nLes pixels du coin haut gauche sont M[1, 1] = 200, M[1, 2] = 210, M[2, 1] = 190 et M[2, 2] = 220.\nQuelle valeur reçoit MF[1, 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "205"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "190"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seules quatre cases du voisinage sont dans l'image. Les cinq autres valent 0. Le tableau trié est 0, 0, 0, 0, 0, 190, 200, 210, 220 : sa cinquième valeur est 0 ✓. L'erreur typique est de calculer la médiane des seuls pixels existants, ce qui donne 205.",
+      "difficulty": 3
+    }
+  ]
+}

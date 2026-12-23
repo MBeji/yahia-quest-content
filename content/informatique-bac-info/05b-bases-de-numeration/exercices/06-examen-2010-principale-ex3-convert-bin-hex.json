@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2010 principale · Exercice 3 ⭐⭐ : La procédure Convert_Bin_Hex",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour convertir un nombre binaire en hexadécimal, on le découpe en blocs de 4 bits à partir de la droite. On complète le bloc de gauche par des 0, puis une fonction conv_bloc est appelée une fois par bloc.\nCombien d'appels faut-il pour 1001110101101, qui compte 13 bits ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "13 = 3 × 4 + 1 : trois blocs complets et un bit restant, complété en 0001. Il faut donc 4 appels ✓. L'erreur typique est de répondre 3, en oubliant le bloc de gauche incomplet.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction conv_bloc (bloc : entier) : chaîne reçoit un bloc de 4 chiffres binaires écrit comme un entier. Elle renvoie le chiffre hexadécimal correspondant. Par exemple, conv_bloc (1101) renvoie \"D\".\nQue renvoie conv_bloc (110) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"C\""
+        },
+        {
+          "id": "b",
+          "text": "\"3\""
+        },
+        {
+          "id": "c",
+          "text": "\"6E\""
+        },
+        {
+          "id": "d",
+          "text": "\"6\""
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'entier 110 représente le bloc 0110 : le zéro de gauche ne s'écrit pas dans un entier. 0 × 8 + 1 × 4 + 1 × 2 + 0 × 1 = 6 ✓. Compléter le bloc à droite (1100) donne \"C\". Donner les poids à partir de la gauche donne \"3\". Lire 110 comme un nombre décimal donne \"6E\".",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On écrit une procédure qui convertit en hexadécimal la chaîne binaire ch. Avant de la découper en blocs de 4, il faut que sa longueur soit un multiple de 4, sans ajouter de bloc inutile. Long (ch) donne la longueur de ch.\nQuelle instruction convient quelle que soit la chaîne non vide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si Long (ch) Mod 4 ≠ 0 Alors ch ← \"0\" + ch"
+        },
+        {
+          "id": "b",
+          "text": "Tant que Long (ch) Mod 4 ≠ 0 Faire ch ← \"0\" + ch"
+        },
+        {
+          "id": "c",
+          "text": "Pour i de 1 à 4 − (Long (ch) Mod 4) Faire ch ← \"0\" + ch"
+        },
+        {
+          "id": "d",
+          "text": "Pour i de 1 à Long (ch) Mod 4 Faire ch ← \"0\" + ch"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle « tant que » ajoute des 0 à gauche jusqu'à un multiple de 4, et rien si la longueur convient déjà ✓. Le simple « si » n'ajoute qu'un zéro : une longueur 5 devient 6. La boucle de 4 − (Long (ch) Mod 4) tours ajoute quatre 0 à une chaîne de longueur 8. La boucle de Long (ch) Mod 4 tours en ajoute 3 à une longueur 7, qui devient 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La longueur de la chaîne binaire ch est déjà un multiple de 4. Sous_chaîne (ch, d, n) donne n caractères à partir de la position d ; Efface (ch, d, n) les supprime ; Valeur convertit un texte en nombre.\nhex ← \"\"\nRépéter\n  bloc ← Sous_chaîne (ch, Long (ch) − 3, 4)\n  Valeur (bloc, v, e)\n  ………\nJusqu'à Long (ch) = 0\nconv_bloc (v) renvoie le chiffre hexadécimal du bloc. Quelles instructions complètent la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "hex ← FN conv_bloc (v) + hex ; Efface (ch, Long (ch) − 3, 4)"
+        },
+        {
+          "id": "b",
+          "text": "hex ← hex + FN conv_bloc (v) ; Efface (ch, Long (ch) − 3, 4)"
+        },
+        {
+          "id": "c",
+          "text": "hex ← FN conv_bloc (v) + hex ; Efface (ch, 1, 4)"
+        },
+        {
+          "id": "d",
+          "text": "hex ← FN conv_bloc (v) ; Efface (ch, Long (ch) − 3, 4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On traite le bloc de droite en premier : chaque nouveau chiffre se place devant les précédents, puis on supprime le bloc traité ✓. Ajouter à droite inverse les chiffres : 01011101 donne D5. Effacer au début supprime un bloc non traité : on obtient DD. Sans « + hex », seul le dernier chiffre calculé reste.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Principe à respecter : découper le nombre binaire en blocs de 4 à partir de la droite, et compléter le bloc de gauche par des 0 à gauche. Un élève ajoute ces 0 à droite de la chaîne, puis découpe et convertit correctement.\nQuel résultat obtient-il pour 1011101 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5D"
+        },
+        {
+          "id": "b",
+          "text": "B5"
+        },
+        {
+          "id": "c",
+          "text": "BA"
+        },
+        {
+          "id": "d",
+          "text": "AB"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La chaîne 1011101 compte 7 bits : un 0 ajouté à droite donne 10111010. Les blocs 1011 et 1010 valent B et A : BA ✓. Ce zéro a doublé le nombre : (BA)₁₆ = 186 = 2 × 93. Le résultat 5D est le bon, avec le zéro à gauche. B5 vient d'un découpage depuis la gauche, et AB range les blocs à l'envers.",
+      "difficulty": 3
+    }
+  ]
+}
