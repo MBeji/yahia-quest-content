@@ -1,0 +1,128 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 1 ⭐⭐ : arbre pondéré et indépendance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Une usine fabrique des carreaux de céramique. 15 % ont un défaut d'aspect (événement A). Un défaut de calibrage (événement C) touche 20 % des carreaux qui ont un défaut d'aspect et 8 % de ceux qui n'en ont pas. On choisit un carreau au hasard.\nSur l'arbre ci-dessous, quel nombre porte la branche marquée ① et que représente-t-il ?\n<svg viewBox=\"0 0 300 250\"><title>Arbre pondéré : A de poids 0,15 puis C de poids 0,20 ; contraire de A puis C de poids 0,08 ; la branche du contraire de A vers le contraire de C est marquée 1</title><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"125\" x2=\"130\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"65\" x2=\"240\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"185\" x2=\"240\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"125\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"65\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"185\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"30\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"100\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"150\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"220\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"70\" y=\"88\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,15</text><text x=\"180\" y=\"38\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,20</text><text x=\"180\" y=\"158\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,08</text><text x=\"180\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">①</text><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"130\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ā</text><text x=\"252\" y=\"35\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><text x=\"252\" y=\"105\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C̄</text><text x=\"252\" y=\"155\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><text x=\"252\" y=\"225\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(Ā ∩ C̄) = 0,92"
+        },
+        {
+          "id": "b",
+          "text": "p(C̄/Ā) = 0,92"
+        },
+        {
+          "id": "c",
+          "text": "p(C̄/Ā) = 0,80"
+        },
+        {
+          "id": "d",
+          "text": "p(Ā ∩ C̄) = 0,80"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La branche ① part de Ā : elle porte une probabilité conditionnelle, celle de C̄ sachant Ā, égale à 1 − 0,08 = 0,92. Une intersection correspond à un chemin entier, pas à une branche ; 0,80 complète l'autre nœud.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une usine fabrique des carreaux de céramique. 15 % ont un défaut d'aspect (événement A). Un défaut de calibrage (événement C) touche 20 % des carreaux qui ont un défaut d'aspect et 8 % de ceux qui n'en ont pas. On choisit un carreau au hasard.\nAssocier à chaque probabilité sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(A ∩ C)"
+        },
+        {
+          "id": "l2",
+          "text": "p(Ā ∩ C)"
+        },
+        {
+          "id": "l3",
+          "text": "p(A ∩ C̄)"
+        },
+        {
+          "id": "l4",
+          "text": "p(C)"
+        },
+        {
+          "id": "r1",
+          "text": "0,030"
+        },
+        {
+          "id": "r2",
+          "text": "0,068"
+        },
+        {
+          "id": "r3",
+          "text": "0,120"
+        },
+        {
+          "id": "r4",
+          "text": "0,098"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "p(A ∩ C) = 0,15 × 0,20 = 0,030 et p(Ā ∩ C) = 0,85 × 0,08 = 0,068. A et Ā forment une partition, donc p(C) = 0,030 + 0,068 = 0,098. De même p(A ∩ C̄) = 0,15 × 0,80 = 0,120.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique des carreaux de céramique. 15 % ont un défaut d'aspect (événement A). Un défaut de calibrage (événement C) touche 20 % des carreaux qui ont un défaut d'aspect et 8 % de ceux qui n'en ont pas. On choisit un carreau au hasard.\nLes événements A et C sont-ils indépendants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : le défaut C se rencontre avec ou sans le défaut d'aspect A"
+        },
+        {
+          "id": "b",
+          "text": "Oui : les taux de 20 % et de 8 % portent sur des carreaux distincts"
+        },
+        {
+          "id": "c",
+          "text": "Non : le défaut d'aspect fait passer le risque de C de 8 % à 20 %"
+        },
+        {
+          "id": "d",
+          "text": "Non : un carreau peut avoir les deux défauts, donc A et C sont liés"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(C/A) = 0,20 diffère de p(C/Ā) = 0,08 : savoir que le carreau a un défaut d'aspect change la probabilité du défaut de calibrage, donc A et C ne sont pas indépendants. Que les deux défauts puissent coexister ne dit rien : des événements indépendants de probabilités non nulles coexistent aussi.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine fabrique des carreaux de céramique. 15 % ont un défaut d'aspect (événement A). Un défaut de calibrage (événement C) touche 20 % des carreaux qui ont un défaut d'aspect et 8 % de ceux qui n'en ont pas. On choisit un carreau au hasard.\nLe directeur veut connaître le pourcentage de carreaux qui ne présentent aucun des deux défauts. Quel est ce pourcentage, au dixième près ? (écrire seulement le nombre)",
+      "answerKey": {
+        "value": 78.2,
+        "tolerance": 0.01
+      },
+      "explanation": "« Aucun défaut » est Ā ∩ C̄ : p = p(Ā) × p(C̄/Ā) = 0,85 × 0,92 = 0,782, soit 78,2 %. L'affirmation du directeur, « 78 % du produit ne présente aucun défaut », est donc correcte à l'unité près.",
+      "difficulty": 2
+    }
+  ]
+}

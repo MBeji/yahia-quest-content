@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Encaisseuse ⭐⭐⭐ : embrayages, réducteur et pas de la vis",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. Extrait du F.A.S.T. : sous FT11 « transmettre le mouvement de rotation de l'arbre moteur (30) à la vis (19) », on trouve FT111 (de l'arbre (30) à l'arbre (42)), FT114 (de l'arbre (42) à la roue (36)), FT115 (de la roue (36) à l'arbre (18)) et FT117, réalisée par des cannelures. L'arbre (18) passe à l'intérieur de la vis creuse (19).\nQuelle est la fonction technique FT117 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guider l'arbre (18) en rotation dans le carter"
+        },
+        {
+          "id": "b",
+          "text": "Transmettre la rotation de l'arbre (18) à la vis (19)"
+        },
+        {
+          "id": "c",
+          "text": "Transformer la rotation de la vis (19) en une translation"
+        },
+        {
+          "id": "d",
+          "text": "Freiner la roue (24) pour arrêter l'écrou (17)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La chaîne arrive à l'arbre (18) et doit finir à la vis (19) : FT117 assure ce dernier passage. Les cannelures lient les deux pièces en rotation, tout en laissant la vis coulisser le long de l'arbre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. Bobine KA1 excitée : l'écrou (17) est arrêté en rotation et la vis (19) tourne, le plateau monte. Bobine KA2 excitée : la vis (19) est arrêtée en rotation et l'écrou tourne, le plateau descend.\nQue se passe-t-il si les deux bobines sont excitées en même temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plateau monte, car KA1 l'emporte"
+        },
+        {
+          "id": "b",
+          "text": "Le plateau descend, car KA2 l'emporte"
+        },
+        {
+          "id": "c",
+          "text": "Il monte à une vitesse deux fois plus grande"
+        },
+        {
+          "id": "d",
+          "text": "Il reste immobile : vis et écrou arrêtés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque bobine arrête l'un des deux éléments du système vis-écrou. Si les deux sont arrêtés, il n'y a plus de rotation relative entre la vis et l'écrou : aucune translation, ni montée ni descente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. Le lot compte trois couches, hautes chacune de 80 mm. Le plateau part du niveau haut N0 ; il descend d'une hauteur de couche jusqu'à N1 après la première couche, puis jusqu'à N2 après la deuxième. La troisième couche est posée à N2, puis le plateau remonte jusqu'à N0.\nQuelle est la course totale Ct de cette remontée, en mm ?",
+      "answerKey": {
+        "value": 160,
+        "tolerance": 0,
+        "unit": "mm"
+      },
+      "explanation": "De N2 à N0, le plateau franchit deux intervalles entre niveaux (N2 à N1, puis N1 à N0) : Ct = 2 × 80 = 160 mm. La troisième couche est posée sur le dessus sans nouvelle descente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\n<svg viewBox=\"0 0 340 190\"><title>Schéma de principe : engrenage 29-8 puis engrenage 36-5</title><line x1=\"40\" y1=\"25\" x2=\"90\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"5\" width=\"14\" height=\"40\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"90\" y=\"45\" width=\"14\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"85\" x2=\"230\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"63\" width=\"14\" height=\"44\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"200\" y=\"107\" width=\"14\" height=\"72\" fill=\"#bbf7d0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"180\" y1=\"143\" x2=\"300\" y2=\"143\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"38\" y=\"16\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">moteur</text><text x=\"116\" y=\"20\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">29</text><text x=\"116\" y=\"115\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"222\" y=\"72\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">36</text><text x=\"222\" y=\"170\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"300\" y=\"135\" font-size=\"11\" font-weight=\"600\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">vis (19)</text></svg>\nCalcule le rapport global rg = N vis / N moteur, arrondi au millième.",
+      "answerKey": {
+        "value": 0.306,
+        "tolerance": 0.001,
+        "unit": "sans unité"
+      },
+      "explanation": "rg = (Z29 / Z8) × r = (25 / 50) × (11 / 18) ≈ 0,306. Les rapports de deux étages en série se multiplient.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\nPour remonter le lot complet, le moteur effectue 131 tours.\nCombien de tours la vis (19) effectue-t-elle, arrondi à l'unité ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.2,
+        "unit": "tours"
+      },
+      "explanation": "nv = 131 × (25 / 50) × (11 / 18) ≈ 40 tours. La vis tourne moins que le moteur, dans le rapport global du réducteur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. L'engrenage cylindrique (36, 5) a un module m = 2 mm, un entraxe a = 58 mm et un rapport r = N5 / N36 = 11/18.\nCombien de dents la roue menante (36) a-t-elle ?",
+      "answerKey": {
+        "value": 22,
+        "tolerance": 0,
+        "unit": "dents"
+      },
+      "explanation": "a = m × (Z36 + Z5) / 2 donne Z36 + Z5 = 2 × 58 / 2 = 58. Comme r = Z36 / Z5 = 11/18, on a Z36 = 11k et Z5 = 18k avec 29k = 58, soit k = 2 et Z36 = 22.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\nLe plateau monte de 80 mm quand le moteur fait 65,5 tours ; l'écrou est alors arrêté.\nDétermine le pas p de la vis (19), en mm, arrondi au dixième : un tour de vis déplace le plateau d'un pas.",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.05,
+        "unit": "mm"
+      },
+      "explanation": "La vis fait nv = 65,5 × (25 / 50) × (11 / 18) ≈ 20 tours. À chaque tour, la translation vaut un pas : p = 80 / 20 = 4 mm.",
+      "difficulty": 3
+    }
+  ]
+}
