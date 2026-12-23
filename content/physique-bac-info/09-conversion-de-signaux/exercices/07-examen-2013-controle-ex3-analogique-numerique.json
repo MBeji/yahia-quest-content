@@ -1,0 +1,141 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Physique, exercice 3 ⭐⭐ : du signal analogique au signal numérique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Document : « L'objectif de la numérisation est de transformer un signal analogique qui contient une quantité infinie de valeurs en un signal numérique ». La tension d'un capteur varie entre 0 et 5 V (valeur d'illustration, absente du document). Que contient sa version numérisée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toutes les valeurs de 0 à 5 V, sans aucune coupure"
+        },
+        {
+          "id": "b",
+          "text": "Des valeurs en nombre limité, par exemple 16 niveaux"
+        },
+        {
+          "id": "c",
+          "text": "Deux valeurs seulement, 0 V et 5 V, pour tout capteur"
+        },
+        {
+          "id": "d",
+          "text": "Une infinité de valeurs, prises à des instants séparés"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le signal analogique prend une infinité de valeurs entre ses bornes ; le signal numérique n'en prend qu'un nombre fini, fixé par le nombre de bits : 4 bits donnent 2⁴ = 16 niveaux ✓. Le piège courant : confondre un signal numérique avec un signal logique à deux niveaux, ou avec un simple découpage dans le temps.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « Le recours au numérique permet en effet un stockage aisé de l'information, une excellente reproductibilité des traitements, la possibilité de développer relativement aisément des fonctionnalités complexes, une réduction des coûts de production. » Un même enregistrement traité cent fois par le même programme donne cent fois le même résultat (situation d'illustration). Quel avantage cela traduit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La facilité de stockage de l'information"
+        },
+        {
+          "id": "b",
+          "text": "La réduction des coûts de production"
+        },
+        {
+          "id": "c",
+          "text": "La richesse des fonctionnalités possibles"
+        },
+        {
+          "id": "d",
+          "text": "La reproductibilité des traitements"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un traitement numérique opère sur des nombres : les mêmes données et le même programme redonnent exactement le même résultat, ce qui est la reproductibilité ✓. Un traitement analogique dépend au contraire du bruit et de la dérive des composants. Le piège courant : confondre conserver une information et la retraiter à l'identique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « Le nombre d'échantillons composant le signal numérique devra être suffisamment grand pour pouvoir représenter le signal analogique de départ ». Pourquoi ne prend-on pas pour autant le plus grand nombre d'échantillons possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le signal numérique deviendrait trop volumineux"
+        },
+        {
+          "id": "b",
+          "text": "Il redeviendrait un signal analogique, impossible à stocker"
+        },
+        {
+          "id": "c",
+          "text": "La résolution relative du convertisseur augmenterait"
+        },
+        {
+          "id": "d",
+          "text": "Le convertisseur perdrait des bits à chaque échantillon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque échantillon est un nombre à enregistrer : plus il y en a, plus le fichier occupe de mémoire. On cherche un compromis entre fidélité et volume ✓. Le piège courant : croire que le nombre d'échantillons change le nombre de bits du convertisseur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « L'interface nécessaire entre le monde analogique et un traitement numérique donné est réalisée par des convertisseurs (C.A.N) et (C.N.A). » Un microprocesseur reçoit la mesure d'un capteur de température et commande une vanne par une tension variable (montage d'illustration). Où place-t-on chaque convertisseur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C.N.A. après le capteur ; C.A.N. avant la vanne"
+        },
+        {
+          "id": "b",
+          "text": "C.A.N. après le capteur ; C.A.N. avant la vanne"
+        },
+        {
+          "id": "c",
+          "text": "C.A.N. après le capteur ; C.N.A. avant la vanne"
+        },
+        {
+          "id": "d",
+          "text": "C.N.A. après le capteur ; C.N.A. avant la vanne"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C.A.N. signifie convertisseur analogique-numérique : il transforme la tension du capteur en nombre. C.N.A. signifie convertisseur numérique-analogique : il refait une tension à partir du nombre calculé, pour la vanne ✓. Le piège courant : intervertir les deux sigles, qui se lisent dans le sens de la conversion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « La résolution relative r d'un (C.N.A) est égale à l'inverse du nombre de combinaisons binaires que le convertisseur est capable de convertir » et « on cherche à avoir une bonne résolution (r soit le plus petit possible). » Pour une meilleure conversion, quel nombre de bits n choisir, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n plus grand : 2ⁿ augmente et r diminue"
+        },
+        {
+          "id": "b",
+          "text": "n plus grand : 2ⁿ augmente et r augmente"
+        },
+        {
+          "id": "c",
+          "text": "n plus petit : 2ⁿ diminue et r diminue"
+        },
+        {
+          "id": "d",
+          "text": "n plus petit : 2ⁿ diminue et r augmente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un mot de n bits offre 2ⁿ combinaisons, et r en est l'inverse. Augmenter n augmente 2ⁿ, donc diminue r : les paliers sont plus serrés ✓. Le piège courant : croire qu'une « grande résolution » veut dire un grand r.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Document : « La résolution relative r d'un (C.N.A) est égale à l'inverse du nombre de combinaisons binaires que le convertisseur est capable de convertir ». Déterminer la résolution relative d'un C.N.A. à 4 bits, en pour cent.",
+      "answerKey": {
+        "value": 6.25,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Un C.N.A. à 4 bits convertit 2⁴ = 16 combinaisons, de 0000 à 1111. r = 1/16 = 0,0625, soit 6,25 % ✓. Le piège courant : prendre 1/15, en comptant le plus grand nombre au lieu du nombre de combinaisons.",
+      "difficulty": 2
+    }
+  ]
+}
