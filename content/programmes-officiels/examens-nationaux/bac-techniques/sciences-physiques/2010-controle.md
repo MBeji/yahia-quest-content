@@ -60,8 +60,78 @@ On réalise, à la température de **25°C**, une pile électrochimique **(P)** 
   **b-** les valeurs des concentrations finales des solutions en ions **Pb²⁺** et **Sn²⁺**, notées respectivement **C₁'** et **C₂'**.
 On suppose que les volumes des solutions contenues dans les deux compartiments de la pile **(P)** sont égaux et restent inchangés au cours de la réaction. De plus, aucune des deux électrodes ne disparaît au cours de la réaction.
 
-## Physique (13 points) — Exercice 1 (6 points) — non transcrit (pendule élastique : oscillations libres puis forcées)
+## Physique (13 points) — Exercice 1 (6 points)
 
-## Physique — Exercice 2 (4 points) — non transcrit (expérience de Franck et Hertz, niveaux d'énergie de l'atome de mercure)
+**Les parties I et II sont indépendantes.**
+On dispose d'un pendule élastique horizontal comportant un ressort **(ℜ)** et un solide **(S)** de masse m. L'une des extrémités de **(ℜ)** est fixe tandis que l'autre extrémité est attachée à **(S)**, comme le montre la figure ci-dessous. Le solide **(S)** est susceptible de glisser sur un plan horizontal, dans le repère galiléen (O, i⃗) confondu avec l'axe du ressort et dont l'origine **O** est la position de repos du centre d'inertie **G** de **(S)**. Le ressort **(ℜ)** a une raideur **k** et une masse négligeable devant celle de **(S)**.
 
-## Physique — Exercice 3 (3 points) — non transcrit (étude d'un document scientifique : « Découverte de la radioactivité artificielle »)
+[Figure : axe horizontal x'x ; à gauche un support fixe auquel est attaché le ressort (ℜ), puis le solide (S), de centre d'inertie G, à la verticale de l'origine O ; vecteur unitaire i⃗ à droite de O.]
+
+**I-** On écarte le solide **(S)** de sa position de repos O en le déplaçant, suivant l'axe **x'x**, de manière à ce que le ressort **(ℜ)** se comprime d'une longueur **a**. A l'instant **t = 0 s**, on l'abandonne à lui-même, sans vitesse initiale.
+Avec un dispositif approprié, on enregistre dans le repère (O, i⃗) le diagramme de mouvement du centre d'inertie **G** de **(S)**. Ainsi, on obtient l'une des courbes sinusoïdales de la figure 1 **(feuille annexe, page 5/6)**.
+**1) a-** De telles oscillations de **(S)** sont dites libres. Justifier cette qualification.
+  **b-** Montrer que ces oscillations sont non amorties.
+**2) a-** Calculer la phase initiale **φ** des oscillations de **(S)** et en déduire que c'est la courbe **2** qui représente le diagramme du mouvement de **(S).**
+  **b-** Montrer que l'amplitude des oscillations est égale à la longueur **a** dont on a comprimé initialement le ressort.
+   - Déterminer graphiquement la valeur de l'amplitude **a** et celle de la période **T₀** des oscillations.
+  **c-** Calculer la valeur de la raideur **k** du ressort sachant que **m = 289 g**.
+**II-** Au cours de son mouvement, le solide **(S)** est soumis maintenant à des frottements visqueux équivalents à une force **f⃗ = − h v⃗**, où **h** et **v⃗** sont respectivement le coefficient de frottement et le vecteur vitesse instantanée du centre d'inertie **G** de **(S)**.
+Pour entretenir ses oscillations, on soumet **(S)**, à l'aide d'un dispositif approprié, à une force excitatrice **F⃗(t) = F_m sin((2π/T)t + φ_F) i⃗**. Ainsi, **(S)** se met à osciller à la période **T** et avec une amplitude **X_m**. Pour une valeur **T₁** de **T**, les chronogrammes de **x(t)** et de **F(t)** sont représentés par les courbes sinusoïdales **I** et **II** de la figure 2 **(Annexe, page 5/6)**.
+**1) a-** Sachant que l'élongation **x(t)** ne peut évoluer qu'en retard de phase par rapport à **F(t)**, montrer, parmi les courbes **I** et **II**, que c'est la courbe **I** qui représente **F(t)**.
+  **b-** A l'aide des graphiques de la même figure 2, écrire les expressions de **x(t)** et de **F(t)** tout en précisant les valeurs de leur fréquence **N₁**, de leur valeur maximale et de leur phase initiale.
+**2) a-** Montrer qu'avec des excitations de période **T**, l'élongation **x** de **G**, sa vitesse instantanée **v = dx/dt** et son accélération **a = d²x/dt²**, vérifient à tout instant t la relation :
+  **m d²x/dt² + h dx/dt + kx = F_m sin((2π/T)t + φ_F).**
+  **b-** La construction de Fresnel inachevée de la figure 2 de la feuille annexe **(page 6/6 : feuille à remplir et à rendre avec la copie)** correspond aux oscillations forcées du pendule élastique à la période **T₁**. Compléter cette construction tout en l'annotant.
+**3)** Déterminer (sans calcul) le sens dans lequel il faut faire varier la période **T** de l'excitateur à partir de la valeur **T₁** pour obtenir une résonance d'élongation.
+
+[Annexe — Figure 1 : deux graphes x (cm) en fonction de t (s), ordonnées de −4 à 4, abscisses graduées tous les 0,2 s jusqu'à 1,6. Courbe 1 : sinusoïde d'amplitude 3 cm, période 0,6 s, qui part de +3 cm à t = 0. Courbe 2 : sinusoïde d'amplitude 3 cm, période 0,6 s, qui part de −3 cm à t = 0 (maximum à 0,3 s).]
+
+[Annexe — Figure 2 : « X (cm) ; F (N) » en fonction de t (s), ordonnées de −4 à 3, abscisses graduées tous les 0,1 s jusqu'à 0,8. Courbe I : part de +1 à t = 0 en décroissant ; zéro à 0,05 s ; minimum environ −1,4 à 0,15 s ; zéro à 0,25 s ; maximum environ +1,4 à 0,35 s ; période 0,4 s. Courbe II : part de 0 à t = 0 en croissant ; maximum 2,5 à 0,1 s ; zéro à 0,2 s ; minimum −2,5 à 0,3 s ; période 0,4 s.]
+
+[Annexe — page 6/6, Figure 2 : construction de Fresnel inachevée : « Axe des phases » horizontal orienté vers la droite ; vecteur noté kX_m porté par cet axe (vers la droite) ; vecteur noté F_m de même origine, dirigé vers le haut et la gauche, faisant environ 135° avec l'axe des phases.]
+
+## Physique — Exercice 2 (4 points)
+
+[hors programme en vigueur : niveaux d'énergie de l'atome (expérience de Franck et Hertz), exercice entier]
+
+L'expérience de Franck et Hertz a mis en évidence la quantification de l'énergie de l'atome. Le schéma du principe de cette expérience est donné par la figure 1.
+
+[Figure 1 : enceinte ovale contenant un « Gaz à faible pression », avec à gauche un « Canon à électrons » et à droite un « Analyseur ».]
+
+**1)** Préciser le rôle des électrons émis par le canon à électrons et celui de l'analyseur dans cette expérience.
+**2)** Les résultats de l'étude expérimentale relative au mercure ont permis de tracer la courbe **N_c/N_e** en fonction de l'énergie cinétique **E_c** des électrons émis par le canon à électrons (Fig.2), **N_c** étant le nombre d'électrons par unité de temps, comptés par l'analyseur et **N_e** représente le nombre d'électrons par unité de temps, émis par le canon à électrons.
+Montrer que cette courbe (Fig.2) traduit la quantification de l'énergie de l'atome de mercure.
+
+[Figure 2 : N_c/N_e en fonction de E_c (eV) : palier à 1 de 0 à 4,9 eV, puis chute brusque à un palier inférieur à 1 au-delà de 4,9 eV.]
+
+**3)** Le diagramme de la figure 3 représente quelques niveaux d'énergie de l'atome de mercure.
+  **a-** A partir de ce diagramme, préciser en le justifiant, l'état fondamental de l'atome de mercure.
+  **b-** L'atome de mercure, pris dans son état fondamental, absorbe un photon d'énergie **W** égale à **5,45 eV**.
+  Déterminer la valeur de l'énergie **E₃** qui caractérise le niveau (**n = 3**) dans lequel se trouve l'atome après absorption d'un photon.
+**4)** L'atome de mercure se trouve dans l'état excité d'énergie **E₄**.
+  **a-** Calculer la longueur d'onde **λ** de la radiation émise lors de la transition de l'état d'énergie **E₄** vers l'état fondamental d'énergie **E₁**.
+  **b-** Préciser en le justifiant, si cette radiation émise appartient ou non au domaine visible, sachant que toute radiation visible est caractérisée par a [sic] une longueur d'onde λ telle que : **400 nm ≤ λ ≤ 750 nm.**
+**5)** La raie de longueur d'onde **λ = 438,6 nm** est émise lors de la transition de l'atome de mercure d'un état excité d'énergie **E_n** vers un état d'énergie inférieure **E_p**. Déterminer les énergies **E_n** et **E_p** correspondant à cette transition.
+**6)** Un atome de mercure, pris dans son état fondamental, reçoit successivement deux photons, d'énergies respectives **10,00 eV** et **10,44 eV**.
+Préciser, en le justifiant, lequel des deux photons permettra l'ionisation de l'atome de mercure.
+On donne : **h = 6,62.10⁻³⁴ J.s**, **c = 3.10⁸ m.s⁻¹**, **1 nm = 10⁻⁹ m**, **1 eV = 1,6.10⁻¹⁹ J**.
+
+[Figure 3 : diagramme d'énergie (eV) : niveau 0 ; E₅ = −0,90 ; E₄ = −3,73 ; E₃ = « ……. » (valeur non donnée) ; E₂ = −5,54 ; E₁ = −10,44.]
+
+## Physique — Exercice 3 (3 points)
+
+[hors programme en vigueur : noyau et radioactivité, exercice entier]
+
+**« Étude d'un document scientifique »**
+
+**Découverte de la radioactivité artificielle**
+
+C'est vers 1932 que le couple de physiciens Joliot-Curie commence à utiliser, pour des recherches, une source de particules alpha ⁴₂He émises spontanément par le polonium, un élément naturellement radioactif. Les Joliot-Curie, avec cette source de particules alpha, bombardent les éléments et analysent les réactions nucléaires produites. Ils remarquent que les éléments légers, en particulier l'aluminium **Al**, éjectent un neutron ¹₀n. Mais, ils observent un autre phénomène inattendu, « la matière irradiée conserve une radioactivité relativement durable après l'enlèvement de la source de particules α. Cette radioactivité se manifeste par l'émission de positons ⁰₁e ». Les Joliot-Curie sont persuadés qu'ils ont trouvé le moyen de provoquer une radioactivité artificielle par la création d'un élément instable. Ils proposent une réaction probable : le noyau d'aluminium contenant 13 protons et 14 neutrons, aurait capturé une particule α et émis un neutron. L'aluminium se serait alors transformé en un isotope du phosphore P qui se serait à son tour désintégré spontanément en silicium **Si** en émettant un positon.
+
+*Extrait de « les grandes découvertes scientifiques »*
+
+**Questions**
+
+**1)** Relever du texte une phrase qui montre que la radioactivité découverte par le couple de physiciens Joliot-Curie est une radioactivité artificielle.
+**2)** En s'appuyant sur le texte, préciser le nom des particules émises par cette radioactivité artificielle. En déduire s'il s'agit d'une radioactivité α, β⁺ ou β⁻.
+**3)** Ecrire, en le justifiant, l'équation de désintégration spontanée de l'isotope du phosphore P en silicium **Si**.

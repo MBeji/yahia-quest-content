@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1275 chapters · 6803 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1275 chapters · 6820 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -127,9 +127,9 @@
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 72 | 13 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
-| `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 36 | 9 |
+| `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 44 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
-| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 100 | 25 |
+| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 109 | 25 |
 
 ## education-islamique
 

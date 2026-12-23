@@ -116,7 +116,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-6eme`) | ⚠️ partielle 100 % | 19/19 | ❌ à faire | compléter la fiche ; missions d'examen |
-| islamique (`education-islamique-6eme`) | ⚠️ partielle 29 % | ❌ 0 | ❌ à faire | compléter la fiche ; écrire la matière ; missions d'examen |
+| islamique (`education-islamique-6eme`) | ✅ validée R-7 | ❌ 0/20 | — pas d'épreuve au concours | écrire la matière (20 chapitres) |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
 | francais (`french-6eme`) | ✅ validée R-7 | 8/8 | ✅ 17 sujets 2008-2026 · 33 missions | — |
@@ -211,8 +211,8 @@ Lecture des colonnes :
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
-| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ❌ à faire | missions d'examen |
+| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 8 missions (ch.01-05) | missions d'examen 2009-2012 (ch.06, 08, 09), puis 2013-2019 |
+| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ⏳ 4 sujets 2009-2010 sur 22 transcrits · 9 missions (génie mécanique) | sessions 2011-2019 ; génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
