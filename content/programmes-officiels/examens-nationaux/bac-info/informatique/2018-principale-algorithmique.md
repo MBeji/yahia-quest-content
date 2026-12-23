@@ -128,7 +128,7 @@ Soit l'algorithme de la fonction **Inconnue** suivant :
 
    π²/6 = 2²/(2² – 1) \* 3²/(3² – 1) \* 5²/(5² – 1) \* 7²/(7² – 1) \* 11²/(11² – 1) \* 13²/(13² – 1) \* … \* P²/(P² – 1)
 
-   Avec **P** un entier tel que **Inconnue (P, 2)** = Vrai
+   Avec **P** un entier tel que **Inconnue (P, 2)** = Vrai [sic : Inconnue (2, 2) = Faux, alors que le produit commence à P = 2]
 
 ## Problème (10 points)
 
