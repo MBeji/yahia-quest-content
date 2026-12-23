@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 2 ⭐⭐⭐ : monotonie, suite arithmétique logarithmique et seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) une suite telle que uₙ > −2 pour tout n. La suite (vₙ), définie par vₙ = ln(uₙ + 2), est strictement décroissante.\nQue peut-on en déduire pour (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est croissante, car le logarithme renverse le sens des inégalités"
+        },
+        {
+          "id": "b",
+          "text": "Elle est décroissante, car ln est strictement croissante"
+        },
+        {
+          "id": "c",
+          "text": "Elle tend vers −∞, car ses logarithmes ne cessent de diminuer"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien dire, car (vₙ) et (uₙ) sont deux suites différentes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "vₙ₊₁ < vₙ s'écrit ln(uₙ₊₁ + 2) < ln(uₙ + 2). Comme ln est strictement croissante, cela équivaut à uₙ₊₁ + 2 < uₙ + 2, soit uₙ₊₁ < uₙ ✓. La condition uₙ > −2 empêche la suite de descendre sans limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = uₙ/2 − 1. On a uₙ > −2 et l'on pose vₙ = ln(uₙ + 2) : la suite (vₙ) est arithmétique.\nQuels sont sa raison r et son premier terme v₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r = ln 2 et v₀ = ln 2"
+        },
+        {
+          "id": "b",
+          "text": "r = −ln 2 et v₀ = −ln 2"
+        },
+        {
+          "id": "c",
+          "text": "r = ln 2 et v₀ = −ln 2"
+        },
+        {
+          "id": "d",
+          "text": "r = −ln 2 et v₀ = ln 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ + 2 = (uₙ + 2)/2, donc vₙ₊₁ = vₙ + ln(1/2) : la raison est r = −ln 2. Et v₀ = ln(u₀ + 2) = ln 2 ✓. Le logarithme de 1/2 est négatif, et v₀ se calcule à partir de u₀ + 2, non de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) une suite qui tend vers −2 en restant strictement supérieure à −2, et vₙ = ln(uₙ + 2).\nQuelle est la limite de (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ + 2 tend vers 0 par valeurs strictement positives, et ln X → −∞ quand X → 0⁺ : vₙ tend vers −∞ ✓. On ne peut pas remplacer uₙ + 2 par 0 dans ln, qui n'y est pas défini.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par uₙ = 2 × (1/2)ⁿ − 2.\nQuel est le plus petit entier n tel que uₙ ≤ −1,99 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 7"
+        },
+        {
+          "id": "b",
+          "text": "n = 9"
+        },
+        {
+          "id": "c",
+          "text": "n = 8"
+        },
+        {
+          "id": "d",
+          "text": "n = 200"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ ≤ −1,99 ⟺ 2 × (1/2)ⁿ ≤ 0,01 ⟺ 2ⁿ ≥ 200 ⟺ n ≥ (ln 200)/(ln 2) ≈ 7,64. Le premier entier qui convient est 8 ✓. Au rang 7, 2⁷ = 128 n'atteint pas 200.",
+      "difficulty": 3
+    }
+  ]
+}
