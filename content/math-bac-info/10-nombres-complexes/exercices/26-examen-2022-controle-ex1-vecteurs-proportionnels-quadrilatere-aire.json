@@ -60,15 +60,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Un trapèze rectangle en B et en D"
+          "text": "Un trapèze rectangle en A et en D"
         },
         {
           "id": "b",
-          "text": "Un trapèze rectangle en A et en C"
+          "text": "Un trapèze ni rectangle ni isocèle"
         },
         {
           "id": "c",
-          "text": "Un parallélogramme non rectangle"
+          "text": "Un parallélogramme qui n'est pas rectangle"
         },
         {
           "id": "d",
@@ -76,11 +76,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "(AB) et (CD) sont parallèles, avec CD différent de AB : c'est un trapèze. La droite (AC), perpendiculaire à (AB), l'est aussi à (CD) : les angles en A et en C sont droits ✓.",
+      "explanation": "(AB) et (CD) sont parallèles, avec CD différent de AB : c'est un trapèze. [AC] est une diagonale, pas un côté : (AB) ⟂ (AC) ne donne pas d'angle droit à un sommet. En effet Aff(AD⃗) = −4i et (1 − i)(−4i) = −4 − 4i ; Aff(BC⃗) = 1 − 3i et (1 − i)(1 − 3i) = −2 − 4i : aucun des deux n'est imaginaire pur, donc pas d'angle droit en A ni en B, ni par suite en D ou en C. Enfin AD = 4 et BC = √10 sont différents ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "A, B, C et D ont pour affixes 1 + i, 2 + 2i, 3 − i et 1 − 3i. ABCD est un trapèze rectangle en A et en C, de bases [AB] et [CD].\nQuelle est son aire ?",
+      "prompt": "A, B, C et D ont pour affixes 1 + i, 2 + 2i, 3 − i et 1 − 3i. ABCD est un trapèze de bases [AB] et [CD], et la droite (AC) est perpendiculaire à (AB).\nQuelle est son aire ?",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "AB = |1 + i| = √2, CD = |2 + 2i| = 2√2 et la hauteur est AC = |2 − 2i| = 2√2. L'aire vaut ((√2 + 2√2) × 2√2)/2 = 6 ✓.",
+      "explanation": "AB = |1 + i| = √2 et CD = |2 + 2i| = 2√2. (AC) est perpendiculaire aux deux bases : la hauteur est AC = |2 − 2i| = 2√2. L'aire vaut ((√2 + 2√2) × 2√2)/2 = 6 ✓.",
       "difficulty": 3
     }
   ]
