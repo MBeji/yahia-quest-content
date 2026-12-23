@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 4 ⭐⭐⭐ : suite affine, nature, récurrence, suite auxiliaire logarithmique et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 5 et uₙ₊₁ = uₙ/3 + 2, pour tout entier naturel n.\nQuelle justification établit qu'elle n'est ni arithmétique ni géométrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ − u₀ = −4/3 et u₂ − u₁ = −4/9 diffèrent ; u₁/u₀ = 11/15 et u₂/u₁ = 29/33 aussi"
+        },
+        {
+          "id": "b",
+          "text": "u₁ − u₀ = −4/3 et u₂ − u₁ = −4/9 diffèrent : aucune des deux natures n'est possible"
+        },
+        {
+          "id": "c",
+          "text": "u₁/u₀ = 11/15 et u₂/u₁ = 29/33 diffèrent : aucune des deux natures n'est possible"
+        },
+        {
+          "id": "d",
+          "text": "u₁ − u₀ = 4/3 et u₂ − u₁ = 4/9 diffèrent ; u₁/u₀ = 15/11 et u₂/u₁ = 33/29 aussi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec u₁ = 11/3 et u₂ = 29/9, les différences −4/3 et −4/9 ne sont pas égales : la suite n'est pas arithmétique. Les quotients 11/15 et 29/33 ne sont pas égaux : elle n'est pas géométrique ✓. Les deux tests sont nécessaires, l'un ne décidant que d'une nature ; on calcule uₙ₊₁ − uₙ et uₙ₊₁/uₙ, dans cet ordre : inverser les rôles donne 4/3 et 15/11, qui sont faux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 5 et uₙ₊₁ = uₙ/3 + 2, pour tout entier naturel n.\nOn suppose uₙ > 3. Quelle suite d'inégalités prouve que uₙ₊₁ > 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ/3 > 3, donc uₙ₊₁ = uₙ/3 + 2 > 5"
+        },
+        {
+          "id": "b",
+          "text": "uₙ/3 > 1, donc uₙ₊₁ = uₙ/3 + 2 > 1"
+        },
+        {
+          "id": "c",
+          "text": "uₙ/3 > 1, donc uₙ₊₁ = uₙ/3 + 2 > 3"
+        },
+        {
+          "id": "d",
+          "text": "uₙ/3 > 9, donc uₙ₊₁ = uₙ/3 + 2 > 11"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Diviser par 3, positif, conserve l'ordre : uₙ > 3 donne uₙ/3 > 1, puis en ajoutant 2, uₙ₊₁ > 3 ✓. Avec u₀ = 5 > 3 pour l'initialisation, la récurrence conclut. Multiplier 3 par 3 au lieu de diviser donne 9, et garder 1 sans ajouter 2 affaiblit la conclusion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) vérifie u₀ = 5 et uₙ₊₁ = uₙ/3 + 2, pour tout entier naturel n.\nSa convergence étant acquise, vers quel réel ses termes se rapprochent-ils quand le rang devient grand ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La limite ℓ vérifie ℓ = ℓ/3 + 2, soit 2ℓ/3 = 2 et ℓ = 3 ✓. La valeur 0 applique à la suite entière la limite d'une puissance, 2 retient le seul terme constant et 6 vient de 3 × 2, sans soustraire ℓ/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 5 et uₙ₊₁ = uₙ/3 + 2, pour tout entier naturel n.\nOn admet que uₙ > 3 et on pose vₙ = ln(uₙ − 3). Quelle affirmation est correcte pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ = vₙ − ln 3, d'où uₙ = 2/3ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ = vₙ − ln 3, d'où uₙ = 3 + 2/3ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ = vₙ/3, d'où uₙ = 3 + e^((ln 2)/3ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ = vₙ/3, d'où uₙ = e^((ln 2)/3ⁿ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − 3 = (uₙ − 3)/3, donc vₙ₊₁ = ln(uₙ − 3) − ln 3 = vₙ − ln 3 : (vₙ) est arithmétique de raison −ln 3 et v₀ = ln 2. D'où vₙ = ln 2 − n ln 3 = ln(2/3ⁿ), puis uₙ = 3 + e^(vₙ) = 3 + 2/3ⁿ ✓. Le logarithme transforme le quotient en différence, et il faut ajouter 3 en revenant à uₙ.",
+      "difficulty": 3
+    }
+  ]
+}
