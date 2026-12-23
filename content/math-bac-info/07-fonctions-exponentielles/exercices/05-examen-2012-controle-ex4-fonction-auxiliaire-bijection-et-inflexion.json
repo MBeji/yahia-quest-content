@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 4 ⭐⭐⭐ : fonction auxiliaire, bijection, asymptote et inflexion",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = (x − 1)eˣ + 1.\nQuel est le signe de g sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) < 0 pour x < 0 et g(x) > 0 pour x > 0"
+        },
+        {
+          "id": "b",
+          "text": "g(x) ≤ 0 sur ℝ, et g ne s'annule qu'en 0"
+        },
+        {
+          "id": "c",
+          "text": "g(x) ≥ 0 sur ℝ, et g ne s'annule qu'en 0"
+        },
+        {
+          "id": "d",
+          "text": "g(x) > 0 pour x < 0 et g(x) < 0 pour x > 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′(x) = xeˣ a le signe de x : g décroît sur ]−∞ ; 0] puis croît sur [0 ; +∞[. Son minimum est g(0) = −1 + 1 = 0 : g est positive ou nulle, nulle seulement en 0 ✓. Le signe de g′ n'est pas celui de g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x − 2)eˣ + x + 3, de courbe (C). La droite D d'équation y = x + 3 est asymptote à (C) en −∞.\nQuelle est la position relative de (C) et D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) est au-dessus de D pour x < 2 et au-dessous pour x > 2"
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessous de D pour x < 2 et au-dessus pour x > 2"
+        },
+        {
+          "id": "c",
+          "text": "(C) est au-dessous de D sur ℝ, puisque D est son asymptote"
+        },
+        {
+          "id": "d",
+          "text": "(C) est au-dessus de D sur ℝ, puisque eˣ est strictement positif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) − (x + 3) = (x − 2)eˣ. Comme eˣ > 0, cette différence a le signe de x − 2 : (C) est sous D avant 2, la coupe au point d'abscisse 2 et passe au-dessus ✓. Une asymptote n'interdit pas à la courbe de la couper.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x − 2)eˣ + x + 3, de courbe (C). f est strictement croissante, f(−2,7) ≈ −0,016 et f(−2,6) ≈ 0,058.\nQue peut-on affirmer de l'équation f(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle admet une unique solution α, et −2,7 < α < −2,6"
+        },
+        {
+          "id": "b",
+          "text": "Elle admet une unique solution α, et −2,6 < α < 0"
+        },
+        {
+          "id": "c",
+          "text": "Elle admet deux solutions entre −2,7 et −2,6"
+        },
+        {
+          "id": "d",
+          "text": "Elle admet une unique solution α, et α = −2,65 exactement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue et strictement croissante : l'équation a au plus une solution. Le changement de signe entre −2,7 et −2,6 en place une dans cet intervalle ✓. Rien n'indique qu'elle soit au milieu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x − 2)eˣ + x + 3, de courbe (C). f est strictement croissante sur ℝ.\nQuel complément permet d'affirmer que f réalise une bijection de ℝ sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0) = 1 et f est définie pour tout réel x"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → 3 en −∞ et f(x) → +∞ en +∞"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) ≥ 0 sur ℝ, ce qui suffit sans les limites"
+        },
+        {
+          "id": "d",
+          "text": "f continue, f(x) → −∞ en −∞ et → +∞ en +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est continue et strictement croissante, donc bijective de ℝ sur l'intervalle de ses limites. En −∞, (x − 2)eˣ → 0 et x + 3 → −∞ ; en +∞, f(x) → +∞. L'image est ℝ tout entier ✓. Sans les limites, on ne connaît pas cette image.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x − 2)eˣ + x + 3, de courbe (C). On a f′(x) = (x − 1)eˣ + 1.\nQuel est le point d'inflexion I de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(1 ; 4 − e)"
+        },
+        {
+          "id": "b",
+          "text": "I(0 ; 0)"
+        },
+        {
+          "id": "c",
+          "text": "I(0 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "I(2 ; 5)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f″(x) = eˣ + (x − 1)eˣ = xeˣ s'annule en 0 en changeant de signe. Et f(0) = −2 + 3 = 1 : I(0 ; 1) ✓. On cherche le zéro de la dérivée seconde, puis l'image par f et non par f′. Le point d'abscisse 2 est seulement celui où (C) coupe son asymptote.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe d'une bijection f de ℝ sur ℝ admet la droite y = x + 3 pour asymptote en −∞, avec f(x) → −∞.\nQuelle asymptote la courbe de la réciproque f⁻¹ admet-elle alors ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 3"
+        },
+        {
+          "id": "b",
+          "text": "y = x − 3"
+        },
+        {
+          "id": "c",
+          "text": "y = −x + 3"
+        },
+        {
+          "id": "d",
+          "text": "y = −x − 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les courbes de f et de f⁻¹ sont symétriques par rapport à la droite y = x. Le symétrique de la droite y = x + 3 s'obtient en échangeant x et y : x = y + 3, soit y = x − 3 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

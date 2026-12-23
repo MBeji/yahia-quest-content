@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2015 · session principale · Exercice 2 ⭐⭐⭐ : suite récurrente, récurrence, monotonie, continuité et point fixe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = 1/uₙ + uₙ/2.\nQuelle est la valeur exacte de u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "577/408"
+        },
+        {
+          "id": "c",
+          "text": "17/12"
+        },
+        {
+          "id": "d",
+          "text": "13/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u₁ = 1/2 + 2/2 = 3/2, puis u₂ = 1/u₁ + u₁/2 = 2/3 + 3/4 = 17/12 ✓. 3/2 est le terme précédent et 577/408 le suivant ; il faut remplacer 1/u₁ par l'inverse de 3/2, soit 2/3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = 1/uₙ + uₙ/2. On a l'égalité uₙ₊₁ − √2 = (uₙ − √2)²/(2uₙ), et l'on suppose uₙ ≥ √2 pour un entier n.\nPourquoi peut-on en déduire que uₙ₊₁ ≥ √2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que uₙ − √2 est positif, donc uₙ₊₁ − √2 lui est égal"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'un carré est positif et que 2uₙ est strictement positif"
+        },
+        {
+          "id": "c",
+          "text": "Parce que u₀ = 2 est supérieur à √2, donc chaque terme l'est aussi"
+        },
+        {
+          "id": "d",
+          "text": "Parce que le numérateur est plus grand que le dénominateur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le numérateur (uₙ − √2)² est un carré, donc positif ou nul ; l'hypothèse uₙ ≥ √2 assure 2uₙ > 0. Le quotient uₙ₊₁ − √2 est donc positif ou nul : uₙ₊₁ ≥ √2 ✓. Le signe d'un quotient ne demande pas de comparer numérateur et dénominateur, et l'initialisation seule ne prouve pas l'hérédité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = 1/uₙ + uₙ/2. On admet que uₙ ≥ √2 pour tout n, et l'on a uₙ₊₁ − uₙ = (√2 − uₙ)(√2 + uₙ)/(2uₙ).\nQuelle conclusion en tire-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La différence est négative ou nulle : la suite est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "La différence est positive ou nulle : la suite est croissante"
+        },
+        {
+          "id": "c",
+          "text": "La différence est nulle, car le produit vaut 2 − 2 à chaque rang"
+        },
+        {
+          "id": "d",
+          "text": "La différence change de signe : la suite n'est pas monotone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ ≥ √2 donne √2 − uₙ ≤ 0, tandis que √2 + uₙ > 0 et 2uₙ > 0. La différence uₙ₊₁ − uₙ est donc négative ou nulle : (uₙ) est décroissante ✓. Minorée par √2, elle converge. Le produit vaut 2 − uₙ², qui n'est pas nul en général.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = 1/uₙ + uₙ/2. La suite converge vers un réel ℓ ≥ √2. Soit f définie sur ]0 ; +∞[ par f(x) = 1/x + x/2.\nQuel argument établit que f(ℓ) = ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(uₙ) = uₙ à chaque rang n, donc l'égalité reste vraie pour la limite ℓ"
+        },
+        {
+          "id": "b",
+          "text": "f est décroissante sur ]0 ; +∞[, donc elle échange la limite et le terme"
+        },
+        {
+          "id": "c",
+          "text": "f est définie en ℓ, ce qui suffit pour écrire que f(uₙ) tend vers f(ℓ)"
+        },
+        {
+          "id": "d",
+          "text": "f est continue en ℓ, et f(uₙ) = uₙ₊₁ a aussi pour limite ℓ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est continue sur ]0 ; +∞[, donc en ℓ : f(uₙ) tend vers f(ℓ). Or f(uₙ) = uₙ₊₁ tend vers ℓ. Par unicité de la limite, f(ℓ) = ℓ ✓. Être définie en ℓ ne suffit pas, il faut la continuité ; et f(uₙ) vaut uₙ₊₁, pas uₙ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1/x + x/2, et ℓ un réel strictement positif tel que f(ℓ) = ℓ.\nQuelle est la valeur de ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "√2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "√2/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(ℓ) = ℓ ⟺ 1/ℓ = ℓ/2 ⟺ ℓ² = 2. Comme ℓ > 0, ℓ = √2 ✓. On obtient ainsi la limite d'une suite qui permet d'approcher √2 par des fractions.",
+      "difficulty": 3
+    }
+  ]
+}
