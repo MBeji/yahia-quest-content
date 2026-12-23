@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2009 principale · Exercice 1 ⭐⭐⭐ : Reconnaître un tri et écrire son module",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "La procédure TRI range en ordre croissant un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nComment s'appelle cette méthode de tri ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tri par insertion"
+        },
+        {
+          "id": "b",
+          "text": "Le tri Shell"
+        },
+        {
+          "id": "c",
+          "text": "Le tri par sélection"
+        },
+        {
+          "id": "d",
+          "text": "Le tri à bulles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À chaque tour, l'élément mal placé est sauvegardé, les éléments plus grands qui le précèdent avancent d'une case, puis il est rangé à sa place dans le début déjà trié : c'est le tri par insertion ✓. La sélection cherche un minimum et fait un échange. Les bulles permutent des voisins. Le tri Shell compare des éléments distants d'un pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nOn part de T = [7,5 ; 4 ; 9 ; 2,5 ; 6]. Que contient T à la fin du tour i = 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[2,5 ; 4 ; 6 ; 7,5 ; 9]"
+        },
+        {
+          "id": "b",
+          "text": "[4 ; 4 ; 7,5 ; 9 ; 6]"
+        },
+        {
+          "id": "c",
+          "text": "[2,5 ; 4 ; 7,5 ; 9 ; 6]"
+        },
+        {
+          "id": "d",
+          "text": "[4 ; 7,5 ; 9 ; 2,5 ; 6]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Tour 2 : 4 passe devant 7,5, T = [4 ; 7,5 ; 9 ; 2,5 ; 6]. Tour 3 : 7,5 ≤ 9, rien ne change. Tour 4 : aux = 2,5 ; 9, 7,5 et 4 avancent d'une case, puis T[1] reçoit 2,5 : [2,5 ; 4 ; 7,5 ; 9 ; 6] ✓. Le 6 n'est pas encore traité. L'erreur typique est d'oublier de ranger aux après le décalage.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nPour T = [6 ; 2 ; 5 ; 9 ; 4 ; 8], combien de fois DECALER est-elle appelée pendant toute l'exécution ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Le test se fait sur le tableau tel qu'il est au moment du tour. i = 2 : 6 > 2, appel, [2 ; 6 ; 5 ; 9 ; 4 ; 8]. i = 3 : 6 > 5, appel, [2 ; 5 ; 6 ; 9 ; 4 ; 8]. i = 4 : 6 ≤ 9, pas d'appel. i = 5 : 9 > 4, appel, [2 ; 4 ; 5 ; 6 ; 9 ; 8]. i = 6 : 9 > 8, appel. Total : 4 appels ✓. Compter les descentes du tableau de départ n'en donne que 2 : c'est l'erreur typique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La procédure TRI exécute : aux ← T[i] ; DECALER (i, j, T) ; T[j] ← aux.\nDECALER reçoit l'indice i, décale des éléments de T, et trouve la position j que TRI utilise juste après son retour.\nQuel en-tête choisit correctement les modes de passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DECALER (Var i : entier ; Var j : entier ; T : W)"
+        },
+        {
+          "id": "b",
+          "text": "DECALER (i : entier ; Var j : entier ; Var T : W)"
+        },
+        {
+          "id": "c",
+          "text": "DECALER (i : entier ; j : entier ; Var T : W)"
+        },
+        {
+          "id": "d",
+          "text": "DECALER (Var i : entier ; j : entier ; Var T : W)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i est une donnée : DECALER la lit sans la renvoyer, elle passe par valeur. j est un résultat attendu par TRI : passage par variable. T est modifié et les décalages doivent rester : passage par variable ✓. Sans Var devant j, TRI garde une valeur de j sans rapport. Sans Var devant T, les décalages se font sur une copie et sont perdus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un tri, on exécute : aux ← T[i] ; DECALER (i, j, T) ; T[j] ← aux, seulement quand T[i−1] > T[i].\nDECALER ne reçoit pas aux. Elle doit avancer d'une case les éléments plus grands que l'ancien T[i] et rendre dans j la case où le ranger.\nLe ET n'évalue son second terme que si le premier est vrai.\nQuel corps de DECALER convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v ← T[i] ; j ← i − 1\nTant que (j ≥ 1) ET (T[j] > v) Faire\n  T[j+1] ← T[j] ; j ← j − 1\nFinTantQue"
+        },
+        {
+          "id": "b",
+          "text": "v ← T[i] ; j ← i\nTant que (j > 1) ET (T[j−1] > v) Faire\n  T[j−1] ← T[j] ; j ← j − 1\nFinTantQue"
+        },
+        {
+          "id": "c",
+          "text": "j ← i\nTant que (j > 1) ET (T[j−1] > T[i]) Faire\n  T[j] ← T[j−1] ; j ← j − 1\nFinTantQue"
+        },
+        {
+          "id": "d",
+          "text": "v ← T[i] ; j ← i\nTant que (j > 1) ET (T[j−1] > v) Faire\n  T[j] ← T[j−1] ; j ← j − 1\nFinTantQue"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur de T[i] doit être gardée dans v, car le premier décalage écrase la case i. On recopie ensuite T[j−1] dans T[j] tant que T[j−1] > v ; à la sortie, j est la case libre ✓. Comparer avec T[i] arrête le décalage trop tôt, puisque T[i] a changé. En partant de j = i − 1, la case libre est j + 1 et non j. Écrire T[j−1] ← T[j] recopie dans le mauvais sens.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La procédure TRI range un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nQuelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si T est déjà en ordre croissant, DECALER n'est jamais appelée"
+        },
+        {
+          "id": "b",
+          "text": "Après le tour i, T[1..i] contient les i plus petites valeurs du tableau"
+        },
+        {
+          "id": "c",
+          "text": "Chaque appel de DECALER déplace au moins un élément"
+        },
+        {
+          "id": "d",
+          "text": "Deux voisins égaux T[i−1] et T[i] déclenchent un appel de DECALER"
+        },
+        {
+          "id": "e",
+          "text": "Si les n valeurs sont en ordre strictement décroissant, il y a n − 1 appels"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Sur un tableau croissant, le test T[i−1] > T[i] est toujours faux ✓. Un appel n'a lieu que si T[i−1] > T[i] : au moins T[i−1] avance ✓. En ordre strictement décroissant, le test est vrai à chacun des n − 1 tours ✓. Après le tour i, T[1..i] est trié, mais ne contient que les i premières valeurs d'origine : pour [5 ; 9 ; 2], le tour 2 laisse 5 et 9, pas les deux plus petites. Des voisins égaux ne vérifient pas le test strict.",
+      "difficulty": 3
+    }
+  ]
+}
