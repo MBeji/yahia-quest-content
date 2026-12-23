@@ -1,0 +1,102 @@
+{
+  "title": "🏛️ Bac 2016 principale · Baignoire à position réglable ⭐⭐⭐ : roue et vis, vis-écrou et levée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. L'embout (9) est vissé dans le couvercle (8). Il porte deux méplats. À quoi servent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À donner prise à une clé pour visser l'embout"
+        },
+        {
+          "id": "b",
+          "text": "À empêcher la tige du vérin de tourner avec la vis"
+        },
+        {
+          "id": "c",
+          "text": "À assurer l'étanchéité entre l'embout et le couvercle"
+        },
+        {
+          "id": "d",
+          "text": "À régler le jeu latéral du roulement de la vis"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux faces planes parallèles se saisissent avec une clé : on peut serrer ou démonter l'embout fileté. Ils n'assurent ni l'étanchéité ni le guidage de la tige.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. Sur la vis (24), on trouve dans l'ordre la roue (19), des cales de réglage (20), une bague entretoise (21) puis le roulement (22). La roue (19) engrène avec la vis sans fin (11). Quelle est l'utilité des cales (20) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Régler le jeu entre la vis (24) et l'écrou (23)"
+        },
+        {
+          "id": "b",
+          "text": "Arrêter la roue (19) en rotation sur la vis (24)"
+        },
+        {
+          "id": "c",
+          "text": "Régler la position axiale de la roue (19)"
+        },
+        {
+          "id": "d",
+          "text": "Régler la course de la tige du vérin (2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'épaisseur de cales choisie au montage place la roue le long de son axe, pour que sa denture soit bien centrée face à la vis sans fin. La liaison en rotation demande un obstacle, comme une clavette.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. La roue (19), de 40 dents, est menée par la vis sans fin (11) à un filet et entraîne la vis d'entraînement (24) ; chaque tour de (24) fait avancer l'écrou (23), et la tige avec lui, de 4 mm. La vis (24) doit tourner à 75 tr/min. À quelle vitesse le moteur doit-il entraîner la vis sans fin (11), en tr/min ?",
+      "answerKey": {
+        "value": 3000,
+        "tolerance": 0,
+        "unit": "tr/min"
+      },
+      "explanation": "À chaque tour de la vis à un filet, la roue avance d'une dent : il faut 40 tours de vis pour un tour de roue. N11 = 75 × 40 = 3 000 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. La roue (19), de 40 dents, est menée par la vis sans fin (11) à un filet et entraîne la vis d'entraînement (24) ; chaque tour de (24) fait avancer l'écrou (23), et la tige avec lui, de 4 mm. La vis (24) tourne à 75 tr/min. À quelle vitesse la baignoire monte-t-elle, en mm/s ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0.05,
+        "unit": "mm/s"
+      },
+      "explanation": "La tige avance de 75 × 4 = 300 mm par minute, soit 300 / 60 = 5 mm/s.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. La roue (19), de 40 dents, est menée par la vis sans fin (11) à un filet et entraîne la vis d'entraînement (24) ; chaque tour de (24) fait avancer l'écrou (23), et la tige avec lui, de 4 mm. La vis (24) tourne à 75 tr/min et la course de levage est de 150 mm. Combien de temps dure une levée complète, en secondes ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.3,
+        "unit": "s"
+      },
+      "explanation": "Il faut 150 / 4 = 37,5 tours de la vis. À 75 tr/min, cela prend 37,5 / 75 = 0,5 min, soit 30 s.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable, vérin électrique de levage. La roue (19), de 40 dents, est menée par la vis sans fin (11) à un filet et entraîne la vis d'entraînement (24) ; chaque tour de (24) fait avancer l'écrou (23), et la tige avec lui, de 4 mm. Le cahier des charges fixe la vitesse de levée maximale à 6 mm/s.\nProlongement du sujet : à quelle vitesse de rotation du moteur, en tr/min, la baignoire monterait-elle exactement à 6 mm/s ?",
+      "answerKey": {
+        "value": 3600,
+        "tolerance": 1,
+        "unit": "tr/min"
+      },
+      "explanation": "On remonte la chaîne : 6 mm/s = 360 mm/min, soit 360 / 4 = 90 tr/min pour la vis (24), puis 90 × 40 = 3 600 tr/min pour le moteur.",
+      "difficulty": 3
+    }
+  ]
+}
