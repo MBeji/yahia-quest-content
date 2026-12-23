@@ -194,7 +194,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
-| chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | 🔄 22 sujets 2009-2019 (partie chimie) · 31 missions sur 44 | missions d'examen du ch. 13 |
+| chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions sur 44 | publication des missions d'examen |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
 | anglais (`english-…` × 5 sections) | ⚠️ partielle 92 % | 40/42 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |

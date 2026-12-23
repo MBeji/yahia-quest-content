@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Pour C₁ = 10 C₂, on mesure E = −0,07 V. Calculer la f.é.m. standard E° de la pile, en volts, au centième.",
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Pour C₁ = 10 C₂, on mesure E = −0,07 V. Quelle f.é.m., en volts et au centième, mesurerait-on pour C₂ = 10 C₁ ?",
       "answerKey": {
-        "value": -0.04,
+        "value": -0.01,
         "tolerance": 0.005,
         "unit": "V"
       },
-      "explanation": "E = E° − 0,03 log(C₁/C₂) = E° − 0,03 log 10. Donc E° = −0,07 + 0,03 = −0,04 V.",
+      "explanation": "E = E° − 0,03 log(C₁/C₂). La première mesure donne E° = −0,07 + 0,03 = −0,04 V. Pour C₂ = 10 C₁, log(C₁/C₂) = −1 et E = −0,04 + 0,03 = −0,01 V.",
       "difficulty": 2
     },
     {
@@ -70,13 +70,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Le volume de chaque solution vaut 0,1 L et C₁ = 10⁻¹ mol·L⁻¹ au départ. Fermée, la pile donne un courant extérieur du cadmium vers le fer jusqu'à s'user, avec x_f = 9·10⁻³ mol. La constante de Cd + Fe²⁺ ⇄ Cd²⁺ + Fe est K = 4,64·10⁻². Calculer la concentration initiale C₂ en ions Fe²⁺, en mol·L⁻¹, au millième.",
+      "prompt": "Pile (P) : Cd | Cd²⁺ (C₁) || Fe²⁺ (C₂) | Fe, à 25 °C. Un essai préalable, avec C₁ = 10 C₂, a donné E = −0,07 V. On refait la pile avec 0,1 L de chaque solution et C₁ = 10⁻¹ mol·L⁻¹, C₂ étant inconnue. Fermée, elle donne un courant extérieur du cadmium vers le fer jusqu'à s'user, avec x_f = 9·10⁻³ mol. Calculer C₂ dans cette seconde pile, en mol·L⁻¹, au millième.",
       "answerKey": {
-        "value": 0.126,
-        "tolerance": 0.002,
+        "value": 0.125,
+        "tolerance": 0.003,
         "unit": "mol·L⁻¹"
       },
-      "explanation": "La réaction qui a lieu est Fe + Cd²⁺ → Fe²⁺ + Cd. x_f/V = 0,09 mol·L⁻¹ : [Cd²⁺]_f = 0,10 − 0,09 = 0,010 mol·L⁻¹. À l'équilibre [Cd²⁺]/[Fe²⁺] = K, donc [Fe²⁺]_f ≈ 0,216 mol·L⁻¹ et C₂ = 0,216 − 0,09 ≈ 0,126 mol·L⁻¹.",
+      "explanation": "L'essai donne E° = −0,07 + 0,03 = −0,04 V, donc K = 10^(−0,04/0,03) ≈ 4,64·10⁻². La réaction qui a lieu est Fe + Cd²⁺ → Fe²⁺ + Cd, avec x_f/V = 0,09 mol·L⁻¹ : [Cd²⁺]_f = 0,10 − 0,09 = 0,010 mol·L⁻¹. À l'équilibre [Cd²⁺]/[Fe²⁺] = K, donc [Fe²⁺]_f ≈ 0,215 mol·L⁻¹ et C₂ ≈ 0,215 − 0,09 ≈ 0,125 mol·L⁻¹.",
       "difficulty": 3
     },
     {

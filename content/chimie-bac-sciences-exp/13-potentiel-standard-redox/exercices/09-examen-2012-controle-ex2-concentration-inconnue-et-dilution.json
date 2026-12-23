@@ -32,41 +32,56 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Pile (P) : Co | Co²⁺ (C₁) || Ni²⁺ (C₂) | Ni, à 25 °C. On donne E°(Co²⁺/Co) = −0,28 V et E°(Ni²⁺/Ni) = −0,26 V. Calculer la constante d'équilibre K de l'équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, au centième.",
-      "answerKey": {
-        "value": 4.64,
-        "tolerance": 0.03
-      },
-      "explanation": "E° = −0,26 − (−0,28) = +0,02 V, puis K = 10^(E°/0,03) = 10^(2/3) ≈ 4,64.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "On reprend la pile Co | Co²⁺ || Ni²⁺ | Ni à 25 °C avec des concentrations telles que sa f.é.m. initiale vaut E = +0,01 V. On la ferme sur un résistor : quel est le sens de déplacement des porteurs de charge dans le circuit extérieur ?",
+      "prompt": "Pile Co | Co²⁺ (C₁) || Ni²⁺ (C₂) | Ni, à 25 °C, avec E°(Co²⁺/Co) = −0,28 V et E°(Ni²⁺/Ni) = −0,26 V. Sa f.é.m. initiale vaut −0,01 V. On remplace une des solutions par une plus diluée : la f.é.m. initiale devient +0,01 V. Quelle réaction a lieu en circuit fermé avant, puis après ce remplacement ?",
       "options": [
         {
           "id": "a",
-          "text": "Courant : Co vers Ni ; électrons : Ni vers Co"
+          "text": "Co + Ni²⁺ → Co²⁺ + Ni dans les deux cas",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
         },
         {
           "id": "b",
-          "text": "Courant : Ni vers Co ; électrons : Ni vers Co"
+          "text": "Ni + Co²⁺ → Ni²⁺ + Co, puis Co + Ni²⁺ → Co²⁺ + Ni"
         },
         {
           "id": "c",
-          "text": "Courant : Ni vers Co ; électrons : Co vers Ni"
+          "text": "Co + Ni²⁺ → Co²⁺ + Ni, puis Ni + Co²⁺ → Ni²⁺ + Co"
         },
         {
           "id": "d",
-          "text": "Courant : Co vers Ni ; électrons : Co vers Ni"
+          "text": "Ni + Co²⁺ → Ni²⁺ + Co dans les deux cas"
         }
       ],
-      "correctOption": "c",
-      "explanation": "E = V_D − V_G > 0 : la borne + est la lame de nickel, à droite. Dans le circuit extérieur, le courant va de la borne + à la borne −, et les électrons circulent en sens inverse.",
+      "correctOption": "b",
+      "explanation": "L'équation associée est Co + Ni²⁺ ⇄ Co²⁺ + Ni. Avec E = −0,01 V, la réaction inverse a lieu ; avec E = +0,01 V, c'est la réaction directe. E° = +0,02 V n'a pas changé : le sens se lit sur le signe de E, pas sur celui de E°.",
       "difficulty": 2
     },
     {
-      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a une f.é.m. initiale de −0,01 V à 25 °C. On remplace l'une des deux solutions par le même volume d'une solution du même sel, plus diluée : la f.é.m. initiale devient +0,01 V. Que peut-on en déduire, avec Π = [Co²⁺]/[Ni²⁺] ?",
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a une f.é.m. initiale de −0,01 V à 25 °C. Avant de la faire débiter, on dilue dix fois chacune des deux solutions. Quelle est la nouvelle f.é.m. initiale, avec Π = [Co²⁺]/[Ni²⁺] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,04 V : Π est multipliée par 10"
+        },
+        {
+          "id": "b",
+          "text": "+0,02 V : Π est divisée par 10"
+        },
+        {
+          "id": "c",
+          "text": "−0,01 V : Π garde la même valeur"
+        },
+        {
+          "id": "d",
+          "text": "−0,001 V : la f.é.m. est divisée par 10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux concentrations sont divisées par 10 : leur rapport Π ne change pas. Comme E = E° − 0,03 log Π, la f.é.m. initiale reste égale à −0,01 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a une f.é.m. initiale de −0,01 V à 25 °C. On remplace l'une des deux solutions par le même volume d'une solution du même sel, plus diluée : la f.é.m. initiale devient +0,01 V. Que peut-on déduire de la nouvelle valeur de Π = [Co²⁺]/[Ni²⁺] et de la solution remplacée ?",
       "options": [
         {
           "id": "a",

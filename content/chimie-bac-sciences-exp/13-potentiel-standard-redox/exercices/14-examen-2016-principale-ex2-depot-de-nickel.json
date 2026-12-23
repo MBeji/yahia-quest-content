@@ -129,36 +129,12 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pile P₁ : Ni | Ni²⁺ (C₁) || Co²⁺ (C₂) | Co, à 25 °C. La pile a débité jusqu'à s'user. On ajoute alors des cristaux de CoSO₄ dans le compartiment de droite. Quelle est la borne +, et pourquoi ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La lame de cobalt, car Π < K"
-        },
-        {
-          "id": "b",
-          "text": "La lame de nickel, car Π < K"
-        },
-        {
-          "id": "c",
-          "text": "La lame de cobalt, car Π > K",
-          "misconceptionTag": "phys.eq.pi-inverse"
-        },
-        {
-          "id": "d",
-          "text": "La lame de nickel, car Π > K"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Π = [Ni²⁺]/[Co²⁺] valait K à l'équilibre. L'ajout augmente [Co²⁺] : Π < K, la réaction directe a lieu, E > 0 et la borne + est à droite, sur la lame de cobalt.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Dans la pile Ni | Ni²⁺ (1 mol·L⁻¹) || Co²⁺ (0,1 mol·L⁻¹) | Co, à 25 °C, du nickel se dépose pendant le débit et la f.é.m. initiale vaut 0,05 V en valeur absolue. Une fois la pile usée, comment se comparent les concentrations des deux ions ?",
       "options": [
         {
           "id": "a",
-          "text": "[Ni²⁺] = [Co²⁺], car E est devenue nulle"
+          "text": "[Ni²⁺] = [Co²⁺], car E est devenue nulle",
+          "misconceptionTag": "phys.pile.usee-fem-standard"
         },
         {
           "id": "b",
@@ -176,6 +152,17 @@
       ],
       "correctOption": "b",
       "explanation": "Le dépôt montre que Eᵢ < 0 : Eᵢ = −0,05 V. Alors E° = Eᵢ + 0,03 log(1/0,1) = −0,02 V. E° < 0 : K < 1, et à l'équilibre Π = [Ni²⁺]/[Co²⁺] = K, donc [Ni²⁺] < [Co²⁺].",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la pile Ni | Ni²⁺ (1 mol·L⁻¹) || Co²⁺ (0,1 mol·L⁻¹) | Co, à 25 °C, du nickel se dépose pendant le débit et la f.é.m. initiale vaut 0,05 V en valeur absolue. Les volumes des deux solutions sont égaux et constants. Calculer la concentration en ions Ni²⁺ quand la pile est usée, en mol·L⁻¹, au millième.",
+      "answerKey": {
+        "value": 0.195,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Le nickel se dépose : Co + Ni²⁺ → Co²⁺ + Ni, réaction inverse de l'équation associée, donc Eᵢ = −0,05 V. E° = −0,05 + 0,03 log(1/0,1) = −0,02 V et K = 10^(−0,02/0,03) ≈ 0,215. À l'usure (1 − y)/(0,1 + y) = 0,215, soit y ≈ 0,805 mol·L⁻¹ : [Ni²⁺] ≈ 0,195 mol·L⁻¹ (et [Co²⁺] ≈ 0,905 mol·L⁻¹).",
       "difficulty": 3
     }
   ]
