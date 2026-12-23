@@ -106,7 +106,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-5eme`) | ⚠️ partielle 100 % | 8/8 | — pas d'examen national | compléter la fiche |
-| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 12/20 | — pas d'examen national | écrire 8 chapitre(s) (13-20) |
+| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 15/20 | — pas d'examen national | écrire 5 chapitre(s) (16-20) |
 | eveil (`eveil-scientifique-5eme`) | ✅ complète | 10/10 | — pas d'examen national | — |
 | francais (`french-5eme`) | ⚠️ partielle 26 % | 8 | — pas d'examen national | compléter la fiche |
 | maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — (20 chapitres sur la fiche, 2026-12-12) |
@@ -200,7 +200,7 @@ Lecture des colonnes :
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
-| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
+| mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ⏳ 31 sujets 2009-2024 transcrits · 10 missions sur 124 | missions d'examen des chapitres restants (registre `web-bac-eco-gestion-mathematiques/gisement.json`) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | en cours : 30 sujets 2009-2023 transcrits · 19 missions sur 121 | missions d'examen restantes ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
