@@ -1,0 +1,137 @@
+{
+  "title": "🏛️ Bac 2017 principale · Exercice 2 ⭐⭐⭐ : une monobase diluée, son pKₐ, puis trois dosages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Une solution (S₃) d'une monobase B a un taux d'avancement final τ_f3 = 3,98·10⁻² et un pH de 10,6 à 25 °C. Qu'est-ce qui prouve que B est une base faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f3 est inférieur à 1 : sa réaction avec l'eau est limitée"
+        },
+        {
+          "id": "b",
+          "text": "le pH de (S₃) est inférieur à pKₑ = 14 à cette température"
+        },
+        {
+          "id": "c",
+          "text": "le pH de (S₃) est supérieur à 7 à cette température"
+        },
+        {
+          "id": "d",
+          "text": "τ_f3 est supérieur à zéro : B réagit un peu avec l'eau"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une base forte a une réaction totale avec l'eau, τ_f = 1. Ici τ_f3 ≈ 0,04 : une petite fraction de B a réagi, la base est faible. Le pH seul ne dit rien sans la concentration.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution (S₃) d'une monobase faible B a τ_f3 = 3,98·10⁻² et pH = 10,6 à 25 °C (pKₑ = 14). En négligeant les ions de l'eau, calculer sa concentration C₃, en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.02,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "Par le tableau d'avancement volumique de B + H₂O ⇄ BH⁺ + OH⁻, τ_f = [OH⁻]/C. Donc C₃ = 10^(pH − pKₑ)/τ_f3 = 10^(−3,4)/3,98·10⁻² ≈ 1,0·10⁻² mol·L⁻¹, soit 1 × 10⁻².",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour établir pH = ½(pKₐ + pKₑ + log C) d'une base faible B (couple BH⁺/B, concentration C), remettre les étapes dans l'ordre logique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire Kₑ/Kₐ = [BH⁺][OH⁻]/[B] ≈ [OH⁻]²/C"
+        },
+        {
+          "id": "b",
+          "text": "Négliger les ions OH⁻ de l'eau : [BH⁺] = [OH⁻]"
+        },
+        {
+          "id": "c",
+          "text": "Prendre le logarithme avec [OH⁻] = Kₑ/[H₃O⁺]"
+        },
+        {
+          "id": "d",
+          "text": "Négliger la part ionisée de B : [B] ≈ C"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Les ions de l'eau négligés donnent [BH⁺] = [OH⁻] ; la base faiblement ionisée donne [B] ≈ C. On obtient alors [OH⁻]² = C·Kₑ/Kₐ, puis, en passant au logarithme avec [OH⁻] = Kₑ/[H₃O⁺], pH = ½(pKₐ + pKₑ + log C).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution (S₃) d'une monobase faible B a un taux d'avancement final 3,98·10⁻² et un pH de 10,6. En admettant pH = ½(pKₐ + pKₑ + log C), calculer le pKₐ du couple BH⁺/B, au dixième près.",
+      "answerKey": {
+        "value": 9.2,
+        "tolerance": 0.05
+      },
+      "explanation": "D'abord C₃ = 10^(−3,4)/3,98·10⁻² = 1,0·10⁻² mol·L⁻¹. Puis pKₐ = 2 pH − pKₑ − log C = 21,2 − 14 + 2 = 9,2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose séparément 20 mL de trois solutions (S₁), (S₂) et (S₃) d'une base B par de l'acide chlorhydrique C_a : l'équivalence demande 20, 10 et 4 mL. (S₃) a τ_f = 3,98·10⁻² et pH = 10,6. Que valent C_a et C₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_a = 5,0·10⁻² ; C₂ = 1,0·10⁻¹ mol·L⁻¹",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "C_a = 2,0·10⁻³ ; C₂ = 1,0·10⁻¹ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "C_a = 5,0·10⁻² ; C₂ = 2,5·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C_a = 2,0·10⁻³ ; C₂ = 2,5·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C₃ = 10^(−3,4)/3,98·10⁻² = 1,0·10⁻² mol·L⁻¹. À l'équivalence, C_a·V_aE = C·V_b : C_a = 10⁻² × 20/4 = 5,0·10⁻² mol·L⁻¹, puis C₂ = C_a × 10/20 = 2,5·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des volumes de 20 mL de deux solutions (S₁) et (S₃) d'une même base exigent 20 mL et 4 mL du même acide à l'équivalence. Pour préparer (S₃) à partir de (S₁), avec des fioles de 50 et 250 mL, des pipettes de 10 et 20 mL et de l'eau distillée, que faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "prélever 10 mL de (S₁), les verser dans la fiole de 250 mL, compléter"
+        },
+        {
+          "id": "b",
+          "text": "prélever 20 mL de (S₁), les verser dans la fiole de 50 mL, compléter"
+        },
+        {
+          "id": "c",
+          "text": "prélever 10 mL de (S₁), les verser dans la fiole de 50 mL, compléter"
+        },
+        {
+          "id": "d",
+          "text": "prélever 20 mL de (S₁), les verser dans la fiole de 250 mL, compléter"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les volumes équivalents donnent C₁/C₃ = 20/4 = 5 : il faut diluer cinq fois. 10 mL prélevés à la pipette, amenés à 50 mL dans la fiole jaugée et complétés à l'eau distillée, donnent bien un facteur 5 ; les autres couples donnent 12,5, 25 et 2,5.",
+      "difficulty": 2
+    }
+  ]
+}

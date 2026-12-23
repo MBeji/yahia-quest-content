@@ -1,0 +1,144 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 2 ⭐⭐⭐ : comparer trois acides par dosage puis dilution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "À 25 °C, on dose par une même soude des prises de 10 mL de trois solutions d'acides : (S₁), de pH 3,4, exige 2 mL de soude pour l'équivalence ; (S₃), de pH 2,0, exige aussi 2 mL. Elles contiennent les acides A₁H et A₃H. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = C₃, et A₁H est plus fort que A₃H"
+        },
+        {
+          "id": "b",
+          "text": "C₃ > C₁, et A₃H est plus fort que A₁H"
+        },
+        {
+          "id": "c",
+          "text": "C₃ > C₁, et A₁H est plus fort que A₃H"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = C₃, et A₃H est plus fort que A₁H"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À l'équivalence, C·V_A = C_B·V_E : même V_A et même V_E donnent C₁ = C₃. À concentration égale, l'acide dont la solution a le pH le plus bas est le plus ionisé, donc le plus fort : A₃H est plus fort que A₁H.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose par une même soude des prises de 10 mL de trois solutions d'acides : (S₂) et (S₃), qui ont toutes deux un pH de 2,0, exigent respectivement 10 mL et 2 mL de soude. Quelle relation et quelle conclusion obtient-on pour A₂H et A₃H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃ = 5 C₂, et A₃H est plus fort que A₂H"
+        },
+        {
+          "id": "b",
+          "text": "C₂ = 5 C₃, et A₃H est plus fort que A₂H"
+        },
+        {
+          "id": "c",
+          "text": "C₂ = 5 C₃, et A₂H est plus fort que A₃H"
+        },
+        {
+          "id": "d",
+          "text": "C₃ = 5 C₂, et A₂H est plus fort que A₃H",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La concentration est proportionnelle à V_E : C₂/C₃ = 10/2 = 5. Les deux solutions ont la même [H₃O⁺], mais (S₃) l'obtient avec cinq fois moins d'acide : A₃H est plus ionisé, donc plus fort que A₂H.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dilue au 1/10 trois solutions d'acides. Le pH passe de 3,4 à 3,9 pour (S₁) (acide A₁H), de 2,0 à 2,5 pour (S₂) (acide A₂H) et de 2,0 à 3,0 pour (S₃) (acide A₃H). Que montrent ces mesures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les trois acides sont faibles : la dilution a fait monter les trois pH"
+        },
+        {
+          "id": "b",
+          "text": "A₁H et A₂H sont forts : leur pH monte moins que celui de A₃H"
+        },
+        {
+          "id": "c",
+          "text": "A₃H est fort : [H₃O⁺] y est divisée par 10, comme sa concentration"
+        },
+        {
+          "id": "d",
+          "text": "A₃H est fort : son pH avant dilution était le plus bas des trois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour (S₃), le pH monte d'une unité : [H₃O⁺] est divisée par 10, exactement comme la concentration, l'ionisation était donc déjà totale. A₃H est un acide fort. Pour (S₁) et (S₂), [H₃O⁺] n'est divisée que par environ 3 : ces acides sont faibles.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution (S₃) d'acide, à 25 °C, a un pH de 2,0 ; diluée au 1/10, son pH vaut 3,0. On dose 10 mL de (S₃) par de la soude : il faut 2 mL pour atteindre l'équivalence. Calculer la concentration C_B de la soude, en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.1,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "Une dilution au 1/10 qui augmente le pH d'une unité signale un acide fort : C₃ = [H₃O⁺] = 10⁻² mol·L⁻¹. À l'équivalence, C_B = C₃·V_A/V_E = 10⁻² × 10/2 = 5,0·10⁻² mol·L⁻¹, soit 5 × 10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La solution (S₃) a pour concentration 1,0·10⁻² mol·L⁻¹. Pour doser 10 mL de chacune des solutions (S₁), (S₂) et (S₃) par la même soude, il faut 2 mL, 10 mL et 2 mL. Que valent les concentrations C₁ et C₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = 1,0·10⁻² ; C₂ = 5,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "C₁ = 1,0·10⁻² ; C₂ = 2,0·10⁻³ mol·L⁻¹",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "C₁ = 4,0·10⁻⁴ ; C₂ = 1,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = 5,0·10⁻² ; C₂ = 1,0·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La prise et la soude sont les mêmes : C est proportionnelle à V_E. C₁ = C₃ × 2/2 = 1,0·10⁻² mol·L⁻¹ et C₂ = C₃ × 10/2 = 5,0·10⁻² mol·L⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, la solution (S₁) d'un acide A₁H a un pH de 3,4 et la solution (S₂) d'un acide A₂H un pH de 2,0. Pour 10 mL de chacune, l'équivalence demande respectivement 2 mL et 10 mL de la même soude. Quel argument montre que A₁H est plus faible que A₂H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(S₁) exige cinq fois moins de soude : la quantité d'acide fixe sa force"
+        },
+        {
+          "id": "b",
+          "text": "τ_f2 ≈ 5 τ_f1, bien que (S₂) soit la solution la plus concentrée"
+        },
+        {
+          "id": "c",
+          "text": "(S₁) a le pH le plus élevé : cela suffit, quelles que soient C₁ et C₂"
+        },
+        {
+          "id": "d",
+          "text": "τ_f1 ≈ 25 et τ_f2 ≈ 5 : A₂H, de plus petit rapport, est le plus faible",
+          "misconceptionTag": "phys.av.taux-rapport-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[H₃O⁺] vaut 10⁻²/10⁻³·⁴ ≈ 25 fois plus dans (S₂) que dans (S₁), alors que C₂/C₁ = 10/2 = 5. Comme τ_f = [H₃O⁺]/C, τ_f2/τ_f1 ≈ 25/5 = 5. Une dilution augmente τ_f : à concentration égale, l'écart en faveur de A₂H serait encore plus grand. A₁H est le plus faible.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 1 ⭐⭐⭐ : un tableau de mesures, puis le même dosage avec de l'eau en plus",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Points du dosage de 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹ (V_B en mL ; pH) : H(0 ; 3,4), I(2 ; 4,2), J(5 ; 4,8), K(8 ; 5,4), L(10 ; 8,3), M(12 ; 11,1), N(14 ; 11,5). Quelle est la valeur du pH initial pH₀ et pourquoi montre-t-elle que l'acide est faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH₀ = 4,2, inférieur à 7, pH de l'eau pure"
+        },
+        {
+          "id": "b",
+          "text": "pH₀ = 3,4, supérieur à −log C_A = 2,0"
+        },
+        {
+          "id": "c",
+          "text": "pH₀ = 3,4, inférieur à 7, pH de l'eau pure"
+        },
+        {
+          "id": "d",
+          "text": "pH₀ = 4,2, supérieur à −log C_A = 2,0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "pH₀ est le pH avant tout ajout : point H, 3,4. Si l'acide était fort, on aurait [H₃O⁺] = C_A et pH = 2,0 ; comme 3,4 > 2,0, l'ionisation est partielle : acide faible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Points du dosage de 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹ (V_B en mL ; pH) : H(0 ; 3,4), I(2 ; 4,2), J(5 ; 4,8), K(8 ; 5,4), L(10 ; 8,3), M(12 ; 11,1), N(14 ; 11,5). Quels points correspondent à l'équivalence et à la demi-équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "équivalence : M ; demi-équivalence : J"
+        },
+        {
+          "id": "b",
+          "text": "équivalence : M ; demi-équivalence : K"
+        },
+        {
+          "id": "c",
+          "text": "équivalence : L ; demi-équivalence : J"
+        },
+        {
+          "id": "d",
+          "text": "équivalence : L ; demi-équivalence : K"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V_BE = C_A·V_A/C_B = 0,01 × 20/0,02 = 10 mL : point L. La demi-équivalence est à 5 mL, point J, où pH = pKₐ = 4,8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹. Au point V_B = 2 mL, le pH vaut 4,2 (Kₑ = 10⁻¹⁴). Comment établit-on que CH₃CO₂H + OH⁻ → CH₃CO₂⁻ + H₂O est totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les OH⁻ restants sont négligeables devant les 4·10⁻⁵ mol versés : τ_f ≈ 1"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = 4·10⁻⁵/2·10⁻⁴ = 0,20 : la réaction est limitée"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = 10^(−4,2)/0,01 ≈ 6·10⁻³ : la réaction est limitée"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = 10^(−9,8)/0,02 ≈ 8·10⁻⁹ : la réaction est limitée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "OH⁻ est le réactif limitant : n = 0,02 × 2·10⁻³ = 4·10⁻⁵ mol. À pH 4,2, [OH⁻] = 10^(−9,8) mol·L⁻¹, soit environ 3,5·10⁻¹² mol dans 22 mL. Il n'en reste presque rien : τ_f ≈ 1, la réaction est totale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À l'équivalence du dosage de l'acide éthanoïque par la soude, à 25 °C, le mélange est basique. Quelle en est la raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'acide éthanoïque n'a réagi qu'en partie avec les ions OH⁻ versés"
+        },
+        {
+          "id": "b",
+          "text": "l'ion CH₃CO₂⁻ réagit avec l'eau : CH₃CO₂⁻ + H₂O ⇄ CH₃CO₂H + OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "l'ion Na⁺ apporté par la soude rend à lui seul la solution basique",
+          "misconceptionTag": "phys.base.cation-responsable-basicite"
+        },
+        {
+          "id": "d",
+          "text": "il reste un excès de soude, qui n'a trouvé aucun acide à neutraliser"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équivalence, tout s'est transformé en éthanoate de sodium. Na⁺ est inerte ; CH₃CO₂⁻, base faible, réagit avec l'eau et forme des ions OH⁻ : le pH dépasse 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide éthanoïque a un pH de 3,4. On ajoute à 20 mL de sa solution un volume V_e d'eau distillée : le pH devient 3,7. L'acide reste faible, avec pH = ½(pKₐ − log C). Calculer V_e en mL, à l'unité près.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "Le pH monte de 0,3 : ½ log(C/C′) = 0,3, donc C/C′ = 10^(0,6) ≈ 3,98. Or C/C′ = (V_A + V_e)/V_A, d'où V_e = V_A·(10^(2(pH′₀ − pH₀)) − 1) = 2,98 × 20 ≈ 60 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Points du dosage de 20 mL d'acide éthanoïque à 0,01 mol·L⁻¹ par la soude à 0,02 mol·L⁻¹ (V_B en mL ; pH) : H(0 ; 3,4), I(2 ; 4,2), J(5 ; 4,8), K(8 ; 5,4), L(10 ; 8,3), M(12 ; 11,1), N(14 ; 11,5). On ajoute environ 60 mL d'eau à la prise d'acide et l'on refait le dosage avec la même soude. Quelle suite (V_BE ; pH à V_B = 5 mL ; pH à V_B = 10 mL) est plausible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 mL ; 5,1 ; 8,6"
+        },
+        {
+          "id": "b",
+          "text": "40 mL ; 4,8 ; 8,1",
+          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
+        },
+        {
+          "id": "c",
+          "text": "10 mL ; 4,8 ; 8,6"
+        },
+        {
+          "id": "d",
+          "text": "10 mL ; 4,8 ; 8,1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'eau n'apporte aucune quantité d'acide : V_BE reste 10 mL. À la demi-équivalence, pH = pKₐ, inchangé (4,8). À l'équivalence, l'éthanoate est plus dilué : le pH_E baisse, à environ 8,1.",
+      "difficulty": 2
+    }
+  ]
+}
