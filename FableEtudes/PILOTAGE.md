@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : tomes à redéposer au Drive en morceaux de moins de 10 Mo |
+| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : tomes à redéposer au Drive en morceaux de moins de 10 Mo ; 23 chapitres confrontés à la fiche et corrigés le 2026-12-23, écarts de couverture listés (fiche § 5 bis), à arbitrer |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -211,7 +211,7 @@ Lecture des colonnes :
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 30 missions (sessions 2009-2013, mergées, à publier en production) sur 66 exercices de physique (22 sujets 2009-2019) | missions des sessions 2014-2019 |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ⏳ 22 sujets 2009-2019 transcrits · 12 missions sur 66 (ch.02, 03 et 08) | missions d'examen des ch.04, 06, 07, 09 et 11 ; corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 18 missions (ch.01-06, 08, 09) | missions d'examen 2013-2019, puis publication |
+| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 22 sujets 2009-2019 transcrits · 27 missions (ch.01-06, 08, 09) | 29 missions d'examen 2013-2019 (ch.04-06, 08, 09), puis publication |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ⏳ 8 sujets 2009-2012 sur 22 transcrits · 18 missions (génie mécanique) | sessions 2013-2019 ; génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)

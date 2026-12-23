@@ -497,6 +497,12 @@ Compter les leçons de صرف sur les numéros imprimés au corps en donnerait *
 > اسْتَفْعَلَ→استِفعَال · افْعَوْعَلَ→افعِيعَال ; والرّباعيّ : تَفَعْلَلَ→تَفَعْلُل ·
 > افْعَلَلَّ→افْعِلاَّل.
 
+> ⚠️ **Ligne « فاعَلَ→تَفعِلة » douteuse** (audit du 2026-12-23) : تَفْعِلة est le second مصدر de
+> **فَعَّلَ** (نَمَّى ← تَنْمِيَة), comme l'imprime le tableau du guide 501802 p. 117 (§ 2 septies), et non de
+> فاعَلَ, qui n'a que فِعَال et مُفَاعَلة. Hypothèse : décalage de ligne à la lecture de la p. 113 de
+> `101808`, tome au-delà de la limite du connecteur Drive, donc **non revérifiée sur l'image**. Ne pas
+> reprendre cette ligne dans un chapitre.
+
 **درس 05 — p.119** (نصّ : «أبو بطّة (التوبة)», ميخائيل نعيمة) :
 - **المصدرُ الميميّ** مصدر مبدوء بميم زائدة **في غير وزن المفاعلة**، ويدلّ كسائر المصادر على مطلق
   الحدث، وهو **قياسيّ** : من الثلاثيّ المجرّد على **مَفْعَل ومَفْعَلة** · من **المثال الواويّ**
@@ -4259,7 +4265,52 @@ entières et elles sont à Mohamed :
    trop tôt — sachant qu'un chapitre retiré **orpheline les étoiles et les sceaux acquis**
    (`docs/etoiles-et-sceaux.md` du moteur).
 3. **Corriger ou non les deux `description`** de `06-3adad` et `07-uslub-ta3ajjub`, qui affirment
-   une absence au programme que `101806` dément.
+   une absence au programme que `101806` dément. ✅ **Fait le 2026-12-23** (§ 5 bis).
+
+## 5 bis. Confrontation des 23 chapitres servis à la fiche terminée (2026-12-23)
+
+Audit question par question : 877 questions re-résolues (41 par chapitre pour 01-12 et 35 pour 13-23). Trois clés fausses,
+corrigées (`14` 02-boss Q2 et 05-entrainement Q5, `18` 04-defi Q3), ainsi que les règles fausses du cours.
+Ce qui suit est **seulement listé** : écarts de couverture ou de chapitrage, rien n'a été réécrit.
+
+**Chapitrage**
+
+- `05-munada` et la partie « أحكام العدد » de `06-3adad` relèvent de la 9ᵉ (B1, B2) ; seule la date en
+  lettres (`101806` p. 191) est de 8ᵉ.
+- `12-jam3-taksir-wa-masadir` : 19 questions sur 41 portent sur القلّة / الكثرة / منتهى الجموع et المصدر
+  الصناعيّ, que le chapitre dit lui-même hors du manuel. `11-siyagh-mubalagha` : 5 questions sur عمل صيغة
+  المبالغة. `09-ism-tafdil` : 5 questions sur les verbes exclus (جامد، ناقص، مجهول…).
+- Les نصوص et المحفوظات de `101806` n'ont aucun chapitre.
+- `05-munada` dit le منادى « مبنيّ على الضمّ » ; `101908` (9ᵉ) dit « حكم المنادى الرفع ». À harmoniser.
+
+**Notions du guide `501802` non servies**
+
+| Chapitre | Manque |
+| --- | --- |
+| 01 | نعت مركّب إضافيّ ou موصوليّ (p. 49-50) ; تعدّد النعت |
+| 02 | «عامّة», «بنفسه» ; إنّ، القسم، قد comme procédés de توكيد |
+| 03 | اسم الإشارة + معرّف بأل comme بدل (p. 57) |
+| 04 | الفاء pour la cause ; العطف sans حرف ; حروف الاستئناف (p. 35) |
+| 09 | «خير» et «شرّ» comme noms de تفضيل (p. 126) |
+| 10 | «ناقوس», «ماعون» (`101806` p. 131) ; lieux et outils par le seul lexique ; مُفَعِّل comme outil (p. 134) |
+| 11 | de la مبالغة au nom de métier (p. 123) |
+| 12 | فَعْلَلَ ← فَعْلَلة / فِعْلال (p. 118) ; ضوابط du مصدر الثلاثيّ par le sens (p. 116) ; اسم الجمع (p. 150) |
+| 13, 14 | «لَوْ», cinquième موصول حرفيّ (p. 24, 93-94) |
+| 16 | مفعول أوّل ou ثانٍ مركّب موصوليّ (p. 93) |
+| 17 | مبتدأ مركّب نعتيّ à نعت إسناديّ (p. 84) ; صلة réduite |
+| 18 | خبر شبه إسناديّ (p. 85) ; aucun exemple de خبر موصوليّ حرفيّ |
+| 22 | حرف الجرّ + «أنَّ» et «لِكَيْ» (p. 96-97), sans leçon propre |
+| 23 | les trois روابط de l'اسميّة non temporelle : واو, ضمير, les deux (p. 101) |
+
+**À trancher sur l'image de `101808`** (tomes de plus de 10 Mo, non lisibles par le connecteur Drive)
+
+- P01 — p. 14 : « لا غير », et les quatre alinéas cités par `08` ; p. 26 : vocalisation de «من نحوي أيسر الجهد»
+  et «على نفسه» ; p. 20, 26, 30 : « فتكون الجملة بسيطة » ; p. 39 : « المصدريّ » ou « المصدر », «العرش» ou «العيش» ;
+  p. 46 : « تركيبًا » ou « مركّبا » ; p. 53 : fin de la خلاصة.
+- P02 — p. 56-60 : phrase «صورته تعلق» ; p. 67 : analyse attendue de «قضى… عشرة أيّام» ; p. 71 et 81 : vers de
+  الشابّي («لأقضي», et non «لأقصي») ; p. 79 : « مفردة اسميّا » ou « مفردة أو مركّبا اسميّا » (toucherait `22`) ;
+  p. 84 : «يتساجلون الغنى» (rétabli dans `23` sur source secondaire).
+- P03 — p. 113 : tableau des مصادر, ligne فاعَلَ ; p. 155-156 : exemples des أوزان.
 
 ## 6. Sources croisées
 
