@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2015 · session principale · Exercice 3 ⭐⭐⭐ : signe de la dérivée, position et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "f(x) = x + (1 − 2x)ln x sur ]0 ; +∞[, et f′(x) = (1 − x)/x − 2 ln x.\nPourquoi f′(x) < 0 pour x > 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − x)/x et −2 ln x sont de signes contraires"
+        },
+        {
+          "id": "b",
+          "text": "f′(1) = 0 et f′ est croissante"
+        },
+        {
+          "id": "c",
+          "text": "le terme −2 ln x l'emporte sur (1 − x)/x positif"
+        },
+        {
+          "id": "d",
+          "text": "(1 − x)/x et −2 ln x sont tous deux négatifs"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 1, 1 − x < 0 et ln x > 0 : les deux termes sont négatifs, leur somme aussi ✓. Il n'y a rien à comparer quand les deux termes ont le même signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère f(x) = x + (1 − 2x)ln x et la droite Δ : y = x.\nSur quel ensemble la courbe de f est-elle au-dessus de Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; 1/2["
+        },
+        {
+          "id": "b",
+          "text": "]0 ; 1/2[ et ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]1/2 ; 1["
+        },
+        {
+          "id": "d",
+          "text": "]1 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − x = (1 − 2x)ln x. Entre 1/2 et 1 les deux facteurs sont négatifs, le produit est positif ✓. Ailleurs, les facteurs sont de signes contraires.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "F(x) = (x² − x)(1 − ln x) est une primitive de f(x) = x + (1 − 2x)ln x sur ]0 ; +∞[, et f(x) − x garde un signe constant sur [1/2 ; 1]. L'unité graphique est 2 cm.\nQuelle est, en cm², l'aire entre la courbe et la droite y = x sur [1/2 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ln 2 − 1)/8"
+        },
+        {
+          "id": "b",
+          "text": "(2 ln 2 − 1)/4"
+        },
+        {
+          "id": "c",
+          "text": "1 + ln 2"
+        },
+        {
+          "id": "d",
+          "text": "(2 ln 2 − 1)/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'aire en u.a est [F(x)]₁/₂¹ − ∫₁/₂¹ x dx = (1 + ln 2)/4 − 3/8 = (2 ln 2 − 1)/8. Une unité d'aire vaut 4 cm², d'où (2 ln 2 − 1)/2 ✓. Oublier de retrancher la droite, ou de convertir, fausse le résultat.",
+      "difficulty": 3
+    }
+  ]
+}

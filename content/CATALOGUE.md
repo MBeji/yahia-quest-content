@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1278 chapters · 6942 exercises · 6 themes · 0 stub(s)**
+**122 subjects · 1286 chapters · 6997 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -90,12 +90,13 @@
 | `eveil-scientifique-5eme` | الإيقاظ العلمي | 5eme-base | ar | 10 | 50 | 10 |
 | `arabic-5eme` | اللغة العربية | 5eme-base | ar | 8 | 40 | 8 |
 | `french-5eme` | Français | 5eme-base | fr | 8 | 24 | 8 |
-| `education-islamique-5eme` | التربية الإسلامية | 5eme-base | ar | 15 | 72 | 15 |
+| `education-islamique-5eme` | التربية الإسلامية | 5eme-base | ar | 20 | 92 | 20 |
 | `math-6eme` | الرياضيات | 6eme-base | ar | 26 | 186 | 26 |
 | `eveil-scientifique-6eme` | إيقاظ علمي | 6eme-base | ar | 12 | 97 | 12 |
 | `arabic-6eme` | اللغة العربية | 6eme-base | ar | 19 | 95 | 19 |
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
+| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 3 | 12 | 3 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
 | `french-7eme` | Français | 7eme-base | fr | 12 | 60 | 12 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
@@ -116,7 +117,7 @@
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
 | `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 73 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
-| `math-bac-info` | Mathématiques | bac-info | fr | 13 | 71 | 13 |
+| `math-bac-info` | Mathématiques | bac-info | fr | 13 | 94 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 70 | 13 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 59 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |

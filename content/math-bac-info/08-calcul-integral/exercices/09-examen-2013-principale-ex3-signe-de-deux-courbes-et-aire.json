@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 3 ⭐⭐⭐ : comparer deux courbes, variations et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "On trace les courbes de ln x et de u(x) = 1/x − 1 sur ]0 ; +∞[. ln est croissante, u est décroissante, et les deux courbes se coupent au point d'abscisse 1.\nQuel est le signe de ln x − u(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "négatif sur ]0 ; 1[, positif sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "positif sur ]0 ; 1[, négatif sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "négatif sur ]0 ; +∞[, nul en 1 seulement"
+        },
+        {
+          "id": "d",
+          "text": "positif sur ]0 ; +∞[, nul en 1 seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fonction x ↦ ln x − u(x) est croissante (différence d'une croissante et d'une décroissante) et s'annule en 1 : elle est négative avant et positive après ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x − 1)ln x est définie sur ]0 ; +∞[, et f′(x) = ln x − 1/x + 1 est négative sur ]0 ; 1[, positive sur ]1 ; +∞[.\nQue peut-on en déduire sur le signe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) ≤ 0 sur ]0 ; +∞[, avec f(1) = 0"
+        },
+        {
+          "id": "b",
+          "text": "f(x) < 0 avant 1 et f(x) > 0 après 1"
+        },
+        {
+          "id": "c",
+          "text": "f(x) ≥ 0 sur ]0 ; +∞[, avec f(1) = 0"
+        },
+        {
+          "id": "d",
+          "text": "f(x) > 0 avant 1 et f(x) < 0 après 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f décroît puis croît, elle admet un minimum en 1 égal à f(1) = 0, donc elle est positive ou nulle ✓. Le signe de f′ donne les variations et non le signe de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère f(x) = (x − 1)ln x sur ]0 ; +∞[.\nComment la courbe de f se comporte-t-elle au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Branche parabolique de direction l'axe des abscisses"
+        },
+        {
+          "id": "b",
+          "text": "Branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote oblique d'équation y = x − 1"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote horizontale d'équation y = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x)/x = (1 − 1/x)ln x tend vers +∞ : la courbe a une branche parabolique de direction (Oy) ✓. Le facteur x − 1 n'impose pas d'asymptote, car ln x n'a pas de limite finie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x − 1)ln x est positive sur ]0 ; +∞[.\nQuelle est, en u.a, l'aire de la partie limitée par la courbe de f, l'axe des abscisses et les droites x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e² − 1)/4"
+        },
+        {
+          "id": "b",
+          "text": "(3e² − 4e + 1)/4"
+        },
+        {
+          "id": "c",
+          "text": "(e² − 4e + 3)/4"
+        },
+        {
+          "id": "d",
+          "text": "(e² − 3)/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par parties avec u = ln x et v = x²/2 − x : [(x²/2 − x)ln x]₁ᵉ − ∫₁ᵉ (x/2 − 1) dx = e²/2 − e − [x²/4 − x]₁ᵉ = (e² − 3)/4 ✓. Oublier la borne 1 du second crochet, ou écrire « + » devant l'intégrale, fausse le résultat.",
+      "difficulty": 3
+    }
+  ]
+}
