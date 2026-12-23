@@ -12,14 +12,14 @@ Ordre du المخطط السنوي (§ B.1). Une notion du programme n'est jamai
 
 | # | slug | notion | unité(s) | Fiche (sections) |
 | --- | --- | --- | --- | --- |
-| 1 | `01-sourate-at-takwir` | سورة التكوير (تلاوة واستظهار، الآيات 1–29) | U1 (1–14), U2 (15–29) | A.1.1, A.3.1 ; B.4.3, B.4.8 |
+| 1 | `01-sourate-at-takwir` | سورة التكوير (تلاوة واستظهار، الآيات 1–29) | U1 (1–14), U2 (15–29) | A.1.1, A.3.1 ; B.4.3, B.4.7, B.4.8 |
 | 2 | `02-adl-allah-wa-rahmatuh` | عدل الله ورحمته بعباده (الأنعام 54 ؛ الأعراف 156 ؛ فاطر 2) | U1, U2, U3 | A.4.3, A.4.4, A.2 (1–3) ; B.4.3, B.4.5, B.4.7, B.4.8 |
-| 3 | `03-inayat-al-walidayn-bit-tifl` | عناية الوالدين بالطفل (البقرة 233) | U1 | A.4.10, A.2 (7) ; B.4.1, B.4.2, B.4.6, B.4.8 |
+| 3 | `03-inayat-al-walidayn-bit-tifl` | عناية الوالدين بالطفل (البقرة 233) | U1 | A.4.10, A.2 (7) ; B.4.1, B.4.2, B.4.6, B.4.7, B.4.8 |
 | 4 | `04-al-woudou` | الوضوء (الفرائض، السنن، النواقض، الأداء) | U1 | A.5.1 ; B.4.4, B.4.8, B.5.1 |
 | 5 | `05-al-amal` | العمل: شرفه وإتقانه وجزاؤه (الجمعة 10) | U2 | A.4.16, A.2 (6) ; B.5.1 |
 | 6 | `06-as-sawm` | الصوم (تعريفه، فوائده، شروطه، ركناه) | U2 | A.5.7 ; B.5.2 |
 | 7 | `07-sourate-abasa` | سورة عبس (تلاوة واستظهار، الآيات 1–42) | U3 (1–16), U4 (17–42) | A.1.2, A.3.2 |
-| 8 | `08-at-taakhi-wat-taaffuf` | التآخي والتعاون والتعفّف عن مساوئ الأخلاق (الحجرات 10–11) | U3 | A.4.15, A.4.18, A.4.9, A.2 (8–9) ; B.5.2 |
+| 8 | `08-at-taakhi-wat-taaffuf` | التآخي والتعاون والتعفّف عن مساوئ الأخلاق (الحجرات 10–11) | U3 | A.4.15, A.4.18, A.4.9, A.2 (8–9) ; B.2.3, B.5.2 |
 | 9 | `09-at-tayammum` | التيمّم (الحكمة منه، شروطه، فرائضه، سننه، نواقضه، الأداء) | U3 | A.5.2 ; B.5.1 |
 | 10 | `10-as-salat` | الصلاة: الصلوات الخمس وأحكامها، والفجر والشفع والوتر | U3 | A.5.3, A.5.4 |
 | 11 | `11-irsal-ar-rusul` | الإيمان بالرّسل والحكمة من إرسالهم (الشورى 13) | U4 | A.4.5, A.2 (4) ; B.5.2 |
@@ -31,7 +31,7 @@ Ordre du المخطط السنوي (§ B.1). Une notion du programme n'est jamai
 | 17 | `17-tarabut-al-ajyal-wat-taqarub` | ترابط الأجيال والتقارب البشري واحترام العقائد (النحل 72 ؛ البقرة 213 ؛ الأنعام 98) | U6, U7 | A.4.12, A.4.13, A.2 (13–16) ; B.2.6, B.2.7 |
 | 18 | `18-salat-al-jumua-wal-idayn` | صلاة الجمعة وصلاة العيدين | U6 (الجمعة), U7 (العيدان) | A.5.5, A.5.6 |
 | 19 | `19-sourate-an-naba` | سورة النبأ (تلاوة واستظهار، الآيات 1–40) | U7 | A.1.4, A.3.4 |
-| 20 | `20-ath-tharwa-al-biiyya` | المحافظة على الثروة البيئية (الأنبياء 30 ؛ إبراهيم 32) | U7 | A.4.11, A.2 (17–18) ; B.5.3 |
+| 20 | `20-ath-tharwa-al-biiyya` | المحافظة على الثروة البيئية (الأنبياء 30 ؛ إبراهيم 32) | U7 | A.4.11, A.2 (17–18) ; B.2.7, B.5.3 |
 
 La الوحدة 0 (تقييم توجيهي, § B.3) vérifie les acquis de 5ᵉ : pas de chapitre. القرآن/الحديث (définitions, § B.6.3, A.4.1) et العقيدة/الأخلاق (définitions, A.4.2, A.4.9) sont du savoir de l'enseignant : ils éclairent, ils ne se testent pas pour eux-mêmes.
 
@@ -1716,9 +1716,9 @@ Source imprimée : عبدالعزيز بن محمد مزيد، باقة المس
 | الحديث : تعريفه، أنواعه، رواته، كتبه | — | PDF 33-34 | — | — | — |
 | العقيدة : تعريفها | — | PDF 35 | — | فاطر 24 (A § 4.2) | — |
 | عدل الله | 1, 3 | PDF 35-36 | PDF 116-118, 128-131 | آل عمران 18 (référence, B) | — |
-| رحمة الله | 1, 2 | PDF 36 | PDF 122-124, 129, 132, 139 | الأنعام 54, الأعراف 156, فاطر 2 | « من شهد أن لا إله إلا الله ادخله الله الجنة » (مسلم) |
+| رحمة الله | 1, 2, 3 (grille) | PDF 36 | PDF 122-124, 129, 132, 139 | الأنعام 54, الأعراف 156, فاطر 2 | « من شهد أن لا إله إلا الله ادخله الله الجنة » (مسلم) |
 | الحكمة من إرسال الرسل | 4 | PDF 36-37 | PDF 143-144 | الشورى 13 | — |
-| الإيمان بالكتب السماوية | 6 | PDF 37-38 | PDF 107, 143-144, 147-148 | آل عمران 2-4 | — |
+| الإيمان بالكتب السماوية | 6, 7 | PDF 37-38 | PDF 107, 143-144, 147-148 | آل عمران 2-4 | — |
 | شرائع الكتب السماوية | 5, 6 (مقطع 7) | PDF 38 | PDF 147-148 | آل عمران 2-4 | — |
 | احترام أهل الكتب السماوية | 6, 7 | PDF 38-39 | répartition seule (PDF 100-103) | آل عمران 2-4 ; العنكبوت 46 | — |
 | الأخلاق : تعريفها، أخلاق الرسول | — | PDF 40 | — | القلم 4, الحجرات 12-13 (A § 4.9) | — |
@@ -1802,6 +1802,6 @@ Aucun passage illisible (`[?]`) dans la partie B. Points douteux, laissés tels 
 - « من كان يؤمن بالله ورسوله فليكرم ضيفه » : imprimé sans rapporteur.
 - Les rapporteurs sont ceux du guide ; leur exactitude n'a pas été vérifiée.
 
-**Versets sans texte vocalisé dans le guide** : المائدة 6, آل عمران 18, البقرة 184 et الجمعة 9 (A § 5.5) ne sont imprimés que non vocalisés ou par leur seule référence. Leur texte قالون est à prendre dans le مصحف. البقرة 183 est vocalisée en A (PDF 62).
+**Versets sans texte vocalisé dans le guide** : المائدة 6, آل عمران 18, البقرة 184 et الجمعة 9 (A § 5.5) ne sont imprimés que non vocalisés ou par leur seule référence. Ne pas en imprimer le texte dans le contenu : référence et sens en prose (règle 3 de la section 3 « Règles de citation »). البقرة 183 est vocalisée en A (PDF 62).
 
 **الحج** : « واجباته » est annoncé en unité 4 sans liste imprimée (voir A § 5.8).
