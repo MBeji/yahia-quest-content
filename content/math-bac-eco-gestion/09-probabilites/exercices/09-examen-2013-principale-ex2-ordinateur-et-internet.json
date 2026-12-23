@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 2 ⭐⭐ : arbre pondéré et conditionnement inversé",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Dans une ville, 20 % des habitants possèdent un ordinateur. Parmi eux, 90 % utilisent l'Internet ; parmi les habitants sans ordinateur, 60 % l'utilisent. On choisit un habitant au hasard ; A désigne « il possède un ordinateur » et B « il utilise l'Internet ».\nQuelle ligne traduit correctement les données ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(Ā) = 0,8 ; p(B̄/A) = 0,1 ; p(B/Ā) = 0,6"
+        },
+        {
+          "id": "b",
+          "text": "p(Ā) = 0,8 ; p(B̄/A) = 0,4 ; p(B/Ā) = 0,6"
+        },
+        {
+          "id": "c",
+          "text": "p(Ā) = 0,8 ; p(B̄/A) = 0,1 ; p(B/Ā) = 0,48"
+        },
+        {
+          "id": "d",
+          "text": "p(Ā) = 0,8 ; p(B̄/A) = 0,4 ; p(B/Ā) = 0,48"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(Ā) = 1 − 0,2 = 0,8. Le taux de 60 % porte sur les seuls habitants sans ordinateur : c'est p(B/Ā), et non p(Ā ∩ B). Enfin, les branches qui partent de A ont pour somme 1 : p(B̄/A) = 1 − 0,9 = 0,1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une ville, 20 % des habitants possèdent un ordinateur. Parmi eux, 90 % utilisent l'Internet ; parmi les habitants sans ordinateur, 60 % l'utilisent. On choisit un habitant au hasard ; A désigne « il possède un ordinateur » et B « il utilise l'Internet ».\nQue valent p(B ∩ A) et p(B ∩ Ā), dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,72 ; 0,12"
+        },
+        {
+          "id": "b",
+          "text": "0,18 ; 0,12"
+        },
+        {
+          "id": "c",
+          "text": "0,18 ; 0,48"
+        },
+        {
+          "id": "d",
+          "text": "0,72 ; 0,48"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par les probabilités composées, p(B ∩ A) = p(A) × p(B/A) = 0,2 × 0,9 = 0,18 et p(B ∩ Ā) = p(Ā) × p(B/Ā) = 0,8 × 0,6 = 0,48. Chaque taux se multiplie par le poids du groupe qu'il décrit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une ville, 20 % des habitants possèdent un ordinateur. Parmi eux, 90 % utilisent l'Internet ; parmi les habitants sans ordinateur, 60 % l'utilisent. On choisit un habitant au hasard ; A désigne « il possède un ordinateur » et B « il utilise l'Internet ».\nPour trouver p(B), un élève écrit p(B) = (0,9 + 0,6)/2 = 0,75. Quel calcul doit remplacer le sien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(B) = 0,8 × 0,9 + 0,2 × 0,6 = 0,84"
+        },
+        {
+          "id": "b",
+          "text": "p(B) = 0,2 × 0,9 + 0,8 × 0,6 = 0,66"
+        },
+        {
+          "id": "c",
+          "text": "p(B) = 0,2 × 0,9 + 0,6 = 0,78"
+        },
+        {
+          "id": "d",
+          "text": "p(B) = 0,9 × 0,6 = 0,54"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La moyenne simple donne le même poids aux deux groupes, alors que les habitants sans ordinateur sont quatre fois plus nombreux. A et Ā forment une partition : p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā) = 0,18 + 0,48 = 0,66.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une ville, 20 % des habitants possèdent un ordinateur. Parmi eux, 90 % utilisent l'Internet ; parmi les habitants sans ordinateur, 60 % l'utilisent. On choisit un habitant au hasard ; A désigne « il possède un ordinateur » et B « il utilise l'Internet ».\nL'habitant choisi utilise l'Internet. Quelle est la probabilité qu'il possède un ordinateur ? Donner le résultat arrondi au centième.",
+      "answerKey": {
+        "value": 0.27,
+        "tolerance": 0.001
+      },
+      "explanation": "Par la formule de Bayes, p(A/B) = p(A ∩ B)/p(B) = (0,2 × 0,9)/(0,2 × 0,9 + 0,8 × 0,6) = 0,18/0,66 = 3/11 ≈ 0,27. Bien que 90 % des possesseurs utilisent l'Internet, la plupart des internautes de cette ville n'ont pas d'ordinateur.",
+      "difficulty": 2
+    }
+  ]
+}

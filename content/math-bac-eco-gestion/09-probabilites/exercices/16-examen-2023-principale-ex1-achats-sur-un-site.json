@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 1 ⭐⭐⭐ : conditionnement, arbre et loi binomiale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Sur un site de vente en ligne, 40 % des visiteurs ont acheté le produit (Q), 50 % le produit (R), et 20 % des acheteurs de (R) ont aussi acheté (Q). On choisit un visiteur au hasard ; A désigne « il a acheté (Q) » et B « il a acheté (R) ».\nLe gérant affirme : « 20 % des acheteurs de (R) ont pris (Q), donc 20 % des acheteurs de (Q) ont pris (R). » Qu'en est-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : p(B/A) = 0,1/0,5 = 0,20"
+        },
+        {
+          "id": "b",
+          "text": "Faux : p(B/A) = 0,2 × 0,4 = 0,08"
+        },
+        {
+          "id": "c",
+          "text": "Faux : p(B/A) = 0,1/0,4 = 0,25"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : p(B/A) = p(A/B) = 0,20"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(A ∩ B) = p(B) × p(A/B) = 0,5 × 0,2 = 0,1, puis p(B/A) = p(A ∩ B)/p(A) = 0,1/0,4 = 0,25. L'affirmation confond p(A/B) et p(B/A), qui n'ont pas le même dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un site de vente en ligne, 40 % des visiteurs ont acheté le produit (Q), 50 % le produit (R), et 20 % des acheteurs de (R) ont aussi acheté (Q). On choisit un visiteur au hasard ; A désigne « il a acheté (Q) » et B « il a acheté (R) ».\nSur un arbre qui commence par B et B̄, quel poids porte la branche allant de B̄ vers A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,4 − 0,1)/0,5 = 0,6"
+        },
+        {
+          "id": "b",
+          "text": "0,4 − 0,1 = 0,3"
+        },
+        {
+          "id": "c",
+          "text": "1 − 0,2 = 0,8"
+        },
+        {
+          "id": "d",
+          "text": "(0,4 − 0,2)/0,5 = 0,4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La branche porte p(A/B̄) = p(A ∩ B̄)/p(B̄), avec p(A ∩ B̄) = p(A) − p(A ∩ B) = 0,4 − 0,1 = 0,3 (car 0,5 × 0,2 = 0,1) et p(B̄) = 1 − 0,5 = 0,5 : on obtient 0,6. La valeur 0,8 complète l'autre nœud, et 0,3 est une intersection.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un site de vente en ligne, 40 % des visiteurs ont acheté le produit (Q), 50 % le produit (R), et 20 % des acheteurs de (R) ont aussi acheté (Q). On choisit un visiteur au hasard ; A désigne « il a acheté (Q) » et B « il a acheté (R) ».\nOn choisit 5 visiteurs ; X compte ceux qui n'ont acheté aucun des deux produits, et on admet que X suit une loi binomiale.\nQuels sont les paramètres de cette loi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 5 et p = 0,3"
+        },
+        {
+          "id": "b",
+          "text": "n = 5 et p = 0,1"
+        },
+        {
+          "id": "c",
+          "text": "n = 5 et p = 0,8"
+        },
+        {
+          "id": "d",
+          "text": "n = 5 et p = 0,2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(A ∩ B) = 0,5 × 0,2 = 0,1 et p(A ∪ B) = 0,4 + 0,5 − 0,1 = 0,8 ; « aucun des deux » a donc la probabilité p = 1 − 0,8 = 0,2, pour n = 5 visiteurs. Le produit 0,6 × 0,5 = 0,3 supposerait les achats indépendants ; 0,1 est la probabilité des deux achats.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un site de vente en ligne, 40 % des visiteurs ont acheté le produit (Q), 50 % le produit (R), et 20 % des acheteurs de (R) ont aussi acheté (Q). On choisit un visiteur au hasard ; A désigne « il a acheté (Q) » et B « il a acheté (R) ».\nOn choisit 5 visiteurs ; X compte ceux qui n'ont acheté aucun des deux produits, et on admet que X suit une loi binomiale.\nCalculer p(X = 2). Donner sa valeur décimale exacte.",
+      "answerKey": {
+        "value": 0.2048,
+        "tolerance": 1e-05
+      },
+      "explanation": "La probabilité qu'un visiteur n'achète rien vaut 1 − (0,4 + 0,5 − 0,1) = 0,2, et n = 5. Alors p(X = 2) = C(5 ; 2) × 0,2² × 0,8³ = 10 × 0,04 × 0,512 = 0,2048.",
+      "difficulty": 3
+    }
+  ]
+}
