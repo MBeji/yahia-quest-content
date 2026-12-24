@@ -192,7 +192,7 @@ Tableau « توزيع الكفايات والأهداف المميّزة على 
   Contenus : صيغة الماضي من النّاقص ؛ صيغة المضارع المرفوع من النّاقص ؛ صيغة المضارع المنصوب من
   النّاقص ؛ صيغة المضارع المجزوم من النّاقص ؛ الأسماء المقصورة النّكرة.
 - **المشروع** : إنتاج قصص انطلاقا من حكايات شعبيّة.
-- **الإدماج — السّند** : نصّ **« الحلم يتحقّق »**.
+- **الإدماج — السّند** : نصّ **« الحلم يتحقّق »** (le manuel imprime « حُلْمٌ يَتَحَقَّقُ », `101612` p.228).
 
 ### الوحدة الثّالثة (p.42–43)
 
@@ -1131,16 +1131,20 @@ coquilles). p.124 est l'intercalaire « الإنتاج الكتابيّ ».
 
 ### Ce que la lecture au corps établit — et que le décodage ne pouvait pas voir
 
-1. **Les règles sont presque toujours des encadrés À TROUS** (L01–L03, L08–L09, L12, L16–L18,
-   L22–L24, L27) : le manuel n'imprime pas les mots-clés (« مضاف إليه », « مفعول به », « الفتحة »,
-   « حذف النّون »…) ; l'élève les complète. Les seules règles imprimées en clair sont celles de L06
-   (le النّاقص), L13 (la condition de l'antéposition : « اسم الناسخ نكرةً ؛ خبره جارًّا ومجرورًا، أو
-   ظرفًا مضافًا ومضافًا إليه »), L25 (tableau des الأسماء الخمسة et bilan), L26, L30–31 (le مزيد). Les
+1. **Les règles sont presque toujours des encadrés À TROUS** (L01–L05, L08–L09, L12, L14–L18,
+   L22–L24, L27, L29 et le 1ᵉʳ encadré de L31, p.121 — sa version complète est p.122 ; liste
+   complétée le 2026-12-24) : le manuel n'imprime pas les mots-clés (« مضاف إليه », « مفعول به », « الفتحة »,
+   « حذف النّون »…) ; l'élève les complète. Les règles imprimées en clair sont celles de L06
+   (le النّاقص), les tableaux de conjugaison de L07–L10, L19 (p.75), L20 (p.79) et L21 (p.82),
+   L28 (encadré p.107, schéma p.108), le schéma des الموصولات de L29 (p.113), L25 (tableau des الأسماء الخمسة et bilan), L26, L30–31 (le مزيد). L13
+   est mixte : la condition de l'antéposition y est imprimée (« نكرةً », « جارًّا ومجرورًا، أو ظرفًا
+   مضافًا ومضافًا إليه »), mais les deux sujets (اسم النّاسخ / خبر النّاسخ) sont des trous. Les
    termes des cours viennent donc du manuel là où il les imprime, sinon du guide `501603` (même
    édition, §2 sexies).
 2. 🔴 **Correction au §5 bis C** : « **أقوى الحركتين** … **0** » y était donné pour un terme
    absent du CNP. La règle de la **همزة المتوسّطة** (L21, p.81–84) est bel et bien celle de la
-   **« الحركة الأقوى »** (كسرة > ضمّة > فتحة > سكون), support ي nommé **« النّبرة »**. Le décodage
+   **« الحركة الأقوى »** (imprimée p.82 : « الكسرة > الضّمّة > الفتحة » ; le **سكون n'est pas dans le classement**, il
+   n'apparaît que dans le tableau, comme contexte de l'ألف — relu le 2026-12-24), support ي nommé **« النّبرة »**. Le décodage
    rendait 0 parce que le manuel l'écrit autrement que la graphie cherchée. Seule la **متطرّفة**
    (L16) se règle « cas par cas » par ce qui précède (« حركة طويلة أو حرف ساكن » → السّطر).
 3. **Le manuel emploie son propre métalangage** : « ناسخ حرفيّ / فعليّ », « اسم الناسخ / خبر
@@ -1151,7 +1155,7 @@ coquilles). p.124 est l'intercalaire « الإنتاج الكتابيّ ».
    pour les pronoms, « الاسم المنقوص », « المبنيّ للمجهول ».
 4. **Des bornes plus étroites que les titres** : le مضاف est rendu معرفة par ضمير / «ال» / علم
    (l'اسم الإشارة du guide n'y est pas) ; au جزم du مضاعف, **seule** la forme sans فكّ (لَمْ يَمُدَّ,
-   مُدَّ) ; outils de نصب **أنْ، لنْ، كيْ، حتّى** (+ لِـ en L08), de جزم **لمْ** (+ لا النّاهية en
+   مُدَّ) ; outils de نصب **أنْ، لنْ، كيْ، حتّى** (+ لِـ, déjà dans les textes de L04 p.14, puis en L08), de جزم **لمْ** (+ لا النّاهية en
    L09) ; **aucun paradigme du مزيد** au النّاقص (titres « مجرّدا ومزيدا ») ; **aucune règle du
    تمييز العدد** (L28) ; la règle du مزيد (L30–31) ne vaut que pour 8 schèmes réguliers.
 5. **La leçon 26** (الواو والياء في الجمع المذكّر السّالم المضاف, p.100–102) est une leçon
@@ -1159,9 +1163,14 @@ coquilles). p.124 est l'intercalaire « الإنتاج الكتابيّ ».
    مدرستنا ; السّائقين → سائقي الحافلات), sans ألف فارقة nommée, sans ياء المتكلّم.
 6. **Coquilles du manuel relevées** (aucune reprise dans le contenu) : « إذا أُضِيفُ » (p.4),
    « كأنّكما جريحين » (p.14), « كالاً » sans شدّة (p.67), رضي classé يائيّ (p.27),
-   « صِفْ أَبَ الولد » (p.99), « أسماءٌ مشتقّةٌ » (p.116), items مَن/ما **شرطيّة / استفهاميّة**
-   donnés pour موصولة (p.114), consigne « متطرّفة » dans la leçon متوسّطة (p.81), « هَيْئَة »
-   soulignée contre la règle du tableau (p.81), et des tableaux de réponses mal dimensionnés.
+   « صِفْ أَبَ الولد » (p.99), items مَن/ما **شرطيّة / استفهاميّة**
+   donnés pour موصولة (p.114), consigne « متطرّفة » dans la leçon متوسّطة (p.81 — peut-être le rappel de la leçon précédente,
+   que font presque tous les أستكشف 1), « هَيْئَة »
+   soulignée contre la règle du tableau (p.81), et des tableaux de réponses mal dimensionnés. **Ajout du 2026-12-24** :
+   « نحن ندعو » manque p.27, « هم لن يدنوا » et « هم لن يشروا » p.32 ; « اِبْقَيْنِ » (p.40),
+   « مِنَ ضَجِيجَ » (p.74), « نَجَيَا » pour نَجَوَا (p.77), « الفتيات » déjà pluriel à mettre au duel
+   (p.86), « يُدَافِعَ » (p.117), « أَسْتَكْشَفُ » (p.120) ; numéros d'activité sautés p.72 et p.97.
+   ~~« أسماءٌ مشتقّةٌ » (p.116)~~ avait été listé ici : ce **n'est pas** une coquille (خبر correct).
 
 ### Ce que ça a changé dans `content/arabic-6eme/` (13 chapitres, 468 items)
 
