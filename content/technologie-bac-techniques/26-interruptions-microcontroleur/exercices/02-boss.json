@@ -1,0 +1,144 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : l'alarme sous le scalpel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "15-23",
+    "items": [
+      "Activité 2 (questions 1 à 3)",
+      "Activité 4 (question 2)",
+      "Activité 5 (question 2)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Une alarme a son détecteur sur RB0. Le programme écrit `TRISB = 0x01;` puis `INTCON = 0x88;`, et sa routine se termine par `INTCON.INTF = 0;`. Le détecteur est actionné, mais la sirène reste muette. Quelle correction rend l'alarme active ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire `TRISB = 0x00;` au lieu de `TRISB = 0x01;`"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter l'appel `interrupt();` dans la boucle de `main`"
+        },
+        {
+          "id": "c",
+          "text": "Terminer la routine par `INTCON.RBIF = 0;`"
+        },
+        {
+          "id": "d",
+          "text": "Écrire `INTCON = 0x90;` au lieu de `INTCON = 0x88;`"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0x88 met RBIE à 1 et laisse INTE à 0 : le front sur RB0 lève INTF sans interrompre. Il faut 0x90. RB0 doit rester en entrée, la routine ne s'appelle pas, et RBIF concerne RB4 à RB7.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme écrit `OPTION_REG.INTEDG = 0;` et `INTCON = 0x90;`. La routine ajoute 1 à `n` (nul au départ) puis écrit `INTCON = 0x90;`. Le signal sur RB0 est donné ci-dessous, chaque routine étant finie avant le changement suivant. Quelle est la valeur finale de `n` ?\n<svg viewBox=\"0 0 340 66\"><title>Chronogramme du signal sur RB0 : niveau 0 au départ, puis sept changements de niveau</title><text x=\"8\" y=\"40\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB0</text><polyline points=\"34,55 50,55 50,20 80,20 80,55 120,55 120,20 150,20 150,55 200,55 200,20 235,20 235,55 285,55 285,20 330,20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "INTEDG = 0 : seuls les fronts descendants comptent. Le signal part de 0 et change 7 fois, en alternant montée et descente : il descend au 2e, au 4e et au 6e changement. Donc n = 3. Compter les montées donnerait une de plus, compter tous les changements 7.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "`INTCON = 0x98;` est écrit dans `main`. Un détecteur relié à RB5 change d'état ; rien ne bouge sur RB0 et T0IF vaut 0. On lit INTCON au début de la routine. Quels bits sont à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "GIE"
+        },
+        {
+          "id": "b",
+          "text": "INTE"
+        },
+        {
+          "id": "c",
+          "text": "RBIE"
+        },
+        {
+          "id": "d",
+          "text": "INTF"
+        },
+        {
+          "id": "e",
+          "text": "RBIF"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "INTE et RBIE restent à 1 (valeur 0x98) et le changement sur RB5 lève RBIF. GIE est à 0 pendant la routine, et INTF reste à 0 faute de front sur RB0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le détecteur est sur RB0 et le programme principal contient `Delay_ms(4000);` à chaque tour de boucle. Une impulsion de 0,1 s arrive au milieu de cette attente. Quelle solution la prend en compte à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Autoriser INT et traiter l'intrusion dans `void interrupt()`"
+        },
+        {
+          "id": "b",
+          "text": "Tester `PORTB.B0` par un `if` placé juste après l'attente"
+        },
+        {
+          "id": "c",
+          "text": "Tester `PORTB.B0` par un `if` placé juste avant l'attente"
+        },
+        {
+          "id": "d",
+          "text": "Écrire une fonction `alarme()` appelée après chaque attente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une impulsion de 0,1 s est terminée quand l'attente de 4 s s'achève : un test fait avant ou après l'attente, dans un `if` ou une fonction, la manque. L'interruption réagit au front lui-même, même pendant `Delay_ms`.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la routine, la boucle contient `voyant_flash = !voyant_flash;` puis `Sound_Play(2000, 1000);` (son de 1000 ms). En négligeant la durée des autres instructions, quelle est la fréquence de clignotement du voyant, en Hz ?",
+      "answerKey": {
+        "value": 0.5,
+        "unit": "Hz"
+      },
+      "explanation": "Le voyant change d'état à chaque passage, soit toutes les 1 s : il est allumé 1 s puis éteint 1 s. La période vaut 2 s, la fréquence f = 1 / 2 = 0,5 Hz. Prendre 1 s pour période oublie l'extinction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une alarme à zones (RB4 à RB7) écrit `INTCON = 0x88;` dans `main`, mais sa routine se termine par `INTCON = 0x90;`. On déclenche une zone, on désarme, puis on réarme. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La routine est relancée sans fin dès la première alerte"
+        },
+        {
+          "id": "b",
+          "text": "La première alerte sonne, les suivantes sont ignorées"
+        },
+        {
+          "id": "c",
+          "text": "Aucune alerte ne sonne, pas même la première"
+        },
+        {
+          "id": "d",
+          "text": "Chaque alerte sonne, mais seulement au retour au repos"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La première interruption a bien lieu, car `main` a mis RBIE à 1. En fin de routine, 0x90 efface RBIF mais met RBIE à 0 (et INTE à 1) : les changements suivants sur RB4 à RB7 n'interrompent plus. RBIF étant effacé, la routine n'est pas relancée.",
+      "difficulty": 3
+    }
+  ]
+}

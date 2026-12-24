@@ -1,0 +1,138 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : tracer et dépanner",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "16-23",
+    "items": [
+      "Activité 2 (question 3)",
+      "Activité 5 (questions 2.3 à 2.5)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Les détecteurs sont sur RB4 à RB7, voyants et sirène sur RB1 à RB3. Le programme ne déclenche jamais l'alarme :\n① `void interrupt() { Sound_Play(2000, 1000); INTCON = 0x88; }`\n② `TRISB = 0x0F;`\n③ `INTCON = 0x88;`\n④ `Sound_Init(&PORTB, 3); while (1) { }`\n(② à ④ sont dans `main`.) Quelle ligne est fautive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne ①"
+        },
+        {
+          "id": "b",
+          "text": "La ligne ②"
+        },
+        {
+          "id": "c",
+          "text": "La ligne ③"
+        },
+        {
+          "id": "d",
+          "text": "La ligne ④"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0x0F = 0000 1111 met RB4 à RB7 en sorties : elles ne peuvent pas déclencher RBI. Il faut `TRISB = 0xF0;`. L'autorisation 0x88, la fin de routine et la boucle vide sont correctes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "`TRISB = 0xF1;` et `INTCON = 0x98;`, INTEDG à sa valeur de mise sous tension. La routine ajoute 1 à `n` (nul au départ), inverse le voyant sur RB1 puis écrit `INTCON = 0x98;`. Chaque routine finit avant le changement suivant. Quelle est la valeur finale de `n` ?\n<svg viewBox=\"0 0 340 130\"><title>Chronogrammes des signaux sur RB0 et RB4, tous deux au niveau 0 au départ</title><text x=\"8\" y=\"40\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB0</text><polyline points=\"34,55 60,55 60,20 100,20 100,55 220,55 220,20 250,20 250,55 330,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"105\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB4</text><polyline points=\"34,120 140,120 140,85 180,85 180,120 280,120 280,85 310,85 310,120 330,120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "INTEDG vaut 1 à la mise sous tension : RB0 ne compte que ses 2 fronts montants. RB4 compte chacun de ses 4 changements, montées et descentes. Donc n = 2 + 4 = 6. Compter les quatre changements de RB0 donnerait 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des témoins recopient INTCON et affichent 0000 1001. Aucune ligne du programme n'a remis GIE à 0. Que se passe-t-il à cet instant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La routine traite un front arrivé sur RB0"
+        },
+        {
+          "id": "b",
+          "text": "La routine traite un changement sur RB4 à RB7"
+        },
+        {
+          "id": "c",
+          "text": "Le programme principal tourne sans évènement"
+        },
+        {
+          "id": "d",
+          "text": "Le programme principal tourne, RBI refusée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0000 1001 : RBIE et RBIF à 1, GIE à 0. GIE n'ayant pas été effacé par le programme, c'est le microcontrôleur qui l'a mis à 0 en entrant dans la routine, pour l'indicateur RBIF, donc RB4 à RB7.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "RB0 et RB4 à RB7 sont des entrées, `INTCON = 0x98;` au début de `main`, et la routine est `{ alarme = 1; INTCON.INTF = 0; }`. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Après un front actif sur RB0, le programme principal reprend"
+        },
+        {
+          "id": "b",
+          "text": "Après un changement sur RB5, la routine est relancée sans fin"
+        },
+        {
+          "id": "c",
+          "text": "Un changement sur RB5 reste sans aucun effet"
+        },
+        {
+          "id": "d",
+          "text": "Un changement sur RB5 met INTF à 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Pour RB0, la routine efface bien INTF : le retour a lieu. Un changement sur RB5 lève RBIF, que la routine n'efface pas alors que RBIE vaut 1 : elle est relancée sans fin. Il a donc un effet, et il ne touche pas INTF.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Programme MikroPascal : `INTCON := $90;` et la routine\n`procedure interrupt;\nbegin\n  if PORTB.1 = 1 then n := n + 2 else n := n + 1;\n  INTCON := $90;\nend;`\n`n` vaut 0 au départ. Quatre fronts actifs arrivent sur RB0 ; à ces instants, RB1 (entrée) vaut successivement 1, 0, 1, 1. Quelle est la valeur finale de `n` ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Chaque front lance une routine, car `INTCON := $90` efface INTF. On ajoute 2 quand RB1 vaut 1, sinon 1 : 2 + 1 + 2 + 2 = 7.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'alarme doit sonner pour le détecteur de porte sur RB0 (actif au front descendant) et pour les zones sur RB4 à RB7. Quel début de `main` convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TRISB = 0xF1; OPTION_REG.INTEDG = 0; INTCON = 0x98;"
+        },
+        {
+          "id": "b",
+          "text": "TRISB = 0xF1; OPTION_REG.INTEDG = 1; INTCON = 0x98;"
+        },
+        {
+          "id": "c",
+          "text": "TRISB = 0xF1; OPTION_REG.INTEDG = 0; INTCON = 0x88;"
+        },
+        {
+          "id": "d",
+          "text": "TRISB = 0x1F; OPTION_REG.INTEDG = 0; INTCON = 0x98;"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "RB7 à RB4 et RB0 en entrées donnent 1111 0001 = 0xF1 ; le front descendant demande INTEDG = 0 ; les deux sources demandent 0x98. 0x88 oublie INT, et 0x1F laisse RB5 à RB7 en sorties.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -20,8 +20,8 @@ dessin non reproductible, une donnée `[illisible]` ou une notion hors du manuel
 | 37 moteur asynchrone : constitution, vitesse, couplage | 168-172, 198-199 | 2009-p 1 · 2011-c III · 2011-p II · 2013-c 2 · 2017-c 2 |
 | 38 moteur asynchrone : puissances et caractéristiques | 173-185, 189-190, 199-200 | 2010-c 2-1 · 2010-p I · 2014-c 4 · 2014-p 4-2 · 2018-c III · 2018-p 3.1 |
 | 39 moteur asynchrone : démarrage, protection, choix | 186-197, 201-202 | 2014-p 4-1 · 2015-c 3 · 2018-p 3.2 · 2019-p 4 |
-| 40 moteur à courant continu : bilan et caractéristiques | 206-225 | 2009-c III · 2011-c I.2 · 2012-p 3 · 2013-p 3 · 2015-p 2 · 2016-p 5 |
-| 41 hacheur et variation de vitesse | 226-235 | 2016-c 2-3 · 2017-p 2 · 2018-c VI · 2019-c 3+5 |
+| 40 moteur à courant continu : bilan et caractéristiques | 206-226, 234-235 | 2009-c III · 2011-c I.2 · 2012-p 3 · 2013-p 3 · 2015-p 2 · 2016-p 5 |
+| 41 hacheur et variation de vitesse | 226-233, 235 | 2016-c 2-3 · 2017-p 2 · 2018-c VI · 2019-c 3+5 |
 
 ## Écartées, et pourquoi
 
