@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**125 subjects · 1363 chapters · 8085 exercises · 6 themes · 0 stub(s)**
+**125 subjects · 1363 chapters · 8126 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -48,7 +48,7 @@
 | `french-bac` | Français | — | fr | 7 | 62 | 7 |
 | `english-2eme-sec` | English | — | en | 11 | 22 | 11 |
 | `english-3eme-sec` | English | — | en | 9 | 27 | 9 |
-| `english-bac` | English | — | en | 42 | 153 | 42 |
+| `english-bac` | English | — | en | 42 | 194 | 42 |
 | `philosophie-bac` | الفلسفة | — | ar | 3 | 8 | 3 |
 | `arabic-1ere` | اللغة العربية | 1ere-base | ar | 8 | 40 | 8 |
 | `math-1ere` | الرياضيات | 1ere-base | ar | 9 | 43 | 9 |
