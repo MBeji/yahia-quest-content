@@ -213,7 +213,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
-| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 4/15 (ch.01-04) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 05-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | 33/41 (génie mécanique 25/25 ; génie électrique 8/16, ch. 26-33, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 23 de génie électrique | génie électrique : ch. 34-41 (A.L.I., réseau triphasé, moteurs, hacheur) et leurs missions, en cours |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
