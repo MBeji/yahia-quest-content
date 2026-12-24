@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : les trois tomes se lisent par leurs morceaux (`manuels-decoupes`, 2026-12-24 ; `campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
+| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | écarts de couverture à arbitrer (fiche § 5 bis) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -212,6 +212,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 0/15 | 22 sujets 2009-2019 transcrits · missions à écrire | chapitres et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ✅ 22 sujets 2009-2019 · 50 missions (génie mécanique) | génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
@@ -221,7 +222,6 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences expérimentales | SVT | manuel `225432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir (lecture : `campagne` étape 3, PDF de plus de 10 Mio) |
 | Bac Mathématiques | chimie | manuel `224432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir |
 | Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — trois scans sans couche texte (240 pages), à lire à l'image |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
@@ -261,7 +261,7 @@ place ne sont pas adossés au manuel page par page)
 
 - Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ, l'éveil et les mathématiques de 5ᵉ.
 - 6ᵉ : arabe (lue à 100 %, pas à la profondeur R-5), éducation islamique.
-- 7ᵉ et 8ᵉ : arabe, anglais.
+- 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
 - Bac : anglais (92 %), philosophie des sections scientifiques (75 %).
@@ -319,6 +319,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
 | Fiqh (parcours libre) | `campagnes/fiqh-risala/` |
