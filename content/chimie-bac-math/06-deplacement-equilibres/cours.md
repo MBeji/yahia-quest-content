@@ -143,7 +143,7 @@ Trois expériences ont donné la même réponse : la pression, la concentration 
 Une seule règle suffit-elle, et jusqu'où va-t-elle ?
 
 ::: definition
-**Loi de modération** — Si, dans un système initialement en équilibre chimique, une perturbation fait varier la température (à pression constante, système fermé), la pression (à température constante, système fermé) ou la concentration d'une entité chimique (à température constante), le système subit en réponse la réaction qui tend à modérer cette variation. La température, la pression et les concentrations sont des facteurs d'équilibre.
+**Loi de modération** — Si, dans un système initialement en équilibre chimique, une perturbation fait varier la température (à pression constante, système fermé), la pression (à température constante, système fermé) ou la concentration d'une entité chimique (à température constante, le système est alors ouvert), le système subit en réponse la réaction qui tend à modérer cette variation. La température, la pression et les concentrations sont des facteurs d'équilibre.
 :::
 
 | Perturbation                                   | Réaction qui se produit en réponse       |
@@ -183,7 +183,7 @@ Non. Le refroidissement favorise la réaction directe, exothermique, tandis que 
 :::
 
 ::: retenir
-Pour un seul facteur perturbé (P ou T d'un système fermé, une concentration), le système fermé en équilibre répond par la réaction qui modère la variation ; ni dilution, ni catalyseur, ni deux facteurs à la fois.
+Pour un seul facteur perturbé (P ou T d'un système fermé, une concentration), le système en équilibre répond par la réaction qui modère la variation ; ni dilution, ni catalyseur, ni deux facteurs à la fois.
 :::
 
 ## 📐 Les conditions d'évolution : Π et K quand la loi se tait
@@ -263,7 +263,7 @@ Cas limite : pour une solution, dont le volume reste pratiquement inchangé, jus
 :::
 
 ::: verifie À toi : lire une constante
-Pour un équilibre X(g) ⇄ 2 Y(g), la constante vaut K = 5,0·10⁻² à 600 K et K = 2,0·10⁻² à 700 K (valeurs d'illustration). La réaction directe est-elle exothermique ou endothermique ?
+Pour un équilibre 2 X(g) ⇄ Y(g), la constante vaut K = 5,0·10⁻² à 600 K et K = 2,0·10⁻² à 700 K (valeurs d'illustration). La réaction directe est-elle exothermique ou endothermique ?
 
 ---
 
