@@ -1,0 +1,182 @@
+{
+  "title": "🏛️ Bac 2011 principale · Exercice 2 ⭐⭐⭐ : Du LT8 au lymphocyte cytotoxique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Des cellules d'un sujet sont infectées par un antigène X. Remets dans l'ordre ce qui fait d'un LT8 au repos un lymphocyte cytotoxique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le LT8 se multiplie et donne un clone"
+        },
+        {
+          "id": "b",
+          "text": "Le TCR du LT8 reconnaît le peptide de X porté par une molécule HLA I"
+        },
+        {
+          "id": "c",
+          "text": "Des cellules du clone acquièrent leur équipement de cellules tueuses"
+        },
+        {
+          "id": "d",
+          "text": "L'interleukine 2 des LT4 activés se fixe sur ces récepteurs"
+        },
+        {
+          "id": "e",
+          "text": "Le LT8 activé porte des récepteurs à l'interleukine 2"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La reconnaissance sélectionne et active le LT8, qui exprime alors des récepteurs à l'IL2. L'IL2 des LT4 le fait proliférer, puis une partie du clone se différencie en LT cytotoxiques.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un LT8 dont le TCR correspond à l'antigène X se différencie en lymphocyte cytotoxique (LTc). Que garde-t-il et qu'acquiert-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il change de TCR pour s'adapter à X et acquiert des vésicules à perforine",
+          "misconceptionTag": "bio.immun.recepteur-faconne-par-antigene"
+        },
+        {
+          "id": "b",
+          "text": "Il garde son TCR spécifique de X et acquiert des vésicules à perforine"
+        },
+        {
+          "id": "c",
+          "text": "Il garde son TCR spécifique de X et acquiert la sécrétion d'anticorps",
+          "misconceptionTag": "bio.immun.lignee-effectrice-croisee"
+        },
+        {
+          "id": "d",
+          "text": "Il change de TCR pour s'adapter à X et acquiert la sécrétion d'anticorps"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La différenciation change l'équipement et le rôle de la cellule, pas sa spécificité : le LTc reconnaît le même complexe que le LT8 de départ, et possède désormais les vésicules qui lui permettent de détruire la cible.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un LT cytotoxique détruit une cellule infectée par l'antigène X. Associe chaque élément à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "TCR du LTc"
+        },
+        {
+          "id": "l2",
+          "text": "Ions calcium"
+        },
+        {
+          "id": "l3",
+          "text": "Perforine"
+        },
+        {
+          "id": "l4",
+          "text": "Enzymes protéolytiques"
+        },
+        {
+          "id": "r1",
+          "text": "Permettent à la protéine libérée de se polymériser"
+        },
+        {
+          "id": "r2",
+          "text": "Dégradent des protéines de la cellule visée"
+        },
+        {
+          "id": "r3",
+          "text": "Reconnaît la cellule à détruire"
+        },
+        {
+          "id": "r4",
+          "text": "Forme des canaux dans la membrane de la cible"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le LTc reconnaît le complexe HLA I + peptide, puis libère par exocytose perforine et enzymes. En présence de calcium, la perforine se polymérise en canaux par lesquels l'eau entre ; les enzymes agissent sur la cible, qui éclate.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un LTc provient d'un LT8 qui a reconnu une cellule infectée par l'antigène X. Il rencontre une cellule saine du même sujet. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il la détruit : elle porte les mêmes molécules HLA I que la cellule infectée"
+        },
+        {
+          "id": "b",
+          "text": "Il la détruit : un LTc libère sa perforine au contact de toute cellule"
+        },
+        {
+          "id": "c",
+          "text": "Il la laisse intacte : les cellules du soi ne portent pas de molécules HLA I"
+        },
+        {
+          "id": "d",
+          "text": "Il la laisse intacte : elle ne porte pas le complexe HLA I + peptide de X"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le TCR reconnaît ensemble la molécule HLA I du soi et le peptide étranger. La cellule saine porte bien des HLA I, mais avec des peptides du soi : le LTc ne s'active pas contre elle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un LTc spécifique d'une cellule infectée est traité par une substance qui bloque l'exocytose (expérience d'illustration). Qu'attend-on quand on le met avec cette cellule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne se fixe plus sur la cellule, qui n'est pas détruite",
+          "misconceptionTag": "bio.immun.perforine-mecanisme-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Il se fixe sur la cellule, qui est détruite comme d'habitude"
+        },
+        {
+          "id": "c",
+          "text": "Il se fixe sur la cellule, mais elle n'est pas détruite"
+        },
+        {
+          "id": "d",
+          "text": "Il ne se fixe plus sur la cellule, mais elle est détruite à distance"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fixation dépend du TCR, présent sur la membrane : elle a lieu. La lyse exige que la perforine et les enzymes, contenues dans des vésicules, soient déversées par exocytose ; bloquée, la cible reste intacte.",
+      "difficulty": 3
+    }
+  ]
+}

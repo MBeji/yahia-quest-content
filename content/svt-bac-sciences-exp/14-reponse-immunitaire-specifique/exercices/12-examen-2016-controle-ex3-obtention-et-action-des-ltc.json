@@ -1,0 +1,136 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 3 ⭐⭐⭐ : Obtenir des cellules tueuses et tester leur action",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Des cellules de la rate d'une souris de race A sont cultivées avec un microbe M1. Culture 1 (macrophages + L1) : IL1 et IL2 présentes, pas de LT cytotoxiques. Culture 2 (macrophages + L2) : IL1 seule, pas de LTc. Culture 3 (L1 + L2) : ni IL1, ni IL2, ni LTc. Culture 4 (macrophages + L1 + L2) : IL1, IL2 et LTc. L1 et L2 sont des lymphocytes. Quelle cellule est à l'origine de l'IL1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lymphocyte L1 : l'IL1 est bien présente dans chacune des cultures qui contiennent L1"
+        },
+        {
+          "id": "b",
+          "text": "Le macrophage : l'IL1 manque seulement dans la culture qui n'en contient pas"
+        },
+        {
+          "id": "c",
+          "text": "Le lymphocyte L2 : l'IL1 est présente dans la culture 2, qui contient L2",
+          "misconceptionTag": "bio.immun.interleukines-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Les LT cytotoxiques : l'IL1 est présente dans la culture qui en obtient"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'IL1 est présente en 1, 2 et 4, les trois cultures avec macrophages, et absente en 3, qui n'en a pas. Elle est libérée par le macrophage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des cellules de la rate d'une souris de race A sont cultivées avec un microbe M1. Culture 1 (macrophages + L1) : IL1 et IL2 présentes, pas de LT cytotoxiques. Culture 2 (macrophages + L2) : IL1 seule, pas de LTc. Culture 3 (L1 + L2) : ni IL1, ni IL2, ni LTc. Culture 4 (macrophages + L1 + L2) : IL1, IL2 et LTc. L1 et L2 sont des lymphocytes. Comment identifier les lymphocytes L1 et L2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L1 est un LT8, source de l'IL2 ; L2 est un LT4, précurseur des LTc",
+          "misconceptionTag": "bio.immun.lignee-effectrice-croisee"
+        },
+        {
+          "id": "b",
+          "text": "L1 est un LB, source de l'IL2 ; L2 est un LT8, précurseur des LTc"
+        },
+        {
+          "id": "c",
+          "text": "L1 est un LT4, source de l'IL2 ; L2 est un LT8, précurseur des LTc"
+        },
+        {
+          "id": "d",
+          "text": "L1 est un LT4, source de l'IL2 ; L2 est un LB, précurseur des LTc"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'IL2 apparaît avec L1 et jamais avec L2 seul : L1 est un LT4. Les LTc exigent en plus L2, qui ne sécrète pas d'IL2 : c'est le LT8, dont dérivent les LTc.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des cellules de souris infectées incorporent du chrome radioactif (51Cr), qui se lie à leurs protéines ; le chrome resté libre est éliminé par lavage. On ajoute ensuite des LTc d'une souris de race A, obtenus contre le microbe M1. Que signale la réapparition de 51Cr libre dans le liquide après quelques heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La multiplication du microbe dans les cellules, où il fabrique du 51Cr puis le rejette dans le liquide"
+        },
+        {
+          "id": "b",
+          "text": "La sécrétion de 51Cr par les LTc, qui l'ont apporté dans leurs vésicules"
+        },
+        {
+          "id": "c",
+          "text": "La sortie normale du 51Cr libre à travers la membrane de cellules intactes"
+        },
+        {
+          "id": "d",
+          "text": "La lyse de cellules : leurs protéines marquées sont sorties par la membrane rompue"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Après lavage, tout le chrome est à l'intérieur des cellules, lié aux protéines. Il ne se retrouve dans le liquide que si la membrane est rompue : sa présence mesure la cytolyse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des cellules de la rate d'une souris de race A sont cultivées avec un microbe M1. Culture 1 (macrophages + L1) : IL1 et IL2 présentes, pas de LT cytotoxiques. Culture 2 (macrophages + L2) : IL1 seule, pas de LTc. Culture 3 (L1 + L2) : ni IL1, ni IL2, ni LTc. Culture 4 (macrophages + L1 + L2) : IL1, IL2 et LTc. L1 et L2 sont des lymphocytes. Pourquoi la culture 3 ne donne-t-elle aucun LT cytotoxique, alors qu'elle contient L1, L2 et le microbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans macrophages, les lymphocytes L1 et L2 ne peuvent pas acquérir de récepteur",
+          "misconceptionTag": "bio.immun.recepteur-faconne-par-antigene"
+        },
+        {
+          "id": "b",
+          "text": "Sans macrophages, le microbe est aussitôt détruit par les lymphocytes présents"
+        },
+        {
+          "id": "c",
+          "text": "Sans macrophages, l'antigène n'est pas présenté et les lymphocytes ne sont pas activés"
+        },
+        {
+          "id": "d",
+          "text": "Sans macrophages, L2 ne peut pas se changer en une cellule qui sécrète des anticorps contre le microbe",
+          "misconceptionTag": "bio.immun.lignee-effectrice-croisee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le macrophage découpe le microbe, présente ses peptides sur ses molécules HLA et libère l'IL1. Sans lui, pas d'activation des LT4, donc pas d'IL2 ni de différenciation des LT8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des cellules de souris infectées incorporent du chrome radioactif (51Cr), qui se lie à leurs protéines ; le chrome resté libre est éliminé par lavage. On ajoute ensuite des LTc d'une souris de race A, obtenus contre le microbe M1. Résultats après ajout des LTc : cellules de race A infectées par M1, 51Cr libre présent ; cellules de race A infectées par M2, absent ; cellules de race B infectées par M1, absent. <svg viewBox=\"0 0 340 124\"><title>Trois boîtes de culture après quelques heures de contact avec des lymphocytes</title><text x=\"58\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">A + M1</text><path d=\"M10 24 L10 96 L106 96 L106 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"42\" width=\"92\" height=\"52\" rx=\"0\" fill=\"#e0f2fe\" stroke=\"#e0f2fe\" stroke-width=\"1.2\"/><path d=\"M18 84 q6 -10 12 -4 q8 -8 12 4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 84 q6 -10 12 -4 q8 -8 12 4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 84 q6 -10 12 -4 q8 -8 12 4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"52\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"38\" cy=\"62\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"52\" cy=\"50\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"66\" cy=\"66\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"80\" cy=\"54\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"92\" cy=\"62\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"46\" cy=\"72\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"72\" cy=\"48\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">A + M2</text><path d=\"M122 24 L122 96 L218 96 L218 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"42\" width=\"92\" height=\"52\" rx=\"0\" fill=\"#e0f2fe\" stroke=\"#e0f2fe\" stroke-width=\"1.2\"/><circle cx=\"142\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"139\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"146\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"170\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"167\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"174\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"198\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"195\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"202\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"282\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">B + M1</text><path d=\"M234 24 L234 96 L330 96 L330 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"236\" y=\"42\" width=\"92\" height=\"52\" rx=\"0\" fill=\"#e0f2fe\" stroke=\"#e0f2fe\" stroke-width=\"1.2\"/><circle cx=\"254\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"251\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"258\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"282\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"279\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"286\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"310\" cy=\"82\" r=\"11\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"307\" cy=\"80\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"314\" cy=\"84\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"96\" cy=\"113\" r=\"2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"104\" y=\"117\" text-anchor=\"start\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">chrome 51</text></svg>Quelle condition d'action des LTc ces trois résultats dégagent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cible doit seulement porter le peptide de M1, quelle que soit sa race",
+          "misconceptionTag": "bio.immun.tcr-antigene-libre"
+        },
+        {
+          "id": "b",
+          "text": "La cible doit porter à la fois les HLA du soi et le peptide de M1"
+        },
+        {
+          "id": "c",
+          "text": "La cible doit seulement porter les HLA de race A, quel que soit le microbe",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "La cible doit porter des HLA étrangères et le peptide d'un microbe quelconque"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Changer le microbe (M2) ou la race (B) supprime la lyse. Le LTc fait une double reconnaissance : molécule HLA I du soi et peptide antigénique portés ensemble par la cible.",
+      "difficulty": 3
+    }
+  ]
+}
