@@ -243,7 +243,7 @@ On stimule le nerf et on enregistre à la plaque (R1) et plus loin (R3). Une sti
 <text x="286" y="184" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">appareil</text>
 <text x="286" y="196" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sous-neural</text>
 <line x1="252" y1="184" x2="214" y2="180" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
-<text x="52" y="208" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">mitochondrie</text>
+<text x="62" y="208" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">mitochondrie</text>
 <text x="170" y="208" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">fibre musculaire</text>
 </svg>
 :::
@@ -251,12 +251,12 @@ On stimule le nerf et on enregistre à la plaque (R1) et plus loin (R3). Une sti
 Les points verts figurent l'acétylcholine, stockée dans les vésicules puis libérée dans la fente.
 
 ::: figure S1 ne donne qu'une petite onde à la plaque ; S2 donne un potentiel d'action jusqu'en R3 (allures)
-<svg viewBox="0 0 320 192">
+<svg viewBox="50 0 270 192">
 <title>Enregistrements en R1 et R3 après deux stimulations du nerf</title>
 <text x="175" y="14" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">R1 (sur la plaque)</text>
 <text x="262" y="14" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">R3 (loin)</text>
-<text x="16" y="62" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">S1</text>
-<text x="16" y="142" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">S2</text>
+<text x="66" y="51" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">S1</text>
+<text x="66" y="131" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">S2</text>
 <line x1="130" y1="20" x2="130" y2="82" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="130" y1="82" x2="210" y2="82" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="130" y1="48" x2="210" y2="48" stroke="#475569" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
@@ -276,7 +276,8 @@ Les points verts figurent l'acétylcholine, stockée dans les vésicules puis li
 <text x="124" y="51" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">seuil</text>
 <text x="124" y="131" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">seuil</text>
 <text x="170" y="184" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">temps (ms)</text>
-<text x="46" y="84" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">potentiel (mV)</text>
+<text x="84" y="70" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">potentiel</text>
+<text x="84" y="82" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">(mV)</text>
 </svg>
 :::
 
@@ -317,8 +318,16 @@ Quelle est la suite des événements entre le message nerveux et le PAm ?
 **Acétylcholinestérase** — enzyme de la fente synaptique qui hydrolyse l'acétylcholine ; la choline libérée est recaptée par la terminaison et resservira à fabriquer de l'acétylcholine.
 :::
 
-Les étapes sont les suivantes :
-arrivée du PA nerveux → entrée de Ca²⁺ dans la terminaison → exocytose d'acétylcholine → fixation sur des récepteurs de la fibre → entrée de Na⁺ par des canaux chimiodépendants → PPM puis, au seuil, PAm → hydrolyse de l'acétylcholine.
+Suis ces étapes sur la figure de la plaque motrice (notion précédente) :
+
+1. arrivée du PA nerveux à la terminaison ;
+2. entrée de Ca²⁺ dans la terminaison ;
+3. exocytose d'acétylcholine ;
+4. fixation sur des récepteurs de la fibre ;
+5. entrée de Na⁺ par des canaux chimiodépendants ;
+6. PPM puis, au seuil, PAm ;
+7. hydrolyse de l'acétylcholine.
+
 L'**ésérine** inhibe l'hydrolyse de l'acétylcholine. La **bungarotoxine**, de structure proche de l'acétylcholine, se fixe sur la membrane postsynaptique et paralyse la fibre.
 
 ::: exemple Exploiter des dépôts d'acétylcholine (repos −80 mV)
@@ -386,6 +395,8 @@ Le PAm tombe pendant la latence : le signal électrique précède la réponse m�
 L'activité dégage aussi de la chaleur, mesurée avec des aiguilles thermoélectriques : l'une dans le muscle contracté, l'autre dans un muscle au repos. Une **chaleur initiale** apparaît pendant la secousse ; une **chaleur retardée** se dégage lentement, pendant des minutes.
 
 ::: exemple Relier chaleur et origine
+
+Après une secousse isolée, l'enregistrement montre un pic pendant la secousse, puis un dégagement faible qui dure environ 2 minutes.
 
 1. Analyser : une bouffée brève pendant la secousse, puis une large bosse basse bien après.
 2. Interpréter la première : elle accompagne l'hydrolyse de l'ATP et les réactions rapides qui le reforment, qui ont lieu pendant la contraction.
@@ -504,14 +515,14 @@ Au repos, les sites d'attachement de l'actine sont masqués et l'ATP est fixé s
 <title>Trois états du cycle actine-myosine</title>
 <rect x="8" y="22" width="100" height="104" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
 <text x="58" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">1. repos</text>
-<line x1="16" y1="46" x2="100" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="48" y1="46" x2="100" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
 <rect x="16" y="100" width="84" height="10" rx="3" fill="#b91c1c" stroke="#0f172a" stroke-width="0.8"/>
 <line x1="52" y1="100" x2="64" y2="72" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
 <ellipse cx="66" cy="69" rx="8" ry="6" fill="#b91c1c" stroke="#0f172a" stroke-width="1"/>
 <text x="44" y="70" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ATP</text>
 <rect x="120" y="22" width="100" height="104" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
 <text x="170" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">2. attachement</text>
-<line x1="128" y1="46" x2="212" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="160" y1="46" x2="212" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
 <rect x="128" y="100" width="84" height="10" rx="3" fill="#b91c1c" stroke="#0f172a" stroke-width="0.8"/>
 <circle cx="178" cy="39" r="4" fill="#16a34a" stroke="#0f172a" stroke-width="0.8"/>
 <line x1="164" y1="100" x2="178" y2="56" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
@@ -519,11 +530,11 @@ Au repos, les sites d'attachement de l'actine sont masqués et l'ATP est fixé s
 <text x="146" y="72" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ADP + P</text>
 <rect x="232" y="22" width="100" height="104" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
 <text x="282" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">3. pivotement</text>
-<line x1="240" y1="46" x2="324" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="242" y1="46" x2="294" y2="46" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
 <rect x="240" y="100" width="84" height="10" rx="3" fill="#b91c1c" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="290" cy="39" r="4" fill="#16a34a" stroke="#0f172a" stroke-width="0.8"/>
-<line x1="290" y1="100" x2="270" y2="56" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="269" cy="53" rx="8" ry="6" fill="#b91c1c" stroke="#0f172a" stroke-width="1"/>
+<circle cx="260" cy="39" r="4" fill="#16a34a" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="276" y1="100" x2="263" y2="56" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="262" cy="53" rx="8" ry="6" fill="#b91c1c" stroke="#0f172a" stroke-width="1"/>
 <line x1="314" y1="62" x2="288" y2="62" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <path d="M293 58 L287 62 L293 66" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="12" y1="146" x2="30" y2="146" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
@@ -535,7 +546,7 @@ Au repos, les sites d'attachement de l'actine sont masqués et l'ATP est fixé s
 </svg>
 :::
 
-Dans le schéma, l'attachement n'est possible que lorsque le Ca²⁺ a démasqué le site.
+Dans le schéma, l'attachement n'est possible que lorsque le Ca²⁺ a démasqué le site. En pivotant, la tête reste fixée au même site et entraîne l'actine (flèche).
 
 ::: exemple Exploiter l'expérience des myofibrilles
 
@@ -611,19 +622,19 @@ Voies plus **lentes** : la **glycolyse** transforme le glucose~P, issu du glycog
 <polygon points="240.0,154.0 235.1,159.0 233.0,153.3" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
 <line x1="212" y1="180" x2="240" y2="194" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <polygon points="240.0,194.0 233.0,193.9 235.7,188.5" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
-<line x1="160" y1="156" x2="164" y2="124" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<polygon points="164.0,124.0 166.2,130.6 160.2,129.9" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
+<line x1="111" y1="168" x2="130" y2="124" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="130.0,124.0 130.3,131.0 124.7,128.6" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
 <line x1="248" y1="140" x2="214" y2="124" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <polygon points="214.0,124.0 221.0,123.9 218.4,129.4" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
 <text x="142" y="60" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">rapide</text>
 <text x="198" y="60" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">rapide</text>
-<text x="196" y="144" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">glycolyse</text>
+<text x="88" y="144" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">glycolyse</text>
 <text x="286" y="132" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">avec O₂</text>
 <text x="286" y="222" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">O₂ insuffisant</text>
 </svg>
 :::
 
-Le schéma montre que toutes les flèches aboutissent à l'ATP, même celles qui partent de réserves différentes.
+Sur le schéma, quatre flèches arrivent à l'ATP : phosphocréatine, ADP + ADP, glycolyse et respiration. Aucune ne part de l'acide lactique : la voie de la fermentation ne fournit que l'ATP de la glycolyse.
 
 ::: exemple Exploiter trois muscles de grenouille stimulés intensément
 
