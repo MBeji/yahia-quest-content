@@ -7,31 +7,6 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Deux test-cross avec des F1 + +//vg bw de drosophile donnent : avec des F1 mâles, 495 sauvages et 508 [vg bw] ; avec des F1 femelles, 712 sauvages, 298 [+ bw], 300 [vg +] et 669 [vg bw]. Comment expliquer l'écart ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Les gènes sont liés chez le mâle et indépendants chez la femelle",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
-        },
-        {
-          "id": "b",
-          "text": "La liaison est absolue chez le mâle et partielle chez la femelle"
-        },
-        {
-          "id": "c",
-          "text": "Le mâle porte les deux gènes sur ses chromosomes sexuels"
-        },
-        {
-          "id": "d",
-          "text": "La femelle subit une mutation au cours de la méiose"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Deux classes seulement avec le mâle : il n'y a pas de crossing-over, la liaison est absolue. Quatre classes inégales avec la femelle : le crossing-over produit des recombinés, mais moins fréquents que les parentaux. La localisation des gènes ne change pas d'un sexe à l'autre ; des recombinés réguliers ne sont pas des mutations.",
-      "difficulty": 2
-    },
-    {
       "type": "numeric",
       "prompt": "Des F1 + +//vg bw femelles de drosophile, test-crossées, donnent 712 sauvages, 298 [+ bw], 300 [vg +] et 669 [vg bw]. Calcule le pourcentage de recombinaison entre vg et bw, arrondi au dixième.",
       "answerKey": {
@@ -43,7 +18,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La carte de référence place vg à 67,0 et bw à 104,5 sur le chromosome II, alors que le test-cross mesure environ 30 % de recombinaison entre eux. Quelle explication rend compte de cet écart ?",
+      "prompt": "La carte de référence place vg à 67,0 et bw à 104,5 sur le chromosome II, alors que le test-cross mesure une recombinaison nettement plus faible que 37,5 %. Quelle explication rend compte de cet écart ?",
       "options": [
         {
           "id": "a",
@@ -65,7 +40,34 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La distance de la carte, 37,5 cM, dépasse 30 % car entre deux gènes éloignés deux échanges peuvent se compenser et redonner une chromatide parentale : ils échappent au comptage. Le testeur double récessif ne peut rien modifier, des gènes indépendants donneraient 50 %, et la carte s'exprime en centimorgans.",
+      "explanation": "La distance de la carte, 37,5 cM, dépasse la valeur mesurée car entre deux gènes éloignés deux échanges peuvent se compenser et redonner une chromatide parentale : ils échappent au comptage. Le testeur double récessif ne peut rien modifier, des gènes indépendants donneraient 50 %, et la carte s'exprime en centimorgans.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez une plante, on réalise deux test-cross pour situer trois gènes A, B et C (données d'illustration). Quelle localisation chromosomique rend compte des deux tableaux ?\n<svg viewBox=\"0 0 340 170\"><title>Effectifs de deux test-cross : A//a B//b puis A//a C//c</title><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Test-cross de A//a B//b</text><rect x=\"10\" y=\"26\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"10\" y=\"50\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"50\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[AB]</text><text x=\"50\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">231</text><rect x=\"90\" y=\"26\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"90\" y=\"50\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"130\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[ab]</text><text x=\"130\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">229</text><rect x=\"170\" y=\"26\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"170\" y=\"50\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"210\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[Ab]</text><text x=\"210\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">20</text><rect x=\"250\" y=\"26\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"250\" y=\"50\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"290\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[aB]</text><text x=\"290\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">20</text><text x=\"170\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Test-cross de A//a C//c</text><rect x=\"10\" y=\"112\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"10\" y=\"136\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"50\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[AC]</text><text x=\"50\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">127</text><rect x=\"90\" y=\"112\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"90\" y=\"136\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"130\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[ac]</text><text x=\"130\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">126</text><rect x=\"170\" y=\"112\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"170\" y=\"136\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"210\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[Ac]</text><text x=\"210\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">123</text><rect x=\"250\" y=\"112\" width=\"80\" height=\"24\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"250\" y=\"136\" width=\"80\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"290\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">[aC]</text><text x=\"290\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">124</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B à 4 cM sur une même paire, C sur une autre paire",
+          "misconceptionTag": "bio.brassage.recombinaison-une-seule-classe"
+        },
+        {
+          "id": "b",
+          "text": "A et C à 25 cM sur une même paire, B sur une autre paire",
+          "misconceptionTag": "bio.brassage.independants-traites-en-lies"
+        },
+        {
+          "id": "c",
+          "text": "Trois paires différentes portent chacune l'un des trois gènes",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        },
+        {
+          "id": "d",
+          "text": "A et B à 8 cM sur une même paire, C sur une autre paire"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Premier tableau : deux classes majoritaires et deux minoritaires, A et B sont liés, avec (20 + 20)/500 = 8 % de recombinaison, soit 8 cM ; 4 cM ne compterait qu'une classe. Second tableau : quatre classes voisines de 25 %, C se répartit indépendamment de A. C n'est donc pas sur la paire qui porte A et B.",
       "difficulty": 3
     },
     {
@@ -113,8 +115,8 @@
         },
         {
           "id": "d",
-          "text": "A//a B//b indépendants et 88 %",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+          "text": "AB//ab et 6 %",
+          "misconceptionTag": "bio.brassage.phase-des-alleles"
         }
       ],
       "correctOption": "b",

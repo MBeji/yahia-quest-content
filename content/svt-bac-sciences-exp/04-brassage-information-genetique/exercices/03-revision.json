@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "Un échange entre homologues, entre A et B"
+          "text": "Un échange entre deux chromosomes de paires différentes"
         },
         {
           "id": "c",
@@ -24,10 +24,10 @@
         },
         {
           "id": "d",
-          "text": "Un échange entre deux chromosomes de paires différentes"
+          "text": "Un échange entre homologues, entre A et B"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Il faut que les deux chromatides qui échangent portent des allèles différents, donc appartiennent aux deux homologues, et que la coupure tombe entre les loci. Des chromatides sœurs sont identiques, un échange au-delà de B laisse A avec B, et des chromosomes non homologues ne s'apparient pas.",
       "difficulty": 1
     },
@@ -57,16 +57,15 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une seule cellule d'un individu AB//ab fait un crossing-over entre les deux gènes. Quels gamètes donne cette cellule, et dans quelles proportions ?",
+      "prompt": "Une seule cellule d'un individu Ab//aB fait un crossing-over entre les deux gènes. Quels gamètes donne cette cellule, et dans quelles proportions ?",
       "options": [
         {
           "id": "a",
-          "text": "Seulement AB et ab, moitié chacun",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+          "text": "Seulement Ab et aB, moitié chacun"
         },
         {
           "id": "b",
-          "text": "Seulement Ab et aB, moitié chacun"
+          "text": "Seulement AB et ab, moitié chacun"
         },
         {
           "id": "c",
@@ -74,7 +73,7 @@
         },
         {
           "id": "d",
-          "text": "AB, Ab, aB et ab, mais surtout Ab et aB"
+          "text": "AB, Ab, aB et ab, mais surtout AB et ab"
         }
       ],
       "correctOption": "c",
@@ -112,12 +111,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Le plant est g//g R//s, il produira aussi des sensibles",
-          "misconceptionTag": "bio.gen.dominant-toujours-pur"
+          "text": "Le plant est g//g R//s, il produira aussi des sensibles"
         },
         {
           "id": "b",
-          "text": "Le plant est P//g R//R, à petits fruits"
+          "text": "Le plant est g//g R//R ou g//g R//s, sans plus"
         },
         {
           "id": "c",
@@ -125,12 +123,11 @@
         },
         {
           "id": "d",
-          "text": "Le test ne permet pas de conclure sur son génotype",
-          "misconceptionTag": "bio.brassage.testeur-non-recessif"
+          "text": "Les deux gènes sont liés, en liaison absolue"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le plant n'a apporté que g et R à tous ses descendants : il est homozygote g//g R//R. Un g//g R//s aurait donné la moitié de sensibles, et un P//g aurait un phénotype à petits fruits. Le test-cross est justement fait pour conclure.",
+      "explanation": "Le plant n'a apporté que g et R à tous ses descendants : il est homozygote g//g R//R. Un g//g R//s aurait donné la moitié de sensibles, le test tranche donc entre les deux génotypes possibles. Avec un seul type de gamète, il ne dit rien d'une liaison entre les deux gènes.",
       "difficulty": 2
     },
     {
@@ -143,7 +140,8 @@
         },
         {
           "id": "b",
-          "text": "Un pois r//r v//v, ridé et vert"
+          "text": "Un pois lisse et vert homozygote",
+          "misconceptionTag": "bio.brassage.testeur-non-recessif"
         },
         {
           "id": "c",
@@ -152,11 +150,10 @@
         },
         {
           "id": "d",
-          "text": "Un pois lisse et vert homozygote",
-          "misconceptionTag": "bio.brassage.testeur-non-recessif"
+          "text": "Un pois r//r v//v, ridé et vert"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Le testeur doit être double homozygote récessif pour que les phénotypes des descendants reflètent les gamètes de l'individu testé. Un partenaire portant L ou J masquerait les allèles que l'on cherche à lire.",
       "difficulty": 2
     }
