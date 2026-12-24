@@ -81,51 +81,25 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un programme affiche la vitesse par WordToStr(vitesse, txt); où vitesse est un entier non signé. La déclaration actuelle est char txt[2];. Laquelle faut-il écrire ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "char txt[2];"
-        },
-        {
-          "id": "b",
-          "text": "char txt[4];"
-        },
-        {
-          "id": "c",
-          "text": "char txt[5];"
-        },
-        {
-          "id": "d",
-          "text": "char txt[6];"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "WordToStr écrit 5 caractères et la marque de fin : il faut 6 places. Un tableau plus court est débordé.",
+      "type": "numeric",
+      "prompt": "Le programme calcule K = N * 255.0 / 1023.0 ; dans un octet, puis PWM1_Set_Duty(K) pilote un hacheur sous U = 25,5 V, avec α = K / 255. Le CAN fournit N = 716. Le moteur a R = 0,9 Ω, absorbe 2 A et E' = 0,8 × n (n en tr/s). Quelle est sa vitesse, en tr/min ?",
+      "answerKey": {
+        "value": 1200,
+        "tolerance": 3,
+        "unit": "tr/min"
+      },
+      "explanation": "716 × 255 / 1023 ≈ 178,5, donc K = 178 et Vmoy = 25,5 × 178 / 255 = 17,8 V. E' = 17,8 − 1,8 = 16 V et n = 20 tr/s = 1200 tr/min.",
       "difficulty": 3
     },
     {
-      "prompt": "Sur un hacheur série qui alimente un moteur, la diode de roue libre est débranchée. Le transistor continue d'être commandé. Que se passe-t-il à l'ouverture de H ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La bobine provoque une surtension sur le transistor"
-        },
-        {
-          "id": "b",
-          "text": "Le courant continue de circuler à travers la source seule"
-        },
-        {
-          "id": "c",
-          "text": "La tension moyenne du moteur double"
-        },
-        {
-          "id": "d",
-          "text": "Le moteur reçoit la tension U en permanence"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le courant d'une bobine ne peut pas être coupé brutalement : sans chemin de roue libre, une surtension apparaît et peut détruire le transistor.",
+      "type": "numeric",
+      "prompt": "Un hacheur série découpant à 2 kHz sous U = 36 V doit fournir une tension moyenne de 27 V. Pendant combien de temps l'interrupteur reste-t-il fermé à chaque période, en millisecondes ?",
+      "answerKey": {
+        "value": 0.375,
+        "tolerance": 0.005,
+        "unit": "ms"
+      },
+      "explanation": "α = 27 / 36 = 0,75 et T = 1 / 2000 = 0,5 ms, donc tf = 0,75 × 0,5 = 0,375 ms.",
       "difficulty": 3
     }
   ]
