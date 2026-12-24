@@ -186,7 +186,7 @@ plan · review regularly · past papers in exam conditions · rest and stay calm
 ## 🚗 From slogan to advice
 
 A cartoon car drives on a road lined with signs: _don't quit_, _taking action_, _clear objectives_… (p. 255). The book asks you to **paraphrase** such tips and give students advice. A slogan is short; advice is a full sentence that tells someone what to do.
-The other cartoon shows a cook stirring ten "ingredients" of success in one pot, and a little drawing adds that the road is always under construction.
+The other cartoon shows a cook stirring ten "ingredients" of success in one pot, and a little drawing adds that the road to success is almost always under construction.
 So there are two moves: say what the slogan means, then put it into a structure of advice.
 
 | Slogan                 | What it means                                 |
@@ -197,7 +197,7 @@ So there are two moves: say what the slogan means, then put it into a structure 
 | _controlled attention_ | keeping your mind on one task at a time       |
 | _going the extra mile_ | giving more than the minimum                  |
 | _learning from defeat_ | using a setback to improve next time          |
-| _under construction_   | there is always more work to do on the way    |
+| _under construction_   | there is nearly always more work to do on the way |
 
 ::: definition
 To **paraphrase** a slogan is to give its meaning **in other words**. To **give advice** is to recommend an action to someone.
