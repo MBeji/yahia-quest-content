@@ -3,8 +3,12 @@ name: Contenu non publié (garde)
 # Dit ce qu'aucun autre signal ne dit : quels sujets ont, dans `main`, du contenu
 # plus récent que leur dernière application en production.
 #
-# Pourquoi cette garde existe. `apply-content.yml` est DÉSARMÉ (workflow_dispatch
-# seul, lot 3a) : aucun merge ne publie. Une PR de contenu mergée n'est donc pas
+# Depuis le 2026-12-24 elle PUBLIE aussi (demande de Mohamed : « que ça se fasse
+# automatiquement ») : le job `publier` dispatche `apply-content.yml` sur les seuls
+# sujets en retard. Voir l'en-tête de ce job.
+#
+# Pourquoi cette garde existe. `apply-content.yml` ne s'arme pas tout seul au merge
+# (workflow_dispatch seul). Sans ce relais, une PR de contenu mergée n'est pas
 # en prod, et rien — ni la CI verte, ni la chaîne d'automerge, ni le journal
 # `content_releases` — ne le signale. Le trou se referme sur un geste humain dont
 # personne ne rappelle l'existence.
@@ -16,12 +20,10 @@ name: Contenu non publié (garde)
 # une autre matière : « il y a eu des publications récentes » ne prouvait rien.
 # Redispatché le 2026-08-03 (run 30818142646), après constat manuel.
 #
-# Ce que cette garde N'EST PAS : elle n'applique rien et n'écrit rien en base.
-# Elle LIT `content_releases` et compare au dépôt. Armer le déclencheur
-# automatique de `apply-content.yml` reste réservé au lot 3b, après répétition
-# intégrale sur le projet TEST et arbitrage du runbook §4.3 — ce n'est pas à
-# cette garde de trancher ça, et elle ne le contourne pas : elle rend visible le
-# geste manquant, elle ne le fait pas à la place de quelqu'un.
+# Le job `drift` n'écrit rien en base : il LIT `content_releases` et compare au dépôt.
+# L'armement automatique était réservé au lot 3b, après répétition intégrale sur le
+# projet TEST et arbitrage du runbook §4.3 : répétition verte le 2026-07-20 (run
+# 29745583008), lot 3b clos, et décision du propriétaire le 2026-12-24.
 
 on:
   # ⚠️ Ne se déclenche que derrière un merge fait à la MAIN (ou une poussée directe sur
@@ -46,6 +48,11 @@ on:
     # (video-health dim. 06:00, content-audit mer./sam. 22:07).
     - cron: "40 6 * * *"
   workflow_dispatch:
+    inputs:
+      publier:
+        description: "publier les sujets en retard ? false = constater et tenir l'issue seulement"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -62,6 +69,9 @@ jobs:
     name: Écart entre main et la prod
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      nb: ${{ steps.diff.outputs.nb }}
+      slugs: ${{ steps.diff.outputs.slugs }}
     env:
       PROD_SUPABASE_DB_URL: ${{ secrets.PROD_SUPABASE_DB_URL }}
       GH_TOKEN: ${{ github.token }}
@@ -131,6 +141,7 @@ jobs:
         run: |
           set -euo pipefail
           : > stale.md
+          : > slugs.txt
           NB=0
 
           # Le nom du DOSSIER n'est pas l'identifiant en base, et les confondre
@@ -200,6 +211,7 @@ jobs:
                   continue
                 fi
                 NB=$((NB + 1))
+                echo "${SLUG}" >> slugs.txt
                 printf '| %s | **jamais publié** | tout le sujet |\n' "${NOM}" >> stale.md
                 continue
               fi
@@ -212,6 +224,7 @@ jobs:
               # conclure.
               if ! git cat-file -e "${SHA}^{commit}" 2>/dev/null; then
                 NB=$((NB + 1))
+                echo "${SLUG}" >> slugs.txt
                 printf '| %s | %s (`%s` introuvable) | indéterminé — republier par sûreté |\n' \
                   "${NOM}" "${LE}" "${SHA}" >> stale.md
                 continue
@@ -220,6 +233,7 @@ jobs:
               N="$(git rev-list --count "${SHA}..HEAD" -- "content/${SUBJECT}" 2>/dev/null || echo 0)"
               if [ "${N}" -gt 0 ]; then
                 NB=$((NB + 1))
+                echo "${SLUG}" >> slugs.txt
                 # Le `|` d'un message de commit casserait la colonne du tableau.
                 DERNIER="$(git log -1 --format='%h %s' "${SHA}..HEAD" -- "content/${SUBJECT}" \
                            | tr '|' '/' | cut -c1-90)"
@@ -230,6 +244,7 @@ jobs:
           done
 
           echo "nb=${NB}" >> "$GITHUB_OUTPUT"
+          echo "slugs=$(sort -u slugs.txt | paste -sd' ' -)" >> "$GITHUB_OUTPUT"
 
           if [ "${NB}" -eq 0 ]; then
             echo "### Prod à jour — aucun sujet en retard" >> "$GITHUB_STEP_SUMMARY"
@@ -260,8 +275,9 @@ jobs:
           {
             cat <<'ENTETE'
           Ces sujets ont, dans `main`, du contenu que la production n'a pas.
-          `apply-content.yml` étant en `workflow_dispatch` seul, aucun merge ne les
-          publiera tout seul.
+          Leur publication part toute seule (job `publier` de cette garde). Une issue qui
+          reste ouverte plus d'une heure signale donc une publication en échec, ou un lot
+          de plus de 20 sujets, que la garde ne publie pas seule.
 
           | sujet | dernière publication | ce qui n'est pas en prod |
           | ----- | -------------------- | ------------------------ |
@@ -269,7 +285,7 @@ jobs:
             cat stale.md
             cat <<'PIED'
 
-          **Pour refermer :** Actions → *Apply content (PROD)* → `subjects: <slug ...>`,
+          **Pour refermer à la main :** Actions → *Apply content (PROD)* → `subjects: <slug ...>`,
           `dry_run: false`. Les slugs sont ceux de la colonne « sujet » ci-dessus,
           séparés par des espaces.
 
@@ -321,6 +337,45 @@ jobs:
           else
             echo "Rien à refermer : prod à jour."
           fi
+
+  # Publication automatique (2026-12-24, demande de Mohamed). Un merge de contenu réveille
+  # cette garde (push manuel ou chaîne d'automerge), et elle dispatche `apply-content.yml`
+  # sur les seuls sujets en retard. Toutes les protections d'apply-content restent :
+  # garde de cible, sauvegarde avant écriture, une transaction par sujet, recompte en base.
+  #
+  # - Jamais de `subjects` vide : ce serait tout le corpus (~45 min de charge).
+  # - Plus de 20 sujets d'un coup : on s'arrête et on le dit, la charge se décide.
+  # - Un run neuf annule celui qui ATTENDAIT dans le groupe `apply-content-prod`. C'est
+  #   sans perte ici : la liste est recalculée sur l'état entier, donc le run neuf couvre
+  #   tout ce que l'annulé allait publier. Un run EN COURS n'est jamais interrompu.
+  # - Pas de boucle : apply-content rappelle cette garde avec `publier=false`, et
+  #   seulement après un succès. Un échec reste rouge, repris au prochain merge ou au cron.
+  publier:
+    name: Publier les sujets en retard
+    needs: drift
+    if: ${{ needs.drift.outputs.nb != '0' && github.event.inputs.publier != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NB: ${{ needs.drift.outputs.nb }}
+      SLUGS: ${{ needs.drift.outputs.slugs }}
+    steps:
+      - name: Dispatcher apply-content sur les seuls sujets en retard
+        run: |
+          set -euo pipefail
+          if [ -z "${SLUGS// /}" ]; then
+            echo "::error::Liste de sujets vide : refus (vide = tout le corpus)."; exit 1
+          fi
+          if [ "${NB}" -gt 20 ]; then
+            echo "::warning title=Publication non lancée::${NB} sujets en retard (> 20) : à publier par lots, hors des heures d'usage."
+            exit 0
+          fi
+          gh workflow run apply-content.yml --ref main -f subjects="${SLUGS}" -f dry_run=false
+          echo "### Publication lancée : \`${SLUGS}\`" >> "$GITHUB_STEP_SUMMARY"
 
   # Relais de sauvegarde (R1e, 2026-12-11) : un cron de plus qui, si la dernière sauvegarde PROD
   # a ≥ 10 h, dispatche `db-backup.yml` (target=prod). GitHub ne livre que 1 à 3 créneaux par
