@@ -44,47 +44,23 @@
       "options": [
         {
           "id": "a",
-          "text": "CE à VDD, B/D à VSS, U/D à VSS"
+          "text": "CE barré à VDD, B/D à VSS, U/D à VSS"
         },
         {
           "id": "b",
-          "text": "CE à VSS, B/D à VSS, U/D à VSS"
+          "text": "CE barré à VSS, B/D à VSS, U/D à VSS"
         },
         {
           "id": "c",
-          "text": "CE à VSS, B/D à VDD, U/D à VSS"
+          "text": "CE barré à VSS, B/D à VDD, U/D à VSS"
         },
         {
           "id": "d",
-          "text": "CE à VSS, B/D à VSS, U/D à VDD"
+          "text": "CE barré à VSS, B/D à VSS, U/D à VDD"
         }
       ],
       "correctOption": "b",
       "explanation": "Il faut valider (CE barré à VSS), choisir le mode décimal (B/D = 0) et le décomptage (U/D = 0).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. La retenue CO des unités passe à 0 quand elles atteignent 0 et remonte au front suivant. Les unités reçoivent MD3 sur CLK. Comment brancher les dizaines en cascade asynchrone ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "CLK des dizaines reliée à MD3"
-        },
-        {
-          "id": "b",
-          "text": "PE des dizaines reliée à CO des unités"
-        },
-        {
-          "id": "c",
-          "text": "CE barré des dizaines reliée à la tension VDD"
-        },
-        {
-          "id": "d",
-          "text": "CLK des dizaines reliée à CO des unités"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "En cascade asynchrone, la retenue des unités sert d'horloge aux dizaines. Relier les dizaines à MD3 les ferait décompter à chaque intercalaire.",
       "difficulty": 2
     },
     {
@@ -110,6 +86,15 @@
       "correctOption": "a",
       "explanation": "L'appui met PE à 1 : les deux circuits recopient leurs entrées de chargement, ce qui réinitialise le stock à la valeur câblée.",
       "difficulty": 2
+    },
+    {
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. Les unités reçoivent MD3 sur CLK ; leur retenue CO, reliée à CLK des dizaines, passe à 0 quand elles atteignent 0 et remonte au front suivant. Le stock est initialisé à 75. Combien de fronts montants les dizaines reçoivent-elles pendant la pose des 40 premiers intercalaires ?",
+      "difficulty": 3,
+      "type": "numeric",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "CO remonte à chaque passage des unités de 0 à 9 : 70 → 69, 60 → 59, 50 → 49 et 40 → 39, soit 4 fronts. Les dizaines passent de 7 à 3, et l'affichage est 35."
     }
   ]
 }

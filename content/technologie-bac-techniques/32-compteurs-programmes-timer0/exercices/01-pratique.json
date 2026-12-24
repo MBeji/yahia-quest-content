@@ -1,0 +1,177 @@
+{
+  "title": "⭐ Exercice : registres, modulo et chiffres",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "95-98",
+    "items": [
+      "Activités 8 et 9"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque élément d'OPTION_REG à ce qu'il règle quand le Timer0 compte.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "T0CS"
+        },
+        {
+          "id": "l2",
+          "text": "T0SE"
+        },
+        {
+          "id": "l3",
+          "text": "PSA"
+        },
+        {
+          "id": "l4",
+          "text": "PS2 PS1 PS0"
+        },
+        {
+          "id": "r1",
+          "text": "La présence du prédiviseur"
+        },
+        {
+          "id": "r2",
+          "text": "La source des impulsions"
+        },
+        {
+          "id": "r3",
+          "text": "La valeur de la division"
+        },
+        {
+          "id": "r4",
+          "text": "Le front compté"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "T0CS choisit la source (horloge interne ou RA4), T0SE le front, PSA affecte ou non le prédiviseur et PS2-PS0 en fixent la valeur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sans prédiviseur et sans remise à zéro par le programme, quel est le plus grand modulo que TMR0 peut réaliser à lui seul ?",
+      "answerKey": {
+        "value": 256
+      },
+      "explanation": "TMR0 est un registre de 8 bits : ses 256 valeurs vont de 0 à 255, donc le modulo maximal est 256.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En mode compteur, PSA = 0 et PS2 PS1 PS0 = 010. Toutes les combien d'impulsions TMR0 avance-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La table commence à 2 pour 000 : 001 donne 4 et 010 donne 8. TMR0 avance d'une unité toutes les 8 impulsions.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La variable i vaut 2 583. Quelle valeur prend diz = (i / 10) % 10 ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "2583 / 10 = 258 en division entière, puis 258 % 10 = 8 : le chiffre des dizaines est 8.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un capteur est sur RA4, un afficheur BCD est sur RB0 à RB3 et on veut compter des passages. Sélectionne tous les réglages nécessaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA4 configurée en entrée"
+        },
+        {
+          "id": "b",
+          "text": "RB0 à RB3 configurées en sorties"
+        },
+        {
+          "id": "c",
+          "text": "T0CS = 1 dans OPTION_REG"
+        },
+        {
+          "id": "d",
+          "text": "T0CS = 0 dans OPTION_REG"
+        },
+        {
+          "id": "e",
+          "text": "RB0 à RB3 configurées en entrées"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le capteur arrive sur une entrée (RA4), l'afficheur est commandé par des sorties (RB0 à RB3) et T0CS = 1 fait compter les impulsions externes. T0CS = 0 compterait l'horloge interne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction Dec2Bcd convertit 47 et le résultat est écrit sur PORTC (RC7-RC4 : dizaines). Quelle est la valeur des bits RC7 à RC4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0111"
+        },
+        {
+          "id": "b",
+          "text": "0010"
+        },
+        {
+          "id": "c",
+          "text": "1111"
+        },
+        {
+          "id": "d",
+          "text": "0100"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le BCD de 47 est 0x47 : le quartet haut code le 4, soit 0100. Le quartet bas 0111 code le 7.",
+      "difficulty": 1
+    }
+  ]
+}

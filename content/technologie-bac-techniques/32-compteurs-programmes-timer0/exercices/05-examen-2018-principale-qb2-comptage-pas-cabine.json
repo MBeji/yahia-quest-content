@@ -1,0 +1,195 @@
+{
+  "title": "🏛️ Bac 2018 principale · Station de peinture de cabines ⭐⭐⭐ : compter les pas avec des 40160 puis avec le PIC",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Deux compteurs décimaux 40160 en cascade asynchrone (unités et dizaines) comptent les pas d'avance du convoyeur, détectés par le capteur Cpi. Table du 40160 : comptage si CEP = CET = PE barré = MR barré = 1 ; MR barré = 0 : remise à zéro ; PE barré = 0 : prépositionnement. Le compteur ne doit compter que pendant l'étape 41 (variable X41). Sélectionne toutes les liaisons correctes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CP des unités relié à Cpi"
+        },
+        {
+          "id": "b",
+          "text": "CEP et CET des deux circuits reliés à X41"
+        },
+        {
+          "id": "c",
+          "text": "PE barré des deux circuits relié au niveau 1"
+        },
+        {
+          "id": "d",
+          "text": "CP des dizaines relié à Cpi"
+        },
+        {
+          "id": "e",
+          "text": "MR barré des deux circuits relié à X41"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Cpi incrémente les unités, X41 valide les deux circuits et PE barré reste à 1 (pas de prépositionnement). Les dizaines ne reçoivent pas Cpi : en cascade asynchrone, leur horloge vient des unités. MR barré = X41 effacerait le compteur hors de l'étape 41 sans respecter les étapes 40 et 42.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Deux compteurs décimaux 40160 en cascade asynchrone (unités et dizaines) comptent les pas d'avance du convoyeur, détectés par le capteur Cpi. Table du 40160 : comptage si CEP = CET = PE barré = MR barré = 1 ; MR barré = 0 : remise à zéro ; PE barré = 0 : prépositionnement. Les entrées MR barré des deux circuits sont reliées à la sortie d'une porte NON-OU dont les entrées sont X40 et X42. Quand les compteurs sont-ils remis à zéro ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand X40 = 0 et X42 = 0"
+        },
+        {
+          "id": "b",
+          "text": "Quand X40 = 1 et X42 = 1"
+        },
+        {
+          "id": "c",
+          "text": "Quand X40 = 1 ou X42 = 1"
+        },
+        {
+          "id": "d",
+          "text": "Seulement quand X41 = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La NON-OU donne 0 dès qu'une de ses entrées vaut 1, et MR barré = 0 remet à zéro : la remise à zéro a lieu en étape 40 ou en étape 42.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Deux compteurs décimaux 40160 en cascade asynchrone (unités et dizaines) comptent les pas d'avance du convoyeur, détectés par le capteur Cpi. Une LED s'allume (N = 1) quand le compte atteint 20 pas. Le compte est alors arrêté par la remise à zéro. Quelle sortie permet d'obtenir N ? (Q0 est le bit de poids faible.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q0 du compteur des dizaines"
+        },
+        {
+          "id": "b",
+          "text": "Q1 du compteur des dizaines"
+        },
+        {
+          "id": "c",
+          "text": "Q1 du compteur des unités"
+        },
+        {
+          "id": "d",
+          "text": "Q2 du compteur des dizaines"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "20 pas : dizaines = 2 = 0010 en BCD et unités = 0. Le premier compte où Q1 des dizaines (poids 2) passe à 1 est 20.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Comptage sur PIC16F876A, en MikroPascal : X3 sur RA0, X4 sur RA1, le capteur de pas sur RA4, la sortie MR sur RA5, l'afficheur des dizaines sur RB0 à RB3 et celui des unités sur RC0 à RC3. Les quatre premières broches des ports B et C et la broche RA5 sont des sorties ; les autres broches des ports A, B et C sont des entrées. TRISA possède 6 bits (RA5 à RA0). Quelle valeur, en décimal, écrire dans TRISA (1 = entrée) ?",
+      "answerKey": {
+        "value": 31
+      },
+      "explanation": "Seul RA5 est une sortie : TRISA = 01 1111 (binaire) = $1F = 31. RA0, RA1 et RA4 (capteur) sont bien des entrées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le programme du comptage sur PIC16F876A règle ADCON1 avec ADFM = 1 pour que tout le port A soit numérique. Extrait du document : PCFG = 0000 : AN0 à AN4 analogiques ; 0100 : AN0, AN1 et AN3 analogiques ; 011X : toutes les broches numériques. Quelle instruction MikroPascal convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ADCON1 := $80;"
+        },
+        {
+          "id": "b",
+          "text": "ADCON1 := $84;"
+        },
+        {
+          "id": "c",
+          "text": "ADCON1 := $82;"
+        },
+        {
+          "id": "d",
+          "text": "ADCON1 := $87;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ADFM = 1 donne le bit 7 à 1 et PCFG = 0111 entre dans le cas 011X : $87. $80 garde AN0 à AN4 analogiques, $84 n'en libère qu'une partie et $82 n'est pas dans la table donnée.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). GRAFCET de la tâche « compter les pas » : étape 40 (action MR) → étape 41 par la réceptivité X3 ; étape 41 (validation du compteur) → étape 42 par N ; étape 42 (action MR) → étape 40 par X4. Les étapes X40, X41, X42 et la sortie MR sont des bits, avec X40 = 1 au départ. Associe chaque variable à l'instruction MikroPascal qui la calcule.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "X40"
+        },
+        {
+          "id": "l2",
+          "text": "X41"
+        },
+        {
+          "id": "l3",
+          "text": "X42"
+        },
+        {
+          "id": "l4",
+          "text": "MR"
+        },
+        {
+          "id": "r1",
+          "text": "(X41 and N) or (X42 and not X40)"
+        },
+        {
+          "id": "r2",
+          "text": "X40 or X42"
+        },
+        {
+          "id": "r3",
+          "text": "(X42 and X4) or (X40 and not X41)"
+        },
+        {
+          "id": "r4",
+          "text": "(X40 and X3) or (X41 and not X42)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Une étape s'active depuis la précédente avec sa réceptivité et se maintient tant que la suivante n'est pas active : X40 vient de 42 par X4, X41 de 40 par X3, X42 de 41 par N. MR est l'action des étapes 40 et 42.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Comptage sur PIC16F876A, en MikroPascal : X3 sur RA0, X4 sur RA1, le capteur de pas sur RA4, la sortie MR sur RA5, l'afficheur des dizaines sur RB0 à RB3 et celui des unités sur RC0 à RC3. La procédure affichage calcule unite := TMR0 mod 10 et dizaine := TMR0 div 10, puis écrit les codes sur Portc (unités) et Portb (dizaines), les codes 0 à 9 étant égaux aux chiffres. TMR0 vaut 17. Quelle valeur est écrite sur Portb ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "Portb reçoit les dizaines : 17 div 10 = 1. Le chiffre 7 (17 mod 10) va sur Portc.",
+      "difficulty": 3
+    }
+  ]
+}

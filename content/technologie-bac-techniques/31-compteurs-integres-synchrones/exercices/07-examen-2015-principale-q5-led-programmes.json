@@ -7,52 +7,13 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Le bouton Stop est relié à MR. Que valent Q3 Q2 Q1 Q0 quand MR passe à 1 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "0001"
-        },
-        {
-          "id": "b",
-          "text": "0000"
-        },
-        {
-          "id": "c",
-          "text": "1001"
-        },
-        {
-          "id": "d",
-          "text": "1111"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "MR = H remet à zéro, quelles que soient les autres entrées : Q3 Q2 Q1 Q0 = 0000, ce qui allume la LED D0 de l'arrêt.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Comment faut-il régler U/D ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "À H, le circuit compte"
-        },
-        {
-          "id": "b",
-          "text": "À L, le circuit décompte"
-        },
-        {
-          "id": "c",
-          "text": "À L, le circuit compte"
-        },
-        {
-          "id": "d",
-          "text": "À H, le circuit décompte"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le numéro de programme augmente à chaque appui : le circuit compte. La table impose alors U/D = H.",
-      "difficulty": 2
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Le bouton Stop est relié à MR et U/D est réglé en comptage. Le programme 6 est sélectionné. On appuie sur Stop, on le relâche, puis on appuie 3 fois sur Menu. Quel est le numéro du programme ?",
+      "explanation": "MR = H remet à zéro ; trois impulsions mènent ensuite de 0 à 3.",
+      "difficulty": 1,
+      "type": "numeric",
+      "answerKey": {
+        "value": 3
+      }
     },
     {
       "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Quel mot faut-il câbler sur D3 D2 D1 D0 ?",

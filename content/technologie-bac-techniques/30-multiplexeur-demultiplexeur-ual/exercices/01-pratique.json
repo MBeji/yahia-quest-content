@@ -82,7 +82,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un 74151 validé (/E = 0) reçoit C B A = 011. Toutes ses entrées de données sont à 1, sauf X3 qui est à 0. Que valent Y et /Y (« /Y » se lit « Y barre ») ?",
+      "prompt": "Un 74151 validé (/E = 0) reçoit C B A = 011. Toutes ses entrées de données sont à 0, sauf X6 qui est à 1. Que valent Y et /Y (« /Y » se lit « Y barre ») ?",
       "options": [
         {
           "id": "a",
@@ -102,11 +102,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "011 désigne X3, qui vaut 0 : Y = 0 et sa complémentaire /Y = 1. Les deux sorties ne sont jamais au même niveau.",
+      "explanation": "011 désigne X3, qui vaut 0 : Y = 0 et sa complémentaire /Y = 1. X6 serait désignée par 110, l'adresse lue à l'envers.",
       "difficulty": 1
     },
     {
-      "prompt": "Un 74138 reçoit E1 = 1, /E2 = 0, /E3 = 1 et C B A = 101 (« / » se lit « barre »). Dans quel état sont ses sorties ?",
+      "prompt": "Un 74138 reçoit E1 = 0, /E2 = 0, /E3 = 0 et C B A = 101 (« / » se lit « barre »). Dans quel état sont ses sorties ?",
       "options": [
         {
           "id": "a",
@@ -126,7 +126,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "/E3 est active à 0 : au niveau 1, elle bloque le circuit et les huit sorties restent à 1, quelle que soit l'adresse.",
+      "explanation": "E1 est active à 1 : au niveau 0, elle bloque le circuit et les huit sorties restent à 1, quelle que soit l'adresse.",
       "difficulty": 2
     },
     {

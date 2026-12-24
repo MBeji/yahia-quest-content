@@ -1,0 +1,169 @@
+{
+  "title": "🏛️ Bac 2019 principale · Unité de fabrication de fûts ⭐⭐⭐ : TMR0, switchs et LCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Le capteur S2 génère une impulsion à chaque fût évacué. Pourquoi est-il relié à RA4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA4 est l'entrée d'horloge externe du Timer0"
+        },
+        {
+          "id": "b",
+          "text": "RA4 est l'entrée d'interruption externe INT"
+        },
+        {
+          "id": "c",
+          "text": "RA4 est l'entrée analogique du convertisseur"
+        },
+        {
+          "id": "d",
+          "text": "RA4 est l'entrée de remise à zéro du microcontrôleur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "RA4/T0CKI reçoit les impulsions que compte TMR0 en mode compteur ($E8 : T0CS = 1). L'interruption INT est sur RB0 et la remise à zéro sur MCLR.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : « trisb := $...; // tout le port B est configuré en entrée ». Quelle valeur, en décimal, écrit-on dans TRISB (1 = entrée) ?",
+      "answerKey": {
+        "value": 255
+      },
+      "explanation": "Huit entrées : TRISB = 1111 1111 = $FF = 255.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. SW1 donne les unités de FDF sur RB0 à RB3 (RB0 poids faible) et SW2 les dizaines sur RB4 à RB7 (RB4 poids faible). RB3 à RB0 valent 0111 et RB7 à RB4 valent 0100. Le programme calcule NFDF := UFDF + 10*DFDF. Quelle valeur prend NFDF ?",
+      "answerKey": {
+        "value": 47
+      },
+      "explanation": "UFDF = 0111 = 7 et DFDF = 0100 = 4, donc NFDF = 7 + 10 × 4 = 47.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : Lcd_Out(ligne, colonne, texte) écrit un texte. Ligne 1 : « FNF= » en colonne 1 et sa valeur (txt1) en colonne 5, « FDF= » en colonne 12 et sa valeur (txt2) en colonne 17. Ligne 2 : « FTF= » en colonne 7 et sa valeur (txt3) en colonne 12. Associe chaque affichage à son instruction.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Étiquette FNF"
+        },
+        {
+          "id": "l2",
+          "text": "Valeur de FDF"
+        },
+        {
+          "id": "l3",
+          "text": "Valeur de FTF"
+        },
+        {
+          "id": "l4",
+          "text": "Valeur de FNF"
+        },
+        {
+          "id": "r1",
+          "text": "lcd_out(1,17,txt2);"
+        },
+        {
+          "id": "r2",
+          "text": "lcd_out(1,5,txt1);"
+        },
+        {
+          "id": "r3",
+          "text": "lcd_out(1,1,'FNF=');"
+        },
+        {
+          "id": "r4",
+          "text": "lcd_out(2,12,txt3);"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Chaque instruction donne la ligne puis la colonne puis le texte : FNF en (1,1), sa valeur en (1,5), la valeur de FDF en (1,17) et celle de FTF en (2,12).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : après tmr0 := 0;, le commentaire « tant que faire » ouvre la boucle principale, qui doit tourner en permanence. Quelle ligne écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "while tmr0 = 0 do"
+        },
+        {
+          "id": "b",
+          "text": "while true do"
+        },
+        {
+          "id": "c",
+          "text": "if true then"
+        },
+        {
+          "id": "d",
+          "text": "while tmr0 > 100 do"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle infinie s'écrit while true do. Avec tmr0 = 0, elle s'arrêterait au premier fût ; if ne répète rien et tmr0 > 100 est faux au départ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. SW1 donne les unités de FDF sur RB0 à RB3 (RB0 poids faible) et SW2 les dizaines sur RB4 à RB7 (RB4 poids faible). Programme en MikroPascal : les unités se calculent par UFDF := portb.0 + 2*portb.1 + 4*portb.2 + 8*portb.3. Quelle ligne calcule les dizaines DFDF ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DFDF := portb.4+2*portb.5+4*portb.6+8*portb.7;"
+        },
+        {
+          "id": "b",
+          "text": "DFDF := portb.0+2*portb.1+4*portb.2+8*portb.3;"
+        },
+        {
+          "id": "c",
+          "text": "DFDF := 16*portb.4+32*portb.5+64*portb.6+128*portb.7;"
+        },
+        {
+          "id": "d",
+          "text": "DFDF := portb.7+2*portb.6+4*portb.5+8*portb.4;"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les dizaines sont sur RB4 à RB7, RB4 étant le poids faible : les coefficients 1, 2, 4, 8 s'appliquent à portb.4 à portb.7. Les coefficients 16 à 128 donneraient la valeur brute du quartet haut.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : « if tmr0 < 100 then begin NFTF := NFDF + tmr0; ... end; ». Le lot compte 100 fûts neufs et FDF vaut 47. Quelle est la plus grande valeur de NFTF calculée par ce bloc ?",
+      "answerKey": {
+        "value": 146
+      },
+      "explanation": "La condition tmr0 < 100 admet au plus tmr0 = 99, donc NFTF = 47 + 99 = 146, qui tient dans un octet.",
+      "difficulty": 3
+    }
+  ]
+}

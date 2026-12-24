@@ -1,0 +1,169 @@
+{
+  "title": "⭐ Exercice : lire et calculer les montages de base",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "128-141, 152-153",
+    "items": [
+      "Activités 2, 4, 5 et 6",
+      "Résumé (brochage, polarisation)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un A.L.I. idéal est câblé ainsi (figure). Comment s'appelle ce montage ?\n<svg viewBox=\"0 0 350 215\"><title>Amplificateur non inverseur</title><polygon points=\"180 53 180 117 240 85\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"72\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"45 67 180 67\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"71\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><polyline points=\"180 103 150 103 150 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"140\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 270 140 270 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"133\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"162\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><circle cx=\"270\" cy=\"85\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 150 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"150\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"172\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 198 159 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 202 156 202\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 206 153 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 85 310 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"89\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amplificateur inverseur"
+        },
+        {
+          "id": "b",
+          "text": "Sommateur inverseur"
+        },
+        {
+          "id": "c",
+          "text": "Amplificateur non inverseur"
+        },
+        {
+          "id": "d",
+          "text": "Convertisseur courant-tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ve attaque e+ et le pont R2, R1 ramène une fraction de la sortie sur e− : c'est l'amplificateur non inverseur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un amplificateur non inverseur à A.L.I. idéal a R1 = 2 kΩ (entre e− et la masse) et R2 = 8 kΩ (entre la sortie et e−). Il reçoit Ve = 0,6 V sur e+ et est alimenté sous ±12 V. Calculer Vs, en volts.",
+      "answerKey": {
+        "value": 3,
+        "unit": "V"
+      },
+      "explanation": "Vs = (1 + 8/2) × 0,6 = 5 × 0,6 = 3 V, entre −12 et +12 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans chaque montage, l'A.L.I. est idéal et non saturé. Associe le montage à sa relation entre entrée et sortie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Amplificateur inverseur"
+        },
+        {
+          "id": "l2",
+          "text": "Amplificateur non inverseur"
+        },
+        {
+          "id": "l3",
+          "text": "Suiveur de tension"
+        },
+        {
+          "id": "l4",
+          "text": "Convertisseur courant-tension"
+        },
+        {
+          "id": "r1",
+          "text": "Vs = Ve"
+        },
+        {
+          "id": "r2",
+          "text": "Vs = −R · Ie"
+        },
+        {
+          "id": "r3",
+          "text": "Vs = −(R2/R1) · Ve"
+        },
+        {
+          "id": "r4",
+          "text": "Vs = (1 + R2/R1) · Ve"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "L'inverseur change le signe (−R2/R1), le non inverseur ajoute 1 au rapport, le suiveur recopie l'entrée et le convertisseur transforme un courant en tension.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un µA741 est alimenté en polarisation asymétrique par une seule source Vcc. À quoi relie-t-on sa broche 4 (−V) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la masse du montage"
+        },
+        {
+          "id": "b",
+          "text": "À la borne +Vcc"
+        },
+        {
+          "id": "c",
+          "text": "À la sortie (broche 6)"
+        },
+        {
+          "id": "d",
+          "text": "À l'entrée non inverseuse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En asymétrique, −V = 0 : la broche 4 est reliée à la masse, la broche 7 à +Vcc.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sommateur inverseur à A.L.I. idéal a trois résistances égales à 4,7 kΩ : deux en entrée vers e− et une entre la sortie et e− ; e+ est à la masse ; alimentation ±12 V. On applique Ve1 = 1,2 V et Ve2 = 2,3 V. Calculer Vs, en volts.",
+      "answerKey": {
+        "value": -3.5,
+        "unit": "V"
+      },
+      "explanation": "Résistances égales : Vs = −(Ve1 + Ve2) = −(1,2 + 2,3) = −3,5 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un amplificateur inverseur à A.L.I. idéal travaille en régime linéaire. Un courant de 0,5 mA traverse R1, de la source vers le nœud de e−. Quel courant traverse la résistance de réaction R2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 mA"
+        },
+        {
+          "id": "b",
+          "text": "0,25 mA"
+        },
+        {
+          "id": "c",
+          "text": "0,5 mA"
+        },
+        {
+          "id": "d",
+          "text": "1 mA"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aucun courant n'entre dans e− (i− = 0) : au nœud, les 0,5 mA passent tout entiers dans R2.",
+      "difficulty": 2
+    }
+  ]
+}

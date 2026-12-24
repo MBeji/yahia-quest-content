@@ -64,28 +64,52 @@
       "difficulty": 3
     },
     {
-      "prompt": "Encaisseuse d'extincteurs (bac 2017, contrôle). Le plateau empileur est positionné en comptant les impulsions d'un capteur sur l'arbre du moteur : 65,5 tours font monter ou descendre le plateau de 8 cm, et le capteur donne 12 impulsions par tour. Un 4516 (F3) reçoit une impulsion Nc à chaque déplacement de 8 cm et est câblé en modulo 4. Parti du niveau haut N0 à l'état 0, le plateau descend en N1 puis N2, puis remonte vers N0. Quelles équations de niveaux conviennent ?",
+      "prompt": "Encaisseuse d'extincteurs (bac 2017, contrôle). Le plateau empileur est positionné en comptant les impulsions d'un capteur sur l'arbre du moteur : 65,5 tours font monter ou descendre le plateau de 8 cm, et le capteur donne 12 impulsions par tour. Un 4516 (F3) reçoit une impulsion Nc à chaque déplacement de 8 cm et est câblé en modulo 4. Parti du niveau haut N0 à l'état 0, le plateau descend en N1 puis N2, puis remonte vers N0. Associe chaque niveau à son équation.",
+      "explanation": "Les états 0, 1, 2, 3 correspondent aux positions N0, N1, N2, puis N1 à la remontée ; l'état 4 n'existe pas et revient à 0 = N0. N1 est donc présent aux états 1 et 3, c'est-à-dire quand Q0 = 1 ; N2 seulement à l'état 2.",
+      "difficulty": 3,
+      "type": "matching",
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
       "options": [
         {
-          "id": "a",
-          "text": "N0 = /Q1·/Q0 ; N1 = /Q1·Q0 ; N2 = Q1"
+          "id": "l1",
+          "text": "N0"
         },
         {
-          "id": "b",
-          "text": "N0 = /Q1 ; N1 = Q0 ; N2 = Q1·Q0"
+          "id": "l2",
+          "text": "N1"
         },
         {
-          "id": "c",
-          "text": "N0 = Q1·Q0 ; N1 = /Q0 ; N2 = /Q1·Q0"
+          "id": "l3",
+          "text": "N2"
         },
         {
-          "id": "d",
-          "text": "N0 = /Q1·/Q0 ; N1 = Q0 ; N2 = Q1·/Q0"
+          "id": "r1",
+          "text": "Q0"
+        },
+        {
+          "id": "r2",
+          "text": "Q1·/Q0"
+        },
+        {
+          "id": "r3",
+          "text": "/Q1·/Q0"
         }
-      ],
-      "correctOption": "d",
-      "explanation": "Les états 0, 1, 2, 3 correspondent aux positions N0, N1, N2, puis N1 à la remontée ; l'état 4 n'existe pas et revient à 0 = N0. N1 est donc présent aux états 1 et 3, c'est-à-dire quand Q0 = 1 ; N2 seulement à l'état 2.",
-      "difficulty": 3
+      ]
     },
     {
       "prompt": "Encaisseuse d'extincteurs (bac 2017, contrôle). Le plateau empileur est positionné en comptant les impulsions d'un capteur sur l'arbre du moteur : 65,5 tours font monter ou descendre le plateau de 8 cm, et le capteur donne 12 impulsions par tour. Table du 4516 : MR = 1 force à zéro sans attendre d'horloge ; MR = 0 et U/D = 1 compte, sur front montant avec CE à 0. Le 4516 de détection est câblé en modulo 4. Que relier à MR, X1 servant à initialiser ?",
@@ -112,7 +136,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Encaisseuse d'extincteurs (bac 2017, contrôle). Le plateau empileur est positionné en comptant les impulsions d'un capteur sur l'arbre du moteur : 65,5 tours font monter ou descendre le plateau de 8 cm, et le capteur donne 12 impulsions par tour. Le compteur F2, dont le cycle correspond à un déplacement de 8 cm, délivre une impulsion Nc à chaque fin de cycle vers le compteur de niveaux F3 (états 0 à 3, niveaux dans l'ordre N0, N1, N2, N1). Parti du niveau N0, F2 reçoit 1020 impulsions. Quel niveau est signalé ?",
+      "prompt": "Encaisseuse d'extincteurs (bac 2017, contrôle). Le plateau empileur est positionné en comptant les impulsions d'un capteur sur l'arbre du moteur : 65,5 tours font monter ou descendre le plateau de 8 cm, et le capteur donne 12 impulsions par tour. Le compteur F2, dont le cycle correspond à un déplacement de 8 cm, délivre une impulsion Nc à chaque fin de cycle vers le compteur de niveaux F3 (états 0 à 3 ; le plateau descend de N0 à N1 puis N2, puis remonte). Parti du niveau N0, F2 reçoit 1020 impulsions. Quel niveau est signalé ?",
       "options": [
         {
           "id": "a",

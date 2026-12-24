@@ -1,0 +1,161 @@
+{
+  "title": "⭐ Exercice : le système de tri, tâche par tâche",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "104-110",
+    "items": ["Activité 1 (idée 1, question 2)", "Activité 1 (questions 3 à 5)"]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un système de tri est découpé en plusieurs GRAFCETs. KA1 alimente le moteur du convoyeur ; YV2 commande le vérin qui pousse les pièces de type 1. Associe chaque GRAFCET à sa tâche.\nA : 9 —X3→ 10 [KA1] —X1→ 9\nB : 11 —X4 et pièce de type 1→ 12 [YV2] —SQ13→ 13 —X1→ 11\nC : 1 —départ→ 2 —X8→ 3 —X10→ 4 —fin d'aiguillage→ 1",
+      "options": [
+        {
+          "id": "l1",
+          "text": "GRAFCET A"
+        },
+        {
+          "id": "l2",
+          "text": "GRAFCET B"
+        },
+        {
+          "id": "l3",
+          "text": "GRAFCET C"
+        },
+        {
+          "id": "r1",
+          "text": "Aiguiller une pièce de type 1"
+        },
+        {
+          "id": "r2",
+          "text": "Coordonner les tâches"
+        },
+        {
+          "id": "r3",
+          "text": "Déplacer la pièce"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r1"],
+          ["l3", "r2"]
+        ]
+      },
+      "explanation": "A commande KA1, donc le convoyeur : il déplace. B commande YV2, le vérin de la goulotte du type 1 : il aiguille. C ne commande aucun préactionneur et lance les autres : c'est le coordinateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le GRAFCET synchronisé d'un système de tri comporte un coordinateur (GCT), une tâche de positionnement, une tâche de déplacement et quatre tâches d'aiguillage, une par type de pièce. Combien de GRAFCETs élémentaires compte-t-il en tout ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Un GCT + 1 tâche de positionnement + 1 tâche de déplacement + 4 tâches d'aiguillage = 7 GRAFCETs élémentaires.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le convoyeur d'un tri suit la tâche 9 —X3→ 10 [KA1] —X1→ 9. Le coordinateur passe de l'étape 3 à l'étape 4 dès que X10 vaut 1. À quel moment le moteur du convoyeur s'arrête-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dès que le coordinateur quitte son étape 3"
+        },
+        {
+          "id": "b",
+          "text": "Dès que l'étape 10 devient active"
+        },
+        {
+          "id": "c",
+          "text": "Quand le coordinateur revient à son étape 1"
+        },
+        {
+          "id": "d",
+          "text": "Au moment où le coordinateur atteint son étape 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'action KA1 dure tant que l'étape 10 est active. La tâche ne quitte 10 que sur X1, c'est-à-dire au retour du coordinateur à son étape initiale 1. Le passage à 4 laisse le convoyeur tourner pendant l'aiguillage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La tâche d'aiguillage de la pièce de type 4 ne commande aucun préactionneur : 20 —X4 et pièce de type 4→ 21 —SQ13→ 22 —X1→ 20. Pourquoi existe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour commander un quatrième vérin d'aiguillage sur la goulotte"
+        },
+        {
+          "id": "b",
+          "text": "Pour mettre en marche le moteur du convoyeur à chaque pièce"
+        },
+        {
+          "id": "c",
+          "text": "Pour remettre à zéro le coordinateur après chacune des pièces"
+        },
+        {
+          "id": "d",
+          "text": "Pour signaler au coordinateur que cette pièce est évacuée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pièce de type 4 est guidée par un dispositif mécanique, mais le coordinateur doit savoir qu'elle est passée : SQ13 amène la tâche à l'étape 22, et X22 est l'un des signaux de fin d'aiguillage.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La tâche d'aiguillage du type 2 est : 14 —X4 et pièce de type 2→ 15 [YV3] —SQ13→ 16 —X1→ 14, et le coordinateur lance l'aiguillage à son étape 4. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 16 informe le coordinateur que la pièce est évacuée"
+        },
+        {
+          "id": "b",
+          "text": "La tâche peut démarrer quand le coordinateur est à l'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "La tâche revient à 14 quand le coordinateur est à son étape 1"
+        },
+        {
+          "id": "d",
+          "text": "La sortie YV3 reste active à l'étape 16"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "L'étape 16, sans action, est l'attente dont la variable X16 sert de réponse ; la tâche repart de 14 sur X1. Elle ne démarre qu'avec X4 (étape 4), jamais à l'étape 2, et YV3 n'est commandée qu'à l'étape 15.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Après son étape 4 « aiguillage », le coordinateur d'un tri revient à l'étape 1 sur X13+X16+X19+X22, les quatre variables de fin des tâches d'aiguillage. Que signifie cette réceptivité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'une des quatre tâches a signalé sa fin"
+        },
+        {
+          "id": "b",
+          "text": "Les quatre tâches ont toutes signalé leur fin"
+        },
+        {
+          "id": "c",
+          "text": "Les quatre tâches sont lancées en même temps"
+        },
+        {
+          "id": "d",
+          "text": "Aucune des quatre tâches n'est en cours"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le signe + se lit « ou » : une seule pièce est triée à la fois, donc une seule tâche d'aiguillage travaille, et sa fin suffit. « Toutes » s'écrirait avec le produit des quatre variables, qui ne serait jamais vrai ici.",
+      "difficulty": 1
+    }
+  ]
+}

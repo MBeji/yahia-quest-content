@@ -1,0 +1,148 @@
+{
+  "title": "⚔️ Mission boss ⭐⭐⭐ : différentiel, saturation et capteurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "134-141, 153",
+    "items": [
+      "Activités 4 et 8",
+      "Résumé (montages en régime linéaire)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un amplificateur différentiel à A.L.I. idéal a, des deux côtés, R1 = 2 kΩ (en entrée) et R2 = 10 kΩ (réaction et mise à la masse). Ve1 = 1,3 V passe par e−, Ve2 = 1,9 V par e+ ; alimentation ±12 V. Calculer Vs, en volts.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.01,
+        "unit": "V"
+      },
+      "explanation": "Vs = (R2/R1) × (Ve2 − Ve1) = 5 × (1,9 − 1,3) = 3 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Dans un amplificateur différentiel (Ve1 par R1 sur e−, R2 en réaction ; Ve2 par R1 sur e+, R2 de e+ à la masse), ordonne les étapes qui établissent puis valident l'expression de Vs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer V(e+) par le diviseur de tension sur Ve2"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier que la valeur de Vs obtenue reste entre −V et +V"
+        },
+        {
+          "id": "c",
+          "text": "Poser V(e−) = V(e+), puisque la réaction est négative"
+        },
+        {
+          "id": "d",
+          "text": "Calculer le courant dans R1 entre Ve1 et e−"
+        },
+        {
+          "id": "e",
+          "text": "Tirer Vs de la maille contenant R2, avec i− = 0"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "c",
+          "d",
+          "e",
+          "b"
+        ]
+      },
+      "explanation": "On connaît d'abord e+ (diviseur), on en déduit e− (Vd = 0), puis le courant dans R1, puis Vs à travers R2. Le contrôle de saturation ne peut se faire qu'après.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un inverseur à A.L.I. idéal a R1 = 1 kΩ et R2 = 15 kΩ, alimentation ±12 V. On applique Ve = +1 V. Que vaut la sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vs = −15 V"
+        },
+        {
+          "id": "b",
+          "text": "Vs = −12 V"
+        },
+        {
+          "id": "c",
+          "text": "Vs = +12 V"
+        },
+        {
+          "id": "d",
+          "text": "Vs = +15 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La relation linéaire donnerait −15 V, hors de ±12 V : la sortie est saturée à −12 V. Le signe est celui de l'inverseur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut un inverseur qui ne sature jamais pour une entrée d'amplitude maximale 1,5 V, sous ±12 V, avec le plus grand gain possible. R1 = 3,3 kΩ. Quelle est la plus grande valeur de R2, en kΩ ?",
+      "answerKey": {
+        "value": 26.4,
+        "tolerance": 0.1,
+        "unit": "kΩ"
+      },
+      "explanation": "Il faut |Vs| = (R2/R1) × 1,5 ≤ 12, soit R2/R1 ≤ 8 : R2 = 8 × 3,3 = 26,4 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un sommateur non inverseur à A.L.I. idéal reçoit Ve1 = 0,4 V et Ve2 = 0,7 V par deux résistances égales sur e+ ; sur e−, R1 = 2 kΩ va à la masse et R2 = 10 kΩ à la sortie. Alimentation ±12 V. Que vaut Vs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vs = 6,6 V"
+        },
+        {
+          "id": "b",
+          "text": "Vs = 5,5 V"
+        },
+        {
+          "id": "c",
+          "text": "Vs = 3,3 V"
+        },
+        {
+          "id": "d",
+          "text": "Vs = −5,5 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V(e+) = (0,4 + 0,7)/2 = 0,55 V, puis Vs = (1 + 10/2) × 0,55 = 6 × 0,55 = 3,3 V. Oublier la moyenne donne 6,6 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une photodiode injecte un courant Ie = 40 µA vers le nœud e− d'un convertisseur courant-tension (A.L.I. idéal, e+ à la masse, résistance de réaction R = 150 kΩ, alimentation ±12 V). Que vaut Vs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vs = −12 V"
+        },
+        {
+          "id": "b",
+          "text": "Vs = −0,6 V"
+        },
+        {
+          "id": "c",
+          "text": "Vs = −6 V"
+        },
+        {
+          "id": "d",
+          "text": "Vs = +6 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Vs = −R × Ie = −150 000 × 0,000040 = −6 V, dans la plage ±12 V.",
+      "difficulty": 3
+    }
+  ]
+}
