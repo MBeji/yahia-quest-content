@@ -383,8 +383,8 @@ Les paliers à 24 et à 12 mmol·L⁻¹ se lisent sur l'axe vertical, et la pent
 :::
 
 ::: methode
-**Attribuer des courbes d'avancement à des expériences** — (1) Pour chaque expérience, on construit le tableau en avancement volumique, on identifie le réactif limitant et on en déduit le palier y_f. (2) On regroupe les courbes de même palier. (3) Dans un groupe, le réactif limitant est le même et seule change une condition qui joue sur la vitesse sans changer le palier (température, catalyseur, concentration d'un réactif en excès) : la courbe la plus raide au départ est la plus favorisée. (4) La vitesse volumique initiale est la pente de la tangente en t = 0, lue sur deux points de cette tangente.
-Cas limite : si deux expériences diffèrent par la température et par la concentration à la fois, la pente seule ne dit pas laquelle est la plus rapide sans mesure.
+**Attribuer des courbes d'avancement à des expériences** — (1) Pour chaque expérience, on construit le tableau en avancement volumique, on identifie le réactif limitant et on en déduit le palier y_f. (2) On regroupe les courbes de même palier. (3) Dans un groupe, le réactif limitant est le même et seule change une condition qui joue sur la vitesse sans changer le palier (température, catalyseur, concentration d'un réactif en excès) : la courbe la plus raide au départ est la plus favorisée. (4) La vitesse volumique initiale est la pente de la tangente en t = 0, lue sur deux points de cette tangente. (5) Pour savoir si la réaction est allée jusqu'au bout, on compare le palier x_f à x_max, calculé avec le réactif limitant : si x_f = x_max, la réaction est totale ; si x_f < x_max, elle est dite **limitée** (équation écrite avec ⇌, étudiée au chapitre 4).
+Cas limite : si deux expériences diffèrent à la fois par la température et par la concentration, la courbe la plus raide est bien la plus rapide, mais on ne peut attribuer l'écart à un seul des deux facteurs.
 :::
 
 ::: verifie À toi : prévoir deux paliers
