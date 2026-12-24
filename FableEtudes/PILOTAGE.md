@@ -214,7 +214,7 @@ Lecture des colonnes :
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 35 missions sur 66 publiées (ch.01-03, 05, 06, 08, 11) | ch.04, 07, 09 : 31 missions en audit |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
 | svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
-| technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | 33/41 (génie mécanique 25/25 ; génie électrique 8/16, ch. 26-33, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 23 de génie électrique | génie électrique : ch. 34-41 (A.L.I., réseau triphasé, moteurs, hacheur) et leurs missions, en cours |
+| technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | ✅ 41/41 (génie mécanique 25, génie électrique 16, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 63 de génie électrique | — ; questions d'examen écartées (hors manuel, schéma non restituable, réponse non certaine) : `ROUTAGE-MISSIONS.md` de la campagne |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
@@ -223,7 +223,6 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 lus à l'image (240 pages), fiche validée R-7 | ch. 26-33 livrés le 2026-12-24 ; ch. 34-41 en cours |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |
 | Bac, toutes sections | arabe (tronc commun) | manuel `201403` au Drive | rien — fiche à ouvrir |

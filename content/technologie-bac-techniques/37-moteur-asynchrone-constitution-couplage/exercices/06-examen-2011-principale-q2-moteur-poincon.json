@@ -1,0 +1,75 @@
+{
+  "title": "🏛️ Bac 2011 principale · Moteur du poinçon ⭐⭐⭐ : couplage, pôles, glissement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Le moteur est alimenté par un réseau triphasé 230/400 V (tension simple / composée). Comment coupler ses enroulements ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En triangle, chaque enroulement sous 400 V"
+        },
+        {
+          "id": "b",
+          "text": "En triangle, chaque enroulement sous 230 V"
+        },
+        {
+          "id": "c",
+          "text": "En étoile, chaque enroulement sous 400 V"
+        },
+        {
+          "id": "d",
+          "text": "En étoile, chaque enroulement sous 230 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ 230 signifie qu'un enroulement supporte 230 V, la tension simple du réseau : couplage étoile (Y 400 V).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Quel est le nombre de pôles du stator ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "La vitesse de synchronisme juste au-dessus de 1400 tr/min est 1500 tr/min : p = 50 × 60 / 1500 = 2, soit 4 pôles.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). La plaque du moteur Mt2 du poinçon porte trois lignes, à 50 Hz : Δ 220 / Y 380 V, 1390 tr/min ; Δ 230 / Y 400 V, 1400 tr/min ; Δ 240 / Y 415 V, 1415 tr/min. Le moteur est couplé comme il convient sur un réseau de 415 V entre phases. Calculer son glissement nominal en pourcentage, arrondi au centième.",
+      "answerKey": {
+        "value": 5.67,
+        "tolerance": 0.02,
+        "unit": "%"
+      },
+      "explanation": "Sous 415 V entre phases, le couplage est l'étoile et on lit la troisième ligne : 1415 tr/min. ns = 1500 tr/min, donc g = 85 / 1500 ≈ 5,67 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Couplé comme il convient sur le réseau 230/400 V, au régime nominal, quel courant J, en ampères, traverse un enroulement ?",
+      "answerKey": {
+        "value": 1.9,
+        "unit": "A"
+      },
+      "explanation": "En étoile, on lit le courant 1,9 A de la plaque et J = I.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Au régime nominal sur le réseau 230/400 V (tension simple / composée), avec le couplage qui convient, calculer le rendement (puissance utile / puissance absorbée) en pourcentage, arrondi au dixième. On rappelle que Pa = √3 × U × I × cos φ.",
+      "answerKey": {
+        "value": 68.6,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "Pa = √3 × 400 × 1,9 × 0,83 ≈ 1093 W, puis η = 750 / 1093 ≈ 0,686, soit 68,6 %.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "title": "🔁 Révision ⭐⭐ : hystérésis, astable et comparateur intégré",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "142-151, 154-155",
+    "items": [
+      "Activités 9 à 13",
+      "Résumé (saturé, programmée)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Dans un thermostat, la tension d'un capteur tremble légèrement autour de la consigne. Qu'apporte un comparateur à hystérésis par rapport à un comparateur à simple seuil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il amplifie le tremblement pour le rendre mesurable"
+        },
+        {
+          "id": "b",
+          "text": "Il évite les battements du relais près de la consigne"
+        },
+        {
+          "id": "c",
+          "text": "Il supprime la saturation de la sortie de l'amplificateur"
+        },
+        {
+          "id": "d",
+          "text": "Il rend la sortie proportionnelle à la température"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec deux seuils écartés, une petite variation ne suffit pas à revenir sur l'état précédent : le relais ne claque plus sans arrêt.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur le chronogramme d'un astable, on lit TH = 0,3 ms et TL = 0,5 ms. Calculer la fréquence du signal, en hertz.",
+      "answerKey": {
+        "value": 1250,
+        "unit": "Hz"
+      },
+      "explanation": "T = 0,3 + 0,5 = 0,8 ms, donc f = 1/0,0008 = 1250 Hz.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Registre CMCON du PIC16F876A : associe chaque champ à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "C1OUT"
+        },
+        {
+          "id": "l2",
+          "text": "C2INV"
+        },
+        {
+          "id": "l3",
+          "text": "CIS"
+        },
+        {
+          "id": "l4",
+          "text": "CM2:CM0"
+        },
+        {
+          "id": "r1",
+          "text": "Choix du mode des deux comparateurs"
+        },
+        {
+          "id": "r2",
+          "text": "État de la sortie du comparateur C1"
+        },
+        {
+          "id": "r3",
+          "text": "Multiplexage des entrées RA0/RA3 et RA1/RA2"
+        },
+        {
+          "id": "r4",
+          "text": "Inversion de la sortie du comparateur C2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "C1OUT contient la sortie de C1, C2INV inverse celle de C2, CIS multiplexe les entrées et CM2:CM0 fixe le mode.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un programme pour PIC16F876A écrit CMCON = 0x13 (mode 011, sorties sur RA4 et RA5). Que réalise ce réglage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C1 et C2 ont tous deux une sortie inversée"
+        },
+        {
+          "id": "b",
+          "text": "C2 seul a sa sortie inversée"
+        },
+        {
+          "id": "c",
+          "text": "C1 seul a sa sortie inversée"
+        },
+        {
+          "id": "d",
+          "text": "Aucune sortie n'est inversée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "0x13 = 0b00010011 : le bit 4 (C1INV) est à 1, le bit 5 (C2INV) à 0. Les trois bits de droite valent 011.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cinq résistances de 1 kΩ en série entre 10 V et la masse fournissent quatre références à quatre comparateurs non inverseurs à A.L.I. idéal, alimentés entre 5 V et la masse. Tous reçoivent Ve = 6,5 V sur e+. Combien de sorties sont à 5 V ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les références sont 8, 6, 4 et 2 V. Ve = 6,5 V dépasse 6, 4 et 2 V : 3 sorties à l'état haut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un astable à A.L.I. idéal, on augmente la résistance R placée entre la sortie et e− (R1 et R2 du pont sur e+ inchangées). Quel est l'effet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La période augmente, les seuils sont inchangés"
+        },
+        {
+          "id": "b",
+          "text": "La période diminue, les seuils sont inchangés"
+        },
+        {
+          "id": "c",
+          "text": "La période est inchangée, les seuils s'écartent"
+        },
+        {
+          "id": "d",
+          "text": "La période diminue et les seuils se rapprochent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R règle la vitesse de charge de C : plus elle est grande, plus la charge est lente. Les seuils ne dépendent que de R1, R2 et Vsat.",
+      "difficulty": 2
+    }
+  ]
+}

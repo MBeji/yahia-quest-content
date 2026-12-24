@@ -1,0 +1,169 @@
+{
+  "title": "Test de compréhension ⭐ : le hacheur série",
+  "questions": [
+    {
+      "prompt": "Quel type de conversion un hacheur série réalise-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D'une tension alternative en tension continue"
+        },
+        {
+          "id": "b",
+          "text": "D'une tension continue en tension alternative"
+        },
+        {
+          "id": "c",
+          "text": "D'une tension continue fixe en continue réglable"
+        },
+        {
+          "id": "d",
+          "text": "D'une tension alternative fixe en alternative réglable"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le hacheur est un convertisseur continu – continu : il part d'une tension fixe et délivre une tension dont la valeur moyenne se règle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un hacheur série qui alimente un moteur, à quoi sert la diode D placée en parallèle sur la charge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À laisser circuler le courant quand H s'ouvre"
+        },
+        {
+          "id": "b",
+          "text": "À lisser le courant quand H reste fermé"
+        },
+        {
+          "id": "c",
+          "text": "À commander l'ouverture périodique de H"
+        },
+        {
+          "id": "d",
+          "text": "À augmenter la tension que la source fournit à la charge"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C'est la diode de roue libre : à l'ouverture de H, le courant entretenu par la bobine se referme par elle, ce qui protège le transistor des surtensions.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série ferme son interrupteur pendant 6,5 ms à chaque période de 10 ms. Que vaut le rapport cyclique α ?",
+      "answerKey": {
+        "value": 0.65,
+        "tolerance": 0.005
+      },
+      "explanation": "α = tf / T = 6,5 / 10 = 0,65.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Hacheur série à composants parfaits. Associe chaque grandeur à sa valeur pendant que H est ouvert et que la diode conduit (i est le courant de la charge, U la tension de la source).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Tension aux bornes de H"
+        },
+        {
+          "id": "l2",
+          "text": "Tension aux bornes de la charge"
+        },
+        {
+          "id": "l3",
+          "text": "Courant dans H"
+        },
+        {
+          "id": "l4",
+          "text": "Courant dans la diode"
+        },
+        {
+          "id": "r1",
+          "text": "U"
+        },
+        {
+          "id": "r2",
+          "text": "0 V"
+        },
+        {
+          "id": "r3",
+          "text": "0 A"
+        },
+        {
+          "id": "r4",
+          "text": "i"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "H ouvert ne laisse rien passer et supporte la source ; la diode parfaite passante impose une tension nulle à la charge et porte tout son courant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série est alimenté sous U = 48 V avec un rapport cyclique α = 0,35. Que vaut la tension moyenne aux bornes de la charge, en volts ?",
+      "answerKey": {
+        "value": 16.8,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Vmoy = α × U = 0,35 × 48 = 16,8 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un hacheur série à fréquence fixe alimentant un moteur, on augmente α sans toucher à la source. Coche ce qui augmente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tension moyenne aux bornes du moteur"
+        },
+        {
+          "id": "b",
+          "text": "La durée de fermeture de H à chaque période"
+        },
+        {
+          "id": "c",
+          "text": "La tension U de la source"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse du moteur"
+        },
+        {
+          "id": "e",
+          "text": "La fréquence de découpage"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Avec α, la durée tf = α × T s'allonge, donc la moyenne α × U monte et le moteur accélère. La source et la fréquence restent inchangées.",
+      "difficulty": 2
+    }
+  ]
+}

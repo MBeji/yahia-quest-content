@@ -1,0 +1,147 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le bilan complet d'un moteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "208-216, 221, 234",
+    "items": [
+      "Activité 2 (bilan de puissances)",
+      "Activité 3 (essais)",
+      "Activité 4 (rendement)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un induit de résistance R = 1,5 Ω, alimenté sous 180 V, absorbe à vide I0 = 1,2 A. Que valent les pertes constantes pc, en watts, arrondies au dixième ?",
+      "answerKey": {
+        "value": 213.8,
+        "tolerance": 0.6,
+        "unit": "W"
+      },
+      "explanation": "E'0 = U − R × I0 = 180 − 1,8 = 178,2 V, puis pc = E'0 × I0 = 178,2 × 1,2 ≈ 213,8 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour trouver le rendement d'un moteur à aimant permanent au laboratoire, remets ces cinq étapes dans l'ordre où chacune dispose de ce dont elle a besoin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer E'0 = U − R × I0 à partir de l'essai à vide"
+        },
+        {
+          "id": "b",
+          "text": "Mesurer à chaud la résistance R de l'induit"
+        },
+        {
+          "id": "c",
+          "text": "Calculer les pertes constantes pc = E'0 × I0"
+        },
+        {
+          "id": "d",
+          "text": "Diviser Pu par U × I pour obtenir η"
+        },
+        {
+          "id": "e",
+          "text": "En charge, calculer Pu = U × I − R × I² − pc"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "c",
+          "e",
+          "d"
+        ]
+      },
+      "explanation": "R est nécessaire au calcul de E'0 ; E'0 donne pc ; pc entre dans Pu ; le rendement, rapport de Pu à la puissance absorbée, vient en dernier.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à excitation indépendante a pour résistance d'induit R = 1,5 Ω ; induit et inducteur sont sous 180 V. En charge, l'induit absorbe I = 8 A, l'inducteur i = 0,5 A, et les pertes constantes valent 178,5 W. Calcule le rendement du moteur, en pour cent, arrondi au dixième.",
+      "answerKey": {
+        "value": 76.2,
+        "tolerance": 0.2,
+        "unit": "%"
+      },
+      "explanation": "Pem = 180 × 8 − 1,5 × 64 = 1344 W ; Pu = 1344 − 178,5 = 1165,5 W ; Pa = 180 × 8 + 180 × 0,5 = 1530 W. Le rendement vaut 1165,5 / 1530 ≈ 76,2 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur en charge tourne à 1800 tr/min ; son induit, de résistance 1,5 Ω, absorbe 8 A sous 180 V et ses pertes constantes valent 178,5 W. Calcule le couple utile Tu, en N·m, arrondi au centième.",
+      "answerKey": {
+        "value": 6.18,
+        "tolerance": 0.03,
+        "unit": "N·m"
+      },
+      "explanation": "Pu = 180 × 8 − 1,5 × 8² − 178,5 = 1165,5 W ; Ω = 2π × 1800 / 60 ≈ 188,5 rad/s ; Tu = 1165,5 / 188,5 ≈ 6,18 N·m.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un induit alimenté sous 180 V absorbe 8 A ; R = 1,5 Ω. L'inducteur bobiné, sous 180 V, absorbe 0,5 A. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La f.c.é.m vaut 168 V"
+        },
+        {
+          "id": "b",
+          "text": "Les pertes Joule dans l'induit valent 96 W"
+        },
+        {
+          "id": "c",
+          "text": "Toute la puissance de l'inducteur est perdue en chaleur"
+        },
+        {
+          "id": "d",
+          "text": "La puissance électromagnétique vaut 1440 W"
+        },
+        {
+          "id": "e",
+          "text": "La puissance utile est égale à la puissance électromagnétique"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "E' = 180 − 1,5 × 8 = 168 V et pjI = 1,5 × 64 = 96 W. Les 90 W de l'inducteur sont des pertes Joule. Pem = 1440 − 96 = 1344 W, et il faut encore retirer les pertes constantes pour obtenir Pu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève affirme, pour un induit : « à vide, I0 = 1 A est faible, donc U × I0 est entièrement des pertes constantes ». Sous 180 V avec R = 20 Ω, quelle correction apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Retrancher R × I0² = 20 W : pc = 160 W"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter R × I0² = 20 W : pc = 200 W"
+        },
+        {
+          "id": "c",
+          "text": "Retrancher R × I0 = 20 W deux fois : pc = 140 W"
+        },
+        {
+          "id": "d",
+          "text": "Ne rien changer : pc = 180 W"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À vide, l'induit dissipe encore R × I0² = 20 × 1² = 20 W dans sa résistance. Les pertes constantes valent donc 180 − 20 = 160 W, soit E'0 × I0 avec E'0 = 160 V.",
+      "difficulty": 3
+    }
+  ]
+}
