@@ -49,4 +49,11 @@ noyau atomique, est mobilisé par les exercices de réactions nucléaires). Regi
   chaque question pose une tâche différente.
 - Étiquettes d'erreur propres à la physique du Bac (RC, RL, oscillations, ondes) absentes du
   registre : options laissées sans étiquette, liste dans le rapport de campagne.
-- Tranches 2 (chapitres 04 et 07) et 3 (chapitres 09 et 11) : à venir.
+- 2026-12-24, **tranches 2 et 3** : 45 missions (chapitres 04, 07, 09, 11) ; les 21 de la tranche 1
+  reprises de la PR #1080, ré-auditées et corrigées. Auteurs sonnet, auditeurs opus par chapitre,
+  revérification des points corrigés : 0 clé fausse à l'audit sur les 66 missions.
+- Écarts au sujet : 2012 principale ex. 3, figure 3 lue comme un spectre d'émission ; 2015
+  principale ex. 2, question 3c non posée dans la mission (couverte par la mission du 2014 contrôle
+  et le défi du chapitre 09) ; 2013 principale ex. 1, résistance r non demandée (données incompatibles,
+  figure non transcrite) ; 2014 principale ex. 1, claquage jugé sur la tension crête ; 2013 contrôle
+  ex. 2, demi-vie du thorium citée telle que dans le texte officiel (valeur admise en explication).
