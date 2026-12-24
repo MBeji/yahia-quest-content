@@ -319,7 +319,7 @@ Dans le cœur d'un réacteur, un neutron lent frappe un noyau d'uranium 235 : ce
 Pourquoi un neutron suffit-il à déclencher une fission, et comment une seule fission peut-elle en provoquer des milliards ?
 
 ::: definition
-**Fission nucléaire** — La fission est une réaction nucléaire **provoquée** au cours de laquelle un noyau lourd, frappé par un neutron lent, se scinde en deux noyaux plus légers de masses comparables, en libérant des neutrons. Les noyaux qui en sont capables, comme ²³⁵₉₂U, ²³³₉₂U et ²³⁹₉₄Pu, sont dits **fissiles**. L'équation générale est :
+**Fission nucléaire** — La fission étudiée ici est une réaction nucléaire **provoquée** au cours de laquelle un noyau lourd, frappé par un neutron lent, se scinde en deux noyaux plus légers de masses comparables, en libérant des neutrons. Les noyaux qui en sont capables, comme ²³⁵₉₂U, ²³³₉₂U et ²³⁹₉₄Pu, sont dits **fissiles**. L'équation générale est :
 
 $$ ¹₀n + ᴬ_Z X → ᴬ¹_Z₁ X₁ + ᴬ²_Z₂ X₂ + k ¹₀n $$
 
@@ -361,7 +361,7 @@ La figure suit les neutrons : chaque fission en libère deux (dans l'exemple ci-
 :::
 
 ::: propriete
-**Ce qui reste vrai** — Dans toute fission, la somme des Z des deux fragments est égale à Z du noyau lourd, et la somme des A des fragments et des neutrons émis est A + 1. Plusieurs couples de fragments sont possibles pour un même noyau (étapes 1 et 2). Cas limite : sans neutron incident, un noyau fissile comme ²³⁵U ne se scinde pas ; la fission est une réaction provoquée, pas une radioactivité spontanée.
+**Ce qui reste vrai** — Dans toute fission, la somme des Z des deux fragments est égale à Z du noyau lourd, et la somme des A des fragments et des neutrons émis est A + 1. Plusieurs couples de fragments sont possibles pour un même noyau (étapes 1 et 2). Cas limite : la fission des réacteurs est provoquée par un neutron ; quelques noyaux très lourds peuvent aussi se scinder sans projectile (fission spontanée), mais c'est rare.
 :::
 
 ::: verifie À toi : le plutonium 239
