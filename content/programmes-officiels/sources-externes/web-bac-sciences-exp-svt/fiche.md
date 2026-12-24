@@ -16,7 +16,8 @@ Les sessions **2009 à 2019**, principale et contrôle : 22 sujets, transcrits s
 `examens-nationaux/bac-sciences-exp/svt/`. Les sessions 2020 et suivantes sont absentes du Drive.
 
 **97 missions** : 69 exercices, une mission chacun, au chapitre le plus avancé qu'il mobilise, et
-28 lots qui regroupent par chapitre 178 items de QCM officiels. Registre : `gisement.json`.
+28 lots qui regroupent par chapitre les items de QCM officiels. Les 17 items écartés (doublons, ou plusieurs
+réponses défendables) sont au registre avec leur motif. Registre : `gisement.json`.
 
 Les valeurs lues à l'œil sur un graphique sont marquées « lu ≈ » dans les transcriptions : aucune
 ne sert de clé exacte.
