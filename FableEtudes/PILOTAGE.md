@@ -198,7 +198,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
 | anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 40/42 | ❌ à faire | écrire 2 chapitre(s) ; missions d'examen |
-| francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
+| francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06) | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
@@ -242,7 +242,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
   l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
   2009-2019 sont déjà transcrits, seule leur partie chimie a ses missions) ; chimie de Sciences
   expérimentales ; informatique ; technologie ; philosophie (sections scientifiques) ;
-  français ; anglais.
+  anglais.
 - **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
   mathématiques de Sciences expérimentales,
   session principale 2015 (PDF illisible à la source).
@@ -308,7 +308,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 
 | Trace | Où |
 | --- | --- |
-| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 13 couples : 4 en 6ᵉ, 5 en 9ᵉ, 4 au Bac |
+| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 14 couples : 4 en 6ᵉ, 5 en 9ᵉ, 5 au Bac |
 | Transcriptions des sujets officiels | `content/programmes-officiels/examens-nationaux/<niveau>/<matière>/<session>.md` |
 | Fiches de programme et leur suivi (statut, R-7) | `content/programmes-officiels/programme/`, `suivi/<niveau>.json`, `manifest/<niveau>.json` |
 | Épreuves blanches | `content/mock-exams.json`, recomposé par `campagnes/epreuves-9eme/compose-mock-exams.py` |
@@ -323,6 +323,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
+| Bac français : missions d'examen (5 rapports d'audit) | `campagnes/french-bac/` |
 | Fiqh (parcours libre) | `campagnes/fiqh-risala/` |
 | Justesse et lisibilité mesurées du corpus | `stabilisation-2026-12/` |
 | Annexe de méthode (règles R-x, T-x, § B2) | `METHODE-GENERATION-CONTENU.md` |

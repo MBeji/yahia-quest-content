@@ -63,6 +63,8 @@ C'est le même mécanisme dans les images. Le manuel donne une **symbolique des 
 
 **L'infinitif substantivé** : « Précédés de l'article, certains infinitifs prennent le caractère de véritables substantifs : _le manger, le boire, le dormir, le coucher, le dîner, le savoir-faire, le parler, le devoir, le pouvoir, l'être, le paraître_. »
 
+Une autre figure se rencontre à l'examen, **l'oxymore** : deux mots de sens opposés réunis dans un même groupe (_une obscure clarté_, Corneille).
+
 Et un procédé de clôture, **la chute** : une fin inattendue, en décalage avec ce qui précède, qui crée un effet de surprise et oblige à relire.
 
 Enfin, le manuel oppose deux mots qu'on confond. Une **sensation** est une « perception physique ressentie par l'un des cinq sens (goût, odorat, ouïe, toucher, vue) » ; un **sentiment** est un « état affectif stable et durable résultant de sensations, d'impressions, d'émotions… ». Le froid, le tremblement, la chaleur sont des sensations ; l'amour, la colère, le désespoir sont des sentiments. La sensation est l'outil de base de toute description qui cherche à faire éprouver.
