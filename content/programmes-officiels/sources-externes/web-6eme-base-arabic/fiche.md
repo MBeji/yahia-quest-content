@@ -50,9 +50,8 @@ langue 6, production écrite 8. Barème par question imprimé en 2020, 2021, 202
 - **Chapitres jamais visés par une question propre** : 02, 04, 07, 13. Le 19 n'est touché que par deux
   questions d'avis (2020, 2023), traitées avec leur texte.
 
-**Neuf questions écartées**, hors programme de 6ᵉ (acquis de 5ᵉ, ou schèmes que le manuel n'enseigne
-pas) : 2008 (2-3أ), 2009 (2-2أ, 2-3), 2010 (2-1ج), 2012 (2-1ب), 2015 (2-7), 2016 (2-3), 2020 (2-1أ et
-2-1ب). Les autres questions perdent seulement leurs éléments hors programme (الحال, المفعول لأجله,
+**Huit questions écartées**, hors programme de 6ᵉ (acquis de 5ᵉ, ou schèmes que le manuel n'enseigne
+pas) : 2008 (2-3أ), 2009 (2-2أ, 2-3), 2010 (2-1ج), 2012 (2-1ب), 2015 (2-7), 2016 (2-3), 2020 (2-1أ). Les autres questions perdent seulement leurs éléments hors programme (الحال, المفعول لأجله,
 dérivés du verbe أجوف…), signalés dans chaque transcription.
 
 ## 4. Plan
