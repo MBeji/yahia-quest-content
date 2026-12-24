@@ -1,0 +1,151 @@
+{
+  "title": "🏛️ Bac 2013 principale · Parking ⭐⭐⭐ : compteur-décompteur 74192 et comparaison",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Parking à accès contrôlé (bac 2013, principale). Deux 74192 en cascade comptent les places occupées : capteur d'entrée Ev, capteur de sortie Sv. Document du 74192 (BCD) : comptage sur front montant de UP (DOWN à 1), décomptage sur front montant de DOWN (UP à 1), /LOAD = 0 charge A B C D, CLR = 1 remet à zéro, sans attendre d'impulsion. Quel est le rôle des entrées CLR et /LOAD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CLR remet à zéro à 0 ; /LOAD charge à 1"
+        },
+        {
+          "id": "b",
+          "text": "CLR charge à 1 ; /LOAD remet à zéro à 0"
+        },
+        {
+          "id": "c",
+          "text": "CLR bloque à 1 ; /LOAD valide à 0"
+        },
+        {
+          "id": "d",
+          "text": "CLR remet à zéro à 1 ; /LOAD charge à 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "CLR est la remise à zéro, active à 1. La barre de /LOAD indique un chargement des données A B C D au niveau 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parking à accès contrôlé (bac 2013, principale). Deux 74192 en cascade comptent les places occupées : capteur d'entrée Ev, capteur de sortie Sv. Le nombre No est comparé à Nd ; les sorties du comparateur sont a (No<Nd), b (No=Nd) et c (No>Nd). Le feu vert Fv s'allume quand il reste des places (No<Nd), le feu rouge Fr quand No = Nd. Quelles équations conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fv = b et Fr = a"
+        },
+        {
+          "id": "b",
+          "text": "Fv = c et Fr = b"
+        },
+        {
+          "id": "c",
+          "text": "Fv = a et Fr = b"
+        },
+        {
+          "id": "d",
+          "text": "Fv = a et Fr = c"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le cahier des charges donne Fv pour No < Nd, qui est la sortie a, et Fr pour No = Nd, qui est la sortie b.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Parking à accès contrôlé (bac 2013, principale). Deux 74192 en cascade comptent les places occupées : capteur d'entrée Ev, capteur de sortie Sv. Document du 74192 (BCD) : comptage sur front montant de UP (DOWN à 1), décomptage sur front montant de DOWN (UP à 1), /LOAD = 0 charge A B C D, CLR = 1 remet à zéro, sans attendre d'impulsion. Associe chaque signal à la broche du 74192 des unités, ou à la liaison, qui lui convient dans ce montage.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Impulsions de Ev"
+        },
+        {
+          "id": "l2",
+          "text": "Impulsions de Sv"
+        },
+        {
+          "id": "l3",
+          "text": "/LOAD"
+        },
+        {
+          "id": "l4",
+          "text": "A, B, C, D"
+        },
+        {
+          "id": "r1",
+          "text": "Reliées à la masse"
+        },
+        {
+          "id": "r2",
+          "text": "DOWN"
+        },
+        {
+          "id": "r3",
+          "text": "Reliée à Vcc"
+        },
+        {
+          "id": "r4",
+          "text": "UP"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Une entrée incrémente : Ev va sur UP. Une sortie décrémente : Sv va sur DOWN. /LOAD reste à Vcc pour ne jamais charger, et A, B, C, D sont à la masse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Parking à accès contrôlé (bac 2013, principale). Deux 74192 en cascade comptent les places occupées : capteur d'entrée Ev, capteur de sortie Sv. Le nombre No de places occupées est comparé à Nd par deux 7485 en cascade : le premier compare les chiffres de poids faible X0 et Y0, le second les chiffres X1 et Y1 et reçoit les sorties du premier. Ses sorties sont a (A<B), b (A=B) et c (A>B), avec A = No et B = Nd. Que vaut (a, b, c) si X1 = Y1 et X0 < Y0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1, 0, 0)"
+        },
+        {
+          "id": "c",
+          "text": "(0, 1, 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1, 1, 0)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les chiffres de poids fort sont égaux : le second comparateur recopie le résultat du premier. X0 < Y0 donne A < B, donc a = 1, b = 0, c = 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Parking à accès contrôlé (bac 2013, principale). Deux 74192 en cascade comptent les places occupées : capteur d'entrée Ev, capteur de sortie Sv. Document du 74192 (BCD) : comptage sur front montant de UP (DOWN à 1), décomptage sur front montant de DOWN (UP à 1), /LOAD = 0 charge A B C D, CLR = 1 remet à zéro, sans attendre d'impulsion. Les quatre sorties des unités sont X0 à X3, celles des dizaines X4 à X7 (poids décimaux 10, 20, 40, 80). La sortie X7 est reliée aux entrées CLR des deux circuits. Quel est le modulo du compteur ?\n<svg viewBox=\"0 0 355 135\"><title>Deux 74192 en cascade avec X7 rebouclée sur CLR</title><rect x=\"60\" y=\"50\" width=\"90\" height=\"60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"105\" y=\"76\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74192</text><text x=\"105\" y=\"92\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">unités</text><rect x=\"230\" y=\"50\" width=\"90\" height=\"60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"275\" y=\"76\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74192</text><text x=\"275\" y=\"92\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">dizaines</text><polyline points=\"150 65 230 65\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190\" y=\"58\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">CO → UP</text><polyline points=\"150 95 230 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190\" y=\"112\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">BO → DOWN</text><polyline points=\"20 65 60 65\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"36\" y=\"58\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">UP</text><polyline points=\"20 95 60 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"36\" y=\"112\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">DOWN</text><text x=\"105\" y=\"128\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">X3 X2 X1 X0</text><text x=\"275\" y=\"128\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">X7 X6 X5 X4</text><polyline points=\"320 80 345 80 345 22 105 22 105 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"275 22 275 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190\" y=\"15\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">X7 rebouclée sur les deux CLR</text></svg>",
+      "answerKey": {
+        "value": 80
+      },
+      "explanation": "X7 pèse 80 : elle passe à 1 pour la première fois à 80, qui est fugitif puisque CLR est asynchrone. Le compteur parcourt 0 à 79, soit 80 états.",
+      "difficulty": 3
+    }
+  ]
+}

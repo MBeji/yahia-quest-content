@@ -58,7 +58,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un programme MikroC, mode_veille est défini sur PORTB.B1. Tous les 8 débordements, le voyant doit changer d'état. Quelle instruction convient ?",
+      "prompt": "Dans un programme MikroC, mode_veille est défini sur PORTB.B1. Tous les 8 débordements, le voyant doit changer d'état. Le programme vient d'effacer T0IF. Quelle instruction convient ?",
       "options": [
         {
           "id": "a",
@@ -70,15 +70,15 @@
         },
         {
           "id": "c",
-          "text": "mode_veille = ~mode_veille;"
+          "text": "mode_veille = !mode_veille;"
         },
         {
           "id": "d",
-          "text": "mode_veille = ~INTCON.T0IF;"
+          "text": "mode_veille = !INTCON.T0IF;"
         }
       ],
       "correctOption": "c",
-      "explanation": "~ inverse l'état actuel du bit : allumé devient éteint et inversement. Écrire 1 ou 0 fige le voyant, et l'inverse de T0IF, effacé juste avant, vaut toujours 1.",
+      "explanation": "! inverse l'état actuel du bit : allumé devient éteint et inversement. Écrire 1 ou 0 fige le voyant, et l'inverse de T0IF, effacé juste avant, vaut toujours 1.",
       "difficulty": 2
     },
     {
@@ -95,7 +95,7 @@
         },
         {
           "id": "l3",
-          "text": "0x05"
+          "text": "0x06"
         },
         {
           "id": "l4",
@@ -107,7 +107,7 @@
         },
         {
           "id": "r2",
-          "text": "DIV = 64"
+          "text": "DIV = 128"
         },
         {
           "id": "r3",
@@ -138,7 +138,7 @@
           ]
         ]
       },
-      "explanation": "0x00 : PSA = 0, PS = 000, DIV = 2 ; 0x02 : PS = 010, DIV = 8 ; 0x05 : PS = 101, DIV = 64 ; 0x08 : PSA = 1, aucune prédivision, DIV = 1.",
+      "explanation": "0x00 : PSA = 0, PS = 000, DIV = 2 ; 0x02 : PS = 010, DIV = 8 ; 0x06 : PS = 110, DIV = 128 ; 0x08 : PSA = 1, aucune prédivision, DIV = 1.",
       "difficulty": 2
     },
     {
@@ -150,16 +150,12 @@
           "text": "Tester T0IF jusqu'à ce qu'il vaille 1"
         },
         {
-          "id": "b",
-          "text": "Écrire OPTION_REG"
-        },
-        {
           "id": "c",
           "text": "Effacer T0IF et incrémenter le compteur"
         },
         {
           "id": "d",
-          "text": "Mettre TMR0, T0IF et le compteur à 0"
+          "text": "Écrire OPTION_REG et mettre TMR0, T0IF et le compteur à 0"
         },
         {
           "id": "e",
@@ -168,14 +164,13 @@
       ],
       "answerKey": {
         "order": [
-          "b",
           "d",
           "a",
           "c",
           "e"
         ]
       },
-      "explanation": "On règle d'abord le Timer0, on part de valeurs nulles, puis on attend le débordement ; on efface T0IF et on compte, et on n'agit qu'une fois la consigne N atteinte.",
+      "explanation": "On règle le Timer0 et on part de valeurs nulles, puis on attend le débordement ; on efface T0IF et on compte, et on n'agit qu'une fois la consigne N atteinte.",
       "difficulty": 2
     }
   ]

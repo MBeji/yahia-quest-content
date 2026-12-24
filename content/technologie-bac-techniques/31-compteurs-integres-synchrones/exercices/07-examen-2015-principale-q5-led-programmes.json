@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2015 principale · Machine à pain ⭐⭐⭐ : 4516, préchargement et LED",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Le bouton Stop est relié à MR. Que valent Q3 Q2 Q1 Q0 quand MR passe à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0001"
+        },
+        {
+          "id": "b",
+          "text": "0000"
+        },
+        {
+          "id": "c",
+          "text": "1001"
+        },
+        {
+          "id": "d",
+          "text": "1111"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MR = H remet à zéro, quelles que soient les autres entrées : Q3 Q2 Q1 Q0 = 0000, ce qui allume la LED D0 de l'arrêt.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Comment faut-il régler U/D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À H, le circuit compte"
+        },
+        {
+          "id": "b",
+          "text": "À L, le circuit décompte"
+        },
+        {
+          "id": "c",
+          "text": "À L, le circuit compte"
+        },
+        {
+          "id": "d",
+          "text": "À H, le circuit décompte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numéro de programme augmente à chaque appui : le circuit compte. La table impose alors U/D = H.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Quel mot faut-il câbler sur D3 D2 D1 D0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0001"
+        },
+        {
+          "id": "b",
+          "text": "0000"
+        },
+        {
+          "id": "c",
+          "text": "1001"
+        },
+        {
+          "id": "d",
+          "text": "1010"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Après la 10e impulsion le compteur doit afficher le programme 1 : on précharge 0001. Avec 0000 on reviendrait à l'arrêt, ce que seul le bouton Stop doit faire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Les sorties Q0 à Q3 du compteur vont aux adresses A, B, C, D du 4514B. Document : E barré = L active la seule sortie Yn, n étant le nombre DCBA (Y0 à Y15) ; E barré = H met toutes les sorties à L ; EL reste à H. Quelle fonction réalise ce circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multiplexeur 16 vers 1"
+        },
+        {
+          "id": "b",
+          "text": "Démultiplexeur 1 vers 8"
+        },
+        {
+          "id": "c",
+          "text": "Démultiplexeur 1 vers 16"
+        },
+        {
+          "id": "d",
+          "text": "Compteur-décompteur binaire"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une entrée de donnée (E barré) est aiguillée vers une sortie parmi seize, choisie par les 4 bits d'adresse : c'est un démultiplexeur 1 vers 16. Un multiplexeur fait l'inverse, et 8 sorties demanderaient 3 adresses.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Quelle équation de préchargement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PL = Q3·Q0"
+        },
+        {
+          "id": "b",
+          "text": "PL = Q2·Q1·Q0"
+        },
+        {
+          "id": "c",
+          "text": "PL = Q3 + Q1"
+        },
+        {
+          "id": "d",
+          "text": "PL = Q3·Q1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le préchargement est asynchrone : on détecte 1010, soit Q3 et Q1 à 1. Q3·Q0 détecterait 9 et ferait disparaître le programme 9, et Q3 + Q1 rechargerait dès l'état 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain (bac 2015, principale). Un compteur 4516B piloté par le bouton Menu (sur CP) indique le numéro du programme, affiché par des LED à travers un 4514B. Table du 4516B : MR = H remet à zéro ; sinon PL = H précharge D3 D2 D1 D0 ; sinon, au front montant de CP avec CE = L, U/D = H compte et U/D = L décompte. Table voulue : à partir de 0000, les impulsions 1 à 9 donnent les programmes 1 à 9 ; la 10e produit un instant 1010, puis le compteur doit revenir au programme 1. Sans appui sur Stop, on est au programme 4. On appuie 12 fois sur Menu. Quel numéro de programme est alors sélectionné ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Le cycle établi est 1 à 9, soit 9 états. 4 + 12 = 16, et 16 − 9 = 7 : on est au programme 7.",
+      "difficulty": 3
+    }
+  ]
+}

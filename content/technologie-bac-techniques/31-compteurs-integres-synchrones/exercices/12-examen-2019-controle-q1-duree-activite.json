@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Activités sportives ⭐⭐⭐⭐ : décompteurs 74190 et initialisation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Machine d'activités sportives (bac 2019, contrôle). Des compteurs 74190 en décompteur BCD mesurent la durée d'un exercice, avec une horloge de période une minute. Durées prescrites pour un poids de [65, 80[ kg : 19 min de 20 à 35 ans, 14 min de 35 à 45, 10 min de 45 à 55. Quels mots charger (dizaines ; unités) pour 24 ans et 68 kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1001 ; 0001"
+        },
+        {
+          "id": "b",
+          "text": "0001 ; 0100"
+        },
+        {
+          "id": "c",
+          "text": "0001 ; 1001"
+        },
+        {
+          "id": "d",
+          "text": "0001 ; 0011"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "24 ans et 68 kg donnent 19 min : dizaines 1 = 0001 et unités 9 = 1001. Le mot 0001 0011 code 13.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Machine d'activités sportives (bac 2019, contrôle). Des compteurs 74190 en décompteur BCD mesurent la durée d'un exercice, avec une horloge de période une minute. Table : /CTEN = 1 bloque ; /LOAD = 0 charge ; D/U = 1 décompte. Associe chaque mode au jeu de commandes (CLK, D/U, /CTEN, /LOAD).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Blocage"
+        },
+        {
+          "id": "l2",
+          "text": "Chargement"
+        },
+        {
+          "id": "l3",
+          "text": "Décomptage"
+        },
+        {
+          "id": "r1",
+          "text": "X, X, X, 0"
+        },
+        {
+          "id": "r2",
+          "text": "↑, 1, 0, 1"
+        },
+        {
+          "id": "r3",
+          "text": "X, X, 1, 1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le blocage vient de /CTEN = 1 ; le chargement de /LOAD = 0, sans horloge ; le décomptage demande un front, D/U = 1, /CTEN = 0 et /LOAD = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine d'activités sportives (bac 2019, contrôle). Des compteurs 74190 en décompteur BCD mesurent la durée d'un exercice, avec une horloge de période une minute. Document du 74190 : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D ; sinon, au front montant de CLK, D/U = 1 décompte ; /RCO est à 0 en fin de cycle (00 en décomptage). Conditionneur : CLK = H·Ma·(/RCO1 + /RCO2) ; X est obtenu en inversant la sortie du OU puis en faisant un ET avec Ma. Quelle est l'équation de X ?\n<svg viewBox=\"0 0 320 140\"><title>Conditionneur d'horloge : portes donnant CLK et X</title><text x=\"16\" y=\"39\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">/RCO1</text><polyline points=\"52 35 84 35\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"16\" y=\"55\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">/RCO2</text><polyline points=\"52 51 84 51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 80 28 Q 94 43 80 58 Q 102 58 116 43 Q 102 28 80 28 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"97\" y=\"47\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">OU</text><polyline points=\"116 43 140 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 200 28 L 214 28 A 15 15 0 0 1 214 58 L 200 58 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"47\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><polyline points=\"140 43 200 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">H</text><polyline points=\"165 19 182 19 182 33 200 33\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"62\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ma</text><polyline points=\"165 58 182 58 182 52 200 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"229 43 270 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292\" y=\"47\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">CLK</text><polyline points=\"140 43 140 100 150 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 150 90 L 150 110 L 168 100 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"100\" r=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"176 100 200 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 200 90 L 214 90 A 15 15 0 0 1 214 120 L 200 120 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"109\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><text x=\"160\" y=\"130\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ma</text><polyline points=\"165 126 182 126 182 113 200 113\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"229 105 270 105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"285\" y=\"109\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">X</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = Ma·(/RCO1 + /RCO2)"
+        },
+        {
+          "id": "b",
+          "text": "X = Ma + RCO1·RCO2"
+        },
+        {
+          "id": "c",
+          "text": "X = Ma·(RCO1 + RCO2)"
+        },
+        {
+          "id": "d",
+          "text": "X = Ma·RCO1·RCO2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La sortie du OU vaut /RCO1 + /RCO2 ; son inverse vaut RCO1·RCO2 (De Morgan). Le ET avec Ma donne X = Ma·RCO1·RCO2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Machine d'activités sportives (bac 2019, contrôle). Des compteurs 74190 en décompteur BCD mesurent la durée d'un exercice, avec une horloge de période une minute. Document du 74190 : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D ; sinon, au front montant de CLK, D/U = 1 décompte ; /RCO est à 0 en fin de cycle (00 en décomptage). Conditionneur : CLK = H·Ma·(/RCO1 + /RCO2) ; X est obtenu en inversant la sortie du OU puis en faisant un ET avec Ma. L'initialisation est commandée par une porte NON-ET : CH = /(X·Init), reliée à /LOAD. La marche est déjà lancée (Ma = 1). Dans quel état des sorties (dizaines ; unités) un appui sur Init recharge-t-il le décompteur ?\n<svg viewBox=\"0 0 320 140\"><title>Conditionneur d'horloge : portes donnant CLK et X</title><text x=\"16\" y=\"39\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">/RCO1</text><polyline points=\"52 35 84 35\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"16\" y=\"55\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">/RCO2</text><polyline points=\"52 51 84 51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 80 28 Q 94 43 80 58 Q 102 58 116 43 Q 102 28 80 28 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"97\" y=\"47\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">OU</text><polyline points=\"116 43 140 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 200 28 L 214 28 A 15 15 0 0 1 214 58 L 200 58 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"47\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><polyline points=\"140 43 200 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">H</text><polyline points=\"165 19 182 19 182 33 200 33\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"62\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ma</text><polyline points=\"165 58 182 58 182 52 200 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"229 43 270 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292\" y=\"47\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">CLK</text><polyline points=\"140 43 140 100 150 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 150 90 L 150 110 L 168 100 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"100\" r=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"176 100 200 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 200 90 L 214 90 A 15 15 0 0 1 214 120 L 200 120 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"213\" y=\"109\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><text x=\"160\" y=\"130\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ma</text><polyline points=\"165 126 182 126 182 113 200 113\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"229 105 270 105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"285\" y=\"109\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">X</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0001 ; 1001"
+        },
+        {
+          "id": "b",
+          "text": "0000 ; 0000"
+        },
+        {
+          "id": "c",
+          "text": "1001 ; 1001"
+        },
+        {
+          "id": "d",
+          "text": "0000 ; 1001"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut X = 1, donc /RCO1 = /RCO2 = 0 : les deux étages sont en fin de cycle, à 0000. Alors X·Init = 1 et /LOAD = 0. À tout autre compte X = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Machine d'activités sportives (bac 2019, contrôle). Des compteurs 74190 en décompteur BCD mesurent la durée d'un exercice, avec une horloge de période une minute. Document du 74190 : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D ; sinon, au front montant de CLK, D/U = 1 décompte ; /RCO est à 0 en fin de cycle (00 en décomptage). Conditionneur : CLK = H·Ma·(/RCO1 + /RCO2) ; X est obtenu en inversant la sortie du OU puis en faisant un ET avec Ma. CH = /(X·Init) commande /LOAD. Ma = 1 et le décompteur affiche 13 (0001 0011). On appuie sur Init (Init = 1). Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = 1, CH = 0 : le décompteur est rechargé"
+        },
+        {
+          "id": "b",
+          "text": "X = 0, CH = 0 : le décompteur est rechargé"
+        },
+        {
+          "id": "c",
+          "text": "X = 0, CH = 1 : le décompte continue"
+        },
+        {
+          "id": "d",
+          "text": "X = 1, CH = 1 : le décompte continue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aux unités 3 et aux dizaines 1, aucun étage n'est en fin de cycle : /RCO1 = /RCO2 = 1, donc X = 0 et CH = 1. Le chargement, actif à 0, n'a pas lieu.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -109,7 +109,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La sortie d'un détecteur relié à RB0 est à 1 au repos et passe à 0 à l'intrusion. Quelle instruction fait partir l'interruption dès l'intrusion ?",
+      "prompt": "La sortie d'un détecteur relié à RB0 reste à 1 pendant toute la présence de l'intrus et vaut 0 le reste du temps. On veut que l'interruption parte au moment où l'intrus s'en va. Quelle instruction convient ?",
       "options": [
         {
           "id": "a",
@@ -129,7 +129,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "L'intrusion est un front descendant (1 vers 0), choisi par INTEDG = 0. Avec 1, la routine attendrait le retour au repos ; INTF = 0 ne choisit aucun front et TRISB.B0 = 0 mettrait RB0 en sortie.",
+      "explanation": "Le départ de l'intrus fait passer RB0 de 1 à 0 : c'est un front descendant, choisi par INTEDG = 0. Avec 1, la routine partirait dès l'arrivée ; INTF = 0 ne choisit aucun front et TRISB.B0 = 0 mettrait RB0 en sortie.",
       "difficulty": 2
     },
     {

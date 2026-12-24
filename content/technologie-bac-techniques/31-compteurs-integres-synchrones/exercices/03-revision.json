@@ -13,75 +13,45 @@
   },
   "questions": [
     {
-      "prompt": "Table du 74190 (compteur/décompteur BCD) : /CTEN = 1 bloque ; /LOAD = 0 charge ; sinon, au front montant de CLK, D/U = 0 compte et D/U = 1 décompte. Quel réglage fait décompter ?",
+      "type": "numeric",
+      "prompt": "Un 74192 (compteur/décompteur BCD) est chargé à 7. Il reçoit ensuite 3 impulsions de comptage, puis 2 impulsions de décomptage. Quelle valeur affiche-t-il ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "De 7, trois impulsions de comptage mènent à 8, 9 puis 0. Deux impulsions de décomptage donnent 9 puis 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux 74163 doivent former une cascade synchrone. Comment relier le second étage au premier ?",
       "options": [
         {
           "id": "a",
-          "text": "/CTEN = 0, /LOAD = 1, D/U = 1"
+          "text": "Horloge H sur les deux CLK, et RCO du premier vers ENT du second"
         },
         {
           "id": "b",
-          "text": "/CTEN = 1, /LOAD = 1, D/U = 1"
+          "text": "Horloge H sur le premier CLK, RCO du premier vers CLK du second"
         },
         {
           "id": "c",
-          "text": "/CTEN = 0, /LOAD = 0, D/U = 1"
+          "text": "Horloge H sur les deux CLK, RCO du premier vers /CLR du second"
         },
         {
           "id": "d",
-          "text": "/CTEN = 0, /LOAD = 1, D/U = 0"
+          "text": "Horloge H sur les deux CLK, et RCO du premier vers /LOAD du second"
         }
       ],
       "correctOption": "a",
-      "explanation": "Il faut valider (/CTEN = 0), ne pas charger (/LOAD = 1) et choisir D/U = 1. Avec /CTEN = 1 le circuit est bloqué, avec /LOAD = 0 il charge, avec D/U = 0 il compte.",
+      "explanation": "En cascade synchrone l'horloge est commune et la retenue RCO valide le second étage par ENT. Utiliser RCO comme horloge ferait une cascade asynchrone, et /CLR ou /LOAD effaceraient ou chargeraient au lieu de compter.",
       "difficulty": 2
     },
     {
-      "prompt": "Table du 4029 : B/D (broche 9) = 1 binaire, 0 décade ; U/D (broche 10) = 1 comptage, 0 décomptage. Comment obtenir un décompteur BCD ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Broche 9 à VDD et broche 10 à VDD"
-        },
-        {
-          "id": "b",
-          "text": "Broche 9 à VDD et broche 10 à VSS"
-        },
-        {
-          "id": "c",
-          "text": "Broche 9 à VSS et broche 10 à VDD"
-        },
-        {
-          "id": "d",
-          "text": "Broche 9 à VSS et broche 10 à VSS"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le mode décade demande B/D = 0 et le décomptage U/D = 0 : les deux broches vont à VSS. Une broche 9 à VDD donnerait du binaire, une broche 10 à VDD un comptage.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Un 4516 recyclé en modulo 4 pilote trois voyants : N0 = /Q1·/Q0, N1 = /Q1·Q0, N2 = Q1·/Q0. Parti de 0, il reçoit 518 impulsions. Quel voyant est allumé ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "N0"
-        },
-        {
-          "id": "b",
-          "text": "N1"
-        },
-        {
-          "id": "c",
-          "text": "N2"
-        },
-        {
-          "id": "d",
-          "text": "Aucun"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "518 = 4 × 129 + 2 : l'état est 2, donc Q1 = 1 et Q0 = 0, ce qui met N2 à 1. L'état 3 n'allumerait aucun voyant.",
+      "type": "numeric",
+      "prompt": "Un 4510 recyclé par PL (asynchrone) parcourt le cycle 3 à 8. Il est à l'état 3 et reçoit 20 impulsions. Quel état affiche-t-il alors ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Le cycle compte 8 − 3 + 1 = 6 états. 20 = 3 × 6 + 2 : on avance de 2 à partir de 3, soit 5.",
       "difficulty": 2
     },
     {
@@ -184,12 +154,27 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Deux 4029 en décade forment un décompteur à deux chiffres. Leurs entrées de chargement valent 0110 (unités) et 0011 (dizaines). Après une impulsion sur PE puis 9 fronts d'horloge en décomptage, quel nombre est affiché ?",
-      "answerKey": {
-        "value": 27
-      },
-      "explanation": "Le chargement place 36 : dizaines 0011 = 3, unités 0110 = 6. Après 9 décomptages, 36 − 9 = 27.",
+      "prompt": "Deux 4510 en cascade asynchrone (unités puis dizaines), sans recyclage, partent de 00 et reçoivent 57 impulsions. Que lit-on sur les sorties Q3 Q2 Q1 Q0 des dizaines ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0011"
+        },
+        {
+          "id": "b",
+          "text": "0101"
+        },
+        {
+          "id": "c",
+          "text": "0111"
+        },
+        {
+          "id": "d",
+          "text": "1001"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le compteur BCD affiche 57 : le chiffre des dizaines vaut 5, soit 0101. 0111 est le chiffre des unités, et 0011 le quartet de poids fort de 57 écrit en binaire.",
       "difficulty": 2
     }
   ]

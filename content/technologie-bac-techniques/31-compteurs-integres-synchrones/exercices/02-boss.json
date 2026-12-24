@@ -22,6 +22,43 @@
       "difficulty": 2
     },
     {
+      "type": "ordering",
+      "prompt": "Un 4510 recyclé par MR en modulo 4 (MR = Q2) reçoit un front alors qu'il est à l'état 3. Remets les événements dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La porte met MR à 1"
+        },
+        {
+          "id": "b",
+          "text": "Le front d'horloge arrive"
+        },
+        {
+          "id": "c",
+          "text": "Les sorties passent à 0000"
+        },
+        {
+          "id": "d",
+          "text": "Les sorties passent à 0100"
+        },
+        {
+          "id": "e",
+          "text": "MR repasse à 0"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le front fait passer 3 à 4 = 0100 ; ce code met MR à 1, qui efface aussitôt les sorties ; Q2 retombe alors, donc MR revient à 0. L'état 4 n'a duré qu'un bref instant.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Un 74163 compte à partir de 0. Sa broche /CLR (active à 0, synchrone) reçoit la sortie d'une porte NON-ET dont les entrées sont Q3 et Q2. Quel est le modulo ?",
       "options": [
         {
@@ -77,43 +114,6 @@
       "correctOption": "c",
       "explanation": "1316 = 1024 + 256 + 32 + 4, soit les bits de rangs 10, 8, 5 et 2 en numérotant à partir de Q0. La forme à rangs 11, 9, 6, 3 numérote à partir de 1, et sans Q2 on détecterait 1312 ; la forme à cinq ou six bits lit le nombre en BCD.",
       "difficulty": 3
-    },
-    {
-      "type": "ordering",
-      "prompt": "Un 4510 recyclé par MR en modulo 4 (MR = Q2) reçoit un front alors qu'il est à l'état 3. Remets les événements dans l'ordre.",
-      "options": [
-        {
-          "id": "a",
-          "text": "La porte met MR à 1"
-        },
-        {
-          "id": "b",
-          "text": "Le front d'horloge arrive"
-        },
-        {
-          "id": "c",
-          "text": "Les sorties passent à 0000"
-        },
-        {
-          "id": "d",
-          "text": "Les sorties passent à 0100"
-        },
-        {
-          "id": "e",
-          "text": "MR repasse à 0"
-        }
-      ],
-      "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "a",
-          "c",
-          "e"
-        ]
-      },
-      "explanation": "Le front fait passer 3 à 4 = 0100 ; ce code met MR à 1, qui efface aussitôt les sorties ; Q2 retombe alors, donc MR revient à 0. L'état 4 n'a duré qu'un bref instant.",
-      "difficulty": 2
     },
     {
       "prompt": "Un 4510 (PL active à 1, asynchrone) doit compter de 2 à 7 en boucle. Quel réglage convient ?",

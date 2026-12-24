@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : déjouer les pièges du calculateur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "65-73",
+    "items": [
+      "Activités 5 et 8",
+      "Activité 9 (programme MikroC)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un élève câble une soustraction sur un 74381 (code 010, qui calcule A + /B + Cn ; « /B » se lit « B barre ») mais laisse Cn à la masse. Avec A = 1110 et B = 0101, quelle valeur décimale lit-il sur F3 à F0 ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Avec Cn = 0 il obtient A − B − 1 = 14 − 5 − 1 = 8, soit F = 1000, au lieu de 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un programme d'U.A.L. en MikroC, la routine ET contient Fc = A && B; au lieu de Fc = A & B;. Avec A = 1100 et B = 1010, qu'affichent les cinq LED C4 F3 F2 F1 F0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "00001"
+        },
+        {
+          "id": "b",
+          "text": "01000"
+        },
+        {
+          "id": "c",
+          "text": "01110"
+        },
+        {
+          "id": "d",
+          "text": "10110"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "&& est un ET logique : A et B étant non nuls, il rend 1, soit 00001. Le ET bit à bit attendu aurait donné 01000.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un PIC programmé en U.A.L. calcule Fc = A - B avec des char (8 bits non signés), puis écrit Fc sur RB0 à RB4, RB5 à RB7 étant en entrée. Avec A = 4 et B = 9, quelle valeur décimale représentent les cinq LED ?",
+      "answerKey": {
+        "value": 27
+      },
+      "explanation": "4 − 9 = −5 est rangé dans un char sous la forme 256 − 5 = 251 = 1111 1011. Les 5 bits de poids faible sont 11011, soit 27 : C4 = 1 trahit le résultat négatif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une U.A.L. au code de sélection inconnu reçoit A = 0110, B = 0011 et Cn = 0 ; sa sortie affiche F = 0101. Quelle opération est sélectionnée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A OU B"
+        },
+        {
+          "id": "b",
+          "text": "A + B + Cn"
+        },
+        {
+          "id": "c",
+          "text": "A OU exclusif B"
+        },
+        {
+          "id": "d",
+          "text": "A + /B + Cn (« /B » se lit « B barre »)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le OU exclusif de 0110 et 0011 vaut 0101. Le OU donnerait 0111, l'addition 1001 et A + /B + 0 = 6 − 3 − 1 = 2, soit 0010.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le programme d'U.A.L. d'un PIC exécute, dans while(1) : lecture de A, B et E ; PORTB = Fc; ; puis une suite de if (E == 1) … if (E == 7) … qui calculent Fc. Fc est un char, TRISB = 0b11100000. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec E = 0, aucune routine n'est appelée et Fc garde sa valeur"
+        },
+        {
+          "id": "b",
+          "text": "Un résultat calculé atteint PORTB au passage suivant dans la boucle"
+        },
+        {
+          "id": "c",
+          "text": "Les broches RB5 à RB7 affichent les bits de poids fort de Fc"
+        },
+        {
+          "id": "d",
+          "text": "La somme de deux mots de 4 bits déborde de la variable Fc"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Aucun if ne teste 0, et PORTB = Fc précède les calculs : la nouvelle valeur sort au tour suivant. RB5 à RB7 sont en entrée, et la somme (30 au plus) tient dans un char.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une liaison 74151 → E1 du 74138 à adresse commune, chaque LED est montée entre Vcc et une sortie du 74138. L'entrée de validation /E du 74151 (active à 0) reste bloquée au niveau 1. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toutes les LED restent allumées"
+        },
+        {
+          "id": "b",
+          "text": "Toutes les LED restent éteintes"
+        },
+        {
+          "id": "c",
+          "text": "Seule la LED de la voie 0 répond"
+        },
+        {
+          "id": "d",
+          "text": "Chaque LED s'allume bouton relâché"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 74151 bloqué maintient Y à 0, donc E1 = 0 : le 74138 garde ses huit sorties à 1 et aucune LED n'est alimentée, quels que soient les boutons.",
+      "difficulty": 3
+    }
+  ]
+}

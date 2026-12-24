@@ -1,0 +1,134 @@
+{
+  "title": "Test de compréhension ⭐ : multiplexeur, démultiplexeur, U.A.L.",
+  "questions": [
+    {
+      "prompt": "Un multiplexeur possède 16 entrées de données et une seule sortie. Combien d'entrées de sélection faut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n entrées de sélection distinguent 2ⁿ données : 2⁴ = 16, il en faut 4. En donner une par donnée reviendrait à oublier le codage binaire de l'adresse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'entrée de validation /E d'un multiplexeur 74151 est mise au niveau 1 (« /E » se lit « E barre »). Que valent les sorties Y et /Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y = 1 et /Y = 0"
+        },
+        {
+          "id": "b",
+          "text": "Y = 0 et /Y = 0"
+        },
+        {
+          "id": "c",
+          "text": "Y = 0 et /Y = 1"
+        },
+        {
+          "id": "d",
+          "text": "Y = 1 et /Y = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "/E est active à 0 : à 1, le circuit est bloqué, Y reste à 0 et sa sortie complémentaire vaut 1, quelles que soient les données.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 74138 est correctement validé et reçoit C B A = 100, C étant le bit de poids fort. Quel est l'état de ses sorties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y4 à 0, les sept autres à 1"
+        },
+        {
+          "id": "b",
+          "text": "Y1 à 0, les sept autres à 1"
+        },
+        {
+          "id": "c",
+          "text": "Y4 à 1, les sept autres à 0"
+        },
+        {
+          "id": "d",
+          "text": "Y1 à 1, les sept autres à 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C B A = 100 vaut 4, et les sorties du 74138 sont actives à 0 : seule Y4 descend. Lire l'adresse à l'envers conduirait à Y1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une liaison multiplexée à un seul fil de données, qu'est-ce qui garantit que l'entrée n° k du multiplexeur commande la sortie n° k du démultiplexeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une horloge distincte à chaque extrémité du fil"
+        },
+        {
+          "id": "b",
+          "text": "Une résistance identique sur chacune des sorties"
+        },
+        {
+          "id": "c",
+          "text": "Une tension d'alimentation commune aux deux circuits"
+        },
+        {
+          "id": "d",
+          "text": "La même adresse de sélection au même instant"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le fil transporte la donnée et non son numéro : les deux circuits doivent recevoir la même adresse au même instant. L'alimentation ou les résistances ne fixent aucune correspondance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une U.A.L. réalise le OU exclusif bit à bit de A = 1001 et B = 0101. Quel résultat F donne-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0001"
+        },
+        {
+          "id": "b",
+          "text": "1100"
+        },
+        {
+          "id": "c",
+          "text": "1101"
+        },
+        {
+          "id": "d",
+          "text": "1110"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le OU exclusif met un 1 là où les bits diffèrent : F = 1100. 0001 est le ET, 1101 le OU et 1110 la somme arithmétique 9 + 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un 74381 reçoit A = 0100, B = 0010 et Cn = 1. Son code de sélection réalise A + B + Cn. Quelle valeur décimale lit-on sur F3 à F0 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "A vaut 4, B vaut 2 et la retenue d'entrée ajoute 1 : 4 + 2 + 1 = 7, soit F = 0111.",
+      "difficulty": 2
+    }
+  ]
+}

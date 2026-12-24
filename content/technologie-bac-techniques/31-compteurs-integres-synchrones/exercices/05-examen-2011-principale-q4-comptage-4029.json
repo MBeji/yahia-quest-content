@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2011 principale · Encaisseuse de membranes ⭐⭐⭐ : compteur 4029, recyclage et modulo",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Encaisseuse de membranes (bac 2011, principale). Deux compteurs 4029 (CI1 puis CI2) comptent les pièces détectées par S5. Document du 4029 : B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage ; PL asynchrone, active à 1. Sur les deux circuits, les broches B/D et U/D sont reliées à +Vcc. Comment CI1 et CI2 travaillent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En décompteurs binaires"
+        },
+        {
+          "id": "b",
+          "text": "En compteurs binaires"
+        },
+        {
+          "id": "c",
+          "text": "En compteurs décimaux"
+        },
+        {
+          "id": "d",
+          "text": "En décompteurs décimaux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B/D = 1 donne le mode binaire et U/D = 1 le comptage : les deux circuits sont des compteurs binaires, de 0 à 15 chacun.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de membranes (bac 2011, principale). Deux compteurs 4029 (CI1 puis CI2) comptent les pièces détectées par S5. La sortie d'une première porte ET(QB2, QC1) entre avec QC2 dans une seconde porte ET, qui commande PL.\n<svg viewBox=\"0 0 345 180\"><title>Deux 4029 en cascade et les portes qui commandent PL</title><rect x=\"190\" y=\"50\" width=\"70\" height=\"60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"225\" y=\"84\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">CI1</text><rect x=\"60\" y=\"50\" width=\"70\" height=\"60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"95\" y=\"84\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">CI2</text><polyline points=\"320 80 260 80\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"322\" y=\"84\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">S5</text><text x=\"276\" y=\"74\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">CP</text><polyline points=\"190 80 130 80\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"74\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">/TC → CP</text><polyline points=\"75 110 75 160 230 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"124\" font-size=\"10\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">QC2</text><polyline points=\"110 110 110 128 140 128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"106\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">QB2</text><polyline points=\"210 110 210 143 140 143\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"124\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">QC1</text><path d=\"M 140 120 L 154 120 A 15 15 0 0 1 154 150 L 140 150 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"153\" y=\"139\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><polyline points=\"169 135 200 135 200 148 230 148\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 230 140 L 244 140 A 15 15 0 0 1 244 170 L 230 170 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"243\" y=\"159\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">ET</text><polyline points=\"259 155 290 155 290 30 95 30 95 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"225 30 225 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"22\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">PL des deux circuits</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "PL = QC2 + QB2·QC1"
+        },
+        {
+          "id": "b",
+          "text": "PL = (QC2 + QB2)·QC1"
+        },
+        {
+          "id": "c",
+          "text": "PL = QC2·(QB2 + QC1)"
+        },
+        {
+          "id": "d",
+          "text": "PL = QC2·QB2·QC1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La première porte donne QB2·QC1, la seconde la multiplie par QC2 : PL = QC2·QB2·QC1. Les deux portes sont des ET, il n'y a aucun OU.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de membranes (bac 2011, principale). Deux compteurs 4029 (CI1 puis CI2) comptent les pièces détectées par S5. Document du 4029 : B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage ; PL asynchrone, active à 1. La retenue /TC de CI1 est reliée à l'entrée d'horloge CP de CI2, et S5 à celle de CI1. De quel type de cascade s'agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Synchrone, car S5 commande les deux horloges"
+        },
+        {
+          "id": "b",
+          "text": "Synchrone, car les deux circuits partagent PL"
+        },
+        {
+          "id": "c",
+          "text": "Asynchrone, car /TC de CI1 sert d'horloge à CI2"
+        },
+        {
+          "id": "d",
+          "text": "Asynchrone, car PL efface sans attendre l'horloge"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "CI2 ne reçoit pas S5 : son horloge est la retenue de CI1, ce qui définit la cascade asynchrone. Le mode de PL ne dit rien sur le type de cascade.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de membranes (bac 2011, principale). Deux compteurs 4029 (CI1 puis CI2) comptent les pièces détectées par S5. La logique à portes ET recevant QC2, QB2 et QC1 commande PL, qui charge des entrées A, B, C, D toutes à la masse. CI1 donne les bits de poids 1 à 8, CI2 ceux de poids 16 à 128. Quel mot QD2 QC2 QB2 QA2 ; QD1 QC1 QB1 QA1 active PL la première fois, en comptant depuis 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0110 ; 0100"
+        },
+        {
+          "id": "b",
+          "text": "0100 ; 0110"
+        },
+        {
+          "id": "c",
+          "text": "0110 ; 0010"
+        },
+        {
+          "id": "d",
+          "text": "0101 ; 0100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut QC2 = QB2 = 1 et QC1 = 1, les autres bits étant à 0 à la première coïncidence : 0110 pour CI2 et 0100 pour CI1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de membranes (bac 2011, principale). Deux compteurs 4029 (CI1 puis CI2) comptent les pièces détectées par S5. Les deux circuits sont en binaire : CI1 porte les poids 1, 2, 4, 8 et CI2 les poids 16, 32, 64, 128. Des portes ET recevant QC2, QB2 et QC1 commandent PL (asynchrone), qui recharge 0 dans les deux compteurs. Quel est le modulo, c'est-à-dire la capacité de la caisse ?",
+      "answerKey": {
+        "value": 100
+      },
+      "explanation": "La porte détecte 64 + 32 + 4 = 100. PL étant asynchrone, 100 est fugitif : le compteur parcourt 0 à 99, soit 100 états.",
+      "difficulty": 3
+    }
+  ]
+}

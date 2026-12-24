@@ -17,28 +17,28 @@
       "options": [
         {
           "id": "a",
-          "text": "UP = S1·/(QD·QC)"
-        },
-        {
-          "id": "b",
           "text": "UP = S1·/(QD + QC)"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "UP = S1·(QD·QC)"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "UP = S1 + (QD·QC)"
+        },
+        {
+          "id": "d",
+          "text": "UP = S1·/(QD·QC)"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "12 = 1100 est la première valeur avec QD = QC = 1 : /(QD·QC) vaut alors 0 et ferme l'horloge. Avec QD + QC, le blocage arriverait à 4 ; sans négation, rien ne passerait avant 12.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Deux 74190 en cascade forment un décompteur BCD chargé à 45. L'horloge a une période de 30 s. Au bout de combien de minutes l'affichage atteint-il 00 ? Réponse avec une décimale.",
+      "prompt": "Deux 74192 en cascade forment un décompteur BCD chargé à 45. L'horloge de décomptage a une période de 30 s. Au bout de combien de minutes l'affichage atteint-il 00 ? Réponse avec une décimale.",
       "answerKey": {
         "value": 22.5
       },
@@ -46,27 +46,12 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une minuterie charge son décompteur par /LOAD = /(Init·X), avec X = /Ma + Z. Ma = 1 pendant la marche, Z = 1 quand le compte vaut 00. On appuie sur Init (Init = 1) alors que Ma = 1 et que le compte vaut 23. Que se passe-t-il ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "X = 1 et /LOAD = 0 : le compte est rechargé"
-        },
-        {
-          "id": "b",
-          "text": "X = 0 et /LOAD = 0 : le compte est rechargé"
-        },
-        {
-          "id": "c",
-          "text": "X = 1 et /LOAD = 1 : le décompte continue"
-        },
-        {
-          "id": "d",
-          "text": "X = 0 et /LOAD = 1 : le décompte continue"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Ma = 1 donne /Ma = 0, et à 23 Z = 0 : X = 0. Alors Init·X = 0 et /LOAD = 1, inactive : l'appui sur Init est sans effet pendant la marche.",
+      "type": "numeric",
+      "prompt": "Un 74163 compte avec P = 0110 sur ses entrées de données, et sa broche /LOAD (synchrone, active à 0) reçoit l'inverse de la retenue RCO, qui vaut 1 à l'état 15. Quel est le modulo du cycle en régime établi ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "À l'état 15, RCO = 1 donc /LOAD = 0 : au front suivant le compteur prend 0110 = 6. Le cycle 6 à 15 compte 15 − 6 + 1 = 10 états.",
       "difficulty": 3
     },
     {
