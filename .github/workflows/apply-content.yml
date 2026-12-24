@@ -36,10 +36,8 @@ concurrency:
   group: apply-content-prod
   cancel-in-progress: false
 
-# `actions: write` : réveiller `content-drift.yml` après un succès (dernière étape).
 permissions:
   contents: read
-  actions: write
 
 jobs:
   apply:
@@ -463,12 +461,28 @@ jobs:
                      '${{ github.actor }} via ${{ github.workflow }}#${{ github.run_id }}');"
           echo "### ✅ Contenu appliqué et journalisé" >> "$GITHUB_STEP_SUMMARY"
 
-      # La garde referme alors l'issue `content-drift`. `publier=false` : elle constate
-      # sans relancer, sinon un sujet qui resterait en retard bouclerait sans fin.
-      - name: Réveiller la garde « Contenu non publié »
-        if: ${{ env.DRY_RUN == 'false' }}
+  # La garde referme alors l'issue `content-drift`. Job à part : pendant son étape finale,
+  # `apply` compterait encore comme run actif. Elle ne republie que si `main` a avancé
+  # pendant ce run ; sinon elle constate seulement (un sujet qui resterait en retard
+  # bouclerait sans fin).
+  reveil:
+    name: Réveiller la garde « Contenu non publié »
+    needs: apply
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - name: Dispatcher content-drift
         env:
           GH_TOKEN: ${{ github.token }}
+          SHA_PUBLIE: ${{ github.sha }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
-          gh workflow run content-drift.yml --repo "${{ github.repository }}" --ref main -f publier=false \
+          set -euo pipefail
+          TETE="$(gh api "repos/${{ github.repository }}/commits/main" --jq .sha)"
+          PUBLIER=false
+          if [ "${TETE}" != "${SHA_PUBLIE}" ] || [ "${DRY_RUN}" != "false" ]; then PUBLIER=true; fi
+          gh workflow run content-drift.yml --repo "${{ github.repository }}" --ref main -f publier="${PUBLIER}" \
             || echo "::warning title=Garde non réveillée::Le cron de 06:40 UTC reprendra."
