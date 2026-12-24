@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2010 contrôle · Couvercles en béton ⭐⭐⭐ : amplifier puis comparer",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. Les oscillogrammes montrent que uCP est une sinusoïde de crête 0,1 V et uE une sinusoïde de crête 10 V, en opposition de phase. Calculer l'amplification Av = uE/uCP du premier montage (avec son signe).",
+      "answerKey": {
+        "value": -100
+      },
+      "explanation": "L'amplitude est multipliée par 10/0,1 = 100 et l'opposition de phase donne un signe négatif : Av = −100.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. Le premier montage est un amplificateur inverseur : R1 = 470 Ω en entrée, R2 en contre-réaction. uCP a une crête de 0,1 V et uE une crête de 10 V, en opposition de phase. Calculer R2, en kΩ.",
+      "answerKey": {
+        "value": 47,
+        "unit": "kΩ"
+      },
+      "explanation": "Av = −R2/R1 = −100, donc R2 = 100 × 470 Ω = 47 000 Ω = 47 kΩ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. L'A.L.I.2, alimenté en ±12 V, a son entrée e− à la masse ; uE arrive sur e+ par R3 et la sortie uS revient sur e+ par R4. Quel est le régime de fonctionnement de l'A.L.I.2, et pourquoi ?\n<svg viewBox=\"0 0 345 170\"><title>Montage de comparaison à A.L.I.2</title><polygon points=\"180 68 180 132 240 100\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"87\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"123\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"55 82 180 82\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"77\" y=\"75\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"95\" y=\"69\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R3</text><text x=\"50\" y=\"86\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">uE</text><circle cx=\"150\" cy=\"82\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 82 150 35 270 35 270 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"28\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R4</text><polyline points=\"180 118 160 118 160 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"151 150 169 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 154 166 154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"157 158 163 158\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"270\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"240 100 305 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"104\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">uS</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Linéaire, car une résistance relie la sortie à une entrée"
+        },
+        {
+          "id": "b",
+          "text": "Saturé, car la sortie est ramenée sur l'entrée e+"
+        },
+        {
+          "id": "c",
+          "text": "Linéaire, car l'entrée e− est reliée à la masse"
+        },
+        {
+          "id": "d",
+          "text": "Saturé, car l'alimentation du montage est symétrique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le retour de la sortie sur e+ est une réaction positive : la sortie ne prend que +12 V ou −12 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. L'A.L.I.2, alimenté en ±12 V, a son entrée e− à la masse ; uE arrive sur e+ par R3 et la sortie uS revient sur e+ par R4. Quelle expression donne la tension différentielle Vd = V(e+) − V(e−) ?\n<svg viewBox=\"0 0 345 170\"><title>Montage de comparaison à A.L.I.2</title><polygon points=\"180 68 180 132 240 100\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"87\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"123\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"55 82 180 82\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"77\" y=\"75\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"95\" y=\"69\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R3</text><text x=\"50\" y=\"86\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">uE</text><circle cx=\"150\" cy=\"82\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 82 150 35 270 35 270 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"28\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R4</text><polyline points=\"180 118 160 118 160 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"151 150 169 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 154 166 154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"157 158 163 158\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"270\" cy=\"100\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"240 100 305 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"104\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">uS</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vd = (R3·uE + R4·uS)/(R3 + R4)"
+        },
+        {
+          "id": "b",
+          "text": "Vd = (R4·uE − R3·uS)/(R3 + R4)"
+        },
+        {
+          "id": "c",
+          "text": "Vd = (R3·uE − R4·uS)/(R3 + R4)"
+        },
+        {
+          "id": "d",
+          "text": "Vd = (R4·uE + R3·uS)/(R3 + R4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le même courant traverse R3 et R4. Par superposition, uE est pondérée par la résistance opposée R4 et uS par R3 ; V(e−) = 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. L'A.L.I.2, alimenté en ±12 V, a son entrée e− à la masse ; uE arrive sur e+ par R3 et la sortie uS revient sur e+ par R4. On règle R3 = 1,1 kΩ et R4 = 2,2 kΩ. Calculer le seuil haut de basculement (uE croissante), en volts.",
+      "answerKey": {
+        "value": 6,
+        "unit": "V"
+      },
+      "explanation": "Le basculement a lieu pour V(e+) = 0 avec uS = −12 V : uE = +12 × R3/R4 = 12 × 1,1/2,2 = 6 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Fabrication de couvercles en béton (bac 2010, contrôle). Le signal uCP d'un capteur de présence est amplifié (uE) puis comparé (uS). Les A.L.I. sont supposés idéaux. L'A.L.I.2, alimenté en ±12 V, a son entrée e− à la masse ; uE arrive sur e+ par R3 et la sortie uS revient sur e+ par R4. Avec R3 = 1,1 kΩ et R4 = 2,2 kΩ, uE est une sinusoïde d'amplitude 10 V. Au départ, uE = 0 V en croissant et uS = −12 V. Ordonne les événements d'une période.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uS passe à +12 V quand uE atteint le seuil haut"
+        },
+        {
+          "id": "b",
+          "text": "uE atteint sa crête de +10 V"
+        },
+        {
+          "id": "c",
+          "text": "uE repasse par 0 V en décroissant, uS restant à +12 V"
+        },
+        {
+          "id": "d",
+          "text": "uS revient à −12 V quand uE atteint le seuil bas"
+        },
+        {
+          "id": "e",
+          "text": "uE atteint sa crête de −10 V"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La sortie ne change qu'aux seuils ±6 V : montée à +6 V quand uE croît, descente à −6 V quand uE décroît.",
+      "difficulty": 3
+    }
+  ]
+}

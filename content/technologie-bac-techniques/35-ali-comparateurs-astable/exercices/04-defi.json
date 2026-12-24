@@ -1,0 +1,129 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : du capteur à la décision",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "142-151, 154-155",
+    "items": [
+      "Activités 9 à 13",
+      "Résumé (saturé, programmée)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un PIC16F876A doit allumer une LED sur RA5 quand la tension de RA2 dépasse celle de RA1. Avec TRISA = 0x0F et CMCON = 0x02, la LED reste éteinte même quand la condition est vraie. Quelle en est la cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA5 devrait être déclarée en entrée dans TRISA"
+        },
+        {
+          "id": "b",
+          "text": "Le mode 010 ne sort aucun résultat sur une broche"
+        },
+        {
+          "id": "c",
+          "text": "Le bit C2INV devait être à 1 pour comparer dans ce sens"
+        },
+        {
+          "id": "d",
+          "text": "La boucle while du programme doit relire RA2 et RA1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0x02 choisit CM = 010, sans sortie sur broche. Avec CM = 011 (CMCON = 0x03), la sortie de C2 apparaît sur RA5, sans rien lire dans la boucle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur est un diviseur sous 12 V : une thermistance en haut (vers +12 V) et une résistance fixe de 5 kΩ en bas (vers la masse). Le point milieu attaque e+ d'un comparateur dont e− reçoit 8 V. Calculer la résistance de la thermistance, en kΩ, à l'instant du basculement.",
+      "answerKey": {
+        "value": 2.5,
+        "unit": "kΩ"
+      },
+      "explanation": "Au basculement, V = 8 V : 12 × 5/(R + 5) = 8, donc R + 5 = 7,5 et R = 2,5 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut un comparateur à hystérésis inverseur de seuils ±1,5 V avec un A.L.I. alimenté en ±12 V. On prend R1 = 1 kΩ entre e+ et la masse. Quelle résistance R2, entre la sortie et e+, faut-il choisir, en kΩ ?",
+      "answerKey": {
+        "value": 7,
+        "unit": "kΩ"
+      },
+      "explanation": "1,5 = 12 × 1/(1 + R2), donc 1 + R2 = 8 et R2 = 7 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une carte chauffe une cuve. La tension U = 0,1 × (θ − 40), en volts (θ en °C), attaque l'entrée e− d'un comparateur à hystérésis inverseur de seuils Vh = +0,5 V et Vb = −0,5 V, alimenté en ±12 V. La résistance chauffe seulement quand la sortie vaut +12 V. La cuve part de 20 °C, monte à 48 °C, puis refroidit. Elle repasse à 38 °C. La résistance chauffe-t-elle à cet instant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car 38 °C est plus bas que la consigne de 40 °C"
+        },
+        {
+          "id": "b",
+          "text": "Oui, car U est devenue négative"
+        },
+        {
+          "id": "c",
+          "text": "Non, car U n'est pas encore descendue jusqu'à −0,5 V"
+        },
+        {
+          "id": "d",
+          "text": "Non, car la résistance ne peut plus repartir après 45 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À 48 °C, U = 0,8 V a dépassé Vh : la sortie vaut −12 V. À 38 °C, U = −0,2 V reste au-dessus de Vb : la sortie garde son état. Elle repartira quand U atteindra −0,5 V, à 35 °C.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un comparateur à hystérésis non inverseur (R1 = 2 kΩ entre Ve et e+, R2 = 6 kΩ entre sortie et e+, e− à la masse, ±12 V) a sa sortie à −12 V. Ve prend ensuite, dans l'ordre et en variant continûment : −6, 2, −2, 5, 3, −3, −5, 0 (en volts). Combien de fois la sortie change-t-elle d'état ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Seuils ±4 V. La sortie monte quand Ve atteint +4 V (entre −2 et 5), puis redescend quand Ve atteint −4 V (entre −3 et −5). Les autres variations restent sans effet : deux changements.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Astable à A.L.I. idéal alimenté en ±12 V : on relève sur e− une tension qui oscille entre −3 V et +3 V. R1 est entre e+ et la masse, R2 entre la sortie et e+. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "R1 vaut le triple de R2"
+        },
+        {
+          "id": "b",
+          "text": "R2 vaut le triple de R1"
+        },
+        {
+          "id": "c",
+          "text": "Quand la sortie vaut +12 V, le potentiel de e+ vaut +3 V"
+        },
+        {
+          "id": "d",
+          "text": "Pendant la charge, Vc monte jusqu'à +12 V"
+        },
+        {
+          "id": "e",
+          "text": "Vc ne sort pas de l'intervalle des deux seuils"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Vh = 12 × R1/(R1 + R2) = 3 donne R1/(R1 + R2) = 1/4, donc R2 = 3·R1. e+ suit alors ±3 V, et la charge s'arrête à 3 V, avant 12 V.",
+      "difficulty": 3
+    }
+  ]
+}

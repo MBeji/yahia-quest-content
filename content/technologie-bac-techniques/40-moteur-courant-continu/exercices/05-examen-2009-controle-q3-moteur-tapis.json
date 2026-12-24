@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2009 contrôle · remplissage de miel ⭐⭐ : essai à vide et deux vitesses du tapis",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "manuel": {
+    "pages": "208-214, 234",
+    "items": [
+      "Essai à vide",
+      "F.c.é.m et vitesse"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Poste de remplissage de miel : le moteur Mt1 du tapis, à excitation indépendante constante, a pour résistance d'induit Ra = 0,8 Ω. À vide, on relève U0 = 48 V et I0 = 1,5 A. Que valent les pertes collectives, en watts, arrondies au dixième ?",
+      "answerKey": {
+        "value": 70.2,
+        "tolerance": 0.2,
+        "unit": "W"
+      },
+      "explanation": "E'0 = U0 − Ra × I0 = 48 − 0,8 × 1,5 = 46,8 V, puis pc = E'0 × I0 = 46,8 × 1,5 = 70,2 W.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Poste de remplissage de miel : le moteur Mt1 du tapis, à excitation indépendante constante, a pour résistance d'induit Ra = 0,8 Ω. Sous U1 = 51 V, en charge, l'induit absorbe Ia = 12 A et le rotor tourne à la vitesse rapide n1 = 1380 tr/min. Que vaut la f.c.é.m E'1, en volts ?",
+      "answerKey": {
+        "value": 41.4,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "E'1 = U1 − Ra × Ia = 51 − 0,8 × 12 = 41,4 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Poste de remplissage de miel : le moteur Mt1 du tapis, à excitation indépendante constante, a pour résistance d'induit Ra = 0,8 Ω. Sous 51 V, avec un courant de 12 A, il tourne à 1380 tr/min. Quelle relation lie sa f.c.é.m E' (en volts) à sa vitesse n (en tr/min) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E' = 0,037 × n"
+        },
+        {
+          "id": "b",
+          "text": "E' = 0,044 × n"
+        },
+        {
+          "id": "c",
+          "text": "E' = 0,030 × n"
+        },
+        {
+          "id": "d",
+          "text": "E' = 33,3 × n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E' = 51 − 0,8 × 12 = 41,4 V, et la constante vaut 41,4 / 1380 = 0,030 V par tr/min : E' = 0,030 × n.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Poste de remplissage de miel : le moteur Mt1 du tapis, à excitation indépendante constante, a pour résistance d'induit Ra = 0,8 Ω. Il absorbe 12 A en charge. Sous 51 V il tourne à 1380 tr/min. On l'alimente ensuite sous U2 = 24 V (vitesse lente), toujours avec 12 A. Quelle est sa vitesse n2, en tr/min ?",
+      "answerKey": {
+        "value": 480,
+        "tolerance": 2,
+        "unit": "tr/min"
+      },
+      "explanation": "E'1 = 51 − 9,6 = 41,4 V, d'où 0,030 V par tr/min ; E'2 = 24 − 9,6 = 14,4 V, donc n2 = 14,4 / 0,030 = 480 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Poste de remplissage de miel : le moteur Mt1 du tapis, à excitation indépendante constante, a pour résistance d'induit Ra = 0,8 Ω. En vitesse rapide comme en vitesse lente, l'induit absorbe 12 A, à flux constant ; seule la tension d'alimentation change. Coche les grandeurs qui gardent la même valeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chute de tension Ra × Ia"
+        },
+        {
+          "id": "b",
+          "text": "Les pertes Joule dans l'induit"
+        },
+        {
+          "id": "c",
+          "text": "Le couple électromagnétique"
+        },
+        {
+          "id": "d",
+          "text": "La f.c.é.m E'"
+        },
+        {
+          "id": "e",
+          "text": "La puissance électromagnétique"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "À courant constant, Ra × Ia, Ra × Ia² et le couple, proportionnel au courant, ne changent pas. E' diminue avec la tension, et la puissance électromagnétique E' × Ia diminue avec elle.",
+      "difficulty": 3
+    }
+  ]
+}

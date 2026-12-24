@@ -1,0 +1,163 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · chariot de film plastique ⭐⭐⭐ : programme MikroPascal de la M.L.I.",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "manuel": {
+    "pages": "231-233",
+    "items": [
+      "Solution programmée",
+      "Programme de variation de vitesse"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. Le potentiomètre est sur RA3/AN3. Extrait du document constructeur, avec ADFM = 1 : PCFG3..0 = 0000 rend AN0 à AN4 analogiques ; 011X les rend toutes numériques ; 1110 ne garde que AN0 analogique. ADCON1 porte ADFM en bit 7 et PCFG3..0 en bits 3 à 0, les autres bits à 0. Quelle valeur convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ADCON1 := %10001110;"
+        },
+        {
+          "id": "b",
+          "text": "ADCON1 := %10000000;"
+        },
+        {
+          "id": "c",
+          "text": "ADCON1 := %10000110;"
+        },
+        {
+          "id": "d",
+          "text": "ADCON1 := %00001110;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AN3 doit être analogique : parmi les codes donnés, seul PCFG = 0000 convient. Avec ADFM = 1, on écrit %10000000.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. La broche D4 de l'afficheur est reliée à RB2. Quelle déclaration complète la ligne LCD_D4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LCD_D4 : sbit at TRISB2_bit;"
+        },
+        {
+          "id": "b",
+          "text": "LCD_D4 : sbit at RB4_bit;"
+        },
+        {
+          "id": "c",
+          "text": "LCD_D4 : sbit at RB2_bit;"
+        },
+        {
+          "id": "d",
+          "text": "LCD_D4 : sbit at TRISB4_bit;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne de donnée est associée au bit de port RB2. Les déclarations en TRISB sont celles des variables de direction, et RB4 porte une autre ligne de l'afficheur.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. L'écran doit porter 'Umoy=' au début de la ligne 1 et l'unité 'V' en colonne 9 de cette ligne ; sur la ligne 2, 'Alpha=' au début, la chaîne Aff_Alpha en colonne 7 et '%' en colonne 10. Coche les instructions exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lcd_out(1,1,'Umoy=');"
+        },
+        {
+          "id": "b",
+          "text": "lcd_out(9,1,'V');"
+        },
+        {
+          "id": "c",
+          "text": "lcd_out(2,1,'Alpha=');"
+        },
+        {
+          "id": "d",
+          "text": "lcd_chr(10,2,'%');"
+        },
+        {
+          "id": "e",
+          "text": "lcd_out(2,7,Aff_Alpha);"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le premier nombre est la ligne, le second la colonne. L'unité s'écrit donc lcd_out(1,9,'V'); et le pourcentage lcd_chr(2,10,'%');.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. Remets dans l'ordre les instructions qui préparent le texte du rapport cyclique à partir du potentiomètre, chacune utilisant le résultat d'une précédente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "calc2 := calc1/255;"
+        },
+        {
+          "id": "b",
+          "text": "Bytetostr(Alpha, Aff_Alpha);"
+        },
+        {
+          "id": "c",
+          "text": "N := Adc_get_sample(3);"
+        },
+        {
+          "id": "d",
+          "text": "Alpha := byte(calc3);"
+        },
+        {
+          "id": "e",
+          "text": "calc3 := calc2*100;"
+        },
+        {
+          "id": "f",
+          "text": "calc1 := (N*255)/1023;"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "f",
+          "a",
+          "e",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "On lit N, on le met à l'échelle 0 à 255, on en déduit la fraction puis le pourcentage, on garde la partie entière et on la convertit en texte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. Le programme exécute calc1 := (N*255)/1023; puis K := byte(calc1); (byte garde la partie entière). Le CAN fournit N = 725. Quelle valeur reçoit K, chargée dans Pwm1_set_duty(K) ?",
+      "answerKey": {
+        "value": 180,
+        "tolerance": 0
+      },
+      "explanation": "725 × 255 / 1023 ≈ 180,7, dont la partie entière est 180.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. Il exécute calc1 := (N*255)/1023; calc2 := calc1/255; calc4 := 48*calc2; puis Umoy := byte(calc4); (partie entière). Avec N = 600, quelle valeur de Umoy s'affiche, en volts ?",
+      "answerKey": {
+        "value": 28,
+        "tolerance": 0,
+        "unit": "V"
+      },
+      "explanation": "calc2 = 600 / 1023 ≈ 0,5865 et calc4 = 48 × 0,5865 ≈ 28,2, donc Umoy = 28.",
+      "difficulty": 3
+    }
+  ]
+}

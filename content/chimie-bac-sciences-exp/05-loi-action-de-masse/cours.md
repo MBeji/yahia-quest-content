@@ -183,7 +183,7 @@ Sur la figure, la ligne pointillée est la constante K de la définition, et les
 
 ::: propriete
 **K ne dépend que de la température** — Pour une équation écrite et une température données, K a une seule valeur, qui ne dépend ni de la composition initiale ni de la composition finale. La loi d'action de masse est une loi expérimentale, et ce sont les concentrations molaires qui interviennent, non les masses.
-Cas limite : Π parcourt toutes les valeurs de 0 à l'infini pendant l'évolution, alors que K reste fixe ; une fois l'équilibre atteint, Π garde cette valeur au cours du temps.
+Cas limite : selon le mélange de départ, Π peut avoir n'importe quelle valeur initiale de 0 à l'infini ; pendant l'évolution, elle va de cette valeur à K, qui reste fixe. Une fois l'équilibre atteint, Π reste égale à K au cours du temps.
 :::
 
 ::: verifie À toi : calculer K
@@ -219,7 +219,7 @@ Quelle est la constante de l'hydrolyse, et comment relier la constante d'une ré
 
 ::: propriete
 **Inverse et somme** — Si l'on inverse une équation, sa fonction devient Π' = 1/Π et sa constante K' = 1/K. Si l'équation (3) est la somme de (1) et de (2), alors Π₃ = Π₁·Π₂ et K₃ = K₁·K₂.
-Cas limite : Π₃ = Π₁·Π₂ vient de l'écriture et est vraie à tout instant ; K₃ = K₁·K₂ suppose que les trois réactions sont à l'équilibre dans le même système.
+Cas limite : Π₃ = Π₁·Π₂ vient de l'écriture et est vraie à tout instant ; K₃ = K₁·K₂ relie trois constantes prises à la même température, quel que soit le mélange étudié.
 :::
 
 ::: verifie À toi : constante d'une somme et de son inverse

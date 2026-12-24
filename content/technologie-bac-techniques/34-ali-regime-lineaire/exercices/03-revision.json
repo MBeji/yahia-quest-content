@@ -1,0 +1,180 @@
+{
+  "title": "🔁 Révision ⭐⭐ : reconnaître et contrôler les montages",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "134-141, 152-153",
+    "items": [
+      "Activités 4 à 8",
+      "Résumé (montages en régime linéaire)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Pour des montages à résistances égales et A.L.I. idéal non saturé, associe chaque nom à sa sortie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Sommateur inverseur (entrées Ve1 et Ve2)"
+        },
+        {
+          "id": "l2",
+          "text": "Sommateur non inverseur (entrées Ve1 et Ve2)"
+        },
+        {
+          "id": "l3",
+          "text": "Soustracteur (Ve1 sur e−, Ve2 sur e+)"
+        },
+        {
+          "id": "l4",
+          "text": "Inverseur (entrée Ve1)"
+        },
+        {
+          "id": "r1",
+          "text": "Vs = Ve2 − Ve1"
+        },
+        {
+          "id": "r2",
+          "text": "Vs = −Ve1"
+        },
+        {
+          "id": "r3",
+          "text": "Vs = Ve1 + Ve2"
+        },
+        {
+          "id": "r4",
+          "text": "Vs = −(Ve1 + Ve2)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le signe moins signale une entrée sur e−. Le sommateur non inverseur additionne sans changer le signe et le soustracteur retranche ce qui passe par e−.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur délivre 2,4 V à un suiveur à A.L.I. idéal, dont la sortie attaque un inverseur (R1 = 10 kΩ, R2 = 25 kΩ). Les deux A.L.I. sont alimentés sous ±12 V. Calculer la sortie de l'inverseur, en volts.",
+      "answerKey": {
+        "value": -6,
+        "unit": "V"
+      },
+      "explanation": "Le suiveur recopie 2,4 V, puis l'inverseur donne −(25/10) × 2,4 = −6 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un inverseur à A.L.I. idéal (R1 = 20 kΩ, R2 = 5 kΩ, alimentation ±12 V) reçoit Ve = 8 V. Que vaut Vs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vs = −2 V"
+        },
+        {
+          "id": "b",
+          "text": "Vs = −12 V"
+        },
+        {
+          "id": "c",
+          "text": "Vs = −32 V"
+        },
+        {
+          "id": "d",
+          "text": "Vs = +10 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Vs = −(5/20) × 8 = −2 V : avec R2 < R1, le montage atténue au lieu d'amplifier.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On alimente sous ±10 V plusieurs montages à A.L.I. idéal. Lesquels restent en régime linéaire ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inverseur de gain −5 recevant Ve = 3 V"
+        },
+        {
+          "id": "b",
+          "text": "Non inverseur de gain 4 recevant Ve = 2 V"
+        },
+        {
+          "id": "c",
+          "text": "Soustracteur de gain 2 recevant 1 V sur e− et 7 V sur e+"
+        },
+        {
+          "id": "d",
+          "text": "Sommateur inverseur à résistances égales recevant 3 V et 4 V"
+        },
+        {
+          "id": "e",
+          "text": "Suiveur recevant Ve = 9 V"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Les sorties valent 8 V, −7 V et 9 V : dans ±10 V. L'inverseur demanderait −15 V et le soustracteur 12 V : ils saturent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un non inverseur à A.L.I. idéal (R1 = 1 kΩ entre e− et la masse) doit fournir Vs = 4,5 V quand Ve = 0,3 V, sous ±12 V. Quelle résistance de réaction R2 faut-il, en kΩ ?",
+      "answerKey": {
+        "value": 14,
+        "unit": "kΩ"
+      },
+      "explanation": "Av = 4,5/0,3 = 15 = 1 + R2/1, donc R2 = 14 kΩ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un convertisseur courant-tension à A.L.I. idéal a une résistance de réaction R = 22 kΩ et fournit Vs = −3,3 V. Quel est le courant Ie injecté vers le nœud de e− ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 µA"
+        },
+        {
+          "id": "b",
+          "text": "72,6 µA"
+        },
+        {
+          "id": "c",
+          "text": "150 µA"
+        },
+        {
+          "id": "d",
+          "text": "1,5 mA"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ie = −Vs / R = 3,3 / 22 000 = 0,000150 A, soit 150 µA.",
+      "difficulty": 2
+    }
+  ]
+}
