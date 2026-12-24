@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Tangentes, sécantes et coefficients",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Le saccharose s'hydrolyse totalement en solution, l'eau étant en large excès : C₁₂H₂₂O₁₁ + H₂O → glucose + fructose. Sa concentration C, à volume constant, décroît de moins en moins vite. Quelles affirmations sont exactes ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse de la réaction diminue au cours du temps."
+        },
+        {
+          "id": "b",
+          "text": "La vitesse tend vers zéro quand C tend vers zéro."
+        },
+        {
+          "id": "c",
+          "text": "La vitesse volumique s'écrit v_vol = −dC/dt."
+        },
+        {
+          "id": "d",
+          "text": "La vitesse est nulle à t = 0, aucun glucose n'étant encore formé."
+        },
+        {
+          "id": "e",
+          "text": "La vitesse volumique s'écrit v_vol = +dC/dt."
+        },
+        {
+          "id": "f",
+          "text": "La tangente à la courbe C(t) est la plus raide à la fin."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La courbe décroît de moins en moins vite : sa tangente s'aplatit, la vitesse diminue et tend vers zéro quand le saccharose s'épuise. Le saccharose étant un réactif de coefficient 1, v_vol = −dC/dt, positive. À t = 0 la vitesse est maximale, car elle est la pente de la courbe et non une quantité de produit.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La tangente à la courbe x(t) au point d'abscisse 12 min a pour équation x = 0,25 t + 2,0, avec x en mmol et t en min. Le mélange réactionnel a un volume constant de 50 mL. Calculer la vitesse volumique à t = 12 min, en 10⁻³ mol·L⁻¹·min⁻¹ (à 0,1 près).",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "10⁻³ mol·L⁻¹·min⁻¹"
+      },
+      "explanation": "Le coefficient directeur de la tangente est la vitesse : v = 0,25 mmol·min⁻¹ = 2,5·10⁻⁴ mol·min⁻¹, l'ordonnée à l'origine n'intervient pas. Puis v_vol = 2,5·10⁻⁴/0,050 = 5,0·10⁻³ mol·L⁻¹·min⁻¹, soit 5 dans l'unité demandée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une transformation à volume constant, de réactifs A et B et de produit C, on mesure au même instant d[A]/dt = −4,0·10⁻³, d[B]/dt = −2,0·10⁻³ et d[C]/dt = +6,0·10⁻³ mol·L⁻¹·s⁻¹. Quelle équation est compatible avec ces mesures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A + 2 B → 3 C",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "3 A + 6 B → 2 C",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "2 A + B → C",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "2 A + B → 3 C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les dérivées sont proportionnelles aux coefficients, au signe près : 4,0 : 2,0 : 6,0 = 2 : 1 : 3. La vitesse volumique, commune aux trois, vaut 2,0·10⁻³ mol·L⁻¹·s⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On décompose 2 H₂O₂ → 2 H₂O + O₂(g) dans V = 0,50 L de solution de concentration initiale 8,0·10⁻² mol·L⁻¹. On recueille un volume V(O₂), exprimé en litres (V_m = 24 L·mol⁻¹). Quelle expression donne la concentration C de H₂O₂ restant, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C = 8,0·10⁻² − V(O₂)/12",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "C = 8,0·10⁻² − V(O₂)/6"
+        },
+        {
+          "id": "c",
+          "text": "C = 8,0·10⁻² − V(O₂)/24",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "C = 8,0·10⁻² + V(O₂)/6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x = V(O₂)/24, et la concentration disparue de H₂O₂ vaut 2x/V = 2 × V(O₂)/(24 × 0,50) = V(O₂)/6. D'où C = 8,0·10⁻² − V(O₂)/6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe x(t) d'une transformation totale part de l'origine et monte de moins en moins vite jusqu'à un palier. Comment se classent v(0), la vitesse moyenne v_moy(0 ; 20 min) et v(20 min), le palier n'étant pas encore atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v(0) > v_moy(0 ; 20) > v(20)"
+        },
+        {
+          "id": "b",
+          "text": "v(0) > v(20) > v_moy(0 ; 20)"
+        },
+        {
+          "id": "c",
+          "text": "v_moy(0 ; 20) > v(0) > v(20)"
+        },
+        {
+          "id": "d",
+          "text": "v(20) > v_moy(0 ; 20) > v(0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tangente à l'origine est la plus raide, celle à 20 min la moins raide des trois. La sécante entre 0 et 20 min a une pente intermédiaire : la vitesse moyenne est atteinte en un instant de l'intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi la vitesse instantanée lue sur une courbe expérimentale x = f(t) n'est-elle connue qu'avec peu de précision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse instantanée n'existe que pour les réactions lentes"
+        },
+        {
+          "id": "b",
+          "text": "La dérivée dx/dt ne vaut v que si la réaction est totale"
+        },
+        {
+          "id": "c",
+          "text": "La tangente à la courbe est difficile à tracer exactement"
+        },
+        {
+          "id": "d",
+          "text": "L'avancement ne se déduit d'aucune mesure de concentration"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La vitesse instantanée est la pente de la tangente : un léger écart dans son tracé, au jugé ou par la méthode de la corde, modifie sensiblement la pente lue.",
+      "difficulty": 2
+    }
+  ]
+}

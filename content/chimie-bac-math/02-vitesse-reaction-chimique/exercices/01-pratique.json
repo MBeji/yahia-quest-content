@@ -1,0 +1,130 @@
+{
+  "title": "⭐ Exercice : De la teinte au nombre",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On prépare au même instant S (peroxodisulfate et iodure de potassium) et S′ (eau oxygénée, iodure de potassium et acide). Après 1 min, la teinte brune, due au seul diiode, est bien plus foncée dans S′. Les volumes étant voisins, que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus de diiode formé dans S : la réaction y est plus rapide"
+        },
+        {
+          "id": "b",
+          "text": "Plus de diiode formé dans S′ : la réaction y est plus rapide"
+        },
+        {
+          "id": "c",
+          "text": "Moins de diiode formé dans S′ : la réaction y est plus rapide"
+        },
+        {
+          "id": "d",
+          "text": "La réaction de S est terminée alors que celle de S′ commence"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une teinte plus foncée signale une concentration plus grande de diiode, donc ici un avancement plus grand après la même durée : la transformation de S′ est la plus rapide.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quatre transformations différentes sont suivies : A gagne 3,0 mmol d'avancement en 20 min, B gagne 2,0 mmol en 8 min, C gagne 4,0 mmol en 40 min et D gagne 1,0 mmol en 5 min. Laquelle a la plus grande vitesse moyenne sur sa durée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La transformation A"
+        },
+        {
+          "id": "b",
+          "text": "La transformation B"
+        },
+        {
+          "id": "c",
+          "text": "La transformation C"
+        },
+        {
+          "id": "d",
+          "text": "La transformation D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ni l'avancement ni la durée n'étant égaux, on calcule Δx/Δt : A : 0,15 ; B : 0,25 ; C : 0,10 ; D : 0,20 mmol·min⁻¹. B l'emporte, sans avoir le plus grand Δx.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le saccharose s'hydrolyse : C₁₂H₂₂O₁₁ + H₂O → glucose + fructose, à volume constant, l'eau étant en large excès. À un instant, d[saccharose]/dt = −3,0·10⁻⁴ mol·L⁻¹·min⁻¹. Que vaut d[glucose]/dt au même instant, en mol·L⁻¹·min⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+3,0·10⁻⁴"
+        },
+        {
+          "id": "b",
+          "text": "−3,0·10⁻⁴"
+        },
+        {
+          "id": "c",
+          "text": "+6,0·10⁻⁴",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "+1,5·10⁻⁴",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Saccharose et glucose ont tous deux le coefficient 1. Le glucose apparaît quand le saccharose disparaît : même valeur, signe opposé, car v_vol = −d[saccharose]/dt = d[glucose]/dt. On obtient d[glucose]/dt = +3,0·10⁻⁴ mol·L⁻¹·min⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La réaction 2 H₂O₂ → 2 H₂O + O₂(g) est suivie par le volume de dioxygène recueilli (V_m = 24 L·mol⁻¹) : 0,16 L à t = 5 min et 0,40 L à t = 20 min. Calculer la vitesse moyenne de la réaction entre ces deux instants, en 10⁻⁴ mol·min⁻¹ (à 0,1 près, sans arrondir avant la fin).",
+      "answerKey": {
+        "value": 6.7,
+        "tolerance": 0.05,
+        "unit": "10⁻⁴ mol·min⁻¹"
+      },
+      "explanation": "Le coefficient de O₂ vaut 1 : x = V(O₂)/V_m, donc Δx = (0,40 − 0,16)/24 = 0,010 mol. Sur Δt = 15 min, v_moy = 0,010/15 ≈ 6,7·10⁻⁴ mol·min⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On calcule la vitesse moyenne d'une réaction entre t₁ = 8 min et t₂ = 8 min + Δt. Pour Δt = 4 ; 2 ; 1 ; 0,5 ; 0,1 min, on trouve 0,30 ; 0,34 ; 0,36 ; 0,37 ; 0,379 mmol·min⁻¹. Quelle valeur retenir, en mmol·min⁻¹, pour la vitesse instantanée à 8 min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,30"
+        },
+        {
+          "id": "b",
+          "text": "0,35"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "0,38"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La vitesse instantanée est la limite de la vitesse moyenne quand t₂ tend vers t₁ : les valeurs se resserrent vers environ 0,38. La première valeur correspond à l'intervalle le plus large, et la moyenne des cinq résultats n'a pas de sens physique. Quand Δt devient très petit, Δx aussi : leur quotient ne s'annule pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour tracer la tangente au point M d'abscisse 12 min par la méthode de la corde, on prend sur la courbe x(t) les points N (10 min ; 3,1 mmol) et P (14 min ; 4,3 mmol). Calculer la vitesse de la réaction à t = 12 min, en mmol·min⁻¹ (à 0,01 près).",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.005,
+        "unit": "mmol·min⁻¹"
+      },
+      "explanation": "La tangente en M est la parallèle à la corde (NP) passant par M : elle a la même pente, (4,3 − 3,1)/(14 − 10) = 0,30 mmol·min⁻¹, soit 0,3.",
+      "difficulty": 2
+    }
+  ]
+}

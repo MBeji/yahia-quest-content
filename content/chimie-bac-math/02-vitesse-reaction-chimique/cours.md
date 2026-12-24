@@ -2,7 +2,7 @@
 
 > 💡 «Une réaction ne se dit pas seulement “rapide” ou “lente” : on la chronomètre, on trace sa courbe, et la pente de cette courbe est sa vitesse.»
 
-Un comprimé effervescent disparaît en une minute dans un verre d'eau, alors qu'un clou rouille pendant des mois : comment mettre un nombre sur cette différence ? Sept notions te donnent les outils : comparer la rapidité de deux transformations, suivre l'avancement x au fil du temps, la vitesse moyenne, la vitesse instantanée, la relation avec les concentrations, le suivi par le volume d'un gaz, et l'évolution de la vitesse au cours du temps. On suppose acquis l'avancement x, le tableau descriptif, le réactif limitant et le temps de demi-réaction (chapitre 1), ainsi que la dérivée et la tangente à une courbe (mathématiques).
+Un comprimé effervescent disparaît en une minute dans un verre d'eau, alors qu'un clou rouille pendant des mois : comment mettre un nombre sur cette différence ? Sept notions te donnent les outils : comparer la rapidité de deux transformations, suivre l'avancement x au fil du temps, la vitesse moyenne, la vitesse instantanée, la relation avec les concentrations, le suivi par le volume d'un gaz, et l'évolution de la vitesse au cours du temps. On suppose acquis l'avancement x, le tableau descriptif, le réactif limitant et le temps de demi-réaction (chapitre 1), ainsi que la dérivée et la tangente à une courbe (mathématiques). Dans tout le chapitre, chaque transformation est modélisée par une seule réaction chimique, d'équation du type a A + b B + … → c C + d D + …
 
 ## 🧪 Comparer la rapidité de deux transformations
 
@@ -40,11 +40,11 @@ Cas limite : deux mélanges qui contiennent les mêmes quantités de réactif li
 :::
 
 ::: verifie À toi : même durée, avancements différents
-Deux comprimés effervescents A et B sont plongés au même instant dans deux verres identiques. Après 30 s, A a dégagé 2,4·10⁻⁴ mol de CO₂ et B 3,6·10⁻⁴ mol (le coefficient de CO₂ vaut 1 dans l'équation). Quelle transformation est la plus rapide ?
+Deux béchers contiennent des mélanges différents qui forment du diiode (coefficient 1 dans les deux équations, pas de diiode au départ). Au bout de 45 s, le bécher A en contient 3,5·10⁻⁵ mol et le bécher B 5,5·10⁻⁵ mol. Quelle transformation est la plus rapide ?
 
 ---
 
-Le coefficient de CO₂ vaut 1, donc x = n(CO₂) : Δx_A = 2,4·10⁻⁴ mol et Δx_B = 3,6·10⁻⁴ mol. La durée est la même (30 s), donc on compare Δx : B a progressé davantage, B est la transformation la plus rapide.
+Le coefficient de I₂ vaut 1, donc x = n(I₂) : Δx_A = 3,5·10⁻⁵ mol et Δx_B = 5,5·10⁻⁵ mol. La durée est la même (45 s), on compare donc les avancements : B a progressé davantage, c'est la transformation la plus rapide.
 :::
 
 ::: retenir
@@ -65,9 +65,9 @@ Le tableau descriptif de H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O s'éc
 |                     | H₂O₂         | 2 I⁻          | 2 H₃O⁺ | I₂  | 4 H₂O   |
 | ------------------- | ------------ | ------------- | ------ | --- | ------- |
 | état initial (mol)  | 1,0·10⁻³     | 6,0·10⁻³      | excès  | 0   | solvant |
-| à l'instant t (mol) | 1,0·10⁻³ − x | 6,0·10⁻³ − 2x | excès  | x   | solvant |
+| état intermédiaire  | 1,0·10⁻³ − x | 6,0·10⁻³ − 2x | excès  | x   | solvant |
 
-La ligne « à l'instant t » ne contient que la lettre x : connaître x, c'est connaître tout le système, et chaque coefficient de l'équation multiplie x.
+La ligne de l'état intermédiaire ne contient que la lettre x : connaître x, c'est connaître tout le système, et chaque coefficient de l'équation multiplie x.
 
 ::: exemple Reconstituer le système à partir de n(I₂)
 
@@ -88,12 +88,12 @@ La ligne « à l'instant t » ne contient que la lettre x : connaître x, c'est 
 Cas limite : l'avancement maximal est celui du réactif limitant. Ici H₂O₂ s'épuise pour x = 1,0·10⁻³ mol, alors que I⁻ permettrait 6,0·10⁻³/2 = 3,0·10⁻³ mol : x_max = 1,0·10⁻³ mol. Une espèce en excès ou le solvant n'est pas suivie.
 :::
 
-::: verifie À toi : même méthode, autres quantités
-Un mélange contient nᵢ(H₂O₂) = 2,4·10⁻³ mol et nᵢ(I⁻) = 1,0·10⁻² mol (acide en excès). À l'instant t, n(I₂) = 7,0·10⁻⁴ mol. Que valent n(H₂O₂) et n(I⁻) ?
+::: verifie À toi : même méthode, autre réaction
+La réaction S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²⁻ part de nᵢ(S₂O₈²⁻) = 4,0·10⁻³ mol et nᵢ(I⁻) = 1,2·10⁻² mol. À un instant t, n(SO₄²⁻) = 3,0·10⁻³ mol. Que valent alors n(S₂O₈²⁻) et n(I⁻) ?
 
 ---
 
-Le coefficient de I₂ vaut 1 : x = 7,0·10⁻⁴ mol. H₂O₂ a pour coefficient 1 : n(H₂O₂) = 2,4·10⁻³ − 7,0·10⁻⁴ = 1,7·10⁻³ mol. I⁻ a pour coefficient 2 : n(I⁻) = 1,0·10⁻² − 2 × 7,0·10⁻⁴ = 8,6·10⁻³ mol.
+Le coefficient de SO₄²⁻ vaut 2 et il n'y en avait pas au départ : 2x = 3,0·10⁻³ mol, d'où x = 1,5·10⁻³ mol. Puis n(S₂O₈²⁻) = 4,0·10⁻³ − x = 2,5·10⁻³ mol (coefficient 1) et n(I⁻) = 1,2·10⁻² − 2x = 9,0·10⁻³ mol (coefficient 2).
 :::
 
 ::: retenir
@@ -113,7 +113,7 @@ Comment exprimer cette différence par un nombre ?
 
 ::: definition
 **Vitesse moyenne** — Entre deux instants t₁ et t₂, la vitesse moyenne de la réaction est v_moy(t₁ ; t₂) = (x(t₂) − x(t₁)) / (t₂ − t₁) = Δx/Δt. Elle est positive et s'exprime en mol·s⁻¹ dans le système international (mol·min⁻¹ en usage courant).
-Pour une seule phase de volume V constant, la vitesse volumique moyenne est v_volmoy(t₁ ; t₂) = v_moy(t₁ ; t₂)/V, en mol·L⁻¹·s⁻¹ ou mol·L⁻¹·min⁻¹.
+Pour une seule phase de volume V constant, la vitesse volumique moyenne est v_volmoy(t₁ ; t₂) = v_moy(t₁ ; t₂)/V. Son unité dans le système international est le mol·m⁻³·s⁻¹ ; on l'exprime usuellement en mol·L⁻¹·s⁻¹ ou en mol·L⁻¹·min⁻¹.
 :::
 
 ::: figure La sécante (M₁M₂) relie deux points de la courbe : sa pente Δx/Δt est la vitesse moyenne entre t₁ = 10 min et t₂ = 30 min
@@ -142,11 +142,11 @@ Cas limite : l'intervalle [0 ; t₁/₂], où t₁/₂ est le temps de demi-réa
 :::
 
 ::: verifie À toi : un autre intervalle
-Avec le même tableau, calculer v_moy(20 ; 40) en mmol·min⁻¹, puis v_volmoy(20 ; 40) en mol·L⁻¹·min⁻¹ (V = 0,100 L).
+Avec le même tableau, calculer v_moy(5 ; 30) en mmol·min⁻¹, puis v_volmoy(5 ; 30) en mol·L⁻¹·min⁻¹ (V = 0,100 L).
 
 ---
 
-v_moy(20 ; 40) = (7,5 − 6,0)/(40 − 20) = 1,5/20 = 0,075 mmol·min⁻¹ = 7,5·10⁻⁵ mol·min⁻¹. On divise par V : v_volmoy = 7,5·10⁻⁵ / 0,100 = 7,5·10⁻⁴ mol·L⁻¹·min⁻¹.
+v_moy(5 ; 30) = (7,0 − 2,3)/(30 − 5) = 4,7/25 ≈ 0,19 mmol·min⁻¹ = 1,9·10⁻⁴ mol·min⁻¹. On divise par V : v_volmoy ≈ 1,9·10⁻³ mol·L⁻¹·min⁻¹.
 :::
 
 ::: retenir
@@ -195,18 +195,18 @@ Cas limite : la tangente à l'origine donne la vitesse initiale v(0).
 :::
 
 ::: verifie À toi : la vitesse à un autre instant
-Sur la même courbe, la tangente en t = 20 min passe par A(0 ; 3,2) et B(40 ; 8,8) (valeurs lues, en mmol). Calculer v(20) en mmol·min⁻¹, puis v_vol(20) en mol·L⁻¹·min⁻¹ (V = 0,100 L).
+Sur la même courbe, la tangente en t = 5 min passe par A(0 ; 0,4) et B(20 ; 8,2) (valeurs lues, en mmol). Calculer v(5) en mmol·min⁻¹, puis v_vol(5) en mol·L⁻¹·min⁻¹ (V = 0,100 L).
 
 ---
 
-v(20) = (8,8 − 3,2)/(40 − 0) = 5,6/40 = 0,14 mmol·min⁻¹ = 1,4·10⁻⁴ mol·min⁻¹, pente de la tangente. Puis v_vol(20) = 1,4·10⁻⁴ / 0,100 = 1,4·10⁻³ mol·L⁻¹·min⁻¹. C'est la moitié de v(10) = 0,28 : la vitesse a diminué.
+v(5) = (8,2 − 0,4)/(20 − 0) = 7,8/20 = 0,39 mmol·min⁻¹ = 3,9·10⁻⁴ mol·min⁻¹, pente de la tangente. Puis v_vol(5) = 3,9·10⁻⁴ / 0,100 = 3,9·10⁻³ mol·L⁻¹·min⁻¹. C'est plus que v(10) = 0,28 : la tangente est plus raide à 5 min qu'à 10 min.
 :::
 
 ::: retenir
 v(t₁) = dx/dt est la pente de la tangente en t₁ (limite de v_moy), en mol·s⁻¹ ; v_vol = v/V = dy/dt.
 :::
 
-## ⚖️ Vitesse et concentrations
+## ⚖️ Autres expressions de la vitesse d'une réaction
 
 Dans la réaction S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²⁻, menée dans V = 50,0 mL constant, on suit [I₂] au cours du temps : à t = 15 min, la tangente à la courbe [I₂](t) a pour pente 6,0·10⁻³ mol·L⁻¹·min⁻¹.
 Que valent les pentes des courbes des trois autres espèces, et la vitesse volumique ?
@@ -238,16 +238,16 @@ Le signe dit le sens (réactif qui disparaît, produit qui apparaît) et le coef
 :::
 
 ::: propriete
-**Signe et indépendance du volume** — La concentration d'un réactif diminue (sa dérivée est négative) et celle d'un produit augmente (dérivée positive) : le signe moins devant les réactifs rend v_vol positive. La vitesse volumique ne dépend pas du volume : deux prélèvements de 50 mL et de 100 mL du même mélange ont à tout instant les mêmes concentrations, donc la même v_vol, alors que v = V·v_vol est deux fois plus grande pour 100 mL.
+**Signe et indépendance du volume** — La concentration d'un réactif diminue (sa dérivée est négative) et celle d'un produit augmente (dérivée positive) : le signe moins devant les réactifs rend v_vol positive. La vitesse volumique d'une réaction qui se produit dans une phase de volume constant ne dépend pas de ce volume : deux prélèvements de 50 mL et de 100 mL du même mélange ont à tout instant les mêmes concentrations, donc la même v_vol, alors que v = V·v_vol est deux fois plus grande pour 100 mL.
 Cas limite : pour une espèce de coefficient 1 présente seulement après le départ, comme I₂ ici, d[I₂]/dt est directement v_vol.
 :::
 
 ::: verifie À toi : une autre équation
-Dans l'enceinte rigide d'une réaction gazeuse 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O, on mesure à un instant d[NO]/dt = 1,2·10⁻³ mol·L⁻¹·s⁻¹. Calculer v_vol, puis d[O₂]/dt.
+Dans une enceinte rigide se produit la réaction gazeuse 2 N₂O₅ → 4 NO₂ + O₂. À un instant, d[NO₂]/dt = 8,0·10⁻⁴ mol·L⁻¹·s⁻¹. Calculer v_vol, puis d[N₂O₅]/dt.
 
 ---
 
-Le coefficient de NO vaut 4 : v_vol = (1/4)·d[NO]/dt = 3,0·10⁻⁴ mol·L⁻¹·s⁻¹. O₂ est un réactif de coefficient 5 : d[O₂]/dt = − 5·v_vol = − 1,5·10⁻³ mol·L⁻¹·s⁻¹, négative car O₂ disparaît.
+Le coefficient de NO₂ vaut 4 : v_vol = (1/4)·d[NO₂]/dt = 2,0·10⁻⁴ mol·L⁻¹·s⁻¹. N₂O₅ est un réactif de coefficient 2 : d[N₂O₅]/dt = − 2·v_vol = − 4,0·10⁻⁴ mol·L⁻¹·s⁻¹, négative car N₂O₅ disparaît.
 :::
 
 ::: retenir
@@ -293,12 +293,12 @@ Sur la figure, la pente de la tangente en M est dV(H₂)/dt, en mL·s⁻¹ ; il 
 Cas limite : à t = 0, V(G) = 0 donc x = 0, mais la tangente à l'origine donne la vitesse initiale, non nulle. V_m dépend de la température et de la pression : l'énoncé la donne.
 :::
 
-::: verifie À toi : même chaîne, autre gaz
-CaCO₃(s) + 2 H₃O⁺ → Ca²⁺ + CO₂(g) + 3 H₂O dans V = 50,0 mL. À l'instant t₁, la tangente à la courbe V(CO₂) = f(t) a pour pente 1,2 mL·s⁻¹ (V_m = 24 L·mol⁻¹). Calculer v_vol(t₁).
+::: verifie À toi : un gaz de coefficient 3
+2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂(g) + 6 H₂O dans V = 100 mL de solution. À l'instant t₁, la tangente à la courbe V(H₂) = f(t) a pour pente 1,8 mL·s⁻¹ (V_m = 24 L·mol⁻¹). Calculer v_vol(t₁).
 
 ---
 
-Le coefficient de CO₂ vaut 1 : dx/dt = (1/V_m)·dV/dt = 1,2·10⁻³ L·s⁻¹ / 24 L·mol⁻¹ = 5,0·10⁻⁵ mol·s⁻¹ (on a converti mL en L). Puis v_vol = (dx/dt)/V = 5,0·10⁻⁵ / 0,0500 = 1,0·10⁻³ mol·L⁻¹·s⁻¹.
+Le coefficient de H₂ vaut 3 : x = V(H₂)/(3·V_m). On convertit 1,8 mL·s⁻¹ en 1,8·10⁻³ L·s⁻¹ : dx/dt = 1,8·10⁻³ / (3 × 24) = 2,5·10⁻⁵ mol·s⁻¹. Puis v_vol = (dx/dt)/V = 2,5·10⁻⁵ / 0,100 = 2,5·10⁻⁴ mol·L⁻¹·s⁻¹.
 :::
 
 ::: retenir
@@ -353,11 +353,11 @@ Cas limite : le temps de demi-réaction t₁/₂ (x = x_f/2, avec x_f = x_max po
 :::
 
 ::: verifie À toi : lire la décroissance sur des mesures
-Une autre réaction donne : t = 0 ; 4 ; 8 ; 12 min et x = 0 ; 3,0 ; 5,0 ; 6,5 mmol. Calculer v_moy sur [0 ; 4], [4 ; 8] et [8 ; 12], puis dire comment la vitesse évolue.
+Une autre réaction donne : t = 0 ; 5 ; 10 ; 15 min et x = 0 ; 4,5 ; 7,0 ; 8,4 mmol. Calculer v_moy sur [0 ; 5], [5 ; 10] et [10 ; 15], puis dire comment la vitesse évolue.
 
 ---
 
-v_moy(0 ; 4) = 3,0/4 = 0,75 ; v_moy(4 ; 8) = (5,0 − 3,0)/4 = 0,50 ; v_moy(8 ; 12) = (6,5 − 5,0)/4 ≈ 0,38 mmol·min⁻¹. Les trois valeurs diminuent : la vitesse décroît au cours de la transformation, comme pour la courbe étudiée.
+v_moy(0 ; 5) = 4,5/5 = 0,90 ; v_moy(5 ; 10) = (7,0 − 4,5)/5 = 0,50 ; v_moy(10 ; 15) = (8,4 − 7,0)/5 = 0,28 mmol·min⁻¹. Les trois valeurs diminuent : la vitesse décroît au cours de la transformation.
 :::
 
 ::: retenir

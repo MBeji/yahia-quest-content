@@ -1,0 +1,161 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des cadences",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Dans V = 200 mL constant se produit S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²⁻. À l'instant t₁, la tangente à la courbe n(I₂) = f(t) a pour pente 1,2·10⁻⁴ mol·min⁻¹. Quelles affirmations sont exactes à t₁ ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse v vaut 1,2·10⁻⁴ mol·min⁻¹."
+        },
+        {
+          "id": "b",
+          "text": "La vitesse volumique vaut 6,0·10⁻⁴ mol·L⁻¹·min⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "d[I⁻]/dt vaut −1,2·10⁻³ mol·L⁻¹·min⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "dn(SO₄²⁻)/dt vaut +1,2·10⁻⁴ mol·min⁻¹."
+        },
+        {
+          "id": "e",
+          "text": "d[S₂O₈²⁻]/dt vaut −1,2·10⁻⁴ mol·L⁻¹·min⁻¹."
+        },
+        {
+          "id": "f",
+          "text": "La vitesse volumique vaut 2,4·10⁻⁵ mol·L⁻¹·min⁻¹."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "I₂ a le coefficient 1 : v = dn(I₂)/dt = 1,2·10⁻⁴ mol·min⁻¹ et v_vol = v/0,200 = 6,0·10⁻⁴ mol·L⁻¹·min⁻¹. Alors d[I⁻]/dt = −2 v_vol = −1,2·10⁻³ et d[S₂O₈²⁻]/dt = −v_vol = −6,0·10⁻⁴. Pour les quantités, dn(SO₄²⁻)/dt = 2v = 2,4·10⁻⁴ mol·min⁻¹. Multiplier v par V au lieu de diviser donne 2,4·10⁻⁵.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Du zinc est attaqué par un acide en excès : Zn + 2 H₃O⁺ → Zn²⁺ + H₂(g) + 2 H₂O. La masse de zinc non dissous passe de 0,65 g à 0,39 g en 4,0 min (M = 65 g·mol⁻¹, V_m = 24 L·mol⁻¹). Calculer le débit moyen du dihydrogène sur cet intervalle, en mL·min⁻¹ (nombre entier).",
+      "answerKey": {
+        "value": 24,
+        "tolerance": 0.5,
+        "unit": "mL·min⁻¹"
+      },
+      "explanation": "Zinc disparu : 0,26/65 = 4,0·10⁻³ mol, égal à Δx. La vitesse moyenne vaut 4,0·10⁻³/4,0 = 1,0·10⁻³ mol·min⁻¹. Comme H₂ a le coefficient 1, le débit vaut 1,0·10⁻³ × 24 = 2,4·10⁻² L·min⁻¹ = 24 mL·min⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux solutions dégagent chacune un gaz (V_m = 24 L·mol⁻¹). A : 2 H₂O₂ → 2 H₂O + O₂ dans 100 mL, la courbe V(O₂) a une pente de 6,0 mL·min⁻¹. B : Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O dans 200 mL, la courbe V(H₂) a une pente de 9,0 mL·min⁻¹. Au même instant, que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B a la plus grande v et la plus grande v_vol"
+        },
+        {
+          "id": "b",
+          "text": "A a la plus grande v, B la plus grande v_vol"
+        },
+        {
+          "id": "c",
+          "text": "A a la plus grande v et la plus grande v_vol"
+        },
+        {
+          "id": "d",
+          "text": "B a la plus grande v, A la plus grande v_vol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux gaz ont le coefficient 1. A : v = 6,0·10⁻³/24 = 2,5·10⁻⁴ mol·min⁻¹ et v_vol = 2,5·10⁻³. B : v = 9,0·10⁻³/24 ≈ 3,8·10⁻⁴ mol·min⁻¹ et v_vol ≈ 1,9·10⁻³ mol·L⁻¹·min⁻¹. B avance plus en quantité, A plus par litre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On règle une horloge iodométrique : le mélange, de volume total 50 mL, réagit selon H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O avec une vitesse volumique quasi constante au début, 4,0·10⁻⁶ mol·L⁻¹·s⁻¹. Quel volume de thiosulfate à 2,0·10⁻² mol·L⁻¹ doit-il contenir pour bleuir à 40 s ? On donne I₂ + 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 I⁻. Répondre en mL (à 0,01 près).",
+      "answerKey": {
+        "value": 0.8,
+        "tolerance": 0.005,
+        "unit": "mL"
+      },
+      "explanation": "À 40 s, l'avancement doit valoir x = v_vol × V × t = 4,0·10⁻⁶ × 0,050 × 40 = 8,0·10⁻⁶ mol, soit autant de diiode. Il faut 2 mol de thiosulfate par mole de I₂ : 1,6·10⁻⁵ mol, soit V = 1,6·10⁻⁵/2,0·10⁻² = 8,0·10⁻⁴ L = 0,80 mL, soit 0,8 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Du zinc réagit avec V = 15 mL d'acide chlorhydrique : Zn + 2 H₃O⁺ → Zn²⁺ + H₂(g) + 2 H₂O. Volumes de H₂ recueillis (V_m = 24 L·mol⁻¹) : 0 mL à t = 0 ; 4,2 mL à 10 s ; 7,7 mL à 20 s ; 13,0 mL à 40 s ; 16,0 mL à 60 s. Quelles affirmations sont exactes ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse moyenne est plus grande sur [0 ; 10 s] que sur [40 s ; 60 s]."
+        },
+        {
+          "id": "b",
+          "text": "La vitesse volumique moyenne sur [0 ; 20 s] vaut environ 1,1·10⁻³ mol·L⁻¹·s⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "À t = 40 s, l'avancement vaut environ 5,4·10⁻⁴ mol."
+        },
+        {
+          "id": "d",
+          "text": "L'avancement gagné entre 10 s et 20 s égale celui gagné entre 0 et 10 s."
+        },
+        {
+          "id": "e",
+          "text": "La vitesse volumique à t = 40 s vaut V(H₂)/(40 × V × V_m), V(H₂) lu à 40 s."
+        },
+        {
+          "id": "f",
+          "text": "La vitesse moyenne sur [0 ; 20 s] vaut environ 1,6·10⁻² mol·s⁻¹."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Sur [0 ; 10] le volume croît de 0,42 mL·s⁻¹, sur [40 ; 60] de 0,15 mL·s⁻¹ seulement. x(20) = 7,7·10⁻³/24 ≈ 3,2·10⁻⁴ mol, d'où v_volmoy = 3,2·10⁻⁴/(0,015 × 20) ≈ 1,1·10⁻³. x(40) = 13,0·10⁻³/24 ≈ 5,4·10⁻⁴ mol. Les gains sont de 3,5 puis 4,2 mL ; le quotient par 40 s est une moyenne, pas la pente de la tangente ; et la vitesse moyenne vaut 1,6·10⁻⁵ mol·s⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La décomposition 3 HNO₂ → 2 NO(g) + H₃O⁺ + NO₃⁻ est suivie à volume constant. La tangente à la courbe [HNO₂](t) à t = 0 passe par (0 ; 0,60) et (40 ; 0), en mol·L⁻¹ et min. La courbe [NO₃⁻](t) part de l'origine. Par quel autre point passe sa tangente à t = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(40 ; 0,60)",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "(40 ; 1,80)",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "(40 ; 0,20)"
+        },
+        {
+          "id": "d",
+          "text": "(40 ; 0,40)",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pente de la tangente à [HNO₂] vaut −0,60/40 = −0,015 mol·L⁻¹·min⁻¹, donc v_vol = 0,015/3 = 0,0050. NO₃⁻ a le coefficient 1 : sa tangente monte de 0,0050 × 40 = 0,20 en 40 min.",
+      "difficulty": 3
+    }
+  ]
+}
