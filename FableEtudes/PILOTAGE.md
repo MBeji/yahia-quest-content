@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : les trois tomes se lisent par leurs morceaux (`manuels-decoupes`, 2026-12-24 ; `campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
+| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | écarts de couverture à arbitrer (fiche § 5 bis) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -196,7 +196,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
-| anglais (`english-…` × 5 sections) | ⚠️ partielle 92 % | 40/42 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen |
+| anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 40/42 | ❌ à faire | écrire 2 chapitre(s) ; missions d'examen |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
@@ -212,6 +212,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 4/15 (ch.01-04) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 05-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ✅ 22 sujets 2009-2019 · 50 missions (génie mécanique) | génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
@@ -221,7 +222,6 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences expérimentales | SVT | manuel `225432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir (lecture : `campagne` étape 3, PDF de plus de 10 Mio) |
 | Bac Mathématiques | chimie | manuel `224432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir |
 | Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — trois scans sans couche texte (240 pages), à lire à l'image |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
@@ -253,7 +253,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 - 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
-- Bac : anglais 2 chapitres (41-42, bloqués par les pages 248-260 du manuel non lues ; 12 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
+- Bac : anglais 2 chapitres (41-42 ; 12 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en
@@ -261,10 +261,10 @@ place ne sont pas adossés au manuel page par page)
 
 - Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ, l'éveil et les mathématiques de 5ᵉ.
 - 6ᵉ : arabe (lue à 100 %, pas à la profondeur R-5), éducation islamique.
-- 7ᵉ et 8ᵉ : arabe, anglais.
+- 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
-- Bac : anglais (92 %), philosophie des sections scientifiques (75 %).
+- Bac : philosophie des sections scientifiques (75 %).
 
 **D. Sujets à rattacher à leur fiche** (étape A5.4, 22 sujets) : français et mathématiques
 (informatique) de 2ᵉ secondaire ; anglais de 3ᵉ secondaire (5 sections) ; anglais, français et
@@ -319,6 +319,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
 | Fiqh (parcours libre) | `campagnes/fiqh-risala/` |
