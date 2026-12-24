@@ -22,6 +22,7 @@ Quels organes produisent les gamètes, et lesquels les reçoivent ?
 <title>Appareil reproducteur de la femme vu de face</title>
 <path d="M170 70 Q230 52 290 70 Q284 125 252 168 L208 168 Q176 125 170 70 Z" fill="#f9a8d4" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M200 84 Q230 76 260 84 Q254 118 236 166 L224 166 Q206 118 200 84 Z" fill="#fecdd3" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 92 Q230 89 236 92 L231 158 L229 158 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M208 168 L212 190 L248 190 L252 168" fill="#f9a8d4" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M212 190 L204 240 M248 190 L256 240" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M172 74 Q130 42 100 62 Q88 70 86 84" fill="none" stroke="#be185d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -34,11 +35,11 @@ Quels organes produisent les gamètes, et lesquels les reçoivent ?
 <text x="40" y="150" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">ovaire</text>
 <line x1="58" y1="78" x2="74" y2="96" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="34" y="82" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">pavillon</text>
-<line x1="138" y1="24" x2="126" y2="50" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="140" y1="32" x2="126" y2="50" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="120" y="28" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">trompe</text>
-<line x1="328" y1="156" x2="274" y2="100" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="320" y1="156" x2="274" y2="100" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="352" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">myomètre</text>
-<line x1="323" y1="182" x2="246" y2="120" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="316" y1="182" x2="246" y2="120" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="350" y="186" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">endomètre</text>
 <line x1="157" y1="180" x2="208" y2="178" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="112" y="184" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">col de l'utérus</text>
@@ -90,7 +91,7 @@ Que contient cette cellule, et en quoi diffère-t-elle d'un spermatozoïde ?
 :::
 
 ::: figure Schéma d'interprétation : un cytoplasme volumineux, des chromosomes alignés en métaphase II, deux enveloppes protectrices (seuls quelques chromosomes sont dessinés)
-<svg viewBox="0 0 440 240">
+<svg viewBox="0 0 470 240">
 <title>Schéma d'interprétation d'un ovocyte II</title>
 <circle cx="264" cy="130" r="12" fill="#bfdbfe" stroke="#0f172a" stroke-width="1"/>
 <circle cx="264" cy="130" r="3.5" fill="#1d4ed8" stroke="none" stroke-width="0"/>
@@ -177,7 +178,7 @@ Que contient cette cellule, et en quoi diffère-t-elle d'un spermatozoïde ?
 <text x="294" y="102" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">1er globule polaire</text>
 <line x1="292" y1="136" x2="231" y2="135" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="294" y="140" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">granules corticaux</text>
-<line x1="292" y1="172" x2="200" y2="160" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="292" y1="172" x2="212" y2="148" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="294" y="176" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">cytoplasme</text>
 <line x1="292" y1="210" x2="192" y2="155" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round"/>
 <text x="294" y="214" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">chromosomes (métaphase II)</text>
@@ -199,7 +200,7 @@ Il n'y a pas de noyau délimité dans ce schéma : les chromosomes sont alignés
 :::
 
 ::: propriete
-Les caractères de l'ovocyte servent ses fonctions : s'unir au spermatozoïde (haploïdie) puis nourrir le début du développement (réserves). Cas limite : sans fécondation, la deuxième division ne se produit pas.
+Les caractères de l'ovocyte servent ses fonctions : s'unir au spermatozoïde (haploïdie) puis nourrir le début du développement (réserves). Cas limite : sans fécondation, la deuxième division ne s'achève pas.
 :::
 
 ::: verifie Compter les chromosomes
@@ -347,7 +348,7 @@ Dans la figure, les stades se lisent de gauche à droite : 1 primordial, 2 prima
 :::
 
 ::: methode
-Pour classer un follicule, pose les questions dans l'ordre : combien de couches ? des cavités ? une seule, géante ? Cas limite : une couche de cellules aplaties (primordial) n'est pas une couche de cellules du follicule primaire.
+Pour classer un follicule, pose les questions dans l'ordre : combien de couches ? des cavités ? une seule, géante ? Cas limite : les quelques cellules aplaties du follicule primordial ne forment pas encore l'assise complète du follicule primaire.
 :::
 
 ::: verifie Stade à trouver
@@ -395,7 +396,7 @@ Quand l'ovocyte se forme-t-il, et pourquoi s'arrête-t-il en route ?
 <text x="390" y="165" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">1er globule polaire</text>
 <line x1="200" y1="178" x2="200" y2="220" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
 <polygon points="200.0,220.0 197.0,213.7 203.0,213.7" fill="#0f172a"/>
-<text x="209" y="197" text-anchor="start" font-size="10" font-weight="600" fill="#475569">division équationnelle</text>
+<text x="209" y="197" text-anchor="start" font-size="10" font-weight="600" fill="#475569">fin de la div. équationnelle</text>
 <text x="209" y="210" text-anchor="start" font-size="10" font-weight="600" fill="#475569">seulement si fécondation</text>
 <rect x="120" y="222" width="160" height="30" rx="8" fill="#fecdd3" stroke="#0f172a" stroke-width="1.4"/>
 <text x="200" y="241" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">ovule (n = 23)</text>
@@ -597,12 +598,13 @@ Qui commande l'autre, et par quel moyen ?
 <line x1="420" y1="240" x2="420" y2="244" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
 <text x="420" y="256" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">28</text>
 <line x1="40" y1="236" x2="96.2963" y2="236" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
-<line x1="222.963" y1="18" x2="222.963" y2="240" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="222.963" y1="18" x2="222.963" y2="124" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="222.963" y1="140" x2="222.963" y2="240" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
 <text x="222.963" y="272" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ovulation (jour 14)</text>
 <text x="230" y="288" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">jours du cycle (trait rouge : règles)</text>
 </svg>
 :::
-La courbe continue est l'œstradiol, la courbe en tirets la progestérone ; en bas, l'épaisseur de la muqueuse suit leur niveau.
+La courbe continue est l'œstradiol, la courbe en tirets la progestérone ; en bas, la muqueuse s'épaissit sous leur action, puis se détruit après leur chute.
 
 | Période              | Muqueuse                                                                               | Cause                    |
 | -------------------- | -------------------------------------------------------------------------------------- | ------------------------ |
@@ -643,7 +645,7 @@ L'ovaire commande le cycle utérin : œstradiol (prolifération), puis œstradio
 
 ## 🧠 La commande hypothalamo-hypophysaire
 
-Comme chez l'homme, une lésion de l'hypophyse ou de l'hypothalamus chez la femme arrête les cycles. Les ovaires ne fonctionnent donc pas seuls.
+Chez l'homme, l'hypothalamus et l'hypophyse commandent les testicules. Chez la femme, une lésion de l'un ou de l'autre arrête les cycles. Les ovaires ne fonctionnent donc pas seuls.
 Quelles hormones les dirigent, et comment sont-elles libérées ?
 
 | Expérience sur une rate adulte           | Résultat                                 |
@@ -690,7 +692,7 @@ Quelles hormones les dirigent, et comment sont-elles libérées ?
 <text x="230" y="277" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">utérus (muqueuse)</text>
 </svg>
 :::
-Les flèches descendent : chaque étage stimule le suivant ; FSH et LH n'atteignent pas l'utérus.
+Les flèches descendent : chaque étage stimule le suivant ; FSH et LH circulent dans tout le sang mais n'agissent pas directement sur l'utérus.
 
 | Hormone | Action sur l'ovaire                                                                              |
 | ------- | ------------------------------------------------------------------------------------------------ |

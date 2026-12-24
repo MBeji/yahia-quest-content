@@ -11,11 +11,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Elle reste basse, car les ovaires absents ne peuvent plus la faire varier"
+          "text": "Elle reste basse, comme pendant l'apport"
         },
         {
           "id": "b",
-          "text": "Elle disparaît, car il n'y a plus d'œstradiol pour la stimuler",
+          "text": "Elle chute encore, faute de stimulation",
           "misconceptionTag": "bio.cycle.retrocontrole-signe-inverse"
         },
         {
@@ -32,27 +32,52 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une rate hypophysectomisée reçoit des injections pulsées de GnRH. Que prévoir pour ses ovaires ?",
+      "prompt": "Chez une guenon, on retire l'utérus ; les ovaires et l'hypophyse sont intacts. Que deviennent les pics de LH et les règles ?",
       "options": [
         {
           "id": "a",
-          "text": "Ils se développent, car la GnRH agit directement sur les follicules"
+          "text": "Les pics de LH cessent, les règles cessent aussi",
+          "misconceptionTag": "bio.cycle.uterus-autonome"
         },
         {
           "id": "b",
-          "text": "Ils restent atrophiés, car la cible de la GnRH manque"
+          "text": "Les pics de LH continuent, les règles cessent"
         },
         {
           "id": "c",
-          "text": "Ils reprennent un cycle, car l'hypothalamus commande à lui seul"
+          "text": "Les pics de LH continuent, les règles aussi"
         },
         {
           "id": "d",
-          "text": "Ils forment un corps jaune sans développer de follicules"
+          "text": "Les pics de LH cessent, les règles continuent"
         }
       ],
       "correctOption": "b",
-      "explanation": "La GnRH agit sur l'hypophyse antérieure, qui répond en sécrétant FSH et LH. Sans hypophyse, aucune gonadostimuline n'est produite : les ovaires restent atrophiés. L'erreur classique est de relier directement l'hypothalamus aux ovaires.",
+      "explanation": "L'utérus ne commande ni l'ovaire ni l'hypophyse : le cycle ovarien et les pics de LH continuent. Les règles viennent de la muqueuse utérine : sans utérus, elles cessent. L'erreur classique est de croire que l'utérus règle le cycle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève explique le milieu d'un cycle en quatre phrases. Une seule est FAUSSE. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La FSH stimule la croissance d'un follicule dans l'ovaire"
+        },
+        {
+          "id": "b",
+          "text": "Le follicule en croissance sécrète de l'œstradiol dans le sang"
+        },
+        {
+          "id": "c",
+          "text": "L'œstradiol, très élevé, freine alors la sécrétion de LH"
+        },
+        {
+          "id": "d",
+          "text": "Le corps jaune formé sécrète ensuite la progestérone"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Juste avant l'ovulation, le taux élevé d'œstradiol stimule la sécrétion de LH (rétrocontrôle positif) : c'est ce qui crée le pic. Les trois autres phrases sont exactes. Le piège courant est de croire ce rétrocontrôle toujours négatif.",
       "difficulty": 2
     },
     {
@@ -106,7 +131,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Deux rates ont un utérus atrophié (résultats d'illustration). La rate X a une LH très élevée ; la rate Y a une LH presque nulle. Laquelle a subi quelle ablation ?",
+      "prompt": "Deux rates ont un utérus atrophié (résultats d'illustration). La rate X a une LH très élevée ; la rate Y a une LH presque nulle. Quelle structure a été retirée ou détruite chez chacune ?",
       "options": [
         {
           "id": "a",
@@ -119,39 +144,16 @@
         },
         {
           "id": "c",
-          "text": "X : utérus ; Y : hypophyse"
+          "text": "X : hypophyse ; Y : hypothalamus"
         },
         {
           "id": "d",
-          "text": "X : ovaires ; Y : utérus"
+          "text": "X : hypothalamus ; Y : ovaires",
+          "misconceptionTag": "bio.cycle.retrocontrole-signe-inverse"
         }
       ],
       "correctOption": "b",
       "explanation": "Sans ovaires, le frein est levé : LH très élevée, et l'utérus n'est plus stimulé (X). Sans hypophyse, il n'y a plus de LH et les ovaires s'atrophient, donc l'utérus aussi (Y). Le piège courant est d'inverser le sens du rétrocontrôle.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Un élève explique le milieu d'un cycle en quatre phrases. Une seule est FAUSSE. Laquelle ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La FSH stimule la croissance d'un follicule dans l'ovaire"
-        },
-        {
-          "id": "b",
-          "text": "Le follicule en croissance sécrète de l'œstradiol dans le sang"
-        },
-        {
-          "id": "c",
-          "text": "L'œstradiol, très élevé, freine alors la sécrétion de LH"
-        },
-        {
-          "id": "d",
-          "text": "Le corps jaune formé sécrète ensuite la progestérone"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Juste avant l'ovulation, le taux élevé d'œstradiol stimule la sécrétion de LH (rétrocontrôle positif) : c'est ce qui crée le pic. Les trois autres phrases sont exactes. Le piège courant est de croire ce rétrocontrôle toujours négatif.",
       "difficulty": 3
     }
   ]
