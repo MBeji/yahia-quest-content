@@ -82,7 +82,8 @@ pièges) : `campagne` étape 1 ; poste :
 📂 **Source des manuels : le dossier Drive `cnp-officiel`** (décision du 2026-11-03), plus le
 site du CNP, injoignable depuis une session cloud. Connecteur Google Drive sur le compte
 propriétaire du dossier ; lecture **texte d'abord, vision en dernier** (échelle L0 → L3) ; une page
-lue par la couche texte compte comme lue après un sondage image noté (`campagne` étape 3).
+lue par la couche texte compte comme lue après un sondage image noté (`campagne` étape 3). Un PDF
+de plus de 10 Mio ne passe pas le connecteur : il se lit par ses morceaux, dossier `manuels-decoupes`.
 
 ## Chaîne PR → merge → prod
 
