@@ -2,7 +2,7 @@
 
 > 💡 «On ne change pas la réaction, on change le temps qu'elle met : tout se joue sur trois leviers, la concentration des réactifs, la température et le catalyseur.»
 
-Une pâte à pain lève en une heure près d'un radiateur, un yaourt se garde une semaine au réfrigérateur, un pot catalytique nettoie les gaz d'échappement en une fraction de seconde : sur la même chimie, les conditions changent tout. Huit notions te donnent la clé : le facteur cinétique, la concentration des réactifs, la température et la trempe, la surface de contact d'un solide, le catalyseur et la catalyse, la catalyse homogène et son mécanisme, les catalyses hétérogène et enzymatique avec la spécificité, puis la lecture de courbes d'avancement. On suppose acquis l'avancement x, le tableau descriptif et le réactif limitant (chapitre 1), la vitesse moyenne, la vitesse instantanée et la tangente (chapitre 2), ainsi que le calcul d'une quantité de matière (n = C·V, n = m/M, V = n·V_m) et la dilution.
+Une pâte à pain lève plus vite dans une cuisine chaude, un aliment se garde quelques jours au réfrigérateur et plusieurs mois au congélateur, un pot catalytique transforme les gaz d'échappement avant qu'ils ne sortent : les conditions changent tout. Huit notions te donnent la clé : le facteur cinétique, la concentration des réactifs, la température et la trempe, la surface de contact d'un solide, le catalyseur et la catalyse, la catalyse homogène et son mécanisme, la catalyse hétérogène et la catalyse sélective, puis la lecture de courbes d'avancement. On suppose acquis l'avancement x, le tableau descriptif et le réactif limitant (chapitre 1), la vitesse moyenne, la vitesse instantanée et la tangente (chapitre 2), ainsi que le calcul d'une quantité de matière (n = C·V, n = m/M, V = n·V_m) et la dilution.
 
 ## 🎛️ Le facteur cinétique
 
@@ -46,11 +46,11 @@ Cas limite : un facteur cinétique agit sur la vitesse, pas sur l'avancement fin
 :::
 
 ::: verifie À toi : nommer le facteur
-Deux tubes contiennent le même mélange iodure–peroxodisulfate à 20 °C. On ajoute 20 mL d'eau au tube A et 0,5 mL d'une solution d'ions Fe²⁺ à 1,0·10⁻² mol·L⁻¹ au tube B. Quel facteur cinétique agit dans chaque tube, et dans quel sens varie la vitesse ?
+Deux tubes contiennent le même mélange iodure–peroxodisulfate à 30 °C. Le tube A est plongé dans un mélange d'eau et de glace ; dans le tube B, on dissout quelques cristaux d'iodure de potassium, sans changement de volume notable. Quel facteur cinétique agit dans chaque tube, et dans quel sens varie la vitesse ?
 
 ---
 
-Tube A : l'eau dilue le mélange, les concentrations des réactifs diminuent, le facteur est la concentration et la vitesse diminue. Tube B : une très petite quantité d'une espèce absente de l'équation est ajoutée, c'est un catalyseur et la vitesse augmente.
+Tube A : le paramètre modifié est la température, qui baisse : la vitesse diminue. Tube B : on augmente la quantité d'un réactif sans changer le volume, donc sa concentration : le facteur est la concentration et la vitesse augmente.
 :::
 
 ::: retenir
@@ -95,11 +95,11 @@ Cas limite : à volume constant, ajouter du réactif augmente la concentration e
 :::
 
 ::: verifie À toi : calculer puis comparer
-Un bécher D reçoit 10,0 mL de K₂S₂O₈ à 5,0·10⁻² mol·L⁻¹ et 15,0 mL de KI à 0,30 mol·L⁻¹, avec la même quantité de thiosulfate et d'amidon ; le volume total du mélange vaut 50,0 mL. Calculer [S₂O₈²⁻]₀ et [I⁻]₀, puis dire si D est plus rapide ou plus lent que le bécher A.
+Un bécher D reçoit 30,0 mL de K₂S₂O₈ à 3,0·10⁻² mol·L⁻¹ et 15,0 mL de KI à 0,80 mol·L⁻¹, avec la même quantité de thiosulfate et d'amidon ; le volume total du mélange vaut 50,0 mL. Calculer [S₂O₈²⁻]₀ et [I⁻]₀, puis dire si D est plus rapide ou plus lent que le bécher A.
 
 ---
 
-[S₂O₈²⁻]₀ = 5,0·10⁻² × 10,0 / 50,0 = 1,0·10⁻² mol·L⁻¹ et [I⁻]₀ = 0,30 × 15,0 / 50,0 = 9,0·10⁻² mol·L⁻¹. Les deux concentrations sont inférieures à celles de A (1,6·10⁻² et 0,20 mol·L⁻¹) : D est plus lent, le bleu apparaît après plus de 40 s.
+[S₂O₈²⁻]₀ = 3,0·10⁻² × 30,0 / 50,0 = 1,8·10⁻² mol·L⁻¹ et [I⁻]₀ = 0,80 × 15,0 / 50,0 = 0,24 mol·L⁻¹. Les deux concentrations dépassent celles de A (1,6·10⁻² et 0,20 mol·L⁻¹) : D est plus rapide, le bleu apparaît avant 40 s.
 :::
 
 ::: retenir
@@ -129,11 +129,11 @@ Les deux courbes tendent vers la même valeur x_max = 6,0 mmol, mais celle de 40
 ::: propriete
 **Température et vitesse** — En général, la vitesse d'une réaction croît quand la température croît.
 Interprétation microscopique : les entités n'ont pas toutes la même énergie cinétique. Quand la température s'élève, l'agitation thermique augmente : les chocs sont plus fréquents et plus énergétiques, donc la probabilité d'un choc efficace est plus grande.
-Cas limite : les enzymes (notion 7) n'agissent que dans une plage de température particulière ; la règle « plus chaud, plus rapide » décrit les réactions de ce chapitre sans catalyseur biologique.
+Applications : dans un autocuiseur, l'eau peut atteindre 120 °C et les aliments cuisent plus vite ; à l'inverse, on conserve les aliments au froid (environ 4 °C au réfrigérateur, −20 °C au congélateur) et les cellules biologiques (spermatozoïdes, ovules, embryons) à la température de l'azote liquide, −196 °C.
 :::
 
 ::: definition
-**Trempe** — La trempe est un refroidissement brusque d'un système chimique dont on veut arrêter l'évolution, par exemple en versant un prélèvement dans de l'eau glacée. L'eau glacée agit sur deux facteurs cinétiques : elle refroidit (température) et elle dilue (concentration).
+**Trempe** — La trempe est un refroidissement brusque d'un système chimique dont on veut arrêter l'évolution, par exemple en versant un prélèvement dans de l'eau glacée. On parle alors de **blocage cinétique**. L'eau glacée agit sur deux facteurs cinétiques : elle refroidit (température) et elle dilue (concentration).
 :::
 
 ::: exemple Suivre x par des prélèvements trempés
@@ -151,12 +151,12 @@ On suit I⁻/S₂O₈²⁻ dans un mélange de volume V_sln = 60,0 mL. À t = 6 
 **Erreur : croire que le froid arrête la réaction.** Un aliment au réfrigérateur (environ 4 °C) se conserve quelques jours, au congélateur (environ −20 °C) plusieurs mois : le froid ralentit beaucoup la réaction, il ne la supprime pas. La trempe fait de même à court terme : la vitesse devient négligeable pendant la durée du dosage, elle n'est pas nulle. L'erreur tente parce que « glacé » évoque l'immobilité.
 :::
 
-::: verifie À toi : pourquoi de l'eau glacée
-Pourquoi verse-t-on le prélèvement dans de l'eau glacée plutôt que dans de l'eau à 20 °C avant le dosage ?
+::: verifie À toi : analyser une trempe
+Un prélèvement de 10,0 mL, pris dans un mélange à 40 °C, est versé dans 40,0 mL d'eau à 0 °C. Par combien sont divisées les concentrations, et quels facteurs cinétiques sont mis en jeu ?
 
 ---
 
-Dans l'eau à 20 °C, on dilue seulement : la concentration diminue, mais la température reste la même et la réaction se poursuit sensiblement. Dans l'eau glacée, la dilution et le refroidissement agissent ensemble : deux facteurs cinétiques ralentissent la réaction, qui devient négligeable pendant le dosage.
+Le volume passe de 10,0 à 50,0 mL : les concentrations sont divisées par 5. La température chute aussi. Deux facteurs ralentissent ensemble la réaction, la concentration et la température : c'est le blocage cinétique.
 :::
 
 ::: retenir
@@ -197,11 +197,11 @@ Cas limite : une surface plus grande accélère la réaction mais ne change pas 
 :::
 
 ::: verifie À toi : couper un cube
-Un cube de 3,0 cm de côté est coupé en deux pavés égaux. Quelle est sa surface totale avant et après la coupe ? Dans quel état réagit-il le plus vite avec un liquide ?
+Un cube de 4,0 cm d'arête est coupé en 8 cubes de 2,0 cm d'arête. Quelle est la surface totale avant et après ? Dans quel état réagit-il le plus vite avec un liquide ?
 
 ---
 
-Avant : 6a² = 6 × (3,0)² = 54 cm². Après : 8a² = 8 × (3,0)² = 72 cm². Après la coupe la surface est plus grande, donc la réaction avec un liquide est plus rapide.
+Avant : 6 × (4,0)² = 96 cm². Après : 8 × 6 × (2,0)² = 192 cm², le double. Les 8 petits cubes offrent une plus grande surface de contact : la réaction est plus rapide avec eux.
 :::
 
 ::: retenir
@@ -227,30 +227,30 @@ Le tableau fournit deux tests : on regarde si l'espèce figure dans l'équation,
 
 ::: exemple Distinguer un réactif d'un catalyseur
 
-Système 1 : 0,10 g de magnésium (M = 24,3 g·mol⁻¹) réagit avec 20,0 mL d'acide chlorhydrique à 0,50 mol·L⁻¹ selon Mg + 2 H₃O⁺ → Mg²⁺ + H₂ + 2 H₂O ; la réaction est plus rapide avec un acide plus concentré. L'ion H₃O⁺ est-il un catalyseur ?
+Système 1 : le cuivre n'est pas attaqué par une solution de nitrate de sodium ; il l'est dès qu'on ajoute de l'acide nitrique : 2 NO₃⁻ + 8 H₃O⁺ + 3 Cu → 2 NO + 12 H₂O + 3 Cu²⁺. On mélange 9,0·10⁻³ mol de Cu, 2,0·10⁻² mol de NO₃⁻ et 4,0·10⁻² mol de H₃O⁺. L'ion H₃O⁺ est-il un catalyseur ?
 
-1. n(Mg) = 0,10 / 24,3 = 4,1·10⁻³ mol et n(H₃O⁺)ᵢ = 0,50 × 20,0·10⁻³ = 1,0·10⁻² mol, car n = m/M et n = C·V.
-2. Le magnésium est le réactif limitant, car il en faut 2 × 4,1·10⁻³ = 8,2·10⁻³ mol de H₃O⁺, moins que les 1,0·10⁻² mol disponibles : x_max = 4,1·10⁻³ mol.
-3. En fin de réaction, n(H₃O⁺) = 1,0·10⁻² − 2 × 4,1·10⁻³ = 1,8·10⁻³ mol, très inférieur à 1,0·10⁻² mol : H₃O⁺ figure dans l'équation et il est consommé, c'est un réactif. Sa concentration agit comme celle d'un réactif (notion 2), pas comme un catalyseur.
+1. On compare les quantités divisées par les coefficients : 9,0·10⁻³ / 3 = 3,0·10⁻³ pour Cu, 2,0·10⁻² / 2 = 1,0·10⁻² pour NO₃⁻, 4,0·10⁻² / 8 = 5,0·10⁻³ pour H₃O⁺ ; le cuivre est le réactif limitant et x_max = 3,0·10⁻³ mol.
+2. En fin de réaction supposée totale, n(H₃O⁺) = 4,0·10⁻² − 8 × 3,0·10⁻³ = 1,6·10⁻² mol, très inférieur à la quantité initiale.
+3. H₃O⁺ figure dans l'équation et il est consommé : c'est un réactif, pas un catalyseur.
 4. Système 2 : I⁻/S₂O₈²⁻ avec Fe²⁺. L'ion Fe²⁺ ne figure pas dans 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻ et le précipité vert montre qu'on le retrouve en fin de réaction : c'est un catalyseur.
 
 :::
 
 ::: piege
-**Erreur : prendre pour catalyseur toute espèce qui accélère la réaction.** L'acide H₃O⁺ accélère la réaction du magnésium quand sa concentration augmente, pourtant sa quantité passe de 1,0·10⁻² à 1,8·10⁻³ mol : il est consommé. L'erreur tente parce que « ça accélère » ressemble à la définition. Les deux tests (figurer dans l'équation, quantité finale) départagent un réactif d'un catalyseur.
+**Erreur : prendre pour catalyseur toute espèce dont l'ajout fait démarrer ou accélère une réaction.** L'ajout d'acide permet ici l'attaque du cuivre, pourtant n(H₃O⁺) passe de 4,0·10⁻² à 1,6·10⁻² mol : il est consommé. L'erreur tente parce que « sans lui, rien ne se passe » ressemble à l'action d'un catalyseur. Les deux tests (figurer dans l'équation, quantité finale) départagent un réactif d'un catalyseur.
 :::
 
 ::: propriete
-**Propriétés du catalyseur** — Un catalyseur est utilisé en faible proportion ; il ne rend pas possible une transformation impossible spontanément ; il ne modifie pas la composition du système à la fin de la transformation ; s'il accélère une réaction possible spontanément, il accélère aussi la réaction inverse quand elle est possible spontanément.
-Cas limite : la même entité peut jouer deux rôles : H₃O⁺ est un réactif avec le magnésium, mais un catalyseur dans l'hydrolyse du butanoate d'éthyle C₃H₇COOC₂H₅ + H₂O → C₃H₇COOH + C₂H₅OH (réaction lente et limitée, étudiée au chapitre 4), où il ne figure pas dans l'équation. Le rôle se lit dans l'équation de chaque réaction.
+**Propriétés du catalyseur** — Un catalyseur est utilisé en faible proportion ; il augmente la vitesse d'une réaction possible spontanément en son absence, il ne rend pas possible une réaction impossible spontanément ; il ne modifie pas la composition du système chimique à la fin de la transformation.
+Cas limite : le rôle d'une espèce se lit dans chaque réaction. L'ion H₃O⁺ est un réactif dans l'attaque du cuivre par les ions nitrate, comme dans toute réaction dont l'équation le consomme.
 :::
 
 ::: verifie À toi : réactif ou catalyseur
-Dans H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O, un mélange contient n(H₃O⁺)ᵢ = 6,0·10⁻³ mol et la réaction atteint x_f = 1,0·10⁻³ mol. L'ion H₃O⁺ est-il un catalyseur ?
+Dans H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O, un mélange contient n(H₃O⁺) = 3,0·10⁻² mol au départ et la réaction atteint x_f = 1,0·10⁻² mol. Des ions Fe²⁺, ajoutés en petite quantité, accélèrent la réaction et se retrouvent à la fin. Quel est le rôle de H₃O⁺, et celui de Fe²⁺ ?
 
 ---
 
-H₃O⁺ figure dans l'équation avec le coefficient 2 : n(H₃O⁺)_f = 6,0·10⁻³ − 2 × 1,0·10⁻³ = 4,0·10⁻³ mol, différent de la quantité initiale. Il est consommé, c'est donc un réactif et non un catalyseur.
+H₃O⁺ figure dans l'équation avec le coefficient 2 : il en reste 3,0·10⁻² − 2 × 1,0·10⁻² = 1,0·10⁻² mol, il a été consommé, c'est un réactif. Fe²⁺ ne figure pas dans l'équation et se retrouve à la fin : c'est un catalyseur.
 :::
 
 ::: retenir
@@ -259,7 +259,7 @@ Un catalyseur accélère une réaction possible spontanément, ne figure pas dan
 
 ## 🔁 La catalyse homogène et son mécanisme
 
-Les ions fer (II) Fe²⁺, comme les ions fer (III) Fe³⁺, accélèrent 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻. Ils sont dissous dans la solution, au milieu des réactifs, et pourtant quelques gouttes suffisent.
+Les ions fer (II) Fe²⁺ accélèrent 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻. Ils sont dissous dans la solution, au milieu des réactifs. Dans un tube de peroxodisulfate, deux gouttes de sulfate de fer (II) puis de la soude donnent aussitôt un précipité rouille d'hydroxyde de fer (III) ; dans un tube d'iodure, deux gouttes de sulfate de fer (III) donnent vite une coloration jaune-brun.
 Comment le catalyseur participe-t-il à la réaction sans être consommé ?
 
 ::: definition
@@ -284,88 +284,70 @@ Comment le catalyseur participe-t-il à la réaction sans être consommé ?
 
 :::
 
-::: exemple Deux tubes d'eau oxygénée
-
-On verse 5,0 mL d'eau oxygénée dans chaque tube, puis 1,0 mL de sulfate de fer (III) Fe₂(SO₄)₃ à 0,10 mol·L⁻¹ dans le tube (1) et à 0,50 mol·L⁻¹ dans le tube (2). Un gaz se dégage dans les deux, plus vivement dans (2) ; une bûchette à point incandescent s'y rallume.
-
-1. La bûchette qui se rallume identifie le dioxygène : 2 H₂O₂ → O₂ + 2 H₂O, une réaction très lente sans catalyseur.
-2. Fe₂(SO₄)₃ libère 2 Fe³⁺ par unité formulaire, et le volume total vaut 6,0 mL.
-3. Tube (1) : [Fe³⁺] = 2 × 0,10 × 1,0 / 6,0 = 3,3·10⁻² mol·L⁻¹ ; tube (2) : [Fe³⁺] = 2 × 0,50 × 1,0 / 6,0 = 0,17 mol·L⁻¹.
-4. Le dégagement est plus vif où la concentration en catalyseur est plus grande : l'activité du catalyseur est liée à sa concentration.
-
-:::
-
 ::: piege
 **Erreur : écrire la seconde étape avec un seul ion iodure.** « 2 Fe³⁺ + I⁻ → 2 Fe²⁺ + I₂ » n'est pas équilibrée : les charges valent 2 × (+3) + (−1) = +5 à gauche mais 2 × (+2) = +4 à droite, et il y a un atome d'iode à gauche pour deux à droite. L'erreur tente parce qu'on recopie le coefficient 2 du fer. La bonne équation est 2 Fe³⁺ + 2 I⁻ → 2 Fe²⁺ + I₂.
 :::
 
 ::: propriete
-**Mécanisme de la catalyse homogène** — Lors d'une catalyse, la réaction globale lente est remplacée par deux ou plusieurs réactions rapides auxquelles participe le catalyseur, d'abord comme réactif puis comme produit : il est régénéré, donc globalement non consommé. L'activité du catalyseur est liée à sa concentration.
+**Mécanisme de la catalyse homogène** — Lors d'une catalyse, la réaction globale lente est remplacée par deux ou plusieurs réactions rapides auxquelles participe le catalyseur, d'abord comme réactif puis comme produit : il est régénéré, donc globalement non consommé.
 Cas limite : on peut introduire Fe²⁺ ou Fe³⁺, car chacun est un maillon du même cycle ; dans les deux cas l'avancement final est le même.
 :::
 
-::: verifie À toi : partir de Fe³⁺
-On introduit des ions Fe³⁺ au départ, dans le mélange I⁻/S₂O₈²⁻. Quelle étape se produit en premier, et que donne la somme des deux étapes ?
+::: verifie À toi : retrouver l'étape manquante
+Une réaction lente A + B → C est catalysée par une espèce M dissoute dans la même solution. La première étape rapide est A + M → A-M. Quelle seconde étape redonne l'équation globale, et pourquoi M n'est-il pas consommé ?
 
 ---
 
-Fe³⁺ est le réactif de l'étape 2, qui a lieu en premier : 2 Fe³⁺ + 2 I⁻ → 2 Fe²⁺ + I₂ ; les Fe²⁺ formés réagissent à l'étape 1 et redonnent 2 Fe³⁺. La somme est la même, 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻ : Fe³⁺ est régénéré, donc catalyseur.
+La seconde étape est A-M + B → C + M. En additionnant, A-M se simplifie, M aussi : il reste A + B → C. M est réactif dans la première étape puis produit dans la seconde : il est régénéré.
 :::
 
 ::: retenir
-En catalyse homogène, le catalyseur est dans la même phase que les réactifs et suit un cycle : réactif puis produit, donc régénéré ; son activité croît avec sa concentration.
+En catalyse homogène, le catalyseur est dans la même phase que les réactifs ; il y participe comme réactif puis comme produit, il est donc régénéré.
 :::
 
-## ⚙️ Les catalyses hétérogène et enzymatique, la spécificité
+## ⚙️ La catalyse hétérogène et la catalyse sélective
 
-Dans un pot catalytique, un bloc de céramique recouvert de platine, de palladium et de rhodium transforme en une fraction de seconde le monoxyde de carbone des gaz d'échappement en dioxyde de carbone : le catalyseur est un solide, les réactifs sont des gaz. Ailleurs, un morceau de foie cru plongé dans de l'eau oxygénée la décompose avec un dégagement vif de dioxygène.
-Comment classer ces catalyses, et pourquoi un catalyseur ne fait-il pas n'importe quoi ?
-
-::: definition
-**Catalyse hétérogène** — La catalyse est hétérogène lorsque le catalyseur et les réactifs appartiennent à des phases différentes. Son activité est d'autant plus grande que la surface de contact entre les réactifs et le catalyseur est grande.
-:::
+L'oxydation ménagée de l'éthanol par le dioxygène de l'air est très lente. Un fil de cuivre porté au rouge, placé dans le mélange de vapeur d'éthanol et d'air, la rend rapide : le catalyseur est un solide, les réactifs sont des gaz.
+Comment nommer cette catalyse, et un catalyseur peut-il orienter un système vers une réaction plutôt qu'une autre ?
 
 ::: definition
-**Enzyme et catalyse enzymatique** — Une enzyme est une molécule biologique qui accélère les réactions chimiques du métabolisme : c'est un catalyseur biologique, et son action est une catalyse enzymatique. La catalase, présente dans le sang et dans certains légumes, accélère 2 H₂O₂ → O₂ + 2 H₂O.
+**Catalyse hétérogène** — La catalyse est hétérogène lorsque le catalyseur et les réactifs, en contact, appartiennent à des phases différentes.
 :::
 
 | catalyse | catalyseur et réactifs | exemple |
 | --- | --- | --- |
-| homogène | une seule phase | ions Fe²⁺ dissous dans la solution d'iodure et de peroxodisulfate |
-| hétérogène | phases différentes | PbO₂ ou MnO₂ solide dans l'eau oxygénée ; platine solide et gaz d'échappement |
-| enzymatique | catalyseur biologique | catalase du foie ou du navet sur l'eau oxygénée |
+| homogène | une même phase | ions Fe²⁺ dissous dans la solution d'iodure et de peroxodisulfate |
+| hétérogène | phases différentes | fil de cuivre solide dans un mélange de vapeur d'éthanol et d'air |
 
-Le critère de la première colonne est la phase, pas la nature chimique : on compare dans quelle phase se trouvent le catalyseur et les réactifs.
+Le critère est la phase, pas la nature chimique : on compare dans quelle phase se trouvent le catalyseur et les réactifs.
 
-::: exemple Classer quatre catalyses
+::: exemple Classer trois catalyses
 
-1. Des cristaux de PbO₂ sont ajoutés à de l'eau oxygénée : PbO₂ est un solide, les réactifs sont en solution aqueuse, donc deux phases : catalyse hétérogène.
-2. Des ions Fe³⁺ sont dissous dans l'eau oxygénée : ils sont dans la même solution, donc une seule phase : catalyse homogène.
-3. Dans la synthèse N₂(g) + 3 H₂(g) → 2 NH₃(g) à environ 450 °C, on emploie du fer solide : un solide face à des gaz, deux phases : catalyse hétérogène.
-4. Du foie cru plongé dans l'eau oxygénée : la catalase est une enzyme, un catalyseur biologique : catalyse enzymatique.
-5. Pourquoi la poudre de PbO₂ est-elle plus active ? Un cube de 1,0 cm de côté a une surface de 6,0 cm² ; divisé en 1000 cubes de 1,0 mm de côté, il offre 1000 × 6 × (0,10)² = 60 cm², dix fois plus : en divisant l'arête par 10, on multiplie la surface par 10.
+1. Fil de cuivre porté au rouge dans la vapeur d'éthanol et l'air : un solide face à des gaz, deux phases : catalyse hétérogène.
+2. Pot catalytique : un bloc de céramique recouvert de platine, de palladium et de rhodium, solides, traité par les gaz d'échappement : catalyse hétérogène. Les oxydes d'azote y sont réduits en N₂ et le monoxyde de carbone oxydé en CO₂.
+3. Ions Fe²⁺ dissous avec les ions iodure et peroxodisulfate : tout est dans la même solution : catalyse homogène.
 
 :::
 
 ::: piege
-**Erreur : confondre phase et espèce chimique.** Les ions Fe³⁺ et H₂O₂ sont des espèces différentes, mais ils sont dans la même solution aqueuse : une seule phase, donc catalyse homogène. L'erreur tente parce qu'on pense « le catalyseur n'est pas un réactif, donc il est à part ». Le critère est la phase, pas l'espèce.
+**Erreur : confondre phase et espèce chimique.** Les ions Fe²⁺ et I⁻ sont des espèces différentes, mais ils sont dans la même solution aqueuse : une seule phase, donc catalyse homogène. L'erreur tente parce qu'on pense « le catalyseur n'est pas un réactif, donc il est à part ». Le critère est la phase, pas l'espèce.
 :::
 
 ::: propriete
-**Spécificité des catalyseurs** — Un catalyseur n'accélère pas de la même manière n'importe quelle réaction. Avec le cuivre, l'éthanol donne C₂H₅OH → CH₃CHO + H₂ ; avec l'alumine Al₂O₃, il donne C₂H₅OH → CH₂=CH₂ + H₂O : le choix du catalyseur oriente la réaction. Les enzymes sont bien plus actives que les catalyseurs chimiques (l'uréase accélère l'hydrolyse de l'urée d'un facteur d'environ 10¹⁴ par rapport à H₃O⁺), agissent à faible concentration, dans des conditions de température et de pH particulières (environ 37 °C et pH 7,4 dans l'organisme), et ne catalysent qu'un type de réaction sur un type de réactif : la saccharase n'hydrolyse que le saccharose, en glucose et fructose.
-Cas limite : à l'échelle industrielle, la catalyse permet de travailler à une température moins élevée et de limiter les réactions parasites ; elle ne modifie pas l'avancement final.
+**Catalyse sélective** — Un catalyseur judicieusement choisi peut favoriser une réaction en l'accélérant sans modifier la cinétique des autres : l'évolution du système est orientée. L'éthanal est ainsi préparé par action du dioxygène sur l'éthène en présence de dichlorure de cuivre CuCl₂, à 120 °C et sous quelques atmosphères.
+Dans les êtres vivants, les réactions sont catalysées par de grosses molécules, les **enzymes** : à 37 °C, à pH 7,4 et sous la pression atmosphérique, elles réalisent des réactions que l'industrie mène plus lentement ou dans des conditions plus dures. Une enzyme des bactéries des nodosités des légumineuses permet ainsi la synthèse de l'ammoniac à partir du diazote de l'air, alors que l'industrie emploie un catalyseur à base de fer à 350 °C et 200 bars.
 :::
 
 ::: verifie À toi : classer et expliquer
-Du nickel solide en poudre fine catalyse l'hydrogénation d'un composé dissous dans l'éthanol. Quel est le type de catalyse, et pourquoi emploie-t-on le nickel en poudre plutôt qu'en morceau ?
+Du nickel solide en poudre accélère une réaction entre le dihydrogène gazeux et un composé liquide. De quel type de catalyse s'agit-il ? Pourquoi ne parle-t-on pas de catalyse homogène, même si le nickel est mélangé au liquide ?
 
 ---
 
-Le nickel est solide, le réactif est en solution : deux phases, la catalyse est hétérogène. La poudre offre une surface de contact plus grande avec les réactifs qu'un morceau de même masse, donc une activité plus grande.
+Le nickel est solide, les réactifs sont gazeux et liquide : le catalyseur n'est pas dans la même phase que les réactifs, la catalyse est hétérogène. Être mélangé n'est pas former une seule phase : les grains restent un solide distinct.
 :::
 
 ::: retenir
-La catalyse est homogène (une phase), hétérogène (phases différentes, activité liée à la surface) ou enzymatique (catalyseur biologique), et un catalyseur est spécifique à un type de réaction.
+La catalyse est homogène (une même phase) ou hétérogène (phases différentes) ; un catalyseur bien choisi peut orienter l'évolution d'un système (catalyse sélective).
 :::
 
 ## 📈 Lire des courbes d'avancement
@@ -406,11 +388,11 @@ Cas limite : si deux expériences diffèrent par la température et par la conce
 :::
 
 ::: verifie À toi : prévoir deux paliers
-À même température, l'expérience P a pour [S₂O₈²⁻]₀ = 18 mmol·L⁻¹ et l'expérience Q pour [S₂O₈²⁻]₀ = 9 mmol·L⁻¹, avec [I⁻]₀ = 60 mmol·L⁻¹ dans les deux. Quel palier chaque courbe [I₂](t) atteint-elle, et laquelle est la plus raide au départ ?
+À même température, l'expérience P a [I⁻]₀ = 30 mmol·L⁻¹ et l'expérience Q a [I⁻]₀ = 50 mmol·L⁻¹, avec [S₂O₈²⁻]₀ = 40 mmol·L⁻¹ dans les deux. Quel palier chaque courbe [I₂](t) atteint-elle, et laquelle est la plus raide au départ ?
 
 ---
 
-Dans P, I⁻ permettrait y = 60/2 = 30 mmol·L⁻¹, plus que 18 : S₂O₈²⁻ est limitant, palier 18 mmol·L⁻¹ ; dans Q, 30 est supérieur à 9, palier 9 mmol·L⁻¹. P est la plus concentrée en S₂O₈²⁻ avec [I⁻]₀ identique, donc sa courbe est la plus raide au départ.
+Ici I⁻ est limitant (40 mmol·L⁻¹ de S₂O₈²⁻ exigeraient 80 mmol·L⁻¹ de I⁻) : palier de P = 30/2 = 15 mmol·L⁻¹, palier de Q = 50/2 = 25 mmol·L⁻¹. Q, plus concentrée en I⁻ avec le même [S₂O₈²⁻]₀, a la courbe la plus raide au départ.
 :::
 
 ::: retenir
