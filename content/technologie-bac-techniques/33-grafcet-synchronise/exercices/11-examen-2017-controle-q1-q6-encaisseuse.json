@@ -1,0 +1,170 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Encaisseuse ⭐⭐⭐ : coordination, tâches et programme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Plateau empileur au niveau haut N0, puis N1, N2. Préactionneurs : tapis d'amenage KM1 ; vérin C1 : 14M1 (sortir), 12M1 (rentrer) ; vérin C2 : 14M2, 12M2 ; plateau : KA1 (monter), KA2 (descendre). Capteurs : P0 coffret amené, P1 couche formée, L10 et L11 (C1 rentré, sorti), L20 et L22 (C2 rentré, sorti loin). Associe chaque étape à son préactionneur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Descendre le plateau d'une couche"
+        },
+        {
+          "id": "l2",
+          "text": "Monter les trois couches"
+        },
+        {
+          "id": "l3",
+          "text": "Amener un coffret"
+        },
+        {
+          "id": "l4",
+          "text": "Pousser la couche vers le plateau"
+        },
+        {
+          "id": "r1",
+          "text": "14M2"
+        },
+        {
+          "id": "r2",
+          "text": "KM1"
+        },
+        {
+          "id": "r3",
+          "text": "KA1"
+        },
+        {
+          "id": "r4",
+          "text": "KA2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r4"],
+          ["l2", "r3"],
+          ["l3", "r2"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Descendre : KA2 ; monter : KA1 ; amener un coffret : tapis KM1 ; pousser la couche : vérin C2, donc 14M2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Plateau empileur au niveau haut N0, puis N1, N2. Préactionneurs : tapis d'amenage KM1 ; vérin C1 : 14M1 (sortir), 12M1 (rentrer) ; vérin C2 : 14M2, 12M2 ; plateau : KA1 (monter), KA2 (descendre). Capteurs : P0 coffret amené, P1 couche formée, L10 et L11 (C1 rentré, sorti), L20 et L22 (C2 rentré, sorti loin). La tâche 1 forme une couche : 11 [tapis] —P0→ 12 [14M1] —L11→ 13 [12M1]. Après l'étape 13, la tâche repart à l'étape 11 tant que la couche n'est pas formée. Quelle réceptivité commande cette reprise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L10 · P1"
+        },
+        {
+          "id": "b",
+          "text": "L10 · /P1"
+        },
+        {
+          "id": "c",
+          "text": "L11 · /P1"
+        },
+        {
+          "id": "d",
+          "text": "/L10 · P1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut que C1 soit rentré (L10) et que la couche ne soit pas formée (/P1, « / » se lit « barre ») : L10 · /P1. L10 · P1 fait au contraire continuer vers la poussée de la couche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Plateau empileur au niveau haut N0, puis N1, N2. Préactionneurs : tapis d'amenage KM1 ; vérin C1 : 14M1 (sortir), 12M1 (rentrer) ; vérin C2 : 14M2, 12M2 ; plateau : KA1 (monter), KA2 (descendre). Capteurs : P0 coffret amené, P1 couche formée, L10 et L11 (C1 rentré, sorti), L20 et L22 (C2 rentré, sorti loin). La coordination commence par : 0 —départ et conditions initiales→ 1 (enclencher la tâche 1) —tâche 1 achevée→ 2 [KA2] → 3. Quelle réceptivité fait passer de 2 à 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N0"
+        },
+        {
+          "id": "b",
+          "text": "N2"
+        },
+        {
+          "id": "c",
+          "text": "X16"
+        },
+        {
+          "id": "d",
+          "text": "N1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La première descente amène le plateau du niveau haut N0 au niveau N1. N2 est atteint à la descente suivante ; X16, l'étape d'attente de la tâche 1, fait quitter l'étape 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Le programme contient TRISB:=$00; TRISD:=$07; TRISC:=$FF; . Parmi ces broches, lesquelles sont configurées en entrée ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "RD0"
+        },
+        {
+          "id": "b",
+          "text": "RD2"
+        },
+        {
+          "id": "c",
+          "text": "RC7"
+        },
+        {
+          "id": "d",
+          "text": "RB4"
+        },
+        {
+          "id": "e",
+          "text": "RD3"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "$07 = 0000 0111 : RD0, RD1 et RD2 en entrée, RD3 en sortie. $FF met tout PORTC en entrée, donc RC7. $00 met tout PORTB en sortie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). La tâche 2 encaisse le lot : 20 —X7→ 21 [14M2] —L22→ 22 [12M2] —L20→ 23 —X0→ 20. Quelle ligne active l'étape 22 et désactive 21 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if ((X21=1) and (L22=1)) then begin X22:=1; X21:=0; end;"
+        },
+        {
+          "id": "b",
+          "text": "if ((X21=1) and (L20=1)) then begin X22:=1; X21:=0; end;"
+        },
+        {
+          "id": "c",
+          "text": "if ((X22=1) and (L22=1)) then begin X21:=1; X22:=0; end;"
+        },
+        {
+          "id": "d",
+          "text": "if ((X21=1) and (L22=1)) then begin X21:=1; X22:=0; end;"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La transition 21→22 porte L22, C2 sorti : on teste X21 et L22, puis on active 22 et désactive 21. L20 (C2 rentré) est la réceptivité suivante.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Plateau empileur au niveau haut N0, puis N1, N2. Préactionneurs : tapis d'amenage KM1 ; vérin C1 : 14M1 (sortir), 12M1 (rentrer) ; vérin C2 : 14M2, 12M2 ; plateau : KA1 (monter), KA2 (descendre). Capteurs : P0 coffret amené, P1 couche formée, L10 et L11 (C1 rentré, sorti), L20 et L22 (C2 rentré, sorti loin). Chaque coffret est poussé par une sortie de C1 (14M1). Combien de fois la tige de C1 sort-elle pour remplir un carton ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "Trois couches de cinq coffrets : 3 × 5 = 15 sorties, la tâche 1 étant exécutée trois fois et bouclant cinq fois à chaque exécution.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Flacons ⭐⭐⭐ : équations, démarrage étoile-triangle programmé",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Unité de remplissage de flacons (bac 2014, contrôle). GRAFCET du dosage : 0 —Dcy · l11 · l20 · l31→ 1 —l10→ 2 —l21→ 3 —l11→ 4 ; de 4 : /SP · l20 → 8, SP · l20 → 5 ; 5 → 6 → 7 ; de 7 : /Aut · l31 → 0, Aut · l31 → 1. « / » se lit « barre », « · » « et », « + » « ou ». Quelle est l'équation d'activation de l'étape 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X0 · Dcy · l11 · l20 · l31 + X7 · /Aut · l31"
+        },
+        {
+          "id": "b",
+          "text": "X0 · Dcy · l11 · l20 · l31 · X7 · Aut · l31"
+        },
+        {
+          "id": "c",
+          "text": "X0 · Dcy · l11 · l20 · l31 + X7 · Aut · l31"
+        },
+        {
+          "id": "d",
+          "text": "X0 · Dcy · l11 · l20 · l31 + X2 · l10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux transitions arrivent à l'étape 1 : depuis 0 et depuis 7 (mode automatique, Aut). Leurs termes s'additionnent. /Aut · l31 renvoie à 0, et X2 est l'étape suivante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de remplissage de flacons (bac 2014, contrôle). GRAFCET du dosage : 0 —Dcy · l11 · l20 · l31→ 1 —l10→ 2 —l21→ 3 —l11→ 4 ; de 4 : /SP · l20 → 8, SP · l20 → 5 ; 5 → 6 → 7 ; de 7 : /Aut · l31 → 0, Aut · l31 → 1. « / » se lit « barre », « · » « et », « + » « ou ». Quelle est la désactivation de l'étape 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X5 · X8"
+        },
+        {
+          "id": "b",
+          "text": "X5 + X8"
+        },
+        {
+          "id": "c",
+          "text": "X3 · l11"
+        },
+        {
+          "id": "d",
+          "text": "X6 + X8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après l'étape 4, la divergence en OU mène à 5 ou à 8 : l'activation de l'une ou de l'autre désactive 4, d'où X5 + X8. X3 · l11 est son activation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Les broches non utilisées sont configurées en entrées. Quelle valeur donner à TRISB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$07"
+        },
+        {
+          "id": "b",
+          "text": "$F8"
+        },
+        {
+          "id": "c",
+          "text": "$00"
+        },
+        {
+          "id": "d",
+          "text": "$FB"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "RB0, RB1 et RB2 sont des sorties (bits à 0), RB3 à RB7 des entrées (bits à 1) : 1111 1000 = $F8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Quelle condition et quelles affectations font passer de l'étape 1 à l'étape 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if ((X1=1) and (porta.0=1)) then begin X1:=0; X2:=1; end;"
+        },
+        {
+          "id": "b",
+          "text": "if ((X1=1) and (porta.1=1)) then begin X1:=0; X2:=1; end;"
+        },
+        {
+          "id": "c",
+          "text": "if ((X2=1) and (porta.2=1)) then begin X2:=0; X1:=1; end;"
+        },
+        {
+          "id": "d",
+          "text": "if ((X1=1) and (porta.2=1)) then begin X1:=0; X2:=1; end;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La réceptivité est le contact auxiliaire kmy, câblé sur RA2. On teste l'étape 1, puis on désactive 1 et on active 2. RA0 est Sb et RA1 est Sh.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. À quelles étapes la broche RB1 (KML) doit-elle être à 1 ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étape 0"
+        },
+        {
+          "id": "b",
+          "text": "Étape 1"
+        },
+        {
+          "id": "c",
+          "text": "Étape 2"
+        },
+        {
+          "id": "d",
+          "text": "Étape 3"
+        }
+      ],
+      "answerKey": {
+        "correct": ["c", "d"]
+      },
+      "explanation": "KML est l'action des étapes 2 et 3 : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. L'étape 1 ne commande que KMY et l'étape 0 rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. La temporisation de l'étape 2 est programmée par delay_ms(…); T:=1; . Quel argument, en millisecondes, faut-il écrire ?",
+      "answerKey": {
+        "value": 2000
+      },
+      "explanation": "t/2/2s : 2 s après l'activation de l'étape 2, soit 2000 ms.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Remets dans l'ordre ce qui se passe quand le produit manque.",
+      "options": [
+        {
+          "id": "c",
+          "text": "KML et KMD : le moteur est couplé en triangle"
+        },
+        {
+          "id": "a",
+          "text": "Sb : le contacteur étoile KMY s'excite"
+        },
+        {
+          "id": "d",
+          "text": "Le produit atteint Sh : le moteur s'arrête"
+        },
+        {
+          "id": "b",
+          "text": "KMY et KML pendant 2 s : démarrage en étoile"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d"]
+      },
+      "explanation": "KMY se ferme d'abord hors tension ; kmy autorise KML, et le moteur démarre en étoile 2 s ; puis KMD le couple en triangle jusqu'au niveau haut Sh.",
+      "difficulty": 3
+    }
+  ]
+}

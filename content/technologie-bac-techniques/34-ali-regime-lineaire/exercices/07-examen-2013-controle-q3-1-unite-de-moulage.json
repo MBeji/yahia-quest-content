@@ -1,0 +1,191 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Unité de moulage ⭐⭐⭐⭐ : détecter la température du four",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. La référence Ua est prise au point milieu d'un pont sous Vcc = 12 V : Rb en haut, Ra réglable en bas, sans courant prélevé. Quelle expression donne Ua ?\n<svg viewBox=\"0 0 300 190\"><title>Pont diviseur Rb (haut) et Ra réglable (bas)</title><polyline points=\"150 20 150 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"30\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"162\" y=\"52\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Rb</text><polyline points=\"150 66 150 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"110\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"162\" y=\"132\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ra (réglable)</text><polyline points=\"150 146 150 165\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"141 165 159 165\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 169 156 169\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 173 153 173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"14\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Vcc</text><circle cx=\"150\" cy=\"88\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 88 230 88\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"235\" y=\"92\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ua</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ua = Vcc × Rb/(Ra + Rb)"
+        },
+        {
+          "id": "b",
+          "text": "Ua = Vcc × Ra/(Ra + Rb)"
+        },
+        {
+          "id": "c",
+          "text": "Ua = Vcc × Ra/Rb"
+        },
+        {
+          "id": "d",
+          "text": "Ua = Vcc × (Ra + Rb)/Ra"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Aucun courant n'est prélevé au point milieu : c'est un diviseur de tension, et Ua est la tension aux bornes de Ra, soit Vcc × Ra/(Ra + Rb).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. La référence Ua est prise au point milieu d'un pont sous Vcc = 12 V, sans courant prélevé : Rb = 1 kΩ en haut, Ra réglable de 2 kΩ à 5 kΩ en bas. Quelle est la valeur maximale de Ua, en volts ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "V"
+      },
+      "explanation": "Ua croît avec Ra : Uamax = 12 × 5/(5 + 1) = 10 V. La valeur minimale, pour Ra = 2 kΩ, est 8 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. Un thermocouple délivre Uθ, amplifiée par l'A.L.I.1 en U1 (R1 = 1 kΩ, R2 = 299 kΩ). Pourquoi l'A.L.I.1 peut-il fonctionner en régime linéaire ?\n<svg viewBox=\"0 0 350 215\"><title>Amplificateur non inverseur</title><polygon points=\"180 53 180 117 240 85\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"72\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"45 67 180 67\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"71\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Uθ</text><polyline points=\"180 103 150 103 150 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"140\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 270 140 270 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"133\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"162\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><circle cx=\"270\" cy=\"85\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 150 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"150\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"172\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 198 159 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 202 156 202\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 206 153 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 85 310 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"89\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">U1</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tension Uθ est toujours positive"
+        },
+        {
+          "id": "b",
+          "text": "R2 relie la sortie à e− (contre-réaction)"
+        },
+        {
+          "id": "c",
+          "text": "La résistance R1 relie l'entrée e− à la masse"
+        },
+        {
+          "id": "d",
+          "text": "L'alimentation de l'A.L.I. est symétrique, en ±12 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est la liaison de la sortie vers l'entrée inverseuse (réaction négative) qui permet le régime linéaire. Le signe de Uθ, R1 seule ou l'alimentation ne la remplacent pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. Pour l'A.L.I.1, U1 = (1 + R2/R1)·Uθ ; pour l'A.L.I.2, U2 = (R4/R3)·(U1 − Ua) ; l'A.L.I.3 reçoit U2 par R5 sur e−, avec R6 en réaction et e+ à la masse. Associe chaque A.L.I. à la fonction qu'il assure avec ses résistances.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "A.L.I.1 avec R1 et R2"
+        },
+        {
+          "id": "l2",
+          "text": "A.L.I.2 avec R3 et R4"
+        },
+        {
+          "id": "l3",
+          "text": "A.L.I.3 avec R5 et R6"
+        },
+        {
+          "id": "r1",
+          "text": "Amplificateur inverseur"
+        },
+        {
+          "id": "r2",
+          "text": "Amplificateur différentiel (soustracteur)"
+        },
+        {
+          "id": "r3",
+          "text": "Amplificateur non inverseur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le gain 1 + R2/R1 est celui du non inverseur ; une différence amplifiée est celle du différentiel ; le signe moins avec une seule entrée est celui de l'inverseur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. L'A.L.I.2 reçoit U1 et une référence Ua à travers R3 = 10 kΩ, avec R4 = 47 kΩ (réaction et mise à la masse). On a U2 = (R4/R3)·(U1 − Ua) et Ua = 9 V. Calculer U2 pour U1 = 9,6 V, en volts (au centième).\n<svg viewBox=\"0 0 355 210\"><title>Amplificateur différentiel</title><polygon points=\"190 78 190 142 250 110\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"200\" y=\"97\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><text x=\"200\" y=\"133\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><polyline points=\"45 92 190 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"85\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"80\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R3</text><circle cx=\"160\" cy=\"92\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"160 92 160 42 280 42 280 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"202\" y=\"35\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"30\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R4</text><circle cx=\"280\" cy=\"110\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"45 128 190 128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"121\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"150\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R3</text><circle cx=\"160\" cy=\"128\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"160 128 160 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"153\" y=\"142\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"148\" y=\"164\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R4</text><polyline points=\"151 190 169 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 194 166 194\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"157 198 163 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"250 110 315 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"96\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ua</text><text x=\"40\" y=\"132\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U1</text><text x=\"320\" y=\"114\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">U2</text></svg>",
+      "answerKey": {
+        "value": 2.82,
+        "tolerance": 0.01,
+        "unit": "V"
+      },
+      "explanation": "U2 = (47/10) × (9,6 − 9) = 4,7 × 0,6 = 2,82 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. L'A.L.I.3 reçoit U2 par R5 = 10 kΩ et possède R6 = 33 kΩ en réaction. Le courant i3 traverse R5 vers e− et i4 traverse R6 de e− vers la sortie U3. Sachant que e+ est à la masse et que i3 = i4, quelle expression de U3 obtient-on avec U2 = (R4/R3)·(U1 − Ua) ?\n<svg viewBox=\"0 0 350 185\"><title>Amplificateur inverseur</title><polygon points=\"180 78 180 142 240 110\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"97\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><text x=\"190\" y=\"133\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><polyline points=\"45 92 180 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"85\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"80\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R5</text><circle cx=\"150\" cy=\"92\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 92 150 45 270 45 270 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"38\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"33\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R6</text><circle cx=\"270\" cy=\"110\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"180 128 162 128 162 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"153 160 171 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"156 164 168 164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"159 168 165 168\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 110 310 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"96\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U2</text><text x=\"315\" y=\"114\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">U3</text><polygon points=\"142 92 134 88 134 96\" fill=\"#b91c1c\"/><text x=\"138\" y=\"82\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b91c1c\">i3</text><polygon points=\"260 45 252 41 252 49\" fill=\"#b91c1c\"/><text x=\"256\" y=\"35\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b91c1c\">i4</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "U3 = (R4·R6)/(R3·R5) × (U1 − Ua)"
+        },
+        {
+          "id": "b",
+          "text": "U3 = (R3·R5)/(R4·R6) × (Ua − U1)"
+        },
+        {
+          "id": "c",
+          "text": "U3 = (R4·R6)/(R3·R5) × (Ua − U1)"
+        },
+        {
+          "id": "d",
+          "text": "U3 = (R4·R5)/(R3·R6) × (Ua − U1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V(e−) = 0 donne i3 = U2/R5 et i4 = −U3/R6 ; l'égalité donne U3 = −(R6/R5)·U2, soit (R4·R6)/(R3·R5) × (Ua − U1).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. Chaîne complète : U1 = 300·Uθ ; U2 = 4,7·(U1 − Ua) avec Ua = 9 V ; l'A.L.I.3 reçoit U2 par R5 = 10 kΩ sur e−, avec R6 = 33 kΩ en réaction et e+ à la masse. Au démarrage, à 650 °C, le thermocouple donne Uθ = 26 mV. Calculer U3, en volts.",
+      "answerKey": {
+        "value": 12,
+        "unit": "V"
+      },
+      "explanation": "U1 = 300 × 0,026 = 7,8 V, puis U2 = 4,7 × (7,8 − 9) = −5,64 V. La formule donnerait U3 = 18,6 V, au-delà de +12 V : l'A.L.I.3 est saturé, U3 = 12 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Unité de moulage (bac 2013, contrôle) : circuit de détection de la température du four, A.L.I. parfaits alimentés en ±12 V. Chaîne complète : U1 = 300·Uθ ; U2 = 4,7·(U1 − Ua) avec Ua = 9 V ; l'A.L.I.3 reçoit U2 par R5 = 10 kΩ sur e−, avec R6 = 33 kΩ en réaction et e+ à la masse. Le thermocouple donne : 650 °C → 26 mV ; 700 °C → 28 mV ; 750 °C → 30 mV ; 800 °C → 32 mV. Une diode placée après U3 ne laisse passer que les tensions positives : Uc > 0 si U3 > 0, sinon Uc = 0, et le relais KA (chauffage) n'est excité que si Uc > 0. À quelles températures le four est-il chauffé ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 650 °C"
+        },
+        {
+          "id": "b",
+          "text": "À 700 °C"
+        },
+        {
+          "id": "c",
+          "text": "À 750 °C"
+        },
+        {
+          "id": "d",
+          "text": "À 800 °C"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "U3 vaut 12 V (saturé) à 650 °C, environ 9,3 V à 700 °C, 0 V à 750 °C et environ −9,3 V à 800 °C : KA n'est excité qu'à 650 et 700 °C. U3 diminue quand la température monte.",
+      "difficulty": 3
+    }
+  ]
+}

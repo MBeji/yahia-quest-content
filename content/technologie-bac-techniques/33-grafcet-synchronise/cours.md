@@ -283,7 +283,7 @@ if (x0) C = 0;
 if (x1) { delay_ms(8000); T = 1; } else T = 0;
 ```
 
-Cas limite : pendant `delay_ms`, le programme attend et ne lit plus aucune entrée.
+Cas limite : pendant `delay_ms`, le programme attend et ne lit plus aucune entrée. En MikroPascal, les sujets écrivent aussi `vdelay_ms(…)`, même rôle.
 
 :::
 

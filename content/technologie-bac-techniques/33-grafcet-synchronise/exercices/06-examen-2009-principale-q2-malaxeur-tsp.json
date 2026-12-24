@@ -1,0 +1,170 @@
+{
+  "title": "🏛️ Bac 2009 principale · Malaxeur de TSP ⭐⭐⭐ : divergence en ET et programme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Entrées : bouton de départ S0 → RA1, malaxeur vide Sp0 → RA2, malaxeur plein Sp1 → RA3, fin de dosage Sd → RA4. Le GRAFCET a une divergence en ET après l'étape 0 : étape 1 (remplir) puis étape 2 ; étape 3 (doser l'acide) puis étape 4 ; les deux branches convergent vers l'étape 5 (malaxage temporisé), suivie de l'étape 6 (vidange) et du retour à 0. Associe chaque transition à sa condition.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Départ des deux branches"
+        },
+        {
+          "id": "l2",
+          "text": "Fin du remplissage (étape 1 vers 2)"
+        },
+        {
+          "id": "l3",
+          "text": "Fin du dosage (étape 3 vers 4)"
+        },
+        {
+          "id": "l4",
+          "text": "Fin de vidange (étape 6 vers 0)"
+        },
+        {
+          "id": "r1",
+          "text": "porta.2 = 1"
+        },
+        {
+          "id": "r2",
+          "text": "porta.1 = 1"
+        },
+        {
+          "id": "r3",
+          "text": "porta.4 = 1"
+        },
+        {
+          "id": "r4",
+          "text": "porta.3 = 1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Le départ est donné par S0 (RA1) ; le remplissage finit quand le malaxeur est plein, Sp1 (RA3) ; le dosage finit sur Sd (RA4) ; la vidange finit quand il est vide, Sp0 (RA2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Le GRAFCET a une divergence en ET après l'étape 0 : étape 1 (remplir) puis étape 2 ; étape 3 (doser l'acide) puis étape 4 ; les deux branches convergent vers l'étape 5 (malaxage temporisé), suivie de l'étape 6 (vidange) et du retour à 0. Quelle ligne active l'étape 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if (x2=1) or (x4=1) then x5:=1;"
+        },
+        {
+          "id": "b",
+          "text": "if (x2=1) and (x4=1) then x5:=1;"
+        },
+        {
+          "id": "c",
+          "text": "if (x1=1) and (x3=1) then x5:=1;"
+        },
+        {
+          "id": "d",
+          "text": "if (x4=1) and (x6=1) then x5:=1;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La convergence en ET n'est validée que si les deux étapes 2 et 4 sont actives, et sa réceptivité vaut toujours 1. Avec « or », une seule branche finie suffirait ; x1 et x3 sont les étapes de travail.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Le moteur du malaxeur (KM2, RB2) tourne pendant le remplissage (étape 1), pendant le malaxage temporisé (étape 5) et pendant la vidange (étape 6). La ligne du programme est : if ((x1=1) or (……) or (x6=1)) then portb.2:=1 else portb.2:=0; . Que faut-il écrire à la place des points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x2=1"
+        },
+        {
+          "id": "b",
+          "text": "x4=1"
+        },
+        {
+          "id": "c",
+          "text": "x5=1"
+        },
+        {
+          "id": "d",
+          "text": "x3=1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "KM2 est commandé aux étapes 1, 5 et 6 : le terme manquant est x5=1, relié aux autres par « or ». Aux étapes 2, 3 et 4, le malaxeur est à l'arrêt ou attend l'acide.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Sorties : KA1 (doser l'acide) → RB1, KM2 (malaxer) → RB2, KM3 (aspirateur de vidange) → RB3, KM4 (aspirateur de remplissage) → RB4, KA2 (électrovanne de vidange) → RB5. Le programme contient : if ((x1=1) or (x5=1) or (x6=1)) then portb.2:=1 . À l'étape 6, vidange du malaxeur, quels préactionneurs sont commandés ? Coche tous ceux qui conviennent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM2"
+        },
+        {
+          "id": "b",
+          "text": "KM3"
+        },
+        {
+          "id": "c",
+          "text": "KA2"
+        },
+        {
+          "id": "d",
+          "text": "KM4"
+        },
+        {
+          "id": "e",
+          "text": "KA1"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "La vidange utilise l'électrovanne KA2 et l'aspirateur KM3 ; la ligne de KM2 contient x6=1, donc le malaxeur tourne aussi. KM4 remplit (étape 1) et KA1 dose l'acide (étape 3).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. La réceptivité entre l'étape 5 et l'étape 6 est t1/5/300s. Le programme temporise avec vdelay_ms, dont l'argument est en millisecondes. Quel argument faut-il écrire ?",
+      "answerKey": {
+        "value": 300000
+      },
+      "explanation": "t1/5/300s : durée de 300 s à partir de l'activation de l'étape 5, soit 300 × 1000 = 300000 ms.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Un élève écrit la temporisation de l'étape 5 ainsi :\nif (x5=1) then vdelay_ms(300000); T1:=1; else T1:=0;\nQuelle écriture est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if (x5=1) then vdelay_ms(300000) else T1:=1; T1:=0;"
+        },
+        {
+          "id": "b",
+          "text": "if (x5=1) then begin vdelay_ms(300000); T1:=1; end else T1:=0;"
+        },
+        {
+          "id": "c",
+          "text": "if (x5=1) then begin vdelay_ms(300000); end; T1:=1; else T1:=0;"
+        },
+        {
+          "id": "d",
+          "text": "if (x5=1) then T1:=1 else begin vdelay_ms(300000); T1:=0; end;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux instructions à exécuter quand x5=1 doivent être groupées par begin … end, sans « ; » avant else. Sinon le else ne se rattache à rien, ou T1 passe à 1 sans dépendre de l'étape.",
+      "difficulty": 3
+    }
+  ]
+}
