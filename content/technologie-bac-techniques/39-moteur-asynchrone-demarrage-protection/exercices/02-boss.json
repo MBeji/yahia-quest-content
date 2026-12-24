@@ -1,0 +1,166 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : sens de marche et étoile-triangle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "190-195, 201-202",
+    "items": [
+      "Activité 7 (deux sens)",
+      "Activité 8 (étoile-triangle)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Dans un montage à deux sens, on a raccordé la sortie de KM2 dans le même ordre que celle de KM1 (L1 vers U1, L2 vers V1, L3 vers W1). Qu'observe-t-on en commandant le sens 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le moteur tourne dans le même sens qu'au sens 1"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur tourne dans l'autre sens, mais plus lentement"
+        },
+        {
+          "id": "c",
+          "text": "Deux phases du réseau sont mises en court-circuit"
+        },
+        {
+          "id": "d",
+          "text": "Le moteur reste immobile, faute de champ tournant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans permutation de deux phases, le champ tournant garde son sens : le second contacteur ne sert à rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le moteur d'un démarrage étoile-triangle a ses enroulements U1-U2, V1-V2 et W1-W2. Quelle série de liaisons le contacteur triangle doit-il établir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U1 avec U2, V1 avec V2, W1 avec W2"
+        },
+        {
+          "id": "b",
+          "text": "U1 avec W2, V1 avec U2, W1 avec V2"
+        },
+        {
+          "id": "c",
+          "text": "U2 avec V2, V2 avec W2, W2 avec U2"
+        },
+        {
+          "id": "d",
+          "text": "U1 avec V1, V1 avec W1, W1 avec U1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le triangle relie le début d'un enroulement à la fin d'un autre. Relier chaque début à sa propre fin court-circuite l'enroulement, relier les trois fins réalise l'étoile, relier les trois débuts court-circuite le réseau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un technicien a câblé cette commande à deux sens de marche. Que se passe-t-il quand il appuie sur S2 seul, moteur arrêté ?<svg viewBox=\"0 0 320 230\"><title>Circuit de commande à deux sens à analyser</title><polyline points=\"30 16 160 16\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"11\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">phase</text><polyline points=\"100 16 100 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"100 24 100 33 107 33\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"100 46 109 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"100 46 100 54\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80\" y=\"43\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S1</text><polyline points=\"100 54 100 62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"62\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"65 62 200 62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 62 65 74\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 74 65 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"56 83 65 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 96 65 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 62 110 62 110 74\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110 74 110 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"101 83 110 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110 96 110 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 104 65 118 110 118 110 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"65\" cy=\"118\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"65 118 65 128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 128 65 137 72 137\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 150 74 134\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 150 65 158\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 158 65 166\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 166 65 172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"49\" y=\"172\" width=\"32\" height=\"18\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"65 190 65 196\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"65 196 65 210\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"93\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S2</text><text x=\"120\" y=\"93\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">KM1 13-14</text><text x=\"51\" y=\"147\" font-size=\"10\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">KM1 61-62</text><text x=\"45\" y=\"185\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">KM1</text><polyline points=\"200 62 200 74\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 74 200 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"191 83 200 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 96 200 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 62 245 62 245 74\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"245 74 245 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"236 83 245 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"245 96 245 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 104 200 118 245 118 245 104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"118\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"200 118 200 128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 128 200 137 207 137\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 150 209 134\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 150 200 158\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 158 200 166\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 166 200 172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"184\" y=\"172\" width=\"32\" height=\"18\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"200 190 200 196\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 196 200 210\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"187\" y=\"93\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S3</text><text x=\"255\" y=\"93\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">KM2 13-14</text><text x=\"186\" y=\"147\" font-size=\"10\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">KM2 61-62</text><text x=\"180\" y=\"185\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">KM2</text><polyline points=\"30 210 200 210\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"224\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">retour</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM1 colle et reste maintenu, KM2 étant bien verrouillé"
+        },
+        {
+          "id": "b",
+          "text": "KM2 colle à la place de KM1, le moteur part à l'envers"
+        },
+        {
+          "id": "c",
+          "text": "KM1 colle et retombe sans cesse tant qu'on appuie"
+        },
+        {
+          "id": "d",
+          "text": "Rien ne se passe, la branche de KM1 est ouverte au repos"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque bobine est en série avec son propre contact NF. KM1 colle, son 61-62 s'ouvre et le coupe, il retombe, le contact se referme : la bobine vibre. Le verrouillage doit utiliser le contact de l'AUTRE contacteur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur 400 V / 690 V, alimenté sur le réseau 230 V / 400 V, a un courant nominal en triangle de 11 A et un rapport Id/In de 6 en démarrage direct (valeurs d'illustration). Calculer le courant de ligne au démarrage en étoile-triangle, en ampères.",
+      "answerKey": {
+        "value": 22,
+        "unit": "A"
+      },
+      "explanation": "Direct : Id = 6 × 11 = 66 A. En étoile : 66 / 3 = 22 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Démarrage étoile-triangle : KM1 est le contacteur de ligne, KM3 l'étoile, KM2 le triangle. Juste après l'appui sur « marche », pendant la phase étoile, quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM1 est alimenté"
+        },
+        {
+          "id": "b",
+          "text": "KM3 est alimenté"
+        },
+        {
+          "id": "c",
+          "text": "KM2 est alimenté"
+        },
+        {
+          "id": "d",
+          "text": "La branche de la bobine KM2 est ouverte"
+        },
+        {
+          "id": "e",
+          "text": "Chaque enroulement reçoit la tension composée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "En étoile, KM1 et KM3 sont collés ; la branche de KM2 reste ouverte par le contact temporisé et par le 61-62 de KM3. Chaque enroulement ne reçoit que la tension simple.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Démarrage étoile-triangle : après l'appui sur « marche », range les événements dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM2 colle et le moteur fonctionne en triangle"
+        },
+        {
+          "id": "b",
+          "text": "KM1 colle et s'auto-maintient par son 13-14"
+        },
+        {
+          "id": "c",
+          "text": "La bobine de KM3 est alimentée et réunit les fins d'enroulement"
+        },
+        {
+          "id": "d",
+          "text": "La durée réglée s'écoule et KM3 retombe"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "KM3 colle le premier, son 13-14 alimente KM1. La temporisation ouvre ensuite la branche de KM3 ; son 61-62 refermé, KM2 peut coller.",
+      "difficulty": 3
+    }
+  ]
+}

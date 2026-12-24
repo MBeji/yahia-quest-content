@@ -222,7 +222,7 @@ On la mesure avec des **wattmètres**. Avec le neutre, un seul suffit : P = 3 ×
 1. **Tension** d'une résistance : en étoile, V = 230 V.
 2. **Courant** : J = 230/46 = 5 A, et I = J = 5 A.
 3. **Puissance** : P = √3 × 400 × 5 × 1 ≈ 3 450 W.
-4. **Wattmètres** (sans neutre, charge résistive équilibrée) : ils se partagent P également, soit environ 1 725 W chacun.
+4. **Wattmètres** (sans neutre) : le manuel donne Q = √3 (P1 − P2) ; des résistances n'ont pas de puissance réactive, donc P1 = P2 ≈ 1 725 W.
 
 :::
 
@@ -240,6 +240,6 @@ Trois résistances de 80 Ω sont en triangle sur U = 400 V. Calculer J puis I.
 En triangle chaque résistance reçoit U : J = 400/80 = **5 A**, puis I = √3 × 5 ≈ **8,66 A**.
 :::
 
-Le moteur asynchrone triphasé, avec ses trois enroulements, reprend ces deux couplages : il est étudié aux chapitres 37 et 38, à venir.
+Le moteur asynchrone triphasé, avec ses trois enroulements, reprend ces deux couplages : il est étudié à partir du chapitre 37.
 
 > 🏆 Tu sais lire un réseau triphasé, l'écrire, le dessiner et y brancher une charge.

@@ -1,0 +1,102 @@
+{
+  "title": "🏛️ Bac 2018 principale · Convoyeur de cabines ⭐⭐ : moteur, contacteur et relais sur catalogue",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le moteur M1 du convoyeur, alimenté en 230/400 V, 50 Hz, fonctionne à TU = 15 N·m et n = 950 tr/min, soit une puissance utile d'environ 1,49 kW.\nMoteurs 6 pôles, 230 V triangle / 400 V étoile (référence : PN, vitesse nN, couple TN, courant IN) :\nFLS 100LK : 1,5 kW, 955 tr/min, 15 N·m, 3,5 A\nFLS 112M : 2,2 kW, 960 tr/min, 22 N·m, 5,2 A\nFLS 132S : 3 kW, 953 tr/min, 30 N·m, 6,9 A\nQuelle référence choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FLS 112M"
+        },
+        {
+          "id": "b",
+          "text": "FLS 132S"
+        },
+        {
+          "id": "c",
+          "text": "FLS 100LK"
+        },
+        {
+          "id": "d",
+          "text": "Aucune des trois, TN est trop faible"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La puissance nominale 1,5 kW couvre les 1,49 kW demandés et le couple nominal de 15 N·m correspond au couple résistant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le moteur M1 du convoyeur, alimenté en 230/400 V, 50 Hz, fonctionne à TU = 15 N·m et n = 950 tr/min, soit une puissance utile d'environ 1,49 kW.\nMoteurs 6 pôles, 230 V triangle / 400 V étoile (référence : PN, vitesse nN, couple TN, courant IN) :\nFLS 100LK : 1,5 kW, 955 tr/min, 15 N·m, 3,5 A\nFLS 112M : 2,2 kW, 960 tr/min, 22 N·m, 5,2 A\nFLS 132S : 3 kW, 953 tr/min, 30 N·m, 6,9 A\nRelever le courant nominal IN du moteur à retenir, en ampères.",
+      "answerKey": {
+        "value": 3.5,
+        "unit": "A"
+      },
+      "explanation": "Le moteur dont le couple et la puissance couvrent juste la charge (15 N·m, 1,5 kW) a IN = 3,5 A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le moteur M1 du convoyeur, alimenté en 230/400 V, 50 Hz, fonctionne à TU = 15 N·m et n = 950 tr/min, soit une puissance utile d'environ 1,49 kW. Il absorbe alors en ligne environ 2,9 A.\nContacteurs en 400 V (puissance, courant : référence) :\n0,75 kW, 2 A : LC1 D09\n1,5 kW, 3,5 A : LC1 D09\n5,5 kW, 11 A : LC1 D12\nQuel contacteur tripolaire choisir, au plus juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LC1 D12"
+        },
+        {
+          "id": "b",
+          "text": "LC1 D09 limité à 0,75 kW et 2 A"
+        },
+        {
+          "id": "c",
+          "text": "Aucun, un contacteur est inutile"
+        },
+        {
+          "id": "d",
+          "text": "LC1 D09"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne 1,5 kW, 3,5 A couvre la puissance et le courant demandés : LC1 D09. La ligne 0,75 kW est trop faible et LC1 D12 est surdimensionné.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le moteur M1 du convoyeur, alimenté en 230/400 V, 50 Hz, fonctionne à TU = 15 N·m et n = 950 tr/min, soit une puissance utile d'environ 1,49 kW. Il absorbe alors en ligne environ 2,9 A.\nRelais thermiques (zone de réglage : fusible aM associé : référence) :\n1,6 à 2,5 A : 4 A : LRD 07\n2,5 à 4 A : 6 A : LRD 08\n4 à 6 A : 8 A : LRD 10\nQuel relais thermique choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LRD 08"
+        },
+        {
+          "id": "b",
+          "text": "LRD 07"
+        },
+        {
+          "id": "c",
+          "text": "LRD 10"
+        },
+        {
+          "id": "d",
+          "text": "LRD 07 et LRD 10 en série"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La zone de réglage doit contenir le courant du moteur : 2,9 A appartient à 2,5 - 4 A.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Le moteur M1 du convoyeur, alimenté en 230/400 V, 50 Hz, fonctionne à TU = 15 N·m et n = 950 tr/min, soit une puissance utile d'environ 1,49 kW. Il absorbe alors en ligne environ 2,9 A.\nRelais thermiques (zone de réglage : fusible aM associé : référence) :\n1,6 à 2,5 A : 4 A : LRD 07\n2,5 à 4 A : 6 A : LRD 08\n4 à 6 A : 8 A : LRD 10\nQuel calibre de fusible aM le tableau associe-t-il au relais qui convient, en ampères ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "A"
+      },
+      "explanation": "La zone 2,5 à 4 A contient 2,9 A ; le fusible aM associé est de 6 A.",
+      "difficulty": 2
+    }
+  ]
+}

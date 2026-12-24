@@ -127,37 +127,49 @@
       "difficulty": 2
     },
     {
-      "prompt": "Déroulement d'un ruban de cuir (bac 2011, contrôle). Plaque du moteur Mt3 du tapis : 1,5 kW ; cos φ = 0,78 ; Δ 230 V, 6,65 A ; Y 400 V, 3,84 A ; rendement 76 % ; 1440 tr/min ; 50 Hz ; 3 phases. L'atelier dispose d'un réseau 230 V / 400 V (tension simple / composée). Quel couplage adopter ?",
+      "type": "multi",
+      "prompt": "Déroulement d'un ruban de cuir (bac 2011, contrôle). Plaque du moteur Mt3 du tapis : 1,5 kW ; cos φ = 0,78 ; Δ 230 V, 6,65 A ; Y 400 V, 3,84 A ; rendement 76 % ; 1440 tr/min ; 50 Hz ; 3 phases. Quelles affirmations sont vraies pour ce moteur au régime nominal ? (choisir toutes les bonnes réponses)",
       "options": [
         {
           "id": "a",
-          "text": "Étoile : un enroulement supporte 230 V"
+          "text": "Son champ magnétique tourne à 1500 tr/min"
         },
         {
           "id": "b",
-          "text": "Triangle : un enroulement supporte 230 V"
+          "text": "Son stator possède 4 pôles"
         },
         {
           "id": "c",
-          "text": "Triangle : un enroulement supporte 400 V"
+          "text": "Un enroulement est prévu pour 400 V"
         },
         {
           "id": "d",
-          "text": "Étoile : un enroulement supporte 400 V"
+          "text": "En étoile, un enroulement est parcouru par 3,84 A"
+        },
+        {
+          "id": "e",
+          "text": "Il absorbe 1,5 kW sur le réseau"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Un enroulement supporte 230 V (la tension du repère Δ), qui est la tension simple de ce réseau : couplage étoile.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "ns est juste au-dessus de 1440 : 1500 tr/min, soit p = 2 et 4 pôles. Un enroulement est prévu pour la plus petite tension, 230 V. En étoile, J = I = 3,84 A. 1,5 kW est la puissance utile, pas la puissance absorbée.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Déroulement d'un ruban de cuir (bac 2011, contrôle). Plaque du moteur Mt3 du tapis : 1,5 kW ; cos φ = 0,78 ; Δ 230 V, 6,65 A ; Y 400 V, 3,84 A ; rendement 76 % ; 1440 tr/min ; 50 Hz ; 3 phases. Calculer le glissement nominal de ce moteur, en pourcentage.",
+      "prompt": "Déroulement d'un ruban de cuir (bac 2011, contrôle). Plaque du moteur Mt3 du tapis : 1,5 kW ; cos φ = 0,78 ; Δ 230 V, 6,65 A ; Y 400 V, 3,84 A ; rendement 76 % ; 1440 tr/min ; 50 Hz ; 3 phases. Calculer la vitesse angulaire nominale Ω du rotor, en rad/s, arrondie au dixième.",
       "answerKey": {
-        "value": 4,
-        "unit": "%"
+        "value": 150.8,
+        "tolerance": 0.2,
+        "unit": "rad/s"
       },
-      "explanation": "À 50 Hz, ns = 1500 tr/min, juste au-dessus de 1440 : g = 60 / 1500 = 4 %.",
+      "explanation": "n = 1440 / 60 = 24 tr/s, puis Ω = 2πn = 2π × 24 ≈ 150,8 rad/s.",
       "difficulty": 2
     }
   ]

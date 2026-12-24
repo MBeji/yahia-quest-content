@@ -1,0 +1,199 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Lavage de bacs ⭐⭐⭐ : choix, mesures et commande",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Lavage de bacs (bac 2015, contrôle). On désire un couple utile Tu = 7,4 N·m à n = 960 tr/min, sur le réseau 230 V / 400 V, 50 Hz.\nExtrait du catalogue ABB, sous 400 V (type : pôles, Pu, vitesse, rendement, courant, couple) :\nM3BP 80 MD : 4 pôles, 0,75 kW, 1430 tr/min, 81 %, 1,8 A, 5 N·m\nM3BP 90 SLB : 4 pôles, 1,1 kW, 1435 tr/min, 83,6 %, 2,3 A, 7,3 N·m\nM3BP 90 SLC : 6 pôles, 0,75 kW, 960 tr/min, 78,7 %, 2,3 A, 7,4 N·m\nM3BP 90 SLE : 6 pôles, 1,1 kW, 930 tr/min, 78,2 %, 3 A, 11,2 N·m\nQuel moteur choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M3BP 90 SLB"
+        },
+        {
+          "id": "b",
+          "text": "M3BP 80 MD"
+        },
+        {
+          "id": "c",
+          "text": "M3BP 90 SLE"
+        },
+        {
+          "id": "d",
+          "text": "M3BP 90 SLC"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seul le M3BP 90 SLC donne 7,4 N·m à 960 tr/min. Le 90 SLB a un couple voisin mais tourne à 1435 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lavage de bacs (bac 2015, contrôle). Pour un moteur asynchrone qui absorbe la puissance active Pa et fournit la puissance utile Pu, quelle expression donne le rendement η en pourcentage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "η = 100 × Pu / Pa"
+        },
+        {
+          "id": "b",
+          "text": "η = 100 × Pa / Pu"
+        },
+        {
+          "id": "c",
+          "text": "η = 100 × (Pa − Pu) / Pa"
+        },
+        {
+          "id": "d",
+          "text": "η = 100 × Pu / (Pa + Pu)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rendement compare la puissance fournie à la puissance absorbée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lavage de bacs (bac 2015, contrôle). Le moteur du tambour fournit en régime nominal Pu = 0,75 kW avec un rendement de 78,7 %. Calculer la puissance active qu'il absorbe, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 953,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "Pa = Pu / η = 750 / 0,787 ≈ 953 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lavage de bacs (bac 2015, contrôle). La puissance du moteur (Pu = 750 W, rendement 78,7 % en nominal) est mesurée par deux wattmètres. Le premier indique W1 = 790 W. Quelle valeur doit indiquer le second, W2, en watts, arrondie à l'unité ?<svg viewBox=\"0 0 230 110\"><title>Mesure de la puissance du moteur : ampèremètre, voltmètre et deux wattmètres</title><polyline points=\"15 30 150 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"15 60 150 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"15 90 150 90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"12\" y=\"24\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph1</text><text x=\"12\" y=\"54\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph2</text><text x=\"12\" y=\"84\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph3</text><rect x=\"150\" y=\"15\" width=\"70\" height=\"90\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"185\" y=\"64\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">M 3~</text><rect x=\"46\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"56\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><rect x=\"84\" y=\"20\" width=\"28\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"98\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">W1</text><rect x=\"84\" y=\"50\" width=\"28\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"98\" y=\"64\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">W2</text><polyline points=\"98 40 98 44 122 44 122 90\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"98 70 98 90\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"98\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"40 60 40 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"79\" r=\"9\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"83\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">V</text><polyline points=\"40 88 40 90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"60\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"40\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>",
+      "answerKey": {
+        "value": 163,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "La puissance absorbée est 750 / 0,787 ≈ 953 W et, avec deux wattmètres, Pa = W1 + W2 : W2 ≈ 953 − 790 = 163 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Lavage de bacs (bac 2015, contrôle). On mesure la puissance du moteur avec le montage de la figure : ampèremètre et wattmètre W1 sur Ph1, wattmètre W2 sur Ph2, voltmètre entre Ph2 et Ph3.<svg viewBox=\"0 0 230 110\"><title>Mesure de la puissance du moteur : ampèremètre, voltmètre et deux wattmètres</title><polyline points=\"15 30 150 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"15 60 150 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"15 90 150 90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"12\" y=\"24\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph1</text><text x=\"12\" y=\"54\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph2</text><text x=\"12\" y=\"84\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Ph3</text><rect x=\"150\" y=\"15\" width=\"70\" height=\"90\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"185\" y=\"64\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">M 3~</text><rect x=\"46\" y=\"20\" width=\"20\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"56\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><rect x=\"84\" y=\"20\" width=\"28\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"98\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">W1</text><rect x=\"84\" y=\"50\" width=\"28\" height=\"20\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"98\" y=\"64\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">W2</text><polyline points=\"98 40 98 44 122 44 122 90\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"98 70 98 90\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"98\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"40 60 40 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"79\" r=\"9\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"83\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">V</text><polyline points=\"40 88 40 90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"60\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"40\" cy=\"90\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg> Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ampèremètre mesure un courant de ligne"
+        },
+        {
+          "id": "b",
+          "text": "Le voltmètre mesure une tension composée, 400 V"
+        },
+        {
+          "id": "c",
+          "text": "Le voltmètre mesure une tension simple, 230 V"
+        },
+        {
+          "id": "d",
+          "text": "W1 + W2 est la puissance active absorbée"
+        },
+        {
+          "id": "e",
+          "text": "W1 + W2 est la puissance utile sur l'arbre"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "L'ampèremètre est en série dans un fil de ligne et le voltmètre entre deux phases (400 V). La somme des wattmètres donne la puissance électrique absorbée, pas la puissance mécanique.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Lavage de bacs (bac 2015, contrôle). Le moteur tourne dans un seul sens, démarrage direct. Repères : S1 bouton arrêt, S2 bouton marche, KM bobine, F contact du relais thermique, Q1 contact du sectionneur à fusible, 1KM contact auxiliaire de KM. Place chaque repère sur son emplacement.<svg viewBox=\"0 0 230 276\"><title>Circuit de commande à un sens avec emplacements numérotés de 1 à 6</title><polyline points=\"30 30 30 36\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 36 30 45\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"21 45 30 58\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 58 30 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"48\" y=\"55\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">① 13-14, fusible</text><polyline points=\"30 66 30 78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 78 30 87 37 87\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 100 39 84\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 100 30 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"48\" y=\"97\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">② 95-96</text><polyline points=\"30 108 30 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 120 30 129 37 129\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 142 39 126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 142 30 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"48\" y=\"139\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">③ à ouverture</text><polyline points=\"30 150 30 162\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 162 30 171\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"21 171 30 184\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 184 30 192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"6\" y=\"181\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">④</text><polyline points=\"30 162 110 162\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110 162 110 171\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"101 171 110 184\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110 184 110 192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"124\" y=\"181\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">⑤ 13-14</text><polyline points=\"30 192 30 204 110 204 110 192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 204 30 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 214 30 220\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"220\" width=\"32\" height=\"18\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"30 238 30 244\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"233\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">⑥ bobine A1-A2</text><polyline points=\"30 244 30 256\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"24\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Ph1</text><text x=\"30\" y=\"270\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Ph2</text></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Emplacement ①"
+        },
+        {
+          "id": "l2",
+          "text": "Emplacement ②"
+        },
+        {
+          "id": "l3",
+          "text": "Emplacement ③"
+        },
+        {
+          "id": "l4",
+          "text": "Emplacement ④"
+        },
+        {
+          "id": "l5",
+          "text": "Emplacement ⑤"
+        },
+        {
+          "id": "l6",
+          "text": "Emplacement ⑥"
+        },
+        {
+          "id": "r1",
+          "text": "1KM"
+        },
+        {
+          "id": "r2",
+          "text": "S1"
+        },
+        {
+          "id": "r3",
+          "text": "Q1"
+        },
+        {
+          "id": "r4",
+          "text": "KM"
+        },
+        {
+          "id": "r5",
+          "text": "F"
+        },
+        {
+          "id": "r6",
+          "text": "S2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r5"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r6"
+          ],
+          [
+            "l5",
+            "r1"
+          ],
+          [
+            "l6",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "① Q1 en tête, ② le contact du relais thermique (95-96), ③ le bouton d'arrêt à ouverture, ④ le bouton marche, ⑤ l'auto-maintien 1KM en parallèle avec lui, ⑥ la bobine KM.",
+      "difficulty": 3
+    }
+  ]
+}

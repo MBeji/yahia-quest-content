@@ -11,14 +11,14 @@ On démonte un moteur d'atelier : une carcasse à ailettes, des bobinages, un cy
 Parmi toutes ces pièces, lesquelles tournent ?
 
 ::: definition Stator et rotor
-Le **stator** est la partie fixe : il porte trois enroulements (bobines) logés dans des encoches, couplés en étoile ou en triangle. Le **rotor** est la partie tournante, solidaire de l'arbre. Le moteur étudié est dit **à cage** (on dit aussi rotor en court-circuit) : aucun fil du réseau n'arrive sur le rotor.
+Le **stator** est la partie fixe : il porte trois enroulements (bobines) logés dans des encoches, couplés en étoile ou en triangle. Le **rotor** est la partie tournante, solidaire de l'arbre. Le moteur étudié est dit **à cage** : aucun fil du réseau n'arrive sur le rotor.
 :::
 
 ::: figure Les enroulements sont dans la couronne fixe, le cylindre central est libre de tourner
-<svg viewBox="0 0 360 220"><title>Coupe d'un moteur asynchrone : stator, rotor et arbre</title><circle cx="120" cy="110" r="90" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/><circle cx="120" cy="110" r="66" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="120.0" cy="32.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="120.0" y="36.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">U</text><circle cx="187.5" cy="149.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="187.5" y="153.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">V</text><circle cx="52.5" cy="149.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="52.5" y="153.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">W</text><circle cx="120" cy="110" r="52" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/><circle cx="160.0" cy="110.0" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="148.3" cy="138.3" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="120.0" cy="150.0" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="91.7" cy="138.3" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="80.0" cy="110.0" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="91.7" cy="81.7" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="120.0" cy="70.0" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="148.3" cy="81.7" r="5" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><circle cx="120" cy="110" r="11" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/><polyline points="196 60 250 40" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="44" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">stator (fixe)</text><polyline points="160 90 250 92" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="96" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">rotor (tourne)</text><polyline points="131 112 250 150" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="154" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">arbre</text></svg>
+<svg viewBox="0 0 360 220"><title>Coupe d'un moteur asynchrone : stator, rotor et arbre</title><circle cx="120" cy="110" r="90" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/><circle cx="120" cy="110" r="66" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="120.0" cy="32.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="120.0" y="36.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">U</text><circle cx="187.5" cy="149.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="187.5" y="153.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">V</text><circle cx="52.5" cy="149.0" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="52.5" y="153.0" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">W</text><circle cx="120" cy="110" r="52" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/><circle cx="120" cy="110" r="11" fill="#0f172a" stroke="#0f172a" stroke-width="1.5"/><polyline points="196 60 250 40" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="44" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">stator (fixe)</text><polyline points="160 90 250 92" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="96" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">rotor (tourne)</text><polyline points="131 112 250 150" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="254" y="154" font-size="12" font-weight="700" text-anchor="start" fill="#0f172a">arbre</text></svg>
 :::
 
-Sur la figure, les repères U, V, W marquent les trois enroulements du stator ; les petits ronds du rotor figurent les barres de la cage. Autour : la carcasse, deux flasques, deux roulements qui portent l'arbre, un ventilateur, la boîte à bornes et la plaque signalétique.
+Sur la figure, les repères U, V, W marquent les trois enroulements du stator . Autour : la carcasse, deux flasques, deux roulements qui portent l'arbre, un ventilateur, la boîte à bornes et la plaque signalétique.
 
 ::: exemple Classer quatre pièces
 1. **Arbre** : il transmet la rotation à la machine entraînée, il tourne.
@@ -149,7 +149,7 @@ Que changer au branchement pour que le rotor tourne dans l'autre sens ?
 :::
 
 ::: piege Faire « tourner » les trois fils
-Décaler les trois fils à la fois (L1 vers V1, L2 vers W1, L3 vers U1) conserve l'ordre des phases : le moteur tourne comme avant.
+Décaler les trois fils à la fois (L1 vers V1, L2 vers W1, L3 vers U1) conserve l'ordre des phases : le moteur tourne comme avant. C'est comme permuter deux fils, puis deux autres : le sens s'inverse deux fois.
 :::
 
 ::: verifie
@@ -213,7 +213,7 @@ Chaque enroulement supporte une tension précise : **la plus petite** des deux d
 :::
 
 ::: piege Lire la tension la plus grande comme celle d'un enroulement
-Brancher ce moteur en triangle « parce que la plaque dit 400 » détruit les enroulements : ils ne supportent que 230 V.
+Brancher ce moteur en triangle « parce que la plaque dit 400 » soumet chaque enroulement à 400 V, alors qu'il est prévu pour 230 V.
 :::
 
 ::: verifie

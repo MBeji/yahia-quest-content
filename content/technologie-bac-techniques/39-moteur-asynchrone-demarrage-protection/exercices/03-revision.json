@@ -1,0 +1,206 @@
+{
+  "title": "⭐⭐ Révision (type examen) : contacts, couple et choix",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "192-197, 202",
+    "items": [
+      "Activité 8 (étoile-triangle)",
+      "Activité 9 (choix des composants)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque numéro de borne au type de contact qu'il désigne sur un schéma de commande.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "55-56"
+        },
+        {
+          "id": "l2",
+          "text": "61-62"
+        },
+        {
+          "id": "l3",
+          "text": "67-68"
+        },
+        {
+          "id": "l4",
+          "text": "95-96"
+        },
+        {
+          "id": "l5",
+          "text": "97-98"
+        },
+        {
+          "id": "r1",
+          "text": "NO du relais thermique"
+        },
+        {
+          "id": "r2",
+          "text": "NO temporisé d'un contacteur"
+        },
+        {
+          "id": "r3",
+          "text": "NF temporisé d'un contacteur"
+        },
+        {
+          "id": "r4",
+          "text": "NF du relais thermique"
+        },
+        {
+          "id": "r5",
+          "text": "NF instantané d'un contacteur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r5"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r4"
+          ],
+          [
+            "l5",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "55-56 et 67-68 sont les contacts temporisés (NF puis NO), 61-62 le NF instantané, 95-96 et 97-98 les contacts du relais thermique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le réseau disponible est 230 V / 400 V. Pour quel moteur le démarrage étoile-triangle est-il possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "230 V / 400 V"
+        },
+        {
+          "id": "b",
+          "text": "127 V / 220 V"
+        },
+        {
+          "id": "c",
+          "text": "400 V / 690 V"
+        },
+        {
+          "id": "d",
+          "text": "133 V / 230 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut un enroulement prévu pour la tension composée 400 V, c'est-à-dire la plus petite tension de plaque égale à 400 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "En démarrage direct triangle, un moteur fournit un couple de démarrage de 54 N·m. Quel couple de démarrage fournit-il en étoile sur le même réseau, en N·m ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "N·m"
+      },
+      "explanation": "Le couple est divisé par 3 : 54 / 3 = 18 N·m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur absorbe In = 7,1 A. Les fusibles aM existent en 4, 6, 8 et 10 A (catalogue d'illustration). Quel calibre retenir pour lui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 A"
+        },
+        {
+          "id": "b",
+          "text": "8 A"
+        },
+        {
+          "id": "c",
+          "text": "6 A"
+        },
+        {
+          "id": "d",
+          "text": "10 A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On prend le premier calibre au moins égal à In : 8 A. Les 6 A sont sous le courant nominal, les 10 A dépassent le premier calibre suffisant.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Démarrage direct à un sens en marche. Quelles actions, faites chacune séparément, arrêtent le moteur ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Appuyer sur S1, bouton d'arrêt NF"
+        },
+        {
+          "id": "b",
+          "text": "Appuyer sur S0, arrêt d'urgence NF"
+        },
+        {
+          "id": "c",
+          "text": "Relâcher S2, bouton « marche »"
+        },
+        {
+          "id": "d",
+          "text": "Déclenchement du relais thermique"
+        },
+        {
+          "id": "e",
+          "text": "Appuyer une seconde fois sur S2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "S1, S0 et le contact 95-96 sont en série : chacun ouvre la branche. Le contact 13-14 maintient la bobine quand S2 est relâché, et un second appui ne coupe rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur à démarrage étoile-triangle a un couple de démarrage direct de 66 N·m. La machine oppose 30 N·m dès le lancement. Quelle conclusion tirer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En étoile, le moteur démarre, car 66 N·m dépasse 30 N·m"
+        },
+        {
+          "id": "b",
+          "text": "En étoile, le moteur démarre, car le couple est triplé"
+        },
+        {
+          "id": "c",
+          "text": "Le couple en étoile vaut 33 N·m, le moteur démarre"
+        },
+        {
+          "id": "d",
+          "text": "En étoile, le couple est insuffisant pour démarrer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En étoile : 66 / 3 = 22 N·m, inférieur aux 30 N·m opposés.",
+      "difficulty": 3
+    }
+  ]
+}

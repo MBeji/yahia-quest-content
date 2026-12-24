@@ -41,13 +41,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. En régime nominal, calculer le glissement en pourcentage, arrondi au centième.",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). La plaque du moteur Mt2 du poinçon porte trois lignes, à 50 Hz : Δ 220 / Y 380 V, 1390 tr/min ; Δ 230 / Y 400 V, 1400 tr/min ; Δ 240 / Y 415 V, 1415 tr/min. Le moteur est couplé comme il convient sur un réseau de 415 V entre phases. Calculer son glissement nominal en pourcentage, arrondi au centième.",
       "answerKey": {
-        "value": 6.67,
+        "value": 5.67,
         "tolerance": 0.02,
         "unit": "%"
       },
-      "explanation": "g = (1500 − 1400) / 1500 ≈ 0,0667, soit 6,67 %.",
+      "explanation": "Sous 415 V entre phases, le couplage est l'étoile et on lit la troisième ligne : 1415 tr/min. ns = 1500 tr/min, donc g = 85 / 1500 ≈ 5,67 %.",
       "difficulty": 2
     },
     {
@@ -62,18 +62,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Le moteur, couplé comme il convient sur le réseau 230/400 V, fonctionne au régime nominal. La puissance absorbée est Pa = √3 × U × I × cos φ. La calculer en watts, arrondie à l'unité.",
-      "answerKey": {
-        "value": 1093,
-        "tolerance": 2,
-        "unit": "W"
-      },
-      "explanation": "En étoile, U = 400 V et I = 1,9 A : Pa = √3 × 400 × 1,9 × 0,83 ≈ 1093 W.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Au régime nominal sur le réseau 230/400 V (U = 400 V), le courant de ligne vaut 1,9 A. On rappelle que Pa = √3 × U × I × cos φ. Calculer le rendement (puissance utile / puissance absorbée) en pourcentage, arrondi au dixième.",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Au régime nominal sur le réseau 230/400 V (tension simple / composée), avec le couplage qui convient, calculer le rendement (puissance utile / puissance absorbée) en pourcentage, arrondi au dixième. On rappelle que Pa = √3 × U × I × cos φ.",
       "answerKey": {
         "value": 68.6,
         "tolerance": 0.3,

@@ -1,0 +1,87 @@
+{
+  "title": "🏛️ Bac 2019 principale · Sertisseuse de fûts ⭐⭐⭐ : choisir le moteur puis le chiffrer",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le mécanisme demande une puissance de 875 W disponible sur l'arbre à 1400 tr/min.\nCatalogue LSES (type : PN, vitesse NN, couple MN, courant IN sous 400 V) :\nLSES 80 LG : 0,9 kW, 1437 tr/min, 5,98 N·m, 2,1 A\nLSES 90 LU : 1,8 kW, 1442 tr/min, 12,4 N·m, 3,8 A\nLSES 132 MU : 9 kW, 1462 tr/min, 58,9 N·m, 17,4 A\nQuel type de moteur choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LSES 90 LU"
+        },
+        {
+          "id": "b",
+          "text": "LSES 80 LG"
+        },
+        {
+          "id": "c",
+          "text": "LSES 132 MU"
+        },
+        {
+          "id": "d",
+          "text": "Aucun, les 875 W dépassent les puissances proposées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On prend la plus petite puissance nominale au moins égale à 875 W : 0,9 kW, à une vitesse voisine de 1400 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le moteur du fût, asynchrone triphasé à cage, est alimenté sous U = 400 V, 50 Hz. Il entraîne le fût à une vitesse voisine de 1400 tr/min. Combien de pôles (2p) a son stator ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "La vitesse de synchronisme juste au-dessus est 1500 tr/min, soit p = 2 et 2p = 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le moteur du fût, asynchrone triphasé à cage, est alimenté sous U = 400 V, 50 Hz. Sa vitesse nominale est 1437 tr/min et son stator a 4 pôles. Calculer le glissement g, en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 4.2,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "ns = 1500 tr/min : g = (1500 − 1437) / 1500 = 0,042, soit 4,2 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le moteur du fût, asynchrone triphasé à cage, est alimenté sous U = 400 V, 50 Hz. En régime nominal : puissance utile 900 W, courant 2,1 A, cos φ = 0,76. Calculer la puissance active Pa absorbée, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 1106,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "Pa = √3 × 400 × 2,1 × 0,76 ≈ 1106 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le moteur du fût, asynchrone triphasé à cage, est alimenté sous U = 400 V, 50 Hz. En régime nominal : puissance utile 900 W, courant 2,1 A, cos φ = 0,76. Calculer la somme des pertes du moteur, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 206,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "Pa ≈ 1106 W, donc pertes = Pa − Pu = 1106 − 900 ≈ 206 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sertisseuse de fûts (bac 2019, principale). Le moteur du fût, asynchrone triphasé à cage, est alimenté sous U = 400 V, 50 Hz. En régime nominal : puissance utile 900 W, courant 2,1 A, cos φ = 0,76. Calculer le rendement du moteur, en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 81.4,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "η = Pu / Pa = 900 / 1105,6 ≈ 81,4 %.",
+      "difficulty": 3
+    }
+  ]
+}

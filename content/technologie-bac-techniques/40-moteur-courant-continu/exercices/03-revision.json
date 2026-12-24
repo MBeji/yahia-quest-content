@@ -1,0 +1,159 @@
+{
+  "title": "Révision ⭐⭐ : couples, courbes et point de fonctionnement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "212-226, 235",
+    "items": [
+      "Activité 2 (caractéristiques)",
+      "Activité 4 (point P)",
+      "Résumé, rubriques 5 et 6"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Sur ce graphe d'un moteur à courant continu, ① et ② sont les couples en fonction du courant d'induit. Que représente l'écart vertical entre elles ?\n<svg viewBox=\"0 0 300 170\"><title>Deux droites de couple en fonction du courant</title><polyline points=\"40 140 280 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"40 140 40 16\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"46\" y=\"18\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">T</text><text x=\"284\" y=\"156\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">I</text><polyline points=\"40 140 260 30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><polyline points=\"80 140 260 50\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/><text x=\"270\" y=\"30\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">①</text><text x=\"270\" y=\"56\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">②</text><text x=\"80\" y=\"156\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">I0</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le couple résistant Tr total"
+        },
+        {
+          "id": "b",
+          "text": "Le couple des pertes Tp"
+        },
+        {
+          "id": "c",
+          "text": "Le couple utile Tu"
+        },
+        {
+          "id": "d",
+          "text": "Le couple de démarrage"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite ②, qui part de I0, est Tu = f(I) ; la droite ①, qui part de l'origine, est Tem = f(I). Leur écart Tem − Tu est le couple des pertes Tp.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur sa partie utile, un moteur suit Tu = 18 − 0,008 × n (N·m, n en tr/min) et entraîne une charge Tr = 0,004 × n. À quelle vitesse, en tr/min, se fixe le point de fonctionnement ?",
+      "answerKey": {
+        "value": 1500,
+        "tolerance": 1,
+        "unit": "tr/min"
+      },
+      "explanation": "Au point de fonctionnement Tu = Tr : 18 − 0,008 n = 0,004 n, donc n = 18 / 0,012 = 1500 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur vérifie E' = K × n avec K = 6 V/(tr/s) ; son induit est traversé par I = 4 A. Calcule le couple électromagnétique Tem, en N·m, arrondi au centième.",
+      "answerKey": {
+        "value": 3.82,
+        "tolerance": 0.02,
+        "unit": "N·m"
+      },
+      "explanation": "Tem = E' × I / Ω = K × n × I / (2π × n) = K × I / (2π) = 24 / (2π) ≈ 3,82 N·m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sous une tension constante, on augmente la charge d'un moteur à courant continu. Comment évoluent le courant I et la vitesse n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I diminue et n augmente légèrement"
+        },
+        {
+          "id": "b",
+          "text": "I augmente et n augmente fortement"
+        },
+        {
+          "id": "c",
+          "text": "I reste constant et n diminue fortement"
+        },
+        {
+          "id": "d",
+          "text": "I augmente et n diminue légèrement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Plus de couple demande plus de courant, puisque Tem est proportionnel à I. La chute R × I grandit, E' = U − R × I diminue, donc la vitesse baisse un peu.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au point de fonctionnement, un moteur fournit un couple utile de 4 N·m à 1440 tr/min. Calcule la puissance utile, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 603,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "Ω = 2π × 1440 / 60 ≈ 150,8 rad/s, donc Pu = 4 × 150,8 ≈ 603 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "À tension et excitation constantes, associe chaque caractéristique à sa description.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "n = f(I)"
+        },
+        {
+          "id": "l2",
+          "text": "Tem = f(I)"
+        },
+        {
+          "id": "l3",
+          "text": "Tu = f(I)"
+        },
+        {
+          "id": "l4",
+          "text": "Tu = f(n)"
+        },
+        {
+          "id": "r1",
+          "text": "Droite qui descend un peu depuis la vitesse à vide"
+        },
+        {
+          "id": "r2",
+          "text": "Droite croissante qui passe par l'origine quand on la prolonge"
+        },
+        {
+          "id": "r3",
+          "text": "Droite croissante qui part du courant à vide"
+        },
+        {
+          "id": "r4",
+          "text": "Droite décroissante qui coupe l'axe des vitesses à vide"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La vitesse baisse un peu quand le courant monte ; Tem est proportionnel à I ; Tu est nul à vide, donc en I0 ; le couple utile décroît avec la vitesse et s'annule à la vitesse à vide.",
+      "difficulty": 2
+    }
+  ]
+}

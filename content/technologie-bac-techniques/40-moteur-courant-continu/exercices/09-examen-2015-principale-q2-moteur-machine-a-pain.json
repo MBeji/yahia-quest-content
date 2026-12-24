@@ -1,0 +1,120 @@
+{
+  "title": "🏛️ Bac 2015 principale · machine à pain ⭐⭐⭐ : du rendement aux charges pain et cake",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "manuel": {
+    "pages": "208-221, 234-235",
+    "items": [
+      "Rendement et f.c.é.m",
+      "Points de fonctionnement"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain : le moteur de malaxage M, à aimant permanent, de résistance d'induit R = 0,6 Ω, a au régime nominal U = 24 V, Pu = 42 W, n = 1500 tr/min et un rendement de 70 %. Que vaut la f.c.é.m E' au régime nominal, en volts ?",
+      "answerKey": {
+        "value": 22.5,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "Pa = Pu / η = 42 / 0,7 = 60 W, donc I = Pa / U = 2,5 A et E' = U − R × I = 24 − 0,6 × 2,5 = 22,5 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain : le moteur de malaxage M, à aimant permanent, de résistance d'induit R = 0,6 Ω, a au régime nominal U = 24 V, Pu = 42 W, n = 1500 tr/min et un rendement de 70 %. La f.c.é.m s'écrit E' = K × n. Que vaut K, en V par tr/min ?",
+      "answerKey": {
+        "value": 0.015,
+        "tolerance": 0.0002,
+        "unit": "V/(tr/min)"
+      },
+      "explanation": "I = 42 / (0,7 × 24) = 2,5 A, puis E' = 24 − 0,6 × 2,5 = 22,5 V et K = 22,5 / 1500 = 0,015 V par tr/min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine à pain : le moteur de malaxage M, à aimant permanent, de résistance d'induit R = 0,6 Ω, a au régime nominal U = 24 V, Pu = 42 W, n = 1500 tr/min et un rendement de 70 %. Sous 24 V, quelle expression donne le courant I (en A) en fonction de la vitesse n (en tr/min) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = 40 − 0,015 × n"
+        },
+        {
+          "id": "b",
+          "text": "I = 40 − 0,025 × n"
+        },
+        {
+          "id": "c",
+          "text": "I = 24 − 0,025 × n"
+        },
+        {
+          "id": "d",
+          "text": "I = 24 − 0,015 × n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I = (U − E') / R avec E' = 0,015 × n : I = 24 / 0,6 − (0,015 / 0,6) × n = 40 − 0,025 × n.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain : sur les caractéristiques mécaniques du moteur M, le point de fonctionnement pour le pain est n = 1495 tr/min et Tu = 0,25 N·m (lecture des courbes officielles). Quelle puissance utile le moteur fournit-il, en watts, arrondie au dixième ?",
+      "answerKey": {
+        "value": 39.1,
+        "tolerance": 0.3,
+        "unit": "W"
+      },
+      "explanation": "Ω = 2π × 1495 / 60 ≈ 156,56 rad/s, donc Pu = 0,25 × 156,56 ≈ 39,1 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain : le moteur de malaxage M, à aimant permanent, de résistance d'induit R = 0,6 Ω, a au régime nominal U = 24 V, Pu = 42 W, n = 1500 tr/min et un rendement de 70 %. Pour le cake, le moteur, toujours sous 24 V, tourne à 1490 tr/min. Quel courant absorbe-t-il, en ampères, arrondi au centième ?",
+      "answerKey": {
+        "value": 2.75,
+        "tolerance": 0.02,
+        "unit": "A"
+      },
+      "explanation": "Au nominal, I = 2,5 A, E' = 22,5 V et K = 0,015 V par tr/min. À 1490 tr/min, E' = 22,35 V, donc I = (24 − 22,35) / 0,6 = 2,75 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Machine à pain : le moteur, à aimant permanent et sous tension constante, fonctionne pour le pain à n = 1495 tr/min avec Tu = 0,25 N·m, et pour le cake à n = 1490 tr/min avec Tu = 0,30 N·m. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cake oppose au moteur un couple résistant plus grand"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur absorbe plus de courant pour le cake"
+        },
+        {
+          "id": "c",
+          "text": "La puissance utile est plus grande pour le cake"
+        },
+        {
+          "id": "d",
+          "text": "La f.c.é.m est plus grande pour le cake"
+        },
+        {
+          "id": "e",
+          "text": "La puissance utile est la même pour les deux produits"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Au point de fonctionnement Tu = Tr, donc le cake demande plus de couple, ce qui exige plus de courant. La vitesse plus faible donne une f.c.é.m plus faible. La puissance Tu × Ω vaut environ 46,8 W pour le cake contre 39,1 W pour le pain.",
+      "difficulty": 3
+    }
+  ]
+}

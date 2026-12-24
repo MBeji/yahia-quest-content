@@ -1,0 +1,135 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : diagnostiquer et dimensionner",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "190-197, 201-202",
+    "items": [
+      "Activité 7 (dépannage)",
+      "Activité 8 (étoile-triangle)",
+      "Activité 9 (choix des composants)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Sur un démarrage direct à un sens, le moteur tourne tant qu'on tient S2 enfoncé et s'arrête dès qu'on le relâche. Quelle panne explique ce comportement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le contact 13-14 en parallèle avec S2 ne ferme pas"
+        },
+        {
+          "id": "b",
+          "text": "Le contact 95-96 du relais thermique reste ouvert"
+        },
+        {
+          "id": "c",
+          "text": "Le bouton d'arrêt S1 reste bloqué en position ouverte"
+        },
+        {
+          "id": "d",
+          "text": "Une cartouche fusible du circuit de puissance a fondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La bobine reçoit du courant par S2 seulement : l'auto-maintien manque. Un 95-96 ou un S1 ouvert empêcherait tout démarrage.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un montage à deux sens, les contacts de verrouillage électrique et le verrouillage mécanique sont supprimés. Qu'arrive-t-il si KM1 et KM2 collent ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le moteur s'arrête, les deux sens s'annulant sans dommage"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur tourne deux fois plus vite, dans le sens 1"
+        },
+        {
+          "id": "c",
+          "text": "Deux phases du réseau sont mises en court-circuit"
+        },
+        {
+          "id": "d",
+          "text": "Le relais thermique empêche KM2 de coller"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "KM2 croise deux phases : fermé en même temps que KM1, il relie directement ces deux phases.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur 400 V / 690 V a un courant nominal de 15,2 A en triangle et Id/In = 7 en démarrage direct (valeurs d'illustration). Calculer le courant de ligne au démarrage en étoile-triangle, en ampères, arrondi au dixième.",
+      "answerKey": {
+        "value": 35.5,
+        "tolerance": 0.1,
+        "unit": "A"
+      },
+      "explanation": "Direct : Id = 7 × 15,2 = 106,4 A. En étoile : 106,4 / 3 ≈ 35,5 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au lancement, une machine oppose un couple résistant de 18 N·m à un moteur démarré en étoile-triangle. Quelle valeur le couple de démarrage direct en triangle doit-il dépasser pour que le moteur puisse se lancer, en N·m ?",
+      "answerKey": {
+        "value": 54,
+        "unit": "N·m"
+      },
+      "explanation": "Il faut Td direct / 3 > 18, soit Td direct > 54 N·m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur a In = 8,8 A et une commande en 24 V. Relais : zones 5,5-8 A ou 7-10 A ; bobines de contacteur 24 V ou 230 V (catalogue d'illustration). Quel couple convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zone 5,5-8 A et bobine 24 V"
+        },
+        {
+          "id": "b",
+          "text": "Zone 7-10 A et bobine 230 V"
+        },
+        {
+          "id": "c",
+          "text": "Zone 5,5-8 A et bobine 230 V"
+        },
+        {
+          "id": "d",
+          "text": "Zone 7-10 A et bobine 24 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La zone doit contenir 8,8 A et la bobine doit être à la tension de la commande.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un démarrage étoile-triangle, le contact temporisé 67-68 de KM1 reste toujours ouvert. Comment se comporte l'installation après l'appui sur « marche » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le moteur démarre en étoile et y reste indéfiniment, sans bascule"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur démarre en étoile, puis reste sans couplage et ralentit"
+        },
+        {
+          "id": "c",
+          "text": "Le moteur démarre directement en couplage triangle"
+        },
+        {
+          "id": "d",
+          "text": "Le contacteur de ligne KM1 retombe aussitôt"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "KM3 colle puis retombe au bout de la durée (55-56 s'ouvre), mais la branche de KM2 passe par 67-68, resté ouvert : ni étoile ni triangle, le moteur n'entraîne plus la charge.",
+      "difficulty": 3
+    }
+  ]
+}
