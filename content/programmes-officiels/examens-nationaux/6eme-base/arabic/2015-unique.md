@@ -14,12 +14,12 @@ lecture: vision
 
 > الجمهوريّة التّونسيّة — وزارة التّربية · مناظرة الدّخول إلى المدارس الإعداديّة النموذجيّة · دورة 2015 · الاختبار : العربيّة · الحصّة : من س 8 إلى س 9 (de 8 h à 9 h) — cet en-tête figure en page 2.
 >
-> 4 pages (« 4 / 1 » à « 4 / 4 ») ; la page 1 porte le cadre d'identification, la case « 20 » et le texte ; les pages 3 et 4 portent le bandeau « لا يكتب شيء هنا ». Trois parties : 6 + 6 + 8 = 20 points. Aucun barème par question ; une case de notation en marge par réponse, cinq cases sans légende pour la production écrite. Les mots soulignés sont notés entre __ __.
+> 4 pages (« 4 / 1 » à « 4 / 4 ») ; la page 1 porte le cadre d'identification, la case « 20 » et le texte ; les pages 3 et 4 portent le bandeau « لا يكتب شيء هناء » [sic]. Trois parties : 6 + 6 + 8 = 20 points. Aucun barème par question ; une case de notation en marge par réponse, cinq cases sans légende pour la production écrite. Les mots soulignés sont notés entre __ __.
 
 ## النَّصّ (page 1 — sans titre imprimé)
 
 - Référence imprimée : « مولود فرعون — نجل الفقير، تعريب محمّد عجينة — سراس للنشر، فيفيري 2007، سلسلة المكتبة المفتوحة — ص ص 51 – 56 (بتصرّف) » ; trois paragraphes, 16 lignes, récit à la première personne (traduction arabe).
-- Résumé : le narrateur se souvient de son entrée à l'école, où il allait sans réfléchir, surtout attiré par le jeu avec ses camarades. Un soir, après une journée passée dehors, il rentre en essayant de jouer un air sur une flûte. Son père, revenu du champ, l'attend à la porte ; sa mère l'avait cherché et s'était sans doute plainte de son absence. Le père ironise sur la flûte et le temps perdu, puis lui dit que son maître se plaint de lui et que sa paresse explique son redoublement. L'enfant est surpris et peiné ; il comprend que son père et son maître partagent la même tristesse de le voir parmi les derniers. Cet épisode décide de son avenir scolaire : il prend désormais ses études au sérieux.
+- Résumé : le narrateur se souvient de son entrée à l'école, où il allait sans réfléchir, surtout attiré par le jeu avec ses camarades. Un soir, après une journée passée hors de l'école avec des camarades, il rentre en essayant de jouer un air sur une flûte. Son père, tout juste revenu du champ, défait ses lacets sur le seuil de la porte ; sa mère l'avait cherché et s'était sans doute plainte de son absence. Le père ironise sur la flûte et le temps perdu, puis lui dit que son maître se plaint de lui et que sa paresse explique son redoublement. L'enfant est surpris et peiné ; il comprend que son père et son maître partagent la même tristesse de le voir parmi les derniers. Cet épisode décide de son avenir scolaire : il prend désormais ses études au sérieux.
 - Citation utile à une question : « بَاغَتَنِي هَذَا الإِعْلاَنُ مُبَاغَتَةً ».
 - Texte intégral : non recopié ici, comme dans les fichiers de français et d'anglais (extrait d'un auteur sous droits) ; document officiel, sha256 en tête.
 

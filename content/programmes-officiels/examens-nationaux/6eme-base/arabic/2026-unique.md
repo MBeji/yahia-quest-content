@@ -19,7 +19,7 @@ lecture: vision
 ## اَلنَّصُّ (page 1 — sans titre imprimé, et aucune question n'en demande un)
 
 - Référence imprimée : « محمد بن إبراهيم — فُسَيْفُسَاءُ جَنُوبِيَّةٌ ص-ص 189-190-191(بتصرّف) — دار البراق للنشر والتّوزيع الطبعة الأولى سنة 2022 » ; six paragraphes, récit à la troisième personne.
-- Résumé : pour récompenser Amer, bon élève, ses parents lui offrent un téléphone. Il ne quitte plus sa chambre, s'y fait des amis virtuels et vit dans des mondes de remplacement ; tantôt la chambre est silencieuse, tantôt on entend ses conversations et ses rires. Ses parents, heureux de l'application de leurs trois filles, souffrent de le voir délaisser ses études, et ses résultats s'en ressentent ; mais chacun cache son inquiétude à l'autre. Un jour, le père en parle à la mère, qui avoue à son tour sa peine. Après réflexion en famille, le père réunit Amer pour trouver une solution : le téléphone n'est qu'un outil, utile aux études s'il est bien employé. Le conseil touche Amer.
+- Résumé : pour récompenser Amer, bon élève, ses parents lui offrent un téléphone. Il ne quitte plus sa chambre, s'y fait des amis virtuels et vit dans des mondes de remplacement ; tantôt la chambre est silencieuse, tantôt on entend ses conversations et ses rires. Ses parents, heureux de l'application de leurs trois filles, souffrent de le voir délaisser ses études, et ses résultats s'en ressentent ; mais chacun cache son inquiétude à l'autre. Un jour, le père en parle à la mère, qui avoue à son tour sa peine. Après réflexion en famille, le père tient avec Amer une réunion d'urgence pour trouver une solution pratique : le téléphone n'est qu'un outil, utile aux études s'il est bien employé. Le conseil touche Amer.
 - Passages nécessaires aux questions (soulignés du sujet) : « يُكَافِئَانِهِ بِإِهْدَائِهِ هَاتِفًا ذَكِيًّا __تَشْجِيعًا لَهُ عَلَى ٱلدِّرَاسَةِ__ » ; « أَطْرَقَ ٱلْوَالِدُ __إِطْرَاقَةَ ٱلْمَهْمُومِ__ وَأَطَالَ ٱلسُّكُوتَ » ; « يَا بُنَيَّ، لَا تَبْقَ __حَبِيسًا لِهَاتِفِكَ__ ».
 - Dans le texte, « صَدَاقَات ٱفْتِرَاضِيَّة » et « ٱلْحُزْن » sont imprimés sans voyelle finale : c'est l'objet de la question 1-أ de la deuxième partie.
 - Texte intégral : non recopié ici, comme dans les fichiers de français et d'anglais (extrait d'un auteur sous droits) ; document officiel, sha256 en tête.
@@ -68,7 +68,7 @@ lecture: vision
 
 ب- حَدِّدْ وَظَائِفَ ٱلْكَلِمَاتِ ٱلْمُسَطَّرَةِ فِي ٱلنَّصِّ. (1.5 ن)
 
-- __تَشْجِيعًا لَهُ عَلَى ٱلدِّرَاسَةِ__: ........ [hors programme en vigueur : المفعول لأجله, programme de 5ᵉ]
+- __تَشْجِيعًا لَهُ عَلَى ٱلدِّرَاسَةِ__: ........ [hors programme en vigueur : المفعول لأجله, nommé en 6ᵉ (`101611` texte 48) mais sans leçon ; enseigné en 5ᵉ]
 - __إِطْرَاقَةَ ٱلْمَهْمُومِ__: ........
 - __حَبِيسًا لِهَاتِفِكَ__: ........ [hors programme en vigueur si la réponse attendue est الحال, programme de 5ᵉ ; statut douteux, le sujet ne le dit pas]
 

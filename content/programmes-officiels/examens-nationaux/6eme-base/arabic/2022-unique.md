@@ -104,7 +104,7 @@ lecture: vision
 
 أَنْتِجْ نَصًّا مُغْنًى بِٱلْوَصْفِ وَٱلْحِوَارِ تَرْوِي فِيهِ ٱلْحَادِثَةَ مُبَيِّنًا مَا آلَ إِلَيْهِ ٱلْأَمْرُ.
 
-[environ 18 lignes de pointillés]
+[17 lignes de pointillés]
 
 > Note : coquille du sujet, « تَمَّكَنْتُمْ » est imprimé pour « تَمَكَّنْتُمْ ».
 
