@@ -13,7 +13,7 @@ Quels organes relient l'étirement à la contraction ?
 **Réflexe myotatique** — contraction involontaire d'un muscle en réponse à son propre étirement. Le réflexe **rotulien** et le réflexe **achilléen** en sont deux exemples ; ces réflexes participent au maintien de la posture.
 :::
 
-Cinq éléments forment l'arc réflexe : le **fuseau neuromusculaire** (récepteur), la **fibre sensitive Ia** (conducteur afférent), la **moelle épinière** (centre), le **motoneurone** (conducteur efférent) et le muscle (effecteur). Le fuseau contient des **fibres intrafusales** dont la partie médiane, non contractile, est entourée par la terminaison de la fibre Ia.
+Cinq éléments forment l'arc réflexe : le **fuseau neuromusculaire** (récepteur), la **fibre sensitive Ia** (conducteur afférent), la **moelle épinière** (centre), le **motoneurone** (conducteur efférent) et le muscle (effecteur). Le fuseau contient des **fibres intrafusales** dont la partie médiane, non contractile, est entourée par la terminaison de la fibre Ia. Leurs extrémités, elles, sont contractiles. Les fibres musculaires ordinaires, autour du fuseau, sont dites **extrafusales**.
 
 ::: figure L'arc du réflexe myotatique : le message entre par la racine postérieure et sort par la racine antérieure
 <svg viewBox="0 0 360 232">
@@ -23,20 +23,20 @@ Cinq éléments forment l'arc réflexe : le **fuseau neuromusculaire** (récepte
 <text x="56" y="50" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">moelle épinière</text>
 <line x1="56" y1="54" x2="70" y2="68" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <path d="M290 120 C270 70 236 52 200 62" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M200 62 C170 70 140 72 112 92 L98 140" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 62 C170 70 140 72 112 92 L101 120 L109 140" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <ellipse cx="200" cy="62" rx="16" ry="12" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="200" cy="62" r="4" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.2"/>
 <line x1="245" y1="61" x2="232" y2="57" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><polygon points="232,57 238.9,55.9 237.1,61.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
 <text x="206" y="40" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ganglion spinal</text>
 <text x="140" y="40" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">racine</text>
 <text x="140" y="52" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">postérieure</text>
-<circle cx="98" cy="148" r="7" fill="#fecaca" stroke="#0f172a" stroke-width="1.2"/>
-<line x1="98" y1="140" x2="98" y2="143" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M104 150 C140 178 180 178 214 164 C250 152 280 150 296 138" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112" cy="148" r="7" fill="#fecaca" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="109" y1="139" x2="110" y2="142" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M118 151 C146 176 182 177 214 164 C250 152 280 150 296 138" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="230" y1="160" x2="248" y2="154" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/><polygon points="248,154 243.0,158.9 241.1,153.1" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
 <text x="160" y="194" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">racine antérieure</text>
 <text x="16" y="222" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">motoneurone (corps cellulaire)</text>
-<line x1="98" y1="155" x2="98" y2="212" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<line x1="112" y1="155" x2="112" y2="212" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <ellipse cx="322" cy="128" rx="30" ry="66" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
 <ellipse cx="308" cy="122" rx="8" ry="20" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <path d="M302 110 q12 3 0 7 q-12 4 0 8 q12 3 0 7" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -50,7 +50,7 @@ Cinq éléments forment l'arc réflexe : le **fuseau neuromusculaire** (récepte
 </svg>
 :::
 
-Sur le schéma, le corps cellulaire du neurone sensitif est dans le **ganglion spinal** et celui du motoneurone dans la moelle. La dégénérescence d'un fuseau fait disparaître le réflexe.
+Sur le schéma, le corps cellulaire du neurone sensitif est dans le **ganglion spinal** et celui du motoneurone dans la moelle. La dégénérescence des fuseaux d'un muscle fait disparaître son réflexe myotatique.
 
 ::: exemple Exploiter les expériences de Magendie
 
@@ -63,7 +63,7 @@ Sur le schéma, le corps cellulaire du neurone sensitif est dans le **ganglion s
 1. Analyser : chaque racine supprime une seule fonction, le nerf supprime les deux, car il réunit les deux racines.
 2. Interpréter : la racine postérieure conduit les messages sensitifs, l'antérieure les messages moteurs.
 3. Ajouter la dégénérescence : après une section, le bout de fibre séparé de son corps cellulaire dégénère. Il indique donc où se trouve ce corps cellulaire.
-4. Conclure : après section de la racine antérieure, le bout séparé de la moelle dégénère, donc les corps cellulaires moteurs sont dans la moelle.
+4. Conclure : après section de la racine antérieure, le bout séparé de la moelle dégénère, donc les corps cellulaires moteurs sont dans la moelle. Après deux sections de la racine postérieure, de part et d'autre du ganglion, les fibres dégénèrent des deux côtés du ganglion isolé : les corps cellulaires sensitifs sont dans le ganglion.
 
 :::
 
@@ -76,7 +76,7 @@ Chez un patient, la section accidentelle du nerf sciatique abolit le réflexe ac
 
 ---
 
-Un nerf contient des fibres sensitives et des fibres motrices. Coupé, il ne conduit plus le message des fuseaux vers la moelle ni le message moteur vers le muscle : l'arc réflexe est rompu.
+Le nerf sciatique est mixte : il contient des fibres sensitives et des fibres motrices. Coupé, il ne conduit plus le message des fuseaux vers la moelle ni le message moteur vers le muscle : l'arc réflexe est rompu.
 :::
 
 ::: retenir
@@ -129,7 +129,7 @@ Les flèches des canaux suivent le **gradient** (du milieu le plus concentré ve
 ::: exemple Expliquer le maintien des concentrations
 
 1. Comparer : Na⁺ est 10 fois plus concentré dehors (150 / 15), K⁺ 30 fois plus concentré dedans (150 / 5).
-2. Diffusion : par les **canaux de fuite**, toujours ouverts, Na⁺ entre et K⁺ sort. Seule, elle finirait par égaliser les concentrations.
+2. Diffusion : par les **canaux de fuite**, toujours ouverts, Na⁺ entre et K⁺ sort. Seule, elle finirait par égaliser les concentrations. Au repos, la membrane laisse sortir K⁺ bien plus facilement qu'elle ne laisse entrer Na⁺ : l'intérieur devient négatif.
 3. Constat : les concentrations restent inégales, donc un second mécanisme agit contre la diffusion.
 4. Pompe : la **pompe Na⁺/K⁺**, une enzyme, expulse 3 Na⁺ et fait entrer 2 K⁺ en hydrolysant de l'ATP. C'est un transport **actif**.
 5. Contrôle : un liquide intracellulaire remplacé par une solution identique au LEC supprime le potentiel de repos, ce qui confirme le rôle de la répartition des ions.
@@ -202,6 +202,8 @@ Pourquoi ce changement brutal ?
 </svg>
 :::
 
+L'**artéfact de stimulation** est le petit trait qui marque l'instant du choc électrique.
+
 La courbe part du repos (−70 mV), dépasse le seuil, monte à +30 mV (**dépolarisation**), redescend (**repolarisation**), puis descend un peu sous le repos (**hyperpolarisation**). L'amplitude est de 100 mV ; la dépolarisation et la repolarisation durent environ 1 ms.
 
 | Phase | Canaux voltage-dépendants | Flux d'ions dominant |
@@ -210,7 +212,7 @@ La courbe part du repos (−70 mV), dépasse le seuil, monte à +30 mV (**dépol
 | repolarisation | canaux Na⁺ fermés, canaux K⁺ ouverts (avec un léger retard) | K⁺ sort |
 | hyperpolarisation | canaux K⁺ encore ouverts | K⁺ continue de sortir |
 
-Les **canaux voltage-dépendants** sont fermés au repos. Leur ouverture dépend du potentiel de la membrane. Puis les canaux K⁺ se referment et le potentiel revient à −70 mV ; la pompe entretient les concentrations.
+Les **canaux voltage-dépendants** sont fermés au repos. Leur ouverture dépend du potentiel de la membrane. Puis les canaux K⁺ se referment et le potentiel revient à −70 mV ; la pompe entretient les concentrations. Le manuel résume ce retour par l'action de la pompe : dans une copie, cite les deux, la fermeture des canaux K⁺ puis la pompe qui rétablit les concentrations.
 
 ::: exemple Expliquer le tout ou rien et l'origine ionique
 
@@ -263,7 +265,7 @@ Comment la fibre informe-t-elle la moelle de l'intensité de l'étirement ?
 <text x="78" y="192" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">étirement : 200 ms</text>
 <text x="241" y="14" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">masse de 20 g</text>
 <text x="241" y="30" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">potentiel de récepteur</text>
-<polyline points="174,80 188,80 194,36 294,36 300,80 312,80" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="174,80 188,80 194,40 294,40 300,80 312,80" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="174" y1="86" x2="312" y2="86" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="241" y="108" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">fibre afférente</text>
 <polyline points="174,160 196,160 198,118 200,164 202,160 216,160 218,118 220,164 222,160 236,160 238,118 240,164 242,160 256,160 258,118 260,164 262,160 276,160 278,118 280,164 282,160 312,160" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -353,12 +355,13 @@ La zone qui vient d'être excitée est en période réfractaire : le PA ne revie
 </svg>
 :::
 
-La myéline est un isolant et les canaux voltage-dépendants sont aux **nœuds de Ranvier** : le courant local saute d'un nœud au suivant, ce qui est plus rapide.
+La myéline est un isolant et les canaux voltage-dépendants sont aux **nœuds (ou étranglements) de Ranvier** : le courant local saute d'un nœud au suivant, ce qui est plus rapide.
 
 | Fibre | Diamètre (µm) | Vitesse (m/s) |
 | --- | --- | --- |
 | myélinisée, fuseau neuromusculaire | 13 | 75 |
 | myélinisée, mécanorécepteur cutané | 9 | 55 |
+| myélinisée, récepteur profond à la pression | 3 | 11 |
 | amyélinisée, récepteur de la douleur | 0,5 | 1 |
 | amyélinisée, fibre géante de calmar | 700 | 25 |
 
@@ -376,7 +379,7 @@ La myéline est un isolant et les canaux voltage-dépendants sont aux **nœuds d
 :::
 
 ::: propriete
-À type de fibre égal, la vitesse augmente avec le diamètre. La myéline l'augmente bien davantage : une fibre myélinisée de 13 µm conduit 3 fois plus vite qu'une fibre géante amyélinisée de 700 µm.
+À type de fibre égal, la vitesse augmente avec le diamètre. La myéline l'augmente bien davantage : une fibre myélinisée de 13 µm conduit 3 fois plus vite qu'une fibre géante amyélinisée de 700 µm. Une petite fibre myélinisée de 3 µm (11 m/s) reste cependant plus lente que cette fibre géante.
 :::
 
 ::: verifie À toi : lire le tableau
@@ -420,8 +423,9 @@ Comment un message électrique franchit-il cette fente ?
 <circle cx="186" cy="112" r="12" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/>
 <circle cx="182" cy="110" r="2" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
 <circle cx="190" cy="115" r="2" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
-<circle cx="136" cy="142" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/>
-<rect x="120" y="143" width="32" height="10" fill="#dbeafe" stroke="none"/>
+<path d="M125 142 A11 11 0 1 1 147 142" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="127" y1="142" x2="145" y2="142" stroke="#ffffff" stroke-width="4"/>
+<circle cx="132" cy="136" r="2" fill="#b45309"/><circle cx="140" cy="138" r="2" fill="#b45309"/>
 <circle cx="132" cy="158" r="2.5" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
 <circle cx="142" cy="164" r="2.5" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
 <circle cx="150" cy="156" r="2.5" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
@@ -430,21 +434,21 @@ Comment un message électrique franchit-il cette fente ?
 <path d="M120 172 L120 184 L136 184 L136 172" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M158 172 L158 184 L174 184 L174 172" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M196 172 L196 184 L212 184 L212 172" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="246" y="90" width="22" height="18" rx="4" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="264" y="90" width="22" height="18" rx="4" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.5"/>
 <line x1="300" y1="99" x2="258" y2="99" stroke="#0f6e56" stroke-width="2" stroke-linecap="round"/><polygon points="258,99 264.3,96.0 264.3,102.0" fill="#0f6e56" stroke="#0f6e56" stroke-width="1"/>
 <text x="316" y="103" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">Ca²⁺</text>
 <circle cx="88" cy="32" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="88" y="36" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">1</text>
 <line x1="98" y1="35" x2="116" y2="42" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><polygon points="116,42 109.0,42.6 111.2,36.9" fill="#0f172a" stroke="#0f172a" stroke-width="1"/>
 <circle cx="316" cy="82" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="316" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">2</text>
 <circle cx="110" cy="150" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="110" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">3</text>
-<circle cx="228" cy="168" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="228" y="172" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">4</text>
+<circle cx="228" cy="162" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="228" y="166" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">4</text>
 <circle cx="100" cy="197" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><text x="100" y="201" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">5</text>
 <text x="52" y="168" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">fente synaptique</text>
 <line x1="102" y1="165" x2="116" y2="165" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="46" y="66" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">vésicules</text>
 <line x1="74" y1="68" x2="118" y2="76" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="318" y="174" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">récepteurs</text>
-<line x1="286" y1="172" x2="214" y2="180" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<line x1="288" y1="174" x2="213" y2="182" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 </svg>
 :::
 
@@ -575,10 +579,10 @@ Comment un même étirement peut-il commander deux effets opposés ?
 <circle cx="118" cy="142" r="9" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.2"/>
 <text x="128" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">+</text>
 <path d="M110 146 L78 164" fill="none" stroke="#0f6e56" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="92" y="151" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">−</text>
+<text x="58" y="158" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">−</text>
 <circle cx="66" cy="170" r="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.2"/>
-<path d="M74 126 C130 190 190 116 262 98" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="214" y1="121" x2="232" y2="111" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/><polygon points="232,111 228.0,116.7 225.0,111.4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<path d="M72 132 C82 180 150 174 188 142 C212 122 236 106 262 98" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="214" y1="122" x2="232" y2="111" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/><polygon points="232,111 228.0,116.7 225.0,111.4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
 <path d="M76 174 C130 198 200 182 262 164" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="215" y1="174" x2="227" y2="190" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
 <line x1="227" y1="174" x2="215" y2="190" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
@@ -591,8 +595,8 @@ Comment un même étirement peut-il commander deux effets opposés ?
 <text x="188" y="40" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">neurone sensitif (Ia)</text>
 <text x="34" y="124" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">M1</text>
 <text x="34" y="192" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">M2</text>
-<text x="150" y="108" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">interneurone</text>
-<line x1="160" y1="112" x2="124" y2="136" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<text x="160" y="100" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">interneurone</text>
+<line x1="172" y1="104" x2="126" y2="138" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="172" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">M1, M2 : motoneurones ; + excitation ; − inhibition</text>
 </svg>
 :::
@@ -607,7 +611,7 @@ La flèche barrée signale qu'aucun message moteur ne part vers le fléchisseur.
 | motoneurone de l'extenseur | PPSE | 0,8 |
 | motoneurone du fléchisseur | PPSI | 1,3 |
 
-1. Extenseur : 0,8 − 0,3 = 0,5 ms, soit un délai synaptique : **une** synapse (voie **monosynaptique**).
+1. Extenseur : 0,8 − 0,3 = 0,5 ms, soit un délai synaptique (temps de conduction dans la moelle négligé) : **une** synapse (voie **monosynaptique**).
 2. Fléchisseur : 1,3 − 0,3 = 1,0 ms, soit deux délais : **deux** synapses, donc un interneurone.
 3. Le PPSI montre que la seconde synapse est inhibitrice. La fibre motrice du fléchisseur reste au potentiel de repos.
 4. Conclure : le réflexe myotatique est monosynaptique ; l'inhibition de l'antagoniste passe par deux synapses (circuit polysynaptique).

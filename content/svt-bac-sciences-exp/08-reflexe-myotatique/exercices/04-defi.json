@@ -7,30 +7,29 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Sur la même fibre, on enregistre à trois distances croissantes (données d'illustration) : stimulation 1 : −66, −68, −70 mV ; stimulation 2 : +30, +30, +30 mV. Comment expliquer la différence ?",
+      "prompt": "On suspend des masses à un muscle et on enregistre son fuseau et la fibre Ia (données d'illustration). Que montre le tableau ?<svg viewBox=\"0 0 320 130\"><title>Potentiel de récepteur et nombre de PA pour quatre masses</title><line x1=\"10\" y1=\"5\" x2=\"310\" y2=\"5\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"29\" x2=\"310\" y2=\"29\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"53\" x2=\"310\" y2=\"53\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"77\" x2=\"310\" y2=\"77\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"101\" x2=\"310\" y2=\"101\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"125\" x2=\"310\" y2=\"125\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"10\" y1=\"5\" x2=\"10\" y2=\"125\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"70\" y1=\"5\" x2=\"70\" y2=\"125\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"215\" y1=\"5\" x2=\"215\" y2=\"125\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"310\" y1=\"5\" x2=\"310\" y2=\"125\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"40\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">masse</text><text x=\"142\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">potentiel de récepteur</text><text x=\"262\" y=\"21\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">PA en 200 ms</text><text x=\"40\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">1 g</text><text x=\"142\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">4 mV</text><text x=\"262\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"40\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">3 g</text><text x=\"142\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">9 mV</text><text x=\"262\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"40\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">5 g</text><text x=\"142\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">14 mV</text><text x=\"262\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"40\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">10 g</text><text x=\"142\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">22 mV</text><text x=\"262\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">4</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "La 2 est plus forte : son onde s'amortit beaucoup moins vite en avançant",
+          "text": "Seuil entre 9 et 14 mV ; au-delà, l'amplitude des PA augmente",
           "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
         },
         {
           "id": "b",
-          "text": "La 2 a atteint le seuil : le PA est régénéré de proche en proche"
+          "text": "Seuil entre 9 et 14 mV ; au-delà, la fréquence des PA augmente"
         },
         {
           "id": "c",
-          "text": "La 1 a donné un PA qui s'est affaibli en avançant",
-          "misconceptionTag": "bio.neurone.reponse-graduee-prise-pour-pa"
+          "text": "Seuil entre 14 et 22 mV ; au-delà, la fréquence des PA augmente"
         },
         {
           "id": "d",
-          "text": "La 1 a atteint le seuil, mais la fibre était trop longue",
-          "misconceptionTag": "bio.neurone.reponse-graduee-prise-pour-pa"
+          "text": "Seuil entre 14 et 22 mV ; au-delà, l'amplitude des PA augmente",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
         }
       ],
       "correctOption": "b",
-      "explanation": "La stimulation 1 donne une réponse locale qui s'éteint. La stimulation 2 atteint le seuil : chaque zone excitée déclenche la suivante, d'où le même +30 mV partout.",
+      "explanation": "À 9 mV, aucun PA ; à 14 mV, des PA apparaissent : le seuil est entre ces deux valeurs. Ensuite, on passe de 2 à 4 PA en 200 ms, soit de 10 à 20 PA/s : la fréquence augmente, l'amplitude d'un PA restant fixe.",
       "difficulty": 2
     },
     {
@@ -113,7 +112,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On stimule la fibre Ia à 90 mm de son entrée dans la moelle (60 m/s). Un PPSI apparaît sur un motoneurone 2,5 ms après la stimulation. Combien de synapses (0,5 ms chacune, conduction médullaire négligée) ?",
+      "prompt": "On stimule la fibre Ia à 90 mm de son entrée dans la moelle (60 m/s). Un motoneurone répond 2,5 ms après la stimulation. Combien de synapses le message a-t-il franchies (0,5 ms chacune ; naissance du PA et conduction médullaire négligées ; données d'illustration) ?",
       "options": [
         {
           "id": "a",
@@ -138,27 +137,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un élève décrit la naissance du message au fuseau. Laquelle de ces affirmations est FAUSSE ?",
+      "prompt": "On bloque les canaux Na⁺ voltage-dépendants d'une fibre Ia, puis on étire fortement son fuseau. Qu'enregistre-t-on à l'extrémité de la fibre, au site de transduction (A), et plus loin sur la fibre (B) ?",
       "options": [
         {
           "id": "a",
-          "text": "L'étirement crée un potentiel de récepteur gradué"
+          "text": "A : aucun potentiel ; B : aucun PA"
         },
         {
           "id": "b",
-          "text": "Des PA naissent au site générateur si le seuil est atteint"
+          "text": "A : aucun potentiel ; B : des PA normaux"
         },
         {
           "id": "c",
-          "text": "La fibre Ia conduit les PA jusqu'à la moelle"
+          "text": "A : un potentiel de récepteur ; B : des PA plus petits",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
         },
         {
           "id": "d",
-          "text": "Un étirement plus fort donne des PA plus amples"
+          "text": "A : un potentiel de récepteur ; B : aucun PA"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'intensité de l'étirement est codée par la fréquence des PA, dont l'amplitude reste constante : affirmer que les PA grandissent est faux. Les trois autres étapes sont exactes.",
+      "explanation": "L'étirement crée toujours un potentiel de récepteur au site de transduction. Mais les PA naissent au site générateur grâce aux canaux Na⁺ voltage-dépendants : bloqués, ils ne laissent naître aucun PA, même si le seuil est atteint. Le PA ne devient pas plus petit : il a lieu ou non.",
       "difficulty": 3
     }
   ]
