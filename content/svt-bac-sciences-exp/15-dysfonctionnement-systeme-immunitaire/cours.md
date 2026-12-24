@@ -21,6 +21,8 @@ Pourquoi un même grain de pollen ne fait-il pas le même effet ?
 | Urticaire, œdème de Quincke | plaques sur la peau ; gonflement de la face et du pharynx, avec risque d'asphyxie |
 | Choc anaphylactique | frissons, chute de la pression artérielle ; il peut être mortel |
 
+L'eczéma de contact est aussi une allergie, mais son mécanisme ne passe pas par les IgE.
+
 La réaction n'apparaît pas à la première rencontre : l'organisme est d'abord **sensibilisé**, puis réagit aux contacts suivants.
 
 ::: exemple Exploiter l'expérience de Richet et Portier (1902)
@@ -61,7 +63,7 @@ Que s'est-il préparé entre les deux ?
 <title>Deux étapes : production d'anticorps de classe E, puis rencontre suivante avec le mastocyte</title>
 <text x="8" y="14" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a">1er contact : sensibilisation</text>
 <circle cx="20" cy="60" r="7" fill="#dc2626" stroke="#0f172a" stroke-width="1"/>
-<text x="24" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">allergène</text>
+<text x="28" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">allergène</text>
 <line x1="32" y1="60" x2="56" y2="60" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M49.9 56.6 L56 60 L49.9 63.4" fill="none" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="78" cy="60" r="19" fill="#e0e7ff" stroke="#0f172a" stroke-width="1"/>
 <circle cx="78" cy="60" r="12" fill="#7c3aed" stroke="#0f172a" stroke-width="1"/>
@@ -88,7 +90,7 @@ Que s'est-il préparé entre les deux ?
 <path d="M92 180 L92 170 L85 160 M92 170 L99 160" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
 <path d="M128 180 L128 170 L121 160 M128 170 L135 160" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
 <circle cx="110" cy="160" r="11" fill="#dc2626" stroke="#0f172a" stroke-width="1"/>
-<text x="62" y="162" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">allergène</text>
+<text x="50" y="162" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">allergène</text>
 <circle cx="88" cy="208" r="5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
 <circle cx="106" cy="220" r="5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
 <circle cx="126" cy="206" r="5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
@@ -105,8 +107,6 @@ Que s'est-il préparé entre les deux ?
 </svg>
 :::
 
-Les **antihistaminiques** s'opposent à l'action de l'histamine et atténuent les troubles, sans supprimer la sensibilisation.
-
 Sur le schéma, les IgE (en bleu) sont fabriquées par le plasmocyte mais portées par le mastocyte, comme des antennes en attente.
 
 ::: exemple Suivre un venin de guêpe, d'une piqûre à l'autre
@@ -115,9 +115,11 @@ Sur le schéma, les IgE (en bleu) sont fabriquées par le plasmocyte mais porté
 2. Ces plasmocytes sécrètent des IgE spécifiques de l'allergène, car chaque clone n'a qu'une spécificité.
 3. Les IgE diffusent et se fixent sur des récepteurs des mastocytes : ceux-ci sont **sensibilisés**, sans aucun trouble encore.
 4. Nouvelle piqûre : l'allergène relie deux IgE voisines ; le mastocyte libère ses granules (**dégranulation**).
-5. L'histamine provoque vasodilatation, sécrétion de mucus et contraction des muscles lisses, en quelques minutes : c'est l'**hypersensibilité immédiate**.
+5. L'histamine provoque vasodilatation, sécrétion de mucus et contraction des muscles lisses des bronches, en quelques minutes : c'est l'**hypersensibilité immédiate**.
 
 :::
+
+Les **antihistaminiques** s'opposent à l'action de l'histamine et atténuent les troubles, sans supprimer la sensibilisation.
 
 ::: piege
 **Erreur : attribuer les IgE au mastocyte.** Il en porte beaucoup, on croit donc qu'il les fabrique. Ce sont les plasmocytes, issus des LB, qui les sécrètent ; le mastocyte les capte, puis libère l'histamine.
@@ -137,7 +139,7 @@ Les IgE sont déjà fixées et l'histamine déjà stockée dans les granules : i
 
 ## 🦠 Le VIH, un rétrovirus
 
-Le **sida** (syndrome d'immunodéficience acquise) est la principale immunodéficience acquise. Une **immunodéficience** est une défense insuffisante : elle est congénitale (dès la naissance) ou acquise au cours de la vie.
+Le **sida** (syndrome d'immunodéficience acquise) est l'immunodéficience acquise la plus connue. Une **immunodéficience** est une défense insuffisante : elle est congénitale (dès la naissance) ou acquise au cours de la vie.
 Quel agent cause le sida, et comment est-il construit ?
 
 ::: definition
@@ -167,12 +169,12 @@ Quel agent cause le sida, et comment est-il construit ?
 <circle cx="116" cy="92" r="6" fill="#7c3aed" stroke="#0f172a" stroke-width="1"/>
 <line x1="166.5" y1="55.3" x2="204" y2="18" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="208" y="22" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">protéine de l'enveloppe</text>
-<line x1="153" y1="52" x2="204" y2="46" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<line x1="166.6" y1="71.3" x2="204" y2="46" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="208" y="50" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">enveloppe lipidique</text>
 <line x1="148" y1="75" x2="204" y2="74" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="208" y="78" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">capside externe</text>
-<line x1="136" y1="104" x2="204" y2="102" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
-<text x="208" y="106" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">capside interne</text>
+<line x1="136" y1="108" x2="204" y2="114" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<text x="208" y="118" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">capside interne</text>
 <line x1="120" y1="122" x2="204" y2="138" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 <text x="208" y="142" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">ARN (2 molécules)</text>
 <line x1="116" y1="92" x2="204" y2="168" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
@@ -184,8 +186,8 @@ L'**enveloppe** est lipidique et porte des protéines ; les **capsides**, en des
 
 ::: exemple Déduire le rôle de la transcriptase inverse
 
-1. Chez la cellule, la transcription fabrique un ARN à partir d'un ADN.
-2. Le VIH n'apporte que de l'ARN ; l'ADN de la cellule, lui, est le seul support auquel il peut s'ajouter.
+1. Dans la cellule, la transcription fabrique un ARN à partir d'un ADN.
+2. Le VIH n'apporte que de l'ARN ; or, pour s'insérer dans un chromosome, son information doit être sous forme d'ADN.
 3. Son enzyme fait donc le trajet **inverse** de la transcription : ARN vers ADN.
 4. Comme tout virus, le VIH ne se multiplie qu'à l'intérieur d'une cellule.
 
@@ -213,16 +215,16 @@ On ne reconnaît pas à son apparence une personne qui porte le VIH.
 Par quelles voies le virus passe-t-il d'une personne à l'autre, et comment les fermer ?
 
 ::: definition
-**Voies de transmission du VIH** : la voie **sexuelle**, la voie **sanguine** et la voie **materno-fœtale** (de la mère à l'enfant).
+**Voies de transmission du VIH** : la voie **sexuelle**, la voie **sanguine** et la voie **mère-enfant** (dite materno-fœtale pendant la grossesse).
 :::
 
 | Voie | Situation à risque | Prévention |
 | --- | --- | --- |
 | sexuelle | rapport non protégé avec une personne porteuse | préservatif |
 | sanguine | seringue ou rasoir partagé ; sang non contrôlé | matériel stérile et personnel ; contrôle du sang au laboratoire |
-| mère-enfant | grossesse, accouchement, allaitement | dépistage et suivi médical de la mère |
+| mère-enfant | grossesse, accouchement, allaitement | dépistage, traitement et suivi médical de la mère |
 
-Le risque dépend de la **situation**, non du groupe auquel appartient la personne : tout le monde peut être concerné. Le VIH ne se transmet pas par une poignée de main, un repas partagé ou la toux. Vivre, étudier et jouer avec une personne porteuse est sans risque de ce point de vue.
+Le risque dépend de la **situation**, non du groupe auquel appartient la personne : tout le monde peut être concerné. Le VIH ne se transmet pas par une poignée de main, un repas partagé ou la toux. Vivre, étudier et jouer avec une personne porteuse ne présente aucun risque de contamination.
 
 ::: exemple Décider si une situation expose au virus
 
@@ -232,7 +234,7 @@ Le risque dépend de la **situation**, non du groupe auquel appartient la person
 
 :::
 
-Il n'existe pas de vaccin contre le VIH. Des traitements (la **trithérapie**) bloquent la multiplication du virus sans l'éliminer.
+Il n'existe pas de vaccin contre le VIH. Des traitements (la **trithérapie**) bloquent la multiplication du virus sans l'éliminer. Moins le virus est abondant dans le sang, plus le risque de le transmettre est faible.
 
 ::: piege
 **Erreur : craindre les gestes ordinaires et négliger les vraies voies.** La maladie est grave, on se méfie donc de tout contact. Cela isole des personnes sans protéger : ce sont les trois voies qu'il faut fermer.
@@ -284,11 +286,11 @@ Comment sait-on qu'une personne porte le VIH ?
 </svg>
 :::
 
-Le schéma est simplifié et le temps n'y est pas à l'échelle : la phase aiguë dure quelques semaines, la phase sans symptômes des années.
+Le schéma est simplifié et le temps n'y est pas à l'échelle : la phase aiguë dure quelques semaines, la phase sans symptômes des années. En réalité, le test d'anticorps reste en général positif au stade sida.
 
 ::: exemple Analyser les trois phases
 
-1. **Phase aiguë** : le virus augmente fortement, puis les anticorps apparaissent après un délai et le virus recule, sans disparaître.
+1. **Phase aiguë** : le virus augmente fortement et les LT4 chutent un moment, puis les anticorps apparaissent après un délai et le virus recule, sans disparaître.
 2. **Phase sans symptômes** : les anticorps restent nombreux, mais les LT4 diminuent lentement.
 3. **Sida déclaré** : les LT4 sont très peu nombreux, les anticorps baissent et le virus augmente.
 4. Déduction : la présence d'anticorps anti-VIH est l'indicateur recherché, une fois le délai passé.
@@ -340,8 +342,8 @@ Pourquoi le virus s'en prend-il à certaines cellules seulement ?
 <text x="244.0" y="126" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">4. intégration : le</text>
 <text x="244.0" y="139" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">provirus</text>
 <rect x="174" y="154" width="140" height="34" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
-<text x="244.0" y="168" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">5. activation</text>
-<text x="244.0" y="181" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">de la cellule</text>
+<text x="244.0" y="168" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">5. la cellule</text>
+<text x="244.0" y="181" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">est activée</text>
 <rect x="174" y="196" width="140" height="34" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
 <text x="244.0" y="210" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">6. transcription des</text>
 <text x="244.0" y="223" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">gènes viraux</text>
@@ -371,7 +373,7 @@ Pourquoi le virus s'en prend-il à certaines cellules seulement ?
 
 1. Le VIH se fixe sur CD4 et fait entrer son ARN : sans ce récepteur, pas d'entrée.
 2. La transcriptase inverse produit de l'ADN, qui s'intègre : le **provirus**, recopié à chaque division de la cellule.
-3. Le provirus peut rester silencieux des années : le porteur n'a alors pas de symptôme.
+3. Dans certaines cellules, le provirus reste silencieux des années, hors d'atteinte des anticorps ; dans d'autres, le virus se multiplie déjà lentement. C'est la phase sans symptômes : les anticorps ne suffisent pas à éliminer le virus.
 4. Quand la cellule est activée, elle transcrit et traduit les gènes viraux avec sa propre machinerie.
 5. Les nouveaux virus bourgeonnent en emportant un morceau de membrane, et infectent d'autres cellules.
 
@@ -414,7 +416,7 @@ Les LT4 amplifient **les deux** réponses (chapitre précédent) : leur destruct
 1. Le VIH se multiplie dans les LT4 et les détruit progressivement.
 2. Sans eux, les LB et les LT8 sont mal activés, faute d'interleukines.
 3. Des microbes habituellement maîtrisés se développent ; certains cancers apparaissent aussi.
-4. Ce sont ces complications qui menacent la vie, non les anticorps anti-VIH.
+4. Ce sont surtout ces complications qui menacent la vie.
 
 :::
 

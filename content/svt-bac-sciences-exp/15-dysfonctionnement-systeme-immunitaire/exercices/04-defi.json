@@ -54,7 +54,7 @@
         },
         {
           "id": "e",
-          "text": "Le premier contact avec un allergène sensibilise l'organisme"
+          "text": "Chez un sujet allergique, un premier contact a sensibilisé l'organisme"
         }
       ],
       "answerKey": {
@@ -64,7 +64,7 @@
           "e"
         ]
       },
-      "explanation": "L'allergie est un excès, préparé par la sensibilisation ; le sida un manque. L'allergie repose sur des IgE bien présentes, et les maladies opportunistes sont des infections ou des cancers, non des allergies.",
+      "explanation": "L'allergie est un excès, préparé par la sensibilisation ; le sida un manque. L'allergie repose sur des IgE bien présentes, et les maladies opportunistes sont des infections qui profitent de défenses affaiblies, non des allergies.",
       "difficulty": 2
     },
     {
@@ -80,7 +80,8 @@
         },
         {
           "id": "c",
-          "text": "Les anticorps anti-VIH sont en réalité de nouveaux antigènes apportés par le virus"
+          "text": "Les anticorps anti-VIH n'apparaissent qu'au stade sida, trop tard",
+          "misconceptionTag": "bio.vih.seropositif-confondu-avec-malade"
         },
         {
           "id": "d",
@@ -93,7 +94,33 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dosages d'illustration. P : virus présent, pas d'anticorps anti-VIH, LT4 normaux. Q : virus présent, anticorps présents, LT4 normaux. R : virus abondant, anticorps rares, LT4 effondrés. Qui peut transmettre le virus sans traitement ?",
+      "prompt": "Au stade sida, la quantité d'anticorps anti-VIH diminue alors que le virus augmente. Quelle cause principale proposer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le VIH détruit les LB en se fixant sur leur CD4",
+          "misconceptionTag": "bio.vih.cellule-cible-confondue"
+        },
+        {
+          "id": "b",
+          "text": "La perte des LT4 prive les LB de l'aide pour proliférer"
+        },
+        {
+          "id": "c",
+          "text": "La perte des LT8 prive les LB de l'aide pour proliférer",
+          "misconceptionTag": "bio.immun.cooperation-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Les mastocytes captent les anticorps anti-VIH du sérum"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les LB ne sont pas la cible du virus. Sans LT4, et donc sans leurs interleukines, la prolifération et la différenciation en plasmocytes deviennent très faibles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dosages d'illustration. P : virus présent, pas d'anticorps anti-VIH, LT4 normaux. Q : virus présent, anticorps présents, LT4 normaux. R : virus abondant, anticorps rares, LT4 effondrés. Aucun n'est traité. Qui peut transmettre le virus ?",
       "options": [
         {
           "id": "a",
@@ -120,32 +147,6 @@
       "difficulty": 3
     },
     {
-      "prompt": "Au stade sida, la quantité d'anticorps anti-VIH diminue alors que le virus augmente. Quelle cause principale proposer ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le VIH détruit les LB en se fixant sur leur CD4",
-          "misconceptionTag": "bio.vih.cellule-cible-confondue"
-        },
-        {
-          "id": "b",
-          "text": "La perte des LT4 prive les LB de l'aide pour proliférer"
-        },
-        {
-          "id": "c",
-          "text": "Les LB produisent leurs anticorps sans recevoir la moindre aide",
-          "misconceptionTag": "bio.immun.cooperation-oubliee"
-        },
-        {
-          "id": "d",
-          "text": "Le virus transforme peu à peu les anticorps en antigènes"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les LB ne sont pas la cible du virus. Sans LT4, et donc sans leurs interleukines, la prolifération et la différenciation en plasmocytes deviennent très faibles.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Une femme enceinte porte le VIH. Un traitement réduit fortement la quantité de virus dans son sang. Quelle prévision est juste ?",
       "options": [
         {
@@ -163,8 +164,8 @@
         },
         {
           "id": "d",
-          "text": "Le risque disparaît sans suivi, car elle n'a pas de symptôme",
-          "misconceptionTag": "bio.vih.porteur-sans-symptome-non-contagieux"
+          "text": "Le risque disparaît, car elle n'a plus d'anticorps anti-VIH",
+          "misconceptionTag": "bio.vih.absence-anticorps-prise-pour-absence-virus"
         }
       ],
       "correctOption": "c",
