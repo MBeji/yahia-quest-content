@@ -1,0 +1,149 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Chaîne de lavage de bacs ⭐⭐⭐ : acquisition et régulation de température",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. Les huit broches RB0 à RB7 commandent deux décodeurs d'afficheurs. Quelle instruction configure correctement le port B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trisb:=$FF;"
+        },
+        {
+          "id": "b",
+          "text": "trisb:=$00;"
+        },
+        {
+          "id": "c",
+          "text": "trisb:=$0F;"
+        },
+        {
+          "id": "d",
+          "text": "trisb:=$F0;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les huit broches envoient des signaux aux décodeurs : ce sont des sorties, donc huit bits de TRISB à 0, soit $00. $FF les mettrait toutes en entrées.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. Port C : LED sur RC0 et RC1, interrupteur d'affichage sur RC2, commande de la résistance sur RC3, RC4 à RC7 non connectées (considérées comme des entrées). Un bit de TRISC à 1 met la broche en entrée. Quelle valeur décimale faut-il écrire dans TRISC ?",
+      "answerKey": {
+        "value": 244
+      },
+      "explanation": "RC0, RC1 et RC3 sont des sorties (0) ; RC2 et RC4 à RC7 des entrées (1) : 1111 0100, soit $F4 = 4 + 16 + 32 + 64 + 128 = 244.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La tension de consigne Uc est appliquée sur RA1 et l'image Ue de la température de l'eau sur RA0. Quel couple d'instructions lit les bonnes grandeurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uc := adc_read(0); Ue := adc_read(1);"
+        },
+        {
+          "id": "b",
+          "text": "Uc := adc_read(2); Ue := adc_read(1);"
+        },
+        {
+          "id": "c",
+          "text": "Uc := adc_read(1); Ue := adc_read(0);"
+        },
+        {
+          "id": "d",
+          "text": "Uc := adc_read(1); Ue := adc_read(2);"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "adc_read reçoit le numéro du canal : RA1 est AN1 et RA0 est AN0. Uc lit donc le canal 1 et Ue le canal 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La consigne Tc est réglable de 20 à 80 °C : elle vaut 20 °C quand le mot Uc vaut 0 et 80 °C quand Uc vaut 1023, et suit la loi Tc = a × N + b. Quelle instruction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tc := (Uc * 80) / 1023 + 20;"
+        },
+        {
+          "id": "b",
+          "text": "Tc := (Uc * 60) / 1023;"
+        },
+        {
+          "id": "c",
+          "text": "Tc := (Uc * 1023) / 60 + 20;"
+        },
+        {
+          "id": "d",
+          "text": "Tc := (Uc * 60) / 1023 + 20;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "b = 20 (valeur pour N = 0) et a = (80 − 20)/1023 = 60/1023. Avec 80 au numérateur, on atteindrait 100 °C ; sans le terme 20, la plage irait de 0 à 60 °C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La température de l'eau est calculée par Te := (Ue * 99)/1023; . La conversion donne Ue = 620. Quelle valeur prend Te, en °C ?",
+      "answerKey": {
+        "value": 60,
+        "unit": "°C"
+      },
+      "explanation": "Te = 620 × 99 / 1023 = 61 380 / 1023 = 60 °C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. Pour afficher la consigne Tc sur les deux décodeurs, le programme calcule Tcu := (Tc mod 10); puis Tcd := (Tc div 10); puis exécute portb := Tcd + Tcu*16; . Pour Tc = 47 °C, quelle valeur décimale est écrite sur le port B ?",
+      "answerKey": {
+        "value": 116
+      },
+      "explanation": "Tcd = 47 div 10 = 4 et Tcu = 47 mod 10 = 7, donc portb = 4 + 7 × 16 = 116. Ce programme place les dizaines dans les 4 bits bas et les unités dans les 4 bits hauts : lire la ligne évite d'écrire 71.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La résistance est mise sous tension pour Te < Tc − 5 et hors tension pour Te > Tc + 5. La consigne calculée est Tc = 60 °C. Pour quelles températures de l'eau les deux instructions de commande laissent-elles la résistance dans son état précédent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Te = 52 °C"
+        },
+        {
+          "id": "b",
+          "text": "Te = 55 °C"
+        },
+        {
+          "id": "c",
+          "text": "Te = 58 °C"
+        },
+        {
+          "id": "d",
+          "text": "Te = 65 °C"
+        },
+        {
+          "id": "e",
+          "text": "Te = 66 °C"
+        },
+        {
+          "id": "f",
+          "text": "Te = 70 °C"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les seuils sont 55 et 65 °C avec des inégalités strictes : 55, 58 et 65 ne vérifient ni Te < 55 ni Te > 65, l'état est conservé. 52 met en marche ; 66 et 70 coupent.",
+      "difficulty": 3
+    }
+  ]
+}

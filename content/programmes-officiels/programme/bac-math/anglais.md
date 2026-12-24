@@ -10,8 +10,8 @@
 >   Teacher's Book », 56 p. **Pages lues** : p.1–56 (intégral).
 > - **Manuel élève** (contenu/exemples/exercices) : `241403P00.pdf`
 >   (`cnp-officiel/manuels/secondaire/c4/eleve/`) — « SKILLS For LIFE — Year 4 Secondary »,
->   280 p. **Pages lues** : p.1–247 et p.261–271 (92 %).
->   **Transcrit le** : 2026-08-04. **Statut** : transcription fidèle (sources combinées).
+>   280 p. **Pages lues** : p.1–280 (intégral).
+>   **Transcrit le** : 2026-08-04 ; p.248–260 et p.272–280 complétées le 2026-12-24. **Statut** : transcription fidèle (sources combinées).
 >   **Langue d'enseignement** : en. **gradeSlug porteur** : `bac-math` (voir l'encadré
 >   « Mutualisation » ci-dessous — le manuel ne dépend d'aucune section). **subject id** attendu : `english-bac`, **compilé en six
 >   sujets** `english-bac-math`, `english-bac-sciences-exp`, `english-bac-lettres`,
@@ -420,12 +420,11 @@ verbatim, et le contenu généré ne le fera pas non plus.
 
 ## 2. Plan annuel — le programme, bloc par bloc
 
-> **Profondeur atteinte à ce palier** : **p.1–247 et p.261–271 du manuel élève en profondeur de génération**
-> (R-5) — bloc liminaire, Units 1 à 3, l'Unit 4 entière (9 leçons + les 3 sessions Arts) et le
-> GRAMMAR REFERENCE des ADD-ONS — plus le guide enseignant lu intégralement.
-> **p.248–260 et p.272–280 non lues** : voir la table « Non transcrit dans ce
-> palier » en fin de §2. La fiche reste `partielle` au registre, avec une levée R-5 **au
-> chapitre** (`chapitresGeneration`) sur les 40 chapitres de tronc commun transcrits.
+> **Profondeur atteinte** : **p.1–280 du manuel élève (intégral) en profondeur de génération** (R-5) —
+> bloc liminaire, Units 1 à 4 (leçons et sessions Arts), consolidation 2, mini-unité finale et ADD-ONS —
+> plus le guide enseignant lu intégralement. Les p.248–260 et p.272–280, ajoutées le 2026-12-24,
+> ont passé la R-7 le même jour (§6.0) : la fiche est `complete` au registre ; `chapitresGeneration`
+> y déclare les 42 chapitres de tronc commun.
 
 > Chaque leçon suit le même gabarit : blend de compétences et colonnes du UNIT OUTLINE, supports,
 > déroulé **activité par activité** avec le corrigé officiel du guide quand il existe
@@ -5652,7 +5651,7 @@ keypals, portfolio, editing.
 
 ---
 
-### UNIT 4 — LIFE ISSUES (p.191–260 ; **transcrit : p.191–247** — leçons 1 à 9 et sessions Arts 8 à 10)
+### UNIT 4 — LIFE ISSUES (p.191–247 — leçons 1 à 9 et sessions Arts 8 à 10)
 
 Page de titre **p.191** : bandeau « UNIT 4 » + titre graphique en oblique « LIFE ISSUES ».
 La présente section couvre **p.191–234 = Lessons 1 à 9**. Les Sessions Arts 8, 9, 10 et les
@@ -8005,26 +8004,502 @@ Autres composés toujours métaphoriques, listés : *mind games*, *mind-reader*,
 
 ---
 
-### ⛔ Non transcrit dans ce palier — p.248-260 et p.272-280
+### CONSOLIDATION ET FIN DU LIVRE (p.248–260)
 
-Restent à transcrire, dans une session suivante qui **complète** cette fiche et ne la refait pas
-(R-4) — **22 pages sur 280** :
+> Transcrit le 2026-12-24 ; les 13 pages ont été lues **sur l'image**, une par une. Deux chapitres :
+> `41` (p.248–253) et `42` (p.254–260), tous deux de **tronc commun**. *Clé (guide p.NN)* = corrigé
+> officiel recopié ; **Re-résolution** = réponse établie ici sur l'énoncé du manuel, qui prime (§6.2).
+> Les textes d'exercice sont décrits ; seuls les fragments qui portent une réponse sont cités.
 
-| Pages       | Contenu                                                                            | Impact                                                       |
-| ----------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| p.248–253   | **CHECK YOUR LANGUAGE AND SKILLS 2**                                               | chapitre `41` non générable                                  |
-| p.254–260   | **BEFORE WE SAY 'GOOD BYE'** (Road to Success, Organising your PORTFOLIO, auto-évaluation, questionnaire) | chapitre `42` non générable — c'est la préparation à l'examen |
-| p.272–274   | **ADD-ONS — IRREGULAR VERBS**                                                      | liste de référence absente                                   |
-| p.275–280   | **ADD-ONS — Vocabulary Strategies and Affixation · WORD LIST**                     | ⚠️ lexique opposable du niveau : **absent**                   |
+#### CHECK YOUR LANGUAGE AND SKILLS 2 (p.248–253)
 
-Le manque qui pèse le plus est désormais le **WORD LIST** : c'est le lexique officiel du niveau
-(guide p.9 — « A list of the new lexical items, specific to year 4, is provided at the end of the
-book. It is arranged in alphabetical order with a mention of the unit and lesson where each word
-appears »). Le **GRAMMAR REFERENCE**, lui, est transcrit intégralement dans ce lot : c'est lui qui
-borne ce qu'on a le droit de tester en langue (guide p.9 — « the structures that appear in the
-syllabus in boldtype are considered new at this level »). En attendant le WORD LIST, le lexique
-exploitable reste celui des encadrés `MY NEW WORDS` de chaque leçon et des rubriques *Lexique de la
-leçon* du §2, qui sont complets pour les pages transcrites.
+*(p.248 : page-titre pleine page, sans exercice.)* Trois volets : CHECK YOUR SKILLS (bandeau
+`SPEAK and READ`, `IN GROUPS`), CHECK YOUR LANGUAGE, DEVELOP YOUR WRITING SKILL. Aucun encadré
+`MY GRAMMAR`, `MY NEW WORDS` ni `WHAT I CAN DO NOW` : la section réemploie les Units 3 et 4.
+
+*Finalité (guide p.5, verbatim)* : « To ensure recyling [sic] and revision,language as well as skills
+are consolidated and reinforced regularly to enable students to master what they have learnt and use it
+comfortably at any time. The two Check your Language and Skills occur after every 2 units.The first is
+just after Unit 2 and the second after Unit 4.They contain activities meant to provide learners with
+opportunities for self-evaluation and recycling. »
+
+##### CHECK YOUR SKILLS — SPEAK and READ, IN GROUPS (p.249–251)
+
+1. <p.249> Activité **1** : « Paraphrase the following saying. Do you agree with it? » Encadré : « The
+   best doctors are Dr Diet, Dr Quiet and Dr Merryman. » *Sans clé au guide.*
+2. <p.249> Activité **2** : « Complete the following spidergram with words or expressions related to
+   HEALTH. » Centre **HEALTH 4 LIFE**, trois branches imprimées : *Keeping fit*, *Health problems*,
+   *Healthy diets* ; rayons vides. *Sans clé.*
+3. <p.249> Activité **3** : « Four famous nutritionists made these statements which have been divided in
+   sentence parts. Match each part in column A to its appropriate completion in column B to get the full
+   statements. »
+
+   | A | B |
+   | --- | --- |
+   | (1) We all know vitamins keep the body running, but a growing list | a) help ward off depression. *(Dr. Michael HOLICK)* |
+   | (2) The fatty acids in fish may | b) you the license to eat whatever you want. *(Prof Jo Ann Mansor)* |
+   | (3) Maintaining a balance of microorganisms can help | c) of studies suggest they also help prevent conditions like cancer and heart disease. *(Josh ULICK)* |
+   | (4) It is silly to think taking a multivitamin gives | d) strengthen your overall health. *(Dr. Mary CARMICHAEL)* |
+
+   *Clé (guide p.45, numérotée « 2. Statements »)* : « 1-c ,2-a ,3-d ,4-b ». **Re-résolution** :
+   conforme.
+4. <p.250> Activité **4** : « The boxes contain information about vitamins B6, B12, C, D, E, K and
+   Calcium. Label each box using the name of the corresponding vitamin. » Sept encadrés, une case
+   chacun. *Sans clé au guide.* **Re-résolution** (par recoupement avec l'activité 5) :
+
+   | Encadré imprimé | Étiquette |
+   | --- | --- |
+   | Can reduce fractures when taken with calcium. | D |
+   | These vitamins have been shown to reduce heart-disease risk | B6 *(par élimination, voir Incertitudes)* |
+   | Evidence suggests that diets rich in this vitamin may cut the risk of breast, stomach and other cancers. | C |
+   | Vital for bones. To protect your heart, try getting some of it from non-dairy sources. | Calcium |
+   | Protects nerve cells. Studies have found that older adults with low levels of B12 perform poorly on memory tests | B12 *(nommée dans l'encadré)* |
+   | Essential for blood clotting. Encourages the maintenance of bones while blocking substances that help break them down. | K |
+   | Neutralizes molecules that can damage cells. May help prevent or delay Alzheimer's. | E |
+
+5. <p.250> Activité **5** : « Which food sources contain which vitamin? Match the food sources and the
+   corresponding vitamin. » Étiquettes : *Vitamin B6, C, D, B12, E, K, Calcium*. *Sans clé au guide.*
+   **Re-résolution** :
+
+   | Food Sources (imprimé) | Étiquette |
+   | --- | --- |
+   | Found in fortified milk and cereals, plus some fish and margarine. | D |
+   | Meat, poultry, fish; legumes such as beans; noncitrus fruits such as bananas and watermelons | B6 |
+   | Milk, cheese and yoghurt. Non-dairy sources include broccoli as well as fortified orange juice. | Calcium |
+   | Oranges, grape-fruits plus other citrus fruits and juices. Also, broccoli, cabbage and strawberries. | C |
+   | Green, leafy vegetables such as spinach and broccoli; dairy foods such as milk and eggs; also cereals, sprouts and liver. | K |
+   | Vegetable oils are the best source, including corn and cottonseed. Also found in leafy greens, nuts and grains. | E |
+   | Animal products such as meats and dairy, plus fortified cereal. | B12 |
+
+6. <p.251> Activités **6 à 8** : « Identify the information you already know. » / « What new details do
+   the extracts add? » / « Find out in your group if there are additional details to the role of
+   vitamins. » *Production orale, sans clé.*
+
+##### CHECK YOUR LANGUAGE (p.251–253)
+
+7. <p.251> Activité **1** : « Supply the correct form of the bracketed words. » Paragraphe sur
+   l'anticonsommation : baisser son niveau de vie matériel n'est pas baisser sa qualité de vie (reprise
+   du thème d'Unit 4, Lesson 4). Sept mots :
+
+   | Fragment imprimé | Clé (guide p.45) | Re-résolution |
+   | --- | --- | --- |
+   | our material standard of (**live**) | living | living |
+   | a culture dominated by always (**want**) more | wanting | wanting |
+   | does not (**inevitable**) mean lowering our quality of life | inevitably | inevitably |
+   | not an inevitable result of a (**height**) income, and a lower income does not… | high | **high** ou *higher* (parallèle avec « a lower income ») |
+   | These things are (**relative**), once our… | relatively | ⚠️ **relative** : attribut après *are*, donc adjectif ; l'item est déjà à la bonne forme, la clé est fausse |
+   | our (**basis**) needs have been met | basic | basic |
+   | we are (**bind**) to feel ill-at-ease | bound | bound |
+8. <p.251> Activité **2** : « Read the paragraph below and cross out 2 irrelevant sentences. » Texte sur
+   l'imagerie médicale : avant la fin du 19e siècle, une entorse ou une fracture ne se diagnostiquait
+   que par examen physique ; W. Röntgen démontre la puissance des rayons X en 1895 ; l'innovation passe
+   dans les soins courants ; ultrasons et CAT scan prolongent la technique.
+   *Clé (guide p.45)* : les deux phrases sur les antibiotiques, « It all happened quite by accident, when
+   Alexander Fleming discovered that mould had killed bacteria in a lab dish he had forgotten to clean. »
+   et « The truth is that if antibiotics did not exist today even a common cold could kill us. »
+   **Re-résolution** : conforme (hors sujet = antibiotiques), avec une réserve en Incertitudes.
+9. <p.251–252> Activité **3** : « Fill in the blanks with the words in the box. » Boîte : *that, across,
+   expect, wonders, from, launched, achievements* (7 mots, 7 trous). Texte sur la vitesse du progrès
+   (trains, factures, mise sur le marché). Fragments : « The great … of the previous centuries » / « are
+   no longer the … that amaze humans » / « so swift … passengers don't have to spend weeks » / « carried
+   … the Atlantic waves » / « on the market as soon as they are … » / « call at the nearest store … your
+   flat » / « You don't have to … a lone rider to cross deserts ».
+   *Clé (guide p.45)* : « achievements - wonders – that – across – launched – from – expect. »
+   **Re-résolution** : conforme. Points de langue : *so + adjectif + that*, *expect sb to do*.
+10. <p.252> Activité **4** : « Punctuate the following paragraph and capitalize where necessary. »
+    Paragraphe sur la migration au Brésil d'après le recensement de 2000 (lien avec un faible niveau
+    scolaire ; 5.1 million de migrants entre 1995 et 2000, dont 66 % sans *fundamental education* ;
+    propos de Fernando Albuquerque) ; reprise d'Unit 4, Lesson 6 et de `31-check-your-punctuation`.
+    *Clé (guide p.45)* : virgule après *statistics* et après *2000* ; points après *origin* et
+    *education* ; majuscules à *Among* et *Albuquerque*.
+    **Re-résolution** : ⚠️ clé **incomplète**. Il manque les majuscules du nom propre (**Brazilian
+    Institute of Geography and Statistics**), les deux virgules de la relative non restrictive
+    (**Fernando Albuquerque, who is a specialist in the institute, affirms…**) et la ponctuation qui
+    introduit le propos (« affirms: "In the current situation, … jobs." » ou « affirms that in… »).
+11. <p.252> Activité **5** : « Which syllable is stressed in these verbs and nouns? » Verbes : *to
+    produce, to compete, to present, to project, to record, to prefer, to refer, to infer, to demolish*.
+    Noms : *product, competition, present, project, record, preference, reference, demolition,
+    inference*. Puis : « What do you notice ? Can you suggest more examples of nouns and corresponding
+    verbs to check the shift of stress ? »
+    *Clé (guide p.46)* : deux encadrés « First syllable » et « Second syllable » qui portent **la même
+    liste de verbes** (⚠️ inutilisable : les noms n'y figurent pas, et *infer* y est écrit « inter »
+    [sic]), puis la règle, verbatim :
+
+    > In some two-syllable English words the stress is on the second syllable of the word when it is a
+    > verb and on the first syllable when it is a noun.
+    > As for competition and demolition,the stress is on the third syllable.
+
+    **Re-résolution** : 2e syllabe pour les **9 verbes** (*proDUCE, comPETE, preSENT, proJECT, reCORD,
+    preFER, reFER, inFER, deMOLish*) ; 1re syllabe pour *PROduct, PREsent, PROject, REcord, PREference,
+    REference, INference* ; 3e pour *compeTItion, demoLItion*. La règle du guide ne vaut au sens strict
+    que pour les paires de deux syllabes (*present, project, record, produce/product*).
+12. <p.252–253> Activité **6** : « Circle the correct alternative. » Article sur le prix de 25 millions
+    de dollars offert par Sir Richard Branson pour retirer les gaz à effet de serre de l'atmosphère.
+    ⚠️ La dernière phrase s'arrête à « to save the day », sans point, en bas de p.252 ; la p.253 ne la
+    poursuit pas.
+
+    | Fragment imprimé | Choix | Clé (guide p.46) | Re-résolution |
+    | --- | --- | --- | --- |
+    | He called … scientists to come up with a way | at / in / for | for | for |
+    | to … greenhouse gases from the atmosphere | extract / release / reject | release | ⚠️ **extract** : *release* dirait l'inverse du but du prix |
+    | the largest prize … offered | never / ever / forever | ever | ever |
+    | a person to … a method of estimating longitude | shift / confront / devise | devise | devise |
+    | everybody capable of … an answer | discovery / discovered / discovering | discovering | discovering |
+    | to put their … to it today | creations / minds / inventors | minds | minds |
+    | He said he … influenced by James Lovelock | has been / had been / had | had been | had been |
+    | came from … | science fiction stories / fiction science stories / stories fiction science | science fiction stories | science fiction stories |
+    | a superhero steps … to save the day | in / out / from | in | in |
+
+    Points de langue : discours indirect, verbes à particule (*come up with, call for, step in*),
+    superlatif + *ever*, *capable of* + V-ing, ordre des noms composés.
+13. <p.253> Activité **7** : « Provide an appropriate topic sentence for the paragraph below ».
+    Paragraphe en trois mouvements : pollution due aux gaz d'échappement ; rues encombrées et danger pour
+    les piétons ; hausse du trafic et problème sans cesse remis à plus tard (*put off*, *face up to*,
+    *Unless…*). *Sans clé* ; réponse attendue : une phrase qui couvre **pollution, danger et
+    encombrement** dus aux voitures en ville, et pas un seul des trois.
+
+##### DEVELOP YOUR WRITING SKILL (p.253)
+
+14. <p.253> « 1.WRITE the LYRICS of a SONG you like singing . » / « 2.WRITE YOUR OWN LYRICS . » —
+    « Think of your favourite topic,person,place or hobby and produce your own song. », puis mise en
+    musique, partage en classe, et choix du meilleur parolier et du meilleur musicien. *Sans clé.*
+
+**Lexique de la section** : santé (*ward off, prevent, delay, heart disease, blood clotting, nerve
+cells, fractures, fortified, legumes, poultry, dairy / non-dairy, citrus, sprouts, multivitamin*) ;
+consommation (*standard of living, quality of life, income, basic needs, ill-at-ease*) ; sciences
+(*diagnose, findings, ultrasound, CAT scan, sprained ankle, imaging technology, launch, devise,
+extract, greenhouse gases, tipping point*) ; ville et migration (*census, schooling, exhaust fumes,
+traffic, put off, face up to*).
+
+**Compétences réinvesties** : paraphraser, classer du lexique, apparier, transférer de l'information
+(texte → étiquette) ; dérivation, cohérence de paragraphe (intrus, *topic sentence*), closure,
+ponctuation, accent de mot, choix grammatical et lexical ; écriture créative.
+
+#### BEFORE WE SAY GOODBYE (p.254–260)
+
+*(p.254 : page-titre pleine page « BEFORE WE SAY GOODBYE », en un mot ; le sommaire et le guide
+écrivent « GOOD BYE ».)*
+
+*Finalité (guide p.5, verbatim)* : « This part of the book aims to get the students to: • self-evaluate
+the skills they have acquired • evaluate the textbook • prepare for the exam. It also provides them with:
+• useful recommendations • organisational ,physical and psychological tips for success ». Le guide ajoute
+que les réponses au questionnaire serviront à réviser l'édition expérimentale du manuel. **Aucune KEY**
+pour ces pages.
+
+##### THE ROAD TO SUCCESS — IN GROUPS (p.255)
+
+1. <p.255> « Focus on the 2 cartoons. **1.** Discuss the tips provided. **3.** Paraphrase the tips in the
+   cartoons and give students advice on how to achieve success. **4.** Can you add any other tips that you
+   think are essential for success? » *(numérotation imprimée 1, 3, 4 : pas de 2.)*
+   - **Dessin 1**, « The ingredients for success... » : un cuisinier remue une marmite marquée « READ
+     BOOKS! » ; un chien dit « PUT THEM ALL TOGETHER AND YOU'LL GET THERE ». Dix ingrédients : *self
+     discipline, a positive mental attitude, definitive purpose, creative vision, going the extra mile,
+     accurate thinking, a pleasing personality, learning from defeat, controlled attention, enthusiasm*.
+   - **Dessin 2**, « It's the road to success » : une voiture sur une route bordée de huit panneaux :
+     *well defined goals, self praise, commitment, clear objectives, right approach, don't quit, solid
+     foundation, taking action*.
+   - Deux vignettes : « GOOD LUCK » et « The Road to Success Is Almost Always UNDER CONSTRUCTION ».
+
+##### TOP TIPS FOR SUCCESS — Think, Pair, Share (p.256)
+
+2. <p.256> « **1.** Read the list of tips for success. Choose 3 tips that appeal to you. **2.** Compare
+   your Top Tips with those of a partner. Agree together on a new list of Top Three Tips. **3.** Share
+   your list with the rest of the class. Be ready to justify your choice. »
+3. <p.256> « Reorder the tips below and classify them in 3categories [sic]. Just write numbers. » Tableau
+   vide *Physical / Mental / Organisational*. Les dix conseils, **verbatim** :
+
+   > 1. Plan your time to include study, revision and social commitments - a balance of having fun, taking
+   >    breaks and studying is vital.
+   > 2. Use multi-coloured Mind Maps for your notes.
+   > 3. Review your notes regularly to reinforce your newly-acquired knowledge.
+   > 4. Before you do any revision, warm up by doing some gentle exercise to relieve any tension in your
+   >    body and to get a rush of healthy oxygen flowing to your brain.
+   > 5. Do past papers under thorough exam conditions as often as possible to familiarise yourself with the
+   >    format and the pressures of working under exam conditions.
+   > 6. In an exam, make sure you read the question completely and fully understand what the examiner wants
+   >    before you allocate your time and begin answering the questions.
+   > 7. Select a productive study location. Choose an area free from distractions (roommates, television,
+   >    computer).
+   > 8. Stay relaxed and confident [sans point] Remind yourself that you are well-prepared and are going to do well.
+   >    Don't talk to other students before the exam; anxiety is contagious.
+   > 9. Leave time to review your answers. Make sure you have answered all the questions. Proofread your
+   >    writing for spelling, grammar, and punctuation. Check your answers for careless mistakes.
+   > 10. Reward yourself after the exam. Take some time to do something you like to do (read a magazine,
+   >     exercise, see a movie).
+
+   *Sans clé.* Seuls sont nets **4** (*Physical*), **8** (*Mental*) et **1, 7** (*Organisational*) ; les
+   autres se défendent dans deux colonnes. Ne pas en faire une question à réponse unique.
+
+##### ORGANISING YOUR PORTFOLIO (p.257)
+
+4. <p.257> Consigne : avant de réviser, trier le matériel accumulé et vérifier quelles activités du livre
+   demandaient une insertion au PORTFOLIO. « Arrange your work into FOLDERS : » 1. VOCABULARY FILES
+   (Synonyms, antonyms ; Homophones, homographs) — 2. Differences between US and GB English — 3. Webquest
+   findings — 4. Cultural notes — 5. Biographical notes — 6. Poems — 7. Summaries — 8. Projects — 9. Texts
+   you produced — 10. Texts you liked. Puis : « Add any other material that will help you prepare for your
+   exam. » ; ajouts suggérés : signes de ponctuation, notes de grammaire, étapes du *writing process*.
+   (À rapprocher des 10 productions du guide, §3.8.)
+
+##### HOW GOOD ARE YOU AT THE FOLLOWING SKILLS AND STRATEGIES? (p.258)
+
+5. <p.258> « Use the 1 to 4 scale to evaluate your degree of mastery of the strategies. » Échelle : 1
+   Excellent, 2 Good, 3 Fair, 4 Poor (⚠️ **1 est la meilleure note**) ; « Put a number in the box provided ».
+   - **Reading and Listening** : Recognising text genre, register and structure ; Recognising text
+     elements and their relationships ; Transferring information ; Building vocabulary ; Inferring
+     information ; Managing Ideas and Information ; Analysing literary texts.
+   - **Speaking and Writing** : Interacting ; Describing ; Paraphrasing ; Summarising ; Reporting ;
+     Producing argumentative texts.
+   - Note imprimée : « recogni**s**ing (British Spelling) / recogni**z**ing (American Spelling) ».
+
+##### WHAT HAVE YOU ACQUIRED THROUGH THIS BOOK? (p.259)
+
+6. <p.259> « Tick the appropriate box . » Échelle *strongly agree / agree / disagree / strongly disagree*
+   pour « You are / You have / You can » : An active user of English ; At the core of learning ;
+   Independent ; Self-confidence ; Social Relationships ; Interact and work with others ; Positive Values ;
+   Critical Thinking ; Use ICT ; Make Webquests ; Conduct Project Work ; Use a PORTFOLIO.
+7. <p.259> « WHAT DO YOU **NOW** THINK OF YOUR BOOK ? » Six questions : revenir au *Learning Quizz* [sic]
+   de l'Introductory Unit (p.18–19) et vérifier si les impressions tiennent toujours ; activités
+   préférées ; activités sans intérêt ; ce qu'on aurait voulu en plus ou en moins ; Project Work préféré ;
+   avis sur le PORTFOLIO.
+
+##### A QUESTIONNAIRE ABOUT YOUR BOOK (p.260)
+
+8. <p.260> « Tick where appropriate. » Sept questions fermées : unité préférée (Introductory / 1, 2, 3, 4 /
+   Concluding Unit) ; type de texte (Literary texts, Poems, Articles, Multi-extract texts) ; difficulté des
+   textes (too easy, manageable, too difficult) ; sections aimées (In Groups, Lexical, Pronunciation,
+   Grammar Focus) ; clarté des consignes ; place de l'écrit (Yes, Not really, No) ; compétence la plus
+   travaillée (Listening, Writing, Speaking, Reading).
+
+**Lexique de la section** : *commitment, purpose, self-discipline, go the extra mile, quit, foundation,
+revise / revision, past papers, exam conditions, examiner, allocate time, proofread, careless mistakes,
+distractions, mind map, reward, contagious, sort out, degree of mastery*.
+
+**Langue mobilisable** : conseil et impératif (*make sure, leave time, don't*), modaux de conseil pour
+paraphraser les slogans, *before you* + présent, orthographe GB/US.
+
+**INCLUS (chapitre 42)** : méthode d'examen (p.256), paraphrase et conseil (p.255), organisation des
+révisions (p.257), auto-évaluation (p.258–259). **EXCLU** : le questionnaire p.260 et les six questions
+sur le livre p.259 : ils évaluent le manuel, pas l'élève.
+
+#### Incertitudes (p.248–260)
+
+1. **Trois défauts de la KEY du guide** (p.45–46), à ne pas propager : *relatively* pour *relative*
+   (CHECK YOUR LANGUAGE 1), *release* pour *extract* (6), tableau d'accentuation inutilisable (5). La
+   ponctuation de l'activité 4 est en outre incomplète.
+2. **Activité 4 p.250** : l'encadré « These vitamins… » est au **pluriel**, alors que chaque case attend
+   une étiquette ; B6 s'impose par élimination, la source visait sans doute les vitamines B ensemble. La
+   consigne traite aussi le **calcium**, un minéral, de « vitamin ».
+3. **Affirmations de santé** (p.249–250 : cancers, Alzheimer, risque cardiaque) : ce sont des énoncés de
+   presse prudents (*may, evidence suggests*), non vérifiés ici. Matière de langue, jamais des faits à
+   enseigner.
+4. **Activité 2 p.251** : « When he presented his findings, nobody took notice of the potential
+   benefits. » peut passer pour une troisième intruse (elle suivrait mieux la phrase sur Fleming). Le
+   manuel en demande deux. L'intruse sur le *common cold* est aussi fausse sur le fond : un antibiotique
+   n'agit pas sur un rhume, qui est viral.
+5. **Coquilles** `[sic]` : « made its **ways** into routine care » et « the diagnosing of
+   **international** problems » (p.251, sans doute *internal*) ; « life in our city will become
+   **uninhabitable** » (p.253, se dit de la ville, pas de la vie) ; « 3categories » (p.256) ; « Quizz »
+   (p.259) ; numérotation 1, 3, 4 (p.255).
+
+### ADD-ONS — IRREGULAR VERBS (p.272–274)
+
+> Vérifié sur l'image des 3 pages. Notation : *base – past – past participle*. Le classement est celui du
+> manuel. Aucune consigne ni règle n'est imprimée.
+
+**3 IDENTICAL FORMS** (13 verbes) :
+
+bet – bet (betted) – bet (betted) ; burst – burst – burst ;
+broadcast – broadcast (-ed) – broadcast (-ed) ; cost – cost – cost ; cut – cut – cut ; hit – hit – hit ;
+hurt – hurt – hurt ; let – let – let ; put – put – put ; set – set – set ; shut – shut – shut ;
+split – split – split ; spread – spread – spread.
+
+**2 IDENTICAL FORMS** (69 verbes) :
+
+bend – bent – bent ; lend – lent – lent ; send – sent – sent ; spend – spent – spent ;
+smell – smelt / smelled – smelt / smelled ; spell – spelt / spelled – spelt / spelled ;
+burn – burnt / burned – burnt / burned ; learn – learnt / learned – learnt / learned ;
+build – built – built ; spill – spilt / spilled – spilt / spilled ;
+spoil – spoilt / spoiled – spoilt / spoiled ; have – had – had ; lay – laid – laid ; make – made – made ;
+pay – paid – paid ; say – said – said ; deal – dealt – dealt ;
+dream – dreamt / dreamed – dreamt / dreamed ; lean – leant / leaned – leant / leaned ;
+leap – leapt / leaped – leapt / leaped ; mean – meant – meant ; read – read – read ; lead – led – led ;
+leave – left – left ; bleed – bled – bled ; breed – bred – bred ; feed – fed – fed ; flee – fled – fled ;
+speed – sped / speeded – sped / speeded ; creep – crept – crept ; keep – kept – kept ;
+sleep – slept – slept ; weep – wept – wept ; feel – felt – felt ; meet – met – met ; dig – dug – dug ;
+stick – stuck – stuck ; win – won – won ; cling – clung – clung ; string – strung – strung ;
+swing – swung – swung ; wring – wrung – wrung ; hang – hung / hanged – hung / hanged ;
+strike – struck – struck / stricken ; seek – sought – sought ; teach – taught – taught ;
+bring – brought – brought ; think – thought – thought ; catch – caught – caught ; buy – bought – bought ;
+fight – fought – fought ; sit – sat – sat ; spit – spat – spat ; stand – stood – stood ;
+lose – lost – lost ; shoot – shot – shot ; light – lit / lighted – lit / lighted ; slide – slid – slid ;
+bind – bound – bound ; find – found – found ; wind – wound – wound ; shine – shone – shone ;
+get – got – got ; sell – sold – sold ; tell – told – told ; hold – held – held ; hear – heard – heard ;
+run – ran – run ; come – came – come.
+
+**3 DIFFERENT FORMS** (32 verbes) :
+
+begin – began – begun ; drink – drank – drunk ; ring – rang – rung ; sing – sang – sung ;
+sink – sank / sunk – sunk ; spring – sprang / sprung – sprung ; stink – stank – stunk ;
+swim – swam – swum ; freeze – froze – frozen ; speak – spoke – spoken ; steal – stole – stolen ;
+break – broke – broken ; choose – chose – chosen ; rise – rose – risen ; drive – drove – driven ;
+ride – rode – ridden ; write – wrote – written ; bite – bit – bitten ; hide – hid – hidden ;
+draw – drew – drawn ; blow – blew – blown ; grow – grew – grown ; know – knew – known ;
+throw – threw – thrown ; fly – flew – flown ; shake – shook – shaken ; take – took – taken ;
+forget – forgot – forgotten ; tread – trod – trodden ; bear – bore – borne / born ; tear – tore – torn ;
+swear – swore – sworn.
+
+⚠️ Le classement mérite deux remarques : *run* et *come* figurent sous « 2 IDENTICAL FORMS » parce que
+base et participe sont identiques, à la différence des autres verbes du tableau (prétérit = participe) ;
+des verbes très courants sont **absents** de la liste (*be, do, go, see, give, eat, fall, wear*). La
+liste n'est donc pas une borne supérieure.
+
+### ADD-ONS — VOCABULARY STRATEGIES (p.275)
+
+**Tips for understanding unfamiliar words** — « Guessing unknown words can be achieved through: »
+
+- **a- Using word parts** : *un / believ(e) / able* = negative prefix + root verb + suffix used to get
+  adjectives.
+
+  > The meaning I get is approximately: something I do not believe.
+  > The word parts (un + verb + able) represent clues of the meaning of the whole word.
+
+- **b- Suffixes** :
+
+  > Suffixes indicate what type of word it is. (noun, adjective, adverb, etc…)
+  > Example: (verb) motivate, (noun) motivation, (adjective) motivating/motivated
+
+| Suffixes | Meaning | Sample words |
+| --- | --- | --- |
+| -age | act of | passage |
+| -ance | action | resistance |
+| -er | one who | teacher |
+| -dom | quality | freedom / kingdom |
+| -en | make / made of | darken / soften / golden |
+| -ese | language of/ nativeof [sic] | Chinese / Japanese |
+| -fy | make | simplify |
+| -ion | state of | reflection / inspection |
+| -sion -tion | act of | *(aucun exemple imprimé)* |
+| -ty | state of | creativity |
+| -less | without | fruitless |
+| -ness | conditions | darkness |
+
+- **c- Prefixes** :
+
+  > Prefixes also indicate the meaning of unfamiliar words based on the root word.
+
+| Prefixes | Meaning | Sample words |
+| --- | --- | --- |
+| bi- | both, double | bilateral, bicycle |
+| co- | together, with | coexist |
+| dis- | not, reverse | dissatisfied |
+| dia- | between | dialogue |
+| extra- | beyond | extraordinary |
+| mis- | incorrect | misuse |
+| un- | not, reverse | unkind |
+
+⚠️ Les exemples de suffixes sont imprimés **décalés** par rapport aux lignes : l'appariement ci-dessus
+suit le sens (chaque exemple porte le suffixe de sa ligne).
+
+### ADD-ONS — WORD LIST (p.276–279)
+
+**278 entrées**, transcrites sur l'image à 200 dpi puis comparées une à une à la couche texte
+repositionnée par coordonnées : 0 écart (mots, unités, leçons). La **p.280 est blanche** (numéro de
+page seul). C'est « the new lexical items, specific to year 4 » (guide p.9) : le lexique opposable du
+niveau.
+
+Notation : `mot 3.5` = Unit 3, Lesson 5 ; `4.A8` = Unit 4, session Arts 8 (**Lettres seulement**) ;
+`Intro` = Introductory Unit (leçon non précisée). Références **telles qu'imprimées**, sauf les cinq
+entrées marquées `*`.
+
+- **A** : accountable 3.5 ; accurate 2.8 ; acronyms 2.2 ; acute 2.8 ; addictive 4.1 ; admission 1.6 ;
+  affluent 4.A8 ; alien Intro ; alienating 4.4 ; alliteration 3.8 ; anguish 2.A3 ; appeal 2.3 ;
+  appliances 4.5 ; approach 4.7 ; assess 2.6 ; assets 4.8 ; attachment 3.1 ; at the expense of 3.5
+- **B** : badly-off 4.A8 ; banish 3.A6 ; beg 1.9 ; be broke 4.A8 ; be keen on 4.8 ; bill 4.5 ;
+  billionaire 1.2 ; biodata 4.9 ; biographer 2.9 ; blessed 4.A10 ; blessing 3.2 ; blisters 4.2 ;
+  bloom 4.A10 ; booming 4.6 ; browser 3.1 ; bullying 2.3 ; bustle 2.3
+- **C** : cancelled 4.7 ; casualty 4.7 ; check in 1.6 ; cite 3.5 ; collocation Intro ; commitment 3.4 ;
+  confined 2.7 ; constituent 1.5 ; consumerism 4.4 ; contentious 3.6 ; contest 1.6 ; convene 1.4 ;
+  cosmopolitan 1.5 ; coward 4.2 ; creativity 3.4 ; crippled 4.7 ; crumble 2.A3 ; culprit 4.8 ;
+  cuppa Intro ; curriculum vitae 4.9 ; cybertrip 1.8
+- **D** : daffodils 3.8 ; deadline 4.9 ; deal (n.) 1.2 ; decade 4.6 ; dedication 3.7 ; delay 3.3 ;
+  depicted 2.8 ; deposit 1.7 ; dietician 4.1 ; disguise 3.2 ; distinction 3.4 ; drizzle 4.7 ; dumped 4.7
+- **E** : ecodriving 4.5 ; embrace 4.4 ; emerging 1.2 ; emission 4.5 ; emoticon 3.1 ; enrolment 2.2 ;
+  entrance 3.A6 ; entrepreneur 3.4 ; evil 1.9 ; envision 3.3 ; envy 4.2 ; executives 4.8 ;
+  exhibition 1.6 ; exit 3.A6 ; expertise 3.6 ; exodus 4.6
+- **F** : face-off 1.2 ; Fahrenheit 4.7 ; faith 1.4 ; FAQs 3.1 ; farewell Intro ; fate 1.4 ;
+  feel tense 4.1 ; fit in 4.3 ; flee 3.A6 ; foes 4.3 ; foolish 4.4 ; foothold 1.2 ; former 3.A6 ;
+  founder 3.4 ; foyer 1.3 ; frugally 4.A8
+- **G** : gaze 3.8 ; giant 3.3 ; give way to 4.3 ; glance 3.8 ; global warming 4.5 ; go green 4.8 ;
+  go on strike 4.8 ; greenhouse effect 4.5 ; grieve 4.A8
+- **H** : hampered 4.7 ; have credit for 3.7 ; heading to 1.8 ; hint 4.4 ; hire 4.A8 ; holy 3.A6 ;
+  homograph Intro ; homophone Intro ; honouring 3.4 ; host 3.8 ; hypertext 3.1
+- **I** : ICT 3.1 ; ignore 4.1 ; illuminate 4.5 ; immortality 1.4 ; impact 3.2 ; impediments 2.9 ;
+  impostor 4.3 ; impoverished 4.A8 ; incentive 3.6 ; ingredient 3.4 ; initial 3.3 ; inspiration 3.7 ;
+  interactive 1.3 ; intrusive 3.2 ; inventive 3.4 ; iron-fisted 3.2 ; issue 4.1
+- **J** : jail 2.A3 ; jar 4.1
+- **K** : kettle Intro
+- **L** : landscape 2.8 ; life-and-death 4.1 ; life expectancy 4.6 ; lifeless 4.1 ; lifelike 4.1 ;
+  lifelong 4.1 ; lifestyle 4.1 ; limp 4.A9 ; loathe 4.3 ; log on 2.3
+- **M** : magnify 3.7 ; make allowance for 4.3 ; make ends meet 4.7 ; manslaughter 2.A3 ; maturity 2.7 ;
+  maybe 3.3 ; merely 2.7 ; metaphor 3.8 ; misfortune 2.9 ; mist 4.7 ; mistaken for 4.1 ; mortgage 1.4 ;
+  myth 4.4
+- **N** : naturalness 3.8 ; netiquette 1.1 ; newscast 3.7 ; nostalgia 1.4 ; numeracy 4.6 ;
+  nutritious 2.1
+- **O** : occur 2.2 ; oil refinery 3.3 ; omnipresent 4.4 ; on the calendar 4.4 ; outlive 2.2 ;
+  outstanding 2.2
+- **P** : pace 3.6 ; package holiday 1.7 ; package tour 1.6 ; palpable 2.8 ; panic- stricken 4.A9 ;
+  patent 3.7 ; path 3.5 ; peak 4.6 ; penniless 4.A8 ; penurious 4.A8 ; per annum 4.9 ; pinpoint 3.2 ;
+  plummet 4.7 ; portal 3.1 ; potential 4.9 ; primetime 3.2 ; priority 2.1 ; proficient 4.9 ;
+  profound 4.2 ; prowess 1.4
+- **Q** : queer 2.A3 ; quit 4.1
+- **R** : race (v.) 4.A8 ; rationally 2.A3 ; realm 3.2 ; reap the harvest 4.A8 ; reckon 4.8 ;
+  recognition 3.4 ; refund 1.7 ; release 3.3 ; relief 4.7 ; renown 1.4
+- **S** : sacred 4.A10 ; sag 4.2 ; scheduled 1.7 ; search engine 3.1 ; shallow 4.4 ; shamefully 1.9 ;
+  shiver 4.7 ; shortage 3.6 ; shuttle 1.2 ; sightseeing 1.8 ; significant 3.5 ; simile 3.8 ;
+  smoothly 4.5 ; soles 4.2 ; sonnet 3.A5 ; sorrow 1.4 ; soul 1.4 ; spaceport 1.2 ; spaceship 1.2 ;
+  spamming 3.1 ; sparingly 4.5 ; sparkle 3.8 ; spectacular 1.5 ; staff 4.8 ; stage 1.8 ;
+  staggering Intro ; standby 4.5 ; stanza 3.8 ; stardom 1.4 ; steam 4.1 ; stream 2.6 ; stroke (n) 4.1 ;
+  superb 1.7 ; supply 3.6 ; switch 2.6
+- **T** : tablespoon 4.1 ; tackle 2.6 ; texting 2.3 ; thesaurus Intro ; threatened 4.7 ; throne 3.A6 ;
+  tight of 4.A8 ; timeless 2.9 ; tough 4.1 ; trends 3.6 ; tribute 3.4 ; triumph 4.3 ; twinkle 3.8 ;
+  typhoon 4.7
+- **U** : ultimate 3.2 ; unfaithfulness 2.9 ; unforgettable 2.8 ; unseasonally 4.7 ; unwilling 3.A6 ;
+  usurped 3.A6 ; utterly 4.8
+- **V** : valiant 4.2 ; valued 3.5 ; venture 2.7 ; venue 1.5 ; via 3.3 ; vibrant 4.6 ; vice 4.3 ;
+  virtue 4.3
+- **W** : wander 3.8\* ; wear out 4.A9\* ; wearily 4.A9\* ; well-to-do 1.2\* ; whistle 4.2\*
+- **Y** : year round 1.5
+
+`*` **p.279, colonne *Lesson* décalée d'une ligne** : l'imprimé met « 8 » en face du titre « W. », puis
+*Arts 9, Arts 9, 2, 2* en face de *wander, wear out, wearily, well-to-do*, et rien pour *whistle*. Les
+cinq références ci-dessus sont redescendues d'un cran ; les leçons concernées le confirment (*wander*
+dans *The Daffodils*, *wear out* et *wearily* en session Arts 9, *well-to-do* en 1.2, *whistle* en 4.2).
+
+⚠️ **Références imprimées douteuses.** Recherche de chaque mot dans la couche texte des p.9–260 : le mot
+n'est pas trouvé dans la leçon annoncée, mais ailleurs. Avant d'attacher ces mots à un chapitre, suivre
+la colonne « trouvé » :
+
+| Mot | Imprimé | Trouvé | Mot | Imprimé | Trouvé |
+| --- | --- | --- | --- | --- | --- |
+| fit in | 4.3 | 4.2 | omnipresent | 4.4 | 3.2 |
+| naturalness | 3.8 | 2.8 | on the calendar | 4.4 | 1.8 |
+| netiquette | 1.1 | 3.1 | outlive | 2.2 | 4.6 |
+| newscast | 3.7 | 4.7 | outstanding | 2.2 | 2.6, 2.9, 3.4 |
+| nostalgia | 1.4 | 4.4 | unfaithfulness | 2.9 | 1.9 |
+| numeracy | 4.6 | 2.6 | occur | 2.2 | 3.2 et cinq autres |
+| oil refinery | 3.3 | 1.7 | | | |
+
+Présents dans la leçon annoncée sous une forme voisine, donc référence juste : *be broke* (« broke »,
+p.235 et 239), *go on strike* (« strike », p.228-231), *have credit for* (« the credit for », p.169 et
+173). Non localisés dans la leçon annoncée : *farewell* (seulement p.9, avant l'Introductory Unit) et
+*shuttle* (absent de la couche texte) ; leur référence imprimée est gardée.
+
+### Sondage image du 2026-12-24 (p.248–260 et p.272–280)
+
+**22 pages sur 22 lues sur l'image**, pas seulement un échantillon : p.248–260 et p.272–275 à 110 dpi
+(dessin 1 de la p.255 agrandi à 220 dpi), p.276–280 à 200 dpi. Couche texte confrontée : 0 écart de
+contenu hors WORD LIST ; seuls les bandeaux (`SPEAK and READ`, `IN GROUPS`) et les textes de vignettes lui
+échappent. Page PDF = page imprimée. KEY du guide lue sur l'image (p.45–46).
 
 ## 4. Chapitrage retenu (→ alimente `manifest/bac-*.json` ×6)
 
@@ -8038,7 +8513,7 @@ une suite contiguë.
 Colonne **Gén.** : ✅ = transcrit **et** déclaré dans `chapitresGeneration` — générable ;
 🟡 = **transcrit mais non déclaré**, faute d'être vérifiable contre le manifeste de `bac-math`
 qui porte la fiche (voir §6.5, point 4) — générable une fois `bac-lettres` traitée pour elle-même ;
-⛔ = pages non encore lues, **ce chapitre ne se génère pas** (R-5 lu au chapitre).
+⛔ = pages non lues, le chapitre ne se génère pas (plus aucun depuis le 2026-12-24).
 
 ### Tronc commun — les six sections (`bac-math`, `bac-sciences-exp`, `bac-lettres`, `bac-eco-gestion`, `bac-techniques`, `bac-info`)
 
@@ -8084,8 +8559,8 @@ qui porte la fiche (voir §6.5, point 4) — générable une fois `bac-lettres` 
 | 38  | `38-a-newscast`                            | Unit 4, Lesson 7 — A Newscast                                                  | p.222–226       | ✅   |
 | 39  | `39-staff-management`                      | Unit 4, Lesson 8 — Staff Management                                            | p.227–231       | ✅   |
 | 40  | `40-job-ads`                               | Unit 4, Lesson 9 — Job Ads                                                     | p.232–234       | ✅   |
-| 41  | `41-check-your-language-and-skills-2`      | Consolidation — Check your Language and Skills 2                               | p.248–253       | ⛔   |
-| 42  | `42-before-we-say-good-bye`                | Before we say 'Good Bye' — préparation à l'examen, PORTFOLIO, auto-évaluation  | p.254–260       | ⛔   |
+| 41  | `41-check-your-language-and-skills-2`      | Consolidation — Check your Language and Skills 2                               | p.248–253       | ✅   |
+| 42  | `42-before-we-say-good-bye`                | Before we say 'Good Bye' — préparation à l'examen, PORTFOLIO, auto-évaluation  | p.254–260       | ✅   |
 
 > **`31-check-your-punctuation` — le piège de scope de ce livre.** La section est **imprimée au
 > milieu des pages Arts** (entre la Session 5 p.182-183 et la Session 6 p.186), mais elle porte la
@@ -8108,14 +8583,14 @@ qui porte la fiche (voir §6.5, point 4) — générable une fois `bac-lettres` 
 | 51  | `51-arts-a-secret-for-two`                 | Arts Session 9 — A Secret for Two                                  | p.240–244       | 🟡  |
 | 52  | `52-arts-what-a-wonderful-world`           | Arts Session 10 — What a Wonderful World!                          | p.245–247       | 🟡  |
 
-**Totaux** — tronc commun : **42 chapitres**, dont **40 déclarés générables** (`41` et `42` non
-transcrits). `bac-lettres` : **52 chapitres**, dont 40 déclarés ; ses **10 sessions Arts sont
+**Totaux** — tronc commun : **42 chapitres, tous transcrits et déclarés générables**
+(`41` et `42` depuis le 2026-12-24). `bac-lettres` : **52 chapitres**, dont 42 déclarés ; ses **10 sessions Arts sont
 toutes transcrites** (les 7 premières au premier palier, les 3 dernières ici) mais non déclarées.
 
 **Hors chapitrage, volontairement** : les **ADD-ONS** ne sont pas des chapitres — ce sont des
 **référentiels transverses**, consultés par tous les chapitres. Ils appartiennent à la fiche (§2),
-pas au manifeste. Le **GRAMMAR REFERENCE (p.261-271) est transcrit** ; Irregular Verbs (p.272-274)
-et Vocabulary Strategies & Word List (p.275-280) restent à faire.
+pas au manifeste. Tous sont transcrits : GRAMMAR REFERENCE (p.261-271), Irregular Verbs
+(p.272-274), Vocabulary Strategies (p.275) et WORD LIST (p.276-279 ; p.280 blanche).
 
 ## 5. Sources croisées
 
@@ -8124,7 +8599,7 @@ et Vocabulary Strategies & Word List (p.275-280) restent à faire.
   la grammaire et du lexique — PARTS I à III), le **référentiel de compétences** (PART IV,
   transcrit §1.3), **la KEY leçon par leçon** (PART V, reportée dans chaque activité de §2) et les
   **tapescripts** (PART VI, p.47-56).
-- **Manuel élève** : `241403` — « SKILLS For LIFE », 280 p., lu **p.1–247 et p.261–271** (92 %). Source de
+- **Manuel élève** : `241403` — « SKILLS For LIFE », 280 p., lu **intégralement**. Source de
   contenu combinée : leçons, supports, activités numérotées, encadrés officiels, pages par
   chapitre (§4).
 - **Taybah** : aucun fichier `taybah/bac*.md` au corpus pour ce couple — pas de vérification
@@ -8171,7 +8646,17 @@ Ce que la vérification a établi, et qui vaut d'être su :
 - deux vérificateurs se sont contredits sur la virgule de « CREATIVE, INVENTIVE MINDS » au sommaire
   p.6 ; arbitré sur rendu image : **la virgule est imprimée**.
 
-Le statut reste **`partielle`** : 22 pages demeurent non lues, et la promotion est réservée à l'humain.
+Cette R-7 portait sur les 258 pages alors lues.
+
+**R-7 du 2026-12-24 (p.248–260 et p.272–280)** : un vérificateur indépendant, en contexte vierge,
+contre le PDF du manuel et la KEY du guide (p.45-46). Les 22 pages sont relues sur l'image ; les 114
+verbes irréguliers et les 278 entrées du WORD LIST (mot, unité, leçon) sont en plus comparés un à un à
+la couche texte : 0 écart. Consignes, encadrés, clés recopiées et re-résolutions : conformes ; aucun
+texte littéraire recopié. **Deux erreurs substantielles, toutes deux dans la note des « références
+douteuses » du WORD LIST, corrigées** : *make ends meet* 4.7 y était accusé à tort (le mot est bien
+p.226), et quatre expressions présentes dans leur leçon étaient dites « non localisées » (*greenhouse
+effect* p.217, *be broke*, *go on strike*, *have credit for*). **Verdict : CONFORME après corrections**,
+statut passé à `complete`.
 
 
 ### 6.1 Sources absentes du corpus (bornes de la fiche)
@@ -8180,12 +8665,12 @@ Le statut reste **`partielle`** : 22 pages demeurent non lues, et la promotion e
    d'écoute — Unit 1 L4 et L7, Unit 2 L3, Unit 3 L3, Unit 4 L2 et L7, Arts Session 10 — ne sont
    donc générables que depuis **les tapescripts du guide (PART VI, p.47-56)** et les corrigés.
    C'est mieux que la borne héritée de l'anglais 1ère sec (« pas de tapescript ») : ici ils
-   existent. ⚠️ Ils n'ont pas été dépouillés dans ce palier — c'est à faire avec les p.235-280.
+   existent. ⚠️ Ils n'ont pas été dépouillés dans ce palier — c'est encore à faire.
 2. **Le « Official Syllabus »** auquel renvoie le guide p.7 (« the list of skills and strategies in
    the Official Syllabus, **Pages 28-34** ») est un **document tiers, absent du corpus**. La rubrique
    `WHAT I CAN DO NOW` de chaque leçon s'y adosse. Le référentiel PART IV (§1.3) en est le
    substitut disponible, mais ce n'est pas le même document — ne pas le présenter comme tel.
-3. **Les p.248-260 et p.272-280 ne sont pas lues** — voir la table « Non transcrit dans ce palier ».
+3. *(Levé le 2026-12-24 : les p.248-260 et p.272-280 sont lues, §2.)*
 4. ⚠️ **Piège d'extraction du WORD LIST (p.276-280), mesuré — à ne pas redécouvrir.** La liste est
    imprimée en **deux blocs de colonnes par page** (`Lexical Items | Unit | Lesson`, deux fois), que
    `pdftotext` entrelace **ligne à ligne**. Un découpage à position fixe marche sur la p.276 mais
@@ -8193,8 +8678,8 @@ Le statut reste **`partielle`** : 22 pages demeurent non lues, et la promotion e
    mots : on lit `nspiration` pour *inspiration*, `ron-fisted` pour *iron-fisted*, `ssue` pour
    *issue*, `andscape` pour *landscape*. Une tentative de parsing déterministe a rendu 229 entrées
    exploitables pour **132 lignes non parsées** — un taux qui interdit de s'y fier.
-   ⇒ **Cette liste se transcrit en vision, page par page** (rendu à 200 dpi minimum), pas depuis la
-   couche texte. C'est la seule partie du manuel dans ce cas ; tout le reste s'extrait proprement.
+   ⇒ **Cette liste a été transcrite en vision, page par page** (200 dpi, 2026-12-24), pas depuis la
+   couche texte brute. C'est la seule partie du manuel dans ce cas ; tout le reste s'extrait proprement.
 
 ### 6.2 ⚠️ La KEY du guide n'est pas fiable au mot près — à re-résoudre avant usage
 
@@ -8216,6 +8701,9 @@ décalés**. Recopier la KEY sans la re-résoudre produirait des clés fausses. 
   n'a que 8 trous et la clé du guide en donne 9 — l'item `would` n'a aucun trou.
 - **Bloc liminaire, p.14** : 7 étiquettes pour 6 bulles du writing process.
 - **Bloc liminaire** : la clé du guide écrit « 2 years » là où le manuel imprime « 21 years ».
+- **Check your Language and Skills 2** (guide p.45-46, relevé le 2026-12-24) : *relatively* pour
+  ***relative*** (act.1), *release* pour ***extract*** (act.6), tableau d'accentuation qui répète les
+  mêmes verbes dans ses deux colonnes (act.5), ponctuation incomplète (act.4).
 
 ⇒ **Consigne pour le LOT B** : la KEY du guide est une aide, jamais une autorité. Toute clé
 réutilisée se **re-résout sur l'énoncé du manuel** tel que transcrit ici.
@@ -8264,8 +8752,8 @@ priorité lors de la R-7.
    codifier : là-bas le supplément est **intra-module** (des items roses à l'intérieur de chaque
    module), donc porté par des exercices ; ici les sessions sont des **leçons autonomes**, numérotées
    1 à 10, avec leurs propres pages — donc chapitrables.
-4. **`chapitresGeneration` ne déclare que les 40 chapitres de tronc commun** transcrits, et **pas** les
-   7 sessions Arts pourtant transcrites (43 à 49) : la fiche étant portée par `bac-math`, seuls les
+4. **`chapitresGeneration` ne déclare que les 42 chapitres de tronc commun** transcrits, et **pas** les
+   10 sessions Arts pourtant transcrites (43 à 52) : la fiche étant portée par `bac-math`, seuls les
    slugs présents au manifeste de `bac-math` y sont vérifiables. Sous-déclarer est sans risque —
-   sur-déclarer serait un STOP de la méthode. Ces 7 sessions sont transcrites en §2 et attendent la
+   sur-déclarer serait un STOP de la méthode. Ces 10 sessions sont transcrites en §2 et attendent la
    session qui traitera `bac-lettres` pour elle-même.

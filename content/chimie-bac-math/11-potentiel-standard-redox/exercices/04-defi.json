@@ -1,0 +1,140 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : remonter des observations aux potentiels",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Parmi ces piles Zn | Zn²⁺ (C₁) || Cu²⁺ (C₂) | Cu, laquelle a la même f.é.m. que celle où C₁ = 0,10 et C₂ = 0,0020 mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = 0,010 et C₂ = 0,50",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "C₁ = 0,20 et C₂ = 0,10"
+        },
+        {
+          "id": "c",
+          "text": "C₁ = 0,50 et C₂ = 0,010"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = 0,10 et C₂ = 0,020"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La f.é.m. ne dépend des concentrations que par Π = C₁/C₂. Ici Π = 0,10/0,0020 = 50, comme 0,50/0,010. Les autres valeurs de Π sont 0,02, 2 et 5. Une même différence ou un même produit des concentrations ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Solutions à 1,0 mol·L⁻¹ : le métal A réagit dans B²⁺ ; A ne réagit pas dans C²⁺ ; A dégage du dihydrogène dans l'acide, B non. Quel classement donne le pouvoir oxydant croissant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B²⁺ < H₃O⁺ < A²⁺ < C²⁺"
+        },
+        {
+          "id": "b",
+          "text": "C²⁺ < A²⁺ < H₃O⁺ < B²⁺"
+        },
+        {
+          "id": "c",
+          "text": "A²⁺ < C²⁺ < H₃O⁺ < B²⁺"
+        },
+        {
+          "id": "d",
+          "text": "C²⁺ < H₃O⁺ < A²⁺ < B²⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A réagit dans B²⁺ : B²⁺ est plus oxydant que A²⁺. A ne réagit pas dans C²⁺ : C²⁺ est moins oxydant que A²⁺. A est attaqué par l'acide : A²⁺ est moins oxydant que H₃O⁺. B ne l'est pas : B²⁺ est plus oxydant que H₃O⁺. On obtient C²⁺ < A²⁺ < H₃O⁺ < B²⁺.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Pt | H₂ (1 atm) | H₃O⁺ (1,0 mol·L⁻¹) || Pb²⁺ (c) | Pb indique −0,19 V à 25 °C. On donne E°(Pb²⁺/Pb) = −0,13 V. Déterminer c, en mol·L⁻¹.",
+      "answerKey": {
+        "value": 0.01,
+        "tolerance": 0.0005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "L'équation associée est H₂ + Pb²⁺ + 2 H₂O ⇄ 2 H₃O⁺ + Pb ; avec [H₃O⁺] = 1 mol·L⁻¹, Π = 1/c et E° = −0,13 V. Alors −0,19 = −0,13 + 0,03 log c, soit log c = −2 et c = 0,01 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile Pb | Pb²⁺ (1,0 mol·L⁻¹) || Sn²⁺ (0,010 mol·L⁻¹) | Sn, de f.é.m. standard −0,01 V, est fermée sur un résistor à 25 °C. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La borne + est la lame de plomb."
+        },
+        {
+          "id": "b",
+          "text": "Les électrons vont de l'étain vers le plomb dans le circuit extérieur."
+        },
+        {
+          "id": "c",
+          "text": "La réaction qui se produit est Pb + Sn²⁺ → Pb²⁺ + Sn."
+        },
+        {
+          "id": "d",
+          "text": "La concentration des ions Pb²⁺ diminue."
+        },
+        {
+          "id": "e",
+          "text": "Quand la pile est usée, sa f.é.m. vaut −0,01 V."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "E = −0,01 − 0,03 log(1,0/0,010) = −0,07 V. E < 0 : la borne + est à gauche (plomb) et la réaction est Sn + Pb²⁺ → Sn²⁺ + Pb. L'étain cède les électrons, qui rejoignent le plomb, et [Pb²⁺] diminue. Une pile usée a E = 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mesure sur la pile Co | Coⁿ⁺ (x) || Cdⁿ⁺ (1,0 mol·L⁻¹) | Cd, à 25 °C (valeurs d'illustration) : E = 0,11 V pour x = 1,0·10⁻² mol·L⁻¹ et E = 0,15 V pour x = 1,0·10⁻⁴ mol·L⁻¹. Calculer la f.é.m. standard de cette pile, en volts.",
+      "answerKey": {
+        "value": 0.07,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E = E° − (0,06/n) log x. Quand log x passe de −2 à −4, E augmente de 0,04 V : 0,06/n = 0,02 V (n = 3). Alors 0,11 = E° + 0,02 × 2, d'où E° = 0,07 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec l'E.N.H. placée à droite et la demi-pile standard M | M²⁺ à gauche, on mesure +0,26 V. La pile standard M | M²⁺ || N²⁺ | N mesure +0,40 V. Que vaut E°(N²⁺/N) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+0,66 V"
+        },
+        {
+          "id": "b",
+          "text": "−0,14 V"
+        },
+        {
+          "id": "c",
+          "text": "−0,66 V"
+        },
+        {
+          "id": "d",
+          "text": "+0,14 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec l'E.N.H. à droite, E = 0 − E°(M), donc E°(M²⁺/M) = −0,26 V. Puis +0,40 = E°(N) − E°(M), soit E°(N²⁺/N) = 0,40 − 0,26 = +0,14 V. La valeur +0,66 V suppose E°(M) = +0,26 V sans tenir compte de la place de l'E.N.H.",
+      "difficulty": 3
+    }
+  ]
+}

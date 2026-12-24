@@ -1,0 +1,186 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Encaisseuse ⭐⭐⭐ : coordination, tâches et programme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Plateau empileur au niveau haut N0, puis N1, N2. Préactionneurs : tapis d'amenage KM1 ; vérin C1 : 14M1 (sortir), 12M1 (rentrer) ; vérin C2 : 14M2, 12M2 ; plateau : KA1 (monter), KA2 (descendre). Capteurs : P0 coffret amené, P1 couche formée, L10 et L11 (C1 rentré, sorti), L20 (C2 rentré), L21 (C2 sorti jusqu'au plateau), L22 (C2 sorti jusqu'au carton). Associe chaque étape de la tâche qui forme et pousse une couche à la réceptivité qui la termine.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le tapis amène un coffret"
+        },
+        {
+          "id": "l2",
+          "text": "C1 sort et pousse le coffret"
+        },
+        {
+          "id": "l3",
+          "text": "C2 pousse la couche sur le plateau"
+        },
+        {
+          "id": "l4",
+          "text": "C2 rentre"
+        },
+        {
+          "id": "r1",
+          "text": "L20"
+        },
+        {
+          "id": "r2",
+          "text": "L21"
+        },
+        {
+          "id": "r3",
+          "text": "L11"
+        },
+        {
+          "id": "r4",
+          "text": "P0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Chaque étape se termine quand son action est accomplie : coffret amené, P0 ; C1 sorti, L11 ; couche sur le plateau, L21 ; C2 rentré, L20. L22 est la course longue vers le carton.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Un carton reçoit 3 couches de 5 coffrets. Chaque coffret est poussé par une sortie de C1 (14M1). Combien de fois la tige de C1 sort-elle pour remplir un carton ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "Trois couches de cinq coffrets : 3 × 5 = 15 sorties, la tâche 1 étant exécutée trois fois et bouclant cinq fois à chaque exécution.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Cahier des charges : un carton reçoit 3 couches de 5 coffrets. Vérin C1 : L10 (rentré), L11 (sorti) ; capteur P1 : couche formée. La tâche 1 amène et pousse les coffrets un à un (étapes 11 et 12), puis rentre C1 à l'étape 13. Après cette étape, la tâche repart à l'étape 11 tant que la couche n'est pas formée. Quelle réceptivité commande cette reprise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L10 · P1"
+        },
+        {
+          "id": "b",
+          "text": "L10 · /P1"
+        },
+        {
+          "id": "c",
+          "text": "L11 · /P1"
+        },
+        {
+          "id": "d",
+          "text": "/L10 · P1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut que C1 soit rentré (L10) et que la couche ne soit pas formée (/P1, « / » se lit « barre ») : L10 · /P1. L10 · P1 fait au contraire continuer vers la poussée de la couche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Plateau empileur au niveau haut N0, puis N1, N2 ; KA2 : descendre le plateau. La coordination commence par : 0 —départ et conditions initiales→ 1 (enclencher la tâche 1) —tâche 1 achevée→ 2 [KA2] → 3. Quelle réceptivité fait passer de 2 à 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N0"
+        },
+        {
+          "id": "b",
+          "text": "N2"
+        },
+        {
+          "id": "c",
+          "text": "X16"
+        },
+        {
+          "id": "d",
+          "text": "N1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La première descente amène le plateau du niveau haut N0 au niveau N1. N2 est atteint à la descente suivante ; X16, l'étape d'attente de la tâche 1, fait quitter l'étape 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Le programme contient TRISD:=$07; et met tous les bits de TRISC à 1, tous ceux de TRISB à 0. Parmi ces broches, lesquelles sont configurées en entrée ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "RD0"
+        },
+        {
+          "id": "b",
+          "text": "RD2"
+        },
+        {
+          "id": "c",
+          "text": "RC7"
+        },
+        {
+          "id": "d",
+          "text": "RB4"
+        },
+        {
+          "id": "e",
+          "text": "RD3"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "$07 = 0000 0111 : RD0, RD1 et RD2 en entrée, RD3 en sortie. TRISC à 1 partout met tout PORTC en entrée, donc RC7 ; TRISB à 0 met tout PORTB en sortie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Coordination : les étapes 1, 3 et 5 enclenchent la tâche 1 (former et pousser une couche), les étapes 2 et 4 descendent le plateau, l'étape 6 le monte, l'étape 7 enclenche la tâche 2. La tâche 1 a 10 pour étape initiale. Quelle réceptivité lui fait quitter l'étape 10 (« · » : et ; « + » : ou) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X1 + X3 + X5"
+        },
+        {
+          "id": "b",
+          "text": "X1 · X3 · X5"
+        },
+        {
+          "id": "c",
+          "text": "X2 + X4 + X6"
+        },
+        {
+          "id": "d",
+          "text": "X1 + X3 + X7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tâche est appelée trois fois par cycle, par une étape à la fois : on écrit X1 + X3 + X5, un OU des trois variables. Leur produit ne serait jamais vrai. X2 + X4 + X6 sert au retour de la tâche à l'étape 10.",
+      "difficulty": 2
+    }
+  ]
+}

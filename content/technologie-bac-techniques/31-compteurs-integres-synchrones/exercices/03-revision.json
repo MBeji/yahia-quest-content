@@ -1,0 +1,181 @@
+{
+  "title": "🔁 Révision ⭐⭐ : tables, commandes et afficheurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "83-94, 102-103",
+    "items": [
+      "Activités 1 à 7 et résumé"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un 74192 (compteur/décompteur BCD) est chargé à 7. Il reçoit ensuite 3 impulsions de comptage, puis 2 impulsions de décomptage. Quelle valeur affiche-t-il ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "De 7, trois impulsions de comptage mènent à 8, 9 puis 0. Deux impulsions de décomptage donnent 9 puis 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux 74163 doivent former une cascade synchrone. Comment relier le second étage au premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Horloge H sur les deux CLK, et RCO du premier vers ENT du second"
+        },
+        {
+          "id": "b",
+          "text": "Horloge H sur le premier CLK, RCO du premier vers CLK du second"
+        },
+        {
+          "id": "c",
+          "text": "Horloge H sur les deux CLK, RCO du premier vers /CLR du second"
+        },
+        {
+          "id": "d",
+          "text": "Horloge H sur les deux CLK, et RCO du premier vers /LOAD du second"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En cascade synchrone l'horloge est commune et la retenue RCO valide le second étage par ENT. Utiliser RCO comme horloge ferait une cascade asynchrone, et /CLR ou /LOAD effaceraient ou chargeraient au lieu de compter.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un 4510 recyclé par PL (asynchrone) parcourt le cycle 3 à 8. Il est à l'état 3 et reçoit 20 impulsions. Quel état affiche-t-il alors ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Le cycle compte 8 − 3 + 1 = 6 états. 20 = 3 × 6 + 2 : on avance de 2 à partir de 3, soit 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles commandes agissent sans attendre le front d'horloge ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "MR du 4510"
+        },
+        {
+          "id": "b",
+          "text": "/CLR du 74163"
+        },
+        {
+          "id": "c",
+          "text": "/CLR du 74160"
+        },
+        {
+          "id": "d",
+          "text": "/LOAD du 74160"
+        },
+        {
+          "id": "e",
+          "text": "/PL du 74193"
+        },
+        {
+          "id": "f",
+          "text": "/LOAD du 74163"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "MR du 4510, /CLR du 74160 et /PL du 74193 sont asynchrones. La /CLR et la /LOAD du 74163 et la /LOAD du 74160 attendent le front montant.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Des compteurs binaires 4516 sont en cascade, sorties numérotées à partir de Q0. Associe chaque équation de MR (asynchrone) au modulo obtenu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "MR = Q3·Q2"
+        },
+        {
+          "id": "l2",
+          "text": "MR = Q4·Q0"
+        },
+        {
+          "id": "l3",
+          "text": "MR = Q5"
+        },
+        {
+          "id": "l4",
+          "text": "MR = Q6·Q4"
+        },
+        {
+          "id": "r1",
+          "text": "17"
+        },
+        {
+          "id": "r2",
+          "text": "80"
+        },
+        {
+          "id": "r3",
+          "text": "12"
+        },
+        {
+          "id": "r4",
+          "text": "32"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le modulo est la somme des poids des bits détectés : 8 + 4 = 12, 16 + 1 = 17, 32, puis 64 + 16 = 80.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux 4510 en cascade asynchrone (unités puis dizaines), sans recyclage, partent de 00 et reçoivent 57 impulsions. Que lit-on sur les sorties Q3 Q2 Q1 Q0 des dizaines ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0011"
+        },
+        {
+          "id": "b",
+          "text": "0101"
+        },
+        {
+          "id": "c",
+          "text": "0111"
+        },
+        {
+          "id": "d",
+          "text": "1001"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le compteur BCD affiche 57 : le chiffre des dizaines vaut 5, soit 0101. 0111 est le chiffre des unités, et 0011 le quartet de poids fort de 57 écrit en binaire.",
+      "difficulty": 2
+    }
+  ]
+}
