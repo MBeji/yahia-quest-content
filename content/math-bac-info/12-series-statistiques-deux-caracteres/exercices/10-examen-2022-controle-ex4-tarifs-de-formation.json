@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 4 ⭐⭐ : corrélation, droite de régression et coût d'une formation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Un centre de formation propose des tarifs globaux selon le nombre d'inscrits.\nNombre d'inscrits xᵢ : 1 ; 5 ; 10 ; 15 ; 20\nPrix yᵢ en dinars : 2500 ; 11500 ; 21000 ; 30000 ; 36000\nQuel est le coefficient de corrélation linéaire r de la série (x, y), arrondi à 10⁻⁴ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,9896"
+        },
+        {
+          "id": "b",
+          "text": "0,9974"
+        },
+        {
+          "id": "c",
+          "text": "0,0006"
+        },
+        {
+          "id": "d",
+          "text": "0,9948"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cov(x ; y) = 81960, V(x) = 46,16 et V(y) = 147060000, donc r = cov(x ; y)/√(V(x) V(y)) ≈ 0,9948 : la liaison linéaire est forte et croissante ✓. Le nombre 0,9896 est le carré de r, et 0,0006 la pente de la droite de x en y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un centre de formation propose des tarifs globaux selon le nombre d'inscrits.\nNombre d'inscrits xᵢ : 1 ; 5 ; 10 ; 15 ; 20\nPrix yᵢ en dinars : 2500 ; 11500 ; 21000 ; 30000 ; 36000\nQuelle est la droite de régression de y en x, les coefficients étant arrondis à 10⁻⁴ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2089,2548x + 1775,5633"
+        },
+        {
+          "id": "b",
+          "text": "y = 1775,5633x + 2089,2548"
+        },
+        {
+          "id": "c",
+          "text": "y = 1775,5633x + 20200"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,0006x − 1,0579"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pente est cov(x ; y)/V(x) = 81960/46,16 ≈ 1775,5633. L'ordonnée à l'origine est ȳ − a x̄, avec x̄ = 10,2 et ȳ = 20200, soit environ 2089,2548 ✓. La droite de x en y ne s'utilise pas pour prévoir y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un centre de formation propose des tarifs globaux selon le nombre d'inscrits.\nNombre d'inscrits xᵢ : 1 ; 5 ; 10 ; 15 ; 20\nPrix yᵢ en dinars : 2500 ; 11500 ; 21000 ; 30000 ; 36000\nUne société veut former 17 ingénieurs. Quel coût, en dinars arrondis à l'unité, la droite de régression de y en x permet-elle d'estimer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32274"
+        },
+        {
+          "id": "b",
+          "text": "32400"
+        },
+        {
+          "id": "c",
+          "text": "30185"
+        },
+        {
+          "id": "d",
+          "text": "42500"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La droite de régression est environ y = 1775,5633x + 2089,2548. Pour x = 17, y ≈ 32274 dinars ✓. Supposer que le prix augmente régulièrement entre 15 et 20 inscrits donne 32400 ; 42500 applique à chacun le tarif d'un inscrit seul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une droite de régression a été calculée à partir de tarifs relevés pour 1, 5, 10, 15 et 20 inscrits. On l'utilise pour estimer le prix de 17 inscrits.\nDe quelle nature est cette estimation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une extrapolation : 17 n'a pas été observé"
+        },
+        {
+          "id": "b",
+          "text": "Une extrapolation : 17 dépasse la moyenne"
+        },
+        {
+          "id": "c",
+          "text": "Une interpolation : 17 est entre 1 et 20"
+        },
+        {
+          "id": "d",
+          "text": "Un prix exact : 17 est entre 15 et 20"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "17 appartient à l'intervalle des valeurs observées [1 ; 20] : c'est une interpolation, même si la valeur 17 n'a pas été relevée ✓. Elle reste une estimation, car les points ne sont pas exactement alignés.",
+      "difficulty": 2
+    }
+  ]
+}

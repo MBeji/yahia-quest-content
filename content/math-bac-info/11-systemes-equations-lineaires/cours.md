@@ -370,11 +370,11 @@ Pour résoudre A × X = B, on écrit X = B × A⁻¹. Cela tente parce qu'on « 
 ::: exemple Un polynôme annulateur
 Pour obtenir A⁻¹ sans comatrice, on cherche une relation entre les puissances de la matrice.
 
-Soit C = (2 1 1 ; 1 2 1 ; 1 1 2).
+Soit C = (3 1 1 ; 1 3 1 ; 1 1 3).
 
-1. On calcule C² = (6 5 5 ; 5 6 5 ; 5 5 6), donc C² − 5C = −4I₃.
-2. On met C en facteur : C × (C − 5I₃) = −4I₃, donc C × ((5I₃ − C)/4) = I₃, et ((5I₃ − C)/4) × C = I₃ aussi, car C commute avec 5I₃ − C. La matrice C est inversible et C⁻¹ = (5I₃ − C)/4 = (1/4) × (3 −1 −1 ; −1 3 −1 ; −1 −1 3).
-3. Pour C × X = (3 ; 4 ; 1), X = C⁻¹ × (3 ; 4 ; 1) = (1/4) × (9 − 4 − 1 ; −3 + 12 − 1 ; −3 − 4 + 3) = (1 ; 2 ; −1).
+1. On calcule C² = (11 7 7 ; 7 11 7 ; 7 7 11), donc C² − 7C = −10I₃.
+2. On met C en facteur : C × (C − 7I₃) = −10I₃, donc C × ((7I₃ − C)/10) = I₃, et ((7I₃ − C)/10) × C = I₃ aussi, car C commute avec 7I₃ − C. La matrice C est inversible et C⁻¹ = (7I₃ − C)/10 = (1/10) × (4 −1 −1 ; −1 4 −1 ; −1 −1 4).
+3. Pour C × X = (4 ; 6 ; 0), X = C⁻¹ × (4 ; 6 ; 0) = (1/10) × (16 − 6 − 0 ; −4 + 24 − 0 ; −4 − 6 + 0) = (1 ; 2 ; −1).
 
 :::
 

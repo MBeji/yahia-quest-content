@@ -1,0 +1,136 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 2 ⭐⭐ : La croissance d'une population de virus",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Une population de virus évolue d'heure en heure : un virus jeune devient adulte à l'heure suivante ; un virus adulte reste adulte et génère un virus jeune ; aucun virus ne meurt.\nRelevé (jeunes ; adultes) :\nh = 1 : 1 ; 0\nh = 2 : 0 ; 1\nh = 3 : 1 ; 1\nh = 4 : 1 ; 2\nh = 5 : 2 ; 3\nh = 6 : 3 ; 5\nÀ une heure donnée, il y a J jeunes et A adultes. Quelles formules donnent les jeunes J' et les adultes A' de l'heure suivante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J' = J et A' = A + J"
+        },
+        {
+          "id": "b",
+          "text": "J' = A et A' = A + J"
+        },
+        {
+          "id": "c",
+          "text": "J' = A et A' = 2 × A"
+        },
+        {
+          "id": "d",
+          "text": "J' = J et A' = 2 × A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque adulte génère un jeune : J' = A. Les anciens adultes restent, et les anciens jeunes deviennent adultes : A' = A + J ✓. Contrôle entre h = 4 (1 ; 2) et h = 5 : J' = 2 et A' = 2 + 1 = 3. L'erreur typique est de garder les jeunes d'une heure sur l'autre, ou de doubler les adultes sans regarder les jeunes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une population de virus évolue d'heure en heure : un virus jeune devient adulte à l'heure suivante ; un virus adulte reste adulte et génère un virus jeune ; aucun virus ne meurt.\nRelevé (jeunes ; adultes) :\nh = 1 : 1 ; 0\nh = 2 : 0 ; 1\nh = 3 : 1 ; 1\nh = 4 : 1 ; 2\nh = 5 : 2 ; 3\nh = 6 : 3 ; 5\nOn complète le relevé. Quel est le nombre total de virus à h = 9 ?",
+      "answerKey": {
+        "value": 34,
+        "unit": "virus"
+      },
+      "explanation": "On prolonge le relevé heure par heure : h = 7 donne 5 jeunes et 8 adultes ; h = 8 donne 8 jeunes et 13 adultes ; h = 9 donne 13 jeunes et 21 adultes. Le total à h = 9 est 13 + 21 = 34 ✓. L'erreur typique est de ne donner que les adultes (21), ou de s'arrêter à h = 8 (21 aussi).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nLe module reçoit k (k ≥ 1) et doit retourner la première heure h où le nombre de virus dépasse k.\nu1 ← 1 ; u2 ← 1 ; h ← 2\nRépéter\n   u3 ← u1 + u2 ; u1 ← u2 ; u2 ← u3 ; h ← h + 1\nJusqu'à (condition)\nQuelle condition convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u2 ≥ k"
+        },
+        {
+          "id": "b",
+          "text": "u1 > k"
+        },
+        {
+          "id": "c",
+          "text": "u2 > k"
+        },
+        {
+          "id": "d",
+          "text": "u2 ≤ k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après chaque passage, u2 vaut U(h). On s'arrête au premier h où U(h) est strictement plus grand que k : u2 > k ✓. Avec u2 ≥ k, on s'arrête trop tôt quand k est un terme (pour k = 5, à h = 5, où il y a juste 5 virus). u1 > k teste le terme de l'heure précédente : on rend une heure de trop. u2 ≤ k est une condition pour continuer, pas pour s'arrêter.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nÀ partir de quelle heure h le nombre de virus dépasse-t-il k = 55 ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "En poursuivant la suite, on trouve U(10) = 55 et U(11) = 89. À h = 10, le nombre de virus atteint 55 mais ne le dépasse pas. Le premier total strictement supérieur à 55 est à h = 11 ✓. L'erreur typique est de répondre 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une population de virus évolue d'heure en heure : un virus jeune devient adulte à l'heure suivante ; un virus adulte reste adulte et génère un virus jeune ; aucun virus ne meurt.\nRelevé (jeunes ; adultes) :\nh = 1 : 1 ; 0\nh = 2 : 0 ; 1\nh = 3 : 1 ; 1\nh = 4 : 1 ; 2\nh = 5 : 2 ; 3\nh = 6 : 3 ; 5\nLe nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nPour h ≥ 3, quelle égalité donne le nombre J(h) de virus jeunes à l'heure h ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J(h) = U(h − 1)"
+        },
+        {
+          "id": "b",
+          "text": "J(h) = U(h) − 1"
+        },
+        {
+          "id": "c",
+          "text": "J(h) = U(h − 3)"
+        },
+        {
+          "id": "d",
+          "text": "J(h) = U(h − 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les premiers totaux sont U(1) = 1, U(2) = 1, U(3) = 2, U(4) = 3. Les jeunes des heures 3, 4, 5 et 6 sont 1, 1, 2 et 3 : ce sont ces totaux, avec un retard de deux heures ✓. U(h − 1) donnerait 2 jeunes à h = 4, au lieu de 1. U(h) − 1 convient à h = 3 mais donne 2 à h = 4. U(h − 3) n'existe pas à h = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nLe module reçoit k (k ≥ 1) et doit retourner la première heure h où le nombre de virus dépasse k.\nPour lesquelles de ces valeurs de k le module retourne-t-il h = 14 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "232"
+        },
+        {
+          "id": "b",
+          "text": "233"
+        },
+        {
+          "id": "c",
+          "text": "300"
+        },
+        {
+          "id": "d",
+          "text": "376"
+        },
+        {
+          "id": "e",
+          "text": "377"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le module rend 14 si le total dépasse k à l'heure 14 et pas avant : U(13) ≤ k < U(14). Or U(13) = 233 et U(14) = 377. Les valeurs 233, 300 et 376 conviennent ✓. Avec k = 232, le total dépasse déjà k à l'heure 13. Avec k = 377, le total de l'heure 14 atteint k sans le dépasser.",
+      "difficulty": 3
+    }
+  ]
+}

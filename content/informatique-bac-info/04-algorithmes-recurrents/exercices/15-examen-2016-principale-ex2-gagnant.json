@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2016 principale · Exercice 2 ⭐⭐⭐ : La grille de jeu et le module Gagnant",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nLe module Gagnant examine chaque groupe possible de 4 cases voisines, sur les lignes puis sur les colonnes, sans sortir de la matrice. Combien de groupes examine-t-il en tout pour N = 10 ?",
+      "answerKey": {
+        "value": 140,
+        "unit": "groupes"
+      },
+      "explanation": "Sur une ligne de 10 cases, un groupe de 4 peut commencer aux colonnes 1 à 7 : 7 groupes. Les 10 lignes en donnent 70. Les 10 colonnes en donnent 70 aussi. Le total est 140 ✓. L'erreur typique est de prendre N − 4 = 6 débuts, ou d'oublier un des deux sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nLes cases M[l, c] à M[l + 3, c] existent. Quelle condition est vraie exactement quand un même joueur les a toutes les quatre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[l,c] = M[l+1,c] ET M[l,c] = M[l+2,c] ET M[l,c] = M[l+3,c]"
+        },
+        {
+          "id": "b",
+          "text": "M[l,c] ≠ 0 ET M[l,c] = M[l,c+1] ET M[l,c] = M[l,c+2] ET M[l,c] = M[l,c+3]"
+        },
+        {
+          "id": "c",
+          "text": "M[l,c] ≠ 0 ET M[l+1,c] ≠ 0 ET M[l+2,c] ≠ 0 ET M[l+3,c] ≠ 0"
+        },
+        {
+          "id": "d",
+          "text": "M[l,c] ≠ 0 ET M[l,c] = M[l+1,c] ET M[l,c] = M[l+2,c] ET M[l,c] = M[l+3,c]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les quatre cases sont dans la même colonne : seul l'indice de ligne change. Elles doivent porter la même valeur, et cette valeur ne doit pas être 0 ✓. Sans le test ≠ 0, quatre cases vides donnent un gagnant. Tester seulement ≠ 0 accepte un mélange des deux joueurs. Faire varier c examine une ligne et non la colonne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nLa partie est nulle lorsque toutes les cases sont marquées sans qu'aucun joueur ait aligné 4 cases. Après la recherche, Res vaut 0 s'il n'y a aucun alignement, et NbVides compte les cases égales à 0. Quelle condition affiche « partie nulle » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Res = 0 OU NbVides = 0"
+        },
+        {
+          "id": "b",
+          "text": "Res = 0 ET NbVides = 0"
+        },
+        {
+          "id": "c",
+          "text": "Res = 0"
+        },
+        {
+          "id": "d",
+          "text": "NbVides = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut les deux faits à la fois : aucun gagnant (Res = 0) et grille pleine (NbVides = 0) ✓. Avec OU, une grille à peine commencée, sans gagnant, serait déclarée nulle. Res = 0 seul oublie les cases libres. NbVides = 0 seul déclare nulle une grille pleine qui a un gagnant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nUn élève parcourt une ligne L de cases avec ce code :\nnb ← 1\nPour c de 2 à 6 Faire\n   Si (L[c] = L[c−1]) ET (L[c] ≠ 0) Alors nb ← nb + 1\n   Fin Si\nFin Pour\nPour L = 1 1 0 1 1 1, quelle valeur a nb à la fin ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "nb passe à 2 pour c = 2. Il ne change pas pour c = 3 (case 0) ni pour c = 4 (1 après 0). Il passe à 3 pour c = 5, puis à 4 pour c = 6 ✓. L'élève annonce un gagnant, alors que la ligne n'a que 3 cases consécutives. Il manque la remise à 1 de nb quand la suite est coupée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nVoici M (N = 6), ligne par ligne :\nligne 1 : 0 0 1 0 0 0\nligne 2 : 0 0 2 0 0 0\nligne 3 : 0 1 2 1 0 0\nligne 4 : 0 2 2 1 0 0\nligne 5 : 1 2 2 2 1 0\nligne 6 : 1 2 1 1 2 0\nOn remplace une seule case de cette grille par 1. Pour lesquels de ces changements le premier joueur a-t-il 4 cases alignées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[5,4] ← 1"
+        },
+        {
+          "id": "b",
+          "text": "M[2,4] ← 1"
+        },
+        {
+          "id": "c",
+          "text": "M[6,2] ← 1"
+        },
+        {
+          "id": "d",
+          "text": "M[6,5] ← 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "M[5,4] ← 1 : la colonne 4 vaut 1 aux lignes 3, 4, 5 et 6 : quatre cases ✓. M[6,2] ← 1 : la ligne 6 devient 1 1 1 1 2 0 : quatre cases ✓. M[2,4] ← 1 : la colonne 4 n'a des 1 qu'aux lignes 2, 3 et 4, car M[5,4] vaut 2. M[6,5] ← 1 : la ligne 6 devient 1 2 1 1 1 0, avec trois 1 consécutifs seulement.",
+      "difficulty": 3
+    }
+  ]
+}

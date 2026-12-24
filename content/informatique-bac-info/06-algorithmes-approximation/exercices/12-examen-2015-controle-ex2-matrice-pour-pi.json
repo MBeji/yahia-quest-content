@@ -1,0 +1,142 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Exercice 2 ⭐⭐⭐ : Une matrice triangulaire pour approcher π",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On veut approcher π avec une matrice triangulaire M. On pose M[0,0] = 1. Pour chaque ligne L ≥ 1, M[L,C] est la somme des C derniers éléments de la ligne L−1, avec 0 ≤ C ≤ L.\n\nVoici la ligne 9, des colonnes 0 à 9 :\n0 ; 1385 ; 2770 ; 4094 ; 5296 ; 6320 ; 7120 ; 7664 ; 7936 ; 7936\n\nQue vaut M[10,3] ?",
+      "answerKey": {
+        "value": 23536
+      },
+      "explanation": "M[10,3] est la somme des 3 derniers éléments de la ligne 9 : 7664 + 7936 + 7936 = 23536. L'erreur typique est de prendre les 3 premiers éléments, ou l'élément de la colonne 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On veut approcher π avec une matrice triangulaire M. On pose M[0,0] = 1. Pour chaque ligne L ≥ 1, M[L,C] est la somme des C derniers éléments de la ligne L−1, avec 0 ≤ C ≤ L.\n\nQuelles égalités sont vraies pour toute ligne L ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[L,0] = 0"
+        },
+        {
+          "id": "b",
+          "text": "M[L,L] = M[L,L−1]"
+        },
+        {
+          "id": "c",
+          "text": "M[L,1] = M[L−1,L−1]"
+        },
+        {
+          "id": "d",
+          "text": "M[L,1] = M[L−1,1]"
+        },
+        {
+          "id": "e",
+          "text": "M[L,L] = somme de toute la ligne L−1"
+        },
+        {
+          "id": "f",
+          "text": "M[L,L] = 2 × M[L−1,L−1]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La somme de 0 élément vaut 0, donc M[L,0] = 0. Le dernier élément de la ligne L−1 est M[L−1,L−1] : c'est M[L,1]. La ligne L−1 a L éléments, donc M[L,L] les additionne tous. De M[L,L−1] à M[L,L], on ajoute seulement M[L−1,0], qui vaut 0.\nLes deux autres égalités échouent sur de petites lignes : la ligne 3 est 0 ; 1 ; 2 ; 2 et la ligne 4 est 0 ; 2 ; 4 ; 5 ; 5. L'erreur typique est de généraliser une égalité vue sur une seule ligne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un algorithme calcule un résultat par ligne d'une matrice. Il garde dans Rp le résultat de la ligne précédente et dans R celui de la ligne courante. Il doit s'arrêter lorsque la distance entre deux résultats consécutifs est inférieure ou égale à eps.\nOn observe R8 = 3,142238267… puis R9 = 3,141381048….\n\nQuelle fin de boucle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jusqu'à (R − Rp) ≤ eps"
+        },
+        {
+          "id": "b",
+          "text": "Jusqu'à Abs(R − Rp) ≤ eps"
+        },
+        {
+          "id": "c",
+          "text": "Jusqu'à Abs(R − Rp) > eps"
+        },
+        {
+          "id": "d",
+          "text": "Jusqu'à R ≤ eps"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un résultat peut être plus petit que le précédent : ici R9 − R8 est négatif. Il faut donc comparer la valeur absolue de la différence à eps.\nSans Abs, toute différence négative passe le test, même très grande. L'erreur typique est d'oublier la valeur absolue.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un calcul de π produit un résultat R_L par ligne L. Il s'arrête lorsque la distance entre R_L et R_L−1 est inférieure ou égale à eps.\nOn lit R8 = 3,142238267… et R9 = 3,141381048…, soit une différence d'environ 0,000857.\n\nPour quelles valeurs de eps la condition d'arrêt est-elle vraie à la ligne 9 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "eps = 10⁻²"
+        },
+        {
+          "id": "b",
+          "text": "eps = 10⁻³"
+        },
+        {
+          "id": "c",
+          "text": "eps = 9 × 10⁻⁴"
+        },
+        {
+          "id": "d",
+          "text": "eps = 5 × 10⁻⁴"
+        },
+        {
+          "id": "e",
+          "text": "eps = 10⁻⁴"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Il faut 0,000857 ≤ eps. C'est vrai pour 0,01, pour 0,001 et pour 0,0009. C'est faux pour 0,0005 et pour 0,0001. L'erreur typique est de comparer les exposants sans écrire les nombres décimaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut approcher π avec une matrice triangulaire M. On pose M[0,0] = 1. Pour chaque ligne L ≥ 1, M[L,C] est la somme des C derniers éléments de la ligne L−1, avec 0 ≤ C ≤ L.\n\nPour éviter d'additionner C éléments à chaque case, on déduit M[L,C] de la case M[L,C−1], pour 1 ≤ C ≤ L.\n\nQuelle instruction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M[L,C] ← M[L,C−1] + M[L−1,C]"
+        },
+        {
+          "id": "b",
+          "text": "M[L,C] ← M[L,C−1] + M[L−1,C−1]"
+        },
+        {
+          "id": "c",
+          "text": "M[L,C] ← M[L,C−1] + M[L−1,L−C]"
+        },
+        {
+          "id": "d",
+          "text": "M[L,C] ← M[L,C−1] + M[L−1,L−C+1]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne L−1 occupe les colonnes 0 à L−1. Ses C derniers éléments vont de la colonne L−C à la colonne L−1. Les C−1 derniers sont déjà dans M[L,C−1] : il manque M[L−1,L−C].\nContrôle : M[6,3] = M[6,2] + M[5,3] = 32 + 14 = 46. L'erreur typique est de parcourir la ligne précédente depuis la gauche.",
+      "difficulty": 3
+    }
+  ]
+}

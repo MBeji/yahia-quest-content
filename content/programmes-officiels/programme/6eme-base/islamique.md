@@ -1863,6 +1863,8 @@ Aucun passage illisible (`[?]`) dans la partie B. Points douteux, laissés tels 
 - Hadith du الاعتدال : le texte de PDF 96 est correct, celui de PDF 48 (A § 4.17) a des coquilles. Prendre PDF 96.
 - « من كان يؤمن بالله ورسوله فليكرم ضيفه » : imprimé sans rapporteur.
 - Les rapporteurs sont ceux du guide ; leur exactitude n'a pas été vérifiée.
+- Deux attributions douteuses, relevées par l'audit des chapitres (2026-12-23) : « يجزي في الوضوء رطلان من ماء », donné à مسلم, est rapporté par الترمذي (dit غريب) et أحمد d'après une recherche web ; « كل المسلم على المسلم حرام… », donné à البخاري, serait chez مسلم (de mémoire, non vérifié). Le contenu cite le premier avec « يُروى » et aucun des deux avec son rapporteur.
+- PDF 42 (unité البيئة) : les chiffres de l'extrait « روح الدين الإسلامي » sur la chaleur du soleil ne sont pas défendables comme faits ; le contenu les a remplacés par une formule sans chiffre.
 
 **Versets sans texte vocalisé dans le guide** : المائدة 6, آل عمران 18, البقرة 184 et الجمعة 9 (A § 5.5) ne sont imprimés que non vocalisés ou par leur seule référence. Ne pas en imprimer le texte dans le contenu : référence et sens en prose (règle 3 de la section 3 « Règles de citation »). البقرة 183 est vocalisée en A (PDF 62).
 

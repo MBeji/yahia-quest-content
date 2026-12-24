@@ -50,3 +50,17 @@ l'auditeur a comparé les missions entre elles et aux missions des autres sectio
   fausse ; 6 majeurs et 15 mineurs, tous corrigés et revérifiés.
 - **Tranche 4 (2026-12-23)** : chapitre 05, missions 16 à 26, 70 questions. Audit indépendant : 0 clé
   fausse ; 3 majeurs et 13 mineurs, tous corrigés et revérifiés.
+- **Tranche 5 (2026-12-23)** : chapitre 07, missions 05 à 17, 58 questions. Audit indépendant : 0 clé
+  fausse ; 5 majeurs et 10 mineurs ; un correctif refusé (il livrait une autre question), les autres
+  appliqués et revérifiés.
+- **Tranche 6 (2026-12-23)** : chapitre 07, missions 18 à 29, 58 questions. Audit indépendant : 0 clé
+  fausse ; 7 majeurs et 17 mineurs, tous corrigés et revérifiés.
+- **Tranche 7 (2026-12-23)** : chapitre 08, 17 missions, 75 questions. Audit indépendant : 0 clé
+  fausse ; 5 majeurs et 16 mineurs, tous corrigés et revérifiés.
+- **Tranche 8 (2026-12-23)** : chapitre 09, 13 missions, 55 questions. Audit indépendant : 0 clé
+  fausse ; 3 majeurs et 9 mineurs, tous corrigés et revérifiés.
+- **Tranche 9 (2026-12-23)** : chapitre 10, missions 05 à 17, 65 questions. Audit indépendant : 0 clé
+  fausse ; 4 majeurs et 8 mineurs, tous corrigés et revérifiés.
+- **Tranche 10 (2026-12-23)** : chapitre 10, missions 18 à 29, 59 questions. Audit indépendant : 0 clé
+  fausse ; 1 bloquant (une seconde option juste), 4 majeurs et 11 mineurs, tous corrigés et revérifiés.
+  Les 124 missions prévues sont écrites (626 questions).
