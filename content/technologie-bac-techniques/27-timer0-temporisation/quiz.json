@@ -1,0 +1,170 @@
+{
+  "title": "Test de compréhension ⭐ : le Timer0 et ses cycles",
+  "questions": [
+    {
+      "prompt": "TMR0 du Timer0 (PIC 16F876A) vaut 255. Il reçoit une impulsion de plus. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TMR0 reste à 255 et l'indicateur T0IF passe à 1"
+        },
+        {
+          "id": "b",
+          "text": "TMR0 passe à 256 et l'indicateur T0IF reste à 0"
+        },
+        {
+          "id": "c",
+          "text": "TMR0 revient à 0 et l'indicateur T0IF passe à 1"
+        },
+        {
+          "id": "d",
+          "text": "TMR0 revient à 0 et l'indicateur T0IF reste à 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "TMR0 est sur 8 bits : après 255 vient 0, c'est le débordement, et le matériel met T0IF à 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En mode temporisateur, qu'est-ce qui fait avancer le Timer0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'horloge interne, tirée de l'oscillateur et divisée par 4"
+        },
+        {
+          "id": "b",
+          "text": "Les impulsions reçues d'un capteur sur la broche RA4/T0CKI"
+        },
+        {
+          "id": "c",
+          "text": "Les fronts du signal appliqué à l'entrée d'interruption RB0/INT"
+        },
+        {
+          "id": "d",
+          "text": "Les passages successifs du programme dans la boucle infinie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En mode temporisateur (T0CS = 0), TMR0 compte l'horloge Fosc/4, éventuellement prédivisée. RA4/T0CKI sert au mode compteur.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque bit d'OPTION_REG à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "T0CS"
+        },
+        {
+          "id": "l2",
+          "text": "T0SE"
+        },
+        {
+          "id": "l3",
+          "text": "PSA"
+        },
+        {
+          "id": "l4",
+          "text": "PS2, PS1, PS0"
+        },
+        {
+          "id": "r1",
+          "text": "Choisir le front compté sur RA4"
+        },
+        {
+          "id": "r2",
+          "text": "Choisir la source des impulsions du Timer0"
+        },
+        {
+          "id": "r3",
+          "text": "Régler la valeur du prédiviseur"
+        },
+        {
+          "id": "r4",
+          "text": "Mettre ou non le prédiviseur sur le Timer0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "T0CS choisit la source (interne ou RA4), T0SE le front sur RA4, PSA décide si le prédiviseur agit sur le Timer0, PS2-PS0 en règlent la valeur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans OPTION_REG, on a PSA = 0 et PS2 PS1 PS0 = 110. Quelle est la valeur du prédiviseur DIV ?",
+      "answerKey": {
+        "value": 128
+      },
+      "explanation": "La table va de 000 (DIV = 2) à 111 (DIV = 256), en doublant à chaque fois : 110 donne DIV = 128.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fréquence de l'oscillateur ne change pas et DIV passe de 32 à 64. Comment évolue la durée d'un cycle de comptage du Timer0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est divisée par 2"
+        },
+        {
+          "id": "b",
+          "text": "Elle est multipliée par 4"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne change pas"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Tc = 256 × DIV × 4 / Fosc est proportionnelle à DIV : doubler DIV multiplie la durée du cycle par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un programme surveille le Timer0 sans interruption. Après avoir détecté T0IF = 1, quelle instruction faut-il pour repérer le débordement suivant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "INTCON.T0IE = 0;"
+        },
+        {
+          "id": "b",
+          "text": "INTCON.T0IF = 0;"
+        },
+        {
+          "id": "c",
+          "text": "OPTION_REG.T0CS = 0;"
+        },
+        {
+          "id": "d",
+          "text": "TMR0 = 255;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le matériel met T0IF à 1 mais ne l'efface jamais : c'est au programme de le remettre à 0. T0IE autorise une interruption, T0CS choisit l'horloge.",
+      "difficulty": 2
+    }
+  ]
+}

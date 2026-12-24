@@ -1,0 +1,194 @@
+{
+  "title": "🏛️ Bac 2015 principale · Machine à pain ⭐⭐ : ports, afficheur LCD et boutons",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Machine à pain (bac 2015, session principale). Un PIC16F876A, programmé en MikroPascal, a sur son port A un capteur (RA0) et les boutons Menu (RA2), « + » (RA3), « − » (RA4) et Start (RA5). Le programme exécute ADCON1:=$87; . Comment les broches du port A sont-elles alors configurées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En numérique, les boutons sont lus en 0 ou 1"
+        },
+        {
+          "id": "b",
+          "text": "En analogique, résultat justifié à droite"
+        },
+        {
+          "id": "c",
+          "text": "En analogique, résultat justifié à gauche"
+        },
+        {
+          "id": "d",
+          "text": "En sorties, pour alimenter les quatre boutons"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "$87 = 1000 0111 : PCFG = 0111 est de la forme 011x, donc le port A est numérique. Le sens entrée ou sortie ne dépend pas de ADCON1 mais de TRISA.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine à pain (bac 2015). Selon le programme choisi, l'afficheur LCD indique son nom : 1 pain normal, 2 pain léger, 3 pain complet, 4 pain sucré, 5 pain express, 6 pâté, 7 cake, 8 gâteau, 9 produit à cuire. Dans « case prog of », quelle instruction complète le cas 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LCD_out(1,6,'PATE');"
+        },
+        {
+          "id": "b",
+          "text": "LCD_out(1,6,'CAKE');"
+        },
+        {
+          "id": "c",
+          "text": "LCD_out(7,6,'CAKE');"
+        },
+        {
+          "id": "d",
+          "text": "LCD_out(1,6,'GATEAU');"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le programme 7 est « Cake ». LCD_out reçoit la ligne, la colonne puis le texte : dans LCD_out(1,6,…) on écrit en ligne 1, colonne 6, et le numéro du programme n'est pas la ligne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine à pain (bac 2015, session principale). Un PIC16F876A, programmé en MikroPascal, a sur son port A un capteur (RA0) et les boutons Menu (RA2), « + » (RA3), « − » (RA4) et Start (RA5). La variable menu est testée par « if menu=1 ». Quelle déclaration convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "menu : sbit at RB2_bit;"
+        },
+        {
+          "id": "b",
+          "text": "menu : sbit at RA3_bit;"
+        },
+        {
+          "id": "c",
+          "text": "menu : sbit at RA2_bit;"
+        },
+        {
+          "id": "d",
+          "text": "menu : sbit at TRISA2_bit;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bouton Menu est relié à RA2 : la variable désigne ce bit du port A. TRISA2_bit ne donne que le sens de la broche, et RA3 est le bouton « + ».",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain (bac 2015). Sur le port C d'un PIC16F876A : RC0 commande l'avertisseur, RC2 la résistance chauffante, RC6 et RC7 le moteur ; les broches non connectées sont considérées comme des entrées. Un bit de TRISC à 1 met la broche en entrée. Quelle valeur décimale faut-il écrire dans TRISC ?",
+      "answerKey": {
+        "value": 58
+      },
+      "explanation": "RC0, RC2, RC6 et RC7 sont des sorties (bits à 0) ; RC1, RC3, RC4 et RC5, non connectées, sont des entrées (bits à 1) : 0011 1010, soit $3A = 2 + 8 + 16 + 32 = 58.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Machine à pain (bac 2015). L'afficheur LCD est câblé ainsi : RS sur RB0, E sur RB1, D4 à D7 sur RB2 à RB5 dans l'ordre. Associe chaque déclaration MikroPascal à ce qui la complète après « sbit at ».",
+      "options": [
+        {
+          "id": "l1",
+          "text": "LCD_D6_Direction"
+        },
+        {
+          "id": "l2",
+          "text": "LCD_D4"
+        },
+        {
+          "id": "l3",
+          "text": "LCD_D5_Direction"
+        },
+        {
+          "id": "l4",
+          "text": "LCD_D7_Direction"
+        },
+        {
+          "id": "r1",
+          "text": "TRISB4_bit"
+        },
+        {
+          "id": "r2",
+          "text": "RB2_bit"
+        },
+        {
+          "id": "r3",
+          "text": "TRISB3_bit"
+        },
+        {
+          "id": "r4",
+          "text": "TRISB5_bit"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "D4 est sur RB2, D6 sur RB4. Les déclarations « Direction » désignent le bit de TRISB de la même broche : D5 est sur RB3, donc TRISB3_bit ; D7 est sur RB5, donc TRISB5_bit. Pour D6, c'est donc TRISB4_bit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine à pain (bac 2015). Chaque appui sur Menu exécute prog:=prog+1; . Après le programme 9, un nouvel appui revient directement au programme 1. Quelle instruction le réalise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if prog>9 then prog := 0;"
+        },
+        {
+          "id": "b",
+          "text": "if prog>9 then prog := 9;"
+        },
+        {
+          "id": "c",
+          "text": "if prog>=9 then prog := 1;"
+        },
+        {
+          "id": "d",
+          "text": "if prog>9 then prog := 1;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand prog atteint 10, on le ramène à 1. La valeur 0 afficherait « arrêt machine », et le test prog>=9 ferait sauter le programme 9.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain (bac 2015), programme 9. La durée C1 vaut 5 min. Chaque appui sur « + » ajoute 1 puis exécute « if C1 > 30 then C1:=30; ». Chaque appui sur « − » retire 1 puis exécute « if C1 < 5 then C1:=5; ». L'utilisateur appuie 28 fois sur « + », puis 4 fois sur « − ». Quelle est la valeur finale de C1, en minutes ?",
+      "answerKey": {
+        "value": 26,
+        "unit": "min"
+      },
+      "explanation": "Les 25 premiers appuis mènent C1 de 5 à 30 ; les 3 suivants la laissent à 30, à cause de la borne. Puis 4 appuis sur « − » donnent 30 − 4 = 26. Additionner sans borne donnerait 29.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain (bac 2015). C1 vaut 5 ; le programme exécute bytetostr(C1,temps); puis LCD_out(2,8,temps); . bytetostr produit un texte de trois caractères, complété par des espaces à gauche. En quelle colonne du LCD apparaît le chiffre 5 ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Le texte de 5 est « 2 espaces puis 5 ». Écrit à partir de la colonne 8, il met les espaces en colonnes 8 et 9 et le chiffre 5 en colonne 10.",
+      "difficulty": 3
+    }
+  ]
+}

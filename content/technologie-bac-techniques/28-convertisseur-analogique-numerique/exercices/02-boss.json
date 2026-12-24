@@ -1,0 +1,137 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : mesurer, convertir, réguler",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "36-43",
+    "items": [
+      "Activité 3 (questions 1.6, 2)",
+      "Activité 4 (questions 1 à 5)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un élève veut convertir en pixels le mot Nx (de 0 à 1023) d'un écran de 240 pixels de large. Il écrit, en MikroC : Px = (240 / 1023) * Nx;\nQuel que soit le point touché, Px vaut 0. Quelle en est la cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La variable Nx dépasse la valeur 1023 à chaque tour"
+        },
+        {
+          "id": "b",
+          "text": "La division de deux entiers donne 0 avant le produit"
+        },
+        {
+          "id": "c",
+          "text": "L'écran n'a que 240 pixels, il fallait 320 à la place"
+        },
+        {
+          "id": "d",
+          "text": "La multiplication est faite avant la division ici"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre parenthèses, 240 et 1023 sont des entiers : leur quotient est tronqué à 0, et 0 × Nx vaut toujours 0. Il faut écrire (240.0 / 1023.0) * Nx pour calculer avec des réels.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une sonde est étalonnée ainsi (valeurs d'illustration) : la température vaut 30 °C quand N = 0 et 90 °C quand N = 1023, et varie de façon affine. Le programme lit N = 920. Quelle est la température, en °C, arrondie au dixième ?",
+      "answerKey": {
+        "value": 84.0,
+        "tolerance": 0.05,
+        "unit": "°C"
+      },
+      "explanation": "b = 30 et a = (90 − 30) / 1023 = 60/1023. T = 60 × 920 / 1023 + 30 ≈ 53,96 + 30 = 83,96, soit 84 °C au dixième. Oublier b donnerait 54,0 °C, et utiliser 90/1023 sans b donnerait 80,9 °C.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un chauffage suit la règle : marche si Te < Tc − 4, arrêt si Te > Tc + 4, sinon état inchangé. Tc = 50 °C et la résistance est arrêtée avant le premier relevé. Six relevés successifs de Te sont proposés comme réponses. À quels relevés la résistance est-elle en marche après le test ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1er relevé : 44 °C"
+        },
+        {
+          "id": "b",
+          "text": "2e relevé : 48 °C"
+        },
+        {
+          "id": "c",
+          "text": "3e relevé : 52 °C"
+        },
+        {
+          "id": "d",
+          "text": "4e relevé : 55 °C"
+        },
+        {
+          "id": "e",
+          "text": "5e relevé : 51 °C"
+        },
+        {
+          "id": "f",
+          "text": "6e relevé : 45 °C"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "Les seuils sont 46 et 54 °C. 44 < 46 : marche ; 48 et 52 sont entre les seuils, la marche est conservée ; 55 > 54 : arrêt ; 51 est entre les seuils, l'arrêt est conservé ; 45 < 46 : marche.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec une consigne Tc, un programme MikroC contient dans sa boucle :\nif (Te < Tc - 2) RC0_bit = 1;\nelse RC0_bit = 0;\nOn voulait : marche sous Tc − 2, arrêt au-dessus de Tc + 2, état conservé entre les deux. Quel est l'effet réel de ce programme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'arrêt n'a lieu qu'au-dessus de Tc + 2, comme prévu"
+        },
+        {
+          "id": "b",
+          "text": "La marche n'a lieu que si Te dépasse Tc + 2"
+        },
+        {
+          "id": "c",
+          "text": "La résistance s'arrête dès que Te atteint Tc − 2"
+        },
+        {
+          "id": "d",
+          "text": "L'état précédent est conservé entre les seuils"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le else exécute RC0_bit = 0 dès que la condition Te < Tc − 2 est fausse, donc dès Te ≥ Tc − 2. Le seuil Tc + 2 n'apparaît nulle part et la mémoire entre les seuils est perdue ; il faut deux if séparés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec ADCON1 = 0x00 (justification à gauche), on lit après conversion ADRESH = 1100 0100 et ADRESL = 1000 0000 en binaire. Quelle est la valeur N sur dix bits, en décimal ?",
+      "answerKey": {
+        "value": 786
+      },
+      "explanation": "À gauche, ADRESH contient les 8 bits forts : 1100 0100 = 196. Les 2 bits faibles sont en haut d'ADRESL : 10 = 2. N = 196 × 4 + 2 = 786. Les réunir à la façon de la justification à droite donnerait un nombre supérieur à 1023.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un écran tactile de 240 pixels de large, Px = Nx × 240/1023 et Nx = 1023 × Vx/5. Quelle tension Vx, en volts, correspond au point Px = 156 ? Garde les valeurs exactes pendant le calcul.",
+      "answerKey": {
+        "value": 3.25,
+        "tolerance": 0.01,
+        "unit": "V"
+      },
+      "explanation": "Nx = 156 × 1023 / 240, puis Vx = 5 × Nx / 1023 = 5 × 156 / 240 = 3,25 V. Le nombre 1023 se simplifie : la tension est la même fraction de 5 V que le pixel de 240.",
+      "difficulty": 3
+    }
+  ]
+}

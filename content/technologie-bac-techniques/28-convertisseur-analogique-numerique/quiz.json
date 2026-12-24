@@ -1,0 +1,157 @@
+{
+  "title": "Test de compréhension ⭐ : convertir une tension en nombre",
+  "questions": [
+    {
+      "prompt": "Parmi ces grandeurs reliées à un microcontrôleur, laquelle est un signal analogique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'état d'un bouton poussoir, qui est relâché ou bien enfoncé"
+        },
+        {
+          "id": "b",
+          "text": "Le niveau d'une broche de sortie qui allume une LED"
+        },
+        {
+          "id": "c",
+          "text": "La tension du curseur d'un potentiomètre, de 0 à 5 V"
+        },
+        {
+          "id": "d",
+          "text": "Le mot de dix bits que rend le convertisseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un signal analogique peut prendre toutes les valeurs d'un intervalle : c'est le cas de la tension du curseur. Le bouton et la sortie LED n'ont que deux états, et le mot de dix bits est un nombre entier, donc une information numérique.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un C.A.N 10 bits convertit 0 à 5 V en un nombre de 0 à 1023. Quelle valeur N obtient-on pour une tension de 1 V ? Donner la partie entière.",
+      "answerKey": {
+        "value": 204
+      },
+      "explanation": "N = 1023 × V / 5 = 1023 × 1 / 5 = 204,6 ; la partie entière demandée est 204. Prendre 1024 ou arrondir à 205 ne respecte pas la relation ou la consigne.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque instruction MikroC à ce qu'elle fait.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "ADC_Init();"
+        },
+        {
+          "id": "l2",
+          "text": "N = ADC_Read(1);"
+        },
+        {
+          "id": "l3",
+          "text": "IntToStr(N, txt);"
+        },
+        {
+          "id": "l4",
+          "text": "lcd_out(2, 1, txt);"
+        },
+        {
+          "id": "r1",
+          "text": "initialise le module de conversion"
+        },
+        {
+          "id": "r2",
+          "text": "convertit la tension du canal AN1"
+        },
+        {
+          "id": "r3",
+          "text": "change le nombre N en texte"
+        },
+        {
+          "id": "r4",
+          "text": "écrit le texte en ligne 2, colonne 1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "ADC_Init prépare le convertisseur ; ADC_Read(1) lit le canal 1, c'est-à-dire AN1 ; IntToStr transforme l'entier en caractères ; lcd_out reçoit la ligne puis la colonne, soit ici ligne 2 et colonne 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle valeur de ADCON1 laisse le port A analogique avec un résultat justifié à droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0x80"
+        },
+        {
+          "id": "b",
+          "text": "0x00"
+        },
+        {
+          "id": "c",
+          "text": "0x87"
+        },
+        {
+          "id": "d",
+          "text": "0x86"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "0x80 = 1000 0000 : ADFM = 1 (justification à droite) et PCFG = 0000 (port A analogique). 0x00 justifie à gauche, et 0x86 ou 0x87 ont PCFG = 011x, donc un port numérique.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le C.A.N 10 bits d'un PIC couvre 0 à 5 V. Le programme lit N = 818. Quelle est la tension d'entrée, en volts, arrondie au centième ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "V = 5 × N / 1023 = 5 × 818 / 1023 ≈ 3,998, soit 4 V au centième (4,00 V). Calculer 818 × 5 / 1024 donnerait 3,99 V : le dénominateur est 1023, la plus grande valeur de N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un PIC 16F877A, un capteur est branché sur la broche RA3, qui est la broche numéro 5 du boîtier. Quelle instruction le lit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N = ADC_Read(5);"
+        },
+        {
+          "id": "b",
+          "text": "N = ADC_Read(4);"
+        },
+        {
+          "id": "c",
+          "text": "N = ADC_Read(0);"
+        },
+        {
+          "id": "d",
+          "text": "N = ADC_Read(3);"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "RA3 est le canal AN3, et la fonction attend le numéro du canal : ADC_Read(3). Le 5 est le numéro de la broche du boîtier, le canal 4 correspond à RA5 et le canal 0 à RA0.",
+      "difficulty": 2
+    }
+  ]
+}

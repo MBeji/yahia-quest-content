@@ -5147,7 +5147,11 @@ entières et elles sont à Mohamed :
 
 Audit question par question : 877 questions re-résolues (41 par chapitre pour 01-12 et 35 pour 13-23). Trois clés fausses,
 corrigées (`14` 02-boss Q2 et 05-entrainement Q5, `18` 04-defi Q3), ainsi que les règles fausses du cours.
-Ce qui suit est **seulement listé** : écarts de couverture ou de chapitrage, rien n'a été réécrit.
+Ce qui suit listait les écarts de couverture ou de chapitrage. **Arbitrage de Mohamed du 2026-12-24** : « Ajoute les notions
+manquantes, puis déplace le contenu hors programme. »
+
+**Lot 1, traité le 2026-12-24** : chaque notion manquante des deux tableaux est enseignée dans le cours de son chapitre, puis
+testée dans une mission neuve (`07-…` pour 01-04 et 08-12, `06-…` pour 13-20, 22 et 23). La colonne « État » dit le reste.
 
 **Chapitrage**
 
@@ -5161,44 +5165,44 @@ Ce qui suit est **seulement listé** : écarts de couverture ou de chapitrage, r
 
 **Notions du guide `501802` non servies**
 
-| Chapitre | Manque |
-| --- | --- |
-| 01 | نعت مركّب إضافيّ ou موصوليّ (p. 49-50) ; تعدّد النعت |
-| 02 | «عامّة», «بنفسه» ; إنّ، القسم، قد comme procédés de توكيد |
-| 03 | اسم الإشارة + معرّف بأل comme بدل (p. 57) |
-| 04 | الفاء pour la cause ; العطف sans حرف ; حروف الاستئناف (p. 35) |
-| 09 | «خير» et «شرّ» comme noms de تفضيل (p. 126) |
-| 10 | «ناقوس», «ماعون» (`101806` p. 131) ; lieux et outils par le seul lexique ; مُفَعِّل comme outil (p. 134) |
-| 11 | de la مبالغة au nom de métier (p. 123) |
-| 12 | فَعْلَلَ ← فَعْلَلة / فِعْلال (p. 118) ; ضوابط du مصدر الثلاثيّ par le sens (p. 116) ; اسم الجمع (p. 150) |
-| 13, 14 | «لَوْ», cinquième موصول حرفيّ (p. 24, 93-94) |
-| 16 | مفعول أوّل ou ثانٍ مركّب موصوليّ (p. 93) |
-| 17 | مبتدأ مركّب نعتيّ à نعت إسناديّ (p. 84) ; صلة réduite |
-| 18 | خبر شبه إسناديّ (p. 85) ; aucun exemple de خبر موصوليّ حرفيّ |
-| 22 | حرف الجرّ + «أنَّ» et «لِكَيْ» (p. 96-97), sans leçon propre |
-| 23 | les trois روابط de l'اسميّة non temporelle : واو, ضمير, les deux (p. 101) |
+| Chapitre | Manque | État |
+| --- | --- | --- |
+| 01 | نعت مركّب إضافيّ ou موصوليّ (p. 49-50) ; تعدّد النعت | ajouté |
+| 02 | «عامّة», «بنفسه» ; إنّ، القسم، قد comme procédés de توكيد | ajouté |
+| 03 | اسم الإشارة + معرّف بأل comme بدل (p. 57) | ajouté |
+| 04 | الفاء pour la cause ; العطف sans حرف ; حروف الاستئناف (p. 35) | ajouté |
+| 09 | «خير» et «شرّ» comme noms de تفضيل (p. 126) | ajouté |
+| 10 | «ناقوس», «ماعون» (`101806` p. 131) ; lieux et outils par le seul lexique ; مُفَعِّل comme outil (p. 134) | ajouté |
+| 11 | de la مبالغة au nom de métier (p. 123) | ajouté |
+| 12 | فَعْلَلَ ← فَعْلَلة / فِعْلال (p. 118) ; ضوابط du مصدر الثلاثيّ par le sens (p. 116) ; اسم الجمع (p. 150) | ajouté |
+| 13, 14 | «لَوْ», cinquième موصول حرفيّ (p. 24, 93-94) | ajouté |
+| 16 | مفعول أوّل ou ثانٍ مركّب موصوليّ (p. 93) | ajouté |
+| 17 | مبتدأ مركّب نعتيّ à نعت إسناديّ (p. 84) ; صلة réduite | ajouté |
+| 18 | خبر شبه إسناديّ (p. 85) ; aucun exemple de خبر موصوليّ حرفيّ | ajouté |
+| 22 | حرف الجرّ + «أنَّ» et «لِكَيْ» (p. 96-97), sans leçon propre | ajouté |
+| 23 | les trois روابط de l'اسميّة non temporelle : واو, ضمير, les deux (p. 101) | ajouté |
 
-**Exercices et formes de `101808` non servis** (confrontation du 2026-12-24 à la fiche terminée ; listé seulement)
+**Exercices et formes de `101808` non servis** (confrontation du 2026-12-24 à la fiche terminée)
 
-| Chapitre | Manque |
-| --- | --- |
-| 02 | sans appui dans `101808` : كلا / كلتا et le توكيد لفظيّ (le manuel ne montre que « جميعهنّ », p.52) |
-| 07 | analyse de « أفعِلْ به » : le guide `501902` (p.35, 9ᵉ) fait du nom un مفعول به, le chapitre un فاعل et signale l'autre analyse |
-| 08 | transformer une phrase simple en مركّبة et l'inverse (p.8-12) ; nature اسميّ / فعليّ du مركّب إسناديّ (p.15) |
-| 08, 13-15 | analyse par « الصناديق » (p.17, 22, 27, 32) |
-| 09 | aucune question sur مقارنة / تفضيل مطلق (p.130-135) ; أفعل de تفضيل ou صفة مشبّهة (p.133) ; خير et شرّ (p.130-135) |
-| 10 | temps et lieu par le lexique ou la dérivation (p.118, 121-122) ; القرينة صناعيّة / معنويّة (p.117) |
-| 11 | مِفْعِيل (p.137, 140), فِعْلال et فَعِل (p.140) ; cinq des neuf أوزان sans question |
-| 13 | « أيّ » dans la liste des موصولات (p.19-20) |
-| 13, 15 | اختزال du مركّب موصوليّ par un مشتقّ (p.22, 31) ; نائب الفاعل en جارّ ومجرور (p.30-31) |
-| 16 | درى n'est dans aucune des trois catégories (p.39) ; « أنْ » sans exemple (p.38) |
-| 17 | اسم كان / ليس / لعلّ en مركّب موصوليّ (p.43-45) ; مشتقّ ou مصدر ↔ موصوليّ (p.44-47) |
-| 18 | rendre complexe une اسميّة par son خبر (p.50, 55) ; خبر de لكنّ، لعلّ، ليس |
-| 19 | exemple de كاد + أنْ (p.57, 59) ; وضع، عمل، انبرى، قارب ; conjugaison de أوشك (p.58) |
-| 20 | إسناد اسميّ dans le مفعول فيه (p.66) ; لمّا، إذ، بينما، منذ (p.63-69) |
-| 21 | le تأكيد, servi, n'est pas nommé dans la leçon (p.70-75) |
-| 22 | transformation d'un مصدر en « حتّى » + مضارع (p.77) |
-| 23 | واو المعيّة (p.85) ; la règle « نكرة ← نعت، معرفة ← حال », servie, n'est pas dans la leçon |
+| Chapitre | Manque | État |
+| --- | --- | --- |
+| 02 | sans appui dans `101808` : كلا / كلتا et le توكيد لفظيّ (le manuel ne montre que « جميعهنّ », p.52) | remarque : rien à ajouter ; contenu gardé, sans appui dans `101808` |
+| 07 | analyse de « أفعِلْ به » : le guide `501902` (p.35, 9ᵉ) fait du nom un مفعول به, le chapitre un فاعل et signale l'autre analyse | remarque : rien à ajouter ; le chapitre donne les deux analyses |
+| 08 | transformer une phrase simple en مركّبة et l'inverse (p.8-12) ; nature اسميّ / فعليّ du مركّب إسناديّ (p.15) | ajouté |
+| 08, 13-15 | analyse par « الصناديق » (p.17, 22, 27, 32) | ajouté (figures en boîtes) |
+| 09 | aucune question sur مقارنة / تفضيل مطلق (p.130-135) ; أفعل de تفضيل ou صفة مشبّهة (p.133) ; خير et شرّ (p.130-135) | ajouté |
+| 10 | temps et lieu par le lexique ou la dérivation (p.118, 121-122) ; القرينة صناعيّة / معنويّة (p.117) | ajouté |
+| 11 | مِفْعِيل (p.137, 140), فِعْلال et فَعِل (p.140) ; cinq des neuf أوزان sans question | ajouté |
+| 13 | « أيّ » dans la liste des موصولات (p.19-20) | ajouté |
+| 13, 15 | اختزال du مركّب موصوليّ par un مشتقّ (p.22, 31) ; نائب الفاعل en جارّ ومجرور (p.30-31) | ajouté |
+| 16 | درى n'est dans aucune des trois catégories (p.39) ; « أنْ » sans exemple (p.38) | ajouté |
+| 17 | اسم كان / ليس / لعلّ en مركّب موصوليّ (p.43-45) ; مشتقّ ou مصدر ↔ موصوليّ (p.44-47) | ajouté |
+| 18 | rendre complexe une اسميّة par son خبر (p.50, 55) ; خبر de لكنّ، لعلّ، ليس | ajouté |
+| 19 | exemple de كاد + أنْ (p.57, 59) ; وضع، عمل، انبرى، قارب ; conjugaison de أوشك (p.58) | ajouté |
+| 20 | إسناد اسميّ dans le مفعول فيه (p.66) ; لمّا، إذ، بينما، منذ (p.63-69) | ajouté |
+| 21 | le تأكيد, servi, n'est pas nommé dans la leçon (p.70-75) | remarque : rien à ajouter |
+| 22 | transformation d'un مصدر en « حتّى » + مضارع (p.77) | ajouté |
+| 23 | واو المعيّة (p.85) ; la règle « نكرة ← نعت، معرفة ← حال », servie, n'est pas dans la leçon | واو المعيّة ajoutée ; la règle « نكرة ← نعت » : remarque, rien à ajouter |
 
 **Tranché sur l'image de `101808`** (2026-12-24, agrandissements de 250 à 1200 dpi ; citations complètes au § 2 octies)
 

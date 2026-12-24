@@ -1,0 +1,189 @@
+{
+  "title": "🏛️ Bac 2009 contrôle · Pots de miel ⭐⭐⭐ : GRAFCET, TRIS et programme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Les pots viennent d'arriver sous les buses. Le remplissage se fait par la rentrée puis la sortie du vérin C2 ; comme un fil de miel reste entre buses et pots à la fin du remplissage, une temporisation de 15 s a été ajoutée. Remets la suite du cycle dans l'ordre.",
+      "options": [
+        {
+          "id": "c",
+          "text": "Sortir la tige de C2 pour injecter"
+        },
+        {
+          "id": "a",
+          "text": "Descendre la cuve par le vérin C1"
+        },
+        {
+          "id": "e",
+          "text": "Remonter la cuve par le vérin C1"
+        },
+        {
+          "id": "b",
+          "text": "Rentrer la tige de C2 pour aspirer"
+        },
+        {
+          "id": "f",
+          "text": "Évacuer les pots avec le tapis en vitesse rapide"
+        },
+        {
+          "id": "d",
+          "text": "Attendre 15 s, cuve encore en bas"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e", "f"]
+      },
+      "explanation": "On descend la cuve, on aspire (rentrée de C2) puis on injecte (sortie de C2). L'attente de 15 s laisse le fil de miel se rompre avant de remonter, puis le tapis évacue les pots.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Entrées : S1 (pots présents) → RA0, S2 (pots sous les buses) → RA1, S3 (pots au soudage) → RA2, ℓ10 (cuve en haut) → RA3, ℓ11 (cuve en bas) → RA4, ℓ20 (fin d'aspiration) → RB0, ℓ21 (fin d'injection) → RB1. Sorties : KM1 (tapis rapide) → RB2, KM2 (tapis lent) → RB3, 12M1 (monter la cuve) → RB4, 14M1 (descendre la cuve) → RB5, 12M2 (rentrer C2, aspirer) → RB6, 14M2 (sortir C2, injecter) → RB7. Les broches RB0 à RB7 sont toutes utilisées. Quelle valeur donner à TRISB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$FC"
+        },
+        {
+          "id": "b",
+          "text": "$03"
+        },
+        {
+          "id": "c",
+          "text": "$C0"
+        },
+        {
+          "id": "d",
+          "text": "$3F"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un bit à 1 déclare une entrée. Seules RB0 (ℓ20) et RB1 (ℓ21) sont des entrées : 0000 0011, soit $03. $FC inverse les rôles.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Sorties : KM1 (tapis rapide) → RB2, KM2 (tapis lent) → RB3, 12M1 (monter la cuve) → RB4, 14M1 (descendre la cuve) → RB5, 12M2 (rentrer C2, aspirer) → RB6, 14M2 (sortir C2, injecter) → RB7. Le GRAFCET a huit étapes (0 à 7). Associe chaque étape à la broche qu'elle met à 1.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Étape 2 : la cuve descend"
+        },
+        {
+          "id": "l2",
+          "text": "Étape 3 : C2 aspire"
+        },
+        {
+          "id": "l3",
+          "text": "Étape 6 : la cuve remonte"
+        },
+        {
+          "id": "l4",
+          "text": "Étape 7 : les pots pleins partent vite"
+        },
+        {
+          "id": "r1",
+          "text": "RB2"
+        },
+        {
+          "id": "r2",
+          "text": "RB4"
+        },
+        {
+          "id": "r3",
+          "text": "RB5"
+        },
+        {
+          "id": "r4",
+          "text": "RB6"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r2"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Descendre : 14M1, sur RB5. Aspirer : 12M2, sur RB6. Monter : 12M1, sur RB4. Vitesse rapide : KM1, sur RB2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Entrées : S1 (pots présents) → RA0, S2 (pots sous les buses) → RA1, S3 (pots au soudage) → RA2, ℓ10 (cuve en haut) → RA3, ℓ11 (cuve en bas) → RA4, ℓ20 (fin d'aspiration) → RB0, ℓ21 (fin d'injection) → RB1. La première transition du GRAFCET de la partie commande (étape 0 vers 1) porte la réceptivité S1 · ℓ10 · ℓ21 (« · » se lit « et »). Quelle condition MikroPascal la traduit, étape 0 active comprise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(X0=1) and (PortA.0=1) and (PortB.0=1) and (PortA.3=1)"
+        },
+        {
+          "id": "b",
+          "text": "(X0=1) and (PortA.0=1) and (PortB.1=1) and (PortA.4=1)"
+        },
+        {
+          "id": "c",
+          "text": "(X0=1) and (PortA.0=1) and (PortB.1=1) and (PortA.3=1)"
+        },
+        {
+          "id": "d",
+          "text": "(X0=1) or (PortA.0=1) or (PortB.1=1) or (PortA.3=1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "S1 est sur RA0, ℓ10 sur RA3 et ℓ21 sur RB1, avec l'étape 0 en plus, le tout relié par « and ». ℓ20 (RB0) et ℓ11 (RA4) ne sont pas dans la réceptivité, et « or » validerait la transition avec une seule condition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Entrées : S1 (pots présents) → RA0, S2 (pots sous les buses) → RA1, S3 (pots au soudage) → RA2, ℓ10 (cuve en haut) → RA3, ℓ11 (cuve en bas) → RA4, ℓ20 (fin d'aspiration) → RB0, ℓ21 (fin d'injection) → RB1. À l'étape 4, C2 injecte le miel ; l'étape 5 qui suit est la temporisation de 15 s. Quelle ligne du programme active l'étape 5 et désactive l'étape 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if ((X4=1) and (PortB.0=1)) then begin X5:=1; X4:=0; end;"
+        },
+        {
+          "id": "b",
+          "text": "if ((X4=1) and (PortB.1=1)) then begin X4:=1; X5:=0; end;"
+        },
+        {
+          "id": "c",
+          "text": "if ((X5=1) and (PortB.1=1)) then begin X4:=1; X5:=0; end;"
+        },
+        {
+          "id": "d",
+          "text": "if ((X4=1) and (PortB.1=1)) then begin X5:=1; X4:=0; end;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'injection se termine sur ℓ21, câblé sur RB1. La condition teste l'étape 4 ; le corps met X5 à 1 et X4 à 0. RB0 est la fin d'aspiration.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de pots de miel (bac 2009, contrôle), poste de remplissage géré par un PIC 16F84A. Le programme évalue d'abord les transitions, dont if ((X5=1) and (T=1)) then begin X6:=1; X5:=0; end; puis plus bas : if X5=1 then begin vdelay_ms(15000); T:=1; end else T:=0; . Un élève supprime « else T:=0 ». Que se passe-t-il à partir du deuxième cycle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 6 s'active sans attendre les 15 s"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 5 reste active et ne se désactive plus"
+        },
+        {
+          "id": "c",
+          "text": "La temporisation dure 30 s au lieu de 15"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 5 ne s'active plus du tout"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T garde la valeur 1 du cycle précédent. Quand l'étape 5 s'active de nouveau, la transition X5 et T=1 est franchie aussitôt, avant d'atteindre la ligne du délai : l'attente est sautée.",
+      "difficulty": 3
+    }
+  ]
+}

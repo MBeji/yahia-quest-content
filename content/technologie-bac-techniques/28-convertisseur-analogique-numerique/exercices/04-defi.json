@@ -1,0 +1,100 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : diagnostiquer et dimensionner",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "36-43",
+    "items": [
+      "Activité 3 (questions 1.4 à 2)",
+      "Activité 4 (questions 1 à 5)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un capteur fournit 10 mV par degré (0,01 V/°C) et un amplificateur multiplie sa tension par 4 (valeurs d'illustration). Le C.A.N 10 bits (0 à 5 V) lit N = 327. Quelle est la température, en °C, arrondie au dixième ?",
+      "answerKey": {
+        "value": 40.0,
+        "tolerance": 0.05,
+        "unit": "°C"
+      },
+      "explanation": "Tension à l'entrée du C.A.N : V = 5 × 327 / 1023 ≈ 1,598 V. Elle vaut 4 × 0,01 × θ, donc θ = 1,598 / 0,04 ≈ 39,96, soit 40 °C au dixième. Oublier l'amplification donnerait environ 160 °C.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La consigne suit Tc = 30 × N / 1023 + 18 (calcul en réels, valeurs d'illustration), N étant le mot du potentiomètre. La résistance est commandée en marche si Te < Tc − 2. L'eau est à Te = 29 °C. Quel est le plus petit N entier qui met la résistance en marche ?",
+      "answerKey": {
+        "value": 444
+      },
+      "explanation": "Il faut 29 < Tc − 2, donc Tc > 31, soit 30 × N / 1023 > 13 et N > 443,3. Le plus petit entier est 444. Avec N = 443, Tc ≈ 30,99 °C et 29 n'est pas inférieur à 28,99.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élève lit les deux registres après conversion avec ADCON1 = 0x00, mais calcule comme pour une justification à droite : 256 × ADRESH + ADRESL. La tension vaut 2,5 V (N = partie entière de 1023 × V/5). Quel nombre erroné obtient-il ?",
+      "answerKey": {
+        "value": 32704
+      },
+      "explanation": "N = partie entière de 511,5 = 511 = 01 1111 1111. À gauche, ADRESH = 0111 1111 = 127 et ADRESL = 1100 0000 = 192. L'élève calcule 256 × 127 + 192 = 32704, un nombre impossible sur dix bits.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un capteur est branché sur RA0 et une LED sur RC0. N est déclaré en unsigned int avant main. Le programme contient :\nTRISA = 0x00;\nTRISC = 0x00;\nADC_Init();\nADCON1 = 0x87;\npuis, dans while (1) : N = ADC_Read(0); et l'allumage de la LED selon N.\nIl ne mesure rien de correct. Quelles corrections faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire TRISA = 0xFF; au lieu de 0x00"
+        },
+        {
+          "id": "b",
+          "text": "Écrire ADCON1 = 0x80; au lieu de 0x87"
+        },
+        {
+          "id": "c",
+          "text": "Écrire TRISC = 0xFF; au lieu de 0x00"
+        },
+        {
+          "id": "d",
+          "text": "Lire ADC_Read(1) au lieu de ADC_Read(0)"
+        },
+        {
+          "id": "e",
+          "text": "Sortir la lecture de la boucle while (1)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La broche RA0 doit être une entrée (TRISA = 0xFF) et analogique (0x87 donne PCFG = 0111, donc numérique ; 0x80 convient). RC0 commande une LED, donc reste en sortie ; RA0 est le canal 0 ; la lecture doit rester dans la boucle.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un programme exécute IntToStr(N, txt); puis lcd_out(2, 5, txt); . Le texte produit a toujours six caractères, complétés par des espaces à gauche. Pour N = 640, en quelle colonne apparaît le chiffre 6 ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Le texte de 640 est « 3 espaces puis 640 ». Il commence en colonne 5 : les espaces occupent les colonnes 5 à 7, le 6 tombe en colonne 8.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une sonde est étalonnée en deux points (valeurs d'illustration) : N = 200 pour 15 °C et N = 800 pour 45 °C, la relation étant affine. Quelle température, en °C, correspond à N = 640 ?",
+      "answerKey": {
+        "value": 37,
+        "unit": "°C"
+      },
+      "explanation": "a = (45 − 15)/(800 − 200) = 0,05 °C par pas. Le point (200 ; 15) donne b = 15 − 0,05 × 200 = 5. Ainsi T = 0,05 × 640 + 5 = 37 °C. Prendre b = 15 ferait croire que la mesure part de N = 0.",
+      "difficulty": 3
+    }
+  ]
+}

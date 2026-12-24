@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Palettisation ⭐⭐ : décompteurs 4029 préchargés",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. On veut initialiser le décompteur à 75. Quels mots appliquer aux entrées de chargement (dizaines ; unités), poids 8, 4, 2, 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0111 ; 0101"
+        },
+        {
+          "id": "b",
+          "text": "0101 ; 0111"
+        },
+        {
+          "id": "c",
+          "text": "0100 ; 1011"
+        },
+        {
+          "id": "d",
+          "text": "0111 ; 0111"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En BCD, le chiffre des dizaines 7 s'écrit 0111 et celui des unités 5 s'écrit 0101. 0100 ; 1011 est le nombre 75 en binaire.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. Initialisé à 75 par PE, le décompteur reçoit ensuite une impulsion par intercalaire posé. Après 28 intercalaires, quel nombre est affiché ?",
+      "answerKey": {
+        "value": 47
+      },
+      "explanation": "75 − 28 = 47 intercalaires restants.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. Comment relier CE barré, B/D et U/D (VDD = 1, VSS = 0) pour décompter en BCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CE barré à VDD, B/D à VSS, U/D à VSS"
+        },
+        {
+          "id": "b",
+          "text": "CE barré à VSS, B/D à VSS, U/D à VSS"
+        },
+        {
+          "id": "c",
+          "text": "CE barré à VSS, B/D à VDD, U/D à VSS"
+        },
+        {
+          "id": "d",
+          "text": "CE barré à VSS, B/D à VSS, U/D à VDD"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut valider (CE barré à VSS), choisir le mode décimal (B/D = 0) et le décomptage (U/D = 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. Les entrées PE des deux circuits sont reliées au bouton S, lui-même relié à VDD, avec une résistance vers VSS. Que provoque un appui sur S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le préchargement des deux décompteurs"
+        },
+        {
+          "id": "b",
+          "text": "La remise à zéro des deux décompteurs"
+        },
+        {
+          "id": "c",
+          "text": "Le blocage des deux décompteurs"
+        },
+        {
+          "id": "d",
+          "text": "Un décomptage d'une unité"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'appui met PE à 1 : les deux circuits recopient leurs entrées de chargement, ce qui réinitialise le stock à la valeur câblée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de palettisation de bobines (bac 2018, contrôle). Le stock d'intercalaires est suivi par deux 4029 (unités et dizaines) en décompteur, avec affichage. Table du 4029 : PE = 1 (et CE barré = 0) précharge les entrées ; au front montant de CLK avec CE barré = 0, B/D = 1 binaire, 0 décimal ; U/D = 1 comptage, 0 décomptage. Les unités reçoivent MD3 sur CLK ; leur retenue CO, reliée à CLK des dizaines, passe à 0 quand elles atteignent 0 et remonte au front suivant. Le stock est initialisé à 75. Combien de fronts montants les dizaines reçoivent-elles pendant la pose des 40 premiers intercalaires ?",
+      "difficulty": 3,
+      "type": "numeric",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "CO remonte à chaque passage des unités de 0 à 9 : 70 → 69, 60 → 59, 50 → 49 et 40 → 39, soit 4 fronts. Les dizaines passent de 7 à 3, et l'affichage est 35."
+    }
+  ]
+}

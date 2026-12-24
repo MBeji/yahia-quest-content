@@ -1,0 +1,125 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter des mesures à la solution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un élève détermine la concentration d'une solution d'ammoniac de pH 10,60 à 25 °C (pKₐ(NH₄⁺/NH₃) = 9,25) en écrivant C = 10^(pH − 14), comme pour la soude. Calculer la concentration correcte, en 10⁻³ mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 8.9,
+        "tolerance": 0.1,
+        "unit": "10⁻³ mol·L⁻¹"
+      },
+      "explanation": "L'élève a appliqué la relation de la base forte à une base faible. Pour NH₃ : C = 10^(2pH − pKₑ − pKₐ) = 10^(21,2 − 23,25) = 10^(−2,05) = 8,9·10⁻³ mol·L⁻¹. Contrôle : τ_f = 10^(9,25 − 10,60) = 4,5·10⁻² < 0,05. La valeur de l'élève, 4,0·10⁻⁴, est [OH⁻] et non C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux flacons d'acide chlorhydrique à 25 °C affichent l'un pH 2,00, l'autre pH 3,00. On réunit dans un bécher 50 mL pris au premier et 150 mL pris au second. Quel pH, arrondi au centième, attend-on ?",
+      "answerKey": {
+        "value": 2.49,
+        "tolerance": 0.02
+      },
+      "explanation": "HCl est un acide fort : n(H₃O⁺) = 10⁻² × 0,050 + 10⁻³ × 0,150 = 6,5·10⁻⁴ mol dans 0,200 L, soit [H₃O⁺] = 3,25·10⁻³ mol·L⁻¹ et pH = 2,49. Les pH ne se moyennent pas : ce sont les quantités d'ions qui s'ajoutent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange de l'acide monochloroéthanoïque ClCH₂CO₂H (Kₐ₁ = 1,26·10⁻³) et de l'éthanoate de sodium (Kₐ₂ = 1,8·10⁻⁵ pour CH₃CO₂H/CH₃CO₂⁻). Quelle est la constante d'équilibre K de ClCH₂CO₂H + CH₃CO₂⁻ ⇄ ClCH₂CO₂⁻ + CH₃CO₂H, et que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = 1,4·10⁻² ; la réaction reste limitée, car K < 1"
+        },
+        {
+          "id": "b",
+          "text": "K = 70 ; la réaction est totale, car K > 1"
+        },
+        {
+          "id": "c",
+          "text": "K = 70 ; la réaction reste limitée, car K < 10⁴"
+        },
+        {
+          "id": "d",
+          "text": "K = 1,4·10⁻² ; la réaction est totale, car K > 10⁻⁴"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K = Kₐ(acide réactif)/Kₐ(acide formé) = Kₐ₁/Kₐ₂ = 1,26·10⁻³ / 1,8·10⁻⁵ = 70. La réaction n'est considérée comme totale que si K > 10⁴ : elle est ici limitée. L'inverse 1,4·10⁻² correspond à la réaction opposée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une masse m = 1,69 g d'un monoacide faible AH (pKₐ = 4,75) est dissoute dans 500 mL d'eau ; le pH de la solution vaut 3,00 à 25 °C et l'acide est faiblement ionisé. Calculer la masse molaire M de AH, en g·mol⁻¹, arrondie à l'unité.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 1,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "C = 10^(pKₐ − 2pH) = 10^(4,75 − 6,00) = 10^(−1,25) = 5,6·10⁻² mol·L⁻¹ ; contrôle : τ_f = 10^(3,00 − 4,75) = 1,8·10⁻². n = C × V = 2,8·10⁻² mol, donc M = m/n = 1,69/2,8·10⁻² = 60 g·mol⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution d'une monobase de concentration 1,0·10⁻¹ mol·L⁻¹ a pour pH 11,10 à 25 °C ; diluée 10 fois, elle a pour pH 10,60. De quelle base s'agit-il ? On rappelle les pKₐ : NH₄⁺/NH₃ 9,25 ; CH₃CO₂H/CH₃CO₂⁻ 4,75 ; C₆H₅CO₂H/C₆H₅CO₂⁻ 4,2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion éthanoate CH₃CO₂⁻"
+        },
+        {
+          "id": "b",
+          "text": "L'ammoniac NH₃"
+        },
+        {
+          "id": "c",
+          "text": "L'ion benzoate C₆H₅CO₂⁻"
+        },
+        {
+          "id": "d",
+          "text": "La soude NaOH"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dilution au dixième fait baisser le pH de 0,50 = ½ log 10 : la base est faible (une base forte baisserait de 1). Puis pKₐ = 2pH − pKₑ − log C = 22,2 − 14 + 1 = 9,2 : c'est le couple NH₄⁺/NH₃. L'éthanoate ou le benzoate donneraient à cette concentration un pH voisin de 9, et NaOH de concentration 10⁻¹ donnerait 13.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On travaille à 60 °C, où pKₑ = 13. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La soude à 1,0·10⁻² mol·L⁻¹ a pour pH 11"
+        },
+        {
+          "id": "b",
+          "text": "L'eau pure a pour pH 6,5"
+        },
+        {
+          "id": "c",
+          "text": "Une solution de pH 6,8 est basique"
+        },
+        {
+          "id": "d",
+          "text": "L'acide chlorhydrique à 1,0·10⁻² mol·L⁻¹ a pour pH 1"
+        },
+        {
+          "id": "e",
+          "text": "Une solution de chlorure de sodium a pour pH 7"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "NaOH : pH = pKₑ + log C = 13 − 2 = 11. L'eau pure : ½ pKₑ = 6,5, donc 6,8 > 6,5 est basique. Pour HCl, pH = −log C = 2, sans pKₑ. NaCl, à ions inertes, a pour pH ½ pKₑ = 6,5 et non 7.",
+      "difficulty": 3
+    }
+  ]
+}

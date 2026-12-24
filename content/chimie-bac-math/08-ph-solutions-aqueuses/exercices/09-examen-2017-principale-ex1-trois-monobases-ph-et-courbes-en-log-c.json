@@ -1,0 +1,181 @@
+{
+  "title": "🏛️ Bac 2017 principale · Exercice 1 ⭐⭐⭐ : trois monobases, leurs pH et leurs courbes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "À 25 °C (pKₑ = 14), trois solutions de monobases de concentration 0,10 mol·L⁻¹ sont rangées par basicité croissante : B₂, puis B₁, puis B₃. Les pH mesurés, donnés dans le désordre, sont 13,0, 10,8 et 11,1. Quelle attribution est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₂ : 13,0 ; B₁ : 11,1 ; B₃ : 10,8",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
+        },
+        {
+          "id": "b",
+          "text": "B₂ : 10,8 ; B₁ : 11,1 ; B₃ : 13,0"
+        },
+        {
+          "id": "c",
+          "text": "B₂ : 11,1 ; B₁ : 10,8 ; B₃ : 13,0"
+        },
+        {
+          "id": "d",
+          "text": "B₂ : 10,8 ; B₁ : 13,0 ; B₃ : 11,1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À concentration égale, la base la plus forte donne le plus d'ions OH⁻, donc le pH le plus grand : la moins basique B₂ a 10,8, puis B₁ 11,1, puis B₃ 13,0 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), trois monobases de concentration 0,10 mol·L⁻¹ donnent des solutions de pH 13,0, 11,1 et 10,8. Laquelle des bases est forte, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de pH 10,8, car son pH est le plus proche de 7"
+        },
+        {
+          "id": "b",
+          "text": "Celle de pH 13,0, car son pH dépasse ½ pKₑ"
+        },
+        {
+          "id": "c",
+          "text": "Celle de pH 11,1, car son pH est entre les deux autres"
+        },
+        {
+          "id": "d",
+          "text": "Celle de pH 13,0, car pKₑ + log 0,10 = 13"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une monobase forte de concentration C vérifie pH = pKₑ + log C = 14 − 1 = 13 : seule celle de pH 13,0 est forte. Les deux autres, de pH inférieur à 13, sont faibles ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), une monobase faible de concentration 0,10 mol·L⁻¹ donne un pH de 10,8 ; une monobase est faiblement ionisée si τ_f < 5·10⁻². Que vaut son taux d'avancement final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,3·10⁻³ : faiblement ionisée"
+        },
+        {
+          "id": "b",
+          "text": "1,6·10⁻¹⁰ : faiblement ionisée",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "c",
+          "text": "6,3·10⁻² : fortement ionisée"
+        },
+        {
+          "id": "d",
+          "text": "6,3·10⁻⁴ : faiblement ionisée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "τ_f = [OH⁻]/C = 10^(pH − pKₑ)/C = 10^(−3,2)/0,10 = 6,3·10⁻³, inférieur à 5·10⁻² : la base est faiblement ionisée ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour une monobase B faible et faiblement ionisée de concentration C (couple BH⁺/B de constante pK_b, ions de l'eau négligés), quelle expression du pH est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH = pKₑ + ½ (pK_b − log C)"
+        },
+        {
+          "id": "b",
+          "text": "pH = pKₑ − ½ (pK_b + log C)"
+        },
+        {
+          "id": "c",
+          "text": "pH = pKₑ − ½ (pK_b − log C)"
+        },
+        {
+          "id": "d",
+          "text": "pH = ½ (pK_b − log C)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K_b = [OH⁻]²/C (τ_f ≪ 1), donc [OH⁻] = √(K_b C), donc log [OH⁻] = −½ (pK_b − log C). Puis pH = pKₑ + log [OH⁻] = pKₑ − ½ (pK_b − log C) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure donne le pH de trois monobases de même concentration C en fonction de −log C. La base de basicité la plus faible est B₂, puis B₁, puis B₃. Quelle attribution des courbes est correcte ?<br><svg viewBox=\"0 0 340 236\"><title>Courbes pH en fonction de −log C des trois monobases</title><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"76.0\" y1=\"200.0\" x2=\"76.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"102.0\" y1=\"200.0\" x2=\"102.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"128.0\" y1=\"200.0\" x2=\"128.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"154.0\" y1=\"200.0\" x2=\"154.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"180.0\" y1=\"200.0\" x2=\"180.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"206.0\" y1=\"200.0\" x2=\"206.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"232.0\" y1=\"200.0\" x2=\"232.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"258.0\" y1=\"200.0\" x2=\"258.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"284.0\" y1=\"200.0\" x2=\"284.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"188.4\" x2=\"310.0\" y2=\"188.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"176.8\" x2=\"310.0\" y2=\"176.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"165.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"153.6\" x2=\"310.0\" y2=\"153.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"142.0\" x2=\"310.0\" y2=\"142.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"130.4\" x2=\"310.0\" y2=\"130.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"118.8\" x2=\"310.0\" y2=\"118.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"310.0\" y2=\"107.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"95.6\" x2=\"310.0\" y2=\"95.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"84.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"72.4\" x2=\"310.0\" y2=\"72.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"60.8\" x2=\"310.0\" y2=\"60.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"49.2\" x2=\"310.0\" y2=\"49.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"37.6\" x2=\"310.0\" y2=\"37.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"320.4\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"17.3\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"50.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"180.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"310.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"44.0\" y=\"204.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"44.0\" y=\"146.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"44.0\" y=\"88.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"44.0\" y=\"30.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><text x=\"330.0\" y=\"230.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−log C</text><text x=\"56.0\" y=\"12.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">pH</text><line x1=\"180.0\" y1=\"26.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"180.0\" y1=\"136.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"180.0\" y2=\"136.2\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"180.0\" y1=\"153.6\" x2=\"310.0\" y2=\"182.6\" stroke=\"#d97706\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"124.6\" x2=\"180.0\" y2=\"153.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"314.0\" y=\"88.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞′)</text><text x=\"314.0\" y=\"167.2\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞″)</text><text x=\"314.0\" y=\"189.6\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(𝒞′) : B₂ ; (𝒞″) : B₁ ; (𝒞) : B₃",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
+        },
+        {
+          "id": "b",
+          "text": "(𝒞′) : B₃ ; (𝒞″) : B₁ ; (𝒞) : B₂"
+        },
+        {
+          "id": "c",
+          "text": "(𝒞′) : B₃ ; (𝒞″) : B₂ ; (𝒞) : B₁"
+        },
+        {
+          "id": "d",
+          "text": "(𝒞′) : B₁ ; (𝒞″) : B₃ ; (𝒞) : B₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au même −log C, la base la plus forte a le pH le plus grand : (𝒞′) est la plus haute (B₃), puis (𝒞″) (B₁), puis (𝒞) (B₂). De plus, (𝒞′) descend d'une unité de pH par unité de −log C, comme une base forte ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, les courbes (𝒞″) et (𝒞) correspondent à deux monobases faibles (pKₑ = 14). Leurs prolongements coupent l'axe −log C = 0 aux pH 11,6 et 11,3. Quels sont les pK_b des deux couples ?<br><svg viewBox=\"0 0 340 236\"><title>Courbes pH en fonction de −log C des trois monobases</title><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"76.0\" y1=\"200.0\" x2=\"76.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"102.0\" y1=\"200.0\" x2=\"102.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"128.0\" y1=\"200.0\" x2=\"128.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"154.0\" y1=\"200.0\" x2=\"154.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"180.0\" y1=\"200.0\" x2=\"180.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"206.0\" y1=\"200.0\" x2=\"206.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"232.0\" y1=\"200.0\" x2=\"232.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"258.0\" y1=\"200.0\" x2=\"258.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"284.0\" y1=\"200.0\" x2=\"284.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"188.4\" x2=\"310.0\" y2=\"188.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"176.8\" x2=\"310.0\" y2=\"176.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"165.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"153.6\" x2=\"310.0\" y2=\"153.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"142.0\" x2=\"310.0\" y2=\"142.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"130.4\" x2=\"310.0\" y2=\"130.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"118.8\" x2=\"310.0\" y2=\"118.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"310.0\" y2=\"107.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"95.6\" x2=\"310.0\" y2=\"95.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"84.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"72.4\" x2=\"310.0\" y2=\"72.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"60.8\" x2=\"310.0\" y2=\"60.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"49.2\" x2=\"310.0\" y2=\"49.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"37.6\" x2=\"310.0\" y2=\"37.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"320.4\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"17.3\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"50.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"180.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"310.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"44.0\" y=\"204.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"44.0\" y=\"146.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"44.0\" y=\"88.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"44.0\" y=\"30.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><text x=\"330.0\" y=\"230.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−log C</text><text x=\"56.0\" y=\"12.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">pH</text><line x1=\"180.0\" y1=\"26.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"180.0\" y1=\"136.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"180.0\" y2=\"136.2\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"180.0\" y1=\"153.6\" x2=\"310.0\" y2=\"182.6\" stroke=\"#d97706\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"124.6\" x2=\"180.0\" y2=\"153.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"314.0\" y=\"88.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞′)</text><text x=\"314.0\" y=\"167.2\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞″)</text><text x=\"314.0\" y=\"189.6\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(𝒞″) : 4,8 et (𝒞) : 5,4"
+        },
+        {
+          "id": "b",
+          "text": "(𝒞″) : 2,4 et (𝒞) : 2,7"
+        },
+        {
+          "id": "c",
+          "text": "(𝒞″) : 9,2 et (𝒞) : 8,6"
+        },
+        {
+          "id": "d",
+          "text": "(𝒞″) : 11,6 et (𝒞) : 11,3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À −log C = 0 : pH = pKₑ − ½ pK_b, donc pK_b = 2 (14 − pH). Pour 11,6 : 2 × 2,4 = 4,8 ; pour 11,3 : 2 × 2,7 = 5,4 ✓. Les valeurs 9,2 et 8,6 sont les pKₐ des couples.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On relève sur la figure les points des courbes (𝒞″) et (𝒞) où le pH vaut 10,6. Quelles concentrations correspondent ?<br><svg viewBox=\"0 0 340 236\"><title>Courbes pH en fonction de −log C des trois monobases</title><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"76.0\" y1=\"200.0\" x2=\"76.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"102.0\" y1=\"200.0\" x2=\"102.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"128.0\" y1=\"200.0\" x2=\"128.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"154.0\" y1=\"200.0\" x2=\"154.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"180.0\" y1=\"200.0\" x2=\"180.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"206.0\" y1=\"200.0\" x2=\"206.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"232.0\" y1=\"200.0\" x2=\"232.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"258.0\" y1=\"200.0\" x2=\"258.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"284.0\" y1=\"200.0\" x2=\"284.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"188.4\" x2=\"310.0\" y2=\"188.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"176.8\" x2=\"310.0\" y2=\"176.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"165.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"153.6\" x2=\"310.0\" y2=\"153.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"142.0\" x2=\"310.0\" y2=\"142.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"130.4\" x2=\"310.0\" y2=\"130.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"118.8\" x2=\"310.0\" y2=\"118.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"310.0\" y2=\"107.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"95.6\" x2=\"310.0\" y2=\"95.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"84.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"72.4\" x2=\"310.0\" y2=\"72.4\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"60.8\" x2=\"310.0\" y2=\"60.8\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"49.2\" x2=\"310.0\" y2=\"49.2\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"37.6\" x2=\"310.0\" y2=\"37.6\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"310.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"320.4\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"50.0\" y2=\"17.3\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"50.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"180.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"310.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"44.0\" y=\"204.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"44.0\" y=\"146.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><text x=\"44.0\" y=\"88.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"44.0\" y=\"30.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><text x=\"330.0\" y=\"230.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−log C</text><text x=\"56.0\" y=\"12.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">pH</text><line x1=\"180.0\" y1=\"26.0\" x2=\"310.0\" y2=\"84.0\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"180.0\" y1=\"136.2\" x2=\"310.0\" y2=\"165.2\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"107.2\" x2=\"180.0\" y2=\"136.2\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"180.0\" y1=\"153.6\" x2=\"310.0\" y2=\"182.6\" stroke=\"#d97706\" stroke-width=\"2.4\"/><line x1=\"50.0\" y1=\"124.6\" x2=\"180.0\" y2=\"153.6\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"314.0\" y=\"88.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞′)</text><text x=\"314.0\" y=\"167.2\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞″)</text><text x=\"314.0\" y=\"189.6\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(𝒞)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(𝒞″) : 4,0·10⁻² mol·L⁻¹ ; (𝒞) : 1,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "(𝒞″) : 2,0 mol·L⁻¹ ; (𝒞) : 1,4 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "(𝒞″) : 1,0·10⁻² mol·L⁻¹ ; (𝒞) : 4,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "(𝒞″) : 1,0·10⁻¹ mol·L⁻¹ ; (𝒞) : 4,0·10⁻¹ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(𝒞″) passe par pH 10,6 à −log C = 2,0, soit C = 1,0·10⁻² mol·L⁻¹ ; (𝒞) l'atteint à −log C = 1,4, soit C = 10^(−1,4) = 4,0·10⁻² mol·L⁻¹ ✓. Les nombres 2,0 et 1,4 sont des valeurs de −log C, pas des concentrations.",
+      "difficulty": 3
+    }
+  ]
+}

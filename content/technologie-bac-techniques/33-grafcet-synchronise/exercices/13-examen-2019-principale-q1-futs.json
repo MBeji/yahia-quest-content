@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2019 principale · Fûts ⭐⭐⭐ : trois tâches, temporisations et coordination",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 descend le presseur (14M1) jusqu'à l11 ; après 5 s le moteur plateau (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le plateau en rotation, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s la colle (EV) coule 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Dans le GRAFCET de conduite, l'étape 1 lance la tâche 1. Quelle réceptivité fait passer de l'étape 1 à l'étape 2 (la tâche 1 a les étapes 10 à 17) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X10"
+        },
+        {
+          "id": "b",
+          "text": "X12"
+        },
+        {
+          "id": "c",
+          "text": "X14"
+        },
+        {
+          "id": "d",
+          "text": "X17"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C'est l'étape 14 de la tâche 1 qui active l'étape 2 de conduite, donc la réceptivité est X14. X17 est la fin de la tâche 1, attendue seulement à la fin du cycle.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 descend le presseur (14M1) jusqu'à l11 ; après 5 s le moteur plateau (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le plateau en rotation, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s la colle (EV) coule 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Une étape de la tâche 2 fait couler la colle pendant les 20 s. Quelles sont les actions de cette étape ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14M2"
+        },
+        {
+          "id": "b",
+          "text": "EV"
+        },
+        {
+          "id": "c",
+          "text": "Temporisation T4 de 20 s"
+        },
+        {
+          "id": "d",
+          "text": "14M3"
+        },
+        {
+          "id": "e",
+          "text": "KMP"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Pendant le collage, C2 reste sorti (14M2), l'électrovanne est ouverte (EV) et la temporisation T4 mesure les 20 s. C3 n'intervient qu'à la tâche 3 et le plateau est entraîné par la tâche 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : 11 [14M1] —l11→ 12 [14M1, T1] —t1/12/5s→ 13 [14M1, KMP, T2] —t2/13/20s→ 14. Combien de secondes séparent l'activation de l'étape 12 de celle de l'étape 14 ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "s"
+      },
+      "explanation": "L'étape 12 dure 5 s et l'étape 13 dure 20 s : 5 + 20 = 25 s.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Le poste assemble le fond et le flanc : un presseur les maintient sur un plateau tournant, une molette préforme le flanc, une buse met la colle d'étanchéité, une autre molette sertit. Remets les opérations dans l'ordre.",
+      "options": [
+        {
+          "id": "c",
+          "text": "Préformer le flanc"
+        },
+        {
+          "id": "a",
+          "text": "Maintenir fond et flanc avec le presseur"
+        },
+        {
+          "id": "e",
+          "text": "Sertir avec la molette de finition"
+        },
+        {
+          "id": "b",
+          "text": "Faire tourner le plateau"
+        },
+        {
+          "id": "f",
+          "text": "Arrêter le plateau et évacuer le fût"
+        },
+        {
+          "id": "d",
+          "text": "Injecter la colle"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "On serre d'abord, puis on tourne ; le flanc est préformé, la colle est mise dans le joint préparé, le sertissage le ferme, puis on arrête et on évacue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Les vérins sont à simple effet. Après le sertissage, la tâche 3 passe par une étape 34 sans action, pour que C3 rentre. Capteurs : l31 C3 sorti, l30 C3 rentré. Quelle réceptivité suit l'étape 34 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l31"
+        },
+        {
+          "id": "b",
+          "text": "X4"
+        },
+        {
+          "id": "c",
+          "text": "/l31"
+        },
+        {
+          "id": "d",
+          "text": "l30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans commande, le ressort rentre la tige : la tâche attend la confirmation que C3 est rentré, l30. /l31 serait vrai dès le début du retour, avant que la tige soit rentrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Le moteur plateau porte un frein à manque de courant ; cf signale l'arrêt freiné. La tâche 1 garde encore C1 sorti à l'étape 15, KMP coupé, avec la réceptivité cf. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fût reste bien maintenu tant que le plateau n'est pas arrêté"
+        },
+        {
+          "id": "b",
+          "text": "Le presseur doit entraîner le plateau après la coupure du moteur"
+        },
+        {
+          "id": "c",
+          "text": "Le frein n'agit que si le vérin C1 est encore alimenté en air"
+        },
+        {
+          "id": "d",
+          "text": "La tige de C1 remonte plus vite quand le plateau est arrêté"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En coupant KMP, le frein s'applique mais le plateau met un instant à s'arrêter : le presseur maintient le fût jusqu'à cf, puis C1 remonte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Conduite : l'étape 1 lance la tâche 1, l'étape 2 la tâche 2, l'étape 3 la tâche 3. Tâche 1 : descente de C1, 5 s d'attente, puis 20 s de rotation, et l'étape 2 est activée. Tâche 2 : sortie de C2, 5 s d'attente, puis 20 s de collage, et l'étape 3 est activée. Tâche 3 : sortie de C3, puis 30 s, et l'étape 4 est activée. On néglige la durée des mouvements des vérins. Combien de secondes séparent l'activation de l'étape 1 de celle de l'étape 4 ?",
+      "answerKey": {
+        "value": 80,
+        "unit": "s"
+      },
+      "explanation": "Les tâches s'enchaînent : (5 + 20) + (5 + 20) + 30 = 80 s.",
+      "difficulty": 3
+    }
+  ]
+}
