@@ -95,33 +95,33 @@ Les **cœurs** des vertébrés se comparent de la même façon : ils ont un plan
 <text x="255" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Amphibien</text>
 <rect x="205" y="26" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
 <rect x="257" y="26" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
-<text x="229" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
-<text x="281" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="229" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="281" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
 <rect x="213" y="60" width="84" height="46" rx="14" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
 <text x="255" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">V</text>
 <text x="85" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Reptile (lézard)</text>
 <rect x="35" y="140" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
 <rect x="87" y="140" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
-<text x="59" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
-<text x="111" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="59" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="111" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
 <rect x="43" y="174" width="84" height="46" rx="14" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
 <line x1="85" y1="219" x2="85" y2="196" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
-<text x="64" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VG</text>
-<text x="106" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VD</text>
+<text x="64" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VD</text>
+<text x="106" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VG</text>
 <text x="255" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Mammifère</text>
 <rect x="205" y="140" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
 <rect x="257" y="140" width="48" height="30" rx="10" fill="#fecaca" stroke="#0f172a" stroke-width="1.5"/>
-<text x="229" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
-<text x="281" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="229" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OD</text>
+<text x="281" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">OG</text>
 <rect x="213" y="174" width="84" height="46" rx="14" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
 <line x1="255" y1="219" x2="255" y2="175" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
-<text x="234" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VG</text>
-<text x="276" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VD</text>
+<text x="234" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VD</text>
+<text x="276" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">VG</text>
 <text x="170" y="240" text-anchor="middle" font-size="10.5" font-weight="500" fill="#334155">O : oreillette · V : ventricule · G : gauche · D : droit</text>
 </svg>
 :::
 
-Le ventricule du lézard porte une cloison incomplète ; chez les oiseaux, comme chez les mammifères, les deux ventricules sont entièrement séparés (les crocodiles les ont aussi). L'homologie vaut aussi pour les fossiles : un petit dinosaure, l'**Archéoptéryx** et un oiseau actuel ont dans leur membre antérieur les mêmes doigts 1, 2 et 3, plus ou moins réduits ou soudés.
+Le ventricule du lézard porte une cloison incomplète ; chez les oiseaux, comme chez les mammifères, les deux ventricules sont entièrement séparés (les crocodiles les ont aussi). L'homologie vaut aussi pour les fossiles : un petit dinosaure, l'**Archéoptéryx** et un oiseau actuel ont dans leur membre antérieur les mêmes doigts 1, 2 et 3, plus ou moins réduits ou soudés. L'étude des fossiles, la **paléontologie**, confirme cette parenté : Archéoptéryx mêle des dents et des griffes de reptile à des plumes d'oiseau.
 
 ::: piege
 **Erreur : juger l'homologie sur la fonction.** « L'aile d'un papillon et l'aile d'un oiseau servent à voler, donc elles sont homologues » tente parce que le même mot désigne les deux. Or leur organisation est sans rapport : l'aile d'insecte n'a aucun os. On compare le plan et les connexions, pas le rôle.
@@ -173,7 +173,7 @@ Que nous apprend cette ressemblance ?
 :::
 
 ::: propriete
-Plus deux espèces gardent longtemps un développement semblable, plus cela suggère une parenté. La ressemblance ne signifie pas qu'une espèce actuelle descend d'une autre.
+Plus deux espèces gardent longtemps un développement semblable, plus cela suggère une parenté proche. La ressemblance ne signifie pas qu'une espèce actuelle descend d'une autre.
 :::
 
 ::: verifie À toi : un lézard
@@ -217,7 +217,7 @@ Dans un fragment de 21 acides aminés, 12 positions sont identiques chez les qua
 :::
 
 ::: piege
-**Erreur : lire la comparaison à l'envers.** « 8 différences, c'est beaucoup de points communs à retenir, donc une parenté proche » est faux. Les différences s'accumulent avec le temps : beaucoup de différences indiquent un ancêtre commun **ancien**.
+**Erreur : lire la comparaison à l'envers.** « Le chien et le manchot ont le plus grand nombre, 8, donc ce sont les plus proches » est faux. Les différences s'accumulent avec le temps : beaucoup de différences indiquent un ancêtre commun **ancien**.
 :::
 
 ::: propriete
@@ -381,7 +381,7 @@ La mutation est la source de la variabilité ; avec la reproduction sexuée, qui
 :::
 
 ::: verifie À toi : allèles ou gènes ?
-Chez l'homme, β et γ sont côte à côte sur le chromosome 11. Sont-ils des allèles ? Comment expliquer leur ressemblance ?
+Chez l'homme, β et γ sont voisins sur le chromosome 11. Sont-ils des allèles ? Comment expliquer leur ressemblance ?
 
 ---
 
@@ -454,16 +454,16 @@ Sur la figure, le nombre de chromosomes diminue d'une espèce à l'autre, mais t
 1. Espèce B : un chromosome jaune-gris remplace deux chromosomes de la souche, soit 1 fusion par lot ; 2n passe de 12 à 10.
 2. Espèce C : 3 chromosomes en V, soit 3 fusions par lot ; 2n = 6.
 3. Cas du blé (n = 7) : *Triticum monococcum* a 2n = 14, le blé dur 4n = 28, le blé tendre 6n = 42.
-4. Expliquer : des croisements entre espèces différentes de blés et de graminées sauvages, avec des gamètes non réduits ou un doublement des chromosomes, ont additionné les lots : 14 + 14 = 28, puis 28 + 14 = 42.
+4. Expliquer : des blés et des graminées sauvages d'espèces différentes se sont croisés. Un **gamète non réduit** garde tous les chromosomes de son parent : 14 + 14 = 28, puis 28 + 14 = 42. Autre voie : l'hybride reçoit 7 + 7 = 14 chromosomes, puis les **double** : 28.
 
 :::
 
 ::: piege
-**Erreur : croire qu'une fusion détruit des gènes.** Voir 2n = 6 au lieu de 12 fait penser à une perte de la moitié de l'information. Or les chromosomes sont réunis, pas supprimés. **Autre faute :** additionner les chromosomes des deux parents entiers ; seuls ceux de leurs gamètes s'ajoutent.
+**Erreur : croire qu'une fusion détruit des gènes.** Voir 2n = 6 au lieu de 12 fait penser à une perte de la moitié de l'information. Or les chromosomes sont réunis, pas supprimés. **Autre faute :** additionner les chromosomes des deux parents entiers quand les gamètes sont normaux ; un gamète normal n'en apporte que la moitié.
 :::
 
 ::: propriete
-Ces changements se produisent au cours de la méiose. Des caryotypes très différents s'apparient mal chez l'hybride : une **barrière à la reproduction** peut isoler les porteurs du nouveau caryotype.
+Ces changements se produisent souvent au cours de la méiose. Des caryotypes très différents s'apparient mal chez l'hybride : une **barrière à la reproduction** peut isoler les porteurs du nouveau caryotype.
 :::
 
 ::: verifie À toi : un hybride de blés
@@ -481,7 +481,7 @@ Une fusion réduit le nombre de chromosomes sans perte de matériel ; la polyplo
 
 ## 🦋 La sélection naturelle : le milieu trie
 
-La phalène du bouleau est un papillon nocturne. Avant 1849, dans la région de Manchester, on ne connaissait que la forme claire. La forme sombre a ensuite atteint 90 % des papillons dans les régions industrielles.
+La phalène du bouleau est un papillon nocturne. Avant le milieu du 19e siècle, dans la région de Manchester, on ne connaissait que la forme claire. La forme sombre a ensuite atteint 90 % des papillons dans les régions industrielles.
 Pourquoi ce renversement ?
 
 ::: definition
@@ -528,6 +528,8 @@ Pourquoi ce renversement ?
 
 :::
 
+Chez les ancêtres du cheval, des variants à doigts latéraux réduits ont été favorisés à la course ; l'histoire du groupe forme un buisson, pas une ligne droite.
+
 Deux explications historiques s'opposent. Pour **Lamarck**, le milieu transforme les organes par l'usage et le non-usage, et ces caractères acquis se transmettent : cette hypothèse est abandonnée. Pour **Darwin**, des variations existent d'abord, puis la sélection naturelle les trie.
 
 ::: piege
@@ -564,14 +566,14 @@ Comment une espèce venue du continent a-t-elle pu en donner plusieurs ?
 ::: figure De bas en haut : les échanges génétiques cessent, puis ne reprennent plus au retour au contact
 <svg viewBox="0 0 340 292">
 <title>Quatre étapes d'une spéciation par isolement géographique, à lire de bas en haut</title>
-<text x="8" y="268" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">1. une espèce</text>
+<text x="8" y="268" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a">1. une espèce</text>
 <line x1="217" y1="265" x2="227" y2="259" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="243" y1="259" x2="253" y2="265" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="221" y1="272" x2="249" y2="272" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <circle cx="209" cy="272" r="11" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="261" cy="272" r="11" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="235" cy="256" r="11" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
-<text x="8" y="198" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">2. isolement géographique</text>
+<text x="8" y="198" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a">2. isolement géographique</text>
 <line x1="182" y1="195" x2="192" y2="189" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="208" y1="189" x2="218" y2="195" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="186" y1="202" x2="214" y2="202" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
@@ -585,7 +587,7 @@ Comment une espèce venue du continent a-t-elle pu en donner plusieurs ?
 <circle cx="316" cy="202" r="11" fill="#f472b6" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="290" cy="186" r="11" fill="#f472b6" stroke="#0f172a" stroke-width="1.5"/>
 <line x1="245" y1="175" x2="245" y2="215" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
-<text x="8" y="128" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">3. retour au contact</text>
+<text x="8" y="128" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a">3. retour au contact</text>
 <line x1="182" y1="125" x2="192" y2="119" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="208" y1="119" x2="218" y2="125" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="186" y1="132" x2="214" y2="132" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
@@ -601,15 +603,15 @@ Comment une espèce venue du continent a-t-elle pu en donner plusieurs ?
 <line x1="238" y1="132" x2="252" y2="132" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="240" y1="126" x2="250" y2="138" stroke="#b91c1c" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="250" y1="126" x2="240" y2="138" stroke="#b91c1c" stroke-width="2.5" stroke-linecap="round"/>
-<text x="8" y="52" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">4. coexistence : 2 espèces</text>
+<text x="8" y="52" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a">4. coexistence : 2 espèces</text>
 <circle cx="196" cy="50" r="11" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="222" cy="32" r="11" fill="#f472b6" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="248" cy="56" r="11" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="274" cy="36" r="11" fill="#f472b6" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="300" cy="54" r="11" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="322" cy="32" r="11" fill="#f472b6" stroke="#0f172a" stroke-width="1.5"/>
-<line x1="150" y1="270" x2="150.0" y2="74.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/><polygon points="150.0,70.0 153.0,76.3 147.0,76.3" fill="#475569"/>
-<text x="150" y="285" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">temps</text>
+<line x1="153" y1="270" x2="153.0" y2="74.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/><polygon points="153.0,70.0 156.0,76.3 150.0,76.3" fill="#475569"/>
+<text x="153" y="285" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">temps</text>
 </svg>
 :::
 
