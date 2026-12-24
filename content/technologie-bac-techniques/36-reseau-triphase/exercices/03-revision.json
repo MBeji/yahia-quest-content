@@ -1,0 +1,179 @@
+{
+  "title": "🔁 Révision ⭐⭐ : écrire, déphaser, coupler",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "162-166",
+    "items": [
+      "Activité 3",
+      "Résumé § 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On connaît la tension simple V d'un réseau et on veut écrire l'expression de u12(t). Range les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "s1",
+          "text": "Calculer la valeur maximale Umax = U × √2"
+        },
+        {
+          "id": "s2",
+          "text": "Relever la tension simple efficace V"
+        },
+        {
+          "id": "s3",
+          "text": "Écrire u12(t) = Umax sin(100πt + π/6)"
+        },
+        {
+          "id": "s4",
+          "text": "Calculer la tension composée efficace U = √3 × V"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s2",
+          "s4",
+          "s1",
+          "s3"
+        ]
+      },
+      "explanation": "On passe de la tension simple à la composée, puis à sa crête, avant d'écrire la sinusoïde avec son avance de π/6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un réseau triphasé équilibré, quel est le déphasage de la tension composée u23 par rapport à la tension simple v2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un retard de π/6"
+        },
+        {
+          "id": "b",
+          "text": "Une avance de π/6"
+        },
+        {
+          "id": "c",
+          "text": "Un retard de π/2"
+        },
+        {
+          "id": "d",
+          "text": "Une avance de π/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u23 a une phase de −π/2 et v2 de −2π/3 : la différence vaut +π/6, soit une avance. La valeur −π/2 se mesure par rapport à v1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau de fréquence 50 Hz, quelle durée sépare la crête positive de v1 de la crête positive suivante de v2 ? Répondre en millisecondes, arrondi au dixième.",
+      "answerKey": {
+        "value": 6.7,
+        "tolerance": 0.05,
+        "unit": "ms"
+      },
+      "explanation": "Le décalage de 2π/3 représente un tiers de période : 20/3 ≈ 6,7 ms.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Sur un réseau 230 V / 400 V à 50 Hz (v1 à l'origine des phases), associe chaque tension à son expression.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "v1"
+        },
+        {
+          "id": "l2",
+          "text": "u12"
+        },
+        {
+          "id": "l3",
+          "text": "u23"
+        },
+        {
+          "id": "l4",
+          "text": "u31"
+        },
+        {
+          "id": "r1",
+          "text": "400√2 sin(100πt − π/2)"
+        },
+        {
+          "id": "r2",
+          "text": "230√2 sin(100πt)"
+        },
+        {
+          "id": "r3",
+          "text": "400√2 sin(100πt − 7π/6)"
+        },
+        {
+          "id": "r4",
+          "text": "400√2 sin(100πt + π/6)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "La tension simple a pour crête 230√2. Les composées ont pour crête 400√2, avec les phases π/6, −π/2 et −7π/6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois résistances identiques de 20 Ω sont couplées en triangle sur un réseau 127 V / 220 V. Calculer le courant dans un fil de ligne, en ampères, arrondi au dixième.",
+      "answerKey": {
+        "value": 19.1,
+        "tolerance": 0.1,
+        "unit": "A"
+      },
+      "explanation": "En triangle chaque résistance reçoit U = 220 V : J = 220/20 = 11 A, puis I = √3 × 11 ≈ 19,1 A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un récepteur triphasé équilibré est raccordé à trois phases, sans fil neutre. Comment mesure-t-on sa puissance active totale P à partir d'indications de wattmètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un wattmètre suffit : P = 3 × P1"
+        },
+        {
+          "id": "b",
+          "text": "Deux wattmètres : P = P1 − P2"
+        },
+        {
+          "id": "c",
+          "text": "Deux wattmètres : P = √3 × (P1 + P2)"
+        },
+        {
+          "id": "d",
+          "text": "Deux wattmètres : P = P1 + P2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans neutre, on emploie la méthode des deux wattmètres et la puissance active est la somme des deux indications.",
+      "difficulty": 2
+    }
+  ]
+}

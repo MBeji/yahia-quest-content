@@ -1,0 +1,118 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : instants, couplages et puissances",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "162-166",
+    "items": [
+      "Activité 3",
+      "Résumé § 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau 127 V / 220 V à 50 Hz, v2(t) = 127√2 sin(100πt − 2π/3). Calculer v2 à t = 5 ms, en volts (avec son signe), arrondi à l'unité.",
+      "answerKey": {
+        "value": -90,
+        "tolerance": 1,
+        "unit": "V"
+      },
+      "explanation": "100πt = π/2, donc v2 = 127√2 × sin(π/2 − 2π/3) = 127√2 × sin(−π/6) ≈ −90 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau 50 Hz, v2(t) = V√2 sin(100πt − 2π/3). À quel premier instant positif v2 atteint-elle sa valeur maximale ? Répondre en millisecondes, arrondi au dixième.",
+      "answerKey": {
+        "value": 11.7,
+        "tolerance": 0.05,
+        "unit": "ms"
+      },
+      "explanation": "Il faut 100πt − 2π/3 = π/2, soit 100πt = 7π/6 et t = 7/600 s ≈ 11,7 ms.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un four a trois résistances identiques, chacune prévue pour 230 V. L'atelier dispose d'un réseau 133 V / 230 V. Quel montage alimente chaque résistance sous sa tension prévue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En étoile, chacune recevant 230 V"
+        },
+        {
+          "id": "b",
+          "text": "En triangle, chacune recevant 230 V"
+        },
+        {
+          "id": "c",
+          "text": "En étoile, chacune recevant 133 V"
+        },
+        {
+          "id": "d",
+          "text": "En triangle, chacune recevant 133 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ici 230 V est la tension composée : il faut le triangle. En étoile chaque résistance ne recevrait que la tension simple, 133 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois résistances identiques sont branchées sur le même réseau, d'abord en étoile puis en triangle. Par combien la puissance totale est-elle multipliée en passant de l'étoile au triangle (la valeur des résistances ne change pas) ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Chaque résistance passe de V à U = √3 V, et la puissance U²/R est donc multipliée par (√3)² = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un récepteur triphasé équilibré est alimenté sous U = 400 V, absorbe en ligne I = 5 A avec un facteur de puissance cos φ = 0,8 (valeurs d'illustration). Calculer sa puissance active, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 2771,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "P = √3 × U × I × cos φ = √3 × 400 × 5 × 0,8 ≈ 2 771 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Sur un réseau triphasé équilibré, on se place à l'instant où v1 = 0 et commence à croître. Quelles affirmations sont vraies à cet instant ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "v2 est négative"
+        },
+        {
+          "id": "b",
+          "text": "v3 est égale à −v2"
+        },
+        {
+          "id": "c",
+          "text": "u12 est égale à −v2"
+        },
+        {
+          "id": "d",
+          "text": "v3 est nulle"
+        },
+        {
+          "id": "e",
+          "text": "u23 est nulle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "v2 = V√2 sin(−2π/3) est négative et v3 lui est opposée puisque la somme est nulle. u12 = 0 − v2. v3 n'est pas nulle et u23 = v2 − v3 non plus.",
+      "difficulty": 3
+    }
+  ]
+}

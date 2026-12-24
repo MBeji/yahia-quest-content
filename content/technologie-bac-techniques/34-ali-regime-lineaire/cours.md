@@ -51,6 +51,10 @@ La tension de sortie Vs ne peut pas dépasser les tensions d'alimentation (A.L.I
 En alimentation asymétrique, la sortie ne descend pas sous 0 V : la limite basse est −V, qui vaut ici la masse. La borne « −Vcc » n'existe que si on l'a réellement câblée.
 :::
 
+::: retenir
+Deux entrées, une sortie, deux alimentations : Vs reste entre −V et +V.
+:::
+
 ::: verifie
 Un A.L.I. est alimenté en asymétrique avec une seule source de 9 V. Entre quelles valeurs sa sortie peut-elle évoluer ?
 ---

@@ -1,0 +1,132 @@
+{
+  "title": "⚔️ Mission boss ⭐⭐⭐ : mailles, Fresnel et couplage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "161-166",
+    "items": [
+      "Activités 2 et 3",
+      "Résumé § 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À l'oscilloscope, on relève sur la tension composée d'un réseau triphasé une valeur maximale de 311 V (valeur d'illustration). Quelle est la tension simple efficace V de ce réseau, en volts, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 127,
+        "tolerance": 1,
+        "unit": "V"
+      },
+      "explanation": "La crête donne d'abord U = 311/√2 ≈ 220 V, puis V = U/√3 ≈ 127 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau 230 V / 400 V, u12(t) = 400√2 sin(100πt + π/6). Calculer la valeur instantanée de u12 à t = 0, en volts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 283,
+        "tolerance": 1,
+        "unit": "V"
+      },
+      "explanation": "u12(0) = 400√2 × sin(π/6) = 400√2 × 0,5 ≈ 283 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un système triphasé équilibré présente, à un instant donné, v1 = +200 V et v2 = −250 V. On note u31 = v3 − v1. Calculer u31 à cet instant, en volts (avec son signe).",
+      "answerKey": {
+        "value": -150,
+        "unit": "V"
+      },
+      "explanation": "La somme des tensions simples est nulle, donc v3 = −(200 − 250) = +50 V. Puis u31 = 50 − 200 = −150 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure montre les tensions simples V1, V2, V3 d'un réseau équilibré et quatre vecteurs A, B, C, D. Lequel représente la tension composée U23 ?\n<svg viewBox=\"0 0 340 295\"><title>Trois tensions simples et quatre vecteurs A, B, C, D</title><polyline points=\"170 145 240 145\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"240 145 231.7 148.5 231.7 141.5\" fill=\"#b91c1c\"/><polyline points=\"170 145 135 205.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"135 205.6 136.1 196.7 142.2 200.2\" fill=\"#1d4ed8\"/><polyline points=\"170 145 135 84.4\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"135 84.4 142.2 89.8 136.1 93.3\" fill=\"#15803d\"/><text x=\"256\" y=\"149\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b91c1c\">V1</text><text x=\"128\" y=\"221.7\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1d4ed8\">V2</text><text x=\"128\" y=\"76.3\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#15803d\">V3</text><polyline points=\"170 145 274.8 84.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"274.8 84.5 269.4 91.7 265.9 85.6\" fill=\"#0f172a\"/><text x=\"286\" y=\"82\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><polyline points=\"170 145 65.2 84.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"65.2 84.5 74.1 85.6 70.6 91.7\" fill=\"#0f172a\"/><text x=\"54\" y=\"82\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><polyline points=\"170 145 170 266\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"170 266 166.5 257.7 173.5 257.7\" fill=\"#0f172a\"/><text x=\"170\" y=\"283\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><polyline points=\"170 145 65.2 205.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"65.2 205.5 70.6 198.3 74.1 204.4\" fill=\"#0f172a\"/><text x=\"54\" y=\"216\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vecteur A"
+        },
+        {
+          "id": "b",
+          "text": "Le vecteur B"
+        },
+        {
+          "id": "c",
+          "text": "Le vecteur C"
+        },
+        {
+          "id": "d",
+          "text": "Le vecteur D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U23 = V2 + (−V3) : il est en avance de π/6 sur V2, donc dirigé verticalement vers le bas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur un réseau dont les tensions simples valent 230 V, un élève écrit : « U12 = V1 + V2 = 460 V ». Quel raisonnement corrige son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u12 = v1 − v2, et le décalage des deux tensions impose U = √3 × V"
+        },
+        {
+          "id": "b",
+          "text": "u12 = v1 + v2, mais il faut ensuite diviser le résultat par √2"
+        },
+        {
+          "id": "c",
+          "text": "u12 = v2 − v1, et les deux valeurs efficaces se soustraient à 0 V"
+        },
+        {
+          "id": "d",
+          "text": "u12 = v1 − v2, et les deux valeurs efficaces s'ajoutent à 460 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La maille donne une différence de valeurs instantanées. Comme v1 et v2 sont décalées, on ne combine pas directement les valeurs efficaces : U = √3 × V ≈ 400 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Trois résistances identiques de 23 Ω sont couplées en étoile sur un réseau 230 V / 400 V. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque résistance reçoit 230 V"
+        },
+        {
+          "id": "b",
+          "text": "Chaque résistance est traversée par 10 A"
+        },
+        {
+          "id": "c",
+          "text": "Le courant dans un fil de ligne vaut 10 A"
+        },
+        {
+          "id": "d",
+          "text": "Chaque résistance reçoit 400 V"
+        },
+        {
+          "id": "e",
+          "text": "Le courant dans un fil de ligne vaut 17,3 A"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "En étoile, la tension d'une résistance est V = 230 V, J = 230/23 = 10 A et le courant de ligne est le même : I = J.",
+      "difficulty": 2
+    }
+  ]
+}

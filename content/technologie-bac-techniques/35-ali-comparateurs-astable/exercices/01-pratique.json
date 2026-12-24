@@ -1,0 +1,169 @@
+{
+  "title": "⭐ Exercice : reconnaître et calculer un comparateur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "142-145, 154",
+    "items": [
+      "Activités 9 et 10",
+      "Résumé (régime saturé)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Ce montage à A.L.I. idéal est en boucle ouverte, alimenté en ±12 V. Comment l'appelle-t-on ?\n<svg viewBox=\"0 0 330 140\"><title>Montage à A.L.I. en boucle ouverte</title><polygon points=\"150 38 150 102 210 70\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"57\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"160\" y=\"93\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"60 52 150 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60 88 150 88\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"210 70 270 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"55\" y=\"56\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Vref</text><text x=\"55\" y=\"92\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><text x=\"275\" y=\"74\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparateur non inverseur à simple seuil"
+        },
+        {
+          "id": "b",
+          "text": "Comparateur inverseur à simple seuil"
+        },
+        {
+          "id": "c",
+          "text": "Comparateur inverseur à hystérésis"
+        },
+        {
+          "id": "d",
+          "text": "Amplificateur inverseur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ve attaque e− et Vref e+, sans aucun retour de la sortie : comparateur inverseur à simple seuil.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un comparateur non inverseur à A.L.I. idéal (Ve sur e+, Vref sur e−) est alimenté en asymétrique entre +9 V et la masse. On a Ve = 4 V et Vref = 6 V. Que vaut Vs, en volts ?",
+      "answerKey": {
+        "value": 0,
+        "unit": "V"
+      },
+      "explanation": "Vd = 4 − 6 = −2 V < 0 : la sortie prend la limite basse, qui est la masse, soit 0 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque montage à A.L.I. à son câblage. Dans tous les cas, l'A.L.I. est idéal.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Comparateur inverseur à simple seuil"
+        },
+        {
+          "id": "l2",
+          "text": "Comparateur inverseur à hystérésis"
+        },
+        {
+          "id": "l3",
+          "text": "Comparateur non inverseur à hystérésis"
+        },
+        {
+          "id": "l4",
+          "text": "Astable"
+        },
+        {
+          "id": "r1",
+          "text": "Ve sur e−, Vref sur e+, aucun retour de la sortie"
+        },
+        {
+          "id": "r2",
+          "text": "Ve sur e−, résistances sortie→e+ et e+→masse"
+        },
+        {
+          "id": "r3",
+          "text": "Ve à travers une résistance sur e+, retour sortie→e+, e− à la masse"
+        },
+        {
+          "id": "r4",
+          "text": "Condensateur e−→masse, résistances sortie→e−, sortie→e+ et e+→masse"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le simple seuil n'a aucun retour. Les hystérésis ont un retour sur e+ : la place de Ve les distingue. L'astable ajoute un condensateur et n'a pas de Ve.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une référence est obtenue par un diviseur sous 15 V : Rh = 8 kΩ côté +15 V et Rb = 2 kΩ côté masse. Le point milieu est relié à l'entrée e− d'un A.L.I. idéal. Calculer la tension de référence, en volts.",
+      "answerKey": {
+        "value": 3,
+        "unit": "V"
+      },
+      "explanation": "Aucun courant n'entre dans l'A.L.I. : V = 15 × 2/(8 + 2) = 3 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La sortie d'un comparateur commande, à travers une résistance de base, un transistor NPN dont le collecteur alimente la bobine d'un relais. La sortie vaut +Vsat. Quel est l'état du circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transistor bloqué, bobine non alimentée"
+        },
+        {
+          "id": "b",
+          "text": "Transistor bloqué, bobine alimentée"
+        },
+        {
+          "id": "c",
+          "text": "Transistor saturé, bobine non alimentée"
+        },
+        {
+          "id": "d",
+          "text": "Transistor saturé, bobine alimentée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une sortie haute envoie un courant dans la base : le transistor est saturé et laisse passer le courant de la bobine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur l'entrée e+ d'un A.L.I. idéal en boucle ouverte, on applique une sinusoïde d'amplitude 6 V, et sur e− une tension continue de 2 V ; alimentation ±12 V. Quelle est la forme du signal de sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un créneau entre +12 V et −12 V"
+        },
+        {
+          "id": "b",
+          "text": "Une sinusoïde d'amplitude 12 V"
+        },
+        {
+          "id": "c",
+          "text": "Une sinusoïde décalée d'amplitude 4 V"
+        },
+        {
+          "id": "d",
+          "text": "Une tension continue égale à +12 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En boucle ouverte la sortie ne prend que ±12 V : elle vaut +12 V tant que la sinusoïde dépasse 2 V, −12 V le reste du temps.",
+      "difficulty": 1
+    }
+  ]
+}

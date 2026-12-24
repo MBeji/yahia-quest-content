@@ -1,0 +1,133 @@
+{
+  "title": "Test de compréhension ⭐ : le réseau triphasé",
+  "questions": [
+    {
+      "prompt": "Un réseau triphasé est désigné « 230 V / 400 V ». Que représente la valeur 400 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur efficace entre une phase et le neutre"
+        },
+        {
+          "id": "b",
+          "text": "La valeur efficace entre deux des trois phases"
+        },
+        {
+          "id": "c",
+          "text": "La valeur maximale d'une des tensions simples"
+        },
+        {
+          "id": "d",
+          "text": "La somme efficace des trois tensions simples"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La seconde valeur est la tension composée U, mesurée entre deux phases. La tension simple, entre phase et neutre, est la première : 230 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau triphasé équilibré, de combien de degrés la tension simple v2 est-elle déphasée par rapport à v1 ? Donner la valeur absolue.",
+      "answerKey": {
+        "value": 120,
+        "unit": "°"
+      },
+      "explanation": "Les trois tensions simples sont décalées de 2π/3, soit 120°.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un réseau à trois phases L1, L2, L3 et un neutre N, comment brancher un voltmètre pour mesurer la tension simple v2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre la phase L1 et la phase L2"
+        },
+        {
+          "id": "b",
+          "text": "Entre la phase L2 et la phase L3"
+        },
+        {
+          "id": "c",
+          "text": "En série sur le fil de la phase L2"
+        },
+        {
+          "id": "d",
+          "text": "Entre la phase L2 et le neutre N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une tension simple se mesure entre une phase et le neutre, et un voltmètre se branche en dérivation.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La tension simple d'un réseau a pour valeur efficace V = 127 V. Calculer sa valeur maximale, en volts, arrondie au dixième.",
+      "answerKey": {
+        "value": 179.6,
+        "tolerance": 0.5,
+        "unit": "V"
+      },
+      "explanation": "Vmax = V × √2 = 127 × √2 ≈ 179,6 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un réseau 127 V / 220 V à 50 Hz, on prend v1(t) = 127√2 sin(100πt). Quelle est l'expression de v2(t) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "127√2 sin(100πt − 2π/3)"
+        },
+        {
+          "id": "b",
+          "text": "127√2 sin(100πt + 2π/3)"
+        },
+        {
+          "id": "c",
+          "text": "220√2 sin(100πt − 2π/3)"
+        },
+        {
+          "id": "d",
+          "text": "220√2 sin(100πt + 2π/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "v2 est une tension simple : son amplitude est 127√2, et elle est en retard de 2π/3 sur v1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont vraies pour les trois tensions simples d'un réseau triphasé équilibré ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles ont la même valeur efficace"
+        },
+        {
+          "id": "b",
+          "text": "Elles ont la même fréquence"
+        },
+        {
+          "id": "c",
+          "text": "Leur somme est nulle à chaque instant"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont décalées de π/3 entre elles"
+        },
+        {
+          "id": "e",
+          "text": "Chacune atteint sa crête au même instant"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Équilibré : même valeur efficace, même fréquence, décalage de 2π/3 et somme instantanée nulle. Les crêtes se succèdent donc à un tiers de période.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Test de compréhension ⭐ : comparateurs et astable",
+  "questions": [
+    {
+      "prompt": "Un A.L.I. idéal est en boucle ouverte, alimenté en symétrique ±Vsat. La tension sur e+ est inférieure à la tension sur e−. Que vaut la sortie Vs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+Vsat"
+        },
+        {
+          "id": "b",
+          "text": "0 V"
+        },
+        {
+          "id": "c",
+          "text": "−Vsat"
+        },
+        {
+          "id": "d",
+          "text": "La différence V(e+) − V(e−)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Vd = V(e+) − V(e−) est négative : en régime saturé la sortie prend la limite basse, −Vsat.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces câblages d'un A.L.I., lesquels le font fonctionner en régime saturé ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune liaison entre la sortie et les entrées"
+        },
+        {
+          "id": "b",
+          "text": "Une résistance entre la sortie et e+, sans retour sur e−"
+        },
+        {
+          "id": "c",
+          "text": "Une résistance entre la sortie et e−, sans retour sur e+"
+        },
+        {
+          "id": "d",
+          "text": "Un fil entre la sortie et e− (suiveur)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La boucle ouverte et la réaction positive (retour sur e+) donnent le régime saturé. Un retour sur e− seul (résistance ou fil) donne le régime linéaire.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un comparateur à hystérésis inverseur à A.L.I. idéal (Ve sur e−) a deux résistances égales à 6,8 kΩ : R1 entre e+ et la masse, R2 entre la sortie et e+. Il est alimenté en ±10 V. Calculer le seuil haut Vh, en volts.",
+      "answerKey": {
+        "value": 5,
+        "unit": "V"
+      },
+      "explanation": "Vh = Vsat × R1/(R1 + R2) = 10 × 6,8/13,6 = 5 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi un montage astable à A.L.I. n'a-t-il pas besoin de signal d'entrée pour délivrer un signal périodique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie charge et décharge un condensateur entre deux seuils"
+        },
+        {
+          "id": "b",
+          "text": "La résistance R1 reçoit une tension sinusoïdale venant de la masse du montage"
+        },
+        {
+          "id": "c",
+          "text": "L'alimentation symétrique fournit une tension qui alterne toute seule"
+        },
+        {
+          "id": "d",
+          "text": "La réaction sur e− maintient la sortie dans la zone linéaire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La sortie charge puis décharge C ; quand Vc atteint un seuil, la sortie bascule et le sens s'inverse. L'alimentation est continue et le montage travaille en régime saturé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un comparateur à simple seuil non inverseur reçoit Ve sur e+ et une référence Vref sur e−, alimentation ±12 V. Quand la sortie vaut-elle +12 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand Ve est inférieure à Vref"
+        },
+        {
+          "id": "b",
+          "text": "Quand Ve est supérieure à Vref"
+        },
+        {
+          "id": "c",
+          "text": "Quand Ve est égale à zéro"
+        },
+        {
+          "id": "d",
+          "text": "Quand Ve est négative, quelle que soit Vref"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Vd = Ve − Vref est positive quand Ve dépasse Vref : la sortie vaut alors +12 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le registre CMCON du PIC16F876A, quel est le rôle du bit C2INV mis à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il permute les entrées branchées sur les broches RA1 et RA2"
+        },
+        {
+          "id": "b",
+          "text": "Il arrête le comparateur C2 pour économiser le courant"
+        },
+        {
+          "id": "c",
+          "text": "Il envoie la sortie du comparateur C2 sur la broche RA4"
+        },
+        {
+          "id": "d",
+          "text": "Il inverse l'état de la sortie du comparateur C2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C1INV et C2INV sont les bits d'inversion des sorties. Le multiplexage des entrées relève de CIS et le choix du mode de CM2 à CM0.",
+      "difficulty": 2
+    }
+  ]
+}

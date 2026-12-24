@@ -104,7 +104,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Le programme contient TRISB:=$00; TRISD:=$07; TRISC:=$FF; . Parmi ces broches, lesquelles sont configurées en entrée ? Coche toutes les bonnes réponses.",
+      "prompt": "Encaisseuse de coffrets d'extincteurs (bac 2017, contrôle). Le programme contient TRISD:=$07; et met tous les bits de TRISC à 1, tous ceux de TRISB à 0. Parmi ces broches, lesquelles sont configurées en entrée ? Coche toutes les bonnes réponses.",
       "options": [
         {
           "id": "a",
@@ -130,7 +130,7 @@
       "answerKey": {
         "correct": ["a", "b", "c"]
       },
-      "explanation": "$07 = 0000 0111 : RD0, RD1 et RD2 en entrée, RD3 en sortie. $FF met tout PORTC en entrée, donc RC7. $00 met tout PORTB en sortie.",
+      "explanation": "$07 = 0000 0111 : RD0, RD1 et RD2 en entrée, RD3 en sortie. TRISC à 1 partout met tout PORTC en entrée, donc RC7 ; TRISB à 0 met tout PORTB en sortie.",
       "difficulty": 2
     },
     {
