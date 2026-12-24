@@ -1017,7 +1017,7 @@ celui trouvé en 5ᵉ (guide ⟂ manuels) — et il n'est **pas arbitré ici**.
 | ع/ر | النصّ                        | المؤلّف         | ص   |
 | --- | ---------------------------- | --------------- | --- |
 | 23  | الربيع                       | جعفر ماجد       | 73  |
-| 24  | عزفت فأطرب                   | محمود تيمور     | 76  |
+| 24  | عزفت فأطرب (corps p.76 : « عزفت فأطربت ») | محمود تيمور     | 76  |
 | 25  | لوح الثلج                    | محمود تيمور     | 79  |
 | 26  | السلسلة الجهنّميّة           | بوراوي عجينة    | 83  |
 | 27  | الشلاّل                      | محمود تيمور     | 86  |
@@ -1078,7 +1078,9 @@ celui trouvé en 5ᵉ (guide ⟂ manuels) — et il n'est **pas arbitré ici**.
 
 Trois invariants relevés sur les 224 pages décodées, et ils se recoupent :
 
-- **« أقرأ » apparaît exactement 64 fois** — une par texte, en tête de la consigne de lecture.
+- ~~**« أقرأ » apparaît exactement 64 fois** — une par texte, en tête de la consigne de lecture.~~
+  **Faux au corps** (relecture à l'image du 2026-12-24) : le mot manque dans les textes sans
+  question et revient plusieurs fois dans des leçons. Le total 64 vient d'une coïncidence du décodage.
 - **« أكتشف النصّ » : 52 occurrences. « أحلّل النصّ » : 52 occurrences.** Les deux rubriques vont
   par paire ; c'est le **gabarit d'une leçon de lecture**.
 - 64 − 52 = **12** — exactement les **6 textes ( للتقييم )** et les **6 textes ( للإدماج )**, un de
@@ -1088,9 +1090,12 @@ Trois invariants relevés sur les 224 pages décodées, et ils se recoupent :
 
 - 6 textes d'intégration**. Le gabarit, constaté sur le نصّ 1 (ص 3–5, « الدواء بيدك » de نجيب
   محفوظ) : le texte sur 2 pages, puis **أكتشف النصّ** (« أتأمّل الصورة والعنوان وأحاول الإجابة عن
-  السؤالين الآتيين : من المتخاطبان ؟ عمّ يتحدّثان ؟ … أقرأ كامل النصّ وأتثبّت ما توقّعته ») puis
-  **أحلّل النصّ** (« أنقل الجدول وأحدّد مكوّنات السّرد في النصّ » — colonnes **الإطار الزمانيّ ·
-  الإطار المكانيّ · الشخصيّات · الأحداث**). _(Décodé, non vocalisé — cf. §7.)_
+  السؤالين الآتيين على كرّاسي : من المتخاطبان ؟ عمّ يتحدّثان ؟ … أقرأ كامل النصّ وأتثبّت في صحّة ما توقّعت ») puis
+  **أحلّل النصّ** (« أنقل الجدول وأحدّد مكوّنات السّرد في النصّ » — colonnes, de droite à gauche,
+  **الأحداث · الشخصيّات · الإطار المكانيّ · الإطار الزمانيّ**). **Le gabarit complet a quatre
+  rubriques** (relu à l'image le 2026-12-24) : أكتشف، أحلّل، **أبدي رأيي**، **أتوسّع** ; **الشرح**
+  (lexique) s'y ajoute dans une partie des leçons. Les textes ( للتقييم ) et ( للإدماج ) n'impriment
+  **aucune question** : ce sont des supports, pas des épreuves. Détail texte par texte : § 2 terdecies.
 
 ### 🔴 Le sort du canal نصوص : les 13 chapitres servis l'ignorent entièrement
 
@@ -1115,6 +1120,9 @@ le piège que la 4ᵉ a payé en sens inverse (`لن` : 149 sans frontières, **
 la 5ᵉ, la 7ᵉ et la 8ᵉ : **quatre niveaux d'affilée dont l'anthologie de lecture n'est servie par
 personne.** Et ici le manquant est chiffré : **64 textes, 52 leçons, 6 épreuves, 6 intégrations**,
 sur une **année de concours national**.
+
+> **Mise à jour (2026-12-24)** : ce constat valait pour les 13 chapitres de grammaire. Depuis le
+> 2026-09-28, six chapitres de lecture et de production (14 à 19) servent ce canal (§ 2 decies).
 
 ## 2 nonies. `101612` p.3–124 lues À L'IMAGE, leçon par leçon — et les 13 chapitres réécrits au patron (2026-09-26)
 
