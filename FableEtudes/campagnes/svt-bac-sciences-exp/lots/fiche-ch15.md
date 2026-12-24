@@ -43,7 +43,7 @@
 
 - **Encadré p.328 — le SIDA**, verbatim :
 
-> La photo ci-desous [sic] montre un sidéen qui fut le premier malade qui accepta de témoigner à visage découvert. On y voit un malade d'une maigreur effroyable, les bras dévorés par d'horribles tâches. Ce malade, en phase terminale du SIDA, souffre aussi d'un cancer de la peau.
+> La photo ci-desous [sic] montre un sidéen qui fut le premier malade qui accepta de témoigner à visage découvert. On y voit un malade d'une maigreur effroyable, les bras dévorés par d'horribles tâches [sic, taches]. Ce malade, en phase terminale du SIDA, souffre aussi d'un cancer de la peau.
 >
 > Le virus du SIDA ou VIH, identifié en 1983, n'épargne plus aucune catégorie de la population. En 1997, le sida a fait 12 millions victimes [sic] et a contaminé 40 millions de personnes, essentiellement en Afrique.
 
@@ -400,7 +400,7 @@
 2. **Allergie et allergène** — réaction exagérée contre des antigènes pour la plupart inoffensifs ; exemples (asthme, rhinite, eczéma, urticaire, choc anaphylactique) ; expérience de Richet et Portier.
 3. **Mécanisme de l'hypersensibilité immédiate** — 1er contact : LB, plasmocytes, IgE, sensibilisation des mastocytes ; 2ème contact : liaison allergène–IgE, dégranulation, histamine, symptômes.
 4. **Structure du VIH** — rétrovirus : enveloppe lipidique et protéines, capsides, 2 ARN, transcriptase inverse.
-5. **Transmission et prévention** — voies sexuelle, sanguine, fœto-maternelle ; mesures correspondantes.
+5. **Transmission et prévention** — voies sexuelle, sanguine, de la mère au fœtus (« foeto-maternelle » dans le livre) ; mesures correspondantes.
 6. **Évolution de l'infection et séropositivité** — phases aiguë, asymptomatique, SIDA déclaré ; VIH, lymphocytes T, anticorps anti-VIH.
 7. **Cellules cibles et cycle du VIH** — CD4 (LT4, macrophages) ; 9 étapes, de la fixation au bourgeonnement ; provirus.
 8. **Effondrement immunitaire** — destruction des LT4, perte de l'amplification humorale et cellulaire, maladies opportunistes.
@@ -417,7 +417,7 @@
   - **Maladie opportuniste** (glossaire p.341) : « maladie infectieuse affectant un individu atteint de déficience immunitaire. »
   - **Séropositif** (glossaire p.342) : « se dit d'un individu dont le sérum contient des anticorps spécifiques d'un antigène. Exemple : être séropositif pour la rubéole. Actuellement utilisé sans précision, ce terme désigne un individu séropositif pour le virus du SIDA. »
   - **Sida** (glossaire p.342) : « syndrome d'immunodéficience acquise. Ensemble d'infections opportunistes dû à la déficience du système immunitaire chez un individu contaminé par le VIH (Virus de l'Immunodéficience Humaine). »
-  - **Transcriptase inverse ou réverse** (glossaire p.342) : « enzyme que possèdent les rétrovirus, ou virus à ARN, et qui leur permet de transformer leur ARN en ADN, ce qui est l'inverse de la transcription. »
+  - **Transcriptase inverse ou réverse** (glossaire p.342) : « enzyme que possèdent les rétrovirus, ou virus à ARN, et qui leur permet de transformer leur ARN en ADN, ce qui est l'inverse de la transcription. » (complément du lecteur : les rétrovirus sont des virus à ARN, mais tous les virus à ARN ne sont pas des rétrovirus — celui de la grippe, par exemple, n'a pas de transcriptase inverse)
   - **Virus** (glossaire p.342) : « parasite cellulaire obligatoire constitué d'un acide nucléique et d'une enveloppe protéique. A l'inverse d'une Bactérie, le Virus ne peut se reproduire hors des cellules de l'organisme qu'il parasite. »
   - **Lymphocyte** (glossaire p.341) : « cellule circulante de la réponse immunitaire spécifique. Les lymphocytes B se différencient en plasmocytes producteurs d'anticorps, les lymphocytes T cytotoxiques lysent les cellules étrangères, les lymphocytes T auxiliaires régulent la réponse immunitaire. »
   - **Interleukine (IL)** (glossaire p.341) : « catégorie de protéines produites par les différentes cellules du système immunitaire et qui agissent, à distance sur d’autres cellules de ce même système. on peut considérer les interleukines comme les hormones du système immunitaire. »
@@ -429,7 +429,7 @@
 
 ### Incertitudes et erreurs du manuel
 
-- p.328 : « ci-desous », « 12 millions victimes » [sic]. p.330 : « des IgE spécifique » [sic]. p.332 : « aigue », « symtômes », « le nombre Lymphocytes T » [sic]. p.333 : « 1à > 12 ans » (indication mal composée). p.334 : « peut-être grave » [sic, peut être]. p.338 : « réverse », « antihistamiques » [sic].
+- p.328 : « ci-desous », « horribles tâches » (pour taches), « 12 millions victimes » [sic]. p.330 : « des IgE spécifique » [sic]. p.332 : « aigue », « symtômes », « le nombre Lymphocytes T » [sic]. p.333 : « 1à > 12 ans » (indication mal composée). p.334 : « peut-être grave » [sic, peut être]. p.338 : « réverse », « antihistamiques » [sic].
 - p.327–328 et 330 : l'eczéma de contact (gant, nickel) est rangé avec les allergies, mais le seul mécanisme expliqué est celui des IgE (complément du lecteur : l'eczéma de contact est une hypersensibilité **retardée**, à médiation cellulaire, sans IgE). Ne pas appliquer le schéma IgE–mastocyte à l'eczéma de contact.
 - p.328 : chiffres du SIDA datés de 1997 (complément du lecteur : ne pas les présenter comme actuels ; le cumul et l'année y sont confondus).
 - p.329 : « enveloppe protéique (capside) » : à distinguer de l'enveloppe **lipidique** du VIH, extérieure aux capsides (document 2).
@@ -443,4 +443,6 @@
 - p.334 : « modification de la perméabilité des mastocytes » : le document 1 montre une **dégranulation** (exocytose des granules) (complément du lecteur).
 - p.335 : le renvoi « (activité 5) » suit le passage sur les cellules cibles, qui relève de l'activité 6.
 - p.336 : « porteur sain » : le sujet est asymptomatique mais **contagieux**, et le document 3 montre que le virus reste présent dans le sang (complément du lecteur).
+- p.335 : le VIH est dit limité par une « capsule protéique et lipidique » : lire **enveloppe** lipidique portant des protéines, puis capsides (complément du lecteur, d'après le document 2).
+- p.335 : « voie foeto-maternelle » : la transmission va de la mère au fœtus (complément du lecteur : dire **materno-fœtale**).
 - p.335 : l'allaitement n'est pas cité parmi les voies de transmission de la mère à l'enfant (complément du lecteur : il en est une ; hors manuel).

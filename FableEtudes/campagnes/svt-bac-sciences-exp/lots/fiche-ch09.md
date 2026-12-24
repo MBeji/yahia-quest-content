@@ -48,6 +48,7 @@
 
 #### Activité 1 — « observation macroscopique et microscopique du muscle squelettique » (p.210–211)
 
+- « Observons les documents suivants qui représentent la structure du muscle à l'échelle macroscopique et à l'échelle microscopique. »
 - **Doc 1 — « schéma d'un muscle coupé transversalement et longitudinalement observé à l'oeil nu »** — légendes : tendon ; cloisons conjonctives ; faisceau de fibres musculaires.
 - **Doc 2 — « observation microscopique de fibres musculaires X 312 »** (photo : fibres parallèles à stries transversales serrées, noyaux allongés en bordure).
 - **Doc 3 — « schéma de la structure d'une fibre musculaire »** — légendes : 1- sarcolemme ; 2- sarcoplasme ; 3- noyau (deux, en périphérie) ; 4- mitochondrie ; 5- myofibrille (bandes sombres alignées d'une myofibrille à l'autre).
@@ -137,7 +138,7 @@
   - L'ion Ca²⁺ est réabsorbé activement (grâce à l'ATP), la myosine se détache de l'actine. Les sites d'attachement actine-myosine sont de nouveau masqués.
   - Le sarcomère revient passivement à sa longueur initiale. Ce retour est dû à la contraction du muscle antagoniste. »
   - Schéma d'un sarcomère — légendes : Disque Z ; Actine ; Têtes de myosine ; Filament épais de myosine ; Ligne M. Dessous, « Conversion de l'énergie chimique (ATP) en énergie mécanique (mouvement) » en trois vues : « état de repos » (tête de myosine portant l'ATP, site masqué sur l'actine) ; « Attachement » (Ca²⁺ sur l'actine, tête fixée, ADP et P) ; « Glissement » (tête pivotée, ADP + P libérés, flèche « déplacement » de l'actine).
-- **3- Régénération de l'ATP** (p.217) — « Un muscle au travail utilise continuellement de l'ATP. Comme la quantité d'ATP dans la fibre musculaire est limitée, la fibre doit reconstituer ses réserves en ATP. **Par quelles voies se fait la régénération de l'ATP ?** […] Trois expériences A, B et C sont réalisées, sur des muscles de grenouille. À chaque expérience, le muscle est soumis à des stimulations électriques intenses, à une fréquence élevée, ce qui provoque sa contraction. La durée des excitations est la même d'une expérience à l'autre. A= muscle n'ayant subi aucun traitement. B= muscle traité par une substance bloquant la glycolyse. C= muscle traité de façon à bloquer l'utilisation de la glycolyse et de la phosphocréatine. »
+- **3- Régénération de l'ATP** (p.217) — « Un muscle au travail utilise continuellement de l'ATP. Comme la quantité d'ATP dans la fibre musculaire est limitée, la fibre doit reconstituer ses réserves en ATP. **Par quelles voies se fait la régénération de l'ATP ?** Les données du document 13 et les expériences suivantes, dont les résultats sont présentés dans le document 15 nous permettent de répondre à cette question. Trois expériences A, B et C sont réalisées, sur des muscles de grenouille. À chaque expérience, le muscle est soumis à des stimulations électriques intenses, à une fréquence élevée, ce qui provoque sa contraction. La durée des excitations est la même d'une expérience à l'autre. A= muscle n'ayant subi aucun traitement. B= muscle traité par une substance bloquant la glycolyse. C= muscle traité de façon à bloquer l'utilisation de la glycolyse et de la phosphocréatine. »
   - **Doc 15 — « expériences réalisées sur des muscles de grenouille »** :
 
     | Constituants musculaires | Avant la contraction | Exp. A (après) | Exp. B (après) | Exp. C (après) |

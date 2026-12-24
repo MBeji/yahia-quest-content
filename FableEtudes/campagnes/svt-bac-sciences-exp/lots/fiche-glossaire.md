@@ -141,7 +141,7 @@
 
 ### T
 
-- **Transcriptase inverse ou réverse** (p.342) : « enzyme que possèdent les rétrovirus, ou virus à ARN, et qui leur permet de transformer leur ARN en ADN, ce qui est l'inverse de la transcription. »
+- **Transcriptase inverse ou réverse** (p.342) : « enzyme que possèdent les rétrovirus, ou virus à ARN, et qui leur permet de transformer leur ARN en ADN, ce qui est l'inverse de la transcription. » (complément du lecteur : les rétrovirus sont des virus à ARN, mais tous les virus à ARN ne sont pas des rétrovirus — celui de la grippe, par exemple, n'a pas de transcriptase inverse)
 - **Toxine** (p.342) : « poison soluble produit par un être vivant. Les toxines sont responsables de la plupart des effets toxiques sur l’organisme. »
 
 ### V

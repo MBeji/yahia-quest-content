@@ -474,7 +474,7 @@
 
 - Document (quatre tracés, zoom 200 dpi ; abscisse « temps (en heures) », seule échelle : un segment « 2h. » ; durée totale ≈ 12 à 14 h) :
   - **♂** : testostérone (ng/ml, repères 0 et 5) : quatre pics ≈ 6,5, ≈ 6, ≈ 8,5, ≈ 9,5, séparés de creux à ≈ 1–2. LH (ng/ml, 0 et 5) : pics ≈ 4, ≈ 7, ≈ 7 et ≈ 9 (et un petit à ≈ 3), creux ≈ 1,5–2.
-  - **♀ (J+4)** : progestérone (ng/ml, 0 et 5) : quatre ondulations entre ≈ 3 et ≈ 5,5. LH (ng/ml, 0 et 10) : base ≈ 10–12, pics ≈ 38, ≈ 24, ≈ 28.
+  - **♀ (J+4)** : progestérone (ng/ml, 0 et 5) : quatre ondulations entre ≈ 3 et ≈ 5,5. LH (ng/ml, 0 et 10) : base ≈ 10–14, pics ≈ 42, ≈ 26, ≈ 31.
   - (complément du lecteur : à chaque pulse de LH répond une hausse de l'hormone de la gonade ; le contrôle hypophysaire est pulsatile et stimulant chez les deux sexes.)
 
 **EXERCICE 3** (p.53), verbatim :
@@ -490,8 +490,8 @@
   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
   | LH (0–20) | ≈ 2,6 | ≈ 3 à 3,6 | ≈ 2,8 | ≈ 5 | ≈ 19,5 (pic, –0,5) | ≈ 3,7 | ≈ 2,5 à 3 | ≈ 2 | ≈ 2,5 |
   | FSH (0–10) | ≈ 3,6 | ≈ 4,8 | ≈ 4 | ≈ 2,8 | ≈ 7,3 (pic, –1) | ≈ 3,2 | ≈ 2 | ≈ 1,9 | ≈ 3 |
-  | Œstradiol (0–360) | ≈ 65 | ≈ 75 | ≈ 85 | ≈ 290 (max.) | ≈ 270 puis ≈ 165 à 0 | ≈ 110 | ≈ 155 (2ᵉ max., +6) | ≈ 65 | ≈ 70 |
-  | Progestérone (0–10) | ≈ 0,8 | ≈ 0,5 | ≈ 0,5 | ≈ 0,5 | ≈ 0,5 | ≈ 5 | ≈ 11 (max., +7) | ≈ 3 à 6 | ≈ 1 |
+  | Œstradiol (0–360) | ≈ 65 | ≈ 75 | ≈ 85 | ≈ 290 (max.) | ≈ 270 puis ≈ 165 à 0 | ≈ 110 | ≈ 155 (2ᵉ max., ≈ +7) | ≈ 65 | ≈ 70 |
+  | Progestérone (0–10) | ≈ 0,8 | ≈ 0,5 | ≈ 0,5 | ≈ 0,5 | ≈ 0,5 | ≈ 5 | ≈ 11 (max., ≈ +8) | ≈ 3 à 6 | ≈ 1 |
 
 **Corrigé de l'exercice 3** (p.54), verbatim :
 

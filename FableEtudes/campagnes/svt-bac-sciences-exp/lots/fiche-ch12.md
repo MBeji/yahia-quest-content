@@ -532,6 +532,9 @@
 
 ### Incertitudes et erreurs du manuel
 
+- p.264 : le livre dit qu'on peut guérir « de certaines intoxications vénimeuses (piqûre de scorpion, morsure de serpent, …) sans même avoir recours au traitement médical » (complément du lecteur : à **ne pas reprendre** dans un cours — une envenimation est une urgence médicale ; la p.283 cite d'ailleurs l'emploi de sérums pour les envenimations).
+- p.264 : Jenner « a découvert la vaccine » (complément du lecteur : la vaccine, maladie de la vache, était déjà connue ; Jenner a montré que son inoculation protège de la variole, c'est la vaccination).
+- p.274 et 278 : découverte du système HLA datée de 1956 par le livre (complément du lecteur : la publication de Jean Dausset sur le premier antigène tissulaire est habituellement datée de 1958 ; ne pas faire de question sur la date).
 - p.264 : « barriéres » [sic] ; « vénimeuses » [sic, venimeuses] ; « peut-être également affaibli » [sic, peut être]. p.266 : « Aprés » [sic]. p.269 : « aggulutination » [sic]. p.270 : « marquueurs » [sic]. p.272 : « se nécorse » [sic, se nécrose]. p.277 : « agglutiongènes », « agglutionogènes » [sic]. p.278 : « systéme » [sic]. p.280 : « il y agglutination » [sic, il y a].
 - p.268 : les microbes sont dits « êtres vivants » et le livre y range les virus (complément du lecteur : le statut d'être vivant des virus est discuté ; ne pas en faire une question).
 - p.272 : « dans le cas, où le greffon provient d'un proche parent […], il est accepté » : trop absolu — le tableau p.267 donne 309 échecs sur 612 greffes entre apparentés, et le document 6 ≈ 75 % de survie pour les parents (complément du lecteur).
@@ -541,4 +544,5 @@
 - p.274 et 276 : deux activités portent le numéro 5.
 - p.275 : « (document 11) » renvoie en réalité au schéma du document 10.
 - p.275 et glossaire : « 4 gènes » est une simplification du manuel (complément du lecteur : la région D regroupe plusieurs gènes ; la petite chaîne de la classe I, β2-microglobuline, n'est pas codée par le CMH). S'en tenir aux 4 gènes A, B, C, D du livre.
+- p.280, item 4 : réponse attendue b seule, d'après la synthèse (complément du lecteur : la proposition d est discutable, car une incompatibilité ABO peut aussi provoquer le rejet d'un organe greffé ; préciser l'énoncé avant de réutiliser l'item).
 - p.280, item 2 : « agglutinines B » / « agglutinines A » : notation imprécise, lire anti-B / anti-A.

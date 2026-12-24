@@ -405,7 +405,7 @@
 ### Incertitudes et erreurs du manuel
 
 - p.253 : « hyothalamo-hypophysaire » [sic, hypothalamo-] ; p.259 : « hypohyse » [sic, hypophyse].
-- p.254 : « tension aigue » [sic, aiguë] ; « dans le [sic] peau » [sic, la peau].
+- p.254 : « tension aigue » [sic, aiguë] ; « dans le peau » [sic, la peau].
 - p.254–255 : le livre dit que le glycogène **diminue** pendant la phase d'adaptation (texte de l'activité 1), puis que le cortisol en **rétablit** les réserves (activité 2) : pas de contradiction — l'adrénaline les consomme, le cortisol les reconstitue — mais une question isolée sur ce point serait ambiguë (complément du lecteur).
 - p.255 : l'adrénaline « dilate les vaisseaux du cerveau, du cœur et des muscles » ; le livre ne dit pas qu'elle contracte ceux de la peau et des viscères, seule la pâleur (p.254) le laisse entendre.
 - p.257 et 261 : « la cocaïne […] a la même configuration que la dopamine » : simplification du manuel (complément du lecteur : la cocaïne n'a pas la même structure que la dopamine ; elle se fixe sur son transporteur et le bloque). Pour un exercice, s'en tenir à « se fixe sur les transporteurs et empêche la recapture ».

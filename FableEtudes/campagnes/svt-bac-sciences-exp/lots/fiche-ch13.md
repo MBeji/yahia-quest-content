@@ -305,7 +305,7 @@
 
 - « b- Evolution de l'aspect des ganglions lymphatiques lors d'une réaction immunitaire : Au cours d'une réaction de rejet de greffe, les ganglions lymphatiques passent par les états représentés par le document 27. »
 - **Document 27 — « évolution de la taille des ganglions lymphatiques lors d'une réaction immunitaire »** : trois coupes de ganglion de taille croissante, « 3ème jour », « 5ème jour », « 7ème jour » ; légendes « vaisseau lymphatique afférent », « vaisseau lymphatique efférent », « lobes contenant des cellules immunitaires » (les lobes grossissent).
-- « c- c- Variation du nombre de lymphocytes dans les ganglions lymphatiques » — « Les documents 28 et 29 montrent respectivement l'évolution du nombre de cellules drainées par les ganglions lymphatiques et l'évolution du nombre de lymphocytes au niveau de la moelle osseuse et dans les ganglions durant cette greffe. »
+- « c- Variation du nombre de lymphocytes dans les ganglions lymphatiques » — « Les documents 28 et 29 montrent respectivement l'évolution du nombre de cellules drainées par les ganglions lymphatiques et l'évolution du nombre de lymphocytes au niveau de la moelle osseuse et dans les ganglions durant cette greffe. »
 - **Document 28 — « évolution du nombre de cellules drainées par les ganglions lymphatiques »** (courbes ; titre interne « Evolution du nombre de lymphocytes et de macrophages drainés par les ganglions lymphatiques » ; ordonnée 0–200, sans unité ; lectures approchées, zoom 260 dpi) :
 
   | jour de greffe | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -322,7 +322,7 @@
 
 - Consigne : « • Etablir une relation entre ces documents. Que peut-on conclure ? »
 - **« Synthèse : »** « Le document 30 représente une synthèse de la formation, de la maturation et de la migration de certaines cellules impliquées dans l'immunité. »
-- **Document 30 — « formation, maturation et stockage des lymphocytes »** (cadres emboîtés : moelle osseuse au centre, circulation sanguine autour, tissu à l'extérieur ; thymus en haut ; tissu lymphoïde périphérique en bas) : la « cellule souche » de la moelle donne, par des flèches : pré-T → **thymus** (T) → T du sang → T du tissu ; **B** (dans la moelle) → B du sang (« lymphocytes du sang ») → B du tissu (« lymphocytes B et T ») ; un mégacaryocyte (non nommé) → plaquettes ; granulocyte (moelle → tissu) ; mastocyte ; monocytes (moelle → sang) → macrophages tissulaires → macrophages du tissu lymphoïde périphérique ; une cellule granuleuse non légendée (moelle ↔ sang ↔ tissu). Les lymphocytes B et T du tissu gagnent le « tissu lymphoïde périphérique », qui contient macrophages et « LT et LB immunocompétents ».
+- **Document 30 — « formation, maturation et stockage des lymphocytes »** (cadres emboîtés : moelle osseuse au centre, circulation sanguine autour, tissu à l'extérieur ; thymus en haut ; tissu lymphoïde périphérique en bas) : la « cellule souche » de la moelle donne, par des flèches : pré-T → **thymus** (T) → T du sang → T du tissu ; **B** (dans la moelle) → B du sang (« lymphocytes du sang ») → B du tissu (« lymphocytes B et T ») ; un mégacaryocyte (non nommé) → plaquettes ; granulocyte (moelle → tissu) ; mastocyte ; monocytes (moelle → sang) → macrophages tissulaires → macrophages du tissu lymphoïde périphérique ; une cellule granuleuse non légendée (moelle → sang ↔ tissu) ; une longue flèche part aussi directement de la cellule souche vers les macrophages tissulaires, avec une petite flèche vers le tissu lymphoïde périphérique. Les lymphocytes B et T du tissu gagnent le « tissu lymphoïde périphérique », qui contient macrophages et « LT et LB immunocompétents ».
 - Consignes, verbatim :
 
 > • En utilisant des couleurs différentes, colorer les flèches selon qu'elles représentent la formation des lymphocytes, leur maturation ou leur migration.
@@ -590,8 +590,9 @@
 
 ### Incertitudes et erreurs du manuel
 
-- p.282 : « L'organisme. l'agent pathogène » [sic, majuscules inversées]. p.286 : « aprés » [sic]. p.289 : « cobage » [sic]. p.291 : « trés faible » [sic]. p.293 : « TCell Récepteur » [sic, T Cell Receptor]. p.294 : « Cluster of Différenciation » [sic, Differentiation], « systéme » [sic]. p.295 : « (en rouges) [sic] » [sic]. p.296 : « 15 jours plus trad » [sic]. p.298 : « Nomre de cellules » [sic, légende du document 29]. p.297 : « lymphoÏdes » [sic].
+- p.282 : « L'organisme. l'agent pathogène » [sic, majuscules inversées]. p.286 : « aprés » [sic]. p.289 : « cobage » [sic]. p.291 : « trés faible » [sic]. p.293 : « TCell Récepteur » [sic, T Cell Receptor]. p.294 : « Cluster of Différenciation » [sic, Differentiation], « systéme » [sic]. p.295 : « (en rouges) » [sic]. p.296 : « 15 jours plus trad » [sic]. p.298 : « Nomre de cellules » [sic, légende du document 29]. p.297 : « lymphoÏdes » [sic].
 - p.285, rappel 3 : la lymphe « occupe les espaces intercellulaires et […] circule dans les vaisseaux lymphatiques » : le livre réunit la lymphe interstitielle et la lymphe canalisée (complément du lecteur).
+- p.293 : « B du terme anglais Bone-marrow » : explication du manuel (complément du lecteur : historiquement, B vient de la **bourse de Fabricius** des oiseaux ; ne pas faire de question sur l'origine de la lettre).
 - p.290–291 : on passe du document 7 au document 9 ; pas de « document 8 » imprimé.
 - p.292, document 13, 1ʳᵉ ligne : l'immunité humorale est « faible », non « absente » : les LB sont formés, mais il manque l'aide des LT (coopération, ch.14) (complément du lecteur).
 - p.299 : « vaccinothérapie » pour vaccination (complément du lecteur : la vaccination est surtout **préventive** ; « permettant de les protéger » [sic, de le protéger]).

@@ -204,7 +204,7 @@
 > • On a montré que la testostérone se lie à une protéine fabriquée par les cellules de Sertoli :  
 > l’ABP (Androgen Binding Protein), ainsi elle peut être transportée jusqu’à la lumière des tubes séminifères et y être concentrée ; elle stimule alors la spermatogenèse.  
 > • D’autre part, on a mis en évidence une hormone sécrétée par les cellules de Sertoli :  
-> l’inhibine qui exerce un rétro-contrôle négatif sur la sécrétion de FSH. »  
+> l’inhibine qui exerce un rétro-contrôle négatif sur la sécrétion de FSH. Sa concentration varie selon l’activité de la spermatogenèse : si la spermatogenèse est déficiente, le taux de l’inhibine diminue ce qui stimule la sécrétion de FSH. Si la spermatogenèse est active, le taux de l’inhibine augmente ce qui inhibe la sécrétion de FSH. »  
 
 > « • En utilisant toutes ces informations, construire un schéma de synthèse représentant le système de régulation du fonctionnement du testicule. »  
 
@@ -413,7 +413,7 @@
 - **Document 1** (schéma du complexe hypothalamo-hypophysaire) : « zone 1 » (corps cellulaires de neurones dans l'hypothalamus), hypothalamus, artère, « tige de hypophysaire » [sic], hypophyse.
 - **Document 2** (deux tracés, zoom 170 dpi ; abscisse « temps en heures » 1 à 8 ; ordonnées sans graduation ; quatre verticales pointillées vers 0,7, 2, 4 et 6 h) :
   - tracé **a**, « GnRH (ng.ml⁻¹) » : quatre pics brefs, à ≈ 1,2 h, ≈ 2,6 h (le plus haut), ≈ 4,7 h et ≈ 6,5 h ; retour au niveau de base entre les pics ;
-  - tracé **b**, « LH (ng.ml⁻¹) » : quatre pics plus larges, à ≈ 1,3 h, ≈ 2,8 h (le plus haut), ≈ 4,5–5 h et ≈ 6,8 h, chacun débutant après le pic de GnRH correspondant ou juste à sa suite.
+  - tracé **b**, « LH (ng.ml⁻¹) » : quatre pics plus larges, à ≈ 1,3 h, ≈ 2,8 h (le plus haut), ≈ 4,5–5 h et ≈ 6,8 h, chacun débutant peu après le début (≈ 0,1 à 0,2 h) de la montée de GnRH correspondante.
   - Note imprimée : « ng=nanogramme=10⁻⁹g ». (complément du lecteur : l'unité ng/mL pour la GnRH est à prendre telle quelle ; le document 11 p.15 donne des pg/mL.)
 
 **Corrigé de l'exercice 4** (p.24–25), verbatim — le seul corrigé imprimé du chapitre :
