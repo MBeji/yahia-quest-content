@@ -1,0 +1,226 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 5 ⭐⭐⭐⭐ : fonction e^x/(e^x − 1), équation φ(x) = x et tangentes communes à deux courbes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 31,
+  "questions": [
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ* par φ(x) = e^x/(e^x − 1), de courbe C_φ. Quelles sont les asymptotes de C_φ aux infinis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 1 en −∞ et y = 0 en +∞"
+        },
+        {
+          "id": "b",
+          "text": "y = −1 en −∞ et y = 1 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "y = 0 en −∞ et une direction (Oy) en +∞"
+        },
+        {
+          "id": "d",
+          "text": "y = 0 en −∞ et y = 1 en +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En −∞, e^x → 0 donc φ(x) → 0/(−1) = 0. En +∞, φ(x) = 1/(1 − e^(−x)) → 1.\nL'erreur classique : croire que e^x au numérateur fait tendre le quotient vers +∞ sans simplifier par e^x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ* par φ(x) = e^x/(e^x − 1), de courbe C_φ. Quelles sont les limites de φ en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ à droite et +∞ à gauche"
+        },
+        {
+          "id": "b",
+          "text": "+∞ à droite et −∞ à gauche"
+        },
+        {
+          "id": "c",
+          "text": "+∞ à droite et à gauche"
+        },
+        {
+          "id": "d",
+          "text": "1 à droite et 0 à gauche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En 0, le numérateur tend vers 1. À droite e^x − 1 → 0⁺, à gauche e^x − 1 → 0⁻. La droite x = 0 est asymptote à C_φ.\nL'erreur classique : ne pas étudier le signe du dénominateur de chaque côté.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ* par φ(x) = e^x/(e^x − 1), de courbe C_φ. Quel résultat justifie que φ est strictement décroissante sur chacun des intervalles ]−∞ ; 0[ et ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ′(x) = −1/(e^x − 1)"
+        },
+        {
+          "id": "b",
+          "text": "φ′(x) = −e^(2x)/(e^x − 1)²"
+        },
+        {
+          "id": "c",
+          "text": "φ′(x) = −e^x/(e^x − 1)²"
+        },
+        {
+          "id": "d",
+          "text": "φ′(x) = e^x/(e^x − 1)²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "φ′(x) = [e^x(e^x − 1) − e^x × e^x]/(e^x − 1)² = −e^x/(e^x − 1)² < 0.\nL'erreur classique : inverser l'ordre des termes dans la formule du quotient, ou oublier l'un des deux produits.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ* par φ(x) = e^x/(e^x − 1), de courbe C_φ. Quel argument montre que φ(x) = x admet une solution unique α dans ]−∞ ; 0[ et une solution unique β dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(x) = φ(x) − x décroît de +∞ à −∞ sur chacun des deux intervalles"
+        },
+        {
+          "id": "b",
+          "text": "h(x) = φ(x) − x décroît de +∞ à −∞ sur ℝ*, qui est d'un seul tenant"
+        },
+        {
+          "id": "c",
+          "text": "φ décroît sur chacun des intervalles, donc coupe toute droite une fois"
+        },
+        {
+          "id": "d",
+          "text": "h(x) = φ(x) − x croît de −∞ à +∞ sur chacun des deux intervalles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h′ = φ′ − 1 < 0. Sur ]−∞ ; 0[ : h → +∞ en −∞ et h → −∞ en 0⁻. Sur ]0 ; +∞[ : h → +∞ en 0⁺ et h → −∞ en +∞. Sur chaque intervalle, h s'annule une fois.\nL'erreur classique : appliquer le théorème de la bijection sur ℝ*, qui n'est pas un intervalle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = e^x − x sur ℝ, de courbe C_f, et g(x) = 1 − x + ln x sur ]0 ; +∞[, de courbe C_g. Δₐ désigne la tangente à C_f au point d'abscisse a et D_b la tangente à C_g au point d'abscisse b > 0. Quelles sont les équations de Δₐ et de D_b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δₐ : y = (e^a − 1)x + (1 − a)e^a ; D_b : y = (1/b − 1)x + 1 + ln b"
+        },
+        {
+          "id": "b",
+          "text": "Δₐ : y = (e^a − 1)x + (1 − a)e^a ; D_b : y = (1/b − 1)x + ln b"
+        },
+        {
+          "id": "c",
+          "text": "Δₐ : y = (e^a − 1)x + e^a − a ; D_b : y = (1/b − 1)x + ln b"
+        },
+        {
+          "id": "d",
+          "text": "Δₐ : y = (e^a − 1)x + e^a − a ; D_b : y = (1/b − 1)x + 1 + ln b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δₐ : y = f′(a)(x − a) + f(a) = (e^a − 1)x − a e^a + a + e^a − a = (e^a − 1)x + (1 − a)e^a.\nD_b : y = (1/b − 1)(x − b) + 1 − b + ln b = (1/b − 1)x + ln b.\nL'erreur classique : prendre f(a) pour ordonnée à l'origine, sans retrancher a f′(a).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Δₐ a pour équation y = (e^a − 1)x + (1 − a)e^a et D_b : y = (1/b − 1)x + ln b, avec b > 0. À quelle condition ces droites sont-elles parallèles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b = e^a"
+        },
+        {
+          "id": "b",
+          "text": "b = −a"
+        },
+        {
+          "id": "c",
+          "text": "b = e^(−a)"
+        },
+        {
+          "id": "d",
+          "text": "b = 1/(e^a − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les coefficients directeurs sont égaux si et seulement si e^a − 1 = 1/b − 1, soit 1/b = e^a, donc b = e^(−a).\nL'erreur classique : oublier d'inverser, ou égaler les ordonnées à l'origine.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec b = e^(−a), les droites parallèles Δₐ : y = (e^a − 1)x + (1 − a)e^a et D_b : y = (e^a − 1)x + ln b sont confondues si et seulement si a vérifie quelle condition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a ≠ 0 et a = 1/(e^a − 1)"
+        },
+        {
+          "id": "b",
+          "text": "a = 0 ou a = e^a/(e^a − 1)"
+        },
+        {
+          "id": "c",
+          "text": "a ≠ 1 et a = e^a/(e^a + 1)"
+        },
+        {
+          "id": "d",
+          "text": "a ≠ 0 et a = e^a/(e^a − 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On égale les ordonnées à l'origine : (1 − a)e^a = ln b = −a, soit e^a = a(e^a − 1). a = 0 ne convient pas (1 ≠ 0), donc a = e^a/(e^a − 1).\nL'erreur classique : accepter a = 0, où les deux droites horizontales ont pour équations y = 1 et y = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = e^x − x sur ℝ, de courbe C_f, et g(x) = 1 − x + ln x sur ]0 ; +∞[, de courbe C_g. L'équation e^x/(e^x − 1) = x a une unique solution α dans ]−∞ ; 0[ et une unique solution β dans ]0 ; +∞[. On admet que la tangente à C_f en a est aussi tangente à C_g si et seulement si a ≠ 0 et a = e^a/(e^a − 1). Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il y a deux tangentes communes, touchant C_f en α et en β"
+        },
+        {
+          "id": "b",
+          "text": "Il y a une seule tangente commune, touchant C_f en α"
+        },
+        {
+          "id": "c",
+          "text": "Il y a deux tangentes communes, touchant C_f en α et en −α"
+        },
+        {
+          "id": "d",
+          "text": "Il y a trois tangentes communes, touchant C_f en α, en 0 et en β"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équation a = e^a/(e^a − 1) a exactement deux solutions : α < 0 et β > 0. Les tangentes communes sont donc les tangentes à C_f en α et en β.\nL'erreur classique : s'arrêter à la solution α, ou croire les solutions opposées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = e^x − x sur ℝ, de courbe C_f, et g(x) = 1 − x + ln x sur ]0 ; +∞[, de courbe C_g. α est la solution négative de l'équation e^x/(e^x − 1) = x. Pour construire le point B de C_g d'abscisse e^(−α) à partir de C_f, quelle égalité utilise-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−α) = f(−α) + α"
+        },
+        {
+          "id": "b",
+          "text": "e^(−α) = f(α) + α"
+        },
+        {
+          "id": "c",
+          "text": "e^(−α) = f(−α) − α"
+        },
+        {
+          "id": "d",
+          "text": "e^(−α) = f(α) − α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(−α) = e^(−α) − (−α) = e^(−α) + α, donc e^(−α) = f(−α) − α. L'abscisse de B s'obtient en ajoutant au nombre positif −α l'ordonnée du point de C_f d'abscisse −α.\nL'erreur classique : oublier que f(−α) contient le terme +α, ou calculer f(α), qui donne e^α.",
+      "difficulty": 3
+    }
+  ]
+}
