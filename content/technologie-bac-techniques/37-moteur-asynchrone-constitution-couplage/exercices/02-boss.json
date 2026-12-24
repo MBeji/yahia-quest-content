@@ -15,17 +15,6 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un moteur 400 V / 690 V, 17,3 A / 10 A, est couplé sur un réseau 230 V / 400 V de façon à alimenter chaque enroulement sous sa tension. Au régime nominal, quel courant J traverse un enroulement, en ampères (arrondi à l'unité) ?",
-      "answerKey": {
-        "value": 10,
-        "tolerance": 0.2,
-        "unit": "A"
-      },
-      "explanation": "Un enroulement supporte 400 V, la tension composée : couplage triangle. Le courant de ligne est le premier de la paire, 17,3 A, et J = 17,3 / √3 ≈ 10 A.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
       "prompt": "Un moteur asynchrone à 6 pôles, alimenté à 50 Hz, fonctionne avec un glissement de 4,5 %. Calculer la vitesse de son rotor en tr/min.",
       "answerKey": {
         "value": 955,
@@ -34,30 +23,6 @@
       },
       "explanation": "ns = 50 × 60 / 3 = 1000 tr/min, puis n = 1000 × (1 − 0,045) = 955 tr/min.",
       "difficulty": 2
-    },
-    {
-      "prompt": "Pour un moteur à 4 pôles (50 Hz) tournant à 1425 tr/min, un élève écrit : « g = (1500 − 1425) / 1425 ≈ 5,26 % ». Quel jugement est juste ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Faux : on divise l'écart par la vitesse du champ, soit 5 %"
-        },
-        {
-          "id": "b",
-          "text": "Faux : on divise la vitesse du rotor par 1500, soit 95 %"
-        },
-        {
-          "id": "c",
-          "text": "Faux : ns vaut 3000 tr/min ici, soit 52,5 %"
-        },
-        {
-          "id": "d",
-          "text": "Juste : on compare l'écart à la vitesse mesurée"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "g = (ns − n) / ns = 75 / 1500 = 5 %. Le dénominateur est ns ; 95 % est le rapport n/ns, et 4 pôles donnent 1500 tr/min.",
-      "difficulty": 3
     },
     {
       "type": "ordering",
@@ -95,6 +60,41 @@
       },
       "explanation": "On lit d'abord la plaque, on compare au réseau, on choisit le couplage, on pose les barrettes hors tension puis on alimente.",
       "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur 220 V / 380 V, 17,3 A / 10 A, est couplé sur un réseau 127 V / 220 V (tension simple / composée) de façon à alimenter chaque enroulement sous sa tension. Au régime nominal, quel courant J traverse un enroulement, en ampères (arrondi à l'unité) ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "A"
+      },
+      "explanation": "Un enroulement supporte 220 V, la tension composée de ce réseau : couplage triangle. Le courant de ligne est le premier de la paire, 17,3 A, et J = 17,3 / √3 ≈ 10 A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un moteur à 4 pôles (50 Hz) tournant à 1425 tr/min, un élève écrit : « g = (1500 − 1425) / 1425 ≈ 5,26 % ». Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : on divise l'écart par la vitesse du champ, soit 5 %"
+        },
+        {
+          "id": "b",
+          "text": "Faux : on divise la vitesse du rotor par 1500, soit 95 %"
+        },
+        {
+          "id": "c",
+          "text": "Faux : avec 4 pôles ns vaut 3000 tr/min, ce qui donne 52,5 %"
+        },
+        {
+          "id": "d",
+          "text": "Juste : on compare l'écart à la vitesse mesurée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g = (ns − n) / ns = 75 / 1500 = 5 %. Le dénominateur est ns ; 95 % est le rapport n/ns, et 4 pôles donnent 1500 tr/min.",
+      "difficulty": 3
     },
     {
       "type": "multi",

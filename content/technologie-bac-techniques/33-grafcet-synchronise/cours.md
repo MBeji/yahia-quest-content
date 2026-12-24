@@ -211,7 +211,7 @@ Après une divergence en OU, **une** branche évolue ; après une divergence en 
 :::
 
 ::: verifie
-Dans le dessin de droite, l'étape 4 est active et 5 ne l'est plus encore : elle n'a jamais été atteinte. Est-ce possible juste après la divergence ?
+Dans le dessin de droite, juste après la divergence, peut-on avoir l'étape 4 active et l'étape 5 inactive ?
 ---
 
 Non : la divergence en ET active 4 et 5 au même instant. Seul un dessin en OU laisse l'une des deux étapes inactive.
@@ -397,7 +397,7 @@ Le **GRAFCET de sécurité (GS)** gère l'énergie de la partie opérative et la
 <path d="M62 26V44" fill="none" stroke="#0f172a" stroke-width="1.6"/>
 <rect x="49" y="44" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/><rect x="52" y="47" width="20" height="18" fill="none" stroke="#0f172a" stroke-width="1.2"/><text x="62" y="60" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">0</text>
 <path d="M75 56H86" fill="none" stroke="#0f172a" stroke-width="1.6"/><rect x="86" y="46" width="70" height="20" fill="#ffffff" stroke="#0f6e56" stroke-width="1.6"/><text x="121.0" y="60" text-anchor="middle" fill="#0f172a" font-size="11">GC {10}</text>
-<path d="M145 68V78" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+
 <rect x="86" y="78" width="70" height="20" fill="#ffffff" stroke="#0f6e56" stroke-width="1.6"/><text x="121" y="92" text-anchor="middle" fill="#0f172a" font-size="11">GCT {20}</text>
 <path d="M156 56H162V88H156" fill="none" stroke="#0f6e56" stroke-width="1.6"/>
 <path d="M62 68V140" fill="none" stroke="#0f172a" stroke-width="1.6"/>

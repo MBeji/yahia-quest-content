@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : « trisb := $...; // tout le port B est configuré en entrée ». Quelle valeur, en décimal, écrit-on dans TRISB (1 = entrée) ?",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale), PIC16F876A, MikroPascal. « trisb := $...; // tout le port B est configuré en entrée ». Quelle valeur, en décimal, écrit-on dans TRISB (1 = entrée) ?",
       "answerKey": {
         "value": 255
       },
@@ -109,7 +109,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : après tmr0 := 0;, le commentaire « tant que faire » ouvre la boucle principale, qui doit tourner en permanence. Quelle ligne écrire ?",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale), PIC16F876A, MikroPascal. Après tmr0 := 0;, le commentaire « tant que faire » ouvre la boucle principale, qui doit tourner en permanence. Quelle ligne écrire ?",
       "options": [
         {
           "id": "a",
@@ -158,11 +158,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : « if tmr0 < 100 then begin NFTF := NFDF + tmr0; ... end; ». Le lot compte 100 fûts neufs et FDF vaut 47. Quelle est la plus grande valeur de NFTF calculée par ce bloc ?",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. Programme en MikroPascal : « if tmr0 < 100 then begin NFTF := NFDF + tmr0; ... end; ». Le lot compte 100 fûts neufs et FDF vaut 38. Quelle est la plus grande valeur de NFTF calculée par ce bloc ?",
       "answerKey": {
-        "value": 146
+        "value": 137
       },
-      "explanation": "La condition tmr0 < 100 admet au plus tmr0 = 99, donc NFTF = 47 + 99 = 146, qui tient dans un octet.",
+      "explanation": "La condition tmr0 < 100 admet au plus tmr0 = 99, donc NFTF = 38 + 99 = 137, qui tient dans un octet.",
       "difficulty": 3
     }
   ]

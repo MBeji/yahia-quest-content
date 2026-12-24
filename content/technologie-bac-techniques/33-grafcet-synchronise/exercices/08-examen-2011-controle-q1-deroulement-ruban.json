@@ -45,10 +45,22 @@
       ],
       "answerKey": {
         "pairs": [
-          ["l1", "r3"],
-          ["l2", "r2"],
-          ["l3", "r1"],
-          ["l4", "r4"]
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
         ]
       },
       "explanation": "Étape 0 : voyant rouge, RB0. Étape 1 : Mt1 (RB4) et voyant vert (RB2). Étape 2 : voyant vert seul. Étape 3 : voyant jaune (RB1) et alarme (RB3).",
@@ -103,30 +115,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. Actions des étapes : 0 voyant rouge ; 1 Mt1 et voyant vert ; 2 voyant vert ; 3 voyant jaune et alarme. Un élève écrit pour le voyant vert : if X1=1 then PortB.2:=1 else PortB.2:=0; puis, à la ligne suivante, if X2=1 then PortB.2:=1 else PortB.2:=0; . Que se passe-t-il à l'étape 1 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le voyant reste éteint : la seconde ligne l'annule"
-        },
-        {
-          "id": "b",
-          "text": "Le voyant reste allumé : la première ligne l'emporte"
-        },
-        {
-          "id": "c",
-          "text": "Le voyant s'allume seulement à l'étape 1"
-        },
-        {
-          "id": "d",
-          "text": "Le voyant ne s'éteint plus à aucune étape"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "À l'étape 1, la première ligne met RB2 à 1, puis X2 = 0 fait exécuter le else de la seconde, qui remet 0. Il faut une seule affectation : (X1=1) or (X2=1).",
-      "difficulty": 2
-    },
-    {
       "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. La sortie RB4 et la commande manuelle d'avance attaquent Mt1 à travers une porte OU. À l'étape 2, où RB4 vaut 0, l'opérateur actionne la commande manuelle. Que fait Mt1 ?",
       "options": [
         {
@@ -176,10 +164,38 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
       },
       "explanation": "Au départ, seule l'étape 0 est active (X0 = 1, les autres à 0) et elle allume le voyant rouge sur RB0. X3 = 1 activerait une seconde étape ; RB4 ferait tourner Mt1 dès le départ.",
       "difficulty": 2
+    },
+    {
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle), PIC 16F84 : marche → RA0, bmin → RA2, d → RA3, bmax → RA4. L'étape 1 est activée depuis l'étape 0 (marche et bmin) ou depuis l'étape 2 (bmin) par la ligne : if (((X0=1) and (PortA.0=1) and (PortA.2=1)) or ((X2=1) and (PortA.2=1))) then begin X1:=1; X0:=0; X2:=0; end; . Un élève supprime X2:=0; . L'étape 2 est active et bmin passe à 1, bmax et d restant à 0. Quelle est la situation après cette ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X1 et X2 valent 1 ensemble"
+        },
+        {
+          "id": "b",
+          "text": "X1 vaut 1 et X2 vaut 0"
+        },
+        {
+          "id": "c",
+          "text": "X2 vaut 1 et X1 vaut 0"
+        },
+        {
+          "id": "d",
+          "text": "X0 et X1 valent 1 ensemble"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition est vraie par X2 et bmin : X1 passe à 1, mais plus rien ne remet X2 à 0. Une ligne qui sert deux transitions doit désactiver les deux étapes amont possibles.",
+      "difficulty": 3
     }
   ]
 }

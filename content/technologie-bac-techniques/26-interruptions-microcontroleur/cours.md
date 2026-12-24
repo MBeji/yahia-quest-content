@@ -162,7 +162,7 @@ Quelles broches faut-il configurer, et à quel instant exact du signal l'interru
 Sur ce montage, RB0 et RA0 reçoivent un signal : ce sont des entrées (`TRISB = 0x01;`, `TRISA = 0xFF;`). RB1 à RB3 commandent : ce sont des sorties.
 
 ::: definition Front actif
-Un **front** est le passage d'un niveau à l'autre : **montant** (0 vers 1) ou **descendant** (1 vers 0). Le bit **INTEDG** (bit 6 du registre OPTION_REG) choisit le front actif de INT : **0** pour le front descendant, **1** pour le front montant. À la mise sous tension, il vaut 1.
+Un **front** est le passage d'un niveau à l'autre : **montant** (0 vers 1) ou **descendant** (1 vers 0). Le bit **INTEDG** (bit 6 du registre OPTION_REG) choisit le front actif de INT : **0** pour le front descendant, **1** pour le front montant.
 :::
 
 ::: figure Le même signal : seuls les fronts marqués en rouge lèvent INTF
@@ -180,7 +180,7 @@ Un niveau qui reste à 1 n'est pas un front : la flèche rouge tombe toujours su
 ::: verifie
 Un autre détecteur est à 0 au repos et passe à 1 à l'intrusion. Quelle valeur donner à INTEDG pour réagir dès l'intrusion ?
 ---
-L'intrusion est un passage de 0 à 1, un front **montant** : **INTEDG = 1**, qui est aussi sa valeur à la mise sous tension.
+L'intrusion est un passage de 0 à 1, un front **montant** : **INTEDG = 1**.
 :::
 
 ## 🏘️ L'interruption RBI, pour quatre zones

@@ -76,7 +76,12 @@
         }
       ],
       "answerKey": {
-        "order": ["a", "b", "c", "d"]
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
       },
       "explanation": "X20 avec Sp actionné lance Mt3 ; le couteau libère Sp (étape 32) ; il le réactionne à la fin de la coupe, ce qui ramène à l'étape 30 et arrête le moteur.",
       "difficulty": 2
@@ -106,30 +111,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. On configure RB0 et RB1 en sorties et les six autres broches du port B en entrées. Quelle valeur donner à TRISB ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "$03"
-        },
-        {
-          "id": "b",
-          "text": "$00"
-        },
-        {
-          "id": "c",
-          "text": "$FC"
-        },
-        {
-          "id": "d",
-          "text": "$FE"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Un bit à 1 met la broche en entrée : RB7 à RB2 à 1 et RB1, RB0 à 0 donnent 1111 1100, soit $FC.",
-      "difficulty": 2
-    },
-    {
       "type": "multi",
       "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Au repos, Sp est actionné. Pourquoi utiliser deux étapes avec la même action KM3 ? Coche toutes les affirmations exactes.",
       "options": [
@@ -151,7 +132,11 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
       },
       "explanation": "Un capteur déjà actionné au départ ne peut pas signaler la fin : on attend qu'il soit relâché, puis réactionné. Les deux étapes commandent le même contacteur KM3, donc le même sens de rotation.",
       "difficulty": 2

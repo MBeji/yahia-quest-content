@@ -6,19 +6,19 @@
       "options": [
         {
           "id": "a",
-          "text": "RB0/INT"
+          "text": "RB0"
         },
         {
           "id": "b",
-          "text": "RA4/T0CKI"
+          "text": "RA4"
         },
         {
           "id": "c",
-          "text": "RA0/AN0"
+          "text": "RA0"
         },
         {
           "id": "d",
-          "text": "RC0/T1OSO"
+          "text": "RC0"
         }
       ],
       "correctOption": "b",
@@ -92,27 +92,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quatre afficheurs sont multiplexés : RC3 milliers, RC2 centaines, RC1 dizaines, RC0 unités, par des transistors PNP (0 = allumé). Qu'allume PORTC = 0b1011 ?",
+      "prompt": "Quatre afficheurs sont multiplexés : RC3 milliers, RC2 centaines, RC1 dizaines, RC0 unités, par des transistors PNP (0 = allumé). Qu'allume PORTC = 0b0111 ?",
       "options": [
         {
           "id": "a",
-          "text": "Les centaines seules"
+          "text": "Les centaines"
         },
         {
           "id": "b",
-          "text": "Les dizaines seules"
+          "text": "Les dizaines"
         },
         {
           "id": "c",
-          "text": "Les unités seules"
+          "text": "Les unités"
         },
         {
           "id": "d",
-          "text": "Les milliers seulement"
+          "text": "Les milliers"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Dans 0b1011, seul le bit 2 (RC2) est à 0 : le transistor des centaines conduit, les trois autres restent bloqués.",
+      "correctOption": "d",
+      "explanation": "Dans 0b0111, seul le bit 3 (RC3) est à 0 : le transistor des milliers conduit, les trois autres restent bloqués.",
       "difficulty": 2
     }
   ]

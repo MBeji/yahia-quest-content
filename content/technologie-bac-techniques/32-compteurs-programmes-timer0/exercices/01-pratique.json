@@ -116,7 +116,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un capteur est sur RA4, un afficheur BCD est sur RB0 à RB3 et on veut compter des passages. Sélectionne tous les réglages nécessaires.",
+      "prompt": "Un capteur est sur RA4, un afficheur BCD est sur RB0 à RB3 et on veut compter chaque passage, sans prédivision. Sélectionne tous les réglages nécessaires.",
       "options": [
         {
           "id": "a",
@@ -132,11 +132,11 @@
         },
         {
           "id": "d",
-          "text": "T0CS = 0 dans OPTION_REG"
+          "text": "PSA = 0 dans OPTION_REG"
         },
         {
           "id": "e",
-          "text": "RB0 à RB3 configurées en entrées"
+          "text": "RB4 à RB7 configurées en sorties"
         }
       ],
       "answerKey": {
@@ -146,7 +146,7 @@
           "c"
         ]
       },
-      "explanation": "Le capteur arrive sur une entrée (RA4), l'afficheur est commandé par des sorties (RB0 à RB3) et T0CS = 1 fait compter les impulsions externes. T0CS = 0 compterait l'horloge interne.",
+      "explanation": "Le capteur arrive sur une entrée (RA4), l'afficheur est commandé par des sorties (RB0 à RB3) et T0CS = 1 fait compter les impulsions externes. PSA = 0 activerait la prédivision, et RB4 à RB7 ne servent pas.",
       "difficulty": 1
     },
     {

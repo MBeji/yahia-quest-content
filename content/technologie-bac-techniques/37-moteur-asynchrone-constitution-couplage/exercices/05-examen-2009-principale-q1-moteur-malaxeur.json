@@ -91,7 +91,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. La plaque à bornes porte U, V, W en haut et Z, X, Y en bas (fins des enroulements, dans cet ordre). Pour un couplage en triangle, quelles barrettes poser ?",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. La plaque à bornes porte U, V, W en haut et Z, X, Y en bas (fins des enroulements, dans cet ordre). Pour le couplage adéquat sur le réseau 220/380 V de la STEG, quelles barrettes poser ?",
       "options": [
         {
           "id": "a",
@@ -111,7 +111,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le triangle relie chaque borne du haut à la borne placée juste dessous : U-Z, V-X, W-Y. La barrette Z-X-Y réaliserait l'étoile, et relier U, V, W mettrait les phases en court-circuit.",
+      "explanation": "Il faut le triangle (un enroulement supporte 380 V). Il relie chaque borne du haut à la borne placée juste dessous : U-Z, V-X, W-Y. La barrette Z-X-Y réaliserait l'étoile, et relier U, V, W mettrait les phases en court-circuit.",
       "difficulty": 2
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Le moteur, en triangle sur le réseau 220/380 V, fonctionne au régime nominal. La puissance active absorbée est Pa = √3 × U × I × cos φ. La calculer en kW, arrondie au dixième.",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Le moteur, couplé comme il convient sur le réseau 220/380 V, fonctionne au régime nominal. La puissance active absorbée est Pa = √3 × U × I × cos φ. La calculer en kW, arrondie au dixième.",
       "answerKey": {
         "value": 155.1,
         "tolerance": 0.3,
@@ -146,14 +146,14 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Au régime nominal, il absorbe une puissance active Pa ≈ 155,1 kW. Le rendement est le rapport de la puissance utile à la puissance absorbée. Le calculer en pourcentage, arrondi au dixième.",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Au régime nominal, sous U = 380 V, il absorbe en ligne 274 A. On rappelle que Pa = √3 × U × I × cos φ et que le rendement est le rapport de la puissance utile à la puissance absorbée. Calculer le rendement en pourcentage, arrondi au dixième.",
       "answerKey": {
         "value": 85.1,
         "tolerance": 0.2,
         "unit": "%"
       },
-      "explanation": "η = 132 / 155,1 ≈ 0,851, soit 85,1 %.",
-      "difficulty": 2
+      "explanation": "Pa = √3 × 380 × 274 × 0,86 ≈ 155,1 kW, puis η = 132 / 155,1 ≈ 0,851, soit 85,1 %.",
+      "difficulty": 3
     }
   ]
 }

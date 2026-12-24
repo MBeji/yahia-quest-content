@@ -10,7 +10,7 @@
         },
         {
           "id": "b",
-          "text": "Rien, car la transition n'est pas validée"
+          "text": "Rien ne change, la transition n'est pas validée"
         },
         {
           "id": "c",
@@ -56,9 +56,18 @@
       ],
       "answerKey": {
         "pairs": [
-          ["l1", "r2"],
-          ["l2", "r3"],
-          ["l3", "r1"]
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
         ]
       },
       "explanation": "La phrase décrit ce que fait la machine (partie opérative) ; YV5 nomme le préactionneur (partie commande) ; RB4 est la broche du microcontrôleur (GRAFCET codé).",
@@ -86,7 +95,12 @@
         }
       ],
       "answerKey": {
-        "order": ["a", "b", "c", "d"]
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
       },
       "explanation": "La tâche ne peut s'exécuter qu'après avoir été appelée ; elle répond quand elle a fini ; le coordinateur avance alors, ce qui l'autorise à revenir à son étape initiale.",
       "difficulty": 1
@@ -141,7 +155,11 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "c", "d"]
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
       },
       "explanation": "Un forçage descend la hiérarchie : le GS peut forcer le GC et le GCT, et le GC peut forcer le GCT. Le GCT ne force pas le GC, et le GC ne force pas le GS, car ce serait remonter.",
       "difficulty": 2

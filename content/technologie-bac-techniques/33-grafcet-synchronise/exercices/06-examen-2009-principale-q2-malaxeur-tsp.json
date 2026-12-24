@@ -45,10 +45,22 @@
       ],
       "answerKey": {
         "pairs": [
-          ["l1", "r2"],
-          ["l2", "r4"],
-          ["l3", "r3"],
-          ["l4", "r1"]
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
         ]
       },
       "explanation": "Le départ est donné par S0 (RA1) ; le remplissage finit quand le malaxeur est plein, Sp1 (RA3) ; le dosage finit sur Sd (RA4) ; la vidange finit quand il est vide, Sp0 (RA2).",
@@ -79,7 +91,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Le moteur du malaxeur (KM2, RB2) tourne pendant le remplissage (étape 1), pendant le malaxage temporisé (étape 5) et pendant la vidange (étape 6). La ligne du programme est : if ((x1=1) or (……) or (x6=1)) then portb.2:=1 else portb.2:=0; . Que faut-il écrire à la place des points ?",
+      "prompt": "Unité de TSP (bac 2009, principale), malaxeur géré par un PIC 16F84A. Étapes : 1 remplir, 2 attendre, 3 doser l'acide, 4 attendre, 5 malaxer pendant 300 s, 6 vider. Le moteur du malaxeur (KM2, RB2) tourne pendant le remplissage, le malaxage temporisé et la vidange. La ligne du programme est : if ((x1=1) or (……) or (x6=1)) then portb.2:=1 else portb.2:=0; . Que faut-il écrire à la place des points ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +111,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "KM2 est commandé aux étapes 1, 5 et 6 : le terme manquant est x5=1, relié aux autres par « or ». Aux étapes 2, 3 et 4, le malaxeur est à l'arrêt ou attend l'acide.",
+      "explanation": "KM2 est commandé aux étapes 1, 5 et 6 : le terme manquant est x5=1, relié aux autres par « or ». Les étapes 2, 3 et 4 ne commandent pas KM2.",
       "difficulty": 2
     },
     {
@@ -128,7 +140,11 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
       },
       "explanation": "La vidange utilise l'électrovanne KA2 et l'aspirateur KM3 ; la ligne de KM2 contient x6=1, donc le malaxeur tourne aussi. KM4 remplit (étape 1) et KA1 dose l'acide (étape 3).",
       "difficulty": 2

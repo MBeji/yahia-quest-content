@@ -56,7 +56,11 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
       },
       "explanation": "Pendant le collage, C2 reste sorti (14M2), l'électrovanne est ouverte (EV) et la temporisation T4 mesure les 20 s. C3 n'intervient qu'à la tâche 3 et le plateau est entraîné par la tâche 1.",
       "difficulty": 2
@@ -101,7 +105,14 @@
         }
       ],
       "answerKey": {
-        "order": ["a", "b", "c", "d", "e", "f"]
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
       },
       "explanation": "On serre d'abord, puis on tourne ; le flanc est préformé, la colle est mise dans le joint préparé, le sertissage le ferme, puis on arrête et on évacue.",
       "difficulty": 2
@@ -135,7 +146,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le fût reste maintenu tant que le plateau n'est pas arrêté"
+          "text": "Le fût reste bien maintenu tant que le plateau n'est pas arrêté"
         },
         {
           "id": "b",
@@ -155,27 +166,13 @@
       "difficulty": 3
     },
     {
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). La conduite passe de l'étape 4 à l'étape 5 avec la réceptivité X17 · X26 · X35, les étapes d'attente des trois tâches. Quelle est l'équation d'activation de l'étape 5 (« · » : et ; « + » : ou) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "X4 · (X17 + X26 + X35)"
-        },
-        {
-          "id": "b",
-          "text": "X4 · X17 · X26 · X35"
-        },
-        {
-          "id": "c",
-          "text": "X17 · X26 · X35"
-        },
-        {
-          "id": "d",
-          "text": "X4 + X17 · X26 · X35"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Étape amont et réceptivité se multiplient : X4 · X17 · X26 · X35. Une somme laisserait passer avec une seule tâche finie, et X4 ne peut être oubliée.",
+      "type": "numeric",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Conduite : l'étape 1 lance la tâche 1, l'étape 2 la tâche 2, l'étape 3 la tâche 3. Tâche 1 : descente de C1, 5 s d'attente, puis 20 s de rotation, et l'étape 2 est activée. Tâche 2 : sortie de C2, 5 s d'attente, puis 20 s de collage, et l'étape 3 est activée. Tâche 3 : sortie de C3, puis 30 s, et l'étape 4 est activée. On néglige la durée des mouvements des vérins. Combien de secondes séparent l'activation de l'étape 1 de celle de l'étape 4 ?",
+      "answerKey": {
+        "value": 80,
+        "unit": "s"
+      },
+      "explanation": "Les tâches s'enchaînent : (5 + 20) + (5 + 20) + 30 = 80 s.",
       "difficulty": 3
     }
   ]

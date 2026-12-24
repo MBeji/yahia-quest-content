@@ -28,7 +28,7 @@ Sur le schéma, RA4 est une **entrée** (bit 4 de TRISA à 1) et RB0 à RB3 sont
 Chaque case donne la valeur de TMR0 : en (a) il change aux montées de RA4, en (b) aux descentes.
 
 ::: exemple Construire OPTION_REG pour compter chaque impulsion au front montant
-1. **Bits 7 et 6** : /RBPU = 1 et INTEDG = 1, leurs valeurs à la mise sous tension, car on n'utilise ni les résistances de rappel ni l'interruption INT.
+1. **Bits 7 et 6** : /RBPU = 1 et INTEDG = 1, les valeurs des tableaux du manuel ; on n'utilise ici ni les résistances de rappel ni l'interruption INT.
 2. **Bits 5 et 4** : T0CS = 1 (compteur) et T0SE = 0 (montant).
 3. **Bits 3 à 0** : PSA = 1, sans prédivision : une impulsion fait avancer TMR0 de 1 ; PS2-PS0 ne servent pas, on met 000.
 4. **Résultat** : 1110 1000, soit **0xE8** (en MikroPascal, $E8).
@@ -107,7 +107,7 @@ Avec **PSA = 0**, TMR0 avance de 1 toutes les **DIV** impulsions reçues sur RA4
 :::
 
 ::: figure Le prédiviseur regroupe les impulsions avant TMR0, puis le programme reporte les dizaines dans n
-<svg viewBox="0 0 420 102"><title>Prédiviseur, TMR0 puis variable n : le compte dépasse 256</title><text x="30" y="36" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">RA4</text><polyline points="45 32 86 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="90 32 84 29 84 35" fill="#0f172a"/><text x="68" y="20" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">impulsions</text><rect x="90" y="14" width="90" height="36" fill="#dcfce7" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="135" y="36" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">÷ DIV</text><polyline points="180 32 226 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="230 32 224 29 224 35" fill="#0f172a"/><rect x="230" y="14" width="70" height="36" fill="#fde68a" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="265" y="36" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">TMR0</text><polyline points="300 32 340 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="344 32 338 29 338 35" fill="#0f172a"/><rect x="344" y="14" width="66" height="36" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="377" y="36" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">n</text><text x="135" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">prédiviseur (matériel)</text><text x="265" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">0 à 9</text><text x="377" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">logiciel</text><text x="322" y="24" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">10</text><text x="230" y="92" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">compte affiché : i = TMR0 + n × 10</text></svg>
+<svg viewBox="0 0 420 102"><title>Prédiviseur, TMR0 puis variable n : le compte dépasse 256</title><text x="30" y="36" font-size="11" font-weight="700" text-anchor="middle" fill="#0f172a">RA4</text><polyline points="45 32 86 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="90 32 84 29 84 35" fill="#0f172a"/><text x="62" y="50" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">impulsions</text><rect x="90" y="14" width="90" height="36" fill="#dcfce7" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="135" y="36" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">÷ DIV</text><polyline points="180 32 226 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="230 32 224 29 224 35" fill="#0f172a"/><rect x="230" y="14" width="70" height="36" fill="#fde68a" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="265" y="36" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">TMR0</text><polyline points="300 32 340 32" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="344 32 338 29 338 35" fill="#0f172a"/><rect x="344" y="14" width="66" height="36" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><text x="377" y="36" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">n</text><text x="135" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">prédiviseur (matériel)</text><text x="265" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">0 à 9</text><text x="377" y="66" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">logiciel</text><text x="322" y="24" font-size="10" font-weight="500" text-anchor="middle" fill="#0f172a">10</text><text x="230" y="92" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">compte affiché : i = TMR0 + n × 10</text></svg>
 :::
 
 ::: exemple Une voiture parcourt une distance avec DIV = 256
@@ -143,7 +143,7 @@ On fait de TMR0 le chiffre des unités : quand **TMR0 == 10**, on le remet à 0 
 ```c
 sbit RAZ at PORTA.B0;
 int i, n;
-// …
+ADCON1 = 0x86;   // RA0 en entrée logique (chapitre 26)
 n = 0;  TMR0 = 0;
 while (1) {
   if (TMR0 == 10) { TMR0 = 0;  n = n + 1; }
@@ -322,7 +322,8 @@ void interrupt() {
   INTCON = 0x90;              // efface INTF, réautorise INT
 }
 void main() {
-  TRISC = 0;
+  TRISC = 0;  TRISB = 0x01;      // RB0 en entrée
+  OPTION_REG = 0xFF;          // INTEDG = 1 : front montant
   INTCON = 0x90;              // GIE et INTE
   j = 0;  Nr = 29;
   while (1) {
@@ -332,7 +333,7 @@ void main() {
 }
 ```
 
-Le front actif de INT est montant à la mise sous tension (INTEDG = 1). RB0 est une entrée après la mise sous tension.
+INTEDG = 1 choisit le front montant ; le bit 0 de TRISB à 1 met RB0 en entrée. Les autres bits d'OPTION_REG sont sans effet ici, car le Timer0 n'est pas utilisé.
 
 ::: exemple 400 impulsions depuis le départ
 1. **Kilomètres** : 400 = 3 × 128 + 16, donc Nr a été décrémenté 3 fois.
@@ -350,9 +351,9 @@ Le Timer0 compte en **matériel** ; son prédiviseur n'offre que des puissances 
 :::
 
 ::: verifie
-Que modifier pour 200 impulsions par kilomètre, et pourquoi le Timer0 seul ne conviendrait pas ?
+Que modifier pour 200 impulsions par kilomètre, et pourquoi aucun réglage du prédiviseur ne suffit-il à lui seul ?
 ---
-Dans la routine, on teste **j == 200**. Le prédiviseur ne sait diviser que par une puissance de 2 : 200 n'en est pas une, alors que le programme peut compter jusqu'à n'importe quel nombre.
+Dans la routine, on teste **j == 200**. Le prédiviseur ne propose que des puissances de 2 : aucun réglage ne fait avancer TMR0 d'une unité tous les 200 fronts.
 :::
 
 ::: retenir

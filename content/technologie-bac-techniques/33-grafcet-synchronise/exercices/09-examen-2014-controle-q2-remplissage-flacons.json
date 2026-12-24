@@ -55,31 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Les broches non utilisées sont configurées en entrées. Quelle valeur donner à TRISB ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "$07"
-        },
-        {
-          "id": "b",
-          "text": "$F8"
-        },
-        {
-          "id": "c",
-          "text": "$00"
-        },
-        {
-          "id": "d",
-          "text": "$FB"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "RB0, RB1 et RB2 sont des sorties (bits à 0), RB3 à RB7 des entrées (bits à 1) : 1111 1000 = $F8.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Quelle condition et quelles affectations font passer de l'étape 1 à l'étape 2 ?",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 —kmy→ 2 —t/2/2s→ 3 —Sh→ 0. Quelle condition et quelles affectations font passer de l'étape 1 à l'étape 2 ?",
       "options": [
         {
           "id": "a",
@@ -124,18 +100,12 @@
         }
       ],
       "answerKey": {
-        "correct": ["c", "d"]
+        "correct": [
+          "c",
+          "d"
+        ]
       },
       "explanation": "Le moteur n'est alimenté que si la ligne est fermée, donc aux étapes 2 (étoile) et 3 (triangle) : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. L'étape 1 ne commande que KMY et l'étape 0 rien.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. La temporisation de l'étape 2 est programmée par delay_ms(…); T:=1; . Quel argument, en millisecondes, faut-il écrire ?",
-      "answerKey": {
-        "value": 2000
-      },
-      "explanation": "t/2/2s : 2 s après l'activation de l'étape 2, soit 2000 ms.",
       "difficulty": 2
     },
     {
@@ -160,7 +130,12 @@
         }
       ],
       "answerKey": {
-        "order": ["a", "b", "c", "d"]
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
       },
       "explanation": "KMY se ferme d'abord hors tension ; kmy autorise KML, et le moteur démarre en étoile 2 s ; puis KMD le couple en triangle jusqu'au niveau haut Sh.",
       "difficulty": 3
