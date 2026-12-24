@@ -15,9 +15,9 @@ avant d'être crue. Texte canonique :
 
 🔓 **Autorisation permanente de Mohamed (2026-12-23)** : « Je veux que les sessions soient autonomes,
 même dans la mise en production et je les autorise à exécuter tout type d'opérations. » Elle vaut pour
-toute session de ce dépôt : pousser, merger et **publier en production** par `apply-content.yml`
-(`dry_run=false` compris) se font sans redemander d'accord, une fois les gates et l'audit verts. Elle ne
-change ni les vérifications, ni le choix du couple (toujours humain), ni les interdits écrits dans
+toute session de ce dépôt, **de la lecture des sources à la production** : lire, écrire, pousser,
+merger et publier se font sans redemander d'accord, une fois les gates et l'audit verts (règle
+complète : `campagne`, « Autonomie »). Elle ne change ni les vérifications, ni le choix du couple (toujours humain), ni les interdits écrits dans
 l'`AGENTS.md` du moteur (`supabase db push`/`db reset`, `push-prod.mjs`, `gh secret delete`,
 `db-migrate-prod.yml`, `release.yml`). Une commande refusée par l'outil ne se contourne pas : la
 session le dit à Mohamed.
@@ -102,11 +102,12 @@ Chaque workflow porte son historique et ses pièges dans son en-tête — le lir
   `gh run view <id> --json jobs --jq '.jobs | length'` : **0 ⇒ il n'a rien évalué.**
 - **`guard-watch.yml`** tient une issue `garde-rouge` sur les runs rouges des 8 dernières heures
   (filtre côté serveur, jamais après `--limit`).
-- ⭐ **Un lot n'est pas fini au merge, il est fini en production.** Merger ne publie pas :
-  `apply-content.yml` est désarmé à dessein. La session qui merge du contenu le **publie** dans
-  la foulée (`workflow_dispatch`, `subjects` toujours renseigné — vide = tout le corpus, ~45 min)
-  et vérifie « Appliquer », « Vérifier en base », « Journaliser ». Jamais d'application lancée
-  avant le merge (elle fige l'ancienne version). `content-drift.yml` compare
-  `content_releases` à `main` et tient une issue `content-drift` : en fin de session, vérifier
-  qu'elle est close.
+- ⭐ **Un lot n'est pas fini au merge, il est fini en production — et la publication est
+  automatique** (décision de Mohamed, 2026-12-24). Après chaque merge de contenu,
+  `content-drift.yml` compare `content_releases` à `main` et lance `apply-content.yml` sur les
+  seuls sujets en retard. La session **ne lance rien et ne demande rien à Mohamed** : elle
+  vérifie « Appliquer », « Vérifier en base », « Journaliser », puis que l'issue `content-drift`
+  est close. À la main seulement si le run a échoué ou si plus de 20 sujets sont en retard
+  (`subjects` toujours renseigné : vide = tout le corpus, ~45 min). Conséquence : tout contenu
+  mergé part en ligne, donc **rien ne se merge avant l'audit** (branche `wip/` d'ici là).
 - `content-audit.yml` (mer. + sam.) exige le secret `CLAUDE_CODE_OAUTH_TOKEN` valide.
