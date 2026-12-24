@@ -413,7 +413,7 @@ Sur la figure, la distance d entre deux bosses est parcourue à la vitesse v en 
 :::
 
 ::: propriete
-**Ce qui reste vrai** — La résonance se cherche (caisse d'un violon, baie où la marée est amplifiée : période propre voisine de 12 h) ou s'évite (pont suspendu d'Angers en 1850, où une troupe marchait au pas cadencé ; pont de Tacoma en 1940, sous des rafales périodiques ; rotor mal équilibré d'une machine, carrosserie qui vibre : masselotte de plomb sur la jante, amortisseurs). À vitesse très faible, la voiture suit le profil de la route sans être secouée ; à vitesse très grande, les secousses sont trop rapides pour que la caisse réagisse. Cas limite : dans l'approximation T = T₀, v_c ne dépend ni de F_m ni de h, seulement de d, m et k.
+**Ce qui reste vrai** — La résonance se cherche (caisse d'un violon, baie où la marée est amplifiée : période propre voisine de 12 h) ou s'évite (pont suspendu d'Angers en 1850, où une troupe marchait au pas cadencé ; rotor mal équilibré d'une machine, carrosserie qui vibre : masselotte de plomb sur la jante, amortisseurs). Le pont de Tacoma (1940), souvent cité, n'est pas une simple résonance : sous un vent régulier, le mouvement du tablier entretenait lui-même l'action du vent (oscillation auto-entretenue). À vitesse très faible, la voiture suit le profil de la route sans être secouée ; à vitesse très grande, les secousses sont trop rapides pour que la caisse réagisse. Cas limite : dans l'approximation T = T₀, v_c ne dépend ni de F_m ni de h, seulement de d, m et k.
 :::
 
 ::: verifie À toi : un autre véhicule

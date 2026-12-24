@@ -384,7 +384,7 @@ Sur une piste dont les bosses sont régulièrement espacées, une voiture à vit
 :::
 
 ::: propriete
-**Ce qui reste vrai** — La résonance se cherche ou s'évite. Elle est recherchée dans la caisse d'un instrument à cordes ; dans une baie dont la période propre, voisine de 12 h, est celle des marées, elle porte l'amplitude à plus de dix mètres, contre environ 30 cm en haute mer ; la membrane d'un haut-parleur, elle, exige une résonance floue. Elle est évitée pour un pont (Tacoma Narrows, 1940 ; pont d'Angers, 1850, sous le pas cadencé d'une troupe), pour un rotor mal équilibré ou un panier de machine à laver, où des amortisseurs la rendent floue. Cas limite : dans le gyroscope à lames, un rotor qui ralentit fait résonner d'abord la lame la plus courte, celle de plus grande fréquence propre.
+**Ce qui reste vrai** — La résonance se cherche ou s'évite. Elle est recherchée dans la caisse d'un instrument à cordes ; dans une baie dont la période propre, voisine de 12 h, est celle des marées, elle porte l'amplitude à plus de dix mètres, contre environ 30 cm en haute mer ; la membrane d'un haut-parleur, elle, exige une résonance floue. Elle est évitée pour un pont (pont d'Angers, 1850, sous le pas cadencé d'une troupe), pour un rotor mal équilibré ou un panier de machine à laver, où des amortisseurs la rendent floue. Le pont de Tacoma (1940), souvent cité, n'est pas une simple résonance : sous un vent régulier, le mouvement du tablier entretenait lui-même l'action du vent (oscillation auto-entretenue). Cas limite : dans le gyroscope à lames, un rotor qui ralentit fait résonner d'abord la lame la plus courte, celle de plus grande fréquence propre.
 :::
 
 ::: verifie À toi : le panier d'une machine à laver
