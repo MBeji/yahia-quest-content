@@ -1,0 +1,143 @@
+{
+  "title": "Test de compréhension ⭐ : puissances et caractéristiques",
+  "questions": [
+    {
+      "prompt": "Dans le bilan des puissances d'un moteur asynchrone, quelle puissance quitte le stator et atteint le rotor par le champ tournant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La puissance utile Pu"
+        },
+        {
+          "id": "b",
+          "text": "La puissance transmise Ptr"
+        },
+        {
+          "id": "c",
+          "text": "La puissance absorbée Pa"
+        },
+        {
+          "id": "d",
+          "text": "La puissance mécanique P′"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ptr (notée aussi Pem) est ce que le champ tournant fait passer du stator au rotor, après les pertes Joule et les pertes fer du stator.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un essai à vide d'un moteur asynchrone donne Pa0 = 410 W et des pertes Joule au stator pjs0 = 26 W. Que valent les pertes constantes pc = pfs + pm, en watts ?",
+      "answerKey": {
+        "value": 384,
+        "unit": "W"
+      },
+      "explanation": "pc = Pa0 − pjs0 = 410 − 26 = 384 W.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans un moteur asynchrone, associe chaque perte à son origine.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "pjs"
+        },
+        {
+          "id": "l2",
+          "text": "pfs"
+        },
+        {
+          "id": "l3",
+          "text": "pjr"
+        },
+        {
+          "id": "l4",
+          "text": "pm"
+        },
+        {
+          "id": "r1",
+          "text": "Échauffement des enroulements du stator"
+        },
+        {
+          "id": "r2",
+          "text": "Fer du circuit magnétique du stator"
+        },
+        {
+          "id": "r3",
+          "text": "Courants induits dans le rotor"
+        },
+        {
+          "id": "r4",
+          "text": "Frottements et ventilation"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "pjs et pjr sont des pertes par effet Joule, au stator puis au rotor ; pfs naît dans le fer du stator ; pm vient des frottements et de l'air brassé.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La puissance transmise au rotor vaut Ptr = 2500 W et le glissement g = 3 %. Calculer les pertes Joule au rotor, en watts.",
+      "answerKey": {
+        "value": 75,
+        "unit": "W"
+      },
+      "explanation": "pjr = g × Ptr = 0,03 × 2500 = 75 W.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la caractéristique mécanique Tu = f(n) d'un moteur asynchrone, où se trouve le point de fonctionnement à vide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À n = 0, où Tu vaut le couple de démarrage"
+        },
+        {
+          "id": "b",
+          "text": "Au sommet de la courbe, où Tu est maximal"
+        },
+        {
+          "id": "c",
+          "text": "Près de n = ns, là où Tu est pratiquement nul"
+        },
+        {
+          "id": "d",
+          "text": "Au milieu de la courbe, à n = ns / 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À vide, l'arbre n'entraîne rien : le couple utile est pratiquement nul et la vitesse s'approche de la vitesse de synchronisme.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sans fil neutre, deux wattmètres branchés sur un moteur indiquent P1 = 1500 W et P2 = 600 W. Que vaut la puissance active absorbée, en watts ?",
+      "answerKey": {
+        "value": 2100,
+        "unit": "W"
+      },
+      "explanation": "Pa = P1 + P2 = 1500 + 600 = 2100 W.",
+      "difficulty": 1
+    }
+  ]
+}

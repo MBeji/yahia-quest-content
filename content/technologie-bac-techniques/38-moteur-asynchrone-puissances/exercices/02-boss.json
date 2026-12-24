@@ -1,0 +1,147 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le bilan de bout en bout",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "174-175, 182-183, 200",
+    "items": [
+      "Activité 3 (essai en charge)",
+      "Activité 5 (essais à vide et en charge)",
+      "Résumé, rubrique 8"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone absorbe Pa = 4200 W. Ses pertes Joule au stator valent pjs = 180 W, ses pertes fer pfs = 140 W et ses pertes mécaniques pm = 140 W. Le glissement est g = 5 %. Calculer la puissance utile Pu, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 3546,
+        "tolerance": 1,
+        "unit": "W"
+      },
+      "explanation": "Ptr = 4200 − 180 − 140 = 3880 W ; pjr = 0,05 × 3880 = 194 W ; Pu = 3880 − 194 − 140 = 3546 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone à 6 pôles, alimenté à 50 Hz, reçoit au rotor Ptr = 3100 W. Calculer son couple électromagnétique Tem, en N·m, arrondi au dixième.",
+      "answerKey": {
+        "value": 29.6,
+        "tolerance": 0.1,
+        "unit": "N·m"
+      },
+      "explanation": "Six pôles donnent ns = 1000 tr/min, soit Ωs ≈ 104,7 rad/s ; Tem = 3100 / 104,7 ≈ 29,6 N·m.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un stator couplé en triangle absorbe en ligne un courant I. On note R la résistance mesurée entre deux phases, r celle d'un enroulement, J le courant d'un enroulement. Quelles expressions donnent les pertes Joule au stator ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2 × R × I²"
+        },
+        {
+          "id": "b",
+          "text": "r × I²"
+        },
+        {
+          "id": "c",
+          "text": "3 × r × J²"
+        },
+        {
+          "id": "d",
+          "text": "3 × r × I²"
+        },
+        {
+          "id": "e",
+          "text": "3 × R × J²"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "En triangle, J = I / √3, donc 3 r J² = r I². La mesure entre deux phases donne R = 2r/3, d'où 3/2 R I² = r I². Les deux autres écritures confondent les courants ou les résistances.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un moteur de Pa = 2000 W, pjs + pfs = 200 W et g = 4 %, un élève écrit pjr = 0,04 × 2000 = 80 W. Quelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pjr = 0,04 × 1800 = 72 W, car g s'applique à Ptr"
+        },
+        {
+          "id": "b",
+          "text": "pjr = 0,04 × 200 = 8 W, car g s'applique aux pertes"
+        },
+        {
+          "id": "c",
+          "text": "pjr = 0,96 × 2000 = 1920 W, car g se retranche"
+        },
+        {
+          "id": "d",
+          "text": "pjr = 2000 / 0,04 = 50 000 W, car on divise par g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les pertes Joule au rotor valent g × Ptr, avec Ptr = Pa − (pjs + pfs) = 1800 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le stator d'un moteur est couplé en triangle, chaque enroulement ayant une résistance r = 2,4 Ω. Le courant de ligne est I = 8 A. Calculer pjs, en watts, arrondi au dixième.",
+      "answerKey": {
+        "value": 153.6,
+        "tolerance": 0.2,
+        "unit": "W"
+      },
+      "explanation": "En triangle J = I / √3, donc pjs = 3 r J² = r I² = 2,4 × 64 = 153,6 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range les étapes qui mènent des mesures en charge à la puissance utile d'un moteur asynchrone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer les pertes Joule au rotor : pjr = g × Ptr"
+        },
+        {
+          "id": "b",
+          "text": "Retrancher au rotor pjr puis les pertes mécaniques pm"
+        },
+        {
+          "id": "c",
+          "text": "Mesurer la puissance absorbée Pa et le courant I"
+        },
+        {
+          "id": "d",
+          "text": "Calculer la puissance transmise Ptr = Pa − pjs − pfs"
+        },
+        {
+          "id": "e",
+          "text": "Calculer les pertes Joule au stator avec le courant mesuré"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "e",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "On part de l'entrée : mesures, pertes Joule du stator, puissance transmise, pertes Joule du rotor, puis puissance utile.",
+      "difficulty": 2
+    }
+  ]
+}

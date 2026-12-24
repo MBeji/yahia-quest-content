@@ -1,0 +1,157 @@
+{
+  "title": "⭐ Exercice : puissances, pertes et couple",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "173-175, 189-190, 199-200",
+    "items": [
+      "Activité 3 (essai à vide)",
+      "Activité 3 (bilan en charge)",
+      "Activité 7 (mesure de puissances)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque symbole du bilan d'un moteur asynchrone à la puissance qu'il désigne.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Pa"
+        },
+        {
+          "id": "l2",
+          "text": "Ptr"
+        },
+        {
+          "id": "l3",
+          "text": "P′"
+        },
+        {
+          "id": "l4",
+          "text": "Pu"
+        },
+        {
+          "id": "r1",
+          "text": "Puissance prise au réseau"
+        },
+        {
+          "id": "r2",
+          "text": "Puissance passée au rotor"
+        },
+        {
+          "id": "r3",
+          "text": "Puissance mécanique du rotor"
+        },
+        {
+          "id": "r4",
+          "text": "Puissance disponible sur l'arbre"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le bilan suit le chemin de l'énergie : réseau (Pa), rotor (Ptr), puissance mécanique (P′) puis arbre (Pu).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur triphasé équilibré, alimenté avec fil neutre, est mesuré par un seul wattmètre qui indique P1 = 470 W. Que vaut la puissance active totale, en watts ?",
+      "answerKey": {
+        "value": 1410,
+        "unit": "W"
+      },
+      "explanation": "Avec un seul wattmètre : P = 3 × P1 = 3 × 470 = 1410 W.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On mesure à l'ohmmètre R = 6 Ω entre deux bornes de phase d'un stator, dont le courant de ligne est I. Quelle formule donne les pertes Joule au stator ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pjs = R × I²"
+        },
+        {
+          "id": "b",
+          "text": "pjs = 3 × R × I²"
+        },
+        {
+          "id": "c",
+          "text": "pjs = R × I² / 3"
+        },
+        {
+          "id": "d",
+          "text": "pjs = 3/2 × R × I²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec la résistance entre deux phases, pjs = 3/2 × R × I², en étoile comme en triangle.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les pertes à vide d'un moteur valent Pa0 = 260 W et les pertes Joule au stator pjs0 = 12 W. On suppose pfs = pm. Que valent les pertes fer pfs, en watts ?",
+      "answerKey": {
+        "value": 124,
+        "unit": "W"
+      },
+      "explanation": "pc = 260 − 12 = 248 W, puis pfs = pm = 248 / 2 = 124 W.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pourquoi néglige-t-on les pertes Joule au rotor lors d'un essai à vide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que le stator n'est pas alimenté à vide"
+        },
+        {
+          "id": "b",
+          "text": "Parce que le glissement est pratiquement nul"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les pertes mécaniques sont nulles à vide"
+        },
+        {
+          "id": "d",
+          "text": "Parce que le courant absorbé est nul à vide"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À vide n est presque égale à ns, donc g ≈ 0 et pjr = g × Ptr est très petit. Le stator reste alimenté et absorbe un courant.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur tourne à n = 1440 tr/min et fournit un couple utile Tu = 10 N·m. Calculer la puissance utile Pu, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 1508,
+        "tolerance": 1,
+        "unit": "W"
+      },
+      "explanation": "Ω = 2π × 1440 / 60 ≈ 150,8 rad/s, puis Pu = Tu × Ω ≈ 10 × 150,8 = 1508 W.",
+      "difficulty": 1
+    }
+  ]
+}

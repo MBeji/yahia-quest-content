@@ -1,0 +1,120 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : remonter le bilan",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "175-176, 183-185, 200",
+    "items": [
+      "Activité 3 (charge et caractéristiques)",
+      "Activité 5 (bilan et caractéristiques)",
+      "Résumé, rubriques 8 et 9"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur la partie droite de sa caractéristique, un moteur passe par le point à vide (1000 tr/min ; 0 N·m) et par le point nominal (940 tr/min ; 12 N·m). Il entraîne une charge de couple Tr = 0,01 × n (N·m, n en tr/min). Calculer la vitesse de fonctionnement, en tr/min, arrondie à l'unité.",
+      "answerKey": {
+        "value": 952,
+        "tolerance": 1,
+        "unit": "tr/min"
+      },
+      "explanation": "La droite est Tu = −0,2 n + 200. L'égalité −0,2 n + 200 = 0,01 n donne n = 200 / 0,21 ≈ 952 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux wattmètres donnent une puissance absorbée Pa = 2600 W sur un moteur qui tourne à n = 1430 tr/min avec un couple utile Tu = 14,5 N·m. Calculer son rendement, en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 83.5,
+        "tolerance": 0.2,
+        "unit": "%"
+      },
+      "explanation": "Pu = 14,5 × 2π × 1430 / 60 ≈ 2171 W, puis η = 2171 / 2600 ≈ 83,5 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à 4 pôles (50 Hz) reçoit au rotor Ptr = 2400 W et y perd pjr = 96 W par effet Joule. Calculer la vitesse de son rotor, en tr/min.",
+      "answerKey": {
+        "value": 1440,
+        "unit": "tr/min"
+      },
+      "explanation": "g = pjr / Ptr = 96 / 2400 = 0,04, puis n = 1500 × (1 − 0,04) = 1440 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Sur un moteur alimenté au réseau, on augmente la charge. Parmi ces grandeurs, lesquelles changent nettement ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le courant de ligne I"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse de synchronisme ns"
+        },
+        {
+          "id": "c",
+          "text": "Les pertes Joule au stator pjs"
+        },
+        {
+          "id": "d",
+          "text": "Les pertes fer pfs"
+        },
+        {
+          "id": "e",
+          "text": "La puissance transmise Ptr"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La charge fait croître le courant, donc pjs, et la puissance transmise. ns dépend de f et de p ; pfs est supposée constante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève a mesuré R = 5 Ω entre deux phases d'un stator en étoile, parcouru par I = 4 A en ligne. Il écrit pjs = 3 × R × I² = 240 W. Quel résultat est juste, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "240 W : en étoile, chaque enroulement voit R"
+        },
+        {
+          "id": "b",
+          "text": "120 W : en étoile, R = 2r, soit 3 r I²"
+        },
+        {
+          "id": "c",
+          "text": "80 W : en étoile, R = r, soit R I²"
+        },
+        {
+          "id": "d",
+          "text": "360 W : en étoile, R = 2r/3, soit 9/2 R I²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre deux bornes d'une étoile, on voit deux enroulements en série : r = R/2 = 2,5 Ω, puis pjs = 3 r I² = 3 × 2,5 × 16 = 120 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur dont seules les pertes Joule du rotor sont prises en compte tourne à 945 tr/min, son champ tournant à 1000 tr/min. Que vaut son rendement, en pourcentage, arrondi au dixième ?",
+      "answerKey": {
+        "value": 94.5,
+        "tolerance": 0.1,
+        "unit": "%"
+      },
+      "explanation": "Avec cette hypothèse, η = 1 − g = n / ns = 945 / 1000 = 94,5 %.",
+      "difficulty": 3
+    }
+  ]
+}

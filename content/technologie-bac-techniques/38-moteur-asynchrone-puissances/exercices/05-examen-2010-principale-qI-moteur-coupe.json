@@ -1,0 +1,123 @@
+{
+  "title": "🏛️ Bac 2010 principale · Cadreuse ⭐⭐⭐⭐ : essais aux wattmètres, bilan et choix du moteur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Un premier wattmètre a son circuit courant sur la phase R et mesure la tension entre R et T. Comment brancher le second ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courant de la phase S, tension entre S et T"
+        },
+        {
+          "id": "b",
+          "text": "Courant de la phase S, tension entre R et S"
+        },
+        {
+          "id": "c",
+          "text": "Courant de la phase T, tension entre S et T"
+        },
+        {
+          "id": "d",
+          "text": "Courant de la phase R, tension entre R et S"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans neutre, les deux circuits tension reviennent sur la troisième phase T, et les circuits courant sont sur les deux autres, R et S.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai à vide : U = 400 V ; I0 = 1 A ; P1 = 320 W ; P2 = −46 W (ce wattmètre dévie en sens inverse) ; vitesse proche de 1000 tr/min. La résistance mesurée à chaud entre deux bornes du stator est R = 9,46 Ω. On admet que les pertes fer statoriques et les pertes mécaniques sont égales. Déterminer les pertes fer statoriques, en watts, arrondies à l'unité.",
+      "answerKey": {
+        "value": 130,
+        "tolerance": 1,
+        "unit": "W"
+      },
+      "explanation": "P0 = 320 − 46 = 274 W ; pjs0 = 3/2 × 9,46 × 1² ≈ 14,2 W ; pc = 274 − 14,2 ≈ 259,8 W, donc pfs = pm ≈ 130 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai en charge : U = 400 V ; I = 1,8 A ; P1 = 712 W ; P2 = 264 W ; vitesse n = 950 tr/min. Déterminer le facteur de puissance en charge, arrondi au centième.",
+      "answerKey": {
+        "value": 0.78,
+        "tolerance": 0.01
+      },
+      "explanation": "Pa = 712 + 264 = 976 W et cos φ = Pa / (√3 × 400 × 1,8) = 976 / 1247 ≈ 0,78.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai à vide : U = 400 V ; I0 = 1 A ; P1 = 320 W ; P2 = −46 W (ce wattmètre dévie en sens inverse) ; vitesse proche de 1000 tr/min. Essai en charge : U = 400 V ; I = 1,8 A ; P1 = 712 W ; P2 = 264 W ; vitesse n = 950 tr/min. La résistance mesurée à chaud entre deux bornes du stator est R = 9,46 Ω. On admet que les pertes fer statoriques et les pertes mécaniques sont égales. Calculer la puissance transmise au rotor en charge, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 800,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "pfs ≈ 130 W (essai à vide) ; pjs = 3/2 × 9,46 × 1,8² ≈ 46 W ; Ptr = 976 − 46 − 130 = 800 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai à vide : U = 400 V ; I0 = 1 A ; P1 = 320 W ; P2 = −46 W (ce wattmètre dévie en sens inverse) ; vitesse proche de 1000 tr/min. Essai en charge : U = 400 V ; I = 1,8 A ; P1 = 712 W ; P2 = 264 W ; vitesse n = 950 tr/min. La résistance mesurée à chaud entre deux bornes du stator est R = 9,46 Ω. On admet que les pertes fer statoriques et les pertes mécaniques sont égales. Calculer la puissance utile en charge, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 630,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "Ptr ≈ 800 W ; ns = 1000 tr/min donne g = 5 %, d'où pjr ≈ 40 W ; Pu = 800 − 40 − 130 ≈ 630 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai à vide : U = 400 V ; I0 = 1 A ; P1 = 320 W ; P2 = −46 W (ce wattmètre dévie en sens inverse) ; vitesse proche de 1000 tr/min. Essai en charge : U = 400 V ; I = 1,8 A ; P1 = 712 W ; P2 = 264 W ; vitesse n = 950 tr/min. La résistance mesurée à chaud entre deux bornes du stator est R = 9,46 Ω. On admet que les pertes fer statoriques et les pertes mécaniques sont égales. Déterminer le moment du couple utile en charge, en N·m, arrondi au dixième.",
+      "answerKey": {
+        "value": 6.3,
+        "tolerance": 0.1,
+        "unit": "N·m"
+      },
+      "explanation": "Pu ≈ 630 W et Ω = 2π × 950 / 60 ≈ 99,5 rad/s, donc Tu = 630 / 99,5 ≈ 6,3 N·m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. Essai à vide : U = 400 V ; I0 = 1 A ; P1 = 320 W ; P2 = −46 W (ce wattmètre dévie en sens inverse) ; vitesse proche de 1000 tr/min. Essai en charge : U = 400 V ; I = 1,8 A ; P1 = 712 W ; P2 = 264 W ; vitesse n = 950 tr/min. La résistance mesurée à chaud entre deux bornes du stator est R = 9,46 Ω. On admet que les pertes fer statoriques et les pertes mécaniques sont égales. Calculer le rendement du moteur en charge, en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 64.6,
+        "tolerance": 0.4,
+        "unit": "%"
+      },
+      "explanation": "η = Pu / Pa ≈ 630 / 976 ≈ 64,6 %.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cadreuse (bac 2010, principale). Moteur asynchrone triphasé Mt3 du module de coupe, réseau 400 V, 50 Hz, mesuré par deux wattmètres. La plaque porte Δ 230 / Y 400 V, 50 Hz, et un courant de 2,1 A en Y. Extrait du tableau du constructeur (moteurs 6 pôles, courant sous 400 V) :\nFLS80L : 0,55 kW ; 955 tr/min ; 1,8 A ; cos φ 0,64 ; η 65,0 %\nFLS90S : 0,75 kW ; 940 tr/min ; 2,1 A ; cos φ 0,80 ; η 65,2 %\nFLS90S : 1,1 kW ; 940 tr/min ; 2,7 A ; cos φ 0,81 ; η 72,5 %\nFLS100LK : 1,5 kW ; 955 tr/min ; 3,5 A ; cos φ 0,78 ; η 78,3 %\nQuel moteur est Mt3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FLS80L, 0,55 kW"
+        },
+        {
+          "id": "b",
+          "text": "FLS90S, 0,75 kW"
+        },
+        {
+          "id": "c",
+          "text": "FLS90S, 1,1 kW"
+        },
+        {
+          "id": "d",
+          "text": "FLS100LK, 1,5 kW"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le courant nominal sous 400 V de la plaque, 2,1 A, désigne le FLS90S de 0,75 kW, avec 940 tr/min et cos φ = 0,80.",
+      "difficulty": 2
+    }
+  ]
+}

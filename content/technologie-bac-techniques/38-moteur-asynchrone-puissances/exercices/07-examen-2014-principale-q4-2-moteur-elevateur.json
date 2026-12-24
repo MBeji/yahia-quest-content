@@ -1,0 +1,63 @@
+{
+  "title": "🏛️ Bac 2014 principale · Élévateur à godets ⭐⭐⭐ : deux wattmètres et rendement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 de l'élévateur à godets, à 3/4 de sa charge nominale, sous U = 400 V, est mesuré par deux wattmètres : P1 = 2145 W et P2 = 140 W. Déterminer la puissance active absorbée, en watts.",
+      "answerKey": {
+        "value": 2285,
+        "unit": "W"
+      },
+      "explanation": "Pa = P1 + P2 = 2145 + 140 = 2285 W.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 de l'élévateur à godets, à 3/4 de sa charge nominale, sous U = 400 V, est mesuré par deux wattmètres : P1 = 2145 W et P2 = 140 W. On rappelle que Q = 1,732 × (P1 − P2). Déterminer la puissance réactive absorbée, en VAR, arrondie à l'unité.",
+      "answerKey": {
+        "value": 3473,
+        "tolerance": 2,
+        "unit": "VAR"
+      },
+      "explanation": "Q = 1,732 × (2145 − 140) = 1,732 × 2005 ≈ 3473 VAR.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 de l'élévateur à godets, à 3/4 de sa charge nominale, sous U = 400 V, est mesuré par deux wattmètres : P1 = 2145 W et P2 = 140 W. Déterminer le facteur de puissance, arrondi au centième.",
+      "answerKey": {
+        "value": 0.55,
+        "tolerance": 0.01
+      },
+      "explanation": "Avec Pa = 2285 W et Q ≈ 3473 VAR, S = √(Pa² + Q²) ≈ 4157 VA et cos φ = 2285 / 4157 ≈ 0,55.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 de l'élévateur à godets, à 3/4 de sa charge nominale, sous U = 400 V, est mesuré par deux wattmètres : P1 = 2145 W et P2 = 140 W. Déterminer le courant de ligne absorbé, en ampères, arrondi au dixième.",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "A"
+      },
+      "explanation": "S = √(2285² + 3473²) ≈ 4157 VA, puis I = S / (√3 × 400) ≈ 6,0 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 de l'élévateur à godets, à 3/4 de sa charge nominale, sous U = 400 V, est mesuré par deux wattmètres : P1 = 2145 W et P2 = 140 W. La vitesse est alors n' = 720 tr/min et le couple utile Tu = 22 N·m. Déterminer le rendement du moteur, en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 72.6,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "Pu = 22 × 2π × 720 / 60 ≈ 1659 W et Pa = 2285 W : η ≈ 72,6 %.",
+      "difficulty": 3
+    }
+  ]
+}
