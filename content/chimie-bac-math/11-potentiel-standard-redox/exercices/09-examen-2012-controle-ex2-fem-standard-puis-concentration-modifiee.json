@@ -126,14 +126,38 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. standard est 0,32 V ; les volumes sont égaux et constants. La pile débite jusqu'à un instant où la f.é.m. vaut 0,29 V. Calculer [Fe²⁺] à cet instant, en mol·L⁻¹, au millième.",
+      "type": "multi",
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. standard est 0,32 V ; les volumes sont égaux et constants. La pile débite jusqu'à un instant où la f.é.m. vaut 0,29 V. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Zn²⁺] est dix fois plus grande que [Fe²⁺]."
+        },
+        {
+          "id": "b",
+          "text": "[Zn²⁺] vaut encore 0,1 mol·L⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "[Fe²⁺] + [Zn²⁺] = 0,2 mol·L⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "[Fe²⁺] vaut 0,010 mol·L⁻¹."
+        },
+        {
+          "id": "e",
+          "text": "L'avancement volumique est d'environ 0,082 mol·L⁻¹."
+        }
+      ],
       "answerKey": {
-        "value": 0.018,
-        "tolerance": 0.001,
-        "unit": "mol·L⁻¹"
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
       },
-      "explanation": "0,29 = 0,32 − 0,03 log Π donne Π = 10 = [Zn²⁺]/[Fe²⁺]. La somme [Zn²⁺] + [Fe²⁺] reste 0,2 mol·L⁻¹, car il se forme un ion Zn²⁺ par ion Fe²⁺ consommé : [Fe²⁺] = 0,2/11 ≈ 0,018 mol·L⁻¹.",
+      "explanation": "0,29 = 0,32 − 0,03 log Π donne Π = [Zn²⁺]/[Fe²⁺] = 10. Il se forme un ion Zn²⁺ par ion Fe²⁺ consommé : la somme reste 0,2 mol·L⁻¹, d'où [Fe²⁺] = 0,2/11 ≈ 0,018 et y ≈ 0,1 − 0,018 = 0,082 mol·L⁻¹. Trouver 0,010 suppose que [Zn²⁺] n'a pas changé.",
       "difficulty": 3
     }
   ]

@@ -200,9 +200,9 @@ L'**électrode normale à hydrogène (E.N.H.)** est cette demi-pile dans les con
 <line x1="120" y1="20" x2="120" y2="40" stroke="#0f172a" stroke-width="1.6"/>
 <polygon points="120,46 116,38 124,38" fill="#0f172a"/>
 <text x="120" y="14" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H₂, P = 1 atm</text>
-<text x="214" y="150" text-anchor="middle" font-size="9" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">lame de</text>
-<text x="214" y="162" text-anchor="middle" font-size="9" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">platine platiné</text>
-<line x1="170" y1="152" x2="190" y2="152" stroke="#0f172a" stroke-width="1.2"/>
+<text x="206" y="150" text-anchor="middle" font-size="9" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">lame de</text>
+<text x="206" y="162" text-anchor="middle" font-size="9" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">platine platiné</text>
+<line x1="170" y1="152" x2="179" y2="152" stroke="#0f172a" stroke-width="1.2"/>
 <text x="165" y="44" text-anchor="start" font-size="9" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">vers le circuit</text>
 <text x="150" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solution acide : [H₃O⁺] = 1 mol·L⁻¹</text>
 </svg>
@@ -287,6 +287,7 @@ Sur la figure, le voltmètre mesure E = V_D − V_G entre la lame de zinc (droit
 2. Pour le zinc, on lit −0,76 V avec [Zn²⁺] = 1,0 mol·L⁻¹ : E°(Zn²⁺/Zn) = −0,76 V ; l'équation associée est H₂ + Zn²⁺ + 2 H₂O ⇄ 2 H₃O⁺ + Zn.
 3. E < 0 : la borne + est à gauche, du côté de l'E.N.H., et le zinc est la borne − ; c'est la réaction inverse qui a lieu, Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O, donc le zinc est oxydé par H₃O⁺.
 4. Pour H₃O⁺/H₂ lui-même, on relie deux E.N.H. : la pile est parfaitement symétrique, V_D = V_G et E = 0, donc E°(H₃O⁺/H₂) = 0 V ; c'est une conséquence de la définition choisie, et elle vaut à toute température.
+5. Si [Zn²⁺] = 0,10 mol·L⁻¹, l'E.N.H. ne change pas : [H₃O⁺] = 1 mol·L⁻¹ et H₂ sous 1 atm n'apportent qu'un facteur 1, donc Π = 1/[Zn²⁺] = 10. Le potentiel d'électrode vaut E(Zn²⁺/Zn) = −0,76 − 0,03 × 1 = −0,79 V : il diffère du potentiel standard.
 
 :::
 
