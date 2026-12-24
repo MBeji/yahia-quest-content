@@ -62,8 +62,7 @@ La ligne rouge descendante est la pression du brassard qu'on dégonfle ; la lign
 :::
 
 ::: propriete
-**Règle** — le bruit n'est audible que lorsque la pression du brassard est comprise entre la pression minimale et la pression maximale de l'artère.
-Pour comparer des valeurs, convertis toujours l'unité : 130 mm Hg et 13 cm Hg désignent la même pression. Une hausse passagère à l'effort ou sous l'émotion n'est pas une maladie : un mécanisme régulateur ramène aussitôt la pression vers sa valeur normale.
+**Règle** — pour comparer des valeurs, convertis toujours l'unité : 130 mm Hg et 13 cm Hg désignent la même pression. Une hausse passagère à l'effort ou sous l'émotion n'est pas une maladie : un mécanisme régulateur ramène aussitôt la pression vers sa valeur normale.
 :::
 
 ::: verifie À toi : pas de bruit
@@ -96,8 +95,6 @@ La pression artérielle dépend de trois **paramètres** :
 | Calibre des vaisseaux | pression ↓ (vasodilatation) | pression ↑ (vasoconstriction) |
 | Volémie | pression ↑ | pression ↓ |
 
-Lis le tableau ligne par ligne : le rythme cardiaque et la volémie font varier la pression **dans le même sens** qu'eux, le calibre des vaisseaux **en sens contraire**.
-
 ::: exemple Expliquer la chute de pression après une hémorragie
 
 1. Analyser : une hémorragie fait perdre du sang, donc la volémie diminue. Interpréter : il y a moins de sang dans les artères, donc la pression baisse : c'est l'hypotension.
@@ -108,7 +105,7 @@ Lis le tableau ligne par ligne : le rythme cardiaque et la volémie font varier 
 :::
 
 ::: piege
-**Erreur : croire qu'une vasodilatation fait monter la pression.** Cela tente parce que « dilater » évoque « gonfler ». Mais dans un conduit plus large la pression est plus basse : quand le calibre augmente, la pression artérielle **diminue**.
+**Erreur : croire qu'une vasodilatation fait monter la pression.** Cela tente parce que « dilater » évoque « gonfler ». Mais quand les artérioles se dilatent, le sang quitte plus facilement les artères : la pression artérielle **diminue**.
 :::
 
 ::: propriete
@@ -130,7 +127,7 @@ Rythme cardiaque et volémie varient dans le même sens que la pression ; le cal
 
 ## 🧠 L'innervation du cœur et des vaisseaux
 
-Quand un événement te fait peur, ton cœur accélère sans que tu l'aies décidé : c'est le système nerveux autonome qui commande le cœur et les vaisseaux.
+Quand un événement te fait peur, ton cœur accélère sans que tu l'aies décidé : c'est le système nerveux **neurovégétatif** (ou autonome) qui commande le cœur et les vaisseaux.
 Qui mesure la pression, qui décide, et par quelles voies l'ordre arrive-t-il aux organes ?
 
 ::: definition
@@ -144,23 +141,23 @@ Le cœur et les vaisseaux sont innervés par le système **neurovégétatif** : 
 ::: figure Voies de l'innervation cardiovasculaire : les nerfs de Héring et de Cyon informent le bulbe, le nerf X et les fibres orthosympathiques commandent les organes
 <svg viewBox="0 0 396 248">
 <title>Voies afférentes des barorécepteurs vers le bulbe et voies efférentes vers le cœur, les vaisseaux et la médullosurrénale</title>
-<rect x="8" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
-<rect x="8" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
+<rect x="2" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
+<rect x="2" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
 <rect x="140" y="10" width="212" height="106" rx="5" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.3"/>
 <text x="246" y="25" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">bulbe rachidien</text>
-<rect x="150" y="34" width="86" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
-<text x="193" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
-<text x="193" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
+<rect x="150" y="34" width="94" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+<text x="197" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
+<text x="197" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
 <rect x="258" y="76" width="86" height="32" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
 <text x="301" y="90" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
 <text x="301" y="102" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">vasomoteur</text>
-<line x1="108" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,45 141.0,45.2 143.5,39.6" fill="#1d4ed8"/>
-<line x1="108" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,58 143.2,63.1 141.0,57.4" fill="#1d4ed8"/>
-<text x="128" y="23" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
+<text x="121" y="21" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
 <text x="126" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Cyon</text>
 <line x1="224" y1="68" x2="256" y2="86" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="252" y1="92" x2="260" y2="80" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
@@ -210,7 +207,7 @@ Les flèches bleues sont les voies afférentes ; la flèche violette (nerf X) et
 1. Une section supprime l'action permanente d'un nerf : l'effet observé est **l'inverse** de l'action normale du nerf.
 2. Le **bout central** reste relié aux centres : un effet obtenu en le stimulant prouve que le nerf envoie un message vers les centres (fibre sensitive).
 3. Le **bout périphérique** reste relié à l'organe : un effet obtenu en le stimulant prouve que le nerf envoie un message vers l'organe (fibre motrice).
-4. Conclure : les nerfs de Héring et de Cyon sont sensitifs et dépresseurs ; le nerf X est un nerf moteur cardiomodérateur ; les fibres orthosympathiques sont motrices, cardioaccélératrices et vasoconstrictrices. Seul l'effet du nerf X sur le cœur est retenu ici.
+4. Conclure : les nerfs de Héring et de Cyon sont sensitifs et dépresseurs ; le nerf X est un nerf moteur cardiomodérateur ; les fibres orthosympathiques sont motrices, cardioaccélératrices et vasoconstrictrices. Le nerf X n'agit que sur le cœur, pas sur le calibre des vaisseaux.
 
 :::
 
@@ -232,7 +229,7 @@ Le bout relié au cœur est le bout périphérique, et son excitation produit un
 :::
 
 ::: retenir
-Les barorécepteurs envoient leur message par les nerfs de Héring et de Cyon vers le bulbe ; le nerf X et les fibres orthosympathiques commandent cœur et vaisseaux.
+Les barorécepteurs envoient leur message par les nerfs de Héring et de Cyon vers le bulbe ; le nerf X commande le cœur, les fibres orthosympathiques le cœur et les vaisseaux.
 :::
 
 ## 📈 Le réflexe correcteur de l'hypertension
@@ -248,23 +245,23 @@ Le ralentissement cardiaque et la vasodilatation font baisser la pression : c'es
 ::: figure Réflexe correcteur de l'hypertension : signes + et − de l'activité des voies lorsque la pression monte
 <svg viewBox="0 0 360 268">
 <title>Schéma de l'innervation cardiovasculaire avec les signes + et − de l'activité des voies lors d'une hausse de pression</title>
-<rect x="8" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
-<rect x="8" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
+<rect x="2" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
+<rect x="2" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
 <rect x="140" y="10" width="212" height="106" rx="5" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.3"/>
 <text x="246" y="25" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">bulbe rachidien</text>
-<rect x="150" y="34" width="86" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
-<text x="193" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
-<text x="193" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
+<rect x="150" y="34" width="94" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+<text x="197" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
+<text x="197" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
 <rect x="258" y="76" width="86" height="32" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
 <text x="301" y="90" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
 <text x="301" y="102" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">vasomoteur</text>
-<line x1="108" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,45 141.0,45.2 143.5,39.6" fill="#1d4ed8"/>
-<line x1="108" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,58 143.2,63.1 141.0,57.4" fill="#1d4ed8"/>
-<text x="128" y="23" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
+<text x="121" y="21" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
 <text x="126" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Cyon</text>
 <line x1="224" y1="68" x2="256" y2="86" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="252" y1="92" x2="260" y2="80" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
@@ -300,7 +297,7 @@ Le ralentissement cardiaque et la vasodilatation font baisser la pression : c'es
 
 Chaque signe est porté par la voie qu'il décrit : le « + » de l'interneurone inhibiteur explique le « − » du centre vasomoteur, donc des voies orthosympathiques.
 
-::: figure Nerf de Héring enregistré pendant une même durée à trois pressions dans le sinus (tracés d'illustration, nombres de PA lus à l'œil sur le document du manuel) : plus la pression est élevée, plus les PA sont serrés
+::: figure Nerf de Héring enregistré pendant une même durée à trois pressions dans le sinus (tracés d'illustration) : plus la pression est élevée, plus les PA sont serrés
 <svg viewBox="0 0 340 158">
 <title>Trois tracés du nerf de Héring : les potentiels d'action se resserrent quand la pression dans le sinus augmente</title>
 <text x="8" y="30" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">60 mm Hg</text>
@@ -389,9 +386,9 @@ Chaque signe est porté par la voie qu'il décrit : le « + » de l'interneurone
 On isole la région du sinus par des ligatures et on injecte un liquide physiologique en quantité croissante, l'innervation du cœur restant intacte. On enregistre le nerf de Héring pendant une même durée (figure ci-dessus).
 
 1. Analyser l'injection : la pression augmente dans le sinus ; on observe un ralentissement cardiaque et une baisse de la pression générale. Interpréter : le sinus détecte la hausse et déclenche une correction.
-2. Analyser l'enregistrement : à 60 mm Hg, les PA sont espacés ; à 100 mm Hg, plus serrés ; à 140 mm Hg, plus serrés encore (nombres d'illustration, lus à l'œil sur le document du manuel). Tous ont la même amplitude.
+2. Analyser l'enregistrement : à 60 mm Hg, les PA sont espacés ; à 100 mm Hg, plus serrés ; à 140 mm Hg, plus serrés encore (tracés d'illustration). Tous ont la même amplitude.
 3. Interpréter : l'amplitude d'un PA ne change pas, mais leur nombre par unité de temps augmente avec la pression : l'information est **codée en fréquence**.
-4. Conclure : la pression est codée en fréquence de PA ; plus elle est élevée, plus la fréquence est grande, et le réflexe ralentit le cœur et dilate les vaisseaux.
+4. Conclure : la pression est codée en fréquence de PA.
 
 :::
 
@@ -401,7 +398,7 @@ On isole la région du sinus par des ligatures et on injecte un liquide physiolo
 
 ::: propriete
 **Règle** — le réflexe agit sur deux paramètres à la fois, le cœur (nerf X activé) et les vaisseaux (voies orthosympathiques inhibées), tous deux dans le sens d'une baisse de pression.
-Cas limite : quand la pression redevient normale, la fréquence des PA diminue et le réflexe cesse : la correction s'arrête d'elle-même.
+Cas limite : quand la pression redevient normale, la fréquence des PA revient à sa valeur habituelle et la correction s'atténue d'elle-même.
 :::
 
 ::: verifie À toi : plus de messages
@@ -423,29 +420,29 @@ Quelle chaîne remonte la pression, et en quoi diffère-t-elle de celle de l'hyp
 
 ::: definition
 **Réflexe correcteur de l'hypotension** — la baisse de pression diminue la fréquence des PA dans les nerfs de Héring et de Cyon. L'inhibition exercée sur le centre vasomoteur est **levée** : celui-ci stimule alors, par les fibres orthosympathiques, le cœur (accélération) et les vaisseaux (vasoconstriction).
-Il stimule aussi la **médullosurrénale** par le nerf splanchnique : cette glande libère l'**adrénaline**, qui accélère le cœur et contracte les vaisseaux. La pression remonte.
+Il stimule aussi la **médullosurrénale** par le nerf splanchnique : cette glande libère l'**adrénaline**, qui accélère le cœur et contracte la plupart des vaisseaux. La pression remonte.
 :::
 
 ::: figure Réflexe correcteur de l'hypotension : signes + et − de l'activité des voies lorsque la pression baisse
 <svg viewBox="0 0 404 268">
 <title>Schéma de l'innervation cardiovasculaire avec les signes + et − de l'activité des voies lors d'une baisse de pression</title>
-<rect x="8" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
-<rect x="8" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="58" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
+<rect x="2" y="10" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">sinus carotidien</text>
+<rect x="2" y="56" width="100" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="52" y="77" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">crosse aortique</text>
 <rect x="140" y="10" width="212" height="106" rx="5" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.3"/>
 <text x="246" y="25" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">bulbe rachidien</text>
-<rect x="150" y="34" width="86" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
-<text x="193" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
-<text x="193" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
+<rect x="150" y="34" width="94" height="34" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+<text x="197" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
+<text x="197" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">cardiomodérateur</text>
 <rect x="258" y="76" width="86" height="32" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
 <text x="301" y="90" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">centre</text>
 <text x="301" y="102" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">vasomoteur</text>
-<line x1="108" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="27" x2="148" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,45 141.0,45.2 143.5,39.6" fill="#1d4ed8"/>
-<line x1="108" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+<line x1="102" y1="73" x2="148" y2="58" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
 <polygon points="148,58 143.2,63.1 141.0,57.4" fill="#1d4ed8"/>
-<text x="128" y="23" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
+<text x="121" y="21" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Héring</text>
 <text x="126" y="86" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Cyon</text>
 <line x1="224" y1="68" x2="256" y2="86" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
 <line x1="252" y1="92" x2="260" y2="80" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
@@ -486,7 +483,7 @@ Il stimule aussi la **médullosurrénale** par le nerf splanchnique : cette glan
 </svg>
 :::
 
-Compare avec la figure précédente : tous les signes sont inversés, et la voie du nerf splanchnique vers la médullosurrénale apparaît.
+Par rapport à la figure précédente, la voie du nerf splanchnique vers la médullosurrénale apparaît.
 
 ::: exemple Exploiter la pince des carotides
 
@@ -495,17 +492,17 @@ On pince les deux carotides communes, en amont des sinus carotidiens, et on enre
 1. Analyser : le pincement fait baisser la pression dans le sinus, et le nerf de Héring envoie très peu de PA (aucun à 40 mm Hg, des PA espacés à 60, plus serrés à 100 : tracés d'illustration). Interpréter : la baisse de pression est détectée et codée par une fréquence faible.
 2. Analyser : le rythme cardiaque s'accélère et la pression de l'ensemble de l'organisme augmente. Interpréter : la baisse du message sensitif déclenche une correction.
 3. Vérifier le rôle du centre : après destruction d'une zone du bulbe, on observe accélération, vasoconstriction, sécrétion accrue d'adrénaline et hypertension. Interpréter : cette zone freinait en permanence le centre vasomoteur, qui commande aussi la médullosurrénale.
-4. Conclure : la baisse de fréquence lève l'inhibition du centre vasomoteur ; il active les voies orthosympathiques et la médullosurrénale, ce qui accélère le cœur et contracte les vaisseaux.
+4. Conclure : la levée d'inhibition remonte la pression.
 
 :::
 
 ::: piege
-**Erreur : croire que la baisse de pression « active » un centre accélérateur.** Cela tente parce qu'on cherche ce qui se déclenche. Mais c'est une **levée d'inhibition** : quand les messages afférents diminuent, le centre qui freinait le centre vasomoteur se tait, et celui-ci agit sur le cœur et les vaisseaux.
+**Erreur : croire que les barorécepteurs envoient plus de messages pour exciter le centre vasomoteur.** Cela tente parce qu'on cherche ce qui se déclenche. Mais c'est une **levée d'inhibition** : quand les messages afférents diminuent, le centre qui freinait le centre vasomoteur freine moins, et celui-ci agit sur le cœur et les vaisseaux.
 :::
 
 ::: propriete
 **Règle** — les deux réflexes sont symétriques : en hypertension, le nerf X est plus actif et les voies orthosympathiques moins actives ; en hypotension, c'est l'inverse.
-Cas limite : même à pression normale, les trois sortes de fibres émettent des PA : le réglage est une modulation de fréquences, non un tout ou rien.
+Cas limite : même à pression normale, les trois sortes de fibres (nerf de Héring, nerf X, orthosympathique) émettent des PA : le réglage est une modulation de fréquences, non un tout ou rien.
 :::
 
 ::: verifie À toi : l'adrénaline
@@ -513,7 +510,7 @@ Dans le réflexe correcteur de l'hypotension, quel est le rôle de la médullosu
 
 ---
 
-Stimulée par le nerf splanchnique, elle libère de l'adrénaline dans le sang : cette hormone accélère le cœur et contracte les vaisseaux, ce qui renforce la remontée de la pression.
+Stimulée par le nerf splanchnique, elle libère de l'adrénaline dans le sang : cette hormone accélère le cœur et contracte la plupart des vaisseaux, ce qui renforce la remontée de la pression.
 :::
 
 ::: retenir
@@ -541,9 +538,8 @@ Ces neurotransmetteurs agissent un court instant, car ils sont inactivés peu ap
 <text x="230" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cœur B</text>
 <line x1="20" y1="30" x2="58" y2="62" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/>
 <polygon points="58,62 51.2,60.3 55.1,55.6" fill="#0f6e56"/>
-<text x="8" y="18" text-anchor="start" font-size="10" font-weight="600" fill="#0f6e56">liquide physiologique</text>
+<text x="2" y="18" text-anchor="start" font-size="10" font-weight="600" fill="#0f6e56">liquide physiologique</text>
 <path d="M100 110 C140 150 170 40 208 68" fill="none" stroke="#0f6e56" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="196" y1="59" x2="212" y2="72" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/>
 <polygon points="212,72 205.2,70.4 209.0,65.7" fill="#0f6e56"/>
 <text x="160" y="140" text-anchor="middle" font-size="10" font-weight="600" fill="#0f6e56">le liquide passe de A vers B</text>
 <path d="M78 58 L112 22" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -558,7 +554,7 @@ Ces neurotransmetteurs agissent un court instant, car ils sont inactivés peu ap
 </svg>
 :::
 
-Le cœur A garde un fragment de nerf vago-sympathique ; le cœur B est totalement dénervé. Un tracé enregistre chaque cœur.
+Le cœur A garde un fragment de nerf vago-sympathique, qui contient les deux sortes de fibres ; le cœur B est totalement dénervé. Un tracé enregistre chaque cœur.
 
 ::: exemple Exploiter l'expérience de Lœwi
 
@@ -575,20 +571,19 @@ Le cœur A garde un fragment de nerf vago-sympathique ; le cœur B est totalemen
 :::
 
 ::: piege
-**Erreur : attribuer l'accélération à l'acétylcholine.** Cela tente parce que « adrénaline » et « noradrénaline » évoquent l'émotion et l'excitation, et qu'on range tout le reste d'un seul côté. Retiens le trajet : nerf X, acétylcholine, frein ; fibres orthosympathiques, noradrénaline, accélérateur.
+**Erreur : attribuer l'accélération à l'acétylcholine.** Cela tente parce qu'au muscle squelettique l'acétylcholine déclenche la contraction. Mais sur le cœur elle freine : nerf X, acétylcholine, frein ; fibres orthosympathiques, noradrénaline, accélérateur.
 :::
 
 ::: propriete
 **Règle** — un nerf commande son organe par un neurotransmetteur libéré à ses terminaisons, et c'est ce neurotransmetteur qui détermine l'effet.
-Cas limite : le nerf vago-sympathique de la grenouille contient les deux sortes de fibres ; sans atropine, l'effet parasympathique l'emporte, avec atropine on observe l'orthosympathique seul.
 :::
 
-::: verifie À toi : le retard
-Dans le montage de Lœwi, pourquoi le cœur B ne réagit-il pas en même temps que le cœur A ?
+::: verifie À toi : après la stimulation
+Peu après l'arrêt de la stimulation du nerf X, le cœur cesse d'être freiné. Pourquoi ?
 
 ---
 
-Aucun message nerveux ne relie A à B : c'est une substance chimique libérée près de A qui atteint B par le liquide. Ce transport prend du temps, d'où le retard.
+L'acétylcholine libérée par les terminaisons du nerf X est inactivée peu après sa libération : sans nouveaux messages, aucune quantité nouvelle n'est libérée, et son effet s'arrête.
 :::
 
 ::: retenir
@@ -604,16 +599,16 @@ Quelles hormones, sur quel paramètre, avec quel délai ?
 Quatre voies hormonales **élèvent** la pression :
 **l'adrénaline** (catécholamine de la médullosurrénale) accélère le cœur et contracte généralement les artérioles, à **court terme** ;
 **le système rénine – angiotensine** : la **rénine**, enzyme sécrétée par le rein, transforme l'**angiotensinogène** (précurseur inactif, fabriqué par le foie) en **angiotensine**, hormone qui provoque une vasoconstriction ;
-**l'aldostérone**, sécrétée par la corticosurrénale sous l'action de l'angiotensine, fait réabsorber le sodium au rein, d'où une volémie plus grande ;
+**l'aldostérone**, sécrétée par la corticosurrénale sous l'action de l'angiotensine, fait réabsorber le sodium au rein ; ce sodium retient de l'eau avec lui, d'où une volémie plus grande ;
 **l'ADH** (vasopressine), libérée au niveau de la posthypophyse par des terminaisons nerveuses hypothalamiques, fait réabsorber l'eau au rein.
 :::
 
 ::: figure Hormones qui élèvent la pression : rénine – angiotensine, aldostérone et ADH agissent sur le calibre des vaisseaux ou sur la volémie
 <svg viewBox="0 0 360 322">
 <title>Voies rénine-angiotensine, aldostérone et ADH qui élèvent la pression artérielle</title>
-<rect x="4" y="8" width="82" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
-<text x="45.0" y="22" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">foie :</text>
-<text x="45.0" y="36" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">angiotensinogène</text>
+<rect x="4" y="8" width="98" height="34" rx="5" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="53" y="22" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">foie :</text>
+<text x="53" y="36" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">angiotensinogène</text>
 <rect x="116" y="8" width="92" height="34" rx="5" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.3"/>
 <text x="162.0" y="22" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">rein :</text>
 <text x="162.0" y="36" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">rénine (enzyme)</text>
@@ -670,16 +665,15 @@ La figure montre deux effets possibles sur la pression : le calibre des artério
 | Tumeur ou hypertrophie des corticosurrénales | excès de Na⁺ dans l'organisme, forte hypertension |
 | Extraits de posthypophyse injectés à un lapin | davantage d'eau retenue, pression ↑ |
 
-1. Adrénaline : elle agit sur deux paramètres, le rythme du cœur et le calibre des vaisseaux, tous deux dans le sens d'une hausse : elle est hypertensive.
+1. Adrénaline : elle accélère le cœur et contracte la plupart des vaisseaux, deux effets dans le sens d'une hausse : elle est hypertensive.
 2. Angiotensine : la dose est minuscule (5 à 10 ng par kg, alors que l'adrénaline en demande 4 µg = 4 000 ng par kg, soit 400 à 800 fois plus) et pourtant la vasoconstriction est généralisée : c'est un vasoconstricteur très puissant.
 3. Tumeur surrénalienne : la glande sécrète trop d'aldostérone, le sodium s'accumule, la volémie augmente, d'où l'hypertension.
 4. Posthypophyse : l'extrait contient l'ADH, qui fait retenir l'eau ; la volémie augmente et la pression monte.
-5. Conclure : toutes ces hormones élèvent la pression, par le calibre des vaisseaux ou par la volémie.
 
 :::
 
 ::: piege
-**Erreur : attribuer à l'ADH la rétention de sodium, ou à l'aldostérone celle de l'eau.** Cela tente parce que les deux hormones font retenir du liquide au rein et élèvent la pression. Mais l'**aldostérone** fait réabsorber le **sodium**, l'**ADH** l'**eau**, et l'angiotensine contracte les vaisseaux.
+**Erreur : attribuer à l'ADH la rétention de sodium, ou à l'aldostérone celle de l'eau.** Cela tente parce que les deux hormones font retenir du liquide au rein et élèvent la pression. Mais l'**aldostérone** fait réabsorber le **sodium** (l'eau suit), l'**ADH** fait réabsorber directement l'**eau**, et l'angiotensine contracte les vaisseaux.
 :::
 
 ::: propriete
@@ -739,7 +733,7 @@ Un homme de 55 ans fume, mange gras, ne pratique aucun sport et a une pression �
 1. Analyser les facteurs : le tabac, les graisses saturées d'origine animale, l'hypertension et la sédentarité lèsent la paroi des artères ou favorisent les dépôts.
 2. Interpréter le mécanisme : des plaques d'athérome se forment sous la paroi interne des artères : c'est l'athérosclérose.
 3. Interpréter la douleur : brève, à l'effort, due à une coronaire rétrécie : c'est une angine de poitrine. Une douleur prolongée avec occlusion de la coronaire serait un infarctus.
-4. Conclure : plusieurs facteurs, ici le tabac, l'alimentation, la sédentarité et l'hypertension, ont contribué ensemble à la même maladie ; agir sur l'un d'eux aide donc à en prévenir plusieurs.
+4. Conclure : plusieurs facteurs, ici le tabac, l'alimentation, la sédentarité et l'hypertension, ont contribué ensemble à la maladie ; agir sur chacun d'eux réduit le risque.
 
 :::
 
@@ -764,4 +758,4 @@ Elle développe la capacité respiratoire et la tolérance du cœur à l'effort,
 Athérosclérose, angine (coronaire rétrécie) et infarctus (coronaire bouchée) sont multifactoriels ; quatre axes de prévention : alimentation, tabac, activité physique, stress.
 :::
 
-> 🏆 Tu sais mesurer la pression, suivre les deux réflexes, nommer les hormones qui prennent le relais et protéger ton cœur : le système nerveux n'a plus de secret pour les vaisseaux.
+> 🏆 Tu sais mesurer la pression, suivre les deux réflexes, nommer les hormones qui prennent le relais et protéger ton cœur : la régulation de la pression n'a plus de secret pour toi.
