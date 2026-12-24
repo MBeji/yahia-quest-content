@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : le tome 2 se lit par ses morceaux (`manuels-decoupes`, 2026-12-24), les tomes 1 et 3 restent à découper (`campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
+| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : les trois tomes se lisent par leurs morceaux (`manuels-decoupes`, 2026-12-24 ; `campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
