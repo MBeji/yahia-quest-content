@@ -39,27 +39,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans un montage à deux sens, les contacts de verrouillage électrique et le verrouillage mécanique sont supprimés. Qu'arrive-t-il si KM1 et KM2 collent ensemble ?",
+      "prompt": "Dans un montage à deux sens avec verrouillage électrique, le contact 61-62 de KM1, placé dans la branche de la bobine KM2, reste ouvert en permanence à la suite d'une panne. Que constate-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Le moteur s'arrête, les deux sens s'annulant sans dommage"
+          "text": "Le sens 2 fonctionne, le sens 1 ne démarre jamais"
         },
         {
           "id": "b",
-          "text": "Le moteur tourne deux fois plus vite, dans le sens 1"
+          "text": "Les deux contacteurs collent à la fois en sens 2"
         },
         {
           "id": "c",
-          "text": "Deux phases du réseau sont mises en court-circuit"
+          "text": "Le sens 1 fonctionne, le sens 2 ne démarre jamais"
         },
         {
           "id": "d",
-          "text": "Le relais thermique empêche KM2 de coller"
+          "text": "Le sens 2 démarre mais ne se maintient pas"
         }
       ],
       "correctOption": "c",
-      "explanation": "KM2 croise deux phases : fermé en même temps que KM1, il relie directement ces deux phases.",
+      "explanation": "La bobine KM2 est en série avec ce contact : elle ne peut jamais être alimentée. La branche de KM1 passe par le contact de KM2 et reste intacte.",
       "difficulty": 3
     },
     {
@@ -75,12 +75,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Au lancement, une machine oppose un couple résistant de 18 N·m à un moteur démarré en étoile-triangle. Quelle valeur le couple de démarrage direct en triangle doit-il dépasser pour que le moteur puisse se lancer, en N·m ?",
+      "prompt": "Au lancement, une machine oppose un couple résistant de 17 N·m à un moteur démarré en étoile-triangle. Quelle valeur le couple de démarrage direct en triangle doit-il dépasser pour que le moteur puisse se lancer, en N·m ?",
       "answerKey": {
-        "value": 54,
+        "value": 51,
         "unit": "N·m"
       },
-      "explanation": "Il faut Td direct / 3 > 18, soit Td direct > 54 N·m.",
+      "explanation": "Il faut Td direct / 3 > 17, soit Td direct > 51 N·m.",
       "difficulty": 3
     },
     {

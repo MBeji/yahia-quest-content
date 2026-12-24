@@ -131,35 +131,75 @@
       "difficulty": 3
     },
     {
-      "type": "ordering",
-      "prompt": "Démarrage étoile-triangle : après l'appui sur « marche », range les événements dans l'ordre.",
+      "type": "matching",
+      "prompt": "Commande étoile-triangle : KM1 est le contacteur de ligne temporisé, KM3 l'étoile, KM2 le triangle. Associe chaque contact à ce qu'il fait dans le montage.",
       "options": [
         {
-          "id": "a",
-          "text": "KM2 colle et le moteur fonctionne en triangle"
+          "id": "l1",
+          "text": "KM1 13-14"
         },
         {
-          "id": "b",
-          "text": "KM1 colle et s'auto-maintient par son 13-14"
+          "id": "l2",
+          "text": "KM3 13-14"
         },
         {
-          "id": "c",
-          "text": "La bobine de KM3 est alimentée et réunit les fins d'enroulement"
+          "id": "l3",
+          "text": "KM1 55-56"
         },
         {
-          "id": "d",
-          "text": "La durée réglée s'écoule et KM3 retombe"
+          "id": "l4",
+          "text": "KM1 67-68"
+        },
+        {
+          "id": "l5",
+          "text": "KM2 61-62"
+        },
+        {
+          "id": "r1",
+          "text": "Ouvre la branche étoile au bout de la durée réglée"
+        },
+        {
+          "id": "r2",
+          "text": "Interdit l'étoile tant que le triangle est collé"
+        },
+        {
+          "id": "r3",
+          "text": "Garde la ligne alimentée après le relâchement de « marche »"
+        },
+        {
+          "id": "r4",
+          "text": "Permet à la ligne de coller une fois l'étoile réalisée"
+        },
+        {
+          "id": "r5",
+          "text": "Ferme la branche triangle au bout de la durée réglée"
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "b",
-          "d",
-          "a"
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r5"
+          ],
+          [
+            "l5",
+            "r2"
+          ]
         ]
       },
-      "explanation": "KM3 colle le premier, son 13-14 alimente KM1. La temporisation ouvre ensuite la branche de KM3 ; son 61-62 refermé, KM2 peut coller.",
+      "explanation": "KM1 13-14 est l'auto-maintien, KM3 13-14 alimente la bobine de ligne, les contacts temporisés 55-56 (NF) et 67-68 (NO) assurent le basculement, KM2 61-62 verrouille la branche étoile.",
       "difficulty": 3
     }
   ]
