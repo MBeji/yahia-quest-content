@@ -1,0 +1,163 @@
+{
+  "title": "⭐ Exercice : de la tension au mot de dix bits",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "34-37, 40-43",
+    "items": [
+      "Activité 1",
+      "Activité 2 (questions 1, 2)",
+      "Activité 3 (questions 1.4, 1.5, 2)",
+      "Activité 4 (question 5)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre le trajet d'une mesure de température jusqu'à la commande d'une résistance chauffante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La température de l'eau agit sur le capteur"
+        },
+        {
+          "id": "b",
+          "text": "Le capteur délivre une tension analogique"
+        },
+        {
+          "id": "c",
+          "text": "Le C.A.N change la tension en un nombre N"
+        },
+        {
+          "id": "d",
+          "text": "Le programme compare la mesure à la consigne"
+        },
+        {
+          "id": "e",
+          "text": "La sortie du PIC commande le préactionneur"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La grandeur physique est d'abord convertie en tension par le capteur, la tension en nombre par le C.A.N, le nombre est traité par le programme, puis seulement le préactionneur est commandé.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un potentiomètre monté entre +5 V et la masse a 400 Ω entre +5 V et le curseur et 600 Ω entre le curseur et la masse (valeurs d'illustration), sans courant prélevé par le curseur. Quelle tension, en volts, le curseur fournit-il ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "V"
+      },
+      "explanation": "C'est un pont diviseur : V = 5 × R₂ / (R₁ + R₂) avec R₂ la partie vers la masse, soit 5 × 600 / 1000 = 3 V. Prendre 400 Ω donnerait 2 V, la tension aux bornes de la partie haute.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec ADFM = 1 (justification à droite), que contient le registre ADRESL après une conversion sur 10 bits ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les 8 bits de poids fort"
+        },
+        {
+          "id": "b",
+          "text": "Les 8 bits de poids faible"
+        },
+        {
+          "id": "c",
+          "text": "Les 2 bits de poids fort"
+        },
+        {
+          "id": "d",
+          "text": "Les 2 bits de poids faible"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À droite, ADRESL reçoit les 8 bits de poids faible et ADRESH les 2 bits de poids fort. Les 8 bits forts dans ADRESH et les 2 faibles en haut d'ADRESL correspondent à la justification à gauche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur le PIC 16F877A, à quelle broche correspond le canal analogique AN4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA4"
+        },
+        {
+          "id": "b",
+          "text": "RE0"
+        },
+        {
+          "id": "c",
+          "text": "RA5"
+        },
+        {
+          "id": "d",
+          "text": "RB4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AN0 à AN3 sont RA0 à RA3, puis AN4 est RA5 car RA4 n'a pas de canal analogique ; AN5 à AN7 sont sur le port E.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un élève déclare la variable du résultat par unsigned short N; (8 bits en MikroC), puis écrit N = ADC_Read(0); avec un C.A.N sur 10 bits. Quel est le défaut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N ne peut recevoir que des valeurs jusqu'à 255"
+        },
+        {
+          "id": "b",
+          "text": "ADC_Read refuse de lire le canal 0 du port A"
+        },
+        {
+          "id": "c",
+          "text": "La conversion s'arrête après une première lecture"
+        },
+        {
+          "id": "d",
+          "text": "Le résultat passe en justification à gauche"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une variable de 8 bits va de 0 à 255, alors que le résultat va jusqu'à 1023 : la valeur est tronquée. Il faut unsigned int. Le type de N ne change ni le canal lu, ni la boucle, ni le bit ADFM.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un afficheur LCD de 2 lignes et 16 colonnes, où l'instruction lcd_out(2, 4, \"T=\"); écrit-elle le caractère T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne 4, colonne 2"
+        },
+        {
+          "id": "b",
+          "text": "Ligne 2, colonne 3"
+        },
+        {
+          "id": "c",
+          "text": "Ligne 1, colonne 4"
+        },
+        {
+          "id": "d",
+          "text": "Ligne 2, colonne 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La syntaxe est lcd_out(ligne, colonne, texte) : le T est en ligne 2, colonne 4, et le signe = suit en colonne 5. Il n'existe d'ailleurs pas de ligne 4 sur cet afficheur.",
+      "difficulty": 1
+    }
+  ]
+}

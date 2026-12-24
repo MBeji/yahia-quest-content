@@ -15,7 +15,7 @@
   },
   "questions": [
     {
-      "prompt": "Les détecteurs sont sur RB4 à RB7, voyants et sirène sur RB1 à RB3. Le programme ne déclenche jamais l'alarme :\n① `void interrupt() { Sound_Play(2000, 1000); INTCON = 0x88; }`\n② `TRISB = 0x0F;`\n③ `INTCON = 0x88;`\n④ `Sound_Init(&PORTB, 3); while (1) { }`\n(② à ④ sont dans `main`.) Quelle ligne est fautive ?",
+      "prompt": "Les détecteurs sont sur RB4 à RB7, voyants et sirène sur RB1 à RB3. Le programme ne déclenche jamais l'alarme :\n① void interrupt() { Sound_Play(2000, 1000); INTCON = 0x88; }\n② TRISB = 0x0F;\n③ INTCON = 0x88;\n④ Sound_Init(&PORTB, 3); while (1) { }\n(② à ④ sont dans main.) Quelle ligne est fautive ?",
       "options": [
         {
           "id": "a",
@@ -35,12 +35,12 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "0x0F = 0000 1111 met RB4 à RB7 en sorties : elles ne peuvent pas déclencher RBI. Il faut `TRISB = 0xF0;`. L'autorisation 0x88, la fin de routine et la boucle vide sont correctes.",
+      "explanation": "0x0F = 0000 1111 met RB4 à RB7 en sorties : elles ne peuvent pas déclencher RBI. Il faut TRISB = 0xF0;. L'autorisation 0x88, la fin de routine et la boucle vide sont correctes.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "`TRISB = 0xF1;` et `INTCON = 0x98;`, INTEDG à sa valeur de mise sous tension. La routine ajoute 1 à `n` (nul au départ), inverse le voyant sur RB1 puis écrit `INTCON = 0x98;`. Chaque routine finit avant le changement suivant. Quelle est la valeur finale de `n` ?\n<svg viewBox=\"0 0 340 130\"><title>Chronogrammes des signaux sur RB0 et RB4, tous deux au niveau 0 au départ</title><text x=\"8\" y=\"40\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB0</text><polyline points=\"34,55 60,55 60,20 100,20 100,55 220,55 220,20 250,20 250,55 330,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"105\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB4</text><polyline points=\"34,120 140,120 140,85 180,85 180,120 280,120 280,85 310,85 310,120 330,120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "prompt": "TRISB = 0xF1; et INTCON = 0x98;, INTEDG à sa valeur de mise sous tension. La routine ajoute 1 à n (nul au départ), inverse le voyant sur RB1 puis écrit INTCON = 0x98;. Chaque routine finit avant le changement suivant. Quelle est la valeur finale de n ?\n<svg viewBox=\"0 0 340 130\"><title>Chronogrammes des signaux sur RB0 et RB4, tous deux au niveau 0 au départ</title><text x=\"8\" y=\"40\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB0</text><polyline points=\"34,55 60,55 60,20 100,20 100,55 220,55 220,20 250,20 250,55 330,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"105\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">RB4</text><polyline points=\"34,120 140,120 140,85 180,85 180,120 280,120 280,85 310,85 310,120 330,120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
       "answerKey": {
         "value": 6
       },
@@ -64,7 +64,7 @@
         },
         {
           "id": "d",
-          "text": "Le programme principal tourne, RBI refusée"
+          "text": "Le programme principal tourne, l'interruption RBI étant refusée"
         }
       ],
       "correctOption": "b",
@@ -73,7 +73,7 @@
     },
     {
       "type": "multi",
-      "prompt": "RB0 et RB4 à RB7 sont des entrées, `INTCON = 0x98;` au début de `main`, et la routine est `{ alarme = 1; INTCON.INTF = 0; }`. Quelles affirmations sont vraies ?",
+      "prompt": "RB0 et RB4 à RB7 sont des entrées, INTCON = 0x98; au début de main, et la routine est { alarme = 1; INTCON.INTF = 0; }. Quelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
@@ -103,15 +103,15 @@
     },
     {
       "type": "numeric",
-      "prompt": "Programme MikroPascal : `INTCON := $90;` et la routine\n`procedure interrupt;\nbegin\n  if PORTB.1 = 1 then n := n + 2 else n := n + 1;\n  INTCON := $90;\nend;`\n`n` vaut 0 au départ. Quatre fronts actifs arrivent sur RB0 ; à ces instants, RB1 (entrée) vaut successivement 1, 0, 1, 1. Quelle est la valeur finale de `n` ?",
+      "prompt": "Programme MikroPascal : INTCON := $90; et la routine\nprocedure interrupt;\nbegin\n  if PORTB.1 = 1 then n := n + 2 else n := n + 1;\n  INTCON := $90;\nend;\nn vaut 0 au départ. Quatre fronts actifs arrivent sur RB0 ; à ces instants, RB1 (entrée) vaut successivement 1, 0, 1, 1. Quelle est la valeur finale de n ?",
       "answerKey": {
         "value": 7
       },
-      "explanation": "Chaque front lance une routine, car `INTCON := $90` efface INTF. On ajoute 2 quand RB1 vaut 1, sinon 1 : 2 + 1 + 2 + 2 = 7.",
+      "explanation": "Chaque front lance une routine, car INTCON := $90 efface INTF. On ajoute 2 quand RB1 vaut 1, sinon 1 : 2 + 1 + 2 + 2 = 7.",
       "difficulty": 3
     },
     {
-      "prompt": "L'alarme doit sonner pour le détecteur de porte sur RB0 (actif au front descendant) et pour les zones sur RB4 à RB7. Quel début de `main` convient ?",
+      "prompt": "L'alarme doit sonner pour le détecteur de porte sur RB0 (actif au front descendant) et pour les zones sur RB4 à RB7. Quel début de main convient ?",
       "options": [
         {
           "id": "a",

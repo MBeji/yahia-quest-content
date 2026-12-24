@@ -1,0 +1,175 @@
+{
+  "title": "⭐ Exercice : les circuits du tableau de bord",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "50-65",
+    "items": [
+      "Activités 1 et 2 (74283, 4560)",
+      "Activités 3 et 4 (soustraction, 7485)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un 74283 reçoit A = 0110, B = 1011 et C0 = 1. Quel est le résultat complet, C4 S3 S2 S1 S0, écrit en décimal ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "A vaut 6, B vaut 11 et C0 ajoute 1 : 6 + 11 + 1 = 18, soit C4 = 1 et S = 0010. Oublier C0 donnerait 17.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque circuit intégré à sa fonction.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "74283"
+        },
+        {
+          "id": "l2",
+          "text": "4560"
+        },
+        {
+          "id": "l3",
+          "text": "7485"
+        },
+        {
+          "id": "l4",
+          "text": "4511"
+        },
+        {
+          "id": "r1",
+          "text": "Comparer deux mots de 4 bits"
+        },
+        {
+          "id": "r2",
+          "text": "Décoder un chiffre BCD vers 7 segments"
+        },
+        {
+          "id": "r3",
+          "text": "Additionner deux mots binaires de 4 bits"
+        },
+        {
+          "id": "r4",
+          "text": "Additionner deux chiffres BCD"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le 74283 est l'additionneur binaire, le 4560 l'additionneur BCD, le 7485 le comparateur et le 4511 le décodeur BCD vers 7 segments des afficheurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien de circuits 74283 faut-il pour additionner deux mots binaires de 12 bits ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque 74283 traite 4 bits des deux opérandes à la fois : 12 / 4 = 3 circuits en cascade. Compter 6 reviendrait à donner un circuit à chaque opérande.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur le 7485 de poids faible d'une cascade, quels niveaux appliquer aux entrées A>B, A=B et A<B, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 1, 1"
+        },
+        {
+          "id": "b",
+          "text": "1, 0, 1"
+        },
+        {
+          "id": "c",
+          "text": "0, 1, 0"
+        },
+        {
+          "id": "d",
+          "text": "0, 0, 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Cet étage n'a aucun résultat précédent : on lui déclare l'égalité, A=B à Vcc (1), avec A>B et A<B à la masse (0). Les autres combinaisons fausseraient le cas de deux mots égaux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un 4560 additionne les chiffres BCD 7 et 8, sans retenue d'entrée. Quel chiffre sort sur S4 S3 S2 S1, en décimal ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "7 + 8 = 15 : la retenue décimale CO vaut 1 et le chiffre des unités est 5. Un additionneur binaire donnerait 15, qui n'est pas un chiffre.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour calculer A − B à la main sur 8 bits par le complément à 2, remets les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "c",
+          "text": "Ajouter 1 au mot obtenu après inversion"
+        },
+        {
+          "id": "a",
+          "text": "Écrire B sur 8 bits"
+        },
+        {
+          "id": "d",
+          "text": "Additionner A, puis ignorer la retenue du 9e bit"
+        },
+        {
+          "id": "b",
+          "text": "Inverser chacun des bits de B"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On écrit d'abord B sur 8 bits, on inverse ses bits, on ajoute 1 pour obtenir son opposé, puis on l'additionne à A. La retenue du 9e bit ne fait pas partie du résultat.",
+      "difficulty": 2
+    }
+  ]
+}

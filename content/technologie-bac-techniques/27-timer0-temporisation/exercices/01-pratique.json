@@ -1,0 +1,132 @@
+{
+  "title": "⭐ Exercice : compter, configurer, chronométrer un cycle",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "24-33",
+    "items": [
+      "Activité 2 (questions 1, 2, 4)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien de valeurs différentes le registre TMR0 (8 bits) peut-il prendre ?",
+      "answerKey": {
+        "value": 256
+      },
+      "explanation": "8 bits codent 2⁸ = 256 valeurs, de 0 à 255.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une alarme doit attendre quelques secondes avant de s'armer. Quel registre du PIC configure le mode et le prédiviseur du Timer0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "INTCON"
+        },
+        {
+          "id": "b",
+          "text": "ADCON1"
+        },
+        {
+          "id": "c",
+          "text": "STATUS_REG"
+        },
+        {
+          "id": "d",
+          "text": "OPTION_REG"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "OPTION_REG contient T0CS, T0SE, PSA et PS2-PS0. INTCON porte l'indicateur T0IF, ADCON1 configure les broches analogiques, STATUS les drapeaux du calcul.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "TMR0 vaut 253. Il reçoit 5 impulsions. Quelle valeur contient-il ensuite ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "3 impulsions mènent à 0 (254, 255, puis 0), les 2 suivantes donnent 1 puis 2 : TMR0 = 2, et T0IF a été mis à 1.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les bits d'OPTION_REG qui interviennent dans le choix du prédiviseur du Timer0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "PSA"
+        },
+        {
+          "id": "b",
+          "text": "PS2"
+        },
+        {
+          "id": "c",
+          "text": "T0CS"
+        },
+        {
+          "id": "d",
+          "text": "PS1"
+        },
+        {
+          "id": "e",
+          "text": "T0SE"
+        },
+        {
+          "id": "f",
+          "text": "PS0"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d",
+          "f"
+        ]
+      },
+      "explanation": "PSA dit si le prédiviseur agit sur le Timer0 et PS2, PS1, PS0 en donnent la valeur. T0CS choisit la source des impulsions et T0SE le front compté.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut le mode temporisateur avec un prédiviseur de 16. Quelle valeur écrire dans OPTION_REG (bits 7 et 6 à 0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0x03"
+        },
+        {
+          "id": "b",
+          "text": "0x04"
+        },
+        {
+          "id": "c",
+          "text": "0x0B"
+        },
+        {
+          "id": "d",
+          "text": "0x23"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "0x03 = 0000 0011 : T0CS = 0, PSA = 0, PS = 011, soit DIV = 16. 0x04 donne 32 ; 0x0B a PSA = 1 (pas de prédivision) ; 0x23 a T0CS = 1 (mode compteur).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 4 MHz, DIV = 2, TMR0 part de 0. Combien de temps dure un cycle de comptage, en µs ?",
+      "answerKey": {
+        "value": 512,
+        "unit": "µs"
+      },
+      "explanation": "Tc = 256 × 2 × 4 / 4 = 512 µs.",
+      "difficulty": 2
+    }
+  ]
+}

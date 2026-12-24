@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le Timer0 sous pression",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "24-33",
+    "items": [
+      "Activités 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un élève écrit : char j; puis, dans la boucle, j = j + 1; à chaque débordement et if (j == 458) { ... }. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La temporisation s'arrête après 458 − 256 = 202 débordements"
+        },
+        {
+          "id": "b",
+          "text": "La temporisation s'arrête après 255 débordements seulement"
+        },
+        {
+          "id": "c",
+          "text": "Le test n'est jamais vrai : un char ne dépasse pas 255"
+        },
+        {
+          "id": "d",
+          "text": "La compilation échoue et le programme ne peut pas être chargé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "j revient à 0 après 255 et n'atteint jamais 458 : la temporisation ne finit pas. Il faut déclarer unsigned int j. L'erreur classique est d'oublier la taille du type.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 8 MHz, DIV = 128, TMR0 part de 0. Quelle est la durée d'un cycle de comptage, en ms (à 0,001 près) ?",
+      "answerKey": {
+        "value": 16.384,
+        "tolerance": 0.001,
+        "unit": "ms"
+      },
+      "explanation": "Tc = 256 × 128 × 4 / 8 = 16 384 µs = 16,384 ms. Sans le facteur 4, on trouverait 4,096 ms.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut une temporisation d'au moins 5 s, avec Fosc = 4 MHz et DIV = 256. Combien de débordements faut-il compter ?",
+      "answerKey": {
+        "value": 77
+      },
+      "explanation": "Tc = 65 536 µs ; 5 / 0,065536 ≈ 76,3, qu'on arrondit au-dessus : 77 débordements, soit 5,046 s. Avec 76 on n'atteindrait pas 5 s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fosc = 4 MHz. OPTION_REG = 0x06 et le programme inverse une LED chaque fois que 32 débordements sont comptés. Quelle est la période du clignotement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 1,05 s"
+        },
+        {
+          "id": "b",
+          "text": "Environ 4,2 s"
+        },
+        {
+          "id": "c",
+          "text": "Environ 0,52 s"
+        },
+        {
+          "id": "d",
+          "text": "Environ 2,1 s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0x06 donne DIV = 128, donc Tc = 32 768 µs. Une inversion toutes les 32 × Tc ≈ 1,05 s ; une période comprend deux inversions, soit ≈ 2,1 s. 1,05 s est la demi-période.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le programme incrémente i quand INTCON.T0IF vaut 1, mais n'écrit jamais INTCON.T0IF = 0. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i augmente à chaque tour de boucle dès le premier débordement"
+        },
+        {
+          "id": "b",
+          "text": "i n'augmente qu'une seule fois et la temporisation ne finit jamais"
+        },
+        {
+          "id": "c",
+          "text": "i augmente d'une unité par débordement, comme prévu"
+        },
+        {
+          "id": "d",
+          "text": "TMR0 reste bloqué à 0 après le premier débordement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T0IF reste à 1 : le test est vrai à chaque tour de la boucle, i atteint sa consigne beaucoup trop tôt. TMR0, lui, continue de compter.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Classe ces réglages du Timer0 par durée de cycle croissante (de la plus courte à la plus longue).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fosc = 8 MHz et DIV = 32"
+        },
+        {
+          "id": "b",
+          "text": "Fosc = 4 MHz et DIV = 32"
+        },
+        {
+          "id": "c",
+          "text": "Fosc = 20 MHz et DIV = 128"
+        },
+        {
+          "id": "d",
+          "text": "Fosc = 4 MHz et DIV = 8"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "c",
+          "b"
+        ]
+      },
+      "explanation": "Tc = 256 × DIV × 4 / Fosc : 4 MHz et DIV 8 donne 2 048 µs ; 8 MHz et DIV 32 donne 4 096 µs ; 20 MHz et DIV 128 donne 6 553,6 µs ; 4 MHz et DIV 32 donne 8 192 µs.",
+      "difficulty": 3
+    }
+  ]
+}

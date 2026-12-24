@@ -26,7 +26,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Dans un programme MikroC, qu'est-ce qui lance l'exécution de la fonction `void interrupt()` ?",
+      "prompt": "Dans un programme MikroC, qu'est-ce qui lance l'exécution de la fonction void interrupt() ?",
       "options": [
         {
           "id": "a",
@@ -34,15 +34,15 @@
         },
         {
           "id": "b",
-          "text": "Un appel `interrupt();` écrit dans la boucle de `main`"
+          "text": "Un appel interrupt(); écrit dans la boucle infinie de main"
         },
         {
           "id": "c",
-          "text": "Un appel `interrupt();` écrit avant la boucle de `main`"
+          "text": "Un appel interrupt(); écrit avant la boucle de main"
         },
         {
           "id": "d",
-          "text": "La fin de chaque tour de la boucle infinie de `main`"
+          "text": "La fin de chaque tour de la boucle infinie de main"
         }
       ],
       "correctOption": "a",
@@ -75,7 +75,7 @@
     },
     {
       "type": "multi",
-      "prompt": "RB4 à RB7 et RB0 sont des entrées et le programme a écrit `INTCON = 0x88;`. Quels évènements provoquent une interruption ?",
+      "prompt": "RB4 à RB7 et RB0 sont des entrées et le programme a écrit INTCON = 0x88;. Quels évènements provoquent une interruption ?",
       "options": [
         {
           "id": "a",
@@ -105,7 +105,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le programme écrit `TRISC = 0x07;`. Combien de broches du port C sont alors des entrées ?",
+      "prompt": "Le programme écrit TRISC = 0x07;. Combien de broches du port C sont alors des entrées ?",
       "answerKey": {
         "value": 3,
         "unit": "broches"
@@ -114,7 +114,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle ligne MikroPascal fait la même chose que `if (PORTB.B0 == 1) n = 0;` en MikroC ?",
+      "prompt": "Quelle ligne MikroPascal fait la même chose que if (PORTB.B0 == 1) n = 0; en MikroC ?",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "En MikroPascal, la comparaison s'écrit `=` et l'affectation `:=`. `==` est l'écriture MikroC de la comparaison, et `=` seul n'y affecte pas une valeur.",
+      "explanation": "En MikroPascal, la comparaison s'écrit = et l'affectation :=. == est l'écriture MikroC de la comparaison, et = seul n'y affecte pas une valeur : la bonne ligne est if (PORTB.0 = 1) then n := 0;.",
       "difficulty": 2
     }
   ]

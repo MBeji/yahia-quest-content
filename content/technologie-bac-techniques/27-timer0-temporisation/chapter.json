@@ -1,0 +1,14 @@
+{
+  "title": "Le Timer0 en temporisateur",
+  "description": "Système d'alarme : laisser à l'opérateur le temps de quitter le local, et faire clignoter un voyant. Le Timer0 du PIC 16F876A, compteur 8 bits (TMR0, débordement, indicateur T0IF), ses modes temporisateur et compteur (ce dernier seulement nommé), le registre OPTION_REG et le prédiviseur, la durée d'un cycle Tc = 256 × DIV × 4 / Fosc, la scrutation et l'effacement de T0IF, les temporisations longues par comptage des débordements (0,5 s, 30 s) et le choix du prédiviseur, avec un programme MikroC complet. Les cases vides du manuel n'ont pas de corrigé : le programme et les calculs sont re-résolus.",
+  "displayOrder": 27,
+  "domain": "Microcontrôleurs",
+  "manuel": {
+    "code": "228461P01",
+    "pages": "24-33"
+  },
+  "sources": [
+    "Manuel d'activités élève officiel CNP « Génie électrique », 4e année, Sciences techniques, code 228461 (228461P01), thème 1 « Microcontrôleurs », séquence 2 « Timers » (p.24-33) : activités 1 à 4 et résumé (Tc = 256 × DIV × 4 / Fosc, registre OPTION_REG, table du prédiviseur)",
+    "Règles standard du PIC 16F87XA au-delà du résumé : T0IF = bit 2 d'INTCON, mis à 1 même sans interruption autorisée ; type char sur 8 bits et unsigned int sur 16 bits en MikroC"
+  ]
+}

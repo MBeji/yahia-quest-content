@@ -6,7 +6,8 @@ Les chapitres précédents sur le microcontrôleur manipulaient des entrées « 
 
 ## 🔌 Deux sortes de signaux et un traducteur
 
-Un potentiomètre de réglage délivre une tension que l'on peut fixer à 3,4 V, à 3,41 V ou à n'importe quelle valeur entre 0 et 5 V. Un bouton, lui, ne donne que 0 ou 1. Comment un microcontrôleur, qui ne traite que des bits, peut-il lire la position de ce potentiomètre ?
+Un potentiomètre de réglage délivre une tension que l'on peut fixer à 3,4 V, à 3,41 V ou à n'importe quelle valeur entre 0 et 5 V. Un bouton, lui, ne donne que 0 ou 1.
+Comment un microcontrôleur, qui ne traite que des bits, peut-il lire la position de ce potentiomètre ?
 
 ::: definition Signal analogique, mot numérique, C.A.N
 Un **signal analogique** peut prendre toutes les valeurs d'un intervalle. Un **mot numérique** est un nombre entier écrit avec un nombre fixé de bits. Le **convertisseur analogique-numérique** (C.A.N, en anglais A.D.C) transforme une tension en mot numérique N. Celui du PIC 16F876A / 877A travaille sur **10 bits** : N va de 0 à 1023 pour une tension de 0 à 5 V.
@@ -41,7 +42,8 @@ Le C.A.N 10 bits change une tension de 0 à 5 V en un entier N de 0 à 1023.
 
 ## 🧮 De la tension au nombre, et retour
 
-Le curseur du potentiomètre est à 3,4 V. Quel nombre le programme va-t-il lire ? Et si le programme lit 695, quelle était la tension ?
+Le curseur du potentiomètre est à 3,4 V. Quel nombre le programme va-t-il lire ? 
+Et si le programme lit 695, quelle était la tension ?
 
 ::: definition Relation de conversion
 La tension 0 V donne 0, la tension 5 V donne 1023, et entre les deux N est **proportionnel** à V :
@@ -85,7 +87,8 @@ N = 1023 × V / 5 et V = 5 × N / 1023.
 
 ## 🗂️ Dix bits dans deux registres : ADRESH et ADRESL
 
-Le résultat 695 occupe 10 bits, or un registre du PIC n'en contient que 8. Où le programme va-t-il le trouver ?
+Le résultat 695 occupe 10 bits, or un registre du PIC n'en contient que 8.
+Où le programme va-t-il le trouver ?
 
 ::: definition Résultat, ADRESH, ADRESL et justification
 Le résultat est rangé dans deux registres de 8 bits : **ADRESH** (partie haute) et **ADRESL** (partie basse). Cela fait 16 cases pour 10 bits : le bit **ADFM** du registre ADCON1 choisit leur place.
@@ -124,7 +127,8 @@ ADFM = 1 : droite, N = 256 × ADRESH + ADRESL ; ADFM = 0 : gauche, les 8 bits fo
 
 ## ⚙️ Configurer l'entrée : ADCON1, les canaux et TRISA
 
-Les broches du port A peuvent être des entrées ou sorties ordinaires, ou des entrées de mesure. Comment dire au PIC que la broche du capteur est analogique ?
+Les broches du port A peuvent être des entrées ou sorties ordinaires, ou des entrées de mesure.
+Comment dire au PIC que la broche du capteur est analogique ?
 
 ::: definition Canal analogique et registre ADCON1
 Une entrée analogique du PIC s'appelle un **canal**, de **AN0 à AN7** sur le 16F877A : AN0 à AN3 sont les broches RA0 à RA3, AN4 est RA5, AN5 à AN7 sont RE0 à RE2 (le 16F876A, sans port E, a les cinq premiers). La broche RA4 n'a pas de canal.
@@ -171,7 +175,8 @@ ADCON1 = 0x80 : port A analogique, résultat à droite ; la broche de mesure est
 
 ## 💻 Programmer une conversion
 
-Le potentiomètre est branché sur RA2, et l'on veut voir les dix bits sur des LED reliées aux ports B et C. Dans quel ordre écrire les instructions ?
+Le potentiomètre est branché sur RA2, et l'on veut voir les dix bits sur des LED reliées aux ports B et C.
+Dans quel ordre écrire les instructions ?
 
 ::: methode Structure d'un programme de conversion
 1. Déclarer N en `unsigned int` (une variable sur 8 bits ne peut pas contenir 1023).
@@ -221,7 +226,8 @@ ADC_Init, puis ADCON1, puis dans la boucle : lire le canal avec ADC_Read ou ADC_
 
 ## 🌡️ Du nombre à la grandeur physique
 
-Un bouton tournant permet de régler une température de consigne entre 10 et 40 °C (valeurs d'illustration). Le programme lit N = 682 : quelle consigne doit-il comprendre ?
+Un bouton tournant permet de régler une température de consigne entre 10 et 40 °C (valeurs d'illustration). 
+Le programme lit N = 682 : quelle consigne doit-il comprendre ?
 
 ::: definition Relation affine
 Quand la grandeur G varie régulièrement avec N, on écrit
@@ -244,7 +250,7 @@ La hauteur de départ de la droite est b = 10 ; la montée totale de 30 °C rép
 
 :::
 
-En MikroC on écrit `Tc = (30.0 / 1023.0) * N + 10;` (MikroPascal : `Tc := (N * 30) / 1023 + 10;`).
+En MikroC on écrit `Tc = (30.0 / 1023.0) * N + 10;` (MikroPascal, avec N de type `word` et Tc réel : `Tc := (N * 30) / 1023 + 10;`).
 
 La même idée place le doigt sur un **écran tactile** de 240 × 320 pixels : deux tensions Vx et Vy sont converties sur AN0 et AN1, puis Px = Nx × 240/1023 et Py = Ny × 320/1023 (ici b = 0). Une icône est touchée si **les deux** coordonnées sont dans son rectangle :
 
@@ -271,7 +277,8 @@ G = a × N + b : b est la valeur à N = 0, a est la plage divisée par 1023.
 
 ## 🔥 Réguler avec deux seuils autour d'une consigne
 
-La consigne est Tc = 30 °C. Si la résistance chauffait dès 29,9 °C et s'arrêtait à 30,1 °C, elle s'enclencherait sans cesse. Comment éviter ce battement ?
+La consigne est Tc = 30 °C.
+Si la résistance chauffait dès 29,9 °C et s'arrêtait à 30,1 °C, elle s'enclencherait sans cesse. Comment éviter ce battement ?
 
 ::: definition Deux seuils autour de la consigne
 On choisit un **écart** e. La résistance est **mise sous tension** si Te < Tc − e, **mise hors tension** si Te > Tc + e. Entre les deux seuils, **son état ne change pas**. Te est la température mesurée.
@@ -314,7 +321,8 @@ Marche sous Tc − e, arrêt au-dessus de Tc + e, état conservé entre les deux
 
 ## 📟 Montrer le résultat : afficheur LCD et BCD
 
-Le programme connaît la température, 25 °C, mais l'utilisateur ne voit rien. Comment écrire ce nombre sur un afficheur LCD à 2 lignes de 16 caractères ?
+Le programme connaît la température, 25 °C, mais l'utilisateur ne voit rien.
+Comment écrire ce nombre sur un afficheur LCD à 2 lignes de 16 caractères ?
 
 ::: definition Les instructions d'affichage
 - `lcd_init();` initialise l'afficheur ; `lcd_cmd(_LCD_CLEAR);` l'efface ; `lcd_cmd(_LCD_CURSOR_OFF);` masque le curseur.

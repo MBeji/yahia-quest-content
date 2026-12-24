@@ -1,0 +1,143 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : retenues, signes et pannes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "53-65",
+    "items": [
+      "Activité 2 (cascade)",
+      "Activité 3 (complément à 2)",
+      "Activité 4 (7485 et programme)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux 74283 en cascade reçoivent A = 1100 1001 et B = 0101 1110, avec C0 = 0. Quelle valeur décimale lit-on sur les seules sorties S7 à S0 ?",
+      "answerKey": {
+        "value": 39
+      },
+      "explanation": "A vaut 201 et B vaut 94 : 201 + 94 = 295 = 256 + 39. La retenue C8 vaut 1 et les huit sorties S portent 39.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un additionneur de deux 74283 reçoit A = 0011 1001 et B = 0001 1000 et affiche 65 au lieu de 81, retenue finale comprise. Quel défaut explique ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'entrée C0 des poids faibles est reliée à Vcc"
+        },
+        {
+          "id": "b",
+          "text": "La C4 des poids faibles n'atteint pas le C0 des poids forts"
+        },
+        {
+          "id": "c",
+          "text": "Les mots A et B des poids forts sont échangés"
+        },
+        {
+          "id": "d",
+          "text": "La sortie C4 des poids forts n'est reliée à aucune des LED de sortie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les quartets faibles donnent 9 + 8 = 17 : la retenue vaut 16 et elle manque au résultat, 81 − 16 = 65. Une C0 à Vcc donnerait 82, l'échange de A et B ne change pas une somme, et la retenue finale est ici nulle.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur 8 bits, un montage à inverseurs calcule Nr = Nt − Np avec Nt = 52 et Np = 90. Quelle valeur lirait-on en lisant S7 à S0 comme un nombre binaire non signé ?",
+      "answerKey": {
+        "value": 218
+      },
+      "explanation": "52 − 90 = −38. En complément à 2 sur 8 bits, −38 s'écrit comme 256 − 38 = 218, soit 1101 1010 : le bit S7 à 1 signale le résultat négatif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les sorties S7 à S0 d'un soustracteur en complément à 2 sur 8 bits affichent 1110 0110. Quelle est la valeur signée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−26"
+        },
+        {
+          "id": "b",
+          "text": "−25"
+        },
+        {
+          "id": "c",
+          "text": "−102"
+        },
+        {
+          "id": "d",
+          "text": "+230"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S7 = 1 : le résultat est négatif. On inverse (0001 1001) et on ajoute 1 (0001 1010 = 26), donc −26. Sans le + 1 on trouve 25, lire un bit de signe suivi de la valeur donne 102, et 230 ignore le signe.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur le comparateur 7485 sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si A3 = 1 et B3 = 0, c'est QA>B qui passe à 1"
+        },
+        {
+          "id": "b",
+          "text": "À mots égaux, les sorties dépendent des entrées de cascade"
+        },
+        {
+          "id": "c",
+          "text": "À mots égaux, QA=B vaut 1 quel que soit le niveau de l'entrée A=B"
+        },
+        {
+          "id": "d",
+          "text": "En cascade, les sorties du circuit fort entrent dans le circuit faible"
+        },
+        {
+          "id": "e",
+          "text": "Comparer deux mots de 12 bits demande trois circuits"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Un bit de poids fort différent décide seul ; à égalité, les entrées de cascade tranchent ; 12 bits demandent 12 / 4 = 3 circuits. QA=B exige en plus l'entrée A=B à 1, et la cascade va du circuit faible vers le circuit fort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un programme MikroC compare Nr et Nm dans une boucle while (EV == 1) et allume H1 si Nr > Nm, H2 si égalité, H3 si Nr < Nm. Avec EV = 1, Nr = 40 et Nm = 55, puis EV passe à 0 et Nr devient 90. Quel est l'état des LED ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H1 est devenue la seule allumée"
+        },
+        {
+          "id": "b",
+          "text": "H2 est devenue la seule allumée"
+        },
+        {
+          "id": "c",
+          "text": "H3 est restée la seule allumée"
+        },
+        {
+          "id": "d",
+          "text": "Les trois LED se sont éteintes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec EV = 1, 40 < 55 allume H3 seule. Quand EV vaut 0, la boucle de comparaison n'est plus exécutée : aucune ligne ne modifie les LED, qui gardent leur état. La nouvelle valeur 90 n'est pas prise en compte.",
+      "difficulty": 3
+    }
+  ]
+}
