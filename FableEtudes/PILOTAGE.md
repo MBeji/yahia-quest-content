@@ -115,7 +115,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-6eme`) | ⚠️ partielle 100 % | 19/19 | ❌ à faire | compléter la fiche ; missions d'examen |
+| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | 16 sujets 2008-2026 transcrits · 33 missions en cours | missions d'examen (session 2025 introuvable) |
 | islamique (`education-islamique-6eme`) | ✅ validée R-7 | 20/20 | — pas d'épreuve au concours | — |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
@@ -236,7 +236,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 **A. Anciens examens à exploiter** (sujets officiels → transcription → missions)
 
-- **Concours de 6ᵉ** : arabe (`arabic-6eme`, après la fiche) ; éducation islamique (matière à écrire d'abord).
+- **Concours de 6ᵉ** : arabe (`arabic-6eme`, sujets transcrits, missions en cours) ; éducation islamique (matière à écrire d'abord).
 - **Baccalauréat, matière jamais exploitée** (sujets et corrigés officiels au Drive,
   `examens-nationaux/bac/`) : mathématiques des sections Sciences de
   l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
@@ -259,7 +259,6 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 place ne sont pas adossés au manuel page par page)
 
 - Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ, l'éveil et les mathématiques de 5ᵉ.
-- 6ᵉ : arabe (lue à 100 %, pas à la profondeur R-5), éducation islamique.
 - 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
@@ -308,13 +307,13 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 
 | Trace | Où |
 | --- | --- |
-| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 14 couples : 4 en 6ᵉ, 5 en 9ᵉ, 5 au Bac |
+| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 15 couples : 5 en 6ᵉ, 5 en 9ᵉ, 5 au Bac |
 | Transcriptions des sujets officiels | `content/programmes-officiels/examens-nationaux/<niveau>/<matière>/<session>.md` |
 | Fiches de programme et leur suivi (statut, R-7) | `content/programmes-officiels/programme/`, `suivi/<niveau>.json`, `manifest/<niveau>.json` |
 | Épreuves blanches | `content/mock-exams.json`, recomposé par `campagnes/epreuves-9eme/compose-mock-exams.py` |
 | 9ᵉ au patron (arabe, maths ; dont le rapport du recentrage maths 01-02) | `campagnes/9eme-au-patron/` |
 | Gisement 9ᵉ : lectures, lots, audits, suivis par matière | `36-gisement-examens-devoirs/en-cours/` (`ETAT-REPRISE.md`, `anglais/`, `arabe/`, `francais/`, `svt/`) |
-| 6ᵉ : anglais, éveil, français, maths | `campagnes/anglais-6eme/`, `eveil-6eme/`, `francais-6eme/`, `maths-6eme/` |
+| 6ᵉ : anglais, arabe, éveil, français, maths | `campagnes/anglais-6eme/`, `arabe-6eme/`, `eveil-6eme/`, `francais-6eme/`, `maths-6eme/` |
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |

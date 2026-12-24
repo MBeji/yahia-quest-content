@@ -76,3 +76,9 @@ Source officielle, lue pour ce pilote au régime T2′.
   URL, sessions et sections servies) à la première lecture, depuis un poste ou depuis le Drive.
   En attendant, les sujets du Bac ont été pris là où ils sont ré-hébergés (`devoir.tn`, fiche
   [`web-devoir-tn`](../web-devoir-tn/fiche.md) § 9) récoltés le 2026-11-13 et déposés au Drive le 2026-11-20.
+
+## 6. Concours de 6ᵉ, arabe (ajout du 2026-12-24)
+
+- Même schéma (`/<année>/arabe.pdf`) ; `6web` et `echoexam` injoignables ce jour-là. Sujets lus chez
+  des ré-hébergeurs après contrôle de l'en-tête imprimé ; 2025 reste à récupérer ici. Couple :
+  [`web-6eme-base-arabic`](../web-6eme-base-arabic/fiche.md).
