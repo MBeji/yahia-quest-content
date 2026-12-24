@@ -1,0 +1,109 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : À rebours, du pH à la solution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour doser une solution d'acide éthanoïque par la soude (pH_E ≈ 8,7), un élève choisit l'hélianthine (3,1 à 4,4) et arrête au changement de teinte. Quel est l'effet sur la concentration d'acide calculée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est nettement trop grande"
+        },
+        {
+          "id": "b",
+          "text": "Elle est nettement trop petite"
+        },
+        {
+          "id": "c",
+          "text": "Elle est juste, à une goutte près"
+        },
+        {
+          "id": "d",
+          "text": "Elle est juste si l'on dilue la prise"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'hélianthine vire entre pH 3,1 et 4,4, bien avant l'équivalence : le volume de soude lu est très inférieur à V_E. Comme C_A = C_B·V/V_A, la concentration calculée est trop petite. La dilution ne déplace pas la zone de virage.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose de l'ammoniac de concentration C_B par de l'acide chlorhydrique de même concentration ; on mesure pH_E = 5,35 à l'équivalence ; pKₐ(NH₄⁺/NH₃) = 9,25. Calculer C_B, exprimée en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 7.1,
+        "tolerance": 0.2,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "À l'équivalence, pH_E = ½ (pKₐ − log C_E), donc log C_E = 9,25 − 2 × 5,35 = −1,45 et C_E = 3,55·10⁻² mol·L⁻¹. Les volumes sont égaux à l'équivalence : C_E = C_B/2, donc C_B = 7,1·10⁻² mol·L⁻¹ ✓. Oublier la dilution par l'acide versé donne 3,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On verse V mL de soude à 0,10 mol·L⁻¹ dans 30,0 mL d'acide éthanoïque à 0,10 mol·L⁻¹ (pKₐ = 4,75) et l'on mesure pH = 5,05. Calculer V, arrondi au dixième (on prendra log 2 = 0,30).",
+      "answerKey": {
+        "value": 20.0,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "pH − pKₐ = 0,30 = log ([base]/[acide]), donc n(CH₃CO₂⁻) = 2 n(CH₃CO₂H). La réaction est totale : n(base) = 0,10 V mmol et n(acide) = 3,0 − 0,10 V mmol. D'où 0,10 V = 2 (3,0 − 0,10 V), soit V = 20 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute 180 mL d'eau distillée à 20,0 mL d'acide éthanoïque à 0,10 mol·L⁻¹ (pKₐ = 4,75), puis on dose le tout par de la soude à 0,10 mol·L⁻¹ à 25 °C. Calculer le pH à l'équivalence, arrondi au centième.",
+      "answerKey": {
+        "value": 8.35,
+        "tolerance": 0.02
+      },
+      "explanation": "L'eau ne change pas la quantité d'acide : V_E = 20,0 mL. Le volume à l'équivalence est 20,0 + 180 + 20,0 = 220 mL, donc C_E = 2,0·10⁻³/0,220 = 9,09·10⁻³ mol·L⁻¹ et log C_E = −2,04. Alors pH_E = ½ (14 + 4,75 − 2,04) = 8,35 ✓, contre 8,72 sans eau ajoutée.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Les quatre dosages sont faits à 25 °C, à volumes et concentrations égaux (0,10 mol·L⁻¹). Les ranger par pH à l'équivalence croissant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acide éthanoïque (pKₐ = 4,75) dosé par la soude"
+        },
+        {
+          "id": "b",
+          "text": "Ammoniac (pKₐ = 9,25) dosé par l'acide chlorhydrique"
+        },
+        {
+          "id": "c",
+          "text": "Acide méthanoïque (pKₐ = 3,8) dosé par la soude"
+        },
+        {
+          "id": "d",
+          "text": "Acide chlorhydrique dosé par la soude"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Ici C_E = 0,050 mol·L⁻¹. La base faible donne un sel acide : pH_E = ½ (9,25 + 1,30) = 5,28. Fort/fort donne 7. Les acides faibles donnent ½ (14 + pKₐ − 1,30) : 8,25 pour l'acide méthanoïque et 8,73 pour l'acide éthanoïque, le plus faible des deux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un lait est dit caillé si sa teneur en acide lactique (monoacide, M = 90 g·mol⁻¹) dépasse 5,0 g·L⁻¹. On dose 30,0 mL de lait par de la potasse à 4,0·10⁻² mol·L⁻¹. Calculer le volume équivalent au-delà duquel le lait est caillé, en mL, arrondi au dixième.",
+      "answerKey": {
+        "value": 41.7,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "La limite est C = 5,0/90 = 5,56·10⁻² mol·L⁻¹. À l'équivalence C·V = C_B·V_E, donc V_E = 5,56·10⁻² × 30,0/4,0·10⁻² = 41,7 mL ✓. Au-delà de ce volume, le lait est caillé.",
+      "difficulty": 3
+    }
+  ]
+}

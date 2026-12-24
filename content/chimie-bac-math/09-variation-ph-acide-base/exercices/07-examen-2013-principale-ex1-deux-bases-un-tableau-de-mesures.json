@@ -1,0 +1,172 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 1 ⭐⭐⭐ : deux bases identifiées par un tableau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Le tableau donne le pH à 25 °C au cours du dosage par l'acide chlorhydrique, V_A étant le volume d'acide versé (mL) : solution S₁ (base B₁) : 10,6 (V_A = 0), 9,2 (V_A = 10), 5,5 (20), 2,7 (40) ; solution S₂ (base B₂) : 12,0, 11,5, 7,0, 2,7. S₁ et S₂ ont la même concentration C_B ; on en dose 10 mL, et l'équivalence est à V_A = 20 mL dans les deux cas. Que montre la comparaison des pH avant tout ajout d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₂ est une base plus forte que B₁"
+        },
+        {
+          "id": "b",
+          "text": "B₁ est une base plus forte que B₂"
+        },
+        {
+          "id": "c",
+          "text": "B₁ et B₂ ont la même force, à concentrations égales"
+        },
+        {
+          "id": "d",
+          "text": "B₂ est plus concentrée que B₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À concentration égale, la solution la plus basique est celle de la base la plus forte : 12,0 pour S₂ contre 10,6 pour S₁. Les concentrations sont données égales, la différence de pH vient donc de la force des bases.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide chlorhydrique (acide fort) a un pH de 2,3 à 25 °C. Calculer sa concentration C_A, exprimée en 10⁻³ mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.1,
+        "unit": "10⁻³ mol·L⁻¹"
+      },
+      "explanation": "Pour un acide fort, [H₃O⁺] = C_A, donc C_A = 10⁻²·³ = 5,0·10⁻³ mol·L⁻¹, soit 5 en 10⁻³ ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 10 mL d'une solution d'une monobase par de l'acide chlorhydrique de pH 2,3 ; l'équivalence est à V_A = 20 mL. Calculer la concentration C_B de la base, exprimée en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.05,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "L'acide étant fort, C_A = 10^(−2,3) = 5,0·10⁻³ mol·L⁻¹. À l'équivalence C_B·V_B = C_A·V_AE, donc C_B = 5,0·10⁻³ × 20/10 = 1,0·10⁻² mol·L⁻¹, soit 1 en 10⁻² mol·L⁻¹ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le tableau donne le pH à 25 °C au cours du dosage par l'acide chlorhydrique, V_A étant le volume d'acide versé (mL) : solution S₁ (base B₁) : 10,6 (V_A = 0), 9,2 (V_A = 10), 5,5 (20), 2,7 (40) ; solution S₂ (base B₂) : 12,0, 11,5, 7,0, 2,7. S₁ et S₂ ont la même concentration C_B ; on en dose 10 mL, et l'équivalence est à V_A = 20 mL dans les deux cas. L'acide a un pH de 2,3. Quels résultats montrent que B₂ est une base forte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son pH initial vaut 14 + log C_B"
+        },
+        {
+          "id": "b",
+          "text": "Son pH à l'équivalence vaut 7"
+        },
+        {
+          "id": "c",
+          "text": "Son pH à l'équivalence est inférieur à celui de S₁"
+        },
+        {
+          "id": "d",
+          "text": "Son pH à V_A = 40 mL vaut 2,7"
+        },
+        {
+          "id": "e",
+          "text": "Son volume d'équivalence vaut 20 mL"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Deux méthodes : pH initial d'une base forte = 14 + log (10⁻²) = 12,0, ce que donne S₂, et pH_E = 7 à 25 °C, car le sel formé ne contient que des ions inertes. Le pH_E de S₂ (7,0) dépasse celui de S₁ (5,5). Le pH à 40 mL et le V_AE sont les mêmes pour les deux bases.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au cours du dosage d'une monobase faible B₁ par un acide fort, l'équivalence est à V_A = 20 mL et le pH vaut 9,2 à V_A = 10 mL. Laquelle de ces bases est B₁ ? Données : pyridine C₅H₅NH⁺/C₅H₅N : pKₐ = 5,4 ; NH₄⁺/NH₃ : pKₐ = 9,2 ; C₂H₅NH₃⁺/C₂H₅NH₂ : pKₐ = 10,8.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la pyridine C₅H₅N"
+        },
+        {
+          "id": "b",
+          "text": "l'ammoniac NH₃"
+        },
+        {
+          "id": "c",
+          "text": "l'éthylamine C₂H₅NH₂"
+        },
+        {
+          "id": "d",
+          "text": "aucune des trois bases proposées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V_A = 10 mL est la demi-équivalence : [B₁H⁺] = [B₁] et pH = pKₐ = 9,2. C'est le pKₐ du couple NH₄⁺/NH₃ : B₁ est l'ammoniac.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une monobase faible B est dosée par l'acide chlorhydrique (H₃O⁺ + Cl⁻). Quelle équation-bilan modélise la réaction du dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B + H₂O ⇄ BH⁺ + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "BH⁺ + H₂O ⇄ B + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "B + H₃O⁺ → BH⁺ + H₂O"
+        },
+        {
+          "id": "d",
+          "text": "B + Cl⁻ → BCl⁻"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La base dosée capte un proton de H₃O⁺ : B + H₃O⁺ → BH⁺ + H₂O, pratiquement totale, les ions Cl⁻ inertes étant omis. Les deux équilibres avec l'eau décrivent les solutions, non la réaction de dosage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À une solution d'une monobase faible, on ajoute la moitié du volume d'acide chlorhydrique nécessaire à l'équivalence. Comment nomme-t-on le mélange et quelle est sa propriété ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solution neutre : son pH reste égal à 7 quel que soit l'ajout modéré d'acide ou de base"
+        },
+        {
+          "id": "b",
+          "text": "Solution saturée : son pH ne change plus quel que soit le volume d'acide ajouté"
+        },
+        {
+          "id": "c",
+          "text": "Solution équivalente : son pH saute au moindre ajout d'acide ou de base"
+        },
+        {
+          "id": "d",
+          "text": "Solution tampon : son pH varie très peu par ajout modéré d'acide, de base ou d'eau"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le mélange contient autant de base que de son acide conjugué : c'est une solution tampon, de pH = pKₐ. Elle résiste aux ajouts modérés d'acide ou de base et aux dilutions modérées, mais sa capacité n'est pas illimitée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a versé 40 mL d'acide chlorhydrique de pH 2,3 dans 10 mL d'une solution d'une monobase, l'équivalence étant à 20 mL. Calculer le pH du mélange, arrondi au dixième, à 25 °C.",
+      "answerKey": {
+        "value": 2.7,
+        "tolerance": 0.05
+      },
+      "explanation": "L'excès d'acide est celui versé après l'équivalence : 20 mL, soit 10^(−2,3) × 20·10⁻³ = 1,0·10⁻⁴ mol, dans 50 mL : [H₃O⁺] = 2,0·10⁻³ mol·L⁻¹ et pH = 2,7 ✓. L'excès d'acide fort impose le pH, que la base dosée soit forte ou faible.",
+      "difficulty": 3
+    }
+  ]
+}

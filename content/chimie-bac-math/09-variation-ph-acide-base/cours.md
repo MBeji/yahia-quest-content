@@ -40,12 +40,12 @@ Cas : pour NH₃ + H₃O⁺ → NH₄⁺ + H₂O, pKₐ = 9,25 donne K = 10^(9,2
 Cas limite : une réaction dont K serait inférieure à 10⁴ ne consommerait pas tout le réactif limitant et ne conviendrait pas au dosage.
 :::
 
-::: verifie À toi : la réaction de dosage de l'ammoniac
-L'acide chlorhydrique dose l'ammoniac selon NH₃ + H₃O⁺ → NH₄⁺ + H₂O, avec pKₐ(NH₄⁺/NH₃) = 9,25. Quelle est la constante K, et la réaction est-elle utilisable pour un dosage ?
+::: verifie À toi : la réaction de dosage de l'acide méthanoïque
+On dose de l'acide méthanoïque HCO₂H (pKₐ = 3,8) par de la soude. Écris l'équation de dosage, calcule sa constante K et dis si la réaction convient.
 
 ---
 
-La réaction est l'inverse de l'acidité de NH₄⁺ : K = 1/Kₐ = 10^(pKₐ) = 10^(9,25) = 1,8·10⁹. Cette valeur dépasse 10⁴ : la réaction est pratiquement totale et utilisable.
+HCO₂H + OH⁻ → HCO₂⁻ + H₂O, de constante K = Kₐ/Kₑ = 10^(14 − 3,8) = 10^(10,2) = 1,6·10¹⁰. K dépasse 10⁴ : la réaction est pratiquement totale et convient au dosage.
 :::
 
 ::: retenir
@@ -112,12 +112,12 @@ Avant V_E, le réactif limitant est OH⁻ : il reste de l'acide et le pH reste b
 Cas : avec des concentrations dix fois plus petites, le volume V_E ne change pas pour un même rapport C_A/C_B ; le saut est plus petit, et pH_E reste égal à 7.
 :::
 
-::: verifie À toi : une concentration inconnue
-On dose 10,0 mL d'acide chlorhydrique de concentration inconnue par de la soude à 2,0·10⁻² mol·L⁻¹ ; l'équivalence est atteinte pour V_E = 15,0 mL. Quelle est la concentration C_A ?
+::: verifie À toi : doser une potasse
+On dose 25,0 mL d'une solution d'hydroxyde de potassium (base forte) par de l'acide nitrique à 5,0·10⁻² mol·L⁻¹ ; l'équivalence est atteinte pour V_E = 16,0 mL. Quelle est la concentration C_B, et quel est le pH à l'équivalence à 25 °C ?
 
 ---
 
-À l'équivalence C_A·V_A = C_B·V_E, donc C_A = C_B·V_E/V_A = 2,0·10⁻² × 15,0/10,0 = 3,0·10⁻² mol·L⁻¹. Le volume V_E est celui lu à l'équivalence, et non un volume versé quelconque.
+À l'équivalence C_A·V_E = C_B·V_B, donc C_B = 5,0·10⁻² × 16,0/25,0 = 3,2·10⁻² mol·L⁻¹. Un acide fort et une base forte ne laissent que des ions inertes : pH_E = 7.
 :::
 
 ::: retenir
@@ -188,12 +188,12 @@ Les tangentes en A et B sont parallèles, le segment [MN] est coupé en son mili
 Cas : sur une courbe dont le pH décroît, la dérivée est négative et V_E se lit à son minimum.
 :::
 
-::: verifie À toi : lire V_E sur la dérivée
-Pour un dosage de 20,0 mL d'acide chlorhydrique par de la soude à 0,10 mol·L⁻¹, la courbe dérivée dpH/dV présente un maximum à 18,4 mL. Quelle est la concentration de l'acide ?
+::: verifie À toi : lire V_E sur une dérivée négative
+On dose 10,0 mL d'ammoniac par de l'acide chlorhydrique à 0,20 mol·L⁻¹ ; la courbe dérivée dpH/dV présente un minimum à 13,0 mL. Pourquoi un minimum, et quelle est la concentration de l'ammoniac ?
 
 ---
 
-Le maximum de la dérivée donne V_E = 18,4 mL. À l'équivalence, C_A·V_A = C_B·V_E, donc C_A = 0,10 × 18,4/20,0 = 9,2·10⁻² mol·L⁻¹.
+Le pH décroît : la pente est négative et la plus forte en valeur absolue au saut, d'où un minimum. V_E = 13,0 mL, donc C_B = C_A·V_E/V_B = 0,20 × 13,0/10,0 = 0,26 mol·L⁻¹.
 :::
 
 ::: retenir
@@ -256,12 +256,12 @@ Le point S (12,5 mL ; 4,75) donne le pKₐ du couple, le point E (25,0 mL ; 8,55
 Cas : à même C_E, un acide de pKₐ plus grand (plus faible) donne un pH_E plus élevé.
 :::
 
-::: verifie À toi : la demi-équivalence de l'acide nitreux
-On dose 25,0 mL d'acide nitreux HNO₂ (pKₐ = 3,3) à 4,0·10⁻² mol·L⁻¹ par de la soude à 5,0·10⁻² mol·L⁻¹. Quel est le pH du mélange après versement de 10,0 mL de soude ?
+::: verifie À toi : la demi-équivalence de l'acide propanoïque
+On dose 10,0 mL d'acide propanoïque (pKₐ = 4,9) à 8,0·10⁻² mol·L⁻¹ par de la soude à 5,0·10⁻² mol·L⁻¹. Quel est le pH du mélange après versement de 8,0 mL de soude ?
 
 ---
 
-V_E = C_A·V_A/C_B = 4,0·10⁻² × 25,0/5,0·10⁻² = 20,0 mL. Le volume versé, 10,0 mL, est V_E/2 : on est à la demi-équivalence, [acide] = [base] et pH = pKₐ = 3,3.
+V_E = C_A·V_A/C_B = 8,0·10⁻² × 10,0/5,0·10⁻² = 16,0 mL. Le volume versé, 8,0 mL, est V_E/2 : [acide] = [base] et pH = pKₐ = 4,9.
 :::
 
 ::: retenir
@@ -327,12 +327,12 @@ Le point S (10,0 mL ; 9,25) donne le pKₐ du couple NH₄⁺/NH₃, le point E 
 Cas : la courbe décroît, donc la dérivée dpH/dV est négative.
 :::
 
-::: verifie À toi : la triméthylamine
-On dose 20,0 mL de triméthylamine (CH₃)₃N à 0,10 mol·L⁻¹ par de l'acide chlorhydrique à 0,10 mol·L⁻¹ ; pKₐ((CH₃)₃NH⁺/(CH₃)₃N) = 9,8. Quel est le pH après versement de 10,0 mL d'acide, et la solution à l'équivalence est-elle acide ou basique ?
+::: verifie À toi : l'éthylamine
+On dose 15,0 mL d'éthylamine C₂H₅NH₂ à 8,0·10⁻² mol·L⁻¹ par de l'acide chlorhydrique à 0,10 mol·L⁻¹ ; pKₐ(C₂H₅NH₃⁺/C₂H₅NH₂) = 10,8. Quel est le pH après versement de 6,0 mL d'acide, et quel est le caractère de la solution à l'équivalence ?
 
 ---
 
-V_E = 0,10 × 20,0/0,10 = 20,0 mL : 10,0 mL est V_E/2, donc pH = pKₐ = 9,8. À l'équivalence, la solution contient l'acide faible (CH₃)₃NH⁺ et l'ion inerte Cl⁻ : elle est acide, pH_E < 7.
+V_E = 8,0·10⁻² × 15,0/0,10 = 12,0 mL : 6,0 mL est V_E/2, donc pH = pKₐ = 10,8. À l'équivalence, la solution contient l'acide faible C₂H₅NH₃⁺ et l'ion inerte Cl⁻ : elle est acide.
 :::
 
 ::: retenir
@@ -369,12 +369,12 @@ On dilue le vinaigre 50 fois ; 20,0 mL de la solution diluée sont dosés par de
 Cas : pour un acide faible dosé par une base forte, la dilution du bécher fait monter le pH initial et baisser pH_E.
 :::
 
-::: verifie À toi : un détartrant dilué
-Un détartrant à l'acide chlorhydrique est dilué 10 fois. On dose 10,0 mL de la solution diluée par de la soude à 0,10 mol·L⁻¹ : V_E = 12,5 mL. Quelle est la concentration du détartrant d'origine ?
+::: verifie À toi : un vinaigre dilué 20 fois
+Un vinaigre est dilué 20 fois. On dose 10,0 mL de la solution diluée par de la soude à 0,10 mol·L⁻¹ : V_E = 6,5 mL. Quels sont la concentration massique et le degré du vinaigre d'origine (M = 60 g·mol⁻¹) ?
 
 ---
 
-C_dil = C_B·V_E/V_A = 0,10 × 12,5/10,0 = 0,125 mol·L⁻¹ ; le détartrant d'origine, 10 fois plus concentré, a pour concentration C₀ = 10 × 0,125 = 1,25 mol·L⁻¹.
+C_dil = 0,10 × 6,5/10,0 = 6,5·10⁻² mol·L⁻¹ ; C₀ = 20 × 6,5·10⁻² = 1,3 mol·L⁻¹ ; C_m = 1,3 × 60 = 78 g·L⁻¹, soit 7,8 g dans 100 mL : 7,8°.
 :::
 
 ::: retenir
@@ -426,12 +426,12 @@ Chaque droite verticale ne traverse qu'une zone de virage : le rouge de méthyle
 Cas : pour pH_E = 7, le bleu de bromothymol (6,0 à 7,6) convient.
 :::
 
-::: verifie À toi : l'indicateur du dosage de l'ammoniac
-Pour le dosage de l'ammoniac par l'acide chlorhydrique (pH_E = 5,45), quel indicateur du tableau convient parmi l'hélianthine, le rouge de méthyle, le bleu de bromothymol et la phénolphtaléine ?
+::: verifie À toi : l'indicateur du dosage de l'acide nitreux
+Le dosage de l'acide nitreux HNO₂ par la soude donne ici pH_E = 8,0. Quel indicateur du tableau convient parmi le rouge de méthyle, le bleu de bromothymol, le rouge de crésol et la phénolphtaléine ?
 
 ---
 
-Il faut une zone de virage qui contient 5,45. L'hélianthine (3,1 à 4,4) vire trop tôt, le bleu de bromothymol (6,0 à 7,6) et la phénolphtaléine (8,2 à 10,0) sont au-dessus de 5,45 ; le rouge de méthyle (4,8 à 6,0) contient 5,45 : il est convenable.
+Il faut une zone de virage qui contient 8,0. Le rouge de méthyle (4,8 à 6,0) et le bleu de bromothymol (6,0 à 7,6) virent plus bas, la phénolphtaléine (8,2 à 10,0) plus haut ; le rouge de crésol (7,0 à 8,8) contient 8,0 : il est convenable.
 :::
 
 ::: retenir
@@ -471,12 +471,12 @@ On mélange 40,0 mL d'acide éthanoïque à 0,10 mol·L⁻¹ et 60,0 mL d'éthan
 Cas : le mélange de 20,0 mL d'ammoniac et de 10,0 mL d'acide chlorhydrique de même concentration est à la demi-équivalence : pH = pKₐ(NH₄⁺/NH₃).
 :::
 
-::: verifie À toi : un tampon à l'ammoniac
-On mélange 20,0 mL d'ammoniac à 0,10 mol·L⁻¹ et 10,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ (pKₐ(NH₄⁺/NH₃) = 9,25). Ce mélange est-il un tampon, et quel est son pH ?
+::: verifie À toi : un tampon méthanoïque
+On mélange 50,0 mL d'acide méthanoïque à 0,20 mol·L⁻¹ et 50,0 mL de méthanoate de sodium à 0,10 mol·L⁻¹ (pKₐ = 3,8). Quel est le pH de ce tampon ?
 
 ---
 
-HCl consomme 1,0·10⁻³ mol de NH₃ sur 2,0·10⁻³ mol : il reste 1,0·10⁻³ mol de NH₃ et il se forme 1,0·10⁻³ mol de NH₄⁺. Les deux formes sont en quantités égales : c'est un tampon, à la demi-équivalence, et pH = pKₐ = 9,25.
+n(acide) = 1,0·10⁻² mol et n(base) = 5,0·10⁻³ mol, dans le même volume : [base]/[acide] = 0,50 et pH = 3,8 + log 0,50 = 3,8 − 0,30 = 3,5. La forme acide domine : le pH est sous le pKₐ.
 :::
 
 ::: retenir

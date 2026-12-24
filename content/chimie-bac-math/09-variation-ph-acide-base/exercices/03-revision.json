@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision (type examen) : relire un dosage sans se tromper",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque outil d'un dosage à ce qu'il permet de repérer.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Méthode des tangentes parallèles"
+        },
+        {
+          "id": "l2",
+          "text": "Courbe dérivée dpH/dV"
+        },
+        {
+          "id": "l3",
+          "text": "Point à la demi-équivalence d'un acide faible"
+        },
+        {
+          "id": "l4",
+          "text": "Virage d'un indicateur convenable"
+        },
+        {
+          "id": "r1",
+          "text": "les coordonnées du point d'équivalence, par construction graphique"
+        },
+        {
+          "id": "r2",
+          "text": "le volume équivalent, à l'abscisse d'un extremum"
+        },
+        {
+          "id": "r3",
+          "text": "la valeur du pKₐ du couple dosé"
+        },
+        {
+          "id": "r4",
+          "text": "la fin du dosage, à l'œil et sans pH-mètre"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La construction des tangentes parallèles donne le point d'équivalence sur la courbe. La dérivée présente un extremum à V_E. À la demi-équivalence, [acide] = [base] et pH = pKₐ. Un indicateur convenable change de teinte à l'équivalence.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un déboucheur à base de soude est dilué 50 fois ; 20,0 mL de la solution diluée sont dosés par de l'acide chlorhydrique à 0,10 mol·L⁻¹ : V_E = 18,0 mL. Calculer la concentration massique en soude du déboucheur d'origine, en g·L⁻¹, arrondie à l'unité ; M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 180,
+        "tolerance": 1,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "C_dil = 0,10 × 18,0/20,0 = 9,0·10⁻² mol·L⁻¹, donc C₀ = 50 × 9,0·10⁻² = 4,5 mol·L⁻¹ et C_m = 4,5 × 40 = 180 g·L⁻¹ ✓. Oublier la dilution donnerait 3,6 g·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute 5,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ à 25,0 mL d'ammoniac à 0,10 mol·L⁻¹ ; pKₐ(NH₄⁺/NH₃) = 9,25. Calculer le pH du mélange, arrondi au centième.",
+      "answerKey": {
+        "value": 9.85,
+        "tolerance": 0.02
+      },
+      "explanation": "L'acide, limitant, forme 0,50 mmol de NH₄⁺ et il reste 2,5 − 0,50 = 2,0 mmol de NH₃. Alors pH = pKₐ + log (2,0/0,50) = 9,25 + 0,60 = 9,85 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Par quels procédés obtient-on une solution tampon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mélanger un acide faible et sa base conjuguée en quantités voisines"
+        },
+        {
+          "id": "b",
+          "text": "Mélanger un acide fort et une base forte en quantités égales"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter de la soude à un acide faible jusque vers la demi-équivalence"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter un acide fort à une base faible jusque vers la demi-équivalence"
+        },
+        {
+          "id": "e",
+          "text": "Mélanger un acide fort et le sel qu'il forme avec une base forte"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les trois procédés qui conviennent mènent au même mélange : un acide faible et sa base conjuguée en quantités du même ordre. Un acide fort et une base forte ne laissent que des ions inertes, qui ne résistent à aucun ajout, et un acide fort n'a pas de base conjuguée active.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la courbe de dosage d'une base faible par un acide fort, comment est la courbe au voisinage de la demi-équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa pente est forte : la tangente est presque verticale"
+        },
+        {
+          "id": "b",
+          "text": "Sa pente change de signe : le pH y repart alors à la hausse"
+        },
+        {
+          "id": "c",
+          "text": "Sa pente est faible : la tangente est presque horizontale"
+        },
+        {
+          "id": "d",
+          "text": "Sa pente est nulle : le pH y reste parfaitement constant"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La demi-équivalence est un point d'inflexion où la pente est minimale en valeur absolue : le mélange NH₄⁺/NH₃, par exemple, y est un tampon. Le pH continue pourtant de baisser un peu à chaque ajout : la pente n'est pas nulle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un dosage d'acide faible par la soude a son équivalence pour V_E = 16 mL. Avant le dosage, on ajoute 50 mL d'eau distillée dans le bécher. Que deviennent V_E et le pH à la demi-équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V_E augmente et le pH reste égal au pKₐ",
+          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "V_E reste 16 mL et le pH reste égal au pKₐ"
+        },
+        {
+          "id": "c",
+          "text": "V_E reste 16 mL et le pH devient supérieur au pKₐ"
+        },
+        {
+          "id": "d",
+          "text": "V_E augmente et le pH devient supérieur au pKₐ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'eau n'apporte ni ne retire d'acide : la même quantité de soude est nécessaire, V_E reste 16 mL. À la demi-équivalence, [acide] = [base] quel que soit le volume, donc pH = pKₐ.",
+      "difficulty": 2
+    }
+  ]
+}
