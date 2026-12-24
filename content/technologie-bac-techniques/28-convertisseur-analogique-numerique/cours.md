@@ -355,7 +355,7 @@ lcd_out(1, 3, txt);
 
 :::
 
-Certains sujets affichent sur deux afficheurs 7 segments à décodeurs BCD. En MikroPascal, `Dec2Bcd(45)` rend `$45` : les dizaines dans les 4 bits hauts, les unités dans les 4 bits bas, ce qui revient à calculer dizaines × 16 + unités. La partie entière d'un réel s'obtient avec `byte(temperature)`.
+Certains sujets affichent sur deux afficheurs 7 segments à décodeurs BCD. En MikroPascal, `Dec2Bcd(45)` rend `$45` : les dizaines dans les 4 bits hauts, les unités dans les 4 bits bas, ce qui revient à calculer dizaines × 16 + unités. La partie entière d'un réel s'obtient avec `byte(temperature)`. Pour un nombre à deux chiffres, `x div 10` donne les dizaines et `x mod 10` les unités : pour 45, ce sont 4 et 5.
 
 ::: piege Confondre ligne et colonne
 `lcd_out(1, 2, txt)` écrit en **ligne 1, colonne 2**, et non en ligne 2 : le premier nombre est toujours la ligne.

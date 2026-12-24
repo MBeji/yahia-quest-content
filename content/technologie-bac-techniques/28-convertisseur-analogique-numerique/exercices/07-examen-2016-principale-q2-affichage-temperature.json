@@ -1,0 +1,148 @@
+{
+  "title": "🏛️ Bac 2016 principale · Baignoire à position réglable ⭐⭐ : conversion et affichage de température",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Quelle est la nature du signal appliqué à l'entrée RA0/AN0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un signal analogique"
+        },
+        {
+          "id": "b",
+          "text": "Un mot numérique de 10 bits"
+        },
+        {
+          "id": "c",
+          "text": "Un signal tout ou rien"
+        },
+        {
+          "id": "d",
+          "text": "Un code BCD de 4 bits"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tension du capteur varie de façon continue avec la température : c'est un signal analogique. Le mot de 10 bits n'existe qu'après la conversion.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Le programme contient la ligne adc_init(); . Quel commentaire la décrit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lecture du canal AN0"
+        },
+        {
+          "id": "b",
+          "text": "Initialisation du module C.A.N"
+        },
+        {
+          "id": "c",
+          "text": "Mise à zéro de la température"
+        },
+        {
+          "id": "d",
+          "text": "Configuration du port C en sortie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "adc_init() prépare le convertisseur ; la lecture est faite ensuite par adc_read, et le sens du port C par trisc.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Tout le port C doit être configuré en sortie. Quelle instruction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trisc := $FF;"
+        },
+        {
+          "id": "b",
+          "text": "trisc := $0F;"
+        },
+        {
+          "id": "c",
+          "text": "trisc := $00;"
+        },
+        {
+          "id": "d",
+          "text": "trisc := $F0;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un bit de TRISC à 0 met la broche en sortie : les huit broches en sortie donnent $00. $0F n'en laisserait que quatre en sortie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. La ligne adcon1 := $8E; ne garde que RA0 en analogique, résultat justifié à droite. Le mot N lu sur 10 bits vérifie Température = N × 500/1023, et Tension := adc_read(0); . Quelle instruction calcule la température ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Temperature := (Tension*1023)/500;"
+        },
+        {
+          "id": "b",
+          "text": "Temperature := (Tension*5)/1023;"
+        },
+        {
+          "id": "c",
+          "text": "Temperature := (Tension*500)/1024;"
+        },
+        {
+          "id": "d",
+          "text": "Temperature := (Tension*500)/1023;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La loi donnée s'écrit directement avec Tension à la place de N : (Tension*500)/1023. Le rapport inversé n'a pas de sens, et (Tension*5)/1023 donne la tension en volts, pas la température.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Après temp_con := byte(temperature); et temp_aff := Dec2Bcd(temp_con); , quel commentaire convient à la ligne portc := temp_aff; ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire la température sur le port C"
+        },
+        {
+          "id": "b",
+          "text": "Envoyer les chiffres BCD aux décodeurs"
+        },
+        {
+          "id": "c",
+          "text": "Lancer une nouvelle conversion du capteur"
+        },
+        {
+          "id": "d",
+          "text": "Envoyer le mot N de dix bits aux décodeurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "temp_aff contient la partie entière de la température codée en BCD, un chiffre par groupe de 4 bits : l'écrire sur le port C l'envoie aux deux décodeurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. La température vaut Temperature := (Tension*500)/1023; puis temp_con := byte(temperature); garde la partie entière. Le convertisseur donne Tension = 77. Que vaut temp_con ?",
+      "answerKey": {
+        "value": 37
+      },
+      "explanation": "77 × 500 / 1023 ≈ 37,63 ; la partie entière donne temp_con = 37. Arrondir à 38 ne correspond pas à la partie entière.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. La température entière vaut 37 °C. Le programme exécute temp_aff := Dec2Bcd(temp_con); puis portc := temp_aff; . Quelle valeur décimale le port C reçoit-il ?",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "Dec2Bcd(37) rend $37 : 0011 dans les 4 bits hauts et 0111 dans les 4 bits bas. En décimal, 3 × 16 + 7 = 55, et non 37.",
+      "difficulty": 3
+    }
+  ]
+}

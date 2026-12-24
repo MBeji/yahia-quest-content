@@ -1,0 +1,138 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : butées, minuteries et cascades",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 200,
+  "rewardCoins": 50,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "83-103",
+    "items": [
+      "Applications des activités 2 à 7"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un 74193 compte les appuis sur un bouton S1 relié à UP à travers une porte (DOWN à 1). Le comptage doit s'arrêter à 12 : ensuite S1 n'a plus d'effet. Quelle équation donner à UP ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "UP = S1·/(QD·QC)"
+        },
+        {
+          "id": "b",
+          "text": "UP = S1·/(QD + QC)"
+        },
+        {
+          "id": "c",
+          "text": "UP = S1·(QD·QC)"
+        },
+        {
+          "id": "d",
+          "text": "UP = S1 + (QD·QC)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "12 = 1100 est la première valeur avec QD = QC = 1 : /(QD·QC) vaut alors 0 et ferme l'horloge. Avec QD + QC, le blocage arriverait à 4 ; sans négation, rien ne passerait avant 12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux 74190 en cascade forment un décompteur BCD chargé à 45. L'horloge a une période de 30 s. Au bout de combien de minutes l'affichage atteint-il 00 ? Réponse avec une décimale.",
+      "answerKey": {
+        "value": 22.5
+      },
+      "explanation": "Il faut 45 fronts pour passer de 45 à 00, soit 45 × 30 s = 1350 s = 22,5 min.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une minuterie charge son décompteur par /LOAD = /(Init·X), avec X = /Ma + Z. Ma = 1 pendant la marche, Z = 1 quand le compte vaut 00. On appuie sur Init (Init = 1) alors que Ma = 1 et que le compte vaut 23. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = 1 et /LOAD = 0 : le compte est rechargé"
+        },
+        {
+          "id": "b",
+          "text": "X = 0 et /LOAD = 0 : le compte est rechargé"
+        },
+        {
+          "id": "c",
+          "text": "X = 1 et /LOAD = 1 : le décompte continue"
+        },
+        {
+          "id": "d",
+          "text": "X = 0 et /LOAD = 1 : le décompte continue"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ma = 1 donne /Ma = 0, et à 23 Z = 0 : X = 0. Alors Init·X = 0 et /LOAD = 1, inactive : l'appui sur Init est sans effet pendant la marche.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Classe ces quatre montages (comptage à partir de 0) du plus **petit** modulo au plus grand. MR est asynchrone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux 4510 : MR = Q0D·Q2U"
+        },
+        {
+          "id": "b",
+          "text": "Un 4516 : MR = Q3·Q2"
+        },
+        {
+          "id": "c",
+          "text": "Deux 4516 : MR = Q4·Q2"
+        },
+        {
+          "id": "d",
+          "text": "Un 74163 : /CLR = /(Q3·Q2·Q1)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "Un 4516 avec Q3·Q2 donne 12. Deux 4510 avec Q0D·Q2U détectent 14, soit modulo 14. Le 74163, à remise synchrone, garde l'état 14 : modulo 15. Deux 4516 avec Q4·Q2 donnent 16 + 4 = 20.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La même porte NON-ET, d'entrées Q2 et Q1, attaque la commande de chargement (active à 0) d'un 74160 puis d'un 74192 ; les entrées de données valent 0010 et les compteurs comptent. Quels sont les modulos en régime établi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "74160 : 4 et 74192 : 4"
+        },
+        {
+          "id": "b",
+          "text": "74160 : 4 et 74192 : 5"
+        },
+        {
+          "id": "c",
+          "text": "74160 : 5 et 74192 : 4"
+        },
+        {
+          "id": "d",
+          "text": "74160 : 5 et 74192 : 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La porte détecte 6 = 0110. Sur le 74160, le chargement est synchrone : 6 est un état réel et le cycle 2 à 6 compte 5 états. Sur le 74192, il est asynchrone : 6 est fugitif et le cycle 2 à 5 en compte 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des 4516 en cascade sont recyclés en modulo 360. Partant de 0, ils reçoivent 1000 impulsions. Quelle est la valeur décimale finalement affichée par le mot binaire du compteur ?",
+      "answerKey": {
+        "value": 280
+      },
+      "explanation": "1000 = 2 × 360 + 280 : après deux cycles complets il reste 280 impulsions, et le mot binaire vaut 280.",
+      "difficulty": 3
+    }
+  ]
+}

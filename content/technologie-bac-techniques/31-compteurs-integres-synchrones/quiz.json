@@ -1,0 +1,164 @@
+{
+  "title": "Test de compréhension ⭐ : compter avec un circuit intégré",
+  "questions": [
+    {
+      "prompt": "Un compteur parcourt les états 0, 1, 2, …, 8 puis revient à 0. Quel est son modulo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les états vont de 0 à 8, soit 9 états différents : le modulo est 9. La valeur 8 est le dernier état, 16 serait le cycle complet sur 4 bits.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un afficheur à deux chiffres, piloté en BCD, montre 47. Quels sont les deux quartets (dizaines puis unités) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0100 0111"
+        },
+        {
+          "id": "b",
+          "text": "0010 1111"
+        },
+        {
+          "id": "c",
+          "text": "0111 0100"
+        },
+        {
+          "id": "d",
+          "text": "0100 1111"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En BCD chaque chiffre a son quartet : 4 = 0100 et 7 = 0111. L'écriture 0010 1111 est le nombre 47 en binaire, pas en BCD ; 0111 0100 code 74.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La remise à zéro d'un compteur est dite asynchrone. Quand agit-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au front actif de l'horloge qui suit"
+        },
+        {
+          "id": "b",
+          "text": "À la fin du cycle de comptage"
+        },
+        {
+          "id": "c",
+          "text": "Au front descendant de la validation"
+        },
+        {
+          "id": "d",
+          "text": "Dès que son niveau actif est présent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une commande asynchrone n'attend pas l'horloge : son niveau actif suffit. L'attente du front suivant définit au contraire une commande synchrone.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 74163 est à l'état 5. Entre deux fronts d'horloge, son entrée /CLR passe à 0 et y reste. Que font ses sorties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles passent à 0 immédiatement"
+        },
+        {
+          "id": "b",
+          "text": "Elles passent à 6 au front montant suivant"
+        },
+        {
+          "id": "c",
+          "text": "Elles restent à 5 jusqu'au front suivant"
+        },
+        {
+          "id": "d",
+          "text": "Elles restent à 5 tant que /CLR vaut 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La remise à zéro du 74163 est synchrone : /CLR n'est lue qu'au front montant, où les sorties passent à 0. Le passage immédiat serait celui d'un circuit asynchrone.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces circuits, lesquels sont des compteurs **binaires** (cycle complet 0 à 15) ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4510"
+        },
+        {
+          "id": "b",
+          "text": "4516"
+        },
+        {
+          "id": "c",
+          "text": "74192"
+        },
+        {
+          "id": "d",
+          "text": "74193"
+        },
+        {
+          "id": "e",
+          "text": "74160"
+        },
+        {
+          "id": "f",
+          "text": "74163"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "f"
+        ]
+      },
+      "explanation": "Les 4516, 74193 et 74163 comptent de 0 à 15. Les 4510, 74192 et 74160 sont des compteurs BCD, de 0 à 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cascade synchrone de deux compteurs, à quoi sert la sortie de retenue du premier étage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle fournit l'horloge du second étage"
+        },
+        {
+          "id": "b",
+          "text": "Elle valide le comptage du second étage"
+        },
+        {
+          "id": "c",
+          "text": "Elle remet à zéro le second étage"
+        },
+        {
+          "id": "d",
+          "text": "Elle charge une valeur dans le second étage"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En cascade synchrone les deux étages reçoivent la même horloge, et la retenue autorise le second à compter au bon moment. La retenue utilisée comme horloge caractérise la cascade asynchrone.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "title": "🔁 Révision ⭐⭐ : tables, commandes et afficheurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 80,
+  "rewardCoins": 20,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "83-103",
+    "items": [
+      "Activités 1 à 7 et résumé"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Table du 74190 (compteur/décompteur BCD) : /CTEN = 1 bloque ; /LOAD = 0 charge ; sinon, au front montant de CLK, D/U = 0 compte et D/U = 1 décompte. Quel réglage fait décompter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/CTEN = 0, /LOAD = 1, D/U = 1"
+        },
+        {
+          "id": "b",
+          "text": "/CTEN = 1, /LOAD = 1, D/U = 1"
+        },
+        {
+          "id": "c",
+          "text": "/CTEN = 0, /LOAD = 0, D/U = 1"
+        },
+        {
+          "id": "d",
+          "text": "/CTEN = 0, /LOAD = 1, D/U = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut valider (/CTEN = 0), ne pas charger (/LOAD = 1) et choisir D/U = 1. Avec /CTEN = 1 le circuit est bloqué, avec /LOAD = 0 il charge, avec D/U = 0 il compte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Table du 4029 : B/D (broche 9) = 1 binaire, 0 décade ; U/D (broche 10) = 1 comptage, 0 décomptage. Comment obtenir un **décompteur BCD** ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Broche 9 à VDD et broche 10 à VDD"
+        },
+        {
+          "id": "b",
+          "text": "Broche 9 à VDD et broche 10 à VSS"
+        },
+        {
+          "id": "c",
+          "text": "Broche 9 à VSS et broche 10 à VDD"
+        },
+        {
+          "id": "d",
+          "text": "Broche 9 à VSS et broche 10 à VSS"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le mode décade demande B/D = 0 et le décomptage U/D = 0 : les deux broches vont à VSS. Une broche 9 à VDD donnerait du binaire, une broche 10 à VDD un comptage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un 4516 recyclé en modulo 4 pilote trois voyants : N0 = /Q1·/Q0, N1 = /Q1·Q0, N2 = Q1·/Q0. Parti de 0, il reçoit 518 impulsions. Quel voyant est allumé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N0"
+        },
+        {
+          "id": "b",
+          "text": "N1"
+        },
+        {
+          "id": "c",
+          "text": "N2"
+        },
+        {
+          "id": "d",
+          "text": "Aucun"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "518 = 4 × 129 + 2 : l'état est 2, donc Q1 = 1 et Q0 = 0, ce qui met N2 à 1. L'état 3 n'allumerait aucun voyant.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles commandes agissent **sans attendre** le front d'horloge ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "MR du 4510"
+        },
+        {
+          "id": "b",
+          "text": "/CLR du 74163"
+        },
+        {
+          "id": "c",
+          "text": "/CLR du 74160"
+        },
+        {
+          "id": "d",
+          "text": "/LOAD du 74160"
+        },
+        {
+          "id": "e",
+          "text": "/PL du 74193"
+        },
+        {
+          "id": "f",
+          "text": "/LOAD du 74163"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "MR du 4510, /CLR du 74160 et /PL du 74193 sont asynchrones. La /CLR et la /LOAD du 74163 et la /LOAD du 74160 attendent le front montant.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Des compteurs binaires 4516 sont en cascade, sorties numérotées à partir de Q0. Associe chaque équation de MR (asynchrone) au modulo obtenu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "MR = Q3·Q2"
+        },
+        {
+          "id": "l2",
+          "text": "MR = Q4·Q0"
+        },
+        {
+          "id": "l3",
+          "text": "MR = Q5"
+        },
+        {
+          "id": "l4",
+          "text": "MR = Q6·Q4"
+        },
+        {
+          "id": "r1",
+          "text": "17"
+        },
+        {
+          "id": "r2",
+          "text": "80"
+        },
+        {
+          "id": "r3",
+          "text": "12"
+        },
+        {
+          "id": "r4",
+          "text": "32"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le modulo est la somme des poids des bits détectés : 8 + 4 = 12, 16 + 1 = 17, 32, puis 64 + 16 = 80.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux 4029 en décade forment un décompteur à deux chiffres. Leurs entrées de chargement valent 0110 (unités) et 0011 (dizaines). Après une impulsion sur PE puis 9 fronts d'horloge en décomptage, quel nombre est affiché ?",
+      "answerKey": {
+        "value": 27
+      },
+      "explanation": "Le chargement place 36 : dizaines 0011 = 3, unités 0110 = 6. Après 9 décomptages, 36 − 9 = 27.",
+      "difficulty": 2
+    }
+  ]
+}
