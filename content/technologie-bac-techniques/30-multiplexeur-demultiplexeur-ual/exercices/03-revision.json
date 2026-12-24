@@ -1,0 +1,167 @@
+{
+  "title": "🔁 Révision ⭐⭐ : les opérations du calculateur",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "70-73, 77",
+    "items": [
+      "Activité 8 (74381)",
+      "Activité 9 (programme MikroC)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Dans une unité arithmétique et logique, à quoi servent les entrées de sélection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À recevoir les deux mots à traiter"
+        },
+        {
+          "id": "b",
+          "text": "À présenter le résultat du calcul"
+        },
+        {
+          "id": "c",
+          "text": "À signaler une erreur du résultat"
+        },
+        {
+          "id": "d",
+          "text": "À choisir l'opération à effectuer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le code de sélection désigne l'opération. Les opérandes arrivent sur A et B, le résultat sort sur F et l'indicateur signale les anomalies.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une U.A.L. à 4 bits de sortie reçoit A = 1100 et B = 0101. Associe chaque opération au résultat F.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "A ET B"
+        },
+        {
+          "id": "l2",
+          "text": "A OU B"
+        },
+        {
+          "id": "l3",
+          "text": "A OU exclusif B"
+        },
+        {
+          "id": "l4",
+          "text": "A + B (retenue non affichée)"
+        },
+        {
+          "id": "r1",
+          "text": "1001"
+        },
+        {
+          "id": "r2",
+          "text": "0001"
+        },
+        {
+          "id": "r3",
+          "text": "0100"
+        },
+        {
+          "id": "r4",
+          "text": "1101"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Bit à bit : ET = 0100, OU = 1101, OU exclusif = 1001. L'addition donne 12 + 5 = 17 = 1 0001, dont les 4 bits affichés sont 0001.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un 74381, le code 010 calcule A + /B + Cn (« /B » se lit « B barre »). Avec A = 1101, B = 0110 et Cn = 1, quelle valeur décimale lit-on sur F3 à F0 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Avec Cn = 1, l'opération est la soustraction A − B : 13 − 6 = 7, soit F = 0111.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une U.A.L. programmée en MikroC, quelle instruction réalise le OU exclusif bit à bit de A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fc = A | B;"
+        },
+        {
+          "id": "b",
+          "text": "Fc = A & B;"
+        },
+        {
+          "id": "c",
+          "text": "Fc = A ^ B;"
+        },
+        {
+          "id": "d",
+          "text": "Fc = A || B;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'opérateur ^ est le OU exclusif bit à bit. | est le OU, & le ET, et || un OU logique entre conditions qui ne rend que 0 ou 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un PIC programmé en U.A.L. affiche Fc sur cinq LED, C4 F3 F2 F1 F0. Il additionne A = 1101 et B = 1011. Quelle valeur décimale les cinq LED représentent-elles ?",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "13 + 11 = 24, soit 1 1000 : C4 = 1 et F3 F2 F1 F0 = 1000, donc les cinq LED représentent 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une U.A.L. à sortie F de 4 bits additionne A = 1001 et B = 1000. Que doit signaler son indicateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un dépassement de capacité"
+        },
+        {
+          "id": "b",
+          "text": "Un résultat devenu négatif"
+        },
+        {
+          "id": "c",
+          "text": "Une division par zéro"
+        },
+        {
+          "id": "d",
+          "text": "Aucune anomalie de calcul"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "9 + 8 = 17 dépasse 15, le plus grand nombre sur 4 bits : F seul afficherait 0001. L'indicateur signale ce dépassement de capacité.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Test de compréhension ⭐ : compter avec le microcontrôleur",
+  "questions": [
+    {
+      "prompt": "Sur un PIC16F876A, le Timer0 est réglé en mode compteur. Sur quelle broche faut-il brancher le capteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RB0"
+        },
+        {
+          "id": "b",
+          "text": "RA4"
+        },
+        {
+          "id": "c",
+          "text": "RA0"
+        },
+        {
+          "id": "d",
+          "text": "RC0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En mode compteur, TMR0 reçoit ses impulsions sur RA4/T0CKI. RB0/INT sert à l'interruption externe, RA0 et RC0 n'alimentent pas le Timer0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans OPTION_REG, on met T0CS = 1 et T0SE = 1. Quand TMR0 avance-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À chaque front montant de RA4"
+        },
+        {
+          "id": "b",
+          "text": "À chaque front de l'horloge interne"
+        },
+        {
+          "id": "c",
+          "text": "À chaque front descendant de RA4"
+        },
+        {
+          "id": "d",
+          "text": "Tant que RA4 reste au niveau 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "T0CS = 1 donne le mode compteur et T0SE = 1 choisit le front descendant de RA4. TMR0 compte des fronts, jamais un niveau maintenu.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un programme compte les impulsions avec TMR0 (sans prédivision) et remet TMR0 à 0 dès qu'il vaut 8. TMR0 part de 0 et reçoit 21 impulsions. Quelle valeur affiche-t-il ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Le cycle a 8 états (0 à 7). 21 = 2 × 8 + 5, donc l'affichage vaut 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur est relié à RA4, le prédiviseur vaut DIV = 64 et TMR0 part de 0 (prédiviseur vide). Que vaut TMR0 après 1 000 impulsions ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "TMR0 avance toutes les 64 impulsions : 1000 / 64 = 15 reste 40, donc TMR0 = 15 ; les 40 impulsions restantes attendent dans le prédiviseur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une variable entière i vaut au plus 9 999. Quelle expression MikroC donne le chiffre des centaines ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(i % 100) / 10"
+        },
+        {
+          "id": "b",
+          "text": "i / 100"
+        },
+        {
+          "id": "c",
+          "text": "i % 100"
+        },
+        {
+          "id": "d",
+          "text": "(i / 100) % 10"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "i / 100 retire les unités et les dizaines, puis % 10 garde un seul chiffre. Sans le reste, i / 100 donne aussi les milliers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre afficheurs sont multiplexés : RC3 milliers, RC2 centaines, RC1 dizaines, RC0 unités, par des transistors PNP (0 = allumé). Qu'allume PORTC = 0b0111 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les centaines"
+        },
+        {
+          "id": "b",
+          "text": "Les dizaines"
+        },
+        {
+          "id": "c",
+          "text": "Les unités"
+        },
+        {
+          "id": "d",
+          "text": "Les milliers"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans 0b0111, seul le bit 3 (RC3) est à 0 : le transistor des milliers conduit, les trois autres restent bloqués.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "Test de compréhension ⭐ : additionner, soustraire, comparer",
+  "questions": [
+    {
+      "prompt": "Un additionneur 74283 reçoit A = 1101, B = 1000 et une retenue d'entrée C0 = 0. Que valent C4 et S3 S2 S1 S0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C4 = 1 et S = 0101"
+        },
+        {
+          "id": "b",
+          "text": "C4 = 0 et S = 0101"
+        },
+        {
+          "id": "c",
+          "text": "C4 = 1 et S = 0110"
+        },
+        {
+          "id": "d",
+          "text": "C4 = 1 et S = 1101"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "13 + 8 = 21 = 16 + 5 : la retenue C4 vaut 1 et S = 0101. Perdre C4 ferait lire 5, et les deux autres mots S ne correspondent pas à 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour additionner deux mots de 8 bits avec deux 74283, quelle liaison transmet la retenue d'un circuit à l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie C4 des poids forts vers l'entrée C0 des poids faibles"
+        },
+        {
+          "id": "b",
+          "text": "La sortie C4 des poids faibles vers l'entrée C0 des poids forts"
+        },
+        {
+          "id": "c",
+          "text": "La sortie S3 des poids faibles vers l'entrée C0 des poids forts"
+        },
+        {
+          "id": "d",
+          "text": "La sortie C4 des poids faibles vers l'entrée a0 des poids forts"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme dans une addition posée, la retenue va des poids faibles vers les poids forts : C4 du premier circuit entre sur C0 du second. S3 est un bit du résultat, et a0 est un bit d'opérande.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux chiffres BCD sont additionnés par un additionneur binaire 4 bits, sans retenue d'entrée. Pour quelle addition faut-il appliquer la correction de 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 + 5"
+        },
+        {
+          "id": "b",
+          "text": "6 + 3"
+        },
+        {
+          "id": "c",
+          "text": "2 + 7"
+        },
+        {
+          "id": "d",
+          "text": "8 + 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seule la somme 8 + 4 = 12 dépasse 9 : 1100 n'est pas un chiffre BCD. Les sommes 4 + 5, 6 + 3 et 2 + 7 valent 9, qui reste un chiffre et ne se corrige pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec un 74283 et des inverseurs, quel câblage réalise la soustraction A − B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inverseurs sur les entrées A et C0 à la masse"
+        },
+        {
+          "id": "b",
+          "text": "Inverseurs sur les entrées B et C0 à la masse"
+        },
+        {
+          "id": "c",
+          "text": "Inverseurs sur les entrées B et C0 à Vcc"
+        },
+        {
+          "id": "d",
+          "text": "Inverseurs sur les sorties S et C0 à Vcc"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A − B = A + /B + 1 : on inverse B et l'entrée C0 à Vcc apporte le 1. Avec C0 à la masse il manque une unité ; inverser A ou les sorties ne donne pas l'opposé de B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 7485 reçoit A = 0100 et B = 1000, avec l'entrée de cascade A=B à 1 et les deux autres à 0. Quel est l'état de ses sorties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seule QA<B est à 1"
+        },
+        {
+          "id": "b",
+          "text": "Seule QA=B est à 1"
+        },
+        {
+          "id": "c",
+          "text": "Seule QA>B est à 1"
+        },
+        {
+          "id": "d",
+          "text": "Les trois sont à 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B3 = 1 et A3 = 0 : A vaut 4 et B vaut 8, donc A < B. Les mots diffèrent, les entrées de cascade sont alors sans effet, même l'entrée A=B à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un programme MikroC additionne deux variables de 8 bits. Pourquoi ranger la somme dans un int plutôt que dans un char ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme de deux mots de 8 bits peut être négative"
+        },
+        {
+          "id": "b",
+          "text": "Un port de sortie compte neuf broches au lieu de huit"
+        },
+        {
+          "id": "c",
+          "text": "Un char ne peut pas servir d'opérande d'une addition"
+        },
+        {
+          "id": "d",
+          "text": "La somme peut atteindre 510, qui demande un 9e bit"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "255 + 255 = 510 dépasse 255, la plus grande valeur d'un char : la retenue serait perdue. La somme n'est pas négative, un port a 8 broches et un char s'additionne très bien.",
+      "difficulty": 2
+    }
+  ]
+}

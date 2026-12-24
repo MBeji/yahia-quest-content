@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2016 principale · Baignoire ⭐⭐ : temporisation à compteurs 74190",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Baignoire de soins (bac 2016, principale). Une temporisation est réalisée par des compteurs 74HC190 qui comptent une horloge de fréquence f = 10 Hz. La durée voulue est de 5 s. Combien d'impulsions d'horloge faut-il compter ?",
+      "answerKey": {
+        "value": 50
+      },
+      "explanation": "N = f × t = 10 × 5 = 50 impulsions.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Baignoire de soins (bac 2016, principale). Une temporisation est réalisée par des compteurs 74HC190 qui comptent une horloge de fréquence f = 10 Hz. Document du 74190 (BCD) : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D sans attendre ; sinon, au front montant de CLK, D/U = 0 compte et D/U = 1 décompte ; /RCO passe à 0 en fin de cycle et remonte au passage suivant. Les compteurs doivent compter. Quels réglages conviennent ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "/CTEN = 0"
+        },
+        {
+          "id": "b",
+          "text": "/CTEN = 1"
+        },
+        {
+          "id": "c",
+          "text": "D/U = 0"
+        },
+        {
+          "id": "d",
+          "text": "D/U = 1"
+        },
+        {
+          "id": "e",
+          "text": "/LOAD = 1 pendant le comptage"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Il faut valider (/CTEN = 0), choisir le comptage (D/U = 0) et ne pas charger (/LOAD = 1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Baignoire de soins (bac 2016, principale). Une temporisation est réalisée par des compteurs 74HC190 qui comptent une horloge de fréquence f = 10 Hz. Document du 74190 (BCD) : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D sans attendre ; sinon, au front montant de CLK, D/U = 0 compte et D/U = 1 décompte ; /RCO passe à 0 en fin de cycle et remonte au passage suivant. On veut mettre les sorties à zéro au moyen du chargement. Que faut-il appliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/LOAD = 1 et D C B A = 0000"
+        },
+        {
+          "id": "b",
+          "text": "/LOAD = 0 et D C B A = 1111"
+        },
+        {
+          "id": "c",
+          "text": "/CTEN = 1 et D C B A = 0000"
+        },
+        {
+          "id": "d",
+          "text": "/LOAD = 0 et D C B A = 0000"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le circuit n'a pas de broche de remise à zéro : on charge 0000 avec /LOAD = 0. Avec /LOAD = 1 rien n'est chargé, et /CTEN = 1 bloque sans effacer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Baignoire de soins (bac 2016, principale). Une temporisation est réalisée par des compteurs 74HC190 qui comptent une horloge de fréquence f = 10 Hz. Document du 74190 (BCD) : /CTEN = 1 bloque ; /LOAD = 0 charge A B C D sans attendre ; sinon, au front montant de CLK, D/U = 0 compte et D/U = 1 décompte ; /RCO passe à 0 en fin de cycle et remonte au passage suivant. Deux circuits (unités puis dizaines) sont en cascade asynchrone. Où relier la sortie /RCO des unités ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À /LOAD des dizaines"
+        },
+        {
+          "id": "b",
+          "text": "À CLK des dizaines"
+        },
+        {
+          "id": "c",
+          "text": "À D/U des dizaines"
+        },
+        {
+          "id": "d",
+          "text": "À D C B A des dizaines"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En cascade asynchrone la retenue sert d'horloge à l'étage suivant : /RCO des unités attaque CLK des dizaines.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Baignoire de soins (bac 2016, principale). Une temporisation est réalisée par des compteurs 74HC190 qui comptent une horloge de fréquence f = 10 Hz. Le signal t1/41/5s doit passer à 1 au bout de 5 s, avec des compteurs partis de 00. Les sorties des dizaines sont QA (poids 1), QB (2), QC (4), QD (8). Quelle porte ET fournit ce signal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "QB·QD des dizaines"
+        },
+        {
+          "id": "b",
+          "text": "QA·QB des dizaines"
+        },
+        {
+          "id": "c",
+          "text": "QA·QC des dizaines"
+        },
+        {
+          "id": "d",
+          "text": "QC·QD des dizaines"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "50 impulsions donnent le chiffre 5 aux dizaines, soit 0101 : QA et QC à 1. C'est la première valeur où ces deux sorties le sont ensemble.",
+      "difficulty": 2
+    }
+  ]
+}

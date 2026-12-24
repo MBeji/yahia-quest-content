@@ -1,0 +1,168 @@
+{
+  "title": "⭐⭐ Révision (type examen) : registres et mise à l'échelle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "36-43",
+    "items": [
+      "Activité 3 (questions 1.1 à 2)",
+      "Activité 4 (questions 1 à 3)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un potentiomètre monté entre +5 V et la masse a 300 Ω côté +5 V et 700 Ω côté masse (valeurs d'illustration). Son curseur, qui ne débite aucun courant, attaque un C.A.N 10 bits (0 à 5 V). Quelle valeur N obtient-on ? Donner la partie entière.",
+      "answerKey": {
+        "value": 716
+      },
+      "explanation": "V = 5 × 700 / 1000 = 3,5 V, puis N = 1023 × 3,5 / 5 = 716,1, soit 716. Utiliser les 300 Ω donnerait 306, la mesure de la mauvaise partie du pont.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Après conversion avec ADCON1 = 0x80 (justification à droite), ADRESH = 0000 0001 et ADRESL = 0100 1000 en binaire. Que vaut N en décimal ?",
+      "answerKey": {
+        "value": 328
+      },
+      "explanation": "ADRESH = 1 compte pour 256, et ADRESL = 0100 1000 = 64 + 8 = 72. N = 256 + 72 = 328. Additionner seulement 1 + 72 oublie le poids d'ADRESH.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec ADCON1 = 0x80 (justification à droite), la conversion donne N = 613, soit 10 0110 0101 en binaire. Le programme exécute PORTC = ADRESH; puis PORTB = ADRESL; . Que valent les deux ports ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PORTC = 0000 0010 et PORTB = 0110 0101"
+        },
+        {
+          "id": "b",
+          "text": "PORTC = 0110 0101 et PORTB = 0000 0010"
+        },
+        {
+          "id": "c",
+          "text": "PORTC = 1001 1001 et PORTB = 0100 0000"
+        },
+        {
+          "id": "d",
+          "text": "PORTC = 0000 0001 et PORTB = 0110 0101"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Justifié à droite, ADRESL contient les 8 bits faibles 0110 0101 et ADRESH les 2 bits forts 10, soit 0000 0010. PORTC reçoit donc 0000 0010 et PORTB reçoit 0110 0101. 1001 1001 avec 0100 0000 est la justification à gauche.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque valeur écrite dans ADCON1 à ses effets.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "0x80"
+        },
+        {
+          "id": "l2",
+          "text": "0x00"
+        },
+        {
+          "id": "l3",
+          "text": "0x86"
+        },
+        {
+          "id": "l4",
+          "text": "0x06"
+        },
+        {
+          "id": "r1",
+          "text": "port A analogique, résultat à droite"
+        },
+        {
+          "id": "r2",
+          "text": "port A analogique, résultat à gauche"
+        },
+        {
+          "id": "r3",
+          "text": "port A numérique, résultat à droite"
+        },
+        {
+          "id": "r4",
+          "text": "port A numérique, résultat à gauche"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le chiffre de gauche règle ADFM : 8 donne la droite, 0 la gauche. Le chiffre de droite donne PCFG : 0 = 0000, port analogique ; 6 = 0110, port numérique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une consigne Tc (réelle) varie de façon affine de 5 °C (N = 0) à 45 °C (N = 1023), valeurs d'illustration. Quelle instruction MikroC la calcule à partir de N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tc = (45.0 / 1023.0) * N + 5;"
+        },
+        {
+          "id": "b",
+          "text": "Tc = (40.0 / 1023.0) * N - 5;"
+        },
+        {
+          "id": "c",
+          "text": "Tc = (1023.0 / 40.0) * N + 5;"
+        },
+        {
+          "id": "d",
+          "text": "Tc = (40.0 / 1023.0) * N + 5;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "b est la valeur pour N = 0, soit 5, et a est la plage divisée par 1023 : (45 − 5)/1023, que le code écrit 40.0 / 1023.0. Avec 45 au numérateur, on atteindrait 50 °C ; le rapport inversé donne des valeurs énormes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une icône occupe la zone 100 < Px < 140 et 60 < Py < 90 d'un écran de 240 × 320 pixels (valeurs d'illustration). La lecture donne Nx = 511 et Ny = 240, avec Px = Nx × 240/1023 et Py = Ny × 320/1023, parties entières. Que vaut icone ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, car Px = 511 dépasse largement la borne haute 140"
+        },
+        {
+          "id": "b",
+          "text": "1, car Px = 119 et Py = 75 sont dans la zone"
+        },
+        {
+          "id": "c",
+          "text": "0, car Py = 56 est sous la borne basse 60"
+        },
+        {
+          "id": "d",
+          "text": "0, car Py = 240 dépasse la borne haute 90"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Px = 511 × 240/1023 ≈ 119,9, soit 119, et Py = 240 × 320/1023 ≈ 75,1, soit 75. Les deux sont dans leurs intervalles, donc icone = 1. 511 et 240 sont les mots N, pas des pixels, et 56 vient d'un calcul de Py fait avec 240 au lieu de 320.",
+      "difficulty": 3
+    }
+  ]
+}

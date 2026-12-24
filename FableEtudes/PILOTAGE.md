@@ -214,7 +214,7 @@ Lecture des colonnes :
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
 | svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
-| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ✅ 22 sujets 2009-2019 · 50 missions (génie mécanique) | génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
+| technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | 33/41 (génie mécanique 25/25 ; génie électrique 8/16, ch. 26-33, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 23 de génie électrique | génie électrique : ch. 34-41 (A.L.I., réseau triphasé, moteurs, hacheur) et leurs missions, en cours |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
@@ -223,7 +223,7 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — trois scans sans couche texte (240 pages), à lire à l'image |
+| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 lus à l'image (240 pages), fiche validée R-7 | ch. 26-33 livrés le 2026-12-24 ; ch. 34-41 en cours |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |
 | Bac, toutes sections | arabe (tronc commun) | manuel `201403` au Drive | rien — fiche à ouvrir |
@@ -321,6 +321,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
+| Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
 | Fiqh (parcours libre) | `campagnes/fiqh-risala/` |
 | Justesse et lisibilité mesurées du corpus | `stabilisation-2026-12/` |

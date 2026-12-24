@@ -23,8 +23,10 @@ sessions déjà transcrites et l'état de chaque mission.
   session se regroupent. Une question dont la réponse exige un dessin non reproduit fidèlement
   (dessin d'ensemble, chaîne de cotes à tracer, dessin de définition) ne se fait pas : elle porte
   `[dessin indispensable]` dans la transcription.
-- **Génie électrique** : transcrit, **aucune mission**. Le sujet n'a pas de chapitres de génie
-  électrique (manuels `228461` P01-P03 à découper avant lecture) : reste à faire.
+- **Génie électrique** : même règle, missions numérotées `#GEn` au registre, dans les chapitres 26 et
+  suivants. Une question hors du manuel `228461`, dont le schéma ne se restitue pas, ou dont la réponse
+  n'est pas certaine est écartée ; la liste et les raisons sont dans
+  `FableEtudes/campagnes/technologie-bac-techniques-genie-electrique/ROUTAGE-MISSIONS.md`.
 
 Les **corrigés** ré-hébergés n'ont pas été ouverts : leur origine reste à établir (fiche
 `web-devoir-tn` § 9), donc source tierce (R-2). Les explications des missions sont celles des auteurs,

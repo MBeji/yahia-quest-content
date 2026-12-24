@@ -1,0 +1,181 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : régler, critiquer, diagnostiquer",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "24-33",
+    "items": [
+      "Activités 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un montage cadencé à 16 MHz doit déborder toutes les 4 096 µs, TMR0 partant de 0. Choisis l'octet à charger dans le registre de configuration du Timer0, bits 7 à 4 nuls.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0x06"
+        },
+        {
+          "id": "b",
+          "text": "0x03"
+        },
+        {
+          "id": "c",
+          "text": "0x0D"
+        },
+        {
+          "id": "d",
+          "text": "0x05"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Tc = 256 × DIV × 4 / 16 = 64 × DIV (µs) ; 4 096 / 64 = 64, donc PS = 101 avec PSA = 0 : 0x05. 0x0D aurait PSA = 1, sans prédivision ; 0x06 donne 128 et 0x03 donne 16.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les réglages qui donnent un cycle de comptage de 8 192 µs exactement (TMR0 parti de 0).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fosc = 4 MHz et DIV = 32"
+        },
+        {
+          "id": "b",
+          "text": "Fosc = 8 MHz et DIV = 64"
+        },
+        {
+          "id": "c",
+          "text": "Fosc = 4 MHz et DIV = 64"
+        },
+        {
+          "id": "d",
+          "text": "Fosc = 16 MHz et DIV = 128"
+        },
+        {
+          "id": "e",
+          "text": "Fosc = 8 MHz et DIV = 32"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Tc = 1 024 × DIV / Fosc(MHz) : 4 MHz et 32 donne 8 192 µs, 8 MHz et 64 aussi, 16 MHz et 128 aussi. 4 MHz et 64 donne 16 384 µs ; 8 MHz et 32 donne 4 096 µs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 4 MHz et DIV = 256. Le compteur de débordements est déclaré en char (0 à 255). Quelle est la plus longue temporisation qu'il peut mesurer en un seul comptage, en secondes (à 0,1 près) ?",
+      "answerKey": {
+        "value": 16.7,
+        "tolerance": 0.1,
+        "unit": "s"
+      },
+      "explanation": "Un char atteint au plus 255 ; 255 × 65,536 ms = 16 711,68 ms ≈ 16,7 s. Au-delà, il faut un unsigned int.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fosc = 4 MHz, DIV = 256, compteur j jusqu'à 458 pour 30 s. Le bloc exécuté quand le système est désarmé remet TMR0 et T0IF à 0, mais pas j. On désarme quand j = 200, puis on réarme. Quelle durée s'écoule avant la fin de la temporisation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 16,9 s"
+        },
+        {
+          "id": "b",
+          "text": "Environ 30 s"
+        },
+        {
+          "id": "c",
+          "text": "Environ 13,1 s"
+        },
+        {
+          "id": "d",
+          "text": "Environ 43,1 s"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "j repart de 200 : il ne reste que 458 − 200 = 258 débordements, soit 258 × 65,536 ms ≈ 16,9 s. 13,1 s correspond aux 200 débordements déjà comptés. Le programme doit remettre j à 0 au désarmement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 4 MHz, DIV = 256. Pour au moins 4 s, on compte le nombre entier de débordements juste suffisant. De combien de millisecondes la durée obtenue dépasse-t-elle 4 s (à 0,1 près) ?",
+      "answerKey": {
+        "value": 63.2,
+        "tolerance": 0.1,
+        "unit": "ms"
+      },
+      "explanation": "Tc = 65,536 ms ; 4 000 / 65,536 ≈ 61,04, donc 62 débordements : 62 × 65,536 = 4 063,232 ms. L'écart vaut ≈ 63,2 ms.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Chaque défaut a une cause dans la liste. Le programme visait une temporisation de 30 s avec un quartz supposé de 4 MHz. Associe-les.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La temporisation ne se termine jamais, alors que les débordements sont bien comptés"
+        },
+        {
+          "id": "l2",
+          "text": "La temporisation dure environ 60 s"
+        },
+        {
+          "id": "l3",
+          "text": "La temporisation dure environ 15 s"
+        },
+        {
+          "id": "l4",
+          "text": "Aucun débordement n'est détecté, rien n'est compté"
+        },
+        {
+          "id": "r1",
+          "text": "Le quartz réellement monté est de 8 MHz"
+        },
+        {
+          "id": "r2",
+          "text": "Le compteur j est déclaré en char (0 à 255)"
+        },
+        {
+          "id": "r3",
+          "text": "OPTION_REG vaut 0x27 et rien n'arrive sur RA4"
+        },
+        {
+          "id": "r4",
+          "text": "Le quartz réellement monté est de 2 MHz"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Avec j en char, j == 458 n'est jamais vrai. Un quartz deux fois plus lent (2 MHz) double les durées, un quartz deux fois plus rapide (8 MHz) les divise par deux. 0x27 met T0CS = 1 : le Timer0 attend des impulsions sur RA4.",
+      "difficulty": 3
+    }
+  ]
+}

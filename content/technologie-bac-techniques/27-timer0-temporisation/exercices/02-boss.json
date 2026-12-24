@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le Timer0 sous pression",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "24-33",
+    "items": [
+      "Activités 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 8 MHz, DIV = 128, TMR0 part de 0. Quelle est la durée d'un cycle de comptage, en ms (à 0,001 près) ?",
+      "answerKey": {
+        "value": 16.384,
+        "tolerance": 0.001,
+        "unit": "ms"
+      },
+      "explanation": "Tc = 256 × 128 × 4 / 8 = 16 384 µs = 16,384 ms. Sans le facteur 4, on trouverait 4,096 ms.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fosc = 4 MHz et TMR0 part de 0. Le programme compte des débordements entiers, arrondis au-dessus. Pour laquelle de ces temporisations un compteur déclaré en char (0 à 255) ne suffit-il pas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 s avec DIV = 128"
+        },
+        {
+          "id": "b",
+          "text": "1 s avec DIV = 32"
+        },
+        {
+          "id": "c",
+          "text": "5 s avec DIV = 64"
+        },
+        {
+          "id": "d",
+          "text": "16 s avec DIV = 256"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec DIV = 64, Tc = 16,384 ms : 5 s demandent 306 débordements, au-delà de 255. Les autres demandent 245 (8 s), 123 (1 s) et 245 (16 s) débordements. La durée la plus longue n'est pas celle qui compte le plus de cycles.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut une temporisation d'au moins 5 s, avec Fosc = 4 MHz et DIV = 256. Combien de débordements faut-il compter ?",
+      "answerKey": {
+        "value": 77
+      },
+      "explanation": "Tc = 65 536 µs ; 5 / 0,065536 ≈ 76,3, qu'on arrondit au-dessus : 77 débordements, soit 5,046 s. Avec 76 on n'atteindrait pas 5 s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fosc = 4 MHz. OPTION_REG = 0x06 et le programme inverse une LED chaque fois que 48 débordements sont comptés. Quelle est la période du clignotement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 1,57 s"
+        },
+        {
+          "id": "b",
+          "text": "Environ 6,3 s"
+        },
+        {
+          "id": "c",
+          "text": "Environ 0,79 s"
+        },
+        {
+          "id": "d",
+          "text": "Environ 3,1 s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0x06 donne DIV = 128, donc Tc = 32 768 µs. Une inversion toutes les 48 × 32,768 ms ≈ 1,57 s ; une période comprend deux inversions, soit ≈ 3,1 s. 1,57 s est la demi-période.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fosc = 4 MHz, DIV = 256. TMR0, T0IF et i partent de 0. Un tour de boucle dure 20 µs (valeur d'illustration). Le programme ajoute 1 à i à chaque test vrai de T0IF, agit quand i = 8, mais n'efface jamais T0IF. Au bout de combien de temps agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 65,7 ms"
+        },
+        {
+          "id": "b",
+          "text": "Environ 524 ms"
+        },
+        {
+          "id": "c",
+          "text": "Environ 0,16 ms"
+        },
+        {
+          "id": "d",
+          "text": "Environ 459 ms"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le premier débordement arrive à 65,536 ms. T0IF restant à 1, i gagne ensuite 1 à chaque tour : les 7 tours suivants ne prennent que 0,14 ms, soit ≈ 65,7 ms en tout. 524 ms serait la durée correcte, avec 8 cycles entiers.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Classe ces réglages du Timer0 par durée de cycle croissante (de la plus courte à la plus longue).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fosc = 8 MHz et DIV = 32"
+        },
+        {
+          "id": "b",
+          "text": "Fosc = 4 MHz et DIV = 32"
+        },
+        {
+          "id": "c",
+          "text": "Fosc = 20 MHz et DIV = 128"
+        },
+        {
+          "id": "d",
+          "text": "Fosc = 4 MHz et DIV = 8"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "c",
+          "b"
+        ]
+      },
+      "explanation": "Tc = 256 × DIV × 4 / Fosc : 4 MHz et DIV 8 donne 2 048 µs ; 8 MHz et DIV 32 donne 4 096 µs ; 20 MHz et DIV 128 donne 6 553,6 µs ; 4 MHz et DIV 32 donne 8 192 µs.",
+      "difficulty": 3
+    }
+  ]
+}
