@@ -1,0 +1,132 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Lire les descendances",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une plante à fleurs violettes et graines lisses (allèles dominants A et B, gènes indépendants) est test-crossée. On obtient la moitié de violettes lisses et la moitié de blanches lisses (données d'illustration). Quel est son génotype ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A//A B//b"
+        },
+        {
+          "id": "b",
+          "text": "A//a B//b"
+        },
+        {
+          "id": "c",
+          "text": "A//a B//B"
+        },
+        {
+          "id": "d",
+          "text": "A//A B//B",
+          "misconceptionTag": "bio.gen.dominant-toujours-pur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La couleur se répartit en deux moitiés : la plante apporte A ou a, elle est A//a. Toutes les graines sont lisses : elle n'apporte que B, elle est B//B. A//a B//b donnerait aussi des graines ridées ; A//A ne donnerait aucune fleur blanche.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chez une plante, on croise deux lignées puis les hybrides F1 entre eux. Pour la couleur (rouge, rose, blanche) et l'aspect des feuilles (larges, moyennes, étroites), la F2 compte 1 600 plants, dont 100 sont rouges à feuilles larges. Chaque caractère, pris seul, donne 1/4, 1/2, 1/4. Quel effectif attend-on de plants roses à feuilles moyennes ?",
+      "answerKey": {
+        "value": 400
+      },
+      "explanation": "Aucun allèle ne domine et 100/1 600 = 1/16 = 1/4 × 1/4 : les deux gènes sont indépendants. Les roses (1/2) à feuilles moyennes (1/2) représentent 1/2 × 1/2 = 1/4 de la F2, soit 400 plants sur 1 600.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chez le maïs, des grains sphériques colorés (F1) sont croisés avec le double récessif. On obtient : 4 032 sphériques colorés, 149 ridés colorés, 152 sphériques incolores, 4 035 ridés incolores. Quelle distance sépare les deux gènes, en cM, arrondie au dixième ?",
+      "answerKey": {
+        "value": 3.6,
+        "tolerance": 0.05,
+        "unit": "cM"
+      },
+      "explanation": "Les deux classes minoritaires sont recombinées : 149 + 152 = 301 sur 8 368 grains, soit 3,6 % de recombinaison, donc 3,6 cM. Compter une seule classe donnerait 1,8 cM.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une plante à fleurs rouges glabres est croisée avec une plante à fleurs bleues velues : la F1 est mauve et velue. F1 autofécondée : 607 mauves velues, 305 rouges velues, 303 bleues velues, 200 mauves glabres, 98 rouges glabres, 103 bleues glabres. Quelle conclusion s'impose ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un seul gène, à trois allèles, contrôle à la fois la couleur et les poils"
+        },
+        {
+          "id": "b",
+          "text": "Couleur sans dominance, velu dominant, gènes indépendants"
+        },
+        {
+          "id": "c",
+          "text": "Le mauve domine le rouge et le bleu, velu dominant, gènes indépendants",
+          "misconceptionTag": "bio.gen.dominant-toujours-pur"
+        },
+        {
+          "id": "d",
+          "text": "Couleur sans dominance, velu dominant, gènes portés par la même paire",
+          "misconceptionTag": "bio.brassage.independants-traites-en-lies"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Couleur : 807 mauves, 403 rouges, 406 bleues, soit 1/2, 1/4, 1/4 : absence de dominance. Feuilles : 1 215 velues et 401 glabres, soit 3/4 et 1/4 : velu domine. Les classes (6, 3, 3, 2, 1, 1 sur 16) sont les produits des deux couples : gènes indépendants.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez la drosophile, on croise entre eux des F1 + +//vg bw, mâles et femelles, avec 30 % de recombinaison entre vg et bw chez la femelle. Quelle fréquence attend-on de mouches [vg bw] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,25 %",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        },
+        {
+          "id": "b",
+          "text": "12,25 %",
+          "misconceptionTag": "bio.brassage.crossing-over-male-drosophile"
+        },
+        {
+          "id": "c",
+          "text": "17,5 %"
+        },
+        {
+          "id": "d",
+          "text": "35 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le mâle ne recombine pas : ses gamètes sont + + et vg bw à 50 %. La femelle donne vg bw à (1 − 0,30)/2 = 35 %. Le double récessif vaut 0,50 × 0,35 = 17,5 %. La valeur 12,25 % fait recombiner le mâle aussi, 6,25 % traite les gènes comme indépendants, et 35 % oublie le gamète du mâle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des drosophiles à ailes longues et corps noir (b) sont croisées avec des drosophiles à ailes vestigiales (vg) et corps gris. La F1 est croisée entre elle : la F2 compte 1/2 d'ailes longues corps gris, 1/4 vestigiales gris, 1/4 longues noires. Que permet de dire ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les gènes sont indépendants, avec une dominance pour chaque couple",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        },
+        {
+          "id": "b",
+          "text": "Les gènes sont liés, et la distance qui les sépare vaut 25 cM"
+        },
+        {
+          "id": "c",
+          "text": "La liaison apparaît, mais la F2 ne donne pas la distance"
+        },
+        {
+          "id": "d",
+          "text": "La liaison est absolue chez les deux sexes, donc p vaut ici 0 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1/2, 1/4, 1/4 n'est pas 9/3/3/1 : les gènes sont liés. Le mâle ne donne que vg+ b et vg b+, donc aucun zygote vg b//vg b ne se forme, quel que soit p chez la femelle : la distance reste inconnue. Le 25 % n'est qu'une classe phénotypique, pas un taux de recombinaison.",
+      "difficulty": 3
+    }
+  ]
+}

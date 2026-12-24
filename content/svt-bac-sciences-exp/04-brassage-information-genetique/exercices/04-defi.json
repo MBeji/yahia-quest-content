@@ -1,0 +1,135 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter des phénotypes aux chromosomes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux test-cross avec des F1 + +//vg bw de drosophile donnent : avec des F1 mâles, 495 sauvages et 508 [vg bw] ; avec des F1 femelles, 712 sauvages, 298 [+ bw], 300 [vg +] et 669 [vg bw]. Comment expliquer l'écart ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les gènes sont liés chez le mâle et indépendants chez la femelle",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        },
+        {
+          "id": "b",
+          "text": "La liaison est absolue chez le mâle et partielle chez la femelle"
+        },
+        {
+          "id": "c",
+          "text": "Le mâle porte les deux gènes sur ses chromosomes sexuels"
+        },
+        {
+          "id": "d",
+          "text": "La femelle subit une mutation au cours de la méiose"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux classes seulement avec le mâle : il n'y a pas de crossing-over, la liaison est absolue. Quatre classes inégales avec la femelle : le crossing-over produit des recombinés, mais moins fréquents que les parentaux. La localisation des gènes ne change pas d'un sexe à l'autre ; des recombinés réguliers ne sont pas des mutations.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des F1 + +//vg bw femelles de drosophile, test-crossées, donnent 712 sauvages, 298 [+ bw], 300 [vg +] et 669 [vg bw]. Calcule le pourcentage de recombinaison entre vg et bw, arrondi au dixième.",
+      "answerKey": {
+        "value": 30.2,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Les recombinés sont les deux classes minoritaires : 298 + 300 = 598 sur un total de 1 979, soit 30,2 %. La distance vg–bw est donc d'environ 30 cM.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La carte de référence place vg à 67,0 et bw à 104,5 sur le chromosome II, alors que le test-cross mesure environ 30 % de recombinaison entre eux. Quelle explication rend compte de cet écart ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des doubles crossing-over rendent parentaux des gamètes qui ont échangé"
+        },
+        {
+          "id": "b",
+          "text": "Le mâle testeur a lui aussi recombiné, ce qui a fait baisser la proportion",
+          "misconceptionTag": "bio.brassage.crossing-over-male-drosophile"
+        },
+        {
+          "id": "c",
+          "text": "Les deux gènes sont en réalité sur deux chromosomes différents du caryotype",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        },
+        {
+          "id": "d",
+          "text": "La carte exprime les distances en nombre de paires de bases de l'ADN mesurées"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La distance de la carte, 37,5 cM, dépasse 30 % car entre deux gènes éloignés deux échanges peuvent se compenser et redonner une chromatide parentale : ils échappent au comptage. Le testeur double récessif ne peut rien modifier, des gènes indépendants donneraient 50 %, et la carte s'exprime en centimorgans.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Données d'illustration chez une plante : p entre d et h = 5 %, entre h et k = 12 %, entre d et k = 7 %. Dans quel ordre les trois gènes sont-ils placés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d, h, k",
+          "misconceptionTag": "bio.brassage.carte-distances-incoherentes"
+        },
+        {
+          "id": "b",
+          "text": "d, k, h",
+          "misconceptionTag": "bio.brassage.carte-distances-incoherentes"
+        },
+        {
+          "id": "c",
+          "text": "h, d, k"
+        },
+        {
+          "id": "d",
+          "text": "Les trois distances ne fixent aucun ordre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La plus grande distance, h–k = 12 cM, désigne les extrémités : d est au milieu, et 5 + 7 = 12 le confirme. Placer h au milieu donnerait d–k = 5 + 12 = 17 cM, et placer k au milieu donnerait d–h = 19 cM, ce qui contredit les mesures.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un double hétérozygote est test-crossé : 441 [Ab], 439 [aB], 61 [AB], 59 [ab] (données d'illustration). Quels sont son génotype et le pourcentage de recombinaison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB//ab et 12 %",
+          "misconceptionTag": "bio.brassage.phase-des-alleles"
+        },
+        {
+          "id": "b",
+          "text": "Ab//aB et 12 %"
+        },
+        {
+          "id": "c",
+          "text": "Ab//aB et 6 %",
+          "misconceptionTag": "bio.brassage.recombinaison-une-seule-classe"
+        },
+        {
+          "id": "d",
+          "text": "A//a B//b indépendants et 88 %",
+          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les classes majoritaires, [Ab] et [aB], sont les gamètes parentaux : les chromosomes portent A avec b et a avec B. Les recombinés sont [AB] et [ab] : (61 + 59)/1 000 = 12 %. Le 6 % ne compte qu'une classe ; AB//ab inverse parentaux et recombinés ; des gènes indépendants donneraient quatre classes égales.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chez une plante, un individu Mn//mN (deux gènes liés, p = 20 %) est autofécondé, avec crossing-over dans les deux sexes. M domine m et N domine n. Quel pourcentage de la descendance a le phénotype [mn] ?",
+      "answerKey": {
+        "value": 1,
+        "unit": "%"
+      },
+      "explanation": "Les gamètes parentaux sont Mn et mN ; les recombinés MN et mn, à 20/2 = 10 % chacun. Un [mn] exige mn des deux côtés : 0,10 × 0,10 = 0,01, soit 1 %. Si les gènes étaient indépendants, on attendrait 6,25 %.",
+      "difficulty": 3
+    }
+  ]
+}
