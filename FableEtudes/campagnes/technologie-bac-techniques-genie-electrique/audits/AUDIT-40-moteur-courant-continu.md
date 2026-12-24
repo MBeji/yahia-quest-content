@@ -15,7 +15,7 @@ Périmètre : `cours.md`, `resume.md`, `chapter.json`, `quiz.json`, exercices 01
 - **Gabarit** : les six missions n'ont pas le même bilan. Le rendement n'y est jamais demandé, pc l'est deux fois. K revient dans cinq missions, voir m3.
 - **Figures** : toutes rendues et regardées, voir m6.
 - **Doublons** : aucun avec `physique-bac-techniques` ni avec les missions des chapitres 36 et 37.
-- **Formes** : clé strictement la plus longue 0 sur 19, la plus courte 2 sur 19. Chaque mission a cinq questions ou plus, un tiers au moins hors choix simple. Sept notions. `content:check` et `content:figures:check` verts. `lot-lint.mjs` n'a pas tourné : il cherche le moteur dans `/home/user/yahia-quest-arena`.
+- **Formes** : clé strictement la plus longue 0 sur 19, la plus courte 2 sur 19. Chaque mission a cinq questions ou plus, un tiers au moins hors choix simple. Sept notions. `content:check` et `content:figures:check` verts. `lot-lint.mjs` : voir « Contre-contrôle ».
 
 ## MAJOR
 
@@ -71,3 +71,12 @@ Le sujet 2015 principale est incohérent : 42 W à 1500 tr/min donnent 0,27 N·m
 | 08 | b · 0,008 · 1,6 · d · 200 · a |
 | 09 | 22,5 · 0,015 · b · 39,1 · 2,75 · abc |
 | 10 | 20,8 · 96 · 0,0662 · 317 · 0,251 · 63 · r1 r2 r3 r4 |
+
+## Contre-contrôle (2026-12-24, après corrections)
+
+**Verdict : les 2 MAJOR sont levés, rien ne bloque la publication.** Les 63 questions restantes ont été comparées à mes réponses : 0 clé fausse. Les questions réécrites ont été résolues sans voir la clé (le diff des corrections, affiché dans le même lot, en montrait certaines : la seconde résolution est faite par script, à partir des données).
+
+- **M1 levé** : quiz Q4 porte sur l'essai qui donne pc ; seule la réponse « à vide » convient (rotor bloqué et ohmmètre donnent R). Le cours définit pc par « autres que les pertes Joule », la figure dit « toutes les pertes hors effet Joule », et les lignes de champ ont disparu.
+- **M2 levé** : 02 Q1, avec I0 = 1,2 A : (180 − 1,8) × 1,2 = 213,84 W. Clé 213,8, tolérance 0,6 : juste. Les 178,5 W donnés en Q3 et Q4 ne répondent plus à Q1.
+- **MINOR** (tous relus) : 03 Q2 = 1800 tr/min ; 06 Q5 = 8 × 100,53 = 804 W (960 tr/min figure bien dans le sujet) ; 07 Q5 au dixième ; 10 à 6 questions, avec r4 neutre ; lettres N et S dans leurs pôles.
+- **Outils** : `content:check` et `content:figures:check` verts. `lot-lint` (`ENGINE=/home/user/engine`) ne signale que des « ligne-formule », qui visent un rendu de droite à gauche : sans objet pour un cours en français.

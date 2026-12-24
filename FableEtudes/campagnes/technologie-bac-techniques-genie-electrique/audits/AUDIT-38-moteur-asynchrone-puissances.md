@@ -13,7 +13,7 @@ Périmètre : `cours.md`, `resume.md`, `chapter.json`, `quiz.json`, exercices 01
 - **Données des missions** : conformes aux six transcriptions.
 - **Figures** : toutes rendues et regardées ; intersections justes, aucun texte superposé.
 - **Doublons** : aucun avec `physique-bac-techniques`. La mission 07 du chapitre 39 redonne 15 N·m, 950 tr/min, 1,49 kW et 2,9 A, réponses de la mission 09 : c'est la suite du même sujet, acceptable.
-- **Formes** : clé strictement la plus longue 0 %, la plus courte 0 %. Chaque mission a cinq questions ou plus, un tiers au moins hors choix simple. Sept notions. `content:check` et `content:figures:check` verts. `lot-lint.mjs` n'a pas tourné : il cherche le moteur dans `/home/user/yahia-quest-arena`.
+- **Formes** : clé strictement la plus longue 0 %, la plus courte 0 %. Chaque mission a cinq questions ou plus, un tiers au moins hors choix simple. Sept notions. `content:check` et `content:figures:check` verts. `lot-lint.mjs` : voir « Contre-contrôle ».
 
 ## MAJOR
 
@@ -84,3 +84,15 @@ La transcription n'imprime ni 7 ni 740. Dans les cinq énoncés, après « axe d
 | 08 | c · 1,6 · 1513 · 72,7 · 5 · 11 |
 | 09 | d · 1000 · 1492 · 95 · 2,94 |
 | 10 | a · 4 · 1056 · 1251 · 50 · 1406 · 351 · 75,1 |
+
+## Contre-contrôle (2026-12-24, après corrections)
+
+**Verdict : les 4 MAJOR sont levés, rien ne bloque la publication.** Les 64 questions restantes ont été comparées à mes réponses : 0 clé fausse. Les questions réécrites ont été résolues sans voir la clé (le diff des corrections, affiché dans le même lot, en montrait certaines : la seconde résolution est faite par script, à partir des données).
+
+- **M1 levé** : 08 a 5 questions, 09 en a 4, 10 en a 7. Aucun énoncé ne donne le résultat d'une autre. Les explications reprennent les étapes supprimées (Pa en 08, Pu en 09, g = 4 % en 10).
+- **10 Q7 (pjs + pfs)** : Pa = √3 × 400 × 3,5 × 0,58 = 1406,4 W ; Ptr = (1055,6 + 145) / 0,96 = 1250,6 W ; écart 155,8 W. Clé 156, tolérance 4 : juste, et distincte de Q6 (somme de toutes les pertes, 351 W).
+- **M2 levé** : quiz Q3 et cours ne parlent plus de frottements, de ventilation, d'entrefer ni du rôle de Q ou de S.
+- **M3 levé** : le piège dit « √3 fois trop faible ».
+- **M4 levé** : 03 Q3 (1125,8, tolérance 2) et Q5 (2217, tolérance 3) acceptent √3 ≈ 1,73.
+- **MINOR** (tous relus) : cos φ 0,20 et 0,94 ; 04 Q3 = 1455 tr/min ; 04 Q4 avec pertes constantes supposées inchangées ; 06 « courbes redessinées » ; 10 Q6 avec décimales.
+- **Outils** : `content:check` et `content:figures:check` verts. `lot-lint` (`ENGINE=/home/user/engine`) ne signale que des « ligne-formule », qui visent un rendu de droite à gauche : sans objet pour un cours en français.
