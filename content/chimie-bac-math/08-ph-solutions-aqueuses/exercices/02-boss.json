@@ -1,0 +1,112 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Dans la composition d'une solution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une solution d'une monobase faible B, de concentration 4,0·10⁻² mol·L⁻¹, a pour pH 11,00. En négligeant les ions de l'eau et avec τ_f très petit devant 1, calculer la constante de basicité K_b du couple BH⁺/B, en 10⁻⁵, arrondie au dixième.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.1,
+        "unit": "10⁻⁵"
+      },
+      "explanation": "[OH⁻] = 10^(11,00 − 14) = 1,0·10⁻³ mol·L⁻¹ = [BH⁺]. Alors [B] ≈ C (τ_f = 2,5·10⁻²) et K_b = [OH⁻]²/C = 1,0·10⁻⁶ / 4,0·10⁻² = 2,5·10⁻⁵ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois acides A₁H, A₂H et A₃H sont en solutions de même concentration : A₂H est fort, pKₐ(A₁H/A₁⁻) = 4,2 et pKₐ(A₃H/A₃⁻) = 9,2. Dans quel ordre de basicité croissante se rangent les bases conjuguées A₁⁻, A₂⁻ et A₃⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₃⁻ < A₁⁻ < A₂⁻"
+        },
+        {
+          "id": "b",
+          "text": "A₂⁻ < A₁⁻ < A₃⁻"
+        },
+        {
+          "id": "c",
+          "text": "A₁⁻ < A₂⁻ < A₃⁻"
+        },
+        {
+          "id": "d",
+          "text": "A₂⁻ < A₃⁻ < A₁⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Plus un acide est fort, plus sa base conjuguée est faible. A₂H est fort : A₂⁻ est inerte, la moins basique. Puis pKₐ 4,2 < 9,2 : A₁H est plus fort que A₃H, donc A₁⁻ est moins basique que A₃⁻ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide monochloroéthanoïque (pKₐ = 2,9) a pour pH 2,10 à 25 °C. L'acide étant trop ionisé pour utiliser l'approximation τ_f < 0,05, calculer sa concentration C sans approximation sur τ_f (ions de l'eau négligés), en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 5.8,
+        "tolerance": 0.1,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "[H₃O⁺] = 10^(−2,10) = 7,94·10⁻³ mol·L⁻¹ = [A⁻] et Kₐ = 10^(−2,9) = 1,26·10⁻³. Kₐ = [H₃O⁺][A⁻]/[AH] donne [AH] = [H₃O⁺]²/Kₐ = 5,0·10⁻² mol·L⁻¹. Donc C = [AH] + [A⁻] = 5,0·10⁻² + 0,79·10⁻² = 5,8·10⁻² mol·L⁻¹ ✓. Le τ_f vaut 0,14 : l'approximation aurait été fausse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux solutions, l'une d'acide benzoïque (pKₐ = 4,2), l'autre d'acide éthanoïque (pKₐ = 4,75), ont le même pH et sont toutes deux faiblement ionisées (ions de l'eau négligés). Calculer le rapport C(éthanoïque)/C(benzoïque) de leurs concentrations, arrondi au dixième.",
+      "answerKey": {
+        "value": 3.5,
+        "tolerance": 0.1
+      },
+      "explanation": "pH = ½ (pKₐ − log C) est le même : pKₐ₁ − log C₁ = pKₐ₂ − log C₂, donc log (C₂/C₁) = pKₐ₂ − pKₐ₁ = 0,55 et C₂/C₁ = 10^(0,55) = 3,5 ✓. L'acide le plus faible doit être le plus concentré pour atteindre le même pH.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer à 25 °C la concentration minimale d'une solution d'acide éthanoïque (pKₐ = 4,75) pour que l'approximation τ_f < 0,05 reste valable, en 10⁻³ mol·L⁻¹, arrondie au dixième (ions de l'eau négligés ; prendre log 0,05 = −1,30).",
+      "answerKey": {
+        "value": 7.1,
+        "tolerance": 0.2,
+        "unit": "10⁻³ mol·L⁻¹"
+      },
+      "explanation": "La limite est τ_f = 0,05 : τ_f = 10^(pH − pKₐ) donne pH = pKₐ − 1,30 = 3,45. Puis C = 10^(pKₐ − 2pH) = 10^(4,75 − 6,90) = 10^(−2,15) = 7,1·10⁻³ mol·L⁻¹ ✓. En dessous, l'acide est trop ionisé.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On dissout de l'éthanoate de sodium CH₃CO₂Na à la concentration C = 0,10 mol·L⁻¹, à 25 °C ; pKₐ(CH₃CO₂H/CH₃CO₂⁻) = 4,75. Parmi les affirmations sur la solution à l'équilibre, lesquelles sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Na⁺] = 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "[CH₃CO₂H] ≈ [OH⁻] ≈ 7,5·10⁻⁶ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "[OH⁻] = 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "[CH₃CO₂⁻] ≈ [Na⁺]"
+        },
+        {
+          "id": "e",
+          "text": "[CH₃CO₂H] = [H₃O⁺]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "pH = ½ (14 + 4,75 − 1) = 8,88, donc [OH⁻] = 10^(8,88 − 14) = 7,5·10⁻⁶ mol·L⁻¹ = [CH₃CO₂H] (ions de l'eau négligés). Na⁺ est inerte : [Na⁺] = C et [CH₃CO₂⁻] ≈ C. [OH⁻] = C serait le cas d'une base forte, et [H₃O⁺] ne vaut que 1,3·10⁻⁹.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Lire la pile sans la connaître",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une dent couverte d'or touche une cuillère en acier (surtout du fer) dans la bouche ; la salive contient des ions et du dioxygène dissous, et le fer est plus réducteur que l'or. Cocher toutes les affirmations exactes sur la micropile formée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La salive joue le rôle d'électrolyte."
+        },
+        {
+          "id": "b",
+          "text": "Le fer de la cuillère est l'anode."
+        },
+        {
+          "id": "c",
+          "text": "L'or s'oxyde et cède des électrons."
+        },
+        {
+          "id": "d",
+          "text": "Le contact entre l'or et l'acier joue le rôle du fil."
+        },
+        {
+          "id": "e",
+          "text": "Les électrons passent d'un métal à l'autre par la salive."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La salive contient des ions : c'est le conducteur ionique, l'électrolyte ✓. Le fer, plus réducteur que l'or, s'oxyde : la cuillère est l'anode ✓. Le contact des deux métaux laisse passer les électrons comme un fil ✓. L'or ne s'oxyde pas, il offre la surface où les électrons sont captés, et la salive ne conduit que par ses ions.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile au citron, lames de zinc et de cuivre, débite dans un milliampèremètre. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du dihydrogène peut se dégager sur la lame de cuivre."
+        },
+        {
+          "id": "b",
+          "text": "La lame de cuivre n'est pas attaquée."
+        },
+        {
+          "id": "c",
+          "text": "Une partie du zinc réagit aussi directement avec l'acide, à sa surface."
+        },
+        {
+          "id": "d",
+          "text": "Les électrons vont de la lame de cuivre à la lame de zinc à travers le jus."
+        },
+        {
+          "id": "e",
+          "text": "Dans le fil, le courant va de la lame de zinc vers la lame de cuivre."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le zinc cède des électrons qui passent par le fil et sont captés par H₃O⁺ du côté du cuivre, d'où H₂ ✓ ; le cuivre, moins réducteur que H₂, reste intact ✓ ; le zinc touche aussi le jus, donc une partie réagit en transfert direct ✓. Aucun électron ne traverse le jus, et le courant du fil va du cuivre, borne +, vers le zinc.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À concentrations égales, on observe : pour Pb | Pb²⁺ || Fe²⁺ | Fe, la borne + est à gauche ; pour Cu | Cu²⁺ || Pb²⁺ | Pb, le courant extérieur va du cuivre vers le plomb. Que donne la pile Cu | Cu²⁺ || Fe²⁺ | Fe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E > 0, réaction Fe + Cu²⁺ → Fe²⁺ + Cu",
+          "misconceptionTag": "phys.pile.borne-plus-supposee-a-droite"
+        },
+        {
+          "id": "b",
+          "text": "E < 0, réaction Fe + Cu²⁺ → Fe²⁺ + Cu"
+        },
+        {
+          "id": "c",
+          "text": "E < 0, réaction Cu + Fe²⁺ → Cu²⁺ + Fe",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "d",
+          "text": "E > 0, réaction Cu + Fe²⁺ → Cu²⁺ + Fe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Première pile : la borne + est le plomb, donc le fer s'oxyde, il est plus réducteur que le plomb. Seconde pile : le courant sort par la borne +, le cuivre, donc le plomb est plus réducteur que le cuivre. Ainsi Fe est plus réducteur que Cu : le fer s'oxyde, la borne + est à gauche, sur le cuivre, donc E < 0 et Fe + Cu²⁺ → Fe²⁺ + Cu ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On ne connaît pas les métaux X et Y de la pile X | X²⁺ || Y²⁺ | Y. Après un temps de fonctionnement, la lame de gauche a pris de la masse et celle de droite en a perdu. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec ce schéma, E est négative."
+        },
+        {
+          "id": "b",
+          "text": "Dans le fil, les électrons vont de la droite vers la gauche."
+        },
+        {
+          "id": "c",
+          "text": "La concentration en ions X²⁺ a diminué."
+        },
+        {
+          "id": "d",
+          "text": "Les ions K⁺ du pont migrent vers la droite."
+        },
+        {
+          "id": "e",
+          "text": "X est plus réducteur que Y."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La lame de gauche s'alourdit : X²⁺ s'y réduit, c'est la cathode, borne +. La lame de droite, Y, s'oxyde : c'est l'anode. La borne + est à gauche, donc E < 0 ✓ ; les électrons vont de Y vers X ✓ et les ions X²⁺ disparaissent ✓. Les ions K⁺ vont vers la cathode, à gauche, et c'est Y le plus réducteur.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "À concentrations égales, on mesure E > 0 pour M | M²⁺ || A²⁺ | A et E > 0 pour M | M²⁺ || B²⁺ | B. Cocher tout ce que ces deux mesures permettent d'affirmer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "M est plus réducteur que A."
+        },
+        {
+          "id": "b",
+          "text": "A est plus réducteur que B."
+        },
+        {
+          "id": "c",
+          "text": "La pile B | B²⁺ || M²⁺ | M a une f.é.m. négative."
+        },
+        {
+          "id": "d",
+          "text": "Quand la première pile débite, A se dépose sur la lame de A."
+        },
+        {
+          "id": "e",
+          "text": "La pile A | A²⁺ || B²⁺ | B a une f.é.m. positive."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "E > 0 place la borne + à droite : dans les deux piles, M s'oxyde, il est plus réducteur que A et que B ✓. Dans la première, les ions A²⁺ se réduisent sur la lame de A ✓. Dans B | B²⁺ || M²⁺ | M, c'est le métal de droite, M, qui s'oxyde : E < 0 ✓. Aucune des deux mesures ne compare A à B : ni leur classement ni le signe de la pile qui les associe ne sont connus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La réaction Zn + Ni²⁺ → Zn²⁺ + Ni est spontanée. Quel symbole représente une pile qui l'utilise et dont la f.é.m. est négative ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zn | Zn²⁺ || Ni²⁺ | Ni"
+        },
+        {
+          "id": "b",
+          "text": "Zn | Ni²⁺ || Zn²⁺ | Ni"
+        },
+        {
+          "id": "c",
+          "text": "Ni | Zn²⁺ || Ni²⁺ | Zn"
+        },
+        {
+          "id": "d",
+          "text": "Ni | Ni²⁺ || Zn²⁺ | Zn"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le zinc s'oxyde : sa lame est la borne −, le nickel la borne +. Une f.é.m. négative impose la borne + à gauche, donc la demi-pile de nickel à gauche : Ni | Ni²⁺ || Zn²⁺ | Zn ✓. Le schéma avec le zinc à gauche donne E > 0. Les deux autres écritures mettent un métal au contact des ions de l'autre métal.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -194,6 +194,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
+| chimie (`chimie-bac-math`) | ✅ validée R-7 (2026-12-24) | 12/12 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions sur 44 | — (réponses imprimées fausses signalées dans chaque chapitre de la fiche ; corrigés du Ministère à établir) |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
 | anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 40/42 | ❌ à faire | écrire 2 chapitre(s) ; missions d'examen |
@@ -222,7 +223,6 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Mathématiques | chimie | manuel `224432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir |
 | Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — trois scans sans couche texte (240 pages), à lire à l'image |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |

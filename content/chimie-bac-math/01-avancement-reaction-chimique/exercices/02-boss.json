@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des mélanges",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Du zinc réagit avec un acide : Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O. La solution contient au départ 1,0×10⁻² mol d'ions H₃O⁺. À la date t, on a recueilli 72,0 mL de H₂ (supposé parfait) à P = 1,013×10⁵ Pa et T = 293 K, avec R = 8,314 J·mol⁻¹·K⁻¹. Quelle quantité de H₃O⁺ reste-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0×10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "4,0×10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "6,0×10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "7,0×10⁻³ mol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(H₂) = PV / RT = 1,013×10⁵ × 72,0×10⁻⁶ / (8,314 × 293) = 3,0×10⁻³ mol, donc x = 3,0×10⁻³ mol. H₃O⁺ a le coefficient 2 : il reste 1,0×10⁻² − 2 × 3,0×10⁻³ = 4,0×10⁻³ mol. La valeur 7,0×10⁻³ mol retranche x sans le coefficient, 6,0×10⁻³ mol est la quantité disparue et 3,0×10⁻³ mol est x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 20,0 mL de Na₂S₂O₈ à 0,050 mol·L⁻¹ et 80,0 mL de KI à 0,10 mol·L⁻¹ ; la réaction S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ est totale. Une fois qu'elle est terminée, on ajoute encore 40,0 mL de la même solution de Na₂S₂O₈. Quelle quantité totale de I₂ s'est formée à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0×10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "2,0×10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "3,0×10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "4,0×10⁻³ mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Premier mélange : 1,0×10⁻³ mol de S₂O₈²⁻ pour 8,0×10⁻³ mol d'I⁻, donc 1,0×10⁻³ mol de I₂ et il reste 6,0×10⁻³ mol d'I⁻. L'ajout apporte 2,0×10⁻³ mol de S₂O₈²⁻, inférieur à la borne 3,0×10⁻³ mol : il forme 2,0×10⁻³ mol de I₂. Au total 3,0×10⁻³ mol. La valeur 4,0×10⁻³ suppose tout I⁻ consommé. 1,0×10⁻³ oublie le second ajout et 2,0×10⁻³ oublie le premier mélange.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange en une seule phase, à volume constant, contient au départ S₂O₈²⁻ à 0,020 mol·L⁻¹ et I⁻ à 0,10 mol·L⁻¹ : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂. À la date t, [I⁻] = 0,070 mol·L⁻¹. Calculer la concentration restante en S₂O₈²⁻, en mol·L⁻¹ (nombre décimal).",
+      "answerKey": {
+        "value": 0.005,
+        "tolerance": 0.0002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "I⁻ a le coefficient 2 : y = (0,10 − 0,070) / 2 = 0,015 mol·L⁻¹. S₂O₈²⁻ a le coefficient 1 : il en reste 0,020 − 0,015 = 0,005 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange 30,0 mL de diiode I₂ à 0,020 mol·L⁻¹ et 20,0 mL de thiosulfate Na₂S₂O₃ à 0,080 mol·L⁻¹. La réaction I₂ + 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 I⁻ est totale. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le diiode est le réactif limitant"
+        },
+        {
+          "id": "b",
+          "text": "La solution finale reste brune"
+        },
+        {
+          "id": "c",
+          "text": "Il reste 4,0×10⁻⁴ mol de thiosulfate"
+        },
+        {
+          "id": "d",
+          "text": "L'avancement final vaut 8,0×10⁻⁴ mol"
+        },
+        {
+          "id": "e",
+          "text": "Il s'est formé 1,2×10⁻³ mol d'ions I⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "n_i(I₂) = 6,0×10⁻⁴ mol et n_i(S₂O₃²⁻) = 1,6×10⁻³ mol ; les bornes sont 6,0×10⁻⁴ et 8,0×10⁻⁴ mol, donc x_f = 6,0×10⁻⁴ mol : I₂ est limitant et la couleur brune disparaît. Il reste 1,6×10⁻³ − 1,2×10⁻³ = 4,0×10⁻⁴ mol de thiosulfate et il s'est formé 2 × 6,0×10⁻⁴ = 1,2×10⁻³ mol d'I⁻. La valeur 8,0×10⁻⁴ mol est la borne du réactif en excès.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 20,0 mL de K₂Cr₂O₇ à 0,025 mol·L⁻¹ et 30,0 mL d'une solution d'ions Fe²⁺ de concentration C inconnue, en milieu acide. La réaction Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H₃O⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 21 H₂O est totale. À la fin, [Fe³⁺] = 0,030 mol·L⁻¹ et il reste des ions Cr₂O₇²⁻. Calculer C, en mol·L⁻¹ (nombre décimal).",
+      "answerKey": {
+        "value": 0.05,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Le volume du mélange est 50,0 mL : n(Fe³⁺) = 0,030 × 0,0500 = 1,5×10⁻³ mol, de coefficient 6, donc x_f = 2,5×10⁻⁴ mol. Il reste du dichromate (5,0×10⁻⁴ mol au départ) : Fe²⁺ est le limitant, tout consommé, n_i(Fe²⁺) = 6 × x_f = 1,5×10⁻³ mol. D'où C = 1,5×10⁻³ / 0,0300 = 0,050 mol·L⁻¹, soit 0,05.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Du zinc en excès réagit avec un acide : Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O, transformation totale de t₁/₂ = 3 min. À 3 min, on a recueilli 24 mL de H₂ (volume molaire : 24,0 L·mol⁻¹). Quelle était la quantité initiale d'ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0×10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "2,0×10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "4,0×10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "8,0×10⁻³ mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À t₁/₂, x = 24×10⁻³ / 24,0 = 1,0×10⁻³ mol = x_f / 2, donc x_f = 2,0×10⁻³ mol. H₃O⁺, limitant, a le coefficient 2 : n_i = 2 × x_f = 4,0×10⁻³ mol. La valeur 2,0×10⁻³ mol oublie un des deux facteurs 2, 1,0×10⁻³ mol oublie les deux et 8,0×10⁻³ mol en ajoute un de trop.",
+      "difficulty": 3
+    }
+  ]
+}
