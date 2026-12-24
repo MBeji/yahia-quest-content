@@ -492,7 +492,7 @@ On pince les deux carotides communes, en amont des sinus carotidiens, et on enre
 1. Analyser : le pincement fait baisser la pression dans le sinus, et le nerf de Héring envoie très peu de PA (aucun à 40 mm Hg, des PA espacés à 60, plus serrés à 100 : tracés d'illustration). Interpréter : la baisse de pression est détectée et codée par une fréquence faible.
 2. Analyser : le rythme cardiaque s'accélère et la pression de l'ensemble de l'organisme augmente. Interpréter : la baisse du message sensitif déclenche une correction.
 3. Vérifier le rôle du centre : après destruction d'une zone du bulbe, on observe accélération, vasoconstriction, sécrétion accrue d'adrénaline et hypertension. Interpréter : cette zone freinait en permanence le centre vasomoteur, qui commande aussi la médullosurrénale.
-4. Conclure : la levée d'inhibition remonte la pression.
+4. Conclure : la levée de l'inhibition du centre vasomoteur fait remonter la pression.
 
 :::
 
