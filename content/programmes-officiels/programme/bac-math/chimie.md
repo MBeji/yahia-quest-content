@@ -3058,6 +3058,8 @@ précipitation des sulfures métalliques. (Pas de corrigé.)
   - p.167 : ClO⁻ Kb = 3,12.10⁻⁸, pKb = 7,50 (ce sont Ka et pKa) contre 3,16.10⁻⁷ et 6,50 p.166 et 169 ; CH₃CO₂⁻
     Kb = 5,50.10⁻¹⁰ (p.167) contre 5,60.10⁻¹⁰ (p.165–166).
   - Ex.8 2.b : réponse Kb = 6,3.10⁻⁴ **fausse** (pKa = 10,7 ⇒ Kb = 5,0.10⁻⁴).
+  - Ex.7 q.2 : l'ionisation de NH₃ dans l'eau donnée « exothermique » est **légèrement endothermique** (≈ +4 kJ.mol⁻¹,
+    d'après les enthalpies de formation usuelles, hors manuel) ; la donnée et la réponse 2.b ne sont pas à reprendre.
   - p.152 : K = 2.10⁻¹⁵ incohérent avec les pKa du manuel (2.10⁻¹⁸) ; p.163 : acide benzoïque Ka = 6,3.10⁻⁴, pKa = 3,20
     (valeur admise 6,3.10⁻⁵ ; 4,20). À ne pas reprendre comme données d'exercice.
   - p.164 : CH₃OH pKa = 16 (exemple) contre 15,90 (tableau) ; seuil « 55,5 » contre Ka = 55,35.
