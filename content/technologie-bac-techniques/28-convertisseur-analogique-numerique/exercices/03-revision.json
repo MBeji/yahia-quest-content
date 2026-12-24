@@ -117,27 +117,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une consigne Tc (réelle) varie de façon affine de 5 °C (N = 0) à 65 °C (N = 1023), valeurs d'illustration. Quelle instruction MikroC la calcule à partir de N ?",
+      "prompt": "Une consigne Tc (réelle) varie de façon affine de 5 °C (N = 0) à 45 °C (N = 1023), valeurs d'illustration. Quelle instruction MikroC la calcule à partir de N ?",
       "options": [
         {
           "id": "a",
-          "text": "Tc = (65.0 / 1023.0) * N + 5;"
+          "text": "Tc = (45.0 / 1023.0) * N + 5;"
         },
         {
           "id": "b",
-          "text": "Tc = (60.0 / 1023.0) * N - 5;"
+          "text": "Tc = (40.0 / 1023.0) * N - 5;"
         },
         {
           "id": "c",
-          "text": "Tc = (1023.0 / 60.0) * N + 5;"
+          "text": "Tc = (1023.0 / 40.0) * N + 5;"
         },
         {
           "id": "d",
-          "text": "Tc = (60.0 / 1023.0) * N + 5;"
+          "text": "Tc = (40.0 / 1023.0) * N + 5;"
         }
       ],
       "correctOption": "d",
-      "explanation": "b est la valeur pour N = 0, soit 5, et a est la plage divisée par 1023 : (65 − 5)/1023, que le code écrit 60.0 / 1023.0. Avec 65 au numérateur, on atteindrait 70 °C ; le rapport inversé donne des valeurs énormes.",
+      "explanation": "b est la valeur pour N = 0, soit 5, et a est la plage divisée par 1023 : (45 − 5)/1023, que le code écrit 40.0 / 1023.0. Avec 45 au numérateur, on atteindrait 50 °C ; le rapport inversé donne des valeurs énormes.",
       "difficulty": 2
     },
     {

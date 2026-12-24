@@ -55,6 +55,30 @@
       "difficulty": 1
     },
     {
+      "prompt": "Machine à pain (bac 2015, session principale). Un PIC16F876A, programmé en MikroPascal, a sur son port A un capteur (RA0) et les boutons Menu (RA2), « + » (RA3), « − » (RA4) et Start (RA5). La variable menu est testée par « if menu=1 ». Quelle déclaration convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "menu : sbit at RB2_bit;"
+        },
+        {
+          "id": "b",
+          "text": "menu : sbit at RA3_bit;"
+        },
+        {
+          "id": "c",
+          "text": "menu : sbit at RA2_bit;"
+        },
+        {
+          "id": "d",
+          "text": "menu : sbit at TRISA2_bit;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bouton Menu est relié à RA2 : la variable désigne ce bit du port A. TRISA2_bit ne donne que le sens de la broche, et RA3 est le bouton « + ».",
+      "difficulty": 1
+    },
+    {
       "type": "numeric",
       "prompt": "Machine à pain (bac 2015). Sur le port C d'un PIC16F876A : RC0 commande l'avertisseur, RC2 la résistance chauffante, RC6 et RC7 le moteur ; les broches non connectées sont considérées comme des entrées. Un bit de TRISC à 1 met la broche en entrée. Quelle valeur décimale faut-il écrire dans TRISC ?",
       "answerKey": {
@@ -69,7 +93,7 @@
       "options": [
         {
           "id": "l1",
-          "text": "LCD_EN"
+          "text": "LCD_D6_Direction"
         },
         {
           "id": "l2",
@@ -85,7 +109,7 @@
         },
         {
           "id": "r1",
-          "text": "RB1_bit"
+          "text": "TRISB4_bit"
         },
         {
           "id": "r2",
@@ -120,31 +144,7 @@
           ]
         ]
       },
-      "explanation": "E est sur RB1 et D4 sur RB2. Les déclarations « Direction » désignent le bit de TRISB de la même broche : D5 est sur RB3, donc TRISB3_bit ; D7 est sur RB5, donc TRISB5_bit.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Machine à pain (bac 2015, session principale). Un PIC16F876A, programmé en MikroPascal, a sur son port A un capteur (RA0) et les boutons Menu (RA2), « + » (RA3), « − » (RA4) et Start (RA5). La variable menu est testée par « if menu=1 ». Quelle déclaration convient ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "menu : sbit at RB2_bit;"
-        },
-        {
-          "id": "b",
-          "text": "menu : sbit at RA3_bit;"
-        },
-        {
-          "id": "c",
-          "text": "menu : sbit at RA2_bit;"
-        },
-        {
-          "id": "d",
-          "text": "menu : sbit at TRISA2_bit;"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Le bouton Menu est relié à RA2 : la variable désigne ce bit du port A. TRISA2_bit ne donne que le sens de la broche, et RA3 est le bouton « + ».",
+      "explanation": "D4 est sur RB2, D6 sur RB4. Les déclarations « Direction » désignent le bit de TRISB de la même broche : D5 est sur RB3, donc TRISB3_bit ; D7 est sur RB5, donc TRISB5_bit. D6 est sur RB4, donc TRISB4_bit.",
       "difficulty": 2
     },
     {

@@ -45,7 +45,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un capteur est branché sur RA0 et une LED sur RC0. Le programme contient :\nTRISA = 0x00;\nTRISC = 0x00;\nADC_Init();\nADCON1 = 0x87;\nunsigned int N, déclaré avant main ;\npuis, dans while (1) : N = ADC_Read(0); et l'allumage de la LED selon N.\nIl ne mesure rien de correct. Quelles corrections faut-il faire ?",
+      "prompt": "Un capteur est branché sur RA0 et une LED sur RC0. N est déclaré en unsigned int avant main. Le programme contient :\nTRISA = 0x00;\nTRISC = 0x00;\nADC_Init();\nADCON1 = 0x87;\npuis, dans while (1) : N = ADC_Read(0); et l'allumage de la LED selon N.\nIl ne mesure rien de correct. Quelles corrections faut-il faire ?",
       "options": [
         {
           "id": "a",
@@ -79,11 +79,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un programme exécute IntToStr(N, txt); puis lcd_out(2, 3, txt); . Le texte produit a toujours six caractères, complétés par des espaces à gauche. Pour N = 75, en quelle colonne apparaît le chiffre 7 ?",
+      "prompt": "Un programme exécute IntToStr(N, txt); puis lcd_out(2, 5, txt); . Le texte produit a toujours six caractères, complétés par des espaces à gauche. Pour N = 640, en quelle colonne apparaît le chiffre 6 ?",
       "answerKey": {
-        "value": 7
+        "value": 8
       },
-      "explanation": "Le texte de 75 est « 4 espaces puis 75 ». Il commence en colonne 3 : les espaces occupent les colonnes 3 à 6, le 7 tombe en colonne 7 et le 5 en colonne 8.",
+      "explanation": "Le texte de 640 est « 3 espaces puis 640 ». Il commence en colonne 5 : les espaces occupent les colonnes 5 à 7, le 6 tombe en colonne 8.",
       "difficulty": 3
     },
     {

@@ -179,7 +179,7 @@ FP3 doit allumer le voyant quand la distance restante devient inférieure au min
 Quel circuit dit lequel de deux nombres est le plus grand ?
 
 ::: definition Comparateur 4 bits
-Le **7485** compare les mots A et B de 4 bits et active une sortie : **QA>B**, **QA=B** ou **QA<B**. Il possède aussi trois **entrées de mise en cascade** A>B, A=B et A<B. Si les mots diffèrent, la réponse ne dépend que d'eux. S'ils sont égaux, elle dépend de ces entrées : la sortie QA=B ne prend 1 que si l'entrée A=B est à 1.
+Le **7485** compare les mots A et B de 4 bits et, en câblage normal, active une sortie : **QA>B**, **QA=B** ou **QA<B**. Il possède aussi trois **entrées de mise en cascade** A>B, A=B et A<B. Si les mots diffèrent, la réponse ne dépend que d'eux. S'ils sont égaux, elle dépend de ces entrées : la sortie QA=B ne prend 1 que si l'entrée A=B est à 1.
 :::
 
 | Comparaison des mots | Entrées de cascade | Sortie à 1 |
@@ -189,6 +189,12 @@ Le **7485** compare les mots A et B de 4 bits et active une sortie : **QA>B**, *
 | A = B | A=B à 1 | QA=B |
 | A = B | A>B seule à 1 | QA>B |
 | A = B | A<B seule à 1 | QA<B |
+| A = B | A>B et A<B à 1, A=B à 0 | aucune |
+| A = B | les trois à 0 | QA>B et QA<B |
+
+Les deux dernières lignes sont des câblages anormaux : on les reconnaît à zéro ou deux sorties actives.
+
+Broches : A0 à A3 en 10, 12, 13, 15 ; B0 à B3 en 9, 11, 14, 1 ; entrées de cascade A<B 2, A=B 3, A>B 4 ; sorties QA<B 7, QA=B 6, QA>B 5.
 
 ::: exemple Comparer 1001 et 0110
 1. **Comparer les poids forts** : A3 = 1 et B3 = 0.

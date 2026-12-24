@@ -116,27 +116,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un programme MikroC compare Nr et Nm dans une boucle while (EV == 1) et allume H1 si Nr > Nm, H2 si égalité, H3 si Nr < Nm. Avec EV = 1, Nr = 40 et Nm = 55, puis EV passe à 0 et Nr devient 90. Quel est l'état des LED ?",
+      "prompt": "Un programme MikroC compare Nr et Nm dans une boucle while (EV == 1) et allume H1 si Nr > Nm, H2 si égalité, H3 si Nr < Nm. Avec EV = 1, Nr = 40 et Nm = 55. EV passe à 0 et Nr devient 90. EV repasse à 1, puis revient à 0, et Nm devient 120. Quel est l'état final des LED ?",
       "options": [
         {
           "id": "a",
-          "text": "H1 est devenue la seule allumée"
+          "text": "H1 est la seule allumée"
         },
         {
           "id": "b",
-          "text": "H2 est devenue la seule allumée"
+          "text": "H2 est la seule allumée"
         },
         {
           "id": "c",
-          "text": "H3 est restée la seule allumée"
+          "text": "H3 est la seule allumée"
         },
         {
           "id": "d",
-          "text": "Les trois LED se sont éteintes"
+          "text": "Les trois LED sont éteintes"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Avec EV = 1, 40 < 55 allume H3 seule. Quand EV vaut 0, la boucle de comparaison n'est plus exécutée : aucune ligne ne modifie les LED, qui gardent leur état. La nouvelle valeur 90 n'est pas prise en compte.",
+      "correctOption": "a",
+      "explanation": "D'abord 40 < 55 allume H3. Quand EV repasse à 1, la comparaison reprend avec 90 > 55 : H1 seule. EV revenu à 0, plus aucune ligne ne modifie les LED, et le passage de Nm à 120 n'est pas pris en compte.",
       "difficulty": 3
     }
   ]
