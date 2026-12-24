@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 1 ⭐⭐ : fonction définie par une intégrale, signe et comparaison avec le logarithme",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Quelle est l'expression de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = cos² x / x − cos² 1"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −2 sin x cos x / x"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = cos² x / x"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = sin² x / x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction t ↦ cos² t / t est continue sur ]0 ; +∞[ : f est sa primitive qui s'annule en 1, donc f′(x) = cos² x / x ✓. Piège classique : retrancher la valeur de l'intégrande en 1, dériver seulement le cos² (en laissant t au dénominateur), ou remplacer cos² par sin².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. On considère l'affirmation : « pour tout x > 0, f′(x) ≥ 0 ». Quelle réponse est correcte et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : cos² x ≥ 0 et x > 0, donc le quotient cos² x / x est positif ou nul"
+        },
+        {
+          "id": "b",
+          "text": "Faux : cos x change de signe, donc le quotient cos² x / x aussi"
+        },
+        {
+          "id": "c",
+          "text": "Faux : f′(π/2) = 0 puisque cos(π/2) = 0, donc l'inégalité f′(x) ≥ 0 ne tient pas partout"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : f′(x) > 0 strictement, car un carré n'est jamais nul"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = cos² x / x : le numérateur est un carré, donc positif ou nul, et le dénominateur x est strictement positif sur ]0 ; +∞[ ✓. La dérivée s'annule en π/2 + kπ, ce qui ne contredit pas une inégalité large. Piège classique : juger le signe de cos au lieu de celui de cos², ou confondre ≥ et >.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. On considère l'affirmation : « pour tout x > 0, f(x) ≥ 0 ». Quelle réponse est correcte et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : l'intégrale d'une fonction positive est positive quelles que soient les bornes"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : f est croissante sur ]0 ; +∞[, donc f(x) ≥ f(1) = 0 pour tout x > 0"
+        },
+        {
+          "id": "c",
+          "text": "Faux : f est décroissante sur ]0 ; 1[, donc f(x) < f(1) = 0 sur cet intervalle"
+        },
+        {
+          "id": "d",
+          "text": "Faux : pour 0 < x < 1, f(x) = −∫ de x à 1 de (cos² t / t) dt < 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 0 < x < 1, les bornes sont dans le désordre : f(x) = −∫ de x à 1 de (cos² t / t) dt. Sur [x ; 1] ⊂ ]0 ; 1], cos t > 0, l'intégrande est strictement positif, donc f(x) < 0 ✓. Piège classique : appliquer la positivité de l'intégrale sans regarder l'ordre des bornes, écrire f(x) ≥ f(1) pour x < 1 alors que la croissance donne l'inverse, ou dire f décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel t de l'intervalle [1 ; 2], quel encadrement de cos² t / t permet de comparer ∫ de 1 à 2 de (cos² t / t) dt à ln 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/t ≤ cos² t / t ≤ 2/t, car cos² t est dans [1 ; 2]"
+        },
+        {
+          "id": "b",
+          "text": "0 ≤ cos² t / t ≤ 1/t, car cos² t est dans [0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "cos² t ≤ cos² t / t ≤ 1/t, car 1/t ≥ 1 sur [1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "−1/t ≤ cos² t / t ≤ 0, car cos t < 0 sur [1 ; 2]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour tout réel t, 0 ≤ cos² t ≤ 1 ; on divise par t > 0 : 0 ≤ cos² t / t ≤ 1/t ✓. Piège classique : mal borner un carré de cosinus, ou croire 1/t ≥ 1 quand t ≥ 1 (c'est l'inverse).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose f(2) = ∫ de 1 à 2 de (cos² t / t) dt. On considère l'affirmation : « f(2) ≤ ln 2 ». Quelle réponse est correcte et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : on intègre cos² t / t ≥ 1/t de 1 à 2, donc f(2) ≥ ln 2"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : cos² 2 / 2 ≤ ln 2, et le nombre f(2) est la valeur de l'intégrande au point 2"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : on intègre cos² t / t ≤ 1/t de 1 à 2, et ∫ de 1 à 2 de dt/t = ln 2"
+        },
+        {
+          "id": "d",
+          "text": "Faux : ∫ de 1 à 2 de dt/t vaut 1/2 − 1, qui est négatif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [1 ; 2], cos² t / t ≤ 1/t. Les bornes étant dans l'ordre croissant, l'intégration conserve l'inégalité : f(2) ≤ ∫ de 1 à 2 de dt/t = ln 2 − ln 1 = ln 2 ✓. Piège classique : renverser la majoration, confondre l'intégrale avec la valeur de l'intégrande, ou prendre pour primitive de 1/t une puissance de t.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Soit x un réel tel que 0 < x < 1. Quelle comparaison de f(x) avec ln x obtient-on en intégrant 0 ≤ cos² t / t ≤ 1/t sur [x ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ f(x) ≤ ln x"
+        },
+        {
+          "id": "b",
+          "text": "f(x) ≤ ln x < 0"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ f(x) ≤ −ln x"
+        },
+        {
+          "id": "d",
+          "text": "ln x ≤ f(x) ≤ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En intégrant de x à 1 (bornes croissantes) : 0 ≤ ∫ de x à 1 de (cos² t / t) dt ≤ ∫ de x à 1 de dt/t = −ln x. Or f(x) est l'opposé de cette intégrale : ln x ≤ f(x) ≤ 0 ✓. Piège classique : oublier l'opposé dû aux bornes, ou ne pas renverser les inégalités en multipliant par −1.",
+      "difficulty": 3
+    }
+  ]
+}
