@@ -1,0 +1,142 @@
+{
+  "title": "⭐ Exercice : reconnaître les acteurs d'une pile",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une lame d'aluminium plonge dans une solution de nitrate d'argent. Les couples en jeu sont Al³⁺/Al et Ag⁺/Ag. Dans le bilan Al + x Ag⁺ → Al³⁺ + x Ag, quelle est la valeur de x ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "ions Ag⁺"
+      },
+      "explanation": "L'atome d'aluminium cède 3 électrons : Al → Al³⁺ + 3 e⁻. Chaque ion Ag⁺ n'en reçoit qu'un : Ag⁺ + e⁻ → Ag. Il faut donc 3 ions Ag⁺ pour capter tous les électrons, d'où x = 3 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans la pile au citron formée d'une lame de zinc et d'une lame de cuivre, quel rôle joue le jus de citron ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "conducteur électronique, qui mène les électrons d'une lame à l'autre",
+          "misconceptionTag": "phys.pile.electrons-dans-pont"
+        },
+        {
+          "id": "b",
+          "text": "conducteur ionique, qui contient les ions H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "source d'énergie qui débite sans aucune réaction chimique"
+        },
+        {
+          "id": "d",
+          "text": "isolant qui empêche les deux lames de réagir avec quoi que ce soit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le jus est une solution d'électrolyte : il contient des ions, dont H₃O⁺ qui captent les électrons cédés par le zinc ✓. Les électrons circulent dans le fil, pas dans le jus. Le courant vient de la réaction redox spontanée et non du jus seul, et l'acide réagit bel et bien avec le zinc.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Par quoi peut-on remplacer le pont salin de la pile Daniell sans que le montage cesse d'être une pile Daniell ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un fil de cuivre"
+        },
+        {
+          "id": "b",
+          "text": "une lame de zinc"
+        },
+        {
+          "id": "c",
+          "text": "une baguette de verre"
+        },
+        {
+          "id": "d",
+          "text": "un vase poreux"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un vase (ou une paroi) poreux laisse passer les ions entre les deux solutions tout en limitant leur mélange, exactement comme le pont salin ✓. Un fil de cuivre ou une lame de zinc conduisent par des électrons et n'assurent pas la migration des ions, et le verre n'est pas conducteur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La pile Fe | Fe²⁺ || Zn²⁺ | Zn débite. La solution verdâtre d'ions Fe²⁺ se décolore. Quels sont le signe de E et le métal qui s'oxyde ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E < 0 et le zinc s'oxyde"
+        },
+        {
+          "id": "b",
+          "text": "E > 0 et le fer s'oxyde"
+        },
+        {
+          "id": "c",
+          "text": "E < 0 et le fer s'oxyde"
+        },
+        {
+          "id": "d",
+          "text": "E > 0 et le zinc s'oxyde"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La décoloration montre que les ions Fe²⁺ disparaissent : ils sont réduits en fer, la lame de fer est la cathode, borne +. Le zinc s'oxyde. La borne + est donc à gauche dans le schéma, et E = V_D − V_G est négative ✓. Un fer qui s'oxyderait ferait au contraire apparaître des ions Fe²⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la pile Cu | Cu²⁺ (1,0 mol·L⁻¹) || Pb²⁺ (1,0 mol·L⁻¹) | Pb, le courant va, dans le circuit extérieur, de la lame de cuivre vers la lame de plomb. Que se passe-t-il sur la lame de plomb ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pb²⁺ + 2 e⁻ → Pb"
+        },
+        {
+          "id": "b",
+          "text": "Cu²⁺ + 2 e⁻ → Cu"
+        },
+        {
+          "id": "c",
+          "text": "Pb → Pb²⁺ + 2 e⁻"
+        },
+        {
+          "id": "d",
+          "text": "Pb + 2 e⁻ → Pb²⁺",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant sort d'une pile par sa borne + : le cuivre est la borne +, le plomb la borne −, donc l'anode. Le plomb s'oxyde : Pb → Pb²⁺ + 2 e⁻ ✓. Le dépôt de plomb serait une réduction, réservée à la cathode ; les ions Cu²⁺ sont dans l'autre compartiment ; et l'oxydation cède des électrons, elle n'en capte pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève remplace le pont salin d'une pile Daniell par un fil de cuivre plongeant dans les deux béchers : la pile ne débite pas. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cuivre, peu réducteur, bloque la réaction d'oxydation du zinc"
+        },
+        {
+          "id": "b",
+          "text": "Un métal ne conduit que par des électrons et ne laisse passer aucun ion"
+        },
+        {
+          "id": "c",
+          "text": "Le fil laisse les deux solutions se mélanger et s'annuler"
+        },
+        {
+          "id": "d",
+          "text": "Les électrons traversent le fil trop vite pour les solutions"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre les deux compartiments, le courant doit être porté par des ions, qui migrent et gardent chaque solution neutre. Un fil métallique ne transporte que des électrons : la boucle ionique n'est pas fermée ✓. Le fil ne change pas la nature des métaux des électrodes, ne mélange pas les solutions, et la vitesse des électrons n'est pas en cause.",
+      "difficulty": 2
+    }
+  ]
+}

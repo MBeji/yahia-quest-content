@@ -1,0 +1,179 @@
+{
+  "title": "⭐ Exercice : Suivre le courant dans la pile",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque pile alcaline à la pièce qui constitue son pôle positif.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Pile à oxyde de manganèse"
+        },
+        {
+          "id": "l2",
+          "text": "Pile à oxyde d'argent"
+        },
+        {
+          "id": "l3",
+          "text": "Pile à oxyde de mercure"
+        },
+        {
+          "id": "r1",
+          "text": "Électrode de graphite"
+        },
+        {
+          "id": "r2",
+          "text": "Boîtier en acier"
+        },
+        {
+          "id": "r3",
+          "text": "Électrode d'argent"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le boîtier en acier entoure le mélange au dioxyde de manganèse ; la pile à oxyde d'argent a une électrode en argent, celle à oxyde de mercure une électrode en graphite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans la pile alcaline à oxyde de manganèse, pourquoi le zinc est-il utilisé en poudre autour du clou ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour abaisser la résistance du mélange de la borne +"
+        },
+        {
+          "id": "b",
+          "text": "Pour offrir une grande surface de contact à la réaction"
+        },
+        {
+          "id": "c",
+          "text": "Pour empêcher les deux couples de se mélanger"
+        },
+        {
+          "id": "d",
+          "text": "Pour servir de collecteur relié à la borne négative"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Divisé en grains, le zinc présente une grande surface à la solution. La résistance du mélange de la borne + est diminuée par le graphite, la séparation est assurée par la feuille imbibée et le collecteur est le clou.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "La pile à oxyde de manganèse débite. Remettre dans l'ordre le trajet des électrons, depuis leur départ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils parcourent le circuit extérieur"
+        },
+        {
+          "id": "b",
+          "text": "Le clou en acier les collecte"
+        },
+        {
+          "id": "c",
+          "text": "Le dioxyde de manganèse les capte"
+        },
+        {
+          "id": "d",
+          "text": "Le zinc en poudre les cède"
+        },
+        {
+          "id": "e",
+          "text": "Ils arrivent au boîtier en acier"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "e",
+          "c"
+        ]
+      },
+      "explanation": "Le zinc s'oxyde et cède les électrons ; le clou les conduit à la borne − ; ils passent par le circuit extérieur, atteignent le boîtier à la borne + et sont captés par MnO₂.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile à oxyde d'argent débite. Cocher toutes les espèces consommées par la réaction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zn"
+        },
+        {
+          "id": "b",
+          "text": "Ag"
+        },
+        {
+          "id": "c",
+          "text": "Ag₂O"
+        },
+        {
+          "id": "d",
+          "text": "OH⁻"
+        },
+        {
+          "id": "e",
+          "text": "H₂O"
+        },
+        {
+          "id": "f",
+          "text": "Zn(OH)₄²⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Zn + Ag₂O + 2 OH⁻ + H₂O → Zn(OH)₄²⁻ + 2 Ag : les quatre réactifs disparaissent, l'argent et l'ion Zn(OH)₄²⁻ se forment.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile bouton à oxyde de mercure a formé 0,803 g de mercure. Quelle quantité d'électrons a circulé, en mmol ? M(Hg) = 200,6 g·mol⁻¹. Donner la valeur au dixième.",
+      "answerKey": {
+        "value": 8.0,
+        "tolerance": 0.05
+      },
+      "explanation": "n(Hg) = 0,803 / 200,6 = 4,00·10⁻³ mol. La demi-équation HgO + 2 e⁻ + H₂O → Hg + 2 OH⁻ demande 2 électrons par atome de mercure : n(e⁻) = 8,0 mmol.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur doit fonctionner 2,0 ans avec une pile de capacité 45 mA·h. Quelle intensité moyenne maximale peut-il consommer, en µA ? Prendre 1 an = 365 jours et donner la valeur au dixième.",
+      "answerKey": {
+        "value": 2.6,
+        "tolerance": 0.05
+      },
+      "explanation": "La durée vaut 2,0 × 365 × 24 = 17 520 h. I = Q / Δt = 45 / 17 520 ≈ 2,6·10⁻³ mA, soit 2,6 µA.",
+      "difficulty": 2
+    }
+  ]
+}

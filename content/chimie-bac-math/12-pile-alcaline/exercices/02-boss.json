@@ -1,0 +1,119 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Enquête sur une pile inconnue",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une pile bouton alcaline contient soit de l'oxyde d'argent Ag₂O, soit de l'oxyde de mercure HgO. Après décharge, 65,4 mg de zinc ont disparu et 216 mg de métal se sont formés à la borne +. Données en g·mol⁻¹ : Zn = 65,4 ; Ag = 107,9 ; Hg = 200,6. Que contenait-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De l'oxyde de mercure, avec 1 mmol de métal formé"
+        },
+        {
+          "id": "b",
+          "text": "De l'oxyde d'argent, avec 1 mmol de métal formé",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "De l'oxyde de mercure, avec 2 mmol de métal formé"
+        },
+        {
+          "id": "d",
+          "text": "De l'oxyde d'argent, avec 2 mmol de métal formé"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il a réagi 1,00 mmol de zinc, soit 2 mmol d'électrons. Avec Ag₂O, ils donnent 2 mmol d'argent, soit 216 mg. Avec HgO, ils ne donneraient que 1 mmol de mercure, soit 201 mg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile à oxyde de manganèse (modèle d'illustration) contient 5,0 mL de potasse à 8,0 mol·L⁻¹. Elle débite jusqu'à consommer 5,0 mmol de zinc, sans variation de volume. Quelle est alors la concentration des ions OH⁻, en mol·L⁻¹ ? Donner la valeur au dixième.",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05
+      },
+      "explanation": "Au départ, n(OH⁻) = 8,0 × 5,0 = 40 mmol. Le bilan Zn + 2 OH⁻ + 2 MnO₂ + 2 H₂O → Zn(OH)₄²⁻ + 2 MnOOH consomme 2 OH⁻ par atome de zinc, soit 10 mmol. Il reste 30 mmol dans 5,0 mL : 6,0 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile bouton à oxyde d'argent est un cylindre de diamètre 7,9 mm et de hauteur 3,1 mm. Sa capacité vaut 34 mA·h et sa f.é.m. 1,55 V. On prend W = E × Q et le volume V = π r² h. Calculer son énergie volumique, en Wh·cm⁻³, au centième.",
+      "answerKey": {
+        "value": 0.35,
+        "tolerance": 0.005
+      },
+      "explanation": "V = π × (0,395 cm)² × 0,31 cm ≈ 0,152 cm³. W = 1,55 × 0,034 ≈ 0,0527 Wh. W_V = W / V ≈ 0,35 Wh·cm⁻³.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une autre pile bouton alcaline (illustration) utilise le dioxygène de l'air à la borne + : O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻. À la borne −, le zinc réagit comme dans les autres piles alcalines. Quelle est l'équation de la réaction quand elle débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zn + O₂ + 2 H₂O + 2 e⁻ → Zn(OH)₄²⁻"
+        },
+        {
+          "id": "b",
+          "text": "2 Zn + O₂ + 8 OH⁻ + 2 H₂O → 2 Zn(OH)₄²⁻"
+        },
+        {
+          "id": "c",
+          "text": "2 Zn + O₂ + 4 OH⁻ + 2 H₂O → 2 Zn(OH)₄²⁻"
+        },
+        {
+          "id": "d",
+          "text": "2 Zn(OH)₄²⁻ → 2 Zn + O₂ + 4 OH⁻ + 2 H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'anode, Zn + 4 OH⁻ → Zn(OH)₄²⁻ + 2 e⁻, se double pour fournir les 4 électrons captés par O₂. Sur les 8 OH⁻ consommés à l'anode, 4 sont rendus à la cathode : il en reste 4 parmi les réactifs.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un compartiment de 1,0 cm³ reçoit une pile qui doit débiter 2,0 mA pendant au moins 140 h. On suppose qu'elle occupe tout ce volume, et que W = E × Q.\nÉnergies volumiques, en Wh·cm⁻³ : saline 0,15 ; alcaline à MnO₂ 0,24 ; à HgO 0,39 ; à Ag₂O 0,55. F.é.m., en volts, dans le même ordre : 1,50 ; 1,50 ; 1,35 ; 1,55.\nCocher toutes les piles qui conviennent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pile saline"
+        },
+        {
+          "id": "b",
+          "text": "La pile alcaline à MnO₂"
+        },
+        {
+          "id": "c",
+          "text": "La pile alcaline à HgO"
+        },
+        {
+          "id": "d",
+          "text": "La pile alcaline à Ag₂O"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Q = W / E puis Δt = Q / I. Saline : 0,10 A·h, soit 50 h. MnO₂ : 0,16 A·h, soit 80 h. HgO : 0,29 A·h, soit 144 h. Ag₂O : 0,35 A·h, soit 177 h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile à oxyde de manganèse (illustration) contient au départ 6,0 mmol de zinc et 15 mmol de MnO₂, la potasse et l'eau étant en excès. Elle débite un courant constant. Au bout de 40 h, il reste 11 mmol de MnO₂. Au bout de combien d'heures, depuis le départ, cesse-t-elle de débiter faute de réactif ?",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 0.5
+      },
+      "explanation": "En 40 h, 4 mmol de MnO₂ ont réagi, donc 2 mmol de zinc. Le zinc peut réagir avec 12 mmol de MnO₂ : il s'épuise le premier. À raison de 2 mmol toutes les 40 h, les 6,0 mmol durent 120 h.",
+      "difficulty": 3
+    }
+  ]
+}

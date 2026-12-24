@@ -1,0 +1,110 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le cahier des charges",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un appareil consomme en permanence 0,20 mA pendant 365 jours. Il est alimenté par des piles alcalines à MnO₂ de f.é.m. 1,50 V et d'énergie massique 100 Wh·kg⁻¹. On prend W = E × Q. Quelle masse totale de piles faut-il au minimum, en grammes, à l'unité près ?",
+      "answerKey": {
+        "value": 26,
+        "tolerance": 0.5
+      },
+      "explanation": "Q = 0,20·10⁻³ A × 8 760 h ≈ 1,75 A·h. W = 1,50 × 1,75 ≈ 2,63 Wh. m = W / W_m = 2,63 / 100 kg ≈ 26 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile à oxyde de mercure contient au départ 0,50 g de HgO et 0,12 g de zinc, la potasse et l'eau étant en excès. Elle débite jusqu'à épuisement d'un réactif, puis part au recyclage. Quel pourcentage de l'élément mercure qu'elle contient se trouve alors sous forme de métal ? M(Zn) = 65,4 et M(HgO) = 216,6 g·mol⁻¹. Répondre à l'unité près.",
+      "answerKey": {
+        "value": 79,
+        "tolerance": 0.5
+      },
+      "explanation": "n(Zn) ≈ 1,83 mmol et n(HgO) ≈ 2,31 mmol : le zinc s'épuise le premier. Il se forme autant de mercure que de zinc consommé, soit 1,83 mmol sur les 2,31 mmol de l'élément : environ 79 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Saline : f.é.m. 1,50 V ; 84 Wh·kg⁻¹ ; 0,15 Wh·cm⁻³. Alcaline à MnO₂ : 1,50 V ; 100 ; 0,24. Alcaline à HgO : 1,35 V ; 123 ; 0,39. Alcaline à Ag₂O : 1,55 V ; 136 ; 0,55. On prend W = E × Q. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À volume égal, Ag₂O fournit plus du double de l'énergie de MnO₂"
+        },
+        {
+          "id": "b",
+          "text": "À masse égale, HgO débite une charge plus grande qu'Ag₂O"
+        },
+        {
+          "id": "c",
+          "text": "À masse égale, MnO₂ fournit 19 % d'énergie de plus que la saline"
+        },
+        {
+          "id": "d",
+          "text": "À masse égale, Ag₂O fournit plus du double de l'énergie de la saline"
+        },
+        {
+          "id": "e",
+          "text": "À volume égal, HgO, de f.é.m. plus faible, fournit moins que MnO₂",
+          "misconceptionTag": "phys.pile.fem-prise-pour-energie"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "0,55 / 0,24 ≈ 2,3. Par kilogramme, Q = W_m / E vaut 123 / 1,35 ≈ 91 A·h avec HgO et 136 / 1,55 ≈ 88 A·h avec Ag₂O. 100 / 84 ≈ 1,19. En revanche, 136 / 84 ≈ 1,6, et 0,39 dépasse 0,24.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile de 34 mA·h alimente une montre qui consomme 5,0 µA pendant 100 jours. On y ajoute alors une alarme, et la consommation moyenne passe à 8,0 µA. Combien de jours la pile tient-elle encore, à l'unité près ?",
+      "answerKey": {
+        "value": 115,
+        "tolerance": 0.5
+      },
+      "explanation": "Les 100 premiers jours consomment 5,0·10⁻³ mA × 2 400 h = 12 mA·h. Il reste 22 mA·h, soit 22 / 8,0·10⁻³ = 2 750 h, c'est-à-dire environ 115 jours.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile bouton à oxyde d'argent renferme 0,25 g d'une solution gélifiée de potasse à 40 % en masse de KOH. Le zinc, l'oxyde et l'eau sont en excès. Quelle masse maximale de zinc peut réagir, en mg, à l'unité près ? M(KOH) = 56,1 et M(Zn) = 65,4 g·mol⁻¹.",
+      "answerKey": {
+        "value": 58,
+        "tolerance": 0.5
+      },
+      "explanation": "m(KOH) = 0,40 × 0,25 = 0,100 g, soit 1,78 mmol d'ions OH⁻. Le bilan consomme 2 OH⁻ par atome de zinc : 0,89 mmol de zinc au plus, soit environ 58 mg.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pile à oxyde d'argent de capacité 34 mA·h consomme 41 mg de zinc quand elle se décharge entièrement. Quelle masse de zinc consomme de même une pile à oxyde de mercure de capacité 150 mA·h ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 41 mg"
+        },
+        {
+          "id": "b",
+          "text": "Environ 9,3 mg"
+        },
+        {
+          "id": "c",
+          "text": "Environ 362 mg"
+        },
+        {
+          "id": "d",
+          "text": "Environ 181 mg"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans les deux piles, chaque atome de zinc cède 2 électrons : la charge débitée est proportionnelle à la quantité de zinc, quel que soit l'oxyde. m = 41 × 150 / 34 ≈ 181 mg.",
+      "difficulty": 3
+    }
+  ]
+}

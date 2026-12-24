@@ -1,0 +1,153 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'enquêteur des compartiments",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans la corrosion du fer en eau salée, l'anode est le siège de Fe → Fe²⁺ + 2 e⁻ et la cathode de O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻. Lorsque 10 atomes de fer s'oxydent, combien de molécules de dioxygène sont réduites ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "molécules"
+      },
+      "explanation": "Les 10 atomes de fer cèdent 10 × 2 = 20 électrons. Chaque molécule O₂ en capte 4 : il en faut 20 ÷ 4 = 5 ✓. On retrouve le bilan 2 Fe + O₂ + 2 H₂O → 2 Fe²⁺ + 4 OH⁻, où un dioxygène correspond à deux atomes de fer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la pile Sn | Sn²⁺ || Co²⁺ | Co, la borne + est à gauche. Un élève en tire quatre affirmations. Laquelle est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La f.é.m. E = V_D − V_G de ce schéma est négative"
+        },
+        {
+          "id": "b",
+          "text": "Les électrons vont, dans le fil, du cobalt vers l'étain"
+        },
+        {
+          "id": "c",
+          "text": "Les ions K⁺ du pont salin migrent vers le compartiment du cobalt"
+        },
+        {
+          "id": "d",
+          "text": "Des ions Sn²⁺ se réduisent en étain sur la lame d'étain"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La borne + à gauche donne E < 0 et fait de l'étain la cathode : Sn²⁺ + 2 e⁻ → Sn, et le cobalt, anode, s'oxyde. Les électrons partent du cobalt vers l'étain. Les ions K⁺ vont vers le compartiment de la cathode, celui de l'étain, où des charges positives disparaissent : les envoyer vers le cobalt est faux ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans la pile Pb | Pb²⁺ || Zn²⁺ | Zn, les ions Cl⁻ du pont salin migrent vers le compartiment de droite. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lame de zinc est l'anode de la pile."
+        },
+        {
+          "id": "b",
+          "text": "Les électrons vont, dans le fil, du plomb vers le zinc."
+        },
+        {
+          "id": "c",
+          "text": "À l'intérieur de la pile, le courant va du zinc vers le plomb."
+        },
+        {
+          "id": "d",
+          "text": "Du plomb se dépose sur la lame de plomb."
+        },
+        {
+          "id": "e",
+          "text": "Avec ce schéma, la f.é.m. E est positive."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les ions Cl⁻ vont vers le compartiment où des cations apparaissent : c'est à droite, donc le zinc s'oxyde, il est l'anode ✓, et le plomb, cathode, reçoit un dépôt de plomb ✓. Les électrons vont du zinc vers le plomb dans le fil ; à l'intérieur, le courant ionique va de l'anode vers la cathode, du zinc vers le plomb ✓. La borne + est à gauche, donc E est négative.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mesure E = −0,35 V pour Fe | Fe²⁺ || Zn²⁺ | Zn et E = +0,27 V pour Fe | Fe²⁺ || Pb²⁺ | Pb. Une coque en fer doit recevoir un revêtement métallique qui la protège même après une rayure. Que choisir, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc : sur la rayure, le fer s'oxyde à la place du zinc",
+          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+        },
+        {
+          "id": "b",
+          "text": "Le plomb : sur la rayure, c'est le plomb qui s'oxyde à la place du fer",
+          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc : sur la rayure, c'est le zinc qui s'oxyde à la place du fer"
+        },
+        {
+          "id": "d",
+          "text": "Le plomb : sur la rayure, le fer s'oxyde, ce qui stoppe la rouille"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E < 0 dans la première pile : la borne + est à gauche, le zinc s'oxyde, il est plus réducteur que le fer. E > 0 dans la seconde : la borne + est à droite, le fer s'oxyde, il est plus réducteur que le plomb. Seul le zinc s'oxyde avant le fer au contact de l'eau salée ✓. Avec le plomb, la rayure fait corroder le fer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le nickel se dissout dans l'acide chlorhydrique avec dégagement de dihydrogène, le cuivre n'y réagit pas. On monte la pile Cu | Cu²⁺ || Ni²⁺ | Ni à concentrations égales. Quelle description est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Borne + au cuivre, E < 0, courant extérieur du cuivre vers le nickel"
+        },
+        {
+          "id": "b",
+          "text": "Borne + au cuivre, E > 0, courant extérieur du nickel vers le cuivre"
+        },
+        {
+          "id": "c",
+          "text": "Borne + au nickel, E < 0, courant extérieur du nickel vers le cuivre"
+        },
+        {
+          "id": "d",
+          "text": "Borne + au nickel, E > 0, courant extérieur du cuivre vers le nickel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nickel réduit H₃O⁺, pas le cuivre : le nickel est le plus réducteur, il s'oxyde et forme la borne −. La borne + est le cuivre, placé à gauche : E = V_Ni − V_Cu < 0. Le courant sort par la borne + et va donc du cuivre vers le nickel dans le circuit extérieur ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un montage raté : la lame de zinc plonge dans la solution de sulfate de cuivre (II), la lame de cuivre dans la solution de sulfate de zinc, avec un pont salin entre les béchers. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pile débite comme une pile Daniell, le zinc restant la borne − du montage"
+        },
+        {
+          "id": "b",
+          "text": "La lame de cuivre se dissout dans le bécher de zinc et du zinc se dépose sur elle"
+        },
+        {
+          "id": "c",
+          "text": "Aucune réaction n'a lieu, chaque métal trempant dans les ions d'un autre métal"
+        },
+        {
+          "id": "d",
+          "text": "Du cuivre se dépose sur la lame de zinc par transfert direct : ce n'est pas une pile Daniell"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans le premier bécher, le zinc touche des ions Cu²⁺ : le transfert est direct et du cuivre recouvre le zinc. Or une demi-pile Daniell exige un métal au contact de ses propres ions, sans quoi le réducteur et l'oxydant ne sont pas séparés ✓. Dans le second bécher, le cuivre, moins réducteur que le zinc, ne réduit pas les ions Zn²⁺.",
+      "difficulty": 3
+    }
+  ]
+}

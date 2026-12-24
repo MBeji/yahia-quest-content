@@ -1,4 +1,4 @@
-# 🔋 Étude de la pile Daniell — quand une réaction fait circuler le courant
+# 🔋 Piles du type pile Daniell — quand une réaction fait circuler le courant
 
 > 💡 «Une pile est une réaction d'oxydoréduction dont on a séparé les deux acteurs : les électrons n'ont plus d'autre chemin que le fil.»
 
@@ -33,12 +33,12 @@ Cas : Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag ; un atome de cuivre cède 2 électrons al
 Cas limite : un métal plongé dans une solution de ses propres ions (Fe dans Fe²⁺) ne subit aucune transformation d'ensemble, car les deux espèces appartiennent au même couple.
 :::
 
-::: verifie À toi : le zinc dans le nitrate de plomb (II)
-Une lame de zinc plongée dans une solution de nitrate de plomb (II) se recouvre d'un dépôt gris de plomb. Écrire les deux demi-équations et le bilan.
+::: verifie À toi : le fer dans le nitrate de plomb (II)
+Une lame de fer plongée dans une solution de nitrate de plomb (II) se recouvre d'un dépôt gris de plomb. Écrire les deux demi-équations et le bilan.
 
 ---
 
-Le plomb se dépose : Pb²⁺ + 2 e⁻ ⇄ Pb, les ions Pb²⁺ sont l'oxydant. Le zinc est attaqué : Zn ⇄ Zn²⁺ + 2 e⁻, c'est le réducteur. Chaque partenaire échange 2 électrons, qui disparaissent du bilan : Zn + Pb²⁺ → Zn²⁺ + Pb.
+Le plomb se dépose : Pb²⁺ + 2 e⁻ ⇄ Pb, les ions Pb²⁺ sont l'oxydant. Le fer est attaqué : Fe ⇄ Fe²⁺ + 2 e⁻, c'est le réducteur. Chaque partenaire échange 2 électrons, qui disparaissent du bilan : Fe + Pb²⁺ → Fe²⁺ + Pb.
 :::
 
 ::: retenir
@@ -58,7 +58,7 @@ Une demi-pile correspond à un couple redox : c'est un conducteur électronique 
 ::: exemple Le citron à deux lames
 1. Dans le fil, le courant est un déplacement d'électrons ; ces électrons ont été cédés par un réducteur, qui ne peut être que le zinc, car le cuivre n'est pas attaqué.
 2. Le jus de citron contient des ions H₃O⁺ ; le cuivre est moins réducteur que le dihydrogène H₂, alors que le zinc l'est davantage : seul le zinc réagit, Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O.
-3. Les électrons cédés par le zinc quittent la lame par le fil, traversent le milliampèremètre et sont captés par les ions H₃O⁺ du côté du cuivre : le transfert est **indirect**, car il passe par le circuit extérieur (une partie du zinc réagit aussi directement avec l'acide à sa surface).
+3. Les électrons cédés par le zinc quittent la lame par le fil, traversent le milliampèremètre et sont captés par les ions H₃O⁺ du côté du cuivre, où du dihydrogène peut se dégager : le transfert est **indirect**, car il passe par le circuit extérieur (une partie du zinc réagit aussi directement avec l'acide à sa surface).
 4. Dans le fil, le courant circule donc de la lame de cuivre vers la lame de zinc, en sens inverse des électrons.
 
 :::
@@ -73,12 +73,12 @@ Cas : dans la pile au citron, le zinc touche aussi les ions H₃O⁺ du jus, si 
 Cas limite : si l'on ouvre le circuit, le courant s'annule et la réaction s'arrête.
 :::
 
-::: verifie À toi : une demi-pile de plomb
-Une lame de plomb plonge dans une solution de nitrate de plomb (II). Est-ce une demi-pile ? Quel couple redox la forme, et quels sont ses deux conducteurs ?
+::: verifie À toi : une demi-pile d'étain
+Une lame d'étain plonge dans une solution de chlorure d'étain (II). Est-ce une demi-pile ? Quel couple redox la forme, et quels sont ses deux conducteurs ?
 
 ---
 
-Oui : c'est une demi-pile, car elle correspond à un couple redox, Pb²⁺/Pb. Le conducteur électronique est la lame de plomb, métal qui échange les électrons ; le conducteur ionique est la solution de nitrate de plomb (II), qui apporte les ions Pb²⁺.
+Oui : c'est une demi-pile, car elle correspond à un couple redox, Sn²⁺/Sn. Le conducteur électronique est la lame d'étain, métal qui échange les électrons ; le conducteur ionique est la solution de chlorure d'étain (II), qui apporte les ions Sn²⁺.
 :::
 
 ::: retenir
@@ -153,12 +153,12 @@ Cas : la pile Daniell, avec le zinc comme borne − et le cuivre comme borne +.
 Cas limite : en circuit ouvert, les bornes gardent leur polarité (+ sur le cuivre) mais aucun courant ne circule et la transformation chimique s'arrête.
 :::
 
-::: verifie À toi : une pile fer-cuivre
-Dans une pile formée d'une lame de fer dans Fe²⁺ et d'une lame de cuivre dans Cu²⁺, la lame de fer s'amincit et le cuivre se dépose sur la lame de cuivre. Quelle est l'anode, quelle est la borne −, et que vaut le bilan ?
+::: verifie À toi : une pile étain-cuivre
+Dans une pile formée d'une lame d'étain dans Sn²⁺ et d'une lame de cuivre dans Cu²⁺, la lame d'étain s'amincit et le cuivre se dépose sur la lame de cuivre. Quelle est l'anode, quelle est la borne −, et que vaut le bilan ?
 
 ---
 
-La lame de fer s'amincit : Fe → Fe²⁺ + 2 e⁻ est une oxydation, donc le fer est l'anode et la borne −. Le cuivre se dépose : Cu²⁺ + 2 e⁻ → Cu est une réduction, donc le cuivre est la cathode et la borne +. Le bilan est Fe + Cu²⁺ → Fe²⁺ + Cu.
+La lame d'étain s'amincit : Sn → Sn²⁺ + 2 e⁻ est une oxydation, donc l'étain est l'anode et la borne −. Le cuivre se dépose : Cu²⁺ + 2 e⁻ → Cu est une réduction, donc le cuivre est la cathode et la borne +. Le bilan est Sn + Cu²⁺ → Sn²⁺ + Cu.
 :::
 
 ::: retenir
@@ -194,12 +194,12 @@ Cas : un vase poreux remplit le même rôle ; la pile Daniell mesurée avec lui 
 Cas limite : sans jonction entre les compartiments, le circuit est ouvert, le courant s'annule et la réaction s'arrête.
 :::
 
-::: verifie À toi : le pont d'une pile magnésium-zinc
-Dans la pile Mg | Mg²⁺ || Zn²⁺ | Zn, le magnésium s'oxyde. Vers quel compartiment migrent les ions K⁺ et Cl⁻ du pont salin ?
+::: verifie À toi : le pont d'une pile cobalt-cuivre
+Dans la pile Co | Co²⁺ || Cu²⁺ | Cu, le cobalt s'oxyde. Vers quel compartiment migrent les ions K⁺ et Cl⁻ du pont salin ?
 
 ---
 
-Le magnésium s'oxyde dans le compartiment de gauche : les ions Mg²⁺ y apparaissent, donc les ions Cl⁻ migrent vers la gauche pour compenser. Dans le compartiment de droite, les ions Zn²⁺ disparaissent, donc les ions K⁺ migrent vers la droite. Le courant ionique va ainsi de la gauche vers la droite à l'intérieur de la pile.
+Le cobalt s'oxyde dans le compartiment de gauche : les ions Co²⁺ y apparaissent, donc les ions Cl⁻ migrent vers la gauche pour compenser. Dans le compartiment de droite, les ions Cu²⁺ disparaissent, donc les ions K⁺ migrent vers la droite. Le courant ionique va ainsi de la gauche vers la droite à l'intérieur de la pile.
 :::
 
 ::: retenir
@@ -243,11 +243,11 @@ Cas limite : l'équation inverse Zn + Ni²⁺ ⇄ Zn²⁺ + Ni décrit la pile �
 :::
 
 ::: verifie À toi : de l'équation à la pile
-On donne l'équation associée Zn + Ni²⁺ ⇄ Zn²⁺ + Ni. Écrire le symbole de la pile correspondante.
+On donne l'équation associée Co + Pb²⁺ ⇄ Co²⁺ + Pb. Écrire le symbole de la pile correspondante.
 
 ---
 
-Le réducteur de gauche dans l'équation est Zn : il se place à gauche de la pile, au contact de ses ions Zn²⁺. Le réducteur de droite est Ni, au contact des ions Ni²⁺. Le symbole est Zn | Zn²⁺ || Ni²⁺ | Ni.
+Le réducteur de gauche dans l'équation est Co : il se place à gauche de la pile, au contact de ses ions Co²⁺. Le réducteur de droite est Pb, au contact des ions Pb²⁺. Le symbole est Co | Co²⁺ || Pb²⁺ | Pb.
 :::
 
 ::: retenir
@@ -316,11 +316,11 @@ Cas limite : si E = 0, le contenu de la pile est en équilibre dynamique pour l'
 :::
 
 ::: verifie À toi : lire une mesure
-Pour la pile Pb | Pb²⁺ (0,10 mol·L⁻¹) || Zn²⁺ (0,10 mol·L⁻¹) | Zn, le voltmètre dont la borne COM touche le plomb affiche −0,63 V. Quelle est la borne +, quelle réaction a lieu, et quel est le sens des électrons ?
+Pour la pile Pb | Pb²⁺ (1,0 mol·L⁻¹) || Cu²⁺ (1,0 mol·L⁻¹) | Cu, le voltmètre dont la borne COM touche le plomb affiche +0,47 V. Quelle est la borne +, quelle réaction a lieu, et quel est le sens des électrons ?
 
 ---
 
-COM est sur la borne de gauche, donc la lecture est E = V_Zn − V_Pb = −0,63 V < 0 : la borne + est à gauche, le plomb. C'est la réaction inverse de Pb + Zn²⁺ ⇄ Pb²⁺ + Zn qui a lieu : Zn + Pb²⁺ → Zn²⁺ + Pb. Les électrons vont de la droite vers la gauche, du zinc vers le plomb.
+COM est sur la borne de gauche, donc la lecture est E = V_Cu − V_Pb = +0,47 V > 0 : la borne + est à droite, le cuivre. C'est la réaction directe de Pb + Cu²⁺ ⇄ Pb²⁺ + Cu qui a lieu : Pb + Cu²⁺ → Pb²⁺ + Cu. Les électrons vont de la gauche vers la droite, du plomb vers le cuivre.
 :::
 
 ::: retenir
@@ -356,12 +356,12 @@ Cas : Zn | Zn²⁺ || Pb²⁺ | Pb donne E ≈ +0,63 V, le zinc est plus réduct
 Cas limite : un couple sans électrode métallique attaquable (Fe³⁺/Fe²⁺, H₃O⁺/H₂) n'entre pas dans cette famille de piles ; un couple dont l'ion n'a pas la même charge sort du cadre de ce chapitre, limité à n = m.
 :::
 
-::: verifie À toi : compter les piles réalisables
-Avec les couples Zn²⁺/Zn, Ni²⁺/Ni, Cu²⁺/Cu, Al³⁺/Al et Ag⁺/Ag, combien de piles du type Daniell (ions de même charge) peut-on construire ?
+::: verifie À toi : une pile nickel-fer
+Dans la pile Ni | Ni²⁺ || Fe²⁺ | Fe, à concentrations égales, la lame de fer s'amincit. Quel métal est le plus réducteur, et quel est le signe de E ?
 
 ---
 
-Seuls les couples dont l'ion porte la charge 2+ peuvent s'associer : Zn²⁺/Zn, Ni²⁺/Ni et Cu²⁺/Cu. Al³⁺ (charge 3+) et Ag⁺ (charge 1+) n'ont aucun partenaire de même charge. Avec 3 couples, on forme 3 × 2 ÷ 2 = 3 piles.
+La lame de fer s'amincit : le fer s'oxyde, il est donc plus réducteur que le nickel et forme la borne −. La borne + est le nickel, à gauche dans ce schéma : E = V_Fe − V_Ni est négative.
 :::
 
 ::: retenir
@@ -422,12 +422,12 @@ Cas : le zinc est plus réducteur que le fer (pile Fe-Zn) ; une coque couverte d
 Cas limite : un revêtement rayé laisse le fer au contact de l'eau salée, et la micropile se reforme.
 :::
 
-::: verifie À toi : une goutte sur le zinc
-Une goutte d'eau salée est posée sur une tôle de zinc. Quelle demi-équation se produit à l'anode, laquelle à la cathode, et que valent les électrons échangés ?
+::: verifie À toi : une coque rayée
+La peinture d'une coque en acier (essentiellement du fer) est rayée et l'eau de mer atteint le métal. Que risque le fer mis à nu, et quel autre type de protection pourrait continuer d'agir ?
 
 ---
 
-À l'anode, le zinc s'oxyde : Zn → Zn²⁺ + 2 e⁻. À la cathode, le dioxygène dissous est réduit, comme pour le fer : O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻. Pour égaliser les électrons, il faut doubler la demi-équation du zinc : 4 électrons cédés par 2 Zn, 4 électrons captés par O₂.
+Le fer à nu, au contact de l'eau salée et du dioxygène dissous, peut s'oxyder : une micropile se reforme. On peut associer à la coque un métal plus réducteur que le fer, comme le zinc, qui s'oxyde à sa place même si le revêtement n'est pas continu.
 :::
 
 ::: retenir

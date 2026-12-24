@@ -1,4 +1,4 @@
-# 📜 Résumé : étude de la pile Daniell
+# 📜 Résumé : piles du type pile Daniell
 
 - **Transfert direct** : un réducteur cède des électrons, un oxydant en capte ; dans le bilan d'une réaction redox aucun électron n'apparaît et les électrons cédés égalent les électrons captés (Fe + Cu²⁺ → Fe²⁺ + Cu ; Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag).
 - **Pile et demi-pile** : une pile débite grâce à une réaction redox spontanée dont les électrons passent par le circuit extérieur ; une demi-pile = un couple redox = un conducteur électronique au contact d'un conducteur ionique. Électrons dans les fils, ions dans les solutions.

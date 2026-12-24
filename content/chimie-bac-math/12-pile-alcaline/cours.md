@@ -24,12 +24,12 @@ Comment empêcher la solution de la pile de couler ?
 **Erreur : croire qu'une pile « sèche » ne contient pas d'eau.** Le mot suggère des poudres sèches. Or, dans la potasse solide et sèche, les ions ne circuleraient pas : l'électrolyte est une solution aqueuse, seulement épaissie en gel.
 :::
 
-::: verifie À toi : un gel suffit-il ?
-Une pile contient une solution gélifiée de chlorure d'ammonium. Est-elle sèche ? Est-elle alcaline ?
+::: verifie À toi : de la potasse liquide
+Une pile (illustration) a pour électrolyte une solution de potasse restée liquide. Est-elle alcaline ? Est-elle sèche ?
 
 ---
 
-Elle est sèche, car sa solution est gélifiée. Elle n'est pas alcaline : son électrolyte n'est pas la potasse.
+Elle est alcaline, car son électrolyte est la potasse. Elle n'est pas sèche : la solution, non gélifiée, peut s'écouler.
 :::
 
 ::: retenir
@@ -42,7 +42,7 @@ On scie une pile cylindrique : on y voit un clou, deux poudres et une feuille en
 Où sont les deux demi-piles ?
 
 ::: definition
-**Constituants** — Au centre, un **clou en acier**, collecteur relié à la borne −, est entouré de **zinc amalgamé en poudre** (anode). Autour, un mélange de **dioxyde de manganèse MnO₂ et de graphite**, limité par un **boîtier en acier** relié à la borne + (cathode). Entre les deux, une feuille de fibres plastiques **imbibée de potasse**. Sa f.é.m. nominale vaut 1,5 V.
+**Constituants** — Au centre, un **clou en acier**, collecteur relié à la borne −, est entouré de **zinc amalgamé en poudre** (anode). Autour, un mélange de **dioxyde de manganèse MnO₂ et de graphite**, limité par un **boîtier en acier** relié à la borne + (cathode). Dans certaines piles alcalines, le collecteur est en acier inoxydable et sert aussi d'enveloppe. Entre les deux, une feuille de fibres plastiques **imbibée de potasse**. Sa f.é.m. nominale vaut 1,5 V.
 :::
 
 ::: figure Coupe schématique : le zinc au centre autour du clou, le dioxyde de manganèse contre le boîtier
@@ -60,12 +60,12 @@ Où sont les deux demi-piles ?
 **Erreur : prendre le clou pour le métal qui réagit.** Il est au contact de la borne −, comme la lame d'une pile Daniell. Mais ici il n'est que collecteur : c'est la poudre de zinc qui s'oxyde.
 :::
 
-::: verifie À toi : suivre les électrons
-Dans cette pile qui débite, par quelles pièces passent les électrons depuis le zinc jusqu'au circuit extérieur, et par où reviennent-ils ?
+::: verifie À toi : une feuille percée
+La feuille se déchire et le mélange au dioxyde de manganèse touche le zinc. Que risque-t-il de se passer ?
 
 ---
 
-Le zinc les cède, le clou les collecte jusqu'à la borne −. Après le circuit extérieur, ils arrivent à la borne +, c'est-à-dire au boîtier, au contact du dioxyde de manganèse.
+Le zinc peut céder ses électrons directement à MnO₂, sans passer par le circuit extérieur : la pile s'use sans alimenter l'appareil.
 :::
 
 ::: retenir
@@ -96,12 +96,12 @@ Dans MnOOH, le manganèse a le nombre d'oxydation +III, contre +IV dans MnO₂ :
 **Erreur : additionner les demi-équations sans égaliser les électrons.** On obtient un bilan avec un seul MnO₂ et un électron qui reste. Une équation bilan ne contient aucun électron : il faut 2 MnO₂ par atome de zinc.
 :::
 
-::: verifie À toi : et les quantités ?
-La pile consomme 3 mmol de zinc. Quelle quantité de MnO₂ consomme-t-elle ?
+::: verifie À toi : remonter au zinc
+La pile a formé 5,0 mmol de MnOOH. Quelle quantité de zinc a disparu ?
 
 ---
 
-Il faut 2 MnO₂ par Zn : elle consomme 6 mmol de dioxyde de manganèse, et il circule 6 mmol d'électrons.
+Il se forme 2 MnOOH par atome de zinc : il a disparu 2,5 mmol de zinc.
 :::
 
 ::: retenir
@@ -132,12 +132,12 @@ Qu'a-t-on changé par rapport à la pile précédente ?
 **Erreur : faire consommer l'argent à la borne +.** On pense qu'une électrode s'use toujours. Ici l'oxydant est l'oxyde Ag₂O : il est réduit et **forme** de l'argent. C'est le zinc qui disparaît.
 :::
 
-::: verifie À toi : contrôler le bilan
-Vérifier la conservation de l'oxygène et de la charge dans Zn + Ag₂O + 2 OH⁻ + H₂O → Zn(OH)₄²⁻ + 2 Ag.
+::: verifie À toi : deux quantités d'un coup
+Dans cette pile, 1,5 mmol de zinc réagissent. Quelles quantités d'argent se forment et d'ions OH⁻ disparaissent au total ?
 
 ---
 
-Oxygène : 1 + 2 + 1 = 4 à gauche, 4 dans Zn(OH)₄²⁻ à droite. Charge : −2 de chaque côté.
+Le bilan donne 2 Ag et consomme 2 OH⁻ par atome de zinc : 3,0 mmol d'argent se forment et 3,0 mmol d'ions OH⁻ disparaissent.
 :::
 
 ::: retenir
@@ -160,18 +160,25 @@ Que contient-elle qui pose problème ?
 4. Bilan : Zn + HgO + 2 OH⁻ + H₂O → Zn(OH)₄²⁻ + Hg. Du mercure toxique apparaît, d'où son retrait du commerce.
 :::
 
-Les piles usagées se déposent dans des points de collecte, jamais à la poubelle. Le recyclage enchaîne : une première **pyrolyse** (chauffage qui décompose, à 700 °C sous azote), qui élimine l'eau et les produits organiques, un **broyage**, un **tamisage** qui isole la poudre des morceaux de métal, puis une seconde pyrolyse de cette poudre, qui élimine le mercure s'il y en a.
+Les piles contiennent des métaux nocifs : le **cadmium** est cancérigène, le **mercure** provoque des troubles digestifs et rénaux et a des effets mutagènes, le **nickel** est cancérigène et allergisant, le **chlorure de zinc** irrite les muqueuses, le **manganèse** cause des troubles nerveux et respiratoires. Elles se déposent donc dans des points de collecte, jamais à la poubelle.
+
+Le recyclage suit quatre étapes :
+
+1. Une première **pyrolyse** (chauffage qui décompose, à 700 °C sous azote) élimine l'eau et les produits organiques ; l'azote, inerte, entraîne les chlorures et les métaux volatilisés, et les gaz refroidis à 30 °C se condensent.
+2. Un **broyage** puis un **tamisage** séparent la poudre des fragments ; un tri **magnétique** retire les métaux ferreux, un tri **inductif** les non ferreux.
+3. Une seconde pyrolyse de la poudre élimine le mercure s'il y en a : il en reste moins de 20 p.p.m., soit 20 mg par kilogramme.
+4. Un **lavage** à l'eau, à pH contrôlé, dissout les sels solubles, surtout de potassium ; la poudre d'oxyde de zinc est ensuite valorisée au four.
 
 ::: piege
 **Erreur : croire que seul le mercure rend les piles dangereuses.** Il est le plus cité. Mais le cadmium, le nickel, le zinc et le manganèse sont eux aussi nocifs pour la santé : toutes les piles se collectent.
 :::
 
-::: verifie À toi : au pôle + de la pile au mercure
-Quelle espèce y est réduite, et que devient-elle ?
+::: verifie À toi : des électrons au mercure
+Le circuit de la pile à oxyde de mercure a vu passer 0,30 mmol d'électrons. Quelle quantité de mercure s'est formée ?
 
 ---
 
-L'oxyde de mercure HgO capte 2 électrons : il donne du mercure Hg et des ions OH⁻.
+HgO capte 2 électrons pour donner un atome de mercure : il s'en est formé 0,15 mmol.
 :::
 
 ::: retenir
@@ -198,12 +205,12 @@ Quelle grandeur les distingue ?
 **Erreur : lire « A·h » comme « ampères par heure ».** L'écriture évoque un débit. C'est un **produit** intensité × durée, donc une charge : on le divise par l'intensité pour trouver une durée.
 :::
 
-::: verifie À toi : une grosse pile
-Combien de temps une pile de 2,0 A·h peut-elle débiter 0,10 A ?
+::: verifie À toi : une charge en coulombs
+Combien de temps une pile de 1 800 C peut-elle débiter 0,20 A ?
 
 ---
 
-Δt = Q / I = 2,0 / 0,10 = 20 h, car des A·h divisés par des ampères donnent des heures.
+Δt = Q / I = 1 800 / 0,20 = 9 000 s, soit 2,5 h : avec des coulombs et des ampères, la durée sort en secondes.
 :::
 
 ::: retenir
@@ -216,7 +223,7 @@ Dans une montre, la pile doit être légère et surtout petite.
 Comment comparer des piles de tailles différentes ?
 
 ::: definition
-**Énergies massique et volumique** — W étant l'énergie totale que peut fournir la pile, m sa masse et V son volume : **W_m = W / m** (en Wh·kg⁻¹) et **W_V = W / V** (en Wh·cm⁻³).
+**Énergies massique et volumique** — W étant l'énergie totale que peut fournir la pile, m sa masse et V son volume : **W_m = W / m** (en Wh·kg⁻¹) et **W_V = W / V** (en Wh·cm⁻³). Si la tension reste égale à la f.é.m. E pendant toute la décharge (modèle), **W = E × Q** : des volts par des ampères-heures donnent des wattheures.
 :::
 
 | Pile | Saline | Alcaline MnO₂ | Alcaline HgO | Alcaline Ag₂O |
@@ -242,12 +249,12 @@ La pile saline du tableau a du zinc, du MnO₂ et un électrolyte à base de ZnC
 **Erreur : juger l'énergie d'une pile sur sa seule f.é.m.** La tension est ce qu'on lit sur l'emballage. La pile saline et la pile au MnO₂ ont toutes deux 1,50 V, mais pas la même énergie par kilogramme.
 :::
 
-::: verifie À toi : une pile saline de 20 g
-D'après le tableau, quelle énergie totale peut-elle fournir ?
+::: verifie À toi : une pile de 0,60 cm³
+D'après le tableau, quelle énergie totale peut fournir une pile alcaline à oxyde de mercure de 0,60 cm³ ?
 
 ---
 
-W = W_m × m = 84 × 0,020 ≈ 1,7 Wh.
+W = W_V × V = 0,39 × 0,60 ≈ 0,23 Wh.
 :::
 
 ::: retenir
