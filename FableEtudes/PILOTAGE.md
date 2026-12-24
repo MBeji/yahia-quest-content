@@ -115,7 +115,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | 16 sujets 2008-2026 transcrits · 5 missions sur 33 (43 q.) | missions d'examen (session 2025 introuvable) |
+| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | 16 sujets 2008-2026 transcrits · 19 missions sur 33 (159 q.) | missions d'examen (session 2025 introuvable) |
 | islamique (`education-islamique-6eme`) | ✅ validée R-7 | 20/20 | — pas d'épreuve au concours | — |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
@@ -196,8 +196,8 @@ Lecture des colonnes :
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
 | chimie (`chimie-bac-math`) | ✅ validée R-7 (2026-12-24) | 12/12 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions sur 44 | — (réponses imprimées fausses signalées dans chaque chapitre de la fiche ; corrigés du Ministère à établir) |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
-| anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 42/52 | ⚠️ 10 sujets 2009-2013 · 30 missions (épreuve propre à la section Lettres) | rattacher 1 sujet(s) à une fiche ; écrire 10 chapitre(s) ; missions 2014-2019 (contrôle 2014 absent du Drive) |
-| anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 42/42 | ✅ 22 sujets 2009-2019 · 65 missions (épreuve commune math, sc. exp., éco-gestion, info) + section Techniques : 19 sujets 2009-2019 · 57 missions | 2014 principale sans mission de langue (page absente de la source) |
+| anglais (`english-bac-lettres`) | ✅ validée R-7 (2026-12-24, fiche `bac-math/anglais`) | 42/52 | ✅ 21 sujets 2009-2019 · 63 missions (épreuve propre à la section Lettres ; contrôle 2014 absent du Drive) | écrire les 10 chapitres propres à la section Lettres (43-52) |
+| anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 42/42 | ✅ 22 sujets 2009-2019 · 65 missions (épreuve commune math, sc. exp., éco-gestion, info) + section Techniques : 19 sujets 2009-2019 · 57 missions | — (restes : `campagnes/anglais-bac/RESTES.md`) |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06), publiées le 2026-12-24 | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
@@ -317,6 +317,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
