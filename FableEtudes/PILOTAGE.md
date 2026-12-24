@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : tomes à redéposer au Drive en morceaux de moins de 10 Mo ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
+| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : le tome 2 se lit par ses morceaux (`manuels-decoupes`, 2026-12-24), les tomes 1 et 3 restent à découper (`campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -221,9 +221,9 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences expérimentales | SVT | manuel `225432` au Drive | PDF de 13 Mo, au-dessus de la limite de 10 Mo du connecteur Drive : à couper au Drive avant lecture |
-| Bac Mathématiques | chimie | manuel `224432` au Drive | PDF de 10,6 Mo : même limite |
-| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive | trois scans de 33 à 46 Mo sans couche texte : à couper en morceaux de moins de 10 Mo |
+| Bac Sciences expérimentales | SVT | manuel `225432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir (lecture : `campagne` étape 3, PDF de plus de 10 Mio) |
+| Bac Mathématiques | chimie | manuel `224432` au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — fiche à ouvrir |
+| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 au Drive, en morceaux (`manuels-decoupes`, 2026-12-24) | rien — trois scans sans couche texte (240 pages), à lire à l'image |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |
 | Bac, toutes sections | arabe (tronc commun) | manuel `201403` au Drive | rien — fiche à ouvrir |

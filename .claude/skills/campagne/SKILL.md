@@ -118,15 +118,57 @@ une fiche qui n'existe pas encore — sur une fiche exploitée, il coupe la gén
 **Où :** le dossier Drive `cnp-officiel`
 (<https://drive.google.com/drive/folders/1ZUUgEx71bKFsXulk_WL7cSfNxc6U9tmX>) : `index.csv` (l'inventaire,
 `cycle,classe,type,code,file,bytes,status` ; classe 4 du cycle 2 = Bac), `manuels/` (`<code><tome>.pdf`),
+`manuels-decoupes/` (morceaux des PDF de plus de 10 Mio, voir plus bas),
 `_txt/` (textes déjà extraits), `_render/` (pages déjà rendues en PNG `<code><tome>-NNN.png`). Trouver
 un fichier : `search_files` avec `title = '<code><tome>.pdf'`. Le site du CNP n'est plus la source
 (injoignable en cloud). Absent du Drive ⇒ le demander à Mohamed.
 
-**Récupérer le PDF une fois** (mesuré le 2026-11-04 sur `222451P00`, 4,8 Mo, 392 p.) :
-`download_file_content` sur le PDF écrit son contenu (JSON `{content}` en base64) dans un fichier
-local au lieu de la conversation ; le décoder dans `~/.cache/yqa-manuels/<code><tome>.pdf` (dossier
-privé 0700, **jamais dans git**), puis `pdftotext -layout -f N -l N` page par page — le texte garde
-alors ses vrais numéros de page — et `pdftoppm -r 110 -png -f N -l N` pour l'image d'une page.
+**Récupérer le PDF une fois** (mesuré le 2026-11-04 sur `222451P00`, 4,8 Mo, 392 p. ; remesuré le
+2026-12-24) : `download_file_content` sur le PDF écrit le binaire dans un fichier local et en donne
+le chemin ; le copier dans `~/.cache/yqa-manuels/<code><tome>.pdf` (dossier privé 0700, **jamais
+dans git**), puis `pdftotext -layout -f N -l N` page par page — le texte garde alors ses vrais
+numéros de page — et `pdftoppm -r 110 -png -f N -l N` pour l'image d'une page.
+
+**Un PDF de plus de 10 Mio** (colonne `bytes` de `index.csv` au-dessus de 10 485 760 : 71 manuels,
+1,42 Go) : le connecteur refuse de le télécharger (« over Google's 10 MB limit », mesuré le
+2026-12-24). Il se lit par ses **morceaux**, rangés dans `cnp-officiel/manuels-decoupes/` (id
+`1ZBIQski_ohBr5J8ofFqsdQQAnlT5m592`) : `<code><tome>.pdf.part01`… (7 Mo au plus) et le manifeste
+`<code><tome>.pdf.parts.json`.
+
+1. `search_files` avec
+   `parentId = '1ZBIQski_ohBr5J8ofFqsdQQAnlT5m592' and title contains '<code><tome>.pdf.part'` rend
+   le manifeste et tous les morceaux — et parfois ceux d'un autre tome du même code : ne garder que
+   les titres qui commencent par `<code><tome>.pdf.part`.
+2. `download_file_content` sur chacun, puis, depuis `../engine` :
+   `npm run content:manuel:join -- <les chemins rendus par le connecteur>`. L'ordre et les noms
+   n'importent pas : un morceau se reconnaît à son contenu. « empreinte vérifiée » ⇒
+   `~/.cache/yqa-manuels/<code><tome>.pdf` est le fichier d'origine, à l'octet près, avec ses vrais
+   numéros de page. Un morceau manquant ou abîmé est nommé : le retélécharger. Un fichier étranger
+   est nommé aussi : le retirer de la commande. Un manuel par commande.
+
+**Aucun morceau au Drive ⇒ découper le manuel, une fois pour toutes.** Le relais par lien a été
+approuvé par Mohamed le 2026-12-24 (ces manuels sont déjà publics sur le site du CNP) :
+
+1. `copy_file` du PDF vers `manuels-decoupes`, titre `relais-<code><tome>.pdf` ; puis `share_file`
+   sur **la copie**, jamais sur l'original (`permissionId: anyoneWithLink`, `role: reader`).
+2. Télécharger la copie dans le **scratch de la session** — ni un dépôt, ni `~/.cache` : le
+   connecteur n'envoie par référence qu'un fichier de ce dossier-là —
+   `curl -fL -o <scratch>/<code><tome>.pdf 'https://drive.usercontent.google.com/download?id=<id de la copie>&export=download&confirm=t'`,
+   et vérifier la taille contre `index.csv`.
+3. `trash_file` de la copie, aussitôt. Le connecteur ne sait pas retirer un partage : le lien vit
+   jusqu'au vidage de la corbeille (30 jours au plus). Le dire dans le rapport final.
+4. Depuis `../engine` : `npm run content:manuel:split -- <scratch>/<code><tome>.pdf`. La commande
+   imprime une ligne par fichier : titre, octets, référence de fichier.
+5. Un `create_file` par ligne, un seul fichier par appel (un envoi porte environ 7,5 Mo) : `title` =
+   le titre imprimé, `parentId` = `manuels-decoupes`, `base64Content` = la référence imprimée,
+   `contentMimeType` = `application/octet-stream` (`application/json` pour le manifeste),
+   `disableConversionToGoogleType: true`. Le `fileSize` de chaque réponse doit égaler les octets
+   imprimés.
+6. Prouver : refaire la lecture ci-dessus depuis le Drive ; `join` doit dire « empreinte vérifiée ».
+
+Si l'outil refuse le partage ou le téléchargement, ne pas contourner : le dire à Mohamed, qui peut
+lancer `content:manuel:split` sur son poste et glisser le contenu de `decoupes/` dans
+`manuels-decoupes`. La lecture, elle, ne demande aucun partage.
 
 **Écarté : `markitdown`** (Microsoft, mesuré le 2026-11-07 sur `222451P00` et `101612P00`). Sur un
 PDF, il appelle pdfminer/pdfplumber : la même couche texte que `pdftotext`, mais 24 fois plus lent
@@ -170,7 +212,7 @@ Toutes les sessions publiées pour la matière ; le lecteur marque celles d'un p
 **Bac : les PDF sont au Drive**, dossier `cnp-officiel/examens-nationaux/bac/` (récoltés le 2026-11-13, déposés le 2026-11-20 ;
 le portail du Ministère ne répond pas depuis le cloud). Lire d'abord son `index.csv` : une ligne par
 document et par section (année, session, `sujet`/`corrige`, ZIP qui le contient, empreinte, URL
-d'origine) ; puis `download_file_content` du ou des ZIP (≤ 2,9 Mo chacun, limite d'un appel du connecteur ;
+d'origine) ; puis `download_file_content` du ou des ZIP (≤ 2,9 Mo chacun, limite d'un envoi le jour du dépôt ;
 le connecteur écrit le binaire dans un fichier local et en donne le chemin — mesuré le 2026-11-20),
 `unzip` dans `~/.cache/yqa-examens/` (hors git) ; un PDF de plus de 2,9 Mo y est en morceaux d'octets
 (`<nom>.pdf.part01`…), recollés par `cat` et vérifiés par l'empreinte de l'index. Les fichiers viennent de `devoir.tn`, qui ré-héberge

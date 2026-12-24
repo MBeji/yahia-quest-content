@@ -4334,7 +4334,8 @@ Ce qui suit est **seulement listé** : écarts de couverture ou de chapitrage, r
   1. la relecture indépendante R-7 des **24 خلاصات** (§2 ter), qui exige la source ;
   2. la description **individuelle** des تطبيقات et des تمارين (6 à 11 par leçon), relevés seulement par leur
      nature : c'est l'écart restant avec la profondeur R-5.
-  **Remède** : déposer au Drive les tomes découpés en fichiers de moins de 10 Mo.
+  **Remède** : déposer au Drive les tomes découpés en fichiers de moins de 10 Mo — fait pour le tome 2 le
+  2026-12-24 (`cnp-officiel/manuels-decoupes`, lecture : skill `campagne` étape 3) ; restent les tomes 1 et 3.
 - **`101806`** : les 60 نصوص restent relevés par titre, auteur et page ; leur texte et les questions de أفهم ne sont
   pas transcrits un par un. À faire si le canal نصوص est ouvert (décision de Mohamed, §5).
 - **Scan de `501802`** : sous une شدّة, فتحة et كسرة ont le même dessin (p.134, p.153) ; ces harakat portent `[?]`.
