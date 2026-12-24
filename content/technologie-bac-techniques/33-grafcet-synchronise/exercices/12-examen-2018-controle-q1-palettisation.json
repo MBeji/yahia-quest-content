@@ -8,31 +8,31 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Remets ces phases de la tâche 1 dans l'ordre.",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : elle la prend sur le basculeur, à droite, et la pose sur la palette, à gauche ; le transport se fait mandrin en haut. Remets ces phases dans l'ordre, en partant du mandrin en haut au-dessus du basculeur.",
       "options": [
         {
           "id": "c",
-          "text": "Le mandrin remonte, bobine serrée"
+          "text": "Le mandrin remonte avec la bobine"
         },
         {
           "id": "a",
-          "text": "Le mandrin descend vers le basculeur"
+          "text": "Le mandrin descend sur le basculeur"
         },
         {
           "id": "e",
-          "text": "Le mandrin redescend sur la palette"
+          "text": "Le mandrin redescend vers la palette"
         },
         {
           "id": "b",
-          "text": "La bobine est saisie pendant 2 s"
+          "text": "Le vérin saisit la bobine"
         },
         {
           "id": "f",
-          "text": "La bobine est relâchée pendant 2 s"
+          "text": "La bobine est relâchée"
         },
         {
           "id": "d",
-          "text": "Le mandrin transporte la bobine vers la gauche"
+          "text": "Le mandrin se déplace vers la gauche"
         }
       ],
       "answerKey": {
@@ -114,6 +114,46 @@
       "difficulty": 2
     },
     {
+      "type": "numeric",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 3 remet le plateau en position initiale : 60 [C:=0] → 61 [KM32] —/p→ 62 [KM32, C:=C+1] ; on boucle vers 61 jusqu'à ce que 5 pas soient comptés, puis on passe à 63. Quelle valeur a C quand l'étape 63 s'active ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Chaque pas passe une fois par l'étape 62, qui ajoute 1. Cinq pas donnent C = 5, valeur qui met N à 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Une étape de la tâche 1 transporte la bobine saisie vers la gauche. Quelles sorties doivent être à 1 à cette étape ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14M"
+        },
+        {
+          "id": "b",
+          "text": "KM12"
+        },
+        {
+          "id": "c",
+          "text": "KM11"
+        },
+        {
+          "id": "d",
+          "text": "KM22"
+        },
+        {
+          "id": "e",
+          "text": "KM31"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Le vérin simple effet doit rester commandé (14M), sinon la bobine tombe, et le mandrin va à gauche (KM12). KM11 va à droite, KM22 monte et KM31 recule le plateau.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 3 avance le plateau de 5 pas : 60 [C:=0] —départ→ 61 [KM32] —/p→ 62 [KM32, C:=C+1] ; N vaut 1 quand C = 5. De l'étape 62, on va à 63 sur p · N, sinon on repart à 61. Quelle réceptivité ramène à 61 (« / » : barre, « · » : et) ?",
       "options": [
         {
@@ -136,46 +176,6 @@
       "correctOption": "c",
       "explanation": "On repart pour un pas de plus quand le capteur p est de nouveau actionné et que le compte n'est pas atteint : p · /N. Avec p · N on quitte la boucle.",
       "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 3 remet le plateau en position initiale : 60 [C:=0] → 61 [KM32] —/p→ 62 [KM32, C:=C+1] ; on boucle vers 61 jusqu'à ce que 5 pas soient comptés, puis on passe à 63. Quelle valeur a C quand l'étape 63 s'active ?",
-      "answerKey": {
-        "value": 5
-      },
-      "explanation": "Chaque pas passe une fois par l'étape 62, qui ajoute 1. Cinq pas donnent C = 5, valeur qui met N à 1.",
-      "difficulty": 2
-    },
-    {
-      "type": "multi",
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). Dans la tâche 3, 61 et 62 commandent le moteur M3 en avance, la tâche 2 (étapes 41 et 42) le commande en recul. À quelles étapes la sortie KM32 doit-elle être à 1 ? Coche toutes les bonnes réponses.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Étape 41"
-        },
-        {
-          "id": "b",
-          "text": "Étape 42"
-        },
-        {
-          "id": "c",
-          "text": "Étape 61"
-        },
-        {
-          "id": "d",
-          "text": "Étape 62"
-        },
-        {
-          "id": "e",
-          "text": "Étape 63"
-        }
-      ],
-      "answerKey": {
-        "correct": ["c", "d"]
-      },
-      "explanation": "KM32 (avance) est commandé aux étapes 61 et 62 ; 41 et 42 commandent KM31 (recul) et 63 attend sans action.",
-      "difficulty": 2
     }
   ]
 }

@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Les broches non utilisées sont configurées en entrées. Quelle valeur donner à TRISB ?",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Les broches non utilisées sont configurées en entrées. Quelle valeur donner à TRISB ?",
       "options": [
         {
           "id": "a",
@@ -104,7 +104,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. À quelles étapes la broche RB1 (KML) doit-elle être à 1 ? Coche toutes les bonnes réponses.",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Le GRAFCET a quatre étapes : 0 repos, 1 fermeture de KMY seul (hors tension), 2 démarrage en étoile de 2 s, 3 marche en triangle. À quelles étapes la broche RB1 (KML) doit-elle être à 1 ? Coche toutes les bonnes réponses.",
       "options": [
         {
           "id": "a",
@@ -126,7 +126,7 @@
       "answerKey": {
         "correct": ["c", "d"]
       },
-      "explanation": "KML est l'action des étapes 2 et 3 : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. L'étape 1 ne commande que KMY et l'étape 0 rien.",
+      "explanation": "Le moteur n'est alimenté que si la ligne est fermée, donc aux étapes 2 (étoile) et 3 (triangle) : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. L'étape 1 ne commande que KMY et l'étape 0 rien.",
       "difficulty": 2
     },
     {
@@ -140,15 +140,15 @@
     },
     {
       "type": "ordering",
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 [KMY] —kmy→ 2 [KMY, KML, T] —t/2/2s→ 3 [KML, KMD] —Sh→ 0. Remets dans l'ordre ce qui se passe quand le produit manque.",
+      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Remets dans l'ordre ce qui se passe quand le produit manque.",
       "options": [
         {
           "id": "c",
-          "text": "KML et KMD : le moteur est couplé en triangle"
+          "text": "KML et KMD : le moteur tourne en triangle"
         },
         {
           "id": "a",
-          "text": "Sb : le contacteur étoile KMY s'excite"
+          "text": "Manque de produit : KMY s'excite seul"
         },
         {
           "id": "d",

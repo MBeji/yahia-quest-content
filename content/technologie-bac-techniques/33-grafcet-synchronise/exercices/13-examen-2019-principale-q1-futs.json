@@ -73,29 +73,37 @@
     },
     {
       "type": "ordering",
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 descend le presseur (14M1) jusqu'à l11 ; après 5 s le moteur plateau (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le plateau en rotation, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s la colle (EV) coule 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Remets dans l'ordre les phases de la tâche 2, à partir de son appel.",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Le poste assemble le fond et le flanc : un presseur les maintient sur un plateau tournant, une molette préforme le flanc, une buse met la colle d'étanchéité, une autre molette sertit. Remets les opérations dans l'ordre.",
       "options": [
         {
           "id": "c",
-          "text": "La colle coule pendant 20 s"
+          "text": "Préformer le flanc"
         },
         {
           "id": "a",
-          "text": "La tige de C2 sort jusqu'à l21"
+          "text": "Maintenir fond et flanc avec le presseur"
         },
         {
-          "id": "d",
-          "text": "C2 reste sorti en attendant l'étape 4 de conduite"
+          "id": "e",
+          "text": "Sertir avec la molette de finition"
         },
         {
           "id": "b",
-          "text": "Attente de 5 s"
+          "text": "Faire tourner le plateau"
+        },
+        {
+          "id": "f",
+          "text": "Arrêter le plateau et évacuer le fût"
+        },
+        {
+          "id": "d",
+          "text": "Injecter la colle"
         }
       ],
       "answerKey": {
-        "order": ["a", "b", "c", "d"]
+        "order": ["a", "b", "c", "d", "e", "f"]
       },
-      "explanation": "C2 sort, on attend 5 s pour que le préformage soit établi, la colle est injectée pendant 20 s, puis la tâche attend avec C2 sorti.",
+      "explanation": "On serre d'abord, puis on tourne ; le flanc est préformé, la colle est mise dans le joint préparé, le sertissage le ferme, puis on arrête et on évacue.",
       "difficulty": 2
     },
     {
