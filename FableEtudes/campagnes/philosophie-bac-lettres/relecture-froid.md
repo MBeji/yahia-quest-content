@@ -94,3 +94,29 @@ ne prête au cours que le dévoilement dans le tableau et la vérité mise dans 
   demande de déduire. Dans Q6, remplacer `وعن نموذج مستوحى من العالم المرئيّ:` par `وعن نموذج يُرضينا تماما:`.
 - **m2 — 04 · 07 Q3** : l'explication invoque une demande du sujet que l'énoncé ne cite pas. Remplacer
   `والموضوع يطلب صراحة طبيعة العلاقة بين النموذج والواقع` par `وتعليمة الامتحان تطلب بيان طبيعة العلاقة بين النموذج والواقع`.
+
+## Complément — ch. 05 (12 questions)
+
+Même méthode, sans ouvrir `audit-ch05.md`. **12/12 concordantes, 0 BLOCKER, 0 MAJOR, 0 mineur.**
+
+| Ch. | Question | Ma réponse | Clé | Verdict |
+| --- | --- | --- | --- | --- |
+| 05 | 05 Q3 | a | a | OK |
+| 05 | 05 Q4 | a, d | a, d | OK |
+| 05 | 06 Q2 | b | b | OK |
+| 05 | 06 Q4 | a, c | a, c | OK |
+| 05 | 06 Q5 | d | d | OK |
+| 05 | 06 Q6 | c | c | OK |
+| 05 | 07 Q2 | b | b | OK |
+| 05 | 07 Q3 | l1r3 l2r1 l3r4 l4r2 | l1r3 l2r1 l3r4 l4r2 | OK |
+| 05 | 07 Q4 | d | d | OK |
+| 05 | 07 Q5 | c | c | OK |
+| 05 | 08 Q4 | c | c | OK |
+| 05 | 08 Q5 | b | b | OK |
+
+**Point à trancher — 06 Q6 option d et 06 Q4 item e : pas de changement.** L'option d (« القانون قد يكون ناجعا وهو جائر »)
+va bien contre l'item e, mais elle n'aide pas trop : e est un distracteur, l'écarter ne donne ni a ni c, et b et d restent
+à éliminer. De plus, la phrase de Rawls citée dans l'énoncé de 06 Q1 (« مهما كانت المؤسّسات والقوانين ناجعة ومحكمة التنظيم،
+وجب إصلاحها أو إلغاؤها إنْ كانت جائرة ») contredit déjà e, plus directement : modifier Q6 ne changerait rien.
+
+Les textes F1, F2, F3, m1 et m2 ci-dessus ont été retrouvés en place dans les fichiers.
