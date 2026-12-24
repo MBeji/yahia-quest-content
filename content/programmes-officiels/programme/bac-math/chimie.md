@@ -157,7 +157,7 @@ les vignettes ne correspondent pas tous à la pagination définitive : ne pas s'
 
 - **Couche texte** : p.1–10, 73–74, 145–146, 243–244. **Sur l'image (110 dpi)** : p.1, 3, 5, 6, 7, 8, 9, 10, 73, 74, 145, 146,
   243, 244 (14 pages) ; p.2 et 4 en texte seul.
-- Les vignettes p.6–8 sont illisibles dans la couche texte ; seules les étiquettes de rubrique ont été relevées.
+- Les vignettes p.6–8 sont brouillées (texte entremêlé) dans la couche texte ; seules les étiquettes de rubrique ont été relevées.
 
 ## 2.1 Chapitre 1 — Notion d'avancement d'une réaction (manuel 224432, p.11–32)
 
@@ -590,7 +590,8 @@ chimique ? (Pas de réponses imprimées ; pas de formule A = ε.ℓ.C, pas de no
   3. p.14–15, fig.6 : la légende (m de I₂ solide → m de I₂ gaz) dit une sublimation complète, le texte dit seulement que
      le solide « a diminué ».
   4. QCM 2 p.29 : la proposition b) (« moitié de la quantité finale des produits ») est elle aussi vraie quand les
-     produits sont absents au départ (n = c.x) ; le corrigé ne retient que a). À reformuler avant reprise.
+     produits sont absents au départ (n = c.x) ; le corrigé ne retient que a) ; c) devient vraie
+     aussi si a = 1 et réaction totale (1/(2a) = 1/2 ; en général la fraction transformée est 1/2). À reformuler avant reprise.
   5. p.22 : « solution titrée ajouté » pour la solution titrante ; volumes 40 + 10 + 0,5 + 10 = 60,5 mL, le manuel écrit
      « de 60 mL à 65 mL ».
   6. Points de la courbe p.23 lus graphiquement (≈), le manuel ne publie pas le tableau t/V rempli.
@@ -614,7 +615,7 @@ chimique ? (Pas de réponses imprimées ; pas de formule A = ε.ℓ.C, pas de no
   la concentration… ») ; tableau du IV-2 : états « initial / intermédiaire » (SE : « à tᵢ / à t > tᵢ ») ; conclusion du IV
   précisée : réaction « se produisant dans une phase de volume constant » ; notation **v_vol** partout dans le cours et
   l'Essentiel (SE : v_v dans l'Essentiel) ; la courbe (𝒞) de référence est celle de la **page 23** ; questions des
-  activités I-1 non numérotées ; ex. 4 : date t₂ = 20 min cohérente (SE : t₁ puis t₂).
+  activités I-1 non numérotées ; ex. 4 : date t₂ = 20 min cohérente (SE : t₂ puis t₁).
 
 **Page de garde (p.33)** — « Chapitre 2 — VITESSE D'UNE REACTION CHIMIQUE ».
 
@@ -879,7 +880,7 @@ réaction, il n'est pas impératif de convertir les unités en unités S.I. »
   6.10⁻⁴ mol.L⁻¹.min⁻¹. **Réponse douteuse** : la pente de C(t) à 30 min vaut ≈ −7.10⁻⁴ mol.L⁻¹.min⁻¹ et, avec le
   coefficient 2 de H₂O₂, v_vol = −½ dC/dt ≈ 3,5.10⁻⁴ mol.L⁻¹.min⁻¹ (voir Doutes).
 - **Ex. 8** : 3 HNO₂ → 2 NO(g) + H₃O⁺ + NO₃⁻ ; courbes [HNO₂](t) (décroissante depuis ≈ 6 dmol.L⁻¹) et
-  [NO₃⁻](t) (croissante vers ≈ 2 dmol.L⁻¹), t de 0 à ≈ 150 min. 1. a) relations [HNO₂], [NO₃⁻] ↔ x(t), V →
+  [NO₃⁻](t) (croissante vers ≈ 2 dmol.L⁻¹), t de 0 à ≈ 165 min pour NO₃⁻, ≈ 180 min pour HNO₂. 1. a) relations [HNO₂], [NO₃⁻] ↔ x(t), V →
   tableau (n₀ − 3x, 2x, x, x) ; [HNO₂] = 0,6 − 3x/V et [NO₃⁻] = x/V ; b) vitesse volumique depuis chaque
   courbe → v_v(t) = (1/V)dx/dt = d[NO₃⁻]/dt = −(1/3) d[HNO₂]/dt (pente de la tangente à chaque courbe) ;
   c) instant de vitesse maximale et valeur → t = 0, v₀ = 0,75.10⁻² mol.L⁻¹.min⁻¹. 2. instant t₀ où
@@ -938,7 +939,7 @@ technique dans ce chapitre (la « Fiche expérimentale » p.43 est décrite plus
 - Vitesse « de disparition » / « de formation » d'une espèce comme grandeur nommée et distincte de v (le
   manuel n'utilise que v, v_moy, v_vol et les dérivées des n ou des concentrations pondérées par 1/coeff.).
 - Méthodes physiques de suivi (conductimétrie, spectrophotométrie, pressiométrie) : non utilisées dans ce
-  chapitre (citées au chapitre 1, p.21) ; seuls apparaissent coloration, horloge iodométrique, dosage et
+  chapitre (citées au chapitre 1, p.21 ; spectrophotométrie p.28) ; seuls apparaissent coloration, horloge iodométrique, dosage et
   volume de gaz.
 - Équilibre chimique, constante d'équilibre K, Ka, pH : hors chapitre.
 - Contenu du « métabolisme » (p.47) : documentaire, non évaluable.
@@ -1132,8 +1133,8 @@ formé est réduit par une quantité fixée de thiosulfate tant qu'il en reste).
 
 ### Encadrés, définitions, lois et équations (VERBATIM, vérifiés sur l'image de leur page)
 
-> **Loi — concentration** (p.56, encadré jaune) — « En général, la vitesse d'une réaction **décroît** quand
-> les concentrations en réactifs **décroissent**. »
+> **Loi — concentration** (p.56, encadré jaune) — « **En général, la vitesse d'une réaction décroît quand
+> les concentrations en réactifs décroissent.** » (tout en gras)
 
 > **Interprétation microscopique — concentration** (p.56–57, texte courant, termes en gras) — « Au niveau
 > microscopique, les entités chimiques d'un système chimique sont animées en permanence de mouvements
@@ -1148,7 +1149,7 @@ formé est réduit par une quantité fixée de thiosulfate tant qu'il en reste).
 > système, c'est-à-dire la **concentration des réactifs.** »
 
 > **Remarque — surface de contact** (p.57) — « Pour les réactions se produisant à l'interface solide-gaz ou
-> solide-liquide, la réaction est d'autant plus rapide que l'interface est grande. » Encadré bleu : « Plus un
+> solide-liquide la réaction est d'autant plus rapide que l'interface est grande. » Encadré bleu : « Plus un
 > solide est divisé en portions de plus en plus petites, plus sa surface est grande. » (S₁ = 6 a² → « Cube
 > divisé en deux portions » → S₂ = 8 a².)
 
@@ -1351,9 +1352,9 @@ réponses dans le manuel.)
   dans l'activité documentaire.
 
 ### Lecture
-- **Couche texte** : p.53–74 et réponses p.312 (bas) – 314 (haut), intégralement.
-- **Pages regardées sur l'image** (110 dpi) : p.53 à 74 (toutes ; p.73–74 = ouverture du thème II, décrite au
-  chapitre 4) et réponses p.312, 313, 314, soit **25 pages**.
+- **Couche texte** : p.53–72 et réponses p.312 (bas) – 314 (haut), intégralement.
+- **Pages regardées sur l'image** (110 dpi) : p.53 à 72 (toutes) et réponses p.312, 313, 314, soit **23 pages**
+  (p.73–74, ouverture du thème II : voir ch00.md).
 - **Écarts texte / image** : fractions disloquées p.56 et 65 ; tableaux p.60, 61, 64, 69 désalignés ; expressions de
   v(t) (ex. 8, p.313) et v_v(t) (ex. 9, p.314) absentes du texte, lues sur l'image ; graphes p.60, 64, 65, 70, 71, 72
   et encadré « cube divisé » (p.57) sans équivalent texte.
@@ -1373,7 +1374,7 @@ réponses dans le manuel.)
 - **Doutes** : p.60, ordonnées des courbes (a)–(d) à t ≈ 65 min lues approximativement (≈ 19 ; 16 ; 10 ; 8) ; l'activité
   documentaire et la fiche expérimentale n'ont pas de réponse dans le manuel.
 
-## 2.4 Chapitre 4 — Notion d'équilibre chimique (manuel 224432, p.73–96)
+## 2.4 Chapitre 4 — Notion d'équilibre chimique (manuel 224432, p.75–96)
 
 **Écart avec Sciences expérimentales (224433)** — Chapitre **refondu** : autre plan, autres activités.
 - **Plan** : avancement maximal → réactions totales et limitées (iodure/peroxodisulfate, estérification, hydrolyse) →
@@ -1393,17 +1394,7 @@ réponses dans le manuel.)
 - Inchangés : protocole, tableaux 1–3 et courbe de l'estérification, fiche expérimentale, exercice résolu, activité
   documentaire, V/F, ex. 4, 5, 6.
 
-**Page de thème (p.73)** — « Thème N° II — EQUILIBRE CHIMIQUE » (le chapitre 4 ouvre le thème II ; photos :
-jasmin, tubes à essai munis de réfrigérants à air sur un portoir près d'un bain-marie thermostaté, enfant
-se brossant les dents). Aucun texte d'enseignement.
-
-**Un peu d'histoire (p.74)** — « Henry Louis Le Châtelier (1850-1936) » : « chimiste français, connu entre
-autres pour ses travaux sur : - le principe de l'équilibre chimique (dit principe de Le Châtelier). - la
-variation de la solubilité des sels dans une solution idéale. Il publia environ trente communications sur
-ces sujets entre 1884 et 1914. Ses résultats sur les équilibres chimiques furent présentés en 1885 à
-l'Académie des sciences à Paris. » Encadré « Naviguer sur l'Internet » : sept URL (futura-sciences,
-cnrs, ac-montpellier, lacitec, annales.org, wikipedia, edunet.tn). Le principe de Le Châtelier n'est **pas**
-énoncé dans ce chapitre.
+**Ouverture du thème II (p.73–74)** : décrite dans ch00.md.
 
 **Page de garde (p.75)** — « chapitre 4 — NOTION D'EQUILIBRE CHIMIQUE ».
 
@@ -1619,14 +1610,14 @@ chauffer ? 4. rôle de H₂SO₄ ? 5. montrer que la quantité « d'éthanol » 
 9. taux d'avancement final. Données : M(méthanol) = 32 ; M(acide salicylique) = 138 ; M(ester) = 152 g.mol⁻¹ ;
 d(méthanol) = 0,79 ; d(ester) = 1,18.
 
-**Solution** (colonnes « Méthode et conseils de résolutions » / « Solution ») : 1. CH₃OH ; HO−C₆H₄−CO₂H
+**Solution** (colonnes « Méthode et conseils de résolution » / « Solution ») : 1. CH₃OH ; HO−C₆H₄−CO₂H
 (déduite de la formule de l'ester) ; 2. HO−C₆H₄−CO₂H + CH₃OH ⇄ HO−C₆H₄−CO₂CH₃ + H₂O ; 3. réaction lente à
 température ambiante, on augmente la température ; 4. catalyseur ; 5. d = ρ_méthanol/ρ_eau ⇒ m(1 L) =
 0,79.10³ = 790 g ; n = 790/32 = 24,69 mol par litre ; dans 60 mL : 24,69 × 60/1000 = 1,48 mol ; 6. tableau
 RCO₂H + R'−OH ⇄ RCO₂R' + H₂O : initial 0,20 | 1,48 | 0 | 0 ; intermédiaire 0,20 − x | 1,48 − x | x | x ;
 7. n_ester = 21/152 = 0,138 mol = x_f ; 8. acide salicylique limitant (réaction mol à mol, quantité
 inférieure) : 0,20 − x_max = 0 ⇒ x_max = 0,20 mol ; 9. τ_f = 0,138/0,20 = 0,69. Conseils (colonne rose) : « Pour augmenter
-la vitesse d'une réaction, on peut chauffer le mélange ou lui ajouter un catalyseur » ; « Une réaction est
+la vitesse d'une réaction on peut chauffer le mélange ou lui ajouter un catalyseur » ; « Une réaction est
 totale si elle s'arrête par épuisement du réactif qui n'est pas en excès. »
 
 ### Exercices d'évaluation (p.93–96 ; réponses p.314–315)
@@ -1738,8 +1729,8 @@ manuel.)
 
 ### Lecture
 
-- **Couche texte** : p.73–96 et réponses p.314 (bas) – 315, intégralement.
-- **Image (110 dpi)** : p.73 à 96 (toutes) et réponses p.314, 315, soit **26 pages** = tout le chapitre.
+- **Couche texte** : p.75–96 et réponses p.314 (bas) – 315, intégralement.
+- **Image (110 dpi)** : p.75 à 96 (toutes) et réponses p.314, 315, soit **24 pages** = tout le chapitre.
 - **Écarts texte / image** : double flèche ⇄ absente de la couche texte (p.83, 89, 90, 94, 315 ; « _ » p.314) ; fractions
   éclatées (p.77, 78, 84, 85, 90) ; p.80, les calculs « dans 2 mL » (28 × 10⁻² × 2/32,3 et 16,3 × 790 × 2/(32,3 × 46 × 10³))
   et les ρ absents du texte ; p.314 indices de n(C₂O₄²⁻), n(F⁻), n(HC₂O₄⁻) et p.315 v(t) = dx/dt, τ = x/x_max lus sur
@@ -1789,9 +1780,9 @@ le chapitre s'adapte presque tel quel. Les écarts à reporter :
 **Page de garde (p.97)** — bandeau « chapitre 5 », titre « LOI D'ACTION DE MASSE / CONDITIONS
 D'EVOLUTION SPONTANEE ».
 
-- **OBJECTIFS** : « 1- Ecrire, pour une équation chimique donnée, l'expression de la fonction des
-  concentrations. 2- Enoncer et appliquer la loi d'action de masse pour une réaction chimique
-  quelconque. 3- Prévoir le sens d'évolution d'un système chimique vers un état d'équilibre. »
+- **OBJECTIFS** : « 1/ Ecrire, pour une équation chimique donnée, l'expression de la fonction des
+  concentrations. 2/ Enoncer et appliquer la loi d'action de masse pour une réaction chimique
+  quelconque. 3/ Prévoir le sens d'évolution d'un système chimique vers un état d'équilibre. »
 - **PRÉREQUIS** : « • Réaction d'estérification. • Avancement d'une réaction. • Réaction totale et
   réaction limitée. • Taux d'avancement final d'une réaction chimique. • Notion d'équilibre chimique. »
 - **PLAN** (titres numérotés du manuel) : I- Fonction des concentrations · II- Calcul de la fonction des
@@ -2185,7 +2176,7 @@ fonction de K₁, K₂ et [H₃O⁺] ; 3. de quelle grandeur dépendent ces quot
   C₃ = 5,0.10⁻² ; V₄ = 10,0 mL NH₃ C₄ = 2,0.10⁻¹ mol.L⁻¹ ; K (acide éthanoïque + ammoniac) = 2,5.10⁴.
   1. a) équation ; b) pratiquement totale ou limitée ? ; « b) » [sic : c)] LAM. 2. a) Π initiale ; b) sens ; c) composition à l'équilibre.
   Réponse : CH₃CO₂H + NH₃ ⇄ NH₄⁺ + CH₃COO⁻ ; K > 10⁴ → pratiquement totale ; K = [CH₃CO₂⁻][NH₄⁺]/([NH₃][CH₃CO₂H])
-  [imprimé « CH₃CO₂–H »] ; Π = 1,56.10⁻¹ ; Π < K → sens direct ; n_CH₃CO₂H = 0 ; n_NH₃ = 1,8.10⁻³ mol ;
+  [imprimé « CH₃CO₂⁻H »] ; Π = 1,56.10⁻¹ ; Π < K → sens direct ; n_CH₃CO₂H = 0 ; n_NH₃ = 1,8.10⁻³ mol ;
   n_NH₄⁺ = n_CH₃CO₂⁻ = 4,5.10⁻⁴ mol.
 - **Ex. 7** : 7 mL d'acide éthanoïque pur (d = 1,05) + 22,4 mL de butan-1-ol (d = 0,81) + 5 gouttes H₂SO₄ 2,5 M ;
   essais de 2 mL au bain-marie bouillant ; dosage par NaOH 0,5 mol.L⁻¹ ; t (min) 0, 5, 15, 30, 45, 60, 75, 90,
@@ -2230,7 +2221,7 @@ dans la « Fiche expérimentale » p.114.
   - Valeurs limites : Π = 0 (pas de produit), Π → ∞ (un réactif absent) ; Π entre 0 et l'infini.
   - **Loi d'action de masse** (énoncé par la constance de Π à l'équilibre ; K ne dépend que de la température),
     **constante d'équilibre K** = Πéq,
-    indépendante de la composition initiale, ne dépend que de la température (affirmation, sans étude) ;
+    indépendante de la composition initiale (affirmation, sans étude) ;
     LAM loi **expérimentale** ; indice « éq » omis par convention (remarque 5) ; détermination expérimentale de K ≈ 4 de l'estérification par dosage
     acide-base (soude) ; causes d'erreur.
   - **K de la réaction inverse = 1/K** ; **K d'une équation somme = produit des K** (exercice d'entraînement
@@ -2288,7 +2279,8 @@ dans la « Fiche expérimentale » p.114.
      **Propre à ce manuel** (Sc. exp. écrit x_f). Valeurs a = 0,523 et b = 1,221 mol justes.
   5. **p.121, ex. 4** : « C₃ » imprimé pour la concentration de V₄ (lire C₄). Non corrigé. **p.122, ex. 6** : deux « b) ».
   6. Numérotation : « I-2-b/ Interprétation » sous I-3 ; deux « II-2 ». **p.119** : perte en « mol.L⁻¹/an » (unité impropre).
-  7. L'encadré p.108 (« K faible → limitée ») n'est plus contredit : la remarque « K < 10⁻⁴ » de Sc. exp. a disparu.
+  7. **p.102** : « 6 gouttes » d'acide sulfurique pour l'expérience du chapitre 4, dont la fiche (p.88) en prescrit 10.
+  8. L'encadré p.108 (« K faible → limitée ») n'est plus contredit : la remarque « K < 10⁻⁴ » de Sc. exp. a disparu.
 - **Réponses imprimées recalculées** (p.316–318) :
   - **Ex. 1 — FAUSSE** : Π = 2y²/([90 − 2y]²(10 − y)) devrait être (2y)².y/([90 − 2y]²(10 − y)) ; et y(30 min) se lit
     ≈ 4,8 et non 5,5 mmol.L⁻¹. Π(t₂) = 2,15 est faux : **≈ 1,3.10⁻²** avec y = 4,8 (≈ 2,4.10⁻² avec y = 5,5). En-tête
@@ -2306,7 +2298,7 @@ dans la « Fiche expérimentale » p.114.
 - **Doutes [?]** : ex. 4, la nature de C₁ (concentration en Fe₂(SO₄)₃ ou en Fe³⁺) n'est pas précisée. La fiche expérimentale
   p.114 n'imprime aucun résultat ; les Π initiales (1 ; 4 ; 16) sont un calcul de la fiche.
 
-## 2.6 Chapitre 6 — Déplacement des équilibres chimiques ; loi de modération (manuel 224432, p.125–146)
+## 2.6 Chapitre 6 — Déplacement des équilibres chimiques ; loi de modération (manuel 224432, p.125–144)
 
 **Écart avec Sciences expérimentales (224433)** : chapitre quasi identique (même plan, mêmes encadrés, mêmes
 activités, même fiche expérimentale, même exercice résolu, **mêmes exercices et mêmes données, mêmes réponses**).
@@ -3467,7 +3459,7 @@ même pH, l'acide le plus fort a la concentration la plus faible — **V**.
 - **Doutes [?]** : aucun passage illisible ; ordonnées du graphe de l'ex.8 lues à ± 0,2 (≈ 11,4 et ≈ 2 à log C = 0, en accord
   avec pKa₁ = 9 et pKa₂ = 4).
 
-## 2.9 Chapitre 9 — Variation du pH au cours d'une réaction entre un acide et une base (manuel 224432, p.207–244)
+## 2.9 Chapitre 9 — Variation du pH au cours d'une réaction entre un acide et une base (manuel 224432, p.207–242)
 
 **Écart avec Sciences expérimentales (224433)** — même numéro de chapitre, même titre, p.213–250 là-bas (page MATH =
 page Sc. exp. − 6). **Contenu identique** : mêmes six parties, mêmes tableaux de mesures, courbes, encadrés, fiche
@@ -3494,7 +3486,7 @@ d'acidité d'un couple acide/base et pour définir une solution tampon.
 4/ Citer les propriétés d'une solution tampon.
 5/ Choisir un indicateur coloré convenable pour repérer l'équivalence au cours d'un dosage acide-base.
 
-**PRÉREQUIS** (p.207) : • Réaction acide-base. • Couple acide/base. • Définition et détermination du pH. • Loi
+**PRÉREQUIS** (p.207) : * Réaction acide-base. * Couple acide/base. * Définition et détermination du pH. * Loi
 d'action de masse.
 
 **PLAN** (p.207, titres du manuel) : I- Détermination du taux d'avancement final d'une réaction acide-base ·
@@ -3639,7 +3631,7 @@ Matière d'accroche pour les chapitres 10 et 11, hors scope du chapitre 9.
   tangentes parallèles ⇒ pH = 5,75 = coordonnées de E. α) équivalent à 2.10⁻⁴ mol de NH₄Cl dans 40 mL ; ions inertes
   Cl⁻ ; **NH₄⁺ + H₂O ⇄ NH₃ + H₃O⁺ (−5)** (imprimé « → » [sic], lire ⇄) ⇒ [H₃O⁺] > 10⁻⁷ mol.L⁻¹, solution acide, pH < 7. Calcul (approximations
   symétriques) : pH = ½(pKa − log C_B.V_B/(V_B + V_A.E)) ; C_B.V_B/(V_B + V_A.E) = 10⁻²/2 mol.L⁻¹ ; pH_E = ½(9,25 + 2
-  + log 2) = 5,75 ; « Cette valeur calculée rejoint le résultat déduit de l'expérience et légitime les
+  + log 2) = 5,75 [calcul exact : 5,78] ; « Cette valeur calculée rejoint le résultat déduit de l'expérience et légitime les
   approximations utilisées. » β) demi-équivalence V_A = V_A.E/2 : [NH₃]/[NH₄⁺] = 1 ; loi d'action de masse pour (−5)
   ⇒ [H₃O⁺] = Ka, « pH = pKa = 9,25 ».
   **c) V_A > 21 mL** : pH diminue faiblement, solution acide, portion de droite de pente faible.
@@ -3900,7 +3892,9 @@ pH de la solution est imposé par la solution titrée versée. » → V ; 7. pou
 - **Ex. 3** : M(H) = 1, M(O) = 16, M(Na) = 23 ; (S) : 4 g de NaOH dans 500 cm³ ; 1. volume de (S) pour atteindre
   l'équivalence avec 20 mL de NH₄Cl décimolaire ; 2. équation ; 3. indicateurs adaptés parmi (« ci-dessous ») hélianthine 3,1–4,4,
   rouge de phénol 6,4–8,2, phénolphtaléine 8,2–10,0. Rép. : V = 10 mL ; NH₄⁺ + Cl⁻ + Na⁺ + OH⁻ → Cl⁻ + Na⁺ + NH₃ + H₂O
-  (charges de Cl omises dans la réponse imprimée) ; pH_E > 7, rouge de phénol et/ou phénolphtaléine.
+  (charges de Cl omises dans la réponse imprimée) ; pH_E > 7, rouge de phénol et/ou phénolphtaléine
+  [sic : réponse fausse. À l'équivalence, 2.10⁻³ mol de NH₃ dans 30 mL, C ≈ 0,067 mol.L⁻¹, pH_E = ½(14 + 9,2 + log 0,067) ≈ 11,0,
+  hors des trois zones de virage ; la phénolphtaléine est seulement la moins mauvaise. Ne pas reprendre cette question].
 - **Ex. 4** : 5 mL de NaOH (S) neutralisés par 15 mL d'acide nitrique 0,1 M ; 1. C de (S) ; 2. 5 mL de (S) dilués 10
   fois, volume d'acide à l'équivalence sans calcul. Rép. : C_B = 0,3 mol.L⁻¹ ; V_A = 15 mL (la dilution ne change pas
   la quantité de matière).
@@ -3941,7 +3935,8 @@ pH de la solution est imposé par la solution titrée versée. » → V ; 7. pou
   17,2 | 17,5 | 17,7 | 18 | 18,5 | 19 | 20 | 22 → pH 9,1 | 8,8 | 8,3 | 7,5 | 3,6 | 3,2 | 2,8 | 2,6 | 2,4 | 2,2 | 2 ;
   équation et acide conjugué, V_AE, C_B, base faible ?, Ka puis Kb, phénolphtaléine 8,2–10 ?, justification pH_E
   entre 3 et 6. Rép. : H₃O⁺ + (C₂H₅)₂NH → (C₂H₅)₂NH₂⁺ + H₂O ; V_A = 17,3 mL ; C_B = 0,097 mol.L⁻¹ [sic : réponse fausse, 0,1 × 17,3/20 ≈ 0,087] ; « Si la base
-  était forte le pH initial serait égal à 13,06 (pH = 14 + log0,115) » [sic : avec 0,087, pH = 12,94 ; la conclusion « base faible » tient] ; Ka = 1,8.10⁻¹¹, Kb = 5,5.10⁻⁴ ; non
+  était forte le pH initial serait égal à 13,06 (pH = 14 + log0,115) » [sic : avec 0,087, pH = 12,94 ; la conclusion « base faible » tient] ; Ka = 1,8.10⁻¹¹, Kb = 5,5.10⁻⁴
+  [cohérents entre eux, pKa = 10,75 ; mais le tableau donne pH ≈ 10,6 à la demi-équivalence (8,65 mL), soit Ka ≈ 2,4.10⁻¹¹ et Kb ≈ 4,2.10⁻⁴] ; non
   (pH_E < 7) ; sel de l'acide faible (C₂H₅)₂NH₂⁺, anion inerte.
 - **Ex. 12** : HCl C_A = 10⁻¹ versé sur 20 mL de NH₃ (C₁ = C_A) puis d'éthylamine C₂H₅NH₂ (C₂ = C_A) ; graphe
   (points I₁, E₁ pour NH₃ ; I₂, E₂ pour C₂H₅NH₂ ; I à 10 mL, E à 20 mL) ; B + H₃O⁺ → BH⁺ + H₂O ; pH_E = ½(pKa – log
@@ -3968,7 +3963,7 @@ pH de la solution est imposé par la solution titrée versée. » → V ; 7. pou
     K = Ka/Ke ou K = K_b/Ke (critère imprimé dans une réponse : « K supérieur à 10⁴ ») ;
   - **dosage pH-métrique** de trois cas seulement, tous **monoacide/monobase** : acide fort par base forte ; acide
     faible par base forte ; base faible par acide fort (et la lecture inverse « base forte par acide fort » dans les
-    exercices, ex. 4, ex. 8 courbe 2) ; tracé et interprétation de pH = f(V) en trois parties, **saut de pH**, point
+    exercices : ex. 4 ; la courbe 2 de l'ex. 8 est celle d'une base faible, le phénate) ; tracé et interprétation de pH = f(V) en trois parties, **saut de pH**, point
     d'inflexion, concavité, équations simplifiées sans ions inertes ;
   - **équivalence** : définition, n_A = n_B, C_A.V_A = C_B.V_B ; calcul de V_E ou d'une concentration inconnue ;
   - repérage de E par **méthode des tangentes parallèles** (construction détaillée) et **méthode de la courbe dérivée**
@@ -4036,9 +4031,10 @@ pH de la solution est imposé par la solution titrée versée. » → V ; 7. pou
   11. Vocabulaire : « solution titrée » désigne la solution de concentration connue versée (p.224, V/F 4 et 6, réponses de
       l'ex. 8), « solution titrante » dans la fiche expérimentale (p.229).
 - **Réponses recalculées** (p.328–330). **Fausses** : ex. 6.6 K = 9,77.10¹⁰ (≈ 1,8.10⁹) ; ex. 11.3 C_B = 0,097 (≈ 0,087) et
-  11.4 « log0,115 » (incohérent avec les deux) ; ex. 12 1.b « Kb1 > Kb2 » (lire Kb1 < Kb2). **Incomplètes ou mal
+  11.4 « log0,115 » (incohérent avec les deux) ; ex. 3.3 indicateurs (pH_E ≈ 11,0, hors des zones proposées) ; ex. 12 1.b « Kb1 > Kb2 » (lire Kb1 < Kb2). **Incomplètes ou mal
   imprimées** : ex. 12 V_e et 2.c sans réponse ; ex. 8, « c) » pour la question 1.b ; ex. 3, charges de Cl⁻ omises ; ex. 6.1
-  et 7.2.a, ⇄ pour une réaction totale (lire →). Ex. 1 à 5, 7 à 10, 13 et 14 : valeurs justes.
+  et 7.2.a, ⇄ pour une réaction totale (lire →). Ex. 11.5 : Ka à 0,15 unité de pKa de la lecture du tableau.
+  Ex. 1, 2, 3 (volume), 4, 5, 7 à 10, 13 et 14 : valeurs justes.
 - Aucun passage illisible.
 
 ## 2.10 Chapitre 10 — Piles du type pile Daniell (manuel 224432, p.245–266)
@@ -4199,7 +4195,7 @@ dans le même état d'oxydation, soit : n = m. »
 > formelle : - pour les couples redox simples, cette équation est de la forme: a Ox + n e⁻ ⇄ b Red .
 > - pour les couples redox complexes, cette équation est de la forme : a Ox + n e⁻ + …. ⇄ b Red + .... »
 
-> **Pile électrochimique** (p.248 et p.250, encadré jaune) — « Un dispositif qui permet d'obtenir du courant
+> **Pile électrochimique** (p.248, encadré jaune ; repris p.262) — « Un dispositif qui permet d'obtenir du courant
 > électrique grâce à une réaction chimique spontanée est une "pile électrochimique". »
 
 > **Demi-pile** (p.248, encadré jaune) — « Une demi-pile correspond à un couple redox. Elle est formée d'un
@@ -4520,9 +4516,12 @@ de (P_b), lire les nouvelles f.é.m. ; 3. vérifier l'accord avec l'expression e
 **I.3/b) Interprétation (p.271–272)** — photos (voltmètre numérique, deux béchers, pont salin en U) :
 - (Pₐ) : Zn + Pb²⁺ ⇄ Zn²⁺ + Pb ; avant dilution V_Pb − V_Zn = 0,64 V (Π = 1 ⇒ E°ₐ) ; après dilution
   0,70 V ; « Eₐ = E°ₐ - 0,03 log [Zn²⁺]/[Pb²⁺] = 0,64 - 0,03 log 10⁻²/1 = 0,70 V. »
+  [sic : ERREUR DE SOURCE. L'activité dilue le compartiment de **droite** (Pb²⁺) : [Pb²⁺] = 10⁻² mol.L⁻¹, Π = 1/10⁻² = 10²,
+  donc Eₐ = 0,64 − 0,06 = **0,58 V**. Le calcul imprimé (0,70 V) est celui d'une dilution à gauche (Zn²⁺). Pour un exercice :
+  « diluer à gauche → 0,70 V » ou « à droite → 0,58 V », jamais le mélange des deux.]
   [Le texte dit « lire » sur l'écran 0,70 ; la photo b) affiche « 0.70 » à peine lisible.]
 - (P_b) : Cu + Pb²⁺ ⇄ Cu²⁺ + Pb ; avant dilution V_Pb − V_Cu = − 0,47 V (Π = 0,1/0,1 = 1 ⇒ E°_b) ;
-  après dilution − 0,41 V ; « E_b = - 0,47 - 0,03 log [Cu²⁺]/[Pb²⁺] = - 0,47 - 0,03 log 10⁻²/1 = - 0,41 V. »
+  après dilution (à gauche, Cu²⁺ : calcul juste) − 0,41 V ; « E_b = - 0,47 - 0,03 log [Cu²⁺]/[Pb²⁺] = - 0,47 - 0,03 log 10⁻²/1 = - 0,41 V. »
 
 **Exercice d'entraînement (p.273)** — 1. pile à 25 °C, électrode de cuivre dans un sel de cuivre
 C₁ = 10⁻⁴ mol.L⁻¹, électrode d'argent dans un sel d'argent C₂ = 10⁻⁴ mol.L⁻¹, f.é.m. E₁ = −0,28 V
@@ -4537,7 +4536,7 @@ l'équilibre Π = K et E = 0 (voir Encadrés). Exemple : f.é.m. standard de « 
 = − 0,48 V ; équation « Cu + Sn²⁺ ⇄ Cu²⁺ + Sn », somme de « Cu ⇄ Cu²⁺ + 2 e⁻ » et « Sn²⁺ + 2 e⁻ ⇄ Sn »,
 n = 2 ; « K = 10^(−0,48/0,03) = 10⁻¹⁶ » ; K très inférieur à 1 ⇒ « Sn²⁺ est un oxydant beaucoup plus
 faible que Cu²⁺ ; Sn est un réducteur beaucoup plus fort que Cu. » Cas général M₂(sd) + M₁ⁿ⁺ ⇄ M₂ⁿ⁺ +
-M₁(sd) annoté « Red₂ Ox₁ Ox₂ Red₁ » ; K = [M₂ⁿ⁺]éq/[M₁ⁿ⁺]éq ; « - Si E° > 0 (K > 1) alors M₁ⁿ⁺ est un
+M₁(sd) annoté « Red₂ Ox₁ Ox₂ Red₁ » ; « K = [M₂ⁿ⁺]/[M₁ⁿ⁺] » (concentrations à l'équilibre, sans indice « éq » au manuel) ; « - Si E° > 0 (K > 1) alors M₁ⁿ⁺ est un
 oxydant plus fort que M₂ⁿ⁺ et M₂ est un réducteur plus fort que M₁. - Si E° < 0 (K < 1) alors M₁ⁿ⁺ est un
 oxydant plus faible que M₂ⁿ⁺ et M₂ est un réducteur plus faible que M₁. »
 
@@ -4787,7 +4786,8 @@ potentiel d'électrode dit standard, noté E°_Mⁿ⁺/M → V.
   E = − 1,10 V : a) montrer que Zn²⁺/Zn est à droite ; b) réaction spontanée ; c) E°(Cu²⁺/Cu) = 0,34 V,
   déduire E°(Zn²⁺/Zn) ; 4. f.é.m. de « Zn | Zn²⁺(5.10⁻³M) || Cu²⁺(5.10⁻¹M) | Cu ». Réponse : Zn²⁺ < H₃O⁺ <
   Cu²⁺ ; Zn + Cu²⁺ → Zn²⁺ + Cu ; E°(Zn²⁺/Zn) = − 0,76 V ; E = 1,16 V. [La réponse 2.b imprime
-  « E°_H₃O⁺/H₂O » — coquille pour H₃O⁺/H₂.]
+  « E°_H₃O⁺/H₂O » — coquille pour H₃O⁺/H₂. Numérotation décalée au corrigé p.334 : « 1/ Définition et schéma »
+  répond à 2.a, « 2/ a) » (axe) répond à 1.]
 - **Ex. 7** (p.293) : Co + Cdⁿ⁺ ⇄ Coⁿ⁺ + Cd, [Cdⁿ⁺] = 1, [Coⁿ⁺] = x ; 1. a) symbole ; b) montrer E = E° −
   (0,06/n) log x ; 2. tableau x = 10⁻¹…10⁻⁶ → E = − 0,09 ; − 0,06 ; − 0,03 ; 0,00 ; 0,03 ; 0,06 V :
   a) valeurs de x pour lesquelles Coⁿ⁺ oxyde spontanément Cd ; b) tracer E(log x) (2 cm par unité en
@@ -4890,8 +4890,11 @@ potentiel d'électrode dit standard, noté E°_Mⁿ⁺/M → V.
      ([Coⁿ⁺]/[Cdⁿ⁺]).
   7. Document « électrode combinée » (p.288) : [Cl⁻] et E_ECS incohérents (voir plus haut).
   8. Figures numérotées 1 (p.270), 4 (p.275), 3 (p.277), pas de figure 2 : sans incidence.
+  9. Pile (Pₐ) (p.271) : l'énoncé dilue le compartiment de droite (Pb²⁺), le calcul et la photo (0,70 V) correspondent à une
+     dilution à gauche ; avec l'énoncé imprimé, Eₐ = 0,58 V. Même erreur en Sc. exp. (224433, p.328).
 - **Réponses recalculées** : ex. 1 à 8 et exercice résolu justes (K = 4,6.10¹⁶ ; 4,6.10³² ; 10⁻⁴ ; 2,15 ; 4,64.10²⁰ ;
-  E = 1,16 V ; E₃ = − 0,03 V ; x = 0,046 mol.L⁻¹). Seuls sont faux la clé du QCM 2 et l'ex. 9 (2.a, 3.a, 3.b).
+  E = 1,16 V ; E₃ = − 0,03 V ; x = 0,046 mol.L⁻¹). Sont faux la clé du QCM 2, l'ex. 9 (2.a, 3.a, 3.b) et,
+  dans le cours, Eₐ après dilution (p.271).
 
 ## 2.12 Chapitre 12 — Piles alcalines (manuel 224432, p.295–307)
 
@@ -5129,8 +5132,8 @@ devant un tas de déchets) et photo « Piles collectées dans une usine de recyc
 Pile sèche ; électrolyte KOH (potasse) gélifié, d'où « alcaline » ; métal alcalin ; formes cylindrique, plate,
 bouton ; f.é.m. nominale ; zinc amalgamé en poudre, collecteur (clou en acier), boîtier en acier ; graphite (baisse
 de la résistance) ; séparateur imbibé de potasse = jonction électrique ; couples Zn(OH)₄²⁻/Zn, MnO₂/MnOOH,
-Ag₂O/Ag, HgO/Hg ; tétrahydroxyzincate(II) ; hydroxyoxyde de manganèse (III) ; symbole de pile à électrode de
-graphite/fer ; anode (−) / cathode (+), sens du courant et des électrons ; toxicité du mercure ; capacité électrique
+Ag₂O/Ag, HgO/Hg ; tetrahydroxyde de zinc(II) (terme du manuel, p.298) ; hydroxyoxyde de manganèse (III) ; symboles de pile terminés
+par Fe, Ag ou Hg ; anode (−) / cathode (+), sens du courant et des électrons ; toxicité du mercure ; capacité électrique
 (A.h, C), énergie massique / volumique ; recyclage (pyrolyse, broyage, tamisage, tri magnétique et inductif, lavage de la poudre).
 
 ### Vocabulaire officiel
@@ -5173,3 +5176,28 @@ saline ; pyrolyse ; métaux lourds ; recyclage.
     (l'oxydant est à la cathode).
 - **Doute [?]** : p.305, question 2, « I = μ 0,4 A » : unité mal composée (0,4 μA → 8,5.10⁴ h ; 0,4 mA → 85 h) ; ne pas
   l'utiliser telle quelle.
+
+## 3. Audit R-7 (2026-12-24)
+
+Quatre auditeurs indépendants (opus, contexte vierge), contre le PDF 224432P00 : 100 % des encadrés et du
+plan sur l'image. **Verdict : CONFORME sur les 12 chapitres et les pages préliminaires.** Aucun reste du
+manuel Sciences expérimentales (224433) pris pour du 224432.
+
+| Chapitre | pages vérifiées à l'image | corrections de fond | corrections de forme |
+| --- | --- | --- | --- |
+| préliminaires | 14 | 0 | 1 |
+| 1 | 21 | 1 (complément) | 0 |
+| 2 | 17 | 2 | 1 |
+| 3 | 23 | 0 | 3 |
+| 4 | 24 | 0 | 5 |
+| 5 | 31 | 0 | 3 |
+| 6, 7, 8 | 20, 31, 24 | 0 | 3 |
+| 9 | 28 | 3 | 2 |
+| 10 | 22 | 0 | 1 |
+| 11 | 30 | 1 | 3 |
+| 12 | 13 | 0 | 2 |
+
+Toutes les corrections sont appliquées ci-dessus ; les corrections de fond n'ont pas été relues par un
+second auditeur. Limites : les paragraphes d'écart avec les manuels voisins (224433, 224451) n'ont été
+que sondés, celui du chapitre 12 pas du tout ; ils n'entrent dans aucune question. Doute à ne pas
+prendre pour clé : chapitre 3, exercice 1, le corrigé qualifie le citron de « catalyseur » du caillage.
