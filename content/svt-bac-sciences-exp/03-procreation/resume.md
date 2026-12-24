@@ -1,6 +1,6 @@
 # 📜 Résumé : La procréation
 
-- **Sperme fécondant et capacitation** : volume 3 à 4 mL, pH alcalin, plus de 60 millions par mL, mobilité, au plus 40 % de formes atypiques avant baisse de fécondité ; capacité acquise dans l'épididyme, masquée dans l'urètre, démasquée à la traversée de la glaire.
+- **Sperme fécondant et capacitation** : volume 3 à 4 mL, pH alcalin, plus de 60 millions par mL, mobilité, fécondité diminuée au-delà de 40 % de formes atypiques ; capacité acquise dans l'épididyme, masquée dans l'urètre, démasquée à la traversée de la glaire.
 - **Période favorable** : ovulation 14 jours avant les règles suivantes ; survie 3 jours (spermatozoïdes) et 2 jours (ovocyte) ; glaire filante autour de l'ovulation.
 - **Fécondation** : dans le tiers supérieur de la trompe ; reconnaissance, acrosome, fusion des membranes, granules corticaux (monospermie), fin de méiose II, pronucléi, caryogamie.
 - **Segmentation et nidation** : mitoses pendant la descente, morula, blastocyste, trophoblaste, implantation dans l'endomètre vers le 7ᵉ jour.

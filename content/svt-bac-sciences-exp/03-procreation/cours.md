@@ -146,14 +146,16 @@ La zone verte va de l'ovulation moins 3 jours à l'ovulation plus 2 jours.
 
 :::
 
+Ces durées sont celles du manuel ; un énoncé peut en donner d'autres : utilise toujours les siennes.
+
 La glaire change au cours du cycle. Au 8ᵉ jour elle forme un réseau assez serré ; au 14ᵉ jour ses mailles sont larges et un spermatozoïde y passe ; au 24ᵉ jour elle est dense et serrée (document du manuel). Elle n'est donc franchissable qu'autour de l'ovulation.
 
 ::: piege
-**Erreur : réduire la période de fécondité au jour de l'ovulation.** Cela tente, car l'ovocyte n'existe qu'à partir de ce jour. Mais les spermatozoïdes arrivés avant peuvent l'attendre dans les voies féminines.
+**Erreur : réduire la période de fécondité au jour de l'ovulation.** Cela tente, car l'ovocyte n'arrive dans la trompe qu'à partir de ce jour. Mais les spermatozoïdes arrivés avant peuvent l'attendre dans les voies féminines.
 :::
 
 ::: methode
-**Trois gestes** : (1) repérer les règles suivantes ; (2) reculer de 14 jours pour placer l'ovulation ; (3) ajouter la survie des gamètes avant et après. Pour un cycle de 28 jours cela donne à peu près du 12ᵉ au 17ᵉ jour. Des voies génitales saines et des sécrétions vaginales peu acides sont aussi nécessaires. La date calculée reste une estimation.
+**Trois gestes** : (1) repérer les règles suivantes ; (2) reculer de 14 jours pour placer l'ovulation ; (3) ajouter la survie des gamètes avant et après. Pour un cycle de 28 jours, les règles suivantes commencent au jour 29 : l'ovulation calculée tombe au jour 15 (29 − 14) et la période favorable va à peu près du 12ᵉ au 17ᵉ jour. Le « 14ᵉ jour » du chapitre précédent est un repère arrondi : un jour d'écart reste dans l'incertitude. Si l'énoncé donne des dates, calcule à partir des dates. Des voies génitales saines et des sécrétions vaginales peu acides sont aussi nécessaires. La date calculée reste une estimation.
 :::
 
 ::: verifie À toi : le cycle d'octobre
@@ -270,7 +272,7 @@ L'œuf est formé loin de l'utérus, dans la trompe. Une semaine plus tard, un e
 Que se passe-t-il pendant ce trajet ?
 
 ::: definition
-**Segmentation** — divisions successives de l'œuf par mitoses. **Morula** — amas compact de cellules. **Blastocyste** — stade qui atteint la cavité utérine. **Trophoblaste** — couche des cellules périphériques. **Nidation** — implantation de l'embryon dans l'**endomètre** (muqueuse utérine).
+**Segmentation** — divisions successives de l'œuf par mitoses. **Morula** — amas compact de cellules. **Blastocyste** — stade creux, à cavité interne, présent dans la cavité utérine avant la nidation. **Trophoblaste** — couche des cellules périphériques. **Nidation** — implantation de l'embryon dans l'**endomètre** (muqueuse utérine).
 :::
 
 ::: figure L'œuf se divise en descendant la trompe : 2 cellules, 4 cellules, morula, puis blastocyste dans l'utérus
@@ -296,9 +298,10 @@ Que se passe-t-il pendant ce trajet ?
 <circle cx="212" cy="75" r="3.6" fill="#fbbf24" stroke="#0f172a" stroke-width="0.8"/>
 <circle cx="216" cy="80" r="3.6" fill="#fbbf24" stroke="#0f172a" stroke-width="0.8"/>
 <circle cx="210" cy="81" r="3.6" fill="#fbbf24" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="282" cy="142" r="14" fill="#fef3c7" stroke="#0f172a" stroke-width="1.5"/>
-<circle cx="275" cy="142" r="5" fill="#fbbf24" stroke="#0f172a" stroke-width="0.8"/>
-<text x="282" y="120" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">blastocyste</text>
+<circle cx="282" cy="153" r="12" fill="#fef3c7" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="276" cy="153" r="5" fill="#fbbf24" stroke="#0f172a" stroke-width="0.8"/>
+<text x="292" y="92" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">blastocyste</text>
+<line x1="288" y1="97" x2="283" y2="140" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
 <line x1="70" y1="104" x2="195" y2="122" stroke="#0f6e56" stroke-width="1.8" stroke-linecap="round"/><polygon points="195,122 189.2,118.1 188.3,124.1" fill="#0f6e56"/>
 <text x="115" y="135" text-anchor="middle" font-size="10" font-weight="600" fill="#0f6e56">descente dans la trompe</text>
 <text x="330" y="210" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">paroi de l'utérus : endomètre</text>
@@ -315,7 +318,7 @@ Que se passe-t-il pendant ce trajet ?
 </svg>
 :::
 
-Le dessin garde la même taille globale au début : les cellules se multiplient et deviennent plus petites.
+Le dessin garde la même taille globale au début : les cellules se multiplient et deviennent plus petites. Du stade 2 cellules à la morula, chaque disque orange est une cellule entière, et non un noyau.
 
 ::: exemple Reconstituer la première semaine
 
@@ -379,7 +382,7 @@ Comment les deux sangs échangent-ils sans se mêler ?
 </svg>
 :::
 
-Les flèches montrent deux sens de circulation à travers la paroi des villosités.
+Les flèches montrent le sens du sang dans le cordon ; les échanges se font à travers la paroi des villosités, qui baignent dans le sang maternel.
 
 ::: exemple Expliquer deux ablations d'ovaires
 
@@ -457,7 +460,7 @@ Comment un comprimé bloque-t-il la procréation ?
 <text x="190" y="190" text-anchor="middle" font-size="10" font-weight="600" fill="#64748b">jours</text>
 <text x="52" y="16" text-anchor="start" font-size="10" font-weight="600" fill="#64748b">LH (mUI/mL)</text>
 <polyline points="45.0,140.8 72.0,137.6 94.5,124.8 108.0,32.0 121.5,131.2 144.0,136.0 171.0,136.0 198.0,132.8 234.0,134.4 261.0,132.8 297.0,134.4 324.0,132.8" fill="none" stroke="#0f6e56" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="108.0" y="24.0" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">pic</text>
+<text x="114" y="40" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">pic</text>
 <rect x="171.0" y="30" width="94.5" height="10" rx="3" fill="#c4b5fd" stroke="#0f172a" stroke-width="1.4"/>
 <rect x="297.0" y="30" width="36.0" height="10" rx="3" fill="#c4b5fd" stroke="#0f172a" stroke-width="1.4"/>
 <text x="216.0" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">pilule</text>
@@ -486,7 +489,7 @@ Les deux bandes violettes sont les périodes de prise : la courbe de LH y reste 
 La pilule combinée agit sur deux niveaux, hypothalamo-hypophysaire et utérus. Elle ne rend pas stérile : on peut avoir un enfant après l'arrêt, sans risque accru pour lui.
 :::
 
-::: verifie À toi : l'oubli de l'arrêt
+::: verifie À toi : les 7 jours d'arrêt
 Que devient le taux d'hormones de synthèse pendant les 7 jours d'arrêt, et que s'ensuit-il ?
 
 ---
@@ -511,6 +514,8 @@ Quelles sont les causes possibles, et quelle technique contourne laquelle ?
 | --------- | ----------------------------------------------------------------------------- |
 | Masculine | oligospermie, azoospermie, formes atypiques, mobilité faible ou nulle          |
 | Féminine  | trouble de l'ovulation (ovaire ou axe hypothalamo-hypophysaire), glaire absente, infectée ou hostile, obstruction bilatérale des trompes |
+
+Si FSH et LH sont très élevées alors que les hormones ovariennes manquent, l'ovaire ne répond pas ; si FSH et LH manquent aussi, la cause est l'hypothalamus ou l'hypophyse.
 
 ::: figure La FIVETE, de la stimulation des ovaires au transfert de l'embryon
 <svg viewBox="0 0 340 178">
@@ -544,7 +549,7 @@ La fécondation et la culture se passent hors du corps, dans un milieu à 37 °C
 | Formes atypiques                 | 40 %     | 72 %     |
 
 1. Sperme 2 : numération très inférieure à 60 millions (oligospermie), volume et mobilité faibles. La cause porte sur le nombre et le déplacement.
-2. Sperme 3 : la numération est correcte, mais aucun spermatozoïde n'est mobile et 72 % sont atypiques (tératospermie).
+2. Sperme 3 : la numération est correcte, mais le volume est faible, aucun spermatozoïde n'est mobile et 72 % sont atypiques (tératospermie).
 3. Conclure : deux causes différentes donnent la même conséquence, une rencontre naturelle très improbable.
 
 :::
@@ -619,7 +624,7 @@ Les trois plus longues barres sont des causes sur lesquelles on peut agir.
 
 :::
 
-Les effets à connaître : le tabac retarde la croissance du fœtus, abaisse le poids de naissance et augmente la mortalité ; l'alcool provoque le SAF (petit crâne, visage caractéristique, atteintes du cœur et du cerveau) ; les drogues entraînent avortements, naissances prématurées et dépendance du fœtus ; des médicaments (thalidomide : membres atrophiés), le plomb, le mercure, le lithium et des germes (rubéole, toxoplasme) atteignent le fœtus.
+Les effets à connaître : le tabac retarde la croissance du fœtus, abaisse le poids de naissance et augmente la mortalité ; l'alcool provoque le SAF (petit crâne, visage caractéristique : nez court et aplati, lèvre supérieure fine, atteintes du cœur et du cerveau) ; les drogues entraînent avortements, naissances prématurées et dépendance du fœtus ; des médicaments (thalidomide : membres atrophiés), le plomb, le mercure, le lithium et des germes (rubéole, toxoplasme) atteignent le fœtus.
 
 ::: piege
 **Erreur : attendre la grossesse pour se protéger.** On pense à l'hygiène quand l'enfant s'annonce. Mais l'embryon est exposé dès les premières semaines, et certaines mesures, comme la vaccination contre la rubéole, se prennent avant.
