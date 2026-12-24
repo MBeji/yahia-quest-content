@@ -183,7 +183,7 @@ Sur la figure, la ligne pointillée est la constante K de la définition, et les
 
 ::: propriete
 **K ne dépend que de la température** — Pour une équation écrite et une température données, K a une seule valeur : deux mélanges de départ différents donnent la même valeur de Π à l'équilibre. La loi d'action de masse est une loi expérimentale, et ce sont les concentrations molaires qui interviennent, non les masses.
-Cas limite : selon le mélange de départ, Π peut avoir n'importe quelle valeur initiale de 0 à l'infini ; pendant l'évolution, elle va de cette valeur à K, qui reste fixe. Une fois l'équilibre atteint, Π garde cette valeur au cours du temps.
+Cas limite : selon le mélange de départ, Π peut avoir n'importe quelle valeur initiale de 0 à l'infini ; pendant l'évolution, elle va de cette valeur à K, qui reste fixe. Une fois l'équilibre atteint, Π reste égale à K au cours du temps.
 :::
 
 ::: verifie À toi : calculer K
