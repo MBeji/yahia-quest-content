@@ -123,7 +123,7 @@ On se propose d'étudier certains aspects de la réponse immunitaire spécifique
 On injecte à une souris S0 trois toxines T1, T2 et T3 atténuées, puis on prélève 15 jours après du sérum qu'on mélange avec un liquide physiologique contenant la toxine T1.
 Le document 3 représente schématiquement le résultat de l'observation au microscope électronique d'une goutte prélevée du mélange.
 
-[Document 3 : schéma de molécules. Légendes : « toxine T1 » (petites molécules vertes) et « anticorps anti-toxine T1 » (grandes molécules roses en Y). Une dizaine d'anticorps portent des molécules de toxine fixées à l'extrémité de leurs deux bras (parties variables), parfois une seule ; quelques molécules de toxine restent libres ; aucune n'est fixée sur la tige du Y.]
+[Document 3 : schéma de molécules. Légendes : « toxine T1 » (petites molécules vertes) et « anticorps anti-toxine T1 » (grandes molécules roses en Y). Dix anticorps, de trois formes de site : quatre portent chacun deux toxines T1, une au bout de chaque bras ; six autres (trois à site en V, trois à site carré) ne portent rien ; quelques molécules de toxine restent libres ; aucune n'est fixée sur la tige du Y.]
 
 **1)** Exploitez le résultat fourni par le document 3 et utilisez vos connaissances en vue :
 a- de préciser la nature de la réponse immunitaire développée contre les toxines.
