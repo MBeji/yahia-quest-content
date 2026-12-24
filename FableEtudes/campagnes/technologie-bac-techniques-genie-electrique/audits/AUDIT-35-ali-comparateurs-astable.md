@@ -89,3 +89,5 @@ Garder Q2. **Q3** reprend le paramètre k du sujet : après la description du po
 - **MINOR, mission 12 Q5, option d** : « car la température est sous 330 °C » souffle la clé de Q4. Écrire : « +Vcc, car U2 est sous le seuil haut ». Clé b inchangée.
 - **MINOR, mission 07 Q4** : « CI3 la compare à V3 » donne une paire de Q1. Écrire : « et V3 est appliquée à l'autre entrée de CI3 ». Clé 180 inchangée.
 - Missions 05 à 13 : 6, 5, 4, 5, 7, 5, 5, 5 et 4 questions ; hors choix simple 4, 3, 3, 4, 4, 4, 4, 2 et 3.
+- **m4 : non posé.** Mission 11 Q5 demande toujours le nombre de LED à 23 V, comme Q4 à 24 V (paire la plus proche des quatre chapitres, 0,84). Clé 3 juste. Remplacer « La batterie est à 23 V. Combien de LED sont allumées ? » par la question de m4 (clé **25**, unité V, explication donnée en m4). Les autres MINOR sont posés.
+- **Avant publication : corriger mission 12 Q4.** Le reste ne bloque pas.

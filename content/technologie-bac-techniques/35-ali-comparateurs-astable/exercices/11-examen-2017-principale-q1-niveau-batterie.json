@@ -88,11 +88,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les entrées e− reçoivent V−, prise sur un pont : Rh = 12 kΩ vers la tension Vbat de la batterie et Re = 3 kΩ vers la masse. Les entrées e+ de A1 à A5 reçoivent V1 = 5 V, V2 = 4,75 V, V3 = 4,5 V, V4 = 4,25 V et V5 = 4 V. Chaque LED, reliée au +5 V, s'allume quand la sortie de son A.L.I. vaut 0 V. La batterie est à 23 V. Combien de LED sont allumées ?",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les entrées e− reçoivent V−, prise sur un pont : Rh = 12 kΩ vers la tension Vbat de la batterie et Re = 3 kΩ vers la masse. Les entrées e+ de A1 à A5 reçoivent V1 = 5 V, V2 = 4,75 V, V3 = 4,5 V, V4 = 4,25 V et V5 = 4 V. Chaque LED, reliée au +5 V, s'allume quand la sortie de son A.L.I. vaut 0 V. Quelle tension Vbat faut-il dépasser pour que les cinq LED soient allumées, en volts ?",
       "answerKey": {
-        "value": 3
+        "value": 25,
+        "unit": "V"
       },
-      "explanation": "V− = 23/5 = 4,6 V dépasse V3 = 4,5 V, V4 et V5 mais pas V1 ni V2 : 3 sorties sont à 0 V, donc 3 LED allumées.",
+      "explanation": "H1 s'allume en dernier, quand V− dépasse V1 = 5 V : Vbat × 3/15 = 5 donne Vbat = 25 V.",
       "difficulty": 3
     }
   ]
