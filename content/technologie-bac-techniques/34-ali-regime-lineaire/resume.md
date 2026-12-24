@@ -4,6 +4,6 @@
 - **Idéal et réaction négative** — i+ = i− = 0 et, tant que la sortie n'est pas saturée, V(e+) = V(e−). Établir Vs : diviseur, loi des nœuds, loi des mailles, puis contrôle −V ≤ Vs ≤ +V.
 - **Inverseur** — Vs = −(R2/R1) · Ve.
 - **Non inverseur** — Vs = (1 + R2/R1) · Ve ; **suiveur** : Vs = Ve.
-- **Sommateurs** — inverseur : Vs = −(R2/R1)(Ve1 + Ve2) ; non inverseur : Vs = ((R2 + R1)/(2·R1))(Ve1 + Ve2).
+- **Sommateurs** — inverseur : Vs = −(R2/R1)(Ve1 + Ve2) ; non inverseur : Vs = ((R2 + R1)/(2·R1))(Ve1 + Ve2) ; résistances d'entrée différentes : Vs = −(R2/Ra)·Ve1 − (R2/Rb)·Ve2.
 - **Différentiel** — Vs = (R2/R1)(Ve2 − Ve1) ; soustracteur si R2 = R1.
 - **Convertisseur courant-tension** — Vs = −R · Ie.

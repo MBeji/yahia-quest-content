@@ -14,8 +14,32 @@
   },
   "questions": [
     {
+      "prompt": "Un PIC16F876A doit allumer une LED sur RA5 quand la tension de RA2 dépasse celle de RA1. Avec TRISA = 0x0F et CMCON = 0x02, la LED reste éteinte même quand la condition est vraie. Quelle en est la cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA5 devrait être déclarée en entrée dans TRISA"
+        },
+        {
+          "id": "b",
+          "text": "Le mode 010 ne sort aucun résultat sur une broche"
+        },
+        {
+          "id": "c",
+          "text": "Le bit C2INV devait être à 1 pour comparer dans ce sens"
+        },
+        {
+          "id": "d",
+          "text": "La boucle while du programme doit relire RA2 et RA1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0x02 choisit CM = 010, sans sortie sur broche. Avec CM = 011 (CMCON = 0x03), la sortie de C2 apparaît sur RA5, sans rien lire dans la boucle.",
+      "difficulty": 2
+    },
+    {
       "type": "numeric",
-      "prompt": "Un capteur est un diviseur sous 12 V : une thermistance CTN en haut (vers +12 V) et une résistance fixe de 5 kΩ en bas (vers la masse). Le point milieu attaque e+ d'un comparateur dont e− reçoit 8 V. Calculer la résistance de la CTN, en kΩ, à l'instant du basculement.",
+      "prompt": "Un capteur est un diviseur sous 12 V : une thermistance en haut (vers +12 V) et une résistance fixe de 5 kΩ en bas (vers la masse). Le point milieu attaque e+ d'un comparateur dont e− reçoit 8 V. Calculer la résistance de la thermistance, en kΩ, à l'instant du basculement.",
       "answerKey": {
         "value": 2.5,
         "unit": "kΩ"
@@ -68,23 +92,23 @@
     },
     {
       "type": "multi",
-      "prompt": "Astable à A.L.I. idéal alimenté en ±9 V : on relève sur e− une tension qui oscille entre −6 V et +6 V. R1 est entre e+ et la masse, R2 entre la sortie et e+. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "prompt": "Astable à A.L.I. idéal alimenté en ±12 V : on relève sur e− une tension qui oscille entre −3 V et +3 V. R1 est entre e+ et la masse, R2 entre la sortie et e+. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
       "options": [
         {
           "id": "a",
-          "text": "R1 vaut le double de R2"
+          "text": "R1 vaut le triple de R2"
         },
         {
           "id": "b",
-          "text": "R2 vaut le double de R1"
+          "text": "R2 vaut le triple de R1"
         },
         {
           "id": "c",
-          "text": "Quand la sortie vaut +9 V, le potentiel de e+ vaut +6 V"
+          "text": "Quand la sortie vaut +12 V, le potentiel de e+ vaut +3 V"
         },
         {
           "id": "d",
-          "text": "Pendant la charge, Vc monte jusqu'à +9 V"
+          "text": "Pendant la charge, Vc monte jusqu'à +12 V"
         },
         {
           "id": "e",
@@ -93,36 +117,12 @@
       ],
       "answerKey": {
         "correct": [
-          "a",
+          "b",
           "c",
           "e"
         ]
       },
-      "explanation": "Vh = 9 × R1/(R1 + R2) = 6 donne R1/(R1 + R2) = 2/3, donc R1 = 2 R2. e+ suit alors ±6 V, et la charge s'arrête à 6 V, avant 9 V.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Un PIC16F876A doit allumer une LED sur RA5 quand la tension de RA2 dépasse celle de RA1. Avec TRISA = 0x0F et CMCON = 0x02, la LED reste éteinte même quand la condition est vraie. Quelle en est la cause ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "RA5 devrait être déclarée en entrée dans TRISA"
-        },
-        {
-          "id": "b",
-          "text": "Le mode 010 ne sort aucun résultat sur une broche"
-        },
-        {
-          "id": "c",
-          "text": "Le bit C2INV devait être à 1 pour comparer dans ce sens"
-        },
-        {
-          "id": "d",
-          "text": "La boucle while du programme doit relire RA2 et RA1"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "0x02 choisit CM = 010, sans sortie sur broche. Avec CM = 011 (CMCON = 0x03), la sortie de C2 apparaît sur RA5, sans rien lire dans la boucle.",
+      "explanation": "Vh = 12 × R1/(R1 + R2) = 3 donne R1/(R1 + R2) = 1/4, donc R2 = 3·R1. e+ suit alors ±3 V, et la charge s'arrête à 3 V, avant 12 V.",
       "difficulty": 3
     }
   ]

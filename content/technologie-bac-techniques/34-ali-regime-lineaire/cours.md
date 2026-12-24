@@ -291,7 +291,7 @@ Vs = Ve2 − Ve1 = 3 − 5 = **−2 V**, entre −12 et +12 V : la sortie n'est 
 
 ## 🔋 Le convertisseur courant-tension
 
-Certains capteurs, comme une photodiode, fournissent un **courant** et non une tension. La suite du circuit, elle, attend une tension.
+Certains montages fournissent un **courant** et non une tension : c'est le cas du capteur de courant d'un disjoncteur électronique (bac 2014, contrôle). La suite du circuit, elle, attend une tension.
 
 Comment transformer ce courant en tension ?
 

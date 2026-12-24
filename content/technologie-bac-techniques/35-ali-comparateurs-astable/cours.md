@@ -109,16 +109,16 @@ Comment obtenir une tension à partir de résistances ?
 
 $$ V = Vcc · Rb / (Rh + Rb) $$
 
-Une **thermistance CTN** est une résistance qui **diminue** quand la température monte. Placée en haut du diviseur, elle fait **monter** V avec la température ; placée en bas, elle la fait descendre.
+Une **thermistance** est une résistance qui varie avec la température. Celle du bac 2015 (principale) suit R_Th = R · (1 + k · θ) : elle **augmente** quand la température monte. Placée en bas du diviseur, elle fait **monter** V avec la température ; placée en haut, elle la fait descendre.
 
 ::: figure Le point milieu entre les deux résistances donne la tension V
 <svg viewBox="0 0 300 175"><title>Pont diviseur</title><polyline points="120 30 170 30" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="115" y="34" font-size="11" font-weight="500" text-anchor="end" fill="#0f172a">Vcc</text><polyline points="170 30 170 160" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="163" y="47" width="14" height="36" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><text x="158" y="69" font-size="11" font-weight="500" text-anchor="end" fill="#0f172a">Rh</text><rect x="163" y="107" width="14" height="36" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><text x="158" y="129" font-size="11" font-weight="500" text-anchor="end" fill="#0f172a">Rb</text><polyline points="161 160 179 160" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="164 164 176 164" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="167 168 173 168" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="170" cy="95" r="2.5" fill="#0f172a"/><polyline points="170 95 235 95" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="240" y="99" font-size="11" font-weight="500" text-anchor="start" fill="#0f172a">V</text></svg>
 :::
 
-::: exemple Une référence, puis un capteur à CTN (en haut, 10 kΩ en bas, Vcc = 10 V)
+::: exemple Une référence, puis une thermistance (en bas ; 10 kΩ en haut, Vcc = 10 V, R = 10 kΩ, k = 0,01 par °C)
 1. **Référence** : Rh = 9 kΩ, Rb = 3 kΩ sous 12 V donnent V = 12 × 3/12 = **3 V**.
-2. **À 20 °C**, la CTN vaut 30 kΩ : V = 10 × 10/40 = **2,5 V**.
-3. **À 45 °C**, elle vaut 10 kΩ : V = 10 × 10/20 = **5 V**.
+2. **À 0 °C**, elle vaut 10 kΩ : V = 10 × 10/20 = **5 V**.
+3. **À 50 °C**, elle vaut 15 kΩ : V = 10 × 15/25 = **6 V**.
 4. **Conclure** : la tension monte avec la température, un comparateur peut la surveiller.
 
 :::
@@ -136,7 +136,7 @@ La tension V est aux bornes de **Rb**, celle qui touche la masse. Écrire Rh au 
 :::
 
 ::: retenir
-Diviseur : Vcc × Rb/(Rh + Rb) ; CTN : température en hausse, résistance en baisse.
+Diviseur : Vcc × Rb/(Rh + Rb) ; un capteur résistif placé dans le diviseur donne une tension.
 :::
 
 ::: verifie
@@ -198,7 +198,7 @@ $$ V(e+) = Vs · R1 / (R1 + R2) $$
 
 $$ Vh = +Vsat · R1 / (R1 + R2) , Vb = −Vsat · R1 / (R1 + R2) $$
 
-**Vh** est le seuil haut (Ve monte), **Vb** le seuil bas (Ve descend). Les deux seuils sont **symétriques** par rapport à zéro.
+**Vh** est le seuil haut (Ve monte), **Vb** le seuil bas (Ve descend). Avec une alimentation symétrique, les deux seuils sont **symétriques** par rapport à zéro.
 
 ::: exemple R1 = 1 kΩ, R2 = 2 kΩ, ±12 V, Ve sinusoïdal d'amplitude 8 V
 1. **Calculer** R1/(R1 + R2) = 1/3, donc Vh = **+4 V** et Vb = **−4 V**.
@@ -371,7 +371,7 @@ void main()
 }
 ```
 
-En MikroPascal (sujets d'examen) : `TRISA:=$0F; CMCON:=$03;`.
+En MikroPascal, le langage des sujets d'examen, la même configuration s'écrit : `TRISA:=$0F; CMCON:=$03;`.
 
 ::: piege Choisir le mode sans sortie sur broche
 Avec CM = 010, la comparaison a lieu mais **aucune broche** ne recopie le résultat : on ne la lit que dans les bits C1OUT et C2OUT.

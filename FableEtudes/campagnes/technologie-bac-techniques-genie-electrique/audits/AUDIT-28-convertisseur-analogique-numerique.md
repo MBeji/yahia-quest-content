@@ -52,3 +52,9 @@ Le cours écrit le texte de 25 en colonne 3 et dit que le premier chiffre tombe 
 
 ## Doublons
 Dans la matière : M2, M3, m4. TRISC de la mission 05 (58) et de la mission 06 (244) : même tâche, mais deux blancs officiels et deux câblages ; à garder. Aucun recoupement avec `physique-bac-techniques`.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **M1 : levé.** Mission 07 Q7 : 42 → $42 = 66. **M2 : levé.** Q3 : 1000 1110 = $8E, clé d ; Q4 ne donne plus $8E. **M3 : levé.** Défi Q5 : colonne 8.
+- Mission 05, association LCD (aujourd'hui Q5) : clé confirmée, noms présents dans le sujet 2015. Révision Q5, défi Q4, mission 05 Q3, mission 07 Q4 à Q6 : clés confirmées.
+- `ByteToStr` : `char ktxt[4]` est au manuel (p. 232), `string[3]` au sujet 2015. Sourcé.
+- **Nouveau constat, oublié par l'audit : la mission 07 n'a que 2 questions sur 7 hors choix simple** (règle : un tiers ; classée MAJOR au rapport 31). Correction : Q3 en `numeric`, même énoncé, fin remplacée par « Quelle valeur, en décimal, écrit-on dans ADCON1 ? » ; `value` 142. `explanation` : « ADFM = 1 et PCFG = 1110 donnent 1000 1110, soit $8E = 142. »

@@ -259,7 +259,7 @@ arrondi à l'entier **supérieur** pour que la temporisation ne soit pas plus co
 1. **Tc** = 65 536 µs = 0,065536 s.
 2. **Pour 0,5 s** : 0,5 / 0,065536 ≈ 7,63, donc **i = 8** ; durée réelle 0,524 s.
 3. **Pour 30 s** : 30 / 0,065536 ≈ 457,8, donc **j = 458** ; durée réelle 30,015 s.
-4. **Les types** : i monte à 8, un **char** (0 à 255) suffit ; j dépasse 255, il faut un **unsigned int** (0 à 65 535).
+4. **Les types** : i monte à 8, un **char** (0 à 255) suffit ; j dépasse 255, il faut un **unsigned int**.
 
 :::
 

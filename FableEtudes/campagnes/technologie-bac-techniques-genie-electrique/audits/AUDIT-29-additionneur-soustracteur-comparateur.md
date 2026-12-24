@@ -53,3 +53,9 @@ Correctif rendu en image : quatre fils séparés, aucun texte recouvert.
 
 ## Doublons
 Dans le chapitre : M3, M4. Chapitre 30 : la soustraction par l'U.A.L. reprend le « + 1 » du complément à 2, sur un autre circuit. Chapitre 31, mission 2013 : deux 7485 en cascade, autre système. Aucun recoupement avec `physique-bac-techniques`.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **M1 : levé.** Table du 7485 complétée, « en câblage normal », résumé corrigé. **M2 : levé.** Figure rendue et regardée : les quatre sorties sont séparées, identique dans Q2, Q4 et Q5.
+- **M3 : levé.** Pratique Q5 : 9 + 3 = 12, chiffre 2. **M4 : levé.** Boss Q6 : H1 seule, clé a.
+- Mission 05 Q2, Q4, Q5 et défi Q4 re-résolus : b, 6, d, c. Confirmés. m1 à m4 posés.
+- Sources : 4008 retiré, 4585 rattaché au dossier 2014 principale, brochage du 7485 conforme au manuel. Rien à corriger.

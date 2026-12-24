@@ -24,3 +24,7 @@ Périmètre : `cours.md`, `resume.md`, `chapter.json`, `quiz.json`, exercices 01
 
 ## Doublons
 Chapitre 29 : la soustraction par complément à 2 est reprise sur un autre circuit, sans question commune. Aucun recoupement avec `physique-bac-techniques`.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- Aucun BLOCKER ni MAJOR à lever. Les trois MINOR sont posés et re-résolus : 01 Q3 clé a, 01 Q4 clé c, quiz Q4 clé d, qui n'est plus la plus courte.
+- Table du 74381 : non imprimée au manuel, qui renvoie au document constructeur ; le cours et `sources[]` le disent, et les deux questions relues donnent la fonction du code 010. Rien à corriger.

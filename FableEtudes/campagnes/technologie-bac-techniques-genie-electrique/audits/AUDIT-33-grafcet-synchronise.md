@@ -65,3 +65,10 @@ Affectations, GRAFCET et réceptivités conformes aux neuf transcriptions. Réce
 
 ## Doublons avec les autres chapitres
 Aucun autre exercice du sujet ne porte sur les GRAFCET, hors la mission 2018 du chapitre 32 (équations d'étape, autre tâche). Rien dans `physique-bac-techniques`.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **M1 : levé.** Mission 08, aujourd'hui Q6 : X1 et X2 à 1, clé a. **M2 : levé.** Mission 13 Q7 : 25 + 25 + 30 = 80 s.
+- **M3 : levé.** Mission 12, aujourd'hui Q6 : 6 positions, 5 reculs, deux couches, 10. **M4 : levé.** Mission 06 Q3 : clé c, sans « (étape 5) ».
+- **M5 : levé.** Missions 07 et 09 à 5 questions, un tiers hors choix simple gardé ; mission 11, aujourd'hui Q6 : X1 + X3 + X5, clé a.
+- Mission 11 Q2 à Q4, mission 12 Q7, mission 09 Q3, mission 13 Q6, 01 Q4, quiz Q1 : clés confirmées.
+- **Nouveau constat, oublié par mon audit : mission 12 Q4, l'option d « p · X51 » se défend.** L'énoncé ne dit pas que l'étape 51 est quittée avant la fin de la tâche ; si elle reste active, p · X51 équivaut à p. Remplacer d par « /p · X51 ». Clé b inchangée.

@@ -81,3 +81,10 @@ Données conformes aux transcriptions. Valeurs ajoutées par l'auteur : 28 inter
 
 ## Doublons
 Aucun avec `physique-bac-techniques` ni avec les chapitres 26 à 30. Les chapitres 32 et suivants étaient en cours d'écriture : non comparés.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **B1 : levé.** Défi Q1 : avec S1 + /(QD·QC), UP reste à 1, aucun front ; d est la seule réponse juste.
+- **M1 : levé.** Figure 2011 rendue : QB2 et QC1 vers la première porte ET, QC2 vers la seconde. **M2 : levé.** 2019 Q3 à Q5 : l'énoncé ne donne plus l'état 00 ; clés d, b, c.
+- **M3 : levé** (mission 06, aujourd'hui Q2) : clé a, à déduire du chronogramme. **M4 : levé.** 2017 principale Q5 : 4,5 km/h, sans contradiction avec Q2.
+- **M5 : levé.** 2018, aujourd'hui Q5 : 70, 60, 50 et 40 franchis, 4 fronts. **M6 : levé.** Conversions re-résolues : 2011 Q1 a, c ; 2015 Q1 3 ; 2017 contrôle Q4 l1-r3, l2-r1, l3-r2 ; 2019 Q1 a, d, e. Un tiers atteint dans les huit missions.
+- Mission 06 Q3 et Q5, 2017 contrôle Q6, 2018 Q3, boss Q2 et Q5 : clés confirmées. Rien à corriger.

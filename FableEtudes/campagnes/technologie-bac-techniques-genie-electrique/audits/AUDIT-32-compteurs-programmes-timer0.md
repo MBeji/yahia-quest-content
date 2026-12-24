@@ -57,3 +57,8 @@ Et les fonctions accolées aux broches donnent la réponse (« T0CKI »). Option
 ## Fidélité et doublons
 
 Données des deux missions conformes aux transcriptions ; `then begin … end` ajouté autour du bloc `if tmr0 < 100` (omission du sujet) : correct. Aucun doublon avec les chapitres 26 à 31 ni avec `physique-bac-techniques`. Les deux missions ont des tâches distinctes.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **B1 : levé.** Mission 05 Q1 : MR barré à 0 maintient à zéro, e est fausse ; clé a, b, c.
+- **M1 : levé.** Le `verifie` ne dit plus que le Timer0 ne convient pas. **M2 : levé.** « Mise sous tension » retiré ; TRISB et OPTION_REG sont écrits dans le programme ; /RBPU = 1 et INTEDG = 1 figurent bien au tableau du manuel. **M3 : levé.** Quiz Q1 : clé b, options RB0, RA4, RA0, RC0.
+- 01 Q5, 06 Q2, Q5 et Q7, quiz Q6 re-résolus : a, b, c ; 255 ; b ; 137 ; d. Confirmés. Rien à corriger.

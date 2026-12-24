@@ -34,7 +34,7 @@ Le manuel programme en **MikroC** ; les sujets d'examen programment en **MikroPa
 | Écrire en hexadécimal | `0xFF` | `$FF` |
 | Boucle infinie | `while (1)` | `while true do` |
 | Choisir | `if (c) … else …` | `if c then … else …` |
-| Désigner le bit 0 du port B | `PORTB.B0` ou `PORTB.F0` | `PORTB.0` (sujets d'examen) ou `PORTB.B0` |
+| Désigner le bit 0 du port B | `PORTB.B0` | `PORTB.0` |
 | Déclarer une procédure | `void f() { … }` | `procedure f; begin … end;` |
 | Routine d'interruption | `void interrupt() { … }` | `procedure interrupt; begin … end;` |
 
@@ -205,8 +205,6 @@ L'interruption **RBI** survient sur un **changement d'état** de l'une des broch
 3. **Fin de routine** : `INTCON = 0x88;` efface RBIF et garde la source autorisée.
 :::
 
-Sur le circuit réel, la routine doit aussi lire PORTB avant d'effacer RBIF ; ici, l'inversion du voyant s'en charge.
-
 ::: verifie
 Deux détecteurs sont reliés à RB5 et RB7. Le détecteur de RB5 revient au repos, de 1 à 0. L'indicateur RBIF se lève-t-il ?
 ---
@@ -267,7 +265,7 @@ La ligne `ADCON1 = 0x86;`, reprise du manuel, fait de RA0 une entrée logique.
 :::
 
 ::: piege Oublier d'effacer l'indicateur
-Sans `INTCON = 0x90;` (ou `INTCON.INTF = 0;`), INTF reste à 1. Tentant : « la routine est finie, le travail est fait ». Mais au retour, INTF et INTE valent encore 1 et le microcontrôleur remet GIE à 1 de lui-même : la routine est **relancée aussitôt**, encore et encore, et le programme principal n'avance pratiquement plus.
+Sans `INTCON = 0x90;` (ou `INTCON.INTF = 0;`), INTF reste à 1. Tentant : « la routine est finie, le travail est fait ». Mais au retour, INTF et INTE valent encore 1 : la routine est **relancée aussitôt**, encore et encore, et le programme principal n'avance pratiquement plus.
 :::
 
 Le résumé du manuel fait terminer la routine en remettant l'indicateur à 0 et GIE à 1 : écrire `INTCON = 0x90;` (INT), `0x88` (RBI) ou `0x98` (les deux) fait les deux à la fois. Le geste indispensable est l'effacement de l'indicateur, INTF ou RBIF selon la source.

@@ -58,3 +58,13 @@ La réponse est écrite telle quelle dans le piège « Ne pas effacer T0IF » et
 
 ## Doublons
 Aucune tâche commune avec 26, 28, 29, 31 ni `physique-bac-techniques`. Seule divergence avec 26 : `~` contre `!` (m1).
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **B1 : levé.** Révision Q6 : ordre d, a, c, e, unique.
+- **M1 : levé.** Défi Q5 : 62 × 65,536 − 4 000 = 63,232, clé 63,2. **M2 : levé.** Boss Q2 (ex-Q1) : 245, 123, 306, 245 débordements, clé c. **M3 : levé.** Boss Q5 : 65,536 + 7 × 0,02 ≈ 65,7 ms, clé a.
+- Autres questions réécrites (02 Q4, 03 Q4 et Q5, quiz Q4) : clés confirmées. Figures 1 et 4 regardées : justes.
+- **Règle de source, reste à poser.** Le manuel emploie `char` pour i et un « entier non signé » pour j (458), mais n'imprime pas l'étendue des types, dont dépendent trois questions. La donner dans l'énoncé :
+  1. `02-boss.json`, Q2 : « un compteur déclaré en char (0 à 255) ne suffit-il pas ? »
+  2. `04-defi.json`, l. 76 : « Le compteur de débordements est déclaré en char (0 à 255). »
+  3. `04-defi.json`, l. 146 : « Le compteur j est déclaré en char (0 à 255) » (association, r2).
+  4. `cours.md`, l. 262 : retirer « (0 à 65 535) » ; `chapter.json`, 2e source : retirer « et unsigned int sur 16 bits ».

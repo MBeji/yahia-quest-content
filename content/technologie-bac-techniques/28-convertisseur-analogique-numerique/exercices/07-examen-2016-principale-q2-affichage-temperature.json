@@ -55,27 +55,10 @@
       "difficulty": 1
     },
     {
-      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Le document constructeur donne pour ADCON1 : bit 7 (ADFM) à 1, résultat justifié à droite ; bits 3 à 0 à 0000, AN0 à AN4 analogiques ; 011x, toutes numériques ; 1110, seule AN0 analogique. Les bits 6 à 4 restent à 0. On veut RA0/AN0 seule en analogique et un résultat justifié à droite. Quelle instruction convient ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "adcon1 := $0E;"
-        },
-        {
-          "id": "b",
-          "text": "adcon1 := $80;"
-        },
-        {
-          "id": "c",
-          "text": "adcon1 := $86;"
-        },
-        {
-          "id": "d",
-          "text": "adcon1 := $8E;"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "ADFM = 1 et PCFG = 1110 donnent 1000 1110, soit $8E. $0E justifierait à gauche, $80 laisserait les cinq entrées en analogique et $86 rendrait tout le port numérique.",
+      "type": "numeric",
+      "prompt": "Baignoire de station thermale (bac 2016, principale) : un capteur LM35 sur RA0/AN0 fournit une tension proportionnelle à la température de l'eau ; un PIC16F876A, programmé en MikroPascal, l'affiche sur deux décodeurs reliés au port C. Le document constructeur donne pour ADCON1 : bit 7 (ADFM) à 1, résultat justifié à droite ; bits 3 à 0 à 0000, AN0 à AN4 analogiques ; 011x, toutes numériques ; 1110, seule AN0 analogique. Les bits 6 à 4 restent à 0. On veut RA0/AN0 seule en analogique et un résultat justifié à droite. Quelle valeur, en décimal, écrit-on dans ADCON1 ?",
+      "answerKey": { "value": 142 },
+      "explanation": "ADFM = 1 et PCFG = 1110 donnent 1000 1110, soit $8E = 128 + 8 + 4 + 2 = 142. Oublier ADFM donnerait $0E = 14, justifié à gauche.",
       "difficulty": 2
     },
     {

@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2014 contrôle · Disjoncteur électronique ⭐⭐⭐ : convertir, amplifier, comparer",
+  "title": "🏛️ Bac 2014 contrôle · Disjoncteur électronique ⭐⭐⭐ : de l'image du courant au seuil de coupure",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. La chaîne comporte trois circuits : CI1 reçoit le courant ie et fournit une tension ; CI2 a une résistance d'entrée et une résistance de réaction sur e− ; CI3, sans réaction, reçoit deux tensions. Associe chaque circuit à sa fonction.",
+      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. CI1 : ie arrive sur e−, R0 en réaction, e+ à la masse. CI2 : une tension arrive sur e− par R1, R2 en réaction, e+ à la masse. CI3 : une tension sur chaque entrée, aucune réaction. Associe chaque circuit à sa fonction.",
       "options": [
         {
           "id": "l1",
@@ -55,7 +55,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. CI1 convertit ie en V0 = −R0·ie (R0 = 1 kΩ) ; CI2 est un inverseur (R1 = 1 kΩ en entrée, R2 = 2 kΩ en réaction) qui reçoit V0 et donne V1. Quelle expression donne V1 en fonction de ie ?",
+      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. CI1 donne V0 = −R0·ie (R0 = 1 kΩ) ; CI2 reçoit V0 par R1 = 1 kΩ sur e−, avec R2 = 2 kΩ en réaction et e+ à la masse, et donne V1. Quelle expression donne V1 en fonction de ie ?",
       "options": [
         {
           "id": "a",
@@ -80,36 +80,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. CI1 convertit ie en V0 = −R0·ie (R0 = 1 kΩ) ; CI2 est un inverseur (R1 = 1 kΩ en entrée, R2 = 2 kΩ en réaction) qui reçoit V0 et donne V1. Le courant du moteur atteint ia = 5 A, seuil de déclenchement. Calculer la valeur correspondante de V1, en volts.",
+      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. CI1 donne V0 = −R0·ie (R0 = 1 kΩ) ; CI2 reçoit V0 par R1 = 1 kΩ sur e−, avec R2 = 2 kΩ en réaction et e+ à la masse, et donne V1. Le courant du moteur vaut ia = 4 A. Calculer V1, en volts.",
       "answerKey": {
-        "value": 10,
+        "value": 8,
         "unit": "V"
       },
-      "explanation": "ie = 10⁻³ × 5 = 5 mA, puis V1 = 2 × 1000 × 0,005 = 10 V.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Remplissage de flacons (bac 2014, contrôle). Un disjoncteur électronique protège le moteur de la vis d'alimentation : il mesure un courant ie = 10⁻³ × ia, image du courant ia du moteur. Les A.L.I. sont idéaux. La référence V3 vient d'un diviseur sous 15 V : R4 = 90 kΩ côté +15 V et un rhéostat P côté masse. Quelle expression donne V3 ?\n<svg viewBox=\"0 0 300 175\"><title>Diviseur qui fixe V3</title><polyline points=\"120 30 170 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"115\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">15 V</text><polyline points=\"170 30 170 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"163\" y=\"47\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"158\" y=\"69\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R4</text><rect x=\"163\" y=\"107\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"158\" y=\"129\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">P</text><polyline points=\"161 160 179 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"164 164 176 164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"167 168 173 168\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"95\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"170 95 235 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"99\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V3</text></svg>",
-      "options": [
-        {
-          "id": "a",
-          "text": "V3 = 15·R4/(R4 + P)"
-        },
-        {
-          "id": "b",
-          "text": "V3 = 15·P/R4"
-        },
-        {
-          "id": "c",
-          "text": "V3 = 15·P/(R4 + P)"
-        },
-        {
-          "id": "d",
-          "text": "V3 = 15·(R4 + P)/P"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "V3 est la tension aux bornes du rhéostat P, relié à la masse : V3 = 15·P/(R4 + P), avec 15 V la tension du diviseur.",
+      "explanation": "ie = 10⁻³ × 4 = 4 mA, puis V1 = 2 × 1000 × 0,004 = 8 V.",
       "difficulty": 2
     },
     {

@@ -40,3 +40,13 @@ La clé (`b`) reste juste avec l'énoncé suivant ; options inchangées.
 
 ## Doublons
 Aucun avec 27, 28, 29, 31 ni `physique-bac-techniques` : T0IF n'est ici qu'une source citée.
+
+## Contre-contrôle (2026-12-24, état du commit 99da3251)
+- **M1 : levé.** Révision Q4 re-résolue à l'aveugle : clé b (INTEDG = 0), unique, plus de reprise de l'exemple.
+- Questions réécrites re-résolues (02 Q4, 04 Q2 avec sa figure, 04 Q3, quiz Q1) : clés confirmées. m1 à m7 posés.
+- **Non levé, règle de source : trois faits sans page, sujet ni énoncé, à retirer.** Le premier vient de l'ajout « facultatif » m5 de ce rapport : ne pas le garder.
+  1. `cours.md`, l. 208 : supprimer « Sur le circuit réel, la routine doit aussi lire PORTB avant d'effacer RBIF ; ici, l'inversion du voyant s'en charge. »
+  2. `cours.md`, l. 270 : remplacer « INTF et INTE valent encore 1 et le microcontrôleur remet GIE à 1 de lui-même : la routine » par « INTF et INTE valent encore 1 : la routine ». La conséquence, elle, s'appuie sur le manuel p. 17 (sans l'instruction ③, le programme principal n'est pas repris).
+  3. `cours.md`, l. 37 : écrire « | Désigner le bit 0 du port B | `PORTB.B0` | `PORTB.0` | ». `PORTB.F0` n'est nulle part ; `PORTB.B0` n'est attesté qu'en MikroC.
+  - `chapter.json`, 2e source : « Règle au-delà du résumé du manuel : GIE à 0 pendant la routine, déduit de sa remise à 1 en fin de routine (p. 23) ».
+- « À la mise sous tension » (INTEDG) : bien retiré partout.
