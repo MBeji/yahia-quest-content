@@ -1,0 +1,121 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'arbitre des mélanges",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quatre systèmes à une seule phase liquide sont à l'équilibre. On double leur volume avec un solvant inerte, à température constante. Pour lesquels Π reste-t-elle égale à K juste après l'ajout ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃CO₂H + CH₃CH₂OH ⇄ CH₃CO₂CH₂CH₃ + H₂O"
+        },
+        {
+          "id": "b",
+          "text": "Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺"
+        },
+        {
+          "id": "c",
+          "text": "HF + C₂O₄²⁻ ⇄ F⁻ + HC₂O₄⁻"
+        },
+        {
+          "id": "d",
+          "text": "Ag(NH₃)₂⁺ ⇄ Ag⁺ + 2 NH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Doubler V divise chaque concentration par 2. Quand la somme des coefficients est la même des deux côtés (estérification, HF et ion oxalate), V se simplifie et Π ne change pas. Pour Fe³⁺ + SCN⁻, Π est multipliée par 2 ; pour la dissociation du complexe, elle est divisée par 4 : ces deux systèmes ne sont plus à l'équilibre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois erlenmeyers reçoivent, à 80 °C et avec de l'acide sulfurique : S₁, 34,67 mmol de chacun des quatre constituants (acide, alcool, ester, eau) ; S₂, 34,67 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau ; S₃, 17,33 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau. Pour l'estérification, K = 4. Comment évolue la quantité d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente dans S₁, reste la même dans S₂, diminue dans S₃",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Elle diminue dans S₁, reste la même dans S₂, augmente dans S₃"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue dans S₁, augmente dans S₂ et augmente dans S₃"
+        },
+        {
+          "id": "d",
+          "text": "Elle reste la même dans S₁, augmente dans S₂ et dans S₃",
+          "misconceptionTag": "phys.eq.sens-par-quantites"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les volumes se simplifient : Π(S₁) = 1, Π(S₂) = (69,34/34,67)² = 4 et Π(S₃) = (69,34/17,33)² = 16. Comme Π < K dans S₁, l'estérification consomme de l'acide ; Π = K dans S₂, rien ne change ; Π > K dans S₃, l'hydrolyse forme de l'acide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne à 25 °C : Fe(SCN)₂⁺ ⇄ Fe³⁺ + 2 SCN⁻, de constante 4,0·10⁻⁶, et Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺, de constante K₁ = 5,0·10³ (valeurs d'illustration). Quelle est la constante K₂ de Fe(SCN)²⁺ + SCN⁻ ⇄ Fe(SCN)₂⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻²",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "1,25·10⁹"
+        },
+        {
+          "id": "d",
+          "text": "2,5·10⁵"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La constante de la formation Fe³⁺ + 2 SCN⁻ ⇄ Fe(SCN)₂⁺ est l'inverse de la constante de dissociation : K₃ = 1/4,0·10⁻⁶ = 2,5·10⁵. Cette formation est la somme des deux étapes, donc K₃ = K₁·K₂, d'où K₂ = K₃ / K₁ = 2,5·10⁵ / 5,0·10³ = 50.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "138 g d'éthanol (M = 46 g·mol⁻¹), 120 g d'acide éthanoïque (M = 60 g·mol⁻¹) et 36 g d'eau (M = 18 g·mol⁻¹) sont mélangés avec un catalyseur ; une seule phase. Pour l'estérification, K = 4. Calculer la quantité d'ester à l'équilibre, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 1.33,
+        "tolerance": 0.005
+      },
+      "explanation": "n(alcool) = 3 mol, n(acide) = 2 mol, n(eau) = 2 mol, sans ester : Π = 0 < K, sens direct. K = x(2 + x) / ((3 − x)(2 − x)) = 4 donne 3x² − 22x + 24 = 0, de racines 4/3 et 6. La racine 6 dépasse x_max = 2 mol : x = 1,33 mol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 10,0 mL d'acide éthanoïque à 2,0·10⁻² mol·L⁻¹, 5,0 mL de NH₄Cl à 5,0·10⁻² mol·L⁻¹, 5,0 mL d'éthanoate de sodium à 5,0·10⁻² mol·L⁻¹ et 10,0 mL d'ammoniac à 0,20 mol·L⁻¹. Pour CH₃CO₂H + NH₃ ⇄ CH₃CO₂⁻ + NH₄⁺, K = 2,5·10⁴. Calculer la quantité d'ammoniac à l'équilibre, en mmol, à 0,1 près.",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.05
+      },
+      "explanation": "Avant réaction : 0,20 mmol d'acide, 2,0 mmol de NH₃, 0,25 mmol de NH₄⁺ et 0,25 mmol de CH₃CO₂⁻. Π = (0,25 × 0,25) / (0,20 × 2,0) ≈ 0,16 < K : sens direct. K > 10⁴ : la réaction est pratiquement totale, l'acide, limitant, disparaît. Il reste 2,0 − 0,20 = 1,8 mmol de NH₃.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des essais identiques contiennent au départ 8,33 mmol d'acide éthanoïque et 16,68 mmol de butan-1-ol, avec un catalyseur, sans ester ni eau. À t = 180 min, le dosage d'un essai demande 2,64 mL de soude à 0,50 mol·L⁻¹ pour l'acide éthanoïque (la part due au catalyseur est déjà retirée). Calculer Π à cet instant, à 0,05 près.",
+      "answerKey": {
+        "value": 3.85,
+        "tolerance": 0.025
+      },
+      "explanation": "Il reste 0,50 × 2,64 = 1,32 mmol d'acide, donc x = 8,33 − 1,32 = 7,01 mmol d'ester et d'eau, et 16,68 − 7,01 = 9,67 mmol d'alcool. Π = 7,01² / (1,32 × 9,67) = 49,14 / 12,76 = 3,85, une valeur voisine de 4.",
+      "difficulty": 3
+    }
+  ]
+}

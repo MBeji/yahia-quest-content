@@ -27,7 +27,7 @@ Chaque ligne du tableau est un facteur de Π : les quatre coefficients valent 1,
 ::: exemple Écrire Π pour deux équations
 
 1. Pour l'équation de l'erlenmeyer, les entités de droite vont au numérateur et celles de gauche au dénominateur, d'après la règle : Π = [CH₃CO₂CH₂CH₃][H₂O] / ([CH₃CO₂H][CH₃CH₂OH]).
-2. Pour S₂O₈²⁻ + 2 I⁻ ⇄ 2 SO₄²⁻ + I₂ (la réaction du chapitre 4, pratiquement totale, écrite ici avec ⇄ pour définir Π, comme dans le manuel), le produit SO₄²⁻ a pour coefficient 2 et l'ion I⁻ aussi.
+2. Pour S₂O₈²⁻ + 2 I⁻ ⇄ 2 SO₄²⁻ + I₂ (la réaction étudiée au chapitre 2, pratiquement totale, écrite ici avec ⇄ pour définir Π, comme dans le manuel), le produit SO₄²⁻ a pour coefficient 2 et l'ion I⁻ aussi.
 3. Chaque coefficient devient l'exposant de sa concentration, car 2 ions SO₄²⁻ apportent chacun un facteur [SO₄²⁻] : Π = [SO₄²⁻]²[I₂] / ([S₂O₈²⁻][I⁻]²).
 4. Contrôle : S₂O₈²⁻ et I₂ ont un coefficient 1, donc leur exposant 1 ne s'écrit pas.
 
@@ -43,11 +43,11 @@ Cas limite : l'équation CH₃CO₂CH₂CH₃ + H₂O ⇄ CH₃CO₂H + CH₃CH�
 :::
 
 ::: verifie À toi : écrire Π
-Écrire la fonction des concentrations Π de l'équation 2 Fe³⁺ + Sn²⁺ ⇄ 2 Fe²⁺ + Sn⁴⁺.
+Écrire la fonction des concentrations Π de l'équation Ag⁺ + 2 Cl⁻ ⇄ AgCl₂⁻.
 
 ---
 
-Les entités de droite, Fe²⁺ (coefficient 2) et Sn⁴⁺ (coefficient 1), vont au numérateur ; celles de gauche, Fe³⁺ (coefficient 2) et Sn²⁺ (coefficient 1), au dénominateur. Chaque coefficient devient un exposant : Π = [Fe²⁺]²[Sn⁴⁺] / ([Fe³⁺]²[Sn²⁺]).
+L'entité de droite, AgCl₂⁻, va au numérateur ; celles de gauche, Ag⁺ (coefficient 1) et Cl⁻ (coefficient 2), au dénominateur. Le coefficient 2 devient un exposant : Π = [AgCl₂⁻] / ([Ag⁺][Cl⁻]²).
 :::
 
 ::: retenir
@@ -82,11 +82,11 @@ Cas limite : dans 2 H₂O ⇄ H₃O⁺ + OH⁻, l'eau est à la fois solvant et 
 :::
 
 ::: verifie À toi : écrire la fonction usuelle
-Écrire la fonction usuelle Π de CH₃NH₂ + H₂O ⇄ CH₃NH₃⁺ + OH⁻ en solution aqueuse diluée.
+Écrire la fonction usuelle Π de ClO⁻ + H₂O ⇄ HClO + OH⁻ en solution aqueuse diluée.
 
 ---
 
-L'eau est le solvant d'une solution diluée : sa concentration est constante et n'apparaît pas. Les entités de droite, CH₃NH₃⁺ et OH⁻, vont au numérateur, celle de gauche, CH₃NH₂, au dénominateur, avec des coefficients 1 : Π = [CH₃NH₃⁺][OH⁻] / [CH₃NH₂].
+L'eau est le solvant d'une solution diluée : sa concentration est constante et n'apparaît pas. Les entités de droite, HClO et OH⁻, vont au numérateur, celle de gauche, ClO⁻, au dénominateur, avec des coefficients 1 : Π = [HClO][OH⁻] / [ClO⁻].
 :::
 
 ::: retenir
@@ -134,11 +134,11 @@ Cas limite : si aucun produit n'est présent, Π = 0 ; si un réactif est absent
 :::
 
 ::: verifie À toi : calculer Π
-Un erlenmeyer contient 0,40 mol d'acide éthanoïque, 0,10 mol d'éthanol, 0,20 mol d'éthanoate d'éthyle et 0,30 mol d'eau, en une seule phase. Calculer Π pour l'équation d'estérification.
+Un erlenmeyer contient 0,60 mol d'acide éthanoïque, 0,20 mol d'éthanol, 0,30 mol d'éthanoate d'éthyle et 0,50 mol d'eau, en une seule phase. Calculer Π pour l'équation d'estérification.
 
 ---
 
-La somme des coefficients vaut 2 des deux côtés : V se simplifie. Π = n(ester)·n(eau) / (n(acide)·n(alcool)) = (0,20 × 0,30) / (0,40 × 0,10) = 0,060 / 0,040 = 1,5.
+La somme des coefficients vaut 2 des deux côtés : V se simplifie. Π = n(ester)·n(eau) / (n(acide)·n(alcool)) = (0,30 × 0,50) / (0,60 × 0,20) = 0,15 / 0,12 = 1,25.
 :::
 
 ::: retenir
@@ -159,7 +159,7 @@ Les compositions finales sont très différentes, mais les trois valeurs de Π s
 Est-ce un hasard ?
 
 ::: definition
-**Loi d'action de masse** — À une température donnée, un système chimique est en équilibre lorsque sa composition est invariante et telle que la fonction des concentrations Π est égale à une constante K, indépendante de la composition initiale : c'est la constante d'équilibre. On écrit Πéq = K, avec K = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ), les concentrations étant celles de l'état d'équilibre.
+**Loi d'action de masse** — Lorsqu'un système chimique est en équilibre, la fonction des concentrations Π garde une valeur constante, appelée **constante d'équilibre** et notée K, qui ne dépend que de la température : Π = K. Dans l'expression de K, on n'écrit pas d'indice « éq » aux concentrations, mais ce sont bien celles de l'état d'équilibre.
 :::
 
 ::: figure Π(t) pour deux mélanges de départ : la courbe verte monte depuis 0, la courbe orange descend depuis une valeur infinie hors du cadre, et toutes deux se posent sur la ligne pointillée K (courbes calculées pour K = 4, durée choisie pour l'illustration)
@@ -182,16 +182,16 @@ Sur la figure, la ligne pointillée est la constante K de la définition, et les
 :::
 
 ::: propriete
-**K ne dépend que de la température** — Pour une équation écrite et une température données, K a une seule valeur, qui ne dépend ni de la composition initiale ni de la composition finale. La loi d'action de masse est une loi expérimentale, et ce sont les concentrations molaires qui interviennent, non les masses.
+**K ne dépend que de la température** — Pour une équation écrite et une température données, K a une seule valeur : deux mélanges de départ différents donnent la même valeur de Π à l'équilibre. La loi d'action de masse est une loi expérimentale, et ce sont les concentrations molaires qui interviennent, non les masses.
 Cas limite : Π parcourt toutes les valeurs de 0 à l'infini pendant l'évolution, alors que K reste fixe ; une fois l'équilibre atteint, Π garde cette valeur au cours du temps.
 :::
 
 ::: verifie À toi : calculer K
-À 80 °C, un système d'estérification atteint l'équilibre avec 0,15 mol d'acide, 0,15 mol d'alcool, 0,30 mol d'ester et 0,30 mol d'eau. Calculer K, puis dire s'il faut connaître le mélange de départ pour prévoir cette valeur.
+À 25 °C, le mélange issu de HCOOH et de propan-2-ol, d'équation HCOOH + (CH₃)₂CHOH ⇄ HCOOCH(CH₃)₂ + H₂O, atteint l'équilibre avec 0,20 mol d'acide, 0,20 mol d'alcool, 0,30 mol d'ester et 0,30 mol d'eau. Calculer K, puis dire s'il faut connaître le mélange de départ pour prévoir cette valeur.
 
 ---
 
-À l'équilibre, K = Π = (0,30 × 0,30) / (0,15 × 0,15) = 0,090 / 0,0225 = 4,0. Non : K est indépendante de la composition initiale, elle ne dépend que de la température et de l'équation écrite.
+À l'équilibre, K = Π = (0,30 × 0,30) / (0,20 × 0,20) = 0,090 / 0,040 = 2,25. Non : K ne dépend pas de la composition initiale, elle ne dépend que de la température et de l'équation écrite.
 :::
 
 ::: retenir
@@ -200,21 +200,21 @@ Cas limite : Π parcourt toutes les valeurs de 0 à l'infini pendant l'évolutio
 
 ## 🔄 La constante de la réaction inverse et d'une somme de réactions
 
-L'estérification a pour constante K = 4. L'hydrolyse de l'ester est la même transformation lue dans l'autre sens, et la même transformation se produit parfois en plusieurs étapes.
+L'estérification a pour constante K = 4. L'hydrolyse de l'ester est la même transformation lue dans l'autre sens, et certaines transformations se font en plusieurs étapes.
 Quelle est la constante de l'hydrolyse, et comment relier la constante d'une réaction globale à celles de ses étapes ?
 
 ::: exemple Inverser une équation, puis additionner deux équations
 
 1. L'estérification CH₃CO₂H + CH₃CH₂OH ⇄ CH₃CO₂CH₂CH₃ + H₂O a pour fonction Π = [ester][eau] / ([acide][alcool]) et pour constante K = 4.
 2. L'hydrolyse a pour fonction Π' = [acide][alcool] / ([ester][eau]), qui est l'inverse de Π : à l'équilibre, K' = 1/K = 1/4 = 0,25.
-3. Pour la complexation en deux étapes, on donne (1) Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺ avec K₁ = 1,25·10⁵ (valeur à 25 °C) et (2) Fe(SCN)²⁺ + SCN⁻ ⇄ Fe(SCN)₂⁺ avec K₂ = 20 (valeur donnée). L'équation (3) Fe³⁺ + 2 SCN⁻ ⇄ Fe(SCN)₂⁺ est la somme de (1) et de (2).
-4. Π₃ = [Fe(SCN)₂⁺] / ([Fe³⁺][SCN⁻]²) = Π₁·Π₂, car la concentration de Fe(SCN)²⁺ se simplifie dans le produit : à l'équilibre, K₃ = K₁·K₂ = 1,25·10⁵ × 20 = 2,5·10⁶.
-5. La dissociation Fe(SCN)₂⁺ ⇄ Fe³⁺ + 2 SCN⁻ est l'inverse de (3), donc sa constante vaut 1/K₃ = 4,0·10⁻⁷.
+3. Pour un complexe qui se dissocie en deux étapes, on donne à 25 °C (1) Ag(NH₃)₂⁺ ⇄ Ag(NH₃)⁺ + NH₃ avec K₁ = 5,0·10⁻⁴ et (2) Ag(NH₃)⁺ ⇄ Ag⁺ + NH₃ avec K₂ = 1,26·10⁻⁴. L'équation (3) Ag(NH₃)₂⁺ ⇄ Ag⁺ + 2 NH₃ est la somme de (1) et de (2).
+4. Π₃ = [Ag⁺][NH₃]² / [Ag(NH₃)₂⁺] = Π₁·Π₂, car la concentration de Ag(NH₃)⁺ se simplifie dans le produit : à l'équilibre, K₃ = K₁·K₂ = 5,0·10⁻⁴ × 1,26·10⁻⁴ = 6,3·10⁻⁸.
+5. La formation Ag⁺ + 2 NH₃ ⇄ Ag(NH₃)₂⁺ est l'inverse de (3), donc sa constante vaut 1/K₃ = 1,6·10⁷.
 
 :::
 
 ::: piege
-**Erreur : additionner les constantes quand on additionne les équations.** Écrire K₃ = K₁ + K₂ ≈ 1,25·10⁵ est faux. L'erreur tente parce que l'équation (3) est la somme de (1) et de (2) ; mais les fonctions se multiplient (Π₃ = Π₁·Π₂), donc les constantes aussi. On trouve K₃ = 2,5·10⁶, vingt fois plus grande que 1,25·10⁵.
+**Erreur : additionner les constantes quand on additionne les équations.** Écrire K₃ = K₁ + K₂ ≈ 6,3·10⁻⁴ est faux. L'erreur tente parce que l'équation (3) est la somme de (1) et de (2) ; mais les fonctions se multiplient (Π₃ = Π₁·Π₂), donc les constantes aussi. On trouve K₃ = 6,3·10⁻⁸, dix mille fois plus petite que 6,3·10⁻⁴.
 :::
 
 ::: propriete
@@ -223,11 +223,11 @@ Cas limite : Π₃ = Π₁·Π₂ vient de l'écriture et est vraie à tout inst
 :::
 
 ::: verifie À toi : constante d'une somme et de son inverse
-On donne Cu²⁺ + NH₃ ⇄ Cu(NH₃)²⁺ avec K₁ = 2,0·10⁴ et Cu(NH₃)²⁺ + NH₃ ⇄ Cu(NH₃)₂²⁺ avec K₂ = 5,0·10³. Calculer la constante de Cu²⁺ + 2 NH₃ ⇄ Cu(NH₃)₂²⁺, puis celle de la réaction inverse.
+On donne (1) HF + H₂O ⇄ F⁻ + H₃O⁺ avec K₁ = 6,3·10⁻⁴ et (2) H₃O⁺ + NH₃ ⇄ NH₄⁺ + H₂O avec K₂ = 1,6·10⁹. Calculer la constante de HF + NH₃ ⇄ F⁻ + NH₄⁺, puis celle de la réaction inverse.
 
 ---
 
-L'équation demandée est la somme des deux équations : les fonctions se multiplient, donc K₃ = K₁·K₂ = 2,0·10⁴ × 5,0·10³ = 1,0·10⁸. La réaction inverse a la fonction inverse : K₃' = 1/K₃ = 1,0·10⁻⁸.
+L'équation demandée est la somme des deux équations : les fonctions se multiplient, donc K₃ = K₁·K₂ = 6,3·10⁻⁴ × 1,6·10⁹ = 1,0·10⁶. La réaction inverse a la fonction inverse : K₃' = 1/K₃ = 1,0·10⁻⁶.
 :::
 
 ::: retenir
@@ -261,7 +261,7 @@ Les valeurs de τ_f grandissent avec K sans jamais dépasser 1 : K = 4 donne τ_
 :::
 
 ::: piege
-**Erreur : croire qu'une constante K très grande rend la réaction rapide.** K n'indique que la composition finale, jamais la durée. L'oxydation des ions iodure par les ions peroxodisulfate (chapitre 4) est pratiquement totale et pourtant elle dure plus d'une heure. L'erreur tente parce que « grande » évoque « vite » ; mais K est un rapport de concentrations à l'équilibre, qui ne contient aucune durée.
+**Erreur : croire qu'une constante K très grande rend la réaction rapide.** K n'indique que la composition finale, jamais la durée. L'oxydation des ions iodure par les ions peroxodisulfate (chapitre 2) est pratiquement totale et pourtant elle dure plus d'une heure. L'erreur tente parce que « grande » évoque « vite » ; mais K est un rapport de concentrations à l'équilibre, qui ne contient aucune durée.
 :::
 
 ::: propriete
@@ -270,15 +270,15 @@ Cas limite : 10⁴ est un repère, pas une frontière nette. Plus K est petite, 
 :::
 
 ::: verifie À toi : classer trois réactions
-Trois réactions ont pour constantes K₁ = 8,0·10⁶, K₂ = 5,0·10⁻³ et K₃ = 25. Lesquelles sont pratiquement totales ?
+Trois réactions ont pour constantes K₁ = 40, K₂ = 6,0·10⁵ et K₃ = 3,0·10⁻⁷. Lesquelles sont pratiquement totales ?
 
 ---
 
-Seule la première, car 8,0·10⁶ est supérieure à 10⁴ : τ_f est voisin de 1. Les deux autres sont limitées parce que leur constante est inférieure à 10⁴ : K₂ = 5,0·10⁻³ donne peu de produits, K₃ = 25 laisse des réactifs en quantité appréciable.
+Seule la deuxième, car 6,0·10⁵ est supérieure à 10⁴ : τ_f est voisin de 1. Les deux autres sont limitées parce que leur constante est inférieure à 10⁴ : K₃ = 3,0·10⁻⁷ donne très peu de produits, K₁ = 40 laisse des réactifs en quantité appréciable.
 :::
 
 ::: retenir
-K > 10⁴ : réaction pratiquement totale (τ_f voisin de 1) ; K < 10⁴ : réaction limitée (τ_f < 1) ; K décrit la composition finale, jamais la rapidité.
+Repère : K > 10⁴, réaction pratiquement totale (τ_f voisin de 1) ; K plus petite, réaction limitée (τ_f < 1) ; K décrit la composition finale, jamais la rapidité.
 :::
 
 ## 🎯 Prévoir le sens d'évolution : comparer Π et K
@@ -318,16 +318,16 @@ Sur la figure, S₁, S₂ et S₃ sont placés à la valeur de leur Π du tablea
 :::
 
 ::: propriete
-**Π, K et le sens** — À température donnée, K est fixée et c'est Π qui varie jusqu'à la rejoindre. Un système qui reçoit un constituant n'est plus à l'équilibre : Π change, et la réaction qui la ramène vers K se produit. Ces conditions disent quel sens est possible spontanément ; la rapidité relève de la cinétique.
+**Π, K et le sens** — À température donnée, K est fixée et c'est Π qui varie jusqu'à la rejoindre. Un système qui reçoit un constituant n'est plus à l'équilibre : Π change, et la réaction qui la ramène vers K se produit. Ces conditions disent quel sens est possible spontanément, sans garantir qu'on l'observe : elles sont nécessaires mais non suffisantes. La rapidité relève de la cinétique.
 Cas limite : si l'on ajoute 0,20 mol d'eau à S₂ à l'équilibre, n(eau) passe de 0,40 à 0,60 mol et Π = (0,20 × 0,60) / (0,20 × 0,10) = 6,0 devient supérieure à K = 4 : la réaction inverse se produit. Un système sans produit a Π = 0, donc la réaction directe.
 :::
 
 ::: verifie À toi : prévoir le sens
-Pour 2 Fe³⁺ + 2 I⁻ ⇄ I₂ + 2 Fe²⁺ avec K = 1,0·10⁸, un système contient [Fe³⁺] = 0,010 ; [I⁻] = 0,10 ; [I₂] = 1,0·10⁻³ ; [Fe²⁺] = 1,0·10⁻³ mol·L⁻¹. Quelle réaction se produit ?
+Pour Ce³⁺ + Fe³⁺ ⇄ Fe²⁺ + Ce⁴⁺ avec K = 4·10⁻⁴, un système contient [Ce³⁺] = 0,10 ; [Fe³⁺] = 0,20 ; [Fe²⁺] = 0,010 ; [Ce⁴⁺] = 0,010 mol·L⁻¹. Quelle réaction se produit ?
 
 ---
 
-Π = [I₂][Fe²⁺]² / ([Fe³⁺]²[I⁻]²) = (1,0·10⁻³ × (1,0·10⁻³)²) / ((0,010)² × (0,10)²) = 1,0·10⁻⁹ / 1,0·10⁻⁶ = 1,0·10⁻³. Comme Π < K, la réaction directe se produit : les ions Fe³⁺ oxydent les ions iodure en diiode.
+Π = [Fe²⁺][Ce⁴⁺] / ([Ce³⁺][Fe³⁺]) = (0,010 × 0,010) / (0,10 × 0,20) = 5·10⁻³. Comme Π > K, c'est la réaction inverse : les ions Ce⁴⁺ oxydent les ions Fe²⁺.
 :::
 
 ::: retenir
@@ -370,11 +370,11 @@ Cas limite : le calcul se lit aussi à l'envers. Si une courbe x(t) donne le pal
 :::
 
 ::: verifie À toi : un mélange du côté des produits
-Un système contient 0,10 mol d'acide, 0,10 mol d'alcool, 0,30 mol d'ester et 0,30 mol d'eau, avec K = 4. Trouver le sens, puis la composition à l'équilibre.
+Un système contient 0,20 mol d'acide, 0,20 mol d'alcool, 0,50 mol d'ester et 0,50 mol d'eau, avec K = 4. Trouver le sens, puis la composition à l'équilibre.
 
 ---
 
-Π = (0,30 × 0,30) / (0,10 × 0,10) = 9,0 est supérieure à K : c'est la réaction inverse (hydrolyse). Avec x dans ce sens : acide = alcool = 0,10 + x, ester = eau = 0,30 − x. K = ((0,30 − x)/(0,10 + x))² = 4 donne (0,30 − x)/(0,10 + x) = 2, la racine −2 étant impossible car les deux quantités sont positives. Donc 0,30 − x = 0,20 + 2x, soit x = 0,033 mol : acide = alcool = 0,133 mol, ester = eau = 0,267 mol, et Π = (0,267/0,133)² = 4,0.
+Π = (0,50 × 0,50) / (0,20 × 0,20) = 6,25 est supérieure à K : c'est la réaction inverse (hydrolyse). Avec x dans ce sens : acide = alcool = 0,20 + x, ester = eau = 0,50 − x. K = ((0,50 − x)/(0,20 + x))² = 4 donne (0,50 − x)/(0,20 + x) = 2, la racine −2 étant impossible car les deux quantités sont positives. Donc 0,50 − x = 0,40 + 2x, soit x = 0,033 mol : acide = alcool = 0,233 mol, ester = eau = 0,467 mol, et Π = (0,467/0,233)² = 4,0.
 :::
 
 ::: retenir

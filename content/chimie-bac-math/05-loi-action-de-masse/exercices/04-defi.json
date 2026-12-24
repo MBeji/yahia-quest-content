@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Retrouver Π, K et les quantités cachées",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On mélange 10 mL de peroxodisulfate de sodium à 0,10 mol·L⁻¹ et 90 mL d'iodure de potassium à 0,10 mol·L⁻¹ : S₂O₈²⁻ + 2 I⁻ ⇄ 2 SO₄²⁻ + I₂. À t = 30 min, [I₂] = 4,8 mmol·L⁻¹. Calculer Π à cet instant, en unités de 10⁻², à 0,1 près.",
+      "answerKey": {
+        "value": 1.3,
+        "tolerance": 0.05
+      },
+      "explanation": "Après mélange : [S₂O₈²⁻] = 10 mmol·L⁻¹ et [I⁻] = 90 mmol·L⁻¹. À t = 30 min, avec y = 4,8 : [S₂O₈²⁻] = 5,2 ; [I⁻] = 90 − 2 × 4,8 = 80,4 ; [SO₄²⁻] = 9,6 mmol·L⁻¹. Π = (9,6·10⁻³)² × 4,8·10⁻³ / (5,2·10⁻³ × (80,4·10⁻³)²) = 1,3·10⁻².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange des solutions pour obtenir, avant réaction, [Cu²⁺] = 0,010 mol·L⁻¹ et [NH₃] = 0,10 mol·L⁻¹. Pour Cu²⁺ + 4 NH₃ ⇄ Cu(NH₃)₄²⁺, K = 1,2·10¹³. Estimer [Cu²⁺] à l'équilibre, en mol·L⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,4·10⁻¹⁴",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "b",
+          "text": "6,4·10⁻¹¹"
+        },
+        {
+          "id": "c",
+          "text": "8,3·10⁻¹²"
+        },
+        {
+          "id": "d",
+          "text": "1,6·10⁸"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "K est très grande : la réaction est pratiquement totale, le complexe atteint 0,010 et il reste 0,10 − 4 × 0,010 = 0,060 mol·L⁻¹ de NH₃. Alors y = [Cu²⁺] vérifie K = 0,010 / (y × 0,060⁴), d'où y = 0,010 / (1,2·10¹³ × 1,296·10⁻⁵) = 6,4·10⁻¹¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange de 1,0 mol d'ester et de 1,0 mol d'eau, à température constante, atteint l'équilibre avec 2/3 mol d'ester restant. À la même température, on mélange 2,0 mol du même ester et 1,0 mol d'eau. Calculer l'avancement final de cette hydrolyse, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 0.46,
+        "tolerance": 0.005
+      },
+      "explanation": "Premier mélange : x = 1/3, donc K(hydrolyse) = (1/3)² / (2/3)² = 0,25. Second : K = x² / ((2 − x)(1 − x)) = 0,25, soit 3x² + 3x − 2 = 0. La racine positive est x = 0,46 mol, inférieure à x_max = 1 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C : HF + H₂O ⇄ F⁻ + H₃O⁺ (K₁ = 6,3·10⁻⁴) et CH₃CO₂H + H₂O ⇄ CH₃CO₂⁻ + H₃O⁺ (K₂ = 1,6·10⁻⁵). Pour HF + CH₃CO₂⁻ ⇄ F⁻ + CH₃CO₂H, un mélange contient [HF] = [CH₃CO₂⁻] = 0,010 et [F⁻] = [CH₃CO₂H] = 0,10 mol·L⁻¹. Que vaut K, et dans quel sens le mélange évolue-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K ≈ 39 : sens direct"
+        },
+        {
+          "id": "b",
+          "text": "K ≈ 0,025 : sens direct"
+        },
+        {
+          "id": "c",
+          "text": "K ≈ 39 : sens inverse"
+        },
+        {
+          "id": "d",
+          "text": "K ≈ 0,025 : sens inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation demandée est la première plus l'inverse de la seconde : K = K₁ / K₂ = 6,3·10⁻⁴ / 1,6·10⁻⁵ ≈ 39. Π = (0,10 × 0,10) / (0,010 × 0,010) = 100 > K : la réaction inverse est possible spontanément.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour 8,3 mmol d'acide éthanoïque et 16,7 mmol d'éthanol (avec catalyseur), on relève : à 19 min, x = 6,0 mmol et Π = 1,45 ; à 147 min et à 175 min, x = 7,05 mmol et Π = 4,08. Quelles affirmations sont exactes ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 19 min, Π < K : la réaction directe est la réaction possible spontanément"
+        },
+        {
+          "id": "b",
+          "text": "Le taux d'avancement final de l'estérification vaut environ 0,85"
+        },
+        {
+          "id": "c",
+          "text": "À 147 min, les réactions directe et inverse se sont toutes deux arrêtées"
+        },
+        {
+          "id": "d",
+          "text": "La valeur de K tirée de ces mesures est voisine de 4"
+        },
+        {
+          "id": "e",
+          "text": "La constante K augmente au cours du temps, de 1,45 jusqu'à 4,08"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le palier Π = 4,08 donne K ≈ 4. À 19 min, Π = 1,45 < K : sens direct. τ_f = 7,05 / 8,3 = 0,85, l'acide étant limitant. À l'équilibre, les deux réactions continuent à vitesses égales, et K reste constante : c'est Π qui varie.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut transformer en ester 90 % d'un échantillon de 0,10 mol d'acide éthanoïque, avec de l'éthanol, sans ester ni eau au départ (K = 4). Quelle quantité d'éthanol faut-il introduire, en mol, à 0,01 près ?",
+      "answerKey": {
+        "value": 0.29,
+        "tolerance": 0.005
+      },
+      "explanation": "À l'équilibre x = 0,90 × 0,10 = 0,090 mol, il reste 0,010 mol d'acide, et l'ester et l'eau valent 0,090 mol. K = 0,090² / (0,010 × (n − 0,090)) = 4 donne n − 0,090 = 0,20, soit n = 0,29 mol : un large excès d'alcool.",
+      "difficulty": 3
+    }
+  ]
+}
