@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Physique, exercice 3 ⭐⭐⭐ : corde élastique, équation horaire, points en phase et aspect de la corde",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nQuelle est la fréquence N des vibrations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 Hz"
+        },
+        {
+          "id": "b",
+          "text": "628 Hz"
+        },
+        {
+          "id": "c",
+          "text": "31,8 Hz"
+        },
+        {
+          "id": "d",
+          "text": "100 Hz"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans sin(200πt + π), la pulsation est ω = 200π rad/s. Comme ω = 2πN, on a N = 200π/(2π) = 100 Hz ✓. Le piège courant : lire 200 (le coefficient de πt) comme une fréquence, ou donner la pulsation 200π ≈ 628 à la place de la fréquence.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nQuelle est la longueur d'onde λ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 cm"
+        },
+        {
+          "id": "b",
+          "text": "10 cm"
+        },
+        {
+          "id": "c",
+          "text": "1,0 cm"
+        },
+        {
+          "id": "d",
+          "text": "1000 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pulsation 200π rad/s donne N = 100 Hz, puis λ = v/N = 10/100 = 0,10 m = 10 cm ✓. Le piège courant : calculer v/ω ou diviser par 200 (le coefficient de πt), ce qui fausse le résultat, ou multiplier v par N (1000) au lieu de diviser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nSoit M un point de la corde d'abscisse x = SM (en m). Quelle est son équation horaire, pour t ≥ x/v (yM en m) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "yM = 4×10⁻³ sin(200πt + π − 20πx)"
+        },
+        {
+          "id": "b",
+          "text": "yM = 4×10⁻³ sin(200πt + 20πx)"
+        },
+        {
+          "id": "c",
+          "text": "yM = 4×10⁻³ sin(200πt + π + 20πx)"
+        },
+        {
+          "id": "d",
+          "text": "yM = 4×10⁻³ sin(200πt − 20πx)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M reproduit le mouvement de S avec le retard x/v : yM(t) = yS(t − x/v) = 4×10⁻³ sin(200π(t − x/10) + π) = 4×10⁻³ sin(200πt + π − 20πx) ✓, avec 20πx = 2πx/λ et λ = 0,10 m. Le piège courant : oublier la phase initiale π de la source, ou écrire un signe plus devant 20πx, comme si M était en avance sur S.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nLes points A et B de la corde ont pour abscisses xA = 2,5 cm et xB = 22,5 cm. Quel argument montre qu'ils vibrent en phase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La distance AB est un multiple entier de la demi-longueur d'onde"
+        },
+        {
+          "id": "b",
+          "text": "Les abscisses xA et xB sont des multiples impairs de λ/4"
+        },
+        {
+          "id": "c",
+          "text": "L'abscisse xB est un multiple entier de l'abscisse xA"
+        },
+        {
+          "id": "d",
+          "text": "La distance AB est un multiple entier de la longueur d'onde"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "λ = v/N = 10 cm et xB − xA = 20 cm = 2λ : la distance entre A et B est un nombre entier de longueurs d'onde, donc les deux points vibrent en phase ✓. Être chacun à un multiple impair de λ/4 ne suffit pas : λ/4 et 3λ/4 sont en opposition. Un multiple de λ/2 ne suffit pas non plus (λ/2 donne l'opposition), et le rapport des abscisses n'a aucun rôle : seule leur différence compte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nLa figure donne l'aspect de la corde à une date t₁. Quelle est la valeur de t₁ (abscisse du front lue sur la figure) ?\n<svg viewBox=\"0 0 340 164\"><title>Aspect de la corde à la date t₁ : élongation y en millimètres en fonction de l'abscisse x en centimètres, depuis la source S ; au-delà du front la corde est au repos</title><line x1=\"57.33\" y1=\"26\" x2=\"57.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"80.67\" y1=\"26\" x2=\"80.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"104\" y1=\"26\" x2=\"104\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"127.33\" y1=\"26\" x2=\"127.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"150.67\" y1=\"26\" x2=\"150.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"174\" y1=\"26\" x2=\"174\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"197.33\" y1=\"26\" x2=\"197.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"220.67\" y1=\"26\" x2=\"220.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"26\" x2=\"244\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"267.33\" y1=\"26\" x2=\"267.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"290.67\" y1=\"26\" x2=\"290.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"314\" y1=\"26\" x2=\"314\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"134\" x2=\"314\" y2=\"134\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"110\" x2=\"314\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"38\" x2=\"314\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"86\" x2=\"326\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"326,86 318,90 318,82\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"152\" x2=\"34\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"34,14 38,22 30,22\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"82\" x2=\"34\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"127.33\" y1=\"82\" x2=\"127.33\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"220.67\" y1=\"82\" x2=\"220.67\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"314\" y1=\"82\" x2=\"314\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"38\" x2=\"38\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"62\" x2=\"38\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"110\" x2=\"38\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"134\" x2=\"38\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"34\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\"></text><text x=\"127.33\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">10</text><text x=\"220.67\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">20</text><text x=\"314\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">30</text><text x=\"28\" y=\"42\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">4</text><text x=\"28\" y=\"66\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">2</text><text x=\"28\" y=\"114\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−2</text><text x=\"28\" y=\"138\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−4</text><text x=\"328\" y=\"79\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x (cm)</text><text x=\"42\" y=\"18\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y (mm)</text></g><polyline points=\"34,134 35.19,133.85 36.39,133.38 37.58,132.61 38.77,131.54 39.97,130.18 41.16,128.53 42.35,126.61 43.55,124.43 44.74,121.99 45.93,119.33 47.12,116.45 48.32,113.38 49.51,110.12 50.7,106.72 51.9,103.17 53.09,99.52 54.28,95.78 55.48,91.98 56.67,88.14 57.86,84.29 59.06,80.44 60.25,76.64 61.44,72.89 62.64,69.23 63.83,65.67 65.02,62.25 66.22,58.98 67.41,55.88 68.6,52.98 69.8,50.29 70.99,47.83 72.18,45.62 73.38,43.67 74.57,41.99 75.76,40.59 76.95,39.49 78.15,38.69 79.34,38.19 80.53,38 81.73,38.12 82.92,38.55 84.11,39.29 85.31,40.32 86.5,41.65 87.69,43.27 88.89,45.16 90.08,47.32 91.27,49.72 92.47,52.36 93.66,55.22 94.85,58.27 96.05,61.51 97.24,64.9 98.43,68.43 99.62,72.07 100.82,75.8 102.01,79.59 103.2,83.43 104.4,87.29 105.59,91.13 106.78,94.94 107.98,98.7 109.17,102.37 110.36,105.94 111.56,109.38 112.75,112.67 113.94,115.78 115.14,118.71 116.33,121.42 117.52,123.91 118.72,126.15 119.91,128.13 121.1,129.84 122.3,131.27 123.49,132.4 124.68,133.24 125.88,133.77 127.07,133.99 128.26,133.91 129.45,133.51 130.65,132.81 131.84,131.81 133.03,130.51 134.23,128.92 135.42,127.06 136.61,124.93 137.81,122.56 139,119.94 140.19,117.11 141.39,114.07 142.58,110.86 143.77,107.49 144.97,103.97 146.16,100.34 147.35,96.62 148.55,92.83 149.74,89 150.93,85.14 152.12,81.3 153.32,77.48 154.51,73.71 155.7,70.03 156.9,66.45 158.09,63 159.28,59.69 160.48,56.55 161.67,53.61 162.86,50.87 164.06,48.36 165.25,46.09 166.44,44.08 167.64,42.34 168.83,40.88 170.02,39.71 171.22,38.84 172.41,38.28 173.6,38.02 174.8,38.07 175.99,38.43 177.18,39.1 178.38,40.07 179.57,41.33 180.76,42.89 181.95,44.72 183.15,46.82 184.34,49.17 185.53,51.76 186.73,54.57 187.92,57.58 189.11,60.77 190.31,64.13 191.5,67.63 192.69,71.25 193.89,74.96 195.08,78.75 196.27,82.58 197.47,86.43 198.66,90.28 199.85,94.1 201.05,97.87 202.24,101.56 203.43,105.16 204.62,108.63 205.82,111.95 207.01,115.11 208.2,118.08 209.4,120.84 210.59,123.37 211.78,125.67 212.98,127.71 214.17,129.48 215.36,130.97 216.56,132.17 217.75,133.08 218.94,133.68 220.14,133.97 221.33,133.95 222.52,133.63 223.72,132.99 224.91,132.06 226.1,130.82 227.3,129.3 228.49,127.5 229.68,125.43 230.88,123.1 232.07,120.54 233.26,117.76 234.45,114.77 235.65,111.59 236.84,108.25 238.03,104.76 239.23,101.16 240.42,97.46 241.61,93.68 242.81,89.85 244,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polyline points=\"244,86 245.19,86 246.37,86 247.56,86 248.75,86 249.93,86 251.12,86 252.31,86 253.49,86 254.68,86 255.86,86 257.05,86 258.24,86 259.42,86 260.61,86 261.8,86 262.98,86 264.17,86 265.36,86 266.54,86 267.73,86 268.92,86 270.1,86 271.29,86 272.47,86 273.66,86 274.85,86 276.03,86 277.22,86 278.41,86 279.59,86 280.78,86 281.97,86 283.15,86 284.34,86 285.53,86 286.71,86 287.9,86 289.08,86 290.27,86 291.46,86 292.64,86 293.83,86 295.02,86 296.2,86 297.39,86 298.58,86 299.76,86 300.95,86 302.14,86 303.32,86 304.51,86 305.69,86 306.88,86 308.07,86 309.25,86 310.44,86 311.63,86 312.81,86 314,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"38\" y=\"80\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"13\">S</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 ms"
+        },
+        {
+          "id": "b",
+          "text": "2,25 s",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "22,5 ms"
+        },
+        {
+          "id": "d",
+          "text": "27,5 ms"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur la figure, l'onde s'arrête au front xf = 22,5 cm = 0,225 m. Le front avance à la célérité v depuis la date 0 : t₁ = xf/v = 0,225/10 = 0,0225 s = 22,5 ms ✓. Le piège courant : lire le dernier creux (20 cm) comme front, ou laisser xf en centimètres avec v en m/s (22,5/10 = 2,25).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nLa figure donne l'aspect de la corde à une date t₁. Quelles sont les abscisses des points Nᵢ qui ont, à cette date, l'élongation +a/2 (a = 4 mm) ?\n<svg viewBox=\"0 0 340 164\"><title>Aspect de la corde à la date t₁ : élongation y en millimètres en fonction de l'abscisse x en centimètres, depuis la source S ; au-delà du front la corde est au repos</title><line x1=\"57.33\" y1=\"26\" x2=\"57.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"80.67\" y1=\"26\" x2=\"80.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"104\" y1=\"26\" x2=\"104\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"127.33\" y1=\"26\" x2=\"127.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"150.67\" y1=\"26\" x2=\"150.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"174\" y1=\"26\" x2=\"174\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"197.33\" y1=\"26\" x2=\"197.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"220.67\" y1=\"26\" x2=\"220.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"26\" x2=\"244\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"267.33\" y1=\"26\" x2=\"267.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"290.67\" y1=\"26\" x2=\"290.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"314\" y1=\"26\" x2=\"314\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"134\" x2=\"314\" y2=\"134\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"110\" x2=\"314\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"38\" x2=\"314\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"86\" x2=\"326\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"326,86 318,90 318,82\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"152\" x2=\"34\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"34,14 38,22 30,22\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"82\" x2=\"34\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"127.33\" y1=\"82\" x2=\"127.33\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"220.67\" y1=\"82\" x2=\"220.67\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"314\" y1=\"82\" x2=\"314\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"38\" x2=\"38\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"62\" x2=\"38\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"110\" x2=\"38\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"134\" x2=\"38\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"34\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\"></text><text x=\"127.33\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">10</text><text x=\"220.67\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">20</text><text x=\"314\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">30</text><text x=\"28\" y=\"42\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">4</text><text x=\"28\" y=\"66\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">2</text><text x=\"28\" y=\"114\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−2</text><text x=\"28\" y=\"138\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−4</text><text x=\"328\" y=\"79\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x (cm)</text><text x=\"42\" y=\"18\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y (mm)</text></g><polyline points=\"34,134 35.19,133.85 36.39,133.38 37.58,132.61 38.77,131.54 39.97,130.18 41.16,128.53 42.35,126.61 43.55,124.43 44.74,121.99 45.93,119.33 47.12,116.45 48.32,113.38 49.51,110.12 50.7,106.72 51.9,103.17 53.09,99.52 54.28,95.78 55.48,91.98 56.67,88.14 57.86,84.29 59.06,80.44 60.25,76.64 61.44,72.89 62.64,69.23 63.83,65.67 65.02,62.25 66.22,58.98 67.41,55.88 68.6,52.98 69.8,50.29 70.99,47.83 72.18,45.62 73.38,43.67 74.57,41.99 75.76,40.59 76.95,39.49 78.15,38.69 79.34,38.19 80.53,38 81.73,38.12 82.92,38.55 84.11,39.29 85.31,40.32 86.5,41.65 87.69,43.27 88.89,45.16 90.08,47.32 91.27,49.72 92.47,52.36 93.66,55.22 94.85,58.27 96.05,61.51 97.24,64.9 98.43,68.43 99.62,72.07 100.82,75.8 102.01,79.59 103.2,83.43 104.4,87.29 105.59,91.13 106.78,94.94 107.98,98.7 109.17,102.37 110.36,105.94 111.56,109.38 112.75,112.67 113.94,115.78 115.14,118.71 116.33,121.42 117.52,123.91 118.72,126.15 119.91,128.13 121.1,129.84 122.3,131.27 123.49,132.4 124.68,133.24 125.88,133.77 127.07,133.99 128.26,133.91 129.45,133.51 130.65,132.81 131.84,131.81 133.03,130.51 134.23,128.92 135.42,127.06 136.61,124.93 137.81,122.56 139,119.94 140.19,117.11 141.39,114.07 142.58,110.86 143.77,107.49 144.97,103.97 146.16,100.34 147.35,96.62 148.55,92.83 149.74,89 150.93,85.14 152.12,81.3 153.32,77.48 154.51,73.71 155.7,70.03 156.9,66.45 158.09,63 159.28,59.69 160.48,56.55 161.67,53.61 162.86,50.87 164.06,48.36 165.25,46.09 166.44,44.08 167.64,42.34 168.83,40.88 170.02,39.71 171.22,38.84 172.41,38.28 173.6,38.02 174.8,38.07 175.99,38.43 177.18,39.1 178.38,40.07 179.57,41.33 180.76,42.89 181.95,44.72 183.15,46.82 184.34,49.17 185.53,51.76 186.73,54.57 187.92,57.58 189.11,60.77 190.31,64.13 191.5,67.63 192.69,71.25 193.89,74.96 195.08,78.75 196.27,82.58 197.47,86.43 198.66,90.28 199.85,94.1 201.05,97.87 202.24,101.56 203.43,105.16 204.62,108.63 205.82,111.95 207.01,115.11 208.2,118.08 209.4,120.84 210.59,123.37 211.78,125.67 212.98,127.71 214.17,129.48 215.36,130.97 216.56,132.17 217.75,133.08 218.94,133.68 220.14,133.97 221.33,133.95 222.52,133.63 223.72,132.99 224.91,132.06 226.1,130.82 227.3,129.3 228.49,127.5 229.68,125.43 230.88,123.1 232.07,120.54 233.26,117.76 234.45,114.77 235.65,111.59 236.84,108.25 238.03,104.76 239.23,101.16 240.42,97.46 241.61,93.68 242.81,89.85 244,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polyline points=\"244,86 245.19,86 246.37,86 247.56,86 248.75,86 249.93,86 251.12,86 252.31,86 253.49,86 254.68,86 255.86,86 257.05,86 258.24,86 259.42,86 260.61,86 261.8,86 262.98,86 264.17,86 265.36,86 266.54,86 267.73,86 268.92,86 270.1,86 271.29,86 272.47,86 273.66,86 274.85,86 276.03,86 277.22,86 278.41,86 279.59,86 280.78,86 281.97,86 283.15,86 284.34,86 285.53,86 286.71,86 287.9,86 289.08,86 290.27,86 291.46,86 292.64,86 293.83,86 295.02,86 296.2,86 297.39,86 298.58,86 299.76,86 300.95,86 302.14,86 303.32,86 304.51,86 305.69,86 306.88,86 308.07,86 309.25,86 310.44,86 311.63,86 312.81,86 314,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"38\" y=\"80\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"13\">S</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,83 cm ; 4,17 cm ; 10,8 cm ; 14,2 cm ; 20,8 cm"
+        },
+        {
+          "id": "b",
+          "text": "3,33 cm ; 6,67 cm ; 13,3 cm ; 16,7 cm ; 23,3 cm"
+        },
+        {
+          "id": "c",
+          "text": "3,33 cm ; 13,3 cm"
+        },
+        {
+          "id": "d",
+          "text": "3,33 cm ; 6,67 cm ; 13,3 cm ; 16,7 cm"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La figure donne t₁ par le front : t₁ = 22,5 ms, et λ = 10 cm. Alors y(x) = a sin(200πt₁ + π − 2πx/λ) = −a cos(2πx/λ) jusqu'au front. y = +a/2 impose cos(2πx/λ) = −1/2, soit x = λ/3 + kλ ou 2λ/3 + kλ : 3,33 ; 6,67 ; 13,3 ; 16,7 cm ✓. Le suivant, 23,3 cm, dépasse le front : il est encore au repos. Le piège courant : ne garder qu'une des deux solutions par période, ou oublier la phase de la source en résolvant sin(2πx/λ) = 1/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une corde élastique de longueur L = 0,6 m est reliée en S à une lame vibrante qui démarre à t = 0 ; il n'y a ni amortissement ni réflexion. La célérité est v = 10 m.s⁻¹ et la source obéit à :\nyS(t) = 4×10⁻³ sin(200πt + π)\n(yS en m, t en s).\nLa figure donne l'aspect de la corde à une date t₁. N₁ est le point d'abscisse 3,33 cm. Parmi ces points, lequel vibre déjà à la date t₁ et est en phase avec N₁ ?\n<svg viewBox=\"0 0 340 164\"><title>Aspect de la corde à la date t₁ : élongation y en millimètres en fonction de l'abscisse x en centimètres, depuis la source S ; au-delà du front la corde est au repos</title><line x1=\"57.33\" y1=\"26\" x2=\"57.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"80.67\" y1=\"26\" x2=\"80.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"104\" y1=\"26\" x2=\"104\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"127.33\" y1=\"26\" x2=\"127.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"150.67\" y1=\"26\" x2=\"150.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"174\" y1=\"26\" x2=\"174\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"197.33\" y1=\"26\" x2=\"197.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"220.67\" y1=\"26\" x2=\"220.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"26\" x2=\"244\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"267.33\" y1=\"26\" x2=\"267.33\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"290.67\" y1=\"26\" x2=\"290.67\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"314\" y1=\"26\" x2=\"314\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"134\" x2=\"314\" y2=\"134\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"110\" x2=\"314\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"38\" x2=\"314\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"86\" x2=\"326\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"326,86 318,90 318,82\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"152\" x2=\"34\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"34,14 38,22 30,22\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"82\" x2=\"34\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"127.33\" y1=\"82\" x2=\"127.33\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"220.67\" y1=\"82\" x2=\"220.67\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"314\" y1=\"82\" x2=\"314\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"38\" x2=\"38\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"62\" x2=\"38\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"110\" x2=\"38\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"134\" x2=\"38\" y2=\"134\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"34\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\"></text><text x=\"127.33\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">10</text><text x=\"220.67\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">20</text><text x=\"314\" y=\"101\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">30</text><text x=\"28\" y=\"42\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">4</text><text x=\"28\" y=\"66\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">2</text><text x=\"28\" y=\"114\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−2</text><text x=\"28\" y=\"138\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−4</text><text x=\"328\" y=\"79\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x (cm)</text><text x=\"42\" y=\"18\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y (mm)</text></g><polyline points=\"34,134 35.19,133.85 36.39,133.38 37.58,132.61 38.77,131.54 39.97,130.18 41.16,128.53 42.35,126.61 43.55,124.43 44.74,121.99 45.93,119.33 47.12,116.45 48.32,113.38 49.51,110.12 50.7,106.72 51.9,103.17 53.09,99.52 54.28,95.78 55.48,91.98 56.67,88.14 57.86,84.29 59.06,80.44 60.25,76.64 61.44,72.89 62.64,69.23 63.83,65.67 65.02,62.25 66.22,58.98 67.41,55.88 68.6,52.98 69.8,50.29 70.99,47.83 72.18,45.62 73.38,43.67 74.57,41.99 75.76,40.59 76.95,39.49 78.15,38.69 79.34,38.19 80.53,38 81.73,38.12 82.92,38.55 84.11,39.29 85.31,40.32 86.5,41.65 87.69,43.27 88.89,45.16 90.08,47.32 91.27,49.72 92.47,52.36 93.66,55.22 94.85,58.27 96.05,61.51 97.24,64.9 98.43,68.43 99.62,72.07 100.82,75.8 102.01,79.59 103.2,83.43 104.4,87.29 105.59,91.13 106.78,94.94 107.98,98.7 109.17,102.37 110.36,105.94 111.56,109.38 112.75,112.67 113.94,115.78 115.14,118.71 116.33,121.42 117.52,123.91 118.72,126.15 119.91,128.13 121.1,129.84 122.3,131.27 123.49,132.4 124.68,133.24 125.88,133.77 127.07,133.99 128.26,133.91 129.45,133.51 130.65,132.81 131.84,131.81 133.03,130.51 134.23,128.92 135.42,127.06 136.61,124.93 137.81,122.56 139,119.94 140.19,117.11 141.39,114.07 142.58,110.86 143.77,107.49 144.97,103.97 146.16,100.34 147.35,96.62 148.55,92.83 149.74,89 150.93,85.14 152.12,81.3 153.32,77.48 154.51,73.71 155.7,70.03 156.9,66.45 158.09,63 159.28,59.69 160.48,56.55 161.67,53.61 162.86,50.87 164.06,48.36 165.25,46.09 166.44,44.08 167.64,42.34 168.83,40.88 170.02,39.71 171.22,38.84 172.41,38.28 173.6,38.02 174.8,38.07 175.99,38.43 177.18,39.1 178.38,40.07 179.57,41.33 180.76,42.89 181.95,44.72 183.15,46.82 184.34,49.17 185.53,51.76 186.73,54.57 187.92,57.58 189.11,60.77 190.31,64.13 191.5,67.63 192.69,71.25 193.89,74.96 195.08,78.75 196.27,82.58 197.47,86.43 198.66,90.28 199.85,94.1 201.05,97.87 202.24,101.56 203.43,105.16 204.62,108.63 205.82,111.95 207.01,115.11 208.2,118.08 209.4,120.84 210.59,123.37 211.78,125.67 212.98,127.71 214.17,129.48 215.36,130.97 216.56,132.17 217.75,133.08 218.94,133.68 220.14,133.97 221.33,133.95 222.52,133.63 223.72,132.99 224.91,132.06 226.1,130.82 227.3,129.3 228.49,127.5 229.68,125.43 230.88,123.1 232.07,120.54 233.26,117.76 234.45,114.77 235.65,111.59 236.84,108.25 238.03,104.76 239.23,101.16 240.42,97.46 241.61,93.68 242.81,89.85 244,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polyline points=\"244,86 245.19,86 246.37,86 247.56,86 248.75,86 249.93,86 251.12,86 252.31,86 253.49,86 254.68,86 255.86,86 257.05,86 258.24,86 259.42,86 260.61,86 261.8,86 262.98,86 264.17,86 265.36,86 266.54,86 267.73,86 268.92,86 270.1,86 271.29,86 272.47,86 273.66,86 274.85,86 276.03,86 277.22,86 278.41,86 279.59,86 280.78,86 281.97,86 283.15,86 284.34,86 285.53,86 286.71,86 287.9,86 289.08,86 290.27,86 291.46,86 292.64,86 293.83,86 295.02,86 296.2,86 297.39,86 298.58,86 299.76,86 300.95,86 302.14,86 303.32,86 304.51,86 305.69,86 306.88,86 308.07,86 309.25,86 310.44,86 311.63,86 312.81,86 314,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"38\" y=\"80\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"13\">S</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,67 cm"
+        },
+        {
+          "id": "b",
+          "text": "13,3 cm"
+        },
+        {
+          "id": "c",
+          "text": "23,3 cm"
+        },
+        {
+          "id": "d",
+          "text": "8,33 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux points en phase sont distants d'un nombre entier de λ = 10 cm : le point d'abscisse 3,33 + 10 = 13,3 cm convient, et il est en deçà du front (22,5 cm) ✓. Le point d'abscisse 23,3 cm serait en phase une fois atteint, mais à t₁ il est encore au repos. Le point à 8,33 cm est à λ/2 de N₁ (opposition), et le point à 6,67 cm a la même élongation que N₁ à cet instant sans être à un nombre entier de λ : il se déplace en sens contraire.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2009 contrôle · Physique, exercice 2 ⭐⭐⭐ : état fondamental, désexcitation, domaine visible et absorption par l'hydrogène",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. Comment définit-on l'état fondamental d'un atome, et quelle est son énergie pour l'hydrogène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'état de plus basse énergie, le plus stable : E = −13,6 eV"
+        },
+        {
+          "id": "b",
+          "text": "L'état de plus basse énergie, le plus stable : E = 0 eV"
+        },
+        {
+          "id": "c",
+          "text": "L'état de plus haute énergie, le moins stable : E = −13,6 eV"
+        },
+        {
+          "id": "d",
+          "text": "L'état de plus haute énergie, le moins stable : E = 0 eV"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'état fondamental est le niveau le plus bas de l'atome, le plus stable. Pour l'hydrogène il correspond à n = 1 : E₁ = −13,6/1² = −13,6 eV ✓. La valeur 0 eV est celle de l'atome ionisé, limite des niveaux quand n devient très grand.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. L'atome passe d'un niveau d'indice q à un niveau d'indice p, avec p < q. Quelle justification montre qu'il libère de l'énergie, et sous quelle forme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E_q − E_p = 13,6·(1/q² − 1/p²) > 0 : l'atome libère cette énergie en émettant un photon"
+        },
+        {
+          "id": "b",
+          "text": "E_q − E_p = 13,6·(1/p² − 1/q²) > 0 : l'atome libère cette énergie en émettant un photon"
+        },
+        {
+          "id": "c",
+          "text": "E_q − E_p = 13,6·(1/p² − 1/q²) > 0 : l'atome cède cette énergie à son électron, qui est éjecté"
+        },
+        {
+          "id": "d",
+          "text": "E_q − E_p = 13,6·(1/q² − 1/p²) > 0 : l'atome cède cette énergie à son électron, qui est éjecté"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_q − E_p = −13,6/q² + 13,6/p² = 13,6·(1/p² − 1/q²). Comme p < q, 1/p² est supérieur à 1/q² : cette différence est positive, donc E_q > E_p. L'atome descend d'un niveau et cède cet écart sous forme d'un photon, d'énergie hν = E_q − E_p ✓. Une désexcitation n'arrache pas l'électron : l'atome reste dans un état lié, d'énergie négative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. Pour les transitions d'un niveau q ≥ 3 vers le niveau p = 2, la longueur d'onde du photon émis s'écrit λ = K/(1 − 4/q²). On donne h = 6,62×10⁻³⁴ J·s, c = 3×10⁸ m·s⁻¹ et 1 eV = 1,6×10⁻¹⁹ J. Quelle est la valeur de K ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,091 µm"
+        },
+        {
+          "id": "b",
+          "text": "0,122 µm"
+        },
+        {
+          "id": "c",
+          "text": "0,365 µm"
+        },
+        {
+          "id": "d",
+          "text": "1,46 µm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "hc/λ = E_q − E₂ = E₀·(1/4 − 1/q²) = (E₀/4)·(1 − 4/q²). D'où λ = (4hc/E₀)/(1 − 4/q²), et K = 4 × 6,62×10⁻³⁴ × 3×10⁸ / (13,6 × 1,6×10⁻¹⁹) = 3,65×10⁻⁷ m = 0,365 µm ✓. Le piège courant : oublier le facteur 4 qui vient de 1/2² (on trouve alors 0,091 µm).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. On donne h = 6,62×10⁻³⁴ J·s, c = 3×10⁸ m·s⁻¹ et 1 eV = 1,6×10⁻¹⁹ J. Quelle est, en eV, l'énergie d'un photon de longueur d'onde λ = 0,434 µm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,86 eV"
+        },
+        {
+          "id": "b",
+          "text": "4,58×10⁻¹⁹ eV"
+        },
+        {
+          "id": "c",
+          "text": "2,86×10⁻⁶ eV",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "7,32×10⁻³⁸ eV"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "W = hc/λ = 6,62×10⁻³⁴ × 3×10⁸ / 4,34×10⁻⁷ = 4,58×10⁻¹⁹ J. En électron-volt : W = 4,58×10⁻¹⁹ / 1,6×10⁻¹⁹ = 2,86 eV ✓. Les pièges : garder la valeur en joules en lui donnant le nom d'électron-volt, ou laisser λ en µm sans la convertir en mètres (2,86×10⁻⁶).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. Une radiation est visible si 0,400 µm ≤ λ ≤ 0,750 µm. On donne h = 6,62×10⁻³⁴ J·s, c = 3×10⁸ m·s⁻¹ et 1 eV = 1,6×10⁻¹⁹ J. Pour quelles valeurs de q la transition du niveau q vers le niveau 2 émet-elle une radiation visible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "q = 3, 4 et 5"
+        },
+        {
+          "id": "b",
+          "text": "q = 3, 4, 5, 6 et 7"
+        },
+        {
+          "id": "c",
+          "text": "toutes les valeurs de q à partir de 3"
+        },
+        {
+          "id": "d",
+          "text": "q = 3, 4, 5 et 6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La longueur d'onde vaut λ = hc/(E_q − E₂). On obtient 657 nm pour q = 3, 487 nm pour q = 4, 434 nm pour q = 5, 411 nm pour q = 6, puis 397 nm pour q = 7 : cette dernière est en dessous de 0,400 µm, et les suivantes sont plus courtes encore. Les valeurs sont q = 3, 4, 5 et 6 ✓. Le piège courant : ne vérifier que la borne λ ≤ 0,750 µm et accepter tous les q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour l'atome d'hydrogène, l'énergie du niveau n est Eₙ = −13,6/n² (en eV), avec n entier non nul. On donne h = 6,62×10⁻³⁴ J·s, c = 3×10⁸ m·s⁻¹ et 1 eV = 1,6×10⁻¹⁹ J. Un atome d'hydrogène, pris dans son état excité de niveau 2, reçoit un photon de longueur d'onde λ = 0,434 µm. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'est pas absorbé : seul un atome à l'état fondamental peut absorber un photon"
+        },
+        {
+          "id": "b",
+          "text": "Il est absorbé et l'atome passe au niveau q = 5"
+        },
+        {
+          "id": "c",
+          "text": "Il est absorbé et l'atome passe au niveau q = 4"
+        },
+        {
+          "id": "d",
+          "text": "Il est absorbé et l'atome est ionisé, l'électron emportant l'excédent d'énergie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le photon apporte hc/λ = 2,86 eV. E₂ + 2,86 = −3,40 + 2,86 = −0,54 eV, qui est exactement −13,6/5² : l'énergie correspond à un écart entre deux niveaux, le photon est absorbé et q = 5 ✓. C'est la radiation que l'atome émet en redescendant de 5 vers 2. Il n'y a pas ionisation : depuis le niveau 2, il faudrait au moins 3,40 eV.",
+      "difficulty": 3
+    }
+  ]
+}
