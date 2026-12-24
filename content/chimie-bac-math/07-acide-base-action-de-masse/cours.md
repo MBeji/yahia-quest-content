@@ -108,7 +108,7 @@ Quand tout est fini, reste-t-il beaucoup de HNO₂ et de NH₃ ?
 | Valeur de K | Réaction directe, à partir de quantités égales de réactifs |
 | ----------- | ------------------------------------------------------------ |
 | très grande (repère : K > 10⁴) | pratiquement totale ; la réaction inverse ne se fait pratiquement pas |
-| moyenne (le manuel range ainsi K ≈ 3·10⁻⁵, pour NH₄⁺ + CH₃CO₂⁻) | moyennement limitée : réactifs et produits coexistent en quantités comparables |
+| moyenne (le manuel range ainsi K ≈ 3·10⁻⁵, pour NH₄⁺ + CH₃CO₂⁻) | moyennement limitée : réactifs et produits coexistent, en quantités comparables si K est proche de 1 ; pour K ≈ 3·10⁻⁵, il ne se forme qu'environ 0,5 % de produits |
 | extrêmement faible (ex. Kₑ = 1,0·10⁻¹⁴ ; environ 2·10⁻¹⁸ pour CH₃NH₃⁺ + Cl⁻ ⇄ CH₃NH₂ + HCl) | extrêmement limitée ; la réaction inverse est pratiquement totale |
 
 ::: exemple Que reste-t-il après le mélange de (3) ?
@@ -129,7 +129,7 @@ On donne K = 8,9·10⁵ à 25 °C pour (3) (cette valeur se calcule avec la dern
 **Lire K** — K indique la tendance des réactifs à se convertir en produits : très grande, la réaction directe est pratiquement totale ; moyenne, elle est moyennement limitée ; extrêmement faible, elle est extrêmement limitée, et la réaction inverse est pratiquement totale.
 Cas : pour (3), τ_f est voisin de 1 ; pour l'ionisation propre de l'eau, K = Kₑ = 1,0·10⁻¹⁴ est extrêmement faible, et la réaction est extrêmement limitée.
 Cas limite : si l'on écrit l'équation à l'envers, NO₂⁻ + NH₄⁺ ⇄ HNO₂ + NH₃, la constante devient 1/K = 1,1·10⁻⁶ : K dépend de la façon d'écrire l'équation.
-Et la température : K ne change qu'avec elle. D'après la loi de modération (chapitre 6), refroidir favorise une réaction exothermique : c'est le cas de l'ionisation de l'ammoniac dans l'eau (exercice du manuel), dont τ_f augmente quand on refroidit.
+Et la température : K ne change qu'avec elle. D'après la loi de modération (chapitre 6), refroidir favorise le sens exothermique : quand on refroidit, K augmente si la réaction directe est exothermique et diminue si elle est endothermique.
 :::
 
 ::: verifie À toi : une constante très faible
@@ -194,7 +194,7 @@ Pour CH₃COOH + CN⁻ ⇄ CH₃COO⁻ + HCN, K = 3,5·10⁴. Un état contient 
 :::
 
 ::: retenir
-Π < K : sens direct ; Π > K : sens inverse ; Π = K : équilibre. On compare Π à K, jamais à 1, et le sens d'évolution est atteint instantanément pour une réaction acide-base.
+Π < K : sens direct ; Π > K : sens inverse ; Π = K : équilibre. On compare Π à K, jamais à 1, et, pour une réaction acide-base, l'état d'équilibre est atteint pratiquement aussitôt.
 :::
 
 ## 🎯 Acide fort, acide faible : le taux d'avancement final τ_f
