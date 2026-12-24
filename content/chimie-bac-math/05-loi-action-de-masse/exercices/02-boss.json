@@ -37,29 +37,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Trois erlenmeyers reçoivent, à 80 °C et avec de l'acide sulfurique : S₁, 34,67 mmol de chacun des quatre constituants (acide, alcool, ester, eau) ; S₂, 34,67 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau ; S₃, 17,33 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau. Pour l'estérification, K = 4. Comment évolue la quantité d'acide ?",
+      "prompt": "Trois erlenmeyers reçoivent, à 80 °C et avec de l'acide sulfurique : A, 17,33 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau ; B, 34,67 mmol de chacun des quatre constituants ; C, 34,67 mmol d'acide et d'alcool, 69,34 mmol d'ester et d'eau. Pour l'estérification, K = 4. Comment évolue la quantité d'acide ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle augmente dans S₁, reste la même dans S₂, diminue dans S₃",
+          "text": "Elle diminue dans A, augmente dans B, reste la même dans C",
           "misconceptionTag": "phys.eq.pi-inverse"
         },
         {
           "id": "b",
-          "text": "Elle diminue dans S₁, reste la même dans S₂, augmente dans S₃"
+          "text": "Elle augmente dans A, diminue dans B, reste la même dans C"
         },
         {
           "id": "c",
-          "text": "Elle diminue dans S₁, augmente dans S₂ et augmente dans S₃"
+          "text": "Elle augmente dans A, reste la même dans B, augmente dans C",
+          "misconceptionTag": "phys.eq.sens-par-quantites"
         },
         {
           "id": "d",
-          "text": "Elle reste la même dans S₁, augmente dans S₂ et dans S₃",
-          "misconceptionTag": "phys.eq.sens-par-quantites"
+          "text": "Elle diminue dans A, augmente dans B, diminue dans C"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les volumes se simplifient : Π(S₁) = 1, Π(S₂) = (69,34/34,67)² = 4 et Π(S₃) = (69,34/17,33)² = 16. Comme Π < K dans S₁, l'estérification consomme de l'acide ; Π = K dans S₂, rien ne change ; Π > K dans S₃, l'hydrolyse forme de l'acide.",
+      "explanation": "Les volumes se simplifient : Π(A) = (69,34/17,33)² = 16, Π(B) = 1 et Π(C) = (69,34/34,67)² = 4. Comme Π > K dans A, l'hydrolyse forme de l'acide ; Π < K dans B, l'estérification en consomme ; Π = K dans C, rien ne change.",
       "difficulty": 2
     },
     {

@@ -183,7 +183,7 @@ Sur la figure, la ligne pointillée est la constante K de la définition, et les
 
 ::: propriete
 **K ne dépend que de la température** — Pour une équation écrite et une température données, K a une seule valeur : deux mélanges de départ différents donnent la même valeur de Π à l'équilibre. La loi d'action de masse est une loi expérimentale, et ce sont les concentrations molaires qui interviennent, non les masses.
-Cas limite : Π parcourt toutes les valeurs de 0 à l'infini pendant l'évolution, alors que K reste fixe ; une fois l'équilibre atteint, Π garde cette valeur au cours du temps.
+Cas limite : selon le mélange de départ, Π peut avoir n'importe quelle valeur initiale de 0 à l'infini ; pendant l'évolution, elle va de cette valeur à K, qui reste fixe. Une fois l'équilibre atteint, Π garde cette valeur au cours du temps.
 :::
 
 ::: verifie À toi : calculer K
@@ -219,7 +219,7 @@ Quelle est la constante de l'hydrolyse, et comment relier la constante d'une ré
 
 ::: propriete
 **Inverse et somme** — Si l'on inverse une équation, sa fonction devient Π' = 1/Π et sa constante K' = 1/K. Si l'équation (3) est la somme de (1) et de (2), alors Π₃ = Π₁·Π₂ et K₃ = K₁·K₂.
-Cas limite : Π₃ = Π₁·Π₂ vient de l'écriture et est vraie à tout instant ; K₃ = K₁·K₂ suppose que les trois réactions sont à l'équilibre dans le même système.
+Cas limite : Π₃ = Π₁·Π₂ vient de l'écriture et est vraie à tout instant ; K₃ = K₁·K₂ relie trois constantes prises à la même température, quel que soit le mélange étudié.
 :::
 
 ::: verifie À toi : constante d'une somme et de son inverse
@@ -261,7 +261,7 @@ Les valeurs de τ_f grandissent avec K sans jamais dépasser 1 : K = 4 donne τ_
 :::
 
 ::: piege
-**Erreur : croire qu'une constante K très grande rend la réaction rapide.** K n'indique que la composition finale, jamais la durée. L'oxydation des ions iodure par les ions peroxodisulfate (chapitre 2) est pratiquement totale et pourtant elle dure plus d'une heure. L'erreur tente parce que « grande » évoque « vite » ; mais K est un rapport de concentrations à l'équilibre, qui ne contient aucune durée.
+**Erreur : croire qu'une constante K très grande rend la réaction rapide.** K n'indique que la composition finale, jamais la durée. L'oxydation des ions iodure par les ions peroxodisulfate (chapitre 2) est pratiquement totale et pourtant elle est lente : le mélange brunit peu à peu. L'erreur tente parce que « grande » évoque « vite » ; mais K est un rapport de concentrations à l'équilibre, qui ne contient aucune durée.
 :::
 
 ::: propriete
@@ -318,7 +318,7 @@ Sur la figure, S₁, S₂ et S₃ sont placés à la valeur de leur Π du tablea
 :::
 
 ::: propriete
-**Π, K et le sens** — À température donnée, K est fixée et c'est Π qui varie jusqu'à la rejoindre. Un système qui reçoit un constituant n'est plus à l'équilibre : Π change, et la réaction qui la ramène vers K se produit. Ces conditions disent quel sens est possible spontanément, sans garantir qu'on l'observe : elles sont nécessaires mais non suffisantes. La rapidité relève de la cinétique.
+**Π, K et le sens** — À température donnée, K est fixée et c'est Π qui varie jusqu'à la rejoindre. Un système à l'équilibre qui reçoit l'une des entités de l'équation n'est plus à l'équilibre : Π change, et la réaction qui la ramène vers K se produit. Ces conditions disent quel sens est possible spontanément, sans garantir qu'on l'observe : elles sont nécessaires mais non suffisantes. La rapidité relève de la cinétique.
 Cas limite : si l'on ajoute 0,20 mol d'eau à S₂ à l'équilibre, n(eau) passe de 0,40 à 0,60 mol et Π = (0,20 × 0,60) / (0,20 × 0,10) = 6,0 devient supérieure à K = 4 : la réaction inverse se produit. Un système sans produit a Π = 0, donc la réaction directe.
 :::
 
