@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 2 ⭐⭐⭐⭐ : Carrés sur un cercle, rotations, similitude, points fixes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 35,
+  "questions": [
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. Quel calcul d'angle prouve que E, F et M sont alignés ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(MF⃗, ME⃗) = (MF⃗, MA⃗) + (MA⃗, MB⃗) + (MB⃗, ME⃗) = π/2 + π/2 + π/2 ≡ −π/2"
+        },
+        {
+          "id": "b",
+          "text": "(MF⃗, ME⃗) = (MF⃗, MA⃗) + (MA⃗, MB⃗) + (MB⃗, ME⃗) = π/4 + π/2 + π/4 ≡ π"
+        },
+        {
+          "id": "c",
+          "text": "(MF⃗, ME⃗) = (MF⃗, MA⃗) + (MB⃗, ME⃗) = π/4 + π/4 ≡ π/2"
+        },
+        {
+          "id": "d",
+          "text": "(MF⃗, ME⃗) = (MA⃗, MB⃗) + (MB⃗, ME⃗) = π/2 + π/4 ≡ 3π/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[MF] et [ME] sont les diagonales issues de M des deux carrés directs : (MF⃗, MA⃗) ≡ π/4 et (MB⃗, ME⃗) ≡ π/4. Avec (MA⃗, MB⃗) ≡ π/2, la somme vaut π : les vecteurs MF⃗ et ME⃗ sont colinéaires.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. r₁ et r₂ sont les rotations d'angle π/2 de centres respectifs A et B. Quelle est la nature de r₁∘r₂, et son centre ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "la symétrie centrale de centre I"
+        },
+        {
+          "id": "b",
+          "text": "la symétrie centrale de centre J"
+        },
+        {
+          "id": "c",
+          "text": "la symétrie centrale de centre O, milieu de [AB]"
+        },
+        {
+          "id": "d",
+          "text": "la translation de vecteur 2·AB⃗"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "r₁∘r₂ est un déplacement d'angle π/2 + π/2 = π : une symétrie centrale. Image de B : r₂(B) = B, puis r₁(B) est le point B₁ tel que AB₁ = AB et (AB⃗, AB₁⃗) ≡ π/2. Le centre est le milieu de [BB₁] : avec A(−1) et B(1), B₁ a pour affixe −1 + 2i et le milieu a pour affixe i, donc c'est I, le point d'affixe i du cercle, situé du côté de M.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. r₁ et r₂ sont les rotations d'angle π/2 de centres A et B, et r₁∘r₂ est la symétrie centrale de centre I. Sachant que r₂(E) = M, quel est le point r₁∘r₂(E), et quelle conséquence en tirer pour (EF) ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "r₁∘r₂(E) = F : (EF) passe par le point fixe J"
+        },
+        {
+          "id": "b",
+          "text": "r₁∘r₂(E) = K : (EF) passe par le point fixe I"
+        },
+        {
+          "id": "c",
+          "text": "r₁∘r₂(E) = K : (EF) passe par le point fixe J"
+        },
+        {
+          "id": "d",
+          "text": "r₁∘r₂(E) = F : (EF) passe par le point fixe I"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "r₁(M) = F : AF = AM et (AM⃗, AF⃗) ≡ π/2 dans le carré direct MKFA. Donc la symétrie centrale de centre I envoie E sur F : I est le milieu de [EF], et (EF) passe par I quand M varie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. S est la similitude directe de centre A, d'angle π/4 et de rapport √2. Quel est le point S(M) ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "F"
+        },
+        {
+          "id": "b",
+          "text": "N"
+        },
+        {
+          "id": "c",
+          "text": "K"
+        },
+        {
+          "id": "d",
+          "text": "E"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut AS(M) = √2·AM et (AM⃗, AS(M)⃗) ≡ π/4 : [AK] est la diagonale issue de A du carré MKFA, de longueur √2·AM, et elle fait un angle de π/4 avec (AM), du côté direct. Donc S(M) = K.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. S est la similitude directe de centre A, d'angle π/4 et de rapport √2. On pose G = S(F) ; on sait que S(M) = K, et que (MF⃗, KF⃗) ≡ π/4 [2π]. Quels faits montrent que F est le milieu de [KG] ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(MF⃗, KG⃗) ≡ π/4 [2π] et KG = 2·KF"
+        },
+        {
+          "id": "b",
+          "text": "(MF⃗, KG⃗) ≡ π/2 [2π] et KG = 2·KF"
+        },
+        {
+          "id": "c",
+          "text": "(MF⃗, KG⃗) ≡ π/4 [2π] et KG = √2·KF"
+        },
+        {
+          "id": "d",
+          "text": "(MF⃗, KG⃗) ≡ π/2 [2π] et KG = √2·KF"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S envoie M sur K et F sur G : (MF⃗, KG⃗) ≡ π/4, comme (MF⃗, KF⃗), donc KF⃗ et KG⃗ sont colinéaires et de même sens. De plus KG = √2·MF, et MF = √2·KF (diagonale du carré MKFA) : KG = 2·KF. F est le milieu de [KG].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. [AB] et [IJ] sont deux diamètres perpendiculaires d'un cercle (C) ; M, distinct de A et B, est un point variable de (C), du même côté de (AB) que I, avec (MA⃗, MB⃗) ≡ π/2 [2π] ; MBEN et MKFA sont des carrés de sens direct. S est la similitude directe de centre A, d'angle π/4 et de rapport √2. G = S(F) et S(M) = K ; F est le milieu de [KG]. La droite (EF) passe par le point fixe I. Sachant que la droite (KF) est l'image de la droite (MF) par S, quel est le point fixe P par lequel passe (KF) ? <svg viewBox=\"0 0 290 258\"><circle cx=\"145.0\" cy=\"170.6\" r=\"62.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M82.3 170.6 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.0 107.9 L145.0 233.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L207.7 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M207.7 170.6 L265.0 133.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M265.0 133.5 L227.9 76.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M227.9 76.3 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.6 113.4 L113.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M113.4 25.0 L25.0 82.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 82.3 L82.3 170.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M82.3 170.6 L170.6 113.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"82.3\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"207.7\" cy=\"170.6\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"107.9\" r=\"3.6\"/><circle cx=\"145.0\" cy=\"233.4\" r=\"3.6\"/><circle cx=\"170.6\" cy=\"113.4\" r=\"3.6\"/><circle cx=\"265.0\" cy=\"133.5\" r=\"3.6\"/><circle cx=\"227.9\" cy=\"76.3\" r=\"3.6\"/><circle cx=\"113.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"82.3\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"71.4\" y=\"182.3\" text-anchor=\"middle\">A</text><text x=\"217.5\" y=\"183.6\" text-anchor=\"middle\">B</text><text x=\"138.8\" y=\"101.0\" text-anchor=\"middle\">I</text><text x=\"144.0\" y=\"250.9\" text-anchor=\"middle\">J</text><text x=\"181.7\" y=\"111.2\" text-anchor=\"middle\">M</text><text x=\"277.9\" y=\"139.1\" text-anchor=\"middle\">E</text><text x=\"238.9\" y=\"73.8\" text-anchor=\"middle\">N</text><text x=\"108.5\" y=\"17.5\" text-anchor=\"middle\">K</text><text x=\"12.6\" y=\"82.8\" text-anchor=\"middle\">F</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "P = S⁻¹(I)"
+        },
+        {
+          "id": "b",
+          "text": "P = S(I)"
+        },
+        {
+          "id": "c",
+          "text": "P = I"
+        },
+        {
+          "id": "d",
+          "text": "P = S(J)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M, F et E sont alignés : (MF) = (EF), qui passe par I. F est le milieu de [KG], donc (KF) = (KG) = S((MF)). L'image d'une droite passant par I passe par S(I) : P = S(I), point indépendant de M, construit par AP = √2·AI et (AI⃗, AP⃗) ≡ π/4.",
+      "difficulty": 3
+    }
+  ]
+}

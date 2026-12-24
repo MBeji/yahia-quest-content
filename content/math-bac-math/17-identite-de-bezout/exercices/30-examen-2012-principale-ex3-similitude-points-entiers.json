@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 3 ⭐⭐⭐ : similitude directe et équation en entiers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 30,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct, A(3 ; 2), E(3 ; 0) et F(0 ; 2). Quels sont le rapport et l'angle de la similitude directe S de centre A qui transforme E en F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rapport 3/2 et angle π/2"
+        },
+        {
+          "id": "b",
+          "text": "rapport 2/3 et angle −π/2"
+        },
+        {
+          "id": "c",
+          "text": "rapport 3/2 et angle −π/2"
+        },
+        {
+          "id": "d",
+          "text": "rapport 2/3 et angle π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le vecteur AE a pour coordonnées (0 ; −2) et AF a pour coordonnées (−3 ; 0). Le rapport est AF/AE = 3/2. L'angle (AE, AF) va de la direction « vers le bas » à la direction « vers la gauche » : c'est −π/2 modulo 2π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, A(3 ; 2), E(3 ; 0) et F(0 ; 2). S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. On sait que S(E) = F. Quelle est l'image de l'axe des abscisses par S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'axe des ordonnées"
+        },
+        {
+          "id": "b",
+          "text": "l'axe des abscisses"
+        },
+        {
+          "id": "c",
+          "text": "la droite d'équation x = 3"
+        },
+        {
+          "id": "d",
+          "text": "la droite d'équation y = 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'axe des abscisses est la droite passant par E de direction horizontale. Son image est la droite passant par S(E) = F, perpendiculaire à cette direction puisque l'angle est −π/2 : la droite verticale passant par F(0 ; 2), c'est-à-dire l'axe des ordonnées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. S transforme l'axe des abscisses en l'axe des ordonnées. Quel argument prouve que S(N) = P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S conserve les distances, donc AP = AN"
+        },
+        {
+          "id": "b",
+          "text": "S(E) = F, donc S envoie tout N sur P"
+        },
+        {
+          "id": "c",
+          "text": "S(N) est sur (Oy), qui ne contient que P"
+        },
+        {
+          "id": "d",
+          "text": "S(N) est sur (Oy) et (AS(N)) ⊥ (AN)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "N est sur l'axe des abscisses, donc S(N) est sur l'axe des ordonnées, et l'angle de S étant −π/2, (AS(N)) est perpendiculaire à (AN). Le point P vérifie ces deux mêmes conditions, et la perpendiculaire à (AN) en A ne coupe l'axe des ordonnées qu'en un point : S(N) = P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. Le centre A a pour affixe 3 + 2i. Quelle est l'écriture complexe de S, qui au point d'affixe z associe le point d'affixe z′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = (3/2) i z + 6 − (5/2) i"
+        },
+        {
+          "id": "b",
+          "text": "z′ = −(3/2) i z + (13/2) i"
+        },
+        {
+          "id": "c",
+          "text": "z′ = −(3/2) i z − 3 + (9/2) i"
+        },
+        {
+          "id": "d",
+          "text": "z′ = −(2/3) i z + 5/3 + 4 i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z′ − (3 + 2i) = (3/2) e^(−iπ/2) (z − 3 − 2i) = −(3/2) i (z − 3 − 2i). Or (3/2) i (3 + 2i) = (9/2) i − 3. Donc z′ = −(3/2) i z + (13/2) i. Contrôle avec E : z = 3 donne z′ = 2i, l'affixe de F ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). On note x l'abscisse de N et y l'ordonnée de P. Quelle relation lie x et y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x + 2y = 13"
+        },
+        {
+          "id": "b",
+          "text": "2x + 3y = 13"
+        },
+        {
+          "id": "c",
+          "text": "3x − 2y = 13"
+        },
+        {
+          "id": "d",
+          "text": "2x − 3y = 13"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les vecteurs AN (x − 3 ; −2) et AP (−3 ; y − 2) sont orthogonaux : −3(x − 3) − 2(y − 2) = 0, soit 3x + 2y = 13. On retrouve ce résultat avec z′ = −(3/2) i x + (13/2) i = i y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). Les abscisse x de N et ordonnée y de P vérifient 3x + 2y = 13. Quels sont les points N et P à coordonnées entières ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N(1 + 3k ; 0), P(0 ; 5 − 2k), k ∈ ℤ"
+        },
+        {
+          "id": "b",
+          "text": "N(1 + 2k ; 0), P(0 ; 5 + 3k), k ∈ ℤ"
+        },
+        {
+          "id": "c",
+          "text": "N(1 + 2k ; 0), P(0 ; 5 − 3k), k ∈ ℤ"
+        },
+        {
+          "id": "d",
+          "text": "N(1 ; 0) et P(0 ; 5), et aucun autre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(1 ; 5) est solution : 3 + 10 = 13. On soustrait : 3(x − 1) = −2(y − 5). Comme 2 ∧ 3 = 1, Gauss donne x − 1 = 2k, puis y − 5 = −3k. Il y a donc une infinité de couples de points, un pour chaque entier k. Contrôle : 3(1 + 2k) + 2(5 − 3k) = 13 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). On note x l'abscisse de N et y l'ordonnée de P, avec 3x + 2y = 13. Combien de couples (N ; P) ont x et y entiers naturels ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "une infinité"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les solutions entières sont x = 1 + 2k et y = 5 − 3k. x ≥ 0 impose k ≥ 0, et y ≥ 0 impose k ≤ 1. On obtient (x ; y) = (1 ; 5) et (3 ; 2) : deux couples. Le second correspond à N = E et P = F.",
+      "difficulty": 3
+    }
+  ]
+}

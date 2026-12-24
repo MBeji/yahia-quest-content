@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 4 ⭐⭐ : points de deux cercles, droites perpendiculaires et point d'intersection",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u, v), E et F sont les points d'affixes 1 et i, C₁ et C₂ les cercles de centres E et F de rayon 1. Pour θ ∈ [0, 2π[, M a pour affixe 1 + e^(iθ) et N a pour affixe i(1 + e^(iθ)). Quelles sont les affixes des vecteurs EM et FN ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(iθ) et e^(iθ)"
+        },
+        {
+          "id": "b",
+          "text": "1 + e^(iθ) et i e^(iθ)"
+        },
+        {
+          "id": "c",
+          "text": "e^(iθ) et −i e^(iθ)"
+        },
+        {
+          "id": "d",
+          "text": "e^(iθ) et i e^(iθ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Aff(EM) = z_M − 1 = e^(iθ) et Aff(FN) = z_N − i = i + i e^(iθ) − i = i e^(iθ) ✓. Piège classique : oublier de soustraire l'affixe de l'origine du vecteur, ne pas distribuer i sur 1 + e^(iθ), ou se tromper de signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le plan est rapporté à un repère orthonormé direct. F a pour affixe i et N a pour affixe i(1 + e^(iθ)). Quelle justification montre que N décrit tout le cercle de centre F et de rayon 1 quand θ varie dans [0, 2π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FN = 1 et l'angle (u, FN) ≡ θ + π/2 prend toutes les valeurs"
+        },
+        {
+          "id": "b",
+          "text": "ON = 1 et l'angle (u, ON) ≡ θ + π/2 prend toutes les valeurs"
+        },
+        {
+          "id": "c",
+          "text": "FN = 1 pour tout θ, ce qui suffit à décrire tout le cercle"
+        },
+        {
+          "id": "d",
+          "text": "FN = |1 + e^(iθ)| et θ prend toutes les valeurs de [0, 2π["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_N − i = i e^(iθ) = e^(i(θ + π/2)), de module 1 et d'argument θ + π/2. Quand θ parcourt [0, 2π[, θ + π/2 parcourt un tour complet : N décrit tout le cercle C₂ ✓. Piège classique : ON n'est pas constant ; FN = 1 montre seulement que N est sur le cercle, pas qu'il le décrit en entier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, les vecteurs EM et FN ont pour affixes e^(iθ) et i e^(iθ). Que peut-on en déduire pour les droites (EM) et (FN) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont parallèles : les deux affixes ont le même module"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont parallèles : le quotient des affixes vaut i"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont perpendiculaires : le quotient des affixes vaut i"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont confondues : les deux affixes ont exactement le même module"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aff(FN)/Aff(EM) = i, imaginaire pur : les vecteurs sont orthogonaux, donc (EM) ⊥ (FN) ✓. Piège classique : des modules égaux donnent des longueurs égales, pas un parallélisme ; un parallélisme demande un quotient réel, et i ne l'est pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ ∈ [0, 2π[. On pose z_P = (1 − i) sin θ e^(iθ), et E et M ont pour affixes 1 et 1 + e^(iθ). Que vaut Aff(EP)/Aff(EM) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin θ + cos θ"
+        },
+        {
+          "id": "b",
+          "text": "sin θ − cos θ"
+        },
+        {
+          "id": "c",
+          "text": "cos θ − sin θ"
+        },
+        {
+          "id": "d",
+          "text": "−sin θ − cos θ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(z_P − 1)/e^(iθ) = (1 − i) sin θ − e^(−iθ) = sin θ − i sin θ − cos θ + i sin θ = sin θ − cos θ ✓. Piège classique : prendre e^(iθ) à la place de son inverse, ou se tromper de signe en retranchant cos θ − i sin θ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ ∈ [0, 2π[. On pose z_P = (1 − i) sin θ e^(iθ), et F et N ont pour affixes i et i(1 + e^(iθ)). Que vaut Aff(FP)/Aff(FN) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin θ − cos θ"
+        },
+        {
+          "id": "b",
+          "text": "sin θ + cos θ"
+        },
+        {
+          "id": "c",
+          "text": "−sin θ × cos θ"
+        },
+        {
+          "id": "d",
+          "text": "−sin θ − cos θ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(z_P − i)/(i e^(iθ)) = (1 − i) sin θ/i − e^(−iθ). Or (1 − i)/i = −1 − i, d'où −sin θ − i sin θ − cos θ + i sin θ = −sin θ − cos θ ✓. Piège classique : remplacer 1/i par i au lieu de −i, ou oublier le terme −e^(−iθ).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe, (EM) et (FN) sont deux droites sécantes. Le point P vérifie : Aff(EP)/Aff(EM) = sin θ − cos θ et Aff(FP)/Aff(FN) = −sin θ − cos θ. Pourquoi P est-il le point d'intersection de (EM) et (FN) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux quotients sont réels : P est sur (EM) et aussi sur (FN)"
+        },
+        {
+          "id": "b",
+          "text": "Les deux quotients sont réels : P est le milieu de [MN]"
+        },
+        {
+          "id": "c",
+          "text": "Les deux quotients sont imaginaires : P est sur (EM) et sur (FN)"
+        },
+        {
+          "id": "d",
+          "text": "Les deux quotients sont égaux : P est équidistant de (EM) et (FN)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un quotient réel montre que EP est colinéaire à EM, donc P ∈ (EM) ; de même P ∈ (FN). Les droites étant sécantes, elles n'ont qu'un point commun : c'est P ✓. Piège classique : les quotients ne sont ni égaux ni imaginaires, et un quotient réel ne dit rien d'un milieu.",
+      "difficulty": 3
+    }
+  ]
+}

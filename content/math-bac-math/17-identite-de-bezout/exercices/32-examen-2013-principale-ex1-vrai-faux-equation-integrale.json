@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 1 ⭐⭐ : vrai ou faux — arithmétique et fonction intégrale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 32,
+  "questions": [
+    {
+      "prompt": "Quelle est la décomposition de 2013 en produit de facteurs premiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 × 671"
+        },
+        {
+          "id": "b",
+          "text": "3 × 11 × 67"
+        },
+        {
+          "id": "c",
+          "text": "3 × 11 × 61"
+        },
+        {
+          "id": "d",
+          "text": "11 × 183"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2013 = 3 × 671 et 671 = 11 × 61. Les facteurs 671 et 183 ne sont pas premiers (183 = 3 × 61), et 3 × 11 × 67 vaut 2211.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit n un entier. Affirmation : « si 33n ≡ 0 (mod 2013), alors n ≡ 0 (mod 61) ». Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : 33n = 33 × 61q, donc n = 61q"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : 33 ∧ 2013 = 1, donc 2013 divise n"
+        },
+        {
+          "id": "c",
+          "text": "Faux : on ne simplifie jamais par 33"
+        },
+        {
+          "id": "d",
+          "text": "Faux : n = 61 donne 33n ≡ 33 (mod 2013)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2013 = 33 × 61. 33n ≡ 0 (mod 2013) signifie 33n = 2013q = 33 × 61 × q. C'est une égalité d'entiers : on peut diviser par 33, d'où n = 61q. Ici 33 ∧ 2013 = 33, et 33 × 61 = 2013 ≡ 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation : « l'équation 33x + 11y = 2013 admet des solutions dans ℤ × ℤ ». Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : toute équation ax + by = c en a"
+        },
+        {
+          "id": "b",
+          "text": "Faux : 33 et 11 ne sont pas premiers entre eux"
+        },
+        {
+          "id": "c",
+          "text": "Faux : 33 ∧ 11 = 11, et 33 ne divise pas 2013"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : 33 ∧ 11 = 11 divise 2013"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation ax + by = c admet des solutions si et seulement si a ∧ b divise c. Ici 33 ∧ 11 = 11 et 2013 = 11 × 183. La condition porte sur le PGCD : ni a ni b n'a besoin de diviser c.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions dans ℤ × ℤ de l'équation 33x + 11y = 2013 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(k ; 183 + 3k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(k ; 183 − 3k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(3k ; 183 − k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(11k ; 183 − 33k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On divise par 11 : 3x + y = 183, donc y = 183 − 3x avec x entier quelconque. La famille (11k ; 183 − 33k) ne donne que des solutions pour lesquelles x est un multiple de 11 : elle est incomplète.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F la fonction définie par F(x) = ∫ de 1 à ln x de e^t / (1 + t²) dt. Quel est l'ensemble de définition de F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]e ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "ℝ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "t ↦ e^t / (1 + t²) est continue sur ℝ, donc l'intégrale de 1 à u existe pour tout réel u. Il faut seulement que u = ln x existe : x > 0. La borne ln x peut être inférieure à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F la fonction définie par F(x) = ∫ de 1 à ln x de e^t / (1 + t²) dt. Pour x dans l'ensemble de dérivabilité de F, que vaut F′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x / (1 + (ln x)²)"
+        },
+        {
+          "id": "b",
+          "text": "1 / (x (1 + (ln x)²))"
+        },
+        {
+          "id": "c",
+          "text": "1 / (1 + (ln x)²)"
+        },
+        {
+          "id": "d",
+          "text": "e^x / (1 + x²)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F est la composée de u ↦ ∫ de 1 à u de f(t) dt, avec f(t) = e^t / (1 + t²), et de ln. Donc F′(x) = (1/x) × f(ln x) = (1/x) × x / (1 + (ln x)²) = 1 / (1 + (ln x)²). L'affirmation « F′(x) = x / (1 + (ln x)²) » oublie la dérivée de ln.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F la fonction définie par F(x) = ∫ de 1 à ln x de e^t / (1 + t²) dt. Pour quel réel x a-t-on F(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1"
+        },
+        {
+          "id": "b",
+          "text": "x = e"
+        },
+        {
+          "id": "c",
+          "text": "x = e²"
+        },
+        {
+          "id": "d",
+          "text": "x = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction intégrée est strictement positive : l'intégrale de 1 à ln x est nulle seulement si les deux bornes sont égales, soit ln x = 1, donc x = e.",
+      "difficulty": 2
+    }
+  ]
+}

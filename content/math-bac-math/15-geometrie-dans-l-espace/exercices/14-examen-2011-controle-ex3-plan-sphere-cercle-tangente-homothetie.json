@@ -1,0 +1,205 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 3 ⭐⭐⭐ : plan, sphère, cercle de section, tangente et homothétie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Que vaut le produit vectoriel AB⃗ ∧ AC⃗, qui montre que A, B et C ne sont pas alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(8 ; 4 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(8 ; −4 ; 4)"
+        },
+        {
+          "id": "c",
+          "text": "(−8 ; 4 ; −4)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; −8 ; 4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AB⃗(0 ; −4 ; −4) et AC⃗(1 ; 1 ; −1), d'où AB⃗ ∧ AC⃗ = (4 + 4 ; −4 − 0 ; 0 + 4) = (8 ; −4 ; 4). Ce vecteur n'est pas nul : les points ne sont pas alignés. L'opposé est AC⃗ ∧ AB⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Quelle est une équation cartésienne du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + y + z − 7 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x − y + z + 1 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − y + z = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x − y + z − 1 = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le vecteur AB⃗ ∧ AC⃗ = (8 ; −4 ; 4) donne la normale (2 ; −1 ; 1), donc 2x − y + z + d = 0. Avec A : 2 − 3 + 2 + d = 0, d'où d = −1. Contrôle : B donne 2 + 1 − 2 − 1 = 0 et C donne 4 − 4 + 1 − 1 = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé de l'espace, soit S la sphère d'équation x² + y² + z² − 6x − 2z − 4 = 0. Quels sont son centre I et son rayon r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(3 ; 0 ; 1) et r = √14"
+        },
+        {
+          "id": "b",
+          "text": "I(3 ; 0 ; 1) et r = √6",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "c",
+          "text": "I(−3 ; 0 ; −1) et r = √14"
+        },
+        {
+          "id": "d",
+          "text": "I(6 ; 0 ; 2) et r = √44"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En complétant les carrés : (x − 3)² + y² + (z − 1)² = 9 + 1 + 4 = 14. Le centre est I(3 ; 0 ; 1) et le rayon √14. La constante −4 devient +4 au second membre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère de centre I(3 ; 0 ; 1) et de rayon √14, et P le plan d'équation 2x − y + z − 1 = 0. La sphère S coupe P suivant un cercle Γ. Quels sont le centre H et le rayon de Γ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H(3 ; 0 ; 1) et rayon 2√2"
+        },
+        {
+          "id": "b",
+          "text": "H(1 ; 1 ; 0) et rayon √14 − √6",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "c",
+          "text": "H(1 ; 1 ; 0) et rayon 2√2"
+        },
+        {
+          "id": "d",
+          "text": "H(1 ; 1 ; 0) et rayon 2√5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "d(I ; P) = |6 − 0 + 1 − 1| / √6 = √6, d'où un rayon √(14 − 6) = 2√2. H est le projeté de I sur P : H = I − (2 ; −1 ; 1) = (1 ; 1 ; 0). Or H est le milieu de [AB] et AB = 4√2 : comme A et B sont dans P et sur S, [AB] est un diamètre de Γ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Dans le plan P = (ABC), le cercle Γ a pour centre H(1 ; 1 ; 0) et pour diamètre [AB]. Quelle justification établit que la droite (AC) est tangente à Γ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A est sur Γ et (AC) est dans P, comme toute tangente à Γ menée en A"
+        },
+        {
+          "id": "b",
+          "text": "A est sur Γ, (AC) est dans P et HA⃗ . AC⃗ = 0"
+        },
+        {
+          "id": "c",
+          "text": "A est sur Γ et C n'y est pas : (AC) ne rencontre donc Γ qu'en A"
+        },
+        {
+          "id": "d",
+          "text": "A est sur Γ et [AB] en est un diamètre : (AC), distincte de (AB), le touche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "HA⃗ = (0 ; 2 ; 2) et AC⃗ = (1 ; 1 ; −1), donc HA⃗ . AC⃗ = 0 + 2 − 2 = 0. Dans P, la droite (AC) est perpendiculaire en A au rayon [HA] : elle est tangente à Γ. Une droite du plan passant par A recoupe en général le cercle en un second point, même si C est extérieur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère de centre I(3 ; 0 ; 1) et de rayon √14, et h l'homothétie de centre C et de rapport 3. Quels sont le centre J et le rayon de S′ = h(S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J(−1 ; 16 ; 1) et rayon 3√14"
+        },
+        {
+          "id": "b",
+          "text": "J(5 ; −8 ; 1) et rayon √14"
+        },
+        {
+          "id": "c",
+          "text": "J(5 ; −8 ; 1) et rayon 3√14"
+        },
+        {
+          "id": "d",
+          "text": "J(9 ; 0 ; 3) et rayon 3√14"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "CJ⃗ = 3 CI⃗ avec CI⃗ = (1 ; −4 ; 0), donc J = (2 + 3 ; 4 − 12 ; 1 + 0) = (5 ; −8 ; 1), et le rayon est 3√14. Le point (9 ; 0 ; 3) est l'image de I par l'homothétie de centre O, et non de centre C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé de l'espace, soit S′ la sphère de centre J(5 ; −8 ; 1) et de rayon 3√14, et P le plan d'équation 2x − y + z − 1 = 0. S′ coupe P suivant un cercle Γ′. Quel est le rayon de Γ′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6√2"
+        },
+        {
+          "id": "b",
+          "text": "6√5"
+        },
+        {
+          "id": "c",
+          "text": "3√14 − 3√6",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "d",
+          "text": "2√2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d(J ; P) = |10 + 8 + 1 − 1| / √6 = 18/√6 = 3√6. Comme 3√6 < 3√14, P coupe S′ suivant un cercle de rayon √(126 − 54) = √72 = 6√2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit h l'homothétie de centre C et de rapport 3. La droite (AC) est tangente en A à un cercle Γ du plan (ABC), et Γ′ = h(Γ). En quel point E la droite (AC) est-elle tangente à Γ′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E(5 ; 7 ; −2)"
+        },
+        {
+          "id": "b",
+          "text": "E(3 ; 9 ; 6)"
+        },
+        {
+          "id": "c",
+          "text": "E(−7 ; −11 ; −8)"
+        },
+        {
+          "id": "d",
+          "text": "E(−1 ; 1 ; 4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "h conserve le contact et la droite (AC), qui passe par le centre C, est invariante : elle est donc tangente à Γ′ en h(A). CE⃗ = 3 CA⃗ avec CA⃗ = (−1 ; −1 ; 1), d'où E(−1 ; 1 ; 4). Le point (5 ; 7 ; −2) correspond au rapport −3 et (−7 ; −11 ; −8) est l'image de B.",
+      "difficulty": 3
+    }
+  ]
+}

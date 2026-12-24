@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 2 ⭐⭐⭐ : équation à coefficients complexes, carré, triangles équilatéraux et alignement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "a est un réel strictement positif. On considère dans ℂ l'équation z² − (1 + i)az + ia² = 0. Quel est son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6ia²"
+        },
+        {
+          "id": "b",
+          "text": "−2ia²"
+        },
+        {
+          "id": "c",
+          "text": "2ia²"
+        },
+        {
+          "id": "d",
+          "text": "−4ia²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = ((1 + i)a)² − 4ia² = (1 + 2i − 1)a² − 4ia² = 2ia² − 4ia² = −2ia² ✓. Piège classique : écrire Δ = b² + 4ac (on trouve 6ia²), s'arrêter à b² (2ia²), ou développer (1 + i)² sans le double produit (on obtient −4ia²).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "a est un réel strictement positif. Quelles sont les solutions dans ℂ de l'équation z² − (1 + i)az + ia² = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−a et −ia"
+        },
+        {
+          "id": "b",
+          "text": "a et −ia"
+        },
+        {
+          "id": "c",
+          "text": "a(1 + i) et a(1 − i)"
+        },
+        {
+          "id": "d",
+          "text": "a et ia"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ = −2ia² = (a(1 − i))², donc les solutions sont ((1 + i)a ± (1 − i)a)/2, soit a et ia ✓. Contrôle : somme (1 + i)a et produit ia². Piège classique : se tromper sur le signe de −b (on trouve −a et −ia), sur la somme des racines, ou oublier de diviser par 2 le terme ±δ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "a est un réel strictement positif. Dans un repère orthonormé direct (O, u, v), A et B sont les points d'affixes a et ia. Quelle est la nature du triangle OAB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilatéral"
+        },
+        {
+          "id": "b",
+          "text": "Rectangle et isocèle en A"
+        },
+        {
+          "id": "c",
+          "text": "Rectangle et isocèle en O"
+        },
+        {
+          "id": "d",
+          "text": "Rectangle en O, non isocèle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "OA = |a| = a et OB = |ia| = a, donc OA = OB. Le quotient (ia)/a = i est imaginaire pur de module 1 : les vecteurs OA et OB sont orthogonaux. OAB est rectangle et isocèle en O ✓. Piège classique : AB = a√2 et non a, donc il n'est pas équilatéral ; l'angle droit est en O, pas en A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "a est un réel strictement positif. Dans un repère orthonormé direct (O, u, v), A et B sont les points d'affixes a et ia. Quelle est l'affixe du point C tel que OACB soit un carré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a(1 + i)"
+        },
+        {
+          "id": "b",
+          "text": "a(1 − i)"
+        },
+        {
+          "id": "c",
+          "text": "a(−1 + i)"
+        },
+        {
+          "id": "d",
+          "text": "a(1 + i)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "OACB est un carré : vec OC = vec OA + vec OB, donc z_C = a + ia = a(1 + i) ✓. Piège classique : choisir le quatrième sommet de OABC ou de OCAB (on obtient a(1 − i) ou a(−1 + i)), ou donner l'affixe du centre du carré (la moitié).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "a est un réel strictement positif. Dans un repère orthonormé direct (O, u, v), A est le point d'affixe a et P le point tel que le triangle OAP est équilatéral direct. Quelle est l'affixe de P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2 − i√3/2)a"
+        },
+        {
+          "id": "b",
+          "text": "(√3/2 + i/2)a"
+        },
+        {
+          "id": "c",
+          "text": "(1/2 + i√3/2)a"
+        },
+        {
+          "id": "d",
+          "text": "(1/2 + i√3/2)a + a"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le triangle OAP est équilatéral direct : OP = OA et (OA, OP) ≡ π/3, donc z_P = a e^(iπ/3) = (1/2 + i√3/2)a ✓. Piège classique : tourner dans le sens indirect (conjugué), échanger cos(π/3) et sin(π/3), ou tourner autour de O puis ajouter l'affixe de A sans raison.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "a est un réel strictement positif. Dans un repère orthonormé direct (O, u, v), A, B et C sont les points d'affixes a, ia et a(1 + i). Q est le point tel que le triangle AQC soit équilatéral direct. Quelle est l'affixe de Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a(1 + √3/2 + i/2)"
+        },
+        {
+          "id": "b",
+          "text": "a(1 − √3/2 + i/2)"
+        },
+        {
+          "id": "c",
+          "text": "a(√3/2 + i/2)"
+        },
+        {
+          "id": "d",
+          "text": "a(1 + √3/2 − i/2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AQC est équilatéral direct : (AQ, AC) ≡ π/3, donc z_C − a = e^(iπ/3)(z_Q − a), soit z_Q − a = e^(−iπ/3) × ia = a(√3/2 + i/2). D'où z_Q = a(1 + √3/2 + i/2) ✓. Piège classique : tourner de +π/3 autour de A (on obtient 1 − √3/2 et un point de l'autre côté), oublier d'ajouter l'affixe de A, ou se tromper sur le signe de la partie imaginaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "a est un réel strictement positif. Dans un repère orthonormé direct, B, P et Q ont pour affixes ia, a(1/2 + i√3/2) et a(1 + √3/2 + i/2). Quel calcul établit que les points B, P et Q sont alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(z_Q − z_B)/(z_P − z_B) = i, qui est de module 1"
+        },
+        {
+          "id": "b",
+          "text": "(z_Q − z_B)/(z_P − z_B) = 2 + √3, qui est réel"
+        },
+        {
+          "id": "c",
+          "text": "(z_Q − z_B)/(z_P − z_B) = 2 − √3, qui est réel"
+        },
+        {
+          "id": "d",
+          "text": "(z_Q − z_P)/(z_B − z_P) = 2 + √3, qui est réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z_P − z_B = (a/2)(1 + i(√3 − 2)) et z_Q − z_B = (a/2)(2 + √3 − i). Or (2 + √3)(1 + i(√3 − 2)) = 2 + √3 + i(3 − 4) = 2 + √3 − i. Le quotient vaut donc 2 + √3, réel : B, P, Q sont alignés ✓. Piège classique : prendre le conjugué 2 − √3, confondre un quotient réel avec un quotient de module 1 (égalité de longueurs), ou changer l'origine des vecteurs sans recalculer : depuis P, le quotient vaut (z_Q − z_P)/(z_B − z_P) = −1 − √3.",
+      "difficulty": 3
+    }
+  ]
+}

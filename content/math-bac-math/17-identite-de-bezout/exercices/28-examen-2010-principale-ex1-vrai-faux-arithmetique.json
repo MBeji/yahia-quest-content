@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 1 ⭐⭐ : vrai ou faux — division, Bézout et congruences",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 28,
+  "questions": [
+    {
+      "prompt": "Affirmation : « Le quotient de la division euclidienne de (−23) par (−5) est 4. » Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : −23 = (−5) × 4 − 3 avec |−3| < 5"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : 23/5 = 4,6 et sa partie entière est 4"
+        },
+        {
+          "id": "c",
+          "text": "Faux : −23 = (−5) × 5 + 2 avec 0 ≤ 2 < 5"
+        },
+        {
+          "id": "d",
+          "text": "Faux : −23 = (−5) × 6 + 7, le quotient est 6",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le reste d'une division euclidienne vérifie 0 ≤ r < |b|. Ici −23 = (−5) × 5 + 2, donc le quotient est 5 et le reste 2. Avec 4, le reste serait négatif ; avec 6, il dépasserait |−5|. Pour b < 0, le quotient est le plus petit entier supérieur ou égal à a/b = 4,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation : « Si a et b sont deux entiers tels que 64a + 9b = 1, alors b et 64 sont premiers entre eux. » Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : b × 9 + 64 × a = 1, d'où b ∧ 64 = 1 (Bézout)"
+        },
+        {
+          "id": "b",
+          "text": "Faux : l'égalité prouve seulement que a et b sont premiers entre eux"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : 64 ∧ 9 = 1 suffit, quelle que soit la valeur de l'entier b"
+        },
+        {
+          "id": "d",
+          "text": "Faux : b = 8 et 64 ont en commun le facteur 8, ce qui reste permis"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'égalité se lit comme une combinaison de b et de 64 égale à 1 : b × 9 + 64 × a = 1. D'après l'identité de Bézout, b ∧ 64 = 1. L'hypothèse compte : b = 8 est impossible, car 64a + 72 est pair et ne vaut pas 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie l'affirmation « 147^146 ≡ 2 (mod 12) ». Quel est le reste de 147^146 dans la division euclidienne par 12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "147 = 12 × 12 + 3, donc 147 ≡ 3 (mod 12). Or 3² = 9 et 3³ = 27 ≡ 3 (mod 12) : les puissances de 3 valent 3 pour un exposant impair et 9 pour un exposant pair non nul. Comme 146 est pair, le reste est 9 et l'affirmation est fausse. Le théorème de Fermat ne s'applique pas : 12 n'est pas premier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des entiers x tels que x² ≡ 0 (mod 8) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les x ≡ 0 (mod 8)"
+        },
+        {
+          "id": "b",
+          "text": "les x ≡ 0 (mod 4)"
+        },
+        {
+          "id": "c",
+          "text": "les x ≡ 0 (mod 2)"
+        },
+        {
+          "id": "d",
+          "text": "les x ≡ 4 (mod 8)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On balaie les restes de x modulo 8 : les carrés valent 0, 1, 4, 1, 0, 1, 4, 1. Le reste 0 est obtenu pour x ≡ 0 ou x ≡ 4 (mod 8), c'est-à-dire x ≡ 0 (mod 4). L'affirmation « x² ≡ 0 (mod 8) équivaut à x ≡ 0 (mod 8) » est donc fausse : x = 4 la contredit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation : « Si x ≡ 3 (mod 4) et x ≡ 4 (mod 5), alors x ≡ 19 (mod 20). » Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : 19 vérifie les deux, et cet exemple suffit bien"
+        },
+        {
+          "id": "b",
+          "text": "Faux : on additionne, d'où x ≡ 7 (mod 20)"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : 4 et 5, premiers entre eux, divisent x − 19"
+        },
+        {
+          "id": "d",
+          "text": "Faux : 39 vérifie les deux mais diffère de 19"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "19 ≡ 3 (mod 4) et 19 ≡ 4 (mod 5). Donc x − 19 est divisible par 4 et par 5 ; comme 4 ∧ 5 = 1, il est divisible par 20. Un exemple ne prouve pas une implication, et 39 ≡ 19 (mod 20) ne la contredit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation : « Si p est un nombre premier distinct de 2, alors p² ≡ 1 (mod 4). » Quelle réponse est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : p = 2k + 1, donc p² = 4k(k + 1) + 1"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : p ∧ 4 = 1 donne p ≡ 1 (mod 4), puis p²"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : Fermat au module 4 donne p² ≡ 1 (mod 4)"
+        },
+        {
+          "id": "d",
+          "text": "Faux : p = 3 donne p² = 9 ≡ 3 (mod 4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un nombre premier distinct de 2 est impair : p = 2k + 1, donc p² = 4k² + 4k + 1 = 4k(k + 1) + 1 ≡ 1 (mod 4). Les autres justifications sont fausses : p = 3 est premier avec 4 sans être congru à 1, Fermat demande un module premier, et 9 ≡ 1 (mod 4).",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 1 ⭐⭐ : affirmations à juger sur un arbre pondéré, probabilité totale et réunion",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre ci-dessous, où seules trois probabilités sont écrites : 0,4 vers A, 0,3 de A vers A ∩ B et 0,6 de Ā vers Ā ∩ B̄.\n<svg viewBox=\"0 0 340 250\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M45 125 L150 65\"/><path d=\"M45 125 L150 185\"/><path d=\"M150 65 L250 35\"/><path d=\"M150 65 L250 95\"/><path d=\"M150 185 L250 155\"/><path d=\"M150 185 L250 215\"/></g><g fill=\"#0f172a\"><circle cx=\"45\" cy=\"125\" r=\"4\"/><circle cx=\"150\" cy=\"65\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"250\" cy=\"35\" r=\"4\"/><circle cx=\"250\" cy=\"95\" r=\"4\"/><circle cx=\"250\" cy=\"155\" r=\"4\"/><circle cx=\"250\" cy=\"215\" r=\"4\"/></g><g paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"97\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,4</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,3</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,6</text><text x=\"150\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā</text><text x=\"261\" y=\"40\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B</text><text x=\"261\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B̄</text><text x=\"261\" y=\"160\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B</text><text x=\"261\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B̄</text></g></svg>\nAffirmation : « p(Ā) = 0,6 ». Quel jugement est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : A et Ā sont contraires, donc p(Ā) = 1 − 0,4"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : p(Ā) est la valeur 0,6 × 0,4 lue sur l'arbre"
+        },
+        {
+          "id": "c",
+          "text": "Vraie : 0,6 est écrit sur la branche de Ā vers Ā ∩ B̄"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : p(Ā) = 0,4, comme sur la première branche"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux événements contraires ont des probabilités de somme 1 : p(Ā) = 1 − p(A) = 1 − 0,4 = 0,6, l'affirmation est vraie ✓. Attention : le 0,6 écrit plus loin sur l'arbre est une probabilité conditionnelle, p(B̄/Ā), et ne justifie pas la valeur de p(Ā).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre ci-dessous, où seules trois probabilités sont écrites : 0,4 vers A, 0,3 de A vers A ∩ B et 0,6 de Ā vers Ā ∩ B̄.\n<svg viewBox=\"0 0 340 250\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M45 125 L150 65\"/><path d=\"M45 125 L150 185\"/><path d=\"M150 65 L250 35\"/><path d=\"M150 65 L250 95\"/><path d=\"M150 185 L250 155\"/><path d=\"M150 185 L250 215\"/></g><g fill=\"#0f172a\"><circle cx=\"45\" cy=\"125\" r=\"4\"/><circle cx=\"150\" cy=\"65\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"250\" cy=\"35\" r=\"4\"/><circle cx=\"250\" cy=\"95\" r=\"4\"/><circle cx=\"250\" cy=\"155\" r=\"4\"/><circle cx=\"250\" cy=\"215\" r=\"4\"/></g><g paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"97\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,4</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,3</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,6</text><text x=\"150\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā</text><text x=\"261\" y=\"40\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B</text><text x=\"261\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B̄</text><text x=\"261\" y=\"160\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B</text><text x=\"261\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B̄</text></g></svg>\nAffirmation : « la probabilité de B̄ sachant A est égale à 0,7 ». Quel jugement est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fausse : elle vaut 0,4 × 0,7, produit le long du chemin"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : les deux branches issues de A ont pour somme 1"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : elle vaut 0,6, la valeur écrite pour B̄ sur l'arbre"
+        },
+        {
+          "id": "d",
+          "text": "Vraie : p(B̄) = 1 − 0,3, et cette valeur ne dépend pas de A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p(B/A) + p(B̄/A) = 1, donc p(B̄/A) = 1 − 0,3 = 0,7 : vrai ✓. Piège classique : le produit 0,4 × 0,7 est p(A ∩ B̄) ; 0,6 est p(B̄/Ā), pas p(B̄/A) ; et 1 − 0,3 ne donne pas p(B̄) tout court.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre ci-dessous, où seules trois probabilités sont écrites : 0,4 vers A, 0,3 de A vers A ∩ B et 0,6 de Ā vers Ā ∩ B̄.\n<svg viewBox=\"0 0 340 250\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M45 125 L150 65\"/><path d=\"M45 125 L150 185\"/><path d=\"M150 65 L250 35\"/><path d=\"M150 65 L250 95\"/><path d=\"M150 185 L250 155\"/><path d=\"M150 185 L250 215\"/></g><g fill=\"#0f172a\"><circle cx=\"45\" cy=\"125\" r=\"4\"/><circle cx=\"150\" cy=\"65\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"250\" cy=\"35\" r=\"4\"/><circle cx=\"250\" cy=\"95\" r=\"4\"/><circle cx=\"250\" cy=\"155\" r=\"4\"/><circle cx=\"250\" cy=\"215\" r=\"4\"/></g><g paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"97\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,4</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,3</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,6</text><text x=\"150\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā</text><text x=\"261\" y=\"40\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B</text><text x=\"261\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B̄</text><text x=\"261\" y=\"160\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B</text><text x=\"261\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B̄</text></g></svg>\nQuelle est la probabilité de l'événement Ā ∩ B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,36"
+        },
+        {
+          "id": "b",
+          "text": "0,4"
+        },
+        {
+          "id": "c",
+          "text": "0,24"
+        },
+        {
+          "id": "d",
+          "text": "0,18"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(Ā) = 0,6 et p(B/Ā) = 1 − 0,6 = 0,4, donc p(Ā ∩ B) = 0,6 × 0,4 = 0,24 ✓. Piège classique : multiplier par 0,6 au lieu de son complémentaire (0,36), oublier le facteur p(Ā) (0,4), ou reprendre sous Ā la branche 0,3 qui part de A (0,18).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre ci-dessous, où seules trois probabilités sont écrites : 0,4 vers A, 0,3 de A vers A ∩ B et 0,6 de Ā vers Ā ∩ B̄.\n<svg viewBox=\"0 0 340 250\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M45 125 L150 65\"/><path d=\"M45 125 L150 185\"/><path d=\"M150 65 L250 35\"/><path d=\"M150 65 L250 95\"/><path d=\"M150 185 L250 155\"/><path d=\"M150 185 L250 215\"/></g><g fill=\"#0f172a\"><circle cx=\"45\" cy=\"125\" r=\"4\"/><circle cx=\"150\" cy=\"65\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"250\" cy=\"35\" r=\"4\"/><circle cx=\"250\" cy=\"95\" r=\"4\"/><circle cx=\"250\" cy=\"155\" r=\"4\"/><circle cx=\"250\" cy=\"215\" r=\"4\"/></g><g paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"97\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,4</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,3</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,6</text><text x=\"150\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā</text><text x=\"261\" y=\"40\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B</text><text x=\"261\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B̄</text><text x=\"261\" y=\"160\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B</text><text x=\"261\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B̄</text></g></svg>\nAffirmation : « p(B) = 0,7 ». Quel jugement est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : p(B) = 0,3 + 0,4 = 0,7"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : p(B) = 0,4 × 0,3 + 0,6 × 0,6 = 0,48"
+        },
+        {
+          "id": "c",
+          "text": "Vraie : p(B) = 1 − p(B̄/A) + p(B/Ā) = 0,7"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : p(B) = 0,4 × 0,3 + 0,6 × 0,4 = 0,36"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A et Ā forment une partition : p(B) = p(A) p(B/A) + p(Ā) p(B/Ā) = 0,12 + 0,24 = 0,36. L'affirmation est fausse ✓. Piège classique : additionner les probabilités conditionnelles sans les pondérer, ou utiliser 0,6, qui est p(B̄/Ā), à la place de p(B/Ā) = 0,4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre ci-dessous, où seules trois probabilités sont écrites : 0,4 vers A, 0,3 de A vers A ∩ B et 0,6 de Ā vers Ā ∩ B̄.\n<svg viewBox=\"0 0 340 250\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M45 125 L150 65\"/><path d=\"M45 125 L150 185\"/><path d=\"M150 65 L250 35\"/><path d=\"M150 65 L250 95\"/><path d=\"M150 185 L250 155\"/><path d=\"M150 185 L250 215\"/></g><g fill=\"#0f172a\"><circle cx=\"45\" cy=\"125\" r=\"4\"/><circle cx=\"150\" cy=\"65\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"250\" cy=\"35\" r=\"4\"/><circle cx=\"250\" cy=\"95\" r=\"4\"/><circle cx=\"250\" cy=\"155\" r=\"4\"/><circle cx=\"250\" cy=\"215\" r=\"4\"/></g><g paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"97\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,4</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,3</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">0,6</text><text x=\"150\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā</text><text x=\"261\" y=\"40\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B</text><text x=\"261\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">A ∩ B̄</text><text x=\"261\" y=\"160\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B</text><text x=\"261\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Ā ∩ B̄</text></g></svg>\nAffirmation : « p(A ∪ B) = 0,64 ». Quel jugement est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fausse : p(A ∪ B) = p(A) + p(B) = 0,4 + 0,36 = 0,76"
+        },
+        {
+          "id": "b",
+          "text": "Fausse : p(A ∪ B) = 1 − p(Ā ∩ B) = 1 − 0,24 = 0,76"
+        },
+        {
+          "id": "c",
+          "text": "Vraie : p(A ∪ B) = p(A) + p(Ā ∩ B) = 0,4 + 0,24"
+        },
+        {
+          "id": "d",
+          "text": "Vraie : p(A ∪ B) = 1 − p(B) = 1 − 0,36 = 0,64"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A ∪ B est la réunion disjointe de A et de Ā ∩ B, donc p(A ∪ B) = 0,4 + 0,24 = 0,64 : vrai ✓. Contrôle : 0,4 + 0,36 − 0,12 = 0,64. Piège classique : oublier de retrancher p(A ∩ B) (0,76), prendre le complémentaire du mauvais événement (le contraire de A ∪ B est Ā ∩ B̄), ou justifier par 1 − p(B), qui est la probabilité de B̄.",
+      "difficulty": 3
+    }
+  ]
+}

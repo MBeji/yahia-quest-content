@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 4 ⭐⭐⭐ : puissances de 7, binôme et derniers chiffres",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit n un entier naturel. Selon que n ≡ 0, 1, 2 ou 3 (mod 4), quels sont dans cet ordre les restes de 7ⁿ modulo 100 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ; 7 ; 49 ; 343",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        },
+        {
+          "id": "b",
+          "text": "7 ; 49 ; 43 ; 1"
+        },
+        {
+          "id": "c",
+          "text": "1 ; 7 ; 49 ; 43"
+        },
+        {
+          "id": "d",
+          "text": "1 ; 7 ; 49 ; 63"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "7² = 49, 7³ = 343 ≡ 43 et 7⁴ ≡ 43 × 7 = 301 ≡ 1 (mod 100). La période est 4, d'où les restes 1, 7, 49, 43. Un reste modulo 100 est inférieur à 100, donc 343 ne convient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose a = 7^2009 + 7^2010 + 7^2011. Les restes de 7ⁿ modulo 100 sont 1, 7, 49, 43 selon que n ≡ 0, 1, 2, 3 (mod 4). Quel est le reste de a modulo 100 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "99"
+        },
+        {
+          "id": "b",
+          "text": "57"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2009 ≡ 1, 2010 ≡ 2 et 2011 ≡ 3 (mod 4). Donc a ≡ 7 + 49 + 43 = 99 ≡ −1 (mod 100). Comme a > 0, il existe un entier naturel k tel que a = 100k − 1. 57 = 1 + 7 + 49 oublie de multiplier par le reste de 7^2009.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Quelle écriture la formule du binôme donne-t-elle pour a^100 ? (j varie de 0 à 100)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Σ C(100, j) (100k)^j"
+        },
+        {
+          "id": "b",
+          "text": "Σ C(100, j) × 100^j × k × (−1)^(100−j)"
+        },
+        {
+          "id": "c",
+          "text": "(100k)^100 + (−1)^100"
+        },
+        {
+          "id": "d",
+          "text": "Σ C(100, j) (100k)^j (−1)^(100−j)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a^100 = (100k + (−1))^100 = Σ C(100, j) (100k)^j (−1)^(100−j). La somme des deux puissances oublie tous les termes croisés ; on ne peut pas non plus perdre le signe de −1 ni l'exposant de k.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Dans le développement de a^100 par la formule du binôme, pourquoi le terme en (100k)¹ est-il divisible par 10⁴ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "il vaut −100k, et 100 divise 10⁴"
+        },
+        {
+          "id": "b",
+          "text": "il vaut −100 × 100k = −10⁴k"
+        },
+        {
+          "id": "c",
+          "text": "il vaut −100k, et k vaut ici 100"
+        },
+        {
+          "id": "d",
+          "text": "il vaut 100k, annulé par le signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le terme est C(100, 1) × 100k × (−1)^99 = 100 × 100k × (−1) = −10⁴k. Le coefficient C(100, 1) = 100 apporte le second facteur 100.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. On sait que a^100 ≡ 1 (mod 100²). Quels sont les quatre derniers chiffres de a^100 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0001"
+        },
+        {
+          "id": "b",
+          "text": "9999"
+        },
+        {
+          "id": "c",
+          "text": "0100"
+        },
+        {
+          "id": "d",
+          "text": "4901"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "100² = 10⁴ : a^100 ≡ 1 (mod 10⁴) signifie que le nombre formé par ses quatre derniers chiffres est 1, écrit 0001. 9999 correspondrait à a^100 ≡ −1, ce que l'exposant pair interdit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Dans le développement de a^100, pourquoi les termes en (100k)^j, avec j ≥ 2, sont-ils nuls modulo 10⁴ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C(100, j) est toujours divisible par 10⁴"
+        },
+        {
+          "id": "b",
+          "text": "(−1)^(100−j) les compense deux à deux"
+        },
+        {
+          "id": "c",
+          "text": "(100k)^j contient le facteur 100²"
+        },
+        {
+          "id": "d",
+          "text": "k est forcément un multiple de 100"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour j ≥ 2, (100k)^j = 100² × 100^(j−2) × k^j, et 100² = 10⁴. Il ne reste donc que les termes j = 0 et j = 1. Les coefficients ne sont pas tous divisibles par 10⁴ : C(100, 100) = 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 2 ⭐⭐⭐ : ellipse, parabole, symétrie et aire par intégrales",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). Soit (E) l'ellipse d'équation x²/4 + y² = 1. Quels sont ses foyers et son excentricité e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Foyers (±√5 ; 0) et e = √5/2"
+        },
+        {
+          "id": "b",
+          "text": "Foyers (0 ; ±√3) et e = √3/2"
+        },
+        {
+          "id": "c",
+          "text": "Foyers (±√3 ; 0) et e = √3/2"
+        },
+        {
+          "id": "d",
+          "text": "Foyers (±√3 ; 0) et e = √3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a = 2 et b = 1, donc c = √(4 − 1) = √3. Les foyers sont sur le grand axe, ici (Ox) : (±√3 ; 0), et e = c/a = √3/2. Une ellipse a toujours e < 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). Soit (P) la parabole d'équation y² = 2x + 4. Quels sont son foyer F et sa directrice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(−3/2 ; 0) et x = −5/2"
+        },
+        {
+          "id": "b",
+          "text": "F(1/2 ; 0) et x = −1/2"
+        },
+        {
+          "id": "c",
+          "text": "F(−1 ; 0) et x = −3"
+        },
+        {
+          "id": "d",
+          "text": "F(−5/2 ; 0) et x = −3/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "y² = 2(x + 2) : en posant X = x + 2, on a y² = 2X, avec p = 1 et le sommet (−2 ; 0). Le foyer est en X = 1/2, soit x = −3/2, et la directrice en X = −1/2, soit x = −5/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). Soit (P) la parabole d'équation y² = 2x + 4 et (Γ) la courbe d'équation y² = −2|x| + 4. Comment obtient-on (Γ) à partir de (P) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La partie de (P) où x ≥ 0, complétée par sa symétrique par rapport à (Oy)"
+        },
+        {
+          "id": "b",
+          "text": "La parabole (P) tout entière, réunie à sa symétrique par rapport à (Oy)"
+        },
+        {
+          "id": "c",
+          "text": "La partie de (P) où x ≤ 0, complétée par sa symétrique par rapport à (Ox)"
+        },
+        {
+          "id": "d",
+          "text": "La partie de (P) où x ≤ 0, complétée par sa symétrique par rapport à (Oy)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation de (Γ) ne change pas quand on remplace x par −x : (Oy) est un axe de symétrie. Pour x ≤ 0, |x| = −x et l'équation devient y² = 2x + 4, celle de (P).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour t dans [0 ; 2], le point M(t ; √(4 − t²)) appartient au cercle de centre O et de rayon 2. Que vaut I₁ = ∫₀² √(4 − t²) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π, aire de la moitié de ce disque"
+        },
+        {
+          "id": "b",
+          "text": "π, aire du quart de ce disque"
+        },
+        {
+          "id": "c",
+          "text": "4π, aire de ce disque tout entier"
+        },
+        {
+          "id": "d",
+          "text": "4, aire du carré de côté 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [0 ; 2], la courbe y = √(4 − t²) est le quart du cercle situé dans le premier quadrant. L'intégrale est l'aire du quart de disque : (π × 2²)/4 = π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut I₂ = ∫₀² √(4 − 2t) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16/3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8/3"
+        },
+        {
+          "id": "d",
+          "text": "4/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de √(4 − 2t) est −(1/3)(4 − 2t)^(3/2). Alors I₂ = 0 − (−(1/3) × 4^(3/2)) = 8/3. Oublier le facteur 1/2 issu de la dérivée de 4 − 2t donne 16/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). Soit (E) l'ellipse d'équation x²/4 + y² = 1 et (Γ) la courbe d'équation y² = −2|x| + 4. On pose I₁ = ∫₀² √(4 − t²) dt et I₂ = ∫₀² √(4 − 2t) dt. Comment l'aire 𝒜 de la surface comprise entre (Γ) et (E) s'exprime-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜 = 4I₂ − 2I₁"
+        },
+        {
+          "id": "b",
+          "text": "𝒜 = 2I₂ − I₁"
+        },
+        {
+          "id": "c",
+          "text": "𝒜 = 4I₂ − 4I₁"
+        },
+        {
+          "id": "d",
+          "text": "𝒜 = 2I₂ − 2I₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux courbes admettent (Ox) et (Oy) pour axes de symétrie : 𝒜 est quatre fois l'aire du premier quadrant. Là, (Γ) est y = √(4 − 2x), au-dessus de (E), y = (1/2)√(4 − x²). D'où 𝒜 = 4(I₂ − I₁/2) = 4I₂ − 2I₁.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). Soit (E) l'ellipse d'équation x²/4 + y² = 1 et (Γ) la courbe d'équation y² = −2|x| + 4. Que vaut l'aire 𝒜 de la surface comprise entre (Γ) et (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16/3 − π"
+        },
+        {
+          "id": "b",
+          "text": "32/3 − 2π"
+        },
+        {
+          "id": "c",
+          "text": "32/3 − π"
+        },
+        {
+          "id": "d",
+          "text": "64/3 − 2π"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par symétrie, 𝒜 = 4 ∫₀² (√(4 − 2x) − (1/2)√(4 − x²)) dx. La première intégrale vaut 8/3 et ∫₀² √(4 − x²) dx = π (quart de disque de rayon 2). Donc 𝒜 = 4(8/3 − π/2) = 32/3 − 2π, soit l'aire intérieure à (Γ) moins 2π, l'aire de l'ellipse.",
+      "difficulty": 3
+    }
+  ]
+}

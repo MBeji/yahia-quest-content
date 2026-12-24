@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 3 ⭐⭐⭐ : congruences modulo 10 et 100, deux derniers chiffres",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit a un entier tel que a ≡ 1 (mod 10) et s = a⁹ + a⁸ + … + a + 1. Quel est le reste de s modulo 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque puissance de a est congrue à 1 modulo 10, et la somme compte dix termes, de a⁰ à a⁹. Donc s ≡ 10 ≡ 0 (mod 10). Répondre 9 oublie le terme 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a ≡ 1 (mod 10) et s = a⁹ + a⁸ + … + a + 1, avec s ≡ 0 (mod 10). On a a¹⁰ − 1 = (a − 1)s. Pourquoi a¹⁰ ≡ 1 (mod 100) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 divise a − 1 ou s, donc 100 divise (a − 1)s"
+        },
+        {
+          "id": "b",
+          "text": "a ≡ 1 (mod 10) s'élève au carré, module compris"
+        },
+        {
+          "id": "c",
+          "text": "s compte 10 termes, donc 100 divise s"
+        },
+        {
+          "id": "d",
+          "text": "10 divise a − 1 et s, donc 100 divise (a − 1)s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a − 1 = 10u et s = 10v, donc a¹⁰ − 1 = 100uv. Il faut les deux facteurs divisibles par 10. Élever une congruence à une puissance ne change pas le module.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit b un entier. Quels sont tous les restes possibles de b⁴ dans la division euclidienne par 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, 1, 5 et 6"
+        },
+        {
+          "id": "b",
+          "text": "0, 1, 4, 5, 6 et 9"
+        },
+        {
+          "id": "c",
+          "text": "0 et 1 seulement"
+        },
+        {
+          "id": "d",
+          "text": "1 et 6 seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On balaie les restes de b de 0 à 9 : les puissances quatrièmes donnent 0, 1, 6, 1, 6, 5, 6, 1, 6, 1. Les restes possibles sont 0, 1, 5 et 6. La liste 0, 1, 4, 5, 6, 9 est celle des carrés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un entier b est dit premier avec 10 s'il n'a avec 10 aucun diviseur commun autre que 1 et −1. Pour quels restes de b modulo 10 a-t-on b⁴ ≡ 1 (mod 10) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 et 9 seulement"
+        },
+        {
+          "id": "b",
+          "text": "1, 3, 5, 7 et 9"
+        },
+        {
+          "id": "c",
+          "text": "1, 3, 7 et 9"
+        },
+        {
+          "id": "d",
+          "text": "1 et 7 seulement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le tableau des puissances quatrièmes donne le reste 1 pour b ≡ 1, 3, 7 ou 9 (mod 10). Ce sont exactement les entiers premiers avec 10 : ni pairs, ni multiples de 5. Pour b ≡ 5, b⁴ ≡ 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un entier b est dit premier avec 10 s'il n'a avec 10 aucun diviseur commun autre que 1 et −1. Soit b premier avec 10, de sorte que b⁴ ≡ 1 (mod 10). Sachant que a ≡ 1 (mod 10) entraîne a¹⁰ ≡ 1 (mod 100), comment obtient-on b⁴⁰ ≡ 1 (mod 100) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "on applique la propriété à a = b"
+        },
+        {
+          "id": "b",
+          "text": "on applique la propriété à a = b⁴"
+        },
+        {
+          "id": "c",
+          "text": "on élève b⁴ ≡ 1 (mod 10) à la puissance 10"
+        },
+        {
+          "id": "d",
+          "text": "on applique Fermat avec p = 100"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On prend a = b⁴, qui vérifie a ≡ 1 (mod 10) : alors a¹⁰ = b⁴⁰ ≡ 1 (mod 100). L'entier b lui-même n'est pas forcément congru à 1 ; élever la congruence à la puissance 10 laisse le module 10 ; 100 n'est pas premier.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'entier 67 est premier avec 10, et b⁴⁰ ≡ 1 (mod 100) pour tout entier b premier avec 10. Quels sont les deux derniers chiffres de 67⁴² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "49"
+        },
+        {
+          "id": "b",
+          "text": "01"
+        },
+        {
+          "id": "c",
+          "text": "34",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "d",
+          "text": "89"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "67⁴² = 67⁴⁰ × 67² ≡ 1 × 4489 ≡ 89 (mod 100). Les erreurs : 49 remplace 67 par 7, 01 oublie le facteur 67², et 34 calcule 67 × 2 au lieu de 67².",
+      "difficulty": 3
+    }
+  ]
+}

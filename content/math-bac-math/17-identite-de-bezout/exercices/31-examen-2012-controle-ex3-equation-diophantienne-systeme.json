@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 3 ⭐⭐ : équation de Bézout et système de deux congruences",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 31,
+  "questions": [
+    {
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 7x + 18y = 9. Lequel de ces couples est une solution particulière de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−9 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; −9)"
+        },
+        {
+          "id": "c",
+          "text": "(9 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(9 ; −3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "7 × 9 + 18 × (−3) = 63 − 54 = 9 ✓. Les autres couples donnent −9, −141 et 117.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 7x + 18y = 9. Sachant que (9 ; −3) en est une solution, quel est l'ensemble des solutions de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(9 + 18k ; −3 − 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(9 + 7k ; −3 − 18k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(9 + 18k ; −3 + 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(9 + 7k ; −3 + 18k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "7(x − 9) = −18(y + 3). Comme 7 ∧ 18 = 1, Gauss donne 18 | x − 9, soit x = 9 + 18k, puis y + 3 = −7k. Vérification : 7(9 + 18k) + 18(−3 − 7k) = 9 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). On écrit n = 6 + 7a = 15 + 18b avec a et b entiers. Quel couple est alors solution de l'équation 7x + 18y = 9 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a ; b)"
+        },
+        {
+          "id": "b",
+          "text": "(b ; a)"
+        },
+        {
+          "id": "c",
+          "text": "(a ; −b)"
+        },
+        {
+          "id": "d",
+          "text": "(−a ; b)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "6 + 7a = 15 + 18b donne 7a − 18b = 9, soit 7a + 18 × (−b) = 9 : le couple (a ; −b) est solution. Attention au signe de b quand les deux écritures de n sont rassemblées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). En écrivant n = 6 + 7a, on trouve que a = 9 + 18k avec k ∈ ℤ. Quel est l'ensemble des solutions du système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 69 (mod 25)"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 69 (mod 126)"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 21 (mod 126)"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 9 (mod 126)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = 6 + 7(9 + 18k) = 69 + 126k, donc n ≡ 69 (mod 126). Contrôle : 69 = 7 × 9 + 6 et 69 = 18 × 3 + 15 ✓. Le module est le produit 7 × 18 = 126, et non la somme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les solutions du système n ≡ 6 (mod 7), n ≡ 15 (mod 18) sont les n ≡ 69 (mod 126). Quel est le plus petit entier naturel à trois chiffres qui le vérifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "195"
+        },
+        {
+          "id": "b",
+          "text": "321"
+        },
+        {
+          "id": "c",
+          "text": "141"
+        },
+        {
+          "id": "d",
+          "text": "132"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les solutions sont 69 + 126k. Pour k = 0 on a 69, à deux chiffres ; pour k = 1 on a 195. 321 est la solution suivante. Ni 141 ni 132 ne vérifient les deux congruences.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). Lequel de ces entiers vérifie les deux conditions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "57"
+        },
+        {
+          "id": "b",
+          "text": "−69"
+        },
+        {
+          "id": "c",
+          "text": "183"
+        },
+        {
+          "id": "d",
+          "text": "−57"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les solutions sont les n ≡ 69 (mod 126), et 69 − 126 = −57. Contrôle : −57 = 7 × (−9) + 6 et −57 = 18 × (−4) + 15 ✓. 57, −69 et 183 ne laissent pas le reste 6 modulo 7.",
+      "difficulty": 2
+    }
+  ]
+}
