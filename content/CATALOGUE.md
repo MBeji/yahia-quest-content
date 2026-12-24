@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**124 subjects · 1323 chapters · 7606 exercises · 6 themes · 0 stub(s)**
+**124 subjects · 1322 chapters · 7599 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -106,13 +106,13 @@
 | `sciences-vie-terre-7eme` | علوم الحياة والأرض | 7eme-base | ar | 7 | 42 | 7 |
 | `math-8eme` | الرياضيات | 8eme-base | ar | 12 | 72 | 12 |
 | `french-8eme` | Français | 8eme-base | fr | 10 | 60 | 10 |
-| `arabic-8eme` | العربية | 8eme-base | ar | 23 | 146 | 23 |
+| `arabic-8eme` | العربية | 8eme-base | ar | 22 | 137 | 22 |
 | `sciences-physiques-8eme` | العلوم الفيزيائية | 8eme-base | ar | 6 | 36 | 6 |
 | `english-8eme` | English | 8eme-base | en | 5 | 30 | 5 |
 | `sciences-vie-terre-8eme` | علوم الحياة والأرض | 8eme-base | ar | 8 | 48 | 8 |
 | `math` | الرياضيات | 9eme-base | ar | 20 | 371 | 20 |
 | `french` | Français | 9eme-base | fr | 15 | 105 | 15 |
-| `arabic` | العربية | 9eme-base | ar | 19 | 145 | 19 |
+| `arabic` | العربية | 9eme-base | ar | 19 | 147 | 19 |
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |

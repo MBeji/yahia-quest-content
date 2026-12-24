@@ -5022,6 +5022,8 @@ commun `نداءات` et des faux positifs de normalisation). `101908` porte la 
 ص 29**. Tableau complet : §2 sexies. ⚠️ **La 9ᵉ est l'année de concours** — c'est là que la
 notion compte.
 
+✅ **2026-12-24** : chapitre retiré de la 8ᵉ, contenu porté par `arabic/04-al-asalib` (§ 5 bis).
+
 ### B2 — 🟡 `06-3adad` (العدد) : **l'écart est réel mais il n'est pas total, et le §2 quater se trompait dans le sens strict**
 
 Ce que sert le chapitre : « مطابقة 1 و2 للمعدود، ومخالفة 3 إلى 10، وثبات ألفاظ العقود والمئة
@@ -5039,6 +5041,7 @@ Ce que sert le chapitre : « مطابقة 1 و2 للمعدود، ومخالفة 
 - 🔴 **Le `chapter.json` de `06-3adad` porte la phrase « لا يَرِد اسمُ … »** (description). Elle
   a été écrite au vu de `101808` seul. **Elle est trop forte** au regard de `101806` p.191.
   **Aucun fichier n'a été modifié** (ce lot constate) — mais la phrase est à reprendre.
+- ✅ **2026-12-24** : phrase reprise, أحكام passées en 9ᵉ (`arabic/19-al-adad-wal-madud`), chapitre recentré (§ 5 bis).
 
 ### B3 — 🔴 `07-uslub-ta3ajjub` (أسلوب التعجّب) : **le verdict « absent » est RENVERSÉ**
 
@@ -5118,8 +5121,8 @@ pas général.
 | 02 | `02-tawkid` | 🟡 pré-requis en vigueur ; contenu **daté pré-2006** |
 | 03 | `03-badal` | 🟠 **le plus faible** — 1 mention en vigueur, 0 au canal نصوص ; contenu **daté pré-2006** |
 | 04 | `04-3atf` | 🟡 pré-requis en vigueur ; contenu **daté pré-2006**, + `حتّى` non attesté |
-| 05 | `05-munada` | ⬆️ **notion de 9ᵉ** — 0 sur les trois sources de 8ᵉ |
-| 06 | `06-3adad` | 🟡 **أحكام = 9ᵉ**, **كتابة العدد بالحروف = 8ᵉ** (`101806` p.191) |
+| 05 | `05-munada` | ⬆️ **notion de 9ᵉ** — 0 sur les trois sources de 8ᵉ ; retiré le 2026-12-24 |
+| 06 | `06-3adad` | 🟡 **أحكام = 9ᵉ**, **كتابة العدد بالحروف = 8ᵉ** (`101806` p.191) ; أحكام déplacées le 2026-12-24 |
 | 07 | `07-uslub-ta3ajjub` | ✅ **au programme de 8ᵉ** (`101806` p.85 · 259) — verdict « absent » **renversé** ; `أفعِلْ به` non attesté |
 | 08 | `08-jumla-murakkaba` | ✅ 8ᵉ (`101808` leçons إعراب 1–2) |
 | 09–12 | `09` · `10` · `11` · `12` | ✅ 8ᵉ (`101808` صرف 7 · 5+9 · 8 · 11+4) — `10` est **confirmé par `101806` p.131** (اسم الآلة على وزن «فاعول» : حاسوب · ناقوس · ماعون), que le chapitre sert déjà sans avoir lu la source |
@@ -5139,7 +5142,7 @@ entières et elles sont à Mohamed :
    5ᵉ, 6ᵉ et 7ᵉ — **le trancher niveau par niveau coûterait quatre fois.**
 2. **Que faire de `05-munada` et de la moitié « أحكام » de `06-3adad`**, qui servent du 9ᵉ un an
    trop tôt — sachant qu'un chapitre retiré **orpheline les étoiles et les sceaux acquis**
-   (`docs/etoiles-et-sceaux.md` du moteur).
+   (`docs/etoiles-et-sceaux.md` du moteur). ✅ **Tranché et fait le 2026-12-24** (§ 5 bis).
 3. **Corriger ou non les deux `description`** de `06-3adad` et `07-uslub-ta3ajjub`, qui affirment
    une absence au programme que `101806` dément. ✅ **Fait le 2026-12-23** (§ 5 bis).
 
@@ -5150,18 +5153,27 @@ corrigées (`14` 02-boss Q2 et 05-entrainement Q5, `18` 04-defi Q3), ainsi que l
 Ce qui suit listait les écarts de couverture ou de chapitrage. **Arbitrage de Mohamed du 2026-12-24** : « Ajoute les notions
 manquantes, puis déplace le contenu hors programme. »
 
+**Lot 2, traité le 2026-12-24** : `05-munada` est retiré de la 8ᵉ (22 chapitres, le numéro 05 reste vide) et le contenu hors
+programme qui a une place ailleurs y est déplacé. Le détail suit, ligne par ligne, sous « Chapitrage ».
+
 **Lot 1, traité le 2026-12-24** : chaque notion manquante des deux tableaux est enseignée dans le cours de son chapitre, puis
 testée dans une mission neuve (`07-…` pour 01-04 et 08-12, `06-…` pour 13-20, 22 et 23). La colonne « État » dit le reste.
 
 **Chapitrage**
 
 - `05-munada` et la partie « أحكام العدد » de `06-3adad` relèvent de la 9ᵉ (B1, B2) ; seule la date en
-  lettres (`101806` p. 191) est de 8ᵉ.
+  lettres (`101806` p. 191) est de 8ᵉ. ✅ **Déplacé le 2026-12-24** : المنادى dans `arabic/04-al-asalib` (mission 08), أحكام
+  العدد dans `arabic/19-al-adad-wal-madud` (mission 07). `06-3adad` est recentré sur la كتابة بالحروف (quiz et 3 missions).
 - `12-jam3-taksir-wa-masadir` : 19 questions sur 41 portent sur القلّة / الكثرة / منتهى الجموع et المصدر
   الصناعيّ, que le chapitre dit lui-même hors du manuel. `11-siyagh-mubalagha` : 5 questions sur عمل صيغة
   المبالغة. `09-ism-tafdil` : 5 questions sur les verbes exclus (جامد، ناقص، مجهول…).
+  ✅ **Traité le 2026-12-24** : المصدر الصناعيّ quitte le chapitre 12 ; `arabic/14-an-nisba-wal-masdar-as-sinai` testait déjà
+  tout ce qui en était repris. « قابل للمفاضلة » (09) passe dans `arabic-2eme-sec-lettres/13-waraqat-lughawiya-2`.
+  **Reste en 8ᵉ** : منتهى الجموع, que le guide `501802` définit (p. 150) ; القلّة / الكثرة, عمل صيغة المبالغة et les autres
+  verbes exclus, qu'aucune fiche ne place à un autre niveau (aucun n'est supprimé, décision de Mohamed : déplacer).
 - Les نصوص et المحفوظات de `101806` n'ont aucun chapitre.
-- `05-munada` dit le منادى « مبنيّ على الضمّ » ; `101908` (9ᵉ) dit « حكم المنادى الرفع ». À harmoniser.
+- `05-munada` dit le منادى « مبنيّ على الضمّ » ; `101908` (9ᵉ) dit « حكم المنادى الرفع ». À harmoniser. ✅ **2026-12-24** : le contenu
+  déplacé en 9ᵉ suit la formulation de `101908`.
 
 **Notions du guide `501802` non servies**
 
