@@ -85,3 +85,16 @@ Correction : redonner l'extrait de catalogue de Q1, et laisser l'élève y lire 
 | 06 | d ; a ; 953 ; 163 ; a b d ; l1-r3 l2-r5 l3-r2 l4-r6 l5-r1 l6-r4 |
 | 07 | c ; 3,5 ; d ; a ; 6 |
 | 08 | b ; 4 ; 4,2 ; 1106 ; 206 ; 81,4 |
+
+## Contre-contrôle (2026-12-24, après corrections)
+
+**Verdict : les 5 MAJOR sont levés, rien ne bloque la publication.** 16 questions re-résolues (01 Q1 et Q4, 03 Q4, 04 Q3, missions 06 et 08 entières) : 0 clé fausse, une seule réponse juste à chaque fois. Limite : les énoncés ont été lus sans la clé et les valeurs recalculées par script, mais les remplacements viennent de mon propre rapport et j'avais déjà vu les clés de 06 et 08.
+
+- **M1 levé** : plus de règle « premier calibre ». Le cours lit le calibre aM associé au relais (6 A pour 2,5-4 A), comme le tableau de 2018. 03 Q4 : triangle, In = 12 A, zone 9 à 13 A.
+- **M2 levé** : fil coupé, sectionneur à vide, contact soudé, perturbation du réseau, « petit moteur », réglage à In et la source « Règles standard » ont disparu.
+- **M3 levé** : 04 Q3 porte sur le courant d'enroulement (34,64 / 20 = 1,73) et ne double plus 02 Q4.
+- **M4 levé** : 01 Q4 porte sur le voyant H2, enseigné dans le cours (contact 23-24, p.188).
+- **M5 levé** : 06 Q3-Q4 et 08 Q3 à Q6 redonnent le catalogue ; aucun énoncé ne désigne plus le moteur de Q1. Résultats : 953 W ; 163 W ; 4,2 % ; 1106 W ; 206 W ; 81,4 %.
+- **Catalogues** : les 4 lignes ABB et les 3 lignes LSES, comparées par script à la transcription dans chaque énoncé, sont conformes.
+- **MINOR** (tous relus) : 01 Q5, 05 Q6, 07 Q3 corrigés ; les trois figures ont été revues en image, sans chevauchement.
+- **Outils** : `content:check` et `content:figures:check` verts.
