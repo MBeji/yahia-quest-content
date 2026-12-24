@@ -33,7 +33,7 @@ On croit que le résultat s'arrête aux 4 bits de S et que 10 + 7 « donne 1 ».
 :::
 
 ::: propriete Équation de l'addition
-A + B + C0 = 16 × C4 + S, où A, B et S sont les valeurs des mots. La famille C-MOS offre la même fonction avec le **4008** (règle usuelle), alimenté de 3 V à 18 V environ.
+A + B + C0 = 16 × C4 + S, où A, B et S sont les valeurs des mots.
 :::
 
 ::: verifie
@@ -204,7 +204,7 @@ Broches : A0 à A3 en 10, 12, 13, 15 ; B0 à B3 en 9, 11, 14, 1 ; entrées de ca
 :::
 
 ::: piege Croire les entrées de cascade prioritaires
-Une entrée A>B à 1 ne force pas la sortie QA>B. Les entrées de cascade ne départagent que deux mots **égaux**. Un C-MOS équivalent existe (le **4585**, règle usuelle), à câbler d'après sa propre fiche.
+Une entrée A>B à 1 ne force pas la sortie QA>B. Les entrées de cascade ne départagent que deux mots **égaux**. Un autre comparateur de 4 bits, le **4585**, figure au dossier du bac 2014 : il se câble d'après sa propre fiche.
 :::
 
 ::: verifie
