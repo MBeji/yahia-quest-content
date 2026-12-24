@@ -1,0 +1,151 @@
+{
+  "title": "⭐ Exercice : Totale, limitée, et les outils de l'estérification",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une réaction est limitée. Quelles affirmations la concernant sont exactes ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son taux d'avancement final est inférieur à 1."
+        },
+        {
+          "id": "b",
+          "text": "Son avancement final est inférieur à l'avancement maximal."
+        },
+        {
+          "id": "c",
+          "text": "Son avancement final est égal à l'avancement maximal."
+        },
+        {
+          "id": "d",
+          "text": "Il reste du réactif limitant dans l'état final."
+        },
+        {
+          "id": "e",
+          "text": "Le réactif limitant a entièrement disparu à la fin."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Une réaction limitée a x_f < x_max, donc τ_f = x_f/x_max < 1, et une partie du réactif limitant n'a pas réagi ✓. L'égalité x_f = x_max et la disparition du réactif limitant décrivent une réaction totale.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut fabriquer l'ester HCO₂CH₂CH₂CH₃ par estérification. Quels réactifs faut-il mélanger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide CH₃CH₂CO₂H et l'alcool CH₃OH"
+        },
+        {
+          "id": "b",
+          "text": "L'acide CH₃CO₂H et l'alcool CH₃CH₂OH"
+        },
+        {
+          "id": "c",
+          "text": "L'acide HCO₂H et l'alcool C₂H₅CH₂OH"
+        },
+        {
+          "id": "d",
+          "text": "L'acide CH₃CH₂CH₂CO₂H et l'eau H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans RCO₂R', le groupe RCO₂ vient de l'acide RCO₂H et R' vient de l'alcool R'OH. Ici R est H et R' est CH₂CH₂CH₃ : acide HCO₂H et alcool C₂H₅CH₂OH, c'est-à-dire CH₃CH₂CH₂OH ✓. Les autres couples donnent un autre ester, et l'eau avec un acide n'en forme pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On chauffe un mélange d'acide et d'alcool dans des tubes. À quoi sert le réfrigérant à air qui les surmonte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À accélérer la réaction d'estérification"
+        },
+        {
+          "id": "b",
+          "text": "À ralentir fortement la réaction à la fin"
+        },
+        {
+          "id": "c",
+          "text": "À éliminer l'eau formée pendant la réaction"
+        },
+        {
+          "id": "d",
+          "text": "À condenser les vapeurs qui s'échappent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le réfrigérant à air condense les vapeurs de réactifs et de produits, qui retombent dans le tube : rien n'est perdu ✓. La chaleur et l'acide sulfurique accélèrent la réaction, et c'est l'eau glacée qui la ralentit à la fin. Le réfrigérant ne retire pas l'eau formée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On introduit 5,6 g de fer (M = 56 g·mol⁻¹) pour la réaction 4 Fe + 3 O₂ → 2 Fe₂O₃. Quel volume de dioxygène, en litres, faut-il pour que les deux réactifs soient en proportions stœchiométriques ? Le volume molaire est 24 L·mol⁻¹ (à 0,1 près).",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.05
+      },
+      "explanation": "n(Fe) = 5,6/56 = 0,10 mol. En proportions stœchiométriques, n(O₂)/3 = n(Fe)/4, donc n(O₂) = 3 × 0,10/4 = 0,075 mol, soit V = 0,075 × 24 = 1,8 L ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 0,020 mol de HF et 0,020 mol d'ions oxalate : HF + C₂O₄²⁻ ⇄ F⁻ + HC₂O₄⁻. Le taux d'avancement final vaut τ_f = 0,76. Quelle quantité de HF reste-t-il à l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,8·10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "9,6·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "1,5·10⁻² mol"
+        },
+        {
+          "id": "d",
+          "text": "2,0·10⁻² mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les coefficients valent 1 : x_max = 0,020 mol et x_f = 0,76 × 0,020 = 1,52·10⁻² mol. Il reste n(HF) = 0,020 − 0,0152 = 4,8·10⁻³ mol ✓. La valeur 1,5·10⁻² est x_f, c'est-à-dire la quantité de F⁻ formée. La valeur 9,6·10⁻³ additionne les restes de HF et d'oxalate. La valeur 2,0·10⁻² est la quantité initiale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un expérimentateur prépare un mélange d'acide, d'alcool, d'ester et d'eau dans lequel v_est.moléc = v_hyd.moléc dès le premier instant. Qu'observe-t-on ensuite, sans intervention ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une estérification, les réactifs étant présents"
+        },
+        {
+          "id": "b",
+          "text": "Aucune évolution : le système est en équilibre"
+        },
+        {
+          "id": "c",
+          "text": "Une hydrolyse, l'ester et l'eau étant présents"
+        },
+        {
+          "id": "d",
+          "text": "Un arrêt des deux réactions au niveau moléculaire"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vitesse observée v = |v_est.moléc − v_hyd.moléc| est nulle dès le départ : le système est déjà en équilibre et n'évolue pas à notre échelle ✓. Les deux réactions continuent pourtant au niveau moléculaire. La seule présence des réactifs ou des produits ne fixe pas le sens : il faut comparer les vitesses.",
+      "difficulty": 2
+    }
+  ]
+}
