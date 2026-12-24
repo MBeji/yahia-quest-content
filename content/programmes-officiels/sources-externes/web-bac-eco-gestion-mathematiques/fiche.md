@@ -64,3 +64,5 @@ l'auditeur a comparé les missions entre elles et aux missions des autres sectio
 - **Tranche 10 (2026-12-23)** : chapitre 10, missions 18 à 29, 59 questions. Audit indépendant : 0 clé
   fausse ; 1 bloquant (une seconde option juste), 4 majeurs et 11 mineurs, tous corrigés et revérifiés.
   Les 124 missions prévues sont écrites (626 questions).
+- **Publication (2026-12-24)** : les 124 missions sont en production (`apply-content.yml`, run
+  51561530076 : application, vérification en base et journal au vert).
