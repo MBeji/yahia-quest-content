@@ -49,14 +49,14 @@ Activity 3 asks you to join the two halves of four statements by nutritionists. 
 One box says a diet rich in a vitamin **may** cut a risk; another says a vitamin **is essential for** blood clotting. Do the two sentences claim the same thing?
 
 ::: definition
-A **hedge** is a word that limits how strong a claim is: _may, can, might, help, evidence suggests, studies show a possible link_. Without it, the sentence states a sure fact.
+A **hedge** is a word that limits how strong a claim is: _may, can, might, can help, evidence suggests, studies show a possible link_. Without it, the sentence states a sure fact.
 :::
 
 | Wording                       | What the writer claims                    |
 | ----------------------------- | ----------------------------------------- |
 | _Fish **may** help_           | it is possible                            |
 | _**Evidence suggests** that…_ | there are signs, not a final proof        |
-| _Fish **helps**_              | it does have that effect (not always all) |
+| _Fish **helps**_              | it has that effect: stated as a fact |
 | _Fish **prevents**_           | it stops the illness from happening       |
 
 ::: exemple
@@ -65,6 +65,8 @@ Join a statement: _Maintaining a balance of microorganisms can help … your ove
 1. **Read the grammar at the cut**: _can help_ waits for a base form → _strengthen_.
 2. **Read the sense**: a balance in the body → _overall health_.
 3. **Keep the hedge**: _can help strengthen_ is not _strengthens_.
+
+The other three statements: _a growing list of studies suggest vitamins also help prevent conditions like cancer and heart disease_ · _the fatty acids in fish may **help ward off** depression_ (**ward off** = keep away) · _it is silly to think taking a multivitamin gives **you the license to eat whatever you want**_.
 
 For a label, do the same with clues: a box that names _memory tests in older adults with low levels of B12_ is about **B12**; the food box with _animal products such as meats and dairy_ is its partner. When no word names the vitamin, label the others first and see what is left.
 :::
@@ -89,7 +91,7 @@ may · can help · evidence suggests = limited claims · keep the hedge and name
 
 ## 🧱 The form the slot wants — word formation
 
-Activity 1 of CHECK YOUR LANGUAGE (p. 251) asks you to supply the correct form of the bracketed words in a paragraph saying that a lower **material** standard of living need not mean a lower quality of life: _our material standard of (live)_, _always (want) more_, _does not (inevitable) mean_, _our (basis) needs_, _we are (bind) to feel ill-at-ease_…
+Activity 1 of CHECK YOUR LANGUAGE (p. 251) asks you to supply the correct form of the bracketed words in a paragraph saying that a lower **material** standard of living need not mean a lower quality of life: _our material standard of (live)_, _a culture dominated by always (want) more_, _does not (inevitable) mean_, _our (basis) needs_, _we are (bind) to feel ill-at-ease_…
 The brackets give you the root. What tells you the form?
 
 ::: definition
@@ -99,14 +101,14 @@ The brackets give you the root. What tells you the form?
 | Printed                          | What the slot is                    | Answer           |
 | -------------------------------- | ----------------------------------- | ---------------- |
 | _standard of (live)_             | after _of_, a thing                 | **living**       |
-| _always (want) more_             | an activity that goes on            | **wanting**      |
+| _dominated by always (want) more_ | after the preposition _by_         | **wanting**      |
 | _does not (inevitable) mean_     | it modifies the verb _mean_         | **inevitably**   |
 | _a (height) income_              | before a noun, compared with others | **higher**       |
 | _These things are (relative)_    | after _are_, it describes _things_  | **relative**     |
 | _our (basis) needs_              | before a noun                       | **basic**        |
 | _we are (bind) to feel_          | _be … to_ + verb: it is certain     | **bound**        |
 
-For _income_, _high_ is also possible; _higher_ answers _a lower income_ in the same sentence.
+For _income_, the guide's key prints _high_; this course keeps _higher_, which answers _a lower income_ in the same sentence.
 
 ::: exemple
 _These things are (relative)_:
@@ -149,7 +151,7 @@ The imaging paragraph:
 
 1. **Name the idea**: how doctors came to see inside the body.
 2. **Test each sentence** against it: examination by hand ✓ · X-rays ✓ · ultrasound and scans ✓.
-3. **The intruders**: the two sentences on **antibiotics** — Fleming's accident with mould, and life without antibiotics. They are about medicine, not about imaging.
+3. **The intruders**: the two sentences on **antibiotics** — Fleming's accident with mould, and life without antibiotics. They are about medicine, not about imaging. (The second also says antibiotics could save us from a common cold: that is medically false, since antibiotics do not act on viruses.) Some readers would also question _nobody took notice of the potential benefits_; the book asks for two sentences only, and the antibiotic ones are the clear pair.
 
 For the cars, list what the sentences describe — **pollution, danger, congestion** — then write one sentence that covers the three: _Cars are making city life dirty, dangerous and crowded._
 :::
@@ -194,7 +196,7 @@ And with _expect_: _You don't expect **a rider to cross** the desert with a lett
 > ⚠️ **Common mistake**: _I expect that him to call._ ✗ It tempts you because _I expect that he will call_ is correct. Choose one pattern: _expect him to call_ or _expect that he will call_.
 
 ::: propriete
-The rest of the box follows its neighbours: _the great **achievements** of past centuries_ (what people succeeded in doing), _the **wonders** that amaze us_, _**launched** on the market_, _the store **from** your flat_ (how far it is). _So_ goes with an adjective or adverb; before an adjective **and** a noun, English uses _such_ (_such a fast train that…_).
+The rest of the box follows its neighbours: _the great **achievements** of past centuries_ (what people succeeded in doing), _the **wonders** that amaze us_, _**launched** on the market_, _the store **from** your flat_ (how far it is). _So_ goes with an adjective or adverb; before an adjective **and** a noun, English usually uses _such_ (_such a fast train that…_).
 :::
 
 ::: verifie
@@ -219,7 +221,7 @@ The names are long and one of them has an explanation attached. Where do the cap
 :::
 
 ::: exemple
-Rebuild: _according to the tunis institute of statistics salma trabelsi who is a researcher affirms jobs attract migrants_
+Rebuild: _at the tunis institute of statistics salma trabelsi who is a researcher affirms jobs attract migrants_
 
 1. **Names**: **T**unis **I**nstitute of **S**tatistics, **S**alma **T**rabelsi.
 2. **Introductory phrase** → a comma after _Statistics_.

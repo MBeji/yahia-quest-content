@@ -104,12 +104,13 @@ A careless mistake is one you could correct yourself, if you looked for it on pu
 To **proofread** is to check the finished text for **spelling**, **grammar** and **punctuation**, and to make sure that **every question** has been answered.
 :::
 
-| Hunt        | Look for                                 | Example             |
-| ----------- | ---------------------------------------- | ------------------- |
-| Verbs       | the -s of the third person, the tense    | _she go_ → _goes_   |
-| Spelling    | look-alike words, double letters         | _there_ / _their_   |
-| Punctuation | capitals, full stops, question marks     | _in may_ → _in May_ |
-| Gaps        | blank questions, a second part forgotten | _and why?_          |
+| Hunt        | Look for                                        | Example                   |
+| ----------- | ----------------------------------------------- | ------------------------- |
+| Verbs       | the -s of the third person, the tense           | _she go_ → _goes_         |
+| Spelling    | look-alike words, double letters                | _there_ / _their_         |
+| Punctuation | capitals, full stops, question marks            | _in may_ → _in May_       |
+| Gaps        | blank questions, a second part forgotten        | _and why?_                |
+| Tags        | the tag takes up the verb and reverses the sign | _There is…, isn't there?_ |
 
 ::: exemple
 _Last year my brother study abroad and he like it._ Read it once for each hunt:
@@ -131,7 +132,7 @@ Correct: _does your friend likes maths._
 
 ---
 
-_**Does** your friend **like** maths\**?**_ The verb hunt: after _does_, the verb takes no -s. The punctuation hunt: a capital at the start and a question mark at the end.
+_**Does** your friend **like** maths?_ The verb hunt: after _does_, the verb takes no -s. The punctuation hunt: a capital at the start and a question mark at the end.
 :::
 
 ::: retenir
@@ -152,6 +153,8 @@ Good revision is **planned** and **spread out**: notes are **reviewed regularly*
 | Organisational | plan study, breaks and free time · a quiet place to work |
 | Physical       | gentle exercise before revising                          |
 | Mental         | stay relaxed and confident                               |
+
+Two more of the book's tips: make multi-coloured mind maps of your notes, and reward yourself after the exam.
 
 ::: exemple
 Youssef wants to train with a past paper. What makes it useful?
@@ -183,20 +186,32 @@ plan · review regularly · past papers in exam conditions · rest and stay calm
 ## 🚗 From slogan to advice
 
 A cartoon car drives on a road lined with signs: _don't quit_, _taking action_, _clear objectives_… (p. 255). The book asks you to **paraphrase** such tips and give students advice. A slogan is short; advice is a full sentence that tells someone what to do.
+The other cartoon shows a cook stirring ten "ingredients" of success in one pot, and a little drawing adds that the road is always under construction.
 So there are two moves: say what the slogan means, then put it into a structure of advice.
+
+| Slogan                 | What it means                                 |
+| ---------------------- | --------------------------------------------- |
+| _commitment_           | staying faithful to an aim and working for it |
+| _solid foundation_     | mastering the basics before building on them  |
+| _definitive purpose_   | one precise reason that guides your work      |
+| _controlled attention_ | keeping your mind on one task at a time       |
+| _going the extra mile_ | giving more than the minimum                  |
+| _learning from defeat_ | using a setback to improve next time          |
+| _under construction_   | there is always more work to do on the way    |
 
 ::: definition
 To **paraphrase** a slogan is to give its meaning **in other words**. To **give advice** is to recommend an action to someone.
 :::
 
-| Structure                  | What follows                  | Example                        |
-| -------------------------- | ----------------------------- | ------------------------------ |
-| _You should / ought to_    | should + verb · ought to + v. | _You should set a goal._       |
-| _You had better_           | verb **without** to           | _You had better start now._    |
-| _I advise you to_          | **to** + verb                 | _I advise you to start now._   |
-| _I suggest_                | verb**-ing** or a clause      | _I suggest starting now._      |
-| _Make sure_ / _Before you_ | present, not _will_           | _Make sure you sleep well._    |
-| _If I were you, I would_   | verb                          | _If I were you, I would rest._ |
+| Structure                  | What follows                    | Example                        |
+| -------------------------- | ------------------------------- | ------------------------------ |
+| _You should / ought to_    | should + verb · ought to + verb | _You should set a goal._       |
+| _You had better_           | verb **without** to             | _You had better start now._    |
+| _You had better not_       | negative: had better not + verb | _You had better not wait._     |
+| _I advise you to_          | **to** + verb                   | _I advise you to start now._   |
+| _I suggest_                | verb**-ing** or a clause        | _I suggest starting now._      |
+| _Make sure_ / _Before you_ | present, not _will_             | _Make sure you sleep well._    |
+| _If I were you, I would_   | verb                            | _If I were you, I would rest._ |
 
 ::: exemple
 Turn the sign _don't quit_ into advice:
@@ -273,6 +288,7 @@ one folder per kind of work · then add punctuation, grammar and writing steps.
 
 A pupil proudly gives _Summarising_ a 4, thinking it is top marks. On the book's scale it is the opposite.
 Self-assessment is only useful if the number says what you mean, and if it leads to a decision.
+The book also has a tick-list (p. 259) of _You are / You have / You can_ statements, such as being independent or able to work with others, to tick from _strongly agree_ to _strongly disagree_: it is about you too.
 
 ::: definition
 To **assess yourself** is to judge how well you master each skill. On the book's scale (p. 258): **1 = Excellent, 2 = Good, 3 = Fair, 4 = Poor**. The **lower** the number, the better.
