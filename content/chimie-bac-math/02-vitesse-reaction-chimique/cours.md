@@ -212,7 +212,7 @@ Dans la réaction S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²⁻, menée dans V 
 Que valent les pentes des courbes des trois autres espèces, et la vitesse volumique ?
 
 ::: definition
-**Vitesse volumique et concentrations** — Pour a A + b B → c C + d D, x = (nᵢ(A) − n(A))/a = n(C)/c, donc v(t) = dx/dt = −(1/a)·dn(A)/dt = −(1/b)·dn(B)/dt = (1/c)·dn(C)/dt = (1/d)·dn(D)/dt. Si l'on suit n(A) et non [A], la pente donne v ; on divise ensuite par V pour obtenir v_vol.
+**Vitesse volumique et concentrations** — Pour a A + b B → c C + d D, x = (nᵢ(A) − n(A))/a = n(C)/c, donc v(t) = dx/dt = −(1/a)·dn(A)/dt = −(1/b)·dn(B)/dt = (1/c)·dn(C)/dt = (1/d)·dn(D)/dt. Si l'on suit n(A) et non [A], la pente de la tangente vaut dn(A)/dt : on la multiplie par −1/a pour obtenir v, puis on divise par V pour obtenir v_vol.
 En une seule phase de volume V constant : v_vol(t) = (1/V)·v(t) = −(1/a)·d[A]/dt = −(1/b)·d[B]/dt = (1/c)·d[C]/dt = (1/d)·d[D]/dt.
 :::
 
