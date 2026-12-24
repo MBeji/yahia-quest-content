@@ -32,40 +32,39 @@
       "difficulty": 2
     },
     {
-      "prompt": "On mélange 20,0 mL de Na₂S₂O₈ à 0,050 mol·L⁻¹ et 80,0 mL de KI à 0,10 mol·L⁻¹. La réaction S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ est totale. Quelle est la concentration finale en ions I⁻ ?",
+      "prompt": "On mélange 20,0 mL de Na₂S₂O₈ à 0,050 mol·L⁻¹ et 80,0 mL de KI à 0,10 mol·L⁻¹ ; la réaction S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ est totale. Une fois qu'elle est terminée, on ajoute encore 40,0 mL de la même solution de Na₂S₂O₈. Quelle quantité totale de I₂ s'est formée à la fin ?",
       "options": [
         {
           "id": "a",
-          "text": "0,060 mol·L⁻¹"
+          "text": "1,0×10⁻³ mol"
         },
         {
           "id": "b",
-          "text": "0,070 mol·L⁻¹",
-          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+          "text": "2,0×10⁻³ mol"
         },
         {
           "id": "c",
-          "text": "0,075 mol·L⁻¹"
+          "text": "3,0×10⁻³ mol"
         },
         {
           "id": "d",
-          "text": "0,080 mol·L⁻¹"
+          "text": "4,0×10⁻³ mol"
         }
       ],
-      "correctOption": "a",
-      "explanation": "n_i(S₂O₈²⁻) = 1,0×10⁻³ mol et n_i(I⁻) = 8,0×10⁻³ mol : les bornes sont 1,0×10⁻³ et 4,0×10⁻³, donc x_f = 1,0×10⁻³ mol. Il reste 8,0×10⁻³ − 2,0×10⁻³ = 6,0×10⁻³ mol d'I⁻ dans 100 mL, soit 0,060 mol·L⁻¹. La valeur 0,070 retranche x une seule fois, 0,075 divise par 80 mL au lieu de 100 mL et 0,080 oublie la réaction.",
+      "correctOption": "c",
+      "explanation": "Premier mélange : 1,0×10⁻³ mol de S₂O₈²⁻ pour 8,0×10⁻³ mol d'I⁻, donc 1,0×10⁻³ mol de I₂ et il reste 6,0×10⁻³ mol d'I⁻. L'ajout apporte 2,0×10⁻³ mol de S₂O₈²⁻, inférieur à la borne 3,0×10⁻³ mol : il forme 2,0×10⁻³ mol de I₂. Au total 3,0×10⁻³ mol. La valeur 4,0×10⁻³ suppose tout I⁻ consommé.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Dans une cuve et à longueur d'onde fixées, une solution de diiode à 2,0×10⁻³ mol·L⁻¹ a une absorbance A = 0,50. Un mélange de S₂O₈²⁻, initialement à 0,020 mol·L⁻¹, et de KI en excès évolue à volume constant : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂. À la date t, son absorbance est 1,25. Calculer la concentration restante en S₂O₈²⁻, en mol·L⁻¹ (nombre décimal). Seul I₂ absorbe.",
+      "prompt": "Un mélange en une seule phase, à volume constant, contient au départ S₂O₈²⁻ à 0,020 mol·L⁻¹ et I⁻ à 0,10 mol·L⁻¹ : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂. À la date t, [I⁻] = 0,070 mol·L⁻¹. Calculer la concentration restante en S₂O₈²⁻, en mol·L⁻¹ (nombre décimal).",
       "answerKey": {
-        "value": 0.015,
-        "tolerance": 0.0005,
+        "value": 0.005,
+        "tolerance": 0.0002,
         "unit": "mol·L⁻¹"
       },
-      "explanation": "A est proportionnelle à la concentration : [I₂] = 2,0×10⁻³ × 1,25 / 0,50 = 5,0×10⁻³ mol·L⁻¹. I₂ a le coefficient 1 : y = x / V = 5,0×10⁻³ mol·L⁻¹. S₂O₈²⁻ a aussi le coefficient 1 : il en reste 0,020 − 0,0050 = 0,015 mol·L⁻¹.",
-      "difficulty": 3
+      "explanation": "I⁻ a le coefficient 2 : y = (0,10 − 0,070) / 2 = 0,015 mol·L⁻¹. S₂O₈²⁻ a le coefficient 1 : il en reste 0,020 − 0,015 = 0,005 mol·L⁻¹.",
+      "difficulty": 2
     },
     {
       "type": "multi",
