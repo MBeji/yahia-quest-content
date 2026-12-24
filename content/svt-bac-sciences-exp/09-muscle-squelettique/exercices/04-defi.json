@@ -1,0 +1,146 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Raisonner sur l'énergie et la contraction",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans un milieu avec actine, myosine, ATP et Ca²⁺, le taux d'ATP baisse. Dans un muscle entier qui travaille sans traitement, il reste à peu près constant. Comment l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le muscle ne consomme pas d'ATP pour se contracter, contrairement au milieu",
+          "misconceptionTag": "bio.muscle.atp-constant-cru-inutilise"
+        },
+        {
+          "id": "b",
+          "text": "Le muscle utilise seulement la phosphocréatine à la place de l'ATP pour pivoter",
+          "misconceptionTag": "bio.muscle.atp-constant-cru-inutilise"
+        },
+        {
+          "id": "c",
+          "text": "Le muscle consomme de l'ATP et le reforme, ce que le milieu ne peut pas faire"
+        },
+        {
+          "id": "d",
+          "text": "Le muscle fabrique de l'ATP sans rien consommer, à partir de la chaleur dégagée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans la cellule, les voies de régénération (PC, glycolyse, respiration) refont l'ATP au fur et à mesure. Le milieu réduit n'a ni réserve ni enzymes pour le refaire : son ATP diminue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un muscle isolé placé dans l'azote (sans O₂) se contracte encore quand on le stimule. Quelle explication est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son ATP n'est pas nécessaire à la contraction tant qu'il est stimulé",
+          "misconceptionTag": "bio.muscle.atp-constant-cru-inutilise"
+        },
+        {
+          "id": "b",
+          "text": "Son ATP est reformé par la phosphocréatine et par la glycolyse avec fermentation"
+        },
+        {
+          "id": "c",
+          "text": "Son ATP est reformé par la respiration des mitochondries, qui peut alors se passer de dioxygène"
+        },
+        {
+          "id": "d",
+          "text": "Son ATP est remplacé par le Ca²⁺, qui fournit l'énergie du pivotement",
+          "misconceptionTag": "bio.muscle.roles-calcium-atp-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans O₂, pas de respiration, mais la phosphocréatine et la glycolyse (suivie de la fermentation) n'en exigent pas. L'ATP reste indispensable et le Ca²⁺ n'apporte pas d'énergie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Valeurs d'illustration pour un muscle à deux intensités d'effort.<svg viewBox=\"0 0 320 80\"><title>Consommations à deux intensités</title><rect x=\"6\" y=\"6\" width=\"308\" height=\"68\" fill=\"none\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"30\" x2=\"314\" y2=\"30\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"52\" x2=\"314\" y2=\"52\" stroke=\"#0f172a\"/><line x1=\"104\" y1=\"6\" x2=\"104\" y2=\"74\" stroke=\"#0f172a\"/><line x1=\"174\" y1=\"6\" x2=\"174\" y2=\"74\" stroke=\"#0f172a\"/><line x1=\"244\" y1=\"6\" x2=\"244\" y2=\"74\" stroke=\"#0f172a\"/><text x=\"12\" y=\"22\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">g/kg/min</text><text x=\"139\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">O₂</text><text x=\"209\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">glucose</text><text x=\"279\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">ac. lactique</text><text x=\"12\" y=\"45\" font-size=\"10\" fill=\"#0f172a\">effort P</text><text x=\"139\" y=\"45\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">0,55</text><text x=\"209\" y=\"45\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">0,40</text><text x=\"279\" y=\"45\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">0,30</text><text x=\"12\" y=\"68\" font-size=\"10\" fill=\"#0f172a\">effort Q</text><text x=\"139\" y=\"68\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">0,55</text><text x=\"209\" y=\"68\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1,40</text><text x=\"279\" y=\"68\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1,30</text></svg>Que déduire du passage de P à Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La respiration s'arrête complètement et la fermentation lactique fournit alors toute l'énergie"
+        },
+        {
+          "id": "b",
+          "text": "La respiration augmente et la fermentation fournit moins d'énergie"
+        },
+        {
+          "id": "c",
+          "text": "La respiration plafonne et la fermentation reste inchangée"
+        },
+        {
+          "id": "d",
+          "text": "La respiration plafonne et la fermentation fournit le supplément d'énergie"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La consommation de O₂ ne change pas : la respiration fonctionne toujours mais à son maximum. La hausse du glucose et de l'acide lactique montre que la fermentation couvre le supplément.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fibre contient 5 mmol/kg d'ATP et 16 mmol/kg de phosphocréatine ; elle consomme 1,5 mmol/kg d'ATP par seconde (données d'illustration). Toute autre voie est bloquée et chaque PC reforme un ATP. En supposant ces réserves entièrement utilisables, combien de secondes peuvent-elles couvrir ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "ATP disponible = 5 + 16 = 21 mmol/kg ; 21 ÷ 1,5 = 14 s. La phosphocréatine prolonge la réserve, mais elle aussi s'épuise : il faut les voies lentes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au repos, un sarcomère a : sarcomère 2,6 µm, bande A 1,6 µm, zone H 0,8 µm. On le raccourcit à 2,2 µm par contraction. Quelle série de longueurs (µm) est compatible avec le glissement des filaments ? (données d'illustration)",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = 1,6 ; bandes I au total 0,6 ; H = 0,4"
+        },
+        {
+          "id": "b",
+          "text": "A = 1,6 ; bandes I au total 0,6 ; H = 0,8"
+        },
+        {
+          "id": "c",
+          "text": "A = 1,2 ; bandes I au total 1,0 ; H = 0,4",
+          "misconceptionTag": "bio.muscle.filaments-raccourcis"
+        },
+        {
+          "id": "d",
+          "text": "A = 1,2 ; bandes I au total 1,0 ; H = 0,8",
+          "misconceptionTag": "bio.muscle.filaments-raccourcis"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La myosine ne raccourcit pas : A reste 1,6. Les bandes I valent donc 2,2 − 1,6 = 0,6. La zone H perd autant que le sarcomère : 0,8 − 0,4 = 0,4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une substance empêche le réticulum de repomper le Ca²⁺. On stimule brièvement la fibre, chargée d'équorine, protéine qui émet de la lumière en présence de Ca²⁺ libre. Qu'attends-tu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lumière persiste et la fibre se relâche, l'ATP détachant les têtes",
+          "misconceptionTag": "bio.muscle.roles-calcium-atp-confondus"
+        },
+        {
+          "id": "b",
+          "text": "La lumière s'éteint et la fibre ne se relâche pas"
+        },
+        {
+          "id": "c",
+          "text": "La lumière persiste et la fibre ne se relâche pas"
+        },
+        {
+          "id": "d",
+          "text": "La lumière s'éteint et la fibre se relâche normalement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le Ca²⁺ libéré reste dans le sarcoplasme : la lumière persiste. Les sites restent démasqués, les têtes, détachées par l'ATP, se rattachent aussitôt : la tension se maintient.",
+      "difficulty": 3
+    }
+  ]
+}
