@@ -198,7 +198,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
 | anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 40/42 | ❌ à faire | écrire 2 chapitre(s) ; missions d'examen |
-| francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
+| francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06) | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
@@ -207,7 +207,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
-| philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
+| philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie physique) · 66 missions sur 66 | — (annexe p. 5 du contrôle 2016 absente à la source) ; étiquettes d'erreur de filtres, d'ondes et de bobines absentes du registre |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
@@ -241,8 +241,8 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
   `examens-nationaux/bac/`) : mathématiques des sections Sciences de
   l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
   2009-2019 sont déjà transcrits, seule leur partie chimie a ses missions) ; chimie de Sciences
-  expérimentales ; informatique ; technologie ; philosophie (sections scientifiques) ;
-  français ; anglais.
+  expérimentales ; informatique ; technologie ; philosophie (Lettres et sections scientifiques) ;
+  anglais.
 - **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
   mathématiques de Sciences expérimentales,
   session principale 2015 (PDF illisible à la source).
@@ -308,7 +308,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 
 | Trace | Où |
 | --- | --- |
-| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 13 couples : 4 en 6ᵉ, 5 en 9ᵉ, 4 au Bac |
+| Registre des missions d'examen et de devoir, par couple | `content/programmes-officiels/sources-externes/web-<niveau>-<matière>/` (`gisement.json`, `fiche.md`, `lignes.tsv`) — 14 couples : 4 en 6ᵉ, 5 en 9ᵉ, 5 au Bac |
 | Transcriptions des sujets officiels | `content/programmes-officiels/examens-nationaux/<niveau>/<matière>/<session>.md` |
 | Fiches de programme et leur suivi (statut, R-7) | `content/programmes-officiels/programme/`, `suivi/<niveau>.json`, `manifest/<niveau>.json` |
 | Épreuves blanches | `content/mock-exams.json`, recomposé par `campagnes/epreuves-9eme/compose-mock-exams.py` |
@@ -319,10 +319,10 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
-| Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
+| Bac français : missions d'examen (5 rapports d'audit) | `campagnes/french-bac/` |
 | Fiqh (parcours libre) | `campagnes/fiqh-risala/` |
 | Justesse et lisibilité mesurées du corpus | `stabilisation-2026-12/` |
 | Annexe de méthode (règles R-x, T-x, § B2) | `METHODE-GENERATION-CONTENU.md` |
