@@ -423,11 +423,11 @@ Cas limite : un revêtement rayé laisse le fer au contact de l'eau salée, et l
 :::
 
 ::: verifie À toi : une coque rayée
-La peinture d'une coque en acier (essentiellement du fer) est rayée et l'eau de mer atteint le métal. Que risque le fer mis à nu, et quel autre type de protection pourrait continuer d'agir ?
+La peinture d'une coque en acier (essentiellement du fer) est rayée et l'eau de mer atteint le métal. Dans la micropile qui peut alors se former, qu'est-ce qui joue le rôle du fil, de l'électrolyte et de l'oxydant ?
 
 ---
 
-Le fer à nu, au contact de l'eau salée et du dioxygène dissous, peut s'oxyder : une micropile se reforme. On peut associer à la coque un métal plus réducteur que le fer, comme le zinc, qui s'oxyde à sa place même si le revêtement n'est pas continu.
+Le métal de la coque relie l'anode et la cathode et joue le rôle du fil, en court-circuit ; l'eau de mer, qui contient des ions, est l'électrolyte ; le dioxygène dissous est l'oxydant, réduit à la cathode tandis que le fer s'oxyde à l'anode.
 :::
 
 ::: retenir
