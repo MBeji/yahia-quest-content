@@ -35,11 +35,11 @@ Deux mots utiles : la **toxine** est le poison d'un microbe ; l'**anatoxine** es
 <line x1="94" y1="44" x2="148" y2="24" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M143.4 29.3 L148 24 L141.1 23.0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="94" y1="62" x2="148" y2="88" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M141.0 88.4 L148 88 L143.9 82.3" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="108" y="20" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">sérum</text>
-<text x="112" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">lymphocytes</text>
+<text x="106" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">lymphocytes</text>
 <rect x="152" y="8" width="96" height="36" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
-<text x="200" y="31" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">souris S3 (B)</text>
+<text x="200" y="31" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">souris S3</text>
 <rect x="152" y="72" width="96" height="36" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
-<text x="200" y="95" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">souris S4 (B)</text>
+<text x="200" y="95" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">souris S4</text>
 <line x1="250" y1="26" x2="274" y2="26" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M267.9 29.4 L274 26 L267.9 22.6" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="250" y1="90" x2="274" y2="90" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M267.9 93.4 L274 90 L267.9 86.6" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="305" y="23" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">rejet en</text>
@@ -49,24 +49,24 @@ Deux mots utiles : la **toxine** est le poison d'un microbe ; l'**anatoxine** es
 </svg>
 :::
 
-Sur le schéma (expérience du manuel, document 3), les deux receveuses reçoivent un greffon de la souris S1 : seuls les lymphocytes de S2 accélèrent le rejet.
+Sur le schéma (expérience du manuel, document 3), les deux receveuses, de la même lignée que S2, reçoivent un greffon de la souris S1, d'une autre lignée : seuls les lymphocytes de S2 accélèrent le rejet.
 
 ::: exemple Exploiter les souris du manuel
 
 1. C survit et A meurt : l'anatoxine a rendu C capable de résister à la toxine ; une immunité a été **acquise**.
 2. D meurt : cette immunité anti-tétanique ne protège pas contre la diphtérie ; c'est la **spécificité**.
-3. E survit sans avoir rencontré d'antigène : le sérum de C lui a apporté la protection ; c'est la **transférabilité**.
+3. E survit sans avoir reçu d'anatoxine : le sérum de C lui a apporté la protection ; c'est la **transférabilité**.
 4. S4 rejette en 3 jours au lieu de 12 : les lymphocytes de S2 ont transmis une **mémoire** du greffon.
 
 :::
 
-Le transfert explique deux pratiques. La **vaccination** fait fabriquer ses propres défenses (immunisation **active**, durable, surtout préventive). La **sérothérapie** injecte un sérum contenant des anticorps (immunisation **passive**, immédiate mais non durable).
+Deux pratiques en découlent. La **vaccination** exploite la mémoire : elle fait fabriquer à l'organisme ses propres défenses (immunisation **active**, durable, surtout préventive). La **sérothérapie** exploite le transfert : elle injecte un sérum contenant des anticorps (immunisation **passive**, immédiate mais non durable).
 
 ::: piege
-**Erreur : inverser sérum et vaccin.** Les deux se piquent, on les croit interchangeables. Or le vaccin n'apporte pas d'anticorps : il les fait produire, ce qui prend du temps. Le sérum les apporte tout faits, pour quelques semaines seulement.
+**Erreur : inverser sérum et vaccin.** Les deux s'injectent, on les croit interchangeables. Or le vaccin n'apporte pas d'anticorps : il les fait produire, ce qui prend du temps. Le sérum les apporte tout faits, pour quelques semaines seulement.
 :::
 
-::: verifie À toi : un blessé non vacciné
+::: verifie À toi : un blessé mal vacciné
 Une personne mal vaccinée contre le tétanos a une plaie souillée. Pourquoi lui injecter un sérum plutôt que compter sur le seul vaccin ?
 
 ---
@@ -284,7 +284,7 @@ La moelle et le thymus sont les **organes lymphoïdes primaires**.
 <text x="264" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">thymus</text>
 <text x="264" y="48" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">pré-T → LT</text>
 <line x1="130" y1="62" x2="194" y2="40" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><path d="M189.3 45.2 L194 40 L187.1 38.8" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="150" y="44" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">pré-T</text>
+<text x="156" y="41" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">pré-T</text>
 <rect x="100" y="154" width="140" height="46" rx="8" fill="#dcfce7" stroke="#0f172a" stroke-width="1.5"/>
 <text x="170" y="174" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">rate, ganglions</text>
 <text x="170" y="190" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">(stockage)</text>
@@ -295,6 +295,7 @@ La moelle et le thymus sont les **organes lymphoïdes primaires**.
 </svg>
 :::
 
+Sur le schéma, les LB quittent la moelle déjà compétents ; les pré-T, eux, passent d'abord par le thymus.
 
 | Expérience (animaux irradiés) | Production de lymphocytes | Immunité humorale | Immunité cellulaire |
 | --- | --- | --- | --- |
@@ -315,7 +316,7 @@ La moelle et le thymus sont les **organes lymphoïdes primaires**.
 **Erreur : croire que les LT naissent dans le thymus.** Leur nom vient du thymus, où ils mûrissent. Ils **naissent** dans la moelle, comme les LB, puis y vont sous forme de pré-T.
 :::
 
-::: verifie À toi : une ablation chez l'adulte
+::: verifie À toi : un animal né sans thymus
 La moelle d'un animal est intacte mais il n'a jamais eu de thymus. Quelle immunité sera la plus touchée ?
 
 ---
@@ -363,7 +364,7 @@ Les deux récepteurs ne se ressemblent pas, et ne voient pas l'antigène de la m
 | Récepteur | immunoglobuline de surface | TCR |
 | Ce qu'il reconnaît | l'épitope, libre ou sur une cellule | un épitope présenté par une molécule **HLA** du soi |
 
-Le LT fait ainsi une **double reconnaissance** : le HLA du soi et le peptide du non-soi. La cellule qui le lui présente est une **cellule présentatrice** (comme un macrophage) ou une cellule **cible** (infectée, greffée).
+Le LT fait ainsi une **double reconnaissance** : le HLA du soi et le peptide du non-soi. La cellule qui le lui présente est une **cellule présentatrice** (comme un macrophage) ou une cellule **cible**, par exemple infectée. Dans une greffe, ce sont les molécules HLA étrangères du greffon qui sont reconnues comme non-soi.
 
 Les LT portent aussi des marqueurs **CD** : on distingue les **LT4** et les **LT8**. Activés, les LT4 deviennent des LT **auxiliaires** ; les LT8, des LT **cytotoxiques**.
 
@@ -382,7 +383,7 @@ La grande variété des récepteurs vient de recombinaisons de gènes, qu'on ne 
 **Erreur : croire que le lymphocyte fabrique son récepteur à la forme de l'antigène rencontré.** C'est tentant : clé et serrure s'ajustent. Mais le récepteur existe **avant** ; l'antigène ne fait que sélectionner les lymphocytes qui lui correspondent.
 :::
 
-::: verifie À toi : une cellule greffée
+::: verifie À toi : ce que voit un LT
 Un LT reconnaît le bacille de Koch dans un macrophage. Reconnaît-il aussi la toxine libre d'un autre microbe dans le sang ?
 
 ---
@@ -396,7 +397,7 @@ Le récepteur précède l'antigène : LB, immunoglobuline ; LT, TCR et double re
 
 ## 🛡️ Structure et fonctions de l'anticorps
 
-Le sérum d'un malade, passé à l'électrophorèse, montre un pic de globulines γ bien plus grand qu'à l'état normal.
+Le sérum d'un malade, passé à l'électrophorèse (séparation des protéines par un champ électrique : albumines, puis globulines α, β et γ), montre un pic de globulines γ bien plus grand qu'à l'état normal.
 À quoi ressemblent ces anticorps et que font-ils ?
 
 ::: definition
@@ -527,21 +528,22 @@ Que se passe-t-il là ?
 <text x="322" y="183" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">40</text>
 <text x="191" y="199" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">jours</text>
 <text transform="rotate(-90 12 92)" x="12" y="92" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">LB (milliers)</text>
+<rect x="176" y="167" width="6" height="6" fill="#ffffff"/><path d="M174 174 L178 166 M180 174 L184 166" stroke="#0f172a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
 </svg>
 :::
 
-Le graphique donne le nombre de LB de la rate après deux injections de globules rouges de mouton (expérience du manuel).
+Le graphique donne le nombre de LB de la rate dirigés contre l'antigène injecté, après deux injections de globules rouges de mouton (expérience du manuel).
 
 ::: exemple Exploiter le graphique
 
 1. Après la première injection, le nombre culmine à 90 milliers au jour 6.
 2. Après la seconde (à partir du jour 30), il atteint 850 milliers au jour 34, environ 9 fois plus.
 3. La montée est plus rapide et plus forte : la rate garde la **mémoire** de l'antigène.
-4. Les LB sont donc multipliés dans cet organe périphérique, et non dans le thymus.
+4. La rate, organe périphérique, est donc un lieu où la réponse est **amplifiée**.
 
 :::
 
-Au cours d'un rejet de greffe, les ganglions reçoivent de plus en plus de lymphocytes et de macrophages. D'après le manuel, les cellules immunitaires augmentent d'abord dans la moelle, puis dans la rate et les ganglions : elles y migrent.
+Au cours d'un rejet de greffe, les ganglions reçoivent de plus en plus de lymphocytes et de macrophages. Les documents du manuel montrent que les cellules immunitaires augmentent d'abord dans la moelle, puis dans la rate et les ganglions : elles y migrent.
 
 ::: piege
 **Erreur : confondre organes primaires et secondaires.** Les deux « contiennent des lymphocytes ». Mais la moelle et le thymus les rendent compétents ; la rate et les ganglions les stockent et les font agir.
