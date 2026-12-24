@@ -1,0 +1,99 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Retrouver la composition après la perturbation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un récipient de 2,0 L, on chauffe 5,0 mmol de diiode : I₂(g) ⇄ 2 I(g). À l'équilibre, le taux d'avancement final vaut 0,20. Calculer la constante K, à donner en multiple de 10⁻⁴ (par exemple 3,0 pour 3,0·10⁻⁴), à 0,1 près.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05
+      },
+      "explanation": "x_f = 0,20 × 5,0 = 1,0 mmol. Il reste 4,0 mmol de I₂ et il s'est formé 2,0 mmol de I. Dans 2,0 L : [I₂] = 2,0·10⁻³ et [I] = 1,0·10⁻³ mol·L⁻¹. K = (1,0·10⁻³)² / (2,0·10⁻³) = 5,0·10⁻⁴ : on répond 5 (en 10⁻⁴) ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour CO₂(g) + H₂(g) ⇄ CO(g) + H₂O(g), de réaction directe endothermique, l'équilibre à θ₁ contient 0,30 mol de CO₂ et de H₂, 0,20 mol de CO et de H₂O. Après un changement de température vers θ₂, à l'équilibre, chaque gaz est à 0,25 mol. Que vaut K à θ₂, et comment se compare θ₂ à θ₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K(θ₂) = 1,0 et θ₂ > θ₁"
+        },
+        {
+          "id": "b",
+          "text": "K(θ₂) = 1,0 et θ₂ < θ₁",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        },
+        {
+          "id": "c",
+          "text": "K(θ₂) = 0,44 et θ₂ > θ₁"
+        },
+        {
+          "id": "d",
+          "text": "K(θ₂) = 0,44 et θ₂ < θ₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il y a autant de gaz des deux côtés : le volume se simplifie. À θ₁, K = (0,20 × 0,20) / (0,30 × 0,30) ≈ 0,44. À θ₂, K = (0,25 × 0,25) / (0,25 × 0,25) = 1,0 ✓. K a augmenté : la hausse de température favorise la réaction endothermique, ici directe, donc θ₂ > θ₁.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution à l'équilibre contient 3,6·10⁻⁵ mol de Fe³⁺, 3,6·10⁻⁵ mol de SCN⁻ et 6,4·10⁻⁵ mol de FeSCN²⁺. On ajoute 6,0·10⁻⁵ mol de soude : les ions HO⁻ précipitent du Fe(OH)₃, réaction supposée totale. Juste après, avant tout déplacement, quelle est la composition (Fe³⁺ ; SCN⁻ ; FeSCN²⁺), en 10⁻⁵ mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3,0 ; 3,6 ; 6,4)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 3,6 ; 6,4)"
+        },
+        {
+          "id": "c",
+          "text": "(1,6 ; 3,6 ; 6,4)"
+        },
+        {
+          "id": "d",
+          "text": "(1,6 ; 1,6 ; 6,4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La précipitation Fe³⁺ + 3 HO⁻ → Fe(OH)₃ consomme un ion Fe³⁺ pour trois ions HO⁻ : 6,0·10⁻⁵ mol de soude retirent 2,0·10⁻⁵ mol de Fe³⁺. Il en reste 3,6·10⁻⁵ − 2,0·10⁻⁵ = 1,6·10⁻⁵ mol, sans toucher à SCN⁻ (3,6·10⁻⁵ mol) ni au complexe (6,4·10⁻⁵ mol) ✓. Retirer un ion Fe³⁺ par ion HO⁻ laisserait zéro, ce qui est faux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On introduit 1,0 mol de CO et 2,0 mol de H₂ dans une enceinte : CO(g) + 2 H₂(g) ⇄ CH₃OH(g). À un premier équilibre, la quantité totale de gaz vaut 1,8 mol. Après une compression à température constante, elle vaut 1,6 mol. Calculer la quantité de H₂ au nouvel équilibre, en mol (à 10⁻² près).",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.005
+      },
+      "explanation": "La quantité totale de gaz vaut (1,0 − x) + (2,0 − 2x) + x = 3,0 − 2x. Au nouvel équilibre, 3,0 − 2x = 1,6, d'où x = 0,70 mol. Il reste donc 2,0 − 2 × 0,70 = 0,6 mol de H₂, soit 0,60 mol ✓. La compression a fait avancer la réaction directe (au premier équilibre, x valait 0,60 mol).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une enceinte de 8,0 L contient à l'équilibre Cl₂(g) ⇄ 2 Cl(g) 0,40 mol de Cl₂ et 0,40 mol de Cl. À température constante, on réduit son volume à 4,0 L. Calculer la quantité de Cl au nouvel équilibre, en mol (à 10⁻² près).",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.005
+      },
+      "explanation": "Ancien équilibre : [Cl₂] = [Cl] = 0,050 mol·L⁻¹, donc K = 0,050² / 0,050 = 0,050. La compression favorise la réaction inverse, d'avancement y : 2 Cl → Cl₂. On a n(Cl) = 0,40 − 2y et n(Cl₂) = 0,40 + y, et K = (0,40 − 2y)² / (4,0 × (0,40 + y)) = 0,050. La racine acceptable est y = 0,05 mol : n(Cl) = 0,3 mol, soit 0,30 mol ✓, et n(Cl₂) = 0,45 mol. Contrôle : (0,30/4)² / (0,45/4) = 0,050.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un récipient de 4,0 L, l'équilibre PCl₅(g) ⇄ PCl₃(g) + Cl₂(g) contient 0,20 mol de chacun des trois gaz. À température constante, quelle quantité de Cl₂ faut-il ajouter pour que, au nouvel équilibre, le récipient contienne 0,24 mol de PCl₅ ? Donner la réponse en mol, à 10⁻² près.",
+      "answerKey": {
+        "value": 0.14,
+        "tolerance": 0.005
+      },
+      "explanation": "Ancien équilibre : K = (0,20/4)² / (0,20/4) = 0,050. Pour avoir 0,24 mol de PCl₅, la réaction inverse doit avancer de 0,04 mol : il reste 0,16 mol de PCl₃. K = 0,050 donne (0,16/4) × [Cl₂] / (0,24/4) = 0,050, soit [Cl₂] = 0,075 mol·L⁻¹, donc 0,30 mol à l'équilibre. Avant l'équilibrage il fallait 0,30 + 0,04 = 0,34 mol de Cl₂ : on en ajoute 0,34 − 0,20 = 0,14 mol ✓. La valeur 0,10 oublie le Cl₂ consommé.",
+      "difficulty": 3
+    }
+  ]
+}

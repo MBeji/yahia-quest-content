@@ -2,7 +2,7 @@
 
 > 💡 «Un système en équilibre ne se laisse pas pousser sans réagir : il réplique, mais il ne revient jamais tout à fait à son état de départ.»
 
-Une brosse à dents pour enfant change de couleur selon la température de l'eau qui la mouille : un système chimique y est déplacé par la chaleur, et l'on voudrait savoir dans quel sens, sans refaire l'expérience. Huit notions donnent la réponse : l'effet de la pression, celui de la concentration, celui de la température, l'énoncé de la loi de modération avec ses limites, les conditions d'évolution (Π et K) quand la loi se tait, la lecture d'une température sur K ou sur τ_f, le calcul du nouvel équilibre et le compromis industriel. On suppose acquis le tableau d'avancement (chapitre 1), l'équilibre dynamique et τ_f (chapitre 4), la fonction des concentrations Π et la constante K (chapitre 5), et la distinction entre réaction exothermique et réaction endothermique.
+Une brosse à dents pour enfant change de couleur selon la température de l'eau qui la mouille : un système chimique y est déplacé par la chaleur, et l'on voudrait savoir dans quel sens, sans refaire l'expérience. Huit notions donnent la réponse : l'effet de la pression, celui de la concentration, celui de la température, l'énoncé de la loi de modération avec ses limites, les conditions d'évolution (Π et K) quand la loi se tait, la lecture d'une température sur K ou sur τ_f, le calcul du nouvel équilibre et le compromis industriel. On suppose acquis le tableau d'avancement (chapitre 1), l'équilibre dynamique et τ_f (chapitre 4), la fonction des concentrations Π et la constante K (chapitre 5), l'équation d'état des gaz parfaits P = nRT/V, et la distinction entre réaction exothermique et réaction endothermique.
 
 ## 🗜️ La pression : comprimer un système gazeux fermé
 
@@ -10,7 +10,7 @@ Une seringue bouchée contient un mélange gazeux de dioxyde d'azote NO₂, brun
 Pourquoi ces deux temps, et dans quel sens l'équilibre se déplace-t-il ?
 
 ::: definition
-**Quantité de matière gazeuse n_g** — C'est la somme des quantités de matière des seuls constituants gazeux. À température et volume fixés, l'équation d'état des gaz parfaits PV = n_g·R·T montre que la pression P est proportionnelle à n_g : une réaction qui fait diminuer n_g fait diminuer P.
+**Quantité de matière gazeuse n_g** — C'est la somme des quantités de matière des seuls constituants gazeux. L'équation d'état des gaz parfaits s'écrit P = n_g·R·T / V. À température constante, une diminution du volume V fait augmenter P ; à température et volume constants, P est proportionnelle à n_g, donc une réaction qui fait diminuer n_g fait diminuer P.
 :::
 
 ::: figure Allure schématique (sans échelle) de [NO₂], dont dépend l'intensité de la teinte brune : saut immédiat à la compression en t₁, puis baisse partielle jusqu'à c₂, qui reste supérieure à c₁
@@ -19,9 +19,9 @@ Pourquoi ces deux temps, et dans quel sens l'équilibre se déplace-t-il ?
 
 ::: exemple Interpréter la compression, puis prévoir la détente
 
-1. À la compression, le volume diminue sans qu'aucune réaction n'ait eu le temps de se produire : les quantités de matière sont inchangées, donc [NO₂] = n(NO₂)/V augmente aussitôt, et la teinte, qui croît avec [NO₂], s'intensifie. C'est le saut de la courbe en t₁.
+1. À la compression, le volume diminue sans qu'aucune réaction n'ait eu le temps de se produire : les quantités de matière sont inchangées. L'effet immédiat est double. Toutes les concentrations augmentent, dont [NO₂] = n(NO₂)/V, et la teinte, qui croît avec [NO₂], s'intensifie : c'est le saut de la courbe en t₁. La pression P = n_g·R·T / V augmente aussi, puisque T est constante et que V diminue.
 2. Dans l'équation (1), les constituants gazeux comptent 2 mol à gauche et 1 mol à droite : la réaction directe diminue n_g.
-3. À T et V constants, PV = n_g·R·T : si n_g diminue, P diminue. La réaction directe s'oppose donc à la hausse de pression : c'est elle qui se produit.
+3. Ensuite, à T et au nouveau volume constants, P = n_g·R·T / V : si n_g diminue, P diminue. La réaction directe s'oppose donc à la hausse de pression : c'est elle qui se produit.
 4. Elle consomme NO₂ : [NO₂] baisse après le saut et la teinte s'éclaircit, jusqu'au nouveau palier c₂. Ce palier reste au-dessus de c₁ : la réaction atténue la hausse de pression sans l'annuler.
 5. Pour une détente, la pression tend à diminuer : c'est la réaction qui augmente n_g, soit N₂O₄ → 2 NO₂, qui se produit. La teinte pâlit d'abord par dilution immédiate, puis fonce un peu.
 
@@ -37,12 +37,12 @@ Cas : 3 H₂(g) + N₂(g) ⇄ 2 NH₃(g) compte 4 mol de gaz à gauche et 2 à d
 Cas limite : seuls les constituants gazeux comptent. Dans CaCO₃(s) ⇄ CaO(s) + CO₂(g), il y a 0 mol de gaz à gauche et 1 mol à droite : une hausse de pression favorise la réaction inverse.
 :::
 
-::: verifie À toi : un autre équilibre gazeux
-À température constante, on comprime le système fermé 2 CO(g) + O₂(g) ⇄ 2 CO₂(g) à l'équilibre. Dans quel sens se déplace l'équilibre ?
+::: verifie À toi : une détente
+À température constante, on augmente le volume du système fermé 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) à l'équilibre. Dans quel sens se déplace l'équilibre ?
 
 ---
 
-Les constituants gazeux comptent 3 mol à gauche (2 + 1) et 2 mol à droite. Une hausse de pression fait se produire la réaction qui diminue n_g : c'est la réaction directe, 2 CO + O₂ → 2 CO₂.
+La pression diminue. La réponse est la réaction qui augmente n_g. Les constituants gazeux comptent 3 mol à gauche (2 + 1) et 2 mol à droite : c'est la réaction inverse, 2 SO₃ → 2 SO₂ + O₂.
 :::
 
 ::: retenir
@@ -81,12 +81,12 @@ Que devient le thiocyanate ajouté, et que se passerait-il si l'on faisait dispa
 Cas limite : la loi ne vaut que si la perturbation ne modifie nettement qu'une seule concentration. Verser un grand volume d'eau dilue toutes les espèces dissoutes à la fois : elle ne s'applique plus (notion 5).
 :::
 
-::: verifie À toi : un autre équilibre en solution
-La solution rose Co(H₂O)₆²⁺ + 4 Cl⁻ ⇄ CoCl₄²⁻ + 6 H₂O contient aussi l'ion CoCl₄²⁻, bleu. On ajoute quelques gouttes d'acide chlorhydrique concentré, qui apporte des ions Cl⁻. Dans quel sens se déplace l'équilibre, et que devient la teinte ?
+::: verifie À toi : un précipité et sa solution
+Du précipité bleu d'hydroxyde de cuivre (II) est en équilibre avec sa solution : Cu(OH)₂(sd) ⇄ Cu²⁺ + 2 HO⁻. On ajoute quelques gouttes d'ammoniac, qui transforme des ions Cu²⁺ en ions complexes Cu(NH₃)₄²⁺. Dans quel sens se déplace l'équilibre, et que devient le précipité ?
 
 ---
 
-[Cl⁻] augmente : la réaction qui diminue [Cl⁻] se produit, c'est la réaction directe, qui consomme Cl⁻ et forme CoCl₄²⁻. La solution bleuit.
+La réaction annexe fait diminuer [Cu²⁺] : la réponse est la réaction qui forme Cu²⁺, la réaction directe. Une partie du précipité, ou sa totalité, se dissout.
 :::
 
 ::: retenir
@@ -125,12 +125,12 @@ Cas : pour la réaction directe exothermique de la synthèse de NH₃, une hauss
 Cas limite : l'estérification est athermique : la température n'est pas un facteur d'équilibre pour elle et ne modifie que la vitesse.
 :::
 
-::: verifie À toi : la synthèse de l'ammoniac
-La réaction directe de N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g) est exothermique. À pression constante, on chauffe le système fermé à l'équilibre. Dans quel sens se déplace l'équilibre ?
+::: verifie À toi : le pentachlorure de phosphore
+La réaction directe de PCl₅(g) ⇄ PCl₃(g) + Cl₂(g) est endothermique. À pression constante, on refroidit le système fermé à l'équilibre. Dans quel sens se déplace l'équilibre ?
 
 ---
 
-Une hausse de température fait se produire la réaction endothermique. La réaction directe est exothermique, donc l'inverse est endothermique : l'équilibre se déplace dans le sens inverse, NH₃ se décompose.
+Une baisse de température fait se produire la réaction exothermique. La réaction directe est endothermique, donc l'inverse est exothermique : PCl₅ se reforme.
 :::
 
 ::: retenir
@@ -175,11 +175,11 @@ Cas limite : si la pression et la température varient en même temps, les deux 
 :::
 
 ::: verifie À toi : deux facteurs à la fois
-Pour 2 NO₂ ⇄ N₂O₄, de réaction directe exothermique, on comprime le système fermé et on le chauffe en même temps. La loi de modération permet-elle de prévoir le sens de déplacement ?
+La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. On refroidit le système à l'équilibre et l'on y ajoute en même temps du trioxyde de soufre SO₃. La loi de modération permet-elle de prévoir le sens de déplacement ?
 
 ---
 
-Non. La compression favorise la réaction directe, qui diminue n_g, tandis que le chauffage favorise la réaction inverse, endothermique : les deux réponses s'opposent. La loi ne vaut que si un seul facteur varie.
+Non. Le refroidissement favorise la réaction directe, exothermique, tandis que l'ajout de SO₃ favorise la réaction inverse, qui le consomme : les deux réponses s'opposent. La loi ne vaut que si un seul facteur varie.
 :::
 
 ::: retenir
@@ -222,12 +222,12 @@ Cas : en ajoutant SCN⁻, on augmente le dénominateur de Π, donc Π < K et le 
 Cas limite : pour l'équilibre (2), diluer en multipliant le volume par n multiplie Π par n, quel que soit n > 1 : une dilution déplace toujours cet équilibre dans le sens inverse.
 :::
 
-::: verifie À toi : diluer une solution de cobalt
-Pour Co(H₂O)₆²⁺ + 4 Cl⁻ ⇄ CoCl₄²⁻ + 6 H₂O, on dilue par 2 la solution à l'équilibre. Écrire Π (l'eau est le solvant), dire par quel facteur il est multiplié, puis donner le sens d'évolution.
+::: verifie À toi : diluer un complexe de cuivre
+Pour Cu²⁺ + 4 NH₃ ⇄ Cu(NH₃)₄²⁺, on multiplie par 3 le volume de la solution à l'équilibre en ajoutant de l'eau. Écrire Π, dire par quel facteur il est multiplié, puis donner le sens d'évolution.
 
 ---
 
-Π = [CoCl₄²⁻] / ([Co(H₂O)₆²⁺]·[Cl⁻]⁴). Le numérateur est divisé par 2, le dénominateur par 2 × 2⁴ = 32 : Π est multiplié par 32/2 = 16. Donc Π > K et le système évolue dans le sens inverse, vers Co(H₂O)₆²⁺ : la solution vire au rose.
+Π = [Cu(NH₃)₄²⁺] / ([Cu²⁺]·[NH₃]⁴). Le numérateur est divisé par 3, le dénominateur par 3 × 3⁴ = 243 : Π est multiplié par 243/3 = 81. Donc Π > K et le système évolue dans le sens inverse, vers Cu²⁺ et NH₃.
 :::
 
 ::: retenir
@@ -262,12 +262,12 @@ Cas : si l'on sait la réaction directe endothermique, une baisse de τ_f d'un �
 Cas limite : pour une solution, dont le volume reste pratiquement inchangé, juste après un changement de température la composition et les concentrations n'ont pas encore bougé, donc Π garde sa valeur alors que K a changé. Pour une réaction directe exothermique que l'on chauffe, K diminue et Π > K : le système évolue dans le sens inverse.
 :::
 
-::: verifie À toi : un autre gaz
-Pour A(g) ⇄ B(g) + C(g), à pression constante, τ_f = 0,20 à 300 K et τ_f = 0,35 à 350 K. La réaction directe est-elle exothermique ou endothermique ?
+::: verifie À toi : lire une constante
+Pour un équilibre X(g) ⇄ 2 Y(g), la constante vaut K = 5,0·10⁻² à 600 K et K = 2,0·10⁻² à 700 K (valeurs d'illustration). La réaction directe est-elle exothermique ou endothermique ?
 
 ---
 
-τ_f augmente avec la température : la hausse de température favorise la réaction directe. Elle fait se produire la réaction endothermique, donc la réaction directe est endothermique.
+K diminue quand la température augmente : la hausse de température défavorise la réaction directe. Elle fait se produire la réaction endothermique, qui est donc la réaction inverse : la réaction directe est exothermique.
 :::
 
 ::: retenir
@@ -318,11 +318,11 @@ Tableau d'avancement de la réaction qui se produit, ici la réaction inverse CO
 :::
 
 ::: verifie À toi : un autre ajout
-Même équilibre (4), mêmes quantités. On ajoute cette fois 0,20 mol de Cl₂ au lieu de CO. Calculer Π juste après l'ajout et donner le sens d'évolution.
+Même équilibre (4), mêmes quantités. On ajoute cette fois 0,16 mol de COCl₂. Calculer Π juste après l'ajout et donner le sens d'évolution.
 
 ---
 
-Après l'ajout, n(Cl₂) = 0,40 mol, soit [Cl₂] = 0,20 mol·L⁻¹, les autres concentrations étant [COCl₂] = 0,080 et [CO] = 0,10 mol·L⁻¹. Π = 0,10 × 0,20 / 0,080 = 0,25 > K = 0,125 : le système évolue dans le sens inverse.
+Après l'ajout, n(COCl₂) = 0,32 mol, soit [COCl₂] = 0,16 mol·L⁻¹, les autres concentrations restant [CO] = [Cl₂] = 0,10 mol·L⁻¹. Π = 0,10 × 0,10 / 0,16 = 0,0625 < K = 0,125 : le système évolue dans le sens direct, qui consomme COCl₂.
 :::
 
 ::: retenir
@@ -365,12 +365,12 @@ Taux d'avancement final de la synthèse (5), mélange de départ stœchiométriq
 Cas limite : pour une réaction athermique comme l'estérification, la température ne change pas τ_f : on chauffe seulement pour aller plus vite.
 :::
 
-::: verifie À toi : le méthanol
-La synthèse CO(g) + 2 H₂(g) ⇄ CH₃OH(g) est exothermique. Quelles conditions de température et de pression donnent le meilleur taux d'avancement final, et pourquoi n'utilise-t-on pas la température la plus basse possible ?
+::: verifie À toi : le trioxyde de soufre
+La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. Son taux d'avancement final est meilleur à 25 °C qu'à 427 °C, et pourtant l'industrie travaille vers 500 °C. Pourquoi ?
 
 ---
 
-La réaction directe est exothermique et diminue n_g (3 mol de gaz à gauche, 1 à droite) : le meilleur τ_f s'obtient à basse température et à forte pression. À très basse température la réaction est trop lente pour atteindre l'équilibre en un temps raisonnable, d'où une température plus élevée et un catalyseur.
+La réaction directe est exothermique : une basse température donne un meilleur τ_f, mais la réaction y est trop lente pour atteindre l'équilibre en un temps raisonnable. On élève la température pour la vitesse, au prix d'un rendement moindre.
 :::
 
 ::: retenir
