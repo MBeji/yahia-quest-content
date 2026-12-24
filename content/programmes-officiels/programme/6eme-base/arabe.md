@@ -4,12 +4,13 @@
 
 > **Source** : guide enseignant `501603P00.pdf` (`cnp-officiel/manuels/asasi/c6/enseignant/`) — titre réel imprimé sur la page de garde : « **دليل المعلّم في اللّغة العربيّة — السّنة السّادسة من التّعليم الأساسي** » (Guide du maître en langue arabe — 6e année de l'enseignement de base). Auteurs (تأليف) : **محرز بلعيد · حكيم بنعبادة · سامي الجازي · خالد التّمزرطي · نافع العبدلي** ; تقييم (évaluation) : **عزّ الدّين الرزقي · منية قارة بيبان · مسعود الماجري**. Éditeur : المركز الوطني البيداغوجي · وزارة التربية · الجمهوريّة التّونسيّة. الرمز : **501 603**. 128 p. (PDF, A4 portrait).
 > **⚠️ Le titre annoncé par la consigne (« الدليل المرجعي في قواعد اللغة ») n'est PAS le titre réel** : c'est un **دليل المعلّم** (guide du maître), pas un « دليل مرجعي ». Mais la consigne a raison sur le **fond** : ce guide est **fortement orienté قواعد/grammaire** — son cœur théorique (المفاهيم النّظريّة, p.13–24) est un précis de grammaire/morphologie/orthographe, et son volet pratique (p.33–36) **détaille la progression annuelle des faits de langue, unité par unité**. (Voir §6.)
-> **Pages lues** (numéros **imprimés** ≈ PDF) : page de garde (PDF 1) ; **مقدّمة** p.3 ; **intercalaire الجانب النظريّ** (sommaire des 4 sections) p.4 ; **I. نظام الوحدات** p.5–9 (مفهوم الوحدة p.5, شروط/مكوّنات p.6–7, **مراحل درس قواعد اللّغة : أستكشف / ألاحظ وأستنتج / أتدرّب / أدمج** p.8–9) ; **II. المقاربة بالكفايات في مجال اللّغة العربيّة** p.10–12 (مفهوم الكفاية, كفاية المادّة : التواصل الشفوي / إنتاج النصوص / **استعمال قواعد اللّغة** p.12) ; **III. أهمّ المفاهيم النّظريّة الواردة بالبرنامج = noyau grammaire** : **استعمال قواعد اللّغة → القرائن (لفظيّة : أ الإعراب / ب الرّتبة / ج المطابقة / **د الصّيغة** ; معنويّة) p.13** ; **الفعل** (الماضي/المضارع/الأمر, اللازم/المتعدّي), **الاسم** (الجامد : اسم الذات/اسم المعنى/المصدر ; المشتقّ : اسم الفاعل/اسم المفعول/المصدر) p.14 ; **الأوزان** (المجرّد/المزيد) + **رسم الهمزة في أوّل/آخر الكلمة** + تصريف النّاقص (سعى/مشى/رضي/دعا) p.15–18 ; **المركّبات** (بالتمييز, المركّب النحويّ الإسناديّ) + **علامات الإعراب** p.15–16 ; **التواصل الشفوي** (القراءة الواصلة, المقام) p.18 ; **القراءة والإنتاج الكتابيّ** (المقطع السّردي : بنية ثلاثيّة/خماسيّة, مسار التحسين/الانحطاط ; المقطع الوصفيّ ; الحواريّ ; التوجيهيّ) p.19–24 ; **VI. المسار التشخيصيّ / التقييم** p.25–32 (معايير التواصل الشفوي p.25, القراءة p.26, الإنتاج الكتابيّ + جدول توزيع الأعداد /20 p.27, **سلّم التملّك + حجم النصوص (tableau par année) p.28**, شبكات إصلاح الإنتاج الكتابيّ p.29–31, **معايير التقييم في استعمال قواعد اللّغة** p.32) ; **الجانب العملي** : **1. توزيع الكفايات والأهداف على الوحدات** (calendrier annuel : 6 وحدات, أكتوبر→جوان) p.33, **القراءة par unité** p.34, **استعمال قواعد اللّغة par unité (الوحدة 1→6) = LA progression grammaticale** p.35, **الإنتاج الكتابيّ par unité** p.36 ; **خارطة الوحدات** : intercalaire p.37 + **les 6 cartes d'unité, transcrites cellule par cellule** — و1 p.38–39, و2 p.40–41, و3 p.42–43, و4 p.44–45, و5 p.46–47, و6 p.48–49 (§2 bis) ; intercalaires **تقديم الوحدة الأولى** p.50 et **مذكّرات القراءة** p.51 ; **les 8 مذكّرات القراءة de l'unité 1** p.52–63 (§2 ter) ; **مذكّرات الإنتاج الكتابيّ** p.64–72, **مذكّرات قواعد اللّغة** p.73–83 et **l'الإدماج** (texte + مذكّرة) p.84–87 (§2 quater) ; **وضعيّات تقييم الوحدات** p.88–127 et le **فهرس** p.128 (§2 quinquies). **Le guide est désormais lu de bout en bout (128/128 p.)** ; le détail de ce qui est transcrit cellule par cellule et de ce qui l'est au niveau du gabarit est dit en §6. **Offset printed↔PDF ≈ 0** au front lu. **Transcrit le** : 2026-06-28 (p.1–39) ; **complété le 2026-07-26** (p.40–128 : les six cartes d'unité, les intercalaires et les مذكّرات القراءة de l'unité 1) ; **audité au source le 2026-09-19** (R-7, portée intégrale). **Statut** : transcription **vérifiée** — **11 écarts constatés et corrigés** le 2026-09-19, dont une **contradiction p.35 ↔ cartes affirmée trois fois et inexistante**. « Fidèle » se dit **après** relecture au source, pas à la place : le détail dans le §6 « Audit R-7 ».
-> **Second canal — les manuels ÉLÈVES, ouverts le 2026-09-21** : `101611P00` « **عالم القراءة — كتاب النّصوص** » (224 p.) et `101612P00` « **عالم الكتابة — كتاب التّمارين** » (248 p.), mêmes auteurs et mêmes évaluateurs que le guide, **sans équipe de تنقيح** — donc **même édition** que lui (la refonte de septembre 2006 vise « المرحلة الإعداديّة », pas le primaire : constaté, §2 sexies). **Pages lues à l'image** : `101612` → 1, 2, 3, 96, 100, 103, 125, 206, 225, **246–248 (الفهرس)** = 12/248 ; `101611` → 1, 2, **220–222 (الفهرس)** = 5/224. C'est un **relevé de فهرس + sondage**, pas une transcription : ce que ces pages établissent et ce qu'elles n'établissent pas est dit au **§2 sexies**. ⚠️ **Conséquence assumée sur le registre** : `suivi/6eme-base.json` passe de `validee-r7` à **`partielle`**. L'audit R-7 du 2026-09-19 reste vrai **du guide** (lu à 100 %, son bloc `r7` est conservé) ; mais le corpus déclaré compte désormais deux sources lues à 5 % et 2 %, et un « validé » sur un corpus à trous est une fausse déclaration. `profondeur` reste **`generation`** : les 13 chapitres servis sont **tous** au programme.
-> **🆕 Troisième canal — la source NON DÉCLARÉE, ouverte le 2026-09-22** : `501604P00` « **مدوّنة القسم — السّنة السادسة من التعليم الأساسي** » (**299 p.**, 12,2 Mo, المركز الوطني البيداغوجي, ni auteurs ni date imprimés) — **le plus gros des quatre documents du couple, jamais ouvert par personne.** **Verdict : ce n'est PAS le programme** (contrairement à `501405P00` en 4ᵉ) **et pas non plus un simple cahier de remédiation** (contrairement à `501506P00` en 5ᵉ) : c'est le **cahier de bord différencié de la classe** — **72 مذكّرات** (4 types × 3 activités × 6 unités) qui se déclarent elles-mêmes « تساير ترتيب الدروس والكفايات المنصوص عليها بكتابي التلميذ » (p.3). Elle **n'ajoute aucune notion** mais **confirme le §2 sur un troisième canal** (ses bandeaux SONT les أهداف مميّزة de la table p.35) et **porte les exercices des deux strates que le contenu ne sert pas** (24 مذكّرات de lecture + 24 d'écriture). ➡️ **§2 septies.**
-> **🆕 La couche texte des quatre PDF EST décodable — la mention « inexploitable » du §2 sexies était fausse** : polices `AXt*` à encodage propriétaire, table glyphe→lettre bâtie sur deux pages lues à l'image puis **validée sur quatre vérités-terrain** (dont le فهرس de `101612` transcrit à l'image le 2026-09-21 par une autre session). **Les 899 pages des quatre sources sont désormais décodées et interrogeables** ; les harakat ne le sont pas, et toute citation vocalisée de ce lot vient d'une lecture à l'image. Recette, validations et **six limites dures** : **§7**.
-> **Pages lues à l'image pour le lot du 2026-09-22** : `501604` → 1, 3, 94 ; `101611` → 220, 221, 222 (le فهرس complet, 64 textes avec auteurs et pages) ; `101612` → 97. **Pages lues au corps via le décodage** : `501604` 1–299, `101611` 1–224, `101612` 1–248, `501603` 1–128 — dont 7 leçons de `101612` (p.21, 47, 50, 63, 96–99, 111) et le نصّ 1 de `101611` (ص 3–5) relus en détail. Ce qui **n'est pas** transcrit est dit au **§7 bis**.
-> **Langue d'enseignement** : `ar` (monolingue — langue d'instruction officielle). **gradeSlug** : `6eme-base`. **subject id** : `arabic-6eme` — **existe et sert 13 chapitres** (l'état « absent » que portaient les §4/§5/§6 datait du 2026-07-26 ; corrigé le 2026-09-21).
+> **Pages lues** (numéros **imprimés** ≈ PDF) : page de garde (PDF 1) ; **تقديم** p.3 ; **intercalaire الجانب النظريّ** (sommaire des 4 sections) p.4 ; **I. نظام الوحدات** p.5–9 (مفهوم الوحدة p.5, شروط/مكوّنات p.6–7, **مراحل درس قواعد اللّغة : أستكشف / ألاحظ وأستنتج / أتدرّب / أدمج** p.8–9) ; **II. المقاربة بالكفايات في مجال اللّغة العربيّة** p.10–12 (مفهوم الكفاية, كفاية المادّة : التواصل الشفوي / إنتاج النصوص / **استعمال قواعد اللّغة** p.12) ; **III. أهمّ المفاهيم النّظريّة الواردة بالبرنامج = noyau grammaire** : **استعمال قواعد اللّغة → القرائن (لفظيّة : أ الإعراب / ب الرّتبة / ج المطابقة / **د الصّيغة** ; معنويّة) p.13** ; **الفعل** (الماضي/المضارع/الأمر, اللازم/المتعدّي), **الاسم** (الجامد : اسم الذات/اسم المعنى/المصدر ; المشتقّ : اسم الفاعل/اسم المفعول/المصدر) p.14 ; **الأوزان** (المجرّد/المزيد) + **رسم الهمزة في أوّل/آخر الكلمة** + تصريف النّاقص (سعى/مشى/رضي/دعا) p.15–18 ; **المركّبات** (بالتمييز, المركّب النحويّ الإسناديّ) + **علامات الإعراب** p.15–16 ; **التواصل الشفوي** (القراءة الواصلة, المقام) p.18 ; **القراءة والإنتاج الكتابيّ** (المقطع السّردي : بنية ثلاثيّة/خماسيّة, مسار التحسين/الانحطاط ; المقطع الوصفيّ ; الحواريّ ; التوجيهيّ) p.19–24 ; **VI. المسار التشخيصيّ / التقييم** p.25–32 (معايير التواصل الشفوي p.25, القراءة p.26, الإنتاج الكتابيّ + جدول توزيع الأعداد /20 p.27, **سلّم التملّك + حجم النصوص (tableau par année) p.28**, شبكات إصلاح الإنتاج الكتابيّ p.29–31, **معايير التقييم في استعمال قواعد اللّغة** p.32) ; **الجانب العملي** : **1. توزيع الكفايات والأهداف على الوحدات** (calendrier annuel : 6 وحدات, أكتوبر→جوان) p.33, **القراءة par unité** p.34, **استعمال قواعد اللّغة par unité (الوحدة 1→6) = LA progression grammaticale** p.35, **الإنتاج الكتابيّ par unité** p.36 ; **خارطة الوحدات** : intercalaire p.37 + **les 6 cartes d'unité, transcrites cellule par cellule** — و1 p.38–39, و2 p.40–41, و3 p.42–43, و4 p.44–45, و5 p.46–47, و6 p.48–49 (§2 bis) ; intercalaires **تقديم الوحدة الأولى** p.50 et **مذكّرات القراءة** p.51 ; **les 8 مذكّرات القراءة de l'unité 1** p.52–63 (§2 ter) ; **مذكّرات الإنتاج الكتابيّ** p.64–72, **مذكّرات قواعد اللّغة** p.73–83 et **l'الإدماج** (texte + مذكّرة) p.84–87 (§2 quater) ; **وضعيّات تقييم الوحدات** p.88–127 et le **فهرس** p.128 (§2 quinquies). **Le guide est désormais lu de bout en bout (128/128 p.)** ; le détail de ce qui est transcrit cellule par cellule et de ce qui l'est au niveau du gabarit est dit en §6. **Offset printed↔PDF ≈ 0** au front lu. **Transcrit le** : 2026-06-28 (p.1–39) ; **complété le 2026-07-26** (p.40–128 : les six cartes d'unité, les intercalaires et les مذكّرات القراءة de l'unité 1) ; **audité au source le 2026-09-19** (R-7, portée intégrale). **Statut** : transcription **vérifiée** — **11 écarts constatés et corrigés** le 2026-09-19, dont une **contradiction p.35 ↔ cartes affirmée trois fois et inexistante**. « Fidèle » se dit **après** relecture au source, pas à la place : le détail dans le §6 « Audit R-7 ».
+> **Relu à l'image en entier le 2026-12-24** (128/128 p.) : le noyau théorique, les critères et le barème (§ 3.1 à 3.4) sont retranscrits, et cinq erreurs de fond hors § 3 corrigées (§ 6, « Sondage du 2026-12-24 »).
+> **Manuels élèves** : `101612P00` « **عالم الكتابة — كتاب التّمارين** » (248 p.) et `101611P00` « **عالم القراءة — كتاب النّصوص** » (224 p.), même édition que le guide (§ 2 sexies). **Lus à l'image en entier le 2026-12-24**, décrits activité par activité aux § 2 undecies (31 leçons de قواعد), § 2 duodecies (24 leçons d'إنتاج et 6 إدماج) et § 2 terdecies (64 textes).
+> **Cahier de la classe** : `501604P00` « **مدوّنة القسم — السّنة السادسة من التعليم الأساسي** » (299 p., ni auteurs ni date imprimés) : 72 مذكّرات différenciées qui suivent les leçons des deux manuels, sans notion nouvelle (§ 2 septies). **Lu à l'image en entier le 2026-12-24**, décrit au § 2 quaterdecies.
+> **Couche texte** : les quatre PDF ont des polices à encodage propriétaire, décodées le 2026-09-22 (§ 7). Une absence établie sur ce texte décodé n'est pas une preuve : plusieurs l'ont démenti à l'image (§ 5 bis B et E, § 6).
+> **Statut** : **complète**, à profondeur de génération. Les 899 pages des quatre sources sont lues à l'image. Ce qui reste volontairement absent est dit au § 7 bis.
+> **Langue d'enseignement** : `ar` (monolingue — langue d'instruction officielle). **gradeSlug** : `6eme-base`. **subject id** : `arabic-6eme` — **sert 19 chapitres** : 13 de قواعد et de رسم, 6 de lecture et d'écriture.
 
 ## 1. Cadre & compétences (الكفايات / المقاربة بالكفايات)
 
@@ -100,18 +101,18 @@ Tableau « توزيع الكفايات والأهداف المميّزة على 
 ### Activité : **القراءة وفهم المقروء** (lecture-compréhension) — كفاية المادّة + table par unité p.34
 
 - **كفاية المادّة** (p.34) : « **يقرأ نصوصا متنوّعة موظّفا قدراته في بناء المعنى** ». Les **13 أهداف مميّزة** (p.34, numérotés 1→13 sur la page, la cellule 6/7 étant fusionnée), **verbatim** :
-  1. يقرأ المكتوب قراءة منغّمة للتّعبير عن المعاني الواردة فيه.
-  2. يقرأ جزءا من المكتوب قراءة جهريّة للاستدلال به على رأي أبداه.
-  3. يقرأ المكتوب قراءة صامتة سريعة محدّدة بزمن لاستجلاء معان وجمع قرائن
-  4. يشرح مفردات وعبارات حسب السّياق الّذي وردت فيه.
-  5. يستخرج الفكر ويصنّفها إلى رئيسيّة وفرعيّة.
-     6/7. يتعرّف القرائن المتواترة المميّزة لنصّ أو لمقطع منه. / يتعرّف نوع النّصّ أو المقطع.
-  6. يختزل النّصّ دون الإخلال بمعناه العامّ.
-  7. يلخّص النّصّ دون الإخلال بمعناه العامّ.
-  8. يعبّر عن تذوّقه لمواطن الجمال في النّصّ ويستدلّ على ذلك بقرائن لفظيّة.
-  9. يحلّل بضع القضايا الّتي يطرحها النّصّ.
-  10. يبدي رأيه في القضايا المطروحة
-  11. يقترح حلولا للقضايا.
+  - n° 1 — يقرأ المكتوب قراءة منغّمة للتّعبير عن المعاني الواردة فيه.
+  - n° 2 — يقرأ جزءا من المكتوب قراءة جهريّة للاستدلال به على رأي أبداه.
+  - n° 3 — يقرأ المكتوب قراءة صامتة سريعة محدّدة بزمن لاستجلاء معان وجمع قرائن
+  - n° 4 — يشرح مفردات وعبارات حسب السّياق الّذي وردت فيه.
+  - n° 5 — يستخرج الفكر ويصنّفها إلى رئيسيّة وفرعيّة.
+  - n° 6/7 — يتعرّف القرائن المتواترة المميّزة لنصّ أو لمقطع منه. / يتعرّف نوع النّصّ أو المقطع.
+  - n° 8 — يختزل النّصّ دون الإخلال بمعناه العامّ.
+  - n° 9 — يلخّص النّصّ دون الإخلال بمعناه العامّ.
+  - n° 10 — يعبّر عن تذوّقه لمواطن الجمال في النّصّ ويستدلّ على ذلك بقرائن لفظيّة.
+  - n° 11 — يحلّل بضع القضايا الّتي يطرحها النّصّ.
+  - n° 12 — يبدي رأيه في القضايا المطروحة
+  - n° 13 — يقترح حلولا للقضايا. _(coquille du guide : « يقتح »)_
 - **Bornes** : ✅ compréhension de textes **longs** (cf. حجم النصوص §3), idées rangées (رئيسيّة/فرعيّة), reconnaissance du **type de texte/passage** (سرديّ/وصفيّ/حواريّ/توجيهيّ), inférence, avis **justifié par des indices**. ⛔ commentaire littéraire argumenté autonome.
 
 ### Activité : **الإنتاج الكتابيّ** (production écrite) — كفاية المادّة + table par unité p.36
@@ -1245,7 +1246,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة الأولى (leçons 1 → 5)
 
-##### L1 — ٱلِاسْمُ ٱلْمُعَرَّفُ بِٱلْإِضَافَةِ (p.3–5)
+#### L1 — ٱلِاسْمُ ٱلْمُعَرَّفُ بِٱلْإِضَافَةِ (p.3–5)
 
 - **Bandeau** : « أميّز الأسماء النّكرة من الأسماء المعارف »
 - **Encadré** (p.4, أستنتج, question « بِمَاذَا يُعَرَّفُ ٱلِاسْمُ ٱلنَّكِرَةُ ؟ ») : « يُعَرَّفُ ٱلِاسْمُ ٱلنَّكِرَةُ إِذَا أُضِيفُ إِلَى …… أَوْ …… أَوْ …… مِثْلَ : شَارِعٌ ← شَارِعُنَا ؛ كِتَابٌ ← كِتَابُ ٱلْعُلُومِ ؛ مَدِينَةٌ ← مَدِينَةُ تُونِسَ. » Trous `(déduit, des trois exemples)` : ضمير / اسم معرّف بـ«الـ» / اسم علم.
@@ -1263,7 +1264,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas d'إضافة à un démonstratif ou relatif ; le cas مضاف إلى نكرة est présent dans le texte, jamais nommé ; la chute du tanwin et du ن n'est pas énoncée.
 - **Coquilles** : « إِذَا أُضِيفُ » (ضمّة finale au lieu de أُضِيفَ).
 
-##### L2 — ضَمَائِرُ ٱلْجَرِّ (p.6–8)
+#### L2 — ضَمَائِرُ ٱلْجَرِّ (p.6–8)
 
 - **Bandeau** : « أُميّز الأسماء النكرة من الأسماء المعارف »
 - **Encadré** (p.6, أستنتج) : « – تَكُونُ وَظِيفَةُ ضَمِيرِ ٱلْجَرِّ ٱلْمُتَّصِلِ بـِ …… مُضَافًا إِلَيْهِ. – تَكُونُ وَظِيفَةُ ضَمِيرِ ٱلْجَرِّ ٱلْمُتَّصِلِ بِحَرْفِ ٱلْجَرِّ …… . » `(déduit)` : الاسم / مجرورًا (بحرف الجرّ).
@@ -1282,7 +1283,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pronoms suffixes seulement ; ni « في محلّ جرّ » ni « مبنيّ ». Le changement ـهُ/ـهِ n'est pas énoncé, seulement pratiqué.
 - **Coquilles** : « ثَلاَثَةَ ضَمَائِرَ جَرٍّ » (فتحة sans إضافة : ضَمَائِرِ attendu, forme correcte à la leçon 3).
 
-##### L3 — ضَمَائِرُ ٱلنَّصْبِ (p.9–11)
+#### L3 — ضَمَائِرُ ٱلنَّصْبِ (p.9–11)
 
 - **Bandeau** : « أميّز الاسماء النّكرة من الاسماء المعارف »
 - **Encadré** (p.10) : « – ضَمِيرُ ٱلنَّصْبِ يُعَوِّضُ …… – يَتَّصِلُ ضَمِيرُ ٱلنَّصْبِ بِفِعْلٍ فَتَكُونُ وَظِيفتُهُ …… – يَتَّصِلُ ضَمِيرُ ٱلنَّصْبِ بِنَاسِخٍ فَتَكُونُ وَظِيفتُهُ …… » `(déduit)` : اسمًا منصوبًا / مفعولًا به / اسم النّاسخ (les deux derniers termes sont imprimés dans le tableau p.11).
@@ -1300,7 +1301,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas d'exposé sur إيّا (إِيَّايَ n'est qu'au texte p.7) ; pas de « نون الوقاية » bien que رافقنـي / يخفني l'emploient ; seuls إنّ، لكنّ، لأنّ servent de support.
 - **Coquilles** : bandeau « الاسماء » sans hamza (deux fois) ; « إلى صنفين » pour un tableau à quatre colonnes ; تَخْتَلفُ sans كسرة p.10.
 
-##### L4 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَنْصُوبِ مِنَ ٱلْمُضَاعَفِ (مُجَرَّدًا وَمَزِيدًا) (p.12–16)
+#### L4 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَنْصُوبِ مِنَ ٱلْمُضَاعَفِ (مُجَرَّدًا وَمَزِيدًا) (p.12–16)
 
 - **Bandeau** : « أصرّف الفعل الثّلاثيّ مجرّدًا ومزيدا في الماضي والمضارع والأمر »
 - **Encadrés**
@@ -1323,7 +1324,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : outils de la consigne أنْ، لنْ، كيْ، حتّى ; لِـ paraît dans le texte 4 (لأفكّ، لنفكّ) sans être listé. « مزيد » n'est exercé que par استعدّ et تمدّد, sans règle propre ; pas de définition du مضاعف.
 - **Coquilles** : numérotation 1 – 1 – 3 (pas de 2) ; lettres ج – هـ (pas de د) ; « كَأَنَّكُمَا جَرِيحَيْنِ » (جريحان attendu) ; « فِي فِقْرَةً » ; « الظِّباء … كأنّكم » (accord au masculin humain) ; consigne 4-ج « الجرذان تخاطب » mais texte « أَرَى » au singulier.
 
-##### L5 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَجْزُومِ وَصِيغَةُ ٱلْأَمْرِ مِنَ ٱلْمُضَاعَفِ (مُجَرَّدًا وَمَزِيدًا) (p.17–20)
+#### L5 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَجْزُومِ وَصِيغَةُ ٱلْأَمْرِ مِنَ ٱلْمُضَاعَفِ (مُجَرَّدًا وَمَزِيدًا) (p.17–20)
 
 - **Bandeau** : « أصرّف الفعل الثّلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر »
 - **Encadrés**
@@ -1349,7 +1350,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة الثّانية (leçons 6 → 11)
 
-##### L6 — صِيغَةُ ٱلْمَاضِي مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.21–24)
+#### L6 — صِيغَةُ ٱلْمَاضِي مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.21–24)
 
 - **Bandeau** : « أصرّف الفعل الثّلاثي مجرّدا ومزيدا في الماضي والمضارع والأمر »
 - **Encadré** (p.23, « أُلاَحِظُ وَأَسْتَنْتِجُ », complet, sans trou) : « 1 – الفعل ٱلنَّاقص نَوْعَانِ : – نَاقِصٌ وَاوِيٌّ (دَنَا) – نَاقِصٌ يَائِيٌّ (جَرَى). 2 – يَكُونُ ٱلنَّاقصُ عَلَى وَزْنِ : – فَعَلَ (سَعَى، دَنَا) – فَعِلَ (رَضِيَ، خَشِيَ). 3 – تَصْرِيفُ ٱلْفِعْلِ ٱلنَّاقِصِ فِي ٱلْمَاضِي : * وَزْنُ فَعَلَ : تَكُونُ عَيْنُ ٱلْفِعْلِ مَفْتُوحَةً مَعَ جَمِيعِ ٱلضَّمَائِرِ (نَجَا، نَجَوَا) * وَزْنُ فَعِلَ : تَكُونُ عَيْنُ ٱلْفِعْلِ مَكْسُورَةً مَعَ جَمِيعِ ٱلضَّمَائِرِ بِٱسْتِثْنَاءِ « هُمْ » (رَضُوا). »
@@ -1369,7 +1370,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la chute de la lettre faible (رمتْ، رمَوْا) n'est **pas** énoncée ; le مزيد (اشترى، لاقى، احتوى، أنسى) est pratiqué sans règle.
 - **Coquilles** : titre courant « الثّلاثي » sans شدّة finale ; aucune qui change le sens.
 
-##### L7 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَرْفُوعِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ (مُجَرَّدًا وَمَزِيدًا) (p.25–29)
+#### L7 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَرْفُوعِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ (مُجَرَّدًا وَمَزِيدًا) (p.25–29)
 
 - **Bandeau** : « أُصَرِّفُ الفعل الثّلاثيّ مجرّدًا وَمَزِيدًا فِي الْمَاضِي والمضارع والأمر »
 - **Encadré = tableau de conjugaison** (p.27, أستنتج), groupé par terminaison, avec une colonne « أمثلة من كلّ صنف » :
@@ -1391,7 +1392,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : le tableau n'a que du مجرّد ; aucune règle en phrases ; identité des formes (تدعون pour أنتم/أنتنّ ; ترمين pour أنتِ/أنتنّ) visible dans le groupement, non commentée.
 - **Coquilles** : **نحن ندعو manque** au tableau واويّ ; numéro 2 employé deux fois (p.25, p.26) ; رَضِيَ rangé sous l'en-tête « يائيّ » (racine رضو) ; « فَإِذَا فَتَاةٌ » sans بـ à côté de « فإذا بولدين » ; « فِي ٱلْكَهْفٍ » (tanwin avec «الـ», p.26 ج).
 
-##### L8 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَنْصُوبِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.30–34)
+#### L8 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَنْصُوبِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.30–34)
 
 - **Bandeau** : « أُصرِّف ٱلفعل الثلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر »
 - **Encadré** (p.31, « ألاحظ وأستنتج ») : « حُرُوفُ نَصْبِ ٱلْفِعْلِ ٱلْمُضَارِعِ هِيَ …… » `(déduit de la L4 et des textes)` : أنْ، لنْ، كيْ، حتّى، لِـ.
@@ -1414,7 +1415,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la règle « فتحة apparente sur و/ي, non sur ا » ne se lit que dans le tableau ; لِـ et كي pratiqués, لام non nommé ; مزيد (اشترى، أجرى، اختلى، انحنى، اعتلى) sans paradigme.
 - **Coquilles** : « بَقِي » sans فتحة (p.30) ; **« هم لن يدنوا » et « هم لن يشروا » manquent** aux tableaux ; « ألاحظ وأستنتج » intercalé avant le tableau.
 
-##### L9 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَجْزُومِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.35–38)
+#### L9 — صِيغَةُ ٱلْمُضَارِعِ ٱلْمَجْزُومِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.35–38)
 
 - **Bandeau** : « أصرّف الفعل الثلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر »
 - **Encadré** (p.37) : « مِنْ أَدَوَاتِ جَزْمِ ٱلْفِعْلِ ٱلْمُضَارِعِ …… وَلاَ ٱلنَّاهِيَةُ. » `(déduit)` لَمْ.
@@ -1435,7 +1436,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la chute de la lettre finale (« حذف حرف العلّة ») n'est **jamais formulée** : visible au tableau seulement. لَمَّا et لام الأمر absents.
 - **Coquilles** : هَدَى cité deux fois ; « رَحَى » donné comme verbe type ; le tableau p.35 prévoit une colonne مرفوع sans aucun verbe au texte.
 
-##### L10 — صِيغَةُ ٱلْأَمْرِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.39–41)
+#### L10 — صِيغَةُ ٱلْأَمْرِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ مُجَرَّدًا وَمَزِيدًا (p.39–41)
 
 - **Bandeau** : « أصرّف الفعل الثّلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر »
 - **Encadré = tableau** (p.40, ألاحظ وأستنتج, sans phrase de règle) : ٱلنَّاقِصُ ٱلْوَاوِيُّ : اُدْعُ، اُدْعِي، اُدْعُوَا، اُدْعُوا، اُدْعُونَ | اليائيّ وزن (يَفْعِلُ) : اِرْمِ، اِرْمِي، اِرْمِيَا، اِرْمُوا، اِرْمِينَ | وزن (يَفْعَلُ) : اِبْقَ، اِبْقَيْ، اِبْقَيَا، اِبْقَوْا، اِبْقَيْنَ (imprimé avec une كسرة finale).
@@ -1453,7 +1454,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la règle de formation n'est pas écrite (comparaison ouverte en د) ; la voyelle de همزة الوصل (اُ/اِ) est montrée, non expliquée ; أعطى/أعطِ (همزة قطع) sans remarque.
 - **Coquilles** : « اِبْقَيْنِ » (كسرة au lieu de فتحة) dans le tableau p.40 ; « ٱلسَّيَاقِ » (p.40) ; « لابنته » au 2 : l'énonciateur passe du sorcier au père.
 
-##### L11 — ٱلْأَسْمَاءُ ٱلْمَقْصُورَةُ ٱلنَّكِرَةُ (p.42–44)
+#### L11 — ٱلْأَسْمَاءُ ٱلْمَقْصُورَةُ ٱلنَّكِرَةُ (p.42–44)
 
 - **Bandeau** : « أرسم التّنوين »
 - **Encadré** (p.43, « ألاحظ وأستنتج », trois questions ouvertes, pas de règle imprimée) : « بِمَاذَا تَنْتَهِي هَذِهِ ٱلأَسْمَاءُ ؟ مَاذَا نُسَمِّيهَا ؟ …… / مَاذَا يَحْصُلُ عِنْدَ إِضَافَةِ ٱلأَلِفِ وَٱللاَّمِ ؟ …… / مَاذَا يَحْصُلُ عِنْدَ حَذْفِ الأَلِفِ واللاَّمِ ؟ …… » `(déduit)` بألف مقصورة، أسماء مقصورة / يُحذف التّنوين / يظهر تنوين الفتح على ما قبل الألف المقصورة.
@@ -1472,7 +1473,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة الثّالثة (leçons 12 → 16)
 
-##### L12 — تَقْدِيمُ ٱلْخَبَرِ عَلَى ٱلْمُبْتَدَإِ (p.45–48)
+#### L12 — تَقْدِيمُ ٱلْخَبَرِ عَلَى ٱلْمُبْتَدَإِ (p.45–48)
 
 - **Bandeau** : « أُمَيِّزُ ٱلْوَظَائِفَ بَعْضَهَا مِنْ بَعْضٍ »
 - **Encadré** (p.47) : « يَتَقَدَّمُ ٱلْخَبَرُ عَلَى ٱلْمُبْتَدإِ إِذَا كَانَ : – ٱلْمُبْتَدأُ …… – وٱلخَبَرُ مُكَوَّنًا مِنْ : – …… و …… – …… و …… » `(déduit)` نكرةً / جارّ ومجرور / ظرف (مضاف) ومضاف إليه (termes imprimés en clair dans l'encadré jumeau de la L13).
@@ -1492,7 +1493,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : seul cas : مبتدأ نكرة + خبر (جارّ ومجرور / ظرف). Ni interrogatif antéposé, ni pronom renvoyant au خبر, ni «مبتدأ مؤخّر».
 - **Coquilles** : bandeau « أُمَيزٌ » d'apparence tanwin [?] ; ex. 4 demande de vocaliser un texte déjà vocalisé ; « فِي ٱلْجَانَبِ » (p.48).
 
-##### L13 — تَقْدِيمُ خَبَرِ ٱلنَّاسِخِ عَلَى ٱسْمِهِ (p.49–52)
+#### L13 — تَقْدِيمُ خَبَرِ ٱلنَّاسِخِ عَلَى ٱسْمِهِ (p.49–52)
 
 - **Bandeau** : « أميّز الوظائف بعضها مِن بعض »
 - **Encadré** (p.50, ج « أُكْمِلُ ٱلاِسْتِنْتَاجَ ») : « يَتَقَدَّمُ خَبَرُ ٱلنَّاسِخِ عَلَى ٱسْمِ ٱلنَّاسِخِ فِي ٱلْجُمْلَةِ ٱلاِسْمِيَّةِ ٱلْمَبْدُوءَةِ بِنَاسِخٍ إِذَا كَانَ : * …… نَكِرَةً. * …… جَارًّا وَمَجْرُورًا، أَوْ ظَرْفًا مُضَافًا وَمُضَافًا إِلَيْهِ. » Trous `(déduit)` : اسم النّاسخ / خبر النّاسخ.
@@ -1517,7 +1518,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas de «كان وأخواتها» ; خبر جملة فعليّة non étudié ; listes de نواسخ laissées à trous (nombre de cases : 4 après إنّ, 3 après كان).
 - **Coquilles** : numéro 3 répété devant أ, ب, ج ; tableau 2 de l'ex. 5 trop court d'une ligne.
 
-##### L14 — ٱلْمَصْدَرُ مِنَ ٱلْفِعْلِ ٱلثُّلَاثِيِّ ٱلْمَزِيدِ (p.53–56)
+#### L14 — ٱلْمَصْدَرُ مِنَ ٱلْفِعْلِ ٱلثُّلَاثِيِّ ٱلْمَزِيدِ (p.53–56)
 
 - **Bandeau** : « أشتقّ من الفعل الثلاثي بعض الأسماء »
 - **Encadrés = trois tableaux à trous** (p.54–55), « أُكْمِلُ ٱلْجَدَاوِلَ ٱلآتِيَةَ بٱلأَوْزَانِ أَوْ ٱلأَمْثِلَةِ ٱلْمُنَاسِبَةِ » (Déductions entre crochets) :
@@ -1539,7 +1540,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas de مصدر du مجرّد (seulement comme intrus) ; اختفاء، امتطاء، انحناء (ناقص → ـاء) et استدارة demandés **sans modèle** au tableau.
 - **Coquilles** : إفعالة donné comme وزن de إقامة (schème du manuel) ; tableau p.55 à 11 lignes pour 12 مصادر.
 
-##### L15 — ٱلْمَفْعُولُ ٱلْمُطْلَقُ (p.57–61)
+#### L15 — ٱلْمَفْعُولُ ٱلْمُطْلَقُ (p.57–61)
 
 - **Bandeau** : « أميّزُ الوظائف بَعْضها من بعض »
 - **Encadrés** (p.59)
@@ -1563,7 +1564,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : « نائب المفعول المطلق » jamais nommé, mais غاية الإحكام et ثلاث دورات sont à classer مركّب إضافيّ ; اسم المرّة pratiqué (ex. 4) sans être nommé.
 - **Coquilles** : « وضادع » (p.58) ; « إِلَيْهِ » répété en fin/début de ligne (p.58 ex. 4) ; « لَتأْكِيدِ » (p.60).
 
-##### L16 — ٱلْهَمْزَةُ ٱلْمُتَطَرِّفَةُ (p.62–65)
+#### L16 — ٱلْهَمْزَةُ ٱلْمُتَطَرِّفَةُ (p.62–65)
 
 - **Bandeau** : « أرسم الْهَمْزَةَ »
 - **Encadrés** (un par cas, à trou ; réponses confirmées par le tableau de synthèse) :
@@ -1589,7 +1590,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة الرّابعة (leçons 17 → 21)
 
-##### L17 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلْمُضَاعَفِ ٱلْمُجَرَّدِ (p.66–69)
+#### L17 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلْمُضَاعَفِ ٱلْمُجَرَّدِ (p.66–69)
 
 - **Bandeau** : « أشْتَقّ من الفِعْل الثّلاثيّ بعض الأسماء »
 - **Encadré** (p.67) : « * اِسْمُ ٱلْفَاعِلِ هُوَ ٱسْمٌ مشْتَقٌّ يَدُلُّ علَى مَنْ قَامَ بٱلْفِعْلِ. * يُصَاغُ ٱسْمُ ٱلْفَاعِلِ مِنَ ٱلْفِعْلِ ٱلْمُضَاعَفِ ٱلْمُجَرَّدِ عَلَى وَزْنِ : …… مِثْلَ : شَدَّ ← شَادٌّ ؛ مَرَّ ← مَارٌّ ؛ مَدَّ ← مَادٌّ. » `(déduit)` فاعل.
@@ -1606,7 +1607,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : le الإدغام de فاعل (شادِد → شادّ) n'est pas commenté ; مزيد réservé à la L30.
 - **Coquilles** : « كَالاً » sans شدّة (p.67) ; « مُعَوَّضًا » (p.68) ; « مِنَ ٱلْفِعْلَ » (p.67) ; « ٱلسَيَاقَ », « أُعوَّضُ » (p.69) ; numéro 3 répété.
 
-##### L18 — اِسْمُ ٱلْمَفْعُولِ مِنَ ٱلْمُضَاعَفِ ٱلْمُجَرَّدِ (p.70–73)
+#### L18 — اِسْمُ ٱلْمَفْعُولِ مِنَ ٱلْمُضَاعَفِ ٱلْمُجَرَّدِ (p.70–73)
 
 - **Bandeau** : « أشتقّ من الفعل الثّلاثيّ بعض ٱلأسماء »
 - **Encadré** (p.71) : « يُصَاغُ ٱسمُ ٱلْمَفْعُولِ مِنَ ٱلْفِعْلِ ٱلْمُضَاعَفِ ٱلثُّلاَثِيِّ ٱلْمُجَرَّدِ عَلَى وَزْنِ …… مِثْلَ : شَدَّ — مَشْدُودٌ ؛ مَدَّ — مَمْدُودٌ » `(déduit)` مفعول.
@@ -1624,7 +1625,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : formes passives (شُدَّ، سُرَّ، مُدَّ، فُتِحَ) données telles quelles, sans jamais nommer le مبنيّ للمجهول.
 - **Coquilles** : numérotation 1 → 3 sans 2 (p.72) ; pas de lettre أ à l'إدماج.
 
-##### L19 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلنَّاقِصِ ٱلْمُجَرَّدِ (p.74–77)
+#### L19 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلنَّاقِصِ ٱلْمُجَرَّدِ (p.74–77)
 
 - **Bandeau** : « أشتقّ من ٱلفعل ٱلثلاثيّ بعض ٱلأسماء »
 - **Encadré** (p.75, complet) : « يُصَاغُ ٱسْمُ ٱلْفَاعِلِ مِنَ ٱلْفِعْلِ ٱلنَّاقِصِ ٱلثّلاَثِيِّ ٱلْمُجَرَّدِ كَمَا يَلِي » :
@@ -1651,7 +1652,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : « الاسم المنقوص » jamais nommé ; la chute du ي est montrée, non expliquée ; pas de تنوين العوض ; duel et pluriel pratiqués sans règle.
 - **Coquilles** : « مِنَ ضَجِيجَ » (فتحة pour كسرة, p.74) ; « نَجَيَا » pour نَجَوَا (نجا واويّ, p.77).
 
-##### L20 — اِسْمُ ٱلْمَفْعُولِ مِنَ ٱلنَّاقِصِ ٱلْمُجَرَّدِ (p.78–80)
+#### L20 — اِسْمُ ٱلْمَفْعُولِ مِنَ ٱلنَّاقِصِ ٱلْمُجَرَّدِ (p.78–80)
 
 - **Bandeau** : « أشتقّ من ٱلفعل ٱلثّلاثيّ بعض ٱلأسماء »
 - **Encadré** (p.79, complet) : « – يُصَاغُ ٱسْمُ ٱلْمَفْعُولِ منَ ٱلفِعْلِ ٱلنَّاقِصِ ٱلْوَاوِيِّ كَمَا يَلِي : دَعَا — مَدْعُوٌّ – يُصَاغُ ٱسْمُ ٱلْمَفْعُولِ مِنَ الْفِعْلِ ٱلنَّاقِصِ ٱلْيَائِيِّ كَمَا يَلِي : قلَى — مَقْلِيٌّ »
@@ -1669,7 +1670,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : l'encadré ne nomme ni وزن ni الإدغام ; رضي/خشي absents de la leçon.
 - **Coquilles** : numéro 2 répété (p.78) ; « ٱلَجَدْوَلِ » ; « أَدْمِجُ » pour أُدْمِجُ (p.80).
 
-##### L21 — ٱلْهَمْزَةُ ٱلْمُتَوَسِّطَةُ عَلَى ٱلْأَلِفِ / ٱلْوَاوِ / ٱلْيَاءِ / ٱلسَّطْرِ (p.81–84)
+#### L21 — ٱلْهَمْزَةُ ٱلْمُتَوَسِّطَةُ عَلَى ٱلْأَلِفِ / ٱلْوَاوِ / ٱلْيَاءِ / ٱلسَّطْرِ (p.81–84)
 
 - **Bandeau** : « أرسُمُ الْهَمْزَةَ »
 - **Encadrés** (p.82) — d'abord quatre questions ouvertes : « مَتَى تُرْسَمُ ٱلْهَمْزَةُ ٱلْمُتَوَسِّطَةُ عَلَى ٱلْيَاءِ ؟ … ٱلْوَاوِ ؟ … ٱلأَلِفِ ؟ … ٱلسَّطْرِ ؟ », puis :
@@ -1690,7 +1691,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة الخامسة (leçons 22 → 27)
 
-##### L22 — إِعْرَابُ ٱلِاسْمِ ٱلْمُثَنَّى (p.85–87)
+#### L22 — إِعْرَابُ ٱلِاسْمِ ٱلْمُثَنَّى (p.85–87)
 
 - **Bandeau** : « أَتَعَرَّفُ علامَة الإعراب المناسبة للوظيفة وأستعملها »
 - **Encadré** (p.86), précédé d'un relevé à trous « أُكْمِلُ ٱلْفَرَاغَ بَعْدَ مُقَارَنَةِ عَلاَمَةِ ٱلإِعْرَابِ فِي ٱلاِسْمِ ٱلْمُفْرَدِ وَفِي ٱلاِسْمِ ٱلْمُثَنَّى » : « ٱلاِسْمُ ٱلْمُفْرَدُ يُرْفَعُ بِـ …… وَٱلاِسْمُ ٱلْمُثَنَّى يُرْفَعُ بِـ …… / … يُنْصَبُ بِـ …… / … يُجَرُّ بِـ …… » `(déduit)` الضمّة/الألف ; الفتحة/الياء ; الكسرة/الياء. Encadré : « يُرْفَعُ ٱلاسْمُ ٱلْمُثَنَّى بِـ …… مِثَالٌ : دَخَلَ ٱلْضَيْفَانِ. / يُنْصَبُ ٱلاسْمُ ٱلْمُثَنَّى بِـ …… مِثَالٌ : …… / يُجَرُّ ٱلاسْمُ ٱلْمُثَنَّى بِـ …… مِثَالٌ : …… » (terme imprimé p.99 : الألف / الياء السّاكنة).
@@ -1709,7 +1710,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas de règle sur la chute du نون en إضافة ; كلا/كلتا absents.
 - **Coquilles** : « الفتياتُ » souligné à mettre au duel alors que c'est un pluriel (p.86) ; « ٱلْضَيْفَانِ » (سكون sur le ل solaire, p.86).
 
-##### L23 — إِعْرَابُ جَمْعِ ٱلْمُذَكَّرِ ٱلسَّالِمِ (p.88–91)
+#### L23 — إِعْرَابُ جَمْعِ ٱلْمُذَكَّرِ ٱلسَّالِمِ (p.88–91)
 
 - **Bandeau** : identique à L22.
 - **Encadré** (p.89), précédé de trois phrases à trous « يُرْفَعُ الاسْمُ المفْرَدُ بِـ …… ويُرْفَعُ الْجَمْعُ الْمُذَكَّرُ السَّالِمُ بِـ …… » (idem يُنْصَبُ، يُجَرُّ). Encadré : « يُرْفَعُ ٱلْجَمْعُ ٱلْمُذَكَّرُ ٱلسَّالِمُ بِـ …… ٱلْمَدِّ وَيُنْصَبُ بِـ …… وَيُجَرُّ بِـ …… » `(déduit de p.99)` واو المدّ ; ياء المدّ ; ياء المدّ.
@@ -1727,7 +1728,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Vocabulaire officiel** : جمع المذكّر السالم / الجمع المذكّر السالم (les deux formes) ; واو المدّ.
 - **Bornes** : aucune condition de formation du جمع المذكّر السالم ; ملحقات absents.
 
-##### L24 — إِعْرَابُ الْجَمْعِ الْمُؤَنَّثِ السَّالِمِ (p.92–95)
+#### L24 — إِعْرَابُ الْجَمْعِ الْمُؤَنَّثِ السَّالِمِ (p.92–95)
 
 - **Bandeau** : « أتعرّف علامة الإعراب المناسبة للوظيفة وأستعملها »
 - **Encadré** (p.93) : « – يُرْفَعُ جَمْعُ ٱلْمُؤَنَّثِ ٱلسَّالِمُ بِـ …… – يُنْصَبُ جَمْعُ ٱلْمُؤَنَّثِ ٱلسَّالِمُ بِـ …… – يُجَرُّ جَمْعُ ٱلْمُؤَنَّثِ ٱلسَّالِمُ بِـ …… » → الضمّة ; الكسرة ; الكسرة (confirmé p.99).
@@ -1746,7 +1747,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la كسرة du نصب n'est pas dite « نيابة عن الفتحة ».
 - **Coquilles** : « مُعَوَّضًا » pour مُعَوِّضًا (p.92) ; deux exercices 3 (p.93 أستكشف, p.94 أتدرّب : normal, rubriques distinctes).
 
-##### L25 — إِعْرَابُ ٱلأَسْمَاءِ ٱلْخَمْسَةِ (p.96–99)
+#### L25 — إِعْرَابُ ٱلأَسْمَاءِ ٱلْخَمْسَةِ (p.96–99)
 
 - **Bandeau** : identique.
 - **Encadrés** (rubrique « أَتَعَرَّفُ وَأَسْتَنْتِجُ », p.97) — phrases à trous : « * أبُوكَ، أَخُوكَ، ذُو ، أسْمَاءٌ تُرْفَعُ بِـ …… * أبَاكَ ، أَخَاكَ، ذَا، أَسْمَاءٌ …… بٱلأَلِفِ. * أَبِيكَ ، أَخِيكَ، ذِي، أَسْمَاءٌ …… بِـ …… » `(déduit)` الواو ; تُنصب ; تُجرّ بالياء. Tableau imprimé complet « عَلاَمَاتُ إعْرَابِ ٱلأَسْمَاءِ الْخَمْسَةِ (أَبٌ ، أَخٌ، حَمٌ، فُو، ذُو) » : 
@@ -1784,7 +1785,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : la restriction « إلى غير المتكلّم » n'apparaît qu'au bilan p.99 et à l'exercice 4 (le tableau p.97 dit seulement مضافة) ; حم et فو listés mais jamais exercés.
 - **Coquilles** : saut 3 → 5 (pas de 4, p.96-97) ; « عَلاَمَةَ إِعْرَابَهَا » (p.97) ; « صِفْ أَبَ ٱلْوَلَدِ » pour أبا الولد (p.99) — dans la leçon même.
 
-##### L26 — ٱلْوَاوُ وٱلْيَاءُ فِي ٱلْجَمْعِ ٱلْمُذكَّرِ ٱلسَّالِمِ ٱلْمُضَافِ (p.100–102)
+#### L26 — ٱلْوَاوُ وٱلْيَاءُ فِي ٱلْجَمْعِ ٱلْمُذكَّرِ ٱلسَّالِمِ ٱلْمُضَافِ (p.100–102)
 
 - **Bandeau** : « أرسم الواو والياء في جمع المذكّر السّالم المضاف »
 - **Encadré** (« أَسْتَنْتِجُ », p.101, complet) : « عِنْدَ إضَافَةِ ٱلْجَمْعِ ٱلْمُذَكَّرِ ٱلسَّالِمِ تُحْذَفُ النُّونُ : مِثْلَ : ٱلْمُعَلِّمُونَ ← مُعَلِّمُو مَدْرَسَتِنَا / ٱلسَّائِقِينَ ← سَائِقِي ٱلْحَافِلاَتِ. » (trait simple dans l'original, pas de flèche)
@@ -1800,7 +1801,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Vocabulaire officiel** : المضاف ; المضاف إليه ; حذف النون.
 - **Bornes** : l'erreur type (ألف après la و : معلّموا) n'est pas signalée ; cas de ياء المتكلّم (معلّميَّ) non traité ; duel مضاف non traité.
 
-##### L27 — التَّاءُ ٱلْمَفْتُوحةُ فِي الْجمْعِ الْمؤَنَّثِ السَّالِمِ (p.103–105)
+#### L27 — التَّاءُ ٱلْمَفْتُوحةُ فِي الْجمْعِ الْمؤَنَّثِ السَّالِمِ (p.103–105)
 
 - **Bandeau** : « أرسم التّـاء في آخر الاسم »
 - **Encadré** (p.104) : « تَكُونُ تَاءُ ٱلْجَمْعِ ٱلْمُؤنّثِ ٱلسَّالِمِ …… دَائِمًا. » `(déduit)` مفتوحة. Précédé (أ) d'un tableau « أُكْمِلُ ٱلْجَدْوَلَ » المفرد | الجمع المؤنّث السالم : الشجرةُ|… ; …|الطالباتُ ; الزهرةُ|… ; …|العالماتُ `(déduit)` الشجراتُ ; الطالبةُ ; الزهراتُ ; العالمةُ ; (ب) « بِمَاذَا يَنْتَهِي ٱلْجَمْعُ ٱلْمؤنَّثُ ٱلسَّالِمُ ؟ » `(déduit)` بألف وتاء مفتوحة.
@@ -1819,7 +1820,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 
 ### الوحدة السّادسة (leçons 28 → 31)
 
-##### L28 — ٱلْمُرَكَّبُ ٱلتَّمْيِيزِيُّ (p.106–110)
+#### L28 — ٱلْمُرَكَّبُ ٱلتَّمْيِيزِيُّ (p.106–110)
 
 - **Bandeau** : « أتعرّف عناصر بعض التّراكيب الجزئيّة وأستعملها »
 - **Encadré** (p.107, complet) : « * يَتَكَوَّنُ ٱلْمُرَكَّبُ ٱلتَّمْيِيزِيُّ مِنْ ٱسْمٍ مُبْهَمٍ (مُمَيَّزٌ) + عِبَارَةٍ تُمَيِّزُهُ (تَمْيِيزٌ) * يَرِدُ ٱلتَّمْيِيزُ ٱسْمًا نَكِرَةً مَنْصُوبًا أَوْ مُرَكَّبًا بِحَرْفِ الْجَرِّ (مِنْ). مِثَالٌ : أُرِيدُ رَطْلاً [سُكَّرًا]. أُرِيدُ رَطْلاً [مِنَ ٱلسَّمِيدِ]. * يَسْتَعْمِلُ ٱلْمُتَكَلِّمُ ٱلتَّمْيِيزَ لِرَفْعِ ٱلإِبْهَامِ عَنِ ٱلاِسْمِ أَوْ ٱلْجُمْلَةِ. »
@@ -1839,7 +1840,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : pas de règle du تمييز العدد (3-10 مجرور جمع, 11-99 منصوب مفرد, 100+ مجرور) : les nombres donnés avec تمييز منصوب sont 11 et 30 (28 au rappel p.111) ; « ستّة أمتار قماشا » évite le cas. « أو الجملة » dans l'encadré sans aucun exemple de تمييز الجملة.
 - **Coquilles** : « أَدْمُجُ » pour أُدْمِجُ (p.110).
 
-##### L29 — ٱلْمُرَكَّبُ ٱلْمَوْصُولِيُّ ٱلاسْمِيُّ (p.111–115)
+#### L29 — ٱلْمُرَكَّبُ ٱلْمَوْصُولِيُّ ٱلاسْمِيُّ (p.111–115)
 
 - **Bandeau** : « أتعرّف عناصر بعض التراكيب الجزئيّة وأستعملها »
 - **Encadrés**
@@ -1865,7 +1866,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : le ضمير العائد n'est jamais nommé ; « الموصول المشترك » non nommé (seulement « لا تظهر فيه علامة… ») ; accord duel اللذان/اللذين montré, non commenté.
 - **Coquilles** : lettres أ، ب، د (pas de ج) ; exercices 2 et 3 numérotés deux fois ; « 3-أ » sans ب (p.112).
 
-##### L30 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلْفِعْلِ ٱلْمَزِيدِ (p.116–119)
+#### L30 — اِسْمُ ٱلْفَاعِلِ مِنَ ٱلْفِعْلِ ٱلْمَزِيدِ (p.116–119)
 
 - **Bandeau** : « أشتقّ من ٱلفعل ٱلثلاثيّ بعض ٱلأسماء »
 - **Encadré** (p.117, complet) : « يُصَاغُ ٱسْمُ ٱلْفَاعِلِ مِنَ ٱلْمَزِيدِ بِإِبْدَالِ حَرْفِ ٱلْمُضَارَعَةِ مِيمًا مَضْمُومَةً وَكَسْرِ عَيْنِ ٱلْفِعْلِ (اُنْظُرْ ٱلجَدْوَلَ ٱلتَّالِيَ) » :
@@ -1896,7 +1897,7 @@ Rubriques fixes : **أَسْتَكْشِفُ** → **أَسْتَنْتِجُ** 
 - **Bornes** : huit أوزان, sans numérotation ; افعلّ absent ; les cas où la كسرة ne s'entend pas (مخلّ، مستعدّ) ou où la fin tombe (مقضٍّ، مصغٍ) sont exercés sans règle.
 - **Coquilles** : « يُدَافِعَ » pour يُدَافِعُ (tableau p.117) ; bandeau « الفعل الثلاثيّ » alors que la leçon porte sur le مزيد (ثلاثيّ مزيد, acceptable) ; أستكشف commence par أ sans numéro. (« أَسْمَاءٌ مُشْتَقَّةٌ », p.116, vérifié au zoom 220 dpi, est **correct** : خبر, أسماء est منصرف — pas une coquille, contrairement au § 2 nonies pt 6.)
 
-##### L31 — اِسْمُ الْمَفْعُولِ مِنَ ٱلْفِعْلِ ٱلْمَزِيدِ (p.120–123)
+#### L31 — اِسْمُ الْمَفْعُولِ مِنَ ٱلْفِعْلِ ٱلْمَزِيدِ (p.120–123)
 
 - **Bandeau** : « أشتقّ من ٱلفعل الثّلاثي بعض ٱلأسماء »
 - **Encadrés**
@@ -2533,7 +2534,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 1 — bandeau : « أحدّد بنية النّصّ السّرديّ ومكوّناته »
 
-##### 1 — الدَّوَاءُ بِيَدِكَ (p.3–5)
+#### 1 — الدَّوَاءُ بِيَدِكَ (p.3–5)
 
 **Source** : نجيب محفوظ، الشّحّاذ، دار مصر للطباعة، 1982، ص ص 8-9 (بتصرّف). **Genre** : récit à dominante de dialogue. **Objectif** : dégager les مكوّنات السّرد (tableau à 4 colonnes).
 **Illustration** : un médecin en blouse ausculte au stéthoscope un homme torse nu assis sur le lit médical.
@@ -2555,7 +2556,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué par le manuel** : pas de rubrique الشرح. **Vocabulaire officiel** : مكوّنات السّرد، الإطار الزّمانيّ، الإطار المكانيّ، الشّخصيّات، الأحداث، قرينة، المحاورة.
 **Notes** : la citation de أبدي رأيي omet « وحدك », présent dans le texte.
 
-##### 2 — الدَّرَّاجَةُ الصَّفْرَاءُ (p.6–8)
+#### 2 — الدَّرَّاجَةُ الصَّفْرَاءُ (p.6–8)
 
 **Source** : محمود بلعيد، عصافير الجنّة، الدار العربيّة للكتاب، 1994، ص ص 69-92 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne (le petit frère raconte). **Objectif** : personnages principaux et leur مشروع ; lieux ; rôle des personnages secondaires.
 **Illustration** : deux garçons, l'un en selle, l'autre tenant le guidon, devant une maison.
@@ -2577,7 +2578,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أتعاون مع بعض رفاقي لـ : – صياغة نصائح لراكبي الدرّاجات، – صنع إشارات مرور خاصّة باستعمال الدرّاجات. »
 **Vocabulaire expliqué** : aucun. **Vocabulaire officiel** : شخصيّة رئيسيّة، مشروع، تطوّر الأحداث، قرينة، المقطع.
 
-##### 3 — الْغُرَابُ وَالثَّعْلَبُ (p.9–11)
+#### 3 — الْغُرَابُ وَالثَّعْلَبُ (p.9–11)
 
 **Source** : (أمثال لا فونتين، عرّبها نظما نقولا أبو هنا)، دار المواسم، بيروت، 1995، ص ص 21–22 (بتصرّف). **Genre** : fable en vers, 11 vers, rime en مْ. **Objectif** : les trois أقسام du récit.
 **Illustration** : corbeau sur une branche, fromage au bec ; renard assis au pied de l'arbre, gueule ouverte vers lui.
@@ -2602,7 +2603,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : أقسام النصّ، وضع البداية، سياق التحوّل، وضع النّهاية، مشروع، العبرة.
 **Notes** : premier texte où le manuel nomme les trois أقسام.
 
-##### 4 — أُمُومَةٌ (p.12–14)
+#### 4 — أُمُومَةٌ (p.12–14)
 
 **Source** : محمود طرشونة، نوافذ، مؤسّسات باباي، تونس، ط 7، 1997، ص ص 25–27 (بتصرّف). **Genre** : récit à la 3ᵉ personne. **Objectif** : personnage pivot, ordre des événements, rythme (نسق) du passage de transformation.
 **Illustration** : une louve court derrière une voiture ; on voit un louveteau par la vitre arrière.
@@ -2627,7 +2628,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : شخصيّة محوريّة، نسق الأحداث، التسارع، التباطؤ، الراوي، سياق التحوّل، جملة فعليّة.
 **Coquilles** : q.6 porte un « ب » sans « أ » ; « أُرَتِّبُ » et « أُعلّل » imprimés avec une حركة mal placée (p.14).
 
-##### 5 — الِاخْتِيَارُ الصَّعْبُ (p.15–17)
+#### 5 — الِاخْتِيَارُ الصَّعْبُ (p.15–17)
 
 **Source** : نجيب محفوظ، القاهرة الجديدة، دار مصر للطّباعة، ص 38–39 (بتصرّف). **Genre** : récit avec dialogue. **Objectif** : ordre des événements ; classement des personnages selon leur rapport au problème ; résumé.
 **Illustration** : homme en fauteuil roulant, un garçon derrière lui, une femme debout qui tient un bijou.
@@ -2650,7 +2651,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué** : aucun. **Vocabulaire officiel** : تعاقب الأحداث، شخصيّات معنيّة / محايدة، شواهد، الأزمة، تلخيص.
 **Notes** : q.2 parle de la vérité dite « au malade », alors que dans le texte le médecin précise au fils qu'il n'a **pas** tout dit au père (« بيد أنّي ما صارحته ») : question ambiguë, à reformuler dans un exercice.
 
-##### 6 — صِرَاعٌ (p.18–21)
+#### 6 — صِرَاعٌ (p.18–21)
 
 **Source** : عمر بن سالم، الأسد والتّمثال، الدّار التّونسيّة للنشر، ص ص 194–196 (بتصرّف). **Genre** : récit d'aventure à la 1ʳᵉ personne. **Objectif** : lieux ↔ événements ; شخصيّة مساعدة / معرقلة ; étapes du مشروع.
 **Illustration** : un homme emporté par les vagues lève le bras.
@@ -2676,7 +2677,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : شخصيّة مساعدة، شخصيّة معرقلة، البطل، الراوي، الأدوات اللغويّة الدالّة على الراوي، مراحل المشروع (الشعور بالحاجة، التخطيط، التنفيذ، التقييم).
 **Coquilles** : « عنوانُ » vocalisé avec ضمّة en q.1 (complément d'objet).
 
-##### 7 — الطِّفْلُ وَالْحَمَامَتَانِ (p.22–25)
+#### 7 — الطِّفْلُ وَالْحَمَامَتَانِ (p.22–25)
 
 **Source** : هند عزّوز، في الدرب الطويل، الدّار التّونسيّة للنشر، تونس، ص ص 123–126 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne (la mère raconte), avec dialogues. **Objectif** : identifier le راوٍ, le حدث رئيسيّ placé dans le dialogue, résumer à partir de 4 événements.
 **Illustration** : un garçon suit des yeux deux pigeons en vol.
@@ -2701,7 +2702,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أبني جدول أوقات الطفل ليتمكّن من التوفيق بين ممارسة هوايته وإنجاز دروسه. »
 **Vocabulaire officiel** : الراوي، القرينة الدالّة، الحدث الرئيسيّ، الحوار، السياق، المعجم (recherche par racine), قراءة صامتة.
 
-##### 8 — الرَّاعِي وَالْمَاءُ (p.26–28)
+#### 8 — الرَّاعِي وَالْمَاءُ (p.26–28)
 
 **Source** : ريم العيساوي، لماذا تموت العصافير ؟، منشورات « قصص »، 1988، ص 12–13 (بتصرّف). **Genre** : récit mêlant réel et rêve éveillé. **Objectif** : associer les 3 parties à des événements réels ou imaginaires.
 **Illustration** : un berger bondit de joie, bâton levé, près d'un cours d'eau ; moutons et tente derrière.
@@ -2724,14 +2725,14 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أعدّ مع بعض رفاقي ملفّا عن الموارد المائيّة وسبل استغلالها والمحافظة عليها. »
 **Vocabulaire officiel** : مقام البداية / سياق التحوّل / **مقام** النهاية (au texte 3 : **وضع** البداية / **وضع** النهاية — les deux termes sont du manuel) ; أحداث واقعيّة، أحداث خياليّة ; مقابلة.
 
-##### 9 — سَمَكٌ ... وَدُلْفِينٌ — « للتقييم » (p.29–30)
+#### 9 — سَمَكٌ ... وَدُلْفِينٌ — « للتقييم » (p.29–30)
 
 **Source** : عبد الوهّاب الفقيه رمضان، رجل في الأوحال، الدّار التّونسيّة للنّشر، 1985، ص ص 130–131 (بتصرّف). **Genre** : récit en trois temps (joie, échec, retour au foyer).
 **Résumé** : la nuit, des bancs de sardines entourent le bateau de حامد et la joie gagne les marins, qui tirent le filet. Des dauphins surgissent, déchirent le filet et font fuir le poisson ; on rentre au port sans poisson ni filets. Chez lui, حامد jure de ne plus embarquer ; mais il ne dort pas et, dès l'aube, prend son couffin et repart d'un pas vif vers le port.
 **Questions** : **aucune** ; ni illustration, ni الشرح, ni rubrique. Le manuel n'imprime que le texte (l'épreuve n'est pas ici).
 **Prises pour un auteur (déduit)** : situation initiale (سرب السمك، الفرحة), élément perturbateur annoncé par « وفجأة » (الدلفين), fin ; retournement entre « غدا لن أعود إلى المركب » et le départ à l'aube ; الدلفين = شخصيّة معرقلة (« عدوّ البحّارة اللدود »).
 
-##### 10 — الْمَنْزِلُ الْجَدِيدُ — « للإدماج » (p.31–32)
+#### 10 — الْمَنْزِلُ الْجَدِيدُ — « للإدماج » (p.31–32)
 
 **Source** : عبد الحميد جودة السحّار، الشارع الجديد، دار مصر للطّباعة، القاهرة، د.ت، ط 3، ص ص 1–6 (بتصرّف). **Genre** : récit avec dialogue.
 **Illustration** : immeuble inachevé, briques nues, échelle, flaques, enfants qui jouent.
@@ -2742,7 +2743,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 2 — bandeau : « أقرأ نصوصا يكون السّرد فيها خطّيّا أو غير خطّيّ »
 
-##### 11 — الْمَسْؤُولِيَّةُ (p.33–36)
+#### 11 — الْمَسْؤُولِيَّةُ (p.33–36)
 
 **Source** : علي الحوسي، حقائب العمر، دار شوقي للنشر، 2002، ص ص 19-20 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne, سرد خطّيّ. **Objectif** : ordre des événements ; actions des personnages.
 **Illustration** : deux hommes aident une vieille femme à monter dans un train.
@@ -2767,7 +2768,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أصوغ مع رفاقي ميثاقا يضبط ما يمكننا القيام به في مجال رعاية المسنّين وحسن معاملتهم. »
 **Vocabulaire officiel** : الراوي، القرائن، التركيب، المقطع.
 
-##### 12 — غَزَالَةٌ (p.37–40)
+#### 12 — غَزَالَةٌ (p.37–40)
 
 **Source** : حسن نصر، خيول الفجر، دار اليمامة للنشر والتوزيع، 1997، ص ص 21–24 (بتصرّف). **Genre** : récit à la 3ᵉ personne. **Objectif** : définir le **سرد خطّيّ** ; personnification.
 **Illustration** : une touriste et un jeune homme dans les dunes ; elle montre deux gazelles sur une crête.
@@ -2793,7 +2794,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : سرد خطّيّ / غير خطّيّ، الشخصيّة البطلة، الإطار الزمانيّ، الإطار المكانيّ، أفعال وصفات بشريّة (le mot « تشخيص » n'est pas employé).
 **Notes** : prénom écrit كريستن dans le texte, « كريستين » en أكتشف 2.
 
-##### 13 — كَنْزُ الْفُقَرَاءِ (p.41–44)
+#### 13 — كَنْزُ الْفُقَرَاءِ (p.41–44)
 
 **Source** : علي الدوعاجي، سهرت منه الليالي، الدار التونسيّة للنشر، 1995، ص ص 19–21 (بتصرّف). **Genre** : conte, سرد خطّيّ, chute finale. **Objectif** : lieux et atmosphère ; ordre récit/réel ; indices cachés.
 **Illustration** : un couple pauvre assis dans une masure, un chat noir couché entre eux.
@@ -2818,7 +2819,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : ترتيب الأحداث في النصّ / في الواقع، الراوي، الضمير، التركيب، سياق.
 **Coquilles** : q.5 se termine par un point au lieu de « ؟ ».
 
-##### 14 — نِدَاءُ الْمَرَاعِي الْبَعِيدَةِ (p.45–48)
+#### 14 — نِدَاءُ الْمَرَاعِي الْبَعِيدَةِ (p.45–48)
 
 **Source** : عبد الواحد براهم، مربّعات بلاستيك، الشركة التونسيّة لفنون الرسم، ص ص 49–51 (بتصرّف). **Genre** : récit à la 3ᵉ personne. **Objectif** : trois parties ; relations entre événements (conséquence, simultanéité).
 **Illustration** : un paysan tire une vache, une fillette la pousse d'un bâton ; ville et minaret au loin.
@@ -2841,7 +2842,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué** : aucun الشرح ; seul « متزامنين » est glosé dans la consigne (أي وقعا في زمن واحد). **Vocabulaire officiel** : وضع البداية، سياق التحوّل، وضع النّهاية، حدثان متزامنان، نتج عن.
 **Coquilles** : « هذين السؤالين » annonce deux questions, une seule ligne imprimée ; « خمسة قواعد » (attendu : خمس قواعد).
 
-##### 15 — حِضْنُ الْوَاحَةِ (p.49–51)
+#### 15 — حِضْنُ الْوَاحَةِ (p.49–51)
 
 **Source** : أحمد اللّغماني (بتصرّف) — ni recueil ni date. **Genre** : poème, 11 vers à deux hémistiches, rime en ـي/ـنِي, **سرد غير خطّيّ** (retour dans l'oasis, puis souvenir du départ). **Objectif** : comparer l'ordre du récit et celui des événements ; الاسترجاع.
 **Illustration** : un homme coiffé d'une chéchia, appuyé sur un bâton, contemple un palmier.
@@ -2867,7 +2868,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أنتقي من القصيدة أبياتا أثّرت فيّ. أحفظها وألقيها على مسامع رفاقي ومعلّمي إلقاء منغّما. »
 **Vocabulaire officiel** : **الاسترجاع** (استرجاع الماضي), السرد يوافق / لا يوافق ترتيب الأحداث, أطوار المغامرة، الأبيات، التركيب.
 
-##### 16 — نِدَاءٌ (p.52–55)
+#### 16 — نِدَاءٌ (p.52–55)
 
 **Source** : علي دب، حبّات قمح، دار سحر للنشر، 1995، ص ص 15–19 (بتصرّف). **Genre** : récit avec discours, **سرد غير خطّيّ** (s'ouvre sur l'échec, puis revient en arrière). **Objectif** : ordonner les mêmes événements deux fois (récit / réalité).
 **Illustration** : dans un avion plein, un jeune homme accompagne une jeune fille ; un passager âgé lit son journal.
@@ -2893,7 +2894,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Notes** : la description complète de la malade (نظّارتان بنّيتان, خجولة) est faite par le **narrateur**, non par le médecin. Le premier paragraphe suppose le refus sans le raconter : selon qu'on le compte ou non, « تجاهل » vient en tête du « ب ».
 **Coquilles** : q.9 renvoie à « (2-أ) » ; les événements ordonnés sont en **1-أ**.
 
-##### 17 — الأَخُ الْمُنْقِذُ (p.56–59)
+#### 17 — الأَخُ الْمُنْقِذُ (p.56–59)
 
 **Source** : محمّد المصمودي، سرّ النوافذ المغلقة، مطبعة التسفير الفنّيّ، 1999، ص ص 45–48 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne, **سرد غير خطّيّ** (présent → passé lointain → présent). **Objectif** : ordre récit/réel ; مساعد/معرقل ; phrases nominales.
 **Illustration** : deux hommes se serrent la main devant une banque (« بنك »).
@@ -2916,7 +2917,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué** : aucun. **Vocabulaire officiel** : حاضر الراوي / ماضيه البعيد، مساعد / معرقل، جملة فعليّة = تعداد الأعمال (cf. texte 4), جملة اسميّة = تصوير حالة.
 **Coquilles** : q.6 interrogative close par un point.
 
-##### 18 — فِي سَيَّارَةِ الأُجْرَةِ (p.60–62)
+#### 18 — فِي سَيَّارَةِ الأُجْرَةِ (p.60–62)
 
 **Source** : الحسن واد الرحمان، من المقعد الخلفيّ، كتاب العربي : القصّة العربيّة أصوات ورؤى جديدة، العدد 31، ص ص 100–102 (بتصرّف). **Genre** : récit avec dialogue, **léger retour en arrière** à l'ouverture. **Objectif** : temps ; indices ; ce que sait le narrateur.
 **Illustration** : taxi de nuit, un chauffeur, trois passagers à l'arrière.
@@ -2937,7 +2938,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : حجّة، قرينة، الراوي يعلم / لا يعلم.
 **Coquilles** : « – إلى المدينة ؟ » : réponse de la femme ponctuée d'un point d'interrogation (p.60).
 
-##### 19 — فَيْضُ أُمُومَةٍ (p.63–65)
+#### 19 — فَيْضُ أُمُومَةٍ (p.63–65)
 
 **Source** : بوراوي عجينة، خفايا الزمان، دار سحر، 1994، ص ص 412–413 (بتصرّف). **Genre** : récit à la 3ᵉ personne, **سرد غير خطّيّ** (alternance présent/passé), fin tragique. **Objectif** : المراوحة بين الحاضر والماضي ; الاسترجاع.
 **Illustration** : une mère couchée contemple son bébé endormi contre elle.
@@ -2961,7 +2962,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Coquilles** : la rubrique أحلّل النصّ porte le chiffre **3** au lieu de 2 ; q.5 dit « الأولى والثانية », mais la phrase ouvre les paragraphes **1 et 3**.
 **Sensibilité** : mort d'un nourrisson ; à manier avec précaution dans un exercice.
 
-##### 20 — حَبُّ الْمُلُوكِ (p.66–68)
+#### 20 — حَبُّ الْمُلُوكِ (p.66–68)
 
 **Source** : ميخائيل نعيمة، هوامش، مؤسسة نوفل، بيروت 1988، ص ص 43–44 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne, **سرد غير خطّيّ**. **Objectif** : présent/passé, استرجاع, humanisation d'un arbre, opposition نضارة/ذبول.
 **Illustration** : un homme attablé devant une assiette de cerises regarde un cerisier par la fenêtre.
@@ -2985,14 +2986,14 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué** : aucun. **Vocabulaire officiel** : مراوحة، استرجاع، زمنا الأحداث، المقابلة / التقابل، فرضيّات.
 **Notes** : l'auteur est signé « نعيمة » p.67 ; le فهرس écrit « نعيمه ».
 
-##### 21 — فِي طَرِيقِي إِلَى الْمَنْزِلِ — « للتقييم » (p.69–70)
+#### 21 — فِي طَرِيقِي إِلَى الْمَنْزِلِ — « للتقييم » (p.69–70)
 
 **Source** : محمد المصمودي، قال صديقي، مطبعة التسفير الفنّيّ، 2001، ص ص 39–40 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne avec retours en arrière, **غير خطّيّ**.
 **Résumé** : après une longue absence, علوان rentre au quartier, embelli. Sur son chemin, chacun le reconnaît comme « الأعرج ». Le terrain de jeu lui rappelle la chute au football qui l'avait estropié et les moqueries. Il annonce qu'une opération en France l'a guéri, mais s'irrite qu'on n'oublie pas son infirmité ; tenté de repartir, il décide de rester et d'ouvrir un atelier de chaussures de sport.
 **Questions** : **aucune** ; ni image, ni الشرح.
 **Prises pour un auteur (déduit)** : déclencheurs de l'استرجاع : « رجعت بي الذاكرة », « استرجعت سنوات خلت » ; ordre réel : اللعب ← الكسر ← التعيير ← السفر والعلاج ← العودة ← قرار المشروع.
 
-##### 22 — الْحُلْمُ يَتَحَقَّقُ — « للإدماج » (p.71–72)
+#### 22 — الْحُلْمُ يَتَحَقَّقُ — « للإدماج » (p.71–72)
 
 **Source** : الطاهر علي عمران، الشيخ كرامة، الدار التونسية للنشر، ص ص 126–128 (بتصرّف). **Genre** : récit avec dialogue ; un bref retour en arrière (§ 2).
 **Illustration** : devant une maison, une femme ratisse, un garçon tient un sac, un autre enfant pousse une brouette.
@@ -3002,7 +3003,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 3 — bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع وصفيّة »
 
-##### 23 — الرَّبِيعُ (p.73–75)
+#### 23 — الرَّبِيعُ (p.73–75)
 
 **Source** : جعفر ماجد، الأعمال الشعريّة، الشركة التونسيّة للنشر وتنمية فنون الرسم، 2001، ص 42 (بتصرّف). **Genre** : poème descriptif, 10 vers à deux hémistiches, rime en ـاقَا. **Objectif** : الموصوفات وصفاتها ; les deux sens mobilisés ; واصف ثابت / متحرّك.
 **Illustration** : un paysan assis sous un arbre au bord de l'eau ; soleil souriant, fleurs, abeilles, moutons, oiseaux.
@@ -3024,7 +3025,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : الموصوف / الموصوفات، الصفات، الواصف، واصف ثابت / متحرّك، حاسّة، مخطّط.
 **Coquilles** : p.75, la 2ᵉ question est numérotée « 1 » au lieu de « 2 ».
 
-##### 24 — عَزَفَتْ فَأَطْرَبَتْ (p.76–78)
+#### 24 — عَزَفَتْ فَأَطْرَبَتْ (p.76–78)
 
 **Source** : محمود تيمور، مجموعة، دنيا جديدة، المطبعة النموذجية، مصر، ص ص 192-195 (بتصرّف). **Genre** : récit avec portrait en situation (avant / pendant). **Objectif** : repérer et comparer deux passages descriptifs.
 **Illustration** : une fille joue du piano à queue sur une estrade.
@@ -3047,7 +3048,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « قضت البنت أوقات فراغها في تعلّم الموسيقى وممارسة العزف. فيم يمكن استغلال أوقات الفراغ أيضا ؟ »
 **Vocabulaire officiel** : الحدث الرئيسيّ، وصف / أوصاف، التشبيه، المقطع.
 
-##### 25 — لَوْحُ الثَّلْجِ (p.79–82)
+#### 25 — لَوْحُ الثَّلْجِ (p.79–82)
 
 **Source** : محمود تيمور، البارونة أمّ أحمد، المطبعة النموذجيّة، مصر، ص ص 81–82 (بتصرّف). **Genre** : portrait (physique, moral, en action). **Objectif** : classer les traits d'un personnage ; المضارع في الوصف ; التشبيه.
 **Illustration** : un homme encapuchonné porte un bloc de glace sur l'épaule ; un café derrière lui.
@@ -3072,7 +3073,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : الصفات (جسم، طباع، حركات)، صيغة الفعل، شبّه، المعجم.
 **Coquilles** : « ماذ يقصد » pour « ماذا » (q.7) ; أتوسّع numéroté **5** au lieu de 4 ; la citation de أبدي رأيي dit « كلّ أيّامه », le texte « أيّامه كلّها ».
 
-##### 26 — السِّلْسِلَةُ الْجَهَنَّمِيَّةُ (p.83–85)
+#### 26 — السِّلْسِلَةُ الْجَهَنَّمِيَّةُ (p.83–85)
 
 **Source** : بوراوي عجينة، ممنوع التصوير، مؤسّسة سعيدان للطباعة والنشر، 1982، ص ص 87–88 (بتصرّف). **Genre** : récit à dominante descriptive (lieu et gestes de travail). **Objectif** : وصف الحركة ; outils du تفصيل ; ce que la description suggère.
 **Illustration** : atelier de couture ; une ouvrière tient un tissu devant une machine.
@@ -3093,7 +3094,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أصوغ بالتعاون مع بعض رفاقي، نصائح أوجّهها إلى العاملات من أجل الحفاظ على صحّتهنّ البدنيّة والنفسيّة وتحقيق إنتاج جيّد. »
 **Vocabulaire expliqué** : aucun. **Vocabulaire officiel** : مقطع وصفيّ، الواصف، وصف الحركة، التفصيل، الأدوات اللغويّة، شبّه.
 
-##### 27 — الشَّلَّالُ (p.86–88)
+#### 27 — الشَّلَّالُ (p.86–88)
 
 **Source** : محمود تيمور، شمس وليل، المطبعة النموذجيّة، مصر، ص ص 167–169 (بتصرّف). **Genre** : récit d'excursion à dominante descriptive. **Objectif** : **واصف متحرّك** ; rôle des arrêts dans la description ; التشبيه.
 **Illustration** : une cascade entre des rochers.
@@ -3116,7 +3117,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أعدّ بالتعاون مع رفاقي، بحثا، بالنصّ والصورة، عن أشهر الأنهار في العالم ومجالات استغلالها. »
 **Vocabulaire officiel** : الواصف، التشبيه، الحاسّة، حركة الراوي في المكان، نقطة / نقاط الوصف، شواهد.
 
-##### 28 — الرُّبَّانُ الصَّغِيرُ (1) (p.89–92)
+#### 28 — الرُّبَّانُ الصَّغِيرُ (1) (p.89–92)
 
 **Source** : (يتبع) طارق العسلي، الربّان الصغير، دار العلم للملايين، بيروت، 1988، ص ص 38–44 (بتصرّف). **Genre** : récit d'aventure en trois épisodes. **Objectif** : court passage descriptif au calme trompeur ; الحال في الوصف.
 **Illustration** : un garçon passe d'une barque à un bateau où l'attendent un autre enfant et une femme.
@@ -3141,7 +3142,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **⚠️ Sécurité** : inciser une morsure et poser un garrot ne sont plus des gestes de secours recommandés : ne pas en faire une bonne réponse « de secourisme » dans un exercice, seulement une question sur le texte.
 **Coquilles** : « الجملتين الآتيتين » pour une seule phrase citée.
 
-##### 29 — الرُّبَّانُ الصَّغِيرُ (2) (p.93–96)
+#### 29 — الرُّبَّانُ الصَّغِيرُ (2) (p.93–96)
 
 **Source** : (يتبع) طارق العسلي، الربّان الصغير، دار العلم للملايين، بيروت، 1988، ص ص 38–44 (بتصرّف). **Genre** : récit d'aventure, 2ᵉ épisode. **Objectif** : passage descriptif **dominé par le mouvement** ; مشهد صراع.
 **Illustration** : une barque soulevée par une vague énorme.
@@ -3168,7 +3169,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Notes** : la numérotation des paragraphes (q.7) ne tient pas compte des répliques ; citer le début du passage dans un exercice.
 **Coquilles** : « هلَ تجد » (q.7-ج), pour « هل ».
 
-##### 30 — الرُّبَّانُ الصَّغِيرُ (3) (p.97–100)
+#### 30 — الرُّبَّانُ الصَّغِيرُ (3) (p.97–100)
 
 **Source** : طارق العسلي، الربّان الصغير، دار العلم للملايين، بيروت، 1988، ص ص 52–57 (بتصرّف). **Genre** : récit, dernier épisode, **dominante de dialogue**. **Objectif** : نمط الكتابة الغالب et sa fonction.
 **Illustration** : à la fenêtre de la cabine, خالد à la barre et sa mère.
@@ -3192,7 +3193,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire expliqué** : pas de rubrique الشرح ; vocabulaire travaillé en q.1. **Vocabulaire officiel** : نمط الكتابة، السرد، الحوار.
 **Notes** : transition vers l'unité 4 (dialogue) ; peu de description malgré le bandeau.
 
-##### 31 — شَوَّاءُ الرُّؤُوسِ — « للتقييم » (p.101–102)
+#### 31 — شَوَّاءُ الرُّؤُوسِ — « للتقييم » (p.101–102)
 
 **Source** : شاذلي الفلاّح، الحياة الثقافيّة، العدد 151، جانفي 2004، ص ص 117–118 (بتصرّف). **Genre** : récit à dominante descriptive : lieu, portrait, gestes.
 **Illustration** : un homme au chapeau de paille devant un four ; clients, couffins, couteaux.
@@ -3200,7 +3201,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Questions** : **aucune** ; pas de الشرح.
 **Prises pour un auteur (déduit)** : وصف المكان (صغير، محشوّ، فرن اسودّ داخله) ; وصف الشخصيّة (قصير القامة، عريض الجبين، أفطس الأنف) ; وصف اللباس ; وصف الحركة ; البصر والشمّ ; fin ouverte (hypothèses sur le contenu du sac).
 
-##### 32 — الْبَحْرُ — « للإدماج » (p.103–104)
+#### 32 — الْبَحْرُ — « للإدماج » (p.103–104)
 
 **Source** : أبو بكر العيّادي، حكاية شعلة، دار الاتحاف للنشر، تونس، ص ص 91–96 (بتصرّف). **Genre** : récit avec longs passages descriptifs, واصف متحرّك.
 **Illustration** : un homme debout sur une hauteur regarde la mer.
@@ -3212,7 +3213,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 4 — bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع حواريّة »
 
-##### 33 — جِلْدُ ثَوْرٍ (p.105–107)
+#### 33 — جِلْدُ ثَوْرٍ (p.105–107)
 
 **Source** : أحمد الكسراوي، علّيسة، الشركة التّونسيّة للتوزيع، (د ت)، ص ص 25–43 (بتصرّف). **Genre** : récit historico-légendaire à dialogue. **Objectif** : délimiter les مقاطع حواريّة, leurs طرفان, leur rôle dans l'action.
 **Illustration** : une princesse accompagnée d'un garde rencontre un notable qui s'incline ; navire au fond.
@@ -3236,7 +3237,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Notes** : l'extrait s'arrête **avant** la ruse de la peau découpée en lanières : ne pas la supposer connue du texte.
 **Coquilles** : graphies alternées « الفينيقيّون » / « فنيقيا » ; « جِلَدُ » p.106 [?].
 
-##### 34 — الذِّئْبُ وَالْكَلْبُ (p.108–110)
+#### 34 — الذِّئْبُ وَالْكَلْبُ (p.108–110)
 
 **Source** : لافونتان، الأمثال، عرّبها – نظما – الأب نقولا أبو هنا، دار المواسم، بيروت، 1995، ص ص 27–29 (بتصرّف). **Genre** : fable en vers à dialogue, 16 vers ; les deux hémistiches riment entre eux. **Objectif** : qui parle, pourquoi, et questions sans attente de réponse.
 **Illustration** : un loup décharné face à un chien robuste.
@@ -3260,7 +3261,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : طرفا الحوار، المقترح، صيغة الفعل، مقام، نثرا.
 **Notes** : q.6 = structure conditionnelle (إن + ماض … فـ + أمر), pont avec la grammaire ; le mot « الشرط » n'est pas employé.
 
-##### 35 — شَجَرَةُ التُّفَّاحِ (p.111–114)
+#### 35 — شَجَرَةُ التُّفَّاحِ (p.111–114)
 
 **Source** : أحمد زياد محبك، شجرة التفّاح، مجلّة (قصص)، العدد 67، جانفي 1985، ص ص 86–90 (بتصرّف). **Genre** : récit à dominante de dialogue. **Objectif** : comparer les propos des deux interlocuteurs ; الاستفهام et ses intentions.
 **Illustration** : un vieil homme assis avec une canne, une fillette lui tend des fleurs, grand arbre derrière.
@@ -3296,7 +3297,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 4 (suite) — bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع حواريّة »
 
-##### 36 — لَنْ أَتْرُكَ ابْنَتِي (p.115–118)
+#### 36 — لَنْ أَتْرُكَ ابْنَتِي (p.115–118)
 
 **Source** : حسن نصر، خبز الأرض، الدار التونسيّة للنشر، 1985، ص ص 62–65 (بتصرّف). **Genre** : récit avec deux passages dialogués. **Objectif** : délimiter les مقاطع حواريّة ; événement principal / secondaires ; temps des verbes du dialogue ; ce que suggèrent les أفعال القول.
 **Illustration** : une femme assise tient une petite fille sur ses genoux ; un homme moustachu, de profil, la regarde, inquiet.
@@ -3321,7 +3322,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مقطع حواريّ، الطرفان المتحاوران، حدث رئيسيّ، أحداث ثانويّة، جمل سرديّة تتخلّل الحوار، أفعال القول، الماضي / المضارع / الأمر.
 **Notes** : la cuillère de سمن n'est pas un soin : ne pas en faire une bonne réponse hors du texte. Coquille : le « ؟ » est imprimé à l'intérieur de la citation du titre (أكتشف 1).
 
-##### 37 — الْقِرْدُ وَالْغَيْلَمُ (p.119–122)
+#### 37 — الْقِرْدُ وَالْغَيْلَمُ (p.119–122)
 
 **Source** : ابن المقفّع، كليلة ودمنة، دار المسيرة، بيروت، 1981، ص ص 219–223 (بتصرّف). **Genre** : fable animalière avec dialogues. **Objectif** : rapport de force entre interlocuteurs ; la ruse ; structure لن… حتّى….
 **Illustration** : un singe assis sur la carapace d'une tortue qui nage dans une mare entre des pierres.
@@ -3347,7 +3348,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : الحوار الأوّل / الثاني، طرفان، قرينة، التركيب (لن… حتّى…).
 **Coquilles** : أبدي رأيي, le n° 1 manque (le 2 est imprimé) ; question 1-أ inverse les rôles du texte.
 
-##### 38 — الْعِيدُ عَلَى الْأَبْوَابِ (p.123–126)
+#### 38 — الْعِيدُ عَلَى الْأَبْوَابِ (p.123–126)
 
 **Source** : نجيب محفوظ، خان الخليلي، الدار التونسيّة للنشر، 1993، ص ص 125–132 (بتصرّف). **Genre** : récit avec deux dialogues. **Objectif** : fiche d'un dialogue (موضوع، طرفان، مكان، زمان) ; verbes de parole et leurs qualificatifs ; deux récits enchaînés.
 **Illustration** : sur le seuil d'une maison, une femme ouvre grand les bras à un jeune homme portant une valise ; un autre, de dos, l'accompagne.
@@ -3372,7 +3373,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : موضوع الحوار، طرفاه، مقطع حواريّ، جمل سرديّة، أفعال القول، الأوصاف المقترنة بها، القرينة الدالّة.
 **Notes** : l'énoncé 1 d'أكتشف cite « تحتضن » là où le texte imprime « تحضن ».
 
-##### 39 — دَعْوَةٌ إِلَى الْعَشَاءِ (p.127–130)
+#### 39 — دَعْوَةٌ إِلَى الْعَشَاءِ (p.127–130)
 
 **Source** : طه حسين، المعذّبون في الأرض، دار المعارف، القاهرة، 1998، ص ص 16–20 (بتصرّف). **Genre** : récit avec quatre passages dialogués. **Objectif** : fonction de chaque passage dialogué ; qualificatifs des paroles ; structure لم يكد… حتّى….
 **Illustration** : deux garçons au jardin ; l'un tend un bouquet de fleurs, l'autre tient un petit morceau (de sucre).
@@ -3397,7 +3398,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : وظيفة المقطع الحواريّ، الجمل الممهّدة للأقوال، الأوصاف المقترنة بها، تركيب « لم يكد… حتّى… »، تتالي الحدثين.
 **Coquilles** : « للعِشاء » dans الشرح contre « للعَشاء » dans le texte ; seconde virgule finale dans la liste de la question 2.
 
-##### 40 — الْقِنْدِيلُ الْأَثَرِيُّ (p.131–134)
+#### 40 — الْقِنْدِيلُ الْأَثَرِيُّ (p.131–134)
 
 **Source** : محمد المختار جنّات، قنديل باب منارة، سيراس للنشر، تونس، 1993، ص ص 33–35 (بتصرّف). **Genre** : récit à la 1ʳᵉ personne, السرد et الحوار alternés. **Objectif** : différence entre les interlocuteurs ; domination de l'interrogation ; indices de l'admiration.
 **Illustration** : un homme à casquette brosse un vase devant des colonnes antiques, un ouvrier lève une pioche derrière lui.
@@ -3421,7 +3422,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مراوحة بين السرد والحوار، طرفا الحوار، الأوصاف المقترنة بأفعال القول، الاستفهام، شواهد من النصّ.
 **Notes** : ne pas dater la lampe d'après le texte (fiction ; une lampe de marbre n'est pas un objet capsien).
 
-##### 41 — الْمَأْدُبَةُ (p.135–139)
+#### 41 — الْمَأْدُبَةُ (p.135–139)
 
 **Source** : ندى كامل، نوادر جحا وقراقوش، دار النديم للطباعة والنّشر، 1991، ص ص 107–108 (بتصرّف). **Genre** : نادرة (récit plaisant dialogué). **Objectif** : parole du narrateur / parole des personnages ; interlocuteur individuel ou collectif ; verbes de parole et leurs qualificatifs.
 **Illustration** : جحا et deux amis regardent une marmite pendue à une branche ; une petite lampe est posée au sol, loin dessous.
@@ -3447,7 +3448,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : كلام الراوي / كلام الشخصيّات، شخصيّة فرديّة / جماعيّة، معيّنة بالاسم، أفعال القول، الحجّة، نقل الكلام على لسان الراوي.
 **Coquilles** : أحلّل numéroté 3 comme أبدي رأيي ; « جَحا » dans الشرح ; l'extrait de أتوسّع 2 dit « لطلبه » là où le texte dit « لأمره ».
 
-##### 42 — فُرْصَةٌ نَادِرَةٌ (p.140–143)
+#### 42 — فُرْصَةٌ نَادِرَةٌ (p.140–143)
 
 **Source** : ناجية ثامر، معاناة، دار بوسلامة للطباعة والنشر، تونس، 1984، ص ص 11–13 (بتصرّف). **Genre** : **scène de théâtre** (مشهد من مسرحيّة). **Objectif** : distinguer le texte théâtral du récit dialogué.
 **Illustration** : un jeune couple devant une fenêtre ouverte sur un grand soleil.
@@ -3471,7 +3472,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مشهد من مسرحيّة، غياب الراوي، المطّة، الإشارات الركحيّة، الركح، وجهة نظر، إقناع.
 **Coquilles** : « أقرا » sans همزة ; bandeau à gauche, l'unité commence en page paire.
 
-##### 43 — [للتقييم] الْحَمَامَةُ وَالثَّعْلَبُ وَمَالِكٌ الْحَزِينُ (p.144–145)
+#### 43 — [للتقييم] الْحَمَامَةُ وَالثَّعْلَبُ وَمَالِكٌ الْحَزِينُ (p.144–145)
 
 **Source** : ابن المقفّع، كليلة ودمنة، دار المسيرة، بيروت، 1981، ص ص 282–285 (بتصرّف). **Genre** : fable animalière dialoguée. **Aucune question, aucun الشرح imprimé.**
 **Illustration** : un échassier au premier plan, un renard sur une butte, un oiseau en haut d'un palmier.
@@ -3479,7 +3480,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Matière à questions (déduit)** : deux dialogues (مالك الحزين/الحمامة ; الثعلب/مالك الحزين) ; ruse par questions enchaînées ; leçon : يرى الحيلة لغيره ويعجز عنها لنفسه ; mots à expliquer d'après le contexte : سامقة، كاسفة اللون، نغّص، أوان الفقس، غرّر بنفسك، أجهز عليه.
 **Coquilles** : « الذُعْر » écrit « الذُّعُرَ » [?].
 
-##### 44 — [للإدماج] لَعِبُ صِغَارٍ (p.146–148)
+#### 44 — [للإدماج] لَعِبُ صِغَارٍ (p.146–148)
 
 **Source** : عبد اللّه القويري، ستّون قصّة قصيرة، الدار العربيّة للكتاب، ليبيا/تونس، 1977، ص ص 22–26 (بتصرّف). **Genre** : nouvelle avec dialogues. **Aucune question, aucun الشرح imprimé.**
 **Illustration** : deux garçons se disputent un ballon ; trois hommes debout derrière eux.
@@ -3488,7 +3489,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 5 — bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع تفسيريّة »
 
-##### 45 — غَابَةٌ فِي صُنْدُوقٍ (p.149–152)
+#### 45 — غَابَةٌ فِي صُنْدُوقٍ (p.149–152)
 
 **Source** : محمّد المخزنجي، غابة غريبة في صندوق، مجلّة « العربي الصغير »، العدد 109، أكتوبر 2001، ص ص 22–23 (بتصرّف). **Genre** : récit avec passage explicatif. **Objectif** : repérer le مقطع تفسيريّ et ses deux parties ; phrases répondant à « كيف » / « لماذا » ; termes scientifiques ; masdars des verbes augmentés.
 **Illustration** : un arbre trapu, couvert de fruits, dans une caisse de verre.
@@ -3514,7 +3515,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مقطع تفسيريّ، مصطلحات علميّة، وضع البداية، سياق التحوّل، وضع النهاية، مصادر من أفعال ثلاثيّة مزيدة.
 **Coquilles** : « الأَيْسِيسِيك » pour الأبسيسيك (abscissique) ; le texte dit « فريق الكوكب الأخضر », les questions « النادي الأخضر » ; titre de la source plus long que le titre imprimé.
 
-##### 46 — كَيْفَ تَتَغَذَّى الْحَشَرَاتُ ؟ (p.153–156)
+#### 46 — كَيْفَ تَتَغَذَّى الْحَشَرَاتُ ؟ (p.153–156)
 
 **Source** : دائرة معارف القرن 21، سلوك الحيوان – المجلّد 5، دار الكتاب المصريّ، القاهرة، ص ص 8–10 (بتصرّف). **Genre** : récit-cadre avec trois passages explicatifs. **Objectif** : délimiter les مقاطع تفسيريّة ; questions ماذا / كيف / لماذا ; الماضي pour le récit, المضارع المرفوع pour l'explication.
 **Illustrations** : une mouche ; une jambe piquée par un moustique ; une toile d'araignée avec proie.
@@ -3541,7 +3542,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مقاطع تفسيريّة (بداية، نهاية، موضوع)، مصطلحات علميّة، ماذا / كيف / لماذا، أفعال توافق السرد / التفسير، المضارع المرفوع.
 **⚠️ Science** : le manuel compte l'araignée parmi les « الحشرات الثلاث » ; c'est un arachnide (8 pattes). Dans un exercice, dire « الكائنات الثلاثة » plutôt que d'enseigner l'erreur.
 
-##### 47 — الرَّادِيُو (p.157–159)
+#### 47 — الرَّادِيُو (p.157–159)
 
 **Source** : محمود غنيم، الديوان (بتصرّف). **Genre** : **poème** (شعر عموديّ, 10 vers en trois groupes de 3-3-4, rime en رُ). **Objectif** : comprendre un poème descriptif ; images et comparaisons d'un appareil.
 **Illustration** : un vieux poste d'où s'échappent des notes de musique.
@@ -3566,7 +3567,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : القصيدة، البيت، الشاعر، شبّه، مصطلحات علميّة، إلقاء منغّم.
 **Coquilles** : source sans éditeur ni page ; « غنمها » vocalisé غَنَمَهَا (attendu غَنِمَهَا).
 
-##### 48 — فِي الْمَرْكَبَةِ الْفَضَائِيَّةِ (p.160–162)
+#### 48 — فِي الْمَرْكَبَةِ الْفَضَائِيَّةِ (p.160–162)
 
 **Source** : الطيّب التريكي، سندباد الفضاء، دار سراس للنشر، تونس، 1998، ص ص 33–38 (بتصرّف). **Genre** : récit de science-fiction à la 1ʳᵉ personne avec passages explicatifs. **Objectif** : outils linguistiques de l'explication ; المفعول لأجله réponse à « لماذا ».
 **Illustration** : une soucoupe volante parmi des astres ronds.
@@ -3588,7 +3589,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : الأدوات اللغويّة للتفسير، مفعول لأجله (مفاعيل)، الفقرة، ظاهرة طبيعيّة.
 **⚠️ Science** : « تخلّصنا من جاذبيّتها » et le « نقطة التعادل » sont des raccourcis de fiction ; ne pas en tirer une question de sciences.
 
-##### 49 — دَرْسٌ عَلَى سَطْحِ الْقَمَرِ (p.163–166)
+#### 49 — دَرْسٌ عَلَى سَطْحِ الْقَمَرِ (p.163–166)
 
 **Source** : جميل يوسف، أهل الكواكب يسألون، دار الكتاب المصريّ ودار الكتاب اللبنانيّ، 1984، ص ص 8–13 (بتصرّف). **Genre** : récit de science-fiction dialogué à passages explicatifs. **Objectif** : décrire puis justifier un phénomène ; outils de l'explication (لأنّ، بما أنّ… فإنّ، الفاء) ; formuler des questions ماذا / كيف / لماذا.
 **Illustration** : un astronaute en combinaison face à un être de l'espace à antennes et long museau, sur un sol à cratères.
@@ -3613,7 +3614,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **⚠️ Science** : la phrase « أثقل من القمر ستّ مرّات » est fausse (masse ≈ 81 fois ; seule la **pesanteur** est ≈ 6 fois plus forte) ; la position donnée du pôle magnétique est périmée. Employer la phrase pour sa syntaxe, jamais comme fait.
 **Coquilles** : « الثقثيلة » pour الثقيلة (p.164) ; tiret imprimé sur « ينجذب » (p.166) ; المَغناطيس / المِغناطيس.
 
-##### 50 — فَارِسٌ رَغْمَ أَنْفِهِ (p.167–170)
+#### 50 — فَارِسٌ رَغْمَ أَنْفِهِ (p.167–170)
 
 **Source** : ميخائيل نعيمة، سبعون (المرحلة الأولى)، نوفل، بيروت، 1997، ص ص 259–260 (بتصرّف). **Genre** : récit autobiographique avec passage explicatif. **Objectif** : organiser un passage explicatif par éléments ; structure de détail أمّا… فـ….
 **Illustration** : un jeune homme pieds nus, effaré, sur un cheval au galop.
@@ -3637,7 +3638,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « أعدّ بحثا عن الخيول : أصولها، نظامها الغذائيّ، المجالات التي يستخدمها فيها الإنسان،.. أستعين بوثائق مكتوبة وأخرى رقميّة. »
 **Vocabulaire officiel** : تركيب يفيد التفصيل (أمّا… فـ…)، المميّزات الجسميّة، الطباع، خاتمة، الراوي.
 
-##### 51 — مِنَ الزَّوْرَقِ إِلَى السَّفِينَةِ (p.171–174)
+#### 51 — مِنَ الزَّوْرَقِ إِلَى السَّفِينَةِ (p.171–174)
 
 **Source** : طارق العسلي، الربّان الصغير، دار العلم للملايين، بيروت، 1988، ص ص 26–30 (بتصرّف). **Genre** : récit-cadre dialogué, long exposé explicatif. **Objectif** : tirer questions et réponses كيف / لماذا d'un exposé ; أمّا… فـ… (التفصيل) ; étapes d'une évolution.
 **Illustration** : dans un poste de pilotage, un homme tient une manette, un garçon regarde un paquebot par le hublot.
@@ -3662,7 +3663,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : التركيب « أمّا… فـ… »، التفصيل / التعليل، صياغة الأسئلة.
 **Coquilles** : le titre porte le numéro **50** (deux textes « 50 ») ; le فهرس le numérote 51. Même héros (خالد et son père) que les textes 28 à 30.
 
-##### 52 — مُغَامَرَةُ السَّيِّدَةِ غَرَاهَام (p.175–177)
+#### 52 — مُغَامَرَةُ السَّيِّدَةِ غَرَاهَام (p.175–177)
 
 **Source** : مايكل هولت وآلان ورد، حكايات علميّة، ترجمة د. عدلي كامل فرج، مكتبة لبنان / الشركة المصرية العالمية للنشر، 1992، ص ص 66–75 (بتصرّف). **Genre** : récit d'un fait réel suivi d'une explication. **Objectif** : indices de réalité ; ordre des événements ; loi scientifique qui explique. **Pas de الشرح.**
 **Illustration** : un ballon à bandes sombres et claires sous la pluie, dans la nuit.
@@ -3684,7 +3685,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : حادثة واقعيّة، الشخصيّة الرئيسيّة، القانون العلميّ، قراءة صامتة.
 **Coquilles** : « الآن ورد » (الفهرس : « وآلان وورد »).
 
-##### 53 — [للتقييم] بَطَلٌ مِنْ قَرْطَاجَ (p.178–179)
+#### 53 — [للتقييم] بَطَلٌ مِنْ قَرْطَاجَ (p.178–179)
 
 **Source** : محمّد كامل حسن المحامي، هنيبعل فاتح أوروبّا، منشورات المكتب العالميّ للطباعة والنشر، بيروت، 1988، ص ص 71–79 (بتصرّف). **Genre** : récit historique avec un passage explicatif. **Aucune question, aucun الشرح imprimé.**
 **Illustration** : un chef casqué sur un éléphant de guerre, des cavaliers derrière.
@@ -3692,7 +3693,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Matière à questions (déduit)** : passage explicatif en réponse à une question de سبب (« ليست للفيل، يا أبي، سرعة الجواد، والحرب كرّ وفرّ ») ; traits du héros (نبيه، جريء، دمث الأخلاق) ; لم يكن… فحسب… بل ; كأنّه يسابق الريح (تشبيه).
 **Coquilles** : graphie « حنّبعل » dans le texte, « هنيبعل » dans la source.
 
-##### 54 — [للإدماج] الْمَاءُ (p.180–181)
+#### 54 — [للإدماج] الْمَاءُ (p.180–181)
 
 **Source** : مصطفى الفارسي، المنعرج، الدار التونسيّة للنشر، ط 6، د. ت.، ص ص 126–128 (بتصرّف). **Genre** : monologue intérieur explicatif dans un récit-cadre. **Aucune question, aucun الشرح imprimé.** P.182 blanche.
 **Illustration** : un homme pensif près d'un point d'eau et d'une oasis ; une voiture au bord de la piste.
@@ -3703,7 +3704,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 
 ### الوحدة 6 — bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع توجيهيّة »
 
-##### 55 — دَرْسٌ فِي الْبَذْرِ (p.183–186)
+#### 55 — دَرْسٌ فِي الْبَذْرِ (p.183–186)
 
 **Source** : ميخائيل نعيمة، سبعون، مؤسّسة نوفل، بيروت، 1987، ص ص 63–64 (بتصرّف). **Genre** : récit autobiographique avec liste d'instructions. **Objectif** : consignes à l'الأمر, ordre des consignes ; المركّب الموصوليّ.
 **Illustration** : un jeune homme au chapeau de paille sème à la volée, couffin au cou.
@@ -3730,7 +3731,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : التعليمات، النصائح، صيغة الأمر، ترتيب التعليمات، المركّب الموصوليّ، الاسم الموصول.
 **Notes** : même ouvrage que le texte 50, autre édition (1987 / 1997). Coquille : البذار donné comme pluriel de البذر.
 
-##### 56 — الْإِوَزَّةُ الْمُطِيعَةُ (p.187–190)
+#### 56 — الْإِوَزَّةُ الْمُطِيعَةُ (p.187–190)
 
 **Source** : جميل يوسف، طرائف مغناطيسيّة، دار الكتاب المصريّ، 1989، ص ص 11–13 (بتصرّف). **Genre** : récit-cadre contenant une **fiche de fabrication** (وصفة). **Objectif** : rubriques d'une fiche ; الأمر au pluriel ; le directif précède l'action. **Pas de الشرح.**
 **Illustrations** : quatre enfants bricolent autour d'une table (p.187) ; schéma de l'oie sur sa planche, légendes : المغناطيس (أ)، القطب الشماليّ، القطعة الحديديّة (p.188).
@@ -3753,7 +3754,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مقطع توجيهيّ، وصفة، التعليمات، يستبق / يسترجع، اللوازم، طريقة التركيب / الاستعمال.
 **Coquilles** : « حرصين » pour حريصين (p.189).
 
-##### 57 — إِلَى أَبْنَاءِ الْمَدَارِسِ (p.191–193)
+#### 57 — إِلَى أَبْنَاءِ الْمَدَارِسِ (p.191–193)
 
 **Source** : مصطفى عزّوز، العصافير، الشركة التونسيّة للتّوزيع، 1979، ص ص 40–41 (بتصرّف). **Genre** : **poème** (11 vers, rime en ارَا). **Objectif** : alterner التوجيه et التفسير ; النواسخ (إنّ) ; الحال.
 **Illustration** : des élèves, cartable au dos, vont vers l'école au drapeau ; un homme les regarde.
@@ -3778,7 +3779,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **أتوسّع** — « – أعيد كتابة القصيدة في نصّ سرديّ نثريّ يتضمّن مقطعا توجيهيّا. – أعالج النصّ الذي أنتجته بالحاسوب وأساهم به في مجلّة القسم أو مجلّة المدرسة. »
 **Vocabulaire officiel** : التوجيه / التفسير، المراوحة، سؤال ضمنيّ، ناسخ، الحال (تعدّد الحال)، بيت، نثر.
 
-##### 58 — الْحَمَامَةُ الْمُطَوَّقَةُ (p.194–197)
+#### 58 — الْحَمَامَةُ الْمُطَوَّقَةُ (p.194–197)
 
 **Source** : عبد اللّه بن المقفّع، كليلة ودمنة، دار المسيرة، بيروت، 1981، ص ص 183–185 (بتصرّف). **Genre** : fable animalière avec passages directifs. **Objectif** : fonction des personnages (رئيسيّة / مساعدة / معرقلة) ; conseils (الأمر، النهي) ; effet des lieux.
 **Illustration** : quatre colombes s'envolent en emportant un filet.
@@ -3802,7 +3803,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : الشخصيّة الرئيسيّة / المساعدة / المعرقلة، النصائح، التعليمات، العبرة.
 **Coquilles** : « الجَرَذ » p.195 (dernier §) contre « الجُرَذ » ailleurs.
 
-##### 59 — تَرْوِيضُ الصَّقْرِ (p.198–201)
+#### 59 — تَرْوِيضُ الصَّقْرِ (p.198–201)
 
 **Source** : زهاو دانيان، ترويض الصّقر، ترجمة وهبي موحي، مجلّة العربي، العدد 379، جوان 1990، ص ص 180–182 (sans mention « بتصرّف »). **Genre** : récit à la 1ʳᵉ personne avec passage directif. **Objectif** : étapes d'un procédé ; المصدر ↔ أن + المضارع المنصوب (ينبغي…).
 **Illustration** : un homme en tenue de chasse, bottes et casquette, un rapace sur le poing.
@@ -3825,7 +3826,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : مقطع توجيهيّ، تعليمات، مصدر، المضارع المنصوب بأن.
 **Notes** : traitement cruel de l'animal : à présenter comme objet de jugement (« ما رأيك »), pas comme modèle.
 
-##### 60 — مِنْ أَجْلِ صِحَّةِ الرَّضِيعِ (p.202–205)
+#### 60 — مِنْ أَجْلِ صِحَّةِ الرَّضِيعِ (p.202–205)
 
 **Source** : ما يجب معرفته عن مرض الإسهال، وزارة الصّحّة العموميّة، تونس، 1999 (بتصرّف). **Genre** : récit dialogué à visée d'éducation sanitaire, **deux passages directifs**. **Objectif** : consignes à l'الأمر vs consignes au مضارع مجهول introduites par أوّلا / ثانيا / ثالثا.
 **Illustration** : une femme tient un bébé emmailloté devant un médecin en blouse.
@@ -3851,7 +3852,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **⚠️ Santé** : ne pas reproduire les dosages (document de 1999, étape 1 fautive) ; n'exploiter que la forme des consignes.
 **Coquilles** : « ملعقة أكل من **ماء** الأرز » là où l'on attend « من الأرز » ; « 5 » sans tiret.
 
-##### 61 — حُسْنُ التَّدْبِيرِ (p.206–209)
+#### 61 — حُسْنُ التَّدْبِيرِ (p.206–209)
 
 **Source** : أبو عثمان عمرو بن بحر الجاحظ، البخلاء، دار صادر، بيروت، (دون تاريخ)، ص ص 53–54 (بتصرّف). **Genre** : نادرة classique (prose ancienne) à récit enchâssé. **Objectif** : reformuler un propos en consignes (الأمر أو المصادر) ; أمّا… فـ….
 **Illustration** : une femme en habit ancien songe, devant un mouton, à une peau, des cornes et des os.
@@ -3875,7 +3876,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : تعليمات، صيغة الأمر، المصادر، التركيب « أمّا… فـ… ».
 **Coquilles** : الأُضحيّة / الأَضحية selon les questions.
 
-##### 62 — لَكَ الِاخْتِيَارُ (p.210–213)
+#### 62 — لَكَ الِاخْتِيَارُ (p.210–213)
 
 **Source** : عن : وثيقة أعدّتها وزارة الصحّة العموميّة، بالتعاون مع الكشّافة التونسيّة (معا ضدّ التدخين من أجل صحّة أفضل)، المطبعة الرسميّة، تونس، 2002. **Genre** : récit dialogué à visée préventive, avec liste de conseils. **Objectif** : arguments pour convaincre ; consignes commençant par un المصدر, sa صيغة ; reformuler autrement.
 **Illustration** : une cigarette géante au visage furieux étrangle un homme.
@@ -3899,7 +3900,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Vocabulaire officiel** : حجّة، إقناع، تعليمة، الاسم المشتقّ، صيغة صرفيّة، المصدر.
 **Notes** : la question 5-ج range le مصدر parmi les أسماء مشتقّة ; vérifier la terminologie du manuel de grammaire avant de l'employer. La phrase citée en أكتشف (« وإنّما كلّ ما في الأمر أن ») diffère du texte (« وإنّما ينبغي أن »).
 
-##### 63 — [للتقييم] لِنَحْفَظْ هَذِهِ الثَّرْوَةَ (p.214–215)
+#### 63 — [للتقييم] لِنَحْفَظْ هَذِهِ الثَّرْوَةَ (p.214–215)
 
 **Source** : وزارة البيئة والتهيئة الترابيّة، خمسون نصيحة ونصيحة لحماية المحيط، تونس، ط 3، 1995، ص 20 (بتصرّف). **Genre** : récit avec extrait de guide pratique. **Aucune question, aucun الشرح imprimé** (« طفقت » est pourtant imprimé en gris).
 **Illustration** : une femme en foulard, une facture à la main, songe à un robinet ouvert.
@@ -3907,7 +3908,7 @@ p.244 : blanche. p.245 : intercalaire « الفهرس ».
 **Passage directif (5 puces)** : 1 أحكم غلق الحنفيّات، تفقّد طرّادة الماء، اعلم… ; 2 سجّل أرقام العدّاد le soir et le matin sans utiliser d'eau (un écart prouve une fuite) ; 3 **لا تغسل** la maison à grande eau, بل اقتصر… ; 4 استعمل كأسا pour se rincer la bouche ; 5 اسق حديقتك en fin de journée. Formes : الأمر et النهي.
 **Matière à questions (déduit)** : ordre non nécessaire ici (≠ البذر، الإوزّة) ; justification jointe à chaque conseil (لتمنعها، فهي كافية، فتحفظ) ; la vraie cause de la consommation.
 
-##### 64 — [للإدماج] اقْتِنَاصُ الثُّعْبَانِ (p.216–217)
+#### 64 — [للإدماج] اقْتِنَاصُ الثُّعْبَانِ (p.216–217)
 
 **Source** : الطّاهر قيقة، نسور وضفادع، الدّار التّونسيّة للنشر، 1973، ص ص 93–101 (بتصرّف). **Genre** : récit d'aventure à la 1ʳᵉ personne, terminé par une liste de consignes. **Aucune question, mais un الشرح imprimé** (seul des textes للتقييم / للإدماج de ce lot). P.218 blanche.
 **Illustration** : un homme au chapeau frappe un دفّ devant un serpent dressé.
@@ -3938,21 +3939,21 @@ Codes des مذكّرات (le volume ne les numérote pas) : **ق** قراءة, *
 puis l'unité ; puis **أ** الأساسيّة, **ع1** et **ع2** العلاجيّة (le niveau 1 vise les difficultés les plus fortes,
 p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
-##### p.1–2 — page de garde, crédits
+#### p.1–2 — page de garde, crédits
 « الجمهوريّة التونسيّة · وزارة التّربية · مدوّنة القسم · السّنة السادسة من التعليم الأساسي · المركز الوطني البيداغوجي ». p.2 : « © جميع الحقوق محفوظة للمركز الوطني البيداغوجي – تونس ». Ni date, ni auteurs.
 
-##### p.3–5 — المقدّمة (non vocalisée à l'impression)
+#### p.3–5 — المقدّمة (non vocalisée à l'impression)
 - **لماذا مدوّنة القسم؟** : démarche diagnostique (التقييم والتشخيص والعلاج) ; « عددا من مذكّرات التدرّب والإدماج والعلاج » ; outil qui aide à « تحقيق التعلّم تعديلا وتثبيتا وتجويدا ».
 - **رصيد المدوّنة** : 72 مذكّرات (tableau 4 × 3, 6 partout). Ordre calé sur les deux كتابي التلميذ. Chaque مذكّرة = « مجموعة من التمارين (أو نماذج تمارين) متدرّجة ». **Attention au sens des niveaux** : « المستوى 1 » = « لذوي الصعوبات الأكثر حدّة » ; « المستوى 2 » = « من يشكون صعوبات أقلّ ».
 - **في القراءة** : textes courts « طريفة », parfois en deux ou trois parties qui se suivent ; chaque texte a une image ; appareil en deux temps : « أكتشف النصّ » (avant) puis « أعالج النصّ » (après : composantes, relations, manipulation, avis). **في الإنتاج** : aides (plan, outils de langue, informations, extraits) retirées peu à peu. **في قواعد اللغة** : on part des acquis ; on alterne les trois composantes « (التصرّف في الفعل والتصرّف في الجملة وكتابة المفردة كتابة صحيحة) » sans les séparer ; progression « من التعرّف إلى المحاكاة فالتصرّف الجزئيّ فالإنتاج ».
 - **كيف تستثمر هذه المذكّرات؟** : ni substitut du manuel ni cahier linéaire ; le maître y **choisit** (انتقاء تمارين ; تركيز تعلّمات أو دعمها → أساسيّة ; قدرات تفوق → تميّز ; صعوبات → علاجيّة).
 - **الإدماج** (p.5) : pas de مذكّرات séparées ; « حرصنا على أن تتضمّن كلّ مذكّرة، مهما كان صنفها، أكثر من وضعيّة مركّبة تتوّج التدريبات وتسمح بممارسة الإدماج بمختلف مستوياته (بين مفاهيم أو أهداف مميّزة أو مكوّنات كفاية أو كفايات) ».
 
-##### p.6 — intercalaire « مذكّرات القراءة »
+#### p.6 — intercalaire « مذكّرات القراءة »
 
 ### القراءة — الوحدة الأولى · bandeau : « أُحَدِّدُ بُنْيَةَ النَّصِّ السَّرْدِيِّ وَمُكَوِّنَاتِهِ »
 
-##### ق1-أ — المذكّرة الأساسيّة « مِيلاَدُ صَدَاقَةٍ » (p.7–9)
+#### ق1-أ — المذكّرة الأساسيّة « مِيلاَدُ صَدَاقَةٍ » (p.7–9)
 - **Texte** (2 parties) : ميخائيل نعيمة، *أكابر*، مؤسسة نوفل، 1997، ط15، ص 75-86. Par un jour doux, صبحي, assis sur son lit, voit un oiseau sur l'arbre près de sa fenêtre ; il siffle, l'oiseau s'envole et l'enfant se désole. L'oiseau revient ; صبحي répand des graines ; au fil des jours l'oiseau s'enhardit jusqu'à manger dans sa main.
 - **أكتشف** : image (enfant à la fenêtre, oiseaux, arbre). 1 « أَتَأَمَّلُ الصُّورَةَ وَأَتَصَوَّرُ العَلاَقَةَ التِّي تَرْبِطُ الطِّفْلَ بِالعُصْفُورِ ». 2 « أَقْرَأُ النَّصَّ الآتِيَ وَأَتَحَقَّقُ مِنْ صِحَّةِ تَصَوُّرَاتِي ».
 - **أعالج**
@@ -3969,7 +3970,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **Bornes** : on repère lieu, temps, personnages, états ; les noms وضع البداية / سياق التحوّل n'apparaissent pas dans cette fiche.
 - **Coquilles** : titre d'exercice « أَقْرَأَ الجُمَلَ » (8) pour أَقْرَأُ ; ligne vide sans amorce en tête de 9.
 
-##### ق1-ع1 — المذكّرة العلاجيّة (المستوى 1) « نَجْدَةُ عَجُوزٍ » (p.10–13)
+#### ق1-ع1 — المذكّرة العلاجيّة (المستوى 1) « نَجْدَةُ عَجُوزٍ » (p.10–13)
 - **Texte** : محمّد العروسي المطوي، *عنز قيسون* (بتصرّف). قيسون ramasse du bois en forêt au lever du soleil ; il entend une vieille femme crier, poursuivie par un chien féroce ; il frappe le chien d'un bâton, celui-ci s'enfuit ; la vieille le remercie et lui offre une chèvre.
 - **أكتشف** : image (forêt, un jeune homme, une vieille à canne, une troisième figure) ; imaginer « العَلاَقَات بَيْنَ الشَّخْصِيَّاتِ الثَّلاَثِ », puis vérifier.
 - **أعالج** — c'est **la fiche qui nomme et découpe la structure** :
@@ -3985,7 +3986,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **Vocabulaire officiel** : وضع البداية · سياق التحوّل · **وضع الختام** (ailleurs : وضع النهاية) · قرينة.
 - **Coquilles** : lettre ج deux fois ; « لَعَجُوزَ » pour العجوز ; « عَجُوزً » (titre).
 
-##### ق1-ع2 — المذكّرة العلاجيّة (المستوى 2) « حِكَايَةُ صَيَّادٍ » (p.14–16)
+#### ق1-ع2 — المذكّرة العلاجيّة (المستوى 2) « حِكَايَةُ صَيَّادٍ » (p.14–16)
 - **Texte** : ميخائيل نعيمة، *أبو بطة*، مؤسسة نوفل، بيروت، 1987، ط8، ص 39–43 (بتصرّف). Un chasseur (à la 1ʳᵉ personne) rate toutes ses perdrix et rentre honteux devant son fils فؤاد ; sur le chemin un lièvre surgit, il l'abat ; repas joyeux en famille.
 - **أكتشف** : image (chasseur assis, tête dans les mains, fusil à terre) : « كَيْفَ يَبْدُو هَذَا الصَّيَّادُ؟ وَلِمَاذَا؟ » `(déduit)` حزينا يائسا لأنّه لم يصطد شيئا.
 - **أعالج**
@@ -4001,7 +4002,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
   - 10 « أَكْتُبُ جُمَلاً أُغْنِيهَا بِحَالٍ مُسْتَرْشِدًا بِالمِثَالَيْنِ » : « …أَنْ أَعُودَ إِلَى البَيْتِ **وَلَيْسَ فِي يَدِي صَيْدٌ** » ; « عُدْتُ أَدْرَاجِي **وَالخَيْبَةُ تَنْهَشُ قَلْبِي نَهْشًا** » (libre : حال جملة اسميّة avec واو, sans que ce nom soit donné).
 - **Vocabulaire** : ici « مَقَامُ البِدَايَةِ » (variante de وضع البداية).
 
-##### ق1-ت — مذكّرة التميّز « الطَّبْلُ يُقْرَعُ ثَلاَثِينَ مَرَّةً » (1)(2)(3) (p.17–24)
+#### ق1-ت — مذكّرة التميّز « الطَّبْلُ يُقْرَعُ ثَلاَثِينَ مَرَّةً » (1)(2)(3) (p.17–24)
 - **Texte** en 3 parties, sans auteur ni titre d'ouvrage (« ص 37-39 », « ص 39-43 » seulement). منصور, drapier honnête, laisse un inconnu emporter des étoffes à crédit. Il va le voir dans sa ville ; l'autre nie tout. À l'auberge il apprend que le tambour bat 4 fois pour un mort, 10 pour un notable, 20 pour l'émir. Il paie le tambour pour 30 coups ; convoqué, il dit que c'est pour la mort de l'honnêteté ; l'émir lui rend son dû.
 - **أكتشف** : image (homme au tambour entouré de quatre personnes) ; choisir l'hypothèse la plus juste : mariage / nombre de jours de Ramadan / « حدث عظيم وقع في البلاد » ; 2 en ajouter une.
 - **أعالج (1)**
@@ -4026,7 +4027,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### القراءة — الوحدة الثانية · bandeau : « أقرأ نصوصا يكون السرد فيها خطّيّا أو غير خطّيّ »
 
-##### ق2-أ — المذكّرة الأساسيّة « فِي دَارِنَا ثَعْلَبٌ » (1)(2)(3) (p.25–29)
+#### ق2-أ — المذكّرة الأساسيّة « فِي دَارِنَا ثَعْلَبٌ » (1)(2)(3) (p.25–29)
 - **Texte** : نزار نجار، *في دارنا ثعلب*، منشورات اتحاد الكتاب العرب، 1997، ص 25-29 / 29-31 / 31-36. Poules, lapins et canards disparaissent chez les voisins. Tous courent au bois, crient et se disputent sur le passage du renard ; le grand-père, resté calme, donne un piège au père. La nuit, le renard est pris ; le grand-père conclut que « الذي يعمل لا يتكلّم ».
 - **أكتشف** : image (trois villageois, bulles : un renard, un lapin). 1 hypothèse la plus juste : اصطاد الرجال ثعلبا / هاجم الثعلب أرانب القرية / يبحث الرجال عن حلّ لمشكلة سبّبها الثعلب. 2 en ajouter.
 - **أعالج (1)** (p.26) : 1 أ- relever les personnages et les classer selon un critère choisi `(déduit)` الجدّ، الجدّة، الأب، الأمّ، الأطفال (العائلة) / أمّ محمود، أبو حمدان (الجيران). ب- point commun de la plupart `(déduit)` فقدوا حيوانات. 2 أ- lieux `(déduit)` باحة الدار، تحت عريشة العنب، السور، البوّابة ; ب- temps `(déduit)` ذات مساء. 3 idée principale `(déduit)` اختفاء حيوانات أهل القرية. 4 cocher : la فكرة رئيسيّة apparaît « مِنْ خِلاَلِ السَّرْدِ » / « مِنْ خِلاَلِ الحِوَارِ » `(déduit)` الحوار. 5 texte fini ? que prévois-tu ?
@@ -4034,7 +4035,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **أعالج (3)** (p.28–29) : 10 qualités du الجدّ `(déduit)` هادئ، حكيم، حازم، شجاع (« بهمّة الشباب ») ; ب- peut-il être une شخصيّة رئيسيّة ? `(déduit)` نعم. 11 sentiment des voisins `(déduit)` المودّة والحبّ والعرفان. 12 événements « مُرَتَّبَةً حَسَبَ زَمَنِ وُقُوعِهَا » `(déduit)` اختفاء الحيوانات ← البحث في الدغل ← الشجار ← نصب الفخّ ← وقوع الثعلب ← فرح الجيران. 13 résumer tout le texte avec 12. 14 « أُعِيدُ التَّعْبِيرَ عَنْ أَهَمِّ أَحْدَاثِ النَّصِّ بِتَرْتِيبِهَا دَاخِلَهُ » (ici = ordre réel : récit خطّيّ, `(déduit)`). 15 trois phrases sur « **لاَ** حَدِيثَ لَنَا **إِلاَّ** عَنِ الثَّعْلَبِ » (الحصر, non nommé).
 - **Coquilles** : « تَرَي », « الثَّعْبُ » pour الثعلب (p.27).
 
-##### ق2-ع1 — المذكّرة العلاجيّة (المستوى 1) « مَشْهَدُ قَنْصٍ » (p.30–33)
+#### ق2-ع1 — المذكّرة العلاجيّة (المستوى 1) « مَشْهَدُ قَنْصٍ » (p.30–33)
 - **Texte** : عبد السلام العجيلي، *الندوة*، العدد 4، 1956. Un chasseur rentré chez lui raconte à sa femme : lui et son fils حمدان ont marché, creusé deux caches au bord du chemin des gazelles ; hyènes et loups passent ; il s'endort, s'éveille, voit la gazelle et l'abat d'un coup. Récit **غير خطّيّ** : le retour ouvre le texte.
 - **أكتشف** : image (homme tapi dans un creux, loups sur les crêtes) ; hypothèses : الرجل مختبئ خوفا من الذئاب / يترصّد الذئاب / ينصب فخّا للذئاب (aucune n'est exacte : il guette les gazelles).
 - **أعالج** (p.31–33)
@@ -4046,13 +4047,13 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
   - 8 « أُعَوِّضُ الرَّاوِي بِالمُخَاطَبَيْنِ ثُمَّ بِالغَائِبَيْنِ » : « لَمْ أَدْرِ كَمْ غَفَوْتُ وَلَكِنَّ حِسًّا نَبَّهَنِي ». `(déduit)` : لم تدريا كم غفوتما ولكنّ حسّا نبّهكما ; لم يدريا كم غفوا ولكنّ حسّا نبّههما.
 - **Coquilles** : « لَعَوْدَةُ » pour العودة ; tableau de 3 imprimé avant sa consigne ; consigne 1 de أكتشف sans numéro.
 
-##### ق2-ع2 — المذكّرة العلاجيّة (المستوى 2) « الزِّيَارَةُ » (p.34–36)
+#### ق2-ع2 — المذكّرة العلاجيّة (المستوى 2) « الزِّيَارَةُ » (p.34–36)
 - **Texte** : ميخائيل نعيمة، *أكابر*، مؤسسة نوفل، بيروت، 1997، ط15، ص 5-16 (بتصرّف). أبو رشيد et أمّ رشيد, paysans, attendent des visiteurs ; ceux-ci arrivent avec une fillette qui joue avec le chevreau « عفريت » et le coq « سلطان » de رشيد, et les réclame. Le père les lui donne ; رشيد court derrière la voiture.
 - **أكتشف** (numéroté 3-4) : image (enfant courant après une voiture d'où dépassent un chevreau et un coq) : « لِمَاذَا يُلاَحِقُ الطِّفْلُ السَّيَّارَةَ؟ ».
 - **أعالج** : 1 souligner le lieu : الريف، المدينة `(déduit)` الريف. 2 phrase qui le fixe `(déduit)` « وانصرف أبو رشيد إلى البيدر يكنسه ويغربل ما تبقّى من القمح ». 3-4 saison + preuve `(déduit)` الصيف (البيدر، القمح). 5 personnages `(déduit)` أبو رشيد، أمّ رشيد، رشيد، الضيوف (رجل وامرأة وطفلة). 6 qui dit : « أهلا وسهلا » / « ماما أريد جديا وديكا » / « عفريت يا عفريت، سلطان يا سلطان » `(déduit)` أبو رشيد وأمّ رشيد / الطفلة / رشيد. 7 avis sur le don. 8 رشيد était-il d'accord + قرينة `(déduit)` لا : « فطفق يعدو في إثر السيّارة… وهو يصيح ».
   - 9 (p.36) répartir « مغادرة الضيوف، انتظار العائلة الضيوف، قدوم الضيوف » dans le tableau (فكرته الرئيسيّة | أهمّ الأحداث الواردة به) `(déduit)` وضع البداية = انتظار ; سياق التحوّل = قدوم ; وضع النهاية = مغادرة. 10 résumer avec ce tableau.
 
-##### ق2-ت — مذكّرة التميّز « السَّمَكَةُ وَالشِّصُّ » (p.37–39)
+#### ق2-ت — مذكّرة التميّز « السَّمَكَةُ وَالشِّصُّ » (p.37–39)
 - **Texte** : poème de مصطفى خريّف, 11 vers (sans titre de recueil). Un poisson avide avale l'appât, se tord de douleur, le pêcheur tire : il meurt ; les vers 8–11 reviennent en arrière sur sa nage libre et belle. Récit **غير خطّيّ**.
 - **أكتشف** : image (pêcheur à la ligne, poisson) ; lire le titre, imaginer l'aventure.
 - **أعالج** : 1 أ- personnages `(déduit)` السمكة، الصائد ; ب- tableau الشخصيّة | الصفة `(déduit)` السمكة : طمّاعة، مغرورة، جميلة ; الصائد : محتال، سريع.
@@ -4063,7 +4064,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### القراءة — الوحدة الثالثة · bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع وصفيّة. »
 
-##### ق3-أ — المذكّرة الأساسيّة « جَدِّي » (p.40–42)
+#### ق3-أ — المذكّرة الأساسيّة « جَدِّي » (p.40–42)
 - **Texte** : ميخائيل نعيمة، *سبعون*، مؤسسة نوفل، 2003، ط10 (page non imprimée : « ص » seul). Le narrateur évoque son grand-père بو يوسف, mort quand il avait moins de sept ans : portrait physique, vêtements, gentillesse, force, générosité.
 - **أكتشف** : image (vieil homme en chéchia, canne et sacoche) ; à partir de l'image et du titre, écrire des hypothèses sur les idées du texte ; vérifier.
 - **أعالج**
@@ -4074,7 +4075,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **Vocabulaire officiel** : الاسترجاع ; صفات جسميّة / خلقيّة ; العناصر الموصوفة.
 - **Coquilles** : « وَيَرْتَدِيهَا نَظِيفَةً نَاصِعَةَ البَيَاضِ » (vérifié à 220 dpi) : la phrase renvoie à la chéchia rouge « ناصعة البياض » ; un nom de vêtement est tombé. **Ne pas reprendre ce passage tel quel.**
 
-##### ق3-ع1 — المذكّرة العلاجيّة (المستوى 1) « صَادِقٌ » (p.43–45)
+#### ق3-ع1 — المذكّرة العلاجيّة (المستوى 1) « صَادِقٌ » (p.43–45)
 - **Texte** : ميخائيل نعيمة، *أكابر*، مؤسسة نوفل، 1997، ط15، ص 88-90. صادق, vacher taiseux et incapable de mentir, travaille chez un fermier aisé. Un acheteur est prêt à payer la vache « الغندورة » ; interrogé, صادق avoue qu'elle ne tient pas en place à la traite. La vente échoue et صادق est renvoyé.
 - **أكتشف** : image (deux hommes et une vache, un troisième au loin, signes de dollar) : « مَنْ تَكُونُ الشَّخْصِيَّاتُ الثَّلاَثُ؟ » ; « مَا سِرُّ البَقَرَةِ يَا تُرَى؟ ».
 - **أعالج** : 1 personnages `(déduit)` صادق، الفلّاح، الرجل الغريب. 2 « صادق » : nom ou صفة, pourquoi ? `(déduit)` اسم وصفة معا : قال الحقيقة. 3 tableau أوصاف صادق | أوصاف الفلاّح `(déduit)` قليل الكلام، لا يطيق البطالة، لا يعرف الخبث، لا يتفوّه بشكوى | ميسور (غاضب لخسارة البيع).
@@ -4084,7 +4085,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
   - 9 court texte : un animal que j'aime mais qui a un défaut.
 - **Bornes** : le تقديم المفعول به est travaillé en lecture, comme observation, sans règle.
 
-##### ق3-ع2 — المذكّرة العلاجيّة (المستوى 2) « رِحْلَةٌ جَبَلِيَّةٌ » (p.46–48)
+#### ق3-ع2 — المذكّرة العلاجيّة (المستوى 2) « رِحْلَةٌ جَبَلِيَّةٌ » (p.46–48)
 - **Texte** : طه حسين، *أديب*، دار المعارف للطباعة والنشر، تونس، 2002، ص 15-16. Le narrateur traverse la ville en voiture à cheval et reconnaît les quartiers à leurs bruits, odeurs et secousses ; la voiture s'arrête au pied de la montagne : il faut continuer à pied.
 - **أكتشف** : image (chariot attelé, montagne, château) ; compléter « تَرَجَّلَ المُسَافِرَانِ… » : لأنّ العربة تعطّبت / لأنّهما يرغبان في التنزّه مشيا / لأنّ الحصان لم يعد قادرا على جرّ العربة `(déduit après lecture)` la troisième (la voiture ne peut aller plus loin).
 - **أعالج** (p.47–48)
@@ -4095,7 +4096,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
   - 7-8 le voyage est-il fini ? + preuve `(déduit)` لا : « لم نبلغ البيت بعد… ولا بدّ من التصعيد في الجبل ». 9 réactions du cocher selon les quartiers `(déduit)` ينذر ويحذّر ويرفع صوته في الزحام ; يتنفّس مطمئنّا حين تنفسح الطريق. 10 dessiner le trajet.
 - **À savoir** : Taha Hussein, aveugle, décrit par l'ouïe et l'odorat ; la fiche ne le dit pas (note du lecteur).
 
-##### ق3-ت — مذكّرة التميّز « زِحَام » (p.49–51)
+#### ق3-ت — مذكّرة التميّز « زِحَام » (p.49–51)
 - **Texte** : فاطمة سليم، *نداء المستقبل*. Par un jour d'hiver au temps printanier, des élèves attendent un transport, veille des vacances ; la circulation est bloquée ; un camion de paille crève un pneu et perd ses bottes ; un agent et des élèves dégagent la route.
 - **أكتشف** : image (camion chargé de bottes en montagne) ; lire le titre : 1 quelle saison ? 2 cause de l'encombrement ?
 - **أعالج** : 1 lieu + قرينة `(déduit)` الطريق/الرصيف : « كان التلاميذ مجتمعين فوق الرصيف ». 2 temps + قرينة `(déduit)` الشتاء، يوم الخروج إلى العطلة : « لحظة وداع المدرسة بمناسبة عطلة الشتاء ». 3 « يَبْدَأُ النَّصُّ بِمَقْطَعٍ وَصْفِيٍّ » : lire, puis tableau العناصر الموصوفة | صفاتها `(déduit)` الشمس/مشرقة ; ضوؤها/شفّاف ; الوجوه/مضيئة ; العيون/وقّادة ; النفوس/تهتزّ حيويّة. 4 pourquoi le narrateur s'en tient au soleil, parmi (الشمس، السماء، الأزهار، الأشجار، الطيور…) `(déduit)` لأنّ الفصل شتاء، الطقس وحده ربيعيّ. 5 « بِمَ شَبَّهَ الرَّاوِي عَمَلِيَّةَ البَحْثِ عَنْ وَسِيلَةِ نَقْلٍ؟ مَا وَجْهُ الشَّبَهِ؟ » `(déduit)` بالصيد (« اصطياد وسائل النقل ») ; الترقّب والصعوبة.
@@ -4104,24 +4105,24 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### القراءة — الوحدة الرابعة · bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع حواريّة »
 
-##### ق4-أ — المذكّرة الأساسيّة « نَصِيحَةُ أُمٍّ » (p.52–54)
+#### ق4-أ — المذكّرة الأساسيّة « نَصِيحَةُ أُمٍّ » (p.52–54)
 - **Texte** : saynète en vers en trois parties (الراوي / النعجة / الذئب), **sans auteur ni source**. La brebis prévient son petit des loups ; au printemps il oublie, s'égare dans la forêt ; le loup se réjouit de l'avoir pour repas.
 - **أكتشف** : image (deux moutons, bulle : loup) ; imaginer les أطراف المتحاورة et le موضوع الحوار.
 - **أعالج** : 1 demande de la mère `(déduit)` أن يبقى معها دوما ويحترس. 2 pourquoi `(déduit)` في الغاب ذئاب وثعالب. 3-4 a-t-elle raison ? l'écoutera-t-il ? 5 (partie 2) lieu et temps `(déduit)` قرب الغدير، الغاب ; فصل الربيع. 6 personnage qui apparaît `(déduit)` الذئب. 7 vers montrant la désobéissance `(déduit)` « ناسيا ما قالت الأمّ له قرب الغدير ». 8 mot du narrateur pour l'ignorance du petit `(déduit)` الغرير (aussi « الغرّ »). 9 lecture expressive avec gestes. 10 (p.54) sort de l'agneau + phrase `(déduit)` « أنت لي اليوم فطور ». 11 cinq lignes : comment il échappe au danger. 12 lecture « مُنَغَّمَةً », puis récrire l'histoire نثرا.
 
-##### ق4-ع1 — المذكّرة العلاجيّة (المستوى 1) « النُّقْطَةُ الصَّغِيرَةُ » (p.55–58)
+#### ق4-ع1 — المذكّرة العلاجيّة (المستوى 1) « النُّقْطَةُ الصَّغِيرَةُ » (p.55–58)
 - **Texte** : عارف الخطيب، *الأميرة والمرآة*، ص 5-8، 1999. سامر, élève de 1ʳᵉ année, oublie les points ; la maîtresse le fait écrire au tableau, puis fait lire ندى : sans points, « الخبز » devient « الحبر » et « الخروف » « الحروف ». Il rit et n'oubliera plus.
 - **أكتشف** : image (maîtresse, élève, bulle « غسل/عسل ») ; imaginer les deux طرفين et le sujet.
 - **أعالج** : 1 personnages `(déduit)` سامر، المعلّمة، ندى، التلاميذ. 2 أطراف الحوار `(déduit)` المعلّمة وسامر (تطلب من ندى القراءة). 3 sujet `(déduit)` أهمّيّة النقطة في كتابة الحروف. 4 trois mots avec lettres pointées, trois sans. 5 jouer le dialogue en changeant de rôle. 6 dire qui parle : « هل تعرف الحروف؟ » المعلّمة ; « أعرفها جيّدا » سامر ; « اكتب لنا: حاء وخاء. ما الفرق بين الحاء والخاء؟ » المعلّمة ; « الخاء لها نقطة، والحاء ليس لها نقطة » سامر ; « اكتب حرف العين وحرف الغين » المعلّمة (toutes `(déduit)`). 7 récrire ce passage en l'enrichissant de « أَفْعَالِ القَوْلِ المُنَاسِبَةِ » (4 cases avant les répliques) `(déduit)` سألت / أجاب / أمرت (طلبت) / ردّ. 8-9 écrire toutes les lettres pointées / non pointées.
 - **Vocabulaire officiel** : أطراف الحوار ; موضوع الحوار ; أفعال القول.
 
-##### ق4-ع2 — المذكّرة العلاجيّة (المستوى 2) « سَنَابِلُ وَمَطَرٌ » (p.59–61)
+#### ق4-ع2 — المذكّرة العلاجيّة (المستوى 2) « سَنَابِلُ وَمَطَرٌ » (p.59–61)
 - **Texte** : يحي محمد، *نداء الفجر*، الدار التونسية للنشر، 1984، ص 144–146. Un agriculteur demande un prêt à la banque agricole ; l'employé lui remet un formulaire, puis l'accord ; il sort heureux et rêve de son puits et de ses épis.
 - **أكتشف** : image (homme à la mallette devant une banque) : « لِمَاذَا يَقْصِدُ الرَّجُلُ البَنْكَ؟ ».
 - **أعالج** : 1 les deux interlocuteurs `(déduit)` الفلّاح والموظّف. 2 difficultés `(déduit)` قلّة الماء والمال (à inférer de la fin). 3 projet `(déduit)` حفر بئر. 4 à qui s'est-il adressé `(déduit)` بنك القرض الزراعيّ. 5 choisir : شخصيّة مساعدة ـ شخصيّة معرقلة ـ بطل `(déduit)` مساعدة. 6 renseignements fournis `(déduit)` اسم الضيعة، مقدار القرض، المشروع. 7 leur importance. 8 engagements (تعهّدات) selon toi `(déduit)` تسديد القرض في الإبّان. 9 conclusion « من «خرج الفلاّح» إلى «زلال» » : أ- verbes au مضارع مرفوع `(déduit)` سيحفر، سيتفجّر، ستنمو، تغرق ; ب- حرف lié `(déduit)` السين ; ج- (p.61) « يَدُلُّ هَذَا الحَرْفُ عَلَى وُقُوعِ الفِعْلِ فِي » : الماضي / الحاضر / المستقبل القريب / المستقبل البعيد `(déduit)` المستقبل القريب. 10 décrire le fermier annonçant la nouvelle à sa femme.
 - **Coquille** : la question 9 cite « خرج الفلاّح », le texte porte « خرج فرحا ».
 
-##### ق4-ت — مذكّرة التميّز « رَجُلٌ مِنْ قَشٍّ » (1)(2)(3) (p.62–65)
+#### ق4-ت — مذكّرة التميّز « رَجُلٌ مِنْ قَشٍّ » (1)(2)(3) (p.62–65)
 - **Texte** : عارف الخطيب، *نزهة فرح*، منشورات اتحاد الكتّاب العرب، 1997. Les oiseaux fuient la vigne de سحلول l'avare, gardée par un « homme au fusil » qui ne bouge jamais ; un oiseau hardi va voir : ce n'est que paille. Ils fêtent leur victoire : les apparences ne les tromperont plus.
 - **أكتشف** : image (épouvantail, ferme) : 1 oiseaux nuisibles de ta région ; 2 moyens de protection ; 3 lire et comparer.
 - **أعالج** : 1 إطار الأحداث المكانيّ `(déduit)` كرم سحلول في القرية. 2 إطار زمانيّ `(déduit)` فصل الصيف. 3 personnages `(déduit)` العصافير، سحلول، الرجل (الفزّاعة). 4 idée principale (خوف العصافير من الرجل). 5 événements que laisse prévoir le مقطع حواريّ.
@@ -4132,7 +4133,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### القراءة — الوحدة الخامسة · bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع تفسيريّة »
 
-##### ق5-أ — المذكّرة الأساسيّة « صَيْدُ الإِسْفَنْجِ » (p.66–69)
+#### ق5-أ — المذكّرة الأساسيّة « صَيْدُ الإِسْفَنْجِ » (p.66–69)
 - **Texte** : جرجيس همام، بتصرّف (sans ouvrage). Cinq pêcheurs partent à l'aube ; سعيد, le plus expert, plonge lesté de marbre, cueille l'éponge et secoue la corde pour qu'on le remonte. Passage explicatif inséré : l'éponge, animal marin primitif des eaux chaudes, fixé comme une plante, filtre l'eau pour l'oxygène et de petits êtres ; ce qu'on utilise est son squelette.
 - **أكتشف** : image (plongeur à bouteille — anachronique par rapport au texte) : « كَيْفَ يَتِمُّ صَيْدُ الإِسْفَنْجِ؟ », « مَا هِيَ اسْتِعْمَالاَتُهُ؟ ».
 - **أعالج** (p.67–69)
@@ -4141,18 +4142,18 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
   - 5 cocher comment on sait qu'il remonte : الاستماع إلى ندائه / اعتماد التوقيت / رؤية إشارة ضوئيّة / الانتباه إلى حركة الحبل `(déduit)` la dernière. 6 أ- étapes dans l'ordre `(déduit)` شدّ الصفيحة إلى الحبل → شدّه إلى وسطه → أخذ نفس عميق → الغطس → قلع الإسفنج ووضعه في الكيس → هزّ الحبل → الانتشال ; ب- ordre nécessaire ? `(déduit)` نعم.
   - 7 « فِي النَّصِّ مَقْطَعٌ تَفْسِيرِيٌّ » : أ- dans quelle partie, pourquoi `(déduit)` وضع البداية ; ب- peut-on le déplacer ? 8 fiche : الاسم | العائلة | طريقته في الحصول على غذائه | موطنه `(déduit)` الإسفنج ; الإسفنجيّات ; ترشيح الماء ; المياه الدافئة. 9 pourquoi le croit-on plante ? `(déduit)` لا يستطيع التنقّل ولا يملك أطرافا ولا جهازا عصبيّا. 10 récrire le passage, relever les أدوات الربط ; que marquent-elles ? `(déduit)` لأنّه، فهو، لـ (ليستخلص) : السبب والنتيجة والغاية. 11 récrire le passage avec un titre en forme de question `(déduit)` ما الإسفنج ؟
 
-##### ق5-ع1 — المذكّرة العلاجيّة (المستوى 1) « الدَّرْسُ » (p.70–73)
+#### ق5-ع1 — المذكّرة العلاجيّة (المستوى 1) « الدَّرْسُ » (p.70–73)
 - **Texte** : محمود الشبعان، *المدرسة العصرية وأساليب فريني*، بتصرّف. أحمد quitte le rang pour regarder un petit animal vert sur un rosier ; la maîtresse, au lieu de punir, amène la classe : c'est un caméléon ; elle explique ses changements de couleur et propose un dossier sur les lézards.
 - **أكتشف** : image (deux enfants, caméléon dans une cage) : que font-ils ? que sais-tu de cet animal ?
 - **أعالج** : 1 barrer ce qui ne va pas : أفلت أحمد من الصفّ : خوفا من المعلّمة / مللا من الدرس / هربا من صديقه سالم / لتعوّده الإفلات من الصفّ / لرؤيته حيوانا غريبا على الشجيرة `(déduit)` ne garder que la dernière (l'avant-dernière est l'avis des camarades). 2 explication des camarades + avis `(déduit)` « لأنّه دائما يفلت من الصفّ ». 3 أ- choisir : أجاب بسرعة / تباطأ في إجابة نداء معلّمته / لم يجب `(déduit)` تباطأ ; ب- قرائن `(déduit)` « فتكرّر المعلّمة النداء »، « ولا يجيب إلّا بحركة من رأسه معناها سآتي ». 4 sens de cette phrase : لم يكترث / لم يسمع / شدّ الحيوان انتباه أحمد `(déduit)` la troisième. 5 attitude de la maîtresse. 6 مقطع تفسيريّ : أ- début et fin `(déduit)` « إنّ الحرباء من عائلة العظايا » → « في جسم الإنسان » ; ب- sujet `(déduit)` الحرباء وتغيير لونها. 7 pourquoi change-t-il de couleur `(déduit)` ليختفي عن الأنظار ويتّقي الأخطار. 8 facteurs `(déduit)` الخطر، الضوء، درجة الحرارة. 9 compléter : nom de l'opération `(déduit)` التشتّت أو التقزّح ; couleurs `(déduit)` الأصفر والأخضر والبنّيّ الداكن ولون الأرض ; couleurs de l'arc-en-ciel (hors texte) ; moyen de défense `(déduit)` التمويه. 10 mots et outils qui aident l'explication. 11 participer au dossier : court مقطع تفسيريّ.
 - **⚠️ Fond scientifique** : le texte imprimé finit sur « تركيز صبغيّات الألوان في جسم **الإنسان** » (sic, pour الحرباء) et donne de la couleur une explication approximative : ne pas en tirer d'item de savoir. Coquilles : « حَرْبَاء » (pour حِرْبَاء, juste ailleurs) ; « رفيقكم سالم » là où l'on attend أحمد.
 
-##### ق5-ع2 — المذكّرة العلاجيّة (المستوى 2) « الصَّحْرَاءُ » (p.74–76)
+#### ق5-ع2 — المذكّرة العلاجيّة (المستوى 2) « الصَّحْرَاءُ » (p.74–76)
 - **Texte** : علي الدوعاجي، *سهرت منه الليالي*، الدار التونسية للنشر، ص 64، بتصرف. Des voyageurs campent au coucher du soleil ; محمود crie « عقرب ! » en ramassant de l'herbe : fausse alerte. حامد explique alors les scorpions (arachnides, quatre paires de pattes, pinces, dard venimeux).
 - **أكتشف** : image (guêpe, cobra, scorpion) : point commun `(déduit)` حيوانات سامّة ; où vivent-ils ; comment éviter leurs dangers ; lire et trouver l'animal rencontré.
 - **أعالج** : 1 lieu `(déduit)` الصحراء ; ب- convient-il à l'événement perturbateur (« الحَدَثِ الذِّي أَدْخَلَ الاضْطِرَابَ ») ? 2 temps `(déduit)` قرب الغروب ; même question (imprimée deux fois). 3 personnages, tâches `(déduit)` محمود يجمع الحشيش ; حامد إلى البئر ; الراوي يهيّئ العجين ; ج- qui a trouvé la bestiole `(déduit)` محمود، نعم مناسب لجمع الحشيش. 4 la définition de حامد suffit-elle à distinguer le scorpion ? 5 ressemblance scorpion/araignée `(déduit)` أربعة أزواج من الأرجل المفصليّة. 6 images de crustacés et ressemblances `(déduit)` الكلّابات. 7 trois conseils contre les scorpions. 8 comment tient-il sa proie `(déduit)` بزوج من الأطراف يشبه فكّي كمّاشة. 9 type des phrases du مقطع تفسيريّ `(déduit)` جمل خبريّة/اسميّة غالبا. 10 barrer puis justifier : « تَرْكِيبُ هَذَا المَقْطَعِ قَرِيبٌ » من الحوار / من السرد / من الوصف `(déduit)` garder الوصف.
 
-##### ق5-ت — مذكّرة التميّز « تَجْرِبَةٌ فَاشِلَةٌ » (p.77–79)
+#### ق5-ت — مذكّرة التميّز « تَجْرِبَةٌ فَاشِلَةٌ » (p.77–79)
 - **Texte** : ابراهيم عبد القادر المازني، بتصرّف. Le narrateur, sûr de lui, veut prouver la pression de l'air : un verre plein couvert d'une feuille, retourné sur sa tête ; il explique longuement (Torricelli, baromètre), retourne le verre et inonde tout le monde ; il part honteux.
 - **أكتشف** : image (homme, verre couvert d'une feuille) : pourquoi couvre-t-il le verre, qu'en fera-t-il ?
 - **أعالج** (p.78–79) : 1 fait scientifique `(déduit)` الضغط الجوّيّ. 2 expérience `(déduit)` قلب كوب مملوء ماء مغطّى بورقة دون أن ينسكب. 3 قرائن de sa certitude `(déduit)` « الماء لن تهرق منه قطرة »، « لا تخافوا على ثيابكم »، « لا خوف من البلل على الإطلاق ». 4 doute du public `(déduit)` « ما لكم تبتعدون ». 5 étapes `(déduit)` ملء الكوب حتّى يفيض → تغطيته بالورقة → قلبه. 6 causes de l'échec, avec les camarades. 7 décrire les étapes précisément pour réussir. 8 sa honte s'accorde-t-elle avec sa certitude du début `(déduit)` لا. 9 à sa place ? 10 court texte expliquant le phénomène.
@@ -4160,24 +4161,24 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### القراءة — الوحدة السادسة · bandeau : « أقرأ نصوصا سرديّة تتضمّن مقاطع توجيهيّة »
 
-##### ق6-أ — المذكّرة الأساسيّة « السَّائِقُ الْجَدِيدُ » (p.80–82)
+#### ق6-أ — المذكّرة الأساسيّة « السَّائِقُ الْجَدِيدُ » (p.80–82)
 - **Texte** : ميخائيل نعيمة، *أكابر*، مؤسسة نوفل، 1997، ط15، ص 92-93 (suite de « صادق »). صادق, devenu bon chauffeur, répond à l'annonce d'un avocat qui pose cinq conditions : bien faire son métier, maîtriser ses nerfs, tenir sa langue, être honnête, ne pas mentir. صادق accepte avec joie.
 - **أكتشف** : image (deux hommes près d'une voiture) + amorce « وذات يوم قرأ في بعض الصحف أنّ محاميا يفتّش عن.. » : qui sont-ils ? que cherche l'avocat ?
 - **أعالج** : 1 choisir et justifier : النصّ سرديّ يتضمّن وصفا / حوارا / توجيها / تفسيرا `(déduit)` توجيها (la réplique sert à donner des consignes ; حوار défendable). 2 personnages `(déduit)` صادق، المحامي. 3 expression de son adresse `(déduit)` « سائقا ماهرا يدير السيّارة ببراعة ولياقة ». 4 pourquoi tant de chauffeurs renvoyés `(déduit)` لم تتوفّر فيهم الشروط. 5 tableau : شروط متعلّقة بالسياقة | شروط تتّصل بالأخلاق عامّة `(déduit)` يحسن مهنته، لا يسوق برعونة | يملك لسانه، يكون أمينا، لا يكذب (يملك أعصابه : les deux). 6 peut-on les séparer ? 7 أ- ordre nécessaire ? `(déduit)` لا ; ب- « مَا هِيَ الصِّيغَةُ التِّي تَبْتَدِئُ بِهَا » les consignes (hors أوّلا، ثانيا) `(déduit)` أنْ + مضارع منصوب. 8 (p.82) reformuler les consignes ; ب- accueil de صادق, pourquoi `(déduit)` بالفرح. 9 autres moyens de chercher un travail.
 
-##### ق6-ع1 — المذكّرة العلاجيّة (المستوى 1) « ذَكَاءُ كَلْبٍ » (p.83–85)
+#### ق6-ع1 — المذكّرة العلاجيّة (المستوى 1) « ذَكَاءُ كَلْبٍ » (p.83–85)
 - **Texte** : ميخائيل نعيمة، بتصرّف. زكيّة voit les poules picorer le figuier ; elle conseille à نجيب d'étayer les branches et d'attacher le chien à côté ; à peine a-t-elle fini que le chien « نبيه » bondit et chasse les poules, puis revient se coucher.
 - **أكتشف** : image (chien courant, poules, vigne — le texte parle d'un figuier) : « فِيمَ يَتَمَثَّلُ ذَكَاءُ الكَلْبِ حَسَبَ رَأْيِكَ؟ ».
 - **أعالج** : 1 personnages `(déduit)` نجيب، زكيّة، الكلب نبيه، الدجاجات (الراوي). 2 lieu + قرينة `(déduit)` « جالسين أمام البيت ». 3 temps + قرينة `(déduit)` الصيف/موسم التين : « تدلّت من ثقل الثمر ». 4 « الحَدَثُ القَادِحُ » `(déduit)` نقر الدجاجات ثمار التينة. 5 أ- solution `(déduit)` رفع الأغصان بأعواد وربط الكلب ; ب- par quoi commencent ses phrases `(déduit)` فعل أمر : خذ، اجعل، اربط ; ج- (p.85) récrire en liste, chaque consigne commençant par un مصدر `(déduit)` أخذُ أعواد قويّة ; جعلُها على شكل «Y» ; وضعُ كلّ عود تحت غصن مثقل ; ربطُ الكلب قريبا منها. 6 avis sur le chien attaché. 7 autres solutions pour protéger le raisin des oiseaux.
 - **Vocabulaire officiel** : الحدث القادح.
 
-##### ق6-ع2 — المذكّرة العلاجيّة (المستوى 2) « الْمِجْهَرُ » (p.86–89)
+#### ق6-ع2 — المذكّرة العلاجيّة (المستوى 2) « الْمِجْهَرُ » (p.86–89)
 - **Texte** : attribué à « ميخائيل نعيمة (بتصرّف) ». Une classe d'éveil scientifique découvre le microscope ; le maître distribue une notice en **six consignes numérotées** (أدر… / انظر… ثمّ حرّك… / ضع… وثبّتها… / أدر… / حرّك… / حرّك…) ; les élèves s'émerveillent.
 - **أكتشف** : images (microscope, loupe, télescope) ; numéroter : « جهاز يكبّر الأجسام التي لا ترى بالعين المجرّدة آلاف المرّات » `(déduit)` مجهر ; « جهاز يستخدم في رصد الأجرام السماويّة » منظار ; « أداة من البلّور تكبّر الأجسام الصغيرة » عدسة مكبّرة. (Les images ne portent aucun numéro imprimé.)
 - **أعالج** (p.87–89) : 1 ce qui attire le narrateur `(déduit)` القاعة المجهّزة، فحص الموادّ وتشريحها. 2 utilité du microscope `(déduit)` « يمكّننا من تكبير الأجسام الدقيقة… آلاف المرّات ». 3 أ- « مَا هِيَ الصِّيغَةُ التِّي بَدَأَتْ بِهَا هَذِهِ التَّعْلِيمَاتُ؟ » `(déduit)` الأمر ; ب- ordre nécessaire, justifier `(déduit)` نعم. 4 barrer la fausse : « المقطع التوجيهيّ يسترجع أعمال التلاميذ (يسرد ما قاموا به) » / « …يستبق أعمال التلاميذ (يملي ما سيقومون به) » `(déduit)` barrer la première. 5 les consignes ont-elles aidé + قرائن `(déduit)` « عرفنا طريقة الاستعمال فاقتربنا… وانطلقنا في العمل ». 6 légender le schéma : العدسة الشيئيّة، الصفيحة الزجاجيّة، الضابط الكبير، القرص المعدنيّ، العدسة العينيّة، الماسكان، الضابط الصغير، المرآة. 7 récrire en مصادر `(déduit)` إدارة القرص ; النظر… ثمّ تحريك المرآة ; وضع الصفيحة وتثبيتها ; إدارة الضابط الكبير ; تحريك الضابط الصغير ; تحريك القرص.
 - **Règle utile** : la phrase juste de l'exercice 4 est la seule quasi-définition imprimée du passage injonctif : « الْمَقْطَعُ التَّوْجِيهِيُّ يَسْتَبِقُ أَعْمَالَ … (يُمْلِي مَا سَيَقُومُونَ بِهِ) ».
 
-##### ق6-ت — مذكّرة التميّز « يُحَرِّكُ أَصَابِعَهُ فَتُطِيعُهُ الأَشْيَاءُ » (p.90–92)
+#### ق6-ت — مذكّرة التميّز « يُحَرِّكُ أَصَابِعَهُ فَتُطِيعُهُ الأَشْيَاءُ » (p.90–92)
 - **Texte** : عن الطيب التريكي. Un boucher raconte sa vocation : enfant, il admirait العمّ طاهر, élégant et adroit, qui lui donna sa première leçon, geste par geste (abattage et découpe). Glose imprimée : « قَرِمَ الطِّفْلُ اللَّحْمَ: اِشْتَدَّتْ شَهْوَتُهُ إِلَيْهِ ».
 - **أكتشف** : image (homme au chapeau et enfant devant un animal) ; écrire ce que suggèrent image et titre.
 - **أعالج** : 1 deux قرائن de l'adresse `(déduit)` « يسحر الناظر بحركاته وإتقانه لعمله » ; « يعالج الأغنام والأمواس… بخفّة نادرة ». 2 passé et présent, قرائن `(déduit)` « كان وهو صبيّ » / « لا تزال حيّة »، « لا يزال يذكر ». 3 pourquoi l'enfant le regardait `(déduit)` شهوة اللحم وعشق العمّ طاهر في لباسه وهيئته وحركاته. 4 مقطع وصفيّ, éléments et qualités `(déduit)` من « كان العمّ طاهر كهلا » إلى « رجلا وسيما » : كهل بدين ; بشرة نقيّة حمراء ; كدرون أسود ; عمامة خضراء. 5 أ- dix opérations en liste ordonnée `(déduit)` شدّ، إضجاع، ضغط، إمساك السكّين، تمرير، نفخ، كشط الجلد، شرح لحمة القصّ، تعليق، شقّ البطن ; ب- peut-on changer l'ordre ? `(déduit)` لا. (6, sans numéro imprimé) أ- صيغة des consignes `(déduit)` الأمر (شدّ، أضجعه، اضغط، أمسك، مرّرها، أقبل، اكشطه، تتبّع، اشرحها، علّق، شقّ) ; ب- les reformuler en مصادر (10 lignes). 7 où faisait-il cela `(déduit)` في دكّانه. 8 un boucher le fait-il aujourd'hui ? `(déduit)` لا، الذبح في المسلخ. 9 comment a-t-il appris ? suffisant ? 10 propreté des vêtements : avis.
@@ -4187,13 +4188,13 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - Gabarit constant : image + hypothèse → vérification ; puis personnages, lieu, temps (avec قرينة) → ordre des événements → structure en trois temps → passage propre à l'unité → avis → production. Au moins une question de langue s'y glisse (حال p.13 et 16, نفي p.15, حصر p.29, تقديم المفعول به p.45, ضمائر p.21 et 33, سين p.60–61, أمر/مصدر p.85–92).
 - 8 textes sur 24 sont de ميخائيل نعيمة (ق1-أ، ق1-ع2، ق2-ع2، ق3-أ، ق3-ع1، ق6-أ، ق6-ع1، ق6-ع2). Deux sont en vers (ق2-ت، ق4-أ).
 
-##### p.93 — intercalaire « مذكّرات استعمال قواعد اللّغة » (sans numéro imprimé)
+#### p.93 — intercalaire « مذكّرات استعمال قواعد اللّغة » (sans numéro imprimé)
 
 > Section قواعد : aucun encadré de règle rédigé. Les seules « règles » sont des phrases à compléter (p.97, 101, 102, 108, 116, 122, 127), citées ci-dessous.
 
 ### استعمال قواعد اللّغة — الوحدة الأولى · bandeau : « • أميّز الأسماء النكرة من الأسماء المعارف. • أصرّف الفعل الثلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر »
 
-##### ل1-أ — المذكّرة الأساسيّة (p.94–96) : معرفة/نكرة ; ضمائر النصب والجرّ ; الفعل المضاعف
+#### ل1-أ — المذكّرة الأساسيّة (p.94–96) : معرفة/نكرة ; ضمائر النصب والجرّ ; الفعل المضاعف
 - 1 « أُكْمِلُ الجُمَلَ الآتِيَةَ بِأَسْمَاءَ مُنَاسِبَةٍ نَكِرَةٍ أَوْ مَعْرِفَةٍ أَكْتُبُهَا تَحْتَ الصُّوَرِ » (**aucune image n'est imprimée**). أ- « كانت العجوز تستريح تحت …… عندما مرّت أمامها …… فقيرة تلبس …… بالية وتضمّ إلى صدرها …… رضيعا فرقّت لحالها ودعتها إلى منزلها ». ب- « لمّا حان الظهر، أعدّت الأمّ …… وصفّت عليها …… و…… وبقيت تنتظر قدوم …… ». `(déduit)` شجرةٍ، امرأةٌ، ثيابًا، طفلًا ; المائدةَ، الصحونَ والملاعقَ (الأكواب)، الأطفالِ/الأبِ.
 - 2 classer les معارف « المسطّرة » (les soulignements ne sont pas imprimés) ; عبد المجيد عطيّة، *المنبت* : أحمد quitte la maison pour la station, y retrouve son frère حسن venu de Tunis avec une valise. Tableau : اسم معرّف بـ«الـ» | اسم علم | اسم معرّف بالإضافة `(déduit)` المنزل، الحافلة، الحقيبة | أحمد، حسن، تونس | محطّة (الحافلة)، أخاه، أحضانه.
 - 3 extraire et classer ; يوسف الشاروني، بتصرّف : le frère d'أحمد, gardien de but qui se jette aux pieds des attaquants. Tableau : معرّف بالإضافة إلى ضمير | إلى اسم معرّف بـ«الـ» | إلى اسم علم `(déduit)` زملائه، مرماه، نفسه، يديه، قدميه، منعها | حراسة المرمى، أقدام المهاجمين، التقاط الكرة | أخو أحمد.
@@ -4205,7 +4206,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 9 « آمِرًا بِالفِعْلِ الأَوَّلِ نَاهِيًا عَنِ الفِعْلِ الثَّانِي » : « مرّ من تحت الشجرة ومدّ يده إلى ثمارها ». `(déduit)` مرّي… ولا تمدّي يدكِ ; مرّوا… ولا تمدّوا أيديكم ; مُرَّ (امرُرْ)… ولا تمدَّ (تمدُدْ) يدكَ ; امررن… ولا تمددن أيديكنّ ; مرّا… ولا تمدّا يديكما.
 - **Coquilles** : « فَأَصَبَهَا » (7) ; « ميخائيل نعية ».
 
-##### ل1-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.97–99)
+#### ل1-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.97–99)
 - 1 ôter (الـ) et récrire (*سلطان باتان*) : « اختار سمير الجواد الفتيّ النشيط فأسرجه وألجمه واختار السوط الجديد وامتطى حصانه وذهب في الرحلة الطويلة. وقد أبصره الرجال يخرج من المدينة دون أن يعرفوا إلى أين يقصد ». `(déduit)` جوادًا فتيًّا نشيطًا ; سوطًا جديدًا ; رحلةٍ طويلةٍ ; رجالٌ ; مدينةٍ.
 - 2 écrire (ن) ou (م) sous les noms soulignés (ابن المقفّع، *كليلة ودمنة* : le corbeau et le chasseur) `(déduit)` ن : أرضٍ، مكانٌ، شجرةٌ، صيّادٍ، شبكةٌ، عصًا ; م : الصيّادون، المكان، الشجرة، الغراب، الرجل.
 - 3 placer « تذكرة/ شهرا/ فحوصات », نكرة ou معرفة : « …فاقتطعت …… وأقمت في قاعدة الانطلاق …… لتجرى عليّ …… اللازمة ». `(déduit)` تذكرةً ; شهرًا ; الفحوصاتُ (car « اللازمة »).
@@ -4217,7 +4218,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 9 s'adresser à une fille, un garçon, deux garçons : « لم تنقطع الثلوج فملّت الفتاة السير وأحسّت بقسوة البرد وصارت تجرّ رجليها جرّا ». `(déduit)` فمللتِ… أحسستِ… صرتِ تجرّين رجليكِ ; مللتَ… أحسستَ… صرتَ تجرّ رجليكَ ; مللتما… أحسستما… صرتما تجرّان أرجلكما.
 - 10 (p.99) avec (ردّ) puis (ملّ), selon l'image (5 vignettes de joueurs de volley) : « أرجو …… لي كرتي. ألم …… اللعب بها؟ ». Vignettes : trois joueurs / une fille / trois joueurs / un seul (garçon) / deux. `(déduit)` أن تردّوا، تملّوا ; أن تردّي، تملّي ; أن تردّوا ou تَرددن، تملّوا ou تمللن (sexe peu lisible) ; أن تردّ، تملّ ; أن تردّا، تملّا.
 
-##### ل1-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.100–103)
+#### ل1-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.100–103)
 - 1 ajouter (الـ) aux mots soulignés et changer le nécessaire (*الخيّاط الباسل*، بتصرف) : أ- « وقفت **سيّارة** أمام **حديقة** ونزل منها **رجل** و**امرأة**. فأسرع إليهما **كلب** وهو يهزّ ذيله بمرح ». ب- حجرا، ماء، جبنة، سائل. ج- « وصل الخيّاط مع **عملاق** إلى **مغارة** في جوف **جبل** فرأى **عملاقين آخرين** يتعشّيان وقد وضعا أمامهما **خروفا مشويّا** ». `(déduit)` السيّارةُ، الحديقةِ، الرجلُ والمرأةُ، الكلبُ ; الحجرَ، الماءَ، الجبنةِ، السائلُ ; العملاقِ، المغارةِ، الجبلِ، العملاقين الآخرين، الخروفَ المشويَّ.
 - 2 rendre نكرة : « استأذن **الطفل** على **الأمير**… أخرج **الأنبوبة** من **الحقيبة** الّتي كانت معه وصبّ ما بها من **الإبر**… فأعطاه الأمير **الجائزة** ». `(déduit)` طفلٌ، أميرٍ، أنبوبةً، حقيبةٍ **كانت معه (la « الّتي » tombe)**، إبرٍ، جائزةً. **Point fin utile : la proposition après un nom indéfini perd l'اسم موصول.**
 - 3 (p.101) remplacer l'image par le nom ; كامل الكيلاني، *عبد الله البري وعبد الله البحري*، بتصرّف : « …ولم يكن يملك غير (1) يصطاد بها (2) من (3) فيبيعه في (4) ويشتري بـ(5) الذي يحصل عليه ما يقتات به هو و(6) و(7) ». Images : filet, poisson, rivage, mer avec voile, argent, trois enfants, femme. `(déduit)` شبكةٍ ; السمكَ ; البحرِ ; السوقِ ; المالِ ; زوجتُه ; أولادُه (aucune image de marché).
@@ -4229,7 +4230,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 9 fille, deux filles, groupe : « أحسّ العجوز بالبرد فشدّ معطفه إلى جسمه شدّا وحثّ الخطى نحو المنزل ». `(déduit)` أحسستِ، شددتِ معطفكِ إلى جسمكِ، حثثتِ ; أحسستما، شددتما معطفيكما إلى جسميكما، حثثتما ; أحسستنّ، شددتنّ معاطفكنّ إلى أجسامكنّ، حثثتنّ.
 - **Coquille** : « فَيُهَشُّ » pour فَيَهُشُّ.
 
-##### ل1-ت — مذكّرة التميّز (p.104–105)
+#### ل1-ت — مذكّرة التميّز (p.104–105)
 - 1 placer ثعلب/الثعلب، طبل/الطبل، شجرة/الشجرة، الصوت/صوت (*كليلة ودمنة* ; glose « الأجمة: الشجر الكثيف الملتفّ ») : « أتى …… أجمة فيها …… معلّق على …… وكلّما هبّت الريح على قضبان تلك …… حرّكتها فضربت …… فيسمع لها …… عظيم فتوجّه …… نحوه لأجل ما سمع من عظيم …… ». `(déduit)` ثعلبٌ، طبلٌ، شجرةٍ، الشجرةِ، الطبلَ، صوتٌ، الثعلبُ، الصوتِ. **Montre l'emploi نكرة → معرفة à la reprise.**
 - 2 image (tracteur dans un champ) : court texte vocalisé avec au moins trois معرفة et trois نكرة. 3 raconter le travail d'un ouvrier, souligner chaque ضمير نصب. 4 un garçon se glisse dans la file : raconter, souligner chaque ضمير جرّ.
 - 5 (p.105) « أحبّ لغيرك ما تحبّ لنفسك » aux autres personnes de l'impératif (4) `(déduit)` أحبّي لغيركِ ما تحبّين لنفسكِ ; أحبّا لغيركما ما تحبّان لنفسيكما ; أحبّوا لغيركم ما تحبّون لأنفسكم ; أحببن لغيركنّ ما تحببن لأنفسكنّ.
@@ -4240,7 +4241,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 ### استعمال قواعد اللّغة — الوحدة الثانية (p.106–116) · bandeau : « • أصرّف الفعل الثلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر. • أرسم التنوين. »
 **Contenu réel : الفعل الناقص (مجرّد ومزيد) et الاسم المقصور (التنوين = celui du nom en ـى/ـا au نكرة).** Le bandeau ne nomme ni l'un ni l'autre.
 
-##### ل2-أ — المذكّرة الأساسيّة (p.106–108)
+#### ل2-أ — المذكّرة الأساسيّة (p.106–108)
 - 1 conjuguer selon le contexte ; vers de أبو القاسم الشابي, puis un vers proverbial sans auteur `(déduit)` (حلا) تحلو، (نما) تنمو، (حنا) تحنو ; (تمنّى) يتمنّى، (جرى) تجري، (اشتهى) تشتهي.
 - 2 récrire pour deux garçons (*القصّة العربيّة، أصوات ورؤى*, كتاب العربي 1998, ص 193) `(déduit)` مشى الولدان وهما يصدران… دنوا… كفّا… فتحا… أسرعا يعدوان… صرخا. Second texte sans numéro (ibid. ص 62, سالم/أحمد) `(déduit)` غادرا، حملا محفظتيهما، مضيا، تركتما، التفتا، لم يردّا، هزّا، واصلا، تودّان.
 - 4 (p.107 ; **pas de n° 3 imprimé**) fille, deux filles, groupe : « تعلّم يا ولدي أن تشتري لنفسك شيئا ينفعك ». `(déduit)` تعلّمي يا ابنتي أن تشتري لنفسكِ… ينفعكِ ; تعلّما… أن تشتريا لنفسيكما… ينفعكما ; تعلّمن… أن تشترين لأنفسكنّ… ينفعكنّ.
@@ -4252,7 +4253,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 10 **الاستنتاج (verbatim)** : « أُكْمِلُ هَذَا الاِسْتِنْتَاجَ وَأَحْفَظُهُ. لاَ تَظْهَرُ عَلَى الاِسْمِ المَقْصُورِ المُعَرَّفِ بِـ(الـ) عَلاَمَاتُ …… وَ…… وَ…… » `(déduit)` الرفع والنصب والجرّ. **C'est la seule règle à apprendre (« وأحفظه ») rencontrée jusqu'ici.**
 - 11 rendre نكرة les noms مقصورة et changer ce qu'il faut (ثروت سرور) : « يسوق **الفتى** قطيع الغنم إلى **الربى**…، و**العصا** الطويلة بيده… » → « رأيت …… يسوق قطيع الغنم إلى …… تكسوها شجيرات غابيّة…، وبيده الصغيرة …… يجمع بها… » `(déduit)` فتًى ; ربًى ; عصًا طويلةٌ.
 
-##### ل2-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.109–111)
+#### ل2-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.109–111)
 - 1 encadrer le ناقص : مشى، محا، وهب، رمى، قام، حكى، سها، يئس، بنى، لها، نام، سما، مال، خشي، فني. `(déduit)` مشى، محا، رمى، حكى، سها، بنى، لها، سما، خشي، فني. Intrus : وهب (مثال)، قام/نام/مال (أجوف)، يئس (مثال مهموز).
 - 2 أ relier. G1 (verbe ↔ nom) : دعا، سعى، مشى، شكا ↔ سعي، دعوة، مشية، الشكوى. G2 (↔ مضارع) : دنا، مضى، رنا، جرى ↔ يمضي، يجري، يرنو، يدنو. G3 : بنى، طها، محا، رضي ↔ تبنين، تمحين، ترضين، تطهين. ب classer dans **الناقص الواويّ | الناقص اليائيّ** `(déduit)` دعا، شكا، دنا، رنا، طها، محا | سعى، مشى، مضى، جرى، بنى ; رضي : sa racine est واويّة (رضوان), à éviter en item.
 - 3 remplacer الراكب par الراكبة، الراكبان، الراكبتان، الراكبون، الراكبات (p.110) : « استيقظ الراكب ليلة على رجّة شديدة… مذعورا، وحين علم أنّها ارتطمت بجبل من الثلج تركها وشأنها ورمى نفسه في قارب الإنقاذ ». `(déduit)` …ورمت نفسها ; علما… ورميا نفسيهما ; علمتا… ورمتا نفسيهما ; علموا… ورموا أنفسهم ; علمن… ورمين أنفسهنّ (مذعورةً، مذعورَيْن، مذعورتين، مذعورين، مذعوراتٍ).
@@ -4262,7 +4263,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 7 المتكلّمين (محمد الحليوي، بتصرف) : « لقد نسيت أكثر ذكريات صغري ولكنّني لم أنس خزانة الكتب التي كنت أراها في دار عمّي ومازلت أتحسّر… كلّما ذكرت أنّني لم أدر ما فيها ». `(déduit)` نسينا… صغرنا ولكنّنا لم ننسَ… كنّا نراها في دار عمّنا وما زلنا نتحسّر… ذكرنا أنّنا لم ندرِ…
 - 8 أ encadrer chaque اسم مقصور : الفتى، الثرى، النهى، العلا، الصبا، العصا، بشرى، إلى، شورى، على، مرضى، غرقى، قتلى، متى، رمى، دعا. ب les mettre au نكرة et vocaliser. `(déduit)` noms : فتًى، ثرًى، نهًى، عُلًا، صِبًا، عصًا ; **sans tanwin** : بشرى، شورى، مرضى، غرقى، قتلى (ألف التأنيث). Intrus : إلى، على (حروف)، متى (أداة)، رمى، دعا (أفعال). La différence avec/sans tanwin n'est pas expliquée par le guide.
 
-##### ل2-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.112–114)
+#### ل2-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.112–114)
 - 1 souligner le ناقص (جحا pauvre devant le juge) `(déduit)` بكى، شكا، يشتري، يرعاها، يعتني، أعطاه.
 - 2 souligner le ناقص et le placer dans : مجرّد | مزيد بعنصر | مزيد بعنصرين | مزيد بثلاثة عناصر, avec (الفعل، وزنه) : « ارتمى، عدّ، تناول، قضى، استعدّ، تمادى، عدا، اعتاد، استقال، اعتدى، انقضى. - يتمنّى، تكتبون، تجري، يخفي، تشدو، تعملين، يبقون [voyelle imprimée يَبْقَوْنَ]، انحنت، يستلقون، يرفعان ». `(déduit)` مجرّد : قضى فعل، عدا فعل، تجري (تفعل)، تشدو (تفعل)، يبقون (يفعلون) ; بعنصر : يخفي (أفعل) ; بعنصرين : ارتمى، اعتدى (افتعل)، انقضى، انحنت (انفعل)، تمادى (تفاعل)، يتمنّى (تفعّل) ; بثلاثة : يستلقون (استفعل). **Terme officiel : « مزيد بعنصر / بعنصرين / بثلاثة عناصر »**.
 - 3 « أنا أنسى الكوابيس ولا أخشاها » à أنت، نحن، هو، هي، أنتما، هما، هما، أنتم، هم، أنتِ، أنتنّ، هنّ `(déduit)` تنسى/تخشاها ; ننسى/نخشاها ; ينسى/يخشاها ; تنسى/تخشاها ; تنسيان/تخشيانها ; ينسيان/يخشيانها ; تنسيان/تخشيانها ; تنسون/تخشونها ; ينسون/يخشونها ; تنسين/تخشينها ; تنسين/تخشينها ; ينسين/يخشينها.
@@ -4274,7 +4275,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 9 rendre معرّفة (محمّد العروسي المطوي) : « أهدى الجنّيّ العمّ مخلوفا **رحى** مسحورة. / حضرت **ملتقى** للأدباء الأطفال. / نشرب جميعا حليبا **مصفّى**. » `(déduit)` الرحى المسحورةَ ; حضرتُ الملتقى… ; الحليبَ المصفّى.
 - **Coquille** : 6, « والعزاة » pour والمعزاة ; « حكايةُ » vocalisé au رفع pour النصب (ligne الأطفال).
 
-##### ل2-ت — مذكّرة التميّز (p.115–116)
+#### ل2-ت — مذكّرة التميّز (p.115–116)
 - 1 verbe à la forme voulue (عارف الخطيب، *نزهة فرح*، بتصرّف) : « هذا (عمل) …… ذاك (ضحك) …… ولد (جرى) …… بنت (عدا) …… شيخ (مشى) …… أمّ (حمل) …… طفلا (بكى) …… أخرى (مضى) …… (سحب) …… طفلة… » `(déduit)` يعمل، يضحك، يجري، تعدو، يمشي، تحمل، يبكي، تمضي، تسحب.
 - 2 أ souligner les verbes مجرّدة et classer (هكتور مالو، *ريمي بدون عائلة*) : « انطلقت الصبيّة تجري وتقفز في الطريق، فكأنّها لا تحسّ بالبرد ولا بالريح ». Tableau فعل صحيح سالم | مضاعف | ناقص `(déduit)` تقفز | (تحسّ : imprimé تُحِسُّ, donc مزيد, أحسّ ; aucun مضاعف مجرّد strict) | تجري. ب groupe de filles, puis de garçons `(déduit)` انطلقت الصبيّات يجرين ويقفزن… فكأنّهنّ لا يحسسن ; انطلق الأولاد يجرون ويقفزون… فكأنّهم لا يحسّون.
 - 3 « قم فاسق زرعك وارع ضرعك وارتقب خيرا، فسعيك مؤذن بنجاح » (أحمد محرّم) à أنتِ، أنتما، أنتم، أنتنّ `(déduit)` قومي فاسقي زرعكِ وارعي… وارتقبي ; قوما فاسقيا… وارعيا… وارتقبا ; قوموا فاسقوا… وارعوا… وارتقبوا ; قمن فاسقين… وارعين… وارتقبن.
@@ -4286,7 +4287,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 ### استعمال قواعد اللّغة — الوحدة الثالثة (p.117–134) · bandeau : « • أميّز الوظائف بعضها من بعض. • أشتقّ من الفعل الثلاثيّ بعض الأسماء. • أرسم الهمزة. »
 **Contenu réel : تقديم الخبر على المبتدإ (et avec ناسخ), المفعول المطلق, المصدر من المزيد, الهمزة في آخر الكلمة.**
 
-##### ل3-أ — المذكّرة الأساسيّة (p.117– ) 
+#### ل3-أ — المذكّرة الأساسيّة (p.117– ) 
 - 1 phrases où le خبر précède ; vers de جعفر ماجد : « فلي في الفخر إكليلٌ / ولي في الحسن آياتٌ / فكم للناس تهليلٌ / وكم للناس آهاتٌ ». Tableau الخبر المتقدّم | المبتدأ `(déduit)` لي | إكليل ; لي | آيات ; للناس | تهليل ; للناس | آهات. (Les deux vers en « كم » s'analysent mal à ce niveau : à éviter.)
 - 2 extraire la phrase à خبر مقدّم « وَأُبَيِّنُ سَبَبَ التَّقْدِيمِ » : أ توفيق الحكيم، *سجن العمر* [imprimé « العمر »] : « وفي يده قطار صفيح » ; ب « بأرض الجريد أنهار يلجأ إليها السكّان عند الهاجرة » ; ج مصطفى خريف : « لحفيف النخل وصوت البلبل وتغريد اليمام وأغاني الخمّاسة من رؤوس النخل موسيقى عذبة » ; د « أمام خطّ الانطلاق جياد متحفّزة مستعدّة، وعلى ظهورها فرسان متمرّنون ». `(déduit)` cause : المبتدأ نكرة والخبر مركّب بالجرّ (أ، ب، ج، د-2) أو مركّب بالإضافة (ظرف : أمام خطّ الانطلاق).
 - 3 أ souligner le خبر متقدّم (ميخائيل نعيمة, banc à نيويورك) `(déduit)` عن يساري (رجل) ; عن يميني (…) ; في فمها الواسع (علكة). ب imiter : « أنا جالس…… عن يساري …… وعن يميني …… وأمامي …… وورائي …… ». ⚠ La description de la voisine est raciste et moqueuse : **ne pas reprendre ce texte**.
@@ -4304,7 +4305,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 15 « أَكْتُبُ فِي الفَرَاغِ هَمْزَةَ قَطْعٍ وَأَنْتَبِهُ إِلَى حَرَكَةِ مَا قَبْلَهَا » : « شا… أخي أن يذهب إلى الشاط…… ولا السما… الصافية » `(déduit)` شاء، الشاطئ، السماء.
 - (ل3-أ = p.117–120, 15 exercices.)
 
-##### ل3-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.121–126)
+#### ل3-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.121–126)
 - 1 أ séparer les phrases par (#) : « المدينة عصريّة، فالعمارات شاهقة والشوارع فسيحة نظيفة والمغازات مدهشة والنزل فخمة والمقاهي منتشرة هنا وهناك والمطاعم نظيفة متنوّعة الأكلات وقاعات السينما ودور الثقافة زاخرة بما يغذّي العقل ويصقل الذهن. » ب « عدد الجمل …… » ; « بدأت هذه الجمل باسم فهي جمل …… » `(déduit)` 8 ; اسميّة.
 - 2 أ placer مبتدأ | خبر (المازني) : « المجلس مكتظّ بالرجال…، والثياب كأبهى ما تقع عليه العين والحديث يتنقّل من فكاهة إلى جدّ وأنا أضرب في زحمة كلّ كلام والحديث شجون ». `(déduit)` المجلس|مكتظّ… ; الثياب|كأبهى… ; الحديث|يتنقّل… (جملة فعليّة) ; أنا|أضرب… ; الحديث|شجون (6 lignes pour 5 phrases). ب « أَشْطُبُ الخَطَأَ » : « جاء المبتدأ… قبل الخبر / بعد الخبر » `(déduit)` barrer « بعد ».
 - 3 (p.122) أ modèle « الأقلام **فوق الطاولة**. → **فوق الطاولة** أقلامٌ » ; idem : المزهريّة قرب النافذة ; القطّ تحت السرير ; السنديانة أمام المنزل ; القرية وراء الجبل. `(déduit)` قرب النافذة مزهريّةٌ ; تحت السرير قطٌّ ; أمام المنزل سنديانةٌ ; وراء الجبل قريةٌ. ب **règle à compléter (verbatim)**, choix « تقدّم، تأخّر، ظرف مضاف ومضاف إليه، نكرة، معرفة » : « ورد المبتدأ في جمل الوادي الأوّل …… » ; « …الوادي الثاني …… » ; « الخبر في كلّ هذه الجمل مركّب من …… » ; « **يتقدّم الخبر على المبتدإ إذا كان المبتدأ …… والخبر ……** ». `(déduit)` معرفة (متقدّما) ; نكرة (متأخّرا) ; ظرف مضاف ومضاف إليه ; نكرة / ظرفا مضافا ومضافا إليه.
@@ -4322,7 +4323,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 15 سما…/هوا…/دوا…/بها…/عطا…/شوا…/ردا…/غطا…/طلا…/بنا…/موا…/كسا… + التعليل `(déduit)` toutes على السطر, après ألف مدّ.
 - 16 souligner `(déduit)` الشتاء، الهدوء. 17 نشو…/مملو…/مقرو…/لجو…/مبدو… `(déduit)` على السطر, après واو مدّ : نشوء، مملوء، مقروء، لجوء، مبدوء.
 
-##### ل3-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.127–131)
+#### ل3-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.127–131)
 - 1 modèle « **النقود** في جيبي. → في جيبي **نقودٌ**. » ; العصافير على الشجرة ; التلاميذ في القسم ; الندامة في العجلة. `(déduit)` على الشجرة عصافيرُ ; في القسم تلاميذُ ; في العجلة ندامةٌ. ب même règle que p.122, avec « جارّ ومجرور » : « **يتقدّم الخبر على المبتدإ إذا كان المبتدأ …… والخبر ……** » `(déduit)` نكرة ; جارّا ومجرورا.
 - 2 souligner chaque خبر متقدّم (حسن حسني عبد الوهاب، *ورقات*، القسم الثاني، بتصرف) `(déduit)` على يده (صحفة) ; فيها (ثريد) ; عليها (لحم) ; في وسطه (صحفة زيت) ; حولها (تين عذب).
 - 3 placer dans (p.128) « الخبر جارّ ومجرور | الخبر ظرف مضاف ومضاف إليه » : « على قمّة إحدى التلال بيت عتيق، أمام هذا البيت منحدر مزروع، في الجنوب الشرقيّ جبال وتلال متموّجة، وفي الشمال واد ملتو كالأفعوان، وفي أعلى طرف هذا الوادي بلدة صغيرة. » `(déduit)` quatre phrases au جرّ ; une seule au ظرف (أمام هذا البيت).
@@ -4337,7 +4338,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 13 souligner `(déduit)` اللؤلؤ، تجرؤ. 14 بؤبـ…/تلألـ….[voyelle ـُ]/تباطـ… `(déduit)` بؤبؤ، تلألؤ، تباطؤ : على الواو لأنّ ما قبلها مضموم. 15 mettre au masculin : بطيئة/مليئة/بريئة/جريئة/لاجئة `(déduit)` بطيء، مليء، بريء، جريء (على السطر, après ياء مدّ) ; لاجئ (على الياء, après كسرة).
 - **Synthèse des cas de همزة متطرّفة de l'unité 3** `(déduit des exercices)` : après سكون ou حرف مدّ (ا، و، ي) → السطر ; après فتحة → ألف ; après ضمّة → واو ; après كسرة → ياء.
 
-##### ل3-ت — مذكّرة التميّز (p.132–134)
+#### ل3-ت — مذكّرة التميّز (p.132–134)
 - 1 « في النصّ الآتي خبران تقدّما. أسطّرهما وأبيّن سبب تقدّمهما » : « تقع قريتي على ساحل البحر. من البحر رزق سكّانها ومنه حياتهم. » (مصطفى الفارسي). `(déduit)` من البحر ; منه. ⚠ Le مبتدأ est ici معرّف بالإضافة : l'avancement n'est pas dû à la نكرة mais à l'insistance (التركيز على البحر) ; **contre-exemple à la règle de p.122/127, à manier avec soin**.
 - 2 texte court à partir de المعاني (امتلاء الميدان، انتصاب خيمة وسط الميدان، وجود راية بيضاء فوق الخيمة…) et souligner chaque خبر متقدّم `(déduit, ex.)` وسط الميدان خيمةٌ وفوقها رايةٌ بيضاءُ.
 - 3 (ميخائيل نعيمة) « أمامي …… وعلى قيد متر منّي …… وللرعد …… وللبرد …… وللصقيع …… », avec (موقد، هرّتي البيضاء، قصف ودويّ، قرقعة آلاف الطبول، لسعات موجعة في بدني) `(déduit)` dans cet ordre.
@@ -4350,7 +4351,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 ### استعمال قواعد اللّغة — الوحدة الرابعة (p.135–147) · bandeau : « • أشتقّ من الفعل الثلاثيّ بعض الأسماء. • أرسم الهمزة. »
 **Contenu réel : اسم الفاعل واسم المفعول من المضاعف والناقص المجرّدين ; الهمزة المتوسّطة.**
 
-##### ل4-أ — المذكّرة الأساسيّة (p.135–137)
+#### ل4-أ — المذكّرة الأساسيّة (p.135–137)
 - 1 phrases nominales avec اسم فاعل d'après trois scènes : homme debout près d'un portail ; homme assis sous des palmiers ; écolier allant à l'école. `(déduit)` الحارس واقفٌ أمام الباب ; الفلاّح جالسٌ تحت النخلة ; التلميذ ذاهبٌ إلى المدرسة.
 - 2 (علي الدوعاجي، بتصرف) اسم فاعل du verbe entre parenthèses : « كان قاسم (يجلس) …… على مقعد… (وهو يضع) …… قفّته بين ركبتيه… أبصر شيخا بدينا (ينام) …… على الكرسيّ (وقد لفّ) …… رأسه في برنس أبيض ». `(déduit)` جالسًا، واضعًا، نائمًا، لافًّا.
 - 3 اسم فاعل ou اسم مفعول selon le contexte : « عاش قاسم حياته …… بوالديه …… لهما يد المساعدة (ببرّ [sic, برّ]) (مدّ) / مات الفأر …… (سمّ) / تلقّيت هديّة …… في ورق صقيل… (لفّ) ». `(déduit)` بارًّا، مادًّا ; مسمومًا ; ملفوفةً.
@@ -4362,7 +4363,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 10 **tableau officiel d'analyse** : الكلمة | حركة الهمزة | حركة ما قبلها | طريقة رسمها ; modèle « سائل | كسرة | فتحة طويلة | على الياء » ; سئل، سئم `(déduit)` كسرة | ضمّة | الياء ; كسرة | فتحة | الياء.
 - 11 « ببط…… الكهربا…يّة… السما… ينطفـ… » `(déduit)` ببطء، الكهربائيّة، السماء، ينطفئ. 12 (*شجرة الذهب*) `(déduit)` نائية، عائلة، هناء، اطمئنان.
 
-##### ل4-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.138–141)
+#### ل4-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.138–141)
 - 1 أ souligner les أسماء الفاعل (الطاهر قيقة، *نسور وضفادع*، بتصرّف) ; ب tableau اسم الفاعل | الفعل (8 lignes) `(déduit)` الحادثة/حدث، جالسًا/جلس، القادم/قدم، قاصدنا/قصد، ناظرةً/نظر، قائلةً/قال، عابر/عبر، باحث/بحث. Piège : الحائط (nom figé).
 - 2 كتب، نصر، فتح، صنع `(déduit)` كاتب، ناصر، فاتح، صانع. 3 (p.139) « يقبل الفلاّح على عمله غير …… ولا …… (كلّ - ملّ) / هؤلاء الرياضيّون …… في تسلّق الجبال الوعرة (جدّ) » `(déduit)` كالٍّ ولا مالٍّ ; جادّون.
 - 4 « ظلّ السائل …… إلى أصناف الأطعمة المعروضة (شدّ) / تفصلنا عن عيد الأضحى أيّام …… (عدّ) / بات أخي …… بلقاء رفاقه في المخيّم (سرّ) » `(déduit)` مشدودًا، معدودةٌ (معدوداتٌ)، مسرورًا.
@@ -4371,7 +4372,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 8 extraire la همزة متوسّطة `(déduit)` رأسه، زأر، تسأل، المرأة. 9 سـ..ل/مفاجـ…ة/ت…بّط/امر..تان/مسـ..لة/ر…س/فـ…س/فـ…ر `(déduit)` سأل، مفاجأة، تأبّط، امرأتان، مسألة، رأس، فأس، فأر.
 - 10 (p.141) même tableau d'analyse ; modèle « تساءل | مفتوحة | فتحة طويلة | على السطر » ; مروءة، كفاءة `(déduit)` مفتوحة | ضمّة طويلة | السطر ; مفتوحة | فتحة طويلة | السطر. 11 pluriel de شأن/رأس/فأس/كأس `(déduit)` شؤون، رؤوس، فؤوس، كؤوس.
 
-##### ل4-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.142–145)
+#### ل4-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.142–145)
 - 1 أ encadrer le مضاعف ; ب المضاعف المجرّد | المضاعف المزيد (بعنصر، بعنصرين، بثلاثة عناصر) `(déduit)` شدّت، فكّت | أطلّت، أشعّ | تهتزّ، يتهلّل | تستعدّ.
 - 2 اسم الفاعل de (دلّ–شدّ–دقّ–هزّ) + phrases `(déduit)` دالّ، شادّ، داقّ، هازّ. 3 (حمل، قطع، هرب ; *في جزيرة الطيور*) « وجد جذع شجرة …… فدفعه إلى الماء وركبه، فجرف التيّار الجذع …… الثعلب …… » `(déduit)` مقطوعةٍ (مقطوعًا)، حاملاً، الهاربَ.
 - 4 (p.143) modèle دنا→الداني→دانٍ ; دعا، علا، كسا `(déduit)` الداعي/داعٍ، العالي/عالٍ، الكاسي/كاسٍ. ⚠ consigne : « من الناقص **اليائي** » alors que les quatre verbes sont **واويّة**.
@@ -4381,7 +4382,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 10 (*كليلة ودمنة*، بتصرف) `(déduit)` ذئب، هائج، بئر، سمائها، رؤوسها، فأران. 11 (p.145) nom dérivé : « فسمعت (زأر) …… مخيفا / حقيبة (ملأ) …… بالهدايا / صاح (باع) …… الصحف (قال) …… » `(déduit)` زئيرًا ; مملوءةً (مليئةً) ; بائعُ ; قائلاً.
 - 12 (المطوي، بتصرف ; justifier « شفويّا ») `(déduit)` مهترئة، مطأطئة، الرأس، يجيء، المئذنة، ليؤدّي، يستأنف. 13 « إلى الغائبين أو المخاطبَيْن » : الأطفال …… (يقرأ) ; متى …… (يبدأ) ; الفلاّحون …… (يملأ) `(déduit)` يقرؤون ; تبدآن ; يملؤون.
 
-##### ل4-ت — مذكّرة التميّز (p.146–147)
+#### ل4-ت — مذكّرة التميّز (p.146–147)
 - 1 mettre au singulier (soulignement non imprimé) : « هذا الممرّ مخصّص للمشاة. / قبض الشرطيّ على الجناة. / قصد الرعاة المروج الخضراء. / نحن بناة هذا المنزل الّذي تراه. / الجنود حماة الوطن. » `(déduit)` للماشي ; على الجاني ; قصد الراعي ; أنا باني هذا المنزل ; الجنديّ حامي الوطن.
 - 2 remplacer الموصول وصلته par un اسم فاعل : العصافير **الّتي تشدو** ; المياه **الّتي تجري** ; بمشهد **من يرعيان** `(déduit)` الشادية ; الجارية ; الراعيَيْن.
 - 3 أ « همزة قطع مكسورة » : ر…يس/ضـ..يلا/ز…ير/يـ…س/يـ…نّ/مشيـ..ة `(déduit)` رئيس، ضئيلا، زئير، يئس، يئنّ، مشيئة (dans la dernière la همزة est مفتوحة, c'est la ياء qui précède) ; ب phrases.
@@ -4390,7 +4391,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### استعمال قواعد اللّغة — الوحدة الخامسة (à partir de p.148) · bandeau : « • أتعرّف علامة الإعراب المناسبة للوظيفة وأستعملها. • أرسم الواو والياء في جمع المذكّر السالم. • أرسم الهمزة. »
 
-##### ل5-أ — المذكّرة الأساسيّة (p.148–149) : المثنّى، ج.م.س المضاف، ج.مؤنّث.س
+#### ل5-أ — المذكّرة الأساسيّة (p.148–149) : المثنّى، ج.م.س المضاف، ج.مؤنّث.س
 - 1 mettre au duel « ببّغاء أخضر » (أحمد أمين) `(déduit)` ببّغاءين أخضرين… فاستوحشا… وشعرا أنّهما غريبان فتسلّقا القفص… ثمّ جثما ساكنين مرتعدين.
 - 2 (أحمد اللغماني) duel + « أُلَوِّنُ عَلاَمَةَ إِعْرَابِهَا » : البحر، الثدي، العين `(déduit)` البحرين، الثديين، العينين (ياء الجرّ). 3 (أمين مشرق) يدك اللطيفة الناعمة ; بقدمك الصغيرة تنقر `(déduit)` يديكِ اللطيفتين الناعمتين ; بقدميكِ الصغيرتين تنقران (chute de la نون).
 - 4 (خليل تقي الدين، بتصرف) الديكين → singulier `(déduit)` الديكَ… والديك يعدو فاتحا جناحيه يكاد يطير. 5 « لنا جارة صالحة، طيّبة الخلق، ماهرة في صنع الأواني الفخّاريّة » `(déduit)` لنا جاراتٌ صالحاتٌ، طيّباتُ الخلق، ماهراتٌ…
@@ -4398,7 +4399,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - 7 « أعوّض المسافرين وأغيّر… » (**le remplaçant n'est pas imprimé**) : « كان المسافرون راقدين إذ اصطدم المركب بصخرة. فأفاق الركّاب مذعورين وأسرعوا… » `(déduit, si « المسافرات »)` راقداتٍ… فأفاقت الراكبات مذعوراتٍ وأسرعن.
 - 8 الجيران → الجارات (المطوي، بتصرف) `(déduit)` بالجارات اللاتي استيقظن من نومهنّ… فأقبلن مسرعاتٍ حاملاتٍ… مندفعاتٍ… يطفئنها (نصب بالكسرة).
 
-##### ل5-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.150–155) — à cheval, terminée ici
+#### ل5-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.150–155) — à cheval, terminée ici
 - 1 أ vocaliser les mots soulignés (محمد عطية الأبراشي، *البيت والأسد*، بتصرف) : التاجر، السفر، بلد، عقدا، اللؤلؤ، سوار ; ب المعارف et ج النكرة : tableau المفردة | مفرد/مثنّى/جمع | علامة إعرابها `(déduit)` التاجرُ (ضمّة)، السفرَ (فتحة)، اللؤلؤِ (كسرة) ; بلدٍ، عقدًا، سوارٌ ; tous مفرد. Coquille : « ساعةً ساعةً » répété.
 - 2 classer les noms soulignés ; tableau (p.151) المفردة | المثنّى | جمع المذكّر السالم | جمع المؤنّث السالم `(déduit)` العازفة | مقطوعتين | المطربين، الحاضرين | لمساتها، النغمات، المطربات، الحاضرات.
 - 3 duel : غسل الطفل **يده ورجله** ; صاد **أرنبا** وحجلة ; قاد الفلاّح **ثوره** ; أهدت البنت أمّها **قارورة** عطر ; ذبح أبي **ديكا سمينا** `(déduit)` يديه ورجليه ; أرنبين ; ثوريه ; قارورتَيْ عطر ; ديكين سمينين (ياء النصب ; نون tombée à l'إضافة).
@@ -4414,7 +4415,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### استعمال قواعد اللّغة — الوحدة الخامسة · bandeau : « أتعرّف علامة الإعراب المناسبة للوظيفة وأستعملها · أرسم الواو والياء في جمع المذكّر السالم · أرسم الهمزة »
 
-##### ل5-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.156–158)
+#### ل5-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.156–158)
 - **1** « أُثَنِّي الأَسْمَاءَ الْمُسَطَّرَةَ وَأُلَوِّنُ عَلاَمَةَ إِعْرَابِهَا وَأُغَيِّرُ مَا يَجِبُ تَغْيِيرُهُ » (aucun mot n'est souligné à l'impression) : الْقِصَّةُ قَصِيرَةٌ وَمُمْتِعَةٌ / حَطَّتْ حَمَامَةٌ وَغُرَابٌ عَلَى غُصْنِ الشَّجَرَةِ / بَقِيَ لِلْعِيدِ يَوْمٌ وَاحِدٌ / كَانَتْ السَّيَّارَةُ رَاسِيَةً عَلَى جَانِبِ الطَّرِيقِ / لَعَلَّ الصَّبِيَّ مَرِيضٌ. `(déduit)` : القصّتان قصيرتان وممتعتان ; حطّت حمامتان وغرابان ; بقي للعيد يومان ; كانت السيّارتان راسيتين ; لعلّ الصبيّين مريضان.
 - **2** « أُثَنِّي الأَسْمَاءَ الْمُسَطَّرَةَ وَأَنْتَبِهُ إِلَى عَلاَمَةِ إِعْرَابِهَا » : اِنْطَلَقَ [الْفَتَى] [سَائِرًا] بِخُطُوَاتٍ وَئِيدَةٍ فِي ظِلِّ الأَشْجَارِ، [مُتَأَمِّلاً] الأَوْرَاقَ الْخَضْرَاءَ، [مُتَوَقِّفًا] عِنْدَ الزُّهُورِ الْمُتَعَدِّدَةِ الأَلْوَانِ، [مُفَتِّشًا] عَنْ أَعْشَاشِ الطُّيُورِ بَيْنَ الأَغْصَانِ إِلَى أَنْ وَصَلَ إِلَى سِنْدِيَانَةٍ عَظِيمَةٍ فَرَأَى [طَائِرًا] [عَجِيبًا] (الفانوس السحري، بتصرف). `(déduit)` : الفتيان سائرين… متأمّلين… متوقّفين… مفتّشين… وصلا… فرأيا طائرين عجيبين.
 - **3** « أَجْمَعُ… جَمْعًا مُذَكَّرًا سَالِمًا وَأُغَيِّرُ… » (au رفع) : قَدَّمَ [اللاَّعِبُ] مُبَارَاةً رَائِعَةً / وَصَلَ [الْمُسَافِرُ] إِلَى الْمَحَطَّةِ / [الصَّيَّادُ] مَاهِرٌ / مُنْذُ قَلِيلٍ كَانَ [النَّجَّارُ] فِي مَصْنَعِهِ / عَلَى شَاطِئِ الْبَحْرِ [مُصْطَافٌ] وَاحِدٌ. `(déduit)` : اللاعبون ; المسافرون ; الصيّادون ماهرون ; كان النجّارون في مصنعهم ; مصطافون كثيرون.
@@ -4426,7 +4427,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **9** « أُسْنِدُ أَفْعَالَ الْجُمَلِ الآتِيَةِ إِلَى الْغَائِبَاتِ وَأُغَيِّرُ مَا يَجِبُ تَغْيِيرُهُ » : تَبْحَثُ الْبِنْتُ عَنْ زَهْرَةٍ مُنْذُ الصَّبَاحِ / نَالَتْ التِّلْمِيذَةُ الْمُجْتَهِدَةُ جَائِزَةً / كَانَتْ الْبِنْتُ تَسْبَحُ فِي مِيَاهِ الْبَحْرِ وَهْيَ تَقْفِزُ مُتَصَايِحَةً مُثِيرَةً رَذَاذَ الْمَاءِ مِنْ حَوْلِهَا. ثُمَّ خَرَجَتْ فَلَعِبَتْ عَلَى رِمَالِ الشَّاطِئِ… فَحَفَرَتْ السَّوَاقِيَ وَبَنَتْ الْقُصُورَ… هَدَمَتْهَا… وَتَوَجَّهَتْ رَاكِضَةً… فَارْتَمَتْ فِي أَحْضَانِهِ…. `(déduit)` : البنات يبحثن ; التلميذات المجتهدات نلن ; كنّ يسبحن وهنّ يقفزن متصايحاتٍ مثيراتٍ… خرجن فلعبن… فحفرن… وبنين… هدمنها… وتوجّهن راكضاتٍ… فارتمين.
 - **Coquilles** : « مِثِيرَةً » (9) ; « مُنْذِ الْبَارِحَةَ » (7) ; « جَمْعَاً » (5).
 
-##### ل5-ت — مذكّرة التميّز (p.159–160)
+#### ل5-ت — مذكّرة التميّز (p.159–160)
 - **1** « أَجْعَلُ فَرْخَيْنِ يَتَحَدَّثَانِ » : أُقَدِّمُ نَفْسِي: أَنَا فَرْخٌ مِنْ فِرَاخِ النُّسُورِ. حَلَلْتُ بِهَذَا الْعُشِّ وَلَمْ أَبْرَحْهُ مُنْذُ كُسِّرَتْ بَيْضَتِي. وَهَذَا أَبِي الذِّي يَرْعَانِي مُنْذِ كُنْتُ صَغِيرًا لاَ أَفْقَهُ شَيْئًا (الطاهر قيقة، نسور وضفادع). `(déduit)` : نقدّم نفسينا: نحن فرخان… حللنا… ولم نبرحه… بيضتانا… أبونا الذي يرعانا منذ كنّا صغيرين لا نفقه شيئا.
 - **2** جمع مؤنّث سالم : خَرَجَتْ [الْفَتَاةُ] مِنَ الْمَنْزِلِ [مُبَكِّرَةً]، وَتَوَجَّهَتْ إِلَى ضَفَّةِ النَّهْرِ [حَامِلَةً] الأَثْوَابَ لِغَسْلِهَا هُنَاكَ / عَادَتْ [الْبِنْتُ] لاَهِثَةً خَائِرَةَ الْقُوَى وَقَبَعَتْ فِي زَاوِيَةِ الْمَطْبَخِ، تَمْسَحُ بِكُمِّهَا الْعَرَقَ الْمُتَصَبِّبَ مِنْ جَبِينِهَا وَهْيَ تَقُولُ سَاخِطَةً… (خليل تقي الدين). `(déduit)` : خرجت الفتيات مبكّراتٍ وتوجّهن… حاملاتٍ ; عادت البنات لاهثاتٍ خائراتِ القوى وقبعن… يمسحن بأكمامهنّ… من جباههنّ وهنّ يقلن ساخطاتٍ.
 - **3** 🔴 **الأسماء الخمسة, sans les nommer** : « أُكْمِلُ الْفَرَاغَ بِكِتَابَةِ «أُخْت» فِي الْوَادِي الأَوَّلِ وَ «أَخ» فِي الوَادِي الثَّانِي » : فَرِحَتْ رِيمُ بِمَقْدمِ أُخْتِهَا | …هَا ; حَكَتْ هَيْفَاءُ لِـ…هَا قِصَّةً شَيِّقَةً (×2) ; لَعِبَ فَادِي مَعَ …هِ (×2) ; نَادَى سَالِمٌ …هُ (×2). `(déduit)` : أختها/أخيها ; لأختها/لأخيها ; مع أخته/مع أخيه ; أختَه/أخاه.
@@ -4438,7 +4439,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### استعمال قواعد اللّغة — الوحدة السادسة · bandeau : « أتعرّف عناصر بعض التراكيب الجزئيّة وأستعملها · أشتقّ من الفعل الثلاثيّ بعض الأسماء »
 
-##### ل6-أ — المذكّرة الأساسيّة (p.161–165)
+#### ل6-أ — المذكّرة الأساسيّة (p.161–165)
 - **1** « أكْمِلْ بِتَمْيِيزٍ لِلشَّبَهِ مُسْتَعِينًا بِالمِثَالِ » ; modèle : الغُرَابُ كَالفَحْمِ سَوَادًا. القُطْنُ كَالثَّلْجِ… / لَنَا قِطَّةٌ كَالنَّمِرِ… / السَّبَّاحَةُ كَالسَّمَكَةِ…. `(déduit)` : بياضًا ; شراسةً/شكلًا ; سباحةً/خفّةً.
 - **2** « أكْمِلْ بِتَمْيِيزٍ مُنَاسِبٍ… » ; modèle : كَانَ صَدِيقِي مِنْ أَحْسَنِ النَّاسِ صَوْتًا. بَقِيَتْ جَدَّتِي عَلَى الرَّغْمِ مِنْ تَقَدُّمِهَا فِي السِّنِّ أَكْثَرَ أَفْرَادِ الأُسْرَةِ… / الكَلْبُ أَشْهَرُ الحَيَوَانَاتِ… لِصَاحِبِهِ / جَبَلُ الشَّعَانِبِي أَعْلَى جِبَالِ البِلاَدِ التُّونِسِيَّةِ…. `(déduit)` : نشاطًا ; وفاءً ; ارتفاعًا/قمّةً.
 - **3** « أُكْمِلْ بِمُرَكَّبٍ تَمْيِيزِي مُسْتَعِينًا بِمَا جَاءَ بَيْنَ قَوْسَيْنِ » (ميخائيل نعيمة ; une sœur brave les abeilles pour rapporter du miel à نعمان malade) : كَانَ ذَلِكَ مُنْذُ… (تَحْدِيدُ عَدَدُ السَّنَوَاتِ) ; قَطَعَتْ… (تَحْدِيدُ مَسَافَةٍ) ; بِـ… (تَحْدِيدُ كَمِّيَّةٍ مِنَ العَسَلِ) ; وَفِي يَدِهَا… (idem). `(déduit, exemples)` : عشرين سنةً ; خمسةَ عشر ميلًا ; برطلٍ عسلًا ; قليلٌ من العسل.
@@ -4456,7 +4457,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **Bornes** : مزيد seulement, sans règle énoncée.
 - **Coquilles** : « تَحْدِيدُ عَدَدُ » (3) ; « امْسَكَ » pour أمسك (13).
 
-##### ل6-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.166–172)
+#### ل6-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.166–172)
 - **1** « أَجْعَلُ الأَسْمَاءَ الْمُفْرَدَةُ مَرَكَّبَاتٍ مُسْتَعِينًا بِالْمُفْرَدَاتِ الآتِيَةِ : (كَثِيرُونَ ـ كَبِيرَةٌ ـ صَغِيرَةٌ ـ عَجُوزًا ـ بَيْضَاء ـ صَغِير) » : سَيِّدَةً… / بَيْتٍ… / قُرْبَ غَابَةٍ… / جِيرَانٌ… / خَرُوفٍ… وَحَمَامَةٍ… (يعقوب الشاروني، سر اللحية البيضاء). `(déduit)` : سيّدةً عجوزًا ; بيتٍ صغيرٍ ; غابةٍ كبيرةٍ ; جيرانٌ كثيرون ; خروفٍ صغيرٍ ; حمامةٍ بيضاءَ. (6 mots, 5 blancs ; un accord de cas à corriger.)
 - **2** « أُعِيدُ كِتَابَةَ النَّصِّ الآتِي جَاعِلاً الأَسْمَاءَ الْمُسَطَّرَةَ مُرَكَّبَاتٍ » : …وَسَارَ [الْقَارِبُ] فِي [الْبَحْرِ] [أَيَّامًا] إِلَى أَنْ الْتَقَطَتْهُ [سَفِينَةٌ] (روبنسون كروزوي). Libre : ex. القارب الصغير، البحر الهائج، أيّامًا طويلة، سفينة كبيرة `(déduit)`.
 - **3** « أُسَطِّرُ مُرَكَّبَ الْجَرِّ (يَتَكَوَّنُ مِنْ حَرْفِ جَرٍّ وَاسْمٍ مَجْرُورٍ) » — **seule définition imprimée de la fiche**. Texte (البشير خريف، بتصرّف). `(déduit)` : برأسها، من النافذة، بسواعد، بالغلال، عليها، بصوت، بذيل، إلى زمرته، بتفّاحته.
@@ -4476,7 +4477,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **19** « أُسَطِّرُ فِي النَّصِّ الآتِي كُلَّ اسْمِ فَاعِلٍ مُشْتَقٍّ مِنْ فِعْلٍ مَزِيدٍ » + verbe d'origine (الطاهر قيقة). `(déduit)` : مميلا/أمال ; منتصبا/انتصب ; متتبّعا/تتبّع ; مترصّدا/ترصّد (قانصه exclu : مجرّد).
 - **Coquilles** : « الْمُفْرَدَةُ مَرَكَّبَاتٍ » (1) ; « اللَّذِينَ » pour الَّذِينَ (9) ; « اِسْتَعْمَلَتُ » (5) ; « إِلَى تَمْيِيزٍ مُفْرَدَةٍ » (7) ; « اِسْمَ الْفَاعِلِ » en en-tête (14-16) ; « ثَمِينًا وَشِمَالاً » pour يمينا (19).
 
-##### ل6-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.173–175 ; la numérotation saute le 5)
+#### ل6-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.173–175 ; la numérotation saute le 5)
 - **1** « أُحَوِّلُ التَّمْيِيزَ الْمُفْرَدَةَ إِلَى مُرَكَّبٍ… » ; modèle : سِوَارًا ذَهَبًا → سِوَارًا مِنَ الذَّهَبِ. صُنْدُوقًا تُفَّاحًا / عِشْرِينَ لِتْرًا زَيْتًا / عِشْرِينَ لِتْرًا حَلِيبًا / مِتْرَانِ قُمَاشًا. `(déduit)` : من التفّاح ; من الزيت ; من الحليب ; من القماش.
 - **2** « أُجِيبُ عَنْ الأَسْئِلَةِ الآتِيَةِ بِجُمَلٍ تَامَّةٍ وَأُسَطِّرُ التَّمْيِيزَ الْمُفْرَدَةَ » : مَا هُوَ أَطْوَلُ الْحَيَوَانَاتِ عُنُقًا؟ / أَجْمَلُ الطُّيُورِ رِيشًا؟ / أَعْذَبُ الْعَصَافِيرِ صَوْتًا؟ / أَكْبَرُ الأَسْمَاكِ جُثَّةً؟ / أَكْثَرُ الْحَيَوَانَاتِ مَكْرًا؟. `(déduit)` : الزرافة ; الطاووس ; البلبل/الكروان ; القرش (الحوت selon l'usage) ; الثعلب.
 - **3** « أُجِيبُ… بِجُمَلٍ تَامَّةٍ وَأُسَطِّرُ الْمُرَكَّبَ التَّمْيِيزِيَّ وَأُعَيِّنُ وَظِيفَتَهُ » : كَمْ شَهْرًا فِي السَّنَةِ؟ / كَمْ أُسْبُوعًا فِي السَّنَةِ؟ / كَمْ يَوْمًا فِي الْيَوْمِ؟ [sic] / كَمْ دَقِيقَةَ فِي السَّاعَةِ؟. `(déduit)` : في السنة اثنا عشر شهرًا (مبتدأ مؤخّر) ; اثنان وخمسون أسبوعًا ; — ; ستّون دقيقةً.
@@ -4488,7 +4489,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **10** اسم المفعول, modèle صَادَرَ/يُصَادِرُ/مُصَادَرٌ : شَاهَدَ، طَارَدَ، عَاهَدَ، جَابَهَ. **11** modèle دَرَّبَ/يُدَرِّبُ/مُدَرَّب : بَرَّدَ، كَلَّمَ، عَدَّلَ، صَدَّقَ. `(déduit)` : مُفاعَل ; مُفعَّل.
 - **Coquilles** : « كَمْ يَوْمًا فِي الْيَوْمِ » (3) ; exercice 5 absent ; « سبعون، ج » sans numéro.
 
-##### ل6-ت — مذكّرة التميّز (p.176–178)
+#### ل6-ت — مذكّرة التميّز (p.176–178)
 - **1** petit texte sur les courses au marché avec « ثَلاَثَةَ مُرَكَّبَاتٍ تَمْيِيزِيَّةٍ عَلَى الأَقَلِّ تَكُونُ مُتَنَوِّعَةً (لِلتَّأْكِيدِ، لِبَيَانِ النَّوْعِ، لِبَيَانِ الْعَدَدِ) » — libellé qui est celui du المفعول المطلق, appliqué ici au تمييز.
 - **2** « أُرَكِّبُ جُمْلَةً بِكُلِّ اسْمٍ مِنَ الأَسْمَاءِ الْمَوْصُولَةِ » : الذي، التي، من، الذين، اللاتي، اللذان، ما.
 - **3** texte avec « مُرَكَّبَاتٍ مَوْصُولِّيَّةً », idées données : station bondée / attente / le directeur annonce un retard / arrivée d'un bus / ruée / ce n'est pas le bon / retour aux sièges / enfin le bus….
@@ -4503,11 +4504,11 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### الإنتاج الكتابيّ (p.179–296)
 
-##### p.179 — intercalaire « مذكّرات الإنتاج الكتابيّ » (sans numéro)
+#### p.179 — intercalaire « مذكّرات الإنتاج الكتابيّ » (sans numéro)
 
 ### الإنتاج — الوحدة الأولى · bandeau : « أخطّط لكتابة النصّ السرديّ »
 
-##### ك1-أ — المذكّرة الأساسيّة (p.180–185)
+#### ك1-أ — المذكّرة الأساسيّة (p.180–185)
 - **1** (numéro absent) أ- image : pêcheur barbu souriant, assis sur un ponton, ligne à l'eau, caisse à côté. Questions : أَيْنَ جَلَسَ الصَّيَّادُ؟ مَاذَا يَفْعَلُ؟ مَتَى ذَهَبَ إِلَى الصَّيْدِ؟ مَاذَا أَخَذَ مَعَهُ؟. ب- image : un pêcheur remonte une chaussure. كَمْ بَقِيَ الصَّيَّادُ يَنْتَظِرُ؟ / مَاذَا فَعَلَ… عِنْدَمَا تَحَرَّكَ الْخَيْطُ؟ / مَاذَا وَجَدَ… فِي الْخَيْطِ؟ `(déduit)` حذاءً / مَاذَا يَفْعَلُ… بِالْحِذَاءِ؟. ج- « أَرْسُمُ مَشْهَدًا أُنْهِي بِهِ الْقِصَّةَ ». د- p.181 l'exprimer en deux phrases.
 - **2** deux images : un garçon vise à l'arc une pomme posée sur la tête d'un autre ; la flèche a traversé [?] l'oreille/la joue du second, la pomme est au sol. أ- observer ; ب- أَعْطِ لِكُلِّ طِفْلٍ اسْمًا ; أَيْنَ يَلْعَبُ الطِّفْلاَنِ؟ مَاذَا يَلْعَبَانِ؟ مَاذَا حَدَثَ؟ ; ج- court texte (8 lignes).
 - **3** p.182 « أَكْتُبُ الْفِكْرَةَ الرَّئِيسِيَّةَ لِكُلِّ قِسْمٍ مِنْ أَقْسَامِ النَّصِّ الثَّلاَثَةِ » : **وَضْعُ الْبِدَايَةِ / سِيَاقُ التَّحَوُّلِ / وَضْعُ النِّهَايَةِ**. Texte non signé : un enfant et son frère نجيب reviennent de la montagne ; un voisin le fait monter sur sa jument ; elle s'emballe, percute un mur ; il se relève indemne. `(déduit)` : العودة من الجبل وركوب الفرس / جموح الفرس والارتطام بالجدار / نجاة الراوي بلا جرح. (Bascule : « إلاّ أنّني ما أن وضعت رجلي في الركاب حتّى هبّت الفرس ».)
@@ -4518,7 +4519,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **8** p.185 rédiger d'après ce plan (18 lignes).
 - **Coquilles** : numéro 1 absent ; « ب » sans « أ » (2, 4) ; « تَعَثَّرَ قَدَمُ » (6).
 
-##### ك1-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.186–191)
+#### ك1-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.186–191)
 - **1** texte-rébus en trois cases étiquetées (وضع البداية / سياق التحوّل / وضع النهاية), images à remplacer par des mots : fable de l'alouette et de l'éléphant. `(déduit)` : الفيل ; غدير/ماء ; العشّ ; البيض ; الفراخ ; عين ; الطيور ; الغربان ; النمل (4 insectes) [?] ; الضفادع ; حفرة/هوّة.
 - **2** أ- trois images (voilier en mer calme ; naufrage sous l'orage ; deux barques, dont une avec un naufragé ou un pêcheur) : ≥ 2 phrases sous chacune. ب- p.187 en faire un texte dans le tableau des trois parties.
 - **3** texte à partir du tableau : الأمكنة (المنزل، الطريق، النهر) ; الأزمنة (الصباح، المساء، كامل اليوم) ; الشخصيّات (الطفل، عروس النهر، السمكة الفضّيّة) ; أهمّ الأحداث (à remplir).
@@ -4527,7 +4528,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **6** p.190 sujet : « حَلَّتْ بِمَدِينَتِكُمْ أَوْ قَرْيَتِكُمْ كَارِثَةٌ فَتَعَاوَنَ جَمِيعُ السُّكَّانِ عَلَى التَّصَدِّي لَهَا وَتَخْفِيفِ أَضْرَارِهَا. اُكْتُبْ نَصًّا سَرْدِيًّا تَحْكِي فِيهِ مَا قَامَ بِهِ الأَهَالِي مِنْ أَعْمَالٍ ». Plan : fixer le danger (حَرِيقٌ، فَيَضَانَاتٌ، رِيَاحٌ، سُقُوطُ مَنْزِلٍ…) / lieu et temps / personnages / dégâts / actions et marques d'entraide / résultat ; puis les trois cases ; ج- rédiger (suite p.191).
 - **Coquilles** : « وَضَعُ الْبِدَايَةِ », « سِيَاقَ » en étiquettes ; ordre أ → ج (pas de ب) en 4.
 
-##### ك1-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.192–197)
+#### ك1-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.192–197)
 - **1** « أَقْرَأُ سِيَاقَ التَّحَوُّلِ وَوَضْعَ النِّهَايَةِ وَأَكْتُبُ وَضَعَ بِدَايَةٍ مُنَاسِبًا لَهُمَا مُسْتَعِينًا بِمَا وَرَدَ فِي الْبِطَاقَةِ الآتِيَةِ ». Fiche : شراء الخوخ / وضعه في طبق / غسله / دخول ريم المطبخ / أكل ريم خوخة / أكل ريم كلّ الخوخ / خروج ريم للّعب كأنّ شيئا لم يحدث / لا وجود لأحد بالمطبخ. Suite donnée : la mère cherche les pêches, prétend qu'elles donnent la colique, ريم se trahit ; on la rassure et on la gronde. Ordre `(déduit)` : شراء → غسل → وضع في طبق → دخول ريم → لا أحد بالمطبخ → خوخة → كلّ الخوخ → خروج.
 - **2** « أُرَتِّبُ الأَحْدَاثَ الآتِيَةَ وَأَسْتَعِينُ بِهَا فِي تَحْرِيرِ سِيَاقِ تَحَوُّلٍ مُنَاسِبٍ » (déjà dans l'ordre) : إيهاب يركب وحده قارب أبيه / يحرّك المجداف / المركب يتقدّم بهدوء / ظهور مجموعة من أسماك القرش / الأسماك تهاجم المركب / إيهاب يضرب الأسماك بالمجداف / ظهور مركب كبير / نجدة إيهاب. Début (إيهاب aime la mer et rêve d'un voyage) et fin (retrouvailles, pardon) imprimés p.193.
 - **3** sujet : « فِي إِحْدَى الْعُطَلِ دَعَاكَ صَدِيقُكَ لِزِيَارَتِهِ فِي مَدِينَتِهِ أَوْ قَرْيَتِهِ. رَكِبْتَ الْحَافِلَةَ، وَحِينَ وَصَلَتْ لَمْ تَجِدْ صَدِيقَكَ فِي انْتِظَارِكَ… اُكْتُبْ نَصًّا سَرْدِيًّا تَقُصُّ فِيهِ كُلَّ مَا صَادَفَكَ فِي رِحْلَتِكَ ». ب- « أُخَطِّطُ لِكِتَابَةِ نَصِّي وَأَجْعَلُ نِهَايَتَهُ **سَعِيدَةً** ». ج- p.194 rédiger (tableau).
@@ -4536,7 +4537,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **(sans numéro)** p.196 sujet : « وَضَعْتَ فَخًّا لِصَيْدِ الْعَصَافِيرِ وَبَقِيتَ تَرْقُبُهُ… فَوَقَعَ أَحَدُهَا فِي الْفَخِّ… فَأَسْرَعْتَ إِلَيْهِ لِجَذْبِهِ وَلَكِنْ… اُكْتُبْ نَصًّا سَرْدِيًّا تَقُصُّ فِيهِ الحَادِثَةَ وَتُبَيِّنُ فِيهِ مَا آلَ إِلَيْهِ الأَمْرُ فِي النِّهَايَةِ ». ب- « أُحَدِّدُ الْمُعْطَى وَالْمَطْلُوبَ » ; ج- p.197 tableau à deux colonnes « أُخَطِّطُ / أُحَرِّرُ ».
 - **Coquilles** : p.196, 1re case étiquetée « النهاية » pour البداية.
 
-##### ك1-ت — مذكّرة التميّز (p.198–200)
+#### ك1-ت — مذكّرة التميّز (p.198–200)
 - **1** « أَسْتَعِينُ بِمَا يَلِي فِي إِنْتَاجِ نَصٍّ سَرْدِيٍّ » : 11 idées ordonnées : le narrateur invite un mendiant dans un restaurant de luxe, ne trouve plus son portefeuille ; **c'est le mendiant qui paie** (chute). Tableau en trois parties.
 - **2** « هذه ثَلاثُ أَفْكَارٍ أَسَاسِيَّةٍ تُلَخِّصُ كُلُّ وَاحِدَةٍ مِنْهَا قِسْمًا مِنْ أَقْسَامِ النَّصِّ السَّرْدِيِّ، أَسْتَعِينُ بِهَا فِي إِنْتَاجِ **نَصٍّ مُتَوَازِنِ الأَقْسَامِ** » : aider ma mère au repas de rupture du jeûne / trop de sel / la soirée passée à recuisiner.
 - **3** p.199 sujet : bruit la nuit, « فَتَشَجَّعْتَ وَحَاوَلْتَ مَعْرِفَةَ مَصْدَرِهِ… اُكْتُبْ نَصًّا سَرْدِيًّا تَقُصُّ فِيهِ الْحَادِثَةَ وَتَصِفُ فِيهِ مَظَاهِرَ الْخَوْفِ وَمَا فَعَلْتَهُ لِلتَّغَلُّبِ عَلَيْهَا » ; plan puis rédaction.
@@ -4545,7 +4546,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### الإنتاج — الوحدة الثانية · bandeau : « أنتج نصّا سرديّا »
 
-##### ك2-أ — المذكّرة الأساسيّة (p.201–203)
+#### ك2-أ — المذكّرة الأساسيّة (p.201–203)
 - **1** « أَسْتَعِينُ بِالأَفْكَارِ الآتِيَةِ وَأُغْنِيهَا بِأَفْكَارٍ أُخْرَى لإِنْتَاجِ نَصٍّ سَرْدِيٍّ » : الاستيقاظ من النوم / الاستعداد للذهاب إلى المدرسة / عدم العثور على الحذاء الرياضيّ رغم البحث الطويل.
 - **2** « هَذِهِ أَفْكَارٌ رَئِيسِيَّةٌ ثَلاَثٌ تُلَخِّصُ كُلُّ وَاحِدَةٍ سِيَاقًا » : الخروج إلى النهر للصيد بالقصبة / عمليّة الصيد / العودة بسلّة ملآنة سمكا.
 - **3** p.202 « هَذِهِ أَحْدَاثٌ رَئِيسِيَّةٌ لِنَصِّ «الْحَمَامَةُ وَالنَّمْلَةُ». أَخْتَارُ تَرْتِيبًا مُنَاسِبًا لِلأَحْدَاثِ، ثُمَّ أَكْتُبُ النَّصَّ » : 10 événements (chacune a soif, trouve la mare, descend boire ; la fourmi tombe ; la colombe la voit lutter, l'aide ; la fourmi remercie et promet).
@@ -4553,7 +4554,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **5** p.203 « أُرَتِّبُ الأَفْكَارَ الآتِيَةَ وَأُغْنِيهَا بِأَفْكَارٍ أُخْرَى لإِنْتَاجِ نَصٍّ سَرْدِيٍّ » : اللعب بالرمال (الحفر، التشييد، الجري…) / العثور على قطعة ثمينة من الذهب / الذهاب إلى الشاطئ. `(déduit)` : الذهاب → اللعب → العثور.
 - **6** même consigne : اكتشاف أنّها نفس الرسالة التي بعثت بها إلى صديقك / قدوم ساعي البريد / انتظار قدوم الردّ على رسالة / تسلّم الرسالة. `(déduit)` : انتظار → قدوم الساعي → تسلّم → اكتشاف.
 
-##### ك2-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.204–207)
+#### ك2-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.204–207)
 - **1** « أُكْمِلُ بِأَدَوَاتِ الرَّبْطِ الْمُنَاسِبَةِ » (أحمد الصاوي ; vacances à la campagne) : …إِلَى الرِّيفِ… أَنْعَمُ بِجَمَالِ الطَّبِيعَةِ فِي ذَلِكَ السُّكُونِ الْحَالِمِ… السَّعَادَةِ فِي عِيشَةِ البَسَاطَةِ ; كُنْتُ أَنَامُ مِلْءَ جَفْنِي فِي الْهَوَاءِ الطَّلْقِ… أَسْتَيْقِظُ عِنْدَ الْفَجْرِ… ; كُنْتَ تَرَانِي **إِمَّا** عَامِلاً فِي الحَقْلِ… سَائِرًا مَعَ الْمَوَاشِي. `(déduit)` : فـ/حيث ; و ; ثمّ ; فـ/و ; وإمّا (ou أو).
 - **2** « أُرَتِّبُ الْجُمَلَ الآتِيَةَ وَأَرْبُطُ بَيْنَهَا بِالأَدَوَاتِ الْمُنَاسِبَةِ لأَحْصُلَ عَلَى نَصٍّ أَكْتُبُهُ » (إبراهيم عبد القادر المازني ; 13 phrases : l'enfant s'endort et se rêve garçon de bois dansant avec d'autres sur une scène). `(déduit)` : رجعت إلى غرفتي → لم أجد شيئا يؤكل → استلقيت → أغفيت → رأيت في ما يرى النائم أنّي صبيّ من خشب → ثيابا من ورق → طربوش → بصرت بملعب → تسلّلت… صبيان من خشب يرقصون → قفزت → إذا أنا معهم → ما أن رأوني حتّى كفّوا → أقبلوا عليّ.
 - **3** p.205 « أُرَتِّبُ الأَحْدَاثَ الآتِيَةَ وَأَزِيدُ أَدَوَاتِ الرَّبْطِ الْمُنَاسِبَةَ ثُمَّ أَكْتُبُ النَّصَّ بَعْدَ أَنْ **أَحْذِفَ التِّكْرَارَ** » : 9 phrases (العمّ محفوظ sort vers les montagnes de زغوان ; soleil ardent, vapeur ; insectes ; صَاحَتْ الصَّرَاصِيرَ / صَدَعَتْ الصَّرَاصِيرُ الآذَانَ). `(déduit)` : remplacer الأرض، الحشرات، الصراصير répétés par ضمير : « صاحت الصراصير فصدعت الآذان ».
@@ -4561,7 +4562,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **5** p.207 « …فِي إِنْتَاجِ نَصٍّ سَرْدِيٍّ **لاَ يَقِلُّ عَنْ عَشَرَةِ أَسْطُرٍ** » : préparatifs de عيد الفطر, le مقروض, le plateau au four, oubli du boulanger et plateaux brûlés.
 - **Coquilles** : « أَنْتُجُ » (4-ب) ; « صَاحَتْ الصَّرَاصِيرَ ».
 
-##### ك2-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.208–213, et 9-10 p.214)
+#### ك2-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.208–213, et 9-10 p.214)
 - **1** « أَخْتَارُ مِمَّا يَلِي الأَمْكِنَةَ وَالأَزْمِنَةَ الْمُنَاسِبَةَ لأَحْدَاثِ النَّصِّ » (بوراوي عجينة ; autobus bondé). Banque : الجَوُّ بَارِدٌ، الْفَصْلُ صَيْفٌ، السَّيَّارَاتُ الْمَجْنُونَةُ، الْفَصْلُ شِتَاءٌ، عَرَبَةُ القِطَارِ، الْحَافِلَةُ، الأَسْفَلْتُ الأَسْوَدُ، سَيَّارَةُ الأُجْرَةِ، سَاعَةٌ، الجَوُّ حَارٌّ. `(déduit)` : الفصل صيف والجوّ حارّ ; أقبلت الحافلة ; بعد ساعة من الانتظار ; بين السيّارات المجنونة ; اقترب جزؤها الخلفيّ من الأسفلت الأسود. (Indices : « الوجوه المتصبّبة عرقا ».)
 - **2** « أَكْتُبُ فِي الفَرَاغِ الشَّخْصِيَّةَ الْمُنَاسِبَةَ… (فَتَاةٌ / عَجُوزٌ) » (même auteur) : فَرَأَيْتُ… يَتَطَايَرُ البُصَاقُ مِنْ فَمِهِ الْمُتَهَدِّمِ ; وَجْهَ… يَلُوحُ مِنْ عَيْنَيْهَا ذَكَاءٌ ; وَهْيَ تَعْتَذِرُ… بَيْنَمَا يُوَاصِلُ… صِيَاحَهُ. `(déduit)` : عجوزًا ; فتاةٍ ; للعجوز ; العجوزُ (ici masculin, par les pronoms).
 - **3** p.209 texte « شَجَاعَةُ أُمٍّ », actions par personnage : العصفور الصغير (السقوط من العشّ، يرفرف، لم يقدر على الطيران) ; الكلب (يعدو، يتشمّم، يتوقّف فجأة، تفاجؤه، تراجعه، محاولة أكل العصفور) ; العصفورة الأمّ (تهاجم الكلب…).
@@ -4571,7 +4572,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **9** p.214 match de quartier et blessure d'un enfant ; **10** livre de bibliothèque sur « الدَّوْرَةِ الدَّمَوِيَّةِ » dont des pages manquent. ⚠️ **p.214 porte le bandeau « مذكّرة التميّز »** mais poursuit la numérotation (9, 10) de ع2 ; la vraie série de ت repart à 1 p.215.
 - **Coquilles** : « لاَ يَقِلُّ عَلَى » (7) ; « لاَ يَقُلُّ » (8).
 
-##### ك2-ت — مذكّرة التميّز (p.215–218 ; bandeau dès p.214)
+#### ك2-ت — مذكّرة التميّز (p.215–218 ; bandeau dès p.214)
 - **1** أ- texte : un écrivain laisse inachevée l'histoire du lapin et du loup ; sa fille la finit par la mort du lapin ; lui la récrit et le lapin ruse et s'échappe. ب- « أَكْتُبُ قِصَّةَ الأَرْنَبِ وَالذِّئْبِ كَمَا تَصَوَّرَتْهَا البِنْتُ » ; ج- « …كَمَا تَصَوَّرَهَا الأَبُ » — **deux fins pour une situation**.
 - **2** p.216 sujet : appareil électrique acheté, en panne, rapporté la semaine suivante. أ- « تُورِدُ فِيهِ الأَحْدَاثَ **مُرَتَّبَةً كَمَا جَرَتْ فِي الْوَاقِعِ** وَتُبَيِّنُ فِيهِ مَا آلَ إِلَيْهِ الأَمْرُ » ; ب- « تَقُصُّ فِيهِ الْوَاقِعَةَ **مُبْتَدِئًا مِنَ اللَّحْظَةِ الَّتِي عُدْتَ فِيهَا إِلَى الْبَائِعِ** » — **سرد خطّيّ / غير خطّيّ**, écho écrit de l'objectif de lecture de l'unité 2.
 - **3** p.217 pigeons mis en vente au marché, qui s'envolent. **4** aider quelqu'un à traverser (كَفِيفٌ، عَجُوزٌ، مُقْعَدٌ عَلَى كُرْسِيٍّ مُتَحَرِّكٍ). **5** p.218 « فَكَّرْتَ فِي جَمْعِ مَبْلَغٍ مِنَ الْمَالِ لِتَحْقِيقِ رَغْبَةٍ مِنْ رَغَبَاتِكَ… تَذْكُرُ فِيهِ رَغْبَتَكَ وَالطَّرِيقَةَ… وَمَا آلَ إِلَيْهِ الأَمْرُ ».
@@ -4579,7 +4580,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### الإنتاج — الوحدة الثالثة · bandeau : « أنتج نصّا سرديّا أغنيه بمقاطع وصفيّة »
 
-##### ك3-أ — المذكّرة الأساسيّة (p.219–223)
+#### ك3-أ — المذكّرة الأساسيّة (p.219–223)
 - **1** أ- texte (عن علي الدوعاجي) : la tante خديجة, corpulente, monte l'escalier en soufflant et en plaisantant avec sa nièce مريم. ب- « أَخْتَارُ مِمَّا يَلِي الْوَصْفَ الَّتِي بُنِيَ عَلَيْهِ النَّصُّ: سِمْنُ الْمَرْأَةِ، سِنُّهَا، أَخْلاَقُهَا، مَلاَبِسُهَا » `(déduit)` : سمن المرأة. ج- réécrire avec « الجَدَّةِ العَجُوزِ وَهْيَ تَزُورُ حَفِيدَتَهَا مَرْيَمَ » ; د- avec « الأَبِ الْمُدَخِّنِ الذِي جَاءَ لِزِيَارَةِ ابْنَتِهِ ».
 - **2** « أُكْمِلُ وَصْفَ الشَّخْصِيَّةَ مُسْتَعِينًا بِالأَوْصَافِ الْوَارِدَةِ فِي الإِطَارِ » (مجدي صابر، القرصان والبهلوان، ص 9). Banque : قَاسِيَة، عَنِيفَة، غَلِيظ، أَفْطَس، قَصِير، وَاسِع، ضَخْم، كَبِير، القَوِيَّيْن، كَثِيفَان، مُمْتَدَّانِ. `(déduit)` : ملامح الرجل قاسية عنيفة ; حاجباه كثيفان ممتدّان ; أنفه غليظ أفطس ; فمه واسع ; قصير القامة كبير الحجم ضخم الجثّة ; ذراعيه القويّين.
 - **3** p.220 « أُوَزِّعُ الصِّفَاتِ الْوَارِدَةَ فِي الإِطَارِ عَلَى أَفْرَادِ الأُسْرَةِ وَأُكْمِلُ الْمَقْطَعَ الْوَصْفِيَّ ». `(déduit)` : محبوبة (la mère) : امرأة في منتصف العمر ; تهيّئ العجين ; جالسة أمام الفرن ; تدير بيدها السريعة قطع العجين ; تقذفها إلى النار قذفا خفيفا ; تستردّها حامية ناضجة. شعبان (بنّاء) : متواضعا ; يقيم من الحجارة والطين بيوتا صغيرة ; يشعر بسعادة غامرة. خديجة : تبذل كلّ نشاطها في الدرس ; تعود في المساء… راضية باسمة.
@@ -4590,7 +4591,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **8** « أُغْنِي النَّصَّ السَّرْدِيَّ بِمَقْطَعٍ وَصْفِيٍّ أُفَصِّلُ فِيهِ مُخْتَلِفَ الأَعْمَالِ… » (المنفلوطي ; un fermier zélé) : فَأَنْشَأَ… وَزَرَعَ… وَغَرَسَ… وَزَانَهَا… وَأَجْرَى… وَأَحْيَى… وَلَمْ يَتْرُكْ… ; aide p.223 (tableau par parties du domaine) : الحبّ والقطن والقصب / خضرا مختلفة / برتقالا وليمونا وتفّاحا ونخيلا / ألوان من الأزهار ; إحياء الموات ; عدم ترك بقعة جدبة ولا أرض صلبة / المياه حول الأغراس كلّها.
 - **Coquilles** : « الْوَصْفَ الَّتِي » (1-ب) ; « وَصْفَ الشَّخْصِيَّةَ » (2).
 
-##### ك3-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.224–228)
+#### ك3-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.224–228)
 - **1** « أُكْمِلُ كُلَّ فَقْرَةٍ بِمَا يُنَاسِبُ مِنَ الأَوْصَافِ الآتِيَةِ وَأُغْنِيهَا بِمَوْصُوفَاتٍ أُخْرَى ». Banque : شَدِيدَةُ البُرُودَةِ، مُنْتَشِرٌ فِي كُلِّ مَكَانٍ، جَرْدَاءُ، مُمْتَدٌّ، مُقْفِرَةٌ، مُوحِشَةٌ، ثَائِرٌ، مُوَلْوِلَةٌ، قَائِظٌ، تُرْسِلُ لَهِيبًا. Quatre saisons. `(déduit)` : شتاء : الجوّ ثائر، الثلج منتشر، الرياح مولولة، الشوارع مقفرة موحشة ; صيف : النهار قائظ، الشمس ترسل لهيبا ; ربيع et خريف : libre (banque sans mots de printemps).
 - **2** أ- phrase modèle (عن محمد العروسي المطوي) : الْحِصَانُ أَكْثَرُ جَمَالاً مِنَ الْحِمَارِ وَأَحْسَنُ مَنْظَرًا وَأَصْلَحُ لِلْعَدْوِ…. ب- « أَسْتَعْمِلُ **صِيغَةَ التَّفْضِيلِ** فِي وَصْفِ حَيَوَانٍ أُحِبُّهُ » : أكثر، أطول، أسرع، أكبر، أشدّ، أحسن، أفضل….
 - **3** « أُوَزِّعُ الأَوْصَافَ الآتِيَةَ عَلَى الشَّخْصِيَّتَيْنِ » (الدوعاجي، سهرت منه الليالي ; قاسم et un vieillard dans le bus). `(déduit)` : قاسم : طويل القامة، جذّاب الملامح, بدلة زرقاء قديمة ممزّقة الأطراف ; الشيخ : بدينا, ملتفّا في برنس أبيض نقيّ, بذقنه الأبيض, عينيه اللامعتين. (Attribution de طويل/بدين/جذّاب à confirmer par le sens.)
@@ -4602,7 +4603,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **9** p.228 image d'un cétacé échoué dans un port, badauds au loin. Cartes : تبحث عن منفذ ; كأنّها أسد في قفص حديديّ ; وهم يركضون من طرف إلى طرف ; تضرب وجه الماء ; بعزم الجبّار ترفع ذيلها. `(déduit)` : الناس وهم يركضون… ; السمكة كأنّها أسد في قفص حديديّ، تبحث عن منفذ، فترفع ذيلها بعزم الجبّار وتضرب وجه الماء.
 - **Coquilles** : racine du schéma 6 étiquetée « اللِّبَاسُ » pour الكبش ; « الأَلِيةُ ».
 
-##### ك3-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.229–235)
+#### ك3-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.229–235)
 - **1** أ- texte (أحمد تيمور، بتصرّف) : عسّاف entre dans l'étable. ب- « مَا رَآهُ » `(déduit)` : حيوانات متراصّة أمام معالفها، رؤوسها منحنية. ج- « مَا سَمِعَهُ » `(déduit)` : جرشا وقضما وأنفاسا.
 - **2** promenade en forêt au printemps : phrases sur « بَعْضَ مَا أُدْرِكُهُ » أ- « بِالبَصَرِ » ; ب- « بِالسَّمْعِ » ; ج- p.230 « بِالشَّمِّ ». → **description par les sens**.
 - **3** « أُعِيدُ كِتَابَةَ النَّصِّ الآتِي مُغْنًى بِمَا يُنَاسِبُ مِنَ الأَوْصَافِ » : مسعود le berger ; ajouts : كلّ صباح / عندما تغيب الشمس / يضنيه الجوع / المرعى الخصيب / الهواء العليل / المنظر الحسن / عظيمة / وارفة الأغصان / كثيرة الظلال / يعزف ألحانا عذبة.
@@ -4616,7 +4617,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **11** « أُنْتِجُ نَصًّا أُعَدِّدُ فِيهِ مَظَاهِرَ جَمَالِ بِلاَدِي » ; aides : الشواطئ (الامتداد، الجمال، الاتّساع) ; المياه (الصفاء، العذوبة، الانسياب) ; السماء (الصفاء، الزرقة) ; الجبال (الخضرة، كساء من الأشجار) ; الهواء (النقاء) ; الآثار (الكثرة، التنوّع) ; السكّان (الإقبال على العمل، البشاشة، الكرم).
 - **Coquille d'impression** : p.235, bandeau **surimprimé** (deux en-têtes superposés, « القراءة / الوحدة الأولى / الأساسيّة » sous « الإنتاج / الثالثة / العلاجيّة 2 ») — le contenu est bien de ك3-ع2.
 
-##### ك3-ت — مذكّرة التميّز (p.236–239)
+#### ك3-ت — مذكّرة التميّز (p.236–239)
 - **1** décrire l'automne « فِي نُزْهَةٍ قُمْتُ بِهَا إِلَى أَحَدِ الْحُقُولِ أَوْ إِلَى الشَّاطِئِ » ; phrases d'appui : ولّى الصيف وأقبل الخريف / هاجرت الطيور / أقفرت الشواطئ وولّت أيّامها / زمجرت الرياح غضبى / تساقطت أوراق الأشجار الذابلة ولعبت بها الرياح… / تلبّدت السماء بالغيوم الداكنة / فرّ المصطافون وخلت المصائف….
 - **2** récit d'un voyage en mer « أُغْنِيهِ **بِأَكْثَرَ مِنْ مَقْطَعٍ وَصْفِيٍّ** ». Trois temps : بداية الرحلة (السماء صافية، الجوّ معتدل، البحر هادئ، النسيم طلق خفيف، السفينة تنزلق…، الركّاب مستمتعون) ; بعد أيّام (تعكّر الجوّ، اضطراب البحر، زوابع هوجاء، أمواج متلاطمة، خوف الركّاب) ; في النهاية (انجلاء الغمّة، عودة الهدوء، الوصول إلى شاطئ السلامة).
 - **3** p.237 image : trois personnes désherbent et plantent devant l'école ; lister les activités avec « هَذَا… / ذَاكَ… / أَمَّا… فَـ… ».
@@ -4627,7 +4628,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### الإنتاج — الوحدة الرابعة · bandeau : « أنتج نصّا سرديّا أغنيه بمقاطع حواريّة »
 
-##### ك4-أ — المذكّرة الأساسيّة (p.240–245)
+#### ك4-أ — المذكّرة الأساسيّة (p.240–245)
 - **1** أ- image : un homme, une fillette au cartable, un enfant à vélo ; « أَتَصَوَّرُ مَوْضُوعَ الْمُحَاوَرَةِ ». ب- « أُرَتِّبُ الأَقْوَالَ الآتِيَةَ » (7 répliques à numéroter) : أحسنت يا مريم. إنّي فخور بك. / لكنّي أريد أن أركب الدرّاجة مثل مريم. / في انتظار ذلك اركبي درّاجتي، فنحن أختان. / أنا أيضا أريد درّاجة. لكنّ حصّالتي بخيلة لم تعطني شيئا. / وافرحتاه، لقد جمعت نقودا كثيرة. سأشتري درّاجة. / لا تنسي يا زينب أنّ الحصّالة الأمينة تعطينا ما نخبّئه فيها بأيدينا. / افعلي مثل مريم. وعندما تمتلئ حصّالتك يمكنك أن تشتري أجمل درّاجة. `(déduit)` : وافرحتاه → أحسنت → أنا أيضا → لا تنسي → افعلي → لكنّي أريد → في انتظار ذلك. ج- « أَصُوغُ قَبْلَ كُلِّ قَوْلٍ **الْجُمْلَةَ الْمُمَهِّدَةَ** لَهُ بِاسْتِعْمَالِ **فِعْلِ قَوْلٍ** مُنَاسِبٍ وَأُعِيدُ كِتَابَةَ الْمَقْطَعِ الحِوَارِيِّ ».
 - **2** p.241 récit « الدِّيكُ وَالثَّعْلَبُ » autour de 4 répliques données (le renard annonce la paix entre animaux ; le coq annonce l'arrivée du chien).
 - **3** compléter les répliques (عبد الله الكبير، القدّاحة العجيبة) : عادل croise une vieille femme ; phrases introductrices données : وَحَيَّاهَا قَائِلاً: / فَرَدَّتْ العَجُوزُ بِصَوْتٍ وَاهِنٍ: / فَقَالَ عَادِلٌ: / فَابْتَسَمَتْ… وَقَالَتْ:.
@@ -4638,7 +4639,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **8** p.245 récit : le père confie son fils au menuisier ; compléter « قَائِلاً: » et « سَأَلَنِي النَّجَّارُ: » ; fin donnée avec les outils : الْمِبْرَد، الْمِنْشَار، الْمِسْحَج، القَدُوم، الْمِنْزَعَة.
 - **Coquilles** : « أَتَمَّلُ » pour أتأمّل (1) ; « نَفَذَ صَبْرُ » pour نفد (5) ; « العقد الفريق ».
 
-##### ك4-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.246–252)
+#### ك4-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.246–252)
 - **1** « أَقْرَأُ أَقْوَالَهُمَا الْوَارِدَةَ فِي الإِطَارِ وَأَكْتُبُهَا فِي مَوَاضِعِهَا الْمُنَاسِبَةِ مِنَ النَّصِّ » (محمّد حفظي ; une tisseuse demande mille dinars de son tapis). Banque : حقّا إنّها بديعة… بكم تقدّرين ثمنها؟ / ماذا تقولين؟ ألف دينار؟ / هل أنت مدركة ما تقولينه؟ / ألف دينار؟ ومن يقدر أن يدفع ألف دينار في زربيّة؟. Trois blancs du mari. `(déduit)` : après « أَلَيْسَتْ بَدِيعَةً؟ » → حقّا إنّها بديعة ; après « نَعَمْ » → ماذا تقولين؟… هل أنت مدركة ; après « مَا قُلْتُهُ لَكَ » → ومن يقدر أن يدفع….
 - **2** p.247 « أُرَتِّبُ الأَقْوَالَ الآتِيَةَ لأَعْرِفَ مَا دَارَ بَيْنَ الجَدَّةِ وَحَفِيدِهَا » (la tirelire). `(déduit)` : جئتك بهديّة ليس بعدها هديّة → وما هي يا جدّتي؟ → إنّها حصّالة، ستعلّمك الادّخار… → وما نفعها يا جدّتي؟ → تضع فيها كلّ يوم جزءا من مصروفك… → أرجو أن أجد فيها ما يلبّي طلباتي → عليك أن تضع فيها أكبر قدر… → (سأفعل يا جدّة).
 - **3** p.248 poursuivre : dialogue sur l'usage de la somme épargnée.
@@ -4650,7 +4651,7 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **8** p.252 « اسْتَعِنْ بِالإِجَابَاتِ… لِكِتَابَةِ **الأَسْئِلَةِ** الَّتِي تَوَجَّهَ بِهَا إِلَيْهِ الْمُعَلِّمُ » : صابر، صابر منصور / من القيروان / انتقل أبي للعمل بنابل / إنّه طبيب جرّاح / أعجبتني كثيرا رغم أنّي لم أطف بكلّ شوارعها. `(déduit)` : ما اسمك؟ من أين أنت؟ لماذا انتقلت إلى هنا؟ ما مهنة أبيك؟ هل أعجبتك المدينة (نابل)؟
 - **Coquilles** : « أَقْوَالُ أُمُّ سَلِيمٍ », « عَمِّ ».
 
-##### ك4-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.253–259)
+#### ك4-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.253–259)
 - **1** « أُغْنِي النَّصَّ الآتِي بِأَقْوَالِ الشَّخْصِيَّاتِ الْمَوْضُوعَةِ فِي أُطُرٍ » : un petit-fils pleure parce qu'il veut aller à l'école. `(déduit)` ordre : مالك؟ هل وقعت؟ هل ضربوك؟ → (فهزّ رأسه قائلا) لا [absent des cartes ; 6 cartes, 7 blancs] → ما يبكيك إذًا؟ → أ… ما… ني… → ماذا يريد خالد؟ ما بها أماني؟ → إنّه يريد الذهاب إلى المدرسة مع أماني → أو تبكي من أجل المدرسة؟ لم تبلغ سنّ الدراسة بعد.
 - **2** p.254 « أُعِيدُ كِتَابَةَ النَّصِّ جَاعِلاً أَقْوَالَ الشَّخْصِيَّتَيْنِ **مُبَاشِرَةً** » (leçon de natation) ; quatre conversions : دَعَانِي… لأَسْتَحِمَّ فِي البَحْرِ → `(déduit)` «تعال نستحمّ في البحر» ; أَعْلَمْتُهُ أَنِّي أَجْهَلُ السِّبَاحَةَ… وَطَلَبْتُ إِلَيْهِ أَنْ يَدَعَنِي وَيَذْهَبَ وَحْدَهُ → «إنّي أجهل السباحة… دعني واذهب وحدك» ; وَعَدَنِي أَنْ يُعَلِّمَنِي… فِي لَمْحِ الْبَصَرِ → «سأعلّمك السباحة في لمح البصر» ; طَلَبَ إِلَيَّ أَنْ أَسْتَلْقِيَ عَلَى ظَهْرِي… وَأَنْ أَمُدَّ ذِرَاعَيَّ… وَأَلاَّ أَخَافَ الْغَرَقَ → «استلق على ظهرك كما تفعل عند النوم ومدّ ذراعيك… ولا تخف الغرق».
 - **3** p.255 « أُكْمِلُ الحِوَارَ بِأَفْعَالِ الْقَوْلِ الْمُنَاسِبَةِ » (مجلّة «العربي» العدد 457، ص 146 ; mécanicien et automobiliste en panne) : 7 blancs. `(déduit)` : أجاب الرجل / سأله الميكانيكيّ / ردّ / استفسر / أجاب مستعجلا / قال….
@@ -4659,14 +4660,14 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **6** p.258 « أَسْتَعِينُ بِمَا وَرَدَ فِي الْعَمُودِ الأَيْمَنِ… لِكِتَابَةِ حِوَارٍ طَرَفَاهُ الأَبُ وَابْنُهُ الصَّغِيرُ » — **canevas d'actes de parole** : يَطْلُبُ (un canari) / يَسْتَفْسِرُ / يَذْكُرُ الأَسْبَابَ / يَقْتَرِحُ (un jouet) / يَرْفُضُ… مُعَلِّلاً / يُؤَكِّدُ (les cages sont une atteinte à la liberté) / يُصِرُّ / يُذَكِّرُ… وَهُوَ يَبْتَسِمُ.
 - **7** p.259 récit : خديجة veut un jouet trop cher ; dialogue mère/fille « مُسْتَفِيدًا مِنْ الْحِوَارِ الَّذِي صُغْتَهُ فِي التَّمْرِينِ 6 ».
 
-##### ك4-ت — مذكّرة التميّز (p.260–263)
+#### ك4-ت — مذكّرة التميّز (p.260–263)
 - **1** l'incendie : « اكْتُبْ نَصًّا سَرْدِيًّا تَرْوِي فِيهِ الْحَادِثَةَ وَادْرِجْ فِيهِ **مَقْطَعًا وَصْفِيًّا وَمَقْطَعًا حِوَارِيًّا** » ; tableau **الأعمال** (تجمّع الناس، قدوم أعوان الحماية المدنيّة، مدّ خراطيم الماء، وضع السلالم، إخراج السكّان) / **الموصوفات** (النار، حالة المبنى، حالة الناس) / **الأقوال** (احذروا النار… ; ساعدوني… ; ابتعدوا… ; علينا أن ننقل المصابين إلى المستشفى…).
 - **2** p.261 insérer un dialogue (≥ 2 personnes) dans la vente des oranges entre fermiers et العمّ صالح. **3** objet précieux cassé pendant le ménage. **4** p.262 convaincre un enfant de ne pas escalader une clôture. **5** panne d'électricité un soir d'hiver. **6** p.263 marchandage du bélier entre père et vendeur.
 - **Bornes de l'unité 4** : القول المباشر/غير المباشر, أفعال القول, الجملة الممهّدة ; ponctuation (نقطتان، مطّة، «») pratiquée mais **jamais énoncée comme règle**.
 
 ### الإنتاج — الوحدة الخامسة · bandeau : « أنتج نصّا سرديّا أغنيه بمقاطع تفسيريّة »
 
-##### ك5-أ — المذكّرة الأساسيّة (p.264–267)
+#### ك5-أ — المذكّرة الأساسيّة (p.264–267)
 - **1** « أُرَتِّبُ الْجُمَلَ الآتِيَةَ وَأَرْبُطُ بَيْنَهَا بِالأَدَوَاتِ الْمُنَاسِبَةِ لأُنْتِجَ **مَقْطَعًا تَفْسِيرِيًّا يُعَرِّفُ بِمُكَوِّنَاتِ** قَلْبِ الإِنْسَانِ » (image d'un cœur). `(déduit)` ordre : يتكوّن قلب الإنسان من جزأين متجاورين يفصلهما حاجز عضليّ سميك → يقع أحد الجزأين على اليمين → (و)يقع الجزء الآخر على اليسار → يتركّب كلّ واحد منهما من تجويفين → التجويف الأوّل علويّ وصغير ذو جدار رقيق، ويسمّى الأذين → التجويف الثاني سفليّ وكبير ذو جدار سميك، ويدعى البطين → توجد بين الأذين والبطين… فتحة بها صمّام يمنع الدم من العودة إلى الوراء.
 - **2** « أَسْتَعِينُ بِالْمُعْطَيَاتِ الآتِيَةِ فِي كِتَابَةِ مَقْطَعٍ تَفْسِيرِيٍّ عُنْوَانُهُ «مَرَضُ الْكُولِيرَا» » ; plan imprimé **أَسْبَابُ الْمَرَضِ / أَعْرَاضُهُ / مَخَاطِرُهُ** : جرثومة في الجهاز الهضميّ، عدوى بالأغذية أو المياه الملوّثة / آلام شديدة في الظهر والأطراف، التقيّؤ، الإسهال المتكرّر / انتشار أوبئة تقضي على حياة الآلاف بسرعة.
   Suite p.265, quatrième rubrique **الْوِقَايَةُ مِنْهُ** : غسل الخضر والفواكه جيّدا قبل أكلها طازجة ; تغلية الحليب وتعقيم المياه ; طهي اللحوم طهيا جيّدا ; العناية بالنظافة وحفظ الأغذية.
@@ -4674,20 +4675,20 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 - **4** p.266 passage explicatif : les animaux marins et leur coexistence (d'après une émission).
 - **5** p.266–267 passage explicatif « مُلَخَّص بَحْثِكَ » sur le voyage dans l'espace ; frise 1903, 1925, 1926, 1945, 1949 (244 ميلا), 1956 (chiens), 1957 (سبوتنيك), 1961 (يوري قاقارين، فوستوك 1), 1963 (فالنتينا تريشكوفا، فوستوك 6، 48 دورة), 1969 (أرمسترنق، ألدرين، كولينز). Source : محمد علي اللقاني، 1971، عشر سنوات في الفضاء، دار المعارف بمصر. ⚠️ faits à ne pas reprendre sans vérifier (la source dit que les trois « تهبط على سطح القمر » : كولينز est resté en orbite).
 
-##### ك5-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.268–272)
+#### ك5-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.268–272)
 - **1** « أَقْرَأُ مَا وَرَدَ فِي كُلِّ بِطَاقَةٍ، ثُمَّ أَكْتُبُ سُؤَالَيْنِ يَتَعَلَّقَانِ بِهِ: أَحَدُهُمَا يَبْدَأُ بِـ (**كَيْفَ**…)، وَالثَّانِي يَبْدَأُ بِـ (**لِمَاذَا**…) ». Quatre cartes : eau potable (الترسيب والترشيح والتعليم [sic, probablement التعقيم]) ; araignée et insecte collé (لأنّ بالخيوط مادّة لزجة) ; tortues sans dents, bec corné ; prisme et arc-en-ciel (rouge le moins dévié, violet le plus). `(déduit, ex.)` : كيف نحصل على ماء صالح للشراب؟ لماذا نقوم بالترسيب…؟ / كيف يصطاد العنكبوت الحشرات؟ لماذا تلتصق الحشرة بالنسيج؟ / كيف تقطع السلاحف الطعام؟ / لماذا يتحوّل ضوء الشمس إلى ألوانه السبعة؟
 - **2** p.269 « فِي مَا يَلِي **مَقْطَعَانِ تَفْسِيرِيَّانِ مُتَدَاخِلاَنِ** » : trier dans un tableau **الشُّكْلاَطَة / الْمَاءُ فِي جِسْمِ الإِنْسَانِ** et relier. `(déduit)` الماء : كلّ كائن حيّ لا يمكنه العيش دون ماء ; الماء ضروريّ للحياة ; ثلاثة وخمسون بالمائة من جسم الإنسان ماء [sic, chiffre de la source] ; تختلف هذه النسبة من فئة عمريّة إلى أخرى ; هي عند الرضيع أكبر منها عند الشيخ ; هي تختلف أيضا من عضو إلى آخر ; يباشر تنظيم الماء مركز عصبيّ في المخّ ; كلّما تقلّصت نسبة الماء شعر الإنسان بالعطش. الشكلاطة : من منّا لا يحبّ… ; هي حلوة مغذّية ; كيف نحصل عليها؟ ; جني… تفتح الثمار وتخرج الحبوب وتكدّس لتخميرها ; تجفّف تحت أشعّة الشمس ; بعد التحميص تزال القشور وتطحن ; كان الكاكاو يستهلك شرابا إلى أن اهتدى «فان هاوتن»….
 - **3** p.270 « أُعِيدُ تَنْظِيمَ الْجُمَلِ… مَقْطَع تَفْسِيرِيّ عُنْوَانُهُ «كَيْفَ تَعْمَلُ القِدْرُ الضَّاغِطَةُ؟» » (7 phrases). `(déduit)` : مزوّدة بغطاء محكم السدّ → بالغطاء صمّام أمان… → يوضع الطعام… وتضاف إليه كمّيّة من الماء → عند التسخين يغلي الماء فيكوّن بخارا… → عندما يغلي… لا يستطيع البخار الإفلات فيخلق قوّة ضاغطة → درجة حرارة البخار المضغوط أكبر… → ينضج الطعام بسرعة أكبر… لأنّه….
 - **4** p.271 récit + passage explicatif : le jasmin ne se multiplie pas par graines ; tableau **التَّطْعِيمُ / الافْتِسَالُ / التَّرْقِيدُ** (greffe : parenté nécessaire, ex. القوارص ; bouture : porter un bourgeon, ex. التين الشوكيّ، البطاطا ; marcotte : الياسمين).
 - **5** p.272 récit : le frère et le chaton ; passage explicatif sur les maladies transmises par l'animal (lien الإيقاظ العلميّ).
 
-##### ك5-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.273–276)
+#### ك5-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.273–276)
 - **1** أ- modèle : passage explicatif **à la 1ʳᵉ personne** où le baobab se présente (milieu, dimensions, tronc-réservoir, croissance lente, longévité, fleurs et fruits ; lien لأنّي، ولذلك، فعندما…). ب- « **أَنْسِجُ عَلَى مِنْوَالِ** الْمَقْطَعِ السَّابِقِ وَأَكْتُبُ مَقْطَعًا يُعَرِّفُ بِالسُّلَحْفَاةِ » ; carte : الاسم / الفصيلة (الزواحف البطيئة ذات الأصداف) / الموطن / التكاثر (بيض أبيض مستدير كالكرة يدفن في الأرض) / التغذية (vide, à chercher).
 - **2** p.274 concours de revue, choisir : `(déduit)` الريش ; النعام ; الحمامة ; عشّا ; الدجاج ; البيض. ب- passage explicatif sur les oiseaux « مُسْتَعْمِلاً أَدَوَاتِ الرَّبْطِ الْمُنَاسِبَةَ ».
 - **3** p.275 récit : la pièce archéologique dans le car ; المخطّط : انطلاق الرحلة (الزمان، المكان المقصود، وسيلة التنقّل، المشاركون) / الوصول، التجوّل، اكتشاف معلومات، التفطّن إلى القطعة، مواقف المشاركين / معلومات المعلّم (وثائق صامتة، مكتوبة، الحفاظ على الذاكرة الوطنيّة) / كيف تمّ التصرّف في القطعة؟
 - **4** p.276 présenter une personnalité tunisienne de l'indépendance. **5** récit : l'ami intoxiqué ; expliquer la contamination des aliments et ses dangers.
 
-##### ك5-ت — مذكّرة التميّز (p.277–279)
+#### ك5-ت — مذكّرة التميّز (p.277–279)
 - **1** passage explicatif « القِيمَةُ الْغِذَائِيَّةُ لِلسَّمَكِ » (faits donnés en désordre : كلسيوم، فوسفور، فليور ; petit poisson plus riche ; peu gras ; digeste ; inchangé en conserve).
 - **2** récit de l'incendie ; « مَقْطَعًا **يُفَسِّرُ** فيهِ صَالِحٌ لأَخِيهِ سَبَبَ غَلْقِهِ الْغُرْفَةَ وَكَيْفِيَّةَ مُقَاوَمَةِ الْحَرِيقِ » (priver le feu d'air, extincteur CO₂, sable, couverture mouillée).
 - **3** p.278 pyramide alimentaire (image) : récit + groupes d'aliments, équilibre. **4** p.278–279 « تأْسِيسُ قَرْطَاجَ » (Phéniciens, comptoirs, golfe de Tunis, 814 ق.م.).
@@ -4696,31 +4697,31 @@ p.3), **ت** التميّز. « Libre » = production ou avis, sans clé unique.
 
 ### الإنتاج — الوحدة السادسة · bandeau : « أنتج نصّا سرديّا أغنيه بمقاطع متنوّعة »
 
-##### ك6-أ — المذكّرة الأساسيّة (p.280–283)
+#### ك6-أ — المذكّرة الأساسيّة (p.280–283)
 - **1** أ- huit consignes sur l'eau. ب- trier : **تَعْلِيمَاتٌ مَنْفِيَّة / تَعْلِيمَاتٌ مُثْبَتَةٌ**. `(déduit)` منفيّة : لا أشرب الماء من مصدر ملوّث ; لا أخزن الماء إلاّ في إناء نظيف… (forme لا… إلاّ) ; لا أدخل يدي في جرّة الماء ; لا إفراط في استعمال الماء لأنّه ثمين. مثبتة : أستعمل إناء نظيفا… ; أحترم موارد الماء… ; أغسل جسمي كلّ أسبوع ; أغسل يديّ دائما قبل الأكل وبعده. ج- récit : rédiger « مِيثَاقِ الْمَاءِ » avec « مَقْطَعًا **تَوْجِيهِيًّا** ».
 - **2** p.281 récit : le kyste hydatique (الكيس المائيّ) trouvé dans le mouton de l'Aïd ; y insérer des consignes données **en مصادر** : عدم ترك الأحشاء المريضة عرضة للكلاب، بل يتعيّن حرقها أو ردمها ; ربط الكلب ; توفير الأكل الكافي له ; منعه من التسكّع… ; غسل اليدين بعد لمس الكلاب… ; عدم ترك الأواني المنزليّة في متناول الكلاب.
 - **3** p.282 récit + « مَقْطَعًا **تَوْجِيهِيًّا** يَتَعَلَّقُ بِقَواعِدِ اللُّعْبَةِ » (nouveau voisin). **4** récit d'une fabrication de jouet + passage directif « كَيْفِيَّةِ الصُّنْعِ أَوْ طَرِيقَةِ الاسْتِعْمَالِ ». **5** p.283 récit : l'enfant qui craint l'eau ; un passage **descriptif** (peur, hésitation) et un autre avec les consignes de la mère.
 
-##### ك6-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.284–288)
+#### ك6-ع1 — المذكّرة العلاجيّة (المستوى 1) (p.284–288)
 - **1** « مَجْمُوعَةٌ مِنَ **التَّعْلِيمَاتِ الْمَبْدُوءَةِ بِمَصَادِرَ**. أُعِيدُ كِتَابَتَهَا بَادِئًا **بِصِيغَةِ الأَمْرِ** مُخَاطِبًا طِفْلاً، وَأُغَيِّرُ مَا يَجِبُ تَغْيِيرُهُ » : السير على الرصيف أو على حافّة الطريق على يمين السيّارات القادمة في اتّجاهي → `(déduit)` سِرْ… في اتّجاهك ; التثبّت من خلوّ المعبّد من السيّارات قبل عبوره → تثبّتْ ; عبور الطريق في خطّ متعامد مع الرصيف → اعبرْ ; استعمال عاكسة للأضواء على اللباس الخارجيّ أو على المحفظة أو بالحذاء عند السير ليلا → استعملْ.
 - **2** « جَاعِلاً بِدَايَةَ كُلٍّ مِنْهَا **فِعْلاً مُضَارِعًا مَجْزُومًا بِـ(لاَ) النَّاهِيَةَ** مُسْنِدًا إِلَى الْمُخَاطَبِينَ » : اجتناب عبور الطريق من أمام عربة راسية → `(déduit)` لا تعبروا ; تفادي الألعاب الخطرة كالتعلّق بمؤخّر العربات → لا تلعبوا ألعابا خطرة / لا تتعلّقوا ; عدم المشي على المعبّد → لا تمشوا ; عدم الاندفاع نحو الطريق عند الخروج من باب المدرسة → لا تندفعوا.
 - **3** p.285 « أَصُوغُ مِنَ النَّصِّ الآتِي **مَقْطَعًا تَوْجِيهِيًّا**… أُخَاطِبُ بِهِ صَدِيقِي، وَأَنْتَبِهُ إِلَى **تَرْتِيبِ التَّعْلِيمَاتِ** » : le cadran solaire de مريم (planche, boîte de tomate, carton, clou de 5 صم, colle, disque de 60 صم de diamètre). `(déduit)` : أعدّ… ثمّ ارسم… وقصّه… ثبّت العلبة على اللوحة ثمّ ألصق فوقها القرص وثبّت في مركزه المسمار… ضع الساعة في فناء الدار منذ شروق الشمس… كلّما مرّت ساعة ارسم علامة في آخر ظلّ المسمار.
 - **4** p.285–286 récit : rage de dents ; conseils du médecin à partir de : أكل الحلويّات، شرب الحليب، غسل الأسنان، مضغ الأطعمة، نزع أغطية القوارير، الطعام الساخن، تكسير الأشياء الصلبة، تناول المبرّدات.
 - **5** p.287 récit : سمير à la caisse du magasin ; passage descriptif (son état) et dialogue avec la caissière. **6** p.288 récit : l'ami étranger à la ferme ; passage descriptif d'une scène, passage directif « عَلَى لِسَانِ جَدَّتِكَ » (préparer le couscous).
 
-##### ك6-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.289–292)
+#### ك6-ع2 — المذكّرة العلاجيّة (المستوى 2) (p.289–292)
 - **1** « أُرَتِّبُ مَرَاحِلَ صُنْعِ الشَّمْعَةِ وَأَصُوغُ مِنْهَا تَعْلِيمَاتٍ تَبْدَأُ بِأَفْعَالِ أَمْرٍ ». `(déduit)` : اصنع قالبا أسطوانيّ الشكل من الورق المقوّى → أعدّ فتيلة يزيد طولها على طول القالب → ضع الفتيلة وسط القالب → اصهر الشمع في صحن معدنيّ → صبّ الشمع المنصهر في القالب → افتح القالب بعد تجمّد الشمع.
 - **2** p.289–290 d'après un récit (زياد moule une clé en cire dans du plâtre) écrire le passage directif **deux fois** : « أ- التَّعْلِيمَاتُ تَبْدَأُ **بِمَصْدَرٍ** » / « ب- التَّعْلِيمَاتُ تَبْدَأُ **بِصِيغَةِ الأَمْرِ** ». `(déduit)` : إعداد/أعدّ شمعا وجبسا… ; صنع/اصنع عجينة متماسكة ; طلاء/اطل المفتاح بالزيت ; غمسه/اغمسه ; صهر/اصهر الشمع ; إخراج/أخرج المفتاح ; سكب/اسكب الشمع مكانه ; إخراج/أخرج مفتاح الشمع برفق بعد تصلّبه.
 - **3** p.290–291 passage directif (conseils d'une mère à sa fille) dans un récit « …وَتَعَفَّنَ صَحْنُ الْكُسْكُسِ…. » ; sept règles en مصدر : تنظيف الأغذية وطبخها جيّدا ; تناولها بعد الطبخ مباشرة ; تسخين ما بقي قبل أكله ; حفظها بالتبريد ; تغطيتها وحفظها بعيدا عن الحشرات ; المحافظة على نظافتها ونظافة الأواني والأيدي ; الاقتصار على إعداد قدر الحاجة اليوميّة.
 - **4** p.291 récit : l'image de la télévision disparaît ; passage directif tiré d'une notice. **5** p.292 récit : revue de classe ; passage **explicatif** (le projet) + **dialogue** avec le directeur sur l'excursion.
 
-##### ك6-ت — مذكّرة التميّز (p.293–296)
+#### ك6-ت — مذكّرة التميّز (p.293–296)
 - **1** récit : blessure au match, passage directif de secourisme ; المخطّط : المكان، الزمان، الشخصيّات، الاستمتاع باللعب واشتداد التنافس / وقوع الحادث، وصف حالة المصاب، وصف حالة الرفاق، تضمين المقطع التوجيهيّ / النتيجة : نجاح الإسعاف أو فشله وما ترتّب عن ذلك.
 - **2** p.294 conseils à un enfant qui ne respecte pas la signalisation (directif). **3** le brasero (كانون) dans la pièce ; passage **explicatif** sur les dangers du gaz. **4** p.295 le frère qui fume ; explicatif (مضارّ) **et** directif (l'aider à arrêter). **5** p.296 la panne de vélo ; descriptif **et** dialogué.
 - **Coquille** : bandeau p.296 « أغذيه ».
 - **Bornes de l'unité 6** : « متنوّعة » = descriptif, dialogué, explicatif et surtout **directif** (توجيهيّ), introduit ici et nulle part ailleurs dans le lot ; trois formes de consigne : مصدر / أمر / لا الناهية + مضارع مجزوم (plus le مضارع à la 1ʳᵉ personne, p.280).
 
-##### الفهارس (p.297–299)
+#### الفهارس (p.297–299)
 - المقدّمة p.2. **القراءة** (أ، ع1، ع2، ت) : و1 7، 10، 14، 17 ; و2 25، 30، 34، 37 ; و3 40، 43، 46، 49 ; و4 52، 55، 59، 62 ; و5 66، 70، 74، 77 ; و6 80، 83، 86، 90.
 - **استعمال قواعد اللغة** : و1 94، 97، 100، 104 ; و2 106، 109، 112، 115 ; و3 117، 121، 127، 132 ; و4 135، 138، 142، 146 ; و5 148، 150، 156، 159 ; و6 161، 166، 173، 176.
 - **الإنتاج الكتابي** : و1 180، 186، 192، 198 ; و2 201، 204، 208، 215 ; و3 219، 224، 229، 236 ; و4 240، 246، 253، 260 ; و5 264، 268، 273، 277 ; و6 280، 284، 289، 293.
@@ -5001,7 +5002,7 @@ Chiffres **latins 0–9** partout (les tableaux écrivent **20, 30, 50, 100, 150
 - **Note de bas de page p.18** : elle cite la thèse de الهادي بوحوش (كلّيّة الآداب بمنّوبة، 1999، ص 366), et non un « دليل المعلّم 1999 » : la filiation que cette fiche en déduisait est retirée (2026-12-24).
 - **Manuels élèves** : `101611P00` « **عالم القراءة — كتاب النّصوص** » (224 p., 64 textes en 6 unités) et `101612P00` « **عالم الكتابة — كتاب التّمارين** » (248 p. : 31 leçons de قواعد, 24 d'إنتاج كتابيّ, 6 أنشطة إدماج). **Même édition que le guide** (mêmes auteurs, aucune équipe de تنقيح). **Second canal du scope** : ils concordent 31/31 avec la table p.35 — §2 sexies.
 - 🆕 **Cahier de bord de la classe** : `501604P00` — « **مدوّنة القسم — السّنة السادسة من التعليم الأساسي** » (المركز الوطني البيداغوجي, 299 p., **ni auteurs ni date imprimés**). **72 مذكّرات** — 4 types (أساسيّة · علاجيّة م1 · علاجيّة م2 · تميّز) × 3 activités (القراءة · الإنتاج الكتابيّ · استعمال قواعد اللّغة) × 6 unités. **Pas une source de scope** : elle se déclare indexée sur les deux manuels élèves (p.3) et n'ajoute aucune notion. **Mais c'est le seul des quatre documents qui porte des exercices pour les trois activités**, et son bandeau d'objectif confirme la table p.35 du guide unité par unité — **troisième canal**. §2 septies.
-- **Contenu application** : **`content/arabic-6eme/` existe et sert 13 chapitres** (le « n'existe pas encore » de cette ligne datait du 2026-07-26). Confrontation chapitre par chapitre au manuel élève : **§2 sexies**. Les strates **قراءة** et **إنتاج كتابيّ** du programme ne sont servies par aucun chapitre.
+- **Contenu application** : `content/arabic-6eme/` sert **19 chapitres** : 13 de قواعد et de رسم (§ 2 nonies), 6 de lecture et d'écriture (§ 2 decies).
 - **Sœurs déjà transcrites** : `programme/4eme-base/arabe.md` et `programme/5eme-base/arabe.md` — même format ; la 6ème **consolide/systématise** leur grammaire (إعراب nommé, تصريف complet, اشتقاق).
 - **Taybah** (`taybah/6eme-base.md`, si présent) : séquençage trimestriel — à utiliser en vérification (non consulté ici).
 - **Divergences signalées** : voir §6.
@@ -5030,16 +5031,12 @@ Chiffres **latins 0–9** partout (les tableaux écrivent **20, 30, 50, 100, 150
 | `101611` — **القراءة وفهم المقروء**              | **64 textes** = 52 leçons + 6 تقييم + 6 إدماج (p.3–216) | ✅ **6 chapitres (14–19)** depuis le 2026-09-28 — objectifs servis, textes non repris (§2 decies) |
 | `101612` القسم الثّاني — **الإنتاج الكتابيّ**    | **24 leçons** (p.125–220)                               | ✅ **6 chapitres (14–19)**, 24/24 leçons — §2 decies                                              |
 | `101612` القسم الثّالث — **أنشطة الإدماج**       | 6, une par unité (p.225–241)                            | ✅ intégrées aux chapitres 14–19 — §2 decies                                                      |
-| `501604` — **مذكّرات القراءة**                   | **24 مذكّرات** (p.7–92)                                 | ⛔ **0 chapitre**                                                                                 |
-| `501604` — **مذكّرات الإنتاج الكتابيّ**          | **24 مذكّرات** (p.180–296)                              | ⛔ **0 chapitre**                                                                                 |
-| `501604` — **مذكّرات استعمال قواعد اللّغة**      | **24 مذكّرات** (p.94–178)                               | ⚠️ non exploitées — la matière est au programme servi, mais aucun exercice n'en est tiré          |
+| `501604` — **مذكّرات القراءة**                   | **24 مذكّرات** (p.7–92)                                 | ⚠️ objectifs servis par les chapitres 14–19 ; exercices décrits au § 2 quaterdecies, non repris    |
+| `501604` — **مذكّرات الإنتاج الكتابيّ**          | **24 مذكّرات** (p.180–296)                              | ⚠️ objectifs servis par les chapitres 14–19 ; exercices décrits au § 2 quaterdecies, non repris    |
+| `501604` — **مذكّرات استعمال قواعد اللّغة**      | **24 مذكّرات** (p.94–178)                               | ⚠️ objectifs servis par les chapitres 01–13 ; exercices décrits au § 2 quaterdecies, non repris    |
 
-➡️ **La source non déclarée ne déplace pas la frontière du scope, elle déplace le volume du
-manquant.** Le §2 sexies chiffrait le non-servi à « 24 leçons d'إنتاج + 6 إدماج + 64 textes ».
-Avec `501604`, il faut y ajouter **48 مذكّرات** d'exercices prêtes à l'emploi (24 lecture + 24
-écriture), **dans les quatre gradations pédagogiques de la classe** (أساسيّة · علاجيّة niveau 1 ·
-علاجيّة niveau 2 · تميّز). Autrement dit : **le CNP fournit déjà le matériau différencié des deux
-strates que le contenu ne sert pas.**
+➡️ Depuis le 2026-09-28, toutes les strates du programme ont leurs chapitres. La مدوّنة n'ajoute pas de
+notion : elle offre des exercices en quatre gradations (أساسيّة · علاجيّة 1 · علاجيّة 2 · تميّز).
 
 ### B. contenu → programme — ce que le contenu sert et qui n'est pas au programme de l'année
 
@@ -5055,12 +5052,12 @@ débordement vers le collège, testées sur les 899 pages :
 
 | notion (7ᵉ/8ᵉ ou au-delà)                                     | occurrences       | lecture en contexte                                                                                                                                                                                                    |
 | ------------------------------------------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `المفعول لأجله` · `المفعول فيه` · `المفعول معه`               | **0 · 0 · 0**     | —                                                                                                                                                                                                                      |
-| `نائب الفاعل` · `المبني للمجهول`                              | **0 · 0**         | —                                                                                                                                                                                                                      |
+| `المفعول لأجله` · `المفعول فيه` · `المفعول معه`               | voir la correction | ⚠️ **Corrigé le 2026-12-24** : `المفعول لأجله` est nommé (guide p.14 et 23 ; `101611` texte 48, question 4, p.160–162). Les deux autres restent absents de l'élève.                                                       |
+| `نائب الفاعل` · `المبني للمجهول` | 0 chez l'élève | Le guide cite « البناء للمجهول » parmi les traits du passage directif (p.24) ; `101611` texte 60 emploie la tournure (« يُغلى… ») sans la nommer. نائب الفاعل : absent. |
 | `الصفة المشبهة` · `اسم التفضيل` · `اسم الزمان` · `اسم المكان` | **0 · 0 · 0 · 0** | —                                                                                                                                                                                                                      |
 | `الرباعي` · `الاستثناء` · `الميزان الصرفي`                    | **0 · 0 · 0**     | —                                                                                                                                                                                                                      |
-| `الحال`                                                       | 44 « hits »       | ⚠️ **tous des recollements** (« بقليل من الحَبّ », « … جبال … الخ ») produits par la recherche sans espaces. **Aucun** n'est la fonction grammaticale. La 6ᵉ n'enseigne pas الحال — cohérent avec la 7ᵉ, qui le porte. |
-| `النعت`                                                       | 2 « hits »        | ⚠️ **recollements** aussi (`501604` p.182, `101612` p.111 — cette dernière est la leçon **المركّب الموصوليّ**, relue : elle fait remplacer un relatif par **اسم فاعل / اسم مفعول**, elle ne nomme pas le نعت).         |
+| `الحال` | présent | ⚠️ **Corrigé le 2026-12-24** : le manuel **emploie** la fonction sans l'enseigner. `101612` L22–L27 la font indiquer comme fonction d'un nom (« حال » dans les tableaux d'analyse), et L26 demande un pluriel « … وفي الثّالثة حالا ». |
+| `النعت` | présent | ⚠️ **Corrigé le 2026-12-24** : le مركّب نعتيّ est une des trois formes du مفعول مطلق (`101612` p.59–60), et نعت figure parmi les fonctions des tableaux d'analyse. Aucune leçon ne lui est consacrée. |
 | `الحصر` · `البدل`                                             | 1 · 3             | mots ordinaires dans des textes (`101611` p.17, p.161 ; `101612` p.208, 238) — relus.                                                                                                                                  |
 
 ### C. Ce que le contenu nomme autrement que le CNP — vocabulaire, pas périmètre
@@ -5100,13 +5097,36 @@ venait d'une recherche sur le texte décodé (§ 2 septies).
 - **Titre réel ≠ consigne** : la consigne annonçait « **الدليل المرجعي في قواعد اللغة** ». Le titre **réel imprimé** (page de garde, PDF 1) est « **دليل المعلّم في اللّغة العربيّة — السّنة السّادسة من التّعليم الأساسي** » (الرمز 501 603). C'est un **دليل المعلّم**, pas un « دليل مرجعي ». **Mais la consigne vise juste sur le fond** : ce guide est **fortement orienté قواعد** (son noyau théorique p.13–18 est un précis de grammaire/morphologie/orthographe, et il **explicite la progression annuelle des faits de langue** p.33–36 — ce que les guides 4ème/5ème ne faisaient pas). ✅ titre réel rétabli ; orientation grammaticale confirmée.
 - **Numérotation des sections** : l'intercalaire p.4 liste **4 sections** (I نظام الوحدات, II المقاربة بالكفايات, III المفاهيم النّظريّة, **IV** المسار التشخيصيّ), mais la section التقييم est **imprimée « VI »** en tête de p.25 (« VI – المسار التشخيصيّ »). Coquille de numérotation du guide (IV↔VI) — **non bloquant**, c'est bien la 4ᵉ section annoncée.
 - **حجم النصوص : deux jeux de bornes** — le tableau **officiel** p.28 donne 6ème = **< 250 / 250–349 / > 350** ; les **شبكات إصلاح** p.29–31 titrent les colonnes **< 200 / 200–249 / > 250**. Léger écart (bornes de **notation** arrondies vs tableau de référence). J'ai retenu **p.28** comme référence de calibration (cohérent avec les transcriptions 4ème/5ème qui citaient déjà 6ème = <250/250-349/>350). À revérifier si l'on calibre finement la longueur des textes générés.
-- **~~`content/arabic-6eme/` absent~~ — il ne l'est plus** (corrigé le 2026-09-21). Le sujet sert **13 chapitres**, tous au programme, dans l'ordre du manuel élève. §4 reste une proposition **historique** ; le tableau d'alignement qui fait foi est au **§2 sexies**. Ce qui reste ouvert n'est plus le chapitrage mais **deux trous mesurés** : la leçon 26 du manuel (**الواو والياء في الجمع المذكّر السّالم المضاف**) est **testée sans être enseignée**, et les **24 leçons d'إنتاج كتابيّ** + les **64 textes de lecture** ne sont servis par personne — sur une **année de concours**.
-- **Cartes des unités 2–6** : seules l'intercalaire خارطة الوحدات (p.37) et la **carte de l'unité 1** (p.39) ont été lues en détail ; les cartes des unités 2–6 (pages suivantes du التطبيقي, non transcrites cellule par cellule) répartissent les **mêmes** faits de langue déjà capturés par la table-synthèse p.35. La table p.35 = **scope grammatical de référence** (suffisant pour §4).
 - **Vocalisation des exemples** : les exemples vocalisés (تصريف الناقص p.17–18, أوزان المزيد p.15, الهمزة المتطرّفة) ont été lus à 200–240 dpi (net) ; quelques حركات/شدّة fines peuvent comporter une marge de lecture (non structurelle — les **lexèmes et structures** sont fiables).
 - **Offset printed↔PDF ≈ 0** au front (page de garde PDF 1 ; p.13 = PDF 13 ; p.35 = PDF 35). Les pages citées sont les numéros **imprimés = PDF**.
 - **~~Divergence table p.35 ↔ carte de l'unité 1 (p.39)~~ — il n'y en avait pas** (corrigé le 2026-09-19). Cette fiche a affirmé en **trois endroits** (§2 bis, §2 quater, ici) que p.35 plaçait le **المضاعف** en و4 et **رسم التّنوين** en و1, contre la carte p.39 et le bandeau p.41. Relecture au source : **p.35 dit exactement ce que disent les cartes** — المضاعف en **و1** (2ᵉ ligne de la bande), التّنوين en **و2** (2ᵉ ligne). La contradiction était **fabriquée par la transcription**, pas trouvée dans le guide. Pour le chapitrage : table p.35 = scope et ordre ; carte = **sur quel texte** le fait de langue se travaille. Les deux disent la même chose.
 - **Bandeau de القراءة répété d'une unité à l'autre (p.42/p.44 et p.46/p.48)** — و4 porte le même bandeau que و3 (« …مقاطع وصفيّة ») bien que **tous** ses contenus portent sur le **حوار** ; و6 porte celui de و5 (« …مقاطع تفسيريّة ») bien que tous ses contenus portent sur le **مقطع توجيهيّ**. Les quatre bandeaux ont été **recadrés et relus à 400 dpi** : la lecture n'est pas en cause. C'est une **coquille du guide**, et il la tranche lui-même : table p.6 et en-têtes p.99–107 donnent و4 « مقاطع **حواريّة** » et و6 « مقاطع **توجيهيّة** » (constaté le 2026-12-24).
-- **Couverture au 2026-07-26 : le guide est lu INTÉGRALEMENT (128/128 p.)**, vision 170 dpi, avec recadrage 400 dpi sur les bandeaux verticaux des cartes et sur les encadrés-règles. La p.2 est blanche. **Profondeur inégale, et c'est assumé** : tout ce qui fixe le périmètre, la progression, les règles et le barème est transcrit page à page ; les **18 grilles d'épreuve** qui répètent un gabarit déjà relevé (p.94–95, 97–98, 100–101, 103–104, 106–107 côté lecture ; p.117–121, 123–125 côté grammaire) sont **lues et cadrées** — leurs questions sont du même moule que les relevés complets donnés en §2 quinquies (lecture unité 1, grammaire unités 1/4/6) — sans être recopiées une à une. Aucune plage n'est inconnue.
+- **Bandeaux p.45** : « أشتقّ… » vient avant « أرسم الهمزة ».
+- **Cartes et table p.35** : les cartes sont plus courtes que la table. Elles omettent المضارع المنصوب من المضاعف
+  (p.39), الأمر من النّاقص (p.41) et اسم المفعول من النّاقص (p.45) : la table p.35 fait foi.
+- **Source du texte 43** : le guide (p.99) imprime les pages 285–288 de l'œuvre, le manuel (p.145) 282–285. Relu à
+  l'image des deux côtés ; divergence entre deux ouvrages, sans effet sur le contenu.
+- **Numérotation** : le texte 51 du manuel est imprimé « 50 ».
+
+### Sondage du 2026-12-24 — le guide `501603` et la couche texte confrontés à l'image
+
+Règle (`campagne`, étape 3) : une page lue par la couche texte compte comme lue après un sondage image noté.
+Le sondage du guide, commencé sur 54 pages, a trouvé assez d'écarts pour être étendu aux **128 pages**. Les
+trois autres volumes ont été lus directement à l'image, page par page.
+
+| ce que la fiche disait | ce que l'image montre |
+| --- | --- |
+| barème d'écriture 4 + 6 + 3 + 4 + 3 | **4 + 6 + 4 + 4 + 2** (p.27) |
+| trois كفايات de la matière | **quatre** : التّواصل الشّفويّ، قراءة النّصوص، إنتاج النّصوص، قواعد اللّغة (p.11–12) |
+| critère oral « التفهيم » | **التّنغيم** (p.25) |
+| signes du سلّم التّملّك inexacts | +/+++ · +++ · ++− · +−− · −−− (p.28) |
+| المقطع التّفسيريّ absent du noyau théorique | une page entière (p.23) |
+| أقسام الفعل, الجامد والمشتقّ attribués aux p.13–14 | ces pages traitent les قرائن puis les مشتقّات |
+| « معيار pondéré » dans les épreuves de grammaire | un **numéro de critère**, pas un poids (p.116–127) |
+| la مدوّنة ne travaille ni la تاء ni أب / أخ | elle les travaille (p.153–154, 158–160) |
+| المفعول لأجله, الحال, النّعت : 0 occurrence | présents (§ 5 bis B) |
+
+Cause commune des quatre dernières lignes : une recherche dans le texte décodé, prise pour une lecture.
 
 ### Audit R-7 du 2026-09-19 — portée intégrale, 11 écarts corrigés
 
@@ -5135,7 +5155,8 @@ transcription initiale les a fondues, faisant glisser la 2ᵉ ligne vers l'unit�
 **Le coût réel de cette erreur n'était pas la table** : c'est qu'elle a **fabriqué une
 contradiction** entre p.35 et les cartes d'unité, et que la fiche l'a ensuite **affirmée trois
 fois** (§2 bis pt 4, §2 quater, §6), une fois même sous le titre « c'est la table p.35 qui
-décroche ». Or p.35, la carte p.39, le bandeau p.41 et les مذكّرات p.80–83 sont **unanimes**.
+décroche ». Or p.35, la carte p.39, le bandeau p.41 et les مذكّرات p.80–83 ne se contredisent pas (les cartes
+abrègent la table, sans la démentir).
 Une divergence entre deux pages d'un même guide est un fait rare et coûteux : avant de l'écrire,
 elle se relit **à la page**, pas dans la transcription — c'est exactement le contrôle qui manquait
 ici, et c'est la même leçon que les six fausses alertes de l'audit anglais 7ᵉ/8ᵉ/9ᵉ, prise par
