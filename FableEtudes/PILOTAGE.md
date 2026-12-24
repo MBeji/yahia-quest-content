@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | écarts de couverture à arbitrer (fiche § 5 bis) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
+| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | notions manquantes ajoutées le 2026-12-24 (18 missions neuves) ; reste le contenu hors programme à déplacer vers la 9ᵉ (fiche § 5 bis, lot 2) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
