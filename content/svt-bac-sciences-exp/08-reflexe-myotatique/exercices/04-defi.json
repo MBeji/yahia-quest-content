@@ -1,0 +1,164 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Raisonner sur les enregistrements",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Sur la même fibre, on enregistre à trois distances croissantes (données d'illustration) : stimulation 1 : −66, −68, −70 mV ; stimulation 2 : +30, +30, +30 mV. Comment expliquer la différence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La 2 est plus forte : son onde s'amortit beaucoup moins vite en avançant",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
+        },
+        {
+          "id": "b",
+          "text": "La 2 a atteint le seuil : le PA est régénéré de proche en proche"
+        },
+        {
+          "id": "c",
+          "text": "La 1 a donné un PA qui s'est affaibli en avançant",
+          "misconceptionTag": "bio.neurone.reponse-graduee-prise-pour-pa"
+        },
+        {
+          "id": "d",
+          "text": "La 1 a atteint le seuil, mais la fibre était trop longue",
+          "misconceptionTag": "bio.neurone.reponse-graduee-prise-pour-pa"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La stimulation 1 donne une réponse locale qui s'éteint. La stimulation 2 atteint le seuil : chaque zone excitée déclenche la suivante, d'où le même +30 mV partout.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Du Na⁺ marqué injecté dans un axone sort en continu. Un poison qui arrête la production d'ATP fait chuter cette sortie ; une injection d'ATP la rétablit. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie de Na⁺ est une diffusion par les canaux de fuite",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        },
+        {
+          "id": "b",
+          "text": "La sortie de Na⁺ est une diffusion que l'ATP accélère",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La sortie de Na⁺ se fait par des canaux voltage-dépendants ouverts"
+        },
+        {
+          "id": "d",
+          "text": "La sortie de Na⁺ est un transport actif qui consomme de l'ATP"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La sortie dépend de l'ATP et se fait vers le milieu le plus riche en Na⁺ : c'est la pompe Na⁺/K⁺. La diffusion par les canaux ne demande pas d'énergie et ferait entrer Na⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au cône axonique, A seule donne +12 mV. A stimulée deux fois de suite, très vite, déclenche un PA. Ces deux stimulations de A, données avec B, ne le déclenchent plus (seuil +20 mV au-dessus du repos). Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A répétée : sommation temporelle ; B : synapse inhibitrice"
+        },
+        {
+          "id": "b",
+          "text": "A répétée : sommation spatiale ; B : synapse inhibitrice",
+          "misconceptionTag": "bio.neurone.sommations-confondues"
+        },
+        {
+          "id": "c",
+          "text": "A répétée : sommation temporelle ; B : synapse excitatrice",
+          "misconceptionTag": "bio.neurone.ppse-ppsi-inverses"
+        },
+        {
+          "id": "d",
+          "text": "A répétée : sommation spatiale ; B : synapse excitatrice",
+          "misconceptionTag": "bio.neurone.sommations-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une seule synapse répétée très vite relève de la sommation temporelle. B fait passer la somme sous le seuil : elle produit un PPSI, qui se retranche. L'erreur classique est de la dire spatiale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On stimule la fibre Ia : PPSE dans le motoneurone extenseur M1, PPSI dans le motoneurone fléchisseur M2. Une substance bloque les seuls récepteurs du neurotransmetteur de l'interneurone. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M1 perd son PPSE et M2 garde son PPSI"
+        },
+        {
+          "id": "b",
+          "text": "M1 et M2 perdent tous deux leur réponse"
+        },
+        {
+          "id": "c",
+          "text": "M1 garde son PPSE et M2 perd son PPSI"
+        },
+        {
+          "id": "d",
+          "text": "M2 garde son PPSI, produit directement par la fibre Ia",
+          "misconceptionTag": "bio.reflexe.inhibition-sans-interneurone"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fibre Ia excite M1 et l'interneurone ; seul l'interneurone inhibe M2. Bloquer son neurotransmetteur supprime le PPSI de M2 sans toucher la voie directe vers M1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On stimule la fibre Ia à 90 mm de son entrée dans la moelle (60 m/s). Un PPSI apparaît sur un motoneurone 2,5 ms après la stimulation. Combien de synapses (0,5 ms chacune, conduction médullaire négligée) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5",
+          "misconceptionTag": "bio.reflexe.latences-mal-converties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La conduction jusqu'à la moelle dure 90 / 60 = 1,5 ms. Il reste 2,5 − 1,5 = 1,0 ms, soit 2 délais de 0,5 ms : 2 synapses, donc un interneurone. Diviser 2,5 par 0,5 oublie la conduction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève décrit la naissance du message au fuseau. Laquelle de ces affirmations est **fausse** ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étirement crée un potentiel de récepteur gradué"
+        },
+        {
+          "id": "b",
+          "text": "Des PA naissent au site générateur si le seuil est atteint"
+        },
+        {
+          "id": "c",
+          "text": "La fibre Ia conduit les PA jusqu'à la moelle"
+        },
+        {
+          "id": "d",
+          "text": "Un étirement plus fort donne des PA plus amples"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'intensité de l'étirement est codée par la fréquence des PA, dont l'amplitude reste constante : affirmer que les PA grandissent est faux. Les trois autres étapes sont exactes.",
+      "difficulty": 3
+    }
+  ]
+}

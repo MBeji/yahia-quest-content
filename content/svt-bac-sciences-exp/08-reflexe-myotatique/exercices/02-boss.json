@@ -1,0 +1,137 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les pannes de l'arc réflexe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une substance bloque les canaux Na⁺ voltage-dépendants d'un axone, puis on le stimule fortement. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun potentiel d'action, et un potentiel de repos inchangé"
+        },
+        {
+          "id": "b",
+          "text": "Aucun potentiel d'action, et un potentiel de repos annulé",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un potentiel d'action réduit, et un potentiel de repos inchangé",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
+        },
+        {
+          "id": "d",
+          "text": "Un potentiel d'action normal, et un potentiel de repos annulé",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans ouverture des canaux Na⁺ voltage-dépendants, la dépolarisation massive n'a pas lieu. Le potentiel de repos dépend des canaux de fuite et de la pompe, qui ne sont pas touchés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une substance empêche l'entrée de Ca²⁺ dans le bouton synaptique. On stimule efficacement le neurone présynaptique. Qu'enregistre-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun PA présynaptique, et aucun PPS postsynaptique"
+        },
+        {
+          "id": "b",
+          "text": "Un PA présynaptique et un PPS normal",
+          "misconceptionTag": "bio.neurone.declencheur-de-l-exocytose"
+        },
+        {
+          "id": "c",
+          "text": "Un PA présynaptique, mais aucun PPS postsynaptique"
+        },
+        {
+          "id": "d",
+          "text": "Aucun PA présynaptique, mais un PPS normal",
+          "misconceptionTag": "bio.neurone.declencheur-de-l-exocytose"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le PA présynaptique, dû à Na⁺ et K⁺, se produit normalement. Sans entrée de Ca²⁺, il n'y a pas d'exocytose : le neurotransmetteur n'est pas libéré et aucun PPS n'apparaît.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une fibre Ia, le message est noté à 0,7 ms. Le délai synaptique vaut 0,5 ms et le temps de conduction dans la moelle est négligé. À quel instant (en ms) attend-on le PPSI du motoneurone antagoniste ?",
+      "answerKey": {
+        "value": 1.7,
+        "tolerance": 0.01,
+        "unit": "ms"
+      },
+      "explanation": "La voie vers l'antagoniste comporte deux synapses (avec un interneurone) : 0,7 + 2 × 0,5 = 1,7 ms.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au cône axonique (repos −70 mV, seuil −50 mV), la synapse E1 apporte +8 mV, E2 +7 mV et I −5 mV (illustration ; on suppose que ces amplitudes s'ajoutent). Quelle combinaison déclenche un PA ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E1 deux fois, très rapprochées, et I au même moment",
+          "misconceptionTag": "bio.neurone.signe-des-pps-oublie"
+        },
+        {
+          "id": "b",
+          "text": "E1, E2 et I au même moment",
+          "misconceptionTag": "bio.neurone.signe-des-pps-oublie"
+        },
+        {
+          "id": "c",
+          "text": "E2 deux fois, rapprochées, et I au même moment"
+        },
+        {
+          "id": "d",
+          "text": "E1 deux fois, rapprochées, et E2 au même moment"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut au moins +20 mV. E1 deux fois et E2 font 8 + 8 + 7 = +23 mV, soit −47 mV : PA. Les autres font +11, +10 et +9 mV. L'erreur classique est d'ajouter I au lieu de la retrancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après section d'une racine, le patient sent encore sa jambe et l'étirement déclenche toujours des PA sur la fibre Ia, mais le réflexe rotulien a disparu. Quelle racine est coupée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La racine postérieure, à fibres motrices",
+          "misconceptionTag": "bio.reflexe.racines-inversees"
+        },
+        {
+          "id": "b",
+          "text": "La racine antérieure, à fibres motrices"
+        },
+        {
+          "id": "c",
+          "text": "La racine antérieure, à fibres sensitives",
+          "misconceptionTag": "bio.reflexe.racines-inversees"
+        },
+        {
+          "id": "d",
+          "text": "La racine postérieure, sensitive"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La sensibilité et les PA sur la fibre Ia montrent que la voie sensitive fonctionne. Le muscle ne répond pas : la voie motrice, portée par la racine antérieure, est coupée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un message part d'un fuseau, parcourt 0,60 m de fibre Ia à 60 m/s, franchit une synapse (0,5 ms) puis parcourt 0,60 m de fibre motrice à 60 m/s. En combien de millisecondes arrive-t-il au bout de la fibre motrice (données d'illustration) ?",
+      "answerKey": {
+        "value": 20.5,
+        "tolerance": 0.05,
+        "unit": "ms"
+      },
+      "explanation": "Chaque trajet dure 0,60 / 60 = 0,010 s = 10 ms. Total : 10 + 0,5 + 10 = 20,5 ms. Le piège est d'oublier le délai synaptique.",
+      "difficulty": 3
+    }
+  ]
+}

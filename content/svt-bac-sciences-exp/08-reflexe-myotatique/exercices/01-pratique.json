@@ -1,0 +1,162 @@
+{
+  "title": "⭐ Exercice : Les bases du réflexe",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre le trajet du message au cours du réflexe myotatique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le motoneurone conduit le message moteur par la racine antérieure"
+        },
+        {
+          "id": "b",
+          "text": "L'étirement excite le fuseau neuromusculaire"
+        },
+        {
+          "id": "c",
+          "text": "Le muscle étiré se contracte"
+        },
+        {
+          "id": "d",
+          "text": "La fibre Ia conduit le message par la racine postérieure"
+        },
+        {
+          "id": "e",
+          "text": "Dans la moelle, une synapse transmet le message au motoneurone"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le stimulus agit sur le récepteur, la fibre sensitive Ia conduit le message jusqu'à la moelle, la synapse le passe au motoneurone, puis le muscle répond.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des pompes Na⁺/K⁺ expulsent 6 000 ions Na⁺ d'un axone (donnée d'illustration). Combien d'ions K⁺ font-elles entrer en même temps ?",
+      "answerKey": {
+        "value": 4000
+      },
+      "explanation": "Pour 3 Na⁺ expulsés, la pompe fait entrer 2 K⁺ : 6 000 × 2/3 = 4000 ions K⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle description correspond aux canaux de fuite de la membrane du neurone ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toujours ouverts, ils laissent diffuser les ions sans énergie"
+        },
+        {
+          "id": "b",
+          "text": "Toujours ouverts, ils transportent les ions contre leur gradient",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Fermés au repos, ils s'ouvrent quand le seuil est atteint"
+        },
+        {
+          "id": "d",
+          "text": "Fermés au repos, ils transportent les ions avec de l'ATP",
+          "misconceptionTag": "bio.neurone.pompe-et-canaux-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les canaux de fuite sont toujours ouverts et les ions les traversent passivement. Le transport contre le gradient, avec ATP, est le rôle de la pompe Na⁺/K⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur ce potentiel d'action, quel mouvement d'ions domine dans la partie marquée X ?<svg viewBox=\"0 0 240 160\"><title>Courbe d'un potentiel d'action avec une zone X sur la descente</title><line x1=\"30\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"30,110 70,110 80,95 90,40 98,22 108,40 122,100 134,128 160,118 190,110 225,110\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"62\" x2=\"116\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"156\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">X</text><text x=\"26\" y=\"114\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">−70</text><text x=\"26\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\">+30</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">temps</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une entrée d'ions Na⁺",
+          "misconceptionTag": "bio.neurone.ions-des-phases-inverses"
+        },
+        {
+          "id": "b",
+          "text": "Une sortie d'ions Na⁺",
+          "misconceptionTag": "bio.neurone.ions-des-phases-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Une entrée d'ions K⁺",
+          "misconceptionTag": "bio.neurone.ions-des-phases-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Une sortie d'ions K⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X est sur la descente : c'est la repolarisation. Les canaux Na⁺ se ferment et des ions K⁺ sortent par les canaux K⁺ ouverts, ce qui rend l'intérieur de nouveau négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fibre myélinisée et une fibre amyélinisée ont le même diamètre. Pourquoi la première conduit-elle plus vite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La myéline porte des canaux à Na⁺ tout au long"
+        },
+        {
+          "id": "b",
+          "text": "Le courant local saute d'un nœud de Ranvier au suivant"
+        },
+        {
+          "id": "c",
+          "text": "La myéline augmente l'amplitude de chaque potentiel d'action",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
+        },
+        {
+          "id": "d",
+          "text": "Seul le diamètre compte, les deux fibres ont donc la même vitesse",
+          "misconceptionTag": "bio.neurone.myeline-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La myéline est isolante et les canaux voltage-dépendants sont aux nœuds de Ranvier : le PA est régénéré seulement d'un nœud à l'autre, c'est la conduction saltatoire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une membrane postsynaptique, le potentiel passe brièvement de −70 à −75 mV après libération d'un neurotransmetteur. Que s'est-il produit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un PPSE, dû à une entrée de Na⁺ et à une sortie de K⁺",
+          "misconceptionTag": "bio.neurone.ppse-ppsi-inverses"
+        },
+        {
+          "id": "b",
+          "text": "Un PPSI, dû à une entrée de Na⁺ et à une sortie de Cl⁻",
+          "misconceptionTag": "bio.neurone.ppse-ppsi-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Un PPSI, dû à une entrée de Cl⁻ et à une sortie de K⁺"
+        },
+        {
+          "id": "d",
+          "text": "Un PPSE, dû à une entrée de Cl⁻ et à une sortie de K⁺",
+          "misconceptionTag": "bio.neurone.ppse-ppsi-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La membrane est plus négative qu'au repos : c'est une hyperpolarisation, donc un PPSI. Il vient de l'entrée de Cl⁻ et de la sortie de K⁺ par les canaux chimiodépendants.",
+      "difficulty": 2
+    }
+  ]
+}
