@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ⚠️ partielle 100 % | 23/23 | — pas d'examen national | relire en R-7 les 24 خلاصات de `101808` et décrire ses exercices : les trois tomes se lisent par leurs morceaux (`manuels-decoupes`, 2026-12-24 ; `campagne` étape 3) ; 23 chapitres confrontés à la fiche et corrigés, publiés le 2026-12-24, écarts de couverture listés (fiche § 5 bis), à arbitrer |
+| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | écarts de couverture à arbitrer (fiche § 5 bis) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -261,7 +261,7 @@ place ne sont pas adossés au manuel page par page)
 
 - Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ, l'éveil et les mathématiques de 5ᵉ.
 - 6ᵉ : arabe (lue à 100 %, pas à la profondeur R-5), éducation islamique.
-- 7ᵉ et 8ᵉ : arabe, anglais.
+- 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
 - Bac : anglais (92 %), philosophie des sections scientifiques (75 %).
