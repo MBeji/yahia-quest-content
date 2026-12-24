@@ -108,7 +108,7 @@ Sur un animal, l'intestin se contracte 12 fois par minute. On stimule des fibres
 :::
 
 ::: piege
-**Erreur : « autonome » veut dire sans lien avec les centres nerveux.** C'est tentant à cause du mot. Autonome signifie seulement que la volonté ne le commande pas : ce système dérive du système nerveux central et en dépend.
+**Erreur : « un geste fait sans y penser relève du système autonome ».** Écrire ou parler par habitude semble automatique, d'où la confusion. Ces gestes mettent pourtant en jeu des muscles squelettiques, sous commande volontaire. Regarde l'effecteur : muscle lisse, cœur ou glande pour le système autonome.
 :::
 
 ::: verifie À toi : classer deux activités
@@ -189,6 +189,8 @@ Un nerf, à la coupe, ressemble-t-il à cela ?
 **Fibre nerveuse** — un **axone** (ou cylindraxe) et ses gaines.
 :::
 
+Pour observer les fibres, on **dilacère** un fragment de nerf dans du liquide de Ringer : on les écarte les unes des autres avec des aiguilles.
+
 ::: figure Un nerf contient des faisceaux ; une fibre est un axone entouré de gaines
 <svg viewBox="0 0 360 206">
 <title>Coupe d'un nerf avec trois faisceaux de fibres et schéma d'une fibre myélinisée vue en long</title>
@@ -228,7 +230,7 @@ Un nerf, à la coupe, ressemble-t-il à cela ?
 <circle cx="88" cy="141" r="3.2" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
 <circle cx="112" cy="54" r="8" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="112" cy="54" r="3" fill="#ffffff" stroke="#0f172a" stroke-width="1"/>
-<line x1="70" y1="72" x2="32" y2="22" stroke="#475569" stroke-width="1"/>
+<line x1="54" y1="51" x2="32" y2="22" stroke="#475569" stroke-width="1"/>
 <text x="8" y="16" text-anchor="start" font-size="11" fill="#0f172a">faisceau de fibres</text>
 <line x1="118" y1="50" x2="150" y2="22" stroke="#475569" stroke-width="1"/>
 <text x="152" y="18" text-anchor="start" font-size="11" fill="#0f172a">vaisseau sanguin</text>
@@ -326,7 +328,7 @@ Quelle est la cellule de base, et que font les autres ?
 <text x="234" y="144" text-anchor="middle" font-size="11" fill="#0f172a">axone</text>
 <line x1="345" y1="126" x2="330" y2="150" stroke="#475569" stroke-width="1"/>
 <text x="314" y="164" text-anchor="middle" font-size="11" fill="#0f172a">bouton terminal</text>
-<line x1="342" y1="62" x2="328" y2="30" stroke="#475569" stroke-width="1"/>
+<line x1="330" y1="78" x2="318" y2="30" stroke="#475569" stroke-width="1"/>
 <text x="302" y="22" text-anchor="middle" font-size="11" fill="#0f172a">arborisation terminale</text>
 </svg>
 :::
