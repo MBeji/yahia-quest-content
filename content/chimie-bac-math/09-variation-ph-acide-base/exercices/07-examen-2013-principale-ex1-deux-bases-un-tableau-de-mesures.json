@@ -23,7 +23,7 @@
         },
         {
           "id": "d",
-          "text": "B₂ est plus concentrée que B₁"
+          "text": "B₁ et B₂ sont deux bases faibles"
         }
       ],
       "correctOption": "a",
@@ -87,27 +87,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Au cours du dosage d'une monobase faible B₁ par un acide fort, l'équivalence est à V_A = 20 mL et le pH vaut 9,2 à V_A = 10 mL. Laquelle de ces bases est B₁ ? Données : pyridine C₅H₅NH⁺/C₅H₅N : pKₐ = 5,4 ; NH₄⁺/NH₃ : pKₐ = 9,2 ; C₂H₅NH₃⁺/C₂H₅NH₂ : pKₐ = 10,8.",
+      "prompt": "Au cours du dosage d'une monobase faible B₁ par un acide fort, le pH vaut 10,6 avant tout ajout, 9,2 à V_A = 10 mL et 5,5 à l'équivalence, V_A = 20 mL. Laquelle de ces bases est B₁, et pourquoi ? Données : pyridine C₅H₅NH⁺/C₅H₅N : pKₐ = 5,4 ; NH₄⁺/NH₃ : pKₐ = 9,2 ; C₂H₅NH₃⁺/C₂H₅NH₂ : pKₐ = 10,8.",
       "options": [
         {
           "id": "a",
-          "text": "la pyridine C₅H₅N"
+          "text": "la pyridine : pH = pKₐ à l'équivalence",
+          "misconceptionTag": "phys.ab.pka-lu-equivalence"
         },
         {
           "id": "b",
-          "text": "l'ammoniac NH₃"
+          "text": "l'ammoniac : pH = pKₐ à la demi-équivalence"
         },
         {
           "id": "c",
-          "text": "l'éthylamine C₂H₅NH₂"
+          "text": "l'éthylamine : pH ≈ pKₐ avant tout ajout"
         },
         {
           "id": "d",
-          "text": "aucune des trois bases proposées"
+          "text": "l'éthylamine : pH = pKₐ à la demi-équivalence"
         }
       ],
       "correctOption": "b",
-      "explanation": "V_A = 10 mL est la demi-équivalence : [B₁H⁺] = [B₁] et pH = pKₐ = 9,2. C'est le pKₐ du couple NH₄⁺/NH₃ : B₁ est l'ammoniac.",
+      "explanation": "V_A = 10 mL est la demi-équivalence : [B₁H⁺] = [B₁] et pH = pKₐ = 9,2, le pKₐ du couple NH₄⁺/NH₃ : B₁ est l'ammoniac. Ni le pH initial ni le pH à l'équivalence ne sont égaux au pKₐ.",
       "difficulty": 2
     },
     {
@@ -160,12 +161,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "On a versé 40 mL d'acide chlorhydrique de pH 2,3 dans 10 mL d'une solution d'une monobase, l'équivalence étant à 20 mL. Calculer le pH du mélange, arrondi au dixième, à 25 °C.",
+      "prompt": "On a versé 40 mL d'acide chlorhydrique de pH 2,3 dans 10 mL d'une solution d'une monobase, l'équivalence étant à 20 mL. Calculer la concentration [H₃O⁺] du mélange à 25 °C, exprimée en 10⁻³ mol·L⁻¹, arrondie au dixième.",
       "answerKey": {
-        "value": 2.7,
-        "tolerance": 0.05
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "10⁻³ mol·L⁻¹"
       },
-      "explanation": "L'excès d'acide est celui versé après l'équivalence : 20 mL, soit 10^(−2,3) × 20·10⁻³ = 1,0·10⁻⁴ mol, dans 50 mL : [H₃O⁺] = 2,0·10⁻³ mol·L⁻¹ et pH = 2,7 ✓. L'excès d'acide fort impose le pH, que la base dosée soit forte ou faible.",
+      "explanation": "L'excès d'acide est celui versé après l'équivalence : 20 mL, soit 10^(−2,3) × 20·10⁻³ = 1,0·10⁻⁴ mol, dans 50 mL : [H₃O⁺] = 2,0·10⁻³ mol·L⁻¹, soit 2 en 10⁻³ ✓, ce qui justifie le pH de 2,7 mesuré. L'excès d'acide fort impose le pH, que la base dosée soit forte ou faible.",
       "difficulty": 3
     }
   ]

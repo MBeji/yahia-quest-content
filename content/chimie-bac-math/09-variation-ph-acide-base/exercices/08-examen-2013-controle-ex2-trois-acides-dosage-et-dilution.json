@@ -97,7 +97,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On dilue au dixième les solutions S₁, S₂ et S₃ : le pH passe de 3,4 à 3,9, de 2,0 à 2,5 et de 2,0 à 3,0 respectivement. Que peut-on conclure sur A₁H et A₂H ?",
+      "prompt": "On dilue au dixième les solutions S₁, S₂ et S₃ : le pH passe de 3,4 à 3,9, de 2,0 à 2,5 et de 2,0 à 3,0 respectivement. Quelle conclusion sur A₁H et A₂H est correctement justifiée ?",
       "options": [
         {
           "id": "a",
@@ -122,24 +122,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, on dose par la même soude (concentration C_B) 20 mL de chacune des solutions S₁, S₂, S₃ des monoacides A₁H, A₂H, A₃H. Concentrations : C₁, C₂ = 2 C₃ et C₃ ; pH initiaux : 3,4 ; 2,0 ; 2,0 ; volumes équivalents V_BE : 10, 20 et 10 mL. On dilue au dixième les solutions S₁, S₂ et S₃ : le pH passe de 3,4 à 3,9, de 2,0 à 2,5 et de 2,0 à 3,0 respectivement. A₃H est un acide fort. Calculer la concentration C_B de la soude, exprimée en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "prompt": "À 25 °C, on dose par la même soude (concentration C_B) 20 mL de chacune des solutions S₁, S₂, S₃ des monoacides A₁H, A₂H, A₃H. Concentrations : C₁, C₂ = 2 C₃ et C₃ ; pH initiaux : 3,4 ; 2,0 ; 2,0 ; volumes équivalents V_BE : 10, 20 et 10 mL. A₃H est un acide fort. Calculer la concentration C_B de la soude, exprimée en 10⁻² mol·L⁻¹, arrondie au dixième.",
       "answerKey": {
         "value": 2.0,
         "tolerance": 0.05,
         "unit": "10⁻² mol·L⁻¹"
       },
       "explanation": "Pour l'acide fort, C₃ = 10⁻²·⁰ = 1,0·10⁻² mol·L⁻¹. À l'équivalence C₃·V_A = C_B·V_BE, donc C_B = 1,0·10⁻² × 20/10 = 2,0·10⁻² mol·L⁻¹, soit 2 en 10⁻² ✓.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "À 25 °C, on donne pKₐ = 2 pH + log C pour la solution S₁ d'un acide faible A₁H de concentration C₁ = 1,0·10⁻² mol·L⁻¹ et de pH 3,4. Calculer Kₐ₁, exprimée en 10⁻⁵, arrondie au dixième.",
-      "answerKey": {
-        "value": 1.6,
-        "tolerance": 0.1,
-        "unit": "10⁻⁵"
-      },
-      "explanation": "pKₐ₁ = 2 × 3,4 + log (10⁻²) = 6,8 − 2 = 4,8, donc Kₐ₁ = 10^(−4,8) = 1,6·10⁻⁵ ✓. La relation est applicable ici : τ_f = 10^(−3,4)/10⁻² = 0,040, inférieur à 0,05.",
       "difficulty": 3
     },
     {
@@ -163,7 +152,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "τ_f = [H₃O⁺]/C : pour A₂H, 10⁻²/2·10⁻² = 0,5 ; pour A₁H, 10^(−3,4)/10⁻² = 0,040. A₂H est beaucoup plus ionisé, même à concentration plus grande : il est plus fort. La relation pKₐ = 2 pH + log C ne doit pas être employée pour A₂H, dont τ_f n'est pas petit.",
+      "explanation": "τ_f = [H₃O⁺]/C : pour A₂H, 10⁻²/2·10⁻² = 0,5 ; pour A₁H, 10^(−3,4)/10⁻² = 0,040. A₂H est beaucoup plus ionisé, même à concentration plus grande : il est plus fort. Le sujet applique pKₐ = 2 pH + log C aux deux acides et trouve Kₐ₁ = 1,6·10⁻⁵ et Kₐ₂ = 5,0·10⁻³ : la conclusion est la même, bien que la relation sorte de son domaine pour A₂H, dont τ_f n'est pas petit.",
       "difficulty": 3
     }
   ]

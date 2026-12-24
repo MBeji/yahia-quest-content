@@ -68,23 +68,22 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un déboucheur à base de soude est dilué 50 fois ; 20,0 mL de la solution diluée sont dosés par de l'acide chlorhydrique à 0,10 mol·L⁻¹ : V_E = 18,0 mL. Calculer la concentration massique en soude du déboucheur d'origine, en g·L⁻¹, arrondie à l'unité ; M(NaOH) = 40 g·mol⁻¹.",
+      "prompt": "On veut doser un vinaigre à 7,5° (7,5 g d'acide éthanoïque dans 100 mL ; M = 60 g·mol⁻¹). Après dilution, on en prélèvera 20,0 mL, et l'on veut que l'équivalence tombe à V_E = 10,0 mL avec de la soude à 0,10 mol·L⁻¹. Calculer le facteur de dilution à choisir.",
       "answerKey": {
-        "value": 180,
-        "tolerance": 1,
-        "unit": "g·L⁻¹"
+        "value": 25,
+        "tolerance": 0.2
       },
-      "explanation": "C_dil = 0,10 × 18,0/20,0 = 9,0·10⁻² mol·L⁻¹, donc C₀ = 50 × 9,0·10⁻² = 4,5 mol·L⁻¹ et C_m = 4,5 × 40 = 180 g·L⁻¹ ✓. Oublier la dilution donnerait 3,6 g·L⁻¹.",
+      "explanation": "7,5° correspond à 75 g·L⁻¹, soit C₀ = 75/60 = 1,25 mol·L⁻¹. La solution diluée doit avoir C_dil = 0,10 × 10,0/20,0 = 0,050 mol·L⁻¹. Le facteur de dilution vaut F = 1,25/0,050 = 25 ✓.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "On ajoute 5,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ à 25,0 mL d'ammoniac à 0,10 mol·L⁻¹ ; pKₐ(NH₄⁺/NH₃) = 9,25. Calculer le pH du mélange, arrondi au centième.",
+      "prompt": "Au cours du dosage de l'acide éthanoïque (pKₐ = 4,75) par la soude, le pH-mètre affiche 5,23. Calculer le rapport [CH₃CO₂⁻]/[CH₃CO₂H] dans le mélange, arrondi au dixième.",
       "answerKey": {
-        "value": 9.85,
-        "tolerance": 0.02
+        "value": 3.0,
+        "tolerance": 0.1
       },
-      "explanation": "L'acide, limitant, forme 0,50 mmol de NH₄⁺ et il reste 2,5 − 0,50 = 2,0 mmol de NH₃. Alors pH = pKₐ + log (2,0/0,50) = 9,25 + 0,60 = 9,85 ✓.",
+      "explanation": "pH = pKₐ + log ([CH₃CO₂⁻]/[CH₃CO₂H]), donc ce rapport vaut 10^(5,23 − 4,75) = 10^(0,48) = 3,0, soit un rapport de 3 ✓ : les trois quarts de l'acide initial ont été transformés.",
       "difficulty": 2
     },
     {
@@ -147,28 +146,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un dosage d'acide faible par la soude a son équivalence pour V_E = 16 mL. Avant le dosage, on ajoute 50 mL d'eau distillée dans le bécher. Que deviennent V_E et le pH à la demi-équivalence ?",
+      "prompt": "On dose 20 mL d'acide chlorhydrique par de la potasse ; V_E = 20 mL. Un indicateur passe du rouge à l'orange à 16 mL, puis de l'orange au jaune à 19,5 mL. Est-il convenable pour ce dosage ?",
       "options": [
         {
           "id": "a",
-          "text": "V_E augmente et le pH reste égal au pKₐ",
-          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
+          "text": "Oui : sa teinte change bien au cours du dosage"
         },
         {
           "id": "b",
-          "text": "V_E reste 16 mL et le pH reste égal au pKₐ"
+          "text": "Non : son virage s'achève avant l'équivalence"
         },
         {
           "id": "c",
-          "text": "V_E reste 16 mL et le pH devient supérieur au pKₐ"
+          "text": "Oui : il est jaune une fois l'équivalence atteinte"
         },
         {
           "id": "d",
-          "text": "V_E augmente et le pH devient supérieur au pKₐ"
+          "text": "Non : sa teinte sensible devrait être le vert"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'eau n'apporte ni ne retire d'acide : la même quantité de soude est nécessaire, V_E reste 16 mL. À la demi-équivalence, [acide] = [base] quel que soit le volume, donc pH = pKₐ.",
+      "explanation": "Pour un acide fort dosé par une base forte, pH_E = 7. L'indicateur a fini de virer à 19,5 mL, avant l'équivalence : sa zone de virage est sous 7 et ne contient pas pH_E. Il ne suffit pas qu'une teinte change, et la teinte sensible dépend de l'indicateur.",
       "difficulty": 2
     }
   ]
