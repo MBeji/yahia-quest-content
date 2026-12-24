@@ -64,13 +64,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un moteur 400 V / 690 V a un courant nominal de 15,2 A en triangle et Id/In = 7 en démarrage direct (valeurs d'illustration). Calculer le courant de ligne au démarrage en étoile-triangle, en ampères, arrondi au dixième.",
+      "prompt": "Un moteur 400 V / 690 V absorbe 60 A en ligne au démarrage direct, couplé en triangle (valeur d'illustration). Par combien le courant qui traverse chaque enroulement est-il divisé quand on démarre en étoile ? Arrondir au centième.",
       "answerKey": {
-        "value": 35.5,
-        "tolerance": 0.1,
-        "unit": "A"
+        "value": 1.73,
+        "tolerance": 0.02
       },
-      "explanation": "Direct : Id = 7 × 15,2 = 106,4 A. En étoile : 106,4 / 3 ≈ 35,5 A.",
+      "explanation": "Triangle : J = 60 / √3 ≈ 34,6 A. Étoile : I = 60 / 3 = 20 A et J = I = 20 A. Rapport : 34,6 / 20 ≈ 1,73.",
       "difficulty": 3
     },
     {

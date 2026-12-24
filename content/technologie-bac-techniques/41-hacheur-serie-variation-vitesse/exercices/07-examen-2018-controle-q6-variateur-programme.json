@@ -62,75 +62,38 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. L'écran affiche Umoy en ligne 1 et Alpha en ligne 2. Associe chaque besoin à l'instruction qui convient (Lcd_Out et Lcd_Chr reçoivent la ligne puis la colonne).",
+      "type": "multi",
+      "prompt": "Chariot d'une ligne de films plastiques : un PIC 16F876A commande le hacheur du moteur M1 en MikroPascal. L'écran doit porter 'Umoy=' au début de la ligne 1 et l'unité 'V' en colonne 9 de cette ligne ; sur la ligne 2, 'Alpha=' au début, la chaîne Aff_Alpha en colonne 7 et '%' en colonne 10. Coche les instructions exactes.",
       "options": [
         {
-          "id": "l1",
-          "text": "Texte 'Umoy=' en ligne 1, colonne 1"
-        },
-        {
-          "id": "l2",
-          "text": "Unité 'V' en ligne 1, colonne 9"
-        },
-        {
-          "id": "l3",
-          "text": "Texte 'Alpha=' en ligne 2, colonne 1"
-        },
-        {
-          "id": "l4",
-          "text": "Caractère '%' en ligne 2, colonne 10"
-        },
-        {
-          "id": "l5",
-          "text": "Chaîne Aff_Alpha en ligne 2, colonne 7"
-        },
-        {
-          "id": "r1",
+          "id": "a",
           "text": "lcd_out(1,1,'Umoy=');"
         },
         {
-          "id": "r2",
-          "text": "lcd_out(1,9,'V');"
+          "id": "b",
+          "text": "lcd_out(9,1,'V');"
         },
         {
-          "id": "r3",
+          "id": "c",
           "text": "lcd_out(2,1,'Alpha=');"
         },
         {
-          "id": "r4",
-          "text": "lcd_chr(2,10,'%');"
+          "id": "d",
+          "text": "lcd_chr(10,2,'%');"
         },
         {
-          "id": "r5",
+          "id": "e",
           "text": "lcd_out(2,7,Aff_Alpha);"
         }
       ],
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r1"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r3"
-          ],
-          [
-            "l4",
-            "r4"
-          ],
-          [
-            "l5",
-            "r5"
-          ]
+        "correct": [
+          "a",
+          "c",
+          "e"
         ]
       },
-      "explanation": "Le premier nombre est la ligne, le second la colonne. Lcd_Chr écrit un seul caractère, Lcd_Out une chaîne.",
+      "explanation": "Le premier nombre est la ligne, le second la colonne. L'unité s'écrit donc lcd_out(1,9,'V'); et le pourcentage lcd_chr(2,10,'%');.",
       "difficulty": 2
     },
     {
