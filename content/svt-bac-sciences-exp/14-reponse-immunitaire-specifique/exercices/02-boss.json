@@ -1,0 +1,157 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : De l'antigène à la cible",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes de la destruction d'une cellule infectée par un LT cytotoxique.",
+      "options": [
+        {
+          "id": "d",
+          "text": "La perforine se polymérise et forme des canaux"
+        },
+        {
+          "id": "a",
+          "text": "Le TCR du LTc se lie au complexe HLA I + peptide de la cible"
+        },
+        {
+          "id": "e",
+          "text": "L'eau entre par les canaux et la cible éclate"
+        },
+        {
+          "id": "b",
+          "text": "Le LTc déverse par exocytose perforine et enzymes"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La reconnaissance déclenche l'exocytose ; la perforine libérée se polymérise en canaux ; l'eau et les enzymes y passent, d'où la lyse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un LB activé subit 6 divisions successives, sans mort cellulaire. Les trois quarts des cellules obtenues deviennent des plasmocytes, les autres des LB à mémoire (données d'illustration). Combien de LB à mémoire obtient-on ?",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "6 divisions donnent 2⁶ = 64 cellules. Un quart reste en mémoire : 64 ÷ 4 = 16 LB à mémoire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après une injection d'antigène, on suit trois grandeurs (document). Quelle lecture est juste ?<svg viewBox=\"0 0 340 182\">\n<title>Trois courbes au cours du temps après une injection d'antigène</title>\n<line x1=\"40\" y1=\"130\" x2=\"315.2\" y2=\"130.0\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"320.0,130.0 312.8,126.5 312.8,133.5\" fill=\"#0f172a\"/>\n<line x1=\"40\" y1=\"130\" x2=\"40.0\" y2=\"18.8\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,14.0 36.5,21.2 43.5,21.2\" fill=\"#0f172a\"/>\n<text x=\"180\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">temps</text>\n<text x=\"22\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" transform=\"rotate(-90 22 72)\">quantité</text>\n<polyline points=\"40,128 70,40 110,95 160,105 230,115 310,126\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text x=\"92\" y=\"34\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#15803d\">antigène libre</text>\n<polyline points=\"40,128 80,124 120,60 160,35 210,38 250,70 310,95\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/>\n<text x=\"175\" y=\"24\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#1d4ed8\">complexe Ag-Ac</text>\n<polyline points=\"40,124 100,120 140,95 190,45 210,42 260,55 310,75\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"2 4\"/>\n<text x=\"265\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#b91c1c\">phagocytose</text>\n<text x=\"180\" y=\"164\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#475569\">antigène injecté au temps 0 (données d'illustration)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La phagocytose précède les complexes : c'est elle qui les fabrique"
+        },
+        {
+          "id": "b",
+          "text": "Les complexes détruisent seuls l'antigène, la phagocytose ne joue aucun rôle",
+          "misconceptionTag": "bio.immun.anticorps-detruit-antigene"
+        },
+        {
+          "id": "c",
+          "text": "La phagocytose empêche dès le début la formation des complexes"
+        },
+        {
+          "id": "d",
+          "text": "La phagocytose s'accélère une fois les complexes immuns formés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les complexes montent d'abord, puis la phagocytose : les anticorps fixés sur l'antigène facilitent sa capture (opsonisation). Ils ne le détruisent pas seuls.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le liquide d'une culture de LT activés fait proliférer des LB déjà activés par un antigène. On masque d'abord les récepteurs à l'IL2 de ces LB (données d'illustration). Qu'attendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peu de prolifération : le messager doit se fixer sur son récepteur"
+        },
+        {
+          "id": "b",
+          "text": "Prolifération intacte : l'antigène du liquide suffit à les multiplier",
+          "misconceptionTag": "bio.immun.interleukine-comme-anticorps"
+        },
+        {
+          "id": "c",
+          "text": "Prolifération intacte : le messager venu du macrophage suffit",
+          "misconceptionTag": "bio.immun.interleukines-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Peu de prolifération : le récepteur masqué devait capter l'antigène",
+          "misconceptionTag": "bio.immun.interleukine-comme-anticorps"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'IL2 sécrétée par les LT4 activés agit en se fixant sur un récepteur des lymphocytes activés ; masqué, ce récepteur ne transmet plus le signal.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des macrophages, des LT4, des LT8 et des LB d'un sujet sont cultivés avec une toxine dissoute. On ajoute un anticorps qui masque les molécules HLA de classe II (données d'illustration). Qu'attend-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les LT4 ne sont plus activés, mais la production d'anticorps reste normale",
+          "misconceptionTag": "bio.immun.cooperation-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Les LT8 ne sont plus activés, et la production d'anticorps chute",
+          "misconceptionTag": "bio.immun.hla-classe-lt-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Les LT4 ne sont plus activés, et la production d'anticorps chute"
+        },
+        {
+          "id": "d",
+          "text": "Les LT8 ne sont plus activés, mais la production d'anticorps reste normale",
+          "misconceptionTag": "bio.immun.hla-classe-lt-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le LT4 lit le peptide sur HLA II. Masqué, ce HLA empêche son activation : sans IL2, les LB prolifèrent et se différencient très peu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez un animal, on détruit sélectivement les LT4, puis on l'infecte avec un virus. Que devient la réponse spécifique (données d'illustration) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peu d'anticorps, mais des LTc aussi nombreux que d'habitude",
+          "misconceptionTag": "bio.immun.interleukines-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Peu d'anticorps et peu de LT cytotoxiques"
+        },
+        {
+          "id": "c",
+          "text": "Des anticorps normaux, mais peu de LT cytotoxiques",
+          "misconceptionTag": "bio.immun.cooperation-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Des anticorps et des LTc en quantité habituelle",
+          "misconceptionTag": "bio.immun.cooperation-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'IL2 des LT4 activés fait proliférer et différencier les LB comme les LT8 : sans LT4, les deux voies sont très affaiblies.",
+      "difficulty": 3
+    }
+  ]
+}
