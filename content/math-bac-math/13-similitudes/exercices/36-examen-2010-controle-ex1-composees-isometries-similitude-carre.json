@@ -31,6 +31,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "ABCD est un carré de centre O tel que (AB⃗, AD⃗) ≡ π/2 [2π] ; I est le milieu de [AB]. S est la similitude directe de centre B qui transforme D en A. Quels sont le rapport et l'angle de S ? <svg viewBox=\"-25 0 250 200\"><path d=\"M25.0 175.0 L175.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 175.0 L175.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 25.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 25.0 L25.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"175.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"188.5\" text-anchor=\"middle\">A</text><text x=\"185.0\" y=\"188.5\" text-anchor=\"middle\">B</text><text x=\"185.0\" y=\"21.5\" text-anchor=\"middle\">C</text><text x=\"15.0\" y=\"21.5\" text-anchor=\"middle\">D</text><text x=\"110.0\" y=\"98.5\" text-anchor=\"middle\">O</text><text x=\"100.0\" y=\"192.5\" text-anchor=\"middle\">I</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "rapport √2/2 et angle −π/4"
+        },
+        {
+          "id": "b",
+          "text": "rapport √2 et angle π/4"
+        },
+        {
+          "id": "c",
+          "text": "rapport √2 et angle −π/4"
+        },
+        {
+          "id": "d",
+          "text": "rapport √2/2 et angle π/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le rapport vaut BA/BD = √2/2. L'angle est (BD⃗, BA⃗) : BD⃗ pointe en haut à gauche (135°) et BA⃗ à gauche (180°), soit +π/4.",
+      "difficulty": 2
+    },
+    {
       "prompt": "ABCD est un carré de centre O tel que (AB⃗, AD⃗) ≡ π/2 [2π] ; I est le milieu de [AB]. S_Δ désigne la symétrie orthogonale d'axe Δ, t_u la translation de vecteur u⃗. Quelle est la nature de S_(BC) ∘ S_(BD) ∘ t_(BD) ? <svg viewBox=\"-25 0 250 200\"><path d=\"M25.0 175.0 L175.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 175.0 L175.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 25.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 25.0 L25.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"175.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"188.5\" text-anchor=\"middle\">A</text><text x=\"185.0\" y=\"188.5\" text-anchor=\"middle\">B</text><text x=\"185.0\" y=\"21.5\" text-anchor=\"middle\">C</text><text x=\"15.0\" y=\"21.5\" text-anchor=\"middle\">D</text><text x=\"110.0\" y=\"98.5\" text-anchor=\"middle\">O</text><text x=\"100.0\" y=\"192.5\" text-anchor=\"middle\">I</text></g></svg>",
       "options": [
         {
@@ -100,30 +124,6 @@
       ],
       "correctOption": "a",
       "explanation": "La somme des angles est nulle : r₁ ∘ r₂ est une translation. Il suffit d'une image : r₂(C) = C, puis r₁(C) = B (un quart de tour indirect autour de O). La translation a pour vecteur CB⃗ ; AD⃗ est son opposé.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "ABCD est un carré de centre O tel que (AB⃗, AD⃗) ≡ π/2 [2π] ; I est le milieu de [AB]. S est la similitude directe de centre B qui transforme D en A. Quels sont le rapport et l'angle de S ? <svg viewBox=\"-25 0 250 200\"><path d=\"M25.0 175.0 L175.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 175.0 L175.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M175.0 25.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 25.0 L25.0 175.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"175.0\" r=\"3.6\"/><circle cx=\"175.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"100.0\" cy=\"175.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"188.5\" text-anchor=\"middle\">A</text><text x=\"185.0\" y=\"188.5\" text-anchor=\"middle\">B</text><text x=\"185.0\" y=\"21.5\" text-anchor=\"middle\">C</text><text x=\"15.0\" y=\"21.5\" text-anchor=\"middle\">D</text><text x=\"110.0\" y=\"98.5\" text-anchor=\"middle\">O</text><text x=\"100.0\" y=\"192.5\" text-anchor=\"middle\">I</text></g></svg>",
-      "options": [
-        {
-          "id": "a",
-          "text": "rapport √2/2 et angle −π/4"
-        },
-        {
-          "id": "b",
-          "text": "rapport √2 et angle π/4"
-        },
-        {
-          "id": "c",
-          "text": "rapport √2 et angle −π/4"
-        },
-        {
-          "id": "d",
-          "text": "rapport √2/2 et angle π/4"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le rapport vaut BA/BD = √2/2. L'angle est (BD⃗, BA⃗) : BD⃗ pointe en haut à gauche (135°) et BA⃗ à gauche (180°), soit +π/4.",
       "difficulty": 3
     },
     {
