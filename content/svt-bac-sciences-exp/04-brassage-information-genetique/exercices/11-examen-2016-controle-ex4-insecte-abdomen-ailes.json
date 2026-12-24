@@ -15,7 +15,8 @@
         },
         {
           "id": "b",
-          "text": "A₁ et A₂ sont codominants ; B₁ domine B₂"
+          "text": "A₂ domine A₁ ; B₂ domine B₁",
+          "misconceptionTag": "bio.heredite.dominance-inversee"
         },
         {
           "id": "c",
@@ -23,11 +24,10 @@
         },
         {
           "id": "d",
-          "text": "A₂ domine A₁ ; B₂ domine B₁",
-          "misconceptionTag": "bio.heredite.dominance-inversee"
+          "text": "A₁ et A₂ sont codominants ; B₁ domine B₂"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "La couleur de la F1 est intermédiaire entre celles des deux lignées : aucun des deux allèles A ne domine. Pour les ailes, la F1 ressemble à N₂ : B₁ (ailes) domine B₂.",
       "difficulty": 2
     },
@@ -78,7 +78,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "N₁ est A₁//A₁ B₂//B₂ et n'apporte que A₁ B₂. Le descendant légèrement coloré et ailé reçoit de la F1 le gamète A₂B₁, qui représente 1/4 des gamètes si les gènes sont indépendants.",
+      "explanation": "N₁ est A₁//A₁ B₂//B₂ et n'apporte que A₁ B₂. Le descendant légèrement coloré et ailé reçoit de la F1 le gamète A₂B₁, qui représente 1/4 des gamètes, soit 25 %, si les gènes sont indépendants.",
       "difficulty": 3
     },
     {
@@ -108,7 +108,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Chez un insecte, le couple (A₁, A₂) gouverne la couleur de l'abdomen (A₁ : coloré ; A₂ : incolore) et le couple (B₁, B₂) les ailes (B₁ : présentes ; B₂ : absentes). Une F1 A₁B₂//A₂B₁, avec 10 % de recombinaison, est croisée avec un individu A₁B₂//A₁B₂. Quelle part des descendants a un abdomen légèrement coloré et pas d'ailes ?",
+      "prompt": "Chez un insecte, le couple (A₁, A₂) gouverne la couleur de l'abdomen (A₁ : coloré ; A₂ : incolore) et le couple (B₁, B₂) les ailes (B₁ : présentes ; B₂ : absentes). La lignée N₁ (abdomen coloré, sans ailes) croisée avec la lignée N₂ (abdomen incolore, ailée) donne une F1 à abdomen légèrement coloré et ailée. Des individus F1 croisés avec N₁ donnent 45 % de descendants à abdomen légèrement coloré et ailés.\nDans ce même croisement F1 × N₁, quelle part des descendants a un abdomen légèrement coloré et pas d'ailes ?",
       "options": [
         {
           "id": "a",
@@ -121,8 +121,7 @@
         },
         {
           "id": "c",
-          "text": "10 %",
-          "misconceptionTag": "bio.brassage.recombinaison-une-seule-classe"
+          "text": "10 %"
         },
         {
           "id": "d",
@@ -131,7 +130,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Ces descendants reçoivent A₂B₂ de la F1 et A₁B₂ de l'autre parent. A₂B₂ est un gamète recombiné : 10 % / 2 = 5 %.",
+      "explanation": "La F1 forme ses deux gamètes parentaux en parts égales, 45 % chacun. Les deux recombinés se partagent les 10 % restants. Les descendants légèrement colorés sans ailes reçoivent le recombiné A₂B₂ : 5 %.",
       "difficulty": 3
     }
   ]

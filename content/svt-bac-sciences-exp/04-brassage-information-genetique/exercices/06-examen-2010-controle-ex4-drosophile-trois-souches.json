@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2010 contrôle · Exercice 4 ⭐⭐⭐ : Une souche testeur, trois souches sauvages",
+  "title": "🏛️ Bac 2010 contrôle · Exercice 4 ⭐⭐⭐ : Une souche M croisée avec trois souches",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "Gris domine ébène, et soies normales dominent soies courtes"
+          "text": "Ébène domine gris, et soies courtes dominent soies normales"
         },
         {
           "id": "c",
@@ -25,35 +25,35 @@
         },
         {
           "id": "d",
-          "text": "Ébène domine gris, et soies courtes dominent soies normales"
+          "text": "Gris domine ébène, et soies normales dominent soies courtes"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Couleur : dans M × S1, M est ébène et toute la descendance est grise, donc gris domine. Soies : dans M × S2, M a les soies courtes et toute la descendance a des soies normales, donc normales dominent courtes.",
       "difficulty": 2
     },
     {
-      "prompt": "Chez la drosophile, la souche M a le corps ébène et les soies courtes ; les souches S1, S2 et S3 ont le corps gris et les soies normales.\nM × S1 donne 50 % gris à soies normales et 50 % gris à soies courtes. M × S2 donne 50 % gris à soies normales et 50 % ébène à soies normales. On note G (gris), e (ébène), N (soies normales) et c (soies courtes). Les deux couples d'allèles sont portés par la même paire de chromosomes. Quels sont les génotypes de S1 et de S2 ?",
+      "prompt": "Chez la drosophile, la souche M a le corps ébène et les soies courtes ; les souches S1, S2 et S3 ont le corps gris et les soies normales.\nM × S1 donne 50 % gris à soies normales et 50 % gris à soies courtes. M × S2 donne 50 % gris à soies normales et 50 % ébène à soies normales. On note G (gris), e (ébène), N (soies normales) et c (soies courtes).\nQuels sont les génotypes de S1 et de S2 (notation d'allèles, sans préjuger de la localisation) ?",
       "options": [
         {
           "id": "a",
-          "text": "S1 : G N//e N ; S2 : G N//G c"
+          "text": "S1 : Ge NN ; S2 : GG Nc"
         },
         {
           "id": "b",
-          "text": "S1 : G N//G N ; S2 : G N//e c"
+          "text": "S1 : GG NN ; S2 : Ge Nc"
         },
         {
           "id": "c",
-          "text": "S1 : G N//G c ; S2 : G N//e N"
+          "text": "S1 : GG Nc ; S2 : Ge NN"
         },
         {
           "id": "d",
-          "text": "S1 : G N//e c ; S2 : G N//e c"
+          "text": "S1 : Ge Nc ; S2 : Ge Nc"
         }
       ],
       "correctOption": "c",
-      "explanation": "M est double récessive : e c//e c. S1 ne donne que des gris (S1 est G//G) mais deux sortes de soies (N//c) : G N//G c. S2 ne donne que des soies normales (N//N) mais deux couleurs (G//e) : G N//e N.",
+      "explanation": "M est double récessive : ee cc. S1 ne donne que des gris (GG) mais deux sortes de soies (Nc) : GG Nc. S2 ne donne que des soies normales (NN) mais deux couleurs (Ge) : Ge NN.",
       "difficulty": 3
     },
     {
@@ -61,13 +61,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ils sont indépendants, puisque quatre phénotypes apparaissent",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+          "text": "Ils sont indépendants, puisque quatre phénotypes apparaissent"
         },
         {
           "id": "b",
-          "text": "Ils sont indépendants, puisque les classes s'égalisent deux à deux",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+          "text": "Ils sont indépendants, puisque les classes s'égalisent deux à deux"
         },
         {
           "id": "c",
@@ -96,8 +94,7 @@
         },
         {
           "id": "c",
-          "text": "G//e N//c",
-          "misconceptionTag": "bio.brassage.lies-traites-en-independants"
+          "text": "G//e N//c"
         },
         {
           "id": "d",
@@ -131,16 +128,16 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Chez le mâle de la drosophile, il ne se produit pas de crossing-over : il ne formerait que les gamètes parentaux G c et e N. Les 50 descendants recombinés montrent que S3 est une femelle.",
+      "explanation": "Chez le mâle de la drosophile, il ne se produit pas de crossing-over : il ne formerait que des gamètes parentaux. Les 50 descendants recombinés montrent que S3 est une femelle.",
       "difficulty": 3
     },
     {
       "type": "ordering",
-      "prompt": "Une drosophile femelle S3, de génotype G c//e N (G : gris, e : ébène, N : soies normales, c : soies courtes), forme un gamète G N. Range les événements de la méiose qui y conduisent.",
+      "prompt": "Chez la drosophile, la souche M a le corps ébène et les soies courtes ; les souches S1, S2 et S3 ont le corps gris et les soies normales.\nLe croisement M × S3 donne 226 gris à soies courtes, 224 ébène à soies normales, 24 gris à soies normales et 26 ébène à soies courtes.\nRange les événements de la méiose de S3 qui conduisent au gamète à l'origine des descendants [gris, soies normales].",
       "options": [
         {
           "id": "a",
-          "text": "La 2e division sépare les chromatides : un gamète reçoit G N"
+          "text": "La 2e division sépare les chromatides : un gamète reçoit une chromatide recombinée"
         },
         {
           "id": "b",
@@ -163,7 +160,7 @@
           "a"
         ]
       },
-      "explanation": "Après la réplication, les homologues s'apparient (prophase I) ; le crossing-over produit des chromatides G N et e c ; l'anaphase I sépare les homologues ; la 2e division sépare enfin les chromatides, et chaque gamète n'en reçoit qu'une.",
+      "explanation": "Après la réplication, les homologues s'apparient (prophase I) ; le crossing-over produit des chromatides recombinées ; l'anaphase I sépare les homologues ; la 2e division sépare enfin les chromatides, et chaque gamète n'en reçoit qu'une.",
       "difficulty": 3
     }
   ]
