@@ -1,0 +1,180 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Choisir le bon défenseur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre l'histoire d'un lymphocyte T, de sa naissance à sa rencontre avec l'antigène.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stockage de la cellule compétente dans un ganglion"
+        },
+        {
+          "id": "b",
+          "text": "Naissance d'une cellule pré-T dans la moelle osseuse"
+        },
+        {
+          "id": "c",
+          "text": "Reconnaissance d'un épitope présenté au ganglion"
+        },
+        {
+          "id": "d",
+          "text": "Migration de la cellule pré-T vers le thymus"
+        },
+        {
+          "id": "e",
+          "text": "Acquisition du récepteur TCR dans le thymus"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La cellule naît dans la moelle, gagne le thymus, y acquiert son TCR (immunocompétence), rejoint un organe secondaire et y reconnaît enfin l'épitope présenté par une cellule présentatrice.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au jour 0, des souris reçoivent des globules rouges de mouton (pic de LB : 80 000 au jour 6). Au jour 30, le lot 1 en reçoit encore (pic : 700 000 au jour 34) ; le lot 2 reçoit des globules rouges de lapin. Qu'attendre pour le lot 2 (données d'illustration) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un pic bien plus haut : la mémoire acquise vaut pour tous les globules rouges",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Un pic proche du premier : la mémoire acquise vise les antigènes du mouton"
+        },
+        {
+          "id": "c",
+          "text": "Un pic proche du premier : le premier contact n'a laissé aucune mémoire"
+        },
+        {
+          "id": "d",
+          "text": "Aucun pic : la rate ne répond plus qu'à l'antigène rencontré d'abord",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La mémoire est spécifique : les globules de lapin portent d'autres antigènes, c'est pour eux un premier contact, avec un pic modeste. Le lot 1 montre pourtant qu'une mémoire existe bien pour le mouton.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un clone de LT d'une souris de lignée A se lie aux cellules de lignée A infectées par le virus V. Il ne se lie ni aux cellules A saines, ni aux cellules B infectées par V, ni aux cellules A infectées par le virus W. Que reconnaît-il (données d'illustration) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le virus V, quelle que soit la cellule qui le porte en surface",
+          "misconceptionTag": "bio.immun.tcr-antigene-libre"
+        },
+        {
+          "id": "b",
+          "text": "Toute cellule de la lignée A, par ses seules molécules du CMH"
+        },
+        {
+          "id": "c",
+          "text": "Toute cellule infectée de la lignée A, quel que soit le virus en cause",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Un peptide de V présenté par les molécules du CMH de la lignée A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut à la fois le peptide de V (rien sur les cellules saines ni avec W) et les molécules du CMH de la lignée A (rien sur les cellules B) : c'est la double reconnaissance.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une enzyme sépare la tige (Fc) d'un anticorps antibactérien de ses deux bras, qui restent intacts. Que peuvent encore faire ces fragments ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se fixer sur la bactérie, sans faciliter sa phagocytose"
+        },
+        {
+          "id": "b",
+          "text": "Se fixer sur la bactérie et faciliter sa phagocytose",
+          "misconceptionTag": "bio.immun.parties-anticorps-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Faciliter sa phagocytose, sans se fixer sur la bactérie",
+          "misconceptionTag": "bio.immun.parties-anticorps-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Ni se fixer sur la bactérie ni faciliter sa phagocytose",
+          "misconceptionTag": "bio.immun.parties-anticorps-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les sites anticorps sont au bout des bras : la fixation reste possible. L'accrochage au récepteur du phagocyte passe par le Fc : sans lui, pas d'opsonisation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Contre le germe P, seuls les lymphocytes T d'un animal immunisé protègent un receveur ; contre le germe Q, seul son sérum protège. Un receveur neuf reçoit le sérum d'un animal immunisé contre P et les lymphocytes T d'un animal immunisé contre Q. Que prévoir (données d'illustration) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il résiste à P comme à Q : il a reçu à la fois du sérum et des lymphocytes T",
+          "misconceptionTag": "bio.immun.effecteur-humoral-cellulaire-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Il résiste à P seulement : le sérum transféré vient d'un animal immunisé contre P",
+          "misconceptionTag": "bio.immun.effecteur-humoral-cellulaire-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Il succombe à P comme à Q : aucun des deux transferts n'apporte le bon effecteur"
+        },
+        {
+          "id": "d",
+          "text": "Il résiste à Q seulement : les lymphocytes T viennent d'un animal immunisé contre Q",
+          "misconceptionTag": "bio.immun.effecteur-humoral-cellulaire-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Contre P il faut des lymphocytes anti-P, contre Q il faut le sérum anti-Q. Or le receveur a reçu le sérum anti-P et les lymphocytes anti-Q : ni l'un ni l'autre ne convient.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une souris irradiée, au thymus intact, reçoit la moelle d'une souris portant un marqueur chromosomique. Plus tard, ses lymphocytes T portent ce marqueur. Quelle conclusion tirer (données d'illustration) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces LT sont nés dans le thymus, la moelle ne donnant que des LB",
+          "misconceptionTag": "bio.immun.naissance-maturation-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Ces LT proviennent de la moelle greffée et ont mûri dans le thymus"
+        },
+        {
+          "id": "c",
+          "text": "Ces LT ont acquis leur immunocompétence dans la moelle greffée seule",
+          "misconceptionTag": "bio.immun.naissance-maturation-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Ces LT sont des LB de la moelle greffée, transformés dans la rate",
+          "misconceptionTag": "bio.immun.organes-primaires-secondaires-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le marqueur montre que les cellules viennent de la moelle du donneur ; elles deviennent des LT en passant par le thymus. La moelle donne la naissance, le thymus l'immunocompétence.",
+      "difficulty": 3
+    }
+  ]
+}
