@@ -1,0 +1,145 @@
+{
+  "title": "🏛️ Bac 2010 principale · Cadreuse ⭐⭐ : un tour de couteau en trois étapes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Quelle condition fait passer de X1 à X2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(X1=1) and (PortA.0=0) and (PortA.1=1)"
+        },
+        {
+          "id": "b",
+          "text": "(X1=1) and (PortA.0=1) and (PortA.1=1)"
+        },
+        {
+          "id": "c",
+          "text": "(X1=1) and (PortA.0=1) or (PortA.1=1)"
+        },
+        {
+          "id": "d",
+          "text": "(X1=1) and (PortB.0=1) and (PortB.1=1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La réceptivité Sp · X20 exige Sp actionné (RA0 à 1) et la fin de pliage (RA1 à 1), étape X1 active. Les broches RB0 et RB1 sont des sorties.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Quelle condition fait passer de X2 à X3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(X2=1) and (PortA.0=1)"
+        },
+        {
+          "id": "b",
+          "text": "(X2=1) and (PortA.1=0)"
+        },
+        {
+          "id": "c",
+          "text": "(X2=1) and (PortA.0=0)"
+        },
+        {
+          "id": "d",
+          "text": "(X2=1) and (PortA.1=1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Depuis X2, la réceptivité /Sp est vraie quand le capteur Sp est relâché : RA0 vaut 0. RA1 porte l'information de fin de pliage, qui n'intervient pas ici.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Au repos, le couteau actionne Sp. Remets le cycle de coupe dans l'ordre à partir de la fin du pliage.",
+      "options": [
+        {
+          "id": "d",
+          "text": "Le couteau revient et actionne Sp : Mt3 s'arrête, HV s'allume"
+        },
+        {
+          "id": "b",
+          "text": "Mt3 démarre, KM3 est alimenté"
+        },
+        {
+          "id": "a",
+          "text": "X20 signale que le pliage est fini"
+        },
+        {
+          "id": "c",
+          "text": "Le couteau quitte Sp, Mt3 continue de tourner"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "X20 avec Sp actionné lance Mt3 ; le couteau libère Sp (étape 32) ; il le réactionne à la fin de la coupe, ce qui ramène à l'étape 30 et arrête le moteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Quelle écriture commande correctement KM3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if (X2=1) or (X3=1) then PortB.1:=1 else PortB.1:=0;"
+        },
+        {
+          "id": "b",
+          "text": "if (X2=1) and (X3=1) then PortB.1:=1 else PortB.1:=0;"
+        },
+        {
+          "id": "c",
+          "text": "if (X2=1) or (X3=1) then PortB.0:=1 else PortB.0:=0;"
+        },
+        {
+          "id": "d",
+          "text": "if (X1=1) or (X2=1) then PortB.1:=1 else PortB.1:=0;"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "KM3 est sur RB1 et alimenté aux étapes 31 (X2) et 32 (X3) : il faut un « or ». X2 et X3 ne sont jamais actives ensemble, et X1 est le repos, où seul HV est allumé.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cadreuse automatique (bac 2010, principale). Le moteur Mt3 du module de coupe est géré par un PIC 16F84A : Sp (capteur de fin de coupe) sur RA0, X20 (fin de pliage) sur RA1, voyant HV sur RB0, contacteur KM3 sur RB1. GRAFCET (partie commande) : 30 [HV] —Sp · X20→ 31 [KM3] —/Sp→ 32 [KM3] —Sp→ 30. « / » se lit « barre », « · » se lit « et ». Dans le GRAFCET codé, les étapes 30, 31, 32 s'appellent X1, X2, X3. Au repos, Sp est actionné. Pourquoi utiliser deux étapes avec la même action KM3 ? Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au démarrage, Sp est encore actionné : il faut attendre qu'il soit relâché"
+        },
+        {
+          "id": "b",
+          "text": "La seconde étape attend le retour du couteau sur Sp avant d'arrêter"
+        },
+        {
+          "id": "c",
+          "text": "Une seule étape suivie de Sp arrêterait Mt3 aussitôt après le départ"
+        },
+        {
+          "id": "d",
+          "text": "La seconde étape fait tourner Mt3 dans le sens inverse"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Un capteur déjà actionné au départ ne peut pas signaler la fin : on attend qu'il soit relâché, puis réactionné. Les deux étapes commandent le même contacteur KM3, donc le même sens de rotation.",
+      "difficulty": 2
+    }
+  ]
+}

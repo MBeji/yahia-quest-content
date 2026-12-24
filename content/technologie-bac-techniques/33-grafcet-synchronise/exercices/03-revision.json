@@ -1,0 +1,193 @@
+{
+  "title": "🔁 Révision ⭐⭐ : équations et programme du GRAFCET synchronisé",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "118-119",
+    "items": ["Activité 4, question 1 (programme)"]
+  },
+  "questions": [
+    {
+      "prompt": "La tâche d'aiguillage d'un tri est 11 —départ→ 12 —SQ13→ 13 —X1→ 11. Dans son programme MikroC, quelle instruction traduit la transition 12→13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if (x12 && SQ13) { x12=0; x13=1; }"
+        },
+        {
+          "id": "b",
+          "text": "if (x13 && SQ13) { x13=0; x12=1; }"
+        },
+        {
+          "id": "c",
+          "text": "if (x12 || SQ13) { x12=0; x13=1; }"
+        },
+        {
+          "id": "d",
+          "text": "if (x12 && SQ13) { x13=0; x12=1; }"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition exige l'étape amont active et la réceptivité (ET, pas OU) ; le corps désactive 12 et active 13. Les autres écritures testent la mauvaise étape, acceptent une seule des deux conditions ou échangent les rôles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La tâche d'aiguillage d'un tri est 11 —départ→ 12 —SQ13→ 13 —X1→ 11. Quelle est l'activation de l'étape 11 (« · » : et ; « + » : ou) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X13 + X1"
+        },
+        {
+          "id": "b",
+          "text": "X12 · SQ13"
+        },
+        {
+          "id": "c",
+          "text": "X13 · X1"
+        },
+        {
+          "id": "d",
+          "text": "X11 · X1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une seule transition arrive à 11 : elle part de 13 avec la réceptivité X1, d'où X13 · X1. X12 · SQ13 active 13, et une somme laisserait activer 11 avec la seule variable X1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le GRAFCET synchronisé d'un tri a un GCT (étapes 1 à 4), une tâche de positionnement (5 à 8), une tâche de déplacement (9 et 10) et une tâche d'aiguillage (11 à 13) ; l'étape initiale de chacun est la première. Au démarrage du programme, quelles variables valent 1 ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x1"
+        },
+        {
+          "id": "b",
+          "text": "x2"
+        },
+        {
+          "id": "c",
+          "text": "x5"
+        },
+        {
+          "id": "d",
+          "text": "x8"
+        },
+        {
+          "id": "e",
+          "text": "x9"
+        },
+        {
+          "id": "f",
+          "text": "x11"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e", "f"]
+      },
+      "explanation": "La situation initiale active l'étape initiale de chaque GRAFCET : x1, x5, x9 et x11. x2 et x8 sont des étapes intermédiaires : les mettre à 1 lancerait le cycle sans appel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La tâche de déplacement d'un tri est 9 —X3→ 10 [KA1] —X1→ 9. Dans sa fonction MikroC, quelle ligne commande le convoyeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "KA1 = x9;"
+        },
+        {
+          "id": "b",
+          "text": "KA1 = x3;"
+        },
+        {
+          "id": "c",
+          "text": "KA1 = x9 || x10;"
+        },
+        {
+          "id": "d",
+          "text": "KA1 = x10;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'action est portée par l'étape 10 : la sortie KA1 doit valoir 1 exactement quand x10 = 1, d'où KA1 = x10. x9 est l'attente, où le moteur est arrêté, et x3 est l'appel du coordinateur, qui cesse avant la fin du déplacement.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le programme MikroC d'un système séquentiel à PIC, associe chaque instruction à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "TRISC = 0xFF;"
+        },
+        {
+          "id": "l2",
+          "text": "x1 = 1; x2 = 0;"
+        },
+        {
+          "id": "l3",
+          "text": "YV3 = x15;"
+        },
+        {
+          "id": "l4",
+          "text": "tache4();"
+        },
+        {
+          "id": "r1",
+          "text": "Lancer l'évolution d'une tâche"
+        },
+        {
+          "id": "r2",
+          "text": "Mettre les capteurs en entrée"
+        },
+        {
+          "id": "r3",
+          "text": "Commander une action"
+        },
+        {
+          "id": "r4",
+          "text": "Fixer la situation initiale"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "TRISC à 0xFF configure PORTC en entrée ; l'affectation des variables d'étape fixe la situation initiale ; YV3 suit l'étape 15 ; l'appel de tache4 fait évoluer un GT à chaque tour de boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La tâche d'aiguillage du type 4 d'un tri est 20 —départ→ 21 —SQ13→ 22 —X1→ 20. Quelle ligne complète la dernière condition de sa fonction, if (x22 && x1) { ... } ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x22=0; x21=1;"
+        },
+        {
+          "id": "b",
+          "text": "x22=0; x20=1;"
+        },
+        {
+          "id": "c",
+          "text": "x1=0; x20=1;"
+        },
+        {
+          "id": "d",
+          "text": "x20=0; x22=1;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La transition 22→20 désactive l'étape amont 22 (x22=0) et active l'étape aval 20 (x20=1). x1 est la variable du coordinateur, lue ici comme réceptivité : la tâche ne doit pas la modifier.",
+      "difficulty": 2
+    }
+  ]
+}

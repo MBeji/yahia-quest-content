@@ -1,0 +1,177 @@
+{
+  "title": "⭐⭐ Révision (type examen) : réglages et durées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "24-33",
+    "items": [
+      "Activité 3 (questions 1, 2)",
+      "Activité 4 (questions 1, 2)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un capteur de passage est relié à RA4/T0CKI, avec T0CS = 1. Que signifie T0SE = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TMR0 avance sur chaque front montant du signal"
+        },
+        {
+          "id": "b",
+          "text": "TMR0 avance sur chaque front descendant du signal"
+        },
+        {
+          "id": "c",
+          "text": "TMR0 avance sur les deux fronts successifs du signal"
+        },
+        {
+          "id": "d",
+          "text": "TMR0 avance sur l'horloge interne du PIC"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "T0SE choisit le front en mode compteur : 0 pour montant, 1 pour descendant.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec un quartz de 20 MHz, un chronomètre mesure 3 276,8 µs entre deux débordements (TMR0 parti de 0). Quel prédiviseur DIV est utilisé ?",
+      "answerKey": {
+        "value": 64
+      },
+      "explanation": "DIV = Tc × Fosc / (256 × 4) = 3276,8 × 20 / 1024 = 64.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fosc = 4 MHz, DIV = 64. Le programme compte 100 débordements avant d'agir. Quelle durée obtient-on, en secondes (à 0,01 près) ?",
+      "answerKey": {
+        "value": 1.64,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "Tc = 256 × 64 = 16 384 µs ; 100 × 16 384 µs = 1 638 400 µs ≈ 1,64 s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un programme MikroC, mode_veille est défini sur PORTB.B1. Tous les 8 débordements, le voyant doit changer d'état. Le programme vient d'effacer T0IF. Quelle instruction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "mode_veille = 1;"
+        },
+        {
+          "id": "b",
+          "text": "mode_veille = 0;"
+        },
+        {
+          "id": "c",
+          "text": "mode_veille = !mode_veille;"
+        },
+        {
+          "id": "d",
+          "text": "mode_veille = !INTCON.T0IF;"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "! inverse l'état actuel du bit : allumé devient éteint et inversement. Écrire 1 ou 0 fige le voyant, et l'inverse de T0IF, effacé juste avant, vaut toujours 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque valeur d'OPTION_REG à la prédivision du Timer0 qu'elle produit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "0x00"
+        },
+        {
+          "id": "l2",
+          "text": "0x02"
+        },
+        {
+          "id": "l3",
+          "text": "0x06"
+        },
+        {
+          "id": "l4",
+          "text": "0x08"
+        },
+        {
+          "id": "r1",
+          "text": "DIV = 1"
+        },
+        {
+          "id": "r2",
+          "text": "DIV = 128"
+        },
+        {
+          "id": "r3",
+          "text": "DIV = 2"
+        },
+        {
+          "id": "r4",
+          "text": "DIV = 8"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "0x00 : PSA = 0, PS = 000, DIV = 2 ; 0x02 : PS = 010, DIV = 8 ; 0x06 : PS = 110, DIV = 128 ; 0x08 : PSA = 1, aucune prédivision, DIV = 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une temporisation compte N débordements du Timer0 par scrutation. Remets dans l'ordre les étapes, de la mise sous tension à l'action.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tester T0IF jusqu'à ce qu'il vaille 1"
+        },
+        {
+          "id": "c",
+          "text": "Effacer T0IF et incrémenter le compteur"
+        },
+        {
+          "id": "d",
+          "text": "Écrire OPTION_REG et mettre TMR0, T0IF et le compteur à 0"
+        },
+        {
+          "id": "e",
+          "text": "Agir quand le compteur atteint N"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "On règle le Timer0 et on part de valeurs nulles, puis on attend le débordement ; on efface T0IF et on compte, et on n'agit qu'une fois la consigne N atteinte.",
+      "difficulty": 2
+    }
+  ]
+}

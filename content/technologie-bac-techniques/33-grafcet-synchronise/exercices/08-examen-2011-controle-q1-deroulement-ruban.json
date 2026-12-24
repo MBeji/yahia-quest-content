@@ -1,0 +1,201 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Déroulement du ruban ⭐⭐ : affectation, TRIS et sorties",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. Actions des étapes : 0 voyant rouge ; 1 Mt1 et voyant vert ; 2 voyant vert ; 3 voyant jaune et alarme. Associe chaque étape aux broches qu'elle met à 1.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Étape 0"
+        },
+        {
+          "id": "l2",
+          "text": "Étape 1"
+        },
+        {
+          "id": "l3",
+          "text": "Étape 2"
+        },
+        {
+          "id": "l4",
+          "text": "Étape 3"
+        },
+        {
+          "id": "r1",
+          "text": "RB2 seule"
+        },
+        {
+          "id": "r2",
+          "text": "RB2 et RB4"
+        },
+        {
+          "id": "r3",
+          "text": "RB0 seule"
+        },
+        {
+          "id": "r4",
+          "text": "RB1 et RB3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Étape 0 : voyant rouge, RB0. Étape 1 : Mt1 (RB4) et voyant vert (RB2). Étape 2 : voyant vert seul. Étape 3 : voyant jaune (RB1) et alarme (RB3).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. Les broches RB5 à RB7, libres, sont configurées en entrées. Quelle valeur donner à TRISB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1F"
+        },
+        {
+          "id": "b",
+          "text": "$E0"
+        },
+        {
+          "id": "c",
+          "text": "$F0"
+        },
+        {
+          "id": "d",
+          "text": "$00"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sorties RB0 à RB4 : bits à 0 ; RB5 à RB7 en entrées : bits à 1, soit 1110 0000 = $E0. $1F inverse les rôles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. Actions des étapes : 0 voyant rouge ; 1 Mt1 et voyant vert ; 2 voyant vert ; 3 voyant jaune et alarme. Depuis l'étape 2, l'apparition de d (ruban tendu) fait passer à l'étape 3. Quelle ligne programme cette transition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if ((X2=1) and (PortA.1=1)) then begin X3:=1; X2:=0; end;"
+        },
+        {
+          "id": "b",
+          "text": "if ((X3=1) and (PortA.3=1)) then begin X2:=1; X3:=0; end;"
+        },
+        {
+          "id": "c",
+          "text": "if ((X2=1) and (PortA.3=1)) then begin X2:=1; X3:=0; end;"
+        },
+        {
+          "id": "d",
+          "text": "if ((X2=1) and (PortA.3=1)) then begin X3:=1; X2:=0; end;"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "d est câblé sur RA3. On teste l'étape 2 et RA3, puis on met X3 à 1 et X2 à 0. RA1 est le bouton d'arrêt.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. La sortie RB4 et la commande manuelle d'avance attaquent Mt1 à travers une porte OU. À l'étape 2, où RB4 vaut 0, l'opérateur actionne la commande manuelle. Que fait Mt1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il reste arrêté, car RB4 vaut 0"
+        },
+        {
+          "id": "b",
+          "text": "Il tourne, car une entrée de la porte OU vaut 1"
+        },
+        {
+          "id": "c",
+          "text": "Il tourne seulement si l'étape 1 est active"
+        },
+        {
+          "id": "d",
+          "text": "Il reste arrêté, car les deux entrées sont opposées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La sortie d'une porte OU vaut 1 dès qu'une de ses entrées vaut 1 : la commande manuelle fait tourner Mt1 même quand RB4 est à 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle). Le moteur Mt1 de déroulement est commandé par un PIC 16F84 : entrées marche → RA0, arrêt → RA1, bmin → RA2, d (ruban tendu) → RA3, bmax → RA4 ; sorties voyant rouge → RB0, voyant jaune → RB1, voyant vert → RB2, alarme → RB3, Mt1 sens de déroulement → RB4. Actions des étapes : 0 voyant rouge ; 1 Mt1 et voyant vert ; 2 voyant vert ; 3 voyant jaune et alarme. Quelles instructions conviennent à la situation initiale du programme (étape 0 active) ? Coche toutes celles qui conviennent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X0:=1;"
+        },
+        {
+          "id": "b",
+          "text": "X1:=0;"
+        },
+        {
+          "id": "c",
+          "text": "PortB.0:=1;"
+        },
+        {
+          "id": "d",
+          "text": "X3:=1;"
+        },
+        {
+          "id": "e",
+          "text": "PortB.4:=1;"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Au départ, seule l'étape 0 est active (X0 = 1, les autres à 0) et elle allume le voyant rouge sur RB0. X3 = 1 activerait une seconde étape ; RB4 ferait tourner Mt1 dès le départ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine de débitage de ceintures (bac 2011, contrôle), PIC 16F84 : marche → RA0, bmin → RA2, d → RA3, bmax → RA4. L'étape 1 est activée depuis l'étape 0 (marche et bmin) ou depuis l'étape 2 (bmin) par la ligne : if (((X0=1) and (PortA.0=1) and (PortA.2=1)) or ((X2=1) and (PortA.2=1))) then begin X1:=1; X0:=0; X2:=0; end; . Un élève supprime X2:=0; . L'étape 2 est active et bmin passe à 1, bmax et d restant à 0. Quelle est la situation après cette ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X1 et X2 valent 1 ensemble"
+        },
+        {
+          "id": "b",
+          "text": "X1 vaut 1 et X2 vaut 0"
+        },
+        {
+          "id": "c",
+          "text": "X2 vaut 1 et X1 vaut 0"
+        },
+        {
+          "id": "d",
+          "text": "X0 et X1 valent 1 ensemble"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition est vraie par X2 et bmin : X1 passe à 1, mais plus rien ne remet X2 à 0. Une ligne qui sert deux transitions doit désactiver les deux étapes amont possibles.",
+      "difficulty": 3
+    }
+  ]
+}

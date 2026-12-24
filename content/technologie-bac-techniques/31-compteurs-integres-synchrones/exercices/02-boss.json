@@ -1,0 +1,143 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : recycler sans se tromper d'état",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "85-94",
+    "items": [
+      "Activités 2 à 7 (recyclage et cascade)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un 4510 compte à partir de 0. On relie MR à la sortie d'une porte ET qui reçoit Q2, Q1 et Q0 (MR active à 1, asynchrone). Quel est le modulo obtenu ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "La porte détecte 0111 = 7, état fugitif puisque MR est asynchrone. Le cycle est 0 à 6, soit 7 états.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un 4510 recyclé par MR en modulo 8 (MR = Q3) reçoit un front alors qu'il est à l'état 7. Remets les événements dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La porte met MR à 1"
+        },
+        {
+          "id": "b",
+          "text": "Le front d'horloge arrive"
+        },
+        {
+          "id": "c",
+          "text": "Les sorties passent à 0000"
+        },
+        {
+          "id": "d",
+          "text": "Les sorties passent à 1000"
+        },
+        {
+          "id": "e",
+          "text": "MR repasse à 0"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le front fait passer 7 à 8 = 1000 ; ce code met MR à 1, qui efface aussitôt les sorties ; Q3 retombe alors, donc MR revient à 0. L'état 8 n'a duré qu'un bref instant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un 74163 compte à partir de 0. Sa broche /CLR (active à 0, synchrone) reçoit la sortie d'une porte NON-ET dont les entrées sont Q3 et Q2. Quel est le modulo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La porte donne 0 à la première valeur où Q3 = Q2 = 1, soit 1100 = 12. La remise à zéro étant synchrone, 12 est un état réel : le cycle 0 à 12 compte 13 états.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux 74192 sont en cascade asynchrone (unités : sorties X3 X2 X1 X0 ; dizaines : X7 X6 X5 X4). Les deux entrées CLR (actives à 1, asynchrones) reçoivent X6 ET X1. Quel est le modulo du compteur ?",
+      "answerKey": {
+        "value": 42
+      },
+      "explanation": "X6 est le bit de poids 4 des dizaines, soit 40, et X1 le bit de poids 2 des unités. La première coïncidence est 42, état fugitif : le cycle 0 à 41 compte 42 états.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois 4516 en cascade (Q0 à Q11, MR asynchrone active à 1) doivent former un compteur modulo 1316. Quelle équation donner à MR ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MR = Q11·Q9·Q6·Q3"
+        },
+        {
+          "id": "b",
+          "text": "MR = Q10·Q8·Q5"
+        },
+        {
+          "id": "c",
+          "text": "MR = Q10·Q8·Q5·Q2"
+        },
+        {
+          "id": "d",
+          "text": "MR = Q10·Q8·Q5·Q3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1316 = 1024 + 256 + 32 + 4, soit les bits de rangs 10, 8, 5 et 2 en numérotant à partir de Q0. La forme à rangs 11, 9, 6, 3 numérote à partir de 1 ; sans Q2 on détecterait 1312, et avec Q3 à la place de Q2, 1320.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un 4510 (PL active à 1, asynchrone) doit compter de 2 à 7 en boucle. Quel réglage convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P = 0010 et PL = Q2·Q1·Q0"
+        },
+        {
+          "id": "b",
+          "text": "P = 0000 et PL = Q3"
+        },
+        {
+          "id": "c",
+          "text": "P = 0111 et PL = Q1"
+        },
+        {
+          "id": "d",
+          "text": "P = 0010 et PL = Q3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur initiale 2 = 0010 va sur les entrées, et l'on détecte la valeur qui suit 7, soit 8 : Q3. La porte Q2·Q1·Q0 détecterait 7 et le ferait disparaître ; P = 0000 ferait repartir le cycle à 0.",
+      "difficulty": 3
+    }
+  ]
+}
