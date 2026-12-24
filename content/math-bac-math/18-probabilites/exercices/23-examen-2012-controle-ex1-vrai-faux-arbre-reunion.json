@@ -91,7 +91,7 @@
         },
         {
           "id": "c",
-          "text": "Vraie : p(B) = 1 − p(B̄/A) + p(B/Ā) = 0,7"
+          "text": "Vraie : p(B) = 1 − 0,3 = 0,7, lu sur la branche de A"
         },
         {
           "id": "d",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "A et Ā forment une partition : p(B) = p(A) p(B/A) + p(Ā) p(B/Ā) = 0,12 + 0,24 = 0,36. L'affirmation est fausse ✓. Piège classique : additionner les probabilités conditionnelles sans les pondérer, ou utiliser 0,6, qui est p(B̄/Ā), à la place de p(B/Ā) = 0,4.",
+      "explanation": "A et Ā forment une partition : p(B) = p(A) p(B/A) + p(Ā) p(B/Ā) = 0,12 + 0,24 = 0,36. L'affirmation est fausse ✓. Piège classique : prendre 1 − 0,3, qui est p(B̄/A), pour p(B), additionner les probabilités conditionnelles sans les pondérer, ou utiliser 0,6, qui est p(B̄/Ā), à la place de p(B/Ā) = 0,4.",
       "difficulty": 2
     },
     {
@@ -107,23 +107,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fausse : p(A ∪ B) = p(A) + p(B) = 0,4 + 0,36 = 0,76"
+          "text": "Fausse : p(A ∪ B) = p(A) + p(B), qui vaut 0,76"
         },
         {
           "id": "b",
-          "text": "Fausse : p(A ∪ B) = 1 − p(Ā ∩ B) = 1 − 0,24 = 0,76"
+          "text": "Fausse : p(A ∪ B) = 1 − p(Ā ∩ B), qui vaut 0,76"
         },
         {
           "id": "c",
-          "text": "Vraie : p(A ∪ B) = p(A) + p(Ā ∩ B) = 0,4 + 0,24"
+          "text": "Vraie : p(A ∪ B) = p(A) + p(Ā ∩ B)"
         },
         {
           "id": "d",
-          "text": "Vraie : p(A ∪ B) = 1 − p(B) = 1 − 0,36 = 0,64"
+          "text": "Vraie : p(A ∪ B) = 1 − p(B)"
         }
       ],
       "correctOption": "c",
-      "explanation": "A ∪ B est la réunion disjointe de A et de Ā ∩ B, donc p(A ∪ B) = 0,4 + 0,24 = 0,64 : vrai ✓. Contrôle : 0,4 + 0,36 − 0,12 = 0,64. Piège classique : oublier de retrancher p(A ∩ B) (0,76), prendre le complémentaire du mauvais événement (le contraire de A ∪ B est Ā ∩ B̄), ou justifier par 1 − p(B), qui est la probabilité de B̄.",
+      "explanation": "p(Ā ∩ B) = 0,6 × 0,4 = 0,24. A ∪ B est la réunion disjointe de A et de Ā ∩ B, donc p(A ∪ B) = 0,4 + 0,24 = 0,64 : vrai ✓. Contrôle : 0,4 + 0,36 − 0,12 = 0,64. Piège classique : oublier de retrancher p(A ∩ B) (0,76), prendre le complémentaire du mauvais événement (le contraire de A ∪ B est Ā ∩ B̄), ou justifier par 1 − p(B), qui est la probabilité de B̄.",
       "difficulty": 3
     }
   ]

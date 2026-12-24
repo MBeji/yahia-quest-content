@@ -56,7 +56,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La durée de vie X, en années, d'un oscilloscope suit la loi exponentielle de paramètre 0,125. Quelle est, à 10⁻³ près par défaut, la probabilité qu'un oscilloscope ait une durée de vie inférieure à 6 mois ? On donne e^(−0,0625) ≈ 0,9394.",
+      "prompt": "La durée de vie X, en années, d'un oscilloscope suit la loi exponentielle de paramètre 0,125. Quelle est, à 10⁻³ près par défaut, la probabilité qu'un oscilloscope ait une durée de vie inférieure à 6 mois ? On donne e^(−0,0625) ≈ 0,9394 et e^(−0,75) ≈ 0,4724.",
       "options": [
         {
           "id": "a",
@@ -104,7 +104,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. On note p₁ = 1 − (0,714)ⁿ la probabilité qu'au moins un des n dépasse 10 ans. À quelle inégalité la condition p₁ > 0,999 est-elle équivalente ?",
+      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. On note p₁ la probabilité qu'au moins un des n oscilloscopes dépasse 10 ans. À quelle inégalité la condition p₁ > 0,999 est-elle équivalente ?",
       "options": [
         {
           "id": "a",
@@ -124,11 +124,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "p₁ > 0,999 équivaut à (0,714)ⁿ < 0,001, soit n ln(0,714) < ln(0,001). Comme ln(0,714) < 0, on change le sens en divisant : n > ln(0,001)/ln(0,714) ✓. Piège classique : garder le sens de l'inégalité, oublier le complément (ln 0,999), ou prendre la probabilité de succès à la place de celle de l'échec.",
+      "explanation": "p₁ = 1 − (0,714)ⁿ, donc p₁ > 0,999 équivaut à (0,714)ⁿ < 0,001, soit n ln(0,714) < ln(0,001). Comme ln(0,714) < 0, on change le sens en divisant : n > ln(0,001)/ln(0,714) ✓. Piège classique : garder le sens de l'inégalité, oublier le complément (ln 0,999), ou prendre la probabilité de succès à la place de celle de l'échec.",
       "difficulty": 2
     },
     {
-      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. Combien d'oscilloscopes faut-il commander au minimum pour que la probabilité qu'au moins un dépasse 10 ans soit supérieure à 0,999 ? On donne ln(0,001) ≈ −6,908 et ln(0,714) ≈ −0,337.",
+      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. Combien d'oscilloscopes faut-il commander au minimum pour que la probabilité qu'au moins un dépasse 10 ans soit supérieure à 0,999 ? On donne ln(0,001) ≈ −6,908, ln(0,714) ≈ −0,337, ln(0,999) ≈ −0,001 et ln(0,286) ≈ −1,252.",
       "options": [
         {
           "id": "a",
