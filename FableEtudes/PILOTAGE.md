@@ -213,7 +213,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
-| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 4/15 (ch.01-04) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 05-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ✅ 22 sujets 2009-2019 · 50 missions (génie mécanique) | génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
