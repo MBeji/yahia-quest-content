@@ -1,0 +1,159 @@
+{
+  "title": "🏛️ Bac 2009 principale · Moteur du malaxeur ⭐⭐⭐ : plaque, couplage, glissement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Associe chaque indication à sa signification.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "380/660 V"
+        },
+        {
+          "id": "l2",
+          "text": "720 tr/min"
+        },
+        {
+          "id": "l3",
+          "text": "132 kW"
+        },
+        {
+          "id": "l4",
+          "text": "274 A"
+        },
+        {
+          "id": "r1",
+          "text": "Puissance utile"
+        },
+        {
+          "id": "r2",
+          "text": "Vitesse de rotation nominale du rotor"
+        },
+        {
+          "id": "r3",
+          "text": "Courant de ligne en couplage triangle"
+        },
+        {
+          "id": "r4",
+          "text": "Tensions nominales (triangle / étoile)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "La plus petite tension, 380 V, va avec le triangle et avec le courant le plus grand, 274 A ; la plus grande avec l'étoile et 158 A. La puissance de la plaque est utile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Le réseau de la STEG est 220/380 V (tension simple / composée). Quel couplage est adéquat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étoile : chaque enroulement reçoit 220 V"
+        },
+        {
+          "id": "b",
+          "text": "Étoile : chaque enroulement reçoit 380 V"
+        },
+        {
+          "id": "c",
+          "text": "Triangle : chaque enroulement reçoit 380 V"
+        },
+        {
+          "id": "d",
+          "text": "Triangle : chaque enroulement reçoit 660 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un enroulement supporte 380 V, qui est la tension composée du réseau : couplage triangle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. La plaque à bornes porte U, V, W en haut et Z, X, Y en bas (fins des enroulements, dans cet ordre). Pour un couplage en triangle, quelles barrettes poser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule reliant Z, X et Y"
+        },
+        {
+          "id": "b",
+          "text": "Trois : U-Z, V-X et W-Y"
+        },
+        {
+          "id": "c",
+          "text": "Trois : U-X, V-Y et W-Z"
+        },
+        {
+          "id": "d",
+          "text": "Une seule reliant U, V et W"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le triangle relie chaque borne du haut à la borne placée juste dessous : U-Z, V-X, W-Y. La barrette Z-X-Y réaliserait l'étoile, et relier U, V, W mettrait les phases en court-circuit.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Calculer le glissement g de ce moteur, en pourcentage.",
+      "answerKey": {
+        "value": 4,
+        "unit": "%"
+      },
+      "explanation": "À 50 Hz, la vitesse de synchronisme juste au-dessus de 720 tr/min est 750 tr/min : g = (750 − 720) / 750 = 4 %, bien inférieur à 5 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Calculer le nombre de paires de pôles p du stator.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "ns = 750 tr/min = 12,5 tr/s, et p = f / ns = 50 / 12,5 = 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Le moteur, en triangle sur le réseau 220/380 V, fonctionne au régime nominal. La puissance active absorbée est Pa = √3 × U × I × cos φ. La calculer en kW, arrondie au dixième.",
+      "answerKey": {
+        "value": 155.1,
+        "tolerance": 0.3,
+        "unit": "kW"
+      },
+      "explanation": "En triangle sur ce réseau, U = 380 V et I = 274 A : Pa = √3 × 380 × 274 × 0,86 ≈ 155 093 W, soit 155,1 kW.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de dosage et de malaxage (bac 2009, principale). Moteur du malaxeur Mt2, plaque signalétique : 380/660 V ; 50 Hz ; 720 tr/min ; 132 kW ; cos φ = 0,86 ; 274/158 A. Au régime nominal, il absorbe une puissance active Pa ≈ 155,1 kW. Le rendement est le rapport de la puissance utile à la puissance absorbée. Le calculer en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 85.1,
+        "tolerance": 0.2,
+        "unit": "%"
+      },
+      "explanation": "η = 132 / 155,1 ≈ 0,851, soit 85,1 %.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "⭐ Exercice : pièces, champ et plaque à bornes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "169-172, 198-199",
+    "items": [
+      "Activité 2 (constitution)",
+      "Activité 2 (principe de fonctionnement)",
+      "Activité 2 (couplage, figures 5 et 6)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un moteur asynchrone est démonté sur l'établi. Associe chaque pièce à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Roulements"
+        },
+        {
+          "id": "l2",
+          "text": "Ventilateur"
+        },
+        {
+          "id": "l3",
+          "text": "Boîte à bornes"
+        },
+        {
+          "id": "l4",
+          "text": "Arbre"
+        },
+        {
+          "id": "r1",
+          "text": "Transmet la rotation à la machine entraînée"
+        },
+        {
+          "id": "r2",
+          "text": "Portent la pièce tournante et la laissent tourner"
+        },
+        {
+          "id": "r3",
+          "text": "Reçoit les fils du réseau"
+        },
+        {
+          "id": "r4",
+          "text": "Refroidit le moteur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Les roulements portent l'arbre du rotor, le ventilateur souffle sur la carcasse, la boîte à bornes reçoit l'alimentation et l'arbre transmet le mouvement.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le stator d'un moteur asynchrone possède 6 pôles. Combien de paires de pôles p cela représente-t-il ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les pôles vont par paires : p = 6 / 2 = 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au centre de trois bobines alimentées en triphasé, on place un disque d'aluminium libre de tourner. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il tourne dans le sens du champ, un peu moins vite que lui"
+        },
+        {
+          "id": "b",
+          "text": "Il tourne dans le sens du champ, exactement à sa vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Il tourne en sens contraire du champ, un peu moins vite"
+        },
+        {
+          "id": "d",
+          "text": "Il tourne en sens contraire du champ, exactement à sa vitesse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le champ tournant entraîne le disque dans son sens, mais le disque garde un retard : sa rotation est asynchrone. Une aiguille aimantée, elle, suit exactement le champ.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La plaque d'un moteur asynchrone alimenté à 50 Hz indique 960 tr/min. Quelle est sa vitesse de synchronisme, en tr/min ?",
+      "answerKey": {
+        "value": 1000,
+        "unit": "tr/min"
+      },
+      "explanation": "ns est la valeur possible juste au-dessus de la vitesse du rotor : 1000 tr/min (6 pôles).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur la plaque à bornes d'un moteur asynchrone triphasé, on compte six bornes. À quoi correspondent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aux trois phases et à trois bornes de neutre"
+        },
+        {
+          "id": "b",
+          "text": "Aux deux extrémités de chacun des trois enroulements"
+        },
+        {
+          "id": "c",
+          "text": "Aux trois enroulements du rotor, deux bornes par pôle"
+        },
+        {
+          "id": "d",
+          "text": "Aux deux sens de marche de chacune des trois phases"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "U1-U2, V1-V2 et W1-W2 sont les début et fin des trois enroulements du stator. Le rotor à cage n'est relié à aucune borne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La plaque à bornes d'un moteur est équipée comme sur la figure. Quel couplage est réalisé ?\n<svg viewBox=\"0 0 180 145\"><title>Plaque à bornes avec barrettes</title><rect x=\"20\" y=\"40\" width=\"140\" height=\"96\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"70\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"32\" y=\"66\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">U1</text><circle cx=\"90\" cy=\"70\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"77\" y=\"66\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">V1</text><circle cx=\"135\" cy=\"70\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"122\" y=\"66\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">W1</text><circle cx=\"45\" cy=\"110\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"45\" y=\"130\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">W2</text><circle cx=\"90\" cy=\"110\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"130\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">U2</text><circle cx=\"135\" cy=\"110\" r=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"135\" y=\"130\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">V2</text><rect x=\"41\" y=\"65\" width=\"8\" height=\"50\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"86\" y=\"65\" width=\"8\" height=\"50\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><rect x=\"131\" y=\"65\" width=\"8\" height=\"50\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"45\" cy=\"70\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"110\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"70\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"70\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"110\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"45 22 45 64\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"45\" y=\"18\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1d4ed8\">L1</text><polyline points=\"90 22 90 64\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90\" y=\"18\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1d4ed8\">L2</text><polyline points=\"135 22 135 64\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135\" y=\"18\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1d4ed8\">L3</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Couplage étoile"
+        },
+        {
+          "id": "b",
+          "text": "Couplage série"
+        },
+        {
+          "id": "c",
+          "text": "Couplage triangle"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : les phases sont en court-circuit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Trois barrettes verticales relient U1 à W2, V1 à U2 et W1 à V2 : les enroulements forment un triangle.",
+      "difficulty": 1
+    }
+  ]
+}

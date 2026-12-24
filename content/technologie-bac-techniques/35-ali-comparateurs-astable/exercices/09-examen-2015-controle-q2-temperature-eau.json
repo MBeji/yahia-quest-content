@@ -1,0 +1,122 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Lavage de bacs ⭐⭐⭐ : de la consigne aux seuils de température",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La sortie V2 du comparateur attaque, à travers R5, la base du transistor NPN Q1 qui commande le relais RL1 de la résistance chauffante. V2 vaut −12 V. Dans quel état sont Q1 et la bobine de RL1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q1 saturé et bobine alimentée"
+        },
+        {
+          "id": "b",
+          "text": "Q1 bloqué et bobine non alimentée"
+        },
+        {
+          "id": "c",
+          "text": "Q1 bloqué et bobine alimentée"
+        },
+        {
+          "id": "d",
+          "text": "Q1 saturé et bobine non alimentée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une base portée à une tension négative ne reçoit aucun courant : Q1 est bloqué et la bobine n'est pas alimentée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La consigne Vc est prise au curseur d'un potentiomètre de résistance R placé entre deux résistances R, l'ensemble étant alimenté entre +12 V et la masse. Calculer la plus petite valeur que peut prendre Vc, en volts.",
+      "answerKey": {
+        "value": 4,
+        "unit": "V"
+      },
+      "explanation": "Les trois résistances R en série se partagent 12 V : 4 V chacune. Au plus bas, le curseur est à 4 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La consigne Vc est prise au curseur d'un potentiomètre de résistance R placé entre deux résistances R, l'ensemble étant alimenté entre +12 V et la masse. Calculer la plus grande valeur que peut prendre Vc, en volts.",
+      "answerKey": {
+        "value": 8,
+        "unit": "V"
+      },
+      "explanation": "Au plus haut, le curseur voit deux résistances R sur trois : 12 × 2/3 = 8 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La tension Vt du capteur passe dans un amplificateur non inverseur : R1 en contre-réaction, R2 entre e− et la masse, avec R1 = 9·R2. Quelle relation donne sa sortie V3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V3 = 9·Vt"
+        },
+        {
+          "id": "b",
+          "text": "V3 = −9·Vt"
+        },
+        {
+          "id": "c",
+          "text": "V3 = Vt/10"
+        },
+        {
+          "id": "d",
+          "text": "V3 = 10·Vt"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V3 = (1 + R1/R2)·Vt = (1 + 9)·Vt = 10·Vt.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La consigne est Vc = 6 V, la tension du capteur Vt = 0,01·θs (en volts, θs en °C), V3 = 10·Vt et le soustracteur donne V1 = Vc − V3. Quelle expression donne θs en fonction de V1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θs = 10·(6 − V1)"
+        },
+        {
+          "id": "b",
+          "text": "θs = 10·(6 + V1)"
+        },
+        {
+          "id": "c",
+          "text": "θs = 6 − 10·V1"
+        },
+        {
+          "id": "d",
+          "text": "θs = (6 − V1)/10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V1 = 6 − 10 × 0,01·θs = 6 − 0,1·θs, donc θs = 10·(6 − V1).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La consigne est Vc = 6 V, la tension du capteur Vt = 0,01·θs (en volts, θs en °C), V3 = 10·Vt et le soustracteur donne V1 = Vc − V3. V1 attaque un comparateur à hystérésis de seuils Vh = 0,5 V et Vb = −0,5 V, de sortie V2. Calculer la température de l'eau, en °C, à laquelle V1 atteint le seuil haut Vh.",
+      "answerKey": {
+        "value": 55,
+        "unit": "°C"
+      },
+      "explanation": "θs = 10 × (6 − 0,5) = 55 °C : le seuil haut de V1 correspond à la température la plus basse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chaîne de lavage de bacs (bac 2015, contrôle). La température θs de l'eau est réglée par un circuit à A.L.I. idéaux, alimentés en ±12 V. La consigne est Vc = 6 V, la tension du capteur Vt = 0,01·θs (en volts, θs en °C), V3 = 10·Vt et le soustracteur donne V1 = Vc − V3. V1 attaque un comparateur à hystérésis de seuils Vh = 0,5 V et Vb = −0,5 V, de sortie V2. La sortie V2 bascule aux deux seuils. De combien de degrés Celsius les deux températures de basculement sont-elles écartées ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "°C"
+      },
+      "explanation": "θs = 10·(6 − V1) donne 55 °C pour V1 = 0,5 V et 65 °C pour V1 = −0,5 V : un écart de 10 °C.",
+      "difficulty": 3
+    }
+  ]
+}

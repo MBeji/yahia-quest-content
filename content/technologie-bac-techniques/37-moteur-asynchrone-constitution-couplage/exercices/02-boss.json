@@ -1,0 +1,159 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : brancher sans griller",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "171-172, 198-199",
+    "items": [
+      "Activité 2 (vitesse et glissement)",
+      "Activité 2 (couplage, question 7)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur 400 V / 690 V, 17,3 A / 10 A, est couplé sur un réseau 230 V / 400 V de façon à alimenter chaque enroulement sous sa tension. Au régime nominal, quel courant J traverse un enroulement, en ampères (arrondi à l'unité) ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "A"
+      },
+      "explanation": "Un enroulement supporte 400 V, la tension composée : couplage triangle. Le courant de ligne est le premier de la paire, 17,3 A, et J = 17,3 / √3 ≈ 10 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone à 6 pôles, alimenté à 50 Hz, fonctionne avec un glissement de 4,5 %. Calculer la vitesse de son rotor en tr/min.",
+      "answerKey": {
+        "value": 955,
+        "tolerance": 0.5,
+        "unit": "tr/min"
+      },
+      "explanation": "ns = 50 × 60 / 3 = 1000 tr/min, puis n = 1000 × (1 − 0,045) = 955 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un moteur à 4 pôles (50 Hz) tournant à 1425 tr/min, un élève écrit : « g = (1500 − 1425) / 1425 ≈ 5,26 % ». Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : on divise l'écart par la vitesse du champ, soit 5 %"
+        },
+        {
+          "id": "b",
+          "text": "Faux : on divise la vitesse du rotor par 1500, soit 95 %"
+        },
+        {
+          "id": "c",
+          "text": "Faux : ns vaut 3000 tr/min ici, soit 52,5 %"
+        },
+        {
+          "id": "d",
+          "text": "Juste : on compare l'écart à la vitesse mesurée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g = (ns − n) / ns = 75 / 1500 = 5 %. Le dénominateur est ns ; 95 % est le rapport n/ns, et 4 pôles donnent 1500 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut brancher un moteur inconnu sur le réseau de l'atelier. Range les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placer les barrettes sur la plaque à bornes"
+        },
+        {
+          "id": "b",
+          "text": "Relever la tension d'un enroulement sur la plaque signalétique"
+        },
+        {
+          "id": "c",
+          "text": "Choisir étoile ou triangle"
+        },
+        {
+          "id": "d",
+          "text": "Comparer cette tension aux tensions simple et composée du réseau"
+        },
+        {
+          "id": "e",
+          "text": "Relier les trois phases à U1, V1, W1 et mettre sous tension"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "On lit d'abord la plaque, on compare au réseau, on choisit le couplage, on pose les barrettes hors tension puis on alimente.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un moteur est alimenté par L1 sur U1, L2 sur V1 et L3 sur W1. Quelles modifications, faites hors tension, inversent son sens de rotation ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Échanger les fils L1 et L2"
+        },
+        {
+          "id": "b",
+          "text": "Échanger les fils L2 et L3"
+        },
+        {
+          "id": "c",
+          "text": "Mettre L2 sur U1, L3 sur V1 et L1 sur W1"
+        },
+        {
+          "id": "d",
+          "text": "Mettre L3 sur U1, L2 sur V1 et L1 sur W1"
+        },
+        {
+          "id": "e",
+          "text": "Remplacer le couplage étoile par le couplage triangle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Toute permutation de deux fils inverse le champ (L1 et L3 comprise). Décaler les trois fils garde l'ordre des phases, et le couplage ne décide pas du sens.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur 230 V / 400 V est couplé par erreur en triangle sur un réseau 230 V / 400 V (tension simple / composée). Quelle conséquence sur chaque enroulement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il reçoit 230 V et fonctionne normalement"
+        },
+        {
+          "id": "b",
+          "text": "Il reçoit 133 V et le moteur manque de puissance"
+        },
+        {
+          "id": "c",
+          "text": "Il reçoit 400 V, au-delà des 230 V qu'il supporte"
+        },
+        {
+          "id": "d",
+          "text": "Il reçoit 690 V, soit trois fois la tension prévue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En triangle, chaque enroulement est entre deux phases : il reçoit 400 V, alors qu'il est prévu pour 230 V. Les enroulements sont en danger.",
+      "difficulty": 3
+    }
+  ]
+}

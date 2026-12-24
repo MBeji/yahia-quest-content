@@ -1,0 +1,137 @@
+{
+  "title": "🏛️ Bac 2014 principale · Silos à blé ⭐⭐⭐ : surveiller une température entre deux limites",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). La température T des silos est mesurée par un capteur LM35 ; on admet qu'il délivre UT = 10 mV par degré Celsius. Les A.L.I. sont idéaux. A.L.I.1 est un amplificateur non inverseur : résistance R entre e− et la masse, résistance réglée à 9·R en contre-réaction ; sa sortie est UT1. La température du silo vaut 18 °C. Calculer UT1, en volts.",
+      "answerKey": {
+        "value": 1.8,
+        "unit": "V"
+      },
+      "explanation": "UT = 18 × 10 mV = 0,18 V, et le gain vaut 1 + 9·R/R = 10 : UT1 = 1,8 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Stockage de blé (bac 2014, principale). La température T des silos est mesurée par un capteur LM35 ; on admet qu'il délivre UT = 10 mV par degré Celsius. Les A.L.I. sont idéaux. Uref1 vient d'un diviseur sous +12 V : R2 (réglable) côté +12 V et R1 = 1 kΩ côté masse. Quelle expression donne Uref1 ?\n<svg viewBox=\"0 0 300 175\"><title>Diviseur qui fixe Uref1</title><polyline points=\"120 30 170 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"115\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">12 V</text><polyline points=\"170 30 170 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"163\" y=\"47\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"158\" y=\"69\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R2</text><rect x=\"163\" y=\"107\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"158\" y=\"129\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"161 160 179 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"164 164 176 164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"167 168 173 168\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"95\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"170 95 235 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"99\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Uref1</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uref1 = 12·R2/(R1 + R2)"
+        },
+        {
+          "id": "b",
+          "text": "Uref1 = 12·R1/R2"
+        },
+        {
+          "id": "c",
+          "text": "Uref1 = 12·R1/(R1 + R2)"
+        },
+        {
+          "id": "d",
+          "text": "Uref1 = 12·(R1 + R2)/R1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Uref1 est la tension aux bornes de R1, reliée à la masse : Uref1 = 12·R1/(R1 + R2), sous 12 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). La température T des silos est mesurée par un capteur LM35 ; on admet qu'il délivre UT = 10 mV par degré Celsius. Les A.L.I. sont idéaux. Uref1 vient d'un diviseur sous +12 V : R2 (réglable) côté +12 V et R1 = 1 kΩ côté masse. Calculer la valeur à donner à R2 pour obtenir Uref1 = 2,4 V, en kΩ.",
+      "answerKey": {
+        "value": 4,
+        "unit": "kΩ"
+      },
+      "explanation": "12 × 1/(1 + R2) = 2,4 donne 1 + R2 = 5, soit R2 = 4 kΩ.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Stockage de blé (bac 2014, principale). La température T des silos est mesurée par un capteur LM35 ; on admet qu'il délivre UT = 10 mV par degré Celsius. Les A.L.I. sont idéaux. A.L.I.1 est un amplificateur non inverseur : résistance R entre e− et la masse, résistance réglée à 9·R en contre-réaction ; sa sortie est UT1. A.L.I.2 et A.L.I.3 sont alimentés entre +12 V et 0. A.L.I.2 reçoit UT1 sur e+ et Uref1 = 2,4 V sur e− (sortie Us1) ; A.L.I.3 reçoit UT1 sur e− et Uref2 = 0,8 V sur e+ (sortie Us2). Associe chaque situation aux niveaux des deux sorties.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "T inférieure à 8 °C"
+        },
+        {
+          "id": "l2",
+          "text": "T comprise entre 8 °C et 24 °C"
+        },
+        {
+          "id": "l3",
+          "text": "T supérieure à 24 °C"
+        },
+        {
+          "id": "r1",
+          "text": "Us1 = 0 V et Us2 = 0 V"
+        },
+        {
+          "id": "r2",
+          "text": "Us1 = 12 V et Us2 = 0 V"
+        },
+        {
+          "id": "r3",
+          "text": "Us1 = 0 V et Us2 = 12 V"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Avec UT1 = 0,1·T en volts, les limites 8 °C et 24 °C correspondent à 0,8 V et 2,4 V. Us1 n'est haut qu'au-dessus de 2,4 V, Us2 qu'en dessous de 0,8 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Stockage de blé (bac 2014, principale). La température T des silos est mesurée par un capteur LM35 ; on admet qu'il délivre UT = 10 mV par degré Celsius. Les A.L.I. sont idéaux. A.L.I.1 est un amplificateur non inverseur : résistance R entre e− et la masse, résistance réglée à 9·R en contre-réaction ; sa sortie est UT1. A.L.I.2 et A.L.I.3 sont alimentés entre +12 V et 0. A.L.I.2 reçoit UT1 sur e+ et Uref1 = 2,4 V sur e− (sortie Us1) ; A.L.I.3 reçoit UT1 sur e− et Uref2 = 0,8 V sur e+ (sortie Us2). Le silo est à 30 °C. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "UT1 vaut 3 V"
+        },
+        {
+          "id": "b",
+          "text": "Pour A.L.I.2, Vd est positive"
+        },
+        {
+          "id": "c",
+          "text": "La sortie Us2 vaut 12 V"
+        },
+        {
+          "id": "d",
+          "text": "La sortie Us1 vaut 12 V"
+        },
+        {
+          "id": "e",
+          "text": "La sortie de A.L.I.1 est limitée à 2,4 V"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "UT1 = 10 × 0,30 = 3 V dépasse 2,4 V : Vd > 0 pour A.L.I.2, Us1 = 12 V. UT1 dépasse aussi 0,8 V sur e− de A.L.I.3, donc Us2 = 0. Uref1 ne limite pas A.L.I.1.",
+      "difficulty": 3
+    }
+  ]
+}

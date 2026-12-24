@@ -1,0 +1,180 @@
+{
+  "title": "⭐⭐ Révision (type examen) : vitesses et liaisons",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "171-172, 198-199",
+    "items": [
+      "Activité 2 (vitesse et glissement)",
+      "Activité 2 (couplage)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone à 4 pôles est alimenté à 50 Hz. Son rotor tourne à 1455 tr/min. Calculer le glissement en pourcentage.",
+      "answerKey": {
+        "value": 3,
+        "unit": "%"
+      },
+      "explanation": "ns = 1500 tr/min et g = (1500 − 1455) / 1500 = 0,03, soit 3 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Réseau à 50 Hz. Associe chaque stator à sa vitesse de synchronisme.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "2 pôles"
+        },
+        {
+          "id": "l2",
+          "text": "4 pôles"
+        },
+        {
+          "id": "l3",
+          "text": "6 pôles"
+        },
+        {
+          "id": "l4",
+          "text": "8 pôles"
+        },
+        {
+          "id": "r1",
+          "text": "750 tr/min"
+        },
+        {
+          "id": "r2",
+          "text": "1000 tr/min"
+        },
+        {
+          "id": "r3",
+          "text": "1500 tr/min"
+        },
+        {
+          "id": "r4",
+          "text": "3000 tr/min"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "p vaut successivement 1, 2, 3 et 4 : ns = 3000 / p en tr/min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur marqué 127 V / 220 V est alimenté par un réseau 127 V / 220 V (tension simple / composée). Quel couplage convient, et quelle tension reçoit alors un enroulement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étoile ; 127 V"
+        },
+        {
+          "id": "b",
+          "text": "Étoile ; 220 V"
+        },
+        {
+          "id": "c",
+          "text": "Triangle ; 127 V"
+        },
+        {
+          "id": "d",
+          "text": "Triangle ; 220 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un enroulement supporte 127 V, la tension simple du réseau : couplage étoile.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le champ d'un moteur à 2 paires de pôles tourne sous 50 Hz. Calculer sa vitesse en tours par seconde.",
+      "answerKey": {
+        "value": 25,
+        "unit": "tr/s"
+      },
+      "explanation": "ns = f / p = 50 / 2 = 25 tr/s.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La plaque à bornes porte U1, V1, W1 en haut et W2, U2, V2 en bas. Quelles liaisons font partie du couplage triangle ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "U1 avec W2"
+        },
+        {
+          "id": "b",
+          "text": "V1 avec U2"
+        },
+        {
+          "id": "c",
+          "text": "W1 avec V2"
+        },
+        {
+          "id": "d",
+          "text": "U1 avec U2"
+        },
+        {
+          "id": "e",
+          "text": "W2 avec U2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Les trois barrettes verticales joignent la fin d'un enroulement au début du suivant. Relier U1 à U2 court-circuiterait un enroulement ; W2-U2 appartient à la barrette d'étoile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur à 4 pôles tourne à vide (aucune charge sur l'arbre) sur un réseau 50 Hz. Quelle vitesse peut-on relever ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "750 tr/min"
+        },
+        {
+          "id": "b",
+          "text": "1350 tr/min"
+        },
+        {
+          "id": "c",
+          "text": "1496 tr/min"
+        },
+        {
+          "id": "d",
+          "text": "1500 tr/min exactement, comme le champ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À vide, le glissement est presque nul : n est très proche de ns = 1500 tr/min, mais reste un peu en dessous, car la rotation est asynchrone.",
+      "difficulty": 2
+    }
+  ]
+}

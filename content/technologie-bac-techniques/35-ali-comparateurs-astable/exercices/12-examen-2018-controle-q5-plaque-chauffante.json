@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Plaque chauffante ⭐⭐⭐ : régulation par hystérésis",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. La sortie Us du comparateur attaque, à travers une résistance R, la base d'un transistor NPN T qui commande le relais KM de la plaque chauffante. Us vaut +Vcc. Dans quel état sont T et la bobine KM ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T bloqué et bobine non alimentée"
+        },
+        {
+          "id": "b",
+          "text": "T bloqué et bobine alimentée"
+        },
+        {
+          "id": "c",
+          "text": "T saturé et bobine non alimentée"
+        },
+        {
+          "id": "d",
+          "text": "T saturé et bobine alimentée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une sortie haute envoie un courant dans la base : T est saturé et la bobine KM est alimentée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. Le capteur délivre U0 = 0,002 × θ (en volts, θ en °C), puis un amplificateur non inverseur (R entre e− et la masse, 9·R en contre-réaction) donne U1. Calculer U1 pour θ = 330 °C, en volts.",
+      "answerKey": {
+        "value": 6.6,
+        "unit": "V"
+      },
+      "explanation": "U0 = 0,66 V et le gain vaut 1 + 9 = 10 : U1 = 6,6 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. U1 = 0,02 × θ (en volts, θ en °C) ; un soustracteur donne U2 = U1 − 6,4. Calculer U2 pour θ = 310 °C, en volts (avec son signe).",
+      "answerKey": {
+        "value": -0.2,
+        "unit": "V"
+      },
+      "explanation": "U1 = 0,02 × 310 = 6,2 V, donc U2 = 6,2 − 6,4 = −0,2 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. U2 attaque un comparateur à hystérésis inverseur de sortie Us, dont les seuils sont −0,2 V et +0,2 V. La plaque est très froide : U2 vaut −2 V. Que vaut Us ?\n<svg viewBox=\"0 0 340 200\"><title>Caractéristique Us = f(U2)</title><polyline points=\"30 100 315 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"170 190 170 15\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"318\" y=\"94\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U2</text><text x=\"176\" y=\"18\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Us</text><polyline points=\"40 40 225 40 225 160 305 160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"225 160 115 160 115 40\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"201 40 191 35 191 45\" fill=\"#1d4ed8\"/><polygon points=\"225 81 220 71 230 71\" fill=\"#1d4ed8\"/><polygon points=\"139 160 149 155 149 165\" fill=\"#1d4ed8\"/><polygon points=\"115 119 110 129 120 129\" fill=\"#1d4ed8\"/><text x=\"110\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−0,2</text><text x=\"230\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">+0,2</text><text x=\"164\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">+Vcc</text><text x=\"164\" y=\"176\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−Vcc</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "+Vcc"
+        },
+        {
+          "id": "b",
+          "text": "−Vcc"
+        },
+        {
+          "id": "c",
+          "text": "0 V"
+        },
+        {
+          "id": "d",
+          "text": "−2 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour un comparateur inverseur, U2 très inférieure au seuil bas donne la saturation haute.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. U1 = 0,02 × θ (en volts, θ en °C) ; un soustracteur donne U2 = U1 − 6,4. U2 attaque un comparateur à hystérésis inverseur de sortie Us, dont les seuils sont −0,2 V et +0,2 V. La plaque chauffe, Us = +Vcc. À quelle température Us bascule-t-elle à −Vcc ?\n<svg viewBox=\"0 0 340 200\"><title>Caractéristique Us = f(U2)</title><polyline points=\"30 100 315 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"170 190 170 15\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"318\" y=\"94\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U2</text><text x=\"176\" y=\"18\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Us</text><polyline points=\"40 40 225 40 225 160 305 160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"225 160 115 160 115 40\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"201 40 191 35 191 45\" fill=\"#1d4ed8\"/><polygon points=\"225 81 220 71 230 71\" fill=\"#1d4ed8\"/><polygon points=\"139 160 149 155 149 165\" fill=\"#1d4ed8\"/><polygon points=\"115 119 110 129 120 129\" fill=\"#1d4ed8\"/><text x=\"110\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−0,2</text><text x=\"230\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">+0,2</text><text x=\"164\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">+Vcc</text><text x=\"164\" y=\"176\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−Vcc</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "310 °C"
+        },
+        {
+          "id": "b",
+          "text": "320 °C"
+        },
+        {
+          "id": "c",
+          "text": "330 °C"
+        },
+        {
+          "id": "d",
+          "text": "340 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La sortie tombe quand U2, en montant, atteint +0,2 V : U1 = 6,6 V, soit θ = 330 °C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). La plaque chauffante, maintenue entre 310 °C et 330 °C, est commandée par des A.L.I. parfaits. U1 = 0,02 × θ (en volts, θ en °C) ; un soustracteur donne U2 = U1 − 6,4. U2 attaque un comparateur à hystérésis inverseur de sortie Us, dont les seuils sont −0,2 V et +0,2 V. La plaque a dépassé 330 °C puis refroidit ; elle est maintenant à 320 °C. Que vaut Us ?\n<svg viewBox=\"0 0 340 200\"><title>Caractéristique Us = f(U2)</title><polyline points=\"30 100 315 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"170 190 170 15\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"318\" y=\"94\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U2</text><text x=\"176\" y=\"18\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Us</text><polyline points=\"40 40 225 40 225 160 305 160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"225 160 115 160 115 40\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"201 40 191 35 191 45\" fill=\"#1d4ed8\"/><polygon points=\"225 81 220 71 230 71\" fill=\"#1d4ed8\"/><polygon points=\"139 160 149 155 149 165\" fill=\"#1d4ed8\"/><polygon points=\"115 119 110 129 120 129\" fill=\"#1d4ed8\"/><text x=\"110\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−0,2</text><text x=\"230\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">+0,2</text><text x=\"164\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">+Vcc</text><text x=\"164\" y=\"176\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−Vcc</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "+Vcc, car U2 est redevenue nulle"
+        },
+        {
+          "id": "b",
+          "text": "−Vcc, car U2 n'a pas atteint −0,2 V"
+        },
+        {
+          "id": "c",
+          "text": "0 V, car U2 est entre les deux seuils"
+        },
+        {
+          "id": "d",
+          "text": "+Vcc, car la température est sous 330 °C"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À 320 °C, U2 = 0 V est entre les seuils : la sortie garde l'état −Vcc acquis à 330 °C.",
+      "difficulty": 3
+    }
+  ]
+}

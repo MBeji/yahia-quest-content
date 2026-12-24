@@ -1,0 +1,86 @@
+{
+  "title": "🏛️ Bac 2011 principale · Moteur du poinçon ⭐⭐ : couplage, pôles, glissement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Le moteur est alimenté par un réseau triphasé 230/400 V (tension simple / composée). Comment coupler ses enroulements ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En triangle, chaque enroulement sous 400 V"
+        },
+        {
+          "id": "b",
+          "text": "En triangle, chaque enroulement sous 230 V"
+        },
+        {
+          "id": "c",
+          "text": "En étoile, chaque enroulement sous 400 V"
+        },
+        {
+          "id": "d",
+          "text": "En étoile, chaque enroulement sous 230 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ 230 signifie qu'un enroulement supporte 230 V, la tension simple du réseau : couplage étoile (Y 400 V).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Quel est le nombre de pôles du stator ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "La vitesse de synchronisme juste au-dessus de 1400 tr/min est 1500 tr/min : p = 50 × 60 / 1500 = 2, soit 4 pôles.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. En régime nominal, calculer le glissement en pourcentage, arrondi au centième.",
+      "answerKey": {
+        "value": 6.67,
+        "tolerance": 0.02,
+        "unit": "%"
+      },
+      "explanation": "g = (1500 − 1400) / 1500 ≈ 0,0667, soit 6,67 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. En étoile sur le réseau 230/400 V, au régime nominal, quel courant J, en ampères, traverse un enroulement ?",
+      "answerKey": {
+        "value": 1.9,
+        "unit": "A"
+      },
+      "explanation": "En étoile, on lit le courant 1,9 A de la plaque et J = I.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Le moteur est en étoile sur le réseau 230/400 V au régime nominal. La puissance absorbée est Pa = √3 × U × I × cos φ. La calculer en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 1093,
+        "tolerance": 2,
+        "unit": "W"
+      },
+      "explanation": "U = 400 V et I = 1,9 A : Pa = √3 × 400 × 1,9 × 0,83 ≈ 1093 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Découpage d'une membrane (bac 2011, principale). Moteur Mt2 du poinçon, ligne utile de la plaque : Δ 230 / Y 400 V ; 50 Hz ; 1400 tr/min ; 0,75 kW ; cos φ = 0,83 ; 3,3 / 1,9 A. Sa puissance absorbée vaut environ 1093 W et la plaque donne la puissance utile. Le rendement est le rapport puissance utile / puissance absorbée. Le calculer en pourcentage, arrondi au dixième.",
+      "answerKey": {
+        "value": 68.6,
+        "tolerance": 0.3,
+        "unit": "%"
+      },
+      "explanation": "η = 750 / 1093 ≈ 0,686, soit 68,6 %.",
+      "difficulty": 2
+    }
+  ]
+}

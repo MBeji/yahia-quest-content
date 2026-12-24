@@ -1,0 +1,128 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : remonter à la machine",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "171-172, 198-199",
+    "items": [
+      "Activité 2 (vitesse et glissement)",
+      "Activité 2 (couplage, question 7)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un réseau 50 Hz, un moteur asynchrone tourne à 570 tr/min avec un glissement de 5 %. Combien de pôles possède son stator ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "ns = n / (1 − g) = 570 / 0,95 = 600 tr/min. Alors p = 50 × 60 / 600 = 5 paires, soit 10 pôles.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à 4 pôles (50 Hz) tourne à 1425 tr/min. Calculer l'écart Ωs − Ω entre la vitesse angulaire du champ et celle du rotor, en rad/s, arrondi au centième.",
+      "answerKey": {
+        "value": 7.85,
+        "tolerance": 0.02,
+        "unit": "rad/s"
+      },
+      "explanation": "ns − n = 75 tr/min = 1,25 tr/s ; Ωs − Ω = 2π × 1,25 ≈ 7,85 rad/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Sur un réseau 230 V / 400 V (tension simple / composée), quelles associations « moteur et couplage » alimentent chaque enroulement sous sa tension prévue ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moteur 230 V / 400 V en étoile"
+        },
+        {
+          "id": "b",
+          "text": "Moteur 400 V / 690 V en triangle"
+        },
+        {
+          "id": "c",
+          "text": "Moteur 230 V / 400 V en triangle"
+        },
+        {
+          "id": "d",
+          "text": "Moteur 400 V / 690 V en étoile"
+        },
+        {
+          "id": "e",
+          "text": "Moteur 133 V / 230 V en étoile"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Il faut que la tension appliquée égale la plus petite valeur de la plaque : 230 V en étoile pour le premier, 400 V en triangle pour le deuxième. Les autres reçoivent trop (400 V au lieu de 230 V, 230 V au lieu de 133 V) ou trop peu (230 V au lieu de 400 V).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un moteur à 4 pôles tournant à 1440 tr/min, un élève écrit : « ns = 50/2 = 25, puis g = (25 − 1440) / 25 ». Quelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser l'écart par 1440 au lieu de 25"
+        },
+        {
+          "id": "b",
+          "text": "Écrire les deux vitesses dans la même unité : ns = 1500 tr/min"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer p = 2 par p = 4 dans le calcul de ns"
+        },
+        {
+          "id": "d",
+          "text": "Inverser la soustraction : g = (1440 − 25) / 25"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ns = f/p donne des tours par seconde. En tr/min, ns = 1500 et g = 60 / 1500 = 4 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le même moteur à 4 pôles (50 Hz) tourne à 1495 tr/min à vide, puis à 1425 tr/min en charge. Par combien son glissement a-t-il été multiplié ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "À vide g0 = 5 / 1500 ; en charge g = 75 / 1500. Le rapport est 75 / 5 = 15, alors que la vitesse n'a baissé que de 70 tr/min sur 1495.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur 400 V / 690 V est couplé en étoile sur un réseau 230 V / 400 V (tension simple / composée). Qu'en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il fonctionne normalement, car 400 V figure sur sa plaque"
+        },
+        {
+          "id": "b",
+          "text": "Ses enroulements reçoivent 230 V, moins que les 400 V prévus"
+        },
+        {
+          "id": "c",
+          "text": "Ses enroulements reçoivent 400 V, plus que les 230 V prévus"
+        },
+        {
+          "id": "d",
+          "text": "Ses enroulements reçoivent 690 V, trop pour leur isolant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En étoile, un enroulement ne reçoit que la tension simple, 230 V, alors qu'il est prévu pour 400 V : le moteur est sous-alimenté. Le couplage triangle convient.",
+      "difficulty": 3
+    }
+  ]
+}
