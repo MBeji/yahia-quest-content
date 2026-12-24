@@ -106,7 +106,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-5eme`) | ⚠️ partielle 100 % | 8/8 | — pas d'examen national | compléter la fiche |
-| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 20/20 | — pas d'examen national | — |
+| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 20/20 | — pas d'examen national | — (mis de côté : ch. 04, 2ᵉ hadith officiel p.128, attribution au البخاري douteuse ; ch. 20, hadith d'Ahmad imprimé tronqué p.113) |
 | eveil (`eveil-scientifique-5eme`) | ✅ complète | 10/10 | — pas d'examen national | — |
 | francais (`french-5eme`) | ⚠️ partielle 26 % | 8 | — pas d'examen national | compléter la fiche |
 | maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — (20 chapitres sur la fiche, 2026-12-12) |
@@ -251,7 +251,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 **B. Chapitres à écrire**
 
-- 5ᵉ : éducation islamique 8 chapitres (13-20) ; mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
+- 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
 - Bac : anglais 2 chapitres (41-42, bloqués par les pages 248-260 du manuel non lues ; 12 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
