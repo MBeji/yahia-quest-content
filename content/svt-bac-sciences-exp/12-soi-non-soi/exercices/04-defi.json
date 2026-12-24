@@ -7,30 +7,6 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On étudie deux sangs (résultats d'illustration).\n<svg viewBox=\"0 0 267 132\"><title>Résultats des mélanges entre les sangs de deux sujets M et P</title><rect x=\"6\" y=\"6\" width=\"255\" height=\"120\" fill=\"none\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"30\" x2=\"261\" y2=\"30\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"54\" x2=\"261\" y2=\"54\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"78\" x2=\"261\" y2=\"78\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"102\" x2=\"261\" y2=\"102\" stroke=\"#0f172a\"/><line x1=\"176\" y1=\"6\" x2=\"176\" y2=\"126\" stroke=\"#0f172a\"/><text x=\"91.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Mélange</text><text x=\"218.5\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Agglutination</text><text x=\"91.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Hématies de M + sérum anti-A</text><text x=\"218.5\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">non</text><text x=\"91.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Hématies de M + sérum anti-B</text><text x=\"218.5\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text><text x=\"91.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Plasma de M + hématies de P</text><text x=\"218.5\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text><text x=\"91.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Plasma de P + hématies de M</text><text x=\"218.5\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">non</text></svg>\nQue possède P ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Agglutinogène A seul et agglutinine anti-B"
-        },
-        {
-          "id": "b",
-          "text": "Agglutinogène B seul et agglutinine anti-A"
-        },
-        {
-          "id": "c",
-          "text": "Agglutinogènes A et B, aucune agglutinine"
-        },
-        {
-          "id": "d",
-          "text": "Aucun agglutinogène, agglutinines anti-A et anti-B"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "M : agglutiné par anti-B seulement, donc groupe B, son plasma contient anti-A. Il agglutine les hématies de P, qui portent donc A. Le plasma de P n'agglutine pas les hématies de M (qui portent B) : il n'a pas d'anti-B, P porte aussi B. P est AB.",
-      "difficulty": 3
-    },
-    {
       "prompt": "On extrait les immunoglobulines du plasma d'un sujet du groupe B, puis on les met avec des hématies de chacun des quatre groupes. Quelles hématies sont agglutinées ?",
       "options": [
         {
@@ -56,32 +32,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "On prélève des cellules de peau chez une souris. Dans une partie, on introduit un gène viral qui les fait fabriquer une protéine virale ; l'autre partie reste intacte. On regreffe les deux lots à la même souris. Que prévoir ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Les cellules modifiées persistent : elles viennent de la souris, donc du soi",
-          "misconceptionTag": "bio.soi.cellule-propre-toujours-toleree"
-        },
-        {
-          "id": "b",
-          "text": "Les cellules modifiées persistent : leurs molécules HLA sont restées les mêmes",
-          "misconceptionTag": "bio.soi.cellule-propre-toujours-toleree"
-        },
-        {
-          "id": "c",
-          "text": "Les cellules modifiées sont détruites : le gène a rendu leurs HLA étrangères"
-        },
-        {
-          "id": "d",
-          "text": "Les cellules modifiées sont détruites : un peptide viral est sur leurs HLA"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le gène viral ne change pas les molécules HLA de la souris, mais les cellules fabriquent une protéine virale, dont des fragments sont exposés sur les HLA : c'est un soi modifié. Les cellules intactes, témoin, restent tolérées.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Une mère Rh−, jamais sensibilisée, vient d'accoucher d'un premier enfant Rh+. On lui injecte des anticorps anti-D dans les 72 h. Par quel mécanisme cette injection protège-t-elle un futur enfant Rh+ ?",
       "options": [
         {
@@ -103,6 +53,56 @@
       ],
       "correctOption": "c",
       "explanation": "Les anti-D injectés éliminent les hématies Rh+ du bébé présentes chez la mère avant qu'elle ne prépare sa réponse ; elle ne garde donc pas de mémoire. Ils n'apportent pas l'antigène, et la mère n'avait pas d'anti-D avant tout contact.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie deux sangs (résultats d'illustration).\n<svg viewBox=\"0 0 267 132\"><title>Résultats des mélanges entre les sangs de deux sujets M et P</title><rect x=\"6\" y=\"6\" width=\"255\" height=\"120\" fill=\"none\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"30\" x2=\"261\" y2=\"30\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"54\" x2=\"261\" y2=\"54\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"78\" x2=\"261\" y2=\"78\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"102\" x2=\"261\" y2=\"102\" stroke=\"#0f172a\"/><line x1=\"176\" y1=\"6\" x2=\"176\" y2=\"126\" stroke=\"#0f172a\"/><text x=\"91.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Mélange</text><text x=\"218.5\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Agglutination</text><text x=\"91.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Hématies de M + sérum anti-A</text><text x=\"218.5\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">non</text><text x=\"91.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Hématies de M + sérum anti-B</text><text x=\"218.5\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text><text x=\"91.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Plasma de M + hématies de P</text><text x=\"218.5\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text><text x=\"91.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Plasma de P + hématies de M</text><text x=\"218.5\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">non</text></svg>\nQue possède P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agglutinogène A seul et agglutinine anti-B"
+        },
+        {
+          "id": "b",
+          "text": "Agglutinogène B seul et agglutinine anti-A"
+        },
+        {
+          "id": "c",
+          "text": "Agglutinogènes A et B, aucune agglutinine"
+        },
+        {
+          "id": "d",
+          "text": "Aucun agglutinogène, agglutinines anti-A et anti-B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M : agglutiné par anti-B seulement, donc groupe B, son plasma contient anti-A. Il agglutine les hématies de P, qui portent donc A. Le plasma de P n'agglutine pas les hématies de M (qui portent B) : il n'a pas d'anti-B, P porte aussi B. P est AB.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On prélève des cellules de peau chez une souris. Dans une partie, on introduit un gène viral qui les fait fabriquer une protéine virale ; l'autre partie reste intacte. On regreffe les deux lots à la même souris. Chez la souris, des marqueurs tissulaires jouent le même rôle que les HLA humaines. Que prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cellules modifiées persistent : elles viennent de la souris, donc du soi",
+          "misconceptionTag": "bio.soi.cellule-propre-toujours-toleree"
+        },
+        {
+          "id": "b",
+          "text": "Les cellules modifiées persistent : leurs marqueurs tissulaires sont restés les mêmes",
+          "misconceptionTag": "bio.soi.cellule-propre-toujours-toleree"
+        },
+        {
+          "id": "c",
+          "text": "Les cellules modifiées sont détruites : le gène a rendu leurs marqueurs étrangers"
+        },
+        {
+          "id": "d",
+          "text": "Les cellules modifiées sont détruites : leurs marqueurs exposent un peptide viral"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le gène viral ne change pas les marqueurs tissulaires de la souris, mais les cellules fabriquent une protéine virale, dont des fragments sont exposés sur ces marqueurs : c'est un soi modifié. Les cellules intactes, témoin, restent tolérées.",
       "difficulty": 3
     },
     {
@@ -161,7 +161,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le système immunitaire inspecte les peptides présentés par les molécules HLA : sans HLA, pas de complexe HLA-peptide à reconnaître. La cellule reste anormale, mais échappe à cette voie de surveillance.",
+      "explanation": "Le système immunitaire inspecte les peptides présentés par les molécules HLA : sans HLA, pas de complexe HLA-peptide à reconnaître. La cellule reste anormale, mais échappe à cette voie de surveillance. D'autres défenses, hors programme, peuvent encore l'atteindre.",
       "difficulty": 3
     }
   ]

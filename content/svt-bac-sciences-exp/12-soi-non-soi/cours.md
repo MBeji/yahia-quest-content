@@ -210,7 +210,7 @@ Hématies de X : aucune agglutination avec anti-B, ni avec le mélange anti-A + 
 :::
 
 ::: piege
-**Erreur : inverser le sens de la comparaison.** « Le donneur A a un anti-B, et le receveur est B : danger » oublie que l'on regarde d'abord les **hématies du donneur** et le **plasma du receveur** : ici, le plasma B contient anti-A, qui vise les hématies A.
+**Erreur : inverser le sens de la comparaison.** « Le donneur O a un anti-A, et le receveur est A : danger » oublie que l'on regarde d'abord les **hématies du donneur** et le **plasma du receveur** : ici, les hématies O ne portent ni A ni B, l'anti-B du receveur ne les agglutine pas, et le plasma du donneur est dilué. Le don d'hématies est possible.
 :::
 
 ::: verifie À toi : un don à vérifier
@@ -241,22 +241,22 @@ Comment ce marqueur se comporte-t-il, et pourquoi concerne-t-il certaines grosse
 <title>Sensibilisation d'une mère Rhésus négatif au cours de deux grossesses</title>
 <text x="80" y="14" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">1re grossesse</text>
 <text x="250" y="14" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">2e grossesse</text>
-<line x1="165" y1="6" x2="165" y2="190" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="178" y1="6" x2="178" y2="190" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
 <circle cx="45" cy="38" r="14" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <path d="M23 118 Q21 56 45 56 Q75 60 71 94 L59 118 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="215" cy="38" r="14" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <path d="M193 118 Q191 56 215 56 Q245 60 241 94 L229 118 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="60" cy="100" r="10" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="230" cy="100" r="10" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/>
-<line x1="70" y1="98" x2="108" y2="82" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/><path d="M103.6 87.5 L108.0 82.0 L101.0 81.3" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="112" y="78" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">hématies Rh+</text>
-<text x="112" y="90" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">à la naissance</text>
+<line x1="70" y1="98" x2="98" y2="82" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round"/><path d="M94.6 88.0 L98.0 82.0 L91.1 82.1" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="78" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">hématies Rh+</text>
+<text x="102" y="90" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">à la naissance</text>
 <line x1="120" y1="96" x2="120" y2="126" stroke="#166534" stroke-width="1.5" stroke-linecap="round"/><path d="M116.6 119.9 L120.0 126.0 L123.4 119.9" fill="none" stroke="#166534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="112" y="140" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">anti-D formés</text>
 <text x="112" y="153" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">par la mère</text>
 <line x1="278" y1="78" x2="244" y2="97" stroke="#166534" stroke-width="1.5" stroke-linecap="round"/><path d="M247.7 91.1 L244.0 97.0 L251.0 96.9" fill="none" stroke="#166534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="284" y="70" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">anti-D</text>
-<text x="284" y="83" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">maternels</text>
+<text x="284" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">anti-D</text>
+<text x="284" y="74" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">maternels</text>
 <text x="250" y="140" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">hématies du fœtus</text>
 <text x="250" y="153" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">détruites</text>
 <text x="45" y="172" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">mère Rh−, fœtus Rh+</text>
@@ -342,14 +342,14 @@ Autogreffes et isogreffes sont acceptées ; allogreffes et xénogreffes sont en 
 </svg>
 :::
 
-Sur la figure, la courbe des frères et sœurs est la plus haute, et celle des non-apparentés s'effondre avant la fin de la première année.
+Sur la figure, la courbe des frères et sœurs est la plus haute, et celle des non-apparentés s'effondre avant la fin de la première année. Ces valeurs ne se comparent pas à celles de l'exemple qui suit : ce sont deux séries de greffes différentes. Dans les deux, la parenté augmente les chances.
 
 ::: exemple Exploiter deux documents
 
 Des greffes de peau chez l'homme (document du manuel) : vrais jumeaux, 23 succès sur 23 ; apparentés, 303 sur 612 ; non apparentés, 0 sur 12.
 
 1. Analyser : le succès est de 100 %, puis d'environ 49,5 %, puis de 0 %.
-2. Interpréter : plus donneur et receveur partagent de gènes, plus le greffon est accepté.
+2. Interpréter : plus donneur et receveur partagent d'**allèles**, plus le greffon a de chances d'être accepté.
 3. Chez la souris, une première allogreffe est rejetée en 12 jours ; une seconde greffe du même donneur est rejetée en 4 jours.
 4. Conclure : le système immunitaire distingue le soi du non-soi, et il répond plus vite au second contact : il a gardé une **mémoire**, étudiée au chapitre suivant.
 :::
@@ -363,7 +363,7 @@ Un rein de frère est-il forcément accepté ?
 
 ---
 
-Non : le lien de parenté augmente les chances, sans les garantir (303 échecs sur 612 greffes de peau entre apparentés, soit environ la moitié).
+Non : le lien de parenté augmente les chances, sans les garantir (309 échecs sur 612 greffes de peau entre apparentés, soit environ la moitié).
 :::
 
 ::: retenir
@@ -397,7 +397,7 @@ Les **HLA de classe I** sont présentes sur toutes les cellules **nucléées** ;
 </svg>
 :::
 
-Sur le bras court du **chromosome 6**, les gènes **A, B et C** codent les HLA de classe I ; la région **D** code les HLA de classe II. Ces gènes sont **polymorphes** : chacun existe sous de nombreux allèles (le manuel en recense 82 pour A, 188 pour B, 63 pour C et 199 pour D ; on en connaît aujourd'hui bien davantage). La combinaison d'allèles est si variée que deux personnes non apparentées ont très rarement la même ; les vrais jumeaux ont la même, et des frères et sœurs peuvent la partager.
+Sur le bras court du **chromosome 6**, les gènes **A, B et C** codent les HLA de classe I ; le gène **D** (en réalité une région, que le programme compte pour un gène) code les HLA de classe II. Ces gènes sont **polymorphes** : chacun existe sous de nombreux allèles (le manuel en recense 82 pour A, 188 pour B, 63 pour C et 199 pour D ; on en connaît aujourd'hui bien davantage). La combinaison d'allèles est si variée que deux personnes non apparentées ont très rarement la même ; les vrais jumeaux ont la même, et des frères et sœurs peuvent la partager.
 
 ::: figure Le CMH occupe une région du chromosome 6 ; D (classe II) puis B, C et A (classe I)
 <svg viewBox="0 0 320 134">
@@ -457,7 +457,7 @@ Comment le système immunitaire sait-il que quelque chose a changé à l'intéri
 **Soi modifié** : cellule de l'organisme qui expose à sa surface un complexe molécule HLA – peptide anormal ou étranger ; il est reconnu comme non-soi.
 :::
 
-Dans chaque cellule, des enzymes découpent les protéines fabriquées dans le cytoplasme. Des fragments (**peptides**) sont portés à la surface, associés à des molécules HLA : c'est une « vitrine » de ce que la cellule produit. Les cellules immunitaires l'inspectent. Une cellule normale présente des peptides du soi : pas de réponse (tolérance). Une cellule infectée ou cancéreuse présente un peptide viral ou anormal : une réponse est déclenchée.
+Dans chaque cellule, des enzymes découpent les protéines fabriquées dans le cytoplasme. Des fragments (**peptides**) s'associent, dans la cellule, à des molécules HLA, puis le complexe est porté à la surface : c'est une « vitrine » de ce que la cellule produit. Les cellules immunitaires l'inspectent. Une cellule normale présente des peptides du soi : pas de réponse (tolérance). Une cellule infectée ou cancéreuse présente un peptide viral ou anormal : une réponse est déclenchée.
 
 ::: figure La cellule expose des fragments de ses protéines : seul un peptide anormal ou viral déclenche une réponse
 <svg viewBox="0 0 330 166">
