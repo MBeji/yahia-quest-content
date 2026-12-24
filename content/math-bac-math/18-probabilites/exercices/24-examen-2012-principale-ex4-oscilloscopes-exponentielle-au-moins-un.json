@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 4 ⭐⭐ : loi exponentielle, conversion d'unité et nombre minimal d'appareils",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "La durée de vie X, en années, d'un oscilloscope suit la loi exponentielle de paramètre 0,125. Quelle expression donne p(X > 10) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − e^(−1,25)"
+        },
+        {
+          "id": "b",
+          "text": "e^(−1,25)"
+        },
+        {
+          "id": "c",
+          "text": "0,125 e^(−1,25)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−10/0,125)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour une loi exponentielle de paramètre λ, p(X > t) = e^(−λt). Ici λt = 0,125 × 10 = 1,25, donc p(X > 10) = e^(−1,25) ≈ 0,286 ✓. Piège classique : prendre la fonction de répartition 1 − e^(−λt), qui est p(X ≤ 10), la densité λe^(−λt), ou diviser t par λ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée de vie X, en années, d'un oscilloscope suit la loi exponentielle de paramètre 0,125. Quelle expression donne la probabilité que la durée de vie d'un oscilloscope soit inférieure à 6 mois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − e^(−0,75)",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "e^(−1/16)"
+        },
+        {
+          "id": "c",
+          "text": "1 − e^(−1/16)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−0,75)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'unité est l'année : 6 mois = 0,5 an. Donc p(X ≤ 0,5) = 1 − e^(−0,125 × 0,5), et 0,125 × 0,5 = 1/16. L'exposant −0,75 vient de t = 6. Piège classique : prendre t = 6 sans convertir, ou donner la probabilité de dépasser 6 mois, e^(−λt), au lieu de celle d'être en dessous.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de vie X, en années, d'un oscilloscope suit la loi exponentielle de paramètre 0,125. Quelle est, à 10⁻³ près par défaut, la probabilité qu'un oscilloscope ait une durée de vie inférieure à 6 mois ? On donne e^(−0,0625) ≈ 0,9394 et e^(−0,75) ≈ 0,4724.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,939"
+        },
+        {
+          "id": "b",
+          "text": "0,527"
+        },
+        {
+          "id": "c",
+          "text": "0,472"
+        },
+        {
+          "id": "d",
+          "text": "0,060"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(X ≤ 0,5) = 1 − e^(−0,0625) ≈ 1 − 0,9394 = 0,0606, soit 0,060 par défaut ✓. Piège classique : s'arrêter à e^(−0,0625) (0,939), qui est p(X > 0,5), ou prendre 6 années à la place de 6 mois (1 − e^(−0,75) ≈ 0,527, et son complément 0,472).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. Un responsable commande n oscilloscopes (n ≥ 2) et note p₁ la probabilité qu'au moins un dépasse 10 ans. Quelle est l'expression de p₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − (0,714)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "1 − (0,286)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "n × 0,286"
+        },
+        {
+          "id": "d",
+          "text": "(0,286)ⁿ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'événement contraire est « aucun ne dépasse 10 ans » : sa probabilité est (1 − 0,286)ⁿ = (0,714)ⁿ par indépendance. Donc p₁ = 1 − (0,714)ⁿ ✓. Piège classique : ne pas passer au complément, additionner les probabilités (n × 0,286 peut dépasser 1), ou calculer la probabilité que tous dépassent 10 ans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. On note p₁ la probabilité qu'au moins un des n oscilloscopes dépasse 10 ans. À quelle inégalité la condition p₁ > 0,999 est-elle équivalente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n < ln(0,001)/ln(0,714)"
+        },
+        {
+          "id": "b",
+          "text": "n > ln(0,001)/ln(0,714)"
+        },
+        {
+          "id": "c",
+          "text": "n > ln(0,999)/ln(0,714)"
+        },
+        {
+          "id": "d",
+          "text": "n > ln(0,001)/ln(0,286)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p₁ = 1 − (0,714)ⁿ, donc p₁ > 0,999 équivaut à (0,714)ⁿ < 0,001, soit n ln(0,714) < ln(0,001). Comme ln(0,714) < 0, on change le sens en divisant : n > ln(0,001)/ln(0,714) ✓. Piège classique : garder le sens de l'inégalité, oublier le complément (ln 0,999), ou prendre la probabilité de succès à la place de celle de l'échec.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les durées de vie des oscilloscopes sont indépendantes et chacun dépasse 10 ans avec la probabilité 0,286. Combien d'oscilloscopes faut-il commander au minimum pour que la probabilité qu'au moins un dépasse 10 ans soit supérieure à 0,999 ? On donne ln(0,001) ≈ −6,908, ln(0,714) ≈ −0,337, ln(0,999) ≈ −0,001 et ln(0,286) ≈ −1,252.",
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut (0,714)ⁿ < 0,001, soit n > ln(0,001)/ln(0,714) ≈ 6,908/0,337 ≈ 20,5. Le plus petit entier convenable est 21 ✓. Piège classique : tronquer à 20, qui ne suffit pas, ajouter un appareil de trop après l'arrondi, ou multiplier 0,286 par n jusqu'à 0,999.",
+      "difficulty": 2
+    }
+  ]
+}

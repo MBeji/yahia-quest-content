@@ -1,0 +1,159 @@
+{
+  "title": "Pratique ⭐ : schéma équivalent, f.c.é.m et puissances",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "207-215, 234",
+    "items": [
+      "Activité 2 (plaque, essai à vide)",
+      "Activité 3 (essai à vide)",
+      "Résumé, rubriques 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque puissance d'un moteur à courant continu à son expression (U, I pour l'induit, E' la f.c.é.m, Tu le couple utile, Ω la vitesse angulaire).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Puissance absorbée par l'induit"
+        },
+        {
+          "id": "l2",
+          "text": "Puissance électromagnétique"
+        },
+        {
+          "id": "l3",
+          "text": "Pertes Joule dans l'induit"
+        },
+        {
+          "id": "l4",
+          "text": "Puissance utile"
+        },
+        {
+          "id": "r1",
+          "text": "U × I"
+        },
+        {
+          "id": "r2",
+          "text": "E' × I"
+        },
+        {
+          "id": "r3",
+          "text": "R × I²"
+        },
+        {
+          "id": "r4",
+          "text": "Tu × Ω"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "L'induit absorbe U × I ; il en perd R × I² dans sa résistance ; il reste E' × I, la puissance électromagnétique ; sur l'arbre on recueille Tu × Ω.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour mesurer la résistance d'un induit, on bloque son rotor et on applique U = 4,5 V ; l'induit absorbe I = 3 A. Que vaut R, en ohms ?",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0,
+        "unit": "Ω"
+      },
+      "explanation": "Rotor bloqué, n = 0 donc E' = 0 : U = R × I et R = 4,5 / 3 = 1,5 Ω.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à aimant permanent tourne à 1200 tr/min avec une f.c.é.m E' = 72 V. La loi s'écrit E' = K × n avec n en tr/s. Que vaut K, en V par tr/s ?",
+      "answerKey": {
+        "value": 3.6,
+        "tolerance": 0.01,
+        "unit": "V/(tr/s)"
+      },
+      "explanation": "n = 1200 / 60 = 20 tr/s, donc K = E' / n = 72 / 20 = 3,6 V/(tr/s).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à excitation indépendante : l'induit absorbe I = 6 A sous U = 120 V, l'inducteur absorbe i = 0,6 A sous u = 100 V. Quelle puissance totale le moteur absorbe-t-il, en watts ?",
+      "answerKey": {
+        "value": 780,
+        "tolerance": 0,
+        "unit": "W"
+      },
+      "explanation": "Pa = U × I + u × i = 120 × 6 + 100 × 0,6 = 720 + 60 = 780 W.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Vu de ses bornes, à quoi équivaut l'induit d'un moteur à courant continu en rotation, en régime établi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une résistance R en parallèle avec une f.c.é.m E'"
+        },
+        {
+          "id": "b",
+          "text": "Une résistance R seule, comme un radiateur"
+        },
+        {
+          "id": "c",
+          "text": "Une f.c.é.m E' seule, sans aucune résistance"
+        },
+        {
+          "id": "d",
+          "text": "Une résistance R en série avec une f.c.é.m E'"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les conducteurs ont une résistance R, et la rotation fait naître E' qui s'oppose à la source : les deux sont traversés par le même courant, donc en série, d'où U = E' + R × I.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un inducteur bobiné de résistance r = 150 Ω est alimenté sous u = 180 V. Quelles sont ses pertes par effet Joule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "180 W"
+        },
+        {
+          "id": "b",
+          "text": "1,2 W"
+        },
+        {
+          "id": "c",
+          "text": "216 W"
+        },
+        {
+          "id": "d",
+          "text": "270 W"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant inducteur vaut i = u / r = 180 / 150 = 1,2 A, et les pertes valent r × i² = 150 × 1,44 = 216 W, soit aussi u × i.",
+      "difficulty": 1
+    }
+  ]
+}

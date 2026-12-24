@@ -1,0 +1,146 @@
+{
+  "title": "Test de compréhension ⭐ : l'A.L.I. en régime linéaire",
+  "questions": [
+    {
+      "prompt": "Sur le boîtier µA741 à 8 broches, quelle broche est l'entrée inverseuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La broche 2"
+        },
+        {
+          "id": "b",
+          "text": "La broche 3"
+        },
+        {
+          "id": "c",
+          "text": "La broche 6"
+        },
+        {
+          "id": "d",
+          "text": "La broche 7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La broche 2 est e−. La broche 3 est e+, la broche 6 la sortie et la broche 7 l'alimentation positive.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces affirmations sur un A.L.I. idéal, lesquelles sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les courants i+ et i− sont nuls"
+        },
+        {
+          "id": "b",
+          "text": "L'impédance de sortie est nulle"
+        },
+        {
+          "id": "c",
+          "text": "L'impédance d'entrée est infinie"
+        },
+        {
+          "id": "d",
+          "text": "L'amplification différentielle est nulle"
+        },
+        {
+          "id": "e",
+          "text": "La tension de sortie est toujours nulle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Idéal : impédance d'entrée infinie, donc i+ = i− = 0, et impédance de sortie nulle. L'amplification différentielle est infinie et non nulle, et la sortie prend des valeurs entre −V et +V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle liaison constitue une réaction négative (contre-réaction) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une résistance entre la sortie et e+"
+        },
+        {
+          "id": "b",
+          "text": "Une résistance entre e+ et la masse"
+        },
+        {
+          "id": "c",
+          "text": "Une résistance entre la sortie et e−"
+        },
+        {
+          "id": "d",
+          "text": "Une résistance entre la source et e−"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La contre-réaction ramène la sortie sur l'entrée inverseuse e−. Un retour sur e+ est une réaction positive, et les deux autres liaisons ne partent pas de la sortie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La sortie d'un A.L.I. idéal peut aller de 0 V à 10 V, sans jamais devenir négative. Comment est-il alimenté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par deux sources de 10 V, point milieu à la masse"
+        },
+        {
+          "id": "b",
+          "text": "Par deux sources de 5 V, point milieu à la masse"
+        },
+        {
+          "id": "c",
+          "text": "Par une source de 20 V, borne −V à la masse"
+        },
+        {
+          "id": "d",
+          "text": "Par une source de 10 V, borne −V à la masse"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La limite basse 0 V impose −V à la masse, et la limite haute 10 V impose +V = 10 V. Deux sources avec point milieu donneraient aussi des sorties négatives.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un amplificateur inverseur à A.L.I. idéal a R1 = 2,2 kΩ (entrée vers e−) et R2 = 11 kΩ (sortie vers e−), e+ à la masse, alimentation ±15 V. On applique Ve = 0,8 V. Calculer Vs, en volts.",
+      "answerKey": {
+        "value": -4,
+        "unit": "V"
+      },
+      "explanation": "Av = −R2/R1 = −11/2,2 = −5, donc Vs = −5 × 0,8 = −4 V, bien entre −15 et +15 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comment obtient-on un suiveur de tension avec un A.L.I. ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ve sur e−, la sortie reliée à e+ par un fil"
+        },
+        {
+          "id": "b",
+          "text": "Ve sur e+, la sortie reliée à e− par un fil"
+        },
+        {
+          "id": "c",
+          "text": "Ve sur e+, la sortie reliée à la masse par un fil"
+        },
+        {
+          "id": "d",
+          "text": "Ve sur e−, la sortie reliée à e− par un fil"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le suiveur applique Ve sur e+ et renvoie toute la sortie sur e− : V(e−) = Vs et V(e+) = Ve, donc Vs = Ve.",
+      "difficulty": 2
+    }
+  ]
+}

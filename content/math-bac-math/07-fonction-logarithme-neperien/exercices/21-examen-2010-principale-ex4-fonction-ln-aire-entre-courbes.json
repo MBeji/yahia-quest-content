@@ -1,0 +1,274 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 4 ⭐⭐⭐ : fonction ln x − x ln x + x, lecture graphique, positions relatives et aire entre deux courbes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Quelles sont les limites de f en 0⁺ et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim en 0⁺ : −∞ ; lim en +∞ : +∞"
+        },
+        {
+          "id": "b",
+          "text": "lim en 0⁺ : −∞ ; lim en +∞ : −∞"
+        },
+        {
+          "id": "c",
+          "text": "lim en 0⁺ : +∞ ; lim en +∞ : −∞"
+        },
+        {
+          "id": "d",
+          "text": "lim en 0⁺ : 0 ; lim en +∞ : −∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En 0⁺ : ln x → −∞, x ln x → 0 et x → 0, donc f(x) → −∞. En +∞, on factorise : f(x) = x((ln x)/x − ln x + 1) ; la parenthèse tend vers −∞ puisque (ln x)/x → 0, donc f(x) → −∞ ✓. Piège classique : croire que le terme x l'emporte sur x ln x, ou traiter ln x comme négligeable en 0⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Quelle est la limite de f(x)/x quand x tend vers +∞, et qu'en déduit-on pour la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 : branche infinie de direction la droite d'équation y = x"
+        },
+        {
+          "id": "b",
+          "text": "0 : branche parabolique de direction l'axe des abscisses"
+        },
+        {
+          "id": "c",
+          "text": "−∞ : la droite d'équation x = 0 est asymptote oblique à la courbe"
+        },
+        {
+          "id": "d",
+          "text": "−∞ : branche parabolique de direction l'axe des ordonnées"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x)/x = (ln x)/x − ln x + 1. Le premier terme tend vers 0 et −ln x tend vers −∞, donc f(x)/x → −∞. Comme f(x) → −∞ aussi, la courbe admet en +∞ une branche parabolique de direction (O, j) ✓. Piège classique : oublier le terme −ln x (on trouve 1), ou confondre cette branche avec une asymptote.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Quelle est l'expression de f′(x) pour x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1/x − ln x"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1/x − ln x + 2"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 1/x + ln x + 2"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1/x + ln x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(ln x)′ = 1/x ; (x ln x)′ = ln x + 1 ; (x)′ = 1. Donc f′(x) = 1/x − ln x − 1 + 1 = 1/x − ln x ✓. Piège classique : se tromper de signe en dérivant −x ln x (on trouve 1/x + ln x + 2), ne retrancher que ln x en laissant +1 en trop, ou se tromper de signe sur le seul terme en ln (on trouve 1/x + ln x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre les courbes C_g de g : x ↦ 1/x et C_h de h : x ↦ ln x sur ]0 ; +∞[ ; elles se coupent au point d'abscisse β. Par lecture graphique, quel est le signe de g(x) − h(x) ? <svg viewBox=\"0 0 340 230\"><path d=\"M30.0 157.9 H335\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M30.0 225 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M335 157.9 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M30.0 8 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"21.0\" y=\"171.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><path d=\"M53.9 17.8 L60.5 48.1 L67.1 67.7 L73.7 81.3 L80.3 91.4 L86.9 99.1 L93.5 105.2 L100.1 110.1 L106.7 114.2 L113.3 117.7 L119.9 120.7 L126.5 123.2 L133.1 125.4 L139.7 127.4 L146.3 129.1 L152.9 130.6 L159.5 132.0 L166.1 133.3 L172.7 134.4 L179.3 135.5 L185.9 136.4 L192.5 137.3 L199.1 138.1 L205.7 138.8 L212.3 139.5 L218.9 140.2 L225.5 140.8 L232.1 141.3 L238.7 141.8 L245.3 142.3 L252.0 142.8 L258.6 143.2 L265.2 143.6 L271.8 144.0 L278.4 144.4 L285.0 144.7 L291.6 145.1 L298.2 145.4 L304.8 145.7 L311.4 146.0 L318.0 146.2\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M51.8 213.6 L58.4 200.9 L65.1 190.9 L71.7 182.6 L78.4 175.6 L85.0 169.5 L91.7 164.0 L98.4 159.1 L105.0 154.7 L111.7 150.7 L118.3 146.9 L125.0 143.5 L131.6 140.3 L138.3 137.2 L144.9 134.4 L151.6 131.7 L158.3 129.2 L164.9 126.8 L171.6 124.5 L178.2 122.3 L184.9 120.2 L191.5 118.2 L198.2 116.3 L204.8 114.4 L211.5 112.7 L218.2 110.9 L224.8 109.3 L231.5 107.7 L238.1 106.1 L244.8 104.6 L251.4 103.2 L258.1 101.8 L264.7 100.4 L271.4 99.1 L278.0 97.8 L284.7 96.5 L291.4 95.3 L298.0 94.1 L304.7 92.9 L311.3 91.8 L318.0 90.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"153.8\" y1=\"157.9\" x2=\"153.8\" y2=\"130.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"153.8\" y=\"172.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">β</text><path d=\"M100.2 154.9 V160.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"107.2\" y=\"172.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><path d=\"M27.0 110.2 H33.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"20.0\" y=\"114.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"80.1\" y=\"48.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">C<tspan font-size=\"9\" dy=\"3\">g</tspan></text><text x=\"289.9\" y=\"84.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">C<tspan font-size=\"9\" dy=\"3\">h</tspan></text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négatif sur ]0 ; β[, nul en β, positif sur ]β ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Positif sur ]0 ; 1[, nul en 1, négatif sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Positif sur ]0 ; β[, nul en β, négatif sur ]β ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Négatif sur ]0 ; 1[, puis positif sur tout l'intervalle ]1 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g(x) − h(x) est positif là où C_g est au-dessus de C_h. C'est le cas à gauche de β ; les courbes se croisent en β, puis C_h passe au-dessus. Donc le signe est + sur ]0 ; β[ et − sur ]β ; +∞[ ✓. Piège classique : inverser les deux courbes, ou lire le signe de h seule (qui change en x = 1) au lieu de la position relative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Cette fonction atteint son maximum en β, solution de l'équation ln x = 1/x. Quelle est la valeur de f(β) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "β − 1/β − 1"
+        },
+        {
+          "id": "b",
+          "text": "β + 1/β − 1"
+        },
+        {
+          "id": "c",
+          "text": "β + 1/β + 1"
+        },
+        {
+          "id": "d",
+          "text": "1/β + β − β²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme ln β = 1/β : f(β) = ln β − β ln β + β = 1/β − β × (1/β) + β = β + 1/β − 1 ✓. C'est le maximum de f. Piège classique : se tromper de signe devant 1/β ou devant le 1, ou remplacer ln β par 1/β dans le premier terme seulement et lire β ln β comme β².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. On note C_f sa courbe et C_h celle de x ↦ ln x. Quelle est leur position relative ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_f au-dessus de C_h sur ]0 ; e[, au-dessous sur ]e ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "C_f au-dessous de C_h sur ]0 ; e[, au-dessus sur ]e ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "C_f au-dessus de C_h sur ]0 ; 1[, au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "C_f au-dessus de C_h sur tout l'intervalle ]0 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) − ln x = x − x ln x = x(1 − ln x). Pour x > 0, c'est le signe de 1 − ln x : positif si x < e, nul en x = e, négatif si x > e. Les deux courbes se coupent au point (e ; 1) ✓. Piège classique : renverser l'inéquation ln x < 1, prendre le seuil 1 (là où ln change de signe), ou oublier que x − x ln x peut devenir négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. On sait que f croît sur ]0 ; β] puis décroît sur [β ; +∞[, avec f(β) > 0 et des limites égales à −∞ aux deux bornes. Lesquels de ces encadrements situent les deux zéros x₁ < x₂ de f ? (ln 0,4 ≈ −0,916 ; ln 0,5 ≈ −0,693 ; ln 3,8 ≈ 1,335 ; ln 3,9 ≈ 1,361)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5 < x₁ < 1 et 3,8 < x₂ < 3,9, car f(0,5) est encore négatif"
+        },
+        {
+          "id": "b",
+          "text": "0,4 < x₁ < 0,5 et 3,9 < x₂ < 4,0, car f(3,9) est encore positif"
+        },
+        {
+          "id": "c",
+          "text": "0,4 < x₁ < 0,5 et 3,8 < x₂ < 3,9, par changement de signe de f"
+        },
+        {
+          "id": "d",
+          "text": "0 < x₁ < 0,4 et 3,8 < x₂ < 3,9, car f(0,4) est déjà positif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule : f(0,4) ≈ −0,916 × 0,6 + 0,4 ≈ −0,15 et f(0,5) ≈ −0,693 × 0,5 + 0,5 ≈ 0,15 ; f(3,8) ≈ 1,335 × (−2,8) + 3,8 ≈ 0,06 et f(3,9) ≈ 1,361 × (−2,9) + 3,9 ≈ −0,05. Sur chacun des deux intervalles de monotonie, f est continue et change de signe : une solution et une seule, avec 0,4 < x₁ < 0,5 et 3,8 < x₂ < 3,9 ✓. Piège classique : se tromper de signe dans un produit par un logarithme négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit β la solution de ln x = 1/x et 𝒜(t) l'aire, en unités d'aire, limitée par les courbes de x ↦ 1/x et x ↦ ln x et par la droite x = t. On pose f(x) = ln x − x ln x + x. Que vaut 𝒜(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "β + 1/β"
+        },
+        {
+          "id": "b",
+          "text": "β + 1/β − 1"
+        },
+        {
+          "id": "c",
+          "text": "β + 1/β − 2"
+        },
+        {
+          "id": "d",
+          "text": "2 − β − 1/β"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 1/x − ln x, donc 𝒜(1) = ∫ de 1 à β de f′(x) dx = f(β) − f(1). Or f(1) = ln 1 − 1 × ln 1 + 1 = 1 et f(β) = β + 1/β − 1 (car ln β = 1/β). Donc 𝒜(1) = f(β) − f(1) = β + 1/β − 2 ✓ (positif). Piège classique : prendre f(1) = −1 ou f(1) = 0, ou soustraire dans l'ordre inverse (une aire serait négative).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit β la solution de ln x = 1/x. On a placé A(β ; 0) et B(0 ; 1/β), et l'on veut construire le point P d'abscisse β et d'ordonnée β + 1/β − 1. Quelle construction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Translater B de +j, mener la parallèle à la droite y = x, couper x = β"
+        },
+        {
+          "id": "b",
+          "text": "Translater B de −j, mener la parallèle à la droite y = −x, couper x = β"
+        },
+        {
+          "id": "c",
+          "text": "Mener par B la parallèle à la droite y = x, puis couper la droite x = β"
+        },
+        {
+          "id": "d",
+          "text": "Translater B de −j, mener la parallèle à la droite y = x, couper x = β"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite cherchée de coefficient directeur 1 passe par B′(0 ; 1/β − 1), image de B par la translation de vecteur −j : elle a pour équation y = x + 1/β − 1. En x = β elle donne β + 1/β − 1, l'ordonnée de P ✓. Les autres tracés donnent 1/β + 1 + β, puis 1/β − 1 − β, puis β + 1/β (sans le −1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Soit β la solution de ln x = 1/x et 𝒜(t) l'aire, en unités d'aire, limitée par les courbes de x ↦ 1/x et x ↦ ln x et par la droite x = t, avec t ≠ β. Quelle justification permet d'exprimer 𝒜(t) à l'aide de f pour tout t > 0 distinct de β ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜(t) = |∫ de β à t de f′(x) dx| = f(β) − f(t), car f(β) est le maximum de f"
+        },
+        {
+          "id": "b",
+          "text": "𝒜(t) = ∫ de β à t de f′(x) dx = f(t) − f(β), une intégrale étant toujours une aire"
+        },
+        {
+          "id": "c",
+          "text": "𝒜(t) = |∫ de 1 à t de f′(x) dx| = |f(t) − f(1)|, et f(1) est le maximum de f"
+        },
+        {
+          "id": "d",
+          "text": "𝒜(t) = |∫ de β à t de f(x) dx|, et f(x) = 1/x − ln x sur l'intervalle entier"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La différence des deux fonctions est 1/x − ln x = f′(x). Entre β et t elle garde un signe constant, donc 𝒜(t) = |∫ de β à t de f′(x) dx| = |f(t) − f(β)|. Comme f(β) est le maximum de f, 𝒜(t) = f(β) − f(t) des deux côtés de β ✓. Piège classique : oublier la valeur absolue (pour t > β l'intégrale est négative), partir de 1 au lieu de l'abscisse β où les courbes se coupent, ou intégrer f à la place de f′.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. La fonction f croît strictement sur ]0 ; β] de −∞ à f(β), puis décroît sur [β ; +∞[. On admet que l'aire 𝒜(t) vaut f(β) − f(t). Pour t₀ > β fixé, quelle justification donne un unique t₁ ∈ ]0 ; β[ tel que 𝒜(t₁) = 𝒜(t₀) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(t₀) > f(β) et f est une bijection de ]0 ; β[ sur ]f(β) ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "f(t₀) < f(β) et f est une bijection de ]0 ; β[ sur ]−∞ ; f(β)["
+        },
+        {
+          "id": "c",
+          "text": "f est décroissante sur [β ; +∞[, donc t₁ est le symétrique de t₀ par rapport à β"
+        },
+        {
+          "id": "d",
+          "text": "f(t₀) < f(β) et f est une bijection de ]0 ; β[ sur ]0 ; f(β)["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "𝒜(t₁) = 𝒜(t₀) équivaut à f(t₁) = f(t₀). Or t₀ > β, donc f(t₀) < f(β). Sur ]0 ; β[, f est continue et strictement croissante de lim f = −∞ à f(β) : elle prend la valeur f(t₀) une fois et une seule ✓. Piège classique : supposer la courbe symétrique autour de son maximum, ou prendre 0 pour limite en 0⁺.",
+      "difficulty": 3
+    }
+  ]
+}

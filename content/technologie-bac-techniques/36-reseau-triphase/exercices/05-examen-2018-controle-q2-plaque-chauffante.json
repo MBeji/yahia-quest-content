@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Plaque chauffante de l'extrudeuse ⭐⭐ : couplage triangle et puissances",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Extrudeuse (bac 2018, contrôle). La plaque chauffante est formée de 3 résistances identiques couplées en triangle. Le montage de la figure comporte un voltmètre V et deux ampèremètres A1 et A2. Associe chaque appareil à la grandeur qu'il mesure.\n<svg viewBox=\"0 0 350 240\"><title>Trois résistances en triangle avec voltmètre et ampèremètres</title><polyline points=\"200 50 110 185 290 185 200 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 50 200 50\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 185 110 185\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 225 290 225 290 185\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"50\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"110\" cy=\"185\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"290\" cy=\"185\" r=\"2.5\" fill=\"#0f172a\"/><rect x=\"137\" y=\"110.5\" width=\"36\" height=\"14\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" transform=\"rotate(-56.3 155 117.5)\"/><text x=\"137\" y=\"113.5\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><rect x=\"182\" y=\"178\" width=\"36\" height=\"14\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" transform=\"rotate(0 200 185)\"/><text x=\"200\" y=\"208\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><rect x=\"240.5\" y=\"130.8\" width=\"36\" height=\"14\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.5\" transform=\"rotate(56.3 258.5 137.8)\"/><text x=\"276.5\" y=\"137.8\" font-size=\"12\" font-weight=\"700\" text-anchor=\"start\" fill=\"#0f172a\">R3</text><circle cx=\"222.5\" cy=\"83.8\" r=\"11\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"222.5\" y=\"87.8\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">A2</text><circle cx=\"115\" cy=\"50\" r=\"11\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"115\" y=\"54\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">A1</text><polyline points=\"60 50 60 185\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"50\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"185\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"117\" r=\"11\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"121\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">V</text><text x=\"24\" y=\"54\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">L1</text><text x=\"24\" y=\"189\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">L2</text><text x=\"24\" y=\"229\" font-size=\"12\" font-weight=\"700\" text-anchor=\"end\" fill=\"#0f172a\">L3</text></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Voltmètre V"
+        },
+        {
+          "id": "l2",
+          "text": "Ampèremètre A1"
+        },
+        {
+          "id": "l3",
+          "text": "Ampèremètre A2"
+        },
+        {
+          "id": "r1",
+          "text": "Courant J dans une résistance"
+        },
+        {
+          "id": "r2",
+          "text": "Tension composée U du réseau"
+        },
+        {
+          "id": "r3",
+          "text": "Courant I dans un fil de ligne"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "V est branché entre les phases L1 et L2 : il lit la tension composée. A1 est inséré dans le fil L1 (courant de ligne), A2 dans un côté du triangle (courant d'une résistance).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Extrudeuse (bac 2018, contrôle). La plaque chauffante est formée de 3 résistances identiques R1, R2, R3 couplées en triangle sur un réseau triphasé. Chaque résistance est parcourue par un courant J = 4 A. Calculer le courant I dans un fil de ligne, en ampères, arrondi au dixième.",
+      "answerKey": {
+        "value": 6.9,
+        "tolerance": 0.1,
+        "unit": "A"
+      },
+      "explanation": "En triangle avec trois résistances identiques, I = √3 × J = √3 × 4 ≈ 6,9 A.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Extrudeuse (bac 2018, contrôle). La plaque chauffante est formée de 3 résistances identiques R1, R2, R3 couplées en triangle sur un réseau triphasé. On relève U = 400 V entre deux phases et J = 4 A dans chaque côté du triangle. Quelle puissance active, en watts, la résistance R1 consomme-t-elle à elle seule ?",
+      "answerKey": {
+        "value": 1600,
+        "unit": "W"
+      },
+      "explanation": "R1 reçoit 400 V et son cos φ vaut 1 : P = U × J = 400 × 4 = 1600 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Plaque chauffante d'une extrudeuse (bac 2018, contrôle) : couplage triangle, tension entre phases de 400 V, courant de 4 A dans chaque résistor. En déduire la valeur ohmique commune R = R1 = R2 = R3, en ohms.",
+      "answerKey": {
+        "value": 100,
+        "unit": "Ω"
+      },
+      "explanation": "Loi d'Ohm aux bornes d'une résistance : R = U/J = 400/4 = 100 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Bac 2018 contrôle, chauffage de l'extrudeuse. Les trois éléments chauffants identiques, montés en triangle sur un réseau de tension composée 400 V, sont chacun parcourus par 4 A. Quelle est la puissance active totale PT absorbée par la plaque, en watts ?",
+      "answerKey": {
+        "value": 4800,
+        "unit": "W"
+      },
+      "explanation": "Trois résistances identiques : PT = 3 × 400 × 4 = 4800 W, ce que redonne √3 × U × I avec I = √3 × J.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Extrudeuse (bac 2018, contrôle). La plaque chauffante est formée de 3 résistances identiques R1, R2, R3 couplées en triangle sur un réseau triphasé. La tension composée est 400 V et le courant dans une résistance 4 A. La puissance est mesurée par la méthode des deux wattmètres : W1 indique Pa = 2 400 W. Calculer l'indication Pb de W2, en watts.",
+      "answerKey": {
+        "value": 2400,
+        "unit": "W"
+      },
+      "explanation": "Avec deux wattmètres, PT = Pa + Pb. PT est la somme des puissances des trois résistances (U × J chacune) ; en retirant Pa, il reste Pb = 2400 W. Les deux wattmètres se partagent également une charge résistive équilibrée.",
+      "difficulty": 3
+    }
+  ]
+}

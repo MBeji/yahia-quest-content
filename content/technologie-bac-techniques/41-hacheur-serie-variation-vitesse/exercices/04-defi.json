@@ -1,0 +1,105 @@
+{
+  "title": "Défi ⭐⭐⭐⭐ : remonter des mesures aux réglages",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "227-233, 235",
+    "items": [
+      "Activité 6",
+      "Activité 7"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur alimenté par un hacheur série sous U = 40 V absorbe 4 A, courant constant. Avec α = 0,5 il tourne à 720 tr/min ; avec α = 0,8, à 1440 tr/min. On a E' = K × n. Que vaut la résistance R de l'induit, en ohms ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.02,
+        "unit": "Ω"
+      },
+      "explanation": "Les moyennes valent 20 V et 32 V, les vitesses 12 et 24 tr/s. K = (32 − 20) / 12 = 1 V/(tr/s), donc E' = 12 V au premier point et R = (20 − 12) / 4 = 2 Ω.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme MikroC calcule K = N * 255.0 / 1023.0 ; dans un octet K, qui ne garde que la partie entière. Quel est le plus petit nombre N du CAN qui donne K = 128 ?",
+      "answerKey": {
+        "value": 514,
+        "tolerance": 0
+      },
+      "explanation": "Il faut N × 255 / 1023 ≥ 128, soit N ≥ 513,5. Avec 513, K vaut 127 ; avec 514, K vaut 128.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un programme MikroC, unsigned int Vref; puis Vref = N * 5.0 / 1023.0; avec N = 560. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vref contient 2"
+        },
+        {
+          "id": "b",
+          "text": "Vref contient 2,74"
+        },
+        {
+          "id": "c",
+          "text": "La partie décimale est perdue"
+        },
+        {
+          "id": "d",
+          "text": "Vref contient 3, l'entier le plus proche"
+        },
+        {
+          "id": "e",
+          "text": "La conversion du CAN est faussée par ce calcul"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "560 × 5 / 1023 ≈ 2,74, mais un entier ne garde que la partie entière, 2, sans arrondir. Le CAN a fourni le bon N : seule la variable qui reçoit le résultat est en cause.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut qu'un moteur alimenté par un hacheur tourne à 1200 tr/min. Sa résistance est négligée et, avec α = 1, il tourne à 3000 tr/min. La consigne Vref (0 à 5 V) donne α = Vref / 5. Quelle tension Vref faut-il, en volts ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "R négligée, n est proportionnelle à α : α = 1200 / 3000 = 0,4, donc Vref = 0,4 × 5 = 2 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme calcule K = N * 255.0 / 1023.0 ; dans un octet, puis PWM1_Set_Duty(K) pilote un hacheur sous U = 25,5 V, avec α = K / 255. Le CAN fournit N = 716. Le moteur a R = 0,9 Ω, absorbe 2 A et E' = 0,8 × n (n en tr/s). Quelle est sa vitesse, en tr/min ?",
+      "answerKey": {
+        "value": 1200,
+        "tolerance": 3,
+        "unit": "tr/min"
+      },
+      "explanation": "716 × 255 / 1023 ≈ 178,5, donc K = 178 et Vmoy = 25,5 × 178 / 255 = 17,8 V. E' = 17,8 − 1,8 = 16 V et n = 20 tr/s = 1200 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série découpant à 2 kHz sous U = 36 V doit fournir une tension moyenne de 27 V. Pendant combien de temps l'interrupteur reste-t-il fermé à chaque période, en millisecondes ?",
+      "answerKey": {
+        "value": 0.375,
+        "tolerance": 0.005,
+        "unit": "ms"
+      },
+      "explanation": "α = 27 / 36 = 0,75 et T = 1 / 2000 = 0,5 ms, donc tf = 0,75 × 0,5 = 0,375 ms.",
+      "difficulty": 3
+    }
+  ]
+}

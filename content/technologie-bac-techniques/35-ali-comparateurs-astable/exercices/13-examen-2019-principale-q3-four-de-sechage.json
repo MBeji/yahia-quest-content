@@ -1,0 +1,88 @@
+{
+  "title": "🏛️ Bac 2019 principale · Four de séchage ⭐⭐⭐ : sonde PT100 et double seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Fabrication de fûts (bac 2019, principale). La température du four de séchage est mesurée par une sonde PT100 de résistance RT = 100 + 0,39 × T (RT en ohms, T en °C). Les A.L.I. sont parfaits. Un A.L.I. non inverseur reçoit U1 = 9 V sur e+ ; R1 = 1 kΩ relie e− à la masse et la sonde RT est en contre-réaction ; sa sortie est U2. Quelle expression donne U2 en volts, RT étant en ohms ?\n<svg viewBox=\"0 0 335 185\"><title>Étage d'amplification de la sonde</title><polygon points=\"180 28 180 92 240 60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"47\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"83\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"75 42 180 42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"46\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">U1 = 9 V</text><polyline points=\"180 78 150 78 150 115\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"115\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 115 265 115 265 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"108\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"208\" y=\"137\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">RT</text><polyline points=\"150 115 150 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"122\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"144\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 170 159 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 174 156 174\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 178 153 178\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"265\" cy=\"60\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"240 60 300 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"305\" y=\"64\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">U2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "U2 = 9 × 10⁻³ × RT"
+        },
+        {
+          "id": "b",
+          "text": "U2 = −9 × 10⁻³ × RT"
+        },
+        {
+          "id": "c",
+          "text": "U2 = 9 + 9 × 10⁻³ × RT"
+        },
+        {
+          "id": "d",
+          "text": "U2 = 9 − 9 × 10⁻³ × RT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U2 = (1 + RT/R1) × U1 = 9 × (1 + RT/1000) = 9 + 9 × 10⁻³ × RT.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication de fûts (bac 2019, principale). La température du four de séchage est mesurée par une sonde PT100 de résistance RT = 100 + 0,39 × T (RT en ohms, T en °C). Les A.L.I. sont parfaits. Calculer la résistance RT de la sonde à T = 70 °C, en ohms (au dixième).",
+      "answerKey": {
+        "value": 127.3,
+        "tolerance": 0.05,
+        "unit": "Ω"
+      },
+      "explanation": "RT = 100 + 0,39 × 70 = 127,3 Ω.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication de fûts (bac 2019, principale). La température du four de séchage est mesurée par une sonde PT100 de résistance RT = 100 + 0,39 × T (RT en ohms, T en °C). Les A.L.I. sont parfaits. Un A.L.I. non inverseur reçoit U1 = 9 V sur e+ ; R1 = 1 kΩ relie e− à la masse et la sonde RT est en contre-réaction ; sa sortie est U2. Calculer U2 à T = 50 °C, en volts (au centième).",
+      "answerKey": {
+        "value": 10.08,
+        "tolerance": 0.006,
+        "unit": "V"
+      },
+      "explanation": "RT = 119,5 Ω, puis U2 = 9 + 0,009 × 119,5 = 10,0755 V, soit 10,08 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Fabrication de fûts (bac 2019, principale). La température du four de séchage est mesurée par une sonde PT100 de résistance RT = 100 + 0,39 × T (RT en ohms, T en °C). Les A.L.I. sont parfaits. Deux comparateurs alimentés entre +12 V et 0 suivent : le premier reçoit VS2 = 10 V sur e+ et U2 sur e− (sortie U3) ; le second reçoit U2 sur e+ et VS1 = 10,2 V sur e− (sortie U4). U2 monte de 9,9 V à 10,3 V, puis redescend à 9,9 V. Ordonne les événements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "U4 revient de 12 V à 0 V"
+        },
+        {
+          "id": "b",
+          "text": "U3 passe de 12 V à 0 V"
+        },
+        {
+          "id": "c",
+          "text": "U3 revient de 0 V à 12 V"
+        },
+        {
+          "id": "d",
+          "text": "U4 passe de 0 V à 12 V"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "En montée, U2 franchit 10 V (U3 tombe) puis 10,2 V (U4 monte). En descente, elle repasse par 10,2 V (U4 tombe) puis par 10 V (U3 remonte).",
+      "difficulty": 3
+    }
+  ]
+}

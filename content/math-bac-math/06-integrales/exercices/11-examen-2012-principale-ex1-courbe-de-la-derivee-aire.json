@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 1 ⭐⭐⭐ : lecture de la courbe d'une dérivée, aire, accroissements finis",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "f est dérivable sur [1/2 ; 5], sa courbe (C) passe par A(1 ; 0) et B(3 ; 1), et la figure donne la courbe (C′) de sa dérivée f′. La courbe (C) admet-elle une tangente de coefficient directeur −1 ? <svg viewBox=\"0 0 340 220\"><path d=\"M85.7 191.7 L85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 L197.0 191.7 Z\" fill=\"#0f6e56\" fill-opacity=\"0.2\"/><path d=\"M30.0 191.7 H335\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M30.0 215 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M335 191.7 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M30.0 8 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"21.0\" y=\"205.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><path d=\"M57.8 32.7 C62.5 49.8 67.1 71.8 71.7 83.9 C76.4 96.1 81.0 106.2 85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 C206.3 166.8 215.5 168.3 224.8 169.7 C234.1 171.0 243.4 172.1 252.6 173.2 C261.9 174.3 271.2 175.4 280.5 176.3 C289.7 177.1 299.0 177.8 308.3 178.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M85.7 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"85.7\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><path d=\"M141.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"141.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">2</text><path d=\"M197.0 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"197.0\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">3</text><path d=\"M252.6 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"252.6\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">4</text><path d=\"M308.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"308.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">5</text><path d=\"M27.0 103.4 H33.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"20.0\" y=\"107.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><line x1=\"57.8\" y1=\"191.7\" x2=\"57.8\" y2=\"32.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><circle cx=\"85.7\" cy=\"112.2\" r=\"3\" fill=\"#0f6e56\"/><circle cx=\"308.3\" cy=\"178.5\" r=\"3\" fill=\"#0f6e56\"/><text x=\"85.7\" y=\"59.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">(C′)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : f′ est décroissante, donc elle finit par prendre la valeur −1"
+        },
+        {
+          "id": "b",
+          "text": "Non : f′(x) > 0 sur [1/2 ; 5], donc f′(x) = −1 n'a aucune solution"
+        },
+        {
+          "id": "c",
+          "text": "Oui : au point d'abscisse 1, f′(x) est proche de 1 et la tangente y descend"
+        },
+        {
+          "id": "d",
+          "text": "Non : f′(x) < 0 sur [1/2 ; 5], donc (C) n'a que des tangentes horizontales"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le coefficient directeur de la tangente au point d'abscisse x est f′(x). La courbe (C′) reste au-dessus de l'axe des abscisses : f′(x) > 0, donc jamais f′(x) = −1 ✓. Piège classique : lire les variations de f′ comme son signe, ou croire qu'une fonction décroissante devient forcément négative.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est dérivable sur [1/2 ; 5], sa courbe (C) passe par A(1 ; 0) et B(3 ; 1), et la figure donne la courbe (C′) de sa dérivée f′. Que vaut l'aire de la partie hachurée, comprise entre (C′), l'axe des abscisses et les droites x = 1 et x = 3 ? <svg viewBox=\"0 0 340 220\"><path d=\"M85.7 191.7 L85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 L197.0 191.7 Z\" fill=\"#0f6e56\" fill-opacity=\"0.2\"/><path d=\"M30.0 191.7 H335\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M30.0 215 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M335 191.7 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M30.0 8 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"21.0\" y=\"205.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><path d=\"M57.8 32.7 C62.5 49.8 67.1 71.8 71.7 83.9 C76.4 96.1 81.0 106.2 85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 C206.3 166.8 215.5 168.3 224.8 169.7 C234.1 171.0 243.4 172.1 252.6 173.2 C261.9 174.3 271.2 175.4 280.5 176.3 C289.7 177.1 299.0 177.8 308.3 178.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M85.7 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"85.7\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><path d=\"M141.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"141.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">2</text><path d=\"M197.0 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"197.0\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">3</text><path d=\"M252.6 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"252.6\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">4</text><path d=\"M308.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"308.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">5</text><path d=\"M27.0 103.4 H33.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"20.0\" y=\"107.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><line x1=\"57.8\" y1=\"191.7\" x2=\"57.8\" y2=\"32.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><circle cx=\"85.7\" cy=\"112.2\" r=\"3\" fill=\"#0f6e56\"/><circle cx=\"308.3\" cy=\"178.5\" r=\"3\" fill=\"#0f6e56\"/><text x=\"85.7\" y=\"59.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">(C′)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2, car elle vaut 3 − 1, soit la largeur de l'intervalle"
+        },
+        {
+          "id": "b",
+          "text": "−1, car elle vaut ∫ de 1 à 3 de f′(x) dx = f(1) − f(3)"
+        },
+        {
+          "id": "c",
+          "text": "4, car elle vaut f(3) + f(1) + 3 × 1, avec B(3 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "1, car elle vaut ∫ de 1 à 3 de f′(x) dx = f(3) − f(1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′ est positive sur [1 ; 3], donc l'aire est ∫ de 1 à 3 de f′(x) dx = [f(x)] de 1 à 3 = f(3) − f(1) = 1 − 0 = 1 u.a ✓. Piège classique : soustraire f(3) à f(1), confondre aire et largeur de l'intervalle, ou additionner les coordonnées des points.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur [1/2 ; 5] et sa courbe (C) passe par A(1 ; 0) et B(3 ; 1). Quel argument établit que (C) admet une tangente de coefficient directeur 1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accroissements finis sur [1 ; 3] : il existe c tel que f′(c) = (f(3) − f(1))/2 = 1/2"
+        },
+        {
+          "id": "b",
+          "text": "Accroissements finis sur [1 ; 3] : il existe c tel que f(c) = (f(3) − f(1))/2, soit 1/2"
+        },
+        {
+          "id": "c",
+          "text": "La corde (AB) a pour pente 1/2, donc la tangente à (C) en A a la même pente"
+        },
+        {
+          "id": "d",
+          "text": "Accroissements finis sur [1 ; 3] : il existe c tel que f′(c) = f(3) − f(1) = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est dérivable sur [1 ; 3]. D'après le théorème des accroissements finis, il existe c ∈ ]1 ; 3[ tel que f′(c) = (f(3) − f(1))/(3 − 1) = 1/2 : la tangente en c est parallèle à (AB) ✓. Piège classique : oublier de diviser par 3 − 1, parler de f(c) au lieu de f′(c), ou placer la tangente à une extrémité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est dérivable sur [1 ; 3] et sa dérivée f′, strictement décroissante, vérifie 0 < f′(3) et f′(1) < 1. Quel encadrement de f′(x) sur [1 ; 3] en résulte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 < f′(x) < 3 : la décroissance place f′(x) entre les bornes 1 et 3"
+        },
+        {
+          "id": "b",
+          "text": "0 < f′(x) < 1 : la croissance place f′(x) entre f′(1) et f′(3)"
+        },
+        {
+          "id": "c",
+          "text": "0 < f′(x) < 1 : la décroissance place f′(x) entre f′(3) et f′(1)"
+        },
+        {
+          "id": "d",
+          "text": "−1 < f′(x) < 0 : la décroissance rend la dérivée f′ négative"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′ décroît : pour x ∈ [1 ; 3], f′(3) ≤ f′(x) ≤ f′(1). Avec 0 < f′(3) et f′(1) < 1 : 0 < f′(x) < 1 ✓. Piège classique : renverser l'ordre des images d'une fonction décroissante, ou confondre le signe de f′ avec son sens de variation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est dérivable sur [1 ; 3] et 0 < f′(x) < 1 sur cet intervalle. Que peut-on affirmer pour tous a et b de [1 ; 3] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|f(b) − f(a)| ≥ |b − a|, par l'inégalité des accroissements finis"
+        },
+        {
+          "id": "b",
+          "text": "|f(b) − f(a)| ≤ |b − a|, par l'inégalité des accroissements finis"
+        },
+        {
+          "id": "c",
+          "text": "|f(b) − f(a)| ≤ 1, car la dérivée f′ reste inférieure à 1 sur [1 ; 3]"
+        },
+        {
+          "id": "d",
+          "text": "|f(b) − f(a)| ≤ 1/2 × |b − a|, car 1/2 est le milieu de l'intervalle [0 ; 1]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|f′(x)| ≤ 1 sur [1 ; 3]. L'inégalité des accroissements finis donne |f(b) − f(a)| ≤ 1 × |b − a| pour tous a, b de l'intervalle, quel que soit leur ordre ✓. Piège classique : renverser l'inégalité, oublier le facteur |b − a|, ou prendre pour majorant le milieu de l'encadrement de f′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur [1/2 ; 5], sa courbe (C) passe par A(1 ; 0) et B(3 ; 1), et la figure donne la courbe (C′) de sa dérivée f′, strictement décroissante. Quel encadrement de f(2) obtient-on en comparant f(2) à f(1) et à f(3) ? <svg viewBox=\"0 0 340 220\"><path d=\"M85.7 191.7 L85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 L197.0 191.7 Z\" fill=\"#0f6e56\" fill-opacity=\"0.2\"/><path d=\"M30.0 191.7 H335\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M30.0 215 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M335 191.7 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M30.0 8 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"21.0\" y=\"205.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><path d=\"M57.8 32.7 C62.5 49.8 67.1 71.8 71.7 83.9 C76.4 96.1 81.0 106.2 85.7 112.2 C94.9 124.2 104.2 132.8 113.5 138.7 C122.8 144.6 132.0 148.7 141.3 152.0 C150.6 155.3 159.9 157.8 169.2 159.9 C178.4 162.1 187.7 163.6 197.0 165.2 C206.3 166.8 215.5 168.3 224.8 169.7 C234.1 171.0 243.4 172.1 252.6 173.2 C261.9 174.3 271.2 175.4 280.5 176.3 C289.7 177.1 299.0 177.8 308.3 178.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M85.7 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"85.7\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><path d=\"M141.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"141.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">2</text><path d=\"M197.0 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"197.0\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">3</text><path d=\"M252.6 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"252.6\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">4</text><path d=\"M308.3 188.7 V194.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"308.3\" y=\"206.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">5</text><path d=\"M27.0 103.4 H33.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"20.0\" y=\"107.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><line x1=\"57.8\" y1=\"191.7\" x2=\"57.8\" y2=\"32.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><circle cx=\"85.7\" cy=\"112.2\" r=\"3\" fill=\"#0f6e56\"/><circle cx=\"308.3\" cy=\"178.5\" r=\"3\" fill=\"#0f6e56\"/><text x=\"85.7\" y=\"59.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">(C′)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 < f(2) < 1/2, car l'aire sous (C′) de 1 à 2 dépasse celle de 2 à 3"
+        },
+        {
+          "id": "b",
+          "text": "f(2) = 1/2, car les deux aires sous (C′) de 1 à 2 et de 2 à 3 sont égales"
+        },
+        {
+          "id": "c",
+          "text": "1 < f(2) < 2, car f(2) = f(3) + ∫ de 2 à 3 de f′(x) dx"
+        },
+        {
+          "id": "d",
+          "text": "1/2 < f(2) < 1, car l'aire sous (C′) de 1 à 2 dépasse celle de 2 à 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(2) = ∫ de 1 à 2 de f′ (car f(1) = 0) et ∫ de 2 à 3 de f′ = 1 − f(2). Comme f′ est strictement décroissante, la première aire dépasse la seconde : f(2) > 1 − f(2), donc f(2) > 1/2. Et la seconde aire est positive : f(2) < 1 ✓. Piège classique : confondre la courbe de f′ avec celle de f, ou croire que f est affine.",
+      "difficulty": 3
+    }
+  ]
+}

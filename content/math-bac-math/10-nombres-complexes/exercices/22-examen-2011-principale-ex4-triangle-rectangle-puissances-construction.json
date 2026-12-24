@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 4 ⭐⭐⭐ : triangle rectangle des points z, z², z³, ensemble de points et construction",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), M, N et P sont les points d'affixes z, z² et z³, où z est un complexe non nul différent de 1 et de −1. Que vaut le quotient (z − z³)/(z² − z³), rapport des affixes des vecteurs PM⃗ et PN⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − z)/z"
+        },
+        {
+          "id": "b",
+          "text": "(1 + z)/z"
+        },
+        {
+          "id": "c",
+          "text": "z/(1 + z)"
+        },
+        {
+          "id": "d",
+          "text": "1 + z"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z − z³ = z(1 − z²) = z(1 − z)(1 + z) et z² − z³ = z²(1 − z). Comme z ≠ 0 et z ≠ 1, on simplifie par z(1 − z) : le quotient vaut (1 + z)/z ✓. Piège classique : factoriser 1 − z² en (1 − z)², renverser le quotient, ou oublier le facteur z qui reste au dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), M, N et P sont les points d'affixes z, z² et z³, où z est un complexe non nul différent de 1 et de −1. On note Z le quotient de l'affixe du vecteur PM⃗ par celle du vecteur PN⃗. Quand le triangle MNP est-il rectangle en P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand Z est un nombre réel"
+        },
+        {
+          "id": "b",
+          "text": "Quand Z est de module 1"
+        },
+        {
+          "id": "c",
+          "text": "Quand Z est imaginaire pur"
+        },
+        {
+          "id": "d",
+          "text": "Quand Z est égal à 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "MNP est rectangle en P si et seulement si les vecteurs PM⃗ et PN⃗ sont orthogonaux, c'est-à-dire si Z est imaginaire pur ✓ (les points sont distincts car z ∉ {0 ; 1 ; −1}). Piège classique : un quotient réel traduit l'alignement de P, M et N ; un module 1 traduit l'égalité PM = PN ; et Z = 1 voudrait dire M = N, impossible ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit z = x + iy un complexe non nul, x et y réels. Quelle est l'écriture algébrique de (1 + z)/z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x² + y² + x − iy)/(x² + y²)"
+        },
+        {
+          "id": "b",
+          "text": "(x² + y² + x + iy)/(x² + y²)"
+        },
+        {
+          "id": "c",
+          "text": "(x + 1 − iy)/(x² + y²)"
+        },
+        {
+          "id": "d",
+          "text": "(x² − y² + x − iy)/(x² + y²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(1 + z)/z = 1 + 1/z et 1/z = z̄/(z z̄) = (x − iy)/(x² + y²). Donc (1 + z)/z = (x² + y² + x − iy)/(x² + y²) ✓. Piège classique : multiplier par z au lieu de z̄ (signe de iy), ajouter 1 au numérateur sans réduire au même dénominateur, ou calculer z z̄ comme x² − y².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A a pour affixe −1. Quel est l'ensemble des points M d'affixe z, avec z ∉ {0 ; −1}, pour lesquels (1 + z)/z est imaginaire pur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de centre O et de rayon 1 privé de A"
+        },
+        {
+          "id": "b",
+          "text": "La médiatrice du segment [OA]"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de centre A et de rayon 1 privé de O"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de diamètre [OA] privé de O et de A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec z = x + iy, la partie réelle de (1 + z)/z = 1 + 1/z est (x² + y² + x)/(x² + y²). Elle doit être nulle : x² + y² + x = 0, soit (x + 1/2)² + y² = 1/4. C'est le cercle de centre (−1/2 ; 0) et de rayon 1/2, donc de diamètre [OA]. On retire O (z = 0) et A (z = −1) ✓. Piège classique : se tromper sur le centre ou le rayon (cercle de rayon 1 centré en O ou en A), ou remplacer le cercle par la médiatrice x = −1/2, qui correspond à |z| = |z + 1|.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Γ est le cercle de diamètre [OA], où A a pour affixe −1 ; M, d'affixe z, est un point de Γ distinct de O et de A. N a pour affixe z². Quelle égalité d'angles orientés justifie que (OM⃗, ON⃗) ≡ (u⃗, OM⃗) [2π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(OM⃗, ON⃗) ≡ arg(z² − z) ≡ arg(z) [2π]"
+        },
+        {
+          "id": "b",
+          "text": "(OM⃗, ON⃗) ≡ arg(z²/z) ≡ arg(z) [2π]"
+        },
+        {
+          "id": "c",
+          "text": "(OM⃗, ON⃗) ≡ arg(z/z²) ≡ arg(z) [2π]"
+        },
+        {
+          "id": "d",
+          "text": "(OM⃗, ON⃗) ≡ arg(z² × z) ≡ arg(z) [2π]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(OM⃗, ON⃗) ≡ arg(z_N/z_M) ≡ arg(z²/z) ≡ arg(z) [2π], et arg(z) est la mesure de (u⃗, OM⃗) ✓. Piège classique : prendre la différence z² − z (c'est l'affixe du vecteur MN⃗), renverser le quotient (on obtient −arg z), ou multiplier les affixes (on obtient 3 arg z).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Γ est le cercle de diamètre [OA], où A a pour affixe −1 ; M, d'affixe z, est un point de Γ distinct de O et de A, et H est son projeté orthogonal sur l'axe (O, u⃗). Quelle justification établit que OH = OM² ?\n<svg viewBox=\"0 0 300 240\"><path d=\"M20 130 H285\" stroke=\"#0f172a\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M226 215 V20\" stroke=\"#0f172a\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"136\" cy=\"130\" r=\"90\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><path d=\"M82 58 V130\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M226 130 L82 58\" stroke=\"#475569\" stroke-width=\"1.2\" fill=\"none\"/><g fill=\"#0f172a\"><circle cx=\"46\" cy=\"130\" r=\"3.5\"/><circle cx=\"226\" cy=\"130\" r=\"3.5\"/><circle cx=\"82\" cy=\"58\" r=\"3.5\"/><circle cx=\"82\" cy=\"130\" r=\"3.5\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"32\" y=\"147\">A</text><text x=\"232\" y=\"147\">O</text><text x=\"68\" y=\"50\">M</text><text x=\"77\" y=\"147\">H</text><text x=\"188\" y=\"222\">Γ</text><text x=\"272\" y=\"122\">u</text><text x=\"234\" y=\"28\">v</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "M ∈ Γ donne x² + y² = −x, et −x = |x| = OH"
+        },
+        {
+          "id": "b",
+          "text": "M ∈ Γ donne x² + y² = 1, et 1 = |x| = OH"
+        },
+        {
+          "id": "c",
+          "text": "H projeté de M donne OH = |x| = x² + y² pour tout M"
+        },
+        {
+          "id": "d",
+          "text": "M ∈ Γ donne x² + y² = x, et x = OH"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec z = x + iy, H a pour affixe x. Sur Γ, x² + y² + x = 0, donc OM² = x² + y² = −x. Comme x < 0 sur Γ privé de O, on a −x = |x| = OH. D'où OH = OM² ✓. Piège classique : prendre l'équation du cercle trigonométrique, oublier que x est négatif (un carré ne peut pas valoir x < 0), ou croire la relation vraie pour tout point du plan.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Γ est le cercle de diamètre [OA], où A a pour affixe −1 ; M, d'affixe z, est un point de Γ distinct de O et de A, et H est son projeté orthogonal sur l'axe (O, u⃗). On a OH = OM² et (OM⃗, ON⃗) ≡ (u⃗, OM⃗) [2π], N d'affixe z². Comment construire N ?\n<svg viewBox=\"0 0 300 240\"><path d=\"M20 130 H285\" stroke=\"#0f172a\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M226 215 V20\" stroke=\"#0f172a\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"136\" cy=\"130\" r=\"90\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><path d=\"M82 58 V130\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M226 130 L82 58\" stroke=\"#475569\" stroke-width=\"1.2\" fill=\"none\"/><g fill=\"#0f172a\"><circle cx=\"46\" cy=\"130\" r=\"3.5\"/><circle cx=\"226\" cy=\"130\" r=\"3.5\"/><circle cx=\"82\" cy=\"58\" r=\"3.5\"/><circle cx=\"82\" cy=\"130\" r=\"3.5\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"32\" y=\"147\">A</text><text x=\"232\" y=\"147\">O</text><text x=\"68\" y=\"50\">M</text><text x=\"77\" y=\"147\">H</text><text x=\"188\" y=\"222\">Γ</text><text x=\"272\" y=\"122\">u</text><text x=\"234\" y=\"28\">v</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur la demi-droite symétrique de [O, u⃗) par rapport à (OM), à la distance OM de O"
+        },
+        {
+          "id": "b",
+          "text": "Sur la demi-droite symétrique de [OM) par rapport à l'axe (O, u⃗), à la distance OH de O"
+        },
+        {
+          "id": "c",
+          "text": "Sur la demi-droite symétrique de [O, u⃗) par rapport à (OM), à la distance OH de O"
+        },
+        {
+          "id": "d",
+          "text": "En prenant pour N le symétrique du point H par rapport à la droite (OM)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "arg(z²) ≡ 2 arg(z) : la demi-droite [ON) est l'image de [O, u⃗) par la symétrie d'axe (OM), qui double l'angle (u⃗, OM⃗). De plus ON = |z|² = OM² = OH ✓. Piège classique : garder la longueur OM au lieu de son carré, prendre le symétrique par rapport à (O, u⃗) (argument −arg z), ou prendre le symétrique de H, qui est sur la demi-droite symétrique de [OH), dirigée à l'opposé de u⃗.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Γ est le cercle de diamètre [OA], où A a pour affixe −1 ; M, d'affixe z, est un point de Γ distinct de O et de A. N et P ont pour affixes z² et z³ ; on a (ON⃗, OP⃗) ≡ (u⃗, OM⃗) [2π] et le triangle MNP est rectangle en P. M et N étant placés, comment construire P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur la demi-droite symétrique de [OM) par rapport à (ON), à la distance ON de O"
+        },
+        {
+          "id": "b",
+          "text": "Sur la demi-droite symétrique de [ON) par rapport à (OM), à son intersection avec le cercle Γ de diamètre [OA]"
+        },
+        {
+          "id": "c",
+          "text": "Au point d'intersection du cercle de diamètre [MN] avec le cercle Γ, autre que M"
+        },
+        {
+          "id": "d",
+          "text": "Sur la demi-droite symétrique de [OM) par rapport à (ON), à son intersection avec le cercle de diamètre [MN]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(ON⃗, OP⃗) ≡ arg(z) ≡ (OM⃗, ON⃗) : [OP) est la symétrique de [OM) par rapport à (ON). Le triangle MNP étant rectangle en P, P est aussi sur le cercle de diamètre [MN] ; O est à l'intérieur de ce cercle (l'angle MON est obtus), donc la demi-droite le coupe en un seul point ✓. Piège classique : donner à P la longueur ON au lieu de OM³, réfléchir la mauvaise demi-droite, ou chercher P sur Γ, qui est le lieu de M et non de P.",
+      "difficulty": 3
+    }
+  ]
+}

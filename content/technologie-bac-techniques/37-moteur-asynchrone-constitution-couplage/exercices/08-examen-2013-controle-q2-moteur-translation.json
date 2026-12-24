@@ -1,0 +1,65 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Moteur de translation verticale ⭐⭐⭐ : vitesse, puissance, inversion",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Moulage (bac 2013, contrôle). Moteur Mt1, asynchrone triphasé à rotor en court-circuit, plaque : 230/400 V ; 5,88/3,4 A ; 50 Hz ; 1428 tr/min ; 1,5 kW ; cos φ = 0,82. La tension entre phases du réseau est 400 V. Déterminer la vitesse de synchronisme ns, en tr/min.",
+      "answerKey": {
+        "value": 1500,
+        "unit": "tr/min"
+      },
+      "explanation": "ns est la valeur possible à 50 Hz juste au-dessus de 1428 tr/min : 1500 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Moulage (bac 2013, contrôle). Moteur Mt1, asynchrone triphasé à rotor en court-circuit, plaque : 230/400 V ; 5,88/3,4 A ; 50 Hz ; 1428 tr/min ; 1,5 kW ; cos φ = 0,82. La tension entre phases du réseau est 400 V. Déterminer le glissement g au point nominal, en pourcentage.",
+      "answerKey": {
+        "value": 4.8,
+        "unit": "%"
+      },
+      "explanation": "g = (1500 − 1428) / 1500 = 72 / 1500 = 4,8 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Moulage (bac 2013, contrôle). Moteur Mt1, asynchrone triphasé à rotor en court-circuit, plaque : 230/400 V ; 5,88/3,4 A ; 50 Hz ; 1428 tr/min ; 1,5 kW ; cos φ = 0,82. La tension entre phases du réseau est 400 V. La puissance active absorbée est Pa = √3 × U × I × cos φ. La calculer au point nominal, en watts, arrondie à l'unité.",
+      "answerKey": {
+        "value": 1932,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "Couplé en étoile, le moteur absorbe 3,4 A sous U = 400 V : Pa = √3 × 400 × 3,4 × 0,82 ≈ 1932 W.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Moulage (bac 2013, contrôle). Moteur Mt1, asynchrone triphasé à rotor en court-circuit, plaque : 230/400 V ; 5,88/3,4 A ; 50 Hz ; 1428 tr/min ; 1,5 kW ; cos φ = 0,82. La tension entre phases du réseau est 400 V. Le schéma de puissance comporte deux contacteurs, KM1 et KM2, l'un ou l'autre fermé. Les fils R, S, T arrivent aux bornes U, V, W du moteur par KM1 dans cet ordre. Comment câbler les sorties de KM2 pour obtenir l'autre sens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R vers U, S vers V, T vers W"
+        },
+        {
+          "id": "b",
+          "text": "R vers V, S vers W, T vers U"
+        },
+        {
+          "id": "c",
+          "text": "R vers W, S vers U, T vers V"
+        },
+        {
+          "id": "d",
+          "text": "R vers U, S vers W, T vers V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'autre sens demande de permuter deux phases, la troisième restant en place : ici S et T. Les deux décalages circulaires gardent l'ordre des phases.",
+      "difficulty": 3
+    }
+  ]
+}
