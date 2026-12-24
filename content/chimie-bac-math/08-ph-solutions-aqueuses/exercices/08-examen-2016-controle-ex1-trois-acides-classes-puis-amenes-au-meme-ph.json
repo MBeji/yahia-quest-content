@@ -32,23 +32,23 @@
       "difficulty": 1
     },
     {
-      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. On sait qu'un seul des trois est fort, les deux autres faibles. Quel argument désigne l'acide fort ?",
+      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. Un seul des trois acides est fort : A₂H. Quel constat le justifie ?",
       "options": [
         {
           "id": "a",
-          "text": "A₁H : à concentration égale, son pH est le plus grand"
+          "text": "À la température de 25 °C, son pH est inférieur à 7"
         },
         {
           "id": "b",
-          "text": "A₂H : à concentration égale, son pH est le plus petit"
+          "text": "À concentration égale, son pH est le plus petit des trois"
         },
         {
           "id": "c",
-          "text": "A₂H : son pH est le seul inférieur à 7"
+          "text": "À volume égal, son pH est le plus éloigné de ceux des autres"
         },
         {
           "id": "d",
-          "text": "A₃H : son pH est compris entre les deux autres"
+          "text": "Son pH, 1,70, est inférieur à 2, seuil commun des acides forts"
         }
       ],
       "correctOption": "b",
@@ -109,7 +109,7 @@
         },
         {
           "id": "d",
-          "text": "pKₐ₁ = 7,0 et pKₐ₃ = 6,7"
+          "text": "pKₐ₁ = 7,2 et pKₐ₃ = 6,9"
         }
       ],
       "correctOption": "a",
@@ -117,13 +117,27 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "On dilue 20 mL d'une solution d'acide faible A₃H, de pH 3,45, avec V_e mL d'eau pour obtenir pH 3,60 ; l'acide reste faiblement dissocié. Calculer V_e, en mL, arrondi à l'unité.",
-      "answerKey": {
-        "value": 20,
-        "tolerance": 1,
-        "unit": "mL"
-      },
+      "prompt": "On dilue 20 mL d'une solution d'acide faible A₃H, de pH 3,45, avec un volume V_e d'eau pour obtenir pH 3,60 ; l'acide reste faiblement dissocié. Quels sont le facteur de dilution n et V_e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≈ 1,4 et V_e ≈ 8 mL"
+        },
+        {
+          "id": "b",
+          "text": "n ≈ 1,4 et V_e ≈ 28 mL"
+        },
+        {
+          "id": "c",
+          "text": "n ≈ 2 et V_e ≈ 20 mL"
+        },
+        {
+          "id": "d",
+          "text": "n ≈ 2 et V_e ≈ 40 mL",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        }
+      ],
+      "correctOption": "c",
       "explanation": "pH = ½ (pKₐ − log C), donc ΔpH = ½ log n avec n le facteur de dilution : ½ log n = 3,60 − 3,45 = 0,15, soit log n = 0,30 et n = 2. Le volume final est 2 × 20 = 40 mL, donc V_e = 20 mL ✓.",
       "difficulty": 3
     }

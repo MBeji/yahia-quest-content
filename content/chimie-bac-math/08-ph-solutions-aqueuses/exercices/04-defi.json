@@ -19,13 +19,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "On veut préparer 1,00 L d'une solution d'ammoniac NH₃ de pH 11,00 à 25 °C par dissolution du gaz (pKₐ(NH₄⁺/NH₃) = 9,25 ; volume molaire : 24,0 L·mol⁻¹). Calculer le volume de gaz à dissoudre, en L, arrondi au centième.",
+      "prompt": "Deux flacons d'acide chlorhydrique à 25 °C affichent l'un pH 2,00, l'autre pH 3,00. On réunit dans un bécher 50 mL pris au premier et 150 mL pris au second. Quel pH, arrondi au centième, attend-on ?",
       "answerKey": {
-        "value": 1.35,
-        "tolerance": 0.02,
-        "unit": "L"
+        "value": 2.49,
+        "tolerance": 0.02
       },
-      "explanation": "C = 10^(2pH − pKₑ − pKₐ) = 10^(22 − 14 − 9,25) = 10^(−1,25) = 5,6·10⁻² mol·L⁻¹ ; contrôle : τ_f = 10^(9,25 − 11) = 1,8·10⁻², acceptable. n = C × 1,00 = 5,6·10⁻² mol, donc V = n × 24,0 = 1,35 L.",
+      "explanation": "HCl est un acide fort : n(H₃O⁺) = 10⁻² × 0,050 + 10⁻³ × 0,150 = 6,5·10⁻⁴ mol dans 0,200 L, soit [H₃O⁺] = 3,25·10⁻³ mol·L⁻¹ et pH = 2,49. Les pH ne se moyennent pas : ce sont les quantités d'ions qui s'ajoutent.",
       "difficulty": 3
     },
     {

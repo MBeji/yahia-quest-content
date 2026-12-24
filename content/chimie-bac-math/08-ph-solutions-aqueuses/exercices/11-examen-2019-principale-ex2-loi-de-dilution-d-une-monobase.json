@@ -53,52 +53,6 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "À 25 °C (pKₑ = 14), une solution S₀ de monobase faible a pour pH₀ = 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le pH de la solution obtenue, arrondi au centième.",
-      "answerKey": {
-        "value": 11.22,
-        "tolerance": 0.02
-      },
-      "explanation": "Le facteur de dilution vaut 1 + V_e/V₀ = 1 + 5/4 = 2,25. Comme pH = ½ (2 pKₑ − pK_b + log C), pH = pH₀ − ½ log 2,25 = 11,40 − 0,18 = 11,22 ✓.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "À 25 °C (pKₑ = 14), une solution de monobase faible de concentration 1,0·10⁻¹ mol·L⁻¹ a pour pH 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le taux d'avancement final τ_f après dilution, en 10⁻², arrondi au dixième.",
-      "answerKey": {
-        "value": 3.8,
-        "tolerance": 0.1,
-        "unit": "10⁻²"
-      },
-      "explanation": "Avant dilution, τ_f0 = 10^(11,40 − 14)/0,10 = 2,5·10⁻². La concentration est divisée par 1 + V_e/V₀ = 2,25 et, comme K_b = τ_f² C, τ_f est multiplié par √2,25 = 1,5 : τ_f = 3,8·10⁻² ✓.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Après dilution d'une solution de monobase faible à 25 °C, le taux d'avancement final de sa réaction avec l'eau est multiplié par 1,5. Que peut-on en conclure sur l'effet de la dilution ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Elle favorise l'ionisation de la base"
-        },
-        {
-          "id": "b",
-          "text": "Elle freine l'ionisation de la base"
-        },
-        {
-          "id": "c",
-          "text": "Elle rend la base forte dans la solution diluée"
-        },
-        {
-          "id": "d",
-          "text": "Elle augmente le pH de la solution diluée",
-          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le taux d'avancement final augmente : la proportion de base transformée est plus grande, donc la dilution favorise l'ionisation. Pourtant [OH⁻] et le pH diminuent. La base reste faible (τ_f < 0,05) ✓.",
-      "difficulty": 2
-    },
-    {
       "prompt": "On dilue un volume V₀ d'une solution de monobase faible (pH₀) en ajoutant un volume V_e d'eau ; la base reste faiblement ionisée. Quelle expression donne le pH de la solution obtenue ?",
       "options": [
         {
@@ -122,7 +76,7 @@
       ],
       "correctOption": "b",
       "explanation": "La concentration est divisée par n = (V₀ + V_e)/V₀ = 1 + V_e/V₀, et pH = ½ (2 pKₑ − pK_b + log C) : il baisse de ½ log n ✓.",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "prompt": "On dilue un volume V₀ d'une solution de monobase faible, de taux d'avancement final τ_f0, avec un volume V_e d'eau ; la base reste faiblement ionisée. Quelle expression donne le nouveau τ_f ?",
@@ -147,6 +101,52 @@
       ],
       "correctOption": "d",
       "explanation": "K_b = τ_f² C = τ_f0² C₀ et C = C₀/(1 + V_e/V₀) : τ_f² = τ_f0² (1 + V_e/V₀), donc τ_f = τ_f0 √(1 + V_e/V₀) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après dilution d'une solution de monobase faible à 25 °C, le taux d'avancement final de sa réaction avec l'eau est plus grand qu'avant. Que peut-on en conclure sur l'effet de la dilution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle favorise l'ionisation de la base"
+        },
+        {
+          "id": "b",
+          "text": "Elle freine l'ionisation de la base"
+        },
+        {
+          "id": "c",
+          "text": "Elle rend la base forte dans la solution diluée"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente le pH de la solution diluée",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le taux d'avancement final augmente : la proportion de base transformée est plus grande, donc la dilution favorise l'ionisation. Pourtant [OH⁻] et le pH diminuent ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution S₀ de monobase faible a pour pH₀ = 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le pH de la solution obtenue, arrondi au centième.",
+      "answerKey": {
+        "value": 11.22,
+        "tolerance": 0.02
+      },
+      "explanation": "Le facteur de dilution vaut 1 + V_e/V₀ = 1 + 5/4 = 2,25. Comme pH = ½ (2 pKₑ − pK_b + log C), pH = pH₀ − ½ log 2,25 = 11,40 − 0,18 = 11,22 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution de monobase faible de concentration 1,0·10⁻¹ mol·L⁻¹ a pour pH 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le taux d'avancement final τ_f après dilution, en 10⁻², arrondi au dixième.",
+      "answerKey": {
+        "value": 3.8,
+        "tolerance": 0.1,
+        "unit": "10⁻²"
+      },
+      "explanation": "Avant dilution, τ_f0 = 10^(11,40 − 14)/0,10 = 2,5·10⁻². La concentration est divisée par 1 + V_e/V₀ = 2,25 et, comme K_b = τ_f² C, τ_f est multiplié par √2,25 = 1,5 : τ_f = 3,8·10⁻² ✓.",
       "difficulty": 3
     }
   ]

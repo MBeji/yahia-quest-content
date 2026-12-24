@@ -102,28 +102,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "On dilue une solution d'acide chlorhydrique jusqu'à C = 1,0·10⁻⁸ mol·L⁻¹ à 25 °C. Que peut-on dire de son pH ?",
+      "prompt": "Une solution d'acide chlorhydrique a pour pH 3,0 à 25 °C. Parmi ces dilutions, quelle est la plus forte pour laquelle la relation pH = −log C reste utilisable ?",
       "options": [
         {
           "id": "a",
-          "text": "Il vaut 8, d'après la relation des acides forts, pH = −log C",
-          "misconceptionTag": "phys.ph.dilution-franchit-7"
+          "text": "20 fois"
         },
         {
           "id": "b",
-          "text": "Il reste un peu inférieur à 7, car l'eau apporte aussi des ions"
+          "text": "200 fois"
         },
         {
           "id": "c",
-          "text": "Il vaut 6, d'après la limite de validité de la relation pH = −log C"
+          "text": "2 000 fois"
         },
         {
           "id": "d",
-          "text": "Il vaut exactement 7, car un acide si dilué cesse de réagir"
+          "text": "20 000 fois",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
         }
       ],
       "correctOption": "b",
-      "explanation": "Un acide, même très dilué, ne rend pas la solution basique. Ici les ions H₃O⁺ de l'ionisation propre de l'eau ne sont plus négligeables et la relation pH = −log C n'est plus valable : le pH reste un peu inférieur à 7.",
+      "explanation": "Le pH augmente de log n et la relation exige pH < 6. Diluée 200 fois, la solution a pour pH 3,0 + 2,3 = 5,3 : la relation est utilisable ✓. Diluée 2 000 fois, elle donnerait 6,3 : les ions de l'eau ne sont plus négligeables.",
       "difficulty": 2
     },
     {
@@ -158,12 +158,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "On prépare 500 mL d'une solution d'acide benzoïque C₆H₅CO₂H en y dissolvant 2,44 g d'acide (M = 122 g·mol⁻¹), pKₐ = 4,2. Calculer son pH à 25 °C, arrondi au centième.",
+      "prompt": "On prépare 200 mL d'une solution d'acide lactique en y dissolvant 1,80 g d'acide (M = 90 g·mol⁻¹), de pKₐ = 3,8. Calculer son pH à 25 °C, arrondi au centième.",
       "answerKey": {
-        "value": 2.8,
+        "value": 2.4,
         "tolerance": 0.02
       },
-      "explanation": "n = 2,44/122 = 2,0·10⁻² mol, donc C = 2,0·10⁻²/0,500 = 4,0·10⁻² mol·L⁻¹. pH = ½ (pKₐ − log C) = ½ (4,2 + 1,40) = 2,80, soit 2,8. Contrôle : τ_f = 10^(2,80 − 4,2) = 4,0·10⁻² < 0,05.",
+      "explanation": "n = 1,80/90 = 2,0·10⁻² mol, donc C = 2,0·10⁻²/0,200 = 0,10 mol·L⁻¹. pH = ½ (pKₐ − log C) = ½ (3,8 + 1,0) = 2,40, soit 2,4. Contrôle : τ_f = 10^(2,40 − 3,8) = 4,0·10⁻² < 0,05.",
       "difficulty": 2
     }
   ]
