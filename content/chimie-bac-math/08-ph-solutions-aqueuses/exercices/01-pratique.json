@@ -1,0 +1,141 @@
+{
+  "title": "⭐ Exercice : Lire un pH et ses concentrations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "À 25 °C, quelle relation donne la concentration en ions hydroxyde [OH⁻] d'une solution aqueuse à partir de son pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[OH⁻] = 10^(pH − 14)"
+        },
+        {
+          "id": "b",
+          "text": "[OH⁻] = 10^(−pH)",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "c",
+          "text": "[OH⁻] = 10^(14 − pH)",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        },
+        {
+          "id": "d",
+          "text": "[OH⁻] = 10^(pH)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[OH⁻] = Kₑ/[H₃O⁺] = 10⁻¹⁴/10⁻ᵖᴴ = 10^(pH − 14) ✓. La relation 10⁻ᵖᴴ donne les ions H₃O⁺, pas les ions OH⁻.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, on mesure la concentration en ions OH⁻ de quatre solutions. Laquelle est acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[OH⁻] = 2,0·10⁻⁵ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "[OH⁻] = 2,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "[OH⁻] = 2,0·10⁻⁹ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "[OH⁻] = 1,0·10⁻⁷ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une solution est acide si [H₃O⁺] > [OH⁻], soit [OH⁻] < 10⁻⁷ mol·L⁻¹ à 25 °C. Pour [OH⁻] = 2,0·10⁻⁹, [H₃O⁺] = 5,0·10⁻⁶ : la solution est acide ✓. La valeur 1,0·10⁻⁷ correspond à une solution neutre.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 8 °C, pKₑ = 14,6. Calculer le pH, à cette température, d'une solution d'hydroxyde de sodium (base forte) de concentration 1,0·10⁻³ mol·L⁻¹, arrondi au dixième.",
+      "answerKey": {
+        "value": 11.6,
+        "tolerance": 0.05
+      },
+      "explanation": "Pour une base forte, pH = pKₑ + log C = 14,6 + log (1,0·10⁻³) = 14,6 − 3 = 11,6. La température intervient par pKₑ.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On dissout séparément, dans l'eau, les sels suivants. Lesquels donnent une solution basique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éthanoate de sodium CH₃CO₂Na"
+        },
+        {
+          "id": "b",
+          "text": "Le cyanure de sodium NaCN"
+        },
+        {
+          "id": "c",
+          "text": "Le chlorure de sodium NaCl"
+        },
+        {
+          "id": "d",
+          "text": "Le chlorure d'ammonium NH₄Cl"
+        },
+        {
+          "id": "e",
+          "text": "Le benzoate de sodium C₆H₅CO₂Na"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "CH₃CO₂⁻, CN⁻ et C₆H₅CO₂⁻ sont des bases faibles qui libèrent des ions OH⁻ ; Na⁺ est inerte. NaCl ne contient que des ions inertes (solution neutre) et NH₄⁺, acide faible, rend la solution de NH₄Cl acide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dilue 100 fois une solution d'acide chlorhydrique de pH 2,60 à 25 °C. Quel est le pH de la solution diluée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,60",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "b",
+          "text": "3,60"
+        },
+        {
+          "id": "c",
+          "text": "2,62"
+        },
+        {
+          "id": "d",
+          "text": "4,60"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "HCl est un acide fort : C est divisée par 100, donc pH = −log C augmente de log 100 = 2, et 2,60 + 2 = 4,60 ✓ (toujours inférieur à 6). La valeur 3,60 correspondrait à une dilution au dixième.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dispose de 20,0 mL d'acide chlorhydrique de pH 2,00 à 25 °C. Quel volume d'eau distillée, en mL, faut-il ajouter pour obtenir une solution de pH 3,00 ?",
+      "answerKey": {
+        "value": 180,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "Le pH monte de 1 = log n, donc n = 10 : le volume final est 10 × 20,0 = 200 mL. Le volume d'eau à ajouter est 200 − 20,0 = 180 mL.",
+      "difficulty": 2
+    }
+  ]
+}

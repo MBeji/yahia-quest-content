@@ -1,0 +1,148 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Raisonner sur les équilibres acide-base",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux solutions aqueuses, l'une d'acide iodhydrique HI (pKₐ = −10), l'autre d'acide nitrique HNO₃ (pKₐ = −2), ont la même concentration C = 1,0·10⁻² mol·L⁻¹. Comment leurs concentrations en ions H₃O⁺ se comparent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻² mol·L⁻¹ pour HNO₃, davantage pour HI"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻² mol·L⁻¹ pour HNO₃, autant pour HI"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10⁻² mol·L⁻¹ pour HI, moins pour HNO₃"
+        },
+        {
+          "id": "d",
+          "text": "Égales, mais inférieures à 1,0·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ces deux acides ont un pKₐ inférieur à −1,74 : ils sont forts et leur réaction avec l'eau est totale. [H₃O⁺] = C dans les deux cas, soit 1,0·10⁻² mol·L⁻¹. L'eau ramène les deux acides au même acide, H₃O⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On donne à 25 °C : HA₁ + A₂⁻ ⇄ A₁⁻ + HA₂, K = 0,040 ; HA₃ + A₂⁻ ⇄ A₃⁻ + HA₂, K = 8,0 ; HA₄ + A₁⁻ ⇄ A₄⁻ + HA₁, K = 5,0. Ranger les quatre acides du plus fort au plus faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "HA₁"
+        },
+        {
+          "id": "b",
+          "text": "HA₂"
+        },
+        {
+          "id": "c",
+          "text": "HA₃"
+        },
+        {
+          "id": "d",
+          "text": "HA₄"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "K = Kₐ(acide à gauche) / Kₐ(acide à droite) : Kₐ₁ = 0,040·Kₐ₂ ; Kₐ₃ = 8,0·Kₐ₂ ; Kₐ₄ = 5,0·Kₐ₁ = 0,20·Kₐ₂. On a donc Kₐ₃ > Kₐ₂ > Kₐ₄ > Kₐ₁.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 10 mL de HSO₄⁻ (0,20 mol·L⁻¹), 30 mL de SO₄²⁻ (0,40 mol·L⁻¹), 40 mL de HCOOH (0,20 mol·L⁻¹) et 20 mL de HCOO⁻ (0,010 mol·L⁻¹). Les pKₐ sont 1,94 pour HSO₄⁻ et 3,75 pour HCOOH. Dans quel sens évolue le système pour HSO₄⁻ + HCOO⁻ ⇄ SO₄²⁻ + HCOOH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens inverse, car Π ≈ 240 > K ≈ 65"
+        },
+        {
+          "id": "b",
+          "text": "Sens direct, car Π ≈ 40 < K ≈ 65"
+        },
+        {
+          "id": "c",
+          "text": "Sens inverse, car Π ≈ 40 > K ≈ 1,5·10⁻²"
+        },
+        {
+          "id": "d",
+          "text": "Sens direct, car Π ≈ 240 < K ≈ 4,9·10⁵"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "K = 10^(3,75 − 1,94) = 10¹·⁸¹ ≈ 65. Le mélange a un volume de 100 mL : [HSO₄⁻] = 0,020, [SO₄²⁻] = 0,12, [HCOOH] = 0,080 et [HCOO⁻] = 0,0020 mol·L⁻¹. Π = (0,12 × 0,080) / (0,020 × 0,0020) = 240 > K : la réaction inverse se produit. Avec les concentrations des flacons on trouverait 40, et la conclusion serait fausse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève mesure le pH de quatre solutions d'acide méthanoïque à 25 °C et calcule Kₐ pour chacune. Une mesure est aberrante. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C = 1,0·10⁻² mol·L⁻¹ ; pH = 2,90"
+        },
+        {
+          "id": "b",
+          "text": "C = 2,0·10⁻³ mol·L⁻¹ ; pH = 3,29"
+        },
+        {
+          "id": "c",
+          "text": "C = 1,0·10⁻³ mol·L⁻¹ ; pH = 3,72"
+        },
+        {
+          "id": "d",
+          "text": "C = 1,0·10⁻⁴ mol·L⁻¹ ; pH = 4,15"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec Kₐ = h² / (C − h), où h = 10⁻ᵖᴴ, on trouve environ 1,8·10⁻⁴, 1,8·10⁻⁴ et 1,7·10⁻⁴ pour trois solutions, mais 4,5·10⁻⁵ pour C = 1,0·10⁻³ mol·L⁻¹. Kₐ ne dépendant que de la température, cette mesure est incohérente avec les autres.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une eau de pluie de pH 4,5 (25 °C), un équilibre CO₂ + 2 H₂O ⇄ HCO₃⁻ + H₃O⁺ fixe l'acidité ; Kₐ = 4,47·10⁻⁷ pour le couple CO₂,H₂O/HCO₃⁻, et les ions de l'eau sont négligés. Calculer le volume de CO₂ gazeux, en mL, resté dissous sous la forme CO₂ dans 1,0 L (volume molaire 24 L·mol⁻¹), arrondi à l'unité (sans arrondir avant la fin).",
+      "answerKey": {
+        "value": 54,
+        "tolerance": 0.5
+      },
+      "explanation": "[H₃O⁺] = [HCO₃⁻] = 10⁻⁴·⁵ = 3,16·10⁻⁵ mol·L⁻¹. Kₐ = [H₃O⁺]·[HCO₃⁻] / [CO₂] donne [CO₂] = (3,16·10⁻⁵)² / 4,47·10⁻⁷ = 2,24·10⁻³ mol·L⁻¹, soit V = 2,24·10⁻³ × 24 = 5,4·10⁻² L ≈ 54 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On fait réagir un acide HA avec l'ammoniac, en quantités égales : HA + NH₃ ⇄ A⁻ + NH₄⁺ (pKₐ de NH₄⁺/NH₃ : 9,25). Pour quels pKₐ de HA/A⁻ a-t-on K > 10⁴ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ > 5,25"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ < 13,25"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ > 13,25"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ < 5,25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "K = Kₐ(HA) / Kₐ(NH₄⁺), soit log K = 9,25 − pKₐ(HA). Il faut log K > 4, donc pKₐ(HA) < 5,25.",
+      "difficulty": 3
+    }
+  ]
+}
