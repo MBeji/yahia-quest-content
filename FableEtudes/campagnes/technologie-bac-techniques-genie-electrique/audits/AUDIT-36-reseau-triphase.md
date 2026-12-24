@@ -45,3 +45,7 @@ Le partage égal est affirmé sans raison.
 | 03 | s2 s4 s1 s3 · b · 6,7 · r2 r4 r1 r3 · 19,1 · d |
 | 04 | −90 · 11,7 · b · 3 · 2771 · abc |
 | 05 | V-U, A1-I, A2-J · 6,9 · 1600 · 100 · 4800 · 2400 |
+
+## Contre-contrôle (2026-12-24, état du commit 7336cfed)
+- **M1 : levé.** Mission 05 Q2 : J = 4 A, I = √3 × 4 ≈ 6,9 A, sans figure ni A1/A2 ; elle ne donne plus les paires de Q1. Q6 re-résolue : 2400 W.
+- m1 à m3 : levés dans les fichiers. Mission 05 : 6 questions, toutes hors choix simple. **Rien ne bloque.**

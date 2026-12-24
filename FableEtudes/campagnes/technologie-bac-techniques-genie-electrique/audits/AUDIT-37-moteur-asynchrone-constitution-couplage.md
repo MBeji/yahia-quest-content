@@ -83,3 +83,10 @@ La plaque de 2011 contrôle est incohérente dans le sujet : 1,5 kW, 3,84 A et c
 | 07 | r3 r1 r4 r2 · r4 r3 r1 r2 · a · 4 |
 | 08 | c · 1500 · 4,8 · 1932 · 77,7 · d |
 | 09 | 231 · a · 224,3 · 89,2 |
+
+## Contre-contrôle (2026-12-24, état du commit 7336cfed)
+- **M1 : levé.** 05 Q7, 06 Q5, 08 Q1 et Q5 supprimées. Re-résolues clés masquées : 06 Q3 = 5,67 % ; 07 Q3 = a, b, d ; 07 Q4 = 150,8 rad/s. L'énoncé de 06 Q3 dit « couplé comme il convient » au lieu d'« en étoile » : il ne donne pas la clé de Q1.
+- **M2 : levé.** 06, aujourd'hui Q5 : 1,9 A n'est plus attribué à la ligne, 68,6 % confirmé.
+- **M3 : levé.** Barres de la cage retirées (rendu vérifié), équivalence « rotor en court-circuit » retirée du cours, 01 Q1 sans ventilateur. L'expression reste dans la mission 08, où elle vient du sujet 2013.
+- MINOR : 02 Q1 = 965 et 04 Q5 = 14 confirmés ; m1 et m4 posés. **Coquille nouvelle, `cours.md` l. 21** : « enroulements du stator . Autour » → « enroulements du stator. Autour ».
+- Missions 05 à 09 : 6, 5, 4, 4 et 4 questions ; hors choix simple 4, 4, 4, 3 et 3. **Rien ne bloque.**

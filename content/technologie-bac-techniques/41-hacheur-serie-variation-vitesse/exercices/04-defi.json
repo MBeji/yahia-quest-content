@@ -1,0 +1,132 @@
+{
+  "title": "Défi ⭐⭐⭐⭐ : remonter des mesures aux réglages",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "227-233, 235",
+    "items": [
+      "Activité 6",
+      "Activité 7"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur alimenté par un hacheur série sous U = 40 V absorbe 4 A, courant constant. Avec α = 0,5 il tourne à 720 tr/min ; avec α = 0,8, à 1440 tr/min. On a E' = K × n. Que vaut la résistance R de l'induit, en ohms ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.02,
+        "unit": "Ω"
+      },
+      "explanation": "Les moyennes valent 20 V et 32 V, les vitesses 12 et 24 tr/s. K = (32 − 20) / 12 = 1 V/(tr/s), donc E' = 12 V au premier point et R = (20 − 12) / 4 = 2 Ω.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme MikroC calcule K = N * 255.0 / 1023.0 ; dans un octet K et appelle PWM1_Set_Duty(K). Le CAN fournit N = 818. Quelle valeur reçoit K ?",
+      "answerKey": {
+        "value": 203,
+        "tolerance": 0
+      },
+      "explanation": "818 × 255 / 1023 ≈ 203,9. L'octet ne garde que la partie entière : 203.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un programme MikroC, unsigned int Vref; puis Vref = N * 5.0 / 1023.0; avec N = 767. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vref contient 3"
+        },
+        {
+          "id": "b",
+          "text": "Vref contient 3,75"
+        },
+        {
+          "id": "c",
+          "text": "La partie décimale est perdue"
+        },
+        {
+          "id": "d",
+          "text": "Déclarer Vref en float conserverait la valeur à virgule"
+        },
+        {
+          "id": "e",
+          "text": "La conversion du CAN est faussée par ce calcul"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "767 × 5 / 1023 ≈ 3,75, mais un entier ne garde que 3. Le CAN a fourni le bon N : seule la variable qui reçoit le résultat est en cause.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut qu'un moteur alimenté par un hacheur tourne à 1200 tr/min. Sa résistance est négligée et, avec α = 1, il tourne à 3000 tr/min. La consigne Vref (0 à 5 V) donne α = Vref / 5. Quelle tension Vref faut-il, en volts ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "R négligée, n est proportionnelle à α : α = 1200 / 3000 = 0,4, donc Vref = 0,4 × 5 = 2 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un programme affiche la vitesse par WordToStr(vitesse, txt); où vitesse est un entier non signé. La déclaration actuelle est char txt[2];. Laquelle faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "char txt[2];"
+        },
+        {
+          "id": "b",
+          "text": "char txt[4];"
+        },
+        {
+          "id": "c",
+          "text": "char txt[5];"
+        },
+        {
+          "id": "d",
+          "text": "char txt[6];"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "WordToStr écrit 5 caractères et la marque de fin : il faut 6 places. Un tableau plus court est débordé.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur un hacheur série qui alimente un moteur, la diode de roue libre est débranchée. Le transistor continue d'être commandé. Que se passe-t-il à l'ouverture de H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bobine provoque une surtension sur le transistor"
+        },
+        {
+          "id": "b",
+          "text": "Le courant continue de circuler à travers la source seule"
+        },
+        {
+          "id": "c",
+          "text": "La tension moyenne du moteur double"
+        },
+        {
+          "id": "d",
+          "text": "Le moteur reçoit la tension U en permanence"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le courant d'une bobine ne peut pas être coupé brutalement : sans chemin de roue libre, une surtension apparaît et peut détruire le transistor.",
+      "difficulty": 3
+    }
+  ]
+}

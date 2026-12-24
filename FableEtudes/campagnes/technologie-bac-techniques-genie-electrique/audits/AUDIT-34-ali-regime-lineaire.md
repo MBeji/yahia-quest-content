@@ -52,3 +52,9 @@ Expression d'un pont diviseur avec les quatre mêmes erreurs (autre résistance,
 | 07 (2013 c) | 8 | 0 | Q3 |
 | 08 (2015 p) | 5 | 0 | figure |
 | 09 (2017 c) | 5 | 0 | Q1, Q2, Q5 |
+
+## Contre-contrôle (2026-12-24, état du commit 7336cfed)
+- **M1 : levé.** Mission 09, aujourd'hui Q4 : crêtes 125, 40, 60 et 75 mV contre 49,5 mV, clé 3. **M2 : levé.** Question supprimée, reste 4 questions dont 2 hors choix simple.
+- Questions réécrites re-résolues clés masquées (quiz Q4, 01 Q6, 02 Q6, 06 Q1, 07 Q3, 08 Q1 à Q5, 09 Q1 et Q4) : toutes conformes, aucune seconde réponse juste.
+- Figure de la mission 08 : même tracé dans les 5 questions, rendu vérifié, le fil de E rejoint le nœud.
+- Missions 05 à 09 : 5, 5, 8, 5 et 4 questions ; hors choix simple 3, 2, 5, 2 et 2. **Rien ne bloque.**

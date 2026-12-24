@@ -81,3 +81,11 @@ Garder Q2. **Q3** reprend le paramètre k du sujet : après la description du po
 | 11 (2017 p) | 5 | 0 | Q5 |
 | 12 (2018 c) | 6 | 0 | Q1, Q2, Q5, Q6 (contexte partout) |
 | 13 (2019 p) | 5 | 0 | Q1, Q5 |
+
+## Contre-contrôle (2026-12-24, état du commit 7336cfed)
+- **M1, M2, M4, M5, M6 : levés.** Plus de CTN dans le chapitre ; 5 V et 6 V de l'exemple recalculés. **M3 : levé** pour les quatre fuites citées.
+- Questions réécrites, remplacées ou converties re-résolues clés masquées (01 Q2, 02 Q1, 04 Q1, Q2 et Q6, 05 Q6, 06 Q2, 07 Q1 à Q3, 08 Q3, 09 Q3 et Q5 à Q7, 12 Q1 à Q5, 13 Q4) : toutes conformes.
+- **Nouveau constat MAJOR, oublié par mon audit : mission 12, Q4 donne la clé de Q3.** Q3 demande Us quand la plaque est très froide (clé +Vcc) ; Q4 écrit « La plaque chauffe, Us = +Vcc ». Dans Q4, remplacer la fin de l'énoncé par : « La plaque part de froid et chauffe. À quelle température Us change-t-elle d'état ? » Clé c (330 °C) et explication inchangées.
+- **MINOR, mission 12 Q5, option d** : « car la température est sous 330 °C » souffle la clé de Q4. Écrire : « +Vcc, car U2 est sous le seuil haut ». Clé b inchangée.
+- **MINOR, mission 07 Q4** : « CI3 la compare à V3 » donne une paire de Q1. Écrire : « et V3 est appliquée à l'autre entrée de CI3 ». Clé 180 inchangée.
+- Missions 05 à 13 : 6, 5, 4, 5, 7, 5, 5, 5 et 4 questions ; hors choix simple 4, 3, 3, 4, 4, 4, 4, 2 et 3.
