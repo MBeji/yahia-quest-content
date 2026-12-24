@@ -52,7 +52,18 @@ la session enchaîne les étapes 1 à 6 **sans demander aucun accord** : lecture
 - **Un doute se tranche avec les règles** (fiche, programme officiel, règles d'écriture) et se note
   dans la PR. Un manque (page illisible, source absente, exercice hors programme) se met de côté, se
   consigne, et **le reste du couple avance** ; tout est dit dans le rapport final, pas en cours de route.
-- **Limite d'usage ou panne** : à la reprise, repartir du dernier état poussé, sans rien redemander.
+- **Limite d'usage ou panne : la session repart seule** (demande de Mohamed, 2026-12-24 : « même si je
+  dors ou je ne suis pas connecté »). Une session coupée par la limite de cinq heures ne se relance pas
+  d'elle-même. Donc, **dès le couple choisi**, poser un réveil **récurrent, toutes les heures**, sur sa
+  propre session : `create_trigger`, cron `<minute> * * * *` (minute autre que 0), nom « Réveil auto —
+  <couple> », sans `create_new_session_on_fire`. Son message : campagne en cours ⇒ ne rien changer ;
+  arrêtée ⇒ reprendre ; finie ⇒ supprimer ce réveil. Pas de `send_later` unique : s'il sonne pendant
+  la limite, il peut être perdu. Une session qui en lance d'autres vérifie que chacune a le sien
+  (`persistent_session_id`). **À la reprise** : comparer l'arbre à la branche poussée, repartir de ce qui
+  existe réellement, sans rien redemander. **À la fin du couple** : supprimer le réveil.
+- **Peu de campagnes à la fois** : la fenêtre de cinq heures est commune à toutes les sessions du compte.
+  Dix sessions actives ensemble le 2026-12-24 ont été coupées par la limite en moins d'une demi-heure,
+  leurs agents en plein travail. Sauf demande contraire de l'humain, en viser quatre à la fois.
 - **Une session lancée pour un couple** s'arrête à la fin de ce couple : rapport, sans proposer le suivant.
 - **Ce que l'autonomie ne change pas** : les gates, l'audit et la fidélité (une clé fausse ne part
   pas) ; les interdits de l'`AGENTS.md` du moteur ; une commande refusée par l'outil ne se contourne
