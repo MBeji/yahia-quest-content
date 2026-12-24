@@ -28,8 +28,8 @@ Cinq éléments forment l'arc réflexe : le **fuseau neuromusculaire** (récepte
 <circle cx="200" cy="62" r="4" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.2"/>
 <line x1="245" y1="61" x2="232" y2="57" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><polygon points="232,57 238.9,55.9 237.1,61.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
 <text x="206" y="40" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ganglion spinal</text>
-<text x="147" y="60" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">racine</text>
-<text x="147" y="72" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">postérieure</text>
+<text x="140" y="40" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">racine</text>
+<text x="140" y="52" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">postérieure</text>
 <circle cx="98" cy="148" r="7" fill="#fecaca" stroke="#0f172a" stroke-width="1.2"/>
 <line x1="98" y1="140" x2="98" y2="143" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
 <path d="M104 150 C140 178 180 178 214 164 C250 152 280 150 296 138" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -154,7 +154,7 @@ Le potentiel de repos (−70 mV) repose sur l'inégalité de Na⁺ et de K⁺ : 
 
 ## 🛡️ Le potentiel d'action et ses canaux
 
-On applique à une fibre des stimulations d'intensités croissantes, S1 < S2 < … < S7. Les trois faibles donnent une petite bosse, les trois fortes une grande onde, identique à chaque fois (tracés du manuel).
+On applique à une fibre des stimulations d'intensités croissantes, S1 < S2 < … < S7. S1 ne donne rien, S2 à S4 une petite bosse, S5 à S7 une grande onde identique à chaque fois (tracés du manuel).
 Pourquoi ce changement brutal ?
 
 ::: definition
@@ -162,43 +162,43 @@ Pourquoi ce changement brutal ?
 :::
 
 ::: figure Un potentiel d'action : montée jusqu'à +30 mV, descente, puis dépassement sous −70 mV
-<svg viewBox="0 0 344 252">
+<svg viewBox="0 0 344 272">
 <title>Potentiel d'action : dépolarisation, repolarisation, hyperpolarisation autour du potentiel de repos</title>
-<line x1="50" y1="14" x2="50" y2="218" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="50" y1="218" x2="334" y2="218" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="46" y1="185.0" x2="50" y2="185.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="42" y="189.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">−70</text>
-<line x1="46" y1="155.0" x2="50" y2="155.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="42" y="159.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">−50</text>
-<line x1="46" y1="80.0" x2="50" y2="80.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="42" y="84.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">0</text>
-<line x1="46" y1="35.0" x2="50" y2="35.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="42" y="39.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">+30</text>
-<line x1="50" y1="218" x2="50" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="50" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">0</text>
-<line x1="106" y1="218" x2="106" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="106" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">1</text>
-<line x1="162" y1="218" x2="162" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="162" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">2</text>
-<line x1="218" y1="218" x2="218" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="218" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">3</text>
-<line x1="274" y1="218" x2="274" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="274" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">4</text>
-<line x1="330" y1="218" x2="330" y2="222" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="330" y="232" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">5</text>
-<text x="190" y="246" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">temps (ms)</text>
-<text transform="rotate(-90 14 110)" x="14" y="110" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ddp (mV)</text>
-<line x1="50" y1="155.0" x2="334" y2="155.0" stroke="#b91c1c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
-<text x="330" y="150.0" text-anchor="end" font-size="10" font-weight="600" fill="#b91c1c">seuil −50 mV</text>
-<polyline points="50.0,185.0 106.0,185.0 111.6,155.0 117.2,80.0 122.8,35.0 131.2,57.5 145.2,132.5 162.0,185.0 178.8,204.5 190.0,207.5 218.0,200.0 246.0,191.0 274.0,185.0 330.0,185.0" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="60" y1="185.0" x2="60" y2="167.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
-<text x="56" y="199.0" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">artéfact</text>
-<text x="104" y="52" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">dépolarisation</text>
-<line x1="104" y1="56" x2="116.64" y2="80.0" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
-<text x="196" y="52" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">repolarisation</text>
-<line x1="176" y1="56" x2="139.60000000000002" y2="110.0" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
-<text x="252" y="172" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">hyperpolarisation</text>
-<line x1="214" y1="176" x2="190.0" y2="203.5" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="40" x2="50" y2="238" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="50" y1="238" x2="334" y2="238" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="46" y1="205.0" x2="50" y2="205.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="42" y="209.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">−70</text>
+<line x1="46" y1="175.0" x2="50" y2="175.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="42" y="179.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">−50</text>
+<line x1="46" y1="100.0" x2="50" y2="100.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="42" y="104.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">0</text>
+<line x1="46" y1="55.0" x2="50" y2="55.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="42" y="59.0" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a">+30</text>
+<line x1="50" y1="238" x2="50" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">0</text>
+<line x1="106" y1="238" x2="106" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="106" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">1</text>
+<line x1="162" y1="238" x2="162" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="162" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">2</text>
+<line x1="218" y1="238" x2="218" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="218" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">3</text>
+<line x1="274" y1="238" x2="274" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="274" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">4</text>
+<line x1="330" y1="238" x2="330" y2="242" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="330" y="252" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">5</text>
+<text x="190" y="266" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">temps (ms)</text>
+<text transform="rotate(-90 14 130)" x="14" y="130" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">ddp (mV)</text>
+<line x1="50" y1="175.0" x2="334" y2="175.0" stroke="#b91c1c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="330" y="170.0" text-anchor="end" font-size="10" font-weight="600" fill="#b91c1c">seuil −50 mV</text>
+<polyline points="50.0,205.0 106.0,205.0 111.6,175.0 117.2,100.0 122.8,55.0 131.2,77.5 145.2,152.5 162.0,205.0 178.8,224.5 190.0,227.5 218.0,220.0 246.0,211.0 274.0,205.0 330.0,205.0" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60" y1="205.0" x2="60" y2="187.0" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="56" y="219.0" text-anchor="start" font-size="10" font-weight="600" fill="#0f172a">artéfact</text>
+<text x="96" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">dépolarisation</text>
+<line x1="100" y1="28" x2="117.75999999999999" y2="92.5" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="48" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">repolarisation</text>
+<line x1="186" y1="52" x2="136.8" y2="112.0" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
+<text x="252" y="192" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">hyperpolarisation</text>
+<line x1="214" y1="196" x2="190.0" y2="223.5" stroke="#475569" stroke-width="1" stroke-linecap="round"/>
 </svg>
 :::
 
@@ -214,7 +214,7 @@ Les **canaux voltage-dépendants** sont fermés au repos. Leur ouverture dépend
 
 ::: exemple Expliquer le tout ou rien et l'origine ionique
 
-1. Analyser : les trois premières intensités donnent des réponses qui grandissent sans atteindre le seuil ; les trois suivantes donnent le même pic à +30 mV.
+1. Analyser : de S2 à S4, les réponses grandissent sans atteindre le seuil ; de S5 à S7, on obtient le même pic à +30 mV.
 2. Interpréter : sous le seuil, pas de PA ; dès le seuil, réponse maximale d'emblée. C'est la **loi du tout ou rien**.
 3. Tester le rôle de Na⁺ : dans des milieux de moins en moins riches en Na⁺ (453, puis environ 227 et 149 mmol/L), le sommet du PA baisse (environ +40, +10 puis 0 mV, valeurs lues).
 4. Conclure : la dépolarisation dépend de l'entrée de Na⁺ ; moins il y en a dehors, moins le potentiel monte.
@@ -227,12 +227,12 @@ Juste après un PA, la fibre ne répond pas pendant quelques millisecondes : c'e
 **Erreur : croire qu'une stimulation plus forte donne un PA plus grand.** Cela tente parce que les potentiels locaux, eux, grandissent. Au-delà du seuil, le PA d'une fibre garde la même amplitude.
 :::
 
-::: verifie À toi : les canaux K⁺ bloqués
-Une substance empêche l'ouverture des canaux K⁺ voltage-dépendants. Quelle phase du PA est surtout modifiée ?
+::: verifie À toi : deux stimulations très proches
+Deux stimulations efficaces sont portées au même point à 1 ms d'intervalle (valeur d'illustration) : on n'enregistre qu'un PA. Pourquoi ?
 
 ---
 
-La repolarisation : la sortie massive de K⁺ n'a plus lieu par ces canaux, le retour vers −70 mV est donc beaucoup plus lent. La montée, due à Na⁺, reste.
+La seconde tombe pendant la période réfractaire : les canaux Na⁺ viennent de se fermer et restent momentanément incapables de se rouvrir. Aucun nouveau PA ne peut naître.
 :::
 
 ::: retenir
@@ -379,12 +379,12 @@ La myéline est un isolant et les canaux voltage-dépendants sont aux **nœuds d
 À type de fibre égal, la vitesse augmente avec le diamètre. La myéline l'augmente bien davantage : une fibre myélinisée de 13 µm conduit 3 fois plus vite qu'une fibre géante amyélinisée de 700 µm.
 :::
 
-::: verifie À toi : deux électrodes
-Un PA passe en M à 1,2 ms et en N, situé 30 mm plus loin, à 1,8 ms (valeurs d'illustration). Quelle vitesse ?
+::: verifie À toi : lire le tableau
+La fibre géante de calmar est environ 78 fois plus grosse que la fibre myélinisée de 9 µm. Conduit-elle plus vite ? Explique.
 
 ---
 
-L'écart est 1,8 − 1,2 = 0,6 ms. v = 30 / 0,6 = 50 mm/ms, soit 50 m/s. On utilise l'écart entre les deux enregistrements.
+Non : 25 m/s contre 55 m/s. La fibre de 9 µm est myélinisée, sa conduction est saltatoire. Le diamètre ne suffit pas pour comparer deux fibres de types différents.
 :::
 
 ::: retenir
@@ -538,12 +538,12 @@ Les deux premiers tracés restent sous le trait pointillé ; le troisième le fr
 **Erreur : confondre sommation temporelle et spatiale.** Toutes deux additionnent des PPS, d'où le mélange. Temporelle : une seule synapse, plusieurs messages successifs ; spatiale : plusieurs synapses, au même moment.
 :::
 
-::: verifie À toi : trois synapses
-Un motoneurone reçoit en même temps +12, +12 et −6 mV au cône (valeurs d'illustration). Un PA naît-il ?
+::: verifie À toi : deux messages éloignés
+Deux PA arrivent sur la même synapse à 50 ms d'intervalle ; chaque PPSE dure environ 6 ms (valeurs d'illustration). Les PPSE s'additionnent-ils ?
 
 ---
 
-Somme algébrique : 12 + 12 − 6 = +18 mV, soit −52 mV. Le seuil de −50 mV n'est pas atteint : aucun PA.
+Non : au moment du second, le premier PPSE a disparu depuis longtemps. La sommation temporelle exige des messages assez rapprochés pour que les PPS se chevauchent.
 :::
 
 ::: retenir
@@ -620,12 +620,12 @@ Même au repos, les fuseaux émettent une faible activité, qui entretient une l
 **Erreur : faire inhiber l'antagoniste directement par la fibre Ia.** Cela tente parce que la même fibre agit sur les deux muscles. La fibre Ia est excitatrice : c'est l'interneurone qu'elle excite qui produit le PPSI.
 :::
 
-::: verifie À toi : d'autres latences
-Chez un animal, le potentiel de la fibre Ia est noté à 0,4 ms et le PPSE du motoneurone à 0,9 ms (valeurs d'illustration). Combien de synapses ?
+::: verifie À toi : au repos
+Personne ne percute le tendon, et le muscle extenseur garde pourtant une légère contraction. D'où vient-elle ?
 
 ---
 
-0,9 − 0,4 = 0,5 ms : un seul délai synaptique, donc une synapse entre le neurone sensitif et le motoneurone.
+Les fuseaux sont en permanence un peu étirés : ils émettent une faible activité qui parvient aux motoneurones et entretient le tonus musculaire.
 :::
 
 ::: retenir
