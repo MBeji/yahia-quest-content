@@ -14,27 +14,6 @@
   },
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Un hacheur série sous U = 48 V, à α = 0,75, alimente un moteur d'induit R = 1,5 Ω qui absorbe I = 4 A, avec E' = K × n et K = 1,25 V/(tr/s). Quelle est sa vitesse, en tr/min ?",
-      "answerKey": {
-        "value": 1440,
-        "tolerance": 2,
-        "unit": "tr/min"
-      },
-      "explanation": "Vmoy = 0,75 × 48 = 36 V, E' = 36 − 1,5 × 4 = 30 V, n = 30 / 1,25 = 24 tr/s = 1440 tr/min.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Un moteur d'induit R = 2 Ω (I = 5 A, K = 2 V/(tr/s)) est alimenté par un hacheur série sous U = 80 V. Quel rapport cyclique le fait tourner à 1200 tr/min ?",
-      "answerKey": {
-        "value": 0.625,
-        "tolerance": 0.005
-      },
-      "explanation": "n = 20 tr/s, donc E' = 40 V et Vmoy = 40 + 2 × 5 = 50 V. α = 50 / 80 = 0,625.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Un élève calcule, pour un hacheur sous U = 24 V, α = 0,6, un moteur R = 1 Ω, I = 3 A, K = 0,38 V/(tr/s) : ① Vmoy = 0,6 × 24 = 14,4 V ② E' = 14,4 + 1 × 3 = 17,4 V ③ n = E' / K ≈ 45,8 tr/s ④ n ≈ 2747 tr/min. Quelle ligne introduit l'erreur ?",
       "options": [
         {
@@ -57,6 +36,51 @@
       "correctOption": "b",
       "explanation": "La chute R × I se retranche : E' = 14,4 − 3 = 11,4 V, puis n = 30 tr/s = 1800 tr/min. Les calculs suivants sont justes mais partent d'une valeur fausse.",
       "difficulty": 2
+    },
+    {
+      "prompt": "Dans un hacheur série à courant de moteur parfaitement lissé (i = 3 A constant) et α = 0,4, quelle description du courant i_D de la diode de roue libre est juste sur une période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 A pendant 0,4 T, puis 0 A"
+        },
+        {
+          "id": "b",
+          "text": "3 A pendant toute la période"
+        },
+        {
+          "id": "c",
+          "text": "0 A pendant 0,4 T, puis 3 A"
+        },
+        {
+          "id": "d",
+          "text": "1,2 A pendant toute la période"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La diode est bloquée (0 A) tant que H conduit, pendant 0,4 T. Elle porte les 3 A de la charge pendant les 0,6 T restants.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série sous U = 48 V, à α = 0,75, alimente un moteur d'induit R = 1,5 Ω qui absorbe I = 4 A, avec E' = K × n et K = 1,25 V/(tr/s). Quelle est sa vitesse, en tr/min ?",
+      "answerKey": {
+        "value": 1440,
+        "tolerance": 2,
+        "unit": "tr/min"
+      },
+      "explanation": "Vmoy = 0,75 × 48 = 36 V, E' = 36 − 1,5 × 4 = 30 V, n = 30 / 1,25 = 24 tr/s = 1440 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur d'induit R = 2 Ω (I = 5 A, K = 2 V/(tr/s)) est alimenté par un hacheur série sous U = 80 V. Quel rapport cyclique le fait tourner à 1200 tr/min ?",
+      "answerKey": {
+        "value": 0.625,
+        "tolerance": 0.005
+      },
+      "explanation": "n = 20 tr/s, donc E' = 40 V et Vmoy = 40 + 2 × 5 = 50 V. α = 50 / 80 = 0,625.",
+      "difficulty": 3
     },
     {
       "type": "matching",
@@ -128,30 +152,6 @@
       },
       "explanation": "α = (−2 + 8) / 16 = 0,375, puis Vmoy = 0,375 × 48 = 18 V.",
       "difficulty": 3
-    },
-    {
-      "prompt": "Dans un hacheur série à courant de moteur parfaitement lissé (i = 3 A constant) et α = 0,4, quelle description du courant i_D de la diode de roue libre est juste sur une période ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3 A pendant 0,4 T, puis 0 A"
-        },
-        {
-          "id": "b",
-          "text": "3 A pendant toute la période"
-        },
-        {
-          "id": "c",
-          "text": "0 A pendant 0,4 T, puis 3 A"
-        },
-        {
-          "id": "d",
-          "text": "1,2 A pendant toute la période"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La diode est bloquée tant que H conduit, pendant 0,4 T. Elle porte tout le courant de la charge pendant les 0,6 T restants.",
-      "difficulty": 2
     }
   ]
 }

@@ -15,17 +15,6 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. Que vaut la f.c.é.m E' au régime nominal, en volts ?",
-      "answerKey": {
-        "value": 20.8,
-        "tolerance": 0.05,
-        "unit": "V"
-      },
-      "explanation": "E' = U − Ra × I = 24 − 0,8 × 4 = 20,8 V.",
-      "difficulty": 1
-    },
-    {
-      "type": "numeric",
       "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. Que vaut la puissance Pa absorbée au régime nominal, en watts ?",
       "answerKey": {
         "value": 96,
@@ -45,39 +34,6 @@
       },
       "explanation": "E' = 24 − 0,8 × 4 = 20,8 V et Ω = 2π × 3000 / 60 ≈ 314,16 rad/s, donc K = 20,8 / 314,16 ≈ 0,0662 V·s/rad.",
       "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Quelle est la vitesse angulaire Ω du point de fonctionnement, en rad/s, arrondie à l'unité ?",
-      "answerKey": {
-        "value": 317,
-        "tolerance": 3,
-        "unit": "rad/s"
-      },
-      "explanation": "K = 20,8 / 314,16 ≈ 0,0662 V·s/rad. En charge, E' = 24 − 0,8 × 3,79 ≈ 20,97 V, donc Ω = 20,97 / 0,0662 ≈ 317 rad/s.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Que vaut le couple électromagnétique Tem à ce point, en N·m, arrondi au millième ?",
-      "answerKey": {
-        "value": 0.251,
-        "tolerance": 0.003,
-        "unit": "N·m"
-      },
-      "explanation": "K = 20,8 / 314,16 ≈ 0,0662 ; puisque Tem = E' × I / Ω = K × I, on obtient Tem = 0,0662 × 3,79 ≈ 0,251 N·m.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Quelle puissance utile fournit-il, en watts, arrondie à l'unité ?",
-      "answerKey": {
-        "value": 63,
-        "tolerance": 1,
-        "unit": "W"
-      },
-      "explanation": "Au point de fonctionnement Tu = Tr = 0,2 N·m et Ω ≈ 317 rad/s (E' ≈ 20,97 V divisée par K ≈ 0,0662), donc Pu = 0,2 × 317 ≈ 63 W.",
-      "difficulty": 3
     },
     {
       "type": "matching",
@@ -113,7 +69,7 @@
         },
         {
           "id": "r4",
-          "text": "Le croisement du couple utile et du couple résistant"
+          "text": "Le croisement de deux des droites tracées"
         }
       ],
       "answerKey": {
@@ -137,6 +93,39 @@
         ]
       },
       "explanation": "Tr ne dépend pas de Ω : droite horizontale. Tu décroît et s'annule à vide. Tem = Tu + Tp passe au-dessus. P est le point où Tu = Tr.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Quelle est la vitesse angulaire Ω du point de fonctionnement, en rad/s, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 317,
+        "tolerance": 3,
+        "unit": "rad/s"
+      },
+      "explanation": "K = 20,8 / 314,16 ≈ 0,0662 V·s/rad. En charge, E' = 24 − 0,8 × 3,79 ≈ 20,97 V, donc Ω = 20,97 / 0,0662 ≈ 317 rad/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Que vaut le couple électromagnétique Tem à ce point, en N·m, arrondi au millième ?",
+      "answerKey": {
+        "value": 0.251,
+        "tolerance": 0.003,
+        "unit": "N·m"
+      },
+      "explanation": "K = 20,8 / 314,16 ≈ 0,0662 ; puisque Tem = E' × I / Ω = K × I, on obtient Tem = 0,0662 × 3,79 ≈ 0,251 N·m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Baignoire à position réglable : le moteur du vérin, à aimant permanent, a pour résistance d'induit Ra = 0,8 Ω. Au régime nominal : U = 24 V, I = 4 A, Tu = 0,22 N·m, n = 3000 tr/min. En charge, sous 24 V, avec un couple résistant constant Tr = 0,2 N·m, il absorbe I = 3,79 A. Quelle puissance utile fournit-il, en watts, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 63,
+        "tolerance": 1,
+        "unit": "W"
+      },
+      "explanation": "Au point de fonctionnement Tu = Tr = 0,2 N·m et Ω ≈ 317 rad/s (E' ≈ 20,97 V divisée par K ≈ 0,0662), donc Pu = 0,2 × 317 ≈ 63 W.",
       "difficulty": 3
     }
   ]

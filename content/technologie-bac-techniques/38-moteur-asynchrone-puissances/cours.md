@@ -8,12 +8,12 @@ Valeurs d'illustration : le moteur des exemples est alimenté sous U = 400 V ent
 
 ## ⚡ La puissance absorbée au réseau
 
-Un moteur en marche appelle du courant sur les trois phases. Une partie de ce qu'il demande devient travail et chaleur, une autre ne sert qu'à entretenir le champ magnétique.
+Un moteur en marche appelle du courant sur les trois phases. On lui associe trois puissances, liées par un même triangle.
 
-Comment chiffrer chacune de ces parts ?
+Comment les calculer ?
 
 ::: definition Puissances active, réactive et apparente
-La puissance **active** Pa (en W) est consommée ; la puissance **réactive** Q (en VAR) entretient le champ ; la puissance **apparente** S (en VA) est ce que la ligne doit transporter.
+La puissance **active** Pa (en W) est celle que le moteur absorbe et que suit le bilan. La puissance **réactive** Q (en VAR) et la puissance **apparente** S (en VA) complètent le triangle.
 :::
 
 $$ Pa = √3 × U × I × cos φ $$
@@ -36,10 +36,10 @@ U est la tension entre deux phases, I le courant dans un fil de ligne, cos φ le
 :::
 
 ::: piege Oublier le √3 ou prendre la tension simple
-Écrire Pa = U × I × cos φ donne une puissance trois fois trop faible dans le rapport √3 ; U est toujours la tension **entre phases** dans cette formule.
+Écrire Pa = U × I × cos φ donne une puissance √3 fois trop faible ; U est toujours la tension **entre phases** dans cette formule.
 :::
 
-À vide, le moteur ne fournit rien à l'arbre : son cos φ est faible (souvent autour de 0,2), alors qu'il est élevé en charge.
+À vide, le moteur ne fournit rien à l'arbre et son cos φ est faible : dans la simulation du manuel, il vaut environ 0,20 à vide et 0,94 en charge.
 
 ::: verifie
 Sous 400 V, un moteur absorbe I = 4 A avec cos φ = 0,75. Que vaut Pa ?
@@ -128,7 +128,7 @@ On fait tourner le moteur sans rien entraîner. Il absorbe pourtant de la puissa
 Où part-elle ?
 
 ::: definition Pertes constantes
-Les **pertes constantes** pc regroupent les **pertes fer** dans le stator pfs et les **pertes mécaniques** pm (frottements, ventilation). Elles sont supposées les mêmes à vide et en charge. À vide, g ≈ 0 : les pertes Joule du rotor sont négligeables.
+Les **pertes constantes** pc regroupent les **pertes fer** dans le stator pfs et les **pertes mécaniques** pm. Elles sont supposées les mêmes à vide et en charge. À vide, g ≈ 0 : les pertes Joule du rotor sont négligeables.
 :::
 
 $$ pc = Pa0 − pjs0 $$
@@ -155,7 +155,7 @@ pfs = 180 − 110 = **70 W**.
 
 ## 📊 Le bilan des puissances en charge
 
-Le moteur entraîne maintenant le frein. La puissance entre par le stator, franchit l'entrefer grâce au champ tournant, puis sort par l'arbre.
+Le moteur entraîne maintenant le frein. La puissance entre par le stator, passe au rotor grâce au champ tournant, puis sort par l'arbre.
 
 Que reste-t-il à chaque étage ?
 
@@ -180,7 +180,7 @@ $$ Pu = P′ − pm $$
 2. **Au rotor** : Ptr = 3400 − 216 − 150 = 3034 W, ce que le champ tournant transmet.
 3. **Glissement** : g = (1500 − 1440) / 1500 = 0,04, donc pjr = 0,04 × 3034 ≈ 121 W.
 4. **Mécanique** : P′ = 3034 − 121 = 2913 W.
-5. **Utile** : Pu = 2913 − 150 ≈ **2763 W**, les frottements sont prélevés en dernier.
+5. **Utile** : Pu = 2913 − 150 ≈ **2763 W**, les pertes mécaniques sont prélevées en dernier.
 
 :::
 
