@@ -37,7 +37,7 @@ Qu'est-ce qui relie les jambes au reste du système, et qu'est-ce qui décide ?
 <text x="68" y="90" text-anchor="end" font-size="11" fill="#0f172a">cervelet</text>
 <line x1="150" y1="100" x2="92" y2="112" stroke="#475569" stroke-width="1"/>
 <text x="90" y="115" text-anchor="end" font-size="11" fill="#0f172a">bulbe rachidien</text>
-<line x1="153" y1="165" x2="100" y2="172" stroke="#475569" stroke-width="1"/>
+<line x1="153" y1="174" x2="70" y2="174" stroke="#475569" stroke-width="1"/>
 <text x="68" y="172" text-anchor="end" font-size="11" fill="#0f172a">moelle</text>
 <text x="68" y="185" text-anchor="end" font-size="11" fill="#0f172a">épinière</text>
 <line x1="232" y1="42" x2="252" y2="60" stroke="#475569" stroke-width="1"/>
@@ -94,10 +94,6 @@ Qui commande tout cela, puisque tu n'y penses pas ?
 **Sympathique** et **parasympathique** — ses deux subdivisions, à actions **antagonistes** sur ces effecteurs. Le sympathique forme deux chaînes de ganglions le long de la moelle épinière.
 :::
 
-::: propriete
-La commande des mouvements volontaires porte sur les muscles squelettiques ; le système autonome règle les organes dont tu ne décides pas l'activité.
-:::
-
 ::: exemple Interpréter deux stimulations (données d'illustration)
 Sur un animal, l'intestin se contracte 12 fois par minute. On stimule des fibres X : 18 contractions par minute. On stimule des fibres Y : 7 contractions par minute.
 
@@ -105,6 +101,10 @@ Sur un animal, l'intestin se contracte 12 fois par minute. On stimule des fibres
 2. Interpréter : les deux jeux de fibres agissent sur le même muscle lisse, en sens opposés.
 3. Conclure : ce sont des fibres autonomes à actions antagonistes, l'une sympathique et l'autre parasympathique.
 
+:::
+
+::: propriete
+La commande des mouvements volontaires porte sur les muscles squelettiques ; le système autonome règle les organes dont tu ne décides pas l'activité.
 :::
 
 ::: piege
@@ -152,10 +152,10 @@ Qu'y a-t-il dans chacune, et où se trouve-t-elle ?
 </svg>
 :::
 
-Dans la moelle, la substance grise est au centre, en forme de H (ou de papillon) ; dans les hémisphères, elle forme surtout l'écorce superficielle, le **cortex**, creusée de sillons et de **circonvolutions**. Des cavités remplies de **liquide céphalorachidien**, qui amortit les chocs, occupent l'intérieur : les **ventricules** dans l'encéphale, le **canal de l'épendyme** dans la moelle.
+Dans la moelle, la substance grise est au centre, en forme de H (ou de papillon) ; ses branches tournées vers l'avant sont les **cornes antérieures** ; dans les hémisphères, elle forme surtout l'écorce superficielle, le **cortex**, creusée de sillons et de **circonvolutions**. Des cavités remplies de **liquide céphalorachidien**, qui amortit les chocs, occupent l'intérieur : les **ventricules** dans l'encéphale, le **canal de l'épendyme** dans la moelle.
 
 ::: exemple Interpréter un frottis coloré au bleu de méthylène
-On dissocie un peu de la corne antérieure de la moelle dans le colorant, puis on observe.
+On dissocie un petit fragment de moelle dans le colorant, puis on observe.
 
 1. Analyser : on voit de grandes formes étoilées à noyau, et de nombreuses cellules plus petites.
 2. Identifier : les formes étoilées sont des corps cellulaires de neurones, les petites des cellules gliales.
@@ -263,10 +263,10 @@ Dans un nerf, la **gaine de Schwann** (des cellules de Schwann, pourvues d'un no
 | myélinisée de la substance blanche | oui     | non              |
 
 ::: exemple Reconnaître l'origine d'une coupe
-Une coupe montre des cercles clairs à point central foncé, sans paquets séparés ni vaisseaux entre eux. Une autre montre plusieurs paquets arrondis séparés par du tissu conjonctif.
+Une coupe montre des cercles clairs à point central foncé, sans gaine de Schwann ni paquets séparés. Une autre montre plusieurs paquets arrondis séparés par du tissu conjonctif.
 
 1. Analyser : les cercles sont des fibres myélinisées coupées en travers (axone foncé, myéline claire).
-2. Comparer : les paquets entourés de conjonctif sont la marque d'un nerf.
+2. Comparer : la gaine de Schwann et les paquets entourés de conjonctif sont la marque d'un nerf.
 3. Conclure : la première coupe vient de la substance blanche, la seconde d'un nerf.
 
 :::
@@ -439,12 +439,12 @@ Comment prouver que ces deux morceaux sont une seule et même cellule ?
 </svg>
 :::
 
-Sur la figure, la ligne en pointillés marque la section : les numéros 2 et 3 montrent la destruction du bout périphérique, le numéro 4 la repousse.
+Sur la figure, la ligne en pointillés marque la section : les numéros 2 et 3 montrent la destruction du bout périphérique, le numéro 4 la repousse. Le tube vide des numéros 3 et 4 est la gaine de Schwann, qui persiste.
 
 ::: exemple Raisonner sur la section d'une fibre motrice
-Une fibre motrice est coupée ; quelques semaines plus tard, le bout du côté du muscle a disparu, l'autre persiste.
+Une fibre motrice est coupée ; quelques semaines plus tard, l'axone et la myéline du côté du muscle ont disparu, ceux de l'autre bout persistent.
 
-1. Analyser : le bout qui disparaît est celui qui n'a plus de liaison avec le corps cellulaire.
+1. Analyser : l'axone disparaît dans le bout qui n'a plus de liaison avec le corps cellulaire.
 2. Interpréter : comme le fragment sans noyau de l'amibe, il ne peut plus se maintenir.
 3. Conclure : la fibre dépend du corps cellulaire ; elle en est un prolongement, et le tout forme une seule cellule.
 
@@ -495,7 +495,8 @@ Comment un seul câble peut-il porter de la sensibilité et de la motricité ?
 <line x1="180" y1="36" x2="210" y2="22" stroke="#475569" stroke-width="1"/>
 <text x="214" y="18" text-anchor="start" font-size="11" fill="#0f172a">ganglion spinal</text>
 <line x1="142" y1="58" x2="184" y2="90" stroke="#475569" stroke-width="1"/>
-<text x="214" y="102" text-anchor="middle" font-size="11" fill="#0f172a">racine postérieure</text>
+<text x="186" y="100" text-anchor="middle" font-size="11" fill="#0f172a">racine</text>
+<text x="186" y="112" text-anchor="middle" font-size="11" fill="#0f172a">postérieure</text>
 <line x1="160" y1="146" x2="170" y2="164" stroke="#475569" stroke-width="1"/>
 <text x="206" y="176" text-anchor="middle" font-size="11" fill="#0f172a">racine antérieure</text>
 <line x1="312" y1="100" x2="312" y2="80" stroke="#475569" stroke-width="1"/>
@@ -507,7 +508,7 @@ Comment un seul câble peut-il porter de la sensibilité et de la motricité ?
 </svg>
 :::
 
-La racine postérieure contient les fibres sensitives : leur corps cellulaire, de type unipolaire, est dans le ganglion spinal. Sa longue branche, que le manuel appelle dendrite, va jusqu'au récepteur ; sa courte branche entre dans la moelle. La racine antérieure contient les fibres motrices, dont le corps cellulaire est dans la **corne antérieure** de la substance grise.
+La racine postérieure contient les fibres sensitives : leur corps cellulaire, de type unipolaire, est dans le ganglion spinal. Sa longue branche, que le manuel appelle dendrite, va jusqu'au récepteur ; gainée comme un axone, elle forme la fibre sensitive du nerf. Sa courte branche, l'axone, entre dans la moelle. La racine antérieure contient les fibres motrices, dont le corps cellulaire est dans la **corne antérieure** de la substance grise.
 
 ::: exemple Exploiter la section du nerf après la réunion des racines
 On coupe un nerf rachidien au-delà de la réunion des deux racines, puis on attend quelques semaines.
@@ -598,7 +599,7 @@ Une image montre le bouton terminal d'un neurone A appliqué contre le corps cel
 :::
 
 ::: verifie À toi : la jonction avec un muscle
-Comment appelle-t-on la jonction entre une fibre motrice et une fibre musculaire, et quelle y est la cellule présynaptique ?
+Comment appelle-t-on la jonction entre une fibre motrice et une fibre musculaire, et quelle cellule y est présynaptique ?
 
 ---
 
