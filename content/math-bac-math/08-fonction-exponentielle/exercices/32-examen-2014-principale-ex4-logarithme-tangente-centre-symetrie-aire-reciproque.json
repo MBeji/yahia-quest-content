@@ -1,0 +1,251 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 4 ⭐⭐⭐⭐ : fonction ln(1 + tan x), centre de symétrie, aire et dérivée de la réciproque",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 32,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). Quelles sont les limites de f aux bornes de son ensemble de définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 en (−π/4)⁺ et +∞ en (π/2)⁻"
+        },
+        {
+          "id": "b",
+          "text": "−∞ en (−π/4)⁺ et +∞ en (π/2)⁻"
+        },
+        {
+          "id": "c",
+          "text": "−∞ en (−π/4)⁺ et 0 en (π/2)⁻"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en (−π/4)⁺ et −∞ en (π/2)⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x → (−π/4)⁺, tan x → −1 par valeurs supérieures, donc 1 + tan x → 0⁺ et f → −∞. Quand x → (π/2)⁻, tan x → +∞ donc f → +∞.\nL'erreur classique : prendre 1 + tan(−π/4) = 0 pour valeur de f au lieu de prendre son logarithme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). Quelle est la dérivée de f sur ]−π/4 ; π/2[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1/(1 + tan x)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = tan²x/(1 + tan x)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (1 + tan²x)/(1 + tan x)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (1 + tan²x)/(1 + tan²x + tan x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f = ln u avec u = 1 + tan x et u′ = 1 + tan²x, donc f′ = u′/u. Elle est positive : f est strictement croissante.\nL'erreur classique : oublier la dérivée intérieure u′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). Pour tout x de l'ensemble de définition, on rappelle que tan(π/4 − x) = (1 − tan x)/(1 + tan x). Que vaut f(π/4 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2 − f(x)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) − ln 2"
+        },
+        {
+          "id": "c",
+          "text": "ln 2 + f(x)"
+        },
+        {
+          "id": "d",
+          "text": "−f(x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1 + tan(π/4 − x) = [(1 + tan x) + (1 − tan x)]/(1 + tan x) = 2/(1 + tan x). Donc f(π/4 − x) = ln 2 − ln(1 + tan x) = ln 2 − f(x).\nL'erreur classique : oublier d'ajouter 1 avant de prendre le logarithme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe (C) d'une fonction f vérifie f(π/4 − x) = ln 2 − f(x) pour tout x de son ensemble de définition. Quel est son centre de symétrie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point J(π/4 ; (ln 2)/2)"
+        },
+        {
+          "id": "b",
+          "text": "Le point I(π/8 ; (ln 2)/2)"
+        },
+        {
+          "id": "c",
+          "text": "Le point K(π/8 ; ln 2)"
+        },
+        {
+          "id": "d",
+          "text": "Le point L(π/4 ; ln 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le point I(a ; b) est centre de symétrie si f(2a − x) = 2b − f(x). Ici 2a = π/4 et 2b = ln 2, donc a = π/8 et b = (ln 2)/2.\nL'erreur classique : oublier de diviser par 2 l'une des deux constantes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). Quelle est la tangente à (C) au point O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite y = 2x"
+        },
+        {
+          "id": "b",
+          "text": "La droite y = (ln 2)x"
+        },
+        {
+          "id": "c",
+          "text": "La droite y = x"
+        },
+        {
+          "id": "d",
+          "text": "La droite y = (4 ln 2/π)x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0) = ln 1 = 0 et f′(0) = (1 + 0)/(1 + 0) = 1 : la tangente en O est y = x.\nL'erreur classique : confondre la tangente en O avec la corde (OA) de A(π/4 ; ln 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe (C) de f(x) = ln(1 + tan x) a pour centre de symétrie I(π/8 ; (ln 2)/2) et passe par O et A(π/4 ; ln 2). S₁ est compris entre (C) et (OA) pour x ∈ [0 ; π/8], S₂ pour x ∈ [π/8 ; π/4]. Pourquoi S₁ et S₂ ont-elles la même aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La symétrie d'axe x = π/8 transforme S₁ en S₂ : elle conserve (C) et (OA)"
+        },
+        {
+          "id": "b",
+          "text": "Les intervalles [0 ; π/8] et [π/8 ; π/4] ont la même longueur"
+        },
+        {
+          "id": "c",
+          "text": "La translation de vecteur OI transforme S₁ en S₂ : elle conserve (C) et (OA)"
+        },
+        {
+          "id": "d",
+          "text": "La symétrie de centre I transforme S₁ en S₂ : elle conserve (C) et (OA)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I est le milieu de [OA] et centre de symétrie de (C). La symétrie centrale de centre I conserve donc (C) et la droite (OA), et échange les bandes [0 ; π/8] et [π/8 ; π/4]. Elle conserve les aires.\nL'erreur classique : conclure à partir de la seule égalité des longueurs des intervalles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = ln(1 + tan x). La droite (OA), avec A(π/4 ; ln 2), coupe la courbe en son milieu I, et les aires comprises entre la courbe et (OA) de part et d'autre de x = π/8 sont égales, l'une au-dessus, l'autre au-dessous. Que vaut ∫ de 0 à π/4 de f(x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(π ln 2)/8"
+        },
+        {
+          "id": "b",
+          "text": "(π ln 2)/4",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "c",
+          "text": "(π ln 2)/16"
+        },
+        {
+          "id": "d",
+          "text": "(π ln 2)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux écarts se compensent : l'intégrale de f égale celle de la droite (OA), c'est-à-dire l'aire du triangle de base π/4 et de hauteur ln 2 : (1/2) × (π/4) × ln 2 = (π ln 2)/8.\nL'erreur classique : oublier le facteur 1/2 de l'aire du triangle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). f est une bijection strictement croissante. Quel est son intervalle image J, et pourquoi f⁻¹ est-elle dérivable sur J ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J = ]0 ; +∞[, car f′ ne s'annule pas sur ]−π/4 ; π/2["
+        },
+        {
+          "id": "b",
+          "text": "J = ℝ, car f est continue sur ]−π/4 ; π/2["
+        },
+        {
+          "id": "c",
+          "text": "J = ℝ, car f′ ne s'annule pas sur ]−π/4 ; π/2["
+        },
+        {
+          "id": "d",
+          "text": "J = ]0 ; +∞[, car f est continue sur ]−π/4 ; π/2["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f tend vers −∞ puis +∞ : J = ℝ. f est dérivable et f′(x) = (1 + tan²x)/(1 + tan x) > 0 : la réciproque est donc dérivable sur ℝ.\nL'erreur classique : justifier la dérivabilité de f⁻¹ par la seule continuité de f.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f⁻¹ la réciproque de f(x) = ln(1 + tan x), définie sur ]−π/4 ; π/2[. Quelle est l'expression de (f⁻¹)′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^x/(1 + (e^x + 1)²)"
+        },
+        {
+          "id": "b",
+          "text": "e^x/(1 + (e^x − 1)²)"
+        },
+        {
+          "id": "c",
+          "text": "1/(1 + (e^x − 1)²)"
+        },
+        {
+          "id": "d",
+          "text": "(1 + (e^x − 1)²)/e^x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si y = f⁻¹(x), alors tan y = e^x − 1. La formule donne (f⁻¹)′(x) = 1/f′(y) = (1 + tan y)/(1 + tan²y) = e^x/(1 + (e^x − 1)²).\nL'erreur classique : oublier de passer à l'inverse, ou perdre le facteur 1 + tan y = e^x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La réciproque de f(x) = ln(1 + tan x), x ∈ ]−π/4 ; π/2[, a pour dérivée x ↦ e^x/(1 + (e^x − 1)²). Que vaut ∫ de 0 à ln 2 de e^x/(1 + (e^x − 1)²) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2"
+        },
+        {
+          "id": "b",
+          "text": "π/4"
+        },
+        {
+          "id": "c",
+          "text": "π/8"
+        },
+        {
+          "id": "d",
+          "text": "ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'intégrande est la dérivée de f⁻¹ : l'intégrale vaut f⁻¹(ln 2) − f⁻¹(0). Or f(π/4) = ln 2 et f(0) = 0, donc elle vaut π/4 − 0 = π/4.\nL'erreur classique : chercher une primitive en ln, ou confondre f⁻¹(ln 2) avec ln 2.",
+      "difficulty": 3
+    }
+  ]
+}
