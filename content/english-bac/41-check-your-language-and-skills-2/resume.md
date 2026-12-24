@@ -1,0 +1,10 @@
+# 📜 Summary: Check Your Language and Skills 2
+
+- **Paraphrase a saying**: image → plain idea → one sentence with every idea; your opinion + a reason comes after. _Dr Diet, Dr Quiet, Dr Merryman_ = food, calm and rest, good humour. Spidergram: put each word on the branch whose question it answers.
+- **Claims with care**: _may, might, can help, evidence suggests_ limit a claim; keep the hedge and name the source. Health statements in the book are texts to understand, not medical advice. Join halves by grammar (_can help_ + base verb) and sense.
+- **Word formation**: before a noun → usually an adjective · modifying a verb → an adverb · after _of_ → noun or _-ing_ · after _be_ → often an adjective. _living · wanting · inevitably · higher · relative_ (unchanged, against the guide's _relatively_) _· basic · bound_ (_be bound to_ = be certain to).
+- **One paragraph, one idea**: a sentence that serves another idea is irrelevant, even if true (the two antibiotic sentences in a text on imaging). A topic sentence covers **all** the points (pollution, danger, congestion) and no more. _put off_ = delay · _face up to_ = deal with.
+- **so … that / expect**: _so_ + adjective + _that_ = result · usually _such_ before adjective + noun · _expect someone to do_ (not ~~expect that him to do~~). Box: _achievements – wonders – that – across – launched – from – expect_.
+- **Punctuation**: capitals on proper names, including institutions · comma after an opening phrase · **two** commas round a non-restrictive clause · quotation marks for exact words; none after _that_.
+- **Stress shift** (some pairs): verb on the 2nd syllable, noun on the 1st: _reCORD / REcord, preSENT / PRESent, proDUCE / PROduct_; _PREFerence, REFerence, INference_ on the 1st; _compeTItion, demoLItion_ on the 3rd. Not every pair moves (_answer, report_).
+- **Words in context**: _call for someone to_ · _extract_ gases (the guide's _release_ says the opposite) · superlative + _ever_ · _devise_ · _capable of_ + _-ing_ · _put your mind to_ · _said he had been_ · _science fiction stories_ · _come up with_ · _step in_.
