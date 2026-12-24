@@ -36,6 +36,41 @@
       "difficulty": 2
     },
     {
+      "type": "multi",
+      "prompt": "Trois résistances identiques de 23 Ω sont couplées en étoile sur un réseau 230 V / 400 V. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque résistance reçoit 230 V"
+        },
+        {
+          "id": "b",
+          "text": "Chaque résistance est traversée par 10 A"
+        },
+        {
+          "id": "c",
+          "text": "Le courant dans un fil de ligne vaut 10 A"
+        },
+        {
+          "id": "d",
+          "text": "Chaque résistance reçoit 400 V"
+        },
+        {
+          "id": "e",
+          "text": "Le courant dans un fil de ligne vaut 17,3 A"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "En étoile, la tension d'une résistance est V = 230 V, J = 230/23 = 10 A et le courant de ligne est le même : I = J.",
+      "difficulty": 2
+    },
+    {
       "type": "numeric",
       "prompt": "Un système triphasé équilibré présente, à un instant donné, v1 = +200 V et v2 = −250 V. On note u31 = v3 − v1. Calculer u31 à cet instant, en volts (avec son signe).",
       "answerKey": {
@@ -92,41 +127,6 @@
       "correctOption": "a",
       "explanation": "La maille donne une différence de valeurs instantanées. Comme v1 et v2 sont décalées, on ne combine pas directement les valeurs efficaces : U = √3 × V ≈ 400 V.",
       "difficulty": 3
-    },
-    {
-      "type": "multi",
-      "prompt": "Trois résistances identiques de 23 Ω sont couplées en étoile sur un réseau 230 V / 400 V. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chaque résistance reçoit 230 V"
-        },
-        {
-          "id": "b",
-          "text": "Chaque résistance est traversée par 10 A"
-        },
-        {
-          "id": "c",
-          "text": "Le courant dans un fil de ligne vaut 10 A"
-        },
-        {
-          "id": "d",
-          "text": "Chaque résistance reçoit 400 V"
-        },
-        {
-          "id": "e",
-          "text": "Le courant dans un fil de ligne vaut 17,3 A"
-        }
-      ],
-      "answerKey": {
-        "correct": [
-          "a",
-          "b",
-          "c"
-        ]
-      },
-      "explanation": "En étoile, la tension d'une résistance est V = 230 V, J = 230/23 = 10 A et le courant de ligne est le même : I = J.",
-      "difficulty": 2
     }
   ]
 }
