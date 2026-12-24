@@ -1,0 +1,196 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Excès ou manque de défense",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un cobaye reçoit une protéine d'œuf, puis, 15 jours plus tard, une autre protéine, tirée d'un sérum de cheval qu'il n'a jamais rencontré (expérience d'illustration). Que prévoir à la seconde injection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un choc : les mastocytes sensibilisés réagissent à toute protéine",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Un choc : les IgE contre l'œuf reconnaissent aussi la protéine de cheval",
+          "misconceptionTag": "bio.immun.specificite-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Pas de choc : les mastocytes ont tous disparu au premier contact"
+        },
+        {
+          "id": "d",
+          "text": "Pas de choc : les IgE fixées ne reconnaissent que la protéine d'œuf"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les IgE sont spécifiques de la protéine qui les a induites. La protéine de cheval ne peut pas les relier : pas de dégranulation.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quels effets l'histamine libérée par les mastocytes provoque-t-elle ? Coche toutes les réponses justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une dilatation des vaisseaux sanguins"
+        },
+        {
+          "id": "b",
+          "text": "Une sécrétion de mucus"
+        },
+        {
+          "id": "c",
+          "text": "Une contraction des muscles lisses des bronches"
+        },
+        {
+          "id": "d",
+          "text": "La fabrication des IgE"
+        },
+        {
+          "id": "e",
+          "text": "La destruction progressive des lymphocytes T4 du sang"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "L'histamine entraîne vasodilatation, sécrétion de mucus et contraction des muscles lisses des bronches. Les IgE viennent des plasmocytes, et la destruction des LT4 relève du VIH.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Ce graphique suit, après une infection par le VIH, la quantité de virus dans le sang, les lymphocytes T4 et les anticorps anti-VIH. Attribue à chaque courbe sa grandeur.\n<svg viewBox=\"0 0 340 206\">\n<title>Trois courbes X, Y et Z au cours des années qui suivent une infection</title>\n<line x1=\"40\" y1=\"170\" x2=\"332\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M325.9 166.6 L332 170 L325.9 173.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n<line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M36.6 30.1 L40 24 L43.4 30.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n<text x=\"12\" y=\"16\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">valeurs (unités arbitraires)</text>\n<text x=\"332\" y=\"186\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">temps</text>\n<text x=\"40\" y=\"186\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">infection</text>\n<path d=\"M40 170 L50 100 L60 58 L72 118 L88 146 L150 136 L210 118 L250 94 L320 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"8 4\"/>\n<path d=\"M40 46 L60 96 L86 68 L150 88 L210 112 L250 136 L320 164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M40 170 L54 170 L72 128 L96 82 L150 72 L200 80 L250 112 L320 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text x=\"326\" y=\"42\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">X</text>\n<text x=\"28\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">Y</text>\n<text x=\"150\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">Z</text>\n</svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Courbe X"
+        },
+        {
+          "id": "l2",
+          "text": "Courbe Y"
+        },
+        {
+          "id": "l3",
+          "text": "Courbe Z"
+        },
+        {
+          "id": "r1",
+          "text": "Lymphocytes T4"
+        },
+        {
+          "id": "r2",
+          "text": "Anticorps anti-VIH"
+        },
+        {
+          "id": "r3",
+          "text": "Virus dans le sang"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "La courbe qui finit au plus haut après un premier pic est le virus ; celle qui part haut et s'effondre, les LT4 ; celle qui est nulle au début puis forme un plateau, les anticorps.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On injecte à un cobaye B, jamais exposé, le sérum d'un cobaye A sensibilisé à une protéine. Deux jours après, B reçoit cette protéine (expérience d'illustration). Que prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B réagit : les IgE du sérum se sont fixées sur ses mastocytes"
+        },
+        {
+          "id": "b",
+          "text": "B ne réagit pas : il n'a jamais fabriqué lui-même les IgE en cause"
+        },
+        {
+          "id": "c",
+          "text": "B réagit : le sérum lui a apporté les mastocytes de A"
+        },
+        {
+          "id": "d",
+          "text": "B ne réagit pas : les anticorps reçus de A le protègent",
+          "misconceptionTag": "bio.allergie.prise-pour-protection"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le sérum contient des anticorps mais pas de cellules. Les IgE de A se fixent sur les mastocytes de B, qui se trouve sensibilisé sans avoir rencontré la protéine.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un nouveau-né d'une mère séropositive possède des anticorps anti-VIH à la naissance. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son infection est certaine, puisque son sérum contient des anticorps"
+        },
+        {
+          "id": "b",
+          "text": "Son infection est exclue, car ces anticorps l'ont protégé du virus",
+          "misconceptionTag": "bio.vih.anticorps-pris-pour-protection"
+        },
+        {
+          "id": "c",
+          "text": "Son infection reste à vérifier, car sa mère transmet ses anticorps"
+        },
+        {
+          "id": "d",
+          "text": "Son immunité est acquise à vie, grâce aux anticorps de sa mère",
+          "misconceptionTag": "bio.vih.anticorps-pris-pour-protection"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Des anticorps de la mère traversent le placenta. Leur présence chez le nouveau-né ne montre pas à elle seule qu'il porte le virus : un suivi médical est nécessaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des LT4 portent déjà le provirus du VIH. On ajoute une substance qui bloque la transcriptase inverse, puis on active ces cellules. Que prévoir pour elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles n'en produisent plus, car cette enzyme copie le provirus en ARN",
+          "misconceptionTag": "bio.vih.transcriptase-inverse-role-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Elles produisent encore des virus, car le provirus est intégré"
+        },
+        {
+          "id": "c",
+          "text": "Elles n'en produisent plus, car le blocage efface le provirus"
+        },
+        {
+          "id": "d",
+          "text": "Elles produisent encore des virus, car l'ARN viral suffit sans ADN",
+          "misconceptionTag": "bio.vih.transcriptase-inverse-role-confondu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La transcriptase inverse intervient avant l'intégration. Le provirus déjà en place est transcrit par la machinerie de la cellule. Le blocage protège en revanche les cellules pas encore infectées.",
+      "difficulty": 3
+    }
+  ]
+}
