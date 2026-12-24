@@ -1,0 +1,145 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 1 ⭐⭐⭐ : trois acides à classer, puis à égaliser",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. Dans quel ordre de force d'acidité croissante se rangent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₂H, puis A₃H, puis A₁H",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "b",
+          "text": "A₁H, puis A₂H, puis A₃H"
+        },
+        {
+          "id": "c",
+          "text": "A₁H, puis A₃H, puis A₂H"
+        },
+        {
+          "id": "d",
+          "text": "A₃H, puis A₁H, puis A₂H"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À concentration égale, l'acide le plus fort donne le plus d'ions H₃O⁺, donc le pH le plus bas : 3,60 (A₁H), 3,45 (A₃H), 1,70 (A₂H). La force croît donc de A₁H vers A₂H ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. Un seul des trois acides est fort : A₂H. Quel constat le justifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la température de 25 °C, son pH est inférieur à 7"
+        },
+        {
+          "id": "b",
+          "text": "À concentration égale, son pH est le plus petit des trois"
+        },
+        {
+          "id": "c",
+          "text": "À volume égal, son pH est le plus éloigné de ceux des autres"
+        },
+        {
+          "id": "d",
+          "text": "Son pH, 1,70, est inférieur à 2, seuil commun des acides forts"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acide fort est le plus fort des trois : c'est celui qui libère le plus d'ions H₃O⁺, donc le pH le plus petit, A₂H. Les trois pH sont inférieurs à 7, ce critère ne distingue rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. L'acide le plus fort des trois est le seul qui soit fort. Calculer la concentration C, en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "L'acide le plus fort est celui du pH le plus bas, A₂H. Fort, il vérifie [H₃O⁺] = C, donc C = 10^(−1,70) = 2,0·10⁻² mol·L⁻¹, soit 2 en 10⁻² mol·L⁻¹ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution A₁ (acide faible) a pour pH 3,60 et une solution A₃ (acide faible) a pour pH 3,45. On veut leur donner le même pH en ajoutant de l'eau à l'une d'elles. Laquelle faut-il diluer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution de pH 3,60 : la dilution diminue son pH",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "b",
+          "text": "La solution de pH 3,45 : la dilution diminue son pH",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "c",
+          "text": "La solution de pH 3,60 : la dilution augmente son pH"
+        },
+        {
+          "id": "d",
+          "text": "La solution de pH 3,45 : la dilution augmente son pH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Diluer un acide fait monter son pH. Seule la solution de pH le plus bas peut être amenée à l'autre : on dilue celle de pH 3,45 jusqu'à 3,60 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois solutions de même concentration C et de même volume contiennent les acides A₁H, A₂H et A₃H, dont les pH mesurés à 25 °C sont 3,60 pour A₁H, 1,70 pour A₂H et 3,45 pour A₃H. La concentration commune C est égale à [H₃O⁺] de la solution de pH 1,70. A₁H et A₃H, faiblement dissociés, vérifient τ_f = 10^(pH − pKₐ). Quelles valeurs de pKₐ obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ₁ = 5,5 et pKₐ₃ = 5,2"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ₁ = 5,2 et pKₐ₃ = 5,5"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ₁ = 1,9 et pKₐ₃ = 1,8"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ₁ = 7,2 et pKₐ₃ = 6,9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C = 10^(−1,70) = 2,0·10⁻² mol·L⁻¹ et τ_f = 10^(−pH)/C : τ_f1 = 1,26·10⁻² et τ_f3 = 1,77·10⁻². Puis pKₐ = pH − log τ_f : pKₐ₁ = 3,60 + 1,90 = 5,5 et pKₐ₃ = 3,45 + 1,75 = 5,2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dilue 20 mL d'une solution d'acide faible A₃H, de pH 3,45, avec un volume V_e d'eau pour obtenir pH 3,60 ; l'acide reste faiblement dissocié. Quels sont le facteur de dilution n et V_e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≈ 1,4 et V_e ≈ 8 mL"
+        },
+        {
+          "id": "b",
+          "text": "n ≈ 1,4 et V_e ≈ 28 mL"
+        },
+        {
+          "id": "c",
+          "text": "n ≈ 2 et V_e ≈ 20 mL"
+        },
+        {
+          "id": "d",
+          "text": "n ≈ 2 et V_e ≈ 40 mL",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "pH = ½ (pKₐ − log C), donc ΔpH = ½ log n avec n le facteur de dilution : ½ log n = 3,60 − 3,45 = 0,15, soit log n = 0,30 et n = 2. Le volume final est 2 × 20 = 40 mL, donc V_e = 20 mL ✓.",
+      "difficulty": 3
+    }
+  ]
+}
