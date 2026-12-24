@@ -153,7 +153,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabe-1ere-sec`) | ✅ validée R-7 | 8/8 | — pas d'examen national | publier en production |
+| arabe (`arabe-1ere-sec`) | ✅ validée R-7 | 8/8 | — pas d'examen national | — |
 | chimie (`chimie-1ere-sec`) | ✅ validée R-7 | 11/11 | — pas d'examen national | — |
 | anglais (`english-1ere-sec`) | ✅ validée R-7 | 35/35 | — pas d'examen national | vérifier sur le manuel papier deux détails (ch.23 *fussy*, ch.24 salaire) |
 | francais (`french-1ere-sec`) | ✅ validée R-7 | 7/7 | — pas d'examen national | — |
