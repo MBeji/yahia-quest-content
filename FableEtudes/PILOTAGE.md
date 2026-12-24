@@ -115,7 +115,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | 16 sujets 2008-2026 transcrits · 19 missions sur 33 (159 q.) | missions d'examen (session 2025 introuvable) |
+| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | ✅ 16 sujets 2008-2026 · 33 missions (274 q.) | session 2025 à récupérer ; 9 points à arbitrer (`campagnes/arabe-6eme/arbitrages.md`) |
 | islamique (`education-islamique-6eme`) | ✅ validée R-7 | 20/20 | — pas d'épreuve au concours | — |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
@@ -236,7 +236,8 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 **A. Anciens examens à exploiter** (sujets officiels → transcription → missions)
 
-- **Concours de 6ᵉ** : arabe (`arabic-6eme`, sujets transcrits, missions en cours) ; éducation islamique (matière à écrire d'abord).
+- **Concours de 6ᵉ** : arabe, session 2025 seulement (`6web.edunet.tn/2025/arabe.pdf`, à prendre depuis un
+  poste) ; éducation islamique (matière à écrire d'abord).
 - **Baccalauréat, matière jamais exploitée** (sujets et corrigés officiels au Drive,
   `examens-nationaux/bac/`) : mathématiques des sections Sciences de
   l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
