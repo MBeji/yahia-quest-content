@@ -624,7 +624,7 @@ Les trois plus longues barres sont des causes sur lesquelles on peut agir.
 
 :::
 
-Les effets à connaître : le tabac retarde la croissance du fœtus, abaisse le poids de naissance et augmente la mortalité ; l'alcool provoque le SAF (petit crâne, visage caractéristique : nez court et aplati, lèvre supérieure fine, atteintes du cœur et du cerveau) ; les drogues entraînent avortements, naissances prématurées et dépendance du fœtus ; des médicaments (thalidomide : membres atrophiés), le plomb, le mercure, le lithium et des germes (rubéole, toxoplasme) atteignent le fœtus.
+Les effets à connaître : le tabac retarde la croissance du fœtus, abaisse le poids de naissance et augmente la mortalité ; l'alcool provoque le SAF (petit crâne, visage caractéristique avec nez court et aplati et lèvre supérieure fine ; atteintes du cœur et du cerveau) ; les drogues entraînent avortements, naissances prématurées et dépendance du fœtus ; des médicaments (thalidomide : membres atrophiés), le plomb, le mercure, le lithium et des germes (rubéole, toxoplasme) atteignent le fœtus.
 
 ::: piege
 **Erreur : attendre la grossesse pour se protéger.** On pense à l'hygiène quand l'enfant s'annonce. Mais l'embryon est exposé dès les premières semaines, et certaines mesures, comme la vaccination contre la rubéole, se prennent avant.
