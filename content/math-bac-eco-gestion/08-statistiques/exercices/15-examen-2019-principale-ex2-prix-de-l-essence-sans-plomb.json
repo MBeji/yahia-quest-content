@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 2 ⭐⭐ : ajustement affine, point moyen, droite de régression et estimation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Le prix moyen d'un litre d'essence sans plomb, en millimes, est relevé de 2009 à 2017. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Prix yᵢ : 1270 ; 1320 ; 1370 ; 1420 ; 1490 ; 1570 ; 1640 ; 1670 ; 1750. D'une année à la suivante, les hausses valent, en millimes : 50 ; 50 ; 50 ; 70 ; 80 ; 70 ; 30 ; 80. Quelle conclusion en tirer pour le nuage de points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ajustement affine est exclu : les hausses ne sont pas toutes égales"
+        },
+        {
+          "id": "b",
+          "text": "Un ajustement exponentiel s'impose : le prix monte à chaque année"
+        },
+        {
+          "id": "c",
+          "text": "Un ajustement affine est exclu : le prix n'est pas proportionnel au rang"
+        },
+        {
+          "id": "d",
+          "text": "Un ajustement affine est envisageable : les hausses sont du même ordre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand le rang avance de 1, le prix augmente d'une quantité du même ordre, entre 30 et 80 millimes : les points restent voisins d'une droite, un ajustement affine est envisageable. Des hausses toutes égales ne sont pas nécessaires, la proportionnalité non plus, puisqu'une droite peut avoir une ordonnée à l'origine non nulle. Une hausse à chaque année ne suffit pas à désigner une exponentielle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix moyen d'un litre d'essence sans plomb, en millimes, est relevé de 2009 à 2017. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Prix yᵢ : 1270 ; 1320 ; 1370 ; 1420 ; 1490 ; 1570 ; 1640 ; 1670 ; 1750. Sur le nuage ci-dessous, quatre positions sont marquées d'une croix. Laquelle est le point moyen G ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des neuf points (rang de l'année, prix moyen en millimes) et quatre positions marquées M, N, P, Q</title><line x1=\"80.4\" y1=\"30\" x2=\"80.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"108.8\" y1=\"30\" x2=\"108.8\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"137.2\" y1=\"30\" x2=\"137.2\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"165.6\" y1=\"30\" x2=\"165.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"30\" x2=\"194.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"222.4\" y1=\"30\" x2=\"222.4\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"250.8\" y1=\"30\" x2=\"250.8\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"279.2\" y1=\"30\" x2=\"279.2\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"307.6\" y1=\"30\" x2=\"307.6\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"216.0\" x2=\"336\" y2=\"216.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"185.0\" x2=\"336\" y2=\"185.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"154.0\" x2=\"336\" y2=\"154.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"123.0\" x2=\"336\" y2=\"123.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"92.0\" x2=\"336\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"61.0\" x2=\"336\" y2=\"61.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"80.4\" y1=\"216\" x2=\"80.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"80.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"108.8\" y1=\"216\" x2=\"108.8\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"108.8\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"137.2\" y1=\"216\" x2=\"137.2\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"137.2\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"165.6\" y1=\"216\" x2=\"165.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"165.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"194.0\" y1=\"216\" x2=\"194.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"194.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"222.4\" y1=\"216\" x2=\"222.4\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"222.4\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"250.8\" y1=\"216\" x2=\"250.8\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"250.8\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><line x1=\"279.2\" y1=\"216\" x2=\"279.2\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"279.2\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><line x1=\"307.6\" y1=\"216\" x2=\"307.6\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"307.6\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">9</text><line x1=\"48\" y1=\"216.0\" x2=\"52\" y2=\"216.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"220.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1200</text><line x1=\"48\" y1=\"185.0\" x2=\"52\" y2=\"185.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"189.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1300</text><line x1=\"48\" y1=\"154.0\" x2=\"52\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"158.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1400</text><line x1=\"48\" y1=\"123.0\" x2=\"52\" y2=\"123.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"127.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1500</text><line x1=\"48\" y1=\"92.0\" x2=\"52\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"96.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1600</text><line x1=\"48\" y1=\"61.0\" x2=\"52\" y2=\"61.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"65.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1700</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1800</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang x</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">prix (millimes)</text><circle cx=\"80.4\" cy=\"194.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"108.8\" cy=\"178.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"137.2\" cy=\"163.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"165.6\" cy=\"147.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"194.0\" cy=\"126.1\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"222.4\" cy=\"101.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"250.8\" cy=\"79.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"279.2\" cy=\"70.3\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"307.6\" cy=\"45.5\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M190.0 119.0 L198.0 127.0 M190.0 127.0 L198.0 119.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"194.0\" y=\"113.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><path d=\"M207.8 119.0 L215.8 127.0 M207.8 127.0 L215.8 119.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"215.8\" y=\"141.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">N</text><path d=\"M190.0 60.900000000000006 L198.0 68.9 M190.0 68.9 L198.0 60.900000000000006\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"194.0\" y=\"54.900000000000006\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">M</text><path d=\"M207.8 60.900000000000006 L215.8 68.9 M207.8 68.9 L215.8 60.900000000000006\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"217.8\" y=\"82.9\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La croix M"
+        },
+        {
+          "id": "b",
+          "text": "La croix P"
+        },
+        {
+          "id": "c",
+          "text": "La croix Q"
+        },
+        {
+          "id": "d",
+          "text": "La croix N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x̄ = 45/9 = 5 et ȳ = 13 500/9 = 1500 : G est à l'abscisse 5 et à l'ordonnée 1500. Les autres croix viennent d'une division par 8 au lieu de 9, sur les rangs, sur les prix, ou sur les deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix moyen d'un litre d'essence sans plomb, en millimes, est relevé de 2009 à 2017. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Prix yᵢ : 1270 ; 1320 ; 1370 ; 1420 ; 1490 ; 1570 ; 1640 ; 1670 ; 1750. On trace la droite D de régression de y en x obtenue par les moindres carrés. Par quels points passe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 1500) et (9 ; 1988)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 1270) et (9 ; 1750)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 1256) et (9 ; 1744)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 1561) et (9 ; 2049)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a = cov(x, y)/V(x) = 61 et b = ȳ − a x̄ = 1195 : D a pour équation y = 61x + 1195, et passe par (1 ; 1256) et (9 ; 1744). La droite qui relie le premier et le dernier relevé n'est pas celle des moindres carrés ; les deux autres couples viennent d'une ordonnée à l'origine mal calculée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix moyen d'un litre d'essence sans plomb, en millimes, est relevé de 2009 à 2017. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Prix yᵢ : 1270 ; 1320 ; 1370 ; 1420 ; 1490 ; 1570 ; 1640 ; 1670 ; 1750. En utilisant la droite de régression de y en x, quel prix moyen du litre estime-t-on pour 2023 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 110 millimes"
+        },
+        {
+          "id": "b",
+          "text": "2 049 millimes"
+        },
+        {
+          "id": "c",
+          "text": "2 598 millimes"
+        },
+        {
+          "id": "d",
+          "text": "915 millimes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'année 2009 a le rang 1, donc 2023 a le rang 15, où la droite de régression donne 2 110 millimes. Le rang 14 est celui de 2022, le rang 23 compte les années depuis 2000, et 915 est le produit du seul coefficient directeur par 15 : il oublie l'ordonnée à l'origine.",
+      "difficulty": 2
+    }
+  ]
+}

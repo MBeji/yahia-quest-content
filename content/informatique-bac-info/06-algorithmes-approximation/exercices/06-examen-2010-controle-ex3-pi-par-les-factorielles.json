@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2010 contrôle · Exercice 3 ⭐⭐⭐ : π avec des factorielles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "On approche π avec la formule : π = somme, pour n = 0, 1, 2, …, de T(n) = 2^(n+1) × (n!)² / (2n+1)!.\n\nQue vaut le terme T(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/15"
+        },
+        {
+          "id": "b",
+          "text": "4/15"
+        },
+        {
+          "id": "c",
+          "text": "4/3"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour n = 2 : 2^3 = 8, (2!)² = 4 et 5! = 120. Donc T(2) = 32/120 = 4/15 ✓. Prendre 2^n au lieu de 2^(n+1) divise le résultat par deux. Prendre (2n)! = 24 au lieu de (2n+1)! le multiplie par cinq. L'erreur typique est de décaler l'exposant ou la factorielle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On calcule la somme S = T(0) + T(1) + T(2) + …, avec T(0) = 2. La boucle fait : n ← n + 1, puis Tprec ← T, T ← terme de rang n calculé à partir du terme précédent Tprec, S ← S + T.\n\nQuelle initialisation placer avant la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S ← 0, T ← 2, n ← 0"
+        },
+        {
+          "id": "b",
+          "text": "S ← 2, T ← 2, n ← 1"
+        },
+        {
+          "id": "c",
+          "text": "S ← 2, T ← 0, n ← 0"
+        },
+        {
+          "id": "d",
+          "text": "S ← 2, T ← 2, n ← 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avant la boucle, S contient déjà le terme de rang 0, soit 2, et T vaut ce terme. Comme la boucle augmente n avant de calculer, n part de 0 ✓. Avec S ← 0, le terme 2 manque dans la somme. Avec n ← 1, le premier terme calculé est celui de rang 2 : T(1) est sauté. Avec T ← 0, Tprec ne contient pas le terme de rang 0 : tous les termes calculés à partir de lui sont faux. L'erreur typique est d'oublier le premier terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La somme S des termes T(n) se calcule en gardant le terme précédent dans Tprec. Les termes T(n) sont positifs et décroissants. Le calcul s'arrête lorsque la différence entre deux termes consécutifs devient inférieure ou égale à 10⁻⁴.\n\nQuelle fin de boucle traduit cette règle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jusqu'à (T − Tprec) ≤ 1E-4"
+        },
+        {
+          "id": "b",
+          "text": "Jusqu'à (Tprec − T) ≤ 10E-4"
+        },
+        {
+          "id": "c",
+          "text": "Jusqu'à (Tprec − T) ≤ 1E-4"
+        },
+        {
+          "id": "d",
+          "text": "Jusqu'à S ≤ 1E-4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les termes décroissent : la différence positive est Tprec − T, et le seuil 10⁻⁴ s'écrit 1E-4 ✓. T − Tprec est négatif, donc la boucle s'arrête dès la première passe. 10E-4 vaut 10⁻³ : l'arrêt vient trop tôt. S ne fait que grandir à partir de 2 : la dernière boucle ne s'arrête jamais. L'erreur typique est d'inverser la soustraction sans valeur absolue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Calculer (2n+1)! à chaque passe déborde vite. On préfère déduire chaque terme du précédent, avec T(n) = 2^(n+1) × (n!)² / (2n+1)!.\n\nPour n ≥ 1, quelle mise à jour transforme T(n−1) en T(n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T ← T × n / (2 × n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "T ← T × 2 × n / (2 × n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "T ← T × 2 × n × n / (2 × n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "T ← T × 2 / (2 × n × (2 × n + 1))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le quotient T(n) / T(n−1) vaut 2 × n² / (2n × (2n+1)) : le facteur 2 vient de la puissance, n² des carrés, et 2n × (2n+1) de la factorielle. Après simplification, il reste n / (2n+1) ✓. Vérification : T(1) = 2 × 1/3 = 2/3. Les autres mises à jour oublient une partie de ce quotient. L'erreur typique est de simplifier la factorielle avec un seul facteur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les termes de la série décroissent. Voici quelques valeurs arrondies : T(10) ≈ 0,000528 ; T(11) ≈ 0,000252 ; T(12) ≈ 0,000121 ; T(13) ≈ 0,000058 ; T(14) ≈ 0,000028.\n\nLa boucle augmente n, calcule T(n), l'ajoute, et s'arrête dès que la différence entre deux termes consécutifs devient inférieure ou égale à 10⁻⁴. Pour quelle valeur de n s'arrête-t-elle ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "T(11) − T(12) ≈ 0,000131 : c'est plus grand que 0,0001, on continue. T(12) − T(13) ≈ 0,000063 : la condition est vraie, arrêt à n = 13 ✓. Avant n = 11, les écarts sont encore plus grands. L'erreur typique est de répondre 12 en s'arrêtant sur un écart qui dépasse encore le seuil.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élève calcule directement (2n+1)! dans un entier de type LongInt, limité à 2 147 483 647. On donne 11! = 39 916 800, 12! = 479 001 600 et 13! = 6 227 020 800.\n\nQuel est le plus grand n pour lequel (2n+1)! tient dans ce type ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Pour n = 5, on calcule 11!, qui tient. Pour n = 6, on calcule 13!, qui dépasse la limite : le plus grand n est 5 ✓. L'erreur typique est de répondre 12 ou 6, en confondant n avec 2n+1. Calculer chaque terme à partir du précédent évite ces grandes factorielles.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 2 ⭐⭐⭐ : événements selon n et indépendance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Une urne contient trois boules blanches et trois boules noires. On tire successivement et avec remise n boules (n ≥ 2).\nQuelle est la probabilité d'obtenir une seule boule blanche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n/2ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "1/2ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "n/2ⁿ⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "(n + 1)/2ⁿ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque tirage donne une blanche avec la probabilité 1/2. Il y a n places possibles pour l'unique blanche, et chaque suite a la probabilité 1/2ⁿ : n/2ⁿ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient trois boules blanches et trois boules noires. On tire successivement et avec remise n boules (n ≥ 2).\nQuelle est la probabilité d'obtenir des boules de couleurs différentes, c'est-à-dire au moins une de chaque couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 1/2ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "1/2ⁿ⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1 − (n + 1)/2ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "1 − 1/2ⁿ⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le contraire est « toutes les boules ont la même couleur » : toutes blanches ou toutes noires, soit 2 × 1/2ⁿ = 1/2ⁿ⁻¹. La probabilité cherchée vaut donc 1 − 1/2ⁿ⁻¹ : on a retiré les deux cas unicolores ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient trois boules blanches et trois boules noires. On tire successivement et avec remise n boules (n ≥ 2).\nQuelle est la probabilité d'obtenir au plus une boule blanche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n/2ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "1/2ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)/2ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "(n + 1)/2ⁿ⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Au plus une blanche » réunit zéro blanche, de probabilité 1/2ⁿ, et exactement une blanche, de probabilité n/2ⁿ : (n + 1)/2ⁿ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient trois boules blanches et trois boules noires. On tire successivement et avec remise n boules (n ≥ 2). On note A « les boules ne sont pas toutes de la même couleur » et B « on obtient au plus une boule blanche ».\nPour quelles valeurs de n les événements A et B sont-ils indépendants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour n = 2 seulement"
+        },
+        {
+          "id": "b",
+          "text": "Pour n = 3 seulement"
+        },
+        {
+          "id": "c",
+          "text": "Pour n = 4 seulement"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout n ≥ 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A ∩ B est « une seule blanche », de probabilité n/2ⁿ. L'indépendance s'écrit n/2ⁿ = (1 − 1/2ⁿ⁻¹) × (n + 1)/2ⁿ, soit 2ⁿ⁻¹ = n + 1. La suite 2ⁿ⁻¹ − (n + 1) est croissante et s'annule pour n = 3 seulement ✓.",
+      "difficulty": 3
+    }
+  ]
+}

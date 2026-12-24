@@ -1,0 +1,152 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Exercice 2 ⭐⭐⭐ : un circuit à compléter par Fresnel puis à rendre sélectif",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Les oscillations du courant sont-elles libres ou forcées, et à quelle fréquence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Forcées, à la fréquence propre du circuit RLC"
+        },
+        {
+          "id": "b",
+          "text": "Libres, à la fréquence propre du circuit RLC"
+        },
+        {
+          "id": "c",
+          "text": "Forcées, à la fréquence imposée par le GBF"
+        },
+        {
+          "id": "d",
+          "text": "Libres, à la fréquence imposée par le GBF"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le GBF impose au circuit sa tension et sa fréquence : les oscillations sont forcées, à la fréquence N du générateur, qui n'est pas forcément la fréquence propre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. Que valent la résistance r et l'inductance L de la bobine ?\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "r = 200 Ω et L ≈ 0,10 H"
+        },
+        {
+          "id": "b",
+          "text": "r = 12 Ω et L ≈ 0,10 H"
+        },
+        {
+          "id": "c",
+          "text": "r = 12 Ω et L ≈ 0,63 H"
+        },
+        {
+          "id": "d",
+          "text": "r = 200 Ω et L ≈ 0,63 H"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(R₁ + r)I₁ = 4,0 V donne R₁ + r = 4,0/0,020 = 200 Ω, donc r = 12 Ω. 2πN₁LI₁ = 9,0 V donne L = 9,0/(2π × 712 × 0,020) ≈ 0,10 H.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. En complétant la construction par les vecteurs de u et de u_C, que vaut la phase initiale φ₁ de l'intensité i = I√2 sin(2πNt + φ) ?\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ₁ = +π/3 rad"
+        },
+        {
+          "id": "b",
+          "text": "φ₁ ≈ −1,15 rad"
+        },
+        {
+          "id": "c",
+          "text": "φ₁ = −π/6 rad"
+        },
+        {
+          "id": "d",
+          "text": "φ₁ = −π/3 rad"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le vecteur de u a pour longueur U = 8,0 V, et la composante selon i vaut 4,0 V : cos Δφ = 4,0/8,0 = 0,5, Δφ = π/3. Le circuit est inductif : la tension devance le courant, et comme u a une phase nulle, φ₁ = −π/3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. En complétant la construction, calculer la capacité C du condensateur, en microfarads.\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
+      "answerKey": {
+        "value": 2.16,
+        "tolerance": 0.1,
+        "unit": "µF"
+      },
+      "explanation": "u a pour valeur efficace 8,0 V et sa composante active vaut 4,0 V : la composante en quadrature est √(8,0² − 4,0²) ≈ 6,9 V. Le circuit étant inductif, U_C = 9,0 − 6,9 = 2,1 V. Comme U_C = I/(2πN₁C), C = 0,020/(2π × 712 × 2,07) ≈ 2,16 µF, soit environ 2,2 µF.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. On prend L = 0,10 H, r = 12 Ω et C = 2,2 µF. On fait varier N : l'intensité efficace passe par un maximum à N₂. Quel est le phénomène, et que vaut N₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Résonance d'intensité, à N₂ ≈ 339 Hz"
+        },
+        {
+          "id": "b",
+          "text": "Résonance d'intensité, à N₂ ≈ 2130 Hz"
+        },
+        {
+          "id": "c",
+          "text": "Résonance de charge, à N₂ ≈ 339 Hz"
+        },
+        {
+          "id": "d",
+          "text": "Résonance de charge, à N₂ ≈ 2130 Hz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un maximum d'intensité est la résonance d'intensité, obtenue pour N = N₀ = 1/(2π√(LC)) = 1/(2π√(0,10 × 2,2·10⁻⁶)) ≈ 339 Hz. La valeur 2130 rad·s⁻¹ est la pulsation, pas la fréquence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. On prend L = 0,10 H, r = 12 Ω, C = 2,2 µF (fréquence propre 339 Hz) et R = 188 Ω. La sortie étant prise aux bornes de R, la bande passante a pour largeur ΔN = (R + r)/(2πL). Ce filtre est-il sélectif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car ΔN est plus petite que la fréquence propre"
+        },
+        {
+          "id": "b",
+          "text": "Oui, car la résistance R = 188 Ω est élevée"
+        },
+        {
+          "id": "c",
+          "text": "Peu, car ΔN ≈ 318 Hz est du même ordre que N₀"
+        },
+        {
+          "id": "d",
+          "text": "Peu, car ΔN ≈ 318 Hz est plus grande que N₀"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ΔN = 200/(2π × 0,10) ≈ 318 Hz, proche de N₀ = 339 Hz : Q = N₀/ΔN ≈ 1,1. Un filtre sélectif a ΔN très petite devant N₀ : ici il l'est peu.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. On a L = 0,10 H et r = 12 Ω, et la bande passante du filtre (sortie sur R) a pour largeur ΔN = (R + r)/(2πL). On veut le rendre le plus sélectif possible en agissant sur R. Calculer la largeur minimale de la bande passante, en hertz.",
+      "answerKey": {
+        "value": 35,
+        "tolerance": 1,
+        "unit": "Hz"
+      },
+      "explanation": "ΔN croît avec R : on la diminue en prenant la plus petite valeur, R = 10 Ω. ΔN_min = (10 + 12)/(2π × 0,10) ≈ 35 Hz. La résistance r de la bobine reste comptée.",
+      "difficulty": 3
+    }
+  ]
+}

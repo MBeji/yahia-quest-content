@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 1 ⭐⭐⭐ : longueurs et angle des diagonales, quadrilatère et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "A, B, C et D ont pour affixes −i, 3, 2 + 3i et −1 + 2i.\nQue valent les longueurs AC et BD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AC = 2√5 et BD = 2√3"
+        },
+        {
+          "id": "b",
+          "text": "AC = BD = 2√5"
+        },
+        {
+          "id": "c",
+          "text": "AC = BD = 20",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "d",
+          "text": "AC = BD = 6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AC = |zC − zA| = |2 + 4i| = √20 et BD = |zD − zB| = |−4 + 2i| = √20, soit 2√5 pour les deux ✓. Le module est la racine de la somme des carrés des deux parties.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B, C et D ont pour affixes −i, 3, 2 + 3i et −1 + 2i.\nQue vaut (zC − zA) × conj(zD − zB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20i"
+        },
+        {
+          "id": "b",
+          "text": "−16 − 12i"
+        },
+        {
+          "id": "c",
+          "text": "−16 − 20i"
+        },
+        {
+          "id": "d",
+          "text": "−20i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(2 + 4i)(−4 − 2i) = −8 − 4i − 16i − 8i² = −20i ✓. Le conjugué porte sur le second facteur seulement. Le résultat est imaginaire pur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B, C et D ont pour affixes −i, 3, 2 + 3i et −1 + 2i. On sait que AC = BD et que (AC) ⟂ (BD).\nQuelle égalité, vraie ici, permet de conclure que ABCD est un carré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(zA + zC)/2 = (zB + zD)/2"
+        },
+        {
+          "id": "b",
+          "text": "(zA + zB)/2 = (zC + zD)/2"
+        },
+        {
+          "id": "c",
+          "text": "(zA + zD)/2 = (zB + zC)/2"
+        },
+        {
+          "id": "d",
+          "text": "zC − zA = zD − zB"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(zA + zC)/2 = 1 + i et (zB + zD)/2 = 1 + i : les diagonales ont le même milieu ✓. Un quadrilatère dont les diagonales ont même milieu, même longueur et sont perpendiculaires est un carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A, B, C et D, d'affixes −i, 3, 2 + 3i et −1 + 2i, sont les sommets d'un carré.\nQuelle est l'aire de ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "4√10"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La diagonale vaut AC = |2 + 4i| = 2√5, donc l'aire est AC²/2 = 10 ✓. On retrouve le résultat avec le côté AB = |3 + i| = √10, dont le carré vaut 10.",
+      "difficulty": 3
+    }
+  ]
+}

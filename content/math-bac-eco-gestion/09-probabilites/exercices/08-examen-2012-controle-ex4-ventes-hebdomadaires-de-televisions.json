@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 4 ⭐⭐ : loi d'une variable, espérance et loi binomiale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Le nombre X de télévisions vendues en une semaine dans un magasin suit la loi :\nX : 0 ; 1 ; 2 ; 3 ; 4 ; 5\nProbabilités : 0,1 ; 0,1 ; 0,2 ; 0,2 ; 0,3 ; 0,1\nQuelle est l'espérance mathématique de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5",
+          "misconceptionTag": "math.stat.moyenne-sans-ponderation"
+        },
+        {
+          "id": "b",
+          "text": "2,8"
+        },
+        {
+          "id": "c",
+          "text": "4",
+          "misconceptionTag": "math.stat.moyenne-et-mode-confondus"
+        },
+        {
+          "id": "d",
+          "text": "0,47",
+          "misconceptionTag": "math.stat.moyenne-divisee-par-le-nombre-de-valeurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E(X) = 0 × 0,1 + 1 × 0,1 + 2 × 0,2 + 3 × 0,2 + 4 × 0,3 + 5 × 0,1 = 2,8. Chaque valeur est pondérée par sa probabilité, et la somme des probabilités vaut déjà 1 : il n'y a plus rien à diviser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le nombre X de télévisions vendues en une semaine dans un magasin suit la loi :\nX : 0 ; 1 ; 2 ; 3 ; 4 ; 5\nProbabilités : 0,1 ; 0,1 ; 0,2 ; 0,2 ; 0,3 ; 0,1\nChaque poste vendu rapporte 80 dinars de bénéfice ; Y est le bénéfice hebdomadaire sur les télévisions.\nQuelle est la loi de probabilité de Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y : 80 ; 160 ; 240 ; 320 ; 400 ; 480\np : 0,1 ; 0,1 ; 0,2 ; 0,2 ; 0,3 ; 0,1"
+        },
+        {
+          "id": "b",
+          "text": "Y : 0 ; 80 ; 160 ; 240 ; 320 ; 400\np : 0,1 ; 0,2 ; 0,4 ; 0,6 ; 0,9 ; 1"
+        },
+        {
+          "id": "c",
+          "text": "Y : 80 ; 160 ; 240 ; 320 ; 400 ; 480\np : 0,1 ; 0,2 ; 0,4 ; 0,6 ; 0,9 ; 1"
+        },
+        {
+          "id": "d",
+          "text": "Y : 0 ; 80 ; 160 ; 240 ; 320 ; 400\np : 0,1 ; 0,1 ; 0,2 ; 0,2 ; 0,3 ; 0,1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Y = 80X : les valeurs sont multipliées par 80, de 0 (aucune vente) à 400. L'événement (Y = 80k) est le même que (X = k), donc les probabilités ne changent pas. Une loi donne la probabilité de chaque valeur, et non les probabilités cumulées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre X de télévisions vendues en une semaine dans un magasin suit la loi :\nX : 0 ; 1 ; 2 ; 3 ; 4 ; 5\nProbabilités : 0,1 ; 0,1 ; 0,2 ; 0,2 ; 0,3 ; 0,1\nChaque poste vendu rapporte 80 dinars de bénéfice ; Y est le bénéfice hebdomadaire sur les télévisions.\nQuel est le bénéfice moyen hebdomadaire E(Y), et que signifie-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "224 DT : le gain moyen par semaine, à long terme"
+        },
+        {
+          "id": "b",
+          "text": "224 DT : le gain le plus fréquent d'une semaine donnée"
+        },
+        {
+          "id": "c",
+          "text": "200 DT : le gain moyen par semaine, à long terme"
+        },
+        {
+          "id": "d",
+          "text": "200 DT : le gain le plus fréquent d'une semaine donnée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E(Y) = 80 × 0,1 + 160 × 0,2 + 240 × 0,2 + 320 × 0,3 + 400 × 0,1 = 224. C'est la moyenne des bénéfices sur un grand nombre de semaines ; ce n'est pas un gain qu'une semaine réalise forcément, puisque le bénéfice est toujours un multiple de 80. Le nombre 200 vient d'une moyenne des nombres de postes faite sans les probabilités.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin a vendu cinq télévisions dans la semaine. Chacune est garantie deux ans et reste sans panne pendant la garantie avec la probabilité 0,9 ; on suppose les pannes indépendantes.\nQuelle est la probabilité, arrondie au millième, qu'un seul des cinq postes tombe en panne pendant la garantie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,066"
+        },
+        {
+          "id": "b",
+          "text": "0,410"
+        },
+        {
+          "id": "c",
+          "text": "0,328"
+        },
+        {
+          "id": "d",
+          "text": "0,500"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le nombre de postes en panne suit la loi binomiale de paramètres (5 ; 0,1). La probabilité d'en avoir un seul est C(5 ; 1) × 0,1 × 0,9⁴ ≈ 0,328. La valeur 0,066 oublie les cinq choix du poste en panne ; 0,410 est la probabilité d'au moins une panne ; 0,500 additionne 0,1 cinq fois.",
+      "difficulty": 2
+    }
+  ]
+}

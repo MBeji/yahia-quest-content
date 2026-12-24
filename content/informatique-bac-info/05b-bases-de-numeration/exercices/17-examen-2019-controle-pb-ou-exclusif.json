@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Problème ⭐⭐⭐ : Crypter par OU exclusif",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Cryptage « OU exclusif » : la clef est une chaîne de N bits, N multiple de 7. Chaque caractère du message est écrit avec son code ASCII sur 7 bits. On ajoute à la fin du message des « \\ » jusqu'à ce que sa longueur en bits soit un multiple de N, puis on le découpe en blocs de N bits.\nPour N = 21, combien de « \\ » ajoute-t-on au message « Bonjour » ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Un bloc de 21 bits contient 21 Div 7 = 3 caractères. « Bonjour » en compte 7. Le multiple de 3 suivant est 9 : on ajoute 2 caractères ✓, soit 63 bits. L'erreur typique est de chercher un multiple de 7 : la longueur en bits, 49, en est déjà un, mais pas de 21.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque caractère est écrit avec son code ASCII sur exactement 7 bits. Le code de « K » est 75.\nQuelle chaîne représente « K » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1101001"
+        },
+        {
+          "id": "b",
+          "text": "01001011"
+        },
+        {
+          "id": "c",
+          "text": "1001011"
+        },
+        {
+          "id": "d",
+          "text": "1001101"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "75 = 64 + 8 + 2 + 1, soit 1001011 sur 7 bits ✓. 1101001 lit les restes des divisions par 2 dans l'ordre obtenu. 01001011 occupe 8 bits au lieu de 7. 1001101 vaut 77, le code de « M ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On combine le bloc et la clef bit par bit avec OUex : 0 OUex 0 = 0, 1 OUex 0 = 1, 0 OUex 1 = 1 et 1 OUex 1 = 0.\nQuel est le résultat de 1011001 OUex 1101010 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1111011"
+        },
+        {
+          "id": "b",
+          "text": "0110011"
+        },
+        {
+          "id": "c",
+          "text": "1001000"
+        },
+        {
+          "id": "d",
+          "text": "1001100"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Rang par rang, le résultat vaut 1 quand les deux bits diffèrent : 0110011 ✓. 1111011 est un OU ordinaire, qui garde 1 quand les deux bits valent 1. 1001000 ne met 1 que là où les deux bits valent 1 : c'est un ET. 1001100 met 1 quand les bits sont égaux, l'inverse de la règle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cryptage « OU exclusif » : la clef est une chaîne de N bits, N multiple de 7. Chaque caractère du message est écrit avec son code ASCII sur 7 bits. On ajoute à la fin du message des « \\ » jusqu'à ce que sa longueur en bits soit un multiple de N, puis on le découpe en blocs de N bits. On combine le bloc et la clef bit par bit avec OUex : 0 OUex 0 = 0, 1 OUex 0 = 1, 0 OUex 1 = 1 et 1 OUex 1 = 0. Le texte crypté met bout à bout les blocs obtenus.\nPour N = 14, quelle est la longueur du texte crypté d'une ligne de 35 caractères ?",
+      "answerKey": {
+        "value": 252
+      },
+      "explanation": "Un bloc contient 14 Div 7 = 2 caractères. 35 est impair : on ajoute 1 « \\ » pour atteindre 36 caractères. OUex garde la longueur : 36 × 7 = 252 bits ✓. L'erreur typique est de répondre 35 × 7 = 245, sans le complément.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On combine le bloc et la clef bit par bit avec OUex : 0 OUex 0 = 0, 1 OUex 0 = 1, 0 OUex 1 = 1 et 1 OUex 1 = 0. Chaque caractère occupe 7 bits.\nAvec la clef 1010110, un caractère a été crypté en 0011010. Quel était, en base 10, le code ASCII de ce caractère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "94"
+        },
+        {
+          "id": "b",
+          "text": "51"
+        },
+        {
+          "id": "c",
+          "text": "86"
+        },
+        {
+          "id": "d",
+          "text": "76"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Appliquer deux fois OUex avec la même clef redonne le bit de départ. On calcule donc 0011010 OUex 1010110 = 1001100, soit 64 + 8 + 4 = 76 ✓. Un OU ordinaire donne 1011110, soit 94. La règle inversée donne 0110011, soit 51. 86 est la valeur de la clef elle-même.",
+      "difficulty": 3
+    }
+  ]
+}

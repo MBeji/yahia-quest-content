@@ -1,0 +1,105 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Exercice 2 ⭐⭐⭐ : retrouver le montage étain-plomb et ses concentrations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "La pile Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || Sn²⁺ (1 mol·L⁻¹) | Sn a une f.é.m. de −0,14 V à 25 °C. Quelle réaction spontanée a lieu quand elle débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sn²⁺ + H₂ + 2 H₂O → Sn + 2 H₃O⁺",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "b",
+          "text": "Sn + H₃O⁺ → Sn²⁺ + H₂ + H₂O"
+        },
+        {
+          "id": "c",
+          "text": "Sn + 2 H₃O⁺ → Sn²⁺ + H₂ + 2 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "Sn²⁺ + 2 H₃O⁺ → Sn + H₂ + 2 H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E < 0 : c'est la réaction inverse de l'équation associée H₂ + Sn²⁺ + 2 H₂O ⇄ 2 H₃O⁺ + Sn. L'étain est oxydé par les ions H₃O⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile (P₂), à 25 °C : compartiment A, lame d'étain dans Sn²⁺ (C₁) ; compartiment B, lame de plomb dans Pb²⁺ (C₂). Sa f.é.m. standard est E°₂ = 0,01 V et sa f.é.m. initiale E₂ = −0,02 V. Calculer la valeur initiale Π_i de la fonction des concentrations de l'équation associée au schéma de la pile.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1
+      },
+      "explanation": "E₂ = E°₂ − 0,03 log Π_i, donc log Π_i = (0,01 + 0,02)/0,03 = 1 et Π_i = 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile (P₂), à 25 °C : compartiment A, lame d'étain dans Sn²⁺ (C₁) ; compartiment B, lame de plomb dans Pb²⁺ (C₂). Sa f.é.m. standard est E°₂ = 0,01 V et sa f.é.m. initiale E₂ = −0,02 V. On sait que C₁ > C₂. Quelle équation chimique est associée à (P₂), et avec quelle valeur de Π_i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, avec Π_i > 1"
+        },
+        {
+          "id": "b",
+          "text": "Pb + Sn²⁺ ⇄ Pb²⁺ + Sn, avec Π_i > 1"
+        },
+        {
+          "id": "c",
+          "text": "Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, avec Π_i < 1"
+        },
+        {
+          "id": "d",
+          "text": "Pb + Sn²⁺ ⇄ Pb²⁺ + Sn, avec Π_i < 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "log Π_i = (E°₂ − E₂)/0,03 = 1 : Π_i > 1. Comme C₁ > C₂, c'est C₁/C₂ qui dépasse 1 : [Sn²⁺] est au numérateur, donc Sn²⁺ est un produit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile (P₂), à 25 °C : compartiment A, lame d'étain dans Sn²⁺ (C₁) ; compartiment B, lame de plomb dans Pb²⁺ (C₂). Sa f.é.m. standard est E°₂ = 0,01 V et sa f.é.m. initiale E₂ = −0,02 V. On sait que C₁ > C₂. On relie la pile à un résistor. Quelle réaction se produit spontanément avant l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sn + Pb²⁺ → Sn²⁺ + Pb",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "b",
+          "text": "Sn²⁺ + Pb²⁺ → Sn + Pb"
+        },
+        {
+          "id": "c",
+          "text": "Sn + Pb → Sn²⁺ + Pb²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Sn²⁺ + Pb → Sn + Pb²⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation associée est Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, car Π = C₁/C₂ = 10 > 1. E₂ < 0 : la réaction inverse a lieu, les ions Sn²⁺ sont réduits et le plomb est oxydé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile (P₂), à 25 °C : compartiment A, lame d'étain dans Sn²⁺ (C₁) ; compartiment B, lame de plomb dans Pb²⁺ (C₂). Sa f.é.m. standard est E°₂ = 0,01 V et sa f.é.m. initiale E₂ = −0,02 V. On sait que C₁ > C₂. La pile débite dans un résistor jusqu'à s'user, les volumes restant égaux ; alors [Sn²⁺] = 7,51·10⁻² mol·L⁻¹. Calculer C₁, en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.004,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "K = 10^(0,01/0,03) ≈ 2,15, donc [Pb²⁺]_éq = 7,51·10⁻²/2,15 ≈ 3,49·10⁻². La somme des concentrations se conserve : C₁ + C₂ ≈ 0,110 mol·L⁻¹. Avec Π_i = C₁/C₂ = 10 : C₂ = 0,010 et C₁ = 0,100 mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

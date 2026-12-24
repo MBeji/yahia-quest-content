@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 3 ⭐⭐⭐ : changement de variable logarithmique, moindres carrés, estimation et seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Un fournisseur d'accès à internet relève son nombre d'abonnés, en milliers, de 2001 à 2007. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Abonnés yᵢ : 2,6 ; 3 ; 3,6 ; 4,2 ; 5 ; 5,7 ; 7. On pose z = ln y. On arrondit les valeurs de z au centième. Quelles valeurs inscrit-on pour les rangs 1 et 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,95 et 1,94",
+          "misconceptionTag": "math.num.arrondi-par-troncature"
+        },
+        {
+          "id": "b",
+          "text": "0,41 et 0,85"
+        },
+        {
+          "id": "c",
+          "text": "0,95 et 1,95"
+        },
+        {
+          "id": "d",
+          "text": "0,96 et 1,95"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour le rang 1, ln 2,6 ≈ 0,9555, qui s'arrondit à 0,96 car le chiffre suivant est 5. Pour le rang 7, ln 7 ≈ 1,9459, qui s'arrondit à 1,95. Couper après la deuxième décimale n'est pas arrondir, et 0,41 et 0,85 sont les logarithmes décimaux, pas les logarithmes népériens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fournisseur d'accès à internet relève son nombre d'abonnés, en milliers, de 2001 à 2007. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Abonnés yᵢ : 2,6 ; 3 ; 3,6 ; 4,2 ; 5 ; 5,7 ; 7. On pose z = ln y. On donne x̄ = 4 ; V(x) = 4 ; z̄ ≈ 1,44 ; cov(x, z) ≈ 0,654. Les coefficients a et b de la droite de régression de z en x sont arrondis à 10⁻², b étant calculé avant tout arrondi de a. Quelle est l'équation de la droite de régression de z en x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 0,65x − 1,18"
+        },
+        {
+          "id": "b",
+          "text": "z = 0,16x + 0,79"
+        },
+        {
+          "id": "c",
+          "text": "z = 0,65x + 1,44"
+        },
+        {
+          "id": "d",
+          "text": "z = 0,16x + 1,44"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "a = cov(x, z)/V(x) ≈ 0,654/4 ≈ 0,16. La droite passe par le point moyen, donc b = z̄ − a x̄ ≈ 1,44 − (0,654/4) × 4 ≈ 0,79. Garder z̄ pour ordonnée à l'origine oublie le terme a x̄, et prendre la covariance pour coefficient directeur oublie de diviser par V(x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fournisseur d'accès à internet relève son nombre d'abonnés, en milliers, de 2001 à 2007. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Abonnés yᵢ : 2,6 ; 3 ; 3,6 ; 4,2 ; 5 ; 5,7 ; 7. On pose z = ln y. On donne x̄ = 4 ; V(x) = 4 ; z̄ ≈ 1,44 ; cov(x, z) ≈ 0,654. Les coefficients a et b de la droite de régression de z en x sont arrondis à 10⁻², b étant calculé avant tout arrondi de a. Avec ces coefficients arrondis, combien d'abonnés estime-t-on pour 2011 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 24 500 abonnés"
+        },
+        {
+          "id": "b",
+          "text": "Environ 2 550 abonnés"
+        },
+        {
+          "id": "c",
+          "text": "Environ 12 800 abonnés"
+        },
+        {
+          "id": "d",
+          "text": "Environ 10 900 abonnés"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2011 a le rang 11 ; la droite de régression, avec ses coefficients arrondis, y donne z = 2,55. On revient à y : y = e^(2,55) ≈ 12,8 milliers, soit environ 12 800 abonnés. Lire 2,55 comme un nombre de milliers oublie l'exponentielle ; le rang 10 est celui de 2010 ; et 24 500 vient d'une droite dont l'ordonnée à l'origine est prise égale à z̄.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un fournisseur d'accès à internet relève son nombre d'abonnés, en milliers, de 2001 à 2007. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Abonnés yᵢ : 2,6 ; 3 ; 3,6 ; 4,2 ; 5 ; 5,7 ; 7. On pose z = ln y. On donne x̄ = 4 ; V(x) = 4 ; z̄ ≈ 1,44 ; cov(x, z) ≈ 0,654. Les coefficients a et b de la droite de régression de z en x sont arrondis à 10⁻², b étant calculé avant tout arrondi de a. En quelle année, d'après cet ajustement, le nombre d'abonnés dépassera-t-il pour la première fois 15 000, capacité maximale du serveur ? On donne ln 15 ≈ 2,708.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 2012"
+        },
+        {
+          "id": "b",
+          "text": "En 2011"
+        },
+        {
+          "id": "c",
+          "text": "En 2013"
+        },
+        {
+          "id": "d",
+          "text": "En 2089"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les abonnés sont comptés en milliers : on cherche y > 15, soit z > ln 15, et l'on remplace z par son expression en x tirée de la régression. On obtient x > 11,99 environ, et le premier rang entier est 12. L'année 2001 ayant le rang 1, le rang 12 est 2012. Prendre le rang 11 arrondit vers le bas, 2013 compte 2001 comme rang 0, et 2089 compare z à 15 au lieu de ln 15.",
+      "difficulty": 3
+    }
+  ]
+}

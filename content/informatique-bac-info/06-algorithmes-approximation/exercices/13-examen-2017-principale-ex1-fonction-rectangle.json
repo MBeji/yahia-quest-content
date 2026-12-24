@@ -1,0 +1,102 @@
+{
+  "title": "🏛️ Bac 2017 principale · Exercice 1 ⭐⭐ : La fonction Rectangle et ses variantes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nCette fonction approche l'aire sous la courbe de f(x) = 6/(1+x). Quelle méthode applique-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rectangles du point milieu"
+        },
+        {
+          "id": "b",
+          "text": "rectangles à droite"
+        },
+        {
+          "id": "c",
+          "text": "trapèzes"
+        },
+        {
+          "id": "d",
+          "text": "rectangles à gauche"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au premier tour, la hauteur est f(x) avec x = a. L'abscisse n'avance qu'après l'addition. Chaque rectangle prend donc sa hauteur au bord gauche de son intervalle. L'erreur typique est de lire x ← x + h comme un point pris à droite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nQuelle valeur retourne l'appel Rectangle(1, 5, 4) ?",
+      "answerKey": {
+        "value": 7.7,
+        "tolerance": 0.001
+      },
+      "explanation": "h = 1 et x prend les valeurs 1, 2, 3 et 4. S = 3 + 2 + 1,5 + 1,2 = 7,7, puis on multiplie par h = 1. L'erreur typique est de faire un tour de trop ou de commencer à x = a + h.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nOn veut appliquer la méthode des trapèzes. Seule l'instruction de calcul de S change.\n\nLaquelle faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S ← S + 6/(1+x+h) / 2"
+        },
+        {
+          "id": "b",
+          "text": "S ← S + (6/(1+x) + 6/(1+x+h)) / 2"
+        },
+        {
+          "id": "c",
+          "text": "S ← S + (6/(1+x) − 6/(1+x+h)) / 2"
+        },
+        {
+          "id": "d",
+          "text": "S ← S + (6/(1+x) + 6/(1+x+h)) × h/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [x ; x+h], les bases du trapèze sont f(x) et f(x+h). On additionne leur demi-somme, et la fonction multiplie par h à la fin.\nMultiplier aussi par h dans la boucle compte la largeur deux fois. L'erreur typique est de soustraire les bases ou d'en oublier une.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fonction approche l'aire sous f(x) = 6/(1+x) sur [a ; b]. Elle pose h = (b − a)/n, part de S = 0 et de x = a, puis fait n tours et retourne S × h.\nUn élève écrit le corps de la boucle ainsi : il augmente d'abord x de h, ensuite il ajoute f(x) à S.\n\nQue retourne sa version pour a = 1, b = 5 et n = 4 ?",
+      "answerKey": {
+        "value": 5.7,
+        "tolerance": 0.001
+      },
+      "explanation": "h = 1. L'abscisse avance avant chaque addition : x vaut 2, 3, 4 puis 5. S = 2 + 1,5 + 1,2 + 1 = 5,7. L'erreur typique est d'additionner 6/(1+a) au premier tour sans regarder l'ordre des instructions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nOn veut supprimer la variable x et calculer l'abscisse à partir de i. La boucle devient :\nPour i de 1 à n Faire S ← S + 6/(1 + …) Fin Pour\n\nQuelle expression remplace les points pour garder le même résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a + i × h"
+        },
+        {
+          "id": "b",
+          "text": "a + i × h − h/2"
+        },
+        {
+          "id": "c",
+          "text": "a + (i − 1) × h"
+        },
+        {
+          "id": "d",
+          "text": "(i − 1) × h"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au tour 1, x vaut a. Il augmente ensuite de h à chaque tour. Au tour i, il a avancé i − 1 fois : x = a + (i − 1) × h. L'erreur typique est d'écrire a + i × h, qui est en avance d'un pas.",
+      "difficulty": 2
+    }
+  ]
+}

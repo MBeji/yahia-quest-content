@@ -1,0 +1,160 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 4 ⭐⭐ : Un fichier de mesures d'intensité",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\nQuelle instruction relie le nom logique au fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Associer (F, \"C:/F_intens.dat\")"
+        },
+        {
+          "id": "b",
+          "text": "Associer (\"C:/F_intens.dat\", F)"
+        },
+        {
+          "id": "c",
+          "text": "Ouvrir (F, \"C:/F_intens.dat\")"
+        },
+        {
+          "id": "d",
+          "text": "Associer (F_intens, \"C:/F.dat\")"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Associer reçoit d'abord le nom logique, puis le nom physique avec son chemin : Associer (F, \"C:/F_intens.dat\") ✓. Inverser les deux arguments est refusé. Ouvrir ne reçoit que le nom logique. La dernière écriture échange les deux noms du fichier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\nLes instants valent par exemple 0.5, 1 et 2.5, et les intensités par exemple 0.0089 et 0.0158. Quelle déclaration des champs d'une mesure convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t : Entier ; i : Entier"
+        },
+        {
+          "id": "b",
+          "text": "t : Entier ; i : Réel"
+        },
+        {
+          "id": "c",
+          "text": "t : Réel ; i : Réel"
+        },
+        {
+          "id": "d",
+          "text": "t : Réel ; i : Entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux grandeurs prennent des valeurs à virgule : les deux champs sont réels, dans un enregistrement Mesure, et F est un fichier de Mesure ✓. Un champ entier refuse 0.5 pour t ou 0.0089 pour i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\ne est une mesure et rep un caractère. La saisie se termine quand on répond « N » à la question « Voulez vous saisir les valeurs d'une expérience (O/N) ? ». « Demander » affiche la question et lit rep. Quelle suite remplit F correctement, même si l'on répond « N » tout de suite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recréer (F) ; Demander\nTant que rep ≠ \"N\" : saisir e.t et e.i ; Ecrire (F, e) ; Demander\nFermer (F)"
+        },
+        {
+          "id": "b",
+          "text": "Demander\nTant que rep ≠ \"N\" : Recréer (F) ; saisir e.t et e.i ; Ecrire (F, e) ; Demander\nFermer (F)"
+        },
+        {
+          "id": "c",
+          "text": "Recréer (F) ; Demander\nTant que rep ≠ \"N\" : saisir e.t et e.i ; Ecrire (F, e)\nFermer (F)"
+        },
+        {
+          "id": "d",
+          "text": "Recréer (F) ; Demander\nTant que rep ≠ \"N\" : saisir e.t et e.i ; Demander\nEcrire (F, e) ; Fermer (F)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On crée le fichier une fois, on demande avant chaque saisie, et on écrit chaque mesure dans la boucle ✓. Recréer dans la boucle efface les mesures précédentes. Sans nouvelle question, la boucle ne finit pas. Ecrire après la boucle ne garde qu'une mesure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\nLa valeur théorique est i = (1 − e^(−t/2)) / 25. exp (x) rend l'exponentielle de x. e est la mesure lue. Quelle instruction calcule la valeur théorique ith ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ith ← 1 − exp (−e.t / 2) / 25"
+        },
+        {
+          "id": "b",
+          "text": "ith ← (1 − exp (−e.t) / 2) / 25"
+        },
+        {
+          "id": "c",
+          "text": "ith ← (1 − exp (e.t / 2)) / 25"
+        },
+        {
+          "id": "d",
+          "text": "ith ← (1 − exp (−e.t / 2)) / 25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'exposant est −e.t / 2, et toute la différence 1 − exp est divisée par 25 ✓. Sans les parenthèses, seule l'exponentielle est divisée. Écrire exp (−e.t) / 2 divise l'exponentielle par 2, et non l'instant t. Sans le signe moins, on obtient des intensités négatives pour t > 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\nUne mesure e concorde avec la valeur théorique ith si leur différence, en valeur absolue (fonction Abs), ne dépasse pas 0.001. Quelle condition fait compter la mesure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e.i − ith) ≤ 0.001"
+        },
+        {
+          "id": "b",
+          "text": "Abs (e.i − ith) ≤ 0.001"
+        },
+        {
+          "id": "c",
+          "text": "Abs (e.i − ith) ≥ 0.001"
+        },
+        {
+          "id": "d",
+          "text": "e.i ≤ 0.001"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare la distance entre les deux valeurs : Abs (e.i − ith) ≤ 0.001 ✓. Sans Abs, une différence très négative, comme −0.004, serait acceptée. Avec ≥, on compte les mauvaises mesures. Tester e.i seul ignore la théorie.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un expérimentateur mesure l'intensité i d'un courant à plusieurs instants t et range les mesures dans le fichier C:/F_intens.dat, de nom logique F. Chaque enregistrement a un champ t et un champ i.\nF est ouvert, non vide, et nb compte les mesures qui concordent avec la théorie. L'expérience est réussie si c'est le cas d'au moins 90 % des mesures. Quelles conditions conviennent ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "nb ≥ 90"
+        },
+        {
+          "id": "b",
+          "text": "nb ≥ 0.9 × Taille_fichier (F)"
+        },
+        {
+          "id": "c",
+          "text": "10 × nb ≥ 9 × Taille_fichier (F)"
+        },
+        {
+          "id": "d",
+          "text": "nb > 0.9 × Taille_fichier (F)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Il faut au moins 90 % du nombre de mesures, qui est Taille_fichier (F). Les deux écritures « nb ≥ 0.9 × Taille_fichier (F) » et « 10 × nb ≥ 9 × Taille_fichier (F) » le disent ✓. nb ≥ 90 suppose 100 mesures. Avec >, 18 réussites sur 20, soit exactement 90 %, sont refusées.",
+      "difficulty": 2
+    }
+  ]
+}

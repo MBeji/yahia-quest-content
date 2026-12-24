@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 1 ⭐⭐⭐ : corrélation, points moyens partiels, droite de régression et comparaison",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Le SMIG horaire brut en Tunisie, en dinars, régime de 40 heures, est relevé de 2011 à 2019 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Montants yᵢ : 1,421 ; 1,497 ; 1,497 ; 1,584 ; 1,671 ; 1,671 ; 1,763 ; 1,866 ; 1,984. Le coefficient de corrélation linéaire de cette série vaut environ 0,981, alors que le montant reste deux fois inchangé d'une année à la suivante. Un ajustement affine est-il justifié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, un palier montre que les points ne suivent aucune droite"
+        },
+        {
+          "id": "b",
+          "text": "Oui, r est proche de 1 et de petits paliers n'y changent rien"
+        },
+        {
+          "id": "c",
+          "text": "Non, r reste différent de 1 et les points ne sont pas alignés"
+        },
+        {
+          "id": "d",
+          "text": "Oui, mais seulement pour les années sans palier de la série"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "r ≈ 0,981 est très proche de 1 : l'ensemble du nuage reste voisin d'une droite montante, et un ajustement affine est justifié pour toute la série. Les paliers sont de petits écarts à cette droite, et r = 1 n'est exigé par aucun ajustement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le SMIG horaire brut en Tunisie, en dinars, régime de 40 heures, est relevé de 2011 à 2019 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Montants yᵢ : 1,421 ; 1,497 ; 1,497 ; 1,584 ; 1,671 ; 1,671 ; 1,763 ; 1,866 ; 1,984. G₁ est le point moyen des points de rangs 1 à 5 et G₂ celui des points de rangs 6 à 9. Quelles sont leurs coordonnées, au millième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G₁(3 ; 1,534) et G₂(6 ; 1,821)"
+        },
+        {
+          "id": "b",
+          "text": "G₁(3 ; 1,497) et G₂(6 ; 1,821)"
+        },
+        {
+          "id": "c",
+          "text": "G₁(3 ; 1,497) et G₂(7,5 ; 1,821)",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "G₁(3 ; 1,534) et G₂(7,5 ; 1,821)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour les cinq premiers points : abscisse 15/5 = 3 et ordonnée 7,67/5 = 1,534. Pour les quatre derniers : abscisse 30/4 = 7,5 et ordonnée 7,284/4 = 1,821. La valeur 1,497 est la médiane du premier groupe, et 6 divise la somme des rangs 6 à 9 par 5 alors que le groupe a quatre points.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le SMIG horaire brut en Tunisie, en dinars, régime de 40 heures, est relevé de 2011 à 2019 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Montants yᵢ : 1,421 ; 1,497 ; 1,497 ; 1,584 ; 1,671 ; 1,671 ; 1,763 ; 1,866 ; 1,984. On trace la droite de régression de y en x obtenue par les moindres carrés, coefficients au millième, b étant calculé avant tout arrondi de a. Par quels points passe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; 1,330) et (10 ; 1,990)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 1,596) et (10 ; 2,256)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; 1,342) et (10 ; 1,982)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 1,662) et (10 ; 2,322)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = cov(x, y)/V(x) ≈ 0,066 et b = ȳ − a x̄ ≈ 1,330 : la droite passe par (0 ; 1,330) et, au rang 10, par (10 ; 1,990). La droite passant par (0 ; 1,342) est celle de Mayer, pas celle des moindres carrés. Les deux autres couples viennent d'une ordonnée à l'origine mal calculée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le SMIG horaire brut en Tunisie, en dinars, régime de 40 heures, est relevé de 2011 à 2019 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Montants yᵢ : 1,421 ; 1,497 ; 1,497 ; 1,584 ; 1,671 ; 1,671 ; 1,763 ; 1,866 ; 1,984. La droite de Mayer est y = 0,064x + 1,342 ; les coefficients de la droite des moindres carrés de y en x sont arrondis au millième, b étant calculé avant tout arrondi de a. Pour une semaine de travail de 40 heures en 2021, quels montants les deux ajustements prévoient-ils, Mayer puis moindres carrés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "79,28 dinars et 79,60 dinars"
+        },
+        {
+          "id": "b",
+          "text": "81,84 dinars et 95,52 dinars"
+        },
+        {
+          "id": "c",
+          "text": "81,84 dinars et 82,24 dinars"
+        },
+        {
+          "id": "d",
+          "text": "2,046 dinars et 2,056 dinars"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'année 2011 a le rang 1, donc 2021 a le rang 11. À ce rang, Mayer donne environ 2,046 dinars de l'heure et les moindres carrés environ 2,056 ; pour 40 heures, cela fait 81,84 et 82,24 dinars. Le rang 10 est celui de 2020, les montants proches de 2 dinars sont horaires, et 95,52 vient d'une ordonnée à l'origine prise égale à ȳ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le SMIG horaire brut en Tunisie, en dinars, régime de 40 heures, est relevé de 2011 à 2019 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9. Montants yᵢ : 1,421 ; 1,497 ; 1,497 ; 1,584 ; 1,671 ; 1,671 ; 1,763 ; 1,866 ; 1,984. La droite de Mayer est y = 0,064x + 1,342 ; les coefficients de la droite des moindres carrés de y en x sont arrondis au millième, b étant calculé avant tout arrondi de a. Le SMIG hebdomadaire réel de 2021 a été de 83,12 dinars pour 40 heures. Quel ajustement est le plus approprié, et pour quelle raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mayer : ses deux groupes suivent mieux les dernières années"
+        },
+        {
+          "id": "b",
+          "text": "Les moindres carrés : leur écart au réel est le seul sous un dinar"
+        },
+        {
+          "id": "c",
+          "text": "Les moindres carrés : leur somme des carrés minimale suffit à le dire"
+        },
+        {
+          "id": "d",
+          "text": "Mayer : son écart au montant réel est le seul inférieur à un dinar"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare chaque prévision au montant réel : celle des moindres carrés s'en écarte de moins d'un dinar, celle de Mayer de plus d'un dinar. L'ajustement par les moindres carrés est donc le plus approprié pour 2021. La propriété de minimalité porte sur les données de 2011 à 2019 : elle ne garantit pas à elle seule la meilleure prévision d'une année extérieure.",
+      "difficulty": 3
+    }
+  ]
+}

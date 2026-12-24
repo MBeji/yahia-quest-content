@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 3 ⭐⭐⭐ : production encadrée et équation dans ℤ × ℤ",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Pour résoudre 4x + 7y = 400 dans ℤ × ℤ à partir de la solution (100 ; 0), on écrit :\n4(x − 100) = −7y\nQuel argument prouve que x − 100 est un multiple de 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 divise 7y et 4 est premier avec 7"
+        },
+        {
+          "id": "b",
+          "text": "7 divise 4(x − 100) et 7 est premier avec 4"
+        },
+        {
+          "id": "c",
+          "text": "7 divise 7y et 7 est un nombre premier avec 400"
+        },
+        {
+          "id": "d",
+          "text": "4 divise 400 et 4 est premier avec 7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le second membre −7y est multiple de 7, donc 7 divise le produit 4(x − 100). Comme 7 ∧ 4 = 1, le lemme de Gauss donne 7 | x − 100 ✓. Le fait que 4 divise 7y conduit, lui, à 4 | y : c'est l'autre inconnue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique chaque jour a ordinateurs à quatre ports USB et b ordinateurs à sept ports, avec 400 ports au total. Les couples d'entiers solutions sont (100 − 7k ; 4k).\nQuel est le nombre total d'ordinateurs fabriqués par jour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 + 11k"
+        },
+        {
+          "id": "b",
+          "text": "100 − 11k"
+        },
+        {
+          "id": "c",
+          "text": "100 − 3k"
+        },
+        {
+          "id": "d",
+          "text": "100 + 3k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le total est a + b = (100 − 7k) + 4k = 100 − 3k ✓. Chaque fois que k augmente de 1, on remplace 7 machines à quatre ports par 4 machines à sept ports : 28 ports de chaque côté, et 3 machines de moins.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique des ordinateurs à quatre ports USB et d'autres à sept ports, avec 400 ports au total par jour. Sa production totale est comprise entre 68 et 72 ordinateurs par jour.\nCombien en fabrique-t-elle de chaque type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23 à quatre ports et 44 à sept ports"
+        },
+        {
+          "id": "b",
+          "text": "37 à quatre ports et 36 à sept ports"
+        },
+        {
+          "id": "c",
+          "text": "30 à quatre ports et 40 à sept ports"
+        },
+        {
+          "id": "d",
+          "text": "40 à quatre ports et 30 à sept ports"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De 4a + 7b = 400 on tire a = 100 − 7k et b = 4k, donc a + b = 100 − 3k. La condition 68 ≤ 100 − 3k ≤ 72 donne 28 ≤ 3k ≤ 32, soit k = 10 : a = 30 et b = 40 ✓ (120 + 280 = 400). Les couples (23 ; 44) et (37 ; 36) utilisent bien 400 ports, mais leurs totaux, 67 et 73, sortent de l'encadrement.",
+      "difficulty": 3
+    }
+  ]
+}

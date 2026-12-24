@@ -1,0 +1,148 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 2 ⭐⭐⭐ : La procédure Inconnue",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nQuels sont les objets locaux à déclarer dans cette procédure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L, C et P, de type entier"
+        },
+        {
+          "id": "b",
+          "text": "L, C, P et N, de type entier"
+        },
+        {
+          "id": "c",
+          "text": "L et C de type entier, P de type Mat"
+        },
+        {
+          "id": "d",
+          "text": "M de type Mat et N de type entier"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les compteurs L, C et P ne servent qu'à la procédure : ce sont des entiers locaux ✓. N et M figurent dans l'en-tête : ce sont des paramètres, pas des objets locaux. P est un compteur, pas une matrice.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nPourquoi le paramètre M est-il précédé de Var ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que la procédure ne lit jamais les cases de la matrice M"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'une matrice est toujours un objet local"
+        },
+        {
+          "id": "c",
+          "text": "Parce que M rapporte le résultat au programme appelant"
+        },
+        {
+          "id": "d",
+          "text": "Parce que M sert de compteur dans les boucles"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La procédure remplit M, et le programme appelant doit retrouver ces valeurs : le passage est par variable ✓. Elle lit bien des cases de M. Une matrice reçue en paramètre n'est pas locale. Les compteurs sont L, C et P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nOn admet que M[L, 0] vaut 0.\nPour la ligne L = 4, que contiennent M[4, 1], M[4, 2], M[4, 3] à la fin de la passe C = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 1, 1"
+        },
+        {
+          "id": "b",
+          "text": "1, 2, 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 2, 1"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C = 1 donne 1. C = 2 ajoute un 1 en colonne 2 ; M[4, 1] reste 1 + 0. C = 3 pose M[4, 3] = 1, puis P = 2 donne M[4, 2] = 1 + 1 = 2, et P = 1 donne M[4, 1] = 1. On obtient 1, 2, 1 ✓. Oublier la boucle sur P laisse 1, 1, 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nOn admet que M[L, 0] vaut 0.\nOn exécute la procédure avec N = 4. Quelle est la somme de toutes les cases remplies (les cases M[L, C] avec C ≤ L) ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "La ligne L garde L valeurs. Leurs sommes valent 1, 2, 4 et 8 pour L = 1 à 4. Le total est 15 ✓. L'erreur typique est de croire que toutes les cases valent 1, ce qui donne 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nOn admet que M[L, 0] vaut 0.\nQuel est le rôle de cette procédure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mettre la valeur 1 dans toutes les cases de la moitié inférieure de M"
+        },
+        {
+          "id": "b",
+          "text": "Remplir les N premières lignes du triangle de Pascal dans M"
+        },
+        {
+          "id": "c",
+          "text": "Ranger dans chaque case M[L, C] la somme des entiers de 1 à C"
+        },
+        {
+          "id": "d",
+          "text": "Ranger dans chaque case M[L, C] le produit de L par C"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque ligne commence et finit par 1. À chaque passe sur C, chaque case intérieure reçoit la somme de deux valeurs voisines de la même ligne, telles qu'elles étaient avant la passe : on obtient les lignes du triangle de Pascal ✓. Les cases ne restent pas toutes à 1. La procédure ne calcule ni une somme d'entiers consécutifs ni un produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nOn admet que M[L, 0] vaut 0.\nUn élève fait varier P de 1 à C − 1 (pas +1) au lieu de C − 1 à 1. Que contient alors la ligne 4 à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 3, 3, 1"
+        },
+        {
+          "id": "b",
+          "text": "1, 3, 4, 1"
+        },
+        {
+          "id": "c",
+          "text": "1, 2, 3, 1"
+        },
+        {
+          "id": "d",
+          "text": "1, 4, 4, 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avant C = 4, la ligne vaut 1, 2, 1, et on pose M[4, 4] = 1. P = 1 laisse 1. P = 2 donne 2 + 1 = 3. P = 3 donne 1 + 3 = 4, car M[4, 2] vient d'être modifié. La ligne vaut 1, 3, 4, 1 ✓. Le pas −1 évite de réutiliser une valeur déjà mise à jour.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Def Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\nOn admet que M[L, 0] vaut 0.\nOn exécute la procédure avec N = 5. Combien de fois l'affectation M[L, P] ← M[L, P] + M[L, P − 1] est-elle exécutée ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "Pour un C donné, la boucle sur P fait C − 1 passes. La ligne L en fait 0 + 1 + … + (L − 1). Pour L = 1 à 5, on obtient 0, 1, 3, 6 et 10, soit 20 ✓. L'erreur typique est de compter C passes, ce qui donne 35.",
+      "difficulty": 3
+    }
+  ]
+}
