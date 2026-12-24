@@ -160,15 +160,15 @@
         },
         {
           "id": "b",
-          "text": "En a, l'allergène est trop gros pour être reconnu par la cellule"
+          "text": "En a, la cellule touchée garde ses granules pour le contact suivant"
         },
         {
           "id": "c",
-          "text": "En a, l'histamine est libérée, puis détruite aussitôt par la cellule"
+          "text": "En a, la cellule garde ses granules pleins, car un seul Y est occupé"
         },
         {
           "id": "d",
-          "text": "En a, la molécule en Y ne reconnaît pas du tout cet allergène"
+          "text": "En a, la cellule touchée ne libère que des IgE, jamais d'histamine"
         }
       ],
       "correctOption": "a",
@@ -176,27 +176,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une substance empêche les granules des mastocytes de se vider, sans agir sur les IgE (expérience d'illustration). Un sujet sensibilisé qui l'a reçue rencontre l'allergène. Qu'attendre ?",
+      "prompt": "Un sujet sensibilisé prend une substance qui empêche les granules de ses mastocytes de se vider : un contact avec l'allergène reste alors sans effet (expérience d'illustration). Quelques jours plus tard, la substance n'agit plus et il rencontre de nouveau l'allergène. Que prévoir ?",
       "options": [
         {
           "id": "a",
-          "text": "L'allergène ne peut plus se fixer sur les IgE, et l'histamine reste stockée"
+          "text": "Aucun trouble : la substance a effacé la sensibilisation du sujet"
         },
         {
           "id": "b",
-          "text": "L'allergène se fixe sur les IgE, mais l'histamine reste dans les granules"
+          "text": "Des troubles : ses mastocytes portent encore des IgE spécifiques"
         },
         {
           "id": "c",
-          "text": "L'allergène se fixe sur les IgE, et l'histamine est libérée comme d'habitude"
+          "text": "Aucun trouble : le contact resté sans effet l'a immunisé",
+          "misconceptionTag": "bio.allergie.prise-pour-protection"
         },
         {
           "id": "d",
-          "text": "La sensibilisation est effacée, car les IgE quittent les mastocytes"
+          "text": "Des troubles : ses mastocytes ont refabriqué eux-mêmes leurs IgE",
+          "misconceptionTag": "bio.allergie.ige-attribuees-au-mastocyte"
         }
       ],
       "correctOption": "b",
-      "explanation": "La substance bloque la dégranulation, qui suit la fixation de l'allergène. Les IgE restent en place et reconnaissent toujours l'allergène, mais l'histamine n'est pas libérée : les troubles liés à l'histamine sont évités.",
+      "explanation": "La substance bloquait seulement la sortie de l'histamine. Les IgE, fabriquées par les plasmocytes, sont restées fixées sur les mastocytes : le sujet est toujours sensibilisé, et l'allergène déclenche de nouveau la dégranulation.",
       "difficulty": 3
     }
   ]
