@@ -1,0 +1,159 @@
+{
+  "title": "⭐ Exercice : Les bases de la pression",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les temps de la mesure de la pression au brassard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bruit disparaît : on lit la pression minimale"
+        },
+        {
+          "id": "b",
+          "text": "Le brassard est gonflé au-dessus de la pression maximale : aucun bruit"
+        },
+        {
+          "id": "c",
+          "text": "En dégonflant, le premier bruit apparaît : on lit la pression maximale"
+        },
+        {
+          "id": "d",
+          "text": "Le brassard continue de se dégonfler : le bruit devient intense et vibrant"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "On part d'une artère écrasée (silence). Le premier bruit marque la pression maximale ; le bruit s'intensifie pendant le dégonflage ; sa disparition marque la pression minimale, car l'écoulement redevient silencieux.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un tensiomètre indique une pression maximale de 130 mm Hg. Quelle est cette valeur en cm Hg ?",
+      "answerKey": {
+        "value": 13,
+        "tolerance": 0.01,
+        "unit": "cm Hg"
+      },
+      "explanation": "1 cm Hg vaut 10 mm Hg : 130 mm Hg = 13 cm Hg, une valeur normale de pression maximale.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Où se trouvent les barorécepteurs qui détectent la pression artérielle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans le bulbe rachidien et dans la moelle épinière",
+          "misconceptionTag": "bio.pression.recepteur-centre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Dans le sinus carotidien et la crosse aortique"
+        },
+        {
+          "id": "c",
+          "text": "Dans les nerfs de Héring et les nerfs de Cyon",
+          "misconceptionTag": "bio.pression.recepteur-centre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Dans les parois des veines des membres inférieurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les barorécepteurs sont les récepteurs de la paroi du sinus carotidien et de la crosse aortique. Le bulbe et la moelle sont des centres, et les nerfs de Héring et de Cyon des voies qui conduisent leur message.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle hormone est libérée par la médullosurrénale lors d'un stress et accélère le cœur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aldostérone",
+          "misconceptionTag": "bio.pression.hormone-glande-confondue"
+        },
+        {
+          "id": "b",
+          "text": "L'ADH",
+          "misconceptionTag": "bio.pression.hormone-glande-confondue"
+        },
+        {
+          "id": "c",
+          "text": "L'angiotensine",
+          "misconceptionTag": "bio.pression.hormone-glande-confondue"
+        },
+        {
+          "id": "d",
+          "text": "L'adrénaline"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La médullosurrénale libère l'adrénaline, qui accélère le cœur et contracte généralement les artérioles. L'aldostérone vient de la corticosurrénale, l'ADH de la posthypophyse, et l'angiotensine se forme dans le sang grâce à la rénine du rein.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un nerf de Cyon sectionné, on stimule d'abord le bout périphérique, puis le bout central. Quels effets observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun effet, puis ralentissement du cœur et baisse de la pression"
+        },
+        {
+          "id": "b",
+          "text": "Ralentissement du cœur et baisse de la pression, puis aucun effet",
+          "misconceptionTag": "bio.pression.bouts-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Ralentissement du cœur et baisse de la pression dans les deux cas",
+          "misconceptionTag": "bio.pression.bouts-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Aucun effet dans les deux cas"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nerf de Cyon est sensitif : le bout périphérique ne mène à aucun organe, donc aucun effet. Le bout central envoie un message aux centres, qui ralentissent le cœur et dilatent les vaisseaux : la pression baisse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comparés à ceux d'un sujet à pression normale, comment sont les PA d'un nerf de Héring chez un sujet en hypertension ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus fréquents, d'amplitude plus grande",
+          "misconceptionTag": "bio.neurone.amplitude-pa-graduee"
+        },
+        {
+          "id": "b",
+          "text": "Moins fréquents, d'amplitude inchangée",
+          "misconceptionTag": "bio.pression.codage-frequence-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Plus fréquents, d'amplitude inchangée"
+        },
+        {
+          "id": "d",
+          "text": "Moins fréquents, d'amplitude réduite",
+          "misconceptionTag": "bio.pression.codage-frequence-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pression est codée en fréquence : plus elle est élevée, plus les PA sont fréquents. L'amplitude d'un PA, elle, reste constante (loi du tout ou rien).",
+      "difficulty": 2
+    }
+  ]
+}
