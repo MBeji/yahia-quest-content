@@ -144,23 +144,23 @@ Chaque testicule compte 200 à 300 lobules, contenant chacun 1 à 4 tubes sémin
 <circle cx="130.3" cy="135.9" r="5" fill="#ca8a04"/>
 <circle cx="153.7" cy="135.9" r="5" fill="#ca8a04"/>
 <circle cx="172.7" cy="149.7" r="5" fill="#ca8a04"/>
-<circle cx="142" cy="108" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="134" cy="117" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="151" cy="117" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<circle cx="142" cy="85" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<circle cx="142" cy="97" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<circle cx="142" cy="109" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
 <circle cx="78" cy="143" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="89" cy="151" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<circle cx="80" cy="155" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
 <circle cx="206" cy="143" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="196" cy="152" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
-<circle cx="142" cy="30" r="7" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
-<text x="300" y="30" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">capillaire sanguin</text>
-<line x1="296" y1="26" x2="149" y2="29" stroke="#0f172a" stroke-width="0.9"/>
-<circle cx="149" cy="29" r="2" fill="#0f172a"/>
+<circle cx="204" cy="155" r="5" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<circle cx="225" cy="160" r="7" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<text x="300" y="190" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">capillaire sanguin</text>
+<line x1="296" y1="186" x2="232" y2="163" stroke="#0f172a" stroke-width="0.9"/>
+<circle cx="232" cy="163" r="2" fill="#0f172a"/>
 <text x="300" y="58" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">tube séminifère</text>
 <line x1="296" y1="54" x2="246" y2="52" stroke="#0f172a" stroke-width="0.9"/>
 <circle cx="246" cy="52" r="2" fill="#0f172a"/>
 <text x="300" y="86" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">lumière</text>
-<line x1="296" y1="82" x2="212" y2="78" stroke="#0f172a" stroke-width="0.9"/>
-<circle cx="212" cy="78" r="2" fill="#0f172a"/>
+<line x1="296" y1="82" x2="214" y2="62" stroke="#0f172a" stroke-width="0.9"/>
+<circle cx="214" cy="62" r="2" fill="#0f172a"/>
 <text x="300" y="114" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">paroi</text>
 <line x1="296" y1="110" x2="240" y2="96" stroke="#0f172a" stroke-width="0.9"/>
 <circle cx="240" cy="96" r="2" fill="#0f172a"/>
@@ -209,7 +209,7 @@ Les tubes séminifères font les spermatozoïdes (exocrine) ; les cellules de Le
 
 ## 🚀 Le spermatozoïde : une cellule taillée pour sa mission
 
-Sur un frottis de testicule de souris, on voit au microscope de petites cellules qui se déplacent : les spermatozoïdes. Chacun doit parcourir les voies génitales de la femme pour rejoindre le gamète femelle.
+Sur un frottis d'appareil génital de souris mâle, on voit au microscope de petites cellules qui se déplacent : les spermatozoïdes. Chacun doit parcourir les voies génitales de la femme pour rejoindre le gamète femelle.
 Quelle structure permet de réussir ce voyage ?
 
 ::: definition
@@ -273,7 +273,7 @@ Des spermatozoïdes ont un flagelle normal mais pas de mitochondries fonctionnel
 
 ---
 
-Le flagelle manque d'énergie : les spermatozoïdes bougent mal et rejoignent difficilement le gamète femelle. La tête n'est pas en cause, mais l'acrosome ne sert à rien si la cellule n'arrive pas jusqu'à lui.
+Le flagelle manque d'énergie : les spermatozoïdes bougent mal et rejoignent difficilement le gamète femelle. La tête n'est pas en cause, mais l'acrosome ne sert à rien si la cellule n'atteint pas le gamète femelle.
 :::
 
 ::: retenir
@@ -394,18 +394,20 @@ Multiplication (mitose), accroissement, maturation (méiose), différenciation :
 
 ## ⚡ La testostérone : le messager mâle et ses cibles
 
-À la puberté, la verge et les glandes annexes se développent, la voix mue, la pilosité et les muscles se modifient. Après la castration d'un adulte, ces caractères régressent.
+À la puberté, la verge et les glandes annexes se développent, la voix mue, la pilosité et les muscles se modifient. Après la castration d'un adulte, la pilosité, les muscles et les glandes annexes régressent.
 Comment une seule substance agit-elle sur des organes aussi différents et éloignés ?
 
 ::: definition
 **Testostérone** — principale hormone sexuelle mâle (un **androgène**), sécrétée dans le sang par les cellules de Leydig. Ses **cellules cibles** portent des récepteurs spécifiques : le **complexe hormone-récepteur** agit sur l'ADN de la cellule et modifie son activité.
 :::
 
-| Effet de la testostérone                                    | Exemples                                            |
-| ----------------------------------------------------------- | --------------------------------------------------- |
-| développement des organes génitaux à la puberté             | verge, glandes annexes                              |
-| apparition puis maintien des caractères sexuels secondaires | pilosité, muscles, voix                             |
-| stimulation de la spermatogenèse                            | évolution des cellules germinales en spermatozoïdes |
+Le tableau relie chaque effet de l'hormone aux organes qui portent ses récepteurs.
+
+| Effet de la testostérone                                    | Exemples                                                         |
+| ----------------------------------------------------------- | ---------------------------------------------------------------- |
+| développement des organes génitaux à la puberté             | verge, glandes annexes                                           |
+| apparition puis maintien des caractères sexuels secondaires | pilosité, muscles, voix (la mue, une fois faite, est définitive) |
+| stimulation de la spermatogenèse                            | évolution des cellules germinales en spermatozoïdes              |
 
 Dans le tube séminifère, les cellules de Sertoli fabriquent l'**ABP** (protéine de liaison des androgènes). La testostérone s'y lie, se concentre dans la lumière et stimule la spermatogenèse.
 
@@ -419,7 +421,7 @@ Chez l'adulte, le taux plasmatique moyen de testostérone est de 700 ng pour 100
 :::
 
 ::: piege
-**Erreur : « la testostérone ne sert qu'aux caractères sexuels ».** Elle stimule aussi la spermatogenèse. Sans testostérone, les caractères secondaires régressent et la spermatogenèse diminue.
+**Erreur : « une fois les caractères installés, la testostérone ne sert plus ».** Après la castration d'un adulte, la musculature et la pilosité régressent : l'hormone installe ces caractères, puis les maintient. Seule la voix, déjà muée, reste grave.
 :::
 
 ::: propriete
@@ -431,7 +433,7 @@ Dans un tissu dont les cellules n'ont aucun récepteur à la testostérone, l'ho
 
 ---
 
-Rien ne change de leur fait : sans récepteur, pas de complexe hormone-récepteur, donc pas d'action sur l'ADN, même si l'hormone circule dans le sang.
+Rien ne change : sans récepteur, pas de complexe hormone-récepteur, donc pas d'action sur l'ADN, même si l'hormone circule dans le sang.
 :::
 
 ::: retenir
@@ -448,6 +450,8 @@ Quels messages l'hypophyse envoie-t-elle, et à quelles cellules ?
 :::
 
 La LH agit sur les cellules de Leydig et stimule la sécrétion de testostérone. La FSH se lie aux cellules de Sertoli, qui synthétisent l'ABP ; elle active ainsi la spermatogenèse **indirectement**.
+
+Deux lignes parallèles, donc : LH → Leydig → testostérone, et FSH → Sertoli → ABP.
 
 ::: exemple Exploiter des injections chez l'animal sans hypophyse
 
@@ -622,7 +626,7 @@ Le testicule renvoie-t-il donc un message vers le haut ?
 </svg>
 :::
 
-La figure lit une boucle : la commande descend, le frein remonte.
+La figure se lit comme une boucle : la commande descend, le frein remonte.
 
 | Variation                 | Effet sur la commande                         | Retour à la normale                        |
 | ------------------------- | --------------------------------------------- | ------------------------------------------ |

@@ -113,38 +113,38 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une spermatogonie engagée subit 3 mitoses successives, puis toutes les cellules obtenues achèvent la spermatogenèse (cas d'illustration). Combien de spermatozoïdes obtient-on ? Donne un nombre entier.",
+      "prompt": "Une spermatogonie engagée subit des mitoses successives, puis toutes les cellules obtenues achèvent la spermatogenèse. On obtient 64 spermatozoïdes (cas d'illustration). Combien de mitoses successives a-t-elle subies ? Donne un nombre entier.",
       "answerKey": {
-        "value": 32
+        "value": 4
       },
-      "explanation": "3 mitoses donnent 2 × 2 × 2 = 8 cellules, qui deviennent 8 spermatocytes I. Chacun donne 4 spermatozoïdes par méiose puis différenciation : 8 × 4 = 32 spermatozoïdes.",
+      "explanation": "Chaque spermatocyte I donne 4 spermatozoïdes : il y avait 64 ÷ 4 = 16 spermatocytes I. Or 2 × 2 × 2 × 2 = 16 : la spermatogonie a donc subi 4 mitoses successives.",
       "difficulty": 2
     },
     {
-      "prompt": "On neutralise la GnRH par un anticorps chez un mâle adulte normal (cas d'illustration). Que deviennent les pulses de LH et de testostérone ?",
+      "prompt": "On bloque les récepteurs à la LH des cellules de Leydig chez un mâle adulte normal (cas d'illustration). Que deviennent les pulses de LH et de testostérone ?",
       "options": [
         {
           "id": "a",
-          "text": "Ils disparaissent tous les deux"
+          "text": "Ils disparaissent tous les deux",
+          "misconceptionTag": "bio.spermato.chaine-commande-inversee"
         },
         {
           "id": "b",
-          "text": "La LH persiste, la testostérone disparaît",
-          "misconceptionTag": "bio.spermato.chaine-commande-inversee"
+          "text": "La LH persiste, la testostérone disparaît"
         },
         {
           "id": "c",
           "text": "La LH disparaît, la testostérone persiste",
-          "misconceptionTag": "bio.spermato.gnrh-agit-sur-testicule"
+          "misconceptionTag": "bio.spermato.chaine-commande-inversee"
         },
         {
           "id": "d",
-          "text": "Ils deviennent plus fréquents",
-          "misconceptionTag": "bio.spermato.retrocontrole-sens-inverse"
+          "text": "Ils persistent tous les deux",
+          "misconceptionTag": "bio.spermato.hormone-agit-sans-recepteur"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Les pulses de GnRH entraînent ceux de la LH, qui entraînent ceux de la testostérone. Sans GnRH active, l'antéhypophyse n'est plus stimulée en pulses, et le testicule non plus : les deux sécrétions pulsatiles disparaissent.",
+      "correctOption": "b",
+      "explanation": "L'hypothalamus et l'antéhypophyse ne sont pas touchés : la LH est toujours sécrétée en pulses. Mais les cellules de Leydig ne peuvent plus la fixer : elles ne sont plus stimulées et les pulses de testostérone disparaissent.",
       "difficulty": 2
     },
     {
@@ -170,7 +170,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Sans testostérone, les caractères secondaires n'apparaissent pas à la puberté ; chez l'adulte déjà formé, ils régressent. La testostérone les détermine puis les maintient : leur maintien exige donc encore le testicule.",
+      "explanation": "Sans testostérone, les caractères secondaires n'apparaissent pas à la puberté ; chez l'adulte déjà formé, ils régressent (seule la voix, déjà muée, reste grave). La testostérone les détermine puis les maintient : leur maintien exige donc encore le testicule.",
       "difficulty": 2
     }
   ]
