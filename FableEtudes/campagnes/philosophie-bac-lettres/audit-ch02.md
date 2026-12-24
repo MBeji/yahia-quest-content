@@ -615,3 +615,51 @@ d: أنّ التحرّر يبدأ حين نستغني عن الرموز كلّه
 ## 5. Gabarit
 
 « كتب / قال / يسأل تلميذ » revenait dans 7 missions sur 9 (05, 06, 07, 08, 09, 12, 13). Les remplacements de 06 Q7, 07 Q3, 08 Q3 et 13 Q5 le ramènent à 3 (05 Q4, 09 Q5, 12 Q7).
+
+## 6. Re-vérification (2026-12-24, après correction)
+
+Périmètre : les 30 questions modifiées entre `c468e4a0` et HEAD. Options relues et résolues sans la clé, puis comparées ; je connaissais toutefois les clés
+des textes que j'avais proposés, donc la lecture à l'aveugle n'est réelle que pour les adaptations de l'auteur.
+**Bilan : 30/30 concordantes · 0 BLOCKER · 0 MAJOR · 1 MINOR.** Difficultés non décroissantes dans les 9 fichiers.
+
+| Question | Verdict | Remarque |
+| --- | --- | --- |
+| 05 Q4 | OK | — |
+| 05 Q5 | OK | B1 levé : l'option c ne limite plus rien, une seule réponse tient. |
+| 06 Q1 (ancienne Q2) | OK | d1 honnête, en tête ; glose « يكتبه الدرس: آلياد » correcte (m1, m7). |
+| 06 Q2 (ancienne Q1) | OK | — |
+| 06 Q3 | OK | B2 levé : ordre b-d-a-c unique, chaque maillon renvoie au précédent. |
+| 06 Q4 | OK | d reste un vrai distracteur : voir ci-dessous. |
+| 06 Q5 | OK | B3 levé. Option e réécrite par l'auteur : soutenue par « تهمّ وُجوده الخاص », et plus sûre que ma version (« وحده » n'était pas dans le texte). |
+| 06 Q6 | OK | Contresens corrigé. |
+| 06 Q7 | OK | L'extrait affiché suffit. |
+| 07 Q2 | OK | — |
+| 07 Q3 | OK | — |
+| 08 Q1 | OK | Explication coupée (m3) : juste, plus de fuite vers Q2 et Q3. |
+| 08 Q2 | OK | — |
+| 08 Q3 | OK | Voir ci-dessous. |
+| 08 Q5 | OK | — |
+| 09 Q1 | OK | Explication seule modifiée (m7), juste. |
+| 09 Q2 | OK | B4 levé : appariement univoque ; colonne r mélangée (r3, r1, r4, r2), clé toujours exacte. |
+| 09 Q3 | OK | — |
+| 09 Q6 | OK | — |
+| 09 Q7 | OK | — |
+| 10 Q1 | OK | — |
+| 10 Q3 | OK | Accord corrigé (m4). |
+| 10 Q4 (ancienne Q5) | OK | d2, ordre b-d-a-c unique. |
+| 10 Q5 (ancienne Q4) | OK | — |
+| 11 Q3 | OK | — |
+| 11 Q5 | OK | B5 levé : d ne conteste plus que « في آن واحد ». |
+| 12 Q1 | OK | Explication seule modifiée (m7), juste. |
+| 12 Q3 | OK, MINOR r1 | MINOR r1 : la clé est devenue la plus longue. |
+| 12 Q4 | OK | Colonne r mélangée (r3, r1, r4, r2), clé exacte ; ne livre plus Q3 ni Q5. |
+| 13 Q5 | OK | — |
+
+**06 Q4 et l'extrait de Q5.** L'extrait de Q5 (« ما تزال جدّ مألوفة ») contredit bien le distracteur d de Q4, mais Q5 vient après Q4 et n'en donne pas la clé :
+il reste à départager a, b et c. Lu seul, l'extrait de Q4 (« المجتمعات ما قبل الحديثة ») rend d tentant. À garder.
+
+**08 Q2 et l'énoncé de Q3.** Nommer بارط et بورديو comme opposants à la thèse des « symboles innocents » les range du côté de la domination, mais les options b et d
+de Q2 le disent déjà (« اعتباط »، « يُجبر »), et Q3 vient après Q2. Rien n'y désigne les trois bonnes réponses. À garder : ces deux noms rendent la clé de Q3 univoque.
+
+**MINOR r1 — 12 Q3.** Mon remplacement m6 était défectueux : la clé fait 69 caractères contre 64, 68 et 67, donc elle est la plus longue, d'un caractère.
+Texte (67 caractères) : « تقدّم شواهد على خصائص منتشرة يجوز أن تُقرأ كلّها أثرا ممكنا للبصريّ ».

@@ -225,3 +225,39 @@ Explication :
 - **m2 — 07 Q4 et 11 Q4** : ordres uniques, mais les deux bouts se trouvent aux seuls marqueurs (« أوّلا », « فنخلص », « ونختم »). Dans 11 Q4 : c) « نحدّد معنى العولمة ومعنى الكونيّ ونفصل بين الدلالتين » ; d) « على أنّ هذا المبدأ لا يبلغ كونيّته إلاّ إذا حفظ حقّ الاختلاف ». L'ordre reste unique grâce à « إذن », « فإن كان » et « هذا المبدأ ».
 - **m3 — 10 Q1, explication** : « وإن صلح اعتراضا عليه » oriente vers la clé de 10 Q4. Supprimer ces mots.
 - **m4 — gabarit** : la copie d'élève fautive ferme 05 (Q4), 06, 07, 10 et 13. M1 et M11 en changent déjà deux ; rien d'autre à faire.
+
+## Re-vérification (2026-12-24, HEAD 37f83191)
+
+Portée : les 18 questions modifiées depuis `e4f5c4c7`, plus 10 Q4 et 13 Q4 relues pour les fuites. Aucun fichier du corpus modifié.
+Limite : plusieurs textes viennent de ce rapport, leur clé m'était donc connue ; pour eux, la relecture a consisté à attaquer chaque distracteur, pas à résoudre à l'aveugle. Seuls les textes adaptés par l'auteur (07 Q4, 07 Q5, 10 Q1, 11 Q4 d) étaient neufs.
+
+**Résultat : 0 clé fausse, 0 BLOCKER, 0 MAJOR, 1 MINOR facultatif (10 Q4).**
+
+| Question | Ma réponse = clé | Verdict |
+| --- | --- | --- |
+| 05 Q4 | b | OK : énoncé conditionnel, seule option qui le garde conditionnel ; conforme au cours l. 184 |
+| 05 Q5 | c | OK : les quatre options parlent d'identité, plus de repérage |
+| 06 Q5 | l1-r2, l2-r4, l3-r3, l4-r1 | OK : appariement unique, sans copie de l'extrait |
+| 06 Q7 | d | OK |
+| 07 Q4 | b-a-d-c | OK : ordre unique ; « بذلك » et « دون استعلاء » supposent d |
+| 07 Q5 | b | OK : l'option a contredit le cours l. 102-106 (deux sociétés de même souche peuvent autant différer) ; explication juste |
+| 08 Q1 | d | OK |
+| 08 Q6 | l1-r3, l2-r2, l3-r4, l4-r1 | OK : autonome |
+| 08 Q7 | d | OK : autonome, question attribuée à l'examen |
+| 09 Q4 | b | OK : cours l. 69 (Spengler ne voit pas d'unité de l'humanité) |
+| 09 Q5 | a | OK |
+| 10 Q1 | d | OK : l'explication n'oriente plus vers Q4 |
+| 10 Q5 | c | OK : plus d'indice de forme |
+| 11 Q3 | a, d, e | OK : B1 levé |
+| 11 Q4 | c-a-b-d | OK : ordre unique ; « هذا المبدأ الذي سلم من اليأس » suppose b |
+| 12 Q4 | b, d, e | OK : B2 levé |
+| 12 Q5 | d | OK |
+| 13 Q5 | a | OK : seule prémisse qui mène de « مختلفون » à « لا شيء مشترك » |
+
+**13 Q4 → Q5** : aide réelle mais acceptable. Q4 fait rejeter l'équivalence commun = similitude ; Q5 demande de la reconnaître comme prémisse cachée d'un raisonnement. La clé n'est plus donnée mot pour mot.
+
+**10 Q4 / Q5** : même idée de fond (l'uniformité des moyens n'efface pas l'autre), tâches différentes (choisir une objection, diagnostiquer une inférence). Q4 aide Q5 sans en donner la clé : MINOR, livrable en l'état. Si l'on veut les séparer, clé b de 10 Q4 :
+> أنّ من تعمّهم العولمة قد يتمسّكون بخصوصيّتهم، فلا يلزم زوال الآخر
+
+et première phrase de son explication :
+> هذا الاعتراض يقرّ بأثر العولمة ثمّ يبيّن أنّ من يشملهم قد يطالبون بحقّهم في الاختلاف، فيحدّ الإقرار دون إنكار الواقع.
