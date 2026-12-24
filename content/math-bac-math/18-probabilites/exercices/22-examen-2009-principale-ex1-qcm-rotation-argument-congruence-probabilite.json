@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 1 ⭐⭐ : rotation, argument, congruence modulo 5 et probabilité au hasard",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe 1 + i√3. Quelle est l'affixe de l'image de A par la rotation de centre O et d'angle −π/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−√3 + i"
+        },
+        {
+          "id": "b",
+          "text": "−√3 − i"
+        },
+        {
+          "id": "c",
+          "text": "√3 − i"
+        },
+        {
+          "id": "d",
+          "text": "1 − i√3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La rotation de centre O et d'angle −π/2 a pour écriture z′ = e^(−iπ/2) z = −iz. Donc z′ = −i(1 + i√3) = √3 − i ✓. Piège classique : tourner de +π/2 (on trouve −√3 + i), oublier que i² = −1 en calculant −i × i√3 (on trouve −√3 − i), ou prendre le conjugué, qui est la symétrie d'axe (O, u⃗).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "z est un nombre complexe non nul d'argument π/6. Quel est un argument de i z̄ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/3"
+        },
+        {
+          "id": "b",
+          "text": "π/3"
+        },
+        {
+          "id": "c",
+          "text": "−π/6"
+        },
+        {
+          "id": "d",
+          "text": "π/6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "arg(i z̄) ≡ arg(i) + arg(z̄) ≡ π/2 − π/6 = π/3 [2π] ✓. Piège classique : oublier le conjugué (π/2 + π/6 = 2π/3), oublier le facteur i (on obtient −π/6), ou garder l'argument de z.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose aₙ = 2ⁿ + 3ⁿ. Comme 3 ≡ −2 (mod 5), à quoi aₙ est-il congru modulo 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ⁿ × (1 + (−1)ⁿ)"
+        },
+        {
+          "id": "b",
+          "text": "2ⁿ × (1 − (−1)ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "2ⁿ × (−1)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "2ⁿ⁺¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "3ⁿ ≡ (−2)ⁿ = (−1)ⁿ × 2ⁿ (mod 5), donc aₙ ≡ 2ⁿ + (−1)ⁿ × 2ⁿ = 2ⁿ(1 + (−1)ⁿ) (mod 5) ✓. Piège classique : écrire une différence, ne garder que le terme en 3ⁿ, ou remplacer 3 par 2 sans le signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose aₙ = 2ⁿ + 3ⁿ. Pour quels entiers naturels n a-t-on aₙ ≡ 0 (mod 5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout entier n pair"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout entier naturel n"
+        },
+        {
+          "id": "c",
+          "text": "Pour aucun entier n"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout entier n impair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "aₙ ≡ 2ⁿ(1 + (−1)ⁿ) (mod 5). Si n est impair, 1 + (−1)ⁿ = 0 : aₙ ≡ 0. Si n est pair, aₙ ≡ 2ⁿ⁺¹, qui n'est pas divisible par 5 ✓. Contrôle : a₁ = 5 et a₂ = 13. Piège classique : inverser la parité ou généraliser à partir d'une seule valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un QCM propose trois réponses par question, dont une seule exacte. Un candidat répond au hasard à une question. Quelle est la probabilité que sa réponse soit fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les trois réponses sont équiprobables et deux sont fausses : la probabilité vaut 2/3 ✓. Piège classique : donner la probabilité de la réponse exacte (1/3), supposer deux issues équiprobables « juste ou faux » (1/2), ou compter quatre réponses par question au lieu de trois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un QCM comporte quatre questions, chacune avec trois réponses dont une seule exacte. Un candidat répond au hasard à chacune, indépendamment. Quelle est la probabilité que ses quatre réponses soient toutes exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3"
+        },
+        {
+          "id": "b",
+          "text": "1 − (2/3)⁴"
+        },
+        {
+          "id": "c",
+          "text": "1/3⁴"
+        },
+        {
+          "id": "d",
+          "text": "1/4³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque question est réussie avec la probabilité 1/3 et les réponses sont indépendantes : on multiplie, (1/3)⁴ = 1/81 ✓. Piège classique : ne compter qu'une seule question (1/3), calculer la probabilité d'au moins une réponse exacte (1 − (2/3)⁴), ou échanger les rôles de 3 et 4.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · débitage de ceintures ⭐⭐⭐ : constante, couple et point de fonctionnement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "manuel": {
+    "pages": "211-221, 234-235",
+    "items": [
+      "Couple électromagnétique",
+      "Point de fonctionnement"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Machine de débitage de ceintures : le moteur de déroulement du ruban est à courant continu, à excitation indépendante, flux constant, pertes constantes négligées. À 900 tr/min, sa f.c.é.m vaut E' = 180 V, et E' = K × n avec n en tr/s. Que vaut K, en V par tr/s ?",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.05,
+        "unit": "V/(tr/s)"
+      },
+      "explanation": "n = 900 / 60 = 15 tr/s, donc K = E' / n = 180 / 15 = 12 V/(tr/s).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine de débitage de ceintures : le moteur de déroulement du ruban est à courant continu, à excitation indépendante, flux constant, pertes constantes négligées. Sa f.c.é.m vaut E' = K × n (n en tr/s). Le couple électromagnétique (noté Cem) s'écrit Cem = K1 × I, où I est le courant d'induit. Que vaut K1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K / (2π)"
+        },
+        {
+          "id": "b",
+          "text": "2π × K / 60"
+        },
+        {
+          "id": "c",
+          "text": "K / 2"
+        },
+        {
+          "id": "d",
+          "text": "K × π"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cem = E' × I / Ω = K × n × I / (2π × n). La vitesse se simplifie : Cem = K × I / (2π), donc K1 = K / (2π).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine de débitage de ceintures : le moteur de déroulement du ruban est à courant continu, à excitation indépendante, flux constant, pertes constantes négligées. On a E' = K × n (n en tr/s), une résistance d'induit R et une tension U. Le couple électromagnétique prend la forme Cem = a × U − b × n. Quelles sont les bonnes constantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = K / R et b = K² / R"
+        },
+        {
+          "id": "b",
+          "text": "a = K / (2 × π) et b = K² / (2 × π)"
+        },
+        {
+          "id": "c",
+          "text": "a = K et b = K²"
+        },
+        {
+          "id": "d",
+          "text": "a = K / (2πR) et b = K² / (2πR)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I = (U − K × n) / R et Cem = K × I / (2π). On développe : Cem = [K / (2πR)] × U − [K² / (2πR)] × n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Machine de débitage de ceintures : le moteur de déroulement du ruban est à courant continu, à excitation indépendante, flux constant, pertes constantes négligées. Sous U = 200 V, le sujet conduit à un couple électromagnétique Cem = 200 − 0,2 × n (Cem en N·m, n en tr/min). Sur la courbe du couple résistant Cr, on lit environ 1,4 N·m à 950 tr/min, 3 N·m à 970, 6 N·m à 990 et 8,5 N·m à 1000. Où se situe le point de fonctionnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre 950 et 970 tr/min"
+        },
+        {
+          "id": "b",
+          "text": "Entre 970 et 990 tr/min"
+        },
+        {
+          "id": "c",
+          "text": "Entre 990 et 1000 tr/min"
+        },
+        {
+          "id": "d",
+          "text": "Au-delà de 1000 tr/min"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut Cem = Cr. À 970, Cem = 6 N·m dépasse Cr ≈ 3 N·m : le moteur accélère encore. À 990, Cem = 2 N·m est inférieur à Cr ≈ 6 N·m. L'égalité se produit donc entre ces deux vitesses.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine de débitage de ceintures : le moteur de déroulement du ruban est à courant continu, à excitation indépendante, flux constant, pertes constantes négligées. Sous U = 200 V, le sujet conduit à un couple électromagnétique Cem = 200 − 0,2 × n (Cem en N·m, n en tr/min). À 960 tr/min, vitesse choisie par le sujet, quelle puissance électromagnétique développe-t-il, en watts, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 804,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "Cem = 200 − 0,2 × 960 = 8 N·m et Ω = 2π × 960 / 60 ≈ 100,53 rad/s, donc Pem = 8 × 100,53 ≈ 804 W.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -17,7 +17,7 @@ Ministère. Ceux de 2009 et 2010 sont communs aux sections mathématiques, scien
 sciences techniques (même fichier, même transcription) ; ceux de 2011 à 2019 sont propres à la
 section. Chaque sujet compte trois exercices de physique (13 points), soit **66 exercices** et 66
 missions, chacune au chapitre le plus avancé qu'elle mobilise. La chimie (7 points) est transcrite
-en entier ; elle n'a pas de mission, le sujet de chimie de la section n'existant pas.
+en entier ; ses missions vivent dans `web-bac-math-chimie` (sujet `chimie-bac-math`).
 
 Le fichier « contrôle 2009 » rangé pour la section est tronqué : la lecture s'est faite sur la copie
 intégrale de la section sciences expérimentales, dont l'en-tête nomme la section mathématiques.

@@ -2558,6 +2558,8 @@ au dégagement brusque du gaz carbonique. » (Pas de réponse imprimée.)
     K = 2.10⁻¹⁵ ; Π = [CH₃NH₂][HCl]/([CH₃NH₃⁺][Cl⁻]) = K = 2.10⁻¹⁵. Quantités égales de CH₃NH₃⁺ et Cl⁻ ⇒
     CH₃NH₂ et HCl formés extrêmement faibles ; quantités égales de CH₃NH₂ et HCl ⇒ réactifs restants
     extrêmement faibles. (Encadré « K extrêmement faible ».)
+    [Écart de source : avec pKₐ(HCl) = −7 et pKₐ(CH₃NH₃⁺) ≈ 10,7, K = 10⁻¹⁷·⁷ ≈ 2·10⁻¹⁸ ; le cours retient
+    cette valeur et non le 2.10⁻¹⁵ imprimé.]
   - **c-Troisième cas** (p.158–159) : K moyenne ⇒ réaction moyennement limitée (« l'avancement final x_f de
     la réaction est moyen si on part de quantités équimolaires de réactifs ») ; exemple
     **NH₄⁺ + CH₃CO₂⁻ ⇄ NH₃ + CH₃CO₂H (2)** (Acide₁, Base₂, Base₁, Acide₂), K proche de 3.10⁻⁵ ;
@@ -5175,6 +5177,8 @@ de (P_b), lire les nouvelles f.é.m. ; 3. vérifier l'accord avec l'expression e
 **I-3-b Interprétation (p.328–329)** — photos (voltmètre numérique, deux béchers, pont salin en U) :
 - (Pₐ) : Zn + Pb²⁺ ⇄ Zn²⁺ + Pb ; avant dilution V_Pb − V_Zn = 0,64 V (Π = 1 ⇒ E°ₐ) ; après dilution
   0,70 V ; « Eₐ = E°ₐ - 0,03 log [Zn²⁺]/[Pb²⁺] = 0,64 - 0,03 log 10⁻²/1 = 0,70 V. »
+  [Erreur de source : l'activité dilue le compartiment de droite (Pb²⁺), donc Eₐ = 0,64 − 0,06 = 0,58 V ; le calcul
+  imprimé (0,70 V) est celui d'une dilution à gauche (Zn²⁺).]
   [Le texte dit « lire » sur l'écran 0,70 ; la photo b) affiche « 0.70 » à peine lisible.]
 - (P_b) : Cu + Pb²⁺ ⇄ Cu²⁺ + Pb ; avant dilution V_Pb − V_Cu = − 0,47 V (Π = 0,1/0,1 = 1 ⇒ E°_b) ;
   après dilution − 0,41 V ; « E_b = - 0,47 - 0,03 log [Cu²⁺]/[Pb²⁺] = - 0,47 - 0,03 log 10⁻²/1 = - 0,41 V. »

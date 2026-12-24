@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2014 principale · Exercice 1 ⭐⭐⭐ : un classement, puis la pile cobalt-nickel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Classement par pouvoir oxydant décroissant des formes oxydées : Cu²⁺/Cu, Ni²⁺/Ni, Co²⁺/Co, Fe²⁺/Fe. Les potentiels standards de ces quatre couples sont, dans le désordre : −0,28 ; 0,34 ; −0,44 et −0,26 V. Quelle attribution est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ni : −0,28 V et Co : −0,26 V"
+        },
+        {
+          "id": "b",
+          "text": "Ni : −0,26 V et Co : −0,28 V"
+        },
+        {
+          "id": "c",
+          "text": "Ni : −0,44 V et Co : −0,28 V"
+        },
+        {
+          "id": "d",
+          "text": "Ni : −0,26 V et Co : −0,44 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Plus l'oxydant est fort, plus E° est élevé : dans l'ordre du classement, Cu 0,34 V, Ni −0,26 V, Co −0,28 V, Fe −0,44 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La pile (A) associe l'électrode normale à hydrogène, à gauche, à la demi-pile standard Fe²⁺/Fe, à droite ; on mesure E = −0,44 V. On relie ses bornes à un résistor. Quelle description est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le courant va du fer vers l'électrode à hydrogène",
+          "misconceptionTag": "phys.pile.borne-plus-supposee-a-droite"
+        },
+        {
+          "id": "b",
+          "text": "Le courant traverse le pont salin sous forme d'électrons"
+        },
+        {
+          "id": "c",
+          "text": "Aucun courant ne circule, car E est négative"
+        },
+        {
+          "id": "d",
+          "text": "Le courant va de l'électrode à hydrogène vers le fer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = V_D − V_G < 0 : la borne + est à gauche, sur l'électrode à hydrogène. Dans le résistor, le courant va de la borne + à la borne −, donc vers le fer. Dans le pont salin, ce sont les ions qui circulent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. On donne E°(Ni²⁺/Ni) = −0,26 V et E°(Co²⁺/Co) = −0,28 V. Calculer la f.é.m. standard de (B), en volts, au centième.",
+      "answerKey": {
+        "value": 0.02,
+        "tolerance": 0.002,
+        "unit": "V"
+      },
+      "explanation": "E° = E°_D − E°_G = −0,26 − (−0,28) = +0,02 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Quelle est l'expression de sa f.é.m. en fonction de C₁ (en mol·L⁻¹) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = −0,01 − 0,03 log C₁"
+        },
+        {
+          "id": "b",
+          "text": "E = +0,05 − 0,03 log C₁"
+        },
+        {
+          "id": "c",
+          "text": "E = −0,01 + 0,03 log C₁"
+        },
+        {
+          "id": "d",
+          "text": "E = +0,02 − 0,03 log C₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = C₁/0,1, donc E = 0,02 − 0,03 log(C₁/0,1) = 0,02 − 0,03 (log C₁ + 1) = −0,01 − 0,03 log C₁.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. On règle C₁ pour que la f.é.m. soit nulle. Calculer C₁, en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 0.46,
+        "tolerance": 0.006,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "0 = −0,01 − 0,03 log C₁ donne log C₁ = −1/3, soit C₁ ≈ 0,46 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Pour quelle valeur de C₁ (en mol·L⁻¹) retrouve-t-on E = E° = 0,02 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = 1"
+        },
+        {
+          "id": "b",
+          "text": "C₁ = 0,46"
+        },
+        {
+          "id": "c",
+          "text": "C₁ = 0,1"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = 0,01"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = E° quand Π = C₁/0,1 = 1, soit C₁ = 0,1 mol·L⁻¹. Avec C₁ = 1, Π vaut 10 ; avec 0,46, Π vaut 4,6 ; avec 0,01, Π vaut 0,1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Dans (B₁), C₁ = 0,1 ; dans (B₃), C₁ = 1 mol·L⁻¹. Quelles réactions spontanées s'y produisent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La même réaction, car E° est la même dans les deux",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "b",
+          "text": "La même réaction, car les lames sont les mêmes"
+        },
+        {
+          "id": "c",
+          "text": "Des réactions de sens opposés, car E change de signe"
+        },
+        {
+          "id": "d",
+          "text": "Des réactions de sens opposés, car E° change de signe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans (B₁), E = +0,02 V : Co + Ni²⁺ → Co²⁺ + Ni. Dans (B₃), E = −0,01 V : Ni + Co²⁺ → Ni²⁺ + Co. C'est le signe de E qui change, E° restant égale à 0,02 V.",
+      "difficulty": 3
+    }
+  ]
+}

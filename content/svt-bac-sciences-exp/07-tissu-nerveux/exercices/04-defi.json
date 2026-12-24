@@ -1,0 +1,162 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquêteur des fibres",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On coupe la racine antérieure d'un nerf rachidien d'animal. Des semaines plus tard, dans le nerf, 480 fibres sur 1200 ont dégénéré (données d'illustration ; on suppose ce nerf fait uniquement de fibres sensitives et motrices). Quel pourcentage des fibres de ce nerf est sensitif (nombre entier) ?",
+      "answerKey": {
+        "value": 60,
+        "unit": "%"
+      },
+      "explanation": "La racine antérieure porte les fibres motrices, dont les corps cellulaires sont dans la moelle : la section les prive de ce lien, donc les 480 fibres dégénérées sont motrices. Les sensitives sont 1200 − 480 = 720, soit 720 / 1200 = 60 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Ce schéma représente un neurone moteur. Associe chaque repère au milieu où se trouve la partie désignée.<svg viewBox=\"0 0 360 162\"><title>Neurone moteur avec trois repères A, B et C, et la limite de sortie de la moelle</title><path d=\"M 62 75 L 40 52 L 20 48 M 40 52 L 38 30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><path d=\"M 56 96 L 30 104 L 14 96 M 30 104 L 22 122\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><path d=\"M 74 66 L 72 40 L 86 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><path d=\"M 66 116 L 52 140 L 30 148\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"76\" cy=\"92\" r=\"27\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"72\" cy=\"92\" r=\"10\" fill=\"#c4b5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"103\" y1=\"92\" x2=\"322\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"4\"/><rect x=\"130\" y=\"82\" width=\"46\" height=\"20\" rx=\"9\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"184\" y=\"82\" width=\"46\" height=\"20\" rx=\"9\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"238\" y=\"82\" width=\"46\" height=\"20\" rx=\"9\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 322 92 L 342 62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"345\" cy=\"62\" r=\"5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 322 92 L 342 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"345\" cy=\"92\" r=\"5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 322 92 L 342 122\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><circle cx=\"345\" cy=\"122\" r=\"5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"92\" x2=\"76\" y2=\"142\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"76\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\" font-weight=\"700\">A</text><line x1=\"153\" y1=\"92\" x2=\"153\" y2=\"142\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"153\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\" font-weight=\"700\">B</text><line x1=\"261\" y1=\"92\" x2=\"261\" y2=\"142\" stroke=\"#475569\" stroke-width=\"1\"/><text x=\"261\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\" font-weight=\"700\">C</text><line x1=\"234\" y1=\"26\" x2=\"234\" y2=\"78\" stroke=\"#b91c1c\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"234\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b91c1c\">sortie de la moelle</text><ellipse cx=\"261\" cy=\"82\" rx=\"11\" ry=\"4\" fill=\"#475569\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Repère A"
+        },
+        {
+          "id": "l2",
+          "text": "Repère B"
+        },
+        {
+          "id": "l3",
+          "text": "Repère C"
+        },
+        {
+          "id": "r1",
+          "text": "Nerf rachidien ou sa racine"
+        },
+        {
+          "id": "r2",
+          "text": "Substance grise de la moelle"
+        },
+        {
+          "id": "r3",
+          "text": "Substance blanche de la moelle"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r1"]
+        ]
+      },
+      "explanation": "Le corps cellulaire (A) est dans la substance grise. L'axone myélinisé, sans gaine de Schwann avant la sortie (B), traverse la substance blanche. Après la sortie, un noyau de cellule de Schwann (C) indique la racine puis le nerf.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un virus détruit les corps cellulaires d'un seul ganglion spinal. Quelles fibres dégénèrent, et où, en dehors de la moelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les fibres motrices, dans la racine antérieure et dans le nerf",
+          "misconceptionTag": "bio.neurone.racines-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Les fibres sensitives, dans le nerf seulement"
+        },
+        {
+          "id": "c",
+          "text": "Les fibres sensitives, dans la racine postérieure et le nerf"
+        },
+        {
+          "id": "d",
+          "text": "Aucune, car ces fibres survivent hors de leur corps",
+          "misconceptionTag": "bio.neurone.fibre-independante-du-corps"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le ganglion contient les corps cellulaires sensitifs, dont les deux branches partent : la courte vers la moelle par la racine postérieure, la longue vers le récepteur dans le nerf. Les deux dégénèrent ; les fibres motrices, issues de la moelle, persistent.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Chez un malade, la corne antérieure de la moelle ne garde que 40 % de ses neurones. La racine antérieure du nerf correspondant n'a plus que 40 % de ses fibres, la racine postérieure les a toutes (données d'illustration). Quelles conclusions sont justifiées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les fibres motrices disparues provenaient des neurones détruits"
+        },
+        {
+          "id": "b",
+          "text": "Les neurones sensitifs de ce nerf ont leur corps hors de la corne antérieure"
+        },
+        {
+          "id": "c",
+          "text": "La lésion a débuté dans le muscle et remonte vers la moelle"
+        },
+        {
+          "id": "d",
+          "text": "Les fibres de la racine postérieure naissent dans la corne antérieure"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Les fibres de la racine antérieure baissent dans la même proportion que les neurones de la corne antérieure : ces fibres en sont les axones. La racine postérieure intacte montre que les corps cellulaires sensitifs sont ailleurs, dans le ganglion spinal. Rien ne montre une origine musculaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On détruit le corps cellulaire d'un neurone M dont les terminaisons touchent un neurone N. Ces terminaisons dégénèrent, mais N reste intact. Que montre ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N est un prolongement de M, protégé par ses propres gaines",
+          "misconceptionTag": "bio.neurone.synapse-continuite"
+        },
+        {
+          "id": "b",
+          "text": "M et N sont deux cellules sans continuité cytoplasmique"
+        },
+        {
+          "id": "c",
+          "text": "N et M partagent un seul cytoplasme à travers la fente",
+          "misconceptionTag": "bio.neurone.synapse-continuite"
+        },
+        {
+          "id": "d",
+          "text": "Les dégénérescences s'arrêtent aux étranglements de Ranvier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les terminaisons de M meurent avec leur corps cellulaire, tandis que N, qui a son propre noyau, survit : les deux neurones sont des cellules distinctes, séparées par la fente synaptique. Un étranglement de Ranvier n'interrompt pas le cytoplasme d'un axone.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La terminaison d'un neurone A touche le bouton terminal d'un neurone B, lui-même appliqué sur le corps cellulaire d'un neurone C. Quel rôle joue B dans ces deux synapses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Postsynaptique face à A, présynaptique face à C"
+        },
+        {
+          "id": "b",
+          "text": "Présynaptique face à A comme face à C"
+        },
+        {
+          "id": "c",
+          "text": "Postsynaptique face à A comme face à C"
+        },
+        {
+          "id": "d",
+          "text": "Présynaptique face à A, postsynaptique face à C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans une synapse, l'élément présynaptique est la terminaison d'axone qui s'applique sur l'autre cellule. A se pose sur B : B est postsynaptique, et la synapse est axo-axonique. B se pose sur C : B est présynaptique, et la synapse est axo-somatique.",
+      "difficulty": 3
+    }
+  ]
+}

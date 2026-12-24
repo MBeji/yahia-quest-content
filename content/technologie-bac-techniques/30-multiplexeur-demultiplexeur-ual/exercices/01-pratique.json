@@ -1,0 +1,174 @@
+{
+  "title": "⭐ Exercice : aiguiller les commandes de la voiture",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "65-70",
+    "items": [
+      "Activités 5 à 7 (74151, 74138)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque groupe de broches à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "X0 à X7 du 74151"
+        },
+        {
+          "id": "l2",
+          "text": "A, B, C du 74151"
+        },
+        {
+          "id": "l3",
+          "text": "/E2 et /E3 du 74138"
+        },
+        {
+          "id": "l4",
+          "text": "Y0 à Y7 du 74138"
+        },
+        {
+          "id": "r1",
+          "text": "Sorties, dont une seule peut être à 0"
+        },
+        {
+          "id": "r2",
+          "text": "Entrées de validation actives à 0"
+        },
+        {
+          "id": "r3",
+          "text": "Entrées de données à aiguiller"
+        },
+        {
+          "id": "r4",
+          "text": "Entrées de sélection qui forment l'adresse"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "X0 à X7 portent les données, A, B, C l'adresse, /E2 et /E3 valident le 74138 au niveau 0 et Y0 à Y7 sont ses sorties actives à 0.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un multiplexeur a 5 entrées de sélection. Combien d'entrées de données peut-il aiguiller au maximum ?",
+      "answerKey": {
+        "value": 32
+      },
+      "explanation": "Chaque entrée de sélection double le nombre d'adresses : 2⁵ = 32 entrées de données.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 74151 validé (/E = 0) reçoit C B A = 011. Toutes ses entrées de données sont à 0, sauf X6 qui est à 1. Que valent Y et /Y (« /Y » se lit « Y barre ») ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y = 0 et /Y = 1"
+        },
+        {
+          "id": "b",
+          "text": "Y = 1 et /Y = 0"
+        },
+        {
+          "id": "c",
+          "text": "Y = 0 et /Y = 0"
+        },
+        {
+          "id": "d",
+          "text": "Y = 1 et /Y = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "011 désigne X3, qui vaut 0 : Y = 0 et sa complémentaire /Y = 1. X6 serait désignée par 110, l'adresse lue à l'envers.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 74138 reçoit E1 = 0, /E2 = 0, /E3 = 0 et C B A = 101 (« / » se lit « barre »). Dans quel état sont ses sorties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y5 à 0, les sept autres à 1"
+        },
+        {
+          "id": "b",
+          "text": "Y5 à 1, les sept autres à 0"
+        },
+        {
+          "id": "c",
+          "text": "Les huit sorties à 1"
+        },
+        {
+          "id": "d",
+          "text": "Les huit sorties à 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E1 est active à 1 : au niveau 0, elle bloque le circuit et les huit sorties restent à 1, quelle que soit l'adresse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un 74138 validé a chacune de ses 8 sorties reliée à la masse à travers une LED et sa résistance. Avec C B A = 011, combien de LED sont allumées ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "La sortie désignée, Y3, est au niveau 0 : sa LED n'est pas alimentée. Les sept autres sorties sont à 1, donc 7 LED sont allumées.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un 74151 et un 74138 reçoivent la même adresse, fournie par un compteur. Le bouton BT5 est appuyé. Remets dans l'ordre la transmission qui allume la LED D5 (cathode vers la sortie, anode vers Vcc).",
+      "options": [
+        {
+          "id": "c",
+          "text": "Le fil unique porte le niveau 1 jusqu'à l'entrée E1 du 74138"
+        },
+        {
+          "id": "a",
+          "text": "Le compteur présente l'adresse 101 aux deux circuits"
+        },
+        {
+          "id": "d",
+          "text": "La sortie Y5 passe à 0 et la LED D5 s'allume"
+        },
+        {
+          "id": "b",
+          "text": "Le 74151 recopie le niveau 1 de BT5 sur sa sortie Y"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "L'adresse 101 désigne la voie 5 des deux côtés ; le 74151 recopie BT5, le fil amène ce niveau à E1, et le 74138 met alors Y5 à 0.",
+      "difficulty": 2
+    }
+  ]
+}

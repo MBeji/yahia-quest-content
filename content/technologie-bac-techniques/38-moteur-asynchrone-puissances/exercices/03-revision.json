@@ -1,0 +1,158 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mesures et courbes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "175-176, 181, 189-190, 199-200",
+    "items": [
+      "Activité 3 (caractéristiques)",
+      "Activité 5 (plaque et mesures)",
+      "Activité 7 (mesure de puissances)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux wattmètres branchés sur un moteur asynchrone indiquent P1 = 1800 W et P2 = 600 W. Calculer le facteur de puissance cos φ, arrondi au centième.",
+      "answerKey": {
+        "value": 0.76,
+        "tolerance": 0.01
+      },
+      "explanation": "Pa = 2400 W, Q = √3 × 1200 ≈ 2078 VAR, S = √(Pa² + Q²) ≈ 3175 VA, d'où cos φ = 2400 / 3175 ≈ 0,76.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, un moteur asynchrone (courbe bleue) entraîne une charge de couple Tr (droite rouge). En quel point le moteur tourne-t-il en régime établi ? <svg viewBox=\"0 0 340 190\"><title>Courbe du moteur et droite de la charge, quatre points repérés</title><polyline points=\"40 160 320 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"40 160 40 20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"40 80 100 90 160 70 220 40 250 50 275 100 300 160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/><polyline points=\"40 100 300 100\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"80\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"220\" cy=\"40\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"275\" cy=\"100\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"300\" cy=\"160\" r=\"4\" fill=\"#0f172a\"/><text x=\"30\" y=\"78\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><text x=\"220\" y=\"28\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><text x=\"290\" y=\"94\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><text x=\"312\" y=\"150\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">D</text><text x=\"330\" y=\"176\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">n</text><text x=\"40\" y=\"14\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">T</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au point A"
+        },
+        {
+          "id": "b",
+          "text": "Au point B"
+        },
+        {
+          "id": "c",
+          "text": "Au point C"
+        },
+        {
+          "id": "d",
+          "text": "Au point D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le régime établi correspond à l'égalité du couple moteur et du couple de la charge, c'est-à-dire à l'intersection des deux courbes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un essai à deux wattmètres sur un moteur donne P1 = 900 W et P2 = 250 W. Calculer la puissance réactive absorbée Q, en VAR, arrondie à l'unité.",
+      "answerKey": {
+        "value": 1126,
+        "tolerance": 2,
+        "unit": "VAR"
+      },
+      "explanation": "Q = √3 × (P1 − P2) = √3 × 650 ≈ 1126 VAR.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Au laboratoire, associe chaque essai ou appareil à la grandeur qu'il permet d'obtenir sur un moteur asynchrone.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Ohmmètre entre deux bornes"
+        },
+        {
+          "id": "l2",
+          "text": "Essai à vide"
+        },
+        {
+          "id": "l3",
+          "text": "Deux wattmètres"
+        },
+        {
+          "id": "l4",
+          "text": "Tachymètre"
+        },
+        {
+          "id": "r1",
+          "text": "La résistance R du stator"
+        },
+        {
+          "id": "r2",
+          "text": "Les pertes constantes pc"
+        },
+        {
+          "id": "r3",
+          "text": "La puissance active absorbée Pa"
+        },
+        {
+          "id": "r4",
+          "text": "La vitesse de rotation n"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Chaque mesure nourrit une case du bilan : R pour les pertes Joule, l'essai à vide pour pc, les wattmètres pour Pa, le tachymètre pour g et Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone alimenté sous U = 400 V entre phases absorbe en ligne I = 3,2 A. Calculer sa puissance apparente S, en VA, arrondie à l'unité.",
+      "answerKey": {
+        "value": 2217,
+        "tolerance": 3,
+        "unit": "VA"
+      },
+      "explanation": "S = √3 × 400 × 3,2 ≈ 2217 VA.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On augmente progressivement la charge freinant un moteur asynchrone alimenté au réseau, en restant sur la partie droite de la courbe. Comment évoluent la vitesse n et le courant I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n augmente un peu et I diminue"
+        },
+        {
+          "id": "b",
+          "text": "n augmente un peu et I augmente"
+        },
+        {
+          "id": "c",
+          "text": "n diminue un peu et I diminue"
+        },
+        {
+          "id": "d",
+          "text": "n diminue un peu et I augmente"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La charge tire la vitesse un peu vers le bas, le glissement croît et le moteur appelle un courant plus fort pour fournir le couple.",
+      "difficulty": 2
+    }
+  ]
+}

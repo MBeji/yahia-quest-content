@@ -1,0 +1,250 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 3 ⭐⭐⭐ : fonction x − ln(1 + x²), branche infinie, intégrale à borne tan x et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Quelle est l'expression de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x + 1)² / (1 + x²)"
+        },
+        {
+          "id": "b",
+          "text": "(x² − x + 1) / (1 + x²)"
+        },
+        {
+          "id": "c",
+          "text": "(x − 1)² / (1 + x²)"
+        },
+        {
+          "id": "d",
+          "text": "1 − 1 / (1 + x²)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 1 − 2x/(1 + x²) = (x² − 2x + 1)/(1 + x²) = (x − 1)²/(1 + x²) ✓. Piège classique : additionner 2x au lieu de le retrancher, oublier u′ = 2x dans (ln u)′ (on trouve 1 − 1/(1 + x²)), ou prendre u′ = x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Pour x > 0, quelle écriture de f(x) permet de lever l'indétermination en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − 2 ln x − ln(1 + 1/x²)"
+        },
+        {
+          "id": "b",
+          "text": "x − 2 ln x + ln(1 + 1/x²)"
+        },
+        {
+          "id": "c",
+          "text": "x − ln x² × ln(1 + 1/x²)"
+        },
+        {
+          "id": "d",
+          "text": "x − 2 ln x − 1/x²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1 + x² = x²(1 + 1/x²), donc ln(1 + x²) = 2 ln x + ln(1 + 1/x²) et f(x) = x − 2 ln x − ln(1 + 1/x²) ✓ (x > 0). Piège classique : oublier la distribution du signe moins, transformer ln d'un produit en produit de ln, ou remplacer ln(1 + 1/x²) par 1/x².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Quelles sont les limites en +∞ de f(x) et de f(x)/x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim f(x) = −∞ et lim f(x)/x = 1"
+        },
+        {
+          "id": "b",
+          "text": "lim f(x) = +∞ et lim f(x)/x = −1"
+        },
+        {
+          "id": "c",
+          "text": "lim f(x) = +∞ et lim f(x)/x = 0"
+        },
+        {
+          "id": "d",
+          "text": "lim f(x) = +∞ et lim f(x)/x = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) = x(1 − 2(ln x)/x) − ln(1 + 1/x²), avec (ln x)/x → 0 et ln(1 + 1/x²) → 0. Donc f(x) → +∞ et f(x)/x → 1 ✓. Piège classique : croire que −2 ln x l'emporte sur x, ou oublier le terme x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Quelle est la limite de f(x) − x en +∞, et que signifie ce résultat pour (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 : la droite d'équation y = x est une asymptote oblique à la courbe (C) en +∞"
+        },
+        {
+          "id": "b",
+          "text": "−∞ : (C) admet la droite d'équation y = x pour direction asymptotique"
+        },
+        {
+          "id": "c",
+          "text": "−∞ : branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "d",
+          "text": "−∞ : la droite d'équation y = x est asymptote à (C) en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) − x = −ln(1 + x²) → −∞. Comme f(x)/x → 1 tandis que f(x) − x n'a pas de limite finie, (C) n'a pas d'asymptote : la droite y = x est une direction asymptotique de (C) ✓. Piège classique : conclure à une asymptote dès que f(x)/x a une limite finie, ou confondre avec l'axe des ordonnées (cas f(x)/x → ∞).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Quel est le tableau de variation de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est strictement croissante sur [0 ; +∞[, de 0 à +∞"
+        },
+        {
+          "id": "b",
+          "text": "f décroît sur [0 ; 1] puis croît sur [1 ; +∞[, vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "f croît sur [0 ; 1] puis décroît sur [1 ; +∞[, vers −∞"
+        },
+        {
+          "id": "d",
+          "text": "f est strictement décroissante sur [0 ; +∞[, de 0 à −∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = (x − 1)²/(1 + x²) ≥ 0 et ne s'annule qu'en 1 : f est strictement croissante. f(0) = 0 et f(x) → +∞ ✓. La courbe a une tangente horizontale en x = 1 sans que le sens de variation change. Piège classique : lire un changement de signe là où le carré s'annule seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), de courbe (C). Quelles sont la tangente Δ à (C) au point O et la position de (C) par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ : y = x, et (C) est au-dessus de Δ"
+        },
+        {
+          "id": "b",
+          "text": "Δ : y = 0, et (C) est au-dessus de Δ"
+        },
+        {
+          "id": "c",
+          "text": "Δ : y = x, et (C) est au-dessous de Δ"
+        },
+        {
+          "id": "d",
+          "text": "Δ : y = 0, et (C) est au-dessous de Δ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0) = 0 et f′(0) = 1, donc Δ a pour équation y = x. Et f(x) − x = −ln(1 + x²) ≤ 0, nul seulement en 0 : (C) est au-dessous de Δ, qu'elle touche en O ✓. Piège classique : se tromper de signe sur f(x) − x, ou confondre la tangente en O avec la tangente horizontale en x = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Par une intégration par parties avec u(x) = ln(1 + x²) et v′(x) = 1, quelle écriture de ∫ de 0 à 1 de ln(1 + x²) dx obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2 − 2 + 2 ∫ de 0 à 1 de dx/(1 + x²)"
+        },
+        {
+          "id": "b",
+          "text": "ln 2 + 2 − 2 ∫ de 0 à 1 de dx/(1 + x²)"
+        },
+        {
+          "id": "c",
+          "text": "ln 2 − 2 − 2 ∫ de 0 à 1 de dx/(1 + x²)"
+        },
+        {
+          "id": "d",
+          "text": "ln 2 − 1 + ∫ de 0 à 1 de dx/(1 + x²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[x ln(1 + x²)] = ln 2, puis on retranche ∫ de 0 à 1 de 2x²/(1 + x²) dx. Or 2x²/(1 + x²) = 2 − 2/(1 + x²). D'où ln 2 − 2 + 2 ∫ de 0 à 1 de dx/(1 + x²) ✓. Piège classique : perdre un signe en distribuant le moins, ou oublier le facteur 2 venu de la dérivée de x².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit G la fonction définie sur [0 ; π/2[ par G(x) = ∫ de 0 à tan x de dt/(1 + t²). Quelle est la dérivée de G sur [0 ; π/2[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(1 + tan² x)"
+        },
+        {
+          "id": "b",
+          "text": "1 + tan² x"
+        },
+        {
+          "id": "c",
+          "text": "1/(1 + x²)"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si H est la primitive de t ↦ 1/(1 + t²) qui s'annule en 0, alors G(x) = H(tan x) et G′(x) = H′(tan x) × tan′ x = 1/(1 + tan² x) × (1 + tan² x) = 1 ✓. Piège classique : oublier la dérivée de la borne tan x, oublier H′, ou oublier que l'intégrande est évaluée en tan x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit G la fonction définie sur [0 ; π/2[ par G(x) = ∫ de 0 à tan x de dt/(1 + t²). On admet que G est dérivable et que G′(x) = 1. Que vaut ∫ de 0 à 1 de dt/(1 + t²) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "π/4"
+        },
+        {
+          "id": "c",
+          "text": "ln 2"
+        },
+        {
+          "id": "d",
+          "text": "π/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G′ = 1 et G(0) = 0, donc G(x) = x sur [0 ; π/2[. Comme tan(π/4) = 1, ∫ de 0 à 1 de dt/(1 + t²) = G(π/4) = π/4 ✓. Piège classique : primitiver 1/(1 + t²) en ln(1 + t²), prendre la valeur de l'intégrande en 1, ou confondre tan x = 1 avec x = π/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit Δ la droite d'équation y = x et (C) la courbe de f(x) = x − ln(1 + x²). On donne ∫ de 0 à 1 de dx/(1 + x²) = π/4. Quelle est l'aire 𝒜, en unités d'aire, limitée par (C), Δ et les droites x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − ln 2 − π/2"
+        },
+        {
+          "id": "b",
+          "text": "ln 2 − 2 + π/4"
+        },
+        {
+          "id": "c",
+          "text": "ln 2 − 2 + π/2"
+        },
+        {
+          "id": "d",
+          "text": "1/2 − ln 2 + 2 − π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(C) est sous Δ, donc 𝒜 = ∫ de 0 à 1 de (x − f(x)) dx = ∫ de 0 à 1 de ln(1 + x²) dx = ln 2 − 2 + 2 × π/4 = ln 2 − 2 + π/2 ≈ 0,26 ✓. Piège classique : soustraire dans l'ordre inverse (aire négative), oublier le facteur 2 (on trouve une valeur négative), ou calculer l'intégrale de f au lieu de x − f.",
+      "difficulty": 3
+    }
+  ]
+}

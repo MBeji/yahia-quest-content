@@ -1,0 +1,227 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 2 ⭐⭐⭐ : fonction x + (x − 1)e^(−x), asymptote oblique, équation et suite d'intégrales",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 27,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + (x − 1)e^(−x), de courbe C. Quelle justification établit que la droite Δ d'équation y = x est asymptote à C au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) − x = x e^(−x) − e^(−x) tend vers 0 en +∞"
+        },
+        {
+          "id": "b",
+          "text": "f(x) tend vers +∞ en +∞, tout comme x"
+        },
+        {
+          "id": "c",
+          "text": "f(x) − x = (x − 1)e^(−x) reste positif dès que x > 1"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) tend vers 1 en +∞, qui est la pente de Δ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ est asymptote à C lorsque f(x) − x → 0. Ici f(x) − x = (x − 1)e^(−x) = x e^(−x) − e^(−x), et x e^(−x) → 0 par croissances comparées.\nL'erreur classique : se contenter du fait que f(x) et x tendent tous deux vers +∞, ou d'une dérivée qui tend vers 1 : une droite parallèle à Δ vérifierait cela aussi.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + (x − 1)e^(−x), de courbe C. Quelle est la position de C par rapport à la droite Δ : y = x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C est au-dessus de Δ sur [0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "C est au-dessus de Δ sur [0 ; +∞[, sans jamais la couper"
+        },
+        {
+          "id": "c",
+          "text": "C est au-dessous de Δ sur [0 ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "C est au-dessous de Δ sur [0 ; 2[ et au-dessus sur ]2 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − x = (x − 1)e^(−x) est du signe de x − 1, car e^(−x) > 0 : négatif sur [0 ; 1[, nul en 1 (C coupe Δ au point (1 ; 1)), positif ensuite.\nL'erreur classique : étudier le signe de f′(x) − 1, qui change en 2, au lieu de celui de f(x) − x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + (x − 1)e^(−x), de courbe C. Quelle est l'équation de la demi-tangente à C au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x − 1, pour x ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "y = 3x + 1, pour x ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "y = 2x − 1, pour x ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "y = 3x − 1, pour x ≥ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = 1 + e^(−x) − (x − 1)e^(−x) = 1 + (2 − x)e^(−x), donc f′(0) = 3. De plus f(0) = −1. D'où y = 3x − 1.\nL'erreur classique : oublier le facteur −1 en dérivant e^(−x) dans le produit, ou ne pas dériver le terme x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + (x − 1)e^(−x), de courbe C. f est continue et strictement croissante. Quel argument montre que l'équation f(x) = 0 admet une seule solution α, avec 0 < α < 1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0) = 1 > 0 et f(1/2) = 1/2 − e^(−1/2)/2 < 1/2"
+        },
+        {
+          "id": "b",
+          "text": "f(0) = −1 < 0 et f(1/2) = 1/2 − e^(−1/2)/2 > 0"
+        },
+        {
+          "id": "c",
+          "text": "f(0) = −1 < 0 et la droite y = x est asymptote à C"
+        },
+        {
+          "id": "d",
+          "text": "f′(0) = 3 > 0 et f′ reste positive sur [0 ; 1/2]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(0) = −1 et f(1/2) = 1/2 − (1/2)e^(−1/2) = (1 − e^(−1/2))/2 > 0. Continue et strictement croissante, f s'annule une fois et une seule, entre 0 et 1/2.\nL'erreur classique : invoquer la seule croissance, qui donne l'unicité mais pas l'existence dans l'intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit u₁ = ∫ de α à 1 de (x + (x − 1)e^(−x)) dx, où α est un réel de ]0 ; 1[. Quelle est une primitive sur ℝ de x ↦ x + (x − 1)e^(−x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x²/2 + x e^(−x)"
+        },
+        {
+          "id": "b",
+          "text": "x²/2 − (x − 1)e^(−x)"
+        },
+        {
+          "id": "c",
+          "text": "x²/2 − x e^(−x)"
+        },
+        {
+          "id": "d",
+          "text": "x²/2 − (x − 2)e^(−x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par parties, avec u = x − 1 et v′ = e^(−x) :\n∫(x − 1)e^(−x) dx = −(x − 1)e^(−x) + ∫e^(−x) dx = −x e^(−x).\nOn ajoute x²/2. Vérification : la dérivée de −x e^(−x) est (x − 1)e^(−x).\nL'erreur classique : oublier le second terme de l'intégration par parties ou se tromper sur son signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x + (x − 1)e^(−x), de primitive x²/2 − x e^(−x), et α le réel de ]0 ; 1/2[ tel que f(α) = 0. Que vaut u₁ = ∫ de α à 1 de f(x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2 − 1/e − α²/2 + α²/(1 − α)"
+        },
+        {
+          "id": "b",
+          "text": "1/2 − 1/e − α²/2 − α²/(1 − α)"
+        },
+        {
+          "id": "c",
+          "text": "1/2 − 1/e − α²/2 + (1 − α)"
+        },
+        {
+          "id": "d",
+          "text": "1/2 + 1/e − α²/2 − α²/(1 − α)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u₁ = (1/2 − 1/e) − (α²/2 − α e^(−α)). Or f(α) = 0 donne α = (1 − α)e^(−α), donc e^(−α) = α/(1 − α). Ainsi\nu₁ = 1/2 − 1/e − α²/2 + α²/(1 − α) ≈ 0,32 pour α ≈ 0,4.\nL'erreur classique : changer le signe de la borne inférieure, ou inverser le quotient tiré de f(α) = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x + (x − 1)e^(−x), croissante avec f(α) = 0, 0 < α < 1/2. Comment interpréter u₁ = ∫ de α à 1 de f(x) dx dans un repère orthonormé d'unité graphique 2 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aire entre C, (Ox), x = α et x = 1, soit 2u₁ cm²",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "L'aire entre C, (Ox), x = α et x = 1, soit 4u₁ cm²"
+        },
+        {
+          "id": "c",
+          "text": "L'aire entre C, la droite y = x, x = α et x = 1, soit 4u₁ cm²"
+        },
+        {
+          "id": "d",
+          "text": "L'aire entre C, (Ox), x = 0 et x = 1, soit 4u₁ cm²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [α ; 1], f ≥ f(α) = 0 : u₁ est l'aire, en unités d'aire, du domaine compris entre C, l'axe des abscisses et les droites x = α et x = 1. L'unité de longueur valant 2 cm, une unité d'aire vaut 4 cm².\nL'erreur classique : appliquer le facteur des longueurs (2) à une aire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x + (x − 1)e^(−x), α tel que f(α) = 0 avec 0 < α < 1, et uₙ = ∫ de α à 1 de [f(x)]ⁿ dx pour n ≥ 1. Quelle justification donne 0 ≤ uₙ ≤ 1/(n + 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur [α ; 1], 0 ≤ f(x) ≤ 1, puis on intègre la constante 1"
+        },
+        {
+          "id": "b",
+          "text": "Sur [α ; 1], x ≤ f(x) ≤ 1, puis on intègre xⁿ"
+        },
+        {
+          "id": "c",
+          "text": "Sur [α ; 1], 0 ≤ f(x) ≤ x, puis on intègre xⁿ"
+        },
+        {
+          "id": "d",
+          "text": "Sur [α ; 1], f(x) ≤ x/n, puis on intègre x/n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f croît et f(α) = 0, donc f ≥ 0 sur [α ; 1] ; de plus f(x) − x = (x − 1)e^(−x) ≤ 0. Donc 0 ≤ [f(x)]ⁿ ≤ xⁿ, et ∫ de α à 1 de xⁿ dx = (1 − α^(n+1))/(n + 1) ≤ 1/(n + 1).\nL'erreur classique : majorer f par 1, ce qui donne seulement uₙ ≤ 1 − α, qui ne tend pas vers 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ≥ 1, on a 0 ≤ uₙ ≤ 1/(n + 1), où uₙ = ∫ de α à 1 de [x + (x − 1)e^(−x)]ⁿ dx. Quelle est la limite de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − α"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "1/(n + 1) → 0 et uₙ est comprise entre 0 et ce terme : par le théorème des gendarmes, uₙ → 0.\nL'erreur classique : croire que uₙ tend vers la longueur 1 − α de l'intervalle, alors que [f(x)]ⁿ → 0 pour tout x < 1.",
+      "difficulty": 3
+    }
+  ]
+}

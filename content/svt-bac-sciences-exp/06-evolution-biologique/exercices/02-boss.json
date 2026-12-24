@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Des séquences aux mécanismes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Voici un même fragment d'une protéine chez deux espèces (données d'illustration).\nEspèce M : Gly Asp Val Glu Lys Gly Lys Lys Ile Phe\nEspèce N : Gly Asp Ile Glu Lys Gly Lys Lys Val Tyr\nCombien d'acides aminés différents compte-t-on, position par position ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "On compare case par case : position 3 (Val/Ile), position 9 (Ile/Val) et position 10 (Phe/Tyr). Il y a donc 3 différences : Val et Ile figurent dans les deux séquences, mais on ne compare que les acides aminés de même rang.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Différences d'acides aminés entre quatre espèces (données d'illustration) : P–Q 2 ; P–R 9 ; Q–R 9 ; P–S 14 ; Q–S 15 ; R–S 13. Quel arbre correspond à ces données ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P et Q réunis, puis S les rejoint, puis R",
+          "misconceptionTag": "bio.evol.differences-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "R et S réunis, puis P les rejoint, puis Q"
+        },
+        {
+          "id": "c",
+          "text": "P et Q réunis d'un côté, R et S de l'autre"
+        },
+        {
+          "id": "d",
+          "text": "P et Q réunis, puis R les rejoint, puis S"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La plus petite différence (P–Q, 2) donne le nœud le plus récent. R (9 différences avec eux) les rejoint avant S (14 et 15). R et S diffèrent de 13, plus que R de P ou de Q : ils ne forment pas un groupe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La lamproie, vertébré sans mâchoires, n'a pas dans son hémoglobine les chaînes α et β que possèdent les autres vertébrés. Quelle hypothèse explique le plus simplement ce fait ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La duplication α/β a suivi la séparation de la lignée des lamproies"
+        },
+        {
+          "id": "b",
+          "text": "La duplication α/β a précédé la séparation de la lignée des lamproies"
+        },
+        {
+          "id": "c",
+          "text": "Les lamproies actuelles sont les ancêtres des autres vertébrés",
+          "misconceptionTag": "bio.evol.descendance-especes-actuelles"
+        },
+        {
+          "id": "d",
+          "text": "Les chaînes α et β sont deux allèles que la lamproie a perdus",
+          "misconceptionTag": "bio.evol.genes-dupliques-alleles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si la duplication avait eu lieu avant la séparation, la lamproie devrait aussi avoir α et β, sauf perte ultérieure : l'hypothèse la plus simple est donc une duplication plus tardive. Une espèce actuelle n'est pas l'ancêtre des autres, et α et β sont deux gènes distincts, non des allèles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une espèce souche de criquet a 14 chromosomes, tous en bâtonnet (2n = 14). Une espèce voisine en a 10 : 4 en V et 6 en bâtonnet (données d'illustration). Qu'est-il arrivé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux chromosomes par lot détruits avec leurs gènes",
+          "misconceptionTag": "bio.evol.fusion-perte-de-genes"
+        },
+        {
+          "id": "b",
+          "text": "Deux fusions par lot haploïde, sans perte de gènes"
+        },
+        {
+          "id": "c",
+          "text": "Quatre fusions par lot haploïde, sans perte de gènes"
+        },
+        {
+          "id": "d",
+          "text": "Quatre chromosomes par lot détruits avec leurs gènes",
+          "misconceptionTag": "bio.evol.fusion-perte-de-genes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par lot, n passe de 7 à 5. Chaque lot compte 2 chromosomes en V, qui réunissent chacun deux bâtonnets, et 3 bâtonnets : 2 × 2 + 3 = 7, rien n'a disparu. Il y a donc deux fusions par lot ; 4 est le total des deux lots réunis.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une plante sauvage à 2n = 18 est croisée avec une plante d'une autre espèce à 2n = 22, avec des gamètes normaux. L'hybride stérile double ensuite tous ses chromosomes et devient fertile (données d'illustration). Combien de chromosomes a la nouvelle plante ?",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "Les gamètes apportent 9 et 11 chromosomes : l'hybride en a 20. Le doublement donne 40, et chaque chromosome retrouve alors un partenaire à la méiose.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Après des lois contre la pollution, les lichens recolonisent les troncs d'une région industrielle où la forme sombre de la phalène dominait. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La forme claire est de nouveau avantagée face aux oiseaux"
+        },
+        {
+          "id": "b",
+          "text": "La fréquence de la forme sombre devrait diminuer au fil des générations"
+        },
+        {
+          "id": "c",
+          "text": "Les papillons sombres vivants éclaircissent pour suivre les troncs"
+        },
+        {
+          "id": "d",
+          "text": "Les lichens provoquent chez les sombres des mutations vers la forme claire"
+        },
+        {
+          "id": "e",
+          "text": "La forme claire avait subsisté, rare, pendant la période de pollution"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La forme claire, restée minoritaire (la sombre n'atteignait pas 100 %), redevient la mieux camouflée et sa fréquence remonte, tandis que la sombre recule. Ni changement de couleur d'un individu, ni mutation commandée par le milieu.",
+      "difficulty": 3
+    }
+  ]
+}

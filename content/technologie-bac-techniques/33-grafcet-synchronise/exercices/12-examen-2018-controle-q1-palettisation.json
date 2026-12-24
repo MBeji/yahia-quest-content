@@ -1,0 +1,191 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Palettisation ⭐⭐⭐ : tâches de chargement et de recul",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : elle la prend sur le basculeur, à droite, et la pose sur la palette, à gauche ; le transport se fait mandrin en haut. Remets ces phases dans l'ordre, en partant du mandrin en haut au-dessus du basculeur.",
+      "options": [
+        {
+          "id": "c",
+          "text": "Le mandrin remonte avec la bobine"
+        },
+        {
+          "id": "a",
+          "text": "Le mandrin descend sur le basculeur"
+        },
+        {
+          "id": "e",
+          "text": "Le mandrin redescend vers la palette"
+        },
+        {
+          "id": "b",
+          "text": "Le vérin saisit la bobine"
+        },
+        {
+          "id": "f",
+          "text": "La bobine est relâchée"
+        },
+        {
+          "id": "d",
+          "text": "Le mandrin se déplace vers la gauche"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "On descend, on saisit, on remonte, on se déplace à gauche, on redescend puis on relâche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Dans le GRAFCET de la tâche 1, l'étape 32 suit l'arrivée en bas sur le basculeur et porte la temporisation t/32/2s. Quelles sont ses actions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14M et T"
+        },
+        {
+          "id": "b",
+          "text": "KM21 et T"
+        },
+        {
+          "id": "c",
+          "text": "T seule"
+        },
+        {
+          "id": "d",
+          "text": "KM22 et T"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'étape 32, le mandrin est immobile en bas : le vérin saisit (14M) pendant que T mesure les 2 s. KM21 et KM22 déplaceraient le mandrin, et T seule ne saisirait rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. À l'étape 36, le mandrin est en bas sur la palette et la temporisation t/36/2s tourne. Pourquoi l'étape n'a-t-elle que l'action T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14M n'est plus commandé, le vérin simple effet relâche la bobine"
+        },
+        {
+          "id": "b",
+          "text": "14M reste commandé, sa variable est mémorisée par le programme"
+        },
+        {
+          "id": "c",
+          "text": "KM21 serre la bobine tant que le mandrin reste en position basse"
+        },
+        {
+          "id": "d",
+          "text": "La temporisation commande elle-même la sortie de la tige du vérin"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Relâcher avec un vérin simple effet se fait en cessant de le commander : son ressort rappelle la tige. L'étape 36 ne porte donc que T.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Plateau : KM31 (recul), KM32 (avance). Au repos, le capteur p est actionné. La tâche 2 recule le plateau d'un pas : 40 —X51 · p→ 41 [KM31] —/p→ 42 [KM31] → 43. Le pas est fini à la 2e action de p. Quelle réceptivité fait passer de 42 à 43 (« / » : barre, « · » : et) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/p"
+        },
+        {
+          "id": "b",
+          "text": "p"
+        },
+        {
+          "id": "c",
+          "text": "X51"
+        },
+        {
+          "id": "d",
+          "text": "/p · X51"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p est actionné au départ (1re action), puis relâché, puis actionné de nouveau (2e action) : la transition 42→43 porte p. /p a déjà servi à quitter 41.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Une étape de la tâche 1 transporte la bobine saisie vers la gauche. Quelles sorties doivent être à 1 à cette étape ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14M"
+        },
+        {
+          "id": "b",
+          "text": "KM12"
+        },
+        {
+          "id": "c",
+          "text": "KM11"
+        },
+        {
+          "id": "d",
+          "text": "KM22"
+        },
+        {
+          "id": "e",
+          "text": "KM31"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Le vérin simple effet doit rester commandé (14M), sinon la bobine tombe, et le mandrin va à gauche (KM12). KM11 va à droite, KM22 monte et KM31 recule le plateau.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Une palette reçoit deux couches de 12 bobines, chacune en 2 rangées de 6. À chaque position du plateau, on pose une bobine dans chaque rangée ; tant que la couche n'est pas complète, la tâche 2 recule ensuite le plateau d'un pas. Couche complète, la tâche 3 ramène le plateau en position initiale. Combien de fois la tâche 2 est-elle exécutée pour une palette ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Une couche occupe 6 positions, donc 5 reculs entre la première et la dernière. Pour deux couches : 2 × 5 = 10.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Plateau : KM31 (recul), KM32 (avance). La tâche 3 ramène le plateau en position initiale : 60 [C:=0] —départ→ 61 [KM32] —/p→ 62 [KM32, C:=C+1] ; N vaut 1 quand le nombre de pas voulu est compté. De l'étape 62, on va à 63 sur p · N, sinon on repart à 61. Quelle réceptivité ramène à 61 (« / » : barre, « · » : et) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p · N"
+        },
+        {
+          "id": "b",
+          "text": "/p · /N"
+        },
+        {
+          "id": "c",
+          "text": "p · /N"
+        },
+        {
+          "id": "d",
+          "text": "/p · N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On repart pour un pas de plus quand le capteur p est de nouveau actionné et que le compte n'est pas atteint : p · /N. Avec p · N on quitte la boucle.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 5 ⭐⭐⭐⭐ : fonction auxiliaire, étude de ln x / (1 + x²) et suite d'intégrales encadrée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 + x − x ln x. Quel est son sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur ]0 ; 1], décroissante sur [1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Décroissante sur ]0 ; 1], croissante sur [1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Croissante sur ]0 ; e], décroissante sur [e ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Décroissante sur ]0 ; e], croissante sur [e ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g′(x) = 1 − (ln x + 1) = −ln x, positif sur ]0 ; 1[ et négatif sur ]1 ; +∞[. Donc g croît puis décroît, avec un maximum g(1) = 2 ✓. Piège classique : oublier le +1 de (x ln x)′ (on trouve 1 − ln x, nul en e), ou inverser le signe de −ln x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 + x − x ln x. g croît sur ]0 ; 1] de 1 (limite en 0⁺) à 2, puis décroît vers −∞. Quelle justification établit que g(x) = 0 a une unique solution x₀, avec 3,5 < x₀ < 3,6 ? (ln 3,5 ≈ 1,253 ; ln 3,6 ≈ 1,281)",
+      "options": [
+        {
+          "id": "a",
+          "text": "g > 1 sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) < 0 < g(3,6)"
+        },
+        {
+          "id": "b",
+          "text": "g s'annule sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) > 0 > g(3,6)"
+        },
+        {
+          "id": "c",
+          "text": "g > 1 sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) > 0 > g(3,6)"
+        },
+        {
+          "id": "d",
+          "text": "g est continue sur ]0 ; +∞[ et g(3,5) × g(3,6) < 0, ce qui donne à soi seul l'unicité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur ]0 ; 1], g prend ses valeurs dans ]1 ; 2] : pas de zéro. Sur [1 ; +∞[, g est continue et strictement décroissante de 2 à −∞ : un seul zéro. g(3,5) ≈ 4,5 − 4,385 = 0,115 > 0 et g(3,6) ≈ 4,6 − 4,611 = −0,011 < 0, donc 3,5 < x₀ < 3,6 ✓. Piège classique : un changement de signe prouve l'existence, pas l'unicité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 + x − x ln x. L'équation g(x) = 0 a une unique solution x₀ (3,5 < x₀ < 3,6). Quel est le signe de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négatif sur ]0 ; x₀[, positif sur ]x₀ ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Positif sur ]0 ; 1[, négatif sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Négatif sur ]0 ; 1[, positif entre 1 et x₀, puis négatif"
+        },
+        {
+          "id": "d",
+          "text": "Positif sur ]0 ; x₀[, négatif sur ]x₀ ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur ]0 ; 1], g > 1 ; sur [1 ; x₀[, g décroît de 2 à 0 et reste positif ; au-delà de x₀, g est négatif ✓. Piège classique : confondre le signe de g avec celui de g′ (qui change en 1), ou inverser les deux côtés de x₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x / (1 + x²). On pose g(x) = 1 + x − x ln x. Quelle est la bonne écriture de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = g(x) / (x (1 + x²)²)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = g(x²) / (x (1 + x²)²)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = g(x²) / (1 + x²)²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (1/x) / (2x), terme à terme"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par la dérivée d'un quotient : f′(x) = ((1 + x²)/x − 2x ln x)/(1 + x²)² = (1 + x² − 2x² ln x)/(x (1 + x²)²). Or g(x²) = 1 + x² − x² ln(x²) = 1 + x² − 2x² ln x ✓. Piège classique : dériver le quotient terme à terme, oublier le facteur 1/x, ou écrire g(x) au lieu de g(x²).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x / (1 + x²). On sait que f′(x) a le signe de g(x²), où g est positive avant x₀ et négative après (3,5 < x₀ < 3,6). Quel est le tableau de variation de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît de −∞ sur ]0 ; x₀] puis décroît vers 0"
+        },
+        {
+          "id": "b",
+          "text": "f croît de 0 sur ]0 ; √x₀] puis décroît vers 0"
+        },
+        {
+          "id": "c",
+          "text": "f croît de −∞ sur ]0 ; √x₀] puis décroît vers 0"
+        },
+        {
+          "id": "d",
+          "text": "f décroît de +∞ sur ]0 ; √x₀] puis croît vers 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g(x²) > 0 équivaut à x² < x₀, soit x < √x₀. Aux bornes : en 0⁺, ln x → −∞ et 1 + x² → 1, donc f → −∞ ; en +∞, ln x/(1 + x²) → 0. Donc f croît de −∞ jusqu'à f(√x₀), puis décroît vers 0 ✓. Piège classique : oublier que l'argument de g est x² (on écrit x₀ au lieu de √x₀), ou se tromper sur la limite en 0⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit x₀ la solution de 1 + x − x ln x = 0 et f(x) = ln x / (1 + x²). Que vaut f(√x₀) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(2x₀)"
+        },
+        {
+          "id": "b",
+          "text": "1/x₀"
+        },
+        {
+          "id": "c",
+          "text": "(1 + x₀)/(2x₀)"
+        },
+        {
+          "id": "d",
+          "text": "(1 + x₀)/(x₀ (1 + x₀²))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De g(x₀) = 0 on tire ln x₀ = (1 + x₀)/x₀. Alors f(√x₀) = (ln x₀ / 2)/(1 + x₀) = 1/(2x₀) ✓. Piège classique : oublier le 1/2 de ln √x₀, oublier de diviser par 1 + x₀, ou mettre x₀² au dénominateur en prenant (√x₀)² = x₀².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 1, on pose aₙ = ∫ de 1 à 1/n de f(t) dt, avec f(t) = ln t / (1 + t²). Quel est le signe de aₙ₊₁ − aₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négatif : aₙ₊₁ − aₙ = ∫ de 1/(n+1) à 1/n de f(t) dt, et f < 0 sur cet intervalle"
+        },
+        {
+          "id": "b",
+          "text": "Positif : aₙ₊₁ − aₙ = ∫ de 1/(n+1) à 1/n de f(t) dt, et f > 0 sur cet intervalle"
+        },
+        {
+          "id": "c",
+          "text": "Négatif : aₙ₊₁ − aₙ = −∫ de 1/(n+1) à 1/n de f(t) dt, et f > 0 sur cet intervalle"
+        },
+        {
+          "id": "d",
+          "text": "Positif : aₙ₊₁ − aₙ = −∫ de 1/(n+1) à 1/n de f(t) dt, et f < 0 sur cet intervalle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par la relation de Chasles, aₙ₊₁ − aₙ = ∫ de 1/n à 1/(n+1) de f = −∫ de 1/(n+1) à 1/n de f. Sur ]0 ; 1], ln t ≤ 0, donc f ≤ 0 : la différence est positive et (aₙ) est croissante ✓. Piège classique : oublier que les bornes sont dans l'ordre décroissant, ou croire f positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x / (1 + x²). Quel encadrement de f(x) est vrai pour tout x de ]0 ; 1[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2) ln x ≤ f(x) ≤ ln x"
+        },
+        {
+          "id": "b",
+          "text": "ln x ≤ f(x) ≤ (1/2) ln x"
+        },
+        {
+          "id": "c",
+          "text": "ln x ≤ f(x) ≤ 2 ln x"
+        },
+        {
+          "id": "d",
+          "text": "2 ln x ≤ f(x) ≤ ln x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur ]0 ; 1[, 1 < 1 + x² < 2, donc 1/2 < 1/(1 + x²) < 1. On multiplie par ln x < 0, ce qui renverse les inégalités : ln x < f(x) < (1/2) ln x ✓. Piège classique : oublier de renverser le sens en multipliant par un négatif, ou encadrer par 2 au lieu de 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 2, quelle est la valeur de ∫ de 1/n à 1 de (−ln t) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − (1 − ln n)/n"
+        },
+        {
+          "id": "b",
+          "text": "(1 + ln n)/n − 1"
+        },
+        {
+          "id": "c",
+          "text": "1 − (1 + ln n)/n"
+        },
+        {
+          "id": "d",
+          "text": "1 − (ln n)/n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de ln t est t ln t − t. Donc ∫ de 1/n à 1 de (−ln t) dt = −[t ln t − t] = −(−1 − ((1/n) ln(1/n) − 1/n)) = 1 − (ln n)/n − 1/n ✓. Piège classique : écrire ln(1/n) = ln n, oublier le terme −t de la primitive, ou oublier le signe moins.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 1, on pose aₙ = ∫ de 1 à 1/n de f(t) dt, avec f(t) = ln t / (1 + t²). On admet que ln t ≤ f(t) ≤ (1/2) ln t sur ]0 ; 1] et que ∫ de 1/n à 1 de (−ln t) dt = 1 − (1 + ln n)/n. On note Iₙ ce dernier nombre. Quel encadrement de aₙ en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iₙ/2 ≤ aₙ ≤ Iₙ"
+        },
+        {
+          "id": "b",
+          "text": "−Iₙ ≤ aₙ ≤ −Iₙ/2"
+        },
+        {
+          "id": "c",
+          "text": "Iₙ ≤ aₙ ≤ 2Iₙ"
+        },
+        {
+          "id": "d",
+          "text": "−2Iₙ ≤ aₙ ≤ −Iₙ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "aₙ = ∫ de 1 à 1/n de f = ∫ de 1/n à 1 de (−f). Or −(1/2) ln t ≤ −f(t) ≤ −ln t. En intégrant avec des bornes croissantes : Iₙ/2 ≤ aₙ ≤ Iₙ ✓. Piège classique : oublier le changement de signe dû à l'ordre des bornes, ou confondre le coefficient 1/2 avec 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une suite (aₙ) est croissante et vérifie (1/2)(1 − (1 + ln n)/n) ≤ aₙ ≤ 1 − (1 + ln n)/n pour tout n ≥ 1. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(aₙ) converge vers 1, car le majorant tend vers 1"
+        },
+        {
+          "id": "b",
+          "text": "(aₙ) converge vers 1/2, car le minorant tend vers 1/2"
+        },
+        {
+          "id": "c",
+          "text": "(aₙ) diverge, car les deux bornes n'ont pas la même limite"
+        },
+        {
+          "id": "d",
+          "text": "(aₙ) converge vers un réel de [1/2 ; 1]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(ln n)/n → 0 et 1/n → 0 : le majorant tend vers 1, le minorant vers 1/2. La suite est croissante et 1 − (1 + ln n)/n ≤ 1, donc elle converge vers ℓ ; par passage à la limite, 1/2 ≤ ℓ ≤ 1 ✓. Les deux bornes n'ayant pas la même limite, le théorème des gendarmes ne donne pas la valeur de ℓ.",
+      "difficulty": 3
+    }
+  ]
+}

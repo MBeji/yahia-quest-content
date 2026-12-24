@@ -1,0 +1,171 @@
+{
+  "title": "Test de compréhension ⭐ : le moteur asynchrone",
+  "questions": [
+    {
+      "prompt": "Dans un moteur asynchrone triphasé, quelle partie reste fixe et porte les trois enroulements reliés au réseau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le stator"
+        },
+        {
+          "id": "b",
+          "text": "Le rotor"
+        },
+        {
+          "id": "c",
+          "text": "L'arbre"
+        },
+        {
+          "id": "d",
+          "text": "Le ventilateur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le stator est la partie fixe qui loge les enroulements. Le rotor, l'arbre et le ventilateur monté sur lui tournent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le stator d'un moteur asynchrone alimenté à 50 Hz comporte 8 pôles. Quelle est la vitesse de synchronisme, en tr/min ?",
+      "answerKey": {
+        "value": 750,
+        "unit": "tr/min"
+      },
+      "explanation": "8 pôles font p = 4 paires, donc ns = 50 × 60 / 4 = 750 tr/min.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un moteur asynchrone est mis sous tension, rotor encore immobile. Que vaut le glissement g à cet instant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g = 0"
+        },
+        {
+          "id": "b",
+          "text": "g = 0,5"
+        },
+        {
+          "id": "c",
+          "text": "g = 1"
+        },
+        {
+          "id": "d",
+          "text": "g = 100"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec n = 0, g = (ns − 0) / ns = 1, soit 100 %. La valeur 0 correspondrait à un rotor qui tournerait à la vitesse du champ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un moteur asynchrone triphasé entraîne un convoyeur dans le mauvais sens. Quelle modification de l'alimentation inverse sa rotation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Couper le fil d'une seule phase"
+        },
+        {
+          "id": "b",
+          "text": "Permuter deux des trois phases"
+        },
+        {
+          "id": "c",
+          "text": "Décaler les trois phases d'une borne"
+        },
+        {
+          "id": "d",
+          "text": "Passer d'étoile en triangle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Permuter deux phases inverse le sens du champ tournant, donc du rotor. Un décalage circulaire des trois fils garde l'ordre des phases, et le couplage ne fixe pas le sens.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "La plaque d'un moteur porte : 230/400 V ; 1,1 kW ; 1435 tr/min ; cos φ = 0,81. Associe chaque indication à sa signification.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "230/400 V"
+        },
+        {
+          "id": "l2",
+          "text": "1,1 kW"
+        },
+        {
+          "id": "l3",
+          "text": "1435 tr/min"
+        },
+        {
+          "id": "l4",
+          "text": "0,81"
+        },
+        {
+          "id": "r1",
+          "text": "Facteur de puissance"
+        },
+        {
+          "id": "r2",
+          "text": "Tensions nominales du moteur"
+        },
+        {
+          "id": "r3",
+          "text": "Vitesse de rotation du rotor"
+        },
+        {
+          "id": "r4",
+          "text": "Puissance utile sur l'arbre"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La paire de tensions sert au choix du couplage ; la puissance de la plaque est la puissance utile ; la vitesse est celle du rotor ; cos φ est sans unité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un moteur marqué 230 V / 400 V doit fonctionner sur un réseau 133 V / 230 V (tension simple / tension composée). Quel couplage choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étoile, car chaque enroulement doit recevoir 133 V"
+        },
+        {
+          "id": "b",
+          "text": "Étoile, car la plaque indique aussi 400 V"
+        },
+        {
+          "id": "c",
+          "text": "Triangle, car chaque enroulement doit recevoir 400 V"
+        },
+        {
+          "id": "d",
+          "text": "Triangle, car chaque enroulement doit recevoir 230 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un enroulement supporte 230 V, la plus petite tension de la plaque. C'est la tension composée de ce réseau, que le couplage triangle applique à chaque enroulement.",
+      "difficulty": 2
+    }
+  ]
+}

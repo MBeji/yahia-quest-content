@@ -1,0 +1,250 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 2 ⭐⭐⭐⭐ : encadrements de e^(−x), point d'inflexion de e^(−1/x), aires et somme d'aires",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 30,
+  "questions": [
+    {
+      "prompt": "Pour x ≥ 0, quelle démarche établit l'encadrement 1 − x ≤ e^(−x) ≤ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−x) ≤ e⁰ ; la courbe de x ↦ e^(−x) est au-dessous de sa tangente y = 1 − x"
+        },
+        {
+          "id": "b",
+          "text": "e^(−x) ≤ e⁰ ; la courbe de x ↦ e^(−x) est au-dessus de sa tangente y = 1 − x"
+        },
+        {
+          "id": "c",
+          "text": "e^(−x) ≤ e⁰ ; les fonctions x ↦ e^(−x) et x ↦ 1 − x sont toutes deux décroissantes"
+        },
+        {
+          "id": "d",
+          "text": "e^(−x) ≥ e⁰ ; la courbe de x ↦ e^(−x) est au-dessus de sa tangente y = 1 − x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≥ 0, −x ≤ 0 donc e^(−x) ≤ 1. La tangente en 0 a pour équation y = 1 − x, et h(x) = e^(−x) − 1 + x vérifie h(0) = 0, h′(x) = 1 − e^(−x) ≥ 0 : h ≥ 0.\nL'erreur classique : se tromper sur la position de la courbe par rapport à sa tangente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout t ≥ 0, on a 1 − t ≤ e^(−t) ≤ 1. En intégrant sur [0 ; x], avec x ≥ 0, quel encadrement de 1 − e^(−x) obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − x ≤ 1 − e^(−x) ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "x − x² ≤ 1 − e^(−x) ≤ x"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ 1 − e^(−x) ≤ x − x²/2"
+        },
+        {
+          "id": "d",
+          "text": "x − x²/2 ≤ 1 − e^(−x) ≤ x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "∫ de 0 à x de (1 − t) dt = x − x²/2, ∫ de 0 à x de e^(−t) dt = 1 − e^(−x) et ∫ de 0 à x de 1 dt = x. L'ordre est conservé car 0 ≤ x.\nL'erreur classique : garder les bornes de départ sans les intégrer, ou primitiver t en t².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = e^(−1/x) si x > 0 et f(0) = 0, de courbe C. Quelle est la limite de f en +∞, et le nombre dérivé de f à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limite 1 en +∞, et f′(0) = 0 à droite"
+        },
+        {
+          "id": "b",
+          "text": "Limite 0 en +∞, et f′(0) = 0 à droite"
+        },
+        {
+          "id": "c",
+          "text": "Limite 1 en +∞, et f′(0) = 1 à droite"
+        },
+        {
+          "id": "d",
+          "text": "Limite +∞ en +∞, et f non dérivable en 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En +∞, −1/x → 0 donc f → e⁰ = 1. En 0⁺, avec X = 1/x → +∞ : f(x)/x = X e^(−X) → 0. La courbe admet en O une demi-tangente horizontale.\nL'erreur classique : confondre la limite de l'exposant avec celle de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = e^(−1/x) si x > 0 et f(0) = 0, de courbe C. On a f″(x) = (1 − 2x) e^(−1/x) / x⁴ pour x > 0. Pourquoi le point I(1/2 ; 1/e²) est-il un point d'inflexion de C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′ s'annule en 1/2 en changeant de signe, et f(1/2) = e^(−2)"
+        },
+        {
+          "id": "b",
+          "text": "f″ est positive de part et d'autre de 1/2, et f(1/2) = e^(−2)"
+        },
+        {
+          "id": "c",
+          "text": "f″ s'annule en 1/2 en changeant de signe, et f(1/2) = e^(−2)"
+        },
+        {
+          "id": "d",
+          "text": "f change de signe en 1/2, et f″(1/2) = e^(−2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le signe de f″ est celui de 1 − 2x : positif avant 1/2, négatif après. Ce changement de signe caractérise un point d'inflexion, d'ordonnée f(1/2) = e^(−2).\nL'erreur classique : confondre avec un extremum, qui demande un changement de signe de f′.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = e^(−1/x) si x > 0 et f(0) = 0, de courbe C. On a f′(x) = e^(−1/x)/x² pour x > 0. Quelle est l'équation de la tangente T à C au point I d'abscisse 1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (4x + 1)/e²"
+        },
+        {
+          "id": "b",
+          "text": "y = (x + 1)/(2e²)"
+        },
+        {
+          "id": "c",
+          "text": "y = (4x − 2)/e²"
+        },
+        {
+          "id": "d",
+          "text": "y = (4x − 1)/e²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(1/2) = 4e^(−2) et f(1/2) = e^(−2). Donc y = 4e^(−2)(x − 1/2) + e^(−2) = (4x − 1)/e². T coupe (Ox) au point d'abscisse 1/4.\nL'erreur classique : oublier d'ajouter f(1/2), ou diviser par x² au mauvais endroit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe Γ de x ↦ e^(−x) est tracée. On veut placer le point I(1/2 ; 1/e²) de la courbe de f(x) = e^(−1/x). Comment obtenir son ordonnée à partir de Γ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est l'ordonnée du point de Γ d'abscisse 1/2"
+        },
+        {
+          "id": "b",
+          "text": "C'est l'ordonnée du point de Γ d'abscisse 2"
+        },
+        {
+          "id": "c",
+          "text": "C'est l'abscisse du point de Γ d'ordonnée 2"
+        },
+        {
+          "id": "d",
+          "text": "C'est l'ordonnée du point de Γ d'abscisse −2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1/e² = e^(−2) : c'est l'image de 2 par x ↦ e^(−x). Plus généralement f(x) = e^(−1/x) est l'ordonnée du point de Γ d'abscisse 1/x.\nL'erreur classique : lire Γ à l'abscisse 1/2, ce qui donne e^(−1/2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit Aₖ l'aire du domaine limité par la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1, k entier non nul. En utilisant u − u²/2 ≤ 1 − e^(−u) ≤ u pour u ≥ 0, quel encadrement de Aₖ obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln((k+1)/k) − (1/2)(1/(k+1) − 1/k) ≤ Aₖ ≤ ln((k+1)/k)"
+        },
+        {
+          "id": "b",
+          "text": "ln(k+1) − (1/2)(1/k²) ≤ Aₖ ≤ ln(k+1)"
+        },
+        {
+          "id": "c",
+          "text": "ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k)"
+        },
+        {
+          "id": "d",
+          "text": "1/k − 1/(2k²) ≤ Aₖ ≤ 1/k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f < 1, donc Aₖ = ∫ de k à k+1 de (1 − e^(−1/x)) dx. Avec u = 1/x : 1/x − 1/(2x²) ≤ 1 − e^(−1/x) ≤ 1/x. On intègre : ∫ dx/x = ln((k+1)/k) et ∫ dx/(2x²) = (1/2)(1/k − 1/(k+1)).\nL'erreur classique : remplacer x par k sans intégrer, ou renverser le terme correctif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit Aₖ l'aire du domaine limité par la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1, k entier non nul. On a ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k). Quelle est la limite de Aₖ quand k tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(k+1)/k → 1 donc ln((k+1)/k) → 0, et 1/k − 1/(k+1) → 0 : les deux bornes tendent vers 0.\nL'erreur classique : oublier que le logarithme du quotient tend vers ln 1 = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, soit Sₙ = A₁ + A₂ + … + Aₙ, où Aₖ est l'aire entre la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1. On a ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k). Quel encadrement de Sₙ obtient-on en sommant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(n+1) − (1/2)(1/n − 1/(n+1)) ≤ Sₙ ≤ ln(n+1)"
+        },
+        {
+          "id": "b",
+          "text": "ln(n+1) − (1/2)(1 − 1/(n+1)) ≤ Sₙ ≤ ln(n+1)"
+        },
+        {
+          "id": "c",
+          "text": "ln((n+1)/n) − (1/2)(1 − 1/(n+1)) ≤ Sₙ ≤ ln((n+1)/n)"
+        },
+        {
+          "id": "d",
+          "text": "n ln 2 − n/4 ≤ Sₙ ≤ n ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux sommes sont télescopiques : la somme des ln(k+1) − ln k vaut ln(n+1), et celle des 1/k − 1/(k+1) vaut 1 − 1/(n+1). Sₙ est l'aire entre la courbe, y = 1, x = 1 et x = n + 1.\nL'erreur classique : ne garder que le dernier terme, ou multiplier le premier par n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, soit Sₙ = A₁ + A₂ + … + Aₙ, où Aₖ est l'aire entre la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1. On sait que ln(n+1) − 1/2 ≤ Sₙ ≤ ln(n+1) pour tout n ≥ 1. Que valent les limites de Sₙ et de Sₙ/ln n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ → +∞ et Sₙ/ln n → 0"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ → 1/2 et Sₙ/ln n → 0"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ → +∞ et Sₙ/ln n → 1"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ → +∞ et Sₙ/ln n → +∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La minoration donne Sₙ → +∞. Ensuite ln(n+1)/ln n = 1 + ln(1 + 1/n)/ln n → 1 et (1/2)/ln n → 0 : par les gendarmes, Sₙ/ln n → 1.\nL'erreur classique : déduire de Aₖ → 0 que la somme reste bornée.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 2 ⭐⭐⭐ : fonction ln(1 − √x), réciproque, demi-tangentes et calcul d'aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. Quelle est la limite de f(x)/x quand x tend vers 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "−∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit, pour 0 < x < 1 :\nf(x)/x = [ln(1 − √x)/(−√x)] × (−1/√x).\nAvec X = −√x → 0, ln(1 + X)/X → 1, tandis que −1/√x → −∞. Le produit tend donc vers −∞.\nL'erreur classique : remplacer ln(1 − √x) par −x au voisinage de 0 et conclure −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. On a f(0) = 0 et f(x)/x tend vers −∞ quand x tend vers 0⁺. Que présente la courbe C au point O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une demi-tangente verticale dirigée vers le haut"
+        },
+        {
+          "id": "b",
+          "text": "Une demi-tangente horizontale portée par (Ox)"
+        },
+        {
+          "id": "c",
+          "text": "Une asymptote verticale d'équation x = 0, à droite"
+        },
+        {
+          "id": "d",
+          "text": "Une demi-tangente verticale dirigée vers le bas"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x)/x est le taux d'accroissement de f en 0. Sa limite est infinie : f n'est pas dérivable à droite en 0 et C admet en O une demi-tangente verticale. Comme f(x) < 0 pour x > 0, elle est dirigée vers le bas.\nL'erreur classique : parler d'asymptote alors que f est définie en 0 et vaut 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. f est continue et strictement décroissante sur [0 ; 1[. Quelle justification montre qu'elle réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0) = 0 et la limite de f(x) quand x tend vers 1⁻ est −∞"
+        },
+        {
+          "id": "b",
+          "text": "f(0) = 1 et la limite de f(x) quand x tend vers 1⁻ est 0"
+        },
+        {
+          "id": "c",
+          "text": "f(0) = 0 et la limite de f(x) quand x tend vers 1⁻ est −1"
+        },
+        {
+          "id": "d",
+          "text": "f(0) = −∞ et la limite de f(x) quand x tend vers 1⁻ est 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une fonction continue et strictement décroissante sur [0 ; 1[ réalise une bijection sur ]lim f en 1⁻ ; f(0)]. Ici f(0) = ln 1 = 0 et, quand x → 1⁻, 1 − √x → 0⁺, donc f(x) → −∞. L'intervalle image est ]−∞ ; 0].\nL'erreur classique : inverser les bornes parce qu'on oublie que f décroît.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. La courbe C de f admet en O une demi-tangente verticale dirigée vers le bas. Quelle est la demi-tangente à Γ en O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Horizontale, dirigée vers les x positifs"
+        },
+        {
+          "id": "b",
+          "text": "Verticale, dirigée vers les y positifs"
+        },
+        {
+          "id": "c",
+          "text": "Horizontale, dirigée vers les x négatifs"
+        },
+        {
+          "id": "d",
+          "text": "Portée par la droite y = x, vers les x négatifs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Γ est symétrique de C par rapport à la droite y = x. Cette symétrie échange les deux coordonnées : le vecteur (0 ; −1), directeur de la demi-tangente à C, devient (−1 ; 0). Γ admet donc en O une demi-tangente horizontale dirigée vers les x négatifs, ce qui concorde avec son ensemble de définition ]−∞ ; 0].\nL'erreur classique : garder le sens « positif » en oubliant que f⁻¹ n'est définie que pour x ≤ 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. Quelle est l'expression de f⁻¹(x) pour x dans ]−∞ ; 0] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(2x) − 1"
+        },
+        {
+          "id": "b",
+          "text": "1 − e^(2x)",
+          "misconceptionTag": "math.alg.carre-difference-ecrit-difference-carres"
+        },
+        {
+          "id": "c",
+          "text": "(e^x + 1)²"
+        },
+        {
+          "id": "d",
+          "text": "(e^x − 1)²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x ≤ 0 et y dans [0 ; 1[ : x = ln(1 − √y) ⟺ 1 − √y = e^x ⟺ √y = 1 − e^x. Comme 1 − e^x ≥ 0, on peut élever au carré : y = (1 − e^x)² = (e^x − 1)².\nContrôle : en x = 0, on trouve 0 = f⁻¹(0).\nL'erreur classique : élever au carré terme à terme et écrire 1 − e^(2x) ou e^(2x) − 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≤ 0, soit g(x) = (e^x − 1)² de courbe Γ. Quelle est, en unités d'aire, l'aire du domaine limité par Γ, l'axe des abscisses et les droites x = −ln 2 et x = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2 − 1/4"
+        },
+        {
+          "id": "b",
+          "text": "ln 2 − 5/8"
+        },
+        {
+          "id": "c",
+          "text": "5/8 + ln 2"
+        },
+        {
+          "id": "d",
+          "text": "ln 2 − 1/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g est positive, donc l'aire est ∫ de −ln 2 à 0 de (e^(2x) − 2e^x + 1) dx = [e^(2x)/2 − 2e^x + x].\nEn 0 : 1/2 − 2 = −3/2. En −ln 2 : 1/8 − 1 − ln 2 = −7/8 − ln 2.\nDifférence : −3/2 + 7/8 + ln 2 = ln 2 − 5/8 ≈ 0,068.\nL'erreur classique : primitiver e^(2x) en e^(2x) sans le facteur 1/2, ou mal soustraire la valeur en −ln 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. On a f(1/4) = −ln 2. Sachant que l'aire entre Γ, l'axe des abscisses et les droites x = −ln 2 et x = 0 vaut A = ln 2 − 5/8, quelle relation donne I = ∫ de 0 à 1/4 de ln(1 − √x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = (ln 2)/4 − A"
+        },
+        {
+          "id": "b",
+          "text": "I = −A"
+        },
+        {
+          "id": "c",
+          "text": "I = A − (ln 2)/4"
+        },
+        {
+          "id": "d",
+          "text": "I = A + (ln 2)/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans le rectangle de côtés 1/4 et ln 2, la symétrie d'axe y = x transforme le domaine compris entre C et l'axe (Ox), pour x dans [0 ; 1/4], en la partie du rectangle [−ln 2 ; 0] × [0 ; 1/4] située au-dessus de Γ. Son aire est (ln 2)/4 − A. Comme f ≤ 0, I est l'opposé de cette aire :\nI = A − (ln 2)/4.\nL'erreur classique : croire que la symétrie donne directement I = −A, sans tenir compte du rectangle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On a ∫ de 0 à 1/4 de ln(1 − √x) dx = A − (ln 2)/4, avec A = ln 2 − 5/8. Quelle est la valeur de cette intégrale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ln 2)/4 − 5/8"
+        },
+        {
+          "id": "b",
+          "text": "(5 ln 2)/4 − 5/8"
+        },
+        {
+          "id": "c",
+          "text": "5/8 − (3 ln 2)/4"
+        },
+        {
+          "id": "d",
+          "text": "(ln 2)/4 − 5/8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A − (ln 2)/4 = ln 2 − (ln 2)/4 − 5/8 = (3 ln 2)/4 − 5/8 ≈ −0,105. Le signe est bien négatif, comme l'intégrande sur ]0 ; 1/4].\nL'erreur classique : ajouter (ln 2)/4 au lieu de le retrancher, ou changer le signe du résultat.",
+      "difficulty": 3
+    }
+  ]
+}

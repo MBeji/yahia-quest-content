@@ -1,0 +1,139 @@
+{
+  "title": "⭐ Exercice : lire la loi, l'électrode à hydrogène et les conventions",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La pile Al | Al³⁺ || Au³⁺ | Au met en jeu deux ions de charge 3+. Dans la loi E = E° − a·log Π à 25 °C, que vaut le coefficient a, en volts ?",
+      "answerKey": {
+        "value": 0.02,
+        "tolerance": 0.001,
+        "unit": "V"
+      },
+      "explanation": "Chaque couple échange n = 3 électrons : a = 0,06/n = 0,06/3 = 0,02 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pile met en jeu deux couples. À courant nul, le potentiel d'électrode du couple de droite est E_D = −0,30 V et celui du couple de gauche E_G = −0,80 V. Que vaut la f.é.m. E de la pile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,50 V",
+          "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
+        },
+        {
+          "id": "b",
+          "text": "−1,10 V"
+        },
+        {
+          "id": "c",
+          "text": "+0,50 V"
+        },
+        {
+          "id": "d",
+          "text": "+1,10 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = E_D − E_G = −0,30 − (−0,80) = +0,50 V. La soustraction inverse donne −0,50 V ; les valeurs ±1,10 V proviennent d'une addition des deux potentiels.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans la demi-pile à hydrogène, la lame de platine est « platinée », c'est-à-dire couverte d'une couche poreuse. À quoi sert cette couche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À libérer des ions platine qui oxydent le dihydrogène"
+        },
+        {
+          "id": "b",
+          "text": "À fixer le dihydrogène et faciliter les échanges d'électrons"
+        },
+        {
+          "id": "c",
+          "text": "À maintenir la concentration des ions H₃O⁺ égale à 1 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "À remplacer le pont salin en laissant passer les ions"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La couche poreuse retient le dihydrogène à la surface du métal et favorise le transfert d'électrons. Le platine est inattaquable : il ne libère pas d'ions, ne règle pas la concentration de l'acide et ne joue pas le rôle d'un pont salin.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile M₂ | M₂ⁿ⁺ (1,0·10⁻⁴ mol·L⁻¹) || M₁ⁿ⁺ (1,0·10⁻² mol·L⁻¹) | M₁, de f.é.m. standard E° = 0,40 V, indique 0,46 V à 25 °C. Déterminer le nombre n d'électrons échangés.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Π = [M₂ⁿ⁺]/[M₁ⁿ⁺] = 10⁻², donc log Π = −2. La loi donne 0,46 = 0,40 + (0,06/n) × 2, soit 0,12/n = 0,06 et n = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la pile M₂ | M₂ⁿ⁺ || M₁ⁿ⁺ | M₁, on ajoute de l'eau dans le seul compartiment de droite. Comment évolue la f.é.m. ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente, car Π diminue",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste égale, car E° ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "Elle s'annule, car la pile est usée"
+        },
+        {
+          "id": "d",
+          "text": "Elle diminue, car Π augmente"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Π = [M₂ⁿ⁺]/[M₁ⁿ⁺] : diluer à droite abaisse le dénominateur, donc Π augmente et E = E° − (0,06/n) log Π diminue. E° reste fixe, mais E dépend aussi de Π. Une dilution ne met pas la pile à l'équilibre.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur la référence des potentiels.",
+      "options": [
+        {
+          "id": "a",
+          "text": "E°(H₃O⁺/H₂) est égal à 0 V."
+        },
+        {
+          "id": "b",
+          "text": "Le potentiel d'électrode d'un couple se mesure avec l'E.N.H. placée à gauche."
+        },
+        {
+          "id": "c",
+          "text": "L'E.N.H. impose P(H₂) = 1 atm et [H₃O⁺] = 1 mol·L⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "E° d'un couple double si l'on écrit son équation avec deux fois plus d'électrons."
+        },
+        {
+          "id": "e",
+          "text": "Un couple à E° positif a un réducteur plus fort que H₂."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "L'E.N.H., demi-pile H₃O⁺/H₂ sous 1 atm avec [H₃O⁺] = 1 mol·L⁻¹, se place à gauche, et E°(H₃O⁺/H₂) = 0 V. E° ne dépend pas de l'écriture de l'équation. Un E° positif signale un oxydant plus fort que H₃O⁺, donc un réducteur plus faible que H₂.",
+      "difficulty": 2
+    }
+  ]
+}

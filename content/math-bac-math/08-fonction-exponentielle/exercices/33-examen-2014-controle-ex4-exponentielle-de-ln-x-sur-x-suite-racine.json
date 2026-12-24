@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 4 ⭐⭐⭐ : fonction e^((ln x)/x) prolongée en 0, variations, construction et suite de racines n-ièmes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 33,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (ln x)/x. Quelle est sa dérivée, et quel est son sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (ln x − 1)/x² : décroissante sur ]0 ; e], croissante ensuite"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (1 − ln x)/x² : croissante sur ]0 ; e], décroissante ensuite"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (1 − ln x)/x² : croissante sur ]0 ; 1], décroissante ensuite"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1/x : croissante sur ]0 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = [(1/x) × x − ln x]/x² = (1 − ln x)/x², du signe de 1 − ln x, positif si x < e. Le maximum est f(e) = 1/e.\nL'erreur classique : dériver numérateur et dénominateur séparément, ou annuler f′ en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. Pourquoi g est-elle continue à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ln x)/x tend vers 0 en 0⁺, donc g(x) tend vers 0 = g(0)"
+        },
+        {
+          "id": "b",
+          "text": "(ln x)/x tend vers +∞ en 0⁺, donc g(x) tend vers 0 = g(0)"
+        },
+        {
+          "id": "c",
+          "text": "x ln x tend vers 0 en 0⁺, donc g(x) tend vers 0 = g(0)"
+        },
+        {
+          "id": "d",
+          "text": "(ln x)/x tend vers −∞ en 0⁺, donc g(x) tend vers 0 = g(0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En 0⁺, ln x → −∞ et 1/x → +∞ : (ln x)/x → −∞, sans forme indéterminée. Alors e^X → 0 quand X → −∞.\nL'erreur classique : appliquer à (ln x)/x la limite de x ln x, ou celle de (ln x)/x en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. Quelle est la limite de g(x)/x quand x tend vers 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "e"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g(x)/x = e^((ln x)/x − ln x) = e^((1/x − 1) ln x). En 0⁺, 1/x − 1 → +∞ et ln x → −∞ : l'exposant tend vers −∞, donc g(x)/x → 0. Ainsi g est dérivable à droite en 0 et son nombre dérivé y est nul.\nL'erreur classique : croire que le quotient de deux quantités qui tendent vers 0 vaut 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. Quel est le tableau de variation de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croît de 0 à e^(1/e) sur [0 ; e], puis décroît vers 0"
+        },
+        {
+          "id": "b",
+          "text": "Croît de 0 à 1/e sur [0 ; e], puis décroît vers 0"
+        },
+        {
+          "id": "c",
+          "text": "Croît de 0 à e^(1/e) sur [0 ; e], puis décroît vers 1"
+        },
+        {
+          "id": "d",
+          "text": "Décroît de 1 à e^(1/e) sur [0 ; e], puis croît vers +∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′(x) = f′(x) g(x) avec f(x) = (ln x)/x : g a les variations de f. g(e) = e^(1/e) et, en +∞, (ln x)/x → 0 donc g(x) → e⁰ = 1.\nL'erreur classique : donner pour g les valeurs et la limite de f, sans appliquer l'exponentielle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre la courbe C_f de f(x) = (ln x)/x et celle de l'exponentielle. On veut placer A(e ; g(e)), où g(x) = e^(f(x)). Comment obtenir g(e) graphiquement ?\n\n<svg viewBox=\"0 0 320 230\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 150 H310 M60 225 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"20.0,135.3 22.9,134.2 25.7,133.0 28.6,131.8 31.5,130.4 34.3,128.9 37.2,127.4 40.1,125.7 42.9,123.9 45.8,122.0 48.7,119.9 51.5,117.6 54.4,115.2 57.3,112.6 60.1,109.9 63.0,106.9 65.9,103.7 68.7,100.2 71.6,96.5 74.5,92.6 77.3,88.3 80.2,83.7 83.1,78.8 85.9,73.5 88.8,67.8 91.7,61.7 94.5,55.2 97.4,48.1 100.3,40.5 103.1,32.4 106.0,23.7\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polyline points=\"84.0,184.1 87.6,171.5 91.2,162.7 94.8,156.4 98.4,151.7 102.0,148.1 105.6,145.4 109.2,143.3 112.8,141.6 116.4,140.3 120.0,139.2 123.6,138.3 127.2,137.6 130.8,137.1 134.4,136.7 138.0,136.3 141.6,136.0 145.2,135.8 148.8,135.6 152.4,135.5 156.0,135.4 159.6,135.3 163.2,135.3 166.8,135.3 170.4,135.3 174.0,135.3 177.6,135.3 181.2,135.4 184.8,135.4 188.4,135.5 192.0,135.5 195.6,135.6 199.2,135.7 202.8,135.7 206.4,135.8 210.0,135.9 213.6,136.0 217.2,136.1 220.8,136.2 224.4,136.2 228.0,136.3 231.6,136.4 235.2,136.5 238.8,136.6 242.4,136.7 246.0,136.8 249.6,136.9 253.2,137.0 256.8,137.0 260.4,137.1 264.0,137.2 267.6,137.3 271.2,137.4 274.8,137.5 278.4,137.6 282.0,137.6 285.6,137.7 289.2,137.8 292.8,137.9 296.4,138.0 300.0,138.1\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\"/><path d=\"M100 150 v-4 M169 150 v-4 M60 110 h4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g font-size=\"12\" fill=\"#0f172a\"><text x=\"97\" y=\"165\">1</text><text x=\"166\" y=\"165\">e</text><text x=\"48\" y=\"114\">1</text><text x=\"112\" y=\"30\" fill=\"#b45309\">y = e^x</text><text x=\"262\" y=\"124\" fill=\"#0f6e56\">C_f</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire e^e sur la courbe de exp, puis l'image de ce nombre par f"
+        },
+        {
+          "id": "b",
+          "text": "Lire f(e) sur C_f : ce nombre est directement l'ordonnée du point A"
+        },
+        {
+          "id": "c",
+          "text": "Lire e^1 sur la courbe de exp, puis diviser ce nombre par e"
+        },
+        {
+          "id": "d",
+          "text": "Lire f(e) sur C_f, puis l'image de ce nombre par l'exponentielle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g = exp ∘ f : on lit d'abord b = f(e) sur C_f, on reporte b en abscisse (à l'aide de la droite y = x ou du compas), puis on lit e^b sur la courbe de exp.\nL'erreur classique : composer dans l'autre ordre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. On a g′(x) = g(x)(1 − ln x)/x². Quelle est la tangente à C_g au point d'abscisse 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 1"
+        },
+        {
+          "id": "b",
+          "text": "y = x"
+        },
+        {
+          "id": "c",
+          "text": "y = x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(1) = e⁰ = 1 et g′(1) = 1 × 1/1 = 1. La tangente a pour équation y = 1 × (x − 1) + 1 = x.\nL'erreur classique : prendre g(1) = 0, qui est la valeur de f(1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) définie par u₁ = 1 et, pour n ≥ 2, uₙ = g(n), où g(x) = e^((ln x)/x). Quelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand n → +∞, (ln n)/n → 0 par croissances comparées, donc uₙ = e^((ln n)/n) → e⁰ = 1. Ici uₙ est la racine n-ième de n.\nL'erreur classique : donner la limite 0 de l'exposant pour celle de la suite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x > 0, soit g(x) = e^((ln x)/x), croissante sur ]0 ; e] et décroissante sur [e ; +∞[. Pour quel entier n non nul la racine n-ième de n est-elle maximale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 3"
+        },
+        {
+          "id": "b",
+          "text": "n = 2"
+        },
+        {
+          "id": "c",
+          "text": "n = 4"
+        },
+        {
+          "id": "d",
+          "text": "n = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La racine n-ième de n est e^((ln n)/n) = g(n). Sur les entiers, le maximum est atteint en 2 ou en 3, qui encadrent e. On compare √2 et la racine cubique de 3 en élevant à la puissance 6 : 2³ = 8 < 3² = 9. Le maximum est atteint pour n = 3.\nL'erreur classique : choisir 2 sans comparer à 3.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Concentrations, courbes et précipités",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Du précipité d'hydroxyde de cuivre (II) est en équilibre avec sa solution : Cu(OH)₂(sd) ⇄ Cu²⁺ + 2 HO⁻. On ajoute quelques gouttes de soude concentrée. Comment se comparent les concentrations du nouvel équilibre à celles de l'ancien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Cu²⁺] plus faible et [HO⁻] plus forte"
+        },
+        {
+          "id": "b",
+          "text": "[Cu²⁺] plus faible et [HO⁻] revenue à sa valeur",
+          "misconceptionTag": "phys.eq.perturbation-annulee"
+        },
+        {
+          "id": "c",
+          "text": "[Cu²⁺] plus forte et [HO⁻] plus forte"
+        },
+        {
+          "id": "d",
+          "text": "[Cu²⁺] plus forte et [HO⁻] revenue à sa valeur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La soude apporte des ions HO⁻ : la réponse est la réaction inverse, qui en consomme et forme du précipité, donc [Cu²⁺] baisse. La réponse ne fait qu'atténuer la variation : [HO⁻] reste au-dessus de son ancienne valeur ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'équilibre PCl₅(g) ⇄ PCl₃(g) + Cl₂(g) contient 0,40 mol de PCl₅, 0,20 mol de PCl₃ et 0,35 mol de Cl₂. On ajoute 0,25 mol de PCl₃ à température et volume constants. Au nouvel équilibre, la quantité totale de gaz vaut 1,10 mol. Calculer la quantité de Cl₂, en mol (à 10⁻² près).",
+      "answerKey": {
+        "value": 0.25,
+        "tolerance": 0.005
+      },
+      "explanation": "Juste après l'ajout : 0,40 mol de PCl₅, 0,45 mol de PCl₃ et 0,35 mol de Cl₂, soit 1,20 mol. L'ajout d'un produit fait se produire la réaction inverse, d'avancement x, et la quantité totale vaut 1,20 − x. Donc x = 0,10 mol et n(Cl₂) = 0,35 − 0,10 = 0,25 mol ✓. Contrôle : n(PCl₃) = 0,35, n(PCl₅) = 0,50 et 0,35 × 0,25 / 0,50 = 0,20 × 0,35 / 0,40.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le système Cl₂(g) ⇄ 2 Cl(g) est à l'équilibre. À température constante, on divise son volume par 2 et l'on attend le nouvel équilibre. Par rapport à l'ancien, quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité de Cl est plus petite"
+        },
+        {
+          "id": "b",
+          "text": "La concentration de Cl est plus petite"
+        },
+        {
+          "id": "c",
+          "text": "La concentration de Cl₂ est plus grande"
+        },
+        {
+          "id": "d",
+          "text": "La constante K est plus petite"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La compression favorise la réaction inverse : la quantité de Cl diminue ✓ et celle de Cl₂ augmente, dans un volume deux fois plus petit : [Cl₂] est plus grande ✓. Comme K = [Cl]²/[Cl₂] ne change pas à température constante et que [Cl₂] a augmenté, [Cl] est lui aussi plus grand qu'avant, bien que la quantité de Cl soit plus petite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour CO(g) + 2 H₂(g) ⇄ CH₃OH(g), la courbe donne la fonction des concentrations Π au cours du temps, à température constante. Une perturbation unique est appliquée en t₁. Laquelle ?\n\n<svg viewBox=\"0 0 340 220\"><title>Fonction des concentrations en fonction du temps avec un saut en t₁</title><line x1=\"40\" y1=\"180\" x2=\"322\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"326,180 318,176 318,184\" fill=\"#0f172a\"/><polygon points=\"40,16 36,24 44,24\" fill=\"#0f172a\"/><text x=\"320\" y=\"198\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">t</text><text x=\"48\" y=\"20\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Π</text><line x1=\"40\" y1=\"145\" x2=\"316\" y2=\"145\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"34\" y=\"149\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">K</text><line x1=\"120\" y1=\"180\" x2=\"120\" y2=\"30\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 4\"/><text x=\"120\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">t₁</text><polyline points=\"40,145 120,145 120,40 140,77 160,101 180,116 200,126 220,133 250,139 280,142 316,144\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une compression, qui divise le volume par 2"
+        },
+        {
+          "id": "b",
+          "text": "Un ajout de CO, sans variation de volume"
+        },
+        {
+          "id": "c",
+          "text": "Une détente, qui multiplie le volume par 2"
+        },
+        {
+          "id": "d",
+          "text": "Un refroidissement, à pression constante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Π saute au-dessus de K puis revient à la même valeur K. Or Π = [CH₃OH] / ([CO]·[H₂]²) : si le volume double, chaque concentration est divisée par 2 et Π est multipliée par 4 ✓. Une compression ou un ajout de CO ferait au contraire baisser Π, et un changement de température modifierait K : Π ne reviendrait pas à la même ligne.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange à l'équilibre contient 0,20 mol d'acide éthanoïque, 0,45 mol d'éthanol, 0,60 mol d'ester et 0,60 mol d'eau (K = 4,0, pour l'estérification). On ajoute 0,25 mol d'acide, à température et volume constants. Calculer la quantité d'ester au nouvel équilibre, en mol (à 10⁻² près).",
+      "answerKey": {
+        "value": 0.7,
+        "tolerance": 0.005
+      },
+      "explanation": "Après l'ajout, il y a 0,45 mol d'acide et 0,45 mol d'alcool ; la réaction directe se produit, d'avancement x, et le volume se simplifie : K = (0,60 + x)² / (0,45 − x)² = 4,0. En prenant la racine carrée, 0,60 + x = 2,0 × (0,45 − x), soit x = 0,10 mol. L'ester vaut 0,60 + 0,10 = 0,7 mol, soit 0,70 mol ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Du précipité de Cu(OH)₂ est en équilibre avec sa solution : Cu(OH)₂(sd) ⇄ Cu²⁺ + 2 HO⁻, de constante K = [Cu²⁺]·[HO⁻]² (le solide n'apparaît pas dans Π). On dilue 2 fois la solution sans enlever de précipité. Que vaut Π juste après, et que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π = K/4 : du précipité se dissout",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "b",
+          "text": "Π = K/4 : du précipité se forme"
+        },
+        {
+          "id": "c",
+          "text": "Π = K/8 : du précipité se forme"
+        },
+        {
+          "id": "d",
+          "text": "Π = K/8 : du précipité se dissout"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque concentration ionique est divisée par 2 : Π = ([Cu²⁺]/2)·([HO⁻]/2)² = K/8 ✓. Π < K : le système évolue dans le sens direct et le précipité se dissout en partie jusqu'à ce que Π redevienne égale à K. La valeur K/4 oublie que [HO⁻] est au carré.",
+      "difficulty": 3
+    }
+  ]
+}

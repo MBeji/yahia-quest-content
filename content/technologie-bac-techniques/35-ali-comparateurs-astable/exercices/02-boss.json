@@ -1,0 +1,132 @@
+{
+  "title": "⚔️ Mission boss ⭐⭐⭐ : seuils, cycles et mémoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "144-149, 154-155",
+    "items": [
+      "Activités 10, 11 et 12",
+      "Résumé (double seuils, astable)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Comparateur à hystérésis inverseur (Ve sur e−) à A.L.I. idéal : R1 = 6 kΩ entre e+ et la masse, R2 = 9 kΩ entre la sortie et e+, alimentation ±15 V. Calculer le seuil haut Vh, en volts.",
+      "answerKey": {
+        "value": 6,
+        "unit": "V"
+      },
+      "explanation": "Vh = Vsat × R1/(R1 + R2) = 15 × 6/15 = 6 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un comparateur à hystérésis inverseur (Ve sur e−) a les seuils Vh = +2,4 V et Vb = −2,4 V, alimentation ±12 V. Ve part de −5 V puis monte jusqu'à +1 V et s'y arrête. Que vaut la sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−12 V"
+        },
+        {
+          "id": "b",
+          "text": "+12 V"
+        },
+        {
+          "id": "c",
+          "text": "0 V"
+        },
+        {
+          "id": "d",
+          "text": "+2,4 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À −5 V la sortie vaut +12 V. Le seuil haut +2,4 V n'est pas atteint à +1 V : la sortie garde son état.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Comparateur à hystérésis non inverseur : R1 = 4 kΩ entre Ve et e+, R2 = 10 kΩ entre la sortie et e+, e− à la masse, alimentation ±15 V. Calculer le seuil bas Vb, en volts (avec son signe).",
+      "answerKey": {
+        "value": -6,
+        "unit": "V"
+      },
+      "explanation": "Vb = −Vsat × R1/R2 = −15 × 4/10 = −6 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un comparateur a ce cycle Vs = f(Ve), Ve en volts, parcouru dans le sens des flèches. Quel montage est-ce ?\n<svg viewBox=\"0 0 340 200\"><title>Cycle d'hystérésis relevé sur un montage</title><polyline points=\"30 100 315 100\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"170 190 170 15\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"318\" y=\"94\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><text x=\"176\" y=\"18\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text><polyline points=\"40 160 225 160 225 40 305 40\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"225 40 115 40 115 160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"201 160 191 155 191 165\" fill=\"#1d4ed8\"/><polygon points=\"225 69 220 79 230 79\" fill=\"#1d4ed8\"/><polygon points=\"139 40 149 35 149 45\" fill=\"#1d4ed8\"/><polygon points=\"115 131 110 121 120 121\" fill=\"#1d4ed8\"/><text x=\"110\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−3</text><text x=\"230\" y=\"115\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">+3</text><text x=\"164\" y=\"34\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">+12</text><text x=\"164\" y=\"176\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">−12</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inverseur à simple seuil, de seuil égal à +3 V"
+        },
+        {
+          "id": "b",
+          "text": "Non inverseur à simple seuil, de seuil égal à −3 V"
+        },
+        {
+          "id": "c",
+          "text": "Inverseur à hystérésis, de seuils −3 V et +3 V"
+        },
+        {
+          "id": "d",
+          "text": "Non inverseur à hystérésis, de seuils −3 V et +3 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Deux seuils donnent une hystérésis. La sortie monte à +12 V quand Ve croissant atteint +3 V : le montage est non inverseur.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un astable à A.L.I. idéal vient de basculer à Vs = +Vsat alors que Vc = Vb. Ordonne la suite des événements d'une période.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie bascule à −Vsat et le seuil sur e+ devient Vb"
+        },
+        {
+          "id": "b",
+          "text": "Le condensateur se charge à travers R et Vc monte"
+        },
+        {
+          "id": "c",
+          "text": "Le condensateur voit une sortie négative et Vc descend"
+        },
+        {
+          "id": "d",
+          "text": "Vc atteint Vh"
+        },
+        {
+          "id": "e",
+          "text": "Vc atteint Vb et la sortie revient à +Vsat"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La sortie haute charge C jusqu'à Vh ; elle bascule, C évolue vers −Vsat jusqu'à Vb, puis la sortie repasse à +Vsat.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un astable délivre le signal ci-dessous (axe du temps en ms). Calculer sa fréquence, en hertz.\n<svg viewBox=\"0 0 340 135\"><title>Signal rectangulaire de sortie d'un astable</title><polyline points=\"30 105 300 105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"30 105 30 10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"40 25 88 25 88 85 160 85 160 25 208 25 208 85 280 85 280 25 295 25\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"40 102 40 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">0</text><polyline points=\"88 102 88 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">2</text><polyline points=\"160 102 160 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">5</text><polyline points=\"208 102 208 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"208\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">7</text><polyline points=\"280 102 280 108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"280\" y=\"122\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">10</text><polyline points=\"88 88 88 102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"160 88 160 102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"208 88 208 102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"280 88 280 102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"320\" y=\"122\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">t (ms)</text><text x=\"36\" y=\"14\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "answerKey": {
+        "value": 200,
+        "unit": "Hz"
+      },
+      "explanation": "La période va de 0 à 5 ms : un état haut de 2 ms puis un état bas de 3 ms. f = 1/0,005 = 200 Hz.",
+      "difficulty": 2
+    }
+  ]
+}

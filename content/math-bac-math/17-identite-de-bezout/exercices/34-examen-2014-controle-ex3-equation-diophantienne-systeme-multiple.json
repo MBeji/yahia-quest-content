@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 3 ⭐⭐⭐ : équation de Bézout et système modulo 1111 et 10⁴",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 34,
+  "questions": [
+    {
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 1111x − 10⁴y = 1. Lequel de ces couples est solution de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−9 ; −1)"
+        },
+        {
+          "id": "b",
+          "text": "(9 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(−9 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; −9)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1111 × (−9) − 10⁴ × (−1) = −9999 + 10000 = 1 ✓. Le couple (9 ; 1) donne −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 1111x − 10⁴y = 1. Sachant que (−9 ; −1) en est une solution, quel est l'ensemble des solutions de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(−9 + 1111k ; −1 + 10⁴k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(−9 + 10⁴k ; −1 − 1111k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(−9 + 1111k ; −1 − 10⁴k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(−9 + 10⁴k ; −1 + 1111k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "1111(x + 9) = 10⁴(y + 1). Comme 1111 ∧ 10⁴ = 1, Gauss donne 10⁴ | x + 9, soit x = −9 + 10⁴k, puis y = −1 + 1111k. Vérification : les termes en k s'annulent et il reste −9999 + 10000 = 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi les entiers 1111 et 10⁴ sont-ils premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "car 1111 est impair et 10⁴ est pair"
+        },
+        {
+          "id": "b",
+          "text": "car 1111 × (−9) − 10⁴ × (−1) = 1"
+        },
+        {
+          "id": "c",
+          "text": "car 1111 ne divise pas 10⁴"
+        },
+        {
+          "id": "d",
+          "text": "car 10⁴ ne divise pas 1111"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une combinaison de 1111 et 10⁴ égale à 1 prouve, par l'identité de Bézout, qu'ils sont premiers entre eux. Les autres raisons ne suffisent pas : 15 est impair, 10 est pair, aucun ne divise l'autre, et pourtant 15 ∧ 10 = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers n tels que n ≡ 0 (mod 1111) et n ≡ 1 (mod 10⁴). Pour un tel n, il existe des entiers p et q avec n = 1111p et n = 1 + 10⁴q. Quel couple est solution de l'équation 1111x − 10⁴y = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(q ; p)"
+        },
+        {
+          "id": "b",
+          "text": "(p ; −q)"
+        },
+        {
+          "id": "c",
+          "text": "(−p ; q)"
+        },
+        {
+          "id": "d",
+          "text": "(p ; q)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux écritures désignent le même entier : 1111p = 1 + 10⁴q, soit 1111p − 10⁴q = 1. C'est l'équation avec x = p et y = q.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers n tels que n ≡ 0 (mod 1111) et n ≡ 1 (mod 10⁴). Pour un tel n, on écrit n = 1111p et n = 1 + 10⁴q. Les solutions de 1111x − 10⁴y = 1 sont (−9 + 10⁴k ; −1 + 1111k). Quel est l'ensemble des n cherchés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = −9999 + 11111k, k ∈ ℤ"
+        },
+        {
+          "id": "b",
+          "text": "n = 9999 + 11110000k, k ∈ ℤ"
+        },
+        {
+          "id": "c",
+          "text": "n = −9999 + 11110000k, k ∈ ℤ"
+        },
+        {
+          "id": "d",
+          "text": "n = 11110000 − 9999k, avec k ∈ ℤ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux écritures donnent 1111p − 10⁴q = 1, donc p = −9 + 10⁴k et n = 1111p = −9999 + 11110000k. Réciproquement, un tel n est multiple de 1111 et vaut 1 modulo 10⁴. L'écriture 11110000 − 9999k échange le terme constant et le pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les entiers multiples de 1111 dont le reste modulo 10⁴ vaut 1 sont les n = −9999 + 11110000k, k ∈ ℤ. Quel est le plus petit d'entre eux qui soit un entier naturel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11100001"
+        },
+        {
+          "id": "b",
+          "text": "9999"
+        },
+        {
+          "id": "c",
+          "text": "11110001"
+        },
+        {
+          "id": "d",
+          "text": "22210001"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "k = 0 donne un nombre négatif ; k = 1 donne 11110000 − 9999 = 11100001. Contrôle : 11100001 = 1111 × 9991 et son écriture se termine par 0001 ✓. 22210001 est la solution suivante.",
+      "difficulty": 3
+    }
+  ]
+}

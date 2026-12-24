@@ -1,0 +1,226 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 2 ⭐⭐⭐⭐ : quotient avec exponentielle, position par rapport à une tangente, primitive et aires",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. Quelle est la dérivée de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = e^x (x² − 2x − 6) / x⁴"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = e^x (−x² + 4x − 6) / x⁴"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = e^x (x² − 4x + 6) / x⁴"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (x − 1)e^x / (3x²)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée de (x − 2)e^x est (x − 1)e^x. Alors\nf′(x) = [(x − 1)x³ − 3x²(x − 2)] e^x / x⁶ = e^x (x² − 4x + 6)/x⁴.\nL'erreur classique : dériver numérateur et dénominateur séparément, ou inverser les termes du numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. On sait que f′(x) = e^x (x² − 4x + 6)/x⁴. Quel est le tableau de variation de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît sur ]0 ; +∞[ de −∞ à 0"
+        },
+        {
+          "id": "b",
+          "text": "f décroît sur ]0 ; 2] puis croît sur [2 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "f croît sur ]0 ; 2] puis décroît sur [2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f croît sur ]0 ; +∞[ de −∞ à +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le discriminant de x² − 4x + 6 vaut −8 : ce trinôme est positif, donc f′ > 0. En 0⁺, (x − 2)e^x → −2 et x³ → 0⁺ : f → −∞. En +∞, e^x l'emporte sur les puissances : f → +∞.\nL'erreur classique : chercher un extremum en 2, où c'est f qui s'annule et non f′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. Quelle est l'équation de la tangente Δ à la courbe de f au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (e²/4)(x − 2)"
+        },
+        {
+          "id": "b",
+          "text": "y = (e²/8)(x − 2)"
+        },
+        {
+          "id": "c",
+          "text": "y = (e²/8)x − 2"
+        },
+        {
+          "id": "d",
+          "text": "y = (e²/16)(x − 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(2) = 0 et f′(2) = e² × (4 − 8 + 6)/16 = e²/8. D'où y = (e²/8)(x − 2).\nL'erreur classique : oublier que la tangente s'écrit f′(2)(x − 2) + f(2), ou mal calculer le trinôme en 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ sur ]0 ; +∞[, C_f sa courbe et Δ : y = (e²/8)(x − 2) sa tangente au point d'abscisse 2. La fonction g(x) = e^x / x³ est décroissante sur ]0 ; 3], croissante sur [3 ; +∞[, avec g(2) = e²/8 ; α est la solution de g(x) = e²/8 dans ]3 ; +∞[. On a f(x) − (e²/8)(x − 2) = (x − 2)(g(x) − e²/8). Quelle est la position de C_f par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au-dessous de Δ sur ]0 ; 2[, au-dessus sur ]2 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Au-dessus sur ]0 ; 2[ et sur ]α ; +∞[, au-dessous sur ]2 ; α["
+        },
+        {
+          "id": "c",
+          "text": "Au-dessous de Δ sur ]0 ; α[, au-dessus sur ]α ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Au-dessus de Δ sur ]0 ; α[, au-dessous sur ]α ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur ]0 ; 2[ : x − 2 < 0 et g(x) > e²/8, produit négatif. Sur ]2 ; α[ : x − 2 > 0 et g(x) < e²/8, produit négatif. Sur ]α ; +∞[ : les deux facteurs sont positifs. La courbe touche Δ en 2 sans la traverser, puis la traverse en α.\nL'erreur classique : ne regarder que le signe de x − 2, alors que g(x) − e²/8 change aussi de signe en 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. Pourquoi existe-t-il une unique primitive F de f sur ]0 ; +∞[ telle que F(1) = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue sur ]0 ; +∞[ et la valeur en 1 fixe la constante"
+        },
+        {
+          "id": "b",
+          "text": "f est croissante sur ]0 ; +∞[ et la valeur en 1 fixe la constante"
+        },
+        {
+          "id": "c",
+          "text": "f est continue sur ]0 ; +∞[ et toutes ses primitives valent e en 1"
+        },
+        {
+          "id": "d",
+          "text": "f s'annule en 2, ce qui fixe la constante de toute primitive"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Toute fonction continue sur un intervalle y admet des primitives, qui diffèrent d'une constante. La condition F(1) = e en sélectionne une seule.\nL'erreur classique : croire que la condition est vérifiée par toutes les primitives, ou que la monotonie de f suffit à justifier l'existence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. Que dire des branches infinies de la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Asymptote x = 0 ; branche parabolique de direction (Ox) en +∞"
+        },
+        {
+          "id": "b",
+          "text": "Asymptote x = 0 ; branche parabolique de direction (Oy) en +∞"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote y = 0 ; asymptote oblique de pente e²/8 en +∞"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote x = 0 ; asymptote y = 0 en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En 0⁺, f → −∞ : la droite x = 0 est asymptote. En +∞, f → +∞ et f(x)/x = (x − 2)e^x/x⁴ → +∞ : branche parabolique de direction (Oy).\nL'erreur classique : croire que la puissance x³ l'emporte sur e^x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. Pour t ∈ [1 ; 2[, soit 𝒜(t) l'aire du domaine limité par la courbe de f, l'axe (Ox) et les droites x = t et x = 2. Que vaut 𝒜(t) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(2) − F(t)"
+        },
+        {
+          "id": "b",
+          "text": "F(t) + F(2)"
+        },
+        {
+          "id": "c",
+          "text": "F(t) − F(2)"
+        },
+        {
+          "id": "d",
+          "text": "F(2 − t)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [t ; 2], f(x) ≤ 0 : 𝒜(t) = −∫ de t à 2 de f(x) dx = F(t) − F(2), qui est bien positive.\nL'erreur classique : écrire F(2) − F(t) en oubliant que la courbe est sous l'axe, ce qui donne une aire négative.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. La figure montre la courbe C_F de F et le rectangle ABCD, avec A(1 ; e), B(0 ; e), C(0 ; F(2)) et D(1 ; F(2)). Pourquoi l'aire 𝒜(1), comprise entre la courbe de f, (Ox), x = 1 et x = 2, égale-t-elle celle de ABCD ?\n\n<svg viewBox=\"0 0 320 220\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 190 H310 M40 205 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"40\" y=\"81.3\" width=\"60\" height=\"34.8\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.4\"/><polyline points=\"85.0,39.5 88.0,50.9 91.0,60.5 94.0,68.5 97.0,75.4 100.0,81.3 103.0,86.3 106.0,90.7 109.0,94.5 112.0,97.8 115.0,100.6 118.0,103.2 121.0,105.3 124.0,107.2 127.0,108.9 130.0,110.3 133.0,111.6 136.0,112.6 139.0,113.5 142.0,114.2 145.0,114.8 148.0,115.3 151.0,115.7 154.0,115.9 157.0,116.1 160.0,116.1 163.0,116.1 166.0,115.9 169.0,115.7 172.0,115.4 175.0,115.0 178.0,114.6 181.0,114.1 184.0,113.5 187.0,112.8 190.0,112.0 193.0,111.2 196.0,110.3 199.0,109.4 202.0,108.4 205.0,107.3 208.0,106.1 211.0,104.9 214.0,103.6 217.0,102.2 220.0,100.7 223.0,99.2 226.0,97.6 229.0,95.9 232.0,94.2 235.0,92.3 238.0,90.4 241.0,88.4 244.0,86.3 247.0,84.1 250.0,81.9 253.0,79.5 256.0,77.0 259.0,74.5 262.0,71.8 265.0,69.1 268.0,66.2 271.0,63.2 274.0,60.1 277.0,56.9 280.0,53.5 283.0,50.0 286.0,46.4 289.0,42.7 292.0,38.8 295.0,34.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><g font-size=\"12\" fill=\"#0f172a\"><text x=\"104\" y=\"78.3\">A(1 ; e)</text><text x=\"24\" y=\"85.3\">B</text><text x=\"24\" y=\"120.1\">C</text><text x=\"96\" y=\"131.1\">D</text><text x=\"96\" y=\"204\">1</text><text x=\"156\" y=\"204\">2</text><text x=\"232\" y=\"60\" fill=\"#0f6e56\">C_F</text></g><path d=\"M100 190 v-4 M160 190 v-4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜(1) = e × F(2), et le rectangle a pour côtés e et F(2)"
+        },
+        {
+          "id": "b",
+          "text": "𝒜(1) = e − F(2), et le rectangle a pour côtés 2 et e − F(2)"
+        },
+        {
+          "id": "c",
+          "text": "𝒜(1) = F(2), et le rectangle a pour côtés 1 et F(2)"
+        },
+        {
+          "id": "d",
+          "text": "𝒜(1) = e − F(2), et le rectangle a pour côtés 1 et e − F(2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "𝒜(1) = F(1) − F(2) = e − F(2). Le rectangle a pour largeur AB = 1 et pour hauteur AD = e − F(2) : les deux aires sont égales.\nL'erreur classique : prendre F(2), la distance de D à l'axe, pour la hauteur du rectangle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. F est strictement décroissante sur [1 ; 2], de e à F(2). Un réel t₀ de [1 ; 2[ vérifie F(t₀) − F(2) = (e − F(2))/2. Comment le construit-on à partir de la courbe C_F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est l'abscisse du point de C_F d'ordonnée (e + F(2))/2"
+        },
+        {
+          "id": "b",
+          "text": "C'est l'abscisse du point de C_F d'ordonnée (e − F(2))/2"
+        },
+        {
+          "id": "c",
+          "text": "C'est l'abscisse du point de C_F d'ordonnée e/2"
+        },
+        {
+          "id": "d",
+          "text": "C'est le milieu 3/2 de l'intervalle [1 ; 2]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'égalité donne F(t₀) = F(2) + (e − F(2))/2 = (e + F(2))/2. Ce nombre est entre F(2) et e : F étant continue et strictement décroissante, t₀ existe et il est unique. On coupe C_F par la droite parallèle à (Ox) passant à mi-hauteur du rectangle, on lit t₀, puis on place le point de la courbe de f.\nL'erreur classique : couper à la demi-hauteur mesurée depuis (Ox), ou croire que la moitié de l'aire correspond au milieu de l'intervalle.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "title": "⭐ Exercice : Écrire, lire et inverser Π",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Pour I₂ + 2 S₂O₃²⁻ ⇄ S₄O₆²⁻ + 2 I⁻, en solution aqueuse diluée, quelles affirmations sur la fonction Π sont exactes ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La concentration [I⁻] y figure au numérateur, au carré"
+        },
+        {
+          "id": "b",
+          "text": "La concentration [S₂O₃²⁻] y figure au dénominateur, au carré"
+        },
+        {
+          "id": "c",
+          "text": "La concentration [I₂] y figure au dénominateur, sans exposant écrit"
+        },
+        {
+          "id": "d",
+          "text": "La concentration [I⁻] y figure au numérateur, multipliée par 2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Π = [S₄O₆²⁻][I⁻]² / ([I₂][S₂O₃²⁻]²). Les coefficients deviennent des exposants, jamais des facteurs : on écrit [I⁻]² et non 2[I⁻] ; un coefficient 1 donne un exposant qui ne s'écrit pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction usuelle de NH₃ + H₂O ⇄ NH₄⁺ + OH⁻, en solution aqueuse diluée, ne contient pas [H₂O]. Quelle en est la raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau n'est pas consommée : elle ne réagit pas du tout avec l'ammoniac"
+        },
+        {
+          "id": "b",
+          "text": "L'eau est le solvant : sa concentration reste pratiquement constante"
+        },
+        {
+          "id": "c",
+          "text": "L'eau est un liquide : sa concentration molaire est égale à zéro"
+        },
+        {
+          "id": "d",
+          "text": "L'eau est écrite à gauche : on omet les entités du membre de gauche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans une solution aqueuse diluée, la réaction ne consomme qu'une part infime de l'eau, dont la concentration reste voisine de 55 mol·L⁻¹. On la fait passer dans la constante par convention : Π = [NH₄⁺][OH⁻] / [NH₃].",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour HCOOH + (CH₃)₂CHOH ⇄ HCOOCH(CH₃)₂ + H₂O, une seule phase contient 0,10 mol d'acide, 0,30 mol d'ester, 0,30 mol d'eau et une quantité n d'alcool. On mesure Π = 2,25. Calculer n, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.005
+      },
+      "explanation": "V se simplifie car la somme des coefficients est la même des deux côtés : Π = (0,30 × 0,30) / (0,10 × n) = 2,25, d'où n = 0,090 / (0,10 × 2,25) = 0,4 mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour 2 Fe³⁺ + 2 I⁻ ⇄ I₂ + 2 Fe²⁺, un système contient [Fe³⁺] = 0,020, [I⁻] = 0,20, [I₂] = 1,0·10⁻⁴ et [Fe²⁺] = 1,0·10⁻³ mol·L⁻¹. Que vaut Π ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,25·10⁻⁶"
+        },
+        {
+          "id": "b",
+          "text": "1,25·10⁻⁶",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "c",
+          "text": "2,5·10⁻⁵",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "d",
+          "text": "1,6·10⁵",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = [I₂][Fe²⁺]² / ([Fe³⁺]²[I⁻]²) = (1,0·10⁻⁴ × 1,0·10⁻⁶) / (4,0·10⁻⁴ × 4,0·10⁻²) = 1,0·10⁻¹⁰ / 1,6·10⁻⁵ = 6,25·10⁻⁶. Chacune des deux concentrations de coefficient 2 est élevée au carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dix mmol d'éthanoate d'éthyle et dix mmol d'eau s'hydrolysent en une seule phase. À un instant donné, la fonction Π de l'équation d'estérification vaut 16. Quelle quantité d'acide s'est formée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,0 mmol",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,59 mmol",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "c",
+          "text": "3,0 mmol",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "d",
+          "text": "2,0 mmol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour l'estérification, Π = [ester][eau] / ([acide][alcool]). Avec x l'acide formé par hydrolyse : Π = (10 − x)² / x² = 16, donc (10 − x)/x = 4 et x = 2,0 mmol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour 2 Fe³⁺ + 2 I⁻ ⇄ I₂ + 2 Fe²⁺, K ≈ 10⁸. Une solution contient des ions Fe²⁺, des ions I⁻ et du diiode, mais aucun ion Fe³⁺. Qu'arrive-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réaction inverse se produit et consomme presque tout le Fe²⁺"
+        },
+        {
+          "id": "b",
+          "text": "La réaction directe se produit, puisque K est très grande"
+        },
+        {
+          "id": "c",
+          "text": "La réaction inverse se produit, mais forme très peu de Fe³⁺"
+        },
+        {
+          "id": "d",
+          "text": "Rien ne se produit, car l'un des constituants est absent"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sans ions Fe³⁺, le dénominateur de Π est nul : Π est infiniment grande, donc supérieure à K, et seule la réaction inverse est possible. Sa constante vaut 1/K ≈ 10⁻⁸ : elle est très peu avancée.",
+      "difficulty": 2
+    }
+  ]
+}

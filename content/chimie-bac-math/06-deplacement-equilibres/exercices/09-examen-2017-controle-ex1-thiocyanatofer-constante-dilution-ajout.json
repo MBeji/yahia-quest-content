@@ -1,0 +1,127 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Exercice 1 ⭐⭐⭐ : Thiocyanatofer (III), constante, dilution et ajout",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. Calculer la quantité initiale n₀ de chacun des ions Fe³⁺ et SCN⁻ dans S, avant réaction, en mmol (à 0,1 près).",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05
+      },
+      "explanation": "n(Fe³⁺) = C₁·V₁ = 0,30 × 20 = 6,0 mmol et n(SCN⁻) = C₂·V₂ = 0,15 × 40 = 6,0 mmol : les deux quantités sont égales : n₀ = 6 mmol, soit 6,0 mmol ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. Les deux réactifs ont la même quantité initiale n₀. Avec V le volume de S et τ_f le taux d'avancement final, quelle expression de K est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = n₀·τ_f / (V·(1 − τ_f)²)"
+        },
+        {
+          "id": "b",
+          "text": "K = V·τ_f / (n₀·(1 − τ_f)²)"
+        },
+        {
+          "id": "c",
+          "text": "K = V·τ_f / (n₀·(1 − τ_f))",
+          "misconceptionTag": "phys.eq.exposant-oublie-dans-pi"
+        },
+        {
+          "id": "d",
+          "text": "K = τ_f / (1 − τ_f)²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équilibre, n(complexe) = n₀·τ_f et n(Fe³⁺) = n(SCN⁻) = n₀·(1 − τ_f). En divisant par V : K = (n₀·τ_f / V) / (n₀·(1 − τ_f) / V)² = V·τ_f / (n₀·(1 − τ_f)²) ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. Calculer la constante d'équilibre K, sans unité (à 1 près), sans arrondir τ_f avant la fin du calcul.",
+      "answerKey": {
+        "value": 103,
+        "tolerance": 1
+      },
+      "explanation": "n₀ = 6,0·10⁻³ mol et τ_f = 4,4 / 6,0 ≈ 0,733. Les ions restants valent 6,0 − 4,4 = 1,6 mmol chacun, dans V = 60 mL : [Fe³⁺] = [SCN⁻] ≈ 0,0267 mol·L⁻¹ et [complexe] ≈ 0,0733 mol·L⁻¹. K = 0,0733 / 0,0267² ≈ 103 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. On répartit S, à l'équilibre, en deux parts égales dans deux fioles jaugées de 100 mL. Dans la seconde fiole, on ajoute une petite quantité de nitrate de fer (III) sans changement sensible de volume (système S₂). Quel est le sens d'évolution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens inverse : [Fe³⁺] augmente et Π devient supérieure à K"
+        },
+        {
+          "id": "b",
+          "text": "Aucun : le nitrate de fer n'apparaît pas dans l'équation"
+        },
+        {
+          "id": "c",
+          "text": "Sens direct : [Fe³⁺] augmente et Π devient inférieure à K"
+        },
+        {
+          "id": "d",
+          "text": "Sens direct : [Fe³⁺] augmente et Π devient supérieure à K"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le nitrate de fer (III) apporte des ions Fe³⁺ : [Fe³⁺], au dénominateur de Π, augmente, donc Π < K. Le système évolue dans le sens direct, qui consomme ces ions, comme le prévoit aussi la loi de modération ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. On répartit S, à l'équilibre, en deux parts égales dans deux fioles jaugées de 100 mL. On complète la première fiole à 100 mL avec de l'eau distillée (système S₁). Quel est le sens d'évolution, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens direct : après dilution, Π devient inférieure à K"
+        },
+        {
+          "id": "b",
+          "text": "Sens inverse : après dilution, Π devient inférieure à K"
+        },
+        {
+          "id": "c",
+          "text": "Sens direct : après dilution, Π devient supérieure à K"
+        },
+        {
+          "id": "d",
+          "text": "Sens inverse : après dilution, Π devient supérieure à K"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le volume passe de 30 mL à 100 mL : toutes les concentrations sont multipliées par 0,30. Π = [complexe] / ([Fe³⁺]·[SCN⁻]) est donc multipliée par 1/0,30 ≈ 3,3 : Π > K, le système évolue dans le sens inverse ✓. La loi de modération ne s'applique pas à cette dilution.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on mélange V₁ = 20 mL de nitrate de fer (III) à C₁ = 0,30 mol·L⁻¹ et V₂ = 40 mL de thiocyanate de potassium à C₂ = 0,15 mol·L⁻¹ (système S) : Fe³⁺ + SCN⁻ ⇄ [Fe(SCN)]²⁺. À l'équilibre, n([Fe(SCN)]²⁺) = 4,4·10⁻³ mol. On répartit S, à l'équilibre, en deux parts égales dans deux fioles jaugées de 100 mL. On complète la première fiole à 100 mL avec de l'eau (S₁). Quelle est la composition de S₁ à l'équilibre (Fe³⁺ ; SCN⁻ ; complexe), en 10⁻³ mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1,29 ; 1,29 ; 1,71)"
+        },
+        {
+          "id": "b",
+          "text": "(0,80 ; 0,80 ; 2,20)"
+        },
+        {
+          "id": "c",
+          "text": "(0,31 ; 0,31 ; 2,69)"
+        },
+        {
+          "id": "d",
+          "text": "(1,29 ; 0,80 ; 1,71)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "K se calcule à l'équilibre de S : 0,060 × 4,4·10⁻³ / (1,6·10⁻³)² ≈ 103. Le système évolue dans le sens inverse, d'avancement y en mol : 0,80·10⁻³ + y de chaque réactif et 2,2·10⁻³ − y de complexe, dans 0,100 L. K = (2,2·10⁻³ − y) × 0,100 / (0,80·10⁻³ + y)² = 103 donne y ≈ 0,49·10⁻³ mol, soit (1,29 ; 1,29 ; 1,71) ✓.",
+      "difficulty": 3
+    }
+  ]
+}

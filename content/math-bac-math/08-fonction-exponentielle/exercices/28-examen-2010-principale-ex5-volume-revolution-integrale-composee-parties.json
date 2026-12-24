@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 5 ⭐⭐⭐ : volume de révolution, intégrale à borne variable et intégration par parties",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 28,
+  "questions": [
+    {
+      "prompt": "Le solide (S) est engendré par la rotation autour de (Ox) de la portion de la courbe y = e^(√x), x ∈ [1 ; 2], et V est son volume. Avec F(x) = ∫ de 1 à x de e^(√(4t)) dt, quelle égalité donne V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V = πF(4)"
+        },
+        {
+          "id": "b",
+          "text": "V = 2πF(1)"
+        },
+        {
+          "id": "c",
+          "text": "V = π[F(2)]²"
+        },
+        {
+          "id": "d",
+          "text": "V = πF(2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V = π∫ de 1 à 2 de (e^(√x))² dx = π∫ de 1 à 2 de e^(2√x) dx. Or 2√x = √(4x) : l'intégrale est F(2).\nL'erreur classique : élever au carré l'intégrale au lieu de la fonction, ou reporter le facteur 4 dans la borne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = ∫ de 1 à √(4x) de t e^t dt. Quelle est la dérivée de x ↦ √(4x) sur [1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/√(4x)"
+        },
+        {
+          "id": "b",
+          "text": "1/(2√(4x))"
+        },
+        {
+          "id": "c",
+          "text": "4/√(4x)"
+        },
+        {
+          "id": "d",
+          "text": "2√(4x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour u(x) = 4x, (√u)′ = u′/(2√u) = 4/(2√(4x)) = 2/√(4x).\nL'erreur classique : oublier u′ = 4, ou oublier le 2 du dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = ∫ de 1 à √(4x) de t e^t dt. Que vaut G′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(4x) e^(√(4x))"
+        },
+        {
+          "id": "b",
+          "text": "e^(√(4x))"
+        },
+        {
+          "id": "c",
+          "text": "2e^(√(4x))"
+        },
+        {
+          "id": "d",
+          "text": "(1 + √(4x)) e^(√(4x))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G est la composée de t₀ ↦ ∫ de 1 à t₀ de t e^t dt, de dérivée t₀ e^(t₀), avec x ↦ √(4x), de dérivée 2/√(4x). Donc\nG′(x) = √(4x) e^(√(4x)) × 2/√(4x) = 2e^(√(4x)), c'est-à-dire 2F′(x).\nL'erreur classique : remplacer la borne sans multiplier par sa dérivée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = ∫ de 1 à √(4x) de t e^t dt. On a G′(x) = 2F′(x) sur [1 ; +∞[. Quelle relation en découle pour tout x ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2F(x) = G(x) + G(1)"
+        },
+        {
+          "id": "b",
+          "text": "2F(x) = G(x)"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = 2G(x) − 2G(1)"
+        },
+        {
+          "id": "d",
+          "text": "2F(x) = G(x) − G(1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Deux fonctions de même dérivée sur un intervalle diffèrent d'une constante : 2F(x) = G(x) + c. En x = 1, F(1) = 0, donc c = −G(1).\nL'erreur classique : oublier la constante, alors que G(1) = ∫ de 1 à 2 de t e^t dt n'est pas nul (la borne √4 vaut 2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x ≥ 1, soit G(x) = ∫ de 1 à √(4x) de t e^t dt. Quelle expression de G(x) donne l'intégration par parties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√(4x) − 1) e^(√(4x)) + 1"
+        },
+        {
+          "id": "b",
+          "text": "(√(4x) − 1) e^(√(4x))"
+        },
+        {
+          "id": "c",
+          "text": "√(4x) e^(√(4x)) − e"
+        },
+        {
+          "id": "d",
+          "text": "(√(4x) + 1) e^(√(4x)) − 2e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u = t et v′ = e^t : ∫ t e^t dt = t e^t − e^t = (t − 1)e^t. Entre 1 et √(4x) : (√(4x) − 1)e^(√(4x)) − 0.\nL'erreur classique : mal évaluer la borne 1, où (t − 1)e^t est nul, ou se tromper de signe dans la primitive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On a G(x) = (√(4x) − 1) e^(√(4x)). Que vaut G(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3e⁴"
+        },
+        {
+          "id": "c",
+          "text": "e²"
+        },
+        {
+          "id": "d",
+          "text": "e⁴"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En x = 1, √4 = 2, donc G(1) = (2 − 1)e² = e².\nL'erreur classique : croire G(1) = 0 comme F(1), alors que la borne supérieure de l'intégrale vaut 2 et non 1 ; ou oublier la racine et poser √(4x) = 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "V = πF(2), avec 2F(x) = G(x) − G(1) et G(x) = (√(4x) − 1) e^(√(4x)). Quelle est la valeur exacte de V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V = (π/2)[(2√2 − 1) e^(2√2) − e²]"
+        },
+        {
+          "id": "b",
+          "text": "V = π[(2√2 − 1) e^(2√2) − e²]"
+        },
+        {
+          "id": "c",
+          "text": "V = (π/2)(2√2 − 1) e^(2√2)"
+        },
+        {
+          "id": "d",
+          "text": "V = (π/2)[(2√2 + 1) e^(2√2) − 3e²]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "√8 = 2√2 et G(1) = e². Donc F(2) = [G(2) − G(1)]/2 et\nV = (π/2)[(2√2 − 1)e^(2√2) − e²] ≈ 37 unités de volume.\nContrôle : e^(2√x) varie de e² ≈ 7,4 à e^(2√2) ≈ 16,9 sur une longueur 1.\nL'erreur classique : oublier le facteur 1/2 ou le terme G(1).",
+      "difficulty": 3
+    }
+  ]
+}
