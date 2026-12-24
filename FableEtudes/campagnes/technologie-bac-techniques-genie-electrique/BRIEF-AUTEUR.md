@@ -36,8 +36,10 @@ cours ne prétend jamais que « le manuel donne » une réponse qu'il laisse vid
   règle → `::: verifie`.
 - Équations logiques : barre de négation telle que `math-and-notation.md` la prévoit ; si l'inline ne la rend pas, écris `/X` et
   dis une fois dans le cours que « / » se lit « barre ». Dans une question, redis la convention.
-- Programmes : MikroPascal, comme le manuel ; bloc ``` dans `cours.md` ; dans un énoncé de question, lignes séparées par `\n`.
-  Un programme cité doit être exact : trace-le.
+- Programmes : le manuel en vigueur programme en **MikroC** ; les sujets officiels 2009-2019 sont en **MikroPascal**. Le cours et
+  les exercices 01-04 sont en MikroC ; le chapitre 26 donne la table d'équivalence MikroC ↔ MikroPascal, et un chapitre qui reçoit
+  des missions d'examen programmées la rappelle en une ligne. Bloc ``` dans `cours.md` ; dans un énoncé de question, lignes
+  séparées par `\n`. Un programme cité doit être exact : trace-le.
 - Figures : schémas à ALI (entrées + et − justes, contre-réaction du bon côté), chronogrammes, câblages, GRAFCET, bilans de
   puissances, caractéristiques : recalcule chaque coordonnée. La figure ne donne jamais la clé. Texte des SVG ≥ 10 et sans
   chevauchement ; regarde le rendu (`npm run content:figures:preview`, PNG lu avec Read) avant de rendre.
