@@ -333,13 +333,13 @@ Quatre lames (zinc, fer, cuivre, plomb) et les solutions de leurs ions à concen
 Combien de piles distinctes peut-on monter, et comment prévoir dans chacune le métal qui est attaqué ?
 
 ::: definition
-**Pile du type pile Daniell** — Pile formée de deux demi-piles M₁ⁿ⁺/M₁ et M₂ⁿ⁺/M₂ : deux métaux attaquables, chacun au contact de la solution de ses ions, avec la même charge n pour les deux ions (n = m dans ce chapitre).
+**Pile du type pile Daniell** — Pile formée de deux demi-piles M₁ⁿ⁺/M₁ et M₂ⁿ⁺/M₂ : deux métaux attaquables, chacun au contact de la solution de ses ions, avec des ions de même charge n dans ce chapitre.
 Avec M₂ à gauche : M₂ | M₂ⁿ⁺ || M₁ⁿ⁺ | M₁, équation associée M₂ + M₁ⁿ⁺ ⇄ M₂ⁿ⁺ + M₁, et E = V_M1 − V_M2.
 :::
 
 ::: exemple Quatre métaux, six piles
 
-1. Chaque pile associe deux couples différents parmi quatre : 4 × 3 ÷ 2 = 6 piles ; écrire Zn-Cu ou Cu-Zn donne la même pile, vue sous deux schémas.
+1. Chaque pile associe deux couples différents parmi quatre : 4 × 3 ÷ 2 = 6 piles (avec k couples, k(k − 1)/2 piles) ; écrire Zn-Cu ou Cu-Zn donne la même pile, vue sous deux schémas.
 2. Pour la pile Cu | Cu²⁺ (1,0 mol·L⁻¹) || Pb²⁺ (1,0 mol·L⁻¹) | Pb, on mesure E = V_Pb − V_Cu = −0,47 V : E < 0, donc la borne + est à gauche, sur le cuivre.
 3. C'est la réaction inverse de Cu + Pb²⁺ ⇄ Cu²⁺ + Pb qui a lieu, Pb + Cu²⁺ → Pb²⁺ + Cu : la lame de plomb s'amincit et du cuivre se dépose.
 4. Le plomb est donc oxydé en présence de Cu²⁺ : il est plus réducteur que le cuivre. En lisant de la même façon les six piles, on classe les quatre métaux.
@@ -353,7 +353,7 @@ Avec M₂ à gauche : M₂ | M₂ⁿ⁺ || M₁ⁿ⁺ | M₁, équation associé
 ::: propriete
 **Prévoir dans une pile du type Daniell** — Pour les concentrations utilisées, le métal le plus réducteur des deux s'oxyde : sa lame s'amincit et elle forme la borne −, tandis que les ions de l'autre métal se déposent sur l'autre lame. Si le métal de gauche est le plus réducteur, E > 0 ; sinon E < 0.
 Cas : Zn | Zn²⁺ || Pb²⁺ | Pb donne E ≈ +0,63 V, le zinc est plus réducteur que le plomb ; Fe | Fe²⁺ || Zn²⁺ | Zn donne E ≈ −0,35 V, le zinc est plus réducteur que le fer.
-Cas limite : un couple sans électrode métallique attaquable (Fe³⁺/Fe²⁺, H₃O⁺/H₂) n'entre pas dans cette famille de piles ; un couple dont l'ion n'a pas la même charge sort du cadre de ce chapitre, limité à n = m.
+Cas limite : un couple sans électrode métallique attaquable (Fe³⁺/Fe²⁺, H₃O⁺/H₂) n'entre pas dans cette famille de piles ; un couple dont l'ion n'a pas la même charge sort du cadre de ce chapitre, limité aux ions de même charge.
 :::
 
 ::: verifie À toi : une pile nickel-fer
@@ -419,7 +419,7 @@ Sur la figure, la zone rouge au centre est l'anode, où le fer s'oxyde, et les z
 ::: propriete
 **Se protéger de la corrosion** — On protège le fer en l'isolant du milieu par un revêtement non métallique (peinture, vernis, plastique) ou métallique (chrome, nickel), ou en lui associant un métal plus réducteur, qui s'oxyde à sa place.
 Cas : le zinc est plus réducteur que le fer (pile Fe-Zn) ; une coque couverte de zinc voit le zinc s'oxyder en premier.
-Cas limite : un revêtement rayé laisse le fer au contact de l'eau salée, et la micropile se reforme.
+Cas limite : une peinture, ou un métal moins réducteur que le fer, ne le protège plus une fois rayé ; un revêtement de zinc rayé le protège encore, car le zinc s'oxyde à sa place.
 :::
 
 ::: verifie À toi : une coque rayée

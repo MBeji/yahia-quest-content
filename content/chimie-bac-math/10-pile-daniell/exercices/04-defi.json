@@ -8,36 +8,72 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "On compare une lame de fer plongée dans une solution d'ions Sn²⁺ et la pile Fe | Fe²⁺ || Sn²⁺ | Sn qui débite, la réaction étant la même dans les deux cas. Cocher tout ce qui est vrai dans les deux situations.",
+      "prompt": "Une dent couverte d'or touche une cuillère en acier (surtout du fer) dans la bouche ; la salive contient des ions et du dioxygène dissous, et le fer est plus réducteur que l'or. Cocher toutes les affirmations exactes sur la micropile formée.",
       "options": [
         {
           "id": "a",
-          "text": "Le fer est oxydé en ions Fe²⁺."
+          "text": "La salive joue le rôle d'électrolyte."
         },
         {
           "id": "b",
-          "text": "Les ions Sn²⁺ sont réduits en étain."
+          "text": "Le fer de la cuillère est l'anode."
         },
         {
           "id": "c",
-          "text": "Des électrons passent par un circuit extérieur."
+          "text": "L'or s'oxyde et cède des électrons."
         },
         {
           "id": "d",
-          "text": "L'étain se dépose sur la lame de fer."
+          "text": "Le contact entre l'or et l'acier joue le rôle du fil."
         },
         {
           "id": "e",
-          "text": "Un pont salin ferme le circuit."
+          "text": "Les électrons passent d'un métal à l'autre par la salive."
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b"
+          "b",
+          "d"
         ]
       },
-      "explanation": "Dans les deux cas, Fe + Sn²⁺ → Fe²⁺ + Sn : le fer s'oxyde ✓ et les ions Sn²⁺ se réduisent ✓. Le circuit extérieur, comme le pont salin, n'existe que dans la pile : le transfert y est indirect. Dans la pile, l'étain se dépose sur la lame d'étain et non sur le fer.",
+      "explanation": "La salive contient des ions : c'est le conducteur ionique, l'électrolyte ✓. Le fer, plus réducteur que l'or, s'oxyde : la cuillère est l'anode ✓. Le contact des deux métaux laisse passer les électrons comme un fil ✓. L'or ne s'oxyde pas, il offre la surface où les électrons sont captés, et la salive ne conduit que par ses ions.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile au citron, lames de zinc et de cuivre, débite dans un milliampèremètre. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du dihydrogène peut se dégager sur la lame de cuivre."
+        },
+        {
+          "id": "b",
+          "text": "La lame de cuivre n'est pas attaquée."
+        },
+        {
+          "id": "c",
+          "text": "Une partie du zinc réagit aussi directement avec l'acide, à sa surface."
+        },
+        {
+          "id": "d",
+          "text": "Les électrons vont de la lame de cuivre à la lame de zinc à travers le jus."
+        },
+        {
+          "id": "e",
+          "text": "Dans le fil, le courant va de la lame de zinc vers la lame de cuivre."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le zinc cède des électrons qui passent par le fil et sont captés par H₃O⁺ du côté du cuivre, d'où H₂ ✓ ; le cuivre, moins réducteur que H₂, reste intact ✓ ; le zinc touche aussi le jus, donc une partie réagit en transfert direct ✓. Aucun électron ne traverse le jus, et le courant du fil va du cuivre, borne +, vers le zinc.",
       "difficulty": 2
     },
     {
@@ -102,64 +138,38 @@
       "difficulty": 3
     },
     {
-      "prompt": "On utilise trois piles aux solutions de même concentration (valeurs d'illustration). Pile Pb-Fe : COM sur la lame de fer, le voltmètre affiche +0,27 V. Pile Zn-Fe : COM sur la lame de zinc, il affiche +0,35 V. Pour la pile Zn-Pb, où relier COM pour lire une valeur positive, et quelle réaction a lieu ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "COM sur le plomb ; Zn + Pb²⁺ → Zn²⁺ + Pb"
-        },
-        {
-          "id": "b",
-          "text": "COM sur le zinc ; Pb + Zn²⁺ → Pb²⁺ + Zn",
-          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
-        },
-        {
-          "id": "c",
-          "text": "COM sur le zinc ; Zn + Pb²⁺ → Zn²⁺ + Pb"
-        },
-        {
-          "id": "d",
-          "text": "COM sur le plomb ; Pb + Zn²⁺ → Pb²⁺ + Zn",
-          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La lecture est le potentiel de la borne reliée à V moins celui de COM. Première pile : V_Pb > V_Fe, le fer s'oxyde. Seconde : V_Fe > V_Zn, le zinc s'oxyde. Le zinc est donc plus réducteur que le fer, lui-même plus réducteur que le plomb : il forme la borne −. COM sur le zinc donne une lecture positive, et la réaction est Zn + Pb²⁺ → Zn²⁺ + Pb ✓.",
-      "difficulty": 3
-    },
-    {
       "type": "multi",
-      "prompt": "La pile au citron, lames de zinc et de cuivre, débite dans un milliampèremètre. Cocher toutes les affirmations exactes.",
+      "prompt": "À concentrations égales, on mesure E > 0 pour M | M²⁺ || A²⁺ | A et E > 0 pour M | M²⁺ || B²⁺ | B. Cocher tout ce que ces deux mesures permettent d'affirmer.",
       "options": [
         {
           "id": "a",
-          "text": "Du dihydrogène peut se dégager sur la lame de cuivre."
+          "text": "M est plus réducteur que A."
         },
         {
           "id": "b",
-          "text": "La lame de cuivre n'est pas attaquée."
+          "text": "A est plus réducteur que B."
         },
         {
           "id": "c",
-          "text": "Une partie du zinc réagit aussi directement avec l'acide, à sa surface."
+          "text": "La pile B | B²⁺ || M²⁺ | M a une f.é.m. négative."
         },
         {
           "id": "d",
-          "text": "Les électrons vont de la lame de cuivre à la lame de zinc à travers le jus."
+          "text": "Quand la première pile débite, A se dépose sur la lame de A."
         },
         {
           "id": "e",
-          "text": "Dans le fil, le courant va de la lame de zinc vers la lame de cuivre."
+          "text": "La pile A | A²⁺ || B²⁺ | B a une f.é.m. positive."
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
-          "c"
+          "c",
+          "d"
         ]
       },
-      "explanation": "Le zinc cède des électrons qui passent par le fil et sont captés par H₃O⁺ du côté du cuivre, d'où H₂ ✓ ; le cuivre, moins réducteur que H₂, reste intact ✓ ; le zinc touche aussi le jus, donc une partie réagit en transfert direct ✓. Aucun électron ne traverse le jus, et le courant du fil va du cuivre, borne +, vers le zinc.",
+      "explanation": "E > 0 place la borne + à droite : dans les deux piles, M s'oxyde, il est plus réducteur que A et que B ✓. Dans la première, les ions A²⁺ se réduisent sur la lame de A ✓. Dans B | B²⁺ || M²⁺ | M, c'est le métal de droite, M, qui s'oxyde : E < 0 ✓. Aucune des deux mesures ne compare A à B : ni leur classement ni le signe de la pile qui les associe ne sont connus.",
       "difficulty": 3
     },
     {
