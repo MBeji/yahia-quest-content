@@ -64,7 +64,7 @@ npm run content:figures:check
 npm run content:tranche -- --changed --fresh --strict-lessons
 ```
 - 0 erreur dans ton chapitre ; les warnings qui le concernent sont traités.
-- Si une étiquette `misconceptionTag` nouvelle est nécessaire, ajoute-la à /home/user/yahia-quest-content/content/misconceptions.json, au format existant. D'autres auteurs peuvent l'écrire en même temps : relis le fichier juste avant, et fais un remplacement ciblé.
+- Étiquettes : cherche d'abord dans `content/misconceptions.json` (préfixes `bio.`). S'il en manque une, ajoute-la SEULEMENT par `python3 /tmp/claude-0/s/090884636293/scratchpad/svt/addtag.py <id> "<fr>" "<en>" "<ar>"` (verrou : d'autres auteurs écrivent en même temps). Nouvelles familles : `bio.spermato`, `bio.cycle`, `bio.procreation`, `bio.brassage`, `bio.heredite`, `bio.evol`, `bio.neurone`, `bio.reflexe`, `bio.muscle`, `bio.pression`, `bio.drogue`, `bio.soi`, `bio.immun`, `bio.allergie`, `bio.vih`. Le libellé dit l'erreur exécutée, à la 2ᵉ personne ; `subject` = bio.
 - Ne lance ni `content:gates`, ni `content:catalogue`, ni `content:build`.
 - Pas de SQL, pas de commit, pas de changement de branche.
 
