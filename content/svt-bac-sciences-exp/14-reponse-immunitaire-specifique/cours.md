@@ -2,7 +2,7 @@
 
 > 💡 «Des bactéries échappent à la phagocytose et se multiplient. Les lymphocytes, eux, commencent par reconnaître, puis se multiplient à leur tour.»
 
-Au chapitre précédent, tu as rencontré les acteurs : lymphocytes B et T, leurs récepteurs, les anticorps et les organes lymphoïdes. Ici, on les voit agir **dans le temps** : d'abord l'**induction** (reconnaissance puis activation), ensuite l'**amplification** (prolifération puis différenciation), enfin la phase **effectrice** (élimination de l'antigène). La réponse se déroule dans les organes lymphoïdes périphériques, comme la rate et les ganglions.
+Au chapitre précédent, tu as rencontré les acteurs : lymphocytes B et T, leurs récepteurs, les anticorps et les organes lymphoïdes. Ici, on les voit agir **dans le temps** : d'abord l'**induction** (reconnaissance puis activation), ensuite l'**amplification** (prolifération puis différenciation), enfin la phase **effectrice** (élimination de l'antigène). L'induction et l'amplification se déroulent surtout dans les organes lymphoïdes périphériques, comme la rate et les ganglions ; les effecteurs agissent ensuite là où se trouve l'antigène.
 
 ## 🔍 Reconnaître l'antigène : le début de l'induction
 
@@ -162,7 +162,7 @@ Un lymphocyte B reconnaît l'antigène tout seul, alors on pourrait croire qu'il
 Est-ce vrai ?
 
 ::: definition
-**Coopération cellulaire** : collaboration des macrophages, des LT et des LB, qui communiquent par contacts et par messagers chimiques, nécessaire au déroulement de la réponse.
+**Coopération cellulaire** : collaboration des macrophages et des lymphocytes, qui communiquent par contacts et par messagers chimiques.
 :::
 
 Des macrophages M1, des LB1 et des LT1 d'un sujet malade sont cultivés, et l'on dose les gammaglobulines (les anticorps).
@@ -177,7 +177,7 @@ Des macrophages M1, des LB1 et des LT1 d'un sujet malade sont cultivés, et l'on
 | 6 | M1 + LT1 | nulle |
 | 7 | LB1 + LT1 | très faible |
 
-Claman (1966) confirme chez la souris. Des souris privées de thymus puis irradiées reçoivent un antigène, des globules rouges de mouton, après une injection de lymphocytes. Une semaine plus tard, leur sérum agglutine-t-il ces globules ?
+Claman (1966) confirme chez la souris la coopération entre LB et LT. Des souris privées de thymus puis irradiées reçoivent un antigène, des globules rouges de mouton, après une injection de lymphocytes. Une semaine plus tard, leur sérum agglutine-t-il ces globules ?
 
 | Lot | Lymphocytes reçus | Sérum + globules de mouton |
 | --- | --- | --- |
@@ -208,7 +208,7 @@ Le lot 2 : il ne reçoit que des LT, et son sérum n'agglutine pas. Le lot 3, av
 :::
 
 ::: retenir
-Macrophages, LT4 et LB coopèrent : sans eux tous, la réponse humorale est très faible.
+Une forte production d'anticorps exige macrophages, LT4 et LB : s'il en manque un, elle est très faible ou nulle.
 :::
 
 ## 📨 L'activation : les interleukines
@@ -220,14 +220,16 @@ Que contient ce liquide ?
 **Interleukines** : protéines sécrétées par des cellules de l'immunité, qui agissent à distance sur d'autres cellules immunitaires. **IL1** : libérée par le macrophage, elle active les LT qui ont reconnu l'antigène. **IL2** : libérée par les LT4 activés, elle fait proliférer et se différencier les lymphocytes activés.
 :::
 
-::: figure Deux messagers en relais : IL1 du macrophage, puis IL2 du LT4 vers lui-même, les LB et les LT8
+::: figure Deux messagers en relais : l'IL1 du macrophage vers les LT, puis l'IL2 du LT4 vers lui-même, les LB et les LT8
 <svg viewBox="0 0 340 180">
-<title>L'IL1 du macrophage active le LT4, puis l'IL2 du LT4 agit sur le LT4, le LB et le LT8</title>
+<title>L'IL1 du macrophage agit sur le LT4 et le LT8, puis l'IL2 du LT4 agit sur le LT4, le LB et le LT8</title>
 <rect x="8" y="76" width="96" height="44" rx="8" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
 <text x="56" y="102" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">macrophage</text>
 <rect x="140" y="76" width="64" height="44" rx="8" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/>
 <text x="172" y="103" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">LT4</text>
 <line x1="104" y1="98" x2="135.2" y2="98.0" stroke="#b45309" stroke-width="2.5" stroke-linecap="round"/><polygon points="140.0,98.0 132.8,94.5 132.8,101.5" fill="#b45309"/>
+<path d="M56 120 L56 160 L254 160" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round"/><polygon points="262,160 254.8,156.5 254.8,163.5" fill="#b45309"/>
+<text x="122" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#b45309">IL1</text>
 <text x="122" y="90" text-anchor="middle" font-size="11" font-weight="600" fill="#b45309">IL1</text>
 <path d="M156 76 C130 26 214 26 188 70" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
 <polygon points="187,75 185,64 194,69" fill="#1d4ed8"/>
@@ -297,8 +299,8 @@ Les LTc apparaissent après la multiplication des LT8 : ils en dérivent.
 <text x="185" y="190" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">temps après l'infection</text>
 <text x="16" y="95" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" transform="rotate(-90 16 95)">quantité</text>
 <polyline points="40,150 70,148 105,45 125,42 160,120 190,135 320,135" fill="none" stroke="#15803d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="40,168 100,166 135,110 165,55 200,55 235,130 270,155 320,160" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
-<polyline points="40,168 130,164 165,130 200,75 235,60 280,62 320,85" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
+<polyline points="40,168 122,166 145,110 172,55 202,55 235,130 270,155 320,160" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<polyline points="40,168 145,164 175,130 207,75 240,60 280,62 320,85" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
 <text x="98" y="36" text-anchor="middle" font-size="12" font-weight="600" fill="#15803d">LB</text>
 <text x="184" y="44" text-anchor="middle" font-size="12" font-weight="600" fill="#b91c1c">plasmocytes</text>
 <text x="285" y="52" text-anchor="middle" font-size="12" font-weight="600" fill="#6d28d9">anticorps</text>
@@ -339,7 +341,7 @@ Le nombre de LB baisse quand les plasmocytes apparaissent, puisqu'une partie des
 </svg>
 :::
 
-Dans ce dessin, le **réticulum endoplasmique rugueux** synthétise l'anticorps, les **mitochondries** fournissent l'énergie et les vésicules le libèrent par **exocytose**. D'après le manuel, un plasmocyte produit jusqu'à 5 000 molécules d'anticorps identiques par seconde.
+Dans ce dessin, le **réticulum endoplasmique rugueux** synthétise l'anticorps, les **mitochondries** fournissent l'énergie et les vésicules le libèrent par **exocytose**. D'après le manuel, un plasmocyte produit jusqu'à 5 000 molécules d'anticorps identiques par seconde. Un plasmocyte ne se divise plus : il sécrète.
 
 ::: exemple Du clone aux anticorps
 
@@ -355,12 +357,12 @@ Dans ce dessin, le **réticulum endoplasmique rugueux** synthétise l'anticorps,
 
 > ⚠️ Autre piège : croiser les lignées. Les plasmocytes viennent des LB ; les LTc viennent des LT8, non des LT4.
 
-::: verifie À toi : origine des LTc
-Des LT8 sont sélectionnés contre une cellule greffée. Quelles cellules vont la détruire ?
+::: verifie À toi : deux cellules d'un même clone
+Dans un clone de LB, une cellule est devenue plasmocyte, une autre LB mémoire. Ont-elles les mêmes gènes d'immunoglobuline ?
 
 ---
 
-Les LTc : ils résultent de la prolifération puis de la différenciation des LT8 ; une autre partie reste en LT8 mémoire.
+Oui : elles descendent du même LB par mitoses. La différenciation a changé leur structure et leur rôle, pas la spécificité de leur immunoglobuline.
 :::
 
 ::: retenir
@@ -409,7 +411,7 @@ Comment l'antigène est-il donc éliminé ?
 
 L'extrémité variable des anticorps tient l'antigène ; leur tige (**Fc**), libre, est reconnue par des récepteurs du macrophage.
 
-::: exemple Éliminer une bactérie (schéma du manuel, document 10b)
+::: exemple Éliminer une bactérie (d'après le manuel)
 
 1. Les anticorps se fixent sur la bactérie par leurs sites : un **complexe immun** se forme.
 2. Les tiges Fc s'attachent aux récepteurs de la membrane du macrophage.
@@ -424,12 +426,12 @@ L'extrémité variable des anticorps tient l'antigène ; leur tige (**Fc**), lib
 
 Un anticorps **ne détruit pas seul** l'antigène : la neutralisation bloque, la destruction vient ensuite (complément ou phagocytose). La réponse humorale est la seule possible contre les antigènes solubles, comme les toxines.
 
-::: verifie À toi : une toxine
-Une toxine dissoute dans le sang est couverte d'anticorps. A-t-elle été détruite à cet instant ?
+::: verifie À toi : sans complément
+Des bactéries couvertes d'anticorps sont placées dans un sérum privé de complément, sans aucun phagocyte. Sont-elles lysées ?
 
 ---
 
-Non : elle est neutralisée dans un complexe immun. Sa destruction viendra surtout de la phagocytose de ce complexe.
+Non : les anticorps forment des complexes immuns, mais ils ne percent pas la membrane. Il faudrait le complément pour la lyse, ou un phagocyte pour l'ingestion.
 :::
 
 ::: retenir
@@ -466,7 +468,7 @@ Comment l'organisme s'en débarrasse-t-il ?
 <text x="262" y="70" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">cellule cible</text>
 <text x="262" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">infectée</text>
 <line x1="166" y1="102" x2="209.2" y2="102.0" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round"/><polygon points="214.0,102.0 206.8,98.5 206.8,105.5" fill="#0369a1"/>
-<text x="230" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">eau et enzymes</text>
+<text x="250" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">eau et enzymes</text>
 <text x="150" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">perforine + enzymes</text>
 <text x="150" y="40" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">(avec Ca²⁺)</text>
 </svg>
@@ -535,7 +537,7 @@ Qu'est-ce qui a été gardé, et qu'est-ce qui met fin à la riposte ?
 </svg>
 :::
 
-Les cellules effectrices vivent peu ; les cellules à mémoire persistent, parfois des années.
+Les cellules effectrices vivent peu ; les cellules à mémoire persistent, parfois des dizaines d'années.
 
 ::: exemple Pourquoi le second contact est plus efficace
 
@@ -546,7 +548,7 @@ Les cellules effectrices vivent peu ; les cellules à mémoire persistent, parfo
 
 :::
 
-Le terme actuel pour les LTs est lymphocytes T **régulateurs** ; le programme emploie « LT suppresseurs ».
+Aujourd'hui, on parle plutôt de lymphocytes T **régulateurs** ; le programme emploie « LT suppresseurs ».
 
 ::: piege
 **Erreur : confondre cellules à mémoire et cellules effectrices.** Les plasmocytes et les LTc éliminent puis disparaissent ; les cellules à mémoire ne combattent pas à ce moment-là, elles attendent.
@@ -554,12 +556,12 @@ Le terme actuel pour les LTs est lymphocytes T **régulateurs** ; le programme e
 
 > ⚠️ Autre piège : croire que les LTs tuent le microbe. Ils freinent la réponse une fois le travail fait.
 
-::: verifie À toi : un an après
-Un sujet a guéri d'une maladie il y a un an. Quelles cellules lui permettent de réagir vite à un nouveau contact ?
+::: verifie À toi : le temps gagné
+Avant toute infection, 20 LB reconnaissent un antigène ; après guérison, il reste 640 LB mémoire (données d'illustration). Combien de divisions successives des 20 LB faudrait-il pour atteindre ce nombre ?
 
 ---
 
-Les LB et LT à mémoire spécifiques de cet antigène : la réponse secondaire est plus rapide et plus intense.
+640 ÷ 20 = 32 = 2⁵ : cinq divisions. Au second contact, elles sont déjà faites, d'où une réponse plus rapide.
 :::
 
 ::: retenir
