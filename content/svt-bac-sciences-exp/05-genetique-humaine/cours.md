@@ -21,7 +21,11 @@ La génétique humaine se heurte à plusieurs difficultés : les croisements dir
 
 Ces symboles permettent de lire une famille entière d'un coup d'œil. Dans tout ce chapitre, on admet qu'aucune mutation nouvelle n'apparaît dans les familles étudiées.
 
-::: exemple Lire la famille de l'albinisme (arbre ci-après)
+::: figure La famille de l'albinisme : un mariage consanguin entre II1 et II2, et trois enfants atteints
+<svg viewBox="0 0 340 200"><title>Arbre généalogique d'une famille où apparaît l'albinisme</title><line x1="54" y1="30" x2="96" y2="30" stroke="#0f172a" stroke-width="1.5"/><line x1="75.0" y1="30" x2="75.0" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="75.0" y1="76" x2="100" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="100" y1="76" x2="100" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="214" y1="30" x2="256" y2="30" stroke="#0f172a" stroke-width="1.5"/><line x1="235.0" y1="30" x2="235.0" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="76" x2="300" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="76" x2="170" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="240" y1="76" x2="240" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="300" y1="76" x2="300" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="109" y1="97.5" x2="161" y2="97.5" stroke="#0f172a" stroke-width="1.5"/><line x1="109" y1="102.5" x2="161" y2="102.5" stroke="#0f172a" stroke-width="1.5"/><line x1="135.0" y1="102.5" x2="135.0" y2="146" stroke="#0f172a" stroke-width="1.5"/><line x1="55" y1="146" x2="215" y2="146" stroke="#0f172a" stroke-width="1.5"/><line x1="55" y1="146" x2="55" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="95" y1="146" x2="95" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="135" y1="146" x2="135" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="175" y1="146" x2="175" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="215" y1="146" x2="215" y2="161" stroke="#0f172a" stroke-width="1.5"/><rect x="36" y="21" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="45" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I1</text><circle cx="105" cy="30" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="105" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I2</text><rect x="196" y="21" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="205" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I3</text><circle cx="265" cy="30" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="265" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I4</text><circle cx="100" cy="100" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="100" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II1</text><rect x="161" y="91" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="170" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II2</text><circle cx="240" cy="100" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="240" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II3</text><rect x="291" y="91" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="300" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II4</text><circle cx="55" cy="170" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="55" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III1</text><rect x="86" y="161" width="18" height="18" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="95" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III2</text><circle cx="135" cy="170" r="9" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="135" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III3</text><rect x="166" y="161" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="175" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III4</text><rect x="206" y="161" width="18" height="18" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="215" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III5</text></svg>
+:::
+
+::: exemple Lire la famille de l'albinisme
 
 1. Les individus II1 et II2 sont reliés par un double trait : leur mariage est consanguin, parce qu'ils sont apparentés (l'arbre ne montre pas leur ancêtre commun).
 2. Ils ont cinq enfants, III1 à III5, placés sous le même trait de fratrie.
@@ -54,11 +58,11 @@ L'allèle muté est-il dominant ou récessif ?
 **Allèle récessif** : il ne s'exprime dans le phénotype qu'à l'état homozygote (sur les autosomes). **Allèle dominant** : il s'exprime dès qu'un seul exemplaire est présent. On note N l'allèle normal et m l'allèle récessif de la maladie.
 :::
 
-::: figure La famille de l'albinisme : deux parents sains, II1 et II2, ont des enfants atteints
-<svg viewBox="0 0 340 200"><title>Arbre généalogique d'une famille où apparaît l'albinisme</title><line x1="54" y1="30" x2="96" y2="30" stroke="#0f172a" stroke-width="1.5"/><line x1="75.0" y1="30" x2="75.0" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="75.0" y1="76" x2="100" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="100" y1="76" x2="100" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="214" y1="30" x2="256" y2="30" stroke="#0f172a" stroke-width="1.5"/><line x1="235.0" y1="30" x2="235.0" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="76" x2="300" y2="76" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="76" x2="170" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="240" y1="76" x2="240" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="300" y1="76" x2="300" y2="91" stroke="#0f172a" stroke-width="1.5"/><line x1="109" y1="97.5" x2="161" y2="97.5" stroke="#0f172a" stroke-width="1.5"/><line x1="109" y1="102.5" x2="161" y2="102.5" stroke="#0f172a" stroke-width="1.5"/><line x1="135.0" y1="102.5" x2="135.0" y2="146" stroke="#0f172a" stroke-width="1.5"/><line x1="55" y1="146" x2="215" y2="146" stroke="#0f172a" stroke-width="1.5"/><line x1="55" y1="146" x2="55" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="95" y1="146" x2="95" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="135" y1="146" x2="135" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="175" y1="146" x2="175" y2="161" stroke="#0f172a" stroke-width="1.5"/><line x1="215" y1="146" x2="215" y2="161" stroke="#0f172a" stroke-width="1.5"/><rect x="36" y="21" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="45" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I1</text><circle cx="105" cy="30" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="105" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I2</text><rect x="196" y="21" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="205" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I3</text><circle cx="265" cy="30" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="265" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">I4</text><circle cx="100" cy="100" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="100" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II1</text><rect x="161" y="91" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="170" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II2</text><circle cx="240" cy="100" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="240" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II3</text><rect x="291" y="91" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="300" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II4</text><circle cx="55" cy="170" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="55" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III1</text><rect x="86" y="161" width="18" height="18" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="95" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III2</text><circle cx="135" cy="170" r="9" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="135" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III3</text><rect x="166" y="161" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="175" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III4</text><rect x="206" y="161" width="18" height="18" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="215" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III5</text></svg>
+::: figure L'essentiel tient dans un trio : II1 et II2 sont sains, leur fils III2 est atteint
+<svg viewBox="0 0 340 132"><title>Deux parents sains et leur fils atteint</title><line x1="139" y1="28" x2="201" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="170.0" y1="28" x2="170.0" y2="74" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="74" x2="170" y2="74" stroke="#0f172a" stroke-width="1.5"/><line x1="170" y1="74" x2="170" y2="89" stroke="#0f172a" stroke-width="1.5"/><circle cx="130" cy="28" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="130" y="50" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II1</text><rect x="201" y="19" width="18" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="210" y="50" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">II2</text><rect x="161" y="89" width="18" height="18" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/><text x="170" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">III2</text></svg>
 :::
 
-Sur l'arbre, III2, III3 et III5 portent un allèle de la maladie qu'ils ont reçu de parents qui ne l'expriment pas.
+Dans la famille complète, III2, III3 et III5 portent un allèle de la maladie reçu de parents qui ne l'expriment pas.
 
 ::: exemple Conclure à partir de l'arbre de l'albinisme
 
@@ -122,12 +126,12 @@ Chaque hypothèse de localisation se teste sur un individu précis de cet arbre.
 Pour chaque hypothèse : (1) écrire les génotypes imposés à un enfant et à ses parents ; (2) vérifier qu'ils sont possibles d'après leurs phénotypes ; (3) rejeter l'hypothèse dès qu'un génotype est impossible. Cas limite : un arbre peut laisser deux hypothèses possibles ; on le dit, puis on cherche une donnée en plus.
 :::
 
-::: verifie À toi : le fils atteint
-Dans une maladie récessive, un fils atteint naît de deux parents sains. Cela suffit-il à exclure le chromosome X ?
+::: verifie À toi : la mère atteinte
+Dans une maladie récessive, une mère atteinte a un fils sain. Que dit ce trio sur le chromosome X ?
 
 ---
 
-Non : si la mère est conductrice XN//Xm, le fils peut recevoir Xm et être atteint. Ce fils est compatible avec X comme avec un autosome (parents N//m). Il faut chercher un autre individu.
+Sur X, la mère serait Xm//Xm et son fils recevrait forcément un Xm : il serait atteint. Or il est sain, donc le gène n'est pas porté par X.
 :::
 
 ::: retenir
@@ -180,12 +184,12 @@ On sait de plus que III1, saine, est homozygote. Sa fille IV2 est atteinte tout 
 Cas limite : ces signes permettent de rejeter une hypothèse, rarement de la prouver à eux seuls.
 :::
 
-::: verifie À toi : le père atteint
-Un père atteint d'une maladie dominante liée à X et une mère saine ont un garçon et une fille. Qui est atteint ?
+::: verifie À toi : la mère conductrice
+Maladie récessive liée à X : une mère conductrice XN//Xm et un père sain. Quels enfants peuvent être atteints ?
 
 ---
 
-La fille reçoit le X du père, qui porte M : elle est atteinte. Le garçon reçoit le Y du père et un X normal de sa mère : il est sain.
+La fille reçoit le XN du père : elle ne peut pas être atteinte, au plus conductrice. Le garçon reçoit le X de sa mère : il est atteint une fois sur deux (Xm//Y).
 :::
 
 ::: retenir
@@ -271,12 +275,12 @@ Les cellules sont mises en culture à 37 °C. Pour le **caryotype**, on ajoute d
 Le caryotype détecte les anomalies de nombre et les grandes anomalies de structure. Cas limite : un caryotype normal n'exclut pas une maladie génique.
 :::
 
-::: verifie À toi : la drépanocytose
-Un caryotype fœtal est normal. Les parents, porteurs de la drépanocytose, peuvent-ils être rassurés ?
+::: verifie À toi : un résultat à lire
+Un caryotype fœtal montre 46 chromosomes : deux chromosomes 21, et XX. Qu'apprend-on ?
 
 ---
 
-Non : la drépanocytose est due à un allèle muté, invisible sur un caryotype. Il faut analyser l'hémoglobine ou l'ADN du fœtus.
+Le fœtus est une fille (XX) et, avec deux chromosomes 21 seulement, elle n'a pas de trisomie 21.
 :::
 
 ::: retenir
@@ -296,7 +300,7 @@ D'où vient ce chromosome en trop, si les parents ont un caryotype normal ?
 <svg viewBox="0 0 340 230"><title>Non-disjonction de la paire 21 en première ou en deuxième division de méiose</title><text x="85" y="14" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Accident en 1re division</text><circle cx="85" cy="46" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="74" y1="37.0" x2="80" y2="55.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="80" y1="37.0" x2="74" y2="55.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="90" y1="37.0" x2="96" y2="55.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="96" y1="37.0" x2="90" y2="55.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="72" y1="66" x2="48" y2="88" stroke="#0f172a" stroke-width="1.5"/><line x1="98" y1="66" x2="122" y2="88" stroke="#0f172a" stroke-width="1.5"/><circle cx="45" cy="108" r="21" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="125" cy="108" r="21" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="34" y1="99.0" x2="40" y2="117.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="40" y1="99.0" x2="34" y2="117.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="50" y1="99.0" x2="56" y2="117.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="56" y1="99.0" x2="50" y2="117.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="45" y1="130" x2="22" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="22" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="45" y1="130" x2="66" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="66" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="125" y1="130" x2="104" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="104" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="125" y1="130" x2="148" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="148" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="17" y1="165.0" x2="17" y2="183.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="27" y1="165.0" x2="27" y2="183.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="61" y1="165.0" x2="61" y2="183.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="71" y1="165.0" x2="71" y2="183.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><text x="22" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">2</text><text x="66" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">2</text><text x="104" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">0</text><text x="148" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">0</text><text x="85" y="222" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">chromosome(s) 21 par gamète</text><text x="255" y="14" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Accident en 2e division</text><circle cx="255" cy="46" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="244" y1="37.0" x2="250" y2="55.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="250" y1="37.0" x2="244" y2="55.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="260" y1="37.0" x2="266" y2="55.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="266" y1="37.0" x2="260" y2="55.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="242" y1="66" x2="218" y2="88" stroke="#0f172a" stroke-width="1.5"/><line x1="268" y1="66" x2="292" y2="88" stroke="#0f172a" stroke-width="1.5"/><circle cx="215" cy="108" r="21" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="295" cy="108" r="21" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="212" y1="99.0" x2="218" y2="117.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="218" y1="99.0" x2="212" y2="117.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="292" y1="99.0" x2="298" y2="117.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="298" y1="99.0" x2="292" y2="117.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="215" y1="130" x2="192" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="192" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="215" y1="130" x2="236" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="236" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="295" y1="130" x2="274" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="274" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="295" y1="130" x2="318" y2="156" stroke="#0f172a" stroke-width="1.5"/><circle cx="318" cy="174" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><line x1="187" y1="165.0" x2="187" y2="183.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="197" y1="165.0" x2="197" y2="183.0" stroke="#0f6e56" stroke-width="3" stroke-linecap="round"/><line x1="274" y1="165.0" x2="274" y2="183.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><line x1="318" y1="165.0" x2="318" y2="183.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/><text x="192" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">2</text><text x="236" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">0</text><text x="274" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">1</text><text x="318" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">1</text><text x="255" y="222" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a">chromosome(s) 21 par gamète</text><line x1="170" y1="24" x2="170" y2="210" stroke="#0f172a" stroke-width="1" stroke-dasharray="4 4"/></svg>
 :::
 
-Le schéma montre que la 1re division touche les quatre gamètes, la 2e division n'en touche que deux, issus de la cellule où l'accident a lieu.
+Le schéma montre que un accident en 1re division rend anormaux les quatre gamètes issus de la cellule, un accident en 2e division dans une seule des deux cellules filles n'en rend anormaux que deux.
 
 ::: exemple Suivre la non-disjonction jusqu'à l'enfant
 
@@ -314,12 +318,12 @@ Le schéma montre que la 1re division touche les quatre gamètes, la 2e division
 La non-disjonction concerne aussi les chromosomes sexuels : le **syndrome de Turner** (femme, 44 + X0, petite taille, stérile) et le **syndrome de Klinefelter** (homme, 44 + XXY, stérile). Cas limite : un gamète sans chromosome sexuel peut naître d'un accident chez la mère ou chez le père.
 :::
 
-::: verifie À toi : l'ovule sans X
-Un ovule sans chromosome sexuel est fécondé par un spermatozoïde X. Quelle formule pour l'œuf ?
+::: verifie À toi : des parents normaux
+Un enfant porte une trisomie 21 alors que ses deux parents ont un caryotype normal. Est-ce compatible avec la non-disjonction ?
 
 ---
 
-L'ovule apporte 22 autosomes, le spermatozoïde 22 autosomes et un X : 44 + X0, soit 45 chromosomes. C'est le syndrome de Turner.
+Oui : l'accident se produit pendant la méiose qui forme un gamète, pas dans les cellules du corps du parent, dont le caryotype reste normal.
 :::
 
 ::: retenir
@@ -343,7 +347,7 @@ Chaque bande correspond à un allèle : deux bandes désignent un hétérozygote
 
 ::: exemple Conclure sur le fœtus
 
-1. La mère est saine et sœur d'un malade : ses parents sont N//m, donc elle a 2 chances sur 3 d'être N//m.
+1. La mère est saine et sœur d'un malade, leurs parents étant sains : ceux-ci sont N//m, donc elle a 2 chances sur 3 d'être N//m.
 2. L'électrophorèse tranche : père et mère ont HbA et HbS, ils sont N//m, avec certitude.
 3. Le fœtus n'a que HbS : il est m//m, donc atteint. II1, à deux bandes, est N//m et sain.
 
@@ -359,12 +363,12 @@ Pour l'**ADN**, des enzymes de restriction coupent l'ADN en fragments ; on les s
 Lire un gel : (1) repérer les bandes de chaque individu ; (2) les relier aux allèles ; (3) comparer avec le phénotype de l'arbre ; (4) écrire le génotype. Cas limite : sur un gène lié à X, un homme au caryotype normal n'a jamais deux bandes.
 :::
 
-::: verifie À toi : une seule bande HbA
-L'enfant d'un couple porteur de l'allèle de la drépanocytose ne montre que la bande HbA. Que dire de son génotype et de sa santé ?
+::: verifie À toi : sans la sonde
+Après transfert sur papier, on oublie d'ajouter la sonde radioactive. Que montre l'autoradiographie ?
 
 ---
 
-Une seule bande HbA signifie deux allèles normaux : il est N//N, sain et non porteur.
+Rien : les fragments sont bien présents sur le papier, mais seule la sonde, en s'hybridant avec la séquence complémentaire, apporte la radioactivité qui repère le gène.
 :::
 
 ::: retenir
