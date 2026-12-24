@@ -1,0 +1,135 @@
+{
+  "title": "Test de compréhension ⭐ : variation du pH au cours d'une réaction acide-base",
+  "questions": [
+    {
+      "prompt": "Au cours d'un dosage acide-base, qu'appelle-t-on la demi-équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'état où le pH vaut la moitié de sa valeur à l'équivalence"
+        },
+        {
+          "id": "b",
+          "text": "L'état où l'on a versé la moitié du contenu de la burette"
+        },
+        {
+          "id": "c",
+          "text": "L'état où l'on a versé la moitié du volume équivalent"
+        },
+        {
+          "id": "d",
+          "text": "L'état où les concentrations de départ ont été divisées par deux"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La demi-équivalence correspond à un volume versé égal à la moitié du volume équivalent V_E : la moitié de l'espèce faible dosée a alors été transformée. Ni le pH ni le contenu de la burette ne définissent cet état.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qu'est-ce que la zone de virage d'un indicateur coloré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'intervalle de volume versé sur lequel le pH du mélange saute"
+        },
+        {
+          "id": "b",
+          "text": "L'intervalle de pH où ses deux formes coexistent visiblement"
+        },
+        {
+          "id": "c",
+          "text": "La valeur du pH atteinte à l'équivalence du dosage étudié"
+        },
+        {
+          "id": "d",
+          "text": "L'intervalle de pH où seule sa forme acide donne la couleur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un indicateur est un couple acide faible/base conjuguée de teintes différentes. Dans sa zone de virage, les deux formes coexistent et la solution prend la teinte sensible. Cette zone est propre à l'indicateur, et non au dosage.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avant tout ajout de soude, le bécher d'un dosage contient de l'acide chlorhydrique (acide fort) à 2,0·10⁻² mol·L⁻¹, à 25 °C. Calculer le pH de départ, arrondi au dixième.",
+      "answerKey": {
+        "value": 1.7,
+        "tolerance": 0.05
+      },
+      "explanation": "L'acide fort est totalement ionisé : [H₃O⁺] = 2,0·10⁻² mol·L⁻¹ et pH = −log (2,0·10⁻²) = 1,7 ✓. C'est le point de la courbe à volume de soude nul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dose séparément, par la même soude, 20 mL d'acide chlorhydrique et 20 mL d'acide éthanoïque, tous deux à 0,10 mol·L⁻¹. Quelle grandeur est la même pour les deux dosages ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pH mesuré avant tout ajout de soude"
+        },
+        {
+          "id": "b",
+          "text": "Le pH du mélange à l'équivalence"
+        },
+        {
+          "id": "c",
+          "text": "Le pH relevé à la demi-équivalence du dosage"
+        },
+        {
+          "id": "d",
+          "text": "Le volume de soude versé à l'équivalence"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux prises contiennent la même quantité de monoacide, 2,0·10⁻³ mol : il faut la même quantité de soude, donc le même V_E. Les pH diffèrent au départ, à la demi-équivalence et à l'équivalence, car l'un des acides est fort et l'autre faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que devient le pH d'une solution tampon quand on la dilue modérément avec de l'eau pure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il reste pratiquement le même"
+        },
+        {
+          "id": "b",
+          "text": "Il se rapproche nettement de 7"
+        },
+        {
+          "id": "c",
+          "text": "Il baisse d'environ une unité"
+        },
+        {
+          "id": "d",
+          "text": "Il monte d'environ une unité"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dilution divise [acide] et [base] par le même facteur : leur rapport, et donc pH = pKₐ + log ([base]/[acide]), ne change pratiquement pas. C'est l'une des trois propriétés d'un tampon.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose un acide fort par une base forte, puis on recommence avec les deux solutions diluées 10 fois, les volumes de prise étant inchangés. Qu'observe-t-on sur la seconde courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un V_E dix fois plus petit, avec le même saut de pH"
+        },
+        {
+          "id": "b",
+          "text": "Même V_E, mais un pH à l'équivalence inférieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "Même V_E, même pH_E = 7, mais un saut de pH plus petit"
+        },
+        {
+          "id": "d",
+          "text": "Même V_E et le même saut de pH, mais décalé vers le haut"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux quantités sont divisées par 10 : C_A·V_A/C_B ne change pas, V_E est le même. Le pH à l'équivalence d'un acide fort et d'une base forte reste 7, mais le départ est plus haut et le palier final plus bas : le saut est plus petit.",
+      "difficulty": 2
+    }
+  ]
+}

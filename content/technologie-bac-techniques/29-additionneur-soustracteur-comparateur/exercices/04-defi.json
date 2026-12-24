@@ -1,0 +1,181 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : traquer l'erreur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "51-65",
+    "items": [
+      "Activités 2 à 4"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un élève fabrique la correction BCD avec CR = C4 + S3 · S2, en oubliant S1. Pour laquelle de ces additions de chiffres l'affichage sera-t-il faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 + 7"
+        },
+        {
+          "id": "b",
+          "text": "4 + 6"
+        },
+        {
+          "id": "c",
+          "text": "6 + 7"
+        },
+        {
+          "id": "d",
+          "text": "9 + 9"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "4 + 6 = 10 = 1010 : S3 = 1 mais S2 = 0 et C4 = 0, donc CR reste à 0 à tort. Pour 12 (1100) et 13 (1101), S3 et S2 valent 1 ; pour 18, C4 vaut 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un comparateur 8 bits à deux 7485, l'étage de poids faible a, par erreur, l'entrée A>B à Vcc et les entrées A=B et A<B à la masse. Dans quels cas le résultat final est-il faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand les deux mots de 8 bits sont égaux"
+        },
+        {
+          "id": "b",
+          "text": "Quand les quartets de poids fort sont égaux"
+        },
+        {
+          "id": "c",
+          "text": "Quand le mot A est supérieur au mot B"
+        },
+        {
+          "id": "d",
+          "text": "Quand le mot A est inférieur au mot B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les entrées de cascade ne servent que si les mots comparés par un circuit sont égaux. Il faut donc des quartets faibles égaux et, pour que l'étage fort les écoute, des quartets forts égaux : A = B, annoncé alors A > B. Si les quartets faibles diffèrent, le résultat reste juste.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Un 74283 reçoit a3 a2 a1 a0 = 1001. Le mot B vaut 0011 : il est appliqué directement ou à travers quatre inverseurs. Associe chaque câblage à la valeur décimale lue sur S3 S2 S1 S0.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "B direct, C0 à la masse"
+        },
+        {
+          "id": "l2",
+          "text": "B direct, C0 à Vcc"
+        },
+        {
+          "id": "l3",
+          "text": "B inversé, C0 à la masse"
+        },
+        {
+          "id": "l4",
+          "text": "B inversé, C0 à Vcc"
+        },
+        {
+          "id": "r1",
+          "text": "6"
+        },
+        {
+          "id": "r2",
+          "text": "12"
+        },
+        {
+          "id": "r3",
+          "text": "5"
+        },
+        {
+          "id": "r4",
+          "text": "13"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "9 + 3 = 12, et 9 + 3 + 1 = 13. Inversé, B vaut 1100 = 12 : 9 + 12 = 21, dont S garde 5 ; avec C0 = 1 on obtient 22, dont S garde 6, c'est-à-dire 9 − 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un soustracteur 8 bits à inverseurs doit calculer 100 − 45 et affiche 54 au lieu de 55. Quel défaut l'explique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inverseur du bit b0 de B est court-circuité"
+        },
+        {
+          "id": "b",
+          "text": "La C4 des poids faibles n'est pas reliée plus loin"
+        },
+        {
+          "id": "c",
+          "text": "L'entrée C0 des poids faibles est à la masse"
+        },
+        {
+          "id": "d",
+          "text": "L'inverseur du bit b1 de B est court-circuité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec C0 à la masse on calcule 100 + /45 = 100 + 210 = 310, soit 54 sur 8 bits : il manque le « + 1 ». Sans l'inverseur de b0, on trouverait 56 ; sans celui de b1, 53 ; la retenue entre les étages est ici nulle.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On additionne en BCD deux nombres de trois chiffres chacun, avec des 4560 en cascade. Combien de décodeurs 4511 faut-il pour afficher n'importe quel résultat ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "La plus grande somme est 999 + 999 = 1998, soit quatre chiffres : unités, dizaines, centaines et milliers. Il faut 4 décodeurs, le dernier recevant la retenue CO du troisième 4560.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un programme calcule, avec des char, Nr = Nt - Np; puis allume le voyant si Nr < Nm. Avec Nt = 180, Np = 200 et Nm = 30, quel est l'état du voyant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allumé, car Nr vaut −20, au-dessous de 30"
+        },
+        {
+          "id": "b",
+          "text": "Allumé, car Nr vaut 20, au-dessous de 30"
+        },
+        {
+          "id": "c",
+          "text": "Éteint, car Nr vaut 30, au seuil"
+        },
+        {
+          "id": "d",
+          "text": "Éteint, car Nr vaut 236, au-dessus de 30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "180 − 200 = −20, mais un char non signé garde 256 − 20 = 236, et 236 < 30 est faux : le voyant reste éteint alors que l'autonomie est dépassée. Il faudrait tester d'abord si Np dépasse Nt.",
+      "difficulty": 3
+    }
+  ]
+}

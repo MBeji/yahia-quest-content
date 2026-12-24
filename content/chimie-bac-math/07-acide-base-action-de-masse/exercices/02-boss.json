@@ -1,0 +1,105 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Remonter des constantes aux quantités",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "L'ionisation de l'acide fluorhydrique dans l'eau, HF + H₂O ⇄ F⁻ + H₃O⁺, est exothermique. On refroidit une solution de HF en équilibre. Comment évolue son taux d'avancement final τ_f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il diminue : la réaction inverse est favorisée",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il augmente : la réaction directe est favorisée"
+        },
+        {
+          "id": "c",
+          "text": "Il reste le même : la quantité d'acide n'a pas changé"
+        },
+        {
+          "id": "d",
+          "text": "Il reste le même : Kₐ ne dépend pas de la température"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après la loi de modération, un abaissement de la température favorise le sens exothermique, ici le sens direct : il se forme davantage d'ions F⁻ et H₃O⁺, donc τ_f augmente. La constante Kₐ dépend de la température.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On donne à 25 °C les pK_b des bases : Cl⁻ 21 ; ClO⁻ 6,50 ; NH₂⁻ −9. Quelles affirmations sur leurs acides conjugués HCl, HClO et NH₃ sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HCl est un acide fort"
+        },
+        {
+          "id": "b",
+          "text": "HClO est un acide fort"
+        },
+        {
+          "id": "c",
+          "text": "NH₃, en tant qu'acide du couple NH₃/NH₂⁻, est inerte"
+        },
+        {
+          "id": "d",
+          "text": "ClO⁻ est une base inerte dans l'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "pKₐ = 14 − pK_b donne −7 pour HCl (inférieur à −1,74 : acide fort), 7,50 pour HClO (acide faible) et 23 pour NH₃ (acide inerte). Comme HClO est faible, sa base ClO⁻ est faible et non inerte, ce que montre aussi son pK_b de 6,50, inférieur à 15,74.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on mélange HNO₂ et la base A⁻ d'un couple HA/A⁻ de sorte que [HNO₂]₀ = [A⁻]₀ = 0,10 mol·L⁻¹, sans HA ni NO₂⁻. Pour HNO₂ + A⁻ ⇄ NO₂⁻ + HA, τ_f = 0,80. Sachant que pKₐ(HNO₂/NO₂⁻) = 3,30, calculer le pKₐ du couple HA/A⁻, arrondi au dixième.",
+      "answerKey": {
+        "value": 4.5,
+        "tolerance": 0.05
+      },
+      "explanation": "À l'équilibre, [NO₂⁻] = [HA] = 0,080 et [HNO₂] = [A⁻] = 0,020 mol·L⁻¹, donc K = (0,080 × 0,080) / (0,020 × 0,020) = 16. Puis log K = 1,20 = pKₐ(HA) − 3,30, d'où pKₐ(HA) = 4,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, la réaction HF + CH₃NH₂ ⇄ F⁻ + CH₃NH₃⁺ a une constante K = 3,16·10⁷, et la base F⁻ a un pK_b de 10,8. Calculer le pKₐ du couple CH₃NH₃⁺/CH₃NH₂, arrondi au dixième.",
+      "answerKey": {
+        "value": 10.7,
+        "tolerance": 0.05
+      },
+      "explanation": "Le pKₐ de HF vaut 14 − 10,8 = 3,2. Ensuite log K = log 3,16·10⁷ = 7,50, et log K = pKₐ(CH₃NH₃⁺) − pKₐ(HF), d'où pKₐ(CH₃NH₃⁺) = 3,2 + 7,50 = 10,7.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour HNO₂ + CN⁻ ⇄ NO₂⁻ + HCN, K = 1,0·10⁶. On mélange les réactifs de sorte que [HNO₂]₀ = 0,15 mol·L⁻¹ et [CN⁻]₀ = 0,10 mol·L⁻¹ juste après le mélange. Calculer la concentration [CN⁻] à l'équilibre, exprimée en 10⁻⁷ mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05
+      },
+      "explanation": "K étant très grande, la réaction est pratiquement totale : CN⁻ est le réactif limitant, il se forme [NO₂⁻] = [HCN] = 0,10 mol·L⁻¹ et il reste [HNO₂] = 0,15 − 0,10 = 0,050 mol·L⁻¹. Puis [CN⁻] = [NO₂⁻]·[HCN] / (K·[HNO₂]) = (0,10 × 0,10) / (1,0·10⁶ × 0,050) = 2·10⁻⁷ mol·L⁻¹, soit 2,0 en unité 10⁻⁷.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide fluorhydrique HF (Kₐ = 6,3·10⁻⁴) a une concentration C = 1,0·10⁻³ mol·L⁻¹. Calculer son taux d'avancement final τ_f, arrondi au centième (ions de l'eau négligés ; τ_f n'est pas négligeable devant 1).",
+      "answerKey": {
+        "value": 0.54,
+        "tolerance": 0.005
+      },
+      "explanation": "Kₐ = C·τ_f² / (1 − τ_f) s'écrit τ_f² + (Kₐ/C)·τ_f − Kₐ/C = 0, soit τ_f² + 0,63·τ_f − 0,63 = 0. La racine positive est τ_f = [−0,63 + √(0,63² + 4 × 0,63)] / 2 ≈ 0,54. L'approximation 1 − τ_f ≈ 1 donnerait ici une valeur fausse.",
+      "difficulty": 3
+    }
+  ]
+}

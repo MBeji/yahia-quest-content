@@ -1,0 +1,160 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le robot, ses tâches et sa sécurité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "110-117",
+    "items": [
+      "Activité 2 (robot : GCT et tâches)",
+      "Activité 3 (sécurité : GS et GC)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "La tâche descente/montée d'un robot est : 16 —X2+X6→ 17 [YV3] —SQ4→ 18 [YV3] —X4+X9→ 19 —SQ3→ 20 —X5+X10→ 16. Le coordinateur est à son étape 4 « montée » et la tâche à l'étape 18. Une fois la transition X4+X9 franchie, remets la suite dans l'ordre (SQ3 : bras en haut).",
+      "options": [
+        {
+          "id": "c",
+          "text": "La tâche atteint son étape 20, X20 devient vraie"
+        },
+        {
+          "id": "a",
+          "text": "La commande YV3 cesse et le bras remonte"
+        },
+        {
+          "id": "d",
+          "text": "Le coordinateur quitte l'étape 4 pour l'étape 5"
+        },
+        {
+          "id": "b",
+          "text": "Le capteur SQ3 s'actionne"
+        },
+        {
+          "id": "e",
+          "text": "La tâche revient à 16 grâce à X5"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "À l'étape 19, YV3 n'est plus commandée, donc le bras remonte jusqu'à SQ3 ; la tâche passe à 20 ; X20 fait avancer le coordinateur à 5 ; X5 ramène alors la tâche à 16.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le GRAFCET de conduite d'un robot contient : 11 —Acq→ 12 ; 12 —conditions initiales→ 13 ; 13 —Aut·Dcy→ 14 ; 13 —Man→ 15 ; 15 —Acq→ 12. Quels termes composent l'activation de l'étape 12 (« · » se lit « et ») ? Coche tous ceux qui conviennent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X11 · Acq"
+        },
+        {
+          "id": "b",
+          "text": "X15 · Acq"
+        },
+        {
+          "id": "c",
+          "text": "X13 · Man"
+        },
+        {
+          "id": "d",
+          "text": "X13 · Aut · Dcy"
+        },
+        {
+          "id": "e",
+          "text": "X12 · conditions initiales"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Deux transitions arrivent à l'étape 12 : depuis 11 et depuis 15, avec Acq. Les termes partant de 13 activent 14 ou 15, et X12 · conditions initiales est la condition qui fait quitter 12 vers 13.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coordinateur d'un robot enchaîne : avance du bras, descente, fermeture de la pince, montée, déplacement de A vers B, descente, attente, ouverture, montée, recul, retour de B vers A. La tâche « descente/montée » est appelée à chaque descente et à chaque montée. Combien de fois par cycle le coordinateur l'appelle-t-il ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Les descentes sont aux étapes 2 et 6, les montées aux étapes 4 et 9 du coordinateur : 2 + 2 = 4 appels.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le GRAFCET de sécurité d'un robot est : 0 {forçage de GC en {10} et de GCT en {20}} —/BS→ 1 —?→ 0. BS vaut 1 quand le capot est ouvert. Quelle réceptivité complète la transition 1→0 (« / » se lit « barre ») ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/BS"
+        },
+        {
+          "id": "b",
+          "text": "SB1"
+        },
+        {
+          "id": "c",
+          "text": "BS · SB1"
+        },
+        {
+          "id": "d",
+          "text": "BS"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le GS doit revenir à l'étape 0 quand le capot s'ouvre, c'est-à-dire quand BS passe à 1. La réceptivité 1→0 est donc BS, complément de celle de 0→1. SB1 n'a aucun rôle ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Capot ouvert, le GS d'un robot est à l'étape 0, qui force le GC en {10} et le GCT en {20}. Un opérateur appuie sur le bouton de départ cycle SB1. Que fait le GCT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il quitte l'étape 20, puisque SB1 est la condition de départ"
+        },
+        {
+          "id": "b",
+          "text": "Il reste à l'étape 20, car le forçage est toujours actif"
+        },
+        {
+          "id": "c",
+          "text": "Il active 20 et 21 en même temps"
+        },
+        {
+          "id": "d",
+          "text": "Il revient à l'étape qu'il occupait à l'ouverture"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Tant que le GS est à l'étape 0, l'ordre de forçage est maintenu : la situation {20} est imposée et aucune transition du GCT ne peut l'en faire sortir. Le forçage ne mémorise rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le coordinateur d'un robot, l'étape 11 lance le retour de la base de B vers A, puis attend l'étape 30 de la tâche : ... 26 —X5→ 27 [aller] —SQ2→ 28 —X11→ 29 [retour] —SQ1→ 30 —X0→ 26. Un élève écrit X28 au lieu de X30 après l'étape 11. Quelle conséquence pour le cycle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coordinateur ne peut plus jamais quitter son étape 11"
+        },
+        {
+          "id": "b",
+          "text": "La tâche de retour ne démarre jamais"
+        },
+        {
+          "id": "c",
+          "text": "Le coordinateur repart sans attendre la fin du retour"
+        },
+        {
+          "id": "d",
+          "text": "La tâche de retour reste bloquée à l'étape 28"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'activation de l'étape 11, la tâche est encore à 28 : X28 est déjà vraie, si bien que le coordinateur franchit aussitôt sa transition. La tâche part bien vers 29 (X11 vient d'être vraie), mais le coordinateur n'attend pas le capteur SQ1.",
+      "difficulty": 3
+    }
+  ]
+}

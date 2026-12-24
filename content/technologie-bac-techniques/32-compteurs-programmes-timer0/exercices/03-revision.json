@@ -1,0 +1,166 @@
+{
+  "title": "🔁 Révision ⭐⭐ : modulo, afficheurs et décompteurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "95-101",
+    "items": [
+      "Activités 8 à 11"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un compteur modulo 6 sur TMR0 (remise à zéro dès que TMR0 vaut 6, sans prédivision) part de 0. Quel chiffre affiche-t-il après 40 impulsions ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "40 = 6 × 6 + 4 : après six cycles complets, TMR0 vaut 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Des afficheurs multiplexés sont commandés par des PNP (0 = allumé), de RC3 (milliers) à RC0 (unités). Associe chaque mot de PORTC à son effet.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "0b1101"
+        },
+        {
+          "id": "l2",
+          "text": "0b0111"
+        },
+        {
+          "id": "l3",
+          "text": "0b1110"
+        },
+        {
+          "id": "l4",
+          "text": "0b1111"
+        },
+        {
+          "id": "r1",
+          "text": "Milliers allumés"
+        },
+        {
+          "id": "r2",
+          "text": "Aucun afficheur allumé"
+        },
+        {
+          "id": "r3",
+          "text": "Dizaines allumées"
+        },
+        {
+          "id": "r4",
+          "text": "Unités allumées"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le bit à 0 désigne le transistor passant : RC1 pour les dizaines, RC3 pour les milliers, RC0 pour les unités. Sans aucun 0, tout reste éteint.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Il faut afficher des mètres avec un capteur qui donne 100 impulsions par mètre, sans logique externe. Quelle solution convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TMR0 avec le prédiviseur réglé à 128, remis à 0 ensuite"
+        },
+        {
+          "id": "b",
+          "text": "TMR0 avec le prédiviseur réglé à 64"
+        },
+        {
+          "id": "c",
+          "text": "L'interruption RB0 avec un compte jusqu'à 100"
+        },
+        {
+          "id": "d",
+          "text": "TMR0 avec le prédiviseur réglé à 256"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le prédiviseur ne divise que par des puissances de 2, et 100 n'en est pas une. Une variable incrémentée dans la routine INT peut s'arrêter à 100.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un décompteur utilise Nr = 29 − TMR0 avec DIV = 128, TMR0 remis à 0 à 30. Le capteur donne 128 impulsions par kilomètre. Après 1 500 impulsions depuis le départ, que vaut Nr ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "TMR0 = 1500 / 128 = 11 (reste 92), donc Nr = 29 − 11 = 18.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un affichage multiplexé, pourquoi écrit-on PORTC = 0b1111 entre deux afficheurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour remettre à zéro le compteur TMR0 avant de le relire"
+        },
+        {
+          "id": "b",
+          "text": "Pour ne pas montrer un chiffre sur l'afficheur voisin"
+        },
+        {
+          "id": "c",
+          "text": "Pour convertir le chiffre en BCD"
+        },
+        {
+          "id": "d",
+          "text": "Pour allumer les quatre afficheurs à la fois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pendant que PORTB change de chiffre, aucun afficheur n'est alimenté : le nouveau chiffre ne fuit pas sur l'afficheur précédent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le décompteur par interruption, la boucle principale teste if (Nr < 0) Nr = 29;. Pourquoi Nr est-il déclaré signed int ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que Dec2Bcd n'accepte que les nombres signés, même positifs"
+        },
+        {
+          "id": "b",
+          "text": "Parce que 29 dépasse la capacité d'un octet"
+        },
+        {
+          "id": "c",
+          "text": "Parce que l'interruption exige des variables signées"
+        },
+        {
+          "id": "d",
+          "text": "Pour que la valeur −1 soit reconnue comme inférieure à 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand Nr passe sous 0, il doit valoir −1 pour que le test soit vrai. Un type non signé donnerait une grande valeur et le test ne serait jamais vrai.",
+      "difficulty": 2
+    }
+  ]
+}

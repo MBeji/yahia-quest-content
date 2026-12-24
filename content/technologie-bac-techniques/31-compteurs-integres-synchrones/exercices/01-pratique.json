@@ -1,0 +1,151 @@
+{
+  "title": "⭐ Exercice : broches, modes et premiers comptages",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "83-91",
+    "items": [
+      "Activités 2 et 4 (4510, 74193)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un capteur délivre des impulsions à la fréquence de 20 Hz. Combien d'impulsions un compteur reçoit-il pendant 3 secondes ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "N = f × t = 20 × 3 = 60 impulsions.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque broche du 4510 à sa fonction.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "/CE"
+        },
+        {
+          "id": "l2",
+          "text": "U/D"
+        },
+        {
+          "id": "l3",
+          "text": "PL"
+        },
+        {
+          "id": "l4",
+          "text": "MR"
+        },
+        {
+          "id": "r1",
+          "text": "Remet les sorties à 0"
+        },
+        {
+          "id": "r2",
+          "text": "Choisit comptage ou décomptage"
+        },
+        {
+          "id": "r3",
+          "text": "Autorise le comptage"
+        },
+        {
+          "id": "r4",
+          "text": "Recopie les entrées P sur les sorties"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "/CE valide le comptage (active à 0), U/D choisit le sens, PL charge les entrées de programmation et MR remet à zéro.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un 74160 affiche 3, avec /CLR = 1, /LOAD = 1, ENP = 1 et ENT = 0. Il reçoit 4 fronts montants sur CLK. Quelle valeur affiche-t-il ensuite ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le 74160 ne compte que si ENP et ENT valent tous deux 1. Avec ENT = 0 il est bloqué : les 4 fronts sont sans effet et il affiche toujours 3.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un compteur modulo 10 part de 0 et reçoit 27 impulsions. Quelle valeur affiche-t-il ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "27 = 2 × 10 + 7 : après deux cycles complets, il reste 7 impulsions, donc le compteur affiche 7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 4516 est à l'état 0, avec U/D = 0, /CE = 0, PL = 0 et MR = 0. Quel état prend-il au front montant suivant de CP ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U/D = 0 fait décompter. Le 4516 est binaire sur 4 bits : après 0 vient 15. La valeur 9 serait celle d'un compteur BCD, 1 celle d'un comptage, et 12 sauterait plusieurs états.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un 74160 reçoit /LOAD = 0 avec D C B A = 0110, entre deux fronts montants. Quand ses sorties prennent-elles la valeur 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dès que /LOAD passe à 0"
+        },
+        {
+          "id": "b",
+          "text": "Au front descendant suivant de CLK"
+        },
+        {
+          "id": "c",
+          "text": "Au front montant suivant de CLK"
+        },
+        {
+          "id": "d",
+          "text": "Quand ENP et ENT passent à 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le chargement du 74160 est synchrone : les données sont recopiées au front montant suivant. Le chargement immédiat est celui des circuits asynchrones comme le 4510.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : compter sans perdre une impulsion",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "95-101",
+    "items": [
+      "Activités 8 à 11"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un capteur est sur RA4 avec DIV = 32. Le programme remet TMR0 à 0 dès qu'il vaut 10 et ajoute alors 1 à n. Après 7 000 impulsions depuis le départ (n = 0), que vaut n ?",
+      "answerKey": {
+        "value": 21
+      },
+      "explanation": "TMR0 avance 7000 / 32 = 218 fois (reste 24). Chaque dizaine d'avances incrémente n : n = 21 et TMR0 = 8, soit i = 218.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un capteur donne 16 impulsions par mètre et doit compter les mètres avec TMR0, sur les fronts descendants de RA4. Les bits /RBPU et INTEDG restent à 1. Quelle valeur écrire dans OPTION_REG ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0xE3"
+        },
+        {
+          "id": "b",
+          "text": "0xF3"
+        },
+        {
+          "id": "c",
+          "text": "0xFB"
+        },
+        {
+          "id": "d",
+          "text": "0xF4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1111 0011 : T0CS = 1, T0SE = 1 (descendant), PSA = 0 et PS = 011 (DIV = 16). 0xE3 compte les fronts montants, 0xFB supprime la division et 0xF4 divise par 32.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Des afficheurs multiplexés (PNP, 0 = allumé) affichent les unités puis les dizaines. Ordonne les instructions, en partant du chargement des unités.",
+      "options": [
+        {
+          "id": "a",
+          "text": "PORTB = diz;"
+        },
+        {
+          "id": "b",
+          "text": "PORTB = unit;"
+        },
+        {
+          "id": "c",
+          "text": "PORTC = 0b1101; delay_ms(5);"
+        },
+        {
+          "id": "d",
+          "text": "PORTC = 0b1111; delay_ms(1);"
+        },
+        {
+          "id": "e",
+          "text": "PORTC = 0b1110; delay_ms(5);"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On charge le chiffre, on allume son seul afficheur, on éteint tout, puis on charge le chiffre suivant et on allume les dizaines. Charger diz sans éteindre ferait apparaître ce chiffre sur les unités.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quatre afficheurs multiplexés sont balayés à tour de rôle : chacun reste allumé 4 ms, puis tous sont éteints 1 ms. Combien de balayages complets y a-t-il par seconde ?",
+      "answerKey": {
+        "value": 50
+      },
+      "explanation": "Un balayage dure 4 × (4 + 1) = 20 ms, donc 1000 / 20 = 50 balayages par seconde.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut un compteur modulo 12 (0 à 11). Le programme contient if (TMR0 == 11) TMR0 = 0; avant l'affichage. Que fait-il réellement, et comment le corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Modulo 11 : tester 12"
+        },
+        {
+          "id": "b",
+          "text": "Modulo 11 : tester 10"
+        },
+        {
+          "id": "c",
+          "text": "Modulo 12 : ne rien changer"
+        },
+        {
+          "id": "d",
+          "text": "Modulo 13 : tester 10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le cycle affiché va de 0 à 10, soit 11 états : la valeur 11 est effacée avant d'être affichée. Pour 0 à 11, on teste 12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un décompteur utilise l'interruption RB0 : 64 impulsions par kilomètre, j remis à 0 à 64 (Nr perd alors 1), Nr = 29 et j = 0 au départ. Après 1 000 impulsions, que vaut j ?",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "1000 = 15 × 64 + 40 : Nr a été décrémenté 15 fois (Nr = 14) et j vaut 40, les impulsions du kilomètre en cours.",
+      "difficulty": 3
+    }
+  ]
+}
