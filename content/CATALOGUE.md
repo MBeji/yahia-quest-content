@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**123 subjects · 1319 chapters · 7571 exercises · 6 themes · 0 stub(s)**
+**124 subjects · 1323 chapters · 7606 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -106,7 +106,7 @@
 | `sciences-vie-terre-7eme` | علوم الحياة والأرض | 7eme-base | ar | 7 | 42 | 7 |
 | `math-8eme` | الرياضيات | 8eme-base | ar | 12 | 72 | 12 |
 | `french-8eme` | Français | 8eme-base | fr | 10 | 60 | 10 |
-| `arabic-8eme` | العربية | 8eme-base | ar | 23 | 127 | 23 |
+| `arabic-8eme` | العربية | 8eme-base | ar | 23 | 146 | 23 |
 | `sciences-physiques-8eme` | العلوم الفيزيائية | 8eme-base | ar | 6 | 36 | 6 |
 | `english-8eme` | English | 8eme-base | en | 5 | 30 | 5 |
 | `sciences-vie-terre-8eme` | علوم الحياة والأرض | 8eme-base | ar | 8 | 48 | 8 |
@@ -128,6 +128,7 @@
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 96 | 13 |
+| `svt-bac-sciences-exp` | Sciences de la Vie et de la Terre | bac-sciences-exp | fr | 4 | 16 | 4 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 92 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
