@@ -1,0 +1,142 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter du relevé à l'avancement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Du zinc en excès réagit avec 100 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ : Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O, transformation totale. Volume molaire : 24,0 L·mol⁻¹. On relève le volume de H₂ recueilli :\nt (min) : 0 ; 1 ; 2 ; 4 ; 6 ; 10\nV (mL) : 0 ; 22 ; 40 ; 60 ; 74 ; 94\nDonner le temps de demi-réaction, en minutes (nombre entier).",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.2,
+        "unit": "min"
+      },
+      "explanation": "n_i(H₃O⁺) = 0,10 × 0,100 = 1,0×10⁻² mol, d'où x_f = 5,0×10⁻³ mol et un volume final de 5,0×10⁻³ × 24,0 = 120 mL. La moitié de x_f correspond à 60 mL, lus à 4 min. La dernière valeur du tableau (94 mL) n'est pas le volume final.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La réaction E + OH⁻ → A⁻ + B est totale ; E est un composé organique. Le mélange est équimolaire, à 0,040 mol·L⁻¹ pour chaque réactif. À chaque date, une prise de 10,0 mL est dosée par de l'acide chlorhydrique à 0,020 mol·L⁻¹ ; on relève le volume V versé à l'équivalence :\nt (min) : 5 ; 10 ; 20 ; 30 ; 45\nV (mL) : 16,0 ; 13,4 ; 10,0 ; 8,0 ; 6,2\nDonner le temps de demi-réaction, en minutes (nombre entier).",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.5,
+        "unit": "min"
+      },
+      "explanation": "Dans une prise, n(OH⁻) initial = 0,040 × 10,0×10⁻³ = 4,0×10⁻⁴ mol, et x = 4,0×10⁻⁴ − 0,020 × V. Totale et équimolaire, x_f = 4,0×10⁻⁴ mol, donc t₁/₂ correspond à x = 2,0×10⁻⁴ mol, soit 0,020 × V = 2,0×10⁻⁴ mol et V = 10,0 mL, atteint à 20 min.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20,0 mL d'eau oxygénée de concentration C inconnue et 30,0 mL de KI à 0,10 mol·L⁻¹, avec un large excès d'acide. La réaction H₂O₂ + 2 I⁻ + 2 H₃O⁺ → 4 H₂O + I₂ est totale et H₂O₂ est limitant. À la fin, [I⁻] = 0,040 mol·L⁻¹. Quelle est la valeur de C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,025 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,045 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,050 mol·L⁻¹",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "0,10 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le mélange fait 50,0 mL : il reste 0,040 × 0,0500 = 2,0×10⁻³ mol d'I⁻ sur 3,0×10⁻³ mol, soit 1,0×10⁻³ mol disparues. I⁻ a le coefficient 2 : x_f = 5,0×10⁻⁴ mol = n_i(H₂O₂), d'où C = 5,0×10⁻⁴ / 0,0200 = 0,025 mol·L⁻¹. La valeur 0,050 oublie le coefficient, 0,045 prend 30 mL pour le volume final et 0,10 prend la quantité restante pour l'avancement.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange 40,0 mL de Na₂S₂O₈ à 0,050 mol·L⁻¹ et 60,0 mL de KI à 0,10 mol·L⁻¹. La réaction S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ est totale. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions I⁻ sont en excès"
+        },
+        {
+          "id": "b",
+          "text": "À la fin, [I₂] = 0,020 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "À t = t₁/₂, [I⁻] = 0,030 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "À t = t₁/₂, [S₂O₈²⁻] = 0,010 mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "À la fin, [SO₄²⁻] = 0,020 mol·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "n_i(S₂O₈²⁻) = 2,0×10⁻³ mol et n_i(I⁻) = 6,0×10⁻³ mol ; les bornes sont 2,0×10⁻³ et 3,0×10⁻³ mol, donc x_f = 2,0×10⁻³ mol et I⁻ est en excès. À la fin, dans 0,100 L, [I₂] = 0,020 et [SO₄²⁻] = 0,040 mol·L⁻¹. À t₁/₂, x = 1,0×10⁻³ mol : [I⁻] = (6,0 − 2,0)×10⁻³ / 0,100 = 0,040 mol·L⁻¹ et [S₂O₈²⁻] = 0,010 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 1,0×10⁻² mol de S₂O₈²⁻ avec un excès de KI, dans 200 mL. À la date t, on dose aussitôt le diiode d'une prise de 10,0 mL par du thiosulfate à 0,050 mol·L⁻¹ : l'équivalence est à 8,0 mL. Équations : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ et I₂ + 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 I⁻. Quelle quantité de S₂O₈²⁻ reste-t-il dans le mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0×10⁻³ mol",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "4,0×10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "6,0×10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "9,8×10⁻³ mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(S₂O₃²⁻) = 0,050 × 8,0×10⁻³ = 4,0×10⁻⁴ mol, donc n(I₂) = 2,0×10⁻⁴ mol dans la prise et 20 fois plus dans le mélange : x = 4,0×10⁻³ mol. S₂O₈²⁻ a le coefficient 1 : il reste 1,0×10⁻² − 4,0×10⁻³ = 6,0×10⁻³ mol. La valeur 2,0×10⁻³ oublie le facteur 2 du dosage, 4,0×10⁻³ est x et 9,8×10⁻³ oublie le facteur 20 de la prise.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel volume de dichromate de potassium à 0,025 mol·L⁻¹ faut-il ajouter à 25,0 mL d'ions Fe²⁺ à 0,12 mol·L⁻¹, en milieu acide, pour que les deux réactifs disparaissent ensemble ? Équation : Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H₃O⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 21 H₂O.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,3 mL"
+        },
+        {
+          "id": "b",
+          "text": "20 mL"
+        },
+        {
+          "id": "c",
+          "text": "1,2×10² mL",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "7,2×10² mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Fe²⁺) = 0,12 × 25,0×10⁻³ = 3,0×10⁻³ mol, de coefficient 6 : x_f = 5,0×10⁻⁴ mol. Cr₂O₇²⁻ a le coefficient 1 : il en faut 5,0×10⁻⁴ mol, soit V = 5,0×10⁻⁴ / 0,025 = 2,0×10⁻² L = 20 mL. La valeur 1,2×10² mL oublie le coefficient 6, 7,2×10² mL multiplie par 6 au lieu de diviser et 3,3 mL divise deux fois.",
+      "difficulty": 3
+    }
+  ]
+}
