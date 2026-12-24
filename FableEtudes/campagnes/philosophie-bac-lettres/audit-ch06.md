@@ -313,3 +313,35 @@ Explication :
 ## Limites
 
 Longueurs des options et citations des textes de remplacement vérifiées par script. Les gates du moteur (`content:check`, `content:qa:strict`, `content:tranche`) sont à passer après application : ils n'ont pas été lancés sur ces textes.
+
+## Re-vérification
+
+Faite le 2026-12-24 sur `5504cf44`, pour les 19 questions modifiées depuis `e4f5c4c7`. Clés masquées pendant la résolution. Limite : l'auditeur avait proposé une bonne part de ces textes ; la relecture n'est donc pas neuve, sauf pour les passages adaptés par l'auteur.
+
+**19 questions, 0 clé divergente, 0 BLOCKER, 0 MAJOR.**
+
+| Question | Ma réponse (= clé) | Verdict |
+| --- | --- | --- |
+| 05 · Q5 | b | OK |
+| 06 · Q3 | a,c | OK |
+| 06 · Q4 | a | OK |
+| 06 · Q5 | c | OK |
+| 07 · Q5 | c | OK |
+| 08 · Q5 | c | OK |
+| 09 · Q3 | l1r3 l2r4 l3r2 l4r1 | OK |
+| 09 · Q6 (ancienne Q7) | a,b,c,d | OK |
+| 10 · Q2 | a,b,c | OK |
+| 10 · Q3 | d | OK |
+| 10 · Q5 | c | OK |
+| 11 · Q2 | a | OK |
+| 11 · Q5 | b | OK |
+| 12 · Q2 (ancienne Q3) | l1r3 l2r4 l3r2 l4r1 | OK, un MINOR ci-dessous |
+| 12 · Q4 | c | OK |
+| 12 · Q6 | d | OK |
+| 13 · Q3 | a,b,c | OK |
+| 13 · Q4 | a | OK |
+| 13 · Q5 | b | OK |
+
+Contrôlé aussi : citations d'examen présentes dans les transcriptions (script), rampes non décroissantes dans les 9 fichiers, explication de 12 Q2 qui ne donne plus la clé de 12 Q5, option de 10 Q2 qui ne donne plus celle de 10 Q5.
+
+MINOR (facultatif), 12 · Q2 : la coupe « بين أعضاء عديدين (…) يحكم بواسطة » laisse le verbe « يحكم » sans sujet. Remplacer `(…) يحكم بواسطة قوانين عامّة` par `(…) إلاّ أنّه حاكم ينبغي عليه، في السّير العادي للإدارة، أن يحكم بواسطة قوانين عامّة` (texte exact de la transcription).
