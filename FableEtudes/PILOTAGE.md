@@ -134,7 +134,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 23/23 | — pas d'examen national | notions manquantes ajoutées le 2026-12-24 (19 missions neuves) ; reste le contenu hors programme à déplacer vers la 9ᵉ (fiche § 5 bis, lot 2) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
+| arabe (`arabic-8eme`) | ✅ complète 100 % (R-7 2026-12-24) | 22/22 | — pas d'examen national | notions manquantes ajoutées le 2026-12-24 (19 missions neuves) ; contenu hors programme déplacé le même jour : المنادى et أحكام العدد en 9ᵉ, `05-munada` retiré (fiche § 5 bis) ; chapitres corrigés sur le manuel relu le 2026-12-24 |
 | anglais (`english-8eme`) | ⚠️ partielle 100 % | 5 | — pas d'examen national | compléter la fiche |
 | francais (`french-8eme`) | ✅ complète | 10 | — pas d'examen national | — |
 
@@ -142,7 +142,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; 5 pièges sans distracteur faute de question qui teste la notion (01 n°1, 04 n°10, 06 n°4, 15 n°12, 16 n°6 ; `campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; relecture native des libellés d'étiquette (38 + 7 neufs du 2026-12-12) |
+| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; 5 pièges sans distracteur faute de question qui teste la notion (01 n°1, 04 n°10, 06 n°4, 15 n°12, 16 n°6 ; `campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; relecture native des libellés d'étiquette (38 + 7 neufs du 2026-12-12) ; 2026-12-24 : missions `04`/08 (علامات المنادى) et `19`/07 (مئات, آلاف, معطوف) reprises de la 8ᵉ |
 | anglais (`english`) | ✅ complète | 10/10 | ✅ 41 sujets 2001-2026 · 26 missions · 3 épreuves blanches | noms des chapitres 06 et 07 du manifeste ≠ contenu (`36-…/en-cours/anglais/SUIVIS.md` S1) |
 | francais (`french`) | ✅ validée R-7 | 15/15 | ✅ 41 sujets 2001-2026 · 33 missions · 7 épreuves blanches | épreuve blanche du module 5 possible |
 | maths (`math`) | ✅ complète | 15/15 | ✅ 40 sujets 2001-2026 · 238 missions · 10 épreuves blanches | mission `01/08-devoir` : questions 1, 6 et 7 débordent du chapitre (à reprendre) |
@@ -213,7 +213,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 35 missions sur 66 publiées (ch.01-03, 05, 06, 08, 11) | ch.04, 07, 09 : 31 missions en audit |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
-| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 4/15 (ch.01-04) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 05-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | 33/41 (génie mécanique 25/25 ; génie électrique 8/16, ch. 26-33, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 23 de génie électrique | génie électrique : ch. 34-41 (A.L.I., réseau triphasé, moteurs, hacheur) et leurs missions, en cours |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
