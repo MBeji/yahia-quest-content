@@ -5022,6 +5022,8 @@ commun `نداءات` et des faux positifs de normalisation). `101908` porte la 
 ص 29**. Tableau complet : §2 sexies. ⚠️ **La 9ᵉ est l'année de concours** — c'est là que la
 notion compte.
 
+✅ **2026-12-24** : chapitre retiré de la 8ᵉ, contenu porté par `arabic/04-al-asalib` (§ 5 bis).
+
 ### B2 — 🟡 `06-3adad` (العدد) : **l'écart est réel mais il n'est pas total, et le §2 quater se trompait dans le sens strict**
 
 Ce que sert le chapitre : « مطابقة 1 و2 للمعدود، ومخالفة 3 إلى 10، وثبات ألفاظ العقود والمئة
@@ -5039,6 +5041,7 @@ Ce que sert le chapitre : « مطابقة 1 و2 للمعدود، ومخالفة 
 - 🔴 **Le `chapter.json` de `06-3adad` porte la phrase « لا يَرِد اسمُ … »** (description). Elle
   a été écrite au vu de `101808` seul. **Elle est trop forte** au regard de `101806` p.191.
   **Aucun fichier n'a été modifié** (ce lot constate) — mais la phrase est à reprendre.
+- ✅ **2026-12-24** : phrase reprise, أحكام passées en 9ᵉ (`arabic/19-al-adad-wal-madud`), chapitre recentré (§ 5 bis).
 
 ### B3 — 🔴 `07-uslub-ta3ajjub` (أسلوب التعجّب) : **le verdict « absent » est RENVERSÉ**
 
@@ -5118,8 +5121,8 @@ pas général.
 | 02 | `02-tawkid` | 🟡 pré-requis en vigueur ; contenu **daté pré-2006** |
 | 03 | `03-badal` | 🟠 **le plus faible** — 1 mention en vigueur, 0 au canal نصوص ; contenu **daté pré-2006** |
 | 04 | `04-3atf` | 🟡 pré-requis en vigueur ; contenu **daté pré-2006**, + `حتّى` non attesté |
-| 05 | `05-munada` | ⬆️ **notion de 9ᵉ** — 0 sur les trois sources de 8ᵉ |
-| 06 | `06-3adad` | 🟡 **أحكام = 9ᵉ**, **كتابة العدد بالحروف = 8ᵉ** (`101806` p.191) |
+| 05 | `05-munada` | ⬆️ **notion de 9ᵉ** — 0 sur les trois sources de 8ᵉ ; retiré le 2026-12-24 |
+| 06 | `06-3adad` | 🟡 **أحكام = 9ᵉ**, **كتابة العدد بالحروف = 8ᵉ** (`101806` p.191) ; أحكام déplacées le 2026-12-24 |
 | 07 | `07-uslub-ta3ajjub` | ✅ **au programme de 8ᵉ** (`101806` p.85 · 259) — verdict « absent » **renversé** ; `أفعِلْ به` non attesté |
 | 08 | `08-jumla-murakkaba` | ✅ 8ᵉ (`101808` leçons إعراب 1–2) |
 | 09–12 | `09` · `10` · `11` · `12` | ✅ 8ᵉ (`101808` صرف 7 · 5+9 · 8 · 11+4) — `10` est **confirmé par `101806` p.131** (اسم الآلة على وزن «فاعول» : حاسوب · ناقوس · ماعون), que le chapitre sert déjà sans avoir lu la source |
@@ -5139,7 +5142,7 @@ entières et elles sont à Mohamed :
    5ᵉ, 6ᵉ et 7ᵉ — **le trancher niveau par niveau coûterait quatre fois.**
 2. **Que faire de `05-munada` et de la moitié « أحكام » de `06-3adad`**, qui servent du 9ᵉ un an
    trop tôt — sachant qu'un chapitre retiré **orpheline les étoiles et les sceaux acquis**
-   (`docs/etoiles-et-sceaux.md` du moteur).
+   (`docs/etoiles-et-sceaux.md` du moteur). ✅ **Tranché et fait le 2026-12-24** (§ 5 bis).
 3. **Corriger ou non les deux `description`** de `06-3adad` et `07-uslub-ta3ajjub`, qui affirment
    une absence au programme que `101806` dément. ✅ **Fait le 2026-12-23** (§ 5 bis).
 
@@ -5147,58 +5150,71 @@ entières et elles sont à Mohamed :
 
 Audit question par question : 877 questions re-résolues (41 par chapitre pour 01-12 et 35 pour 13-23). Trois clés fausses,
 corrigées (`14` 02-boss Q2 et 05-entrainement Q5, `18` 04-defi Q3), ainsi que les règles fausses du cours.
-Ce qui suit est **seulement listé** : écarts de couverture ou de chapitrage, rien n'a été réécrit.
+Ce qui suit listait les écarts de couverture ou de chapitrage. **Arbitrage de Mohamed du 2026-12-24** : « Ajoute les notions
+manquantes, puis déplace le contenu hors programme. »
+
+**Lot 2, traité le 2026-12-24** : `05-munada` est retiré de la 8ᵉ (22 chapitres, le numéro 05 reste vide) et le contenu hors
+programme qui a une place ailleurs y est déplacé. Le détail suit, ligne par ligne, sous « Chapitrage ».
+
+**Lot 1, traité le 2026-12-24** : chaque notion manquante des deux tableaux est enseignée dans le cours de son chapitre, puis
+testée dans une mission neuve (`07-…` pour 01-04 et 08-12, `06-…` pour 13-20, 22 et 23). La colonne « État » dit le reste.
 
 **Chapitrage**
 
 - `05-munada` et la partie « أحكام العدد » de `06-3adad` relèvent de la 9ᵉ (B1, B2) ; seule la date en
-  lettres (`101806` p. 191) est de 8ᵉ.
+  lettres (`101806` p. 191) est de 8ᵉ. ✅ **Déplacé le 2026-12-24** : المنادى dans `arabic/04-al-asalib` (mission 08), أحكام
+  العدد dans `arabic/19-al-adad-wal-madud` (mission 07). `06-3adad` est recentré sur la كتابة بالحروف (quiz et 3 missions).
 - `12-jam3-taksir-wa-masadir` : 19 questions sur 41 portent sur القلّة / الكثرة / منتهى الجموع et المصدر
   الصناعيّ, que le chapitre dit lui-même hors du manuel. `11-siyagh-mubalagha` : 5 questions sur عمل صيغة
   المبالغة. `09-ism-tafdil` : 5 questions sur les verbes exclus (جامد، ناقص، مجهول…).
+  ✅ **Traité le 2026-12-24** : المصدر الصناعيّ quitte le chapitre 12 ; `arabic/14-an-nisba-wal-masdar-as-sinai` testait déjà
+  tout ce qui en était repris. « قابل للمفاضلة » (09) passe dans `arabic-2eme-sec-lettres/13-waraqat-lughawiya-2`.
+  **Reste en 8ᵉ** : منتهى الجموع, que le guide `501802` définit (p. 150) ; القلّة / الكثرة, عمل صيغة المبالغة et les autres
+  verbes exclus, qu'aucune fiche ne place à un autre niveau (aucun n'est supprimé, décision de Mohamed : déplacer).
 - Les نصوص et المحفوظات de `101806` n'ont aucun chapitre.
-- `05-munada` dit le منادى « مبنيّ على الضمّ » ; `101908` (9ᵉ) dit « حكم المنادى الرفع ». À harmoniser.
+- `05-munada` dit le منادى « مبنيّ على الضمّ » ; `101908` (9ᵉ) dit « حكم المنادى الرفع ». À harmoniser. ✅ **2026-12-24** : le contenu
+  déplacé en 9ᵉ suit la formulation de `101908`.
 
 **Notions du guide `501802` non servies**
 
-| Chapitre | Manque |
-| --- | --- |
-| 01 | نعت مركّب إضافيّ ou موصوليّ (p. 49-50) ; تعدّد النعت |
-| 02 | «عامّة», «بنفسه» ; إنّ، القسم، قد comme procédés de توكيد |
-| 03 | اسم الإشارة + معرّف بأل comme بدل (p. 57) |
-| 04 | الفاء pour la cause ; العطف sans حرف ; حروف الاستئناف (p. 35) |
-| 09 | «خير» et «شرّ» comme noms de تفضيل (p. 126) |
-| 10 | «ناقوس», «ماعون» (`101806` p. 131) ; lieux et outils par le seul lexique ; مُفَعِّل comme outil (p. 134) |
-| 11 | de la مبالغة au nom de métier (p. 123) |
-| 12 | فَعْلَلَ ← فَعْلَلة / فِعْلال (p. 118) ; ضوابط du مصدر الثلاثيّ par le sens (p. 116) ; اسم الجمع (p. 150) |
-| 13, 14 | «لَوْ», cinquième موصول حرفيّ (p. 24, 93-94) |
-| 16 | مفعول أوّل ou ثانٍ مركّب موصوليّ (p. 93) |
-| 17 | مبتدأ مركّب نعتيّ à نعت إسناديّ (p. 84) ; صلة réduite |
-| 18 | خبر شبه إسناديّ (p. 85) ; aucun exemple de خبر موصوليّ حرفيّ |
-| 22 | حرف الجرّ + «أنَّ» et «لِكَيْ» (p. 96-97), sans leçon propre |
-| 23 | les trois روابط de l'اسميّة non temporelle : واو, ضمير, les deux (p. 101) |
+| Chapitre | Manque | État |
+| --- | --- | --- |
+| 01 | نعت مركّب إضافيّ ou موصوليّ (p. 49-50) ; تعدّد النعت | ajouté |
+| 02 | «عامّة», «بنفسه» ; إنّ، القسم، قد comme procédés de توكيد | ajouté |
+| 03 | اسم الإشارة + معرّف بأل comme بدل (p. 57) | ajouté |
+| 04 | الفاء pour la cause ; العطف sans حرف ; حروف الاستئناف (p. 35) | ajouté |
+| 09 | «خير» et «شرّ» comme noms de تفضيل (p. 126) | ajouté |
+| 10 | «ناقوس», «ماعون» (`101806` p. 131) ; lieux et outils par le seul lexique ; مُفَعِّل comme outil (p. 134) | ajouté |
+| 11 | de la مبالغة au nom de métier (p. 123) | ajouté |
+| 12 | فَعْلَلَ ← فَعْلَلة / فِعْلال (p. 118) ; ضوابط du مصدر الثلاثيّ par le sens (p. 116) ; اسم الجمع (p. 150) | ajouté |
+| 13, 14 | «لَوْ», cinquième موصول حرفيّ (p. 24, 93-94) | ajouté |
+| 16 | مفعول أوّل ou ثانٍ مركّب موصوليّ (p. 93) | ajouté |
+| 17 | مبتدأ مركّب نعتيّ à نعت إسناديّ (p. 84) ; صلة réduite | ajouté |
+| 18 | خبر شبه إسناديّ (p. 85) ; aucun exemple de خبر موصوليّ حرفيّ | ajouté |
+| 22 | حرف الجرّ + «أنَّ» et «لِكَيْ» (p. 96-97), sans leçon propre | ajouté |
+| 23 | les trois روابط de l'اسميّة non temporelle : واو, ضمير, les deux (p. 101) | ajouté |
 
-**Exercices et formes de `101808` non servis** (confrontation du 2026-12-24 à la fiche terminée ; listé seulement)
+**Exercices et formes de `101808` non servis** (confrontation du 2026-12-24 à la fiche terminée)
 
-| Chapitre | Manque |
-| --- | --- |
-| 02 | sans appui dans `101808` : كلا / كلتا et le توكيد لفظيّ (le manuel ne montre que « جميعهنّ », p.52) |
-| 07 | analyse de « أفعِلْ به » : le guide `501902` (p.35, 9ᵉ) fait du nom un مفعول به, le chapitre un فاعل et signale l'autre analyse |
-| 08 | transformer une phrase simple en مركّبة et l'inverse (p.8-12) ; nature اسميّ / فعليّ du مركّب إسناديّ (p.15) |
-| 08, 13-15 | analyse par « الصناديق » (p.17, 22, 27, 32) |
-| 09 | aucune question sur مقارنة / تفضيل مطلق (p.130-135) ; أفعل de تفضيل ou صفة مشبّهة (p.133) ; خير et شرّ (p.130-135) |
-| 10 | temps et lieu par le lexique ou la dérivation (p.118, 121-122) ; القرينة صناعيّة / معنويّة (p.117) |
-| 11 | مِفْعِيل (p.137, 140), فِعْلال et فَعِل (p.140) ; cinq des neuf أوزان sans question |
-| 13 | « أيّ » dans la liste des موصولات (p.19-20) |
-| 13, 15 | اختزال du مركّب موصوليّ par un مشتقّ (p.22, 31) ; نائب الفاعل en جارّ ومجرور (p.30-31) |
-| 16 | درى n'est dans aucune des trois catégories (p.39) ; « أنْ » sans exemple (p.38) |
-| 17 | اسم كان / ليس / لعلّ en مركّب موصوليّ (p.43-45) ; مشتقّ ou مصدر ↔ موصوليّ (p.44-47) |
-| 18 | rendre complexe une اسميّة par son خبر (p.50, 55) ; خبر de لكنّ، لعلّ، ليس |
-| 19 | exemple de كاد + أنْ (p.57, 59) ; وضع، عمل، انبرى، قارب ; conjugaison de أوشك (p.58) |
-| 20 | إسناد اسميّ dans le مفعول فيه (p.66) ; لمّا، إذ، بينما، منذ (p.63-69) |
-| 21 | le تأكيد, servi, n'est pas nommé dans la leçon (p.70-75) |
-| 22 | transformation d'un مصدر en « حتّى » + مضارع (p.77) |
-| 23 | واو المعيّة (p.85) ; la règle « نكرة ← نعت، معرفة ← حال », servie, n'est pas dans la leçon |
+| Chapitre | Manque | État |
+| --- | --- | --- |
+| 02 | sans appui dans `101808` : كلا / كلتا et le توكيد لفظيّ (le manuel ne montre que « جميعهنّ », p.52) | remarque : rien à ajouter ; contenu gardé, sans appui dans `101808` |
+| 07 | analyse de « أفعِلْ به » : le guide `501902` (p.35, 9ᵉ) fait du nom un مفعول به, le chapitre un فاعل et signale l'autre analyse | remarque : rien à ajouter ; le chapitre donne les deux analyses |
+| 08 | transformer une phrase simple en مركّبة et l'inverse (p.8-12) ; nature اسميّ / فعليّ du مركّب إسناديّ (p.15) | ajouté |
+| 08, 13-15 | analyse par « الصناديق » (p.17, 22, 27, 32) | ajouté (figures en boîtes) |
+| 09 | aucune question sur مقارنة / تفضيل مطلق (p.130-135) ; أفعل de تفضيل ou صفة مشبّهة (p.133) ; خير et شرّ (p.130-135) | ajouté |
+| 10 | temps et lieu par le lexique ou la dérivation (p.118, 121-122) ; القرينة صناعيّة / معنويّة (p.117) | ajouté |
+| 11 | مِفْعِيل (p.137, 140), فِعْلال et فَعِل (p.140) ; cinq des neuf أوزان sans question | ajouté |
+| 13 | « أيّ » dans la liste des موصولات (p.19-20) | ajouté |
+| 13, 15 | اختزال du مركّب موصوليّ par un مشتقّ (p.22, 31) ; نائب الفاعل en جارّ ومجرور (p.30-31) | ajouté |
+| 16 | درى n'est dans aucune des trois catégories (p.39) ; « أنْ » sans exemple (p.38) | ajouté |
+| 17 | اسم كان / ليس / لعلّ en مركّب موصوليّ (p.43-45) ; مشتقّ ou مصدر ↔ موصوليّ (p.44-47) | ajouté |
+| 18 | rendre complexe une اسميّة par son خبر (p.50, 55) ; خبر de لكنّ، لعلّ، ليس | ajouté |
+| 19 | exemple de كاد + أنْ (p.57, 59) ; وضع، عمل، انبرى، قارب ; conjugaison de أوشك (p.58) | ajouté |
+| 20 | إسناد اسميّ dans le مفعول فيه (p.66) ; لمّا، إذ، بينما، منذ (p.63-69) | ajouté |
+| 21 | le تأكيد, servi, n'est pas nommé dans la leçon (p.70-75) | remarque : rien à ajouter |
+| 22 | transformation d'un مصدر en « حتّى » + مضارع (p.77) | ajouté |
+| 23 | واو المعيّة (p.85) ; la règle « نكرة ← نعت، معرفة ← حال », servie, n'est pas dans la leçon | واو المعيّة ajoutée ; la règle « نكرة ← نعت » : remarque, rien à ajouter |
 
 **Tranché sur l'image de `101808`** (2026-12-24, agrandissements de 250 à 1200 dpi ; citations complètes au § 2 octies)
 

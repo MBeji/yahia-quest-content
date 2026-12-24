@@ -256,7 +256,7 @@ La courbe commence avec une forte pente puis s'aplatit sur l'asymptote d'ordonn�
 > ⚠️ Piège classique : « le condensateur est déchargé donc i = 0 à t = 0 ». Faux : c'est la **tension** u_C qui vaut 0 à t = 0 (elle ne peut pas sauter). Toute la tension E se retrouve alors aux bornes de R, donc i(0) = E/R = I₀, le maximum. C'est à la **fin** de la charge que i tend vers 0 et que u_C tend vers E.
 
 ::: propriete
-**Charge d'un dipôle RC** — Au début : u_C = 0 et i = E/R. À la fin : u_C = E, q = C·E et i = 0. Entre les deux, u_C et q croissent exponentiellement tandis que i décroît exponentiellement. Pour visualiser i, on lit u_R = R·i sur une voie de l'oscilloscope (générateur à masse flottante, masse en A : Y1 donne u_DA = R·i ; Y2, avec le bouton INV, donne u_AB = u_C).
+**Charge d'un dipôle RC** — Au début : u_C = 0 et i = E/R. À la fin : u_C = E, q = C·E et i = 0. En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert. Entre les deux, u_C et q croissent exponentiellement tandis que i décroît exponentiellement. Pour visualiser i, on lit u_R = R·i sur une voie de l'oscilloscope (générateur à masse flottante, masse en A : Y1 donne u_DA = R·i ; Y2, avec le bouton INV, donne u_AB = u_C).
 :::
 
 ::: verifie À toi : une charge numérique

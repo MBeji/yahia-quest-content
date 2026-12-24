@@ -1,0 +1,164 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 1 ⭐⭐⭐ : Estérification en ampoules, dosages successifs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les ampoules 1 à 9 portent un bouchon muni d'un tube capillaire et sont plongées dans un bain-marie. Quels sont les intérêts respectifs de ces deux opérations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limiter les pertes par vaporisation ; augmenter l'avancement final",
+          "misconceptionTag": "phys.acar.catalyseur-augmente-rendement"
+        },
+        {
+          "id": "b",
+          "text": "Limiter les pertes par vaporisation ; accélérer la réaction"
+        },
+        {
+          "id": "c",
+          "text": "Laisser entrer l'eau de l'air ; accélérer la réaction"
+        },
+        {
+          "id": "d",
+          "text": "Laisser entrer l'eau de l'air ; augmenter l'avancement final"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le capillaire condense les vapeurs, ce qui évite de perdre des constituants. Le bain-marie chauffe à température constante : la réaction est plus rapide, sans que la composition finale de cette réaction athermique en soit changée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. V_BE0 est le volume équivalent à t = 0, V_BEi celui de l'ampoule i ; la soude neutralise à la fois l'acide éthanoïque et l'acide sulfurique. Pourquoi l'avancement à tᵢ vaut-il xᵢ = C_B (V_BE0 − V_BEi) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide sulfurique est consommé en même temps que l'alcool"
+        },
+        {
+          "id": "b",
+          "text": "La part due à l'acide sulfurique est négligée dans chaque dosage"
+        },
+        {
+          "id": "c",
+          "text": "La part due à l'acide sulfurique s'élimine dans la différence"
+        },
+        {
+          "id": "d",
+          "text": "La soude dose l'ester formé, et non l'acide qui reste",
+          "misconceptionTag": "phys.acar.dosage-acide-restant-pris-pour-ester"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acide restant dans l'ampoule i vaut C_B·V_BEi − n(sulfurique) et, au départ, C_B·V_BE0 − n(sulfurique). Le catalyseur n'est pas consommé : sa part est la même et disparaît dans la différence, qui donne l'acide disparu, donc xᵢ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les 2 gouttes d'acide sulfurique sont neutralisées par 2,2 mL de cette soude. Volumes équivalents : V_BE0 = 19,5 mL à t = 0 ; 14,9 (10 min) ; 10,4 (30 min) ; 8,6 (50 min) ; 8,0 à 60, 70 et 80 min. Déterminer la quantité initiale d'acide éthanoïque dans le système S, en 10⁻³ mol, à 0,1 près.",
+      "answerKey": {
+        "value": 17.3,
+        "tolerance": 0.05
+      },
+      "explanation": "Le volume de soude utilisé par le seul acide éthanoïque est 19,5 − 2,2 = 17,3 mL, soit 17,3·10⁻³ mol. L'éthanol du système S vaut 17,3·10⁻² / 10 = 17,3·10⁻³ mol : le mélange est équimolaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Volumes équivalents : V_BE0 = 19,5 mL à t = 0 ; 14,9 (10 min) ; 10,4 (30 min) ; 8,6 (50 min) ; 8,0 à 60, 70 et 80 min. Que dire du système S pour tᵢ supérieur à 60 min, et que vaut alors l'avancement final x_f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilibre dynamique ; x_f = 11,5·10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "Équilibre dynamique ; x_f = 8,0·10⁻³ mol",
+          "misconceptionTag": "phys.acar.dosage-acide-restant-pris-pour-ester"
+        },
+        {
+          "id": "c",
+          "text": "Toutes réactions finies ; x_f = 11,5·10⁻³ mol",
+          "misconceptionTag": "phys.eau.equilibre-statique"
+        },
+        {
+          "id": "d",
+          "text": "Toutes réactions finies ; x_f = 8,0·10⁻³ mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le volume équivalent ne varie plus : la composition est constante, le système est en équilibre dynamique. x_f = C_B (V_BE0 − V_BE) = 1 × (19,5 − 8,0)·10⁻³ = 11,5·10⁻³ mol.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les 2 gouttes d'acide sulfurique sont neutralisées par 2,2 mL de cette soude. Le mélange de départ est équimolaire. Volumes équivalents : 19,5 mL à t = 0 ; 8,0 mL à l'équilibre. Calculer la constante d'équilibre K, à 0,1 près.",
+      "answerKey": {
+        "value": 3.9,
+        "tolerance": 0.05
+      },
+      "explanation": "Acide éthanoïque restant : 8,0 − 2,2 = 5,8 mL de soude, soit 5,8·10⁻³ mol, et autant d'alcool. Ester = eau = 19,5 − 8,0 = 11,5 (en 10⁻³ mol). K = (11,5 / 5,8)² = 3,9, soit K ≈ 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. On note x₂ et x₄ les avancements, à l'instant prévu, des ampoules 2 et 4 mal manipulées, x₂' et x₄' ceux obtenus correctement. L'ampoule 2 n'a pas reçu d'acide sulfurique ; l'ampoule 4 n'a pas été refroidie dans la glace avant le dosage. Comment se comparent ces avancements ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x₂' > x₂ et x₄' > x₄"
+        },
+        {
+          "id": "b",
+          "text": "x₂' < x₂ et x₄' < x₄"
+        },
+        {
+          "id": "c",
+          "text": "x₂' = x₂ et x₄' = x₄"
+        },
+        {
+          "id": "d",
+          "text": "x₂' > x₂ et x₄' < x₄"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans catalyseur, la réaction est plus lente : à t₂, encore loin de l'équilibre, elle est moins avancée, donc x₂' > x₂. Sans la trempe, la réaction continue avant et pendant le dosage de l'ampoule 4 : x₄ est trop grand, x₄' < x₄.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. L'ampoule 9 contenait de l'eau avant de recevoir son dixième de mélange. Elle est à l'équilibre et demande V_BE9 = 8,7 mL, contre 8,0 mL pour les ampoules 6, 7 et 8, elles aussi à l'équilibre. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau en plus est elle aussi dosée par la soude, comme un acide très faible"
+        },
+        {
+          "id": "b",
+          "text": "L'eau en plus rend l'équilibre moins avancé : il reste plus d'acide"
+        },
+        {
+          "id": "c",
+          "text": "L'eau en plus fait baisser K : la réaction directe est freinée"
+        },
+        {
+          "id": "d",
+          "text": "L'eau en plus dilue l'acide : il faut davantage de soude"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'eau est un produit de l'estérification. Sa présence initiale augmente Π pour le même avancement : K est atteinte avec un avancement plus faible, donc il reste davantage d'acide à doser. K ne change pas, et une dilution ne modifie pas la quantité d'acide à doser.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. L'ampoule 9 contenait n₀(eau) mol d'eau avant de recevoir 17,3·10⁻³ mol d'éthanol et autant d'acide éthanoïque. À l'équilibre, V_BE9 = 8,7 mL, alors que V_BE0 = 19,5 mL à t = 0 ; on prend K = 4. Calculer n₀(eau), en 10⁻³ mol, à 0,1 près, sans arrondir avant la fin du calcul.",
+      "answerKey": {
+        "value": 4.8,
+        "tolerance": 0.06
+      },
+      "explanation": "Ester formé : x = 19,5 − 8,7 = 10,8 (en 10⁻³ mol). Acide et alcool restants : 17,3 − 10,8 = 6,5. K = x(n₀ + x) / 6,5² = 4 donne n₀ + 10,8 = 4 × 42,25 / 10,8 = 15,65, d'où n₀ = 4,8 (en 10⁻³ mol).",
+      "difficulty": 3
+    }
+  ]
+}

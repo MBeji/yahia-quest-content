@@ -1,0 +1,114 @@
+{
+  "title": "🏛️ Bac 2015 principale · Exercice 2 ⭐⭐⭐ : préparer des dilutions, identifier un couple",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 50 mL d'une solution (S_A1) deux fois moins concentrée que la solution mère (S_A). Quel volume v₀₁ de (S_A), en mL, faut-il prélever ?",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "Diluer deux fois : C_A1 = C_A/2, donc C_A × v₀₁ = (C_A/2) × 50 mL et v₀₁ = 25 mL ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dispose de fioles jaugées de 50 mL, 100 mL et 250 mL, de pipettes jaugées de 5 mL, 10 mL et 25 mL et d'eau distillée. Comment préparer 50 mL d'une solution deux fois moins concentrée que (S_A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pipeter 25 mL dans la fiole de 50 mL, compléter au trait"
+        },
+        {
+          "id": "b",
+          "text": "Pipeter 25 mL dans la fiole de 100 mL, compléter au trait"
+        },
+        {
+          "id": "c",
+          "text": "Pipeter 10 mL dans la fiole de 50 mL, compléter au trait"
+        },
+        {
+          "id": "d",
+          "text": "Pipeter 10 mL dans la fiole de 100 mL, compléter au trait"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On prélève 25 mL à la pipette jaugée, on les verse dans la fiole jaugée de 50 mL, on complète à l'eau distillée jusqu'au trait et on homogénéise. La fiole de 100 mL diluerait quatre fois, la prise de 10 mL cinq fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'acide faible AH de concentration C_A a un taux d'avancement final τ_f très petit devant 1. Quelle relation lie alors le pKₐ du couple AH/A⁻ au pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ = pH + log τ_f"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ = −pH − log τ_f"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ = pH − log τ_f"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ = pH − log (1 − τ_f)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Kₐ = 10^(−pH) × τ_f/(1 − τ_f). Avec τ_f ≪ 1, 1 − τ_f ≈ 1, donc Kₐ = 10^(−pH) × τ_f et pKₐ = pH − log τ_f ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les solutions sont prises à 25 °C. La solution (S_A1) d'acide faible AH de concentration 0,05 mol·L⁻¹ a pour pH 3,05 (ions de l'eau négligés). Calculer son taux d'avancement final τ_f, en 10⁻², arrondi au dixième.",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.05,
+        "unit": "10⁻²"
+      },
+      "explanation": "τ_f = 10^(−pH)/C = 10^(−3,05)/0,05 = 8,91·10⁻⁴/0,05 = 1,8·10⁻² ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les solutions sont prises à 25 °C. Une solution (S_A2) d'acide faible AH de concentration 0,01 mol·L⁻¹ a un taux d'avancement final τ_f = 0,0398 (ions de l'eau négligés). Calculer son pH, arrondi au dixième.",
+      "answerKey": {
+        "value": 3.4,
+        "tolerance": 0.05
+      },
+      "explanation": "[H₃O⁺] = τ_f × C = 0,0398 × 0,01 = 3,98·10⁻⁴ mol·L⁻¹, d'où pH = −log (3,98·10⁻⁴) = 3,4 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les solutions sont prises à 25 °C. La solution d'acide faible AH de concentration 0,1 mol·L⁻¹ a pour pH 2,90 et pour taux d'avancement final τ_f = 0,0125. De quel couple s'agit-il, parmi les couples HClO/ClO⁻ (pKₐ = 7,4), CH₃CO₂H/CH₃CO₂⁻ (pKₐ = 4,8) et HNO₂/NO₂⁻ (pKₐ = 3,3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HClO/ClO⁻, car pKₐ ≈ 7,4"
+        },
+        {
+          "id": "b",
+          "text": "HNO₂/NO₂⁻, car pKₐ ≈ 3,3"
+        },
+        {
+          "id": "c",
+          "text": "HNO₂/NO₂⁻, car le pH (2,90) est proche de 3,3"
+        },
+        {
+          "id": "d",
+          "text": "CH₃CO₂H/CH₃CO₂⁻, car pKₐ ≈ 4,8"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "pKₐ = pH − log τ_f = 2,90 − log 0,0125 = 2,90 + 1,90 = 4,80 : c'est le couple de l'acide éthanoïque ✓. Le pH d'une solution n'est pas le pKₐ du couple.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -419,7 +419,7 @@ Sur la figure, la zone rouge au centre est l'anode, où le fer s'oxyde, et les z
 ::: propriete
 **Se protéger de la corrosion** — On protège le fer en l'isolant du milieu par un revêtement non métallique (peinture, vernis, plastique) ou métallique (chrome, nickel), ou en lui associant un métal plus réducteur, qui s'oxyde à sa place.
 Cas : le zinc est plus réducteur que le fer (pile Fe-Zn) ; une coque couverte de zinc voit le zinc s'oxyder en premier.
-Cas limite : un revêtement rayé laisse le fer au contact de l'eau salée, et la micropile se reforme.
+Cas limite : une peinture, ou un métal moins réducteur que le fer, ne le protège plus une fois rayé ; un revêtement de zinc rayé le protège encore, car le zinc s'oxyde à sa place.
 :::
 
 ::: verifie À toi : une goutte sur le zinc

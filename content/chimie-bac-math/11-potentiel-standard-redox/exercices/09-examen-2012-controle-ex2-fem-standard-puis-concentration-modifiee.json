@@ -1,0 +1,164 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 2 ⭐⭐⭐ : la pile zinc-fer qu'on dérègle puis qu'on fait débiter",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. Quelle est l'équation chimique associée à cette pile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe + Zn²⁺ ⇄ Fe²⁺ + Zn"
+        },
+        {
+          "id": "b",
+          "text": "Zn + Fe²⁺ ⇄ Zn²⁺ + Fe"
+        },
+        {
+          "id": "c",
+          "text": "Zn + Fe ⇄ Zn²⁺ + Fe²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Zn²⁺ + Fe²⁺ ⇄ Zn + Fe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le zinc est à gauche : il figure comme réducteur dans le premier membre, face aux ions Fe²⁺ du compartiment de droite. Les autres écritures inversent les rôles des demi-piles ou ne conservent pas les charges.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. Le voltmètre indique 0,32 V. Pourquoi cette valeur est-elle la f.é.m. standard de la pile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pile ne débite pas encore : Π = K"
+        },
+        {
+          "id": "b",
+          "text": "Le courant est nul : E = E° quel que soit Π"
+        },
+        {
+          "id": "c",
+          "text": "Les deux concentrations sont égales : Π = 1"
+        },
+        {
+          "id": "d",
+          "text": "La température est de 25 °C : E = E° toujours"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Π = [Zn²⁺]/[Fe²⁺] = 0,1/0,1 = 1, donc log Π = 0 et E = E°. Π = K correspondrait à une pile usée, de f.é.m. nulle. Le courant nul et la température ne suffisent pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. standard est 0,32 V et E°(Zn²⁺/Zn) = −0,76 V. Calculer E°(Fe²⁺/Fe), en volts, au centième.",
+      "answerKey": {
+        "value": -0.44,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E° = E°(Fe²⁺/Fe) − E°(Zn²⁺/Zn), d'où E°(Fe²⁺/Fe) = 0,32 − 0,76 = −0,44 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. Sa f.é.m. vaut alors 0,32 V. En dissolvant du sulfate dans un seul compartiment, on la porte à 0,35 V. Qu'a-t-on fait ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Augmenté [Fe²⁺], ce qui diminue Π"
+        },
+        {
+          "id": "b",
+          "text": "Augmenté [Zn²⁺], ce qui diminue Π",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Augmenté [Zn²⁺], ce qui augmente Π"
+        },
+        {
+          "id": "d",
+          "text": "Augmenté [Fe²⁺], ce qui augmente Π"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E = 0,32 − 0,03 log([Zn²⁺]/[Fe²⁺]). Pour que E augmente, Π doit diminuer. Comme on ne peut qu'ajouter du soluté, c'est le dénominateur [Fe²⁺] qui a augmenté.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. standard est 0,32 V. On augmente [Fe²⁺] jusqu'à lire 0,35 V, sans changer [Zn²⁺]. Calculer la nouvelle valeur de [Fe²⁺], en mol·L⁻¹.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.02,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "0,35 = 0,32 − 0,03 log Π donne log Π = −1, soit Π = 0,1 = [Zn²⁺]/[Fe²⁺]. Avec [Zn²⁺] = 0,1 mol·L⁻¹ : [Fe²⁺] = 1,0 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. vaut 0,32 V et on relie les lames à un résistor. Quels sont le pôle + et la réaction spontanée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe est le pôle + ; Fe + Zn²⁺ → Fe²⁺ + Zn"
+        },
+        {
+          "id": "b",
+          "text": "Zn est le pôle + ; Zn + Fe²⁺ → Zn²⁺ + Fe"
+        },
+        {
+          "id": "c",
+          "text": "Zn est le pôle + ; Fe + Zn²⁺ → Fe²⁺ + Zn"
+        },
+        {
+          "id": "d",
+          "text": "Fe est le pôle + ; Zn + Fe²⁺ → Zn²⁺ + Fe"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = V_Fe − V_Zn > 0 : la lame de fer est le pôle +. E > 0 correspond à la réaction directe de l'équation associée : le zinc s'oxyde et les ions Fe²⁺ sont réduits.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "À 25 °C, une pile est formée d'une lame de zinc dans ZnSO₄ à 0,1 mol·L⁻¹ (à gauche) et d'une lame de fer dans FeSO₄ à 0,1 mol·L⁻¹ (à droite), reliées par un pont salin. La f.é.m. standard est 0,32 V ; les volumes sont égaux et constants. La pile débite jusqu'à un instant où la f.é.m. vaut 0,29 V. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Zn²⁺] est dix fois plus grande que [Fe²⁺]."
+        },
+        {
+          "id": "b",
+          "text": "[Zn²⁺] vaut encore 0,1 mol·L⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "[Fe²⁺] + [Zn²⁺] = 0,2 mol·L⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "[Fe²⁺] vaut 0,010 mol·L⁻¹."
+        },
+        {
+          "id": "e",
+          "text": "L'avancement volumique est d'environ 0,082 mol·L⁻¹."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "0,29 = 0,32 − 0,03 log Π donne Π = [Zn²⁺]/[Fe²⁺] = 10. Il se forme un ion Zn²⁺ par ion Fe²⁺ consommé : la somme reste 0,2 mol·L⁻¹, d'où [Fe²⁺] = 0,2/11 ≈ 0,018 et y ≈ 0,1 − 0,018 = 0,082 mol·L⁻¹. Trouver 0,010 suppose que [Zn²⁺] n'a pas changé.",
+      "difficulty": 3
+    }
+  ]
+}

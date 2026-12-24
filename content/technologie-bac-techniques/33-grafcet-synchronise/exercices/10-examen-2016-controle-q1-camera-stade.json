@@ -1,0 +1,166 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Caméra de stade ⭐⭐⭐ : trois tâches en parallèle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). Coordination : 0 [CTR:=0] —S1→ 1 —X13 · X22 · X32→ 2 —X17 · X25→ 0 (« · » se lit « et »). La tâche 1 déplace le chariot et commence par l'étape 10. Quelle réceptivité la fait quitter cette étape initiale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S1"
+        },
+        {
+          "id": "b",
+          "text": "X1"
+        },
+        {
+          "id": "c",
+          "text": "X0"
+        },
+        {
+          "id": "d",
+          "text": "X13"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tâche est appelée par l'étape 1 de la coordination : c'est la variable d'étape X1. S1 fait avancer la coordination, et X13 est la réponse attendue à la fin de la translation.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). Translation à droite : contacteur KM ; fin : capteur SD. Translation à gauche (retour rapide) : KM et électroaimant KA ; fin : SG. Arrêt détecté par le capteur centrifuge CF = 1. Le pivotement de la caméra est fait par un moteur pas à pas dont les impulsions sont comptées par CTR ; le film est lancé par Fm. Associe chaque étape à ses actions.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Translater le chariot à droite"
+        },
+        {
+          "id": "l2",
+          "text": "Attendre 5 s avant le retour"
+        },
+        {
+          "id": "l3",
+          "text": "Filmer la course"
+        },
+        {
+          "id": "l4",
+          "text": "Faire pivoter la caméra"
+        },
+        {
+          "id": "r1",
+          "text": "CTR"
+        },
+        {
+          "id": "r2",
+          "text": "KA et T"
+        },
+        {
+          "id": "r3",
+          "text": "KM"
+        },
+        {
+          "id": "r4",
+          "text": "Fm"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r2"],
+          ["l3", "r4"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "La translation à droite est commandée par KM ; l'attente avant le retour excite déjà KA et lance la temporisation T ; Fm filme ; CTR compte les impulsions du pivotement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). Coordination : 0 [CTR:=0] —S1→ 1 —X13 · X22 · X32→ 2 —X17 · X25→ 0 (« · » se lit « et »). La tâche 1 comporte : 10, 11 (aller), 12, 13 (attente), puis 14 (attente temporisée) avant le retour. Quelle réceptivité fait passer de 13 à 14 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X13"
+        },
+        {
+          "id": "b",
+          "text": "X0"
+        },
+        {
+          "id": "c",
+          "text": "X2"
+        },
+        {
+          "id": "d",
+          "text": "X22"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'étape 13, la tâche signale X13 à la coordination ; celle-ci, quand les trois réponses sont là, passe à l'étape 2 : c'est X2 qui autorise la suite. X13 et X22 sont des réponses, X0 sert à l'initialisation finale.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). Translation à droite : contacteur KM ; fin : capteur SD. Translation à gauche (retour rapide) : KM et électroaimant KA ; fin : SG. Arrêt détecté par le capteur centrifuge CF = 1. Après l'aller, le chariot revient. Remets dans l'ordre les phases de la tâche 1 après l'arrivée à droite.",
+      "options": [
+        {
+          "id": "c",
+          "text": "KM et KA : le chariot revient à gauche"
+        },
+        {
+          "id": "a",
+          "text": "Arrêt : CF passe à 1"
+        },
+        {
+          "id": "d",
+          "text": "SG actionné : KM coupé, KA maintenu jusqu'à l'arrêt"
+        },
+        {
+          "id": "b",
+          "text": "Attente de 5 s avec KA et T"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d"]
+      },
+      "explanation": "Le chariot s'arrête (CF), attend 5 s en préparant la vitesse rapide par KA, repart vers la gauche avec KM et KA, puis SG arrête le moteur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). CTR est remis à zéro à l'étape initiale de la coordination. Le pivotement à droite s'arrête quand CTR atteint N1 = 25, et le pivotement à gauche quand CTR atteint N2 = 50, sans nouvelle remise à zéro entre les deux. Combien d'impulsions CTR compte-t-il pendant le pivotement à gauche ?",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "CTR vaut 25 à la fin de l'aller ; il doit atteindre 50, soit 50 − 25 = 25 impulsions, autant qu'à l'aller : la caméra revient à sa position de départ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Caméra mobile de stade (bac 2016, contrôle). Coordination : 0 [CTR:=0] —S1→ 1 —X13 · X22 · X32→ 2 —X17 · X25→ 0 (« · » se lit « et »). Quelle est l'équation d'activation de l'étape 2 de la coordination ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X1 · (X13 + X22 + X32)"
+        },
+        {
+          "id": "b",
+          "text": "X1 · X13 · X22 · X32"
+        },
+        {
+          "id": "c",
+          "text": "X13 · X22 · X32"
+        },
+        {
+          "id": "d",
+          "text": "X1 + X13 · X22 · X32"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'activation est le produit de l'étape amont par la réceptivité : X1 · X13 · X22 · X32. Les « + » valideraient la transition avec une seule réponse, et oublier X1 ignore l'étape amont.",
+      "difficulty": 3
+    }
+  ]
+}

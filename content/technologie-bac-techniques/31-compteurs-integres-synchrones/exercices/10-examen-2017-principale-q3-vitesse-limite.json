@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2017 principale · Fauteuil roulant ⭐⭐⭐ : butées d'un 74193 et préchargement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. Les diodes D1 à D5 sont allumées et les autres éteintes. Quelle est la vitesse limite, en km/h ?",
+      "answerKey": {
+        "value": 3.75
+      },
+      "explanation": "Cinq diodes : 5 × 0,75 = 3,75 km/h.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. Une fois N = 8 = 1000, l'appui sur S1 ne doit plus avoir d'effet. L'horloge de comptage est CPUP, les sorties QD QC QB QA. Quelle équation convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CPUP = S1·QD"
+        },
+        {
+          "id": "b",
+          "text": "CPUP = S1 + /QD"
+        },
+        {
+          "id": "c",
+          "text": "CPUP = /(S1·QD)"
+        },
+        {
+          "id": "d",
+          "text": "CPUP = S1·/QD"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "QD ne vaut 1 qu'à partir de 8 : en multipliant S1 par /QD, les impulsions passent tant que N < 8 et sont coupées à 8. C'est l'équation demandée par le sujet ; elle ne traite que le blocage de S1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. À la mise sous tension par le bouton M/A, seule la diode D1 doit être allumée. Le 74193 charge D C B A quand /LOAD = 0. Quel mot câbler sur D C B A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0000"
+        },
+        {
+          "id": "b",
+          "text": "1000"
+        },
+        {
+          "id": "c",
+          "text": "0001"
+        },
+        {
+          "id": "d",
+          "text": "1111"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une seule diode correspond à N = 1, donc D C B A = 0001. Avec 1000 on démarrerait à la vitesse maximale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. Le bouton S2 passe par la porte CPDOWN = S2·(QD + QC + QB + /QA). Pour quelle valeur de N les appuis sur S2 sont-ils sans effet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La parenthèse ne vaut 0 que si QD = QC = QB = 0 et QA = 1, soit 0001 : à N = 1, CPDOWN reste à 0 et la vitesse ne descend pas sous 0,75 km/h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. Le cahier des charges impose : S1 sans effet à N = 8, S2 sans effet à N = 1, et tout autre appui change N d'une unité. Parti de N = 1, on appuie 10 fois sur S1, puis 2 fois sur S2. Quelle est la vitesse limite obtenue, en km/h ?",
+      "answerKey": {
+        "value": 4.5
+      },
+      "explanation": "Les 7 premiers appuis sur S1 montent de 1 à 8, les 3 suivants sont bloqués. Deux appuis sur S2 ramènent à 6, soit 6 × 0,75 = 4,5 km/h.",
+      "difficulty": 3
+    }
+  ]
+}
