@@ -1,0 +1,151 @@
+{
+  "title": "🏛️ Bac 2019 principale · Unité de fabrication de fûts ⭐⭐⭐ : addition BCD et correction",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Une carte électronique calcule FTF = FDF + FNF en BCD. On introduit FDF = 47 (fûts déjà fabriqués) et le compteur affiche FNF = 39 (fûts nouveaux). Les switchs SW1 (unités, P4P3P2P1) et SW2 (dizaines, P8P7P6P5) saisissent FDF ; les compteurs fournissent les unités (Q4Q3Q2Q1) et les dizaines (Q8Q7Q6Q5) de FNF. P1, P5, Q1 et Q5 sont les bits de poids faible. Associe chaque groupe de sorties à son mot binaire.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "P4P3P2P1"
+        },
+        {
+          "id": "l2",
+          "text": "Q4Q3Q2Q1"
+        },
+        {
+          "id": "l3",
+          "text": "P8P7P6P5"
+        },
+        {
+          "id": "l4",
+          "text": "Q8Q7Q6Q5"
+        },
+        {
+          "id": "r1",
+          "text": "0011"
+        },
+        {
+          "id": "r2",
+          "text": "0100"
+        },
+        {
+          "id": "r3",
+          "text": "0111"
+        },
+        {
+          "id": "r4",
+          "text": "1001"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "En BCD, chaque chiffre a son mot de 4 bits. FDF = 47 : unités 7 = 0111 sur SW1, dizaines 4 = 0100 sur SW2. FNF = 39 : unités 9 = 1001, dizaines 3 = 0011. (Le sujet ne demandait que les unités.)",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Le schéma montre l'additionneur BCD des unités (« + » se lit OU, « · » se lit ET). Quelle est l'équation logique de la sortie de correction CR1out ?\n<svg viewBox=\"0 0 370 338\"><title>Additionneur BCD des unités : deux 74283 et trois portes</title><rect x=\"90\" y=\"44\" width=\"170\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"175\" y=\"63\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (1)</text><text x=\"175\" y=\"79\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = P, B = Q</text><polyline points=\"130 22 130 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 22 200 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">P4…P1</text><text x=\"200\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Q4…Q1</text><polyline points=\"260 54 285 54 285 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"278 64 292 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"281 68 289 68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"48\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C0</text><polyline points=\"100 88 100 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S11</text><polyline points=\"128 88 128 121 197 121\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S12</text><polyline points=\"154 88 154 135 197 135\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S13</text><path d=\"M 192 114 q 12 14 0 28 q 24 0 34 -14 q -10 -14 -34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"226 128 240 128 240 152 252 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 88 180 166 252 166\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"184\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">S14</text><path d=\"M 252 145 h 14 a 14 14 0 0 1 0 28 h -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"280 159 290 159 290 190 283 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"260 80 330 80 330 204 283 204\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"336\" y=\"120\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">C14u</text><path d=\"M 289 183 q -12 14 0 28 q -24 0 -34 -14 q 10 -14 34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"255 197 225 197 225 270 200 270\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"224\" font-size=\"11\" font-weight=\"700\" text-anchor=\"start\" fill=\"#0f172a\">CR1out</text><rect x=\"70\" y=\"250\" width=\"130\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"135\" y=\"268\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (2)</text><text x=\"135\" y=\"284\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = S11…S14, C0 = 0</text><text x=\"231\" y=\"263\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B2, B3 = CR1out</text><text x=\"231\" y=\"283\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B1, B4 à la masse</text><polyline points=\"105 294 105 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">S21u…S24u</text><polyline points=\"175 294 175 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"175\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C24u</text><polyline points=\"128 121 128 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 135 154 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 166 180 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"121\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"154\" cy=\"135\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"166\" r=\"2.5\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "CR1out = C14u · S14 · (S13 + S12)"
+        },
+        {
+          "id": "b",
+          "text": "CR1out = C14u + S14 · (S13 + S12)"
+        },
+        {
+          "id": "c",
+          "text": "CR1out = C14u · (S14 + S13 · S12)"
+        },
+        {
+          "id": "d",
+          "text": "CR1out = C14u + (S14 + S13 · S12)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S12 et S13 entrent sur une porte OU, dont la sortie attaque une porte ET avec S14 ; une dernière porte OU ajoute la retenue C14u. D'où CR1out = C14u + S14 · (S13 + S12).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Le premier 74283 de l'additionneur BCD des unités reçoit sur A le mot P4P3P2P1 du switch, sur B le mot Q4Q3Q2Q1 du compteur, et son entrée C0 est à la masse. On introduit FDF = 47 (fûts déjà fabriqués) et le compteur affiche FNF = 39 (fûts nouveaux). Que valent sa retenue C14u et ses sorties S14S13S12S11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C14u = 0 et S14S13S12S11 = 0000"
+        },
+        {
+          "id": "b",
+          "text": "C14u = 0 et S14S13S12S11 = 1110"
+        },
+        {
+          "id": "c",
+          "text": "C14u = 1 et S14S13S12S11 = 0000"
+        },
+        {
+          "id": "d",
+          "text": "C14u = 1 et S14S13S12S11 = 1110"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les chiffres des unités sont 7 et 9 : 7 + 9 + 0 = 16 = 1 0000. La retenue C14u vaut 1 et les quatre sorties sont à 0. Le mot 1110 s'obtient en additionnant les bits sans propager les retenues.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Dans l'additionneur BCD des unités, le second 74283 reçoit sur B le mot de correction Cr14Cr13Cr12Cr11 (B1 à B4, B1 de poids faible). On introduit FDF = 47 (fûts déjà fabriqués) et le compteur affiche FNF = 39 (fûts nouveaux). Quelle est la valeur décimale de ce mot de correction ?\n<svg viewBox=\"0 0 370 338\"><title>Additionneur BCD des unités : deux 74283 et trois portes</title><rect x=\"90\" y=\"44\" width=\"170\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"175\" y=\"63\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (1)</text><text x=\"175\" y=\"79\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = P, B = Q</text><polyline points=\"130 22 130 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 22 200 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">P4…P1</text><text x=\"200\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Q4…Q1</text><polyline points=\"260 54 285 54 285 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"278 64 292 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"281 68 289 68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"48\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C0</text><polyline points=\"100 88 100 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S11</text><polyline points=\"128 88 128 121 197 121\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S12</text><polyline points=\"154 88 154 135 197 135\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S13</text><path d=\"M 192 114 q 12 14 0 28 q 24 0 34 -14 q -10 -14 -34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"226 128 240 128 240 152 252 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 88 180 166 252 166\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"184\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">S14</text><path d=\"M 252 145 h 14 a 14 14 0 0 1 0 28 h -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"280 159 290 159 290 190 283 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"260 80 330 80 330 204 283 204\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"336\" y=\"120\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">C14u</text><path d=\"M 289 183 q -12 14 0 28 q -24 0 -34 -14 q 10 -14 34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"255 197 225 197 225 270 200 270\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"224\" font-size=\"11\" font-weight=\"700\" text-anchor=\"start\" fill=\"#0f172a\">CR1out</text><rect x=\"70\" y=\"250\" width=\"130\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"135\" y=\"268\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (2)</text><text x=\"135\" y=\"284\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = S11…S14, C0 = 0</text><text x=\"231\" y=\"263\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B2, B3 = CR1out</text><text x=\"231\" y=\"283\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B1, B4 à la masse</text><polyline points=\"105 294 105 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">S21u…S24u</text><polyline points=\"175 294 175 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"175\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C24u</text><polyline points=\"128 121 128 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 135 154 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 166 180 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"121\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"154\" cy=\"135\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"166\" r=\"2.5\" fill=\"#0f172a\"/></svg>",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Les unités donnent 7 + 9 = 16 : C14u = 1, donc CR1out = 1. B2 et B3 reçoivent 1, B1 et B4 sont à la masse : Cr14Cr13Cr12Cr11 = 0110, soit 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Le second 74283 de l'additionneur BCD des unités ajoute le mot de correction à la sortie du premier. On introduit FDF = 47 (fûts déjà fabriqués) et le compteur affiche FNF = 39 (fûts nouveaux). Que valent sa retenue C24u et ses sorties S24uS23uS22uS21u ?\n<svg viewBox=\"0 0 370 338\"><title>Additionneur BCD des unités : deux 74283 et trois portes</title><rect x=\"90\" y=\"44\" width=\"170\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"175\" y=\"63\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (1)</text><text x=\"175\" y=\"79\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = P, B = Q</text><polyline points=\"130 22 130 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"200 22 200 44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">P4…P1</text><text x=\"200\" y=\"16\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">Q4…Q1</text><polyline points=\"260 54 285 54 285 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"278 64 292 64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"281 68 289 68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"48\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C0</text><polyline points=\"100 88 100 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S11</text><polyline points=\"128 88 128 121 197 121\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125\" y=\"108\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S12</text><polyline points=\"154 88 154 135 197 135\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"151\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">S13</text><path d=\"M 192 114 q 12 14 0 28 q 24 0 34 -14 q -10 -14 -34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"226 128 240 128 240 152 252 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 88 180 166 252 166\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"184\" y=\"102\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">S14</text><path d=\"M 252 145 h 14 a 14 14 0 0 1 0 28 h -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"280 159 290 159 290 190 283 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"260 80 330 80 330 204 283 204\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"336\" y=\"120\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">C14u</text><path d=\"M 289 183 q -12 14 0 28 q -24 0 -34 -14 q 10 -14 34 -14 z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"255 197 225 197 225 270 200 270\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"224\" font-size=\"11\" font-weight=\"700\" text-anchor=\"start\" fill=\"#0f172a\">CR1out</text><rect x=\"70\" y=\"250\" width=\"130\" height=\"44\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"135\" y=\"268\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">74283 (2)</text><text x=\"135\" y=\"284\" font-size=\"10\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">A = S11…S14, C0 = 0</text><text x=\"231\" y=\"263\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B2, B3 = CR1out</text><text x=\"231\" y=\"283\" font-size=\"10\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">B1, B4 à la masse</text><polyline points=\"105 294 105 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">S21u…S24u</text><polyline points=\"175 294 175 314\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"175\" y=\"328\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">C24u</text><polyline points=\"128 121 128 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154 135 154 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180 166 180 250\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"121\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"154\" cy=\"135\" r=\"2.5\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"166\" r=\"2.5\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "C24u = 1 et S24uS23uS22uS21u = 0000"
+        },
+        {
+          "id": "b",
+          "text": "C24u = 1 et S24uS23uS22uS21u = 0110"
+        },
+        {
+          "id": "c",
+          "text": "C24u = 0 et S24uS23uS22uS21u = 0000"
+        },
+        {
+          "id": "d",
+          "text": "C24u = 0 et S24uS23uS22uS21u = 0110"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le premier 74283 sort 0000 avec C14u = 1. La correction vaut 0110, et 0000 + 0110 = 0110 sans retenue : C24u = 0 et S24uS23uS22uS21u = 0110, le chiffre 6. La retenue vers les dizaines est CR1out, et non C24u.",
+      "difficulty": 3
+    }
+  ]
+}

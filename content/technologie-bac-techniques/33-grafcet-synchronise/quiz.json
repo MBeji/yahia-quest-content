@@ -1,0 +1,192 @@
+{
+  "title": "Test de compréhension ⭐ : le GRAFCET synchronisé",
+  "questions": [
+    {
+      "prompt": "Dans un GRAFCET, l'étape 7 est inactive, mais la réceptivité de la transition placée entre les étapes 7 et 8 est vraie. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 8 s'active, car la réceptivité est vraie"
+        },
+        {
+          "id": "b",
+          "text": "Rien ne change, la transition n'est pas validée"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 7 s'active, puis l'étape 8 à sa suite"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 8 s'active et l'étape 7 reste inactive"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une transition ne se franchit que si elle est validée (étape amont 7 active) et si sa réceptivité est vraie. L'étape 7 étant inactive, rien ne change, quelle que soit la réceptivité.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une même action est écrite dans les trois points de vue d'un GRAFCET : fermer la pince d'un robot, commandée par le distributeur à commande YV5, lui-même relié à la broche RB4. Associe chaque écriture à son point de vue.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "YV5"
+        },
+        {
+          "id": "l2",
+          "text": "RB4"
+        },
+        {
+          "id": "l3",
+          "text": "Fermer la pince"
+        },
+        {
+          "id": "r1",
+          "text": "Partie opérative"
+        },
+        {
+          "id": "r2",
+          "text": "Partie commande"
+        },
+        {
+          "id": "r3",
+          "text": "Codé microcontrôleur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La phrase décrit ce que fait la machine (partie opérative) ; YV5 nomme le préactionneur (partie commande) ; RB4 est la broche du microcontrôleur (GRAFCET codé).",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un GRAFCET de coordination confie une tâche à un GRAFCET de tâche. Remets dans l'ordre les quatre temps de leur dialogue.",
+      "options": [
+        {
+          "id": "c",
+          "text": "Réponse : la tâche signale qu'elle est terminée"
+        },
+        {
+          "id": "a",
+          "text": "Appel : le coordinateur active l'étape qui lance la tâche"
+        },
+        {
+          "id": "d",
+          "text": "Initialisation : la tâche revient à son étape de départ"
+        },
+        {
+          "id": "b",
+          "text": "Exécution : la tâche enchaîne seule ses étapes"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La tâche ne peut s'exécuter qu'après avoir été appelée ; elle répond quand elle a fini ; le coordinateur avance alors, ce qui l'autorise à revenir à son étape initiale.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La tâche « avancer puis reculer le bras » d'un robot : 12 —X1→ 13 [avance] —SQ5→ 14 [avance] —X10→ 15 —SQ6→ 12. Quelle variable informe le coordinateur que l'avance est terminée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X13"
+        },
+        {
+          "id": "b",
+          "text": "X14"
+        },
+        {
+          "id": "c",
+          "text": "X15"
+        },
+        {
+          "id": "d",
+          "text": "SQ5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'étape 14 est l'étape d'attente atteinte quand SQ5 confirme la fin de l'avance : le coordinateur teste X14. X13 signale une avance encore en cours, X15 le recul, et SQ5 est un capteur et non la variable d'étape de la tâche.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans la hiérarchie GS > GC > GCT > GT, quels forçages sont possibles ? Coche tous ceux qui conviennent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le GS force le GC"
+        },
+        {
+          "id": "b",
+          "text": "Le GCT force le GC"
+        },
+        {
+          "id": "c",
+          "text": "Le GC force le GCT"
+        },
+        {
+          "id": "d",
+          "text": "Le GS force le GCT"
+        },
+        {
+          "id": "e",
+          "text": "Le GC force le GS"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Un forçage descend la hiérarchie : le GS peut forcer le GC et le GCT, et le GC peut forcer le GCT. Le GCT ne force pas le GC, et le GC ne force pas le GS, car ce serait remonter.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un PIC commande quatre préactionneurs sur RB0 à RB3. RB4 à RB7 sont inutilisées et l'énoncé demande de les configurer en entrées. Quelle valeur donner à TRISB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0x0F"
+        },
+        {
+          "id": "b",
+          "text": "0x00"
+        },
+        {
+          "id": "c",
+          "text": "0xF0"
+        },
+        {
+          "id": "d",
+          "text": "0xFF"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un bit à 1 met la broche en entrée : RB7 à RB4 à 1 donne 1111, RB3 à RB0 à 0 donne 0000, soit 0xF0. 0x0F inverse les rôles, 0x00 mettrait aussi les broches libres en sortie, et 0xFF mettrait les quatre préactionneurs en entrée.",
+      "difficulty": 2
+    }
+  ]
+}
