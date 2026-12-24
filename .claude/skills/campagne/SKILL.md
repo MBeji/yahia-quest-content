@@ -40,6 +40,24 @@ En cas de désaccord : **AGENTS.md du moteur → règles d'écriture → ce fich
 4. **Aucun SQL, aucune migration, jamais `content:build`** dans le corpus.
 5. **Fini = en production**, pas au merge.
 
+## Autonomie : une session lancée va seule des sources à la production
+
+Décision de Mohamed (2026-12-23, étendue le 2026-12-24). **Le choix du couple est la seule question
+posée à l'humain.** Une fois le couple choisi — dans la session, ou dans le message qui l'a lancée —
+la session enchaîne les étapes 1 à 6 **sans demander aucun accord** : lecture des sources, fiche,
+écriture, audit, corrections, push, merge, publication en production, vérification en base.
+
+- **Ne jamais demander** « voulez-vous que je publie ? », « je continue ? », « je passe au chapitre
+  suivant ? ». La réponse est oui, ici, pour toutes les sessions de campagne.
+- **Un doute se tranche avec les règles** (fiche, programme officiel, règles d'écriture) et se note
+  dans la PR. Un manque (page illisible, source absente, exercice hors programme) se met de côté, se
+  consigne, et **le reste du couple avance** ; tout est dit dans le rapport final, pas en cours de route.
+- **Limite d'usage ou panne** : à la reprise, repartir du dernier état poussé, sans rien redemander.
+- **Une session lancée pour un couple** s'arrête à la fin de ce couple : rapport, sans proposer le suivant.
+- **Ce que l'autonomie ne change pas** : les gates, l'audit et la fidélité (une clé fausse ne part
+  pas) ; les interdits de l'`AGENTS.md` du moteur ; une commande refusée par l'outil ne se contourne
+  pas — on la signale et on avance sur le reste.
+
 ---
 
 ## Étape 1 — Préparer (une fois par session)
@@ -228,18 +246,18 @@ git push -u origin <branche>           # auto-pr.yml ouvre la PR ; automerge.yml
 ```
 
 Tu restes de garde jusqu'au merge réel (corriger un rouge, rebaser sur `main` si une PR intermédiaire
-a été mergée). **Puis publier, sans redemander d'accord**
-(autorisation permanente de Mohamed, 2026-12-23, `CLAUDE.md`) — un merge n'applique rien :
+a été mergée). **La publication part ensuite toute seule** (décision de Mohamed, 2026-12-24) :
+`content-drift.yml` lance `apply-content.yml` sur les sujets en retard. **Ne rien lancer, ne pas
+demander d'accord** : suivre le run et vérifier. Rien ne se merge donc avant l'audit.
 
 ```bash
-gh workflow run apply-content.yml -f subjects="<subject-id>" -f dry_run=true     # le plan
-gh workflow run apply-content.yml -f subjects="<subject-id>" -f dry_run=false    # l'application
+gh api "repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/runs?per_page=5" \
+  --jq '.workflow_runs[]|[.id,.status,.conclusion,.created_at]|@tsv'
 ```
 
-En session cloud, `gh workflow` est refusé ; la même chose par l'API :
-`gh api -X POST repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/dispatches -f ref=main -f "inputs[subjects]=<id>" -f "inputs[dry_run]=true"`
-(puis `false`). Une seule publication à la fois : attendre la fin de celle d'une autre session, ne
-jamais l'annuler.
+**À la main, seulement** si ce run a échoué (cause corrigée) ou si plus de 20 sujets sont en
+retard : `gh api -X POST repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/dispatches -f ref=main -f "inputs[subjects]=<id>" -f "inputs[dry_run]=true"`
+(puis `false`). Un lancement neuf annule celui qui attend : attendre que la file soit vide.
 
 `subjects` toujours renseigné (vide = tout le corpus, ~45 min de charge), avec les **ids émis**
 (les fichiers `sql/content/<id>.sql`), pas les noms de dossiers : un dossier multi-sections
@@ -257,8 +275,8 @@ si l'humain le demande, sinon la signaler nommément comme reste à faire.
 
 ## Étape 7 — Boucler
 
-Merge publié ⇒ refaire l'étape 2 et **redemander** (le couple suivant est un choix humain, « on
-s'arrête » compris). Fin de budget ⇒ finir le chapitre en cours, pousser sur `wip/`, étiqueter
+Couple en production ⇒ session lancée pour ce seul couple : rapport et fin. Session ouverte par
+`/campagne` sans couple imposé : refaire l'étape 2 (le couple suivant est un choix humain). Fin de budget ⇒ finir le chapitre en cours, pousser sur `wip/`, étiqueter
 honnêtement. Rapport : par couple, la PR, ce qui est publié, les restes, ce qui attend l'humain.
 
 ## Les modèles : le moins cher qui tient la tâche (décision du 2026-11-03)
@@ -281,10 +299,11 @@ passe à un auteur opus ; un texte inexploitable passe au barreau de vision.
 
 ## STOP — ne jamais improviser
 
-- l'humain n'a pas tranché ⇒ redemander ;
+- aucun couple choisi ⇒ demander lequel (la seule question de la procédure) ;
 - l'état des lieux n'a pas pu être établi (moteur non branché, manifeste invalide) ⇒ réparer d'abord ;
 - doute sur les droits d'une source hors corpus officiel ⇒ elle sort ;
-- source absente du Drive, page illisible, divergence fiche ↔ programme ⇒ le dire, ne pas deviner ;
+- source absente du Drive, page illisible, divergence fiche ↔ programme ⇒ ne pas deviner : mettre la
+  partie de côté, continuer le reste, le dire au rapport ;
 - génération demandée sur une fiche sous la barre (statut `partielle` sans chapitre générable) ⇒
   compléter la fiche d'abord ;
 - clé fausse à l'audit ⇒ la tranche ne part pas ; tranche mergée mais pas publiée ⇒ pas finie.

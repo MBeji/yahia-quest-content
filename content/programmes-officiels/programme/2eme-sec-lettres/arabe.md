@@ -3367,7 +3367,7 @@ La dernière ligne (« ليس الشّرط وجوابه وظيفتين نحوي�
 
 | إنْ تَبْغِنِي في حلْقَةِ القَوْمِ | تَلْقَنِي | φ |
 |---|---|---|
-| مركّب حرفيّ مفعول الشرط | فعل + مفعول به | فاعل |
+| مركّب حرفيّ مفعول الشرط | فعل  مفعول به | فاعل |
 | **متمّم الشّرط** (حدث ثانويّ) | **نواة إسناديّة** جوابه (حدث رئيسيّ) | ← même boîte que تَلْقَنِي |
 
 **شرط ممتنع** — « لوْ خَرَجْتَ مِنْ جِلْدِكَ مَا عَرَفْتُكَ » (الجاحظ- البخلاء) :
@@ -3457,7 +3457,7 @@ La dernière ligne (« ليس الشّرط وجوابه وظيفتين نحوي�
 > * في ملفوظ الحصري تلازم بين الحدث الرئيسيّ السطو على الأعداء والحدث الثّانويّ بلوغ سنّ الخامسة عشرة.  
 > وقد ربطت لو بين حدثين ممتنعين لأنّ عبد الغنيّ مات في التّاسعة من العمر.  
 
-Phrase **soulignée** dans le texte de أحمد أمين (relevé à l'image) : « **وحيثمَا يطمئِنَّ على القوتِ يتطلّعْ إلى الجمال** ». « لذلك سمّى حرف امتناع » (p.250) : imprimé ainsi [sic].
+Phrase **soulignée** dans le texte de أحمد أمين (relevé à l'image) : « **وحيثمَا يطمئِنَّ على القوتِ يتطلّعْ إلى الجمال** ». « لذلك سمّى حرف امتناع » (p.250) : imprimé ainsi [sic]. De même « عِوَضَا » (p.250, attendu عِوَضًا) et « يحضَرْ » (p.246, attendu يحضُرْ) [sic] : ne rien interroger dessus.
 
 **Les ظروف qui ne font pas un شرط (p.251–252)** :
 > لا تحقّق الظروف غير الجازمة للفعل المضارع مثل: كُلّما، عنْدما، لمّا.. معنى الشّرط وبالتّالي لا تحقّق مفهوم  
@@ -3911,7 +3911,7 @@ Le fihris range les vingt textes sous « خصائص الكتابة عند الر
   > في غاية الأهميّة، وليست مُتداوَلة عند الشّعراء ومفادها أنّ الشابيّ من الشّعراء القلائل الذين فكّروا في الشّعر  
   > فيما هم يكتبون شعرا. جاء ذلك التفكير في شكل قصائد عديدة نذكر منها تمثيلا : شعري، قلت للشّعر، يا شعر  
   > وهذه الظّاهرة توضّح، صراحة، بأنّ الشّاعر يقف في حضرة الشّعر ويُحاوره في نبرة موغلة في التّحنان.»  
-- Poème (la rime change d'un vers à l'autre ; dans chaque vers, صدر et عجز riment ensemble) :
+- Poème (la rime change en général d'un vers à l'autre, mais les v.7-8 ont la même, et les v.16-17 aussi ; dans chaque vers, صدر et عجز riment ensemble) :
   > 1- يا شِعْرُ أنتَ فمُ الشُّعُورِ ،وَصَرْخَةُ الرُّوحِ الكَئِيبِ — يَا شِعْرُ أَنْتَ صَدَى نَحِيبِ القَلْبِ وَالصَبِّ الغَرِيب  
   > 2- يا شِعْر أَنْتَ مَدَامِعٌ عَلِقَتْ بِأَهْدَابِ الحَيَاةْ — يَا شِعْرُ أَنْتَ دَمٌ تَفَجَّرَ مِنْ كُلُومِ₁ الكَائِنَاتْ  
   > 3- يَا شِعْرُ قَلْبِي - مِثْلَمَا تَدْرِي - شَقِيٌّ مُظْلِمٌ — فِيهِ الجِرَاحُ النُّجلُ₂ يَقْطُرُ مِنْ مَغَاوِرِهَا الدَّمُ  
@@ -4441,6 +4441,9 @@ Le fihris range les vingt textes sous « خصائص الكتابة عند الر
   > 10- تَبَدَّى لَهَا فَانْجَلَى شَكُّهَا — وَ ثَابَتْ إِلَى وَعْيِهَا الذَّاكِرِ  
   > 11- وَ أَصْغَتْ فَمَرَّتْ عَلَى سَمْعِهَا — رِوَايَةُ مِيلاَدِهَا الغَابِرِ  
   > 12- هُوَ البَعْثُ فَاسْتَمِعُوا وَاقْرَؤُوا — حَدِيثَ السَّمَاءِ عَنِ الشَّاعِرِ  
+
+- V.9 : « و جُودٌ » est imprimé avec le و détaché et sans voyelle [sic] ; lire probablement وُجُودٌ. Ne rien interroger dessus.
+
 - `اعرف، الشرح` :
   > 1 - السّديم : (س،د،م) الضّباب الرّقيق.والسّديم كذلك الماء المُندفق. السّديم : كثير الذِّكْر.  
   > 2 - صُواها : (ص،و،ي) الصوّةُ حجر يكون علامة في الطّريق، والجمع صُوًى وأصواء جمع الجمع.وقيل  
@@ -6651,7 +6654,7 @@ Les onze textes sont rangés sous **deux axes**, imprimés à la verticale dans 
   > يكون من لوازمهما مستأنسا بمبدأ العادة والعرف ومعوّلا على معرفة المرويّ له بذلك، وهذا العمل لا يثبّت  
   > الصورة في واقعها فحسب، بل يحيل المرويّ له والقارئ على ما شهده العالم ومصر من أوضاع صحيّة  
   > متردّية في النصف الأوّل من القرن العشرين، فينضاف إلى البعد الفنيّ بعد آخر توثيقيّ.  
-- `شذرات` — **سليمان الشطّي**, الرّمز والرّمزيّة في أدب نجيب محفوظ, ص ص 88–89 (الكويت 1976) : la famille fuit la mort et la trouve dans le quartier sûr : ironie ; la mort de رُشدي est « أشبه ما تكون بعمليّة انتقام », « بديل للقدر الإغريقيّ », annoncée par des signes : le passage des amants devant « مدينة القبور ».
+- `شذرات` — **سليمان الشطّي**, الرّمز والرّمزيّة في أدب نجيب محفوظ, ص ص 88–89 (الكويت 1976) : la famille fuit la mort et la trouve dans le quartier sûr : ironie ; « مُشكلة الموت التي تطرحها هذه الرّواية » (et non la mort de رُشدي) est « أشبه ما تكون بعمليّة انتقام » ; la mort « يأتي كأنّه بديل للقدر الإغريقيّ » (garder « كأنّه »), annoncée par des signes : le passage des amants devant « مدينة القبور ».
 - Image p.163 : مدافن القاهرة.
 
 ### نصوص مختارة — النصّ 11 (p.164–168)
@@ -6837,7 +6840,7 @@ Section d'oral du tome 2 : **28 pages imprimées**, garde p.238. Deux **مسائ
 |---|---|---|
 | « زيادة ثروة النّاس », marchandises moins chères et plus abondantes, plus de temps libre, travail « أنظف وأكثر أمانا » (239) | **أندرو أور**, « فلسفة الصناعيّين » : le travailleur réduit à « ممارسة الرّقابة على الآلة », moins d'emplois (239) | « إنّ التكنولوجيا ليست بذاتها عدوّة للإنسان » : le problème est l'écart entre « الموجود والمنشود » (239) |
 | La machine à écrire a ouvert le secrétariat aux femmes : 7 آلاف en 1881, 146 ألفا en 1900 (إنجلترا وويلز), la Grande-Bretagne restant derrière l'Amérique (239) | Travail à la chaîne : l'ouvrier « غريبا عن إنتاجه مغتربا عن محيطه الصّناعيّ » ; il ne voit que « العجلة اليسرى » (239) | Le vrai choix n'est pas « تكنولوجيا أو لا تكنولوجيا » (ci-dessous) |
-| Technique « أكثر نظافة وأمنا من الوسائل التقليديّة », disent les enthousiastes (239) | Le traitement de texte pourrait supprimer « بين الثلث والثلثين » de la main-d'œuvre ; plus de papier imprimé (239) | « التكنولوجيا البديلة » : éviter « الوقود الأحفوري » et les ressources non renouvelables (240) |
+| Technique « أكثر نظافة وأمنا من الوسائل التقليديّة », disent les enthousiastes (239) | Selon les fabricants d'ordinateurs (« منتجو الحواسيب »), le traitement de texte permettrait de se passer de « بين الثلث والثلثين » de la main-d'œuvre ; plus de papier imprimé (239) | « التكنولوجيا البديلة » : éviter « الوقود الأحفوري » et les ressources non renouvelables (240) |
 | L'imprimé puis l'informatique : information disponible pour chacun ; échange instantané entre réseaux, banalisé en « ثلاثة عقود » (240) | Machine et qualification : dans le meuble et le biscuit, elle a remplacé le travail **qualifié**, non les tâches répétitives (239) | « التكنولوجيا الملائمة » : techniques adaptées aux petites sociétés rurales (240) |
 | | Santé : gestes répétitifs, dépressions nerveuses, fatigue des yeux et de l'esprit (239) | Des outils que les humains « يحسنون أو يسيئون استخدامها », mais devenus trop complexes pour être aisément maîtrisés (240) |
 | | « الانفجار السّكاني والفناء النوويّ » ; Hiroshima et Nagasaki, أوت 1945 ; « الاحتباس الحراريّ », couche d'ozone, chlorofluorocarbones (240) | |
@@ -6896,8 +6899,8 @@ En exergue, sous l'image d'un cerveau humain, un vers de **أبو العلاء �
   > يتوقّف قبل كلّ شيء على إيجاد منفذ إلى ما يمكن تخيّله وإن لم يزل غير معروف»  
 - **Diversité humaine des savants** : « قدّيسين ودجّالين، ومحاربين ورهبان، وعباقرة وحمقى، ومستبدّين وعبيد، ومحسنين وبؤساء ». Les meilleurs partagent avec les artistes **deux** traits : **الإبداع**, et le don total de soi à leur recherche « بكلّ عزم وإخلاص ».
 - **Différence artiste / savant** : l'artiste est borné par ses thèmes et sa culture ; le savant doit « يلتزم بقوانين الطبيعة والحقائق التي يتوصّل إليها زملاؤه ».
-- **Deux citations** : **ونستون تشرشل** : « لا حاجة إلى أن تكون مهذّبا في العلم، كلّ ما عليك فيه هو أن تكون على حقّ » ; **نيوتن** : « إنّني لا أترك المسألة تغيب عن عقلي أبدا ».
-- **La découverte** : naît du croisement de la connaissance théorique, de l'habileté manuelle, des rencontres, des observations fortuites, de l'humeur et des hasards ; le saut décisif de l'esprit échappe souvent.
+- **Deux citations** : **ونستون تشرشل**, cité en substance (« ما معناه ») : « لا حاجة إلى أن تكون مهذّبا في العلم، كلّ ما عليك فيه هو أن تكون على حقّ » ; **نيوتن** : « إنّني لا أترك المسألة تغيب عن عقلي أبدا ».
+- **La découverte** : naît du croisement de la connaissance théorique, de l'habileté manuelle, des rencontres, des observations fortuites, de l'humeur et des chocs successifs (« الصّدمات ») ; « قفزة العقل الحاسمة » échappe le plus souvent (« غالبا »).
 - **Conclusion, l'image des serres** :
   > إنّ العلم الحقيقيّ يزدهر أكثر ما يزدهر، فيما يشبه البيوت الزّجاجيّة، حيث يمكن لكلّ إنسان  
   > أن يرى ما فيها. أمّا حين تُطلى نوافذها بالسّواد كما في الحروب، فتصبح الغلبة للأعشاب الطفيليّة  
@@ -6945,15 +6948,15 @@ Puis **ماكس بيروتز**, même ouvrage, عدد 245, ماي 1999, ص ص 9�
   > الاكتشافات الخيّرة، أم أنّه مكنسة ساحرة تهدّدنا جميعا بالفناء؟ وهل أفسد العلم جودة الحياة؟  
 - **Arguments pour la science** :
   1. *Les femmes au XIXᵉ siècle* : peu d'instruction, rôle borné aux enfants et au ménage ; beaucoup mouraient de « حمّى النّفاس », aujourd'hui presque oubliée grâce à une hygiène simple ; les ouvrières non mariées n'avaient que le service domestique.
-  2. *Une société plus humaine* : le bûcher des sorciers culmine au XVIIᵉ siècle, au temps de **جاليلو** et de **نيوتن** ; en Angleterre, plus de « مئتي نوع من الجرائم » punis de mort ; **صمويل جونسون** emmenait ses amis regarder les fous enchaînés, pour se distraire. Ce qui a changé les regards : « تركيبة من العلم والتحرّريّة الإنسانيّة ».
+  2. *Une société plus humaine* : le bûcher des sorciers culmine au XVIIᵉ siècle, au temps de **جاليلو** et de **نيوتن** ; en Angleterre, plus de « مئتي نوع من الجرائم » punis de mort ; **صمويل جونسون** emmenait ses amis regarder les fous enchaînés, pour se distraire. Ce qui a changé le regard sur les coupables (« الآثمين ») et les malades mentaux : « تركيبة من العلم والتحرّريّة الإنسانيّة ».
   3. *Un progrès lent et à refaire* :
   > بسجونها ومشافي المجانين فيها قليلة، إلاّ أنّ العلم غيّر مواقفنا من سلوك الإنسان، وأحلّ بالتّدريج الرويّة  
   > والعقل محلّ القسوة والتحامل والخرافة. وقد نما هذا الاتّجاه نموّا بطيئا، جعله في حاجة إلى أن يُنصح به  
   > كلّ جيل جديد، ومن دون ذلك تكون أجسام النّاس وحدها هي التي تنطلق في الصّواريخ، أمّا عقولهم  
   > فترتدّ إلى العصور الوسطى.  
 - **Le problème présent** : on s'habitue aux produits de la science en ignorant « قوانين هذا العلم وأخلاق البحث العلميّ ».
-- **Objection** : dépenses croissantes pour des progrès minces, au service d'intérêts, parfois sur « المغالطات والسّرقات العلميّة » ; faut-il arrêter la recherche et baisser les impôts ?
-- **Réfutation par l'exemple : la Chine de « الثّورة الثّقافيّة »** (p.249) : savants astreints à des travaux pénibles, instituts fermés, recherches publiées sans nom d'auteur, succès attribués à la direction du président ماو.
+- **Objection** (posée en questions) : dépenses croissantes pour des progrès minces, orientés le plus souvent (« في الغالب ») vers des intérêts, parfois (« أحيانا ») fondés sur « المغالطات والسّرقات العلميّة » ; faut-il arrêter la recherche et baisser les impôts ?
+- **Réponse par un cas historique : la Chine de « الثّورة الثّقافيّة »** (p.249) : savants astreints à des travaux pénibles, instituts fermés ou paralysés, chercheurs indépendants contraints de publier sans nom d'auteur et d'attribuer leurs succès à la direction du président ماو. L'auteur **n'énonce aucun résultat** : il demande « فماذا كانت النتيجة؟ », puis affirme la nécessité de la science.
 - **Conclusion** :
   > مع الطّبيعة وهو المثل الذي صار الآن مثل العديد من الشّبّان في الغرب ؟ إنّ إبقاء النّاس جميعا طاعمين  
   > كاسين، وبصحّة جيّدة، وحماية البلاد من الغزو الأجنبيّ، هما مسألتان لا يمكن أن تُحلاّ من دون العلم،  
@@ -6993,7 +6996,7 @@ Puis **ماكس بيروتز**, même ouvrage, عدد 245, ماي 1999, ص ص 9�
   > الأساطير في كلّ المجتمعات.  
 - **Exemples** : vents, éclairs, tonnerre, foudre, tremblements de terre effraient l'homme ancien ; ne pouvant en saisir le sens [phrase imprimée « لا يستطيع أن لا يستطيع أن يدرك », sic], il les peuple de légendes.
 - **La خرافة moderne** : « فلكلّ عصر خرافاته... ولكلّ بيئة أساطيرها » ; racines anciennes, « نغمة أخرى » ; médias et organes de culture mêlent « الدّجل والشّعوذة » aux sciences modernes.
-- **Deux idées de la معجزة** : pour qui y croit, « شيء خارق أو خارج عن المألوف », qui « لا يخضع لقانون » ; l'homme de science, lui, « لا يرتاح » à ces récits.
+- **Deux idées de la معجزة** : pour qui y croit, « شيء خارق أو خارج عن المألوف », qui « لا يخضع لقانون » ; l'homme de science, lui, « لا يرتاح… كثيرا » à ces récits (p.250 : garder « كثيرا »).
 - **Concession et réponse** :
   > صحيح أنّ العلم تجابهه بعض التحدّيات، وصحيح أنّ هناك ظواهر لم يعرف كلّ أسرارها بعد،  
   > وصحيح أنّنا لم نصل إلى نهاية المعرفة، وأنّ ما لا ندرك سرّه اليوم قد ندركه غدا، فكلّ شيء يتطوّر  
@@ -7104,7 +7107,7 @@ Trois textes courts, trois époques :
 > - قوّم مشاركة أصحابك في الحوار.  
 > - ما الفوائد التي حصلت لك بعد النقاش؟  
 
-« وخصائصهما » : imprimé ainsi [sic].
+« وخصائصهما » : imprimé ainsi [sic]. De même « غالبيّة العلماء والتكنولوجيّون » et « أعمال التجارة » (pour النجارة) p.239, « كآبن خلدون » p.255 [sic].
 
 #### 3 – صورة أوروبا في أدب الرّحلة (p.257–260)
 
@@ -7114,10 +7117,10 @@ Trois textes courts, trois époques :
 - **« صدمة الحداثة »** : découverte soudaine de l'Occident ; d'abord vécue par les voyageurs réformateurs ; d'où une abondante **أدب الرحلة** moderne, distincte de l'ancienne parce qu'elle est « أدب مُشْكِليّ » : un monde avancé qui éblouit, mais « آخر » au regard de la religion.
 - **Auteurs cités** : الطهطاوي، الشّدياق، أحمد زكي باشا، محمّد السّنوسي، بيرم الخامس. **Deux œuvres étudiées** : « تخليص الابريز إلى تلخيص باريز » (رفاعة رافع الطهطاوي) et « صفوة الاعتبار بمستودع الأمصار والأقطار » (محمد بيرم الخامس).
 
-| « صورة أوروبا الباهرة » (p.257–258) | « صورة أوروبا المُنَفِّرة » (p.259) |
+| « صورة أوروبا الباهرة » (p.257–258) | « صورة أوروبا المنفّرة » (p.259 ; titre imprimé « المُنَفرة » [sic]) |
 |---|---|
 | Surtout l'aspect **matériel** | Mesure de l'Europe au « المثال الإسلاميّ » (قرآن، سنّة، فقه) |
-| **Organisation politique** : éblouissement, dû sans doute au « حكم مطلق وغطرسة » des pays musulmans | **المعتقد الدينيّ** : pour الطهطاوي, « بلاد كفر » ; malgré leur science, « لم يهتدوا إلى الطريق المستقيم » |
+| **Organisation politique** : éblouissement, dû peut-être (« ولعلّه ») au « حكم مطلق وغطرسة » des pays musulmans | **المعتقد الدينيّ** : pour الطهطاوي, « بلاد كفر » ; malgré leur science, « لم يهتدوا إلى الطريق المستقيم » |
 | **Économie** : routes, chemins de fer, poste, téléphone ; « أوروبا كلّها كأنّها بلد واحد في سهولة الانتقال والسّرعة » | **السلوك الأخلاقيّ** : la femme et la table ; « ومن خصالهم الرديئة قلّة عفاف كثير من نسائهم » (الطهطاوي) |
 | **Sciences et inventions**, institutions savantes ; **industrie** : بيرم signale le début de la « مجتمع الاستهلاك » | « مشحونة بكثير من الفواحش والبدع و الضلالات » (الطهطاوي) |
 | بيرم : « باريس وما أدراك ما باريس، هي نزهة الدّنيا وبستان العالم الأرضيّ وأعجوبة الزّمان » | |
@@ -7170,7 +7173,7 @@ Trois textes courts, trois époques :
   > فيه البشر، والأخذ بما يجمعون عليه، في غير تضحية بالمبادئ ولا تفريط في المصالح.  
 - **Quatre manques à combler** :
   1. *اللّغات الأجنبيّة* : les négliger prive des civilisations, lettres et valeurs d'autrui et de la pensée moderne.
-  2. *الترجمة* : nous traduisons par an environ « خُمُسَ » de ce que traduit la seule Grèce ; depuis l'époque abbasside, à peine plus que l'Espagne en **un an**. L'auteur prend ces chiffres sous réserve : « إذا صحّت بعض التقييمات ».
+  2. *الترجمة* : nous traduisons par an environ « خُمُسَ » de ce que traduit la seule Grèce (affirmé) ; depuis l'époque abbasside, à peine plus que l'Espagne en **un an**, chiffre donné, lui seul, sous réserve : « إذا صحّت بعض التقييمات ».
   3. *معرفة الأديان الأخرى* : ne pas mêler « الالتزام الإيمانيّ و المقاربة العلميّة » :
   > غير حكم مسبق لهم أو عليهم. فمركزيّة الأنا متى سيطرت على الأذهان تصبح عائقا معرفيّا عندنا  
   > كما عند غيرنا، وهو عائق يحول دون الفهم والتفاهم معا، ويمنع معرفة الأشياء و الاعتراف بالآخر  
@@ -7180,7 +7183,7 @@ Trois textes courts, trois époques :
   > الأمم أن تغرق في الجهل بذاتها و بغيرها و في رضى عن النفس يمنع بدوره النقد الذاتيّ، لذلك كان  
   > من أوكد واجباتنا اليوم مراجعة النفس حتّى نحزم أمرنا، عسانا نهتدي إلى سبيل النجاة، ولا سيّما  
   > أنّ ما ينتظرنا قد يكون أشدّ مرارة ممّا شهدنا. فنقد الذّات هو المدخل لنقد الآخرين.  
-- **L'image dans les médias (p.262)** : certains des nôtres nourrissent le cliché du « المتخلّف و المسلم المنغلق », puis de l'Arabe musulman « المتآمر على أمن الآمنين » ; la machine médiatique et cinématographique qui a servi contre « المعسكر الشرقيّ » se tournera contre Arabes et Musulmans.
+- **L'image dans les médias (p.262)** : certains des nôtres nourrissent le cliché du « المتخلّف و المسلم المنغلق », puis de l'Arabe musulman « المتآمر على أمن الآمنين » ; la machine médiatique et cinématographique qui a servi contre « المعسكر الشرقيّ » se tournera bientôt, « إن لم تكن قد شرعت بعد », contre Arabes et Musulmans (pronostic de l'auteur).
 
 **الإعداد (p.262)**
 > - ابحث عن صور و مقالات تجلو صورة العربي في وسائل الإعلام الغربية (الصحف- المجلات - البرامج  
@@ -7204,7 +7207,7 @@ Trois textes courts, trois époques :
 
 **محمد عابد الجابري** · même article (مجلة فكر ونقد, العدد 44, ديسمبر 2001) · **p.264**.
 
-- **Thèse** : « حوار الحضارات » est un slogan « غير بريء », « مفعم بالغموض والالتباس » ; il faut nommer les choses : l'essentiel, ce sont **المصالح**.
+- **Thèse** : « حوار الحضارات » est un slogan qui « يمكن أن يكون غير بريء » (possibilité) et qui est « في جميع الأحوال مفعم بالغموض والالتباس » (constat) ; il faut nommer les choses : l'essentiel, ce sont **المصالح**.
 - **Argument 1, des intérêts imbriqués** : pétrole et marché arabe pour l'Occident ; mais le pétrole, les minerais, le phosphate et les fruits ne valent rien sans acheteur occidental ; s'y ajoutent tourisme et envois des émigrés.
 - **Argument 2, l'analogie du maître et de l'esclave** :
   > * والمشكلة الحقيقية القائمة بين الغرب وأقطار العالم الثالث هي عدم التوازن في تبادل المصالح.  
@@ -7278,7 +7281,7 @@ Trois textes courts, trois époques :
   8. **إدارة الحوار وتقويمه** : équipes, حجج, critères (p.243, 247, 249, 254, 265).
 - **Concepts / notions** : الاغتراب · العمل المتسلسل · التكنولوجيا البديلة / الملائمة · الوقود الأحفوري · الاحتباس الحراريّ · الإبداع · التحرّريّة الإنسانيّة · أخلاق البحث العلميّ · الخرافة / الأسطورة / المعجزة · المنهج العقليّ التجريبيّ · الشعوبيّة · النسبية / التمركز حول الذّات · تقليد الغالب للمغلوب · صدمة الحداثة · أدب الرّحلة · الازدواجيّة · الانتقائيّة · الآخر · مركزيّة الأنا · نقد الذات · الهيمنة · توازن المصالح.
 - **Vocabulaire officiel** : النصّ المنطلق، السّند، الأعلام ؛ الإعداد، التّواصل، التّقويم ؛ محاور النقاش، أطروحة، المؤيّدون والمعترضون، حجّة، اعتراض، وجاهة ؛ فريق، مقرّر، التقرير النّهائي ؛ معيار، سير الحصّة، التمشيات ؛ مشهد مسرحيّ، لقاء تلفزيّ، التشخيص.
-- **Textes & exemples types** : argument chiffré, la machine à écrire (7 آلاف / 146 ألفا) ; exemple qui réfute, le meuble et le biscuit ; image argumentative, les serres (بيروتز) ; objection puis réfutation par un cas historique, la Chine ; récit démonté par l'explication, la croix de 312 ; autorité, ابن خلدون ; antithèse, الباهرة / المنفّرة ; analogie, السيّد والعبد ; concession, « صحيح أنّ... لكنّ... » (p.250–251).
+- **Textes & exemples types** : argument chiffré, la machine à écrire (7 آلاف / 146 ألفا) ; exemple qui réfute, le meuble et le biscuit ; image argumentative, les serres (بيروتز) ; objection puis réponse par un cas historique, la Chine ; récit démonté par l'explication, la croix de 312 ; autorité, ابن خلدون ; antithèse, الباهرة / المنفّرة ; analogie, السيّد والعبد ; concession, « صحيح أنّ... لكنّ... » (p.250–251).
 - **Bornes de scope** :
   - ✅ **INCLUS** : les huit séances, leurs textes (thèse, arguments, exemples, sources), les légendes d'images, toutes les consignes et les critères d'évaluation.
   - ⛔ **EXCLU** :
@@ -7465,6 +7468,8 @@ Règle encadrée par une flèche ← :
 
 #### معاني الأوزان (p.270–273)
 
+Le manuel titre « معاني » pour أفعل، فعّل، تفعّل، تفاعل، افتعل، انفعل، استفعل, et « **من معاني** » pour فاعل، افعلّ، افعالّ، افعوعل : pour ces quatre-là, la liste est déclarée incomplète.
+
 Les exemples de أفعل et de فعّل sont **soulignés** dans le manuel ; le reste de la ligne est la glose.
 
 **أفعل (p.270)**
@@ -7492,7 +7497,7 @@ Les exemples de أفعل et de فعّل sont **soulignés** dans le manuel ; le 
 
 « وتَشَيّعتَ » : vocalisation imprimée [sic].
 
-**فاعل (p.272)**
+**من معاني فاعل (p.272)**
 > - المشاركة: جَالَسْتُهُ، واسْتفدتُ كثيرًا مِنْ مُجَالَسَتِهِ أي شاركته الجلوس. (1)  
 
 Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفاعل :
@@ -7519,7 +7524,7 @@ Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفا
 > المطاوعة.  
 > - القيام بالفعل تلقائيّا: انْبَطَحَ السّبّاحُ ثُمّ انْقَلَبَ على بَطْنِهِ: أي أنّ السبّاحَ بطح نفسه ثمّ قلبها بصورة تلقائيّة.  
 
-**افعلّ (p.272)**
+**من معاني افعلّ (p.272)**
 > - الاتّصاف بلون أو عيب: نزَلَ الثّلْجُ فابْيَضّتِ الأرْضُ / اعْوَجَّ البَابُ  
 
 **استفعل (p.272–273)**
@@ -7528,10 +7533,10 @@ Note (1) du manuel, qui distingue la مشاركة de فاعل et celle de تفا
 > - التحوّل من حالة إلى أخرى : اسْتَغْنَى الرّجُلُ بعدَ فقْرٍ: أي صار غنيّا.  
 > - التشبّه بالشيء : اسْتَأْسَدَ الجُنْدِيُّ : أي تشبّه في استبساله بالأسد.  
 
-**افعالّ (p.273)**
+**من معاني افعالّ (p.273)**
 > - الاتّصاف بلون أو عيب: احمارّ وجْهُهُ خجَلاً  
 
-**افعوعل (p.273)**
+**من معاني افعوعل (p.273)**
 > - المبالغة والتكثير: « اخْشَوْشَنُوا فإنّ الحضارةَ لا تدومُ.» (حديث)  
 > - الاتّصاف بصفة: احْدَوْدَبَ ظَهْرُهُ  
 
@@ -7594,7 +7599,9 @@ p.273, après les autres أوزان :
 | اعتبار الشيء على صفة | | | | | | | | | + | | |
 | التشبّه بالشّيء | | | | | | | | | + | | |
 
-> المطلوب : عدْ إلى الجدول وأدخل معاني المزيد المذكورة في جمل.  
+> المطلوب : عدْ إلى الجدول وأدخل معاني المزيد المذكورة في جمل.
+
+En-tête « افَعَلّ » : imprimé ainsi [sic], lire افْعَلَّ.  
 
 ⚠️ Le tableau ne coche « القيام بالفعل تلقائيّا » que pour انفعل, alors que la liste de p.272 l'attribue **aussi** à افتعل (« اجْتَمَعَ أفرادُ العائِلَةِ... »). Ne pas donner افتعل comme réponse fausse pour ce sens.
 
@@ -7811,6 +7818,14 @@ Noms **soulignés** (relevé à l'image) : **مُرَادُهُ · النّظْ�
 > لا يَعْشَقُ الّدّهْرَ إلاَّ ذِكْرَ مَعْرَكَةٍ — أوْ خَوْضَ مَهْلَكَةٍ أوْ ضَرْبَ هِنْدِيِّ  
 > فلَوْ بَصُرْتَ بِهِ يُصْغِي وأُنْشِدُهُ — قُلْتَ النّواسيُّ يُشْجِي قَلْبَ عُذْرِيِّ  
 
+⚠️ Points fragiles de la p.279, toujours avec le cadre « حسب الكتاب » ou hors question :
+
+- « سماء- سماويّ » est donné comme قلب الهمزة واوا, alors que la règle de la همزة منقلبة عن أصل dit « يرجّح إبقاؤها » (بناء- بنائيّ). Les deux formes sont admises : ne donner ni سمائيّ ni سماويّ comme réponse fausse.
+- « ماء » est donné pour une همزة أصليّة ; elle vient en réalité d'un هاء (م،و،ه). Ne pas bâtir d'item sur ce classement.
+- ياء مشدّدة : aucune règle formulée, trois exemples seulement (حيّ، نبيّ، عليّ) ; ne pas généraliser à كرسيّ ou شافعيّ.
+- مقصور dont l'alif est après la troisième lettre (nuance de l'auditeur, non sourcée) : la forme en واو est admise pour une alif quatrième à deuxième lettre ساكنة (مَلْهَى ← مَلْهِيّ / مَلْهَوِيّ) ; à partir de la cinquième, la règle classique est la chute, mais des formes en واو circulent (مُصْطَفَوِيّ).
+- Le manuel range سماء et يد parmi « الكلمات المسطّرة », mais « سماويًّا » et « اليَدَويّةِ » sont en gras, non soulignés.
+
 « عملهأو », « شاعرُ كوفيٌّ », « يتاء التأنيث », « االمنقوص », « بدرٌالدّين », « عربّيّ », « الّدّهْرَ » : imprimés ainsi [sic].
 
 #### 5-3 المصدر الصّناعي (p.281)
@@ -7923,6 +7938,7 @@ Noms **soulignés** (relevé à l'image) : **مُرَادُهُ · النّظْ�
 - **Bornes de scope** :
   - ✅ **INCLUS** : les règles, tableaux, exemples et exercices des p.267–283 ; les sens du مزيد **avec les exemples du manuel** ; les cas de نسبة et de تصغير listés.
   - ⛔ **EXCLU** :
+    - sans le cadre « حسب الكتاب » : le partage قياسيّة / سماعيّة (p.275), la نسبة au مقصور après la troisième lettre (p.279) ; et tout item sur سماء ou ماء (p.279) ;
     - tout corrigé présenté comme officiel : les exercices n'ont **aucune réponse imprimée** ;
     - les dérivés annoncés sans leçon propre : اسم الفاعل, اسم المفعول, المصدر (seulement définis ou cités, p.269–270), اسم الآلة, اسم الزمان والمكان ;
     - les sens du مزيد **hors liste** du manuel, présentés comme siens ; les أوزان rares (افعوّل…) ;
