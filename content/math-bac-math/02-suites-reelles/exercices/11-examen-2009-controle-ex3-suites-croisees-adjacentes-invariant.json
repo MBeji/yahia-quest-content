@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 3 ⭐⭐⭐ : deux suites définies l'une par l'autre, adjacence, suite constante et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Deux suites (aₙ) et (bₙ) sont telles que dₙ = bₙ − aₙ vérifie d₀ = 1 et dₙ₊₁ = q dₙ, avec 0 < q < 1. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aₙ ≥ bₙ pour tout n, et bₙ − aₙ tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers q"
+        },
+        {
+          "id": "c",
+          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers +∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(dₙ) est géométrique de raison q et de premier terme 1 : dₙ = qⁿ > 0. Donc aₙ < bₙ, et dₙ → 0 car 0 < q < 1 ✓. Piège classique : prendre la raison pour la limite, ou inverser l'ordre en lisant d = a − b.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux suites vérifient : aₙ ≤ bₙ, (aₙ) croissante, (bₙ) décroissante et bₙ − aₙ = qⁿ, avec 0 < q < 1. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles convergent, mais leurs deux limites diffèrent l'une de l'autre de q"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont bornées, mais rien ne prouve qu'elles convergent"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont adjacentes : leur limite commune est forcément 0"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont adjacentes : elles convergent vers une même limite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "aₙ ≤ bₙ, l'une croît, l'autre décroît et l'écart qⁿ tend vers 0 : les suites sont adjacentes, donc elles convergent vers la même limite ✓. Cette limite n'est pas donnée par l'écart : 0 est la limite de bₙ − aₙ, pas celle des suites.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. Quelle relation lie vₙ₊₁ − uₙ₊₁ à vₙ − uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ − uₙ₊₁ = (vₙ − uₙ)/15"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ − uₙ₊₁ = −(vₙ − uₙ)/15"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ − uₙ₊₁ = (vₙ − uₙ)/5"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ − uₙ₊₁ = (uₙ + vₙ)/15"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On réduit au dénominateur 15 : vₙ₊₁ − uₙ₊₁ = (9uₙ + 6vₙ − 10uₙ − 5vₙ)/15 = (vₙ − uₙ)/15 ✓. Piège classique : soustraire dans le désordre (le signe change), additionner au lieu de soustraire, ou ne garder que le dénominateur 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. On admet que uₙ ≤ vₙ pour tout n. Quel est le sens de variation de (uₙ) et de (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) est décroissante et (vₙ) est croissante"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) est croissante et (vₙ) est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) est croissante et (vₙ) est croissante"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) est décroissante et (vₙ) est décroissante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = (vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 3(uₙ − vₙ)/5 ≤ 0. Donc (uₙ) croît et (vₙ) décroît ✓. Piège classique : se tromper de signe en retranchant uₙ ou vₙ au numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. Pour quelle combinaison (wₙ) la suite est-elle constante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "wₙ = 5uₙ + 9vₙ"
+        },
+        {
+          "id": "b",
+          "text": "wₙ = 3uₙ + 5vₙ"
+        },
+        {
+          "id": "c",
+          "text": "wₙ = 9uₙ + 5vₙ"
+        },
+        {
+          "id": "d",
+          "text": "wₙ = uₙ + vₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "wₙ₊₁ = 9uₙ₊₁ + 5vₙ₊₁ = 3(2uₙ + vₙ) + (3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ ✓. Les autres combinaisons changent d'un rang à l'autre : les coefficients doivent compenser les deux dénominateurs 3 et 5, ce n'est ni la somme ni le choix inversé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. La suite wₙ = 9uₙ + 5vₙ est constante et les deux suites ont la même limite ℓ. Quelle est la valeur de ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/14"
+        },
+        {
+          "id": "b",
+          "text": "9/14"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "5/9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "w₀ = 9 × 0 + 5 × 1 = 5, donc 9uₙ + 5vₙ = 5 pour tout n. À la limite : 14ℓ = 5, soit ℓ = 5/14 ✓. Piège classique : échanger u₀ et v₀ (on trouve 9/14), prendre la moyenne de u₀ et v₀, ou oublier d'ajouter les deux coefficients.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les suites (uₙ) et (vₙ), adjacentes, vérifient vₙ − uₙ = (1/15)ⁿ et encadrent leur limite ℓ. Quel est le plus petit entier n tel que uₙ approche ℓ avec une erreur garantie inférieure à 10⁻³ par cet encadrement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ ≤ ℓ ≤ vₙ, donc 0 ≤ ℓ − uₙ ≤ (1/15)ⁿ. Il faut 15ⁿ > 1000 : 15² = 225 ne suffit pas, 15³ = 3375 convient, donc n = 3 ✓. Piège classique : s'arrêter à 225, ou diviser 1000 par 15 au lieu de chercher une puissance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit dₙ = vₙ − uₙ = (1/15)ⁿ et 9uₙ + 5vₙ = 5 pour tout n. Quelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (5/14)(1 + (1/15)ⁿ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (5/14)(1 − (1/15)ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 5/14 − (9/14)(1/15)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (5/14)(1 − (1/15)ⁿ⁺¹)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On remplace vₙ par uₙ + dₙ : 14uₙ + 5dₙ = 5, donc uₙ = (5 − 5dₙ)/14 = (5/14)(1 − (1/15)ⁿ) ✓. Vérification : u₀ = 0. Piège classique : se tromper de signe, utiliser le coefficient 9 à la place de 5, ou décaler l'indice de la suite géométrique.",
+      "difficulty": 3
+    }
+  ]
+}

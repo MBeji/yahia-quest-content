@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**125 subjects · 1347 chapters · 7769 exercises · 6 themes · 0 stub(s)**
+**125 subjects · 1358 chapters · 8024 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -106,13 +106,13 @@
 | `sciences-vie-terre-7eme` | علوم الحياة والأرض | 7eme-base | ar | 7 | 42 | 7 |
 | `math-8eme` | الرياضيات | 8eme-base | ar | 12 | 72 | 12 |
 | `french-8eme` | Français | 8eme-base | fr | 10 | 60 | 10 |
-| `arabic-8eme` | العربية | 8eme-base | ar | 23 | 146 | 23 |
+| `arabic-8eme` | العربية | 8eme-base | ar | 22 | 137 | 22 |
 | `sciences-physiques-8eme` | العلوم الفيزيائية | 8eme-base | ar | 6 | 36 | 6 |
 | `english-8eme` | English | 8eme-base | en | 5 | 30 | 5 |
 | `sciences-vie-terre-8eme` | علوم الحياة والأرض | 8eme-base | ar | 8 | 48 | 8 |
 | `math` | الرياضيات | 9eme-base | ar | 20 | 371 | 20 |
 | `french` | Français | 9eme-base | fr | 15 | 105 | 15 |
-| `arabic` | العربية | 9eme-base | ar | 19 | 145 | 19 |
+| `arabic` | العربية | 9eme-base | ar | 19 | 147 | 19 |
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
@@ -122,18 +122,18 @@
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 118 | 13 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 124 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
-| `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
-| `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
+| `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 86 | 8 |
+| `math-bac-math` | Mathématiques | bac-math | fr | 19 | 333 | 19 |
 | `physique-bac-math` | Physique | bac-math | fr | 11 | 110 | 11 |
 | `chimie-bac-math` | Chimie | bac-math | fr | 12 | 92 | 12 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
-| `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
+| `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 110 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 96 | 13 |
-| `svt-bac-sciences-exp` | Sciences de la Vie et de la Terre | bac-sciences-exp | fr | 8 | 32 | 8 |
+| `svt-bac-sciences-exp` | Sciences de la Vie et de la Terre | bac-sciences-exp | fr | 12 | 48 | 12 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 92 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
-| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 33 | 205 | 33 |
+| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 41 | 277 | 41 |
 
 ## education-islamique
 

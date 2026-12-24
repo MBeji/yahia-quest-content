@@ -37,6 +37,15 @@ celles des auteurs, re-résolues.
   (« soit la fonction définie sur…, limite et interprétation graphique ») sur des fonctions et des
   données différentes, propre aux sujets du Bac — gardées comme exercices parallèles voulus.
 
+## Sessions 2009-2014 (campagne attribuée par le propriétaire le 2026-12-24)
+
+Les 12 sujets (principale et contrôle), en-tête du Ministère constaté, aucun exercice hors programme :
+12 transcriptions au même dossier et **54 missions**, une par exercice. Chaîne : 4 lecteurs (sonnet),
+6 auteurs (sonnet), audits indépendants (opus) suivis d'une revérification des seuls points corrigés.
+Aucune clé fausse ; deux questions à deux bonnes réponses, corrigées avant livraison. La notion
+« nature d'une branche infinie » (branche parabolique, direction asymptotique), testée et non
+enseignée, a été ajoutée au cours du ch. 01. Corrigés ré-hébergés non lus (R-2).
+
 ## Devoirs d'établissement — salle blanche (T2′), sur demande du propriétaire (2026-12-13)
 
 ```yaml

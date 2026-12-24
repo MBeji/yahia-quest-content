@@ -1,0 +1,121 @@
+{
+  "title": "Défi ⭐⭐⭐⭐ : retrouver les paramètres du moteur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "209-226, 234-235",
+    "items": [
+      "Activité 2 (résistance et essais)",
+      "Activité 4 (essai en charge)",
+      "Résumé, rubriques 2 à 6"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à aimant permanent absorbe 10 A sous 100 V et fournit un couple utile de 5 N·m à 1500 tr/min. Calcule son rendement, en pour cent, arrondi au dixième.",
+      "answerKey": {
+        "value": 78.5,
+        "tolerance": 0.2,
+        "unit": "%"
+      },
+      "explanation": "Pu = 5 × 2π × 1500 / 60 ≈ 785,4 W et Pa = 100 × 10 = 1000 W, donc η ≈ 78,5 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux essais d'un même moteur à aimant permanent sous 100 V : ① I = 2 A à 1440 tr/min ; ② I = 10 A à 1200 tr/min. Que vaut la résistance R de l'induit, en ohms ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.01,
+        "unit": "Ω"
+      },
+      "explanation": "E' = 100 − R × I est proportionnelle à n : (100 − 2R) / (100 − 10R) = 1440 / 1200 = 1,2. Donc 100 − 2R = 120 − 12R, soit R = 2 Ω.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un induit de 2 Ω vérifie E' = 4 × n (n en tr/s). Sous 60 V, la charge impose un courant de 6 A. Quelle est la vitesse de rotation, en tr/min ?",
+      "answerKey": {
+        "value": 720,
+        "tolerance": 1,
+        "unit": "tr/min"
+      },
+      "explanation": "E' = 60 − 2 × 6 = 48 V, n = 48 / 4 = 12 tr/s, soit 720 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un induit de 1,5 Ω est mis en série avec un rhéostat de 0,5 Ω sous 24 V. Le rotor se bloque. Quelle tension, en volts, apparaît alors aux bornes du rhéostat ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Rotor bloqué : E' = 0, donc I = 24 / (1,5 + 0,5) = 12 A, et la tension du rhéostat vaut 0,5 × 12 = 6 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un moteur à aimant permanent absorbe 6 A sous 48 V ; R = 1 Ω et pc = 30 W. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "E' vaut 42 V"
+        },
+        {
+          "id": "b",
+          "text": "Pem vaut 252 W"
+        },
+        {
+          "id": "c",
+          "text": "Pu vaut 222 W"
+        },
+        {
+          "id": "d",
+          "text": "Pa vaut 258 W"
+        },
+        {
+          "id": "e",
+          "text": "Les pertes Joule dans l'induit valent 6 W"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "E' = 48 − 6 = 42 V ; Pem = E' × I = 252 W ; Pu = 252 − 30 = 222 W. La puissance absorbée est 48 × 6 = 288 W et les pertes Joule valent 1 × 36 = 36 W.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule, pour U = 60 V, I = 5 A, R = 0,8 Ω et pc = 25 W :\n① E' = 60 − 0,8 × 5 = 56 V\n② Pem = 60 × 5 − 0,8 × 5 = 296 W\n③ Pu = 296 − 25 = 271 W\n④ η = 271 / 300 ≈ 90 %\nÀ quelle ligne se glisse la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne ①"
+        },
+        {
+          "id": "b",
+          "text": "Ligne ③"
+        },
+        {
+          "id": "c",
+          "text": "Ligne ②"
+        },
+        {
+          "id": "d",
+          "text": "Ligne ④"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les pertes Joule valent R × I² = 0,8 × 25 = 20 W et non 4 W : Pem = 300 − 20 = 280 W, ce qui redonne 56 × 5. Les lignes suivantes héritent de l'erreur et le rendement juste vaut 85 %.",
+      "difficulty": 3
+    }
+  ]
+}

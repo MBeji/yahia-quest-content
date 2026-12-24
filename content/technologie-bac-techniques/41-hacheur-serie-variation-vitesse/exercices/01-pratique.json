@@ -1,0 +1,170 @@
+{
+  "title": "Pratique ⭐ : le montage et son signal",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "226-229",
+    "items": [
+      "Activité 6, questions I, II"
+    ]
+  },
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque constituant d'un hacheur série alimentant un moteur à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Transistor H"
+        },
+        {
+          "id": "l2",
+          "text": "Diode D"
+        },
+        {
+          "id": "l3",
+          "text": "Bobine L"
+        },
+        {
+          "id": "l4",
+          "text": "Circuit de commande"
+        },
+        {
+          "id": "r1",
+          "text": "Ouvre et ferme le circuit en série"
+        },
+        {
+          "id": "r2",
+          "text": "Offre un chemin au courant en roue libre"
+        },
+        {
+          "id": "r3",
+          "text": "Réduit les ondulations du courant"
+        },
+        {
+          "id": "r4",
+          "text": "Ferme et ouvre périodiquement le transistor"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le transistor est l'interrupteur, la commande décide de ses états, la diode prend le relais à l'ouverture et la bobine lisse le courant.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La tension de sortie d'un hacheur série se répète toutes les 2,5 ms. Quelle est la fréquence de découpage, en hertz ?",
+      "answerKey": {
+        "value": 400,
+        "tolerance": 1,
+        "unit": "Hz"
+      },
+      "explanation": "f = 1 / T = 1 / 0,0025 = 400 Hz ; la période doit être exprimée en secondes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Hacheur série à composants parfaits, source U = 30 V, courant du moteur jamais nul. Pendant αT ≤ t < T, H est ouvert. Que vaut la tension aux bornes de la charge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 V, la tension de la source"
+        },
+        {
+          "id": "b",
+          "text": "0 V, la diode étant passante"
+        },
+        {
+          "id": "c",
+          "text": "15 V, la moitié de la source"
+        },
+        {
+          "id": "d",
+          "text": "−30 V, la source inversée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La diode de roue libre parfaite conduit : elle impose 0 V aux bornes de la charge. La source est alors isolée par H.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série découpe à f = 500 Hz avec α = 0,3. Pendant combien de temps H reste-t-il fermé à chaque période, en millisecondes ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.005,
+        "unit": "ms"
+      },
+      "explanation": "T = 1 / 500 = 2 ms, puis tf = α × T = 0,3 × 2 = 0,6 ms.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un hacheur série à interrupteur commandé, quel composant réel joue le rôle de l'interrupteur H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une résistance de puissance"
+        },
+        {
+          "id": "b",
+          "text": "Un condensateur"
+        },
+        {
+          "id": "c",
+          "text": "Une diode de roue libre en série"
+        },
+        {
+          "id": "d",
+          "text": "Un transistor en commutation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "H est un transistor utilisé en commutation : saturé, il se comporte comme un interrupteur fermé ; bloqué, comme un interrupteur ouvert.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On remplace la bobine de lissage d'un hacheur série par une bobine de plus forte inductance, sans rien changer d'autre. Qu'observe-t-on sur le courant du moteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des ondulations plus faibles"
+        },
+        {
+          "id": "b",
+          "text": "Des ondulations plus fortes"
+        },
+        {
+          "id": "c",
+          "text": "Une annulation à chaque ouverture de H"
+        },
+        {
+          "id": "d",
+          "text": "Une inversion de son sens à chaque période"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La bobine s'oppose aux variations du courant : plus son inductance est grande, plus le courant est lisse.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 4 ⭐⭐ : points de deux cercles, position de deux droites et point d'intersection",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), E et F sont les points d'affixes 1 et i, C₁ et C₂ les cercles de centres E et F de rayon 1. Pour θ ∈ [0, 2π[, M a pour affixe 1 + e^(iθ) et N a pour affixe i(1 + e^(iθ)). Quelles sont les affixes des vecteurs EM⃗ et FN⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(iθ) et e^(iθ)"
+        },
+        {
+          "id": "b",
+          "text": "1 + e^(iθ) et i e^(iθ)"
+        },
+        {
+          "id": "c",
+          "text": "e^(iθ) et −i e^(iθ)"
+        },
+        {
+          "id": "d",
+          "text": "e^(iθ) et i e^(iθ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Aff(EM⃗) = z_M − 1 = e^(iθ) et Aff(FN⃗) = z_N − i = i + i e^(iθ) − i = i e^(iθ) ✓. Piège classique : oublier de soustraire l'affixe de l'origine du vecteur, ne pas distribuer i sur 1 + e^(iθ), ou se tromper de signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le plan est rapporté à un repère orthonormé direct. F a pour affixe i et N a pour affixe i(1 + e^(iθ)). Quelle justification montre que N décrit tout le cercle de centre F et de rayon 1 quand θ varie dans [0, 2π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FN = 1 et l'angle (u⃗, FN⃗) ≡ θ + π/2 prend toutes les valeurs"
+        },
+        {
+          "id": "b",
+          "text": "ON = 1 et l'angle (u⃗, ON⃗) ≡ θ + π/2 prend toutes les valeurs"
+        },
+        {
+          "id": "c",
+          "text": "FN = 1 pour tout θ, ce qui suffit à décrire tout le cercle"
+        },
+        {
+          "id": "d",
+          "text": "FN = |1 + e^(iθ)| et θ prend toutes les valeurs de [0, 2π["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_N − i = i e^(iθ) = e^(i(θ + π/2)), de module 1 et d'argument θ + π/2. Quand θ parcourt [0, 2π[, θ + π/2 parcourt un tour complet : N décrit tout le cercle C₂ ✓. Piège classique : ON n'est pas constant ; FN = 1 montre seulement que N est sur le cercle, pas qu'il le décrit en entier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), E et F ont pour affixes 1 et i ; pour θ ∈ [0, 2π[, M a pour affixe 1 + e^(iθ) et N a pour affixe i(1 + e^(iθ)). Que donne la comparaison des affixes des vecteurs EM⃗ et FN⃗ pour les droites (EM) et (FN) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont parallèles : les deux affixes ont le même module"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont parallèles : le quotient des affixes vaut i"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont perpendiculaires : le quotient des affixes vaut i"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont confondues : leurs deux affixes ont le même module"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aff(EM⃗) = e^(iθ) et Aff(FN⃗) = i e^(iθ). Aff(FN⃗)/Aff(EM⃗) = i, imaginaire pur : les vecteurs sont orthogonaux, donc (EM) ⊥ (FN) ✓. Piège classique : des modules égaux donnent des longueurs égales, pas un parallélisme ; un parallélisme demande un quotient réel, et i ne l'est pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ ∈ [0, 2π[. On pose z_P = (1 − i) sin θ e^(iθ), et E et M ont pour affixes 1 et 1 + e^(iθ). Que vaut Aff(EP⃗)/Aff(EM⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin θ + cos θ"
+        },
+        {
+          "id": "b",
+          "text": "sin θ − cos θ"
+        },
+        {
+          "id": "c",
+          "text": "cos θ − sin θ"
+        },
+        {
+          "id": "d",
+          "text": "−sin θ − cos θ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(z_P − 1)/e^(iθ) = (1 − i) sin θ − e^(−iθ) = sin θ − i sin θ − cos θ + i sin θ = sin θ − cos θ ✓. Piège classique : mal distribuer le signe « − » devant e^(−iθ) (sin θ + cos θ), ou calculer Aff(PE⃗) au lieu de Aff(EP⃗) (cos θ − sin θ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ ∈ [0, 2π[. On pose z_P = (1 − i) sin θ e^(iθ), et F et N ont pour affixes i et i(1 + e^(iθ)). Que vaut Aff(FP⃗)/Aff(FN⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin θ − cos θ"
+        },
+        {
+          "id": "b",
+          "text": "sin θ + cos θ"
+        },
+        {
+          "id": "c",
+          "text": "−sin θ × cos θ"
+        },
+        {
+          "id": "d",
+          "text": "−sin θ − cos θ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(z_P − i)/(i e^(iθ)) = (1 − i) sin θ/i − e^(−iθ). Or (1 − i)/i = −1 − i, d'où −sin θ − i sin θ − cos θ + i sin θ = −sin θ − cos θ ✓. Piège classique : reprendre le quotient de E et M (sin θ − cos θ), ou se tromper sur le signe global (sin θ + cos θ).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe, (EM) et (FN) sont deux droites sécantes et P est un point. On pose X = Aff(EP⃗)/Aff(EM⃗) et Y = Aff(FP⃗)/Aff(FN⃗). Quelle condition équivaut à « P est le point d'intersection de (EM) et (FN) » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X et Y sont réels"
+        },
+        {
+          "id": "b",
+          "text": "X et Y sont égaux"
+        },
+        {
+          "id": "c",
+          "text": "X et Y sont imaginaires purs"
+        },
+        {
+          "id": "d",
+          "text": "X et Y sont de module 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X est réel si et seulement si EP⃗ est colinéaire à EM⃗, c'est-à-dire P ∈ (EM) ; de même, Y est réel si et seulement si P ∈ (FN). Les droites étant sécantes, elles n'ont qu'un point commun : c'est P ✓. Dans le sujet, les deux quotients sont réels pour tout θ. Piège classique : un quotient imaginaire pur traduit une orthogonalité, un quotient de module 1 une égalité de longueurs (EP = EM), et l'égalité des deux quotients ne place P sur aucune des deux droites.",
+      "difficulty": 3
+    }
+  ]
+}

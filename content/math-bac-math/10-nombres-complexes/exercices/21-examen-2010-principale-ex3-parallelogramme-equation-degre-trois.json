@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 3 ⭐⭐⭐ : alignement, parallélogramme, écriture exponentielle et équation de degré 3",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe −2 et, pour α ∈ ℂ*, M, N et P sont les points d'affixes α, (3/2)α² et 8/α. On suppose α réel non nul. Pourquoi les points M, N et P sont-ils alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leurs trois affixes ont le même module : ils sont alignés"
+        },
+        {
+          "id": "b",
+          "text": "Leurs trois affixes sont réelles : ils sont sur l'axe (O, u⃗)"
+        },
+        {
+          "id": "c",
+          "text": "Leurs trois affixes sont imaginaires pures : ils sont sur (O, v⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Leurs trois affixes sont positives : ils sont sur une demi-droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si α ∈ ℝ*, alors (3/2)α² et 8/α sont aussi réels. Les trois points d'affixes réelles appartiennent à l'axe (O, u⃗), donc ils sont alignés ✓. Piège classique : des modules égaux placent les points sur un cercle, pas sur une droite. Et 8/α est négatif quand α l'est : les affixes ne sont pas toutes positives.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe −2 et, pour α ∈ ℂ*, M, N et P sont les points d'affixes α, (3/2)α² et 8/α. Pour α non réel, quelle égalité d'affixes traduit que MNAP est un parallélogramme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3/2)α² − α = −2 − 8/α"
+        },
+        {
+          "id": "b",
+          "text": "(3/2)α² − α = 8/α + 2"
+        },
+        {
+          "id": "c",
+          "text": "(3/2)α² − α = −2 + 8/α"
+        },
+        {
+          "id": "d",
+          "text": "−2 − α = 8/α − (3/2)α²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "MNAP est un parallélogramme (sommets dans cet ordre) si et seulement si MN⃗ = PA⃗, soit z_N − z_M = z_A − z_P, c'est-à-dire (3/2)α² − α = −2 − 8/α ✓. En multipliant par 2α, on retrouve 3α³ − 2α² + 4α + 16 = 0 : α est solution de l'équation (E) : 3z³ − 2z² + 4z + 16 = 0. Piège classique : écrire AP au lieu de PA (signe du second membre) ou mal placer le signe de l'affixe −2. La dernière égalité traduit MA⃗ = NP⃗, qui porte sur les diagonales et non sur deux côtés opposés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit α = 1 + i√3. Quelle est l'écriture exponentielle de (3/2)α² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9e^(iπ/3)"
+        },
+        {
+          "id": "b",
+          "text": "6e^(iπ/3)"
+        },
+        {
+          "id": "c",
+          "text": "6e^(i2π/3)"
+        },
+        {
+          "id": "d",
+          "text": "9e^(i2π/3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|α| = √(1 + 3) = 2 et cos θ = 1/2, sin θ = √3/2, donc α = 2e^(iπ/3). Alors α² = 4e^(i2π/3) et (3/2)α² = 6e^(i2π/3) ✓. Piège classique : ne pas doubler l'argument (on garde π/3), ou élever aussi le facteur 3/2 au carré (on trouve 9).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit α = 1 + i√3, et N et P les points d'affixes (3/2)α² et 8/α. Quelles sont les écritures algébriques de ces deux affixes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3 + 3i√3 pour N et 2 + 2i√3 pour P"
+        },
+        {
+          "id": "b",
+          "text": "3 + 3i√3 pour N et 2 − 2i√3 pour P"
+        },
+        {
+          "id": "c",
+          "text": "3 + 3i√3 pour N et 2 + 2i√3 pour P"
+        },
+        {
+          "id": "d",
+          "text": "−3 + 3i√3 pour N et 2 − 2i√3 pour P"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "α = 2e^(iπ/3), donc (3/2)α² = 6e^(i2π/3) = 6(−1/2 + i√3/2) = −3 + 3i√3, et 8/α = 4e^(−iπ/3) = 4(1/2 − i√3/2) = 2 − 2i√3 ✓. Piège classique : garder l'argument π/3 au dénominateur de 8/α (le quotient le change de signe), ou se tromper sur cos(2π/3), qui est négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe −2. On prend α = 1 + i√3 : M, N et P ont pour affixes α, (3/2)α² et 8/α. Quel calcul prouve que MNAP est un parallélogramme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MN⃗ et PA⃗ ont la même affixe −4 + 2i√3"
+        },
+        {
+          "id": "b",
+          "text": "MN⃗ et AP⃗ ont la même affixe −4 + 2i√3"
+        },
+        {
+          "id": "c",
+          "text": "MN⃗ et PA⃗ ont la même affixe −2 + 4i√3"
+        },
+        {
+          "id": "d",
+          "text": "MN⃗ et AP⃗ ont la même affixe −2 + 4i√3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(3/2)α² = −3 + 3i√3 et 8/α = 2 − 2i√3. z_N − z_M = (−3 + 3i√3) − (1 + i√3) = −4 + 2i√3 et z_A − z_P = −2 − (2 − 2i√3) = −4 + 2i√3. Les vecteurs MN⃗ et PA⃗ sont égaux : MNAP est un parallélogramme ✓. Piège classique : comparer MN⃗ au vecteur AP⃗, qui a l'affixe opposée, ou additionner les affixes au lieu de les soustraire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère l'équation (E) : 3z³ − 2z² + 4z + 16 = 0. Quelle justification montre que si α est solution de (E), alors ᾱ l'est aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toute équation de degré 3 admet des solutions deux à deux conjuguées"
+        },
+        {
+          "id": "b",
+          "text": "Coefficients réels : on conjugue les deux membres de l'égalité"
+        },
+        {
+          "id": "c",
+          "text": "Le module de ᾱ est égal à celui de α, donc ᾱ vérifie la même équation"
+        },
+        {
+          "id": "d",
+          "text": "Le produit α ᾱ est réel, donc ᾱ vérifie la même équation que α"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De 3α³ − 2α² + 4α + 16 = 0, on tire en conjuguant : le conjugué d'une somme est la somme des conjugués, celui d'un produit le produit des conjugués, et les coefficients réels sont égaux à leurs conjugués. Donc 3ᾱ³ − 2ᾱ² + 4ᾱ + 16 = 0 ✓. Piège classique : la propriété ne vaut pas pour des coefficients complexes, et ni l'égalité des modules ni la réalité de α ᾱ ne disent que ᾱ est solution.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe −2 et, pour α ∈ ℂ*, M, N et P sont les points d'affixes α, (3/2)α² et 8/α. MNAP est un parallélogramme, α n'étant pas réel, si et seulement si α vérifie 3α³ − 2α² + 4α + 16 = 0. Sachant que 1 + i√3 est une solution, quelles sont les affixes des points M qui conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + i√3, 1 − i√3 et −4/3"
+        },
+        {
+          "id": "b",
+          "text": "1 + i√3 et −1 − i√3"
+        },
+        {
+          "id": "c",
+          "text": "1 + i√3, 1 − i√3 et 4/3"
+        },
+        {
+          "id": "d",
+          "text": "1 + i√3 et 1 − i√3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les coefficients sont réels, donc 1 − i√3 est aussi solution. La troisième racine r vérifie somme des racines = 2/3 (les deux complexes ont pour somme 2), d'où r = 2/3 − 2 = −4/3. Elle est réelle : on l'écarte, car α n'appartient pas à ℝ. Les points M cherchés ont pour affixes 1 + i√3 et 1 − i√3 ✓. Piège classique : garder la racine réelle, pour laquelle les quatre points sont sur l'axe, ou prendre l'opposé de 1 + i√3 à la place de son conjugué.",
+      "difficulty": 3
+    }
+  ]
+}

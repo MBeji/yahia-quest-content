@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 1 ⭐⭐ : conjugué et module, quotient réel, suite exponentielle et limite en +∞",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Soit z un nombre complexe de module 2. Que vaut le produit z z̄ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "√2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour tout nombre complexe z, z z̄ = |z|². Ici |z| = 2, donc z z̄ = 2² = 4 ✓. Piège classique : écrire z z̄ = |z| (on trouve 2) ou z z̄ = √|z| (on trouve √2). La valeur 0 voudrait dire z = 0, impossible puisque |z| = 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit z un nombre complexe de module 2. À quoi est égal son conjugué z̄ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/z"
+        },
+        {
+          "id": "b",
+          "text": "√2/z"
+        },
+        {
+          "id": "c",
+          "text": "4/z"
+        },
+        {
+          "id": "d",
+          "text": "z/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme |z| = 2, on a z ≠ 0 et z z̄ = |z|² = 4. En divisant par z : z̄ = 4/z ✓. Contrôle avec z = 2i : 4/(2i) = −2i, qui est bien le conjugué de 2i. Piège classique : diviser |z| au lieu de |z|² (on trouve 2/z), ou inverser le quotient (z/4 est l'inverse de 4/z).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan muni d'un repère orthonormé direct (O, u⃗, v⃗), A et B sont les points d'affixes 1 et i, et M est un point d'affixe z ≠ 1. Que traduit la condition « (z − i)/(z − 1) est réel » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les vecteurs BM⃗ et AM⃗ sont orthogonaux"
+        },
+        {
+          "id": "b",
+          "text": "Les longueurs BM et AM sont égales"
+        },
+        {
+          "id": "c",
+          "text": "Les vecteurs OM⃗ et AB⃗ sont colinéaires"
+        },
+        {
+          "id": "d",
+          "text": "Les vecteurs BM⃗ et AM⃗ sont colinéaires"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "z − i est l'affixe du vecteur BM⃗ et z − 1 celle du vecteur AM⃗. Le quotient des affixes de deux vecteurs (le second non nul) est réel si et seulement si ces vecteurs sont colinéaires ✓. Piège classique : confondre avec un quotient imaginaire pur (orthogonalité) ou avec un quotient de module 1 (égalité des longueurs). Le quotient ne fait pas intervenir le vecteur OM⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). A et B sont les points d'affixes respectives 1 et i. Quel est l'ensemble des points M d'affixe z tels que (z − i)/(z − 1) est réel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite (AB) privée du point A"
+        },
+        {
+          "id": "b",
+          "text": "La droite (AB) privée du point B"
+        },
+        {
+          "id": "c",
+          "text": "Le segment [AB] privé du point A"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de diamètre [AB] privé de A"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour z ≠ 1, le quotient est réel si et seulement si les vecteurs BM⃗ et AM⃗ sont colinéaires, c'est-à-dire si M, A et B sont alignés. L'affixe 1 est interdite (dénominateur nul) : A est exclu. En B, le quotient vaut 0, qui est réel : B convient. L'ensemble est la droite (AB) privée de A ✓. Piège classique : exclure B au lieu de A, se limiter au segment (un quotient réel positif est aussi un réel, comme un quotient négatif), ou prendre le cercle, qui correspond à un quotient imaginaire pur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) une suite arithmétique de raison −ln 2 et, pour tout entier naturel n, vₙ = e^(uₙ). Quelle est la nature de la suite (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Géométrique de raison −2"
+        },
+        {
+          "id": "b",
+          "text": "Géométrique de raison 1/2"
+        },
+        {
+          "id": "c",
+          "text": "Arithmétique de raison −2"
+        },
+        {
+          "id": "d",
+          "text": "Géométrique de raison −ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "vₙ₊₁ = e^(uₙ − ln 2) = e^(uₙ) × e^(−ln 2) = vₙ × 1/2. La suite (vₙ) est donc géométrique de raison 1/2 ✓. Piège classique : lire e^(−ln 2) comme −2 (c'est l'inverse de e^(ln 2) = 2), ou garder la raison de (uₙ) alors que l'exponentielle transforme une somme en produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche la limite de x ln(1 + 2/x) quand x tend vers +∞. Quelle écriture, avec t = 2/x, permet d'utiliser une limite connue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(1 + t)/(2t), avec t qui tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "2 × ln(1 + t)/t, avec t qui tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "2 × ln(1 + t)/t, avec t qui tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "t × ln(1 + t)/2, avec t qui tend vers 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si t = 2/x, alors x = 2/t et x ln(1 + 2/x) = (2/t) ln(1 + t) = 2 × ln(1 + t)/t. Quand x tend vers +∞, t tend vers 0 ✓. On reconnaît alors la limite usuelle de ln(1 + t)/t en 0. Piège classique : écrire x = t/2 au lieu de 2/t, ou garder t tendant vers +∞ alors que 2/x devient très petit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut la limite de x ln(1 + 2/x) quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On écrit x ln(1 + 2/x) = 2 × ln(1 + t)/t avec t = 2/x, qui tend vers 0. Comme ln(1 + t)/t tend vers 1, la limite vaut 2 ✓. Piège classique : conclure 0 parce que ln(1 + 2/x) tend vers 0, ou +∞ parce que x tend vers +∞ : c'est une forme indéterminée 0 × ∞. La valeur 1 oublie le facteur 2.",
+      "difficulty": 2
+    }
+  ]
+}

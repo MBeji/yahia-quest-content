@@ -1,0 +1,125 @@
+{
+  "title": "🏛️ Bac 2012 principale · Suiveur solaire ⭐⭐⭐ : exploiter la tension des cellules",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Suiveur de panneau solaire (bac 2012, principale). Un premier montage, A.L.I.1, alimenté en ±15 V, donne Vs = [R4·(R1+R2)/(R1·(R3+R4))]·V1 − (R2/R1)·V2, avec R1 = R3 = 10 kΩ et R2 = R4 = 200 kΩ. Cette expression se met sous la forme Vs = A·(V1 − V2). Calculer A.",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "R4·(R1+R2)/(R1·(R3+R4)) = 200 × 210/(10 × 210) = 20, et R2/R1 = 20 : Vs = 20 × (V1 − V2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Suiveur de panneau solaire (bac 2012, principale). Un premier montage, A.L.I.1, alimenté en ±15 V, donne Vs = [R4·(R1+R2)/(R1·(R3+R4))]·V1 − (R2/R1)·V2, avec R1 = R3 = 10 kΩ et R2 = R4 = 200 kΩ. Les valeurs choisies donnent Vs = A × (V1 − V2), avec A constant et positif. Quelle fonction l'A.L.I.1 assure-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sommateur inverseur des tensions V1 et V2"
+        },
+        {
+          "id": "b",
+          "text": "Comparateur à hystérésis des tensions V1 et V2"
+        },
+        {
+          "id": "c",
+          "text": "Différence amplifiée des tensions V1 et V2"
+        },
+        {
+          "id": "d",
+          "text": "Convertisseur du courant des cellules en tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La sortie est proportionnelle à V1 − V2 : c'est un amplificateur différentiel, qui soustrait puis amplifie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Suiveur de panneau solaire (bac 2012, principale). La tension Vs attaque deux A.L.I. alimentés entre 0 et 5 V : A.L.I.2 reçoit Vs sur e+ et 0,5 V sur e− (sortie Vs1) ; A.L.I.3 reçoit Vs sur e− et −0,5 V sur e+ (sortie Vs2). En quel régime fonctionnent A.L.I.2 et A.L.I.3 ?\n<svg viewBox=\"0 0 330 140\"><title>Étage à A.L.I.2</title><polygon points=\"150 38 150 102 210 70\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"57\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"160\" y=\"93\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"60 52 150 52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60 88 150 88\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"210 70 270 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"55\" y=\"56\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Vs</text><text x=\"55\" y=\"92\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">0,5 V</text><text x=\"275\" y=\"74\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs1</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saturé, car leur boucle est restée ouverte"
+        },
+        {
+          "id": "b",
+          "text": "Linéaire, car leur référence est continue"
+        },
+        {
+          "id": "c",
+          "text": "Saturé, car ils sont alimentés sous 5 V"
+        },
+        {
+          "id": "d",
+          "text": "Linéaire, car Vs vient d'un montage linéaire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Aucune liaison ne ramène leur sortie sur une entrée : ils comparent, et leur sortie vaut 0 V ou 5 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Suiveur de panneau solaire (bac 2012, principale). La tension Vs attaque deux A.L.I. alimentés entre 0 et 5 V : A.L.I.2 reçoit Vs sur e+ et 0,5 V sur e− (sortie Vs1) ; A.L.I.3 reçoit Vs sur e− et −0,5 V sur e+ (sortie Vs2). Associe chaque intervalle de Vs, en volts, au couple de sorties obtenu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vs inférieure à −0,5"
+        },
+        {
+          "id": "l2",
+          "text": "Vs comprise entre −0,5 et 0,5"
+        },
+        {
+          "id": "l3",
+          "text": "Vs supérieure à 0,5"
+        },
+        {
+          "id": "r1",
+          "text": "Vs1 = 5 V et Vs2 = 0 V"
+        },
+        {
+          "id": "r2",
+          "text": "Vs1 = 0 V et Vs2 = 5 V"
+        },
+        {
+          "id": "r3",
+          "text": "Vs1 = 0 V et Vs2 = 0 V"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Vs1 vaut 5 V seulement si Vs dépasse 0,5 V ; Vs2 vaut 5 V seulement si Vs est sous −0,5 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Suiveur de panneau solaire (bac 2012, principale). Un premier montage, A.L.I.1, alimenté en ±15 V, donne Vs = [R4·(R1+R2)/(R1·(R3+R4))]·V1 − (R2/R1)·V2, avec R1 = R3 = 10 kΩ et R2 = R4 = 200 kΩ. La tension Vs attaque deux A.L.I. alimentés entre 0 et 5 V : A.L.I.2 reçoit Vs sur e+ et 0,5 V sur e− (sortie Vs1) ; A.L.I.3 reçoit Vs sur e− et −0,5 V sur e+ (sortie Vs2). Quel écart V1 − V2, en millivolts, faut-il dépasser pour que Vs1 passe à 5 V ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "mV"
+      },
+      "explanation": "Vs1 bascule pour Vs = 0,5 V, soit 20 × (V1 − V2) = 0,5 et V1 − V2 = 0,025 V = 25 mV.",
+      "difficulty": 3
+    }
+  ]
+}

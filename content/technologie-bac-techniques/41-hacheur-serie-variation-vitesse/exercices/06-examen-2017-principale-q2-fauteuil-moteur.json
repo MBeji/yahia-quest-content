@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2017 principale · fauteuil roulant ⭐⭐⭐ : vitesse des moteurs et rapport cyclique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "manuel": {
+    "pages": "228-229, 235",
+    "items": [
+      "Tension moyenne",
+      "Variation de vitesse"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Fauteuil roulant électrique : le moteur MG, à aimant permanent, a des pertes Joule d'induit supposées nulles (Ra = 0). Il reçoit la tension moyenne UM et tourne à la vitesse n. Quel raisonnement établit que n = K × UM, K étant constante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E' = UM car Ra = 0, et E' est proportionnelle à n"
+        },
+        {
+          "id": "b",
+          "text": "E' = 0 car Ra = 0, donc n est proportionnelle à UM"
+        },
+        {
+          "id": "c",
+          "text": "UM = Ra × I, donc n est proportionnelle au courant"
+        },
+        {
+          "id": "d",
+          "text": "E' = UM car Ra = 0, et n est indépendante de E'"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec Ra = 0, la loi UM = E' + Ra × I donne E' = UM. Avec un aimant permanent, E' est proportionnelle à n : la vitesse est donc proportionnelle à UM.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : le moteur MG, à aimant permanent, a des pertes Joule d'induit supposées nulles (Ra = 0). Sa vitesse vérifie n = K × UM. Il tourne à 2460 tr/min sous UM = 24 V. Calcule K en tr·s⁻¹·V⁻¹, arrondi au millième.",
+      "answerKey": {
+        "value": 1.708,
+        "tolerance": 0.005,
+        "unit": "tr/(s·V)"
+      },
+      "explanation": "n = 2460 / 60 = 41 tr/s, donc K = 41 / 24 ≈ 1,708 tr·s⁻¹·V⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique : le moteur MG, à aimant permanent, a des pertes Joule d'induit supposées nulles (Ra = 0). Sa carte hache la tension de batterie Vbat avec un rapport cyclique α (état haut de durée αT sur la période T), et n = K × UM. Quelle expression donne n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = K × Vbat / α"
+        },
+        {
+          "id": "b",
+          "text": "n = K × (1 − α) × Vbat"
+        },
+        {
+          "id": "c",
+          "text": "n = α × Vbat / K"
+        },
+        {
+          "id": "d",
+          "text": "n = K × α × Vbat"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La tension moyenne est UM = α × Vbat, donc n = K × UM = K × α × Vbat.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Fauteuil roulant électrique : le rapport cyclique vaut α = |Vx / 2,5 − 1| × N / 8, où Vx est la tension du joystick et N le nombre, de 1 à 8, donné par le compteur de vitesse limite. Les trois premiers réglages sont ceux du sujet. Associe chaque réglage au rapport cyclique obtenu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vx = 1,5 V et N = 2"
+        },
+        {
+          "id": "l2",
+          "text": "Vx = 2,5 V et N = 6"
+        },
+        {
+          "id": "l3",
+          "text": "Vx = 5 V et N = 8"
+        },
+        {
+          "id": "l4",
+          "text": "Vx = 1,5 V et N = 8"
+        },
+        {
+          "id": "r1",
+          "text": "0,1"
+        },
+        {
+          "id": "r2",
+          "text": "0"
+        },
+        {
+          "id": "r3",
+          "text": "1"
+        },
+        {
+          "id": "r4",
+          "text": "0,4"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "|1,5 / 2,5 − 1| = 0,4 ; 0,4 × 2 / 8 = 0,1 et 0,4 × 8 / 8 = 0,4. Pour 2,5 V le terme est nul, pour 5 V et N = 8 le produit vaut 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : sous Vbat = 24 V, le moteur (Ra = 0) tourne à 2460 tr/min quand α = 1, et sa vitesse est proportionnelle à α. Avec α = |Vx / 2,5 − 1| × N / 8, Vx = 1,5 V et N = 6, quelle est sa vitesse, en tr/min ?",
+      "answerKey": {
+        "value": 738,
+        "tolerance": 2,
+        "unit": "tr/min"
+      },
+      "explanation": "α = 0,4 × 6 / 8 = 0,3, donc n = 0,3 × 2460 = 738 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique : le moteur MBT 82 M, à aimant permanent, a pour puissance utile nominale 0,2 kW, un rendement de 81 % et une tension nominale de 24 V. Quel est son courant nominal In, en ampères, arrondi au dixième ?",
+      "answerKey": {
+        "value": 10.3,
+        "tolerance": 0.1,
+        "unit": "A"
+      },
+      "explanation": "Avec un aimant permanent, Pa = U × In = Pu / η. Donc In = 200 / (0,81 × 24) ≈ 10,3 A.",
+      "difficulty": 3
+    }
+  ]
+}

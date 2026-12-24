@@ -1,0 +1,166 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · plateau oscillant ⭐⭐⭐ : hacheur série et programme de vitesse",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "manuel": {
+    "pages": "226-233, 235",
+    "items": [
+      "Hacheur série",
+      "Variation de vitesse programmée"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Machine d'activités sportives : l'induit du moteur MT2 du plateau oscillant est alimenté par un hacheur série sous 110 V. Comment la diode de roue libre DRL est-elle placée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En série avec les bornes de l'induit, cathode côté + de l'alimentation"
+        },
+        {
+          "id": "b",
+          "text": "En parallèle sur l'induit, anode côté + de l'alimentation"
+        },
+        {
+          "id": "c",
+          "text": "En série avec les bornes de l'induit, anode côté + de l'alimentation"
+        },
+        {
+          "id": "d",
+          "text": "En parallèle sur l'induit, cathode côté + de l'alimentation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Elle est en parallèle sur l'induit et bloquée quand le transistor conduit : sa cathode est donc du côté +. Elle reprend le courant quand le transistor s'ouvre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine d'activités sportives : l'induit du moteur MT2 du plateau oscillant est alimenté par un hacheur série sous 110 V. La résistance d'induit est supposée nulle, et le moteur tourne à nN = 928 tr/min sous 110 V. Le rapport cyclique vaut α. Quelle expression donne sa vitesse n, en tr/min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 928 / α"
+        },
+        {
+          "id": "b",
+          "text": "n = 928 × α"
+        },
+        {
+          "id": "c",
+          "text": "n = 928 × (1 − α)"
+        },
+        {
+          "id": "d",
+          "text": "n = 110 × α"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tension moyenne vaut α × 110 et, avec R nulle, E' égale cette tension. La vitesse est proportionnelle à E' : n = 928 × α.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine d'activités sportives : l'induit du moteur MT2 du plateau oscillant est alimenté par un hacheur série sous 110 V. On prend α = 0,6 (valeur d'illustration, l'oscillogramme du sujet n'est pas repris). Quelle est la tension moyenne aux bornes de l'induit, en volts ?",
+      "answerKey": {
+        "value": 66,
+        "tolerance": 0.5,
+        "unit": "V"
+      },
+      "explanation": "La tension moyenne est α × 110 = 0,6 × 110 = 66 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine d'activités sportives : l'induit du moteur MT2 du plateau oscillant est alimenté par un hacheur série sous 110 V. La résistance d'induit est supposée nulle et le moteur tourne à 928 tr/min sous 110 V. À quelle tension moyenne tourne-t-il à 696 tr/min, vitesse de consigne du sujet, en volts ?",
+      "answerKey": {
+        "value": 82.5,
+        "tolerance": 0.2,
+        "unit": "V"
+      },
+      "explanation": "Avec R nulle, la vitesse est proportionnelle à la tension moyenne : 110 × 696 / 928 = 82,5 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Machine d'activités sportives : un PIC 16F877A commande en MikroPascal le hacheur du moteur MT2. Les ports A, B et D doivent être en entrées et le port C en sortie. Coche les instructions exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "TRISA := $FF;"
+        },
+        {
+          "id": "b",
+          "text": "TRISB := $00;"
+        },
+        {
+          "id": "c",
+          "text": "TRISC := $00;"
+        },
+        {
+          "id": "d",
+          "text": "TRISD := $FF;"
+        },
+        {
+          "id": "e",
+          "text": "TRISC := $FF;"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Un bit de TRIS à 1 met la broche en entrée, à 0 en sortie : les ports en entrée reçoivent $FF et le port C reçoit $00.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Machine d'activités sportives : un PIC 16F877A commande en MikroPascal le hacheur du moteur MT2. Le signal M.L.I. sur RC2/CCP1 doit avoir une fréquence de 5 kHz. Quelle instruction initialise le module PWM1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PWM1_Init(5000);"
+        },
+        {
+          "id": "b",
+          "text": "PWM1_Init(5);"
+        },
+        {
+          "id": "c",
+          "text": "PWM1_Set_Duty(5000);"
+        },
+        {
+          "id": "d",
+          "text": "PWM1_Start(5000);"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "PWM1_Init reçoit la fréquence en hertz, soit 5000. PWM1_Start démarre le module sans paramètre et PWM1_Set_Duty règle le rapport cyclique.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine d'activités sportives : un PIC 16F877A commande en MikroPascal le hacheur du moteur MT2. Le programme calcule alpha := (N / 1023) + K1; avec N = 511 lu par le CAN et K1 = 0,1 après une action sur le bouton (+). Quelle valeur prend alpha, arrondie au centième ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.005
+      },
+      "explanation": "511 / 1023 ≈ 0,50, puis alpha ≈ 0,50 + 0,1, soit environ 0,6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine d'activités sportives : un PIC 16F877A commande en MikroPascal le hacheur du moteur MT2. Il exécute alpha := (N / 1023) + K1; puis : si alpha >= 1 alors alpha := 0.9 ; si alpha <= 0 alors alpha := 0.1. Avec N = 1023 et K1 = 0,1, quelle valeur de alpha arrive à PWM1_Set_Duty(255*alpha) ?",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.005
+      },
+      "explanation": "La somme vaut 1,1 : elle est au moins égale à 1, donc le programme la ramène à 0,9 ; la seconde condition reste fausse.",
+      "difficulty": 3
+    }
+  ]
+}
