@@ -181,7 +181,7 @@ Sur la figure, la sécante tend vers la tangente (T) à la courbe en M quand t�
 2. v(10) = (x_B − x_A)/(t_B − t_A) = (6,8 − 1,2)/(20 − 0) = 0,28 mmol·min⁻¹ = 2,8·10⁻⁴ mol·min⁻¹, car la vitesse est le coefficient directeur de la tangente.
 3. v_vol(10) = 2,8·10⁻⁴ / 0,100 = 2,8·10⁻³ mol·L⁻¹·min⁻¹, en divisant par V.
 4. En unité SI : 2,8·10⁻⁴ / 60 ≈ 4,7·10⁻⁶ mol·s⁻¹.
-5. Contrôle : 0,28 est compris entre v_moy(0 ; 10) = 0,40 et v_moy(10 ; 30) = 0,15, comme la courbe qui se redresse puis s'aplatit.
+5. Contrôle : 0,28 est compris entre v_moy(0 ; 10) = 0,40 et v_moy(10 ; 30) = 0,15 : la pente de la courbe ne cesse de diminuer.
 
 :::
 
@@ -212,7 +212,8 @@ Dans la réaction S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²⁻, menée dans V 
 Que valent les pentes des courbes des trois autres espèces, et la vitesse volumique ?
 
 ::: definition
-**Vitesse volumique et concentrations** — Pour a A + b B → c C + d D, en une seule phase de volume V constant : v_vol(t) = (1/V)·v(t) = −(1/a)·d[A]/dt = −(1/b)·d[B]/dt = (1/c)·d[C]/dt = (1/d)·d[D]/dt.
+**Vitesse volumique et concentrations** — Pour a A + b B → c C + d D, x = (nᵢ(A) − n(A))/a = n(C)/c, donc v(t) = dx/dt = −(1/a)·dn(A)/dt = −(1/b)·dn(B)/dt = (1/c)·dn(C)/dt = (1/d)·dn(D)/dt. Si l'on suit n(A) et non [A], la pente donne v ; on divise ensuite par V pour obtenir v_vol.
+En une seule phase de volume V constant : v_vol(t) = (1/V)·v(t) = −(1/a)·d[A]/dt = −(1/b)·d[B]/dt = (1/c)·d[C]/dt = (1/d)·d[D]/dt.
 :::
 
 | espèce                       | S₂O₈²⁻  | I⁻        | I₂       | SO₄²⁻     |
@@ -307,7 +308,7 @@ Pour un gaz de coefficient 1 : x = V(G)/V_m et v_vol = (1/(V·V_m))·dV(G)/dt, e
 
 ## 📉 Comment la vitesse évolue au cours du temps
 
-Reprenons le suivi du début (x_max = 8,0 mmol) et calculons la vitesse moyenne sur des intervalles consécutifs de 10 min :
+Reprenons le suivi de la notion 3 (x_max = 8,0 mmol) et calculons la vitesse moyenne sur des intervalles consécutifs de 10 min :
 
 | intervalle (min)   | [0 ; 10] | [10 ; 20] | [20 ; 30] | [30 ; 40] |
 | ------------------ | -------- | --------- | --------- | --------- |
