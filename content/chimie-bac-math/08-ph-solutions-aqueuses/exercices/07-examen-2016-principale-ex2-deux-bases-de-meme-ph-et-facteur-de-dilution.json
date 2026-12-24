@@ -1,0 +1,103 @@
+{
+  "title": "🏛️ Bac 2016 principale · Exercice 2 ⭐⭐⭐ : deux bases au même pH, puis une dilution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), la solution S₁ d'une monobase forte B₁ a pour pH 11 (ions de l'eau négligés). Calculer sa concentration C₁, en 10⁻³ mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.05,
+        "unit": "10⁻³ mol·L⁻¹"
+      },
+      "explanation": "Pour une base forte, pH = pKₑ + log C₁, donc C₁ = 10^(pH − pKₑ) = 10^(11 − 14) = 1,0·10⁻³ mol·L⁻¹, soit 1 en 10⁻³ mol·L⁻¹ ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), les solutions S₁ (monobase forte B₁, concentration C₁) et S₂ (monobase faible B₂, concentration C₂) ont toutes deux un pH de 11. Pourquoi C₂ > C₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₂ réagit en partie : il en faut moins pour le même [OH⁻]"
+        },
+        {
+          "id": "b",
+          "text": "B₂ réagit en partie : il en faut plus pour le même [OH⁻]"
+        },
+        {
+          "id": "c",
+          "text": "B₂ réagit totalement : elle libère plus d'ions OH⁻ que B₁"
+        },
+        {
+          "id": "d",
+          "text": "B₂ a le même pH que B₁ : leurs concentrations sont égales"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au même pH, [OH⁻] est le même. Pour B₁, [OH⁻] = C₁ ; pour B₂, [OH⁻] = τ_f C₂ avec τ_f < 1. Donc C₂ = C₁/τ_f > C₁ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), on étudie la réaction d'une monobase faible B₂, de concentration C₂, avec l'eau : B₂ + H₂O ⇄ B₂H⁺ + OH⁻. Quelle expression donne son taux d'avancement final à partir du pH (ions de l'eau négligés) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = 10^(pH − pKₑ) / C₂"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = 10^(−pH) / C₂",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = 10^(pKₑ − pH) / C₂",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = C₂ / 10^(pH − pKₑ)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le tableau d'avancement volumique donne [OH⁻] = y_f ; l'avancement maximal est C₂. Or [OH⁻] = 10^(pH − pKₑ), donc τ_f = 10^(pH − pKₑ)/C₂ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), on prélève V₀ = 10 mL d'une solution S₂ d'une monobase faible B₂, de pH 11,00, et l'on ajoute un volume V_e d'eau pour obtenir pH 10,65, la base restant faiblement ionisée : pH = ½ (pKₐ + pKₑ + log C). Calculer V_e, en mL, arrondi à l'unité.",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "La différence des pH vaut ½ log n : ½ log n = 11,00 − 10,65 = 0,35, donc log n = 0,70 et n = 10^(0,70) ≈ 5. Le volume final est 5 × 10 = 50 mL, donc V_e = 50 − 10 = 40 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), après dilution, la solution S′₂ d'une monobase faible B₂ a pour pH 10,65 et pour taux d'avancement final 3,5·10⁻² (ions de l'eau négligés). S′₂ a été obtenue en diluant à l'eau une solution S₂ de la même base, de pH 11,00, faiblement ionisée (pH = ½ (pKₐ + pKₑ + log C)). Calculer la concentration C₂ de S₂, en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 6.4,
+        "tolerance": 0.15,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "[OH⁻] = 10^(10,65 − 14) = 4,47·10⁻⁴ mol·L⁻¹ = τ′_f C′₂, donc C′₂ = 4,47·10⁻⁴/3,5·10⁻² = 1,28·10⁻² mol·L⁻¹. Le facteur de dilution n vérifie ½ log n = 11,00 − 10,65, soit n ≈ 5 : C₂ = 5 × C′₂ = 6,4·10⁻² mol·L⁻¹ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), la solution S′₂ d'une monobase faible B₂, de concentration C′₂ = 1,28·10⁻² mol·L⁻¹, a pour pH 10,65. La base est faiblement ionisée. Calculer le pKₐ du couple B₂H⁺/B₂, arrondi au dixième.",
+      "answerKey": {
+        "value": 9.2,
+        "tolerance": 0.05
+      },
+      "explanation": "pH = ½ (pKₐ + pKₑ + log C′₂), donc pKₐ = 2 pH − pKₑ − log C′₂ = 21,30 − 14 + 1,89 = 9,2 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

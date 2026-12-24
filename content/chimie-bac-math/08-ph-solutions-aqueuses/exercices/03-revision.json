@@ -1,0 +1,170 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mélanges, sels et dilutions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "On dilue 100 fois quatre solutions à 25 °C, les relations du cours restant valables. Associer chaque solution à la variation de son pH.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Acide fort"
+        },
+        {
+          "id": "l2",
+          "text": "Acide faible faiblement ionisé"
+        },
+        {
+          "id": "l3",
+          "text": "Base forte"
+        },
+        {
+          "id": "l4",
+          "text": "Base faible faiblement ionisée"
+        },
+        {
+          "id": "r1",
+          "text": "Le pH augmente de 2"
+        },
+        {
+          "id": "r2",
+          "text": "Le pH augmente de 1"
+        },
+        {
+          "id": "r3",
+          "text": "Le pH diminue de 2"
+        },
+        {
+          "id": "r4",
+          "text": "Le pH diminue de 1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Acide fort : pH = −log C, variation log 100 = 2. Acide faible : ½ log C, variation 1. Bases : pH = pKₑ + log C (forte) diminue de 2, ½ (pKₑ + pKₐ + log C) (faible) diminue de 1.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de benzoate de sodium, C₆H₅CO₂⁻/C₆H₅CO₂H de pKₐ = 4,2, a pour pH 8,40 à 25 °C. La base est faiblement ionisée. Calculer sa concentration C, en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "Pour une base faible, C = 10^(2pH − pKₑ − pKₐ) = 10^(16,8 − 14 − 4,2) = 10^(−1,40) = 4,0·10⁻² mol·L⁻¹, soit 4 en 10⁻² mol·L⁻¹. Contrôle : τ_f = 10^(4,2 − 8,40) = 6,3·10⁻⁵, très petit devant 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 20 mL d'une solution d'acide éthanoïque à 0,40 mol·L⁻¹ et 10 mL d'une solution d'éthanoate de sodium à 0,50 mol·L⁻¹. Le pH du mélange vaut 4,55. Quel est le pKₐ du couple CH₃CO₂H/CH₃CO₂⁻, en négligeant la réaction des deux espèces avec l'eau devant les quantités apportées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,35"
+        },
+        {
+          "id": "b",
+          "text": "4,55"
+        },
+        {
+          "id": "c",
+          "text": "4,85"
+        },
+        {
+          "id": "d",
+          "text": "4,75"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(CH₃CO₂H) = 8,0·10⁻³ mol et n(CH₃CO₂⁻) = 5,0·10⁻³ mol, dans le même volume. Kₐ = [H₃O⁺] × n(A⁻)/n(AH), donc pKₐ = pH − log (5/8) = 4,55 + 0,20 = 4,75 ✓. La valeur 4,35 inverse le signe du logarithme ; 4,85 compare les volumes sans les concentrations.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dilue une solution d'acide chlorhydrique jusqu'à C = 1,0·10⁻⁸ mol·L⁻¹ à 25 °C. Que peut-on dire de son pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il vaut 8, d'après la relation des acides forts, pH = −log C",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        },
+        {
+          "id": "b",
+          "text": "Il reste un peu inférieur à 7, car l'eau apporte aussi des ions"
+        },
+        {
+          "id": "c",
+          "text": "Il vaut 6, d'après la limite de validité de la relation pH = −log C"
+        },
+        {
+          "id": "d",
+          "text": "Il vaut exactement 7, car un acide si dilué cesse de réagir"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un acide, même très dilué, ne rend pas la solution basique. Ici les ions H₃O⁺ de l'ionisation propre de l'eau ne sont plus négligeables et la relation pH = −log C n'est plus valable : le pH reste un peu inférieur à 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "À 25 °C, les quatre solutions suivantes ont été préparées (concentration C et pH mesuré). Lesquels de ces acides sont forts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(S₁) : C = 5,0·10⁻² mol·L⁻¹ ; pH = 1,30"
+        },
+        {
+          "id": "b",
+          "text": "(S₂) : C = 5,0·10⁻² mol·L⁻¹ ; pH = 3,00"
+        },
+        {
+          "id": "c",
+          "text": "(S₃) : C = 1,0·10⁻² mol·L⁻¹ ; pH = 2,00"
+        },
+        {
+          "id": "d",
+          "text": "(S₄) : C = 1,0·10⁻² mol·L⁻¹ ; pH = 3,40"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Un acide est fort si [H₃O⁺] = C, soit pH = −log C : −log 5,0·10⁻² = 1,30 (S₁) et −log 1,0·10⁻² = 2,00 (S₃). Pour S₂ et S₄, [H₃O⁺] = 10⁻ᵖᴴ est inférieure à C : acides faibles.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prépare 500 mL d'une solution d'acide benzoïque C₆H₅CO₂H en y dissolvant 2,44 g d'acide (M = 122 g·mol⁻¹), pKₐ = 4,2. Calculer son pH à 25 °C, arrondi au centième.",
+      "answerKey": {
+        "value": 2.8,
+        "tolerance": 0.02
+      },
+      "explanation": "n = 2,44/122 = 2,0·10⁻² mol, donc C = 2,0·10⁻²/0,500 = 4,0·10⁻² mol·L⁻¹. pH = ½ (pKₐ − log C) = ½ (4,2 + 1,40) = 2,80, soit 2,8. Contrôle : τ_f = 10^(2,80 − 4,2) = 4,0·10⁻² < 0,05.",
+      "difficulty": 2
+    }
+  ]
+}

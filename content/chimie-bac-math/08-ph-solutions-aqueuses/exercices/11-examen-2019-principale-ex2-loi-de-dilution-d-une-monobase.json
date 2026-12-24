@@ -1,0 +1,153 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 2 ⭐⭐⭐ : loi de dilution d'une monobase",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution S₀ d'une monobase B de concentration C₀ = 1,0·10⁻¹ mol·L⁻¹ a pour pH 11,40 (ions de l'eau négligés). Calculer son taux d'avancement final τ_f0, en 10⁻³, arrondi à l'unité.",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 0.5,
+        "unit": "10⁻³"
+      },
+      "explanation": "τ_f0 = [OH⁻]/C₀ = 10^(pH₀ − pKₑ)/C₀ = 10^(−2,60)/0,10 = 25·10⁻³ ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (pKₑ = 14), la solution S₀ d'une monobase B de concentration C₀ a un pH₀ = ½ (2 pKₑ − pK_b + log C₀), K_b étant la constante de basicité du couple BH⁺/B. Quelle approximation permet d'obtenir cette expression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f0 ≈ 1, donc [B] ≈ 0"
+        },
+        {
+          "id": "b",
+          "text": "τ_f0 ≪ 1, donc [BH⁺] ≈ C₀"
+        },
+        {
+          "id": "c",
+          "text": "τ_f0 ≪ 1, donc [B] ≈ C₀"
+        },
+        {
+          "id": "d",
+          "text": "τ_f0 ≈ 1, donc [OH⁻] ≈ C₀",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K_b = [BH⁺][OH⁻]/[B] = [OH⁻]²/(C₀ − [OH⁻]). Comme τ_f0 ≪ 1, [B] ≈ C₀ et [OH⁻]² = K_b C₀, ce qui donne l'expression du pH₀ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution de monobase B de concentration 1,0·10⁻¹ mol·L⁻¹, faiblement ionisée, a pour pH 11,40. Sachant que pH = ½ (2 pKₑ − pK_b + log C), calculer le pK_b du couple BH⁺/B, arrondi au dixième.",
+      "answerKey": {
+        "value": 4.2,
+        "tolerance": 0.05
+      },
+      "explanation": "pK_b = 2 pKₑ + log C − 2 pH = 28 − 1 − 22,80 = 4,2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution S₀ de monobase faible a pour pH₀ = 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le pH de la solution obtenue, arrondi au centième.",
+      "answerKey": {
+        "value": 11.22,
+        "tolerance": 0.02
+      },
+      "explanation": "Le facteur de dilution vaut 1 + V_e/V₀ = 1 + 5/4 = 2,25. Comme pH = ½ (2 pKₑ − pK_b + log C), pH = pH₀ − ½ log 2,25 = 11,40 − 0,18 = 11,22 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (pKₑ = 14), une solution de monobase faible de concentration 1,0·10⁻¹ mol·L⁻¹ a pour pH 11,40. On ajoute à un volume V₀ de cette solution un volume V_e = (5/4) V₀ d'eau ; la base reste faiblement ionisée. Calculer le taux d'avancement final τ_f après dilution, en 10⁻², arrondi au dixième.",
+      "answerKey": {
+        "value": 3.8,
+        "tolerance": 0.1,
+        "unit": "10⁻²"
+      },
+      "explanation": "Avant dilution, τ_f0 = 10^(11,40 − 14)/0,10 = 2,5·10⁻². La concentration est divisée par 1 + V_e/V₀ = 2,25 et, comme K_b = τ_f² C, τ_f est multiplié par √2,25 = 1,5 : τ_f = 3,8·10⁻² ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après dilution d'une solution de monobase faible à 25 °C, le taux d'avancement final de sa réaction avec l'eau est multiplié par 1,5. Que peut-on en conclure sur l'effet de la dilution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle favorise l'ionisation de la base"
+        },
+        {
+          "id": "b",
+          "text": "Elle freine l'ionisation de la base"
+        },
+        {
+          "id": "c",
+          "text": "Elle rend la base forte dans la solution diluée"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente le pH de la solution diluée",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le taux d'avancement final augmente : la proportion de base transformée est plus grande, donc la dilution favorise l'ionisation. Pourtant [OH⁻] et le pH diminuent. La base reste faible (τ_f < 0,05) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dilue un volume V₀ d'une solution de monobase faible (pH₀) en ajoutant un volume V_e d'eau ; la base reste faiblement ionisée. Quelle expression donne le pH de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH = pH₀ + ½ log (1 + V_e/V₀)",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        },
+        {
+          "id": "b",
+          "text": "pH = pH₀ − ½ log (1 + V_e/V₀)"
+        },
+        {
+          "id": "c",
+          "text": "pH = pH₀ + ½ log (V_e/V₀)"
+        },
+        {
+          "id": "d",
+          "text": "pH = pH₀ − ½ log (V_e/V₀)",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La concentration est divisée par n = (V₀ + V_e)/V₀ = 1 + V_e/V₀, et pH = ½ (2 pKₑ − pK_b + log C) : il baisse de ½ log n ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dilue un volume V₀ d'une solution de monobase faible, de taux d'avancement final τ_f0, avec un volume V_e d'eau ; la base reste faiblement ionisée. Quelle expression donne le nouveau τ_f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = τ_f0 / √(1 + V_e/V₀)"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = τ_f0 / √(V_e/V₀)"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = τ_f0 √(V_e/V₀)",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = τ_f0 √(1 + V_e/V₀)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "K_b = τ_f² C = τ_f0² C₀ et C = C₀/(1 + V_e/V₀) : τ_f² = τ_f0² (1 + V_e/V₀), donc τ_f = τ_f0 √(1 + V_e/V₀) ✓.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 > 💡 «Un pH-mètre ne donne qu'un nombre : l'art du chimiste est d'en tirer la concentration, et de savoir si l'acide ou la base est forte ou faible.»
 
-L'eau d'une piscine doit rester entre pH 7,0 et 7,4 pour être douce et bien désinfectée : comment vérifier ce nombre, et comment l'ajuster, si l'on ne sait pas le relier à ce que contient l'eau ? Huit notions donnent la réponse : la définition du pH, la nature acide, neutre ou basique et la température, le pH d'un acide fort, celui d'une base forte, d'un acide faible, d'une base faible, le pH d'un sel dissous, et l'effet d'une dilution. On suppose acquis l'ionisation propre de l'eau (chapitre 5), le taux d'avancement final τ_f (chapitre 4), les couples acide/base, Kₐ et pKₐ (chapitre 7) et le logarithme décimal.
+L'eau d'une piscine doit rester entre pH 7,0 et 7,4 pour être douce et bien désinfectée : comment vérifier ce nombre, et comment l'ajuster, si l'on ne sait pas le relier à ce que contient l'eau ? Huit notions donnent la réponse : la définition du pH, la nature acide, neutre ou basique et la température, le pH d'un acide fort, celui d'une base forte, d'un acide faible, d'une base faible, le pH d'un sel dissous, et l'effet d'une dilution. On suppose acquis l'ionisation propre de l'eau et son produit ionique Kₑ (chapitre 7), le taux d'avancement final τ_f (chapitre 4), les couples acide/base, Kₐ et pKₐ (chapitre 7) et le logarithme décimal.
 
 ## 🔢 Le pH : un nombre pour une concentration
 
@@ -48,11 +48,11 @@ Cas limite : pour une solution plus concentrée que 10⁻¹ mol·L⁻¹, la déf
 :::
 
 ::: verifie À toi : de la concentration au pH
-Une solution a pour concentration [H₃O⁺] = 2,5·10⁻⁴ mol·L⁻¹. Quel est son pH ?
+Une solution a pour concentration [H₃O⁺] = 5,0·10⁻⁵ mol·L⁻¹. Quel est son pH ?
 
 ---
 
-pH = −log (2,5·10⁻⁴) = −(log 2,5 − 4), car log (a·10ᵇ) = log a + b. Avec log 2,5 = 0,40, on obtient pH = 4 − 0,40 = 3,60.
+pH = −log (5,0·10⁻⁵) = −(log 5,0 − 5), car log (a·10ᵇ) = log a + b. Avec log 5,0 = 0,70, on obtient pH = 5 − 0,70 = 4,30.
 :::
 
 ::: retenir
@@ -102,12 +102,12 @@ Cas : à 8 °C, pKₑ = 14,6 : une solution de pH 7,1 est acide, car 7,1 < 7,3.
 Cas limite : l'eau pure est neutre à toute température ; seul son pH change (7,3 à 8 °C, 6,5 à 60 °C).
 :::
 
-::: verifie À toi : l'eau froide
-À 8 °C, pKₑ = 14,6. Quel est le pH de l'eau pure ? Une solution de pH 7,1 est-elle acide, neutre ou basique ?
+::: verifie À toi : à la température d'un bain chaud
+À 60 °C, pKₑ = 13. Une solution a pour pH 6,6 : est-elle acide, neutre ou basique ?
 
 ---
 
-L'eau pure est neutre : pH = ½ pKₑ = 7,3. La solution de pH 7,1 est inférieure à ce seuil de 7,3, elle est donc acide, même si 7,1 est proche de 7.
+La solution neutre a pour pH ½ pKₑ = 6,5. Comme 6,6 > 6,5, la solution est basique, bien que 6,6 soit inférieur à 7.
 :::
 
 ::: retenir
@@ -152,12 +152,12 @@ Cas : pour tout monoacide fort, le raisonnement est le même qu'avec HCl.
 Cas limite : dans une solution extrêmement diluée (pH > 6), les ions de l'eau ne sont plus négligeables et la relation n'est plus valable ; ce cas est hors programme.
 :::
 
-::: verifie À toi : un autre acide fort
-Une solution d'acide chlorhydrique a pour concentration C = 4,0·10⁻³ mol·L⁻¹. Quel est son pH ?
+::: verifie À toi : retrouver la concentration
+Une solution d'acide chlorhydrique a pour pH 2,80. Quelle est sa concentration C ?
 
 ---
 
-L'acide est fort et la solution est assez concentrée (C > 10⁻⁶ mol·L⁻¹) : pH = −log C = −log (4,0·10⁻³) = 3 − log 4,0 = 3 − 0,60 = 2,40. On retrouve aussi que pH < 6.
+L'acide est fort et le pH est inférieur à 6 : C = 10⁻ᵖᴴ = 10^(−2,80) = 10⁻³ × 10^(0,20) = 1,6·10⁻³ mol·L⁻¹.
 :::
 
 ::: retenir
@@ -202,12 +202,12 @@ Cas : à 25 °C, NaOH à 10⁻² mol·L⁻¹ a pour pH 14 − 2 = 12.
 Cas limite : la relation dépend de la température par pKₑ ; à 60 °C, pKₑ = 13 et NaOH à 5·10⁻³ mol·L⁻¹ a pour pH 13 − 2,30 = 10,70.
 :::
 
-::: verifie À toi : une autre base forte
-Une solution d'hydroxyde de sodium a pour concentration C = 2,5·10⁻² mol·L⁻¹, à 25 °C. Quel est son pH ?
+::: verifie À toi : du pH à la soude
+Une solution d'hydroxyde de sodium a pour pH 11,40 à 25 °C. Quelle est sa concentration C ?
 
 ---
 
-La base est forte et le pH sera supérieur à 8 : pH = pKₑ + log C = 14 + log (2,5·10⁻²) = 14 + (0,40 − 2) = 14 − 1,60 = 12,40. Garder pKₑ = 14 évite de retrouver −log C, qui donnerait une valeur acide.
+La base est forte et le pH est supérieur à 8 : C = 10^(pH − pKₑ) = 10^(11,40 − 14) = 10^(−2,60) = 2,5·10⁻³ mol·L⁻¹.
 :::
 
 ::: retenir
@@ -249,12 +249,12 @@ Cas : à même C, un pKₐ plus petit donne un pH plus bas : l'acide est plus fo
 Cas limite : si le contrôle donne τ_f ≥ 0,05, on ne peut pas utiliser la relation.
 :::
 
-::: verifie À toi : l'acide hypochloreux
-L'acide hypochloreux HClO a pour pKₐ = 7,5. Quel est le pH d'une solution à C = 4,0·10⁻² mol·L⁻¹, et la relation est-elle utilisable ?
+::: verifie À toi : l'acide benzoïque
+L'acide benzoïque C₆H₅CO₂H a pour pKₐ = 4,2. Quel est le pH d'une solution à C = 0,10 mol·L⁻¹, et la relation est-elle utilisable ?
 
 ---
 
-pH = ½ (pKₐ − log C) = ½ (7,5 + 1,40) = 4,45, car −log (4,0·10⁻²) = 2 − 0,60 = 1,40. Contrôle : τ_f = 10^(4,45 − 7,5) = 8,9·10⁻⁴ < 0,05 et pH < 6 : les deux conditions sont vérifiées, la relation est utilisable.
+pH = ½ (pKₐ − log C) = ½ (4,2 + 1,0) = 2,6. Contrôle : τ_f = 10^(2,6 − 4,2) = 2,5·10⁻² < 0,05 et pH < 6 : les deux conditions sont vérifiées, la relation est utilisable.
 :::
 
 ::: retenir
@@ -306,12 +306,12 @@ Cas : à même C, plus le pKₐ du couple est grand, plus le pH est élevé : la
 Cas limite : si τ_f ≥ 0,05 au contrôle, la relation n'est pas utilisable.
 :::
 
-::: verifie À toi : l'ion cyanure
-L'ion cyanure CN⁻ est la base du couple HCN/CN⁻ de pKₐ = 9,3. Quel est le pH d'une solution de cyanure de sodium à C = 5,0·10⁻² mol·L⁻¹, et la relation est-elle utilisable ?
+::: verifie À toi : l'ammoniac
+Le couple NH₄⁺/NH₃ a pour pKₐ = 9,25. Quel est le pH d'une solution d'ammoniac à C = 0,10 mol·L⁻¹, et la relation est-elle utilisable ?
 
 ---
 
-CN⁻ est une base faible : pH = ½ (pKₑ + pKₐ + log C) = ½ (14 + 9,3 − 1,30) = 11,00, car log (5,0·10⁻²) = 0,70 − 2 = −1,30. Contrôle : pH > 8 et τ_f = 10^(9,3 − 11,00) = 2,0·10⁻² < 0,05, donc la relation est utilisable.
+NH₃ est une base faible : pH = ½ (pKₑ + pKₐ + log C) = ½ (14 + 9,25 − 1) = 11,13. Contrôle : pH > 8 et τ_f = 10^(9,25 − 11,13) = 1,3·10⁻² < 0,05, donc la relation est utilisable.
 :::
 
 ::: retenir
@@ -361,12 +361,12 @@ Cas : pour CH₃CO₂Na à 5,0·10⁻³ mol·L⁻¹, on retrouve pH = 8,22 ; pou
 Cas limite : si les deux ions sont inertes (NaCl), aucune formule ne s'applique et la solution est neutre : pH = ½ pKₑ.
 :::
 
-::: verifie À toi : un sel de cyanure
-On dissout du cyanure de sodium NaCN. Quel est l'ion qui réagit avec l'eau, et la solution est-elle acide, neutre ou basique ?
+::: verifie À toi : un sel de benzoate
+On dissout du benzoate de sodium C₆H₅CO₂Na. Quel est l'ion qui réagit avec l'eau, et la solution est-elle acide, neutre ou basique ?
 
 ---
 
-NaCN se dissout en Na⁺ et CN⁻. Na⁺ est inerte ; CN⁻ est la base faible du couple HCN/CN⁻ et réagit avec l'eau en formant des ions OH⁻. La solution est basique : son pH est supérieur à ½ pKₑ.
+C₆H₅CO₂Na se dissout en Na⁺ et C₆H₅CO₂⁻. Na⁺ est inerte ; C₆H₅CO₂⁻ est la base faible du couple C₆H₅CO₂H/C₆H₅CO₂⁻ et réagit avec l'eau en formant des ions OH⁻. La solution est basique : son pH est supérieur à ½ pKₑ.
 :::
 
 ::: retenir
@@ -408,12 +408,12 @@ Cas : une base forte de pH 11,00 diluée 100 fois passe à 9,00 ; une base faibl
 Cas limite : une dilution trop forte fait sortir du domaine de validité (pH < 6 pour un acide fort, pH > 8 pour une base forte) : la variation prévue n'est plus observée.
 :::
 
-::: verifie À toi : diluer une base
-Une solution d'hydroxyde de sodium a pour pH 11,8. On la dilue 1 000 fois. Quel est son pH, et la relation est-elle encore valable ?
+::: verifie À toi : diluer un acide fort
+Une solution d'acide chlorhydrique a pour pH 2,2. On la dilue 1 000 fois. Quel est son pH, et la relation est-elle encore valable ?
 
 ---
 
-NaOH est une base forte : le pH diminue de log n = log 1 000 = 3, donc pH = 11,8 − 3 = 8,8. Contrôle : 8,8 est supérieur à 8, les ions de l'eau restent négligeables et la relation est encore valable.
+HCl est un acide fort : le pH augmente de log n = log 1 000 = 3, donc pH = 2,2 + 3 = 5,2. Contrôle : 5,2 est inférieur à 6, les ions de l'eau restent négligeables et la relation est encore valable.
 :::
 
 ::: retenir
