@@ -11,48 +11,47 @@
       "options": [
         {
           "id": "a",
-          "text": "Obtenir des informations sur ces objets"
+          "text": "Connaître leur composition, leur température, leur mouvement"
         },
         {
           "id": "b",
-          "text": "Chauffer les gaz qui les composent"
+          "text": "Grossir leur image pour en distinguer les détails de surface"
         },
         {
           "id": "c",
-          "text": "Ioniser les atomes d'hydrogène qui les composent"
+          "text": "Renforcer la lumière trop faible qui nous parvient d'eux"
         },
         {
           "id": "d",
-          "text": "Mesurer directement leur masse sur Terre"
+          "text": "Savoir quels gaz de notre atmosphère cette lumière a traversés"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le document le dit : la lumière reçue est la seule chose qui nous parvient de ces objets, et son analyse permet d'obtenir des informations sur eux, comme leur composition ✓. Analyser la lumière ne modifie pas l'objet observé.",
+      "explanation": "Le document présente cette analyse comme la méthode privilégiée pour obtenir des informations sur les objets célestes : les raies renseignent sur la composition et le mouvement, l'étendue du spectre continu sur la température ✓. Analyser la lumière ne grossit pas l'image et ne rend pas l'astre plus lumineux.",
       "difficulty": 1
     },
     {
-      "prompt": "Un document sur les nébuleuses à émission précise qu'elles sont constituées surtout d'hydrogène, avec Eₙ = −13,6/n² (eV). Des étoiles très chaudes voisines ionisent cet hydrogène. Quelle est la fréquence minimale d'un photon capable d'ioniser un atome pris dans son état fondamental ? (h = 6,62×10⁻³⁴ J·s ; 1 eV = 1,6×10⁻¹⁹ J)",
+      "prompt": "Un document sur les nébuleuses à émission précise qu'elles sont constituées surtout d'hydrogène, avec Eₙ = −13,6/n² (eV). Quelle énergie minimale faut-il pour ioniser un atome pris dans son état fondamental, puis un atome déjà excité au niveau n = 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "2,47×10¹⁵ Hz"
+          "text": "13,6 eV ; puis 10,2 eV"
         },
         {
           "id": "b",
-          "text": "3,29×10¹⁵ Hz"
+          "text": "13,6 eV ; puis 3,40 eV"
         },
         {
           "id": "c",
-          "text": "8,22×10¹⁴ Hz"
+          "text": "10,2 eV ; puis 3,40 eV"
         },
         {
           "id": "d",
-          "text": "2,05×10³⁴ Hz",
-          "misconceptionTag": "phys.mes.unite-non-convertie"
+          "text": "10,2 eV ; puis 10,2 eV"
         }
       ],
       "correctOption": "b",
-      "explanation": "Il faut hν ≥ 13,6 eV = 13,6 × 1,6×10⁻¹⁹ = 2,18×10⁻¹⁸ J, d'où ν = 2,18×10⁻¹⁸ / 6,62×10⁻³⁴ = 3,29×10¹⁵ Hz ✓. Les pièges : prendre l'écart vers le niveau 2 (10,2 eV), l'énergie d'ionisation depuis le niveau 2 (3,40 eV) ou laisser 13,6 en eV.",
+      "explanation": "Ioniser l'atome, c'est l'amener au niveau 0. Depuis le fondamental, il faut 0 − (−13,6) = 13,6 eV ; depuis n = 2, il suffit de 0 − (−13,6/4) = 3,40 eV ✓. L'écart entre ces deux niveaux, 10,2 eV, excite l'atome fondamental sans l'ioniser.",
       "difficulty": 2
     },
     {
@@ -124,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "W = E₃ − E₂ = −1,51 − (−3,40) = 1,89 eV = 3,02×10⁻¹⁹ J, puis λ = hc/W = 1,99×10⁻²⁵ / 3,02×10⁻¹⁹ = 6,57×10⁻⁷ m = 657 nm, dans le rouge ✓. Les pièges : prendre |E₂| pour l'énergie du photon (365 nm), ou viser le niveau 1 depuis le niveau 2 (122 nm) ou depuis le niveau 3 (103 nm).",
+      "explanation": "W = E₃ − E₂ = −1,51 − (−3,40) = 1,89 eV = 3,024×10⁻¹⁹ J, puis λ = hc/W = 1,986×10⁻²⁵ / 3,024×10⁻¹⁹ = 6,57×10⁻⁷ m = 657 nm, dans le rouge ✓. Les pièges : prendre |E₂| pour l'énergie du photon (365 nm), ou viser le niveau 1 depuis le niveau 2 (122 nm) ou depuis le niveau 3 (103 nm).",
       "difficulty": 2
     }
   ]
