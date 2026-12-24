@@ -959,10 +959,9 @@ gh pr create --fill
 Comme au LOT A : surveiller la Content CI, corriger tout rouge, et confirmer le merge (la
 chaîne de merge s'en charge dès que tout est vert).
 
-**Puis la mise en prod, qui est un geste délibéré.** Contrairement au canal schéma du moteur
-(`db-migrate-prod`, automatique au merge), `apply-content.yml` est en **`workflow_dispatch`
-uniquement** — le déclencheur automatique prévu par l'étude 24 est **désarmé** : _un merge
-n'applique rien_. Il faut le dispatcher (write requis sur le dépôt privé) :
+**Puis la mise en prod, automatique depuis le 2026-12-24** : après le merge, `content-drift.yml`
+lance `apply-content.yml` sur les sujets en retard. Le geste manuel ne sert qu'à reprendre un
+échec :
 
 ```bash
 gh workflow run apply-content.yml -f subjects="<subject-id>" -f dry_run=true    # le plan d'abord

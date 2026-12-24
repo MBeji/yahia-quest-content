@@ -10,12 +10,11 @@ name: Apply content (PROD)
 # de `db-migrate-prod.yml`, avec la même posture de sûreté (garde de cible +
 # pg_dump préalable + journal).
 #
-# ⚠️ DÉSARMÉ — lot 3a. `workflow_dispatch` UNIQUEMENT : aucun merge, aucun push
-# ne peut déclencher une application en production. Le déclencheur automatique
-# (push sur main touchant content/**) ne sera armé qu'au lot 3b, APRÈS la
-# répétition intégrale sur le projet TEST et l'arbitrage du runbook §4.3.
-# Tant que cette ligne est là, ce fichier est du code livré, pas une automation
-# active.
+# ARMÉ depuis le 2026-12-24 (décision de Mohamed), par relais : après un merge de
+# contenu, `content-drift.yml` calcule les sujets en retard et dispatche ce workflow
+# sur eux seuls. Pas de `push` ici : un merge fait au GITHUB_TOKEN n'en émet aucun, et
+# un push ne saurait pas dire QUELS sujets publier (vide = tout le corpus).
+# Pour désarmer : retirer le job `publier` de `content-drift.yml`.
 #
 # Prérequis : secret PROD_SUPABASE_DB_URL (même valeur que dans le repo public)
 # et la table `content_releases` (migration du repo public, appliquée au merge).
@@ -37,8 +36,10 @@ concurrency:
   group: apply-content-prod
   cancel-in-progress: false
 
+# `actions: write` : réveiller `content-drift.yml` après un succès (dernière étape).
 permissions:
   contents: read
+  actions: write
 
 jobs:
   apply:
@@ -461,3 +462,13 @@ jobs:
                      string_to_array('${SUBJECT_LIST}', ','),
                      '${{ github.actor }} via ${{ github.workflow }}#${{ github.run_id }}');"
           echo "### ✅ Contenu appliqué et journalisé" >> "$GITHUB_STEP_SUMMARY"
+
+      # La garde referme alors l'issue `content-drift`. `publier=false` : elle constate
+      # sans relancer, sinon un sujet qui resterait en retard bouclerait sans fin.
+      - name: Réveiller la garde « Contenu non publié »
+        if: ${{ env.DRY_RUN == 'false' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run content-drift.yml --repo "${{ github.repository }}" --ref main -f publier=false \
+            || echo "::warning title=Garde non réveillée::Le cron de 06:40 UTC reprendra."
