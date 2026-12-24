@@ -1,0 +1,172 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Compatible ou rejeté ?",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On teste les hématies d'un patient avec des sérums connus (résultats d'illustration).\n<svg viewBox=\"0 0 322 60\"><title>Résultats des tests sur les hématies d'un patient</title><rect x=\"6\" y=\"6\" width=\"310\" height=\"48\" fill=\"none\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"30\" x2=\"316\" y2=\"30\" stroke=\"#0f172a\"/><line x1=\"106\" y1=\"6\" x2=\"106\" y2=\"54\" stroke=\"#0f172a\"/><line x1=\"161\" y1=\"6\" x2=\"161\" y2=\"54\" stroke=\"#0f172a\"/><line x1=\"216\" y1=\"6\" x2=\"216\" y2=\"54\" stroke=\"#0f172a\"/><text x=\"56.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Sérum ajouté</text><text x=\"133.5\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">anti-A</text><text x=\"188.5\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">anti-B</text><text x=\"266.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">anti-A + anti-B</text><text x=\"56.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Agglutination</text><text x=\"133.5\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">non</text><text x=\"188.5\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text><text x=\"266.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">oui</text></svg>\nIl faut lui transfuser des hématies : de quels groupes ABO peuvent-elles venir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B ou AB",
+          "misconceptionTag": "bio.soi.sens-transfusion-inverse"
+        },
+        {
+          "id": "b",
+          "text": "A ou O"
+        },
+        {
+          "id": "c",
+          "text": "B ou O"
+        },
+        {
+          "id": "d",
+          "text": "A ou AB"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Agglutination avec anti-B seulement : le patient est du groupe B, son plasma contient anti-A. Les hématies B et O, sans antigène A, ne sont pas agglutinées ; les hématies A et AB le seraient.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une banque de sang compte 200 donneurs (données d'illustration) : 84 du groupe O, 76 du groupe A, 30 du groupe B et 10 du groupe AB. Combien de ces donneurs peuvent fournir des hématies à un receveur du groupe A, sans tenir compte du Rhésus ?",
+      "answerKey": {
+        "value": 160
+      },
+      "explanation": "Le receveur A a des anti-B : il ne reçoit que des hématies sans B, donc O et A, soit 84 + 76 = 160 donneurs. Les hématies B et AB seraient agglutinées.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "En tenant compte des systèmes ABO et Rhésus, coche toutes les transfusions de globules rouges acceptables (donneur → receveur).",
+      "options": [
+        {
+          "id": "a",
+          "text": "O Rh− → A Rh+"
+        },
+        {
+          "id": "b",
+          "text": "A Rh+ → A Rh−"
+        },
+        {
+          "id": "c",
+          "text": "B Rh− → AB Rh+"
+        },
+        {
+          "id": "d",
+          "text": "AB Rh+ → O Rh+"
+        },
+        {
+          "id": "e",
+          "text": "O Rh+ → B Rh−"
+        },
+        {
+          "id": "f",
+          "text": "A Rh− → AB Rh−"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "Il faut que les hématies données n'apportent ni un antigène A ou B visé par le receveur, ni l'antigène D à un receveur Rh−. O Rh− → A Rh+, B Rh− → AB Rh+ et A Rh− → AB Rh− respectent les deux règles ; A Rh+ → A Rh− et O Rh+ → B Rh− apportent D à un Rh− ; AB Rh+ → O Rh+ apporte A et B.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une souris de lignée B a déjà rejeté une peau de lignée A. Quelque temps après, on lui greffe en même temps une peau de lignée A et une peau de lignée B. Que prévoit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La peau A est acceptée grâce à l'accoutumance, la peau B est acceptée aussi",
+          "misconceptionTag": "bio.soi.seconde-greffe-mieux-toleree"
+        },
+        {
+          "id": "b",
+          "text": "La peau A est rejetée plus vite que la première fois, la peau B est rejetée aussi"
+        },
+        {
+          "id": "c",
+          "text": "La peau A est acceptée grâce à l'accoutumance, la peau B est rejetée",
+          "misconceptionTag": "bio.soi.seconde-greffe-mieux-toleree"
+        },
+        {
+          "id": "d",
+          "text": "La peau A est rejetée plus vite que la première fois, la peau B est acceptée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La peau B vient d'une souris génétiquement identique : isogreffe, tolérée. La peau A est une seconde allogreffe du même donneur : le système immunitaire a gardé la mémoire du premier contact et la rejette plus vite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un patient du groupe A attend une greffe de rein. Voici ses marqueurs et ceux de quatre donneurs possibles (données d'illustration, deux allèles par gène).\n<svg viewBox=\"0 0 294 156\"><title>Marqueurs HLA et groupe sanguin du receveur et de quatre donneurs</title><rect x=\"6\" y=\"6\" width=\"282\" height=\"144\" fill=\"none\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"30\" x2=\"288\" y2=\"30\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"54\" x2=\"288\" y2=\"54\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"78\" x2=\"288\" y2=\"78\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"102\" x2=\"288\" y2=\"102\" stroke=\"#0f172a\"/><line x1=\"6\" y1=\"126\" x2=\"288\" y2=\"126\" stroke=\"#0f172a\"/><line x1=\"68\" y1=\"6\" x2=\"68\" y2=\"150\" stroke=\"#0f172a\"/><line x1=\"114\" y1=\"6\" x2=\"114\" y2=\"150\" stroke=\"#0f172a\"/><line x1=\"160\" y1=\"6\" x2=\"160\" y2=\"150\" stroke=\"#0f172a\"/><line x1=\"206\" y1=\"6\" x2=\"206\" y2=\"150\" stroke=\"#0f172a\"/><line x1=\"252\" y1=\"6\" x2=\"252\" y2=\"150\" stroke=\"#0f172a\"/><text x=\"37.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Sujet</text><text x=\"91.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">HLA A</text><text x=\"137.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">HLA B</text><text x=\"183.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">HLA C</text><text x=\"229.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">HLA D</text><text x=\"270.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">ABO</text><text x=\"37.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Receveur</text><text x=\"91.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2 / 3</text><text x=\"137.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7 / 8</text><text x=\"183.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1 / 2</text><text x=\"229.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4 / 5</text><text x=\"270.0\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">A</text><text x=\"37.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Frère</text><text x=\"91.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2 / 9</text><text x=\"137.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7 / 15</text><text x=\"183.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1 / 6</text><text x=\"229.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4 / 11</text><text x=\"270.0\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">A</text><text x=\"37.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Mère</text><text x=\"91.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3 / 11</text><text x=\"137.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8 / 27</text><text x=\"183.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2 / 7</text><text x=\"229.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5 / 12</text><text x=\"270.0\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">A</text><text x=\"37.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Voisine</text><text x=\"91.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2 / 3</text><text x=\"137.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7 / 8</text><text x=\"183.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1 / 2</text><text x=\"229.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4 / 5</text><text x=\"270.0\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">A</text><text x=\"37.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Cousin</text><text x=\"91.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2 / 3</text><text x=\"137.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">14 / 35</text><text x=\"183.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5 / 6</text><text x=\"229.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4 / 9</text><text x=\"270.0\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">A</text></svg>\nQuel donneur offre la meilleure compatibilité tissulaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le frère",
+          "misconceptionTag": "bio.soi.apparente-forcement-compatible"
+        },
+        {
+          "id": "b",
+          "text": "La voisine"
+        },
+        {
+          "id": "c",
+          "text": "La mère",
+          "misconceptionTag": "bio.soi.apparente-forcement-compatible"
+        },
+        {
+          "id": "d",
+          "text": "Le cousin germain"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les huit allèles de la voisine sont ceux du receveur, contre quatre pour le frère et la mère et trois pour le cousin : elle est la plus compatible, bien que non apparentée (un cas rare). La parenté augmente les chances mais ce sont les marqueurs qui décident.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une cellule est infectée par un virus. Remets dans l'ordre les étapes qui mènent à sa reconnaissance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cellules immunitaires reconnaissent le complexe et une réponse est déclenchée"
+        },
+        {
+          "id": "b",
+          "text": "Des enzymes découpent les protéines virales en fragments"
+        },
+        {
+          "id": "c",
+          "text": "Un complexe molécule HLA – peptide viral est exposé à la surface de la cellule"
+        },
+        {
+          "id": "d",
+          "text": "La cellule fabrique des protéines virales à partir des gènes du virus"
+        },
+        {
+          "id": "e",
+          "text": "Un fragment viral s'associe à une molécule HLA à l'intérieur de la cellule"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "e",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "La cellule produit d'abord les protéines virales, puis les découpe ; un fragment se lie alors à une molécule HLA, le complexe gagne la surface et peut enfin être reconnu comme soi modifié.",
+      "difficulty": 3
+    }
+  ]
+}
