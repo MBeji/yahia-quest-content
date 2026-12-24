@@ -4,9 +4,9 @@
 
 > **Source** : guide enseignant `501603P00.pdf` (`cnp-officiel/manuels/asasi/c6/enseignant/`) — titre réel imprimé sur la page de garde : « **دليل المعلّم في اللّغة العربيّة — السّنة السّادسة من التّعليم الأساسي** » (Guide du maître en langue arabe — 6e année de l'enseignement de base). Auteurs (تأليف) : **محرز بلعيد · حكيم بنعبادة · سامي الجازي · خالد التّهزرطي · نافع العبدلي** ; تقييم (évaluation) : **عزّ الدّين الرزقي · منية قارة بيبان · مسعود الماجري**. Éditeur : المركز الوطني البيداغوجي · وزارة التربية · الجمهوريّة التّونسيّة. الرمز : **501 603**. 128 p. (PDF, A4 portrait).
 > **⚠️ Le titre annoncé par la consigne (« الدليل المرجعي في قواعد اللغة ») n'est PAS le titre réel** : c'est un **دليل المعلّم** (guide du maître), pas un « دليل مرجعي ». Mais la consigne a raison sur le **fond** : ce guide est **fortement orienté قواعد/grammaire** — son cœur théorique (المفاهيم النّظريّة, p.13–24) est un précis de grammaire/morphologie/orthographe, et son volet pratique (p.33–36) **détaille la progression annuelle des faits de langue, unité par unité**. (Voir §6.)
-> **Pages lues** (numéros **imprimés** ≈ PDF) : page de garde (PDF 1) ; **مقدّمة** p.3 ; **intercalaire الجانب النظريّ** (sommaire des 4 sections) p.4 ; **I. نظام الوحدات** p.5–9 (مفهوم الوحدة p.5, شروط/مكوّنات p.6–7, **مراحل درس قواعد اللّغة : أتهيّأ / ألاحظ وأستنتج / أتدرّب / أدمج** p.8–9) ; **II. المقاربة بالكفايات في مجال اللّغة العربيّة** p.10–12 (مفهوم الكفاية, كفاية المادّة : التواصل الشفوي / إنتاج النصوص / **استعمال قواعد اللّغة** p.12) ; **III. أهمّ المفاهيم النّظريّة الواردة بالبرنامج = noyau grammaire** : **استعمال قواعد اللّغة → القرائن (لفظيّة : أ الإعراب / ب الرّتبة / ج المطابقة / **د الصّيغة** ; معنويّة) p.13** ; **الفعل** (الماضي/المضارع/الأمر, اللازم/المتعدّي), **الاسم** (الجامد : اسم الذات/اسم المعنى/المصدر ; المشتقّ : اسم الفاعل/اسم المفعول/المصدر) p.14 ; **الأوزان** (المجرّد/المزيد) + **رسم الهمزة في أوّل/آخر الكلمة** + تصريف النّاقص (سعى/مشى/رضي/دعا) p.15–18 ; **المركّبات** (بالتمييز, المركّب النحويّ الإسناديّ) + **علامات الإعراب** p.15–16 ; **التواصل الشفوي** (القراءة الواصلة, المقام) p.18 ; **القراءة والإنتاج الكتابيّ** (المقطع السّردي : بنية ثلاثيّة/خماسيّة, مسار التحسين/الانحطاط ; المقطع الوصفيّ ; الحواريّ ; التوجيهيّ) p.19–24 ; **VI. المسار التشخيصيّ / التقييم** p.25–32 (معايير التواصل الشفوي p.25, القراءة p.26, الإنتاج الكتابيّ + جدول توزيع الأعداد /20 p.27, **سلّم التملّك + حجم النصوص (tableau par année) p.28**, شبكات إصلاح الإنتاج الكتابيّ p.29–31, **معايير التقييم في استعمال قواعد اللّغة** p.32) ; **الجانب العملي** : **1. توزيع الكفايات والأهداف على الوحدات** (calendrier annuel : 6 وحدات, أكتوبر→جوان) p.33, **القراءة par unité** p.34, **استعمال قواعد اللّغة par unité (الوحدة 1→6) = LA progression grammaticale** p.35, **الإنتاج الكتابيّ par unité** p.36 ; **خارطة الوحدات** : intercalaire p.37 + **les 6 cartes d'unité, transcrites cellule par cellule** — و1 p.38–39, و2 p.40–41, و3 p.42–43, و4 p.44–45, و5 p.46–47, و6 p.48–49 (§2 bis) ; intercalaires **تقديم الوحدة الأولى** p.50 et **مذكّرات القراءة** p.51 ; **les 8 مذكّرات القراءة de l'unité 1** p.52–63 (§2 ter) ; **مذكّرات الإنتاج الكتابيّ** p.64–72, **مذكّرات قواعد اللّغة** p.73–83 et **l'الإدماج** (texte + مذكّرة) p.84–87 (§2 quater) ; **وضعيّات تقييم الوحدات** p.88–127 et le **فهرس** p.128 (§2 quinquies). **Le guide est désormais lu de bout en bout (128/128 p.)** ; le détail de ce qui est transcrit cellule par cellule et de ce qui l'est au niveau du gabarit est dit en §6. **Offset printed↔PDF ≈ 0** au front lu. **Transcrit le** : 2026-06-28 (p.1–39) ; **complété le 2026-07-26** (p.40–128 : les six cartes d'unité, les intercalaires et les مذكّرات القراءة de l'unité 1) ; **audité au source le 2026-09-19** (R-7, portée intégrale). **Statut** : transcription **vérifiée** — **11 écarts constatés et corrigés** le 2026-09-19, dont une **contradiction p.35 ↔ cartes affirmée trois fois et inexistante**. « Fidèle » se dit **après** relecture au source, pas à la place : le détail dans le §6 « Audit R-7 ».
+> **Pages lues** (numéros **imprimés** ≈ PDF) : page de garde (PDF 1) ; **مقدّمة** p.3 ; **intercalaire الجانب النظريّ** (sommaire des 4 sections) p.4 ; **I. نظام الوحدات** p.5–9 (مفهوم الوحدة p.5, شروط/مكوّنات p.6–7, **مراحل درس قواعد اللّغة : أستكشف / ألاحظ وأستنتج / أتدرّب / أدمج** p.8–9) ; **II. المقاربة بالكفايات في مجال اللّغة العربيّة** p.10–12 (مفهوم الكفاية, كفاية المادّة : التواصل الشفوي / إنتاج النصوص / **استعمال قواعد اللّغة** p.12) ; **III. أهمّ المفاهيم النّظريّة الواردة بالبرنامج = noyau grammaire** : **استعمال قواعد اللّغة → القرائن (لفظيّة : أ الإعراب / ب الرّتبة / ج المطابقة / **د الصّيغة** ; معنويّة) p.13** ; **الفعل** (الماضي/المضارع/الأمر, اللازم/المتعدّي), **الاسم** (الجامد : اسم الذات/اسم المعنى/المصدر ; المشتقّ : اسم الفاعل/اسم المفعول/المصدر) p.14 ; **الأوزان** (المجرّد/المزيد) + **رسم الهمزة في أوّل/آخر الكلمة** + تصريف النّاقص (سعى/مشى/رضي/دعا) p.15–18 ; **المركّبات** (بالتمييز, المركّب النحويّ الإسناديّ) + **علامات الإعراب** p.15–16 ; **التواصل الشفوي** (القراءة الواصلة, المقام) p.18 ; **القراءة والإنتاج الكتابيّ** (المقطع السّردي : بنية ثلاثيّة/خماسيّة, مسار التحسين/الانحطاط ; المقطع الوصفيّ ; الحواريّ ; التوجيهيّ) p.19–24 ; **VI. المسار التشخيصيّ / التقييم** p.25–32 (معايير التواصل الشفوي p.25, القراءة p.26, الإنتاج الكتابيّ + جدول توزيع الأعداد /20 p.27, **سلّم التملّك + حجم النصوص (tableau par année) p.28**, شبكات إصلاح الإنتاج الكتابيّ p.29–31, **معايير التقييم في استعمال قواعد اللّغة** p.32) ; **الجانب العملي** : **1. توزيع الكفايات والأهداف على الوحدات** (calendrier annuel : 6 وحدات, أكتوبر→جوان) p.33, **القراءة par unité** p.34, **استعمال قواعد اللّغة par unité (الوحدة 1→6) = LA progression grammaticale** p.35, **الإنتاج الكتابيّ par unité** p.36 ; **خارطة الوحدات** : intercalaire p.37 + **les 6 cartes d'unité, transcrites cellule par cellule** — و1 p.38–39, و2 p.40–41, و3 p.42–43, و4 p.44–45, و5 p.46–47, و6 p.48–49 (§2 bis) ; intercalaires **تقديم الوحدة الأولى** p.50 et **مذكّرات القراءة** p.51 ; **les 8 مذكّرات القراءة de l'unité 1** p.52–63 (§2 ter) ; **مذكّرات الإنتاج الكتابيّ** p.64–72, **مذكّرات قواعد اللّغة** p.73–83 et **l'الإدماج** (texte + مذكّرة) p.84–87 (§2 quater) ; **وضعيّات تقييم الوحدات** p.88–127 et le **فهرس** p.128 (§2 quinquies). **Le guide est désormais lu de bout en bout (128/128 p.)** ; le détail de ce qui est transcrit cellule par cellule et de ce qui l'est au niveau du gabarit est dit en §6. **Offset printed↔PDF ≈ 0** au front lu. **Transcrit le** : 2026-06-28 (p.1–39) ; **complété le 2026-07-26** (p.40–128 : les six cartes d'unité, les intercalaires et les مذكّرات القراءة de l'unité 1) ; **audité au source le 2026-09-19** (R-7, portée intégrale). **Statut** : transcription **vérifiée** — **11 écarts constatés et corrigés** le 2026-09-19, dont une **contradiction p.35 ↔ cartes affirmée trois fois et inexistante**. « Fidèle » se dit **après** relecture au source, pas à la place : le détail dans le §6 « Audit R-7 ».
 > **Second canal — les manuels ÉLÈVES, ouverts le 2026-09-21** : `101611P00` « **عالم القراءة — كتاب النّصوص** » (224 p.) et `101612P00` « **عالم الكتابة — كتاب التّمارين** » (248 p.), mêmes auteurs et mêmes évaluateurs que le guide, **sans équipe de تنقيح** — donc **même édition** que lui (la refonte de septembre 2006 vise « المرحلة الإعداديّة », pas le primaire : constaté, §2 sexies). **Pages lues à l'image** : `101612` → 1, 2, 3, 96, 100, 103, 125, 206, 225, **246–248 (الفهرس)** = 12/248 ; `101611` → 1, 2, **220–222 (الفهرس)** = 5/224. C'est un **relevé de فهرس + sondage**, pas une transcription : ce que ces pages établissent et ce qu'elles n'établissent pas est dit au **§2 sexies**. ⚠️ **Conséquence assumée sur le registre** : `suivi/6eme-base.json` passe de `validee-r7` à **`partielle`**. L'audit R-7 du 2026-09-19 reste vrai **du guide** (lu à 100 %, son bloc `r7` est conservé) ; mais le corpus déclaré compte désormais deux sources lues à 5 % et 2 %, et un « validé » sur un corpus à trous est une fausse déclaration. `profondeur` reste **`generation`** : les 13 chapitres servis sont **tous** au programme.
-> **🆕 Troisième canal — la source NON DÉCLARÉE, ouverte le 2026-09-22** : `501604P00` « **مدوّنة القسم — السّنة السادسة من التعليم الأساسي** » (**299 p.**, 12,2 Mo, المركز الوطني البيداغوجي, ni auteurs ni date imprimés) — **le plus gros des quatre documents du couple, jamais ouvert par personne.** **Verdict : ce n'est PAS le programme** (contrairement à `501405P00` en 4ᵉ) **et pas non plus un simple cahier de remédiation** (contrairement à `501506P00` en 5ᵉ) : c'est le **cahier de bord différencié de la classe** — **72 مذكّرات** (4 types × 3 activités × 6 unités) qui se déclarent elles-mêmes « تساير ترتيب الدروس والكفايات المنصوص عليها بكتابي التلميذ » (p.3). Elle **n'ajoute aucune notion** mais **confirme le §2 sur un troisième canal** (ses bandeaux SONT les أهداف مميّزة de la table p.35) et **porte les exercices des deux strates que le contenu ne sert pas** (24 مذكّرات de lecture + 24 d'écriture). Elle révèle aussi un **trou interne au corpus CNP** : ni les **الأسماء الخمسة** ni « **أرسم التّاء في آخر الاسم** » n'y figurent. ➡️ **§2 septies.**
+> **🆕 Troisième canal — la source NON DÉCLARÉE, ouverte le 2026-09-22** : `501604P00` « **مدوّنة القسم — السّنة السادسة من التعليم الأساسي** » (**299 p.**, 12,2 Mo, المركز الوطني البيداغوجي, ni auteurs ni date imprimés) — **le plus gros des quatre documents du couple, jamais ouvert par personne.** **Verdict : ce n'est PAS le programme** (contrairement à `501405P00` en 4ᵉ) **et pas non plus un simple cahier de remédiation** (contrairement à `501506P00` en 5ᵉ) : c'est le **cahier de bord différencié de la classe** — **72 مذكّرات** (4 types × 3 activités × 6 unités) qui se déclarent elles-mêmes « تساير ترتيب الدروس والكفايات المنصوص عليها بكتابي التلميذ » (p.3). Elle **n'ajoute aucune notion** mais **confirme le §2 sur un troisième canal** (ses bandeaux SONT les أهداف مميّزة de la table p.35) et **porte les exercices des deux strates que le contenu ne sert pas** (24 مذكّرات de lecture + 24 d'écriture). ➡️ **§2 septies.**
 > **🆕 La couche texte des quatre PDF EST décodable — la mention « inexploitable » du §2 sexies était fausse** : polices `AXt*` à encodage propriétaire, table glyphe→lettre bâtie sur deux pages lues à l'image puis **validée sur quatre vérités-terrain** (dont le فهرس de `101612` transcrit à l'image le 2026-09-21 par une autre session). **Les 899 pages des quatre sources sont désormais décodées et interrogeables** ; les harakat ne le sont pas, et toute citation vocalisée de ce lot vient d'une lecture à l'image. Recette, validations et **six limites dures** : **§7**.
 > **Pages lues à l'image pour le lot du 2026-09-22** : `501604` → 1, 3, 94 ; `101611` → 220, 221, 222 (le فهرس complet, 64 textes avec auteurs et pages) ; `101612` → 97. **Pages lues au corps via le décodage** : `501604` 1–299, `101611` 1–224, `101612` 1–248, `501603` 1–128 — dont 7 leçons de `101612` (p.21, 47, 50, 63, 96–99, 111) et le نصّ 1 de `101611` (ص 3–5) relus en détail. Ce qui **n'est pas** transcrit est dit au **§7 bis**.
 > **Langue d'enseignement** : `ar` (monolingue — langue d'instruction officielle). **gradeSlug** : `6eme-base`. **subject id** : `arabic-6eme` — **existe et sert 13 chapitres** (l'état « absent » que portaient les §4/§5/§6 datait du 2026-07-26 ; corrigé le 2026-09-21).
@@ -17,7 +17,7 @@ Le guide est un **دليل المعلّم** piloté par la **مقاربة بال
 
 | #           | Section (intercalaire p.4)                                          | page(s) | rôle                                                                                                    |
 | ----------- | ------------------------------------------------------------------- | ------- | ------------------------------------------------------------------------------------------------------- |
-| **I**       | **نظام الوحدات**                                                    | p.5–9   | l'unité d'apprentissage + **les 4 étapes d'un cours de قواعد** (أتهيّأ / ألاحظ وأستنتج / أتدرّب / أدمج) |
+| **I**       | **نظام الوحدات**                                                    | p.5–9   | l'unité d'apprentissage + **les 4 étapes d'un cours de قواعد** (أستكشف / ألاحظ وأستنتج / أتدرّب / أدمج) |
 | **II**      | **المقاربة بالكفايات في مجال اللّغة العربيّة**                      | p.10–12 | مفهوم الكفاية + **كفاية المادّة** (oral / production / **استعمال قواعد اللّغة**)                        |
 | **III**     | **أهمّ المفاهيم النّظريّة الواردة بالبرنامج** ⟵ **noyau grammaire** | p.13–24 | précis **grammaire/morphologie/orthographe** + théorie du texte (السّردي/الوصفي/الحواري/التوجيهي)       |
 | **IV / VI** | **المسار التشخيصيّ** (imprimé « VI » p.25)                          | p.25–32 | dispositif d'évaluation + **سلّم التملّك** + **حجم النصوص** + **معايير قواعد اللّغة** (p.32)            |
@@ -40,7 +40,7 @@ Le guide définit (p.12) trois كفايات de la matière. La 3ᵉ — **كفا
 
 Le fait de langue se construit **inductivement**, en quatre temps (texte fidèle p.8–9) :
 
-1. **أتهيّأ** : تستدعي المكتسبات القبليّة المستوجبة لبناء الدّرس الجديد ; تهيّء لاستكشاف المفهوم اللّغويّ الجديد.
+1. **أستكشف** _(relu p.8 le 2026-12-24 ; cette fiche écrivait « أتهيّأ »)_ : تستدعي المكتسبات القبليّة المستوجبة لبناء الدّرس الجديد ; تهيّء لاستكشاف المفهوم اللّغويّ الجديد.
 2. **ألاحظ وأستنتج** : يقارن المتعلّم بين الأشكال اللّغويّة التي استعملها من أجل بناء الاستنتاج… على ضوء تواتر الظّاهرة اللّغويّة في الاستعمال الحدسيّ.
 3. **أتدرّب** : استعمال واعٍ للظّاهرة اللّغويّة قصد تملّكها ضمن وضعيّات تعبيريّة ومقامات تواصل تتّصل باهتمامات المتعلّم.
 4. **أدمج** : نشاط يغلب عليه إنتاج نصوص يوظّف فيها المتعلّم الظّاهرة اللّغويّة الجديدة إلى جانب الظّواهر السّابقة.
@@ -61,7 +61,7 @@ Le fait de langue se construit **inductivement**, en quatre temps (texte fidèle
 Tableau « توزيع الكفايات والأهداف المميّزة على الوحدات » (p.33). Texte fidèle : « وزّعنا برنامج اللّغة العربيّة على ستّ وحدات تمتدّ كلّ منها على أربعة أسابيع أو خمسة » :
 
 - **6 وحدات** sur l'année, chacune sur **4 à 5 semaines**.
-- Démarrage par une **« الوحدة صفر : تقييم تشخيصيّ + علاج »** — **سبتمبر, semaines 3–4** (les semaines 1–2 de سبتمبر sont en congé) ;
+- Démarrage par une **« الوحدة صفر : تقيم [sic] توجيهيّ + علاج »** _(relu p.33 le 2026-12-24 ; « توجيهيّ », pas « تشخيصيّ »)_ — **سبتمبر, semaines 3–4** (les semaines 1–2 de سبتمبر sont en congé) ;
 - clôture par un **« تقييم إشهاديّ »** — **جوان, semaines 2–3** — c.-à-d. l'épreuve de fin d'année / préparation au concours.
 - **Répartition exacte** (table p.33 ; colonnes de droite à gauche : الأسبوع الأوّل · الثّاني · الثّالث · الرّابع) :
   **سبتمبر** (أ3–أ4) = **الوحدة صفر** → **أكتوبر** (أ1–أ4) = **الوحدة الأولى** → **نوفمبر** (أ2–أ4) + **ديسمبر** (أ1–أ2) = **الوحدة الثّانية** → **جانفي** (أ1–أ4) = **الوحدة الثّالثة** → **فيفري** (أ2–أ4) + **مارس** (أ1–أ2) = **الوحدة الرّابعة** → **أفريل** (أ1–أ4) = **الوحدة الخامسة** → **ماي** (أ1–أ4) + **جوان** (أ1) = **الوحدة السّادسة** → **جوان** (أ2–أ3) = **تقييم إشهاديّ**.
@@ -127,8 +127,8 @@ Tableau « توزيع الكفايات والأهداف المميّزة على 
 
 ### Activité : **التواصل الشفويّ** (oral) — p.18, p.25
 
-- **القراءة الواصلة** (p.18) : الانتقال من القراءة المتقطّعة إلى القراءة المسترسلة (fluidité) ; **المقام** (p.18) : الظّروف الاجتماعيّة والنفسيّة للتواصل، توظيف السّجلّ المناسب.
-- **معايير التواصل الشفويّ** (p.25, 5 critères) : **الملاءمة · التفهيم · الانسجام · الاتّساق · الثّراء** (chacun avec ses indicateurs — voir §3). « في نهاية الدّرجة : يشارك المتعلّم في إنتاج نصّ حواريّ ينجز به أعمالا لغويّة ويبدع فيه الحجم ».
+- **المقاربة التّواصليّة** (p.18) : présentation لولبيّة لا خطّيّة ; alternance فرديّ / جماعيّ / مجموعيّ ; **المقام** (p.18) : « جملة الظّروف الاجتماعيّة والنّفسيّة والتّاريخيّة والماوراء-لغويّة الّتي تحكم عمليّة الكلام ». _(Corrigé le 2026-12-24 : « القراءة الواصلة » n'est pas imprimé p.18.)_
+- **معايير التواصل الشفويّ** (p.25, 5 critères) : **الملاءمة · التّنغيم · الانسجام · الاتّساق · الثّراء** (chacun avec ses indicateurs — voir §3). « في نهاية الدّرجة : يشارك المتعلّم في إنتاج نصّ حواريّ ينجز به أعمالا لغويّة وينوّع فيه الحجج ».
 - ✅ expression orale signifiante, interaction réglée (إصغاء، احترام الرأي), تذوّق. ⛔ métalangage grammatical pour l'élève.
 
 ## 2 bis. خارطة الوحدات — les 6 cartes d'unité, cellule par cellule (p.37–49)
@@ -244,11 +244,11 @@ Tableau « توزيع الكفايات والأهداف المميّزة على 
   بنية المقطع التّفسيريّ : **الوصف – التّعليل** ؛ التّفصيل في المقطع التّفسيريّ ؛
   من الظّاهرة الفيزيائيّة إلى الاستخدام التّقنيّ.
 - **التواصل الشفويّ** : **ملفّ التعلّم** (تجميع أنماط مختلفة من النّصوص) ؛ **مجلّة القسم**.
-- **الإنتاج الكتابيّ** — « أنتج نصّا أغنيه بمقطع تفسيريّ » : المقطع التّفسيريّ : **كيف ؟** ·
+- **الإنتاج الكتابيّ** — « أنتج نصّا سرديّا أغنيه بمقطع تفسيريّ » : المقطع التّفسيريّ : **كيف ؟** ·
   **ماذا أعرف عن ؟** · **لماذا ؟** · **ماذا أفعل لـ ؟**
 - **قواعد اللّغة** — bandeaux : « أتعرّف علامة الإعراب المناسبة للوظيفة وأستعملها » ·
-  « أرسم الواو والياء في آخر الاسم » · « أرسم التاء في آخر جمع المذكّر السّالم والمضاف » [?] (bandeaux
-  serrés, sens général sûr, formulation à revérifier).
+  « أرسم الواو والياء في جمع المذكّر السّالم المضاف » · « أرسم التّاء في آخر الاسم » (relu p.47 le
+  2026-12-24).
   Contenus : إعراب المثنّى ؛ إعراب جمع المذكّر السّالم ؛ إعراب جمع المؤنّث السّالم ؛ إعراب بعض
   الأسماء الخمسة (أب، أخ، ذو) ؛ الواو والياء في جمع المذكّر السّالم المضاف ؛ تاء جمع المؤنّث السّالم.
 - **المشروع** : المجلّة المدرسيّة.
@@ -373,10 +373,10 @@ méthode : **قراءة نصّ الموضوع → الفصل بين المعطى
 `I أستكشف (وأستعمل)` → `II ألاحظ وأستنتج` (c'est là qu'est **l'encadré-règle**) → `III أتدرّب` →
 `IV أدمج` → `V أقيّم مكتسباتي`.
 
-> ⚠️ **Écart avec le §1 (نظام الوحدات, p.8–9)**, qui annonçait **4** étapes
-> (أتهيّأ / ألاحظ وأستنتج / أتدرّب / أدمج) : les مذكّرات en pratiquent **5** — `أتهيّأ` y devient
-> **أستكشف**, et une **cinquième situation d'auto-évaluation** (`أقيّم مكتسباتي`) est ajoutée.
-> Signalé, non arbitré ; la mécanique inductive, elle, est la même.
+> **Par rapport au §1 (نظام الوحدات, p.8–9)**, qui annonce **4** étapes
+> (أستكشف / ألاحظ وأستنتج / أتدرّب / أدمج), les مذكّرات en pratiquent **5** : elles ajoutent une
+> situation d'auto-évaluation (`أقيّم مكتسباتي`). La mécanique inductive est la même. _(Corrigé le
+> 2026-12-24 : la 1ʳᵉ étape s'appelle « أستكشف » dès la p.8.)_
 
 **Les règles, telles qu'encadrées dans le guide :**
 
@@ -440,7 +440,7 @@ Texte fidèle :
   **(+−)** إذا كان مضمون الإجابة صحيحا، ولم تكن صياغتها سليمة ؛ **(−)** إذا كان مضمون الإجابة خاطئا،
   ولم تكن صياغتها سليمة ».
 - **في الإنتاج الكتابيّ** — « **يعتمد سلّم خماسيّ الدّرجات** وفق شبكة الإصلاح الواردة بالقسم النظريّ »
-  (les cinq colonnes imprimées sur les grilles : `++++` `+++` `−++` `+−−` `−−−`).
+  (les cinq colonnes imprimées sur les grilles : `+/+++` `+++` `++−` `+−−` `−−−`, barème p.28).
 - **في قواعد اللّغة** — « **(+)** إذا كانت الإجابة صحيحة ؛ **(+−)** إذا كان **ثلثا** الإجابة صحيحين ؛
   **(−)** إذا كان **ثلث** الإجابة فقط صحيحا ».
 
@@ -479,7 +479,7 @@ question « **لو كنتَ مكانه، أتفعل ما فعل ؟ علّل اخ
 
 ### 2. تقييم الإنتاج الكتابيّ (p.108–114) — 6 sujets, un par unité
 
-Grille à **5 معايير** et **5 degrés** (`++++` → `−−−`). Les sujets, verbatim résumé, montrent la
+Grille à **5 معايير** et **5 degrés** (`+/+++` → `−−−`). Les sujets, verbatim résumé, montrent la
 progression du type de texte exactement comme les cartes l'annonçaient :
 
 | Unité | Consigne (l'en-tête donne la compétence)       | Le sujet                                                                                                                           |
@@ -494,7 +494,8 @@ progression du type de texte exactement comme les cartes l'annonçaient :
 ### 3. تقييم استعمال قواعد اللّغة (p.115–127) — 6 épreuves, une par unité
 
 Toujours **ancrées sur un texte court** imprimé en tête (jamais de question hors contexte), avec un
-`المعيار` pondéré (1, 2 — parfois noté « مع 1 », « مع 2 »). Deux relevés complets :
+« رقم المعيار » (1 تعرّف الظّاهرة, 2 توظيفها, p.32 — ce sont des **numéros de critère**, pas des poids ;
+parfois « مع 1 », « مع 2 »). Deux relevés complets :
 
 - **Unité 1** (p.116) : extraire **3 noms définis par « ال »** ; **3 noms définis par annexion à un
   pronom** ; **3 verbes redoublés (مضاعفة)** ; conjuguer l'un d'eux au **مضارع مجزوم** aux غائبين,
@@ -504,8 +505,8 @@ Toujours **ancrées sur un texte court** imprimé en tête (jamais de question h
   phrases avec des dérivés donnés ; identifier **المركّب التمييزيّ** et **المركّب الموصوليّ** et leur
   fonction ; remplacer un اسم فاعل par un **مركّب موصوليّ** ; compléter par un **تمييز** adéquat.
 
-> **Constante de conception** : chaque épreuve de grammaire **finit par une tâche de production**
-> (« أنتج نصّا … مستعملا … ») — le fait de langue n'est jamais évalué seul.
+> **Constante de conception** : chaque épreuve de grammaire, sauf celle de la و4 (p.123, exercice à trous),
+> **finit par une tâche de production** (« أنتج نصّا … مستعملا … ») — le fait de langue n'est jamais évalué seul.
 
 ### 4. الفهرس (p.128) — vérification de bout en bout
 
@@ -843,7 +844,8 @@ porte aucune signature — encore un motif de refonte 2006 qui n'apparaît pas.
 ### 🟢 Le verdict — ce n'est pas le programme, c'est le cahier de bord différencié de la classe
 
 Contrairement à la 5ᵉ, où une مقدّمة a été cherchée en cinq graphies sans exister, **celle-ci en a
-une, p.3, et elle se nomme elle-même**. Transcription fidèle (page relue à l'image, 200 dpi) :
+une, p.3, et elle se nomme elle-même**. Texte relu à l'image, 200 dpi (la page est imprimée
+**sans** vocalisation complète ; les harakat ci-dessous sont ajoutées) :
 
 > « **لِمَاذَا مُدَوَّنَةُ ٱلْقِسْمِ ؟** — وُضِعَتْ هَذِهِ ٱلْمُدَوَّنَةُ ٱسْتِجَابَةً لِمَا
 > يَقْتَضِيهِ ٱلِٱشْتِغَالُ وَفْقَ ٱلْمُقَارَبَةِ بِٱلْكَفَايَاتِ مِنْ تَمَشٍّ تَشْخِيصِيٍّ
@@ -943,31 +945,22 @@ pas** :
 | -------------------------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | يغيّر ترتيب عناصر الجملة الاسميّة            | و3    | **0** — mais la notion **est travaillée** : المبتدأ/الخبر apparaissent aux مذكّرات p.117, 121, 122, 127, 132, sous le bandeau « أميّز الوظائف بعضها من بعض » |
 | يغني الجملة الفعليّة ببعض المتمّمات ويسمّيها | و3    | **0** — mais **المفعول المطلق** est travaillé p.118, 119, 124, 129, 133, sous le même bandeau                                                                |
-| **يرسم التّاء في آخر الاسم**                 | و5    | **0, et rien ne le remplace** — voir ci-dessous                                                                                                              |
+| **يرسم التّاء في آخر الاسم**                 | و5    | le bandeau manque, mais la notion **est travaillée** p.153–154 et 158 — voir ci-dessous                                                                                                              |
 
-Les deux premiers sont une **compression de bandeau** : la مدوّنة fond les quatre objectifs de la
-و3 du guide en un seul (« أميّز الوظائف ») et les exercices, eux, sont bien là. Le troisième est
-d'une autre nature :
+Les trois sont une **compression de bandeau** : la مدوّنة fond ou tait l'objectif, et les exercices,
+eux, sont là.
 
-> 🔴 **« أرسم التّاء في آخر الاسم » n'est imprimé sur AUCUNE des 299 pages de `501604`.** Le
-> bandeau de sa و5 porte trois objectifs (علامة الإعراب · الواو والياء في ج.م.س · **الهمزة**) là
-> où le guide p.35 en porte quatre, le quatrième étant précisément celui-là. Et la notion n'est pas
-> non plus travaillée sans être nommée : **التاء المفتوحة · التاء في آخر · تاء الجمع · أرسم التاء**
-> rendent **0** sur `501604` en quatre graphies, et ne se trouvent que sur `101612` **p.103–104**
-> (la leçon 27) et son فهرس p.247.
+> ✅ **Corrigé le 2026-12-24, volume relu en entier à l'image.** Cette fiche affirmait que « أرسم
+> التّاء في آخر الاسم » et les الأسماء الخمسة n'étaient travaillés nulle part dans `501604`, et que
+> les leçons 25 et 27 n'y avaient aucune مذكّرة. **C'est faux** : la recherche décodée passait à côté.
 >
-> 🔴 **Même constat pour les الأسماء الخمسة** : l'expression n'est imprimée nulle part dans la
-> مدوّنة (elle l'est cinq fois dans `101612`, p.96–99 + فهرس). Les seules occurrences d'**أبوك**
-> et **أخوك** dans `501604` sont aux **p.215, 272, 295** — en pleine section الإنتاج الكتابيّ,
-> dans des textes narratifs, jamais comme paradigme. Les مذكّرات de la و5 (p.148–160) travaillent
-> **المثنّى, جمع المذكّر السالم, جمع المؤنّث السالم** et le **المضاف**, pas les Cinq Noms.
-> _(Les formes courtes **أبي · أبا · أخا** rendent 354, 561 et 114 « occurrences » : toutes sont
-> des **recollements** produits par la recherche sans espaces — « كتابا », « أبواب »… — et
-> aucune n'est un paradigme. Ouvertes et lues, cf. §7, limite 5.)_
+> - **التّاء** : p.153–154, ex. 9 (classer « مفردات تنتهي بتاء مربوطة | مفردات تنتهي بتاء مفتوحة »)
+>   et ex. 10 (verbes finissant par تاء) ; p.158, ex. 8.
+> - **أب / أخ** : p.159–160, ex. 3 à 5 (أختها / أخيها، أمّ / أبو، أخاها). L'expression « الأسماء
+>   الخمسة » n'est imprimée nulle part, et حم، فو، ذو n'y sont pas exercés.
 
-➡️ **Deux des 31 leçons du manuel élève (la 25 et la 27), toutes deux en و5, n'ont aucune مذكّرة
-dans le cahier de bord de la classe.** C'est un écart **interne au corpus CNP**, du même genre que
-celui trouvé en 5ᵉ (guide ⟂ manuels) — et il n'est **pas arbitré ici**.
+➡️ Il n'y a donc **pas de trou interne** au corpus CNP sur ces deux leçons : seulement un bandeau
+incomplet et une couverture partielle des الأسماء الخمسة.
 
 ## 2 octies. Le canal نصوص ouvert AU CORPS — `101611P00`, les 64 textes (2026-09-22)
 
@@ -1080,7 +1073,7 @@ Trois invariants relevés sur les 224 pages décodées, et ils se recoupent :
 
 - ~~**« أقرأ » apparaît exactement 64 fois** — une par texte, en tête de la consigne de lecture.~~
   **Faux au corps** (relecture à l'image du 2026-12-24) : le mot manque dans les textes sans
-  question et revient plusieurs fois dans des leçons. Le total 64 vient d'une coïncidence du décodage.
+  question et revient plusieurs fois dans des leçons. Ce comptage n'est donc pas un invariant.
 - **« أكتشف النصّ » : 52 occurrences. « أحلّل النصّ » : 52 occurrences.** Les deux rubriques vont
   par paire ; c'est le **gabarit d'une leçon de lecture**.
 - 64 − 52 = **12** — exactement les **6 textes ( للتقييم )** et les **6 textes ( للإدماج )**, un de
@@ -1212,8 +1205,9 @@ taisait — au premier chef **la leçon 26, désormais enseignée (section compl
   recopié (droits d'auteur des écrivains cités, §2 octies) ; les consignes d'écriture adaptent
   celles du manuel ou des épreuves officielles du guide (§2 quinquies), sans reprise littérale.
   Le **barème officiel** de la production écrite est enseigné tel quel (guide p.27, §3.4) :
-  الملاءمة 4 · سلامة بناء النّصّ 6 · التصرّف في نمط الكتابة 3 · ثراء اللّغة والطّرافة 4 ·
-  حسن العرض 3 = 20. La divergence du §2 sexies (6) est tranchée **pour le manuel** : و5 enseigne
+  الملاءمة 4 · سلامة بناء النّصّ 6 · التصرّف في نمط الكتابة **4** · ثراء اللّغة والطّرافة 4 ·
+  حسن العرض **2** = 20 _(corrigé le 2026-12-24, p.27 relue à l'image ; la fiche puis les chapitres
+  14 à 19 portaient 4+6+3+4+3)_. La divergence du §2 sexies (6) est tranchée **pour le manuel** : و5 enseigne
   « المقطع التّفسيريّ : الأسباب والنّتائج » (p.206), pas « ماذا أفعل لـ ؟ ».
 - **Contrôle.** Chaque chapitre a été audité par un agent indépendant (items re-résolus à
   l'aveugle, ordre unique des items `ordering`, fidélité au manuel) ; les écarts relevés (mode
@@ -1407,15 +1401,10 @@ C'est la leçon de méthode du lot : **une absence n'est valide que sur un corpu
 | « **NON ÉTABLI (d)** : que حم et فو soient absents de la leçon 25 — p.97–99 non lues » | 🟢 **RÉGLÉ, et dans l'autre sens.** `101612` **p.97**, encadré **أتعرّف وأستنتج** : « **عَلَامَاتُ إِعْرَابِ ٱلْأَسْمَاءِ ٱلْخَمْسَةِ : أَبٌ – أَخٌ – حَمٌ – فُو – ذُو** ». Le manuel enseigne **les cinq**. Le chapitre servi `11-3alamat-al-i3rab-bil-huruf`, qui enseigne « أبٌ · أخٌ · حَمٌ · فو · ذو », est donc **exactement fidèle au manuel élève** : il n'y a **aucun dépassement de borne**. C'est **le guide p.35** qui restreint à trois (« إعراب **بعض** الأسماء الخمسة (أب – أخ – ذو) ») — l'écart est guide ⟂ manuel, pas contenu ⟂ programme. **L'arbitrage annoncé pour Mohamed n'a plus lieu d'être.** _(p.99 donne en outre le tableau récapitulatif complet : المفرد · المثنّى · ج.م.السالم · ج.المؤنّث السالم · الأسماء الخمسة المضافة إلى غير المتكلّم · الأسماء الخمسة غير المضافة, avec علامة الرفع/النصب/الجرّ de chacun.)_ |
 | « **leçon 26** (الواو والياء في ج.م.السالم المضاف) **testée sans être enseignée** »    | 🟠 **INCHANGÉ, et la source non déclarée le confirme comme central.** `501604` consacre à cet objectif **13 pages** de مذكّرات (p.148–160, bandeau « أرسم الواو والياء في جمع المذكّر السالم »), et `101612` 3 pages (p.100–102). Le `cours.md` du ch. 11 n'énonce toujours la chute du نون qu'au **مثنّى**. Le trou reste à combler **par le cours du chapitre 11**, pas par un chapitre neuf.                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
-### E. Un écart INTERNE au corpus CNP — la مدوّنة ne couvre pas deux leçons du manuel
+### E. ~~Un écart INTERNE au corpus CNP~~ — levé le 2026-12-24
 
-Établi au §2 septies, rappelé ici parce que c'est un écart au même titre que les autres :
-**la leçon 25 (الأسماء الخمسة) et la leçon 27 (التاء المفتوحة في الجمع المؤنّث السّالم)**, toutes
-deux de la **و5**, **n'ont aucune مذكّرة dans `501604`** — et « يرسم التّاء في آخر الاسم », objectif
-imprimé de la table p.35 du guide, n'est imprimé sur **aucune** des 299 pages de la مدوّنة.
-**Non arbitré** : cela ne retire rien au programme (le manuel élève, lui, les enseigne), mais cela
-signifie qu'un chapitre qui voudrait s'appuyer sur les exercices de la مدوّنة pour ces deux
-notions **n'y trouvera rien**.
+La مدوّنة travaille bien la تاء finale (p.153–154, 158) et أب / أخ (p.159–160) : l'écart affirmé ici
+venait d'une recherche sur le texte décodé (§ 2 septies).
 
 ## 6. Incertitudes / à revérifier
 
@@ -1578,7 +1567,7 @@ sur les 899 pages, hors points de conduite du فهرس et signes `+ = <`.
 > **B.** `501604P00` **p.3 (image)**, رصيد المدوّنة : « **تَتَأَلَّفُ ٱلْمُدَوَّنَةُ مِنِ ٱثْنَتَيْنِ وَسَبْعِينَ مُذَكِّرَةً** » + tableau 4 lignes × 3 colonnes, **chaque cellule = 6**. Et la phrase qui fixe son rôle : « **وَقَدْ حَرَصْنَا عَلَى أَنْ تُسَايِرَ هَذِهِ ٱلْمُذَكِّرَاتُ تَرْتِيبَ ٱلدُّرُوسِ وَٱلْكَفَايَاتِ ٱلْمَنْصُوصِ عَلَيْهَا بِكِتَابَيِ ٱلتِّلْمِيذِ** ». Offset imprimé↔PDF **= 0**.
 > **C.** `501604P00` **p.94 (image)** : bandeau « **العربيّة · 6 · الوحدة الأولى · استعمال قواعد اللّغة · المذكّرة الأساسيّة** » + les deux objectifs, lus à l'image sans ajout de vocalisation : « **أميّز الأسماء النّكرة من الأسماء المعارف** » et « **أصرّف الفعل الثلاثيّ مجرّدا ومزيدا في الماضي والمضارع والأمر** » ; textes-supports **عبد المجيد عطيّة، المنبت** et **يوسف الشاروني، بتصرّف** ; en-têtes de tableau **اسم معرّف بأل · اسم علم · اسم معرّف بالإضافة**, puis **اسم معرّف بالإضافة إلى ضمير / إلى اسم معرّف بأل / إلى اسم علم**.
 > **D.** `501604P00` **découpage** : القراءة **PDF 6–92** · استعمال قواعد اللّغة **93–178** · الإنتاج الكتابيّ **179–296** · les trois فهارس **297 · 298 · 299**. Ordre invariant dans chaque unité : **الأساسيّة → العلاجيّة م1 → العلاجيّة م2 → التميّز**.
-> **E.** 🔴 `501604P00` — « **أرسم التّاء في آخر الاسم** » (هدف مميّز de la table p.35, و5) : **0 sur les 299 pages**, en 4 graphies (`التاء المفتوحة` · `التاء في اخر` · `تاء الجمع` · `ارسم التاء`) ; ne se trouve que sur `101612` **p.103–104** et son فهرس p.247. Idem « **الأسماء الخمسة** » : **0** dans la مدوّنة, **5 pages** dans `101612` (p.96–99 + فهرس). Les seules occurrences d'**أبوك**/**أخوك** dans la مدوّنة sont **p.215, 272, 295**, en texte narratif de la section إنتاج.
+> **E.** `501604P00` — « أرسم التّاء في آخر الاسم » (p.35, و5) : bandeau absent, notion travaillée **p.153–154** (ex. 9–10) et **p.158** (ex. 8) ; أب / أخ **p.159–160** (ex. 3–5), sans l'expression « الأسماء الخمسة ». _(Corrigé le 2026-12-24 : cette ancre disait 0.)_
 > **F.** 🟢 `101612P00` **p.97**, encadré **أتعرّف وأستنتج** (image) : « **عَلَامَاتُ إِعْرَابِ ٱلْأَسْمَاءِ ٱلْخَمْسَةِ : أَبٌ – أَخٌ – حَمٌ – فُو – ذُو** ». Le manuel enseigne **les cinq** → le chapitre `11-3alamat-al-i3rab-bil-huruf` est **fidèle**, et c'est le **guide p.35** (« إعراب بعض الأسماء الخمسة (أب – أخ – ذو) ») qui restreint. Le point (d) « NON ÉTABLI » du §2 sexies est refermé.
 > **G.** `101611P00` — invariants mesurés sur les 224 pages décodées : « **أقرأ** » **64 fois** (un par texte) ; « **أكتشف النصّ** » **52 fois** et « **أحلّل النصّ** » **52 fois** ⟶ **52 leçons + 6 textes ( للتقييم ) + 6 textes ( للإدماج ) = 64**. فهرس ص 220–222 relu à l'image : 64 titres + 64 auteurs + 64 pages (§2 octies).
 > **H.** 🔴 Canal نصوص **non servi** : **0** sur `content/arabic-6eme/` en **28 graphies** (métalangage de lecture, les six types de passage en forme longue et en mot isolé, têtes de rubrique, et **9 auteurs de l'anthologie**), sur texte **dévocalisé** avec **frontières de mot arabes**. ⚠️ Corrige le §2 sexies, qui donnait `السّرد` **1** : avec frontières de mot c'est **0** (l'occurrence était « موسم السّردينة », un sous-mot).
@@ -1587,7 +1576,7 @@ sur les 899 pages, hors points de conduite du فهرس et signes `+ = <`.
 2. **Progression « استعمال قواعد اللّغة » sur 6 unités** (table p.35 / PDF 35, **relue cellule par cellule le 2026-09-19**) : و1 = **الاسم المعرّف بالإضافة + ضمائر الجرّ + ضمائر النّصب المتّصلة** ⟂ **تصريف المضاعف : المضارع المنصوب، المضارع المجزوم، الأمر** ; و2 = **صيغ النّاقص (الماضي + المضارع مرفوع-منصوب-مجزوم + الأمر)** ⟂ **رسم التّنوين + الأسماء المقصورة النّكرة** ; و3 = **تقديم الخبر على المبتدإ + تقديم خبر النّاسخ + المصدر من الثلاثيّ المزيد + المفعول المطلق** ⟂ **الهمزة المتطرّفة** ; و4 = **اسم الفاعل/المفعول من المضاعف ومن النّاقص مجرّدا** ⟂ **الهمزة المتوسّطة** ; و5 = **إعراب المثنّى/ج.م.السالم/ج.مؤ.السالم/الأسماء الخمسة** ⟂ **الواو والياء في ج.م.السالم المضاف + تاء جمع المؤنّث السّالم** ; و6 = **المركّب التّمييزيّ + الموصوليّ** ⟂ **اسم الفاعل/المفعول من المزيد**. _(⟂ sépare les **deux lignes** que la table donne à chaque unité. C'est LA colonne vertébrale du scope grammatical 6ème.)_
 3. **القرائن + الإعراب** (p.13 / PDF 13) : « **الإعراب = تغيّر أواخر الكلم لتغيّر المعاني النّحويّة (الفاعليّة، المفعوليّة، الإضافة)** » ; القرائن اللفظيّة = **الإعراب / الرتبة / المطابقة / الصِّيغة** ، والمعنويّة تتضافر معها ; المطابقة **تامّة** بين النّعت والمنعوت، **جزئيّة** بين الفعل والفاعل.
 4. **أوزان الفعل الثلاثيّ المزيد** (table الوزن/المصدر/المثال, p.15 / PDF 15) : بحرف **أفعل/فاعل/فعّل** (إكرام، مساهمة، تسليم) ؛ بحرفين **تفعّل/تفاعل/انفعل/افتعل/افعلّ** (تردّد، تناسُب، انكسار، اشتياق، احمرار) ؛ بثلاثة أحرف **استفعل** (استقبال، استقالة). Et **علامات الإعراب بالحروف** : المثنّى، الجمعان السالمان، الأسماء الخمسة — p.16.
-5. **حجم النصوص — 6ème** (tableau par année, p.28 / PDF 28) : **نص قصير أقلّ من 250 مفردة · متوسّط من 250 إلى 349 · طويل أكثر من 350** ; **سلّم التملّك** : تميّز (++++) جيّد جدّا / أقصى (+++) جيّد / أدنى (++) مقبول / دون الأدنى (–) / انعدام (––) غير مقبول. (Écart noté : شبكات الإصلاح p.29–31 titrées < 200 / 200–249 / > 250.)
+5. **حجم النصوص — 6ème** (tableau par année, p.28 / PDF 28) : **نص قصير أقلّ من 250 مفردة · متوسّط من 250 إلى 349 · طويل أكثر من 350** ; **سلّم التملّك** : تميّز (+/+++) جيّد جدّا / أقصى (+++) جيّد / أدنى (++−) مقبول / دون الأدنى (+−−) / انعدام (−−−) غير مقبول. (Écart noté : شبكات الإصلاح p.29–31 titrées < 200 / 200–249 / > 250.)
 6. **Manuels élèves = même édition que le guide** (pages de titre, **400 dpi**) : `101611P00` et `101612P00` portent **les cinq mêmes auteurs** et **les trois mêmes évaluateurs** que `501603`, **aucune équipe de تنقيح**, **aucun superviseur**, **aucune مقدّمة** (p.2 = la seule ligne « جميع الحقوق محفوظة للمركز الوطني البيداغوجي »). ⇒ la refonte de **septembre 2006**, qui vise « **المرحلة الإعداديّة** », **ne touche pas la 6ᵉ** — contrairement aux trois niveaux du collège, dont les manuels portent une équipe de تنقيح que leurs guides n'ont pas.
 7. **فهرس de `101612`** (p.246–248 / PDF 246–248, relu à **200 dpi**) : **القسم الأوّل : استعمال قواعد اللّغة = 31 leçons** (1 الاسم المعرّف بالإضافة p.3 → 31 اسم المفعول من الفعل المزيد p.120) ; **القسم الثّاني : الإنتاج الكتابيّ = 24 leçons** (p.125 → 220) ; **القسم الثّالث : أنشطة الإدماج = 6** (une par unité, p.225 → 241). Les 31 leçons de قواعد concordent **une à une et dans l'ordre** avec la table p.35 du guide, et couvrent **les 13 chapitres** de `content/arabic-6eme/` — **0 ⬆️, 0 ⛔** (§2 sexies).
 8. **Divergence guide ↔ manuel sur le 4ᵉ مقطع تفسيريّ** : le guide p.36 (و5) annonce « **ماذا أفعل لـ ؟** » ; le manuel imprime, p.206 (PDF 206, lue à l'image), « **الـدّرس 20 — ٱلْمَقْطَعُ ٱلتَّفْسِيرِيُّ : ٱلْأَسْبَابُ وَٱلنَّتَائِجُ** », bandeau « أنتج نصّا سرديّا أغنيه بمقاطع تفسيريّة ». **Non arbitré.** Deux autres écarts de composition, au bénéfice du manuel : il imprime **الأطراف** là où le guide compose **الأطرف** (coquille déjà signalée au §2), et **خالد التمزرطي** là où le guide compose **خالد التّهزرطي**.
