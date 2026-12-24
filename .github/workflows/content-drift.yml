@@ -345,11 +345,11 @@ jobs:
   #
   # - Jamais de `subjects` vide : ce serait tout le corpus (~45 min de charge).
   # - Plus de 20 sujets d'un coup : on s'arrête et on le dit, la charge se décide.
-  # - Un run neuf annule celui qui ATTENDAIT dans le groupe `apply-content-prod`. C'est
-  #   sans perte ici : la liste est recalculée sur l'état entier, donc le run neuf couvre
-  #   tout ce que l'annulé allait publier. Un run EN COURS n'est jamais interrompu.
-  # - Pas de boucle : apply-content rappelle cette garde avec `publier=false`, et
-  #   seulement après un succès. Un échec reste rouge, repris au prochain merge ou au cron.
+  # - Un run d'apply-content en cours ou en attente ⇒ on ne lance rien : il ne journalise
+  #   qu'à la fin, ses sujets paraissent donc encore en retard et seraient réécrits pour
+  #   rien (vécu le 2026-12-24, dix sujets en double). À sa fin il rappelle cette garde.
+  # - Pas de boucle : après un succès, apply-content ne demande de publier que si `main` a
+  #   avancé pendant le run. Un échec reste rouge, repris au prochain merge ou au cron.
   publier:
     name: Publier les sujets en retard
     needs: drift
@@ -372,6 +372,12 @@ jobs:
           fi
           if [ "${NB}" -gt 20 ]; then
             echo "::warning title=Publication non lancée::${NB} sujets en retard (> 20) : à publier par lots, hors des heures d'usage."
+            exit 0
+          fi
+          ACTIFS="$(gh api "repos/${GH_REPO}/actions/workflows/apply-content.yml/runs?per_page=30" \
+            --jq '[.workflow_runs[] | select(.status != "completed")] | length')"
+          if [ "${ACTIFS}" -gt 0 ]; then
+            echo "Une publication tourne ou attend déjà : elle rappellera cette garde à sa fin."
             exit 0
           fi
           gh workflow run apply-content.yml --ref main -f subjects="${SLUGS}" -f dry_run=false
