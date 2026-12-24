@@ -1,0 +1,175 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Raisonner sur les documents",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Données d'illustration : on expose au VIH trois cultures, puis on dose les nouveaux virus. Des LT4 : beaucoup. Des LT8 : aucun. Des LT4 dont le CD4 est masqué par un anticorps : aucun. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le virus infecte tout lymphocyte T, quel que soit son récepteur",
+          "misconceptionTag": "bio.vih.cellule-cible-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Le virus infecte surtout les LT8, qu'il empêche de se multiplier",
+          "misconceptionTag": "bio.vih.cellule-cible-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Le virus a besoin d'un CD4 accessible pour infecter la cellule"
+        },
+        {
+          "id": "d",
+          "text": "L'anticorps ajouté détruit les virus avant tout contact"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seuls les LT4 au CD4 libre produisent des virus : la différence entre la 1re et la 3e culture est l'accès à CD4. L'anticorps masque ici un récepteur de la cellule, il ne vise pas le virus.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Allergie ou sida : quelles affirmations sont justes ? Coche toutes les réponses justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans l'allergie, la réaction immunitaire est excessive"
+        },
+        {
+          "id": "b",
+          "text": "Au stade sida, la réponse immunitaire est insuffisante"
+        },
+        {
+          "id": "c",
+          "text": "Dans les deux cas, les anticorps sont absents"
+        },
+        {
+          "id": "d",
+          "text": "Les maladies opportunistes sont des allergies"
+        },
+        {
+          "id": "e",
+          "text": "Le premier contact avec un allergène sensibilise l'organisme"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "L'allergie est un excès, préparé par la sensibilisation ; le sida un manque. L'allergie repose sur des IgE bien présentes, et les maladies opportunistes sont des infections ou des cancers, non des allergies.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un porteur du VIH a beaucoup d'anticorps anti-VIH, et pourtant le virus persiste. Quelle explication convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des virus restent cachés dans les cellules sous forme de provirus"
+        },
+        {
+          "id": "b",
+          "text": "Les anticorps anti-VIH se fixent sur les LT8 au lieu du virus"
+        },
+        {
+          "id": "c",
+          "text": "Les anticorps anti-VIH sont en réalité de nouveaux antigènes apportés par le virus"
+        },
+        {
+          "id": "d",
+          "text": "Les anticorps suffisent, et le virus observé n'est qu'un débris",
+          "misconceptionTag": "bio.vih.anticorps-pris-pour-protection"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les anticorps agissent dans les liquides de l'organisme ; ils n'atteignent pas l'ADN viral intégré aux chromosomes des cellules cibles, qui peut produire de nouveaux virus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dosages d'illustration. P : virus présent, pas d'anticorps anti-VIH, LT4 normaux. Q : virus présent, anticorps présents, LT4 normaux. R : virus abondant, anticorps rares, LT4 effondrés. Qui peut transmettre le virus sans traitement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q et R seulement, car P n'a aucun anticorps",
+          "misconceptionTag": "bio.vih.absence-anticorps-prise-pour-absence-virus"
+        },
+        {
+          "id": "b",
+          "text": "R seulement, car lui seul est au stade sida",
+          "misconceptionTag": "bio.vih.porteur-sans-symptome-non-contagieux"
+        },
+        {
+          "id": "c",
+          "text": "P seul, car les anticorps de Q et R les protègent",
+          "misconceptionTag": "bio.vih.anticorps-pris-pour-protection"
+        },
+        {
+          "id": "d",
+          "text": "Les trois, car le virus est présent chez chacun"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ce qui compte pour la transmission est la présence du virus. P, dont les anticorps ne sont pas encore apparus, peut déjà le transmettre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au stade sida, la quantité d'anticorps anti-VIH diminue alors que le virus augmente. Quelle cause principale proposer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le VIH détruit les LB en se fixant sur leur CD4",
+          "misconceptionTag": "bio.vih.cellule-cible-confondue"
+        },
+        {
+          "id": "b",
+          "text": "La perte des LT4 prive les LB de l'aide pour proliférer"
+        },
+        {
+          "id": "c",
+          "text": "Les LB produisent leurs anticorps sans recevoir la moindre aide",
+          "misconceptionTag": "bio.immun.cooperation-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Le virus transforme peu à peu les anticorps en antigènes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les LB ne sont pas la cible du virus. Sans LT4, et donc sans leurs interleukines, la prolifération et la différenciation en plasmocytes deviennent très faibles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une femme enceinte porte le VIH. Un traitement réduit fortement la quantité de virus dans son sang. Quelle prévision est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le risque pour l'enfant baisse, car la mère est guérie"
+        },
+        {
+          "id": "b",
+          "text": "Le risque reste le même, puisqu'elle demeure séropositive",
+          "misconceptionTag": "bio.vih.seropositif-confondu-avec-malade"
+        },
+        {
+          "id": "c",
+          "text": "Le risque pour l'enfant baisse, mais la mère garde le virus"
+        },
+        {
+          "id": "d",
+          "text": "Le risque disparaît sans suivi, car elle n'a pas de symptôme",
+          "misconceptionTag": "bio.vih.porteur-sans-symptome-non-contagieux"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Moins de virus dans le sang signifie moins de risque de transmission. Le traitement bloque la multiplication sans éliminer le provirus, et le suivi médical reste nécessaire.",
+      "difficulty": 3
+    }
+  ]
+}
