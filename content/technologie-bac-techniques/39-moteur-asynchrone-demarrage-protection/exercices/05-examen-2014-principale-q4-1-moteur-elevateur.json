@@ -1,0 +1,182 @@
+{
+  "title": "🏛️ Bac 2014 principale · Élévateur à godets ⭐⭐⭐ : choisir le moteur et compléter la puissance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Stockage de blé (bac 2014, principale). L'élévateur à godets exige un moteur M2 tournant à environ 710 tr/min avec un couple utile proche de 28 N·m.\nMoteurs proposés (type : Pu, vitesse, couple Tu, courant In) :\nFLS 100 LK : 1,1 kW, 720 tr/min, 14,6 N·m, 3,8 A\nFLS 112 M : 1,5 kW, 725 tr/min, 19,8 N·m, 4,8 A\nFLS 132 S : 2,2 kW, 715 tr/min, 29,4 N·m, 7,2 A\nFLS 132 M : 3 kW, 705 tr/min, 40,6 N·m, 9,1 A\nQuel type choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FLS 112 M"
+        },
+        {
+          "id": "b",
+          "text": "FLS 132 S"
+        },
+        {
+          "id": "c",
+          "text": "FLS 132 M"
+        },
+        {
+          "id": "d",
+          "text": "FLS 100 LK"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut un couple au moins égal à 28 N·m à une vitesse voisine de 710 tr/min : le FLS 132 S offre 29,4 N·m à 715 tr/min. Le 112 M n'a que 19,8 N·m et le 132 M est surdimensionné.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Stockage de blé (bac 2014, principale). L'élévateur à godets exige un moteur M2 tournant à environ 710 tr/min avec un couple utile proche de 28 N·m.\nMoteurs proposés (type : Pu, vitesse, couple Tu, courant In) :\nFLS 100 LK : 1,1 kW, 720 tr/min, 14,6 N·m, 3,8 A\nFLS 112 M : 1,5 kW, 725 tr/min, 19,8 N·m, 4,8 A\nFLS 132 S : 2,2 kW, 715 tr/min, 29,4 N·m, 7,2 A\nFLS 132 M : 3 kW, 705 tr/min, 40,6 N·m, 9,1 A\nPour le moteur qui convient, quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa puissance utile nominale vaut 2,2 kW"
+        },
+        {
+          "id": "b",
+          "text": "Son courant nominal vaut 7,2 A"
+        },
+        {
+          "id": "c",
+          "text": "Sa puissance utile nominale vaut 3 kW"
+        },
+        {
+          "id": "d",
+          "text": "Son courant nominal vaut 4,8 A"
+        },
+        {
+          "id": "e",
+          "text": "Son couple nominal dépasse 28 N·m"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Le moteur retenu fournit 29,4 N·m à 715 tr/min : sa puissance utile est de 2,2 kW et son courant nominal de 7,2 A. Les valeurs 3 kW et 4,8 A appartiennent à d'autres lignes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2, qui doit tourner à environ 710 tr/min, est branché au réseau 230 V / 400 V, 50 Hz. Combien de pôles possède son stator ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "La vitesse de synchronisme juste au-dessus de 710 tr/min est 750 tr/min : p = 50 × 60 / 750 = 4 paires, soit 8 pôles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Stockage de blé (bac 2014, principale). La plaque signalétique du moteur M2 porte « 400 V / 690 V ». Il est branché au réseau triphasé 230 V / 400 V. Quel couplage des enroulements du stator faut-il réaliser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étoile"
+        },
+        {
+          "id": "b",
+          "text": "Étoile puis barrettes du triangle ajoutées"
+        },
+        {
+          "id": "c",
+          "text": "Aucun, les six bornes restent libres"
+        },
+        {
+          "id": "d",
+          "text": "Triangle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un enroulement supporte 400 V, qui est la tension composée du réseau : couplage triangle.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Stockage de blé (bac 2014, principale). Le moteur M2 tourne dans un seul sens. Son circuit de puissance comporte Q, F et KM1 entre le réseau L1, L2, L3 et le moteur. Range, du réseau vers le moteur, les éléments traversés par le courant.<svg viewBox=\"0 0 200 250\"><title>Circuit de puissance à compléter : trois emplacements entre le réseau et le moteur</title><polyline points=\"90 20 90 40\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90 70 90 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90 125 90 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90 180 90 205\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"45\" y=\"40\" width=\"90\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"60\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(1)</text><rect x=\"45\" y=\"95\" width=\"90\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"115\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(2)</text><rect x=\"45\" y=\"150\" width=\"90\" height=\"30\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"170\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">(3)</text><rect x=\"45\" y=\"205\" width=\"90\" height=\"35\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"227\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">M 3~</text><text x=\"90\" y=\"14\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">L1 L2 L3 (trois fils)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM1"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur M2"
+        },
+        {
+          "id": "c",
+          "text": "Le sectionneur porte-fusibles Q"
+        },
+        {
+          "id": "d",
+          "text": "Le relais thermique F"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Sur la figure, les emplacements (1), (2), (3) reçoivent Q, puis KM1, puis F, avant le moteur.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Stockage de blé (bac 2014, principale). Le circuit de puissance du moteur M2 comporte Q, F et KM1. Associe chaque repère à sa fonction.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Q"
+        },
+        {
+          "id": "l2",
+          "text": "F"
+        },
+        {
+          "id": "l3",
+          "text": "KM1"
+        },
+        {
+          "id": "r1",
+          "text": "Établir et couper l'alimentation du moteur à distance"
+        },
+        {
+          "id": "r2",
+          "text": "Isoler l'installation et porter les fusibles contre les courts-circuits"
+        },
+        {
+          "id": "r3",
+          "text": "Protéger le moteur contre les surcharges"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Q est le sectionneur porte-fusibles, F le relais thermique et KM1 le contacteur.",
+      "difficulty": 3
+    }
+  ]
+}

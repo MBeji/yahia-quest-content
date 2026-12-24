@@ -1,0 +1,122 @@
+{
+  "title": "🏛️ Bac 2013 principale · portail de parking ⭐⭐ : mesure du courant et détection d'obstacle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "manuel": {
+    "pages": "208-214, 234",
+    "items": [
+      "Schéma équivalent",
+      "Constante du moteur"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Portail de parking : le moteur M1, à excitation indépendante, de résistance d'induit Ra = 0,3 Ω, est alimenté sous U = 24 V à travers une résistance Rh placée en série, vers la masse. Par quoi remplace-t-on le moteur M1 seul dans le schéma, en régime établi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La résistance Ra en parallèle avec la f.c.é.m E'"
+        },
+        {
+          "id": "b",
+          "text": "La résistance Ra en série avec la f.c.é.m E'"
+        },
+        {
+          "id": "c",
+          "text": "La résistance Rh en série avec la tension U"
+        },
+        {
+          "id": "d",
+          "text": "La résistance Ra seule, sans f.c.é.m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le schéma équivalent de l'induit est sa résistance Ra en série avec la f.c.é.m E'. Rh est un composant extérieur au moteur, placé en série avec lui.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Portail de parking : le moteur M1, à excitation indépendante, de résistance d'induit Ra = 0,3 Ω, est alimenté sous U = 24 V à travers une résistance Rh placée en série, vers la masse. La résistance totale vaut R = Ra + Rh = 0,5 Ω. Le moteur absorbe I = 8 A et tourne à 2500 tr/min. Que vaut K dans E' = K × n, en V par tr/min ?",
+      "answerKey": {
+        "value": 0.008,
+        "tolerance": 0.0001,
+        "unit": "V/(tr/min)"
+      },
+      "explanation": "E' = U − R × I = 24 − 0,5 × 8 = 20 V, donc K = E' / n = 20 / 2500 = 0,008 V par tr/min.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Portail de parking : un A.L.I. reçoit sur son entrée + la tension Ve+ prise aux bornes de la résistance Rh, en série avec le moteur M1, et sur son entrée − la tension Ve− prise aux bornes de R2 dans un diviseur R1-R2 alimenté sous Vs = 12 V. Avec Rh = 0,2 Ω et un courant moteur I = 8 A, que vaut Ve+, en volts ?",
+      "answerKey": {
+        "value": 1.6,
+        "tolerance": 0.02,
+        "unit": "V"
+      },
+      "explanation": "La résistance Rh est traversée par le courant du moteur : Ve+ = Rh × I = 0,2 × 8 = 1,6 V. Cette tension est l'image du courant.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Portail de parking : un A.L.I. reçoit sur son entrée + la tension Ve+ prise aux bornes de la résistance Rh, en série avec le moteur M1, et sur son entrée − la tension Ve− prise aux bornes de R2 dans un diviseur R1-R2 alimenté sous Vs = 12 V. Les entrées de l'A.L.I. ne consomment aucun courant. Quelle est l'expression de Ve−, R2 étant placée entre l'entrée − et la masse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ve− = Vs × R1 / (R1 + R2)"
+        },
+        {
+          "id": "b",
+          "text": "Ve− = Vs × R2 / R1"
+        },
+        {
+          "id": "c",
+          "text": "Ve− = Vs × (R1 + R2) / R2"
+        },
+        {
+          "id": "d",
+          "text": "Ve− = Vs × R2 / (R1 + R2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "R1 et R2 sont traversées par le même courant Vs / (R1 + R2) ; la tension aux bornes de R2 vaut donc Vs × R2 / (R1 + R2).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Portail de parking : un A.L.I. reçoit sur son entrée + la tension Ve+ prise aux bornes de la résistance Rh, en série avec le moteur M1, et sur son entrée − la tension Ve− prise aux bornes de R2 dans un diviseur R1-R2 alimenté sous Vs = 12 V. On donne R1 = 1 kΩ. À quelle valeur, en ohms, faut-il régler R2 pour obtenir Ve− = 2 V ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "2 = 12 × R2 / (1000 + R2) donne 2000 + 2 × R2 = 12 × R2, soit R2 = 200 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Portail de parking : un A.L.I. reçoit sur son entrée + la tension Ve+ prise aux bornes de la résistance Rh, en série avec le moteur M1, et sur son entrée − la tension Ve− prise aux bornes de R2 dans un diviseur R1-R2 alimenté sous Vs = 12 V. L'A.L.I. n'a pas de contre-réaction et sa sortie sert d'information d'obstacle. Quelle fonction assure-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparer l'image du courant à un seuil"
+        },
+        {
+          "id": "b",
+          "text": "Amplifier l'image du courant proportionnellement"
+        },
+        {
+          "id": "c",
+          "text": "Recopier l'image du courant sans la modifier"
+        },
+        {
+          "id": "d",
+          "text": "Additionner l'image du courant et le seuil"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans contre-réaction, l'A.L.I. travaille en comparateur : sa sortie bascule selon le signe de Ve+ − Ve−. Un obstacle fait monter le courant, donc Ve+, au-delà du seuil Ve−.",
+      "difficulty": 2
+    }
+  ]
+}

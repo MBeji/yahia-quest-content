@@ -1,0 +1,182 @@
+{
+  "title": "Test de compréhension ⭐ : démarrer et protéger un moteur",
+  "questions": [
+    {
+      "prompt": "On alimente directement un moteur asynchrone triphasé. À quel moment le courant qu'il absorbe est-il le plus élevé, en fonctionnement normal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une fois la vitesse nominale atteinte, sous charge"
+        },
+        {
+          "id": "b",
+          "text": "Quand il tourne à vide, sans charge sur l'arbre"
+        },
+        {
+          "id": "c",
+          "text": "À la mise sous tension, rotor encore immobile"
+        },
+        {
+          "id": "d",
+          "text": "Juste après l'ouverture du circuit de commande"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant de démarrage, appelé rotor immobile, vaut plusieurs fois le courant nominal puis diminue avec la vitesse.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque appareil d'un départ moteur à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Sectionneur"
+        },
+        {
+          "id": "l2",
+          "text": "Cartouches fusibles"
+        },
+        {
+          "id": "l3",
+          "text": "Relais thermique"
+        },
+        {
+          "id": "l4",
+          "text": "Contacteur"
+        },
+        {
+          "id": "r1",
+          "text": "Détecter une surcharge lente"
+        },
+        {
+          "id": "r2",
+          "text": "Isoler l'installation pour intervenir"
+        },
+        {
+          "id": "r3",
+          "text": "Commander le moteur à distance"
+        },
+        {
+          "id": "r4",
+          "text": "Couper un court-circuit"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le sectionneur isole, les fusibles coupent les courts-circuits, le relais thermique suit les surcharges, le contacteur établit et coupe à distance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un circuit de commande à un seul sens de marche, quel élément garde la bobine KM1 alimentée après le relâchement du bouton « marche » S2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un contact NO 13-14 de KM1, en parallèle avec S2"
+        },
+        {
+          "id": "b",
+          "text": "Un contact NF 61-62 de KM1, en série avec S2"
+        },
+        {
+          "id": "c",
+          "text": "Le contact NF 95-96 du relais thermique F1"
+        },
+        {
+          "id": "d",
+          "text": "Un contact NO 13-14 de KM1, placé en série avec S2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'auto-maintien est un contact NO du contacteur placé en parallèle avec le bouton « marche ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un portique doit avancer et reculer avec un même moteur asynchrone triphasé, en démarrage direct. Que réalisent les deux contacteurs du circuit de puissance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le second coupe une phase parmi les trois du premier"
+        },
+        {
+          "id": "b",
+          "text": "Le second change le couplage étoile en triangle"
+        },
+        {
+          "id": "c",
+          "text": "Le second double la tension appliquée au moteur"
+        },
+        {
+          "id": "d",
+          "text": "Le second croise deux des trois phases du premier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Permuter deux phases inverse le sens du champ tournant, donc du rotor.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au démarrage direct, couplé en triangle, un moteur absorbe 39 A en ligne. Quel courant de ligne absorbe-t-il au démarrage en étoile sur le même réseau, en ampères ?",
+      "answerKey": {
+        "value": 13,
+        "unit": "A"
+      },
+      "explanation": "En étoile le courant de ligne est divisé par 3 : 39 / 3 = 13 A.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont vraies pour un démarrage étoile-triangle ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le courant de ligne est plus faible au démarrage qu'en direct"
+        },
+        {
+          "id": "b",
+          "text": "Le couple de démarrage est divisé par 3"
+        },
+        {
+          "id": "c",
+          "text": "Les enroulements sont d'abord couplés en étoile"
+        },
+        {
+          "id": "d",
+          "text": "On commence en triangle puis on termine en étoile"
+        },
+        {
+          "id": "e",
+          "text": "Il convient à tout moteur, quelle que soit sa plaque"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le courant de ligne et le couple sont réduits parce que chaque enroulement ne reçoit que la tension simple au démarrage. On commence en étoile et on finit en triangle, et seul un moteur prévu en triangle sur le réseau convient.",
+      "difficulty": 2
+    }
+  ]
+}

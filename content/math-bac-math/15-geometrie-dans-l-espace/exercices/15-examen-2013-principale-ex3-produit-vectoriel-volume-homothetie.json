@@ -1,0 +1,180 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 3 ⭐⭐⭐ : produit vectoriel, volumes de tétraèdres et homothétie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Quelles sont les composantes de IJ⃗ ∧ IK⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; −1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; 1 ; −1)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; −1 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "IJ⃗(−1 ; 0 ; 1) et IK⃗(0 ; −1 ; −1), d'où IJ⃗ ∧ IK⃗ = (0 + 1 ; 0 − 1 ; 1 − 0) = (1 ; −1 ; 1). Contrôle : ce vecteur a un produit scalaire nul avec IJ⃗ et avec IK⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Quelle est une équation cartésienne du plan (IJK) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + y + z − 2 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x − y + z − 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − y + z = 0"
+        },
+        {
+          "id": "d",
+          "text": "x − y − z = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La normale IJ⃗ ∧ IK⃗ = (1 ; −1 ; 1) donne x − y + z + d = 0, et I donne 1 − 1 + 0 + d = 0, d'où d = 0. Contrôle : J donne 0 − 1 + 1 = 0 et K donne 1 − 0 − 1 = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Soit S(1 ; −1 ; 1). Quel est le volume du tétraèdre SIJK ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "3/2",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "IS⃗ = (0 ; −2 ; 1) et (IJ⃗ ∧ IK⃗) . IS⃗ = 0 + 2 + 1 = 3. Le volume vaut |3| / 6 = 1/2. La valeur 3 est celle du parallélépipède, et 3/2 est le produit de l'aire de la base par la hauteur sans le tiers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Soit Δ la droite passant par I et parallèle à (JK), et M un point de Δ. Quel argument établit que MJ⃗ ∧ MK⃗ = IJ⃗ ∧ IK⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points M et I sont sur Δ, donc MJ⃗ = IJ⃗ et MK⃗ = IK⃗ : les deux produits ont les mêmes facteurs"
+        },
+        {
+          "id": "b",
+          "text": "Avec MJ⃗ = MI⃗ + IJ⃗ et MK⃗ = MI⃗ + IK⃗, il ne s'ajoute que MI⃗ ∧ (IK⃗ − IJ⃗) = 0⃗"
+        },
+        {
+          "id": "c",
+          "text": "Les triangles MJK et IJK ont la même base [JK] et la même aire, ce qui suffit à l'égalité des deux vecteurs"
+        },
+        {
+          "id": "d",
+          "text": "MI⃗ est colinéaire à JK⃗, donc MI⃗ ∧ IJ⃗ et MI⃗ ∧ IK⃗ sont nuls tous les deux, et il ne reste que IJ⃗ ∧ IK⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En développant (MI⃗ + IJ⃗) ∧ (MI⃗ + IK⃗), on obtient IJ⃗ ∧ IK⃗ + MI⃗ ∧ IK⃗ − MI⃗ ∧ IJ⃗, c'est-à-dire IJ⃗ ∧ IK⃗ + MI⃗ ∧ JK⃗. Comme (MI) est parallèle à (JK), MI⃗ ∧ JK⃗ = 0⃗. Deux aires égales ne donnent que l'égalité des normes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Soit S(1 ; −1 ; 1). Soit Δ la droite passant par I et parallèle à (JK), et M un point quelconque de Δ. Que vaut le volume du tétraèdre SMJK ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2 pour tout point M de Δ"
+        },
+        {
+          "id": "b",
+          "text": "Il croît avec la longueur IM, à partir de 1/2 en M = I"
+        },
+        {
+          "id": "c",
+          "text": "3/2 pour tout point M de Δ"
+        },
+        {
+          "id": "d",
+          "text": "1/2 en M = I seulement, car la hauteur issue de S varie ailleurs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M, J et K restent dans le plan (IJK) : la hauteur issue de S ne change pas. La droite Δ étant parallèle à (JK), le triangle MJK a la même aire que IJK. Le volume de SMJK est donc celui de SIJK : 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Soit S(1 ; −1 ; 1). Soit h l'homothétie de centre S et de rapport 2. Quelle est une équation de l'image P′ du plan P d'équation x − y + z = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − y + z − 3 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x − y + z + 6 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − y + z + 3 = 0"
+        },
+        {
+          "id": "d",
+          "text": "x − y + z = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "P′ est parallèle à P : x − y + z + d = 0. Il contient h(I), avec h(I) = S + 2 SI⃗ = (1 ; 3 ; −1). Alors 1 − 3 − 1 + d = 0, d'où d = 3. P′ se confondrait avec P seulement si S appartenait à P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère les points I(1 ; 1 ; 0), J(0 ; 1 ; 1) et K(1 ; 0 ; −1). Soit S(1 ; −1 ; 1). Soit M un point de la droite passant par I et parallèle à (JK), et h l'homothétie de centre S et de rapport 2. Le plan h((IJK)) coupe les demi-droites [SM), [SJ) et [SK) en M′, J′ et K′. Quel est le volume du solide MJKM′J′K′ ?\n<svg viewBox=\"0 0 280 270\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><title>Un tétraèdre de sommet S et de base M′J′K′, coupé par le plan (MJK)</title><line x1=\"130\" y1=\"20\" x2=\"30\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"20\" x2=\"150\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"20\" x2=\"250\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"200\" x2=\"150\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"250\" x2=\"250\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"200\" x2=\"250\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"80.0\" y1=\"110.0\" x2=\"140.0\" y2=\"135.0\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"135.0\" x2=\"190.0\" y2=\"102.5\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"110.0\" x2=\"190.0\" y2=\"102.5\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"130\" cy=\"20\" r=\"3\" fill=\"#0f172a\"/><text x=\"136\" y=\"16\" fill=\"#0f172a\">S</text><circle cx=\"80.0\" cy=\"110.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"64.0\" y=\"110.0\" fill=\"#0f172a\">M</text><circle cx=\"140.0\" cy=\"135.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"147\" y=\"152\" fill=\"#0f172a\">J</text><circle cx=\"190.0\" cy=\"102.5\" r=\"3\" fill=\"#0f172a\"/><text x=\"198.0\" y=\"102.5\" fill=\"#0f172a\">K</text><circle cx=\"30\" cy=\"200\" r=\"3\" fill=\"#0f172a\"/><text x=\"10\" y=\"206\" fill=\"#0f172a\">M′</text><circle cx=\"150\" cy=\"250\" r=\"3\" fill=\"#0f172a\"/><text x=\"146\" y=\"267\" fill=\"#0f172a\">J′</text><circle cx=\"250\" cy=\"185\" r=\"3\" fill=\"#0f172a\"/><text x=\"258\" y=\"191\" fill=\"#0f172a\">K′</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3/2"
+        },
+        {
+          "id": "c",
+          "text": "1/2",
+          "misconceptionTag": "math.mes.agrandissement-volume-non-cube"
+        },
+        {
+          "id": "d",
+          "text": "7/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M′, J′ et K′ sont les images de M, J et K par h. Le tétraèdre SMJK a pour volume 1/2, donc SM′J′K′ a pour volume 2³ × 1/2 = 4. Le solide cherché est la différence : 4 − 1/2 = 7/2. La valeur 4 est le tétraèdre entier, 3/2 multiplie le volume par 2² au lieu de 2³.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : chaînes de montages et pièges",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "134-141, 152-153",
+    "items": [
+      "Activités 4 à 8",
+      "Résumé (montages en régime linéaire)"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un capteur (Ve = 0,7 V) attaque un non inverseur à A.L.I. idéal (R1 = 1 kΩ vers la masse, R2 = 4 kΩ en réaction) de sortie U1. U1 entre sur e+ d'un différentiel (R1 = 10 kΩ, R2 = 20 kΩ des deux côtés) dont l'entrée e− reçoit 2 V. Alimentation ±12 V. Calculer la sortie finale, en volts.",
+      "answerKey": {
+        "value": 3,
+        "unit": "V"
+      },
+      "explanation": "U1 = (1 + 4/1) × 0,7 = 3,5 V, puis Vs = (20/10) × (3,5 − 2) = 3 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève étudie un différentiel idéal (R2/R1 = 3, alimentation ±12 V) avec 4 V sur e− et 1 V sur e+. Il écrit : « Vs = 3 × (4 − 1) = 9 V ». Quelle est l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rapport est faux : il faut (1 + R2/R1), donc Vs = 12 V"
+        },
+        {
+          "id": "b",
+          "text": "La soustraction est inversée : Vs = 3 × (1 − 4) = −9 V"
+        },
+        {
+          "id": "c",
+          "text": "La sortie est saturée : la valeur correcte est Vs = −12 V"
+        },
+        {
+          "id": "d",
+          "text": "Le diviseur sur e+ manque : la valeur correcte est Vs = 2,25 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On soustrait la tension qui passe par e− : Vs = (R2/R1)(V(entrée e+) − V(entrée e−)) = 3 × (1 − 4) = −9 V, dans ±12 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sommateur inverseur à A.L.I. idéal a R1 = 2 kΩ sur chaque entrée et R2 = 10 kΩ en réaction, sous ±12 V. Avec Ve1 = 1,6 V, quelle est la plus grande valeur positive de Ve2 sans saturation, en volts ?",
+      "answerKey": {
+        "value": 0.8,
+        "tolerance": 0.01,
+        "unit": "V"
+      },
+      "explanation": "Il faut 5 × (1,6 + Ve2) ≤ 12, soit 1,6 + Ve2 ≤ 2,4 : Ve2 = 0,8 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Sur un non inverseur à A.L.I. idéal non saturé, R1 est fixe et R2 réglable. Quelles affirmations sont vraies ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec R2 = 0, le montage se comporte comme un suiveur"
+        },
+        {
+          "id": "b",
+          "text": "Le gain reste au moins égal à 1 quel que soit R2"
+        },
+        {
+          "id": "c",
+          "text": "On peut atténuer le signal en prenant R2 très petite"
+        },
+        {
+          "id": "d",
+          "text": "Doubler R2 double exactement le gain"
+        },
+        {
+          "id": "e",
+          "text": "Les potentiels de e+ et de e− restent égaux"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Av = 1 + R2/R1 vaut 1 pour R2 = 0 et ne descend jamais sous 1, donc pas d'atténuation. Doubler R2 ne double que la partie R2/R1. La réaction négative impose Vd = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut Vs = 2 · Ve1 + 5 · Ve2 (A.L.I. idéaux, non saturés). Quel montage convient, sachant qu'on fait suivre un sommateur inverseur (R2 = 10 kΩ) d'un inverseur de gain −1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Résistance de 2 kΩ pour Ve1 et de 5 kΩ pour Ve2"
+        },
+        {
+          "id": "b",
+          "text": "Résistance de 20 kΩ pour Ve1 et de 50 kΩ pour Ve2"
+        },
+        {
+          "id": "c",
+          "text": "Résistance de 8 kΩ pour Ve1 et de 5 kΩ pour Ve2"
+        },
+        {
+          "id": "d",
+          "text": "Résistance de 5 kΩ pour Ve1 et de 2 kΩ pour Ve2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La sortie du sommateur est −(10/Ra · Ve1 + 10/Rb · Ve2) et le second inverseur change le signe. 10/Ra = 2 donne Ra = 5 kΩ, 10/Rb = 5 donne Rb = 2 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un convertisseur courant-tension (A.L.I. idéal, R = 120 kΩ, e+ à la masse) reçoit Ie = 25 µA vers e−. Sa sortie U attaque un inverseur (R1 = 10 kΩ, R2 = 30 kΩ). Tous sont alimentés sous ±15 V. Calculer la sortie de l'inverseur, en volts.",
+      "answerKey": {
+        "value": 9,
+        "unit": "V"
+      },
+      "explanation": "U = −120 000 × 0,000025 = −3 V, puis l'inverseur donne −(30/10) × (−3) = 9 V.",
+      "difficulty": 3
+    }
+  ]
+}

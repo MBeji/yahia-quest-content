@@ -1,0 +1,220 @@
+{
+  "title": "⭐ Exercice : appareils et démarrage direct",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "186-189, 201",
+    "items": [
+      "Activité 6 (questions 2 et 3)",
+      "Activité 7 (un sens de marche)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Dans un circuit de commande de moteur, pourquoi le bouton d'arrêt d'urgence est-il un contact à ouverture (NF) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'appui ferme le chemin et court-circuite la bobine"
+        },
+        {
+          "id": "b",
+          "text": "Au repos il est ouvert et économise le courant"
+        },
+        {
+          "id": "c",
+          "text": "Il alimente la bobine tant qu'on le maintient enfoncé"
+        },
+        {
+          "id": "d",
+          "text": "L'appui ouvre le chemin et coupe la bobine"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un contact NF laisse passer au repos ; l'appui ouvre le circuit et la bobine retombe.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans la commande d'un moteur, associe chaque repère à l'élément qu'il désigne.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "S1"
+        },
+        {
+          "id": "l2",
+          "text": "S2"
+        },
+        {
+          "id": "l3",
+          "text": "A1-A2"
+        },
+        {
+          "id": "l4",
+          "text": "13-14"
+        },
+        {
+          "id": "l5",
+          "text": "95-96"
+        },
+        {
+          "id": "r1",
+          "text": "Contact auxiliaire NO du contacteur"
+        },
+        {
+          "id": "r2",
+          "text": "Contact NF du relais thermique"
+        },
+        {
+          "id": "r3",
+          "text": "Bouton poussoir « marche »"
+        },
+        {
+          "id": "r4",
+          "text": "Bouton poussoir « arrêt »"
+        },
+        {
+          "id": "r5",
+          "text": "Bornes de la bobine du contacteur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r5"
+          ],
+          [
+            "l4",
+            "r1"
+          ],
+          [
+            "l5",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "S1 et S2 sont les boutons d'arrêt et de marche, A1-A2 alimente la bobine, 13-14 est le contact auxiliaire NO et 95-96 le contact NF du relais.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le moteur d'un tapis force longtemps et le relais thermique F1 déclenche. Comment le moteur est-il mis hors tension ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses lames coupent elles-mêmes les trois fils du moteur"
+        },
+        {
+          "id": "b",
+          "text": "Son contact 95-96 s'ouvre et la bobine du contacteur retombe"
+        },
+        {
+          "id": "c",
+          "text": "Son contact 97-98 s'ouvre et la bobine du contacteur retombe"
+        },
+        {
+          "id": "d",
+          "text": "Il fait fondre les cartouches fusibles du sectionneur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le relais thermique agit sur la commande : son contact NF 95-96 s'ouvre, le contacteur retombe. Le 97-98 se ferme, lui, pour signaler le défaut.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans la commande d'un moteur, quel contact allume le voyant H2 « Marche moteur » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un contact NF du contacteur KM1"
+        },
+        {
+          "id": "b",
+          "text": "Un contact NO du contacteur KM1"
+        },
+        {
+          "id": "c",
+          "text": "Le contact 97-98 du relais F1"
+        },
+        {
+          "id": "d",
+          "text": "Le contact 95-96 du relais F1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le contact NO de KM1 se ferme quand le contacteur colle : H2 s'allume pendant la marche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour protéger contre les courts-circuits le départ d'un moteur, qui appelle un courant élevé au démarrage, quel type de cartouche choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aM"
+        },
+        {
+          "id": "b",
+          "text": "gG"
+        },
+        {
+          "id": "c",
+          "text": "Aucune, le relais thermique suffit"
+        },
+        {
+          "id": "d",
+          "text": "gG, de calibre égal à Id"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le type aM résiste aux courants de démarrage des moteurs ; le type gG est destiné à la protection générale.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Démarrage direct à un sens. Quels éléments appartiennent au circuit de puissance ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pôles 1-2, 3-4, 5-6 du contacteur"
+        },
+        {
+          "id": "b",
+          "text": "Les éléments chauffants du relais thermique"
+        },
+        {
+          "id": "c",
+          "text": "Le bouton poussoir « marche »"
+        },
+        {
+          "id": "d",
+          "text": "La bobine A1-A2 du contacteur"
+        },
+        {
+          "id": "e",
+          "text": "Les cartouches fusibles du sectionneur"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La puissance porte le courant du moteur : fusibles, pôles du contacteur et relais thermique. Le bouton et la bobine sont dans la commande.",
+      "difficulty": 1
+    }
+  ]
+}

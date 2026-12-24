@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 3 ⭐⭐⭐ : sphères tangentes aux faces d'un tétraèdre et homothétie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Quelle est une équation cartésienne du plan (ABC) ?\n<svg viewBox=\"0 0 240 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><title>Le tétraèdre OABC, les points A, B et C sur les trois axes</title><line x1=\"90.0\" y1=\"235.0\" x2=\"48.9\" y2=\"258.8\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90.0\" y1=\"235.0\" x2=\"185.0\" y2=\"235.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90.0\" y1=\"235.0\" x2=\"90.0\" y2=\"45.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"48.9\" y1=\"258.8\" x2=\"185.0\" y2=\"235.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"185.0\" y1=\"235.0\" x2=\"90.0\" y2=\"45.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"90.0\" y1=\"45.0\" x2=\"48.9\" y2=\"258.8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"90.0\" cy=\"235.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"95\" y=\"228\" fill=\"#0f172a\">O</text><circle cx=\"48.9\" cy=\"258.8\" r=\"3\" fill=\"#0f172a\"/><text x=\"34.9\" y=\"270.8\" fill=\"#0f172a\">A</text><circle cx=\"185.0\" cy=\"235.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"193.0\" y=\"239.0\" fill=\"#0f172a\">B</text><circle cx=\"90.0\" cy=\"45.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"98.0\" y=\"45.0\" fill=\"#0f172a\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + y + 2z − 10 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x + 2y + z + 10 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x + 2y + z − 10 = 0"
+        },
+        {
+          "id": "d",
+          "text": "x + y + z − 10 = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les points sont A(5 ; 0 ; 0), B(0 ; 5 ; 0) et C(0 ; 0 ; 10). On a 2 × 5 − 10 = 0 pour A et pour B, et 10 − 10 = 0 pour C : les trois points vérifient 2x + 2y + z − 10 = 0, et ils ne sont pas alignés. Les autres équations échouent sur au moins un de ces trois points.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Le plan (ABC) a pour équation 2x + 2y + z − 10 = 0. Soit S la sphère de centre I(3 ; 3 ; 3) et de rayon 3. Quelle est la position relative de S et du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Distance de I au plan : 5/3 ; section : un cercle de rayon 2√14/3"
+        },
+        {
+          "id": "b",
+          "text": "Distance de I au plan : 5 ; le plan et la sphère S sont disjoints"
+        },
+        {
+          "id": "c",
+          "text": "Distance de I au plan : 5/3 ; section : un cercle de rayon 4/3",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "d",
+          "text": "Distance de I au plan : 3 ; le plan est tangent à la sphère S"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d(I ; (ABC)) = |6 + 6 + 3 − 10| / √(4 + 4 + 1) = 5/3. Comme 5/3 < 3, le plan coupe S suivant un cercle de rayon √(9 − 25/9) = √(56/9) = 2√14/3. Il faut diviser par la norme √9 = 3 du vecteur normal, et retrancher les carrés, pas les longueurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Soit S la sphère de centre I(3 ; 3 ; 3) et de rayon 3. Quelle justification établit que S est tangente aux trois plans (OAB), (OAC) et (OBC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sphère S passe par les points A, B et C, situés sur ces trois plans"
+        },
+        {
+          "id": "b",
+          "text": "Le point I est à égale distance des trois plans, ce qui suffit à la tangence"
+        },
+        {
+          "id": "c",
+          "text": "La distance OI vaut 3√3, donc tout plan passant par O est tangent à S"
+        },
+        {
+          "id": "d",
+          "text": "La distance de I à chacun de ces trois plans est égale au rayon 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les plans (OAB), (OAC) et (OBC) ont pour équations z = 0, y = 0 et x = 0. La distance de I(3 ; 3 ; 3) à chacun vaut 3, qui est le rayon : chacun est tangent à S. Être à égale distance de trois plans ne dit rien sur le rayon.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit S la sphère de centre I(3 ; 3 ; 3) et de rayon 3. Soit k un réel non nul, h l'homothétie de centre O(0 ; 0 ; 0) et de rapport k, et S′ = h(S). Quels sont le centre et le rayon de S′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Centre (3k ; 3k ; 3k) et rayon 3k"
+        },
+        {
+          "id": "b",
+          "text": "Centre (3k ; 3k ; 3k) et rayon 3|k|"
+        },
+        {
+          "id": "c",
+          "text": "Centre (3 + k ; 3 + k ; 3 + k) et rayon 3k"
+        },
+        {
+          "id": "d",
+          "text": "Centre (3 + k ; 3 + k ; 3 + k) et rayon 3|k|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le centre de S′ est h(I), défini par OI′⃗ = k OI⃗, soit I′(3k ; 3k ; 3k). Le rayon est multiplié par |k| : un rayon est positif, même quand k < 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Soit S la sphère de centre I(3 ; 3 ; 3) et de rayon 3. Soit h l'homothétie de centre O et de rapport k non nul, et S′ = h(S). On sait que S est tangente aux plans (OAB), (OAC) et (OBC). Pourquoi S′ l'est-elle aussi, pour tout k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h conserve le contact, et ces plans passant par O sont invariants par h"
+        },
+        {
+          "id": "b",
+          "text": "h conserve les distances, donc S′ reste à la même distance de ces trois plans"
+        },
+        {
+          "id": "c",
+          "text": "h envoie chacun de ces plans sur un plan parallèle distinct, qui touche S′"
+        },
+        {
+          "id": "d",
+          "text": "h laisse fixe le centre I de la sphère S et ne change que son rayon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une homothétie conserve le contact : h(S) = S′ est tangente à l'image de chaque plan tangent à S. Or un plan qui contient le centre O de h est globalement invariant : h envoie (OAB), (OAC) et (OBC) sur eux-mêmes. En revanche, h ne conserve les distances que si |k| = 1, et I n'est pas fixe si k ≠ 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Le plan (ABC) a pour équation 2x + 2y + z − 10 = 0. Pour un réel k non nul, soit S′ la sphère de centre (3k ; 3k ; 3k) et de rayon 3|k|. Pour quel(s) réel(s) k la sphère S′ est-elle tangente au plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = 5/3 uniquement"
+        },
+        {
+          "id": "b",
+          "text": "k = −5/3 ou k = −5/12"
+        },
+        {
+          "id": "c",
+          "text": "k = 5/12 ou k = 5/3"
+        },
+        {
+          "id": "d",
+          "text": "k = 5/9 ou k = 5/6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La condition est |15k − 10| / 3 = 3|k|, soit |15k − 10| = 9|k|. Ou bien 15k − 10 = 9k, d'où k = 5/3 ; ou bien 15k − 10 = −9k, d'où k = 5/12. Oublier le cas opposé perd une solution ; oublier de diviser par la norme 3 donne 5/9 et 5/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, u⃗, v⃗, w⃗). On considère le tétraèdre OABC tel que OA⃗ = 5u⃗, OB⃗ = 5v⃗ et OC⃗ = 10w⃗. Quelle est la sphère tangente intérieurement aux quatre faces du tétraèdre OABC ?\n<svg viewBox=\"0 0 240 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><title>Le tétraèdre OABC, les points A, B et C sur les trois axes</title><line x1=\"90.0\" y1=\"235.0\" x2=\"48.9\" y2=\"258.8\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90.0\" y1=\"235.0\" x2=\"185.0\" y2=\"235.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90.0\" y1=\"235.0\" x2=\"90.0\" y2=\"45.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"48.9\" y1=\"258.8\" x2=\"185.0\" y2=\"235.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"185.0\" y1=\"235.0\" x2=\"90.0\" y2=\"45.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"90.0\" y1=\"45.0\" x2=\"48.9\" y2=\"258.8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"90.0\" cy=\"235.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"95\" y=\"228\" fill=\"#0f172a\">O</text><circle cx=\"48.9\" cy=\"258.8\" r=\"3\" fill=\"#0f172a\"/><text x=\"34.9\" y=\"270.8\" fill=\"#0f172a\">A</text><circle cx=\"185.0\" cy=\"235.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"193.0\" y=\"239.0\" fill=\"#0f172a\">B</text><circle cx=\"90.0\" cy=\"45.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"98.0\" y=\"45.0\" fill=\"#0f172a\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Centre (5 ; 5 ; 5) et rayon 5"
+        },
+        {
+          "id": "b",
+          "text": "Centre (5/4 ; 5/4 ; 5/2) et rayon 5/4"
+        },
+        {
+          "id": "c",
+          "text": "Centre (5/3 ; 5/3 ; 5/3) et rayon 5/3"
+        },
+        {
+          "id": "d",
+          "text": "Centre (5/4 ; 5/4 ; 5/4) et rayon 5/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Tangente aux trois faces portées par les plans de coordonnées et située dans le tétraèdre, la sphère a pour centre (r ; r ; r) et pour rayon r. La face (ABC) : 2x + 2y + z − 10 = 0 impose |5r − 10| / 3 = r. Le centre est du même côté que O, où 5r − 10 < 0 : 10 − 5r = 3r, donc r = 5/4. La solution r = 5 donne une sphère tangente aux quatre plans, mais située au-delà de (ABC). Le point (5/4 ; 5/4 ; 5/2), isobarycentre des sommets, est à 5/2 de (OAB) : sa sphère de rayon 5/4 ne touche pas cette face.",
+      "difficulty": 3
+    }
+  ]
+}

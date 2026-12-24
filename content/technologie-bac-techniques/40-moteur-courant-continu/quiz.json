@@ -1,0 +1,147 @@
+{
+  "title": "Test de compréhension ⭐ : le moteur à courant continu",
+  "questions": [
+    {
+      "prompt": "Dans un moteur à courant continu, quelle partie crée le champ magnétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'induit, partie mobile de la machine"
+        },
+        {
+          "id": "b",
+          "text": "L'inducteur, partie fixe de la machine"
+        },
+        {
+          "id": "c",
+          "text": "Le collecteur, qui tourne avec le rotor"
+        },
+        {
+          "id": "d",
+          "text": "Les balais, qui frottent sur le collecteur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'inducteur (stator) crée le champ, avec un aimant permanent ou un bobinage à courant continu. L'induit porte les conducteurs parcourus par le courant ; collecteur et balais ne font que l'amener.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que signifie « excitation indépendante » pour un moteur à courant continu à inducteur bobiné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inducteur est branché en série avec l'induit"
+        },
+        {
+          "id": "b",
+          "text": "L'induit fonctionne sans aucune source"
+        },
+        {
+          "id": "c",
+          "text": "L'inducteur est alimenté par sa propre source"
+        },
+        {
+          "id": "d",
+          "text": "L'inducteur est remplacé par un rhéostat"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'inducteur bobiné reçoit un courant continu d'une source qui lui est propre, distincte de celle de l'induit. Son courant ne dépend donc pas de la charge du moteur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le flux d'un moteur à courant continu reste constant et sa vitesse double. Que devient sa f.c.é.m E' ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle double"
+        },
+        {
+          "id": "b",
+          "text": "Elle est divisée par deux"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne change pas"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par quatre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À flux constant, E' = K × n : E' est proportionnelle à la vitesse de rotation, donc elle double avec elle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel essai sert à déterminer les pertes collectives pc d'un moteur à courant continu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'essai à vide, sans charge sur l'arbre"
+        },
+        {
+          "id": "b",
+          "text": "L'essai à rotor bloqué, sous tension réduite"
+        },
+        {
+          "id": "c",
+          "text": "L'essai en charge nominale, au courant In"
+        },
+        {
+          "id": "d",
+          "text": "La mesure de R, moteur hors tension"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À vide, la puissance utile est nulle : E'0 × I0 ne couvre que les pertes collectives, d'où pc = E'0 × I0. L'essai à rotor bloqué donne la résistance R.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un induit de résistance R = 1,5 Ω est alimenté sous U = 24 V et absorbe I = 4 A en rotation. Que vaut sa f.c.é.m E', en volts ?",
+      "answerKey": {
+        "value": 18,
+        "tolerance": 0,
+        "unit": "V"
+      },
+      "explanation": "U = E' + R × I, donc E' = U − R × I = 24 − 1,5 × 4 = 18 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On bloque le rotor d'un induit alimenté sous une faible tension continue. Coche les grandeurs qui sont alors nulles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La f.c.é.m E'"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse de rotation"
+        },
+        {
+          "id": "c",
+          "text": "La puissance utile"
+        },
+        {
+          "id": "d",
+          "text": "Le courant dans l'induit"
+        },
+        {
+          "id": "e",
+          "text": "La puissance absorbée par l'induit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Rotor bloqué : la vitesse est nulle, donc E' = K × n = 0 et la puissance utile Tu × Ω l'est aussi. La source débite pourtant un courant I = U / R, et la puissance U × I part en chaleur dans R.",
+      "difficulty": 2
+    }
+  ]
+}

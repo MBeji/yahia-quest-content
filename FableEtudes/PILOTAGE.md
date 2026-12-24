@@ -203,7 +203,7 @@ Lecture des colonnes :
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 30 sujets 2009-2023 transcrits · 121 missions | — ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
-| mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
+| mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 31 sujets 2009-2024 transcrits · 131 missions (77 sur 2015-2024, 54 sur 2009-2014) ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | séries thématiques de la collection, sur demande (session de contrôle 2024 absente à la source) |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
@@ -214,7 +214,7 @@ Lecture des colonnes :
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 35 missions sur 66 publiées (ch.01-03, 05, 06, 08, 11) | ch.04, 07, 09 : 31 missions en audit |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
 | svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
-| technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | 33/41 (génie mécanique 25/25 ; génie électrique 8/16, ch. 26-33, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 23 de génie électrique | génie électrique : ch. 34-41 (A.L.I., réseau triphasé, moteurs, hacheur) et leurs missions, en cours |
+| technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | ✅ 41/41 (génie mécanique 25, génie électrique 16, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 63 de génie électrique | — ; questions d'examen écartées (hors manuel, schéma non restituable, réponse non certaine) : `ROUTAGE-MISSIONS.md` de la campagne |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
@@ -223,7 +223,6 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
-| Bac Sciences techniques | technologie, génie électrique | manuels `228461` P01-P03 lus à l'image (240 pages), fiche validée R-7 | ch. 26-33 livrés le 2026-12-24 ; ch. 34-41 en cours |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |
 | Bac, toutes sections | arabe (tronc commun) | manuel `201403` au Drive | rien — fiche à ouvrir |
@@ -245,7 +244,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
   expérimentales ; informatique ; technologie ; philosophie (sections scientifiques) ;
   français ; anglais.
 - **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
-  mathématiques de la section Mathématiques 2009-2014 ; mathématiques de Sciences expérimentales,
+  mathématiques de Sciences expérimentales,
   session principale 2015 (PDF illisible à la source).
 - **Épreuves blanches** : il n'en existe qu'en 9ᵉ (34 au registre). Aucune en 6ᵉ ni au Bac.
 

@@ -1,0 +1,157 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : du rapport cyclique à la vitesse",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "pages": "227-233, 235",
+    "items": [
+      "Activité 6",
+      "Activité 7"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un élève calcule, pour un hacheur sous U = 24 V, α = 0,6, un moteur R = 1 Ω, I = 3 A, K = 0,38 V/(tr/s) : ① Vmoy = 0,6 × 24 = 14,4 V ② E' = 14,4 + 1 × 3 = 17,4 V ③ n = E' / K ≈ 45,8 tr/s ④ n ≈ 2747 tr/min. Quelle ligne introduit l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne ①"
+        },
+        {
+          "id": "b",
+          "text": "La ligne ②"
+        },
+        {
+          "id": "c",
+          "text": "La ligne ③"
+        },
+        {
+          "id": "d",
+          "text": "La ligne ④"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La chute R × I se retranche : E' = 14,4 − 3 = 11,4 V, puis n = 30 tr/s = 1800 tr/min. Les calculs suivants sont justes mais partent d'une valeur fausse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un hacheur série à courant de moteur parfaitement lissé (i = 3 A constant) et α = 0,4, quelle description du courant i_D de la diode de roue libre est juste sur une période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 A pendant 0,4 T, puis 0 A"
+        },
+        {
+          "id": "b",
+          "text": "3 A pendant toute la période"
+        },
+        {
+          "id": "c",
+          "text": "0 A pendant 0,4 T, puis 3 A"
+        },
+        {
+          "id": "d",
+          "text": "1,2 A pendant toute la période"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La diode est bloquée (0 A) tant que H conduit, pendant 0,4 T. Elle porte les 3 A de la charge pendant les 0,6 T restants.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hacheur série sous U = 48 V, à α = 0,75, alimente un moteur d'induit R = 1,5 Ω qui absorbe I = 4 A, avec E' = K × n et K = 1,25 V/(tr/s). Quelle est sa vitesse, en tr/min ?",
+      "answerKey": {
+        "value": 1440,
+        "tolerance": 2,
+        "unit": "tr/min"
+      },
+      "explanation": "Vmoy = 0,75 × 48 = 36 V, E' = 36 − 1,5 × 4 = 30 V, n = 30 / 1,25 = 24 tr/s = 1440 tr/min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur d'induit R = 2 Ω (I = 5 A, K = 2 V/(tr/s)) est alimenté par un hacheur série sous U = 80 V. Quel rapport cyclique le fait tourner à 1200 tr/min ?",
+      "answerKey": {
+        "value": 0.625,
+        "tolerance": 0.005
+      },
+      "explanation": "n = 20 tr/s, donc E' = 40 V et Vmoy = 40 + 2 × 5 = 50 V. α = 50 / 80 = 0,625.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Un comparateur reçoit un triangle de −12 V à +12 V sur son entrée − et la consigne sur son entrée + ; sa sortie haute fait conduire le transistor. Associe chaque consigne au rapport cyclique obtenu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vref = +15 V"
+        },
+        {
+          "id": "l2",
+          "text": "Vref = +6 V"
+        },
+        {
+          "id": "l3",
+          "text": "Vref = 0 V"
+        },
+        {
+          "id": "l4",
+          "text": "Vref = −15 V"
+        },
+        {
+          "id": "r1",
+          "text": "α = 1"
+        },
+        {
+          "id": "r2",
+          "text": "α = 0,75"
+        },
+        {
+          "id": "r3",
+          "text": "α = 0,5"
+        },
+        {
+          "id": "r4",
+          "text": "α = 0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Entre le creux et le sommet, α = (Vref + 12) / 24. Au-dessus du sommet la sortie reste haute, sous le creux elle reste basse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un triangle va de −8 V à +8 V sur l'entrée − d'un comparateur, la consigne Vref = −2 V est sur l'entrée +, et la sortie haute fait conduire le hacheur série alimenté sous 48 V. Quelle tension moyenne reçoit le moteur, en volts ?",
+      "answerKey": {
+        "value": 18,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "α = (−2 + 8) / 16 = 0,375, puis Vmoy = 0,375 × 48 = 18 V.",
+      "difficulty": 3
+    }
+  ]
+}

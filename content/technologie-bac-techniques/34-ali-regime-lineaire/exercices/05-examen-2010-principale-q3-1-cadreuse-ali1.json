@@ -1,0 +1,87 @@
+{
+  "title": "🏛️ Bac 2010 principale · Cadreuse automatique ⭐⭐⭐ : amplifier le signal du capteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique (bac 2010, principale). Pour compter les cadres réalisés, un capteur Sp délivre une tension alternative Ve, amplifiée par l'A.L.I.1 (supposé parfait, alimenté entre −12 V et +12 V) qui donne Vs. Les chronogrammes montrent, sur l'alternance positive, une crête de 60 mV pour Ve et une crête de 6 V pour Vs, en phase. Calculer le coefficient d'amplification Av = Vs/Ve.",
+      "answerKey": {
+        "value": 100
+      },
+      "explanation": "Av = 6 V / 0,060 V = 100. Il faut convertir les millivolts en volts avant de diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cadreuse automatique (bac 2010, principale). Pour compter les cadres réalisés, un capteur Sp délivre une tension alternative Ve, amplifiée par l'A.L.I.1 (supposé parfait, alimenté entre −12 V et +12 V) qui donne Vs. Vs atteint 6 V en crête, avec la même forme que Ve. Quel est alors le régime de fonctionnement de l'A.L.I.1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Régime saturé, à la tension de +12 V"
+        },
+        {
+          "id": "b",
+          "text": "Régime saturé, à la tension de −12 V"
+        },
+        {
+          "id": "c",
+          "text": "Régime linéaire, sans saturation"
+        },
+        {
+          "id": "d",
+          "text": "Régime de commutation entre −12 V et +12 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La sortie (6 V) reste entre −12 et +12 V et reproduit la forme de l'entrée : le régime est linéaire. Une sortie saturée serait un palier à ±12 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cadreuse automatique (bac 2010, principale). Pour compter les cadres réalisés, un capteur Sp délivre une tension alternative Ve, amplifiée par l'A.L.I.1 (supposé parfait, alimenté entre −12 V et +12 V) qui donne Vs. Le schéma de l'A.L.I.1 est donné ci-dessous (R1 = 1 kΩ). Quelle expression donne Av = Vs/Ve ?\n<svg viewBox=\"0 0 350 215\"><title>Amplificateur non inverseur</title><polygon points=\"180 53 180 117 240 85\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"72\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"45 67 180 67\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"71\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><polyline points=\"180 103 150 103 150 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"140\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 270 140 270 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"133\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"162\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><circle cx=\"270\" cy=\"85\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 150 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"150\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"172\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 198 159 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 202 156 202\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 206 153 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 85 310 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"89\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Av = R2/R1"
+        },
+        {
+          "id": "b",
+          "text": "Av = −R2/R1"
+        },
+        {
+          "id": "c",
+          "text": "Av = 1 + R2/R1"
+        },
+        {
+          "id": "d",
+          "text": "Av = R1/(R1 + R2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ve est sur e+ et le pont R2, R1 ramène Vs × R1/(R1 + R2) sur e− : avec V(e−) = V(e+), Vs = (1 + R2/R1) × Ve.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique (bac 2010, principale). Pour compter les cadres réalisés, un capteur Sp délivre une tension alternative Ve, amplifiée par l'A.L.I.1 (supposé parfait, alimenté entre −12 V et +12 V) qui donne Vs. Avec R1 = 1 kΩ (schéma ci-dessous), Ve a une crête de 60 mV et Vs une crête de 6 V. Déterminer la valeur de R2, en kΩ.\n<svg viewBox=\"0 0 350 215\"><title>Amplificateur non inverseur</title><polygon points=\"180 53 180 117 240 85\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"72\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"45 67 180 67\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"71\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><polyline points=\"180 103 150 103 150 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"140\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 270 140 270 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"133\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"162\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><circle cx=\"270\" cy=\"85\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 150 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"150\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"172\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 198 159 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 202 156 202\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 206 153 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 85 310 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"89\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "answerKey": {
+        "value": 99,
+        "unit": "kΩ"
+      },
+      "explanation": "Av = 100 = 1 + R2/R1, donc R2 = (100 − 1) × 1 kΩ = 99 kΩ. Écrire 100 kΩ oublie le 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cadreuse automatique (bac 2010, principale). Pour compter les cadres réalisés, un capteur Sp délivre une tension alternative Ve, amplifiée par l'A.L.I.1 (supposé parfait, alimenté entre −12 V et +12 V) qui donne Vs. On prend maintenant R2 = 220 kΩ, avec R1 = 1 kΩ (schéma ci-dessous). Quelle est la valeur de Vs, en volts, à la crête positive de Ve (60 mV) ?\n<svg viewBox=\"0 0 350 215\"><title>Amplificateur non inverseur</title><polygon points=\"180 53 180 117 240 85\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"72\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"108\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\">−</text><polyline points=\"45 67 180 67\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"71\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Ve</text><polyline points=\"180 103 150 103 150 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"140\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 270 140 270 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"192\" y=\"133\" width=\"36\" height=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"210\" y=\"162\" font-size=\"11\" font-weight=\"500\" text-anchor=\"middle\" fill=\"#0f172a\">R2</text><circle cx=\"270\" cy=\"85\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"150 140 150 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"143\" y=\"150\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"138\" y=\"172\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R1</text><polyline points=\"141 198 159 198\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"144 202 156 202\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"147 206 153 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240 85 310 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"89\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">Vs</text></svg>",
+      "answerKey": {
+        "value": 12,
+        "unit": "V"
+      },
+      "explanation": "La formule linéaire donnerait (1 + 220) × 0,060 = 13,26 V, au-delà de +12 V : l'A.L.I. est saturé et Vs vaut 12 V.",
+      "difficulty": 3
+    }
+  ]
+}

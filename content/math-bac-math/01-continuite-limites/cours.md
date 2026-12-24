@@ -77,6 +77,14 @@ f est croissante et majorée (1 − 1/x < 1) sur [1 ; +∞[ : par le théorème 
 
 > ⚠️ Ne confonds jamais les deux : une asymptote **verticale** a une équation en **x = …** (limite infinie en un point), une **horizontale** a une équation en **y = …** (limite finie à l'infini). Troisième cas, en ±∞ : si lim x→+∞ [f(x) − (ax + b)] = 0 (a ≠ 0), la droite d'équation **y = ax + b** est une **asymptote oblique** de la courbe ; on trouve a = lim x→+∞ f(x)/x, puis b = lim x→+∞ (f(x) − ax). _Exemple_ : f(x) = x + 1 + 1/x admet l'asymptote oblique y = x + 1 en +∞, car f(x) − (x + 1) = 1/x → 0.
 
+**Nature de la branche infinie quand lim x→±∞ f(x) est infinie.** On étudie f(x)/x, la pente de la droite qui joint l'origine au point M(x ; f(x)) :
+
+- si f(x)/x tend vers l'infini, la courbe admet une **branche parabolique de direction (Oy)** ;
+- si f(x)/x tend vers 0, elle admet une **branche parabolique de direction (Ox)** ;
+- si f(x)/x tend vers un réel a ≠ 0, on étudie f(x) − ax : limite finie b ⇒ asymptote oblique y = ax + b ; limite infinie ⇒ **direction asymptotique** y = ax, sans asymptote.
+
+_Exemples_ en +∞ : pour x², le quotient vaut x → +∞ (direction (Oy)) ; pour √x, il vaut 1/√x → 0 (direction (Ox)) ; pour x + √x, il tend vers 1 mais f(x) − x = √x → +∞ (direction asymptotique y = x).
+
 ## 🧮 Image d'un intervalle et théorème des valeurs intermédiaires
 
 - L'**image d'un intervalle par une fonction continue est un intervalle** ; l'image du segment [a ; b] est le segment **[m ; M]**, où m est le minimum et M le maximum de f sur [a ; b] — et **pas forcément [f(a) ; f(b)]**.

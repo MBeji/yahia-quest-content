@@ -1,0 +1,250 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 5 ⭐⭐⭐ : fonctions xᵏ − ln x, distance verticale entre deux courbes et suite des abscisses des minimums",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit f₂ la fonction définie sur ]0 ; +∞[ par f₂(x) = x² − ln x, de courbe Γ. Quelles sont les limites de f₂ en 0⁺ et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim en 0⁺ : −∞ ; lim en +∞ : +∞"
+        },
+        {
+          "id": "b",
+          "text": "lim en 0⁺ : +∞ ; lim en +∞ : −∞"
+        },
+        {
+          "id": "c",
+          "text": "lim en 0⁺ : −∞ ; lim en +∞ : −∞"
+        },
+        {
+          "id": "d",
+          "text": "lim en 0⁺ : +∞ ; lim en +∞ : +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En 0⁺ : x² → 0 et −ln x → +∞, donc f₂(x) → +∞. En +∞ : f₂(x) = x²(1 − (ln x)/x²) et (ln x)/x² → 0, donc f₂(x) → +∞ ✓. Piège classique : oublier le signe moins devant ln x, ou croire que ln x l'emporte sur x².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout entier k ≥ 2, on pose fₖ(x) = xᵏ − ln x sur ]0 ; +∞[. Quelle est l'expression de fₖ′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(xᵏ − 1)/x"
+        },
+        {
+          "id": "b",
+          "text": "(k xᵏ − 1)/x"
+        },
+        {
+          "id": "c",
+          "text": "(k xᵏ⁻¹ − 1)/x"
+        },
+        {
+          "id": "d",
+          "text": "k xᵏ⁻¹ − ln x − 1/x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "fₖ′(x) = k xᵏ⁻¹ − 1/x = (k xᵏ − 1)/x ✓. Piège classique : oublier le facteur k, mal réduire au même dénominateur (k xᵏ⁻¹ × x = k xᵏ), ou dériver terme à terme en gardant ln x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f₂ la fonction définie sur ]0 ; +∞[ par f₂(x) = x² − ln x, de courbe Γ. Quelle est la limite de f₂(x)/x quand x tend vers +∞, et comment l'interpréter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ : branche parabolique de direction l'axe des abscisses"
+        },
+        {
+          "id": "b",
+          "text": "+∞ : branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "c",
+          "text": "0 : branche parabolique de direction l'axe des abscisses"
+        },
+        {
+          "id": "d",
+          "text": "1 : branche infinie de direction la droite d'équation y = x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f₂(x)/x = x − (ln x)/x, avec (ln x)/x → 0, donc f₂(x)/x → +∞. Avec f₂(x) → +∞, Γ admet en +∞ une branche parabolique de direction (O, j) ✓. Piège classique : associer une limite infinie de f(x)/x à l'axe des abscisses (c'est le cas d'une limite nulle), ou diviser x² par x² au lieu de x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f₂ la fonction définie sur ]0 ; +∞[ par f₂(x) = x² − ln x, de courbe Γ. Quel est le minimum de f₂ sur ]0 ; +∞[, et en quel point est-il atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 + ln 2)/2, atteint en √2/2"
+        },
+        {
+          "id": "b",
+          "text": "(1 − ln 2)/2, atteint en √2/2"
+        },
+        {
+          "id": "c",
+          "text": "1/4 + ln 2, atteint en 1/2"
+        },
+        {
+          "id": "d",
+          "text": "1 − ln 1, atteint en 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f₂′(x) = 2x − 1/x = (2x² − 1)/x, négative avant √2/2 et positive après. Le minimum vaut f₂(√2/2) = 1/2 − ln(1/√2) = 1/2 + (ln 2)/2 = (1 + ln 2)/2 ✓. Piège classique : écrire ln(1/√2) = +(ln 2)/2, résoudre 2x − 1 = 0 à la place de 2x² − 1 = 0, ou prendre 1 (point où ln s'annule) pour l'abscisse du minimum.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre la courbe (L) de ln et la courbe (C) d'équation y = x². Les points M de (L) et M₂ de (C) ont la même abscisse x > 0. Pourquoi a-t-on MM₂ = x² − ln x ? <svg viewBox=\"0 0 340 260\"><path d=\"M30.0 191.9 H335\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M30.0 255 V8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M335 191.9 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M30.0 8 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"21.0\" y=\"205.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><path d=\"M30.0 191.9 L35.5 191.8 L41.0 191.5 L46.5 190.9 L52.0 190.2 L57.5 189.2 L63.0 187.9 L68.5 186.5 L74.0 184.8 L79.5 183.0 L85.0 180.9 L90.5 178.5 L96.0 176.0 L101.5 173.2 L107.0 170.2 L112.5 167.0 L118.0 163.6 L123.4 160.0 L128.9 156.1 L134.4 152.0 L139.9 147.7 L145.4 143.2 L150.9 138.4 L156.4 133.4 L161.9 128.2 L167.4 122.8 L172.9 117.2 L178.4 111.3 L183.9 105.2 L189.4 98.9 L194.9 92.4 L200.4 85.7 L205.9 78.7 L211.4 71.5 L216.9 64.1 L222.4 56.5 L227.9 48.6 L233.4 40.5 L238.9 32.2 L244.4 23.7 L249.9 15.0\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M52.6 243.9 L59.4 234.6 L66.2 227.2 L73.0 221.2 L79.9 216.0 L86.7 211.4 L93.5 207.4 L100.3 203.8 L107.1 200.5 L113.9 197.5 L120.7 194.8 L127.5 192.2 L134.3 189.8 L141.1 187.6 L148.0 185.5 L154.8 183.5 L161.6 181.6 L168.4 179.8 L175.2 178.1 L182.0 176.5 L188.8 175.0 L195.6 173.5 L202.4 172.1 L209.2 170.7 L216.0 169.4 L222.9 168.1 L229.7 166.9 L236.5 165.7 L243.3 164.5 L250.1 163.4 L256.9 162.3 L263.7 161.3 L270.5 160.3 L277.3 159.3 L284.1 158.3 L291.0 157.4 L297.8 156.5 L304.6 155.6 L311.4 154.7 L318.2 153.9 L325.0 153.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"173.1\" x2=\"197.2\" y2=\"89.7\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"197.2\" y1=\"191.9\" x2=\"197.2\" y2=\"173.1\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"197.2\" y=\"206.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">x</text><path d=\"M128.3 188.9 V194.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"135.3\" y=\"206.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><path d=\"M27.0 156.5 H33.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"20.0\" y=\"160.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"184.2\" y=\"89.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">M₂</text><text x=\"208.2\" y=\"186.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">M</text><text x=\"266.3\" y=\"28.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">(C)</text><text x=\"305.3\" y=\"147.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">(L)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² − ln x < 0 pour tout x > 0, donc MM₂ = |ln x − x²| = x² − ln x"
+        },
+        {
+          "id": "b",
+          "text": "ln x > 0 pour tout x > 0, donc MM₂ = y(M₂) − y(M) = x² − ln x"
+        },
+        {
+          "id": "c",
+          "text": "x² − ln x > 0 pour tout x > 0, donc MM₂ = |x² − ln x| = x² − ln x"
+        },
+        {
+          "id": "d",
+          "text": "les points ont la même abscisse, donc MM₂ = |x² + ln x| = x² − ln x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M et M₂ ont la même abscisse : MM₂ = |x² − ln x|. Or x² > ln x pour tout x > 0 : si x ≤ 1, ln x ≤ 0 < x² ; si x > 1, ln x ≤ x − 1 < x². La valeur absolue s'enlève donc sans changer de signe ✓. Piège classique : croire ln x positif partout, ou se tromper sur le signe de la différence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dispose de la courbe (L) de ln et de la courbe (C) d'équation y = x². Pour x > 0, M est le point de (L) et M₂ le point de (C) d'abscisse x. Comment construire le point de la courbe Γ d'équation y = x² − ln x d'abscisse 1/e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placer le milieu du segment [MM₂], à l'abscisse 1/e"
+        },
+        {
+          "id": "b",
+          "text": "Reporter la longueur MM₂ vers le haut à partir du point M₂, à l'abscisse 1/e"
+        },
+        {
+          "id": "c",
+          "text": "Placer le symétrique du point M par rapport à l'axe des abscisses, à l'abscisse 1/e"
+        },
+        {
+          "id": "d",
+          "text": "Reporter la longueur MM₂ à partir de l'axe des abscisses, à l'abscisse 1/e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'ordonnée du point de Γ est 1/e² − ln(1/e) = 1/e² + 1, exactement la distance MM₂ à l'abscisse 1/e (M est sous l'axe, M₂ au-dessus). On reporte donc cette longueur au-dessus de l'axe des abscisses ✓. Le milieu donne la demi-somme, le report depuis M₂ donne 2x² − ln x, et le symétrique de M donne seulement −ln x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier k ≥ 2, on pose fₖ(x) = xᵏ − ln x sur ]0 ; +∞[. On note uₖ la racine k-ième de 1/k. Quelle est la valeur du minimum fₖ(uₖ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − ln k)/k"
+        },
+        {
+          "id": "b",
+          "text": "1/k + ln k"
+        },
+        {
+          "id": "c",
+          "text": "(1 + ln k)/k"
+        },
+        {
+          "id": "d",
+          "text": "(k + ln k)/k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₖᵏ = 1/k et ln uₖ = (1/k) ln(1/k) = −(ln k)/k. Donc fₖ(uₖ) = 1/k + (ln k)/k = (1 + ln k)/k ✓. Piège classique : se tromper de signe sur ln(1/k), oublier de diviser ln k par k (racine k-ième), ou remplacer uₖᵏ par 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier k ≥ 2, on pose fₖ(x) = xᵏ − ln x sur ]0 ; +∞[. On considère les points Mₖ(x ; xᵏ) et M(x ; ln x). Quelle est la valeur minimale de la distance MMₖ quand x décrit ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 + ln k)/k"
+        },
+        {
+          "id": "b",
+          "text": "(1 − ln k)/k"
+        },
+        {
+          "id": "c",
+          "text": "la racine k-ième de 1/k"
+        },
+        {
+          "id": "d",
+          "text": "(ln k)/k"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "MMₖ = |xᵏ − ln x|. Comme fₖ a un minimum positif (1 + ln k)/k, atteint en x = uₖ (racine k-ième de 1/k), on a MMₖ = fₖ(x) et la distance minimale vaut (1 + ln k)/k ✓. Piège classique : donner l'abscisse où le minimum est atteint à la place de la distance, ou oublier le terme xᵏ = 1/k.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier k ≥ 2, on pose uₖ = racine k-ième de 1/k. Quelle est la limite de la suite (uₖ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, car ln uₖ = −(ln k)/k tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "e, car ln uₖ = (ln k)/k tend vers 1"
+        },
+        {
+          "id": "c",
+          "text": "0, car 1/k tend vers 0 quand k → +∞"
+        },
+        {
+          "id": "d",
+          "text": "1, car ln uₖ = −(ln k)/k tend vers 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ln uₖ = (1/k) ln(1/k) = −(ln k)/k, qui tend vers 0. Donc uₖ, dont le logarithme tend vers 0, tend vers 1 ✓. Piège classique : confondre la limite de ln uₖ avec celle de uₖ, ou croire que la racine k-ième d'un nombre qui tend vers 0 tend vers 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit A(1 ; 0) et, pour k ≥ 2, Aₖ le point de coordonnées (uₖ ; (1 + ln k)/k), où uₖ tend vers 1. Quelle est la limite de la distance AAₖ quand k tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "√2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₖ → 1 et (1 + ln k)/k = 1/k + (ln k)/k → 0. Donc AAₖ = √((uₖ − 1)² + ((1 + ln k)/k)²) → 0 : les points Aₖ se rapprochent de A ✓. Piège classique : prendre (ln k)/k → 1, oublier l'abscisse 1 de A, ou croire que ln k/k diverge.",
+      "difficulty": 3
+    }
+  ]
+}

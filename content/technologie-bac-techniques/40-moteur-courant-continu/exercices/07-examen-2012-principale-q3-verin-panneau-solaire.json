@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2012 principale · panneau solaire ⭐⭐ : lire les caractéristiques et les pertes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "manuel": {
+    "pages": "208-221, 234-235",
+    "items": [
+      "Courbes du moteur",
+      "Pertes constantes"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Panneau solaire mobile : le moteur M1 du vérin d'élévation est à aimant permanent, alimenté sous U = 36 V, de résistance d'induit Ra = 0,5 Ω. On dispose de Tem = f(I), Tu = f(n), et du couple résistant Tr tracé en fonction de I et de n. Sur quelle intersection lit-on le courant absorbé en charge nominale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de Tu = f(n) avec Tr = f(n)"
+        },
+        {
+          "id": "b",
+          "text": "Celle de Tem = f(I) avec l'axe des courants"
+        },
+        {
+          "id": "c",
+          "text": "Celle de Tem = f(I) avec Tr = f(I)"
+        },
+        {
+          "id": "d",
+          "text": "Celle de Tu = f(n) avec l'axe des vitesses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant se lit sur un graphe dont l'abscisse est I : le point où la caractéristique Tem = f(I) coupe la courbe du couple résistant. Le graphe en fonction de n donne, lui, la vitesse et le couple.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Panneau solaire mobile : le moteur M1 du vérin d'élévation est à aimant permanent, alimenté sous U = 36 V, de résistance d'induit Ra = 0,5 Ω. Sur les courbes officielles, on lit au point de fonctionnement I = 1,8 A. Que vaut la f.c.é.m E', en volts, arrondie au dixième ?",
+      "answerKey": {
+        "value": 35.1,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "E' = U − Ra × I = 36 − 0,5 × 1,8 = 35,1 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Panneau solaire mobile : le moteur M1 du vérin d'élévation est à aimant permanent, alimenté sous U = 36 V, de résistance d'induit Ra = 0,5 Ω. Au point de fonctionnement, on lit sur les courbes Tu = 0,19 N·m à n = 3000 tr/min. Quelle puissance utile le moteur fournit-il, en watts, arrondie au dixième ?",
+      "answerKey": {
+        "value": 59.7,
+        "tolerance": 0.3,
+        "unit": "W"
+      },
+      "explanation": "Ω = 2π × 3000 / 60 ≈ 314,16 rad/s, donc Pu = Tu × Ω = 0,19 × 314,16 ≈ 59,7 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Panneau solaire mobile : le moteur M1 du vérin d'élévation est à aimant permanent, alimenté sous U = 36 V, de résistance d'induit Ra = 0,5 Ω. En charge, il absorbe I = 1,8 A. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inducteur n'absorbe aucune puissance électrique"
+        },
+        {
+          "id": "b",
+          "text": "La puissance absorbée par le moteur vaut 64,8 W"
+        },
+        {
+          "id": "c",
+          "text": "Les pertes Joule dans l'induit valent 1,62 W"
+        },
+        {
+          "id": "d",
+          "text": "Les pertes Joule dans l'induit valent 0,9 W"
+        },
+        {
+          "id": "e",
+          "text": "La puissance électromagnétique vaut 64,8 W"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "L'aimant ne consomme rien, donc Pa = U × I = 36 × 1,8 = 64,8 W. Les pertes Joule valent Ra × I² = 0,5 × 3,24 = 1,62 W ; 0,9 est la chute de tension en volts. La puissance électromagnétique est plus petite que Pa.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Panneau solaire mobile : le moteur M1 du vérin d'élévation est à aimant permanent, alimenté sous U = 36 V, de résistance d'induit Ra = 0,5 Ω. Au point de fonctionnement, on lit sur les courbes Tem = 0,20 N·m, Tu = 0,19 N·m et n = 3000 tr/min. Que valent les pertes constantes, en watts, arrondies au dixième ?",
+      "answerKey": {
+        "value": 3.1,
+        "tolerance": 0.1,
+        "unit": "W"
+      },
+      "explanation": "Le couple des pertes vaut Tp = Tem − Tu = 0,01 N·m, et pc = Tp × Ω = 0,01 × 314,16 ≈ 3,1 W. L'écart entre les deux lectures est petit : ce résultat est un ordre de grandeur.",
+      "difficulty": 3
+    }
+  ]
+}
