@@ -1,0 +1,182 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Constantes, évolution et mesures",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque équation à la constante d'équilibre qui lui correspond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "2 H₂O ⇄ H₃O⁺ + OH⁻"
+        },
+        {
+          "id": "l2",
+          "text": "HF + H₂O ⇄ F⁻ + H₃O⁺"
+        },
+        {
+          "id": "l3",
+          "text": "F⁻ + H₂O ⇄ HF + OH⁻"
+        },
+        {
+          "id": "l4",
+          "text": "HF + NH₃ ⇄ F⁻ + NH₄⁺"
+        },
+        {
+          "id": "r1",
+          "text": "Kₑ"
+        },
+        {
+          "id": "r2",
+          "text": "Kₐ(HF/F⁻)"
+        },
+        {
+          "id": "r3",
+          "text": "K_b(HF/F⁻)"
+        },
+        {
+          "id": "r4",
+          "text": "Kₐ(HF/F⁻) / Kₐ(NH₄⁺/NH₃)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La réaction d'un acide avec l'eau définit sa constante d'acidité, celle d'une base avec l'eau sa constante de basicité, et l'ionisation propre de l'eau le produit ionique. Entre un acide et la base d'un autre couple, K est le rapport des constantes d'acidité, celle de l'acide réactif au numérateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour HSO₄⁻ + HCOO⁻ ⇄ SO₄²⁻ + HCOOH, K = 64,6. Un mélange en équilibre contient [HSO₄⁻] = 2,0·10⁻² mol·L⁻¹, [SO₄²⁻] = 4,0·10⁻³ mol·L⁻¹ et [HCOOH] = 5,0·10⁻¹ mol·L⁻¹. Calculer [HCOO⁻], en 10⁻³ mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.05
+      },
+      "explanation": "À l'équilibre, Π = K, donc [HCOO⁻] = [SO₄²⁻]·[HCOOH] / (K·[HSO₄⁻]) = (4,0·10⁻³ × 0,50) / (64,6 × 2,0·10⁻²) ≈ 1,5·10⁻³ mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "De l'eau pure, à l'équilibre à 25 °C, est chauffée rapidement jusqu'à 60 °C (Kₑ = 1,0·10⁻¹³). Juste après le chauffage, avant que le système ait évolué, que peut-on dire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π = 1,0·10⁻¹⁴ > Kₑ : la réaction inverse se produit"
+        },
+        {
+          "id": "b",
+          "text": "Π = 1,0·10⁻¹³ = Kₑ : le système est déjà à l'équilibre"
+        },
+        {
+          "id": "c",
+          "text": "Π = 1,0·10⁻¹⁴ < Kₑ : l'ionisation de l'eau se produit"
+        },
+        {
+          "id": "d",
+          "text": "Π = 1,0·10⁻¹³ > Kₑ : la réaction inverse se produit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les concentrations n'ont pas encore changé : Π garde la valeur 1,0·10⁻¹⁴. Mais la constante est désormais 1,0·10⁻¹³, supérieure à Π : la réaction directe H₂O + H₂O → H₃O⁺ + OH⁻ se produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'acide éthanoïque à 5,0·10⁻⁴ mol·L⁻¹ a un pH de 4,05 à 25 °C. Environ combien de fois les ions H₃O⁺ présents sont-ils plus nombreux que ceux qui proviennent de l'ionisation propre de l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8·10⁵ fois"
+        },
+        {
+          "id": "b",
+          "text": "9·10² fois"
+        },
+        {
+          "id": "c",
+          "text": "6 fois"
+        },
+        {
+          "id": "d",
+          "text": "8·10³ fois"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[H₃O⁺] = 10⁻⁴·⁰⁵ = 8,9·10⁻⁵ mol·L⁻¹. L'eau fournit autant de H₃O⁺ que d'ions OH⁻, soit [OH⁻] = 10⁻¹⁴ / 8,9·10⁻⁵ = 1,1·10⁻¹⁰ mol·L⁻¹. Le rapport vaut environ 8·10⁵ : la part de l'eau est négligeable. Diviser par 10⁻⁷, la valeur de l'eau pure, donnerait 9·10² : en milieu acide l'eau s'ionise moins.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces affirmations sur la constante K d'une réaction acide-base, lesquelles sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter un réactif au mélange ne change pas la valeur de K"
+        },
+        {
+          "id": "b",
+          "text": "La valeur de K d'une équation donnée dépend de la température"
+        },
+        {
+          "id": "c",
+          "text": "Une réaction à grande K est plus rapide qu'une réaction à petite K"
+        },
+        {
+          "id": "d",
+          "text": "Écrire l'équation à l'envers ne change pas la valeur de K"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "K ne dépend que de la température pour une équation donnée : ajouter un réactif modifie Π, pas K. Les réactions acide-base sont instantanées quelle que soit K, et l'équation inversée a pour constante 1/K.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux solutions de même concentration, l'une de la base A₁⁻ et l'autre de la base A₂⁻, ont à 25 °C des pH de 8,9 et 10,6. Quelle conclusion est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₂⁻ est la base la plus forte et A₂H l'acide le plus fort"
+        },
+        {
+          "id": "b",
+          "text": "A₁⁻ est la base la plus forte et A₁H l'acide le moins fort"
+        },
+        {
+          "id": "c",
+          "text": "A₁⁻ est la base la plus forte et A₁H l'acide le plus fort"
+        },
+        {
+          "id": "d",
+          "text": "A₂⁻ est la base la plus forte et A₂H l'acide le moins fort"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À concentration égale, la solution de pH le plus élevé contient le plus d'ions OH⁻ : A₂⁻ réagit davantage avec l'eau, c'est la base la plus forte. Force d'un acide et de sa base conjuguée varient en sens inverse : A₂H est l'acide le moins fort.",
+      "difficulty": 2
+    }
+  ]
+}

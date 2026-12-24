@@ -1,0 +1,146 @@
+{
+  "title": "Test de compréhension ⭐ : Couples, constantes et force des acides",
+  "questions": [
+    {
+      "prompt": "Selon Brönsted, quel est l'acide conjugué de l'ion hydrogénophosphate HPO₄²⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PO₄³⁻",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "b",
+          "text": "H₃PO₄",
+          "misconceptionTag": "phys.acba.couple-deux-h-d-ecart"
+        },
+        {
+          "id": "c",
+          "text": "H₂PO₄⁻"
+        },
+        {
+          "id": "d",
+          "text": "H₂PO₄²⁻",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acide conjugué d'une base s'obtient en lui ajoutant un ion H⁺ : HPO₄²⁻ + H⁺ donne H₂PO₄⁻, la charge passant de −2 à −1. Retirer un H⁺ donnerait au contraire la base conjuguée PO₄³⁻, et H₃PO₄ diffère de HPO₄²⁻ de deux ions H⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour comparer la force des bases au moyen de leur constante de basicité K_b, quel est le couple de référence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺/H₂O",
+          "misconceptionTag": "phys.acba.couples-eau-confondus"
+        },
+        {
+          "id": "b",
+          "text": "H₂O/OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "H₃O⁺/OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "OH⁻/O²⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La base de référence est OH⁻, du couple H₂O/OH⁻ : on étudie la réaction Base + H₂O ⇄ OH⁻ + Acide. Le couple H₃O⁺/H₂O sert, lui, à comparer les acides.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle expression de la loi d'action de masse convient à l'équilibre H₂SO₃ + PO₄³⁻ ⇄ HSO₃⁻ + HPO₄²⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = [H₂SO₃]·[PO₄³⁻] / ([HSO₃⁻]·[HPO₄²⁻])",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "K = [HSO₃⁻]·[PO₄³⁻] / ([H₂SO₃]·[HPO₄²⁻])"
+        },
+        {
+          "id": "c",
+          "text": "K = [H₂SO₃]·[HPO₄²⁻] / ([HSO₃⁻]·[PO₄³⁻])"
+        },
+        {
+          "id": "d",
+          "text": "K = [HSO₃⁻]·[HPO₄²⁻] / ([H₂SO₃]·[PO₄³⁻])"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les produits de l'équation, HSO₃⁻ et HPO₄²⁻, sont au numérateur, les réactifs H₂SO₃ et PO₄³⁻ au dénominateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La réaction HClO + CN⁻ ⇄ ClO⁻ + HCN a pour constante K = 63 à 25 °C. Calculer la constante K′ de la réaction ClO⁻ + HCN ⇄ HClO + CN⁻, exprimée en 10⁻², arrondie au dixième.",
+      "answerKey": {
+        "value": 1.6,
+        "tolerance": 0.05
+      },
+      "explanation": "L'équation est écrite à l'envers : les produits et les réactifs échangent leurs places dans Π, donc K′ = 1/K = 1/63 ≈ 1,6·10⁻².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange CH₃NH₃⁺ et Cl⁻ sans aucun produit au départ. Pour CH₃NH₃⁺ + Cl⁻ ⇄ CH₃NH₂ + HCl, K vaut environ 2·10⁻¹⁸. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réaction directe se produit, mais elle est extrêmement limitée"
+        },
+        {
+          "id": "b",
+          "text": "Aucune réaction : K est trop faible pour qu'il y ait une évolution"
+        },
+        {
+          "id": "c",
+          "text": "La réaction inverse se produit, puisque K est inférieure à 1"
+        },
+        {
+          "id": "d",
+          "text": "La réaction directe se produit et elle est pratiquement totale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans produits, Π = 0, inférieure à K : le système évolue dans le sens direct. K étant extrêmement faible, il se forme très peu de CH₃NH₂ et de HCl. La réaction inverse ne peut pas se produire sans ces deux espèces.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Les pKₐ à 25 °C des couples sont : HI/I⁻ −10 ; HF/F⁻ 3,2 ; C₂H₅NH₃⁺/C₂H₅NH₂ 10,8 ; CH₃OH/CH₃O⁻ 15,9. Parmi ces acides, lesquels sont faibles dans l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HI"
+        },
+        {
+          "id": "b",
+          "text": "HF"
+        },
+        {
+          "id": "c",
+          "text": "C₂H₅NH₃⁺"
+        },
+        {
+          "id": "d",
+          "text": "CH₃OH"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Un acide est faible si son pKₐ est compris entre −1,74 et 15,74 : c'est le cas de HF (3,2) et de l'ion éthylammonium (10,8). HI, de pKₐ inférieur à −1,74, est fort ; CH₃OH, de pKₐ supérieur à 15,74, est inerte.",
+      "difficulty": 2
+    }
+  ]
+}

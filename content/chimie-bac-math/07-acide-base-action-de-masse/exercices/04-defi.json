@@ -1,0 +1,126 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Raisonner sur les équilibres acide-base",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux solutions aqueuses, l'une d'acide iodhydrique HI (pKₐ = −10), l'autre d'acide chlorhydrique HCl (pKₐ = −7), ont la même concentration C = 1,0·10⁻² mol·L⁻¹. Comment leurs pH se comparent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pH vaut 2,0 pour HCl et moins de 2,0 pour HI"
+        },
+        {
+          "id": "b",
+          "text": "Le pH vaut 2,0 pour HCl, et 2,0 aussi pour HI"
+        },
+        {
+          "id": "c",
+          "text": "Le pH vaut 2,0 pour HI et moins de 2,0 pour HCl"
+        },
+        {
+          "id": "d",
+          "text": "Les deux pH sont égaux, mais inférieurs à 2,0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ces deux acides ont un pKₐ inférieur à −1,74 : ils sont forts et leur réaction avec l'eau est totale. [H₃O⁺] = C dans les deux cas, donc pH = 2,0. L'eau ramène les deux acides au même acide, H₃O⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On donne K = 5,0·10⁻⁵ pour F⁻ + HClO ⇄ HF + ClO⁻, et K = 1,78·10⁻³ pour CH₃COO⁻ + HClO ⇄ CH₃COOH + ClO⁻. Sans utiliser de pKₐ, calculer la constante K de CH₃COO⁻ + HF ⇄ CH₃COOH + F⁻, arrondie à l'unité.",
+      "answerKey": {
+        "value": 36,
+        "tolerance": 0.5
+      },
+      "explanation": "La réaction cherchée est la somme de la seconde et de la première écrite à l'envers, HF + ClO⁻ ⇄ F⁻ + HClO, de constante 1/(5,0·10⁻⁵). HClO et ClO⁻ se simplifient. Les constantes se multiplient : K = 1,78·10⁻³ / 5,0·10⁻⁵ = 35,6 ≈ 36.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 10 mL de HSO₄⁻ (0,20 mol·L⁻¹), 30 mL de SO₄²⁻ (0,40 mol·L⁻¹), 40 mL de HCOOH (0,20 mol·L⁻¹) et 20 mL de HCOO⁻ (0,010 mol·L⁻¹). Les pKₐ sont 1,94 pour HSO₄⁻ et 3,75 pour HCOOH. Dans quel sens évolue le système pour HSO₄⁻ + HCOO⁻ ⇄ SO₄²⁻ + HCOOH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens inverse, car Π ≈ 240 > K ≈ 65"
+        },
+        {
+          "id": "b",
+          "text": "Sens direct, car Π ≈ 40 < K ≈ 65"
+        },
+        {
+          "id": "c",
+          "text": "Sens inverse, car Π ≈ 40 > K ≈ 1,5·10⁻²"
+        },
+        {
+          "id": "d",
+          "text": "Sens direct, car Π ≈ 240 < K ≈ 4,9·10⁵"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "K = 10^(3,75 − 1,94) = 10¹·⁸¹ ≈ 65. Le mélange a un volume de 100 mL : [HSO₄⁻] = 0,020, [SO₄²⁻] = 0,12, [HCOOH] = 0,080 et [HCOO⁻] = 0,0020 mol·L⁻¹. Π = (0,12 × 0,080) / (0,020 × 0,0020) = 240 > K : la réaction inverse se produit. Avec les concentrations des flacons on trouverait 40, et la conclusion serait fausse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève mesure le pH de quatre solutions d'acide éthanoïque à 25 °C et calcule Kₐ pour chacune. Une mesure est aberrante. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C = 1,0·10⁻² mol·L⁻¹ ; pH = 3,38"
+        },
+        {
+          "id": "b",
+          "text": "C = 5,0·10⁻³ mol·L⁻¹ ; pH = 3,53"
+        },
+        {
+          "id": "c",
+          "text": "C = 1,0·10⁻³ mol·L⁻¹ ; pH = 3,62"
+        },
+        {
+          "id": "d",
+          "text": "C = 1,0·10⁻⁴ mol·L⁻¹ ; pH = 4,47"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec Kₐ = h² / (C − h), où h = 10⁻ᵖᴴ, on trouve environ 1,8·10⁻⁵, 1,9·10⁻⁵ et 1,7·10⁻⁵ pour trois solutions, mais 7,6·10⁻⁵ pour C = 1,0·10⁻³ mol·L⁻¹. Kₐ ne dépendant que de la température, cette mesure est incohérente avec les autres.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une eau de pluie de pH 4,5 (25 °C), un équilibre CO₂ + 2 H₂O ⇄ HCO₃⁻ + H₃O⁺ fixe l'acidité ; Kₐ = 4,47·10⁻⁷ pour le couple CO₂,H₂O/HCO₃⁻, et les ions de l'eau sont négligés. Calculer le volume de CO₂ gazeux, en mL, resté dissous sous la forme CO₂ dans 1,0 L (volume molaire 24 L·mol⁻¹), arrondi à l'unité (sans arrondir avant la fin).",
+      "answerKey": {
+        "value": 54,
+        "tolerance": 0.5
+      },
+      "explanation": "[H₃O⁺] = [HCO₃⁻] = 10⁻⁴·⁵ = 3,16·10⁻⁵ mol·L⁻¹. Kₐ = [H₃O⁺]·[HCO₃⁻] / [CO₂] donne [CO₂] = (3,16·10⁻⁵)² / 4,47·10⁻⁷ = 2,24·10⁻³ mol·L⁻¹, soit V = 2,24·10⁻³ × 24 = 5,4·10⁻² L ≈ 54 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse de l'eau dans un mélange en équilibre HNO₂ + CH₃COO⁻ ⇄ NO₂⁻ + CH₃COOH, jusqu'à multiplier son volume par 10. Que devient Π, et quel est l'effet sur l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π est divisée par 10 : sens direct"
+        },
+        {
+          "id": "b",
+          "text": "Π est divisée par 100 : la réaction directe se produit"
+        },
+        {
+          "id": "c",
+          "text": "Π est multipliée par 100 : la réaction inverse se produit"
+        },
+        {
+          "id": "d",
+          "text": "Π est inchangée : le système reste en équilibre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque concentration est divisée par 10. Π = [NO₂⁻]·[CH₃COOH] / ([HNO₂]·[CH₃COO⁻]) a deux facteurs en haut et deux en bas : le rapport ne change pas et reste égal à K. La dilution ne déplace pas cet équilibre.",
+      "difficulty": 3
+    }
+  ]
+}

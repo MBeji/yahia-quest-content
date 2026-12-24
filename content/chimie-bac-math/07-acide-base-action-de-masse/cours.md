@@ -40,11 +40,11 @@ Cas limite : Zn(s) + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O n'est pas une réac
 :::
 
 ::: verifie À toi : une autre réaction
-Dans la réaction HCN + CH₃NH₂ ⇄ CN⁻ + CH₃NH₃⁺, donner les deux couples et leurs équations formelles, puis retrouver l'équation par somme.
+Dans la réaction HF + CO₃²⁻ ⇄ F⁻ + HCO₃⁻, donner les deux couples et leurs équations formelles, puis retrouver l'équation par somme.
 
 ---
 
-HCN perd un ion H⁺ et devient CN⁻ : couple HCN/CN⁻, HCN ⇄ CN⁻ + H⁺. CH₃NH₂ le capte et devient CH₃NH₃⁺ : couple CH₃NH₃⁺/CH₃NH₂, CH₃NH₂ + H⁺ ⇄ CH₃NH₃⁺. La somme HCN + CH₃NH₂ + H⁺ ⇄ CN⁻ + H⁺ + CH₃NH₃⁺ donne, après simplification de H⁺, HCN + CH₃NH₂ ⇄ CN⁻ + CH₃NH₃⁺.
+HF perd un ion H⁺ et devient F⁻ : couple HF/F⁻, HF ⇄ F⁻ + H⁺. CO₃²⁻ le capte et devient HCO₃⁻ : couple HCO₃⁻/CO₃²⁻, CO₃²⁻ + H⁺ ⇄ HCO₃⁻. La somme HF + CO₃²⁻ + H⁺ ⇄ F⁻ + H⁺ + HCO₃⁻ donne, après simplification de H⁺, HF + CO₃²⁻ ⇄ F⁻ + HCO₃⁻.
 :::
 
 ::: retenir
@@ -84,12 +84,12 @@ Cas : à 25 °C, [H₃O⁺] = 1,0·10⁻² mol·L⁻¹ donne [OH⁻] = 1,0·10�
 Cas limite : dans l'eau pure, [H₃O⁺] = [OH⁻] = √Kₑ à toute température ; cette valeur vaut 1,0·10⁻⁷ mol·L⁻¹ à 25 °C et 3,2·10⁻⁷ mol·L⁻¹ à 60 °C.
 :::
 
-::: verifie À toi : une solution à 40 °C
-À 40 °C, Kₑ = 3,0·10⁻¹⁴. Une solution a [H₃O⁺] = 2,0·10⁻⁸ mol·L⁻¹. Calculer [OH⁻] et dire laquelle des deux entités H₃O⁺ et OH⁻ est la plus concentrée.
+::: verifie À toi : une solution à 0 °C
+À 0 °C, Kₑ = 1,1·10⁻¹⁵. Une solution a [OH⁻] = 2,2·10⁻⁷ mol·L⁻¹. Calculer [H₃O⁺] et dire laquelle des deux entités H₃O⁺ et OH⁻ est la plus concentrée.
 
 ---
 
-[OH⁻] = Kₑ / [H₃O⁺] = 3,0·10⁻¹⁴ / 2,0·10⁻⁸ = 1,5·10⁻⁶ mol·L⁻¹. Cette valeur est bien supérieure à 2,0·10⁻⁸ mol·L⁻¹ : les ions OH⁻ sont les plus concentrés.
+[H₃O⁺] = Kₑ / [OH⁻] = 1,1·10⁻¹⁵ / 2,2·10⁻⁷ = 5,0·10⁻⁹ mol·L⁻¹. Cette valeur est bien inférieure à 2,2·10⁻⁷ mol·L⁻¹ : les ions OH⁻ sont les plus concentrés.
 :::
 
 ::: retenir
@@ -109,7 +109,7 @@ Quand tout est fini, reste-t-il beaucoup de HNO₂ et de NH₃ ?
 | ----------- | ------------------------------------------------------------ |
 | très grande (repère : K > 10⁴) | pratiquement totale ; la réaction inverse ne se fait pratiquement pas |
 | moyenne (le manuel range ainsi K ≈ 3·10⁻⁵, pour NH₄⁺ + CH₃CO₂⁻) | moyennement limitée : réactifs et produits coexistent en quantités comparables |
-| extrêmement faible (ex. Kₑ = 1,0·10⁻¹⁴ ; 2·10⁻¹⁵ pour CH₃NH₃⁺ + Cl⁻ ⇄ CH₃NH₂ + HCl) | extrêmement limitée ; la réaction inverse est pratiquement totale |
+| extrêmement faible (ex. Kₑ = 1,0·10⁻¹⁴ ; environ 2·10⁻¹⁸ pour CH₃NH₃⁺ + Cl⁻ ⇄ CH₃NH₂ + HCl) | extrêmement limitée ; la réaction inverse est pratiquement totale |
 
 ::: exemple Que reste-t-il après le mélange de (3) ?
 
@@ -129,14 +129,15 @@ On donne K = 8,9·10⁵ à 25 °C pour (3) (cette valeur se calcule avec la dern
 **Lire K** — K indique la tendance des réactifs à se convertir en produits : très grande, la réaction directe est pratiquement totale ; moyenne, elle est moyennement limitée ; extrêmement faible, elle est extrêmement limitée, et la réaction inverse est pratiquement totale.
 Cas : pour (3), τ_f est voisin de 1 ; pour l'ionisation propre de l'eau, K = Kₑ = 1,0·10⁻¹⁴ est extrêmement faible, et la réaction est extrêmement limitée.
 Cas limite : si l'on écrit l'équation à l'envers, NO₂⁻ + NH₄⁺ ⇄ HNO₂ + NH₃, la constante devient 1/K = 1,1·10⁻⁶ : K dépend de la façon d'écrire l'équation.
+Et la température : K ne change qu'avec elle. D'après la loi de modération (chapitre 6), refroidir favorise une réaction exothermique : c'est le cas de l'ionisation de l'ammoniac dans l'eau (exercice du manuel), dont τ_f augmente quand on refroidit.
 :::
 
 ::: verifie À toi : une constante très faible
-Pour NH₄⁺ + HCOO⁻ ⇄ NH₃ + HCOOH, K = 3,2·10⁻⁶ à 25 °C. On mélange NH₄⁺ et HCOO⁻ de sorte que [NH₄⁺]₀ = [HCOO⁻]₀ = 0,10 mol·L⁻¹. Calculer [NH₃] à l'équilibre (en supposant que NH₄⁺ et HCOO⁻ restent pratiquement à 0,10 mol·L⁻¹) et conclure.
+Pour NH₄⁺ + NO₂⁻ ⇄ NH₃ + HNO₂, K = 1,1·10⁻⁶ à 25 °C. On mélange NH₄⁺ et NO₂⁻ de sorte que [NH₄⁺]₀ = [NO₂⁻]₀ = 0,20 mol·L⁻¹. Calculer [NH₃] à l'équilibre (en supposant que NH₄⁺ et NO₂⁻ restent pratiquement à 0,20 mol·L⁻¹) et conclure.
 
 ---
 
-Avec [NH₃] = [HCOOH] = z, K = z² / (0,10)², d'où z = 0,10 × √(3,2·10⁻⁶) = 0,10 × 1,8·10⁻³ = 1,8·10⁻⁴ mol·L⁻¹. Il se forme 0,18 % de produits : la réaction directe est très limitée.
+Avec [NH₃] = [HNO₂] = z, K = z² / (0,20)², d'où z = 0,20 × √(1,1·10⁻⁶) = 2,1·10⁻⁴ mol·L⁻¹. Il se forme environ 0,1 % de produits : la réaction directe est très limitée.
 :::
 
 ::: retenir
@@ -181,14 +182,15 @@ Les concentrations sont en mol·L⁻¹.
 **Sens d'évolution spontanée** — À température constante, K est fixée. Si Π < K, le sens direct ; si Π > K, le sens inverse ; si Π = K, l'équilibre. La réaction qui se produit fait tendre Π vers K.
 Cas : dans de la vapeur d'eau qui vient de se condenser, [H₃O⁺] = [OH⁻] = 0, donc Π = 0 < Kₑ : l'ionisation propre (2) se produit dans le sens direct jusqu'à ce que Π atteigne Kₑ.
 Cas limite : si un produit est absent, Π = 0 est inférieur à toute K, et la réaction directe est le seul sens possible, même quand K est très petite.
+Ajout d'eau : dans Acide₁ + Base₂ ⇄ Acide₂ + Base₁, diluer un mélange en équilibre divise les quatre concentrations par le même facteur : Π, qui en a deux en haut et deux en bas, ne change pas, et le système reste en équilibre.
 :::
 
-::: verifie À toi : un état très riche en produits
-Pour (3), HNO₂ + NH₃ ⇄ NO₂⁻ + NH₄⁺, K = 8,9·10⁵. Un état contient [NO₂⁻] = [NH₄⁺] = 0,50 mol·L⁻¹ et [HNO₂] = [NH₃] = 1,0·10⁻⁴ mol·L⁻¹. Calculer Π et donner le sens d'évolution.
+::: verifie À toi : un état riche en produits
+Pour CH₃COOH + CN⁻ ⇄ CH₃COO⁻ + HCN, K = 3,5·10⁴. Un état contient [CH₃COO⁻] = [HCN] = 0,30 mol·L⁻¹ et [CH₃COOH] = [CN⁻] = 2,0·10⁻³ mol·L⁻¹. Calculer Π et donner le sens d'évolution.
 
 ---
 
-Π = (0,50 × 0,50) / (1,0·10⁻⁴ × 1,0·10⁻⁴) = 0,25 / 1,0·10⁻⁸ = 2,5·10⁷. Cette valeur est supérieure à K = 8,9·10⁵ : le système évolue dans le sens inverse, malgré une K très grande, car il y a trop de produits par rapport à l'équilibre.
+Π = (0,30 × 0,30) / (2,0·10⁻³ × 2,0·10⁻³) = 0,090 / 4,0·10⁻⁶ = 2,25·10⁴. Cette valeur reste inférieure à K = 3,5·10⁴ : le système évolue dans le sens direct, bien que les produits soient déjà majoritaires.
 :::
 
 ::: retenir
@@ -201,7 +203,7 @@ Deux solutions d'acide de même concentration C = 1,0·10⁻² mol·L⁻¹ n'ont
 Comment un pH mesuré permet-il de chiffrer la force d'un acide ?
 
 ::: definition
-**Acide fort, acide faible, base forte, base faible** — Un acide AH est fort si sa réaction avec l'eau, AH + H₂O → A⁻ + H₃O⁺, est totale (τ_f = 1) ; il est faible si elle est limitée (τ_f < 1). De même, une base est forte si sa réaction avec l'eau, Base + H₂O → Acide + OH⁻, est totale, et faible si elle est limitée. On mesure le pH, puis on calcule τ_f = x_f / x_max à partir du tableau d'avancement, en négligeant les ions H₃O⁺ ou OH⁻ de l'ionisation propre de l'eau.
+**Acide fort, acide faible, base forte, base faible** — Un acide AH est fort si sa réaction avec l'eau, AH + H₂O → A⁻ + H₃O⁺, est totale (τ_f = 1) ; il est faible si elle est limitée (τ_f < 1). De même, une base est forte si sa réaction avec l'eau, Base + H₂O → Acide + OH⁻, est totale, et faible si elle est limitée. On mesure le pH, puis on calcule τ_f = x_f / x_max à partir du tableau d'avancement, en négligeant les ions H₃O⁺ ou OH⁻ de l'ionisation propre de l'eau (dans une solution acide, l'eau n'apporte que des ions H₃O⁺ en quantité égale à celle des ions OH⁻, soit [OH⁻] = Kₑ / [H₃O⁺], très inférieure à 10⁻⁷ mol·L⁻¹).
 :::
 
 Avec x_max = C·V (l'eau est en excès) et x_f = [H₃O⁺]_f·V pour un acide, on obtient τ_f = 10⁻ᵖᴴ / C. Pour une base, les ions OH⁻ formés valent [OH⁻]_f = Kₑ / [H₃O⁺]_f = Kₑ·10ᵖᴴ, d'où τ_f = Kₑ·10ᵖᴴ / C.
@@ -237,12 +239,12 @@ Cas : HCl à 5,0·10⁻³ mol·L⁻¹ a un pH de 2,30, donc τ_f = 10⁻²·³�
 Cas limite : comme τ_f d'un acide faible varie avec C, on ne peut pas comparer deux acides faibles par leur τ_f si leurs concentrations diffèrent : il faut une grandeur qui ne dépende pas de C (notion suivante).
 :::
 
-::: verifie À toi : un acide éthanoïque dilué
-On mesure un pH de 3,74 pour une solution d'acide éthanoïque de concentration C = 2,0·10⁻³ mol·L⁻¹. Calculer τ_f et conclure.
+::: verifie À toi : de l'acide méthanoïque
+On mesure un pH de 3,07 pour une solution d'acide méthanoïque HCOOH de concentration C = 5,0·10⁻³ mol·L⁻¹. Calculer τ_f et conclure.
 
 ---
 
-[H₃O⁺]_f = 10⁻³·⁷⁴ = 1,8·10⁻⁴ mol·L⁻¹, donc τ_f = 1,8·10⁻⁴ / 2,0·10⁻³ = 0,091. Comme τ_f < 1, la réaction avec l'eau est limitée : l'acide éthanoïque est faible, ionisé à 9 % seulement.
+[H₃O⁺]_f = 10⁻³·⁰⁷ = 8,5·10⁻⁴ mol·L⁻¹, donc τ_f = 8,5·10⁻⁴ / 5,0·10⁻³ = 0,17. Comme τ_f < 1, la réaction avec l'eau est limitée : l'acide méthanoïque est faible, ionisé à 17 % seulement.
 :::
 
 ::: retenir
@@ -255,7 +257,7 @@ Le tableau précédent montre que τ_f de l'acide éthanoïque passe de 0,013 à
 Laquelle choisir, et comment ranger tous les acides sur une même échelle ?
 
 ::: definition
-**Constante d'acidité Kₐ, pKₐ** — On compare tous les acides à un même acide de référence, H₃O⁺, du couple H₃O⁺/H₂O. Pour un couple Acideᵢ/Baseᵢ, on considère la réaction Acideᵢ + H₂O ⇄ H₃O⁺ + Baseᵢ (5). Sa constante d'équilibre est la constante d'acidité Kₐᵢ : Kₐᵢ = [H₃O⁺]·[Baseᵢ] / [Acideᵢ] à l'équilibre dynamique. Elle ne dépend que de la température. On définit pKₐ = −log Kₐ, soit Kₐ = 10⁻ᵖᴷᵃ. Un acide est d'autant plus fort que Kₐ est grande et que pKₐ est faible.
+**Constante d'acidité Kₐ, pKₐ** — On compare tous les acides à un même acide de référence, H₃O⁺, du couple H₃O⁺/H₂O. Pour un couple Acideᵢ/Baseᵢ, on considère la réaction Acideᵢ + H₂O ⇄ H₃O⁺ + Baseᵢ (5). Sa constante d'équilibre est la constante d'acidité Kₐᵢ : Kₐᵢ = [H₃O⁺]·[Baseᵢ] / [Acideᵢ] à l'équilibre dynamique. Elle ne dépend que de la température. On définit pKₐ = −log Kₐ, soit Kₐ = 10⁻ᵖᴷᵃ. Un acide est d'autant plus fort que Kₐ est grande et que pKₐ est faible. Pour un acide faible AH de concentration C, [H₃O⁺] = [A⁻] = C·τ_f et [AH] = C·(1 − τ_f) (ions de l'eau négligés), d'où Kₐ = C·τ_f² / (1 − τ_f).
 :::
 
 ::: figure Échelle des pKₐ à 25 °C (valeurs du manuel) : chaque point porte l'acide de son couple ; à gauche de −1,74 l'acide est fort et sa base conjuguée inerte, entre −1,74 et 15,74 l'acide et la base sont faibles, à droite de 15,74 l'acide est inerte et sa base forte
@@ -278,17 +280,17 @@ On reprend la solution de C = 1,0·10⁻² mol·L⁻¹ de pH 3,38 (tableau préc
 :::
 
 ::: propriete
-**Classer les acides par pKₐ** — Un acide est fort si pKₐ < −1,74, c'est-à-dire s'il est plus fort que H₃O⁺ ; faible si −1,74 < pKₐ < 15,74 ; inerte si pKₐ > 15,74. Un acide fort réagit pratiquement totalement avec l'eau, même quand son Kₐ (10² pour HNO₃) reste loin du repère 10⁴ : ce repère suppose des réactifs en quantités égales, alors que l'eau, solvant, est en très large excès devant l'acide dissous. Il ne reste de l'acide que des traces. Parmi des acides faibles, le plus fort est celui de plus petit pKₐ.
+**Classer les acides par pKₐ** — Un acide est fort si pKₐ < −1,74, c'est-à-dire s'il est plus fort que H₃O⁺ ; faible si −1,74 < pKₐ < 15,74 ; inerte si pKₐ > 15,74. Un acide fort réagit pratiquement totalement avec l'eau, même quand son Kₐ (10² pour HNO₃) reste loin du repère 10⁴ : ce repère suppose des réactifs en quantités égales, alors que l'eau, solvant, est en très large excès devant l'acide dissous. Il ne reste de l'acide que des traces. Parmi des acides faibles, le plus fort est celui de plus petit pKₐ. Dans l'eau, l'acide le plus fort qui puisse subsister est H₃O⁺ et la base la plus forte OH⁻ : à la même concentration, deux acides forts comme HI et HCl donnent le même pH.
 Cas : HCl (pKₐ = −7) et HNO₃ (pKₐ = −2) sont forts ; CH₃COOH (4,75) et NH₄⁺ (9,25) sont faibles ; CH₃OH (pKₐ ≈ 15,9) est inerte.
 Cas limite : les deux bornes viennent des couples de l'eau. Pour H₃O⁺/H₂O, l'eau étant ici l'acide ou la base du couple étudié et non plus seulement le solvant, le manuel garde sa concentration : Kₐ = [H₂O] = 55,35 (concentration de l'eau, en mol·L⁻¹), donc pKₐ = −1,74. Pour H₂O/OH⁻, Kₐ = Kₑ / [H₂O] = 1,0·10⁻¹⁴ / 55,35 = 1,8·10⁻¹⁶, donc pKₐ = 15,74.
 :::
 
 ::: verifie À toi : du Kₐ au pKₐ
-Pour le couple HClO/ClO⁻, Kₐ = 3,16·10⁻⁸ à 25 °C. Calculer le pKₐ, classer l'acide HClO et dire s'il est plus fort ou plus faible que l'acide éthanoïque (pKₐ = 4,75).
+Pour le couple HSO₄⁻/SO₄²⁻, Kₐ = 1,15·10⁻² à 25 °C. Calculer le pKₐ, classer l'acide HSO₄⁻ et dire s'il est plus fort ou plus faible que l'acide nitreux HNO₂ (pKₐ = 3,30).
 
 ---
 
-pKₐ = −log(3,16·10⁻⁸) = 7,50. Comme −1,74 < 7,50 < 15,74, HClO est un acide faible. Son pKₐ est supérieur à 4,75 : il est moins fort que l'acide éthanoïque.
+pKₐ = −log(1,15·10⁻²) = 1,94. Comme −1,74 < 1,94 < 15,74, HSO₄⁻ est un acide faible. Son pKₐ est inférieur à 3,30 : il est plus fort que HNO₂.
 :::
 
 ::: retenir
@@ -301,7 +303,7 @@ L'ion cyanure CN⁻ est la base conjuguée de l'acide cyanhydrique HCN, de pKₐ
 Ce nombre est-il lié au Kₐ du même couple ?
 
 ::: definition
-**Constante de basicité K_b, pK_b** — On compare toutes les bases à une même base de référence, OH⁻, du couple H₂O/OH⁻. Pour un couple Acideᵢ/Baseᵢ, on considère la réaction Baseᵢ + H₂O ⇄ OH⁻ + Acideᵢ (6). Sa constante d'équilibre est la constante de basicité K_bᵢ : K_bᵢ = [OH⁻]·[Acideᵢ] / [Baseᵢ] à l'équilibre dynamique. On définit pK_b = −log K_b. Une base est d'autant plus forte que K_b est grande et que pK_b est faible.
+**Constante de basicité K_b, pK_b** — On compare toutes les bases à une même base de référence, OH⁻, du couple H₂O/OH⁻. Pour un couple Acideᵢ/Baseᵢ, on considère la réaction Baseᵢ + H₂O ⇄ OH⁻ + Acideᵢ (6). Sa constante d'équilibre est la constante de basicité K_bᵢ : K_bᵢ = [OH⁻]·[Acideᵢ] / [Baseᵢ] à l'équilibre dynamique. On définit pK_b = −log K_b. Une base est d'autant plus forte que K_b est grande et que pK_b est faible. Pour une base faible de concentration C′, [OH⁻] = C′·τ_f, d'où K_b = C′·τ_f² / (1 − τ_f) ; si τ_f est très petit, K_b ≈ [OH⁻]² / C′ avec [OH⁻] = Kₑ·10ᵖᴴ.
 :::
 
 Pour un même couple, les réactions (5) et (6) ont pour somme la réaction (2) d'ionisation propre de l'eau :
@@ -335,11 +337,11 @@ Cas limite : la somme vaut 14 seulement à 25 °C. À 60 °C, pKₑ = 13,0 : pou
 :::
 
 ::: verifie À toi : un autre couple
-Pour HNO₂/NO₂⁻, pKₐ = 3,30 à 25 °C. Calculer le pK_b et le K_b de NO₂⁻ et classer cette base.
+Pour HCOOH/HCOO⁻, pKₐ = 3,75 à 25 °C. Calculer le pK_b et le K_b de HCOO⁻ et classer cette base.
 
 ---
 
-pK_b = 14 − 3,30 = 10,70, donc K_b = 10⁻¹⁰·⁷⁰ = 2,0·10⁻¹¹. Comme −1,74 < 10,70 < 15,74, NO₂⁻ est une base faible, conjuguée de l'acide faible HNO₂.
+pK_b = 14 − 3,75 = 10,25, donc K_b = 10⁻¹⁰·²⁵ = 5,6·10⁻¹¹. Comme −1,74 < 10,25 < 15,74, HCOO⁻ est une base faible, conjuguée de l'acide faible HCOOH.
 :::
 
 ::: retenir
@@ -377,17 +379,17 @@ Pour l'établir, on multiplie le numérateur et le dénominateur de Π par [H₃
 :::
 
 ::: propriete
-**K d'une réaction acide-base** — K = Kₐ₁ / Kₐ₂ = 10^(pKₐ₂ − pKₐ₁). Si K > 1, l'Acide₁ est plus fort que l'Acide₂ ; si K < 1, c'est l'Acide₂ ; si K = 1, leurs forces sont équivalentes. La somme de deux équations a pour constante le produit des constantes.
+**K d'une réaction acide-base** — K = Kₐ₁ / Kₐ₂ = 10^(pKₐ₂ − pKₐ₁). Si K > 1, l'Acide₁ est plus fort que l'Acide₂ ; si K < 1, c'est l'Acide₂ ; si K = 1, leurs forces sont équivalentes. L'acide le plus fort a la base conjuguée la plus faible. La somme de deux équations a pour constante le produit des constantes.
 Cas : HNO₂ + CH₃COO⁻ ⇄ NO₂⁻ + CH₃COOH a pour log K = 4,75 − 3,30 = 1,45, donc K = 28 : HNO₂ est plus fort que CH₃COOH.
 Cas limite : si l'un des deux couples est H₂O/OH⁻, c'est Kₑ qui intervient, non le Kₐ de H₂O/OH⁻ : CH₃COOH + OH⁻ ⇄ CH₃COO⁻ + H₂O a pour K = Kₐ(CH₃COOH) / Kₑ, soit log K = 14 − 4,75 = 9,25.
 :::
 
 ::: verifie À toi : une autre réaction
-Calculer K pour HClO + NH₃ ⇄ ClO⁻ + NH₄⁺ avec pKₐ(HClO) = 7,50 et pKₐ(NH₄⁺) = 9,25, et dire quel acide est le plus fort.
+Calculer K pour HSO₄⁻ + CH₃COO⁻ ⇄ SO₄²⁻ + CH₃COOH avec pKₐ(HSO₄⁻) = 1,94 et pKₐ(CH₃COOH) = 4,75, et dire quel acide est le plus fort.
 
 ---
 
-Acide₁ = HClO (7,50), Acide₂ = NH₄⁺ (9,25) : log K = 9,25 − 7,50 = 1,75, K = 10¹·⁷⁵ = 56 ; K > 1 : HClO est plus fort que NH₄⁺.
+Acide₁ = HSO₄⁻ (1,94), Acide₂ = CH₃COOH (4,75) : log K = 4,75 − 1,94 = 2,81, K = 10²·⁸¹ = 6,5·10² ; K > 1 : HSO₄⁻ est plus fort que CH₃COOH.
 :::
 
 ::: retenir
