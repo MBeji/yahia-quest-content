@@ -1,0 +1,129 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 2 ⭐⭐⭐ : suivre l'avancement puis inverser la polarité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. On donne E°(Fe²⁺/Fe) = −0,44 V. Calculer E°(Cd²⁺/Cd), en volts, au centième.",
+      "answerKey": {
+        "value": -0.4,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E° = 0,03 log K = 0,03 × log 21,54 ≈ 0,04 V. Comme E° = E°(Cd²⁺/Cd) − E°(Fe²⁺/Fe), E°(Cd²⁺/Cd) = −0,44 + 0,04 = −0,4 V (soit −0,40 V).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. Quel métal est le réducteur le plus fort, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cadmium, car K > 1"
+        },
+        {
+          "id": "b",
+          "text": "Le fer, car sa lame est à gauche"
+        },
+        {
+          "id": "c",
+          "text": "Le fer, car K > 1"
+        },
+        {
+          "id": "d",
+          "text": "Le cadmium, car sa lame est à droite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K > 1 : la réaction directe Fe + Cd²⁺ → Fe²⁺ + Cd est favorisée dans les conditions standard. Le fer réduit Cd²⁺ : c'est le réducteur le plus fort. La position sur le schéma ne fixe que l'écriture de l'équation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. À un instant t₁, la pile qui débite a une f.é.m. E₁ = +0,05 V. Quelles sont alors la polarité et la réaction spontanée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cd est le pôle + ; Fe + Cd²⁺ → Fe²⁺ + Cd"
+        },
+        {
+          "id": "b",
+          "text": "Cd est le pôle + ; Cd + Fe²⁺ → Cd²⁺ + Fe"
+        },
+        {
+          "id": "c",
+          "text": "Fe est le pôle + ; Fe + Cd²⁺ → Fe²⁺ + Cd"
+        },
+        {
+          "id": "d",
+          "text": "Fe est le pôle + ; Cd + Fe²⁺ → Cd²⁺ + Fe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E₁ = V_Cd − V_Fe > 0 : la lame de cadmium est le pôle +. E > 0 : la réaction directe de l'équation associée a lieu, le fer s'oxyde et Cd²⁺ est réduit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. E° = 0,04 V. À l'instant t₁, l'avancement volumique de la réaction Fe + Cd²⁺ → Fe²⁺ + Cd est y. Quelle expression donne la f.é.m. E₁, en volts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E₁ = 0,04 − 0,03 log((C₂ − y)/(C₁ + y))",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "E₁ = 0,04 − 0,03 log((C₁ − y)/(C₂ + y))"
+        },
+        {
+          "id": "c",
+          "text": "E₁ = 0,04 − 0,06 log((C₁ + y)/(C₂ − y))"
+        },
+        {
+          "id": "d",
+          "text": "E₁ = 0,04 − 0,03 log((C₁ + y)/(C₂ − y))"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La réaction consomme Cd²⁺ et produit Fe²⁺ : [Fe²⁺] = C₁ + y et [Cd²⁺] = C₂ − y. Π = [Fe²⁺]/[Cd²⁺] et le coefficient vaut 0,06/2 = 0,03 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. E° = 0,04 V. À l'instant t₁, E₁ = 0,05 V et l'avancement volumique de la réaction spontanée est y = 2,49·10⁻² mol·L⁻¹. Calculer C₂, en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.004,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "0,05 = 0,04 − 0,03 log((C₁ + y)/(C₂ − y)) donne (C₁ + y)/(C₂ − y) = 10^(−1/3) ≈ 0,464. Avec C₁ + y = 0,0349 : C₂ − y ≈ 0,0752 et C₂ ≈ 0,1 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile Fe | Fe²⁺ (C₁) || Cd²⁺ (C₂) | Cd, avec C₁ = 10⁻² mol·L⁻¹ ; la constante d'équilibre de son équation associée est K = 21,54. Les volumes des deux solutions sont égaux et constants. Au départ C₂ = 0,1 mol·L⁻¹. L'équilibre atteint, on veut inverser la polarité en ne modifiant que [Cd²⁺], qui doit prendre la valeur C. Quelle condition doit-on respecter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C < 4,9·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "C > 4,9·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "C < 0,105 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C > 0,105 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'équilibre [Fe²⁺]/[Cd²⁺] = K et [Fe²⁺] + [Cd²⁺] = 0,11 mol·L⁻¹ : [Fe²⁺] ≈ 0,105 et [Cd²⁺] ≈ 4,9·10⁻³ mol·L⁻¹. Inverser la polarité exige E < 0, soit Π = [Fe²⁺]/C > K, donc C < 0,105/21,54 ≈ 4,9·10⁻³ mol·L⁻¹ : on dilue le compartiment du cadmium.",
+      "difficulty": 3
+    }
+  ]
+}

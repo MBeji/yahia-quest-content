@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision (type examen) : de la mesure à la constante",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans la pile Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || Cu²⁺ (1 mol·L⁻¹) | Cu, on mesure E = +0,34 V. Quelle réaction se produit quand elle débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu + 2 H₃O⁺ → Cu²⁺ + H₂ + 2 H₂O",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "b",
+          "text": "H₂ + Cu + 2 H₂O → 2 H₃O⁺ + Cu²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Cu²⁺ + 2 H₃O⁺ → Cu + H₂ + 2 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "H₂ + Cu²⁺ + 2 H₂O → 2 H₃O⁺ + Cu"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E > 0 : la réaction directe de l'équation associée H₂ + Cu²⁺ + 2 H₂O ⇄ 2 H₃O⁺ + Cu a lieu, avec H₂ oxydé et Cu²⁺ réduit. La réaction inverse demanderait E < 0 ; les deux autres écritures ne conservent pas la charge.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Pour une pile à 25 °C, associer chaque situation à ce qui en découle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Π = 1"
+        },
+        {
+          "id": "l2",
+          "text": "Π = K"
+        },
+        {
+          "id": "l3",
+          "text": "E° > 0"
+        },
+        {
+          "id": "l4",
+          "text": "Π > K"
+        },
+        {
+          "id": "r1",
+          "text": "La f.é.m. est nulle"
+        },
+        {
+          "id": "r2",
+          "text": "La f.é.m. est égale à la f.é.m. standard"
+        },
+        {
+          "id": "r3",
+          "text": "La constante d'équilibre dépasse 1"
+        },
+        {
+          "id": "r4",
+          "text": "La réaction inverse de l'équation associée a lieu"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Π = 1 annule log Π, donc E = E°. Π = K est l'équilibre : E = 0. log K = nE°/0,06 : E° > 0 donne K > 1. Π > K rend E négative : le système évolue dans le sens inverse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile M₂ | M₂²⁺ || M₁²⁺ | M₁ a pour constante d'équilibre K = 1,0·10⁻⁶ à 25 °C. Calculer sa f.é.m. standard, en volts, au centième.",
+      "answerKey": {
+        "value": -0.18,
+        "tolerance": 0.005,
+        "unit": "V"
+      },
+      "explanation": "E° = (0,06/n) log K = 0,03 × (−6) = −0,18 V. Comme K < 1, E° est négative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On réécrit l'équation associée d'une pile en multipliant tous ses coefficients par 2. Que deviennent K et E° ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K est élevée au carré, E° ne change pas"
+        },
+        {
+          "id": "b",
+          "text": "K est multipliée par 2, E° ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "K est élevée au carré, E° est doublée"
+        },
+        {
+          "id": "d",
+          "text": "K ne change pas, E° est divisée par 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La nouvelle constante est K² et le nombre d'électrons devient 2n : E° = (0,06/2n) log K² = (0,06/n) log K. E° caractérise les deux couples, pas l'écriture de l'équation.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une lame de zinc plongée dans une solution de Sn²⁺ à 1,0 mol·L⁻¹ se couvre d'un dépôt d'étain. Cocher toutes les conclusions exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sn²⁺ est un oxydant plus fort que Zn²⁺."
+        },
+        {
+          "id": "b",
+          "text": "E°(Sn²⁺/Sn) est supérieur à E°(Zn²⁺/Zn)."
+        },
+        {
+          "id": "c",
+          "text": "La pile Zn | Zn²⁺ || Sn²⁺ | Sn a une f.é.m. standard négative."
+        },
+        {
+          "id": "d",
+          "text": "Une lame d'étain dans Zn²⁺ à 1,0 mol·L⁻¹ se couvrirait aussi de zinc."
+        },
+        {
+          "id": "e",
+          "text": "Le zinc est un réducteur plus fort que l'étain."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Zn + Sn²⁺ → Zn²⁺ + Sn est spontanée : Sn²⁺ est l'oxydant le plus fort, Zn le réducteur le plus fort, et E°(Sn) > E°(Zn). La f.é.m. standard de Zn | Zn²⁺ || Sn²⁺ | Sn, droite moins gauche, est donc positive. La réaction inverse ne se produit pas à ces concentrations.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Zn | Zn²⁺ || Pb²⁺ | Pb a pour f.é.m. standard 0,64 V. À 25 °C, elle indique 0,70 V. Calculer la fonction usuelle des concentrations Π (nombre sans unité).",
+      "answerKey": {
+        "value": 0.01,
+        "tolerance": 0.0005
+      },
+      "explanation": "0,70 = 0,64 − 0,03 log Π donne log Π = −2, soit Π = [Zn²⁺]/[Pb²⁺] = 0,01.",
+      "difficulty": 2
+    }
+  ]
+}

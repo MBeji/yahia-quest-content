@@ -2,7 +2,7 @@
 
 > 💡 «Une f.é.m. se calcule : la différence de deux potentiels standards dit dans quel sens une pile débite et lequel de deux oxydants l'emporte.»
 
-Une pile Daniell neuve affiche 1,10 V, la même pile presque épuisée n'en affiche presque plus, et une pile zinc-plomb en donne environ 0,63 : une seule loi relie-t-elle ces valeurs aux concentrations, et peut-on classer d'un coup tous les oxydants sans monter toutes les piles ? Sept notions répondent : la loi de la f.é.m., la pile usée et la constante K, la comparaison de deux oxydants, l'électrode normale à hydrogène, le potentiel d'électrode et le potentiel standard, la relation E° = E°_D − E°_G, et le classement électrochimique. On suppose acquis la pile Daniell, son symbole, son équation chimique associée et E = V_D − V_G (chapitre 12), ainsi que la fonction Π, la constante K et la comparaison de Π et de K (chapitre 5).
+Une pile Daniell neuve affiche 1,10 V, la même pile presque épuisée n'en affiche presque plus, et une pile zinc-plomb en donne environ 0,64 : une seule loi relie-t-elle ces valeurs aux concentrations, et peut-on classer d'un coup tous les oxydants sans monter toutes les piles ? Sept notions répondent : la loi de la f.é.m., la pile usée et la constante K, la comparaison de deux oxydants, l'électrode normale à hydrogène, le potentiel d'électrode et le potentiel standard, la relation E° = E°_D − E°_G, et le classement électrochimique. On suppose acquis la pile Daniell, son symbole, son équation chimique associée et E = V_D − V_G (chapitre 10), ainsi que la fonction Π, la constante K et la comparaison de Π et de K (chapitre 5).
 
 ## 📈 La f.é.m. dépend des concentrations : E = E° − (0,06/n) log Π
 
@@ -59,6 +59,8 @@ Ici Π = [M₂ⁿ⁺]/[M₁ⁿ⁺] est la fonction usuelle des concentrations (l
 
 Sur la figure, l'ordonnée à l'origine de la droite (log Π = 0, donc Π = 1) est E° = 1,10 V, et sa pente −0,03 V est le coefficient −0,06/n de la formule avec n = 2.
 
+**Diluer un compartiment, pas l'autre** — La pile Zn | Zn²⁺ (1,0 mol·L⁻¹) || Pb²⁺ (1,0 mol·L⁻¹) | Pb a Π = 1 : le voltmètre mesure donc sa f.é.m. standard, 0,64 V. Si l'on dilue 100 fois la solution de **droite** (Pb²⁺, au dénominateur de Π = [Zn²⁺]/[Pb²⁺]), Π = 100 et E = 0,64 − 0,06 = 0,58 V. Si l'on dilue 100 fois la solution de **gauche** (Zn²⁺, au numérateur), Π = 0,01 et E = 0,64 + 0,06 = 0,70 V. Avant tout calcul, repère donc dans quel compartiment l'eau est ajoutée.
+
 ::: exemple Les deux piles du TP
 
 1. L'équation associée est Zn + Cu²⁺ ⇄ Zn²⁺ + Cu avec n = 2 : le zinc cède 2 électrons et chaque ion Cu²⁺ en capte 2 ; le coefficient de log Π vaut donc 0,06/2 = 0,03 V.
@@ -78,12 +80,12 @@ Cas : la pente vaut −0,06 V pour n = 1, −0,03 V pour n = 2 et −0,02 V pour
 Cas limite : le coefficient 0,06 n'est valable qu'à 25 °C ; à une autre température, il est différent.
 :::
 
-::: verifie À toi : une pile zinc-plomb
-La pile Zn | Zn²⁺ (0,10 mol·L⁻¹) || Pb²⁺ (0,0010 mol·L⁻¹) | Pb a pour f.é.m. standard E° = 0,63 V. Calculer sa f.é.m. à 25 °C.
+::: verifie À toi : une pile cobalt-plomb
+La pile Co | Co²⁺ (0,50 mol·L⁻¹) || Pb²⁺ (0,0050 mol·L⁻¹) | Pb a pour f.é.m. standard E° = 0,15 V. Calculer sa f.é.m. à 25 °C.
 
 ---
 
-L'équation associée est Zn + Pb²⁺ ⇄ Zn²⁺ + Pb, avec n = 2, donc un coefficient 0,03 V. Π = [Zn²⁺]/[Pb²⁺] = 0,10/0,0010 = 100, log Π = 2. E = 0,63 − 0,03 × 2 = 0,57 V : Π > 1, donc E est inférieure à E°.
+L'équation associée est Co + Pb²⁺ ⇄ Co²⁺ + Pb, avec n = 2, donc un coefficient 0,03 V. Π = [Co²⁺]/[Pb²⁺] = 0,50/0,0050 = 100, log Π = 2. E = 0,15 − 0,03 × 2 = 0,09 V : Π > 1, donc E est inférieure à E°.
 :::
 
 ::: retenir
@@ -120,12 +122,12 @@ Cas : E° = 0,30 V avec n = 2 donne log K = 10, soit K = 10¹⁰.
 Cas limite : un K immense indique qu'une réaction est possible et quasi totale, mais ne dit rien de sa vitesse (voir la dernière notion).
 :::
 
-::: verifie À toi : une pile nickel-cuivre
-La pile Ni | Ni²⁺ || Cu²⁺ | Cu a pour f.é.m. standard E° = 0,60 V. Que vaut sa constante d'équilibre K à 25 °C ?
+::: verifie À toi : une pile zinc-nickel
+La pile Zn | Zn²⁺ || Ni²⁺ | Ni a pour f.é.m. standard E° = 0,50 V. Que vaut sa constante d'équilibre K à 25 °C ?
 
 ---
 
-L'équation associée est Ni + Cu²⁺ ⇄ Ni²⁺ + Cu, avec n = 2. Une pile usée a E = 0 et Π = K, donc log K = nE°/0,06 = 2 × 0,60/0,06 = 20, soit K = 10²⁰. K est très supérieur à 1, comme E° > 0.
+L'équation associée est Zn + Ni²⁺ ⇄ Zn²⁺ + Ni, avec n = 2. Une pile usée a E = 0 et Π = K, donc log K = nE°/0,06 = 2 × 0,50/0,06 ≈ 16,67, soit K ≈ 4,6 × 10¹⁶. K est très supérieur à 1, comme E° > 0.
 :::
 
 ::: retenir
@@ -161,12 +163,12 @@ Cas : dans Fe | Fe²⁺ || Pb²⁺ | Pb, Π = 50 < K, E > 0 : réaction directe 
 Cas limite : quand E° est voisin de zéro, un écart de concentrations suffit à renverser le sens : le signe de E° ne décide plus seul.
 :::
 
-::: verifie À toi : cobalt et zinc
-La pile Co | Co²⁺ || Zn²⁺ | Zn a pour f.é.m. standard E° = −0,48 V. Quel est l'oxydant le plus fort, Co²⁺ ou Zn²⁺, et que vaut K ?
+::: verifie À toi : nickel et zinc
+La pile Ni | Ni²⁺ || Zn²⁺ | Zn a pour f.é.m. standard E° = −0,50 V. Quel est l'oxydant le plus fort, Ni²⁺ ou Zn²⁺, et que vaut K ?
 
 ---
 
-E° < 0 : Ox₁ = Zn²⁺, à droite, est l'oxydant le plus faible ; Co²⁺ est donc le plus fort et Co un réducteur plus faible que Zn. K = 10^(2 × (−0,48)/0,06) = 10⁻¹⁶, très inférieur à 1, ce qui confirme que la réaction directe Co + Zn²⁺ → Co²⁺ + Zn n'est pas spontanée dans les conditions standard.
+E° < 0 : Ox₁ = Zn²⁺, à droite, est l'oxydant le plus faible ; Ni²⁺ est donc le plus fort et Ni un réducteur plus faible que Zn. K = 10^(2 × (−0,50)/0,06) ≈ 2,2 × 10⁻¹⁷, très inférieur à 1 : la réaction directe Ni + Zn²⁺ → Ni²⁺ + Zn n'est pas spontanée dans les conditions standard.
 :::
 
 ::: retenir
@@ -227,12 +229,12 @@ Cas : le mot « électrode » désigne à la rigueur la lame seule, mais on l'em
 Cas limite : sans lame métallique, le dihydrogène seul ne peut ni donner ni recevoir d'électrons du circuit : la demi-pile n'existerait pas.
 :::
 
-::: verifie À toi : une autre demi-pile à hydrogène
-Une demi-pile à hydrogène est réalisée avec une solution où [H₃O⁺] = 1,0 mol·L⁻¹, mais le dihydrogène est sous 2 atm. Est-ce une E.N.H. ?
+::: verifie À toi : une lame de zinc à la place du platine
+On envoie du dihydrogène sous 1 atm sur une lame de zinc plongée dans une solution où [H₃O⁺] = 1,0 mol·L⁻¹. A-t-on réalisé une E.N.H. ?
 
 ---
 
-Non. Une E.N.H. exige les deux conditions en même temps : [H₃O⁺] = 1 mol·L⁻¹ et P(H₂) = 1 atm. Ici la concentration convient, mais la pression est double : c'est une demi-pile à hydrogène quelconque, pas la référence.
+Non. La pression et la concentration conviennent, mais la lame n'est pas inattaquable : le zinc est oxydé par les ions H₃O⁺ (E°(Zn²⁺/Zn) = −0,76 V est inférieur à 0 V). Il faut une lame de platine platiné, qui sert de support aux échanges d'électrons sans y participer.
 :::
 
 ::: retenir
@@ -298,12 +300,12 @@ Cas : Cu²⁺/Cu (+0,34 V) : Cu²⁺ est un oxydant plus fort que H₃O⁺ ; Zn�
 Cas limite : avec l'E.N.H. à droite et la lame de zinc à gauche, la même pile donnerait +0,76 V ; le signe d'une f.é.m. dépend du schéma, et E°(Zn²⁺/Zn) a une valeur unique parce que l'E.N.H. est toujours à gauche.
 :::
 
-::: verifie À toi : le nickel contre l'E.N.H.
-Dans la pile Pt | H₂ (1 atm) | H₃O⁺ (1,0 mol·L⁻¹) || Ni²⁺ (1,0 mol·L⁻¹) | Ni, le voltmètre indique −0,26 V. Donner E°(Ni²⁺/Ni), la borne + et la réaction spontanée.
+::: verifie À toi : l'argent contre l'E.N.H.
+Dans la pile Pt | H₂ (1 atm) | H₃O⁺ (1,0 mol·L⁻¹) || Ag⁺ (1,0 mol·L⁻¹) | Ag, le voltmètre indique +0,80 V. Donner E°(Ag⁺/Ag), la borne + et la réaction spontanée.
 
 ---
 
-Π = 1, donc E° = E = −0,26 V. E < 0 : la borne + est à gauche, côté E.N.H., et le nickel est la borne − : il est oxydé par H₃O⁺. La réaction spontanée est Ni + 2 H₃O⁺ → Ni²⁺ + H₂ + 2 H₂O, et Ni²⁺ est un oxydant plus faible que H₃O⁺.
+Π = 1, donc E° = E = +0,80 V. E > 0 : la borne + est à droite, sur la lame d'argent. Les ions Ag⁺ sont réduits et le dihydrogène est oxydé : H₂ + 2 Ag⁺ + 2 H₂O → 2 H₃O⁺ + 2 Ag. Ag⁺ est un oxydant plus fort que H₃O⁺.
 :::
 
 ::: retenir
@@ -336,15 +338,15 @@ Les E_D et E_G sont des potentiels d'électrode (définis contre l'E.N.H.), à n
 ::: propriete
 **E° ne dépend pas de l'écriture de l'équation** — Si l'on multiplie l'équation associée par 2, n double et K devient K², donc log K double : E° = (0,06/n) log K est inchangé.
 Cas : Fe + Ni²⁺ ⇄ Fe²⁺ + Ni a n = 2 et K = 10⁶ ; 2 Fe + 2 Ni²⁺ ⇄ 2 Fe²⁺ + 2 Ni a n = 4 et K′ = K² = 10¹², d'où E° = (0,06/4) × 12 = 0,18 V.
-Cas limite : dans ce chapitre, les deux couples d'une pile échangent le même nombre d'électrons (n = 2 ou n = 3 ici) ; E° se calcule toujours par la différence des deux potentiels standards.
+Cas limite : dans ce chapitre, les deux couples d'une pile échangent le même nombre d'électrons (n = 1, 2 ou 3) ; E° se calcule toujours par la différence des deux potentiels standards.
 :::
 
-::: verifie À toi : cobalt et cuivre
-On donne E°(Co²⁺/Co) = −0,28 V et E°(Cu²⁺/Cu) = +0,34 V. Calculer E° de Co | Co²⁺ || Cu²⁺ | Cu, puis de Cu | Cu²⁺ || Co²⁺ | Co.
+::: verifie À toi : magnésium et nickel
+On donne E°(Mg²⁺/Mg) = −2,37 V et E°(Ni²⁺/Ni) = −0,26 V. Calculer E° de Mg | Mg²⁺ || Ni²⁺ | Ni, puis de Ni | Ni²⁺ || Mg²⁺ | Mg.
 
 ---
 
-Pour Co | Co²⁺ || Cu²⁺ | Cu, droite moins gauche : E° = 0,34 − (−0,28) = +0,62 V. Pour Cu | Cu²⁺ || Co²⁺ | Co, les rôles sont échangés : E° = −0,28 − 0,34 = −0,62 V. C'est la même pile écrite à l'envers : la valeur absolue est la même, seul le signe suit le schéma.
+Pour Mg | Mg²⁺ || Ni²⁺ | Ni, droite moins gauche : E° = −0,26 − (−2,37) = +2,11 V. Pour Ni | Ni²⁺ || Mg²⁺ | Mg, les rôles sont échangés : E° = −2,37 − (−0,26) = −2,11 V. C'est la même pile écrite à l'envers : la valeur absolue est la même, seul le signe suit le schéma.
 :::
 
 ::: retenir
@@ -408,12 +410,12 @@ Cas : le zinc dans Fe²⁺ réagit (−0,44 V > −0,76 V), le fer dans Zn²⁺ 
 Cas limite : une réaction prévue possible peut être si lente qu'on ne l'observe pas (équilibre métastable) : le tableau dit ce qui est possible, pas à quelle vitesse.
 :::
 
-::: verifie À toi : fer et zinc
-On plonge une lame de fer dans une solution de sulfate de zinc à 1,0 mol·L⁻¹, puis une lame de zinc dans une solution de sulfate de fer (II) à 1,0 mol·L⁻¹. Dans quel cas y a-t-il une réaction ?
+::: verifie À toi : cobalt et plomb
+On plonge une lame de cobalt dans une solution de nitrate de plomb (II) à 1,0 mol·L⁻¹, puis une lame de plomb dans une solution de nitrate de cobalt (II) à 1,0 mol·L⁻¹. On donne E°(Co²⁺/Co) = −0,28 V et E°(Pb²⁺/Pb) = −0,13 V. Dans quel cas y a-t-il une réaction ?
 
 ---
 
-E°(Zn²⁺/Zn) = −0,76 V est inférieur à E°(Fe²⁺/Fe) = −0,44 V : Fe²⁺ est l'oxydant le plus fort et Zn le réducteur le plus fort. Le zinc dans Fe²⁺ réagit, Zn + Fe²⁺ → Zn²⁺ + Fe ; le fer dans Zn²⁺ ne réagit pas, car Zn²⁺ est l'oxydant le plus faible.
+E°(Pb²⁺/Pb) est supérieur à E°(Co²⁺/Co) : Pb²⁺ est l'oxydant le plus fort et Co le réducteur le plus fort. Le cobalt dans Pb²⁺ réagit, Co + Pb²⁺ → Co²⁺ + Pb ; le plomb dans Co²⁺ ne réagit pas.
 :::
 
 ::: retenir

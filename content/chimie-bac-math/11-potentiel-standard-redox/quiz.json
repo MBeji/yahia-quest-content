@@ -1,0 +1,151 @@
+{
+  "title": "Test de compréhension ⭐ : potentiel standard d'un couple redox",
+  "questions": [
+    {
+      "prompt": "Pour réaliser la demi-pile à hydrogène, on envoie du dihydrogène gazeux sur une lame plongée dans une solution. Quel montage convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une lame de platine platiné dans une solution acide"
+        },
+        {
+          "id": "b",
+          "text": "Une lame de zinc platiné dans une solution acide"
+        },
+        {
+          "id": "c",
+          "text": "Une lame de platine platiné dans de l'eau salée neutre"
+        },
+        {
+          "id": "d",
+          "text": "Une lame de cuivre poli dans une solution acide"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le couple est H₃O⁺/H₂ : il faut des ions H₃O⁺ en solution, du dihydrogène, et une lame inattaquable qui fixe le gaz à sa surface. C'est le platine platiné dans une solution acide. Le zinc est attaqué par l'acide, l'eau salée neutre n'apporte pratiquement pas d'ions H₃O⁺, et un cuivre poli n'offre pas la surface poreuse qui fixe le gaz.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle pile faut-il réaliser pour que sa f.é.m. soit, par définition, le potentiel standard E°(Al³⁺/Al) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Al dans Al³⁺ (1,0 mol·L⁻¹) à gauche, E.N.H. à droite"
+        },
+        {
+          "id": "b",
+          "text": "E.N.H. à gauche, Al dans Al³⁺ (0,10 mol·L⁻¹) à droite"
+        },
+        {
+          "id": "c",
+          "text": "E.N.H. à gauche, Al dans Al³⁺ (1,0 mol·L⁻¹) à droite"
+        },
+        {
+          "id": "d",
+          "text": "Al dans Al³⁺ (0,10 mol·L⁻¹) à gauche, E.N.H. à droite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La définition impose deux choses : l'E.N.H. placée à gauche, et le couple étudié à droite avec Π = 1, soit [Al³⁺] = 1,0 mol·L⁻¹. Échanger les demi-piles change le signe de la f.é.m. ; avec 0,10 mol·L⁻¹, on mesure un potentiel d'électrode, pas le potentiel standard.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pile M₂ | M₂ⁿ⁺ || M₁ⁿ⁺ | M₁ a pour f.é.m. standard E° à 25 °C. Quelle relation donne la constante K de son équation chimique associée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = 10^(E°/0,06)",
+          "misconceptionTag": "phys.pile.k-sans-n"
+        },
+        {
+          "id": "b",
+          "text": "K = 10^(nE°/0,06)"
+        },
+        {
+          "id": "c",
+          "text": "K = 10^(−nE°/0,06)"
+        },
+        {
+          "id": "d",
+          "text": "K = 10^(0,06/(nE°))"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équilibre, E = 0 et Π = K : la loi donne 0 = E° − (0,06/n) log K, d'où log K = nE°/0,06. Oublier n n'est juste que pour n = 1 ; un signe moins donnerait K < 1 quand E° > 0 ; renverser la fraction n'a pas de sens pour E° = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La pile Sn | Sn²⁺ (1,0 mol·L⁻¹) || Pb²⁺ (0,10 mol·L⁻¹) | Pb a pour f.é.m. standard E° = 0,01 V à 25 °C. Quelle réaction se produit quand elle débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sn + Pb²⁺ → Sn²⁺ + Pb",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "b",
+          "text": "Aucune, car E° est presque nulle"
+        },
+        {
+          "id": "c",
+          "text": "Sn²⁺ + Pb²⁺ → Sn + Pb"
+        },
+        {
+          "id": "d",
+          "text": "Pb + Sn²⁺ → Pb²⁺ + Sn"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = E° − 0,03 log([Sn²⁺]/[Pb²⁺]) = 0,01 − 0,03 × log 10 = −0,02 V. E < 0 : c'est l'inverse de l'équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb qui a lieu. Une petite valeur de E° n'empêche pas la réaction, et deux cations ne peuvent pas être réduits ensemble sans réducteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne E°(Cu²⁺/Cu) = +0,34 V et E°(Ag⁺/Ag) = +0,80 V. On plonge un fil de cuivre dans une solution de nitrate d'argent à 1,0 mol·L⁻¹. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De l'argent se dépose et la solution bleuit"
+        },
+        {
+          "id": "b",
+          "text": "Du cuivre se dépose sur le fil et le bleuit"
+        },
+        {
+          "id": "c",
+          "text": "Rien, car les deux potentiels sont positifs"
+        },
+        {
+          "id": "d",
+          "text": "Du dihydrogène se dégage autour du fil"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E°(Ag⁺/Ag) est le plus élevé : Ag⁺ oxyde le cuivre, Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag. L'argent se dépose et les ions Cu²⁺ colorent la solution en bleu. Le signe commun des deux potentiels ne compte pas, seul leur ordre décide ; aucun ion H₃O⁺ n'est en jeu en quantité notable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La pile Fe | Fe²⁺ || Sn²⁺ | Sn a une f.é.m. E = +0,30 V. On la ferme sur un résistor. Quelle description est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Borne + : Sn ; les électrons vont de l'étain vers le fer"
+        },
+        {
+          "id": "b",
+          "text": "Borne + : Fe ; les électrons vont du fer vers l'étain"
+        },
+        {
+          "id": "c",
+          "text": "Borne + : Sn ; les électrons vont du fer vers l'étain"
+        },
+        {
+          "id": "d",
+          "text": "Borne + : Fe ; les électrons vont de l'étain vers le fer"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = V_D − V_G > 0 : la lame d'étain, à droite, est la borne +. Dans le circuit extérieur, les électrons partent de la borne − (le fer, qui s'oxyde) et arrivent à la borne + (l'étain, où Sn²⁺ est réduit).",
+      "difficulty": 2
+    }
+  ]
+}
