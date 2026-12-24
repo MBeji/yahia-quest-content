@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2017 principale · Fauteuil roulant ⭐⭐⭐ : lire un indicateur de charge à comparateurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les entrées e− reçoivent V−, prise sur un pont : Rh = 12 kΩ vers la tension Vbat de la batterie et Re = 3 kΩ vers la masse. La batterie est jugée déchargée à Vbat = 19,5 V. Calculer V−, en volts.",
+      "answerKey": {
+        "value": 3.9,
+        "unit": "V"
+      },
+      "explanation": "V− = Vbat × Re/(Rh + Re) = 19,5 × 3/15 = 3,9 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les références viennent d'une chaîne alimentée par Vs = 5 V : quatre résistances R = 1 kΩ puis Rb = 16 kΩ vers la masse, aucun courant n'entrant dans les A.L.I. Calculer le courant I de la chaîne, en milliampères.\n<svg viewBox=\"-55 0 300 300\"><title>Chaîne de résistances des références</title><text x=\"62\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Vs = 5 V</text><polyline points=\"68 18 80 18 80 285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"73\" y=\"27\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"68\" y=\"49\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R</text><rect x=\"73\" y=\"77\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"68\" y=\"99\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R</text><rect x=\"73\" y=\"127\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"68\" y=\"149\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R</text><rect x=\"73\" y=\"177\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"68\" y=\"199\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">R</text><rect x=\"73\" y=\"227\" width=\"14\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"68\" y=\"249\" font-size=\"11\" font-weight=\"500\" text-anchor=\"end\" fill=\"#0f172a\">Rb</text><polyline points=\"71 285 89 285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"74 289 86 289\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"77 293 83 293\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"18\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"80 18 130 18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"22\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V1</text><circle cx=\"80\" cy=\"70\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"80 70 130 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"74\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V2</text><circle cx=\"80\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"80 120 130 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"124\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V3</text><circle cx=\"80\" cy=\"170\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"80 170 130 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"174\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V4</text><circle cx=\"80\" cy=\"220\" r=\"2.5\" fill=\"#0f172a\"/><polyline points=\"80 220 130 220\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"136\" y=\"224\" font-size=\"11\" font-weight=\"500\" text-anchor=\"start\" fill=\"#0f172a\">V5</text></svg>",
+      "answerKey": {
+        "value": 0.25,
+        "unit": "mA"
+      },
+      "explanation": "I = Vs/(4·R + Rb) = 5 V/20 kΩ = 0,25 mA.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Sur chaque comparateur, la référence Vn est appliquée à e+ et la tension V− à e−. Que vaut la sortie quand V− dépasse Vn ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 V"
+        },
+        {
+          "id": "b",
+          "text": "0 V"
+        },
+        {
+          "id": "c",
+          "text": "−5 V"
+        },
+        {
+          "id": "d",
+          "text": "La différence Vn − V−"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Vd = Vn − V− est négative : la sortie prend la limite basse, qui est 0 V avec cette alimentation.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les entrées e− reçoivent V−, prise sur un pont : Rh = 12 kΩ vers la tension Vbat de la batterie et Re = 3 kΩ vers la masse. Les entrées e+ de A1 à A5 reçoivent V1 = 5 V, V2 = 4,75 V, V3 = 4,5 V, V4 = 4,25 V et V5 = 4 V. Chaque LED, reliée au +5 V, s'allume quand la sortie de son A.L.I. vaut 0 V. La batterie est à 24 V. Quelles LED sont allumées ? (choisir toutes les bonnes réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "H1"
+        },
+        {
+          "id": "b",
+          "text": "H2"
+        },
+        {
+          "id": "c",
+          "text": "H3"
+        },
+        {
+          "id": "d",
+          "text": "H4"
+        },
+        {
+          "id": "e",
+          "text": "H5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "V− = 24/5 = 4,8 V : seule V1 = 5 V reste au-dessus. La sortie de A1 vaut 5 V et les autres 0 V : H2, H3, H4 et H5 sont allumées.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). Cinq LED indiquent la charge de la batterie à l'aide de cinq A.L.I. parfaits, A1 à A5, montés en comparateurs et alimentés entre 0 et 5 V. Les entrées e− reçoivent V−, prise sur un pont : Rh = 12 kΩ vers la tension Vbat de la batterie et Re = 3 kΩ vers la masse. Les entrées e+ de A1 à A5 reçoivent V1 = 5 V, V2 = 4,75 V, V3 = 4,5 V, V4 = 4,25 V et V5 = 4 V. Chaque LED, reliée au +5 V, s'allume quand la sortie de son A.L.I. vaut 0 V. Quelle tension Vbat faut-il dépasser pour que les cinq LED soient allumées, en volts ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "V"
+      },
+      "explanation": "H1 s'allume en dernier, quand V− dépasse V1 = 5 V : Vbat × 3/15 = 5 donne Vbat = 25 V.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -181,7 +181,7 @@ Sur la figure, la sécante tend vers la tangente (T) à la courbe en M quand t�
 2. v(10) = (x_B − x_A)/(t_B − t_A) = (6,8 − 1,2)/(20 − 0) = 0,28 mmol·min⁻¹ = 2,8·10⁻⁴ mol·min⁻¹, car la vitesse est le coefficient directeur de la tangente.
 3. v_vol(10) = 2,8·10⁻⁴ / 0,100 = 2,8·10⁻³ mol·L⁻¹·min⁻¹, en divisant par V.
 4. En unité SI : 2,8·10⁻⁴ / 60 ≈ 4,7·10⁻⁶ mol·s⁻¹.
-5. Contrôle : 0,28 est compris entre v_moy(0 ; 10) = 0,40 et v_moy(10 ; 30) = 0,15, comme la courbe qui se redresse puis s'aplatit.
+5. Contrôle : 0,28 est compris entre v_moy(0 ; 10) = 0,40 et v_moy(10 ; 30) = 0,15 : la pente de la courbe ne cesse de diminuer.
 
 :::
 

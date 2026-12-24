@@ -1,0 +1,108 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · caméra sur rails ⭐⭐⭐ : point de fonctionnement et hacheur série",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "manuel": {
+    "pages": "226-229, 235",
+    "items": [
+      "Bilan des puissances",
+      "Hacheur série"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Caméra mobile sur rails : le moteur M1 du chariot, à courant continu et à excitation indépendante, développe un couple utile TuF = 20 N·m à nF = 1528 tr/min au point de fonctionnement. Quelle est sa puissance utile PuF, en watts, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 3200,
+        "tolerance": 5,
+        "unit": "W"
+      },
+      "explanation": "PuF = TuF × Ω = 20 × 2π × 1528 / 60 ≈ 3200 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Caméra mobile sur rails : le moteur M1 du chariot, à courant continu et à excitation indépendante, développe TuF = 20 N·m à nF = 1528 tr/min avec un rendement ηF = 68 %. Quelle puissance totale PaF absorbe-t-il, en watts, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 4706,
+        "tolerance": 10,
+        "unit": "W"
+      },
+      "explanation": "PuF = 20 × 2π × 1528 / 60 ≈ 3200 W, puis PaF = PuF / ηF = 3200 / 0,68 ≈ 4706 W.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Caméra mobile sur rails : le moteur M1 du chariot, à courant continu et à excitation indépendante, absorbe une puissance totale PaF et un courant d'induit IF. La puissance d'excitation Pje = 420 W est entièrement perdue dans l'inducteur. Quelle relation donne la tension UF aux bornes de l'induit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "UF = PaF / IF"
+        },
+        {
+          "id": "b",
+          "text": "UF = (PaF + Pje) / IF"
+        },
+        {
+          "id": "c",
+          "text": "UF = (PaF − Pje) / IF"
+        },
+        {
+          "id": "d",
+          "text": "UF = PaF / IF − Pje"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La puissance totale se partage en UF × IF pour l'induit et Pje pour l'inducteur : UF × IF = PaF − Pje.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Caméra mobile sur rails : le moteur M1 est alimenté par un hacheur série (interrupteur H, inductance L, diode de roue libre DR) sous UN = 500 V. Quel rapport cyclique α donne une tension moyenne de 450 V aux bornes de l'induit ?",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.005
+      },
+      "explanation": "La tension moyenne vaut α × UN, donc α = 450 / 500 = 0,9.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Caméra mobile sur rails : le moteur M1 est alimenté par un hacheur série parfait (interrupteur H, inductance L, diode de roue libre DR) sous UN = 500 V, avec un rapport cyclique α entre 0 et 1. On représente la tension uF aux bornes de la diode, à l'entrée de l'ensemble L et moteur. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uF vaut 500 V pendant que H est fermé, de 0 à αT"
+        },
+        {
+          "id": "b",
+          "text": "uF vaut 0 V pendant que H est ouvert, de αT à T"
+        },
+        {
+          "id": "c",
+          "text": "DR conduit pendant l'intervalle de αT à T"
+        },
+        {
+          "id": "d",
+          "text": "La valeur moyenne de uF vaut 500 × (1 − α)"
+        },
+        {
+          "id": "e",
+          "text": "uF reste égale à sa valeur moyenne sur toute la période"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "H fermé applique la source : uF = 500 V. H ouvert, DR conduit et impose uF = 0. La moyenne vaut α × 500 V, alors que uF instantanée alterne entre deux niveaux.",
+      "difficulty": 3
+    }
+  ]
+}
