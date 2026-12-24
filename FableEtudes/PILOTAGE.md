@@ -213,7 +213,7 @@ Lecture des colonnes :
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir ; étiquettes d'erreur d'ondes, de Fresnel, d'atome et de radioactivité absentes du registre |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 transcrits · 56 missions publiées le 2026-12-24 (ch.01-06, 08, 09) ; 6 exercices hors programme sans mission | — |
-| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 8/15 (ch.01-08) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 09-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
+| svt (`svt-bac-sciences-exp`) | ✅ validée R-7 (2026-12-24) | 12/15 (ch.01-12) | 22 sujets 2009-2019 transcrits · 97 missions planifiées | chapitres 13-15 et missions en cours d'écriture (branche `wip/svt-bac-sciences-exp`) ; sessions 2020 et suivantes absentes du Drive |
 | technologie (`technologie-bac-techniques`) | ✅ complète, génie électrique compris (R-7, 2026-12-24) | ✅ 41/41 (génie mécanique 25, génie électrique 16, 2026-12-24) | ✅ 22 sujets 2009-2019 · 50 missions de génie mécanique, 63 de génie électrique | — ; questions d'examen écartées (hors manuel, schéma non restituable, réponse non certaine) : `ROUTAGE-MISSIONS.md` de la campagne |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
