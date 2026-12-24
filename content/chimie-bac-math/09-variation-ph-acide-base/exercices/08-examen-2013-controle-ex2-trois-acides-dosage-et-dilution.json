@@ -1,0 +1,159 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 2 ⭐⭐⭐ : trois acides, un dosage puis une dilution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On veut diluer au dixième un prélèvement de 10 mL d'une solution d'acide. Remettre le protocole dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter à l'eau distillée jusqu'au trait de jauge"
+        },
+        {
+          "id": "b",
+          "text": "Prélever 10 mL de la solution mère avec une pipette jaugée"
+        },
+        {
+          "id": "c",
+          "text": "Boucher la fiole et l'agiter pour homogénéiser"
+        },
+        {
+          "id": "d",
+          "text": "Verser le prélèvement dans une fiole jaugée de 100 mL"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On prélève à la pipette jaugée, on verse dans la fiole jaugée de 100 mL, on complète à l'eau distillée jusqu'au trait, puis on agite. La solution obtenue est dix fois moins concentrée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, on dose par la même soude (concentration C_B) 20 mL de chacune des solutions S₁, S₂, S₃ des monoacides A₁H, A₂H, A₃H. Concentrations : C₁, C₂ = 2 C₃ et C₃ ; pH initiaux : 3,4 ; 2,0 ; 2,0 ; volumes équivalents V_BE : 10, 20 et 10 mL. Quelles relations obtient-on entre les concentrations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = 2 C₃ et C₂ = C₁"
+        },
+        {
+          "id": "b",
+          "text": "C₁ = C₃ et C₁ = 2 C₂"
+        },
+        {
+          "id": "c",
+          "text": "C₂ = C₁ et C₃ = 2 C₁"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = C₃ et C₂ = 2 C₁"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À l'équivalence, C_i·V_A = C_B·V_BE. S₁ et S₃ exigent le même V_BE = 10 mL : C₁ = C₃. S₂ en exige 20 mL : C₂ = 2 C₁, ce qui s'accorde avec C₂ = 2 C₃ donné.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose par la même soude (concentration C_B) 20 mL de chacune des solutions S₁, S₂, S₃ des monoacides A₁H, A₂H, A₃H. Concentrations : C₁, C₂ = 2 C₃ et C₃ ; pH initiaux : 3,4 ; 2,0 ; 2,0 ; volumes équivalents V_BE : 10, 20 et 10 mL. Pourquoi A₃H est-il le plus fort des trois acides ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "même pH qu'A₂H mais plus dilué, et pH plus bas qu'A₁H à concentration égale"
+        },
+        {
+          "id": "b",
+          "text": "son volume équivalent est le plus petit des trois, à égalité avec A₁H"
+        },
+        {
+          "id": "c",
+          "text": "son pH initial est le plus petit des trois solutions étudiées, à égalité avec celui d'A₂H"
+        },
+        {
+          "id": "d",
+          "text": "sa solution est la plus diluée des trois, donc la plus ionisée d'entre elles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A₃H donne le même pH 2,0 qu'A₂H avec une solution deux fois moins concentrée, et il a même concentration que A₁H mais un pH de 2,0 contre 3,4. Ni le volume équivalent seul, ni le pH seul, sans comparer les concentrations, ne mesurent la force.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on dilue au dixième une solution d'un acide fort. Calculer la variation ΔpH = pH′ − pH (solution diluée moins solution mère).",
+      "answerKey": {
+        "value": 1,
+        "tolerance": 0.02
+      },
+      "explanation": "Pour un acide fort, pH = −log C. Diluer au dixième donne pH′ = −log (C/10) = pH + 1 : ΔpH = +1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dilue au dixième les solutions S₁, S₂ et S₃ : le pH passe de 3,4 à 3,9, de 2,0 à 2,5 et de 2,0 à 3,0 respectivement. Quelle conclusion sur A₁H et A₂H est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ils sont forts : leur pH augmente à la dilution"
+        },
+        {
+          "id": "b",
+          "text": "ils sont faibles : ΔpH = 0,5, inférieur à 1"
+        },
+        {
+          "id": "c",
+          "text": "ils sont faibles : leur pH augmente à la dilution"
+        },
+        {
+          "id": "d",
+          "text": "ils sont forts : ΔpH est le même pour les deux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un acide fort dilué au dixième, le pH monte de 1 unité. Pour A₁H et A₂H, il ne monte que de 0,5 : la dilution favorise leur ionisation, ils sont faibles. A₃H, dont le pH monte de 1, est fort.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on dose par la même soude (concentration C_B) 20 mL de chacune des solutions S₁, S₂, S₃ des monoacides A₁H, A₂H, A₃H. Concentrations : C₁, C₂ = 2 C₃ et C₃ ; pH initiaux : 3,4 ; 2,0 ; 2,0 ; volumes équivalents V_BE : 10, 20 et 10 mL. A₃H est un acide fort. Calculer la concentration C_B de la soude, exprimée en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "Pour l'acide fort, C₃ = 10⁻²·⁰ = 1,0·10⁻² mol·L⁻¹. À l'équivalence C₃·V_A = C_B·V_BE, donc C_B = 1,0·10⁻² × 20/10 = 2,0·10⁻² mol·L⁻¹, soit 2 en 10⁻² ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, S₁ (acide faible A₁H, C₁ = 1,0·10⁻² mol·L⁻¹, pH = 3,4) et S₂ (acide faible A₂H, C₂ = 2,0·10⁻² mol·L⁻¹, pH = 2,0). Quel acide est le plus fort, et quel calcul le montre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁H : son pH est le plus élevé des deux"
+        },
+        {
+          "id": "b",
+          "text": "A₂H : sa solution est la plus concentrée"
+        },
+        {
+          "id": "c",
+          "text": "A₂H : τ_f vaut 0,5 contre 0,04 pour A₁H"
+        },
+        {
+          "id": "d",
+          "text": "A₁H : τ_f vaut 0,5 contre 0,04 pour A₂H"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "τ_f = [H₃O⁺]/C : pour A₂H, 10⁻²/2·10⁻² = 0,5 ; pour A₁H, 10^(−3,4)/10⁻² = 0,040. A₂H est beaucoup plus ionisé, même à concentration plus grande : il est plus fort. Le sujet applique pKₐ = 2 pH + log C aux deux acides et trouve Kₐ₁ = 1,6·10⁻⁵ et Kₐ₂ = 5,0·10⁻³ : la conclusion est la même, bien que la relation sorte de son domaine pour A₂H, dont τ_f n'est pas petit.",
+      "difficulty": 3
+    }
+  ]
+}

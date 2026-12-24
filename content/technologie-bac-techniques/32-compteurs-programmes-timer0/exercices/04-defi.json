@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : types, ordres et temps",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "manuel": {
+    "pages": "95-101",
+    "items": [
+      "Applications des activités 8 à 11"
+    ]
+  },
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un capteur est sur RA4 avec DIV = 8. Le programme remet TMR0 à 0 à 10 et incrémente n ; i = TMR0 + n × 10. On lit n = 312 et TMR0 = 7. Combien d'impulsions le capteur a-t-il fournies au minimum depuis la mise à zéro (prédiviseur vide au départ) ?",
+      "answerKey": {
+        "value": 25016
+      },
+      "explanation": "i = 312 × 10 + 7 = 3127 avances de TMR0, chacune valant 8 impulsions : au moins 3127 × 8 = 25016.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme d'un compteur est écrit avec char n; (0 à 255) au lieu de int n; : TMR0 est remis à 0 à 10, n est alors incrémenté et i = TMR0 + n × 10 (i est int). Après 2 600 unités comptées à partir de zéro, que vaut i ?",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "Le programme incrémente n 260 fois pour 2 600 unités. Un char reprend à 0 après 255 : n = 260 − 256 = 4, donc i = 0 + 4 × 10 = 40 au lieu de 2 600.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le bouton RAZ d'un compteur i = TMR0 + n × 10 n'exécute que n = 0;. On appuie brièvement quand i vaut 527. Qu'affiche le compteur ensuite, avant toute nouvelle impulsion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "527"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "27"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n repasse à 0 mais TMR0 garde sa valeur 7 : i = 7 + 0 = 7. Il faut remettre aussi TMR0 à 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un décompteur écrit Nr = 29 - TMR0; PORTC = Dec2Bcd(Nr); if (TMR0 == 30) TMR0 = 0; dans sa boucle, avec Nr en unsigned short (0 à 255). Sélectionne toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand TMR0 vaut 30, Nr prend la valeur 255 pendant un tour"
+        },
+        {
+          "id": "b",
+          "text": "Le test TMR0 == 30 remet TMR0 à 0"
+        },
+        {
+          "id": "c",
+          "text": "Placer le test avant le calcul supprime la valeur parasite"
+        },
+        {
+          "id": "d",
+          "text": "La valeur −1 est conservée dans Nr"
+        },
+        {
+          "id": "e",
+          "text": "Le compteur ne revient jamais à 29"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "29 − 30 vaut −1, enregistré en non signé comme 255 : cette valeur est envoyée à Dec2Bcd avant le test. Celui-ci remet TMR0 à 0 (donc Nr revient à 29 au tour suivant) ; tester avant le calcul supprime la valeur parasite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un capteur donne 4 impulsions par tour d'une roue de 2 m de périmètre. TMR0 doit avancer tous les 64 m, front montant, avec /RBPU = INTEDG = 1. Quelle valeur écrire dans OPTION_REG ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0xE5"
+        },
+        {
+          "id": "b",
+          "text": "0xE7"
+        },
+        {
+          "id": "c",
+          "text": "0xEE"
+        },
+        {
+          "id": "d",
+          "text": "0xE6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut 32 tours, soit 128 impulsions : PSA = 0 et PS = 110, soit 1110 0110 = 0xE6. 0xE5 divise par 64, 0xE7 par 256 et 0xEE (PSA = 1) ne divise pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un balayage multiplexé commence à t = 0 par les unités, puis dizaines, centaines, milliers : chaque afficheur est allumé 5 ms puis tous sont éteints 1 ms. Que contient PORTC (PNP, 0 = allumé ; RC0 unités) à t = 58 ms ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0b1101"
+        },
+        {
+          "id": "b",
+          "text": "0b1011"
+        },
+        {
+          "id": "c",
+          "text": "0b1111"
+        },
+        {
+          "id": "d",
+          "text": "0b1110"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le balayage dure 24 ms : 58 = 2 × 24 + 10. À 10 ms du début d'un balayage, les dizaines (de 6 à 11 ms) sont allumées : 0b1101.",
+      "difficulty": 3
+    }
+  ]
+}

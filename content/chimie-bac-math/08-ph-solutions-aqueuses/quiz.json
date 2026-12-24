@@ -1,0 +1,139 @@
+{
+  "title": "Test de compréhension ⭐ : pH des solutions aqueuses",
+  "questions": [
+    {
+      "prompt": "Le sang d'une personne en bonne santé a un pH de 7,40. Quelle est, en mol·L⁻¹, sa concentration en ions hydronium H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5·10⁻⁷"
+        },
+        {
+          "id": "b",
+          "text": "4,0·10⁻⁸"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁻⁷"
+        },
+        {
+          "id": "d",
+          "text": "7,4·10⁻⁷"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La définition se lit à l'envers : [H₃O⁺] = 10⁻ᵖᴴ = 10^(−7,40) = 10⁻⁸ × 10^(0,60) = 4,0·10⁻⁸ mol·L⁻¹ ✓. La valeur 2,5·10⁻⁷ est la concentration en ions OH⁻ à 25 °C, et non celle des ions H₃O⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avant de mesurer le pH d'une solution au pH-mètre, quelle opération est indispensable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diluer la solution à mesurer avec de l'eau distillée"
+        },
+        {
+          "id": "b",
+          "text": "Attendre que la solution ait un pH voisin de 7"
+        },
+        {
+          "id": "c",
+          "text": "Vérifier au papier pH que la solution est acide"
+        },
+        {
+          "id": "d",
+          "text": "Étalonner l'appareil avec des solutions de pH connu"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le pH-mètre doit être préalablement étalonné ; il affiche alors le pH au centième. Diluer ou chauffer la solution changerait justement la grandeur que l'on veut mesurer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 60 °C, le produit ionique de l'eau vérifie pKₑ = 13. Quelle est, dans l'eau pure à cette température, la concentration [H₃O⁺] en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2·10⁻⁷"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻⁷",
+          "misconceptionTag": "phys.chim.neutre-toujours-ph-7"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10⁻¹³"
+        },
+        {
+          "id": "d",
+          "text": "6,5·10⁻⁷"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'eau pure est neutre : [H₃O⁺] = [OH⁻] = √Kₑ, soit pH = ½ pKₑ = 6,5 et [H₃O⁺] = 10^(−6,5) = 3,2·10⁻⁷ mol·L⁻¹ ✓. La valeur 1,0·10⁻⁷ suppose 25 °C ; 1,0·10⁻¹³ est Kₑ lui-même.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une solution d'une monobase forte a pour pH 11,30. Calculer la quantité d'ions OH⁻ contenue dans 200 mL de cette solution, en 10⁻⁴ mol, arrondie au dixième.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1,
+        "unit": "10⁻⁴ mol"
+      },
+      "explanation": "[OH⁻] = 10^(pH − pKₑ) = 10^(−2,70) = 2,0·10⁻³ mol·L⁻¹. Puis n = [OH⁻] × V = 2,0·10⁻³ × 0,200 = 4,0·10⁻⁴ mol, soit 4 en 10⁻⁴ mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout du benzoate de sodium C₆H₅CO₂Na dans de l'eau. Quel ion fixe le pH de la solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion sodium, base forte qui libère des ions OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "L'ion benzoate, acide faible qui libère des ions H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "L'ion benzoate, base faible qui libère des ions OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "L'ion sodium, acide faible qui libère des ions H₃O⁺"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le sel se dissout totalement en C₆H₅CO₂⁻ et Na⁺. Na⁺ est inerte ; C₆H₅CO₂⁻ est la base conjuguée de l'acide benzoïque et réagit avec l'eau : C₆H₅CO₂⁻ + H₂O ⇄ C₆H₅CO₂H + OH⁻.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux solutions de même concentration contiennent l'une de l'acide lactique (pKₐ = 3,8), l'autre de l'acide éthanoïque (pKₐ = 4,75), tous deux faiblement ionisés. Comment leurs pH se comparent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celui de l'acide lactique est le plus bas"
+        },
+        {
+          "id": "b",
+          "text": "Celui de l'acide éthanoïque est le plus bas",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        },
+        {
+          "id": "c",
+          "text": "Ils sont égaux, car pH = −log C pour les deux",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure sans la valeur de C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À même C, pH = ½ (pKₐ − log C) : le plus petit pKₐ donne le plus petit pH. L'acide lactique, de pKₐ 3,8, est plus fort, mais il reste faible : son pH ne vaut pas −log C.",
+      "difficulty": 2
+    }
+  ]
+}

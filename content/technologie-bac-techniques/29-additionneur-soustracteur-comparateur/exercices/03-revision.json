@@ -1,0 +1,178 @@
+{
+  "title": "🔁 Révision ⭐⭐ : du montage au programme",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "55-65",
+    "items": [
+      "Activité 2 (4560, 4511, programme)",
+      "Activités 3 et 4 (programmes)"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Un 4560 reçoit les chiffres 0111 et 0110, sans retenue d'entrée. Que présentent CO et S4 S3 S2 S1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO = 0 et S = 1101"
+        },
+        {
+          "id": "b",
+          "text": "CO = 0 et S = 0011"
+        },
+        {
+          "id": "c",
+          "text": "CO = 1 et S = 1101"
+        },
+        {
+          "id": "d",
+          "text": "CO = 1 et S = 0011"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "7 + 6 = 13 : le 4560 sort la retenue décimale CO = 1 et le chiffre 3 (0011). Le mot 1101 est la somme binaire 13 d'un additionneur non corrigé.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux 4560 en cascade additionnent les nombres BCD 76 et 58. Quel chiffre s'affiche sur l'afficheur des dizaines ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Unités : 6 + 8 = 14, donc 4 et retenue 1. Dizaines : 7 + 5 + 1 = 13, donc 3 et retenue 1. On affiche 134, dont le chiffre des dizaines est 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans un programme MikroC de comparaison sur PIC16F877A, associe chaque ligne à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "TRISC = 0xFF;"
+        },
+        {
+          "id": "l2",
+          "text": "ADCON1 = 7;"
+        },
+        {
+          "id": "l3",
+          "text": "PORTA = 0;"
+        },
+        {
+          "id": "l4",
+          "text": "while (EV == 1)"
+        },
+        {
+          "id": "r1",
+          "text": "Éteindre les LED au départ"
+        },
+        {
+          "id": "r2",
+          "text": "Autoriser la comparaison tant que l'entrée est à 1"
+        },
+        {
+          "id": "r3",
+          "text": "Mettre le port C en entrée"
+        },
+        {
+          "id": "r4",
+          "text": "Rendre numériques les broches du port E"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "TRIS à 1 met en entrée ; ADCON1 = 7 configure en numérique les broches analogiques, dont celles de PORTE ; PORTA = 0 éteint les LED ; la boucle conditionne la comparaison à EV.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un programme MikroC range Nc + Na dans un int Nt puis fait PORTB = Nt; avec Nc = 180 et Na = 120. Quelle valeur décimale reçoit PORTB ?",
+      "answerKey": {
+        "value": 44
+      },
+      "explanation": "180 + 120 = 300 = 256 + 44 : PORTB, sur 8 bits, reçoit les 8 bits de poids faible, soit 44, et le 9e bit part sur RA0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un seul 4560 additionne deux chiffres. Comment câbler le 4511 de l'afficheur des dizaines à partir de la retenue CO ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO sur les quatre entrées A, B, C et D"
+        },
+        {
+          "id": "b",
+          "text": "CO sur l'entrée D, avec A, B et C à la masse"
+        },
+        {
+          "id": "c",
+          "text": "CO sur l'entrée A, avec B, C et D à la masse"
+        },
+        {
+          "id": "d",
+          "text": "CO sur l'entrée B, avec A, C et D à la masse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dizaine vaut 0 ou 1 : CO va sur A, le bit de poids faible, et B, C, D sont à 0. Sur D on afficherait 8, sur B 2, et sur les quatre entrées le code 15, qui n'est pas un chiffre.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un 74283 additionne deux chiffres BCD. Parmi ces états de sortie, lesquels exigent l'ajout de 0110 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C4 = 0 et S = 1000"
+        },
+        {
+          "id": "b",
+          "text": "C4 = 0 et S = 1010"
+        },
+        {
+          "id": "c",
+          "text": "C4 = 1 et S = 0000"
+        },
+        {
+          "id": "d",
+          "text": "C4 = 0 et S = 1001"
+        },
+        {
+          "id": "e",
+          "text": "C4 = 0 et S = 1110"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "1010 (10) et 1110 (14) dépassent 9, et C4 = 1 avec S = 0000 représente 16 : ces trois états sont corrigés. 1000 (8) et 1001 (9) sont déjà des chiffres BCD.",
+      "difficulty": 2
+    }
+  ]
+}

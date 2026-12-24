@@ -1,4 +1,4 @@
-# Technologie (Génie mécanique) — Baccalauréat Sciences techniques · programme officiel CNP
+# Technologie (Génie mécanique et génie électrique) — Baccalauréat Sciences techniques · programme officiel CNP
 
 > **Sources** (voir README § « Sources officielles combinées ») :
 >
@@ -19,13 +19,8 @@
 > **Langue d'enseignement** : `fr`. **gradeSlug** : `bac-techniques`.
 > **subject id** attendu : `technologie-bac-techniques`.
 
-> ⚠️ **Ce que cette fiche NE couvre PAS.** La technologie du bac Sciences techniques se partage
-> en deux spécialités, et le corpus CNP porte les deux : le **génie mécanique** (228462, ici) et
-> le **génie électrique** (`228461P01/P02/P03`, 3 tomes, ≈ 122 Mo). Le génie électrique n'est
-> **pas** revendiqué par cette fiche et reste libre pour une autre session — R-4 n'autorisant
-> qu'une fiche par code source, le laisser non réclamé est ce qui permet de l'ouvrir sans
-> collision. Toute génération issue de cette fiche ne couvre donc que la moitié « génie
-> mécanique » de la matière.
+> **Deux spécialités, une fiche.** Génie mécanique : manuel `228462` (§ 1 à 2). Génie électrique : manuel
+> `228461P01/P02/P03`, 240 pages lues à l'image, transcrit le 2026-12-24 (§ 2 bis, chapitres 26 à 41 au § 4).
 
 ## 1. Cadre & compétences (les objectifs généraux)
 
@@ -483,6 +478,22 @@ Elle regroupe quatre représentations :
 | 23 | 2 | Colonne rectifiée de guidage d'axe Y | | |
 | 24 | 1 | Stator moteur d'axe Z (SL42STH34-1504A) | | |
 | 25 | 1 | Arbre moteur fileté d'axe Z | | T8 |
+| 26 | `26-interruptions-microcontroleur` | Microcontrôleurs — Les interruptions : interruption, routine d'interruption, registre INTCON (GIE, INTE, INTF, RBIE, RBIF), sources INT/RB0 et RB4 à RB7, structure d'un programme MikroC avec interruption | `228461` · p.12–23 |
+| 27 | `27-timer0-temporisation` | Microcontrôleurs — Le Timer0 en temporisateur : TIMER0, registre OPTION_REG, prédiviseur, durée d'un cycle de comptage, indicateur T0IF, temporisations longues par itérations | `228461` · p.24–33 |
+| 28 | `28-convertisseur-analogique-numerique` | Microcontrôleurs — Le convertisseur analogique-numérique : C.A.N. 10 bits du PIC, N = 1023·V/5, registres ADRESH/ADRESL et ADCON1, lecture ADC, affichage LCD | `228461` · p.34–43 |
+| 29 | `29-additionneur-soustracteur-comparateur` | Logique combinatoire — Additionner, soustraire, comparer : additionneurs 74283 et 4560, soustraction en complément à 2, comparateur 7485, mises en cascade, solutions MikroC | `228461` · p.50–65, 74–75 |
+| 30 | `30-multiplexeur-demultiplexeur-ual` | Logique combinatoire — Multiplexeur, démultiplexeur et U.A.L. : multiplexeur 74151, démultiplexeur 74138, unité arithmétique et logique 74381, U.A.L. à microcontrôleur | `228461` · p.65–73, 75–77 |
+| 31 | `31-compteurs-integres-synchrones` | Logique séquentielle — Les compteurs intégrés : compteurs/décompteurs 4510, 4516, 74192, 74193, 74160, 74163, cycle complet et incomplet, recyclage, cascade | `228461` · p.82–94, 102–103 |
+| 32 | `32-compteurs-programmes-timer0` | Logique séquentielle — Compter avec le microcontrôleur : TIMER0 en mode compteur, modulo, pré-division, décompteur par interruption RB0, afficheurs multiplexés | `228461` · p.95–101 |
+| 33 | `33-grafcet-synchronise` | Logique séquentielle — Le GRAFCET synchronisé : GRAFCET de coordination et GRAFCET de tâche, dialogue appel-exécution-réponse-initialisation, sécurité, conduite, forçage, hiérarchie, traduction en MikroC | `228461` · p.104–121 |
+| 34 | `34-ali-regime-lineaire` | Amplificateurs linéaires intégrés — L'A.L.I. en régime linéaire : amplificateur linéaire intégré, réaction négative, montages inverseur, non inverseur, sommateurs, différentiel, suiveur, courant-tension | `228461` · p.126–141, 152–153 |
+| 35 | `35-ali-comparateurs-astable` | Amplificateurs linéaires intégrés — L'A.L.I. en comparateur et l'astable : régime saturé, comparateurs à simple seuil et à double seuils, multivibrateur astable, comparateurs intégrés du PIC (CMCON) | `228461` · p.142–151, 154–155 |
+| 36 | `36-reseau-triphase` | Systèmes triphasés et moteur asynchrone — Le réseau triphasé : tensions simples et composées, relation entre U et V, déphasages, représentation de Fresnel, système équilibré | `228461` · p.160–166 |
+| 37 | `37-moteur-asynchrone-constitution-couplage` | Systèmes triphasés et moteur asynchrone — Le moteur asynchrone : vitesse et couplage : constitution, champ tournant, vitesse de synchronisme, glissement, plaque signalétique, couplages étoile et triangle | `228461` · p.168–172, 198–199 |
+| 38 | `38-moteur-asynchrone-puissances` | Systèmes triphasés et moteur asynchrone — Le moteur asynchrone : puissances et caractéristiques : bilan des puissances, pertes, essais à vide et en charge, mesure aux wattmètres, caractéristiques, point de fonctionnement | `228461` · p.173–185, 189–190, 199–200 |
+| 39 | `39-moteur-asynchrone-demarrage-protection` | Systèmes triphasés et moteur asynchrone — Le moteur asynchrone : démarrer et protéger : démarrage direct à un et deux sens, démarrage étoile-triangle, circuits de puissance et de commande, choix des appareils | `228461` · p.186–197, 201–202 |
+| 40 | `40-moteur-courant-continu` | Moteur à courant continu — Le moteur à courant continu : constitution, f.c.é.m., schéma équivalent de l'induit, bilan de puissances, couples, rendement, caractéristiques, point de fonctionnement | `228461` · p.206–226, 234–235 |
+| 41 | `41-hacheur-serie-variation-vitesse` | Moteur à courant continu — Le hacheur série et la variation de vitesse : hacheur série, rapport cyclique, valeur moyenne, diode de roue libre, bobine de lissage, variateur à A.L.I., commande MLI par microcontrôleur | `228461` · p.226–233, 235 |
 | 26 | 1 | Courroie crantée fermée d'axe Z | | GT2 |
 | 27 | 2 | Tige filetée d'entraînement | | T8 |
 | 28 | 3 | Écrou T8 | | |
@@ -8490,6 +8501,4417 @@ Dernière ligne imprimée du manuel (p.288), avec QR-code **PDF** :
     bibliographie, ni annexes, ni table des matières finale, ni glossaire, ni quatrième de
     couverture** dans les pages 286 à 288 — voir § Incertitudes.
 
+## 2 bis. PARTIE GÉNIE ÉLECTRIQUE (manuel `228461`, 240 pages)
+
+> Transcription du manuel élève CNP `228461` « TECHNOLOGIE — Génie électrique — Manuel d'activités — 4ème année Sciences
+> Techniques » (P01 = p.1-79, P02 = p.80-170, P03 = p.171-240, pagination continue). Scan sans couche texte : les 240 pages ont été
+> lues à l'image. Même convention que la partie mécanique : cases vides `……` non remplies, `[sic]`, `[?]`, `[erreur source]`.
+> Programmes en **MikroC** ; les sujets d'examen 2009-2019 sont en MikroPascal.
+
+### Pages liminaires (p.1–9)
+
+- **p.1** (couverture intérieure) : République Tunisienne, Ministère de l'Éducation. « GÉNIE ÉLECTRIQUE — MANUEL D'ACTIVITÉS — 4ème année de l'enseignement secondaire — Sciences Techniques ». Auteurs : Hiyem Frikha Djemel, Fredj Hmidi, Hatem Ben Hmida, Mohamed Elleuch (professeurs principaux émérites HC), Ridha Saibi (inspecteur général de l'enseignement préparatoire et secondaire), Zouhaier Sbai (inspecteur). Évaluateurs : Anis Sellami (professeur universitaire), Mohamed Labidi (inspecteur général expert en éducation), Rafik Kastouri (inspecteur général). Centre National Pédagogique ; QR codes ecole.edunet.tn et www.cnp.com.tn.
+- **p.2** : page blanche, mention « ©Tous droits réservés au Centre National Pédagogique ».
+- **p.3 — Avant-propos** : la technologie s'enseigne par approche systémique sur des produits supports ; ouvrage « conforme aux programmes d'étude de la 4ème année […] génie électrique, section sciences techniques », en deux volumes : « un manuel de cours (numérique) et un manuel d'activités (papiers) », composés de **six thèmes** ; « Un résumé et un code QR pour l'évaluation sont présentés à la fin de chaque séquence. »
+- **p.4–5 — Préface** : approche par compétences (pédagogie de l'intégration). Compétences disciplinaires (p.5), verbatim :
+
+> CD1: s'approprier des connaissances et des habiletés pour résoudre des problèmes d'ordre scientifique et technologique.
+> CD2: mobiliser ses connaissances et ses habiletés pour concevoir, créer et réaliser des produits technologiques.
+> CD3: communiquer à l'aide de textes, codes et langages scientifiques et technologiques.
+
+  Démarches (p.5) : investigation, résolution de problèmes, projet.
+- **p.6 — Structure du manuel** (vignettes) : page d'ouverture de thème (composantes des CD, compétences de vie, contenu, liens) ; Activité N°1 situation déclenchante ; apprentissage (Act2, Act3…) ; résumé ; projet ; fiche de candidature ; grille d'auto-évaluation.
+- **p.7 — Logos** : compétences disciplinaires, compétences de vie, contenu du thème, lien cours numérique, code QR, situation déclenchante, problématique, idée, en petits groupes, mise en œuvre, résumé, grille d'auto-évaluation, fiche candidature, prévention danger électrique ; « J'observe l'objet d'apprentissage », « J'analyse la situation », « Je réfléchis », « Je réponds », « Je récapitule », « Je réalise mon Projet », « Je synthétise », « Je conclus ».
+- **p.8–9 — Sommaire** :
+  - Thème 1 Microcontrôleurs — S1 Sources d'interruption (p.12–22), S2 Timers (p.24–32), S3 Convertisseur Analogique Numérique (p.34–42) ; projet p.44 ; grille p.47.
+  - Thème 2 Logique combinatoire — S1 Circuits combinatoires (act. 1–9 : FP1, FP2, FP3, multiplexage, CI 74151, 74138, 74381, UAL à microcontrôleur), p.50–79.
+  - Thème 3 Logique séquentielle — S1 Compteurs/décompteurs intégrés synchrones (act. 1–11 : 4510, 4516, 74193, 74192/74193, 74160, 74163, TIMER0 en mode compteur, décompteur par interruption), p.82–102 ; S2 GRAFCET synchronisé, p.104–123.
+  - Thème 4 Amplificateurs linéaires intégrés [le sommaire imprime « Amplicateurs » [sic]] — S1 (act. 1–13), p.126–157.
+  - Thème 5 Systèmes triphasés équilibrés — S1 Réseau triphasé p.160–166 ; S2 Moteurs asynchrones triphasés p.168–203 (résumé indiqué « 298 » [sic], vraisemblablement 198).
+  - Thème 6 Moteur à courant continu — S1 MCC à excitation indépendante (act. 1–7), p.206–236.
+  - Liens des ressources numériques p.238.
+
+### Thème 1 — Microcontrôleurs (FONCTION TRAITER) (p.10–48)
+
+#### Ouverture du thème (p.10–11)
+
+> Le thème «Microcontrôleurs» permettra aux apprenants d'approfondir leurs savoirs et savoir-faire relatifs à la programmation en langage évolué, d'enrichir leurs habiletés relatives à l'implantation d'un programme dans un microcontrôleur et sa mise en œuvre pour commander un système technique. (p.10)
+
+**Composantes des compétences disciplinaires attendues (p.10)** :
+
+> CD 1.7 — Programmer un microcontrôleur.
+> CD 2.7 — Mettre en oeuvre un système technique et une maquette didactique pilotés par une carte électronique à base de microcontrôleur.
+> CD 3.7 — Traduire un cahier des charges de fonctionnement d'un système en algorithme et/ou en programme et en rendre compte.
+
+**Compétences de vie visées (p.10)** : Participation. Prise de décision. Communication.
+
+**Microcontrôleurs (p.10)** :
+
+> 1 PRÉREQUIS : Présentation. Critères de choix. Langage de programmation.
+> 2 SAVOIRS ET SAVOIR-FAIRE NOUVEAUX : Sources d'interruption. Timers. Convertisseur Analogique Numérique.
+> 3 CONDITIONS MATÉRIELLES NÉCESSAIRES : Logiciels. Microcontrôleurs. Maquette didactique.
+> 4 CRITÈRES D'ÉVALUATION : Choix correct et argumenté d'un microcontrôleur. Mise en oeuvre réussie d'une application à base de microcontrôleur programmé en langage évolué. Participation active. Respect total des règles de communication.
+
+**Contenu du thème 1 (p.11)** : situation déclenchante de chaque séquence = activité N°1 (« J'observe, j'analyse la situation et je fixe un plan d'action et les étapes à suivre ») ; apprentissage (je développe, j'applique, je consolide) et évaluation ; S1 Sources d'interruption (act. 2–5), S2 Timers (act. 2–4), S3 C.A.N (act. 2–4) ; CD1.7, CD2.7, CD3.7 ; supports : ressources numériques, logiciels, microcontrôleurs, maquettes didactiques, ordinateurs, vidéoprojecteur ; intégration : « J'intègre mes acquis et je réalise mon P.C.E (Projet Commun Encadré) ».
+QR : Evaluation TH1_seq1, TH1_seq2, TH1_seq3, Annexe MikroC, Projet n°01, Cours TH1.
+
+> D'autres solutions programmées, comme il est indiqué dans le programme de technologie, seront intégrées dans d'autres séquences d'apprentissage lors de l'étude des différents thèmes tels que : THÈME2 : Logique combinatoire ; THÈME3 : Logique séquentielle ; THÈME4 : Amplificateur linéaire intégré ; THÈME6 : Moteur à courant continu. (p.11)
+
+#### Séquence 1 — Sources d'interruption (p.12–23)
+
+##### Activité 1 — Situation déclenchante : système d'alarme (p.12–14)
+
+QR : Cours TH1, Vidéo1 TH1_seq1.
+
+**J'observe l'objet d'apprentissage (p.12)** :
+
+> Des statistiques faites dans le monde entier montrent que le nombre de cambriolages (vols) augmente de manière considérable d'une année à une autre.
+> L'une des solutions possibles pour assurer la sécurité d'un logement, de ses occupants et de tout ce qu'il contient et réduire le risque d'être victime d'un vol, est l'installation d'un système d'alarme. Ce dernier permet de prévenir des intrusions. Il assure une surveillance permanente soit en présence ou non du propriétaire.
+
+Illustration : schéma de maison sécurisée (détecteurs, caméra, sirène, smartphone, télécommande).
+
+> Problématique : Comment éviter les vols dans des locaux ? (p.12)
+
+> Idée n°1 : Présentation de l'idée de départ. Le rôle du système d'alarme, objet d'étude, est de déceler une intrusion. Il joue un rôle dissuasif (décourageant) en déclenchant une sirène, ce qui peut paniquer (trembler) l'intrus. (p.12)
+
+> Idée n°2 : Constituants du système d'alarme (figure 1). Les constituants essentiels du système d'alarme sont : les capteurs permettant de déceler une intrusion ; l'unité centrale qui gère les informations issues des capteurs et de la console ; la console (clavier tactile) permettant à l'utilisateur de communiquer avec l'unité centrale ; la sirène de dissuasion ; les voyants de signalisation : mode_veille et voyant_flash. (p.12)
+
+**Figure 1 (p.12)** : photos légendées Sirène, Clavier tactile (écran « Menu principal » avec icônes Désarmer, Utilisateurs, Planifications, État, Services), Détecteur de mouvement, Capteur magnétique « Sabot », Caméra de surveillance, Barrière infrarouge, Détecteur de fumée.
+
+> Idée n°3 : Fonctionnement du système d'alarme. L'opérateur définit le mode de fonctionnement par l'intermédiaire de la console : Mode veille (système actif). Mode hors service.
+> En mode veille (icône «Armer» sélectionnée (icone_armer = 1)) : les capteurs surveillent constamment les locaux ; le système exécute l'algorithme 1 ci-dessous. (p.13)
+
+```text
+Algorithme 1
+Déclaration des variables
+Fonction principale du programme
+Début
+  Configuration des registres
+  Initialisation des sorties
+  Boucle infinie
+    Début
+      Voyant_flash est désactivé
+      Si icone_armer est sélectionnée alors
+         voyant mode_veille s'allume
+      Sinon voyant mode_veille est désactivé
+    Fin boucle
+Fin fonction principale
+```
+
+> Lors de la détection d'une intrusion, le capteur informe l'unité centrale. Celle-ci enclenche la sirène et active le clignotement du voyant_flash. Le bruit déclenché par la sirène dissuade l'intrus qui prend alors la fuite. L'intervention de l'utilisateur sur les lieux permet éventuellement de dissuader l'intrus.
+> Lors d'une détection d'intrusion, le système exécute l'algorithme 2 ci-dessous : (p.13)
+
+```text
+Algorithme 2
+Déclaration d'une fonction d'interruption
+Début
+Tant que (icone_armer est actionnée) faire
+      Début
+         Allumer voyant mode_veille
+         Clignoter le voyant_flash
+         Activer sirene
+      Fin tant que
+         Eteindre voyant mode_veille
+Fin fonction d'interruption
+```
+
+> Après la détection d'une intrusion, l'opérateur peut, par l'intermédiaire de la console, arrêter le fonctionnement de la sirène et désactiver le voyant (voyant_flash=0) (deuxième action sur l'icône armer (icone_armer =0)) et mettre le système en mode hors service. (p.13)
+
+> Remarques : Lors de l'activation du mode veille, l'opérateur dispose d'un laps de temps prédéfini (30 secondes) pour quitter le local sans déclencher la sirène. Lorsque l'opérateur retourne sur les lieux sans qu'il n'y ait eu d'intrusion étrangère, celui-ci intervient sur la console (en un laps de temps défini) pour mettre le système hors service. (p.13)
+
+> Ces deux remarques ne sont pas tenues en considération dans les programmes à envisager dans les activités de l'interruption. La programmation d'une attente de durée prédéfinie fera l'objet d'une étude ultérieure (lors de l'étude du TIMER0 en mode temporisateur). (p.14)
+
+> Dans cette étude, le système d'alarme est géré par une carte électronique à base du microcontrôleur 16F876A. Ce dernier intègre un convertisseur analogique numérique et présente 22 broches configurables en entrées/sorties. Ce qui couvre nos besoins. — Une action sur l'icône «Armer» met le système d'alarme en mode veille. — Une deuxième action sur l'icône «Armer» met le système en mode hors service. (p.14)
+
+**J'analyse la situation (p.14) — en petits groupes** :
+
+1. Compléter les questions suivantes par les termes : interruption ; rôle ; différence ; déroule.
+   - « Quelle est la …… entre une fonction principale et celle d'une ……? »
+   - « Quel est le …… de la fonction d'interruption? »
+   - « Comment se …… une fonction d'interruption? »
+2. Compléter les hypothèses (H1, H2 et H3) par les termes : déroule ; principal ; fonction ; secondaire ; l'appel.
+   - H1 : « L'algorithme 1 décrit le fonctionnement …… du système. »
+   - H2 : « L'algorithme 2 décrit le fonctionnement …… du système. »
+   - H3 : « Le programme se …… normalement. Lors d'une intrusion, l'appel de la …… secondaire se fait à partir de la fonction principale par …… de son nom. »
+3. Proposer d'autres hypothèses si elles vous paraîtront nécessaires. ……
+4. Plan d'action : réalisation des activités, recherches d'informations, cours… ; vérification des hypothèses ; formulation des nouveaux savoirs et évaluations.
+
+##### Activité 2 — Mise en œuvre d'une interruption par RB0 (INT) (p.14–17)
+
+« On donne, à la figure 2, le schéma de simulation relatif au système d'alarme étudié. » QR : Aide à l'activité 2, Annexe MikroC.
+
+**Figure 2 (p.15)** — PIC16F876A (U1) :
+- entrée logique `detect_intrusion` (état 0) → **RB0/INT** ;
+- entrée logique `icone_armer` (état 0) → **RA0/AN0** ;
+- **RB1** → voyant `mode_veille` ; **RB2** → voyant `voyant_flash` ; **RB3/PGM** → `sirene` (haut-parleur, autre borne à la masse) ;
+- autres broches non connectées (OSC1/CLKIN, OSC2/CLKOUT, RA1–RA5, MCLR/Vpp/THV, RB4–RB7, RC0–RC7).
+
+**Travail demandé (p.15–17)** — en petits groupes.
+
+1. En se référant à la description du fonctionnement, à la figure 2 et à l'algorithme 1 :
+   1.1. Compléter le programme pour assurer le fonctionnement en mode veille. (p.15)
+
+```c
+// Fonctionnement du système en mode veille
+sbit icone_armer at……;                          // Déclarer variables
+sbit mode_veille at ……;
+……at PortB.B2;
+void main()                                     // Fonction principale
+ {                                              // Début fonction principale
+trisA=0x……; trisB=0x……; ADCON1=0x86;            // Configurer et initialiser
+ PortB=……;
+ Sound_Init(&PORTB, 3);
+                                                // Corps du programme
+  while (1)  {
+           voyant_flash =……;
+           if (……)  mode_veille = …;
+             …… mode_veille =……;
+             }
+}                                               // Fin fonction principale
+```
+
+   1.2. Compiler ce programme et tester son fonctionnement à l'aide d'un logiciel de simulation.
+2. En se référant à la description et à l'algorithme 2, compléter la fonction pour assurer le fonctionnement lors de la détection d'une intrusion. (p.15–16)
+
+```c
+// Fonctionnement du système d'alarme lors de la détection d'une intrusion
+void interrupt() {                  // Déclarer fonction d'interruption
+while (……==……) {                     // Corps de la fonction
+mode_veille =….;
+voyant_flash = ! ……;
+Sound_Play( 2000, 1000);
+}
+mode_veille =….;
+}
+```
+
+3. « On désire commander le système d'alarme en tenant compte du fonctionnement en mode veille et en cas de détection d'une intrusion. » (p.16)
+   3.1. Proposer une solution et tester son fonctionnement. ……
+   3.2. Obtient-on le fonctionnement désiré? ……
+   3.3. « On donne ci-dessous le programme 1 complet : » (p.16–17) — les instructions ① à ④ sont imprimées en rouge ; dans la source, les lignes d'instructions portent des marques de commentaire `/* … */` en marge droite.
+
+```c
+// Fonctionnement du système en mode veille
+sbit icone_armer at PortA.B0;
+sbit mode_veille at PortB.B1;           // Déclarer variables
+sbit voyant_flash at PortB.B2;
+void main() {                           // Début du programme
+ trisA = 0xff; trisB = 0x01;            /* Configurer et initialiser
+ ADCON1 = 0x86;
+ INTCON = 0x90 ;                           Instruction ①
+ PortB = 0;
+Sound_Init(&PORTB, 3);                     */
+  while (1)  {                          /* Corps du programme
+           PORTC = INTCON ;                Instruction ②
+           voyant_flash = 0;
+           if (icone_armer == 1)
+          mode_veille =1;
+           else mode_veille = 0;
+           }
+}                                          */
+// Fonctionnement du système d'alarme lors de la détection d'une intrusion
+void interrupt() {                      /* Fonction interrupt
+           while (icone_armer == 1)
+         {
+           PORTC=INTCON ;                  Instruction④
+           mode_veille = 1;
+           voyant_flash = ! voyant_flash;
+           Sound_Play( 2000, 1000);
+         }
+           mode_veille = 0;
+           INTCON = 0x90 ;                 Instruction ③      */
+}
+```
+
+Note : la disposition des marques `/* … */` est un artifice de mise en page (annotation des instructions) ; recopiées littéralement, elles commenteraient du code utile. [mise en page de la source, non exécutable telle quelle]
+
+**Étape 1 (p.17)** : saisir le programme 1 avec MikroC « (sans tenir compte des instructions ②, ③ et ④) » et le compiler ; simuler. Compléter par les termes « déroule ; exécute ; ne revient pas ; principal ; saute » :
+- « Le programme principal se …… normalement. »
+- « Une interruption survient (intrusion), le microcontrôleur …… vers la routine d'interruption et …… les instructions mais il …… au programme ……. »
+- Conclure sur le fonctionnement du système. ……
+
+**Étape 2 (p.17)** : compiler le programme 1 « (sans tenir compte des instructions ② et ④) » ; simuler ; « Sur maquette d'expérimentation ZITOPIC ou autres, vérifier le fonctionnement du système. » Compléter par « exécute ; déroule ; revient ; principal ; saute » :
+- « Le programme principal se …… normalement. »
+- « Une interruption survient (intrusion), le microcontrôleur …… vers la routine d'interruption et …… ses instructions puis il …… au programme ……. »
+- Conclure sur le fonctionnement du système. ……
+
+##### Activité 3 — Fonction interruption (p.17–18)
+
+QR : Aide à l'activité 3.
+
+1. Compléter par les termes : exécuter ; routine d'interruption ; interruption ; INTCON ; l'arrêt.
+   - « Une …… est un évènement qui provoque …… d'un programme en cours d'exécution pour aller …… un autre programme appelé ……. »
+   - « Le registre …… permet de contrôler les interruptions. »
+2. Cocher les réponses correctes. « La détection d'un front actif sur l'entrée d'interruption (RB0/INT) d'un microcontrôleur provoque : » (p.18)
+   - ☐ l'arrêt définitif du programme en cours ;
+   - ☐ une pause dans l'exécution du programme principal ;
+   - ☐ l'appel d'une fonction spécifique qui gère les évènements extérieurs.
+3. Préciser le type de la source d'interruption utilisée dans l'activité 2 (interne ou externe). ……
+
+##### Activité 4 — Configuration des bits du registre INTCON (p.18–19)
+
+QR : Aide à l'activité 4.
+
+1. « A l'aide d'un logiciel de simulation, saisir le schéma de la figure 3. »
+
+**Figure 3 (p.18)** — identique à la figure 2 (`detec_Intrusion` [sic] → RB0/INT, `icone_armer` → RA0/AN0, RB1 mode_veille, RB2 voyant_flash, RB3 sirene) plus 8 témoins sur le port C visualisant INTCON : RC0→RBIF, RC1→INTF, RC2→T0IF, RC3→RBIE, RC4→INTE, RC5→T0IE, RC6→PEIE, RC7→GIE.
+
+2. Reprendre le programme 1, le compiler avec les instructions ①, ②, ③ et ④ et en configurant le registre TRISC. Simuler puis compléter les tableaux pour déterminer la valeur d'INTCON.
+
+| Moment | GIE | PEIE | T0IE | INTE | RBIE | T0IF | INTF | RBIF | INTCON |
+|---|---|---|---|---|---|---|---|---|---|
+| Avant l'interruption | …… | …… | …… | …… | …… | …… | …… | …… | (……)₁₆ |
+| Au cours de l'interruption | …… | …… | …… | …… | …… | …… | …… | …… | (……)₁₆ |
+| Après l'interruption | …… | …… | …… | …… | …… | …… | …… | …… | (……)₁₆ |
+
+3. Identifier les bits d'INTCON qui ont subi un changement d'état au cours de l'interruption. ……
+
+4. « Par pair, récapituler les nouveaux savoirs » (p.19). Mots proposés : « 0x90 ; l'interruption INT; INTCON.B7 ; revenir ; INTF; INTCON.B1; entrée; GIE ; INTCON.GIE ; autre; 0x90 ; INTCON.INTF ; descendant. »
+
+> Pour pouvoir exploiter la source d'interruption externe INT (par RB0):
+> La broche RB0 doit être configurée en …… ;
+> le registre INTCON doit être configuré à …… au début du programme principal (pour activer ……) ;
+> à la fin de la routine d'interruption, on doit réactiver le bit …… du registre INTCON (pour autoriser une …… interruption) et désactiver l'indicateur …… (pour …… au programme principal). Cela revient à écrire à la fin de la routine d'interruption les deux instructions suivantes : (……=1 ; ……=0) ou bien (…… = 1 ; ……=0) ; ou tout simplement écrire l'instruction INTCON= …….
+> L'interruption INT se produit sur un front …… de la broche RB0 si on configure le bit 6 du registre option_reg à 0: OPTION_REG.INTEDG = 0 ;
+
+##### Activité 5 — Mise en œuvre d'une interruption par RBI (p.19–21)
+
+> Le système d'alarme couvre en réalité quatre zones qui peuvent être contrôlées séparément. La figure 4.a représente les quatre zones à contrôler. (p.19)
+
+QR : Aide à l'activité 5.
+
+**Figure 4.a (p.19)** — chaque zone : une ligne avec des contacts de détecteurs dessinés à la suite (en série) :
+
+| Zone | Détecteurs (lieu) |
+|---|---|
+| 1 | détecteur de présence d'eau (salle de bain) ; détecteur audiosonique de bris de vitres (porte chambre1) ; détecteur de fumée (cuisine) |
+| 2 | détecteur d'ouverture de volet roulant (fenêtre salon) ; détecteur d'ouverture de porte et fenêtre (fenêtre1 chambre1) ; détecteur d'ouverture de porte et fenêtre (fenêtre2 chambre2) |
+| 3 | détecteur de mouvement extérieur (couloir) ; détecteur de mouvement extérieur (terrasse) |
+| 4 | détecteur de mouvement intérieur (plafond) |
+
+**Figure 4.b (p.20)** — « les sources d'interruption du microcontrôleur 16F87XA » (logigramme) : (INTF ET INTE) [Front sur RB0] ; (RBIF ET RBIE) [Modification RB4 à RB7] ; (T0IF ET T0IE) [Débordement du Timer0] ; (autres sources (ADC, EEPROM, …) ET PEIE) ; les quatre sorties entrent dans un OU, dont la sortie ET GIE donne « Interruption ».
+
+1. En se référant à la figure 4.b, citer : 1.1. quelques sources d'interruptions internes ; 1.2. les sources d'interruptions externes. ……
+2. Le système d'alarme couvre quatre zones pouvant être contrôlées séparément.
+   2.1. Préciser la source d'interruption qui pourrait être utilisée. ……
+   2.2. Sur la figure 5, apporter les modifications nécessaires au schéma de la figure 3 pour valider la solution proposée.
+
+**Figure 5 (p.20)** : PIC16F876A ; `icone_armer` → RA0 ; RB1 mode_veille ; RB2 voyant_flash ; RB3 sirene ; entrées logiques Detect_zone1 à Detect_zone4 (état 0) : seule Detect_zone1 est reliée (à RB4), les trois autres sont dessinées non reliées (à câbler) ; RB0/INT libre ; témoins RC0–RC7 → RBIF, INTF, T0IF, RBIE, INTE, T0IE, PEIE, GIE.
+
+   2.3. Compléter les tableaux (avant / au cours / après l'interruption) : mêmes 8 colonnes GIE, PEIE, T0IE, INTE, RBIE, T0IF, INTF, RBIF + INTCON (……)₁₆, toutes cases vides (p.20–21).
+   2.4. Apporter les modifications au programme 1 en complétant les instructions ⑤ et ⑥ du programme 2. (p.21)
+
+```c
+// Fonctionnement du système en mode veille
+sbit icone_armer at PortA.B0;
+sbit mode_veille at PortB.B1;
+sbit voyant_flash at PortB.B2;
+void main() {
+TRISA=0xFF; TRISB=0xF0; TRISC=0x00; ADCON1=0x86;
+INTCON=…… ; // Instruction ⑤
+PORTB=0;
+Sound_Init(&PORTB, 3);
+while (1)  {
+PORTC=INTCON ;  // Affichage de la valeur du registre INTCON sur le PortC
+voyant_flash =0;
+if (icone_armer==1) mode_veille =1;
+else mode_veille =0;}
+}
+
+// Fonctionnement du système d'alarme lors de la détection d'une intrusion
+void interrupt() {
+while (icone_armer==1) {
+PORTC=INTCON ;
+mode_veille =1;
+voyant_flash=! voyant_flash;
+Sound_Play( 2000, 1000);
+}mode_veille =0;
+INTCON=…… ; // Instruction ⑥
+}
+```
+
+   2.5. Compiler le programme 2, le simuler puis tester sur maquette d'expérimentation (photo de la maquette câblée).
+
+##### Résumé — Sources d'interruption (p.22–23), intégral
+
+> **1 — De quoi s'agit-il ?**
+> Une interruption est un évènement qui provoque l'arrêt d'un programme en cours d'exécution pour aller exécuter un autre programme appelé programme (ou routine) d'interruption.
+> A la fin du programme d'interruption, le microcontrôleur reprend le programme principal à l'endroit où il s'est arrêté. (p.22)
+
+**2 — Déroulement d'une interruption (p.22)**, figure : « Programme principal » : Début du programme → Instruction (1) → Instruction (....) → Instruction (n) ; l'« Evènement » survient sur l'instruction (n) → « Aller » → « Routine d'interruption » : Instruction (1') → Instruction (....) → Instruction (n') → « Reprendre » → Instruction (n+1) ⇢ Fin du programme.
+
+**3 — Quel est le registre à configurer ? (p.22)** — « Registre de contrôle d'une interruption : INTCON »
+
+| bit7 | bit6 | bit5 | bit4 | bit3 | bit2 | bit1 | bit0 |
+|---|---|---|---|---|---|---|---|
+| GIE | PEIE | T0IE | INTE | RBIE | T0IF | INTF | RBIF |
+
+```c
+// Source d'interruption RB0              Intcon =0x90;
+// Source d'interruption RBI              Intcon =0x88;
+// Source d'interruption (RB0 et RBI)     Intcon =0x98;
+```
+
+Figure (légende : « Les sources d'interruption des microcontrôleurs de types PIC 16F87XA ») : Front sur RB0 → INTF·INTE ; Modification RB4 à RB7 → RBIF·RBIE ; Débordement du Timer0 → T0IF·T0IE ; Autres sources (ADC, EEPROM, …) · PEIE ; OU des quatre, puis ET avec GIE → Interruption. Soit : Interruption = GIE·(INTF·INTE + RBIF·RBIE + T0IF·T0IE + PEIE·autres) [mise en formule du lecteur, d'après le logigramme].
+
+> **4 — De quelle manière ?**
+> Pour exploiter la source d'interruption externe INT :
+> - la broche RB0 doit être configurée en entrée ;
+> - le registre INTCON doit être configuré à 0x90 au début du programme principal (pour activer l'interruption INT) et on doit remettre l'indicateur INTF à zéro et le bit GIE à un à la fin de la routine d'interruption pour revenir au programme principal et autoriser une autre interruption par RB0.
+> Pour exploiter la source d'interruption externe RBI :
+> - les broches RB4, RB5, RB6 et RB7 doivent être configurées en entrées.
+> - le registre INTCON doit être configuré à 0x88 au début du programme principal (pour activer l'interruption RBI) et on doit remettre l'indicateur RBIF à zéro et le bit GIE à un à la fin de la routine d'interruption pour revenir au programme principal et autoriser une autre interruption par RBI. (p.23)
+
+**5 — Quelle est la structure d'un programme contenant une interruption INT ? (p.23)**
+
+```c
+//Déclaration des variables
+// Déclaration d'une fonction d'interruption
+void interrupt() {
+              .............   // Instructions
+              intcon = 0x90; }
+
+// Fonction principale
+void main() {
+       .......// Configurations des registres
+        trisB=0xFF; intcon = 0x90;
+           .................... // Instructions
+           }
+```
+
+**6 — Où cela se produit ? (p.23)** : système d'alarme anti-intrusion ; appel téléphonique lors d'un jeu vidéo ; détecteur optique de flamme. QR : Evaluation TH1_seq1.
+
+##### Bornes de scope observées
+
+**INCLUS** : définition et déroulement d'une interruption (p.22) ; fonction `void interrupt()` en MikroC (p.16, 23) ; registre INTCON, 8 bits nommés (p.18, 22) ; valeurs 0x90, 0x88, 0x98 (p.22) ; sources INT/RB0 (p.14–19) et RBI RB4–RB7 (p.19–21) ; Timer0 et périphériques (PEIE) seulement cités dans le logigramme (p.20, 22) ; front actif de INT via OPTION_REG.INTEDG, cité une fois (p.19) ; remise à zéro de l'indicateur et GIE (p.19, 23) ; Sound_Init, Sound_Play, sbit, TRIS, PORT, ADCON1=0x86 (utilisé sans explication).
+
+**EXCLU (constaté)** : priorités d'interruption ; registres PIE1/PIR1 ; sauvegarde de contexte ; identification de la source (test des indicateurs) quand plusieurs sont actives ; identification de la zone déclenchée par RBI (non demandée dans les programmes imprimés) ; MikroPascal (le manuel est en MikroC).
+
+**Incertitudes / points à signaler** :
+- p.16–17 : marques `/* … */` qui engloberaient des instructions du programme 1 (artifice de mise en page).
+- p.19 : la banque de mots cite « 0x90 » deux fois (présent tel quel) et « descendant » pour INTEDG = 0.
+- p.23 : la phrase du résumé dit de remettre INTF/RBIF à zéro et GIE à un ; la structure de programme écrit `intcon = 0x90;` (cohérent). Simplification de la source : le PIC remet GIE à 1 de lui-même au retour d'interruption ; c'est l'effacement de l'indicateur qui est indispensable. Garder la formulation du manuel, sans affirmer que GIE doit l'être « obligatoirement ». [connaissance de l'auditeur, hors manuel]
+- p.14 : H3 (« appel … à partir de la fonction principale par l'appel de son nom ») est une hypothèse à vérifier, et elle est fausse : c'est l'évènement qui déclenche la routine (p.22). Ne pas la reprendre comme un savoir.
+- p.21 : TRISB=0xF0 (RB0–RB3 en sorties, RB4–RB7 en entrées) ; p.23 : trisB=0xFF dans la structure type INT.
+
+#### Séquence 2 — Timers (p.24–33)
+
+##### Activité 1 — Situation déclenchante (p.24–25)
+
+QR : Cours TH1.
+
+**Je cherche une solution (p.24)** :
+
+> Lors de l'activation du mode veille du système d'alarme, l'opérateur dispose d'un laps de temps prédéfini (30s) pour quitter le local sans déclencher la sirène.
+> Lorsque l'opérateur retourne à son local sans qu'il n'y ait eu d'intrusion étrangère, il intervient sur la console (en un laps de temps défini) pour mettre le système hors service.
+
+Figure : photo d'une sirène et d'un clavier de centrale (écran « System is Ready to Arm »).
+
+> Problématique : Existe-t-il un module intégré dans le microcontrôleur qui permet d'obtenir une temporisation prédéfinie ? (p.24)
+
+**J'analyse la situation — en petits groupes (p.24–25)** :
+
+1. Compléter par : la fonction ; temporisation ; besoin ; programmer.
+   - « Comment programmer une……? » — « De quoi a-t-on……pour ……une temporisation? » — « Comment réaliser ……temporisation? »
+2. Compléter les hypothèses par : temporisation ; TIMER0 ; réaliser ; OPTION_REG.
+   - H1 : « Le …… peut être utilisé pour …… une temporisation. »
+   - H2 : « La configuration du registre…… est nécessaire pour programmer une ……. »
+3. Proposer d'autres hypothèses. ……
+4. Plan d'action : activités, recherches, cours… ; vérification des hypothèses ; formulation des nouveaux savoirs et évaluations.
+
+##### Activité 2 — Détermination de la durée d'un cycle de comptage (p.25–27)
+
+> La durée d'un cycle de comptage du TIMER0 en mode temporisateur est donnée par la formule 1 ou par l'application PIC Timer Calculator : (p.25)
+
+**Formule 1** : $T_c = \dfrac{(256 \times DIV) \times 4}{F_{osc}}$
+
+> Avec : DIV : valeur de prédiviseur ; Fosc : fréquence de l'oscillateur ; Tc : temps écoulé pour un cycle.
+
+> PIC Timer Calculator (PTC) : Cette application permet de calculer la durée d'un cycle de comptage du TIMER0, la fréquence et la configuration du registre OPTION_REG. (p.25)
+
+Capture d'écran PTC (lue au zoom ; notation anglaise, la virgule sépare les milliers) : Fosc 4 MHz, Fosc/4, Timer0 8 bits, prédiviseur 111 → 1:256, TMR0 preload 0, « Cycles to interrupt: 256 », « Interrupt Period 65,536.00 µs » (= 65 536 µs), « Interrupt Frequency 15.25879 Hz », « Clock Frequency 15,625 Hz » (= 15 625 Hz), « Clock Frequency For TIMER 3,906 Hz » (= 3 906 Hz), « Instruction Cycle 256,000 ns » (= 256 000 ns = 256 µs, soit une période après prédivision) ; code généré commentant les bits OPTION_REG (T0CS = 0, T0SE = 0, PSA = 0, PS2..PS0 = 1). QR : Aide à l'activité 2.
+
+« On donne ci-dessous, le schéma de simulation (figure 1), l'algorithme 1 relatif au calcul et à l'affichage de la durée d'un cycle de comptage et le programme en MikroC incomplet. »
+
+**Figure 1 — schéma de simulation (p.25)** : PIC16F876A ; entrée logique `icone_armer` (1) → RA0/AN0 ; RB1 → témoin `mode_veille` (1) ; module `afficheur_tempo` (compteur/chronomètre VSM : broches CLK, CE, RST) : **RB6/PGC → CE**, **RB7/PGD → RST**, CLK non relié. Affichage montré : 00001024 (fenêtre « VSM Counter Timer » : 00.001024, mode TIME (secs)).
+
+```text
+Algorithme 1 (p.26)
+Déclaration des variables
+Déclaration d'une fonction principale
+ Début
+ Configuration des registres
+ Initialisation des variables et des registres
+ Boucle infinie
+ Début
+  Si (icone_armer=0)
+     Début
+     Initialisation du module VSM counter TIMER
+     Initialisation du TMR0 à 0
+     Mise à zéro de l'indicateur T0IF
+     Désactivation du voyant mode_veille
+     Mise à zéro de la variable interne tempo
+     Fin si
+  Si ((icone_armer=1) et (tempo=0))
+     Début
+     Démarrage du module VSM counter TIMER
+  Si (l'indicateur T0IF=1) //Détection de la fin de cycle de comptage
+     Début
+     Arrêt du module VSM counter TIMER
+     Initialisation du TMR0 à 0
+     Mise à zéro de l'indicateur T0IF
+     Activation du voyant mode_veille
+     Inhibition du comptage d'un nouveau cycle
+     Fin si
+  Fin si icone_armer
+  Fin boucle infinie
+Fin fonction principale
+```
+
+1. « Traduire l'algorithme 1 en langage MikroC (programme 1) en complétant les instructions manquantes puis le simuler. » (photo de maquette ; programme p.27)
+
+```c
+# define icone_armer ……
+# define mode_veille……
+bit tempo;
+void main() {
+  adcon1=0x87; trisb=0x00; trisA =0x01;
+  icone_armer=0; tempo=0;
+  Portb=0;
+  TMR0=0;
+option_reg=0x08;
+while(1) {
+    if (icone_armer==0) {
+          rb6_bit=0; rb7_bit=1;
+          TMR0=……; INTCON.T0IF=……;
+          Mode_veille=……; tempo=……; }
+
+    if ((icone_armer==1)……(tempo==0)) {
+          rb6_bit=1; rb7_bit=0;
+          if(INTCON.T0IF==……) {
+            rb6_bit=0;
+            tmr0=……; INTCON.T0IF=……;
+            mode_veille =……; Tempo=1; } }
+           }
+        }
+```
+
+2. « Pour différentes pré-divisions (DIV) et pour une fréquence d'oscillateur fosc = 4MHz, compléter le tableau ci-dessous par : la valeur du registre option_reg ; la valeur de la durée Tc (Tc_theo) en appliquant la formule 1 ou l'application (PTC) ; la valeur de la durée Tc (Tc_prat) obtenue par simulation après avoir modifié à chaque fois la valeur du registre option_reg dans le programme 1. » (p.27)
+
+| DIV | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 |
+|---|---|---|---|---|---|---|---|---|---|
+| Option_reg | 0x08 | …… | 0x01 | …… | 0x03 | …… | 0x05 | 0x06 | …… |
+| Tc_theo(µs) | 256 | …… | 1024 | …… | 4096 | …… | 16384 | 32768 | …… |
+| Tc_prat(µs) | 259 | …… | 1024 | …… | 4099 | …… | 16384 | 32764 | …… |
+
+3. « Déduire l'intérêt du programme ainsi simulé. » ……
+4. « Par pair, récapituler les nouveaux savoirs » (p.27) :
+   - « Le TIMER0 compte de …… à …… (compteur modulo ……) puis recommence à 0, on parle dans ce cas de ……. »
+   - « Tout …… du TMR0 (passage de …… à 0) entraîne le positionnement (mise à 1) de l'indicateur T0IF du registre …… »
+   - « L'effacement (mise à 0) du bit …… se fait par programmation. »
+
+##### Activité 3 — Programmation d'une temporisation de 0,5s (p.28–29)
+
+> La période de clignotement du voyant « mode_veille » est d'une seconde (1s) : le voyant s'allume pendant 0,5s et s'éteint pendant 0,5s. On prend une pré-division DIV = 256 du TIMER0 et une fréquence fosc = 4MHz. Le TIMER0 est initialisé à zéro : TMR0 = 0. (p.28)
+
+QR : Aide à l'activité 3.
+
+1. « Sachant qu'un cycle de comptage dure 65536µs, calculer le nombre d'itérations « i » nécessaires pour obtenir une temporisation de 0,5s. » ……
+2. « On donne ci-dessous, le schéma de simulation (figure 2) et l'algorithme partiel 2 relatif à la détermination et à l'affichage de la durée d'une temporisation de 0,5s. »
+
+**Figure 2 (p.28)** : même montage que la figure 1 (icone_armer → RA0 ; RB1 mode_veille ; RB6 → CE, RB7 → RST) ; afficheur_tempo / VSM Counter Timer : 00.524285 s.
+
+```text
+Algorithme partiel 2 : comptage du nombre d'itérations « i »
+Si (l'indicateur T0IF=1)
+     Début
+     Incrémentation de la variable i
+     Remise à zéro le l'indicateur T0IF        [sic]
+     Fin si
+Si (i=8) // Nombre d'itérations nécessaires correspondant à 0.5s
+     Début
+     Mise à 1 de la variable Tempo
+     Arrêt du module VSM
+     Activation du voyant mode_veille
+     Initialisation de la variable i à 0
+     Fin si
+```
+Note : la valeur 8 est imprimée dans l'algorithme (la question 1 la fait calculer).
+
+2.1. « Compléter dans le programme 2 ci-dessous, les instructions manquantes relatives à l'algorithme partiel 2 afin d'allumer le voyant mode_veille après 0,5s de l'activation de l'entrée icone_armer. » (p.29)
+
+```c
+# define icone_armer PortA.B0
+# define mode_veille PortB.B1
+char i;
+bit tempo;
+void main() {
+  adcon1=0x87;  trisb=0x00;  trisA =0x01;
+  option_reg=0x07;
+  icone_armer=0; tempo=0; i=0;
+  Portb=0;
+  TMR0=0;
+while(1==1) {
+ if (icone_armer==0) {
+          rb6_bit=0; rb7_bit=1; // Initialiser le module VSM
+          TMR0=0; INTCON.T0IF=0;
+          mode_veille=0; tempo=0; }
+If((icone_armer==1)&&(tempo==0)) {
+         rb6_bit=1; rb7_bit=0; // Démarrer le module VSM
+         if(INTCON.T0IF==1) {
+              i=……;
+              ……;  }
+if (i ==……) {
+          Tempo=1;
+          rb6_bit=0;
+          mode_veille =……;
+          ……; }
+           }  }   }
+```
+
+2.2. « Compiler ce programme, simuler son fonctionnement à l'aide d'un logiciel de simulation puis le tester sur maquette d'expérimentation. »
+
+##### Activité 4 — Programmation d'une temporisation de 30s (p.29–31)
+
+1. « Calculer le nombre d'itérations « j » pour obtenir une temporisation de 30s nécessaire pour que le propriétaire quitte le local sans déclencher l'alarme. » (p.29)
+
+> La programmation de la temporisation est assurée par le TIMER0 en mode temporisation. Tj = 30s pour Fosc = 4MHz et DIV = 256. On suppose qu'initialement TMR0 = 0.
+
+QR : Aide à l'activité 4. Réponse : …… (p.30)
+
+2. « On donne ci-dessous, le schéma de simulation (figure 3) et l'algorithme partiel 3 relatif à la détermination et à l'affichage de la durée d'une temporisation de 30s. » (p.30)
+
+**Figure 3 (p.30)** : même montage ; afficheur : 30.015507 s.
+
+```text
+Algorithme partiel 3 : comptage du nombre d'itérations « j »
+Si (l'indicateur T0IF=1)
+     Début
+     Incrémentation de la variable j
+     Remise à zero le l'indicateur T0IF        [sic]
+     Fin si
+Si (j =458) // Nombre d'itérations nécessaires correspondant à 30s
+     Début
+     Mise à 1 de la variable Tempo
+     Arrêt du module VSM
+     Activation du voyant mode_veille
+     Initialisation à 0 de la variable j
+     Fin si
+```
+
+2.1. « En se référant à l'algorithme partiel 3 et aux commentaires proposés, compléter le programme 3 en MikroC : si l'entrée icone_armer est actionnée, le voyant mode_veille clignote à une période de 1s pendant une durée de 30s. Après la temporisation de 30s, le voyant mode_veille reste allumé. » (p.30–31)
+
+```c
+# define icone_armer PortA.B0
+# define mode_veille PortB.B1
+char i;
+……;   // Déclaration d'une variable j de type entier non signé
+bit tempo;
+void main()  {
+ icone_armer=0; tempo=0;
+ trisA =0x01; Portb=0; TMR0=0; adcon1=0x87; trisb=0x00; option_reg=0x07;
+while(1) {
+if (icone_armer==0) {  rb6_bit=0; rb7_bit=1;     // Initialiser le module VSM
+   tempo=0; TMR0=0; mode_veille=0; }
+if ((icone_armer==1)&&(tempo==0))
+       {  rb6_bit=1; rb7_bit=0;                  // Démarrer le module VSM
+if(INTCON.T0IF==1) {  i=i+1; j=……;  // Incrémenter j
+             INTCON.T0IF=0; }
+if(i==8)   {
+  mode_veille=……; // Clignoter le voyant mode_veille
+  i=0;  }
+if(j ==……) {                      // Nombre d'itérations nécessaires correspondant à 30s
+          Tempo=1; rb6_bit=0;     // Arrêter le module VSM
+          mode_veille =……;        // Activer le voyant mode_veille
+          ……;                     // Initialiser j à 0
+                     }
+}}}
+```
+
+2.2. Compiler, simuler puis tester sur maquette.
+3. « Par pair, récapituler les nouveaux savoirs » (p.31) — « Compléter les phrases suivantes : »
+   - « Pour programmer une temporisation, il faut : Configurer le registre …… en choisissant le fonctionnement du TIMER0 en mode …… et en fixant une pré-division. Déterminer le…… des itérations pour obtenir la temporisation désirée. Contrôler la fin du comptage en testant l'indicateur……du registre INTCON. »
+   - « Le choix d'une ……égale à 255 [sic] permet de minimiser le nombre des itérations. » (la plus grande pré-division est 256)
+
+##### Résumé — Timers (p.32–33), intégral
+
+> **1 — De quoi s'agit-il ?** Le TIMER0 est un module intégré dans les microcontrôleurs de type PIC. C'est un compteur à 8 bits assurant la fonction comptage ou la fonction temporisation. (p.32)
+
+**2 — Déroulement d'un cycle de comptage** (figure, p.32) : Horloge (int. ou ext.) (des impulsions) → [Compteur ou temporisateur ; Front : montant ou descendant ; Nombre de prédivisions] « Choisir » → Compteur TMR0 « Compter » → Fin de cycle de comptage « Contrôler ».
+
+> **3 — De quelle manière ?** Pour exploiter le module TIMER0, il faut :
+> choisir le mode de fonctionnement (compteur ou temporisateur) :
+> * En mode compteur, le TIMER0 compte le nombre d'impulsions survenues sur la broche RA4/T0CKI (le TIMER0 utilise un signal d'horloge externe en provenance d'un capteur par exemple). Le nombre d'impulsions ainsi comptées représente le nombre d'évènements survenus.
+> * En mode temporisateur, le TIMER0 utilise l'horloge interne du microcontrôleur en provenance d'un oscillateur relié à la broche OSC1/OSC2 (oscillateur à quartz par exemple). Le nombre d'impulsions ainsi comptées représente une durée bien déterminée.
+> Choisir un front montant ou descendant pour le fonctionnement en mode compteur ; choisir une pré-division ; contrôler le comptage à chaque fin de cycle. (p.32)
+
+**4 — Quel est le registre à configurer ? (p.32)** — « Registre de configuration du TIMER0 : Option_reg »
+
+> Le registre Option_reg permet de choisir le mode de fonctionnement, le front et le prédiviseur. Ce choix se fait par programmation.
+
+| Bit7 | bit6 | bit5 | bit4 | bit3 | bit2 | bit1 | bit0 |
+|---|---|---|---|---|---|---|---|
+| $\overline{RBPU}$ | INTEDG | T0CS | T0SE | PSA | PS2 | PS1 | PS0 |
+
+- T0CS — Choisir l'horloge : 0 : oscillateur ; 1 : RA4/T0CKI.
+- T0SE — Choisir un front : 0 : front montant ; 1 : front descendant.
+- PSA, PS2–PS0 — Choisir un prédiviseur : PSA = 0 : avec prédivision ; PSA = 1 : sans prédivision.
+
+**Schéma fonctionnel (p.33)** : Oscillateur OSC1/OSC2 → 1/4 → entrée 0 d'un multiplexeur ; RA4/T0CKI → porte OU exclusif avec T0SE → entrée 1 ; sélection par T0CS. La sortie va (a) au Prédiviseur (2,4,8,…,256, réglé par PS2 PS1 PS0) puis à l'entrée 0 d'un second multiplexeur, et (b) directement à son entrée 1 ; sélection par PSA. → Compteur TMR0 (données 8 bits) → Débordement → drapeau T0IF.
+
+| PS2 PS1 PS0 | PREDIVISEUR |
+|---|---|
+| 0 0 0 | 2 |
+| 0 0 1 | 4 |
+| 0 1 0 | 8 |
+| 0 1 1 | 16 |
+| 1 0 0 | 32 |
+| 1 0 1 | 64 |
+| 1 1 0 | 128 |
+| 1 1 1 | 256 |
+
+> **5 — Comment programmer une temporisation ?** Pour programmer une temporisation il suffit de : - Configurer le registre Option_reg dans la partie configuration du programme principal ; - déterminer le nombre d'itérations pour obtenir la temporisation désirée ; - contrôler le comptage par l'exploitation du bit T0IF du registre INTCON. (p.33)
+
+**6 — Quelle est la structure d'un programme contenant une temporisation ? (p.33)**
+
+```c
+// Déclaration
+Char i ;  // Déclarer une variable i
+// Fonction principale
+void main {                      // [sic] parenthèses manquantes
+// Configuration
+Option_reg  = 0x07 ; // Mode temporisateur avec une pré-division par 256
+// Initialisation
+i=0 ; // Initialiser le compteur des itérations
+TMR0 =0 ; // Initialiser TMR0
+while(1) {
+if ( intcon.T0IF==1) { // Contrôler le comptage
+ intcon.T0IF=0 ;  // Mettre l'indicateur T0IF à 0
+ i= i+1; // Incrémenter le compteur des itérations
+}
+if (i==…..)   i=0; } // Si on obtient le nombre d'itérations voulues on initialise i
+```
+(accolade fermante de `main` absente dans la source [sic])
+
+**7 — Où cela se produit ? (p.33)** : détecter la présence et déterminer la position ou la vitesse d'objets (radar) ; mesurer la profondeur de l'océan (sonar). QR : Evaluation TH1_seq2.
+
+##### Bornes de scope observées
+
+**INCLUS** : TIMER0 compteur 8 bits, deux modes (p.32) ; Tc = 256·DIV·4/Fosc avec TMR0 initial = 0 (p.25) ; OPTION_REG bit à bit et table PS2–PS0 (p.32–33) ; schéma fonctionnel (p.33) ; scrutation de INTCON.T0IF et remise à zéro (p.26–33) ; comptage d'itérations (0,5 s : 8 ; 30 s : 458) (p.28–31) ; chronomètre VSM pour la mesure (p.25–31) ; adcon1=0x87 (utilisé, p.27–31).
+
+**EXCLU (constaté)** : TIMER1/TIMER2 (seulement visibles dans la capture PTC) ; préchargement de TMR0 ≠ 0 et formule avec (256 − TMR0) ; temporisation par interruption T0IE (non mise en œuvre dans cette séquence, polling uniquement ; l'interruption Timer0 n'est citée que dans le logigramme de la séquence 1 ; le mode compteur est pratiqué au thème 3 d'après le sommaire) ; Delay_ms.
+
+**Incertitudes / erreurs** :
+- p.31 : « égale à 255 » [erreur source] (lire 256).
+- p.27 : option_reg = 0x08 pour DIV = 1 (PSA = 1, sans prédivision ; la table p.33 commence à 2).
+- p.27 : valeurs Tc_prat 259 / 4099 / 32764 = valeurs simulées, à ne pas confondre avec la théorie.
+- p.28/30 : « Remise à zéro le l'indicateur » [sic].
+- p.31 (programme 3) : [erreur source] pas de remise à 0 de i ni j dans le bloc d'initialisation, et le bloc `icone_armer==0` n'efface pas INTCON.T0IF (les programmes 1 et 2 le font) : la première itération peut être faussée ; recopié tel quel.
+- p.33 : [erreur source] `void main {` (sans parenthèses) et accolade fermante de `main` absente.
+- p.25 : capture PTC relue au zoom, plus de zone douteuse ; ses virgules sont des séparateurs de milliers.
+
+#### Séquence 3 — Convertisseur Analogique Numérique (C.A.N) (p.34–43)
+
+##### Activité 1 — Situation déclenchante : écran tactile (p.34–35)
+
+QR : Cours TH1.
+
+**Je prends en compte l'une des structures d'accueil (p.34)** :
+
+> Lorsque l'utilisateur appuie sur une icône de l'écran tactile avec la pointe d'un stylet ou avec le doigt, deux tensions Vx et Vy se produisent. Le microcontrôleur identifie l'icône sélectionnée en déterminant ses coordonnées (X,Y) suite à la conversion des signaux Vx et Vy en grandeurs numériques. Une fois identifiée, le microcontrôleur tient en considération l'icône sélectionnée pour commander le système d'alarme.
+
+**Figure 1** : synoptique partiel de l'écran tactile (« Menu principal, Page 1 sur 2 » : Armer, Utilisateurs, Planifications, État, Services).
+**Figure 2 — « Principe de fonctionnement d'une dalle tactile »** : écran tactile (axes X et Y) avec icône Armer ; « Vx : Tension sur l'axe X » → **AN0** ; « Vy : Tension sur l'axe Y » → **AN1** ; « Signaux issus de l'icône « Armer » » ; sortie **RA2** → `icone_armer` « repérée (X,Y) ».
+
+> Problématique : Comment fonctionne le module Convertisseur Analogique Numérique ? (p.35)
+
+**J'analyse la situation — en petits groupes (p.35)** :
+
+1. Compléter par : la conversion ; différence ; registre ; multiplexés.
+   - « Quelle est la …… entre une entrée analogique et une entrée numérique? »
+   - « Comment s'effectue ……analogique/numérique? »
+   - « Quels sont les ports ……dans un microcontrôleur? »
+   - « Y a-t-il un …… à configurer lors de la conversion analogique numérique? »
+2. Compléter les hypothèses par : une bibliothèque ; conversion ; ADCON1.
+   - H1 : « La …… A/N nécessite la configuration d'un registre approprié. »
+   - H2 : « Le registre…… permet la configuration des entrées analogiques et numériques de certains ports du microcontrôleur. »
+   - H3 : « le compilateur MikroC PRO offre …… prédéfinie pour effectuer la conversion. »
+3. Autres hypothèses. ……
+4. Plan d'action (activités, recherches, cours ; vérification des hypothèses ; nouveaux savoirs et évaluations).
+
+##### Activité 2 — Détermination des tensions issues des axes X et Y (p.35–36)
+
+« Se référer à "Aide à l'activité 2" » (QR).
+
+1. « En se référant au schéma structurel (figure 3), exprimer puis calculer la valeur de la tension Vx. » ……
+
+**Figure 3 (p.35)** : Vcc = 5V → potentiomètre (partie haute **R1 = 720**, partie basse **R2 = 280**) → GND ; curseur → **RA0/AN0** (broche 2) du PIC16F876A ; Vx mesurée entre curseur et GND.
+
+2. « En se référant au schéma structurel (figure 4), exprimer puis calculer la valeur de la tension Vy. » …… (p.36)
+
+**Figure 4 (p.36)** : Vcc = 5V, **R3 = 320** (haut), **R4 = 680** (bas), curseur → **RA1/AN1** (broche 3) ; Vy entre curseur et GND.
+
+(Brochage visible du PIC16F876A : 1 MCLR, 2–7 RA0–RA5, 9 OSC1, 10 OSC2, 11–18 RC0–RC7, 21–28 RB0–RB7.)
+
+##### Activité 3 — Conversion Analogique/Numérique des tensions Vx et Vy (p.36–38)
+
+QR : Aide à l'activité 3.
+
+> Les tensions Vx et Vy, obtenues à la suite d'un appui sur l'icône « Armer », sont converties en valeurs numériques par le module Convertisseur Analogique Numérique (C.A.N) intégré dans le microcontrôleur. Ce convertisseur possède une résolution de 10 bits. (p.36)
+
+**1. Étude du C.A.N** — « On donne l'algorithme 1 et le schéma de simulation (figure 5) assurant la conversion d'une tension Uc issue d'un potentiomètre en signal numérique. Le résultat de la conversion est affiché en binaire sur les ports B et C. »
+
+```text
+Algorithme 1 (p.36)
+Déclaration des variables
+Fonction principale
+Début
+Configuration des registres
+Initialisation du convertisseur
+Boucle infinie
+  Début
+// Lecture du résultat de la conversion de la tension Uc
+  N ← valeur lue par le C.A.N sur le canal 2
+// Affichage du résultat de la conversion en binaire
+   PortB ← ADRESL
+   PortC ← ADRESH
+   Fin boucle
+Fin fonction principale
+```
+
+1.1. Traduire l'algorithme 1 en MikroC (programme 1). (p.37)
+
+```c
+unsigned int N;
+void main() {
+   TRISA  = ………………;
+   TRISC  = ………………;
+   TRISB  = ………………;
+   ADC_init();
+   ADCON1 =0x80;
+while(1) {
+ N = ADC_Get_Sample(……);
+   PORTB = ………………;
+   PORTC = ………………;
+      }
+ }
+```
+
+**Figure 5 (p.37)** : +5V → potentiomètre R = 1k (curseur 100 %) → masse ; curseur → **RA2/AN2** (broche 4) ; voltmètre affichant +5,00 V, tension Uc ; **RB0–RB7 → ADRESL** (affichage 1 1 1 1 1 1 1 1) ; **RC0–RC7 → ADRESH** (affichage 0 0 0 0 0 0 1 1).
+
+1.2. Saisir le programme sur MikroC. 1.3. Simuler le montage de la figure 5.
+1.4. Agir sur le potentiomètre ; pour différentes valeurs de Uc, relever N en binaire puis le convertir en décimal :
+
+| Uc(V) | 0 | 1,40 | 2,50 | 3,40 | 5 |
+|---|---|---|---|---|---|
+| N₍₂₎ | …… | …… | …… | …… | …… |
+| N | …… | …… | …… | …… | 1023 |
+
+1.5. Exprimer N en fonction de Uc. ……
+1.6. « Fixer la tension Uc à 3,4V. » Remplacer ADCON1=0x80 par ADCON1=0x00, compiler, simuler et relever N (p.37–38).
+
+| ADCON1 | ADRESH | ADRESL |
+|---|---|---|
+| (80)₁₆ = (**1**0000000)₂ | 0 0 0 0 0 0 0 1 | 1 0 1 1 1 0 0 0 |
+| (00)₁₆ = (**0**0000000)₂ | … … … … … … … … | … … … … … … … … |
+
+[erreur source] (vérifiée au zoom, deux lectures) : la ligne 0x80 imprimée vaut 440 (≈ 2,15 V), alors que 1023 × 3,4/5 ≈ 695 = 00000010 10110111. Ne pas reprendre ces bits.
+
+2. « Par pair, récapituler les nouveaux savoirs » (p.38) — termes : analogique ; dix ; à droite ; convertir ; binaire ; à gauche ; ADRESL.
+   - « Le Convertisseur Analogique Numérique (C.A.N) : Analogic Digital Converter (A.D.C) permet de …… la tension …… comprise entre 0 et 5V en un nombre binaire sur …… bits compris entre 0 et 1023. »
+   - « Le résultat de la conversion est enregistré dans deux registres ADRESH et …… de 8 bits chacun. »
+   - « Si ADFM = 1 (bit 7 du registre ADCON1= 1) alors le résultat de la conversion est justifié …… »
+   - « Si ADFM = 0 (bit 7 du registre ADCON1= 0) alors le résultat de la conversion est justifié …… »
+
+##### Activité 4 — Programmation d'une icône tactile (p.38–41)
+
+> Lorsque l'icône « Armer » est actionnée, le système d'alarme est activé. (p.38)
+
+```text
+Algorithme
+/* Si (icône « Armer » est actionnée) alors activer le mode veille
+du système d'alarme sinon le système d'alarme est en mode hors service */
+Si (icone_armer =1) alors mode_veille ← 1
+sinon mode_veille ← 0
+```
+
+Données (p.38) :
+- « La relation entre une tension V et son résultat de conversion N est : **N = 1023 . V/5** »
+- Coordonnées « angle supérieur gauche » et « angle inférieur droit » de l'icône « Armer » (figure, axes l'axe X / l'axe Y) : **(PX1 = 50, PY1 = 230)** et **(PX2 = 80, PY2 = 200)**.
+- **Px = Nx . (240/1023)** ; **Py = Ny . (320/1023)**.
+
+1. En déduire Ny, Vy, Nx, Vx :
+
+| Px (pixel) | 50 | 80 |
+|---|---|---|
+| Nx | …… | …… |
+| Vx (V) | …… | …… |
+
+| Py (pixel) | 200 | 230 |
+|---|---|---|
+| Ny | …… | …… |
+| Vy (V) | …… | …… |
+
+2. Compléter l'algorithme 2 (détection d'un appui sur l'icône « Armer ») (p.39) :
+
+```text
+Algorithme 2
+Déclaration des variables
+Fonction principale
+Début
+Configuration des registres
+Initialisation des ports
+Boucle infinie
+   Début
+   // Lecture du résultat de la conversion de la tension Vx
+Nx ← valeur lue par le C.A.N sur le canal 0
+   // Lecture du résultat de la conversion de la tension Vy
+Ny ← valeur lue par le C.A.N sur le canal 1
+Px ← ……   // Calcul de Px
+Py ← ……   // Calcul de Py
+// Condition d'activation de l'icône « Armer »
+Si ((Px>…..) et (Px<…..)) et ((Py>…..) et (Py<…..)) alors icone_ armer ←…..
+sinon  icone_ armer ←……
+Fin si
+   Fin boucle
+Fin fonction principale
+```
+
+3. Traduire en MikroC (programme 2) et saisir :
+
+```c
+unsigned int Px,Py,Nx,Ny;
+sbit icone_armer at PortB.B0;
+void main()
+{
+  TRISA  = 0xFF; ADCON1 = 0x80;
+  TRISB  = 0;
+  PortB=0;
+    while(1) {
+      Nx = ……;      Ny = ……;
+      Px = (240.0/1023.0)*Nx;      Py = ……;
+      if (( Px>50 ….. Px<80) ….. ( Py>200 …..Py<230)) icone_armer =…..;
+      else ……;
+      }
+}
+```
+
+4. Vérifier le fonctionnement avec la figure 6 (simulation puis maquette). (p.40)
+
+**Figure 6** : RV1 1k (27 %) entre masse et +5V, curseur Vx → RA0/AN0 (voltmètre +1,35 V) ; RV2 1k (68 %) entre +5V et masse, curseur Vy → RA1/AN1 (voltmètre +3,40 V) ; **RB0** → témoin `icone_Armer` (1).
+
+5. « Les coordonnées de l'icône « Armer » de l'écran tactile peuvent être affichées par un afficheur LCD. » Compléter le programme 3 pour afficher les coordonnées et commander la sortie « icone_armer ». (p.40–41) QR : Aide à l'activité 4. Photo : LCD 16x2.
+
+**Figure 7 (p.40)** : RV1 (33 %) → RA0, Vx = +1,65 V ; RV2 (69 %) → RA1, Vy = +3,45 V ; RB0 → `icone_Armer` (1) ; **LCD1 LM016L** : RC0→RS, RC1→E, RC2→D4, RC3→D5, RC4→D6, RC5→D7 ; VSS et RW à la masse ; VDD et VEE à +5V ; D0–D3 non reliées ; affichage « Px= 79 / Py= 220 ».
+
+```c
+int Px,Py,Nx,Ny;
+char Pxtxt[7];
+char Pytxt[7];
+sbit icone_Armer at PortB.B0;
+// Connexion des broches de Lcd
+sbit LCD_RS at RC0_bit;
+sbit LCD_EN at RC1_bit;
+sbit LCD_D4 at RC2_bit;
+sbit LCD_D5 at RC3_bit;
+sbit LCD_D6 at RC4_bit;
+sbit LCD_D7 at RC5_bit;
+// Configuration du registre TRISC
+sbit LCD_RS_Direction at TRISC0_bit;
+sbit LCD_EN_Direction at TRISC1_bit;
+sbit LCD_D4_Direction at TRISC2_bit;
+sbit LCD_D5_Direction at TRISC3_bit;
+sbit LCD_D6_Direction at TRISC4_bit;
+sbit LCD_D7_Direction at TRISC5_bit;
+
+void main()
+{
+  TRISA=0xFF;   ADCON1 = 0x80;  TRISB=0;
+  PortB=0;
+  lcd_init();     lcd_cmd(_lcd_cursor_off);     lcd_cmd(_lcd_clear);
+ while(1)
+    {
+     Nx = ADC_Read(0);
+     Ny = ADC_Read(1);
+     Px = (240.0/1023.0)*Nx;
+     Py = (320.0/1023.0)*Ny;
+     ……(Px,Pxtxt);              // Conversion en texte de Px
+     ……(1,1,"Px=");             // Afficher "Px=" à la ligne 1 et colonne 1
+     lcd_out(1,4,Pxtxt);        // Afficher la valeur de Px à la ligne 1 et colonne 4
+     intTostr(……,……);           // Conversion en texte de Py
+     lcd_out(….,….,"Py=");      // Afficher "Py=" à la ligne 2 et colonne 1
+     lcd_out(……,……,……);         // Afficher la valeur de Py à la ligne 2 et colonne 4
+     if (( Px>50 && Px<80) &&( Py>200 &&Py<230))  icone_Armer =1;
+     else icone_Armer =0;
+     }
+ }
+```
+
+##### Résumé — Convertisseur Analogique Numérique (p.42–43), intégral
+
+> **1 — De quoi s'agit-il ?** Le Convertisseur Analogique Numérique (C.A.N ou A.D.C) permet de convertir une grandeur analogique (tension Ue image d'une grandeur physique : température, vitesse, ….) en une valeur numérique (nombre N) afin d'être traitée et/ou affichée. Certains microcontrôleurs intègrent un C.A.N. Ceux de type PIC de la famille Mid-Range (milieu de gamme) possède [sic] une résolution sur 10 bits. (p.42)
+
+**2 — Déroulement d'un cycle de conversion** (figure) : Grandeur physique → Capteur (« Convertir ») → CAN (PIC) (« Traiter ») → Préactionneurs, Console d'affichage (« Agir »).
+
+> **3 — De quelle manière ?** Pour exploiter la fonction conversion, il faut : - choisir un microcontrôleur qui intègre un module C.A.N ; - brancher le signal analogique issu d'un capteur ou d'un potentiomètre de consigne sur une broche multiplexée en modes analogique et numérique.
+> Dans le programme principal il faut : - Configurer le registre ADCON1 ; - initialiser le module C.A.N ; - démarrer la conversion sur le canal adéquat et lire le résultat. (p.42)
+
+**4 — Quel est le registre à configurer ?** « Registre de configuration d'un convertisseur : ADCON1 »
+
+> Le registre ADCON1 permet le contrôle de la configuration du PORTA et/ou PORTE en mode analgique [sic] ou numérique et de justifier le résultat de la conversion à gauche ou à droite. Ce choix se fait par programmation pour les PIC16F87X.
+
+| Bit7 | bit6 | bit5 | bit4 | bit3 | bit2 | bit1 | bit0 |
+|---|---|---|---|---|---|---|---|
+| ADFM | - | - | - | PCFG3 | PCFG2 | PCFG1 | PCFG0 |
+
+- ADFM : = 0 : Justification à gauche ; = 1 : Justification à droite.
+- bits 6–4 : Bits non implantés.
+- PCFG3..0 : = 0000 : PortA analogique ; = 011x : PortA numérique.
+
+**5 — Comment programmer une conversion ?** (p.42–43)
+
+> Pour programmer une conversion analogique numérique, il suffit de (d') : - Configurer le registre ADCON1 dans la partie configuration du programme principal ; - initialiser le module C.A.N ; - démarrer la conversion et lire le résultat sur le canal adéquat.
+
+**Schéma « Cas du PIC16F877A » (p.43)** : entrées AN0 à AN7 (codes canal 000 à 111) → commutateurs (multiplexeur, commandé par `ADC_read( canal )`) → « Tension d'entrée » → bloc **ADC** (activé par `ADC_init( )`) ; référence commutable VDD/VSS ou VREF+/VREF- ; sortie → ADRESH, ADRESL (bit ADFM).
+
+```c
+// PortA analogique et justification à droite     ADCON1 = 0x80;
+// PortA analogique et justification à gauche     ADCON1 = 0x00;
+// PortA numérique — Exemple : ADCON1 = 0x86; ou bien ADCON1 = 0x87;
+```
+
+**6 — Quelle est la structure d'un programme contenant une conversion A/N ?**
+
+```c
+// Déclaration
+unsigned int N ;
+void main () {  // Fonction principale
+// Initialisation
+ADC_init() ;
+// Configuration
+ADCON1 = 0x……. ;
+while (1) { // Boucle infinie
+// Démarrer la conversion
+N=ADC_read(canal) ;
+……   }
+ }
+```
+
+**7 — Où cela se produit ?** Station météo connectée ; tableau de bord d'une voiture. QR : Evaluation TH1_seq3.
+
+##### Bornes de scope observées
+
+**INCLUS** : C.A.N 10 bits, N de 0 à 1023 pour 0–5 V, N = 1023·V/5 (p.38) ; diviseur de tension du potentiomètre (p.35–36) ; ADRESH/ADRESL, justification ADFM (p.37–38, 42) ; ADCON1 : ADFM, PCFG (0000 et 011x seulement) (p.42) ; canaux AN0–AN7 (16F877A, p.43) ; ADC_init, ADC_Get_Sample, ADC_Read (p.37, 41, 43) ; affichage LCD 4 bits (lcd_init, lcd_cmd, lcd_out, intToStr) (p.40–41) ; coordonnées d'une icône (mise à l'échelle N → pixels) (p.38–41).
+
+**EXCLU (constaté)** : ADCON0 ; temps d'acquisition / de conversion, horloge ADC ; quantum (ni « pas de quantification » ni le mot « quantum ») ; approximations successives et structure interne du C.A.N ; autres codes PCFG ; VREF externes (seulement dessinées) ; interruption de fin de conversion ; CNA.
+
+**Incertitudes / erreurs** :
+- p.38 : [erreur source] ligne ADCON1 = 0x80 à 3,4 V fausse (voir ci-dessus).
+- p.42 : [erreur source] « bits 6–4 non implantés » est exact pour le PIC16F87X, mais sur le 16F876A/877A utilisé par le manuel le bit 6 d'ADCON1 est ADCS2 (horloge du C.A.N) ; il vaut 0 dans toutes les valeurs du manuel (0x00, 0x80, 0x86, 0x87), donc sans effet ici. [connaissance de l'auditeur, hors manuel]
+- p.34 : la figure 2 sort `icone_armer` sur RA2, alors que les programmes la mettent sur RB0 (p.39, 41).
+- p.36 : algorithme 1 lit le « canal 2 » (RA2, cohérent avec figure 5), bien que l'activité porte sur Vx/Vy.
+- p.37 vs p.41/43 : deux fonctions de lecture (ADC_Get_Sample, ADC_Read).
+- p.43 : ADC_init() placé avant ADCON1 dans la structure type.
+- p.41 : `intTostr` (casse de la source ; MikroC : IntToStr), `_lcd_cursor_off`, `_lcd_clear` en minuscules.
+
+#### Projet et auto-évaluation du thème 1 (p.44–47)
+
+##### Je réalise mon projet (p.44–46)
+
+> Remarque : Les projets proposés sont à titre indicatif. Les élèves peuvent choisir leurs propres projets ou bien l'enseignant peut fournir des projets. (p.44)
+
+**« Système d'alarme » — schéma (p.44)**, PIC16F876A :
+- RV1 1k (30 %) → Vx (+1,50 V) → RA0/AN0 ; RV2 1k (68 %) → Vy (+3,40 V) → RA1/AN1 ; icône `icone_armer` : **(1.1 < Vx < 1.7)** et **(3.1 < Vy < 3.6)** ;
+- entrée logique `detect_intrusion` → RB0/INT ;
+- RC0 → témoin `icone_armer` ; RC1 → témoin `mode_veille` ; bloc **ALARME** : RC2 → R1 220 → LED D1 `voyant_flash` → masse ; RC3 → `sirene` → masse ;
+- MCLR : R2 10k au +alimentation et bouton poussoir « Init » vers la masse ;
+- compteur_temps : RC6/TX → CE, RC7/RX → RST (CLK non relié), affichage 30.014942 s.
+- QR : Phase d'intégration, Vidéo1 TH1_seq3. Aucun cahier des charges textuel ni question.
+
+**Questions d'un P.C.E (p.45)** : « Un projet commun encadré (P.C.E) devrait répondre à plusieurs questions, telles que : » 1. but du projet ; 2. membres et responsabilités ; 3. délais et échéances ; 4. ressources et allocation ; 5. évaluation et mesure ; 6. gestion des conflits ; 7. prise et communication des décisions ; 8. communication entre membres ; 9. obstacles et imprévus ; 10. clôture et critères de réussite. Puis : « Répondre à ces questions permettra de clarifier les objectifs, les responsabilités, les délais et les attentes pour tous les membres de l'équipe, et permettra de mettre en place une structure solide pour le projet. Cela contribuera également à minimiser les risques et à maximiser les chances de réussite du projet. » QR : Savoir plus.
+
+**Fiche de candidature à un projet (p.46)** : à remplir par chaque membre, copie à l'enseignant. Colonnes Exemple / Fiche : membres (responsable, rapporteur, membre) ; projet (exemple « projet n°01 : Concevoir et réaliser une maquette à base de circuits intégrés permettant de mettre en œuvre le fonctionnement d'un système d'alarme. ») ; étapes (recherche documentaire ; choix technologiques ; conception : dessins, schémas, programmes ; réalisations) ; partage équitable des tâches ; bilan des actions (dates et objets des rencontres présentielles, réunions à distance) ; outil de communication réfléchi et argumenté (PowerPoint, posters, vidéo, autre). Le portfolio, manuscrit et individuel, contient la fiche, les activités, difficultés, solutions, recommandations et composantes du projet.
+
+##### Grille d'auto-évaluation (p.47)
+
+Degrés : 5 Excellent, 4 Très bien, 3 Passable, 2 Insuffisant, 1 Faible (pictogrammes 98 %, 85 %, 50 %, 35 %, 15 %).
+- CD1.7 : « J'ai réussi à programmer un microcontrôleur. » ; « J'ai réussi à faire un choix correct et argumenté d'un microcontrôleur. »
+- CD2.7 : « J'ai réussi à mettre en œuvre un système technique piloté par une carte électronique à base de microcontrôleur. » ; « … une maquette didactique pilotée par une carte… »
+- CD3.7 : « J'ai réussi à traduire un cahier des charges de fonctionnement d'un système en un algorithme. » ; « … en un programme. »
+- Compétences de vie et éducations à… : esprit critique pour un choix argumenté du microcontrôleur ; communication claire dans le groupe et la classe ; prise de décisions efficace ; expression claire, courte, adaptée aux interlocuteurs.
+
+#### Note transversale
+
+- p.44 : plage Vx 1,1–1,7 V alors que Px 50–80 donne environ 1,04–1,67 V (N = 1023·V/5, Px = N·240/1023) ; Vy 3,1–3,6 V contre 3,125–3,59 V pour Py 200–230 (arrondis de la source). [calcul du lecteur]
+
+### Thème 2 — Logique combinatoire (p.48–79)
+
+#### Ouverture du thème 2 (p.48)
+
+FONCTION TRAITER — THÈME 2 LOGIQUE COMBINATOIRE.
+
+> Le thème "Logique combinatoire" permettra aux apprenants d'approfondir leurs savoirs et savoir-faire relatifs à la résolution de problèmes de logique combinatoire, d'enrichir, davantage, leurs habiletés relatives à la conception, la réalisation et l'exploitation de systèmes combinatoires.
+
+> CD 1.5 Résoudre un problème de logique combinatoire. CD 2.5 Réaliser un montage à base de circuits combinatoires et analyser le fonctionnement. CD 3.5 Lire et décoder le schéma du circuit de commande d'un système combinatoire et en rendre compte.
+
+Compétences de vie : Résolution de problèmes. Prise de décision. Communication.
+
+> 1 PRÉREQUIS : Fonction combinatoire. Mise en oeuvre d'une fonction combinatoire. Système combintoire [sic].
+> 2 SAVOIRS ET SAVOIR-FAIRE NOUVEAUX : Circuits combinatoires : Additionneur, Comparateur, Multiplexeur/Démultiplexeur, U.A.L. Applications : Solution câblée, Solution programmée.
+> 3 CONDITIONS MATÉRIELLES NÉCESSAIRES : Logiciels. Systèmes techniques. Maquettes didactiques.
+> 4 CRITÈRES D'ÉVALUATION : Analyse réussie d'un circuit combinatoire. Identification et mise en oeuvre réussies d'un circuit combinatoire intégré. Mise en oeuvre réussie d'une solution programmée. Participation active. Respect total des règles de communication.
+
+
+
+#### Contenu du thème 2 (p.49)
+
+Tableau « CONTENU DU THÈME 2 » : « Situation déclenchante de chaque séquence : Activité N°1 » ; « Présenter l'objet d'apprentissage : J'observe, j'analyse la situation et je fixe un plan d'action et les étapes à suivre. » Démarche : Apprentissage (Je développe, J'applique, Je consolide mes acquis) ; Évaluation (J'évalue mes acquis) ; Intégration (Je réinvestis → « J'intègre mes acquis et je réalise mon P.C.E (Projet Commun Encadré) »).
+
+| Séquence | Bloc | Activités | CDi.j | Supports |
+| --- | --- | --- | --- | --- |
+| SÉQUENCE 1 : Circuits combinatoires | Additionneur | Activités N° 2 et 3 | CD1.5, CD2.5, CD3.5 | Ressources numériques ; Logiciels ; Microcontrôleurs ; Maquettes didactiques ; Ordinateurs ; Vidéoprojecteur ; Etc… |
+| | Comparateur | Activité N° 4 | | |
+| | Multiplexeur / Démultiplexeur | Activités N° 5, 6, 7 | | |
+| | U.A.L | Activités N° 8, 9 | | |
+
+« Liens des ressources numériques » : QR « Evaluation TH2 », « Projet n°01 » à « n°04 », « DATASHEET des C.I ».
+
+> **Remarque :** Les circuits combinatoires ne feront pas l'objet d'un cours. Ils seront utilisés selon l'application. (p.49)
+
+(La page d'ouverture du thème — compétences CD 1.5 / 2.5 / 3.5, prérequis, savoirs et savoir-faire nouveaux, critères d'évaluation — est la p.48, transcrite avec le lot précédent sous le titre « Page 48 — ouverture du Thème 2 ».)
+
+#### Séquence 1 — Circuits combinatoires (p.50–79)
+
+##### Activité 1 — Situation déclenchante : gestion d'autonomie de distance (p.50–52)
+
+- **Système / support** : ordinateur de bord d'une voiture (gestion d'autonomie de distance).
+- Ressources : QR « Vidéo1 TH2_seq1 », « Aide à l'activité 1 ».
+
+**J'observe l'objet d'apprentissage** (p.50), verbatim :
+
+> L'ordinateur de bord de la voiture (figure 1), enregistre et calcule les valeurs telles que la distance, la consommation du carburant et la vitesse moyenne durant la conduite. Il indique la distance approximative qui peut être parcourue avec ce qu'il reste du carburant dans le réservoir. On donne ci-dessous (figure 2) le schéma synoptique simplifié de la gestion d'autonomie de distance.
+
+- **Figure 1** : photo d'un tableau de bord (compteur km/h, compte-tours, jauges, voyants).
+- **Figure 2** (synoptique) : Nc « Distance relative à un complément de carburant en Km » et Na « Distance autonomie initiale en Km » → **FP1** → Nt « Distance autonomie totale en Km » ; Nt et Np « Distance parcourue en Km » → **FP2** → Nr « Distance restante à parcourir en Km » ; Nr et Nm « Distance autonomie minimale en Km » → **FP3** → « Voyant témoin ».
+
+> **Nr (Distance restante à parcourir) :** c'est le nombre de kilomètres pouvant être parcourus avec le reste du carburant détecté dans le réservoir. **Na (Distance autonomie initiale) :** c'est le nombre de kilomètres déjà parcourus. **Np (Distance parcourue) :** c'est la distance parcourue par la voiture à partir de la dernière remise à zéro de l'ordinateur de bord. **Nt (Distance autonomie totale) :** c'est la distance totale qui pourrait être parcourue par la voiture. **Nc (Distance relative à un complément de carburant) :** c'est la distance correspondant à un complément de carburant. **Nm (Distance autonomie minimale) :** dès que l'autonomie est inférieure à une certaine valeur minimale (Nm=30 km par exemple), un voyant témoin s'allume. (p.50)
+
+Note : la définition de Na (« kilomètres déjà parcourus » pour une « autonomie initiale ») paraît incohérente avec son nom [sic] [erreur source].
+
+**Figure 3 (p.51)** — « un exemple simplifié de la carte électronique assurant la gestion d'autonomie de distance » :
+- Saisie par interrupteurs (entre Vcc et la sortie), chaque sortie tirée à la masse par résistance (4 réseaux « 8 x 10K ») : Nc = c0…c7 ; Na = a0…a7 ; Np = p0…p7 ; Nm = m0…m7.
+- Additionneurs 74283 (A0..A3 broches 5, 3, 14, 12 ; B0..B3 broches 6, 2, 15, 11 ; S0..S3 broches 4, 1, 13, 10 ; C0 broche 7 ; C4 broche 9) :
+  - **U1** (poids faibles) : A = c0..c3, B = a0..a3, C0 à la masse, C4 → C0 du 74283 des poids forts (A = c4..c7, B = a4..a7, C4 non relié).
+  - **U2** (poids faibles) : A = S de U1, B = $\overline{p0..p3}$, C0 = Vcc, C4 → C0 du 74283 des poids forts (A = S des poids forts de l'étage 1, B = $\overline{p4..p7}$, C4 non relié).
+- 8 inverseurs sur p0..p7 (deux boîtiers, broches 1→2, 3→4, 5→6, 13→12, 11→10, 9→8 puis 1→2, 3→4).
+- Comparateurs 7485 (A0..A3 broches 10, 12, 13, 15 ; B0..B3 broches 9, 11, 14, 1 ; entrées A<B 2, A=B 3, A>B 4 ; sorties QA<B 7, QA=B 6, QA>B 5) :
+  - **U3** (poids faibles) : A = S0..S3 de U2 (poids faibles), B = m0..m3, A=B (3) à Vcc, A<B (2) et A>B (4) à la masse ; ses sorties 7, 6, 5 vont aux entrées 2, 3, 4 du second 7485.
+  - Second 7485 (poids forts) : A = S des poids forts, B = m4..m7 ; QA<B (7) → LED « Lampe témoin » + résistance 220 à la masse.
+
+**Problématique (p.52)** :
+
+> Quelles sont les structures électroniques qui conduisent à la gestion d'autonomie de distance pour éviter les pannes sèches?
+
+**Idée n° 1** : « Ecrire devant chaque fonction le terme qui convient : Multiplexeur ; soustracteur ; comparateur ; transcodeur ; additionneur. » — FP1 : Cette fonction nécessite un circuit …… ; FP2 : …… ; FP3 : ……
+
+**Idée n° 2** : « Compléter la phrase ci-dessous par les mots suivants : combinatoire ; cahier des charges ; logique combinatoire ; fonction combinatoire ; microcontrôleur. » — « Pour résoudre un problème de ……, il faut utiliser un circuit intégré …… afin de répondre aux exigences déclarées dans un …… ou programmer un …… en vue d'illustrer une ……. »
+
+**J'analyse la situation — En petits groupes** :
+1. Compléter par « logique combinatoire ; circuits ; opérations arithmétiques » : Quelles sont les …… réalisées par les fonctions FP1, FP2 et FP3 ? / Quels sont les …… qui peuvent réaliser ces opérations? / Quelle est la différence entre …… et circuit combinatoire?
+2. Compléter les hypothèses par « circuit logique ; logique combinatoire ; circuit combinatoire ; décomposition. Ajouter d'autres hypothèses si elles vous paraîtront nécessaires. » — H1 « Le choix d'un …… est une étape nécessaire pour l'analyse d'un ……. » ; H2 « Le fonctionnement d'un système de …… est décrit par une …… en plusieurs blocs fonctionnels. » ; H3 ……
+3. « Le plan d'action, ci-dessous, aide à la recherche des réponses argumentées aux questions posées et à la vérification des hypothèses. » : réalisation des activités, recherches d'informations, cours,… ; vérification des hypothèses ; formulation des nouveaux savoirs et évaluations.
+
+##### Activité 2 — I. Gestion du niveau du carburant dans le réservoir : étude de la fonction FP1 (p.53–58)
+
+QR « Aide à l'activité 2 ».
+
+**1. Mise en œuvre du circuit intégré 74283** (p.53) : « La fonction FP1 est assurée par le circuit intégré 74283. On donne ci-dessous le schéma de câblage correspondant. » En petits groupes.
+
+1.1. « A l'aide d'un logiciel de simulation, d'un simulateur ou d'une maquette, câbler le montage ci-dessous (figure 4) et vérifier le fonctionnement du circuit intégré 74283. »
+
+**Figure 4** : Vcc = 5 V ; interrupteurs a0..a3 (Nc) → A0..A3 (broches 5, 3, 14, 12) ; b0..b3 (Na) → B0..B3 (6, 2, 15, 11) ; interrupteur C0 → C0 (7) ; tirages à la masse 4 x 10K (a) et 5 x 10K (b et C0) ; sorties S0..S3 (4, 1, 13, 10) et C4 (9) → 5 LED (C4, S3, S2, S1, S0 : « Nt ») avec 5 x 220 à la masse. Vignettes : « THUMB SWITCH-HEX » affichant F pour Nc et pour Na ; photo d'une « ROUE CODEUSE ».
+
+1.2. « Compléter le tableau ci-dessous : »
+
+| C0 | a3 | a2 | a1 | a0 | b3 | b2 | b1 | b0 | C4 | S3 | S2 | S1 | S0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | …… | …… | …… | …… | …… |
+| 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 1 | …… | …… | …… | …… | …… |
+
+(Opérande A = Nc, opérande B = Na, opérande S = Nt.)
+
+1.3. « Déduire le rôle du circuit intégré 74283. » ……
+
+1.4. « Identifier les différentes broches du circuit intégré 74283 en complétant le tableau ci-après. » (p.54)
+
+| Désignation | N° de broche | Fonction |
+| --- | --- | --- |
+| A(0…3) | …… | Bits de l'opérande A |
+| B(0…3) | 6, 2, 15, 11 | …… |
+| C0 | …… | Retenue à l'entrée |
+| C4 | …… | …… |
+| S(0…3) | …… | Bits du résultat de l'addition en binaire |
+
+1.5. « Le circuit intégré 74283 fait partie de la famille TTL. Proposer une référence de circuit intégré de la famille C-MOS assurant la même fonction que le circuit 74283 puis préciser sa tension d'alimentation. » ……
+
+**2. Mise en cascade des circuits intégrés 74283** (p.54) : « On désire étendre les nombres Nc et Na à 8 bits lors de la réalisation de la fonction FP1 avec le circuit intégré 74283. »
+
+2-1. « Donner le nombre de circuits intégrés 74283 nécessaires pour effectuer cette opération. » ……
+
+2-2. « Compléter sur la figure 5 le schéma de câblage correspondant. » — **Figure 5** : interrupteurs b0..b7 (Na) et a0..a7 (Nc) depuis Vcc, réseaux 8 x 10K à la masse ; deux 74HC283 (U1 à droite, U2 à gauche). Déjà tracés : a0..a7 vers les entrées A de U1 et U2 ; sorties S0..S3 de U1 et U2 vers les LED (9 x 220 ; LED C8, S7…S0 : « Nt »). À compléter : liaisons des b0..b7 vers les entrées B (amorces en pointillés), C0, C4, liaison C8 ; une masse est dessinée près de la broche 7 de U1.
+
+2.3. « En petits groupes : A l'aide d'un logiciel de simulation, d'un simulateur ou d'une maquette, câbler le montage de la figure 5 et vérifier son fonctionnement en complétant les tableaux ci-après pour Nc = 41(10) et Na = 66(10). »
+
+Tableaux à compléter (p.55), toutes cases vides (……) : « Nc » a7 a6 a5 a4 a3 a2 a1 a0 ; « Na » b7 b6 b5 b4 b3 b2 b1 b0 ; « Nt » C8 S7 S6 S5 S4 S3 S2 S1 S0.
+
+**3. Mise en œuvre d'une solution à base de microcontrôleur** (p.55) :
+
+> Une solution programmée peut être envisagée pour déterminer la distance autonomie totale Nt à partir des valeurs de Nc (distance relative à un complément de carburant) et Na (distance autonomie initiale). On propose d'utiliser le microcontrôleur 16F877A et le langage MikroC comme langage de programmation. On suppose que les nombres Nc et Na sont des mots binaires à 8 bits chacun et que Nt est un mot binaire à 9 bits (le neuvième bit étant la retenue sortante du résultat de l'addition des nombres Nc et Na). On donne à la figure 6 le schéma de simulation relatif à cette application.
+
+**Figure 6** : PIC16F877A (U1) ; Nt sur 9 voyants (barre) : poids fort sur RA0 (broche 2), les 8 autres sur RB0..RB7 (33–40) ; Nc (8 bits) sur RC0..RC7 (15, 16, 17, 18, 23, 24, 25, 26) ; Na (8 bits) sur RD0..RD7 (19, 20, 21, 22, 27, 28, 29, 30).
+
+3.1. « L'affichage du résultat de l'addition des nombres Nc et Na est en binaire. Compléter, en MikroC, le programme ci-après. » (p.55–56)
+
+```c
+int  Nt;                                   // Déclaration de la variable Nt
+char Na ……………………;                          // Déclaration de la variable Na
+…………………… at PORTC;                          // Déclaration de la variable Nc
+void main() {                              // Début du programme principal
+
+TRISC=0x……; TRISD=0x……;                    // Configuration des registres
+TRISA.B0=…… ; TRISB=……;
+
+PORTB=……;   ……………=0;                        // Initialisation des portB et portA
+while (1) {                                // Début de la boucle tant que
+ Nt= ………………………………;                          // Calcul du nombre Nt
+
+ PORTB=……; …………=Nt >>8 ;                    /* Affichage de la valeur de Nt en binaire sur 9 bits */
+ }                                         // Fin de la boucle tant que
+}                                          // Fin du programme principal
+```
+
+3.2. « En petits groupes : Saisir le programme précédent à l'aide du compilateur MikroC puis simuler son fonctionnement à l'aide d'un logiciel de simulation. » 3.3. « Sur maquette d'expérimentation, vérifier le fonctionnement du système. » (photo d'une maquette de développement, p.56).
+
+**4. Mise en œuvre de la fonction FP1 par le circuit intégré 4560** (p.56–58) : « La fonction FP1 est assurée maintenant par le circuit intégré 4560. On donne à la figure 7 le schéma de câblage correspondant. »
+
+4.1. « A l'aide d'un logiciel de simulation, d'un simulateur ou d'une maquette, câbler le montage de la figure 7 et vérifier le fonctionnement du circuit intégré 4560. »
+
+**Figure 7 (p.57)** : interrupteurs a0..a3 (Nc) → A1..A4 (broches 15, 1, 3, 5) du **4560** (U2) ; b0..b3 (Na) → B1..B4 (14, 2, 4, 6) ; interrupteur C0 → CI (7) ; tirages 4 x 10K et 5 x 10K ; S1..S4 (13, 12, 11, 10) et CO (9) → LED S0..S3, C4 (5 x 220) « Nt ». Deux décodeurs **4511** (A 7, B 1, C 2, D 6, LT 3, BI 4, LE/STB 5 ; QA..QG : 13, 12, 11, 10, 9, 15, 14 ; 7 x 220 → afficheur 7 segments) : « Unités » reçoit S1..S4 ; « Dizaines » reçoit CO sur A, B C D à la masse ; LT et BI à Vcc, LE à la masse. Encadré « NB : On peut utiliser des afficheurs BCD » (CO sur le bit de poids faible des dizaines, S1..S4 sur les unités).
+
+4.2. « Compléter le tableau ci-dessous : » (opérande S = sortie de U2 : 4560)
+
+| C0 | a3 | a2 | a1 | a0 | b3 | b2 | b1 | b0 | C4 | S3 | S2 | S1 | S0 | Dizaines | Unités |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | …… | …… | …… | …… | …… | …… | …… |
+| 1 | 0 | 0 | 1 | 1 | 0 | 1 | 1 | 1 | …… | …… | …… | …… | …… | …… | …… |
+
+4.3. « Déduire le rôle du circuit intégré 4560. » ……
+
+4.4. « Identifier les différentes broches du circuit intégré 4560 en complétant le tableau suivant : »
+
+| Désignation | N° de broche | Fonction |
+| --- | --- | --- |
+| A(1…4) | 15, 1, 3, 5 | Bits de l'opérande A en BCD |
+| B(1…4) | …… | …… |
+| CI | …… | Retenue à l'entrée |
+| CO | …… | …… |
+| S(1…4) | …… | Bits du résultat de l'addition en BCD |
+
+4.5. « Compléter le schéma de câblage de la figure 8 afin d'additionner en BCD deux nombres Na et Nc à deux digits chacun. » — **Figure 8 (p.58)** : interrupteurs b0..b7 (Na), a0..a7 (Nc), réseaux 8 x 10K ; deux 4560 (U1 à droite, U2 à gauche) ; trois décodeurs 4511 avec afficheurs « Centaines », « Dizaines », « Unités » (7 x 220). Déjà tracés : a0..a3 → A1..A4 de U1, b4..b7 → B1..B4 de U2 ; les autres liaisons sont à compléter (amorces en pointillés pour a4..a7 et b0..b3).
+
+5. « Par pair, récapituler les nouveaux savoirs » : 8 lignes pointillées.
+
+##### Activité 3 — Étude de la fonction FP2 (p.58–61)
+
+QR « Aide à l'activité 3 ».
+
+**1. Mise en œuvre avec le circuit intégré 74283** (p.58) :
+
+> La distance restante à parcourir Nr s'exprime par la relation suivante: Nr = Nt – Np
+
+1.1. « Donner l'expression de Nr en utilisant la notation en complément à 2. » ……
+
+1.2. « Compléter le schéma de câblage donné à la figure 9 pour obtenir la distance restante à parcourir Nr (utiliser un format à 8 bits y compris le bit de signe). »
+
+**Figure 9 (p.59)** : interrupteurs b0..b7 (Np) et a0..a7 (Nt), réseaux 8 X 10K ; deux 74283 (U1 droite, U2 gauche) ; 8 inverseurs dont les sorties sont reliées aux entrées B0..B3 des deux circuits ; a0..a7 reliés aux entrées A ; sorties S → 8 LED S0..S7 (8 X 220) « Nr ». À compléter : entrées des inverseurs (b0..b7), C0, C4.
+
+1.3. « En petits groupes : … câbler le montage de la figure 9 et compléter le tableau ci-dessous. »
+
+| | a7 | a6 | a5 | a4 | a3 | a2 | a1 | a0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nt | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+
+| | b7 | b6 | b5 | b4 | b3 | b2 | b1 | b0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Np | 0 | 1 | 0 | 0 | 1 | 1 | 1 | 1 |
+
+Nr : S7 S6 S5 S4 S3 S2 S1 S0 — tous à compléter (……).
+
+**2. Mise en œuvre d'une solution à base de microcontrôleur** (p.59–60) :
+
+> Une solution programmée peut être envisagée pour déterminer la distance autonomie restante Nr à partir des valeurs de Nt (distance autonomie totale) et Np (distance parcourue). On propose d'utiliser le microcontrôleur 16F877A et le langage MikroC comme langage de programmation. On suppose que les nombres Nt, Np et Nr sont des mots binaires à 8 bits chacun. On donne à la figure 10 le schéma de simulation relatif à cette application.
+
+**Figure 10** : PIC16F877A ; Nr (8 voyants) sur PORTB (RB0..RB7, broches 33–40) ; Nt (8 bits) sur PORTC (RC0..RC7) ; Np (8 bits) sur PORTD (RD0..RD7). [erreur source] : les 8 fils de Nr sont imprimés légèrement décalés par rapport aux broches RB0..RB7 (aucun fil exactement en face de la broche 33) ; les 8 bits de Nr occupent bien tout le PORTB.
+
+2.1. « En petits groupes : L'affichage du résultat de la soustraction des nombres Nt et Np est en binaire. Compléter, en MikroC, le programme suivant : »
+
+```c
+char ………………………… ;            // Déclaration de la variable Nr
+char ………………………… ;            // Déclaration de la variable Nt
+……………… Np at PORTD ;           // Déclaration de la variable Np
+void main() {
+
+TRISB=…………… ; TRISC=0x……… ;    // Configuration des registres
+TRISD=0x……………… ;
+
+……………………… ;                    // Initialisation du portB à 0
+while (1) {                     // Boucle infinie
+……………………… ;                    // Calcul du nombre Nr
+……………………… ;                    // Affichage en binaire de la valeur de Nr
+}                               // Fin boucle infinie
+}                               // Fin du programme
+```
+
+2.2. « Saisir le programme précédent … MikroC … simuler son fonctionnement … » 2.3. « Sur maquette d'expérimentation, vérifier le fonctionnement du système. » (p.61)
+
+3. « En petits groupes, synthétisons les nouveaux savoirs » : lignes pointillées (p.61).
+
+##### Activité 4 — Étude de la fonction FP3 (p.61–65)
+
+QR « Aide à l'activité 4 ».
+
+**1. Mise en œuvre du circuit intégré 7485** (p.61) : « La fonction FP3 est assurée par le circuit intégré 7485. On donne à la figure 11 le schéma de câblage correspondant. »
+
+**Figure 11** : 74HC85 (U1) ; Nr = a0..a3 → A0..A3 (10, 12, 13, 15) ; Nm = b0..b3 → B0..B3 (9, 11, 14, 1) ; entrées de cascade A<B (2), A=B (3), A>B (4) reliées à trois interrupteurs (A<B, A=B, A>B) depuis Vcc ; tirages 4 x 10K (a) et 6 x 10K (b0..b3 et les trois interrupteurs de cascade, 7 résistances dessinées [sic] [erreur source]) ; sorties QA<B (7), QA=B (6), QA>B (5) → LED Q(A<B), Q(A=B), Q(A>B) avec 3 x 220. Vignettes « THUMB SWITCH-HEX » Nr et Nm (F).
+
+1.1. « En petits groupes : A l'aide d'un logiciel de simulation, d'un simulateur ou d'une maquette, câbler le montage donné à la figure 11 et vérifier le fonctionnement du circuit 7485. »
+
+1.2. « Compléter le tableau ci-après par l'état logique des sorties QA>B, QA=B et QA<B. » (p.62)
+
+| a3 | a2 | a1 | a0 | b3 | b2 | b1 | b0 | A>B | A=B | A<B | Q(A>B) | Q(A=B) | Q(A<B) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | …… | …… | …… |
+| 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | …… | …… | …… |
+| 0 | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 0 | …… | …… | …… |
+| 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | …… | …… | …… |
+| 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | …… | …… | …… |
+| 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | …… | …… | …… |
+
+(a = opérande A (Nr), b = opérande B (Nm) ; A>B, A=B, A<B = entrées de mise en cascade.)
+
+1.3. « Déduire le rôle du circuit intégré 7485. » ……
+1.4. « Comparer les résultats trouvés précédemment avec ceux figurant sur la fiche technique du circuit intégré 7485 (voir "Aide à l'activité 4"). » ……
+1.5. « Compléter les phrases suivantes par les termes: entrées de mise en cascade ; des sorties ; logique haut. » — « D'après les résultats obtenus et la fiche technique du circuit intégré 7485, si (A3=B3) et (A2=B2) et (A1=B1) et (A0=B0), l'état …… dépend de l'état logique des ……. » / « La sortie QA=B (broche 6) ne prend 1 que si l'entrée de mise en cascade A=B (broche 3) est au niveau ……. »
+1.6. « Identifier les différentes broches du circuit intégré 7485 en complétant le tableau suivant : »
+
+| Désignation | N° de broches | Fonction |
+| --- | --- | --- |
+| A(0…3) | 10, 12, 13,15 | Bits de l'opérande A |
+| B(0…3) | …… | …… |
+| A<B, A=B, A>B | …… | …… |
+| QA<B, QA>B, QA=B | …… | …… |
+
+1.7. « Le circuit intégré 7485 fait partie de la famille TTL. Proposer une référence de circuit intégré de la famille C-MOS assurant la même fonction que le circuit 7485. » ……
+
+**2. Mise en cascade des circuits intégrés 7485** (p.62) : « On désire étendre les nombres Nr et Nm à 8 bits lors de la réalisation de la fonction FP3 avec le circuit intégré 7485. » 2.1. « Donner le nombre de circuits intégrés 7485 nécessaires pour effectuer cette opération. » …… 2.2. « Compléter le schéma de câblage de la figure 12 correspondant. »
+
+**Figure 12 (p.63)** : interrupteurs b0..b7 (Nm), a0..a7 (Nr), réseaux 8 x 10K ; deux 7485 (U1 à droite, U2 à gauche). Déjà tracés : a0..a3/b0..b3 → U1, a4..a7/b4..b7 → U2 ; sortie QA<B (7) de U2 → LED « Voyant témoin » + 220 à la masse. Un symbole Vcc et un symbole masse sont placés près des entrées de cascade de U1. À compléter : entrées de cascade et liaisons entre U1 et U2.
+
+2.3. « En petits groupes : … câbler le montage de la figure 12 et vérifier son fonctionnement en complétant le tableau suivant pour Nr = 71(10) et Nm = 30(10) puis pour Nr = 25(10) et Nm = 30(10). » — tableau vide à 2 lignes : a7…a0 (Nr) | b7…b0 (Nm) | Sortie « Voyant témoin ».
+
+**3. Mise en œuvre d'une solution à base de microcontrôleur** (p.63–65) :
+
+> On se propose de compléter le programme ci-après assurant la comparaison de deux mots binaires Nr et Nm à 8 bits chacun et d'afficher le résultat sur trois diodes LEDs : H1, H2 et H3. ♦ Si Nr > Nm alors H1=1, H2=0 et H3=0. ♦ Si Nr = Nm alors H1=0, H2=1 et H3=0. ♦ Si Nr < Nm alors H1=0, H2=0 et H3=1. Une entrée de validation EV est reliée à la broche RE0 permet d'autoriser la comparaison. (p.63)
+
+**Figure 13 (p.64)** : PIC16F877A ; H1 sur RA0 (2), H2 sur RA1 (3), H3 sur RA2 (4) ; EV sur RE0 (8) ; Nr sur RB0..RB7 (33–40) ; Nm sur RC0..RC7.
+
+3.1. « En se référant à la description du fonctionnement du comparateur et à la figure 13, compléter le programme ci-dessous par les instructions convenables afin d'assurer la comparaison des deux nombres Nr et Nm et de commander les LEDs H1, H2 et H3. » (p.64–65)
+
+```c
+char Nr at ……………… ;
+char Nm ……………… ;
+……………… at PORTA.B0 ;        // Déclaration des variables
+sbit  H2  at  PORTA.B1 ;     // Nr, Nm, H1, H3 et EV
+……………… at PORTA.B2 ;
+……………… at PORTE.B0 ;
+void main()
+{                            // Début du programme
+……………… ; ……………… ;            // Configuration des portB et portC en entrées
+……………… ; ADCON1=7 ;          // Configuration du portE en entrées numériques
+……………… ;                    // Configuration du portA en sorties
+……………… ;                    // Initialisation du portA à 0
+while (1)                    // Boucle infinie
+{                            // Début de la boucle infinie
+while(EV==1) {               // Tanque EV=1
+if (…………………)
+ {H1=0; H2=1; H3=0;}         // Commande de H2
+if (…………………)
+{H1=1; H2=0; H3=0;}          // Commande de H1
+if (…………………)
+{H1=0; H2=0; H3=1;}          // Commande de H3
+}}}                          // Fin du programme
+```
+
+3.2. « Saisir le programme précédent à l'aide du compilateur MikroC puis simuler… » 3.3. « Sur maquette d'expérimentation, vérifier le fonctionnement du système. » (p.65)
+
+#### II — Gestion d'autres fonctions électroniques dans une voiture (p.65–70)
+
+##### Activité 5 — Étude de la fonction multiplexage (p.65–67)
+
+QR « Vidéo2 TH2_seq1 ».
+
+**J'observe l'objet d'apprentissage** (p.65), verbatim :
+
+> De nos jours, les fonctions électroniques sont très présentes dans les véhicules. L'ajout de fonctions nécessite plus de câblages. L'augmentation du nombre de fonctions électroniques (options) dans l'automobile engendre l'augmentation du nombre de fils. Le schéma classique de câblage par une communication entre boîtiers électroniques peut embarquer plus de 4000 mètres de fils d'où la nécessité d'adopter une solution pour réduire le nombre de fils et minimiser le poids.
+
+> **Problématique :** Quelle solution électronique utilisée pour répondre à ce besoin?
+
+« En petits groupes : Essayons de répondre aux questions suivantes : Comment simplifier l'architecture électrique des véhicules? Comment augmenter le nombre de fonctions et réduire le nombre de câbles? Par quel moyen peut-on regrouper plusieurs fonctions électroniques (options) dans un seul boîtier? »
+
+**1. Etude comparative entre le câblage classique et le câblage multiplexé** (p.65) : « La figure 14 représente le schéma synoptique de deux solutions proposées » — **Figure 14** : « Câblage conventionnel » (8 interrupteurs depuis Vcc, chacun relié par son propre fil à une LED) ; « Câblage multiplexé » (8 interrupteurs → Calculateur ; un seul fil ; Calculateur → 8 LED).
+
+**1.1. Etude du câblage conventionnel** (p.66) : « La figure 15 représente un exemple de schéma de câblage classique de quelques fonctions électroniques dans une voiture. »
+
+**Figure 15** : boutons BT0..BT7 depuis Vcc (résistances R0..R7 à la masse) ; « 8 fils conducteurs » ; BT0..BT5 → LED D0..D5 (R00..R05 à GND ; pictogrammes : clignotant gauche, clignotant droit, feu antibrouillard, trois voyants rouges) ; BT6 (bouton-poussoir) → relais RL2 (12 V, « Klaxon », BAT2 12 V) ; BT7 → relais RL1 (12 V, « Essuie-glace » : moteur 12 V, BAT1 12 V). « Déterminer : a- Le nombre des entrées : …… b- Le nombre des sorties : …… c- Le nombre de fils conducteurs reliant les entrées aux sorties : …… »
+
+**1.2. Etude du câblage multiplexé** (p.66) : « La figure 16 représente un exemple de schéma de câblage multiplexé assurant les fonctions électroniques obtenues par la figure 15. »
+
+**Figure 16** : horloge H → CKB (1) d'un **74LS93** (U3 ; CKA 14 non relié ; R0(1) 2 et R0(2) 3 à la masse) ; QB (9), QC (8), QD (11) → entrées de sélection A, B, C du multiplexeur et du démultiplexeur. **MUX 74151** (U1) : E (7) à la masse ; A 11, B 10, C 9 ; X0..X7 (4, 3, 2, 1, 15, 14, 13, 12) ← BT0..BT7 ; Y (5) → « 1 fil conducteur » ; $\overline{Y}$ (6) non reliée. **DMUX 74138** (U4) : A 1, B 2, C 3 ; E1 (6) ← Y du MUX ; E2 (4), E3 (5) à la masse ; sorties actives à l'état bas Y0..Y7 (15, 14, 13, 12, 11, 10, 9, 7) ; Y0..Y5 → D0..D5 (R00..R05 à Vcc) ; Y6 → relais RL2 (klaxon) ; Y7 → relais RL1 (essuie-glace), bobines à Vcc. « a- Déterminer : Le nombre des entrées : …… ; des sorties : …… ; de fils conducteurs reliant les entrées aux sorties : …… »
+
+b- « Prélever la référence des deux circuits U1 et U4 et préciser le nombre des entrées et des sorties de chacun d'eux. » (p.67) — Référence de U1 : …… ; Nombre d'entrées de données : …… ; Nombre de sortie(s) : …… ; Référence de U4 : …… ; « Nombre d'entrée : 1 (E1) ; » Nombre de sorties : ……
+c- « Préciser l'avantage du deuxième montage (figure 16) par rapport au premier (figure 15). » ……
+
+(Pas de page « Résumé » de cours pour le multiplexage : voir la remarque p.49.)
+
+##### Activité 6 — Mise en œuvre du circuit intégré 74151 (p.67–68)
+
+QR « Aide à l'activité 6 ». En petits groupes.
+
+1. « Câbler le montage ci-dessous (figure 17) sur un simulateur numérique ou le saisir à l'aide d'un logiciel de simulation puis observer son fonctionnement. »
+
+**Figure 17** : **74HC151** (U2) ; BT0..BT7 (Vcc) → X0..X7 (broches 4, 3, 2, 1, 15, 14, 13, 12), 8 x 10K à la masse ; interrupteurs A, B, C → A 11, B 10, C 9 (3 x 10K) ; $\overline{E}$ (7) à la masse ; Y (5) → LED S + 220 ; $\overline{Y}$ (6) non reliée. Photo « Simulateur logique ».
+
+2. « Compléter la table de fonctionnement ci-dessous. »
+
+| CBA | BT7 | BT6 | BT5 | BT4 | BT3 | BT2 | BT1 | BT0 | S |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | … |
+| 001 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | … |
+| 010 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | … |
+| 011 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | … |
+| 100 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | … |
+| 101 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | … |
+| 110 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | … |
+| 111 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | … |
+
+3. « Mettre l'entrée $\overline{E}$ au niveau logique 1, manipuler A, B et C et déduire le rôle de cette entrée. » (p.68) ……
+4. « Compléter les phrases ci-dessous par l'un des termes suivants afin d'identifier le rôle des broches du circuit intégré 74151 : entrées de données ; entrées de sélection ; sortie du circuit 74151. » — A, B et C : …… ; X0, X1, X2, X3, X4, X5, X6, X7 : …… ; Y : ……
+5. « Conclure sur le rôle du circuit Intégré 74151 en complétant le paragraphe ci-dessous par les termes suivants : la sortie Y ; multiplexeur ; sélection ; commutateur ; combinatoire ; 2³ entrées de données ; X0 ; 010 ; X1 ; sortie. »
+> Le circuit intégré 74151 est un circuit …… utilisé pour aiguiller 8 = …… vers une seule ……. Suivant l'état des 3 entrées de …… (CBA), …… recopie l'une des entrées de données X0 ou …… jusqu'à X7. Le circuit intégré 74151 est appelé …… 8 vers 1 (Mux 8 vers 1). (p.68)
+
+Exemples : « Si CBA = 000 alors Y = …… ; Si CBA = …… alors Y = X2. » — « Le multiplexeur joue le rôle d'un …… à plusieurs positions orientant ainsi une information d'entrée parmi plusieurs vers la sortie. »
+
+6. « Compléter l'équation logique de la sortie Y du multiplexeur 8 vers 1 en fonction des entrées de données et de sélection. » — $Y = \overline{C}.\overline{B}.\overline{A}.X_0$ + …… + …… + …… + …… + …… + …… + $C.B.A.X_7$
+
+##### Activité 7 — Mise en œuvre du circuit intégré 74138 (p.68–70)
+
+QR « Aide à l'activité 7 ». En petits groupes.
+
+1. « A l'aide d'une maquette, d'un simulateur ou d'un logiciel de simulation, câbler le logigramme de la figure 18. »
+
+**Figure 18 (p.69)** : **74HC138** (U1) ; interrupteurs A, B, C (Vcc, 3 x 10K) → A 1, B 2, C 3 ; E1 (6) à Vcc ; E2 (4), E3 (5) à la masse ; Y0..Y7 (15, 14, 13, 12, 11, 10, 9, 7, actives à 0) → LED Q0..Q7, 8 x 220 à la masse.
+
+2. « Vérifier le fonctionnement du montage précédent en complétant le tableau ci-dessous. (La sortie active prend un niveau logique 0). »
+
+| CBA | 000 | 001 | 010 | 011 | 100 | 101 | 110 | 111 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sortie active | Q0 | …… | …… | …… | …… | …… | …… | …… |
+
+Note : avec des sorties actives à 0 et les LED câblées vers la masse (cathode côté résistance), la LED de la sortie « active » est éteinte et les sept autres allumées (observation de lecteur, non dite par le manuel).
+
+3. « Mettre l'entrée $\overline{E_2}$ au niveau logique 1, manipuler A, B et C puis conclure. » …… 4. Idem pour $\overline{E_3}$. ……
+5. « Les deux entrées $\overline{E_2}$ et $\overline{E_3}$ permettent de …… le circuit. Ce sont des entrées de …… actives au niveau ……. »
+6. « … identifier le rôle des broches du circuit intégré 74138 : entrée de donnée ; entrées de sélection ; sorties du circuit 74138 ; entrées de validation. » — A, B, C : …… ; Y0…Y7 : …… ; $\overline{E_2}$, $\overline{E_3}$ : …… ; E1 : ……
+7. (p.70) « Conclure sur le rôle du circuit Intégré 74138 en complétant le paragraphe ci-dessous par les termes suivants : une sortie ; l'entrée de donnée ; démultiplexeur ; 3 entrées de sélection; combinatoire; commutateur ; entrées de validation ; multiplexage. »
+> Le circuit intégré 74138 est un circuit …… utilisé pour aiguiller …… E1 vers l'une des huit sorties Y0, Y1, Y2,..., Y7. Selon l'état logique des …… (CBA), …… parmi les huit est active. Exemples : ♦ Si CBA = 000 alors Y0 = 0 (Seule la sortie Y0 est active) ; ♦ Si CBA = 010 alors Y2 = 0 (Seule la sortie Y2 est active). Les deux entrées $\overline{E_2}$ et $\overline{E_3}$ permettent de valider le circuit. Ce sont des ……. Le circuit intégré 74138 est appelé …… 1 vers 8 (DMUX 1 vers 8). Il joue le rôle d'un …… à plusieurs positions orientant ainsi l'information d'entrée vers une sortie choisie. Le démultiplexage est la fonction inverse du ……. (p.70)
+
+#### III — Mise en œuvre d'une unité arithmétique et logique (U.A.L) (p.70–73)
+
+##### Activité 8 — Mise en œuvre du circuit intégré 74381 (p.70–72)
+
+QR « Aide à l'activité 8 ».
+
+> Le calculateur (figure 19) assurant le pilotage et le contrôle des fonctions électroniques dans une voiture est généralement construit autour d'une Unité Arithmétique et Logique (U.A.L). Cette unité permet d'effectuer des opérations de calcul arithmétiques (addition, soustraction, …) et des opérations logiques (ET, OU, XOR, …). (p.70)
+
+**Figure 19** : photo « Calculateur ».
+
+1. « En petits groupes : … câbler le logigramme de la figure 20. »
+
+**Figure 20 (p.71)** : **74LS381** (U1) ; A0..A3 (broches 3, 1, 19, 17) et B0..B3 (4, 2, 18, 16) par interrupteurs depuis Vcc (8 x 10K) ; Cn (15), S0 (5), S1 (6), S2 (7) par interrupteurs (4 x 10K) ; F0..F3 (8, 9, 11, 12) → LED F0..F3 (4 x 220) ; $\overline{G}$ (13), $\overline{P}$ (14) non reliées.
+
+2. « Compléter le tableau ci-dessous en indiquant l'état des sorties F3F2F1F0. »
+
+| Cn S2 S1 S0 | A3 A2 A1 A0 | B3 B2 B1 B0 | F3 F2 F1 F0 | Nom de la fonction réalisée | Type de la fonction réalisée |
+| --- | --- | --- | --- | --- | --- |
+| 0 0 1 1 | 0 1 1 0 | 0 1 1 0 | …… | …… | …… |
+| 1 0 1 0 | 1 0 0 0 | 0 1 1 1 | …… | …… | …… |
+| 0 1 1 0 | 0 1 1 0 | 0 1 1 1 | …… | …… | …… |
+| 1 1 1 0 | 0 1 1 0 | 0 1 1 1 | …… | …… | …… |
+| 1 0 0 1 | 0 1 1 0 | 1 1 1 0 | …… | …… | …… |
+
+3. « En se référant au document constructeur du circuit intégré 74381 : » préciser le nom et le type de la fonction réalisée ; vérifier les résultats ; « Identifier le rôle des différentes broches du circuit intégré 74381 en complétant le tableau ci-après. » (la table de fonctions du 74381 n'est pas imprimée dans le manuel : elle est renvoyée au document constructeur)
+
+| N° de la broche | Désignation | Fonction |
+| --- | --- | --- |
+| …… | …… | Bits de l'opérande B |
+| …… | A3 A2 A1 A0 | …… |
+| …… | …… | Retenue à l'entrée |
+| 5, 6, 7 | …… | …… |
+| …… | F3 F2 F1 F0 | …… |
+
+##### Activité 9 — Mise en œuvre d'une UAL à base de microcontrôleur (p.72–73)
+
+> Le microcontrôleur de type PIC 16F877A est utilisé pour réaliser des opérations arithmétiques et logiques. Soient A et B deux mots binaires à 4 bits et F le résultat de l'opération effectuée. A = (A3A2A1A0)2 et B = (B3B2B1B0)2 et F = (C4F3F2F1F0)2 où C4 étant la retenue sortante. Les entrées de sélection des opérations à réaliser sont affectées aux bits RE0, RE1, RE2 du PORTE. On donne à la figure 21, le schéma de simulation relatif à cette application. Le tableau ci-dessous résume le fonctionnement de l'UAL à concevoir. (p.72)
+
+**Figure 21** : PIC16F877A ; 3 « Entrées de sélection » sur RE0, RE1, RE2 (8, 9, 10) ; A sur RC0..RC3 ; B sur RD0..RD3 ; « Résultat: F » (5 voyants) sur RB0..RB4.
+
+| RE2 | RE1 | RE0 | Opérations |
+| --- | --- | --- | --- |
+| 0 | 0 | 1 | A AND B |
+| 0 | 1 | 0 | A OR B |
+| 0 | 1 | 1 | A XOR B |
+| 1 | 0 | 0 | A + B |
+| 1 | 0 | 1 | A - B |
+| 1 | 1 | 0 | A * B |
+| 1 | 1 | 1 | A / B |
+
+(La combinaison 000 n'est pas listée.) [erreur source] : le résultat F est limité à 5 bits (C4F3F2F1F0, RB0..RB4 seuls en sortie), alors que A * B de deux mots de 4 bits peut atteindre 225 (8 bits) ; l'affichage n'est exact que pour un produit ≤ 31.
+
+1. « En petits groupes : En se référant au tableau qui résume le fonctionnement de l'U.A.L et au schéma de câblage (figure 21), compléter le programme en MikroC permettant de réaliser les différentes opérations arithmétiques et logiques. **N.B :** Utiliser des fonctions spécifiques (routines) pour chaque opération. »
+
+Programme à compléter (p.73, deux colonnes) :
+
+```c
+char A,B,E,Fc;
+
+void ET_logique ()
+{ Fc= ………………………… ;    }
+void OU_logique ()
+{ Fc= ………………………… ;   }
+void OU_exclusive ()
+{Fc= ………………………… ;    }
+void addition ()
+{Fc= ………………………… ;    }
+void soustraction ()
+{Fc= …………………………;    }
+void multiplication ()
+{Fc= ………………………… ;    }
+void division ()
+{Fc= ………………………… ; }
+void main()
+{
+  ADCON1=0x17;
+// Suite du programme
+TRISB=0B11100000; TRISC=255;
+TRISD=255;TRISE=7;
+ PORTB=0;
+ while (1)
+  {
+   A= (PORTC & 0X0F);
+   B=(PORTD & 0X0F);
+   E= PORTE;
+   PORTB=Fc;
+   if (E==…..) ET_logique();
+   if (E==…..) OU_logique();
+   if (E==…..) OU_exclusive ();
+   if (E==4) ……………………
+   if (E==5) ……………………
+   if (E==6) ……………………
+   if (E==7) ……………………
+  }
+}
+```
+
+2. « Saisir le programme précédent à l'aide du compilateur MikroC puis simuler… » 3. « Sur maquette d'expérimentation, vérifier le fonctionnement de l'U.A.L » (photo de la maquette). (p.73)
+
+##### Résumé — Séquence 1 « Circuits combinatoires » (p.74–77, transcription intégrale)
+
+**1. Addition binaire** (p.74)
+
+> Un additionneur complet 4 bits (4-bit binary full adder) permet d'additionner 2 nombres de 4 bits (A=A4A3A2A1, B=B4B3B2B1) et éventuellement la retenue à l'entrée (CI).
+
+> A4, A3, A2, A1, B4, B3, B2, B1 et CI constituent les entrées de l'additionneur et CO, S4, S3, S2, S1 représentent les bits du résultat de l'addition en binaire (CO : retenue à la sortie représentant le bit de poids le plus fort et S1 : bit de poids le plus faible du résultat).
+
+**Symboles** (symbole Σ, groupes P = mot A bits 0..3, Q = mot B bits 0..3, Σ = sortie 0..3, CI, CO) :
+- « Additionneur complet 4 bits (Famille TTL) » : entrées du mot binaire A : A1, A2, A3, A4 ; mot B : B1…B4 ; retenue à l'entrée C0 (CI) ; sorties du mot binaire S : Σ1, Σ2, Σ3, Σ4 ; retenue à la sortie C4 (CO).
+- « Additionneur complet 4 bits (Famille CMOS) » : A0…A3 ; B0…B3 ; Cin ; S0…S3 ; Cout.
+
+**Mise en cascade de deux additionneurs à 4 bits** (p.74)
+
+> Pour additionner deux nombres de plus de 4 bits, il faut associer en cascade plusieurs additionneurs de 4 bits. La mise en cascade consiste à relier la retenue de sortie du circuit (LSQ) avec la retenue d'entrée du circuit (MSQ).
+
+Figure : LSQ (A = a3a2a1a0, B = b3b2b1b0, CI = Cin, sorties S3S2S1S0) ; sa CO → « cascade » → CI du MSQ (A = a7a6a5a4, B = b7b6b5b4, sorties S7S6S5S4, CO = Cout) ; « SORTIES ». Légende : « MSQ : Quartet du poids le plus fort. LSQ : Quartet du poids le plus faible. »
+
+**2. Comparaison binaire** (p.74–75)
+
+> Il s'agit de comparer deux nombres binaires A et B pour indiquer en sortie si A > B ; A < B ou A = B.
+
+> Le circuit intégré 7485 est un comparateur 4 bits, c'est-à-dire qu'il effectue la comparaison de deux nombres de 4 bits chacun. De plus, il dispose de 3 entrées notées (=), (>) et (<) qui autorisent la mise en cascade de plusieurs circuits comparateurs de même type.
+
+**Symbole** (p.75) :
+
+> Pour le circuit intégré 7485, il faut que l'entrée (A=B) du circuit LSQ soit reliée à Vcc.
+
+Brochage du symbole « TTL 7485 » : A0 10, A1 12, A2 13, A3 15 ; B0 9, B1 11, B2 14, B3 1 ; entrées de mise en cascade A<B 2, A=B 3, A>B 4 ; sorties de comparaison QA<B 7, QA=B 6, QA>B 5 ; « Boîtier DIL 16 broches ; Broche 16 : Vcc (tension alimentation) ; Broche 8 : GND (masse) ».
+
+**Mise en cascade de deux comparateurs à 4 bits** : U1 : 7485 (LSQ, a3a2a1a0 / b3b2b1b0) : A<B (2) et A>B (4) à la masse, A=B (3) à Vcc ; ses sorties Q(A<B) 7, Q(A=B) 6, Q(A>B) 5 → entrées A<B 2, A=B 3, A>B 4 de U2 : 7485 (MSQ, a7a6a5a4 / b7b6b5b4) ; sorties de U2 (7, 6, 5) = « Résultat de la comparaison » A<B, A=B, A>B. Cartouche : A : a7…a0 ; B : b7…b0.
+
+**3. Multiplexage** (p.75)
+
+> Le multiplexage consiste à envoyer sur une même ligne de transmission des informations provenant de sources différentes.
+
+> Le multiplexeur désigné généralement par (MUX) est un circuit logique ayant plusieurs entrées de données (N) et une seule sortie communiquant ces données.
+
+> L'aiguillage de l'entrée de données désirée vers la seule sortie est conditionné par la combinaison de (n) entrées de sélection (appelées aussi entrées d'adresse ou d'aiguillage). Avec N = 2ⁿ.
+
+« Exemple : Mux 4 vers 1 » : symbole MUX (4 vers 1) D0..D3, sélection BA, sortie Y ; équivalent : commutateur rotatif commandé par BA. « Si BA = 00 alors Y = D0 ; Si BA = 01 alors Y = D1 ; Si BA = 10 alors Y = D2 ; Si BA = 11 alors Y = D3 ».
+
+**4. Démultiplexage** (p.75–76)
+
+> Le démultiplexage consiste à aiguiller une information série provenant d'une seule et unique entrée vers des sorties différentes.
+
+> Le démultiplexeur (DMUX) est un circuit logique ayant une entrée de données et plusieurs sorties (N).
+
+> L'aiguillage de la donnée vers l'une des (N) sorties est conditionné par la combinaison de (n) entrées de sélection (appelées aussi entrées d'adresse ou d'aiguillage). Avec N = 2ⁿ.
+
+« Exemple : Dmux 1 vers 4 » (p.76) : entrée D, sélection BA, sorties Y0..Y3 ; commutateur équivalent. « Si BA = 00 alors Y0 = D ; 01 alors Y1 = D ; 10 alors Y2 = D ; 11 alors Y3 = D ».
+
+**5. Multiplexage & Démultiplexage** (p.76) : MUX (4 vers 1) D0..D3 → une ligne → DMUX (1 vers 4) Y0..Y3, sélection BA commune. « Si BA = 00 alors Y0 = D0 ; 01 alors Y1 = D1 ; 10 alors Y2 = D2 ; 11 alors Y3 = D3 ».
+
+**Où cela se produit ?**
+
+> Transmission sur fibre optique : Découpage en temps entre les différentes connexions.
+
+(Figure : « Support cuivre » → MUX → « Fibre optique » → DEMUX → « Support cuivre ».)
+
+> Multiplexage dans les automobiles : En exploitant le multiplexage, les constructeurs ont pu diminuer la quantité de câbles présents dans une voiture.
+
+(Deux voitures en transparence : câblage dense / câblage réduit.)
+
+> Multiplexage dans les réseaux de télécommunication : L'interconnexion IP utilise le multiplexage et le démultiplexage dans les réseaux télécoms.
+
+(Figure : un nuage central relié par des flèches doubles à des ordinateurs, téléphones et serveurs.)
+
+**6. Unité Arithmétique et Logique** (p.77)
+
+> L'Unité Arithmétique et Logique ( U.A.L ou A.L.U: Arithmetic and Logic Unit) est un circuit combinatoire capable d'effectuer une grande variété d'opérations logiques et arithmétiques.
+
+> L'U.A.L existe sous forme de circuit intégré indépendant, ou integrée dans d'autres circuits numériques spécialisés tels que les microprocesseurs ou les microcontrôleurs.
+
+> L'unité arithmétique et logique, dispose de : Deux entrées de données A et B sur lesquelles on présente les données à traiter, «les opérandes». Une sortie F donnant le résultat de l'opération effectuée. Des entrées de sélection permettant le choix de l'opération à effectuer. Un indicateur donnant l'état du résultat après exécution de l'opération. (Drapeau qui indique s'il ya eu une erreur : division par zéro , résultat négatif, dépassement de capacité...)
+
+**Symbole & brochage** : symbole UAL (données B et A, entrée de sélection, indicateur, résultat F). Brochage 74381 (20 broches) : 1 A1, 2 B1, 3 A0, 4 B0, 5 S0, 6 S1, 7 S2, 8 F0, 9 F1, 10 GND ; 11 F2, 12 F3, 13 $\overline{G}$, 14 $\overline{P}$, 15 Cn, 16 B3, 17 A3, 18 B2, 19 A2, 20 VCC. QR « Evaluation TH2 » (p.77).
+
+##### Je réalise mon projet (p.78)
+
+> On propose 4 exemples de projets à réaliser et à mettre en œuvre. **Remarque :** Ces projets sont à titre indicatif. Les élèves peuvent choisir leur propre projet ou bien l'enseignant peut fournir d'autres projets. (p.78)
+
+> **Projet n°1 :** Gérer l'autonomie de distance d'une voiture et assurer les fonctions FP1, FP2 et FP3. Envisager une solution câblée (voir le schéma synoptique donné à la figure 2 et le schéma de câblage donné à la figure 3). **Projet n°2 :** Gérer l'autonomie de distance d'une voiture et assurer les fonctions FP1, FP2 et FP3. Envisager une solution programmée (voir le schéma synoptique donné à la figure 2 et le schéma de câblage donné à la figure 22). **Projet n°3 :** Réaliser et mettre en œuvre une carte électronique à base de microcontrôleur simulant les fonctions d'une UAL élémentaire (se limiter, au maximum, à quatre opérations). **Projet n°4:** Réaliser et mettre en œuvre une carte électronique à base de microcontrôleur décrivant la fonction comparaison binaire.
+
+> **Cahier de charges du projet N°02 :** La carte électronique donnée à la figure 22 est à base du microcontrôleur de type PIC 16F877A qui assure : - l'addition des deux nombres (NC) et (Na) pour établir le nombre (Nt), - la soustraction des nombres (Nt) et (Np) pour retrouver le nombre (Nr), - la comparaison des nombres (Nr) et (Nm) afin d'actionner le voyant témoin si (Nr)< (Nm), - l'affichage du nombre (Nr) sur trois afficheurs à 7 segments. (p.78)
+
+**Figure 22 (carte électronique, p.78)** : PIC16F877A ; Na (a0..a7) sur RB0..RB7 ; Nc (c0..c7) sur RC0..RC7 ; Np (p0..p7) sur RD0..RD7 (interrupteurs vers Vcc, tirages à la masse) ; RA0..RA3 → entrées A..D d'un décodeur **7447** (BI/RBO, RBI, LT à Vcc ; QA..QG, 7 x 220) → 3 afficheurs 7 segments « Centaines, Dizaines, Unités » multiplexés ; RE0, RE1, RE2 → (1k) bases de trois transistors **2N2907** (émetteurs à Vcc, collecteurs vers les communs des afficheurs Unités, Dizaines, Centaines resp.) ; RA5 → « Lampe temoin » + résistance à la masse.
+Note : aucune entrée pour Nm n'est dessinée sur la figure 22 (la valeur minimale serait à fixer dans le programme — le manuel ne le dit pas).
+QR « Projet n°1 » à « Projet n°4 ».
+
+##### Grille d'auto-évaluation — Thème 2 (p.79)
+
+Degrés d'appréciation : 5 Excellent, 4 Très bien, 3 Passable, 2 Insuffisant, 1 Faible (jauges 98 %, 85 %, 50 %, 35 %, 15 %). Cases vides.
+
+**Compétences disciplinaires attendues**
+- **CD 1.5** : Résoudre un problème de logique combinatoire. — J'ai réussi à identifier un circuit combinatoire.
+- **CD 2.5** : Réaliser un montage à base de circuits combinatoires et analyser le fonctionnement — J'ai réussi à analyser un circuit combinatoire. / à mettre en œuvre un circuit combinatoire intégré. / à mettre en œuvre une solution programmée.
+- **CD 3.5** : Lire et décoder le schéma du circuit de commande d'un système combinatoire et en rendre compte. — J'ai réussi à lire / à décoder le schéma d'un circuit de commande d'un système combinatoire.
+
+**Les compétences de vie et les éducations à…** : J'ai bien travaillé avec les autres en comprenant et en respectant leur diversité. / J'ai appris à prendre les décisions d'une manière efficace. / J'ai exprimé mes idées d'une manière claire, courte et dans un langage adapté à mes différents interlocuteurs.
+
+##### Bornes de scope observées — Séquence 1 « Circuits combinatoires » (p.50–79)
+
+**INCLUS** : additionneur binaire 4 bits (74283, p.53–54, 74) et mise en cascade (p.54, 74) ; additionneur BCD 4560 et affichage par décodeur 4511 (p.56–58) ; soustraction en complément à 2 avec 74283 + inverseurs, format 8 bits avec bit de signe (p.51, 58–59) ; comparateur 4 bits 7485 et cascade (p.61–63, 74–75) ; multiplexage/démultiplexage : 74151 (Mux 8 vers 1, équation de Y), 74138 (DMUX 1 vers 8, validation), câblage multiplexé (p.65–70, 75–76) ; U.A.L 74381 (p.70–72, 77) ; solutions programmées MikroC sur PIC16F877A (addition p.55–56, soustraction p.59–60, comparaison p.63–65, UAL p.72–73) ; équivalents TTL/CMOS (p.54, 62) ; circuits 74LS93 (vu seulement comme générateur d'adresses, p.66), 7447 et multiplexage d'afficheurs (seulement sur la figure 22 du projet, p.78).
+
+**EXCLU** (constaté dans la plage) : pas de synthèse de fonctions combinatoires (tables de Karnaugh, simplification) ; pas de structure interne en portes de l'additionneur/comparateur (ni demi-additionneur) ; pas de réalisation de fonctions logiques à l'aide d'un multiplexeur ; pas de codeurs/transcodeurs étudiés pour eux-mêmes (le terme « transcodeur » n'est qu'un distracteur p.52) ; la table de fonctions du 74381 n'est pas imprimée ; aucun rappel écrit sur le complément à 2 ni sur le BCD (le Résumé ne traite ni la soustraction ni le BCD). Remarque officielle p.49 : « Les circuits combinatoires ne feront pas l'objet d'un cours. Ils seront utilisés selon l'application. » (un « Résumé » p.74–77 existe néanmoins).
+
+**Incertitudes** : entrées des inverseurs de la figure 9 et emplacements exacts des points de connexion des figures 5, 8, 12 (schémas à compléter) décrits au niveau fonctionnel ; couleur/brochage de la roue codeuse non lisible (sans enjeu).
+
+### Thème 3 — Logique séquentielle (p.80–123)
+
+#### Ouverture du thème 3 (p.80) — « FONCTION TRAITER »
+
+> Le thème «Logique séquentielle» permettra aux apprenants d'approfondir leurs savoirs et savoir-faire relatifs à la résolution de problèmes de logique séquentielle, d'enrichir, davantage, leurs habiletés relatives à la conception, la réalisation et l'exploitation de systèmes séquentiels. (p.80)
+
+**COMPOSANTES DES COMPÉTENCES DISCIPLINAIRES ATTENDUES** :
+> CD 1.5 — Résoudre un problème de logique séquentielle. CD 2.5 — Réaliser un montage à base de circuits séquentiels et analyser le fonctionnement. CD 3.5 — Lire et décoder le schéma du circuit de commande d'un système séquentiel et en rendre compte.
+
+**COMPÉTENCES DE VIE VISÉES** : Résolution de problèmes. Prise de décision. Communication.
+
+**LOGIQUE SEQUENTIELLE** :
+> 1. PRÉREQUIS : Systèmes séquentiels. Fonction comptage. GRAFCET. Mise en oeuvre d'une solution programmée.
+> 2. SAVOIRS ET SAVOIR-FAIRE NOUVEAUX : * Compteurs/Décompteurs integrés synchrones : Fonction comptage/décomptage. Outil de description. Mise en cascade. Applications: Solution câblée. Solution programmée. * GRAFCET synchronisé : GRAFCET de Conduite. Grafcets de Tâches. Synchronisation de grafcets.
+> 3. CONDITIONS MATÉRIELLES NÉCESSAIRES : Logiciels. Systèmes techniques. Maquettes didactiques.
+> 4. CRITÈRES D'ÉVALUATION : Choix correct et argumenté d'un circuit séquentiel. Analyse réussie d'un circuit séquentiel. Identification et mise en oeuvre réussies d'un circuit séquentiel. Mise en oeuvre réussie d'une solution programmée. Coopération active. Respect total des règles de communication.
+
+#### Contenu du thème 3 (p.81)
+
+Même gabarit que p.49. « SÉQUENCE 1: Compteurs/Décompteurs synchrones intégrés » : Activités N° 2 à 11 ; « SÉQUENCE 2: GRAFCET synchronisé » : Activités N°2, 3, 4. CDi.j : **CD1.7, CD2.7, CD3.7** (en contradiction avec CD 1.5 / 2.5 / 3.5 de la p.80 [sic] [erreur source]). Supports : Ressources numériques, Logiciels, Microcontrôleurs, Maquettes didactiques, Ordinateurs, Vidéoprojecteur, etc… QR : « Evaluation TH3_seq1 », « Evaluation TH3_seq2 », « Projet n°01 TH3 », « Cours TH3 ».
+
+#### Séquence 1 — Compteurs/décompteurs intégrés synchrones (p.82–103)
+
+##### Activité 1 — Situation déclenchante : les compteurs du tableau de bord (p.82–83)
+
+QR « Cours TH3 », « Vidéo1 TH3_seq1 ». **Support** : tableau de bord d'une voiture (**Figure 1**, photo).
+
+**J'observe l'objet d'apprentissage** (p.82), verbatim :
+
+> Quatre compteurs sont mis en avant sur le tableau de bord d'une voiture (figure 1): Un compteur de vitesse : Il indique la vitesse actuelle. Un compte-tours : il indique le nombre de tours par minute du moteur. Cette information permet au conducteur de savoir quand passer au rapport supérieur ou inférieur lors de la conduite d'une voiture à boîte manuelle. Un compteur kilométrique : Il indique le nombre total de kilomètres parcourus par le véhicule depuis sa mise en circulation. Souvent, ce compteur est précédé de l'abréviation « ODO » sur le tableau de bord. « ODO » est le diminutif du mot « odomètre », signifiant « distance parcourue par le véhicule». Ce compteur est très important durant toute la durée de vie de l'automobile. En effet, il permet de prévoir la prochaine visite chez le garagiste pour l'entretien du véhicule, qu'il s'agisse d'une vidange ou d'une révision. Les kilométrages à respecter pour ces entretiens sont indiqués par le constructeur du véhicule. A noter qu'en plus du nombre de kilomètres parcourus depuis le dernier entretien, il faut également surveiller la durée écoulée. Par exemple, une vidange peut être préconisée par le constructeur tous les 10 000 km ou tous les ans. Un compteur journalier : Il indique la distance parcourue depuis un certain point. Sa remise à zéro est manuelle. La plupart du temps, ce compteur est précédé du mot « Trip » sur le tableau de bord. Le conducteur du véhicule peut utiliser cette remise à zéro quand il le souhaite, en fonction de l'utilisation qu'il décide de faire de ce compteur. Il pourrait être utilisé pour calculer la distance parcourue lors d'un voyage ou la consommation de carburant.
+
+> **Problématique :** Quand va-t-on faire une visite du garagiste pour faire l'entretien d'un véhicule et ne pas endommager son moteur? (p.83)
+
+**J'analyse la situation — En petits groupes** (p.83)
+1. Compléter par : « L'indication ; circuits ; quoi ; d'autres fonctions ; compteur ; comptage ; nombre ; solutions technologiques. » — La date de l'entretien de la voiture dépend-elle du …… de kilomètres parcourus? / …… du compteur kilométrique permet-elle de prévoir la date du prochain entretien? / Comment fonctionne un ……? / De …… un compteur à t-il besoin pour compter? / Comment réaliser la fonction ……? / Quelles sont les …… utilisées pour réaliser la fonction comptage? / Quels …… peut-on utiliser pour assurer la fonction comptage? / Y a-t-il …… pouvant être réalisées par un compteur?
+2. Compléter les hypothèses par : « séquentiel ; la remise à zéro (RAZ) ; fonction ; circuits intégrés ; bascules. » — H1 « Un compteur est un circuit …… à base de ……. » ; H2 « Les compteurs sont réalisés par des …… spécifiques. » ; H3 « Les circuits intégrés réalisant la …… comptage sont dotés de plusieurs entrées telle que……. »
+3. « Proposer d'autres hypothèses si elles vous paraîtront nécessaires. » ……
+4. « Le plan d'action, ci-dessous, aide à la recherche des réponses argumentées aux questions posées et à la vérification des hypothèses. » : activités, recherches d'informations, cours,… ; vérification des hypothèses ; formulation des nouveaux savoirs et évaluations.
+
+#### I — Solution câblée (p.83–94)
+
+##### Activité 2 — Étude du circuit intégré 4510 (p.83–88)
+
+**1. Mise en œuvre du circuit intégré 4510** (p.83). En petits groupes.
+
+1.1. « A l'aide d'un logiciel de simulation, d'un simulateur, d'une maquette ou d'une plaque à essai, câbler le montage de la figure 2 ci-après. »
+
+**Figure 2 (p.84)** : **4510** dessiné en symbole CEI « CTR DIV 10 » : MR (CT=0), U/$\overline{D}$ (M1), $\overline{CE}$ (G2), PL (C3), CP (G1,2 + / $\overline{1}$,2 −) ; sortie $\overline{TC}$ (1,2CT=9 ; $\overline{1}$,2CT=0) non reliée ; entrées P0..P3 (3D, poids [1] [2] [4] [8]) et sorties Q0..Q3. Commandes depuis Vcc : MR (bouton-poussoir), U/$\overline{D}$ (interrupteur), $\overline{CE}$ (interrupteur), PL (bouton-poussoir), CP (bouton-poussoir), 5 x 10K à la masse. P0 et P2 à Vcc, P1 et P3 à la masse. Q0..Q3 → 4 x 220 → LED Q0..Q3. (Aucun numéro de broche n'est indiqué.) « NB : Sur maquette, prévoir un circuit anti-rebonds à l'entrée CP. »
+
+1.2. « Déduire le modulo de ce compteur : …… »
+
+1.3. « Pour les quatre étapes suivantes, compléter le tableau ci-dessous afin d'identifier le rôle des différentes broches du CI 4510. »
+
+**Etape 1**
+
+| $\overline{CE}$ | MR | U/$\overline{D}$ | PL | Fonctionnement |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 0 | Compteur modulo 10 |
+| 0 | 0 | 0 | 0 | …… |
+
+J'identifie : U/$\overline{D}$ est une ……
+
+**Etape 2**
+
+| $\overline{CE}$ | MR | U/$\overline{D}$ | PL | Fonctionnement |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 0 | Compteur modulo 10 |
+| 0 | 1 | 1 | 0 | Pendant le fonctionnement du compteur, basculer l'entrée MR à 1 Logique puis relever l'état logique des sorties. Q3Q2Q1Q0 = …… |
+
+J'identifie : MR est une …… active au niveau logique ……
+
+**Etape 3**
+
+| $\overline{CE}$ | MR | U/$\overline{D}$ | PL | Fonctionnement |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 0 | Compteur modulo 10 |
+| 1 | 0 | 1 | 0 | Pendant le fonctionnement du compteur, basculer l'entrée $\overline{CE}$ à 1 Logique, que constatez-vous ? …… |
+
+J'identifie : $\overline{CE}$ est une …… active au niveau logique ……
+
+**Etape 4**
+
+| $\overline{CE}$ | MR | U/$\overline{D}$ | PL | Fonctionnement |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 1 | 0 | Compteur modulo 10 |
+| 0 | 0 | 1 | 1 | Pendant le fonctionnement du compteur, basculer l'entrée PL à 1 Logique puis relever l'état logique des sorties. Q3Q2Q1Q0 = …… = …… |
+
+J'identifie : PL est une …… active au niveau logique ……
+
+1.4. (p.85, QR « Aide à l'activité 2 ») « En se référant aux chronogrammes du circuit intégré 4510 fourni par le constructeur : a- Vérifier les résultats obtenus expérimentalement. b- Cocher alors la (les) réponse(s) correcte(s) : » (les chronogrammes ne sont pas imprimés)
+- ☐ L'entrée de remise à zéro (MR) fonctionne indépendamment du signal d'horloge.
+- ☐ L'entrée de remise à zéro (MR) fonctionne en présence d'un front montant du signal d'horloge.
+- ☐ L'entrée de chargement parallèle (PL) fonctionne indépendamment du signal d'horloge.
+- ☐ L'entrée de chargement parallèle (PL) fonctionne en présence d'un front montant du signal d'horloge.
+
+**2. Applications à base du circuit intégré 4510** (p.85–86) — en petits groupes :
+
+> Sachant qu'un tour effectué par la roue de la voiture correspond à 5 impulsions fournies par le capteur à effet Hall,
+
+2.1. « Déduire le modulo du compteur à concevoir pour compter le nombre d'impulsions nécessaires pour effectuer un tour. » …… 2.2. « Déduire le cycle de comptage. » …… 2.3. « S'agit-il d'un compteur à cycle complet ou incomplet ? » …… 2.4. « Compléter le montage de la figure 3 afin de concevoir le compteur désiré et d'afficher le cycle de comptage. »
+
+**Figure 3** : 4510 (CTR DIV 10) ; horloge H → CP ; PL et P0..P3 à la masse ; Q0..Q3 → afficheur 7 segments BCD (4 fils) ; MR, U/$\overline{D}$, $\overline{CE}$ non reliés ; symbole Vcc disponible ; porte ET **4081** (entrées 1, 2 ; sortie 3) non reliée.
+
+2.5. « Modifier le montage de la figure 3 afin d'obtenir un décompteur de même modulo (figure 4). » …… (2 lignes)
+
+**Figure 4 (p.86)** : même 4510 avec horloge sur CP, afficheur BCD ; MR à la masse ; 4081 : entrée 5 ← Q3, entrée 6 ← Q0, sortie 4 en pointillés (à relier) ; U/$\overline{D}$, $\overline{CE}$, PL, P0..P3 à compléter.
+
+**3. Mise en cascade des circuits intégrés 4510** (p.86–88) — en petits groupes.
+
+3.1. « On désire concevoir un compteur journalier qui compte le nombre de kilomètres parcourus par une voiture. » (photo : compteur, TRIP 70.3, ODO 48386 km)
+a- « Déterminer le modulo du compteur à concevoir et son cycle de comptage pour parcourir 100 Km (on suppose que l'horloge fournit une impulsion à chaque kilomètre). » Modulo : …… Cycle : ……
+b- « Est-il possible d'utiliser un seul CI 4510 pour réaliser le compteur désiré? Si non, déterminer le nombre de C.I 4510 à utiliser. » ……
+c- « Compléter le montage de la figure 5 par les liaisons nécessaires permettant : » le fonctionnement en mode compteur ; « l'incrémentation du compteur à chaque impulsion fournie par le signal d'horloge et la mise en cascade synchrone des circuits intégrés 4510 » ; la validation du compteur ; l'initialisation du compteur par le bouton poussoir RAZ ; « le raccordement des entrées de programmation aux niveaux logiques convenables. »
+
+**Figure 5 (p.87)** : deux 4510 « Unités » et « Dizaines » (sorties Q0U..Q3U et Q0D..Q3D) ; deux 4511 (LT, BI à Vcc ; LE/$\overline{STB}$ à la masse ; 7 x 220) → afficheurs « Unités », « Dizaines » ; horloge → CP des Unités seulement ; bouton RAZ (Vcc) + 10 k à la masse ; symboles Vcc et masse près de chaque 4510 ; les autres liaisons sont à tracer.
+
+3.2. « Compléter le montage de la figure 6 par les liaisons nécessaires afin de concevoir un compteur qui compte 24 Km. Prévoir une mise en cascade asynchrone et un bouton RAZ. »
+
+**Figure 6** : mêmes blocs ; P0..P3 des deux 4510 à la masse ; $\overline{CE}$ (G2) des Unités à la masse (liaison verte) ; horloge H → CP des Unités ; porte OU (entrées 1, 2 ; sortie 3) : entrée 1 ← bouton RAZ (+10 k), entrée 2 ← sortie 3 d'une porte ET 4081 dont les entrées 1 et 2 sont à désigner (……).
+
+3.3. « On désire concevoir un décompteur modulo 100 à base du C.I 4510. »
+a- « Déterminer le cycle de décomptage. S'agit-il d'un décompteur à cycle complet ou incomplet? » Cycle de décomptage: …… Cycle : ……
+b- « Déterminer le nombre de C.I 4510 à utiliser. » (p.88) ……
+c- « Compléter le montage de la figure 7 par les liaisons nécessaires permettant : » le fonctionnement en décompteur ; la validation ; la décrémentation à chaque impulsion et la mise en cascade synchrone ; le raccordement des entrées de programmation ; l'initialisation par un bouton **init**.
+**Figure 7** : comme la figure 5, avec bouton « Init » (+10 k) au lieu de RAZ, horloge H → CP des Unités.
+
+##### Activité 3 — Étude du circuit intégré 4516 (p.88–89)
+
+QR « Aide à l'activité 3 ». « Se référer aux chronogrammes donnés dans le document constructeur du C.I 4516. » (chronogrammes non imprimés)
+
+1. « Identification des broches du circuit intégré 4516 — Compléter le tableau ci-dessous : » (p.88)
+
+| Intervalles | MR | PL | $\overline{CE}$ | U/$\overline{D}$ | Fonction |
+| --- | --- | --- | --- | --- | --- |
+| [T0,T1] | …… | …… | …… | …… | …… |
+| [T2,T3] | 0 | 0 | 0 | 1 | Compteur modulo 16 |
+| [T3,T4] | …… | …… | …… | x | …… |
+| [T5,T6] | …… | …… | …… | …… | …… |
+| [T6,T7] | …… | …… | …… | …… | …… |
+
+2. Caractéristiques du 4516 (p.89). 2.1. « En se référant aux chronogrammes du circuit intégré 4516, cocher la ou (les) réponse(s) correcte(s). » (mêmes quatre propositions MR / PL indépendants de l'horloge ou sur front montant que p.85)
+2.2. « Comparer les caractéristiques des deux circuits intégrés en complétant le tableau suivant : »
+
+| | Type (binaire/BCD) | Mode de RESET (synchrone/asynchrone) | Mode de chargement (synchrone/asynchrone) |
+| --- | --- | --- | --- |
+| CI 4510 | …… | …… | …… |
+| CI 4516 | …… | …… | …… |
+
+2.3. « Conclure sur les caractéristiques et le brochage des deux circuits intégrés 4510 et 4516. » ……
+
+##### Activité 4 — Étude du circuit intégré 74193 (p.89–91)
+
+QR « Aide à l'activité 4 ».
+
+1. Identification des broches. En petits groupes. 1.1. « A l'aide d'un logiciel de simulation, d'un simulateur, d'une maquette ou d'une plaque à essai, câbler le montage de la figure 8 puis compléter le tableau ci-après. NB : Sur maquette, prévoir des circuits anti-rebonds aux entrées UP et DOWN. »
+
+**Figure 8 (p.89)** : 74193, symbole « CTRDIV16 » : CLR (CT=0), UP (2+, G1), DN (1−, G2), $\overline{PL}$ (C3), $\overline{CO}$ (1CT=15), $\overline{BO}$ (2CT=0) non reliées ; entrées A, B, C, D ([1] [2] [4] [8]) ; sorties QA..QD → 4 x 220 → LED Q0..Q3. CLR : bouton-poussoir vers Vcc ; UP et DOWN : interrupteurs vers Vcc (10 K à la masse) ; $\overline{PL}$ : bouton-poussoir vers la masse avec 10 K vers Vcc ; C à Vcc, A, B, D à la masse. (La source imprime « D0WN » avec un zéro sur la figure [sic].) [erreur source] : les figures 9 et 10 notent les retenues $\overline{1}$CT=15 et $\overline{2}$CT=0 (horloge à l'état bas) ; les barres manquent sur la figure 8.
+
+Tableau (p.90) :
+
+| UP | DOWN | CLR | $\overline{PL}$ | Fonctionnement |
+| --- | --- | --- | --- | --- |
+| ↑ | 1 | 0 | 1 | Compteur modulo 16 |
+| ↑ | 0 | 0 | 1 | …… |
+| 1 | ↑ | 0 | 1 | …… |
+| 0 | ↑ | 0 | 1 | …… |
+| X | X | 0 | 0 | …… |
+| X | X | 1 | X | …… |
+
+1.2. « En se référant aux chronogrammes du CI 74193, conclure sur le fonctionnement de ce circuit en complétant le tableau suivant : »
+
+| UP | DOWN | CLR | $\overline{PL}$ | Fonction |
+| --- | --- | --- | --- | --- |
+| ↑ | 1 | 0 | 1 | Compteur binaire |
+| …… | …… | …… | …… | Décompteur binaire |
+| …… | …… | …… | …… | Chargement |
+| …… | …… | …… | …… | Remise à zéro |
+| …… | …… | …… | …… | Blocage |
+
+2. Applications à base du 74193. 2.1. « Compléter le montage de la figure 9 afin d'obtenir un compteur modulo 24. »
+
+**Figure 9 (p.90)** : deux 74193 (CTRDIV16) en cascade à réaliser — sorties Q0..Q3 (premier) et Q4..Q7 (second) → 8 LED (8 x 220) ; bouton « Init » (+10 k) → entrée 2 d'une porte NON-OU (entrées 2, 3 ; sortie 1) ; porte ET (entrées 1, 2 à désigner ……, sortie 3) → entrée 3 de la porte NON-OU ; horloge, symboles Vcc et masse près de chaque compteur ; liaisons à tracer.
+
+2.2. (p.91) « Compléter le montage de la figure 10 afin d'obtenir un décompteur modulo 24. »
+**Figure 10** : comme la figure 9 (deux 74193, Init + 10 k, porte NON-OU 2,3→1, 8 LED Q0..Q7) ; la porte ET à 2 entrées (1, 2 → 3) reçoit les sorties de deux portes ET à 4 entrées (1, 2, 4, 5 → 6 et 9, 10, 12, 13 → 8) dont les 8 entrées sont à désigner (……).
+
+##### Activité 5 — Étude comparative entre les circuits intégrés 74192 et 74193 (p.91)
+
+QR « Aide à l'activité 5 ».
+1. « En se référant au document constructeur, compléter le tableau suivant par ce qui convient : - Mode : synchrone ou asynchrone. - Activation : niveau haut, niveau bas, front montant ou front descendant. - Type : Binaire ou BCD. »
+
+| Référence du CI | Type | Remise à zéro : N° de la broche | Mode | Activation | Chargement : N° de la broche | Mode | Activation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 74192 | …… | …… | …… | …… | …… | …… | …… |
+| 74193 | …… | …… | …… | …… | …… | …… | …… |
+
+2. « Conclure … en complétant la phrase ci-dessous par l'un des termes suivants : binaire; BCD; modulo; brochage. » — « Les deux circuits 74192 et le 74193 ont le même …… . La seule différence entre eux est le …… : le premier est modulo 10 (……) et le deuxième est modulo 16 (……). »
+
+##### Activité 6 — Étude du circuit intégré 74160 (p.92–93)
+
+QR « Aide à l'activité 6 ».
+**1. Identification du CI 74160.** 1.1. « En se référant aux chronogrammes du circuit intégré 74160, cocher la ou (les) réponse(s) correcte(s). » (chronogrammes non imprimés)
+- ☐ Le circuit 74160 est un compteur/décompteur BCD.
+- ☐ Le circuit 74160 est un compteur binaire.
+- ☐ Le circuit 74160 est un compteur décimal.
+- ☐ L'entrée de remise à zéro ($\overline{CLR}$) fonctionne indépendamment du signal d'horloge.
+- ☐ L'entrée de remise à zéro ($\overline{CLR}$) fonctionne en présence d'un front montant du signal d'horloge.
+- ☐ L'entrée de chargement parallèle ($\overline{LOAD}$) fonctionne indépendamment du signal d'horloge.
+- ☐ L'entrée de chargement parallèle ($\overline{LOAD}$) fonctionne en présence d'un front montant du signal d'horloge.
+- ☐ L'entrée de chargement parallèle ($\overline{LOAD}$) est active au niveau haut.
+- ☐ L'entrée de remise à zéro ($\overline{CLR}$) est active au niveau haut.
+- ☐ Les entrées ($\overline{CLR}$) et ($\overline{LOAD}$) sont actives au niveau bas.
+- ☐ Les entrées (ENT) et (ENP) sont des entrées de validation actives au niveau haut.
+- ☐ La broche (RCO) est une sortie de mise en cascade qui fournit un front descendant à la fin du cycle de comptage.
+
+1.2. « Conclure sur les caractéristiques du circuit intégré 74160 en complétant le tableau » : CI 74160 — Type (binaire/BCD) …… ; Mode de RESET (synchrone/asynchrone) …… ; Mode de chargement …….
+
+**2. Applications à base du CI 74160** (p.92–93) : « Compléter les montages ci-dessous afin d'obtenir un compteur modulo 8. Prévoir deux solutions : »
+2.1. « 1ère solution : Utilisation de la broche $\overline{CLR}$ pour le recyclage du compteur. » — **Figure 11** : décodeur 74LS47 (U2 : A 7, B 1, C 2, D 6 ← Q0..Q3 ; BI/RBO 4, RBI 5, LT 3 à Vcc ; QA..QG 13, 12, 11, 10, 9, 15, 14 ; 7 x 220 ; afficheur à anode commune à Vcc) ; 74160 « CTR DIV10 » ($\overline{CLR}$ CT=0, $\overline{LOAD}$ M1/M2, ENT G3, ENP G4, CLK C5, RCO 3CT=9 ; A..D, QA..QD → Q0..Q3) ; bouton Init (Vcc) + 10 k → entrée 2 d'une porte NON-OU **74HC02** (2, 3 → 1) ; horloge, symboles Vcc et masse à relier.
+2.2. « 2ème solution : Utilisation de la broche $\overline{LOAD}$ pour le recyclage du compteur. » — **Figure 12** : mêmes blocs ; $\overline{CLR}$ à Vcc ; porte NON-OU (5, 6 → 4) étiquetée « 74LS47 » [sic] [erreur source : référence d'un décodeur, incohérente avec une porte NON-OU ; la figure 11 imprime 74HC02] ; entrée 5 ← Init, entrée 6 ← sortie 12 d'une porte ET à 3 entrées **74HC11** (1, 2, 13 à désigner ……).
+
+**3. Mise en cascade des C.I 74160** (p.93) : « Compléter la figure 13 par les liaisons nécessaires pour obtenir un compteur modulo 24. » — **Figure 13** : deux 74160 « Dizaines » (Q0D..Q3D) et « Unités » (Q0U..Q3U), $\overline{CLR}$ à Vcc ; deux 74LS47 + afficheurs ; Init + porte NON-OU (2, 3 → 1) ; porte ET à 3 entrées (1, 2, 13 → 12 → entrée 3 de la NON-OU) : entrée 1 déjà désignée **Q0U**, les deux autres à désigner (……).
+
+##### Activité 7 — Étude du circuit intégré 74163 (p.94)
+
+QR « Aide à l'activité 7 ». « Se référer aux chronogrammes du circuit intégré 74163. »
+1. « Identification des broches … Compléter le tableau suivant par ce qui convient : - Mode : synchrone ou asynchrone. - Activation : niveau haut, niveau bas, front montant ou front descendant. »
+
+| Broche | Fonction | Activation | Mode |
+| --- | --- | --- | --- |
+| CLK | …… | …… | (barré) |
+| $\overline{LOAD}$ | …… | …… | …… |
+| $\overline{CLR}$ | …… | …… | …… |
+| ENT et ENP | …… | …… | (barré) |
+| D C B A | …… | …… | (barré) |
+| QD QC QB QA | …… | …… | (barré) |
+| RCO | …… | …… | (barré) |
+
+2. « Application à base du circuit intégré 74163 — Compléter la figure 14 par les liaisons nécessaires pour obtenir un compteur modulo 46. »
+**Figure 14** : deux 74163 « CTR DIV16 » ($\overline{CLR}$ 5CT=0, $\overline{LOAD}$, ENT, ENP, CLK, RCO 3CT=15 ; sorties Q0..Q3 et Q4..Q7) ; 8 LED Q0..Q7 + résistances ; Init + 10 k → entrée 2 d'une porte NON-OU (2, 3 → 1) ; porte ET à 4 entrées (1, 2, 4, 5 à désigner …… ; sortie 6) → entrée 3 de la NON-OU.
+
+#### II — Solution programmée (p.95–101)
+
+> On propose dans cette partie d'exploiter le compteur TIMER0 ou une procédure d'interruption pour concevoir un compteur ou un décompteur de différents modulos. (p.95)
+
+##### Activité 8 — TIMER0 en mode compteur (compteur modulo 5) (p.95–96)
+
+QR « Aide à l'activité 8 », « Capteur à effet Hall ».
+
+> Le capteur à effet Hall fournit 5 impulsions lorsque la roue d'une voiture effectue un tour. On propose de concevoir un compteur modulo 5 qui s'incrémente à chaque front montant détecté par le capteur à effet Hall relié à la broche RA4 du microcontrôleur 16F876A. (p.95)
+
+1. « Compléter le tableau suivant afin de configurer le registre option_reg. »
+
+| $\overline{RBPU}$ | INTEDG | T0CS | T0SE | PSA | PS2 | PS1 | PS0 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | …… | …… | …… | 0 | 0 | 0 |
+
+2. « En se référant à la description faite précédemment, au schéma de simulation (figure 15) et au tableau ci-dessus, compléter le programme ci-après afin de concevoir le compteur désiré et d'afficher le cycle de comptage par un afficheur à 7 segments. »
+**Figure 15** : PIC16F876A ; capteur à effet Hall (bouton vers Vcc, R 10k à la masse) → RA4/T0CKI (broche 6) ; RB0..RB3 (21–24) → afficheur BCD. « NB : Le capteur à effet Hall est remplacé par un bouton poussoir. » Photo : « Capteur à effet Hall pour la lecture de la vitesse. »
+
+```c
+void main ( )
+{
+TRISB=0 ;
+TRISA=63 ;
+option_reg = 0b…………………… ;
+TMR0 = ….. ; // Initialiser le TMR0 à 0
+while (1)
+{
+PORTB=………. ; // Afficher le cycle de comptage
+if (TMR0==…....) TMR0=…... ; // Compteur modulo 5
+}
+}
+```
+
+3. « Saisir le programme précédent à l'aide du compilateur MikroC puis simuler son fonctionnement… » 4. « Sur maquette d'expérimentation ZITOPIC ou autres, vérifier le fonctionnement du compteur. » (p.96, photo)
+
+##### Activité 9 — TIMER0 en mode compteur : modulo supérieur à 256 avec pré-division et affichage multiplexé (p.96–98)
+
+QR « Aide à l'activité 9 ».
+
+> Le compteur journalier compte le nombre de kilomètres parcourus par la voiture d'un point de départ à un point d'arrivée. Le conducteur peut à tout moment initialiser ce compteur à 0 en appuyant sur un bouton RAZ. On suppose que le capteur à effet Hall fournit 256 impulsions à chaque kilomètre parcouru par la voiture. (p.96)
+
+1. « Compléter le tableau suivant afin de configurer le registre option_reg. »
+
+| $\overline{RBPU}$ | INTEDG | T0CS | T0SE | PSA | PS2 | PS1 | PS0 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | …… | 0 | …… | …… | …… | …… |
+
+2. (p.97) « En se référant à la description faite au préalable, au schéma de simulation (figure 16) et au tableau précédent, compléter le programme suivant afin de concevoir le compteur désiré et afficher en kilomètres la distance parcourue par la voiture. »
+
+```c
+sbit RAZ at ……………………… ;
+char unit, diz, cent, mil ;
+int i , n ;
+void main ( )
+{
+TRISB=………………… ; TRISC=………………… ; TRISA=………………… ;
+adcon1=………………………………;
+option_reg = 0b…………………………. ;
+TMR0 = …………… ; // Initialiser le TMR0 à 0
+n=0; i=…….....; // Initialiser des variables n et i à 0
+PORTC=0b………………………………… ; // Éteindre tous les afficheurs
+while (1)
+{
+     if (TMR0 == 10)
+                {
+                TMR0=0 ; n=n+1;
+                 }
+     if (RAZ==…………)
+               {
+               TMR0=0 ; n=0; // Remise à zéro manuelle du compteur journalier
+               }
+     i=TMR0 + n * 10 ;   /* Compteur, à base de TMR0, dont le modulo peut être supérieur à 256 */
+     unit  = i % 10 ;               // Identifier le chiffre des unités de la variable i
+     diz  = (i / 10) %10 ;          // Identifier le chiffre des dizaines de la variable i
+     cent = ………………………… ;            // Identifier le chiffre des centaines de la variable i
+     mil  = …………………………;             // Identifier le chiffre des milliers de la variable i
+  // Affichage des unités
+  portb=unit;    portc=0b1110;    delay_ms(5);
+  portc=0b1111 ;  delay_ms(1) ;
+// Affichage des dizaines
+  portb=………………………..; portc=0b………………………..;    delay_ms(5);
+  portc=0b……………………… ; delay_ms(1);
+// Affichage des centaines
+  portb=……………………… ; portc=0b…………………;    delay_ms(5);
+  portc=0b…………………… ; delay_ms(1);
+// Affichage des milliers
+  portb=……………………… ; portc=0b……………………;    delay_ms(5);
+  portc=0b…………………… ; delay_ms(1);
+} }
+```
+
+**Schéma de simulation — Figure 16 (p.98)** : PIC16F876A ; bouton « Raz » (Vcc, 10k à la masse) → RA0 (2) ; capteur à effet Hall (bouton vers Vcc + résistance à la masse) → RA4/T0CKI (6) ; RB0..RB3 → décodeur **7447** (BI/RBO, RBI, LT à Vcc ; 7 x 220) → 4 afficheurs « Milliers, Centaines, Dizaines, Unités » ; RC3 (14), RC2 (13), RC1 (12), RC0 (11) → (1k) transistors 2N2907 Q1 (milliers), Q2 (centaines), Q3 (dizaines), Q4 (unités), émetteurs à Vcc. « NB : On peut utiliser un signal d'horloge CLOCK de fréquence f=256 Hz au lieu du capteur pour simuler le montage de la figure 16. »
+
+##### Activité 10 — TIMER0 en mode compteur : décompteur modulo 30 (p.98–99)
+
+QR « Aide à l'activité10 ».
+
+> Certaines voitures disposent, sur leur tableau de bord, d'un afficheur qui affiche la distance autonomie restante (Nr). En effet, dès que l'autonomie est inférieure à une certaine valeur minimale (distance autonomie minimale (Nm) qui est généralement égale à 30 km), un voyant témoin s'allume et le nombre de kilomètres pouvant être parcourus avec le reste du carburant détecté dans le réservoir est affiché. On propose alors de concevoir un décompteur modulo 30 à base du TIMER0 pour décompter le nombre de kilomètres estimés à parcourir avec le reste du carburant dans le réservoir. On suppose dans cette activité que le capteur à effet Hall fournit 128 impulsions à chaque kilomètre parcouru par la voiture. (p.98)
+
+1. option_reg à compléter : $\overline{RBPU}$=1, INTEDG=1, T0CS ……, T0SE 0, PSA ……, PS2 ……, PS1 ……, PS0 …….
+2. « … compléter le programme suivant afin de concevoir le décompteur désiré et d'afficher la distance autonomie restante (la valeur de Nr). » (p.99)
+
+```c
+unsigned short Nr ;
+void main ( )
+{
+TRISC=………………… ;  TRISA=………………… ;
+option_reg = 0x…………………………. ;
+TMR0 = ………………… ; // Initialiser le TMR0 à 0
+while (1)
+{
+ Nr=……………………… ;
+ PORTC = Dec2Bcd(Nr) ; /* Convertir Nr de type décimal en BCD et l'afficher sur le PortC */
+     if (…………………………)
+                {
+                TMR0=0 ; Nr=29 ;
+                }
+}
+}
+```
+
+**Figure 17** : PIC16F876A ; capteur à effet Hall (bouton vers Vcc, R 10k) → RA4/T0CKI (6) ; RC0..RC3 → afficheur BCD « Unités », RC4..RC7 → « Dizaines » (affichage initial 29). « NB : On peut utiliser un signal d'horloge CLOCK au lieu du capteur pour simuler le montage de la figure 17. »
+
+##### Activité 11 — Décompteur modulo 30 à partir d'une procédure d'interruption (p.100–101)
+
+QR « Aide à l'activité 11 ».
+
+> On propose de concevoir un décompteur modulo 30 qui décompte le nombre de kilomètres pouvant être parcourus avec le reste du carburant (décompter le nombre Nr). On suppose dans cette activité que le capteur à effet Hall fournit 128 impulsions à chaque kilomètre parcouru par la voiture. En se référant à la description faite précédemment et au schéma de simulation (figure 18), compléter le programme suivant afin de concevoir le décompteur désiré et d'afficher la distance autonomie restante (la valeur de Nr). Une procédure d'interruption est envisagée pour réaliser le décompteur souhaité. (p.100)
+
+```c
+signed int Nr,j ;
+void main ( )
+{
+TRISC=0 ;
+intcon=………………… ;  // Activer l'interruption sur RB0
+j=…………………………… ; //Initialiser le compteur des impulsions à 0
+Nr = ………………………. ; // Initialiser le décompteur du nombre Nr à 29
+while (1)
+{
+ ……………………………….. ;  /* Convertir Nr de type décimal en BCD et l'afficher sur le PortC */
+     if (Nr < 0)
+                {
+                Nr=29 ;
+                }
+}
+}
+void ………………………  // Déclaration d'une procédure d'interruption
+{
+j=…………………… ;  // Incrémenter j
+………………………………..  // Si j= 128 impulsions
+          {
+          Nr=……………. ;  // Décrémenter Nr
+          j= ………………… ;  // Initialiser j à zéro
+          }
+intcon=………………… ;  // Réactiver l'interruption sur RB0
+}
+```
+
+> NB : On peut utiliser un signal d'horloge CLOCK de fréquence f=128 Hz au lieu du capteur pour simuler le montage de la figure 18. (p.100)
+
+**Figure 18 (p.101)** : PIC16F876A ; capteur à effet Hall (bouton vers Vcc, R 10k) → RB0/INT (21) ; RC0..RC3 → « Unités », RC4..RC7 → « Dizaines » (29). Photo d'un tableau de bord (0 km/h, autonomie 498 km, 7.3 L/100km, 281 km).
+
+##### Résumé — Séquence 1 « Compteurs/décompteurs intégrés synchrones » (p.102–103, transcription intégrale)
+
+**1. Fonctions d'un compteur intégré synchrone** (p.102)
+
+> Les constructeurs de Circuits Intégrés proposent un grand nombre de compteurs intégrés binaires ou décimaux, synchrones ou asynchrones présentant une variété de fonctions.
+
+| FONCTIONS | DESIGNATIONS |
+| --- | --- |
+| Entrée de remise à zéro | CLR (CLeaR) ; MR (Master Reset) ; RAZ (Remise A Zéro) |
+| Entrée de validation (Autorisation de comptage) | EN (ENable : validé) ; CTEN (CompT ENable :validé) ; CE(Chip Enable), E, CI, ENT et ENP |
+| Entrées de données (de programmation) | A, B, C, D ; P0, P1, P2, P3 ; D0, D1, D2, D3 |
+| Entrée de chargement parallèle | LOAD (Charger) ; PL (Parallel Load) ; PE (Parallel Enable) |
+| Entrée de sélection comptage ou décomptage | U/$\overline{D}$ (Comptage/Décomptage) ; D/$\overline{U}$ (Décomptage/Comptage) |
+| Entrée d'horloge | UP (Comptage) ; DOWN (Décomptage) ; CP (Clock Pulse) ; CLK (Clock) |
+| Entrée de sélection binaire ou décimal | B/$\overline{D}$ |
+| Sorties de retenue pour la mise en cascade | CO (Carry Output : sortie fin de comptage) ; BO (Borrow Output : sortie fin de décomptage) ; TC (Terminal Count) ; RCO (Ripple Carry Output) |
+| Sorties du compteur/décompteur | QA, QB, QC, QD ; Q0, Q1, Q2, Q3 |
+
+**2. Différents modes de remise à zéro**
+
+> La remise à zéro peut être : synchrone (active sur niveau logique de l'entrée de commande et en présence d'un front actif de l'horloge) ; asynchrone (active sur niveau logique de l'entrée de commande et indépendamment de l'horloge).
+
+QR « Evaluation TH3_seq1 » (p.102).
+
+**3. Différents modes de chargement** (p.103)
+
+> Le chargement peut être : synchrone (actif sur niveau logique de l'entrée de commande et en présence d'un front actif de l'horloge) ; asynchrone (actif sur niveau logique de l'entrée de commande et indépendamment de l'horloge).
+
+**4. Recyclage d'un compteur ou décompteur à cycle incomplet**
+
+- « **Cas de chargement asynchrone** : Cycle de comptage ou de décomptage : valeur initiale → valeur finale | valeur suivante (« Mot de recyclage ») », avec retour de la « valeur suivante » vers la valeur initiale.
+- « **Cas de chargement synchrone** : valeur initiale → valeur finale (« Mot de recyclage ») », avec retour de la valeur finale vers la valeur initiale.
+
+**5. Mise en cascade des compteurs synchrones**
+
+> La mise en cascade des compteurs synchrones sert à augmenter leurs modulos.
+
+- **Mise en cascade asynchrone** (figure) : trois étages (U/$\overline{D}$, PL, P0..P3, « Entrée de validation de comptage », « Sortie fin comptage », CLK, Q0..Q3) ; lignes communes « Contrôle de direction de Comptage/Décomptage », « Ligne de chargement », « Ligne de validation » (reliée à l'entrée de validation de chaque étage) ; « Horloge » → CLK de l'étage 1 seulement ; « Sortie fin comptage » d'un étage → CLK de l'étage suivant.
+- **Mise en cascade synchrone** : mêmes lignes de direction et de chargement ; « Horloge » commune aux CLK des trois étages ; « Ligne de validation » → étage 1 ; « Sortie fin comptage » d'un étage → « Entrée de validation de comptage » de l'étage suivant.
+
+##### Bornes de scope observées — Séquence 1 « Compteurs/décompteurs intégrés synchrones » (p.82–103)
+
+**INCLUS** : 4510 (BCD, cycle, broches, modulo 5, décompteur, cascade synchrone et asynchrone, p.83–88) ; 4516 (p.88–89) ; 74193 et 74192 (p.89–91) ; 74160 (p.92–93) ; 74163 (p.94) ; cycle complet/incomplet et recyclage (CLR ou LOAD/PL) (p.85–103) ; remise à zéro et chargement synchrones/asynchrones (p.102–103) ; décodeurs 4511, 74LS47, 7447, afficheurs multiplexés ; TIMER0 en mode compteur, option_reg, pré-division, modulo > 256 (p.95–99) ; interruption externe RB0/INT (p.100–101) ; PIC16F876A, MikroC.
+
+**EXCLU** (constaté) : pas de synthèse de compteurs à partir de bascules (ni tables de transition, ni équations J-K) — les bascules n'apparaissent que dans l'hypothèse H1 (p.83) ; pas de compteurs asynchrones à bascules ; les chronogrammes des CI ne sont pas imprimés (renvoi au document constructeur / « Aide à l'activité ») ; registres à décalage non traités ; TIMER0 en mode temporisateur non traité.
+
+**Incertitudes** : figures à compléter (5, 6, 7, 9, 10, 13, 14) décrites au niveau des blocs ; les symboles Vcc/masse isolés sont des amorces de câblage ; numéros de broches des symboles CEI (4510, 74193, 74160, 74163) non imprimés sur les schémas.
+
+Numéro imprimé vérifié sur p.104 et p.105 : aucun décalage entre `pNNN.png` et la page imprimée.
+
+
+#### Séquence 2 — GRAFCET synchronisé (p.104–123)
+
+##### Activité 1 — Situation déclenchante : système de TRI (p.104–110)
+
+**J'observe l'objet d'apprentissage (p.104)** :
+
+> Le système de tri (figure 1) est inspiré d'une application industrielle réelle. Il est commandé par un ordinateur via le logiciel EDUGRAF. Ce logiciel est conçu pour la simulation et l'implantation de GRAFCETs.
+> Ce système est destiné à effectuer le tri des pièces cylindriques de matériaux et de couleurs différents. Il est composé de trois sous-systèmes :
+> • Un magasin (G1) de forme cylindrique (repère 1) contenant des pièces à trier ;
+> • un convoyeur à bande (repère 2) entraîné par un motoréducteur ;
+> • quatre zones de tri (repère 3) : les trois premières zones sont équipées chacune d'un vérin à double effet pour orienter les pièces vers les goulottes (G2, G3 et G4).
+
+**Figure 1 (p.104)** : photo de la maquette « DOLANG AUT1007A Système De Tri » (plaque du pupitre) — magasin G1 (repère ①, avec vérin V1 en bas), convoyeur à bande (②) entraîné par le moteur M, goulottes G2, G3, G4, G5 (repère ③), vérins V2, V3, V4 sous le convoyeur ; pupitre à voyants et boutons à droite. QR codes « Cours TH3 », « Vidéo1 TH3_seq2 », « Aide à l'activité 1 ».
+
+> Deux structures de GRAFCETs peuvent décrire le fonctionnement du système de tri. (p.104)
+
+**Figure 2 — GRAFCET structure 1 : GRAFCET classique (p.105)** (étape 0 initiale ; retour vers 0)
+
+| Étape | Action | Transition de sortie |
+|---|---|---|
+| 0 (initiale) | — | SB1.SQ1 |
+| 1 | YV1 | SQ6 |
+| 2 | — | SQ5 |
+| 3 | KA1 | divergence en OU (4 branches ci-dessous) |
+| 4 | KA1, YV2 | entrée : $SQ4.\overline{SQ2}.\overline{SQ3}$ ; sortie : SQ13 |
+| 5 | KA1, YV3 | entrée : $SQ4.\overline{SQ2}.SQ3$ ; sortie : SQ13 |
+| 6 | KA1, YV4 | entrée : $SQ4.SQ2.\overline{SQ3}$ ; sortie : SQ13 |
+| 7 | KA1 | entrée : $SQ4.SQ2.SQ3$ ; sortie : SQ13 |
+
+Convergence en OU après les quatre SQ13 puis retour à l'étape 0. Accolades : étapes 1–2 « Positionnement d'une pièce » ; étape 3 « Déplacement de la pièce » ; étapes 4–7 « Aiguillage des pièces ».
+
+**Figure 3 — GRAFCET structure 2 : GRAFCET synchronisé (p.105)** (chaque GRAFCET boucle sur son étape initiale)
+
+| GRAFCET | Étape initiale → suite |
+|---|---|
+| GCT | **1** —(SB1.SQ1)→ 2 « Positionnement » —(X8)→ 3 « Déplacement » —(X10)→ 4 « Aiguillage » —(X13+X16+X19+X22)→ 1 |
+| GT1 | **5** —(X2)→ 6 [YV1] —(SQ6)→ 7 —(SQ5)→ 8 —(X3)→ 5 |
+| GT2 | **9** —(X3)→ 10 [KA1] —(X1)→ 9 |
+| GT3 | **11** —($X4.SQ4.\overline{SQ2}.\overline{SQ3}$)→ 12 [YV2] —(SQ13)→ 13 —(X1)→ 11 |
+| GT4 | **14** —($X4.SQ4.\overline{SQ2}.SQ3$)→ 15 [YV3] —(SQ13)→ 16 —(X1)→ 14 |
+| GT5 | **17** —($X4.SQ4.SQ2.\overline{SQ3}$)→ 18 [YV4] —(SQ13)→ 19 —(X1)→ 17 |
+| GT6 | **20** —($X4.SQ4.SQ2.SQ3$)→ 21 (sans action) —(SQ13)→ 22 —(X1)→ 20 |
+
+**Travail demandé (p.106)** — texte verbatim :
+
+> En utilisant le logiciel EDUGRAF, ouvrir un par un les deux fichiers des deux structures 1 et 2, puis faire fonctionner le système de tri et observer le fonctionnement en temps réel. Quelles conclusions tirez-vous?
+
+(7 lignes `……` ; QR « Guide EDUGRAF »)
+
+> **Problématique :** Comment deux structures différentes de GRAFCETs aboutissent à un même fonctionnement? (p.106)
+
+**J'analyse la situation — En petits groupes :**
+
+1. Compléter les questions suivantes par les termes : `élémentaires ; le dialogue ; rôle ; plusieurs ; structure 2.`
+   - Comment le GRAFCET …… donne le même fonctionnement que le GRAFCET structure 1?
+   - Pourquoi le GRAFCET structure 2 présente …… GRAFCETs ……?
+   - Quel est le …… de chaque GRAFCET élémentaire de la structure 2?
+   - Comment s'effectue …… entre les différents GRAFCETs élémentaires?
+
+**Idée n°1 (p.106)** : Compléter le tableau en identifiant la tâche de chaque GRAFCET.
+
+| GRAFCET | | Tâche associée au GRAFCET |
+|---|---|---|
+| Structure 1 : GRAFCET classique | | Positionner, déplacer et aiguiller des pièces. |
+| Structure 2 : GRAFCET synchronisé | GCT | Coordonner entre les GRAFCETs GT1 ,…, GT6. |
+| | …… | Positionner. |
+| | GT2 | …… |
+| | …… | Aiguiller une pièce de type 1. |
+| | …… | Aiguiller une pièce de type 2. |
+| | GT5 | …… |
+| | …… | Aiguiller une pièce de type 4. |
+
+**Idée n°2 (p.107)** : Compléter le tableau en comparant les deux structures de GRAFCET.
+
+| Questions | Hypothèse (texte à trous) |
+|---|---|
+| - Quel est le GRAFCET le mieux structuré? - Quel est le GRAFCET le plus simple à lire et à déchiffrer? - Quel est le GRAFCET le plus simple à traduire en langage informatique? - Quel est le GRAFCET qui facilite mieux l'intervention et la maintenance ou le repérage d'une panne en cas de défaillance? | « Le GRAFCET …… est un GRAFCET décomposé en sept GRAFCETs élémentaires. Chaque GRAFCET est facile à lire, à déchiffrer, à traduire en un …… et à implanter dans un API (par exemple). Il facilite aussi le repérage et l'intervention immédiate en …… de l'un des sous-systèmes. » |
+
+2. (p.107–109) Compléter pour chaque tâche, **la description, les signaux de commande** et **le choix technologique associé**. Chaque tâche est accompagnée de son GRAFCET (figures 4 à 9, identiques à la figure 3).
+
+- **Tâche de positionnement (GT1)** (fig.4, p.107)
+  - Description : « Sortie et retour de la tige du …… commandé par le …… pour positionner une pièce sur le ……
+  - Signaux de commande : * du début de la tâche : …… * de l'information fin de tâche : …… * de l'initialisation de la tâche : ……
+  - Choix technologique : * préactionneurs : …… * capteurs : ……
+- **Tâche de déplacement (GT2)** (fig.5, p.107–108)
+  - Description : « La rotation du …… commandé par …… pour entraîner le …… en rotation, permet de déplacer les pièces. Le moteur reste en rotation jusqu'à ……
+  - Signaux : * du début de la tâche : …… * de l'information fin tâche : …… * de l'initialisation de la tâche : ……
+  - Choix : * préactionneurs : …… * capteurs : -
+- **Tâche d'aiguillage de la pièce de type 1 (GT3)** (fig.6, p.108)
+  - « L'aiguillage de la pièce de type 1 (……) vers la goulotte G2 s'effectue par …… L'action de la pièce triée sur le capteur …… provoque …… du cycle.
+  - Signaux : début : signal logique …… ; information fin de tâche : signal logique …… ; initialisation : signal logique ……
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche d'aiguillage de la pièce de type 2 (GT4)** (fig.7, p.108)
+  - « L'aiguillage de la pièce de type 2 (plastique-rouge) vers la goulotte G3 est assuré par …… L'action de la pièce triée sur le capteur …… provoque …… du cycle.
+  - Signaux : début : …… ; fin de tâche : signal logique …… ; initialisation tâche : signal logique ……
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche d'aiguillage de la pièce de type 3 (GT5)** (fig.8, p.108–109)
+  - « L'aiguillage de la pièce de type 3 (métallique-noir) vers la goulotte G4 est assuré par le …… L'action de la pièce triée sur le capteur …… provoque l'initialisation du cycle.
+  - Signaux : début : signal logique …… ; fin de tâche : signal logique …… ; initialisation : signal logique ……
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche d'aiguillage de la pièce de type 4 (GT6)** (fig.9, p.109)
+  - « L'aiguillage de la pièce de type 4 (……) est assuré par un dispositif mécanique vers la goulotte G5. L'action de la pièce triée sur le capteur …… provoque ……
+  - Signaux : début : signal logique …… ; fin de tâche : signal logique …… ; initialisation : signal logique ……
+  - Choix : préactionneurs :- ; capteurs : ……
+
+3. (p.109) Pour le GRAFCET GCT, compléter les phrases suivantes par les termes convenables — **GRAFCET de coordination (GCT)** (fig.10, identique à GCT de la fig.3) :
+   - Description : « Il …… les six tâches. C'est un GRAFCET coordinateur de tâches. »
+   - Signaux de coordination : * Lancement des tâches: …… * Fin de tâches : ……
+   - Choix technologique associé : * actionneurs :- * capteurs : ……
+
+4. (p.109) Compléter la modélisation du GRAFECT [sic] synchronisé (GRAFCET structure 2) — **figure 11** : à gauche bloc « GCT / GRAFCET de Coordination des tâches » ; barre haute « Lancement des tâches », trois flèches descendantes : X2 → [……] « GRAFCET de la tâche « Positionnement » » ; …… → [GT2] « GRAFCET de la tâche « Déplacement » » ; …… → [GT3, GT4, GT5, GT6] « GRAFCETs des tâches « Aiguillage » » ; barre basse « Fin de tâches » recevant X8 (positionnement), …… (déplacement), X13+X16+X19+X22 (aiguillage).
+
+5. (p.110) Compléter les phrases par l'un des termes proposés afin de conclure sur la méthode générale de synchronisation entre le GCT et les GT. **Termes proposés :** réceptivité; s'initialiser; coordinateur; pilotage; supplémentaire; signaler; achevé; première; enchaîne.
+
+> ■ La synchronisation entre les GRAFCETs tâches nécessite l'ajout d'un autre GRAFCET appelé **GRAFCET de coordination tâche** permettant leur ……
+> ■ Le GRAFCET tâche attend à sa …… transition qu'une (ou plusieurs) étape du GRAFCET …… soit active pour enclencher son exécution.
+> ■ Une fois enclenché, le GRAFCET tâche …… ses étapes sans rien de particulier.
+> ■ Quand le traitement du GRAFCET tâche est terminé, une étape …… sans action reste active pour …… au GRAFCET coordinateur que le traitement est ……
+> ■ L'état logique de cette étape est utilisé dans une …… du GRAFCET coordinateur pour qu'il puisse prendre en compte l'achèvement de la tâche.
+> ■ L'évolution du GRAFCET coordinateur permet au GRAFCET tâche de …… pour un prochain traitement.
+
+##### Activité 2 — Situation déclenchante : robot (p.110–115)
+
+**J'observe l'objet d'apprentissage (p.110)** :
+
+> Le système robot (figure 12) est inspiré d'une application industrielle réelle. Il est commandé par un ordinateur via le logiciel EDUGRAF. Ce logiciel est conçu pour la simulation et l'implantation de GRAFCETs.
+> Ce système est destiné à effectuer le transfert des pièces entre les zones A et B.
+> Il possède 5 degrés de liberté:
+> Le bras : tourner, monter et descendre, avancer et reculer ;
+> La main : tourner, fermer et ouvrir.
+> Deux structures de GRAFCETs peuvent décrire le fonctionnement du robot.
+
+**Figure 12** : photo — compresseur, maquette robot sous carter avec zones A (droite) et B (gauche), bureau avec unité centrale, écran EDUGRAF et imprimante. QR « Aide à l'activité 2 », « Vidéo2 TH3_seq2 ».
+
+**Figure 13 — structure 1 : GRAFCET classique « GRAFCET PC » (p.111)**
+
+| Étape | Actions | Commentaire | Réceptivité suivante |
+|---|---|---|---|
+| 0 (initiale) | — | | SB1.SQA |
+| 1 | YV4 | Avance du bras | SQ5 |
+| 2 | YV4, YV3 | Descente du bras | SQ4 |
+| 3 | YV4, YV3, YV5 | Fermeture pince | SQ9 |
+| 4 | YV4, YV5 | Montée du bras | SQ3 |
+| 5 | YV4, YV5, 1YV2 | Déplacement de A vers B | SQ2 |
+| 6 | YV4, YV5, YV3 | Descente du bras | SQ4 |
+| 7 | YV4, YV5, YV3 | Attente | SB2 |
+| 8 | YV4, YV3 | Ouverture pince | SQ10 |
+| 9 | YV4 | Montée du bras | SQ3 |
+| 10 | — | Recul du bras | SQ6 |
+| 11 | 1YV1 | Déplacement de B vers A | SQ1 → étape 0 |
+
+**Figure 14 — structure 2 : GRAFCET synchronisé, GRAFCET de coordination GCT (p.111)** (étape 0 initiale)
+
+0 —(SB1.SQA)→ 1 « Avance du bras » —(X14)→ 2 « Descente du bras » —(X18)→ 3 « Fermeture pince » —(X23)→ 4 « Montée du bras » —(X20)→ 5 « Déplacement de A vers B » —(X28)→ 6 « Descente du bras » —(X18)→ 7 « Attente » —(SB2)→ 8 « Ouverture pince » —(X25)→ 9 « Montée du bras » —(X20)→ 10 « Recul du bras » —(X12)→ 11 « Déplacement de B vers A » —(X30)→ 0.
+
+**Figure 15 — GRAFCETs tâches (p.112)** (chacun boucle sur son étape initiale)
+
+| GRAFCET | Évolution |
+|---|---|
+| GT1 : Avance/Recul du bras | **12** —(X1 « Avance du bras »)→ 13 [YV4] —(SQ5)→ 14 [YV4] —(X10 « Recul du bras »)→ 15 —(SQ6)→ 12 |
+| GT2 : Descente/Montée du bras | **16** —(X2+X6 « Descente du bras »)→ 17 [YV3] —(SQ4)→ 18 [YV3] —(X4+X9 « Montée du bras »)→ 19 —(SQ3)→ 20 —(X5+X10)→ 16 |
+| GT3 : Fermeture/Ouverture pince | **21** —(X3 « Fermeture pince »)→ 22 [YV5] —(SQ9)→ 23 [YV5] —(X8 « Ouverture pince »)→ 24 —(SQ10)→ 25 —(X9)→ 21 |
+| GT4 : Déplacement de A vers B | **26** —(X5 « Déplacement de A vers B »)→ 27 [1YV2] —(SQ2)→ 28 —(X11 « Déplacement de B vers A »)→ 29 [1YV1] —(SQ1)→ 30 —(X0)→ 26 |
+
+**Travail demandé (p.112)** :
+
+> En utilisant le logiciel EDUGRAF, ouvrir, un par un, les deux fichiers des deux structures 1 et 2, puis faire fonctionner le robot et observer le fonctionnement en temps réel. Quelles conclusions tirez-vous?
+
+(2 lignes `……`, QR « Guide Edugraf »)
+
+> **Problématique :** Comment deux structures différentes de GRAFCETs aboutissent à un même fonctionnement ? (p.112)
+
+1. (p.112) Compléter par les termes `élémentaires ; le dialogue ; rôle ; plusieurs ; structure 2.` — mêmes quatre questions à trous qu'à l'activité 1.
+
+**Idée n°1 (p.112)** — tableau :
+
+| GRAFCET | | Tâche associée |
+|---|---|---|
+| Structure 1 : GRAFCET classique | | - Avancer/Reculer bras. - Descendre/Monter bras. - Fermer/Ouvrir pince. - Déplacer la base de A vers B ou de B vers A. |
+| Structure 2 : GRAFCET synchronisé | GCT | Coordonner entre les GRAFCETs GT1 ,..., GT4. |
+| | …… | Avancer/Reculer bras. |
+| | GT2 | …… |
+| | …… | Fermer/Ouvrir pince. |
+| | …… | Déplacer la base de A vers B ou de B vers A. |
+
+**Idée n°2 (p.113)** : mêmes quatre questions comparatives qu'à l'activité 1. Hypothèse à trous :
+
+> Le GRAFCET …… est un GRAFCET décomposé en cinq GRAFCETs élémentaires. Chaque GRAFCET est facile à lire, à déchiffrer, à traduire en un …… et à implanter dans un API (par exemple). Il facilite aussi le repérage et l'intervention immédiate en …… de l'un des sous-systèmes.
+
+2. (p.113–114) Compléter pour chaque tâche, la description, les signaux de commande et le choix technologique associé (GRAFCETs figures 16 à 19, reprises de la figure 15).
+
+- **Tâche Avance/Recul du bras (GT1)** (p.113, fig.16)
+  - Description : « Avance et recul du bras par le …… commandé par le …… ……
+  - Signaux : * X1 pour …… et X10 …… * …… : information fin d'avance. * …… : initialisation de la tâche.
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche Descente/Montée du bras (GT2)** (p.113, fig.17)
+  - « Descente et montée du bras par le …… commandé par le distributeur monostable ……
+  - Signaux : * X2 ou X6 pour …… et X4 ou X9 …… * …… : information fin de la descente. * …… : information fin de la montée. * …… : initialisation de la tâche.
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche Fermeture/Ouverture pince (GT3)** (p.114, fig.18)
+  - « Fermeture et ouverture de la pince par le …… commandé par le distributeur ……
+  - Signaux : * X3 pour …… de la pince et X8 pour …… de la pince. * …… : information fin de la fermeture. * …… : information fin de l'ouverture. * …… : initialisation de la tâche.
+  - Choix : préactionneurs : …… ; capteurs : ……
+- **Tâche déplacement de la base (GT4)** (p.114, fig.19)
+  - « Déplacement de la base par le …… commandé par le distributeur……
+  - Signaux : * X5 pour le déplacement de la base de …… et X11 pour le déplacement de la base de …… * …… : information fin du déplacement de A vers B. * …… : information fin du déplacement de B vers A. * …… : initialisation de la tâche.
+  - Choix : préactionneurs : …… ; capteurs : ……
+
+3. (p.114) Compléter, pour le GCT, les phrases — **GRAFCET de coordination de tâches (GCT)** :
+   - Description : « Il …… les quatre tâches. C'est un GRAFCET coordinateur de tâches. »
+   - Signaux de coordination : * Lancement des tâches: …… * Fin de tâches : ……
+   - Choix technologique associé : * actionneurs : - * capteurs et boutons du pupitre: ……
+
+4. (p.115) La **figure 20** reproduit le GCT de la figure 14. Compléter la modélisation du GRAFECT [sic] synchronisé (structure 2) — **figure 21** : GCT à gauche ; barre « Lancement des tâches » avec 4 flèches : X1 / …… → GT1 « Avance/Recul » ; X2 + X6 / …… → [……] « Descente/Montée » ; …… / …… → GT3 « Fermeture/Ouverture » ; …… / …… → GT4 « Déplacement de la base » ; barre « Fin de tâches » : X12 / …… (GT1) ; …… / …… pour les trois autres.
+
+##### Activité 3 — Mode de sécurité du robot (p.116–117)
+
+Photo p.116 : capteur **BS** (bouton poussoir actionné par le capot) monté sur le montant du carter.
+
+1. Mettre le robot en marche.
+   - 1.1. Au cours de son fonctionnement normal, ouvrir le capot et décrire le comportement du système. Texte à trous : « L'ouverture du capot libère le bouton poussoir (**BS**) provoquant ainsi la coupure totale de l'énergie …… et de l'énergie …… Le robot revient immédiatement à une position bien déterminée « position vide ou assise ». »
+   - 1.2. Laisser le capot ouvert et appuyer sur le bouton départ cycle **SB1**. Que remarque-t-on ? « Le robot reste …… dans sa position précédente. »
+   - 1.3. Fermer le capot. Que remarque-t-on ? « Le robot se …… et prend la position …… décrite par le cahier des charges. »
+   - 1.4. Déduire l'intérêt du bouton BS. « Le bouton poussoir (BS) est un bouton de ……, il assure la sécurité des …… et des ……. »
+2. En se référant à « Aide à l'activité 3 » (QR), compléter les GRAFCETs de sécurité GS (figure 22), de conduite GC (figure 23) et l'équation de la réceptivité **R01** du GCT (figure 24).
+
+**Figure 22 — GRAFCET de sécurité (GS)** (p.116) :
+- Étape **0** (initiale), deux cases d'action : « GC {10} » et « …… » — commentaire « Forçage en situation initiale » (la source écrit `GC {10}` sans le préfixe `F/`).
+- Transition 0→1 : $\overline{BS}$.
+- Étape 1 : « Lancement du GRAFCET de conduite GC ».
+- Transition 1→0 : …… « Défaillance ».
+
+**Figure 23 — GRAFCET de conduite (GC)** (p.117) :
+
+| Étape | Action / commentaire | Transition(s) de sortie |
+|---|---|---|
+| 10 (initiale) | — | …… → 11 |
+| 11 | « Maintenance » | Acq → 12 |
+| 12 | [……] action conditionnée par $\overline{SQ1}$, « Mise de la PO en état initial » | CI.(M/A).DP → 13 |
+| 13 | « Arrêt en état initial » | divergence en OU : Aut.Dcy → 14 ; Man → 15 |
+| 14 | « Lancement du GCT » | …… → 13 |
+| 15 | « Mode de vérification » | Acq → 12 |
+
+**Légende (p.117)** verbatim :
+
+> Acq : Bouton d'acquittement permettant de réinitialiser une ou plusieurs étapes actives du GRAFCET.
+> CI : Conditions initiales.
+> SB1 : Bouton de départ cycle.
+> Aut : Mode automatique.
+> Man : Mode manuel.
+> M/A : Interrupteur d'alimentation ou de coupure de l'énergie électrique.
+> DP : Dispositif d'alimentation en énergie Pneumatique.
+
+**Figure 24 — GCT** (p.117) : étape **20** (initiale) —( ……SB1.SQA « R01 » )→ 21 « Avance du bras » → … (pointillés) … → **32** « étape de synchronisation fin des tâches » —(……)→ 20.
+
+**Figure 25** : photos — interrupteur **M/A** (ON/OFF, à côté de la prise secteur et de l'USB) ; dispositif **DP** (manodétendeur-filtre et vanne pneumatique).
+
+##### Activité 4 — Programmation d'un GRAFCET synchronisé (p.118–119)
+
+1. « En se référant à "Aide à l'activité 1" et à la figure 26, compléter le programme ci-dessous correspondant au GRAFCET synchronisé (structure 2 page 105). » (p.118)
+
+**Figure 26 — schéma de simulation** :
+- **PIC16F876A** : broches 9 OSC1/CLKIN, 10 OSC2/CLKOUT, 1 MCLR/Vpp/THV. Sorties : RB0 (21) → YV1 ; RB1 (22) → KA1 ; RB2 (23) → YV2 ; RB3 (24) → YV3 ; RB4 (25) → YV4 ; RB5–RB7 libres. Entrées : RC0 (11) ← SB1 ; RC1 (12) ← SQ1 ; RC2 (13) ← SQ6 ; RC3 (14) ← SQ5 ; RC4 (15) ← SQ4 ; RC5 (16) ← SQ3 ; RC6 (17) ← SQ2 ; RC7 (18) ← SQ13.
+- **Partie opérative dessinée** : magasin G1 avec capteur SQ1 ; vérin poussoir (fins de course SQ6 / SQ5) sur distributeur YV1 ; portique de détection avec SQ2, SQ3, SQ4 ; goulottes G2–G5 ; trois vérins d'aiguillage (SQ8/SQ7, SQ10/SQ9, SQ12/SQ11) sur distributeurs YV2, YV3, YV4 (commande électrique, rappel par ressort) ; capteur SQ13 en bout de convoyeur ; moteur M du convoyeur commandé par le contact du relais KA1 ; bouton poussoir SB1.
+
+**Programme (p.118–119)**, recopié avec ses pointillés :
+
+```c
+sbit SB1 at RC0_bit; sbit SQ1 at RC1_bit;
+sbit SQ6 at RC2_bit; sbit SQ5 at RC3_bit;
+sbit SQ4 at RC4_bit; sbit SQ3 at RC5_bit;
+sbit SQ2 at RC6_bit; sbit SQ13 at RC7_bit;
+sbit YV1 at RB0_bit; sbit KA1 at RB1_bit;
+sbit YV2 at RB2_bit; sbit ..........................................;
+sbit YV4 at RB4_bit;
+bit x1,x2,x3,x4,x5,x6,x7,x8,x9,x10,x11,x12,
+    x13,x14,x15,x16,x17,x18,x19,x20,........................;
+
+void tache1(){ // Tâche de positionnement (GT1)
+if(x5 && x2) {x5=0; x6=1;}
+if(x6 && SQ6) {x6=0; x7=1;}
+if(x7 && SQ5) {..........................................}
+if(.........................................) {x8=0; x5=1;}
+YV1=x6;
+          }
+void tache2(){ // Tâche de déplacement (GT2)
+if(x9 && x3) {............................................}
+if(.....................................) {x10=0; x9=1;}
+KA1=.............;
+          }
+void tache3(){ //Tâche d'aiguillage de la pièce de type 1 (GT3)
+if(x11&&x4 && SQ4&&(!SQ2)&&(!SQ3)) {x11=0; x12=1;}
+if(............................................) {x12=0; x13=1;}
+if(x13 && x1) {....................................}
+YV2=x12;
+          }
+void tache4(){ // Tâche d'aiguillage de la pièce de type 2 (GT4)
+if (x14&&x4&& SQ4&&(!SQ2)&&SQ3) {x14=0; x15=1;}
+if (x15 && SQ13) {x15=0; x16=1;}
+if (x16 && x1) {x16=0; x14=1;}
+YV3=...............................;
+          }
+void tache5(){ //Tâche d'aiguillage de la pièce de type 3 (GT5)
+if (x17&&x4&&SQ4&&SQ2&&(!SQ3)) {...........................................}
+if (x18 && SQ13) {x18=0; x19=1;}
+if (.................................................) {x19=0; x17=1;}
+YV4=x18;
+          }
+void tache6(){ // Tâche d'aiguillage de la pièce de type 4 (GT6)
+if (.........................................................................................) {x20=0; x21=1;}
+if (x21 && SQ13) {x21=0; x22=1;}
+if (x22 && x1) {................................................}
+          }
+
+void main() {
+TrisB=0x00; TrisC=0x..................;
+PortB=0;
+x1=.........; x2=0; x3=0; x4=0; x5=.........; x6=0; x7=0; x8=0;
+x9=.........; x10=0;
+x11=.........; x12=0; x13=0; x14=.........; x15=0; x16=0;
+x17=.........; x18=0; x19=0; x20=.........; x21=0; x22=0;
+
+while (1) {
+// GRAFCET de coordination (GCT)
+if (x1 && SB1 && SQ1) {x1=0; x2=1;}
+if (..............................................) { x2=0; x3=1;}
+if (x3 && x10) { x3=0; x4=1;}
+if (x4 && (x13||x16||...................................................)) {x4=0;x1=1;}
+
+tache1(); // Appel tâche de positionnement (GT1)
+tache2(); // ........................................................................
+tache3(); // Appel tâche d'aiguillage de la pièce de type 1 (GT3)
+tache4(); // Appel tâche d'aiguillage de la pièce de type 2 (GT4)
+tache5(); // Appel tâche d'aiguillage de la pièce de type 3 (GT5)
+tache6(); // Appel tâche d'aiguillage de la pièce de type 4 (GT6)
+}
+}
+```
+
+2. « Saisir le programme précédent à l'aide du compilateur MikroC puis simuler son fonctionnement à l'aide d'un logiciel de simulation. » (p.119)
+
+##### Résumé (p.120–121) — transcription intégrale
+
+**1 Dialogue entre GCT et GT** (p.120)
+
+> - Une tâche démarre suite à un ordre provenant d'un GRAFCET de niveau supérieur. Elle s'exécute de manière autonome et elle envoie une réponse lorsqu'elle prend fin.
+> - Le dialogue entre GRAFCET de coordination et GRAFCET tâche est basé sur le principe suivant:
+> Appel (1) → Exécution (2) → Réponse (3) → Initialisation (4)
+
+**Figure (p.120)** : à gauche « GRAFCET de coordination : GCT » — étape 1, transition X14, étape 2, suite en pointillés. À droite « GRAFCET tâche : GT » — étape initiale 10 (« étape initiale de la Tâche »), transition X1 (« Condition de lancement de la tâche : signal logique X1 =1 »), étape 11, …, étape 14, transition « $\overline{X1}$ ou X2 » (« Condition de fin de la tâche : l'ordre provient de GCT »), retour à 10. Flèches : (1) « Appel — Ordre : début de la Tâche » (étape 1 → transition X1) ; (3) « Réponse — Information : fin de la Tâche » (étape 14 → transition X14) ; (4) « Initialisation — Ordre : fin de la Tâche » (étape 2 → transition de fin) ; (2) « Exécution » le long des étapes 11 à 14. Texte de la phase 2 :
+
+> "Description de la tâche : - Tâche en cours d'exécution. - Cette phase ne peut pas être contrôlée par le GCT. - Seule le GRAFCET de sécurité peut contrôler cette phase."
+
+(`Seule le` [sic])
+
+> "Tâche d'attente d'une réponse, elle envoie une information logique X14 au GCT "
+
+(sic : la phrase désigne l'étape 14, d'attente.)
+
+**2 Hiérarchisation** (p.120–121)
+
+> L'émission d'un ordre de forçage d'un GRAFCET sur un autre implique une hiérarchie entre ces deux GRAFCETs.
+> - Le premier GRAFCET est appelé GRAFCET de surveillance ou de sécurité (GS). Il gère l'énergie sur la P.O et les procédures de sécurité.
+> - Le second GRAFCET est appelé GRAFCET de conduite (GC). Il gère les modes de marche et d'arrêt.
+
+**Schéma de hiérarchie** : quatre blocs empilés — **GS** « /* Niveau SURVEILLANCE — Gestion de l'énergie sur la P.O. */ » ; flèche « /* ordre sans forçage » vers **GC** « /* Niveau CONDUITE — Gestion de modes de marches et d'arrêts */ » ; « /* coordination sans forçage » vers **GCT** « /* Niveau PRODUCTION — Coordination des tâches de la production */ » ; « /* coordination sans forçage » vers **GT** « /* Tâches */ ». Flèches en pointillés « /* ordres de forçage */ » : de GS vers GC, GCT et GT ; de GC vers GCT.
+
+> - Le GRAFCET (GS) est hiérarchiquement supérieur au GRAFCET (GC).
+> - Le GRAFCET (GC) est hiérarchiquement supérieur au GRAFCET (GCT).
+> - Le GRAFCET (GS) force le GRAFCET (GC) mais (GC) ne peut pas forcer (GS).
+> - Le GRAFCET (GS) force (GC) et (GCT).
+> - (GC) force (GCT) mais (GCT) ne peut forcer ni (GC) ni (GS). (p.121)
+
+**3 Exemple : GRAFCET de sécurité (GS)** (p.121)
+
+GRAFCET : étape initiale 0 avec deux actions de forçage « GC {10} » et « GCT {20} » (« situation de forçage ») —($\overline{ARU}$)→ étape 1 —(ARU)→ retour à 0.
+
+> - Lorsque l'étape 0 est active, les GRAFCETs de conduite (GC) et de coordination de tâches (GCT) sont forcés en situation initiale : les étapes 10 et 20 respectivement des GRAFCETS de conduite (GC) et de coordination de tâches (GCT) sont forcées à un. Le système enchaîne ses actions normalement (marche automatique du système) si le bouton ARU n'est pas enfoncé ($\overline{ARU}$ = 1).
+> - En cas de défaillance et lorsque le bouton d'arrêt d'urgence (ARU ) est actionné (ARU = 1), l'étape 0 du GRAFCET de sécurité est réactivée et les GRAFCETs de conduite (GC) et de coordination de tâches (GCT) sont forcés en situation initiale.
+> - Après réparation ou maintenance et déverrouillage de "ARU", le système enchaîne ses actions ( l'étape 1 du (GS) est active ).
+
+**4 Arrêt d'urgence** (p.121)
+
+> L'arrêt d'urgence provoque une mise hors énergie des actionneurs, l'arrêt immédiat de tout processus en cours.
+
+Tableau à trois colonnes illustrées : « bouton poussoir d'arrêt d'urgence avec clé. » (boîtier jaune, coup-de-poing rouge « EMERGENCY STOP », clés) ; « Bouton d'arrêt d'urgence sur un tableau de commande. » (photo) ; « Symbole électrique du bouton d'arrêt d'urgence. » (contact à ouverture commandé par un coup-de-poing à accrochage). QR « Evaluation TH3_seq2 ».
+
+##### Je réalise mon projet (p.122)
+
+> Remarque : Les projets proposés sont à titre indicatif. Les élèves peuvent choisir leurs propres projets ou bien l'enseignant peut fournir des projets.
+
+« **Réalisation d'une carte de commande du monte charge à base d'un microcontrôleur 16F84A** (programmation en MikroC d'un GRAFCET synchronisé) ». Figures : photo du monte-charge ; photo de la carte (repères RL-MON, RL-DES, MON, COM, DES) et typon (« Carte de commande et typon »).
+
+**Schéma de simulation de la carte de commande du monte charge** :
+- PIC16F84A : 16 OSC1/CLKIN, 15 OSC2/CLKOUT, 4 MCLR. RA0 (17) → LED verte MON (R1 = 220) et entrée 1B du ULN2003A ; RA1 (18) → LED rouge DES (R2 = 220) et 2B ; les deux résistances à la masse. RA2 (1) ← E2 ; RA3 (2) ← E1 ; RA4/T0CKI (3) ← E0 (capteurs d'étage). RB0/INT (6) libre ; RB1 (7) ← CY1 ; RB2 (8) ← CY2 ; RB3 (9) ← CY3 ; RB4 (10) ← MAN-AUTO ; RB5 (11) ← AE0 ; RB6 (12) ← AE1 ; RB7 (13) ← AE2.
+- ULN2003A : COM (9) au 12 V ; 1C (16) → bobine RL-MON ; 2C (15) → bobine RL-DES ; 3B–7B / 3C–7C non utilisés.
+- Moteur Mt entre les communs des deux contacts inverseurs de RL-MON et RL-DES ; chaque inverseur commute entre 12 V et la masse (au repos : masse).
+- Monte-charge dessiné avec moteur Mt en tête et capteurs E0, E1, E2 (cabine en E0).
+
+##### Grille d'auto-évaluation (p.123) — « Thème3_Seq 2 »
+
+Degrés : 5 Excellent (98 %), 4 Très bien (85 %), 3 Passable (50 %), 2 Insuffisant (35 %), 1 faible (15 %).
+- **CD 1.5: Résoudre un problème de logique séquentielle.** J'ai réussi à faire une description optimale d'un système technique en fonctionnement par un GRAFCET synchronisé.
+- **CD 2.5 : Réaliser un montage à base de circuits séquentiels et analyser le fonctionnement.** j'ai réussi à mettre en œuvre un circuit séquentiel. / J'ai réussi à piloter un système technique par un GRAFCET au moyen d'un logiciel approprié ou par une carte programmée.
+- **CD 3.5 : Lire et décoder le schéma du circuit de commande d'un système séquentiel et en rendre compte.** J'ai réussi à traduire un cahier des charges fonctionnel en un GRAFCET synchronisé.
+- **Les compétences de vie et les éducations à…** : J'ai coopéré d'une manière active avec les membres du groupe. / J'ai développé souvent mon esprit critique dans des situations de débat autour du choix d'une solution. / j'ai argumenté à chaque fois mes réponses à l'enseignant ou à mes collègues. / J'ai respecté les règles de sécurité mentionnées pendant toutes les manipulations. / J'ai bien travaillé avec les autres en comprenant et en respectant leur diversité. / J'ai appris à prendre les décisions d'une manière efficace. / J'ai exprimé mes idées d'une manière claire, courte et dans un langage adapté à mes différents interlocuteurs.
+
+##### Bornes de scope observées (séquence 2)
+
+**INCLUS** : GRAFCET classique vs synchronisé sur un même cahier des charges (p.104–105, 110–112) ; GRAFCET de coordination de tâches (GCT) et GRAFCETs tâches (GT), signaux de lancement / fin / initialisation par variables d'étape Xi (p.105–115, résumé p.120) ; choix préactionneurs/capteurs par tâche ; divergence en OU dans la structure classique (p.105) et dans le GC (p.117) ; mode de sécurité, GS et GC, forçage `GC {10}`, `GCT {20}`, hiérarchie GS > GC > GCT > GT (p.116–117, 120–121) ; arrêt d'urgence (p.121) ; modes Aut / Man (p.117) ; traduction d'un GRAFCET synchronisé en MikroC (une fonction par tâche, variables bit d'étape) (p.118–119) ; EDUGRAF, simulation.
+
+**EXCLU (constaté)** : pas de cours théorique sur les règles d'évolution ni sur la syntaxe normalisée `F/` du forçage ; pas de divergence en ET ni d'étapes d'attente formalisées autrement ; pas de macro-étapes, d'encapsulation, de GEMMA ; pas de temporisations ni de compteurs dans cette séquence ; pas de programmation Ladder/API (l'API n'est que cité).
+
+**Incertitudes / points à signaler** : « GRAFECT » [sic] (p.109, p.115) ; `GC {10}` sans préfixe `F/` (p.116, p.121) ; résumé p.120 : « Seule le GRAFCET de sécurité » [sic] ; la figure p.120 note la fin de tâche « $\overline{X1}$ ou X2 ».  Numérotation des étapes différente entre les activités : GCT 0–11 et tâches 12–30 (p.111–115), puis GS 0–1, GC 10–15, GCT 20–32 (p.116–117).
+
+### Thème 4 — Amplificateurs linéaires intégrés (fonction TRAITER, p.124–157)
+
+#### Ouverture du thème (p.124)
+
+> Le thème "Amplificateur linéaire intégré" permettra aux apprenants d'approfondir leurs savoirs relatifs à l'étude des Amplificateurs Linéaires Intégrés, d'enrichir, davantage, leurs habiletés relatives à la conception, la réalisation et l'étude des circuits à base d'A.L.I en vue de résoudre un problème de traitement et de transmission des signaux.
+
+**COMPOSANTES DES COMPÉTENCES DISCIPLINAIRES ATTENDUES** :
+> CD 1.8 — Concevoir ou choisir un montage à base d'A.L.I en réponse à un besoin.
+> CD 2.8 — Réaliser un montage ou une carte électronique à base d'A.L.I et analyser son fonctionnement.
+> CD 3.8 — Lire et représenter le schéma électronique d'une carte de commande à base d'A.L.I et en rendre compte.
+
+**COMPÉTENCES DE VIE VISÉES** : Résolution de problèmes. Esprit critique. Communication.
+
+**AMPLIFICATEURS LINÉAIRES INTÉGÉRS** [sic] :
+1. **Prérequis** : encadré VIDE dans le manuel (vérifié au zoom).
+2. **Savoirs et savoir-faire nouveaux** : * Amplificateur Linéaire Intégré : Présentation. Caractéristiques. Opérateurs analogiques. Comparateur à hystérésis. Applications.
+3. **Conditions matérielles nécessaires** : Logiciels. Cartes de traitement des signaux. Maquettes didactiques. Oscilloscope. G.B.F. Alimentation stabilisée.
+4. **Critères d'évaluation** : Identification correcte d'un montage à base d'A.L.I. Mise en oeuvre réussie d'un montage à base d'A.L.I. Analyse pertinente des données d'un montage à base d'A.L.I. Solution du problème correcte et optimale. Prise de décision efficace. Respect total des règles de communication.
+
+**Contenu du thème 4 (p.125)** : situation déclenchante = Activité N°1 ; « J'observe, j'analyse la situation et je fixe un plan d'action et les étapes à suivre. » SÉQUENCE 1 : Amplificateur linéaire intégré — **Régime linéaire** : activités 2 à 7 ; **Régime saturé** : activités 8 à 12. CD1.8, CD2.8, CD3.8. Supports : ressources numériques, logiciels, microcontrôleurs, maquettes didactiques, ordinateurs, vidéoprojecteur, GBF, oscilloscope, alimentations stabilisées, fils de raccordement, etc. Intégration : « J'intègre mes acquis et je réalise mon P.C.E (Projet Commun Encadré). » QR : « Projet : Fabrication d'une enceinte Bluetooth », « Evaluation TH4 », « Cours TH4 ».
+
+#### Séquence 1 — Amplificateur linéaire intégré (p.126–157)
+
+##### Activité 1 — Situation déclenchante : enceinte Bluetooth (p.126–127)
+
+> Les enceintes Bluetooth (Figure 1) sont devenues aujourd'hui un moyen aisé et pratique de disposer d'un très bon son en toutes circonstances via la fonction Bluetooth d'un téléphone portable ou d'une tablette.
+> Une fois le module Bluetooth est connecté à une tablette ou à un téléphone portable, l'enceinte Bluetooth amplifie le son pour écouter plus confortablement de la musique ou bien la radio. (p.126)
+
+> **Problématique :** Comment fabriquer ma propre enceinte Bluetooth? (p.126)
+
+- Figure 1 : photos d'enceintes du commerce (JBL, Bose…).
+- **Idée n°1** : constitution — figure 2 « Eléments de base d'une enceinte Bluetooth » : téléphone → signal Bluetooth → module Bluetooth, amplificateur audio (circuit **LM386**), batterie Li-ion, chargeur Li-ion, haut-parleurs. Figure 3 « Equipements d'une enceinte Bluetooth » : prise jack, module bluettoh [sic], interrupteur, batterie Li-ion, H.P gauche, amplificateur, H.P droite, chargeur Li-ion.
+- **Idée n°2 (p.127)** — figure 4, schéma de principe : « Entrée auxiliaire » et « Module Bluetooth » → « Amplificateur » → deux « Haut-parleurs » ; « Batterie Li-ion » alimente (DC POWER) le module, l'amplificateur et reçoit le « Chargeur Li-ion » (« Entrée USB »). QR « savoir plus Batterie (Li-ion) ».
+
+**J'analyse la situation — En petits groupes (p.127) :**
+
+1. Compléter par les termes : `œuvre ; amplification ; caractéristiques ; électronique.`
+   - Quel est le rôle de la fonction ……?
+   - Par quel composant …… peut-on réaliser cette fonction?
+   - Quelles sont les principales …… du composant qui assure la fonction amplification?
+   - Comment mettre en …… un montage amplificateur?
+2. Répondre (lignes `……`) :
+   - Quels sont les composants électroniques de base constituant une enceinte Bluetooth ?
+   - Pour bien écouter de la musique, peut-on connecter directement le module Bluetooth au haut-parleur ? pourquoi ?
+   - D'après la séquence vidéo, quelle est la solution adoptée par le constructeur de l'enceinte pour réaliser la fonction amplification ?
+
+##### Activité 2 — Étude de la fonction amplification (p.127–129)
+
+1. « Lancer le logiciel ISIS-demo et ouvrir le fichier « ALI_audio ». On obtient sur l'écran de l'ordinateur le schéma de montage à base du circuit intégré LM386 (figure 5). »
+
+**Figure 5 (p.128)** : source AUDIO → entrée e+ (tension **Ve** par rapport à la masse) ; entrée e− reliée à la masse par **R1 = 1 k** ; contre-réaction entre la sortie et e− par le potentiomètre **RV = 100 k** (réglé à 50 %, curseur relié à e−) ; alimentation +Vcc / −Vcc ; sortie **Vs** → haut-parleur (SPEAKER) relié à la masse ; oscilloscope : voie C sur Ve, voie D sur Vs.
+
+- 1.1. Lancer la simulation et visualiser Ve et Vs à l'oscilloscope.
+- 1.2. « Régler les sensibilités des voies C, D et de la base de temps (figure 7). On obtient les oscillogrammes représentés à la figure 6. » **Figure 7** : voie C = « 5 » (position V), voie D = 0.2 V, base de temps = 1m (ms). **Figure 6** : deux signaux audio de même forme, Vs (vert) d'amplitude à l'écran environ 1,8 fois celle de Ve (magenta), sans déphasage. [erreur source] Le « 5 » de la voie C est bien imprimé, repère sur la graduation 5 du côté V (confirmé au zoom, figures 6 et 7) : avec 5 V/div sur C et 0,2 V/div sur D, Vs serait environ 14 fois plus PETITE que Ve, ce qui contredit l'amplification demandée en 1.2.b et le montage (R1 = 1 k, RV = 100 k). Ne pas tirer d'amplification chiffrée de ces réglages.
+  - a. Comparer la forme des deux signaux : « Ve et Vs …… »
+  - b. Comparer les amplitudes, conclure : « L'amplitude de Vs est plus …… que l'amplitude de Ve. » « Le montage ainsi simulé a permis d'obtenir un signal de sortie …… grâce à l'utilisation d'un composant électronique **U1** appelé **Amplificateur Linéaire Intégré (A.L.I)**. »
+2. Compléter le paragraphe et le modèle fonctionnel avec : `faible ; l'amplitude ; amplifie ; amplifier; grande ; même ; faible amplitude.`
+   > « Le signal audio à l'entrée du circuit est de …… amplitude. Pour cela, on a besoin d'un circuit électronique appelé « ampli » ou amplificateur qui …… (augmente) …… de ce signal. D'où, à partir d'un signal électrique de ……, un amplificateur électronique reproduit le …… signal avec une amplitude plus ……
+   - **Figure 8 (p.129)** — modèle fonctionnel : bloc « …… » ; entrée « Signal électrique de faible amplitude » ; contrôles « Marche/arrêt » et « WE » ; sortie « Signal électrique amplifié » ; processeur « Amplificateur électronique ».
+3. Se référer à « Aide à l'activité 2 » (QR).
+   - 3.1. Compléter les deux symboles de l'A.L.I (**figure 9**) : symbole triangulaire (entrées + et −, deux broches d'alimentation, sortie) et symbole rectangulaire normalisé (triangle ▷ et ∞ imprimés ; repères des entrées à compléter) ; toutes les bornes et flèches de tension (vers la masse) sont en `……`.
+   - 3.2. Compléter : « Un A.L.I présente essentiellement : Une …… notée par ( e⁺ ) ; une entrée inverseuse notée par ( …… ) ; une …… notée par ( S ) ; une …… notée par ( +Vcc ); une polarisation négative notée par ( …… ). La polarisation de l'A.L.I peut être …… ou …… »
+   - 3.3. Préciser les régimes de fonctionnement d'un A.L.I : ……
+   - 3.4. Caractéristiques d'un A.L.I idéal, tableau à compléter :
+
+| $V_d = V_{e^+} - V_{e^-}$ (régime linéaire) | Ze | Zs | $i^+ = i^-$ | Ads |
+|---|---|---|---|---|
+| …… | …… | …… | …… | ∞ |
+
+##### Activité 3 — Les calculateurs et les opérateurs analogiques (p.130–134)
+
+**Calculateur analogique (p.130)** :
+
+> Un calculateur analogique (Figure 10) est constitué d'un ensemble de modules électroniques (et/ou électromécaniques) interconnectés pour modéliser un problème à résoudre. Il constitue un outil générique de résolution d'équations différentielles.
+> Son principe consiste à représenter les variables de ces équations par des tensions électriques et les opérateurs mathématiques par des opérateurs analogiques connectés conformément aux équations du système différentiel.
+> Les calculateurs analogiques sont souvent utilisés dans les systèmes de contrôle des moteurs pour effectuer des tâches de commande et de régulation en temps réel.
+
+(Figure 10 : photo d'un calculateur analogique.)
+
+**Exemple : Module de gestion thermique des batteries de véhicules électriques (p.130)** :
+
+> La température joue un rôle primordial dans l'efficacité et la sécurité des batteries. Pour cette raison, la batterie du véhicule est équipée d'un module de gestion thermique (figure 12), qui mesure d'une façon continue la température de la batterie à l'aide du capteur LM35 et intervient lorsqu'il est nécessaire pour maintenir cette température (Tbat ) entre deux valeurs limites Tmin=20°C et Tmax=40°C pour lesquelles la batterie fonctionne de manière optimale : 20°C < Tbat < 40°C.
+> Le capteur de température LM35 délivre à sa sortie une tension VLM proportionnelle à la valeur de la température de la batterie Tbat (exprimée en °C) : VLM= k.Tbat , avec k= 10 mV/°C.
+> Tensions de polarisation : Vcc = 12V et -Vcc = 0V.
+> On prend Vmin = 2V pour Tmin = 20°C et Vmax = 4V pour Tmax = 40°C.
+
+(Figure 11 : capteur LM35, boîtier à 3 pattes.)
+
+**Figure 12 (p.131) — module de gestion thermique** :
+- **U1 LM35** (capteur, alimenté 12 V, affiche 60.0), sortie VOUT = **VLM** → entrée + de U2.
+- **U2** (±12 V) : amplificateur non inverseur, **R1 = 1 k** (entrée − à la masse), **R2 = 9 k** (contre-réaction) ; sortie **VT**.
+- Pont diviseur 12 V — **R3 = 8 k** — **R4 = 2 k** — **R5 = 2 k** — masse : nœud R3/R4 = **Vmax**, nœud R4/R5 = **Vmin**.
+- **U3** (±12 V) : + = VT, − = Vmax → **Vs1** → **R6 = 5 k** → base de **Q1 2N2219** → bobine du relais **KA1 (12 V)** avec diode de roue libre **D3** ; contact KA1 alimentant la LED **D1** (rouge, « Voyant témoin (Refroidir batterie) ») + **R7 = 220**.
+- **U4** (±12 V) : + = Vmin, − = VT → **Vs2** → **R8 = 5 k** → base de **Q2 2N2219** → relais **KA2** (diode **D4**) ; contact KA2 → LED **D2** (verte, « Voyant témoin (Chauffer batterie) ») + **R9 = 220**.
+- ⚠ Le texte p.130 dit « −Vcc = 0V » alors que le schéma alimente U2, U3, U4 en ±12 V [incohérence de la source].
+
+« Simuler le montage de la figure 12 et conclure sur la fonction assurée par chaque circuit en complétant les phrases par les termes : comparer ; amplifier; Vmax; Vmin. » (p.131)
+- Le circuit U2 permet d'…… le signal d'entrée 10 fois : VT = 10.VLM ;
+- le circuit U3 permet de …… le signal VT à une tension de référence …… ;
+- le circuit U4 permet de …… le signal VT à une tension de référence …….
+
+**Les opérateurs analogiques (p.131)** :
+
+> Les opérateurs analogiques sont à base d'Amplificateurs Linéaires Intégrés (A.L.I). Associés à des éléments passifs linéaires ou non, les A.L.I (généralement les C.I µA741) ont été conçus pour effectuer des opérations mathématiques dans les calculateurs analogiques : ils permettent d'implémenter facilement les opérations mathématiques de base comme l'addition, la soustraction, l'intégration, la dérivation et d'autres. Par la suite, l'amplificateur opérationnel est utilisé dans bien d'autres applications comme la commande des moteurs, la régulation de tension, les sources de courants ou encore les oscillateurs.
+> Les principaux opérateurs analogiques, réalisés par un calculateur analogique, sont représentés à la figure 13 par leur montage et leur équation reliant la grandeur de sortie à la (aux) grandeur(s) d'entrée(s).
+
+**Figure 13 (p.132)** — « Modules d'un calculateur analogique à base du circuit intégré µA741 ou autres. »
+
+| Montage | Câblage | Équation imprimée |
+|---|---|---|
+| 1 | Ve —R1— e− ; R2 en contre-réaction ; e+ à la masse | $V_s = -\frac{R_2}{R_1}V_e$ |
+| 2 | Ve1 —R1— e−, Ve2 —R1— e− ; R2 en contre-réaction ; e+ masse | $V_s = -\frac{R_2}{R_1}(V_{e2}+V_{e1})$ |
+| 3 | e− à la masse par R1 ; R2 en contre-réaction ; Ve sur e+ | $V_s = (\frac{R_2}{R_1}+1)V_e$ |
+| 4 | Ve1 —R— e+, Ve2 —R— e+ ; e− à la masse par R et relié à la sortie par R | $V_s = V_{e2}+V_{e1}$ |
+| 5 | Ve1 —R1— e− ; R2 en contre-réaction ; Ve2 —R1— e+ ; R2 entre e+ et masse | $V_s = \frac{R_2}{R_1}(V_{e2}-V_{e1})$ |
+| 6 | courant Ie sur e− ; R2 en contre-réaction ; e+ masse | $V_s = -R_2 \cdot I_e$ |
+| 7 | Ve sur e+, Vref sur e− ; aucune contre-réaction ; ±Vcc | (voir ci-dessous) |
+| 8 | R1 entre masse et e+ ; R2 entre sortie et e+ ; Ve sur e− | (voir ci-dessous) |
+| 9 | Ve —R1— e+ ; R2 entre sortie et e+ ; e− à la masse | (voir ci-dessous) |
+
+Montages 7, 8, 9 : $V_s = +V_{cc}$ si Vd > 0 ; $V_s = -V_{cc}$ si Vd < 0.
+
+**En petits groupes (p.132–133) :**
+1. Déterminer l'opération réalisée par le µA741, avec les termes `amplification ; comparaison ; addition (somme) ; soustraction ; conversion.`
+
+| Montages | 1,3 | 5 | 4 | 2 | 6 | 7,8,9 |
+|---|---|---|---|---|---|---|
+| Opérations analogiques réalisées | …… | …… …… | …… | …… …… | …… | …… |
+
+2. Quelle est la différence entre les montages 3 et 8 ? « Montage 3 : …… Montage 8 : …… »
+3. Compléter le tableau (p.133) :
+
+| Type des boucles | contre-réaction R vers l'entrée − (dessin) | réaction R vers l'entrée + (dessin) | aucune liaison (dessin) |
+|---|---|---|---|
+| Numéro de montage | Montages : 1,2,3,4,5,6 | Montages : 8, 9 | Montage : 7 |
+| Sortie reliée à l'entrée (inverseuse, non inverseuse ou pas de liaison) | …… | …… | …… |
+| Fonctionnement en boucle (ouverte ou fermée) | …… | …… | …… |
+| Régime (linéaire ou saturé) | linéaire | …… | …… |
+
+**I- ÉTUDE DES OPÉRATEURS ANALOGIQUES (p.133)** :
+
+> Les appareils ci-dessous (figure 14) sont utilisés pour la suite des activités.
+> - Le Générateur Basse Fréquence (GBF) permet de délivrer des signaux triangulaires ou sinusoïdaux ou rectangulaires de fréquence variable appliqués aux entrées des A.L.I.
+> - L'oscilloscope permet de visualiser les signaux aux entrées et à la sortie de l'A.L.I.
+> - L'alimentation stabilisée permet d'alimenter les A.L.I par une tension continue symétrique ou asymétrique pour assurer leur polarisation.
+
+Figure 14 : photos alimentation stabilisée, GBF, oscilloscope. Figure 15 (p.134) : photo du banc câblé.
+
+##### Activité 4 — Étude du montage 1 (p.134–135)
+
+**1. Étude pratique**
+- 1.1. « A l'aide d'un logiciel de simulation, d'un simulateur ou d'une maquette, câbler le montage de la figure 16. On prendra : R1 = 1kΩ , R2 = 2kΩ et Ve : signal sinusoïdal d'amplitude 1V et de fréquence 250Hz. ±Vcc = ±12V. » **Figure 16** : GBF (Ve) —R1— e− ; R2 en contre-réaction ; e+ masse ; oscilloscope voie X sur Ve, voie Y sur Vs.
+- 1.2. Visualiser Ve et Vs à l'oscilloscope.
+- 1.3. Mesurer pour un instant donné : « Ve = …… , Vs = …… »
+- 1.4. Trouver la relation entre Vs et Ve : « Vs = …… »
+- 1.5. Déduire l'amplification en tension Av = Vs / Ve : ……
+- 1.6. « Le signal de sortie Vs est de même …… que le signal d'entrée Ve mais inversé et …… deux fois. » ; « Le signal de sortie Vs est en …… de phase par rapport à Ve. »
+- 1.7. Déduire le nom de ce montage : ……
+- 1.8. Représenter sur la **figure 17** l'oscillogramme de Vs (grille Ve(V), Vs(V) / t(ms), sinusoïde Ve déjà tracée, deux périodes, sans graduations chiffrées) et sur la **figure 18** la caractéristique de transfert Vs = f(Ve) (grille vierge, axes Ve(V), Vs(V)).
+- 1.9. « Faire augmenter l'amplitude de Ve de manière à avoir Vemax > 6V. Conclure. » ……
+
+**2. Interprétation et analyse** — « L'A.L.I est supposé parfait (idéal). » (**figure 19** : même montage 1)
+- 2.1. Établir l'expression de Vs en fonction de Ve, R1 et R2. ……
+- 2.2. En déduire Av = Vs/Ve en fonction de R1 et R2. ……
+- 2.3. Pour R1 = 1kΩ, R2 = 2kΩ, calculer Av. ……
+
+**3. Récapitulons les nouveaux savoirs (p.135)** :
+
+> Un montage à base d'A.L.I fonctionne comme un amplificateur inverseur :
+> - S'il fonctionne en régime …… ; - si le signal Ve est appliqué à l'entrée …… ; - si la valeur de Vs ne dépasse pas les tensions de saturation : …… < Vs < ……
+> Le montage est dit : amplificateur inverseur si R2 …… R1. Le montage est dit : inverseur si R2 …… R1. Le montage est dit : atténuateur si R2 …… R1.
+
+##### Activité 5 — Étude du montage 2 (p.136–137)
+
+**1. Étude pratique** : « Le montage 2 est obtenu en appliquant une deuxième tension sur l'entrée inverseuse du montage 1, comme l'indique la figure 20. On prendra : R1 = R2 = R = 1kΩ, Ve1 : signal sinusoïdal d'amplitude 1V et de fréquence 250Hz et Ve2 : signal sinusoïdal d'amplitude 2V et de même fréquence que Ve1, ±Vcc = ±12V. »
+- 1.1. Câbler le montage (**figure 20** : sources Ve2 et Ve1, chacune via une résistance R1 vers e− ; R2 en contre-réaction ; e+ masse ; oscilloscope A = Ve2, B = Ve1, C = Vs).
+- 1.2. Visualiser Ve1, Ve2, Vs.
+- 1.3. Mesurer : « Ve1 = ……, Ve2 = ……, Vs = …… »
+- 1.4. Relation : « Vs = …… »
+- 1.5. Nom du montage : ……
+- 1.6. Représenter l'oscillogramme de Vs (**figure 21** : grille Ve1(V), Ve2(V), Vs(V) / t(ms) ; Ve1 (bleu) et Ve2 (vert, amplitude double) tracées en phase, deux périodes).
+
+**2. Interprétation et analyse (p.137)** — A.L.I idéal ; **figure 22** (sommateur inverseur).
+- 2.1. « En appliquant la loi de Kirchhoff, établir l'expression de Vs en fonction de Ve1, Ve2, R1 et R2. » ……
+- 2.2. « Pour R1 = R2 = R, déduire l'expression de Vs en fonction de Ve1 et Ve2 et le nom du montage. » ……
+
+**3. Récapitulons les nouveaux savoirs (p.137)** :
+
+> Un montage à base d'A.L.I fonctionne comme un sommateur inverseur :
+> - S'il fonctionne en régime …… ; - si les deux signaux Ve1 et Ve2 sont appliqués à l'entrée …… ; - si la valeur de Vs ne dépasse pas les tensions de saturation: …… < Vs < …… - si les résistances utilisées ont la …… valeur.
+
+##### Activité 6 — Étude du montage 3 (p.137–138)
+
+- 1.1. Câbler le montage de la **figure 23** (Ve sur e+ ; e− : R1 à la masse, R2 vers la sortie ; ±Vcc ; oscilloscope X = Ve, Y = Vs). « On prend : R1 = 1kΩ , R2 = 2kΩ et Ve : signal sinusoïdal d'amplitude 1V et de fréquence 250Hz. »
+- 1.2. Visualiser Ve et Vs.
+- 1.3. « Ve = …… et Vs = …… »
+- 1.4. « Vs = …… » (relation entre Vs et Ve)
+- 1.5. « Av = Vs / Ve = …… »
+- 1.6. « Le signal de sortie Vs est de …… que le signal d'entrée Ve mais …… fois. » ; « Le signal de sortie Vs est en …… par rapport à Ve. »
+- 1.7. Nom du montage : ……
+- 1.8. Représenter Vs (**figure 24** : Ve sinusoïdale tracée, deux périodes, grille Ve(V), Vs(V) / t(ms)).
+
+**2. Interprétation et analyse (p.138)** — A.L.I idéal ; **figure 25** (montage 3).
+- 2.1. Par la loi de Kirchhoff, établir Vs en fonction de Ve, R1 et R2. ……
+- 2.2. En déduire Av = Vs/Ve en fonction de R1 et R2. ……
+- 2.3. « En se référant à la figure 12, vérifier l'expression de VT=f(VLM). » ……
+
+**3. Récapitulons** :
+
+> Un montage à base d'A.L.I fonctionne comme un amplificateur non inverseur : - S'il fonctionne en régime …… ; - si le signal Ve est appliqué à l'entrée …… ; - si la valeur de Vs ne dépasse pas les tensions de saturation : …… < Vs < ……
+
+##### Activité 7 — Étude du montage 4 (p.139–140)
+
+« Le montage 4 est obtenu en appliquant une deuxième tension sur l'entrée non inverseuse du montage 3, comme l'indique la figure 26. On prend : R1 = R2 = R = 1kΩ, Ve1 : signal sinusoïdal d'amplitude 1V et de fréquence 250Hz et Ve2 : signal sinusoïdal d'amplitude 2V et de même fréquence que Ve1, ±Vcc = ±12V. »
+- **Figure 26** : Ve2 et Ve1, chacune par R vers e+ ; e− : R à la masse et R vers la sortie ; oscilloscope A = Ve2, B = Ve1, C = Vs.
+- 1.1 câbler ; 1.2 visualiser ; 1.3 « Ve1 = …… , Ve2 = …… , Vs = …… » ; 1.4 « Vs = …… » ; 1.5 nom du montage …… ; 1.6 tracer Vs sur la **figure 27** (Ve1 amplitude 1 et Ve2 amplitude double tracées en phase).
+- **2.** « L'A.L.I est supposé parfait (idéal). En appliquant la loi de Kirchhoff, établir l'expression de Vs en fonction de Ve1 et Ve2. » (**figure 28**) ……
+- **3. Récapitulons (p.140)** :
+
+> Un montage à base d'A.L.I fonctionne comme un sommateur non inverseur : - S'il fonctionne en régime …… ; - si les deux signaux Ve1 et Ve2 sont appliqués à l'entrée …… ; - si la valeur de Vs ne dépasse pas les tensions de saturation: …… < Vs < …… - si les résistances utilisées ont la …… valeur.
+
+##### Activité 8 — Étude du montage 5 (p.140–141)
+
+- 1.1. Câbler la **figure 29** : Ve1 —R1— e− ; R2 en contre-réaction ; Ve2 —R1— e+ ; R2 entre e+ et masse ; oscilloscope A = Ve1, B = Ve2, C = Vs. « On prend : R1 = 1kΩ , R2 = 3kΩ , Ve1 : signal sinusoïdal d'amplitude 1V et de fréquence 250Hz et Ve2 : signal sinusoïdal d'amplitude 2V et de fréquence 250Hz. ±Vcc = ±12V. »
+- 1.2 visualiser ; 1.3 « Ve1 = …… , Ve2 = …… , Vs = …… » ; 1.4 « Vs = …… » ; 1.5 nom du montage …… ; 1.6 tracer Vs (**figure 30** : Ve1 et Ve2 en phase, amplitude de Ve2 double).
+- **2.** A.L.I idéal ; par la loi de Kirchhoff, établir Vs en fonction de Ve1, Ve2, R1 et R2 (**figure 31**). ……
+- **3. Récapitulons (p.141)** :
+
+> Un montage à base d'A.L.I fonctionne comme un amplificateur de différence : - S'il fonctionne en régime …… ; - si les deux signaux Ve1 et Ve2 sont appliqués l'un sur l'entrée …… et l'autre sur l'entrée non inverseuse. - si la valeur de Vs ne dépasse pas les tensions de saturation: …… < Vs < …… - si les résistances R1et R2 n'ont pas les …… valeurs .
+> Si R1 = R2, le montage est un ……
+
+(Notes : la page « Contenu » p.125 range l'activité 8 sous « Régime saturé » alors qu'elle traite un montage linéaire [incohérence de la source]. Le montage 6 (conversion courant-tension) de la figure 13 ne fait l'objet d'aucune activité : il ne revient qu'au résumé p.153.)
+
+**II- ÉTUDE DES COMPARATEURS (p.142)**
+
+##### Activité 9 — Étude du montage 7 (p.142–143)
+
+- 1.1. Câbler la **figure 32** : Ve (GBF) sur e+, Vref (source continue) sur e− ; ±Vcc ; oscilloscope A = Ve, B = Vref, C = Vs. « On prend : Ve : signal sinusoïdal d'amplitude 10V et de fréquence 250Hz et Vref : signal continu de valeur 5V. ±Vcc = ±12V. »
+- 1.2. Visualiser Ve, Vref, Vs.
+- 1.3. Tracer Vs(t) sur la **figure 33** (sinusoïde Ve, deux périodes, et droite Vref déjà tracées ; grille Ve(V), Vref(V), Vs(V) / t(ms), sans graduations chiffrées).
+- 1.4. « Déterminer graphiquement la valeur de Ve, notée par VB, pour laquelle la tension de sortie bascule de +12V à -12V ou inversement. » « Ve = VB = …… Que représente cette valeur? ……
+- 1.5. « Commenter l'allure de Vs en précisant sa valeur dans les cas suivants : si Ve > 5V alors Vs = …… ; si Ve < 5V alors Vs = …… ; si Ve …… 5V alors Vs bascule de +12V à -12V ou inversement. »
+
+- 1.6. « Déduire le tracé de la caractéristique de transfert Vs = f(Ve) sur le graphe de la figure 34. » (p.143 ; grille vierge, axes Ve(V), Vs(V))
+- 1.7. « Garder les mêmes tensions d'entrées Ve(t) et Vref. Polariser maintenant le circuit par une alimentation asymétrique (+12V, 0V). Représenter par une autre couleur la caractéristique de transfert Vs = f(Ve) sur le graphe de la figure 34. »
+
+**2. Interprétation et analyse (p.143)** — A.L.I idéal ; **figure 35** (Ve sur e+, Vref sur e−, Vd entre e+ et e−, ±Vcc).
+- 2.1. « Exprimer Vs en fonction de Vd et Ads. » Vs = ……
+- 2.2. « Sachant que Ads est toujours positive, discuter le signe de Vs » : Si Vd > 0 alors Vs …… ; Si Vd < 0 alors Vs ……
+- 2.3. « Exprimer Vd en fonction de Ve et Vref. » Vd = ……
+- 2.4. Compléter : Si Vref > Ve alors Vd …… et Vs = …… ; Si Vref < Ve alors Vd …… et Vs = …… ; Si Vref = Ve alors Vd …… et Vs bascule de +Vcc à -Vcc ou inversement.
+
+**3. Récapitulons (p.143)** :
+
+> L'A.L.I. fonctionne en régime …… car il n'ya pas de boucle de retour.
+> Le montage ainsi étudié compare la tension Ve appliquée à l'entrée …… à une tension de seuil (Vref). Il est alors appelé : …… non …… à simple ……
+> Si la tension Ve est appliquée à l'entrée inverseuse, le montage réalise un ……
+
+**4.** « En se référant au schéma du module de gestion thermique des batteries (figure 12), identifier le nom des montages à base des circuits U3 et U4. » U3 : …… ; U4 : ……
+
+##### Activité 10 — Étude du montage 8 (p.144–145)
+
+- 1.1. Câbler la **figure 36** : Ve sur e− ; e+ : R1 à la masse, R2 vers la sortie ; oscilloscope X = Ve, Y = Vs. « On prendra : R1 = 1kΩ , R2 = 2kΩ et Ve : signal sinusoïdal d'amplitude 8V et de fréquence 250Hz. ±Vcc = ±12V. »
+- 1.2 visualiser ; 1.3 tracer Vs(t) (**figure 37** : Ve tracée, deux périodes, repère « 4 » sur l'axe des tensions, amplitude 8 V).
+- 1.4. « Déterminer graphiquement les valeurs (Vh, Vb) de Ve pour lesquelles la tension de sortie bascule respectivement de +12V à -12V et inversement. » Vh = …… , Vb = …… ; « Que représentent ces valeurs? » ……
+- 1.5. « Si Ve croit de -8V à 8V alors Vs=+12V puis bascule à …… pour Ve = …… = …… » ; « Si Ve décroit de 8V à -8V alors Vs=-12V puis …… à +12V pour Ve = …… = …… »
+- 1.6. Tracer Vs = f(Ve) (**figure 38** : grille, repères 4 sur les deux axes).
+- **2.** A.L.I idéal (**figure 39** : Vd entre e+ et e−). 2.1 « Exprimer Vd en fonction de Ve, R1, R2 et Vs. » …… 2.2 « Pour quelle valeur de Vd, la tension Vs bascule de +Vcc à –Vcc ou inversement ? » …… 2.3 « Déduire les expressions des tensions de seuils Vh et Vb en fonction de R1, R2 et Vcc. » …… 2.4 « Pour R1 = 1kΩ , R2 = 2kΩ et Vcc = 12V, calculer les valeurs de Vh et Vb. » ……
+- **3. Récapitulons** :
+
+> L'A.L.I fonctionne en régime …… car la sortie est reliée à l'entrée non inverseuse. La tension Ve est appliquée à l'entrée …… Les deux tensions de seuils sont …… par rapport à zéro. Le montage ainsi étudié est appelé : ……
+
+##### Activité 11 — Étude du montage 9 (p.146–148)
+
+- 1.1. Câbler la **figure 40** : Ve —R1— e+ ; R2 entre sortie et e+ ; e− à la masse ; oscilloscope X = Ve, Y = Vs. « On prendra : R1 = 1kΩ , R2 = 3kΩ et Ve : signal sinusoïdal d'amplitude 8V et de fréquence 250Hz. ±Vcc = ±12V. »
+- 1.2 visualiser ; 1.3 tracer Vs(t) (**figure 41** : Ve tracée, repère « 4 »).
+- 1.4. Déterminer graphiquement Vh, Vb (« bascule respectivement de +12V à -12V et inversement ») : Vh = …… , Vb = …… ; « Que représentent ces valeurs? » [erreur source] Le « respectivement » est recopié du montage 8 : pour ce montage NON inverseur, Vs passe de -12V à +12V en Vh et de +12V à -12V en Vb (question 1.5 et résumé p.154).
+- 1.5. « Si Ve croit de -8V à 8V alors Vs = -12V puis bascule à +12V pour Ve = …… = …… » ; « Si Ve décroit de 8V à -8V alors Vs=+12V puis …… à -12V pour Ve = …… = …… »
+- 1.6. Tracer Vs = f(Ve) (**figure 42** : grille, repères 4).
+- **2.** A.L.I idéal (**figure 43**). 2.1 « Exprimer Vd en fonction de Ve, R1, R2 et Vs. » 2.2 « Pour quelle valeur de Vd, la tension Vs bascule de +Vcc à –Vcc ou inversement? » 2.3 « Déduire les expressions des tensions de seuils Vh et Vb en fonction de R1, R2 et Vcc. » 2.4 « Pour R1 = 1kΩ , R2 = 3kΩ et Vcc = 12V, calculer les valeurs de Vh et Vb. » (lignes ……)
+- **3. Récapitulons (p.148)** :
+
+> L'A.L.I fonctionne en régime …… car la sortie est reliée à l'entrée non inverseuse. La tension Ve est appliquée à l'entrée …… Les deux tensions de seuils sont …… par rapport à zéro. Le montage ainsi étudié est appelé : ……
+
+
+##### Activité 12 — Étude du montage astable (p.148–149)
+
+- 1.1. Câbler la **figure 44** : « On prend : R1 = 5kΩ, R2 = 10kΩ, C1=400nF et ±Vcc = ±12V. » Condensateur **C1 = 400 nF** entre e− et masse (tension **Vc**) ; **RV1 = 10 k** (potentiomètre monté en résistance variable) entre sortie et e− ; **R1 = 5 k** entre sortie et e+ ; **R2 = 10 k** entre e+ et masse ; oscilloscope B = Vc, C = Vs. La figure place −Vcc en haut et +Vcc en bas : ce n'est pas une erreur, le symbole est simplement retourné (entrée − en haut), comme U2 de la figure 12 (−12V en haut). ⚠ Confirmé au zoom : ici R1 est la résistance de réaction et R2 va à la masse, l'INVERSE du montage 8 (p.144–145) et du résumé p.155. Avec les repères de la figure 44, le rapport du pont est donc R2/(R1+R2) = 2/3, et NON R1/(R1+R2) = 1/3 : la figure 45 le confirme (Vc bascule à environ ±7 V pour Vs ≈ ±10,5 V). Ne jamais appliquer la formule du résumé p.155 aux valeurs de la figure 44 sans échanger R1 et R2.
+- 1.2. Visualiser Vc et Vs et vérifier les allures (figure 45).
+- 1.3. Compléter : « Le signal de la tension Vc(t) représente des …… et des …… successives du condensateur C : - Au moment de la charge du condensateur C, la tension Vs(t) est égale à …… - Au moment de la décharge du condensateur C, la tension Vs(t) est égale à …… » ; « Le signal de sortie Vs(t) est de forme …… et …… » (p.149)
+- 1.4. Déterminer graphiquement : Vh = …… ; Vb = …… ; TH = …… ; TL = …… ; T = ……
+- 1.5. « Manœuvrer le potentiomètre RV1, observer la variation du signal de sortie Vs(t) et conclure sur le rôle du potentiomètre dans le montage. » ……
+
+**Figure 45** (« ANALOGUE ANALYSIS ») : ordonnée de −15 à 15 (pas 5), abscisse 320m à 360m (pas 10m, en s). Vs (rouge) créneau entre environ +10,5 et −10,5 ; Vc (bleu) charges/décharges exponentielles entre environ +7 et −7. Le tracé commence vers 318 ms (avant la graduation 320m), avec Vc = 0 ; fronts de Vs lisibles vers 322 (↓), 328,4 (↑), 334,5 (↓), 340,9 (↑), 347 (↓), 353,3 (↑), 359,5 ms (↓) (lecture graphique approximative).
+
+**2. Récapitulons (p.149)** :
+
+> Un montage astable est un …… autonome qui délivre une tension périodique de forme …… Le mot astable veut dire qu'il n'y a pas d'état stable d'où l'alternance d'états hauts et d'états bas.
+> Un montage Astable est constitué d'un circuit capacitif et d'un comparateur …… à double …… polarisé par une alimentation symétrique. Les …… et …… successives du condensateur provoquent le changement de l'état de la sortie du comparateur. La tension de sortie du montage présente donc …… niveaux de tension : - Au moment de la charge du condensateur, la tension de sortie du montage est égale à …… - Au moment de la décharge du condensateur, la tension de sortie du montage est égale à ……
+
+##### Activité 13 — Solution programmée (Comparateur analogique) (p.150–151)
+
+**Solution programmée en utilisant le microcontrôleur 16F876A** (QR « Aide à l'activité 13 »)
+
+> On donne : - la fiche technique des comparateurs intégrés du microcontrôleur 16F876A (voir "Aide à l'activité 13"); - la description du fonctionnement du comparateur à programmer ; - le schéma de simulation à base d'un PIC16F876A (figure 46); - le programme incomplet en MikroC qui assure le fonctionnement de ce comparateur.
+> **1. Description** : Le comparateur analogique à programmer permet de comparer deux tensions analogiques : - La 1ère tension (Ue), appliquée à l'entrée non inverseuse VIN+ (broche RA2 du PIC), est une tension sinusoïdale d'amplitude 5V et de fréquence f = 250Hz. - La 2ème tension (Vref), appliquée à l'entrée inverseuse VIN- (broche RA1 du PIC), est une tension continue variable de 0 à 5V. La sortie du comparateur est récupérée sur la broche RA5 du PIC. Le mode de fonctionnement choisi : deux comparateurs indépendants avec sortie non inversée.
+
+- 2.1. Saisir sous ISIS-démo le montage **figure 46** : PIC16F876A ; Ue (Vmax = 5V ; f = 250Hz) sur RA2/AN2 ; potentiomètre 1 k (entre 5 V et masse, « 0 < Vref < 5V ») curseur sur RA1/AN1, avec voltmètre ; RA5/AN4/SS/C2OUT = Vs ; oscilloscope A = Ue, B = Vs, C = Vref.
+- 2.2. « En se référant à "Aide à l'activité 13", configurer le registre CMCON permettant de programmer le comparateur analogique désiré. »
+
+| Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
+|---|---|---|---|---|---|---|---|
+| C2OUT | C1OUT | C2INV | C1INV | CIS | CM2 | CM1 | CM0 |
+| …… | …… | …… | …… | …… | …… | …… | …… |
+
+- 2.3. Compléter le programme MikroC :
+
+```c
+void main()                  // Fonction principale
+{
+   TRISA=0x...............;  // Configurer PortA
+   CMCON=0x...............;  // Configurer le comparateur analogique
+   while (1)
+          {
+                             // Boucle vide infinie
+          }
+}
+```
+
+- 2.4. Simuler et visualiser Ue, Vref, Vs. 2.5. « Interpréter les résultats obtenus et déduire le nom du comparateur. » ……
+- 2.6. « Dans le but d'obtenir un comparateur inverseur à simple seuil sans modifier le schéma de simulation de la figure 46, donner la nouvelle valeur du registre CMCON. » CMCON = 0X……;
+- **3. Récapitulons** :
+
+> La solution programmée consiste à exploiter les comparateurs analogiques …… dans certains microcontrôleurs et développer un …… approprié. La configuration du registre …… est indispensable pour …… le mode de fonctionnement des comparateurs à utiliser.
+
+##### Résumé (p.152–155) — transcription intégrale
+
+(Titres courants « AMPLICATEURS LINÉAIRES INTÉGRÉS », « AMPLICATEUR LINÉAIRE INTÉGRÉ » [sic].)
+
+**1 Qu'est-ce qu'un amplificateur opérationnel ?** (p.152)
+
+> Un amplificateur opérationnel est un dispositif électronique permettant d'amplifier une différence de tension. Il est également appelé « Ampli Op » ou AOP, ou encore A.L.I, pour « Amplificateur Linéaire Intégré ».
+
+**2 Symboles d'un A.L.I**
+
+> Deux symboles sont généralement utilisés pour représenter un A.L.I :
+
+Symbole ① (triangle) et symbole ② (rectangle avec ▷ ∞), chacun avec : « Entrée non inverseuse » (+), « Entrée inverseuse » (−), « S Sortie », « Alimentation positive +V », « Alimentation négative -V ».
+
+**3 Brochage du circuit intégré µA741** (boîtier 8 broches)
+
+| Broche | Fonction |
+|---|---|
+| 1 | Offset |
+| 2 | Entrée inverseuse (E-) |
+| 3 | Entrée non inverseuse (E+) |
+| 4 | Alimentation négative (-V) |
+| 5 | Offset |
+| 6 | Sortie (S) |
+| 7 | Alimentation positive (+V) |
+| 8 | Non connectée (NC) |
+
+**4 Polarisation**
+
+| Polarisation symétrique (deux sources en série, point milieu à la masse) | Polarisation asymétrique (une source) |
+|---|---|
+| +V = +Vcc ; -V = -Vcc | +V = +Vcc ; -V = 0 |
+
+**5 Montages fondamentaux : Fonctionnement en régime linéaire** (p.153)
+
+> La sortie de l'A.L.I est reliée à l'entrée inverseuse : fonctionnement en boucle fermée avec réaction négative.
+
+| Nom et montage | Câblage (figure) | Équation |
+|---|---|---|
+| Amplificateur inverseur | Ve —R1— e− ; R2 sortie→e− ; e+ masse | $V_s = -\frac{R_2}{R_1}V_e$ ; $A_v = -\frac{R_2}{R_1}$ |
+| Amplificateur non inverseur | Ve sur e+ ; R1 e−→masse ; R2 sortie→e− | $V_s = (1+\frac{R_2}{R_1})V_e$ ; $A_v = (1+\frac{R_2}{R_1})$ |
+| Sommateur non inverseur | Ve1, Ve2 par R vers e+ ; R1 e−→masse ; R2 sortie→e− | $V_s = \frac{R_2+R_1}{2R_1}(V_{e2}+V_{e1})$ ; Si R2=R1 : $V_s = V_{e2}+V_{e1}$ (sommateur non inverseur) |
+| Amplificateur sommateur inverseur | Ve1, Ve2 par R1 vers e− ; R2 sortie→e− ; e+ masse | $V_s = -\frac{R_2}{R_1}(V_{e2}+V_{e1})$ ; Si R2=R1 : $V_s = -(V_{e2}+V_{e1})$ (sommateur inverseur) |
+| Convertisseur courant-tension | source de courant Ie sur e− ; R sortie→e− ; e+ masse | $V_s = -R\,I_e$ |
+| Suiveur de tension | sortie reliée directement à e− ; Ve sur e+ | $V_s = V_e$ ; $A_v = 1$ |
+| Amplificateur différentiel | Ve1 —R1— e− ; R2 sortie→e− ; Ve2 —R1— e+ ; R2 e+→masse | $V_s = \frac{R_2}{R_1}(V_{e2}-V_{e1})$ ; Si R2=R1 : $V_s = V_{e2}-V_{e1}$ (soustracteur) |
+
+**6 Montages fondamentaux : Fonctionnement en régime saturé** (p.154)
+
+> L'A.L.I fonctionne en boucle ouverte (cas du comparateur à simple seuil) ou en boucle fermée avec une boucle de retour sur l'entrée non inverseuse (cas du comparateur à double seuils).
+
+| Nom et montage | Équations | Caractéristique de transfert |
+|---|---|---|
+| Comparateur non inverseur simple seuil (Ve sur e+, Vref sur e−) | $V_d = V_e - V_{ref}$ ; Vs=+Vcc si Ve>Vref ; Vs=-Vcc si Ve<Vref | marche montante en Ve = Vref, de -Vcc à +Vcc ; axe de -Vemax à +Vemax |
+| Comparateur inverseur simple seuil (Vref sur e+, Ve sur e−) | $V_d = V_{ref} - V_e$ ; Vs=+Vcc si Ve<Vref ; Vs=-Vcc si Ve>Vref | marche descendante en Vref |
+| Comparateur non inverseur à double seuils (Ve —R1— e+ ; R2 sortie→e+ ; e− masse) | $V_d = \frac{R_1}{R_1+R_2}V_s + \frac{R_2}{R_1+R_2}V_e$ ; $V_h = \frac{R_1}{R_2}V_{cc}$ ; $V_b = -\frac{R_1}{R_2}V_{cc}$ | cycle d'hystérésis : montée vers +Vcc en Vh (Ve croissant), descente vers -Vcc en Vb (Ve décroissant) |
+| Comparateur inverseur à double seuils (Ve sur e− ; R1 e+→masse ; R2 sortie→e+) | $V_d = \frac{R_1}{R_1+R_2}V_s - V_e$ ; $V_h = \frac{R_1}{R_1+R_2}V_{cc}$ ; $V_b = -\frac{R_1}{R_1+R_2}V_{cc}$ | cycle d'hystérésis inversé : descente vers -Vcc en Vh (Ve croissant), remontée vers +Vcc en Vb |
+| Multivibrateur astable (p.155 ; C entre e− et masse, R sortie→e− ; R1 e+→masse ; R2 sortie→e+) | $V_d = \frac{R_1}{R_1+R_2}V_s - V_c$ ; $V_h = \frac{R_1}{R_1+R_2}V_{cc}$ ; $V_b = -\frac{R_1}{R_1+R_2}V_{cc}$ | cycle d'hystérésis Vs(Vc) entre Vb et Vh, ±Vcc |
+
+**7 Solution programmée** (p.155)
+
+> - La solution programmée consiste à exploiter les comparateurs analogiques intégrés dans certains microcontrôleurs et développer un programme approprié.
+> - La configuration du registre CMCON est indispensable pour choisir le mode de fonctionnement des comparateurs à utiliser.
+
+**Registre CMCON** : Bit 7 C2OUT, Bit 6 C1OUT, Bit 5 C2INV, Bit 4 C1INV, Bit 3 CIS, Bit 2 CM2, Bit 1 CM1, Bit 0 CM0.
+
+> - C1OUT et C2OUT : sorties comparateurs C1 et C2.
+> - C1INV et C2INV : bit d'inversion de l'état des sorties des comparateurs.
+> - CIS : bit de multiplexage des entrées RA0/RA3 et RA1/RA2.
+> - CM2, CM1 et CM0 : bits de choix du mode de fonctionnement des deux comparateurs
+
+**Extrait de la datasheet du PIC 16F87XA** : (a) symbole d'un comparateur VIN+ / VIN− / Output, avec chronogramme : VIN+ alternative (rampes à sommets arrondis), VIN− constante, sortie à l'état haut quand VIN+ > VIN−. (b) « Two Independent Comparators, CM2:CM0 = 010 » : C1 : VIN− = RA0/AN0 (A), VIN+ = RA3/AN3 (A), sortie C1OUT ; C2 : VIN− = RA1/AN1 (A), VIN+ = RA2/AN2 (A), sortie C2OUT. QR « Evaluation TH4 ».
+
+##### Je réalise mon projet (p.156)
+
+> Remarque : Les projets proposés sont à titre indicatif. Les élèves peuvent choisir leurs propres projets ou bien l'enseignant peut fournir des projets.
+> **Projet : Fabrication d'une enceinte Bluetooth** — On propose de réaliser et de mettre en œuvre une enceinte Bluetooth à base de circuit intégré LM386.
+
+« Constitution d'une enceinte Bluetooth » : reprise des figures 2 et 3 (« Eléments de base… », « Equipements… ») ; QR « Projet TH4 ».
+
+##### Grille d'auto-évaluation (p.157) — « Thème 4 »
+
+Degrés : 5 Excellent, 4 Très bien, 3 Passable, 2 Insuffisant, 1 Faible.
+- **CD1.8 : Concevoir ou choisir un montage à base d'A.L.I en réponse à un besoin.** J'ai réussi à étudier des montages à base d'A.L.I supposé idéal.
+- **CD2.8 : Réaliser un montage ou une carte électronique à base d'A.L.I et analyser son fonctionnement.** J'ai réussi à exploiter un document technique, schéma structurel, maquette et les nouvelles technologies pour identifier une fonction à base d'A.L.I. / J'ai réussi à réaliser et mettre en œuvre un montage à base d'A.L.I permettant de générer un signal d'horloge. / J'ai réussi à visualiser et analyser les signaux à l'entrée et à la sortie des étages d'amplification d'une carte à base d'A.L.I.
+- **CD3.8 : Lire et représenter le schéma électronique d'une carte de commande à base d'A.L.I et en rendre compte.** J'ai proposé un montage à base d'A.L.I répondant aux exigences d'un cahier des charges.
+- **Les compétences de vie et les éducations à…** : J'ai développé souvent mon esprit critique dans des situations de débat autour d'une proposition correcte d'un montage à base d'A.L.I. / J'ai respecté les règles de communication avec les membres du groupe et mon groupe classe.
+
+##### Bornes de scope observées (Thème 4, séquence 1)
+
+**INCLUS** : fonction amplification et modèle fonctionnel (p.127–129) ; symboles, bornes, régimes, caractéristiques idéales (p.129, 152) ; brochage µA741 et polarisations symétrique/asymétrique (p.152) ; amplificateur inverseur (p.134–135), sommateur inverseur (p.136–137), non inverseur (p.137–138), sommateur non inverseur (p.139–140), différentiel/soustracteur (p.140–141) ; convertisseur courant-tension (seulement figure 13 p.132 et résumé p.153) et suiveur (seulement résumé p.153) ; loi de Kirchhoff pour établir les équations ; comparateur à simple seuil (p.142–143), à hystérésis inverseur et non inverseur (p.144–148) ; astable (p.148–149, 155) ; comparateur intégré du PIC16F876A, registre CMCON (p.150–151, 155) ; application : gestion thermique de batterie (LM35, p.130–131, 138, 143), enceinte Bluetooth (LM386).
+
+**EXCLU (constaté)** : montages intégrateur et dérivateur (cités seulement p.131, non étudiés) ; oscillateurs sinusoïdaux ; monostable ; filtres ; bande passante, slew rate, tension/courant d'offset (broches « Offset » seulement nommées) ; ALI réel (CMRR) ; gain en dB ; formule de la période de l'astable (T, TH, TL lus graphiquement uniquement, aucune expression).
+
+**Incertitudes / erreurs de la source** :
+- [erreur source] p.128 fig.6 et 7 : voie C (Ve) réglée sur « 5 » (V), voie D (Vs) sur 0,2 V : incompatible avec une amplification (lecture confirmée au zoom).
+- [erreur source] p.146 question 1.4 : sens de basculement de Vh et Vb inversé pour le montage 9 (voir activité 11).
+- [à vérifier] p.150–151 / p.155 : l'activité 13 récupère la sortie sur RA5 (C2OUT), alors que l'extrait du résumé montre le mode CM2:CM0 = 010, sans mention de RA5. D'après la datasheet du PIC16F87XA (non imprimée ici, à consulter avant d'écrire une valeur de CMCON), le mode à deux comparateurs indépendants AVEC sorties sur broches est 011.
+- p.130 « -Vcc = 0V » contre ±12 V sur le schéma p.131.
+- p.125 : activité 8 (linéaire) rangée en « Régime saturé ».
+- p.148 fig.44 : noms R1/R2 inversés par rapport au résumé p.155 (avec les formules du résumé, R1 = résistance vers la masse, soit la « R2 = 10 k » de la fig.44).
+- p.124 « INTÉGÉRS » [sic], encadré Prérequis vide ; p.126 « bluettoh » [sic] ; « AMPLICATEUR(S) » [sic] en pied des p.152–155.
+
+### Thème 5 — Systèmes triphasés équilibrés (p.158–203)
+
+#### Page d'ouverture du thème (p.158 — page hors plage L4, jointe pour mémoire)
+
+Bandeau : **FONCTIONS ALIMENTER ET CONVERTIR** — **THÈME 5 : SYSTÈMES TRIPHASÉS ÉQUILIBRÉS**
+
+> Le thème “Systèmes triphasés équilibrés” permettra aux apprenants d’approfondir leurs savoirs relatifs aux réseaux et aux récepteurs électriques et d’enrichir, davantage, leurs habiletés relatives à l’étude, le choix, l’exploitation d’un réseau triphasé équilibré et sa mise en œuvre. (p.158)
+
+**Composantes des compétences disciplinaires attendues :**
+> CD 1.2 — Déterminer les caractéristiques d’une machine ou d’un montage électrique. (p.158)
+> CD 2.2 — Mettre en œuvre une machine ou un montage électrique et analyser les grandeurs électriques ou mécaniques mises en jeu. (p.158)
+> CD 3.2 — Décrire une machine électrique ou un montage électrique et en rendre compte. (p.158)
+
+**Compétences de vie visées :** Prise de décision ; Communication.
+
+**Systèmes triphasés équilibrés :**
+
+> **1 Prérequis** : • Caractéristiques d’une machine ou d’un montage électrique. • Règles de sécurité électrique. • Mise en oeuvre d’un montage électrique et analyse des grandeurs électriques ou mécaniques mises en jeu. (p.158)
+> **2 Savoirs et savoir-faire nouveaux** : * Réseau triphasé : • Tensions simples. • Tensions composées. * Moteurs asynchrones triphasés : • Principe. • Caractéristiques nominales. • Couplages. • Bilan des puissances, rendement. • Caractéristiques (électromécaniques, mécaniques). • Point de fonctionnement. • Critères de choix. • Commande et protection. • Mesure de puissances. (p.158)
+> **3 Conditions matérielles nécessaires** : • Logiciels. • Systèmes techniques. • Maquettes didactiques. (p.158)
+> **4 Critères d’évaluation** : • Application exacte des connaissances relatives à l’étude d’un réseau triphasé équilibré. • Application exacte des connaissances relatives à l’étude d’un moteur électrique triphasé. • Choix optimal d’un moteur électrique triphasé. • Choix optimal d’une chaine de commande et de protection d’un moteur électrique triphasé. • Mise en œuvre et analyse réussies des données d’un moteur électrique triphasé en fonctionnement. • Prise de décision efficace. • Application correcte des consignes de sécurité. (p.158)
+
+Photo : maquette didactique « Maquette pour moteur asynchrone 3~ — Démarrage direct deux sens de rotation » (sectionneur porte-fusibles, boîte à boutons poussoirs, contacteurs KM1 et KM2, relais thermique, moteur asynchrone 3~).
+
+#### Contenu du thème 5 (p.159)
+
+| Situation déclenchante de chaque séquence : Activité N°1 | Présenter l’objet d’apprentissage : J’observe, j’analyse la situation et je fixe un plan d’action et les étapes à suivre. |
+|---|---|
+| Apprentissage (Je développe, J’applique, Je consolide mes acquis) ; Évaluation (J’évalue mes acquis) | **Séquence 1** : Systèmes triphasés équilibrés — Activités N°2 à 4. **Séquence 2** : Moteurs asynchrones triphasés — Activités N°2 à 9 |
+| Intégration : Je réinvestis | J’intègre mes acquis et je réalise mon P.C.E (Projet Commun Encadré). |
+
+CDI,J : CD1.2, CD2.2, CD3.2. Supports : ressources numériques, logiciels, microcontrôleurs, maquettes didactiques, ordinateurs, vidéoprojecteur, GBF, oscilloscope, alimentations stabilisées, fils de raccordement, etc.
+Liens des ressources numériques (QR codes) : Evaluation TH5_seq1, Evaluation TH5_seq2, Cours TH5.
+
+#### Séquence 1 — Réseau triphasé (p.160–166)
+
+QR codes (p.160) : Cours TH5, Vidéo1 TH5_seq1, Vidéo2 TH5_seq1.
+
+##### Activité 1 — Situation déclenchante (p.160–161)
+
+**J’observe l’objet d’apprentissage**
+> L’énergie électrique est produite puis transportée en triphasé par l'intermédiaire d'un réseau de lignes électriques aériennes ou souterraines. Ce réseau permet de transporter et de distribuer l'énergie électrique sur l'ensemble du territoire tunisien et même vers d'autres pays. (p.160)
+
+**Figure 1** : Centrale électrique → Transformateur élévateur (imprimé « élevateur » [sic]) → Ligne de transport (pylônes, 3 conducteurs) → Transformateur abaisseur → Consommateurs (usine, maison), 230 V.
+
+> **Problématique : Comment exploiter un réseau triphasé ?** (p.160)
+
+**J’analyse la situation — En petits groupes**
+
+1. Compléter les questions suivantes par les termes convenables : tensions ; réseau triphasé ; caractéristiques ; constitué.
+   - Pourquoi utiliser le …… ?
+   - De quoi le réseau triphasé est-il …… ?
+   - Quelles sont les principales …… du réseau triphasé ?
+   - Quelles sont les différentes …… dans un réseau triphasé ?
+
+**Idée : Développons nos idées** (p.161)
+> Le réseau triphasé présente …… fils électriques : …… phases et un ……. Les trois fils de phase engendrent des tensions alternatives ……, ce qui signifie que l’amplitude oscille et varie. Les trois phases qui composent le réseau triphasé sont …… (p.161)
+
+##### Activité 2 — Étude du réseau triphasé (p.161–162)
+
+**Conditions de réalisation — Consignes de sécurité :**
+> ❖ Il est conseillé de travailler avec la très basse tension (TBT) dans le cas où le laboratoire est équipé d’un autotransformateur triphasé. ❖ Prendre les mesures de sécurité nécessaires si l’on travaille avec le réseau triphasé disponible au laboratoire. (p.161)
+
+1. Compléter le branchement des deux voltmètres afin de mesurer les valeurs efficaces de la tension (V1) entre la phase 1 et le neutre et la tension (U12) entre la phase 1 et la phase 2.
+   **Figure 2** : quatre lignes horizontales Phase 1 (R), Phase 2 (S), Phase 3 (T), Neutre (N) ; au-dessus, deux voltmètres V dont les deux bornes sont à raccorder (pointillés). Photo d'un multimètre « Voltmètre ».
+2. En respectant les conditions de sécurité, mesurer les tensions entre phase et neutre (V1, V2, V3) et les tensions entre deux phases (U12, U23 et U31) et compléter le tableau suivant :
+
+| Branchement | Tension | Branchement | Tension |
+|---|---|---|---|
+| Phase 1 et neutre | V1 = …… | Phase 1 et phase 2 | U12 = …… |
+| Phase 2 et neutre | V2 = …… | Phase 2 et phase 3 | U23 = …… |
+| Phase 3 et neutre | V3 = …… | Phase 3 et phase 1 | U31 = …… |
+
+3. Comparer les valeurs efficaces des tensions V1, V2 et V3 entre elles. Comparer aussi les valeurs efficaces des tensions U12, U23 et U31 entre elles. Conclure. ……
+4. Calculer les rapports des tensions suivants : $U_{12}/V_1$ = …… ; $U_{23}/V_2$ = …… ; $U_{31}/V_3$ = …… ;
+5. Conclure (p.162) :
+> Un réseau triphasé présente : ✓ Trois tensions V1, V2 et V3 mesurées entre l'une des …… et le …… sont appelées tensions …… Elles sont notées par la lettre …… ✓ Trois tensions U12, U23 et U31 mesurées entre …… sont appelées tensions …… Elles sont notées par la lettre …… Le rapport Tension composée / Tension simple = U/V …… ; donc U = …… V (p.162)
+
+##### Activité 3 — Caractéristiques des tensions triphasées (p.162–165)
+
+> Avec un logiciel de simulation, saisir puis simuler le montage de la figure 3 suivante : (p.162)
+
+**Figure 3** : générateur « G 3~ » (V3PHASE) → phase1, phase2, phase3 vers les voies A, B, C d'un oscilloscope « oscillo » (voie D libre) ; neutre (bleu) relié à la terre ; voltmètre « V » (AC Volts, +88.8) entre phase1 et neutre ; voltmètre « U » (AC Volts) entre phase1 et phase2.
+
+**1. Propriétés des tensions simples**
+
+1.1. Visualiser, à l’aide de l’oscilloscope, les tensions simples : V1, V2 et V3.
+**Figure 4** : lignes (L1) ou (R), (L2) ou (S), (L3) ou (T), Neutre (N) ; flèches v1, v2, v3 du neutre vers L1, L2, L3.
+
+1.2. Compléter la représentation temporelle et vectorielle par ce qui convient :
+**Figure 5** (représentation temporelle) : trois sinusoïdes de même amplitude sur ωt, gradué 0, π/3, 2π/3, π, 4π/3, 5π/3, 2π ; la courbe nulle croissante en 0 n'est pas nommée (`……`), v2 est nommée (nulle croissante en 2π/3), la troisième est à nommer (`……`, nulle croissante en 4π/3).
+**Figure 6** (représentation vectorielle) : $\vec{V_1}$ horizontal vers la droite ; deux vecteurs `V……` à nommer (l'un à +120°, vers le haut-gauche, l'autre à −120°, vers le bas-gauche) ; cercle fléché avec un angle annoté 2π/3 (près du vecteur du haut) et deux angles à compléter (`……`) ; sens de rotation trigonométrique.
+
+1.3. (p.163) A partir de la figure 5, déterminer : le déphasage entre v1 et v2 : …… ; le déphasage entre v2 et v3 : …… ; le déphasage entre v3 et v1 : …… .
+
+1.4. Déduire les propriétés des trois tensions simples :
+> Les tensions simples sont des grandeurs sinusoïdales : ✓ de même fréquence : f = …… ✓ de même valeur efficace : V = …… ✓ déphasées de (……) les unes par rapport aux autres. Les expressions instantanées des tensions simples sont alors : ✓ v1(t) = …… √2 sin (……πt + 0) ✓ v2(t) = …… √2 sin (……πt − ……) ✓ v3(t) = …… √2 sin (……πt − ……) (p.163)
+
+1.5. Compléter le paragraphe par les termes suivants : équilibré ; nulle ; $\vec{0}$.
+- La somme vectorielle des tensions est …… — $\vec{V_1}+\vec{V_2}+\vec{V_3}$ = ……
+- A chaque instant la somme algébrique des tensions est …… .
+- Les trois tensions simples : v1(t), v2(t) et v3(t) forment alors un système triphasé ……
+
+**2. Propriétés des tensions composées**
+
+**Figure 7** : mêmes 4 conducteurs ; v1, v2, v3 (neutre → phase) ; u12 flèche de L2 vers L1 (pointe sur L1) ; u23 de L3 vers L2 ; u31 de L1 vers L3 (pointe en bas, sur L3).
+
+2.1. En se référant à la figure 7 et en appliquant la loi des mailles, exprimer les tensions composées u12, u23, u31 en fonctions [sic] des tensions simples v1, v2 et v3 : u12 = …… ; u23 = …… ; u31 = ……
+2.2. Identifier sur la figure 8 les tensions composées u12, u23 et u31 puis déterminer le déphasage entre : u12 et v1 : …… ; u23 et v2 : …… ; u31 et v3 : …… .
+
+**Figure 8** (p.164) : axe « Tensions » / ωt gradué 0, π/6, π/3, 2π/3, π, 4π/3, 5π/3, 2π ; trois sinusoïdes en trait plein v1, v2, v3 (nommées) et trois sinusoïdes en pointillés de plus grande amplitude (maxima au bord supérieur) avec trois étiquettes `……` à compléter en haut.
+
+2.3. Compléter la représentation vectorielle des tensions composées.
+**Figure 9** : à gauche, $\vec{V_1}$, $\vec{V_2}$, $\vec{V_3}$ à 2π/3 les uns des autres, $\vec{U_{12}}$ tracé (en avance de π/6 sur $\vec{V_1}$) avec la construction $-\vec{V_2}$ ; amorces en pointillés à partir des extrémités de $\vec{V_3}$ (vers la gauche) et de $\vec{V_2}$ (vers le bas-droite) pour construire U31 et U23. À droite, triangle des tensions composées déjà tracé : côtés $\vec{U_{12}}$, $\vec{U_{23}}$, $\vec{U_{31}}$, rayons en pointillés $\vec{V_1}$, $\vec{V_2}$, $\vec{V_3}$.
+
+2.4. Déduire les propriétés des trois tensions composées :
+> Les tensions composées sont des grandeurs sinusoïdales : ✓ de même fréquence : f = …… ✓ de même valeur efficace : U = …… ✓ déphasées de (……) les unes par rapport aux autres. Les expressions instantanées des tensions composées sont alors : ✓ U12(t) = …… √2 sin (……πt + ……) ✓ U23(t) = …… √2 sin (……πt − ……) ✓ U31(t) = …… √2 sin (……πt − ……) (p.164)
+
+2.5. **Récapitulons les nouveaux savoirs** (p.165) :
+> ✍ La tension composée est la différence de potentiel entre deux …… du réseau triphasé. ✍ Il existe trois tensions composées notées, en valeurs instantanées, par u12, …… et ……. Elles ont la …… fréquence que les tensions simples. ✍ Les tensions composées forment un système triphasé équilibré. Elles sont en avance de …… = …… par rapport aux tensions simples. (p.165)
+
+##### Activité 4 — Carte mondiale des tensions simples (p.165)
+
+> Dans la plupart des pays du monde, la tension simple varie entre 220 et 240 volts, alors qu’au Japon et en Amérique du Nord les valeurs de la tension simple fluctuent entre 100 et 127 volts. La carte du globe (figure 10), montre la répartition de la tension simple du réseau des différents pays du monde ainsi que la fréquence utilisée. (p.165)
+
+**Figure 10** : planisphère coloré (hachures = plusieurs standards). Légende : 100 V 60 Hz ; 100 V 50 Hz ; 110 V 60 Hz ; 110 V 50 Hz ; 115 V 60 Hz ; 115 V 50 Hz ; 120 V 60 Hz ; 127 V 60 Hz ; 127 V 50 Hz ; 220 V 50 Hz ; 220 V 60 Hz ; 230 V 50 Hz ; 230 V 60 Hz ; 240 V 50 Hz ; 240 V 60 Hz.
+
+> En se référant à la figure 10, compléter le tableau suivant : (p.165)
+
+| Pays | Tension simple | Tension composée | Réseau triphasé |
+|---|---|---|---|
+| Tunisie | V = 230V | U = …… | Réseau : 230V / …… |
+| Japan [sic] | V = 110V | U = …… | Réseau : 110V / …… |
+| Mexique | V = 127V | U = …… | Réseau : 127V / …… |
+| Chine | V = …… | U = 380V | Réseau : …… / 380V |
+| Russie | V = 240V | U = …… | Réseau : 240V / …… |
+
+Note `[erreur source]` (carte relue au zoom) : les valeurs imprimées pour le Japon (110 V) et la Russie (240 V) contredisent la carte, où le Japon est hachuré 100 V 60 Hz / 100 V 50 Hz et la Russie colorée 230 V 50 Hz.
+
+##### Résumé — Séquence 1 (p.166, transcription intégrale)
+
+> **1 Qu’est-ce qu’un système triphasé ?** Le triphasé est un système de trois tensions sinusoïdales de même fréquence, déphasées les unes par rapport aux autres. Le système triphasé est équilibré si les tensions (courants) sont déphasées les unes par rapport aux autres de 2π/3 et si elles ont la même valeur efficace. (p.166)
+> **2 Tension simple** : On appelle tension simple (V) la tension mesurée entre une phase et le neutre. Le réseau triphasé dispose de 3 tensions simples : (p.166)
+
+| $v_1(t)=V_{max}\sin(\omega t)$ | $v_2(t)=V_{max}\sin(\omega t-2\pi/3)$ | $v_3(t)=V_{max}\sin(\omega t-4\pi/3)$ |
+|---|---|---|
+
+> **3 Tension composée** : On appelle tension composée (U), la tension mesurée entre deux phases. Le réseau triphasé dispose de 3 tensions composées : (p.166)
+
+| $u_{12}(t)=U_{max}\sin(\omega t+\pi/6)$ | $u_{23}(t)=U_{max}\sin(\omega t-\pi/2)$ | $u_{31}(t)=U_{max}\sin(\omega t-7\pi/6)$ |
+|---|---|---|
+
+> Relation entre U et V : $U=\sqrt{3}\,V$. Exemples de réseau triphasé : 220/380V - 380/660V - 230/400V. (p.166)
+> **4 Représentation graphique** : Représentation temporelle et vectorielle des tensions simples et composées : (p.166)
+
+- **Temporelle** : axe « Tensions » / ωt ; v1, v2, v3 en trait plein ; u12, u23, u31 en pointillés, d'amplitude supérieure. Graduations imprimées : 0, π/3, 2π/3, π, 4π/3, **4π/3** `[sic : la 2e devrait être 5π/3]`, 2π.
+- **Vectorielle** : $\vec{V_1}$ (référence), $\vec{V_2}$, $\vec{V_3}$ à 2π/3 ; $\vec{U_{12}}=\vec{V_1}+(-\vec{V_2})$, $\vec{U_{23}}=\vec{V_2}+(-\vec{V_3})$, $\vec{U_{31}}=\vec{V_3}+(-\vec{V_1})$ (constructions en pointillés) ; angle π/6 entre $\vec{V_1}$ et $\vec{U_{12}}$.
+- QR code « Evaluation TH5_seq1 ».
+
+##### Bornes de scope observées — Séquence 1
+
+- **INCLUS** : transport triphasé (p.160) ; phases/neutre, mesure de V et U (p.161) ; rapport U/V, $U=\sqrt3 V$ (p.162, 166) ; tensions simples et composées : expressions instantanées, représentation temporelle et vectorielle, déphasages, somme nulle, système équilibré (p.162–164, 166) ; loi des mailles (p.163) ; standards mondiaux tension/fréquence (p.165).
+- **EXCLU** (constaté sur p.160–166) : récepteurs triphasés équilibrés et couplages étoile/triangle de charges, courants de ligne/de phase, puissances en triphasé (traités en séquence 2 pour le moteur), systèmes déséquilibrés, ordre des phases, production par alternateur, démonstration de $\sqrt3$ (seulement mesurée puis énoncée).
+- **Incertitudes** : aucune.
+- **Erreurs de la source** : « élevateur » (p.160) ; « Japan » (p.165) ; tableau p.165 en désaccord avec la carte (Japon 110 V au lieu de 100 V, Russie 240 V au lieu de 230 V) ; « en fonctions » (p.163) ; graduation 4π/3 doublée (p.166) ; p.163–164 les expressions à compléter sont écrites « sin(……πt …) » ; u12(t) écrit « U12(t) » en majuscule pour une valeur instantanée (p.164).
+
+##### Grille d'auto-évaluation — Séquence 1 (p.167)
+
+Tableau « Thème5_Seq 1 » — degrés d'appréciation : 5 Excellent (98 %), 4 Très bien (85 %), 3 Passable (50 %), 2 Insuffisant (35 %), 1 Faible (15 %). Colonnes vides à cocher.
+
+**Compétences disciplinaires attendues**
+- CD1.2 (déterminer les caractéristiques d'une machine ou d'un montage électrique) : « J'ai réussi à m'approprier les connaissances relatives aux réseaux triphasés équilibrés. »
+- CD2.2 (mettre en œuvre … et analyser les grandeurs électriques ou mécaniques mises en jeu) : « J'ai réussi à appliquer d'une manière exacte les connaissances relatives à l'étude d'un réseau triphasé équilibré. »
+- CD3.2 (décrire une machine électrique ou un montage électrique et en rendre compte) : « J'ai réussi à décrire un montage électrique en réseau triphasé équilibré. »
+
+**Compétences de vie et les éducations à…** : respect des règles de communication avec les membres du groupe ; prise de décisions efficace ; expression claire, courte, adaptée aux interlocuteurs ; application correcte des consignes de sécurité.
+
+#### Séquence 2 — Moteurs asynchrones triphasés (p.168–203)
+
+##### Activité 1 — Situation déclenchante : pollution de l'environnement (p.168–169)
+
+QR codes : Cours TH5, Aide à l'activité 1, Vidéo1 TH5_seq2, « Savoir plus (voiture électrique) ».
+
+**Problème réel : Pollution de l'environnement — J’observe l’objet d’apprentissage**
+> Le secteur des transports représente 23% des émissions de GES (Gaz à Effet de Serre), soit 7 milliards de tonnes de dioxyde de carbone environ, selon l'OCDE (L'Organisation de Coopération et de Développement Economiques). Les voitures sont responsables de 40% de ces émissions et leur nombre continue à augmenter : on devrait compter environ 2 milliards de véhicules en 2050. (p.168)
+
+**Figure 1** : deux photos de pots d'échappement / embouteillage fumant.
+
+> **Problématique : Quelles solutions technologiques faut-il adopter pour réduire la pollution de l’environnement causée par les voitures ?** (p.168)
+
+**J’analyse la situation — Recherche de solution**
+> La voiture électrique contribue à la préservation de l’environnement : les émanations sont inexistantes, tout comme la pollution sonore. (p.168)
+
+**Mise en œuvre d’une solution — En petits groupes**
+
+1. Répondre aux questions suivantes (p.168–169) :
+   - Quel est le type du moteur utilisé dans une voiture électrique ? ……
+   - Quels sont les avantages du moteur utilisé dans une voiture électrique ? ……
+   - Quels sont les principaux éléments qui constituent ce moteur ? ……
+   - Quel est le principe de fonctionnement de ce moteur ? ……
+   - Comment assurer les mouvements d’avance et de recul d’une voiture électrique ? ……
+2. Développons nos idées pour construire un nouveau savoir : ……
+
+##### Activité 2 — Constitution et principe de fonctionnement d'un moteur asynchrone triphasé (p.169–172)
+
+**Constitution**
+
+> Identifier, à partir de la figure 2, les organes du moteur asynchrone triphasé en complétant le tableau ci-dessous par l’un des termes suivants : rotor, stator, ventilateur, plaque signalétique ; plaque à bornes ; arbre ; flasque ; roulement. (p.169)
+
+**Figure 2** — vue éclatée d'un moteur asynchrone triphasé, repères : 1 (extrémité d'arbre traversant le flasque gauche), 8 (bague entre flasque et paquet rotorique), 2 (cylindre central sur l'arbre), 4 (boîtier sur le dessus de la carcasse), 5 (carcasse à ailettes), 3 (petite plaque sur le flanc de la carcasse), 6 (pièce noire à pales), 7 (capot). QR « Vidéo2 TH5_seq2 ».
+
+| Repère | Désignation | Repère | Désignation |
+|---|---|---|---|
+| 1 | …… | 5 | …… |
+| 2 | …… | 6 | …… |
+| 3 | …… | 7 | …… |
+| 4 | …… | 8 | …… |
+
+**Principe de fonctionnement** (p.170)
+
+> On considère la machine modulaire présentant trois bobines identiques dont les axes sont décalés géométriquement dans l’espace de 120° (2π/3) l’un par rapport à l’autre. (p.170)
+
+1. Réaliser les deux expériences ci-dessous et indiquer vos constatations.
+   - **Expérience n°1 (figure 3)** : « Placer une aiguille aimantée au centre de gravité des trois bobines. Alimenter les bobines par un réseau triphasé. » Constatation : L'aiguille se met à …… à une vitesse nommée **ns**.
+   - **Expérience n°2 (figure 4)** : a- Remplacer l'aiguille aimantée par un disque métallique (en aluminium ou en cuivre). Constatation : Le disque se met à …… à une vitesse **n** légèrement …… à celle de l'aiguille. b- Isoler les bobines du réseau. Permuter deux phases puis alimenter de nouveau les bobines par le réseau triphasé. Constatation : Le disque …… de sens de rotation.
+   - Figures 3 et 4 : photos de la machine modulaire « dms REF 2157 » (3 bobines à 120°, bornier BOBINE I, II, III) avec aiguille puis disque.
+2. Conclure sur le principe de fonctionnement en complétant par les termes : stator ; asynchrone ; même ; rotation ; synchrone ; inférieure ; s'inverse ; tournant ; permutation ; rotor ; deux phases. (p.170–171)
+
+> ✍ Trois bobines décalées géométriquement dans l’espace de 120° produisent un champ magnétique …… à une vitesse notée par **ns** et appelée vitesse de synchronisme. ✍ L’aiguille aimantée, placée dans un champ magnétique tournant, se met à tourner : ▪ dans le …… sens que celui du champ tournant, ▪ à la …… vitesse que celle du champ tournant. On dit que la rotation de l’aiguille est …… . ⇨ C’est le principe de fonctionnement d’un **moteur synchrone triphasé**. (p.170)
+> ✍ Le disque métallique, placé dans un champ magnétique tournant, se met à tourner : ▪ dans le …… sens que celui du champ tournant ; ▪ à une vitesse (n) légèrement …… que celle du champ tournant (ns). On dit que la rotation du disque est …… ⇨ C’est le principe de fonctionnement d’un **moteur asynchrone triphasé**. ✍ Si on permute deux parmi les trois phases du réseau alors le sens de rotation du champ tournant …… ainsi que le sens de …… du disque. ✍ Dans le cas d’un moteur asynchrone triphasé, le disque est remplacé par le …… et les bobines sont logées dans les encoches du …… ✍ L’inversion du sens de rotation du moteur asynchrone triphasé se fait par la …… de …… du réseau. (p.171)
+
+QR : « Animation champ tournant », « Aide à l'activité 2 ».
+
+**Vitesse et glissement** (p.171)
+
+1. Relever les indications écrites sur la plaque signalétique du moteur du laboratoire et compléter le tableau suivant :
+
+| Moteur asynchrone triphasé | | |
+|---|---|---|
+| Type : …… | Réf : …… | Puissance : …… |
+| Tensions : …… / …… | | Vitesse : …… |
+| Courants : …… / …… | | cos φ (imprimé « cos_j » [sic]) : …… |
+
+2. Déterminer la vitesse de synchronisme. ……
+3. Calculer le glissement. ……
+4. Calculer le nombre de paires de pôles. ……
+
+**Couplage des enroulements statoriques** (p.171–172)
+
+1. Indiquer le couplage du moteur du laboratoire à adopter sachant que le réseau disponible est 230V/400V – 50Hz. Justifier la réponse. ……
+2. Compléter alors la figure 5 par les liaisons nécessaires afin de coupler les enroulements statoriques du moteur considéré.
+   **Figure 5** : L1, L2, L3 arrivant sur U1, V1, W1 ; trois enroulements obliques ; rangée basse de bornes dans l'ordre **W2, U2, V2** ; enroulements U1→U2, V1→V2, W1→W2 (la fin du 3e revient à la borne W2 par un conducteur en bas).
+3. Positionner les barrettes de liaison sur la plaque à bornes de la figure 6 pour coupler les enroulements statoriques du moteur du laboratoire.
+   **Figure 6** : plaque à bornes : ligne haute U1, V1, W1 (reliées à L1, L2, L3) ; ligne basse W2, U2, V2 ; photo d'une plaque à 6 bornes et d'une barrette.
+4. Sur la plaque à bornes du moteur, réaliser pratiquement le couplage convenable.
+5. Brancher le moteur au réseau et le mettre en fonctionnement (étape réalisée par le professeur).
+6. Arrêter le moteur, permuter deux phases quelconques puis remettre le moteur sous tension et le faire fonctionner. Observer et conclure. ……
+7. On désire changer le couplage du moteur du laboratoire.
+   - 7.1. Compléter alors la figure 7 (identique à la figure 5) par les liaisons nécessaires afin de changer le couplage.
+   - 7.2. Positionner les barrettes de liaison sur la plaque à bornes de la figure 8 (identique à la figure 6) pour changer le couplage.
+   - 7.3. Que se passe-t-il si on change le couplage du moteur du laboratoire ? ……
+
+##### Activité 3 — Bilan de puissances et caractéristiques d'un MAS triphasé : banc LEROY SOMER (p.173–177)
+
+QR « Aide à l'activité 3 ».
+> Banc d’essais des machines LEROY SOMER. On considère le banc d’essais des machines LEROY SOMER ci-après : (p.173)
+
+**Figure 9** : photo du banc. **Figure 10** : schéma légendé : dynamo tachymètre, frein à poudre, capteur de force, moteur d'essai à C.A (moteur asynchrone triphasé), moteur d'essai à C.C, carter de protection.
+
+> **Conditions de réalisation de l’activité** : ☞ Le circuit de puissance et le circuit de commande sont préalablement câblés et le moteur n’entraîne aucune charge. ☞ Les six extrémités des enroulements du stator sont accessibles. Le couplage n’est pas réalisé. ☞ Le réseau triphasé disponible dans le laboratoire : 230V / 400V - 50Hz. (p.173)
+
+**I- Grandeurs caractérisant le moteur triphasé et couplage des enroulements statoriques**
+
+1. La plaque signalétique du moteur asynchrone est représentée ci-contre. Compléter le tableau par le nom de chaque grandeur.
+   **Figure 11** (plaque) : LEROY SOMER, 3~ A1S/6, N° 688499 SE 003, IP 20, IK08, cl. F, 40 °C, S S1, 11 kg ; colonnes V | Hz | min⁻¹ | kW | cos φ | A : **△ 380 | 50 | 1440 | 0,30 | 0,66 | 1,00** ; « PTO ».
+
+| 380V | 50 Hz | 1440 tr/min | 0.3 KW | 0.66 | 1A |
+|---|---|---|---|---|---|
+| …… | …… | …… | …… | …… | …… |
+
+2. Comment doit-on coupler les enroulements du moteur sur le réseau 230/400V : …… (p.174)
+3. Sur la plaque à borne du moteur, coupler les enroulements statoriques. **Figure 12** : plaque à bornes du module LEROY SOMER : bornes d'entrée U1, V1, W1 (+ borne de terre jaune), sorties dans l'ordre W2, U2, V2 ; enroulements dessinés croisés (U1→U2, V1→V2, W1→W2).
+
+**II- Essai à vide** (p.174)
+
+1. Mesure des grandeurs caractéristiques du moteur :
+   - 1.1. En présence du professeur, câbler le moteur en insérant les modules de mesure MODMECA et MODELEC, le mettre en marche (fonctionnement à vide) puis compléter le tableau. **Figure 13** : photos des modules MODMECA 3 (affichages P(W), n(min⁻¹), T(N.m)) et MODELEC 3 (P(W), Ie(A), I(A), U(V)).
+
+| Pa0 (W) | I0 (A) | n0 (tr/min) |
+|---|---|---|
+| …… | …… | …… |
+
+   - 1.2. Mettre le moteur hors tension et mesurer, à l'aide d'un ohmmètre, la résistance entre deux phases du stator. R = ……
+2. A partir des grandeurs mesurées, déterminer :
+   - 2.1. La vitesse de synchronisme et le nombre de paires de pôles. ns ≈ n0 = …… ; p = ……
+   - 2.2. La valeur du facteur de puissance à vide cos φ0. ……
+   - 2.3. La valeur des pertes par effet joule au stator à vide. pjs0 = ……
+   - 2.4. Les pertes collectives (supposées constantes) du moteur puis les pertes fer dans le stator pfs et les pertes mécaniques pm qui sont supposées égales. pc = …… ; pfs = pm = ……
+
+**III- Essai en charge nominale** (p.174–175)
+
+1. Alimenter le moteur et le faire fonctionner à vide.
+2. Régler le frein à poudre de manière que le moteur atteint [sic] son point de fonctionnement nominal (I = In).
+3. Relever le couple utile Tu, la puissance absorbée Pa et la vitesse de rotation n.
+
+| I(A) | n(tr/min) | Tu(Nm) | Pa(W) |
+|---|---|---|---|
+| 1 | …… | …… | …… |
+
+4. Calculer : 4.1. le facteur de puissance nominal ; 4.2. la puissance transmise au rotor Ptr ; 4.3. le couple électromagnétique Tem ; 4.4. la puissance mécanique P' ; 4.5. la puissance mécanique utile Pu. (tous ……)
+5. Reporter les valeurs sur le bilan de puissance en charge nominale.
+   **Figure 14** : chaîne `…=…` → [Stator] → `…=…` → [Rotor] → `P' = …` → [Arbre] → `…=…` ; pertes sortant vers le bas : Stator : `pjs = …` et `… = …` ; Rotor : `pjr = …` ; Arbre : `pm = …`.
+
+**IV- Caractéristiques du moteur** (p.175–177)
+
+> Démarrer le moteur en couplage triangle. Le moteur est chargé par le frein à poudre. (p.175) QR « Frein à poudre ».
+
+1. Tableau de valeurs : en agissant sur le potentiometre [sic] du frein à poudre, faire varier la charge et relever Tu et n.
+
+| I(A) | 0,2 | …. | …. | …. | 1 |
+|---|---|---|---|---|---|
+| Tu(Nm) | …… | …… | …… | …… | …… |
+| n(tr/min) | …… | …… | …… | …… | …… |
+
+2. Caractéristique électromécanique : 2.1. Tracer I = f(n) sur la **figure 15** (papier millimétré vierge, axes I(A) / n(tr/min), sans graduations). 2.2. (p.176) Faire apparaître les points de fonctionnement nominal N et à vide V, prélever leurs coordonnées : N (…… , ……) ; V (…… , ……).
+3. Caractéristique mécanique : 3.1. Tracer Tu = f(n) (**figure 16**, millimétré vierge Tu(Nm) / n(tr/min)). 3.2. Indiquer N et V, coordonnées : N (…… , ……) ; V (…… , ……) (p.177). 3.3. Décrire la courbe obtenue au voisinage du point de fonctionnement au régime nominal. ……
+
+##### Activité 4 — Bilan de puissances et caractéristiques : banc BOYUAN811 (p.177–181)
+
+> Banc d’essai BOYUAN811. On considère le banc d’essai BOYUAN811 représenté ci-dessous (p.177)
+
+**Figure 17** : photo + schéma : moteur à courant continu — capteur de couple (afficheur 75.00 N.m) — frein magnétique — moteur asynchrone triphasé ; mise à la terre PE ; panneau danger électrique. QR « Aide à l'activité 4 ».
+
+> **Conditions de réalisation de l’activité** : Le banc nécessite une alimentation triphasée équipée d’un fil neutre et d’un fil de terre pour la protection de l’utilisateur. Ce système fonctionne en autonomie (indépendamment de l’ordinateur). L’ordinateur est utilisé seulement pour télécharger un nouveau projet ou profil. (p.177)
+
+**I- Grandeurs et couplage** (p.177–178)
+
+1. Relever les caractéristiques indiquées sur la plaque signalétique du moteur (**figure 18** : photo du moteur) :
+
+| Tension | Intensité | Puissance | Fréquence | Vitesse |
+|---|---|---|---|---|
+| …… | …… | …… | …… | …… |
+
+2. Comment doit-t-on [sic] coupler les enroulements du moteur sur le réseau du laboratoire ? …… (p.178)
+
+**II- Essai à vide** (p.178)
+
+1. 1.1. Démarrer le moteur à vide sans coupler le frein magnétique (Agir sur le courant d'excitation pour que la vitesse soit égale à 1500tr/min) puis remplir :
+
+| P0 (W) | I0 (A) | n0 (tr/min) |
+|---|---|---|
+| …… | …… | …… |
+
+   **Figure 19** : écran de supervision (moteur CC, capteur de couple, frein magnétique, moteur triphasé ; réglages courant excitation +/−, courant frein +/−, vitesse de rotation (tr/min), chronométrage).
+   1.2. Mesurer la résistance entre deux bornes du stator : R = ……
+2. Déterminer : 2.1. ns = …… ; p = …… 2.2. cos φ0 …… 2.3. pjs0 = …… 2.4. les pertes collectives (supposées constantes) puis pfs et pm supposées égales : pc = …… ; pfs = pm = ……
+
+**III- Essai en charge nominale** (p.178–179)
+
+1. Démarrer le moteur à vide puis coupler le frein magnétique.
+2. Agir sur la valeur du frein pour que le moteur fonctionne en régime nominal (I = In).
+3. Prélever les valeurs :
+
+| P(W) | n(tr/min) | Tu(Nm) | I(A) |
+|---|---|---|---|
+| …… | …… | …… | …… |
+
+4. Calculer : 4.1. facteur de puissance ; 4.2. Ptr ; 4.3. Tem ; 4.4. P' ; 4.5. Pu. (……)
+5. Reporter sur le bilan de puissance (**figure 20**, identique à la figure 14). (p.179)
+
+**IV- Caractéristiques du moteur** (p.179–181)
+
+1. En faisant varier la valeur du frein magnétique autour du point de fonctionnement nominal, remplir :
+
+| Frein | I(A) | Pa(W) | n(tr/min) | Tu(Nm) |
+|---|---|---|---|---|
+| …… | In/4 = …… | …… | …… | …… |
+| …… | In/2 = …… | …… | …… | …… |
+| …… | In = …… | …… | …… | …… |
+
+2. 2.1. Tracer I = f(n) (voir **figure 21**, millimétré vierge I(A)/n(tr/min)). 2.2. Points N et V : N (…… , ……) ; V (…… , ……).
+3. 3.1. Tracer Tu = f(n) (**figure 22**, millimétré vierge) (p.180). 3.2. N (…… , ……) ; V (…… , ……). 3.3. (p.181) Décrire la courbe au voisinage du point de fonctionnement au régime nominal. ……
+
+##### Activité 5 — Bilan de puissances et caractéristiques : simulation d'un MAS triphasé (p.181–185)
+
+QR « Aide à l'activité 5 ».
+> Simulation d’un moteur asynchrone triphasé. NB : ✓ La réalisation de l’activité nécessite l’utilisation du logiciel MAS. ✓ Le couplage du moteur alimenté en triphasé peut être changé. Par défaut, il est couplé en triangle. ✓ Le moteur est freiné. Par défaut, la charge du moteur est un frein à poudre qui permet de régler la valeur du moment du couple. (p.181)
+> Au niveau de l'arbre, trois grandeurs sont mesurées : - Le glissement g exprimé en % ; - la fréquence de rotation n exprimée en tours par minutes ; - le moment du couple sur l'arbre Tu exprimé en Newtons mètres. (p.181)
+
+**I- Grandeurs caractérisant le moteur triphasé**
+
+1. Lancer le logiciel MAS.
+   **Figure 23** : Onduleur (f = 50 Hz, v1 = 133 V, « v1 : tension simple », bouton Marche, sorties 1, 2, 3, N) ; ampèremètre (8,53 A) sur la ligne 1 ; wattmètre tri (681 W) ; voltmètre (230 V) entre les lignes 2 et 3 ; « Machine asynchrone triphasée — Couplage triangle » ; charge : frein à poudre, T = 0 ; mesures : g = 0,173 %, n = 1497 tr/min, T = 0 N.m. Boutons « Tracer une courbe », « Changement couplage », menu « Choix de la charge ».
+   **Plaque signalétique (en vert)** : 230 V / 400 V ; 16,3 A / 9,4 A ; 50 Hz ; 1410 tr/min ; cos phi = 0,94 ; P = 4760 W.
+2. La plaque signalétique est représentée en vert sur la figure 23. Compléter par le nom des grandeurs physiques :
+
+| 230V | 400V | 16.3A | 9.4A | 1410 tr/min | 4760W |
+|---|---|---|---|---|---|
+| …… | …… | …… | …… | …… | …… |
+
+3. Préciser les grandeurs mesurées par : le voltmètre ? …… l'ampèremètre ? …… le wattmètre ? ……
+
+**II- Essai à vide** (p.182)
+
+> Dans cette simulation, la machine asynchrone fonctionne en moteur et elle est couplée en triangle. Elle est alimentée par un onduleur triphasé permettant de générer des tensions triphasées dont on peut faire varier : ▪ la fréquence f ; ▪ la valeur efficace d'une tension simple V1. (p.182)
+
+1. Régler les paramètres du réseau pour alimenter le moteur en couplage triangle. On prend : **f = 50 Hz, V1 = 133 V**.
+2. Lancer la simulation (bouton marche de l'onduleur) en fixant Tu = 0 (fonctionnement à vide).
+3. Relever l'intensité en ligne I0, la puissance active absorbée Pa0, le glissement g0 et la fréquence de rotation à vide n0.
+
+| I0(A) | Pa0(W) | g0(%) | n0(tr/min) | U(V) |
+|---|---|---|---|---|
+| …… | …… | …… | …… | 230 |
+
+4. Calculer cos φ0. 5. Préciser la valeur de la fréquence de synchronisme. 6. Calculer le nombre de paires de pôles (p) du stator.
+7. « Au stator, la puissance perdue est due aux pertes dans le fer pfs et aux pertes Joules pjs0. Calculer pjs0. On prendra **r = 1,5 Ω** avec r la résistance d'un enroulement du stator. »
+8. Calculer les pertes collectives pc (supposées constantes).
+9. En déduire pm et pfs en admettant qu'elles soient égales. (tous ……)
+
+**III- Essai en charge nominale** (p.183)
+
+1. Alimenter le moteur sous tension et fréquence nominales avec un couplage triangle.
+2. Régler le frein à poudre afin que le moteur atteigne son point de fonctionnement nominal (n = 1410 tr/min).
+   **Figure 24** (écran en charge) : f = 50 Hz, v1 = 133 V ; A = 16,5 ; W = 6200 ; V = 230 ; g = 5,97 % ; n = 1410 ; T = 33 N.m.
+3. Relever :
+
+| n(tr/min) | Tu(Nm) | g(%) | Pa(W) | I(A) | U(V) |
+|---|---|---|---|---|---|
+| 1410 | …… | …… | …… | …… | …… |
+
+4. Calculer : 4.1. facteur de puissance nominal ; 4.2. Ptr ; 4.3. Tem ; 4.4. P' ; 4.5. Pu. (……)
+5. Reporter sur le bilan de puissance (**figure 25**, identique à la figure 14).
+
+**IV- Caractéristiques du moteur** (p.184–185)
+
+**Figure 26** : même écran que la figure 24 (16,5 A ; 6200 W ; 230 V ; 5,97 % ; 1410 tr/min ; 33 N.m).
+
+1. Tableau de valeurs. > NB : La fréquence et la tension d’alimentation sont maintenues constantes. (p.184) 1.1. Alimenter sous tension et fréquence nominales, couplage triangle, charge = frein à poudre. 1.2. Relever I et n en faisant varier la charge :
+
+| Tu(Nm) | 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 |
+|---|---|---|---|---|---|---|---|---|
+| I(A) | …… | …… | …… | …… | …… | …… | …… | …… |
+| n(tr/min) | …… | …… | …… | …… | …… | …… | …… | …… |
+
+2. 2.1. Tracer I = f(n) (**figure 27**, millimétré vierge).
+   2.2. (p.185) Points N (…… , ……) et V (…… , ……).
+3. 3.1. Tracer Tu = f(n) (**figure 28**, millimétré vierge). 3.2. N (…… , ……) ; V (…… , ……). 3.3. Décrire la courbe au voisinage du point de fonctionnement au régime nominal. ……
+
+##### Activité 6 — Démarrage des moteurs asynchrones triphasés : station de lavage de voitures (p.186–187)
+
+QR « Aide à l'acticité 6 » [sic], « Vidéo3 TH5_seq2 ».
+
+**J’observe l’objet d’apprentissage**
+> La figure ci-contre représente une station de lavage de voitures équipée principalement de cinq moteurs asynchrones triphasés : - Un moteur M1 pour l’avance et le recul du portique qui supporte deux rouleaux verticaux et un rouleau horizontal ; - un moteur M2 pour la montée et la descente du rouleau horizontal; - un moteur M3 associé à un mécanisme permettant la rotation des trois rouleaux ; - deux moteurs M4 et M5 (non représentés) entrainant les brosses de lavage des jantes. Ces moteurs sont alimentés par un réseau triphasé équilibré 230V/400V-50Hz. (p.186)
+
+**Figure 29** : photo d'un lavage + schéma : portique sur deux rails ; voiture ; rouleaux vertical(aux) et horizontal ; M3 en haut (rotation), M2 sur le côté (flèche verticale) avec capteurs de position S20 (haut) et S21 (bas) ; M1 en bas (flèche horizontale) ; capteur S1 sur le rail côté droit (portique en position initiale), S3 côté gauche (fin de course avance), S2 capteur de présence (sous la voiture) ; voyant vert ; flèche « Recul portique » vers la droite, « Avance portique » vers la gauche.
+
+> **Problématique : - Quels procédés faut-il adopter pour démarrer les moteurs asynchrones triphasés ? - Comment choisir les appareils utilisés dans la chaine de commande et de protection des moteurs asynchrones triphasés ?** (p.186)
+
+**J’analyse la situation — Mise en œuvre d’une solution (en petits groupes)** (p.187)
+
+1. Compléter par : un seul sens de marche ; deux sens de marche.
+
+| Moteur M1 | Moteur M2 | Moteur M3 |
+|---|---|---|
+| …… | …… | …… |
+
+2. 2.1. Quelles sont les fonctions à assurer par les appareils utilisés dans une chaîne de commande et de protection d'un moteur ? …… 2.2. Comment inverser le sens de rotation d'un moteur asynchrone triphasé ? ……
+3. Citer un type de procédé de démarrage. ……
+
+##### Activité 7 — Démarrage direct (p.187–192)
+
+QR « Aide à l'acticité 7 » [sic].
+> NB : Conditions de réalisation : ☞ Les six extrémités des enroulements du stator du moteur du laboratoire sont accessibles. Le couplage n’est pas réalisé. ☞ Le câblage du circuit de puissance et du circuit de commande sont incomplets. Le moteur n’entraîne aucune charge. (p.187)
+
+**I- Démarrage direct à un seul sens de marche**
+
+> Le moteur M4 présente les caractéristiques suivantes : 230V/400V – 50Hz ; 5,9A/3,4A ; 1,5Kw [sic]. (p.187)
+
+1. On adopte pour ce moteur le démarrage direct à un seul sens de marche. Justifier le choix de ce procédé de démarrage. ……
+2. En se référant à « Aide à l'activité 7 » et à la figure 32, compléter sur la figure 30 les schémas du circuit de commande et de puissance du moteur M4.
+
+**Figure 30** (p.188, QR « animation un seul sens »)
+- **Circuit de puissance** : réseau L1, L2, L3 → sectionneur porte-fusibles **Q** (pôles 1-2, 3-4, 5-6, contacts auxiliaires repérés 14 et 24, côté F2) → emplacement **KM1** (1-2, 3-4, 5-6, contacts à dessiner) → emplacement **F1** (1-2, 3-4, 5-6, à dessiner) → **M 3~** (U1, V1, W1), PE.
+- **Alimentation de la commande** : depuis L1 et L2 → fusibles **F2** → contacts de Q → transformateur **T 400 V / 24 V, 63 VA**, PE ; secondaire : un fil vers la ligne haute de commande, l'autre = **N** (ligne basse).
+- **Circuit de commande** : F1 (95-96, NF) → S0 (arrêt d'urgence, NF, 1-2) → S1 (poussoir rouge NF, 1-2) → [segment à compléter] → S2 (poussoir vert NO, 1-2) → bobine KM1 (A1-A2) → N. À droite de S2, avec pointillés `…….`, un contact NO **13-14** non désigné et non raccordé (auto-maintien à placer). Branches : F1 (97-98, NO) → **H3** (orange, « Défaut moteur ») ; **H1** (rouge, « Sous tension ») alimentée directement ; contact **2KM1** (23-24, NO) → **H2** (vert, « Marche moteur »).
+
+**Figure 31** : photo du câblage sur maquettes (moteur, contacteur, boutons, multimètre). **Figure 32** : prise triphasée → sectionneur porte fusibles → contacteur → relais thermique → moteur asynchrone triphasé (U1, V1, W1), conducteur de terre vert de la prise au moteur.
+
+3. Quel est le rôle de la mise à la terre ? ……
+4. (p.189) Compléter la désignation ou le nom des composants du circuit de commande :
+
+| Désignation | Nom |
+|---|---|
+| …… | Bouton d'arrêt d'urgence |
+| S1 | …… |
+| …… | Bouton poussoir « marche » |
+| …… | Bobine du contacteur |
+| 1KM1 | …… |
+| …… | Voyant de signalisation « présence tension » |
+| H2 | …… |
+| …… | Voyant de signalisation « surcharges lentes » |
+
+5. Compléter la désignation, le nom ou le rôle des composants du circuit de puissance et leurs caractéristiques :
+
+| Désignation | Nom | Fonction ou rôle | Caractéristiques |
+|---|---|---|---|
+| Q | Sectionneur porte fusibles | …… | …… |
+| KM1 | …… | Commander le moteur à distance | …… |
+| …… | Relais thermique | …… | …… |
+
+6. Câbler les deux circuits conformément aux schémas de la figure 30 et vérifier leur fonctionnement en présence du professeur.
+7. En se référant au synoptique de dépannage (QR « Synoptique de dépannage ») et en cas d'anomalie constatée, déduire la cause de la panne dans le circuit câblé, rechercher cette panne puis effectuer le dépannage et l'essai. ……
+
+**II- Mesure de puissances** (p.189–190)
+
+> Le moteur fonctionne à vide. On désire mesurer la puissance active absorbée par le moteur par deux méthodes. (p.189)
+
+1. Compléter sur les schémas du circuit de puissance, pour chaque méthode, le branchement du (des) wattmètre(s) et du voltmètre mesurant la tension composée.
+   **Figure 33** (p.190) : deux schémas : L1, L2, L3, N ; ampèremètre A en série sur L1 ; disjoncteur magnétothermique **Q** (pôles 1-2, 3-4, 5-6, déclencheurs thermiques et magnétiques « I> ») ; moteur M 3~ (U1, V1, W1), PE.
+   - « Méthode d'un seul wattmètre » : voltmètre V à raccorder (bornes en pointillés), wattmètre **W1** en série sur la ligne U1 (circuit tension à raccorder).
+   - « Méthode de deux wattmètres » : **WA** en série sur la ligne U1, **WB** sur la ligne V1 (circuits tension à raccorder).
+2. En présence du professeur, câbler chaque montage et prélever les indications :
+
+| Méthode d'un seul wattmètre | | | Méthode de deux wattmètres | |
+|---|---|---|---|---|
+| P1 = …… | U = …… | I0 = …… | PA = …… | PB = …… |
+
+3. Calculer pour chaque méthode la puissance active Pa0, la puissance réactive Q0 et la puissance apparente S0 absorbées par le moteur (QR « Détermination de P, Q, S ») :
+
+| Un seul wattmètre | | | Deux wattmètres | | |
+|---|---|---|---|---|---|
+| Pa0 | S0 | Q0 | Pa0 | Q0 | S0 |
+| …… | …… | …… | …… | …… | …… |
+
+4. Discuter en plénière les résultats obtenus. ……
+
+**III- Démarrage direct à deux sens de marche** (p.190–192)
+
+> Le moteur M1 présente les caractéristiques suivantes : 230V/400V – 50Hz ; 10,2A/5.9A ; 3Kw [sic]. (p.190)
+
+1. On adopte le démarrage direct à deux sens de marche pour le moteur M1. Justifier le choix. ……
+   - 1.1. Que doit-on ajouter au circuit de puissance de la figure 30 pour inverser le sens de rotation du moteur M1 ? ……
+   - 1.2. (p.191) Compléter sur la figure 34 : le circuit de puissance par les liaisons nécessaires pour inverser le sens de rotation et le symbole du sectionneur porte fusibles ; le circuit de commande par les contacts et les désignations qui manquent.
+
+**Figure 34**
+- **Puissance** : L1, L2, L3 → **Q** (1-2, 3-4, 5-6, symbole des pôles à dessiner ; contact auxiliaire 13-14) → **KM1** et, en parallèle, **KM2** (verrouillage mécanique ∇ entre les deux) → **F1** (relais thermique) → M 3~ (U1, V1, W1), PE. Aval de KM2 : une seule liaison dessinée (la borne 2 rejoint la sortie de la borne 2 de KM1 sur la ligne L1/U1) ; les sorties 4 et 6 de KM2 restent en pointillés (à compléter).
+- **Commande** : alimentation entre L2 (via F2 puis Q 13-14) et L1 (fil de retour) ; F1 95-96 → S0 1-2 → S1 1-2 → nœud → S2 (NO, 1-2) en parallèle avec **1KM1** (13-14) → `………` (contact à placer) → **KM1** (A1-A2) ; S3 (NO, 1-2) en parallèle avec `………` (à compléter) → `………` → **KM2** (A1-A2) ; verrouillage ∇ entre les bobines KM1 et KM2.
+
+**Figure 35** : prise triphasée → sectionneur porte fusibles → « Conctacteur Sens1 » / « Conctacteur Sens2 » [sic] → relais thermique → moteur asynchrone. `[erreur source]` : les trois conducteurs en aval du contacteur Sens2 rejoignent ceux du contacteur Sens1 dans le même ordre (rouge sur rouge, noir sur noir, gris sur gris), sans permutation de deux phases ; câblé ainsi, le moteur ne changerait pas de sens. Le croisement correct est celui du résumé p.201. QR « Animation deux sens de marche ».
+
+2. (p.192) Identifier les composants utilisés dans ce montage :
+
+| Désignation | Nom | Rôle ou fonction |
+|---|---|---|
+| KM1 , KM2 | …… | Commander le moteur dans les deux sens |
+| ∇ | Verrouillage mécanique | …… |
+| 1KM1 | …… | Assurer l'auto-alimentation de la bobine du contacteur KM1 |
+| 1KM2 | Contact d'auto-alimentation | …… |
+| …… | Contacts de verrouillage électrique | …… |
+
+3. Câbler les deux circuits conformément aux schémas de la figure 34 et vérifier leur fonctionnement en présence du professeur.
+
+##### Activité 8 — Démarrage étoile-triangle à un seul sens de marche (p.192–195)
+
+QR « Vidéo4 TH5_seq2 », « Aide à l'activité 8 ».
+> Le moteur M3 porte sur sa plaque signalétique les indications suivantes : 400V/690V- 50Hz ; 12A/7A ; 6KW. Ce moteur est couplé sur un réseau 230V/400V- 50Hz. Les caractéristiques Tu=f(n) et I=f(n) du moteur M3 dans le cas de démarrage direct couplé en étoile et dans le cas de démarrage direct couplé en triangle sont représentées respectivement par les figures 36 et 37. (p.192)
+
+**Figure 36** — Tu, Tr (N.m, 0 à 80, pas 10) en fonction de n (tr/mn : 375, 750, 1125, 1500) :
+- Tu triangle : ≈ 60 à n = 0, maximum ≈ 78 vers 1100, chute à 0 à 1500 ;
+- Tu étoile : ≈ 20 à n = 0, maximum ≈ 32 vers 1000, 0 à 1500 ;
+- couple résistant Tr : ≈ 10 à n = 0, ≈ 12 à 375, croissant jusqu'à ≈ 61 vers 1800 ; coupe Tu étoile vers (1200 ; 28) et Tu triangle vers (1450 ; 42).
+
+**Figure 37** — I (A) en fonction de n ; graduations imprimées 8, 16, 24, 32, 40, 48, 56, **74** `[sic : attendu 64]` :
+- courant triangle : ≈ 48 A à n = 0, ≈ 24 A vers 1125, 0 à 1500 ;
+- courant étoile : ≈ 16 A à n = 0, ≈ 8 A vers 1125, 0 à 1500.
+
+1. (p.193) Pour chaque mode de couplage, en se référant aux figures 36 et 37, compléter en : précisant les couples de démarrage Tdλ et Td△ ; prélevant les courants de démarrage Idλ et Id△ ; déduisant les courants de phase Jdλ et Jd△ ; indiquant la tension que peut supporter un enroulement ; précisant la tension appliquée à chaque enroulement.
+   **Schémas** : couplage étoile (L1, L2, L3 ; courant de ligne Idλ, courant d'enroulement Jdλ, tension composée U, tension V aux bornes d'un enroulement) ; couplage triangle (Id△, Jd△, U, V indiquée sur un enroulement).
+
+| Fonctionnement en couplage étoile | Fonctionnement en couplage triangle |
+|---|---|
+| Couple de démarrage Tdλ = …… | Couple de démarrage Td△ = …… |
+| Courant de démarrage Idλ = …… | Courant de démarrage Id△ = …… |
+| Courant de démarrage Jdλ = …… | Courant de démarrage Jd△ = …… |
+| Tension pouvant être supportée par un enroulement …… V | Tension pouvant être supportée par un enroulement …… V |
+| Tension aux bornes d'un enroulement …… V | Tension aux bornes d'un enroulement …… V |
+
+2. Conclure sur les courants de démarrage en calculant les rapports Id△/IN△ et Id△/Idλ (IN△ : courant nominal pour un couplage triangle). Id△/IN△ = …… = …… ; Id△/Idλ = …… = ……
+> **Conclusion** : ✍ Couplé en triangle, le courant de démarrage est …… plus …… que celui du fonctionnement nominal. ✍ Le courant de démarrage en étoile est trois fois plus …… que celui du démarrage en triangle. (p.193)
+
+3. (p.194) Peut-on adopter un démarrage direct à ce moteur couplé en triangle ? Justifier la réponse et conclure. ……
+4. « On désire limiter les risques causés par l'appel du courant fort lors du démarrage direct. »
+   - 4.1. Déduire un procédé de démarrage en cochant la case convenable : ☐ Démarrer le moteur en couplage triangle puis basculer vers un couplage étoile. ☐ Démarrer le moteur en couplage étoile puis basculer vers un couplage triangle.
+   - 4.2. Discuter le choix de la solution adoptée. Qu'appelle-t-on ce procédé ? ……
+5. Le basculement du couplage étoile au couplage triangle est assuré par deux contacteurs KM2 et KM3 (voir figure 38). Compléter le circuit de commande de la figure 39 (désignation des bobines KM2 et KM3) et le circuit de puissance de la figure 39 (liaisons pour raccorder KM2 et KM3).
+
+**Figure 38** : réseau triphasé → disjoncteur magnétothermique (moteur) → contacteur de ligne (avec bloc temporisateur) → contacteur de couplage △ et contacteur de couplage λ (bornes amont pontées, en haut ; bornes aval reliées à la rangée basse de la plaque à bornes) → plaque à bornes du moteur asynchrone triphasé.
+
+**Figure 39** (p.195, QR « Animation démarrage Y/D »)
+- **Puissance** : L1, L2, L3 → disjoncteur magnétothermique **Q** (1-2, 3-4, 5-6) → **KM1** (bornes amont numérotées 2, 4, 6 `[sic : attendu 1, 3, 5]`, aval 2, 4, 6) → U1, V1, W1 du moteur M 3~ (PE). Sorties U2, V2, W2 déjà reliées aux bornes aval 6, 4, 2 (respectivement) de **KM2** et de **KM3** ; les bornes amont 1, 3, 5 de KM2 et KM3 sont en pointillés (à raccorder) ; verrouillage mécanique ∇ entre KM2 et KM3.
+- **Commande** : entre L2 (via fusible **F2**) et L1 ; S0 (NF, bornes imprimées **95-96** `[sic : numérotation d'un contact de relais thermique]`) → S1 (NF, 1-2) → nœud → S2 (NO, 1-2), en parallèle avec la branche **1KM1** (13-14) → KM1 ; après S2, **1KM3** (13-14). Branche gauche : **2KM1** (temporisé NF, 55-56) → **2KM2** (NF, 61-62) → bobine A1-A2 désignée `……` ; branche centrale (depuis le nœud 1KM3 / 1KM1) : **3KM1** (temporisé NO, 67-68) → **2KM3** (NF, 61-62) → bobine désignée `……` ; ∇ entre ces deux bobines ; branche droite : bobine temporisée **KM1** (A1-A2).
+
+6. (p.195) Identifier les composants électriques utilisés pour réaliser un démarrage étoile triangle :
+
+| Désignation | Nom | Rôle ou fonction |
+|---|---|---|
+| …… | Contacteur de ligne | Commander le moteur à distance |
+| KM2 | …… | Coupler les enroulements en triangle |
+| KM3 | Contacteur du couplage λ | …… |
+| 2KM1, 3KM1 | Contacts temporisés | …… |
+
+##### Activité 9 — Critères de choix des composants d'une chaîne de commande et de protection d'un MAS triphasé (p.196–197)
+
+> Le choix d’un moteur asynchrone triphasé dépend de nombreux critères tels que : ▪ Le réseau d’alimentation ; ▪ la machine entraînée ; ▪ le type de démarrage ; ▪ la vitesse de rotation ; ▪ le mode de couplage ; etc… (p.196)
+> Nous cherchons à choisir la référence du moteur **M4** capable d’entraîner les brosses de lavage des jantes. En se référant aux documents constructeurs, (voir codes QR ci-dessous), choisir : - Une référence convenable au moteur triphasé M4 ; - les appareils nécessaires au circuit de démarrage direct. (p.196)
+
+Les catalogues sont uniquement en QR (Moteurs, Relais, Fusibles, Sectionneurs, Contacteurs) : aucune donnée de catalogue imprimée.
+
+**Étape n°1 : Choix du moteur**
+
+| Référence | Puissance nominale (KW) | Vitesse nominale (tr/min) | Couple nominal (Nm) | Courant nominal (A) | Facteur de puissance (4/4) | Rendement (4/4) | Rapport du courant (Id/In) | Rapport du couple (Td/Tn) |
+|---|---|---|---|---|---|---|---|---|
+| …… | …… | …… | …… | …… | …… | …… | …… | …… |
+
+**Étape n°2 : Choix du relais thermique**
+
+| Relais thermique | Fonction | Zone de réglage du relais | Accessoires associés au relais |
+|---|---|---|---|
+| Ref : …… | …… | …… | …… / …… |
+
+(p.197) Texte verbatim :
+> * Fusibles aM (accompagnement Moteur) : Les fusibles de type aM sont principalement utilisés pour la protection des moteurs. Ils sont conçus pour résister aux courants de démarrage élevés des moteurs électriques. * Fusibles gG : Les fusibles de type gG sont généralement utilisés pour la protection des circuits de distribution et de puissance. Ils sont adaptés pour la protection générale des installations électriques. (p.197)
+
+Photo : trois cartouches marquées « 32 A », « 500 V~ », « I₁ = 120 kA », « 14 x 51 » (exemple : le tableau de l'étape n°3 demande une taille 10x38).
+
+**Étape n°3 : Choix des fusibles**
+
+| Fusibles | Fonction | Type | Calibre | Taille cartouches fusibles (mm) |
+|---|---|---|---|---|
+| Ref : …… | …… | aM | …… | 10x38 |
+
+**Étape n°4 : Choisir le sectionneur porte fusibles**
+
+| Sectionneur tripolaire | Fonction | Type de raccordement | Calibre | Taille cartouches fusibles (mm) |
+|---|---|---|---|---|
+| Ref : …… | …… | par vis-triers [sic] | …… | …… |
+
+**Étape n°5 : Choix du contacteur KM1**
+
+| Contacteur tripolaire | Fonction | Puissance | Tension d'alimentation bobine |
+|---|---|---|---|
+| Ref : …… | …… | …… | 24V alternative-50Hz |
+
+##### Résumé — Séquence 2 (p.198–202, transcription intégrale)
+
+**1 Constitution d’un moteur asynchrone triphasé** (p.198)
+> Un moteur asynchrone triphasé se compose de deux parties principales : le stator et le rotor. ▪ Le stator est constitué de trois bobines couplées en étoile ou en triangle. Ces bobines, alimentées par un réseau triphasé, créent un champ magnétique tournant à la vitesse de synchronisme (ns). ▪ Le rotor tourne à une vitesse (n) légèrement inférieure à (ns). (p.198)
+
+Figure (photo éclatée légendée) : Carcasse, Boîte à bornes, Stator bobiné (partie fixe), Roulements à billes, Flasque arrière, Plaque signalétique, Rotor (partie tournante), Flasque avant.
+
+**2 Glissement g** (p.198)
+> ▪ Le glissement (g) est défini par : (p.198)
+
+$$g=\frac{\Omega_s-\Omega}{\Omega_s}=1-\frac{\Omega}{\Omega_s}=\frac{n_s-n}{n_s}=1-\frac{n}{n_s}$$
+
+> Avec : Ω = 2.π.n ; Ωs = 2.π.ns. ▪ **ns = f/p** avec f : fréquence du réseau en Hertz (généralement **f = 50Hz**) ; ns : vitesse de synchronisme en tours par seconde ; p : nombre de paires de pôles du stator. (p.198)
+> Remarque : g est un nombre positif, sans unité et inférieur à 1. Il est exprimé en pourcent. ☞ Au Démarrage, n = 0 ⇨ g= 1. ☞ A vide, n0 ≈ ns ⇨ g ≈ 0 (p.198)
+
+**3 Inversion du sens de rotation d’un moteur asynchrone triphasé** (p.198)
+> On inverse deux phases parmi trois. (p.198)
+
+Figures : plaque à bornes U1, V1, W1 / W2, U2, V2 (barrette horizontale reliant W2, U2, V2) : « Sens 1 » (L1→U1, L2→V1, L3→W1) ; « Inversion de sens » (L1→U1, L2 et L3 croisées).
+
+**4 Vitesse de synchronisme** (p.198)
+
+| Moteur (Nbre de pôles) | 2p | p (Nbre de paires de pôles) | ns (tr/mn) |
+|---|---|---|---|
+| bipolaire | 2 | 1 | 3000 |
+| tétrapolaire | 4 | 2 | 1500 |
+| héxapolaire [sic] | 6 | 3 | 1000 |
+| octopolaire | 8 | 4 | 750 |
+
+**5 Couplage des enroulements statoriques** (p.199)
+
+| Couplage | Liaison des enroulements | Barrettes de liaison | Equations |
+|---|---|---|---|
+| **étoile** | L1, L2, L3 → courants de ligne i1, i2, i3 ; courants d'enroulement j1, j2, j3 ; tensions v1, v2, v3 aux bornes des enroulements, point commun N. « Chaque enroulement est soumis à la tension simple » | plaque : L1, L2, L3 en haut ; les trois bornes du bas reliées horizontalement | $U=\sqrt{3}\,V$ ; $I = J$ |
+| **triangle** | courants i1, i2, i3 ; j (j12, j23, j31 sur le triangle ; j1, j2, j3 sur le schéma linéaire) ; tensions u12, u23, u31. « Chaque enroulement est soumis à la tension composée » | plaque : trois barrettes verticales | $U = V$ ; $I=\sqrt{3}\,J$ |
+
+Note : en triangle, le « V » de « U = V » désigne la tension aux bornes d'un enroulement, pas la tension simple.
+
+**6 « Couplage des enroulements statoriques »** `[sic : le contenu porte sur la mesure des puissances]` (p.199)
+
+| Méthode d’un seul wattmètre (Présence du fil neutre pour la mesure de P) | Méthode de deux wattmètres (Absence du fil neutre) |
+|---|---|
+| $P = 3P_1$ | $P = P_1 + P_2$ ; $Q=\sqrt{3}\,(P_1-P_2)$ |
+| W1 : courant sur R, tension entre R et N ; récepteur triphasé équilibré (R, S, T, N) | W1 : courant sur R, tension entre R et T ; W2 : courant sur S, tension entre S et T ; récepteur triphasé équilibré, N non raccordé |
+
+**7 Puissances mises en jeu** (p.199)
+
+| Puissance | Désignation | Unité | Formule (étoile ou triangle) |
+|---|---|---|---|
+| Active | P | W | $3\,V J\cos\varphi=\sqrt{3}\,U I\cos\varphi$ |
+| Réactive | Q | VAR | $3\,V J\sin\varphi=\sqrt{3}\,U I\sin\varphi$ |
+| Apparente | S | VA | $3\,V J=\sqrt{3}\,U I$ |
+
+Triangle des puissances (P horizontal, Q vertical, S hypoténuse, angle φ) et formules : $S=\sqrt{P^2+Q^2}$ ; $Q=P\tan\varphi$ ; $\cos\varphi=P/S$ ; $\sin\varphi=Q/S$.
+
+**8 Bilan de puissances** (p.200)
+> Pertes mises en jeu : pfs : pertes fer dans le stator. pjs : pertes par effet Joule dans le stator. pjr : pertes par effet Joule dans le rotor. pm : pertes mécaniques. pc : pertes constantes. (p.200)
+> Couples : Tem : couple électromagnétique $T_{em}=P_{em}/\Omega_s$. Tu : couple utile $T_u=P_u/\Omega$. (p.200)
+> Puissances mises en jeu : Pa : puissance absorbée par le moteur. Ptr = Pem : puissance transmise au rotor. P’ : puissance mécanique. Pu : puissance utile. Résistances : r : résistance d’un enroulement statorique. R : résistance entre deux bornes (phases). (p.200)
+
+Diagramme de flux (Stator | Rotor) :
+
+| Grandeur | Formules imprimées |
+|---|---|
+| Pertes constantes | pc = pfs + pm = Pa0 − pjs0 |
+| Pa | $\sqrt{3}\,U I\cos\varphi$ ; Pa = 3.P1 (méthode 1 Watt.) ; Pa = P1 + P2 (méthode 2 watt.) |
+| pjs | (3/2).R.I² (Δ et Y) ; 3.r.J² (Δ et Y) ; 3.r.I² (Y) ; r.I² (Δ) |
+| Ptr | Tem.Ωs ; Pa − (pjs + pfs) |
+| pjr | g.Ptr |
+| P' | Tem.Ω ; Pu + pm ; Ptr.(1−g) |
+| Pu | Tu.Ω ; Ptr(1−g) − pm ; Pa − Σpertes |
+
+**9 Caractéristique mécanique et point de fonctionnement** (p.200)
+Figure : axes Tu (N.m) / n (tr/mn). Courbe Tu = f(n) partant de Td (« Point de démarrage »), creux, maximum, puis branche quasi linéaire descendante **Tu = a.n + b** (pointillé rouge) jusqu'à n0 = ns (« Point de fonctionnement à vide »). Droite du couple résistant **Tr = k.n** ; intersection P = « Point de fonctionnement en charge », de coordonnées (n, Tu).
+
+**10 Démarrage direct à un seul sens de marche** (p.201)
+> Le stator est branché directement sur le réseau d’alimentation triphasé. (p.201)
+
+- Puissance : L1, L2, L3 → sectionneur porte-fusibles **Q** → **KM1** → relais thermique **F1** → M 3~ (U1, V1, W1, PE).
+- Commande : L2 → fusible **F1** `[sic : repère F1 déjà pris par le relais thermique]` → contact **F** (95-96) `[sic]` → S0 (« bouton arrêt d'urgence », NF 1-2) → S1 (« bouton poussoir arrêt », NF 1-2) → [S2 (« bouton poussoir marche », NO 1-2) // **1KM1** (13-14, « contact de maintien (d'auto-alimentation) »)] → **KM1** (A1-A2) → N.
+
+**11 Démarrage direct à deux sens de marche** (p.201)
+> L’inversion du sens de marche est obtenue par la permutation de 2 fils de phases d’alimentation, le troisième restant inchangé. On inverse ainsi le sens du champ tournant, et par conséquent le sens de rotation du rotor. (p.201)
+
+- Puissance : Q → KM1 et KM2 en parallèle (verrouillage mécanique ∇) → F1 → M. En sortie de KM2 : borne 2 → U1, borne 4 → W1, borne 6 → V1 (deux phases permutées).
+- Commande : L2 → F2 → Q (13-14) → F1 (95-96) → S0 → S1 → nœud → [S2 // 1KM1 (13-14)] → **2KM2** (61-62) → **KM1** ; [S3 // 1KM2 (13-14)] → **2KM1** (61-62) → **KM2** ; retour L1. Légendes : « contacts de maintien (d'auto-alimentation) » (1KM1, 1KM2), « contacts de verrouillage électrique » (2KM2, 2KM1) ; ∇ entre bobines.
+
+**12 Démarrage étoile triangle à un seul sens de marche** (p.202)
+> Principe : ▪ Premier temps : mise sous tension et couplage en étoile des enroulements statoriques. Le moteur démarre à tension réduite (tension simple). ▪ Deuxième temps : suppression du couplage étoile et mise en couplage triangle. Le moteur est alimenté à pleine tension (tension composée). (p.202)
+
+**Circuit de puissance et circuit de commande** :
+- Puissance : disjoncteur magnétothermique Q → KM1 (« Contacteur de ligne ») → U1, V1, W1. **KM2 = « Contacteur du couplage (△) »** (amont 1, 3, 5 pris en aval de KM1 sur W1, V1, U1 respectivement ; aval 2, 4, 6 sur W2, V2, U2) — `[erreur source]` : tel que dessiné, chaque pôle de KM2 relie les deux bouts du même enroulement (W1–W2, V1–V2, U1–U2) et le court-circuite ; le couplage triangle exige U1–W2, V1–U2, W1–V2 (barrettes verticales, p.199). Ne pas reprendre ce câblage ; **KM3 = « Contacteur du couplage (Y) »** (amont 1, 3, 5 pontés entre eux ; aval sur W2, V2, U2) ; ∇ entre KM2 et KM3.
+- Commande : L2 → F2 → S0 (95-96) → S1 → nœud → [S2 … // 1KM1 (13-14)] ; après S2 : 2KM1 (55-56, temporisé NF) → 2KM2 (61-62) → bobine **KM3** ; 1KM3 (13-14) en aval de S2, rejoignant le fil de 1KM1 → 3KM1 (67-68, temporisé NO) → 2KM3 (61-62) → bobine **KM2** ; bobine temporisée **KM1** ; retour L1. Légendes : « Contacts temporisés » (2KM1, 3KM1), « Contacts de verrouillage électrique » (2KM2, 2KM3).
+
+**Caractéristiques mécanique et électromécanique** :
+- Tu(n) : « cas du démarrage direct » (départ Tdd) ; « cas du démarrage étoile triangle » : départ Tdd/3, courbe étoile, basculement à **0,85 ns** (saut vertical vers la courbe directe) jusqu'à n0 = ns ; « couple résistant » croissant, coupant la courbe étoile vers 0,85 ns.
+- I(n) : direct (départ Idd) ; étoile-triangle : départ Idd/3, saut à 0,85 ns vers la courbe directe, fin au courant à vide I0 à n0 = ns.
+> Tdd : couple de démarrage direct. Td = Tdd/3 : couple de démarrage étoile triangle. Idd : courant de démarrage direct. Id = Idd/3 : courant de démarrage étoile triangle (p.202)
+
+QR « Evaluation TH5_seq2 ».
+
+##### Grille d'auto-évaluation — Séquence 2 (p.203)
+
+« Thème 5_seq2 », mêmes degrés (5 Excellent … 1 Faible), cases vides.
+- CD1.2 : « J'ai réussi à m'approprier les connaissances relatives aux moteurs asynchrones triphasés à cage. »
+- CD2.2 : « J'ai réussi à mesurer les grandeurs électriques et/ou mécaniques d'un moteur asynchrone triphasé. » ; « J'ai réussi à analyser les caractéristiques mécaniques et/ou électromécaniques d'un moteur asynchrone triphasé. »
+- CD3.2 : « J'ai réussi à traiter les circuits de commande et de puissance. »
+- Compétences de vie : règles de communication (membres du groupe et groupe de classe) ; prise de décisions efficace ; expression claire et courte ; application correcte des consignes de sécurité.
+
+Aucune page « Je réalise mon projet » entre p.158 et p.204 (l'intégration / P.C.E n'est que mentionnée p.159).
+
+##### Bornes de scope observées — Séquence 2
+
+- **INCLUS** : constitution (p.169, 198) ; champ tournant, synchrone/asynchrone, inversion de sens (p.170–171, 198) ; ns = f/p, glissement, paires de pôles (p.171, 198) ; plaque signalétique (p.171, 173, 181) ; couplages étoile/triangle, barrettes, relations U/V, I/J (p.171–172, 193, 199) ; essais à vide et en charge, bilan des puissances et pertes, rendement non demandé explicitement (p.174–183, 200) ; caractéristiques I = f(n), Tu = f(n), points N et V, point de fonctionnement avec couple résistant (p.175–185, 200) ; puissances P, Q, S, méthodes à un et deux wattmètres (p.189–190, 199) ; démarrage direct 1 et 2 sens, verrouillages, auto-maintien, protection (p.187–192, 201) ; démarrage étoile-triangle (p.192–195, 202) ; choix moteur, relais thermique, fusibles aM/gG, sectionneur, contacteur (p.196–197).
+- **EXCLU** (constaté) : autres procédés de démarrage (résistances statoriques, autotransformateur, rotorique, démarreur électronique) ; variation de vitesse / onduleur (l'onduleur ne sert qu'en simulation, p.182) ; freinage électrique ; rotor bobiné (seule la « cage » est nommée p.203, sans description de la cage) ; fonctionnement en génératrice ; fem/tensions induites, lois de Lenz-Faraday (le principe reste expérimental) ; formule explicite du rendement (le terme figure p.158 et dans la fiche moteur p.196, sans formule dans le résumé) ; calcul/réglage détaillé des protections ; démarrage étoile-triangle à deux sens.
+- **Incertitudes** : lectures graphiques des figures 36–37 approchées ; contenu des QR (aides, catalogues, synoptique de dépannage) non accessible.
+- **Erreurs / particularités de la source** : « acticité » (p.186, 187) ; « 1,5Kw / 3Kw » (p.187, 190) ; graduation 74 au lieu de 64 (fig. 37, p.192) ; « Conctacteur » (p.191) ; « moteur atteint » (p.174) ; « potentiometre » (p.175) ; « doit-t-on » (p.178) ; KM1 amont numéroté 2-4-6 (p.195, 202) ; S0 numéroté 95-96 sans contact F1 dans la commande étoile-triangle (p.195, 202) ; F1/F mal repérés (p.201) ; titre du § 6 du résumé erroné (p.199) ; « héxapolaire » (p.198) ; « vis-triers » (p.197) ; relais thermique absent du schéma Y/△ (protection par disjoncteur magnétothermique) ; **contacteur triangle KM2 mal câblé dans le schéma de puissance du résumé (p.202)** : U1–U2, V1–V2, W1–W2 au lieu de U1–W2, V1–U2, W1–V2 ; **figure 35 (p.191) sans croisement de phases** en aval du contacteur Sens2.
+
+### Thème 6 — Moteur à courant continu à excitation indépendante (FONCTION CONVERTIR)
+
+#### Ouverture du thème (p.204–205)
+
+**p.204** — bandeau « FONCTION CONVERTIR », « THÈME 6 — MOTEUR À COURANT CONTINU À EXCITATION INDÉPENDANTE ». Verbatim :
+
+> Le thème “Moteur à courant continu à excitation indépendante” permettra aux apprenants d’approfondir leurs savoirs relatifs aux moteurs à courant continu et d’enrichir, également, leurs habiletés relatives à l’étude, le choix et la commande d’un moteur à courant continu en vue d’entraîner un effecteur d’un système technique.
+
+**COMPOSANTES DES COMPÉTENCES DISCIPLINAIRES ATTENDUES :**
+
+> CD 1.2 — Déterminer les caractéristiques d’une machine ou d’un montage électrique.
+> CD 2.2 — Mettre en œuvre une machine ou un montage électrique et analyser les grandeurs électriques ou mécaniques mises en jeu.
+> CD 3.2 — Décrire une machine électrique ou un montage électrique et en rendre compte.
+
+**COMPÉTENCES DE VIE VISÉES :** Prise de décision. Communication. (Photo d'un poste de TP : alimentation stabilisée, deux machines, multimètres, tachymètre.)
+
+**1 PRÉREQUIS**
+
+> • Caractéristiques d’une machine ou d’un montage électrique.
+> • Règles de sécurité électrique.
+> • Mise en oeuvre d’un montage électrique et analyse des grandeurs électriques ou mécaniques mises en jeu.
+
+**2 SAVOIRS ET SAVOIR-FAIRE NOUVEAUX**
+
+> \* Moteur à courant continu à excitation indépendante
+> • Schéma équivalent.
+> • Bilan énergétique et rendement.
+> • Caractéristiques électriques et mécaniques.
+> • Point de fonctionnement.
+> • Variation de la vitesse: - solution câblée - solution programmée
+> • Applications.
+
+**3 CONDITIONS MATÉRIELLES NÉCESSAIRES**
+
+> • Logiciels. • Maquettes didactiques. • Appareils de mesure des grandeurs électriques et/ou mécaniques. • Alimentation stabilisée 5A.
+
+**4 CRITÈRES D’ÉVALUATION**
+
+> • Identification correcte et choix justifié d’un moteur à courant continu.
+> • Mise en œuvre réussie d’un moteur à courant continu.
+> • Conception correcte d’une carte d’interface de commande d’un moteur à courant continu.
+> • Coopération active.
+> • Solution du problème correcte et optimale.
+> • Exercice de l’esprit critique avec pertinence.
+> • Négociation argumentée.
+> • Produit créatif.
+> • Prise de décision efficace.
+> • Respect des règles de sécurité.
+> • Respect total des règles de communication.
+
+**p.205 — CONTENU DU THÈME 6**
+
+| Phase | Contenu |
+| --- | --- |
+| Situation déclenchante : Activité N°1 | Présenter l’objet d’apprentissage : J’observe, j’analyse la situation et je fixe un plan d’action et les étapes à suivre. |
+| Apprentissage (Je développe, J’applique, Je consolide mes acquis) et Évaluation (J’évalue mes acquis) | Séquence 1 : Moteur à courant continu à excitation indépendante — « Bilan et caractéristiques » : Activités N°2 à 5 ; « Variation de vitesse » : Activités N°6 et 7. CDI.J : CD1.2, CD2.2, CD3.2. Supports : ressources numériques, logiciels, maquettes didactiques, ordinateurs, vidéoprojecteur, oscilloscope, microcontrôleurs, alimentations stabilisées, fils de raccordement, etc. |
+| Intégration (Je réinvestis) | J’intègre mes acquis et je réalise mon P.C.E (Projet Commun Encadré). |
+
+**LIENS DES RESSOURCES NUMÉRIQUES** (p.205) : deux QR codes, « Evaluation TH6 » et « Cours TH6 » (aucune URL imprimée).
+
+#### Séquence 1 — Moteur à courant continu à excitation indépendante (p.206–233)
+
+##### Activité 1 — Situation déclenchante : démarrage des voitures (p.206–207)
+
+QR « Vidéo1 TH6 ». Sous-titre : « Problème réel : démarrage des voitures ». « J’observe l’objet d’apprentissage » (p.206) :
+
+> En 1910, Henry Leland, fondateur de la marque Cadillac, apprenait la mort d’un conducteur suite à un retour de manivelle (manœuvre avortée) lors du démarrage d’une voiture. Il demandait à des ingénieurs d’inventer un système de démarrage pour remplacer la manivelle (figures 1 et 2).
+
+- Figure 1 : photo noir et blanc d'une personne démarrant une voiture à la manivelle. Figure 2 : avant d'une voiture ancienne bleue.
+
+> **Problématique :** Quelle solution technologique était adoptée pour démarrer le moteur en évitant les risques causés par l’utilisation de la manivelle ? (p.206)
+
+« J’analyse la situation — En petits groupes » :
+
+1. Cherchons ensemble des solutions …… (3 lignes) (p.206)
+2. Répondre aux questions suivantes (p.207) :
+   - Quelle est la source d’alimentation du démarreur ? ……
+   - Quelle est la nature du signal (continu ou alternatif) fourni par la source d’alimentation du démarreur ? ……
+   - Quel est le type du moteur (démarreur) utilisé ? ……
+3. Compléter la figure ci-dessous par les principaux constituants d’un moteur à courant continu. (p.207)
+
+**Figure 3** (p.207) : vue écorchée d'un démarreur. Légendes imprimées : solénoïde, noyau plongeur, fourchette, roue-libre, pignon, volant moteur. Un cadre rouge pointillé entoure le moteur ; 3 flèches à légender (`……`) désignent : (a) la pièce cuivrée à lames à gauche, (b) la partie centrale cylindrique feuilletée portant le bobinage, (c) l'enroulement jaune périphérique.
+
+##### Activité 2 — Bilan énergétique : banc à deux machines couplées (p.207–213)
+
+QR « Aide à l’activité 2 » (p.207), « Aide bilan de puissances » (p.208).
+
+**I- Banc d'essais des moteurs électriques** (p.207) :
+
+> Le banc d’essais (figure 4) est constitué de :
+> - Deux machines à courant continu couplées. Ces deux machines sont identiques l’une est utilisée comme moteur et l’autre est utilisée comme générateur ;
+> - Un rhéostat de courant nominal supérieur au courant nominal du générateur.
+
+**Figure 4** (photo) : deux « Moteur à Courant Continu », induit (Armature) entre bornes S1+ et S2−, « Aimants Permanents ». Plaque signalétique lisible au zoom : **Modèle : ELC136802 ; Tension : 24VDC ; Puissance : 48W ; Vitesse : 1000tr/min ; Intensité : 2A**.
+
+**Figure 5 — « Modèle du banc d’esais » [sic]** (p.208) : « Alimentation réglable (Un, In) du moteur utilisé » → énergie électrique → MACHINE 1 (induit, inducteur) → énergie mécanique de rotation (couple et vitesse) → MACHINE 2 (induit, inducteur) → énergie électrique → Charge (rhéostat).
+
+> La machine 1 : fonctionne en moteur à courant continu.
+> La machine 2 : fonctionne en générateur à courant continu et alimente une charge résistive. (p.208)
+
+**II- Caractéristiques nominales du moteur à courant continu** (p.208)
+
+**Figure 6** : source continue (+/−) → ampèremètre A en série (courant I) → moteur M (induit seul, aucun inducteur dessiné) ; voltmètre V en parallèle (tension U, flèche vers le haut) ; arbre commun M–G, vitesse n0 mesurée au tachymètre (vignette) ; génératrice G reliée par l'interrupteur K à un rhéostat Rh.
+
+1. A partir de la plaque signalétique, relever les caractéristiques nominales : tableau Un | In | n : `…… | …… | ……`
+2. Quel est le type du moteur ? ……
+3. Quelle est alors la valeur de la puissance absorbée par l’inducteur P_ai : ……
+
+**III- Essai à vide** — « L’interrupteur k étant ouvert » (p.208–209)
+
+1. Câbler le montage de la figure 6 :
+
+> ■ Alimenter le moteur par une tension constante Un en utilisant une alimentation stabilisée (Un, In).
+> ■ Utiliser un voltmètre pour mesurer la tension aux bornes de l’induit, un ampèremètre pour mesurer l’intensité du courant et un tachymètre optique à affichage numérique pour mesurer la vitesse du moteur.
+
+2. Relever le courant de l’induit I0 et la vitesse du moteur n0. Tableau : Un | I0 | n0 | T_u0 : toutes cases `……`
+3. Mesurer, à chaud, la résistance R aux bornes de l’induit en utilisant un ohmmètre. ……
+4. Calculer : 4.1 La puissance absorbée à vide P_a0. 4.2 Les pertes par effet Joule induit à vide p_jI0. 4.3 Les pertes constantes p_c. 4.4 Représenter le schéma équivalent de l’induit (cadre vide). (p.209)
+
+**IV- Bilan de puissances** (p.209–210)
+
+1. A partir des caractéristiques nominales du moteur et des valeurs trouvées ci-dessus, déterminer : 1.1 puissance absorbée P_a ; 1.2 pertes par effet Joule induit p_jI ; 1.3 puissance électromagnétique P_em ; 1.4 moment du couple électromagnétique T_em ; 1.5 moment du couple de pertes T_p ; 1.6 moment du couple utile T_u ; 1.7 puissance utile P_u. (tout `……`)
+2. Reporter les valeurs nominales trouvées sur le bilan de puissances (**Figure 7**, p.210) : flèche de flux avec entrée `Pa = ……`, première dérivation vers le bas `…. = ……`, puissance intermédiaire `…. = ……`, seconde dérivation vers le haut `…. = ……`, sortie `Pu = ……`.
+
+**V- essai en charge** — « Fermer l’interrupteur k » (p.210)
+
+> NB : pour l’essai en charge utiliser une charge réglable (un rhéostat).
+
+1. Faire varier la charge en agissant sur le curseur du rhéostat. Pour chaque valeur du courant de l’induit I (voir tableau), relever la valeur de la vitesse du moteur.
+
+| I (A) | In/4 = …… | In/2 = …… | 3In/4 = …… | In = …… |
+| --- | --- | --- | --- | --- |
+| n (tr/min) | …… | …… | …… | …… |
+| Tu (Nm) | …… | …… | …… | …… |
+
+2. Détermination du moment du couple utile Tu pour I = In/4 : 2.1 Pa ; 2.2 pertes par effet Joule induit PjI ; 2.3 Pem ; 2.4 Tem (p.211) ; 2.5 Déduire Tu ; 2.6 Placer la valeur de Tu dans le tableau. 3. Refaire le même travail pour les autres valeurs de I. (p.210–211)
+
+4. **Caractéristique de vitesse n = f(I) à U = C^te** (p.211) : 4.1 tracer n = f(I) sur la **figure 8** (papier millimétré vierge ; axes n(tr/min) avec coupure d'axe // et I(A), sans graduations) ; 4.2 Conclure et interpréter. ……
+5. **Caractéristique du couple Tu = f(I) à U = C^te** (p.212) : 5.1 tracer la caractéristique électromécanique Tu = f(I) (**figure 9**, grille vierge Tu(Nm) / I(A)) ; 5.2 Conclure ……; 5.3 Déduire le tracé de la caractéristique Tem = f(I).
+6. **Caractéristique mécanique Tu = f(n) à U = C^te** (p.212–213) : 6.1 tracer Tu = f(n) (**figure 10**, p.213, grille vierge Tu(Nm) / n(tr/min), coupure // sur l'axe n) ; 6.2 Conclure ……
+
+##### Activité 3 — Bilan énergétique : banc d’essai des machines LEROY SOMER (p.213–217)
+
+QR « Aide à l’activité 3 » (p.213), « Aide bilan de puissances » (p.214).
+
+**I- Banc d’essais des moteurs électriques** (p.213) :
+
+> L’étude portera sur le banc représenté par la figure 11.
+
+**Figure 11** (dessin) : Carter de protection ; Moteur d’essai à C.C ; Moteur d’essai à C.A ; Capteur de force ; Frein à poudre ; Dynamo tachymètre (de gauche à droite sur un même axe).
+
+**II- Essai à vide** (p.214)
+
+1. Verbatim :
+
+> Réaliser le montage de la figure 12 et faire tourner le moteur sans aucune charge. Le potentiomètre qui contrôle le couple résistant (charge mécanique) exercé par le frein à poudre doit être à zéro (moteur à vide).
+
+**Figure 12** (lue au zoom) :
+- Bloc d'alimentation : « Inducteur 220V DC » (bornes + / −) et « Induit 0 - 275V DC » (+ / −).
+- Cadre MODELEC : ampèremètre A (bornes 2A / 0A) en série dans le circuit inducteur ; ampèremètre A (20A / 0A) en série dans le circuit induit (borne + induit → 20A, 0A → borne + du moteur) ; voltmètre V (500V / 0V) en parallèle sur l'induit.
+- Moteur M : enroulement inducteur séparé (excitation indépendante), induit + / −.
+- Arbre M → frein à poudre (enroulement +/−) → dynamo tachymétrique DT.
+- Cadre MODMECA : bornes « Frein + / − » (vers l'enroulement du frein), « Capteur de couple », « Dynamo tachymétrique ».
+
+2. Mesurer puis remplir : Induit : U(V) | I0(A) | n0(tr/min) ; Inducteur : u(V) | i(A) — toutes cases `……`.
+3. Mesurer à chaud à l’ohmmètre la résistance R de l’enroulement induit et r de l’enroulement inducteur : R = ……, r = ……
+4. Calculer : 4.1 Les pertes par effet Joule induit et inducteur. 4.2 La puissance totale absorbée à vide par le moteur. 4.3 « La f.c.é.m. « E’0 » et en déduire le coefficient de proportionnalité « K » entre E’0 et la vitesse de rotation n0 (en tr/s). » (p.214) 4.4 Représenter le schéma équivalent du moteur (cadre vide, p.215).
+
+**III- Essai en charge** (p.215)
+
+> Compléter le tableau des valeurs en agissant sur le potentiomètre de contrôle du couple résistant (charge mécanique) exercé par le frein à poudre pour faire varier la charge. On maintient la tension appliquée à l’induit constante.
+
+Tableau I(A) | U(V) | n(tr/min) | Tu(Nm) : 6 lignes, la 1re `I0 = ……`, quatre lignes vierges, la dernière `In = ……` ; toutes les autres cases `……`.
+
+2. **n = f(I) à U = C^te et i = C^te** : 2.1 tracer sur la figure 13 (p.216, grille vierge, coupure // sur l'axe n) ; 2.2 Conclure et interpréter ……
+3. **Tu = f(I) à U = C^te et i = C^te** : 3.1 tracer sur la figure 14 ; 3.2 Conclure …… ; 3.3 Déduire le tracé de Tem = f(I). (p.216)
+4. **Tu = f(n) à U = C^te et i = C^te** : 4.1 tracer sur la figure 15 (grille vierge, coupure // sur l'axe n) ; 4.2 Conclure …… (p.217)
+
+##### Activité 4 — Bilan énergétique : logiciel de simulation MCC.exe (p.217–221)
+
+**I- Schéma de simulation — Figure 16** (p.217) :
+- Machine 1 : induit alimenté par la source U1(V) via interrupteur I1 et ampèremètre A1 DC (affiche 0), voltmètre V1 DC (0) en parallèle ; inducteur alimenté par « U inducteur (V) » avec ampèremètre A2 DC (0) et voltmètre V2 DC (0).
+- Machine 2 (couplée) : induit débitant sur un Rhéostat via interrupteur I2 ; inducteur alimenté par une source, ampèremètre A DC (affiche 1.2), voltmètre V DC (affiche 180).
+- Afficheur1 « n en tr/min » (0) ; Afficheur2 « T en Nm » (0).
+
+**II- Détermination de la résistance de l’induit** (p.218), QR « Aide bilan de puissances »
+
+1. Lancer le logiciel en cliquant sur l’icône MCC placée sur le bureau puis OK.
+2. « Mesure de la résistance R de l’induit de la machine 1 (moteur à CC) à rotor bloqué » : alimenter l’induit par une tension de 9 V ; cocher « rotor bloqué » (sous l’arbre du moteur) ; fermer l’interrupteur induit ; relever V1 et A1 : U = ……, I = …… ; ■ Déduire la valeur de R de l’induit de la machine1 …… ; ■ Donner le nom de la méthode utilisée ……
+3. Représenter le schéma équivalent de l’induit à rotor bloqué (n = 0). (cadre vide)
+
+**III- Essai en charge** (p.218)
+
+1. Démarrer la Machine 1 (moteur) : décocher « rotor bloqué » ; « U inducteur (V) » : taper 180 V puis valider ; « U1 (V) » : taper 30 V puis valider ; fermer l’interrupteur Induit ; « U1 (V) » : taper 220 V puis valider.
+2. Régler la machine 2 (génératrice) (p.219) : choisir le rhéostat 100 Ohms ; relever n et Tu pour I = I0 puis fermer l’interrupteur de **l’induit 2**.
+3. Pour différentes positions du curseur du rhéostat, compléter :
+
+| I (A) | I0 = …… | In/4 = …… | In/2 = …… | 3In/4 = …… | In = …… |
+| --- | --- | --- | --- | --- | --- |
+| n (tr/min) | …… | …… | …… | …… | …… |
+| Tu (Nm) | 0 | …… | …… | …… | …… |
+
+4. **n = f(I) à U = C^te et i = C^te** : 4.1 tracer (figure 17, grille vierge, coupure // sur n) ; 4.2 « Conclure sur les variations de la vitesse n du moteur en fonction du courant I absorbé par son induit. » …… (p.219)
+5. **Tu = f(I)** (p.220) : 5.1 « Tracer la caractéristique de couple Tu=(I). » [sic : « f » omis] (figure 18, grille vierge) ; 5.2 Conclure sur les variations de Tu en fonction de I …… ; 5.3 « Déduire le tracé de la caractéristique du couple électromagnétique Tem(I) sur la figure 18. » ; 5.4 Pour I = 3In/4, déduire graphiquement Tem = ……, Tu = ……, Tp = ……
+6. **Tu = f(n)** (p.221) : 6.1 tracer (**figure 19**). La grille porte déjà la « Caractéristique de la charge Tr(n) » : droite croissante, ne partant pas de l'origine (débute à l'extrême gauche vers 60 % de la hauteur de l'axe Tu et monte jusqu'au haut de la grille vers le milieu-droit) ; aucune graduation ; coupure // sur l'axe n.
+   6.2 Déterminer les coordonnées du point de fonctionnement et la puissance utile : Tu = ……, n = ……, Pu = …… ; « Pour ce point de fonctionnement, relever à partir de la courbe Tu(I), la valeur de l’intensité du courant induit I. » I = ……
+   6.3 Puissance absorbée Pa = …… ; 6.4 rendement en % η = ……
+
+##### Activité 5 — Banc d’essais des moteurs électriques : BOYUAN811 (p.222–226)
+
+QR « Aide à l’activité 5 ».
+
+> L’étude porte sur le banc représenté ci-dessous (figure 20). (p.222)
+
+**Figure 20** : photo ; Moteur à courant continu ; Capteur de couple ; Frein magnétique ; Moteur triphasé.
+
+**I - Essai à vide** (p.222)
+
+1. Mode opératoire verbatim :
+
+> Enclencher le disjoncteur général (DZ47). Enclencher le bouton marche/arrêt d’urgence (SB). Cliquer sur le bouton sensitif intitulé (Moteur à courant continu), son passage au couleur rougeâtre indique que le moteur est sous tension. Dans la fenêtre de l’écran tactile, actionner les touches sensitives (+ et /ou -) relatives au courant d’excitation. Lire la vitesse dans la case située en bas à droite. Passer à la fenêtre des grandeurs par action sur la touche (détail) et relever les valeurs à vide.
+
+2. Tableau : Induit U(V) | I0(A) | n0(tr/min) ; Inducteur u(V) | i(A) : `……`.
+3. Mesurer à chaud R (induit) et r (inducteur) « par la méthode directe » : R = ……, r = ……
+4. Calculer (p.223) : 4.1 pertes Joule dans l’induit ; 4.2 pertes Joule dans l’inducteur ; 4.3 puissance absorbée à vide par l’induit ; 4.4 par l’inducteur ; 4.5 puissance totale absorbée à vide ; 4.6 la f.c.é.m à vide « E’0 » ; 4.7 les pertes constantes ; 4.8 comparer la puissance absorbée à vide par l’induit avec les pertes constantes.
+5. Que peut-on conclure ? ……
+
+**II - Essai en charge** (p.223)
+
+1. Mêmes manipulations (DZ47, SB, bouton « Moteur à courant continu », courant d’excitation, lecture de la vitesse), puis :
+
+> Pour charger le moteur, il suffit de mettre en service le frein par action sur le bouton sensitif correspondant et faire varier la charge en agissant sur les boutons (+ et -) relatifs au courant frein.
+
+2. Prendre quelques mesures et compléter (p.224) : lignes frein, I (A), n (tr/min), Tu (Nm), 4 colonnes, toutes `……`.
+3. **Caractéristique de couple** : « C’est la courbe représentative du couple Tu en fonction du courant absorbé I par le moteur pour différentes charges. » 3.1 tracer Tu = f(I) à U=C^te, i=C^te (figure 21, grille vierge) ; 3.2 Commenter …… (p.224)
+4. **Caractéristique de vitesse** : « C’est la courbe représentative de la vitesse n en fonction du courant absorbé I par le moteur pour différentes charges. » 4.1 tracer n = f(I) (figure 22, coupure // sur n) ; 4.2 Commenter …… (p.225)
+5. **Caractéristique mécanique** : « C’est la courbe représentative du couple utile Tu en fonction de la vitesse n » ; 5.1 tracer Tu = f(n) (figure 23, p.226, coupure // sur n) ; 5.2 Commenter …… (p.225–226)
+
+##### Activité 6 — Simulation d’un hacheur série (p.226–229)
+
+QR « Aide à l’activité 6 ». **Figure 24 — Schéma de principe du hacheur série** (p.226) : source U (+ en haut) ; en série l'interrupteur électronique H (symbole de thyristor à double trait sur la gâchette, courant i_H, tension u_H fléchée vers la source) ; au nœud suivant la diode D en parallèle (cathode en haut ; tension u_D fléchée vers le bas, courant i_D vers le haut) ; tension v après le nœud ; puis bobine L (courant i, tension u_L) en série avec l'induit (cadre « Induit » : résistance R et f.c.é.m E', tensions R.i et E') ; u_M aux bornes de l'induit.
+
+**I- Identification des constituants** (p.227) : « Identifier les composants électroniques qui constituent le hacheur série représenté par la figure 24. » …… / ……
+
+**II- Étude d’un hacheur série alimentant un moteur à courant continu** (p.227) :
+
+> Sur le logiciel de simulation changer la charge en appuyant sur le bouton " Changer la charge".
+> Le hacheur alimente un moteur à courant continu sous une tension nominale U = 36V et avec une vitesse de rotation nominale n = 484 tr/min.
+
+**Figure 25** (capture « Hacheur série par S. Bizet du lycée P. de Girard, Avignon » ; « Le transistor et la diode sont considérés parfaits ») : Rapport cyclique 0.25, Fréquence 500 Hz ; montage : transistor T (C, B, E) avec Rb et source v_BB, diode D, bobine L = 0 H, moteur avec frein (curseur FREIN mini/maxi), n = 484 tr/min ; boutons « Changer la charge », « Reprendre », « Ralentir », « Accélérer ». Relevés (axe des temps jusqu'à 0,002 s) : U moyenne 36, instantanée 36 ; v moyenne 9, instantanée 36 ; iD moyenne 0, instantanée 0 (graduation 2,875) ; i charge moyenne 0,7187, instantanée 2,875.
+
+1. Régler f = 500 Hz et α = 0,25.
+2. Pour L = 0 ; 0,1H ; 0,5H et 1H, observer sur une période T l’allure du courant i. Phrases à compléter (verbatim) :
+
+> La bobine d’inductance L permet de …… les fluctuations (les ondulations) du courant dans …… On dit qu’elle lisse le courant. D’où le nom de bobine de ……
+> Si l’inductance L diminue, les ondulations du courant dans l’induit ……
+> Si l’inductance L augmente, les ondulations du courant dans l’induit ……
+
+3. Régler le rapport cyclique α = 0,25. (p.228)
+   3.1 Lancer la simulation et visualiser u(t) (alimentation), v(t) (charge), u_H(t) (commutateur électronique), i(t) (charge), i_H(t) (interrupteur H), i_D(t) (diode D).
+   3.2 « Tracer l’oscillogramme de la tension aux bornes de l’interrupteur H et aux bornes de la charge. » **Figure 26** : deux repères vierges superposés, u_H(V) / t(ms) et v(V) / t(ms), sans graduations.
+4. Pour différentes valeurs de α : 4.1 relever la tension moyenne <v> aux bornes du moteur :
+
+| Rapport cyclique α | 0,25 | 0,5 | 0,75 | 1 |
+| --- | --- | --- | --- | --- |
+| Tension moyenne <v> | …… | …… | …… | …… |
+
+   4.2 « Vérifier que la tension moyenne aux bornes du moteur est régie par la relation : <v> = α.U » ……
+5. « Analyser le fonctionnement du hacheur et compléter le schéma équivalent du montage dans chaque intervalle de temps. » (p.228–229)
+
+**❖ « 0 ≤ t < T »** [sic : manifestement $0 \le t < \alpha T$] (p.229) :
+
+> L’interrupteur H est …… et la diode est …… Il y a transfert de l’énergie vers le moteur.
+> u_H = …… v = …… i_H = …… i_D = ……
+
+**Figure 27** : schéma de la figure 24 où H et D sont remplacés par des emplacements ouverts à compléter ; boucle pointillée orange passant par la source U, H, L et l'induit.
+
+**❖ αT ≤ t < T** :
+
+> L’interrupteur H est …… et la diode est ……
+> u_H = …… v = …… i_H = …… i_D = ……
+> Il n’y a pas d’échange d’énergie : C’est la phase de « roue libre » et la diode D est appelée …… Elle permet de …… l’interrupteur H lors de sa commutation.
+
+**Figure 28** : même schéma, boucle pointillée orange passant par D, L et l'induit seulement.
+
+6. « Par pair, récapituler les nouveaux savoirs » (p.229), encadré verbatim :
+
+> ■ Un hacheur série est un convertisseur continu-continu. Il est constitué principalement par un …… électronique fonctionnant en commutation. Il délivre à sa sortie une …… unidirectionnelle de valeur moyenne …… d’expression <v> = V_moy = ……
+> Avec : U étant la tension …… du hacheur série (continue constante), α étant le …… (0 ≤ α ≤ 1).
+> ■ Si le rapport cyclique α varie alors V_moy varie et la vitesse du moteur à courant continu …… .
+
+##### Activité 7 — Variateur de vitesse d’un moteur à courant continu d’entraînement des essuie-glaces d’une voiture (p.230–233)
+
+**I- Présentation** (p.230) :
+
+> On désire concevoir une carte électronique permettant de faire varier la vitesse du moteur d’entrainement des essuie-glaces d’une voiture.
+
+**Figure 29** : commodo d'essuie-glace (A : positions 2, 1, ---, O, v ; B : molette ; C : commande) et photo d'un pare-brise.
+
+**II- Solution câblée** — 1. Schéma : « On donne, à la figure 30, le schéma de simulation du variateur de vitesse ».
+
+**Figure 30** (lue au zoom) :
+- Alimentation : BAT1 15V et BAT2 15V en série, point milieu à la masse → +Vcc et −Vcc.
+- ALI1 (TL081) : broche 3 (+) reliée à R2 (1 k) et R1 (1,5 k) ; R1 entre sortie (6) et broche 3 ; R2 entre la sortie V3 d'ALI2 (rebouclage) et la broche 3 ; broche 2 (−) à la masse ; 7 = +VCC, 4 = −VCC ; broches 1, 5 non connectées. Sortie = V2.
+- ALI2 (TL081) : R4 (10 k) entre V2 et broche 2 (−) ; C1 (100 nF) entre sortie (6) et broche 2 ; broche 3 (+) à la masse ; alimentation imprimée : broche 4 = −VCC, broche 7 = +VCC. Sortie = V3.
+- ALI3 (TL081) : broche 2 (−) = V3 ; broche 3 (+) = Vref ; broche 4 = −VCC, 7 = +VCC ; sortie (6) = V4.
+- Diviseur : +VCC → R5 (3 k) → R6 (1 k) → masse. Commutateur rotatif SW1 (SW-ROT-4) : position 4 = +VCC ; position 3 = point R5/R6 ; position 2 = masse ; position 1 = −VCC. Commun → Vref (voltmètre par rapport à la masse) → ALI3 broche 3 et voie C de l'oscilloscope. (Curseur dessiné sur la position 2.)
+- Sortie : V4 → R3 (10 k) → base de Q1 (2N2219) ; émetteur à la masse ; collecteur → moteur M → +24 V ; diode 1N4001 en antiparallèle sur M (cathode vers +24 V) ; voltmètre V aux bornes de M.
+- Oscilloscope : A = V4, B = V3, C = Vref, D libre.
+
+> Vref est une tension continue variable issue d’un commutateur à quatre positions (p.230)
+
+2. Travail demandé :
+2.1 Compléter (p.230) :
+
+| | A.L.I.1 | A.L.I.2 | A.L.I.3 |
+| --- | --- | --- | --- |
+| Type de polarisation | …… | …… | …… |
+| Régime de fonctionnement | …… | …… | …… |
+| Nom du montage | …… | (case barrée) | …… |
+
+2.2 « A l’aide d’un oscilloscope, visualiser les signaux v3(t), Vref(t) et v4(t) pour différentes positions du commutateur SW1. Que remarque-t-on? » …… (p.231)
+2.3 Quel est le type du transistor Q1 ? ……
+2.4 :
+
+| V4 | Transistor Q1 (saturé / bloqué) | Moteur M (alimenté / non alimenté) |
+| --- | --- | --- |
+| +15V | …… | …… |
+| −15V | …… | …… |
+
+2.5 « Pour différentes positions du commutateur SW1, compléter le tableau ci-dessous : * En déterminant graphiquement le rapport cyclique α ; * en calculant la tension moyenne <v> aux bornes du moteur selon la relation <v> = 24. α. »
+
+| Position de SW1 | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| α | …… | …… | …… | …… |
+| <v> (V) | …… | …… | …… | …… |
+
+**III- Solution programmée** (p.231), QR « Aide à l’activité 7 » :
+
+> La variation de vitesse des essuie-glaces est assurée par un montage à base du microcontrôleur de type PIC 16F876A (voir figure 31).
+
+**Figure 31** :
+- Diviseur : +5V → R1 (1,5 k) → R2 (1,5 k) → R3 (3 k) → masse. SW1 (SW-ROT-4) : 4 = +5V, 3 = point R1/R2, 2 = point R2/R3, 1 = masse ; commun = Vref → RA0/AN0 (broche 2).
+- LCD1 LM016L : VSS (1) et RW (5) à la masse ; VDD (2) et VEE (3) au 5 V ; RS (4) → RB0 (21) ; E (6) → RB1 (22) ; D4–D7 (11–14) → RB4–RB7 (25–28) ; D0–D3 libres.
+- RC2/CCP1 (broche 13) → R4 (1 k) → base de Q1 (2N2219) et voie C de l'oscilloscope ; émetteur à la masse ; collecteur → moteur M → +24 V ; D1 1N4001 aux bornes de M. Ni quartz ni MCLR câblés sur le dessin.
+
+1. Algorithme (p.232, « Algorithme 1 ») :
+
+```
+Déclaration des variables
+Connexion de l’afficheur LCD
+Fonction principale
+Configuration des registres
+Initialisation du convertisseur CAN
+Initialisation de l’afficheur LCD
+Initialisation du module PWM avec une fréquence 1000Hz
+
+Boucle infinie
+  Début boucle
+    N ← résultat de la conversion
+    Calcul de la valeur de la tension de référence (Vref)
+    Calcul de la vitesse du moteur d’entrainement des essuie-glaces (n)
+    Calcul de la valeur du rapport cyclique (k)
+    Affichage de la valeur de Vref
+    Affichage de la valeur de K
+    Affichage de la valeur de la vitesse n
+    Activer le module PWM
+  Fin boucle
+Fin programme.
+```
+
+2. Analyse de fonctionnement (p.232) :
+2.1 Tableau « Canal du C.A.N | Sortie M.L.I » : …… | ……
+2.2 « Le commutateur SW1 fournit à sa sortie la tension « Vref » comprise entre 0 et 5V. »
+- a- « Le convertisseur C.A.N du microcontrôleur convertit cette tension en un nombre « N » sur 10 bits (N varie de 0 à 1023). Exprimer N en fonction de Vref. » ……
+- b- « La vitesse de rotation (n) du moteur d’entraînement des essuie-glaces varie entre 0 et 3000tr/min. Exprimer n en fonction du résultat de la conversion N. » ……
+- c- « La technique M.L.I. est utilisée pour faire varier la vitesse de rotation du moteur d’entraînement des essuie-glaces grâce à la variation du rapport cyclique k de 0 à 255. K étant le paramètre à faire passer dans la routine PWM1_set_duty (k). Exprimer K en fonction du résultat de conversion N. » ……
+
+3. Programmation (p.232–233) : « compléter le programme ci-après afin de faire varier la vitesse des essuie- glaces. »
+
+```c
+// Déclaration des variables
+unsigned int N,Vref,vitesse; unsigned char k;
+char Vreftxt[2]; char vitessetxt[6]; char ktxt[4];
+//Connexion de l’afficheur LCD
+sbit LCD_RS at RB0_bit; sbit LCD_EN at RB1_bit;
+sbit LCD_D4 at RB4_bit; sbit LCD_D5 at RB5_bit;
+sbit LCD_D6 at RB6_bit; sbit LCD_D7 at RB7_bit;
+sbit LCD_RS_Direction at TRISB0_bit;
+sbit LCD_EN_Direction at TRISB1_bit;
+sbit LCD_D4_Direction at TRISB4_bit;
+sbit LCD_D5_Direction at TRISB5_bit;
+sbit LCD_D6_Direction at TRISB6_bit;
+sbit LCD_D7_Direction at TRISB7_bit;
+// Fonction principale
+void main() {
+  ADCON1  = 0x…………..; //Configurer le PortA en mode analogique
+  TRISC  = 0;
+  …………………………..(1000);
+  …………………………………….;
+  lcd_init();
+  lcd_cmd(_lcd_cursor_off);
+  lcd_cmd(_lcd_clear);
+  while(1) {
+      // N ← résultat de la conversion
+      N = …………………………………….;
+      // Calcul
+      …………………=N*5.0/1023.0;
+      …………………=N*3000.0/1023.0;
+      …………………=N*255.0/1023.0;
+      //Affichage de la valeur de Vref
+      wordTostr(Vref,Vreftxt); lcd_out(1,3,”Vref”);lcd_out(2,1,Vreftxt);
+     //Affichage de la valeur de k
+      byteTostr(k,ktxt);lcd_out(1,10,”…………”); lcd_out(2,8,……………);
+      //Affichage de la valeur de la vitesse n
+      wordTostr(vitesse,vitessetxt);lcd_out(1,16,”n”); lcd_out(2,12,Vitessetxt);
+       // Activer le module PWM
+      ……………_start();      PWM1_set_duty(………);
+      }
+}
+```
+
+4. « Compiler le programme et simuler son fonctionnement à l’aide d’un logiciel de simulation. » (p.233)
+
+##### Bornes de scope observées (Séquence 1, p.206–233)
+
+**INCLUS** : constituants du MCC (p.207) ; banc moteur–génératrice, rhéostat de charge (p.207–208) ; plaque signalétique (p.208) ; essai à vide, pertes constantes (p.208–209, 214, 222–223) ; mesure de R à chaud à l'ohmmètre (p.209, 214), « méthode directe » (p.222), essai à rotor bloqué (p.218) ; schéma équivalent (p.209, 215) ; bilan de puissances, Pem, couples Tem/Tp/Tu, rendement (p.209–210, 221) ; E' = K·n (p.214) ; caractéristiques n(I), Tu(I), Tem(I), Tu(n) (p.211–226) ; point de fonctionnement avec charge Tr(n) (p.221) ; hacheur série, roue libre, lissage, <v> = αU (p.226–229) ; variateur à ALI (générateur de signaux triangulaires + comparateur) et transistor (p.230–231) ; commande MLI par PIC 16F876A, CAN 10 bits, LCD (p.231–233).
+
+**EXCLU** (constaté dans les activités) : moteurs à excitation série, shunt ou composée ; inversion du sens de rotation / pont en H ; réglage de vitesse par le flux (inducteur) ou par rhéostat de démarrage, aucun calcul du courant de démarrage ; fonctionnement en génératrice non étudié (la machine 2 sert de charge) ; hacheur parallèle ou réversible ; ondulation du courant non calculée ; choix/dimensionnement du transistor et de la diode non traités.
+
+**Incertitudes / remarques** : contenu des QR codes non lu ; figures 8–10, 13–15, 17–18, 21–23, 26 sont des grilles vierges sans échelle ; figure 19 : droite Tr(n) sans graduation.
+
+#### Résumé (cours officiel, p.234–235)
+
+**p.234**
+
+**① Constitution d’un moteur à courant continu**
+
+> Le moteur à courant continu est un convertisseur d’énergie électrique en énergie mécanique. Il est constitué de deux parties principales :
+> ➤ Une partie fixe appelée inducteur (ou stator). L’inducteur peut être à aimant permanent ou bobiné alimenté en courant continu. Il a pour rôle de créer un champ magnétique.
+> ➤ Une partie mobile appelée induit (ou rotor). L’induit porte des conducteurs parcourus par un courant continu (alimentation du moteur).
+
+**② Force contre électromotrice**
+
+$E' = N.\phi.n$
+
+> E’ : f.c.e.m s’exprime en Volt (V)
+> N : nombre de conducteurs actifs de l’induit.
+> n : fréquence (vitesse) de rotation s’exprime en (tr/s).
+> Φ: flux magnétique crée [sic] sous un pôle par l'inducteur s’exprime en (Wb)
+
+> N: Cte et φ = Cte , Soit Nφ = K = Cte , E' = K.n
+
+**③ Schéma équivalent de l’induit** — figure : moteur M (courant I entrant, tension U) ≡ résistance R (tension R.I) en série avec la source E' ; U aux bornes de l'ensemble.
+
+$U = E' + R.I$
+
+> U : tension aux bornes de l’induit (V)
+> E’ : f.c.e.m (V)
+> R : résistance de l’induit (Ω)
+> I : courant dans l’induit (A)
+
+**④ Bilan de puissances** — schéma en flèche, deux cadres imbriqués : « Moteur à électroaimant » (tout le bilan) et « Moteur à aimant permanent » (partie à partir de PaI, sans l'inducteur).
+
+| Grandeur (légende du schéma) | Expression imprimée |
+| --- | --- |
+| Puissance absorbée par l’induit | PaI = U.I |
+| Puissance absorbée par le moteur | Pa = U.I + uex.iex |
+| Puissance absorbée par l’inducteur | Pai = uex.iex |
+| Pertes par effet Joule dans inducteur | Pji = rex.iex² ; Pji = uex.iex |
+| Pertes par effet joule dans induit | PjI = R.I² |
+| Puissance électromagnétique | Pem = U.I - R.I² ; Pem = E’.I ; Pem = Tem.Ω |
+| Pertes collectives | pc = Tp.Ω ; pc = E’0.I0 |
+| Puissance utile | Pu = Pem-pc ; Pu = Tu.Ω |
+
+Rendement : $\eta = Pu / Pa$
+
+> Pour déterminer les pertes collectives pc on réalise un **essai à vide**.
+
+$pc = E'_0.I_0$ avec $E'_0 = U - R.I_0$
+
+**p.235**
+
+**⑤ Caractéristiques [imprimé « Caractérstiques » sic] d’un moteur à courant continu** (3 graphes, sans graduations)
+- « Caractéristique de vitesse n = f(I) » : droite n(I) légèrement décroissante, partant du point (I0 « Courant à vide », n0 « Vitesse à vide »).
+- « Caractéristique du couple Tu = f(I) » : deux droites croissantes parallèles. Tu(I) part de (I0, 0) ; Tem(I) au-dessus, prolongée en pointillés jusqu'à l'origine ; écart vertical constant = « Couple des pertes (Tp) » ; Tem(I0) = Tp.
+- « Caractéristique mécanique Tu=f(n) » : droites décroissantes Tu(n) (coupe l'axe des n en n0, « Vitesse à vide ») et Tem(n) à sa droite ; écart = Tp ; Tem(n0) = Tp.
+
+**⑥ Point de fonctionnement**
+
+> Le point de fonctionnement se trouve sur l’intersection de la caractéristique mécanique du moteur et de la courbe qui caractérise le moment du couple résistant de la charge.
+
+$Tu = Tr$
+
+Figure : axes Tu(Nm), Tr(Nm) / n(tr/min) ; droite Tu(n) décroissante coupant l'axe en n0 ; courbe croissante Tr(n) « Couple résistant » issue de l'origine ; intersection P « Point de fonctionnement » d'abscisse n, d'ordonnée Tu=Tr.
+
+**⑦ Hacheur série** — « Définition et symbole »
+
+> Un hacheur série est un convertisseur statique « continu – continu ». Il permet d’obtenir une tension continue réglable à partir d’une tension continue fixe.
+
+Symbole : source U (+/−) → bloc « Hacheur » barré d'une diagonale (« = » en entrée, « = » avec flèche de réglage en sortie) → tension v réglable → M.
+
+**⑧ Schéma d’un hacheur série à transitor [sic]** — Figure : cadre « Hacheur » : « Circuit de commande » → base (i_B) d'un transistor NPN en série (collecteur côté source, u_H, i_H) ; diode D de roue libre en parallèle (cathode en haut, i_D) ; sortie v ; hors cadre : bobine L (courant i) en série avec M.
+
+> ➤ D : diode de roue libre. Elle protège le transistor contre les surtensions provoquées par la bobine de l’induit.
+> ➤ L : bobine de lissage. Elle permet de lisser le courant dans l’induit.
+> ➤ Le circuit de commande permet de commander le transistor périodiquement.
+
+**⑨ Caractéristiques et valeur moyenne de la tension** (QR « Evaluation TH6 »)
+
+Rapport cyclique : $\alpha = t_f / T$. Tension Moyenne : $V_{moy} = \alpha.U$.
+
+Chronogramme v(V) / t(ms) : v = U de 0 à αT (durée t_f, « Transistor saturé ») ; v = 0 de αT à T (« Transistor bloqué ») ; puis v = U (« Transistor saturé ») ; V_moy en trait pointillé horizontal sous U.
+
+#### Grille d’auto-évaluation (p.236)
+
+Échelle : 5 Excellent, 4 Très bien, 3 Passable, 2 Insuffisant, 1 Faible (tubes 98 %, 85 %, 50 %, 35 %, 15 %). Cases vides.
+
+| Compétence | Critère (verbatim) |
+| --- | --- |
+| CD1.2 Déterminer les caractéristiques d’une machine ou d’un montage électrique. | J’ai réussi à m’approprier les connaissances relatives au moteur à courant continu. |
+| CD2.2 Mettre en œuvre une machine ou un montage électrique et analyser les grandeurs électriques ou mécaniques mises en jeu. | J’ai réussi à analyser les caractéristiques d’un moteur à courant continu. |
+| CD2.2 | J’ai réussi à choisir et mettre en œuvre une carte d’interface de commande d’un moteur à courant continu ; |
+| CD2.2 | J’ai réussi à mettre en œuvre un variateur de vitesse d’un moteur à courant continu et analyser le fonctionnement |
+| CD3.2 Décrire une machine électrique ou un montage électrique et en rendre compte. | J’ai réussi à concevoir une carte de commande d’un moteur à courant continu avec interface. |
+| CD3.2 | J’ai réussi à développer un programme pour varier la vitesse d’un moteur à courant continu. |
+| Compétences de vie et les éducations à… | J’ai respecté les règles de communication avec les membres du groupe et mon groupe classe. |
+| idem | J’ai appris à prendre les décisions d’une manière efficace. |
+| idem | J’ai exprimé mes idées d’une manière claire, courte et dans un langage adapté à mes différents interlocuteurs. |
+| idem | J’ai appliqué correctement les consignes de sécurité. |
+
+Aucune page « Je réalise mon projet » ni P.C.E. dans le thème 6 (on passe de l'activité 7 p.233 au résumé p.234), bien que le p.205 annonce le P.C.E.
+
+#### Bibliographie et webographie (p.237)
+
+**Bibliographie** : Manuel de cours, 4ème année de l’enseignement secondaire, CNP ; Manuel d’activités, idem ; Technologie des systèmes techniques, 7ème année technique Tome II, CNP ; Electronique 4ème, 5ème, 6ème et EM édition 1987, CNP ; Automatique tome 1 et 2, F.VASSEUR – J.AHETZ-ETCHEBER ; Précis d’électronique cours et exercices résolus, J.L.AZAM – Tome 2 ; Technologie et schémas d’électricité – niveau 2 travaux pratiques, HENRI NEY ; Electronique terminale F2, J.NIARD – Y.RENOUX – N.BASTIDE – R.MERAT ; Génie électrique, 4ème année sciences techniques, manuel d’activités, CNP ; idem, manuel de cours, CNP ; TST, 4ème année technique, manuel de cours, CNP ; TST, 4ème année technique, manuel d’activités, CNP.
+
+**Webographie** :
+- Le_moteur_asynchrone.html
+- http://fabrice.sincere.pagesperso-orange.fr/#qcm.
+- http://phys.free.fr/elec1.htm.
+- http://fisik.free.fr/ressources/MoteurAsynchrone.pdf
+- http://pv.meyne.free.fr/cours/numerique/Fonction_integree/fiche_333.htm
+- https://sciencesappliquees.com/sti2d/sin/219-conversion-analogique-numerique-et-numerique-analogique
+- https://www.technologuepro.com/cours-automate-programmable-industriel/Cours-Grafcet-notions-avancees.htm
+- https://www.siloged.fr/cours/html/ssi_grafcet/index.html
+- http://www.lab.cnrs.fr/cours_automatique/grafcet/sommaire.htm
+- https://c.21-bal.com/category/Cours/
+- https://c.21-bal.com/doc/51/index.html
+- http://electronique.aop.free.fr/liste_aop.html
+- https://design-and-enhanced-audio-systems.eu/index.html
+
+#### Liens des ressources numériques (p.238–240)
+
+Colonnes : N° | Description du fichier | Nom du fichier | Lien. Chaque lien a la forme `https://tech4elec.education.tn/ThemeX/doc/<fichier>` (PDF) ou `.../ThemeX/videos/<fichier>` (mp4), X = thème du fichier.
+
+| N° | Description | Fichier (`.pdf` sauf mention) |
+| --- | --- | --- |
+| 1 | Evaluation Th1 seq1 | qr1_p11 |
+| 2 | Evaluation Th1 seq2 | qr2_p11 |
+| 3 | Evaluation Th1 seq3 | qr3_p11 |
+| 4 | Projet 01 Th1 | qr5_p11 |
+| 5 | Cours Th1 | qr6_p11 |
+| 6 | Video1 Th1 seq1 | qr8_p12.mp4 |
+| 7 | Aide à l'activité 2 seq1 | qr9_p14 |
+| 8 | Annexe MikroC | qr10_p14 |
+| 9 | Aide à l'activité 3 seq1 | qr11_p17 |
+| 10 | Aide à l'activité 4 seq1 | qr12_p18 |
+| 11 | Aide à l'activité 5 seq1 | qr13_p19 |
+| 12 | Aide à l'activité 2 seq2 | qr16_p25 |
+| 13 | Aide à l'activité 3 seq2 | qr17_p28 |
+| 14 | Aide à l'activité 4 seq2 | qr18_p29 |
+| 15 | Aide à l'activité 2 seq3 | qr21_p35 |
+| 16 | Aide à l'activité 3 seq3 | qr22_p36 |
+| 17 | Aide à l'activité 4 seq3 | qr23_p40 |
+| 18 | Evaluation Th1 seq3 | qr24_p43 |
+| 19 | Phase d'intégration | qr25_p44 |
+| 20 | Video1 Th1 seq3 | qr26_p44.mp4 |
+| 21 | Savoir plus | qr27_p45 |
+| 22 | Evaluation Th2 | qr28_p49 |
+| 23 | Projet01 Th2 | qr29_p49 |
+| 24 | Projet02 Th2 | qr30_p49 |
+| 25 | Projet03 Th2 | qr31_p49 |
+| 26 | Projet04 Th2 | qr32_p49 |
+| 27 | Datasheet des circuits intégrés | qr33_p49 |
+| 28 | Video1 Th2 | qr34_p50.mp4 |
+| 29 | Aide à l'activité 1 Th2 | qr35_p50 |
+| 30 | Aide à l'activité 2 Th2 | qr36_p53 |
+| 31 | Aide à l'activité 3 Th2 | qr37_p58 |
+| 32 | Aide à l'activité 4 Th2 | qr38_p61 |
+| 33 | Video2 Th2 | qr39_p65.mp4 |
+| 34 | Aide à l'activité 6 Th2 | qr40_p67 |
+| 35 | Aide à l'activité 7 Th2 | qr41_p68 |
+| 36 | Aide à l'activité 8 Th2 | qr42_p70 |
+| 37 | Evaluation Th2 | qr43_p77 |
+| 38 | Evaluation Th3 seq1 | qr48_p81 |
+| 39 | Evaluation Th3 seq2 | qr49_p81 |
+| 40 | Projet1 Th3 | qr50_p81 |
+| 41 | Cours Th3 | qr51_p81 |
+| 42 | Video1 Th3 seq1 | qr53_p82.mp4 |
+| 43 | Aide à l'activité 2 Th3 | qr54_p85 |
+| 44 | Aide à l'activité 3 Th3 | qr55_p88 |
+| 45 | Aide à l'activité 4 Th3 | qr56_p90 |
+| 46 | Aide à l'activité 5 Th3 | qr57_p91 |
+| 47 | Aide à l'activité 6 Th3 | qr58_p92 |
+| 48 | Aide à l'activité 7 Th3 | qr59_p94 |
+| 49 | Aide à l'activité 8 Th3 | qr60_p95 |
+| 50 | Capteur a effet Hall | qr61_p95 |
+| 51 | Aide à l'activité 9 Th3 | qr62_p96 |
+| 52 | Aide à l'activité 10 Th3 | qr63_p98 |
+| 53 | Aide à l'activité 11 Th3 | qr64_p100 |
+| 54 | Video1 Th3 seq2 | qr67_p104.mp4 |
+| 55 | Aide à l'activité 1 Th3 seq2 | qr68_p104 |
+| 56 | Guide EDUGRAF | qr69_p106 |
+| 57 | Aide à l'activité 2 Th3 seq2 | qr70_p110 |
+| 58 | Video2 Th3 seq2 | qr71_p110.mp4 |
+| 59 | Guide EDUGRAF | qr72_p112 |
+| 60 | Aide à l'activité 3 Th3 seq2 | qr73_p116 |
+| 61 | Projet fabrication d'une enceinte | qr75_p125.mp4 |
+| 62 | Evaluation Th4 | qr76_p125 |
+| 63 | Cours Th4 | qr77_p125 |
+| 64 | Video1 Th4 | qr78_p126.mp4 |
+| 65 | Savoir plus Batterie Li-ion | qr79_p127 |
+| 66 | Aide à l'activité 2 Th4 | qr80_p129 |
+| 67 | Aide à l'activité 13 Th4 | qr81_p150 |
+| 68 | Projet Th4 | qr83_p156.mp4 |
+| 69 | Evaluation Th5 seq1 | qr84_p159 |
+| 70 | Evaluation Th5 seq2 | qr85_p159 |
+| 71 | Cours Th5 | qr86_p159 |
+| 72 | video1 Th5 seq1 | qr88_p160.mp4 |
+| 73 | video2 Th5 seq1 | qr89_p160.mp4 |
+| 74 | Aide à l’activité 1 Th5 seq2 | qr92_p168 |
+| 75 | Savoir plus voiture TESLA | qr93_p168 |
+| 76 | video1 Th5 seq2 voiture TESLA | qr94_p168.mp4 |
+| 77 | video2 Th5 seq2 | qr95_p169.mp4 |
+| 78 | Animation Champ tournant | qr96_p170.mp4 |
+| 79 | Aide à l'activité 2 Th5 seq2 | qr97_p171 |
+| 80 | Bilan de puissance Th5 | qr98_p173 |
+| 81 | Frein à poudre | qr99_p175 |
+| 82 | Vidéo Th5 seq2 | qr102_p186.mp4 |
+| 83 | Aide à l'activité 7 | qr103_p187 |
+| 84 | Animation un seul sens de marche | qr127_p188.mp4 |
+| 85 | Synoptique de dépannage | qr104_p189 |
+| 86 | Détermination de P Q S | qr105_p190 |
+| 87 | Animation démarrage 2 sens | qr106_p191.mp4 |
+| 88 | Vidéo 4 Th5 seq2 | qr107_p192.mp4 |
+| 89 | Aide à l'activité 8 Th5 seq2 | qr108_p194 |
+| 90 | Animation démarrage YD | qr109_p195.mp4 |
+| 91 | Catalogue moteurs | qr110_p196 |
+| 92 | Catalogue Relais | qr111_p196 |
+| 93 | Catalogue Fusibles | qr112_p197 |
+| 94 | Catalogue Sectionneurs | qr113_p197 |
+| 95 | Catalogue Contacteurs | qr114_p197 |
+| 96 | Evaluation Th6 | qr116_p205 |
+| 97 | Cours Th6 | qr117_p205 |
+| 98 | Video1 Th6 | qr118_p206.mp4 |
+| 99 | Aide à l’activité 2 Th6 | qr119_p207 |
+| 100 | Aide bilan de puissances Th6 | qr120_p208 |
+| 101 | Aide à l'activité 3 Th6 | qr121_p213 |
+| 102 | Aide à l'activité 5 Th6 | qr123_p222 |
+| 103 | Aide à l'activité 6 Th6 | qr124_p226 |
+| 104 | Aide à l'activité 7 Th6 | qr125_p231 |
+| 105 | Aide à l'activité 6 Th5 seq2 | qr127_p186 |
+
+#### 4e de couverture
+
+Absente des fichiers : le troisième PDF (228461P03, 70 pages) se termine à la page imprimée 240 (fin du tableau des liens).
+
+##### Bornes de scope observées (résumé, p.234–235)
+
+**INCLUS** : constitution ; E' = N·φ·n = K·n (n en tr/s) ; U = E' + R·I ; bilan de puissances complet (aimant permanent et électroaimant) ; pertes collectives et essai à vide ; rendement ; caractéristiques n(I), Tu(I)/Tem(I), Tu(n)/Tem(n) ; point de fonctionnement ; hacheur série (définition, symbole, diode de roue libre, bobine de lissage, α = tf/T, Vmoy = α·U).
+
+**EXCLU** (du résumé) : définition de Ω et relation Ω = 2πn non écrite ; expression de Tem en fonction de K et I (ex. Tem = K·I/2π) non donnée ; ALI, comparateur, MLI du PIC (traités en activité 7 mais absents du résumé) ; excitation série/shunt, inversion du sens, freinage, démarrage.
+
+#### Erreurs manifestes et incertitudes
+
+1. `[erreur source]` p.229 : « 0 ≤ t < T » au lieu de 0 ≤ t < αT.
+2. p.220 : « Tu=(I) » au lieu de Tu=f(I).
+3. `[erreur source]` p.233 (programme) : `Vref` est déclarée `unsigned int`, donc `N*5.0/1023.0` est tronqué à l'entier (3,75 V s'affiche 3) ; `char Vreftxt[2]` trop court pour wordToStr, qui écrit 5 caractères + terminateur (débordement) ; `Vitessetxt` (majuscule) alors que la variable est `vitessetxt` ; `lcd_cmd(_lcd_cursor_off)` recopié en minuscules. Ni la casse ni le comportement n'ont été vérifiés par compilation.
+4. p.232–233 : l'algorithme écrit tantôt k tantôt K.
+5. p.234–235 : « crée » (créé), « Caractérstiques », « transitor ». p.234 : « Pji = uex.iex » (les pertes Joule de l'inducteur égalent la puissance qu'il absorbe).
+6. p.222–223 : « au couleur rougeâtre » [sic].
+7. p.230 : sur la figure 30, les libellés d'alimentation d'ALI2 et ALI3 sont −VCC en broche 4 et +VCC en broche 7 (conforme) ; position dessinée du curseur SW1 (vers 2) non significative.
+8. p.226 : H est dessiné avec un symbole de type thyristor, alors que p.227/235 en font un transistor.
+9. p.206 : histoire du démarreur (Leland, « 1910 ») recopiée telle quelle, non vérifiée.
+10. p.240 : deux numéros de fichier « qr127 » (lignes 84 et 105).
+11. p.207 : la plaque porte « Puissance : 48W », soit exactement 24 V × 2 A : c'est la puissance absorbée, à ne pas prendre pour la puissance utile Pu.
+12. p.227 : « l’intensité du courant i aux bornes de la charge » [sic : un courant traverse la charge].
+
 ## 3. Notes pédagogiques / méthode
 
 ### 3.1 La démarche que le manuel impose (p.6, p.8–9)
@@ -8609,9 +13031,8 @@ de fin de thème est rattachée au dernier chapitre de son thème.
 - **Manuel élève** : `228462` — « TECHNOLOGIE — Génie mécanique — Manuel d'activités — 4ème année
   Sciences Techniques » (CNP), 2 tomes, 288 pages, **source de scope ET de contenu** de cette
   fiche. Le chapitrage du §4 et ses plages de pages en sont tirés.
-- **Manuel élève NON revendiqué** : `228461` — « Génie électrique - Manuel d'activités », 3 tomes.
-  Seconde spécialité de la même matière, hors périmètre de cette fiche (voir l'avertissement en
-  tête). À transcrire dans une fiche distincte, par une autre session.
+- **Manuel élève, seconde spécialité** : `228461` — « Génie électrique - Manuel d'activités », 3 tomes, 240 pages, source de scope
+  et de contenu du § 2 bis et des chapitres 26 à 41.
 - **Taybah** : aucun fichier école pour ce niveau/cette matière.
 - **Divergences signalées** : sans objet — il n'y a qu'une source, donc aucune divergence
   guide ↔ manuel possible. Les incohérences **internes** au manuel, elles, sont consignées au §6.

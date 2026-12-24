@@ -1,0 +1,104 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Exercice 2 ⭐⭐⭐ : le même équilibre dans un bécher, puis dans une pile",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. On mélange 100 mL d'une solution de Ni²⁺ à 5·10⁻² mol·L⁻¹ et 100 mL d'une solution de Co²⁺ à 6·10⁻² mol·L⁻¹, avec de la poudre de cobalt en excès et de la grenaille de nickel. À l'équilibre, il reste 10⁻³ mol d'ions Ni²⁺. Dans quel sens le système a-t-il évolué, et quelle observation le prouve ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens direct : n(Ni²⁺) a diminué"
+        },
+        {
+          "id": "b",
+          "text": "Sens inverse : n(Ni²⁺) a diminué"
+        },
+        {
+          "id": "c",
+          "text": "Sens direct : C₂ dépasse C₁"
+        },
+        {
+          "id": "d",
+          "text": "Sens inverse : C₂ dépasse C₁"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au départ n(Ni²⁺) = 5·10⁻² × 0,100 = 5·10⁻³ mol, à l'équilibre 10⁻³ mol : des ions Ni²⁺ ont disparu, ce qui est le sens direct de Ni²⁺ + Co → Ni + Co²⁺. La comparaison des concentrations initiales ne suffit pas sans K.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. On mélange 100 mL d'une solution de Ni²⁺ à 5·10⁻² mol·L⁻¹ et 100 mL d'une solution de Co²⁺ à 6·10⁻² mol·L⁻¹, avec de la poudre de cobalt en excès et de la grenaille de nickel. À l'équilibre, il reste 10⁻³ mol d'ions Ni²⁺. Calculer la constante d'équilibre K de l'équation Ni²⁺ + Co ⇄ Ni + Co²⁺.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1
+      },
+      "explanation": "Il a disparu 4·10⁻³ mol d'ions Ni²⁺ : il s'en est formé autant de Co²⁺, soit 6·10⁻³ + 4·10⁻³ = 10⁻² mol. Les deux ions occupant le même volume, K = [Co²⁺]/[Ni²⁺] = 10⁻²/10⁻³ = 10.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. Avec le même équilibre, de constante K = 10, on réalise à θ la pile Co | Co²⁺ (6·10⁻² mol·L⁻¹) || Ni²⁺ (5·10⁻² mol·L⁻¹) | Ni, chaque solution ayant 100 mL ; on admet que la loi E = E° − 0,03 log Π reste valable. Calculer la f.é.m. standard E° de cette pile, en volts, au centième.",
+      "answerKey": {
+        "value": 0.03,
+        "tolerance": 0.002,
+        "unit": "V"
+      },
+      "explanation": "À l'équilibre E = 0 et Π = K : E° = 0,03 log 10 = +0,03 V. Le coefficient 0,03 vaut à 25 °C ; le sujet ne précise pas θ, on l'admet ici. K = 10 n'est pas la valeur à 25 °C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. Avec le même équilibre, de constante K = 10, on réalise à θ la pile Co | Co²⁺ (6·10⁻² mol·L⁻¹) || Ni²⁺ (5·10⁻² mol·L⁻¹) | Ni, chaque solution ayant 100 mL ; on admet que la loi E = E° − 0,03 log Π reste valable. Avec E° = 0,03 V, quelle est la f.é.m. initiale et la réaction spontanée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E ≈ +0,028 V ; Ni²⁺ + Co → Ni + Co²⁺"
+        },
+        {
+          "id": "b",
+          "text": "E ≈ +0,028 V ; Ni + Co²⁺ → Ni²⁺ + Co"
+        },
+        {
+          "id": "c",
+          "text": "E ≈ +0,032 V ; Ni²⁺ + Co → Ni + Co²⁺",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "d",
+          "text": "E ≈ +0,032 V ; Ni + Co²⁺ → Ni²⁺ + Co"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = [Co²⁺]/[Ni²⁺] = 6/5 = 1,2 et E = 0,03 − 0,03 log 1,2 ≈ 0,028 V. E > 0 : la réaction directe a lieu, le cobalt s'oxyde et les ions Ni²⁺ sont réduits sur le nickel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. Avec le même équilibre, de constante K = 10, on réalise à θ la pile Co | Co²⁺ (6·10⁻² mol·L⁻¹) || Ni²⁺ (5·10⁻² mol·L⁻¹) | Ni, chaque solution ayant 100 mL. La pile débite jusqu'à l'arrêt. On donne M(Ni) = 58,7 et M(Co) = 58,9 g·mol⁻¹. Comment ont varié les masses des lames ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ni : +0,23 g ; Co : −0,24 g"
+        },
+        {
+          "id": "b",
+          "text": "Ni : −0,23 g ; Co : +0,24 g"
+        },
+        {
+          "id": "c",
+          "text": "Ni : +0,29 g ; Co : −0,29 g"
+        },
+        {
+          "id": "d",
+          "text": "Ni : −0,29 g ; Co : +0,29 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'arrêt [Co²⁺]/[Ni²⁺] = K = 10 et la somme reste 0,11 mol·L⁻¹, donc [Ni²⁺] = 0,01 mol·L⁻¹ : 0,04 × 0,100 = 4·10⁻³ mol d'ions Ni²⁺ se sont déposés. La lame de nickel gagne 4·10⁻³ × 58,7 ≈ 0,23 g et celle de cobalt perd 4·10⁻³ × 58,9 ≈ 0,24 g. Les valeurs de 0,29 g supposent que tous les ions Ni²⁺ ont disparu.",
+      "difficulty": 3
+    }
+  ]
+}

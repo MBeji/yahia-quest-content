@@ -1,0 +1,141 @@
+{
+  "title": "Test de compréhension ⭐ : l'alarme et ses interruptions",
+  "questions": [
+    {
+      "prompt": "Un programme principal est interrompu. Que fait le microcontrôleur quand la routine d'interruption se termine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il recommence le programme principal depuis sa première ligne"
+        },
+        {
+          "id": "b",
+          "text": "Il reste dans la routine jusqu'à une remise à zéro du circuit"
+        },
+        {
+          "id": "c",
+          "text": "Il reprend le programme principal au point où il s'était arrêté"
+        },
+        {
+          "id": "d",
+          "text": "Il termine le programme et attend une nouvelle mise sous tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La routine est une parenthèse : à sa fin, le microcontrôleur revient au programme principal à l'endroit de l'arrêt, sans le recommencer ni l'abandonner.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un programme MikroC, qu'est-ce qui lance l'exécution de la fonction void interrupt() ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un évènement autorisé, détecté par le microcontrôleur"
+        },
+        {
+          "id": "b",
+          "text": "Un appel interrupt(); écrit dans la boucle infinie de main"
+        },
+        {
+          "id": "c",
+          "text": "Un appel interrupt(); écrit avant la boucle de main"
+        },
+        {
+          "id": "d",
+          "text": "La fin de chaque tour de la boucle infinie de main"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La routine n'est appelée par aucune ligne du programme : c'est l'évènement (indicateur levé, source autorisée, GIE à 1) qui la déclenche, à un instant quelconque.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel registre contient les bits d'autorisation et les indicateurs des interruptions INT et RBI ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TRISB"
+        },
+        {
+          "id": "b",
+          "text": "ADCON1"
+        },
+        {
+          "id": "c",
+          "text": "PORTB"
+        },
+        {
+          "id": "d",
+          "text": "INTCON"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "INTCON réunit GIE, les autorisations (INTE, RBIE…) et les indicateurs (INTF, RBIF…). TRISB règle le sens des broches et PORTB leur état.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "RB4 à RB7 et RB0 sont des entrées et le programme a écrit INTCON = 0x88;. Quels évènements provoquent une interruption ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RB5 passe de 0 à 1"
+        },
+        {
+          "id": "b",
+          "text": "RB0 passe de 0 à 1"
+        },
+        {
+          "id": "c",
+          "text": "RB7 passe de 1 à 0"
+        },
+        {
+          "id": "d",
+          "text": "Le Timer0 déborde"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "0x88 = 1000 1000 : seuls GIE et RBIE sont à 1. Un changement sur RB5 ou RB7, dans un sens ou dans l'autre, interrompt. RB0 dépend de INTE et le Timer0 de T0IE, tous deux à 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le programme écrit TRISC = 0x07;. Combien de broches du port C sont alors des entrées ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "broches"
+      },
+      "explanation": "0x07 = 0000 0111 : trois bits sont à 1 (RC0, RC1 et RC2). Un 1 dans TRIS met la broche en entrée, donc 3 entrées ; les 5 autres sont des sorties.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle ligne MikroPascal fait la même chose que if (PORTB.B0 == 1) n = 0; en MikroC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "if (PORTB.0 := 1) then n = 0;"
+        },
+        {
+          "id": "b",
+          "text": "if (PORTB.0 = 1) then n := 0;"
+        },
+        {
+          "id": "c",
+          "text": "if (PORTB.0 == 1) then n := 0;"
+        },
+        {
+          "id": "d",
+          "text": "if (PORTB.0 = 1) then n = 0;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En MikroPascal, la comparaison s'écrit = et l'affectation :=. == est l'écriture MikroC de la comparaison, et = seul n'y affecte pas une valeur : la bonne ligne est if (PORTB.0 = 1) then n := 0;.",
+      "difficulty": 2
+    }
+  ]
+}

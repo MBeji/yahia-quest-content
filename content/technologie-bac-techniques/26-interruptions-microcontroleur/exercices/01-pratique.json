@@ -1,0 +1,197 @@
+{
+  "title": "⭐ Exercice : reconnaître la source et le registre",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "manuel": {
+    "pages": "12-19",
+    "items": [
+      "Activité 1 (questions 1, 2)",
+      "Activité 3 (questions 1 à 3)",
+      "Activité 4"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Sur un PIC16F876A, à quelle broche doit-on relier un détecteur pour utiliser l'interruption externe INT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RA0"
+        },
+        {
+          "id": "b",
+          "text": "RB1"
+        },
+        {
+          "id": "c",
+          "text": "RB0"
+        },
+        {
+          "id": "d",
+          "text": "RB4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "INT est l'interruption par un front sur RB0. RB4 à RB7 appartiennent à l'autre source externe, RBI ; RA0 et RB1 ne sont pas des sources d'interruption.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque bit du registre INTCON à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "GIE"
+        },
+        {
+          "id": "l2",
+          "text": "INTE"
+        },
+        {
+          "id": "l3",
+          "text": "RBIE"
+        },
+        {
+          "id": "l4",
+          "text": "INTF"
+        },
+        {
+          "id": "r1",
+          "text": "Accepter l'interruption due à un front sur RB0"
+        },
+        {
+          "id": "r2",
+          "text": "Signaler qu'un front vient d'arriver sur RB0"
+        },
+        {
+          "id": "r3",
+          "text": "Accepter ou refuser toutes les interruptions"
+        },
+        {
+          "id": "r4",
+          "text": "Accepter l'interruption due à RB4 à RB7"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "GIE est l'autorisation générale ; INTE autorise la source RB0 et RBIE la source RB4 à RB7 ; INTF est l'indicateur, levé par le microcontrôleur quand le front arrive.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une interruption INT est autorisée. Remets dans l'ordre ce qui se passe lors d'une intrusion.",
+      "options": [
+        {
+          "id": "c",
+          "text": "La routine d'interruption exécute son traitement"
+        },
+        {
+          "id": "a",
+          "text": "Un front arrive sur RB0 et INTF passe à 1"
+        },
+        {
+          "id": "d",
+          "text": "La routine efface INTF et se termine"
+        },
+        {
+          "id": "b",
+          "text": "Le programme principal est suspendu"
+        },
+        {
+          "id": "e",
+          "text": "Le programme principal reprend sa boucle"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le front lève d'abord l'indicateur ; comme la source est autorisée, le programme principal est suspendu, la routine agit puis efface l'indicateur, et enfin le programme principal reprend.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle instruction, écrite au début de main, autorise l'interruption par RB0 et elle seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "INTCON = 0x88;"
+        },
+        {
+          "id": "b",
+          "text": "INTCON = 0x90;"
+        },
+        {
+          "id": "c",
+          "text": "INTCON = 0x98;"
+        },
+        {
+          "id": "d",
+          "text": "INTCON = 0x10;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0x90 = 1001 0000 met GIE et INTE à 1. 0x88 autorise RBI, 0x98 les deux, et 0x10 met INTE à 1 sans l'autorisation générale GIE.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En MikroC, la boucle infinie s'écrit while (1). Comment l'écrit-on en MikroPascal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "while (1) begin"
+        },
+        {
+          "id": "b",
+          "text": "for true do"
+        },
+        {
+          "id": "c",
+          "text": "while true do"
+        },
+        {
+          "id": "d",
+          "text": "if true then"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En MikroPascal on écrit while true do, suivi du bloc begin … end. for compte des tours et if ne répète rien.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de broches du port B peuvent déclencher l'interruption RBI ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "broches"
+      },
+      "explanation": "RBI surveille RB4, RB5, RB6 et RB7 : 4 broches, à condition qu'elles soient configurées en entrées.",
+      "difficulty": 1
+    }
+  ]
+}

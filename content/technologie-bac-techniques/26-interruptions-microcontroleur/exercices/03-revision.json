@@ -1,0 +1,195 @@
+{
+  "title": "⭐⭐ Révision (type examen) : ports, fronts et INTCON",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "manuel": {
+    "pages": "15-23",
+    "items": [
+      "Activité 2 (question 1)",
+      "Activité 4",
+      "Activité 5 (question 2)",
+      "Résumé"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "RB0, RB4 et RB5 reçoivent des détecteurs ; les cinq autres broches du port B commandent des voyants. Quelle valeur écrire dans TRISB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0x13"
+        },
+        {
+          "id": "b",
+          "text": "0x8C"
+        },
+        {
+          "id": "c",
+          "text": "0x31"
+        },
+        {
+          "id": "d",
+          "text": "0xCE"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les bits 5, 4 et 0 valent 1 (entrées), les autres 0 : 0011 0001 = 0x31. 0x13 échange les deux chiffres, 0x8C lit les bits dans l'ordre inverse et 0xCE confond entrée et sortie.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque écriture MikroC à son équivalent MikroPascal.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "y == 5"
+        },
+        {
+          "id": "l2",
+          "text": "x = 3"
+        },
+        {
+          "id": "l3",
+          "text": "0x2A"
+        },
+        {
+          "id": "l4",
+          "text": "{ a = 1; b = 0; }"
+        },
+        {
+          "id": "r1",
+          "text": "x := 3"
+        },
+        {
+          "id": "r2",
+          "text": "begin a := 1; b := 0; end"
+        },
+        {
+          "id": "r3",
+          "text": "y = 5"
+        },
+        {
+          "id": "r4",
+          "text": "$2A"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "La comparaison == devient =, l'affectation = devient :=, le préfixe 0x devient $ et les accolades deviennent begin … end.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle valeur, écrite en décimal, faut-il placer dans INTCON au début de main pour autoriser l'interruption RBI seule ?",
+      "answerKey": {
+        "value": 136
+      },
+      "explanation": "Il faut GIE (bit 7) et RBIE (bit 3) : 1000 1000 = 128 + 8 = 136, soit 0x88. La valeur 144 (0x90) autoriserait INT.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La sortie d'un détecteur relié à RB0 reste à 1 pendant toute la présence de l'intrus et vaut 0 le reste du temps. On veut que l'interruption parte au moment où l'intrus s'en va. Quelle instruction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OPTION_REG.INTEDG = 1;"
+        },
+        {
+          "id": "b",
+          "text": "OPTION_REG.INTEDG = 0;"
+        },
+        {
+          "id": "c",
+          "text": "INTCON.INTF = 0;"
+        },
+        {
+          "id": "d",
+          "text": "TRISB.B0 = 0;"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le départ de l'intrus fait passer RB0 de 1 à 0 : c'est un front descendant, choisi par INTEDG = 0. Avec 1, la routine partirait dès l'arrivée ; INTF = 0 ne choisit aucun front et TRISB.B0 = 0 mettrait RB0 en sortie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les quatre zones d'une alarme sont sur RB4 à RB7. Le détecteur de RB6 change d'état. Quel bit de INTCON passe à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "INTF"
+        },
+        {
+          "id": "b",
+          "text": "T0IF"
+        },
+        {
+          "id": "c",
+          "text": "RBIE"
+        },
+        {
+          "id": "d",
+          "text": "RBIF"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un changement sur RB4 à RB7 lève l'indicateur RBIF. RBIE est l'autorisation, écrite par le programme ; INTF concerne RB0 et T0IF le Timer0.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles conditions sont nécessaires pour qu'un front sur RB0 lance la routine d'interruption ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RB0 est configurée en entrée"
+        },
+        {
+          "id": "b",
+          "text": "Le bit GIE vaut 1"
+        },
+        {
+          "id": "c",
+          "text": "Le bit RBIE vaut 1"
+        },
+        {
+          "id": "d",
+          "text": "Le bit INTE vaut 1"
+        },
+        {
+          "id": "e",
+          "text": "main contient l'appel interrupt();"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le signal du détecteur est lu par RB0 en entrée, et la chaîne demande INTE et GIE à 1. RBIE concerne RB4 à RB7, et la routine ne s'appelle jamais dans le programme.",
+      "difficulty": 2
+    }
+  ]
+}
