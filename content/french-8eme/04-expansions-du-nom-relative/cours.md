@@ -23,7 +23,7 @@ Il existe **trois** grandes façons d'étendre un GN :
 L'**adjectif épithète** est un adjectif qualificatif placé **juste à côté du nom**, à l'intérieur du GN. Il s'accorde en **genre** et en **nombre** avec ce nom.
 
 - avant le nom : _un **long** silence_, une _**belle** représentation_
-- après le nom : _un projecteur **éblouissant**_, des applaudissements **nourris**\_
+- après le nom : _un projecteur **éblouissant**, des applaudissements **nourris**_
 
 Comme il fait partie du GN, on peut **le supprimer** ou le **déplacer autour du nom** sans casser la phrase : _un décor (somptueux)_.
 
