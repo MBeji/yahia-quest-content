@@ -1,0 +1,155 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquête des nappes menacées",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le taux d'exploitation d'une nappe est le volume prélevé en un an, exprimé en % du volume qu'elle reçoit. Une nappe d'illustration reçoit 24 Mm³ par an et on en prélève 30. Quel est son taux d'exploitation, en % ?",
+      "answerKey": {
+        "value": 125,
+        "unit": "%"
+      },
+      "explanation": "Taux = prélèvement ÷ recharge × 100 = 30 ÷ 24 × 100 = 125 % : on prélève plus que la nappe ne reçoit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Carte d'illustration des isopièzes d'une nappe (en m). Vers où l'eau s'écoule-t-elle ?<svg viewBox=\"0 0 300 240\"><title>Carte d'illustration : isopièzes 50, 45, 40 et 35 m orientées du sud-ouest au nord-est, flèche du nord</title><rect x=\"4\" y=\"4\" width=\"292\" height=\"232\" fill=\"#fefce8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"110\" x2=\"110\" y2=\"20\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"116\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50</text><line x1=\"20\" y1=\"190\" x2=\"190\" y2=\"20\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"196\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">45</text><line x1=\"70\" y1=\"220\" x2=\"270\" y2=\"20\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"276\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"150\" y1=\"220\" x2=\"280\" y2=\"90\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"286\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">35</text><line x1=\"276\" y1=\"196\" x2=\"276\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M276.0 176.0 L279.5 183.2 L272.5 183.2 Z\" fill=\"#0f172a\"/><text x=\"276\" y=\"210\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le nord-ouest",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        },
+        {
+          "id": "b",
+          "text": "Vers le sud-est"
+        },
+        {
+          "id": "c",
+          "text": "Vers le nord-est",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        },
+        {
+          "id": "d",
+          "text": "Vers le sud-ouest",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les valeurs baissent du nord-ouest vers le sud-est, perpendiculairement aux courbes : la nappe s'écoule vers le sud-est. Le nord-est suit une courbe, où l'altitude ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un agriculteur veut le puits le moins profond. Voici quatre sites d'illustration : altitude du sol puis altitude de la nappe.\n\n| Site | Sol (m) | Nappe (m) |\n|---|---|---|\n| E | 110 | 80 |\n| F | 160 | 138 |\n| G | 120 | 75 |\n| H | 190 | 150 |\n\nQuel site choisit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le site E",
+          "misconceptionTag": "bio.eau.piezometrie-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "Le site F"
+        },
+        {
+          "id": "c",
+          "text": "Le site G",
+          "misconceptionTag": "bio.eau.piezometrie-mal-lue"
+        },
+        {
+          "id": "d",
+          "text": "Le site H",
+          "misconceptionTag": "bio.eau.piezometrie-mal-lue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Profondeurs : E 30 m, F 22 m, G 45 m, H 40 m. F demande le puits le moins profond, alors que E a le sol le plus bas et H la nappe la plus haute.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Carte d'illustration : un oued coule vers l'est. Ici, les isopièzes (en m) se plient en V, pointe vers l'aval. Comment l'eau de la nappe se déplace-t-elle près de l'oued ?<svg viewBox=\"0 0 340 232\"><title>Carte d'illustration : oued coulant vers l'est et isopièzes 48, 44 et 40 m en V</title><rect x=\"4\" y=\"4\" width=\"332\" height=\"228\" fill=\"#fefce8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"110\" x2=\"326\" y2=\"110\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"10 4\"/><text x=\"312\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">oued</text><path d=\"M40 14 L130 110 L40 206\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" /><text x=\"40\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">48</text><path d=\"M120 14 L210 110 L120 206\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" /><text x=\"120\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">44</text><path d=\"M200 14 L290 110 L200 206\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" /><text x=\"200\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20.0 20.0 L23.5 27.2 L16.5 27.2 Z\" fill=\"#0f172a\"/><text x=\"20\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><text x=\"52\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">amont</text><text x=\"314\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">aval</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "De l'oued vers les deux rives"
+        },
+        {
+          "id": "b",
+          "text": "Le long des courbes, vers le nord-ouest",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        },
+        {
+          "id": "c",
+          "text": "Des deux rives vers l'oued",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        },
+        {
+          "id": "d",
+          "text": "De l'aval vers l'amont de l'oued",
+          "misconceptionTag": "bio.eau.ecoulement-mal-oriente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On trace les flèches perpendiculairement à chaque branche du V, vers les valeurs plus faibles : sur les deux rives, elles s'éloignent de l'oued. Ici, c'est l'oued qui alimente la nappe. L'erreur classique est de croire que la nappe va toujours vers l'oued : il faut lire les courbes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une nappe côtière d'illustration, on suit le niveau de l'eau et sa teneur en sel.\n\n| Année (illustration) | Niveau piézométrique (m) | Sel (g/l) |\n|---|---|---|\n| 1 | 6 | 2 |\n| 5 | 4 | 7 |\n| 10 | 2 | 15 |\n\nQuelle interprétation est la plus cohérente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pompage excessif laisse entrer l'eau de mer"
+        },
+        {
+          "id": "b",
+          "text": "Les fortes pluies dissolvent les sels du sol",
+          "misconceptionTag": "bio.eau.menaces-mesures-confondues"
+        },
+        {
+          "id": "c",
+          "text": "La nappe se recharge et concentre ses sels",
+          "misconceptionTag": "bio.eau.menaces-mesures-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Les fuites du réseau apportent du sel à la nappe",
+          "misconceptionTag": "bio.eau.menaces-mesures-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le niveau baisse pendant que le sel augmente : on prélève plus que la recharge et, près de la côte, le sel de la mer pénètre. Une nappe qui se rechargerait verrait son niveau monter.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur cette coupe d'illustration, un produit polluant est répandu en X ou en Y. Où menace-t-il d'abord la nappe contenue dans le sable ?<svg viewBox=\"0 0 360 240\"><title>Coupe d'une nappe captive en cuvette avec les points X sur le bord et Y au centre</title><path d=\"M10 60 L60 70 L140 150 L200 160 L290 80 L350 62 L350 240 L10 240 Z\" fill=\"#fdba74\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" /><path d=\"M10 60 L60 70 L120 175 L230 180 L300.5 76 L350 62 L350 90 L255 208 L85 200 L10 90 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" /><path d=\"M10 75 L63 75 L120 175 L230 180 L300.5 75 L350 75 L350 90 L255 208 L85 200 L10 90 Z\" fill=\"#93c5fd\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" /><path d=\"M10 60 L60 70 L120 175 L230 180 L300.5 76 L350 62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" /><path d=\"M10 90 L85 200 L255 208 L350 90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-linejoin=\"round\" /><path d=\"M10 60 L60 70 L140 150 L200 160 L290 80 L350 62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\" /><line x1=\"10\" y1=\"75\" x2=\"350\" y2=\"75\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"28\" y1=\"23\" x2=\"28\" y2=\"51\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M28.0 55.0 L24.5 47.8 L31.5 47.8 Z\" fill=\"#1d4ed8\"/><line x1=\"330\" y1=\"28\" x2=\"330\" y2=\"56\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M330.0 60.0 L326.5 52.8 L333.5 52.8 Z\" fill=\"#1d4ed8\"/><text x=\"180\" y=\"197\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sable</text><text x=\"180\" y=\"229\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">argile</text><text x=\"180\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">argile</text><text x=\"235\" y=\"66\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">surface piézométrique</text><circle cx=\"40\" cy=\"66\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"52\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">X</text><circle cx=\"170\" cy=\"155\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"170\" y=\"145\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "En Y, car ce point est juste au-dessus de la nappe",
+          "misconceptionTag": "bio.eau.roches-roles-confondus"
+        },
+        {
+          "id": "b",
+          "text": "En X, car le sable affleure et reçoit la pluie"
+        },
+        {
+          "id": "c",
+          "text": "Aux deux, car la nappe est partout sous le sol",
+          "misconceptionTag": "bio.eau.roches-roles-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Nulle part, car une nappe captive est isolée",
+          "misconceptionTag": "bio.eau.types-nappes-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X se trouve sur la zone d'alimentation : la pluie y entre dans le sable. En Y, l'argile imperméable empêche l'eau de descendre jusqu'à la nappe. Une nappe captive n'est donc pas à l'abri.",
+      "difficulty": 3
+    }
+  ]
+}
