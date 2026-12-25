@@ -116,3 +116,10 @@ Hors M3, aucune question identique ou seulement re-chiffrée avec les chapitres 
 
 ## Figures
 Les 8 SVG ont été rendus et regardés ; ceux que le script modifie l'ont été de nouveau après correction. Billes, courbe du volant et courbe du gyrobus : justes, inchangées.
+
+## Contre-vérification (dépôt réel, après application)
+**Conforme, rien de cassé.** Le dossier du chapitre est identique, fichier par fichier, à la copie corrigée et contrôlée pendant l'audit ; les 5 étiquettes de `etiquettes/16.json` sont inchangées dans le registre.
+- Questions remplacées ou retouchées (quiz 2, 4 ; pratique 4, 6 ; boss 2, 4, 5 ; révision 4, 5, 6 ; défi 1, 3, 4, 6) relues et re-résolues : clés justes.
+- Figures retouchées (marteau, chariot et bloc, disque, courbe du boss n° 4) rendues et regardées : justes, sans chevauchement ; 0 texte rogné sur 8 figures.
+- `content:check`, `content:qa:strict`, `content:tranche --fresh --strict-lessons --strict-longest` (clé la plus longue 0/17, 0 paire proche) et `check-figures` : verts. Les 2 avertissements de `qa:strict` concernent le chapitre 17.
+- Seul groupe « gabarit » : quiz n° 2 des chapitres 16 et 17, même énoncé. À régler au chapitre 17, dont le quiz n° 2 doit changer ; il ne l'était pas encore au moment de ce contrôle.
