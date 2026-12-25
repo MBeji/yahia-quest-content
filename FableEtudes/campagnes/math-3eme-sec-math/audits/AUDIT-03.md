@@ -113,3 +113,22 @@ Remplacer par (QCM, difficulté 2) :
   sienne. La poser à gauche de la grille : `x="12" y="186"`, puis revérifier le rendu.
 - **m9. `exercices/02-boss.json` Q3** : proche de `math-bac-math/01-continuite-limites/exercices/07-annales-bac.json` Q5
   ((x² − 1)/|x − 1|). La tâche diffère (deux limites à donner, trinôme à factoriser, contre un prolongement à juger) : à garder.
+
+## Contre-vérification (2026-12-25)
+
+**Verdict : CONFORME.** 0 BLOCKER, 0 MAJOR, 0 MINOR restant. Contrôle fait sur les fichiers, sans correction de l'auditeur.
+
+- **Les 16 points** : B1, M1 à M6 et m1 à m8 sont appliqués ; m9 ne demandait aucun changement (question gardée).
+- **Clés** : les 30 clés du fichier comparées aux réponses de l'auditeur, 30 identiques ; explications des questions modifiées relues,
+  justes. Les remplacements M1 à M6 viennent de l'auditeur : leurs clés ont été calculées par script à la rédaction. Étiquettes : chacune
+  mène bien à son distracteur, et les cinq pièges de `coursePitfalls` sont mesurés.
+- **Boss Q4, devenu `multi`** : limite à droite en 3 = 1/4 = f(3), limite à gauche = 6. Réponses a et b justes, c et d fausses. Le changement
+  est bon : l'ancienne question reprenait l'exemple « Trouver c » du cours. Difficulté 3 justifiée (conjugué, factorisation, comparaison
+  à f(3)).
+- **Clés déplacées** : pratique Q1 (2, lettre c), révision Q6 (4 puis −4, lettre c), défi Q6 (a continue, p non, lettre a) : justes.
+  Positions a 3, b 3, c 3, d 2.
+- **Paire quiz Q4 / défi Q4 (0,64)** : à garder. Le quiz applique les opérations à deux limites données ; le défi demande si des
+  implications valent pour toutes les fonctions. La ressemblance vient de la phrase d'hypothèse, ajoutée par m6.
+- **Figure des deux côtés de 3** : rendue de nouveau, « −2 » est en face de sa hauteur, sans chevauchement.
+- **Gates** : `content:check` vert ; `content:figures:check` sans ligne sur ce chapitre ; `content:qa:strict` sans ligne sur ce chapitre
+  (sa seule erreur vient du chapitre 05) ; `content:tranche` : clé la plus longue 0 sur 11.
