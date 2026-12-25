@@ -152,7 +152,7 @@ Turn _noble birth / misfortune_ and _baby / left / shore_ into sentences.
 > ⚠️ **Common mistake**: ✗ _Although she was a princess, but she was abandoned._ It tempts you because Arabic can use two linking words for one contrast. ✓ Use **one**: _although_ … , or … _but_ … .
 
 ::: propriete
-_Although_ + subject + verb; _despite_ + noun or _-ing_ (_despite her noble birth_). _Who_ and _where_ follow the person or place they describe. Edge case: a note may allow several good links; choose the one the facts support, and never invent a reason the story does not give.
+_Although_ + subject + verb; _despite_ + noun or **-ing** form (_despite her noble birth_). _Who_ and _where_ follow the person or place they describe. Edge case: a note may allow several good links; choose the one the facts support, and never invent a reason the story does not give.
 :::
 
 ::: verifie
