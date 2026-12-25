@@ -1,0 +1,39 @@
+# Consigne — auteur d'un chapitre neuf, mathématiques, 3ème année Sciences techniques (Tunisie)
+
+Tu écris **un seul chapitre**, en entier et en un seul passage : `/home/user/yahia-quest-content/content/math-3eme-sec-techniques/<slug>/`. Le moteur est dans `/home/user/engine` (son `content/` est un lien vers ce corpus). D'autres auteurs écrivent les autres chapitres : ne touche jamais à leurs dossiers. Ni git, ni commit, ni sous-agent.
+
+## Source unique : la fiche
+`/home/user/yahia-quest-content/content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md`, section `## 2.<n>` de ton chapitre (trouve ses lignes par `grep -n '^## 2\.'`). Aucun PDF.
+- Notations et vocabulaire : ceux du manuel, relevés dans la fiche.
+- Rien hors des bornes ✅/⛔. Une erreur `[sic]` ne se reprend jamais. Une valeur « lue sur la figure » n'est jamais une clé exacte.
+
+## À lire avant d'écrire
+1. `.claude/skills/content-engine/SKILL.md` et ses `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md` (patron de notion, § 1), `course-quality.md`, `course-figures.md`, `math-and-notation.md`, `rewards-and-modes.md`, `expert-exercises.md`. Puis `.claude/skills/prof-math-lycee/SKILL.md`.
+2. Forme attendue : un chapitre de `content/math-bac-techniques/` (par ex. `02-derivabilite`) et un de `content/math-2eme-sec-sciences-info/`. Le Bac est l'année d'après : n'anticipe pas son programme, ne reprends pas ses tâches.
+3. Les chapitres déjà écrits de `content/math-3eme-sec-techniques/` : ne reprends pas leurs tâches ; ne suppose connu que ce qui vient avant toi, ou en 2ème.
+
+## À écrire
+- `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain`, `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
+- `chapter.json` porte aussi `coursePitfalls` (voir les ch. 02 et 03 : étiquettes des pièges du cours).
+- `cours.md` au patron de notion : ancrer → nommer → voir → exemple résolu → erreur typique → règle → `::: verifie`, puis `::: retenir`. **8 notions au plus.** Ancrages pris si possible dans le domaine technique (électricité, mécanique), comme le manuel. Figures SVG exactes, **calculées par script**, pas dessinées à l'œil.
+- `resume.md` : une puce par notion, dans l'ordre du cours.
+- `quiz.json` (6 questions) et `exercices/01-pratique.json`, `02-boss.json`, `03-revision.json`, `04-defi.json` (6 questions chacun, récompenses canoniques). Pas de mission d'examen.
+
+## Longueur de la clé : mesurée dès l'écriture
+La bonne réponse n'est **strictement la plus longue** que dans **≤ 20 %** des questions du chapitre, et ce n'est pas remplacé par « la plus courte ». Clé nue, justification dans l'`explanation` ; distracteurs de même forme et de même longueur, chacun étant le **résultat d'une erreur précise exécutée**.
+
+## Une tâche par question
+`content:tranche` liste les paires proches. Deux questions qui demandent la même chose avec d'autres nombres (« ensemble de définition de… », « que vaut lim… ») sont un doublon : change la **tâche** (sens inverse, erreur à repérer dans une copie, paramètre, lecture d'un tableau, situation technique). L'outil en rate : compare toi-même chaque question du quiz et des quatre exercices, deux à deux, ainsi qu'aux exemples du cours. Vise 0 paire dans ton chapitre et avec les chapitres frères, dès l'écriture.
+
+## Défauts récurrents à éviter
+Cours qui se contredit ; règle en absolu ; hypothèse de théorème oubliée ; distracteur absurde, équivalent à la clé (forme non simplifiée !) ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ou un exemple du cours ; difficulté 3 sur du rappel ; notion testée non enseignée ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée ; `misconceptionTag` qui ne dit pas l'erreur exécutée. Énoncé qui s'appuie sur une figure ou une courbe absente : décris-la en mots ou en tableau.
+Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, ligne vide entre un tableau et `:::`.
+
+## Vérifier, puis rendre
+- **Refais chaque clé par un script Python (sympy/fractions)** dans ton dossier `/tmp/claude-0/s/353442659350/scratchpad/<slug>/`, distracteurs compris : aucun n'est aussi juste.
+- Regarde chaque figure rendue en PNG (Playwright/Chromium est installé) : pas de texte qui se chevauche.
+- Depuis `/home/user/engine` : `npm run -s content:check`, `npm run -s content:qa:strict -- --subject math-3eme-sec-techniques`, `npm run -s content:figures:check`, `npm run -s content:tranche -- --subject math-3eme-sec-techniques --chapters <NN> --strict-lessons` ; Prettier `--check` sur tes JSON via `content/…`. 0 erreur pour ton chapitre.
+- Étiquettes : réutilise celles de `content/misconceptions.json` ; une étiquette neuve seulement si aucune ne convient, par ajout ciblé (relis le fichier juste avant, d'autres l'écrivent).
+- N'utilise ni `content:gates`, ni `content:catalogue`, ni `content:build`.
+
+Réponse finale courte : notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées, doutes.
