@@ -90,3 +90,12 @@
 - **Procaryote** : une phrase, exacte.
 - **Termes exclus** : aucun (gène, mutation, allèle, méiose, ARN, codon, génotype, fourche, 5'/3').
 - **Doublons** : aucun avec 12-cellule. Avec 14 : seulement m13. La transplantation de noyau y porte sur la souris et la brebis, avec une autre tâche ; le pneumocoque y sert à la reproduction conforme, sans la transformation. Griffith, Avery, Gurdon et Taylor n'apparaissent dans aucune autre matière de SVT.
+
+---
+
+# Contre-audit (commit b049f740)
+
+**Verdict : PEUT PARTIR.** M1 à M6 et m1 à m13 réglés ; toutes les questions réécrites re-résolues, 0 clé fausse ; clé la plus longue 0/19. Deux restes MINOR, de formulation :
+
+1. `04-defi.json` q5, option a (c'est la **clé**, pas un leurre) : « en des endroits » est incorrect. → « Chaque brin n'est marqué qu'en partie » (37 signes, contre 37 / 37 / 39).
+2. `04-defi.json` q4, explication : « Sans marque, 100 % des chromosomes en ont une » se contredit à la lecture. → « Sur le milieu sans radioactivité, 100 % des chromosomes en ont une après un cycle, 50 % après deux, 25 % après trois. »
