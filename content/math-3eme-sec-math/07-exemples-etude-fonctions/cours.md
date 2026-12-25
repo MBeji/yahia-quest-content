@@ -135,12 +135,12 @@ La même idée sert avec deux pôles : a + b/x + c/(x + 1). On calcule la limite
 Une limite par coefficient ; ensuite les asymptotes se lisent.
 :::
 
-::: verifie À toi : un coefficient
-h(x) = (2x + 7)/(x + 3) s'écrit a + b/(x + 3). Calcule b avec une limite.
+::: verifie À toi : lire les asymptotes
+On a (x² + 3x + 1)/x = x + 3 + 1/x. Quelles sont les asymptotes de la courbe de cette fonction ?
 
 ---
 
-(x + 3)h(x) = 2x + 7 tend vers 1 quand x tend vers −3 : b = 1.
+La droite x = 0, car la limite en 0 est infinie, et la droite y = x + 3, car 1/x tend vers 0 à l'infini.
 :::
 
 ## √ Courbes de racines : direction (O, i⃗) et demi-tangentes
@@ -256,12 +256,12 @@ Combien de points communs compte-t-elle selon sa hauteur ?
 Compter les points de la droite y = m, en comparant m aux extrema et aux limites.
 :::
 
-::: verifie À toi : une fraction
-Combien de solutions l'équation (2x + 1)/(x − 1) = 2 a-t-elle ?
+::: verifie À toi : des valeurs exactes
+Pour u(x) = x⁴ − 2x² − 1, donne les solutions de u(x) = −1.
 
 ---
 
-Aucune : 2x + 1 = 2x − 2 est impossible. La droite y = 2 est l'asymptote horizontale de cette courbe.
+u(x) = −1 équivaut à x²(x² − 2) = 0 : les solutions sont −√2, 0 et √2.
 :::
 
 ## 📏 Encadrer une racine par des polynômes
