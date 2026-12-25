@@ -52,3 +52,15 @@ Même métal, même longueur, diamètres dans le rapport 3 : le cours donne déj
 ## Vu et laissé
 - Boss n° 6 reprend l'ex. 5 du manuel (p.34) : permis (corpus officiel).
 - « On l'appelle aussi potentiomètre » : conforme à la Fig. 9a.
+
+## Contre-vérification
+Points corrigés seulement ; questions neuves re-résolues.
+- **M1 réglé** : fil 3 de hauteur 14 (≈ 10√2), texte juste, rendu PNG vérifié.
+- **M2 réglé** (boss 2) : ℓ/S égal, S divisée par 4, d = 0,6/2 = 0,3 mm, clé b.
+- **M3 réglé** (révision 5, 820 → 460 Ω) : R diminue nettement, seule l'eau salée convient, clé d.
+- **M4 réglé** (quiz 4) : AC s'allonge, l'affichage augmente, clé b.
+- **m1 à m10, m12 réglés**. 172/3,14 ≈ 55 Ω ; clé strictement la plus courte 0/18, la plus longue 0/18.
+- **m11 réglé, avec une coquille introduite** : deux énoncés commencent par une minuscule, `01-pratique` n° 5 (« un fil de 2 m… ») et `02-boss` n° 4 (« un fil de 3,0 m… »). Mettre « Un fil ». Valeurs et clés inchangées (7,5 ; 30).
+- Gates verts : check, qa:strict, figures, overflow, tranche.
+
+**Verdict : bon à livrer une fois ces deux majuscules mises.**
