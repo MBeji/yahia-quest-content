@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Soit uₙ = 3 + (−1)ⁿ × 7/n, n ≥ 1.\nCombien de termes de la suite ne sont pas dans l'intervalle ]2,9 ; 3,1[ ?",
+      "prompt": "Soit uₙ = 5 − (−1)ⁿ × 7/n, n ≥ 1.\nCombien de termes de la suite ne sont pas dans l'intervalle ]4,9 ; 5,1[ ?",
       "answerKey": {
         "value": 70
       },
-      "explanation": "|uₙ − 3| = 7/n. Un terme est hors de l'intervalle quand 7/n ≥ 0,1, soit n ≤ 70 : il y en a 70 ✓. Au rang 70, uₙ = 3,1, borne exclue de l'intervalle.",
+      "explanation": "|uₙ − 5| = 7/n. Un terme est hors de l'intervalle quand 7/n ≥ 0,1, soit n ≤ 70 : il y en a 70 ✓. Au rang 70, uₙ = 4,9, borne exclue de l'intervalle.",
       "difficulty": 1
     },
     {
@@ -48,7 +48,7 @@
         {
           "id": "a",
           "text": "(uₙ) tend vers +∞",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         },
         {
           "id": "b",
@@ -57,16 +57,16 @@
         {
           "id": "c",
           "text": "(uₙ) tend vers 0",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         },
         {
           "id": "d",
-          "text": "(uₙ) converge vers −1",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "text": "(uₙ) n'a pas de limite",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour une suite à termes strictement négatifs, uₙ tend vers −∞ si et seulement si 1/uₙ tend vers 0 ✓. Une limite L non nulle donnerait 1/uₙ → 1/L ≠ 0.",
+      "explanation": "Pour une suite à termes strictement négatifs, uₙ tend vers −∞ si et seulement si 1/uₙ tend vers 0 ✓. Une limite L non nulle donnerait 1/uₙ → 1/L ≠ 0. Enfin, le signe constant exclut l'oscillation entre des valeurs positives et négatives, et 1/uₙ → 0 donne ici uₙ → −∞.",
       "difficulty": 1
     },
     {
@@ -79,17 +79,17 @@
         {
           "id": "b",
           "text": "somme +∞, produit +∞",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         },
         {
           "id": "c",
           "text": "somme −3, produit −∞",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         },
         {
           "id": "d",
           "text": "somme −∞, produit −∞",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
         }
       ],
       "correctOption": "a",
@@ -129,17 +129,17 @@
         {
           "id": "a",
           "text": "α = 5",
-          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
         },
         {
           "id": "b",
           "text": "α = −4",
-          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
         },
         {
           "id": "c",
           "text": "α = −10/3",
-          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
         },
         {
           "id": "d",

@@ -7,30 +7,30 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Soit uₙ = √(4n² + 5n) − 2n.\nQuelle est sa limite ?",
+      "prompt": "Soit a > 0 et uₙ = √(4n² + an) − 2n.\nPour quelle valeur de a la limite de (uₙ) est-elle égale à 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "5/4"
-        },
-        {
-          "id": "b",
-          "text": "0",
-          "misconceptionTag": "math.ana.infini-moins-infini-nul"
-        },
-        {
-          "id": "c",
-          "text": "5/2",
+          "text": "3",
           "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
         },
         {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
           "id": "d",
-          "text": "+∞",
-          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+          "text": "18",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
         }
       ],
-      "correctOption": "a",
-      "explanation": "uₙ = 5n/(√(4n² + 5n) + 2n). Pour n ≥ 1, en divisant par n : 5/(√(4 + 5/n) + 2), qui tend vers 5/(2 + 2) = 5/4 ✓. 0 conclut sur ∞ − ∞, 5/2 oublie le +2n du dénominateur.",
+      "correctOption": "c",
+      "explanation": "uₙ = an/(√(4n² + an) + 2n). Pour n ≥ 1, en divisant par n : a/(√(4 + a/n) + 2), qui tend vers a/4. Donc a/4 = 3 et a = 12 ✓. 6 oublie le +2n du dénominateur, 18 garde 4 au lieu de √4, et 3 confond a avec la limite.",
       "difficulty": 2
     },
     {
@@ -106,7 +106,7 @@
         },
         {
           "id": "d",
-          "text": "aire → 0, périmètres → 6",
+          "text": "aire → 2/3 de celle du départ, périmètres → 6",
           "misconceptionTag": "math.suite.somme-limite-mal-calculee"
         }
       ],

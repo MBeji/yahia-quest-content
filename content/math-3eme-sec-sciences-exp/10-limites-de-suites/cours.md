@@ -438,7 +438,7 @@ Avec uₙ₊₁ = a uₙ + b et α = b/(1 − a), la suite vₙ = uₙ − α es
 :::
 
 ::: piege
-**Erreur : « la limite est α ».** Pour u₀ = 4 et uₙ₊₁ = 2uₙ − 3, on a α = 3 et v₀ = 1, donc uₙ = 3 + 2ⁿ : la suite tend vers +∞. Le réel α n'est la limite que dans certains cas : il faut regarder a.
+**Erreur : « la limite est α ».** Pour u₀ = 4 et uₙ₊₁ = 2uₙ − 3, on a α = 3 et v₀ = 1, donc uₙ = 3 + 2ⁿ : la suite tend vers +∞. Le réel α n'est la limite que dans certains cas : il faut regarder a. Cas limite : si u₀ = α, la suite est constante, égale à α, quel que soit a.
 :::
 
 ::: verifie À toi : une limite
@@ -494,12 +494,12 @@ Si |q| < 1, la somme des n premiers termes, premier × (1 − qⁿ)/(1 − q), t
 **Erreur : appliquer premier/(1 − q) sans regarder q.** Avec 1 + 2 + 4 + 8 + …, la formule donnerait −1, alors que les sommes dépassent tout nombre. Ici q = 2 : la somme tend vers +∞.
 :::
 
-::: verifie À toi : une période
-Écris 0,636363… sous forme d'une fraction.
+::: verifie À toi : une pile de cubes
+On empile des cubes. Le premier a 20 cm d'arête, et chaque cube a les 4/5 de l'arête du précédent. Vers quelle hauteur tend la pile ?
 
 ---
 
-Premier terme 63/100, raison 1/100 : (63/100)/(99/100) = 63/99 = 7/11.
+Premier terme 20, raison 4/5, et |4/5| < 1 : la hauteur tend vers 20/(1 − 4/5) = 100 cm.
 :::
 
 ::: retenir

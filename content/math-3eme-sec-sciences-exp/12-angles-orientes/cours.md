@@ -135,7 +135,8 @@ Chasles : l'extrémité de l'un est l'origine du suivant. Symétrie axiale : mes
 
 ## 📐 Angle orienté et mesure principale
 
-Deux vecteurs ne sont pas tracés sur un cercle. Comment mesurer l'angle qui mène de l'un à l'autre ?
+Un bateau met le cap au nord, puis vise un phare à l'est : un quart de tour vers la droite. Vers la gauche, il aurait visé l'ouest.
+Comment mesurer l'angle qui mène d'une direction à l'autre, sens compris ?
 
 ::: definition
 Soit u⃗ et v⃗ deux vecteurs non nuls, avec u⃗ = OE⃗ et v⃗ = OF⃗. Le cercle trigonométrique de centre O coupe les demi-droites [OE) et [OF) en A et B. On appelle **mesure de l'angle orienté (u⃗, v⃗)** toute mesure de l'arc orienté ⌢AB.
@@ -226,7 +227,8 @@ Mesure principale : dans ]−π ; π] ; retirer des tours entiers, jamais des de
 
 ## ⊥ Colinéarité et orthogonalité
 
-Deux rails parallèles, un mur et un sol : ces positions se lisent-elles sur la mesure d'un angle ?
+Deux trains se croisent sur des rails parallèles : leurs vitesses ont la même direction et des sens contraires.
+Un mur, lui, fait un quart de tour avec le sol. Comment lire ces positions sur la mesure d'un angle ?
 
 ::: propriete
 Pour u⃗ et v⃗ non nuls :
@@ -293,7 +295,8 @@ On a (u⃗, v⃗)^ ≡ 27π/2 [2π]. Que dire de u⃗ et v⃗ ?
 
 ## 🧮 Règles de calcul sur les angles orientés
 
-On connaît l'angle de u⃗ à v⃗ et celui de v⃗ à w⃗. Faut-il une figure pour trouver les autres ?
+Un robot tourne de π/3 dans le sens direct, puis de π/4 encore. En tout, il a tourné de 7π/12.
+Peut-on calculer ainsi sur les vecteurs, sans figure ?
 
 ::: propriete
 Pour tous vecteurs non nuls :
@@ -505,7 +508,8 @@ Le demi-cercle ⌢AB de diamètre [AB], privé de A et B.
 
 ## 🧱 Bases orthonormées et déterminant
 
-Sur un écran, l'axe vertical descend souvent au lieu de monter. Qu'est-ce que cela change à un repère ?
+Sur un cahier, l'axe des ordonnées monte ; sur l'écran d'un téléphone, il descend souvent.
+L'axe des abscisses n'a pas bougé. Qu'est-ce que cela change au repère ?
 
 ::: definition
 Une base (i⃗, j⃗) avec ‖i⃗‖ = ‖j⃗‖ = 1 est **orthonormée directe** si (i⃗, j⃗)^ ≡ π/2 [2π], **orthonormée indirecte** si (i⃗, j⃗)^ ≡ −π/2 [2π].

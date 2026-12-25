@@ -129,7 +129,7 @@
         {
           "id": "d",
           "text": "uₙ = n + 4 et vₙ = 4 − n",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
         }
       ],
       "correctOption": "b",
@@ -142,12 +142,12 @@
         {
           "id": "a",
           "text": "9",
-          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
         },
         {
           "id": "b",
           "text": "18",
-          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
         },
         {
           "id": "c",
@@ -161,6 +161,33 @@
       ],
       "correctOption": "c",
       "explanation": "α = −0,5α + 9 donne α = 6. uₙ − 6 = −3 × (−0,5)ⁿ tend vers 0, donc uₙ tend vers 6 ✓. 9 oublie le terme en α, 18 résout α = 0,5α + 9, et 0 est la limite de uₙ − 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On additionne 2 + 3 + 9/2 + 27/4 + … en prenant de plus en plus de termes.\nVers quoi tend cette somme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La raison est 3/2 > 1, donc (3/2)ⁿ tend vers +∞. La somme vaut 2 × ((3/2)ⁿ − 1)/(3/2 − 1) = 4 × ((3/2)ⁿ − 1) : elle tend vers +∞ ✓. −4 applique premier/(1 − q) alors que |q| > 1, 4 change en plus le signe du dénominateur, et 6 prend la raison 2/3.",
       "difficulty": 2
     }
   ]
