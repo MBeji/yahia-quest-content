@@ -34,3 +34,14 @@ Cherche d'abord dans `content/misconceptions.json` (`bio.`). S'il en manque une,
 `/home/user/yahia-quest-content/FableEtudes/campagnes/svt-2eme-sec-sciences/verifier-chapitre.sh <NN>` : 0 erreur, avertissements du chapitre traités, taux de clé la plus longue ≤ 20 %. Une erreur dans le dossier d'un autre auteur n'est pas la tienne. Ni `content:gates`, ni `content:catalogue`, ni `content:build`, ni SQL, ni commit, ni changement de branche. Fichiers temporaires : `/tmp/claude-0/s/213134801821/scratchpad/svt/auteur-<NN>/`.
 
 Réponse finale courte : notions, nombre de questions par fichier, sortie du contrôle, étiquettes ajoutées, doutes.
+
+**Trouvés par les audits des ch.04 à 06, à éviter dès l'écriture**
+
+- Une question rejoue un exemple résolu ou une figure du cours, ou copie une question d'un chapitre voisin : change la situation, pas seulement les nombres.
+- Une question donne la clé d'une autre ; la clé reprend les mots de l'énoncé, ou est la seule du bon type (la seule à parler d'un âge, par exemple).
+- Deux options synonymes ; distracteur vrai ; distracteur que l'énoncé élimine d'office.
+- Un simple rappel marqué d3 ; une formule que le manuel ne donne pas exigée de mémoire (la donner dans l'énoncé).
+- Aucune question sur figure ou document : il en faut au moins trois par chapitre.
+- Schéma scientifiquement impossible : refais la vérification couche par couche, flèche par flèche, avant de le dessiner.
+- Cours : chaque figure est suivie d'une phrase qui la relie au texte ; la règle vient après l'exemple ; notions annoncées au début, clôture 🏆 à la fin.
+- Valeur fictive annoncée dans chaque énoncé qui l'emploie (« Exemple d'illustration »), chaque énoncé étant autonome ; valeur lue sur un graphe dite « environ ».
