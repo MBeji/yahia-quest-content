@@ -41,7 +41,7 @@ Un client confie sa porte à réparer et annonce qu'il paiera plus tard. L'ateli
 
 ---
 
-Non : aucun service n'est encore rendu et aucune monnaie n'a circulé. Une promesse ne suffit pas.
+Non : aucun service n'est encore rendu et aucune monnaie n'a circulé. Une promesse ne suffit pas. La porte reste au client : elle n'est ni achetée ni vendue.
 :::
 
 ::: retenir
@@ -95,7 +95,7 @@ On écrit « remettre un chèque est un flux réel, car on donne un objet ». Ce
 :::
 
 ::: verifie
-Un transporteur livre les grilles de l'atelier chez un client, et l'atelier le paie par virement. Donne la nature des deux flux pour l'atelier, côté transporteur.
+Un transporteur livre les grilles de l'atelier chez un client, et l'atelier le paie par virement. Pour l'atelier, quelle est la nature des deux flux échangés avec le transporteur ?
 
 ---
 
@@ -137,11 +137,11 @@ On écrit « emploi : Caisse, car j'emploie ma caisse pour payer ». Cela tente,
 :::
 
 ::: verifie
-L'atelier retire 300 D de la banque pour les mettre en caisse. Quelle est la ressource, quel est l'emploi ?
+L'atelier rembourse 1 000 D de son emprunt, prélevés sur son compte bancaire. Quelle est la ressource, quel est l'emploi ?
 
 ---
 
-L'argent part du compte bancaire : Banque est la ressource. Il arrive dans la caisse : Caisse est l'emploi.
+L'argent part du compte bancaire : Banque est la ressource. Il sert à réduire la dette envers la banque : Emprunts est l'emploi.
 :::
 
 ::: retenir
@@ -339,7 +339,11 @@ Une **charge** appauvrit l'entreprise : c'est un **emploi définitif**, consomm�
 | Emplois    | actifs : biens durables, créances, stocks                     | charges : loyer, transport, électricité   |
 | Ressources | capitaux propres (apports), passifs (emprunts, dettes)        | produits : ventes, loyer encaissé         |
 
+Une marchandise achetée s'inscrit en charge, car elle sera vite vendue ; celle qui reste en magasin forme un stock, un actif.
+
 Une charge ou un produit est d'**exploitation** s'il vient de l'activité normale (achats de marchandises, salaires, ventes). Il est **financier** s'il vient du financement ou des placements : intérêts payés sur un emprunt (charge), intérêts reçus sur un prêt (produit).
+
+**Rembourser** un emprunt n'est pas une charge : la dette diminue, rien n'est consommé. Seuls les intérêts sont une charge.
 
 ::: exemple Classer trois sommes
 1. L'électricité, 250 D, est consommée : emploi définitif, donc charge d'exploitation.

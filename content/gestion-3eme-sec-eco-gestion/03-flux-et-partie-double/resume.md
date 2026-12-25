@@ -7,4 +7,4 @@
 - **Débiteur ou créditeur** : le compte est débiteur si le total du débit dépasse celui du crédit, créditeur dans le cas inverse.
 - **Partie double** : toute opération touche au moins deux comptes, au moins un débit et au moins un crédit, avec des totaux égaux.
 - **Comptant et crédit** : à crédit, on passe d'abord par Clients (créance) ou Fournisseurs (dette) ; le règlement touche ensuite la Caisse ou la Banque.
-- **Charges et produits** : une charge est un emploi définitif qui appauvrit ; un produit est une ressource interne définitive qui enrichit. Actifs, apports, emprunts et dettes sont provisoires. Charges et produits sont d'exploitation ou financiers.
+- **Charges et produits** : une charge est un emploi définitif qui appauvrit ; un produit est une ressource interne définitive qui enrichit. Actifs, apports, emprunts et dettes sont provisoires. Rembourser un emprunt n'est pas une charge. Charges et produits sont d'exploitation ou financiers.

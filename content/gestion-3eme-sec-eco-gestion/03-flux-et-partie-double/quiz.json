@@ -2,27 +2,27 @@
   "title": "Test de compréhension ⭐ : Les flux et la partie double",
   "questions": [
     {
-      "prompt": "Le garage Hamdi vit quatre événements au sujet de pneus. Lequel crée un flux économique ?",
+      "prompt": "Le garage Hamdi note quatre mouvements. Lequel est un flux interne ?",
       "options": [
         {
           "id": "a",
-          "text": "L'envoi d'un bon de commande au grossiste"
+          "text": "Des pneus livrés par un grossiste de Sousse"
         },
         {
           "id": "b",
-          "text": "La remise d'un devis de pose à un client"
+          "text": "Des pneus portés de la réserve à l'atelier"
         },
         {
           "id": "c",
-          "text": "La livraison des pneus par le grossiste"
+          "text": "Un chèque remis à la société d'assurance"
         },
         {
           "id": "d",
-          "text": "La promesse d'un client de repasser lundi"
+          "text": "Une voiture réparée rendue à son client"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Un flux économique est un mouvement mesurable de biens, de services ou de monnaie. Seule la livraison fait bouger un bien. La commande, le devis et la promesse annoncent un mouvement qui n'a pas encore eu lieu.",
+      "correctOption": "b",
+      "explanation": "Un flux interne reste dans l'entreprise : les pneus passent de la réserve à l'atelier du même garage. Le grossiste, l'assureur et le client sont des partenaires : les autres flux sont externes.",
       "difficulty": 1
     },
     {
@@ -113,39 +113,52 @@
       "difficulty": 1
     },
     {
-      "prompt": "L'épicerie Dridi paie en espèces sa facture d'électricité de 340 D, le jour de sa réception. Quelle analyse est juste ?",
+      "prompt": "Dans les comptes de l'épicerie Dridi, une opération a pour emploi Clients et pour ressource Ventes. Quelle est cette opération ?",
       "options": [
         {
           "id": "a",
-          "text": "Emploi : Électricité ; ressource : Caisse"
+          "text": "Une vente que le client paiera plus tard"
         },
         {
           "id": "b",
-          "text": "Emploi : Caisse ; ressource : Électricité",
-          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+          "text": "Un chèque reçu pour une vente ancienne",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
         },
         {
           "id": "c",
-          "text": "Emploi : Électricité ; ressource : Banque"
+          "text": "Une vente encaissée en espèces le jour même"
         },
         {
           "id": "d",
-          "text": "Emploi : Électricité ; ressource : Fournisseurs",
-          "misconceptionTag": "gestion.flux.credit-traite-comme-comptant"
+          "text": "Un achat à payer plus tard au fournisseur"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'argent part de la caisse : elle est l'origine, donc la ressource. Il sert à payer l'électricité consommée, qui est la destination, donc l'emploi. Le paiement est immédiat et en espèces : ni Banque ni Fournisseurs.",
+      "explanation": "La ressource Ventes montre qu'il s'agit d'une vente. L'emploi est Clients, et non Caisse ou Banque : l'argent n'est pas encore entré, l'épicerie a une créance. Un chèque pour une vente ancienne donnerait Banque et Clients.",
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Le compte Banque du studio photo Belhaj porte au débit 2 000 D, 750 D et 1 250 D, et au crédit 900 D, 400 D et 2 100 D. Additionne chaque côté et indique, en D, le plus grand des deux totaux.",
-      "answerKey": {
-        "value": 4000,
-        "unit": "D"
-      },
-      "explanation": "Débit : 2 000 + 750 + 1 250 = 4 000 D. Crédit : 900 + 400 + 2 100 = 3 400 D. Le débit l'emporte : le compte est débiteur, et le total demandé est 4 000 D.",
+      "prompt": "Le compte Banque du studio photo Belhaj porte, dans cet ordre : au débit 2 000 D, 750 D et 1 250 D, puis au crédit 900 D, 400 D et 2 100 D. Quel est l'état du compte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Débiteur, car 4 000 D dépasse 3 400 D"
+        },
+        {
+          "id": "b",
+          "text": "Créditeur, car la dernière ligne est au crédit"
+        },
+        {
+          "id": "c",
+          "text": "Créditeur, car 4 000 D dépasse 3 400 D"
+        },
+        {
+          "id": "d",
+          "text": "Débiteur, car la première ligne est au débit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Débit : 2 000 + 750 + 1 250 = 4 000 D. Crédit : 900 + 400 + 2 100 = 3 400 D. On compare les totaux, jamais une seule ligne : le débit l'emporte, le compte est débiteur.",
       "difficulty": 2
     },
     {
@@ -166,7 +179,7 @@
         },
         {
           "id": "d",
-          "text": "Rien, car une seule inscription suffit"
+          "text": "1 000 D au crédit d'un autre compte"
         }
       ],
       "correctOption": "b",

@@ -7,16 +7,16 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "La librairie Zitouna paie 80 D en espèces à un livreur. Dans ce flux de monnaie, que représente la caisse ?",
+      "prompt": "La librairie Zitouna reçoit un virement de 80 D d'un client. Dans ce flux de monnaie, que représente son compte Banque ?",
       "options": [
         {
           "id": "a",
-          "text": "La destination, donc l'emploi",
-          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+          "text": "La destination, donc l'emploi"
         },
         {
           "id": "b",
-          "text": "L'origine, donc l'emploi"
+          "text": "L'origine, donc l'emploi",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
         },
         {
           "id": "c",
@@ -24,11 +24,12 @@
         },
         {
           "id": "d",
-          "text": "La destination, donc la ressource"
+          "text": "La destination, donc la ressource",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
         }
       ],
-      "correctOption": "c",
-      "explanation": "L'argent part de la caisse : elle est le point de départ du flux, donc l'origine, et l'origine implique une ressource.",
+      "correctOption": "a",
+      "explanation": "L'argent arrive sur le compte Banque : c'est le point d'arrivée du flux, donc la destination, et la destination implique un emploi.",
       "difficulty": 1
     },
     {
@@ -45,7 +46,7 @@
         },
         {
           "id": "c",
-          "text": "Les espèces remises au grossiste"
+          "text": "Le chèque remis au grossiste"
         },
         {
           "id": "d",
@@ -53,7 +54,7 @@
         },
         {
           "id": "e",
-          "text": "Le chèque reçu d'une cliente"
+          "text": "Le bon de commande envoyé au grossiste"
         }
       ],
       "answerKey": {
@@ -63,7 +64,7 @@
           "d"
         ]
       },
-      "explanation": "Les flacons sont des biens ; la plomberie et le transport sont des services : ce sont des flux réels. Les espèces et le chèque sont des moyens de règlement : ce sont des flux financiers.",
+      "explanation": "Les flacons sont des biens ; la plomberie et le transport sont des services : ce sont des flux réels. Le chèque est un moyen de règlement : flux financier. Le bon de commande ne déplace encore rien : aucun flux.",
       "difficulty": 1
     },
     {
@@ -127,43 +128,6 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "L'atelier de couture Mejri règle trois opérations : tissu acheté 420 D par chèque, transport 35 D en espèces, salaire 600 D par virement. Quel est le total des emplois, en D ?",
-      "answerKey": {
-        "value": 1055,
-        "unit": "D"
-      },
-      "explanation": "Les emplois sont les destinations : Achats 420, Transport 35, Salaires 600. Total = 420 + 35 + 600 = 1 055 D. Les ressources (Banque et Caisse) font aussi 1 055 D.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "La boulangerie Ayari sort de l'argent quatre fois. Laquelle de ces sorties est une charge ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "L'achat d'un four qui servira des années",
-          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
-        },
-        {
-          "id": "b",
-          "text": "Le paiement du loyer du local du mois"
-        },
-        {
-          "id": "c",
-          "text": "Le remboursement d'une part d'un emprunt",
-          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
-        },
-        {
-          "id": "d",
-          "text": "L'achat d'une camionnette de livraison",
-          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Une charge est un emploi définitif : le loyer du mois est consommé. Le four et la camionnette restent dans l'entreprise, et rembourser un emprunt diminue une dette.",
-      "difficulty": 2
-    },
-    {
       "type": "ordering",
       "prompt": "Remets dans l'ordre les étapes de la méthode d'analyse d'une opération.",
       "options": [
@@ -193,6 +157,43 @@
         ]
       },
       "explanation": "On part des faits (les flux), on regarde si le règlement est immédiat ou différé, on nomme les comptes, puis on contrôle l'égalité des totaux.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'atelier de couture Mejri règle trois opérations : tissu acheté 420 D par chèque, transport 35 D en espèces, salaire 600 D par virement. Quel est le total des emplois, en D ?",
+      "answerKey": {
+        "value": 1055,
+        "unit": "D"
+      },
+      "explanation": "Les emplois sont les destinations : Achats 420, Transport 35, Salaires 600. Total = 420 + 35 + 600 = 1 055 D. Les ressources (Banque et Caisse) font aussi 1 055 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La boulangerie Ayari sort de l'argent quatre fois. Laquelle de ces sorties est une charge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'achat d'un four à pain pour le fournil",
+          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
+        },
+        {
+          "id": "b",
+          "text": "La réparation du pétrin par un technicien"
+        },
+        {
+          "id": "c",
+          "text": "Le remboursement d'une part d'un emprunt",
+          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
+        },
+        {
+          "id": "d",
+          "text": "Le règlement d'une farine livrée à crédit",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La réparation est un service consommé : emploi définitif, donc charge. Le four dure des années. Rembourser l'emprunt et régler la farine diminuent des dettes : la farine a déjà été inscrite en achat à sa livraison.",
       "difficulty": 2
     }
   ]

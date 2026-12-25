@@ -17,35 +17,35 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le 5 mars, l'épicerie Oueslati reçoit des conserves, payables plus tard. Le 20 mars, elle règle cette facture par chèque. Quelle est l'analyse du 20 mars ?",
+      "prompt": "L'épicerie Oueslati envoie un chèque de 640 D à la conserverie Baccar, pour des conserves livrées à crédit le mois dernier. Comment chacune inscrit-elle ce règlement, hors compte Banque ?",
       "options": [
         {
           "id": "a",
-          "text": "Emploi : Achats de marchandises ; ressource : Banque",
+          "text": "Épicerie : débit Achats ; conserverie : crédit Ventes",
           "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
         },
         {
           "id": "b",
-          "text": "Emploi : Banque ; ressource : Fournisseurs",
-          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+          "text": "Épicerie : crédit Fournisseurs ; conserverie : débit Clients",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
         },
         {
           "id": "c",
-          "text": "Emploi : Achats de marchandises ; ressource : Fournisseurs",
+          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Ventes",
           "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
         },
         {
           "id": "d",
-          "text": "Emploi : Fournisseurs ; ressource : Banque"
+          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Clients"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'achat a été inscrit le 5 mars (emploi Achats, ressource Fournisseurs). Le 20 mars, le chèque part de la banque (ressource) pour éteindre la dette (emploi Fournisseurs). Le piège courant est d'inscrire un second achat.",
-      "difficulty": 2
+      "explanation": "L'achat et la vente ont été inscrits à la livraison. Le chèque éteint la dette de l'épicerie, qui débite Fournisseurs et crédite Banque. Il éteint aussi la créance de la conserverie, qui débite Banque et crédite Clients.",
+      "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Voici le compte Clients d'un grossiste en papeterie. Au débit : 3 juin, vente à crédit 1 200 D ; 9 juin, vente à crédit 800 D. Au crédit : 15 juin, chèque reçu 1 200 D. Coche toutes les affirmations justes.",
+      "prompt": "Un grossiste en papeterie n'a qu'un client à crédit, une école. Voici son compte Clients. Au débit : 3 juin, vente à crédit 1 200 D ; 9 juin, vente à crédit 800 D. Au crédit : 15 juin, chèque reçu 1 200 D. Coche toutes les affirmations justes.",
       "options": [
         {
           "id": "a",
@@ -57,11 +57,11 @@
         },
         {
           "id": "c",
-          "text": "Le client doit encore 800 D"
+          "text": "L'école doit encore 800 D"
         },
         {
           "id": "d",
-          "text": "La banque est créditée de 1 200 D le 15 juin"
+          "text": "Le compte Banque du grossiste est crédité de 1 200 D le 15 juin"
         },
         {
           "id": "e",
@@ -115,7 +115,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une élève analyse la vente à crédit, pour 900 D, de chaises fabriquées par l'atelier : ① flux réel sortant : les chaises ; ② flux financier entrant le jour même ; ③ ressource : Ventes de produits finis ; ④ montant : 900 D. Quelle étape est fausse ?",
+      "prompt": "Un atelier vend 900 D de chaises qu'il a fabriquées : 300 D reçus en espèces, le reste payable dans un mois. Une élève écrit : ① emploi : Caisse, 300 D ; ② emploi : Fournisseurs, 600 D ; ③ ressource : Ventes de produits finis, 900 D ; ④ contrôle : 900 D de chaque côté. Quelle étape est fausse ?",
       "options": [
         {
           "id": "a",
@@ -135,7 +135,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La vente est à crédit : aucune monnaie n'entre ce jour-là. L'atelier a seulement une créance au compte Clients, qui est l'emploi. Les chaises sortent bien, la ressource est la vente et le montant est de 900 D.",
+      "explanation": "Le reste, 900 − 300 = 600 D, est dû par l'acheteur : c'est une créance, au compte Clients. Fournisseurs sert aux dettes nées des achats. Les totaux sont égaux, mais l'égalité ne prouve pas que les comptes sont bien choisis.",
       "difficulty": 3
     }
   ]

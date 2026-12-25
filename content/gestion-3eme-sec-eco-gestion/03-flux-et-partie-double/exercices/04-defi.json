@@ -18,7 +18,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un atelier de reliure achète à crédit 2 400 D de cuir, puis 1 600 D de carton, payé pour moitié en espèces et pour moitié à crédit. Il règle ensuite à son fournisseur les trois quarts du cuir par chèque. Combien doit-il encore au fournisseur, en D ?",
+      "prompt": "Un atelier de reliure achète tout chez le même fournisseur : 2 400 D de cuir à crédit, puis 1 600 D de carton, payé pour moitié en espèces et pour moitié à crédit. Il règle ensuite les trois quarts du cuir par chèque. Combien doit-il encore à ce fournisseur, en D ?",
       "answerKey": {
         "value": 1400,
         "unit": "D"
@@ -28,7 +28,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Après la journée, la caisse d'un kiosque contient 460 D. Dans la journée : 720 D de ventes encaissées en espèces, 390 D de journaux payés en espèces, 150 D déposés de la caisse à la banque, et 200 D de tabac reçus à crédit. Combien contenait la caisse au début, en D ?",
+      "prompt": "Après la journée, la caisse d'un kiosque contient 460 D. Dans la journée : 720 D de ventes encaissées en espèces, 390 D de journaux payés en espèces, 150 D déposés de la caisse à la banque, et 200 D de boissons reçues à crédit. Combien contenait la caisse au début, en D ?",
       "answerKey": {
         "value": 280,
         "unit": "D"
@@ -46,8 +46,7 @@
         },
         {
           "id": "b",
-          "text": "Un achat d'huile de 950 D obtenu à crédit",
-          "misconceptionTag": "gestion.flux.credit-traite-comme-comptant"
+          "text": "Un achat d'huile de 950 D obtenu à crédit"
         },
         {
           "id": "c",
@@ -73,7 +72,7 @@
         },
         {
           "id": "b",
-          "text": "Le total des débits de tous les comptes est de 13 500 D"
+          "text": "Le total des débits de tous les comptes est de 12 400 D"
         },
         {
           "id": "c",
@@ -91,7 +90,6 @@
       "answerKey": {
         "correct": [
           "a",
-          "b",
           "d"
         ]
       },
@@ -103,19 +101,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Vente à crédit : débit Clients ; crédit Ventes"
+          "text": "Vente livrée, à payer dans un mois : débit Clients ; crédit Ventes"
         },
         {
           "id": "b",
-          "text": "Emprunt versé au compte : débit Banque ; crédit Emprunts"
+          "text": "Emprunt versé sur le compte : débit Banque ; crédit Emprunts"
         },
         {
           "id": "c",
-          "text": "Chèque reçu d'un client : débit Banque ; crédit Ventes"
+          "text": "Chèque réglant une vente à crédit : débit Banque ; crédit Ventes"
         },
         {
           "id": "d",
-          "text": "Dépôt d'espèces : débit Banque ; crédit Caisse"
+          "text": "Espèces déposées à la banque : débit Banque ; crédit Caisse"
         }
       ],
       "correctOption": "c",
