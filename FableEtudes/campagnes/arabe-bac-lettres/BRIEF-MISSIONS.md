@@ -48,6 +48,7 @@ Dans `chapter.json`, ajoute à la fin de `sources`, et rien d'autre :
 ## Avant de rendre
 
 Écris chaque mission dès qu'elle est prête. Résous-la de nouveau à froid. Contrôle par script que chaque passage entre « » est dans la transcription, le cours ou la fiche. Puis Prettier sur tes fichiers et, depuis `/home/user/engine` : `npm run -s content:check`, `npm run -s content:qa:strict`, `npm run -s content:tranche -- --subject arabic-bac-lettres --chapters <NN,NN> --strict`.
+Outil de contrôle : `ENGINE=/home/user/engine node FableEtudes/36-gisement-examens-devoirs/outils/lot-lint.mjs <tes fichiers>`.
 Aucune commande git, même de lecture ; rien d'écrit hors des `exercices/` et `chapter.json` de tes chapitres.
 
 Rapport en 15 lignes : missions, ce que tu as laissé de côté sujet par sujet, étiquettes qui manquent, résultat des commandes, exceptions du contrôle des citations, doutes pour l'auditeur.
