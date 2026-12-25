@@ -2243,7 +2243,7 @@ Application rédigée : ABCD inscrit dans un demi-cercle de diamètre [AD], AD =
 ### Bornes de scope
 
 - ✅ INCLUS : définition de cos et sin sur le cercle trigonométrique ; valeurs remarquables ; périodicité 2π (tangente : tan(x + kπ) = tan x) ; angles associés (−x, π±x, π/2±x) ; formules d'addition (cos, sin, tan) ; duplication (cos, sin, tan) ; linéarisation de cos²a et sin²a ; en exercices : expression par t = tan(α/2), cotangente, transformation de sommes en produits sur des cas concrets, linéarisation de cos⁴x.
-- ⛔ EXCLU : résolution d'équations et d'inéquations (chapitre suivant) ; étude et courbes des fonctions circulaires ; formules générales de transformation somme ↔ produit (cos p + cos q…) non imprimées comme formules de cours ; formules d'Euler et de Moivre ; formule de triplication non énoncée ; radian et longueur d'arc supposés connus (chapitre précédent).
+- ⛔ EXCLU : résolution d'équations et d'inéquations (chapitre suivant) ; étude et courbes des fonctions circulaires ; formules générales de transformation somme ↔ produit (cos p + cos q…) non imprimées comme formules de cours ; formules d'Euler et de Moivre ; formule de triplication non énoncée ; radian supposé connu (chapitre précédent) ; longueur d'arc non traitée.
 
 ### Sondage et incertitudes
 
