@@ -32,6 +32,6 @@ tableaux se lisent TOUJOURS sur l'image, histoire comprise ; zoome dès qu'un ch
 incohérent, texte et tableau en désaccord) se recopie suivie de `[sic]` et se liste dans « anomalies » avec la raison. `[?]` pour
 l'illisible. Sujets sensibles (colonisation, conflits, Palestine, partis, personnalités) : les mots du manuel, aucun jugement ajouté.
 Attention aux contresens par négation, et à l'idée citée d'un auteur qui n'est pas celle du manuel. Chiffres 0-9. Matière en arabe,
-commentaires en français. Compact : 20 à 40 Ko par leçon.
+commentaires en français. Compact : 30 à 55 Ko par leçon (la synthèse du manuel en entier, les documents sans paraphrase longue).
 
 Aucun autre fichier, aucun git, aucun sous-agent. Rends en 12 lignes au plus : fichiers écrits, pages lues à l'image, anomalies, doutes.
