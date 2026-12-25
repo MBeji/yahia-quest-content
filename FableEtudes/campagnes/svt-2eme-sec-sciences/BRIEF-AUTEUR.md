@@ -25,6 +25,8 @@ La bonne réponse ne se devine pas à sa longueur. Dans chaque fichier, **jamais
 ## Défauts récurrents à éviter
 Cours qui se contredit (tableau, exemple, piège, résumé) ; règle en absolu ; distracteur absurde, contredit par l'énoncé ou synonyme d'un autre ; clé seule à porter une nuance ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ; deux questions qui testent le même fait ; difficulté 3 sur du rappel ; notion testée non enseignée ; repère cité mais absent du dessin ; texte de figure qui déborde ou se chevauche. Refais chaque calcul (échelles, pentes, quotients, rendements, nombres de chromosomes, proportions de bases).
 
+**Trouvés par les audits des ch.01-02** : la clé est la seule option à reprendre les mots de l'énoncé ; un distracteur énonce une vérité, donc devient une seconde bonne réponse à « où est l'erreur ? » ; trois distracteurs que l'énoncé contredit d'emblée ; un tracé déplacé sans son étiquette, un point coté incompatible avec les courbes voisines ; deux barres ou courbes dites « courte » et « longue » presque égales ; un fait vrai d'une espèce étendu à tout le genre ; données inventées sans « exemple d'illustration ».
+
 ## Étiquettes d'erreur
 Cherche d'abord dans `content/misconceptions.json` (`bio.`). S'il en manque une, ajoute-la seulement par `python3 /home/user/yahia-quest-content/FableEtudes/campagnes/svt-2eme-sec-sciences/addtag.py <id> "<fr>" "<en>" "<ar>"`. Le libellé dit l'erreur exécutée, à la 2ᵉ personne. Familles neuves permises : `bio.carte`, `bio.strati`, `bio.eau`, `bio.roche`, `bio.eco`, `bio.adapt`, `bio.trophique`, `bio.durable`, `bio.cellule`, `bio.espece`, `bio.mitose`, `bio.adn`.
 
