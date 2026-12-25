@@ -1,0 +1,187 @@
+{
+  "title": "Test de compréhension ⭐ : Fonction dérivée",
+  "questions": [
+    {
+      "prompt": "Un mobile a pour abscisse, à l'instant t ≥ 0 :\nx(t) = 2t³ − 9t + 4\nQuelle est sa vitesse instantanée à t = 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.der.derivee-apres-remplacement"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.der.ordonnee-prise-pour-nombre-derive"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La vitesse est la dérivée : x′(t) = 6t² − 9, donc x′(2) = 24 − 9 = 15 ✓. La valeur 2 est la position x(2), et 0 vient de la dérivée de ce nombre. La valeur 19 garde le terme constant 4, dont la dérivée est nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = (x² + 1)(3x − 2) sur ℝ. Quelle est f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9x² − 4x + 3"
+        },
+        {
+          "id": "b",
+          "text": "6x",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "6x² − 4x"
+        },
+        {
+          "id": "d",
+          "text": "3x² − 4x − 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec u(x) = x² + 1 et v(x) = 3x − 2 : u′v + v′u = 2x(3x − 2) + 3(x² + 1) = 9x² − 4x + 3 ✓. L'expression 6x vaut u′v′. L'expression 6x² − 4x oublie le terme v′u, et 3x² − 4x − 3 retranche ce terme au lieu de l'ajouter.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ, avec f′(1) = 3 et f′(2) = −4. On pose g(x) = f(5 − 2x). Que vaut g′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4",
+          "misconceptionTag": "math.der.facteur-interieur-oublie"
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "misconceptionTag": "math.der.facteur-interieur-oublie"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "−6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g′(x) = −2 f′(5 − 2x), donc g′(2) = −2 f′(1) = −6 ✓. La valeur 3 oublie le facteur α = −2, la valeur 6 en perd le signe, et −4 recopie f′(2), sans calculer 5 − 2 × 2 ni multiplier par −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe ci-dessous est celle de f′, la dérivée d'une fonction f définie sur ℝ. Laquelle de ces affirmations est vraie ?\n<svg viewBox=\"0 0 340 210\">\n<title>Courbe de f′ : une parabole tournée vers le bas qui coupe l’axe des abscisses en −1 et 3, avec son sommet à l’abscisse 1</title>\n<line x1=\"20.0\" y1=\"90.8\" x2=\"320.0\" y2=\"90.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"135.9\" y1=\"200.0\" x2=\"135.9\" y2=\"10.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"320.0,90.8 312.0,86.8 312.0,94.8\" fill=\"#0f172a\"/>\n<polygon points=\"135.9,10.0 131.9,18.0 139.9,18.0\" fill=\"#0f172a\"/>\n<text x=\"317.0\" y=\"83.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"146.9\" y=\"19.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text>\n<text x=\"126.9\" y=\"104.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<polyline points=\"67.7,150.1 69.5,146.4 71.4,142.7 73.2,139.0 75.0,135.5 76.8,132.0 78.6,128.5 80.5,125.2 82.3,121.9 84.1,118.7 85.9,115.5 87.7,112.4 89.5,109.4 91.4,106.4 93.2,103.5 95.0,100.7 96.8,98.0 98.6,95.3 100.5,92.7 102.3,90.1 104.1,87.6 105.9,85.2 107.7,82.9 109.5,80.6 111.4,78.4 113.2,76.2 115.0,74.2 116.8,72.1 118.6,70.2 120.5,68.3 122.3,66.5 124.1,64.8 125.9,63.1 127.7,61.5 129.5,60.0 131.4,58.5 133.2,57.1 135.0,55.8 136.8,54.5 138.6,53.3 140.5,52.2 142.3,51.1 144.1,50.1 145.9,49.2 147.7,48.3 149.5,47.5 151.4,46.8 153.2,46.1 155.0,45.5 156.8,45.0 158.6,44.6 160.5,44.2 162.3,43.9 164.1,43.6 165.9,43.4 167.7,43.3 169.5,43.3 171.4,43.3 173.2,43.4 175.0,43.5 176.8,43.7 178.6,44.0 180.5,44.4 182.3,44.8 184.1,45.3 185.9,45.8 187.7,46.5 189.5,47.2 191.4,47.9 193.2,48.7 195.0,49.6 196.8,50.6 198.6,51.6 200.5,52.7 202.3,53.9 204.1,55.1 205.9,56.4 207.7,57.8 209.5,59.2 211.4,60.7 213.2,62.3 215.0,63.9 216.8,65.6 218.6,67.4 220.5,69.3 222.3,71.2 224.1,73.1 225.9,75.2 227.7,77.3 229.5,79.5 231.4,81.7 233.2,84.0 235.0,86.4 236.8,88.9 238.6,91.4 240.5,94.0 242.3,96.6 244.1,99.3 245.9,102.1 247.7,105.0 249.5,107.9 251.4,110.9 253.2,113.9 255.0,117.1 256.8,120.3 258.6,123.5 260.5,126.9 262.3,130.2 264.1,133.7 265.9,137.2 267.7,140.8 269.5,144.5 271.4,148.2 273.2,152.0 275.0,155.9 276.8,159.8 278.6,163.8 280.5,167.9 282.3,172.0 284.1,176.3 285.9,180.5\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<circle cx=\"101.8\" cy=\"90.8\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"238.2\" cy=\"90.8\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<line x1=\"101.8\" y1=\"87.8\" x2=\"101.8\" y2=\"93.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"109.8\" y=\"106.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text>\n<line x1=\"238.2\" y1=\"87.8\" x2=\"238.2\" y2=\"93.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"231.2\" y=\"106.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"170.0\" y1=\"87.8\" x2=\"170.0\" y2=\"93.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"170.0\" y=\"106.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<text x=\"305.9\" y=\"180.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f′</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur ]−∞ ; 1]",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        },
+        {
+          "id": "b",
+          "text": "f est croissante sur [−1 ; 3]"
+        },
+        {
+          "id": "c",
+          "text": "f est décroissante sur [−1 ; 3]",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        },
+        {
+          "id": "d",
+          "text": "f est négative sur ]−∞ ; −1]",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [−1 ; 3], la courbe de f′ est au-dessus de l'axe : f′ ≥ 0, donc f est croissante ✓. L'intervalle ]−∞ ; 1] est celui où f′ croît, pas f. Et le signe de f′ sur ]−∞ ; −1] dit que f y décroît, sans rien dire du signe de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ et f′(x) = (x − 2)²(x + 1). Quels sont les extrema locaux de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un minimum local en 2 seulement",
+          "misconceptionTag": "math.der.derivee-nulle-prise-pour-extremum"
+        },
+        {
+          "id": "b",
+          "text": "des extrema locaux en −1 et en 2",
+          "misconceptionTag": "math.der.derivee-nulle-prise-pour-extremum"
+        },
+        {
+          "id": "c",
+          "text": "un maximum local en −1 seulement"
+        },
+        {
+          "id": "d",
+          "text": "un minimum local en −1 seulement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(x − 2)² est positif ou nul : f′ a le signe de x + 1. Elle passe de − à + en −1, d'où un minimum local ✓. En 2, f′ s'annule sans changer de signe : pas d'extremum. Un maximum en −1 supposerait le passage de + à −.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici le tableau de variation d'une fonction f continue sur ℝ, qui n'est constante sur aucun intervalle. Combien l'équation f(x) = 0 a-t-elle de solutions ?\n<svg viewBox=\"0 0 340 120\">\n<title>Tableau de variation de f : de −∞ à 4 en −2, puis jusqu’à 1 en 1, puis vers +∞</title>\n<line x1=\"6.0\" y1=\"6.0\" x2=\"334.0\" y2=\"6.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<line x1=\"6.0\" y1=\"34.0\" x2=\"334.0\" y2=\"34.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<line x1=\"6.0\" y1=\"114.0\" x2=\"334.0\" y2=\"114.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<line x1=\"6.0\" y1=\"6.0\" x2=\"6.0\" y2=\"114.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<line x1=\"334.0\" y1=\"6.0\" x2=\"334.0\" y2=\"114.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<line x1=\"52.0\" y1=\"6.0\" x2=\"52.0\" y2=\"114.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"29.0\" y=\"25.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"74.0\" y=\"25.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−∞</text>\n<text x=\"152.7\" y=\"25.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text>\n<text x=\"231.3\" y=\"25.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<text x=\"310.0\" y=\"25.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+∞</text>\n<text x=\"29.0\" y=\"78.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text>\n<text x=\"74.0\" y=\"107.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−∞</text>\n<text x=\"152.7\" y=\"52.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<text x=\"231.3\" y=\"107.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<text x=\"310.0\" y=\"52.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+∞</text>\n<line x1=\"91.0\" y1=\"102.0\" x2=\"135.7\" y2=\"47.0\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/>\n<polygon points=\"135.7,47.0 133.2,55.6 127.7,51.2\" fill=\"#0f6e56\"/>\n<line x1=\"169.7\" y1=\"47.0\" x2=\"214.3\" y2=\"102.0\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/>\n<polygon points=\"214.3,102.0 206.4,97.8 211.8,93.4\" fill=\"#0f6e56\"/>\n<line x1=\"248.3\" y1=\"102.0\" x2=\"293.0\" y2=\"47.0\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/>\n<polygon points=\"293.0,47.0 290.5,55.6 285.1,51.2\" fill=\"#0f6e56\"/>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "math.der.solutions-sans-comparer-les-valeurs"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La première flèche monte de −∞ à 4 : elle atteint 0 une fois. La deuxième va de 4 à 1 et la troisième de 1 à +∞ : toutes leurs valeurs sont au moins égales à 1. Il y a donc une solution ✓. Compter une solution par flèche en donnerait trois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit d(x) = x³ − 12x + 21 sur [0 ; 3]. Quelle inégalité vaut pour tout x de [0 ; 3] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d(x) ≥ 5"
+        },
+        {
+          "id": "b",
+          "text": "d(x) ≤ 12",
+          "misconceptionTag": "math.der.extremum-juge-aux-bornes"
+        },
+        {
+          "id": "c",
+          "text": "d(x) ≥ 12",
+          "misconceptionTag": "math.der.extremum-juge-aux-bornes"
+        },
+        {
+          "id": "d",
+          "text": "d(x) ≥ 21",
+          "misconceptionTag": "math.der.extremum-juge-aux-bornes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d′(x) = 3(x − 2)(x + 2) : d décroît sur [0 ; 2] puis croît, son minimum est d(2) = 5 ✓. 21 et 12 sont les valeurs aux bornes, d(0) et d(3) : entre elles, d descend plus bas.",
+      "difficulty": 2
+    }
+  ]
+}

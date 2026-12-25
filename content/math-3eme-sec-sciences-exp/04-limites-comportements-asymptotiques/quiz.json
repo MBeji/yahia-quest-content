@@ -1,0 +1,141 @@
+{
+  "title": "Test de compréhension ⭐ : Limites et asymptotes",
+  "questions": [
+    {
+      "prompt": "f est définie sur [0 ; +∞[. Quelle phrase traduit lim x→+∞ f(x) = +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il existe A > 0 tel que, pour tout B > 0, x > B donne f(x) > A"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout B > 0, il existe A > 0 tel que x > A donne f(x) < B"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout A > 0, il existe B > 0 tel que x > B donne f(x) > A"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout A > 0, il existe B > 0 tel que f(x) > A donne x > B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On choisit d’abord la hauteur A, aussi grande qu’on veut, puis on trouve un seuil B au-delà duquel toutes les images dépassent A ✓. Exiger une seule hauteur A ne force pas f à monter ; « f(x) < B » pour tout B > 0 empêche au contraire f de monter ; renverser l’implication ne dit plus ce que valent les images pour x grand.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On sait que lim x→+∞ f(x) = −3. Qu’en déduit-on à coup sûr pour la courbe C_f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite y = −3 est asymptote en +∞"
+        },
+        {
+          "id": "b",
+          "text": "La droite x = −3 est asymptote verticale",
+          "misconceptionTag": "math.lim.asymptotes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "La droite y = −3 est asymptote en −∞"
+        },
+        {
+          "id": "d",
+          "text": "La courbe ne coupe pas la droite y = −3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une limite finie L en +∞ donne l’asymptote horizontale y = L de ce côté, ici y = −3 ✓. Le nombre −3 est une hauteur, pas une abscisse. La limite en +∞ ne dit rien de −∞, et une courbe peut couper son asymptote.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction f est la valeur absolue d’un quotient. Vers quel réel tend-elle en −∞ ?\nf(x) = |(2x − 1)/(x + 3)|",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Le quotient a la limite de 2x/x = 2 ; sa valeur absolue tend donc vers |2| = 2 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g(x) = (3 − x)/(x − 5), pour x ≠ 5. Que valent la limite à gauche puis la limite à droite de g en 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ puis +∞",
+          "misconceptionTag": "math.lim.signe-denominateur-nul-ignore"
+        },
+        {
+          "id": "b",
+          "text": "−∞ puis −∞",
+          "misconceptionTag": "math.lim.signe-denominateur-nul-ignore"
+        },
+        {
+          "id": "c",
+          "text": "+∞ puis +∞",
+          "misconceptionTag": "math.lim.signe-denominateur-nul-ignore"
+        },
+        {
+          "id": "d",
+          "text": "+∞ puis −∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le numérateur tend vers −2. À gauche de 5, x − 5 < 0 : négatif sur négatif donne +∞. À droite, x − 5 > 0 et la limite est −∞ ✓. Perdre le signe du numérateur échange les deux résultats ; oublier celui de x − 5 donne deux fois le même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lequel de ces polynômes tend vers −∞ quand x tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² − 2x³",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "b",
+          "text": "x³ + 4x²"
+        },
+        {
+          "id": "c",
+          "text": "x⁴ + 9x³"
+        },
+        {
+          "id": "d",
+          "text": "3 − x⁵",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On garde le terme de plus haut degré. Pour x³ + 4x², c’est x³, qui tend vers −∞ en −∞ ✓. Les trois autres ont la limite de −2x³, de x⁴ et de −x⁵ : toutes valent +∞, car un cube ou une puissance cinquième est négatif quand x est négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de f admet en +∞ une asymptote oblique. Laquelle ?\nf(x) = 3 − x + (1 − 4x²)/(2x² + 1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −x + 3",
+          "misconceptionTag": "math.lim.oblique-ecart-non-nul"
+        },
+        {
+          "id": "b",
+          "text": "y = −x − 2"
+        },
+        {
+          "id": "c",
+          "text": "y = x + 1"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le quotient tend vers −4/2 = −2 et non vers 0. On a f(x) − (−x + 1) = 3/(2x² + 1), qui tend vers 0 : la droite est y = −x + 1 ✓. Garder « 3 − x » sans contrôler le reste donne −x + 3 ; −x − 2 oublie le terme 3 et x + 1 perd le signe de x.",
+      "difficulty": 2
+    }
+  ]
+}

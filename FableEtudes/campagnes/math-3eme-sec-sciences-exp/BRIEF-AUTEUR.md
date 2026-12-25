@@ -65,3 +65,13 @@ Notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées
 8. Pars des ✅ INCLUS de la fiche, pas seulement de la liste des notions ; chacun est enseigné ou exercé.
 9. Si une affirmation est indécidable, demande ce qu'on peut « déduire à coup sûr ».
 10. Plusieurs questions font lire une courbe ou un tableau quand le chapitre s'y prête.
+
+## Leçons des audits suivants (ch.02 à ch.04)
+11. Un `[sic]` peut se cacher dans une règle générale (exposant « entier non nul » au lieu de « entier naturel non nul ») :
+    relire chaque règle du cours contre les `[sic]` de la fiche, et la tester sur un cas limite.
+12. Compare aussi les questions à celles de `math-bac-sciences-exp` et aux explications des autres questions du chapitre :
+    ni même donnée, ni même réponse, ni transformation déjà donnée ailleurs.
+13. Une option contredite par l'énoncé lui-même (hypothèse L > 0, option « L ≠ 0 ») ne sert à rien.
+14. Le nom d'une fonction ou d'une étiquette de figure ne sert qu'une fois par section ; origine et graduations utiles écrites.
+15. Toute étape d'une explication s'appuie sur une technique enseignée dans le cours (ou donnée dans l'énoncé).
+16. Le résumé définit ses lettres et garde les hypothèses des règles.
