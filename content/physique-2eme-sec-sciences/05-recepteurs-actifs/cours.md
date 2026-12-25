@@ -13,16 +13,16 @@ Toute l'énergie reçue devient-elle de la chaleur dans ces fils ?
 **Récepteur actif** — On appelle récepteur actif tout récepteur qui consomme plus d'énergie électrique que n'en exige l'effet Joule seul dans les conducteurs parcourus par le courant qui le constituent.
 :::
 
-Pour le vérifier, on compare deux puissances : la puissance **reçue** 𝒫<sub>e</sub> = U·I et la puissance **Joule** 𝒫<sub>J</sub> = r′·I².
+Pour le vérifier, on compare deux puissances : la puissance **reçue** 𝒫_e = U·I et la puissance **Joule** 𝒫_J = r′·I².
 
 ::: exemple Le petit moteur de la radiocassette
-1. Puissance reçue : 𝒫<sub>e</sub> = U·I = 6 × 0,075 = 0,45 W, lue aussi avec un wattmètre.
-2. Puissance Joule dans les bobinages : 𝒫<sub>J</sub> = r′·I² = 6,8 × 0,075² ≈ 0,038 W, soit environ 0,04 W.
+1. Puissance reçue : 𝒫_e = U·I = 6 × 0,075 = 0,45 W, lue aussi avec un wattmètre.
+2. Puissance Joule dans les bobinages : 𝒫_J = r′·I² = 6,8 × 0,075² ≈ 0,038 W, soit environ 0,04 W.
 3. On compare : 0,45 W est bien supérieur à 0,04 W, donc le moteur est un récepteur actif.
 4. Le reste, environ 0,41 W, devient surtout de l'énergie mécanique (mouvement).
 :::
 
-Un **électrolyseur** (cuve d'eau acidulée avec deux électrodes en platine) vérifie aussi 𝒫<sub>e</sub> > 𝒫<sub>J</sub> : aux électrodes, les ions se transforment, des réactions chimiques se produisent, et une partie de l'énergie devient chimique.
+Un **électrolyseur** (cuve d'eau acidulée avec deux électrodes en platine) vérifie aussi 𝒫_e > 𝒫_J : aux électrodes, les ions se transforment, des réactions chimiques se produisent, et une partie de l'énergie devient chimique.
 
 ::: piege
 **Erreur : croire qu'un récepteur actif ne chauffe pas, ou que tout ce qui chauffe est actif.** « Actif » ne veut pas dire « sans chaleur » : l'effet Joule existe dans tout conducteur parcouru par un courant. Un fer à repasser chauffe et il est **passif** ; un moteur chauffe aussi, mais il fournit en plus du mouvement.
@@ -34,7 +34,7 @@ Valeurs d'illustration : un appareil reçoit 2,4 W ; il est traversé par 0,50 A
 
 ---
 
-𝒫<sub>J</sub> = 2,0 × 0,50² = 0,50 W, plus petit que 2,4 W : il consomme plus que l'effet Joule n'exige, il est actif.
+𝒫_J = 2,0 × 0,50² = 0,50 W, plus petit que 2,4 W : il consomme plus que l'effet Joule n'exige, il est actif.
 :::
 
 ::: retenir
@@ -166,17 +166,17 @@ La partie linéaire de la caractéristique est une droite affine, U = a·I + b.
 Que signifient a et b, et quelle relation lie U et I ?
 
 ::: propriete
-**Loi d'Ohm d'un récepteur actif (AB)** — La tension aux bornes d'un récepteur actif en fonctionnement normal est égale à sa f.c.é.m. E′ augmentée de la chute de tension r′·I<sub>AB</sub> dans sa résistance interne r′.
+**Loi d'Ohm d'un récepteur actif (AB)** — La tension aux bornes d'un récepteur actif en fonctionnement normal est égale à sa f.c.é.m. E′ augmentée de la chute de tension r′·I_AB dans sa résistance interne r′.
 $$ U_AB = E′ + r′·I_AB $$
 :::
 
-Ainsi b = E′ (en V) et a = r′ (en Ω). Le produit r′·I<sub>AB</sub> = U<sub>AB</sub> − E′ est la **chute de tension**.
+Ainsi b = E′ (en V) et a = r′ (en Ω). Le produit r′·I_AB = U_AB − E′ est la **chute de tension**.
 
 ::: figure Schéma équivalent : un moteur idéal de f.c.é.m. E′ en série avec un résistor r′ ; les deux tensions s'ajoutent pour donner U_AB
 <svg viewBox="0 0 350 168"><title>Schéma équivalent d'un moteur : moteur idéal en série avec un résistor, les deux tensions s'ajoutent</title><path d="M30 90 H94" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M128 90 H190" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M260 90 H320" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="111" cy="90" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="190" y="78" width="70" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="30.0" cy="90.0" r="3" fill="#0f172a"/><circle cx="320.0" cy="90.0" r="3" fill="#0f172a"/><path d="M58.0 90.0 L49.0 94.5 L49.0 85.5 Z" fill="#0f6e56"/><path d="M132 52 L90 52" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M90.0 52.0 L99.0 47.5 L99.0 56.5 Z" fill="#0f172a"/><path d="M262 52 L188 52" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M188.0 52.0 L197.0 47.5 L197.0 56.5 Z" fill="#0f172a"/><path d="M318 142 L32 142" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M32.0 142.0 L41.0 137.5 L41.0 146.5 Z" fill="#0f6e56"/><path d="M30 90 V150 M320 90 V150" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/><g font-size="12" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="30.0" y="76.0" text-anchor="middle" fill="#0f172a">A</text><text x="320.0" y="76.0" text-anchor="middle" fill="#0f172a">B</text><text x="58.0" y="110.0" text-anchor="middle" fill="#0f6e56">I</text><text x="111.0" y="42.0" text-anchor="middle" fill="#0f172a">E′</text><text x="225.0" y="42.0" text-anchor="middle" fill="#0f172a">r′·I</text><text x="111.0" y="128.0" text-anchor="middle" fill="#0f172a">moteur idéal</text><text x="225.0" y="122.0" text-anchor="middle" fill="#0f172a">r′</text><text x="175.0" y="160.0" text-anchor="middle" fill="#0f6e56">U<tspan font-size="9" dy="3">AB</tspan></text><text x="111.0" y="95.0" text-anchor="middle" fill="#0f172a">M</text></g></svg>
 :::
 
-Sur la figure, les flèches E′ et r′·I mises bout à bout donnent la flèche U<sub>AB</sub> : c'est exactement la loi d'Ohm écrite plus haut.
+Sur la figure, les flèches E′ et r′·I mises bout à bout donnent la flèche U_AB : c'est exactement la loi d'Ohm écrite plus haut.
 
 ::: exemple La f.c.é.m. du petit moteur
 1. Données : U = 6 V, I = 0,075 A, r′ = 6,8 Ω.
@@ -257,20 +257,20 @@ Où passe le reste ?
 ::: propriete
 En multipliant la loi d'Ohm par I, on obtient le bilan :
 $$ 𝒫e = U·I = E′·I + r′·I² = 𝒫u + 𝒫J $$
-**Puissance utile** 𝒫<sub>u</sub> = E′·I : la fraction transformée en une forme autre que la chaleur (mécanique pour le moteur, chimique pour l'électrolyseur). **Puissance Joule** 𝒫<sub>J</sub> = r′·I² : elle élève la température du récepteur.
+**Puissance utile** 𝒫_u = E′·I : la fraction transformée en une forme autre que la chaleur (mécanique pour le moteur, chimique pour l'électrolyseur). **Puissance Joule** 𝒫_J = r′·I² : elle élève la température du récepteur.
 :::
 
 ::: figure La puissance reçue se partage entre la puissance utile et la chaleur perdue par effet Joule
 <svg viewBox="0 0 350 160"><title>Bilan de puissance d'un récepteur actif : la puissance reçue se partage en puissance utile et chaleur</title><rect x="120" y="50" width="100" height="56" rx="8" fill="#e2f0ec" stroke="#0f172a" stroke-width="1.8"/><path d="M20 78 H110" fill="none" stroke="#0f172a" stroke-width="6"/><path d="M120.0 78.0 L108.0 82.5 L108.0 73.5 Z" fill="#0f172a"/><path d="M220 66 L290 34" fill="none" stroke="#0f6e56" stroke-width="4"/><path d="M300.0 29.4 L291.0 38.5 L287.2 30.3 Z" fill="#0f6e56"/><path d="M220 90 L290 122" fill="none" stroke="#c2410c" stroke-width="3"/><path d="M300.0 126.6 L287.2 125.7 L291.0 117.5 Z" fill="#c2410c"/><g font-size="12" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="170.0" y="83.0" text-anchor="middle" fill="#0f172a">récepteur</text><text x="65.0" y="66.0" text-anchor="middle" fill="#0f172a">𝒫<tspan font-size="9" dy="3">e</tspan></text><text x="65.0" y="100.0" text-anchor="middle" fill="#0f172a">reçue</text><text x="292.0" y="18.0" text-anchor="middle" fill="#0f6e56">𝒫<tspan font-size="9" dy="3">u</tspan><tspan dy="-3"> utile</tspan></text><text x="288.0" y="148.0" text-anchor="middle" fill="#c2410c">𝒫<tspan font-size="9" dy="3">J</tspan><tspan dy="-3"> chaleur</tspan></text></g></svg>
 :::
 
-Sur la figure, les deux flèches sortantes sont les deux termes E′·I et r′·I² de la somme. Pendant une durée Δt (en s), on multiplie par Δt : énergie reçue W<sub>e</sub> = 𝒫<sub>e</sub>·Δt, énergie utile E<sub>u</sub> = E′·I·Δt, énergie thermique E<sub>th</sub> = r′·I²·Δt.
+Sur la figure, les deux flèches sortantes sont les deux termes E′·I et r′·I² de la somme. Pendant une durée Δt (en s), on multiplie par Δt : énergie reçue W_e = 𝒫_e·Δt, énergie utile E_u = E′·I·Δt, énergie thermique E_th = r′·I²·Δt.
 
 ::: exemple Une heure d'électrolyse
 1. Données : E′ = 2,4 V, r′ = 10 Ω, I = 0,75 A, pendant 1 h = 3 600 s.
-2. Tension : U = 2,4 + 10 × 0,75 = 9,9 V ; puissance reçue : 𝒫<sub>e</sub> = 9,9 × 0,75 ≈ 7,43 W.
-3. Énergie reçue : W<sub>e</sub> ≈ 7,43 × 3 600 ≈ 26 730 J.
-4. Énergie chimique : E<sub>u</sub> = 2,4 × 0,75 × 3 600 = 6 480 J ; thermique : E<sub>th</sub> = 10 × 0,75² × 3 600 = 20 250 J.
+2. Tension : U = 2,4 + 10 × 0,75 = 9,9 V ; puissance reçue : 𝒫_e = 9,9 × 0,75 ≈ 7,43 W.
+3. Énergie reçue : W_e ≈ 7,43 × 3 600 ≈ 26 730 J.
+4. Énergie chimique : E_u = 2,4 × 0,75 × 3 600 = 6 480 J ; thermique : E_th = 10 × 0,75² × 3 600 = 20 250 J.
 5. Contrôle : 6 480 + 20 250 = 26 730 J.
 :::
 
@@ -283,11 +283,11 @@ Sur la figure, les deux flèches sortantes sont les deux termes E′·I et r′�
 :::
 
 ::: verifie À toi : les deux parts
-Valeurs d'illustration : un moteur avec E′ = 9,0 V et r′ = 2,0 Ω est traversé par 1,5 A. Que valent 𝒫<sub>u</sub> et 𝒫<sub>J</sub> ?
+Valeurs d'illustration : un moteur avec E′ = 9,0 V et r′ = 2,0 Ω est traversé par 1,5 A. Que valent 𝒫_u et 𝒫_J ?
 
 ---
 
-𝒫<sub>u</sub> = 9,0 × 1,5 = 13,5 W et 𝒫<sub>J</sub> = 2,0 × 1,5² = 4,5 W ; leur somme, 18 W, est la puissance reçue.
+𝒫_u = 9,0 × 1,5 = 13,5 W et 𝒫_J = 2,0 × 1,5² = 4,5 W ; leur somme, 18 W, est la puissance reçue.
 :::
 
 ::: retenir

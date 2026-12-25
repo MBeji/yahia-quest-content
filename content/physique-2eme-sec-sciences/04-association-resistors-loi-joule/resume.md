@@ -6,5 +6,5 @@
 - **Parallèle** : même tension ; les intensités s'ajoutent ; 1/R = 1/R1 + … + 1/Rn ; R plus petite que la plus petite ; deux résistors identiques : R/2 ; notation R1 // R2.
 - **Mixte** : réduire de proche en proche, du groupe intérieur vers l'ensemble.
 - **Puissance** : 𝒫 = U²/R avec R équivalente ; en série le plus grand chauffe le plus, en parallèle le plus petit.
-- **Loi de Joule** : E<sub>th</sub> = R·I²·Δt = U·I·Δt = U²·Δt / R, Δt en seconde ; fusible et section des fils protègent.
+- **Loi de Joule** : E_th = R·I²·Δt = U·I·Δt = U²·Δt / R, Δt en seconde ; fusible et section des fils protègent.
 - **Précision** : R = moyenne ± ΔR ; incertitude relative ΔR / R, comparée à la tolérance ; les tolérances égales ne s'ajoutent pas.

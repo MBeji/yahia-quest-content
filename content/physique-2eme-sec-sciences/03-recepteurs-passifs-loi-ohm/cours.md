@@ -55,7 +55,7 @@ Un dipôle actif peut fournir un courant à un circuit extérieur, un dipôle pa
 On veut connaître le comportement d'une lampe D, branchée entre deux bornes A et B.
 Que faut-il mesurer, et comment brancher les appareils ?
 
-Deux grandeurs suffisent : la tension **U<sub>AB</sub>** entre les bornes, mesurée par un voltmètre **en dérivation**, et l'intensité **I**, la même en tout point du circuit, mesurée par un ampèremètre **en série**.
+Deux grandeurs suffisent : la tension **U_AB** entre les bornes, mesurée par un voltmètre **en dérivation**, et l'intensité **I**, la même en tout point du circuit, mesurée par un ampèremètre **en série**.
 
 ::: definition
 **Point de fonctionnement** — On appelle point de fonctionnement d'un dipôle le couple de valeurs (I, U) de l'intensité du courant qui le traverse et de la tension mesurée entre ses bornes dans un état de fonctionnement donné.
@@ -65,7 +65,7 @@ Deux grandeurs suffisent : la tension **U<sub>AB</sub>** entre les bornes, mesur
 <svg viewBox="0 0 340 210"><title>Montage d'étude d'un dipôle D : ampèremètre en série, voltmètre en dérivation</title><path d="M50 190 V60 H320 V190 H50" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M140 60 V135 H270 V60" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="50" cy="125" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="100" cy="60" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="170" y="48" width="70" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="205" cy="135" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="140" cy="60" r="3" fill="#0f172a"/><circle cx="270" cy="60" r="3" fill="#0f172a"/><path d="M134 60 L125.0 64.5 L125.0 55.5 Z" fill="#0f6e56"/><path d="M248 108 L162 108" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M162 108 L171.0 103.5 L171.0 112.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="50" y="130">G</text><text x="100" y="65">A</text><text x="205" y="65">D</text><text x="205" y="140">V</text><text x="140" y="48">A</text><text x="270" y="48">B</text><text x="128" y="80">I</text><text x="205" y="101">U<tspan font-size="9" dy="3">AB</tspan></text><text x="30" y="105">+</text><text x="30" y="152">−</text></g></svg>
 :::
 
-La figure traduit les notations : I est compté de A vers B, U<sub>AB</sub> est représentée par une flèche dirigée de B vers A.
+La figure traduit les notations : I est compté de A vers B, U_AB est représentée par une flèche dirigée de B vers A.
 
 Pour obtenir plusieurs points, il faut faire varier l'alimentation du dipôle. On peut placer un rhéostat **en série** (on règle alors I), ou utiliser un générateur de tension stabilisée réglable. Le montage ci-dessous, dit **potentiométrique**, règle la tension aux bornes de D.
 
@@ -73,12 +73,12 @@ Pour obtenir plusieurs points, il faut faire varier l'alimentation du dipôle. O
 <svg viewBox="0 0 340 230"><title>Montage potentiométrique : le curseur du rhéostat règle la tension aux bornes du dipôle D</title><path d="M40 50 H110 V70" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M40 50 V210 H320 V70 H290" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M110 170 V210" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="98" y="70" width="24" height="100" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M122 120 H150 V70 H220" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M123 120 L132.0 115.5 L132.0 124.5 Z" fill="#0f172a"/><circle cx="40" cy="130" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="175" cy="70" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="220" y="58" width="70" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M208 70 V140 H305 V70" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="256" cy="140" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="208" cy="70" r="3" fill="#0f172a"/><circle cx="305" cy="70" r="3" fill="#0f172a"/><circle cx="110" cy="210" r="3" fill="#0f172a"/><path d="M204 70 L195.0 74.5 L195.0 65.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="40" y="135">G</text><text x="175" y="75">A</text><text x="255" y="75">D</text><text x="256" y="145">V</text><text x="208" y="56">A</text><text x="305" y="56">B</text><text x="196" y="92">I</text><text x="84" y="124">Rh</text><text x="20" y="108">+</text><text x="20" y="160">−</text></g></svg>
 :::
 
-Sur cette figure, D n'est relié qu'au curseur et à la borne négative : la position du curseur fixe la tension U<sub>AB</sub> appliquée, de 0 (curseur à l'extrémité reliée à la borne −) à la tension du générateur (curseur à l'autre extrémité). Avec un rhéostat en série, on ne peut pas descendre jusqu'à 0.
+Sur cette figure, D n'est relié qu'au curseur et à la borne négative : la position du curseur fixe la tension U_AB appliquée, de 0 (curseur à l'extrémité reliée à la borne −) à la tension du générateur (curseur à l'autre extrémité). Avec un rhéostat en série, on ne peut pas descendre jusqu'à 0.
 
 ::: exemple Relever un point de fonctionnement
 1. On ferme l'interrupteur et on règle le curseur.
 2. L'ampèremètre indique 300 mA, soit I = 0,30 A : on convertit avant tout calcul.
-3. Le voltmètre indique U<sub>AB</sub> = 3,11 V.
+3. Le voltmètre indique U_AB = 3,11 V.
 4. Le point de fonctionnement est le couple (0,30 A ; 3,11 V), dans cet ordre.
 :::
 
@@ -116,7 +116,7 @@ Recommencés dans les mêmes conditions, les relevés redonnent toujours les mê
 **Caractéristique** — La courbe U = f(I), avec I en abscisse, est la **caractéristique intensité-tension** du dipôle. La courbe I = g(U), avec U en abscisse, est sa **caractéristique tension-intensité**.
 :::
 
-On retourne ensuite la lampe, pour que le courant la traverse de B vers A, et l'on refait les mesures : on obtient des valeurs négatives. Avec cette convention, U<sub>BA</sub> = −U<sub>AB</sub> et I<sub>BA</sub> = −I<sub>AB</sub>.
+On retourne ensuite la lampe, pour que le courant la traverse de B vers A, et l'on refait les mesures : on obtient des valeurs négatives. Avec cette convention, U_BA = −U_AB et I_BA = −I_AB.
 
 ::: figure La caractéristique intensité-tension de la lampe : les points noirs sont les mesures (dans les deux sens), la courbe les relie et passe par l'origine
 <svg viewBox="0 0 340 280"><title>Caractéristique intensité-tension de la lampe, symétrique par rapport à l'origine</title><path d="M20 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M70 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M120 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M220 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M270 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M320 20 V260" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 260 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 230 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 200 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 170 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 110 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 80 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 50 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M20 20 H320" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M14 140 L330 140" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M330 140 L321.0 144.5 L321.0 135.5 Z" fill="#0f172a"/><path d="M170 268 L170 12" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M170 12 L174.5 21.0 L165.5 21.0 Z" fill="#0f172a"/><path d="M45.0 249.6 C49.2 243.9 61.7 225.5 70.0 215.0 C78.3 204.5 86.7 195.0 95.0 186.7 C103.3 178.3 109.6 171.9 120.0 164.8 C130.4 157.6 149.2 147.9 157.5 143.8 C165.8 139.6 165.8 141.2 170.0 140.0 C174.2 138.8 174.2 140.4 182.5 136.2 C190.8 132.1 209.6 122.4 220.0 115.2 C230.4 108.1 236.7 101.7 245.0 93.3 C253.3 85.0 261.7 75.5 270.0 65.0 C278.3 54.5 290.8 36.1 295.0 30.4" fill="none" stroke="#0f6e56" stroke-width="2.4"/><circle cx="45" cy="249.65" r="3.2" fill="#0f172a"/><circle cx="70" cy="215" r="3.2" fill="#0f172a"/><circle cx="95" cy="186.65" r="3.2" fill="#0f172a"/><circle cx="120" cy="164.75" r="3.2" fill="#0f172a"/><circle cx="157.5" cy="143.75" r="3.2" fill="#0f172a"/><circle cx="182.5" cy="136.25" r="3.2" fill="#0f172a"/><circle cx="220" cy="115.25" r="3.2" fill="#0f172a"/><circle cx="245" cy="93.35" r="3.2" fill="#0f172a"/><circle cx="270" cy="65" r="3.2" fill="#0f172a"/><circle cx="295" cy="30.35" r="3.2" fill="#0f172a"/><g font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="20" y="154">−0,6</text><text x="70" y="154">−0,4</text><text x="120" y="154">−0,2</text><text x="220" y="154">0,2</text><text x="270" y="154">0,4</text><text x="320" y="154">0,6</text><text x="157" y="264">−8</text><text x="157" y="204">−4</text><text x="157" y="84">4</text><text x="157" y="24">8</text><text x="318" y="131">I (A)</text><text x="196" y="18">U (V)</text><text x="178" y="154">0</text></g></svg>
@@ -144,7 +144,7 @@ Quelle tension aux bornes de cette lampe pour une intensité de 400 mA comptée 
 
 ---
 
-Lampe retournée, à 400 mA correspond la même valeur de 5,00 V, comptée de B vers A : U<sub>BA</sub> = 5,00 V, donc U<sub>AB</sub> = −5,00 V.
+Lampe retournée, à 400 mA correspond la même valeur de 5,00 V, comptée de B vers A : U_BA = 5,00 V, donc U_AB = −5,00 V.
 :::
 
 ::: retenir
@@ -208,7 +208,7 @@ Parmi ces caractéristiques, celle d'un fil résistant a une allure remarquable 
 Que dit cette droite sur le lien entre U et I ?
 
 ::: definition
-**Conducteur ohmique (résistor)** — Un dipôle dont la caractéristique est un segment de droite passant par l'origine est appelé **conducteur ohmique** ou **résistor**. Le quotient constant U<sub>AB</sub> / I<sub>AB</sub> est sa **résistance** R.
+**Conducteur ohmique (résistor)** — Un dipôle dont la caractéristique est un segment de droite passant par l'origine est appelé **conducteur ohmique** ou **résistor**. Le quotient constant U_AB / I_AB est sa **résistance** R.
 :::
 
 ::: figure Fil résistant : la droite passe par l'origine et par le point (0,2 A ; 10 V), dont le quotient 10 / 0,2 donne 50 Ω
@@ -217,7 +217,7 @@ Que dit cette droite sur le lien entre U et I ?
 
 La figure le montre : quand I double, U double aussi. U et I sont proportionnelles et toujours de même signe, et R = 50 Ω est le coefficient directeur de la droite.
 
-**Loi d'Ohm relative à un conducteur ohmique** : la tension U<sub>AB</sub> aux bornes d'un conducteur ohmique est égale au produit de sa résistance R par l'intensité I<sub>AB</sub> qui le traverse de A vers B.
+**Loi d'Ohm relative à un conducteur ohmique** : la tension U_AB aux bornes d'un conducteur ohmique est égale au produit de sa résistance R par l'intensité I_AB qui le traverse de A vers B.
 
 $$ U_{AB} = R × I_{AB} $$
 
@@ -227,12 +227,12 @@ U en volt (V), R en ohm (Ω), I en ampère (A). L'**ohm** est la résistance d'u
 <svg viewBox="0 0 340 212"><title>Deux symboles du résistor et flèches des conventions</title><path d="M20 70 H110 M190 70 H320" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="110" y="58" width="80" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="55" cy="70" r="3" fill="#0f172a"/><circle cx="255" cy="70" r="3" fill="#0f172a"/><path d="M92 70 L83.0 74.5 L83.0 65.5 Z" fill="#0f6e56"/><path d="M225 110 L75 110" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M75 110 L84.0 105.5 L84.0 114.5 Z" fill="#0f6e56"/><g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="55" y="56">A</text><text x="255" y="56">B</text><text x="150" y="75">R</text><text x="90" y="52">I</text><text x="150" y="130">U<tspan font-size="9" dy="3">AB</tspan><tspan dy="-3"> = R · I</tspan></text></g><path d="M20 170 H105 L112 158 L126 182 L140 158 L154 182 L168 158 L182 182 L189 170 H320" fill="none" stroke="#0f172a" stroke-width="1.8"/><g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="150" y="200">R</text></g></svg>
 :::
 
-Sur le schéma du haut, le courant va de A vers B : la formule s'applique telle quelle avec U<sub>AB</sub> et I<sub>AB</sub>.
+Sur le schéma du haut, le courant va de A vers B : la formule s'applique telle quelle avec U_AB et I_AB.
 
 ::: exemple Trois situations, trois raisonnements
-1. R = 5 Ω, courant de 1,5 A de M vers N : U<sub>MN</sub> = R·I<sub>MN</sub> = 5 × 1,5 = 7,5 V.
-2. R = 5 Ω, courant de 2,5 A de B vers A : U<sub>BA</sub> = R·I<sub>BA</sub> = 5 × 2,5 = 12,5 V, donc U<sub>AB</sub> = −12,5 V.
-3. R = 6 Ω, U<sub>CD</sub> = −18 V : la tension est négative, le courant circule donc de D vers C, avec I<sub>DC</sub> = U<sub>DC</sub> / R = 18 / 6 = 3 A.
+1. R = 5 Ω, courant de 1,5 A de M vers N : U_MN = R·I_MN = 5 × 1,5 = 7,5 V.
+2. R = 5 Ω, courant de 2,5 A de B vers A : U_BA = R·I_BA = 5 × 2,5 = 12,5 V, donc U_AB = −12,5 V.
+3. R = 6 Ω, U_CD = −18 V : la tension est négative, le courant circule donc de D vers C, avec I_DC = U_DC / R = 18 / 6 = 3 A.
 :::
 
 ::: piege
@@ -245,15 +245,15 @@ On en déduit U = R·I et R = U / I ; et, pour trouver l'intensité, I = U / R.
 :::
 
 ::: verifie À toi : un résistor de 33 Ω
-Un courant de 200 mA traverse un résistor de 33 Ω de B vers A. Que vaut U<sub>AB</sub> ? (valeurs d'illustration)
+Un courant de 200 mA traverse un résistor de 33 Ω de B vers A. Que vaut U_AB ? (valeurs d'illustration)
 
 ---
 
-I<sub>BA</sub> = 0,200 A, donc U<sub>BA</sub> = 33 × 0,200 = 6,6 V. Comme U<sub>AB</sub> = −U<sub>BA</sub>, on a U<sub>AB</sub> = −6,6 V.
+I_BA = 0,200 A, donc U_BA = 33 × 0,200 = 6,6 V. Comme U_AB = −U_BA, on a U_AB = −6,6 V.
 :::
 
 ::: retenir
-Pour un conducteur ohmique, U<sub>AB</sub> = R·I<sub>AB</sub> : sa caractéristique est une droite passant par l'origine.
+Pour un conducteur ohmique, U_AB = R·I_AB : sa caractéristique est une droite passant par l'origine.
 :::
 
 ## 📏 Déterminer la valeur d'une résistance

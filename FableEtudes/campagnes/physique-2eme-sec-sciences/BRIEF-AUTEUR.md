@@ -63,3 +63,5 @@ Notions, nombre de questions, clé la plus longue n/N, étiquettes neuves, doute
 
 **Le défaut n° 1 revient à chaque audit (5 questions sur 29 au ch. 04).** Avant de rendre, écris dans ton dossier de travail un tableau des 29 questions : phrase du cours qui l'enseigne · exemple ou `::: verifie` le plus proche · ce que la question demande **de plus** (grandeur inverse, étape ajoutée, lecture de graphe, choix de méthode, erreur à repérer). Une ligne où la dernière colonne dit seulement « autres nombres » est une question à réécrire. Une question dont la réponse est une phrase du cours aussi.
 Toute notation employée dans une question (« // », indices, symboles) est présentée dans le cours.
+
+**Aucune balise HTML hors SVG** (`<sub>`, `<sup>`, `<br>`…) : le moteur échappe le HTML, l'élève lirait la balise. Indices chiffrés en Unicode (R₁), les autres en tiret bas (U_AB, 𝒫_e, I_max), exposants en Unicode. Contrôle : `grep -rE "</?(su[bp]|br|b|i)>" <ton dossier>` ne renvoie rien.

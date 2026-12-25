@@ -6,7 +6,7 @@ Une guirlande de petites lampes et un lustre brillent côte à côte. Si une lam
 
 ## 🔁 Les dipôles équivalents
 
-Dans un appareil, on veut remplacer un dipôle D<sub>1</sub> par un autre D<sub>2</sub>, sans que rien ne change dans le reste du circuit.
+Dans un appareil, on veut remplacer un dipôle D₁ par un autre D₂, sans que rien ne change dans le reste du circuit.
 Quand peut-on le faire ?
 
 ::: definition
@@ -45,7 +45,7 @@ Deux dipôles sont équivalents quand leurs caractéristiques intensité-tension
 
 ## ⛓️ L'association en série
 
-On branche R<sub>1</sub> = 47 Ω et R<sub>2</sub> = 33 Ω à la suite l'un de l'autre, sur un générateur réglable.
+On branche R₁ = 47 Ω et R₂ = 33 Ω à la suite l'un de l'autre, sur un générateur réglable.
 Quel résistor unique pourrait les remplacer ?
 
 ::: definition
@@ -56,7 +56,7 @@ Quel résistor unique pourrait les remplacer ?
 <svg viewBox="0 0 344 200"><title>Deux résistors en série : même intensité, tensions qui s’ajoutent</title><path d="M40 50 L330 50 L330 190 L40 190 L40 50" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="40" cy="120" r="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="40" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">G</text><text x="20" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+</text><text x="20" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">−</text><circle cx="85" cy="50" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="85" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">A</text><rect x="145" y="40" width="50" height="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="170" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R<tspan font-size="9" dy="3">1</tspan></text><rect x="235" y="40" width="50" height="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="260" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R<tspan font-size="9" dy="3">2</tspan></text><circle cx="125" cy="50" r="3" fill="#0f172a"/><circle cx="305" cy="50" r="3" fill="#0f172a"/><circle cx="215" cy="50" r="3" fill="#0f172a"/><text x="125" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">A</text><text x="215" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">C</text><text x="305" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">B</text><path d="M125 50 L125 150 L305 150 L305 50" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="215" cy="150" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="215" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">V</text><path d="M116 50 L107 54.5 L107 45.5 Z" fill="#0f6e56"/><text x="108" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I</text><path d="M210 92 L130 92" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M130 92 L139 87.5 L139 96.5 Z" fill="#0f6e56"/><text x="170" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U<tspan font-size="9" dy="3">1</tspan></text><path d="M300 92 L220 92" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M220 92 L229 87.5 L229 96.5 Z" fill="#0f6e56"/><text x="260" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U<tspan font-size="9" dy="3">2</tspan></text><path d="M300 122 L130 122" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M130 122 L139 117.5 L139 126.5 Z" fill="#0f6e56"/><text x="262" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U<tspan font-size="9" dy="3">AB</tspan></text></svg>
 :::
 
-On relève des couples (I<sub>AB</sub>, U<sub>AB</sub>) et l'on trace aussi les droites U = R<sub>1</sub>·I et U = R<sub>2</sub>·I.
+On relève des couples (I_AB, U_AB) et l'on trace aussi les droites U = R₁·I et U = R₂·I.
 
 ::: figure Pour I = 0,06 A, U1 ≈ 2,8 V et U2 ≈ 2,0 V : leur somme 4,8 V est la tension de l'association
 <svg viewBox="0 0 348 236"><title>Caractéristiques de R1, R2 et de leur association en série</title><path d="M102 212 V30" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M152 212 V30" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M202 212 V30" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M252 212 V30" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M302 212 V30" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M52 160 H302" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M52 108 H302" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M52 56 H302" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M52 212 L330 212" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M330 212 L321 216.5 L321 207.5 Z" fill="#0f172a"/><path d="M52 212 L52 18" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M52 18 L56.5 27 L47.5 27 Z" fill="#0f172a"/><path d="M52 212 L270.8 30.0" fill="none" stroke="#0f6e56" stroke-width="2.4"/><text x="274.75" y="24" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">80 Ω</text><path d="M52 212 L302.0 89.8" fill="none" stroke="#0f172a" stroke-width="2.4"/><text x="306" y="86.8" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">47 Ω</text><path d="M52 212 L302.0 126.2" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="6 4"/><text x="306" y="123.2" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">33 Ω</text><path d="M202 212 V87.2" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="202" cy="160.52" r="3.2" fill="#0f172a"/><path d="M52 160.5 H202" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><text x="46" y="164.52" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1,98</text><circle cx="202" cy="138.68" r="3.2" fill="#0f172a"/><path d="M52 138.7 H202" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><text x="46" y="142.68" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2,82</text><circle cx="202" cy="87.2" r="3.2" fill="#0f172a"/><path d="M52 87.2 H202" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><text x="46" y="91.2" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4,8</text><text x="102" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,02</text><text x="152" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,04</text><text x="202" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,06</text><text x="252" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,08</text><text x="302" y="228" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,10</text><text x="318" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I (A)</text><text x="60" y="18" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U (V)</text></svg>
@@ -65,27 +65,27 @@ On relève des couples (I<sub>AB</sub>, U<sub>AB</sub>) et l'on trace aussi les 
 La droite de l'association passe aussi par l'origine : la paire se comporte comme un seul résistor de pente plus grande.
 
 ::: exemple Trouver la résistance équivalente
-1. Le même courant I traverse R<sub>1</sub> et R<sub>2</sub>.
-2. Les tensions s'ajoutent : U<sub>AB</sub> = U<sub>AC</sub> + U<sub>CB</sub> = R<sub>1</sub>·I + R<sub>2</sub>·I = (R<sub>1</sub> + R<sub>2</sub>)·I.
+1. Le même courant I traverse R₁ et R₂.
+2. Les tensions s'ajoutent : U_AB = U_AC + U_CB = R₁·I + R₂·I = (R₁ + R₂)·I.
 3. Avec I = 0,06 A : U = 47 × 0,06 + 33 × 0,06 = 2,82 + 1,98 = 4,8 V.
 4. Donc R = U / I = 4,8 / 0,06 = 80 Ω = 47 + 33. ✓
 :::
 
 ::: propriete
-**Association en série** — R = R<sub>1</sub> + R<sub>2</sub>, et de même pour n résistors : R = R<sub>1</sub> + R<sub>2</sub> + … + R<sub>n</sub>. La résistance équivalente est toujours **supérieure à la plus grande** des résistances associées.
+**Association en série** — R = R₁ + R₂, et de même pour n résistors : R = R₁ + R₂ + … + R_n. La résistance équivalente est toujours **supérieure à la plus grande** des résistances associées.
 :::
 
-On peut aussi lire la **part** de chaque résistor : U<sub>AC</sub> = R<sub>1</sub> / (R<sub>1</sub> + R<sub>2</sub>) × U<sub>AB</sub>. C'est le **diviseur de tension** : le plus grand résistor prend la plus grande part de la tension.
+On peut aussi lire la **part** de chaque résistor : U_AC = R₁ / (R₁ + R₂) × U_AB. C'est le **diviseur de tension** : le plus grand résistor prend la plus grande part de la tension.
 
 ::: exemple Le diviseur de tension sur les mêmes résistors
-Sous U<sub>AB</sub> = 8,0 V, avec 47 Ω et 33 Ω (tension d'illustration) :
+Sous U_AB = 8,0 V, avec 47 Ω et 33 Ω (tension d'illustration) :
 1. La somme vaut 80 Ω, donc I = 8,0 / 80 = 0,10 A.
-2. U<sub>AC</sub> = 47 / 80 × 8,0 = 4,7 V, et U<sub>CB</sub> = 3,3 V.
+2. U_AC = 47 / 80 × 8,0 = 4,7 V, et U_CB = 3,3 V.
 3. Contrôle : 4,7 + 3,3 = 8,0 V.
 :::
 
 ::: piege
-**Erreur : croire que le courant « s'use » en traversant R<sub>1</sub> et qu'il en reste moins pour R<sub>2</sub>.** L'image du courant consommé est tentante. En série, l'intensité est la même dans R<sub>1</sub> et dans R<sub>2</sub> ; c'est la **tension** qui se partage.
+**Erreur : croire que le courant « s'use » en traversant R₁ et qu'il en reste moins pour R₂.** L'image du courant consommé est tentante. En série, l'intensité est la même dans R₁ et dans R₂ ; c'est la **tension** qui se partage.
 :::
 
 ::: verifie À toi : 1,0 kΩ et 470 Ω
@@ -97,7 +97,7 @@ Ils sont en série et parcourus par 2,0 mA (valeurs d'illustration). Que valent 
 :::
 
 ::: retenir
-En série : même intensité, les tensions s'ajoutent, et R = R<sub>1</sub> + R<sub>2</sub> + … + R<sub>n</sub>.
+En série : même intensité, les tensions s'ajoutent, et R = R₁ + R₂ + … + R_n.
 :::
 
 ## 🧩 Fabriquer la valeur dont on a besoin
@@ -144,18 +144,18 @@ Le rhéostat et la boîte de résistances associent des résistors en série pou
 
 ## ⫴ L'association en parallèle
 
-On branche maintenant R<sub>1</sub> = 33 Ω et R<sub>2</sub> = 67 Ω entre les deux mêmes points A et B.
+On branche maintenant R₁ = 33 Ω et R₂ = 67 Ω entre les deux mêmes points A et B.
 La résistance équivalente sera-t-elle plus grande ou plus petite ?
 
 ::: definition
-**Association en parallèle** — Deux résistors sont en parallèle (en dérivation) lorsqu'ils sont branchés entre les deux mêmes points : ils sont soumis à la même tension U<sub>AB</sub>.
+**Association en parallèle** — Deux résistors sont en parallèle (en dérivation) lorsqu'ils sont branchés entre les deux mêmes points : ils sont soumis à la même tension U_AB.
 :::
 
 ::: figure Le courant principal I se partage en I1 et I2 au nœud A, et se reforme au nœud B
 <svg viewBox="0 0 340 200"><title>Deux résistors en parallèle : même tension, le courant principal se partage</title><path d="M40 40 L40 190 L320 190 L320 110 L300 110" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M40 40 L100 40 L100 110 L140 110" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="40" cy="120" r="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="40" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">G</text><text x="20" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+</text><text x="20" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">−</text><circle cx="75" cy="40" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="75" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">A</text><path d="M140 70 L300 70 L300 150 L140 150 L140 70" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="195" y="60" width="50" height="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="220" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R<tspan font-size="9" dy="3">1</tspan></text><rect x="195" y="140" width="50" height="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><text x="220" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R<tspan font-size="9" dy="3">2</tspan></text><circle cx="140" cy="110" r="3" fill="#0f172a"/><circle cx="300" cy="110" r="3" fill="#0f172a"/><text x="128" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">A</text><text x="312" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">B</text><path d="M124 110 L115 114.5 L115 105.5 Z" fill="#0f6e56"/><text x="116" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I</text><path d="M178 70 L169 74.5 L169 65.5 Z" fill="#0f6e56"/><text x="172" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I<tspan font-size="9" dy="3">1</tspan></text><path d="M178 150 L169 154.5 L169 145.5 Z" fill="#0f6e56"/><text x="172" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I<tspan font-size="9" dy="3">2</tspan></text><path d="M286 110 L158 110" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M154 110 L163 105.5 L163 114.5 Z" fill="#0f6e56"/><text x="222" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U<tspan font-size="9" dy="3">AB</tspan></text></svg>
 :::
 
-Sur la figure, le voltmètre lirait la même tension U<sub>AB</sub> sur R<sub>1</sub> et sur R<sub>2</sub>.
+Sur la figure, le voltmètre lirait la même tension U_AB sur R₁ et sur R₂.
 
 ::: figure Au point U = 3 V : I ≈ 0,136 A est bien I1 ≈ 0,091 A plus I2 ≈ 0,045 A
 <svg viewBox="0 0 348 250"><title>À 3 V, l’intensité de l’association en parallèle est la somme des deux autres</title><path d="M129 212 V32" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M214 212 V32" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M299 212 V32" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M44 172 H324.5" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M44 132 H324.5" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M44 92 H324.5" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M44 52 H324.5" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M44 212 L332 212" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M332 212 L323 216.5 L323 207.5 Z" fill="#0f172a"/><path d="M44 212 L44 18" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M44 18 L48.5 27 L39.5 27 Z" fill="#0f172a"/><path d="M44 212 L153.1 40.0" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="6 4"/><text x="156.104" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">67 Ω</text><path d="M44 212 L265.5 40.0" fill="none" stroke="#0f172a" stroke-width="2.4"/><text x="268.515" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">33 Ω</text><path d="M44 212 L316.0 70.5" fill="none" stroke="#0f6e56" stroke-width="2.4"/><text x="319" y="65.496" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">22 Ω</text><path d="M44 92 H274.7" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="120.119" cy="92" r="3.2" fill="#0f172a"/><path d="M120.1 92 V212" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/><circle cx="198.545" cy="92" r="3.2" fill="#0f172a"/><path d="M198.5 92 V212" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/><circle cx="274.665" cy="92" r="3.2" fill="#0f172a"/><path d="M274.7 92 V212" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/><text x="120.119" y="228" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I<tspan font-size="9" dy="3">2</tspan></text><text x="198.545" y="228" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I<tspan font-size="9" dy="3">1</tspan></text><text x="274.665" y="228" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I</text><text x="34" y="96" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">3</text><text x="34" y="176" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1</text><text x="318" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I (A)</text><text x="52" y="18" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">U (V)</text><text x="120" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,045</text><text x="198.5" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,091</text><text x="274.7" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,136</text></svg>
@@ -164,14 +164,14 @@ Sur la figure, le voltmètre lirait la même tension U<sub>AB</sub> sur R<sub>1<
 La droite de l'association est **moins raide** que les deux autres : à tension égale, il passe plus de courant.
 
 ::: exemple Calculer la résistance équivalente
-1. Loi des nœuds en A : I = I<sub>1</sub> + I<sub>2</sub>.
-2. Loi d'Ohm : I<sub>1</sub> = U / R<sub>1</sub> et I<sub>2</sub> = U / R<sub>2</sub>, donc I = (1/R<sub>1</sub> + 1/R<sub>2</sub>)·U.
+1. Loi des nœuds en A : I = I₁ + I₂.
+2. Loi d'Ohm : I₁ = U / R₁ et I₂ = U / R₂, donc I = (1/R₁ + 1/R₂)·U.
 3. Comme U = R·I, on a 1/R = 1/33 + 1/67, soit R = 33 × 67 / (33 + 67) = 2211 / 100 ≈ 22 Ω.
 4. Contrôle : 22 Ω est inférieur à 33 Ω et à 67 Ω. ✓
 :::
 
 ::: propriete
-**Association en parallèle** — 1/R = 1/R<sub>1</sub> + 1/R<sub>2</sub> + … + 1/R<sub>n</sub>, et pour deux résistors R = R<sub>1</sub>·R<sub>2</sub> / (R<sub>1</sub> + R<sub>2</sub>). La résistance équivalente est toujours **inférieure à la plus petite**. Deux résistors identiques R en parallèle valent R/2. On note R<sub>1</sub> // R<sub>2</sub> le groupement de R<sub>1</sub> et R<sub>2</sub> en parallèle.
+**Association en parallèle** — 1/R = 1/R₁ + 1/R₂ + … + 1/R_n, et pour deux résistors R = R₁·R₂ / (R₁ + R₂). La résistance équivalente est toujours **inférieure à la plus petite**. Deux résistors identiques R en parallèle valent R/2. On note R₁ // R₂ le groupement de R₁ et R₂ en parallèle.
 :::
 
 Intérêt : obtenir une petite résistance entre deux points. L'ampèremètre **shunté**, par exemple, a un résistor (le shunt) en parallèle avec son galvanomètre.
@@ -179,7 +179,7 @@ Intérêt : obtenir une petite résistance entre deux points. L'ampèremètre **
 Et nos lampes ? Dans une guirlande classique, elles sont en série : une lampe grillée coupe le seul chemin du courant, tout s'éteint. Dans le lustre, elles sont en parallèle : les autres restent allumées.
 
 ::: piege
-**Erreur : additionner les résistances comme en série, ou oublier d'inverser.** La somme 1/R<sub>1</sub> + 1/R<sub>2</sub> est l'**inverse** de R, et non R. Avec 33 Ω et 67 Ω, répondre 100 Ω contredit la règle : R doit être plus petite que 33 Ω.
+**Erreur : additionner les résistances comme en série, ou oublier d'inverser.** La somme 1/R₁ + 1/R₂ est l'**inverse** de R, et non R. Avec 33 Ω et 67 Ω, répondre 100 Ω contredit la règle : R doit être plus petite que 33 Ω.
 :::
 
 ::: verifie À toi : 12 Ω et 36 Ω
@@ -210,15 +210,15 @@ Comment trouver la résistance unique entre A et B ?
 On repère les groupes les plus simples : ce qui est le plus « à l'intérieur » se réduit d'abord.
 
 ::: exemple Réduire de l'intérieur vers l'extérieur
-Valeurs d'illustration : R<sub>1</sub> = 10 Ω, R<sub>2</sub> = 60 Ω, R<sub>3</sub> = 20 Ω, R<sub>4</sub> = 10 Ω, R<sub>5</sub> = 60 Ω.
-1. R<sub>3</sub> et R<sub>4</sub> sont en série : 20 + 10 = 30 Ω.
-2. Ces 30 Ω sont en parallèle avec R<sub>2</sub> : 60 × 30 / 90 = 20 Ω.
-3. Ce groupe est en série avec R<sub>1</sub> : 10 + 20 = 30 Ω.
-4. Enfin 30 Ω en parallèle avec R<sub>5</sub> : 30 × 60 / 90 = 20 Ω. C'est la résistance entre A et B.
+Valeurs d'illustration : R₁ = 10 Ω, R₂ = 60 Ω, R₃ = 20 Ω, R₄ = 10 Ω, R₅ = 60 Ω.
+1. R₃ et R₄ sont en série : 20 + 10 = 30 Ω.
+2. Ces 30 Ω sont en parallèle avec R₂ : 60 × 30 / 90 = 20 Ω.
+3. Ce groupe est en série avec R₁ : 10 + 20 = 30 Ω.
+4. Enfin 30 Ω en parallèle avec R₅ : 30 × 60 / 90 = 20 Ω. C'est la résistance entre A et B.
 :::
 
 ::: piege
-**Erreur : additionner R<sub>2</sub> à R<sub>3</sub> et R<sub>4</sub> parce qu'ils sont dessinés l'un près de l'autre.** La proximité sur le dessin ne dit rien. Deux résistors sont en série si le même courant les traverse ; en parallèle s'ils sont entre les deux mêmes points.
+**Erreur : additionner R₂ à R₃ et R₄ parce qu'ils sont dessinés l'un près de l'autre.** La proximité sur le dessin ne dit rien. Deux résistors sont en série si le même courant les traverse ; en parallèle s'ils sont entre les deux mêmes points.
 :::
 
 ::: propriete
@@ -242,16 +242,16 @@ On réduit une association mixte pas à pas, du groupe intérieur vers l'ensembl
 Deux résistors chauffent ensemble, en série ou en parallèle.
 Le résistor équivalent « consomme-t-il » la même puissance que les deux réunis ?
 
-En série, avec le même courant I : 𝒫 = 𝒫<sub>1</sub> + 𝒫<sub>2</sub> = (U<sub>1</sub> + U<sub>2</sub>)·I = U·I = R·I². En parallèle, sous la même tension U : 𝒫 = U²/R<sub>1</sub> + U²/R<sub>2</sub> = U²/R.
+En série, avec le même courant I : 𝒫 = 𝒫₁ + 𝒫₂ = (U₁ + U₂)·I = U·I = R·I². En parallèle, sous la même tension U : 𝒫 = U²/R₁ + U²/R₂ = U²/R.
 
 ::: definition
-**Puissance d'un réseau de résistors** — Soumis à une tension U entre deux points A et B, un réseau de conducteurs ohmiques dissipe à chaque instant la puissance 𝒫<sub>J</sub> = U²/R, où R est la résistance équivalente du dipôle (AB).
+**Puissance d'un réseau de résistors** — Soumis à une tension U entre deux points A et B, un réseau de conducteurs ohmiques dissipe à chaque instant la puissance 𝒫_J = U²/R, où R est la résistance équivalente du dipôle (AB).
 :::
 
 ::: exemple Additionner, puis contrôler avec le résistor équivalent
-R<sub>1</sub> = 20 Ω et R<sub>2</sub> = 30 Ω en parallèle sous 6,0 V (valeurs d'illustration).
-1. 𝒫<sub>1</sub> = 6,0² / 20 = 36 / 20 = 1,8 W.
-2. 𝒫<sub>2</sub> = 6,0² / 30 = 36 / 30 = 1,2 W ; la somme vaut 3,0 W.
+R₁ = 20 Ω et R₂ = 30 Ω en parallèle sous 6,0 V (valeurs d'illustration).
+1. 𝒫₁ = 6,0² / 20 = 36 / 20 = 1,8 W.
+2. 𝒫₂ = 6,0² / 30 = 36 / 30 = 1,2 W ; la somme vaut 3,0 W.
 3. Équivalent : R = 20 × 30 / 50 = 12 Ω, et U²/R = 36 / 12 = 3,0 W. ✓
 4. Ici le plus petit résistor chauffe le plus, car la tension est la même pour les deux.
 :::
@@ -281,21 +281,21 @@ La puissance dissipée par un réseau de résistors est U²/R, avec R la résist
 Un radiateur chauffe la pièce, et le fil d'un appareil s'échauffe aussi.
 Quelle énergie dégage un résistor pendant une durée donnée ?
 
-Dans un conducteur ohmique, l'énergie électrique reçue W<sub>e</sub> se dégage **intégralement** sous forme de chaleur, notée E<sub>th</sub>.
+Dans un conducteur ohmique, l'énergie électrique reçue W_e se dégage **intégralement** sous forme de chaleur, notée E_th.
 
 ::: definition
-**Loi de Joule** — Dans un conducteur de résistance R parcouru durant Δt par un courant d'intensité I, l'énergie dégagée par effet Joule est proportionnelle au carré de l'intensité et à la durée du courant : E<sub>th</sub> = R·I²·Δt.
+**Loi de Joule** — Dans un conducteur de résistance R parcouru durant Δt par un courant d'intensité I, l'énergie dégagée par effet Joule est proportionnelle au carré de l'intensité et à la durée du courant : E_th = R·I²·Δt.
 :::
 
 $$ E_{th} = R × I^2 × Δt = 𝒫_J × Δt = U × I × Δt = U^2 × Δt / R $$
 
-E<sub>th</sub> en joule (J), 𝒫<sub>J</sub> en watt (W), U en volt (V), I en ampère (A), Δt en seconde (s), R en ohm (Ω).
+E_th en joule (J), 𝒫_J en watt (W), U en volt (V), I en ampère (A), Δt en seconde (s), R en ohm (Ω).
 
 ::: exemple Un radiateur de 44 Ω sur le secteur
 Valeurs d'illustration : R = 44 Ω sous 220 V, pendant 3 h.
 1. I = U / R = 220 / 44 = 5,0 A.
-2. 𝒫<sub>J</sub> = R·I² = 44 × 25 = 1100 W.
-3. Δt = 3 × 3600 = 10 800 s, donc E<sub>th</sub> = 1100 × 10 800 = 11 880 000 J, soit environ 1,2 × 10⁷ J.
+2. 𝒫_J = R·I² = 44 × 25 = 1100 W.
+3. Δt = 3 × 3600 = 10 800 s, donc E_th = 1100 × 10 800 = 11 880 000 J, soit environ 1,2 × 10⁷ J.
 4. En kilowattheure : 1,1 kW × 3 h = 3,3 kWh. ✓
 :::
 
@@ -304,7 +304,7 @@ Valeurs d'illustration : R = 44 Ω sous 220 V, pendant 3 h.
 :::
 
 ::: propriete
-**Sécurité.** Le **fusible** fond quand le courant devient trop fort et coupe le circuit (vu au chapitre 1). Les fils en cuivre reçoivent une **section suffisante**, donc une résistance assez faible : un conducteur mal calculé s'échauffe exagérément et peut provoquer un incendie. Un résistor a de même une puissance maximale, d'où I<sub>max</sub> = √(𝒫<sub>max</sub>/R) et U<sub>max</sub> = √(𝒫<sub>max</sub>·R).
+**Sécurité.** Le **fusible** fond quand le courant devient trop fort et coupe le circuit (vu au chapitre 1). Les fils en cuivre reçoivent une **section suffisante**, donc une résistance assez faible : un conducteur mal calculé s'échauffe exagérément et peut provoquer un incendie. Un résistor a de même une puissance maximale, d'où I_max = √(𝒫_max/R) et U_max = √(𝒫_max·R).
 :::
 
 ::: verifie À toi : 10 Ω pendant une minute
@@ -312,11 +312,11 @@ Un résistor de 10 Ω est traversé par 2,0 A pendant 1 min. Quelle énergie dé
 
 ---
 
-Δt = 60 s, donc E<sub>th</sub> = R·I²·Δt = 10 × 4,0 × 60 = 2400 J.
+Δt = 60 s, donc E_th = R·I²·Δt = 10 × 4,0 × 60 = 2400 J.
 :::
 
 ::: retenir
-E<sub>th</sub> = R·I²·Δt : elle croît avec le carré de l'intensité et avec la durée.
+E_th = R·I²·Δt : elle croît avec le carré de l'intensité et avec la durée.
 :::
 
 ## 📏 La précision d'une mesure

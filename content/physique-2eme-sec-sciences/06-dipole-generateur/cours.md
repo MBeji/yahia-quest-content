@@ -14,7 +14,7 @@ Que contenait-elle donc : de l'électricité en réserve, ou autre chose ?
 En courant continu, on appelle **force électromotrice E (f.é.m.)** d'un générateur la tension positive mesurée entre ses bornes lorsqu'il ne débite aucun courant.
 :::
 
-Un dipôle générateur a deux bornes : **P** (+) et **N** (−). La tension **U<sub>PN</sub>** est représentée par une flèche dirigée de N vers P.
+Un dipôle générateur a deux bornes : **P** (+) et **N** (−). La tension **U_PN** est représentée par une flèche dirigée de N vers P.
 
 ::: figure Le symbole du générateur : le trait court et épais est la borne N (−), le trait long et fin la borne P (+) ; la flèche de U_PN va de N vers P
 <svg viewBox="0 0 340 120"><title>Symbole d'un générateur à courant continu et flèche U_PN</title><path d="M40 55 H166 M174 55 H300" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M166 47 V63" fill="none" stroke="#0f172a" stroke-width="5"/><path d="M174 35 V75" fill="none" stroke="#0f172a" stroke-width="1.6"/><circle cx="70" cy="55" r="3" fill="#0f172a"/><circle cx="270" cy="55" r="3" fill="#0f172a"/><path d="M95 98 L245 98" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M245 98 L236.0 102.5 L236.0 93.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="70" y="40">N (−)</text><text x="270" y="40">P (+)</text><text x="170" y="115">U<tspan font-size="9" dy="3">PN</tspan></text></g></svg>
@@ -60,7 +60,7 @@ On alimente une lampe par une alimentation stabilisée, puis on ferme une second
 La tension dépend-elle alors de l'intensité débitée ?
 
 ::: definition
-**Générateur de tension idéal** — sa tension aux bornes reste constante et égale à sa f.é.m. E quelle que soit l'intensité qu'il débite : **U<sub>PN</sub> = E**, et sa résistance interne est nulle.
+**Générateur de tension idéal** — sa tension aux bornes reste constante et égale à sa f.é.m. E quelle que soit l'intensité qu'il débite : **U_PN = E**, et sa résistance interne est nulle.
 **Générateur de courant (idéal)** — il fournit une intensité constante **I₀** quel que soit le récepteur : **I = I₀**, et sa résistance interne est infinie.
 :::
 
@@ -68,13 +68,13 @@ La tension dépend-elle alors de l'intensité débitée ?
 <svg viewBox="0 0 340 185"><title>Caractéristiques U = f(I) d'un générateur de tension idéal et d'un générateur de courant idéal</title><path d="M30 150 L160 150" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M160 150 L151.0 154.5 L151.0 145.5 Z" fill="#0f172a"/><path d="M30 150 L30 25" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M30 25 L34.5 34.0 L25.5 34.0 Z" fill="#0f172a"/><path d="M200 150 L330 150" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M330 150 L321.0 154.5 L321.0 145.5 Z" fill="#0f172a"/><path d="M200 150 L200 25" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M200 25 L204.5 34.0 L195.5 34.0 Z" fill="#0f172a"/><path d="M30 70 H140" fill="none" stroke="#0f6e56" stroke-width="2.6"/><path d="M280 150 V40" fill="none" stroke="#0f6e56" stroke-width="2.6"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="17" y="74">E</text><text x="280" y="168">I<tspan font-size="9" dy="3">0</tspan></text><text x="152" y="166">I</text><text x="322" y="166">I</text><text x="42" y="22">U</text><text x="212" y="22">U</text><text x="22" y="166">0</text><text x="192" y="166">0</text><text x="95" y="182">tension idéale</text><text x="260" y="182">courant idéal</text></g></svg>
 :::
 
-L'alimentation stabilisée et la batterie d'accumulateurs peuvent être considérées comme des générateurs de tension idéaux, tant que l'intensité reste inférieure à une limite I<sub>max</sub>. Le générateur de courant, lui, n'est utilisable que tant que la tension reste inférieure à U<sub>max</sub>. Sur les schémas, le générateur de tension est un cercle traversé par le trait du circuit ; le générateur de courant, un cercle barré d'un trait perpendiculaire au circuit.
+L'alimentation stabilisée et la batterie d'accumulateurs peuvent être considérées comme des générateurs de tension idéaux, tant que l'intensité reste inférieure à une limite I_max. Le générateur de courant, lui, n'est utilisable que tant que la tension reste inférieure à U_max. Sur les schémas, le générateur de tension est un cercle traversé par le trait du circuit ; le générateur de courant, un cercle barré d'un trait perpendiculaire au circuit.
 
 ::: exemple Comparer les deux sous une même charge qui change (valeurs d'illustration)
 1. Générateur de tension idéal, E = 9,0 V, sur un résistor de 30 Ω : U = 9,0 V et I = 9,0 / 30 = 0,30 A.
 2. Avec 90 Ω : U reste 9,0 V, et I devient 9,0 / 90 = 0,10 A.
 3. Générateur de courant, I₀ = 0,30 A, sur 30 Ω : I = 0,30 A et U = 30 × 0,30 = 9,0 V.
-4. Le même sur 90 Ω : I reste 0,30 A et U devient 90 × 0,30 = 27 V. Il faut que U<sub>max</sub> dépasse 27 V.
+4. Le même sur 90 Ω : I reste 0,30 A et U devient 90 × 0,30 = 27 V. Il faut que U_max dépasse 27 V.
 :::
 
 ::: piege
@@ -82,7 +82,7 @@ L'alimentation stabilisée et la batterie d'accumulateurs peuvent être considé
 :::
 
 ::: propriete
-**Modèle, pas objet parfait.** « Idéal » est valable dans un domaine : I < I<sub>max</sub> pour la tension, U < U<sub>max</sub> pour le courant.
+**Modèle, pas objet parfait.** « Idéal » est valable dans un domaine : I < I_max pour la tension, U < U_max pour le courant.
 :::
 
 ::: verifie À toi : une alimentation réglée sur 6,0 V
@@ -103,7 +103,7 @@ Une pile plate neuve donne 4,52 V à vide. Une lampe branchée, on lit 3,6 V ; u
 Comment la tension suit-elle l'intensité ?
 
 ::: definition
-**Générateur de tension réel** — sa tension disponible aux bornes U<sub>PN</sub> est inférieure à la f.é.m. E et diminue quand l'intensité qu'il débite augmente.
+**Générateur de tension réel** — sa tension disponible aux bornes U_PN est inférieure à la f.é.m. E et diminue quand l'intensité qu'il débite augmente.
 La pente de la partie droite de sa caractéristique, prise en valeur absolue, est homogène à une résistance : c'est la **résistance interne r** (en Ω).
 :::
 
@@ -152,21 +152,21 @@ La droite de la caractéristique a pour équation U = −a·I + E.
 Que devient cette équation avec r à la place de a, et que se passe-t-il si la tension tombe à zéro ?
 
 ::: definition
-**Loi d'Ohm relative à un générateur** — La tension aux bornes d'un générateur réel qui débite une intensité I est égale à sa force électromotrice E diminuée de la **chute de tension ohmique** r·I dans sa résistance interne : **U<sub>PN</sub> = E − r·I** (V, V, Ω, A).
-**Intensité de court-circuit** — c'est l'abscisse I<sub>cc</sub> où la droite prolongée coupe l'axe des intensités : U<sub>PN</sub> = 0 donne **I<sub>cc</sub> = E / r**.
+**Loi d'Ohm relative à un générateur** — La tension aux bornes d'un générateur réel qui débite une intensité I est égale à sa force électromotrice E diminuée de la **chute de tension ohmique** r·I dans sa résistance interne : **U_PN = E − r·I** (V, V, Ω, A).
+**Intensité de court-circuit** — c'est l'abscisse I_cc où la droite prolongée coupe l'axe des intensités : U_PN = 0 donne **I_cc = E / r**.
 :::
 
 ::: figure Schéma équivalent : la résistance r puis le générateur idéal E, en série entre N et P ; le courant I va de N vers P à l'intérieur
 <svg viewBox="0 0 340 130"><title>Générateur réel : résistance r en série avec un générateur de tension idéal E</title><path d="M30 55 H310" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="85" y="43" width="60" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="225" cy="55" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M208 55 H242" fill="none" stroke="#0f172a" stroke-width="1.6"/><circle cx="30" cy="55" r="3" fill="#0f172a"/><circle cx="176" cy="55" r="3" fill="#0f172a"/><circle cx="310" cy="55" r="3" fill="#0f172a"/><path d="M64 55 L55.0 59.5 L55.0 50.5 Z" fill="#0f6e56"/><path d="M45 104 L295 104" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M295 104 L286.0 108.5 L286.0 99.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="30" y="40">N</text><text x="176" y="40">M</text><text x="310" y="40">P</text><text x="115" y="85">r</text><text x="225" y="28">E</text><text x="200" y="46">−</text><text x="250" y="46">+</text><text x="64" y="40">I</text><text x="170" y="122">U<tspan font-size="9" dy="3">PN</tspan><tspan dy="-3"> = E − r·I</tspan></text></g></svg>
 :::
 
-Le générateur réel équivaut à un générateur de tension idéal E en série avec r. En additionnant les tensions de la figure, on retrouve U<sub>PN</sub> = −r·I + E.
+Le générateur réel équivaut à un générateur de tension idéal E en série avec r. En additionnant les tensions de la figure, on retrouve U_PN = −r·I + E.
 
 ::: exemple La batterie d'une voiture au démarrage
 Données : E = 12 V, r ≈ 0,01 Ω ; le démarreur est traversé par 80 A.
 1. Chute de tension : r·I = 0,01 × 80 = 0,80 V.
-2. Tension fournie : U<sub>PN</sub> = 12 − 0,80 = 11,2 V.
-3. Court-circuit théorique : I<sub>cc</sub> = 12 / 0,01 = 1200 A, un courant énorme.
+2. Tension fournie : U_PN = 12 − 0,80 = 11,2 V.
+3. Court-circuit théorique : I_cc = 12 / 0,01 = 1200 A, un courant énorme.
 4. Contrôle : 80 A reste très inférieur à 1200 A, la tension baisse donc peu.
 :::
 
@@ -175,7 +175,7 @@ Données : E = 12 V, r ≈ 0,01 Ω ; le démarreur est traversé par 80 A.
 :::
 
 ::: methode
-**Danger.** On ne mesure jamais I<sub>cc</sub> avec un ampèremètre branché aux bornes : sa résistance est pratiquement nulle, il court-circuite le générateur. I<sub>cc</sub> se calcule ou se lit sur le graphe prolongé ; l'intensité réelle de court-circuit I<sub>max</sub> est d'ailleurs en général inférieure à I<sub>cc</sub>.
+**Danger.** On ne mesure jamais I_cc avec un ampèremètre branché aux bornes : sa résistance est pratiquement nulle, il court-circuite le générateur. I_cc se calcule ou se lit sur le graphe prolongé ; l'intensité réelle de court-circuit I_max est d'ailleurs en général inférieure à I_cc.
 :::
 
 ::: verifie À toi : retrouver l'intensité (valeurs d'illustration)
@@ -187,7 +187,7 @@ r·I = E − U = 4,5 − 3,9 = 0,60 V, donc I = 0,60 / 1,5 = 0,40 A.
 :::
 
 ::: retenir
-Un générateur qui débite : U<sub>PN</sub> = E − r·I ; prolongée à U = 0, la droite donne I<sub>cc</sub> = E / r.
+Un générateur qui débite : U_PN = E − r·I ; prolongée à U = 0, la droite donne I_cc = E / r.
 :::
 
 ## 🔥 Bilan énergétique et rendement
@@ -196,11 +196,11 @@ Une pile alimente un moteur et une lampe. La pile elle-même tiédit.
 Où va toute l'énergie que la réaction chimique produit ?
 
 ::: definition
-**Puissance utile** — la puissance disponible aux bornes : 𝒫<sub>u</sub> = U<sub>PN</sub>·I = E·I − r·I².
-**Rendement ρ** — le rapport de la puissance utile à la puissance totale E·I générée : **ρ = 𝒫<sub>u</sub> / (E·I) = (E − r·I) / E = 1 − r·I / E**. Il n'a pas d'unité, et il est inférieur à 1 pour un générateur réel.
+**Puissance utile** — la puissance disponible aux bornes : 𝒫_u = U_PN·I = E·I − r·I².
+**Rendement ρ** — le rapport de la puissance utile à la puissance totale E·I générée : **ρ = 𝒫_u / (E·I) = (E − r·I) / E = 1 − r·I / E**. Il n'a pas d'unité, et il est inférieur à 1 pour un générateur réel.
 :::
 
-Pendant une durée Δt, la conservation de l'énergie s'écrit : **E·I·Δt = 𝒫<sub>u</sub>·Δt + r·I²·Δt**. Le premier terme est l'énergie électrique totale engendrée ; r·I²·Δt est l'énergie dissipée par effet Joule dans la pile, qui l'échauffe.
+Pendant une durée Δt, la conservation de l'énergie s'écrit : **E·I·Δt = 𝒫_u·Δt + r·I²·Δt**. Le premier terme est l'énergie électrique totale engendrée ; r·I²·Δt est l'énergie dissipée par effet Joule dans la pile, qui l'échauffe.
 
 ::: figure La puissance totale E·I se partage : une partie utile vers le circuit, une perte r·I² dans le générateur
 <svg viewBox="0 0 340 170"><title>Bilan : la puissance totale E·I se partage entre la puissance utile et la perte par effet Joule</title><rect x="8" y="30" width="92" height="44" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="236" y="30" width="96" height="44" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="122" y="118" width="96" height="38" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M100 52 L236 52" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M236 52 L227.0 56.5 L227.0 47.5 Z" fill="#0f6e56"/><path d="M170 52 L170 118" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M170 118 L165.5 109.0 L174.5 109.0 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="54" y="49">totale</text><text x="54" y="66">E·I</text><text x="284" y="49">utile</text><text x="284" y="66">U<tspan font-size="9" dy="3">PN</tspan><tspan dy="-3">·I</tspan></text><text x="170" y="135">perte Joule</text><text x="170" y="150">r·I²</text><text x="170" y="22">générateur réel</text></g></svg>
@@ -208,14 +208,14 @@ Pendant une durée Δt, la conservation de l'énergie s'écrit : **E·I·Δt = �
 
 ::: exemple Un générateur et un moteur (exercice du manuel)
 Un générateur (E = 12 V ; r = 5 Ω) alimente un moteur (f.c.é.m. E′ = 9 V ; résistance interne r′ = 10 Ω).
-1. Le moteur reçoit 𝒫<sub>m</sub> = E′·I + r′·I² ; le générateur fournit 𝒫<sub>u</sub> = E·I − r·I².
-2. 𝒫<sub>u</sub> = 𝒫<sub>m</sub>, puis on divise par I : E − E′ = (r + r′)·I.
+1. Le moteur reçoit 𝒫_m = E′·I + r′·I² ; le générateur fournit 𝒫_u = E·I − r·I².
+2. 𝒫_u = 𝒫_m, puis on divise par I : E − E′ = (r + r′)·I.
 3. I = (12 − 9) / (5 + 10) = 3 / 15 = 0,2 A.
 4. Contrôle : U = 12 − 5 × 0,2 = 11 V côté générateur, 9 + 10 × 0,2 = 11 V côté moteur.
 :::
 
 ::: piege
-**Erreur : prendre E·I pour la puissance disponible dans le circuit.** E·I est ce que le générateur produit ; une part r·I² reste dans le générateur. Seule U<sub>PN</sub>·I arrive au circuit.
+**Erreur : prendre E·I pour la puissance disponible dans le circuit.** E·I est ce que le générateur produit ; une part r·I² reste dans le générateur. Seule U_PN·I arrive au circuit.
 :::
 
 ::: propriete
@@ -223,15 +223,15 @@ Un générateur (E = 12 V ; r = 5 Ω) alimente un moteur (f.c.é.m. E′ = 9 V ;
 :::
 
 ::: verifie À toi : le rendement du générateur précédent
-Avec E = 12 V et U<sub>PN</sub> = 11 V, que vaut ρ ?
+Avec E = 12 V et U_PN = 11 V, que vaut ρ ?
 
 ---
 
-ρ = 𝒫<sub>u</sub> / (E·I) = U<sub>PN</sub> / E = 11 / 12 ≈ 0,92, soit 92 %.
+ρ = 𝒫_u / (E·I) = U_PN / E = 11 / 12 ≈ 0,92, soit 92 %.
 :::
 
 ::: retenir
-E·I = U<sub>PN</sub>·I + r·I², et ρ = U<sub>PN</sub> / E = 1 − r·I / E.
+E·I = U_PN·I + r·I², et ρ = U_PN / E = 1 − r·I / E.
 :::
 
 ## 🔗 Associer des générateurs en série
@@ -247,7 +247,7 @@ Que vaut l'ensemble ?
 <svg viewBox="0 0 340 215"><title>Deux générateurs associés en série puis en parallèle</title><path d="M20 45 H150" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="55" y="42" width="10" height="6" fill="#ffffff"/><path d="M64 31 V59" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M56 38 V52" fill="none" stroke="#0f172a" stroke-width="5"/><rect x="107" y="42" width="10" height="6" fill="#ffffff"/><path d="M116 31 V59" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M108 38 V52" fill="none" stroke="#0f172a" stroke-width="5"/><circle cx="20" cy="45" r="3" fill="#0f172a"/><circle cx="86" cy="45" r="3" fill="#0f172a"/><circle cx="150" cy="45" r="3" fill="#0f172a"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="20" y="30">A</text><text x="86" y="30">B</text><text x="150" y="30">C</text><text x="60" y="78">G<tspan font-size="9" dy="3">1</tspan></text><text x="112" y="78">G<tspan font-size="9" dy="3">2</tspan></text><text x="85" y="205">série</text></g><path d="M200 100 H215 M215 60 V140 M215 60 H300 M215 140 H300 M300 60 V140 M300 100 H320" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="253" y="57" width="10" height="6" fill="#ffffff"/><path d="M254 46 V74" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M262 53 V67" fill="none" stroke="#0f172a" stroke-width="5"/><rect x="253" y="137" width="10" height="6" fill="#ffffff"/><path d="M254 126 V154" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M262 133 V147" fill="none" stroke="#0f172a" stroke-width="5"/><circle cx="215" cy="100" r="3" fill="#0f172a"/><circle cx="300" cy="100" r="3" fill="#0f172a"/><circle cx="200" cy="100" r="3" fill="#0f172a"/><circle cx="320" cy="100" r="3" fill="#0f172a"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="200" y="88">A</text><text x="322" y="88">B</text><text x="258" y="37">G<tspan font-size="9" dy="3">1</tspan></text><text x="258" y="176">G<tspan font-size="9" dy="3">2</tspan></text><text x="240" y="52">+</text><text x="240" y="132">+</text><text x="258" y="205">parallèle</text></g></svg>
 :::
 
-Sur le montage série, U<sub>BA</sub> = E₁ − r₁·I et U<sub>CB</sub> = E₂ − r₂·I ; en ajoutant, U<sub>CA</sub> = (E₁ + E₂) − (r₁ + r₂)·I. À intensité égale, la puissance disponible U<sub>CA</sub>·I dépasse celle d'un seul élément.
+Sur le montage série, U_BA = E₁ − r₁·I et U_CB = E₂ − r₂·I ; en ajoutant, U_CA = (E₁ + E₂) − (r₁ + r₂)·I. À intensité égale, la puissance disponible U_CA·I dépasse celle d'un seul élément.
 
 ::: exemple La pile plate et la batterie
 1. Trois éléments de 1,5 V en série : E = 1,5 + 1,5 + 1,5 = 4,5 V.
@@ -285,13 +285,13 @@ La tension à vide double-t-elle ?
 **Association en parallèle** — elle n'est étudiée ici que pour des générateurs de **même f.é.m. E**, branchés dans le même sens. Le générateur équivalent a la f.é.m. **E** et une résistance interne r égale à la résistance équivalente des résistances internes en parallèle : **1/r = 1/r₁ + 1/r₂ + …**. Ses pôles (+) et (−) sont ceux des générateurs.
 :::
 
-Entre A et B, U<sub>AB</sub> = E − r₁·I₁ = E − r₂·I₂, et le courant total est I = I₁ + I₂. En posant 1/r = 1/r₁ + 1/r₂, on obtient U<sub>AB</sub> = E − r·I. Pour n générateurs identiques, r = r₁ / n.
+Entre A et B, U_AB = E − r₁·I₁ = E − r₂·I₂, et le courant total est I = I₁ + I₂. En posant 1/r = 1/r₁ + 1/r₂, on obtient U_AB = E − r·I. Pour n générateurs identiques, r = r₁ / n.
 
 ::: exemple Deux piles identiques (valeurs d'illustration)
 Chacune : 4,5 V ; 1,2 Ω. Le courant débité par l'ensemble est 0,50 A.
 1. E équivalente = 4,5 V (à vide, la tension ne change pas).
 2. r = 1,2 / 2 = 0,60 Ω.
-3. U<sub>AB</sub> = 4,5 − 0,60 × 0,50 = 4,2 V.
+3. U_AB = 4,5 − 0,60 × 0,50 = 4,2 V.
 4. Une seule pile débitant 0,50 A donnerait 4,5 − 1,2 × 0,50 = 3,9 V : l'association est meilleure.
 :::
 
@@ -325,13 +325,13 @@ Que devient la pile la plus faible quand on ferme le circuit ?
 Un générateur (E, r) monté en opposition et traversé par un courant allant de sa borne (+) vers sa borne (−) se comporte comme un **récepteur actif** de f.c.é.m. E et de résistance interne r.
 :::
 
-Les deux résistances internes restent traversées par le même courant : r = r₁ + r₂. Le récepteur reçoit 𝒫 = U<sub>PN</sub>·I = E·I + r·I², donc sa tension est **U<sub>PN</sub> = E + r·I**. Pendant Δt, r·I²·Δt part en chaleur et E·I·Δt est transformée en énergie chimique : c'est la **recharge**.
+Les deux résistances internes restent traversées par le même courant : r = r₁ + r₂. Le récepteur reçoit 𝒫 = U_PN·I = E·I + r·I², donc sa tension est **U_PN = E + r·I**. Pendant Δt, r·I²·Δt part en chaleur et E·I·Δt est transformée en énergie chimique : c'est la **recharge**.
 
 ::: figure Charge d'une pile rechargeable G₂ : l'alimentation G₁, son pôle (+) relié au pôle (+) de G₂, force le courant à entrer par ce pôle
 <svg viewBox="0 0 340 215"><title>Charge d'une pile : alimentation stabilisée, diode, ampèremètre, pile G2 et rhéostat, pôle plus contre pôle plus</title><path d="M45 45 H300 V170 H45 V45" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M230 45 H230 V170" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="45" cy="107" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M45 90 V124" fill="none" stroke="#0f172a" stroke-width="1.6"/><rect x="86" y="35" width="24" height="20" fill="#ffffff" stroke="none" stroke-width="1.8"/><path d="M88 35 L108 45 L88 55 Z" fill="#0f172a" stroke="#0f172a" stroke-width="1.6"/><path d="M108 34 V56" fill="none" stroke="#0f172a" stroke-width="2.4"/><circle cx="165" cy="45" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="292" y="100" width="16" height="14" fill="#ffffff"/><path d="M286 103 H314" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M293 111 H307" fill="none" stroke="#0f172a" stroke-width="5"/><circle cx="230" cy="107" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="135" y="159" width="60" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><path d="M140 194 L190 148" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M190 148 L186.4 157.4 L180.3 150.8 Z" fill="#0f172a"/><circle cx="230" cy="45" r="3" fill="#0f172a"/><circle cx="230" cy="170" r="3" fill="#0f172a"/><path d="M246 32 L278 32" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M278 32 L269.0 36.5 L269.0 27.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="16" y="111">G<tspan font-size="9" dy="3">1</tspan></text><text x="34" y="82">+</text><text x="34" y="142">−</text><text x="98" y="74">D</text><text x="165" y="50">A</text><text x="230" y="112">V</text><text x="326" y="112">G<tspan font-size="9" dy="3">2</tspan></text><text x="315" y="92">+</text><text x="315" y="130">−</text><text x="165" y="210">Rh</text><text x="262" y="24">I</text></g></svg>
 :::
 
-Sur la figure, la diode D protège l'alimentation d'une inversion du courant et le rhéostat Rh protège la pile d'une intensité excessive. Le courant ne passe que si l'alimentation délivre une tension U<sub>PN</sub> > E. La quantité d'électricité **Q = I·Δt** se donne en coulomb (C) ou en **ampère-heure** (A·h) : 1 A·h = 3600 C.
+Sur la figure, la diode D protège l'alimentation d'une inversion du courant et le rhéostat Rh protège la pile d'une intensité excessive. Le courant ne passe que si l'alimentation délivre une tension U_PN > E. La quantité d'électricité **Q = I·Δt** se donne en coulomb (C) ou en **ampère-heure** (A·h) : 1 A·h = 3600 C.
 
 ::: exemple Recharger un accumulateur (valeurs d'illustration)
 E = 12 V, r = 0,10 Ω, courant de charge 5,0 A pendant 2,0 h.
@@ -358,7 +358,7 @@ Q = 1,5 × 3,0 = 4,5 A·h, soit 4,5 × 3600 = 16 200 C.
 :::
 
 ::: retenir
-En opposition, E = |E₁ − E₂| ; le plus faible, traversé de (+) vers (−), se charge avec U<sub>PN</sub> = E + r·I.
+En opposition, E = |E₁ − E₂| ; le plus faible, traversé de (+) vers (−), se charge avec U_PN = E + r·I.
 :::
 
 > 🏆 Tu sais désormais lire un générateur, calculer son rendement et combiner des piles. Prochaine étape : adapter un générateur à un récepteur.
