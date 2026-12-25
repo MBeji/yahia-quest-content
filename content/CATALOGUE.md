@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**131 subjects · 1441 chapters · 8843 exercises · 6 themes · 0 stub(s)**
+**131 subjects · 1454 chapters · 8895 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -68,8 +68,8 @@
 | `education-islamique-2eme` | التربية الإسلامية | 2eme-base | ar | 8 | 40 | 8 |
 | `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 9 | 36 | 9 |
 | `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 13 | 47 | 13 |
-| `physique-2eme-sec-sciences` | Physique | 2eme-sec-sciences | fr | 9 | 36 | 9 |
-| `svt-2eme-sec-sciences` | Sciences de la Vie et de la Terre | 2eme-sec-sciences | fr | 11 | 44 | 11 |
+| `physique-2eme-sec-sciences` | Physique | 2eme-sec-sciences | fr | 13 | 52 | 13 |
+| `svt-2eme-sec-sciences` | Sciences de la Vie et de la Terre | 2eme-sec-sciences | fr | 13 | 52 | 13 |
 | `chimie-2eme-sec-sciences` | Chimie | 2eme-sec-sciences | fr | 18 | 72 | 18 |
 | `math-3eme` | الرياضيات | 3eme-base | ar | 8 | 48 | 8 |
 | `eveil-scientifique-3eme` | الإيقاظ العلمي | 3eme-base | ar | 8 | 40 | 8 |
@@ -78,10 +78,10 @@
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 16 | 64 | 16 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 15 | 60 | 15 |
-| `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 4 | 16 | 4 |
+| `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 8 | 32 | 8 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 12 | 48 | 12 |
-| `math-3eme-sec-sciences-exp` | Mathématiques | 3eme-sec-sciences-exp | fr | 6 | 24 | 6 |
+| `math-3eme-sec-sciences-exp` | Mathématiques | 3eme-sec-sciences-exp | fr | 9 | 36 | 9 |
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |

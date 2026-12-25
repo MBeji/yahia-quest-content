@@ -97,3 +97,16 @@ Chapitre 02 :
 - **Vérifie qu'aucun distracteur n'est vrai** : résous l'énoncé, puis teste chaque option une par une (« exactement deux solutions » était vraie).
 - Un outil employé dans une question (partie entière, valeur absolue…) est cité dans le cours ou défini dans l'énoncé.
 - Fiche définitive : `content/programmes-officiels/programme/3eme-sec-math/mathematiques.md` (mêmes textes que `parts/NN.md`).
+
+Chapitres 03 à 08 :
+
+- **Doublons entre chapitres** : c'est le défaut le plus fréquent. Avant de rendre, cherche chaque question dans tous les chapitres déjà
+  écrits du sujet, dans la 2ᵉ (`math-2eme-sec-sciences-info`) et dans le Bac (`math-bac-math`) : même geste et mêmes étapes avec d'autres
+  nombres (ou en miroir, ou la même fonction écrite autrement) = doublon.
+- **`coursePitfalls`** : chaque étiquette citée est portée par au moins un distracteur de QCM (une option de `multi` n'en porte pas).
+- **Rien d'utilisé sans être donné** : toute technique, tout mot (« strictement monotone ») et toute formule d'un autre chapitre est
+  enseigné dans le cours, ou rappelé dans l'énoncé. Le théorème des gendarmes est exclu.
+- **Hypothèses complètes**, même quand le manuel les omet (continuité en a pour la demi-tangente verticale).
+- **Une option qui contient la clé est vraie aussi** ; la bonne option n'est pas la seule nuancée.
+- Un boss ou un défi n'est pas une application directe ; la difficulté d'une question va de 1 à 3.
+- **Figures** : 20 à 30 points par branche, coordonnées arrondies ; n'écris « orthonormé » que si les deux unités sont égales.

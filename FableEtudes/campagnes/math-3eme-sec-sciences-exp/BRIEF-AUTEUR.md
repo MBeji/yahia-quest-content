@@ -75,3 +75,12 @@ Notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées
 14. Le nom d'une fonction ou d'une étiquette de figure ne sert qu'une fois par section ; origine et graduations utiles écrites.
 15. Toute étape d'une explication s'appuie sur une technique enseignée dans le cours (ou donnée dans l'énoncé).
 16. Le résumé définit ses lettres et garde les hypothèses des règles.
+
+## Leçons des audits du ch.05 au ch.08
+17. Question à encadrement ou à intervalle : aucune option ne contient la clé, sinon elle est vraie aussi.
+18. Avant d'écrire, lister les fonctions, nombres et exemples du chapitre proche de `math-bac-sciences-exp` et des chapitres
+    voisins du sujet : ni la même fonction, ni la même figure, ni le même mobile dans le cours ou les questions.
+19. Toute hypothèse d'un théorème se retrouve dans le `retenir`, dans l'exemple qui l'applique et dans le résumé.
+20. Une explication ne cite jamais un rang (« la troisième »), même celui d'une fonction ou d'une expression de l'énoncé.
+21. L'énoncé ne livre pas la valeur critique (« avec m ≠ −4 ») et n'exclut pas un distracteur par sa forme (pluriel, format).
+22. Figure : aucun tracé ne passe sous une étiquette ou une graduation ; toute légende décrit ce qui est dessiné.
