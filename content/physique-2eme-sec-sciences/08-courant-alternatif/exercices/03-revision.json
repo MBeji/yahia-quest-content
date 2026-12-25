@@ -1,0 +1,140 @@
+{
+  "title": "Révision ⭐⭐ : Comparer, mesurer, convertir",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Sonde coulissante (+4,5 V en P, −4,5 V en N, zéro au milieu) : on fait sans arrêt des allers-retours P → N → P, chacun en 2,5 s. Quels sont la fréquence et l'amplitude de u_CO ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 Hz et 4,5 V",
+          "misconceptionTag": "phys.elec.demi-periode-prise-pour-periode"
+        },
+        {
+          "id": "b",
+          "text": "0,40 Hz et 9,0 V",
+          "misconceptionTag": "phys.elec.crete-a-crete-pris-pour-um"
+        },
+        {
+          "id": "c",
+          "text": "0,40 Hz et 4,5 V"
+        },
+        {
+          "id": "d",
+          "text": "2,5 Hz et 4,5 V",
+          "misconceptionTag": "phys.elec.periode-frequence-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un aller-retour fait retrouver la même valeur dans le même sens : T = 2,5 s et N = 0,40 Hz. La tension va de +4,5 V à −4,5 V, donc Um = 4,5 V. 9,0 V est la hauteur totale et 2,5 est la période en seconde.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lampe brille autant sous 0,30 A continu que sous un courant sinusoïdal à 50 Hz. Pendant l'essai en alternatif, qu'affiche l'ampèremètre réglé sur ACA, puis sur ADC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,42 A puis 0 A",
+          "misconceptionTag": "phys.elec.valeur-efficace-prise-pour-max"
+        },
+        {
+          "id": "b",
+          "text": "0,30 A puis 0,30 A",
+          "misconceptionTag": "phys.elec.amperemetre-continu-alternatif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "0 A puis 0,30 A",
+          "misconceptionTag": "phys.elec.amperemetre-continu-alternatif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "0,30 A puis 0 A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Même éclat signifie même puissance Joule : l'intensité efficace, lue sur ACA, vaut 0,30 A. Sur ADC, l'appareil ne suit pas le courant qui change de sens cent fois par seconde et reste à 0 ; 0,42 A est l'amplitude.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Aux bornes d'un conducteur ohmique, l'oscilloscope indique une amplitude de 17 V ; un ampèremètre alternatif en série indique 0,15 A. La tension est sinusoïdale. Que vaut la résistance, en ohm, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "La tension efficace est U = 17 / √2 ≈ 12,0 V, donc R = U / I = 12,0 / 0,15 ≈ 80 Ω. Diviser Um par I efficace mélange un maximum et une valeur efficace.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une même lampe est alimentée tour à tour par trois tensions de même amplitude 6 V : sinusoïdale, en créneaux et triangulaire. Range-les de l'éclat le plus fort au plus faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sinus, créneaux, triangle",
+          "misconceptionTag": "phys.elec.racine2-hors-sinusoide"
+        },
+        {
+          "id": "b",
+          "text": "créneaux, sinus, triangle"
+        },
+        {
+          "id": "c",
+          "text": "triangle, sinus, créneaux",
+          "misconceptionTag": "phys.elec.racine2-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "les trois au même éclat",
+          "misconceptionTag": "phys.elec.valeur-efficace-prise-pour-max"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'éclat suit la tension efficace : en créneaux U = 6 V, en sinus 6 / √2 ≈ 4,2 V, en triangle 6 / √3 ≈ 3,5 V. Une même amplitude ne garantit pas le même effet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tension sinusoïdale u = Um × sin θ de fréquence 25 Hz est nulle et croissante à t = 0. Que vaut-elle à t = 30 ms ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−Um"
+        },
+        {
+          "id": "b",
+          "text": "+Um",
+          "misconceptionTag": "phys.elec.tension-signe-branchement"
+        },
+        {
+          "id": "c",
+          "text": "−0,75 Um",
+          "misconceptionTag": "phys.elec.sinusoide-prise-pour-proportionnelle"
+        },
+        {
+          "id": "d",
+          "text": "0 V",
+          "misconceptionTag": "phys.elec.demi-periode-prise-pour-periode"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T = 1 / 25 = 40 ms. À 30 ms, soit 3T/4, θ = 270° et sin θ = −1 : u = −Um, le creux de la sinusoïde. +Um serait le sommet, atteint à T/4, et 0 V correspond à T/2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un conducteur ohmique de 40 Ω reçoit 10 W sous une tension sinusoïdale. Que vaut l'amplitude de cette tension, en volt, arrondie au dixième ?",
+      "answerKey": {
+        "value": 28.3,
+        "tolerance": 0.2,
+        "unit": "V"
+      },
+      "explanation": "De 𝒫 = U² / R on tire U = √(10 × 40) = 20 V, puis Um = U × √2 ≈ 28,3 V.",
+      "difficulty": 2
+    }
+  ]
+}

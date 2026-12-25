@@ -8,12 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Branché sur une source de courant I₀ = 40 mA, un résistor inconnu présente 6,0 V au point de fonctionnement. Que vaut sa résistance, en ohm ?",
+      "prompt": "Une source de courant I₀ = 40 mA alimente un résistor de 100 Ω. On le remplace par un résistor de 250 Ω. De combien de volts la tension aux bornes de la source augmente-t-elle ?",
       "answerKey": {
-        "value": 150,
-        "unit": "Ω"
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "V"
       },
-      "explanation": "Le générateur impose I = 0,040 A ; comme U = R·I₀, on a R = 6,0 / 0,040 = 150 Ω.",
+      "explanation": "La source impose I₀ = 0,040 A dans les deux cas. U = R·I₀ passe de 100 × 0,040 = 4,0 V à 250 × 0,040 = 10 V : elle augmente de 6 V.",
       "difficulty": 1
     },
     {
@@ -28,12 +29,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Deux piles (4,5 V ; 1,5 Ω) et (1,5 V ; 0,50 Ω) sont en série, dans le même sens, avec un résistor R. L'intensité vaut 0,50 A. Calcule R, en ohm.",
+      "prompt": "Deux piles (6,0 V ; 1,0 Ω) et (3,0 V ; 0,50 Ω) sont en série, dans le même sens, avec un résistor R. L'intensité vaut 0,60 A. Calcule R, en ohm.",
       "answerKey": {
-        "value": 10,
+        "value": 13.5,
+        "tolerance": 0.05,
         "unit": "Ω"
       },
-      "explanation": "La somme des résistances vaut (4,5 + 1,5) / 0,50 = 12 Ω. On retire les deux résistances internes : R = 12 − 1,5 − 0,50 = 10 Ω.",
+      "explanation": "La somme des résistances vaut (6,0 + 3,0) / 0,60 = 15 Ω. On retire les deux résistances internes : R = 15 − 1,0 − 0,50 = 13,5 Ω.",
       "difficulty": 1
     },
     {
@@ -87,7 +89,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le croisement donne I = 0,40 A et U = 5,0 V. La lampe reçoit 𝒫 = U·I = 5,0 × 0,40 = 2,0 W. 2,8 W utilise la tension à vide de la pile.",
+      "explanation": "Le croisement donne I = 0,40 A et U = 5,0 V. La lampe reçoit 𝒫 = U·I = 5,0 × 0,40 = 2,0 W. 2,8 W utilise la tension à vide de la pile. 0,80 W est la puissance perdue dans la pile, et 12,5 W vient de la division de U par I.",
       "difficulty": 2
     },
     {

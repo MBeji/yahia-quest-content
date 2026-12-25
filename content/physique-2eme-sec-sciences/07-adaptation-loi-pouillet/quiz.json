@@ -33,24 +33,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Une pile avec un résistor",
+          "text": "Une pile et un moteur en fonctionnement normal",
           "misconceptionTag": "phys.adapt.dipole-non-lineaire-traite-lineaire"
         },
         {
           "id": "b",
-          "text": "Une pile avec une lampe à filament"
+          "text": "Une pile et une lampe à filament"
         },
         {
           "id": "c",
-          "text": "Une pile avec deux résistors"
+          "text": "Une source de courant et un résistor",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
         },
         {
           "id": "d",
-          "text": "Une alimentation avec deux résistors"
+          "text": "Une pile et deux résistors",
+          "misconceptionTag": "phys.adapt.dipole-non-lineaire-traite-lineaire"
         }
       ],
       "correctOption": "b",
-      "explanation": "La lampe à filament a une caractéristique courbe : elle n'est pas linéaire, et le calcul avec des équations du premier degré ne s'applique pas. Les autres circuits ne contiennent que des dipôles linéaires.",
+      "explanation": "La lampe à filament a une caractéristique courbe : elle n'est pas linéaire, et des équations du premier degré ne la décrivent pas. Le moteur en fonctionnement normal suit U = E′ + r′·I, la source de courant impose I₀, et les deux résistors se réduisent à un seul : le calcul suffit.",
       "difficulty": 1
     },
     {
@@ -58,16 +60,16 @@
       "options": [
         {
           "id": "a",
-          "text": "Oui : le résistor ne reçoit que 3,2 W",
+          "text": "Oui : 3,2 W < 5,0 W",
           "misconceptionTag": "phys.adapt.condition-adaptation-incomplete"
         },
         {
           "id": "b",
-          "text": "Non : le résistor reçoit trop de puissance"
+          "text": "Non : le résistor reçoit trop"
         },
         {
           "id": "c",
-          "text": "Non : la pile et le résistor sont dépassés"
+          "text": "Non : les deux sont dépassés"
         },
         {
           "id": "d",
@@ -93,7 +95,7 @@
         {
           "id": "c",
           "text": "0,13 A",
-          "misconceptionTag": "phys.adapt.dipole-non-lineaire-traite-lineaire"
+          "misconceptionTag": "phys.adapt.pouillet-somme-mal-composee"
         },
         {
           "id": "d",

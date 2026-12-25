@@ -19,13 +19,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "En série : deux générateurs (6 V ; 1 Ω) en parallèle, montés en opposition avec deux générateurs (12 V ; 2 Ω) en parallèle ; des résistors de 2 Ω et 5 Ω ; un moteur (3 V ; 3 Ω) ; un électrolyseur. Moteur bloqué, I = 0,40 A ; en marche, I = 0,20 A. Quelle est la résistance r′ de l'électrolyseur, en ohm ?",
+      "prompt": "En série : deux générateurs (6 V ; 1 Ω) montés en parallèle, en opposition avec deux générateurs (12 V ; 2 Ω) montés en parallèle ; des résistors de 2 Ω et 5 Ω ; un moteur (E′₁ = 3 V en marche ; r′₁ = 3 Ω) ; un électrolyseur dont E′₂ et r′₂ sont inconnues. Moteur bloqué, I = 0,40 A ; en marche, I = 0,20 A. Calcule r′₂, en ohm.",
       "answerKey": {
         "value": 3.5,
         "tolerance": 0.05,
         "unit": "Ω"
       },
-      "explanation": "Les groupes valent (6 V ; 0,5 Ω) et (12 V ; 1 Ω), soit 6 V résultants et 1,5 Ω. La somme des autres résistances est 1,5 + 2 + 5 + 3 = 11,5 Ω. On a 6 − E′ = 0,40 × (11,5 + r′) et 3 − E′ = 0,20 × (11,5 + r′). La différence donne 3 = 0,20 × (11,5 + r′), soit r′ = 3,5 Ω.",
+      "explanation": "Les groupes valent (6 V ; 0,5 Ω) et (12 V ; 1 Ω), soit 6 V résultants et 1,5 Ω. Les résistances connues font 1,5 + 2 + 5 + 3 = 11,5 Ω. Bloqué : 6 − E′₂ = 0,40 × (11,5 + r′₂). En marche : 6 − 3 − E′₂ = 0,20 × (11,5 + r′₂). La différence donne 3 = 0,20 × (11,5 + r′₂), soit 11,5 + r′₂ = 15 Ω et r′₂ = 3,5 Ω. On trouve alors E′₂ = 6 − 0,40 × 15 = 0 : l'électrolyseur est à anode soluble, c'est un récepteur passif.",
       "difficulty": 3
     },
     {
@@ -82,7 +82,7 @@
         {
           "id": "c",
           "text": "0,60 A",
-          "misconceptionTag": "phys.ohm.relation-inversee"
+          "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
         },
         {
           "id": "d",
@@ -94,30 +94,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un générateur (12 V ; 3,0 Ω) alimente un résistor de 3,0 Ω, puis un résistor de 12 Ω. Comment évoluent la puissance reçue par le résistor et le rendement du générateur ?",
+      "prompt": "Un rhéostat branché sur un générateur (12 V ; 3,0 Ω) passe de 1,0 Ω à 6,0 Ω. Comment évoluent la puissance qu'il reçoit et le rendement du générateur, entre ces deux réglages ?",
       "options": [
         {
           "id": "a",
-          "text": "La puissance monte, le rendement aussi",
-          "misconceptionTag": "phys.adapt.puissance-maximale-mal-situee"
+          "text": "Puissance en hausse, rendement en hausse"
         },
         {
           "id": "b",
-          "text": "La puissance baisse, le rendement monte"
+          "text": "Puissance en baisse, rendement en hausse",
+          "misconceptionTag": "phys.adapt.puissance-maximale-mal-situee"
         },
         {
           "id": "c",
-          "text": "La puissance baisse, le rendement aussi",
+          "text": "Puissance en baisse, rendement en baisse",
           "misconceptionTag": "phys.adapt.puissance-maximale-mal-situee"
         },
         {
           "id": "d",
-          "text": "La puissance baisse, le rendement est stable",
+          "text": "Puissance en hausse, rendement en baisse",
           "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
         }
       ],
-      "correctOption": "b",
-      "explanation": "À 3,0 Ω (R = r) : 12 W et rendement 0,50. À 12 Ω : I = 0,80 A, 7,7 W et rendement 12 / 15 = 0,80. La puissance maximale ne donne pas le meilleur rendement.",
+      "correctOption": "a",
+      "explanation": "À 1,0 Ω : I = 12 / 4,0 = 3,0 A, 𝒫 = 1,0 × 3,0² = 9,0 W et ρ = 1,0 / 4,0 = 0,25. À 6,0 Ω : I = 12 / 9,0 ≈ 1,33 A, 𝒫 ≈ 10,7 W et ρ = 6,0 / 9,0 ≈ 0,67. Les deux réglages encadrent le maximum, situé à 3,0 Ω : seul le calcul permet de comparer les puissances.",
       "difficulty": 3
     }
   ]
