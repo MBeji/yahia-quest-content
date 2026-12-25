@@ -22,7 +22,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On choisit d’abord la hauteur A, aussi grande qu’on veut, puis on trouve un seuil B au-delà duquel toutes les images dépassent A ✓. Exiger une seule hauteur A ne force pas f à monter ; « f(x) < B » décrit une fonction majorée ; renverser l’implication ne dit plus ce que valent les images pour x grand.",
+      "explanation": "On choisit d’abord la hauteur A, aussi grande qu’on veut, puis on trouve un seuil B au-delà duquel toutes les images dépassent A ✓. Exiger une seule hauteur A ne force pas f à monter ; « f(x) < B » pour tout B > 0 empêche au contraire f de monter ; renverser l’implication ne dit plus ce que valent les images pour x grand.",
       "difficulty": 1
     },
     {
@@ -113,7 +113,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "La courbe de f admet en +∞ une asymptote oblique. Laquelle ?\nf(x) = 3 − x + 4x/(x + 2)",
+      "prompt": "La courbe de f admet en +∞ une asymptote oblique. Laquelle ?\nf(x) = 3 − x + (1 − 4x²)/(2x² + 1)",
       "options": [
         {
           "id": "a",
@@ -122,19 +122,19 @@
         },
         {
           "id": "b",
-          "text": "y = −x + 4"
+          "text": "y = −x − 2"
         },
         {
           "id": "c",
-          "text": "y = x + 7"
+          "text": "y = x + 1"
         },
         {
           "id": "d",
-          "text": "y = −x + 7"
+          "text": "y = −x + 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "4x/(x + 2) tend vers 4 et non vers 0. On a f(x) − (−x + 7) = 4x/(x + 2) − 4 = −8/(x + 2), qui tend vers 0 : la droite est y = −x + 7 ✓. Garder « 3 − x » sans contrôler le reste donne −x + 3 ; x + 7 perd le signe de x et −x + 4 oublie le terme 3.",
+      "explanation": "Le quotient tend vers −4/2 = −2 et non vers 0. On a f(x) − (−x + 1) = 3/(2x² + 1), qui tend vers 0 : la droite est y = −x + 1 ✓. Garder « 3 − x » sans contrôler le reste donne −x + 3 ; −x − 2 oublie le terme 3 et x + 1 perd le signe de x.",
       "difficulty": 2
     }
   ]

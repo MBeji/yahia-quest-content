@@ -1,0 +1,145 @@
+{
+  "title": "⭐ Exercice : Dériver puis lire",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = 4x³ − x² + 7x − 2 sur ℝ. Calcule f′(1).",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "On dérive d'abord : f′(x) = 12x² − 2x + 7. Puis on remplace : f′(1) = 12 − 2 + 7 = 17 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = √(3x + 10), pour 3x + 10 > 0. Que vaut f′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4"
+        },
+        {
+          "id": "b",
+          "text": "1/8",
+          "misconceptionTag": "math.der.facteur-interieur-oublie"
+        },
+        {
+          "id": "c",
+          "text": "3/8"
+        },
+        {
+          "id": "d",
+          "text": "3/32"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 3/(2√(3x + 10)), donc f′(2) = 3/(2 × 4) = 3/8 ✓. La valeur 1/8 oublie la dérivée 3 de 3x + 10, 3/4 oublie le facteur 2 et 3/32 oublie la racine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = (2x + 3)/(x − 1), avec x ≠ 1. Quelle est f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/(x − 1)²",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "−5/(x − 1)²"
+        },
+        {
+          "id": "c",
+          "text": "2",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "(4x + 1)/(x − 1)²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = (2(x − 1) − (2x + 3))/(x − 1)² = −5/(x − 1)² ✓. La réponse 5/(x − 1)² inverse les deux termes du numérateur. La réponse 2 divise les dérivées entre elles, et (4x + 1)/(x − 1)² ajoute les termes au lieu de les retrancher.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe ci-dessous représente f, avec ses tangentes horizontales. Quel est l'ensemble des solutions de f′(x) ≤ 0 ?\n<svg viewBox=\"0 0 340 210\">\n<title>Courbe de f avec deux tangentes horizontales, au sommet d’abscisse −1 sur l’axe et au creux de coordonnées 3 et −4 ; la courbe recoupe l’axe en 5</title>\n<line x1=\"20.0\" y1=\"71.8\" x2=\"320.0\" y2=\"71.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"133.6\" y1=\"200.0\" x2=\"133.6\" y2=\"10.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"320.0,71.8 312.0,67.8 312.0,75.8\" fill=\"#0f172a\"/>\n<polygon points=\"133.6,10.0 129.6,18.0 137.6,18.0\" fill=\"#0f172a\"/>\n<text x=\"317.0\" y=\"64.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"144.6\" y=\"19.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text>\n<text x=\"143.6\" y=\"66.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<polyline points=\"43.3,177.8 45.4,169.9 47.5,162.3 49.5,155.0 51.6,148.2 53.7,141.7 55.8,135.5 57.8,129.6 59.9,124.1 62.0,118.9 64.1,114.0 66.1,109.4 68.2,105.1 70.3,101.1 72.4,97.4 74.4,93.9 76.5,90.8 78.6,87.9 80.7,85.3 82.7,82.9 84.8,80.8 86.9,78.9 89.0,77.2 91.0,75.8 93.1,74.6 95.2,73.7 97.3,72.9 99.3,72.3 101.4,71.9 103.5,71.8 105.6,71.8 107.6,72.0 109.7,72.3 111.8,72.8 113.9,73.5 115.9,74.3 118.0,75.3 120.1,76.4 122.2,77.7 124.2,79.0 126.3,80.5 128.4,82.1 130.5,83.8 132.5,85.6 134.6,87.5 136.7,89.5 138.8,91.6 140.8,93.7 142.9,96.0 145.0,98.2 147.1,100.6 149.1,102.9 151.2,105.4 153.3,107.8 155.4,110.3 157.4,112.8 159.5,115.3 161.6,117.9 163.7,120.4 165.7,122.9 167.8,125.5 169.9,128.0 172.0,130.5 174.0,132.9 176.1,135.3 178.2,137.7 180.3,140.1 182.3,142.3 184.4,144.6 186.5,146.7 188.6,148.8 190.6,150.8 192.7,152.7 194.8,154.5 196.9,156.2 198.9,157.8 201.0,159.3 203.1,160.7 205.2,162.0 207.2,163.1 209.3,164.1 211.4,164.9 213.5,165.6 215.5,166.2 217.6,166.5 219.7,166.7 221.8,166.7 223.8,166.6 225.9,166.2 228.0,165.7 230.1,164.9 232.1,164.0 234.2,162.8 236.3,161.4 238.4,159.8 240.4,157.9 242.5,155.8 244.6,153.4 246.7,150.8 248.8,148.0 250.8,144.8 252.9,141.4 255.0,137.7 257.1,133.8 259.1,129.5 261.2,124.9 263.3,120.1 265.4,114.9 267.4,109.4 269.5,103.6 271.6,97.4 273.7,90.9 275.7,84.1 277.8,76.9 279.9,69.3 282.0,61.4 284.0,53.1 286.1,44.5 288.2,35.4 290.3,26.0 292.3,16.2\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<line x1=\"75.3\" y1=\"71.8\" x2=\"133.6\" y2=\"71.8\" stroke=\"#b45309\" stroke-width=\"2\"/>\n<line x1=\"191.8\" y1=\"166.8\" x2=\"250.1\" y2=\"166.8\" stroke=\"#b45309\" stroke-width=\"2\"/>\n<circle cx=\"104.5\" cy=\"71.8\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n<circle cx=\"221.0\" cy=\"166.8\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n<circle cx=\"279.2\" cy=\"71.8\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n<line x1=\"221.0\" y1=\"71.8\" x2=\"221.0\" y2=\"166.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<line x1=\"133.6\" y1=\"166.8\" x2=\"191.8\" y2=\"166.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<line x1=\"104.5\" y1=\"68.8\" x2=\"104.5\" y2=\"74.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"104.5\" y=\"63.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text>\n<line x1=\"221.0\" y1=\"68.8\" x2=\"221.0\" y2=\"74.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"221.0\" y=\"63.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"279.2\" y1=\"68.8\" x2=\"279.2\" y2=\"74.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"288.2\" y=\"88.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text>\n<line x1=\"130.6\" y1=\"166.8\" x2=\"136.6\" y2=\"166.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"126.6\" y=\"170.8\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text>\n<text x=\"310.3\" y=\"22.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "]−∞ ; 5]",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; −1]"
+        },
+        {
+          "id": "d",
+          "text": "[−1 ; 3]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) ≤ 0 là où f décroît, c'est-à-dire entre le sommet et le creux : [−1 ; 3] ✓. L'ensemble ]−∞ ; 5] est celui où f(x) ≤ 0 : il confond le signe de f avec celui de f′. Sur les deux autres intervalles, f est croissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x³ − 27x + 10 sur ℝ. Quel est le maximum local de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "−44"
+        },
+        {
+          "id": "c",
+          "text": "64"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 3(x − 3)(x + 3) passe de + à − en −3 : le maximum local est f(−3) = −27 + 81 + 10 = 64 ✓. Le nombre −3 est l'endroit, pas la valeur ; −44 est le minimum local f(3), et 10 est f(0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le bénéfice, en dinars, pour x objets fabriqués (0 ≤ x ≤ 30) est donné par :\nB(x) = −2x² + 60x − 100\nQuel est le bénéfice maximal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "350"
+        },
+        {
+          "id": "b",
+          "text": "15",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "450"
+        },
+        {
+          "id": "d",
+          "text": "1700"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B′(x) = −4x + 60 change de signe en 15 : le maximum est B(15) = −450 + 900 − 100 = 350 dinars ✓. Le nombre 15 compte des objets, pas des dinars. La valeur 450 oublie le terme −100, et 1700 calcule (−2 × 15)² au lieu de −2 × 15².",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "⭐⭐ Révision : Signes, flèches et vitesses",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "u et v sont dérivables sur ℝ et u′ = v′. On sait que u(0) = 3, v(0) = −1 et v(5) = 7. Que vaut u(5) ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "(u − v)′ = 0 sur ℝ, donc u − v est constante, égale à u(0) − v(0) = 4. Ainsi u(5) = v(5) + 4 = 11 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = (x − 4)²(x + 1) sur ℝ. Quels sont les réels qui annulent f′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 seulement",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "2/3 et 4"
+        },
+        {
+          "id": "c",
+          "text": "−1 et 4"
+        },
+        {
+          "id": "d",
+          "text": "−2/3 et 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = 2(x − 4)(x + 1) + (x − 4)² = (x − 4)(3x − 2), nulle en 2/3 et en 4 ✓. Dériver facteur par facteur donne 2(x − 4), nulle en 4 seulement. Les réels −1 et 4 annulent f, et −2/3 vient d'un signe perdu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = 1/(x + 4), avec x ≠ −4. Quelle est f″(x), la dérivée de f′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/(x + 4)³"
+        },
+        {
+          "id": "b",
+          "text": "−2/(x + 4)³"
+        },
+        {
+          "id": "c",
+          "text": "1/(x + 4)³"
+        },
+        {
+          "id": "d",
+          "text": "−1/(x + 4)²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = −1/(x + 4)². Puis, avec u(x) = x + 4 et k = 2, la dérivée de −1/u² vaut 2/u³ : f″(x) = 2/(x + 4)³ ✓. L'expression −1/(x + 4)² est f′ ; les deux autres perdent le signe ou le facteur 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (3x − 1)/(x + 2), avec x ≠ −2. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur ℝ privé de −2",
+          "misconceptionTag": "math.der.monotonie-sur-une-reunion"
+        },
+        {
+          "id": "b",
+          "text": "f est décroissante sur ]−∞ ; −2["
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur ]−2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f est positive sur ]−2 ; +∞[",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 7/(x + 2)² > 0 : f est croissante sur ]−2 ; +∞[ ✓, et aussi sur ]−∞ ; −2[. Pas sur la réunion : f(−3) = 10 et f(0) = −1/2. Une dérivée positive ne donne pas le signe de f, comme le montre f(0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour abscisse x(t) = t³ − 6t² + 9t, pour t dans [0 ; 5]. Pendant quel intervalle de temps recule-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 2]",
+          "misconceptionTag": "math.der.courbes-de-f-et-de-derivee-confondues"
+        },
+        {
+          "id": "b",
+          "text": "[1 ; 3]"
+        },
+        {
+          "id": "c",
+          "text": "[3 ; 5]"
+        },
+        {
+          "id": "d",
+          "text": "[2 ; 5]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le mobile recule quand x décroît, donc quand x′(t) = 3(t − 1)(t − 3) est négative : sur [1 ; 3] ✓. Sur [0 ; 2], c'est la vitesse qui diminue, pas l'abscisse. Sur [3 ; 5] le mobile avance, et [2 ; 5] est l'intervalle où la vitesse augmente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel est le plus grand réel k tel que x + 16/x ≥ k pour tout x > 0 ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Avec f(x) = x + 16/x : f′(x) = (x − 4)(x + 4)/x². Sur ]0 ; +∞[, f décroît jusqu'en 4 puis croît : son minimum est f(4) = 8, et k = 8 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
