@@ -141,3 +141,22 @@ après : « أيّ حجّة تعترض على ما يقرّره من ابتعا�
 9 missions, 52 questions résolues à l'aveugle, 0 clé fausse. **0 BLOCKER, 10 MAJOR, 11 MINOR** (7 sur les missions, 4 sur les
 transcriptions). 15 questions à reprendre pour un MAJOR : 05 Q3, Q4, Q6, Q7 ; 07 Q2, Q5, Q7 ; 08 Q4 ; 09 Q5, Q6 ; 10 Q5 ;
 11 Q4 ; 12 Q6 ; 13 Q3, Q5.
+
+## 7. Re-vérification
+
+Questions modifiées relues énoncés et options d'abord, clés ensuite (07 Q2 : b+c+e ; 11 Q4 : a+d+e) : **aucune divergence**.
+
+- **M1 à M10, m1 à m7** : appliqués. Aucune seconde réponse défendable, aucun nouvel indice de forme : aucune clé unique
+  modifiée n'est la plus longue de plus de 2 caractères, et les `multi` ont maintenant trois clés différentes.
+- **Citations** : par script, toutes celles des neuf missions se retrouvent dans les transcriptions ou le cours, hors
+  mots-outils et phrase fictive du chercheur (09 Q5). Kasra de « المُلاحَظِ » et « اللاّمُلاحَظِ » conforme à l'image.
+- **T1 à T3** : conformes aux images. **T4** : en-têtes des questions et « 30 سطرا » (2011 à 2015) conformes.
+
+Constat restant, MINOR, que T4 avait omis de signaler ; sans effet sur les missions :
+
+- **R1. 2010 à 2019, consigne du second القسم.** Avant : « أحد السؤالين ليحرّر » ; après : « أحد السؤالين التاليين ليحرّر » (le mot est
+  imprimé à chaque session sauf 2009). En 2016, avant : « في حدود ثلاثين سطرا » ; après : « في حدود الثلاثين سطرا ».
+
+Non refait : gates du moteur et rendu Chromium.
+
+**Verdict : LIVRABLE** (0 BLOCKER, 0 MAJOR, 1 MINOR).
