@@ -17755,9 +17755,9 @@
   "phys.gen.fem-association-mal-composee": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu composes mal les f.é.m. : en série elles s'additionnent ; en parallèle ce sont les courants E/r et les conductances 1/r qui s'additionnent",
-      "en": "You combine e.m.f.s wrongly: in series they add; in parallel the currents E/r and the conductances 1/r add",
-      "ar": "تخطئ في تركيب القوى المحرّكة: على التوالي تُجمع، وعلى التوازي تُجمع التيارات E/r والموصليات 1/r"
+      "fr": "Tu composes mal les f.é.m. : en série elles s'additionnent ; en parallèle, des f.é.m. égales donnent la même f.é.m., sinon ce sont les courants E/r qui s'additionnent",
+      "en": "You combine e.m.f.s wrongly: in series they add; in parallel, equal e.m.f.s give that same e.m.f., otherwise the currents E/r add",
+      "ar": "تخطئ في تركيب القوى المحرّكة: على التوالي تُجمع، وعلى التوازي تعطي القوى المتساوية القوّة نفسها، وإلّا تُجمع التيّارات E/r"
     }
   },
   "phys.gen.source-eteinte-mal-remplacee": {
@@ -22454,6 +22454,366 @@
       "fr": "Tu conclus qu'il n'y a pas de solution parce que les images des bornes ont le même signe : le théorème donne une condition suffisante, pas nécessaire",
       "en": "You conclude there is no solution because the endpoint values share a sign: the theorem gives a sufficient condition, not a necessary one",
       "ar": "تستنتج غياب الحلّ لأنّ لصورتي الطرفين الإشارة نفسها: المبرهنة تعطي شرطًا كافيًا لا شرطًا لازمًا"
+    }
+  },
+  "phys.rec.fcem-moteur-bloque": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu gardes une f.c.é.m. à un moteur bloqué : il ne tourne plus, E′ = 0 et il se comporte comme un résistor r′",
+      "en": "You give a stalled motor a back-emf: it no longer turns, so E′ = 0 and it behaves like a resistor r′",
+      "ar": "تنسب إلى المحرّك المعطَّل قوّة محرّكة كهربائية مضادّة: بما أنّه لا يدور فإنّ E′ = 0 ويتصرّف كمقاوم r′"
+    }
+  },
+  "phys.rec.chute-interne-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds la f.c.é.m. E′ avec la tension aux bornes ou avec la chute r′·I : U = E′ + r′·I",
+      "en": "You mix up the back-emf E′ with the terminal voltage or with the drop r′·I: U = E′ + r′·I",
+      "ar": "تخلط بين القوّة المحرّكة المضادّة E′ والتوتّر بين الطرفين أو الهبوط r′·I: ‏U = E′ + r′·I"
+    }
+  },
+  "phys.rec.fcem-resistance-mal-lues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu lis mal la caractéristique : E′ est l'ordonnée à l'origine de la droite prolongée et r′ sa pente, pas le quotient U / I",
+      "en": "You misread the characteristic: E′ is the intercept of the extended line and r′ its slope, not the ratio U / I",
+      "ar": "تقرأ المميّزة خطأً: E′ هي الترتيبة عند الأصل للمستقيم الممدَّد وr′ معامل توجيهه لا النسبة U / I"
+    }
+  },
+  "phys.rec.u0-pris-pour-fcem": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la tension U₀ de début de dégagement gazeux pour la f.c.é.m. : E′ s'obtient en prolongeant la partie linéaire",
+      "en": "You take the voltage U₀ where gas starts for the back-emf: E′ comes from extending the linear part",
+      "ar": "تعتبر توتّر بداية انطلاق الغاز U₀ هو القوّة المحرّكة المضادّة: E′ تُستخرج بتمديد الجزء الخطّي"
+    }
+  },
+  "phys.rec.puissances-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les puissances d'un récepteur actif : reçue U·I, utile E′·I, perdue par effet Joule r′·I²",
+      "en": "You mix up the powers of an active receiver: received U·I, useful E′·I, lost by Joule heating r′·I²",
+      "ar": "تخلط بين قدرات المتقبّل النشيط: المكتسبة U·I والنافعة E′·I والضائعة بمفعول جول r′·I²"
+    }
+  },
+  "phys.rec.rendement-mal-juge": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges mal le rendement : ρ = E′ / U = E′ / (E′ + r′·I), il dépend de I et n'est pas la puissance utile",
+      "en": "You misjudge efficiency: ρ = E′ / U = E′ / (E′ + r′·I), it depends on I and is not the useful power",
+      "ar": "تسيء تقدير المردود: ρ = E′ / U = E′ / (E′ + r′·I)، وهو يتعلّق بـ I وليس هو القدرة النافعة"
+    }
+  },
+  "phys.gen.pile-reservoir-electricite": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu vois la pile comme un réservoir d'électricité : elle stocke de l'énergie chimique qu'elle convertit",
+      "en": "You see a cell as a tank of electricity: it stores chemical energy that it converts",
+      "ar": "تظنّ العمود خزّانًا للكهرباء: إنّه يخزّن طاقة كيميائيّة يحوّلها"
+    }
+  },
+  "phys.gen.conversion-mal-identifiee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes sur l'énergie de départ ou sur le sens de la conversion : un générateur produit de l'énergie électrique",
+      "en": "You mistake the input energy or the direction of conversion: a generator produces electrical energy",
+      "ar": "تخطئ في الطاقة الأصليّة أو في اتّجاه التحويل: المولّد ينتج طاقة كهربائيّة"
+    }
+  },
+  "phys.gen.fem-lue-en-charge": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds la f.é.m. avec la tension en charge : E se mesure quand le générateur ne débite rien",
+      "en": "You confuse the emf with the loaded voltage: E is measured when no current is drawn",
+      "ar": "تخلط بين القوّة الدافعة وتوتّر التشغيل: تقاس E عندما لا يمرّ تيّار"
+    }
+  },
+  "phys.gen.bornes-orientation-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses les bornes ou la flèche : le trait long est la borne P (+) et U_PN va de N vers P",
+      "en": "You swap the terminals or the arrow: the long line is terminal P (+) and U_PN points from N to P",
+      "ar": "تعكس القطبين أو السهم: الخطّ الطويل هو القطب الموجب P والسهم من N نحو P"
+    }
+  },
+  "phys.gen.ideal-tension-courant-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les générateurs idéaux : celui de tension garde U constante, celui de courant garde I constante",
+      "en": "You confuse ideal sources: a voltage source keeps U constant, a current source keeps I constant",
+      "ar": "تخلط بين المولّدين المثاليّين: مولّد التوتّر يثبّت U ومولّد التيّار يثبّت I"
+    }
+  },
+  "phys.gen.chute-ohmique-mal-appliquee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places mal la chute r·I : ce n'est pas la tension aux bornes, et elle s'ajoute à E quand un accumulateur se charge",
+      "en": "You misplace the r·I drop: it is not the terminal voltage, and it adds to E when a battery is charging",
+      "ar": "تضع الهبوط r·I في غير موضعه: ليس هو التوتّر بين القطبين، ويُضاف إلى E عند شحن المركّم"
+    }
+  },
+  "phys.gen.pente-prise-pour-quotient": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu calcules r comme un quotient U / I en un point : r est la valeur absolue de la pente ΔU / ΔI",
+      "en": "You compute r as U / I at one point: r is the absolute value of the slope ΔU / ΔI",
+      "ar": "تحسب r بقسمة U على I في نقطة: r هي القيمة المطلقة للميل"
+    }
+  },
+  "phys.gen.rendement-mal-defini": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu définis mal le rendement : puissance utile U·I divisée par la puissance totale E·I",
+      "en": "You define efficiency wrongly: useful power U·I divided by total power E·I",
+      "ar": "تخطئ في تعريف المردود: القدرة النافعة U·I على القدرة الكلّيّة E·I"
+    }
+  },
+  "phys.gen.bilan-pertes-mal-place": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places mal les termes du bilan : E·I est produit, r·I² reste dans le générateur, U·I sort",
+      "en": "You misplace the balance terms: E·I is produced, r·I² stays inside, U·I comes out",
+      "ar": "تضع حدود الحصيلة في غير موضعها: E·I منتَجة وr·I² تبقى داخل المولّد وU·I تخرج"
+    }
+  },
+  "phys.gen.opposition-mal-composee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal l'opposition : les f.é.m. se soustraient, les résistances internes s'ajoutent",
+      "en": "You treat opposing sources wrongly: emfs subtract, internal resistances add",
+      "ar": "تخطئ في التعاكس: القوى الدافعة تُطرح والمقاومات الداخليّة تُجمع"
+    }
+  },
+  "phys.gen.recepteur-en-opposition-mal-identifie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu repères mal le générateur qui reçoit : c'est le plus faible, traversé de sa borne + vers sa borne −",
+      "en": "You pick the wrong receiving source: the weaker one, crossed from its + to its − terminal",
+      "ar": "تخطئ في تعيين المولّد المستقبِل: إنّه الأضعف ويجتازه التيّار من + إلى −"
+    }
+  },
+  "phys.gen.quantite-electricite-mal-calculee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu calcules mal la quantité d'électricité : Q = I·Δt, avec 1 A·h = 3600 C",
+      "en": "You miscompute the charge: Q = I·Δt, with 1 A·h = 3600 C",
+      "ar": "تخطئ في كمّيّة الكهرباء: Q = I·Δt و1 A·h = 3600 C"
+    }
+  },
+  "phys.adapt.point-mal-determine": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu repères mal le point de fonctionnement : c'est le seul point commun aux deux caractéristiques du circuit",
+      "en": "You locate the operating point wrongly: it is the only point shared by both characteristics of the circuit",
+      "ar": "تُخطئ في تحديد نقطة التشغيل: هي النقطة الوحيدة المشتركة بين مميزتي الدارة"
+    }
+  },
+  "phys.adapt.condition-adaptation-incomplete": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ne vérifies qu'un des deux dipôles : l'adaptation exige un fonctionnement normal du générateur et du récepteur",
+      "en": "You check only one of the two dipoles: matching requires normal operation of both the generator and the receiver",
+      "ar": "تتحقق من ثنائي واحد فقط: التلاؤم يقتضي تشغيلا عاديا للمولد وللمستقبل معا"
+    }
+  },
+  "phys.adapt.pouillet-somme-mal-composee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal la loi de Pouillet : f.é.m. moins f.c.é.m. au numérateur, toutes les résistances ajoutées au dénominateur",
+      "en": "You build Pouillet's law wrongly: emfs minus back-emfs on top, all resistances added at the bottom",
+      "ar": "تُخطئ في تركيب قانون بويي: القوى المحركة ناقص المضادة في البسط، وكل المقاومات تُجمع في المقام"
+    }
+  },
+  "phys.adapt.courant-impossible-ignore": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu trouves un courant alors que la somme des f.é.m. est inférieure à celle des f.c.é.m. : l'intensité est nulle",
+      "en": "You find a current although the emfs add up to less than the back-emfs: the current is zero",
+      "ar": "تجد تيارا رغم أن مجموع القوى المحركة أصغر من مجموع القوى المضادة: الشدة منعدمة"
+    }
+  },
+  "phys.adapt.dipole-non-lineaire-traite-lineaire": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu appliques le calcul linéaire (ou la loi de Pouillet) à un dipôle ou à une zone non linéaire, ou tu le refuses à un circuit linéaire",
+      "en": "You misjudge linearity: linear calculation and Pouillet's law apply only to linear dipoles and regions",
+      "ar": "تُخطئ في تقدير الخطية: الحساب الخطي وقانون بويي لا يصحان إلا على ثنائيات ومجالات خطية"
+    }
+  },
+  "phys.adapt.puissance-maximale-mal-situee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu situes mal le maximum de puissance : le récepteur reçoit le plus quand sa résistance égale la résistance interne",
+      "en": "You misplace the power maximum: the receiver gets the most when its resistance equals the internal resistance",
+      "ar": "تُخطئ في تحديد الاستطاعة القصوى: يتلقى المستقبل أكبر استطاعة عندما تساوي مقاومته المقاومة الداخلية"
+    }
+  },
+  "phys.elec.tension-signe-branchement": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de signe : la trace est au-dessus de l'axe quand la borne A est au potentiel le plus haut, au-dessous sinon",
+      "en": "You get the sign wrong: the trace is above the axis when terminal A is at the higher potential, below otherwise",
+      "ar": "تُخطئ في الإشارة: يكون الأثر فوق المحور عندما يكون جهد المربط A هو الأعلى، وتحته في الحالة العكسية"
+    }
+  },
+  "phys.elec.alternative-jugee-sans-les-aires": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges si une tension est alternative sans comparer les aires des deux alternances",
+      "en": "You decide whether a voltage is alternating without comparing the areas of the two half-cycles",
+      "ar": "تحكم على التوتّر أنّه متناوب دون مقارنة مساحتي النوبتين"
+    }
+  },
+  "phys.elec.echelle-ecran-mal-exploitee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu exploites mal l'échelle de l'écran : nombre de divisions multiplié par la valeur d'une division",
+      "en": "You misuse the screen scale: number of divisions times the value of one division",
+      "ar": "تُسيء استعمال سلّم الشاشة: عدد التدريجات مضروبًا في قيمة التدريجة الواحدة"
+    }
+  },
+  "phys.elec.racine2-hors-sinusoide": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu appliques √2 à une tension qui n'est pas sinusoïdale : le rapport vaut 1 en créneaux et √3 en triangle",
+      "en": "You apply √2 to a non-sinusoidal voltage: the ratio is 1 for a square wave and √3 for a triangular one",
+      "ar": "تطبّق √2 على توتّر غير جيبي: النسبة 1 للتوتّر المربّع و√3 للمثلّثي"
+    }
+  },
+  "phys.elec.alternateur-organes-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds rotor et stator : la tension alternative apparaît dans les bobines fixes",
+      "en": "You confuse rotor and stator: the alternating voltage appears in the fixed coils",
+      "ar": "تخلط بين الدوّار والساكن: يظهر التوتّر المتناوب في الوشائع الثابتة"
+    }
+  },
+  "phys.elec.alternateur-vitesse-effet-oublie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies que la vitesse de rotation d'un alternateur change à la fois la fréquence et l'amplitude",
+      "en": "You forget that the rotation speed of an alternator changes both frequency and amplitude",
+      "ar": "تنسى أنّ سرعة دوران المنوب تغيّر التواتر والسعة معًا"
+    }
+  },
+  "phys.elec.amperemetre-continu-alternatif-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les positions continu et alternatif de l'ampèremètre ou du voltmètre",
+      "en": "You confuse the DC and AC settings of the ammeter or voltmeter",
+      "ar": "تخلط بين وضعي المستمرّ والمتناوب للأمبيرمتر أو الفولتمتر"
+    }
+  },
+  "phys.elec.sinusoide-prise-pour-proportionnelle": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'une tension sinusoïdale varie proportionnellement au temps : c'est le sinus de l'angle qui la donne",
+      "en": "You think a sinusoidal voltage varies in proportion to time: it follows the sine of the angle",
+      "ar": "تظنّ أنّ التوتّر الجيبي يتغيّر طرديًّا مع الزمن: إنّما يتبع جيب الزاوية"
+    }
+  },
+  "phys.transfo.fonctionne-en-continu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'un transformateur fonctionne en courant continu : il ne transmet que des tensions alternatives",
+      "en": "You think a transformer works on direct current: it only transmits alternating voltages",
+      "ar": "تظنّ أنّ المحوّل يشتغل بالتيّار المستمرّ: إنّه لا ينقل إلّا التوتّرات المتناوبة"
+    }
+  },
+  "phys.transfo.rapport-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses le rapport de transformation : η = U₂ / U₁, secondaire sur primaire",
+      "en": "You invert the transformation ratio: η = U₂ / U₁, secondary over primary",
+      "ar": "تقلب نسبة التحويل: η = U₂ / U₁ أي الثانوي على الأوّليّ"
+    }
+  },
+  "phys.transfo.rapport-mal-compris": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu n'appliques pas η comme un quotient : U₂ vaut η fois U₁",
+      "en": "You do not apply η as a ratio: U₂ equals η times U₁",
+      "ar": "لا تطبّق η على أنّها خارج قسمة: U₂ يساوي η مضروبًا في U₁"
+    }
+  },
+  "phys.transfo.frequence-modifiee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'un transformateur change la fréquence : il ne change que l'amplitude",
+      "en": "You think a transformer changes the frequency: it only changes the amplitude",
+      "ar": "تظنّ أنّ المحوّل يغيّر التواتر: إنّه لا يغيّر إلّا السعة"
+    }
+  },
+  "phys.transfo.a-vide-charge": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds le fonctionnement à vide et en charge : à vide, U₂ existe mais les courants sont nuls ou presque",
+      "en": "You confuse no-load and loaded operation: at no load U₂ exists but the currents are zero or nearly so",
+      "ar": "تخلط بين التشغيل في الفراغ والتشغيل تحت الحمل: في الفراغ يوجد U₂ لكنّ التيّارين منعدمان أو يكادان"
+    }
+  },
+  "phys.transfo.intensites-meme-rapport": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu donnes aux intensités le même rapport qu'aux tensions : il est inversé, I₂ / I₁ = 1 / η",
+      "en": "You give currents the same ratio as voltages: it is inverted, I₂ / I₁ = 1 / η",
+      "ar": "تعطي الشدّتين نفس نسبة التوتّرين: النسبة معكوسة I₂ / I₁ = 1 / η"
+    }
+  },
+  "phys.transfo.puissance-creee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'un transformateur change la puissance comme la tension : il la transmet à peu près, sans en créer",
+      "en": "You think a transformer changes power like voltage: it roughly transmits it and creates none",
+      "ar": "تظنّ أنّ المحوّل يغيّر القدرة كما يغيّر التوتّر: إنّه ينقلها تقريبًا ولا يُنشئها"
+    }
+  },
+  "phys.transfo.puissance-mal-comptee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu compares la tension ou un seul appareil à la puissance du transformateur : les puissances des appareils s'ajoutent",
+      "en": "You compare the voltage or a single device with the transformer rating: the device powers add up",
+      "ar": "تقارن التوتّر أو جهازًا واحدًا بقدرة المحوّل: قدرات الأجهزة تُجمع"
+    }
+  },
+  "phys.transfo.abaissement-oublie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu redresses sans abaisser : la tension du secteur doit d'abord passer par un transformateur",
+      "en": "You rectify without stepping down: the mains voltage must first go through a transformer",
+      "ar": "تقوّم دون خفض: يجب أن يمرّ توتّر الشبكة أوّلًا بمحوّل"
+    }
+  },
+  "phys.redr.sortie-crue-continue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'une sortie alternative transformée ou redressée est continue : le redressement garde un sens mais la valeur varie",
+      "en": "You think a transformed or rectified output is constant DC: rectification keeps one direction but the value still varies",
+      "ar": "تظنّ أنّ الخرج المحوَّل أو المقوَّم ثابت: التقويم يحفظ الاتّجاه لكنّ القيمة تتغيّر"
+    }
+  },
+  "phys.redr.alternances-mal-traitees": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds ce que font une diode seule et un pont : une diode bloque une alternance, le pont redresse les deux",
+      "en": "You confuse a single diode with a bridge: one diode blocks a half-cycle, the bridge rectifies both",
+      "ar": "تخلط بين الصمّام الواحد والجسر: الصمّام يحجب نوبة والجسر يقوّم النوبتين"
+    }
+  },
+  "phys.redr.chemin-pont-mal-suivi": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu suis mal le courant dans le pont : à chaque alternance, deux diodes précises conduisent",
+      "en": "You trace the bridge current wrongly: in each half-cycle two specific diodes conduct",
+      "ar": "تتتبّع التيّار في الجسر خطأً: في كلّ نوبة يمرّ التيّار بصمّامين محدّدين"
+    }
+  },
+  "phys.redr.sens-change-dans-la-charge": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que le courant change de sens dans la charge d'un pont : seul le couple de diodes change",
+      "en": "You think the current reverses in the bridge load: only the conducting diode pair changes",
+      "ar": "تظنّ أنّ التيّار يعكس اتّجاهه في حمل الجسر: الذي يتغيّر هو زوج الصمّامين فقط"
     }
   }
 }

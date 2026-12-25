@@ -173,7 +173,7 @@ Lecture des colonnes :
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 9/9 (2026-12-22) | — pas d'examen national | — |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
-| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 4/23 | — pas d'examen national | écrire les 23 chapitres (en cours) |
+| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 9/23 | — pas d'examen national | écrire les 23 chapitres (en cours) |
 | svt (`svt-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 6/15 | — pas d'examen national | écrire les chapitres restants (en cours) |
 
 ### 3ᵉ année secondaire (6 sections)
@@ -184,6 +184,7 @@ Lecture des colonnes :
 | chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 15/15 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
+| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | ❌ 0/19 | — pas d'examen national | écrire les 19 chapitres (réservé : `wip/math-3eme-sec-techniques`) |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
@@ -325,6 +326,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 3ᵉ secondaire Mathématiques : mathématiques (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-math/` |
 | 3ᵉ secondaire Économie et gestion : gestion (consignes, relectures R-7, audits) | `campagnes/gestion-3eme-sec-eco-gestion/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| 3ᵉ secondaire Sciences techniques : maths (consignes, relectures R-7, audits par chapitre) | `campagnes/maths-3eme-sec-techniques/` |
 | 3ᵉ secondaire Sciences expérimentales : maths (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |

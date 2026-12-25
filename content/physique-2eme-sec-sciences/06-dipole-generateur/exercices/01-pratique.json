@@ -1,0 +1,138 @@
+{
+  "title": "Pratique ⭐ : Reconnaître un générateur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Lequel de ces dispositifs est un générateur qui convertit de l'énergie mécanique en énergie électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une pile ronde d'une télécommande",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "Une éolienne qui tourne dans le vent"
+        },
+        {
+          "id": "c",
+          "text": "Une photopile d'une calculatrice",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "Un moteur qui fait monter une charge",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'éolienne reçoit l'énergie mécanique du vent et fournit de l'énergie électrique. La pile part de l'énergie chimique, la photopile du rayonnement, et le moteur fait la conversion inverse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur le symbole d'un générateur, le trait court et épais est à gauche, le trait long et fin à droite. Comment est orientée la flèche qui représente U_PN, positive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de la droite vers la gauche",
+          "misconceptionTag": "phys.gen.bornes-orientation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "du haut vers le bas",
+          "misconceptionTag": "phys.gen.bornes-orientation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "de la gauche vers la droite"
+        },
+        {
+          "id": "d",
+          "text": "du bas vers le haut",
+          "misconceptionTag": "phys.gen.bornes-orientation-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le trait court et épais est la borne N (−), à gauche ; le trait long et fin est la borne P (+). La flèche U_PN va de N vers P, donc de la gauche vers la droite.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile de résistance interne 1,8 Ω débite 0,50 A. Que vaut la chute de tension ohmique dans la pile, en volt ?",
+      "answerKey": {
+        "value": 0.9,
+        "unit": "V"
+      },
+      "explanation": "La chute ohmique vaut r·I = 1,8 × 0,50 = 0,9 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On relève la tension aux bornes de quatre générateurs à 0 A, 0,5 A puis 1,5 A. Lequel se comporte comme un générateur de tension idéal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W : 6,0 V ; 5,6 V ; 4,8 V",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        },
+        {
+          "id": "b",
+          "text": "X : 6,0 V ; 6,0 V ; 6,0 V"
+        },
+        {
+          "id": "c",
+          "text": "Y : 6,0 V ; 6,0 V ; 4,5 V",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Z : 0 V ; 3,0 V ; 9,0 V",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un générateur de tension idéal garde la même tension quelle que soit l'intensité : seul X le fait, avec 6,0 V ; 6,0 V ; 6,0 V. W baisse dès qu'il débite, Y ne tient que jusqu'à 0,5 A, et la tension de Z croît avec l'intensité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour une pile qui débite pendant Δt, on écrit E·I·Δt = U_PN·I·Δt + r·I²·Δt. Que devient l'énergie r·I²·Δt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle échauffe la pile"
+        },
+        {
+          "id": "b",
+          "text": "elle est reçue par le circuit",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "elle recharge la pile",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "d",
+          "text": "elle reste stockée en zinc",
+          "misconceptionTag": "phys.gen.pile-reservoir-electricite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "r·I²·Δt est l'énergie dissipée par effet Joule dans la résistance interne : la pile s'échauffe. C'est U_PN·I·Δt que reçoit le circuit extérieur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux piles de même f.é.m. 4,5 V, de résistances internes 1,0 Ω et 3,0 Ω, sont associées en parallèle, dans le même sens. Que vaut la résistance interne du générateur équivalent, en ohm ?",
+      "answerKey": {
+        "value": 0.75,
+        "unit": "Ω"
+      },
+      "explanation": "1/r = 1/1,0 + 1/3,0 = 4/3, donc r = 3/4 = 0,75 Ω. Elle est plus petite que la plus petite des deux.",
+      "difficulty": 1
+    }
+  ]
+}

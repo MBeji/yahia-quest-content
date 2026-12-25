@@ -1,0 +1,106 @@
+{
+  "title": "Pratique ⭐ : Trouver le point F",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une source de courant I₀ = 40 mA alimente un résistor de 100 Ω. On le remplace par un résistor de 250 Ω. De combien de volts la tension aux bornes de la source augmente-t-elle ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "La source impose I₀ = 0,040 A dans les deux cas. U = R·I₀ passe de 100 × 0,040 = 4,0 V à 250 × 0,040 = 10 V : elle augmente de 6 V.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile (6,0 V ; 2,0 Ω) alimente un résistor. L'intensité du courant vaut 0,25 A. Quelle est la résistance du résistor, en ohm ?",
+      "answerKey": {
+        "value": 22,
+        "unit": "Ω"
+      },
+      "explanation": "I = E / (r + R), donc r + R = 6,0 / 0,25 = 24 Ω et R = 24 − 2,0 = 22 Ω.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux piles (6,0 V ; 1,0 Ω) et (3,0 V ; 0,50 Ω) sont en série, dans le même sens, avec un résistor R. L'intensité vaut 0,60 A. Calcule R, en ohm.",
+      "answerKey": {
+        "value": 13.5,
+        "tolerance": 0.05,
+        "unit": "Ω"
+      },
+      "explanation": "La somme des résistances vaut (6,0 + 3,0) / 0,60 = 15 Ω. On retire les deux résistances internes : R = 15 − 1,0 − 0,50 = 13,5 Ω.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur (E, r), un résistor R et deux moteurs (E′₁, r′₁) et (E′₂, r′₂) sont en série et les moteurs tournent. Quelle expression donne I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = (E − E′₁ + E′₂) / (R + r + r′₁ + r′₂)",
+          "misconceptionTag": "phys.adapt.pouillet-somme-mal-composee"
+        },
+        {
+          "id": "b",
+          "text": "I = (E − E′₁ − E′₂) / (R + r + r′₁ + r′₂)"
+        },
+        {
+          "id": "c",
+          "text": "I = (E − E′₁ − E′₂) / (R + r − r′₁ − r′₂)",
+          "misconceptionTag": "phys.adapt.pouillet-somme-mal-composee"
+        },
+        {
+          "id": "d",
+          "text": "I = (E − E′₁ − E′₂) / (R + r′₁ + r′₂)",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux f.c.é.m. se retranchent de la f.é.m., et toutes les résistances, y compris la résistance interne du générateur, s'ajoutent au dénominateur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La figure donne les caractéristiques d'une pile et d'une lampe montées ensemble. Quelle puissance la lampe reçoit-elle ?\n<svg viewBox=\"0 0 320 222\"><title>Caractéristiques d'une pile et d'une lampe</title><path d=\"M80.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M120.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M160.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M200.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M240.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M280.0 200 V24.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 178.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 156.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 134.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 112.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 90.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 68.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 46.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 24.0 H280.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M40 200 L300 200\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M300 200 L291.0 204.5 L291.0 195.5 Z\" fill=\"#0f172a\"/><path d=\"M40 200 L40 6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40 6 L44.5 15.0 L35.5 15.0 Z\" fill=\"#0f172a\"/><text x=\"80.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,1</text><text x=\"120.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,2</text><text x=\"160.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,3</text><text x=\"200.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,4</text><text x=\"240.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,5</text><text x=\"280.0\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,6</text><text x=\"33\" y=\"182.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"33\" y=\"160.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"33\" y=\"138.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"33\" y=\"116.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"33\" y=\"94.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"33\" y=\"72.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"33\" y=\"50.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><text x=\"33\" y=\"28.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"33\" y=\"214\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"294\" y=\"192\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">I (A)</text><text x=\"48\" y=\"12\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">U (V)</text><path d=\"M40.0 46.0 L46.0 47.7 L52.0 49.3 L58.0 50.9 L64.0 52.6 L70.0 54.2 L76.0 55.9 L82.0 57.6 L88.0 59.2 L94.0 60.8 L100.0 62.5 L106.0 64.2 L112.0 65.8 L118.0 67.4 L124.0 69.1 L130.0 70.8 L136.0 72.4 L142.0 74.1 L148.0 75.7 L154.0 77.4 L160.0 79.0 L166.0 80.7 L172.0 82.3 L178.0 83.9 L184.0 85.6 L190.0 87.2 L196.0 88.9 L202.0 90.6 L208.0 92.2 L214.0 93.8 L220.0 95.5 L226.0 97.1 L232.0 98.8 L238.0 100.4 L244.0 102.1 L250.0 103.8 L256.0 105.4 L262.0 107.0 L268.0 108.7 L274.0 110.3 L280.0 112.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M40.0 200.0 L45.0 198.6 L50.0 197.0 L55.0 195.3 L60.0 193.5 L65.0 191.5 L70.0 189.4 L75.0 187.2 L80.0 184.9 L85.0 182.4 L90.0 179.8 L95.0 177.1 L100.0 174.2 L105.0 171.2 L110.0 168.1 L115.0 164.9 L120.0 161.5 L125.0 158.0 L130.0 154.4 L135.0 150.6 L140.0 146.7 L145.0 142.7 L150.0 138.6 L155.0 134.3 L160.0 129.9 L165.0 125.3 L170.0 120.7 L175.0 115.9 L180.0 111.0 L185.0 105.9 L190.0 100.7 L195.0 95.4 L200.0 90.0 L205.0 84.4 L210.0 78.7 L215.0 72.9 L220.0 67.0 L225.0 60.9 L230.0 54.7 L235.0 48.3 L240.0 41.9\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><text x=\"264.0\" y=\"96.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">pile</text><text x=\"216.0\" y=\"37.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">lampe</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,8 W",
+          "misconceptionTag": "phys.gen.fem-lue-en-charge"
+        },
+        {
+          "id": "b",
+          "text": "0,80 W",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "12,5 W",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "2,0 W"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le croisement donne I = 0,40 A et U = 5,0 V. La lampe reçoit 𝒫 = U·I = 5,0 × 0,40 = 2,0 W. 2,8 W utilise la tension à vide de la pile. 0,80 W est la puissance perdue dans la pile, et 12,5 W vient de la division de U par I.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une alimentation idéale de 9,0 V alimente un résistor de puissance maximale 0,50 W. Quelle est la plus petite résistance qui convient, en ohm ?",
+      "answerKey": {
+        "value": 162,
+        "unit": "Ω"
+      },
+      "explanation": "La tension est imposée : 𝒫 = U² / R. Il faut 81 / R ≤ 0,50, donc R ≥ 81 / 0,50 = 162 Ω.",
+      "difficulty": 2
+    }
+  ]
+}
