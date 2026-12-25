@@ -338,3 +338,135 @@ Aristote (−384 ; −322) réfute ces paradoxes en opposant l'infini en acte à
 - Imprécisions : ex. 13 c (limite en 1, peut-être −1) ; act. 21 (lettre b absente) ; act. 7 (tableau dissymétrique : −0,01 à gauche, 0,1 à droite).
 - `[?]` : aucun.
 
+## 2.3 Chapitre 3 — Continuité (manuel 222351, p.41–53)
+
+1ʳᵉ partie, chapitre 3. Plan imprimé (p.41) : « Introduction ; Continuité en un point ; Continuité à gauche, continuité à droite ; Continuité sur un intervalle ». Constaté : Introduction (p.41–42), Cours (p.43–50), Résumé (p.51), Exercices et Problèmes (p.52–53). Pas de page « Math et culture ».
+
+### Introduction / activités préliminaires (p.41–42)
+
+Épigraphe : « La vie n'est bonne qu'à étudier et à enseigner les mathématiques. », attribuée par le manuel à Blaise PASCAL (1623–1662) [attribution douteuse : le mot est d'ordinaire prêté à Siméon Denis Poisson — complément du lecteur, non vérifié ; à ne pas reprendre]. Encadré illustré (sinusoïde, axe v(t)) : « Le courant continu est bien sûr "continu" mais le courant alternatif est aussi "continu" ».
+
+- **Activité 1** (p.41) : f définie sur [0, 2[ par f(x) = x − E[x], où E est la fonction partie entière. a) Montrer que f(x) = x si x ∈ [0, 1[ et f(x) = x − 1 si x ∈ [1, 2[. b) Déterminer lim_{x→1⁻} f(x) et lim_{x→1⁺} f(x). f admet-elle une limite en 1 ? c) Tracer la courbe (C) de f dans un repère (O, i⃗, j⃗). d) La courbe (C) présente-t-elle une « rupture » ou une discontinuité ?
+  - (complément du lecteur) 1 à gauche, 0 à droite ; pas de limite en 1 ; rupture en x = 1 (deux segments parallèles : de (0, 0) à (1, 1) exclu, puis de (1, 0) inclus à (2, 1) exclu).
+- **Activité 2** (p.42) : à tout réel m on associe f_m définie sur ℝ par f_m(x) = x² + m pour x ≤ 1 ; f_m(x) = 3x − m pour x > 1. 1) a) Calculer, en fonction de m, lim_{x→1⁻} f_m(x) et lim_{x→1⁺} f_m(x). b) Montrer qu'il existe une valeur m₀ de m pour laquelle f_{m₀} possède une limite en 1. Comparer cette limite à f_{m₀}(1). 2) a) Tracer les courbes C₁ et C₂ respectivement de f₁ et de f₋₁ dans deux repères différents. b) • La courbe C₁ présente-t-elle une « rupture » ou « discontinuité » ? • La même question pour C₂.
+  - (complément du lecteur) 1 + m et 3 − m ; m₀ = 1, limite 2 = f₁(1) ; C₁ sans rupture ; C₂ : rupture en 1 (0 à gauche, 4 à droite).
+
+### Cours — activités (p.43–50)
+
+**CONTINUITÉ D'UNE FONCTION EN UN POINT** (p.43–44)
+
+- **Activité 3** (p.43) : (C) est la courbe de f définie sur ℝ par f(x) = x|x| + 1. 1) a) À l'aide de (C), quelle conjecture peut-on faire concernant lim_{x→0} f(x) ? b) Comparer cette limite à f(0). 2) Démontrer que f admet une limite en 0 et que cette limite est égale à f(0).
+  - Figure : courbe croissante sans rupture par (−1, 0), (0, 1) à tangente horizontale, (1, 2) : f(x) = 1 − x² pour x ≤ 0, 1 + x² pour x ≥ 0. (complément du lecteur : limite 1 = f(0).)
+- **Activité 4** (p.44) : f définie sur ℝ par f(x) = (x³ − 1)/(x − 1) pour x ≠ 1 ; f(1) = 3. Montrer que f est continue en 1. (complément du lecteur : f(x) = x² + x + 1 pour x ≠ 1, limite 3.)
+- **Activité 5** (p.44) : vrai ou faux, en justifiant : • f admet une limite en x₀ alors f est continue en x₀ • f n'est pas continue en x₀ alors f n'admet pas une limite en x₀ • lim_{x→x₀⁺} f(x) = lim_{x→x₀⁻} f(x) alors f est continue en x₀ • f est continue en x₀ alors f admet une limite en x₀.
+  - (complément du lecteur) faux ; faux ; faux (il faut en plus que la limite commune soit f(x₀)) ; vrai.
+- **Activité 6** (p.44) : f définie sur ℝ par f(x) = (x² + 3x)/x si x ≠ 0 ; f(0) = a, a ∈ ℝ. Montrer qu'il existe une valeur de a pour laquelle f est continue en 0. (complément du lecteur : a = 3.)
+
+**CONTINUITÉ À DROITE, CONTINUITÉ À GAUCHE** (p.44–46)
+
+- **Activité 7** (p.44) : f définie sur ℝ par sa représentation graphique (C). a) f est-elle continue en 2 ? b) Comparer lim_{x→2⁺} f(x) et f(2). c) Comparer lim_{x→2⁻} f(x) et f(2).
+  - Figure : à gauche de 2, arc de parabole décroissant par (−2, 9), (0, 3), aboutissant à (2, 1) ; à droite, demi-droite d'origine le point plein (2, 2) passant par (6, 4) et (10, 6) (lu sur la figure ; compatible avec (1/2)(x − 2)² + 1 et x/2 + 1, non dit par le manuel).
+  - (complément du lecteur) a) non ; b) les deux valent 2 ; c) 1 ≠ 2 : f est continue à droite, non à gauche, en 2.
+- **Activité 8** (p.45) : mêmes questions pour la fonction g dont la représentation graphique est donnée.
+  - Figure : même arc de parabole par (0, 3) jusqu'au point plein (2, 1), puis demi-droite partant de (2, 1) par (6, 3) et (10, 5) (lu sur la figure). (complément du lecteur : g est continue en 2, les deux limites valent g(2) = 1.)
+- **Activité 9** (p.45) : f : x ↦ √(2 − x). a) Déterminer D_f. b) Calculer lim_{x→2⁻} f(x). c) Comparer la valeur trouvée avec f(2). (complément du lecteur : D_f = ]−∞, 2] ; 0 = f(2).)
+- **Activité 10** (p.45) : f définie sur ℝ par f(x) = −2x/|x| si x ≠ 0 ; f(0) = 2. a) Étudier la continuité à droite de f en 0. b) Étudier la continuité à gauche de f en 0. c) f est-elle continue en 0 ?
+  - (complément du lecteur) limite à droite −2 ≠ 2 : non continue à droite ; limite à gauche 2 = f(0) : continue à gauche ; donc non continue en 0.
+- **Activité 11** (p.46) : f définie dans un intervalle ouvert I contenant x₀ ; démontrer la propriété « f est continue en x₀, si et seulement si, f est continue à droite en x₀ et à gauche en x₀ ».
+- **Activité 12** (p.46) : f : x ↦ −3x|x| + 2. a) Étudier la continuité de f à droite et à gauche en 0. b) Que peut-on conclure ? (complément du lecteur : les deux limites valent 2 = f(0), f est continue en 0.)
+
+**CONTINUITÉ SUR UN INTERVALLE** (p.46–50)
+
+- **Activité 13** (p.46) : f : x ↦ 1/√(−x² − x + 2). a) Montrer que f est définie sur l'intervalle I = ]−2, 1[. b) Soit x₀ ∈ ]−2, 1[, calculer lim_{x→x₀} f(x). c) En déduire que f est continue en x₀. (complément du lecteur : −x² − x + 2 = (1 − x)(x + 2) ; limite 1/√(−x₀² − x₀ + 2).)
+- **Activité 14** (p.46) : g : x ↦ √(−x² − x + 2). a) Montrer que g est définie sur l'intervalle fini [−2, 1]. b) Montrer que g est continue sur ]−2, 1[. c) Montrer que g est continue à droite en −2. d) Montrer que g est continue à gauche en 1.
+- **Activité 15** (p.47) : donner la définition d'une fonction continue sur l'intervalle I : a) I = ]a, b] ; b) I = [a, b[ ; c) I = ]−∞, a] ; d) I = [a, +∞[ ; e) I = ℝ.
+  - (complément du lecteur) a) continue sur ]a, b[ et à gauche en b ; b) continue sur ]a, b[ et à droite en a ; c) continue sur ]−∞, a[ et à gauche en a ; d) continue sur ]a, +∞[ et à droite en a ; e) continue en tout réel.
+- **Activité 16** (p.47) : démontrer les propriétés : • La fonction x ↦ ax + b est continue sur ℝ. • La fonction x ↦ √(ax + b) est continue sur son domaine de définition.
+- **Activité 17** (p.47) : domaine de continuité de f : x ↦ −2x² + 3x − 5 ; g : x ↦ (3x − 1)/(x + 3) ; h : x ↦ √(x − 2). (complément du lecteur : ℝ ; ℝ \ {−3} ; [2, +∞[, avec continuité à droite en 2 — voir « Sondage et incertitudes ».)
+- **Activité 18** (p.47) : démontrer, en utilisant les opérations sur les limites, le théorème de la p.48.
+- **Activité 19** (p.48) : domaine de continuité de f : x ↦ (x² − 3x + 6)/(x² − 2x − 3) ; g : x ↦ 1/(x − 1) + √(x² − 4) ; h : x ↦ x + 3 + (x − 2)/|x² − 3x − 4|. (complément du lecteur : ℝ \ {−1, 3} ; ]−∞, −2] ∪ [2, +∞[ (1 n'y est pas) ; ℝ \ {−1, 4}.)
+- **Activité 20** (p.48) : démontrer : • Toute fonction polynôme : x ↦ aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀ est continue sur ℝ. • Toute fonction rationnelle : x ↦ P(x)/Q(x) où P(x) et Q(x) sont deux polynômes, est continue sur son domaine de définition.
+- **Activité 21** (p.48) : f : x ↦ x − 1 + (x + 3)/(x² + x − 2). a) Déterminer le domaine de continuité de f. b) En déduire lim_{x→√2} f(x). (complément du lecteur : ℝ \ {−2, 1} ; f(√2) = √2 − 1 + (√2 + 3)/√2 = 5√2/2.)
+- **Exercice 1** (p.50, sans solution imprimée) : f définie sur ℝ par f(x) = (x² − 1)/(x³ + 1) [condition « si x ≠ −1 » non imprimée] ; f(−1) = a. Déterminer le réel a pour que f soit continue sur ℝ. (complément du lecteur : f(x) = (x − 1)/(x² − x + 1) pour x ≠ −1, a = −2/3.)
+- **Exercice 2** (p.50, sans solution imprimée) : domaine de continuité de f définie sur ℝ par f(x) = x − 1 si x ≥ 1 ; f(x) = x si 0 ≤ x < 1 ; f(x) = √(−x) si x < 0. (complément du lecteur : continue en 0 (valeur 0) ; en 1, limite à gauche 1 ≠ f(1) = 0 ; domaine ℝ \ {1}.)
+
+### Cours — définitions, théorèmes, propriétés à retenir (VERBATIM)
+
+> **Définition** (p.43) — « Soit f une fonction définie sur un intervalle ouvert I de ℝ et x₀ ∈ I. On dit que f est continue en x₀ si et seulement si, f admet une limite en x₀ égale à f(x₀). »
+
+> **Définition** (p.45) — « • Soit f une fonction définie sur un intervalle I = [x₀, x₀ + h[, (h > 0). On dit que f est continue à droite en x₀, si et seulement si, f admet une limite à droite en x₀ et cette limite est égale à f(x₀). • Soit f une fonction définie sur un intervalle I = ]x₀ − h, x₀], (h > 0). On dit que f est continue à gauche en x₀, si et seulement si, f admet une limite à gauche en x₀ et cette limite est égale à f(x₀). »
+
+> **Propriété** (p.46, activité 11, hors encadré, en gras) — « f est continue en x₀, si et seulement si, f est continue à droite en x₀ et à gauche en x₀. »
+
+> **Définition** (p.46) — « Soit f une fonction définie sur un intervalle ouvert I. On dit que f est continue sur I si est [sic : et] seulement si, f est continue en tout point x₀ de I. »
+
+> **Définition** (p.47) — « Soit f une fonction définie sur un intervalle fermé [a, b] ; (a < b). On dit que f est continue sur [a, b] si et seulement si, f est continue sur l'intervalle ouvert ]a, b[, continue à droite en a et continue à gauche en b. »
+
+> **Propriétés** (p.47, activité 16, hors encadré) — « • La fonction x ↦ ax + b est continue sur ℝ. • La fonction x ↦ √(ax + b) est continue sur son domaine de définition »
+
+> **Remarque** (p.47, hors encadré) — « L'ensemble des réels en lesquels une fonction f est continue est appelé domaine de continuité de f et noté D_c. »
+
+> **Théorème** (p.48) — « Soit f et g deux fonctions définies sur un intervalle ouvert I de ℝ et **continues** en x₀ ∈ I. alors on a : • Les fonctions f + g , f × g , |f| sont continues en x₀. • Si g(x₀) ≠ 0, f/g est continue en x₀. • Si f(x) ≥ 0 pour tout x ∈ I, √f est continue en x₀. »
+
+> **Propriétés** (p.48, activité 20, hors encadré) — « • Toute fonction polynôme : x ↦ aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀ est continue sur ℝ. • Toute fonction rationnelle : x ↦ P(x)/Q(x) où P(x) et Q(x) sont deux polynômes, est continue sur son domaine de définition. »
+
+> **Point méthode** (p.48) — « Lorsqu'on sait qu'une fonction f est continue en x₀ (autrement dit: x₀ appartient au domaine de continuité de f) pour déterminer la limite de f en x₀ on remplace x par x₀ dans l'expression de f(x). »
+
+### Exemples et exercices résolus (calculs refaits, exacts)
+
+- **Exercice résolu** (p.49) : f définie sur ℝ par f(x) = (x² + x + 2)/(−2x + 1) si x ≤ 0 ; f(x) = x/(√(x + 1) − 1) si x > 0. Déterminer le domaine de continuité de f.
+  - Solution imprimée : • Si x ≤ 0, f est une fonction rationnelle ; −2x + 1 ne s'annule pas sur ]−∞, 0], donc f est continue sur l'intervalle fermé ]−∞, 0]. • Si x > 0 : x ↦ x est continue sur [ℝ — symbole absent à l'impression] ; √(x + 1) − 1 est continue et ne s'annule pas sur ]0, +∞[ ; f, quotient de deux fonctions continues sur ]0, +∞[ avec un dénominateur qui ne s'annule pas, est continue sur ]0, +∞[. • Continuité à droite en 0 : lim_{x→0⁺} f(x) = lim_{x→0⁺} x/(√(x + 1) − 1) = lim_{x→0⁺} x(√(x + 1) + 1)/(x + 1 − 1) = lim_{x→0⁺} (√(x + 1) + 1) = 2 ; 0 ∈ ]−∞, 0] donc f(0) = (0² + 0 + 2)/(−2×0 + 1) = 2. Ainsi lim_{x→0⁺} f(x) = f(0) et f est continue à droite en 0. **Conclusion : le domaine de continuité de f est ℝ.**
+
+### Activités calculatrice / logiciel
+
+Aucune.
+
+### Résumé du chapitre (p.51, VERBATIM)
+
+> « f est continue en x₀ ⇔ lim_{x→x₀} f(x) = f(x₀) »
+
+> « f est continue à droite en x₀ ⇔ lim_{x→x₀⁺} f(x) = f(x₀) »
+
+> « f est continue à gauche en x₀ ⇔ lim_{x→x₀⁻} f(x) = f(x₀) »
+
+> « Si les fonctions f et g sont continues en x₀ alors les fonctions f + g, f × g, |f| sont continues en x₀, si de plus g(x₀) ≠ 0, f/g est continue en x₀ »
+
+> « Soit f une fonction définie sur un intervalle ouvert I de IR, et soit x₀ ∈ I. Si f est continue en x₀ et pour tout x ∈ I, f(x) ≥ 0 alors la fonction √f est continue en x₀ »
+
+> « • Toute fonction polynôme est continue sur ℝ. • Toute fonction rationnelle est continue sur son domaine de définition »
+
+### Exercices et problèmes (p.52–53) — 18 exercices
+
+- **Ex. 01** (p.52) : vrai ou faux en examinant la représentation graphique de f : a) f est continue sur [a, b] ; b) f est continue sur [a, b] ; c) f est continue sur ]a, b[ ; d) f est continue sur ]a, b].
+  - Figures (lu sur les figures) : a) a = 1, b = 7 : arc de (1, 5) par le sommet (2, 6) jusqu'à (4, 2), puis segment de (4, 2) à (7, 5), sans saut. b) a = 1, b = 7 : arc de (1, −1) par le minimum (2, −2) jusqu'à (4, 2), saut, puis segment de (4, 3) à (7, 5). c) a = 1, b = 4 : courbe en U, tendant vers +∞ près des verticales pointillées x = 1 et x = 4, fond plat vers y ≈ −0,8. d) a = 1, b = 4 : de (1 ; ≈ 1,9) descend jusqu'à l'axe vers x ≈ 2,3, remonte à (4, 2), sans saut.
+- Consigne 02–06 : « Dans les exercices de 2 à 6 justifier la continuité de f en x₀. » **Ex. 02** : f(x) = −3x² + 4x + 2, x₀ = −2. **Ex. 03** : f(x) = (x − 1)/(x + 4), x₀ = 1/2. **Ex. 04** : f(x) = |−x² − x + 6|, x₀ = 2. **Ex. 05** : f(x) = √(x² − 4), x₀ = √5. **Ex. 06** : f(x) = x² − 3 si x ≤ 1 ; −4/(x + 1) si x > 1 ; x₀ = 1. (p.52)
+- Consigne 07–12 : « Dans les exercices de 7 à 12, préciser le domaine de continuité de f. » **Ex. 07** : f(x) = (x³ + 2x² − x + 1)/(2x² − x − 1). **Ex. 08** : f(x) = √(x² − 3x + 2). **Ex. 09** : f(x) = √(x² + 1). **Ex. 10** : f(x) = √|1 − x²|. **Ex. 11** : f(x) = (x + 3)/(|x − 4| − 3x). **Ex. 12** : f(x) = 2x + 1 si x ≥ 1 ; 4x − 1 si 0 ≤ x < 1 ; (x + 1)/(x − 2) si x < 0. (p.52)
+- **Ex. 13** (p.52) : f : [0, 1] → ℝ, x ↦ E(2x). Étudier la continuité de f en 1/2.
+- **Ex. 14** (p.53) : f : [1, 4[ → ℝ, x ↦ x^{E(x)} − xE(x). a) Déterminer f(x) dans chacun des intervalles [1, 2[, [2, 3[ et [3, 4[. b) Déterminer le domaine de continuité de f.
+- **Ex. 15** (p.53) : f : ℝ* → ℝ, x ↦ E(x)/x. a) Étudier la continuité de f en n (n ∈ ℤ*). b) En déduire le domaine de continuité de f.
+- **Ex. 16** (p.53) : f(x) = (x² − 2|x|)/x si x ≠ 0 ; f(0) = a (a ∈ ℝ). a) Étudier la continuité de f en a [sic probable : « en 0 », seul point où la question dépend de a] ; b) déterminer le domaine de continuité de f.
+- **Ex. 17** (p.53) : f(x) = (x² − 4x + 3)/(x² − 9) si x ∈ ℝ − {−3, 3} ; f(3) = a, a ∈ ℝ ; f(−3) = b, b ∈ ℝ. a) Existe-t-il une valeur de a pour laquelle f est continue en 3 ? b) Existe-t-il une valeur de b pour laquelle f est continue en −3 ?
+- **Ex. 18 — Thème d'étude : Équation f(x) = 0** (p.53) : la représentation graphique est celle d'une fonction f définie sur un intervalle fermé [a, b] ; (a < b) vérifiant : • f est continue sur [a, b] • f(a) et f(b) sont de signes contraires. 1) Expliquer pourquoi l'équation f(x) = 0 admet au moins une solution dans ]a, b[. 2) En est-il ainsi si f n'est pas continue sur [a, b] ? Illustrer votre réponse par un graphique.
+  - Figure : a ≈ 2,5 et b = 7 ; courbe partant de (a, ≈ −1), coupant l'axe vers 2,9, maximum d'environ 3 vers x = 3,9, coupant l'axe vers 5, minimum d'environ −1 vers 5,5, coupant l'axe vers 6, terminant à (7, ≈ 3) : trois solutions (lu sur la figure).
+
+### Math et culture
+
+Pas de page « Math et culture » dans ce chapitre.
+
+### Vocabulaire et notations du manuel
+
+- Continue en x₀, continue à droite / à gauche en x₀, continue sur un intervalle (ouvert, fermé), « rupture » ou discontinuité, domaine de continuité D_c, fonction polynôme, fonction rationnelle.
+- lim_{x→x₀⁺}, lim_{x→x₀⁻} ; partie entière E(x), ou E[x] dans l'activité 1 ; f_m fonction dépendant d'un paramètre ; ⇔ dans le résumé ; fonctions f + g, f × g, |f|, f/g, √f ; fonctions par morceaux à accolade (« si » ou « pour »).
+
+### Bornes de scope
+
+- ✅ INCLUS : continuité en un point, à droite, à gauche ; équivalence entre continuité et continuité des deux côtés ; continuité sur un intervalle ouvert, fermé, semi-ouvert ; opérations (somme, produit, quotient, |f|, √f) ; polynômes, rationnelles, √(ax + b) ; domaine de continuité ; paramètre assurant la continuité ; calcul de limite par continuité ; partie entière (exercices) ; idée graphique « f continue et changeant de signe s'annule » (ex. 18, thème d'étude).
+- ⛔ EXCLU : le terme « prolongement par continuité » (la démarche existe avec f(x₀) = a, pas le mot) ; théorème des valeurs intermédiaires énoncé, unicité de la solution, dichotomie ; image d'un intervalle ; continuité d'une composée en général ; continuité de sin et cos (non énoncée) ; dérivabilité.
+
+### Sondage et incertitudes
+
+- Pages 41 à 53 toutes lues sur image ; zoom sur p.52 (quatre figures de l'ex. 01).
+- Erreurs `[sic]` : p.46 (« si est seulement si ») ; p.49 (ℝ absent après « continue sur ») ; p.50 ex. 1 (condition x ≠ −1 absente) ; p.53 ex. 16 a (« en a », probablement « en 0 »).
+- Doute de convention : D_c est défini comme « l'ensemble des réels en lesquels f est continue » (p.47), et la continuité en un point suppose f définie sur un intervalle ouvert contenant ce point (p.43) ; à la lettre, une borne telle que 2 pour √(x − 2) n'est que point de continuité à droite. Or la propriété de l'activité 16 dit √(ax + b) continue sur tout son domaine de définition : les réponses du lecteur incluent donc les bornes. Même question pour act. 19 (g) et ex. 08.
+- Attribution de l'épigraphe à Pascal : douteuse (voir plus haut).
+- `[?]` : aucun.
