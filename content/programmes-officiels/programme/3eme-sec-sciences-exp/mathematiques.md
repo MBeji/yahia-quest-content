@@ -638,11 +638,13 @@ Les réponses marquées (complément du lecteur) ne sont pas imprimées dans le 
 **QCM** « Cocher la réponse exacte. »
 
 1. C_f, C_g et C_k, courbes de f, g et k : « Une seulement parmi ces fonctions est discontinue en a, laquelle ? » C_f : courbe d'un
-   seul trait passant au-dessus de a ; C_g : arc qui monte jusqu'à a puis saut vers le bas et nouvel arc ; C_k : ligne brisée d'un
+   seul trait, sous l'axe des abscisses en a ; C_g : arc qui monte jusqu'à a puis saut vers le bas et nouvel arc
+   (les deux extrémités en a sont tracées exclues [sic, tracé : g(a) n'est pas marqué]) ; C_k : ligne brisée d'un
    seul trait, sommet en a. ☐ f ☐ g ☐ h [sic : k]. → **g**.
 2. f : x ↦ √(2x + 1) est continue en ☐ 0 ☐ −2 ☐ −1/2. → **0** (non définie en −2 ; en −1/2, seulement continue à droite).
 3. Courbe (lu sur la figure) : à gauche de −1, demi-droite montante vers (−1, 1), **exclu** ; à partir de −1, arc de parabole partant
-   du point plein (−1, 2), minimum (0, 1). f est continue ☐ en −1 ☐ à droite en −1 ☐ à gauche en −1. → **à droite en −1**.
+   du point plein (−1, 2), minimum (0, 1) ; l'arc imprimé déborde un peu à gauche de −1 [sic, tracé : il doit s'arrêter au point
+   (−1, 2), sinon C_f n'est pas la courbe d'une fonction]. f est continue ☐ en −1 ☐ à droite en −1 ☐ à gauche en −1. → **à droite en −1**.
 4. L'équation 4√(x + 1) − x² − 3 = 0 possède une solution dans ☐ [0, 1] ☐ [−1, 0] ☐ [2, 3]. → **[−1, 0]** (valeurs −4 en −1 et 1
    en 0 ; solution ≈ −0.38 ; l'autre solution, ≈ 1.97, est hors des intervalles proposés).
 5. E : x ↦ E(x) est continue sur ☐ [1, 2[ ☐ [1, 2] ☐ ]1, 2]. → **[1, 2[**.
@@ -774,7 +776,8 @@ Les réponses marquées (complément du lecteur) ne sont pas imprimées dans le 
 - **Erreurs de la source** : p.21 « Quelque fois » [sic : Quelquefois] ; p.25 numérotation 1, 2 reprise au lieu de 3, 4 [sic] ; p.27
   « on on considère », « lorsque que » [sic : mots répétés] ; **p.30 Act. 1** : {f(x) ; −0.5 ≤ x et x ≠ 2} est égal à [0, +∞[, car
   f(0) = f(2) = 1 : aucun des trois ensembles n'est « pas un intervalle » [sic ; correction plausible, complément du lecteur : 0.5 ≤ x,
-  qui donne [0, +∞[\{1}] ; p.31 Act. 3 « la solution de l'équation (E) » [sic : deux solutions] ; p.33 QCM 1, option « h » [sic : k] ;
+  qui donne [0, +∞[\{1}] ; p.31 Act. 3 « la solution de l'équation (E) » [sic : deux solutions] ; p.33 QCM 1, option « h » [sic : k] et les
+  deux extrémités de C_g exclues en a ; p.33 QCM 3, arc prolongé à gauche de −1 [sic, tracé] ;
   p.34 « donner encadrement » [sic : donner un encadrement] ; p.37 Ex. 19 f « définie sur ℝ » [sic : sur [0, +∞[] et question « 1. »
   imprimée deux fois ; p.37 Ex. 20 « valeur rapprochée » [sic : approchée] ; p.38 titres de colonnes annoncés en ligne 2 (A2…F2), alors
   que la capture les montre en ligne 3 [sic] ; p.39 « infirme variation » [sic : infime].
@@ -945,7 +948,7 @@ Les réponses marquées (complément du lecteur) ne sont pas imprimées dans le 
 2. f et g continues sur ℝ, f(2) = g(2) = −1, lim_{x→2} (f/g)(x) = ☐ 1 ☐ −1 ☐ −2. → **1**.
 3. f continue sur ℝ, f(2) = 0, lim_{x→2} f(x)(x¹⁰⁰ + 4) = ☐ 4 ☐ 2¹⁰⁰ + 4 ☐ 0. → **0**.
 4. lim_{x→0} (x²⁰⁰⁶ + 1)/(x + 1)²⁰⁰⁵ = ☐ 0 ☐ 2006 ☐ 1. → **1**.
-5. Courbe (même figure que le QCM 3 du chapitre 2, p.33) : segment montant vers (−1, 1), exclu ; arc à partir du point plein (−1, 2),
+5. Courbe (figure du QCM 3 du chapitre 2, p.33, ici sans débordement de l'arc à gauche de −1) : segment montant vers (−1, 1), exclu ; arc à partir du point plein (−1, 2),
    minimum (0, 1). Graphiquement lim_{x→−1⁺} f(x) = ☐ 1 ☐ 2 ☐ 1.5. → **2**.
 
 **VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. »
@@ -1400,8 +1403,8 @@ chapitre : toutes les réponses données ci-dessous sont des compléments du lec
 > **Définition** (p.72) — « Soit f une fonction et C_f sa courbe représentative dans un repère (O, i⃗, j⃗). Lorsque
 > lim_{x→+∞} (f(x) − (αx + β)) = 0, on dit que la droite d'équation y = αx + β est une asymptote oblique à la courbe
 > C_f de f au voisinage de +∞. Lorsque lim_{x→−∞} (f(x) − (αx + β)) = 0, on dit que la droite d'équation
-> y = αx + β est une asymptote oblique à la courbe C_f au voisinage de −∞. » (Schémas : les étiquettes portent
-> « ax + b » au lieu de « αx + β », et le second schéma, en −∞, porte « x → +∞ » [sic].)
+> y = αx + β est une asymptote oblique à la courbe C_f au voisinage de −∞. » (Schémas : la droite est bien
+> étiquetée « y = αx + β », mais la limite y est écrite avec « ax + b », et le second schéma, en −∞, porte « x → +∞ » [sic].)
 
 > **Courbe asymptote** (p.74, dans la Situation 2) — « On dit que C' est asymptote à C au voisinage de +∞. On dit
 > aussi que la fonction g est une approximation de f au voisinage de +∞. » (lorsque la distance MN tend vers
