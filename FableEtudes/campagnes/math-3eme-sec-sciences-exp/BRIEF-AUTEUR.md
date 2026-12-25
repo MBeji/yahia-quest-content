@@ -84,3 +84,8 @@ Notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées
 20. Une explication ne cite jamais un rang (« la troisième »), même celui d'une fonction ou d'une expression de l'énoncé.
 21. L'énoncé ne livre pas la valeur critique (« avec m ≠ −4 ») et n'exclut pas un distracteur par sa forme (pluriel, format).
 22. Figure : aucun tracé ne passe sous une étiquette ou une graduation ; toute légende décrit ce qui est dessiné.
+
+## Notation des angles de vecteurs et des figures (ch.11 à 17)
+- **Angle de deux vecteurs : à la virgule, comme le manuel** : (u⃗, v⃗), (AB⃗, AC⃗). Le point-virgule reste pour les couples de
+  nombres, les coordonnées et les intervalles : M(x ; y), u⃗(x ; y), [a ; b].
+- Dans une figure SVG, la flèche d'un vecteur se dessine (trait et pointe) : le caractère combinant s'affiche en carré.
