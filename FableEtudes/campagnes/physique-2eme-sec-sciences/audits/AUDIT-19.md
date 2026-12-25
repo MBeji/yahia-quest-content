@@ -53,7 +53,7 @@ Explication : « V = 10 m·s⁻¹. L'angle entre le déplacement et le poids vau
 - **m3 — 04-defi n° 3, option d** : 750 est l'énergie en joules (600 / 0,80), pas une unité oubliée. Étiquette `phys.ener.puissance-energie-confondues`.
 
 ### Cours et résumé
-- **m4 — somme des travaux nulle** : règle juste, mais sans sa raison. « […] subit des forces qui se compensent (principe d'inertie). Tous ses points font le même déplacement AB⃗ : la somme des travaux est celui d'une force totale nulle, elle est donc **nulle**. » Ajoutée au résumé, car quatre questions s'en servent.
+- **m4 — somme des travaux nulle** : règle juste, mais sans sa raison. « […] subit des forces qui se compensent (principe d'inertie). Tous ses points font le même déplacement AB⃗ : la somme de leurs travaux est le travail d'une force totale nulle, elle est donc **nulle**. » Ajoutée au résumé, car plusieurs questions s'en servent (boss n° 2, défis n° 1, 2 et 5).
 - **m5 — frottements** : « ne sont pas une force constante » contredit l'exemple qui suit, où la formule est appliquée. « […] sur un chemin courbe, leur direction change avec le mouvement. On retient surtout leur **signe**. »
 - **m6 — angle θ_m « par rapport à la verticale »** : vrai seulement si le support est horizontal ; le mot est ajouté.
 - **m7 — frottement de l'air ou de l'eau** : négatif si le fluide est « au repos » ; ajouté, comme dans le piège voisin.
@@ -87,5 +87,5 @@ Hors M4 et M5 (et les données de m10), rien d'identique ni de seulement re-chif
 
 ## Contrôles sur la copie corrigée
 - `content:check`, `check-figures`, débordement de texte (0 sur 7 figures), prettier : verts. `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/16, positions 4-4-4-4, 0 paire proche, 0 gabarit avec les chapitres 01 à 18.
-- `content:qa:strict` : QA_RESULTAT
+- `content:qa:strict` : 0 erreur, aucun avertissement sur le sujet.
 - Les 7 SVG ont été rendus et regardés avant et après correction. Aucune balise HTML hors SVG.
