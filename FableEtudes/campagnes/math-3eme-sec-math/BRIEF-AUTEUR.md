@@ -34,8 +34,14 @@ manuel. Un résultat que le manuel admet est annoncé « admis ».
 - **Cours** : 5 à 8 notions, chacune au patron : ancrer (situation et question) → nommer (`::: definition`, `propriete`, `theoreme`)
   → voir (figure SVG vraie quand c'est visuel) → `::: exemple` résolu → `> ⚠️ Piège classique` → `::: retenir` → `::: verifie`.
   Couvre TOUS les encadrés du manuel de ton chapitre, avec leurs hypothèses exactes (intervalle ouvert, a ≠ 0, plan orienté…).
-- **Étiquettes d'erreur** (`misconceptionTag` sur les distracteurs) : seulement des ids existants, liste filtrée
-  `/tmp/claude-0/s/076569942386/scratchpad/tags-math.tsv` (id, libellé ; `grep` par mot-clé). Pas d'id adapté ⇒ pas d'étiquette.
+- **Étiquettes d'erreur** (`misconceptionTag` sur les distracteurs) : d'abord les ids existants, liste filtrée
+  `/tmp/claude-0/s/076569942386/scratchpad/tags-math.tsv` (id, libellé ; `grep` par mot-clé), et celles des chapitres frères dans
+  `FableEtudes/campagnes/math-3eme-sec-math/etiquettes/*.json`. Le registre n'a presque rien en analyse, trigonométrie, complexes,
+  arithmétique : tu peux en créer **4 à 6** pour ton chapitre, sans toucher `content/misconceptions.json` : écris-les dans
+  `etiquettes/NN.json`, au format `{"math.<domaine>.<erreur-en-kebab>": {"subject": "math", "labels": {"fr": "Tu …", "en": "You …",
+  "ar": "…"}}}` (domaines : `ana`, `trig`, `cplx`, `arith`, `suites`, `prob`, `stat`, `vec`, `esp`, `geo`). Une étiquette = une erreur
+  précise, en une phrase, avec la bonne règle. L'orchestrateur les fusionne ; en attendant, « not declared » sur tes propres ids
+  n'est pas une erreur. Un distracteur sans étiquette juste n'en porte pas.
 
 ## Règle de longueur, dès l'écriture
 
