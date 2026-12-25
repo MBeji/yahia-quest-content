@@ -1,0 +1,164 @@
+{
+  "title": "⭐ Pratique : Arcs et angles orientés",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un cercle trigonométrique, mes A͡B ≡ −7π/9 [2π]. La longueur de l'arc géométrique associé à l'arc orienté A͡B s'écrit kπ/9. Calculer k.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "La longueur est la mesure de A͡B située dans [0, 2π[ : −7π/9 + 2π = 11π/9, donc k = 11.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un cercle trigonométrique, le point M est tel que mes A͡M ≡ 22π/3 [2π]. Laquelle de ces valeurs est aussi une mesure de A͡M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4π/3"
+        },
+        {
+          "id": "b",
+          "text": "−2π/3"
+        },
+        {
+          "id": "c",
+          "text": "π/3",
+          "misconceptionTag": "math.trig.reduction-par-multiple-impair-de-pi"
+        },
+        {
+          "id": "d",
+          "text": "5π/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "22π/3 − 8π = −2π/3. Les autres valeurs ne diffèrent pas de 22π/3 d'un multiple de 2π.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ABC est un triangle équilatéral du plan orienté tel que (AB⃗, AC⃗) ≡ π/3 [2π]. Quelle est la mesure principale de (AB⃗, BC⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3",
+          "misconceptionTag": "math.trig.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "b",
+          "text": "−π/3"
+        },
+        {
+          "id": "c",
+          "text": "2π/3"
+        },
+        {
+          "id": "d",
+          "text": "−2π/3",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le triangle tourne dans le sens direct : (BC⃗, BA⃗) ≡ π/3, donc (BA⃗, BC⃗) ≡ −π/3. Puis AB⃗ = −BA⃗, d'où (AB⃗, BC⃗) ≡ π − π/3 = 2π/3.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le plan orienté, (u⃗, v⃗) ≡ π/7 [2π]. Associe à chaque angle orienté sa mesure principale.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(v⃗, u⃗)"
+        },
+        {
+          "id": "l2",
+          "text": "(u⃗, −v⃗)"
+        },
+        {
+          "id": "l3",
+          "text": "(−u⃗, −v⃗)"
+        },
+        {
+          "id": "l4",
+          "text": "(−v⃗, u⃗)"
+        },
+        {
+          "id": "r1",
+          "text": "−6π/7"
+        },
+        {
+          "id": "r2",
+          "text": "6π/7"
+        },
+        {
+          "id": "r3",
+          "text": "−π/7"
+        },
+        {
+          "id": "r4",
+          "text": "π/7"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "(v⃗, u⃗) ≡ −π/7. (u⃗, −v⃗) ≡ π + π/7. Deux signes moins ne changent rien. (−v⃗, u⃗) ≡ π − π/7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, une symétrie axiale envoie les points distincts A, B, C sur A′, B′, C′. On sait que (AB⃗, AC⃗) ≡ 2π/9 [2π]. Quelle est la mesure principale de (A′C′⃗, A′B′⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2π/9",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "b",
+          "text": "7π/9"
+        },
+        {
+          "id": "c",
+          "text": "−7π/9"
+        },
+        {
+          "id": "d",
+          "text": "2π/9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La symétrie donne (A′B′⃗, A′C′⃗) ≡ −2π/9. Dans l'autre ordre, le signe change encore : (A′C′⃗, A′B′⃗) ≡ 2π/9.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un carré de côté 3 du plan orienté, avec (AB⃗, AD⃗) ≡ π/2 [2π]. Calculer dét(AD⃗, AB⃗).",
+      "answerKey": {
+        "value": -9
+      },
+      "explanation": "Le vecteur AD⃗ tourné de +π/2 est le vecteur u′⃗ = −AB⃗. Donc dét(AD⃗, AB⃗) = AB⃗.(−AB⃗) = −9.",
+      "difficulty": 2
+    }
+  ]
+}

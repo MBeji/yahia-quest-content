@@ -17,8 +17,8 @@ La **fréquence** d'un événement est le nombre de fois où il se réalise, div
 
 Quand on répète beaucoup l'épreuve, la fréquence d'un événement tend à se stabiliser. La valeur observée sert alors d'estimation de ses chances.
 
-::: figure Simulation de 1500 lancers : la fréquence varie fort au début, puis reste près de 0,36 (droite en pointillés)
-<svg viewBox="0 0 340 222"><title>Fréquence de « pointe en l'air » en fonction du nombre de lancers d'une punaise</title><path d="M50 134.3 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 88.6 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 42.9 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 180 H316 M50 180 V14" fill="none" stroke="#0f172a" stroke-width="1.8"/><text x="44" y="184.0" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,2</text><text x="44" y="138.3" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,3</text><text x="44" y="92.6" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,4</text><text x="44" y="46.9" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,5</text><text x="50.0" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0</text><text x="136.7" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">500</text><text x="223.3" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1000</text><text x="310.0" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1500</text><path d="M50 106.9 H312" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><path d="M58.7 79.4 L67.3 79.4 L76.0 85.5 L84.7 95.4 L93.3 88.6 L102.0 90.1 L110.7 92.5 L119.3 95.4 L128.0 95.7 L136.7 104.1 L145.3 103.5 L154.0 103.0 L162.7 105.5 L171.3 105.6 L180.0 103.2 L188.7 105.7 L197.3 106.9 L206.0 107.9 L214.7 106.9 L223.3 106.9 L232.0 107.3 L240.7 109.4 L249.3 109.6 L258.0 108.8 L266.7 108.7 L275.3 108.3 L284.0 108.6 L292.7 108.2 L301.3 109.4 L310.0 109.0" fill="none" stroke="#0f6e56" stroke-width="2"/><text x="312" y="132.9" font-size="12" text-anchor="end" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,36</text><text x="180" y="214" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">nombre de lancers</text><text x="56" y="14" font-size="11" text-anchor="start" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">fréquence</text></svg>
+::: figure Simulation à l'ordinateur de 1500 lancers, programmée avec 0,36 de chances pour « pointe en l'air » (pointillés) : la fréquence s'en écarte au début, puis reste proche
+<svg viewBox="0 0 340 222"><title>Fréquence de « pointe en l'air » en fonction du nombre de lancers d'une punaise</title><path d="M50 134.3 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 88.6 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 42.9 H312" fill="none" stroke="#94a3b8" stroke-width="0.8"/><path d="M50 180 H316 M50 180 V14" fill="none" stroke="#0f172a" stroke-width="1.8"/><text x="44" y="184.0" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,2</text><text x="44" y="138.3" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,3</text><text x="44" y="92.6" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,4</text><text x="44" y="46.9" font-size="11" text-anchor="end" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,5</text><text x="50.0" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0</text><text x="136.7" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">500</text><text x="223.3" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1000</text><text x="310.0" y="194" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">1500</text><path d="M50 106.9 H312" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><path d="M58.7 79.4 L67.3 79.4 L76.0 85.5 L84.7 95.4 L93.3 88.6 L102.0 90.1 L110.7 92.5 L119.3 95.4 L128.0 95.7 L136.7 104.1 L145.3 103.5 L154.0 103.0 L162.7 105.5 L171.3 105.6 L180.0 103.2 L188.7 105.7 L197.3 106.9 L206.0 107.9 L214.7 106.9 L223.3 106.9 L232.0 107.3 L240.7 109.4 L249.3 109.6 L258.0 108.8 L266.7 108.7 L275.3 108.3 L284.0 108.6 L292.7 108.2 L301.3 109.4 L310.0 109.0" fill="none" stroke="#0f6e56" stroke-width="2"/><text x="312" y="100" font-size="12" text-anchor="end" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0,36</text><text x="180" y="214" font-size="11" text-anchor="middle" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">nombre de lancers</text><text x="56" y="14" font-size="11" text-anchor="start" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">fréquence</text></svg>
 :::
 
 ::: exemple Décrire avec des ensembles
@@ -123,21 +123,24 @@ On tire au hasard des boules indiscernables au toucher. Toutes les issues ont la
 Faut-il encore connaître chaque probabilité ?
 
 ::: propriete
-Si toutes les issues ont la même probabilité, on est en **équiprobabilité**. Avec card E = N :
+Si toutes les issues ont la même probabilité, on est en **équiprobabilité**. Avec card E = N, où **card E** est le nombre d'éléments de E :
 - chaque événement élémentaire a la probabilité 1/N ;
 - p(A) = card A / card E.
 :::
 
-**Pour compter les tirages de p objets parmi n** (rappel de dénombrement) :
-- tirage **simultané** : Cₙᵖ = n!/(p!(n − p)!) ;
-- tirages successifs **sans remise**, ordre compté : n(n − 1)…(n − p + 1) ;
-- tirages successifs **avec remise**, ordre compté : nᵖ.
+**Pour compter les tirages**, voici trois formules. Tu les démontreras au chapitre de dénombrement ; ici, tu les utilises. On tire p objets parmi n (p est ici un nombre d'objets) :
+
+- tirages successifs **avec remise**, ordre compté : nᵖ ;
+- tirages successifs **sans remise**, ordre compté : n(n − 1)…(n − p + 1), soit p facteurs ;
+- tirage **simultané** : Cₙᵖ = n!/(p!(n − p)!), où n! = 1 × 2 × … × n (« factorielle n »).
+
+En pratique, C₉³ = (9 × 8 × 7)/(3 × 2 × 1) = 84 : trois facteurs en haut, 3! en bas.
 
 ::: exemple Trois boules d'un coup
 
 Un sac contient 4 boules blanches et 5 noires. On en tire 3 simultanément.
 1. card E = C₉³ = 84.
-2. A « trois noires » : card A = C₅³ = 10.
+2. A « trois noires » : card A = C₅³ = (5 × 4 × 3)/6 = 10.
 3. p(A) = 10/84 = 5/42.
 
 :::
@@ -148,12 +151,12 @@ Un sac contient 4 boules blanches et 5 noires. On en tire 3 simultanément.
 En équiprobabilité : cas favorables sur cas possibles, comptés de la même manière.
 :::
 
-::: verifie À toi : un double
-On lance deux dés équilibrés. Quelle est la probabilité d'obtenir deux fois le même chiffre ?
+::: verifie À toi : comparer deux dés
+On lance un dé rouge et un dé vert, équilibrés. Quelle est la probabilité que le rouge donne un chiffre plus grand que le vert ?
 
 ---
 
-6 issues favorables sur 36 : la probabilité est 1/6.
+Sur 36 issues, 6 donnent deux chiffres égaux. Le rouge l'emporte dans la moitié des 30 autres : 15/36 = 5/12.
 :::
 
 ## 🌳 Épreuves successives indépendantes
@@ -217,12 +220,12 @@ Comment calculer la probabilité d'obtenir au moins un 6, sans dessiner les 216 
 Au moins une fois : un moins la probabilité de « jamais ».
 :::
 
-::: verifie À toi : deux pièces
-On lance deux pièces équilibrées. Quelle est la probabilité d'au moins une face ?
+::: verifie À toi : trois pièces
+On lance trois pièces équilibrées. Quelle est la probabilité d'au moins une face ?
 
 ---
 
-1 − 1/2 × 1/2 = 3/4.
+1 − 1/2 × 1/2 × 1/2 = 7/8.
 :::
 
 ## 🧺 Épreuves successives dépendantes
@@ -234,12 +237,16 @@ La composition change. La seconde probabilité reste-t-elle la même ?
 Les épreuves sont **dépendantes** quand la réalisation d'un événement influe sur la suite. Soit p₁ la probabilité de A₁, p₂ celle de A₂ quand A₁ est réalisé, …, pₙ celle de Aₙ quand A₁, …, Aₙ₋₁ sont **tous** réalisés. La probabilité que A₁, …, Aₙ se réalisent successivement est p₁ × p₂ × … × pₙ (admis).
 :::
 
+::: figure Urne de 4 boules rouges (R) et 3 vertes (V), tirées sans remise : au second tirage, les probabilités dépendent de la première boule
+<svg viewBox="0 0 300 216"><title>Arbre de deux tirages sans remise dans une urne de 4 boules rouges et 3 vertes</title><path d="M24 108 L130 56" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M24 108 L130 160" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M150 56 L252 30" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M150 56 L252 82" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M150 160 L252 134" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M150 160 L252 186" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="24" cy="108" r="3.5" fill="#0f172a"/><text x="140" y="61" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R</text><text x="140" y="165" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">V</text><text x="262" y="35" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R</text><text x="262" y="87" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">V</text><text x="262" y="139" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">R</text><text x="262" y="191" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">V</text><text x="68" y="73" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4/7</text><text x="68" y="152" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">3/7</text><text x="194" y="32" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">3/6</text><text x="194" y="86" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">3/6</text><text x="194" y="136" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4/6</text><text x="194" y="190" font-size="12" text-anchor="middle" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2/6</text></svg>
+:::
+
 ::: exemple Deux boules sans remise
 
-Une urne contient 3 boules rouges et 5 vertes.
-1. Deux rouges : 3/8 × 2/7 = 3/28.
+Une urne contient 4 boules rouges et 3 vertes.
+1. Deux rouges : 4/7 × 3/6 = 2/7.
 2. Une de chaque couleur : rouge puis verte, ou verte puis rouge.
-3. p = 3/8 × 5/7 + 5/8 × 3/7 = 15/28.
+3. p = 4/7 × 3/6 + 3/7 × 4/6 = 4/7.
 
 :::
 
@@ -254,5 +261,5 @@ Dans la même urne, tirées sans remise, quelle est la probabilité de deux vert
 
 ---
 
-5/8 × 4/7 = 5/14.
+3/7 × 2/6 = 1/7.
 :::
