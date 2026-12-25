@@ -69,3 +69,5 @@ Toute notation employée dans une question (« // », indices, symboles) est pr�
 **Pas de LaTeX non plus**, même entre `$$ … $$` : `U_{AB}`, `I^2`, `\frac` s’affichent tels quels. Écrire `U_AB`, `I²`, `U² / R`.
 
 **Étiquette existante : lis son libellé avant de l'employer.** L'élève le voit. Un libellé qui cite une notion hors du programme (`ΣF⃗ = m·a⃗`, théorème du centre d'inertie, ½·m·v², m·g·h…) ne s'emploie pas : prends-en une autre, crées-en une, ou n'en mets pas. Peu d'étiquettes neuves, chacune utile à au moins deux distracteurs.
+
+**Chapitre qualitatif : aucune question ne se résout en relisant une seule phrase du cours.** (Ch. 16 : 7 questions sur 29 remplacées pour cela.) Situation neuve, deux étapes, tableau ou graphe à exploiter, donnée à trier. Une question dont les unités donnent la clé (mJ contre MJ) ne vaut rien non plus.
