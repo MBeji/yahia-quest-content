@@ -8,13 +8,13 @@ This session is for Arts students. You read a short story, **Later**, by **Micha
 
 A story cut into parts asks a question at every cut: what is this new part **doing** that the last one did not?
 
-**The story in brief.** **A** — John Carmody stands at his living-room window on a Tuesday afternoon; his life has fallen apart, and all he can remember is something small his little girl said a few weeks before. **B** — one evening he has brought home an important report; his daughter Marge asks him to read her a story, and he puts her off until later. **C** — back on the Tuesday, he picks up her book and reads it. **D** — his wife stands at the door, dressed for Marge's funeral, while he goes on reading.
+**The story in brief.** **A** — John Carmody stands at his living-room window on a Tuesday afternoon; his life has fallen apart, and all he can remember is something small his little girl said a few weeks before. **B** — one evening he has brought home an important report; his daughter Marge asks him to read her a story, and he puts her off until later. **C** — back on the Tuesday, he remembers her shy touch on his hand, picks up her book and reads it. **D** — his wife stands at the door, dressed for Marge's funeral, while he goes on reading.
 
 ::: definition
 A **heading** of a narrative names the work a part does: **setting the scene**, **introducing the main characters and setting events in motion**, **focusing on the story**, **developing the drama**, **concluding**.
 :::
 
-The book prints **five** headings and only **four** lettered spaces. The teacher's guide gives: A = setting the scene · B = introducing the characters and setting events in motion · C = focus on the story · D = development of the drama. It gives "Conclusion" to a fifth space, E, which your book does not print.
+The book prints **five** headings and only **four** lettered spaces. The teacher's guide gives: A = setting the scene · B = introducing the characters and setting events in motion · C = focus on the story · D = development of the drama. It gives "Conclusion" to a fifth space, E, which your book does not print. So in your book one heading is left over: use the four that the guide gives, and do not force "Conclusion" into a space.
 
 ::: exemple
 Why is **A** "setting the scene"?
@@ -32,7 +32,7 @@ Part B opens with "That particular night". What tells you that the story has mov
 
 ---
 
-"That particular night" points to one evening in the past, not to the Tuesday of part A; the past perfect that follows (_had brought home_) places us inside that earlier evening.
+"That particular night" points to one evening in the past, not to the Tuesday of part A; the past perfect (_had brought home_) confirms that the story has gone back to something earlier.
 :::
 
 ## 👨‍👧 2. Who, when and where
@@ -102,10 +102,12 @@ The lesson lists statements that are false and asks you to say why. Correct each
 
 :::
 
+"Carmody read a fairy tale to his daughter" is false too: while she was alive he kept putting it off, and he opens the book only on the day of her funeral.
+
 > ⚠️ **Common mistake**: taking a word printed near a name as true of that person. Check **what** the adjective describes.
 
 ::: verifie
-Marge's playthings are now piled on a corner table, picked up from the floor where she had left them. Why does this small detail weigh so much?
+Someone has tidied Marge's toys away onto a small table. Why does this detail weigh so much?
 
 ---
 
@@ -194,6 +196,8 @@ A **reporting verb** reports the words and tells what the speaker was **doing** 
 | **invite** | offer a chance to come or take part |
 | **remind** | stop someone forgetting             |
 
+_Ask_ has a second pattern, from the entrance check: to report a yes/no **question**, use **ask + person + if** + statement order (_She asked him if he would come_).
+
 ::: exemple
 Report _"Will you read me a story in it?"_
 
@@ -203,6 +207,8 @@ Report _"Will you read me a story in it?"_
 4. **Move the pronouns**: _me_ → **her**. Result: _She asked her father to read her a story in it._
 
 :::
+
+So _"Look, Daddy."_ becomes _Marge **asked her father to look** at her book._ _Invited him to look_ is possible too: she is offering to share something. The teacher's guide prints no key for these four sentences, so another verb is right if it fits what the speaker wants.
 
 ::: propriete
 **verb + person + to + base verb** · negative: **verb + person + not to + base verb**. _"Don't be late," she said to him._ → _She warned him **not to** be late._ For a fact, _warn_ and _remind_ also take **that**: _He reminded us **that** the shop closed at six._
