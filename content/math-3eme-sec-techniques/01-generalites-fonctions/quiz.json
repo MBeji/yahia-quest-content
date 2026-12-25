@@ -2,28 +2,28 @@
   "title": "Compréhension ⭐ : Fiche signalétique d’une fonction",
   "questions": [
     {
-      "prompt": "La fonction f est définie par f(x) = 1/(x² + 2x). Quel est son ensemble de définition ?",
+      "prompt": "Laquelle de ces fonctions a pour ensemble de définition ℝ \\ {−2, 0} ?",
       "options": [
         {
           "id": "a",
-          "text": "ℝ \\ {−2}",
+          "text": "x ↦ 1/(x + 2)",
           "misconceptionTag": "math.fn.domaine-condition-oubliee"
         },
         {
           "id": "b",
-          "text": "]0, +∞["
+          "text": "x ↦ 1/(x² − 2x)"
         },
         {
           "id": "c",
-          "text": "ℝ \\ {−2, 0}"
+          "text": "x ↦ 1/(x² + 2x)"
         },
         {
           "id": "d",
-          "text": "ℝ \\ {0, 2}"
+          "text": "x ↦ 1/√(x² + 2x)"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(x) existe quand x² + 2x = x(x + 2) ≠ 0, soit x ≠ 0 et x ≠ −2. D_f = ℝ \\ {−2, 0}. Retirer seulement −2 oublie le facteur x.",
+      "explanation": "x² + 2x = x(x + 2) s’annule en 0 et en −2 : x ↦ 1/(x² + 2x) existe partout ailleurs. 1/(x + 2) n’interdit que −2 ; x² − 2x s’annule en 0 et en 2 ; la racine au dénominateur exige en plus x² + 2x > 0, donc exclut tout [−2, 0].",
       "difficulty": 1
     },
     {
@@ -82,7 +82,8 @@
       "options": [
         {
           "id": "a",
-          "text": "f a un maximum local en 1"
+          "text": "f a un maximum local en 6",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
         },
         {
           "id": "b",
@@ -96,11 +97,10 @@
         },
         {
           "id": "d",
-          "text": "f a un maximum local en 6",
-          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+          "text": "f a un maximum local en 1"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "Autour de 1, f monte puis descend : f(1) = 7 est un maximum local. Il n’est pas absolu, car f(6) = 9 > 7. Les nombres −2 et 6 sont des extrémités : aucun intervalle ouvert du domaine ne les contient.",
       "difficulty": 2
     },
