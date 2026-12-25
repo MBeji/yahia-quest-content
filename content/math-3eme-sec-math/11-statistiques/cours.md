@@ -292,9 +292,10 @@ Peut-on prévoir Y quand on connaît X ?
 ::: definition
 On obtient une **série double** (X, Y) quand les deux caractères sont observés en même temps sur une même population.
 La **distribution marginale** de X est la distribution des seules valeurs de X ; celle de Y se définit de même. Dans un tableau à double entrée, on les lit avec les totaux.
-Par exemple, 60 élèves sont classés selon leur club et leur transport. Échecs : 8 à pied, 12 en bus. Théâtre : 15 à pied, 25 en bus. La distribution marginale du transport est : 23 à pied, 37 en bus.
 Le **nuage de points** est l'ensemble des points M(x, y), et le **point moyen** est G(X̄, Ȳ).
 :::
+
+Par exemple, 60 élèves sont classés selon leur club et leur transport. Échecs : 8 à pied, 12 en bus. Théâtre : 15 à pied, 25 en bus. La distribution marginale du transport est : 23 à pied, 37 en bus.
 
 ::: propriete
 On partage le nuage en deux parties contenant à peu près le même nombre de points, de points moyens G₁ et G₂. La droite (G₁G₂) passe par G et définit un **ajustement affine** du nuage (admis).

@@ -6,7 +6,8 @@ Tu vas donner un nombre aux chances d'un événement, puis le calculer : avec un
 
 ## 📈 Une expérience aléatoire et ses fréquences
 
-Une punaise lancée retombe la pointe en l'air ou sur le côté. Peux-tu prévoir le prochain lancer ? Et les mille suivants ?
+Une punaise lancée retombe la pointe en l'air ou sur le côté.
+Peux-tu prévoir le prochain lancer ? Et les mille suivants ?
 
 ::: definition
 Une **expérience aléatoire** (ou épreuve) est une expérience dont on ne peut pas prévoir le résultat. Un résultat est une **issue**. L'ensemble des issues est l'**univers** E. Un **événement** est une partie de E ; s'il contient une seule issue, il est **élémentaire**.
@@ -45,7 +46,8 @@ On lance un dé cubique. Quel est le contraire de « obtenir au moins 5 » ?
 
 ## ⚖️ Une probabilité sur un ensemble fini
 
-Un dé à quatre faces est truqué : la face 4 sort plus souvent que la face 1. Comment décrire ses chances ?
+Un dé à quatre faces est truqué : la face 4 sort plus souvent que la face 1.
+Comment décrire ses chances ?
 
 ::: definition
 Soit E l'ensemble, fini, des issues d'une expérience aléatoire. Une **probabilité** p sur E associe à chaque événement A un nombre p(A) de [0, 1] tel que :
@@ -79,7 +81,8 @@ p(c) = 1 − 0,5 − 0,3 = 0,2.
 
 ## 🔀 Contraire et réunion
 
-Dans un lycée, on choisit un élève au hasard. A : « il fait du sport », B : « il fait de la musique ». Certains font les deux. Quelle est la probabilité de A ∪ B ?
+Dans un lycée, on choisit un élève au hasard. A : « il fait du sport », B : « il fait de la musique ». Certains font les deux.
+Quelle est la probabilité de A ∪ B ?
 
 ::: propriete
 Soit E fini et p une probabilité sur E.
@@ -116,7 +119,8 @@ p(A ∪ B) = 0,25 + 0,4 = 0,65.
 
 ## 🎯 L'équiprobabilité : compter les cas
 
-On tire au hasard des boules indiscernables au toucher. Toutes les issues ont la même chance. Faut-il encore connaître chaque probabilité ?
+On tire au hasard des boules indiscernables au toucher. Toutes les issues ont la même chance.
+Faut-il encore connaître chaque probabilité ?
 
 ::: propriete
 Si toutes les issues ont la même probabilité, on est en **équiprobabilité**. Avec card E = N :
@@ -154,7 +158,8 @@ On lance deux dés équilibrés. Quelle est la probabilité d'obtenir deux fois 
 
 ## 🌳 Épreuves successives indépendantes
 
-Une archère tire deux flèches et touche la cible avec la probabilité 0,8 à chaque tir. Le premier tir ne change rien au second. Quelle est la probabilité de deux succès ?
+Une archère tire deux flèches et touche la cible avec la probabilité 0,8 à chaque tir.
+Le premier tir ne change rien au second. Quelle est la probabilité de deux succès ?
 
 ::: propriete
 Dans une suite de n épreuves, des événements A₁, …, Aₙ sont **indépendants** quand la réalisation de l'un n'influe pas sur le suivant. La probabilité qu'ils se réalisent successivement est p₁ × p₂ × … × pₙ (admis).
@@ -192,7 +197,8 @@ Dans la même situation, quelle est la probabilité de manquer les deux tirs ?
 
 ## 🔁 Au moins une fois
 
-On lance trois fois un dé équilibré. Comment calculer la probabilité d'obtenir au moins un 6, sans dessiner les 216 issues ?
+On lance trois fois un dé équilibré.
+Comment calculer la probabilité d'obtenir au moins un 6, sans dessiner les 216 issues ?
 
 ::: propriete
 « Au moins une fois » est le contraire de « jamais ». Donc p(au moins une fois) = 1 − p(jamais).
@@ -221,7 +227,8 @@ On lance deux pièces équilibrées. Quelle est la probabilité d'au moins une f
 
 ## 🧺 Épreuves successives dépendantes
 
-On tire deux boules d'une urne sans remettre la première. La composition change. La seconde probabilité reste-t-elle la même ?
+On tire deux boules d'une urne sans remettre la première.
+La composition change. La seconde probabilité reste-t-elle la même ?
 
 ::: propriete
 Les épreuves sont **dépendantes** quand la réalisation d'un événement influe sur la suite. Soit p₁ la probabilité de A₁, p₂ celle de A₂ quand A₁ est réalisé, …, pₙ celle de Aₙ quand A₁, …, Aₙ₋₁ sont **tous** réalisés. La probabilité que A₁, …, Aₙ se réalisent successivement est p₁ × p₂ × … × pₙ (admis).
