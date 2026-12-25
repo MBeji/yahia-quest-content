@@ -6,7 +6,8 @@ Tu sais calculer le coefficient directeur d'une droite et la limite d'un quotien
 
 ## 🚀 Nombre dérivé en un réel
 
-Une bille roule sur un plan incliné : après t secondes elle a parcouru d(t) = t² mètres. Entre 1 s et 3 s, sa vitesse moyenne est 4 m/s. Mais à quelle vitesse va-t-elle à l'instant précis t = 1 ?
+Une bille roule sur un plan incliné : après t secondes elle a parcouru d(t) = t² mètres.
+Entre 1 s et 3 s, sa vitesse moyenne est 4 m/s. Mais à quelle vitesse va-t-elle à l'instant précis t = 1 ?
 
 ::: definition
 Soit f définie sur un intervalle ouvert I et a un réel de I. f est **dérivable en a** s'il existe un réel ℓ tel que (f(a + h) − f(a))/h tend vers ℓ quand h tend vers 0, ou encore (f(x) − f(a))/(x − a) tend vers ℓ quand x tend vers a.
@@ -86,7 +87,8 @@ f′(a) est la limite de (f(a + h) − f(a))/h quand h tend vers 0, lorsque cett
 
 ## 📐 Tangente à une courbe
 
-La pente limite trouvée plus haut appartient à une droite : laquelle, et comment l'écrire ?
+La pente limite trouvée plus haut appartient à une droite.
+Laquelle, et comment l'écrire ?
 
 ::: propriete
 Dans un repère, si f est dérivable en a, sa courbe admet au point A(a ; f(a)) une **tangente** de coefficient directeur f′(a), d'équation :
@@ -159,7 +161,8 @@ Tangente en a : y = f′(a)(x − a) + f(a), de vecteur directeur (1 ; f′(a)).
 
 ## 🔍 Continuité et approximation affine
 
-Sans calculatrice, combien vaut à peu près l'aire d'un carré de côté 5,002 ?
+Sans calculatrice,
+combien vaut à peu près l'aire d'un carré de côté 5,002 ?
 
 ::: propriete
 Soit f définie sur un intervalle ouvert I et a un réel de I. Si f est dérivable en a, alors f est continue en a.
@@ -237,7 +240,8 @@ Dérivable en a entraîne continue en a, et f(a + h) ≃ f(a) + f′(a)h pour h 
 
 ## 📚 Fonctions usuelles
 
-Faudra-t-il refaire un quotient à chaque fois ? Non : le calcul général se fait une fois.
+Faudra-t-il refaire un quotient à chaque fois ?
+Non : le calcul général se fait une fois.
 
 ::: propriete
 | fonction | nombre dérivé en a | condition |
@@ -268,7 +272,7 @@ Voici d'où vient une ligne : pour f(x) = (x − α)² + β, la différence f(a 
 :::
 
 ::: piege
-**Erreur : écrire la dérivée de 1/(3 − x) en 1 comme −1/(3 − 1)².** Le 1 du numérateur fait oublier α, le coefficient de x. Ici α = −1, donc le nombre dérivé vaut −(−1)/2² = 1/4, et non −1/4.
+**Erreur : écrire que le nombre dérivé de 1/(3 − x) en 1 vaut −1/(3 − 1)².** Le 1 du numérateur fait oublier α, le coefficient de x. Ici α = −1, donc le nombre dérivé vaut −(−1)/2² = 1/4, et non −1/4.
 :::
 
 ::: verifie À toi : une racine
@@ -285,10 +289,11 @@ Pour une fonction usuelle, repérer les coefficients puis appliquer la formule, 
 
 ## 🧮 Opérations et racine carrée
 
-On connaît f(x) = x² + 2 et g(x) = 3x − 2 en 1 : f(1) = 3, f′(1) = 2, g(1) = 1, g′(1) = 3. Que vaut le nombre dérivé de leur produit ?
+On connaît f(x) = x² + 2 et g(x) = 3x − 2 en 1 : f(1) = 3, f′(1) = 2, g(1) = 1, g′(1) = 3.
+Que vaut le nombre dérivé de leur produit ?
 
 ::: propriete
-Soit f et g dérivables en a, α et β deux réels.
+Soit f et g définies sur un intervalle ouvert I contenant a, dérivables en a, et α, β deux réels.
 
 - (αf + βg)′(a) = αf′(a) + βg′(a)
 - (fg)′(a) = f′(a)g(a) + g′(a)f(a)
@@ -353,7 +358,7 @@ Deux droites non verticales sont parallèles quand elles ont le même coefficien
 
 1. √5 est la solution positive de f(x) = x² − 5 = 0. On part de a = 2 : f(2) = −1 et f′(2) = 4.
 2. La tangente est y = 4(x − 2) − 1 = 4x − 9.
-3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25, valeur approchée de √5 ≃ 2,236.
+3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25, valeur approchée de √5 (√5 ≃ 2,236).
 4. On peut recommencer avec la tangente au point d'abscisse 2,25 pour affiner.
 
 :::
@@ -372,7 +377,8 @@ Somme : terme à terme. Produit : f′g + g′f. Puissance et racine : garder le
 
 ## ↔️ Nombres dérivés à droite et à gauche
 
-Une courbe est faite de la parabole y = x² jusqu'à x = 1, puis de la droite y = 2 − x. Elle ne saute pas en 1. A-t-elle pour autant une tangente à cet endroit ?
+Une courbe est faite de la parabole y = x² jusqu'à x = 1, puis de la droite y = 2 − x.
+Elle ne saute pas en 1. A-t-elle pour autant une tangente à cet endroit ?
 
 ::: definition
 Le **nombre dérivé à droite** f′_d(a) est la limite finie de (f(a + h) − f(a))/h quand h tend vers 0⁺ ; le **nombre dérivé à gauche** f′_g(a), la limite finie quand h tend vers 0⁻.
@@ -438,7 +444,8 @@ Dérivable en a : deux nombres dérivés, à gauche et à droite, qui existent e
 
 ## 🗺️ Dérivabilité sur un intervalle
 
-La courbe de f(x) = |x + 1| + |x − 1| a deux pointes. Sur quels intervalles peut-on dire que f est dérivable ?
+La courbe de f(x) = |x + 1| + |x − 1| a deux pointes.
+Sur quels intervalles peut-on dire que f est dérivable ?
 
 ::: definition
 a et b désignent des réels ou, du côté ouvert, l'infini.
@@ -517,7 +524,8 @@ Sur un intervalle : chaque point intérieur, plus le seul côté intérieur à c
 
 ## 🏔️ Demi-tangente verticale
 
-Au bout d'un demi-cercle, la courbe plonge à la verticale sur l'axe. Que devient alors le quotient des pentes ?
+Au bout d'un demi-cercle, la courbe plonge à la verticale sur l'axe.
+Que devient alors le quotient des pentes ?
 
 ::: propriete
 Soit f continue en a à droite (ou à gauche). Si (f(a + h) − f(a))/h tend vers +∞ ou vers −∞ quand h tend vers 0⁺ (ou 0⁻), la courbe admet au point d'abscisse a une **demi-tangente verticale**. f n'est alors pas dérivable de ce côté.
