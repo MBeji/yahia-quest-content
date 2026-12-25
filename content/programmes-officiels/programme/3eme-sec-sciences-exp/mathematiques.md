@@ -4058,7 +4058,7 @@ plan est orienté dans le sens direct ».
   triangle, d'un quadrilatère ; symétrie axiale (oppose) et translation (conserve) ; angle inscrit, angle au centre, tangente ; ensembles
   (MA⃗, MB⃗)^ ≡ θ [2π], y compris θ ≡ 0 et θ ≡ π ; cocyclicité ; base orthonormée directe ou indirecte ; déterminant défini par v⃗·u'⃗.
 - ⛔ EXCLU (non abordé ici) : formules trigonométriques, cos et sin d'un angle orienté, dét = ‖u⃗‖‖v⃗‖sin (établi au chapitre 13) ; coordonnées du
-  déterminant xy' − x'y ; aire par le déterminant comme formule de cours ; rotation (chapitre ultérieur), similitudes ; coordonnées polaires
+  déterminant xy' − x'y ; aire par le déterminant comme formule de cours ; rotation (aucun chapitre des deux tomes ne l'étudie), similitudes ; coordonnées polaires
   (chapitre 13) ; arguments de complexes ; l'écriture « (u⃗, v⃗) ≡ … [π] » n'est pas imprimée (le manuel double l'angle ou écrit + kπ).
 
 ### Notions pour le chapitre
@@ -4332,8 +4332,8 @@ Cadre commun, non répété : « Le plan est muni d'un repère orthonormé direc
   1. aire S = (1/2)AC·BD·sin θ ; 2. à 10⁻¹ radian près, angles des diagonales d'un rectangle de longueur 8 et de largeur 6.
   CL : sin θ = 24/25 ; ≈ 1,3 et 1,9.
 - **Ex. 18** (p.67) : 1. √3 cos x − sin x = 2cos(x + π/6) ; 2. résoudre dans ℝ √3 cos x − sin x = √2. CL : π/12 + 2kπ, −5π/12 + 2kπ.
-- **Ex. 19** (p.67) : 1. (cos x − sin x)² = 1 − sin 2x ; 2. x ∈ [0, π/2], cos x − sin x = √2/2 : a. sin 2x ; b. x. CL : 1/2 ; π/12 (5π/12 est à
-  écarter : cos x − sin x y est négatif).
+- **Ex. 19** (p.67) : 1. (cos x − sin x)² = 1 − sin 2x ; 2. x ∈ [0, π/2], cos x − sin x = √2/2 : a. sin 2x ; b. x. CL : 1/2 ; π/12 (la valeur
+  5π/12 est à écarter : la différence cos x − sin x y est négative).
 - **Ex. 20** (p.67) : x ∈ ]−π, π]. 1. sin x = sin(2π/7) et cos x < 0 ; 2. cos x = cos(4π/9) et sin x > 0. CL : 5π/7 ; 4π/9.
 - **Ex. 21** (p.67) : résoudre dans [0, 2π[ : a. cos x = −1/2 ; b. cos x = −cos(2x + π/3) ; c. cos x = cos 3x ; d. 2cos²x + 3cos x − 2 = 0.
   CL : 2π/3, 4π/3 ; 2π/9, 2π/3, 8π/9, 14π/9 ; 0, π/2, π, 3π/2 ; π/3, 5π/3.
@@ -5147,7 +5147,7 @@ AA'⃗ = BB'⃗ = CC'⃗ = DD'⃗. ℰ : ensemble des points de l'espace ; W : e
 - **Act. 3** (p.113–114) : tétraèdre régulier ABCD d'arête a, O isobarycentre (« O est l'unique point vérifiant OA⃗ + OB⃗ + OC⃗ + OD⃗ = 0⃗ »).
   1. AB⃗ · CD⃗ ; 2. deux arêtes opposées quelconques sont orthogonales ; 3. A' centre de gravité de BCD : a. A, A', O alignés ; b. calculer 3AA'⃗ · BC⃗ ;
   c. (OA) orthogonale à (BCD) ; 4. (OB), (OC), (OD) orthogonales à (ADC), (ADB), (ABC). CL : 0 ; 0 (3AA'⃗ = AB⃗ + AC⃗ + AD⃗).
-- **Act. 4** (p.114) : 𝒫 et 𝒫' passant par A et B, de vecteurs normaux n⃗ et n'⃗ : perpendiculaires si et seulement si n⃗ et n'⃗ sont orthogonaux.
+- **Act. 4** (p.114) : 𝒫 et 𝒫' passant respectivement par A et B, de vecteurs normaux n⃗ et n'⃗ : perpendiculaires si et seulement si n⃗ et n'⃗ sont orthogonaux.
   1. 𝒫 ⊥ 𝒫', Δ contenue dans 𝒫 et perpendiculaire à 𝒫' : a. que représente n'⃗ pour Δ ? b. conclure ; 2. n⃗ ⊥ n'⃗ : a. 𝒟(A, n'⃗) contenue dans 𝒫 ;
   b. 𝒟(A, n'⃗) perpendiculaire à 𝒫' ; c. position relative. CL : un vecteur directeur ; perpendiculaires.
 - **Act. 5** (p.114–115) : 𝒫 ⊥ 𝒫', d'intersection (BC) ; A ∈ 𝒫, ABC équilatéral ; D, E ∈ 𝒫', BCDE carré ; G centre de gravité de ABC, O centre de BCDE,
@@ -5391,7 +5391,7 @@ l'imprime en accolade. Une représentation paramétrique ou une équation donné
 - **Act. 3** (p.129) : ensemble 𝒫 des M(x, y, z) tels que ax + by + cz + d = 0. 1. cas a = b = c = 0 ; puis a ≠ 0 : 2. 𝒫 n'est pas vide ; 3. A(x₀, y₀, z₀) ∈ 𝒫 : a. M ∈ 𝒫 si et
   seulement si a(x − x₀) + b(y − y₀) + c(z − z₀) = 0 ; b. u⃗(−b, a, 0), v⃗(−c, 0, a) non colinéaires, calculer dét(AM⃗, u⃗, v⃗) ; 4. conclure.
   CL : tout l'espace si d = 0, vide si d ≠ 0 ; dét = a[a(x − x₀) + b(y − y₀) + c(z − z₀)] ; 𝒫 = 𝒫(A, u⃗, v⃗).
-- **Act. 4** (p.130) : 𝒫 : 2x + y − z = 0. 1. trois points non alignés ; 2. deux vecteurs directeurs. CL : O, (1, 0, 2), (0, 1, 1).
+- **Act. 4** (p.130) : repère annoncé orthonormé (inutile ici) ; 𝒫 : 2x + y − z = 0. 1. trois points non alignés ; 2. deux vecteurs directeurs. CL : O, (1, 0, 2), (0, 1, 1).
 
 **4. Positions relatives de droites et plans**
 
