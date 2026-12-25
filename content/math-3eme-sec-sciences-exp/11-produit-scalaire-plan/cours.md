@@ -100,7 +100,7 @@ Pour tous vecteurs u⃗, v⃗, w⃗ et tous réels α, β :
 <text x="320.0" y="56.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text>
 <text x="150.0" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text>
 <text x="68.0" y="113.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
-<text x="90" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text>
+<text x="89" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text>
 </svg>
 :::
 
@@ -270,7 +270,7 @@ Le projeté de I sur (AB) est le milieu de [AB], à 3 de A du côté de B : AB�
 :::
 
 ::: retenir
-OA⃗ · OB⃗ = OA⃗ · OH⃗, avec H projeté de B sur (OA) ; signe + du côté de A, signe − de l'autre.
+OA⃗ · OB⃗ = OA⃗ · OH⃗, avec H projeté de B sur (OA) ; signe + du côté de A, signe − de l'autre ; 0 si H = O.
 :::
 
 ## 📏 Colinéarité et inégalité de Cauchy-Schwarz
@@ -305,8 +305,10 @@ Il y a égalité, |u⃗ · v⃗| = ‖u⃗‖ × ‖v⃗‖, si, et seulement si
 <text x="314" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Q</text>
 <circle cx="242.0" cy="40.3" r="3.6" fill="#1d4ed8"/>
 <text x="251.0" y="32.3" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text>
-<text x="212.0" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u⃗</text>
-<text x="192.4" y="106.8" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v⃗</text>
+<text x="212.0" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text>
+<path d="M207.5 147.0 L216.5 147.0 M213.5 144.5 L216.5 147.0 L213.5 149.5" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+<text x="192.4" y="106.8" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v</text>
+<path d="M187.9 95.8 L196.9 95.8 M193.9 93.3 L196.9 95.8 L193.9 98.3" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
 </svg>
 :::
 
@@ -480,6 +482,8 @@ On écrit AB⃗ = AI⃗ − (1/2)BC⃗ et AC⃗ = AI⃗ + (1/2)BC⃗, puis on d�
 
 **La droite d'Euler.** Soit O le centre du cercle circonscrit, de rayon r, G le centre de gravité et H le point tel que OH⃗ = OA⃗ + OB⃗ + OC⃗. Alors AH⃗ · BC⃗ = (OB⃗ + OC⃗) · (OC⃗ − OB⃗) = r² − r² = 0, et de même BH⃗ · AC⃗ = 0 : H est l'orthocentre. Comme OH⃗ = 3OG⃗, les points O, G et H sont alignés.
 
+**Le cercle d'Euler.** Soit I le milieu de [OH], U celui de [AH] et A′ celui de [BC]. Alors IU⃗ = (1/2)OA⃗ et IA′⃗ = −(1/2)OA⃗ : U et A′ sont sur le cercle de centre I et de rayon r/2. On montre de même qu'il passe par les milieux des trois côtés, les pieds des trois hauteurs et les milieux de [AH], [BH] et [CH].
+
 **La règle du sinus.** Avec a = BC, b = AC et c = AB, la hauteur vaut AH = c sin B̂ = b sin Ĉ. Il en résulte a/sin Â = b/sin B̂ = c/sin Ĉ.
 
 ::: verifie À toi : une autre médiane
@@ -507,7 +511,7 @@ A et B sont distincts, I est le milieu de [AB] et k un réel. Une **ligne de niv
 - MA⃗ · MB⃗ = k : comme MA⃗ · MB⃗ = IM² − AB²/4, on a IM² = k + AB²/4.
 - MA² + MB² = k : comme MA² + MB² = 2IM² + AB²/2, on a IM² = k/2 − AB²/4.
 
-Dans les deux derniers cas, si le nombre obtenu pour IM² est positif, c'est un cercle de centre I ; s'il est nul, le point I ; s'il est négatif, l'ensemble vide.
+Dans les deux derniers cas, si le nombre obtenu pour IM² est strictement positif, c'est un cercle de centre I ; s'il est nul, le point I ; s'il est strictement négatif, l'ensemble vide.
 :::
 
 ::: figure Le cercle (C) réunit les points où MA² + MB² = 50 ; la droite (D), ceux où MA² − MB² = 24
@@ -541,7 +545,11 @@ On ramène chaque expression au milieu I.
 
 :::
 
-**Rapport de distances.** Pour MA² − λ²MB² = 0 avec λ > 0 et λ ≠ 1, on factorise : (MA⃗ − λMB⃗) · (MA⃗ + λMB⃗) = 0. Avec G barycentre de (A, 1), (B, −λ) et G′ barycentre de (A, 1), (B, λ), cela donne MG⃗ · MG′⃗ = 0 : le cercle de diamètre [GG′].
+**Rapport de distances.** Soit λ > 0 avec λ ≠ 1, G barycentre de (A, 1), (B, −λ) et G′ barycentre de (A, 1), (B, λ). On factorise : MA² − λ²MB² = (MA⃗ − λMB⃗) · (MA⃗ + λMB⃗) = (1 − λ)MG⃗ · (1 + λ)MG′⃗ = (1 − λ²) MG⃗ · MG′⃗.
+
+Donc MA = λMB équivaut à MG⃗ · MG′⃗ = 0 : le cercle de diamètre [GG′]. Pour MA² − λ²MB² = k, on a MG⃗ · MG′⃗ = k/(1 − λ²), et on conclut comme pour MA⃗ · MB⃗ = k, avec le milieu de [GG′].
+
+Rappel : le barycentre G de (A, α), (B, β), avec α + β ≠ 0, vérifie AG⃗ = (β/(α + β))AB⃗.
 
 ::: figure Pour AB = 6 et MA = 2MB, le cercle de diamètre [G′G], de centre W
 <svg viewBox="0 0 340 250">

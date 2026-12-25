@@ -16,30 +16,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les côtés d'un triangle ABC sont AB = 3, AC = 5 et BC = 7. Quelle est la mesure de BÂC, en radians ?",
+      "prompt": "‖u⃗‖ = 4, ‖v⃗‖ = 5 et ‖u⃗ − v⃗‖ = 6. Que vaut ‖u⃗ + v⃗‖ ?",
       "options": [
         {
           "id": "a",
-          "text": "π/3",
-          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
+          "text": "9",
+          "misconceptionTag": "math.ps.norme-somme-additionnee"
         },
         {
           "id": "b",
-          "text": "5π/6",
-          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+          "text": "√5"
         },
         {
           "id": "c",
-          "text": "2π/3"
+          "text": "√46"
         },
         {
           "id": "d",
-          "text": "π/6",
-          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+          "text": "√118"
         }
       ],
       "correctOption": "c",
-      "explanation": "BC² = AB² + AC² − 2 AB⃗ · AC⃗ donne AB⃗ · AC⃗ = (9 + 25 − 49)/2 = −7,5, puis cos BÂC = −7,5/15 = −1/2 : BÂC = 2π/3 ✓. π/3 perd le signe ; 5π/6 et π/6 confondent les valeurs remarquables.",
+      "explanation": "Règle du parallélogramme : ‖u⃗ + v⃗‖² = 2 × (16 + 25) − 36 = 46 ✓. √5 oublie de doubler 16 + 25, √118 ajoute 36 au lieu de le retrancher, 9 ajoute les normes.",
       "difficulty": 2
     },
     {
@@ -67,30 +65,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "AB = 10 et I est le milieu de [AB]. Quel est l'ensemble des points M tels que MA² + MB² = 58 ?",
+      "prompt": "AB = 10. Pour quelle valeur de k l'ensemble des points M tels que MA² + MB² = k est-il un cercle de rayon 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "Le cercle de centre I et de rayon 4",
-          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+          "text": "68"
         },
         {
           "id": "b",
-          "text": "Le cercle de centre I et de rayon 2√2",
+          "text": "59",
           "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
         },
         {
           "id": "c",
-          "text": "Le cercle de centre I et de rayon √33",
+          "text": "56",
           "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
         },
         {
           "id": "d",
-          "text": "Le cercle de centre I et de rayon 2"
+          "text": "118",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
         }
       ],
-      "correctOption": "d",
-      "explanation": "MA² + MB² = 2IM² + AB²/2 = 2IM² + 50, donc IM² = 4 : le rayon vaut 2 ✓. 4 lit IM² comme un rayon, 2√2 oublie de diviser par 2, et √33 retranche seulement AB²/4 = 25 à 58, sans diviser par 2.",
+      "correctOption": "a",
+      "explanation": "MA² + MB² = 2IM² + AB²/2 = 2 × 9 + 50 = 68 ✓, avec I milieu de [AB]. 59 oublie de doubler IM², 56 prend le rayon 3 à la place de son carré, 118 garde AB² entier.",
       "difficulty": 2
     },
     {
