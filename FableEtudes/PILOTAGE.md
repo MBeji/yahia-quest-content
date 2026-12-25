@@ -115,7 +115,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | ✅ 16 sujets 2008-2026 · 33 missions (274 q.) | session 2025 à récupérer ; 9 points à arbitrer (`campagnes/arabe-6eme/arbitrages.md`) |
+| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | ✅ 16 sujets 2008-2026 · 33 missions (274 q.) | session 2025 à récupérer |
 | islamique (`education-islamique-6eme`) | ✅ validée R-7 | 20/20 | — pas d'épreuve au concours | — |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
