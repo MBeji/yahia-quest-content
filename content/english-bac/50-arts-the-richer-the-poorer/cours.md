@@ -21,7 +21,7 @@ Would you use the same word for both?
 | become poor              | impoverished                                                           |
 | related nouns            | wealth, prosperity (affluence), fortune, luxury                        |
 
-The entries add two labels: _infml_ (informal: broke, badly-off, short of) and _forml_ (formal: penurious).
+The entries add two labels: _infml_ (informal: badly-off, short of) and _forml_ (formal: penurious). _Broke_ has no label there, but it too belongs to everyday talk.
 
 ::: exemple
 Which word suits the cousin, and which the neighbour?
@@ -39,11 +39,11 @@ To choose a word, check three things: **how much** money, **which register**, an
 :::
 
 ::: verifie
-"We had a poor crop of beans this year." Does **poor** mean "without money" here?
+"The village had a poor olive harvest." Does **poor** mean "without money" here?
 
 ---
 
-No. **Poor** has a second sense: less than is needed or expected, small in quantity or quality. A crop has no bank account.
+No. **Poor** has a second sense: smaller than people need or hope for. A harvest has no bank account.
 :::
 
 ::: retenir
@@ -106,7 +106,7 @@ To correct a false statement: **say it is false**, **give the true version**, **
 | Point        | Lottie                                   | Bess                                    |
 | ------------ | ---------------------------------------- | --------------------------------------- |
 | childhood    | hated seeing her parents struggle        | never seemed to notice; wanted to play  |
-| school       | left to work full time                   | married straight out of school          |
+| school       | left to work full time                   | became a wife as soon as school ended   |
 | money        | a bank account that kept growing         | her clothes and a small suitcase        |
 | way of life  | saves for old age                        | lives each day for itself               |
 | home         | a house bought from her boss             | travels with Harry, then has nowhere    |
@@ -116,7 +116,7 @@ Correct: "Bess is the more serious of the two sisters."
 
 1. **Reject it**: this is false, if "serious" means planning with care.
 2. **Give the true version**: Lottie is the one who plans ahead.
-3. **Justify**: for years Lottie urged Bess to prepare for her old age, while Bess lived each day as if there were no other.
+3. **Justify**: Lottie kept telling her sister to think of later life, while Bess gave no thought to tomorrow.
 
 :::
 
@@ -159,7 +159,7 @@ Lottie believes she lives **frugally** to enjoy comfort later. The narrator judg
 Why can Lottie be called the poorer woman in one sense?
 
 1. **Listen to her own verdict**: she calls hers "a life never lived".
-2. **Find the cause**: she saved money for her years and never spent a day or a dollar enjoying them.
+2. **Find the cause**: she kept putting money aside for later and never used her time or her savings for pleasure.
 3. **Compare**: Bess has no savings, yet she has years full of joys and sorrows to tell.
 
 :::
@@ -190,6 +190,8 @@ There are no chickens in the room. What does she mean?
 ::: definition
 **Figurative language** says one thing through the picture of another. To **paraphrase** is to give the same meaning in plain words.
 :::
+
+Your grandmother means: do not rely on something before you really have it.
 
 | Step            | Question to ask                          |
 | --------------- | ---------------------------------------- |
