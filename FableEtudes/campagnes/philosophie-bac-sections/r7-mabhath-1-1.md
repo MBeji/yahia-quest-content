@@ -239,3 +239,206 @@ Remplacement :
 ⚠️ **Premier et seul RENVOI de la tranche p.6-39** (les 11 autres سندات portent une notice
 complète). Graphie imprimée `اُنظر` (ḍamma sur alif, sans hamza).
 ```
+
+### C17 — FORME — p.40 — ligne 1436
+
+Fiche :
+```text
+- **Illustrations** : (p.40) **photographie noir et blanc** insérée dans le corps du texte, en
+  haut à gauche — un homme âgé **assis**, chemise claire, **mains croisées** posées sur la
+```
+Imprimé : le portrait est en haut à **droite** du texte ; la chemise est grise.
+
+Remplacement :
+```text
+- **Illustrations** : (p.40) **photographie noir et blanc** insérée dans le corps du texte, en
+  haut à droite — un homme âgé **assis**, chemise grise, **mains croisées** posées sur la
+```
+
+### C18 — FORME — p.40-41 — ligne 1489
+
+Fiche :
+```text
+haut de p.41), séparée par le pied de page — c'est la seule notice du مبحث dans ce cas.
+```
+Imprimé : faux : les notices des سندات 1 (p.16-17), 3 (p.20-21), 5 (p.24-25), 6 (p.26-27), 11 (p.36-37), 15 (p.44-45) et 20 (p.55-56) sont elles aussi à cheval sur deux pages ; la fiche le dit elle-même.
+
+Remplacement :
+```text
+haut de p.41), séparée par le pied de page — comme celles des سندات 1, 3, 5, 6, 11, 15 et 20.
+```
+
+### C19 — FORME — p.42 — ligne 1531
+
+Fiche :
+```text
+- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à gauche du corps du
+```
+Imprimé : portrait en haut à **droite**.
+
+Remplacement :
+```text
+- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à droite du corps du
+```
+
+### C20 — FORME — p.42 — ligne 1558
+
+Fiche :
+```text
+⚠️ Le texte imprime en toutes lettres l'expression conclusive **« الجسد بمثابة ذات طبيعيّة، مخطّطا
+مؤقّتا لكلّ كياني »** — reprise telle quelle par la 5ᵉ puce des مهامّ.
+```
+Imprimé : « يكون **جسدي** بمثابة ذات طبيعيّة، مخطّطا مؤقّتا لكلّ كياني » ; la puce reformule (« الجسد " مخطط مؤقّت لكلّ كياني " »).
+
+Remplacement :
+```text
+⚠️ Le texte imprime en toutes lettres l'expression conclusive **« يكون جسدي بمثابة ذات طبيعيّة، مخطّطا
+مؤقّتا لكلّ كياني »** — reprise, légèrement reformulée, par la 5ᵉ puce des مهامّ.
+```
+
+### C21 — FORME — p.43 — ligne 1597
+
+Fiche :
+```text
+⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 6) sans le nommer : `التحديد الديكارتي
+```
+Imprimé : Descartes est le سند **4** (p.22) ; le سند 6 est Rousseau.
+
+Remplacement :
+```text
+⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 4) sans le nommer : `التحديد الديكارتي
+```
+
+### C22 — FORME — p.44-45 — ligne 1620
+
+Fiche :
+```text
+- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à gauche du corps —
+  **portrait d'homme âgé**, cheveux clairs dégarnis, costume sombre et cravate ; (p.45) **image
+  en couleurs** en bas de page — une **silhouette humaine bras écartés**, lumineuse (jaune et
+  blanc), superposée à un **globe terrestre**, cerclée d'**anneaux violets et bleus** sur fond
+```
+Imprimé : portrait en haut à **droite** ; la silhouette de la p.45 est **noire**, cernée d'un halo jaune et blanc, et l'anneau est unique.
+
+Remplacement :
+```text
+- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à droite du corps —
+  **portrait d'homme âgé**, cheveux clairs dégarnis, costume sombre et cravate ; (p.45) **image
+  en couleurs** en bas de page — une **silhouette humaine noire, bras écartés**, cernée d'un halo jaune
+  et blanc, superposée à un **globe terrestre**, cerclée d'un **anneau violet et bleu** sur fond
+```
+
+### C23 — FORME — p.45 — ligne 1677
+
+Fiche :
+```text
+> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البيناذاتيّة، ويعدُّ هذا الكتاب دفاعا على
+```
+Imprimé : `البينذاتيّة`, sans alif (agrandi).
+
+Remplacement :
+```text
+> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البينذاتيّة، ويعدُّ هذا الكتاب دفاعا على
+```
+
+### C24 — FORME — p.45 — ligne 1691
+
+Fiche :
+```text
+⚠️ Termes techniques relevés : **البيناذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
+```
+Imprimé : `البينذاتيّة`.
+
+Remplacement :
+```text
+⚠️ Termes techniques relevés : **البينذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
+```
+
+### C25 — FORME — p.45 — ligne 1877
+
+Fiche :
+```text
+  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البيناذاتيّة` ·
+```
+Imprimé : `البينذاتيّة`.
+
+Remplacement :
+```text
+  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البينذاتيّة` ·
+```
+
+### C26 — FORME — p.51 — ligne 1963
+
+Fiche :
+```text
+  **فيدريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
+```
+Imprimé : `فيرديريك انغلز` (agrandi).
+
+Remplacement :
+```text
+  **فيرديريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
+```
+
+### C27 — FORME — p.51 — ligne 2014
+
+Fiche :
+```text
+> **فيدريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
+```
+Imprimé : `فيرديريك انغلز`.
+
+Remplacement :
+```text
+> **فيرديريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
+```
+
+### C28 — FORME — p.51 — ligne 2001
+
+Fiche :
+```text
+> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » ( الكتاب الأول منه نشر
+> في حياته 1867) أهم أثر **لماركس** أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 نقد
+> فيه الاقتصاديين الإنقليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
+```
+Imprimé : l'ordre imprimé est « يُعدُّ " رأس المال " أهم أثر لماركس ( الكتاب الأول منه نشر في حياته 1867 أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 ) نقد فيه … » : segment déplacé et parenthèse refermée trop tôt.
+
+Remplacement :
+```text
+> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » أهم أثر **لماركس**
+> ( الكتاب الأول منه نشر في حياته 1867 أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 ) نقد
+> فيه الاقتصاديين الإنڤليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
+```
+
+### C29 — FORME — p.54 — ligne 2090
+
+Fiche :
+```text
+> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك جنيالوجيا
+> نقدا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
+```
+Imprimé : « ليقدم بذلك **نقدا جنيالوجيا** للدين » — mots inversés dans un verbatim.
+
+Remplacement :
+```text
+> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك نقدا
+> جنيالوجيا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
+```
+
+### C30 — SUBSTANTIEL — p.55 — ligne 2128
+
+Fiche :
+```text
+irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance
+ininterrompue **ne nous donne que la « conscience » de notre pratique perpétuelle des rituels de la
+reconnaissance idéologique — elle ne nous en donne pas la connaissance (la science) du mécanisme**.
+```
+Imprimé : le texte s'arrête à « إنّ هذا الاعتراف يمنحنا فقط " الوعي " بممارستنا الموصولة ( الأبديّة ) للاعتراف الإيديولوجي. » La suite (la connaissance scientifique du mécanisme) vient de l'original français, non du manuel ; seule la 3ᵉ puce des مهامّ pose la distinction.
+
+Remplacement :
+```text
+irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance **nous
+donne seulement la « conscience » de notre pratique ininterrompue (éternelle) de la reconnaissance
+idéologique**. *(Le texte imprimé s'arrête là ; la différence entre cette conscience et la
+connaissance du mécanisme n'est posée que par la 3ᵉ puce des مهامّ, p.56.)*
+```
