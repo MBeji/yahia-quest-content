@@ -63,3 +63,12 @@ Et `cours.md`, tableau des animaux, ligne Dromadaire : ajouter « eau des plante
 
 ## Par axe
 Clarté : bonne. Compréhension : patron complet dans les 8 sections, exemples et vérifications refaits, tous justes. Exhaustivité : M2, M6. Expérience : bonne, dernière section longue. Illustration : M3, m9, m10.
+
+# Contre-vérification (commit 60ec7620)
+
+**Verdict : NE PART PAS** (1 MAJOR, 3 MINOR). M1, M2, M3, M5, M6 et m1 à m13 réglés ; M4 à moitié. 10 questions touchées re-résolues : clés justes. 11 figures relues telles qu'écrites : justes. Contrôle automatique à 0, clé la plus longue 0/20.
+
+- **MAJOR, `04-defi.json` q4** : l'énoncé dit « par la même forte chaleur », mais les colonnes sont restées « Saison fraîche » et « Saison chaude et sèche » : l'énoncé se contredit. Première ligne du tableau : `| Sortie d'eau (unités) | Abreuvé | Privé d'eau |`. Nombres, options, clé c, explication inchangés.
+- **MINOR, `quiz.json` q3** : la phrase sous le tableau des modes donne le cas mot pour mot : rappel. `difficulty` 2 → 1.
+- **MINOR, `02-boss.json` q2** : les quatre éléments sont classés tels quels dans le cours : rappel marqué d2. Garder d2, en changeant l1 et l4, mêmes paires : l1 « Un corps allongé plutôt qu'en boule » ; l4 « Aucun stomate sur la face exposée au soleil ». Explication : « Forme extérieure : corps allongé. Fonctionnement de l'excrétion : urine. Conduite : migration. Développement d'un organe : la feuille, dont une face est sans stomates. »
+- **MINOR, `04-defi.json` q3** (défaut de ma proposition) : sans lot témoin, la mort des larves peut avoir une autre cause que le froid, ce que défi q6 enseigne justement. Ajouter après le tableau : « Des lots témoins, gardés au doux avec la même nourriture, survivent presque en entier. » Clé et options inchangées.
