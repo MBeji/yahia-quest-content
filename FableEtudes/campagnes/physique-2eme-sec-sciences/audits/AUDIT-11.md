@@ -266,3 +266,12 @@ sa composante f⃗ (notée aussi R⃗_T), parallèle, est la **force de frotteme
 - `physique-3eme-sec-math/06`, défi n° 1 : force horizontale sur une pente, mais avec frottement et à vitesse constante ; défi n° 4 d'ici est sans frottement.
 - `physique-3eme-sec-techniques/01`, boss n° 4 : tension d'un pendule par Pythagore, comme boss n° 6 ; contexte électrique et tâche différente.
 - Pratique n° 3, boss n° 3, révision n° 2, défis n° 1, 2, 3 et 6 partent des exercices 5, 6, 3, 12, 9, 11 et 7 du manuel : reprise permise, manuel cité dans `sources[]`.
+
+## Contre-vérification (commit d9df29d39)
+- **Fidélité** : le script, relancé sur la version d'avant correction (5af2533dc), redonne le chapitre livré au caractère près, sauf les deux écarts annoncés.
+- **Écart m10** : « tg α = 0,50 donne α ≈ 26,6° » est juste (26,57°) et ne donne plus la réponse de boss n° 1. Il remplace le texte de m10 ci-dessus.
+- **Écart résumé** : « son point d'application reste sous le solide, sinon il bascule » est conforme au cours corrigé (m2).
+- **Questions neuves re-résolues** : quiz 1 = b ; boss 4 = d (30,9 N ; maximum 34,6 N) ; révision 1 = d ; révision 5 = c ; défi 6 = 18 N (glissement à 24 N). Les cinq clés concordent. Limite : ces questions viennent de l'auditeur, ce n'est donc pas une résolution à l'aveugle par un tiers.
+- **Gates** : `content:check`, `content:qa:strict`, `content:figures:check` et `content:tranche` passent sur le dépôt ; clé la plus longue 0/12, positions a3 b3 c3 d3. Aucune balise HTML hors SVG, pas de LaTeX.
+
+**Verdict : publiable, aucun constat ouvert.**
