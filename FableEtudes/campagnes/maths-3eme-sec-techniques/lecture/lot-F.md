@@ -558,3 +558,143 @@ Pas de page « Math et culture » dans ce chapitre.
 - Erreurs `[sic]` : p.306 (act. 2, triangle ABH) ; p.314 (encadré, u'⃗ pour u⃗) ; p.314 (act. 17, « + 2y » pour « + 2z ») ; p.317 (d(A, P) = 6 au lieu de √6) ; p.320 ex. 9 (« + −z ») ; p.322 ex. 20 (BD⃗ pour DB⃗). Défauts de numérotation : p.307 (pas d'item g), p.315 (2° a puis c).
 - Aucun `[?]`.
 
+## 2.19 Chapitre 19 — Produit vectoriel. Produit mixte (manuel 222351, p.323–335)
+
+2ᵉ partie, chapitre 9. Plan constaté : Introduction (p.323) ; Cours (p.324–330 : « Orientation de l'espace » ; « Produit vectoriel » ; « Coordonnées du produit vectoriel » ; « Produit mixte ») ; Résumé (p.331) ; Exercices et Problèmes (p.332–334) ; Math et culture (p.335). Pas d'activité calculatrice/logiciel.
+
+### Introduction / activités préliminaires (p.323)
+
+- **Activité 1** (p.323) : F⃗ une force appliquée en un point A, O un point. On désigne par 𝔐ₒ⃗(F⃗) le moment de la force F⃗ au point O. Calculer ‖𝔐ₒ⃗(F⃗)‖ sachant que OA = 0,02 (en mètre), ‖F⃗‖ = F = 50 (en newton) et α = π/6 une mesure de l'angle (OA⃗, F⃗). « On rappelle la formule ‖𝔐ₒ⃗(F⃗)‖ = OA.‖F⃗‖.sin α ». (Complément du lecteur : 0,5 N·m.)
+  « Les notions du produit vectoriel et du produit mixte sont des notions très utiles en mathématiques, en mécanique et en physique. Pour introduire ces notions on est amené à orienter l'espace. Comme pour le plan, l'orientation de l'espace se fera intuitivement. »
+  *Figure* : sur quadrillage, segment [OA] descendant de O vers A, flèche F⃗ partant de A vers le haut à droite.
+
+### Cours — activités (p.324–330)
+
+**Orientation de l'espace (p.324–325)**
+
+- **Activité 2** (p.324) : cube ABCDEFGH de côté 1 (ABCD en bas, E au-dessus de A, F de B, G de C, H de D). En appliquant la règle de l'observateur, compléter le tableau « Repère / Repère direct / Repère indirect » : (E, EF⃗, EH⃗, EA⃗) ; (A, AB⃗, AD⃗, AE⃗) [croix déjà placée dans « direct »] ; (G, GF⃗, GH⃗, GC⃗) ; (C, CB⃗, CD⃗, CG⃗) ; (H, HG⃗, HE⃗, HD⃗).
+  Réponses (complément du lecteur) : indirect ; direct ; direct ; indirect ; direct.
+- **Activité 3** (p.325) : (O, i⃗, j⃗, k⃗) un repère direct. Barrer la réponse fausse (directe / indirecte) : 1. chacune des bases (j⃗, k⃗, i⃗) et (k⃗, i⃗, j⃗) ; 2. chacune des bases (j⃗, i⃗, k⃗), (i⃗, k⃗, j⃗) et (k⃗, j⃗, i⃗) ; 3. chacune des bases (−i⃗, j⃗, k⃗), (i⃗, j⃗, −k⃗) et (i⃗, −j⃗, k⃗). (Complément du lecteur : 1. directe ; 2. indirecte ; 3. indirecte.)
+- **Activité 4** (p.325) : (i⃗, j⃗, k⃗) supposée directe. Compléter le tableau « Base directe / Base indirecte » : (−i⃗, j⃗, −k⃗) ; (j⃗, i⃗, −k⃗) ; (−i⃗, −j⃗, −k⃗) ; (−i⃗, −k⃗, j⃗) ; (i⃗, k⃗, −j⃗). (Complément du lecteur : directe ; directe ; indirecte ; indirecte ; directe.)
+
+**Produit vectoriel (p.325–327)** — « Dans toute la suite l'espace ℰ est orienté. »
+
+- **Activité 5** (p.325) : u⃗ et v⃗ deux vecteurs non colinéaires de 𝒲, A un point de ℰ ; B, C et D tels que u⃗ = AB⃗, v⃗ = AC⃗ et ABDC un parallélogramme. Soit θ = BAC, θ ∈ ]0, π[. 1) Calculer l'aire 𝐀 du parallélogramme ABDC. 2) Δ la droite passant par A et perpendiculaire au plan (ABC). Montrer qu'il existe un point M et un seul de D [sic ; juste : de Δ] tel que AM = 𝐀 et (AB⃗, AC⃗, AM⃗) est une base directe. 3) Soit w⃗ = AM⃗ : montrer que w⃗ ne dépend pas du choix du point A et dépend seulement des vecteurs u⃗ et v⃗. (Complément du lecteur : 𝐀 = AB.AC.sin θ.)
+- **Exercice** (p.326) : cube ABCDEFGH de côté 1 de l'activité 2. Calculer AB⃗ ∧ AD⃗ ; AE⃗ ∧ DH⃗ ; GF⃗ ∧ GH⃗ ; AE⃗ ∧ AB⃗ ; CG⃗ ∧ HE⃗ et DH⃗ ∧ AB⃗. (Complément du lecteur : AE⃗ ; 0⃗ ; GC⃗ (= −AE⃗) ; AD⃗ ; AB⃗ ; AD⃗.)
+- **Activité 6** (p.326) : B = (i⃗, j⃗, k⃗) base orthonormée directe. Déterminer i⃗ ∧ j⃗, j⃗ ∧ k⃗, k⃗ ∧ i⃗, j⃗ ∧ i⃗, k⃗ ∧ j⃗ et i⃗ ∧ k⃗. (Complément du lecteur : k⃗, i⃗, j⃗, −k⃗, −i⃗, −j⃗.)
+- **Activité 7** (p.326) : montrer que u⃗ ∧ v⃗ = 0⃗ si et seulement si u⃗ et v⃗ sont colinéaires.
+- **Exercices** (p.327) : 1. Démontrer que (−u⃗) ∧ v⃗ = u⃗ ∧ (−v⃗) = −(u⃗ ∧ v⃗). 2. Démontrer que (u₁⃗ − u₂⃗) ∧ v⃗ = u₁⃗ ∧ v⃗ − u₂⃗ ∧ v⃗. 3. On pose w⃗ = u⃗ ∧ v⃗. Exprimer en fonction de w⃗ : u⃗ ∧ (u⃗ + v⃗), u⃗ ∧ (u⃗ − v⃗), (u⃗ + v⃗) ∧ (u⃗ − v⃗) et (2u⃗ + 3v⃗) ∧ (−6u⃗ + 5v⃗). 4. ABC un triangle de l'espace. a- Montrer que AB⃗ ∧ AC⃗ = CA⃗ ∧ CB⃗ = BC⃗ ∧ BA⃗. b- En déduire que a/sin A = b/sin B = c/sin C, avec a = BC, b = AC et c = AB.
+  (Complément du lecteur pour 3 : w⃗ ; −w⃗ ; −2w⃗ ; 28w⃗.)
+
+**Coordonnées du produit vectoriel (p.327–328)** — titre imprimé « VECORIEL » [sic]
+
+- **Activité 8** (p.327) : 𝒲 muni d'une base orthonormée directe (i⃗, j⃗, k⃗). 1) Exprimer en fonction de i⃗, j⃗ et k⃗ : −2i⃗ ∧ 3j⃗ ; (i⃗ + j⃗) ∧ k⃗ ; (4i⃗ − j⃗) ∧ 2k⃗ ; (i⃗ + j⃗ − k⃗) ∧ (2i⃗ + k⃗) et (3i⃗ − 2j⃗ + k⃗) ∧ (i⃗ + 3j⃗ − 2k⃗). 2) u⃗ = xi⃗ + yj⃗ + zk⃗ et v⃗ = x'i⃗ + y'j⃗ + z'k⃗. Montrer que u⃗ ∧ v⃗ = (yz' − zy')i⃗ + (zx' − xz')j⃗ + (xy' − yx')k⃗.
+  Réponses (complément du lecteur) : −6k⃗ ; i⃗ − j⃗ ; −2i⃗ − 8j⃗ ; i⃗ − 3j⃗ − 2k⃗ ; i⃗ + 7j⃗ + 11k⃗.
+- **Activité 9** (p.328) : calculer u⃗ ∧ v⃗ : a) u⃗(3, −1, 2), v⃗(−2, 1, 4) ; b) u⃗(1, 0, −2), v⃗(0, 5, −7) ; c) u⃗(−2, −4, 6), v⃗(1, 2, −3). (Complément du lecteur : (−6, −16, 1) ; (10, 7, 5) ; 0⃗.)
+
+**Produit mixte (p.329–330)**
+
+- **Activité 10** (p.329) : repère orthonormé direct ; A(1, −1, 2), u⃗(1, −1, 1) et v⃗(2, 0, −1). 1) a- Calculer u⃗ ∧ v⃗. b- En déduire que u⃗ et v⃗ sont non colinéaires. 2) P le plan passant par A et de vecteurs directeurs u⃗ et v⃗. À tout point M(x, y, z) de ℰ on associe le réel m = (u⃗ ∧ v⃗).AM⃗. a- Calculer m en fonction de x, y et z. b- Montrer que M ∈ P signifie que m = 0. c- En déduire une équation cartésienne de P. 3) N le point tel que AN⃗ = u⃗ ∧ v⃗. B un point n'appartenant pas à P, H son projeté orthogonal sur la droite (AN). a- Montrer que |(u⃗ ∧ v⃗).AB⃗| = AH.AN. b- En déduire la position du point B par rapport au plan P en fonction du signe du réel (u⃗ ∧ v⃗).AB⃗.
+  *Figure* : plan P incliné, u⃗ et v⃗ issus de A, N sur la normale au-dessus de P, B et H au-dessous.
+  Réponses (complément du lecteur) : u⃗ ∧ v⃗ (1, 3, 2) ; m = x + 3y + 2z − 2 ; P : x + 3y + 2z − 2 = 0 ; B est du même côté de P que N si le réel est positif, de l'autre côté s'il est négatif.
+- **Activité 11** (p.329) : base orthonormée directe ; u⃗(1, −3, 1), v⃗(2, 1, −1) et w⃗(3, −1, 0). 1) Calculer le produit mixte m = (u⃗ ∧ v⃗).w⃗. 2) Calculer le déterminant |1 2 3 ; −3 1 −1 ; 1 −1 0| ; le comparer avec m. 3) Généraliser le résultat obtenu. (Complément du lecteur : 3 et 3 ; le produit mixte est égal au déterminant.)
+- **Activité 11** (p.330) [numéro imprimé une seconde fois] : u⃗, v⃗ et w⃗ trois vecteurs non coplanaires et O, A, B et C quatre points de ℰ tels que OA⃗ = u⃗ et OB⃗ = v⃗ [il manque OC⃗ = w⃗ à l'impression (complément du lecteur, d'après la figure et la question 2)]. M le point tel que OM⃗ = u⃗ ∧ v⃗. Parallélépipède OADBCA'D'B' (figure). 1) Montrer que OM = S où S est l'aire du parallélogramme OADB. 2) H le projeté orthogonal de C sur (OM). Montrer que |(u⃗ ∧ v⃗).w⃗| = OM.OH. 3) En déduire que |(u⃗ ∧ v⃗).w⃗| = 𝒱 où 𝒱 désigne le volume du parallélépipède OADBCA'D'B'.
+  *Figure* : base OADB (A à droite de O, B vers l'arrière), dessus CA'D'B' ; (OM) verticale, H à la hauteur de C.
+- **Exercice** (p.330) : ℰ rapporté à un repère (O, i⃗, j⃗, k⃗) [à prendre orthonormé direct (complément du lecteur)] ; A(1, 1, 1), B(−1, 2, −1), C(2, 3, 5) et D(1, 0, −1). 1) Calculer (AB⃗ ∧ AC⃗).AD⃗. 2) En déduire que A, B, C et D ne sont pas coplanaires. 3) Volume du parallélépipède déterminé par AB⃗, AC⃗ et AD⃗. (Complément du lecteur : AB⃗ ∧ AC⃗ (8, 6, −5) ; 4 ; volume 4.)
+
+### Cours — définitions, théorèmes, propriétés à retenir (VERBATIM)
+
+> **Orientation de l'espace** (p.324) — « Soit un repère cartésien (O, i⃗ , j⃗ , k⃗) de l'espace. Imaginons un observateur ayant les pieds en O, le corps dans le sens de k⃗ (Troisième vecteur du repère) et regardant le vecteur i⃗ (premier vecteur du repère), voit le vecteur j⃗ (deuxième vecteur du repère) »
+> colonne de gauche, « à sa gauche » : « Dans ce cas on dit que le repère (O, i⃗ , j⃗ , k⃗) est direct. la base (i⃗ , j⃗ , k⃗) est dite directe. »
+> colonne de droite, « ou à sa droite » : « Dans ce cas on dit que le repère (O, i⃗ , j⃗ , k⃗) est indirect. la base (i⃗ , j⃗ , k⃗) est dite indirecte »
+> *Figures* : un bonhomme debout suivant k⃗, face au lecteur, sa droite à gauche de la page et sa gauche à droite ; à gauche, i⃗ vers l'avant et j⃗ vers la droite de la page (direct) ; à droite, i⃗ vers l'avant et j⃗ vers la gauche de la page (indirect).
+
+> **(Encadré, p.324)** — « L'espace ℰ est dit orienté s'il est muni d'un repère direct »
+
+> **Définition** (p.326) — « Soient u⃗ et v⃗ deux vecteurs de 𝒲 .et A, B et C des points de ℰ tels que AB⃗ = u⃗ et AC⃗ = v⃗ On appelle produit vectoriel de u⃗ et v⃗ le vecteur noté u⃗ ∧ v⃗ et défini par: • Lorsque u⃗ et v⃗ sont colinéaires, u⃗ ∧ v⃗ = 0⃗ • Lorsque u⃗ et v⃗ ne sont pas colinéaires, u⃗ ∧ v⃗ est l'unique vecteur tel que : ❖ u⃗ ∧ v⃗ est orthogonal à u⃗ et à v⃗. ❖ (u⃗, v⃗, u⃗ ∧ v⃗) est une base directe de 𝒲. ❖ ‖u⃗ ∧ v⃗‖ = ‖u⃗‖.‖v⃗‖.sin BÂC »
+> *Figure* : u⃗ et v⃗ dans un plan, w⃗ perpendiculaire au plan, vers le haut.
+
+> **(Encadré, p.326)** — « u⃗ et v⃗ étant deux vecteurs orthogonaux et unitaires (u⃗, v⃗, u⃗ ∧ v⃗) est une base orthonormée directe de 𝒲. »
+
+> **Propriétés** (p.326) — « On admet les propriétés suivantes : Soient les vecteurs u⃗ , v⃗ , u₁⃗ , u₂⃗ , v₁⃗ , v₂⃗ de 𝒲 et le réel a. On a : u⃗ ∧ v⃗ = −(v⃗ ∧ u⃗) ; u⃗ ∧ (av⃗) = (au⃗) ∧ v⃗ = a(u⃗ ∧ v⃗) ; u⃗ ∧ (v₁⃗ + v₂⃗) = u⃗ ∧ v₁⃗ + u⃗ ∧ v₂⃗ ; (u₁⃗ + u₂⃗) ∧ v⃗ = u₁⃗ ∧ v⃗ + u₂⃗ ∧ v⃗ » (dans la troisième égalité, le premier u est imprimé sans flèche.)
+
+> **(Encadré, p.327)** — « Si u⃗ (x ; y ; z) et v⃗ (x' ; y' ; z') alors u⃗ ∧ v⃗ (yz' − zy' ; zx' − xz' ; xy' − yx') » (dans une base orthonormée directe, hypothèse de l'activité 8.)
+
+> **Calcul pratique** (p.327) — « Pour mémoriser le calcul des coordonnées de u⃗ ∧ v⃗ on peut adopter la disposition pratique suivante : pour chaque coordonnée on effectue un produit en croix : »
+> *Schéma* : deux colonnes, x y z x y et x' y' z' x' y' ; la première ligne (x, x') ne sert pas ; trois croix successives entre les lignes y/z, z/x et x/y ; diagonale noire descendante (+), diagonale rouge (−) ; résultats yz' − zy', zx' − xz', xy' − yx'.
+
+> **Définition** (p.329) — « On appelle produit mixte de trois vecteurs u⃗ , v⃗ et w⃗ donnés dans cet ordre Le réel m = (u⃗ ∧ v⃗).w⃗ »
+
+### Exemples et exercices résolus (calculs refaits, exacts)
+
+- **Exercice résolu** (p.328) : repère orthonormé direct ; A(1, 2, −3), B(3, −1, 4) et C(4, 0, 5). 1) a- Calculer AB⃗ ∧ AC⃗. b- En déduire que A, B et C ne sont pas alignés. 2) Calculer l'aire du triangle ABC.
+  *Solution* — 1) a- AB⃗(2, −3, 7) et AC⃗(3, −2, 8) ; par la disposition pratique, AB⃗ ∧ AC⃗ (−10, 5, 5). b- « Comme AB⃗ ∧ AC⃗ ≠ 0 [juste : 0⃗] alors les vecteurs AB⃗ et AC⃗ ne sont pas colinéaires par suite les points A , B et C ne sont pas alignés ». 2) « Soit D le point de ℰ tel que ABCD soit un parallélogramme. Soit 𝐀 l'aire de ce parallélogramme. On a : 𝐀 = ‖AB⃗ ∧ AC⃗‖ = √(100 + 25 + 25) = 5√6. Conséquence l'aire du triangle ABC = 5√6/2 ».
+  (Détail, complément du lecteur : (−3)×8 − 7×(−2) = −10 ; 7×3 − 2×8 = 5 ; 2×(−2) − (−3)×3 = 5.)
+
+### Activités calculatrice / logiciel
+
+Aucune dans ce chapitre.
+
+### Résumé du chapitre (p.331, VERBATIM)
+
+> « u⃗ et v⃗ étant deux vecteurs de 𝒲 , A, B et C des points de ℰ tels que AB⃗ = u⃗ et AC⃗ = v⃗ • u⃗ ∧ v⃗ = 0⃗ si et seulement si u⃗ et v⃗ sont colinéaires • si u⃗ et v⃗ ne sont pas colinéaires : ❖ u⃗ ∧ v⃗ est orthogonal à u⃗ et à v⃗ ❖ (u⃗ , v⃗ , u⃗ ∧ v⃗) est une base directe ❖ ‖u⃗ ∧ v⃗‖ = ‖u⃗‖.‖v⃗‖. sin BÂC »
+
+> « ABCD un parallélogramme ‖AB⃗ ∧ AC⃗‖ = aire du parallélogramme ABCD »
+> (Complément du lecteur : exact, car AB⃗ ∧ AC⃗ = AB⃗ ∧ AD⃗ quand ABCD est un parallélogramme.)
+
+> « B = (i⃗ , j⃗ , k⃗) une base orthonormée directe de 𝒲. Si u⃗ (x ; y ; z) , v⃗ (x' ; y' ; z') alors u⃗ ∧ v⃗ (yz' − zy' ; zx' − xz' ; xy' − yx') »
+
+> « Le produit mixte de trois vecteur u⃗ , v⃗ et w⃗ donnés dans cet ordre est le réel m = (u⃗ ∧ v⃗).w⃗ »
+
+> « Soit B = (i⃗ , j⃗ , k⃗) une base orthonormée directe de 𝒲. si u⃗ (x ; y ; z) , v⃗ (x' ; y' ; z') et w⃗ (x'' ; y'' ; z'') alors (u⃗ ∧ v⃗).w⃗ = |x x' x'' ; y y' y'' ; z z' z''| »
+
+> « Les vecteurs u⃗ , v⃗ et w⃗ sont coplanaires si et seulement si le produit mixte (u⃗ ∧ v⃗).w⃗ est nul. »
+
+> « Soit ABCDA'B'C'D' un parallélépipède de volume 𝒱. V = |(AB⃗ ∧ AD⃗).AA'⃗| »
+
+### Exercices et problèmes (p.332–334) — 19 exercices numérotés de 1 à 18 (deux portent le numéro 12)
+
+« Dans toute la suite l'espace ℰ est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). »
+
+- **Ex. 1** (p.332) : simplifier : a) (u⃗ − 2v⃗) ∧ (3u⃗ − (1/2)v⃗) ; b) (3u⃗ − 5v⃗) ∧ (u⃗ + 2v⃗). (Complément du lecteur : (11/2) u⃗ ∧ v⃗ ; 11 u⃗ ∧ v⃗.)
+- **Ex. 2** (p.332) : coordonnées de u⃗ ∧ v⃗ : a) u⃗(1, 2, −1), v⃗(2, 3, −4) ; b) u⃗(−2, 1, 3), v⃗(2/3, −1/3, −1) ; c) u⃗(2, 0, 1), v⃗(0, 3, 2). (Complément du lecteur : (−5, 2, −1) ; 0⃗ ; (−3, −4, 6).)
+- **Ex. 3** (p.332) : u⃗ et v⃗ sont-ils colinéaires ? a) u⃗(4, 3, −2), v⃗(−2, −3/2, 1) ; b) u⃗(1, 2, −1), v⃗(3, 0, −4). (Complément du lecteur : oui ; non.)
+- **Ex. 4** (p.332) : u⃗(2 − √3, 2 + √3, −4) et v⃗(1 − 3√3, 1 + 3√3, −2). a) Calculer u⃗.v⃗ et ‖u⃗ ∧ v⃗‖. b) α une mesure de l'angle (u⃗, v⃗) : déterminer cos α et sin α. (Complément du lecteur : 30 ; 30 ; cos α = sin α = √2/2, angle géométrique π/4.)
+- **Ex. 5** (p.332) : u⃗(1, −2, 1), v⃗(2, 3, 1) et w⃗(0, 1, −2). a) Coordonnées de u⃗ ∧ v⃗, (u⃗ ∧ v⃗) ∧ w⃗ et u⃗ ∧ (v⃗ ∧ w⃗). b) Le produit vectoriel est-il associatif ? (Complément du lecteur : (−5, 1, 7) ; (−9, −10, −5) ; (−8, −9, −10) ; non.)
+- **Ex. 6** (p.332) : A(1, 2, 3), B(4, 2, −1) et C(2, −1, 2). a) Coordonnées de AB⃗ ∧ AC⃗. b) En déduire l'aire du triangle ABC. (Complément du lecteur : (−12, −1, −9) ; √226/2.)
+- **Ex. 7** (p.332) : D intersection des plans P : 2x − y + z − 2 = 0 et Q : x + 3y − z − 3 = 0. a) Point A et vecteur directeur u⃗ de D. b) B(3, −1, 2) : distance de B à D. (Complément du lecteur : A(1, 1, 1), u⃗(−2, 3, 7) ; √(549/62).)
+- **Ex. 8** (p.332) : u⃗(a, b, c), v⃗(a', b', c'). En utilisant les définitions et les expressions analytiques du produit scalaire et du produit vectoriel, démontrer : (a² + b² + c²)(a'² + b'² + c'²) − (aa' + bb' + cc')² = (ab' − ba')² + (bc' − cb')² + (ca' − ac')² (Identité de Lagrange).
+- **Ex. 9** (p.333) : A, B et C trois points. Pour tout point M, u⃗ = MA⃗ ∧ MB⃗ + MB⃗ ∧ MC⃗ + MC⃗ ∧ MA⃗. a) Montrer que u⃗ ne dépend pas de M. b) Montrer que si A, B et C sont non alignés alors u⃗ est normal au plan (ABC). (Complément du lecteur : u⃗ = AB⃗ ∧ AC⃗.)
+- **Ex. 10** (p.333) : u⃗ = (1/(3√5))(−4i⃗ + 5j⃗ − 2k⃗), v⃗ = (1/3)(2i⃗ + 2j⃗ + k⃗) et w⃗ = (1/√5)(i⃗ − 2k⃗). a) Calculer ‖u⃗‖, ‖v⃗‖ et ‖w⃗‖. b) Montrer en utilisant le produit vectoriel que (u⃗, v⃗, w⃗) est une base orthonormée directe. (Complément du lecteur : 1, 1, 1 ; u⃗.v⃗ = 0 et u⃗ ∧ v⃗ = w⃗.)
+- **Ex. 11** (p.333) : u⃗ = (1/3)(2i⃗ + j⃗ − 2k⃗). Déterminer deux vecteurs v⃗ et w⃗ tels que (u⃗, v⃗, w⃗) soit une base orthonormée directe de 𝒲. (Complément du lecteur, une solution : v⃗ = (1/3)(i⃗ + 2j⃗ + 2k⃗), w⃗ = (1/3)(2i⃗ − 2j⃗ + k⃗).)
+- **Ex. 12** (p.333) : produit mixte m = (u⃗ ∧ v⃗).w⃗ : a) u⃗(2, 1, −1), v⃗(3, 1, 2), w⃗(0, 1, 1) ; b) u⃗(1, −1, 1), v⃗(1, 0, 3), w⃗(−2, 1, 0). (Complément du lecteur : −8 ; 4.)
+- **Ex. 12 bis** (p.333) [imprimé « 12 » une seconde fois ; juste : 13] : A un point de ℰ, « v⃗ et w⃗ deux vecteurs non colinéaires de 𝒲 » [sic ; juste : u⃗ et v⃗, les seuls employés ensuite]. a) M un point de ℰ : montrer que M est un point du plan P(A, u⃗, v⃗) si et seulement si (u⃗ ∧ v⃗).AM⃗ = 0. b) Utiliser a) pour déterminer une équation cartésienne du plan P passant par A et de vecteurs directeurs u⃗(1, −2, 3) et v⃗(2, 0, −1). [Les coordonnées de A ne sont pas données.] (Complément du lecteur : u⃗ ∧ v⃗ (2, 7, 4), donc 2(x − x_A) + 7(y − y_A) + 4(z − z_A) = 0.)
+- **Ex. 14** (p.333) : tétraèdre ABCD, m = (AB⃗ ∧ AC⃗).AD⃗ et V son volume. a) Montrer que V = (1/6)|m|. b) Calculer V pour A(1, 1, 1), B(2, 0, 0), C(0, 3, 0) et D(0, 0, −2). (Complément du lecteur : m = −8, V = 4/3.)
+- **Ex. 15** (p.333) : A, B, C et D quatre points non coplanaires. Montrer que l'ensemble des points M tels que (AB⃗ ∧ AC⃗).AD⃗ = (AB⃗ ∧ AC⃗).AM⃗ est un plan parallèle au plan ABC. (Complément du lecteur : le plan passant par D et parallèle à (ABC).)
+- **Ex. 16** (p.333) : A, B, C et D tels que (AB), (AC) et (AD) soient deux à deux orthogonales. m = (AB⃗ ∧ AC⃗).AD⃗. Montrer que |m| = AB.AC.AD. Que représente ce réel ? (Complément du lecteur : le volume du parallélépipède rectangle d'arêtes [AB], [AC], [AD].)
+- **Ex. 17** (p.333–334) : D et D' passent respectivement par A(1, −1, 2) et B(2, 0, −3), de même vecteur directeur u⃗(1, −2, 2). a) Montrer que la distance de D à D' est d = ‖AA'⃗ ∧ u⃗‖/‖u⃗‖ [sic ; juste : ‖AB⃗ ∧ u⃗‖/‖u⃗‖, le point de D' étant nommé B]. b) Calculer alors d. (Complément du lecteur : AB⃗ ∧ u⃗ (−8, −7, −3) ; d = √122/3.)
+- **Ex. 18** (p.334) : A et A' deux points, u⃗ et u'⃗ deux vecteurs non colinéaires ; D = D(A, u⃗) et D' = D(A', u'⃗). (HH') la perpendiculaire commune à D et D', H ∈ D et H' ∈ D'. a) Montrer que les produits mixtes (u⃗ ∧ u'⃗).AA'⃗ et (u⃗ ∧ u'⃗).HH'⃗ sont égaux. Soit m leur valeur commune. b) Montrer que |(u⃗ ∧ u'⃗).HH'⃗| = HH'.‖u⃗ ∧ u'⃗‖. c) En déduire que HH' = |m|/‖u⃗ ∧ v⃗‖ [sic ; juste : ‖u⃗ ∧ u'⃗‖]. d) Calculer HH' pour A(2, 3, −1), A'(1, −1, 0), u⃗(1, 1, −1) et v⃗(2, −1, 2) [sic ; juste : u'⃗]. (Complément du lecteur : u⃗ ∧ u'⃗ (1, −4, −3), m = 12, HH' = 12/√26 = 6√26/13.)
+
+### Math et culture (p.335)
+
+Hermann Günt Grassmann [sic ; prénoms usuels : Hermann Günther], mathématicien allemand (1809–1877) : en 1839, dans un ouvrage sur la théorie des marées, il développe le « produit géométrique » de deux vecteurs, aire dirigée du parallélogramme construit sur eux, munie d'un vecteur perpendiculaire à son plan.
+On lui doit aussi le produit géométrique de trois vecteurs — l'actuel produit mixte — défini à partir du volume du parallélépipède construit sur les trois vecteurs. (Portrait.)
+
+### Vocabulaire et notations du manuel
+
+- Produit vectoriel : **u⃗ ∧ v⃗** (jamais ×). Produit mixte : **(u⃗ ∧ v⃗).w⃗**, noté m ; la notation [u⃗, v⃗, w⃗] n'est pas employée.
+- Repère ou base **direct(e)** / **indirect(e)** ; « règle de l'observateur » (bonhomme). « Espace orienté ». « Base orthonormée directe ».
+- « Vecteurs unitaires » ; aire notée 𝐀 ou S ; volume 𝒱 ou V (même signe imprimé que l'ensemble des vecteurs du plan) ; l'espace parfois imprimé ξ au lieu de ℰ (p.330, 333).
+- Angle géométrique BÂC ∈ ]0, π[ dans la norme ; l'angle « (u⃗, v⃗) » n'est écrit qu'à l'exercice 4 et dans l'activité 1.
+- 𝔐ₒ⃗(F⃗) : moment d'une force.
+
+### Bornes de scope
+
+- ✅ INCLUS : orientation de l'espace par la règle de l'observateur ; bases directes et indirectes ; définition du produit vectoriel (direction, sens, norme) ; propriétés algébriques admises ; coordonnées et disposition pratique ; aires du parallélogramme et du triangle ; colinéarité et alignement ; équation d'un plan par (u⃗ ∧ v⃗).AM⃗ = 0 ; produit mixte, égalité avec le déterminant, coplanarité ; volume du parallélépipède et du tétraèdre ; en exercice, distance de deux droites parallèles, d'un point à une droite, longueur de la perpendiculaire commune.
+- ⛔ EXCLU : règle des trois doigts ou du tire-bouchon ; double produit vectoriel (seule la non-associativité, sur un exemple) ; démonstration de la bilinéarité (admise) ; permutation circulaire du produit mixte énoncée comme propriété ; formule de la distance point-droite dans le cours (exercices seulement) ; sphère.
+
+### Sondage et incertitudes
+
+- Pages lues sur image : 323 à 335, toutes. Zooms 200 dpi : p.326 (propriétés), 332 (ex. 2 et 4), 333 (ex. 10).
+- Erreurs `[sic]` : p.325 (act. 5, « de D » pour « de Δ ») ; p.327 (titre « VECORIEL ») ; p.333 (ex. 12 bis, v⃗ et w⃗ pour u⃗ et v⃗) ; p.334 ex. 17 (AA'⃗ pour AB⃗) ; p.334 ex. 18 c et d (v⃗ pour u'⃗) ; p.335 (« Günt »). Omissions : p.330 (OC⃗ = w⃗ ; repère non précisé orthonormé direct) ; p.333 (coordonnées de A) ; p.328 (« ≠ 0 » sans flèche). Numérotation : deux « Activité 11 » (p.329 et 330), deux exercices 12 et pas de 13 (p.333).
+- Aucun `[?]`.
