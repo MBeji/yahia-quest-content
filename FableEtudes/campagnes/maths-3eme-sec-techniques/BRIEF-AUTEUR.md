@@ -21,6 +21,9 @@ Tu écris **un seul chapitre**, en entier et en un seul passage : `/home/user/ya
 ## Longueur de la clé : mesurée dès l'écriture
 La bonne réponse n'est **strictement la plus longue** que dans **≤ 20 %** des questions du chapitre, et ce n'est pas remplacé par « la plus courte ». Clé nue, justification dans l'`explanation` ; distracteurs de même forme et de même longueur, chacun étant le **résultat d'une erreur précise exécutée**.
 
+## Une tâche par question
+`content:tranche` liste les paires proches. Deux questions qui demandent la même chose avec d'autres nombres (« ensemble de définition de… », « que vaut lim… ») sont un doublon : change la **tâche** (sens inverse, erreur à repérer dans une copie, paramètre, lecture d'un tableau, situation technique). Vise 0 paire dans ton chapitre et avec les chapitres frères, dès l'écriture.
+
 ## Défauts récurrents à éviter
 Cours qui se contredit ; règle en absolu ; hypothèse de théorème oubliée ; distracteur absurde, équivalent à la clé (forme non simplifiée !) ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ou un exemple du cours ; difficulté 3 sur du rappel ; notion testée non enseignée ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée ; `misconceptionTag` qui ne dit pas l'erreur exécutée. Énoncé qui s'appuie sur une figure ou une courbe absente : décris-la en mots ou en tableau.
 Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, ligne vide entre un tableau et `:::`.
