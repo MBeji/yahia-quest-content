@@ -60,3 +60,6 @@ Notions, nombre de questions, clé la plus longue n/N, étiquettes neuves, doute
 7. **Notion testée mais non enseignée** : chaque question renvoie à une phrase précise du cours.
 8. Dans le cours, toute donnée absente de la fiche porte « valeurs d'illustration », `::: verifie` compris ; un prix ou un tarif du manuel est dit « du manuel ».
 9. Figures : aucune étiquette sur une droite, un point de mesure ou un trait.
+
+**Le défaut n° 1 revient à chaque audit (5 questions sur 29 au ch. 04).** Avant de rendre, écris dans ton dossier de travail un tableau des 29 questions : phrase du cours qui l'enseigne · exemple ou `::: verifie` le plus proche · ce que la question demande **de plus** (grandeur inverse, étape ajoutée, lecture de graphe, choix de méthode, erreur à repérer). Une ligne où la dernière colonne dit seulement « autres nombres » est une question à réécrire. Une question dont la réponse est une phrase du cours aussi.
+Toute notation employée dans une question (« // », indices, symboles) est présentée dans le cours.

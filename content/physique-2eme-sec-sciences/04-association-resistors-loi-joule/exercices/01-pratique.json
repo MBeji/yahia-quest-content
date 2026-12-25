@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "On branche entre les deux mêmes points un résistor de 30 Ω et un de 60 Ω. Quelle résistance unique les remplace, en ohm ?",
+      "prompt": "On branche entre les deux mêmes points trois résistors de 20 Ω, 30 Ω et 60 Ω. Quelle résistance unique les remplace, en ohm ?",
       "answerKey": {
-        "value": 20,
+        "value": 10,
         "unit": "Ω"
       },
-      "explanation": "R = 30 × 60 / (30 + 60) = 1800 / 90 = 20 Ω, inférieure à 30 Ω.",
+      "explanation": "1/R = 1/20 + 1/30 + 1/60 = 3/60 + 2/60 + 1/60 = 6/60, donc R = 10 Ω, inférieure à 20 Ω.",
       "difficulty": 1
     },
     {
@@ -81,16 +81,6 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Un résistor de 20 Ω est parcouru pendant 60 s par un courant de 0,50 A. Calculer l'énergie dégagée, en joule.",
-      "answerKey": {
-        "value": 300,
-        "unit": "J"
-      },
-      "explanation": "E<sub>th</sub> = R·I²·Δt = 20 × 0,50² × 60 = 20 × 0,25 × 60 = 300 J.",
-      "difficulty": 1
-    },
-    {
       "prompt": "Quelle association de deux résistors équivaut exactement à 250 Ω ?",
       "options": [
         {
@@ -115,6 +105,16 @@
       "correctOption": "d",
       "explanation": "100 + 150 = 250 Ω en série. Le parallèle de 100 Ω et 150 Ω vaut 60 Ω, celui des deux 125 Ω vaut 62,5 Ω, et 500 + 250 vaut 750 Ω.",
       "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor parcouru pendant 2 min par un courant de 0,50 A dégage 600 J. Calculer sa résistance, en ohm.",
+      "answerKey": {
+        "value": 20,
+        "unit": "Ω"
+      },
+      "explanation": "Δt = 120 s et R = E<sub>th</sub> / (I²·Δt) = 600 / (0,25 × 120) = 600 / 30 = 20 Ω.",
+      "difficulty": 2
     }
   ]
 }

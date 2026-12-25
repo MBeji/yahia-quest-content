@@ -17,31 +17,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Trois résistors de 100 Ω, 220 Ω et 470 Ω sont montés d'abord en série, puis en parallèle, sous la même alimentation. Lequel dissipe le plus de puissance dans chaque cas ?",
+      "prompt": "Trois résistors identiques : R1 est en série avec l'association en parallèle de R2 et R3. R1 dissipe 8 W. Quelle puissance dissipe R2 ?",
       "options": [
         {
           "id": "a",
-          "text": "Série : 100 Ω ; parallèle : 470 Ω",
-          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+          "text": "4 W",
+          "misconceptionTag": "phys.ohm.puissance-carre-oublie"
         },
         {
           "id": "b",
-          "text": "Série : 470 Ω ; parallèle : 100 Ω"
+          "text": "2 W"
         },
         {
           "id": "c",
-          "text": "Série : 470 Ω ; parallèle : 470 Ω",
+          "text": "8 W",
           "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
         },
         {
           "id": "d",
-          "text": "Série : 100 Ω ; parallèle : 100 Ω",
-          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+          "text": "16 W"
         }
       ],
       "correctOption": "b",
-      "explanation": "En série I est commune, 𝒫 = R·I² : le plus grand (470 Ω) domine. En parallèle U est commune, 𝒫 = U²/R : le plus petit (100 Ω) domine.",
-      "difficulty": 2
+      "explanation": "R2 et R3 sont identiques : le courant I de R1 se partage en deux moitiés. Avec 𝒫 = R·I², une intensité deux fois plus petite donne une puissance quatre fois plus petite : 8 / 4 = 2 W. Répondre 4 W oublie le carré.",
+      "difficulty": 3
     },
     {
       "prompt": "Un résistor sous tension constante dissipe 100 W. On place un second résistor identique en série avec lui, sur la même source. Quelle est la puissance dissipée par l'ensemble ?",

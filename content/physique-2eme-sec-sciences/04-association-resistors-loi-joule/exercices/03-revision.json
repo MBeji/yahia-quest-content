@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Deux résistors R1 = 100 Ω et R2 = 300 Ω sont en série sous 12 V. Calculer la tension aux bornes de R1, en volt.",
+      "prompt": "Dans un montage de deux résistors en série alimenté en 12 V, un voltmètre lit 3,0 V aux bornes d'un résistor de 100 Ω. Quelle est, en ohm, la résistance du second résistor ?",
       "answerKey": {
-        "value": 3,
-        "unit": "V"
+        "value": 300,
+        "unit": "Ω"
       },
-      "explanation": "R = 400 Ω, I = 12 / 400 = 0,030 A, donc U1 = 100 × 0,030 = 3 V : R1 prend le quart de la tension.",
+      "explanation": "Dans le résistor de 100 Ω, I = 3,0 / 100 = 0,030 A, et c'est aussi le courant du second. Celui-ci reçoit 12 − 3,0 = 9,0 V, donc sa résistance est 9,0 / 0,030 = 300 Ω.",
       "difficulty": 2
     },
     {
@@ -54,30 +54,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux résistors de 2,0 kΩ à 5 % sont montés en série. Entre quelles valeurs se trouve la résistance équivalente ?",
+      "prompt": "Un résistor de 100 Ω à 10 % est en série avec un résistor de 400 Ω à 5 %. Quelle est l'incertitude relative de l'association ?",
       "options": [
         {
           "id": "a",
-          "text": "3,6 à 4,4 kΩ",
+          "text": "15 %",
           "misconceptionTag": "phys.assoc.tolerances-additionnees"
         },
         {
           "id": "b",
-          "text": "3,8 à 4,2 kΩ"
+          "text": "6 %"
         },
         {
           "id": "c",
-          "text": "1,9 à 2,1 kΩ",
-          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+          "text": "7,5 %"
         },
         {
           "id": "d",
-          "text": "3,9 à 4,1 kΩ",
-          "misconceptionTag": "phys.assoc.tolerances-additionnees"
+          "text": "5 %"
         }
       ],
       "correctOption": "b",
-      "explanation": "Chaque résistance est entre 1,9 et 2,1 kΩ, donc la somme est entre 3,8 et 4,2 kΩ. L'incertitude relative reste 5 % : elle ne passe pas à 10 %, ni à 2,5 %.",
+      "explanation": "Les écarts en ohm s'ajoutent en série : 10 % de 100 Ω font 10 Ω, 5 % de 400 Ω font 20 Ω, soit 30 Ω pour 500 Ω. 30 / 500 = 6 %. Ni la somme (15 %) ni la moyenne (7,5 %) des tolérances ne convient.",
       "difficulty": 2
     },
     {
@@ -92,30 +90,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "On relève (tension ; intensité) :\nX : (2 V ; 10 mA), (4 V ; 20 mA), (6 V ; 30 mA)\nY : (2 V ; 10 mA), (4 V ; 16 mA), (6 V ; 21 mA)\nQue peut-on conclure ?",
+      "prompt": "On relève pour un dipôle D (tension ; intensité) : (2 V ; 10 mA), (4 V ; 20 mA), (6 V ; 26 mA), (8 V ; 30 mA). D'après ces mesures, un résistor de 200 Ω peut-il remplacer D ?",
       "options": [
         {
           "id": "a",
-          "text": "Équivalents : leur premier point coïncide",
+          "text": "Oui, quelle que soit la tension",
           "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
         },
         {
           "id": "b",
-          "text": "Équivalents : les tensions sont les mêmes",
-          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+          "text": "Oui, seulement au-delà de 6 V"
         },
         {
           "id": "c",
-          "text": "Non équivalents : les courants diffèrent"
+          "text": "Oui, seulement jusqu'à 4 V"
         },
         {
           "id": "d",
-          "text": "Équivalents : les courants croissent tous deux",
-          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+          "text": "Non, sous aucune tension"
         }
       ],
       "correctOption": "c",
-      "explanation": "À 4 V, X est traversé par 20 mA et Y par 16 mA : les caractéristiques diffèrent. Un point commun à 2 V ne suffit pas, pas plus que des courants qui augmentent avec U.",
+      "explanation": "Le résistor de 200 Ω laisse passer 10, 20, 30 et 40 mA sous 2, 4, 6 et 8 V. Les points coïncident à 2 V et 4 V, puis s'écartent : l'équivalence n'est valable que sur ce petit intervalle.",
       "difficulty": 2
     }
   ]
