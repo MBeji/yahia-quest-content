@@ -6,11 +6,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pour tout β > 0, il existe α > 0 : |x − a| < α entraîne |f(x) − f(a)| < β"
+          "text": "Il existe β > 0, pour tout α > 0 : |x − a| < α entraîne |f(x) − f(a)| < β"
         },
         {
           "id": "b",
-          "text": "Il existe β > 0, pour tout α > 0 : |x − a| < α entraîne |f(x) − f(a)| < β"
+          "text": "Pour tout β > 0, il existe α > 0 : |x − a| < α entraîne |f(x) − f(a)| < β"
         },
         {
           "id": "c",
@@ -21,7 +21,7 @@
           "text": "Pour tout β > 0, il existe α > 0 : |f(x) − f(a)| < α entraîne |x − a| < β"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "explanation": "On impose d'abord l'écart β sur f(x), aussi petit qu'on veut. On cherche ensuite un écart α sur x qui suffit. Les autres phrases inversent l'ordre des choix ou le sens de l'implication.",
       "difficulty": 1
     },
@@ -39,22 +39,22 @@
       "options": [
         {
           "id": "a",
-          "text": "x ↦ (x − 1)/(x² + 4)"
-        },
-        {
-          "id": "b",
           "text": "x ↦ (x + 4)/(x² − 1)"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "x ↦ (x² + 4)/(x − 1)"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "x ↦ √(x + 4)/(x² + 1)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (x − 1)/(x² + 4)"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "x² + 4 ne s'annule jamais : (x − 1)/(x² + 4) est rationnelle et définie sur ℝ. Les deux autres quotients ont des valeurs interdites, et √(x + 4) n'existe que pour x ≥ −4.",
       "difficulty": 1
     },
@@ -88,24 +88,24 @@
       "options": [
         {
           "id": "a",
-          "text": "f(x) = 0 a au moins une solution dans [1 ; 5]"
-        },
-        {
-          "id": "b",
           "text": "f(x) = 0 a exactement une solution dans [1 ; 5]",
           "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "f(x) = 4 n'a aucune solution dans l'intervalle [1 ; 5]",
           "misconceptionTag": "math.ana.image-intervalle-par-les-bornes"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 0 a au moins une solution dans [1 ; 5]"
         },
         {
           "id": "d",
           "text": "f est une fonction croissante sur [1 ; 5]"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "0 est entre f(1) = −2 et f(5) = 3 : il y a au moins une solution. Le théorème ne dit ni combien il y en a, ni comment f varie, ni si f peut dépasser 3.",
       "difficulty": 2
     },

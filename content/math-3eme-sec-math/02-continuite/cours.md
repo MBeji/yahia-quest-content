@@ -48,13 +48,14 @@ Continue en a : f(x) est aussi proche qu'on veut de f(a), dès que x est assez p
 
 ## 📚 Les fonctions usuelles et la valeur absolue
 
-Faut-il refaire le travail avec β et α pour chaque fonction ? Non.
+Faut-il refaire le travail avec β et α pour chaque fonction ?
+Non : quelques résultats généraux suffisent, et on les applique directement.
 
-::: theoreme
+::: propriete
 **Théorème (admis)** — Les fonctions constantes, linéaires, affines, x ↦ x², les polynômes sont continus en tout réel. Les fonctions rationnelles sont continues en tout réel où elles sont définies. x ↦ 1/x est continue en tout réel a ≠ 0. x ↦ √x est continue en tout réel a **strictement** positif.
 :::
 
-::: theoreme
+::: propriete
 **Valeur absolue** — Soit f définie sur un intervalle ouvert I, et a un réel de I. Si f est continue en a, alors |f| est continue en a.
 :::
 
@@ -83,12 +84,13 @@ f continue en a entraîne |f| continue en a. La réciproque est fausse.
 ## ➗ Opérations et racine carrée
 
 La fonction x ↦ √(x² + 3)/(x − 1) n'est pas dans la liste des fonctions usuelles. Comment conclure ?
+On la découpe en fonctions plus simples, puis on recolle les morceaux.
 
-::: theoreme
+::: propriete
 **Opérations (admis)** — f et g définies sur un intervalle ouvert I, a dans I, k réel. Si f et g sont continues en a, alors f + g, f × g et k × f sont continues en a. Si de plus g(a) ≠ 0, alors f/g est continue en a. En particulier, si f est continue en a et f(a) ≠ 0, alors 1/f est continue en a.
 :::
 
-::: theoreme
+::: propriete
 **Racine carrée** — Soit f définie et **positive** sur un intervalle ouvert I, et a dans I. Si f est continue en a, alors √f est continue en a.
 :::
 
@@ -116,12 +118,13 @@ Somme, produit, quotient (dénominateur non nul) et racine d'une fonction positi
 ## ↔️ Continuité à droite et à gauche
 
 La fonction x ↦ √x n'existe pas à gauche de 0. Peut-on tout de même parler de continuité en 0 ?
+On ne regarde alors les valeurs de x que d'un seul côté du point.
 
 ::: definition
 **Un seul côté** — f définie sur un intervalle I, a dans I. f est **continue à droite en a** si, pour tout β > 0, il existe α > 0 tel que : si x est dans I et 0 ≤ x − a < α, alors |f(x) − f(a)| < β. Pour la **continuité à gauche**, on remplace 0 ≤ x − a < α par 0 ≤ a − x < α.
 :::
 
-::: theoreme
+::: propriete
 **Lien** — f définie sur un intervalle ouvert contenant a. f est continue en a si et seulement si f est continue à droite **et** à gauche en a.
 :::
 
@@ -151,6 +154,7 @@ Continue en a = continue à droite et continue à gauche en a.
 ## 📏 Continuité sur un intervalle
 
 La fonction x ↦ √(6 − 2x) vit sur ]−∞ ; 3]. Que veut dire « continue » sur tout cet intervalle, borne comprise ?
+À l'intérieur, on regarde les deux côtés ; à la borne 3, seule la gauche existe.
 
 ::: definition
 **Sur un intervalle** — f est continue sur ]a ; b[ si elle est continue en tout réel de ]a ; b[ (a et b finis ou infinis). Sur ]a ; b] : continue sur ]a ; b[ et à gauche en b. Sur [a ; b[ : continue sur ]a ; b[ et à droite en a. Sur [a ; b] : continue sur ]a ; b[, à droite en a et à gauche en b.
@@ -184,6 +188,7 @@ Aux bornes d'un intervalle, un seul côté suffit : droite à gauche de l'interv
 ## 🗺️ Image d'un intervalle
 
 Quand x parcourt [−1 ; 2], quelles valeurs prend f(x) = x² − 2 ?
+On rassemble toutes ces images dans un seul ensemble, que l'on va nommer.
 
 ::: definition
 **Image d'un ensemble** — f définie sur D et A une partie de D : f(A) = {f(x) ; x ∈ A}, l'ensemble des images des réels de A.
@@ -199,7 +204,7 @@ Quand x parcourt [−1 ; 2], quelles valeurs prend f(x) = x² − 2 ?
 3. On lit f([−1 ; 2]) = [−2 ; 2].
 :::
 
-::: theoreme
+::: propriete
 **Théorème (admis)** — L'image d'un intervalle par une fonction continue est un intervalle.
 :::
 
@@ -221,14 +226,15 @@ f continue sur un intervalle I : f(I) est un intervalle. Pour le trouver, on lit
 
 ## 🔍 Équations f(x) = k
 
-L'équation x³ − 3x − 1 = 1 n'a pas de formule au programme. Peut-on au moins savoir qu'elle a des solutions ?
+L'équation x³ − 3x − 1 = 0 n'a pas de formule au programme. Peut-on au moins savoir qu'elle a des solutions ?
+On compare les valeurs de la fonction aux deux bouts d'un intervalle.
 
-::: theoreme
+::: propriete
 **Théorème (admis)** — f définie et **continue sur un intervalle I**, a et b dans I avec a < b. Pour tout réel k compris entre f(a) et f(b), l'équation f(x) = k possède **au moins une** solution dans [a ; b].
 :::
 
-::: figure La droite d'ordonnée 1 coupe ici la courbe trois fois : « au moins une » ne dit pas combien
-<svg viewBox="0 0 300 240"><title>Courbe continue coupée trois fois par la droite d'ordonnée 1</title><line x1="24.0" y1="216.0" x2="24.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="66.0" y1="216.0" x2="66.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="108.0" y1="216.0" x2="108.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="150.0" y1="216.0" x2="150.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="192.0" y1="216.0" x2="192.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="234.0" y1="216.0" x2="234.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="276.0" y1="216.0" x2="276.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="216.0" x2="276.0" y2="216.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="192.0" x2="276.0" y2="192.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="168.0" x2="276.0" y2="168.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="144.0" x2="276.0" y2="144.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="120.0" x2="276.0" y2="120.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="96.0" x2="276.0" y2="96.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="72.0" x2="276.0" y2="72.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="48.0" x2="276.0" y2="48.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="24.0" x2="276.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="120.0" x2="276.0" y2="120.0" stroke="#0f172a" stroke-width="1.4"/><line x1="150.0" y1="216.0" x2="150.0" y2="24.0" stroke="#0f172a" stroke-width="1.4"/><polygon points="283.0,120.0 274.0,116.0 274.0,124.0" fill="#0f172a"/><polygon points="150.0,17.0 146.0,26.0 154.0,26.0" fill="#0f172a"/><line x1="24.0" y1="96.0" x2="276.0" y2="96.0" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="61.8,215.1 64.8,198.2 67.8,182.9 70.8,169.0 73.8,156.5 76.8,145.4 79.9,135.5 82.9,126.9 85.9,119.5 88.9,113.2 91.9,107.9 94.9,103.7 97.9,100.5 100.9,98.2 103.9,96.7 107.0,96.0 110.0,96.2 113.0,97.0 116.0,98.4 119.0,100.5 122.0,103.1 125.0,106.2 128.0,109.8 131.0,113.7 134.0,118.0 137.1,122.5 140.1,127.3 143.1,132.2 146.1,137.3 149.1,142.4 152.1,147.6 155.1,152.7 158.1,157.7 161.1,162.6 164.1,167.3 167.2,171.8 170.2,175.9 173.2,179.7 176.2,183.1 179.2,186.0 182.2,188.4 185.2,190.2 188.2,191.4 191.2,192.0 194.2,191.8 197.2,190.8 200.3,189.0 203.3,186.4 206.3,182.7 209.3,178.1 212.3,172.5 215.3,165.7 218.3,157.8 221.3,148.7 224.3,138.4 227.3,126.7 230.4,113.7 233.4,99.2 236.4,83.3 239.4,65.9 242.4,46.8" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85.7" cy="96.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="135.4" cy="96.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="228.9" cy="96.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><text x="66.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text><text x="234.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><text x="140.0" y="196.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−3</text><text x="40.8" y="86.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y = 1</text><text x="141.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="276.0" y="111.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="161.0" y="28.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text></svg>
+::: figure Ici k = 0 : la courbe coupe trois fois l'axe des abscisses, et « au moins une » ne dit pas combien
+<svg viewBox="0 0 300 240"><title>Courbe continue de x³ − 3x − 1 qui coupe trois fois l'axe des abscisses</title><line x1="24.0" y1="216.0" x2="24.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="66.0" y1="216.0" x2="66.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="108.0" y1="216.0" x2="108.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="150.0" y1="216.0" x2="150.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="192.0" y1="216.0" x2="192.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="234.0" y1="216.0" x2="234.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="276.0" y1="216.0" x2="276.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="216.0" x2="276.0" y2="216.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="192.0" x2="276.0" y2="192.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="168.0" x2="276.0" y2="168.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="144.0" x2="276.0" y2="144.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="120.0" x2="276.0" y2="120.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="96.0" x2="276.0" y2="96.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="72.0" x2="276.0" y2="72.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="48.0" x2="276.0" y2="48.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="24.0" x2="276.0" y2="24.0" stroke="#e2e8f0" stroke-width="1"/><line x1="24.0" y1="120.0" x2="276.0" y2="120.0" stroke="#0f172a" stroke-width="1.4"/><line x1="150.0" y1="216.0" x2="150.0" y2="24.0" stroke="#0f172a" stroke-width="1.4"/><polygon points="283.0,120.0 274.0,116.0 274.0,124.0" fill="#0f172a"/><polygon points="150.0,17.0 146.0,26.0 154.0,26.0" fill="#0f172a"/><polyline points="61.8,215.1 64.8,198.2 67.8,182.9 70.8,169.0 73.8,156.5 76.8,145.4 79.9,135.5 82.9,126.9 85.9,119.5 88.9,113.2 91.9,107.9 94.9,103.7 97.9,100.5 100.9,98.2 103.9,96.7 107.0,96.0 110.0,96.2 113.0,97.0 116.0,98.4 119.0,100.5 122.0,103.1 125.0,106.2 128.0,109.8 131.0,113.7 134.0,118.0 137.1,122.5 140.1,127.3 143.1,132.2 146.1,137.3 149.1,142.4 152.1,147.6 155.1,152.7 158.1,157.7 161.1,162.6 164.1,167.3 167.2,171.8 170.2,175.9 173.2,179.7 176.2,183.1 179.2,186.0 182.2,188.4 185.2,190.2 188.2,191.4 191.2,192.0 194.2,191.8 197.2,190.8 200.3,189.0 203.3,186.4 206.3,182.7 209.3,178.1 212.3,172.5 215.3,165.7 218.3,157.8 221.3,148.7 224.3,138.4 227.3,126.7 230.4,113.7 233.4,99.2 236.4,83.3 239.4,65.9 242.4,46.8" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85.7" cy="120.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="135.4" cy="120.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="228.9" cy="120.0" r="4" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><text x="66.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text><text x="234.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><text x="140.0" y="196.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−3</text><text x="140.0" y="100.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><text x="141.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="276.0" y="111.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="161.0" y="28.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text></svg>
 :::
 
 ::: exemple Les solutions de x³ − 3x − 1 = 0
@@ -255,6 +261,7 @@ Continuité + k entre f(a) et f(b) : au moins une solution dans [a ; b].
 ## ✂️ Encadrer une solution
 
 On sait que x³ + x − 3 = 0 a une solution α dans [1 ; 2]. Comment serrer cet encadrement ?
+L'idée est de garder à chaque pas un intervalle où f change de signe.
 
 ::: methode
 **Dichotomie** — 1. On calcule le signe de f au milieu m de [a ; b]. 2. Si f(a) et f(m) sont de signes contraires, on garde [a ; m]. 3. Sinon, on garde [m ; b] (et si f(m) = 0, m est une solution). 4. On recommence. La longueur est divisée par 2 à chaque pas.
