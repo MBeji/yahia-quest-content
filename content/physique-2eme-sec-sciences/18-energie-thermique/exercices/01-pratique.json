@@ -1,0 +1,144 @@
+{
+  "title": "Pratique ⭐ : Chaud, froid et transferts",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un réchaud cède 12,555 kJ à une casserole, puis encore 8,37 kJ à une seconde. Quelle quantité de chaleur totale a-t-il cédée, en kcal ? (1 cal = 4,185 J)",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "kcal"
+      },
+      "explanation": "Total : 12,555 + 8,37 = 20,925 kJ = 20 925 J. Comme 1 kcal = 4185 J, Q = 20 925 / 4185 = 5 kcal.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un ballon gonflé roule sur une table haute. On cite :\n1. l'énergie cinétique du ballon qui avance ;\n2. les énergies cinétiques des molécules d'air agitées ;\n3. l'énergie potentielle due à la hauteur du ballon ;\n4. l'énergie potentielle d'interaction entre les molécules d'air.\nCombien font partie de l'énergie interne de l'air enfermé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une",
+          "misconceptionTag": "phys.th.macro-micro-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Deux"
+        },
+        {
+          "id": "c",
+          "text": "Trois",
+          "misconceptionTag": "phys.th.macro-micro-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Quatre",
+          "misconceptionTag": "phys.th.macro-micro-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'énergie interne est microscopique : E_Cm (cas 2) et E_pm (cas 4). L'avancée et la hauteur du ballon, cas 1 et 3, relèvent de l'énergie mécanique, macroscopique.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une plaque chauffante a une puissance thermique de 1,2 kW pendant 7,0 min, puis de 0,60 kW pendant 5,0 min. Quelle quantité de chaleur totale fournit-elle, en kJ ?",
+      "answerKey": {
+        "value": 684,
+        "tolerance": 1,
+        "unit": "kJ"
+      },
+      "explanation": "Q = 𝒫_th × Δt pour chaque phase : 1200 × 420 = 504 000 J et 600 × 300 = 180 000 J. Total : 684 kJ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un congélateur dont l'air est à −18 °C, on place un glaçon à 0 °C et une barquette de glace sortie d'un appareil à −25 °C. Juste après, lequel de ces deux corps reçoit de l'énergie par chaleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le glaçon seulement",
+          "misconceptionTag": "phys.th.sens-transfert-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le glaçon et la barquette",
+          "misconceptionTag": "phys.th.sens-transfert-inverse"
+        },
+        {
+          "id": "c",
+          "text": "La barquette seulement"
+        },
+        {
+          "id": "d",
+          "text": "Ni l’un ni l’autre : ils sont gelés",
+          "misconceptionTag": "phys.th.temperature-energie-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le transfert va du chaud vers le froid. Le glaçon (0 °C) est plus chaud que l'air : il cède. La barquette (−25 °C) est plus froide que l'air : elle reçoit.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Au centre d'un support, on chauffe quatre tiges de même longueur, A, B, C et D, munies d'un peu de cire au bout. La cire fond après : A, 95 s ; B, 40 s ; C, 150 s ; D, 60 s.\nRange les tiges de la meilleure conductrice thermique à la moins bonne.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tige A"
+        },
+        {
+          "id": "b",
+          "text": "Tige B"
+        },
+        {
+          "id": "c",
+          "text": "Tige C"
+        },
+        {
+          "id": "d",
+          "text": "Tige D"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Plus la cire fond tôt, plus l'énergie s'est propagée vite, donc meilleure est la conductibilité : B (40 s), D (60 s), A (95 s), C (150 s).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux casseroles identiques contiennent la même quantité d'eau pure bouillante. L'une est sur un feu doux, l'autre sur un feu fort. Que constate-t-on après 10 min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Température plus haute à feu fort, même eau",
+          "misconceptionTag": "phys.th.palier-ignore"
+        },
+        {
+          "id": "b",
+          "text": "Même température et même eau restante"
+        },
+        {
+          "id": "c",
+          "text": "Température plus haute et moins d'eau à feu fort",
+          "misconceptionTag": "phys.th.palier-ignore"
+        },
+        {
+          "id": "d",
+          "text": "Même température, moins d'eau à feu fort"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pendant l'ébullition, la température de l'eau pure reste constante. Le feu fort cède plus d'énergie dans le même temps : davantage d'eau passe à l'état de vapeur.",
+      "difficulty": 2
+    }
+  ]
+}
