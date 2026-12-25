@@ -1,0 +1,188 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Bilans et pyramides sous la loupe",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Exemple d'illustration : un lézard ingère 200 kcal de nourriture. Son rendement d'assimilation est de 88 % et les pertes par respiration valent 73,5 % de l'ingéré. Combien de kcal servent à sa croissance ?",
+      "answerKey": {
+        "value": 29,
+        "unit": "kcal"
+      },
+      "explanation": "R = A − C, donc C = A − R = 88 − 73,5 = 14,5 %. La croissance représente 14,5 % de 200 kcal, soit 29 kcal.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Exemple d'illustration : une forêt a, en biomasse sèche, P = 800 g/m², C1 = 200 g/m² et C2 = 50 g/m². Quel dessin est à l'échelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "<svg viewBox=\"0 0 134 84\"><title>Pyramide à trois niveaux, C2 en haut, C1 au milieu, P en bas</title><rect x=\"52\" y=\"8\" width=\"20\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C2</text><rect x=\"42\" y=\"32\" width=\"40\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C1</text><rect x=\"22\" y=\"56\" width=\"80\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P</text></svg>",
+          "misconceptionTag": "bio.trophique.pyramide-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "<svg viewBox=\"0 0 134 84\"><title>Pyramide à trois niveaux, C2 en haut, C1 au milieu, P en bas</title><rect x=\"42\" y=\"8\" width=\"40\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C2</text><rect x=\"32\" y=\"32\" width=\"60\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C1</text><rect x=\"22\" y=\"56\" width=\"80\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P</text></svg>",
+          "misconceptionTag": "bio.trophique.pyramide-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "<svg viewBox=\"0 0 134 84\"><title>Pyramide à trois niveaux, C2 en haut, C1 au milieu, P en bas</title><rect x=\"59.5\" y=\"8\" width=\"5\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C2</text><rect x=\"52\" y=\"32\" width=\"20\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C1</text><rect x=\"22\" y=\"56\" width=\"80\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P</text></svg>"
+        },
+        {
+          "id": "d",
+          "text": "<svg viewBox=\"0 0 134 84\"><title>Pyramide à trois niveaux, C2 en haut, C1 au milieu, P en bas</title><rect x=\"52\" y=\"8\" width=\"20\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C2</text><rect x=\"59.5\" y=\"32\" width=\"5\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"47\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">C1</text><rect x=\"22\" y=\"56\" width=\"80\" height=\"22\" fill=\"#10b981\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P</text></svg>",
+          "misconceptionTag": "bio.trophique.pyramide-mal-lue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les largeurs doivent être proportionnelles aux biomasses : P, C1 et C2 sont comme 16, 4 et 1, chaque niveau valant le quart du précédent. Un escalier à marches égales ne respecte pas ces rapports.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Exemple d'illustration : une grenouille ingère 200 g de proies, en rejette 40 g non assimilés et grossit de 30 g. Associe chaque grandeur à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Matière non assimilée (NA)"
+        },
+        {
+          "id": "l2",
+          "text": "Rendement d'assimilation (A)"
+        },
+        {
+          "id": "l3",
+          "text": "Rendement écologique de croissance (C)"
+        },
+        {
+          "id": "l4",
+          "text": "Pertes par respiration (R)"
+        },
+        {
+          "id": "r1",
+          "text": "15 %"
+        },
+        {
+          "id": "r2",
+          "text": "20 %"
+        },
+        {
+          "id": "r3",
+          "text": "65 %"
+        },
+        {
+          "id": "r4",
+          "text": "80 %"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "NA = 40 ÷ 200 = 20 % ; A = 160 ÷ 200 = 80 % ; C = 30 ÷ 200 = 15 % ; R = A − C = 65 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Exemple d'illustration : des pieds de fève sont cultivés avec ou sans Rhizobium.\n\n| Sol | avec Rhizobium | sans Rhizobium |\n|---|---|---|\n| pauvre en azote | 12 g | 4 g |\n| riche en azote | 12 g | 12 g |\n\n(masse sèche d'un pied) Quelle conclusion est la mieux fondée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bactérie parasite la fève sur le sol riche en azote",
+          "misconceptionTag": "bio.trophique.effet-mal-attribue"
+        },
+        {
+          "id": "b",
+          "text": "La fève pousse sans avoir besoin d'azote du sol",
+          "misconceptionTag": "bio.trophique.relation-confondue"
+        },
+        {
+          "id": "c",
+          "text": "La bactérie apporte à la fève sa matière organique",
+          "misconceptionTag": "bio.trophique.effet-mal-attribue"
+        },
+        {
+          "id": "d",
+          "text": "La bactérie aide la fève surtout quand l'azote manque"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur sol pauvre, la bactérie triple la masse de la fève, qui reçoit de l'azote de l'air ; sur sol riche, la masse ne change pas, donc la bactérie ne l'abaisse pas. L'association permet à la fève de vivre dans un milieu difficile.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une forêt, le rat mange de l'herbe et des fruits, la chouette ne mange que des rats, le lapin mange de l'herbe et le renard mange des fruits, des lapins et des rats. Les rats sont détruits. Quelle prévision est la plus fondée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chouette et le renard disparaissent tous les deux",
+          "misconceptionTag": "bio.trophique.relation-confondue"
+        },
+        {
+          "id": "b",
+          "text": "La chouette manque de proies et le lapin est plus chassé"
+        },
+        {
+          "id": "c",
+          "text": "La chouette seule est touchée, le lapin ne change pas",
+          "misconceptionTag": "bio.trophique.effet-isole"
+        },
+        {
+          "id": "d",
+          "text": "Le lapin est moins chassé, car il lui reste plus d'herbe",
+          "misconceptionTag": "bio.trophique.effet-isole"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La chouette perd son unique proie et risque de disparaître. Le renard garde les fruits et les lapins, sur lesquels il se reporte : les lapins sont davantage chassés. L'effet dépasse les seules espèces qui mangent le rat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une brebis ingère 600 g d'herbe sèche (exemple d'illustration) : 240 g partent dans les excréments, 30 g deviennent de la viande et 50 g du lait. Combien de grammes sont dépensés par la respiration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "280 g"
+        },
+        {
+          "id": "b",
+          "text": "330 g",
+          "misconceptionTag": "bio.trophique.pertes-mal-reparties"
+        },
+        {
+          "id": "c",
+          "text": "360 g",
+          "misconceptionTag": "bio.trophique.pertes-mal-reparties"
+        },
+        {
+          "id": "d",
+          "text": "520 g",
+          "misconceptionTag": "bio.trophique.pertes-mal-reparties"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La matière assimilée vaut 600 − 240 = 360 g. Elle sert à la production (30 + 50 = 80 g) et à la respiration : 360 − 80 = 280 g. Les autres réponses oublient le lait, la production ou les excréments.",
+      "difficulty": 3
+    }
+  ]
+}
