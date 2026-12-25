@@ -108,3 +108,30 @@ f(x) = √((x − 1)/(x + 2)). Quel est l'ensemble de définition de f, sur les 
 
 **m11. Notation des intervalles, à arbitrer pour tout le sujet.** Ce chapitre écrit [a ; b], le chapitre 1 et le manuel [a, b]. Le
 point-virgule évite l'ambiguïté avec la virgule décimale (]−2,5 ; 3,5[), mais les deux chapitres doivent s'accorder.
+
+## Contre-vérification (après les corrections de l'auteur)
+
+Les 11 questions réécrites ou retouchées (quiz Q5 ; pratique Q3 à Q6 ; boss Q1, Q2, Q4, Q6 ; révision Q5 ; défi Q4)
+ont été re-résolues avant lecture des clés : **11 clés justes sur 11**, distracteurs tous faux, explications justes.
+
+- **B1, défi Q4** : LEVÉ. L'option d est fausse (une solution ≈ 2,23 après 1) et ne porte plus d'étiquette ; b est la seule vraie.
+- **M1, quiz Q5** : LEVÉ. Clé c.
+- **M2, pratique Q3** : LEVÉ. Clés a (5 et 5) et b (9 et 9) ; c change (2x et x + 4 : 6 et 7) et reste fausse, comme d (2 et 4).
+- **M3, boss Q1** : LEVÉ. Clé −7, aucune option citée par son rang.
+- **M4, révision Q5** : LEVÉ. Clé c.
+- **m1 à m6, cours et résumé** : LEVÉS. Ajouts relus et recalculés (f(1,2) = −0,072 ; f(1,3) = 0,497).
+- **m7, figures** : LEVÉ. Les 4 SVG rendues de nouveau : plus aucune étiquette sur la courbe.
+- **m8, pratique Q5** : LEVÉ. Clé 1.
+- **m9, pratique Q6** : LEVÉ. Clé b.
+- **m10, boss Q4 et Q6** : LEVÉS. Clés c et b.
+- **m11, notation** : LEVÉ. Intervalles à virgule partout, « ; » seulement avec une borne décimale. **Corrigé par l'auditeur** :
+  révision Q3 écrivait encore les ensembles ℝ ∖ {1 ; 3} ; ils passent à ℝ ∖ {1, 3}, comme au chapitre 01 (options et explication).
+- **Question neuve, pratique Q4** (associer au résultat qui traite la dernière opération) : CONFORME, une seule association possible.
+- **Question neuve, boss Q2** (raccord de x² et 2x + 3) : CONFORME. c² = 2c + 3 donne −1 et 3, clé 3.
+
+- **Paires proches signalées par `content:tranche`**, à garder : boss Q1 ↔ défi Q2 (0,46), même forme d'énoncé, mais le boss demande de
+  trier deux valeurs selon |f| et f. Deux paires touchent les chapitres 03 et 04 (quiz Q1 ↔ ch. 04 quiz Q3, 0,51 ; défi Q2 ↔ ch. 03
+  boss Q4, 0,45) : non jugées ici, à trancher par leurs auditeurs.
+
+**Verdict : chapitre 02 CONFORME, livrable.** `content:check`, `content:qa:strict` et `content:figures:check` sans défaut sur ce
+chapitre (l'erreur et l'avertissement de `qa:strict` visent les chapitres 03 et 04) ; clé la plus longue sous le plafond.
