@@ -60,29 +60,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "u₀ = 10, uₙ₊₁ = 0,5uₙ + 3 et vₙ = uₙ − 6.\nQuelle est l'expression de uₙ ?",
+      "prompt": "u₀ = 10, uₙ₊₁ = 0,5uₙ + 3 et vₙ = uₙ − 6.\nQuel est le plus petit rang n tel que uₙ < 6,1 ?",
       "options": [
         {
           "id": "a",
-          "text": "4 × 0,5ⁿ",
+          "text": "1",
           "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
         },
         {
           "id": "b",
-          "text": "6 + 10 × 0,5ⁿ",
-          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+          "text": "5",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
         },
         {
           "id": "c",
-          "text": "10 × 0,5ⁿ"
+          "text": "6"
         },
         {
           "id": "d",
-          "text": "6 + 4 × 0,5ⁿ"
+          "text": "7",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
         }
       ],
-      "correctOption": "d",
-      "explanation": "vₙ₊₁ = 0,5uₙ − 3 = 0,5vₙ et v₀ = 4, donc vₙ = 4 × 0,5ⁿ et uₙ = 6 + 4 × 0,5ⁿ ✓. 4 × 0,5ⁿ est vₙ ; 10 × 0,5ⁿ traite (uₙ) comme géométrique ; 6 + 10 × 0,5ⁿ prend u₀ pour v₀.",
+      "correctOption": "c",
+      "explanation": "vₙ₊₁ = 0,5vₙ et v₀ = 4, donc uₙ = 6 + 4 × 0,5ⁿ. Il faut 4 × 0,5ⁿ < 0,1 : au rang 5 on a 0,125, au rang 6 on a 0,0625 ✓. 7 prend u₀ = 10 pour v₀ ; 5 vient de vₙ = 4 × 0,5ⁿ⁺¹, décalé d'un rang ; 1 traite (uₙ) comme géométrique : 10 × 0,5 = 5.",
       "difficulty": 2
     },
     {
@@ -114,11 +115,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Soit uₙ = 2 + 3 × (−1)ⁿ/(n + 1), n ≥ 0.\nCette suite est bornée. Quelle est la valeur de son plus petit terme ?",
+      "prompt": "Soit uₙ = 5 − 4 × (−1)ⁿ/(n + 1), n ≥ 0.\nCette suite est bornée. Quelle est la valeur de son plus grand terme ?",
       "answerKey": {
-        "value": 0.5
+        "value": 7
       },
-      "explanation": "Aux rangs pairs, uₙ > 2. Aux rangs impairs, uₙ = 2 − 3/(n + 1) croît avec n : le plus petit est u₁ = 2 − 1,5 = 0,5. Le plus petit terme de la suite est donc 0,5 ✓.",
+      "explanation": "Aux rangs pairs, uₙ < 5. Aux rangs impairs, uₙ = 5 + 4/(n + 1) décroît quand n augmente : le plus grand est u₁ = 5 + 2 = 7 ✓.",
       "difficulty": 3
     },
     {

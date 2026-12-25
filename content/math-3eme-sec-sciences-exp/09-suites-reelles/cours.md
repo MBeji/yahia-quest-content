@@ -272,7 +272,7 @@ Si uₙ = f(n) avec f majorée (ou minorée) sur [n₀ ; +∞[, la suite l'est a
 
 ::: exemple Encadrer une aire
 
-1. Avec n rectangles de largeur 1/n, on admet que les deux sommes valent sₙ = 5/6 − 1/(2n) + 1/(6n²) et Sₙ = sₙ + 1/n, avec sₙ ≤ A ≤ Sₙ.
+1. Avec n rectangles de largeur 1/n, la fonction étant croissante sur [0 ; 1], on a sₙ ≤ A ≤ Sₙ. On admet que sₙ = 5/6 − 1/(2n) + 1/(6n²) et Sₙ = sₙ + 1/n.
 2. Pour n = 4 : s₄ = 23/32 et S₄ = 31/32, donc 23/32 ≤ A ≤ 31/32.
 3. La largeur de l'encadrement est Sₙ − sₙ = 1/n. La même idée encadre π, périmètre d'un cercle de diamètre 1 : il est compris entre les périmètres d'un carré inscrit et d'un carré circonscrit, d'où 2√2 < π < 4.
 
@@ -345,7 +345,7 @@ On part de 8 et l'on multiplie à chaque pas par le même nombre : 1/2, ou −1/
 Les deux suites évoluent-elles de la même façon ?
 
 ::: propriete
-Soit vₙ = v₀ × qⁿ avec v₀ ≠ 0. Alors vₙ₊₁ − vₙ = v₀ qⁿ (q − 1).
+Soit vₙ = v₀ × qⁿ avec v₀ ≠ 0 et q ≠ 0. Alors vₙ₊₁ − vₙ = v₀ qⁿ (q − 1).
 
 | raison | v₀ > 0 | v₀ < 0 |
 |---|---|---|
@@ -431,7 +431,7 @@ Sans formule pour uₙ, comment voir les termes et prouver ce qu'on voit ?
 Soit uₙ₊₁ = f(uₙ). On trace la courbe C_f et la droite y = x. On place u₀ sur l'axe des abscisses, on monte jusqu'à C_f : l'ordonnée est u₁. On rejoint horizontalement la droite y = x, ce qui reporte u₁ sur l'axe des abscisses. Puis on recommence.
 :::
 
-::: figure L'escalier des termes : ils montent vers l'abscisse 3, où C_f coupe y = x
+::: figure L'escalier des termes : u₀, u₁, puis u₂ (pointillé juste avant 3) ; les termes montent sans dépasser 3, abscisse du point où C_f coupe y = x
 <svg viewBox="0 0 340 300">
 <title>Construction en escalier des termes de la suite uₙ₊₁ = √(uₙ + 6) à partir de u₀ = 1, avec la courbe de f et la droite y = x</title>
 <line x1="34.0" y1="272.0" x2="334.0" y2="272.0" stroke="#0f172a" stroke-width="1.4"/>
@@ -507,11 +507,11 @@ De plus, si a > 0, on a uₙ₊₂ − uₙ₊₁ = a (uₙ₊₁ − uₙ) : le
 :::
 
 ::: verifie À toi : vérifier une raison
-uₙ₊₁ = 3uₙ − 4 et vₙ = uₙ − 2. Montre que (vₙ) est géométrique.
+uₙ₊₁ = 5uₙ − 12 et vₙ = uₙ − 3. Montre que (vₙ) est géométrique.
 
 ---
 
-vₙ₊₁ = 3uₙ − 4 − 2 = 3(uₙ − 2) = 3vₙ : (vₙ) est géométrique de raison 3.
+vₙ₊₁ = 5uₙ − 12 − 3 = 5(uₙ − 3) = 5vₙ : (vₙ) est géométrique de raison 5.
 :::
 
 ::: retenir

@@ -16,16 +16,17 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit, pour uₙ = −2ⁿ : « uₙ₊₁/uₙ = 2 > 1, donc la suite est croissante ».\nQue faut-il répondre ?",
+      "prompt": "Un élève écrit, pour uₙ = (−0,5)ⁿ : « uₙ₊₁/uₙ = −0,5 < 1, donc la suite est décroissante ».\nQue faut-il répondre ?",
       "options": [
         {
           "id": "a",
-          "text": "Il a raison : quotient > 1, suite croissante",
+          "text": "Il a raison : quotient < 1, suite décroissante",
           "misconceptionTag": "math.suite.variation-mal-etablie"
         },
         {
           "id": "b",
-          "text": "Il a tort : la suite est décroissante"
+          "text": "Il a tort : la suite est croissante",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
         },
         {
           "id": "c",
@@ -37,8 +38,8 @@
           "misconceptionTag": "math.suite.variation-mal-etablie"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Comparer le quotient à 1 suppose des termes strictement positifs. Ici ils sont négatifs : −1, −2, −4. Avec la différence, uₙ₊₁ − uₙ = −2ⁿ < 0 : la suite est décroissante ✓.",
+      "correctOption": "c",
+      "explanation": "Comparer le quotient à 1 suppose des termes strictement positifs. Ici les signes alternent : 1, −0,5, 0,25. La suite descend puis remonte : elle n'est pas monotone ✓.",
       "difficulty": 2
     },
     {
