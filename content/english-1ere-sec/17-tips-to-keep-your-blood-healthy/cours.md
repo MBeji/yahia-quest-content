@@ -338,7 +338,7 @@ Build the first lines of the acrostic on DONORS.
 
 1. Write the letters downwards: **D, O, N, O, R, S**, six letters for six lines.
 2. For each letter, find a verb in **-ing** that starts with it and fits a donor: **D** → _Donating_.
-3. Finish the line with a short group of words, not a sentence: **D**_onating blood for free_.
+3. Finish the line with a short group of words, not a sentence: _**D**onating blood for free_.
 4. Go on letter by letter, the word itself inside no line:
 
 **D**onating blood for free

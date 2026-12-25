@@ -32,8 +32,8 @@ d3/d4 irréprochables jusqu'au discriminant annales du bac, dans le programme de
   `3eme-sec-math` / `3eme-sec-sciences-exp` / `3eme-sec-lettres` / `3eme-sec-eco-gestion` /
   `3eme-sec-techniques` / `3eme-sec-info` ; bac : `bac-math` / `bac-sciences-exp` / `bac-lettres` /
   `bac-eco-gestion` / `bac-techniques` / `bac-info` (**concours national**).
-- Subject `id` = `<matière>-<gradeSlug>` verbatim (ex. **`arabe-1ere-sec`**,
-  **`arabe-bac-lettres`**) · thème `ecole-tn` · **langue arabe (`ar`)** — items et options en
+- Subject `id` = `arabic-<gradeSlug>` (ex. **`arabic-2eme-sec-lettres`**, **`arabic-bac-lettres`**),
+  celui que construit le moteur (`programme-officiel.ts`) ; seule exception, **`arabe-1ere-sec`** · thème `ecole-tn` · **langue arabe (`ar`)** — items et options en
   فصحى.
 - **Phase gratuite : rien n'est gaté.** `bac-*` = concours national ; le statut **premium**
   (d3/d4 gated, preview = quiz + d1) est une **architecture dormante** (réactivation via l'étude
