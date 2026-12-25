@@ -64,39 +64,34 @@
       "difficulty": 2
     },
     {
-      "type": "ordering",
-      "prompt": "Remets dans l'ordre l'année de la piéride du chou, à partir de la ponte.",
+      "prompt": "Exemple d'illustration : on garde trois semaines au froid 50 larves et 50 chrysalides de piéride.\n\n| Stade | Vivants au départ | Vivants après le froid |\n|---|---|---|\n| Larves | 50 | 4 |\n| Chrysalides | 50 | 45 |\n\nQue peut-on en conclure ?",
       "options": [
         {
           "id": "a",
-          "text": "La membrane se déchire et libère un papillon"
+          "text": "La chrysalide produit la chaleur qui manque à la larve",
+          "misconceptionTag": "bio.adapt.fourrure-mal-comprise"
         },
         {
           "id": "b",
-          "text": "Les larves sortent des œufs et grandissent"
+          "text": "La chrysalide supporte mieux le froid que la larve"
         },
         {
           "id": "c",
-          "text": "L'animal immobile résiste au froid de l'hiver"
+          "text": "La larve supporte mieux le froid que la chrysalide",
+          "misconceptionTag": "bio.adapt.strategie-froid-confondue"
         },
         {
           "id": "d",
-          "text": "Les larves se transforment en chrysalides"
+          "text": "Le froid tue autant de larves que de chrysalides",
+          "misconceptionTag": "bio.adapt.strategie-froid-confondue"
         }
       ],
-      "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "c",
-          "a"
-        ]
-      },
-      "explanation": "Les larves grandissent en automne, deviennent chrysalides, passent l'hiver protégées par une membrane épaisse, puis le papillon sort au printemps.",
+      "correctOption": "b",
+      "explanation": "45 chrysalides sur 50 survivent, contre 4 larves sur 50 : la membrane épaisse et rigide protège l'animal. Rien dans ce relevé ne montre une production de chaleur.",
       "difficulty": 2
     },
     {
-      "prompt": "Voici les sorties d'eau d'un mammifère du désert.\n\n| Sortie d'eau (unités, illustration) | Saison fraîche | Saison chaude et sèche |\n|---|---|---|\n| Urine | 40 | 15 |\n| Sueur | 30 | 5 |\n| Air expiré | 20 | 20 |\n\nQuels dispositifs expliquent les changements observés ?",
+      "prompt": "Exemple d'illustration : sorties d'eau d'un mammifère du désert, par la même forte chaleur.\n\n| Sortie d'eau (unités, illustration) | Saison fraîche | Saison chaude et sèche |\n|---|---|---|\n| Urine | 40 | 15 |\n| Sueur | 30 | 5 |\n| Air expiré | 20 | 20 |\n\nQuels dispositifs expliquent les changements observés ?",
       "options": [
         {
           "id": "a",
@@ -137,8 +132,8 @@
         },
         {
           "id": "c",
-          "text": "L gardera une température élevée grâce à sa fourrure",
-          "misconceptionTag": "bio.adapt.fourrure-mal-comprise"
+          "text": "L restera actif, car il produit sa chaleur comme K",
+          "misconceptionTag": "bio.adapt.strategie-froid-confondue"
         },
         {
           "id": "d",

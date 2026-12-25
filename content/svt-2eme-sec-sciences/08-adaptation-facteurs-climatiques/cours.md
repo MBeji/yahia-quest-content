@@ -21,6 +21,7 @@ On mesure l'intensité de la photosynthèse par la quantité de CO₂ absorbé :
 :::
 
 Sur cette courbe de la tomate, le sommet se trouve vers 24 à 25 °C : chauffer davantage fait alors baisser l'absorption de CO₂.
+Cette température optimale varie d'une plante à l'autre.
 
 ::: exemple Exploiter la courbe de la tomate
 
@@ -65,11 +66,11 @@ Pendant la mauvaise saison (été ou hiver), les plantes **ralentissent ou arrê
 | Arbre à feuilles caduques | l'arbre, sans ses feuilles : la photosynthèse est bloquée | cerisier |
 | Arbre à feuilles persistantes | l'arbre avec ses feuilles | pin d'Alep |
 | Herbe annuelle | des graines | coquelicot |
-| Herbe vivace | des organes souterrains : bulbes, tubercules, rhizomes | ail, pomme de terre |
+| Herbe vivace | des organes souterrains : bulbes, tubercules, rhizomes | ail (bulbe), pomme de terre (tubercule) |
 | Plante éphémérophyte | cycle bouclé en peu de temps | plantes du désert |
 
-::: figure Coupe d'une aiguille : une cuticule tout autour, interrompue par des stomates
-<svg viewBox="0 0 360 190"><title>Coupe schématique d'une aiguille de pin d'Alep</title><path d="M40 130 C40 40 300 40 300 130 Z" fill="#d9f99d" stroke="#0f172a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M122 130 h22" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M122 130 q11 -13 22 0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="140" cy="100" rx="24" ry="18" fill="#86efac" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="205" cy="100" rx="24" ry="18" fill="#86efac" stroke="#0f172a" stroke-width="1.5"/><line x1="285" y1="75" x2="315" y2="45" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="318" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">cuticule</text><line x1="133" y1="133" x2="110" y2="165" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="105" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">stomate</text></svg>
+::: figure Coupe d'une aiguille : une cuticule tout autour, interrompue par un stomate
+<svg viewBox="0 0 360 190"><title>Coupe schématique d'une aiguille de pin d'Alep</title><path d="M40 130 C40 40 300 40 300 130 Z" fill="#d9f99d" stroke="#0f172a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M122 130 h22" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M122 130 q11 -13 22 0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="140" cy="100" rx="24" ry="18" fill="#86efac" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="205" cy="100" rx="24" ry="18" fill="#86efac" stroke="#0f172a" stroke-width="1.5"/><line x1="272" y1="83" x2="308" y2="45" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="318" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">cuticule</text><line x1="133" y1="133" x2="110" y2="165" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="105" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">stomate</text></svg>
 :::
 
 Cette coupe d'aiguille de pin d'Alep montre la **cuticule**, faite d'une substance imperméable, la **cutine**, qui isole la feuille de l'atmosphère.
@@ -114,8 +115,8 @@ La lumière est nécessaire à la photosynthèse, mais les plantes n'en demanden
 **Plantes sciaphiles** (d'ombre) : elles peuvent se développer avec des intensités lumineuses plus faibles.
 :::
 
-::: figure Deux courbes : l'une continue de monter, l'autre atteint vite son maximum
-<svg viewBox="0 0 345 242"><title>Photosynthèse de l'épinard et de la fougère selon la lumière</title><line x1="50" y1="200" x2="335" y2="200" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="50" y1="200" x2="50" y2="28" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="50.0" y1="200" x2="50.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="50.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><line x1="185.0" y1="200" x2="185.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="185.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">50</text><line x1="320.0" y1="200" x2="320.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="320.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">100</text><path d="M50.0 200.0 C63.5 144.0 74.3 104.0 90.5 91.19999999999999 C131.0 65.6 225.5 43.19999999999999 320.0 40.0" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M50.0 200.0 C63.5 180.8 82.4 168.0 109.4 168.0 C171.5 168.0 239.0 176.0 320.0 179.2" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><text x="260" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">épinard</text><text x="260" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">fougère</text><text x="54" y="18" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">intensité photosynthétique (unité arbitraire)</text><text x="195" y="235" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">intensité lumineuse (unité arbitraire)</text></svg>
+::: figure Deux courbes : l'une monte longtemps, l'autre atteint vite son maximum
+<svg viewBox="0 0 345 242"><title>Photosynthèse de l'épinard et de la fougère selon la lumière</title><line x1="50" y1="200" x2="335" y2="200" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="50" y1="200" x2="50" y2="28" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="50.0" y1="200" x2="50.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="50.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><line x1="185.0" y1="200" x2="185.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="185.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">50</text><line x1="320.0" y1="200" x2="320.0" y2="204" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="320.0" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">100</text><path d="M50.0 200.0 C63.5 144.0 74.3 104.0 90.5 91.19999999999999 C131.0 65.6 225.5 43.19999999999999 320.0 40.0" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M50.0 200.0 C63.5 180.8 82.4 168.0 109.4 168.0 C171.5 168.0 239.0 176.0 320.0 179.2" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><text x="260" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">épinard</text><text x="260" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">fougère</text><text x="54" y="18" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">intensité photosynthétique (unité arbitraire)</text><text x="195" y="235" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">intensité lumineuse (unité arbitraire)</text></svg>
 :::
 
 La courbe de l'épinard grimpe vite puis plus lentement, jusqu'à un plateau vers 90 à 100 ; celle de la fougère atteint son maximum dès environ 20 à 25, environ cinq fois plus bas, puis baisse un peu.
@@ -167,7 +168,7 @@ Comment une plante vit-elle là où l'eau manque ?
 :::
 
 ::: figure La feuille enroulée enferme ses stomates, au fond de cryptes, derrière des poils
-<svg viewBox="0 0 360 215"><title>Coupe schématique d'une feuille d'oyat enroulée</title><path d="M180 30 C60 30 40 190 150 205 C170 207 170 190 155 186 C95 165 100 65 180 62 C260 65 265 165 205 186 C190 190 190 207 210 205 C320 190 300 30 180 30 Z" fill="#d9f99d" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="120" cy="89.4" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="115" cy="86.4" r="3.5" fill="#0f6e56"/><line x1="128" y1="87.2" x2="135" y2="96.4" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="128" y1="101.2" x2="135" y2="100.4" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><circle cx="239" cy="89.4" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="244" cy="86.4" r="3.5" fill="#0f6e56"/><line x1="231" y1="87.2" x2="224" y2="96.4" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="231" y1="101.2" x2="224" y2="100.4" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><circle cx="114" cy="152.1" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="109" cy="153.85" r="3.5" fill="#0f6e56"/><line x1="122" y1="142.3" x2="129" y2="144.85" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="122" y1="156.3" x2="129" y2="148.85" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><circle cx="246" cy="152.1" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="251" cy="153.85" r="3.5" fill="#0f6e56"/><line x1="238" y1="142.3" x2="231" y2="144.85" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="238" y1="156.3" x2="231" y2="148.85" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="180" y1="62" x2="180" y2="78" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="152" y1="70" x2="158" y2="84" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><line x1="208" y1="70" x2="202" y2="84" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><circle cx="180" cy="46" r="7" fill="#fde68a" stroke="#0f172a"/><circle cx="85" cy="115" r="7" fill="#fde68a" stroke="#0f172a"/><circle cx="275" cy="115" r="7" fill="#fde68a" stroke="#0f172a"/><line x1="268" y1="62" x2="300" y2="35" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="312" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">cuticule</text><line x1="246" y1="86" x2="308" y2="82" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="324" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">stomate</text><line x1="180" y1="80" x2="180" y2="118" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="180" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">poils</text><line x1="82" y1="118" x2="48" y2="140" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="36" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">vaisseau</text></svg>
+<svg viewBox="0 0 360 240"><title>Coupe schématique d'une feuille d'oyat enroulée</title><path d="M226.9 210.3 A100 100 0 1 0 133.1 210.3 Q158.5 202.2 149.0 180.3 A66 66 0 0 1 121.7 153.0 L110.9 160.3 Q104.9 161.9 102.3 156.6 L98.3 145.4 Q96.9 139.7 102.5 137.1 L115.4 135.7 A66 66 0 0 1 118.8 97.3 L106.2 93.7 Q101.2 90.2 103.6 84.7 L109.5 74.5 Q113.0 69.7 118.6 72.3 L128.0 81.4 A66 66 0 0 1 170.8 56.6 L167.6 44.0 Q168.2 37.8 174.1 37.2 L185.9 37.2 Q191.8 37.8 192.4 44.0 L189.2 56.6 A66 66 0 0 1 232.0 81.4 L241.4 72.3 Q247.0 69.7 250.5 74.5 L256.4 84.7 Q258.8 90.2 253.8 93.7 L241.2 97.3 A66 66 0 0 1 244.6 135.7 L257.5 137.1 Q263.1 139.7 261.7 145.4 L257.7 156.6 Q255.1 161.9 249.1 160.3 L238.3 153.0 A66 66 0 0 1 211.0 180.3 Q201.5 202.2 226.9 210.3 Z" fill="#d9f99d" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/><path d="M226.9 210.3 A100 100 0 1 0 133.1 210.3" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/><circle cx="100.1" cy="151.1" r="3.6" fill="#0f6e56"/><line x1="114.0" y1="157.7" x2="112.7" y2="150.3" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="120.8" y1="153.5" x2="121.8" y2="146.0" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="106.5" y1="137.1" x2="110.3" y2="143.6" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="114.5" y1="135.9" x2="119.9" y2="141.0" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><circle cx="106.4" cy="79.5" r="3.6" fill="#0f6e56"/><line x1="110.3" y1="94.4" x2="115.1" y2="88.6" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="117.9" y1="96.9" x2="124.2" y2="92.8" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="121.2" y1="75.4" x2="118.6" y2="82.5" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="127.2" y1="80.8" x2="126.8" y2="88.2" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><circle cx="180.0" cy="37.0" r="3.6" fill="#0f6e56"/><line x1="169.0" y1="47.8" x2="176.4" y2="49.1" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="170.7" y1="55.7" x2="177.4" y2="59.1" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="191.0" y1="47.8" x2="183.6" y2="49.1" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="189.3" y1="55.7" x2="182.6" y2="59.1" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><circle cx="253.6" cy="79.5" r="3.6" fill="#0f6e56"/><line x1="238.8" y1="75.4" x2="241.4" y2="82.5" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="232.8" y1="80.8" x2="233.2" y2="88.2" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="249.7" y1="94.4" x2="244.9" y2="88.6" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="242.1" y1="96.9" x2="235.8" y2="92.8" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><circle cx="259.9" cy="151.1" r="3.6" fill="#0f6e56"/><line x1="253.5" y1="137.1" x2="249.7" y2="143.6" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="245.5" y1="135.9" x2="240.1" y2="141.0" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="246.0" y1="157.7" x2="247.3" y2="150.3" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><line x1="239.2" y1="153.5" x2="238.2" y2="146.0" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/><circle cx="138.5" cy="50.1" r="6.5" fill="#fde68a" stroke="#0f172a"/><circle cx="221.5" cy="50.1" r="6.5" fill="#fde68a" stroke="#0f172a"/><circle cx="97.2" cy="116.2" r="6.5" fill="#fde68a" stroke="#0f172a"/><circle cx="262.8" cy="116.2" r="6.5" fill="#fde68a" stroke="#0f172a"/><line x1="247.6" y1="46.9" x2="286" y2="34" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="312" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">cuticule</text><line x1="253.6" y1="79.5" x2="296" y2="66" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="326" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">stomate</text><line x1="176.7" y1="58.1" x2="180" y2="112" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="180" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">poils</text><line x1="245.8" y1="145.9" x2="214" y2="163" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="194" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">crypte</text><line x1="97.3" y1="114.8" x2="52" y2="146" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/><text x="36" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">vaisseau</text></svg>
 :::
 
 Cette coupe de feuille d'oyat en période sèche montre que les stomates sont à l'intérieur de l'enroulement, à l'abri.
@@ -262,11 +263,12 @@ Comment les classer ?
 **Anatomique** — transformations du développement de certains organes. **Comportementale** — modifications du comportement imposées par le milieu.
 :::
 
-::: exemple Classer trois solutions
+::: exemple Classer quatre solutions
 
 1. Feuilles en épines : c'est la forme extérieure qui change, donc morphologique.
-2. Glandes qui éliminent le sel : c'est le fonctionnement de l'excrétion, donc physiologique.
-3. Activité la nuit : c'est le comportement, donc comportementale.
+2. Stomates enfoncés dans des cryptes : c'est la structure d'un organe, la feuille, donc anatomique.
+3. Glandes qui éliminent le sel : c'est le fonctionnement de l'excrétion, donc physiologique.
+4. Activité la nuit : c'est le comportement, donc comportementale.
 
 :::
 
@@ -274,10 +276,12 @@ Le même tri, appliqué aux solutions du chapitre, donne ce tableau :
 
 | Mode | Végétal | Animal |
 |---|---|---|
-| morphologique | feuilles en épines, racines développées | oreilles allongées |
-| anatomique | stomates en cryptes, poils tecteurs | (aucun exemple ici) |
+| morphologique | feuilles petites, enroulées ou en épines ; racines développées | oreilles allongées |
+| anatomique | cuticule imperméable, stomates en cryptes, poils tecteurs | (aucun exemple ici) |
 | physiologique | (aucun exemple ici) | glandes à sel, eau tirée des graisses |
 | comportementale | (aucun exemple ici) | vie nocturne |
+
+La feuille enroulée perd moins d'eau, mais ce qui change est sa forme : on la classe morphologique.
 
 
 ::: piege
@@ -333,7 +337,7 @@ On place un hérisson en hibernation à des températures de plus en plus basses
 
 ::: exemple Que se passe-t-il sous 0 °C ?
 
-1. Analyser : quand le milieu passe de 4,5 à −5 °C, le cœur passe de 8 à 19 battements par minute, soit plus du double ; la température interne reste au-dessus de 0 °C.
+1. Analyser : quand le milieu passe de 4,5 à −5 °C, le cœur passe de 8 à 19 battements par minute, soit plus du double ; il reste très loin des 100 battements par minute de l'animal actif. La température interne reste au-dessus de 0 °C.
 2. Interpréter : l'animal produit davantage de chaleur, ce qui l'empêche de geler.
 3. Conclure : il hiberne sans devenir un animal à température variable ; un serpent, sous 0 °C, gèlerait.
 
@@ -380,24 +384,22 @@ Ces trois têtes montrent l'agrandissement des oreilles : chez le fennec, leurs 
 :::
 
 ::: propriete
-Chez les mammifères, les extrémités (oreilles, queue, membres) ont en général une surface plus grande des régions froides aux régions chaudes, et le corps s'allonge au lieu de rester en boule : la chaleur s'évacue mieux.
+Entre mammifères voisins, les extrémités (oreilles, queue, membres) sont en général plus grandes, **par rapport à la taille du corps**, dans les régions chaudes que dans les régions froides. Le corps y est aussi plus allongé, moins en boule : la chaleur s'évacue mieux.
 :::
 
-::: definition
-**Adaptation comportementale** — modifications du comportement imposées par le milieu : vie nocturne (fennec, scorpion), repos à l'ombre ou en terrier, migration.
-:::
+S'y ajoutent des comportements : vie nocturne (fennec, scorpion), repos à l'ombre ou en terrier, migration.
 
 | Animal | Ce qui l'aide |
 |---|---|
 | Fennec | grandes oreilles, urine très concentrée, vie nocturne |
 | Varan du désert | glandes aux narines qui éliminent le sel, donc plus d'eau réabsorbée ; respiration accélérée par forte chaleur |
-| Dromadaire | urine concentrée, transpiration tardive, cornets du nez qui réabsorbent la vapeur d'eau, eau tirée des graisses de la bosse |
+| Dromadaire | urine concentrée, transpiration tardive, cornets du nez qui réabsorbent la vapeur d'eau, eau tirée des graisses de la bosse, eau des plantes qu'il mange |
 
 L'**eau métabolique** est l'eau produite par la combustion des graisses : le dromadaire l'utilise.
 
 ::: exemple Comment un dromadaire économise l'eau
 
-1. Sorties limitées : l'urine est très concentrée et la sueur ne coule que lorsqu'il fait très chaud.
+1. Sorties limitées : l'urine est très concentrée et la transpiration ne se déclenche que tardivement, donc peu d'eau est perdue.
 2. Air expiré : les cornets du nez récupèrent la vapeur d'eau.
 3. Apport : la combustion des graisses de la bosse fournit de l'eau.
 4. Conclure : il réduit ses pertes et dispose d'une ressource interne, ce qui l'aide à rester des jours sans boire.
@@ -410,7 +412,7 @@ L'**eau métabolique** est l'eau produite par la combustion des graisses : le dr
 :::
 
 ::: methode
-Pour classer : s'il change de conduite, c'est comportemental ; de forme, morphologique ; de fonctionnement, physiologique.
+Pour classer : s'il change de conduite, c'est comportemental ; de forme, morphologique ; de fonctionnement, physiologique ; de structure d'un organe, anatomique.
 :::
 
 ::: verifie La gazelle
