@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "u₀ = 1 et uₙ₊₁ = 4uₙ/(uₙ + 1). Tous les termes sont strictement positifs. On pose vₙ = 1/uₙ.\nQuelle est la limite de (uₙ) ?",
+      "prompt": "Une salle de sport a 900 abonnés, répartis entre les formules A et B ; 700 sont en A au départ. Chaque mois, 30 % des abonnés de A passent en B et 20 % de ceux de B passent en A. aₙ est le nombre d'abonnés en A après n mois.\nVers quel nombre tend (aₙ) ?",
       "answerKey": {
-        "value": 3
+        "value": 360
       },
-      "explanation": "vₙ₊₁ = (uₙ + 1)/(4uₙ) = vₙ/4 + 1/4. Avec α = α/4 + 1/4, soit α = 1/3 : vₙ = 1/3 + (2/3)(1/4)ⁿ → 1/3. Comme 1/3 ≠ 0, uₙ = 1/vₙ → 3 ✓.",
+      "explanation": "aₙ₊₁ = 0,7aₙ + 0,2(900 − aₙ) = 0,5aₙ + 180. Avec α = 0,5α + 180, soit α = 360, on a aₙ = 360 + 340 × 0,5ⁿ. Comme 0,5ⁿ → 0, la limite est 360 ✓.",
       "difficulty": 3
     },
     {
@@ -43,7 +43,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit uₙ = (a² − 4)n² − 3n.\nPour quels réels a la suite tend-elle vers −∞ ?",
+      "prompt": "Soit uₙ = (a² − 4)n² − 3n.\nQuel est l'ensemble des réels a pour lesquels la suite tend vers −∞ ?",
       "options": [
         {
           "id": "a",
@@ -115,12 +115,12 @@
         },
         {
           "id": "d",
-          "text": "3",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "text": "1",
+          "misconceptionTag": "math.alg.distribution-partielle"
         }
       ],
       "correctOption": "c",
-      "explanation": "wₙ(uₙ + 2) = uₙ − 1 donne uₙ = (1 + 2wₙ)/(1 − wₙ). Le numérateur tend vers 3/2, le dénominateur vers 3/4 ≠ 0 : uₙ → 2 ✓. 3/2 est la limite du seul numérateur.",
+      "explanation": "wₙ(uₙ + 2) = uₙ − 1 donne uₙ = (1 + 2wₙ)/(1 − wₙ). Le numérateur tend vers 3/2, le dénominateur vers 3/4 ≠ 0 : uₙ → 2 ✓. 3/2 est la limite du seul numérateur, et 1 vient de 4uₙ − 1 = uₙ + 2, où le 4 n'est pas distribué sur −1.",
       "difficulty": 3
     },
     {

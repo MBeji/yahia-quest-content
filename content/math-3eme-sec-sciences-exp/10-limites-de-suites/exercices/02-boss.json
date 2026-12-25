@@ -34,7 +34,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour quels réels a la suite de terme général (a − 2)ⁿ est-elle convergente ?",
+      "prompt": "Quel est l'ensemble des réels a pour lesquels la suite de terme général (a − 2)ⁿ converge ?",
       "options": [
         {
           "id": "a",
@@ -49,7 +49,7 @@
         {
           "id": "c",
           "text": "]−1 ; 1]",
-          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "d",
@@ -88,7 +88,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un triangle équilatéral de périmètre 3, on joint les milieux des côtés et on retire le triangle central. On recommence dans chaque triangle restant. La figure montre l'étape 2.\nÀ l'étape n, que deviennent l'aire restante et la somme des périmètres des triangles restants ?\n<svg viewBox=\"0 -30 340 256\">\n<title>Le triangle après deux étapes : neuf petits triangles colorés</title>\n<polygon points=\"40.0,200.0 105.0,200.0 72.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,200.0 170.0,200.0 137.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"72.5,143.7 137.5,143.7 105.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,200.0 235.0,200.0 202.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"235.0,200.0 300.0,200.0 267.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"202.5,143.7 267.5,143.7 235.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,87.4 170.0,87.4 137.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,87.4 235.0,87.4 202.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"137.5,31.1 202.5,31.1 170.0,-25.2\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<text x=\"170.0\" y=\"216.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">étape 2</text>\n</svg>",
+      "prompt": "Dans un triangle équilatéral de périmètre 3, on joint les milieux des côtés et on retire le triangle central. On recommence dans chaque triangle restant. La figure montre l'étape 2.\nQuand n tend vers +∞, que deviennent, à l'étape n, l'aire restante et la somme des périmètres des triangles restants ?\n<svg viewBox=\"0 -30 340 256\">\n<title>Le triangle après deux étapes : neuf petits triangles colorés</title>\n<polygon points=\"40.0,200.0 105.0,200.0 72.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,200.0 170.0,200.0 137.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"72.5,143.7 137.5,143.7 105.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,200.0 235.0,200.0 202.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"235.0,200.0 300.0,200.0 267.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"202.5,143.7 267.5,143.7 235.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,87.4 170.0,87.4 137.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,87.4 235.0,87.4 202.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"137.5,31.1 202.5,31.1 170.0,-25.2\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<text x=\"170.0\" y=\"216.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">étape 2</text>\n</svg>",
       "options": [
         {
           "id": "a",
@@ -101,8 +101,8 @@
         },
         {
           "id": "c",
-          "text": "aire → +∞, périmètres → +∞",
-          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+          "text": "aire → 2/3 de celle du départ, périmètres → +∞",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
         },
         {
           "id": "d",
@@ -111,7 +111,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "À chaque étape, il reste 3 triangles sur 4 : l'aire est multipliée par 3/4 et tend vers 0. Il y a 3ⁿ triangles de périmètre 3 × (1/2)ⁿ, soit 3 × (3/2)ⁿ au total, qui tend vers +∞ ✓.",
+      "explanation": "À chaque étape, il reste 3 triangles sur 4 : l'aire est multipliée par 3/4 et tend vers 0. Il y a 3ⁿ triangles de périmètre 3 × (1/2)ⁿ, soit 3 × (3/2)ⁿ au total, qui tend vers +∞ ✓. 2/3 ne retire qu'un triangle central par étape, et 6 n'additionne qu'un petit triangle par étape.",
       "difficulty": 3
     },
     {
