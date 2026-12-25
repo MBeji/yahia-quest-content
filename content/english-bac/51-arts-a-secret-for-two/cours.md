@@ -2,7 +2,7 @@
 
 > 💡 "Read with a guess in your pocket, and be ready to change it."
 
-This session is for Arts students. You read a short story by **Quentin Reynolds** in four sections and predict what comes next before each one. You then look at old proverbs about secrets, meet a verb form used after suggestions, and turn the whole story into a **summary**.
+This session is for Arts students. You read a short story by **Quentin Reynolds** in four sections and predict what comes next before each one. You then look at old proverbs about secrets, return to the subjunctive, this time after suggestions, and turn the whole story into a **summary**.
 
 ## 🔮 1. Predicting before and while you read
 
@@ -84,11 +84,11 @@ Translate the difficult words, find the image, then write the lesson in one plai
 :::
 
 ::: verifie
-Rephrase: "Walls have ears."
+A friend says, "I will tell only my four best friends." Which of the three proverbs would you answer with?
 
 ---
 
-Be careful what you say, because someone you cannot see may be listening.
+The third: **Three may keep a secret, if two of them are dead.** With four listeners, the secret will probably not stay hidden.
 :::
 
 ::: retenir
@@ -102,8 +102,8 @@ A man says, "I think those two share a secret." He is talking about a milkman an
 **The story in brief.**
 
 - **Section 1.** The president of a milk company comes to watch the early deliveries. **Jacques**, for whom **Pierre** works, points out how the old milkman and his horse **Joseph** seem to understand each other. He anxiously suggests a small pension for Pierre.
-- **Section 2.** The president laughs and agrees: after thirty years on the route, Pierre can rest on the same salary. Pierre refuses, **panic-stricken**: he and Joseph will stop together. At work neither seems old; afterwards both look very old. Then, one cold dark morning, Jacques has terrible news.
-- **Section 3.** Jacques says gently that Joseph did not wake up: at twenty-five, the horse was like a man of seventy-five. "I am seventy-five," Pierre answers. Jacques says they will find another horse, which Pierre will soon teach, and offers a day off. Pierre, whose heavy cap, pulled low against the wind, had long shaded his eyes, now looks lifeless; he walks into the street and does not react to a truck.
+- **Section 2.** The president laughs and agrees: after thirty years on the route, Pierre can rest on the same salary. Pierre refuses, **panic-stricken**: he and Joseph will stop together. The work hides their age, which shows as soon as the round is over. One winter day, before sunrise, Jacques is waiting with bad news.
+- **Section 3.** Jacques says that Joseph did not wake up: at twenty-five, the horse was like a man of seventy-five. "I am seventy-five," Pierre answers. Jacques says they will find another horse, which Pierre will soon teach, and offers a day off. Pierre, whose heavy cap, pulled low against the wind, had long shaded his eyes, now looks lifeless; he walks into the street and does not react to a truck.
 - **Section 4.** Pierre is dead. A doctor sees **cataracts**: Pierre had been blind for five years, and none of the men knew.
 
 ::: definition
@@ -115,11 +115,12 @@ What is the tone of Jacques when he speaks to the president?
 
 1. **Read the signals**: he calls Pierre a good man, asks whether he is being too bold, and speaks **anxiously**.
 2. **Name the attitude**: respectful and careful towards the president, concerned and affectionate towards Pierre.
-3. **Reject the opposite**: he is not complaining about Pierre's work; he asks for a pension for him.
+3. **Explain the worry**: he is anxious because he is asking his president a favour, and fears he is going too far.
+4. **Reject the opposite**: he is not complaining about Pierre's work; he asks for a pension for him.
 
 :::
 
-The same method works for age. Pierre **limps** and Joseph's head drops as he walks wearily to his stall: these **actions** show that both are old. The story also uses **similes**, comparisons with "like": the air is **like iced wine**, the snow shines **like a million diamonds**.
+The same method works for age. Once the round is over, Pierre **limps** and Joseph goes back **wearily**, his head low: these **actions** show that both are old. The story also uses **similes**, comparisons with "like": the air is **like iced wine**, the snow shines **like a million diamonds**.
 
 > ⚠️ **Common mistake**: calling every picture a simile. "The horse walked wearily" describes; a simile compares one thing with another, with **like** or **as**.
 
@@ -180,7 +181,7 @@ Count what a reference word needs, then look just before it.
 
 ## ⚖️ 5. The causes of the ending, and the moral
 
-The driver says, "He walked right into my truck."
+The driver says that Pierre stepped straight in front of him.
 
 A tired old man, a dead friend, a doctor's discovery: is one cause enough to explain it?
 
@@ -194,8 +195,11 @@ The **cause** of an event is what brings it about. The **moral** of a story is t
 | despair              | lifeless eyes, tears, he hears no warning                           | strong: he was overwhelmed |
 | Jacques              | he did not know about the blindness; he offers help                 | weak                       |
 | old age              | Pierre is old and limps                                             | background only            |
+| destiny              | nothing in the story speaks of fate                                 | weak                       |
 
-The book asks whether Pierre walked into the truck **on purpose or by accident**. The story does not say. You can argue either way, but with details.
+The book asks whether Pierre walked into the truck **on purpose or by accident**. The doctor's discovery makes an accident more likely, but no sentence states what Pierre intended. You can argue either way, but with details.
+
+The book also asks what Pierre felt he had lost. Besides his **eyes**, you can defend **living** (he can no longer work) and **life**; nothing supports **fortune** or **ambitions**.
 
 ::: exemple
 Answer: "Pierre lost his eyes when Joseph died." Is it true?
@@ -230,6 +234,8 @@ Jacques asks whether it is too bold to **suggest that he be retired**.
 
 Pierre is still working when Jacques says this. So why not "he is retired"?
 
+You met this form in _Women Choose to Opt Out_, after _It is essential that_. Here it follows verbs of suggestion.
+
 ::: definition
 The **subjunctive** here is the **base form** of the verb in a **that**-clause after a verb such as **suggest, propose, recommend, insist, advise** used to push for an action. It has no -s and does not change for the past.
 :::
@@ -252,6 +258,8 @@ Complete: "The coach recommended that the captain (to rest)."
 The book's box says this form belongs mainly to **formal, impersonal** English. In more informal language we commonly use **should**: that he **should be** retired.
 
 > ⚠️ **Common mistake**: giving the subjunctive to every verb in a long sentence. After **if** or **whatever**, the book's own practice paragraph uses an ordinary tense: it is not a demand. In the same way, "He insisted that he **was** innocent" states a fact, not a demand.
+
+The book's practice paragraph has nine verbs. Its forms, in order: **be, sign, go, be, get, take, go, are, gets**.
 
 ::: propriete
 Demand, advice or suggestion + **that** + subject + base form. Ask first: does the clause say what **should happen**, or what **is** true?
@@ -282,7 +290,7 @@ A **summary** is a short, faithful version of a text: its main ideas and the det
 | Section | Main idea printed in the book                       | A supporting detail          |
 | ------- | --------------------------------------------------- | ---------------------------- |
 | 1       | Jacques suggests that Pierre should retire.         | Pierre is getting old        |
-| 2       | Joseph and Pierre, close friends, are getting old.  | both walk wearily after work |
+| 2       | Joseph and Pierre, close friends, are getting old.  | Pierre limps and Joseph is weary after work |
 | 3       | Jacques tells Pierre his horse has passed away.     | Joseph died in the night     |
 | 4       | Pierre dies when a truck hits him.                  | he had been blind for years  |
 
@@ -345,7 +353,7 @@ The sound **/əʊ/** moves from one vowel to another, as in **go**. The sound **
 ::: exemple
 Where does **boat** go?
 
-1. **Say it slowly**: the vowel starts in the middle of the mouth and the lips close.
+1. **Say it slowly**: the vowel starts in the middle of the mouth and the lips become rounder.
 2. **Compare**: it moves as in **go**.
 3. **Decide**: /əʊ/.
 
