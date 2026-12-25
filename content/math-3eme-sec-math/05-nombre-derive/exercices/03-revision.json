@@ -1,0 +1,160 @@
+{
+  "title": "Révision : mouvement, opérations et demi-tangentes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile parcourt d(t) = 3t² mètres en t secondes. À quel instant, en s, sa vitesse instantanée est-elle égale à sa vitesse moyenne entre t = 1 et t = 5 ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Vitesse moyenne : (75 − 3)/4 = 18 m/s. La vitesse instantanée à l'instant t est le nombre dérivé de d en t, soit 6t. L'équation 6t = 18 donne t = 3 s ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Coche toutes les fonctions qui sont dérivables en 2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = |x − 2|"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = |x|"
+        },
+        {
+          "id": "c",
+          "text": "k(x) = (x − 2)²"
+        },
+        {
+          "id": "d",
+          "text": "m(x) = |x² − 4|"
+        },
+        {
+          "id": "e",
+          "text": "p(x) = √(x + 2)"
+        }
+      ],
+      "explanation": "Près de 2, |x| = x : g est dérivable en 2. k est un polynôme. p est la racine d'une fonction affine positive en 2. Pour |x − 2|, les pentes valent −1 et 1. Pour |x² − 4|, elles valent −4 et 4.",
+      "difficulty": 2,
+      "type": "multi",
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      }
+    },
+    {
+      "prompt": "f est dérivable en 1, avec f(1) = 4 et f′(1) = −2. Que vaut le nombre dérivé en 1 de la fonction 1/f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/8"
+        },
+        {
+          "id": "b",
+          "text": "1/8"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "−1/2",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(1/f)′(1) = −f′(1)/(f(1))² = −(−2)/16 = 1/8 ✓. Le signe moins de la règle et celui de f′(1) se compensent, et le dénominateur est au carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit k(x) = (2x − 3)⁴. Que vaut k′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec u(x) = 2x − 3 : u(2) = 1 et u′(2) = 2. La règle donne k′(2) = 4 × u′(2) × u(2)³ = 4 × 2 × 1 = 8 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthogonal, la courbe d'une seule de ces fonctions a, au point d'abscisse 2, une demi-tangente verticale dirigée vers le bas. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ √(x − 2)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (x − 2)√(x − 2)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ −√(x − 2)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ √(2 − x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour −√(x − 2) et h > 0, le taux vaut −√h/h = −1/√h et tend vers −∞ à droite : la demi-tangente va vers le bas ✓. Pour √(2 − x), le taux tend aussi vers −∞, mais à gauche de 2 : elle va vers le haut. Pour √(x − 2), il tend vers +∞ à droite : vers le haut. Pour (x − 2)√(x − 2), il vaut √h et tend vers 0 : elle est horizontale.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Soit f(x) = 1/(x + 1). Range les étapes qui donnent f′(1) par la définition, avec h non nul et proche de 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passer à la limite quand h tend vers 0 : on obtient −1/4"
+        },
+        {
+          "id": "b",
+          "text": "Écrire la différence f(1 + h) − f(1) = 1/(2 + h) − 1/2"
+        },
+        {
+          "id": "c",
+          "text": "Diviser par h : le taux vaut −1/(2(2 + h))"
+        },
+        {
+          "id": "d",
+          "text": "Réduire au même dénominateur : −h/(2(2 + h))"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "On forme d'abord la différence, puis on la réduit pour faire apparaître h. On peut alors diviser par h. La limite se prend en dernier : avant de simplifier, on aurait la forme 0/0.",
+      "difficulty": 2
+    }
+  ]
+}

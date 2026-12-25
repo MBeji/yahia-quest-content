@@ -1,0 +1,164 @@
+{
+  "title": "⭐⭐ Révision : Ondes et marées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite de (1 − cos(3x))/x² quand x tend vers 0. Donne la valeur décimale.",
+      "answerKey": {
+        "value": 4.5
+      },
+      "explanation": "On écrit 9 × (1 − cos(3x))/(3x)². Le quotient (1 − cos X)/X² tend vers 1/2, donc la limite vaut 9/2 = 4,5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la limite en π/2 du quotient (cos x)/(2x − π) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2",
+          "misconceptionTag": "math.trig.derivee-sinus-cosinus-signe"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
+          "id": "d",
+          "text": "−π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2x − π = 2(x − π/2), et (cos x)/(x − π/2) est le taux d'accroissement de cosinus en π/2, qui tend vers −sin(π/2) = −1. La limite vaut −1/2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la dérivée sur ℝ de f(x) = cos(π/4 − 3x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3 sin(π/4 − 3x)",
+          "misconceptionTag": "math.trig.derivee-sinus-cosinus-signe"
+        },
+        {
+          "id": "b",
+          "text": "3 sin(π/4 − 3x)"
+        },
+        {
+          "id": "c",
+          "text": "−sin(π/4 − 3x)",
+          "misconceptionTag": "math.ana.derivee-affine-coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "sin(π/4 − 3x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est cos(ωx + a) avec ω = −3. La dérivée est −ω sin(ωx + a) = 3 sin(π/4 − 3x) ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à sa dérivée, sur un intervalle où la fonction est définie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ sin²x"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ cos³x"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ 1/cos x"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ 1/sin x"
+        },
+        {
+          "id": "r1",
+          "text": "2 sin x cos x"
+        },
+        {
+          "id": "r2",
+          "text": "−3 sin x cos²x"
+        },
+        {
+          "id": "r3",
+          "text": "sin x / cos²x"
+        },
+        {
+          "id": "r4",
+          "text": "−cos x / sin²x"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "(uᵏ)′ = k u′ uᵏ⁻¹ et (1/u)′ = −u′/u². Pour 1/cos x, les deux signes moins se compensent ; pour 1/sin x, il en reste un.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien l'équation cos x = −0,3 a-t-elle de solutions dans [−2π, 2π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.trig.antecedent-symetrique-oublie"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur une période de longueur 2π, cos x = −0,3 a deux solutions, symétriques : α et −α modulo 2π. L'intervalle [−2π, 2π] contient deux périodes : 4 solutions ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un port, la hauteur d'eau (en mètres) t heures après minuit est h(t) = 5 + 2 cos(πt/6). La mer est haute à t = 0. À quel instant t > 0 est-elle haute pour la première fois ensuite ? Donne la réponse en heures.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "La mer est haute quand cos(πt/6) = 1, soit πt/6 = 2kπ, donc t = 12k. Le premier instant après 0 est t = 12 ✓.",
+      "difficulty": 2
+    }
+  ]
+}
