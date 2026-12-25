@@ -36,7 +36,7 @@
       "options": [
         {
           "id": "a",
-          "text": "8"
+          "text": "5"
         },
         {
           "id": "b",
@@ -44,14 +44,14 @@
         },
         {
           "id": "c",
-          "text": "5"
+          "text": "8"
         },
         {
           "id": "d",
           "text": "Elle n'existe pas"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "explanation": "À gauche de 2, f(x) = 3x − 1, qui tend vers 5. La limite à droite vaut 8, mais elle ne concerne que x > 2.",
       "difficulty": 1
     },
@@ -74,59 +74,39 @@
       "difficulty": 2
     },
     {
-      "type": "ordering",
-      "prompt": "On cherche la limite en 0 de f(x) = (√(x + 9) − 3)/x. Remets les étapes dans l'ordre.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pour x ≠ 0, simplifier par x : f(x) = 1/(√(x + 9) + 3)"
-        },
-        {
-          "id": "b",
-          "text": "Multiplier en haut et en bas par √(x + 9) + 3"
-        },
-        {
-          "id": "c",
-          "text": "Conclure : la limite de f en 0 vaut 1/6"
-        },
-        {
-          "id": "d",
-          "text": "Réduire le numérateur : (x + 9) − 9 = x"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "k est un réel strictement positif. Pour quelle valeur de k la limite en 0 de f(x) = (√(x + k) − √k)/x vaut-elle 1/10 ?",
       "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "a",
-          "c"
-        ]
+        "value": 25
       },
-      "explanation": "On multiplie par le conjugué, le numérateur devient x, on simplifie, puis la fonction obtenue est continue en 0 : la limite vaut 1/6.",
+      "explanation": "Avec le conjugué, pour x ≠ 0, f(x) = 1/(√(x + k) + √k), de limite 1/(2√k). On veut 2√k = 10, donc √k = 5 et k = 25.",
       "difficulty": 2
     },
     {
-      "prompt": "f est définie sur un intervalle ouvert I, sauf en un réel a de I. Quelle phrase est juste ?",
+      "prompt": "Ces quatre fonctions ne sont pas définies en 0. Laquelle a une limite en 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "f peut très bien avoir une limite en a"
+          "text": "x ↦ |x|/x",
+          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
         },
         {
           "id": "b",
-          "text": "f ne peut alors avoir aucune limite en a"
+          "text": "x ↦ (x² − x|x|)/x"
         },
         {
           "id": "c",
-          "text": "f a forcément pour limite 0 en a"
+          "text": "x ↦ (x² + 2x + |x|)/x",
+          "misconceptionTag": "math.ana.limite-un-seul-cote"
         },
         {
           "id": "d",
-          "text": "f a forcément une limite en a"
+          "text": "x ↦ (x + |x|)/x",
+          "misconceptionTag": "math.ana.limite-un-seul-cote"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La limite regarde les x voisins de a, différents de a. f(x) = x pour x ≠ 0 a une limite en 0 ; la fonction |x|/x n'en a pas.",
+      "correctOption": "b",
+      "explanation": "Pour x ≠ 0, (x² − x|x|)/x = x − |x|, qui tend vers 0 des deux côtés. Les autres ont deux limites différentes : à droite puis à gauche, 1 et −1 pour |x|/x, 3 et 1 pour (x² + 2x + |x|)/x, 2 et 0 pour (x + |x|)/x.",
       "difficulty": 2
     }
   ]

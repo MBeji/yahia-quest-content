@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "f est définie près du réel a. Associe chaque hypothèse à la conclusion qu'elle permet.",
+      "prompt": "f est définie près de a, sauf peut-être en a. Associe chaque hypothèse à la conclusion qu'elle permet.",
       "options": [
         {
           "id": "l1",
@@ -67,37 +67,37 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une fonction f vérifie f(x) > 0 pour tout x ≠ a, et admet une limite L en a. Qu'est-ce qui est toujours vrai ?",
+      "prompt": "On a f(x) > 0 pour tout x ≠ a, et f a une limite L en a. Ces hypothèses suffisent-elles pour appliquer à 1/f le théorème sur la limite de l'inverse ?",
       "options": [
         {
           "id": "a",
-          "text": "L > 0",
+          "text": "Oui, car f(x) > 0 donne L > 0, donc L ≠ 0",
           "misconceptionTag": "math.ana.inegalite-stricte-gardee-a-la-limite"
         },
         {
           "id": "b",
-          "text": "L = 0"
+          "text": "Non, car L peut être nulle malgré f(x) > 0"
         },
         {
           "id": "c",
-          "text": "L ≥ 0"
+          "text": "Non, car L peut être négative malgré f(x) > 0"
         },
         {
           "id": "d",
-          "text": "L ≤ 0"
+          "text": "Oui, car f(x) ne s'annule pas pour x ≠ a"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le signe passe à la limite au sens large : L ≥ 0. L'inégalité stricte peut se perdre : x² > 0 pour x ≠ 0, mais sa limite en 0 est 0.",
+      "correctOption": "b",
+      "explanation": "Le théorème demande L ≠ 0. Or f(x) > 0 donne seulement L ≥ 0 : avec f(x) = (x − a)², la limite en a est 0. Le signe des valeurs f(x) ne suffit donc pas, il faut connaître L.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Calcule la limite en −2 de f(x) = √((x² + 13x + 22)/(x + 2)).",
+      "prompt": "On a f(x) ≥ 0 pour tout x ≠ a, et f a une limite L en a. La limite en a de f + √f vaut 6. Combien vaut L ?",
       "answerKey": {
-        "value": 3
+        "value": 4
       },
-      "explanation": "x² + 13x + 22 = (x + 2)(x + 11). Le quotient vaut x + 11, positif près de −2, et tend vers 9. Donc f tend vers √9 = 3.",
+      "explanation": "f est positive, donc √f tend vers √L et L + √L = 6. On pose t = √L, avec t ≥ 0 : t² + t − 6 = 0 donne t = 2 ou t = −3. On garde t = 2, donc L = 4.",
       "difficulty": 2
     },
     {
@@ -105,19 +105,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Continue à droite en 2, mais pas à gauche"
+          "text": "f est continue à droite en 2, mais pas à gauche"
         },
         {
           "id": "b",
-          "text": "Continue à gauche en 2, mais pas à droite"
+          "text": "f est continue à gauche en 2, mais pas à droite"
         },
         {
           "id": "c",
-          "text": "Continue à droite et à gauche en 2"
+          "text": "f est continue à droite et à gauche en 2"
         },
         {
           "id": "d",
-          "text": "Ni à droite ni à gauche continue en 2"
+          "text": "f n'est continue ni à droite ni à gauche en 2"
         }
       ],
       "correctOption": "a",

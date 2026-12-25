@@ -1,0 +1,146 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des tangentes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = √(x² + 12). En utilisant le nombre dérivé de f en 2, donne une valeur approchée de f(2,006). Donne trois décimales.",
+      "answerKey": {
+        "value": 4.003,
+        "tolerance": 0.0002
+      },
+      "explanation": "f(2) = √16 = 4. Avec u(x) = x² + 12, on a f′(2) = 4/(2 × 4) = 0,5. Donc f(2,006) ≃ 4 + 0,5 × 0,006 = 4,003 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x³ − 3x² + 1. En quelles abscisses la tangente à la courbe de f est-elle parallèle à la droite y = 9x − 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 et 2"
+        },
+        {
+          "id": "b",
+          "text": "−1 et 3"
+        },
+        {
+          "id": "c",
+          "text": "−3 et 1"
+        },
+        {
+          "id": "d",
+          "text": "3 seulement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux droites parallèles ont la même pente : on résout f′(a) = 9. Or f′(a) = 3a² − 6a. L'équation 3a² − 6a − 9 = 0 s'écrit a² − 2a − 3 = 0, de solutions −1 et 3 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = ax² + bx. La tangente à sa courbe au point d'abscisse 2 a pour équation y = 5x − 8. Trouve a et b, puis donne la valeur de f(−1).",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Le point de contact donne f(2) = 2, soit 4a + 2b = 2. La pente donne f′(2) = 5, soit 4a + b = 5. Donc b = −3 et a = 2. Alors f(−1) = 2 + 3 = 5 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f définie par f(x) = x² si x ≤ 2 et f(x) = ax + b si x > 2. Pour quelles valeurs de a et b la fonction f est-elle dérivable en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 4 et b = 4"
+        },
+        {
+          "id": "b",
+          "text": "a = 4 et b = −4"
+        },
+        {
+          "id": "c",
+          "text": "a = 2 et b = 0"
+        },
+        {
+          "id": "d",
+          "text": "a = 4 et b = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dérivable en 2 impose continue en 2 : 2a + b = 4. Les nombres dérivés à gauche et à droite doivent être égaux : 4 à gauche et a à droite. Donc a = 4 puis b = −4 ✓. Avec a = 4 et b = 0, les pentes s'accordent mais f saute en 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à ses nombres dérivés en 0, à gauche puis à droite.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "f(x) = |x| + 2x"
+        },
+        {
+          "id": "l2",
+          "text": "g(x) = |x² − 3x|"
+        },
+        {
+          "id": "l3",
+          "text": "k(x) = x|x| + x"
+        },
+        {
+          "id": "l4",
+          "text": "m(x) = |x| − 2x"
+        },
+        {
+          "id": "r1",
+          "text": "à gauche 1, à droite 3"
+        },
+        {
+          "id": "r2",
+          "text": "à gauche −3, à droite 3"
+        },
+        {
+          "id": "r3",
+          "text": "à gauche 1, à droite 1"
+        },
+        {
+          "id": "r4",
+          "text": "à gauche −3, à droite −1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "On enlève la valeur absolue de chaque côté de 0. f vaut x puis 3x. g vaut x² − 3x à gauche, 3x − x² à droite (près de 0). k vaut −x² + x puis x² + x. m vaut −3x puis −x. Seule k est dérivable en 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite de (x¹⁰ + x⁴ − 2)/(x − 1) quand x tend vers 1, à l'aide d'un nombre dérivé.",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "Pose f(x) = x¹⁰ + x⁴. Comme f(1) = 2, le quotient est le taux (f(x) − f(1))/(x − 1). Sa limite est f′(1) = 10 + 4 = 14 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

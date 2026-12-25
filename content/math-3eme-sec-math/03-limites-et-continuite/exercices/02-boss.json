@@ -50,12 +50,33 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "a est un réel. f(x) = (√(2x + 10) − 4)/(x − 3) si x > 3, et f(x) = ax + 1 si x ≤ 3. Pour quel a la fonction f est-elle continue en 3 ? (nombre décimal)",
+      "type": "multi",
+      "prompt": "f(x) = (x² − 9)/(x − 3) si x < 3, f(3) = 0,25, et f(x) = (√(2x + 10) − 4)/(x − 3) si x > 3. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite de f à droite en 3 vaut 0,25"
+        },
+        {
+          "id": "b",
+          "text": "f est continue à droite en 3"
+        },
+        {
+          "id": "c",
+          "text": "f est continue à gauche en 3"
+        },
+        {
+          "id": "d",
+          "text": "f admet une limite en 3"
+        }
+      ],
       "answerKey": {
-        "value": -0.25
+        "correct": [
+          "a",
+          "b"
+        ]
       },
-      "explanation": "Avec le conjugué, pour x > 3, f(x) = 2/(√(2x + 10) + 4), de limite 0,25. À gauche, f(3) = 3a + 1. On résout 3a + 1 = 0,25 : a = −0,25.",
+      "explanation": "Avec le conjugué, pour x > 3, f(x) = 2/(√(2x + 10) + 4), de limite 0,25 = f(3). Pour x < 3, f(x) = x + 3, de limite 6 ≠ f(3). Les deux limites diffèrent : pas de limite en 3.",
       "difficulty": 3
     },
     {
@@ -91,11 +112,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "En a, f a pour limite 2 et g a pour limite −3. Calcule la limite en a de (g² − f)/|f + 2g|. (nombre décimal)",
+      "prompt": "f et g sont définies près de a, sauf peut-être en a. En a, f + g a pour limite 7 et f − g a pour limite 3. Calcule la limite en a de f × g.",
       "answerKey": {
-        "value": 1.75
+        "value": 10
       },
-      "explanation": "Numérateur : 9 − 2 = 7. Dénominateur : |2 − 6| = 4, non nul. La limite vaut 7/4 = 1,75.",
+      "explanation": "f = ((f + g) + (f − g))/2 tend vers (7 + 3)/2 = 5. Puis g = (f + g) − f tend vers 7 − 5 = 2. Par produit, f × g tend vers 5 × 2 = 10.",
       "difficulty": 3
     }
   ]

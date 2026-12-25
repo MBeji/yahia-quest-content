@@ -5,6 +5,6 @@
 - **0/0** : trouver g continue en a, égale à f pour x ≠ a (factoriser, conjuguer, ôter la valeur absolue). La limite est g(a).
 - **Prolongement** : si f, non définie en a, a une limite L en a, on pose F(a) = L et F(x) = f(x) sinon.
 - **Opérations** : somme, produit, produit par un réel, valeur absolue. Inverse et quotient si la limite du dénominateur n'est pas nulle.
-- **Ordre** : f(x) ≥ 0 pour x ≠ a donne L ≥ 0 (et √f tend vers √L) ; f(x) ≤ 0 donne L ≤ 0.
+- **Ordre** : si f a une limite L en a, f(x) ≥ 0 pour x ≠ a donne L ≥ 0 (et √f tend vers √L) ; f(x) ≤ 0 donne L ≤ 0.
 - **Côtés** : la limite en a existe et vaut L si et seulement si les limites à droite et à gauche valent L.
 - **Continuité d'un côté** : la limite de ce côté vaut f(a).
