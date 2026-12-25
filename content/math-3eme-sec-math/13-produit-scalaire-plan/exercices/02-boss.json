@@ -29,27 +29,27 @@
       "options": [
         {
           "id": "a",
-          "text": "m = 2 ou m = 3"
-        },
-        {
-          "id": "b",
           "text": "m = −2 ou m = −3"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "m = 1 ou m = −6"
+        },
+        {
+          "id": "c",
+          "text": "m = 2 ou m = 3"
         },
         {
           "id": "d",
           "text": "m = −1 ou m = 6"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "u⃗.v⃗ = m(m − 5) + 6 = m² − 5m + 6 = (m − 2)(m − 3). Ce produit est nul pour m = 2 ou m = 3.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "prompt": "ABC est un triangle tel que AB = 4, AC = 5 et BC = √21. Quelle est la mesure de l'angle BÂC ?",
+      "prompt": "u⃗ et v⃗ sont deux vecteurs de norme 1 tels que u⃗ + 2v⃗ et 5u⃗ − 4v⃗ sont orthogonaux. Quelle est la mesure de l'angle géométrique entre u⃗ et v⃗ ?",
       "options": [
         {
           "id": "a",
@@ -65,12 +65,12 @@
         },
         {
           "id": "d",
-          "text": "π/4"
+          "text": "π/2"
         }
       ],
       "correctOption": "a",
-      "explanation": "BC² = AB² + AC² − 2 AB⃗.AC⃗, donc 21 = 41 − 2 AB⃗.AC⃗ et AB⃗.AC⃗ = 10. Ensuite cos BÂC = 10/(4 × 5) = 1/2, donc BÂC = π/3.",
-      "difficulty": 2
+      "explanation": "(u⃗ + 2v⃗).(5u⃗ − 4v⃗) = 5‖u⃗‖² + 6 u⃗.v⃗ − 8‖v⃗‖² = 6 u⃗.v⃗ − 3. Ce réel est nul, donc u⃗.v⃗ = 1/2. Les normes valent 1 : cos θ = 1/2 et θ = π/3.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -86,23 +86,23 @@
       "options": [
         {
           "id": "a",
-          "text": "0"
-        },
-        {
-          "id": "b",
           "text": "12"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "6√2",
           "misconceptionTag": "math.vec.norme-somme-sans-double-produit"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "|u⃗.v⃗| = ‖u⃗‖ × ‖v⃗‖ : les vecteurs sont colinéaires, et de sens contraires car u⃗.v⃗ < 0. Donc v⃗ = −3u⃗ et 3u⃗ + v⃗ = 0⃗. On le vérifie : 36 + 36 − 72 = 0.",
       "difficulty": 3
     }

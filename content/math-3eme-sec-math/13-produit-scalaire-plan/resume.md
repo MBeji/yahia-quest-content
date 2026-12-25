@@ -10,3 +10,4 @@
 - **Milieu I de [AB]** : MA⃗.MB⃗ = MI² − AB²/4 ; MA² + MB² = 2MI² + AB²/2 ; MA² − MB² = 2 IM⃗.AB⃗.
 - **Médiane** : AB⃗.AC⃗ = AA'² − BC²/4, A' milieu de [BC].
 - **Puissance d'un point** : droite par M coupant le cercle en A et B : MA⃗.MB⃗ = MO² − R².
+- **MA = kMB** (k > 0, k ≠ 1) : cercle de diamètre [GG'], G barycentre de (A, 1), (B, −k) et G' de (A, 1), (B, k).

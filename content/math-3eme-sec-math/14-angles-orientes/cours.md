@@ -6,7 +6,8 @@ Jusqu'ici, tes angles étaient **géométriques** : une mesure entre 0 et π, sa
 
 ## ✳️ Orienter un cercle, mesurer un arc
 
-Une coureuse part d'un point A d'une piste ronde de rayon 1 et s'arrête en B. A-t-elle fait un petit trajet, ou un tour de plus ? Dans quel sens ?
+Une coureuse part d'un point A d'une piste ronde de rayon 1 et s'arrête en B.
+A-t-elle fait un petit trajet, ou un tour de plus ? Dans quel sens ?
 
 ::: definition
 Orienter un cercle, c'est choisir un sens de parcours. Le **sens direct** est le sens contraire des aiguilles d'une montre, le **sens indirect** est celui des aiguilles. Un **cercle trigonométrique** est un cercle de rayon 1 orienté dans le sens direct.
@@ -57,7 +58,8 @@ mes A͡K = 29π/6. Quelle mesure de A͡K appartient à [0, 2π[ ?
 
 ## 🔗 Enchaîner des arcs, transformer des arcs
 
-On va de A à B, puis de B à C, toujours sur le même cercle. Comment obtenir une mesure de A͡C sans refaire de figure ?
+On va de A à B, puis de B à C, toujours sur le même cercle.
+Comment obtenir une mesure de A͡C sans refaire de figure ?
 
 ::: propriete
 Pour tous points A, B, C d'un cercle orienté de rayon 1 (résultats **admis**) :
@@ -95,7 +97,8 @@ mes M′͡N′ ≡ −π/5 [2π], donc la mesure cherchée est 2π − π/5 = 9�
 
 ## 🧭 L'angle orienté de deux vecteurs
 
-Deux aiguilles partent du même centre. Comment dire « de la première à la seconde, je tourne de tant, dans tel sens » ?
+Deux aiguilles partent du même centre.
+Comment dire « de la première à la seconde, je tourne de tant, dans tel sens » ?
 
 Le **plan est orienté dans le sens direct** quand tous ses cercles sont orientés dans ce sens. C'est le cas dans toute la suite.
 
@@ -147,7 +150,8 @@ ABCD est un carré tel que de [AB) à [AD) on tourne d'un quart de tour dans le 
 
 ## 📍 La mesure principale
 
-(u⃗, v⃗) ≡ 53π/6 [2π] : ce nombre ne dit pas grand-chose. Quelle mesure choisir pour voir l'angle ?
+(u⃗, v⃗) ≡ 53π/6 [2π] : ce nombre ne dit pas grand-chose.
+Quelle mesure choisir pour voir l'angle ?
 
 ::: definition
 L'angle orienté (u⃗, v⃗) a une seule mesure dans ]−π, π] : c'est sa **mesure principale**.
@@ -194,7 +198,8 @@ Mesure principale : dans ]−π, π]. On l'obtient en ajoutant un multiple de 2�
 
 ## ➕ Relation de Chasles et conséquences
 
-On connaît (u⃗, v⃗) et (v⃗, w⃗). Que vaut (u⃗, w⃗) ? Et si l'on retourne l'un des vecteurs ?
+On connaît (u⃗, v⃗) et (v⃗, w⃗). Que vaut (u⃗, w⃗) ?
+Et si l'on retourne l'un des vecteurs ?
 
 ::: propriete
 Pour tous vecteurs non nuls :
@@ -235,7 +240,8 @@ ab = −6 < 0 : (−2u⃗, 3v⃗) ≡ π + π/5 ≡ 6π/5 [2π], de mesure princ
 
 ## ⭕ Angle inscrit et angle au centre
 
-Sur une piste ronde, deux plots A et B sont fixes. Un observateur placé sur la piste vise A puis B : son angle change-t-il quand il se déplace ?
+Sur une piste ronde, deux plots A et B sont fixes.
+Un observateur placé sur la piste vise A puis B : son angle change-t-il quand il se déplace ?
 
 ::: definition
 Un angle est **inscrit** dans un cercle quand son sommet est sur le cercle et que ses côtés le recoupent (l'un des côtés peut être tangent au cercle). L'**angle au centre associé** a son sommet au centre et intercepte le même arc.
@@ -288,7 +294,8 @@ Au centre : le double. Même arc : même angle orienté. Arcs différents : un �
 
 ## 🛰️ Les points qui voient [AB] sous un angle donné
 
-A et B sont fixés, θ aussi. Où se trouvent tous les points M tels que (MA⃗, MB⃗) ≡ θ [2π] ?
+A et B sont fixés, θ aussi.
+Où se trouvent tous les points M tels que (MA⃗, MB⃗) ≡ θ [2π] ?
 
 ::: propriete
 **Théorème.** Soit A et B distincts, θ ≠ kπ, et T un point tel que (AT⃗, AB⃗) ≡ θ [2π]. Il existe un seul cercle passant par A et B et tangent à (AT) en A. L'ensemble des points M tels que (MA⃗, MB⃗) ≡ θ [2π] est l'un des deux arcs orientés A͡B ou B͡A de ce cercle, **privé de A et de B**.
@@ -327,7 +334,8 @@ Les points M voient [AB] sous un angle droit : ils sont sur le cercle de diamèt
 
 ## 📐 Base orthonormée directe et déterminant
 
-Deux axes perpendiculaires de même unité : on peut placer le second à un quart de tour à gauche du premier, ou à droite. Est-ce pareil ?
+Deux axes perpendiculaires de même unité.
+On peut placer le second à un quart de tour à gauche du premier, ou à droite. Est-ce pareil ?
 
 ::: definition
 La base (i⃗, j⃗) est **orthonormée directe** si ‖i⃗‖ = ‖j⃗‖ = 1 et (i⃗, j⃗) ≡ π/2 [2π]. Elle est **orthonormée indirecte** si ‖i⃗‖ = ‖j⃗‖ = 1 et (i⃗, j⃗) ≡ −π/2 [2π].

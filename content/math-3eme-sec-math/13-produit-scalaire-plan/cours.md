@@ -150,7 +150,7 @@ Le vecteur nul est orthogonal à tous les vecteurs.
 
 :::
 
-Ce calcul donne aussi un résultat utile. Pour quatre points quelconques A, B, C, H : **HA⃗.BC⃗ + HB⃗.CA⃗ + HC⃗.AB⃗ = 0**. Si H est sur les hauteurs issues de A et de B, les deux premiers termes sont nuls, donc le troisième aussi : les trois hauteurs d'un triangle sont **concourantes**.
+En développant, on obtient un autre résultat utile. Pour quatre points quelconques A, B, C, H : **HA⃗.BC⃗ + HB⃗.CA⃗ + HC⃗.AB⃗ = 0**. Si H est sur les hauteurs issues de A et de B, les deux premiers termes sont nuls, donc le troisième aussi : les trois hauteurs d'un triangle sont **concourantes**.
 
 > ⚠️ Piège classique : croire que u⃗.v⃗ = 0 oblige l'un des deux vecteurs à être nul. Deux vecteurs non nuls perpendiculaires ont un produit scalaire nul.
 
@@ -230,7 +230,7 @@ Pour des vecteurs non nuls, cela vient de |cos θ| ≤ 1, avec égalité quand �
 u⃗.v⃗ reste entre −‖u⃗‖ × ‖v⃗‖ et ‖u⃗‖ × ‖v⃗‖ ; les bornes sont atteintes pour des vecteurs colinéaires.
 :::
 
-::: verifie À toi : avec des composantes connues
+::: verifie À toi : reconnaître un cas d'égalité
 On donne u⃗.v⃗ = 26, ‖u⃗‖ = √13 et ‖v⃗‖ = √52. Que peut-on dire de u⃗ et v⃗ ?
 
 ---
@@ -306,14 +306,14 @@ Pour MA⃗.MB⃗ = k, on trouve MI² = k + AB²/4 : un cercle de centre I si ce 
 
 :::
 
-**Puissance d'un point.** 𝒞 est un cercle de centre O et de rayon R. Une droite passant par M coupe 𝒞 en A et B. Soit E le point diamétralement opposé à A. L'angle en B est droit, donc MA⃗.MB⃗ = MA⃗.ME⃗. Comme O est le milieu de [AE] : **MA⃗.MB⃗ = MO² − R²**.
+**Puissance d'un point.** 𝒞 est un cercle de centre O et de rayon R. Une droite passant par M coupe 𝒞 en A et B. Soit E le point diamétralement opposé à A. L'angle en B est droit, donc E se projette en B sur (AB) et MA⃗.MB⃗ = MA⃗.ME⃗. Comme O est le milieu de [AE] : **MA⃗.MB⃗ = MO² − R²**. Ce réel est positif si M est à l'extérieur du cercle, négatif si M est à l'intérieur (M est alors entre A et B), nul si M est sur le cercle.
 
-**Aller plus loin.** Pour MA² − k²MB² avec k > 0 et k ≠ 1, on factorise : (MA⃗ − kMB⃗).(MA⃗ + kMB⃗). Chaque facteur se réduit avec un barycentre, G de (A, 1), (B, −k) et G' de (A, 1), (B, k). On obtient (1 − k²) MG⃗.MG'⃗. Ainsi MA = kMB décrit le cercle de diamètre [GG'].
+**Aller plus loin.** Soit k > 0 et k ≠ 1. On factorise : MA² − k²MB² = (MA⃗ − kMB⃗).(MA⃗ + kMB⃗). Soit G le barycentre de (A, 1), (B, −k) et G' celui de (A, 1), (B, k). Alors MA⃗ − kMB⃗ = (1 − k) MG⃗ et MA⃗ + kMB⃗ = (1 + k) MG'⃗, donc MA² − k²MB² = (1 − k²) MG⃗.MG'⃗. Ainsi MA = kMB équivaut à MG⃗.MG'⃗ = 0 : M décrit le cercle de diamètre [GG']. On place les deux points sur (AB) avec AG⃗ = (k/(k − 1)) AB⃗ et AG'⃗ = (k/(k + 1)) AB⃗.
 
 > ⚠️ Piège classique : dans le théorème de la médiane, retrancher BC² en entier. On retranche le carré de la demi-longueur, soit BC²/4.
 
 ::: retenir
-Le milieu I est la clé : MA⃗.MB⃗ et MA² + MB² conduisent à un cercle ; MA² − MB² et AM⃗.AB⃗ à une perpendiculaire à (AB).
+Le milieu I est la clé : MA⃗.MB⃗ et MA² + MB² conduisent à un cercle de centre I (ou à I seul, ou à l'ensemble vide) ; MA² − MB² et AM⃗.AB⃗ à une perpendiculaire à (AB).
 :::
 
 ::: verifie À toi : niveau nul

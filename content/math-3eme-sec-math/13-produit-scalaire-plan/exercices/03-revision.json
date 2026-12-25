@@ -17,11 +17,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "u⃗ et v⃗ vérifient ‖u⃗‖ = 3, ‖v⃗‖ = 5 et ‖u⃗ − v⃗‖ = 7. Calculer u⃗.v⃗.",
+      "prompt": "u⃗ et v⃗ vérifient ‖u⃗‖ = 5, ‖v⃗‖ = 6 et ‖u⃗ − v⃗‖ = 9. Calculer u⃗.v⃗.",
       "answerKey": {
-        "value": -7.5
+        "value": -10
       },
-      "explanation": "49 = 9 + 25 − 2 u⃗.v⃗, donc u⃗.v⃗ = (34 − 49)/2 = −7,5.",
+      "explanation": "81 = 25 + 36 − 2 u⃗.v⃗, donc u⃗.v⃗ = (61 − 81)/2 = −10.",
       "difficulty": 2
     },
     {
@@ -29,11 +29,11 @@
       "options": [
         {
           "id": "a",
-          "text": "13"
+          "text": "−12"
         },
         {
           "id": "b",
-          "text": "−12"
+          "text": "13"
         },
         {
           "id": "c",
@@ -44,7 +44,7 @@
           "text": "7"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "explanation": "D'après l'inégalité de Cauchy-Schwarz, |u⃗.v⃗| ≤ 3 × 4 = 12. La valeur 13 est impossible. La valeur −12 est atteinte quand les vecteurs sont colinéaires et de sens contraires.",
       "difficulty": 2
     },
@@ -83,28 +83,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les points R, P, A, Q et B sont placés sur la droite (AB) comme sur la figure, avec AB = 4. Quel est l'ensemble des points M du plan tels que AM⃗.AB⃗ = −8 ? <svg viewBox=\"0 0 300 95\"><title>Droite (AB) graduée : R à 8 unités de A et P à 2 unités de A du côté opposé à B, Q à 2 unités de A vers B, B à 4 unités de A</title><line x1=\"15.0\" y1=\"60.0\" x2=\"285.0\" y2=\"60.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"30.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"30.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">R</text><circle cx=\"150.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"150.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">P</text><circle cx=\"190.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"190.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><circle cx=\"230.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"230.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">Q</text><circle cx=\"270.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"270.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">B</text><line x1=\"30.0\" y1=\"56.0\" x2=\"30.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"56.0\" x2=\"50.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"56.0\" x2=\"70.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"90.0\" y1=\"56.0\" x2=\"90.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"56.0\" x2=\"110.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"56.0\" x2=\"130.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"56.0\" x2=\"150.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"56.0\" x2=\"170.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"56.0\" x2=\"190.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"56.0\" x2=\"210.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"56.0\" x2=\"230.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"56.0\" x2=\"250.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"270.0\" y1=\"56.0\" x2=\"270.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.0\" y=\"25.0\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">graduation : 1</text><line x1=\"190.0\" y1=\"38.0\" x2=\"210.0\" y2=\"38.0\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>",
+      "prompt": "Les points R, P, A, Q et B sont placés sur la droite (AB) comme sur la figure, avec AB = 4. Quel est l'ensemble des points M du plan tels que −8 ≤ AM⃗.AB⃗ ≤ 8 ? <svg viewBox=\"0 0 300 95\"><title>Droite (AB) graduée : R à 8 unités de A et P à 2 unités de A du côté opposé à B, Q à 2 unités de A vers B, B à 4 unités de A</title><line x1=\"15.0\" y1=\"60.0\" x2=\"285.0\" y2=\"60.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"30.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"30.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">R</text><circle cx=\"150.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"150.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">P</text><circle cx=\"190.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"190.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><circle cx=\"230.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"230.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">Q</text><circle cx=\"270.0\" cy=\"60.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"270.0\" y=\"82.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">B</text><line x1=\"30.0\" y1=\"56.0\" x2=\"30.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"56.0\" x2=\"50.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"56.0\" x2=\"70.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"90.0\" y1=\"56.0\" x2=\"90.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"56.0\" x2=\"110.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"56.0\" x2=\"130.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"56.0\" x2=\"150.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"56.0\" x2=\"170.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"56.0\" x2=\"190.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"56.0\" x2=\"210.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"56.0\" x2=\"230.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"56.0\" x2=\"250.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"270.0\" y1=\"56.0\" x2=\"270.0\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.0\" y=\"25.0\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">graduation : 1</text><line x1=\"190.0\" y1=\"38.0\" x2=\"210.0\" y2=\"38.0\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>",
       "options": [
         {
           "id": "a",
-          "text": "La perpendiculaire à (AB) en P"
+          "text": "La bande limitée par les perpendiculaires à (AB) en A et en Q"
         },
         {
           "id": "b",
-          "text": "La perpendiculaire à (AB) en Q",
-          "misconceptionTag": "math.vec.projete-signe-oublie"
+          "text": "La bande limitée par les perpendiculaires à (AB) en R et en B"
         },
         {
           "id": "c",
-          "text": "La perpendiculaire à (AB) en R"
+          "text": "Le disque de diamètre [PQ], c'est-à-dire de centre A et de rayon 2"
         },
         {
           "id": "d",
-          "text": "Le cercle de diamètre [AP]"
+          "text": "La bande limitée par les perpendiculaires à (AB) en P et en Q"
         }
       ],
-      "correctOption": "a",
-      "explanation": "AB = 4. On cherche H sur (AB) tel que AH⃗.AB⃗ = −8 : AH = 8/4 = 2, du côté opposé à B. C'est le point P. L'ensemble est la perpendiculaire à (AB) en P.",
+      "correctOption": "d",
+      "explanation": "Soit H le projeté de M sur (AB) : AM⃗.AB⃗ = AH⃗.AB⃗. La valeur 8 donne AH = 8/4 = 2 du côté de B, donc H en Q. La valeur −8 donne H en P. Entre les deux, H décrit [PQ] : M décrit la bande limitée par les perpendiculaires à (AB) en P et en Q.",
       "difficulty": 2
     }
   ]

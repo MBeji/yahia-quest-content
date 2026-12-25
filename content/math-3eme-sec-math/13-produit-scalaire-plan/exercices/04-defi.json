@@ -17,11 +17,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "𝒞 est un cercle de centre O et de rayon 5. M est un point tel que MO = 3. Une droite passant par M coupe 𝒞 en A et B, avec MA = 2. Calculer MB.",
+      "prompt": "𝒞 est un cercle de centre O et de rayon 7. M est un point tel que MO = 5. Une droite passant par M coupe 𝒞 en A et B, avec MA = 3. Calculer MB.",
       "answerKey": {
         "value": 8
       },
-      "explanation": "MA⃗.MB⃗ = MO² − R² = 9 − 25 = −16. M est entre A et B, donc MA⃗ et MB⃗ sont de sens contraires : −2 × MB = −16 et MB = 8.",
+      "explanation": "MA⃗.MB⃗ = MO² − R² = 25 − 49 = −24. M est à l'intérieur du cercle, entre A et B : −3 × MB = −24 et MB = 8.",
       "difficulty": 3
     },
     {
@@ -54,7 +54,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "MA² − 4MB² = (MA⃗ − 2MB⃗).(MA⃗ + 2MB⃗) = 0. Avec G barycentre de (A, 1), (B, −2) et G' barycentre de (A, 1), (B, 2), cela donne MG⃗.MG'⃗ = 0 : cercle de diamètre [GG']. Or AG = 12 et AG' = 4 : AC = 8 et r = 4.",
+      "explanation": "MA² − 4MB² = (MA⃗ − 2MB⃗).(MA⃗ + 2MB⃗) = 0. Avec G barycentre de (A, 1), (B, −2) et G' barycentre de (A, 1), (B, 2), cela donne MG⃗.MG'⃗ = 0 : cercle de diamètre [GG']. Or AG⃗ = 2AB⃗ et AG'⃗ = (2/3)AB⃗, soit AG = 12 et AG' = 4 : AC = 8 et r = 4.",
       "difficulty": 3
     },
     {
@@ -63,30 +63,30 @@
       "options": [
         {
           "id": "a",
-          "text": "AB⃗.AC⃗ = 12"
-        },
-        {
-          "id": "b",
-          "text": "cos BÂC = √5/5"
-        },
-        {
-          "id": "c",
-          "text": "AA'² = 20,5"
-        },
-        {
-          "id": "d",
           "text": "Le triangle ABC a un angle obtus"
         },
         {
-          "id": "e",
+          "id": "b",
+          "text": "AB⃗.AC⃗ = 12"
+        },
+        {
+          "id": "c",
+          "text": "cos BÂC = √5/5"
+        },
+        {
+          "id": "d",
           "text": "Le triangle ABC est rectangle en A"
+        },
+        {
+          "id": "e",
+          "text": "AA'² = 20,5"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
           "b",
-          "c"
+          "c",
+          "e"
         ]
       },
       "explanation": "AB⃗(6, 2) et AC⃗(3, −3) : AB⃗.AC⃗ = 12, cos BÂC = 12/(√40 × √18) = √5/5. A'(2,5 ; 0,5) donne AA'² = 20,25 + 0,25 = 20,5. De plus BA⃗.BC⃗ = 28 et CA⃗.CB⃗ = 6 : les trois angles sont aigus.",
