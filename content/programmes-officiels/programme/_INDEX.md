@@ -183,6 +183,7 @@
 
 | statut | matière | profondeur | sources (couverture calculée) | R-7 | maj | notes |
 | --- | --- | --- | --- | --- | --- | --- |
+| ⏳ en cours | **arabe** | generation | `201421` 0 % (manque p.1–376) · `201422` 0 % (manque p.1–351) | — | 2026-12-25 (claude/arabe-bac-lettres) | Lecture en cours. |
 | ✅ validée R-7 | **philosophie** | generation | `210422` 100 % · `210423` 100 % | 2026-11-08 (integrale, ACCEPTEE AVEC RESERVE par decision de l'humain (2026-11-08). Six passes d'auditeurs opus en contexte vierge ; les 727 pages relues a >= 170 dpi ; 384 constats substantiels corriges (183, 106, 70, 17, 8). Taux final < 3 substantiels pour 10 pages dans toutes les sections repassees, SAUF le bloc tome 1 p.183-193 (سندات 9-13) dont les paraphrases de these/mouvement ne convergent pas (3 a 5 ecarts a chaque relecture). RESERVE : a la generation, confronter les theses/mouvements de la fiche a la page du manuel, surtout p.183-193 ; titres, numeros, مهام et references n'ont montre aucun ecart., 384 corr.) | 2026-11-08 (claude/campagne-wqgvi1) | Lecture integrale a l'image (L3) des deux manuels le 2026-11-07 (16 lecteurs sonnet a 100 dpi), polices AXt* donc couche texte inutilisable ; transcription absorbee dans la fiche (§8), rapports R-7 en §9-§11. R-7 le 2026-11-08, six passes d'auditeurs opus en contexte vierge (les 727 pages relues a >= 170 dpi ; passes 3-6 ciblees sur les sections a fort taux) : 183, 106, 70, 17 puis 8 constats substantiels, tous corriges. Derniere mesure par section : < 3 substantiels pour 10 pages partout (passes 3-4 : tome 1 p.15-24, 196-205, 256-319 et tome 2 p.53-82, 133-152, 287-297, 318-355 repassees) SAUF le bloc tome 1 p.183-193 (سندات 9-13), qui garde 3 a 5 ecarts de these/mouvement a chaque relecture (5, 4, 4, puis 3 sur p.188-193) — il converge mal : ces paraphrases y sont ambigues. Promue validee-r7 le 2026-11-08 sur decision de l'humain (option : accepter avec le bloc p.183-193 signale). A la generation, confronter les theses/mouvements a la page ; titres, numeros, مهام et references n'ont montre aucun ecart. Plan §7 corrige (auteurs des سندات 1-17 du محور 3 du tome 1 decales d'un cran). |
 
 ## bac-math
@@ -230,7 +231,7 @@
 - **1ere-sec** : **arabe** (`201104`) · **islamique-civique** (`211105`, `211107`) · **maths** (`222105`)
 - **2eme-sec** : **arabe** (`201281`) · **eco-gestion** (`229262`) · **geographie** (`206203`, `206271`) · **histoire** (`207202`, `207271`) · **islamique-civique** (`211203`, `211204`) · **maths** (`222221`, `222261`, `222281`) · **sciences-physiques** (`223231`, `223272`) · **svt** (`225202`, `225232`, `225281`)
 - **3eme-sec** : **arabe** (`201302`, `201321`, `201381`) · **eco-gestion** (`229364`) · **francais** (`221302`, `221321`) · **geographie** (`206321`, `206331`) · **histoire** (`207321`, `207331`) · **islamique-civique** (`211306`, `211321`, `211322`) · **maths** (`222322`, `222333`, `222334`, `222343`, `222344`, `222351`, `222362`, `222371`, `222381`) · **philosophie** (`210301`, `210322`) · **svt** (`225321`, `225342`, `225381`)
-- **bac** : **arabe** (`201403`, `201421`, `201422`, `201481`) · **francais** (`221421`) · **geographie** (`206422`) · **histoire** (`207422`) · **islamique-civique** (`211421`) · **maths** (`222422`, `222481`) · **svt** (`225421`, `225441`, `225481`)
+- **bac** : **arabe** (`201403`, `201481`) · **francais** (`221421`) · **geographie** (`206422`) · **histoire** (`207422`) · **islamique-civique** (`211421`) · **maths** (`222422`, `222481`) · **svt** (`225421`, `225441`, `225481`)
 
 ## Corpus hors transcription (classé, exhaustif)
 
@@ -240,4 +241,4 @@
 - **enrichissement** : 10 PDF
   - décisions en attente (`differee`) : `128703`, `128803`, `128903`, `228103`, `228233`, `228362`, `228363`, `228461`, `228462`
 
-**Totaux (calculés)** : 86 fiches suivies (26 partielle · 19 complete · 41 validee-r7) · 346 PDF au corpus · 102 œuvres principales restant à rattacher.
+**Totaux (calculés)** : 87 fiches suivies (1 en-cours · 26 partielle · 19 complete · 41 validee-r7) · 346 PDF au corpus · 100 œuvres principales restant à rattacher.
