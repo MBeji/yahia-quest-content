@@ -1,0 +1,122 @@
+{
+  "title": "Révision ⭐⭐ : Rapports, fuites et sens du courant",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un transformateur 220 V / 11 V est retourné : on alimente son bobinage « 11 V » avec un GBF. Quelle tension efficace, en volt, faut-il lui appliquer pour obtenir 48 V à l'autre bobinage ?",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Retourné, le rapport vaut η′ = 220 / 11 = 20. La tension à appliquer est 48 / 20 = 2,4 V, bien en dessous des 11 V permis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour charger une batterie de voiture à partir d'une prise du secteur, quel enchaînement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un transformateur abaisseur puis un pont"
+        },
+        {
+          "id": "b",
+          "text": "un pont de diodes seul, sur la prise",
+          "misconceptionTag": "phys.transfo.abaissement-oublie"
+        },
+        {
+          "id": "c",
+          "text": "un transformateur abaisseur seul",
+          "misconceptionTag": "phys.redr.sortie-crue-continue"
+        },
+        {
+          "id": "d",
+          "text": "un pont puis un transformateur abaisseur",
+          "misconceptionTag": "phys.transfo.fonctionne-en-continu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut d'abord abaisser la tension en alternatif, puis la redresser : la batterie a besoin d'un courant de sens constant. Placé après le pont, le transformateur ne recevrait plus une tension alternative sinusoïdale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un transformateur élévateur en charge sur un résistor, quel bobinage est traversé par la plus grande intensité efficace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le secondaire",
+          "misconceptionTag": "phys.transfo.intensites-meme-rapport"
+        },
+        {
+          "id": "b",
+          "text": "le primaire"
+        },
+        {
+          "id": "c",
+          "text": "les deux",
+          "misconceptionTag": "phys.transfo.puissance-creee"
+        },
+        {
+          "id": "d",
+          "text": "celui qui a la plus grande tension",
+          "misconceptionTag": "phys.transfo.intensites-meme-rapport"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I₂ / I₁ = 1 / η avec η > 1 : l'intensité au secondaire est la plus petite. L'élévateur de tension abaisse l'intensité, c'est donc le primaire qui est le plus parcouru.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pont de quatre diodes D₁ à D₄ est alimenté par le secteur à travers un transformateur. Pendant combien d'alternances la diode D₁ conduit-elle en 2,0 s ?",
+      "answerKey": {
+        "value": 100
+      },
+      "explanation": "Le secteur a une fréquence de 50 Hz, que le transformateur conserve : 100 périodes en 2,0 s. Une diode donnée du pont ne conduit que pendant une alternance par période, soit 100 alternances ; les 100 autres passent par l'autre couple de diodes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un différentiel de sensibilité 30 mA surveille une installation où la phase porte 3,250 A. Au-dessous de quelle intensité dans le neutre, en ampère, coupe-t-il ? (Réponse à 0,001 près.)",
+      "answerKey": {
+        "value": 3.22,
+        "tolerance": 0.001,
+        "unit": "A"
+      },
+      "explanation": "La coupure se produit quand la différence dépasse 30 mA = 0,030 A, donc quand le neutre ramène moins de 3,250 − 0,030 = 3,22 A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pont de diodes est alimenté par un GBF réglé à 1 Hz. Un ampèremètre à zéro central est placé en série avec R. Que fait son aiguille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle oscille de part et d'autre du zéro",
+          "misconceptionTag": "phys.redr.sens-change-dans-la-charge"
+        },
+        {
+          "id": "b",
+          "text": "elle reste fixe sur une valeur non nulle",
+          "misconceptionTag": "phys.redr.sortie-crue-continue"
+        },
+        {
+          "id": "c",
+          "text": "elle bat toujours d'un même côté du zéro"
+        },
+        {
+          "id": "d",
+          "text": "elle reste sur le zéro, sans bouger",
+          "misconceptionTag": "phys.redr.chemin-pont-mal-suivi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le pont impose le même sens dans R pendant les deux alternances, donc l'aiguille ne passe pas de l'autre côté ; la valeur varie, donc elle bat entre zéro et un maximum.",
+      "difficulty": 2
+    }
+  ]
+}

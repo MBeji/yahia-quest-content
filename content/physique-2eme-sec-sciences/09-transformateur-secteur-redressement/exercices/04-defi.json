@@ -1,0 +1,92 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : De la centrale au chargeur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le fil de terre d'un lave-linge est coupé. À l'intérieur, la phase vient toucher la carcasse métallique, que personne ne touche encore. L'installation a un différentiel de 30 mA. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le différentiel coupe aussitôt le courant",
+          "misconceptionTag": "phys.elec.prise-de-terre-inutile"
+        },
+        {
+          "id": "b",
+          "text": "la carcasse reste à 0 V grâce au neutre",
+          "misconceptionTag": "phys.elec.neutre-cru-sous-tension"
+        },
+        {
+          "id": "c",
+          "text": "le fusible de la phase fond aussitôt",
+          "misconceptionTag": "phys.elec.court-circuit-mal-identifie"
+        },
+        {
+          "id": "d",
+          "text": "la carcasse est sous tension et rien ne coupe"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans fil de terre, aucun courant ne s'échappe : phase et neutre portent la même intensité et rien ne coupe. La carcasse reste à environ 220 V de la terre, et le premier qui la touche ferme le circuit.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la sortie d'une centrale, un transformateur 20 kV / 225 kV reçoit 90 MW et a un rendement de 0,98. Quelle intensité efficace, en ampère, délivre-t-il à la ligne ? (On assimile la puissance au produit U·I ; réponse à l'unité.)",
+      "answerKey": {
+        "value": 392,
+        "tolerance": 1,
+        "unit": "A"
+      },
+      "explanation": "𝒫₂ = 0,98 × 90 = 88,2 MW. I₂ = 𝒫₂ / U₂ = 88 200 000 / 225 000 = 392 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux transformateurs sont montés à la suite : le premier (220 V au primaire, η = 0,10) alimente le primaire du second (η = 0,50), dont le secondaire est fermé sur 5,5 Ω. Pertes négligées, quelle est l'intensité au primaire du premier, en ampère ?",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.002,
+        "unit": "A"
+      },
+      "explanation": "La tension passe à 0,10 × 220 = 22 V, puis à 0,50 × 22 = 11 V. Le résistor reçoit 11² / 5,5 = 22 W. Sans pertes, le premier primaire reçoit aussi 22 W : I = 22 / 220 = 0,1 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lampe (12 V ; 24 W) fonctionne normalement sur le secondaire d'un transformateur de rendement 0,90 branché sur le secteur. Quelle énergie, en Wh, est perdue dans le transformateur en 3,0 h ? (Réponse à 0,1 près.)",
+      "answerKey": {
+        "value": 8.0,
+        "tolerance": 0.1,
+        "unit": "Wh"
+      },
+      "explanation": "𝒫₁ = 24 / 0,90 ≈ 26,67 W, donc les pertes valent 26,67 − 24 ≈ 2,67 W. En 3,0 h : 2,67 × 3,0 = 8 Wh. Prendre 10 % de 24 W donnerait 7,2 Wh.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un adaptateur comporte un transformateur (220 V au primaire, η = 0,060) suivi d'un pont de diodes supposées idéales. Quelle est la hauteur maximale des arches à la sortie, en volt ? (Réponse à 0,1 près.)",
+      "answerKey": {
+        "value": 18.7,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "Au secondaire, U₂ = 0,060 × 220 = 13,2 V efficaces, soit une amplitude 13,2 × √2 ≈ 18,7 V. Le pont idéal redresse sans la réduire : les arches montent à 18,7 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un oscilloscope montre les tensions au primaire et au secondaire d'un transformateur de rendement 0,90, dont le secondaire est fermé sur 12 Ω. Quelle est l'amplitude de l'intensité au primaire, en mA ? (Réponse à l'unité.)\n<svg viewBox=\"0 0 280 220\"><title>Oscillogrammes des tensions au primaire et au secondaire</title><path d=\"M40 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M60 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M80 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M100 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M120 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M140 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M160 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M180 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M200 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M220 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M240 10 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 10 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 30 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 50 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 70 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 90 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 110 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 130 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 150 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 170 H240\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M40 90 H240\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M40 90 L42.5 85.3 L45 80.6 L47.5 76 L50 71.5 L52.5 67 L55 62.8 L57.5 58.7 L60 54.7 L62.5 51 L65 47.6 L67.5 44.4 L70 41.5 L72.5 38.8 L75 36.5 L77.5 34.6 L80 32.9 L82.5 31.7 L85 30.7 L87.5 30.2 L90 30 L92.5 30.2 L95 30.7 L97.5 31.7 L100 32.9 L102.5 34.6 L105 36.5 L107.5 38.8 L110 41.5 L112.5 44.4 L115 47.6 L117.5 51 L120 54.7 L122.5 58.7 L125 62.8 L127.5 67 L130 71.5 L132.5 76 L135 80.6 L137.5 85.3 L140 90 L142.5 94.7 L145 99.4 L147.5 104 L150 108.5 L152.5 113 L155 117.2 L157.5 121.3 L160 125.3 L162.5 129 L165 132.4 L167.5 135.6 L170 138.5 L172.5 141.2 L175 143.5 L177.5 145.4 L180 147.1 L182.5 148.3 L185 149.3 L187.5 149.8 L190 150 L192.5 149.8 L195 149.3 L197.5 148.3 L200 147.1 L202.5 145.4 L205 143.5 L207.5 141.2 L210 138.5 L212.5 135.6 L215 132.4 L217.5 129 L220 125.3 L222.5 121.3 L225 117.2 L227.5 113 L230 108.5 L232.5 104 L235 99.4 L237.5 94.7 L240 90\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><path d=\"M40 90 L42.5 94.7 L45 99.4 L47.5 104 L50 108.5 L52.5 113 L55 117.2 L57.5 121.3 L60 125.3 L62.5 129 L65 132.4 L67.5 135.6 L70 138.5 L72.5 141.2 L75 143.5 L77.5 145.4 L80 147.1 L82.5 148.3 L85 149.3 L87.5 149.8 L90 150 L92.5 149.8 L95 149.3 L97.5 148.3 L100 147.1 L102.5 145.4 L105 143.5 L107.5 141.2 L110 138.5 L112.5 135.6 L115 132.4 L117.5 129 L120 125.3 L122.5 121.3 L125 117.2 L127.5 113 L130 108.5 L132.5 104 L135 99.4 L137.5 94.7 L140 90 L142.5 85.3 L145 80.6 L147.5 76 L150 71.5 L152.5 67 L155 62.8 L157.5 58.7 L160 54.7 L162.5 51 L165 47.6 L167.5 44.4 L170 41.5 L172.5 38.8 L175 36.5 L177.5 34.6 L180 32.9 L182.5 31.7 L185 30.7 L187.5 30.2 L190 30 L192.5 30.2 L195 30.7 L197.5 31.7 L200 32.9 L202.5 34.6 L205 36.5 L207.5 38.8 L210 41.5 L212.5 44.4 L215 47.6 L217.5 51 L220 54.7 L222.5 58.7 L225 62.8 L227.5 67 L230 71.5 L232.5 76 L235 80.6 L237.5 85.3 L240 90\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><path d=\"M20 191 H46\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><text x=\"52\" y=\"195\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"start\">voie A, primaire : 10 V/div</text><path d=\"M20 209 H46\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><text x=\"52\" y=\"213\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\" text-anchor=\"start\">voie B, secondaire : 2 V/div</text></svg>",
+      "answerKey": {
+        "value": 111,
+        "tolerance": 1,
+        "unit": "mA"
+      },
+      "explanation": "U₁m = 3 × 10 = 30 V et U₂m = 3 × 2 = 6 V. I₂m = 6 / 12 = 0,50 A. Avec 𝒫₂ = ρ·𝒫₁ : I₁m = U₂m·I₂m / (ρ·U₁m) = 3,0 / 27 ≈ 0,111 A, soit 111 mA.",
+      "difficulty": 3
+    }
+  ]
+}

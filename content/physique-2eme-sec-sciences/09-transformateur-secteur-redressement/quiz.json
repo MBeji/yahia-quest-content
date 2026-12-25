@@ -1,0 +1,140 @@
+{
+  "title": "Test de compréhension ⭐ : Transformateur, secteur, redressement",
+  "questions": [
+    {
+      "prompt": "Le primaire d'un transformateur de rapport η = 3 reçoit une tension sinusoïdale de fréquence 200 Hz et d'amplitude 8,5 V. Qu'observe-t-on au secondaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une sinusoïde de 200 Hz, amplitude 25,5 V"
+        },
+        {
+          "id": "b",
+          "text": "une sinusoïde de 600 Hz, amplitude 25,5 V",
+          "misconceptionTag": "phys.transfo.frequence-modifiee"
+        },
+        {
+          "id": "c",
+          "text": "une sinusoïde de 200 Hz, amplitude 2,83 V",
+          "misconceptionTag": "phys.transfo.rapport-inverse"
+        },
+        {
+          "id": "d",
+          "text": "une tension continue égale à 25,5 V",
+          "misconceptionTag": "phys.redr.sortie-crue-continue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un transformateur garde la forme et la fréquence : on retrouve une sinusoïde de 200 Hz. L'amplitude est multipliée par η : 3 × 8,5 = 25,5 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une prise aux bornes repérées 1, 2 et 3, un voltmètre alternatif indique 220 V entre 1 et 2, 220 V entre 2 et 3, et 0 V entre 1 et 3. Quelle borne est reliée au fil de phase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la borne 1",
+          "misconceptionTag": "phys.elec.neutre-cru-sous-tension"
+        },
+        {
+          "id": "b",
+          "text": "les bornes 1 et 3",
+          "misconceptionTag": "phys.elec.neutre-cru-sous-tension"
+        },
+        {
+          "id": "c",
+          "text": "la borne 3",
+          "misconceptionTag": "phys.elec.prise-de-terre-inutile"
+        },
+        {
+          "id": "d",
+          "text": "la borne 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Entre le neutre et la terre, la tension est nulle : les bornes 1 et 3 sont donc ces deux-là. La borne 2, à 220 V de chacune des deux autres, est la phase.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec le montage qui donne cet oscillogramme aux bornes de R, on veut que les arches se suivent sans palier à zéro. Que faut-il faire ?\n<svg viewBox=\"0 0 340 150\"><title>Oscillogramme aux bornes du résistor</title><path d=\"M20 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M45 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M70 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M95 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M120 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M145 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M170 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M195 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M220 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M245 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M270 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M295 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M320 -5 V145\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 -5 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 20 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 45 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 70 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 95 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 120 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 145 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 70 H320\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M20 70 L23.1 64.1 L26.2 58.3 L29.4 52.6 L32.5 47 L35.6 41.7 L38.8 36.7 L41.9 31.9 L45 27.6 L48.1 23.6 L51.2 20.1 L54.4 17.1 L57.5 14.6 L60.6 12.6 L63.8 11.2 L66.9 10.3 L70 10 L73.1 10.3 L76.2 11.2 L79.4 12.6 L82.5 14.6 L85.6 17.1 L88.8 20.1 L91.9 23.6 L95 27.6 L98.1 31.9 L101.2 36.7 L104.4 41.7 L107.5 47 L110.6 52.6 L113.8 58.3 L116.9 64.1 L120 70 L123.1 70 L126.2 70 L129.4 70 L132.5 70 L135.6 70 L138.8 70 L141.9 70 L145 70 L148.1 70 L151.2 70 L154.4 70 L157.5 70 L160.6 70 L163.8 70 L166.9 70 L170 70 L173.1 70 L176.2 70 L179.4 70 L182.5 70 L185.6 70 L188.8 70 L191.9 70 L195 70 L198.1 70 L201.2 70 L204.4 70 L207.5 70 L210.6 70 L213.8 70 L216.9 70 L220 70 L223.1 64.1 L226.2 58.3 L229.4 52.6 L232.5 47 L235.6 41.7 L238.8 36.7 L241.9 31.9 L245 27.6 L248.1 23.6 L251.2 20.1 L254.4 17.1 L257.5 14.6 L260.6 12.6 L263.8 11.2 L266.9 10.3 L270 10 L273.1 10.3 L276.2 11.2 L279.4 12.6 L282.5 14.6 L285.6 17.1 L288.8 20.1 L291.9 23.6 L295 27.6 L298.1 31.9 L301.2 36.7 L304.4 41.7 L307.5 47 L310.6 52.6 L313.8 58.3 L316.9 64.1 L320 70\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "placer un pont de diodes"
+        },
+        {
+          "id": "b",
+          "text": "augmenter la fréquence du GBF",
+          "misconceptionTag": "phys.redr.alternances-mal-traitees"
+        },
+        {
+          "id": "c",
+          "text": "retourner la diode",
+          "misconceptionTag": "phys.redr.alternances-mal-traitees"
+        },
+        {
+          "id": "d",
+          "text": "ajouter une diode en série",
+          "misconceptionTag": "phys.redr.alternances-mal-traitees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les paliers à zéro correspondent à l'alternance bloquée par la diode unique. Un pont de quatre diodes redresse aussi cette alternance. Retourner la diode ne fait que changer l'alternance bloquée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un transformateur a pour rapport η = 0,25. Quel couple de tensions efficaces (primaire, secondaire) peut-on mesurer sur lui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₁ = 10 V et U₂ = 40 V",
+          "misconceptionTag": "phys.transfo.rapport-inverse"
+        },
+        {
+          "id": "b",
+          "text": "U₁ = 40 V et U₂ = 10 V"
+        },
+        {
+          "id": "c",
+          "text": "U₁ = 40 V et U₂ = 30 V",
+          "misconceptionTag": "phys.transfo.rapport-mal-compris"
+        },
+        {
+          "id": "d",
+          "text": "U₁ = 10 V et U₂ = 10 V",
+          "misconceptionTag": "phys.transfo.rapport-mal-compris"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "η = U₂ / U₁ = 10 / 40 = 0,25 : le secondaire a une tension quatre fois plus petite. Le couple inversé donnerait η = 4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une maison, le disjoncteur différentiel coupe alors qu'aucun fusible n'a fondu. Lequel de ces défauts l'explique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un contact entre la phase et le neutre",
+          "misconceptionTag": "phys.elec.court-circuit-mal-identifie"
+        },
+        {
+          "id": "b",
+          "text": "trop d'appareils sur la même prise",
+          "misconceptionTag": "phys.elec.differentiel-disjoncteur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "une fuite de courant vers la terre"
+        },
+        {
+          "id": "d",
+          "text": "un fil de neutre coupé près d'une lampe",
+          "misconceptionTag": "phys.elec.neutre-cru-sous-tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le différentiel coupe quand la phase et le neutre ne portent pas la même intensité, donc quand une partie du courant part à la terre. Un court-circuit ou une surcharge font circuler trop de courant, mais sans fuite.",
+      "difficulty": 2
+    }
+  ]
+}
