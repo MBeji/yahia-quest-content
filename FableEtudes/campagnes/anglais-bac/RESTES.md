@@ -7,9 +7,6 @@ une par sujet et par volet (lecture, écriture, langue), auditées puis revérif
 
 - Réservées à `bac-lettres` par `gradeSlugs` dans chaque `chapter.json` ; les cinq autres sections ne les reçoivent pas.
 - Sessions 8 et 9 (nouvelles) et 10 (chanson) : textes sous droits, seuls de courts extraits utiles aux questions.
-- Hors lot : des suffixes écrits `_-ed_`, `_-ing_` s'affichent avec leurs tirets bas dans des chapitres déjà
-  publiés (english-bac 05 à 42 en partie, et ailleurs) ; l'écriture qui tient est `**-ed**`.
-
 ## Anomalies des sources (dossier Drive `cnp-officiel`, à revoir si une autre copie arrive)
 
 - Commune, 2014 principale : la page de langue manque (la source porte à sa place une page Lettres) —
