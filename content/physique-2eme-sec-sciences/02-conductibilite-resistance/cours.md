@@ -96,7 +96,7 @@ On veut savoir laquelle de deux tiges métalliques, T₁ et T₂, conduit le mie
 :::
 
 ::: verifie
-Deux tiges de mêmes dimensions donnent, sous le même générateur, l'une 0,30 A et l'autre 0,60 A. Laquelle a la plus grande conductibilité ?
+Deux tiges de mêmes dimensions donnent, sous le même générateur, l'une 0,30 A et l'autre 0,60 A (valeurs d'illustration). Laquelle a la plus grande conductibilité ?
 
 ---
 
@@ -150,11 +150,11 @@ On fait passer un courant dans le fil d'un fer à repasser.
 :::
 
 ::: verifie
-Complète : dans un fil de cuivre, les porteurs de charges sont les … ; dans une solution de sulfate de cuivre, ce sont les …
+En l'absence de courant, les électrons libres d'un fil de cuivre sont-ils immobiles ?
 
 ---
 
-Les électrons libres dans le fil de cuivre, car c'est un métal ; les ions dans la solution, car c'est une solution électrolytique.
+Non : ils s'agitent de façon désordonnée, sans mouvement d'ensemble, donc I = 0.
 :::
 
 ::: retenir
@@ -262,7 +262,7 @@ L'appareil affiche 2,7 kΩ (valeur d'illustration). On veut la résistance en oh
 :::
 
 ::: verifie
-Un ohmmètre affiche 0,047 MΩ. Exprime cette résistance en kΩ.
+Un ohmmètre affiche 0,047 MΩ (valeur d'illustration). Exprime cette résistance en kΩ.
 
 ---
 
@@ -278,13 +278,9 @@ La résistance se mesure à l'ohmmètre, hors circuit, en Ω (1 kΩ = 10³ Ω, 1
 Avec le réchaud, plus le morceau de fil est long, plus la résistance est grande. Et si le fil est plus épais ?
 Comment R varie-t-elle avec la longueur ℓ et la section S ?
 
-::: propriete
-À une température donnée et pour une même matière, **la résistance d'un fil est proportionnelle à ℓ/S** : ℓ sa longueur, S sa section.
-:::
-
 ::: figure Même métal : longueur doublée, R doublée ; section doublée, R divisée par 2
 <svg viewBox="0 0 340 215"><title>Trois fils du même métal : référence, longueur double, section double</title>
-<rect x="95" y="40" width="100" height="10" rx="5.0" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/><rect x="95" y="100" width="200" height="10" rx="5.0" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/><rect x="95" y="158" width="100" height="20" rx="10.0" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/>
+<rect x="95" y="40" width="100" height="10" rx="5.0" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/><rect x="95" y="100" width="200" height="10" rx="5.0" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/><rect x="95" y="161" width="100" height="14" rx="7" fill="#d1fae5" stroke="#0f172a" stroke-width="1.6"/>
 <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
 <text x="14" y="50" text-anchor="start">fil 1</text>
 <text x="14" y="110" text-anchor="start">fil 2</text>
@@ -299,7 +295,7 @@ Comment R varie-t-elle avec la longueur ℓ et la section S ?
 </svg>
 :::
 
-Sur la figure, le fil 2 est deux fois plus long que le fil 1 et le fil 3 deux fois plus épais : la résistance suit ℓ/S.
+Sur la figure, le fil 2 est deux fois plus long que le fil 1 ; le fil 3 a une section deux fois plus grande (son diamètre n'est multiplié que par 1,4 environ) : la résistance suit ℓ/S.
 
 ::: exemple Des fils de nichrome de même section
 Un fil de nichrome de longueur 0,75 m a une résistance de 0,83 Ω. On cherche celles de fils de même section, de 0,25 m et 1,25 m.
@@ -312,7 +308,11 @@ Un fil de nichrome de longueur 0,75 m a une résistance de 0,83 Ω. On cherche c
 :::
 
 ::: piege
-**Erreur : « si le diamètre double, la section double ».** Le diamètre se voit, la section non. La section d'un disque est π·d²/4 : quand d double, S est multipliée par **4**, donc R est divisée par 4.
+**Erreur : « si le diamètre double, la section double ».** Le diamètre se voit, la section non. L'aire d'un disque est π·d²/4 : quand d double, S est multipliée par **4**, donc R est divisée par 4.
+:::
+
+::: propriete
+À une température donnée et pour une même matière, **la résistance d'un fil est proportionnelle à ℓ/S** : ℓ sa longueur, S sa section.
 :::
 
 ::: methode
@@ -386,8 +386,8 @@ Plus ρ est grande, plus la matière est résistante, donc moins bonne conductri
 Un fil de cuivre a une longueur ℓ = 100 m et un diamètre d = 0,2 mm (ρ = 1,72 × 10⁻⁸ Ω·m).
 
 1. Rayon : 0,1 mm = 1 × 10⁻⁴ m ; section S = π × (10⁻⁴)² ≈ 3,14 × 10⁻⁸ m².
-2. R = ρ × ℓ / S = 1,72 × 10⁻⁸ × 100 / 3,14 × 10⁻⁸.
-3. R ≈ 54,7 Ω : un fil très fin et très long résiste beaucoup ✓.
+2. R = ρ × ℓ / S = 1,72 × 10⁻⁸ × 100 / (3,14 × 10⁻⁸).
+3. R ≈ 55 Ω : un fil très fin et très long résiste beaucoup ✓.
 
 :::
 
@@ -426,13 +426,9 @@ Le fil A : à dimensions égales, R est proportionnelle à ρ, et 2,83 > 1,72. B
 Un fil de fer ou de cuivre très fin mesure 47,9 Ω à température ambiante et 49,2 Ω quand on le chauffe.
 Toutes les matières réagissent-elles ainsi à la chaleur ?
 
-::: propriete
-La résistivité d'un matériau varie avec la température ; **le sens de variation dépend du matériau**.
-:::
-
 ::: figure La résistivité de deux métaux purs augmente avec la température
-<svg viewBox="0 0 360 245"><title>Résistivité du cuivre et de l'aluminium à 0, 20 et 100 °C</title>
-<path d="M60 200 H325" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 200 V28" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M325 200 L317.0 204.4 L317.0 195.6 Z" fill="#0f172a"/><path d="M60 24 L64.4 32.0 L55.6 32.0 Z" fill="#0f172a"/><path d="M60 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M108 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 150 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 150 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 100 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 100 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 50 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 50 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 76 L108 58.5 L300 22.5" stroke="#b91c1c" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="76" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><circle cx="108" cy="58.5" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><circle cx="300" cy="22.5" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><path d="M60 122 L108 114 L300 88" stroke="#0f6e56" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="122" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/><circle cx="108" cy="114" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/><circle cx="300" cy="88" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/>
+<svg viewBox="0 -14 360 259"><title>Résistivité du cuivre et de l'aluminium à 0, 20 et 100 °C</title>
+<path d="M60 200 H325" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 200 V14" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M325 200 L317.0 204.4 L317.0 195.6 Z" fill="#0f172a"/><path d="M60 10 L64.4 18 L55.6 18 Z" fill="#0f172a"/><path d="M60 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M108 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 200 v5" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 150 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 150 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 100 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 100 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M55 50 H60" stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 50 H310" stroke="#94a3b8" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M60 76 L108 58.5 L300 22.5" stroke="#b91c1c" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="76" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><circle cx="108" cy="58.5" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><circle cx="300" cy="22.5" r="3.5" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.8"/><path d="M60 122 L108 114 L300 88" stroke="#0f6e56" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="122" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/><circle cx="108" cy="114" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/><circle cx="300" cy="88" r="3.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="1.8"/>
 <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
 <text x="60" y="218">0</text>
 <text x="108" y="218">20</text>
@@ -441,7 +437,7 @@ La résistivité d'un matériau varie avec la température ; **le sens de variat
 <text x="46" y="154">1</text>
 <text x="46" y="104">2</text>
 <text x="46" y="54">3</text>
-<text x="175" y="16">ρ (en 10⁻⁸ Ω·m)</text>
+<text x="50" y="2" text-anchor="start">ρ (en 10⁻⁸ Ω·m)</text>
 <text x="292" y="12.5" fill="#b91c1c">aluminium</text>
 <text x="292" y="76" fill="#0f6e56">cuivre</text>
 </g>
@@ -449,14 +445,6 @@ La résistivité d'un matériau varie avec la température ; **le sens de variat
 :::
 
 Sur la figure, les deux courbes montent : à chaque température, l'aluminium reste plus résistif que le cuivre.
-
-| Matière | Quand la température s'élève |
-| ------- | ---------------------------- |
-| métaux purs | ρ augmente (filament de lampe : R 10 à 12 fois plus grande vers 2500 °C) |
-| alliages | ρ augmente peu ; presque pas pour le constantan |
-| graphite et semiconducteurs | ρ diminue |
-| solutions conductrices | la résistance diminue |
-| isolants (verre, air sec) | ils isolent moins bien |
 
 ::: exemple Lire une expérience sur une mine de graphite
 Une électrode en graphite mesure 0,3 Ω à froid, et moins de 0,1 Ω à chaud.
@@ -471,6 +459,18 @@ Une électrode en graphite mesure 0,3 Ω à froid, et moins de 0,1 Ω à chaud.
 ::: piege
 **Erreur : « la chaleur augmente toujours la résistance ».** La règle des métaux est généralisée à tout. Pour le graphite, les semiconducteurs et les solutions, c'est l'inverse.
 :::
+
+::: propriete
+La résistivité d'un matériau varie avec la température ; **le sens de variation dépend du matériau**.
+:::
+
+| Matière | Quand la température s'élève |
+| ------- | ---------------------------- |
+| métaux purs | ρ augmente (filament de lampe : R 10 à 12 fois plus grande vers 2500 °C) |
+| alliages | ρ augmente peu ; presque pas pour le constantan |
+| graphite et semiconducteurs | ρ diminue |
+| solutions conductrices | la résistance diminue |
+| isolants (verre, air sec) | ils isolent moins bien |
 
 Pour certains conducteurs, à très basse température, ρ s'effondre brusquement et devient nulle : on parle de **supraconductivité**. Le matériau est alors un **supraconducteur**, c'est-à-dire un conducteur parfait, au-dessous d'une **température critique θc**, toujours négative, propre à chacun. Le mercure le devient vers −269 °C (environ 4 K) ; un courant lancé dans un circuit supraconducteur y continue sans générateur et sans perte par effet Joule.
 

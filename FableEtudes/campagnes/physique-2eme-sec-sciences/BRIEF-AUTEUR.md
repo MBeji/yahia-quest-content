@@ -9,7 +9,7 @@ Tu écris **un seul chapitre**, en entier, en un passage, dans `content/physique
 - Notations, unités et vocabulaire **du manuel** ; rien hors des bornes ✅/⛔ ; rien d'inventé.
 - Une valeur marquée `[sic]` ne se reprend jamais : écris la version juste ou évite le point. Un résultat « (complément du lecteur) » se recalcule.
 - Une valeur « lu à l'œil » n'est jamais une clé exacte.
-- Toute donnée qui n'est pas dans la fiche est annoncée « valeurs d'illustration ».
+- **Dans le cours**, toute donnée qui n'est pas dans la fiche est annoncée « valeurs d'illustration ». Dans les questions, jamais cette mention : ce sont des données d'énoncé.
 
 ## À lire avant d'écrire
 1. `C/.claude/skills/content-engine/SKILL.md` et ses `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md`, `course-figures.md`, `rewards-and-modes.md`, `expert-exercises.md`, `math-and-notation.md`.
