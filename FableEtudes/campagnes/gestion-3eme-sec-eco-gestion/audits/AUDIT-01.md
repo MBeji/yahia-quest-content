@@ -113,3 +113,18 @@ Cours : 8 notions, patron complet partout, 28 à 33 lignes par section ; exemple
 re-résolus. « À retenir » et Synthèse couverts ; environnement défini par les éléments extérieurs (p. 20), la contradiction de la
 synthèse 2-2 n'est pas recopiée ; rien de ⛔ ; aucune coquille du manuel reprise. Résumé : une puce par section, sans contradiction.
 Figure 2 : conforme au document p. 72, lisible. Doublons avec le Bac (chapitre 03) et les chapitres 02 et 03 de ce sujet : aucun, hors m6.
+
+## Revérification (2026-12-25)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR restant.
+
+- **Questions réécrites** (quiz Q4 ; pratique Q4 ; boss Q1, Q2, Q4, Q6 ; défi Q5, Q6) et **retouchées** (quiz Q1, Q2 ; pratique Q3, Q6 ;
+  révision Q1, Q3, Q4, Q6 ; défi Q1, Q2) refaites sans les clés : toutes les clés sont confirmées, une seule réponse défendable, explications
+  et étiquettes justes. Boss Q4 recalculé par script : 0,350 D.
+- **M1 à M9 levés.** Défi Q5 : contraintes externes et internes enseignées dans le § environnement et dans le résumé, avec d'autres
+  exemples que ceux de la question. Aucune question réécrite ne rejoue un `::: piege`, un `::: verifie` ou un exemple.
+- **Figure 1** rendue et regardée : flèches à double sens, titre dégagé du bord, aucun texte superposé ; la phrase de lecture est juste.
+- **m1 à m11 levés.** m12 ne touche pas ce chapitre (points finaux de `02.json` à `04.json`, trois pièges sans étiquette) : non bloquant.
+- **Mesures** : clé strictement la plus longue 0/16, la plus courte 4/16 ; positions a 5, b 3, c 4, d 4. `content:check`,
+  `content:figures:check` et `content:tranche` : rien sur ce chapitre ; `content:qa:strict` : seulement les étiquettes non déclarées,
+  à lever par la fusion avant la livraison.
