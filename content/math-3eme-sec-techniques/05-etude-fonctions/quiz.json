@@ -1,0 +1,157 @@
+{
+  "title": "Test de compréhension ⭐ : l'étude de fonctions",
+  "questions": [
+    {
+      "prompt": "f est dérivable sur ℝ, avec f'(x) < 0 sur ]−∞, 2[, f'(2) = 0 et f'(x) > 0 sur ]2, +∞[. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f a un maximum en 2"
+        },
+        {
+          "id": "b",
+          "text": "f a un minimum en 2"
+        },
+        {
+          "id": "c",
+          "text": "f(2) est égale à 0"
+        },
+        {
+          "id": "d",
+          "text": "f n'a aucun extremum en 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f décroît avant 2 puis croît après : f(2) est un minimum. Le nombre 0 est la valeur de f'(2), pas celle de f(2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de f admet le point I(3, −1) pour centre de symétrie, et f est définie sur ℝ. Quelle égalité est vraie pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(6 − x) = f(x)",
+          "misconceptionTag": "math.fn.axe-et-centre-de-symetrie-confondus"
+        },
+        {
+          "id": "b",
+          "text": "f(6 − x) = −1 − f(x)"
+        },
+        {
+          "id": "c",
+          "text": "f(6 − x) = −2 − f(x)"
+        },
+        {
+          "id": "d",
+          "text": "f(3 − x) = −2 − f(x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec a = 3 et b = −1, on a f(2a − x) = 2b − f(x), soit f(6 − x) = −2 − f(x). L'égalité f(6 − x) = f(x) exprimerait un axe de symétrie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fonction f vérifie lim x→+∞ f(x) = +∞ et lim x→+∞ f(x)/x = 0. Qu'admet sa courbe au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une branche parabolique de direction (O, j⃗)",
+          "misconceptionTag": "math.fn.branches-infinies-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Une branche parabolique de direction (O, i⃗)"
+        },
+        {
+          "id": "c",
+          "text": "Une asymptote horizontale d'équation y = 0",
+          "misconceptionTag": "math.fn.branches-infinies-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Une asymptote oblique d'équation y = x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) tend vers +∞ et f(x)/x tend vers 0 : branche parabolique de direction (O, i⃗). La limite 0 est celle de f(x)/x, et non celle de f(x).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de f(x) = (ax + 1)/(x − c) a pour asymptotes les droites x = 2 et y = −3. Quelles sont les valeurs de a et de c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −3 et c = −2",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "b",
+          "text": "a = 3 et c = 2"
+        },
+        {
+          "id": "c",
+          "text": "a = 3 et c = −2"
+        },
+        {
+          "id": "d",
+          "text": "a = −3 et c = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur interdite est c : c = 2. La limite à l'infini est le quotient a/1 : a = −3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une seule de ces courbes se rapproche de la droite y = 2x − 1 quand x tend vers +∞. De quelle fonction s'agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (2x² + 5x + 1)/(x + 3)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (2x² − x + 1)/(x + 3)",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (2x² + 5x + 1)/(x − 3)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (2x − 1)/(x + 3)",
+          "misconceptionTag": "math.fn.asymptotes-verticale-horizontale-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(2x² + 5x + 1)/(x + 3) = 2x − 1 + 4/(x + 3), et 4/(x + 3) tend vers 0. Recopier 2x − 1 au numérateur ne suffit pas : il faut diviser par x + 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est deux fois dérivable sur ℝ et f''(x) = (x − 1)(x + 2)². En quelles abscisses sa courbe a-t-elle un point d'inflexion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En −2 seulement",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "b",
+          "text": "En −2 et en 1",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "c",
+          "text": "En 1 seulement"
+        },
+        {
+          "id": "d",
+          "text": "En aucune abscisse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le carré (x + 2)² ne change pas de signe en −2. Seul le facteur x − 1 fait changer f'' de signe : un seul point d'inflexion, en 1.",
+      "difficulty": 2
+    }
+  ]
+}

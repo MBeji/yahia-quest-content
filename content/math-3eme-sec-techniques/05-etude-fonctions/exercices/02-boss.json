@@ -1,0 +1,147 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des courbes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une fonction f, dérivable sur ℝ, a pour dérivée f'(x) = x²(x − 3). Combien f a-t-elle d'extremums, et où ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un seul, en 0",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "b",
+          "text": "Deux, en 0 et en 3",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "c",
+          "text": "Un seul, en 3"
+        },
+        {
+          "id": "d",
+          "text": "Aucun extremum"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f' a le signe de x − 3, car x² ≥ 0. Elle ne change de signe qu'en 3 : un seul extremum, un minimum. En 0, f' s'annule sans changer de signe.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f(x) = x³ + ax² + 4 a un point d'inflexion d'abscisse −2. Quelle est l'ordonnée de ce point ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "f''(x) = 6x + 2a doit s'annuler en −2 : a = 6. Alors f(−2) = −8 + 24 + 4 = 20.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe de f(x) = √(ax + b) part du point (−3, 0) et passe par le point (1, 4). Quel est le couple (a ; b) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a ; b) = (1 ; 3)",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(a ; b) = (1 ; −3)",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "(a ; b) = (4 ; −12)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "(a ; b) = (4 ; 12)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a −3a + b = 0 et, comme f(1) = 4, a + b = 16. On obtient a = 4 puis b = 12. Écrire a + b = 4 oublie d'élever au carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (x² − 4x + 1)/(x − 2). Quelle est la position de sa courbe par rapport à son asymptote oblique D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au-dessous avant 2, au-dessus après 2",
+          "misconceptionTag": "math.fn.position-courbe-asymptote-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Au-dessus avant 2, au-dessous après 2"
+        },
+        {
+          "id": "c",
+          "text": "Au-dessus de D sur tout le domaine"
+        },
+        {
+          "id": "d",
+          "text": "Au-dessous de D sur tout le domaine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = x − 2 − 3/(x − 2), donc D : y = x − 2 et f(x) − (x − 2) = −3/(x − 2). Cet écart est positif si x < 2, négatif si x > 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une tôle large de 40 cm, on relève les deux bords sur x cm pour former une gouttière à section rectangulaire. Quelle est l'aire maximale de cette section, en cm² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200"
+        },
+        {
+          "id": "b",
+          "text": "10",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "400"
+        },
+        {
+          "id": "d",
+          "text": "800"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La section a pour largeur 40 − 2x et pour hauteur x : S(x) = 40x − 2x². S'(x) = 40 − 4x s'annule en 10, d'où S(10) = 200. Le nombre 10 est la hauteur, pas l'aire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe de f a pour centre de symétrie I(1, 2), f est définie sur ℝ \\ {1} et lim x→+∞ f(x) = 5. Que vaut lim x→−∞ f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "misconceptionTag": "math.fn.axe-et-centre-de-symetrie-confondus"
+        },
+        {
+          "id": "b",
+          "text": "−5"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(2 − x) = 4 − f(x). Quand x tend vers +∞, 2 − x tend vers −∞ : la limite cherchée vaut 4 − 5 = −1. La valeur 5 serait celle donnée par un axe de symétrie.",
+      "difficulty": 3
+    }
+  ]
+}

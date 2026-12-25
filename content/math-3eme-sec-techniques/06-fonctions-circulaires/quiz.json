@@ -1,0 +1,158 @@
+{
+  "title": "Compréhension ⭐ : Le banc des oscillations",
+  "questions": [
+    {
+      "prompt": "On connaît la courbe du sinus sur [0, π]. Comment obtient-on sa courbe sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Symétrie d'axe (Oy), puis translations de 2kπ i⃗",
+          "misconceptionTag": "math.trig.parite-sinus-cosinus-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Symétrie de centre O, puis translations de 2kπ i⃗"
+        },
+        {
+          "id": "c",
+          "text": "Symétrie de centre O, puis translations de kπ i⃗",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "Symétrie d'axe (Oy), puis translations de kπ i⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sinus est impair : la symétrie de centre O donne la courbe sur [−π, 0]. L'intervalle [−π, π] a alors la longueur d'une période, 2π, et l'on translate de 2kπ i⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour quel réel a a-t-on lim t→0 sin(at)/sin(4t) = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "4/3"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La limite de sin(at)/sin(4t) en 0 vaut a/4. L'égalité a/4 = 3 donne a = 12. La valeur 3/4 est le quotient pris à l'envers de la question.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En quel réel de [0, 2π] la tangente à la courbe du cosinus a-t-elle pour coefficient directeur 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2",
+          "misconceptionTag": "math.der.signe-derivee-cosinus"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "3π/2"
+        },
+        {
+          "id": "d",
+          "text": "π"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient directeur est le nombre dérivé −sin x. Il vaut 1 quand sin x = −1, soit x = 3π/2. En π/2 il vaut −1 ; en 0, c'est la valeur du cosinus qui vaut 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En quel réel de [0, π] la fonction f(x) = cos(2x − π/2) atteint-elle son maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.trig.coefficient-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "π/4"
+        },
+        {
+          "id": "c",
+          "text": "π/2"
+        },
+        {
+          "id": "d",
+          "text": "π"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le cosinus vaut 1 en 0 : il faut 2x − π/2 = 0, soit x = π/4. En x = 0, l'angle vaut −π/2 et f(0) = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tension u(t) = U sin(wt + φ), avec U > 0 et w > 0, varie entre −12 V et 12 V et a pour période 0,02 s. Quel est le couple (U ; w) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(24 ; 100π)",
+          "misconceptionTag": "math.trig.amplitude-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "(12 ; 100π)"
+        },
+        {
+          "id": "c",
+          "text": "(12 ; 50)",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "(24 ; 50)",
+          "misconceptionTag": "math.trig.amplitude-mal-lue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'amplitude est la moitié de l'écart de −12 à 12, soit U = 12. La période 2π/w = 0,02 donne w = 100π. Le nombre 50 est la fréquence, pas la pulsation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions a une courbe qui ne passe jamais sous l'axe des abscisses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ cos x − |cos x|"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ sin x + |sin x|"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ |sin x| − 1"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ sin |x|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "sin x + |sin x| vaut 2 sin x si sin x ≥ 0 et 0 sinon : elle reste positive ou nulle. Les trois autres prennent des valeurs strictement négatives.",
+      "difficulty": 2
+    }
+  ]
+}

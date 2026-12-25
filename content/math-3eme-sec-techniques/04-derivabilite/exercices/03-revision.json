@@ -1,0 +1,143 @@
+{
+  "title": "⭐⭐ Moyen : l'établi des dérivées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Laquelle de ces fonctions est continue en 3 sans être dérivable en 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x − 3)²"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ |x − 3|"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ 1/(x − 3)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ E(x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|x − 3| est continue en 3, avec un taux qui vaut −1 à gauche et 1 à droite. 1/(x − 3) et la partie entière E ne sont pas continues en 3, et (x − 3)² est dérivable.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f et g sont dérivables en 2, avec f'(2) = 4 et g'(2) = −5. Soit k = 3f − 2g + 7. Que vaut k'(2) ? Saisir un nombre.",
+      "answerKey": {
+        "value": 22
+      },
+      "explanation": "Les constantes multiplient, et le terme + 7 a une dérivée nulle : k'(2) = 3 × 4 − 2 × (−5) = 22.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour laquelle de ces fonctions a-t-on f''(x) = −9 f(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ cos 9x",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 9 cos x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ cos 3x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ cos x + 9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour f(x) = cos 3x, f'(x) = −3 sin 3x puis f''(x) = −9 cos 3x = −9 f(x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le taux de f entre 1 et 1 + h vaut 2,1 puis 2,01 puis 2,001 pour h = 0,1 ; 0,01 ; 0,001. Il vaut −1,9 puis −1,99 puis −1,999 pour h = −0,1 ; −0,01 ; −0,001. Que suggèrent ces valeurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f'(1) vaut 0, moyenne des deux côtés"
+        },
+        {
+          "id": "b",
+          "text": "f'(1) vaut 2, d'après les taux à droite",
+          "misconceptionTag": "math.lim.un-seul-cote-regarde"
+        },
+        {
+          "id": "c",
+          "text": "f n'est pas continue au point 1"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas dérivable au point 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À droite, le taux semble tendre vers 2 ; à gauche, vers −2. Deux nombres dérivés différents : f ne semble pas dérivable en 1. Les valeurs ne disent rien d'un défaut de continuité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u est dérivable, ne s'annule pas, avec u(2) = 5 et u'(2) = 10. Quelle est la pente de la tangente à la courbe de 1/u au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/5"
+        },
+        {
+          "id": "b",
+          "text": "−2/5"
+        },
+        {
+          "id": "c",
+          "text": "1/10",
+          "misconceptionTag": "math.deriv.formule-terme-a-terme"
+        },
+        {
+          "id": "d",
+          "text": "−10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(1/u)' = −u'/u². En 2 : −10/25 = −2/5. L'inverse du nombre dérivé, 1/10, n'est pas la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ, avec f'(1) = 4 et f'(2) = 7. On pose g(x) = f(3x − 5). Que vaut g'(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g'(x) = 3 f'(3x − 5). En x = 2, on a 3x − 5 = 1 : g'(2) = 3 × f'(1) = 12.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : les paramètres cachés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = (mx + 4)/(x + m). Pour quels réels m la fonction f est-elle strictement décroissante sur chaque intervalle de son domaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 ≤ m ≤ 2"
+        },
+        {
+          "id": "b",
+          "text": "−2 < m < 2"
+        },
+        {
+          "id": "c",
+          "text": "m < −2 ou m > 2"
+        },
+        {
+          "id": "d",
+          "text": "m < 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f'(x) = (m² − 4)/(x + m)² : il faut m² − 4 < 0, soit −2 < m < 2. Pour m = 2 ou m = −2, f est constante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x + 4/x, définie sur ℝ*. Quelle affirmation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est décroissante sur [−2, 0[ ∪ ]0, 2]",
+          "misconceptionTag": "math.fn.variation-hors-intervalle"
+        },
+        {
+          "id": "b",
+          "text": "f admet un minimum absolu en 2",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "c",
+          "text": "f admet un maximum absolu en −2",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur ]0, 2]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f'(x) = (x − 2)(x + 2)/x² est négative sur ]0, 2[. Comme f(−1) = −5 et f(1) = 5, f n'est pas décroissante sur la réunion, et les extremums en −2 et 2 sont seulement locaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f croît de −∞ à 7 sur ]−∞, a], décroît de 7 à −2 sur [a, b], puis croît de −2 à +∞. Pour quels réels k l'équation f(x) + k = 0 a-t-elle trois solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 < k < 7",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "2 < k < 7"
+        },
+        {
+          "id": "c",
+          "text": "−7 < k < 2"
+        },
+        {
+          "id": "d",
+          "text": "−7 ≤ k ≤ 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation s'écrit f(x) = −k. Il y a trois solutions quand −2 < −k < 7, soit −7 < k < 2. Aux bornes, il n'y en a que deux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de x ↦ √(4x + 5) et la droite y = x ont un point commun. Quelle est son abscisse ? Saisir un nombre.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "√(4x + 5) = x impose x ≥ 0. En élevant au carré : x² − 4x − 5 = 0, soit x = 5 ou x = −1. Seul 5 convient.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = x + a/(x − 2), avec a > 0. Son minimum local sur ]2, +∞[ vaut 8. Que vaut a ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "f'(x) = 1 − a/(x − 2)² s'annule en 2 + √a, où f change de sens. La valeur du minimum est 2 + 2√a = 8, donc √a = 3 et a = 9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels m la courbe de f(x) = x⁴ + mx² a-t-elle exactement deux points d'inflexion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ≤ 0",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "b",
+          "text": "m < 0"
+        },
+        {
+          "id": "c",
+          "text": "m > 0"
+        },
+        {
+          "id": "d",
+          "text": "Tout réel m",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f''(x) = 12x² + 2m. Elle change de signe deux fois si, et seulement si, m < 0. Pour m = 0, f'' = 12x² s'annule sans changer de signe.",
+      "difficulty": 3
+    }
+  ]
+}
