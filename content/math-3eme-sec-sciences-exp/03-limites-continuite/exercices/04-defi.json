@@ -1,0 +1,129 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Les deux rives",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "O(0 ; 0), A(2 ; 2), B(2 ; 3), C(5 ; 3), D(5 ; 0). Pour x dans ]0 ; 5], M est le point de [OD] d’abscisse x et N le point de la ligne OABC à la verticale de M (pour x = 2, N = A). p(x) est le périmètre de la région coloriée : segment OM, segment MN, puis retour à O le long de la ligne. Que vaut lim x→2⁺ p(x) − lim x→2⁻ p(x) ?\n<svg viewBox=\"0 0 300 220\">\n<title>Ligne brisée OABCD avec A(2 ; 2), B(2 ; 3), C(5 ; 3), D(5 ; 0) et la région coloriée limitée par la verticale en M</title>\n<path d=\"M51.6 172.9 L130.3 96.7 L130.3 58.5 L189.4 58.5 L189.4 172.9 Z\" fill=\"#0f6e56\" opacity=\"0.14\"/>\n<line x1=\"14\" y1=\"172.9\" x2=\"288\" y2=\"172.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"51.6\" y1=\"208\" x2=\"51.6\" y2=\"12\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"288,172.9 280,168.9 280,176.9\" fill=\"#0f172a\"/>\n<polygon points=\"51.6,12 47.6,20 55.6,20\" fill=\"#0f172a\"/>\n<text x=\"286.0\" y=\"165.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">x</text>\n<text x=\"62.6\" y=\"20.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">y</text>\n<text x=\"42.6\" y=\"186.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0</text>\n<line x1=\"130.3\" y1=\"169.9\" x2=\"130.3\" y2=\"175.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"130.3\" y=\"188.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text>\n<line x1=\"248.4\" y1=\"169.9\" x2=\"248.4\" y2=\"175.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"248.4\" y=\"188.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">5</text>\n<line x1=\"48.6\" y1=\"96.7\" x2=\"54.6\" y2=\"96.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"43.6\" y=\"100.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text>\n<line x1=\"48.6\" y1=\"58.5\" x2=\"54.6\" y2=\"58.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"43.6\" y=\"62.5\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3</text>\n<polyline points=\"51.6,172.9 130.3,96.7 130.3,58.5 248.4,58.5 248.4,172.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/>\n<line x1=\"189.4\" y1=\"172.9\" x2=\"189.4\" y2=\"58.5\" stroke=\"#0f6e56\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n<text x=\"142.3\" y=\"100.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text>\n<text x=\"130.3\" y=\"50.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text>\n<text x=\"248.4\" y=\"50.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text>\n<text x=\"258.4\" y=\"164.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">D</text>\n<text x=\"189.4\" y=\"188.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text>\n<text x=\"189.4\" y=\"50.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">N</text>\n</svg>",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Pour x ≤ 2, la région est un triangle : p(x) = x + x + x√2, de limite 4 + 2√2 à gauche. Pour x > 2 : OM = x, MN = 3, NB = x − 2, BA = 1 et AO = 2√2, donc p(x) = 2x + 2 + 2√2, de limite 6 + 2√2 à droite. L’écart vaut 2 ✓ : le segment [AB] est compté une fois dans la hauteur MN et une fois sur le bord.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x proche de 0 et non nul, on pose f(x) = (3 − √(9 − x²))/x². Que vaut lim 0 f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "c",
+          "text": "1/6"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En multipliant par 3 + √(9 − x²), le numérateur devient 9 − (9 − x²) = x². Pour x ≠ 0 proche de 0, f(x) = 1/(3 + √(9 − x²)), de limite 1/6 ✓. La valeur 1/3 oublie un des deux termes du dénominateur, 6 renverse la fraction et 0 conclut sur « 0 sur 0 ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = |x² − 4|/(x − 2) si x < 2, f(x) = ax + b si 2 ≤ x ≤ 5 et f(x) = (x² − 5x)/(x − 5) si x > 5. Quels a et b rendent f continue sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 1/3 et b = 10/3",
+          "misconceptionTag": "math.lim.valeur-absolue-signe-ignore"
+        },
+        {
+          "id": "b",
+          "text": "a = 4/3 et b = −20/3",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "c",
+          "text": "a = 3 et b = −10"
+        },
+        {
+          "id": "d",
+          "text": "a = −3 et b = 10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Juste à gauche de 2, x² − 4 < 0 : f(x) = −(x + 2), de limite −4. À droite de 5, f(x) = x, de limite 5. La partie affine impose 2a + b = −4 et 5a + b = 5, donc a = 3 et b = −10 ✓. La valeur a = 1/3 prend +4 en 2 ; a = 4/3 prend 0 en 5 ; a = −3 prend 4 en 2 et −5 en 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit h(x) = |x − 2|/(x − 2), qui n’a pas de limite en 2. Laquelle de ces fonctions n’en a pas non plus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ h(x) + x − 2"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ h(x) × h(x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (x − 2) × h(x)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ |h(x)| + x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h vaut 1 à droite de 2 et −1 à gauche. h(x) + x − 2 tend vers 1 à droite et −1 à gauche : pas de limite ✓. h × h et |h| valent 1 pour x ≠ 2, donc ont une limite ; (x − 2) × h(x) = |x − 2| tend vers 0. Ne pas avoir de limite ne se transmet pas à toute combinaison.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que vaut la limite en 1 de la fonction suivante ?\nf(x) = (1 − 2/(x + 1))/(x − 1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le haut et le bas tendent vers 0 : on réduit d’abord le numérateur. 1 − 2/(x + 1) = (x + 1 − 2)/(x + 1) = (x − 1)/(x + 1). Pour x ≠ 1 et x ≠ −1, f(x) = 1/(x + 1), fonction continue en 1 : la limite vaut 1/2 ✓. La valeur 0 ne lit que le numérateur, −1/2 se trompe de signe en réduisant et 1 simplifie « 0 sur 0 » en 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur ℝ, continue en 2, et lim x→2 (f(x) − 3)/(x − 2) = 5. Que vaut lim x→2 ((f(x))² − 9)/(x − 2) ?",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "D’abord f(x) − 3 = (x − 2) × (f(x) − 3)/(x − 2) tend vers 0 × 5 = 0, donc lim 2 f = 3. Ensuite ((f(x))² − 9)/(x − 2) = (f(x) − 3)/(x − 2) × (f(x) + 3), de limite 5 × 6 = 30 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
