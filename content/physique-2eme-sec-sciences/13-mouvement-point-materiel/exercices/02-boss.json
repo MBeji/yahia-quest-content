@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le chronophotographe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile est photographié en ligne droite toutes les 0,040 s ; son mouvement est uniformément retardé.\n<svg viewBox=\"0 0 340 110\"><title>Cinq images aux abscisses 0 ; 3,2 ; 6,0 ; 8,4 et 10,4 cm</title><path d=\"M14 50 L330 50\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><path d=\"M130 14 L215 14\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><path d=\"M220 14 L212.8 17.5 L212.8 10.5 Z\" fill=\"#0f6e56\"/><text x=\"175\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens du mouvement</text><circle cx=\"30\" cy=\"50\" r=\"5\" fill=\"#0f172a\"/><path d=\"M30 58 L30 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"30\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><circle cx=\"116.4\" cy=\"50\" r=\"5\" fill=\"#0f172a\"/><path d=\"M116.4 58 L116.4 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"116.4\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3,2</text><circle cx=\"192\" cy=\"50\" r=\"5\" fill=\"#0f172a\"/><path d=\"M192 58 L192 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"192\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">6,0</text><circle cx=\"256.8\" cy=\"50\" r=\"5\" fill=\"#0f172a\"/><path d=\"M256.8 58 L256.8 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"256.8\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8,4</text><circle cx=\"310.8\" cy=\"50\" r=\"5\" fill=\"#0f172a\"/><path d=\"M310.8 58 L310.8 66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"310.8\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10,4</text><text x=\"175\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">abscisses en cm</text></svg>\nAvec t = 0 à la première image et a constante jusqu'à l'arrêt, à quelle date s'arrête-t-il, en s ?",
+      "answerKey": {
+        "value": 0.34,
+        "tolerance": 0.005,
+        "unit": "s"
+      },
+      "explanation": "Image 2 : v = 6,0 / 0,080 = 75 cm·s⁻¹. Image 4 : (10,4 − 6,0) / 0,080 = 55 cm·s⁻¹. a = (55 − 75) / 0,080 = −250 cm·s⁻². Depuis l'image 2, il reste 75 / 250 = 0,30 s : arrêt à 0,040 + 0,30 = 0,34 s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une bille lâchée sans vitesse initiale est en chute libre. Lorsqu'elle a parcouru le quart de la hauteur totale, sa vitesse représente quelle part de sa vitesse à l'arrivée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le quart",
+          "misconceptionTag": "phys.cin.chute-distance-proportionnelle-duree"
+        },
+        {
+          "id": "b",
+          "text": "Le seizième",
+          "misconceptionTag": "phys.cin.carre-applique-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "La moitié"
+        },
+        {
+          "id": "d",
+          "text": "Les trois quarts",
+          "misconceptionTag": "phys.cin.hauteur-restante-prise-pour-parcourue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "v² = 2·‖g⃗‖·x : v est proportionnelle à √x. Avec x divisée par 4, v est divisée par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La Terre fait un tour en 24 h autour de l'axe des pôles. Un point du sol à Tunis décrit un cercle de rayon 5180 km. Quelle est sa vitesse linéaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,8 × 10² m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "4,7 × 10² m·s⁻¹",
+          "misconceptionTag": "phys.rot.rayon-de-la-terre-pris-pour-rayon-du-cercle"
+        },
+        {
+          "id": "c",
+          "text": "6,0 × 10¹ m·s⁻¹",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "d",
+          "text": "9,0 × 10³ m·s⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T = 24 × 3600 = 86 400 s et r = 5,18 × 10⁶ m. V = 2π·r / T ≈ 377 m·s⁻¹, soit 3,8 × 10² m·s⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil inextensible, enroulé sur un cylindre de rayon 5,0 cm, porte un solide qui descend à 0,30 m·s⁻¹. Combien de tours le cylindre fait-il en 10 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "b",
+          "text": "4,8",
+          "misconceptionTag": "phys.cin.diametre-pris-pour-rayon"
+        },
+        {
+          "id": "c",
+          "text": "0,48",
+          "misconceptionTag": "phys.rot.rayon-oublie"
+        },
+        {
+          "id": "d",
+          "text": "9,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ω = V / r = 0,30 / 0,050 = 6,0 rad·s⁻¹. En 10 s, l'angle est 60 rad, soit 60 / 2π ≈ 9,5 tours.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un vélo, le plateau du pédalier (rayon 10 cm) tourne à 1,0 Hz. La chaîne, sans glissement, entraîne un pignon de rayon 4,0 cm, solidaire de la roue arrière de rayon 35 cm. La vitesse du vélo est celle d'un point du pneu par rapport à l'axe. Calcule-la, en m·s⁻¹.",
+      "answerKey": {
+        "value": 5.5,
+        "tolerance": 0.05,
+        "unit": "m·s⁻¹"
+      },
+      "explanation": "La chaîne donne la même vitesse linéaire : N(pignon) = 1,0 × 10 / 4,0 = 2,5 Hz. La roue a la même fréquence, donc V = 2π × 0,35 × 2,5 ≈ 5,5 m·s⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un chariot lâché sans vitesse, uniformément accéléré, parcourt 0,90 m en 1,5 s. Quelle est sa vitesse quand il a parcouru 1,60 m depuis le départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 m·s⁻¹",
+          "misconceptionTag": "phys.cin.vitesse-moyenne-prise-pour-instantanee"
+        },
+        {
+          "id": "b",
+          "text": "1,6 m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2,1 m·s⁻¹",
+          "misconceptionTag": "phys.cin.vitesse-proportionnelle-a-la-distance"
+        },
+        {
+          "id": "d",
+          "text": "1,1 m·s⁻¹",
+          "misconceptionTag": "phys.cin.duree-de-reference-reutilisee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0,90 = ½·a × 1,5² donne a = 0,80 m·s⁻². Puis 1,60 = ½ × 0,80 × t² donne t = 2,0 s, et v = a·t = 1,6 m·s⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

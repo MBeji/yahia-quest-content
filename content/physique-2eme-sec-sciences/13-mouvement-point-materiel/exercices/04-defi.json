@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Chute et rotation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une bille lâchée sans vitesse initiale en chute libre parcourt 1,0 m pendant les 0,20 dernières secondes avant de toucher le sol. ‖g⃗‖ = 10 N·kg⁻¹. De quelle hauteur a-t-elle été lâchée, en m ?",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.02,
+        "unit": "m"
+      },
+      "explanation": "Avec t la durée totale : 5t² − 5(t − 0,20)² = 1,0, soit 2t − 0,20 = 1,0 et t = 0,60 s. Hauteur : 5 × 0,60² = 1,8 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fronde fait tourner une bille sur un cercle de rayon 50 cm à 3,0 tours par seconde. La bille est lâchée quand sa vitesse est verticale vers le haut. Air négligé, ‖g⃗‖ = 10 N·kg⁻¹ ; en retombant, elle repasse au point de lâcher à la même vitesse. Jusqu'à quelle hauteur au-dessus de ce point monte-t-elle, en m ?",
+      "answerKey": {
+        "value": 4.4,
+        "tolerance": 0.1,
+        "unit": "m"
+      },
+      "explanation": "V₀ = 2π × 3,0 × 0,50 ≈ 9,42 m·s⁻¹. La descente depuis le sommet est une chute libre : V₀² = 2‖g⃗‖·h, donc h = 9,42² / 20 ≈ 4,4 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur une horloge, l'aiguille des minutes mesure 12 cm et celle des heures 8,0 cm. Par combien faut-il multiplier la vitesse du bout de la petite aiguille pour obtenir celle du bout de la grande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "phys.rot.meme-vitesse-lineaire"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "1,5",
+          "misconceptionTag": "phys.rot.vitesse-angulaire-selon-rayon"
+        },
+        {
+          "id": "d",
+          "text": "8,0",
+          "misconceptionTag": "phys.rot.rapport-rayons-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La grande aiguille fait un tour en 1 h, la petite en 12 h : rapport des ω égal à 12. Rapport des rayons : 12 / 8,0 = 1,5. V = ω·r, donc 12 × 1,5 = 18.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot lâché sans vitesse sur un rail incliné a un mouvement rectiligne uniformément accéléré. Après 1,5 m, sa vitesse est 1,2 m·s⁻¹. Combien de temps a-t-il mis, en s ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05,
+        "unit": "s"
+      },
+      "explanation": "v = a·t et x = ½·a·t² donnent x = v·t / 2. Donc t = 2 × 1,5 / 1,2 = 2,5 s.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au stroboscope, à 30 éclairs par seconde, une pastille à 5,0 cm de l'axe d'un disque apparaît en positions séparées par des arcs de 1,2 cm. Elle avance de moins d'un tour entre deux éclairs. Quelle est la fréquence du disque, en tr·min⁻¹ ?",
+      "answerKey": {
+        "value": 69,
+        "tolerance": 0.5,
+        "unit": "tr·min⁻¹"
+      },
+      "explanation": "Δt = 1/30 s et Δα = 1,2 / 5,0 = 0,24 rad, donc ω = 0,24 × 30 = 7,2 rad·s⁻¹. N = 7,2 / 2π ≈ 1,15 Hz, soit environ 69 tr·min⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un treuil à deux cylindres coaxiaux (rayons 5,0 cm et 10 cm) tourne à 4,0 rad·s⁻¹. Le solide A descend au bout du fil du petit, B monte au bout du fil du grand. Partis côte à côte, à quelle distance verticale sont-ils après 2,0 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,40 m",
+          "misconceptionTag": "phys.rot.sens-opposes-soustraits"
+        },
+        {
+          "id": "b",
+          "text": "0,80 m",
+          "misconceptionTag": "phys.rot.deplacement-d-un-seul-solide"
+        },
+        {
+          "id": "c",
+          "text": "1,2 m"
+        },
+        {
+          "id": "d",
+          "text": "2,4 m",
+          "misconceptionTag": "phys.cin.diametre-pris-pour-rayon"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V(A) = 4,0 × 0,050 = 0,20 m·s⁻¹ vers le bas et V(B) = 0,40 m·s⁻¹ vers le haut. L'écart croît de 0,60 m chaque seconde, soit 1,2 m en 2,0 s.",
+      "difficulty": 3
+    }
+  ]
+}
