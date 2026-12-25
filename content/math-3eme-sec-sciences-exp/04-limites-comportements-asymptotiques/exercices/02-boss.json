@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "2 + 1/(x − 1)²"
+          "text": "2 − 1/(x − 1)²"
         },
         {
           "id": "c",
@@ -25,10 +25,10 @@
         },
         {
           "id": "d",
-          "text": "2 − 1/(x − 1)²"
+          "text": "2 + 1/(x − 1)²"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "La courbe monte des deux côtés de x = 1 et reste au-dessus de y = 2 : l’écart à 2 est positif et de même signe à gauche et à droite, ce que donne 1/(x − 1)² ✓. 1/(x − 1) descend à gauche, 1 + 1/(x − 2)² échange les deux nombres et le signe moins place la courbe sous la droite.",
       "difficulty": 2
     },
@@ -103,33 +103,33 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est la limite en −∞ de la fonction suivante ?\nf(x) = (3x + |x|)/(x − 1)",
+      "prompt": "Cette écriture mêle x et |x|. Vers quoi tend f(x) lorsque x part vers les grands négatifs ?\nf(x) = (3x + |x|)/(x − 1)",
       "options": [
         {
           "id": "a",
           "text": "4",
-          "misconceptionTag": "math.num.racine-carre-sans-valeur-absolue"
+          "misconceptionTag": "math.num.valeur-absolue-signe-du-contenu-non-teste"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "3"
         },
         {
           "id": "c",
-          "text": "3"
+          "text": "2"
         },
         {
           "id": "d",
           "text": "0"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "En −∞, x est négatif, donc |x| = −x et le numérateur vaut 2x. Alors f(x) = 2x/(x − 1), de limite 2 ✓. La valeur 4 remplace |x| par x, 3 néglige la valeur absolue et 0 croit que le dénominateur l’emporte.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Calcule la limite en +∞ de la fonction suivante (réponse décimale).\nf(x) = x × (√(x² + 1) − x)",
+      "prompt": "Un facteur grandit pendant que l’autre s’efface. De quel nombre décimal le produit s’approche-t-il en +∞ ?\nf(x) = x × (√(x² + 1) − x)",
       "answerKey": {
         "value": 0.5
       },

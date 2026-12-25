@@ -10,18 +10,18 @@
         },
         {
           "id": "b",
-          "text": "Pour tout A > 0, il existe B > 0 tel que x > B donne f(x) > A"
+          "text": "Pour tout B > 0, il existe A > 0 tel que x > A donne f(x) < B"
         },
         {
           "id": "c",
-          "text": "Pour tout B > 0, il existe A > 0 tel que x > A donne f(x) < B"
+          "text": "Pour tout A > 0, il existe B > 0 tel que x > B donne f(x) > A"
         },
         {
           "id": "d",
           "text": "Pour tout A > 0, il existe B > 0 tel que f(x) > A donne x > B"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "On choisit d’abord la hauteur A, aussi grande qu’on veut, puis on trouve un seuil B au-delà duquel toutes les images dépassent A ✓. Exiger une seule hauteur A ne force pas f à monter ; « f(x) < B » décrit une fonction majorée ; renverser l’implication ne dit plus ce que valent les images pour x grand.",
       "difficulty": 1
     },
@@ -52,7 +52,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Calcule la limite en −∞ de la fonction suivante.\nf(x) = |(2x − 1)/(x + 3)|",
+      "prompt": "La fonction f est la valeur absolue d’un quotient. Vers quel réel tend-elle en −∞ ?\nf(x) = |(2x − 1)/(x + 3)|",
       "answerKey": {
         "value": 2
       },
@@ -69,7 +69,8 @@
         },
         {
           "id": "b",
-          "text": "+∞ puis −∞"
+          "text": "−∞ puis −∞",
+          "misconceptionTag": "math.lim.signe-denominateur-nul-ignore"
         },
         {
           "id": "c",
@@ -78,41 +79,41 @@
         },
         {
           "id": "d",
-          "text": "−∞ puis −∞",
-          "misconceptionTag": "math.lim.signe-denominateur-nul-ignore"
+          "text": "+∞ puis −∞"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Le numérateur tend vers −2. À gauche de 5, x − 5 < 0 : négatif sur négatif donne +∞. À droite, x − 5 > 0 et la limite est −∞ ✓. Perdre le signe du numérateur échange les deux résultats ; oublier celui de x − 5 donne deux fois le même.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle expression a la même limite en −∞ que le polynôme suivant ?\nP(x) = 4x² − 3x⁵ + x",
+      "prompt": "Lequel de ces polynômes tend vers −∞ quand x tend vers −∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "4x²"
-        },
-        {
-          "id": "b",
-          "text": "−3x⁵"
-        },
-        {
-          "id": "c",
-          "text": "3x⁵",
+          "text": "x² − 2x³",
           "misconceptionTag": "math.num.puissance-signe-parite-exposant"
         },
         {
+          "id": "b",
+          "text": "x³ + 4x²"
+        },
+        {
+          "id": "c",
+          "text": "x⁴ + 9x³"
+        },
+        {
           "id": "d",
-          "text": "x"
+          "text": "3 − x⁵",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
         }
       ],
       "correctOption": "b",
-      "explanation": "À l’infini, un polynôme a la limite de son terme de plus haut degré, ici −3x⁵, signe compris ✓. 4x² est seulement le premier écrit, x est de plus bas degré et 3x⁵ perd le signe moins, ce qui renverse la limite.",
+      "explanation": "On garde le terme de plus haut degré. Pour x³ + 4x², c’est x³, qui tend vers −∞ en −∞ ✓. Les trois autres ont la limite de −2x³, de x⁴ et de −x⁵ : toutes valent +∞, car un cube ou une puissance cinquième est négatif quand x est négatif.",
       "difficulty": 1
     },
     {
-      "prompt": "Quelle droite est asymptote oblique à la courbe de la fonction suivante ?\nf(x) = 3 − x + 4x/(x + 2)",
+      "prompt": "La courbe de f admet en +∞ une asymptote oblique. Laquelle ?\nf(x) = 3 − x + 4x/(x + 2)",
       "options": [
         {
           "id": "a",
@@ -121,7 +122,7 @@
         },
         {
           "id": "b",
-          "text": "y = −x + 7"
+          "text": "y = −x + 4"
         },
         {
           "id": "c",
@@ -129,10 +130,10 @@
         },
         {
           "id": "d",
-          "text": "y = −x + 4"
+          "text": "y = −x + 7"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "4x/(x + 2) tend vers 4 et non vers 0. On a f(x) − (−x + 7) = 4x/(x + 2) − 4 = −8/(x + 2), qui tend vers 0 : la droite est y = −x + 7 ✓. Garder « 3 − x » sans contrôler le reste donne −x + 3 ; x + 7 perd le signe de x et −x + 4 oublie le terme 3.",
       "difficulty": 2
     }

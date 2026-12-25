@@ -16,15 +16,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la limite en +∞ de la fonction suivante ?\nf(x) = (2 − 5x³)/(x² + 1)",
+      "prompt": "Comment ce quotient de polynômes se comporte-t-il au voisinage de +∞ ? Donne sa limite.\nf(x) = (2 − 5x³)/(x² + 1)",
       "options": [
         {
           "id": "a",
-          "text": "−5"
+          "text": "−∞"
         },
         {
           "id": "b",
-          "text": "−∞"
+          "text": "−5"
         },
         {
           "id": "c",
@@ -35,7 +35,7 @@
           "text": "2"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "explanation": "Le quotient des termes de plus haut degré est −5x³/x² = −5x, qui tend vers −∞ ✓. La valeur −5 divise les coefficients sans regarder les degrés, +∞ perd le signe et 2 divise les termes constants.",
       "difficulty": 1
     },
@@ -74,7 +74,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la limite à droite en 0 de la fonction suivante ?\nf(x) = 1/x − 1/x²",
+      "prompt": "x reste positif et se rapproche de 0. Où part la différence suivante ?\nf(x) = 1/x − 1/x²",
       "options": [
         {
           "id": "a",
@@ -83,7 +83,7 @@
         },
         {
           "id": "b",
-          "text": "−∞"
+          "text": "−1"
         },
         {
           "id": "c",
@@ -91,10 +91,10 @@
         },
         {
           "id": "d",
-          "text": "−1"
+          "text": "−∞"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Les deux termes tendent vers +∞ : le tableau ne conclut pas. On réunit : f(x) = (x − 1)/x². Le numérateur tend vers −1 et le dénominateur vers 0 en restant positif, donc la limite est −∞ ✓. La valeur 0 soustrait deux infinis, +∞ ne garde que 1/x et −1 oublie le dénominateur.",
       "difficulty": 2
     },

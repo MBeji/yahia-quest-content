@@ -24,18 +24,18 @@
         },
         {
           "id": "b",
-          "text": "4 − f(x)"
+          "text": "2 − f(x)"
         },
         {
           "id": "c",
-          "text": "2 − f(x)"
+          "text": "4 − f(x)"
         },
         {
           "id": "d",
           "text": "−f(x)"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "f(4 − x) = 4 − x + 1/(2 − x) = 4 − (x + 1/(x − 2)) = 4 − f(x) ✓ : la demi-somme des deux images vaut 2, l’ordonnée de I. f(x) traduirait un axe de symétrie, −f(x) un centre à l’origine et 2 − f(x) oublie de doubler l’ordonnée.",
       "difficulty": 3
     },
@@ -49,7 +49,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle droite est asymptote en −∞ à la courbe de la fonction suivante ?\nf(x) = √(x² + 6x + 10)",
+      "prompt": "Ici f(x) est la racine d’un trinôme. De quelle droite sa courbe s’approche-t-elle quand x tend vers −∞ ?\nf(x) = √(x² + 6x + 10)",
       "options": [
         {
           "id": "a",
@@ -109,7 +109,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est la limite en −∞ de la fonction suivante ?\nf(x) = x + √(x² − 4x)",
+      "prompt": "En −∞, les deux termes de cette somme tirent en sens contraires. Vers quoi tend-elle ?\nf(x) = x + √(x² − 4x)",
       "options": [
         {
           "id": "a",
@@ -117,7 +117,7 @@
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "−∞"
         },
         {
           "id": "c",
@@ -126,11 +126,10 @@
         },
         {
           "id": "d",
-          "text": "−∞",
-          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+          "text": "2"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "Avec le conjugué, f(x) = 4x/(x − √(x² − 4x)). Pour x < 0, √(x² − 4x) = −x√(1 − 4/x), donc f(x) = 4/(1 + √(1 − 4/x)), de limite 2 ✓. La valeur 0 ajoute −∞ et +∞ comme s’ils s’annulaient, −∞ ne garde que x et −2 perd un signe dans le conjugué.",
       "difficulty": 3
     }

@@ -6,7 +6,8 @@ Au chapitre précédent, x s’approchait d’un réel a et f(x) d’un réel L.
 
 ## 🚀 Limites infinies en +∞ et en −∞
 
-Soit f(x) = (x − 1)² sur [1 ; +∞[. À partir de quelle abscisse f(x) dépasse-t-il 9, puis 400, puis n’importe quelle hauteur choisie ?
+Soit f(x) = (x − 1)² sur [1 ; +∞[.
+À partir de quelle abscisse f(x) dépasse-t-il 9, puis 400, puis n’importe quelle hauteur choisie ?
 
 ::: definition
 Soit f définie sur [a ; +∞[. f admet pour **limite +∞ quand x tend vers +∞** si, pour tout A > 0, il existe B > 0 tel que si x ≥ a et x > B alors f(x) > A. On écrit lim x→+∞ f(x) = +∞, ou lim +∞ f = +∞.
@@ -71,7 +72,8 @@ lim +∞ f = +∞ : f(x) dépasse toute hauteur A dès que x dépasse un seuil B
 
 ## 📏 Limite finie à l’infini et asymptote horizontale
 
-Soit f(x) = 2 + 3/(x − 1) pour x > 1. On a f(4) = 3, f(31) = 2,1 et f(301) = 2,01. Vers quelle hauteur vont les points ?
+Soit f(x) = 2 + 3/(x − 1) pour x > 1.
+On a f(4) = 3, f(31) = 2,1 et f(301) = 2,01. Vers quelle hauteur vont les points ?
 
 ::: definition
 Soit f définie sur [a ; +∞[. f admet pour **limite L quand x tend vers +∞** si, pour tout β > 0, il existe B > 0 tel que si x ≥ a et x > B alors |f(x) − L| < β. La définition en −∞ est analogue, avec x < B et B < 0. (Théorème admis.) Une telle limite est **unique**.
@@ -139,7 +141,8 @@ lim f(x) = L à l’infini ⟹ la droite y = L est asymptote horizontale de ce c
 
 ## 🧗 Limite infinie en un réel et asymptote verticale
 
-Soit h(x) = 1/(x − 2). On a h(2,01) = 100 mais h(1,99) = −100. Que se passe-t-il de chaque côté de 2 ?
+Soit h(x) = 1/(x − 2).
+On a h(2,01) = 100 mais h(1,99) = −100. Que se passe-t-il de chaque côté de 2 ?
 
 ::: definition
 Soit f définie sur un intervalle ouvert I, sauf en a. f a pour **limite +∞ à droite en a** si, pour tout A > 0, il existe α > 0 tel que si x ∈ I et 0 < x − a < α alors f(x) > A ; on écrit lim x→a⁺ f(x) = +∞. **À gauche**, la condition est 0 < a − x < α. f a pour limite −∞ si −f a pour limite +∞. Si les deux côtés donnent la même limite infinie, c’est la limite en a.
@@ -209,7 +212,8 @@ Limite infinie en a ⟹ asymptote verticale x = a ; le signe du dénominateur se
 
 ## 🧮 Opérations sur les limites
 
-La fonction x − 4 + 1/x² est une somme de morceaux dont on connaît les limites. Peut-on les combiner ?
+La fonction x − 4 + 1/x² est une somme de morceaux dont on connaît les limites.
+Peut-on les combiner ?
 
 ::: propriete
 (Résultats admis, en un réel ou à l’infini.) L et L′ désignent des réels.
@@ -268,7 +272,8 @@ On combine les limites avec les tableaux ; quand ils ne concluent pas, on change
 
 ## 🏋️ Polynômes et fonctions rationnelles à l’infini
 
-P(x) = −2x³ + 500x² est positif en x = 100, mais négatif en x = 1000. Quel terme finit par commander ?
+P(x) = −2x³ + 500x² est positif en x = 100, mais négatif en x = 1000.
+Quel terme finit par commander ?
 
 ::: propriete
 À l’infini, un polynôme a la même limite que son **terme de plus haut degré**. Une fonction rationnelle a la même limite que le **quotient des termes de plus haut degré**.
@@ -308,7 +313,8 @@ Le quotient des dominants est −x⁴/(2x) = −x³/2. En −∞, x³ tend vers 
 
 ## 🪄 Limite d’une racine et expression conjuguée
 
-Soit f(x) = √(x² + 6x) − x. En +∞, les deux morceaux tendent vers +∞ ; pourtant f(100) ≈ 2,96. Quelle limite ?
+Soit f(x) = √(x² + 6x) − x.
+En +∞, les deux morceaux tendent vers +∞ ; pourtant f(100) ≈ 2,96. Quelle limite ?
 
 ::: propriete
 (Théorème admis.) Soit f une fonction positive, a fini ou infini et L un réel. Si lim a f = L alors lim a √f = √L. Si lim a f = +∞ alors lim a √f = +∞.
@@ -340,7 +346,8 @@ lim √f = √(lim f) pour f positive ; devant une différence avec une racine, 
 
 ## 📐 Asymptote oblique
 
-Soit f(x) = x/2 + 1 + 2/(x − 2). Loin de l’origine, 2/(x − 2) devient négligeable. À quelle droite la courbe ressemble-t-elle alors ?
+Soit f(x) = x/2 + 1 + 2/(x − 2).
+Loin de l’origine, 2/(x − 2) devient négligeable. À quelle droite la courbe ressemble-t-elle alors ?
 
 ::: definition
 Si lim x→+∞ (f(x) − (αx + β)) = 0, la droite d’équation y = αx + β est une **asymptote oblique** à C_f au voisinage de +∞. De même au voisinage de −∞.
@@ -397,7 +404,8 @@ y = αx + β est asymptote oblique d’un côté quand f(x) − (αx + β) tend 
 
 ## ⚖️ Position relative et courbe asymptote
 
-La courbe de x/2 + 1 + 2/(x − 2) est-elle au-dessus ou au-dessous de sa droite Δ ? Et peut-on remplacer la droite par une courbe ?
+La courbe de x/2 + 1 + 2/(x − 2) est-elle au-dessus ou au-dessous de sa droite Δ ?
+Et peut-on remplacer la droite par une courbe ?
 
 ::: methode
 La position de C_f par rapport à Δ : y = αx + β se lit sur le **signe** de d(x) = f(x) − (αx + β) : positif, C_f est au-dessus ; négatif, au-dessous ; nul, les deux se coupent. Le même calcul vaut pour une asymptote horizontale.
