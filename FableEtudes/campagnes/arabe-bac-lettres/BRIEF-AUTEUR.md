@@ -81,3 +81,8 @@ Fichiers, notions, nombre de questions, résultat des commandes, résultat du co
 - `cours.md` : ligne vide avant chaque `:::` qui suit une liste, puis Prettier (commande : depuis la racine du corpus,
   `../engine/node_modules/.bin/prettier --config ../engine/.prettierrc --write "content/arabic-bac-lettres/<slug>/**/*.{md,json}"`) ;
   aucun `:::` indenté après coup.
+- Qui parle : dans un texte à plusieurs voix (débat, récit, réfutation), l'énoncé ET l'explication nomment le même locuteur que le texte ;
+  « الكاتب » ne remplace jamais un personnage, un adversaire ou une école cités.
+- L'auteur du passage est nommé dans l'énoncé, et la citation va jusqu'à la phrase qui prouve la clé.
+- Tout terme technique qui fait la clé (type de question, procédé, notion d'un critique) est enseigné dans `cours.md`.
+- Un distracteur nomme un procédé ou une idée que le passage pourrait suggérer ; jamais un procédé dont il ne contient aucune trace.
