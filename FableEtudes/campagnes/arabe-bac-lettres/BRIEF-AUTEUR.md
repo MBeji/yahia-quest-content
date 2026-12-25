@@ -62,3 +62,13 @@ et les espaces) et liste les exceptions.
 
 ## Rapport (15 lignes au plus)
 Fichiers, notions, nombre de questions, résultat des commandes, résultat du contrôle des citations, doutes.
+
+## Défauts trouvés par les premiers audits
+- Page d'un vers : un poème court souvent sur deux pages. Vérifie la page de CHAQUE vers cité dans
+  `/tmp/claude-0/s/038429364870/scratchpad/txt/<code>-NNN.txt`, jamais par déduction.
+- Question d'ordre : un seul ordre possible, et chaque étape doit porter le mot qui la rend dépendante de la précédente
+  (« هذا الترتيب »، « الوظيفة الأخيرة »).
+- Sujet des verbes et des pronoms : si le vers isolé ne dit pas qui agit, l'énoncé le dit.
+- Étiquette : elle nomme l'erreur du distracteur. Un distracteur qui prête au vers une idée absente prend
+  `arabe.hamasa.ma3na-ghayr-madhkur`, pas une étiquette voisine.
+- Terme de وزن ou de عروض : vérifié lettre par lettre, ou absent.
