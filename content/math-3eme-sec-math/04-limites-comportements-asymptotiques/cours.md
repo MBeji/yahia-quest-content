@@ -6,7 +6,8 @@ Au chapitre précédent, x s'approchait d'un réel et f(x) tendait vers un réel
 
 ## Limites infinies à l'infini
 
-Un carré de côté x mètres a pour aire x². Cette aire finit-elle par dépasser n'importe quel nombre, même un milliard ?
+Un carré de côté x mètres a pour aire x². On choisit x de plus en plus grand : 10, puis 1000, puis un million.
+L'aire finit-elle par dépasser n'importe quel nombre, même un milliard ?
 
 ::: definition
 **Limite infinie en +∞** — f est définie sur [a, +∞[. lim x→+∞ f(x) = +∞ si, pour tout A > 0, il existe B > 0 tel que si x ≥ a et x > B, alors f(x) > A.
@@ -49,7 +50,8 @@ Limite infinie : f(x) dépasse tout seuil dès que x est assez loin ; en −∞,
 
 ## Limite finie à l'infini et asymptote horizontale
 
-Imprimer x affiches coûte 30 + 2x dinars. Une affiche revient à 2 + 30/x dinars. Vers quel prix va-t-on pour une très grosse commande ?
+Imprimer x affiches coûte 30 + 2x dinars. Une affiche revient donc à 2 + 30/x dinars : 5 dinars si x = 10, 2,3 dinars si x = 100.
+Vers quel prix unitaire va-t-on pour une très grosse commande ?
 
 ::: definition
 **Limite finie en +∞** — f est définie sur [a, +∞[. lim x→+∞ f(x) = L si, pour tout β > 0, il existe B > 0 tel que si x ≥ a et x > B, alors |f(x) − L| < β.
@@ -87,7 +89,8 @@ lim f = L à l'infini : la droite horizontale y = L est asymptote.
 
 ## Limites infinies en un réel et asymptote verticale
 
-Pour f(x) = 2 + 1/(x − 1), on lit f(1,001) = 1002 et f(0,999) = −998. Que se passe-t-il quand x se rapproche de 1 ?
+Pour f(x) = 2 + 1/(x − 1), on lit f(1,001) = 1002 et f(0,999) = −998. Le réel 1 n'est pas dans l'ensemble de définition, et les valeurs deviennent énormes tout près de lui.
+Que se passe-t-il quand x se rapproche de 1 ?
 
 ::: definition
 **Limite infinie en a** — f est définie sur un intervalle ouvert I, sauf en a.
@@ -190,7 +193,7 @@ Dans −x⁴ + 4x + 1, le terme −x⁴ tire vers le bas et 4x tire vers le haut
 
 On factorise par la plus grande puissance : −x⁴ + 4x + 1 = −x⁴(1 − 4/x³ − 1/x⁴). La parenthèse tend vers 1.
 
-::: theoreme
+::: propriete
 À l'infini, un polynôme a la même limite que son terme de plus haut degré. Une fraction rationnelle a la même limite que le quotient des termes de plus haut degré de son numérateur et de son dénominateur.
 :::
 
@@ -218,7 +221,7 @@ C'est la limite de 5x/x² = 5/x, c'est-à-dire 0.
 
 √(x² + 8x) et x deviennent tous deux très grands. Leur différence grandit-elle aussi ?
 
-::: theoreme
+::: propriete
 (Admis.) f est une fonction positive, a est un réel ou l'infini, L un réel. Si f tend vers L en a, alors √f tend vers √L. Si f tend vers +∞, alors √f tend vers +∞.
 :::
 
@@ -245,7 +248,8 @@ La limite passe sous la racine ; pour une différence avec une racine, pense au 
 
 ## Asymptotes obliques et position relative
 
-Pour x très grand, f(x) = x + 1 + 2/(x − 2) ressemble à x + 1. Comment le dire avec une limite ?
+Pour x très grand, f(x) = x + 1 + 2/(x − 2) ressemble à x + 1 : l'écart 2/(x − 2) vaut 0,02 pour x = 102.
+Comment dire cette ressemblance avec une limite ?
 
 ::: definition
 **Asymptote oblique** — Si lim x→+∞ (f(x) − (αx + β)) = 0, la droite d'équation y = αx + β est une asymptote oblique à C au voisinage de +∞. La même définition vaut en −∞.
