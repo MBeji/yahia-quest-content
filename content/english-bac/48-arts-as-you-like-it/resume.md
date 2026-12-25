@@ -8,3 +8,4 @@
 - **Your own metaphor:** world, people and actions from one field.
 - **Plot:** Oliver against Orlando; Frederick usurps Senior's throne; Rosalind (Ganymede) and Celia (Aliena) go to the forest; two weddings, the throne given back.
 - **Oral presentation:** event verbs and causes, three parts, a spokesperson with signposts.
+- **Rhyme:** _side_ / _wide_ rhyme; the speech has no regular rhyme scheme.
