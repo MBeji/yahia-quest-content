@@ -16,8 +16,7 @@ livraison** (corrections locales, toutes rédigées ci-dessous).
 - **Fidélité** : ni limite, ni « valeurs intermédiaires », ni unicité par monotonie, ni composée v∘u nommée. Constat m8.
 - **Doublons** : énoncés lus et comparés au chapitre 01, à `math-bac-math/01-continuite-limites` (tous les exercices) et aux chapitres
   12 et 13 de 2ᵉ (filtre par mots-clés). Les autres chapitres de ces deux sujets n'ont pas été comparés.
-- **Gates** : `content:check` et `content:figures:check` verts ; les premières lignes de `content:qa:strict` ne citent pas ce chapitre
-  (sortie non lue en entier).
+- **Gates** : `content:check` et `content:figures:check` verts, `content:qa:strict` sans ligne sur ce sujet.
 
 ## BLOCKER
 

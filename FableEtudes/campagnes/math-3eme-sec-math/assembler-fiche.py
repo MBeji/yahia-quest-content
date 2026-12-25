@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Assemble la fiche, l'entrée du manifeste et l'entrée du registre. À lancer depuis la racine du corpus."""
-import json, pathlib, sys
-R7 = "--r7" in sys.argv
+import json, pathlib
 D = pathlib.Path("FableEtudes/campagnes/math-3eme-sec-math")
 CH = [("01-generalites-fonctions","Généralités sur les fonctions","222343","5-20"),
 ("02-continuite","Continuité","222343","21-39"),
@@ -79,20 +78,25 @@ reprend tel quel. Rapports de relecture : `FableEtudes/campagnes/math-3eme-sec-m
 """
 out = pathlib.Path("content/programmes-officiels/programme/3eme-sec-math/mathematiques.md")
 out.write_text(HEAD + rows + "\n" + "\n\n".join(parts) + "\n\n" + tail)
-# manifeste
-m = pathlib.Path("content/programmes-officiels/manifest/3eme-sec-math.json"); j = json.loads(m.read_text())
-j["subjects"] = [s for s in j["subjects"] if s["id"] != "math-3eme-sec-math"] + [{"id": "math-3eme-sec-math", "name": "Mathématiques",
-  "contentLanguage": "fr", "chapters": [{"slug": s, "notion": t, "manuel": {"code": c, "pages": p}} for s, t, c, p in CH]}]
-m.write_text(json.dumps(j, ensure_ascii=False, indent=2) + "\n")
-# registre
-s = pathlib.Path("content/programmes-officiels/suivi/3eme-sec-math.json"); j = json.loads(s.read_text())
-e = {"matiere": "mathematiques", "statut": "validee-r7" if R7 else "complete", "profondeur": "generation",
- "sources": [{"code": "222343", "tomes": ["P00"], "role": "eleve", "pagesTotal": 238, "pagesLues": "integral"},
-             {"code": "222344", "tomes": ["P00"], "role": "eleve", "pagesTotal": 216, "pagesLues": "integral"}],
- "sujets": ["math-3eme-sec-math"], "sourcesLibres": [], "maj": "2026-12-25", "par": "claude/campagne",
- "notes": "Manuel élève en deux tomes, 222343 (12 chapitres) et 222344 (11 chapitres), LU EN ENTIER, toutes les pages vues en image : la couche texte perd formules, vecteurs et figures. 23 chapitres. Aucune réponse imprimée : les réponses de QCM et de Vrai/Faux sont des « compléments du lecteur ». Erreurs imprimées listées chapitre par chapitre (« Lecture »). Pas de guide enseignant au corpus.",
- "chapitresGeneration": []}
-if R7: e["r7"] = json.loads((D / "r7/verdict.json").read_text())
-j["fiches"] = [f for f in j["fiches"] if f["matiere"] != "mathematiques"] + [e]
-s.write_text(json.dumps(j, ensure_ascii=False, indent=2) + "\n")
+# manifeste et registre : insertion textuelle en fin de liste, pour un diff limité à ce couple (idempotent)
+def ajouter(chemin, bloc):
+    t = chemin.read_text()
+    fin = "\n    }\n  ]\n}\n"
+    assert t.endswith(fin), chemin
+    t = t[:-len(fin)] + "\n    },\n" + bloc + "\n  ]\n}\n"
+    json.loads(t); chemin.write_text(t)
+J = lambda x: json.dumps(x, ensure_ascii=False)
+m = pathlib.Path("content/programmes-officiels/manifest/3eme-sec-math.json")
+if '"id": "math-3eme-sec-math"' not in m.read_text():
+    lignes = ",\n".join(f'        {{ "slug": {J(s)}, "notion": {J(t)}, "manuel": {{ "code": "{c}", "pages": "{p}" }} }}' for s, t, c, p in CH)
+    ajouter(m, '    {\n      "id": "math-3eme-sec-math",\n      "name": "Mathématiques",\n      "contentLanguage": "fr",\n      "chapters": [\n' + lignes + "\n      ]\n    }")
+s = pathlib.Path("content/programmes-officiels/suivi/3eme-sec-math.json")
+if '"matiere": "mathematiques"' not in s.read_text():
+    src = lambda c, n: f'        {{\n          "code": "{c}",\n          "tomes": ["P00"],\n          "role": "eleve",\n          "pagesTotal": {n},\n          "pagesLues": "integral"\n        }}'
+    v = json.loads((D / "r7/verdict.json").read_text())
+    note = "Manuel élève en deux tomes, 222343 (12 chapitres) et 222344 (11 chapitres), LU EN ENTIER le 2026-12-25, toutes les pages vues en image : la couche texte perd formules, vecteurs et figures. 23 chapitres. Aucune réponse imprimée : les réponses de QCM et de Vrai/Faux sont des « compléments du lecteur ». Erreurs imprimées listées chapitre par chapitre (« Lecture »). Pas de guide enseignant au corpus."
+    ajouter(s, '    {\n      "matiere": "mathematiques",\n      "statut": "validee-r7",\n      "profondeur": "generation",\n      "sources": [\n'
+      + src("222343", 238) + ",\n" + src("222344", 216) + '\n      ],\n      "sujets": ["math-3eme-sec-math"],\n      "sourcesLibres": [],\n      "r7": {\n'
+      + f'        "date": {J(v["date"])},\n        "portee": {J(v["portee"])},\n        "verdict": {J(v["verdict"])},\n        "corrections": {v["corrections"]}\n      }},\n'
+      + f'      "maj": "2026-12-25",\n      "par": "claude/campagne",\n      "notes": {J(note)},\n      "chapitresGeneration": []\n    }}')
 print("fiche", len(out.read_text().splitlines()), "lignes")
