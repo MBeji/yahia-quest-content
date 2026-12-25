@@ -422,7 +422,7 @@ Ces deux asymptotes se croisent en I(2 ; 3), centre de symétrie de la courbe.
 :::
 
 ::: piege
-**Erreur : lire la droite avec un reste qui ne tend pas vers 0.** Dans 2x − 3 + (5 − x)/(x + 4), le dernier terme tend vers −1 : la droite y = 2x − 3 n'est pas asymptote, c'est y = 2x − 4. Garder les termes visibles est rapide, mais il faut contrôler la limite de l'écart.
+**Erreur : lire la droite avec un reste qui ne tend pas vers 0.** Dans 3x + 2 + (5 − x)/(x + 4), le dernier terme tend vers −1 : la droite y = 3x + 2 n'est pas asymptote, c'est y = 3x + 1. Garder les termes visibles est rapide, mais il faut contrôler la limite de l'écart.
 :::
 
 ::: verifie À toi : une pente négative
