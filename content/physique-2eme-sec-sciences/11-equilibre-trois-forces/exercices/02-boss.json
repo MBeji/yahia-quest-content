@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une lanterne de poids 12 N pend à un fil oblique ; un fil horizontal la retient de côté avec une tension de 9,0 N. Quel angle, en degrés au dixième, le fil oblique fait-il avec la verticale ?",
+      "prompt": "Un projecteur de poids 16 N pend à un fil oblique ; un fil horizontal le retient de côté avec une tension de 12 N. Quel angle, en degrés au dixième, le fil oblique fait-il avec la verticale ?",
       "answerKey": {
         "value": 36.9,
         "tolerance": 0.2,
         "unit": "°"
       },
-      "explanation": "Verticalement ‖T⃗₁‖ cos α = 12 ; horizontalement ‖T⃗₁‖ sin α = 9. En divisant : tg α = 9 / 12 = 0,75, donc α ≈ 36,9°.",
+      "explanation": "Verticalement ‖T⃗₁‖ cos α = 16 ; horizontalement ‖T⃗₁‖ sin α = 12. En divisant : tg α = 12 / 16 = 0,75, donc α ≈ 36,9°.",
       "difficulty": 2
     },
     {
@@ -78,27 +78,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un solide est en équilibre sous trois forces non parallèles. Deux d'entre elles valent 9 N et 14 N. Quelle valeur la troisième ne peut-elle pas avoir ?",
+      "prompt": "Une enseigne de 24 N pend à un fil oblique ; un fil horizontal l'écarte du mur. Quel relevé des deux tensions (fil oblique ; fil horizontal) est compatible avec l'équilibre ?",
       "options": [
         {
           "id": "a",
-          "text": "8 N"
+          "text": "31 N ; 7 N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
         },
         {
           "id": "b",
-          "text": "4 N"
+          "text": "25 N ; 7 N"
         },
         {
           "id": "c",
-          "text": "15 N"
+          "text": "17 N ; 7 N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
         },
         {
           "id": "d",
-          "text": "22 N"
+          "text": "24 N ; 7 N",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les trois vecteurs ferment un triangle : le troisième côté est plus long que 14 − 9 = 5 N et plus court que 14 + 9 = 23 N. Seule la valeur 4 N sort de cet intervalle.",
+      "explanation": "Le poids et la tension horizontale sont perpendiculaires : le triangle des forces est rectangle et la tension oblique est son hypoténuse, √(24² + 7²) = 25 N.",
       "difficulty": 3
     }
   ]

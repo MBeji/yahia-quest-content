@@ -2,27 +2,27 @@
   "title": "Test de compréhension ⭐ : Trois forces",
   "questions": [
     {
-      "prompt": "Un solide est en équilibre sous trois forces non parallèles F⃗₁, F⃗₂ et F⃗₃. Les droites d'action de F⃗₁ et F⃗₂ sont tracées sur le dessus horizontal d'une table. Que peut-on affirmer de la droite d'action de F⃗₃ ?",
+      "prompt": "Un petit disque est en équilibre sous trois forces. F⃗₁ (10 N) et F⃗₂ (10 N) sont dans le plan horizontal d'une table, l'une dirigée vers l'est, l'autre vers le nord. Comment est dirigée F⃗₃ ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle est verticale, comme celle d'un poids"
+          "text": "Vers le nord-est, à plat"
         },
         {
           "id": "b",
-          "text": "Elle est, elle aussi, dans le plan de la table"
+          "text": "Vers le sud-ouest, à plat"
         },
         {
           "id": "c",
-          "text": "Elle est perpendiculaire aux deux autres"
+          "text": "Vers le sud-est, à plat"
         },
         {
           "id": "d",
-          "text": "Elle est parallèle à l'une des deux autres"
+          "text": "Vers le nord-ouest, à plat"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les trois droites d'action d'un solide en équilibre sont coplanaires : la troisième est dans le plan défini par les deux premières, ici le plan horizontal de la table.",
+      "explanation": "F⃗₃ est dans le plan des deux autres, donc à plat sur la table, et elle est opposée à la somme F⃗₁ + F⃗₂. Cette somme pointe vers le nord-est : F⃗₃ pointe vers le sud-ouest.",
       "difficulty": 1
     },
     {
@@ -51,30 +51,14 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un bloc posé sur un sol rugueux est tiré horizontalement vers la droite et reste immobile. D'où part la réaction R⃗ du sol et vers où penche-t-elle ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "D'un point à droite de la verticale de G, en penchant à gauche"
-        },
-        {
-          "id": "b",
-          "text": "Du pied de la verticale de G, en penchant à gauche",
-          "misconceptionTag": "phys.equi.reaction-mal-appliquee"
-        },
-        {
-          "id": "c",
-          "text": "D'un point à droite de la verticale de G, en penchant à droite",
-          "misconceptionTag": "phys.dyn.frottement-sens-inverse"
-        },
-        {
-          "id": "d",
-          "text": "Du centre d'inertie G lui-même, en penchant à gauche",
-          "misconceptionTag": "phys.equi.reaction-mal-appliquee"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "R⃗ part de la surface de contact. Elle s'incline du côté opposé à la traction, donc à gauche, et sa droite doit passer par le point où la droite de la traction coupe la verticale de G : son point d'application est décalé vers la droite.",
+      "type": "numeric",
+      "prompt": "Une armoire de 200 N ne bouge pas quand une sangle, accrochée à 60 cm de hauteur, la tire horizontalement. On constate que l'action du plancher s'exerce en un point situé à 12 cm de la verticale du centre d'inertie. Calcule, en N, la force exercée par la sangle.",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "N"
+      },
+      "explanation": "La droite de la réaction R⃗ passe par le point I, à 60 cm au-dessus du plancher et sur la verticale de G. Son inclinaison vérifie tg θ = 12 / 60 = 0,20. Or tg θ = ‖F⃗‖ / ‖P⃗‖, donc la sangle tire avec 0,20 × 200 = 40 N.",
       "difficulty": 2
     },
     {
