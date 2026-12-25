@@ -44,6 +44,60 @@
       "difficulty": 2
     },
     {
+      "prompt": "Dans une zone (exemple d'illustration), le chêne zen pousse naturellement. Aucun relevé météo n'est disponible. Le classement d'Emberger va de l'étage saharien (Q inférieur à 10) à l'étage humide (Q de 110 à 150).\n\nOù s'attend-on à trouver le quotient Q de cette zone ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans les valeurs de 35 à 50",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Dans les valeurs de 10 à 25",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Dans les valeurs inférieures à 10",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        },
+        {
+          "id": "d",
+          "text": "Dans les valeurs de 110 à 150"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le chêne zen indique un climat humide, et l'étage humide correspond à un Q compris entre 110 et 150. Les autres intervalles sont ceux de climats plus secs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le chêne liège se rencontre entre 600 et 1800 mm de pluie par an et résiste à des températures basses jusqu'à −12 °C. Voici quatre sites (exemple d'illustration).\n\n| Site | Pluie (mm/an) | Température la plus basse (°C) |\n|---|---|---|\n| A | 450 | 2 |\n| B | 900 | −18 |\n| C | 750 | −6 |\n| D | 300 | −4 |\n\nLequel réunit les deux conditions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le site A",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Le site B",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Le site C"
+        },
+        {
+          "id": "d",
+          "text": "Le site D",
+          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C reçoit 750 mm, dans l'intervalle, et ses −6 °C restent au-dessus de −12 °C. B descend trop bas en température ; A et D sont trop secs.",
+      "difficulty": 2
+    },
+    {
       "type": "numeric",
       "prompt": "Sousse reçoit 331 mm de pluie par an. Voici ses moyennes mensuelles :\n\n| Mois | J | F | M | A | M | J | J | A | S | O | N | D |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Maxima (°C) | 15,5 | 16,5 | 18,6 | 20,5 | 23,0 | 27,2 | 30,1 | 31,2 | 30,0 | 25,7 | 21,1 | 16,7 |\n| Minima (°C) | 6,9 | 7,5 | 9,3 | 11,6 | 14,6 | 17,5 | 21,2 | 21,5 | 20,3 | 16,5 | 11,7 | 8,1 |\n\nCalcule Q (formule : Q = 2000 × P ÷ (M² − m²), avec P en mm, M et m en kelvins (°C + 273)). Arrondis au dixième.",
       "answerKey": {
@@ -77,38 +131,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "En kelvins, (305,5 − 278,9)² ≈ 708 et 360000 ÷ 708 ≈ 509. Il faut M² − m² = 305,5² − 278,9² ≈ 15545, ce qui donne Q ≈ 23,2.",
-      "difficulty": 2
+      "explanation": "En kelvins, (305,5 − 278,9)² ≈ 707,6 et 360000 ÷ 707,6 ≈ 509. Il faut M² − m² = 305,5² − 278,9² ≈ 15545, ce qui donne Q ≈ 23,2.",
+      "difficulty": 3
     },
     {
-      "prompt": "Dans une zone d'illustration, le chêne zen pousse naturellement. Aucun relevé météo n'est disponible. Le classement d'Emberger va de l'étage saharien (Q inférieur à 10) à l'étage humide (Q de 110 à 150).\n\nOù s'attend-on à trouver le quotient Q de cette zone ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Dans les valeurs de 35 à 50",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        },
-        {
-          "id": "b",
-          "text": "Dans les valeurs de 10 à 25",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        },
-        {
-          "id": "c",
-          "text": "Dans les valeurs inférieures à 10",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        },
-        {
-          "id": "d",
-          "text": "Dans les valeurs de 110 à 150"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le chêne zen indique un climat humide, et l'étage humide correspond à un Q compris entre 110 et 150. Les autres intervalles sont ceux de climats plus secs.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Stations d'illustration U et V : chacune reçoit 300 mm par an.\n\n| Station | M (°C) | m (°C) |\n|---|---|---|\n| U | 38 | 4 |\n| V | 31 | 9 |\n\nLaquelle a le quotient Q le plus élevé, et pourquoi ?",
+      "prompt": "Stations U et V (exemple d'illustration) : chacune reçoit 300 mm par an.\n\n| Station | M (°C) | m (°C) |\n|---|---|---|\n| U | 38 | 4 |\n| V | 31 | 9 |\n\nLaquelle a le quotient Q le plus élevé, et pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -132,33 +159,6 @@
       ],
       "correctOption": "c",
       "explanation": "En kelvins, U donne Q ≈ 30 et V ≈ 46,5. À pluie égale, l'écart M − m plus faible de V réduit le dénominateur et augmente Q.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Le chêne liège se rencontre entre 600 et 1800 mm de pluie par an et résiste à des températures basses jusqu'à −12 °C. Voici quatre sites d'illustration.\n\n| Site | Pluie (mm/an) | Température la plus basse (°C) |\n|---|---|---|\n| K | 450 | 2 |\n| L | 900 | −18 |\n| M | 750 | −6 |\n| N | 300 | −4 |\n\nLequel réunit les deux conditions ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le site K",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        },
-        {
-          "id": "b",
-          "text": "Le site L",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        },
-        {
-          "id": "c",
-          "text": "Le site M"
-        },
-        {
-          "id": "d",
-          "text": "Le site N",
-          "misconceptionTag": "bio.eco.espece-indicatrice-confondue"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "M reçoit 750 mm, dans l'intervalle, et ses −6 °C restent au-dessus de −12 °C. L descend trop bas en température ; K et N sont trop secs.",
       "difficulty": 3
     }
   ]
