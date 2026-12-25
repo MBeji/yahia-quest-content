@@ -3703,3 +3703,2293 @@ Cauchy-Schwarz ; théorème de la médiane ; barycentre de points pondérés. D�
   l'énoncé ; p.24 « Grassman ».
 - Doutes : p.6 act. 2, le signe de cos BDF^ dépend de la figure ; p.18 vrai-faux 3, « il faut » pris au sens de condition nécessaire ; p.12
   act. 3 q.2, la correction proposée est une conjecture ; p.13 act. 1 à 4, « deux points » s'entend de deux points distincts.
+
+## 2.12 Chapitre 12 — Angles orientés (manuel 222334P00, p.25–48)
+
+(Chapitre 2 du tome 2, numéroté 12 dans cette fiche.)
+
+**Page de garde (p.25)** — « Chapitre 2 — Angles orientés ». Citation : « En mathématique, il n'y a pas de vérité inaccessible. »
+— Hilbert.
+
+**Plan du chapitre** : **Pour commencer** (p.26, act. 1–2) · **Cours** : **1. Arcs orientés** : **1.1 Orientation d'un cercle** (p.27) ;
+**1.2 Mesures algébriques d'un arc orienté** (p.27–29, act. 1–2) ; **1.3 Propriétés des arcs orientés** (p.29–30, act. 1–3) ·
+**2. Angles orientés** : **2.1 Définition d'un angle orienté** (p.30–32, act. 1–3) ; **2.2 Vecteurs colinéaires – Vecteurs orthogonaux**
+(p.32–33, act. 1–4) ; **2.3 Mesure principale d'un angle orienté** (p.34, act. 1–3) ; **2.4 Propriétés des angles orientés** (p.35–37,
+act. 1–10) · **3. Cercle et angles** : **3.1 Angles inscrits et angles au centre** (p.37–38, act. 1–3) ; **3.2 Ensemble des points M tels
+que (MA⃗, MB⃗)^ ≡ θ [2π], θ ≠ kπ, k ∈ ℤ** (p.38–39, act. 1–3) · **4. Base orthonormée directe** (p.39–41, act. 1–7) · **Mobiliser ses
+compétences** (p.42, 2 situations) · **QCM – VRAI – FAUX** (p.43) · **Exercices et problèmes** (p.44–46, 19 exercices) · **Avec
+l'ordinateur** (p.47) · **Math – culture** (p.48). Aucun exercice résolu ; les démonstrations sont guidées dans les activités.
+
+**Écriture dans cette fiche** : ⌢AB = arc orienté d'origine A et d'extrémité B (le manuel met une flèche courbe au-dessus de AB) ;
+(u⃗, v⃗) = l'angle orienté ; (u⃗, v⃗)^ = une mesure de cet angle (le manuel met un chapeau au-dessus) ; AOB^ = angle géométrique.
+« CL » = complément du lecteur : réponse ou résultat recalculé, non imprimé.
+
+### Pour commencer (p.26)
+
+- **Act. 1** : EFGHK pentagone régulier inscrit dans 𝒞 de centre O et de rayon 1, A un point, Δ une droite (figure : E en bas à droite, F en
+  haut à droite, G en haut à gauche, H à gauche, K en bas ; A à droite du cercle ; Δ horizontale sous le cercle). 1. a. longueur de l'arc
+  EG contenant F, puis de l'arc EG ne contenant pas F ; b. mesure des angles géométriques HOG^, EOG^, EOH^ ; 2. S_Δ symétrie d'axe Δ, t
+  translation de vecteur OA⃗ ; E', F', G', H', K' images par S_Δ ; M, N, P, Q, R images de E, F, G, H, K par t : a. longueur de l'arc E'G'
+  contenant F', de l'arc MP contenant N, comparer à l'arc EG contenant F ; b. O' = S_Δ(O) : mesures de E'O'G'^, MAP^, QAP^.
+  CL : 4π/5, 6π/5 ; 2π/5, 4π/5, 4π/5 ; égales à 4π/5 ; 4π/5, 4π/5, 2π/5.
+- **Act. 2** : ABC équilatéral de côté 4, I centre du cercle inscrit 𝒞, points de contact H ∈ [AB], L ∈ [BC], K ∈ [AC] (lus sur la figure).
+  1. rayon ; 2. mesure de l'arc a. HL contenant K ; b. KL ne contenant pas H ; c. KH contenant L. CL : 2√3/3 ; 4π/3 ; 2π/3 ; 4π/3 (rad).
+
+### Cours — Activités
+
+**1.2 Mesures algébriques d'un arc orienté**
+
+- **Act. 1** (p.27–28) : A, B, E sur 𝒞 de rayon 1, L longueur de l'arc géométrique AB contenant E (figure : A à droite, E en haut, B à
+  gauche ; de A à B par E on tourne dans le sens direct). Un mobile M va de A à B, toujours dans le même sens ; mesure algébrique x du
+  trajet = longueur si sens contraire des aiguilles d'une montre, opposé de la longueur sinon. 1. sens contraire des aiguilles : x si M
+  s'arrête en B au 1er, au 2e, au n-ième passage ; 2. sens des aiguilles : mêmes questions. CL : L, L + 2π, L + 2(n − 1)π ; L − 2π, L − 4π,
+  L − 2nπ.
+- **Act. 2** (p.29) : 𝒞 trigonométrique de centre O, OAB équilatéral (figure : A en haut à droite, B plus bas à droite), A' et B' symétriques
+  de A et B par rapport à O. 1. mesure dans [0, 2π[ de ⌢AB, ⌢AA', ⌢AB' ; 2. K tel que mes ⌢AK ≡ 37π/4 [2π] : division euclidienne de 37 par 4,
+  mesure dans [0, 2π[, placer K ; 3. placer N tel que mes ⌢BN ≡ 19π/3 [2π]. CL : 5π/3, π, 2π/3 ; 37 = 4 × 9 + 1, 5π/4 ; π/3, donc N = A.
+
+**1.3 Propriétés des arcs orientés**
+
+- **Act. 1** (p.29) : mes ⌢AB ≡ π/2 [2π]. 1. figure ; 2. placer D tel que mes ⌢BD ≡ π/3 [2π], D' tel que mes ⌢AD' ≡ π/6 [2π] ; 3. L₁, …, L₅ mesures
+  dans [0, 2π[ de ⌢AB, ⌢BD, ⌢AD, ⌢BD', ⌢AD' : comparer a. L₁ + L₂ et L₃ ; b. L₁ + L₄ et L₅. CL : π/2, π/3, 5π/6, 5π/3, π/6 ; égalité ;
+  L₁ + L₄ = L₅ + 2π.
+- **Act. 2** (p.29) : 𝒞 trigonométrique de centre O, B et D diamétralement opposés, AOB rectangle en O, ODE équilatéral (figure : A en haut à
+  gauche, B en bas à gauche, D en haut à droite, E à droite). Mesure dans [0, 2π[ de ⌢AB, ⌢BA, ⌢BE, ⌢EB, ⌢AE, ⌢AD.
+  CL : π/2 ; 3π/2 ; 2π/3 ; 4π/3 ; 7π/6 ; 3π/2.
+- **Act. 3** (p.30) : pentagone EFGHK de « Pour commencer », 𝒞 trigonométrique. 1. mesure dans [0, 2π[ de ⌢EF, ⌢FK, ⌢FE, ⌢EK ; 2. images par
+  S_Δ : a. ⌢E'F', comparer à ⌢EF ; b. ⌢F'K', ⌢F'E', ⌢E'K' ; 3. MNPQR image par la translation de vecteur OA⃗ : a. ⌢MN, comparer à ⌢EF ;
+  b. ⌢NR, ⌢NM, ⌢PR ; que remarque-t-on ? CL : 2π/5, 6π/5, 8π/5, 8π/5 ; 8π/5 ; 4π/5, 2π/5, 2π/5 ; 2π/5 ; 6π/5, 8π/5, 4π/5.
+
+**2.1 Définition d'un angle orienté**
+
+- **Act. 1** (p.31) : O ≠ I, u⃗ = OE⃗ = IG⃗, v⃗ = OF⃗ = IH⃗ non nuls. Le cercle trigonométrique de centre O coupe [OE) en A et [OF) en B, celui de
+  centre I coupe [IG) en C et [IH) en D. Montrer que ⌢AB et ⌢CD ont le même ensemble de mesures. (Sur la figure, les deux cercles sont
+  marqués 𝒞 ; le second est 𝒞'.)
+- **Act. 2** (p.32) : OLK équilatéral de côté 1 (figure : O en haut, L en bas à gauche, K en bas à droite), D symétrique de K par rapport à O,
+  F symétrique de O par rapport à L. Mesure dans [0, 2π[ de (OL⃗, OK⃗), (2OK⃗, OD⃗), (OK⃗, OF⃗), (OD⃗, OL⃗), (LO⃗, LF⃗), (OD⃗, KL⃗), (LF⃗, KO⃗).
+  CL : π/3 ; π ; 5π/3 ; 2π/3 ; π ; π/3 ; 4π/3.
+- **Act. 3** (p.32) : A ≠ B ; ensemble des M tels que (AB⃗, AM⃗)^ ≡ π/3 [2π]. 𝒞 trigonométrique de centre A, B' = 𝒞 ∩ [AB). 1. a. construire D,
+  AD = 1 et (AB'⃗, AD⃗)^ ≡ π/3 [2π] ; b. M ∈ [AD) privée de A : (AB⃗, AM⃗)^ ; 2. M vérifiant la condition, M' = 𝒞 ∩ [AM) : montrer M' = D ;
+  3. en déduire M ∈ [AD) ; 4. si (AB⃗, AM⃗)^ ≡ (AB⃗, AN⃗)^ [2π], que dire de AM⃗ et AN⃗ ? CL : l'ensemble est [AD) privée de A ; colinéaires de
+  même sens.
+
+**2.2 Vecteurs colinéaires – Vecteurs orthogonaux**
+
+- **Act. 1** (p.32–33) : montrer les deux équivalences de l'encadré p.33 (colinéarité).
+- **Act. 2** (p.33) : A ≠ B, ensemble des M tels que 1. (MA⃗, MB⃗)^ ≡ 0 [2π] ; 2. (MA⃗, MB⃗)^ ≡ π [2π]. CL : droite (AB) privée de [AB] ; segment
+  [AB] privé de A et B.
+- **Act. 3** (p.33) : A ≠ O, C et D du cercle trigonométrique de centre O, (OA⃗, OC⃗)^ ≡ π/2 et (OA⃗, OD⃗)^ ≡ 3π/2 [2π], M ≠ O. Montrer : OA⃗ et OM⃗
+  orthogonaux si et seulement si (OA⃗, OM⃗)^ ≡ π/2 [2π] ou (OA⃗, OM⃗)^ ≡ 3π/2 [2π].
+- **Act. 4** (p.33) : A, B, C, D distincts. 1. (AB) ∥ (CD) si et seulement si (AB⃗, CD⃗)^ = kπ, k ∈ ℤ ; 2. (AB) ⟂ (CD) si et seulement si
+  (AB⃗, CD⃗)^ = π/2 + kπ, k ∈ ℤ.
+
+**2.3 Mesure principale d'un angle orienté**
+
+- **Act. 1** (p.34) : 1. (u⃗, v⃗)^ ≡ 128π/3 [2π] : division euclidienne de 128 par 3, en déduire que 2π/3 est la mesure dans ]−π, π] ; 2. de même
+  a. 245π/4 ; b. −137π/3. CL : 128 = 3 × 42 + 2 ; −3π/4 ; π/3.
+- **Act. 2** (p.34) : unicité et existence d'une mesure dans ]−π, π] : 1. deux mesures y, z dans ]−π, π] sont égales ; 2. x mesure dans [0, 2π[ :
+  si x ∈ ]π, 2π] [sic : lire ]π, 2π[], x − 2π est une mesure dans ]−π, π] ; 3. conclure.
+- **Act. 3** (p.34) : F, G, H du cercle trigonométrique de centre I, (IF⃗, IG⃗)^ ≡ π/3, (IF⃗, IH⃗)^ ≡ 5π/3 [2π]. 1. mesures principales ;
+  2. FIG^ et FIH^ ; que remarque-t-on ? CL : π/3, −π/3 ; π/3 tous les deux.
+
+**2.4 Propriétés des angles orientés**
+
+- **Act. 1** (p.35) : AED équilatéral (figure : E en haut, A en bas à gauche, D en bas à droite), (EA) ⟂ (EB), (EB⃗, EC⃗)^ ≡ −2π/3 [2π] (B en haut à
+  gauche, C en haut à droite). Mesure principale de (EA⃗, EC⃗) ; (ED⃗, EB⃗) ; (ED⃗, EC⃗). CL : 5π/6 ; −5π/6 ; π/2.
+- **Act. 2 (Angles à côtés perpendiculaires)** (p.35) : (KI) ⟂ (EI), (KJ) ⟂ (EJ). Montrer (EI⃗, EJ⃗)^ = (KI⃗, KJ⃗)^ + kπ, k ∈ ℤ.
+- **Act. 3** (p.35) : par la relation de Chasles, montrer la propriété encadrée p.35 (u⃗, v⃗, u'⃗, v'⃗).
+- **Act. 4** (p.35) : (AB⃗, AC⃗)^ ≡ π/3 [2π], D ≠ A, (AD) ⟂ (AB), (AD⃗, AE⃗)^ ≡ π/3 [2π]. Montrer (AE) ⟂ (AC).
+- **Act. 5** (p.36) : par la relation de Chasles, établir les propriétés encadrées p.36.
+- **Act. 6** (p.36) : (u⃗, v⃗)^ ≡ −π/6, (v⃗, w⃗)^ ≡ 5π/12 [2π]. Mesures principales de (v⃗, u⃗) ; (u⃗, −w⃗) ; (−2u⃗, v⃗) ; (3w⃗, −(1/3)u⃗).
+  CL : π/6 ; −3π/4 ; 5π/6 ; 3π/4.
+- **Act. 7** (p.36) : A point de la médiatrice de [BC]. Montrer (BC⃗, BA⃗)^ ≡ (CA⃗, CB⃗)^ [2π]. (Imprimé « un A un point ».)
+- **Act. 8** (p.36) : triangle ABC. 1. somme (AB⃗, AC⃗)^ + (CA⃗, CB⃗)^ + (BC⃗, BA⃗)^ ; 2. ABC isocèle en A : (AB⃗, AC⃗)^ ≡ π − 2(BC⃗, BA⃗)^ [2π].
+  CL : ≡ π [2π].
+- **Act. 9** (p.36) : quadrilatère PQRS. 1. somme (PQ⃗, PS⃗)^ + (SP⃗, SR⃗)^ + (RS⃗, RQ⃗)^ + (QR⃗, QP⃗)^ ; 2. PQRS parallélogramme :
+  (PQ⃗, PS⃗)^ ≡ (RS⃗, RQ⃗)^ et (SP⃗, SR⃗)^ ≡ (QR⃗, QP⃗)^ [2π]. CL : ≡ 0 [2π].
+- **Act. 10** (p.37) : ABD équilatéral, BCD isocèle rectangle en C (figure : B en haut, D en bas à gauche, A en bas à droite, C à gauche de
+  (BD)). Mesure principale de (BD⃗, BC⃗) ; (CB⃗, BD⃗) ; (AD⃗, CD⃗) ; (AC⃗, BC⃗) ; (AB⃗, CD⃗) ; (AD⃗, BC⃗).
+  CL : −π/4 ; −3π/4 ; 7π/12 ; π/4 ; 11π/12 ; π/12.
+
+**3.1 Angles inscrits et angles au centre**
+
+- **Act. 1** (p.37) : A, B, C sur 𝒞 de centre O ; montrer 2(CA⃗, CB⃗)^ ≡ (OA⃗, OB⃗)^ [2π]. 1. OAC isocèle en O :
+  (OC⃗, OA⃗)^ = π − 2(CA⃗, CO⃗)^ + 2kπ ; 2. en déduire 2(CA⃗, CO⃗)^ ≡ (OA⃗, CO⃗)^ [2π] ; 3. de même 2(CB⃗, CO⃗)^ ≡ (OB⃗, CO⃗)^ [2π] ; 4. conclure.
+- **Act. 2** (p.37–38) : (AT) tangente à 𝒞 en A ; montrer (OA⃗, OB⃗)^ ≡ 2(AT⃗, AB⃗)^ [2π]. 1. I milieu de [AB] ; (OA) ⟂ (AT), (OI) ⟂ (AB) :
+  comparer 2(AT⃗, AB⃗)^ et 2(OA⃗, OI⃗)^ ; 2. conclure. CL : congrus modulo 2π.
+- **Act. 3** (p.38) : A, N, B, M distincts sur 𝒞, (NA⃗, NB⃗)^ ≡ π/6 [2π], N et M diamétralement opposés. Mesure principale de (MA⃗, MB⃗).
+  CL : −5π/6.
+
+**3.2 Ensemble des points M tels que (MA⃗, MB⃗)^ ≡ θ [2π], θ ≠ kπ**
+
+- **Act. 1** (p.38–39) : A ≠ B, θ ≠ kπ. 1. T tel que (AT⃗, AB⃗)^ ≡ θ [2π] : a. il existe un unique cercle 𝒞 passant par A et B, tangent à (AT) en
+  A ; b. M ∈ ⌢BA distinct de A et B : déterminer (MA⃗, MB⃗)^ ; 2. N tel que (NA⃗, NB⃗)^ ≡ θ [2π], 𝒞' cercle circonscrit à NAB, de centre O' :
+  a. (O'A⃗, O'B⃗)^ puis (AO'⃗, AB⃗)^ ; b. (AT) est tangente à 𝒞' en A ; c. où est N ? 3. ensemble des M tels que (MA⃗, MB⃗)^ ≡ θ [2π].
+  CL : (MA⃗, MB⃗)^ ≡ θ si la mesure principale de θ est dans ]0, π[ (θ + π sinon) ; 2θ ; θ − π/2 modulo π. L'ensemble est **⌢BA privé de A et B
+  si la mesure principale de θ est dans ]0, π[, ⌢AB privé de A et B si elle est dans ]−π, 0[**.
+- **Act. 2** (p.39) : construire l'ensemble pour a. θ = π/2 ; b. θ = −π/2 ; c. θ = 3π/4. CL : demi-cercle ⌢BA de diamètre [AB] ; demi-cercle
+  ⌢AB ; arc ⌢BA du cercle tangent en A à (AT), (AT⃗, AB⃗)^ ≡ 3π/4 ; extrémités exclues.
+- **Act. 3** (p.39) : ABC inscrit dans 𝒞 (figure : acutangle), H orthocentre. 1. (AB⃗, AC⃗)^ ≡ π − (HB⃗, HC⃗)^ [2π] ; 2. H' symétrique de H par
+  rapport à (BC) : comparer (AB⃗, AC⃗)^ et (H'B⃗, H'C⃗)^ ; 3. en déduire H' ∈ 𝒞. CL : ils diffèrent de π (modulo 2π). (Pour un triangle
+  obtusangle, la relation 1 peut n'être vraie que modulo π.)
+
+**4. Base orthonormée directe**
+
+- **Act. 1** (p.39–40) : (i⃗, j⃗) base orthonormée, (i⃗, j⃗)^ ≡ π/2 [2π]. 1. (i⃗, −j⃗), (−i⃗, −j⃗), (j⃗, i⃗) sont des bases orthonormées ; 2. mesures
+  principales. CL : −π/2 ; π/2 ; −π/2.
+- **Act. 2** (p.40) : « Soit u⃗ un vecteur tel que ‖i⃗‖ = 1 » [sic : lire **i⃗**]. 1. unique j⃗ tel que ‖j⃗‖ = 1 et (i⃗, j⃗)^ ≡ π/2 [2π] ; 2. unique j'⃗
+  tel que ‖j'⃗‖ = 1 et (i⃗, j'⃗)^ ≡ −π/2 [2π].
+- **Act. 3** (p.40) : A ≠ B, ensemble des M tels que 1. (AB⃗, MB⃗)^ ≡ π/2 [2π] ; 2. (AM⃗, AB⃗)^ ≡ −π/2 [2π]. CL : 1. demi-droite d'origine B (B
+  exclu), perpendiculaire à (AB), avec (AB⃗, BM⃗)^ ≡ −π/2 ; 2. demi-droite d'origine A (A exclu), perpendiculaire à (AB), avec
+  (AB⃗, AM⃗)^ ≡ π/2.
+- **Act. 4** (p.40) : u⃗, v⃗ non nuls : dét(u⃗, v⃗) = 0 si et seulement si u⃗ et v⃗ sont colinéaires.
+- **Act. 5** (p.41) : dét(u⃗, v⃗) = 1 pour une base orthonormée directe, −1 pour une base orthonormée indirecte.
+- **Act. 6** (p.41) : 1. ABCD parallélogramme, (AB⃗, AD⃗)^ ≡ π/3 [2π], AB = 5, AD = 2 : dét(AB⃗, AD⃗) ; 2. EFGH parallélogramme, (EF⃗, EH⃗)^ ≡ −π/6
+  [2π], EF = 2√3, EH = 1.5 : dét(EF⃗, EH⃗). CL : 5√3 ; −3√3/2.
+- **Act. 7** (p.41) : triangle ABC, (AB⃗, AC⃗)^ ≡ π/6 [2π]. 1. dét(AB⃗, AC⃗) et dét(AC⃗, AB⃗) à l'aide de AB et AC ; 2. que remarque-t-on ?
+  CL : AB·AC/2 et −AB·AC/2, opposés.
+
+### Cours — Encadrés (VERBATIM) — 21 encadrés
+
+Texte d'ouverture hors encadré (p.27) : « On admet qu'il n'y a que deux orientations possibles sur un cercle donné. Orienter un cercle, c'est
+choisir l'une des deux orientations. Nous conviendrons qu'un cercle est orienté dans le sens direct s'il est orienté dans le sens contraire
+des aiguilles d'une montre et qu'il est orienté dans le sens indirect s'il est orienté dans le sens des aiguilles d'une montre. **Un cercle
+trigonométrique est un cercle de rayon 1, orienté dans le sens direct.** »
+
+> **Définition** (p.27) — « Soit (A, B) un couple de points distincts d'un cercle orienté 𝒞. Alors, il y a deux arcs de cercle d'origine A et
+> d'extrémité B. Un et un seul de ces arcs est orienté conformément à l'orientation du cercle. On l'appelle arc orienté d'origine A et
+> d'extrémité B et on le note ⌢AB. On convient que le couple (A, A) détermine un arc orienté dont l'origine et l'extrémité sont confondues. On
+> le note ⌢AA. »
+
+**Vocabulaire** (p.27, hors encadré) — « Tout arc orienté ⌢AB détermine un unique arc géométrique appelé arc géométrique associé à ⌢AB. »
+
+> **Définition** (p.28) — « Soit 𝒞 un cercle orienté de rayon 1, (A,B) un couple de points distincts de 𝒞 et L la longueur de l'arc géométrique
+> associé à ⌢AB. On appelle mesure algébrique de l'arc orienté ⌢AB et on note mes ⌢AB tout réel de la forme L + 2kπ, k ∈ ℤ. On convient que
+> mes ⌢AA = 2kπ, k ∈ ℤ. »
+
+> **Conséquences** (p.28) — « Soit 𝒞 un cercle orienté de rayon 1 et A et B deux points de 𝒞. ▪ Si x et y sont deux mesures de ⌢AB, alors
+> x – y = 2 kπ, k ∈ ℤ. ▪ L'arc orienté ⌢AB possède une unique mesure dans [0, 2π[, qui est la longueur de l'arc géométrique associé. ▪ Pour
+> tout point M de 𝒞 et tout réel x, il existe un unique point N de 𝒞 tel que mes ⌢MN = x. »
+
+**Notation** (p.28, hors encadré) — « L'égalité x – y = 2 kπ, k ∈ ℤ, est notée x ≡ y [2π]. On lit "x est congru à y modulo 2π". »
+
+> **Propriétés (admises)** (p.29) — « Pour tous points A, B et C d'un cercle orienté 𝒞 de rayon 1, on a mes ⌢AB + mes ⌢BC ≡ mes ⌢AC [2π]
+> (Relation de Chasles). mes ⌢AB ≡ −mes ⌢BA [2π]. »
+
+> **Théorème (admis)** (p.30) — « Toute symétrie axiale transforme les mesures des arcs orientés en leurs opposés. Toute translation conserve
+> les mesures des arcs orientés. »
+
+Hors encadré (p.30) : « On dit que le plan est orienté si tous les cercles du plan sont orientés dans le même sens. On convient que le plan est
+orienté dans le sens direct si tous les cercles du plan sont orientés dans le sens direct. On convient que le plan est orienté dans le sens
+indirect si tous les cercles du plan sont orientés dans le sens indirect. »
+
+> **Définition** (p.31) — « Soit O un point du plan orienté dans le sens direct et 𝒞 le cercle trigonométrique de centre O. Soit (u⃗, v⃗) un couple
+> de vecteurs non nuls. On désigne par E et F les points tels que u⃗ = OE⃗ et v⃗ = OF⃗ et par A et B les points d'intersection respectifs du
+> cercle 𝒞 et des demi-droites [OE) et [OF). On appelle mesure de l'angle orienté (u⃗, v⃗) toute mesure de l'arc orienté ⌢AB. » (Sous la figure :
+> « u⃗ = OE⃗ = aOA⃗ et v⃗ = OF⃗ = bOB⃗ ».)
+
+> **Propriétés** (p.31) — « Le plan est orienté dans le sens direct. Soit deux vecteurs non nuls u⃗ et v⃗. • Pour tous réels strictement positifs a
+> et b, les angles orientés (u⃗, v⃗) et (au⃗, bv⃗) ont les mêmes mesures. • Si α est une mesure de (u⃗, v⃗) alors toute mesure de (u⃗, v⃗) est de la
+> forme α + 2kπ, k ∈ ℤ. • Toute mesure de (u⃗, u⃗) est de la forme 2kπ, k ∈ ℤ. • Toute mesure de (u⃗, −u⃗) est de la forme π + 2kπ, k ∈ ℤ. »
+
+Notation hors encadré (p.31) : « Une mesure de l'angle orienté (u⃗, v⃗) est notée (u⃗, v⃗)^. On note (u⃗, v⃗)^ ≡ α [2π] et on lit (u⃗, v⃗)^ est congru
+à α modulo 2π. »
+
+> **Propriétés (admises)** (p.32) — « • Soit u⃗ un vecteur non nul et α un réel. Il existe un unique vecteur unitaire v⃗ tel que
+> (u⃗, v⃗)^ ≡ α [2π]. • Soit u⃗, v⃗ et v'⃗ trois vecteurs non nuls. Alors (u⃗, v⃗)^ ≡ (u⃗, v'⃗)^ [2π], si et seulement si, v⃗ et v'⃗ sont colinéaires et
+> de même sens. »
+
+> **Propriétés** (p.33) — « Le plan est orienté dans le sens direct. Soit u⃗ et v⃗ deux vecteurs non nuls. (u⃗, v⃗)^ ≡ 0 [2π], si et seulement si,
+> u⃗ et v⃗ sont colinéaires et de même sens. (u⃗, v⃗)^ ≡ π [2π], si et seulement si, u⃗ et v⃗ sont colinéaires et de sens opposés. »
+
+> **Propriété** (p.33) — « Le plan est orienté dans le sens direct. Soit u⃗ et v⃗ deux vecteurs non nuls. u⃗ et v⃗ sont orthogonaux, si et seulement
+> si, (u⃗, v⃗)^ ≡ π/2 [2π] ou (u⃗, v⃗)^ ≡ 3π/2 [2π]. »
+
+> **Définition** (p.34) — « Le plan est orienté dans le sens direct. Soit u⃗ et v⃗ deux vecteurs non nuls. Alors l'angle orienté (u⃗, v⃗) admet une
+> unique mesure dans l'intervalle ]– π, π], appelée mesure principale de (u⃗, v⃗). »
+
+> **Propriétés** (p.34) — « Dans le plan orienté dans le sens direct, on considère trois points non alignés I, F et G tels que FIG^ = a. Si L est
+> la mesure de ⌢AB qui appartient à [0, 2π[ et α est la mesure principale de (IF⃗, IG⃗), alors α = a si 0 ≤ L ≤ π ; −a si π < L < 2π. » ([sic] A et B
+> ne sont pas définis : ce sont les points où le cercle trigonométrique de centre I coupe [IF) et [IG), CL. Légendes des deux figures : « la
+> mesure principale de (IF⃗, IG⃗) est égale à a. » ; « … est égale à –a. »)
+
+> **Propriété** (p.35) — « Le plan est orienté dans le sens direct. Pour tous vecteurs non nuls u⃗, v⃗ et w⃗,
+> (u⃗, w⃗)^ ≡ (u⃗, v⃗)^ + (v⃗, w⃗)^ [2π] (Relation de Chasles). »
+
+> **Propriété** (p.35) — « Le plan est orienté dans le sens direct. Pour tous vecteurs non nuls u⃗, v⃗, u'⃗ et v'⃗, (u⃗, v⃗)^ ≡ (u'⃗, v'⃗)^ [2π], si et
+> seulement si, (u⃗, u'⃗)^ ≡ (v⃗, v'⃗)^ [2π]. »
+
+> **Propriétés** (p.36) — « Le plan est orienté dans le sens direct. • Pour tous vecteurs non nuls u⃗ et v⃗, (u⃗, v⃗)^ ≡ −(v⃗, u⃗)^ [2π] ;
+> (−u⃗, v⃗)^ ≡ π + (u⃗, v⃗)^ [2π]. (u⃗, −v⃗)^ ≡ π + (u⃗, v⃗)^ [2π] ; (−u⃗, −v⃗)^ ≡ (u⃗, v⃗)^ [2π]. • Pour tous vecteurs non nuls u⃗ et v⃗ et tous réels non
+> nuls a et b, (au⃗, bv⃗)^ ≡ (u⃗, v⃗)^ [2π] si ab > 0 ; (au⃗, bv⃗)^ ≡ π + (u⃗, v⃗)^ [2π] si ab < 0. »
+
+> **Définition** (p.37) — « On dit qu'un angle est inscrit dans un cercle lorsque son sommet appartient à ce cercle et ses côtés recoupent ce
+> cercle ; l'un des côtés pouvant être tangent au cercle. » (Trois figures : « AOB^ est l'angle au centre associé à l'angle inscrit AMB^ », deux
+> fois ; « AOB^ est l'angle au centre associé à l'angle inscrit TAB^ », (AT) tangente en A.)
+
+> **Théorème** (p.38) — « Soit 𝒞 un cercle de centre O dans le plan orienté dans le sens direct. • Pour tous points distincts A, B et M du cercle
+> 𝒞, (OA⃗, OB⃗)^ ≡ 2(MA⃗, MB⃗)^ [2π]. • Si la droite (AT) est tangente au cercle 𝒞 en A, alors (OA⃗, OB⃗)^ ≡ 2(AT⃗, AB⃗)^ [2π]. »
+
+> **Propriétés (admises)** (p.38) — « Dans le plan orienté dans le sens direct, soit A, B, M et N quatre points distincts d'un cercle. • Si M et N
+> appartiennent à l'arc orienté ⌢AB, alors (MA⃗, MB⃗)^ ≡ (NA⃗, NB⃗)^ [2π]. • Si M appartient à l'arc orienté ⌢AB et N appartient à l'arc orienté
+> ⌢BA, alors (MA⃗, MB⃗)^ ≡ (NA⃗, NB⃗)^ + π [2π]. »
+
+> **Théorème** (p.39) — « Soit A et B deux points distincts du plan orienté dans le sens direct, θ ≠ kπ, k ∈ ℤ et T un point du plan tel que
+> (AT⃗, AB⃗)^ ≡ θ [2π]. Il existe un unique cercle 𝒞 passant par A et B et tangent à (AT) en A. L'ensemble des points M tels que
+> (MA⃗, MB⃗)^ ≡ θ [2π] est l'un des deux arcs orientés ⌢BA ou ⌢AB privé des points A et B. »
+
+> **Définition** (p.40) — « Le plan est orienté dans le sens direct. On dit qu'une base (i⃗, j⃗) du plan est orthonormée directe si ‖i⃗‖ = ‖j⃗‖ = 1 et
+> (i⃗, j⃗)^ ≡ π/2 [2π]. On dit qu'une base (i⃗, j⃗) du plan est orthonormée indirecte si ‖i⃗‖ = ‖j⃗‖ = 1 et (i⃗, j⃗)^ ≡ −π/2 [2π]. »
+
+> **Définition** (p.40) — « Le plan est orienté dans le sens direct. Soit u⃗ et v⃗ deux vecteurs non nuls, et soit u'⃗ le vecteur vérifiant
+> ‖u⃗‖ = ‖u'⃗‖ et (u⃗, u'⃗)^ ≡ π/2 [2π]. On appelle déterminant de (u⃗, v⃗) et on note dét (u⃗, v⃗) le réel v⃗.u'⃗. On convient que si l'un des vecteurs
+> est nul, leur déterminant est nul. »
+
+### QCM – VRAI – FAUX (p.43) — réponses = complément du lecteur
+
+**QCM** « Cocher la réponse exacte. Le plan est orienté dans le sens direct. »
+1. (u⃗, v⃗)^ ≡ 3024π/4 [2π] ; mesure principale : ☐ π ☐ 0 ☐ π/4. → **0** (756π).
+2. (u⃗, v⃗)^ ≡ π/21 [2π] ; (u⃗, v⃗) admet une mesure dans ☐ [π, 2π] ☐ [9π, 10π] ☐ [4π, 5π]. → **[4π, 5π]**.
+3. (u⃗, v⃗)^ ≡ −2π/3, (v⃗, w⃗)^ ≡ −3π/4 [2π] ; la mesure principale de (u⃗, w⃗) appartient à ☐ [−π/2, 0] ☐ [−π, 0] ☐ [0, π]. → **[0, π]** (7π/12).
+4. ABC isocèle de sommet A, mesure principale de (CB⃗, CA⃗) égale à −π/5 ; celle de (BC⃗, BA⃗) est ☐ π/5 ☐ −π/5 ☐ 4π/5. → **π/5**.
+5. A, B, M distincts, 2(MA⃗, MB⃗)^ ≡ π [2π] : ☐ A, B et M sont alignés ☐ (AB) ⊥ (MB) ☐ M appartient au cercle de diamètre [AB].
+   → **M appartient au cercle de diamètre [AB]**.
+
+**VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. » (u⃗, v⃗, w⃗ non nuls)
+1. Si (u⃗, w⃗)^ ≡ (u⃗, v⃗)^ + π [2π], alors v⃗ et w⃗ sont colinéaires de même sens. → **Faux** (sens opposés).
+2. Si (u⃗, w⃗)^ ≡ (u⃗, v⃗)^ + π/2 [2π] et u⃗ et w⃗ sont orthogonaux, alors v⃗ et w⃗ sont orthogonaux. → **Vrai** ((v⃗, w⃗)^ ≡ π/2 ; la seconde
+   hypothèse est inutile).
+3. Si les mesures principales de (u⃗, v⃗) et (v⃗, w⃗) appartiennent à ]−π, 0], alors celle de (u⃗, w⃗) appartient à ]−π, 0]. → **Faux** (−2π/3 et
+   −2π/3 donnent 2π/3).
+4. Si la mesure principale de (u⃗, v⃗) appartient à ]0, π], alors une mesure de (u⃗, v⃗) appartient à ](2k − 1)π, 2kπ], k ∈ ℤ. → **Faux** (les
+   mesures sont dans ]2kπ, (2k + 1)π]).
+5. A, B, C distincts, A', B', C' leurs images par une homothétie : (A'B'⃗, A'C'⃗)^ ≡ (AB⃗, AC⃗)^ [2π]. → **Vrai**.
+
+### Mobiliser ses compétences (p.42)
+
+- **Situation 1 — La droite de Simpson** [sic : le nom est **Simson**] : 1. 𝒞 cercle circonscrit à ABC, M ∈ 𝒞, I, J, K projetés orthogonaux de M
+  sur les côtés (figure : I ∈ (AB), J ∈ (BC), K ∈ (AC)). a. I, K, M, A sont sur un même cercle ; b. en déduire
+  2(IM⃗, IK⃗)^ ≡ 2(AM⃗, AK⃗)^ [2π] ; c. 2(IJ⃗, IM⃗)^ ≡ 2(BJ⃗, BM⃗)^ [2π] ; d. en déduire I, J, K alignés ; 2. N point dont les projetés orthogonaux
+  I, J, K sur les côtés sont alignés (la figure le nomme M, [sic]) : a. (NA⃗, NB⃗)^ ≡ (CA⃗, CB⃗)^ [2π] ; b. en déduire N ∈ 𝒞 ; 3. conclure.
+  CL : cercles de diamètres [AM] et [BM] ; l'égalité 2.a modulo 2π n'est vraie que dans la configuration de la figure (N et C sur le même arc
+  AB) ; en général, écrire **2(NA⃗, NB⃗)^ ≡ 2(CA⃗, CB⃗)^ [2π]**. Conclusion : I, J, K alignés si et seulement si le point est sur 𝒞.
+- **Situation 2** : 𝒞 de centre O, de rayon r, de diamètre [AB]. 1. M ∈ 𝒞 distinct de A et B, MABQ parallélogramme : ensemble décrit par le milieu
+  I de [MQ], puis par le centre de gravité G du triangle BQM ; 2. N symétrique de A par rapport à M, P = (ON) ∩ (BM) : ensemble décrit par N ;
+  3. cercles circonscrits à OBP et MNP : a. pourquoi ne sont-ils pas tangents en P ? b. K leur autre point commun : montrer K ∈ 𝒞.
+  CL : cercle de centre B et de rayon r, cercle de centre B et de rayon 2r/3, cercle de centre B et de rayon 2r, chacun privé de ses deux points
+  de (AB) ; 3.a tangents en P, ils donneraient (OB) ∥ (MN), or ces droites se coupent en A.
+
+### Exercices et problèmes (p.44–46) — 19 exercices (« Le plan est orienté dans le sens direct » partout)
+
+- **Ex. 1** (p.44) : α mesure de ⌢MN ; mesure dans [0, 2π[ : a. 185π/7 ; b. −228π/3 ; c. 2006π/13. CL : 3π/7 ; 0 ; 4π/13.
+- **Ex. 2** (p.44) : (u⃗, v⃗)^ ≡ 3π/4, (u⃗, w⃗)^ ≡ −2π/5 [2π]. Mesures principales de (v⃗, u⃗) ; (v⃗, w⃗) ; (2u⃗, −3v⃗) ; (3v⃗, −(1/3)w⃗).
+  CL : −3π/4 ; 17π/20 ; −π/4 ; −3π/20.
+- **Ex. 3** (p.44) : ABC rectangle en A, (BA⃗, BC⃗)^ ≡ π/6 [2π], H pied de la hauteur issue de A. Mesures principales de (AB⃗, BC⃗), (AH⃗, BA⃗),
+  (AH⃗, CB⃗). CL : −5π/6 ; −2π/3 ; π/2.
+- **Ex. 4** (p.44) : ACD équilatéral (A en haut, C en bas à gauche, D en bas à droite), ABC et EAD rectangles isocèles en B et E, extérieurs (B à
+  gauche, E à droite). Mesures principales de (AD⃗, AB⃗), (AE⃗, AB⃗), (AE⃗, CD⃗), (AC⃗, DE⃗). CL : −7π/12 ; −5π/6 ; π/12 ; −11π/12.
+- **Ex. 5** (p.44) : ABD rectangle isocèle en A, BCD isocèle en D, (AB) ∥ (CD) (figure : A en bas à gauche, B en bas à droite, C en haut à droite, D
+  en haut à gauche, lettre D absente). Mesures principales de (DC⃗, BA⃗), (DA⃗, BD⃗), (CB⃗, CD⃗), (BC⃗, DA⃗). CL : π ; −3π/4 ; −3π/8 ; −7π/8.
+- **Ex. 6** (p.44) : ABCDEFGH octogone régulier inscrit dans un cercle trigonométrique de centre O, sommets dans le sens direct (lu sur la
+  figure). 1. mesures principales de (OE⃗, OD⃗), (OA⃗, OG⃗), (OB⃗, OE⃗), (OE⃗, OB⃗) ; 2. de (2OE⃗, 3OD⃗), ((1/3)OB⃗, 4OF⃗), (−OB⃗, (3/4)OF⃗) ; 3. citer deux
+  bases orthonormées a. directes ; b. indirectes ; 4. dét(OF⃗, OG⃗), dét(OF⃗, OH⃗), dét(OF⃗, OA⃗), dét(OH⃗, OE⃗) (ce dernier imprimé deux fois,
+  [sic]). CL : −π/4, −π/2, 3π/4, −3π/4 ; −π/4, π, 0 ; (OA⃗, OC⃗), (OB⃗, OD⃗) ; (OC⃗, OA⃗), (OD⃗, OB⃗) ; √2/2, 1, √2/2, −√2/2.
+- **Ex. 7** (p.44) : A, B, C et une droite Δ. 1. a. construire A', B', C' symétriques par rapport à Δ ; b. comparer (AB⃗, AC⃗)^ et (A'B'⃗, A'C'⃗)^ ;
+  2. (AB⃗, AC⃗) base orthonormée directe : que dire de (A'B'⃗, A'C'⃗) ? CL : opposées ; base orthonormée indirecte.
+- **Ex. 8** (p.44) : mêmes questions avec la translation t de vecteur OO'⃗. CL : égales modulo 2π ; base orthonormée directe.
+- **Ex. 9** (p.45) : ABCD carré de centre I, de côté a (pas de figure, sens non précisé). 1. mesures principales de (AB⃗, AD⃗), (DI⃗, DA⃗), (AB⃗, AC⃗),
+  (AB⃗, CD⃗) ; 2. dét(AB⃗, AD⃗), dét(DC⃗, BC⃗), dét(ID⃗, IA⃗), dét(IB⃗, BC⃗), dét(AB⃗, IC⃗). CL, si ABCD est de sens direct : π/2, −π/4, π/4, π ; a², a²,
+  a²/2, a²/2, a²/2 (sinon tout change de signe, sauf π).
+- **Ex. 10** (p.45) : ABCD parallélogramme, α mesure principale de (AB⃗, AD⃗). Mesures principales de (CD⃗, BA⃗) (flèches absentes, [sic]), (BA⃗, BC⃗),
+  (DA⃗, DC⃗). CL : 0 ; α − π si α > 0, α + π si α < 0 ; π − α si α > 0, −π − α si α < 0.
+- **Ex. 11** (p.45) : 𝒞 de centre O, A ∈ 𝒞. 1. placer M ∈ 𝒞, (OA⃗, OM⃗)^ ≡ π/3 [2π] ; M_n ∈ 𝒞, (OA⃗, OM_n⃗)^ ≡ nπ/6 [2π], n ∈ ℕ ; 2. placer M₀, M₁, M₂,
+  M₁₀ ; 3. n pour OM⃗ et OM_n⃗ colinéaires ; 4. orthogonaux. CL : M₂ = M ; n = 2 + 6k ; n = 5 + 6k, k ∈ ℕ.
+- **Ex. 12** (p.45) : ABC rectangle en B, (AC⃗, AB⃗)^ ≡ 2π/5 [2π], (AC) ⟂ (NC), AB = AM, CB = CN (figure : M ∈ (AC) du côté de A opposé à C ; N du
+  même côté de (AC) que B). 1. a. (BA⃗, BM⃗)^ et (BC⃗, BN⃗)^ ; b. en déduire M, B, N alignés ; 2. reprendre avec (AC⃗, AB⃗)^ ≡ α [2π], « α ∈ ℝ* » [sic :
+  il faut α ∈ ]0, π/2[ pour cette figure]. CL : −π/5 et 3π/10 ; −α/2 et π/2 − α/2 ; (BA⃗, BC⃗)^ ≡ π/2.
+- **Ex. 13** (p.45) : 1. deux hauteurs d'un triangle sont perpendiculaires si et seulement si le triangle est rectangle. 𝒟, 𝒟', 𝒟'' concourantes en
+  H. 2. 𝒟 ⟂ 𝒟', A ∈ 𝒟 distinct de H : construire un triangle de sommet A dont les hauteurs sont 𝒟, 𝒟', 𝒟'' ; 3. même question si les droites sont
+  deux à deux non perpendiculaires. CL 2 : triangle rectangle en H, troisième sommet sur 𝒟' et sur la perpendiculaire à 𝒟'' passant par A.
+- **Ex. 14** (p.45) : construire l'ensemble des M tels que a. (MA⃗, MB⃗)^ ≡ −π/3 [2π] ; b. (MA⃗, MB⃗)^ ≡ 27π/4 [2π]. CL : un arc ⌢AB ; 27π/4 ≡ 3π/4, un
+  arc ⌢BA.
+- **Ex. 15** (p.45) : EFG triangle, 𝒞 cercle circonscrit. Ensembles des M tels que 1. (ME⃗, EF⃗)^ ≡ (EG⃗, EF⃗)^ [2π] ; 2. (ME⃗, MF⃗)^ ≡ (EG⃗, EF⃗)^ [2π].
+  CL : 1. demi-droite de (EG) d'origine E ne contenant pas G, privée de E ; 2. arc d'extrémités E et F (exclues) du cercle passant par F et
+  tangent à (EG) en E — ce n'est pas 𝒞 (voir Doutes).
+- **Ex. 16** (p.46) : 𝒞 de diamètre [AB] (centre O), M ∈ 𝒞 distinct de A et B, 𝒟 tangente à 𝒞 en M, 𝒟' parallèle à (AM) passant par O, N = 𝒟 ∩ 𝒟'.
+  1. (MN⃗, MB⃗)^ ≡ (ON⃗, OB⃗)^ [2π] ; 2. N appartient au cercle passant par O, M, B ; 3. (BN) est la tangente à 𝒞 en B.
+- **Ex. 17** (p.46) : ABC inscrit dans 𝒞 (figure : acutangle), H orthocentre, A', B', C' symétriques de H par rapport à (BC), (AC), (AB). 1. A', B',
+  C' ∈ 𝒞 ; 2. a. (BB'⃗, BC⃗)^ ≡ (AC⃗, AA'⃗)^ [2π] ; b. bissectrice de B'C'A'^ ; 3. bissectrices de B'A'C'^ et A'B'C'^ ; 4. A'', B'', C'' pieds des
+  hauteurs : centre du cercle inscrit dans A''B''C''. CL : (CC'), (AA'), (BB') ; H.
+- **Ex. 18** (p.46) : ABC isocèle en A, 𝒞 cercle circonscrit de centre O, M ∈ 𝒞 distinct de A et B, la perpendiculaire à (AM) passant par C coupe
+  (BM) en I. 1. a. 2(OA⃗, AM⃗)^ ≡ 2(BC⃗, IC⃗)^ [2π] ; b. 2(IM⃗, IC⃗)^ ≡ 2(AO⃗, AC⃗)^ [2π] ; 2. 2(IB⃗, IC⃗)^ ≡ (AB⃗, AC⃗)^ [2π] ; 3. a. N du cercle de centre A
+  et de rayon AB, distinct de B et C : 2(IB⃗, IC⃗)^ ≡ 2(NB⃗, NC⃗)^ [2π] ; b. en déduire AI = AB.
+- **Ex. 19** (p.46) : A, B sur 𝒞 de centre O, non diamétralement opposés, α mesure principale de (OA⃗, OB⃗), M ∈ 𝒞 distinct de A et B. 1. a. si
+  M ∈ ⌢AB, « (MA⃗, MB⃗)^ ≡ π − a/2 [2π] » [sic : **faux**, lire **π + α/2**] ; b. si M ∈ ⌢BA, (MA⃗, MB⃗)^ ≡ α/2 [2π] ; 2. I centre du cercle inscrit
+  dans AMB : (IA⃗, IB⃗)^ en fonction de α ; 3. ensemble décrit par I ; 4. construire pour a. α = π/4 ; b. α = −π/3.
+  CL (vérifié par le calcul) : les formules 1.a corrigée et 1.b valent pour **α > 0** ; pour α < 0 elles s'échangent (α/2 sur ⌢AB, π + α/2 sur
+  ⌢BA) ; forme sûre dans tous les cas : prendre α dans ]0, 2π[. 2. α > 0 : π/2 + α/4 si M ∈ ⌢BA, π + α/4 si M ∈ ⌢AB ; α < 0 : π + α/4 si M ∈ ⌢BA,
+  −π/2 + α/4 si M ∈ ⌢AB. 3. deux arcs d'extrémités A et B (exclues), portés par les cercles passant par A et B et centrés aux milieux des deux
+  arcs AB de 𝒞. 4. a. 9π/16 et −15π/16 ; b. 11π/12 et −7π/12.
+
+**Avec l'ordinateur** (p.47) — Droite de Simpson [sic : Simson] : ABC inscrit dans un cercle, M un point, A', B', C' projetés orthogonaux de M sur
+(BC), (AC), (AB). Partie A : faire varier M, conjecturer la position de M pour A', B', C' alignés. Partie B : si C' ≠ B, M, B, A', C' sont sur un
+même cercle et (A'C'⃗, A'M⃗)^ = (BA⃗, BM⃗)^ + kπ ; de même (A'M⃗, A'B'⃗)^ = (CM⃗, CA⃗)^ + kπ, k ∈ ℤ ; en déduire la conjecture. CL : M sur le cercle.
+
+**Math – culture** (p.48) — « Les pèlerins tournent autour de la Kaâba dans le sens trigonométrique. » Angle de tir d'un footballeur M sur la
+ligne de touche, but [AB] : rendre AMB^ maximal, c'est rendre AOB^ maximal, donc OA minimale, le cercle de centre O et de rayon OA rencontrant la
+ligne (CL : cercle tangent à la ligne).
+
+### Notations et vocabulaire officiel
+
+Arc orienté (flèche courbe sur AB, noté ⌢AB ici), arc géométrique associé, mes ⌢AB ; sens direct (contraire des aiguilles d'une montre), sens
+indirect ; cercle trigonométrique (rayon 1, sens direct) ; « x ≡ y [2π] », « x est congru à y modulo 2π » ; angle orienté (u⃗, v⃗), une mesure
+(u⃗, v⃗)^ ; le manuel écrit aussi (u⃗, v⃗)^ = … + kπ, k ∈ ℤ pour un résultat modulo π ; mesure principale, dans **]−π, π]** ; relation de Chasles ; angle
+inscrit, angle au centre associé ; vecteur unitaire ; base orthonormée directe / indirecte ; dét(u⃗, v⃗) avec accent. Chaque énoncé commence par « Le
+plan est orienté dans le sens direct ».
+
+### Bornes de scope
+
+- ✅ INCLUS : arcs orientés et mesures (cercle de rayon 1) ; congruence modulo 2π ; mesure dans [0, 2π[ et mesure principale par division
+  euclidienne ; Chasles et conséquences ; colinéarité, orthogonalité, parallélisme et perpendicularité par les angles ; somme des angles d'un
+  triangle, d'un quadrilatère ; symétrie axiale (oppose) et translation (conserve) ; angle inscrit, angle au centre, tangente ; ensembles
+  (MA⃗, MB⃗)^ ≡ θ [2π], y compris θ ≡ 0 et θ ≡ π ; cocyclicité ; base orthonormée directe ou indirecte ; déterminant défini par v⃗·u'⃗.
+- ⛔ EXCLU (non abordé ici) : formules trigonométriques, cos et sin d'un angle orienté, dét = ‖u⃗‖‖v⃗‖sin (établi au chapitre 13) ; coordonnées du
+  déterminant xy' − x'y ; aire par le déterminant comme formule de cours ; rotation (chapitre ultérieur), similitudes ; coordonnées polaires
+  (chapitre 13) ; arguments de complexes ; l'écriture « (u⃗, v⃗) ≡ … [π] » n'est pas imprimée (le manuel double l'angle ou écrit + kπ).
+
+### Notions pour le chapitre
+
+1. Cercle orienté, arc orienté, mesures ; congruence modulo 2π.
+2. Relation de Chasles sur les arcs ; effet d'une symétrie axiale et d'une translation.
+3. Angle orienté de deux vecteurs ; mesure principale.
+4. Vecteurs colinéaires et orthogonaux par les angles orientés.
+5. Propriétés des angles orientés : Chasles, opposés, multiples.
+6. Angle inscrit, angle au centre, angle avec une tangente ; cocyclicité.
+7. Ensemble des points M tels que (MA⃗, MB⃗)^ ≡ θ [2π].
+8. Base orthonormée directe ou indirecte ; déterminant de deux vecteurs.
+
+### Lecture
+
+- Pages lues à l'image : p.25 à 48, 24 sur 24 (détails des p.29, 31, 42, 44, 45, 46 relus agrandis) ; les réponses de lecture de figure (act. 10
+  p.37, ex. 4, 5, 16, 17, 19) recalculées numériquement.
+- Erreurs de la source : p.29 « En désigne », « repectives » ; p.31 𝒞' marqué 𝒞 sur la figure ; p.34 act. 2 ]π, 2π] pour ]π, 2π[ ; p.34 **encadré :
+  ⌢AB sans que A et B soient définis** ; p.36 « un A un point » ; p.40 act. 2 « u⃗ » pour i⃗ ; p.42 et 47 « Simpson » pour Simson ; p.42 figure 2, M pour
+  N ; p.42 **situation 1, 2.a : modulo 2π vrai seulement dans la configuration de la figure** ; p.44 « trois vecteur » ; ex. 5 lettre D absente de la
+  figure, et « 1. » sans 2 ; ex. 6 dét(OH⃗, OE⃗) deux fois ; p.45 ex. 10 flèches absentes ; ex. 12 « α ∈ ℝ* » ; p.46 ex. 16 𝒟' marqué 𝒟 sur la figure ;
+  p.46 **ex. 19, 1.a : π − a/2, lire π + α/2, et seulement pour α > 0** ; p.48 « maximaliser ».
+- Doutes : p.45 ex. 15, le cercle 𝒞 introduit ne sert pas avec l'énoncé imprimé ; le 2. visait peut-être (GE⃗, GF⃗)^, dont l'ensemble serait un arc de 𝒞
+  (conjecture) ; p.45 ex. 9, orientation du carré non donnée ; p.26 act. 2, « mesure de l'arc » prise en radians.
+
+## 2.13 Chapitre 13 — Trigonométrie (manuel 222334P00, p.49–69)
+
+(Chapitre 3 du tome 2, numéroté 13 dans cette fiche.)
+
+**Page de garde (p.49)** — « Chapitre 3 — Trigonométrie ». Citation : « Il n'y a pas de voie royale pour accéder au temple de la
+géométrie. » — Euclide.
+
+**Plan du chapitre** : **Pour commencer** (p.50, act. 1–3) · **Cours** : **1. Cosinus et sinus d'un réel** (p.51–53, act. 1–9) ·
+**2. Tangente d'un réel** (p.54–55, act. 1–6) · **3. Coordonnées polaires** (p.55–57, act. 1–7) · **4. Cosinus et sinus d'un angle orienté**
+(p.57–59, act. 1–4) · **5. Formules de transformation** (p.59–60, act. 1–4) · **6. Lignes trigonométriques** (p.60–61, act. 1–3) ·
+**7. Equations sin(x + a) = α. Inéquations sin(x + a) ≤ α.** (p.61–62, act. 1–3) · **Mobiliser ses compétences** (p.63, 2 situations) ·
+**QCM – VRAI – FAUX** (p.64) · **Exercices et problèmes** (p.65–67, 27 exercices) · **Avec l'ordinateur** (p.68) · **Math – culture** (p.69).
+Aucun exercice résolu ; les démonstrations sont guidées dans les activités.
+
+Cadre commun, non répété : « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗) » ; 𝒞 = cercle trigonométrique de centre O.
+« CL » = complément du lecteur : réponse ou résultat recalculé, non imprimé. (u⃗, v⃗)^ = une mesure de l'angle orienté (u⃗, v⃗).
+
+### Pour commencer (p.50)
+
+- **Act. 1** : décagone régulier ABCDEFGHIJ inscrit dans 𝒞, A(1, 0), sens direct (figure ; partie colorée = polygone OIJABC). 1. mesure
+  principale de (OA⃗, OB⃗), (OA⃗, OC⃗), (OD⃗, OG⃗), (OI⃗, OC⃗), (OA⃗, OJ⃗) ; 2. valeur approchée à 0.001 près par défaut des coordonnées des sommets ;
+  3. de même pour l'aire colorée. CL : π/5, 2π/5, 3π/5, 4π/5, −π/5 ; B(0,809 ; 0,587), C(0,309 ; 0,951), les autres par symétrie (par défaut, un
+  nombre négatif s'arrondit vers le bas : −0,810, −0,588, −0,310, −0,952) ; 2 sin(π/5) ≈ 1,175.
+- **Act. 2** : 1. construire un octogone régulier ABCDEFGH tel que A ∈ (O, i⃗) ; 2. coordonnées à 0.001 près par défaut ; 2. [sic : 3.] aire.
+  CL (l'énoncé ne dit ni centre ni rayon ; on prend O et rayon 1) : √2/2 ≈ 0,707 ; aire 2√2 ≈ 2,828.
+- **Act. 3** : compléter cos α, sin α pour α = 0, π/6, π/4, π/3, π/2, 3π/4, 2π/3, 5π/6, π (ordre imprimé). CL, cos : 1, √3/2, √2/2, 1/2, 0,
+  −√2/2, −1/2, −√3/2, −1 ; sin : 0, 1/2, √2/2, √3/2, 1, √2/2, √3/2, 1/2, 0.
+
+### Cours — Activités
+
+**1. Cosinus et sinus d'un réel**
+
+- **Act. 1** (p.51) : 1. construire M de 𝒞 tel que (i⃗, OM⃗)^ ≡ π/3 ; π/6 ; 8π/3 ; 3π/4 ; 12π/4 ; −23π/6 ; 26π/4 ; −13π/2 ; −19π/4 [2π] ;
+  2. coordonnées cartésiennes de M. CL : (1/2, √3/2) ; (√3/2, 1/2) ; (−1/2, √3/2) ; (−√2/2, √2/2) ; (−1, 0) ; (√3/2, 1/2) ; (0, 1) ; (0, −1) ;
+  (−√2/2, −√2/2).
+- **Act. 2** (p.51) : figure (M sur 𝒞, H et P ses projetés sur les axes, angle θ) : établir les propriétés encadrées p.51.
+- **Act. 3** (p.52) : hexagone régulier de côté 1 inscrit dans 𝒞. Cosinus et sinus de −π/3 ; −4π/3 ; −π/6 ; 5π/3 ; −2π/3 ; 7π/6.
+  CL : (1/2, −√3/2) ; (−1/2, √3/2) ; (√3/2, −1/2) ; (1/2, −√3/2) ; (−1/2, −√3/2) ; (−√3/2, −1/2).
+- **Act. 4** (p.52) : calculatrice en mode radians, à 10⁻¹ près, cosinus et sinus de 2.3 ; −1.5 ; 12.4 ; 0.2 ; −0.4.
+  CL : (−0,7 ; 0,7), (0,1 ; −1,0), (1,0 ; −0,2), (1,0 ; 0,2), (0,9 ; −0,4).
+- **Act. 5** (p.52) : 1. représenter les M de 𝒞, (i⃗, OM⃗)^ ≡ θ [2π], tels que a. sin θ ≤ 0 ; b. cos θ ≥ 0 ; c. les deux ; 2. résoudre dans ]−π, π]
+  puis [0, 2π[ : sin θ ≤ 0 ; cos θ ≥ 0 ; le système des deux. CL : ]−π, 0] ∪ {π} et {0} ∪ [π, 2π[ ; [−π/2, π/2] et [0, π/2] ∪ [3π/2, 2π[ ;
+  [−π/2, 0] et {0} ∪ [3π/2, 2π[.
+- **Act. 6** (p.52) : 1. de même a. 0 < sin θ < 1/2 ; b. 1/2 < cos θ < √3/2 ; 2. résoudre dans ]−π, π] puis [0, 2π[ : 0 < sin θ < 1/2 ;
+  1/2 ≤ cos θ ≤ √3/2. CL : ]0, π/6[ ∪ ]5π/6, π[ (les deux) ; [−π/3, −π/6] ∪ [π/6, π/3] et [π/6, π/3] ∪ [5π/3, 11π/6].
+- **Act. 7** (p.53) : M ∈ 𝒞, θ ∈ ]0, π/2[, T(1, 0), H projeté de M sur l'axe des abscisses ; la tangente en M coupe l'axe des abscisses en A, la
+  tangente en T coupe (AM) en D. 1. a. OA et OH ; b. AH et AT ; 2. a. TD = sin θ/(1 + cos θ) ; b. aire du quadrilatère OTDM ; 3. pour quelle valeur
+  de θ est-elle maximale ? CL : 1/cos θ, cos θ ; sin²θ/cos θ, (1 − cos θ)/cos θ ; aire = sin θ/(1 + cos θ).
+  [sic] question 3 **SANS SOLUTION** : cette aire vaut tan(θ/2), strictement croissante sur ]0, π/2[, de borne supérieure 1 non atteinte. Version
+  juste (CL) : montrer que l'aire est strictement inférieure à 1, ou prendre θ ∈ ]0, π/2] (carré, aire 1). Ne pas reprendre tel quel.
+- **Act. 8 (Angles associés)** (p.53) : P, Q, N, R symétriques de M par rapport à O, à l'axe des ordonnées, à y = x, à y = −x. Montrer les formules
+  de l'encadré p.53. (Sur la figure, le vecteur de l'axe des abscisses est marqué j⃗ au lieu de i⃗.)
+- **Act. 9** (p.53) : simplifier A = cos(π/2 − x) + cos(2π − x) + sin(x − π) + cos(π − x) ; B = cos(5π/2 − x) + sin(3π − x) + sin(π + x).
+  CL : 0 ; sin x.
+
+**2. Tangente d'un réel**
+
+- **Act. 1** (p.54) : 1. θ ∈ ]−π, π] tels que cos θ = 0 ; 2. tous les réels θ. CL : ±π/2 ; π/2 + kπ, k ∈ ℤ.
+- **Act. 2** (p.54) : repère (O, OI⃗, OJ⃗), θ ≠ π/2 + kπ, M ∈ 𝒞, (OI⃗, OM⃗)^ ≡ θ [2π], T intersection de (OM) et de la tangente à 𝒞 en I.
+  1. dét(OM⃗, OT⃗) ; 2. ordonnée de T. CL : 0 ; tan θ.
+- **Act. 3** (p.54) : montrer les propriétés encadrées p.54.
+- **Act. 4** (p.54) : octogone régulier inscrit dans 𝒞, droites y = x, y = −x. Tangente de −π/4 ; 7π/4 ; −5π/4 ; −3π/4 ; −13π/4.
+  CL : −1 ; −1 ; −1 ; 1 ; −1.
+- **Act. 5** (p.55) : calculatrice, résoudre dans ]−π/2, π/2[ : tan θ = 5 ; −1.8 ; 8 ; −10. CL : ≈ 1,37 ; −1,06 ; 1,45 ; −1,47.
+- **Act. 6** (p.55) : pour chaque condition, a. représenter les points M de 𝒞, b. résoudre dans ℝ : 1. tan θ = 0 ; 2. tan θ = 1 ; 3. tan θ = −1 ;
+  4. tan θ ≥ 0. CL : kπ ; π/4 + kπ ; −π/4 + kπ ; [kπ, π/2 + kπ[, k ∈ ℤ.
+
+**3. Coordonnées polaires**
+
+- **Act. 1** (p.55) : Δ : y = x ; E ∈ Δ d'abscisse positive, OE = 2 ; F ∈ Δ d'abscisse négative, OF = 2. 1. OE⃗ = 2cos(π/4)i⃗ + 2sin(π/4)j⃗ ;
+  2. « OF⃗ = 2cos(3π/4)i⃗ + 2sin(−3π/4)j⃗ » [sic : égalité vraie mais incohérente, écrire **2cos(−3π/4)i⃗ + 2sin(−3π/4)j⃗**] ; 3. K(2, 1),
+  (i⃗, OK⃗)^ ≡ θ [2π] : a. OK, puis OK⃗ = √5(cos θ i⃗ + sin θ j⃗) ; b. cos θ, sin θ. CL : √5 ; 2√5/5, √5/5.
+- **Act. 2** (p.55) : M ≠ O, m ∈ [OM), Om = 1, θ une mesure de (i⃗, Om⃗). 1. OM⃗ = OM·Om⃗ ; 2. OM⃗ = OM(cos θ i⃗ + sin θ j⃗) ; 3. r > 0,
+  θ ∈ ]−π, π] : il existe un unique point M tel que OM⃗ = r(cos θ i⃗ + sin θ j⃗).
+- **Act. 3** (p.56) : 1. hexagone régulier ABCDEF inscrit dans 𝒞 (figure : A en haut à gauche, B en haut à droite, C(1, 0), D, E, F dans le sens
+  des aiguilles) : coordonnées polaires ; 2. carré EFGH (inscrit dans 𝒞, côtés parallèles aux axes, F en haut à droite, G en bas à droite), K
+  milieu de [FG] : coordonnées polaires de F, G, K. CL : A(1, 2π/3), B(1, π/3), C(1, 0), D(1, −π/3), E(1, −2π/3), F(1, π) ; F(1, π/4), G(1, −π/4),
+  K(√2/2, 0). (Figure 2 : deux dessins superposés à l'impression, à refaire.)
+- **Act. 4** (p.56) : (i⃗, OH⃗)^ ≡ θ [2π], OH = 2 ; équation cartésienne de la perpendiculaire à (OH) en H. CL : x cos θ + y sin θ = 2.
+- **Act. 5** (p.56) : représenter les points de coordonnées polaires (r, π/4), r > 0 ; puis (2, θ), θ ∈ ]−π, π]. CL : demi-droite d'origine O
+  (exclue) ; cercle de centre O et de rayon 2.
+- **Act. 6** (p.56) : M(x, y) ≠ O de coordonnées polaires (r, θ) : montrer r = √(x² + y²), cos θ = x/√(x² + y²), sin θ = y/√(x² + y²).
+- **Act. 7** (p.57) : A hors de l'axe des ordonnées, OA = 1, (i⃗, OA⃗)^ ≡ θ [2π]. 1. M(x, y) ∈ (OA) si et seulement si y = x tan θ ; 2. C(2, 0) :
+  équation de la parallèle à (OA) passant par C. CL : y = (x − 2)tan θ.
+
+**4. Cosinus et sinus d'un angle orienté**
+
+- **Act. 1** (p.57) : u⃗(a, b) non nul, u⃗ = OM⃗. 1. u'⃗(x, y) = ON⃗ tel que ‖u⃗‖ = ‖u'⃗‖ et (u⃗, u'⃗)^ ≡ π/2 [2π] : a. (i⃗, u'⃗)^ ≡ π/2 + (i⃗, u⃗)^ [2π] ;
+  b. x/√(x² + y²) = −b/√(a² + b²) et y/√(x² + y²) = a/√(a² + b²) ; c. x = −b, y = a ; 2. v⃗(a', b') : « dét(u⃗, v⃗) = ab' − a'b' » [sic : lire
+  **ab' − a'b**].
+- **Act. 2** (p.58) : u⃗, v⃗ non nuls. 1. cos(u⃗, v⃗)^ = cos(v⃗, u⃗)^ et sin(u⃗, v⃗)^ = −sin(v⃗, u⃗)^ ; 2. cos(u⃗, v⃗)^ = u⃗·v⃗/(‖u⃗‖‖v⃗‖) ; 3. w⃗ tel que
+  ‖w⃗‖ = ‖u⃗‖ et (u⃗, w⃗)^ ≡ π/2 [2π] : a. (v⃗, w⃗)^ ≡ π/2 − (u⃗, v⃗)^ [2π] ; b. sin(u⃗, v⃗)^ = dét(u⃗, v⃗)/(‖u⃗‖‖v⃗‖) ; 4. expressions en fonction de x, y,
+  x', y' (encadré p.58).
+- **Act. 3** (p.58) : A(1, −2), B(4, 1), C(−6, 5). 1. mesure principale à 10⁻¹ radian près de (AB⃗, AC⃗), (CB⃗, AC⃗), (BC⃗, AC⃗), (AB⃗, BC⃗) ; 2. aire
+  de ABC = (1/2)|dét(AB⃗, AC⃗)| ; 3. ABCD parallélogramme : aire = |dét(AB⃗, AD⃗)|. CL : 1,6 (exactement π/2) ; 2,7 ; −0,4 ; 2,0 ; 21 ; 42.
+- **Act. 4** (p.58–59) : il n'existe pas de triangle équilatéral dont les sommets ont toutes leurs coordonnées entières. ABC équilatéral de côté a.
+  1. a. aire = (1/2)|dét(AB⃗, AC⃗)| ; b. aire = a²√3/4 ; 2. coordonnées entières : a. |dét(AB⃗, AC⃗)| est entier ; b. conclure. CL : a² = AB² est
+  entier non nul, donc √3 = 2|dét|/a² serait rationnel.
+
+**5. Formules de transformation**
+
+- **Act. 1** (p.59) : OA = OB = 1, a et b mesures de (i⃗, OA⃗) et (i⃗, OB⃗). 1. composantes de OA⃗ et OB⃗ ; 2. b − a est une mesure de (OA⃗, OB⃗) ; 3. en
+  déduire cos(a − b), sin(a − b) ; 4. en remplaçant b par −b, cos(a + b), sin(a + b) ; 5. avec b = a, cos(2a), sin(2a) (trois encadrés).
+- **Act. 2** (p.59) : 1. π/12 = π/3 − π/4 : cos et sin de π/12 ; 2. en déduire ceux de 5π/12 et 7π/12 ; 3. ceux de π/8, 3π/8, 5π/8.
+  CL : (√6 + √2)/4, (√6 − √2)/4 ; (√6 − √2)/4, (√6 + √2)/4 ; −(√6 − √2)/4, (√6 + √2)/4 ; √(2 + √2)/2, √(2 − √2)/2 ; √(2 − √2)/2, √(2 + √2)/2 ;
+  −√(2 − √2)/2, √(2 + √2)/2.
+- **Act. 3** (p.59) : 1. a² + b² = 1, A(a, b), φ mesure de (i⃗, OA⃗) : pour tout x, a cos x + b sin x = cos(x − φ) ; 2. en déduire, pour
+  (c, d) ≠ (0, 0) et tout x, **c cos x + d sin x = √(c² + d²) cos(x − φ), avec cos φ = c/√(c² + d²) et sin φ = d/√(c² + d²)** (résultat non
+  encadré, essentiel).
+- **Act. 4** (p.60) : ABC rectangle en A, BC = 1, ABC^ = θ ∈ ]0, π/2[. 1. a. périmètre ; b. θ pour le périmètre maximal ; 2. a. aire ; b. θ pour
+  l'aire maximale. CL : 1 + cos θ + sin θ = 1 + √2 cos(θ − π/4), θ = π/4 (1 + √2) ; (1/4)sin 2θ, θ = π/4 (1/4).
+
+**6. Lignes trigonométriques**
+
+- **Act. 1** (p.60) : a, b ∈ ]−π, π] ; condition pour sin a = sin b. 1. a. cas sin a = 1 ; b. cas sin a = −1 ; 2. sin a ∈ ]−1, 1[, M et N de 𝒞
+  associés à a et b : sin a = sin b si et seulement si M et N sont confondus ou symétriques par rapport à l'axe des ordonnées.
+  CL : a = b = π/2 ; a = b = −π/2.
+- **Act. 2** (p.60) : par cos x = sin(π/2 − x), montrer que cos c = cos d « si et seulement si, c = d + 2kπ, k ∈ ℤ » [sic : **incomplet**, ajouter
+  « ou c = −d + 2kπ », comme dans l'encadré qui suit].
+- **Act. 3** (p.61) : a, b ∈ ]−π/2, π/2[, M et N de 𝒞 associés : tan a = tan b si et seulement si M et N sont confondus.
+
+**7. Equations sin(x + a) = α. Inéquations sin(x + a) ≤ α.**
+
+- **Act. 1** (p.61) : (E₀) : sin x = 1/2 ; (E₁) : sin(x − π/3) = 1/2. 1. résoudre (E₀) dans ℝ ; 2. a. a solution de (E₀) si et seulement si
+  a + π/3 solution de (E₁) ; b. résoudre (E₁). CL : π/6 + 2kπ, 5π/6 + 2kπ ; π/2 + 2kπ, 7π/6 + 2kπ.
+- **Act. 2** (p.61–62) : (E₀) : cos x = −1/2 ; (E₁) : cos(x + π/4) = −1/2. Mêmes questions avec a − π/4. CL : ±2π/3 + 2kπ ; 5π/12 + 2kπ,
+  −11π/12 + 2kπ.
+- **Act. 3** (p.62) : (E₀) : sin x ≤ √3/2 ; (E₁) : sin(x + π/4) ≤ √3/2. 1. « Résoudre dans ℝ l'inéquation (E₁) » [sic : lire **(E₀)**] ; 2. a. a
+  solution de (E₀) si et seulement si a − π/4 solution de (E₁) ; b. résoudre (E₁). CL : [−4π/3 + 2kπ, π/3 + 2kπ] ; [−19π/12 + 2kπ, π/12 + 2kπ],
+  k ∈ ℤ.
+
+### Cours — Encadrés (VERBATIM) — 17 encadrés
+
+> **Définition** (p.51) — « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗). Soit θ un réel et M le point du cercle trigonométrique de
+> centre O tel que (i⃗, OM⃗)^ ≡ θ [2π]. On appelle cosinus de θ, et on note cosθ, l'abscisse de M. On appelle sinus de θ, et on note sinθ,
+> l'ordonnée de M. Pour tout entier k et tout réel θ, cos(θ + 2kπ) = cosθ et sin(θ + 2kπ) = sinθ. »
+
+> **Propriétés** (p.51) — « Pour tout réel θ, on a • cos²θ + sin²θ = 1. • −1 ≤ cosθ ≤ 1 et −1 ≤ sinθ ≤ 1. • cos(−θ) = cosθ et
+> sin(−θ) = −sinθ. »
+
+> **Encadré** (p.53, angles associés) — « Pour tout réel θ, on a • cos(π + θ) = −cosθ ; sin(π + θ) = −sinθ. • cos(π − θ) = −cosθ ;
+> sin(π − θ) = sinθ. • cos(π/2 − θ) = sinθ ; sin(π/2 − θ) = cosθ. • cos(π/2 + θ) = −sinθ ; sin(π/2 + θ) = cosθ. »
+
+> **Définition** (p.54) — « On appelle tangente de θ, le réel noté tanθ et défini par tanθ = sinθ/cosθ, pour tout réel θ tel que θ ≠ π/2 + kπ,
+> k ∈ ℤ. »
+
+> **Encadré** (p.54) — « Pour tout réel θ tel que θ ≠ π/2 + kπ, k ∈ ℤ, on a • tan(θ + π) = tanθ. • tan(−θ) = −tanθ. »
+
+> **Théorème** (p.56) — « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗). Pour tout point M du plan distinct de O, il existe un unique
+> couple (r,θ) tel que r > 0, θ appartient à ]–π, π] et OM⃗ = r(cosθ i⃗ + sinθ j⃗). Le couple (r, θ) appelé coordonnées polaires de M, est tel que
+> r = OM et θ est la mesure principale de l'angle orienté (i⃗, OM⃗). Réciproquement, pour tout couple (r,θ) tel que r > 0 et θ appartient à
+> ]–π, π], il existe un unique point M du plan tel que OM⃗ = r(cosθ i⃗ + sinθ j⃗). M est le point d'intersection du cercle de centre O et de rayon r
+> et de la demi-droite [OA) telle que (i⃗, OA⃗)^ ≡ θ [2π]. »
+
+> **Propriété** (p.57) — « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗). Soit M un point du plan distinct de O, de coordonnées
+> cartésiennes (x , y) et de coordonnées polaires (r, θ). Alors r = √(x² + y²), cosθ = x/√(x² + y²) et sinθ = y/√(x² + y²). »
+
+> **Définition** (p.57) — « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗). Soit u⃗ et v⃗ deux vecteurs non nuls. On désigne par
+> cos(u⃗, v⃗)^ et sin(u⃗, v⃗)^ respectivement le cosinus et le sinus d'une mesure quelconque de l'angle orienté (u⃗, v⃗). »
+
+> **Propriétés** (p.58) — « Soit u⃗ et v⃗ deux vecteurs non nuls, de composantes (x, y) et (x', y') dans une base orthonormée directe (i⃗, j⃗). Alors
+> cos(u⃗, v⃗)^ = (xx' + yy')/(√(x² + y²)√(x'² + y'²)) et sin(u⃗, v⃗)^ = (xy' − yx')/(√(x² + y²)√(x'² + y'²)). »
+
+> **Encadré** (p.59) — « cos (a – b) = cos a cos b + sin a sin b ; sin(a – b) = sin a cos b – sin b cos a »
+
+> **Encadré** (p.59) — « cos (a + b) = cos a cos b – sin a sin b ; sin(a + b) = sin a cos b + sin b cos a »
+
+> **Encadré** (p.59) — « cos (2a) = cos² a – sin² a ; sin(2a) = 2sin a cos a »
+
+> **Propriété** (p.60) — « Soit a et b deux réels. sin a = sin b, si et seulement si, a = b + 2kπ ou a = π – b + 2kπ, k ∈ ℤ. »
+
+> **Propriété** (p.60) — « Soit a et b deux réels. cos a = cos b , si et seulement si, a = b + 2kπ , ou a = –b + 2kπ k ∈ ℤ. »
+
+> **Propriété** (p.61) — « Soit a et b deux réels de ℝ \ {π/2 + kπ, k entier}. tana = tanb, si et seulement si, a = b + kπ, k ∈ ℤ. »
+
+> **Propriété** (p.61) — « Soit α un réel de [ –1, 1]. x₀ est solution de l'équation sin x = α , si et seulement si, x₀ – a est solution de
+> l'équation sin(x + a) = α. »
+
+> **Propriété** (p.62) — « Soit α un réel de [ –1, 1]. x₀ est solution de l'équation sin x = α , si et seulement si, x₀ – a est solution de
+> l'équation cos(x + a) = α. » — **[sic] FAUX tel qu'imprimé : lire « … de l'équation cos x = α, si et seulement si, x₀ – a est solution de
+> l'équation cos(x + a) = α. »** (l'activité 2 qui précède porte bien sur cos x = −1/2).
+
+### QCM – VRAI – FAUX (p.64) — réponses = complément du lecteur
+
+**QCM** « Cocher la réponse exacte. »
+1. a réel ; cos(−3π/2 − a) = ☐ sin a ☐ cos(π/2 + a) ☐ 0. → **sin a**.
+2. Figure : 𝒞, tangente en (1, 0), droite passant par O qui la coupe au point d'ordonnée √3, θ angle de cette droite avec i⃗ ; θ est congru modulo
+   2π à ☐ π/6 ☐ π/3 ☐ π. → **π/3**.
+3. « on considère des points A, B et C tels que (AB⃗, AC⃗) ≡ 3π/4 [2π] et AB = AC = 1. » ☐ √2/2 ☐ 3√2 ☐ 6. → [sic] **la question manque** : aucune
+   grandeur n'est demandée. Complément probable : « dét(AB⃗, AC⃗) est égal à » → **√2/2**.
+4. Figure : M(1, 1), carré construit sur i⃗ et j⃗ ; coordonnées polaires de M : ☐ (−√2, −π/4) ☐ (√2, π/4) ☐ (−√2, π/4). → **(√2, π/4)**.
+5. x réel ; √3 cos x − sin x = ☐ 2cos(x + π/6) ☐ 2sin(x + π/6) ☐ 2cos x + 2cos(π/6). → **2cos(x + π/6)**.
+
+**VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. »
+1. Pour que x soit solution de cos(x − π/6) = 1 il suffit que x − π/6 soit solution de cos x = 1. → **Vrai**.
+2. Si cos x = 1/2 alors sin x = √3/2. → **Faux** (x = −π/3).
+3. Pour que les coordonnées cartésiennes de M soient (1, 1) il faut que ses coordonnées polaires soient (√2, π/4). → **Vrai**.
+4. Si x ≠ −π/3 alors tan x ≠ −√3. → **Faux** (x = 2π/3).
+5. Repère (O, OI⃗, OJ⃗), A hors de (OJ) ; si IOA^ = θ (en radians), alors (OA) a pour équation y = (tan θ)x. → **Faux** (IOA^ est géométrique :
+   si A est sous l'axe des abscisses, y = −(tan θ)x).
+
+### Mobiliser ses compétences (p.63)
+
+- **Situation 1** : ABC isocèle en A, BC = a, ABC^ = 2π/5 ; la bissectrice de ABC^ coupe [AC] en D. 1. ABD et BCD sont isocèles, AD = BC = a ;
+  2. a. AB = 2a cos(π/5), CD = 2a cos(2π/5) ; b. cos(π/5) − cos(2π/5) = 1/2 ; 3. BC = BD·cos(π/5) + CD·cos(2π/5), en déduire
+  cos(π/5)cos(2π/5) = 1/4 ; 4. cos(π/5), cos(2π/5) ; 5. longueurs des côtés du pentagone et du décagone réguliers inscrits dans un cercle de
+  rayon 2. CL : (1 + √5)/4, (√5 − 1)/4 ; √(10 − 2√5) ≈ 2,351 ; √5 − 1 ≈ 1,236.
+- **Situation 2** : α réel, A et B de 𝒞, (i⃗, OA⃗)^ ≡ α, (i⃗, OB⃗)^ ≡ α + π/2 [2π]. 1. coordonnées polaires de A ; 2. équation de Δ :
+  (cos α)x + (sin α)y = 1 ; 3. α ∈ ]0, π/2[ : a. coordonnées de E et F, intersections de Δ avec l'axe des abscisses et l'axe des ordonnées ;
+  b. l'aire de OEF vaut 1 si et seulement si α = π/4. [sic] Δ n'est pas définie dans l'énoncé : c'est la **tangente à 𝒞 en A** (figure).
+  CL : (1, mesure principale de (i⃗, OA⃗)) ; E(1/cos α, 0), F(0, 1/sin α) ; aire 1/sin 2α.
+
+### Exercices et problèmes (p.65–67) — 27 exercices
+
+- **Ex. 1** (p.65) : −√2/2 ≤ sin θ ≤ √3/2. 1. représenter les points de 𝒞 ; 2. résoudre dans ]−π, π] puis ]0, 2π]. CL : ]−π, −3π/4] ∪ [−π/4, π/3] ∪
+  [2π/3, π] ; ]0, π/3] ∪ [2π/3, 5π/4] ∪ [7π/4, 2π].
+- **Ex. 2** (p.65) : de même −1/2 ≤ cos θ ≤ √2/2. CL : [−2π/3, −π/4] ∪ [π/4, 2π/3] ; [π/4, 2π/3] ∪ [4π/3, 7π/4].
+- **Ex. 3** (p.65) : de même tan θ < √3. CL : ]−π, −2π/3[ ∪ ]−π/2, π/3[ ∪ ]π/2, π] ; ]0, π/3[ ∪ ]π/2, 4π/3[ ∪ ]3π/2, 2π].
+- **Ex. 4** (p.65) : représenter les M de coordonnées polaires (r, θ) : a. θ = 3π/4, r ∈ [2, 5] ; b. θ = −π/6, r ∈ [√2, 4] ; c. θ ∈ ]−π/2, π/3],
+  r = 4 ; d. θ ∈ ]π/4, 5π/6], r = √3. CL : deux segments, deux arcs de cercle. (« 1. » sans 2.)
+- **Ex. 5** (p.65) : ensemble des points de coordonnées polaires (1.) (r, −π/3), r > 0 ; 2. (4, θ), θ ∈ ]−π, π]. CL : demi-droite d'origine O (exclue) ;
+  cercle de centre O et de rayon 4.
+- **Ex. 6** (p.65) : coordonnées polaires de a. M(1, −√3) ; b. M(4, −4) ; c. M(3, 0) ; d. M(0, √2) ; e. M(√3, 1). CL : (2, −π/3) ; (4√2, −π/4) ;
+  (3, 0) ; (√2, π/2) ; (2, π/6).
+- **Ex. 7** (p.65) : carré OABC de centre S, A(1, √3), C(−√3, 1). 1. figure ; 2. coordonnées polaires de A, C, B, S. CL : (2, π/3) ; (2, 5π/6) ;
+  (2√2, 7π/12) ; (√2, 7π/12).
+- **Ex. 8** (p.65) : coordonnées polaires A(2, π/6), B(2√2, π/4), C(2√3, π/3), D(4, π/2), E(2√3, 2π/3), F(2√2, 3π/4), G(2, 5π/6). 1. placer ;
+  2. coordonnées cartésiennes ; 3. montrer qu'ils sont sur un même cercle, centre et rayon. CL : (√3, 1), (2, 2), (√3, 3), (0, 4), (−√3, 3), (−2, 2),
+  (−√3, 1) ; centre (0, 2), rayon 2.
+- **Ex. 9** (p.66) : A de coordonnées polaires (2, π/6), OB⃗ = −2OA⃗, OC⃗ = 3OA⃗. 1. placer ; 2. coordonnées polaires de B et C. CL : (4, −5π/6) ;
+  (6, π/6).
+- **Ex. 10** (p.66) : M(4, −π/5) en polaires. Coordonnées polaires de a. E, b. F, c. G symétriques de M par rapport à l'axe (O, i⃗), à l'axe (O, j⃗), à
+  O. CL : (4, π/5) ; (4, −4π/5) ; (4, 4π/5).
+- **Ex. 11** (p.66) : S(3, 0), T(3, 4π/7) en polaires, OSET losange. 1. coordonnées polaires de E ; 2. aire. CL : (6cos(2π/7), 2π/7) ;
+  9 sin(4π/7) ≈ 8,77.
+- **Ex. 12** (p.66) : A(2, π/4) et B « (5, −3π/2) » en polaires [sic : −3π/2 ∉ ]−π, π], lire **(5, π/2)**]. 1. placer ; 2. une mesure de (OA⃗, OB⃗) ;
+  3. coordonnées cartésiennes ; 4. AB. CL : π/4 ; A(√2, √2), B(0, 5) ; √(29 − 10√2) ≈ 3,85.
+- **Ex. 13** (p.66) : A(2, −π/6), B(5, 3π/4), C(1, π/2) en polaires. 1. a. coordonnées cartésiennes ; b. mesure principale de (AB⃗, AC⃗) à 10⁻² près ;
+  2. aire de ABC. CL : (√3, −1), (−5√2/2, 5√2/2), (0, 1) ; ≈ −0,15 ; (1/2)(5√2 + √3 − 5√6/2) ≈ 1,34.
+- **Ex. 14** (p.66) : ABCD losange, mesure principale de (AB⃗, AD⃗) négative, BAD^ obtus, sin BAD^ = 3/5. 1. sin(AB⃗, AD⃗)^ et cos(AB⃗, AD⃗)^ ; 2. en
+  déduire sin(BA⃗, BC⃗)^ et cos(BA⃗, BC⃗)^. CL : −3/5, −4/5 ; 3/5, 4/5.
+- **Ex. 15** (p.66) : (u⃗, v⃗)^ ≡ π/6, (u⃗, w⃗)^ ≡ π/12 [2π]. Cosinus et sinus de (u⃗, −v⃗) ; (u⃗, 3u⃗) ; (v⃗, w⃗) ; (−2w⃗, −5v⃗). CL : −√3/2, −1/2 ; 1, 0 ;
+  (√6 + √2)/4, −(√6 − √2)/4 ; (√6 + √2)/4, (√6 − √2)/4.
+- **Ex. 16** (p.66) : AB = 5, AC = 4, BAC^ = 2π/3. |dét(AB⃗, AC⃗)|. CL : 10√3.
+- **Ex. 17** (p.66) : quadrilatère ABCD (convexe sur la figure), diagonales sécantes en O, θ mesure en radians d'un des angles qu'elles forment.
+  1. aire S = (1/2)AC·BD·sin θ ; 2. à 10⁻¹ radian près, angles des diagonales d'un rectangle de longueur 8 et de largeur 6.
+  CL : sin θ = 24/25 ; ≈ 1,3 et 1,9.
+- **Ex. 18** (p.67) : 1. √3 cos x − sin x = 2cos(x + π/6) ; 2. résoudre dans ℝ √3 cos x − sin x = √2. CL : π/12 + 2kπ, −5π/12 + 2kπ.
+- **Ex. 19** (p.67) : 1. (cos x − sin x)² = 1 − sin 2x ; 2. x ∈ [0, π/2], cos x − sin x = √2/2 : a. sin 2x ; b. x. CL : 1/2 ; π/12 (5π/12 est à
+  écarter : cos x − sin x y est négatif).
+- **Ex. 20** (p.67) : x ∈ ]−π, π]. 1. sin x = sin(2π/7) et cos x < 0 ; 2. cos x = cos(4π/9) et sin x > 0. CL : 5π/7 ; 4π/9.
+- **Ex. 21** (p.67) : résoudre dans [0, 2π[ : a. cos x = −1/2 ; b. cos x = −cos(2x + π/3) ; c. cos x = cos 3x ; d. 2cos²x + 3cos x − 2 = 0.
+  CL : 2π/3, 4π/3 ; 2π/9, 2π/3, 8π/9, 14π/9 ; 0, π/2, π, 3π/2 ; π/3, 5π/3.
+- **Ex. 22** (p.67) : résoudre dans ]−π, π] : a. sin x = −√2/2 ; b. sin 2x = −1 ; c. sin 2x = −sin(x + π/3) ; d. sin 3x = cos(2x − π/6).
+  CL : −3π/4, −π/4 ; −π/4, 3π/4 ; −7π/9, −2π/3, −π/9, 5π/9 ; −2π/3, −4π/15, 2π/15, π/3, 8π/15, 14π/15.
+- **Ex. 23** (p.67) : résoudre dans ]−π/2, π/2[ puis dans ℝ : a. tan x = −√3 ; b. tan(x + π/2) = 1 ; c. tan x = −tan(x + π) − 2.
+  CL : −π/3 (+ kπ) ; −π/4 (+ kπ) ; −π/4 (+ kπ).
+- **Ex. 24** (p.67) : résoudre dans [0, 2π[ puis dans ℝ : a. cos x < 1/2 ; b. cos(x − π/3) > √2/2. CL : ]π/3, 5π/3[ ; ]π/12, 7π/12[ ; ajouter 2kπ
+  aux bornes dans ℝ.
+- **Ex. 25** (p.67) : résoudre dans ]−π, π] puis dans ℝ : a. sin x > −√2/2 ; b. sin(x − π/6) < 0 ; c. −1/2 < sin x < √3/2.
+  CL : ]−π, −3π/4[ ∪ ]−π/4, π], dans ℝ ]−π/4 + 2kπ, 5π/4 + 2kπ[ ; ]−5π/6, π/6[ (+ 2kπ) ; ]−π, −5π/6[ ∪ ]−π/6, π/3[ ∪ ]2π/3, π], dans ℝ
+  ]−π/6 + 2kπ, π/3 + 2kπ[ ∪ ]2π/3 + 2kπ, 7π/6 + 2kπ[.
+- **Ex. 26** (p.67) : A(x) = cos²x + cos²(x + « 2π/6 ») + cos²(x − 2π/3) [sic : lire **2π/3**] ; B(x) = sin²x + sin²(x + 2π/3) + sin²(x − 2π/3).
+  1. A(x) + B(x), A(x) − B(x) ; 2. en déduire A(x) et B(x). CL (version corrigée) : 3 et 0 ; 3/2 et 3/2.
+- **Ex. 27** (p.67) : cube ABCDA'B'C'D' d'arête 1, M ∈ [BD'], AMC^ = α (I milieu de [AC] sur la figure). 1. AMC isocèle en M,
+  sin(α/2) = √2/(2AM) ; 2. α est maximal lorsque M est le projeté orthogonal de A sur (BD') ; 3. en déduire que la valeur maximale vérifie
+  sin(α/2) = √3/2 ; la trouver. CL : AM = √6/3, α = 2π/3.
+
+**Avec l'ordinateur** (p.68) — Résolution géométrique de sin x + cos x = k (Cabri). Partie A : K(0, k), A(1, 0), B(0, 1), droite D_k parallèle à (AB)
+passant par K, coupant éventuellement 𝒞 en M₁ et M₂ ; comparer sin AOM₁^ + cos AOM₁^ à k ; justifier que x₀ est solution si et seulement si le
+point M₀ associé à x₀ est sur D_k. Partie B : équation équivalente à √2 sin(x + π/4) = k ; N tel que (OM₁⃗, ON⃗)^ ≡ π/4 [2π] (« image de M₁ par la
+rotation de centre O et d'angle π/4 ») ; comparer √2·y_N à k. Exemple affiché : 119,0°, valeur 0,39.
+
+**Math – culture** (p.69) — Tables de la trigonométrie : Al Khawarizmi (« IXème – Xème siècle »), premier mathématicien arabe à fournir des tables
+des sinus, améliorées par Nasreddine Al Tusi ; Habash Al-Hassib « inventa la tangente ». Copernic : triangle Soleil-Terre-Vénus rectangle en V,
+STV^ = 48°, SV = ST sin 48°, soit environ 0,74 fois la distance Terre-Soleil.
+
+### Notations et vocabulaire officiel
+
+Repère orthonormé direct (O, i⃗, j⃗), « l'axe (O, i⃗) » ; cercle trigonométrique ; cosinus, sinus, tangente **d'un réel** θ, puis d'un angle orienté
+(cos(u⃗, v⃗)^, sin(u⃗, v⃗)^) ; tan θ (jamais tg dans ce chapitre) ; « angles associés » ; coordonnées cartésiennes (x, y), **coordonnées polaires (r, θ)
+avec r > 0 et θ ∈ ]−π, π]** ; « formules de transformation » (addition et duplication) ; « lignes trigonométriques » (équations sin a = sin b,
+cos a = cos b, tan a = tan b) ; (E₀), (E₁) ; ensemble de solutions avec k ∈ ℤ ; dét(u⃗, v⃗) ; décimaux à point dans les énoncés.
+
+### Bornes de scope
+
+- ✅ INCLUS : cos, sin, tan d'un réel par le cercle trigonométrique ; valeurs remarquables ; parité, 2kπ, angles associés ; coordonnées polaires et
+  passage aux cartésiennes ; cos et sin d'un angle orienté par u⃗·v⃗ et dét ; dét = ab' − a'b ; aires de triangle et de parallélogramme par |dét| ;
+  addition et duplication pour cos et sin ; valeurs en π/12, π/8, π/5 ; c cos x + d sin x = √(c² + d²)cos(x − φ) ; équations sin, cos, tan dans un
+  intervalle ou dans ℝ ; sin(x + a) = α, cos(x + a) = α ; inéquations simples par lecture du cercle ; équation du second degré en cos x.
+- ⛔ EXCLU (non abordé ici) : formules pour tan(a ± b), tan 2a ; 1 + tan² comme formule de cours ; transformation de produit en somme et de somme en
+  produit ; cos 2a = 2cos²a − 1 = 1 − 2sin²a (non imprimées ; se déduisent de l'encadré et de cos² + sin² = 1) ; expressions en tan(a/2) ;
+  cotangente ; fonctions réciproques ; études de fonctions sin et cos (chapitre 8) ; exponentielle complexe, Moivre, Euler ; r négatif ou nul en
+  polaires ; rotation comme objet d'étude.
+
+### Notions pour le chapitre
+
+1. Cosinus et sinus d'un réel sur le cercle trigonométrique ; valeurs remarquables.
+2. Angles associés ; simplification d'expressions.
+3. Tangente d'un réel.
+4. Coordonnées polaires et coordonnées cartésiennes.
+5. Cosinus et sinus d'un angle orienté ; produit scalaire, déterminant, aires.
+6. Formules d'addition et de duplication ; transformation de c cos x + d sin x.
+7. Équations trigonométriques.
+8. Inéquations trigonométriques.
+
+### Lecture
+
+- Pages lues à l'image : p.49 à 69, 21 sur 21 (détails des p.50, 55, 56, 57, 64, 65, 67 relus agrandis) ; ex. 13, 21.b, 22.c, 22.d, 26 et act. 3
+  p.58 vérifiés numériquement.
+- Erreurs de la source : p.50 act. 2 « 2. » deux fois ; p.53 **act. 7 q.3 sans solution** ; p.53 figure de l'act. 8, axe des abscisses marqué j⃗ ;
+  p.54 « Dan le plan » ; p.55 act. 1 q.2 cos(3π/4) avec sin(−3π/4) ; p.56 « coordonnées polaire », figures superposées ; p.57 **dét = ab' − a'b', lire
+  ab' − a'b** ; p.60 **act. 2, cas c = −d + 2kπ oublié** ; p.62 **encadré : « sin x = α » pour cos x = α** ; p.62 act. 3 q.1 (E₁) pour (E₀) ; p.63 situation
+  2, Δ non définie ; p.64 **QCM 3, question absente** ; p.65 ex. 4 « 1. » sans 2, ex. 5 « 1. » absent ; p.66 **ex. 12, θ = −3π/2 hors de ]−π, π]** ; p.67
+  **ex. 26, 2π/6 pour 2π/3** ; p.67 « Montrer qu α » ; p.69 « les trois planètes » (le Soleil n'en est pas une).
+- Doutes : p.64 QCM 3, le déterminant est une conjecture (l'aire vaudrait √2/4, absente des options) ; p.50 act. 2, rayon et centre non précisés ;
+  p.69 dates et attributions historiques transcrites telles quelles, non vérifiées.
+
+## 2.14 Chapitre 14 — Nombres complexes (manuel 222334P00, p.70–87)
+
+**Page de garde (p.70)** — « Chapitre 4 — Nombres complexes » (chapitre 4 du tome 2). Citation :
+« Les mathématiques, science de l'éternel et de l'immuable, sont la science de l'irréel. » — Renan.
+
+**Plan du chapitre** : **Pour commencer** (p.71, act. 1–3) · **Cours** : **1. Définition et propriétés**
+(1.1 Définition et opérations sur les nombres complexes, p.72–74, act. 1–5 ; 1.2 Conjugué d'un nombre
+complexe, p.74, act. 1–2 ; 1.3 Equation z² = α, α ∈ ℝ, p.75, act. 1) · **2. Interprétation géométrique**
+(2.1 Affixe d'un point – Affixe d'un vecteur, p.75–77, act. 1–4 ; 2.2 Module d'un nombre complexe, p.77–78,
+act. 1–4 ; 2.3 Propriétés du module d'un nombre complexe, p.78–79, act. 1–3) · **3. Argument d'un nombre
+complexe non nul** (3.1 Définition, p.79, act. 1–2 ; 3.2 Ecriture trigonométrique d'un nombre complexe non nul,
+p.79–80, act. « 3 » ; 3.3 Propriétés de l'argument d'un nombre complexe non nul, p.80–81, act. 1–3) ·
+**Mobiliser ses compétences** (p.82, 1 situation) · **QCM – VRAI – FAUX** (p.83) · **Exercices et Problèmes**
+(p.84–85, 17 exercices) · **Avec l'ordinateur** (p.86) · **Math – culture** (p.87). Aucun exercice résolu ni
+démonstration rédigée dans ce chapitre.
+
+« CL » = complément du lecteur (résultats recalculés). Sauf mention contraire, « Le plan est muni d'un repère
+orthonormé direct (O, u⃗, v⃗). »
+
+### Pour commencer (p.71)
+
+- **Act. 1** : 𝔽 ensemble des nombres a + b√2, a et b entiers relatifs ; x = a + b√2 et x' = a' + b'√2 dans 𝔽.
+  1. x = x' si et seulement si a = a' et b = b' ; 2. « Peut-on affirmer que x + x' et x.x' appartiennent à 𝔽 ? »
+  CL : oui ; x.x' = (aa' + 2bb') + (ab' + a'b)√2 (√2 irrationnel pour la question 1).
+- **Act. 2** : 𝒞 cercle trigonométrique de centre O. 1. placer A, B, C de 𝒞 tels que (u⃗, OA⃗) ≡ 5π/6 [2π],
+  (u⃗, OB⃗) ≡ −π/3 [2π], (u⃗, OC⃗) ≡ 3π/4 [2π] ; 2. coordonnées cartésiennes.
+  CL : A(−√3/2, 1/2), B(1/2, −√3/2), C(−√2/2, √2/2).
+- **Act. 3** : A(√3, 1) ; B(0, −1) ; C(2, −2) ; D(−2, 2√3). 1. coordonnées polaires ; 2. placer.
+  CL : (2, π/6) ; (1, −π/2) ; (2√2, −π/4) ; (4, 2π/3).
+
+### Cours — Activités
+
+**1.1 Définition et opérations sur les nombres complexes**
+
+- **Act. 1** (p.72) : (E₁) x + 2 = 0 ; (E₂) x² − 2 = 0 ; (E₃) 2x² − 3x − 2 = 0 ; (E₄) x² + 1 = 0. Résoudre dans ℕ, dans ℤ,
+  dans ℚ et dans ℝ. Texte qui suit : « Soit a un réel strictement négatif. L'équation x² = a n'admet pas de solutions
+  réelles. Par contre, elle admet des solutions dans un ensemble contenant ℝ, appelé ensemble des nombres complexes
+  et noté ℂ. » CL : E₁ : −2 (à partir de ℤ) ; E₂ : ±√2 (dans ℝ seulement) ; E₃ : 2 (dans ℕ et ℤ), 2 et −1/2 (dans ℚ
+  et ℝ) ; E₄ : aucune solution dans ℝ.
+- **Act. 2** (p.73) : 1. z = 1 + 2i, z' = −3 + i ; écriture cartésienne de z + z' ; z − z' ; z × z' ; z + iz' ; z² − z'² ; −z³ ;
+  (−z')². 2. z = a + ib, z' = a' + ib' : a. vérifier zz' = aa' + i(ab' + a'b) − bb' ; b. en déduire ℜe(z × z') et ℑm(z × z').
+  CL : −2 + 3i ; 4 + i ; −5 − 5i ; −i ; −11 + 10i ; 11 + 2i ; 8 − 6i.
+- **Act. 3** (p.73) : 1. (1 + i)(1 − i), (1 + i)², (−1 + i)³ ; 2. a. i³, i⁴, i⁵, i⁶, i⁷, i⁸ ; b. iⁿ, n ∈ ℕ ; 3. écriture cartésienne de
+  −3 × i⁵⁸ et 6 × i²⁰⁰⁶ ; 4. de (i − √3)³ et (−1 + i)⁴.
+  CL : 2 ; 2i ; 2 + 2i ; −i, 1, i, −1, −i, 1 ; iⁿ = 1, i, −1, −i selon que n ≡ 0, 1, 2, 3 (mod 4) ; 3 et −6 ; 8i et −4.
+- **Act. 4** (p.73) : z = 1 − i, z' = −2 + i. 1. calculer (1 − i)(1 + i), en déduire 1/(1 − i) = 1/2 + i/2 ; 2. même procédé pour
+  1/z' ; 1/(z × z') ; 1/z² ; 1/z'² ; 3. z = a + ib non nul : a. vérifier 1/z = (a − ib)/(a² + b²) ; b. en déduire ℜe(1/z) et ℑm(1/z).
+  CL : −2/5 − i/5 ; −1/10 − (3/10)i ; i/2 ; 3/25 + (4/25)i.
+- **Act. 5** (p.74) : 1. (1 + i)(1 − i)⁻¹, (1 + i)⁻², (−1 + i)⁻³ ; 2. a. i⁻³, i⁻⁴, i⁻⁵, i⁻⁶, i⁻⁷, i⁻⁸ ; b. i⁻ⁿ, n ∈ ℕ ; 3. −3 × i⁻⁵² et
+  6 × i⁻³⁰⁰⁰ ; 4. (i − √3)⁻³ et (−1 + i)⁻⁴.
+  CL : i ; −i/2 ; 1/4 − i/4 ; i, 1, −i, −1, i, 1 ; i⁻ⁿ = 1, −i, −1, i selon n ≡ 0, 1, 2, 3 (mod 4) ; −3 et 6 ; −i/8 et −1/4.
+
+**1.2 Conjugué d'un nombre complexe**
+
+- **Act. 1** (p.74) : conjugués de 1 + 2i ; −√2 + 3i ; i ; i³. CL : 1 − 2i ; −√2 − 3i ; −i ; i (car i³ = −i).
+- **Act. 2** (p.74) : conjugués de (1 + i)²(−3 + 2i) ; 1/(2 − i) ; 2i/(1 + i) ; (5 − i)/(5 + i).
+  CL : (1 − i)²(−3 − 2i) = −4 + 6i ; 1/(2 + i) = 2/5 − i/5 ; −2i/(1 − i) = 1 − i ; (5 + i)/(5 − i) = 12/13 + (5/13)i.
+
+**1.3 Equation z² = α, α ∈ ℝ**
+
+- **Act. 1** (p.75) : 1. a. factoriser z² + 1 ; b. solutions dans ℂ de z² = −1 ; 2. résoudre dans ℂ z² = 2 et z² = −2.
+  CL : (z − i)(z + i) ; i et −i ; ±√2 ; ±i√2.
+
+**2.1 Affixe d'un point – Affixe d'un vecteur**
+
+- **Act. 1** (p.75) : 1. placer M(ℜe(z), ℑm(z)) pour z = 2, −3i, 1 − 2i, 3 + i, −1 + 3i ; 2. déterminer
+  E₁ = {M(ℜe(z), ℑm(z)) tels que ℑm(z) = 0} et E₂ = {M(ℜe(z), ℑm(z)) tels que ℜe(z) = 0}.
+  CL : E₁ axe des abscisses, E₂ axe des ordonnées.
+- **Act. 2** (p.76) : 1. placer A, B, C, D, E d'affixes z_A = 2, z_B = −3i, z_C = 1 − 2i, z_D = 3 + i, z_E = −1 + 3i ;
+  2. A', B', C', D', E' symétriques par rapport à (O, u⃗) ; 3. leurs affixes ; « Que remarque-t-on ? »
+  CL : 2 ; 3i ; 1 + 2i ; 3 − i ; −1 − 3i : ce sont les conjugués.
+- **Act. 3** (p.76) : à M d'affixe z = x + iy on associe M' d'affixe z' = x² + y² − x + 2y + i(−2x + y + 1).
+  1. ensemble des M tels que z' = z̄' (conjugué de z') ; 2. tels que z' = −z̄'.
+  CL : 1. droite y = 2x − 1 ; 2. x² + y² − x + 2y = 0, cercle de centre (1/2, −1) et de rayon √5/2.
+- **Act. 4** (p.76) : figure (quadrillage unité 1) : A(3, 2), B(−3, 3), C(−1, −3), D(4, −1) (lu sur la figure). 1. z_A, z_B, z_C, z_D ;
+  2. OM⃗ = AD⃗ : exprimer z_M à l'aide de z_A et z_D ; 3. a. montrer BC⃗ = 2AD⃗ ; b. vérifier z_C − z_B = 2(z_D − z_A).
+  CL : z_M = z_D − z_A = 1 − 3i ; z_C − z_B = 2 − 6i.
+
+**2.2 Module d'un nombre complexe**
+
+- **Act. 1** (p.77) : M d'affixe z = a + ib ; exprimer OM en fonction de a et b. CL : OM = √(a² + b²).
+- **Act. 2** (p.77) : A, B, C, D d'affixes −2 − i ; 2i ; −2i ; 2 + i. 1. « Quelle est la nature du quadrilatère ABCD ? » ;
+  2. BD, 2AC, AO. CL : AB⃗ = CD⃗ (affixe 2 + 3i), donc c'est **ABDC** qui est un parallélogramme, de centre O ; dans l'ordre
+  imprimé, ABCD est un quadrilatère croisé [sic, lire ABDC]. BD = √5, 2AC = 2√5, AO = √5.
+- **Act. 3** (p.77–78) : z_A = 1 ; z_B = 3 + 2i ; z_C = 4 − i√3 ; z_Ω = 3. 1. E : |z − 3| = 2 : a. A, B, C sont-ils dans E ? b. déterminer
+  E puis le tracer ; 2. F : |z − 1| = |z − 3 − 2i|, déterminer F puis le tracer.
+  CL : oui tous les trois ; E cercle de centre Ω et de rayon 2 ; F médiatrice de [AB], x + y = 3.
+- **Act. 4** (p.78) : E : |z| = 3. 1. déterminer et tracer E ; 2. A(−3, −4) : coordonnées du point M de E tel que AM soit maximale.
+  CL : cercle de centre O, rayon 3 ; M(9/5, 12/5), AM = 8.
+
+**2.3 Propriétés du module d'un nombre complexe**
+
+- **Act. 1** (p.78) : S tel que OS⃗ = OM⃗ + ON⃗. 1. condition suffisante sur O, M, N pour que ‖OS⃗‖ = ‖OM⃗‖ + ‖ON⃗‖ ;
+  2. montrer |z + z'| ≤ |z| + |z'| pour tous complexes. CL : OM⃗ et ON⃗ colinéaires de même sens (M et N sur une même
+  demi-droite d'origine O).
+- **Act. 2** (p.78) : z = a + ib, z' = a' + ib'. 1. module de λz, λ ∈ ℝ ; 2. module de zz' et de zⁿ, n entier naturel non nul ;
+  « 2. » [sic, lire 3.] z non nul : module de 1/z.
+- **Act. 3** (p.79) : modules de 2(1 + i)² ; (−2 + 3i)(2 − i) ; i⁶ ; (−√2 + i)³/(√2 − i)⁴. CL : 4 ; √65 ; 1 ; √3/3.
+
+**3.1 Définition (argument)**
+
+- **Act. 1** (p.79) : 1. [a.] z_A = −2, z_B = 3i, z_C = 1 + i, z_D = √3 − i : coordonnées polaires de A, B, C, D ; b. en déduire une nouvelle
+  écriture de z_A, z_B, z_C, z_D ; 2. M d'affixe non nulle z_M = a + ib, de coordonnées polaires (r, θ) : montrer
+  z_M = r(cosθ + i sinθ). Figure : M dans le deuxième quadrant, a et b reportés sur les axes, θ angle (u⃗, OM⃗).
+  CL : (2, π), (3, π/2), (√2, π/4), (2, −π/6).
+- **Act. 2** (p.79) : 1. ensemble des points M d'affixe non nulle z : arg(z) ≡ 0 [2π] ; ≡ π [2π] ; ≡ π/2 [2π] ; ≡ −π/2 [2π].
+  2. représenter E = {M(z) ∈ P / arg(z) ≡ 3π/4 [2π]} et F = {M(z) ∈ P / arg(z) ≡ −π/3 [2π]}.
+  CL : demi-axes ouverts d'origine O (O exclu) : abscisses positives, abscisses négatives, ordonnées positives, ordonnées
+  négatives ; E et F demi-droites d'origine O, privées de O.
+
+**3.2 Ecriture trigonométrique** — phrase introductive (p.79) : « Le théorème ci-dessous découle de la définition d'un argument
+et du module d'un nombre complexe, ainsi que des coordonnées polaires d'un point du plan orienté. »
+
+- **Act. 3** (p.80 ; numérotée 3 à la suite de 3.1) : 1. écriture trigonométrique de z₁ = −1 + i ; z₂ = √3 − i ; z₃ = 1 + i√3 ;
+  z₄ = 2 + 2i ; 2. coordonnées polaires de leurs images. CL : (√2, 3π/4) ; (2, −π/6) ; (2, π/3) ; (2√2, π/4).
+
+**3.3 Propriétés de l'argument**
+
+- **Act. 1** (p.80) : z = r(cosθ + i sinθ), z' = r'(cosθ' + i sinθ'). 1. a. écriture cartésienne de z × z' ; b. montrer
+  z × z' = rr'(cos(θ + θ') + i sin(θ + θ')) ; c. en déduire une écriture trigonométrique de z² ; 2. écriture trigonométrique de z/z'.
+- **Act. 2** (p.81) : z_A = (√6 − i√2)/2 ; z_B = 1 − i ; z_C = z_A/z_B. 1. écritures trigonométriques de z_A et z_B ; 2. de z_C ;
+  3. valeurs exactes de cos(π/12) et sin(π/12). CL : z_A : (√2, −π/6) ; z_B : (√2, −π/4) ; z_C : (1, π/12) ;
+  cos(π/12) = (√6 + √2)/4, sin(π/12) = (√6 − √2)/4.
+- **Act. 3** (p.81) : z_A = (√3 + i)/2. 1. module et argument ; 2. B image de A par la rotation de centre O et d'angle π/3 : a. z_B ;
+  b. affixe de B' symétrique de B par rapport à l'axe des abscisses ; 3. z_C = z_A × z_B : montrer que C est l'image de A par une
+  rotation à déterminer. CL : 1 et π/6 ; z_B = i ; −i ; rotation de centre O et d'angle π/2.
+
+### Cours — Encadrés (VERBATIM) — 18 encadrés
+
+> **Théroème [sic] et définition** (p.72) — « Il existe un ensemble appelé ensemble des nombres complexes, noté ℂ, vérifiant les
+> propriétés suivantes : 1. L'ensemble ℂ contient l'ensemble des nombres réels ℝ. 2. Il existe dans ℂ un élément noté i tel que
+> i² = –1. 3. L'ensemble ℂ est muni d'une addition et d'une multiplication, qui vérifient les mêmes propriétés que l'addition et la
+> multiplication dans ℝ. 4. Tout élément z de ℂ s'écrit de façon unique sous la forme a + ib, où a et b sont deux réels. »
+
+**Vocabulaire et notation** (p.72, hors encadré) — « L'écriture z = a + ib est appelée écriture cartésienne ou algébrique du nombre
+complexe z. Le réel a est appelé la partie réelle de z et est noté ℜe(z). Le réel b est appelé la partie imaginaire de z et est noté
+ℑm(z). Le nombre complexe z est appelé imaginaire pur si ℜe(z) = 0 et ℑm(z) ≠ 0. »
+
+> **Conséquences** (p.72) — « Soit z = a + ib et z' = a' + ib' deux nombres complexes tels que a, b, a', b' appartiennent à ℝ. Alors
+> • z = z', si et seulement si, a = a' et b = b'. • z = 0, si et seulement si, a = 0 et b = 0. • b = 0, si et seulement si, z
+> appartient à ℝ. »
+
+> **Propriété** (p.73) — « Soit z = a + ib et z' = a' + ib' deux nombres complexes tels que a, b, a', b' appartiennent à ℝ.
+> • ℜe(z + z') = ℜe(z) + ℜe(z') et ℑm(z + z') = ℑm(z) + ℑm(z'). • ℜe(−z) = −ℜe(z) et ℑm(−z) = −ℑm(z).
+> • ℜe(z × z') = aa' − bb' et ℑm(z × z') = ab' + a'b. »
+
+> **Propriété** (p.74) — « Soit z un nombre complexe non nul tel que z = a + ib, a, b appartenant à ℝ* [sic]. Alors
+> ℜe(1/z) = a/(a² + b²) et ℑm(1/z) = −b/(a² + b²). »
+
+[sic] : a et b n'ont pas à être tous deux non nuls ; lire « a, b appartenant à ℝ » (z ≠ 0 suffit).
+
+> **Définition** (p.74) — « Soit z un nombre complexe tel que z = a + ib, a, b appartenant à ℝ. On appelle conjugué de z et on note z̄
+> le nombre complexe z̄ = a − ib. »
+
+> **Propriétés** (p.74) — « • Pour tous nombres complexes z et z' et tout entier naturel non nul n, on a (z + z')‾ = z̄ + z̄' ;
+> (zz')‾ = z̄ × z̄' ; (zⁿ)‾ = z̄ⁿ. • Pour tout nombre complexe non nul z et tout entier naturel n, on a (1/z)‾ = 1/z̄ ;
+> (1/zⁿ)‾ = 1/z̄ⁿ. • z = −z̄ [sic], si et seulement si, z est réel. • z = −z̄, si et seulement si, z est imaginaire. »
+> (Le trait de conjugaison couvre toute l'expression ; il est noté ici ( )‾.)
+
+[sic] ERREUR À NE PAS REPRENDRE : le troisième point doit se lire « **z = z̄**, si et seulement si, z est réel ». Au quatrième,
+« imaginaire » inclut z = 0, alors que la définition de la p.72 exclut 0 des imaginaires purs : écrire « ℜe(z) = 0 » ou « z est nul
+ou imaginaire pur » (complément du lecteur).
+
+> **Théorème** (p.75) — « Pour tout réel α non nul, l'équation z² = α admet exactement deux solutions dans ℂ. Si α > 0, les solutions
+> dans ℂ de l'équation z² = α sont √α et −√α. Si α < 0, les solutions dans ℂ de l'équation z² = α sont i√|α| et −i√|α|. »
+
+> **Théorème** (p.75) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). A tout nombre complexe z = a + ib tel que a et b
+> appartiennent à ℝ, on associe un unique point M(a, b) du plan P. A tout point M(a, b) du plan P, on associe un unique nombre
+> complexe z = a + ib tel que a et b appartiennent à ℝ. »
+
+**Vocabulaire et notation** (p.75, hors encadré) — « Le plan est muni d'un repère orthonormé direct. 1. Le nombre complexe z = a + ib tel
+que a et b appartiennent à ℝ est appelé l'affixe du point M(a, b) et est noté Aff(M). Le point M de coordonnées (a, b) est appelé
+l'image du nombre complexe z = a + ib et est noté M(z). 2. Le plan muni d'un repère orthonormé direct est appelé plan complexe. »
+
+> **Propriété** (p.76) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). Soit z un nombre complexe d'image M. Alors l'image
+> de z̄ est le symétrique de M par rapport à l'axe (O, u⃗). »
+
+> **Définition** (p.76) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). Soit M et N deux points d'affixes respectives z_M et
+> z_N. Le nombre complexe z_N – z_M est appelé l'affixe du vecteur MN⃗ et est noté Aff(MN⃗). »
+
+> **Propriété** (p.77) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). Pour tous vecteurs u⃗ et v⃗ et pour tous réels α et β,
+> Aff(α.u⃗ + β.v⃗) = α × Aff(u⃗) + β × Aff(v⃗). »
+
+(Complément du lecteur : u⃗ et v⃗ désignent ici deux vecteurs quelconques, pas ceux du repère ; prendre d'autres lettres.)
+
+> **Définition** (p.77) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). Soit z un nombre complexe d'image M. On appelle
+> module de z, le réel positif noté |z| et défini par |z| = OM. »
+
+> **Propriétés** (p.77) — « • Pour tout nombre complexe z, |z| = 0, si et seulement si, z = 0. • Pour tous points M et N du plan complexe
+> d'affixes respectives z_M et z_N, |z_N − z_M| = MN. »
+
+> **Propriété** (p.78) — « Pour tous nombres complexes z et z' et tout réel λ, |z + z'| ≤ |z| + |z'| et |λz| = |λ||z|. »
+
+> **Propriétés** (p.78) — « • Pour tous nombres complexes z et z' et tout entier naturel non nul n, on a |zz'| = |z||z'| ; |zⁿ| = |z|ⁿ
+> et ℝ [sic, résidu de composition]. • Pour tout nombre complexe non nul z et tout entier naturel n, on a |1/z| = 1/|z| ;
+> |1/zⁿ| = 1/|z|ⁿ. »
+
+> **Définition** (p.79) — « Le plan est muni d'un repère orthonormé direct (O, u⃗, v⃗). Soit z un nombre complexe non nul et M son image. On
+> appelle argument de z et on note arg(z), toute mesure de l'angle orienté (u⃗, OM⃗). »
+
+> **Théorème** (p.80) — « Soit z un nombre complexe non nul et θ appartient à ℝ. Si arg(z) ≡ θ [2π], alors z = |z|(cosθ + i sinθ).
+> Réciproquement, si z = r(cosθ + i sinθ), r > 0, alors r = |z| et arg(z) ≡ θ [2π]. »
+
+**Vocabulaire** (p.80, hors encadré) — « Le plan est muni d'un repère orthonormé direct (O, i⃗, j⃗). L'écriture z = r(cosθ + i sinθ), r > 0 et
+θ ∈ ℝ est appelée écriture trigonométrique de z. La forme polaire de z est la donnée des coordonnées polaires de son image M, c'est à
+dire la donnée de |z| et de la mesure principale de (i⃗, OM⃗). »
+
+> **Propriété** (p.80) — « Soit z et z' deux nombres complexes non nuls d'écriture trigonométriques z = r(cosθ + i sinθ) et
+> z' = r'(cosθ' + i sinθ'). • z × z' = rr'(cos(θ + θ') + i sin(θ + θ')). • z² = r²(cos(2θ) + i sin(2θ)).
+> • z/z' = (r/r')(cos(θ − θ') + i sin(θ − θ')). »
+
+### QCM – VRAI – FAUX (p.83) — réponses = complément du lecteur
+
+**QCM** « Cocher la réponse exacte. »
+1. z = −3i + 2, z' = 1 + i. ℑm(z/z') = ☐ −3 ☐ −5/2 ☐ 2. → **−5/2** (z/z' = −1/2 − (5/2)i).
+2. A d'affixe z = √3 − i. OA = ☐ 2 ☐ √3 − 1 ☐ √3 + 1. → **2**.
+3. (u⃗, OM⃗) ≡ π/3 [2π], M d'affixe z. Un argument de −3z est ☐ −π ☐ −2π/3 ☐ −π/3. → **−2π/3** (π/3 + π = 4π/3 ≡ −2π/3).
+4. A d'affixe 1 + i, M point de la demi droite [AO) d'affixe z_M ≠ 0. ☐ arg(z_M) ≡ −π/2 [2π] ☐ arg(z_M) ≡ −3π/4 [2π]
+   ☐ arg(z_M) ≡ π/4 [2π]. → [sic] question mal posée : [AO) part de A et dépasse O, donc arg(z_M) vaut π/4 **ou** −3π/4.
+   Version juste : « demi-droite **[OA)** » → **π/4**. Ne pas reprendre tel quel.
+5. z_A = 1 + 2i, z_B = −2 − 4i. ☐ (OA⃗, OB⃗) ≡ 0 [2π] ☐ ≡ π/2 [2π] ☐ ≡ π [2π]. → **π** (z_B = −2z_A).
+
+**VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. »
+1. Soit a et b deux nombres complexes. Si z = a + ib alors a = ℜe(z) et b = ℑm(z). → **Faux** (a et b doivent être réels).
+2. |z| = |z'| si et seulement si z = z' ou z = −z'. → **Faux** (|1| = |i|).
+3. Si M d'affixe z est sur le cercle trigonométrique, M' d'affixe z² y est aussi. → **Vrai** (|z²| = |z|² = 1).
+4. Pour tout z non nul, les points d'affixes z et 1/z n'appartiennent pas à un même cercle. → **Faux** (si |z| = 1, ils sont tous
+   deux sur le cercle trigonométrique).
+5. Pour tout z non nul, arg(z²) est congru à (arg(z))² modulo 2π. → **Faux** (arg(z²) ≡ 2arg(z) [2π]).
+
+### Mobiliser ses compétences (p.82)
+
+- **Situation — Entiers de Gauss** : G ensemble des nombres complexes dont la partie réelle et la partie imaginaire sont deux entiers
+  relatifs ; pour α ∈ G, n(α) = |α|². 1. vérifier n(α) ∈ ℕ ; 2. résoudre dans G : a. n(α) = 1 ; b. n(α) = 2 ; c. n(α) = 3.
+  « Soit α et β deux éléments de G tels que β ≠ 0. On dit que β est un diviseur de α dans G, ou que α est un multiple de β dans G,
+  lorsque α/β appartient à G. » 3. a. si β divise α dans G, alors n(β) divise n(α) dans ℕ ; b. étudier la réciproque avec α = 5 + 3i et
+  β = 4 + i ; 4. tous les diviseurs dans G de 1, de 1 + i et de 1 − 2i.
+  CL : 2. {1, −1, i, −i} ; {1 + i, 1 − i, −1 + i, −1 − i} ; ∅. 3b. n(α) = 34, n(β) = 17 divise 34, mais α/β = (23 + 7i)/17 ∉ G :
+  réciproque fausse. 4. de 1 : ±1, ±i ; de 1 + i : ±1, ±i, 1 + i, 1 − i, −1 + i, −1 − i ; de 1 − 2i : ±1, ±i, 1 − 2i, −1 + 2i,
+  2 + i, −2 − i.
+
+### Exercices et Problèmes (p.84–85) — 17 exercices
+
+- **Ex. 1** : écriture cartésienne de (1 − i)(1 − 2i) ; (2 − i)² − (3 − 2i)(3 + 2i) ; (5 − i)/(2i) ; 2/(3i) − 3/(1 − i).
+  CL : −1 − 3i ; −10 − 4i ; −1/2 − (5/2)i ; −3/2 − (13/6)i.
+- **Ex. 2** : z = 1 − 3i, z' = −3 + 2i. 1. Z₁ = z × z' ; Z₂ = z² × z' ; Z₃ = (z − 2)/(z' + i) ; 2. Z₄ = z̄ × z' ; Z₅ = z² × z̄' ;
+  Z₆ = (z − 2)/(z̄' + i). CL : 3 + 11i ; 36 + 2i ; −1/3 + (2/3)i ; −9 − 7i ; 12 + 34i ; 3/5 + (4/5)i.
+- **Ex. 3** : 1. résoudre dans ℂ z² + 3 = 0 ; z² − 3z = 3(1 − z) − 6 ; z³ − 1 = z − 1 ; 2. a. vérifier z² − 2z + 4 = (z − 1)² + 3 ;
+  b. résoudre z² − 2z + 4 = 0. CL : ±i√3 ; ±i√3 ; 0, 1, −1 ; 1 + i√3 et 1 − i√3.
+- **Ex. 4** : z_A = −1 + i, z_B = −√2 i + √2. 1. placer A et B ; 2. O, A, B alignés. CL : z_B = −√2 z_A.
+- **Ex. 5** : M d'affixe z. 1. M' d'affixe z + 2i : image de M par une translation à déterminer ; 2. M'' d'affixe −3z : par une homothétie à
+  déterminer. CL : translation de vecteur 2v⃗ ; homothétie de centre O et de rapport −3.
+- **Ex. 6** : z_A = 1 + i, z_B = 3 + i, z_C = 1 − 2i. 1. a. |z_A − z_B|, |z_A − z_C|, |z_B − z_C| ; b. nature de ABC ; 2. I centre du cercle
+  circonscrit : écriture algébrique de z_I. CL : 2 ; 3 ; √13 ; rectangle en A ; z_I = 2 − i/2 (milieu de [BC]).
+- **Ex. 7** : a réel non nul, j = (−1 + i√3)/2 ; A, B, C d'affixes a, aj, aj². Montrer qu'ils sont les sommets d'un triangle équilatéral.
+  Figure pour a = 1 : cercle trigonométrique, A sur l'axe des abscisses, B en haut à gauche, C en bas à gauche. CL : côté |a|√3.
+- **Ex. 8** : ensemble des M(z) : a. |z − 3| = 2 ; b. |z − i| = 1 ; c. |z − i + 1| = 3 ; d. |z − 2 + i| = |z − 1| ; e. |z − 2i + 1| = |z + i|.
+  CL : cercles de centre (3, 0) rayon 2 ; (0, 1) rayon 1 ; (−1, 1) rayon 3 ; d. médiatrice de (2, −1) et (1, 0) : y = x − 2 ;
+  e. médiatrice de (−1, 2) et (0, −1) : x − 3y + 2 = 0.
+- **Ex. 9** : ensemble des M(z) tels que |(1 + i)z| = 3. CL : cercle de centre O, rayon 3/√2 = 3√2/2.
+- **Ex. 10** : A d'affixe 1 + i, w⃗ d'affixe 1 + 2i, M d'affixe z. Condition nécessaire et suffisante sur z pour que : a. M ∈ D passant par A
+  de vecteur directeur w⃗ ; b. M ∈ D' passant par A de vecteur normal w⃗ ; c. M à l'intersection de l'axe des abscisses avec D ; d. M sur la
+  tangente en A au cercle C de centre O et de rayon √2. CL (z = x + iy) : a. 2x − y − 1 = 0 ; b. x + 2y − 3 = 0 ; c. z = 1/2 ;
+  d. x + y − 2 = 0.
+- **Ex. 11** : figure : cercle trigonométrique et cinq points ; A dans le premier quadrant hors du disque, D son allure symétrique dans le
+  quatrième quadrant hors du disque, B dans le quatrième quadrant à l'intérieur, C dans le troisième à l'intérieur, E dans le deuxième à
+  l'intérieur. « L'affixe de l'un des points est l'inverse de celle de A. Quel est ce point ? » CL : **B** (module < 1 et argument opposé
+  à celui de A). Coordonnées approchées (lu sur la figure) : A(1,7 ; 1,5), B(0,3 ; −0,5), C(−0,5 ; −0,4), D(1,7 ; −1,5), E(−0,4 ; 0,3).
+- **Ex. 12** : écriture trigonométrique de (2i + 2√3)/(4 + 4i) ; (1 + i)²/(1 − i)³ ; (i/(1 − i))²⁰⁰⁶ ; −2(−1 + i√3)¹⁰⁰⁰⁰⁰ ;
+  cos(π/21) − i sin(π/21) ; sin(2π/11) + i cos(2π/11) ; 1 − i tan(π/15).
+  CL (module, argument) : (√2/2, −π/12) ; (√2/2, −3π/4) ; (1/2¹⁰⁰³, π/2) ; (2¹⁰⁰⁰⁰¹, −π/3) ; (1, −π/21) ; (1, 7π/22) ;
+  (1/cos(π/15), −π/15). Les puissances demandent zⁿ = rⁿ(cos nθ + i sin nθ), que l'encadré ne donne que pour n = 2 : à obtenir
+  de proche en proche (ou par iⁿ et des puissances simples).
+- **Ex. 13** : C cercle de centre O, rayon 2 ; A ∈ C, (u⃗, OA⃗) ≡ 3π/4 [2π], z affixe de A. 1. figure, avec B, C, D d'affixes iz, i²z,
+  i³z ; 2. écritures trigonométriques des quatre affixes ; 3. nature de ABCD. [la lettre C désigne le cercle et un point.]
+  CL : module 2, arguments 3π/4, −3π/4, −π/4, π/4 ; carré.
+- **Ex. 14** : z_M = i − √3, z_N = i z_M, z_P = z_M/z_N. 1. un argument de chacun ; 2. déterminer et tracer l'ensemble des H(z) :
+  a. arg(z) ≡ arg(z_M) [2π] ; b. arg(z) ≡ arg(z_N) [2π] ; c. arg(z) ≡ arg(z_P) [2π].
+  CL : 5π/6 ; 4π/3 ≡ −2π/3 ; −π/2 (z_P = −i) ; demi-droites [OM), [ON), [OP) privées de O.
+- **Ex. 15** : figure : M dans le quatrième quadrant, environ (2,3 ; −1) (lu sur la figure). Construire M'(z') : a. z' = z − 3i ;
+  b. z' = −2z + 1 ; c. z' = iz. CL : translation de vecteur −3v⃗ ; homothétie de centre O et rapport −2 suivie de la translation de
+  vecteur u⃗ ; rotation de centre O et d'angle π/2.
+- **Ex. 16** : z_A = 1 + i√3, z_B = 3 + i√3, z_C = 4, z_D = 3 − i√3, z_E = 1 − i√3. 1. a. écritures trigonométriques ; b. représenter ;
+  c. D et E images de B et A par la symétrie d'axe (O, u⃗) ; 2. aire du polygone OABCDE.
+  CL : (2, π/3), (2√3, π/6), (4, 0), (2√3, −π/6), (2, −π/3) ; aire 6√3.
+- **Ex. 17** : O, A, B distincts du plan orienté dans le sens direct, (OA⃗, OB⃗) ≡ π/3 [2π], OB = OA = 1. Carrés OPQA et OBRS tels que
+  (OA⃗, OP⃗) ≡ −π/2 [2π], (OB⃗, OS⃗) ≡ π/2 [2π]. 1. figure ; 2. repère orthonormé direct (O, OA⃗, OC⃗) : [a.] écritures cartésiennes des
+  affixes de O, A, C, B, Q, P, S ; b. écriture trigonométrique de l'affixe de R ; 3. position relative de (PB) et (QR).
+  [sic : C n'est pas défini avant d'apparaître dans le repère ; c'est le point tel que (O, OA⃗, OC⃗) soit orthonormé direct.]
+  CL : 0 ; 1 ; i ; 1/2 + i√3/2 ; 1 − i ; −i ; −√3/2 + i/2 ; z_R = z_B + z_S = √2(cos(7π/12) + i sin(7π/12)) ; (PB) et (QR) sont sécantes,
+  ni parallèles ni perpendiculaires (elles forment un angle de π/4).
+
+**Avec l'ordinateur** (p.86) — CABRI, coordonnées polaires en radian : illustrer le produit. Placer M₁(z₁) et M₂(z₂), afficher leurs
+coordonnées polaires, construire N sur [O, u⃗) avec ON = OM₁ × OM₂ (« Report de mesure »), calculer θ₁ + θ₂, puis M₃ image de N par la
+rotation de centre O et d'angle θ₁ + θ₂ : M₃ a pour affixe z₁ × z₂. « Utiliser ce procédé de construction pour donner la construction du
+point d'affixe z₁/z₂. » (Complément du lecteur : ON = OM₁/OM₂, angle θ₁ − θ₂.)
+
+**Math – culture** (p.87) — Jérôme Cardan (16ᵉ siècle) osait la racine carrée de −a, a positif ; Gauss : définition précise, l'épithète
+« complexes », l'écriture a + bi, l'interprétation géométrique (paternité : Argand). Gaston Julia : itération de f(z) = z² + c,
+z_{n+1} = z_n² + c ; images : ensemble de Julia « pour c ≈ 0,577 + 0,478i » et ensemble de Mandelbrot.
+
+### Notations et vocabulaire officiel
+
+ℂ ; i avec i² = −1 ; « écriture cartésienne ou algébrique » z = a + ib ; ℜe(z), ℑm(z) (lettres gothiques) ; « imaginaire pur » (0 exclu,
+p.72) ; conjugué z̄ ; (O, u⃗, v⃗) repère orthonormé direct ; affixe d'un point Aff(M) ou z_M ; image M(z) ; plan complexe ; affixe d'un vecteur
+Aff(MN⃗) ; module |z| ; arg(z) et congruence ≡ θ [2π] ; « écriture trigonométrique » z = r(cosθ + i sinθ), r > 0 ; « forme polaire » =
+(|z|, mesure principale). L'angle orienté est imprimé (u⃗, OM⃗) avec ou sans chapeau.
+
+### Bornes de scope
+
+- ✅ INCLUS : ℂ, égalité, somme, produit, inverse, quotient, puissances entières (dont iⁿ, n relatif) ; conjugué et propriétés ; z réel /
+  imaginaire pur par le conjugué ; z² = α (α réel) et équations qui s'y ramènent (forme canonique donnée ou factorisation simple) ; affixe
+  d'un point et d'un vecteur, alignement, parallélogramme, triangle par les modules ; module, inégalité triangulaire, distance MN ;
+  ensembles |z − z_A| = r, |z − z_A| = |z − z_B|, arg(z) ≡ θ [2π] ; argument, écriture trigonométrique ; produit, carré, quotient ; valeurs
+  exactes de cos(π/12), sin(π/12) ; z + b, kz, iz, multiplication par un complexe de module 1 comme rotation de centre O.
+- ⛔ EXCLU (non abordé, matière du Bac) : notation exponentielle e^{iθ} ; formule de Moivre nommée, formules d'Euler, linéarisation ; racines
+  n-ièmes, racines carrées d'un complexe non réel ; formule générale du second degré à coefficients complexes (et même la formule avec
+  discriminant négatif : seule la forme canonique sert, ex. 3) ; arg((z_C − z_A)/(z_B − z_A)) comme mesure d'angle (aucun encadré) ; affixe du
+  barycentre ou du milieu en formule encadrée ; écriture complexe générale d'une rotation ou d'une similitude ; polynômes de degré 3 de ℂ.
+
+### Notions pour le chapitre
+
+1. L'ensemble ℂ : i² = −1, écriture cartésienne, partie réelle, partie imaginaire, égalité.
+2. Opérations : somme, produit, inverse et quotient, puissances de i.
+3. Conjugué d'un nombre complexe et ses propriétés.
+4. Equation z² = α, α réel.
+5. Affixe d'un point et d'un vecteur ; plan complexe.
+6. Module : définition, distance, propriétés, ensembles de points.
+7. Argument et écriture trigonométrique d'un nombre complexe non nul.
+8. Argument d'un produit, d'un carré, d'un quotient ; applications.
+
+### Lecture
+
+- Pages lues à l'image : p.70 à 87, 18 sur 18 (figures des p.84 et 85 relues agrandies).
+- Erreurs de la source : p.72 « Théroème » ; p.74 a, b « appartenant à ℝ* » (lire ℝ) ; p.74 **« z = −z̄ si et seulement si z est réel »
+  (lire z = z̄)** ; p.77 act. 2, ABCD croisé (lire ABDC) ; p.78 act. 2, deux questions numérotées 2 ; p.78 « et ℝ » parasite dans l'encadré ;
+  p.79 act. 1, « a. » manquant ; p.80 repère (O, i⃗, j⃗) au lieu de (O, u⃗, v⃗) dans le vocabulaire ; p.83 **QCM 4, [AO) au lieu de [OA)** ;
+  p.83 « othonormé » ; p.85 ex. 17, C non défini et « a. » manquant.
+- Doutes : coordonnées des ex. 11 et 15 lues à l'œil ; p.87, valeur de c de l'ensemble de Julia (0,577 + 0,478i) peu compatible avec l'image
+  (signe moins probablement perdu) : ne pas la reprendre.
+
+## 2.15 Chapitre 15 — Vecteurs de l'espace (manuel 222334P00, p.88–107)
+
+**Page de garde (p.88)** — « Chapitre 5 — Vecteurs de l'espace » (chapitre 5 du tome 2). Citation : « L'imagination est
+plus importante que la connaissance. » — Einstein.
+
+**Plan du chapitre** : **Pour commencer** (p.89, act. 1–3) · **Cours** : **1. Vecteurs de l'espace** (p.90–91, act. 1–3) ·
+**2. Opérations sur les vecteurs de l'espace** (2.1 Addition des vecteurs, p.91–92, act. 1–2 ; 2.2 Multiplication d'un vecteur
+par un réel, p.92–93, act. 1–3) · **3. Vecteurs colinéaires – Repère cartésien d'une droite** (p.94, act. 1–3) ·
+**4. Combinaison linéaire – Repère cartésien d'un plan** (p.95–97, act. 1–10, le n° 5 manque) · **5. Bases – Repères
+cartésiens** (p.97–100, act. 1–6) · **6. Déterminant de trois vecteurs** (p.100–101, act. 1–7) · **QCM – VRAI – FAUX** (p.102) ·
+**Mobiliser ses compétences** (p.103, 2 situations) · **Exercices et problèmes** (p.104–106, 19 exercices) · **Avec
+l'ordinateur** (p.106) · **Math – culture** (p.107). Aucun exercice résolu ni démonstration rédigée.
+
+« CL » = complément du lecteur (résultats recalculés). ⚠️ Les cubes et parallélépipèdes ABCDEFGH du manuel ne sont pas tous
+dessinés pareil ; sauf indication contraire, ABCD et EFGH sont deux faces parallèles et AE⃗ = BF⃗ = CG⃗ = DH⃗.
+
+### Pour commencer (p.89)
+
+- **Act. 1** : tétraèdre ABCD ; I, J, K, L milieux de [BC], [BD], [AD], [AC] ; G centre de gravité de ABD. 1. IJKL est un
+  parallélogramme, de centre O ; 2. a. A, C, J, G coplanaires ; b. T symétrique de J par rapport à G : (LT) parallèle à (CG) et à
+  (OG) ; c. en déduire C, O, G alignés. Figure : tétraèdre, IJKL tracé, (CG) en pointillés.
+- **Act. 2** : tétraèdre ABCD ; I milieu de [AB], J milieu de [AC], K symétrique de D par rapport à A ; (KI) et (KJ) coupent le plan
+  (BCD) en M et N. 1. reproduire, construire M et N ; 2. (MN) // (BC).
+  CL : M ∈ [BD] avec BM⃗ = (1/3)BD⃗, N ∈ [CD] avec CN⃗ = (1/3)CD⃗, MN⃗ = (2/3)BC⃗.
+- **Act. 3** : triangle ABC, P distinct de A, B, C ; A', B', C' symétriques de P par rapport aux milieux de [BC], [CA], [AB]. 1. P dans le
+  plan (ABC) : (AA'), (BB'), (CC') concourantes ; 2. « En est-il de même lorsque P n'appartient pas au plan (ABC) ? »
+  CL : oui, [AA'], [BB'], [CC'] ont le même milieu dans tous les cas (diagonales d'un parallélépipède quand P ∉ (ABC)).
+
+### Cours — Activités
+
+**1. Vecteurs de l'espace** — « On désigne par ℰ l'ensemble des points de l'espace. »
+
+- **Act. 1** (p.90) : A, B, C, D, E, F tels que [AC] et [BD] aient le même milieu et [AF] et [BE] aient le même milieu. Montrer que [CE] et
+  [DF] ont le même milieu. 1. A, B, C, E coplanaires : a. les six points sont coplanaires ; b. conclure ; 2. A, B, C, E non coplanaires :
+  a. position relative des droites (CD) et (EF), des plans (CBF) et (ADE), des droites (CF) et (DE) ; b. conclure.
+  Figure : deux parallélogrammes ABCD et ABFE de côté commun [AB]. CL : toutes parallèles ; CDEF est un parallélogramme.
+- **Act. 2** (p.91) : cube ABCDEFGH ; I, J, K, L, M, N, O, P milieux de [AB], [BF], [EF], [AE], [CD], [CG], [GH], [DH]. 1. vecteurs égaux
+  à AB⃗, vecteurs égaux à BC⃗ ; 2. nature du solide IJKLMNOP. CL : DC⃗, EF⃗, HG⃗ ; AD⃗, EH⃗, FG⃗ (et IM⃗, JN⃗, KO⃗, LP⃗) ;
+  parallélépipède rectangle à bases carrées IJKL et MNOP.
+- **Act. 3** (p.91) : ABCDIJKL, CDEFKLMN et EFGHMNOP sont des parallélépipèdes (accolés, arêtes AI, BJ, CK, DL, EM, FN, GO, HP parallèles).
+  Déterminer R : a. FR⃗ = NL⃗ ; b. PR⃗ = OG⃗ ; c. JR⃗ = PH⃗ ; d. HR⃗ = IJ⃗. CL : a. R = D ; b. R = H ; c. R = B ; d. R = G.
+
+**2.1 Addition des vecteurs** — phrase de tête (p.91) : « Comme l'ensemble des vecteurs du plan, l'ensemble des vecteurs de l'espace est
+muni de deux opérations l'addition et la multiplication par un réel. »
+
+- **Act. 1** (p.92) : cube ABCDEFGH (face avant ABCD, EFGH derrière). 1. calculer AB⃗ + CG⃗ ; BF⃗ + HG⃗ ; EH⃗ + CB⃗ ; 2. AB⃗ + AE⃗ + FG⃗ ;
+  BF⃗ + BA⃗ + EH⃗ ; AB⃗ + GF⃗ + DH⃗. CL : AF⃗ ; AF⃗ ; 0⃗ ; AG⃗ ; BH⃗ ; DF⃗.
+- **Act. 2** (p.92) : ABCDEF prisme à base triangulaire (bases ABC et DEF). 1. a. AB⃗ + AD⃗ ; b. AE⃗ + BC⃗ ; 2. AG⃗ = AB⃗ + AC⃗ + AD⃗ : montrer
+  que G est le symétrique de D par rapport au milieu I de [EF]. CL : AE⃗ ; AF⃗ ; DG⃗ = DE⃗ + DF⃗ = 2DI⃗.
+
+**2.2 Multiplication d'un vecteur par un réel** — texte (p.92) : « Soit 𝒟 une droite de l'espace. De façon analogue au plan, la donnée de
+deux points distincts de 𝒟 permet de munir la droite d'un repère affine (A, B) de sorte qu'à tout point M de 𝒟, on associe un unique
+réel α, appelé abscisse de M dans le repère (A, B). »
+
+- **Act. 1** (p.93) : tétraèdre ABCD, construire M, P, I, G : AM⃗ = −(1/2)AB⃗ ; BP⃗ = (1/3)BD⃗ ; 2IC⃗ + CD⃗ = 0⃗ ; AG⃗ − 2GI⃗ = 0⃗.
+  CL : I milieu de [CD] ; G centre de gravité de ACD (AG⃗ = (2/3)AI⃗).
+- **Act. 2** (p.93) : simplifier 2(u⃗ − 3v⃗) + 3v⃗ − u⃗ ; √3(u⃗ + 3v⃗) − 3(√3 v⃗ − (1/√3)u⃗). CL : u⃗ − 3v⃗ ; 2√3 u⃗.
+- **Act. 3** (p.93) : tétraèdre ABCD ; G₁, G₂, G₃, G₄ centres de gravité de ABC, ACD, ABD, BCD. 1. a. G₁A⃗ + G₁B⃗ + G₁C⃗ ; b. DG₁⃗ à l'aide de
+  DA⃗, DB⃗, DC⃗ ; 2. DG₁⃗ + BG₂⃗ + CG₃⃗ + AG₄⃗ ; 3. a. G₁G₂⃗ à l'aide de BD⃗ ; b. G₂G₃⃗ à l'aide de BC⃗ ; c. G₃G₄⃗ à l'aide de AC⃗.
+  CL : 0⃗ ; (1/3)(DA⃗ + DB⃗ + DC⃗) ; 0⃗ ; (1/3)BD⃗ ; −(1/3)BC⃗ ; (1/3)AC⃗.
+
+**3. Vecteurs colinéaires – Repère cartésien d'une droite**
+
+- **Act. 1** (p.94) : A, u⃗ non nul, B tel que u⃗ = AB⃗. 1. ensemble des M tels que AM⃗ et u⃗ soient colinéaires ; 2. v⃗ non nul colinéaire à u⃗, C
+  distinct de A et B : ensemble des M tels que CM⃗ et v⃗ soient colinéaires. CL : (AB) ; la parallèle à (AB) passant par C.
+- **Act. 2** (p.94) : cube ABCDEFGH. 1. placer J : EJ⃗ = (3/4)AC⃗ et I : JI⃗ = EF⃗ ; 2. AK⃗ = 3AC⃗ + 4AB⃗ : montrer (EI) // (AK) ; 3. M, N tels que
+  EFIJABMN soit un parallélépipède : A, C, N alignés. CL : AK⃗ = 4EI⃗ ; AN⃗ = EJ⃗ = (3/4)AC⃗.
+- **Act. 3** (p.94) : tétraèdre ABCD, I milieu de [AB], J milieu de [AC], CE⃗ = (1/2)BC⃗, AF⃗ = DE⃗. 1. droite 𝒟(C, IJ⃗) ; 2. point O, intersection
+  de (IJ) et (AE) ; 3. droites 𝒟₁(O, DA⃗ + DE⃗), 𝒟₂(O, (1/2)BC⃗), 𝒟₃(E, DF⃗ − DA⃗).
+  CL : (BC) ; O milieu de [AE] (centre du parallélogramme ADEF) ; (DF) ; (IJ) ; (DE).
+
+**4. Combinaison linéaire – Repère cartésien d'un plan**
+
+- **Act. 1** (p.95) : tétraèdre ABCD ; placer M : 4MA⃗ = −3AB⃗ + AC⃗ ; N : −NA⃗ + NB⃗ + ND⃗ = 0⃗ ; P : 2PC⃗ + PB⃗ − PD⃗ = 0⃗.
+  CL : AM⃗ = (3/4)AB⃗ − (1/4)AC⃗ ; AN⃗ = AB⃗ + AD⃗ ; CP⃗ = (1/2)DB⃗.
+- **Act. 2** (p.95) : tétraèdre ABCD, I et J milieux de [AB] et [CD]. 1. 2IJ⃗ = AC⃗ + BD⃗ ; 2. IJ⃗ en fonction de AD⃗ et BC⃗.
+  CL : IJ⃗ = (1/2)(AD⃗ + BC⃗).
+- **Act. 3** (p.95) : e⃗ = 2u⃗ − 3v⃗, f⃗ = u⃗ + (1/2)v⃗, g⃗ = −u⃗ + 5v⃗. 1. calculer e⃗ + 2g⃗, puis v⃗ en fonction de e⃗ et g⃗ ; 2. « Calculer g⃗ = −u⃗ + 5v⃗ »
+  [sic : rappel de la donnée, il n'y a rien à calculer ; lire par exemple « Calculer 5e⃗ + 3g⃗ »], puis u⃗ en fonction de e⃗ et g⃗ ; 3. en déduire que f⃗
+  est combinaison linéaire de e⃗ et g⃗. CL : 7v⃗ ; v⃗ = (e⃗ + 2g⃗)/7 ; u⃗ = (5e⃗ + 3g⃗)/7 ; f⃗ = (11e⃗ + 8g⃗)/14.
+- **Act. 4** (p.95) : A, B, C non alignés, 𝒫 = (ABC). 1. M ∈ 𝒫 ; Δ parallèle à (AC) par M coupe (AB) en H, Δ' parallèle à (AB) par M coupe (AC)
+  en K : montrer qu'il existe un unique couple (x, y) tel que AM⃗ = xAB⃗ + yAC⃗ ; 2. AN⃗ = αAB⃗ + βAC⃗ : montrer N ∈ 𝒫.
+- **Act. 6** (p.96) : parallélépipède ABCDEFGH. 1. la famille est-elle liée ? a. {GH⃗, BE⃗, AE⃗} ; b. {EC⃗, EB⃗, FG⃗} ; c. {EC⃗, EB⃗, EH⃗} ;
+  d. {AG⃗, AB⃗, AF⃗} ; 2. déterminer 𝒫(E, EF⃗, HC⃗) et 𝒫'(D, AB⃗, GC⃗). CL : a. liée (BE⃗ = GH⃗ + AE⃗) ; b. liée (EC⃗ = EB⃗ + FG⃗) ; c. liée (FG⃗ = EH⃗) ;
+  d. non liée ; 𝒫 = (ABE), face ABFE ; 𝒫' = (DCG), face DCGH.
+- **Act. 7** (p.96) : O, A, B non alignés, C ≠ D. 1. (CD) // (OAB) : a. il existe un unique E de (OAB) tel que CD⃗ = OE⃗ ; b. {OA⃗, OB⃗, CD⃗} est
+  liée ; 2. réciproque ; 3. A ≠ B, u⃗, v⃗, w⃗ non nuls, v⃗ et w⃗ non colinéaires : 𝒟(A, u⃗) // 𝒫(B, v⃗, w⃗) si et seulement si {u⃗, v⃗, w⃗} est liée.
+- **Act. 8** (p.97) : démontrer la propriété sur les plans parallèles 𝒫(A, u⃗, v⃗) et 𝒫'(B, u'⃗, v'⃗) (encadré ci-dessous).
+- **Act. 9** (p.97) : parallélépipède ABCDEFGH : (ACF) // (DEG). CL : AF⃗ = DG⃗, CF⃗ = DE⃗.
+- **Act. 10** (p.97) : pyramide SABCD, base parallélogramme ; I, J, K, L milieux de [SA], [SB], [SC], [SD] (lu sur la figure). 1. (IK) // (ABC) ;
+  2. 𝒫(L, AC⃗, JK⃗) // (ABC) ; 3. vecteur directeur de la droite passant par S et parallèle à l'intersection de (CIL) et (AJK).
+  CL : BC⃗ (ou AD⃗) : les deux plans contiennent la direction de (AD) // (BC).
+
+**5. Bases – Repères cartésiens**
+
+- **Act. 1** (p.97) : cube ABCDEFGH, O centre de EFGH, I milieu de [BF]. Famille liée ? 1. {AB⃗, AD⃗, AE⃗} ; 2. {OI⃗, OD⃗, OF⃗} ; 3. {OI⃗, OD⃗, OE⃗}.
+  CL : 1. non ; 2. oui (O, I, D, F dans le plan (BDH) ; OD⃗ = 2OI⃗ − 3OF⃗) ; 3. non.
+- **Act. 2** (p.98) : O, I, J, K non coplanaires, M quelconque ; Δ passant par M parallèle à (OK), 𝒫 passant par M parallèle à (OIJ). 1. a. Δ coupe
+  (OIJ) en H ; b. (OK) coupe 𝒫 en T ; c. existence d'un unique (x, y, z) tel que OM⃗ = x i⃗ + y j⃗ + z k⃗ ; 2. triplet pour a. M = O ; b. M = I ;
+  c. M = J ; d. M = K ; e. M milieu de [JK] ; f. M symétrique de I par rapport à J ; 3. i⃗ = OI⃗, j⃗ = OJ⃗, k⃗ = OK⃗, u⃗ quelconque : existence et unicité
+  du triplet. Encart bleu : « Le point H est le projeté de M sur le plan (OIJ) parallèlement à la droite (OK). Le point T est le projeté de M
+  sur la droite (OK) parallèlement au plan (OIJ). »
+  CL : (0,0,0) ; (1,0,0) ; (0,1,0) ; (0,0,1) ; (0, 1/2, 1/2) ; (−1, 2, 0).
+- **Act. 3** (p.99) : ABCDMNPQ cube formé de huit petits cubes identiques, repère (O, OI⃗, OJ⃗, OK⃗), O centre du cube, I vers l'avant (centre de la
+  face ABNM), J vers la droite (centre de BCPN), K vers le haut (centre de MNPQ). 1. coordonnées de A, B, Q, R, S, T (R milieu de [NP], S milieu
+  de [AD], T milieu de [QP], lu sur la figure) ; 2. points L(1, 1, 1), X(0, −1, 1), Y(−1, 0, −1), Z(1, −1, 0).
+  CL : A(1, −1, −1), B(1, 1, −1), Q(−1, −1, 1), R(0, 1, 1), S(0, −1, −1), T(−1, 0, 1) ; L = N, X milieu de [MQ], Y milieu de [DC], Z = E milieu
+  de [AM]. [sic : la lettre G désigne deux points de la figure, milieu de [DC] et milieu de [CP].]
+- **Act. 4** (p.99) : u⃗(a, b, c), v⃗(a', b', c') dans la base (i⃗, j⃗, k⃗) : composantes de u⃗ + v⃗ et de αu⃗.
+- **Act. 5** (p.99) : 1. a. composantes de MN⃗, M(x, y, z), N(x', y', z') ; b. coordonnées du milieu I de [MN] ; 2. A(2, −1, 1/2) : a. B tel que
+  AB⃗(−1, 2, 1) ; b. placer A et B ; c. I milieu de [OA], J tel que IJ⃗ = OI⃗ + AB⃗. Encart bleu : « Le milieu de [MN] a pour coordonnées
+  ((x + x')/2, (y + y')/2, (z + z')/2). » CL : B(1, 1, 3/2) ; I(1, −1/2, 1/4) ; J(1, 1, 3/2), donc J = B.
+- **Act. 6** (p.100) : cube de centre O, I, J, K, L, S, T centres des faces. Dans cette figure E, H, G, F sont sous A, B, C, D respectivement
+  (**AE⃗ = BH⃗ = CG⃗ = DF⃗**, convention différente) ; I centre de ABHE, J de BCGH, K de CDFG, L de ADFE, S de ABCD, T de EFGH (lu sur la
+  figure). 1. repère (A, AB⃗, AD⃗, AE⃗) : a. coordonnées de O, I, J, K, L, S, T ; b. O milieu de [ST] ; c. IJKL parallélogramme de centre O ;
+  2. repère (I, IJ⃗, IL⃗, IS⃗) : coordonnées de K, T, O. CL : O(½, ½, ½), I(½, 0, ½), J(1, ½, ½), K(½, 1, ½), L(0, ½, ½), S(½, ½, 0), T(½, ½, 1) ;
+  K(1, 1, 0), O(½, ½, 0), T(1, 1, −1).
+
+**6. Déterminant de trois vecteurs**
+
+- **Act. 1** (p.100) : 1. det_ℬ(i⃗, j⃗, k⃗) ; 2. det_ℬ(r⃗, s⃗, t⃗) avec r⃗(1, −1, 2), s⃗(0, 2, 1), t⃗(1, 1, 1). CL : 1 ; −4.
+- **Act. 2** (p.100) : cube ABCDEFGH (face avant ABCD). 1. a. AB⃗, AD⃗, AE⃗ forment-ils une base ? b. leurs composantes dans ℬ = (BC⃗, BA⃗, BF⃗) ;
+  c. det_ℬ(AB⃗, AD⃗, AE⃗) ; 2. mêmes questions pour AF⃗, DH⃗, EF⃗. CL : oui ; (0, −1, 0), (1, 0, 0), (0, 0, 1) ; déterminant 1. AF⃗(0, −1, 1),
+  DH⃗(0, 0, 1), EF⃗(0, −1, 0) ; déterminant 0, ce n'est pas une base.
+- **Act. 3** (p.101) : ℬ = (i⃗, j⃗, k⃗) base ; e⃗ = i⃗ + j⃗, f⃗ = i⃗ + k⃗, g⃗ = k⃗ + j⃗. 1. montrer que (e⃗, f⃗, k⃗) [sic, g⃗ défini mais inutilisé : lire
+  (e⃗, f⃗, g⃗)] est une base ℬ' ; 2. composantes de i⃗, j⃗, k⃗ dans ℬ'. CL avec (e⃗, f⃗, g⃗) : déterminant −2 ; i⃗ = ½(e⃗ + f⃗ − g⃗),
+  j⃗ = ½(e⃗ − f⃗ + g⃗), k⃗ = ½(−e⃗ + f⃗ + g⃗). Avec (e⃗, f⃗, k⃗) tel qu'imprimé : déterminant −1 ; i⃗ = f⃗ − k⃗, j⃗ = e⃗ − f⃗ + k⃗.
+- **Act. 4** (p.101) : A(1, 2, 0), B(0, −1, 1), C(−1, 0, 2), D(1, 0, 0) : montrer qu'ils sont coplanaires.
+  CL : AB⃗(−1, −3, 1), AC⃗(−2, −2, 2), AD⃗(0, −2, 0), déterminant 0.
+- **Act. 5** (p.101) : cube d'arête 1 ; EP⃗ = (1/3)EH⃗, AQ⃗ = (1/3)AC⃗ ; I milieu de [AE], J de [PQ], K centre de CDHG ; repère (A, AB⃗, AD⃗, AE⃗).
+  1. coordonnées de I, J, K ; alignement ; 2. J, Q, K, H coplanaires ? 3. I, P, Q, K coplanaires ?
+  CL : I(0, 0, ½), J(1/6, 1/3, ½), K(½, 1, ½), IK⃗ = 3IJ⃗ ; non (déterminant −1/9) ; oui ((IK) et (PQ) sécantes en J).
+- **Act. 6** (p.101) : tétraèdre régulier ABCD ; CE⃗ = (1/2)BC⃗, AF⃗ = DE⃗. 1. I, J milieux de [AB], [AC] : nature de ECIJ et ADEF ; 2. avec une base
+  adéquate, DI⃗, DJ⃗, DF⃗ linéairement dépendants. CL : deux parallélogrammes ; dans (DA⃗, DB⃗, DC⃗) : DF⃗ = 3DJ⃗ − DI⃗.
+- **Act. 7** (p.101) : tétraèdre ABCD, DA = 3, DB = 2, DC = 4 ; M ∈ [DA], N ∈ [DB], P ∈ [DC], DM = DN = DP = 1 ; repère (D, DM⃗, DN⃗, DP⃗).
+  1. coordonnées de A, B, C ; 2. I, J milieux de [AB], [CD], BL⃗ = (2/3)BC⃗ : I, J, M, L coplanaires ?
+  CL : A(3, 0, 0), B(0, 2, 0), C(0, 0, 4) ; I(3/2, 1, 0), J(0, 0, 2), L(0, 2/3, 8/3), M(1, 0, 0) ; oui (déterminant 0).
+
+### Cours — Encadrés (VERBATIM) — 24 encadrés
+
+(ℰ : ensemble des points de l'espace ; W, imprimé en capitale ronde grasse 𝒲 : ensemble des vecteurs de l'espace.)
+
+> **Définition** (p.90) — « • Lorsque deux bipoints (A, B) et (C, D) sont tels que [AC] et [BD] ont le même milieu, alors ces bipoints
+> représentent un même vecteur de l'espace, noté AB⃗ ou DC⃗. • Les bipoints (M, M) où M est un point quelconque de l'espace représentent le
+> vecteur nul, noté 0⃗. • L'ensemble des vecteurs de l'espace est noté W. »
+
+[sic] : les bipoints sont **(A, B) et (D, C)** (c'est bien DC⃗ qui est égal à AB⃗, comme la suite de la phrase le dit).
+
+> **Conséquence** (p.90) — « Soit A, B, C et D quatre points de ℰ tels que A, B et C ne soient pas alignés. Alors AB⃗ = DC⃗, si et seulement si,
+> ABCD est un parallélogramme. »
+
+> **Définition** (p.90) — « On appelle norme d'un vecteur u⃗ et on note ‖u⃗‖, le réel positif défini par ‖u⃗‖ = AB, où A et B sont deux points
+> quelconques tels que u⃗ = AB⃗. »
+
+> **Théorème** (p.91) — « Soit O un point de ℰ. Pour tout vecteur u⃗ de W il existe un unique point M de ℰ tel que OM⃗ = u⃗. »
+
+> **Définition** (p.91) — « Soient O un point de ℰ, u⃗ et v⃗ deux vecteurs de W. Soit A, B et C les points de ℰ tels que u⃗ = OA⃗, v⃗ = OB⃗ et [OC] et
+> [AB] ont le même milieu. On appelle vecteur somme de u⃗ et v⃗, le vecteur w⃗ = OC⃗. On note u⃗ + v⃗ = w⃗. »
+
+> **Conséquence** (p.91) — « Pour tous points A, B et C de ℰ, AB⃗ + BC⃗ = AC⃗ (Relation de Chasles). Soit A, B, C et D quatre points de ℰ tels que
+> A, B et C ne sont pas alignés. Alors ABCD est un parallélogramme, si et seulement si, AB⃗ + AD⃗ = AC⃗. »
+
+> **Propriétés** (p.92) — « • Pour tous vecteurs u⃗, v⃗ et w⃗ de W. u⃗ + v⃗ = v⃗ + u⃗, u⃗ + 0⃗ = u⃗, (u⃗ + v⃗) + w⃗ = u⃗ + (v⃗ + w⃗). • Pour tout vecteur u⃗
+> de l'espace, il existe un unique vecteur v⃗ de l'espace tel que u⃗ + v⃗ = 0⃗. Le vecteur v⃗ tel que u⃗ + v⃗ = 0⃗ s'appelle vecteur opposé de u⃗ et se
+> note –u⃗. »
+
+**Notation** (p.92, hors encadré) — « Soit A et B deux points de l'espace. L'opposé du vecteur AB⃗ est noté BA⃗. »
+
+> **Définition** (p.93) — « • Soient O un point de ℰ, u⃗ un vecteur non nul de l'espace et α un réel. Soit A le point de ℰ tel que u⃗ = OA⃗ et M le point de
+> la droite (OA) d'abscisse α dans le repère (O, A). On appelle vecteur produit de u⃗ par α et on note αu⃗ le vecteur w⃗ tel que w⃗ = OM⃗. α0⃗ = 0⃗. »
+
+> **Conséquence** (p.93) — « Soit A, B deux points distincts, α un réel et M un point de l'espace. Alors AM⃗ = αAB⃗, si et seulement si, les points A, M
+> et B sont alignés et M a pour abscisse α dans le repère (A, B). »
+
+> **Propriétés** (p.93) — « Pour tous vecteurs u⃗ et v⃗ de l'espace et pour tous réels α et β, • (α + β)u⃗ = αu⃗ + βu⃗, α(βu⃗) = (α.β)u⃗ et
+> α(u⃗ + v⃗) = αu⃗ + αv⃗. • 1u⃗ = u⃗ et (−1)u⃗ = −u⃗. • (−α)u⃗ = −(αu⃗). • αu⃗ = 0⃗, si et seulement si, u⃗ = 0⃗ ou α = 0. »
+
+> **Définition** (p.94) — « Deux vecteurs de l'espace sont dits colinéaires si l'un est le produit de l'autre par un réel. »
+
+> **Théorème** (p.94) — « Soit A un point de l'espace et u⃗ un vecteur non nul. L'ensemble des points M tels que AM⃗ et u⃗ soient colinéaires est une
+> droite, appelée droite passant par A et de vecteur directeur u⃗. Le couple (A, u⃗) est appelé repère cartésien de la droite 𝒟(A, u⃗). De plus, M
+> appartient à 𝒟(A, u⃗), si et seulement si, il existe un unique réel α tel que AM⃗ = αu⃗. »
+
+> **Conséquence** (p.94) — « Soit A et B deux points de l'espace, u⃗ et v⃗ deux vecteurs non nuls. Alors 𝒟(A, u⃗) est parallèle à 𝒟(B, v⃗), si et
+> seulement si, les vecteurs u⃗ et v⃗ sont colinéaires. »
+
+> **Définition** (p.95) — « Soient u⃗, v⃗ et w⃗ trois vecteurs de W. On dit que w⃗ est une combinaison linéaire de u⃗ et v⃗, s'il existe deux réels α et β
+> tels que w⃗ = αu⃗ + βv⃗. Lorsque l'un des vecteurs u⃗, v⃗ et w⃗ est une combinaison linéaire des deux autres, on dit que les vecteurs u⃗, v⃗ et w⃗ sont
+> linéairement dépendants ou encore que la famille {u⃗, v⃗, w⃗} est liée. »
+
+> **Théorème** (p.96) — « Soit A un point de l'espace et u⃗ et v⃗ deux vecteurs non colinéaires. L'ensemble des points M tels que AM⃗ soit combinaison
+> linéaire de u⃗ et v⃗ est un plan, appelé plan passant par A et de vecteurs directeurs u⃗ et v⃗. Le triplet (A, u⃗, v⃗) est appelé repère cartésien du
+> plan 𝒫(A, u⃗, v⃗). Un point M appartient au plan 𝒫(A, u⃗, v⃗), si et seulement si, il existe un unique couple de réels (x, y) tel que
+> AM⃗ = xu⃗ + yv⃗. »
+
+> **Conséquence** (p.96) — « Soient O, A, B et C quatre points de E. O, A, B et C sont coplanaires, si et seulement si, {OA⃗, OB⃗, OC⃗} est liée. »
+> (Figure dans l'encadré : trois vecteurs OA⃗, OB⃗, OC⃗ dans un plan.)
+
+> **Propriété** (p.96) — « Soit A et B deux points distincts de ℰ et u⃗, v⃗ et w⃗ trois vecteurs non nuls tels que v⃗ et w⃗ soient non colinéaires. Alors
+> la droite 𝒟(A, u⃗) est parallèle au plan 𝒫(B, v⃗, w⃗), si et seulement si, la famille {u⃗, v⃗, w⃗} est liée. »
+
+> **Propriété** (p.97) — « Soit A et B deux points distincts de ℰ, u⃗ et v⃗ deux vecteurs non colinéaires et u'⃗ et v'⃗ deux vecteurs non colinéaires.
+> Alors 𝒫(A, u⃗, v⃗) et 𝒫'(B, u'⃗, v'⃗) sont parallèles, si et seulement si, {u⃗, v⃗, u'⃗} et {u⃗, v⃗, v'⃗} sont liées. »
+
+> **Définition** (p.97) — « Soient i⃗, j⃗ et k⃗ trois vecteurs de W. Le triplet (i⃗, j⃗, k⃗) est une base de W, si la famille {i⃗, j⃗, k⃗} n'est pas liée. Soit
+> O un point de ℰ. On dit que (O, i⃗, j⃗, k⃗) est un repère cartésien de ℰ si (i⃗, j⃗, k⃗) est une base de W. »
+
+**Vocabulaire** (p.98, hors encadré) — « Lorsque la famille de vecteurs {u⃗, v⃗, w⃗} n'est pas liée, on dit que c'est une famille libre. »
+
+> **Conséquence** (p.98) — « Soient A, B, C et D quatre points de ℰ. Le triplet (AB⃗, AC⃗, AD⃗) est une base de W, si et seulement si, les points A, B, C
+> et D ne sont pas coplanaires. »
+
+> **Théorème** (p.98) — « Soit O un point de E et (i⃗, j⃗, k⃗) est une base de W. • Pour tout vecteur u⃗ de W il existe un unique triplet (x, y, z) de réels
+> tel que u⃗ = xi⃗ + yj⃗ + zk⃗. Le triplet (x, y, z) s'appelle le triplet de composantes du vecteur u⃗ dans la base (i⃗, j⃗, k⃗) et on note u⃗(x, y, z)
+> [imprimé en colonne]. • Pour tout point M de l'espace il existe un unique triplet (x, y, z) de réels tel que OM⃗ = xi⃗ + yj⃗ + zk⃗. Le triplet
+> (x, y, z) s'appelle le triplet de coordonnées du point M dans le repère (O, i⃗, j⃗, k⃗). »
+
+**Vocabulaire** (p.99, hors encadré) — « Si (x, y, z) est le triplet des coordonnées de M dans le repère (O, i⃗, j⃗, k⃗), alors x s'appelle l'abscisse de M
+dans ce repère et (O, i⃗) est l'axe des abscisses. y s'appelle l'ordonnée de M dans ce repère et (O, j⃗) est l'axe des ordonnées. z s'appelle la côte
+[sic, lire cote] de M dans ce repère et (O, j⃗) [sic, lire (O, k⃗)] est l'axe des côtes [sic, lire cotes]. »
+
+> **Encadré** (p.99, sans titre) — « Soit (i⃗, j⃗, k⃗) une base de W. Soit u⃗(a, b, c), v⃗(a', b', c') deux vecteurs de W, α et β deux réels. Les composantes de
+> αu⃗ + βv⃗ dans la base (i⃗, j⃗, k⃗) sont (αa + βa', αb + βb', αc + βc'). » [triplets imprimés en colonne]
+
+> **Définition** (p.100) — « Soit ℬ = (i⃗, j⃗, k⃗) une base de W et (u⃗, v⃗, w⃗) un triplet de vecteurs de W tels que u⃗(a, b, c), v⃗(a', b', c') et
+> w⃗(a'', b'', c''). On appelle déterminant de (u⃗, v⃗, w⃗) dans la base ℬ, et on note det_ℬ(u⃗, v⃗, w⃗) = | a a' a'' ; b b' b'' ; c c' c'' | [tableau 3 × 3,
+> un vecteur par colonne] le réel a(b'c'' − c'b'') − b(a'c'' − c'a'') + c(a'b'' − b'a''). »
+
+> **Théorème (admis)** (p.101) — « Un triplet de vecteurs de W forme une base, si et seulement si, son déterminant relativement à une base quelconque de W
+> est différent de 0. »
+
+### QCM – VRAI – FAUX (p.102) — réponses = complément du lecteur
+
+Figure : OIQPNMRS parallélépipède, J milieu de l'arête [ON], O milieu de [KP], (KR) coupe le plan (IOJ) en T ; repère (O, OI⃗, OJ⃗, OK⃗).
+CL : I(1, 0, 0), N(0, 2, 0), M(1, 2, 0), P(0, 0, −1), Q(1, 0, −1), R(1, 2, −1), S(0, 2, −1), T(1/2, 1, 0).
+
+**QCM** « Cocher la réponse exacte. »
+1. ☐ OK⃗ = OP⃗ ☐ KO⃗ = MR⃗ ☐ SJ⃗ = −(1/2)RI⃗. → **KO⃗ = MR⃗**.
+2. ☐ {OT⃗, OJ⃗, OS⃗} est liée ☐ {MR⃗, KO⃗, KR⃗} est liée ☐ {OT⃗, OP⃗, OS⃗} est liée. → **{MR⃗, KO⃗, KR⃗}**.
+3. ☐ M(1, 2, 0) ☐ R(1, 1, −1) ☐ T(1/2, 1/2, 0). → **M(1, 2, 0)**.
+4. ☐ OS⃗(0, 2, −1) ☐ NO⃗(0, 2, 0) ☐ MR⃗(0, 0, 1). → **OS⃗(0, 2, −1)**.
+5. ☐ det_ℬ(OM⃗, IQ⃗, RT⃗) ≠ 0 ☐ det_ℬ(TJ⃗, RS⃗, OP⃗) ≠ 0 ☐ det_ℬ(MN⃗, IQ⃗, RP⃗) ≠ 0. → **le troisième** (les deux premiers sont nuls).
+
+**VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. »
+1. Si deux droites ont deux vecteurs directeurs colinéaires alors ces deux droites sont strictement parallèles. → **Faux** (elles peuvent être
+   confondues).
+2. Si u⃗, v⃗ et w⃗ sont linéairement dépendants alors deux de ces vecteurs sont colinéaires. → **Faux** (i⃗, j⃗, i⃗ + j⃗).
+3. Si ℬ = (u⃗, v⃗, w⃗) est une base de W alors det_ℬ(u⃗, v⃗, w⃗) ≠ 0. → **Vrai** (il vaut 1).
+4. Si (u⃗, v⃗, w⃗) est une base et u'⃗ non nul colinéaire à u⃗, alors (u'⃗, v⃗, w⃗) est une base. → **Vrai**.
+5. Si (u⃗, v⃗, w⃗) est une base alors 𝒟(A, u⃗ + v⃗) est parallèle à 𝒫(B, v⃗, w⃗). → **Faux** ({u⃗ + v⃗, v⃗, w⃗} est libre).
+
+### Mobiliser ses compétences (p.103)
+
+- **Situation 1** : tétraèdre ABCD ; I, J, K, L, M, N milieux de [AB], [AC], [AD], [BC], [BD], [CD] ; G₁, G₂, G₃, G₄ centres de gravité de BCD, ACD,
+  ABD, ABC. 1. existence et unicité de G tel que GA⃗ + GB⃗ + GC⃗ + GD⃗ = 0⃗ ; 2. a. G, I, N alignés ; b. (IN), (JM), (KL) concourantes ; 3. a. G, G₁, A
+  alignés ; b. (AG₁), (BG₂), (CG₃), (DG₄) concourantes ; 4. GG₁⃗ + GG₂⃗ + GG₃⃗ + GG₄⃗ = 0⃗. CL : G milieu de [IN], [JM], [KL] ;
+  AG⃗ = (3/4)AG₁⃗ ; GG₁⃗ = −(1/3)GA⃗.
+- **Situation 2** : ABCDA'B'C'D' cube de centre O, d'arête 1 ; I, J, K, L, M, N milieux de [AB], [AD], [DD'], [C'D'], [B'C'], [BB'] ; repère
+  (A, AB⃗, AD⃗, AA'⃗). 1. coordonnées de O, I, …, N ; 2. ils sont coplanaires ; 3. « les segments [IL], [JM], et [KM] » [sic, lire [KN]] se coupent
+  en leurs milieux ; 4. IJKLMN est un hexagone régulier, déterminer son centre.
+  CL : O(½, ½, ½), I(½, 0, 0), J(0, ½, 0), K(0, 1, ½), L(½, 1, 1), M(1, ½, 1), N(1, 0, ½) ; centre O, côté √2/2.
+
+### Exercices et problèmes (p.104–106) — 19 exercices
+
+- **Ex. 1** : parallélépipède ABCDEFGH. 1. a. BH⃗ en fonction de BA⃗, BC⃗, BF⃗ ; b. I centre de gravité de ACF : I, B, H alignés ; 2. J centre de gravité de
+  DEG : J, B, H alignés. CL : BH⃗ = BA⃗ + BC⃗ + BF⃗ ; BI⃗ = (1/3)BH⃗ ; BJ⃗ = (2/3)BH⃗.
+- **Ex. 2** : tétraèdre ABCD ; AP⃗ = 2AB⃗, AQ⃗ = 2AD⃗, CR⃗ = 2CD⃗, CS⃗ = 2CB⃗. Nature de PQRS ? CL : parallélogramme (PQ⃗ = SR⃗ = 2BD⃗).
+- **Ex. 3** : cube ABCDEFGH. P, Q, R : AP⃗ = EF⃗ + CH⃗ ; AQ⃗ = AG⃗ − BF⃗ ; DR⃗ = (1/2)(AG⃗ + HB⃗). CL : P = E ; Q = C ; R = C.
+- **Ex. 4** : cube (face avant ABCD) ; I milieu de [AE], J de [GH], O de [CH]. 1. a. IJ⃗ = AO⃗ ; b. (IJ) // (ACH) ; 2. IJ⃗ à l'aide de AC⃗ et AH⃗ ;
+  3. 𝒟(O, IJ⃗), 𝒟'(G, IJ⃗ + OF⃗). CL : IJ⃗ = (1/2)(AC⃗ + AH⃗) ; (AO) ; (DG) (car AF⃗ = DG⃗).
+- **Ex. 5** : tétraèdre SABC. 1. placer E, F : SE⃗ = SA⃗ + SB⃗, SF⃗ = 2CA⃗ + SB⃗ ; 2. (EF) // (SAC). CL : EF⃗ = 2CA⃗ − SA⃗ = SA⃗ − 2SC⃗.
+- **Ex. 6** : A, B, C, D non coplanaires, 2AT⃗ + CB⃗ = AB⃗ + 4AD⃗ ; A, C, D, T coplanaires. CL : AT⃗ = (1/2)AC⃗ + 2AD⃗.
+- **Ex. 7** : pyramide SABCD, base parallélogramme ; BM⃗ = (1/3)BS⃗, CN⃗ = (1/3)CS⃗, AP⃗ = (2/3)AB⃗. 1. (MN) // (SAD) ; 2. (MNP) // (SAD).
+  CL : MN⃗ = (2/3)BC⃗ ; PM⃗ = (1/3)AS⃗.
+- **Ex. 8** : tétraèdre ABCD ; G, G' centres de gravité de ABC, BCD ; O, I, J milieux de [BC], [AB], [BD]. 1. AD⃗ = 3GG'⃗ ; 2. intersection de (OAD) et
+  (CIJ). CL : la droite (GG').
+- **Ex. 9** : A(−1, 1/3, 0), B(0, −1/4, −1/3), C(−1/2, −1/2, −1/2), D(0, −2/5, 0). 1. représenter ; 2. composantes de 2AB⃗ + AF⃗ [sic : F n'est pas défini,
+  vecteur à écarter] ; 2AB⃗ − BD⃗ + 2CA⃗ ; −AB⃗ − 3BC⃗ + 2CD⃗. CL : (1, 13/20, 0) ; (3/2, 23/15, 11/6).
+- **Ex. 10** : (u⃗, v⃗, w⃗) est-il une base ? a. u⃗(8, 1, −4), v⃗(1, 8, −4), w⃗(4, −4, 7) ; b. u⃗(−√3/3, √3/3, √3/3), v⃗(−√2/2, 0, √2/2),
+  w⃗(−√6/6, −√6/3, √6/6). CL : a. oui, déterminant 441 ; b. non, déterminant 0 (première et troisième composantes opposées).
+- **Ex. 11** : cube ; I, J milieux de [EG], [AF] ; repère (A, AB⃗, AD⃗, AE⃗). 1. coordonnées de H, I, J ; 2. AH⃗ et IJ⃗ colinéaires ; 3. (IJ) // (ADE) ;
+  4. (IJE) et (ADE) sécants suivant ℒ : un point et un vecteur directeur. CL : H(0, 1, 1), I(½, ½, 1), J(½, 0, ½) ; IJ⃗ = −(1/2)AH⃗ ; ℒ = 𝒟(E, AH⃗).
+- **Ex. 12** : parallélépipède ; I, J, K milieux de [AC], [AD], [AH]. 1. G, G' centres de gravité de CDH et IJK : AG⃗ = 2AG'⃗ ; 2. O milieu de [EC] : OIJK
+  parallélogramme. CL : IJ⃗ = OK⃗ = (1/2)CD⃗.
+- **Ex. 13** : cube ABCDA'B'C'D' ; « I, J, K, L, M, N et O les milieux respectifs des segments [AD], [BC], [DD'], [CC'], [A'D'] et [A'B'] » [sic : sept points,
+  six segments ; O n'est pas défini]. 1. A, J, K, L coplanaires ? 2. M, D, B', J ? 3. N, O, I, L ? CL (repère (A, AB⃗, AD⃗, AA'⃗)) : 1. non
+  (déterminant 1/4) ; 2. oui (MJ⃗ = MD⃗ + MB'⃗) ; 3. indéterminé tel qu'imprimé ; si O est le centre du cube, oui (ON⃗ + OI⃗ + OL⃗ = 0⃗).
+- **Ex. 14** : u⃗(−2, 3, −1), v⃗(1, −1, −2), w⃗(4, −2, −18), A(1, 1, 4). 1. linéairement dépendants ? 2. M(5, −1, −14) ∈ 𝒫(A, u⃗, v⃗) ?
+  CL : oui, w⃗ = 2u⃗ + 8v⃗ ; oui, AM⃗ = w⃗.
+- **Ex. 15** : cube, n entier naturel non nul ; BI⃗ = (1/(n + 1))BC⃗, CJ⃗ = (1/(n + 1))CD⃗, GK⃗ = (1/n)GH⃗. 1. n = 2 : a. figure ; b. IJ⃗ et FK⃗ à l'aide de BC⃗ et
+  CD⃗ ; c. F, I, J, K coplanaires ? 2. et pour tout n ? CL : IJ⃗ = (2/3)BC⃗ + (1/3)CD⃗, FK⃗ = BC⃗ + (1/2)CD⃗ = (3/2)IJ⃗ ; oui ; oui, FK⃗ = ((n + 1)/n)IJ⃗.
+- **Ex. 16** : A(1, 3, 0), B(3, 1, 0), C(4, 4, 0), D(4, 4, 0) [sic : C et D confondus] ; DI⃗ = (2/5)DA⃗, DJ⃗ = (1/6)DC⃗, DL⃗ = (2/5)DB⃗. 1. coordonnées de I, J, L ;
+  2. représenter ; 3. I, J, L, D coplanaires ? CL : tel qu'imprimé I(14/5, 18/5, 0), J = D, L(18/5, 14/5, 0), question 3 triviale (tout est dans z = 0).
+  L'énoncé voulait un D hors du plan z = 0 (alors : non coplanaires) ; coordonnées voulues inconnues [?] : ne pas reprendre ces données.
+- **Ex. 17** : tétraèdre ABCD, AB = AC = AD = 1 ; I, J, K, L, M, N milieux de [AB], [CD], [AC], [BD], [AD], [BC] ; repère convenable. 1. INJM parallélogramme ;
+  2. O son centre : a. « Montrer que BM⃗ = (1/3)BS⃗, CN⃗ = (1/3)CS⃗ et AP⃗ = (2/3)AB⃗ » [sic : formule recopiée de l'ex. 7, S et P n'existent pas ici ;
+  relation probable OA⃗ + OB⃗ + OC⃗ + OD⃗ = 0⃗] ; b. (KL) passe par O ; 3. G centre de gravité de BCD : (AG) passe par O.
+  CL (repère (A, AB⃗, AC⃗, AD⃗)) : O(1/4, 1/4, 1/4), milieu de [KL] ; AO⃗ = (3/4)AG⃗.
+- **Ex. 18** (p.106) : A(1, 2, −1), B(−1, 3, 2), C(3, 1, 5). 1. non alignés ; 2. D(5, x, y) : x, y pour que A, B, D soient alignés ; 3. E(z, 4, 3) : z pour que A, B,
+  C, E soient coplanaires. CL : AB⃗(−2, 1, 3), AC⃗(2, −1, 6) ; x = 0, y = −7 ; z = −3.
+- **Ex. 19** (p.106) : cube ABCDA'B'C'D' d'arête 2 (« figure ci-contre » absente) ; I, J, K, L milieux de [AB], [AD], [CC'], [AA'] ; repère (A, AI⃗, AJ⃗, AL⃗).
+  1. coordonnées des sommets ; 2. placer M(−1, 2, 0), N(2, −1, 0) ; 3. (IJ) coupe (CD) en M et (BC) en N ; 4. E = (KM) ∩ (DD'), F = (KN) ∩ (BB') ; 5. a. DE⃗ et BF⃗
+  à l'aide de CK⃗ ; b. coordonnées de E et F ; 6. section du cube par (IJK). CL : B(2, 0, 0), C(2, 2, 0), D(0, 2, 0), A'(0, 0, 2), B'(2, 0, 2), C'(2, 2, 2),
+  D'(0, 2, 2) ; DE⃗ = BF⃗ = (1/3)CK⃗ ; E(0, 2, 1/3), F(2, 0, 1/3) ; pentagone IJEKF.
+
+**Avec l'ordinateur** (p.106) — géométrie dynamique dans l'espace : tétraèdre ABCD, isobarycentre G, S ∈ [AB] avec AS⃗ = (3/4)AB⃗, M mobile sur [AB] privé de S ;
+conjecturer l'ensemble des intersections de (MG) et du plan (BCD) (point nommé T dans l'énoncé, N dans la procédure). CL : la droite passant par B et le centre
+de gravité G₁ de BCD, privée du segment ouvert ]BG₁[ ; en S, (SG) est parallèle à (BCD).
+
+**Math – culture** (p.107) — « Qu'est ce qu'une couleur » : RGB (rouge, vert, bleu) et synthèse additive (jaune, cyan, magenta, blanc), CMY(K) et synthèse soustractive ;
+les couleurs comme points d'un cube, noir (0, 0, 0), blanc (1, 1, 1) ; vecteur (R, G, B).
+
+### Notations et vocabulaire officiel
+
+ℰ (espace), W (vecteurs de l'espace) ; bipoint ; ‖u⃗‖ ; repère affine (A, B) d'une droite, abscisse ; 𝒟(A, u⃗) « droite passant par A et de vecteur directeur u⃗ » ;
+𝒫(A, u⃗, v⃗) « plan passant par A et de vecteurs directeurs u⃗ et v⃗ » ; « combinaison linéaire », « linéairement dépendants », famille {u⃗, v⃗, w⃗} « liée » / « libre » ;
+base (i⃗, j⃗, k⃗) ; repère cartésien (O, i⃗, j⃗, k⃗) ; « composantes » d'un vecteur (en colonne), « coordonnées » d'un point (en ligne) ; abscisse, ordonnée, cote ;
+det_ℬ(u⃗, v⃗, w⃗), barres verticales, vecteurs en colonnes. « Parallèle » inclut le cas confondu / contenu ; « strictement parallèles » sinon.
+
+### Bornes de scope
+
+- ✅ INCLUS : égalité de vecteurs, Chasles, parallélogramme, multiplication par un réel ; colinéarité, alignement, droites parallèles ; combinaison linéaire, points
+  coplanaires, droite parallèle à un plan, plans parallèles ; bases et repères, coordonnées, milieu ; déterminant 3 × 3 par développement selon la première colonne, critère
+  de base et de coplanarité ; centres de gravité par relations vectorielles ; sections simples de cube.
+- ⛔ EXCLU (non abordé ici) : produit scalaire, orthogonalité, distance en coordonnées (chapitre 16) ; représentations paramétriques et équations cartésiennes (chapitre
+  17) ; produit vectoriel, produit mixte, volume par le déterminant (Bac) ; propriétés opératoires du déterminant, règle de Sarrus nommée, matrices ; barycentre pondéré
+  dans l'espace comme cours ; dimension, familles de plus de trois vecteurs.
+
+### Notions pour le chapitre
+
+1. Vecteurs de l'espace : égalité, parallélogramme, norme.
+2. Addition et relation de Chasles ; vecteur opposé.
+3. Multiplication par un réel.
+4. Vecteurs colinéaires, repère d'une droite, alignement et parallélisme.
+5. Combinaison linéaire, familles liées, plan 𝒫(A, u⃗, v⃗), points coplanaires.
+6. Parallélisme d'une droite et d'un plan, de deux plans.
+7. Bases et repères cartésiens ; composantes et coordonnées.
+8. Déterminant de trois vecteurs ; critère de base et de coplanarité.
+
+### Lecture
+
+- Pages lues à l'image : p.88 à 107, 20 sur 20 (figures des p.91, 99, 100, 102, 104 et ex. 9–17 relus agrandis).
+- Erreurs de la source : p.90 définition, bipoints (C, D) (lire (D, C)) ; p.91 « milieux respectives » ; p.95 act. 3 question 2 ; p.95–96 pas d'activité 5 ; p.99 axe des cotes
+  noté (O, j⃗) (lire (O, k⃗)) et « côte » pour « cote » ; p.99 figure, deux points G ; p.101 act. 3, (e⃗, f⃗, k⃗) (lire (e⃗, f⃗, g⃗)) ; p.103 [KM] (lire [KN]) ;
+  p.104 ex. 9, F non défini ; p.105 ex. 13, O non défini ; **p.105 ex. 16, C = D** ; **p.105 ex. 17 question 2.a, formule étrangère à l'exercice** ;
+  p.106 ex. 19, figure absente ; p.106 T / N.
+- Doutes : p.100 act. 6, attribution des centres I, J, K, L aux faces lue sur la figure (dessin approximatif, mais cohérente avec toutes les questions) ;
+  relations voulues des ex. 13, 16 et 17 reconstituées ou inconnues.
+
+## 2.16 Chapitre 16 — Produit scalaire dans l'espace (manuel 222334P00, p.108–123)
+
+**Page de garde (p.108)** — « Chapitre 6 — Produit scalaire dans l'espace » (chapitre 6 du tome 2). Citation : « Ce qui est
+affirmé sans preuve peut être nié sans preuve. » — Euclide.
+
+**Plan du chapitre** : **Pour commencer** (p.109, act. 1–2) · **Cours** : **1. Définition du produit scalaire** (p.110–111,
+act. 1–4) · **2. Propriétés du produit scalaire** (p.111–112, act. 1–2) · **3. Orthogonalité** (3.1 Définition, p.112–113, act. 1–2 ;
+3.2 Vecteur normal à un plan, p.113–115, act. 1–5) · **4. Base orthonormée – Repère orthonormé** (p.115–116, act. 1–6) ·
+**QCM – VRAI – FAUX** (p.117) · **Mobiliser ses compétences** (p.118, 2 situations) · **Exercices et problèmes** (p.119–121,
+17 exercices) · **Avec l'ordinateur** (p.122) · **Math – culture** (p.123). Aucun exercice résolu ni démonstration rédigée.
+
+« CL » = complément du lecteur (résultats recalculés). Convention : cube ABCDEFGH avec AE⃗ = BF⃗ = CG⃗ = DH⃗ ; cube ABCDA'B'C'D' avec
+AA'⃗ = BB'⃗ = CC'⃗ = DD'⃗. ℰ : ensemble des points de l'espace ; W : ensemble des vecteurs de l'espace.
+
+### Pour commencer (p.109)
+
+- **Act. 1** : 1. ABCD parallélogramme d'aire S : montrer S = AB · BC · sin ABC^ ; 2. A' tel que ABA'C soit un parallélogramme, d'aire S' :
+  montrer S = S'.
+- **Act. 2** : cube ABCDEFGH d'arête 1, repère (A, AB⃗, AD⃗, AE⃗). 1. I, J centres de gravité de AHF et BDG : a. coordonnées ; b. IJ⃗ à l'aide de EC⃗ ;
+  2. a. position relative de (AHF) et (BDG) ; b. axe du cercle circonscrit au triangle AFH ; c. droite perpendiculaire aux deux plans passant par E ;
+  d. en déduire celle qui passe par I. CL : I(1/3, 1/3, 2/3), J(2/3, 2/3, 1/3), IJ⃗ = (1/3)EC⃗ ; plans parallèles ; la droite (EC) dans les trois cas.
+
+### Cours — Activités
+
+**1. Définition du produit scalaire**
+
+- **Act. 1** (p.110) : O, O' deux points, u⃗, v⃗ non colinéaires ; u⃗ = OA⃗ = O'A'⃗, v⃗ = OB⃗ = O'B'⃗. 1. (OAB) // (O'A'B') ; 2. O'A'·O'B'·cos A'O'B'^ =
+  OA·OB·cos AOB^ ; 3. H projeté orthogonal de B sur (OA), Δ parallèle à (OO') passant par H : a. Δ et (O'A') sécantes en H' ; b. (B'H') ⊥ (O'A') ;
+  c. « OA.OH = O'A',O'H' » [sic, lire O'A'.O'H']. Figures : angle AOB aigu, puis obtus. But : la valeur ne dépend pas de l'origine choisie.
+- **Act. 2** (p.111) : ABCDA'B'C'D' pavé non droit, AB = 2, AA' = 5, BAA'^ = π/3 ; calculer AB⃗ · CC'⃗. CL : 5.
+- **Act. 3** (p.111) : cube d'arête a : AE⃗ · BG⃗, EH⃗ · CB⃗, CD⃗ · BE⃗, CD⃗ · BF⃗. CL : a² ; −a² ; a² ; 0.
+- **Act. 4** (p.111) : A, B, C non alignés, AB = a, AC = √3 a ; Δ perpendiculaire à (ABC) en A, D ∈ Δ, ABD isocèle en A. 1. DA⃗ · DB⃗ et CA⃗ · CD⃗ ;
+  2. mesure de ADC^. CL : a² ; 3a² ; π/3.
+
+**2. Propriétés du produit scalaire** — « Les propriétés du produit scalaire dans le plan restent valable [sic] dans l'espace. »
+
+- **Act. 1** (p.111) : cube d'arête a. 1. AB⃗ · AE⃗ ; AB⃗ · DH⃗ ; AB⃗ · AF⃗ ; AB⃗ · DG⃗ ; AB⃗ · CH⃗ ; AC⃗ · DF⃗ ; AG⃗ · DF⃗ ; AG⃗ · EC⃗ ; 2. O milieu de [EC] :
+  AE⃗ · AO⃗ ; OA⃗ · OG⃗ ; OH⃗ · OC⃗. CL : 0 ; 0 ; a² ; a² ; −a² ; 0 ; a² ; a² ; a²/2 ; −3a²/4 ; −a²/4.
+- **Act. 2** (p.112) : u⃗, v⃗ de W. 1. |u⃗ · v⃗| ≤ ‖u⃗‖ × ‖v⃗‖ ; 2. égalité si et seulement si u⃗ et v⃗ sont colinéaires ; 3. a. ‖u⃗ + v⃗‖ ≤ ‖u⃗‖ + ‖v⃗‖ ;
+  b. « Dans quel cas a-t-on ‖u⃗ + v⃗‖ = ‖u⃗‖ + ‖v⃗‖ ? » CL : colinéaires de même sens, ou l'un des deux nul.
+
+**3.1 Définition (orthogonalité)**
+
+- **Act. 1** (p.112) : O, A, B non alignés, H projeté orthogonal de B sur (OA) : montrer OA⃗ · OB⃗ = OA⃗ · OH⃗.
+- **Act. 2** (p.113) : tétraèdre ABCD, AB = CD = a ; I, J, K, L milieux de [AD], [BC], [AC], [BD]. 1. AB⃗ + DC⃗ = 2IJ⃗ et AB⃗ − DC⃗ = 2KL⃗ ; 2. (IJ) et (LK)
+  orthogonales ; 3. a. nature de IKJL ; b. longueur de ses côtés ; 4. condition nécessaire et suffisante pour que IKJL soit un carré.
+  CL : losange de côté a/2 ; carré si et seulement si (AB) et (CD) sont orthogonales.
+
+**3.2 Vecteur normal à un plan**
+
+- **Act. 1** (p.113) : 𝒟(A, n⃗) orthogonale à 𝒫(O, u⃗, v⃗) si et seulement si n⃗ · u⃗ = 0 et n⃗ · v⃗ = 0.
+- **Act. 2** (p.113) : n⃗, n'⃗ non nuls : 𝒟(A, n⃗) et 𝒟'(B, n'⃗) sont orthogonales à un même plan 𝒫 si et seulement si n⃗ et n'⃗ sont colinéaires.
+- **Act. 3** (p.113–114) : tétraèdre régulier ABCD d'arête a, O isobarycentre (« O est l'unique point vérifiant OA⃗ + OB⃗ + OC⃗ + OD⃗ = 0⃗ »).
+  1. AB⃗ · CD⃗ ; 2. deux arêtes opposées quelconques sont orthogonales ; 3. A' centre de gravité de BCD : a. A, A', O alignés ; b. calculer 3AA'⃗ · BC⃗ ;
+  c. (OA) orthogonale à (BCD) ; 4. (OB), (OC), (OD) orthogonales à (ADC), (ADB), (ABC). CL : 0 ; 0 (3AA'⃗ = AB⃗ + AC⃗ + AD⃗).
+- **Act. 4** (p.114) : 𝒫 et 𝒫' passant par A et B, de vecteurs normaux n⃗ et n'⃗ : perpendiculaires si et seulement si n⃗ et n'⃗ sont orthogonaux.
+  1. 𝒫 ⊥ 𝒫', Δ contenue dans 𝒫 et perpendiculaire à 𝒫' : a. que représente n'⃗ pour Δ ? b. conclure ; 2. n⃗ ⊥ n'⃗ : a. 𝒟(A, n'⃗) contenue dans 𝒫 ;
+  b. 𝒟(A, n'⃗) perpendiculaire à 𝒫' ; c. position relative. CL : un vecteur directeur ; perpendiculaires.
+- **Act. 5** (p.114–115) : 𝒫 ⊥ 𝒫', d'intersection (BC) ; A ∈ 𝒫, ABC équilatéral ; D, E ∈ 𝒫', BCDE carré ; G centre de gravité de ABC, O centre de BCDE,
+  I milieu de [BC], Δ axe du cercle circonscrit à ABC, Δ' à BCDE. 1. a. vecteur directeur de Δ ; b. de Δ' ; c. Δ et Δ' orthogonales ; 2. a. Δ // (OI) ;
+  b. Δ' // (GI) ; c. elles se coupent en J ; 3. IOJG rectangle. CL : OI⃗ (ou BE⃗) ; GI⃗ (ou AI⃗).
+
+**4. Base orthonormée – Repère orthonormé**
+
+- **Act. 1** (p.115) : base orthonormée, u⃗(a, b, c), v⃗(a', b', c'). 1. a. u⃗ · v⃗ = aa' + bb' + cc' ; b. ‖u⃗‖ = √(a² + b² + c²) ; 2. repère orthonormé :
+  MM' = √((x − x')² + (y − y')² + (z − z')²).
+- **Act. 2** (p.115) : base orthonormée ; déterminer dans chaque cas un vecteur u⃗ : u⃗·i⃗ = −1 ; u⃗·j⃗ = 2 ; u⃗·k⃗ = 1 ; u⃗·i⃗ = −1 et u⃗·j⃗ = 2 ; u⃗·i⃗ = −1 et
+  u⃗·k⃗ = 1 ; u⃗·j⃗ = 2 et u⃗·k⃗ = 1 ; u⃗·i⃗ = −1, u⃗·j⃗ = 2 et u⃗·k⃗ = 1. CL : une infinité de réponses sauf dans le dernier cas, u⃗(−1, 2, 1).
+- **Act. 3** (p.116) : A(3, 0, 0), B(−3, 6, 1), C(0, 9, 1), D(6, 3, 0). 1. coplanaires ; 2. ABCD rectangle.
+  CL : AB⃗ = DC⃗ = (−6, 6, 1), AD⃗(3, 3, 0), produit scalaire nul.
+- **Act. 4** (p.116) : A(√5, 0, 0), B(0, 2, 0), C(0, 0, √6) ; A' milieu de [BC], G centre de gravité de ABC. 1. coordonnées de A' et G, puis OG⃗ · AA'⃗ ;
+  2. (OG) et (AA') orthogonales ? CL : A'(0, 1, √6/2), G(√5/3, 2/3, √6/3) ; 0 ; oui.
+- **Act. 5** (p.116) : cube ABCDA'B'C'D' de centre O, d'arête 1 ; I, J, K, L, M, N milieux de [AB], [AD], [DD'], [C'D'], [B'C'], [BB'] ; repère orthonormé
+  (A, AB⃗, AD⃗, AA'⃗). 1. coordonnées ; 2. O, I, …, N coplanaires ; 3. IJKLMN hexagone régulier de centre O ; 4. I, …, N équidistants de A' ; 5. A'O⃗ normal à
+  (IJK) ; 6. volume de la pyramide A'IJKLMN. CL : O(½, ½, ½), I(½, 0, 0), J(0, ½, 0), K(0, 1, ½), L(½, 1, 1), M(1, ½, 1), N(1, 0, ½) ; distance √5/2 ;
+  côté √2/2, aire 3√3/4, A'O = √3/2, volume 3/8.
+- **Act. 6** (p.116) : cube ABCDA'B'C'D' d'arête 1, repère orthonormé (A, AB⃗, AD⃗, AA'⃗). 1. a. AC et AC' ; b. valeur approchée de BAC'^ ; 2. H projeté
+  orthogonal de B sur (AC') : a. dessiner dans le plan (ABC'D') le rectangle ABC'D' et H ; b. BH puis AH ; c. « Exprimer AH⃗ en fonction de AC⃗ » [sic, lire
+  AC'⃗ : AH⃗ et AC⃗ ne sont pas colinéaires] ; d. coordonnées de H ; 3. a. DH⃗ · AC'⃗ ; b. (DH) orthogonale à (AC') ; 4. (A'H) orthogonale à (AC') ; 5. plans
+  (AC'B) et (HDA') orthogonaux. CL : √2, √3 ; ≈ 54,7° ; BH = √6/3, AH = √3/3 ; AH⃗ = (1/3)AC'⃗ ; H(1/3, 1/3, 1/3) ; 0.
+
+### Cours — Encadrés (VERBATIM) — 14 encadrés
+
+> **Définition** (p.110) — « Soient u⃗ et v⃗ deux vecteurs et soit α la mesure en radians de l'angle géométrique déterminé par deux représentants quelconques de
+> même origine des vecteurs u⃗ et v⃗. On appelle produit scalaire de u⃗ par v⃗ et on note u⃗ . v⃗, le réel défini par u⃗ . v⃗ = ‖u⃗‖.‖v⃗‖.cosα si u⃗ et v⃗ sont non nuls,
+> u⃗ . v⃗ = 0 si l'un des vecteurs u⃗ ou v⃗ est nul. »
+
+> **Conséquences** (p.110) — « • Pour tout vecteur u⃗ de W, u⃗ . u⃗ = ‖u⃗‖². (Lorsque ‖u⃗‖ = 1, on dit que le vecteur u⃗ est unitaire). ‖u⃗‖ = 0, si et seulement si,
+> u⃗ = 0⃗. • Pour tout vecteur u⃗ non nul de W, le vecteur (1/‖u⃗‖)u⃗ est unitaire. • Pour touts [sic] points O, A et B de ℰ, OA⃗ . OB⃗ = OA.OB.cos AOB^. »
+
+> **Propriétés** (p.111) — « Pour tous vecteurs u⃗, v⃗, w⃗ et x⃗ de W et tous réels α et β, u⃗ . v⃗ = v⃗ . u⃗. u⃗ . (v⃗ + w⃗) = u⃗ . v⃗ + u⃗ . w⃗ ;
+> (u⃗ + x⃗) . (v⃗ + w⃗) = u⃗ . v⃗ + u⃗ . w⃗ + x⃗ . v⃗ + x⃗ . w⃗. (−u⃗) . v⃗ = −(u⃗ . v⃗) ; (αu⃗) . v⃗ = α(u⃗ . v⃗) ; (αu⃗) . (βv⃗) = αβ(u⃗ . v⃗). »
+
+> **Propriétés** (p.112) — « Pour tous vecteurs u⃗ et v⃗ de W, • |u⃗ . v⃗| ≤ ‖u⃗‖ × ‖v⃗‖ (Inégalité de Cauchy Schwarz). |u⃗ . v⃗| = ‖u⃗‖ × ‖v⃗‖, si et seulement si, u⃗ et
+> v⃗ ont [sic, lire sont] colinéaires. • ‖u⃗ + v⃗‖ ≤ ‖u⃗‖ + ‖v⃗‖ (Inégalité de Minkowski). »
+
+> **Définition** (p.112) — « Deux vecteurs u⃗ et v⃗ de W sont dits orthogonaux si u⃗ . v⃗ = 0 et on note u⃗ ⊥ v⃗. »
+
+> **Propriété** (p.112) — « Soit O, A et B trois points de l'espace et H le projeté orthogonal de B sur (OA). Alors OA⃗ . OB⃗ = OA⃗ . OH⃗. »
+
+> **Théorème** (p.112) — « Soit A et B deux points de l'espace et u⃗, v⃗ deux vecteurs non nuls de W. Alors les droites 𝒟(A, u⃗) et 𝒟'(B, v⃗) sont orthogonales, si et
+> seulement si, u⃗ . v⃗ = 0. » (Figure : un plan, une droite de vecteur u⃗ dans ce plan, une droite de vecteur v⃗ perpendiculaire au plan, et leurs parallèles
+> sécantes à angle droit.)
+
+> **Définition** (p.113) — « Soit A un point de l'espace, n⃗ un vecteur non nul et 𝒫 un plan. On dit que le vecteur n⃗ est normal au plan 𝒫 si la droite 𝒟(A, n⃗) est
+> orthogonale à 𝒫. »
+
+> **Conséquence** (p.113) — « Soit A un point de l'espace et n⃗ un vecteur non nul. Il existe un unique plan passant par A et de vecteur normal n⃗. »
+
+> **Propriété** (p.113) — « Un vecteur non nul n⃗ est normal à 𝒫(O, u⃗, v⃗), si et seulement si, n⃗ . u⃗ = 0 et n⃗ . v⃗ = 0. »
+
+> **Propriété** (p.113) — « Deux vecteurs non nuls n⃗ et n'⃗ sont normaux à un même plan, si et seulement si, ils sont colinéaires. »
+
+> **Propriété** (p.114) — « Deux droites sont orthogonales, si et seulement si, leurs vecteurs directeurs respectifs sont orthogonaux. Deux plans sont
+> perpendiculaires, si et seulement si, leurs vecteurs normaux respectifs sont orthogonaux. »
+
+> **Définition** (p.115) — « • Une base (i⃗, j⃗, k⃗) de W est dite orthogonale si les vecteurs i⃗, j⃗ et k⃗ sont orthogonaux deux à deux. • Un repère (O, i⃗, j⃗, k⃗) de ℰ
+> est dit orthogonal si la base (i⃗, j⃗, k⃗) est orthogonale. • Une base (i⃗, j⃗, k⃗) de W est dite orthonormée si les vecteurs i⃗, j⃗ et k⃗ sont unitaires et
+> orthogonaux deux à deux. • Un repère (O, i⃗, j⃗, k⃗) de ℰ est dit orthonormé si la base (i⃗, j⃗, k⃗) est orthonormée. »
+
+> **Propriétés** (p.115) — « Soit (O, i⃗, j⃗, k⃗) un repère orthonormé de l'espace. Pour tous vecteurs u⃗(x, y, z), v⃗(x', y', z') [en colonnes],
+> u⃗ . v⃗ = xx' + yy' + zz' et ‖u⃗‖ = √(x² + y² + z²). Pour tous points M(x, y, z), M'(x', y', z'), MM' = √((x − x')² + (y − y')² + (z − z')²). »
+
+### QCM – VRAI – FAUX (p.117) — réponses = complément du lecteur
+
+**QCM** « L'ensemble des vecteurs de l'espace est muni d'une base quelconque. Cocher la réponse exacte. »
+1. u⃗(1, 1, 1), v⃗(0, −2, −2), w⃗(0, 4, 4). ☐ u⃗ et v⃗ sont colinéaires ☐ u⃗ et w⃗ ☐ v⃗ et w⃗. → **v⃗ et w⃗** (w⃗ = −2v⃗).
+2. Le produit scalaire de u⃗(1, −1, 1) et v⃗(−2, 2, −2) est égal à ☐ 2‖u⃗‖² ☐ −2‖u⃗‖² ☐ −6. → **−2‖u⃗‖²** (v⃗ = −2u⃗, vrai dans toute base ; « −6 » ne serait
+   vrai aussi que dans une base orthonormée : garder « base quelconque » si on reprend la question).
+3. v⃗(0, −2, −2), w⃗(0, 1, 1) ; ‖v⃗ + w⃗‖ est égale à ☐ ‖w⃗‖ ☐ 2‖w⃗‖ ☐ 3‖w⃗‖. → **‖w⃗‖**.
+4. Si (u⃗, v⃗, w⃗) est une base orthogonale alors u⃗ . (v⃗ + 2w⃗) est égal à ☐ 0 ☐ −1 ☐ 2. → **0**.
+5. Si (u⃗, v⃗, w⃗) est une base orthonormée alors u⃗ . (v⃗ + 2u⃗) est égal à ☐ 0 ☐ 2 ☐ 1. → **2**.
+
+**VRAI – FAUX** « Soit u⃗, v⃗ et w⃗ trois vecteurs non nuls de ℰ [sic, lire W] et A, B deux points distincts de l'espace. »
+1. Si u⃗ est orthogonal à w⃗ et v⃗ est orthogonal à w⃗, alors u⃗ et v⃗ sont colinéaires. → **Faux** (i⃗ et j⃗, avec w⃗ = k⃗).
+2. Si u⃗ est orthogonal à v⃗ et u⃗ est orthogonal à w⃗, alors (u⃗, v⃗, w⃗) est une base de W. → **Faux** (w⃗ = 2v⃗).
+3. Si u⃗ est orthogonal à v⃗ et v⃗ est normal à un plan 𝒫, alors 𝒟(A, u⃗) est parallèle à 𝒫. → **Vrai**.
+4. Si u⃗ est colinéaire à v⃗ et u⃗ est orthogonal à w⃗, alors 𝒟(A, u⃗) est perpendiculaire à 𝒟(B, v⃗ + w⃗). → **Faux** (u⃗ . (v⃗ + w⃗) = u⃗ . v⃗ ≠ 0).
+5. Si u⃗ est orthogonal à v⃗ et v⃗ est normal à un plan 𝒫, alors 𝒟(A, u⃗) est perpendiculaire à 𝒫. → **Faux** (elle lui est parallèle).
+
+### Mobiliser ses compétences (p.118)
+
+- **Situation 1 (octaèdre)** : cube ABCDA'B'C'D' de centre O, d'arête 1 ; I, J, K, I', J', K' milieux de [BC'], [BD], [AB'], [AD'], [A'C'], [DC'] ; repère
+  (A, AB⃗, AD⃗, AA'⃗). 1. coordonnées ; 2. I'J, JK', I'K', le triangle JI'K' est équilatéral ; 3. toutes les faces de l'octaèdre IJKI'J'K' sont équilatérales ;
+  4. [II'], [JJ'], [KK'] se coupent en leur milieu O ; 5. IK⃗ · IK'⃗ et JK⃗ · JK'⃗ ; 6. nature et aires de IKI'K' et JKJ'K' ; 7. JJ'⃗ · II'⃗ et II'⃗ · KK'⃗ ;
+  8. volume de l'octaèdre. CL : I(1, ½, ½), J(½, ½, 0), K(½, 0, ½), I'(0, ½, ½), J'(½, ½, 1), K'(½, 1, ½) ; distances √2/2 ; 0 et 0 ; carrés d'aire 1/2 ; 0 et 0 ;
+  volume 1/6.
+- **Situation 2** : cube ABCDA'B'C'D' d'arête 1 ; I ∈ [AB], J ∈ [BC], K ∈ [CD], L ∈ [AD], AI = AL = CJ = CK = 3/4 ; I', J', K', L' de même sur [A'B'], [B'C'],
+  [C'D'], [A'D']. 1. coordonnées ; 2. IJKLI'J'K'L' parallélépipède ; 3. IJKL et I'J'K'L' rectangles ; 4. a. II'⃗ normal à (I'J'L') ; b. parallélépipède
+  rectangle. CL : I(3/4, 0, 0), J(1, 1/4, 0), K(1/4, 1, 0), L(0, 3/4, 0), les autres avec la cote 1.
+
+### Exercices et problèmes (p.119–121) — 17 exercices
+
+- **Ex. 1** : « parallélépipédique [sic] rectangle » ABCDEFGH, AB = 1, AD = √3, CAG^ = π/4. 1. a. ACG rectangle isocèle ; b. AG ; 2. AB⃗ · AG⃗, en déduire CAB^.
+  CL : AC = CG = 2, AG = 2√2 ; AB⃗ · AG⃗ = AB⃗ · AC⃗ = 1 ; π/3.
+- **Ex. 2** : tétraèdre régulier SABC, AB = 1, H orthocentre de ABC. 1. HA⃗ · HB⃗ = HB⃗ · HC⃗ = HC⃗ · HA⃗ ; 2. a. axe du cercle circonscrit à ABC ; b. SA⃗ · HA⃗,
+  SB⃗ · HB⃗, SC⃗ · HC⃗. CL : valeur commune −1/6 ; (SH) ; 1/3 chacun.
+- **Ex. 3** : tétraèdre régulier ABCD. 1. a. AB⃗ · CD⃗ ; b. position relative de (AB) et (CD) ; 2. E, F milieux de [AD], [BC] : a. EF⃗ = (1/2)(AB⃗ + DC⃗) ;
+  b. EF⃗ · BC⃗, position de (EF) et (BC). CL : 0, orthogonales ; 0, perpendiculaires (en F).
+- **Ex. 4** : cube ABCDEFGH. 1. AB⃗ · AH⃗ ; 2. a. AF⃗ · AH⃗ en fonction de AB ; b. cos FAH^. CL : 0 ; AB² ; 1/2.
+- **Ex. 5** : A, B, C, D de ℰ : CA² − CB² = DA² − DB² est une condition nécessaire et suffisante pour que (AB) et (CD) soient orthogonales.
+- **Ex. 6** : montrer u⃗ . v⃗ = (1/4)(‖u⃗ + v⃗‖² − ‖u⃗ − v⃗‖²).
+- **Ex. 7** : repère orthonormé ; AB, AC, BC, ABC^, ACB^, BAC^ : a. A(1, 1, 1), B(1, 2, 3), C(−1, 3, −2) ; b. A(2, −3, 5), B(0, 1, 0), C(0, 0, −1) ; c. A(1, 0, 0),
+  B(0, 2, 0), C(0, 0, 3). CL : a. √5, √17, √30 ; cos ABC^ = 9/√150, cos ACB^ = 21/√510, cos BAC^ = −4/√85 ; ≈ 42,7°, 21,6°, 115,7° ; b. 3√5, 7, √2 ;
+  cos : −1/(3√10), 3/(7√2), 46/(21√5) ; ≈ 96,1°, 72,4°, 11,6° ; c. √5, √10, √13 ; cos : 4/√65, 9/√130, 1/√50 ; ≈ 60,3°, 37,9°, 81,9°.
+- **Ex. 8** : repère orthonormé (O, i⃗, j⃗, k⃗) ; A(1, √2, 1), B(√6, −√3, 0), C(−1, −√2, 3), D(1, 1, 1) ; u⃗ = (1/2)OA⃗, v⃗ = (1/3)OB⃗, w⃗ = (1/(2√3))OC⃗. 1. figure ;
+  2. a. (O, u⃗, v⃗, w⃗) repère orthonormé ; b. coordonnées de D dans ce repère. CL : ((2 + √2)/2, (√6 − √3)/3, (2√3 − √6)/6).
+- **Ex. 9** : 0 < x < 1 ; M(x, 0, 0), N(x, 0, x), P(0, x, 0), Q(0, x, x). 1. coplanaires ; 2. MNQP rectangle ; 3. existe-t-il x tel que ce soit un carré ? 4. S(x) aire :
+  a. en fonction de x ; b. valeur de x pour laquelle S(x) est maximale. CL avec les données imprimées : côtés x et x√2, jamais carré, S(x) = √2 x², **sans maximum sur
+  ]0, 1[** [sic, données fautives]. Version juste probable (reconstituée par le lecteur) : N(x, 0, 1 − x) et Q(0, x, 1 − x) ; alors carré pour x = √2 − 1,
+  S(x) = √2 x(1 − x), maximale pour x = 1/2.
+- **Ex. 10** (p.119–120) : ABC rectangle en A, AB = 2a, AC = a (a > 0) ; Δ passant par A perpendiculaire à (ABC) ; « S le point de D » [sic, lire Δ] tel que AS = a.
+  1. BC, SB, SC en fonction de a ; 2. E ∈ [AB], 𝒫 = 𝒫(E, BC⃗, AS⃗) coupe (SB), (SC), (AC) en F, G, H : a. (EH) // (BC) ; b. (GF) // (BC).
+  CL : a√5, a√5, a√2 (prendre E distinct de A et de B).
+- **Ex. 11** : A(1, −2, 4), B(1, 0, 0), u⃗(1, −3, 2), H projeté orthogonal de B sur 𝒟(A, u⃗). 1. figure ; 2. a. coordonnées de H ; b. distance BH.
+  CL : AH⃗ = −u⃗, H(0, 1, 2), BH = √6.
+- **Ex. 12** : cube ABCDEFGH ; GM⃗ = (1/4)GH⃗, EN⃗ = (1/4)EF⃗, BP⃗ = (1/4)BA⃗ ; I, J milieux de [AB], [HG]. 1. figure ; 2. MN⃗ = CI⃗ et « NP⃗ = JP⃗ » [sic, lire NP⃗ = JC⃗] ;
+  3. Q, R milieux de [BC], [GC] : (MNP) coupe (ABC) suivant (PQ) ; 4. K milieu de [FC] : a. « (QR) est parallèle à la droite (FC) » [sic, lire (BG)] ;
+  b. (MNP) coupe (FGC) suivant (QR) ; 5. la section du cube par (PMN) est le pentagone MNPQR.
+  CL (repère (A, AB⃗, AD⃗, AE⃗)) : M(¾, 1, 1), N(¼, 0, 1), P(¾, 0, 0), Q(1, ½, 0), R(1, 1, ½) ; MN⃗ = −2PQ⃗ ; NP⃗ = −2RM⃗ ; QR⃗ = (1/2)BG⃗ ; K est aussi le milieu de [BG].
+- **Ex. 13** : G barycentre de (A, 2) et (B, 3), G' de (C, 1) et (D, 4). Ensemble des M tels que ‖2MA⃗ + 3MB⃗‖ = ‖MC⃗ + 4MD⃗‖. CL : MG = MG', plan médiateur de
+  [GG'] (tout l'espace si G = G').
+- **Ex. 14** : tétraèdre ABCD ; E, F, G, H milieux de [AD], [BC], [AB], [CD]. 1. a. 2EF⃗ = AC⃗ + DB⃗ ; b. 2GH⃗ = AC⃗ + BD⃗ ; 2. EF⃗ · GH⃗ en fonction de AC et BD.
+  CL : (AC² − BD²)/4.
+- **Ex. 15** : trois droites deux à deux orthogonales concourantes en O ; A, B, C dessus, OA = OB = 1, OC = 2 ; repère (O, OA⃗, OB⃗, (1/2)OC⃗). 1. figure ; 2. a. AB⃗ · AC⃗ ;
+  b. BAC^ ; 3. K(x, y, z) projeté orthogonal de O sur (ABC) : a. x = y = 2z ; b. déterminant de (KA⃗, KB⃗, KC⃗) ; c. coordonnées de K ; 4. K orthocentre de ABC.
+  CL : 1 ; cos = √10/10, ≈ 71,6° ; déterminant 0 (= 2 − 2x − 2y − z) ; K(4/9, 4/9, 2/9).
+- **Ex. 16** : (u⃗, v⃗, w⃗) base de W, i⃗ = (1/‖u⃗‖)u⃗. 1. v'⃗ = λi⃗ + v⃗ : a. pour quelle valeur de λ, v'⃗ est-il orthogonal à i⃗ ? b. en déduire j⃗ unitaire orthogonal à i⃗ ;
+  2. w'⃗ = w⃗ − (i⃗.w⃗)i⃗ − (j⃗.w⃗)j⃗ : a. w'⃗ orthogonal à i⃗ et j⃗ ; b. en déduire k⃗ tel que (i⃗, j⃗, k⃗) soit une base orthonormée.
+  CL : λ = −i⃗.v⃗ ; j⃗ = v'⃗/‖v'⃗‖ ; k⃗ = w'⃗/‖w'⃗‖.
+- **Ex. 17** (p.121) : cube ABCDA'B'C'D' d'arête 1, repère orthonormé (A, AB⃗, AD⃗, AA'⃗), 0 < x < 1 ; I ∈ [AB], J ∈ [BC], K ∈ [CC'], L ∈ [C'D'], M ∈ [D'A'], N ∈ [AA'],
+  AI = AN = CJ = CK = D'L = D'M = x. (Figure : le sommet B' est étiqueté « C » [sic].) 1. coordonnées ; 2. coplanaires ; 3. IJKLMN est la section du cube par le plan passant
+  par I parallèle à (BA'C') ; 4. a. IJ, JK, KL, LM, MN, NI ; b. périmètre indépendant de x ; 5. a. MLKJ et MJIN trapèzes isocèles ; b. leurs hauteurs h et h' ;
+  c. aire S(x) = (√3/2)(−2x² + 2x + 1) ; d. x pour que S(x) soit maximale.
+  CL : I(x, 0, 0), J(1, 1 − x, 0), K(1, 1, x), L(x, 1, 1), M(0, 1 − x, 1), N(0, 0, x) ; IJ = KL = MN = √2(1 − x), JK = LM = NI = √2 x ; périmètre 3√2 ; h = x√6/2,
+  h' = (1 − x)√6/2 ; x = 1/2, S = 3√3/4.
+
+**Avec l'ordinateur** (p.122) — Géospace, repère orthonormé (O, i⃗, j⃗, k⃗). 1. A sur (O, i⃗), B sur (O, j⃗), D passant par B parallèle à (O, i⃗), M mobile sur D ;
+ON⃗ = OA·OM·sin(OA⃗, OM⃗) k⃗ et OC⃗ = OA·OB·sin(OA⃗, OB⃗) k⃗ : ON⃗ ne varie pas ; 2. A et B sur deux cercles de centre O du plan (O, i⃗, j⃗) : observer
+aire(OAB) = (1/2)‖OC⃗‖. (Complément du lecteur : approche du produit vectoriel, jamais nommé ; hors programme ici.)
+
+**Math – culture** (p.123) — Histoire des déterminants : tableaux de nombres chinois (élimination de Gauss-Jordan), Cardan (1545, *Ars Magna*, taille 2), Leibniz (1678) et Kowa
+Seki (tailles 3 et 4).
+
+### Notations et vocabulaire officiel
+
+u⃗ . v⃗ (point), ‖u⃗‖ ; « vecteur unitaire » ; u⃗ ⊥ v⃗ ; inégalités de Cauchy Schwarz et de Minkowski (nommées) ; droites « orthogonales » (non nécessairement sécantes), plans
+« perpendiculaires » ; 𝒟(A, n⃗) « orthogonale à 𝒫 » ; n⃗ « normal au plan 𝒫 » ; base / repère « orthogonal(e) », « orthonormé(e) » ; angle géométrique AOB^ ; axe du cercle
+circonscrit ; projeté orthogonal.
+
+### Bornes de scope
+
+- ✅ INCLUS : définition par le cosinus, bilinéarité et symétrie, calculs dans cube, pavé et tétraèdre régulier ; projeté orthogonal sur une droite ; orthogonalité de droites,
+  d'une droite et d'un plan (deux vecteurs directeurs), de plans ; vecteur normal ; repère orthonormé, expression analytique, norme, distance ; angles d'un triangle ; plan
+  médiateur par ‖…‖ = ‖…‖ ; aires et volumes de sections, pyramides, octaèdre ; construction d'une base orthonormée (ex. 16, guidée).
+- ⛔ EXCLU (non abordé ici) : équation cartésienne d'un plan, distance d'un point à un plan (chapitre 17) ; produit vectoriel, produit mixte (Bac ; seulement suggérés p.122) ;
+  équation d'une sphère (chapitre 18) ; angle de deux plans, angle d'une droite et d'un plan ; ensembles MA⃗ · MB⃗ = k ; formules d'Al Kashi et de la médiane dans l'espace (non
+  énoncées) ; nom « procédé de Gram-Schmidt ».
+
+### Notions pour le chapitre
+
+1. Produit scalaire de deux vecteurs de l'espace ; vecteur unitaire.
+2. Propriétés de calcul du produit scalaire.
+3. Inégalités de Cauchy Schwarz et de Minkowski.
+4. Vecteurs orthogonaux, projeté orthogonal, droites orthogonales.
+5. Vecteur normal à un plan ; droite orthogonale à un plan.
+6. Plans perpendiculaires.
+7. Base et repère orthonormés ; expression analytique du produit scalaire, norme et distance.
+8. Applications : angles, sections, aires et volumes.
+
+### Lecture
+
+- Pages lues à l'image : p.108 à 123, 16 sur 16 (p.116 act. 6, p.119 ex. 8, p.120 ex. 12 relus agrandis).
+- Erreurs de la source : p.110 « O'A',O'H' » et « touts » ; p.111 « valable » ; p.112 « ont colinéaires » ; **p.116 act. 6 question 2.c, AC⃗ (lire AC'⃗)** ; p.117 vecteurs « de ℰ »
+  (lire W) ; p.119 ex. 1 « parallélépipédique » ; **p.119 ex. 9, points N et Q incompatibles avec les questions 3 et 4.b** ; p.119 ex. 10 « S le point de D » (lire Δ) ;
+  **p.120 ex. 12, NP⃗ = JP⃗ (lire JC⃗) et (FC) (lire (BG))** ; p.121 figure, B' étiqueté C ; p.122 nom du vecteur unitaire (k⃗) manquant.
+- Doutes : la version corrigée de l'ex. 9 est une reconstruction du lecteur, non confirmée par la source.
+
+## 2.18 Chapitre 18 — Dénombrement (manuel 222334P00, p.140–156 ; « Chapitre 8 » du tome 2)
+
+**Page de garde (p.140)** — « Chapitre 8 — Dénombrement ». Citation : « La mathématique est une science dangereuse : elle dévoile les
+supercheries et les erreurs de calcul. » — Galilée.
+
+**Plan du chapitre** : **Pour commencer** (p.141, act. 1–2) · **Cours** : **1. Cardinal d'un ensemble fini** (p.142–143, act. 1–5) ·
+**2. Produit cartésien d'ensembles finis** (p.143–145, act. 1–7) · **3. Permutations** (p.145, act. 1–4) · **4. Arrangements** (p.146–147,
+act. 1–6) · **5. Combinaisons** (p.147–150, act. 1–11) · **6. Le Binôme de Newton** (p.150, act. 1–4) · **QCM – VRAI – FAUX** (p.151) ·
+**Mobiliser ses compétences** (p.152, 2 situations) · **Exercices et problèmes** (p.153–154, 20 exercices) · **Avec l'ordinateur** (p.155) ·
+**Math – culture** (p.156). Aucun exercice résolu.
+
+(« CL » = complément du lecteur : réponse ou résultat recalculé, non imprimé. Dans cette fiche, C(n, p) transcrit la notation du manuel
+« C avec p en exposant et n en indice », et A(n, p) la notation « A avec p en exposant et n en indice » ; voir Notations.)
+
+### Pour commencer (p.141)
+
+- **Act. 1** : tableau à 4 cases alignées, numérotées de 1 à 4, de couleurs distinctes : bleue, jaune, rouge, verte. Donner un tableau tel que :
+  1. la case 1 est verte et la case 4 est rouge ; 2. la case 2 est à côté de la case rouge et la case 4 est verte ; 3. la case 3 est jaune et la
+  case 4 est bleue, et si la case 1 est verte alors la case 2 est rouge. CL (un tableau suffit ; ici tous) : 1. V-B-J-R ou V-J-B-R ; 2. la rouge est
+  en 1 ou en 3 : R-B-J-V, R-J-B-V, B-J-R-V, J-B-R-V ; 3. V-R-J-B ou R-V-J-B (la condition est alors toujours remplie).
+- **Act. 2** : 10 boules, chacune soit noire soit blanche, soit pleine soit creuse. X : partie de 3 boules telle qu'il existe au moins une boule
+  blanche et creuse, et que si X contient une boule pleine alors celle-ci est noire. Donner X vérifiant de plus : 1. X contient 3 boules creuses ;
+  2. X contient une boule noire et creuse ; 3. X contient 3 boules pleines ; 4. X contient au moins deux boules pleines. CL : 1. par exemple trois
+  blanches creuses ; 2. par exemple deux blanches creuses et une noire creuse ; 3. **impossible** (X contient déjà une boule creuse) ; 4. une blanche
+  creuse et deux noires pleines, seule composition possible.
+
+### Cours — Activités
+
+**1. Cardinal d'un ensemble fini** (p.142–143)
+
+- **Act. 1** (p.142) : nombre d'éléments de l'ensemble 1. des entiers naturels pairs et inférieurs à 100 ; 2. des entiers naturels impairs et
+  inférieurs à 100. CL : 51 si « inférieurs » veut dire ≤ 100 (0 compris), 50 au sens strict ; 50.
+- **Act. 2** (p.142) : C ensemble des diviseurs de 15, D des diviseurs de 8, E des diviseurs de 12. 1. card(C ∩ D), card(E ∩ D), card(C ∩ E) ;
+  2. card(C ∪ D), card(E ∪ D), card(C ∪ E). CL : C = {1, 3, 5, 15}, D = {1, 2, 4, 8}, E = {1, 2, 3, 4, 6, 12} ; 1 ; 3 ; 2 ; puis 7 ; 7 ; 8.
+- **Act. 3** (p.142) : 1. E ensemble des diviseurs de 42 ; 2. A ensemble des éléments impairs de E ; 3. Ā ensemble des éléments de E qui n'appartiennent
+  pas à A. CL : {1, 2, 3, 6, 7, 14, 21, 42} ; {1, 3, 7, 21} ; {2, 6, 14, 42}.
+- **Act. 4** (p.142–143) : E ensemble des entiers n tels que 1 ≤ n ≤ 100 ; M(a) = {n ∈ E tel que n est un multiple de a}. 1. a. card M(2), card M(5),
+  card M(10) ; b. en déduire le nombre d'éléments de E divisibles par 2 et non par 5 ; c. nombre d'éléments divisibles « soit par 2, soit par 5 » ;
+  3. card M(3), card M(7), card(M(3) ∪ M(7)) ; 4. card(M(6) ∪ M(25)) [sic : pas de question 2]. CL : 50, 20, 10 ; 40 ; 60 (au sens de la réunion ;
+  « ou » exclusif : 50) ; 33, 14, 43 (4 multiples de 21) ; 16 + 4 − 0 = 20.
+- **Act. 5** (p.143) : E = {(1, 1) ; (1, 2) ; (1, 3) ; (2, 3)}, A = {(1, 2)}, B = {(1, 1) ; (1, 3)}. Cardinal de Ā, A ∪ B, A ∩ B̄, Ā ∪ B̄.
+  CL : 3 ; 3 ; 1 ; 4.
+
+**2. Produit cartésien d'ensembles finis** (p.143–145)
+
+- **Act. 1** (p.143) : E ensemble des entiers naturels non nuls ≤ 6, F ensemble des entiers négatifs non nuls ≥ −6. Cardinal de E × F. CL : 36.
+- **Act. 2** (p.143) : abonnement à deux activités, une le samedi (2003 : théâtre, musique, sport {T, M, S}), une le dimanche (cinéma, peinture {C, P}) ;
+  couple (a, b). 1. compléter le tableau à double entrée (lignes T, M, S ; colonnes C, P ; case donnée (T, C)) ; 2. nombre d'abonnements ; 3. en 2005,
+  5 activités le samedi et 6 le dimanche : combien ? CL : 6 ; 30.
+- **Act. 3** (p.143–144) : pièce, pile (P) ou face (F). 1. deux lancers, couple (a, b) : a. nombre d'issues ; b. issues où figure une seule fois face ;
+  c. une seule fois pile ; d. aucune fois pile ; 2. trois lancers, triplet (a, b, c) : a. compléter l'arbre de choix (colonnes « 1er lancer »,
+  « 2ème lancer », « 3ème lancer », « Issues possibles » ; 8 branches ; (P, P, P) donné) ; b. nombre d'issues ; c. une seule fois face ; d. trois fois
+  pile ; e. aucune fois face. CL : 4 ; 2 ; 2 ; 1 ; puis 8 ; 3 ; 1 ; 1.
+- **Act. 4** (p.144) : urne, trois boules A, I, L ; on tire une boule, on note la lettre, on la remet. 1. trois fois : nombre de triplets ; 2. dix fois :
+  nombre de dix-uplets. CL : 3³ = 27 ; 3¹⁰ = 59 049.
+- **Act. 5** (p.144) : bit (0 ou 1), octet = succession de huit bits (exemple 00011001). Nombre d'octets : 1. possibles ; 2. commençant par 1 ; 3. par 0 ;
+  4. par 00. CL : 256 ; 128 ; 128 ; 64.
+- **Act. 6** (p.144) : commode à trois tiroirs, objets distincts, un tiroir peut contenir zéro, un ou plusieurs objets. Nombre de rangements pour 1. deux ;
+  2. trois ; 3. vingt objets. CL : 3² = 9 ; 3³ = 27 ; 3²⁰ = 3 486 784 401.
+- **Act. 7** (p.145) : code d'accès : une lettre suivie de trois chiffres ; lettres A, B, C ; chiffres 1 à 9. Nombre de codes : 1. en tout ;
+  2. commençant par A ; 3. commençant par B9 ; 4. comportant trois chiffres distincts. CL : 3 × 9³ = 2187 ; 729 ; 81 ; 3 × 9 × 8 × 7 = 1512.
+
+**3. Permutations** (p.145)
+
+- **Act. 1** : « On appelle anagramme du mot MAI tout mot (ayant un sens ou non) formé des trois lettres M, A et I. » 1. nombre d'anagrammes de MAI ;
+  2. de NATUREL. CL : 6 ; 7! = 5040.
+- **Act. 2** : huit personnes choisissent un nombre compris entre 1 et 8 ; « Combien y a-t-il de choix distincts possibles ? » CL : 8! = 40 320, en
+  comprenant que les huit nombres choisis sont tous distincts (sens voulu par la section ; sans cette condition, 8⁸ = 16 777 216).
+- **Act. 3** : mot de n lettres distinctes : nombre d'anagrammes. CL : n!.
+- **Act. 4** : 1. calculer 4!, 5!, 6!, 7!, 8! ; 2. 5!/3! ; 5!/8! ; 125!/123! ; 104!/99! ; 3. n ≥ 3, simplifier n!/(n − 1)! ; (n + 1)!/(n − 1)! ;
+  (n − 2)!/n!. CL : 24, 120, 720, 5040, 40 320 ; 20 ; 1/336 ; 15 500 ; 11 035 502 400 ; n ; n(n + 1) ; 1/(n(n − 1)).
+
+**4. Arrangements** (p.146–147)
+
+- **Act. 1** (p.146) : mots à deux lettres distinctes avec A, B, C, D, E, F ; arbre de choix, nombre de mots. CL : 30.
+- **Act. 2** (p.146) : parking, dix places libres numérotées de 1 à 10 ; nombre de façons de garer une, deux, trois, neuf, dix voitures. CL : 10 ; 90 ;
+  720 ; 3 628 800 ; 3 628 800.
+- **Act. 3** (p.146) : E de cardinal n, 1 ≤ p ≤ n. 1. montrer que le nombre d'arrangements de p éléments est n × (n − 1) × … × (n − p + 1) ; 2. en déduire
+  que ce produit vaut n!/(n − p)!.
+- **Act. 4** (p.146) : association de 50 membres, bureau de quatre (président, vice-président, secrétaire, trésorier). CL : 50 × 49 × 48 × 47 = 5 527 200.
+- **Act. 5** (p.146) : six jetons numérotés de 10 à 15, trois tirés successivement sans remise. CL : 6 × 5 × 4 = 120.
+- **Act. 6** (p.147) : dénombrer les applications injectives de E vers F : 1. card E = 4, card F = 3 ; 2. card E = 4, card F = 10 ; 3. card E = p,
+  card F = n, n ≥ p. CL : 0 ; A(10, 4) = 5040 ; A(n, p).
+
+**5. Combinaisons** (p.147–150)
+
+- **Act. 1** (p.147) : E = {a, b, c, d}. 1. nombre de parties à un, trois, quatre éléments ; 2. « On convient que la seule partie de E à zéro élément est la
+  partie vide et on note P(E) l'ensemble de toutes les parties de E. » card(P(E)). CL : 4 ; 4 ; 1 ; 16 (1 + 4 + 6 + 4 + 1).
+- **Act. 2** (p.147) : six activités ; de combien de façons un adhérent peut-il choisir ses activités ? CL : 2⁶ = 64 (63 s'il en choisit au moins une).
+- **Act. 3** (p.147) : 1. C(0, 0) = 1 et C(n, 0) = 1 ; pour n ≥ 1 : 2. C(n, 1) = n et C(n, n) = 1 ; 3. C(n, n − 1) = n.
+- **Act. 4** (p.148) : 1. mot de dix lettres avec trois a et sept b (bande de dix cases) : « On commence par mettre les a, en choisissant trois cases parmi
+  les dix. On place ensuite les b. Le nombre de mots est donc C(10, 3). Qu'obtient-on en commençant par mettre les b ? » 2. a. choisir une partie à p éléments
+  revient à choisir une partie à n − p éléments ; b. en déduire C(n, n − p) = C(n, p). CL : C(10, 7) = C(10, 3) = 120.
+- **Act. 5** (p.148) : loto, six nombres distincts parmi les entiers de 1 à 49 ; « résultat » = ensemble des six nombres. 1. un tirage est un arrangement
+  de six nombres parmi 49 : combien ? 2. tirage 21, 10, 7, 43, 2, 29 : nombre de permutations de ces six nombres ; 3. combien de tirages conduisent au même
+  ensemble ? CL : A(49, 6) = 10 068 347 520 ; 720 ; 720 ; d'où C(49, 6) = 13 983 816 résultats.
+- **Act. 6** (p.148) : n ≥ 1, 0 ≤ p ≤ n : montrer C(n, p) = A(n, p)/p!.
+- **Act. 7** (p.148) : urne, trois boules blanches et cinq noires, quatre tirées simultanément. Nombre de tirages : 1. possibles ; contenant 2. une seule
+  blanche ; 3. deux blanches ; 4. trois blanches ; 5. quatre blanches ; 6. au moins une blanche ; 7. quatre noires ; 8. deux noires. CL : 70 ;
+  3 × 10 = 30 ; 3 × 10 = 30 ; 1 × 5 = 5 ; 0 ; 65 ; 5 ; 30.
+- **Act. 8** (p.149) : 1 ≤ p ≤ n − 1, E de cardinal n, e ∈ E. 1. a. parties à p éléments contenant e ; b. ne contenant pas e ; c. en déduire
+  C(n, p) = C(n − 1, p − 1) + C(n − 1, p) ; 2. **triangle de Pascal** : « La formule […] permet de calculer de proche en proche les nombres C(n, p). En effet si on
+  place dans un tableau à la n-ème ligne et pième colonne le nombre C(n, p), (voir schéma ci contre), on obtient un tableau appelé triangle de Pascal. »
+  Compléter pour n = 6 (lignes n = 0 à 6, colonnes p = 0 à 6 ; lignes 0 à 3 données, ligne 4 : 1, 4, … ; un cadre en L entoure 1, 3 de la ligne 3 et le 4 de
+  la ligne 4). CL : C(n − 1, p − 1) ; C(n − 1, p) ; ligne 4 : 1 4 6 4 1 ; ligne 5 : 1 5 10 10 5 1 ; ligne 6 : 1 6 15 20 15 6 1.
+- **Act. 9** (p.149) : polygone A₁A₂…A_n, n ≥ 3 (figure : heptagone avec A₁, A₂, A₃, A₄, A₅, A_n nommés et les diagonales [A₁A₃], [A₁A₅]). 1. nombre de
+  segments d'extrémités deux sommets ; 2. « Une diagonale du polygone est un segment d'extrémités deux sommets non consécutifs de celui-ci. » Nombre de
+  diagonales. CL : C(n, 2) = n(n − 1)/2 ; C(n, 2) − n = n(n − 3)/2.
+- **Act. 10** (p.149) : jeu de 32 cartes, main = ensemble de cinq cartes. Nombre de mains : 1. possibles ; 2. contenant le valet de pique ; 3. contenant
+  exactement une carte de couleur rouge ; 4. au plus une reine ; 5. aucun roi ; 6. au moins un roi. CL : C(32, 5) = 201 376 ; C(31, 4) = 31 465 ;
+  16 × C(16, 4) = 29 120 ; C(28, 5) + 4 × C(28, 4) = 98 280 + 81 900 = 180 180 ; 98 280 ; 103 096.
+- **Act. 11** (p.150) : n ≥ 3, E = {0, 1, …, n}. 1. a. 0 ≤ p ≤ n : nombre de couples (x, p) avec x < p ; b. nombre de couples (x, y) avec x < y ; c. en
+  déduire 1 + 2 + … + n = C(n + 1, 2) ; 2. a. nombre de triplets (x, p, z) avec x < p < z ; b. nombre de triplets (x, y, z) avec x < y < z ; c. en déduire
+  (n − 1) + 2(n − 2) + … + p(n − p) + … + (n − 1) = C(n + 1, 3). CL : p ; C(n + 1, 2) ; p(n − p) ; C(n + 1, 3).
+
+**6. Le Binôme de Newton** (p.150)
+
+- **Act. 1** : a et b réels. 1. a. développer (a + b)³ ; b. vérifier (a + b)³ = C(3, 0)a³b⁰ + C(3, 1)a²b¹ + C(3, 2)a¹b² + C(3, 3)a⁰b³ ; 2. à l'aide du triangle
+  de Pascal, développer (a + b)⁴, (a + b)⁵, (a + b)⁶ ; 3. développer (a + 1)⁶, (a − 1)⁵. CL : a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴ ;
+  a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵ ; a⁶ + 6a⁵b + 15a⁴b² + 20a³b³ + 15a²b⁴ + 6ab⁵ + b⁶ ; a⁶ + 6a⁵ + 15a⁴ + 20a³ + 15a² + 6a + 1 ;
+  a⁵ − 5a⁴ + 10a³ − 10a² + 5a − 1.
+- **Act. 2** : 1. n non nul : a. développer (2 + 1)ⁿ ; b. en déduire C(n, 0) + 2C(n, 1) + 2²C(n, 2) + … + 2ⁿC(n, n) ; 2. n pair, n ≥ 2 : a. développer (1 + 1)ⁿ
+  et (1 − 1)ⁿ ; b. en déduire que C(n, 0) + C(n, 2) + C(n, 4) + … + C(n, n) et C(n, 1) + C(n, 3) + C(n, 5) + … + C(n, n − 1) sont égaux, et leur valeur commune.
+  CL : 3ⁿ ; 2^{n−1}.
+- **Act. 3** : E de cardinal n. 1. le nombre de toutes les parties de E est C(n, 0) + C(n, 1) + … + C(n, n) ; 2. en déduire qu'il est égal à 2ⁿ.
+- **Act. 4** : f : x ↦ (1 + x)ⁿ, n ≥ 2. 1. a. calculer f′(x) de deux façons ; b. en déduire S₁ = C(n, 1) + 2C(n, 2) + 3C(n, 3) + … + nC(n, n) ; 2. de même
+  S₂ = 2C(n, 2) + 6C(n, 3) + … + n(n − 1)C(n, n) ; 3. en déduire S₃ = 2²C(n, 2) + 3²C(n, 3) + … + n²C(n, n). CL : n·2^{n−1} ; n(n − 1)·2^{n−2} ;
+  S₃ = S₁ + S₂ − n = n(n + 1)·2^{n−2} − n (la somme imprimée commence à 2², sans le terme C(n, 1) = n).
+
+### Cours — Encadrés (VERBATIM) — 14 encadrés
+
+> **Vocabulaire et notation** (p.142, hors encadré) — « Un ensemble qui a un nombre fini d'éléments est dit fini. Dans ce cas, on appelle cardinal de E le
+> nombre de ses éléments. Lorsqu'un ensemble E a n éléments, on dit que son cardinal est n. On note alors card E = n. Un ensemble qui a zéro éléments, est
+> appelé l'ensemble vide et est noté Ø. »
+
+> **Encadré bleu** (p.142) — « Soit A et B deux ensembles finis. Leur intersection A ∩ B, qui se lit "A inter B", est l'ensemble des éléments qui
+> appartiennent à la fois à A et à B. Les ensembles A et B sont dits disjoints lorsqu'ils n'ont aucun élément en commun. A et B sont disjoints équivaut à
+> A ∩ B = Ø. »
+
+> **Encadré bleu** (p.142) — « Soit A et B deux ensembles finis. Leur réunion A ∪ B, qui se lit "A union B", est l'ensemble dont les éléments appartiennent
+> à A ou à B. Si A et B sont disjoints, alors card(A ∪ B)=cardA + cardB. Si A et B ne sont pas disjoints, alors card(A ∪ B)=cardA + cardB – card(A ∩ B). »
+
+> **Encadré bleu** (p.142) — « Soit E un ensemble fini, de cardinal n et A une partie de E. Le complémentaire Ā de A dans E est l'ensemble des éléments de E
+> qui n'appartiennent pas à A. On a alors A ∪ Ā = E ; A ∩ Ā = Ø ; card Ā = n - card A. »
+
+> **Encadré bleu** (p.143) — « Le produit cartésien E x F, se lit " E croix F ", est l'ensemble des couples (x, y) tels que x appartient à E et y appartient à
+> F. On a card(E x F) = cardE x cardF. »
+
+> **Encadré bleu** (p.144) — « Soit E un ensemble non vide et fini. Le produit cartésien E × E × ... × E (p fois) est l'ensemble des p-uplets (x₁, x₂, ..., x_p)
+> tels que x_i appartient à E. On le note Eᵖ et on a card(Eᵖ) = (cardE)ᵖ. »
+
+> **Définition** (p.145) — « Soit E un ensemble fini non vide de cardinal n. On appelle permutation des n éléments de E tout n-uplet d'éléments distincts
+> de E. »
+
+> **Encadré** (p.145) — « Le nombre de permutations des n éléments de E est égal à n x (n–1) x …x 1. »
+
+> **Notation** (p.145, hors encadré) — « Soit n un entier naturel non nul. On appelle factorielle de n et on note n!, l'entier 1x 2x …x n. Par suite, le
+> nombre de permutation [sic : permutations] des n éléments de E est égal à n!. On convient que 0!=1. »
+
+> **Définition** (p.146) — « Soit E un ensemble fini non vide de cardinal n et p un entier naturel tel que 1 ≤ p ≤ n. On appelle arrangement de p éléments de
+> E tout p-uplet d'éléments distincts de E. »
+
+> **Théorème** (p.146) — « Soit E un ensemble fini non vide de cardinal n et p un entier naturel tel que 1 ≤ p ≤ n. Le nombre d'arrangements de p éléments de E
+> est l'entier noté A(n, p), (on lit «A, n, p»), tel que A(n, p) = n × (n − 1) × ... × (n − p + 1) = n!/(n − p)!. On convient que A(n, 0) = 1. »
+
+> **Encadré bleu** (p.147) — « Soit f une application d'un ensemble E vers un ensemble F. On dit que f est injective lorsque pour tous x, x' de E tels que
+> x ≠ x', on a f(x) ≠ f(x'). »
+
+> **Définition** (p.147) — « Soit E un ensemble fini non vide de cardinal n et p un entier naturel tel que 0 ≤ p ≤ n. On appelle combinaison de p éléments
+> de E, toute partie à p éléments distincts de E. »
+
+> **Encadré** (p.147) — « Le nombre de parties à p éléments d'un ensemble à n éléments est l'entier naturel noté C(n, p), (on lit « C, n, p »), ou (n sur p entre
+> parenthèses). »
+
+> **Théorème** (p.148) — « Soit n et p deux entiers naturels tels que 0 ≤ p ≤ n. Alors C(n, p) = n!/((n − p)! p!). »
+
+> **Binôme de Newton** (p.150, encadré bleu) — « Soit a et b deux réels. Pour tout entier naturel non nul n, on a,
+> (a + b)ⁿ = C(n, 0)aⁿb⁰ + C(n, 1)a^{n−1}b¹ + C(n, 2)a^{n−2}b² + ... + C(n, n)a⁰bⁿ. »
+
+Résultats établis en activité, sans encadré : C(n, 0) = C(n, n) = 1, C(n, 1) = C(n, n − 1) = n (act. 3) ; C(n, n − p) = C(n, p) (act. 4) ;
+C(n, p) = A(n, p)/p! (act. 6) ; C(n, p) = C(n − 1, p − 1) + C(n − 1, p) (act. 8) ; nombre de parties = 2ⁿ (act. 3 du § 6).
+
+### QCM – VRAI – FAUX (p.151) — réponses = complément du lecteur
+
+**QCM** « Cocher la réponse exacte. »
+1. Avec les lettres Q, C et M, tous les mots à trois lettres distinctes ; on en obtient ☐ 6 ☐ 9 ☐ 27. → **6** (3!).
+2. Urne, quatre boules numérotées 1, 2, 3, 4, trois tirées successivement avec remise ; nombre de tirages ☐ 6 ☐ 12 ☐ 64. → **64** (4³).
+3. Une assemblée élit un bureau de trois membres parmi quatre candidats ; nombre de bureaux ☐ 24 ☐ 4 ☐ 64. → **ambigu** : 24 si les trois postes sont
+   distincts (sens de « bureau » p.146, act. 4), 4 si l'on ne compte que les groupes. À reformuler avant tout usage.
+4. Nombre de droites passant par deux sommets distincts d'un pentagone ☐ C(5, 2) ☐ A(5, 2) ☐ 2⁵. → **C(5, 2)** (= 10).
+5. Triangles formés par trois sommets distincts d'un pentagone ☐ 3⁵ ☐ A(5, 3) ☐ C(5, 3). → **C(5, 3)** (= 10).
+
+**VRAI – FAUX** : 1. Les anagrammes du mot ANANAS sont au nombre de 6!. → **Faux**. 2. … au nombre de 6!/(2! × 3!). → **Vrai** (60 : trois A, deux N, un S).
+3. Lorsqu'on lance successivement quatre dés, plus que la moitié des issues possibles contiennent au moins 1 (« au moins un 1 »). → **Vrai**
+(6⁴ − 5⁴ = 671 sur 1296, environ 51,8 %). 4. Parmi les mots de 8 lettres écrits à l'aide des lettres O et S, il y a 2⁸ − (1 + C(8, 1) + C(8, 2)) mots qui
+contiennent au moins 3 fois la lettre S. → **Vrai** (219). 5. Dans un jeu de 32 cartes, le nombre de mains de 5 cartes contenant 2 as et 3 cœurs est
+C(4, 2) × C(8, 3). → **Faux** : l'as de cœur est à la fois un as et un cœur ; le compte exact est 1428 (3 × C(7, 2) × 21 = 1323 mains avec l'as de cœur,
+C(3, 2) × C(7, 3) = 105 sans lui), et non 336.
+
+### Mobiliser ses compétences (p.152)
+
+- **Situation 1** : anagrammes de 1. ESSENTIEL ; 2. MATHEMATIQUES. CL : 9!/(3! 2!) = 30 240 (E × 3, S × 2) ; 13!/(2!)⁴ = 389 188 800 (M, A, T, E deux fois).
+- **Situation 2** : réseau quadrillé de 10 carreaux sur 5 ; A coin inférieur gauche, Z coin supérieur droit ; on ne se dirige que vers la droite ou vers le
+  haut. Avec A(0, 0) : B(1, 0), C(0, 1), E(1, 1), M(5, 2), Z(10, 5) (lu sur la figure). 1. mots à 15 lettres contenant 10 d et 5 h ; 2. en déduire le nombre de
+  chemins de A à Z ; 3. a. de A à E ; b. de E à Z ; c. de A à Z par E ; 4. de A à Z par E puis M. CL : C(15, 5) = 3003 ; 3003 ; 2 ; C(13, 4) = 715 ; 1430 ;
+  2 × C(5, 1) × C(8, 3) = 2 × 5 × 56 = 560.
+
+### Exercices et problèmes (p.153–154) — 20 exercices
+
+- **Ex. 1** (p.153) : appareil électroménager, deux défauts A et B ; sur cent : dix ont A (et peut-être B), huit ont B (et peut-être A), quatre ont les
+  deux. Combien n'ont aucun défaut ? CL : 100 − (10 + 8 − 4) = 86.
+- **Ex. 2** (p.153) : 1. calculer 10!/p! pour tout 0 ≤ p ≤ 8 ; 2. n ≥ 2 : a. (n − 1)n est pair ; b. en déduire que pour 0 ≤ p ≤ n − 2, n!/p! est pair.
+  CL : 3 628 800 ; 3 628 800 ; 1 814 400 ; 604 800 ; 151 200 ; 30 240 ; 5040 ; 720 ; 90.
+- **Ex. 3** (p.153) : montrer a. 2 × 4 × … × 200 = 2¹⁰⁰ · 100! ; b. (2 × 4 × … × 2000)/(3 × 5 × … × 2001) = (2¹⁰⁰⁰ · 1000!)²/2001!. (Vérifié : égalités justes.)
+- **Ex. 4** (p.153) : 1. n! pour n ∈ {2, 3, 4, 5} ; 2 à 5. à partir de quel n, n! est-il multiple de 10 ; 20 ; 100 ; 1000 ? 6. trois derniers chiffres de
+  1! + 2! + 3! + 4! + … + 2006!. CL : 2, 6, 24, 120 ; 5 ; 5 ; 10 ; 15 ; 313.
+- **Ex. 5** (p.153) : nombres 1. de quatre chiffres ; 2. de quatre chiffres distincts ; 3. pairs de quatre chiffres ; 4. pairs de quatre chiffres distincts ;
+  5. de quatre chiffres distincts contenant au moins l'un des chiffres 0, 1, 2. CL : 9000 ; 4536 ; 4500 ; 2296 ; 4536 − 840 = 3696.
+- **Ex. 6** (p.153) : mains de 8 cartes d'un jeu de 32 contenant a. un seul as ; b. exactement deux as ; c. au moins un as ; d. au moins un as et au moins un
+  valet. CL : 4 × C(28, 7) = 4 736 160 ; 6 × C(28, 6) = 2 260 440 ; C(32, 8) − C(28, 8) = 7 410 195 ; C(32, 8) − 2C(28, 8) + C(24, 8) = 5 037 561.
+- **Ex. 7** (p.153) : grille de mots croisés de 10 lignes et 12 colonnes, 23 cases noircies : nombre de grilles. CL : C(120, 23).
+- **Ex. 8** (p.153) : 4 lettres A, 5 B, 9 C : mots à 18 lettres. CL : 18!/(4! 5! 9!) = 6 126 120.
+- **Ex. 9** (p.153) : deux dés de couleurs différentes, faces 1 à 6. 1. issues ; 2. deux chiffres pairs ; 3. un pair et un impair ; 4. somme 4 ; 5. somme 9 ;
+  6. somme strictement supérieure à 3. CL : 36 ; 9 ; 18 ; 3 ; 4 ; 33.
+- **Ex. 10** (p.154) : grenouille, escalier de 13 marches, saut d'une marche ou par-dessus une marche (de n à n + 2). Nombre de façons d'arriver au sommet.
+  CL : 377 (suite u_{n+2} = u_{n+1} + u_n, u₁ = 1, u₂ = 2, départ au pied de l'escalier).
+- **Ex. 11** (p.154) : ligne de 25 stations ; chaque station délivre des billets de première ou de deuxième classe pour chacune des autres ; billet A vers B
+  distingué de B vers A ; ligne prolongée de trois stations : nombre de nouveaux types de billets. CL : 2(28 × 27 − 25 × 24) = 312.
+- **Ex. 12** (p.154) : façons de s'asseoir autour d'une table ronde pour 1. trois ; 2. quatre ; 3. huit personnes. CL : à rotation près, (n − 1)! : 2 ; 6 ; 5040
+  (convention non précisée par le manuel).
+- **Ex. 13** (p.154) : anagrammes de BLANCHE. 1. nombre ; 2. se terminant par E ; 3. où E suit H ; 4. ne commençant pas par B ; 5. où les voyelles sont séparées
+  exactement par deux lettres. CL : 5040 ; 720 ; 720 (E juste après H ; 2520 si « suit » veut dire « placé après ») ; 4320 ; 4 × 2 × 5! = 960.
+- **Ex. 14** (p.154) : trois filles et trois garçons dans une rangée de six places, en alternant. CL : 2 × 3! × 3! = 72.
+- **Ex. 15** (p.154) : séparer douze personnes en trois groupes a. de deux, quatre et six ; b. de quatre chacun. CL : 12!/(2! 4! 6!) = 13 860 ;
+  12!/((4!)³ 3!) = 5775 (groupes non numérotés).
+- **Ex. 16** (p.154) : huit activités, façons de choisir ses activités. CL : 2⁸ = 256 (255 si l'on en choisit au moins une).
+- **Ex. 17** (p.154) : Braille, points obtenus « à travers au moins l'un des six trous » d'une grille de 3 lignes et 2 colonnes. Caractères formés avec 1. 5 ;
+  2. 4 ; 3. 3 trous ; 4. en tout. CL : 6 ; 15 ; 20 ; 2⁶ − 1 = 63.
+- **Ex. 18** (p.154) : trois dés lancés simultanément : issues si les dés sont a. discernables ; b. indiscernables. CL : 216 ; 6 + 30 + 20 = 56.
+- **Ex. 19** (p.154) : 1. A = C(100, 0) + C(100, 2) + … + C(100, 100) et B = C(100, 1) + C(100, 3) + … + C(100, 99) ; 2. 1 ≤ p ≤ n + 1 : a. vérifier
+  C(n + 1, p) = ((n + 1)/p)·C(n, p − 1) ; b. en déduire S = (1/1)C(100, 0) + (1/2)C(100, 1) + … + (1/101)C(100, 100). CL : A = B = 2⁹⁹ ; S = (2¹⁰¹ − 1)/101.
+- **Ex. 20** (p.154) : choisir trois entiers compris entre 1 et 9 qui soient trois termes consécutifs d'une suite arithmétique. CL : 16 ensembles de trois
+  entiers distincts (raisons 1, 2, 3, 4 : 7 + 5 + 3 + 1).
+
+**Avec l'ordinateur** (p.155) — Séquence 1 : logiciel de géométrie dynamique, pentagone ABCDE inscrit dans un cercle, ses diagonales, puis hexagone avec F sur
+l'arc AE ; conjecturer et démontrer le nombre de segments et de diagonales d'un polygone à n sommets (CL : 5 ; 9 ; n(n − 3)/2). Séquence 2 : triangle de Pascal au
+tableur : des 1 en A6:A16, de 1 à 10 en B7:B16 et B7:K7, formule `=SI($B3>=C$2;COMBIN($B3;C$2);"")` « dans la cellule C3 », recopiée en C3:K11, C2:K2 masquées.
+[sic] DÉCALAGE DE LIGNES : avec les données en ligne 7, comme sur la feuille imprimée, il faut lire cellule **C8**, `=SI($B8>=C$7;COMBIN($B8;C$7);"")`,
+champ **C8:K16**, et masquer **C7:K7**.
+
+**Math – culture** (p.156) — Triangle « dit de Pascal » décrit par Zhu Shijie en 1303 (*le Miroir de Jade des Quatre Inconnues*), connu des mathématiciens
+arabes (Al Karaji, Omar Khayam) ; Pascal, 1654, étude systématique et raisonnement par récurrence. Pairs et impairs coloriés : triangle de Sierpinski.
+
+### Notations et vocabulaire officiel
+
+- card E ; Ø ; A ∩ B « A inter B » ; A ∪ B « A union B » ; Ā complémentaire de A dans E ; E × F « E croix F » ; couple, triplet, p-uplet, n-uplet ; Eᵖ ; P(E)
+  ensemble des parties.
+- **Combinaisons** : C avec p en exposant (en haut) et n en indice (en bas), lu « C, n, p », ou coefficient entre parenthèses, n au-dessus de p. **Arrangements** :
+  A avec p en haut et n en bas, lu « A, n, p ». En LaTeX : `C_n^p`, `\binom{n}{p}`, `A_n^p`. Le manuel n'écrit jamais C(n, p).
+- n! « factorielle de n » ; 0! = 1 ; A(n, 0) = 1 par convention ; « arbre de choix » ; « triangle de Pascal » ; « Binôme de Newton » ; « anagramme » ;
+  « main » ; tirage « successivement avec remise », « successivement sans remise », « simultanément » ; « discernables / indiscernables ».
+
+### Bornes de scope
+
+- ✅ INCLUS : cardinal, réunion, intersection, complémentaire, produit cartésien ; p-uplets (nᵖ) ; permutations et n! ; arrangements ; combinaisons ; symétrie,
+  relation et triangle de Pascal ; binôme de Newton et sommes de coefficients ; nombre de parties 2ⁿ ; anagrammes avec lettres répétées ; tirages (trois types),
+  cartes, dés, codes, chemins sur quadrillage ; dénombrement par le complémentaire (« au moins un ») ; applications injectives (définition donnée).
+- ⛔ EXCLU (non abordé ici) : toute probabilité (chapitre 20) ; formule du crible à trois ensembles ; combinaisons avec répétition en théorie (seul l'ex. 18 b y
+  touche, par énumération) ; surjections, bijections comme théorie ; notation Σ dans le binôme ; formule de Vandermonde ; binôme avec des complexes ;
+  dénombrements par récurrence comme méthode de cours (seul l'ex. 10 y conduit).
+
+### Notions pour le chapitre
+
+1. Cardinal d'un ensemble fini : réunion, intersection, complémentaire.
+2. Produit cartésien et p-uplets : nᵖ choix successifs avec remise.
+3. Permutations et factorielle.
+4. Arrangements : choix ordonnés sans remise.
+5. Combinaisons : choix non ordonnés, formule, symétrie.
+6. Relation et triangle de Pascal.
+7. Binôme de Newton et sommes de coefficients.
+8. Choisir le bon modèle : tirages, « au moins un », anagrammes, chemins.
+
+### Lecture
+
+- Pages lues à l'image : p.140 à 156, 17 sur 17 (figure p.152 relue agrandie).
+- Erreurs de la source : p.142–143 act. 4, pas de question 2 ; p.145 « le nombre de permutation » ; p.147 « toute partie à p éléments distincts » (redondant) ;
+  p.150 act. 4, C(n, 3) mal composé dans S₂ ; p.155 **décalage de lignes dans la séquence 2**.
+- Énoncés ambigus : p.142 act. 1 (« inférieurs à ») ; p.143 act. 4 (« soit… soit ») ; p.145 act. 2 (choix distincts) ; p.151 **QCM 3** ; p.154 ex. 12, 13.3, 15.
+- p.141 act. 2 question 3 : condition impossible, sans que le manuel le signale (sans doute voulu).
+
+## 2.19 Chapitre 19 — Statistiques (manuel 222334P00, p.157–185 ; « Chapitre 9 » du tome 2)
+
+**Page de garde (p.157)** — « Chapitre 9 — Statistiques ». Citation : « Il n'y a pas de place durable dans le monde pour les mathématiques
+laides. » — Hardy.
+
+**Plan du chapitre** : **page d'introduction** (p.158, sans titre ; pas de rubrique « Pour commencer ») · **Cours** : **1. Médiane et quartiles** :
+1.1 Définition (p.159–160, act. 1–3) ; 1.2 Propriétés de la médiane et des quartiles (p.160–161, act. 1) ; 1.3 Comparaison de deux séries
+statistiques (p.161–162, act. 1–3) · **2. Moyenne et écart-type** : 2.1 Définition (p.162–163, deux « Activité 1 ») ; 2.2 Propriétés de la moyenne et
+de l'écart-type (p.163, act. 1) ; 2.3 Distribution normale (p.164–166, act. 1–5) ; 2.4 Comparaison de deux séries statistiques (p.166–168, act. 1–5) ·
+**3. Comparaison de séries chronologiques** (p.168–169, act. 1–3) · **4. Série statistique à deux variables** : 4.1 Définition (p.169–174, act. 1–7) ·
+**QCM – VRAI – FAUX** (p.175) · **Mobiliser ses compétences** (p.176, 1 situation, 2 applications) · **Exercices et problèmes** (p.177–183,
+21 exercices) · **Avec l'ordinateur** (p.184) · **Math – culture** (p.185). Aucun exercice résolu.
+
+(« CL » = complément du lecteur : réponse ou résultat recalculé, non imprimé. Tous les quartiles et médianes « CL » suivent la **définition du
+manuel** : Q₁ = x_[N/4]+1, médiane = x_[N/2]+1, Q₃ = x_[3N/4]+1, [ ] désignant la partie entière. Quand N est pair, ce n'est PAS la demi-somme des
+deux valeurs centrales. Les écarts-types sont calculés avec V = moyenne des carrés − carré de la moyenne, sans correction N − 1.)
+
+### Introduction (p.158, VERBATIM pour l'essentiel)
+
+> « L'information chiffrée sert à expliquer des phénomènes, à prendre des décisions et à faire des projections. Les données numériques sont soit
+> discrètes, soit continues. Dans le cas où les données sont discrètes, le nombre de fois où l'on retrouve la même valeur s'appelle effectif de cette
+> valeur. Si cet effectif est exprimé en pourcentage, on parle de fréquence de cette valeur. Dans le cas où les données sont continues, on les répartit
+> en classes de même amplitude ou d'amplitudes différentes, on prend le centre des classes et on procède comme dans le cas des données discrètes. »
+
+> « Pour analyser les données dont on dispose : • On représente graphiquement les données à l'aide d'un histogramme, d'un diagramme en boite, d'un
+> diagramme en bâtons, d'un diagramme circulaire, d'un polygone des effectifs ou des fréquences etc. • On cherche à déterminer les valeurs centrales (ou
+> paramètres de position) de la série ( mode, moyenne, médiane, quartiles). • On cherche à déterminer les paramètres de dispersion qui indiquent la
+> tendance qu'ont les valeurs de la distribution d'un caractère à se disperser, ou à se regrouper de part et d'autre d'une valeur centrale. A chaque
+> valeur centrale, on peut associer des paramètres de dispersion. »
+
+> | Paramètre de position | Paramètre de dispersion |
+> |---|---|
+> | Mode, classe modale. | Etendue |
+> | Médiane, quartiles. | Ecart interquartile |
+> | Moyenne. | Ecart-type, variance. |
+
+### Cours — Activités
+
+**1.1 Médiane et quartiles : définition** (p.159–160)
+
+- **Act. 1** (p.159) : températures minimales (°C) en 2000 dans plusieurs villes : 3.5 ; 1.9 ; 1.0 ; 0.7 ; 0.8 ; 0.8 ; 0.6 ; 2.5 ; 1.2 ; 4.3 ; 4.5 ; 3.6 ;
+  5.5 ; 1.1 ; 0.8 ; 1.4 ; 5.8 ; 1.7 ; 0.1 ; 3.3 ; 2.6 ; 1.5 ; 2.4 ; 1.0 ; 0.1 ; 1.1. 1. ranger ; 2. a. médiane, Q₁, Q₃ ; b. Q₃ − Q₁ ; 3. diagramme en boite,
+  interpréter. CL : N = 26 ; 0,1 ; 0,1 ; 0,6 ; 0,7 ; 0,8 ; 0,8 ; 0,8 ; 1 ; 1 ; 1,1 ; 1,1 ; 1,2 ; 1,4 ; 1,5 ; 1,7 ; 1,9 ; 2,4 ; 2,5 ; 2,6 ; 3,3 ; 3,5 ; 3,6 ;
+  4,3 ; 4,5 ; 5,5 ; 5,8 ; Q₁ = x₇ = 0,8 ; médiane = x₁₄ = 1,5 ; Q₃ = x₂₀ = 3,3 ; écart 2,5.
+- **Act. 2** (p.160) : motivation de 20 élèves, codes 1 (très peu motivé), 2 (peu motivé), 3 (motivé), 4 (très motivé), effectifs 5, 7, 6, 2. 1. médiane, Q₁, Q₃,
+  écart interquartile ; 2. diagramme en boite. CL : Q₁ = x₆ = 2 ; médiane = x₁₁ = 2 ; Q₃ = x₁₆ = 3 ; écart 1.
+- **Act. 3** (p.160) : âge de 59 patients ; classes 21-27, 28-34, 35-41, 42-48, 49-55, 56-62, 63-69 ; effectifs 3, 7, 12, 15, 12, 7, 3. 1. polygone des fréquences
+  cumulées croissantes ; 2. en déduire médiane et quartiles ; 3. écart interquartile, interpréter. CL (bornes prises à 21, 28, 35, …, 70) : Q₁ ≈ 37,8 ;
+  médiane 45,5 ; Q₃ ≈ 53,2 ; écart ≈ 15,5 ans.
+
+**1.2 Propriétés** (p.160)
+
+- **Act. 1** : salaires (dinars) : minimum 350, Q₁ 400, médiane 430, Q₃ 600, maximum 1200 ; hausse de 2 % puis indemnité de 20 dinars. Nouveau minimum, quartiles
+  et médiane ? CL : y = 1,02x + 20 : 377 ; 428 ; 458,6 ; 632 (maximum 1244) : la transformation s'applique aux paramètres.
+
+**1.3 Comparaison de deux séries** (p.161–162)
+
+- **Act. 1** (p.161) : taux de caféine. Série 1 : 0.04 ; 1.09 ; 2.1 ; 1.9 ; 2.9 ; 0.059 ; 0.06 ; 1.87 ; 2.81 ; 2.23 ; 3.1 ; 5. Série 2 : 0.06 ; 3.32 ; 2.9 ;
+  3.06 ; 3 ; 2.3 ; 0.9 ; 3.3 ; 1.11 ; 1.88 ; 1.05 ; 3.21. 1. diagrammes en boite ; 2. quelle série contient les boissons ayant constamment un taux plus élevé ?
+  CL : série 1 : 0,04 ; 1,09 ; 2,1 ; 2,9 ; 5 (écart 1,81) ; série 2 : 0,06 ; 1,11 ; 2,9 ; 3,21 ; 3,32 (écart 2,10) ; médiane et quartiles plus élevés dans la
+  série 2, mais son écart interquartile est aussi plus grand : « constamment » se discute.
+- **Act. 2** (p.161) : pluviométrie (mm), 25 stations. 2000 : 741.1 ; 436.4 ; 345.5 ; 476.3 ; 454 ; 335.1 ; 311.0 ; 390.6 ; 425.9 ; 490.0 ; 261.4 ; 1822 ; 1422 ;
+  1327 ; 270.9 ; 94.6 ; 93.1 ; 104.1 ; 80.6 ; 28.5 ; 97.8 ; 51.3 ; 59.2 ; 37.5 ; 74.7. 2001 : 928.3 ; 489.2 ; 416.1 ; 402.8 ; 403.1 ; 320.2 ; 304.2 ; 324.8 ;
+  325.1 ; 401.8 ; 316.8 ; 113.1 ; 258.8 ; 231.7 ; 200.2 ; 220.3 ; 107.9 ; 86.5 ; 107.1 ; 27.7 ; 74.7 ; 58.0 ; 25.5 ; 43.0 ; 81.0. 1. classes d'amplitude 300 ;
+  2. centres ; 3. polygone des fréquences cumulées croissantes ; 4. diagrammes en boites, interpréter. CL : classes [0, 300[, [300, 600[, … ; centres 150, 450,
+  750, … ; effectifs 2000 : 12, 9, 1, 0, 2, 0, 1 ; 2001 : 14, 10, 0, 1 ; valeurs brutes 2000 : Q₁ = 93,1, médiane 311, Q₃ = 454 ; 2001 : 86,5 ; 231,7 ; 325,1.
+- **Act. 3** (p.162) : poids (kg) de 32 pères : 77, 93, 100, 89, 84, 93, 84, 84, 72, 92, 96, 99, 88, 73, 88, 82, 85, 95, 77, 73, 87, 82, 79, 86, 88, 86, 79, 86, 84, 77,
+  87, 84 ; de leurs fils aînés de trois à quatre ans : 17.8, 18.5, 18.5, 17.8, 18.5, 18.5, 18, 17.8, 17.3, 17.8, 19.1, 18.8, 18.3, 17.3, 18.5, 17.8, 17.5, 18.8, 18,
+  17.8, 19.1, 18.5, 18, 18.3, 18, 17.8, 17.5, 17.8, 18, 18, 18.5, 17.8. 1. diagrammes en boite ; 2. a. e₁/m₁ et e₂/m₂ (écart interquartile sur médiane) ;
+  b. comparer les dispersions. CL : pères : 82 ; 86 ; 89, e₁/m₁ = 7/86 ≈ 8,1 % ; fils : 17,8 ; 18 ; 18,5, e₂/m₂ = 0,7/18 ≈ 3,9 % : fils moins dispersés.
+
+**2.1 Moyenne et écart-type : définition** (p.162–163)
+
+- **Act. 1** (p.162) : diamètre (mm) de 100 pièces : 60.56, 60.57, 60.58, 60.59, 60.60, 60.61, 60.62 ; effectifs 25, 20, 19, 11, 10, 9, 6. 1. moyenne ; 2. réglage si
+  σ > 0.13 : faut-il régler la machine ? CL : moyenne 60,5812 ; σ ≈ 0,0186 ; non.
+- **Act. 1 bis** (p.163, numérotée « Activité 1 » elle aussi) : « répartition de 220 employés d'une entreprise en fonction de leur charge horaire » ; classes [15, 20[ à
+  [40, 45[, effectifs 8, 13, 21, 20, 14, 4. 1. centres, polygone des effectifs ; 2. moyenne, écart-type. [sic] LE TABLEAU EST CELUI DE L'ACTIVITÉ « FLUORESCENCE »
+  de la p.164 (en-tête « fluorescence », total **80** et non 220) : ne pas reprendre l'habillage des 220 employés. CL : centres 17,5 à 42,5 ; moyenne 29,44 ; σ ≈ 6,73.
+
+**2.2 Propriétés** (p.163)
+
+- **Act. 1** : prix de vente (dinars) : minimum 28, Q₁ 89, médiane 173, Q₃ 212, maximum 310 ; hausse de 2 % puis majoration de 3 dinars. 1. « Calculer le prix de vente
+  moyen et l'écart type de la nouvelle série » ; 2. que remarque-t-on ? [sic] DONNÉES INSUFFISANTES : la moyenne et l'écart-type de départ ne sont pas donnés et ne se
+  déduisent pas de ces cinq nombres ; une cellule du tableau porte aussi un « 3.5 » parasite. CL : seule réponse possible, Ȳ = 1,02X̄ + 3 et σ′ = 1,02σ.
+
+**2.3 Distribution normale** (p.164–166)
+
+- **Act. 1** (p.164) : fluorescence de la chlorophylle (millivolts) dans un océan ; mêmes classes et effectifs que ci-dessus. 1. centres, polygone des effectifs ;
+  2. moyenne, σ ; 3. pourcentage dans a. [X̄ − σ, X̄ + σ] ; b. [X̄ − 2σ, X̄ + 2σ] ; c. [X̄ − 3σ, X̄ + 3σ]. CL : 29,44 ; 6,73 ; [22,7 ; 36,2], [16,0 ; 42,9], [9,2 ; 49,6] ;
+  en répartissant chaque classe uniformément ≈ 63 %, 96 %, 100 % ; en ne comptant que les centres 51 %, 100 %, 100 %.
+- **Act. 2** (p.164) : histogramme des tailles (cm) de 39 élèves ; bornes 118, 127, 136, 145, 154, 163, 172, 180 ; effectifs 3, 5, 9, 11, 5, 4, 2 (lu sur la figure, total
+  39 conforme). 1. moyenne, écart-type ; 2. intervalles centrés en X̄ où se situent 68 %, 95 %, 99 % des élèves. [sic] dernière classe d'amplitude 8 au lieu de 9 (181
+  attendu). CL : centres 122,5 ; 131,5 ; … ; X̄ ≈ 147,4 ; σ ≈ 13,9 ; [133,5 ; 161,3], [119,6 ; 175,2], [105,7 ; 189,1].
+- **Act. 3** (p.165) : histogramme à classes inégales des durées (minutes) de 95 communications ; bornes 0, 1, 3, 5, 10, 15, 18, 20 ; hauteurs 7, 6, 8, 5, 3, 4, 4 ; carré unité
+  = 1 effectif (lu sur la figure). 1. tableau classes, centres, effectifs, fréquences ; 2. a. durée moyenne ; b. durée la plus fréquente ; 3. σ ; 4. a. distribution normale ?
+  b. pouvait-on répondre à partir de l'histogramme ? CL : effectif = hauteur × amplitude : 7, 12, 16, 25, 15, 12, 8 (total 95) ; centres 0,5 ; 2 ; 4 ; 7,5 ; 12,5 ; 16,5 ; 19 ;
+  fréquences 7,4 ; 12,6 ; 16,8 ; 26,3 ; 15,8 ; 12,6 ; 8,4 % ; moyenne ≈ 8,59 min ; σ ≈ 5,80 ; classe modale : [3, 5[ (plus haute densité), alors que [5, 10[ a le plus grand
+  effectif (question à reformuler) ; non normale (58 % dans X̄ ± σ, pas de cloche symétrique) ; oui.
+- **Act. 4** (p.165) : QI de 1200 élèves, distribution normale, moyenne 100, σ = 15. Pourcentage entre 1. 85 et 115 ; 2. 70 et 130 ; 3. 55 et 145 ; 4. inférieur à 55 ou
+  supérieur à 145 ; 5. inférieur à 145. CL : 68 % ; 95 % ; 99 % ; 1 % ; 99,5 %.
+- **Act. 5** (p.166) : taux suivant une distribution normale. 1. cholestérol, 95 % des taux entre 0.5 et 1.5 g/l : a. moyenne, écart-type ; b. intervalle contenant 99 % ;
+  2. glycémie, moyenne 0.97 g/l, σ = 0.09 g/l : pourcentage entre a. 0.88 et 1.06 ; b. 0.79 et 1.15 ; c. 0.7 et 1.24. CL : 1 et 0,25 ; [0,25 ; 1,75] ; 68 % ; 95 % ; 99 %.
+
+**2.4 Comparaison de deux séries** (p.166–168)
+
+- **Act. 1** (p.166) : population tunisienne par tranches d'âge (%) 0-4, 5-14, 15-59, 60-95 ans ; 1990 : 12.4, 24.3, 55.6, 7.7 ; 2000 : 8.6, 21.3, 61.0, 9.1. 1. moyenne d'âge
+  et écart-type ; 2. comparer les dispersions, commenter ; 3. peut-on prévoir la structure dans 10 ans ? CL (centres 2,5 ; 10 ; 37,5 ; 77,5) : 29,6 et 32,3 ans ;
+  σ ≈ 19,9 et 19,6 : dispersions voisines, population vieillissante.
+- **Act. 2** (p.166) : échantillon A : 4, 6, 8, 10, 12, 14, 16 ; B : 4, 7, 9, 10, 11, 13, 16. 1. moyenne, écart-type ; 2. lequel est le moins dispersé ? CL : 10 et 10 ;
+  σ_A = 4 ; σ_B ≈ 3,63 ; B.
+- **Act. 3** (p.167) : temps de cinq coureurs. 1500 m : 3′58″17 ; 4′05″48 ; 4′12″97 ; 4′08″29 ; 4′00″12. 5000 m : 14′58″12 ; 14′47″08 ; 15′37″85 ; 13′57″70 ; 14′48″34. 1. a. σ/X̄ ;
+  b. course la plus dispersée ; 2. a. médiane, quartiles ; b. écarts interquartiles relatifs ; permettent-ils de répondre à 1.b ? CL (secondes) : 1500 m : X̄ ≈ 245,01,
+  σ ≈ 5,39, 2,2 % ; 5000 m : X̄ ≈ 889,82, σ ≈ 31,94, 3,6 % : le 5000 m ; quartiles 240,12 ; 245,48 ; 248,29 (3,3 %) et 887,08 ; 888,34 ; 898,12 (1,2 %) : non, l'ordre est
+  inversé.
+- **Act. 4** (p.167) : population active occupée (%), 1994, 1997, 1999 à 2004. X, agriculture et pêche : 21.9, 22.0, 22.7, 22.1, 22.0, 21.0, 21.4, 16.3 ; Y, industrie, mines,
+  énergie, bâtiment et travaux publics : 35.0, 34.0, 33.8, 33.2, 33.9, 33.9, 33.3, 34.3. Quel secteur est le moins dispersé ? CL : X̄ = 21,175, σ ≈ 1,90 (9,0 %) ;
+  Ȳ = 33,925, σ ≈ 0,53 (1,6 %) : Y.
+- **Act. 5** (p.168) : 12 en mathématiques (classe : moyenne 10, σ₁ = 1), 16 en histoire (moyenne 14, σ₂ = 2) : dans quelle matière l'élève est-il le mieux classé ?
+  CL : écarts réduits 2 et 1 : mathématiques.
+
+**3. Comparaison de séries chronologiques** (p.168–169)
+
+- **Act. 1** (p.168) : graphique « Taux de scolarisation par sexe 6-12 ans (en %) », trois courbes, de 1970-1971 à 2000-2001. Valeurs (lu sur la figure), dans l'ordre 1970, 1975,
+  1980, 1985, 1990, 1995, 2000 : filles 58, 50, 58, 78, 84, 89, 91 ; garçons 85, 78, 78, 91, 92, 94, 91 ; total 72, 64, 68, 85, 88, 92, 91. Coefficients multiplicateurs
+  arrondis au dixième 1. de 1980-1981 à 1990-1991 ; 2. de 1990-1991 à 2000-2001 ; 3. peut-on prévoir l'évolution ? [sic] graduations « 1985-1988 » et « 1989-1990 » : lire
+  1985-1986 et 1990-1991. CL : filles 1,4 ; garçons 1,2 ; total 1,3 ; puis 1,1 ; 1,0 ; 1,0.
+- **Act. 2** (p.168–169) : effectifs selon l'orientation :
+
+  | Année | Scientifiques | Techniques | Lettres | Economie-Gestion |
+  |---|---|---|---|---|
+  | 1975-1976 | 7945 | 1264 | 3376 | – |
+  | 1980-1981 | 10552 | 2045 | 7101 | – |
+  | 1985-1986 | 21077 | 2755 | 16895 | – |
+  | 1990-1991 | 23261 | 2637 | 22458 | – |
+  | 1994-1995 | 20234 | 6642 | 14614 | 8028 |
+  | 1997-1998 | 29891 | 9338 | 18421 | 10105 |
+  | 1998-1999 | 33046 | 10425 | 19080 | 12030 |
+  | 2000-2001 | 33967 | 10874 | 17438 | 13859 |
+
+  1. courbes d'évolution, indice 100 en 1975-1976 ; 2. a. année d'une baisse en lettres ; b. la même année, baisse en mathématiques et sciences ? en techniques ?
+  3. pourcentages d'augmentation de 1994-1995 à 2000-2001 ; 4. a. compléter (effectif, coefficient au centième, indice) pour économie-gestion ; b. sections les plus demandées
+  depuis 1994-1995 ? CL : indices sciences 100, 133, 265, 293, 255, 376, 416, 428 ; techniques 100, 162, 218, 209, 525, 739, 825, 860 ; lettres 100, 210, 500, 665, 433, 546, 565,
+  517 ; baisse en lettres en **1994-1995** (sciences en baisse, techniques en hausse) et aussi en **2000-2001** (sciences et techniques en hausse), alors que l'énoncé suppose une seule
+  année ; + 67,9 %, + 63,7 %, + 19,3 % ; 1 ; 1,26 ; 1,50 ; 1,73, indices 100, 126, 150, 173 ; sciences puis lettres.
+- **Act. 3** (p.169) : quantité d'ADN (unité arbitraire) du noyau d'une cellule : 0 h, 1 h, 1 h 45 : 8 ; 1 h 50, 3 h, 5 h 50 : 4 ; 7 h : 5 ; 9 h : 7 ; 10 h, 12 h, 13 h 45 : 8 ; 13 h 50,
+  15 h : 4. 1. courbe ; 2. interpréter. CL : chute de moitié à chaque division, puis doublement entre 5 h 50 et 10 h ; durée d'un cycle : 12 h.
+
+**4. Série statistique à deux variables** (p.169–174)
+
+- **Act. 1** (p.170) : moyennes de mathématiques de 30 élèves, X au 2ᵉ et Y au 3ᵉ trimestre : (8.5 ; 13.25), (14.5 ; 16.5), (10.25 ; 8.75), (17.25 ; 19.25), (9.25 ; 16.25),
+  (10 ; 9.5), (3.25 ; 7.25), (11.5 ; 15.25), (8.5 ; 12.25), (12.75 ; 15.75), (7.5 ; 10.75), (6.25 ; 6.25), (1 ; 6.5), (3 ; 7.25), (9 ; 10.25), (13.5 ; 15), (14.75 ; 14.25),
+  (16.75 ; 15.25), (7.5 ; 12), (10.25 ; 6.75), (12.5 ; 12), (9.5 ; 9.5), (11 ; 8.5), (15.25 ; 14), (7 ; 6), (5 ; 5.5), (2.25 ; 2), (15.5 ; 14), (12 ; 13.5), (4.5 ; 6.75).
+  1. moyennes, écarts-types, comparer ; 2. a. points M(X, Y) ; b. placer G(X̄, Ȳ) ; c. « les points du nuage se répartissent sensiblement autour d'une droite passant par le
+  point G. » ? CL : X̄ ≈ 9,66, σ_X ≈ 4,33 ; Ȳ = 11, σ_Y ≈ 4,10 ; écarts relatifs 44,8 % et 37,3 % ; affirmation acceptable, nuage allongé.
+- **Act. 2** (p.171) : VO₂max (Y) selon l'âge (X, années) ; nuage de 7 points, environ (11 ; 49), (18 ; 44), (25 ; 43), (36 ; 38), (45 ; 34), (56 ; 32), (67 ; 23), G ≈ (37,3 ; 37,3)
+  (lu sur la figure), droite D passant par G, y = −0.42x + 52.9. 1. répartition autour de D ; 2. estimer VO₂max à 17 ans ; 3. âge pour 30 mL.min⁻¹.Kg⁻¹. CL : 45,8 ; ≈ 54,5 ans.
+- **Act. 3** (p.171–172) : masse X (kg) et surface corporelle Y (m²) de 15 sujets : (15 ; 0.58), (20 ; 0.7), (25 ; 0.8), (29 ; 0.9), (34 ; 1), (39 ; 1.1), (44 ; 1.2), (50 ; 1.3),
+  (55 ; 1.4), (60 ; 1.5), (65 ; 1.56), (70 ; 1.64), (74 ; 1.74), (80 ; 1.8), (85 ; 1.9). 1. moyennes, écarts-types ; 2. nuage imprimé : a. placer G ; b. partie (I) sujets 1 à 8,
+  partie (II) sujets 9 à 15, points moyens G₁ et G₂ : vérifier que G, G₁, G₂ sont alignés, tracer (G₁G₂) ; c. répartition ; 3. surface d'un sujet de 61 kg.
+  CL : X̄ ≈ 49,67, σ_X ≈ 21,68 ; Ȳ ≈ 1,275, σ_Y ≈ 0,405 ; G₁(32 ; 0,9475), G₂(69,86 ; 1,649) ; y ≈ 0,0185x + 0,355 ; ≈ 1,48 m².
+- **Act. 4** (p.173) : offre (milliers d'unités) proportionnelle au prix unitaire (dinars) ; 280 000 unités pour 2.5 dinars. Prix : 2.15, 2.26, 2.40, 2.57, 2.63, 2.75, 2.82, 2.90.
+  1. a. compléter Y ; b. ajustement affine D ; 2. demande Y′ : 360, 345, 325, 300, 290, 275, 265, 250 : ajustement D′ ; 3. graphiquement, « le prix d'équilibre, c'est à dire le prix pour
+  lequel l'offre est égale à la demande ». CL : y = 112x : 240,8 ; 253,1 ; 268,8 ; 287,8 ; 294,6 ; 308 ; 315,8 ; 324,8 ; D′ (4 + 4 points) : G₁(2,345 ; 332,5), G₂(2,775 ; 270),
+  y ≈ −145,3x + 673,3 ; équilibre ≈ 2,62 dinars (≈ 293 000 unités).
+- **Act. 5** (p.173) : effectif de 3ᵉ année secondaire, octobre 1997 à 2002 : 67755, 74581, 79266, 76138, 80123, 90087. 1. ajustement affine ; 2. estimation pour octobre 2010.
+  CL (3 + 3 points) : G₁(1998 ; 73 867,3), G₂(2001 ; 82 116) ; pente ≈ 2749,6 par an ; ≈ 106 860 élèves.
+- **Act. 6** (p.174) : étudiants 2002-2003 ; X secteur (sciences fondamentales ; lettres, arts, sciences humaines et islamiques ; sciences médicales et biologiques ; sciences
+  juridiques, économiques et gestion ; sciences techniques) ; Y université : Tunis - El-Manar 10044, 3814, 6292, 19752, 3284 ; Centre 6335, 17398, 6378, 15393, 4814 ; Sud 10730, 11191, 2240,
+  17540, 5298. 1. distributions marginales ; 2. a. « histogramme en bâtons » de X ; b. diagramme circulaire de Y ; 3. a. secteur le plus demandé ; b. université la plus peuplée.
+  CL : X : 27109, 32403, 14910, 52685, 13396 ; Y : 43186, 50318, 46999 ; total 140503 ; juridiques, économiques et gestion ; Centre.
+- **Act. 7** (p.174) : dix personnes jettent simultanément 5 pièces, 1000 jets ; X numéro de la personne (1 à 10), Y nombre de faces :
+  Y = 0 : 4, 3, 5, 3, 4, 3, 5, 4, 4, 3 (38) ; 1 : 15, 12, 17, 14, 15, 13, 16, 15, 14, 13 (144) ; 2 : 34, 29, 39, 32, 35, 34, 38, 37, 34, 30 (342) ; 3 : 29, 24, 32, 27, 29, 29, 32, 31, 28, 26
+  (287) ; 4 : 16, 15, 18, 16, 17, 16, 18, 18, 16, 14 (164) ; 5 : 3, 2, 3, 2, 3, 2, 3, 3, 2, 2 (25).
+  1. a. polygone des fréquences cumulées de Y ; b. pourcentage de jets avec moins de deux faces ; 2. a. distribution marginale de X ; b. X̄, σ_X ; 3. a. nuage et point moyen ; b. ajustement
+  affine possible ? [sic] SIX TOTAUX DE COLONNE FAUX : imprimé 100, 85, 113, 95, 102, 98, 112, 108, 99, 88 ; justes (CL) **101, 85, 114, 94, 103, 97, 112, 108, 98, 88** (les totaux de lignes et
+  1000 sont justes). CL : 18,2 % ; X̄ ≈ 5,50, σ_X ≈ 2,82 ; Ȳ = 2,47 ; non, un numéro de personne n'a pas de lien affine avec le nombre de faces.
+
+### Cours — Encadrés (VERBATIM) — 23 encadrés (11 orange, 12 bleus)
+
+> **Encadré orange** (p.159) — « Soit X une série statistique de valeurs (x₁, …, x_N) rangées dans l'ordre croissant. Le réel x_{[N/4]+1} (où [N/4] est la partie entière de N/4) est dit
+> premier quartile de X. Le réel x_{[N/2]+1} (où [N/2] est la partie entière de N/2) est dit médiane de X. Le réel x_{[3N/4]+1} (où [3N/4] est la partie entière de 3N/4) est dit troisième
+> quartile de X. »
+
+> **Encadré bleu** (p.159) — « Soit une série statistique X dont les valeurs sont rangées dans l'ordre croissant. La médiane de X est telle que au moins 50% des valeurs lui sont inférieures et
+> au moins 50% des valeurs lui sont supérieures. Le premier quartile de X est tel que au moins 25% des valeurs lui sont inférieures et au moins 75% des valeurs lui sont supérieures. Le
+> troisième quartile de X est tel que au moins 75% des valeurs lui sont inférieures et 25% des valeurs lui sont supérieures. L'écart interquartile est l'étendue de la distribution sur laquelle
+> se trouve concentrée la moitié des éléments dont les valeurs de X sont les moins différentes de la médiane. On exclut alors de la distribution les 25% des valeurs les plus faibles et les 25%
+> des valeurs les plus élevées. »
+
+> **Encadré orange** (p.159) — « Soit X une série statistique de valeurs (x₁, …, x_N) rangées dans l'ordre croissant. Soit Q₁ le premier quartile et Q₃ le troisième quartile. On appelle écart
+> interquartile la différence Q₃ – Q₁. »
+
+> **Encadré bleu** (p.159) — « Le diagramme en boite est un moyen de résumer une série statistique à l'aide de cinq valeurs : la valeur la plus faible, la valeur la plus élevée, le premier
+> quartile, la médiane et le troisième quartile. »
+
+> **Encadré bleu** (p.160) — « Soit une série statistique X dont les valeurs sont groupées en classes. L'abscisse du point de la courbe des fréquences cumulées croissantes d'ordonnée 0.5 est
+> une valeur convenable de la médiane de X. L'abscisse du point de la courbe des fréquences cumulées croissantes d'ordonnée 0.25 est une valeur convenable du premier quartile de X. L'abscisse
+> du point de la courbe des fréquences cumulées croissantes d'ordonnée 0.75 est une valeur convenable du troisième quartile de X. »
+
+> **Encadré orange** (p.161) — « Soit X une série statistique de valeurs (x₁ , ..., x_N) rangées dans l'ordre croissant, de médiane m et de quartiles Q₁ et Q₃. Soit a et b deux réels tels que
+> a > 0 et Y la série statistique de valeurs (ax₁ + b, …, ax_N + b). Alors Y est de médiane am + b et de quartiles aQ₁ + b et aQ₃ + b. »
+
+> **Encadré bleu** (p.161) — « Pour comparer deux séries statistiques, on représente le diagramme en boite de chacune d'elles et on les lit à la même échelle. » (Figure : deux boîtes l'une
+> au-dessus de l'autre, axe commun « Valeurs de la variable ».)
+
+> **Encadré bleu** (p.162) — « L'écart interquartile relatif d'une série statistique à une variable quantitative est égal au quotient de l'écart interquartile par la médiane de la série.
+> C'est un nombre sans unité qui peut être exprimé en pourcentage. On utilise l'écart interquartile relatif lorsqu'on veut comparer les dispersions autour de la médiane de deux séries
+> statistiques dont les valeurs respectives ont des ordres de grandeur différents. Plus l'écart interquartile relatif est faible, plus la dispersion autour de la médiane est faible. »
+
+> **Encadré bleu** (p.162) — « L'écart-type est une mesure de dispersion qu'on utilise pour mesurer la dispersion des valeurs d'une variable statistique à variable quantitative autour de la
+> moyenne de cette série. »
+
+> **Encadré orange** (p.163) — « Soit X une série statistique de valeurs x₁, …, x_p d'effectifs respectifs n₁,…, n_p. On désigne par N l'effectif total (c'est à dire N = n₁ + n₂ +…+ n_p).
+> Le réel X̄ = (1/N) Σ_{i=1}^{p} n_i x_i est la moyenne de la série. Le réel V = (1/N) Σ_{i=1}^{p} n_i x_i² – X̄² est la variance de la série. Le réel σ = √V est l'écart-type de la série. »
+
+> **Encadré orange** (p.163) — « Soit X une série statistique de valeurs (x₁, …, x_N) de moyenne X̄ et d'écart-type σ. Soit a et b deux réels et Y la série statistique de valeurs
+> (ax₁+ b, …, ax_N + b). On désigne par Ȳ et σ' la moyenne et l'écart-type de Y. Alors Ȳ = aX̄ + b et σ' = |a| σ. »
+
+> **Encadré orange** (p.165) — « Soit X une série statistique de moyenne X̄ et d'écart-type σ. On dit que X est une distribution normale ou gaussienne lorsque le polygone des effectifs est tel
+> que environ • 68% des effectifs sont situés dans l'intervalle [X̄ − σ, X̄ + σ] • 95% des effectifs sont situés dans l'intervalle [X̄ − 2σ, X̄ + 2σ], • 99% des effectifs sont situés dans
+> l'intervalle [X̄ − 3σ, X̄ + 3σ]. Dans ce cas, le polygone des effectifs a la forme d'une cloche symétrique par rapport à la moyenne. »
+
+> **Encadré bleu** (p.165) — « Le QI est le quotient intellectuel, il est égal au quotient de l'âge mental par l'âge exact exprimé sous forme d'un pourcentage. »
+
+> **Encadré bleu** (p.166) — « Soient X et Y deux séries statistiques dont les valeurs ont le même ordre de grandeur et d'écarts- type respectifs σ et σ'. Plus l'écart- type est faible, plus
+> la dispersion autour de la moyenne est faible. »
+
+> **Encadré orange** (p.167) — « Soit X une série statistique de moyenne X̄ et d'écart-type σ. Le réel σ/X̄ est dit écart-type relatif de X. Il peut-être exprimé en pourcentage. »
+
+> **Encadré bleu** (p.167) — « Pour comparer deux séries statistiques qui n'ont pas le même ordre de grandeur, on peut comparer leurs écarts-type relatifs respectifs. Plus l'écart-type relatif
+> est faible, plus la dispersion autour de la moyenne est faible. »
+
+> **Encadré bleu** (p.168) — « Soit une série à variable statistique X de moyenne X̄ et d'écart-type σ. L'écart d'une valeur x de la variable par rapport à la moyenne en unités d'écarts-type
+> est égale à (x − X̄)/σ. On l'utilise pour comparer la dispersion de deux valeurs prises par deux variables statistiques, par rapport à leurs moyennes respectives. »
+
+> **Encadré orange** (p.169) — « On dit qu'un couple (X, Y) de variables statistiques définit une série double si les deux variables X et Y sont observées simultanément sur une même population.
+> Dans le cas où X et Y sont quantitatives, la série double correspondante est l'ensemble des couples de valeurs numériques prises respectivement par X et Y. »
+
+> **Encadré orange** (p.169) — « Soit (X, Y) une série statistique double. La distribution marginale de la variable X est la distribution des différentes valeurs prises par la variable X. La
+> distribution marginale de la variable Y est la distribution des différentes valeurs prises par la variable Y. »
+
+> **Encadré orange** (p.171) — « Le plan est muni d'un repère. Soit (X, Y) une série statistique double. Le nuage de points représentant la série (X, Y) est l'ensemble des points M(x, y) où
+> (x, y) est un couple de valeurs numériques prises respectivement par X et Y. Si on désigne par X̄ et Ȳ les moyennes respectives des séries X et Y alors le point G (X̄, Ȳ) est appelé point
+> moyen du nuage de points. »
+
+> **Encadré bleu** (p.171) — « La droite D est un ajustement affine du nuage de points de la série double (X , Y). »
+
+> **Encadré bleu** (p.171) — « Soit (X, Y) une série double et D un ajustement affine du nuage de points. Si x est une valeur donnée de la variable X alors l'ordonnée du point de D d'abscisse x
+> est une estimation de la valeur de la variable Y correspondante. Si y est une valeur donnée de la variable Y alors l'abscisse du point de D d'ordonnée y est une estimation de la valeur de la
+> variable X correspondante. »
+
+> **Encadré orange** (p.173) — « Soit (X, Y) une série statistique double et G son point moyen. On scinde le nuage de point [sic : points] de (X, Y) en deux parties contenant à peu près le même
+> nombre de points obtenant ainsi deux nuages de points. On désigne par G₁ et G₂ les points moyens de ces deux nuages. La droite (G₁G₂) passe par le point G et définit un ajustement affine du
+> nuage de points représentant la série statistique double (X, Y). »
+
+> **Texte** (p.169, hors encadré) — « Il arrive que l'on soit amené à effectuer deux séries de mesure sur un même échantillon et que l'on s'interroge sur les relations possibles entre ces
+> mesures. On dit alors que l'on a une série statistique à deux variables. »
+
+### QCM – VRAI – FAUX (p.175) — réponses = complément du lecteur
+
+**QCM** « Cocher la réponse exacte. »
+1. Diagramme en boite (lu sur la figure : minimum 5, Q₁ = 17, médiane 26, Q₃ = 28, maximum 32) ; 50 % des valeurs appartiennent à ☐ [17, 28] ☐ [5, 32] ☐ [17, 26]. → **[17, 28]**.
+2. Série (2x₁ + 5, …, 2x_N + 5) : « médiane, premier quartile et deuxième quartile » [sic : lire **troisième quartile**] ☐ 2m_e + 5, 2Q₁ + 5 et 2Q₃ + 5 ☐ 2m_e + 5, 2Q₃ + 5 et 2Q₁ + 5
+   ☐ 2m_e + 5, Q₁ et Q₃. → **la première**.
+3. Série (−x₁ + 100, …, −x_N + 100), moyenne m, écart-type σ au départ ☐ −m + 100 et −σ + 100 ☐ m + 100 et σ + 100 ☐ −m + 100 et σ. → **−m + 100 et σ**.
+4. Distribution gaussienne de moyenne 12.5 et d'écart-type 1, 68 % des valeurs ☐ [10.5, 14.5] ☐ [9.5, 12.5] ☐ [11.5, 13.5]. → **[11.5, 13.5]**.
+5. X : 15, 20, 10, 11 ; Y : 5, 5, 4, 2 ; point moyen ☐ (20, 5) ☐ (14, 4) ☐ (21, 8). → **(14, 4)**.
+
+**VRAI – FAUX** « Répondre par vrai ou faux en justifiant la réponse. »
+1. Il existe un réel tel que 50 % des valeurs lui sont inférieures et 50 % lui sont supérieures. → **Vrai au sens attendu** (la médiane, « au moins 50 % », inégalités larges) ; faux si l'on exige exactement
+50 % de part et d'autre (série constante) : à reformuler. 2. La médiane ne change pas lorsqu'on change la valeur la plus faible ou la plus élevée. → **Vrai au sens attendu**, si la valeur changée reste
+l'extrême de son côté ; faux dans l'absolu (1, 2, 3 devient 1, 2, 1 : médiane 1) : à reformuler. 3. Si X est gaussienne, 50 % des valeurs sont inférieures à la moyenne. → **Vrai** (symétrie). 4. Si D est un
+ajustement affine, tout point du nuage appartient à D. → **Faux**. 5. Toute série double possède au moins un ajustement affine. → **Faux** au sens du chapitre (act. 7, nuage sans forme allongée ; variables
+non quantitatives) ; la construction (G₁G₂) reste pourtant presque toujours possible : question délicate.
+
+### Mobiliser ses compétences (p.176)
+
+- **Situation 1 : Variable centrée réduite** : X de valeurs x₁, …, x_n, moyenne X̄, écart-type σ ; z_i = (x_i − X̄)/σ, « appelé variable centrée réduite en x_i ». Vérifier que Z a pour moyenne 0 et
+  pour écart-type 1. CL : propriété Ȳ = aX̄ + b, σ′ = |a|σ avec a = 1/σ, b = −X̄/σ.
+- **Application 1** : test de recrutement, groupes I, II, III ; moyennes 82, 93, 24 ; écarts-types 7, 2, 9 ; A (I), B (II), C (III) ont 76, 89, 21. Qui est le plus performant dans son groupe ?
+  CL : −0,86 ; −2 ; −0,33 : C.
+- **Application 2** : QI de 480 élèves ; centres 70, 74, …, 126 (pas 4) ; effectifs 4, 9, 16, 28, 45, 66, 85, 72, 54, 38, 27, 18, 11, 5, 2. 1. X̄, σ ; 2. tableau des z ; a. polygone des effectifs en fonction de z ;
+  b. distribution normale ? CL : X̄ ≈ 95,97 ; σ ≈ 10,47 ; z : −2,48 ; −2,10 ; −1,72 ; −1,33 ; −0,95 ; −0,57 ; −0,19 ; 0,19 ; 0,58 ; 0,96 ; 1,34 ; 1,72 ; 2,10 ; 2,49 ; 2,87 ; en comptant les centres 75 %, 93,5 %,
+  100 % : allure en cloche, distribution approximativement normale.
+
+### Exercices et problèmes (p.177–183) — 21 exercices
+
+- **Ex. 1** (p.177) : moyennes générales 5 à 16 ; 3S1 : 0, 3, 4, 4, 5, 7, 3, 4, 2, 1, 0, 0 ; 3S2 : 2, 4, 3, 3, 3, 4, 3, 2, 2, 3, 1, 2. 1. a. vérifier que les médianes valent 10 ; b. quartiles ; 2. a. diagrammes en
+  boites ; b. « les deux classes ont le même profil puisque dans les deux cas, la médiane est égale à 10. » ? CL : N = 33 et 32 ; Q₁ = 8, Q₃ = 11 ; Q₁ = 7, Q₃ = 13 ; non (écarts 3 et 6).
+- **Ex. 2** (p.177) : 45 nombres aléatoires de 1 à 20 : 1, 2, 5, 7, 9, 11, 13, 15, 18 / 1, 3, 5, 8, 9, 11, 14, 15, 19 / 1, 4, 5, 8, 10, 12, 14, 16, 19 / 1, 4, 6, 8, 10, 12, 14, 16, 19 / 2, 5, 6, 9, 11, 12, 14, 17, 20.
+  1. tableau des effectifs ; 2. médiane, quartiles ; 3. diagramme en boite, commenter. CL : effectifs de 1 à 20 : 4, 2, 1, 2, 4, 2, 1, 3, 3, 2, 3, 3, 1, 4, 2, 2, 1, 1, 3, 1 ; Q₁ = 5, médiane 10, Q₃ = 14.
+- **Ex. 3** (p.177) : médecins en Tunisie, 1990 à 2003 : 4425, 4500, 5099, 5257, 5344, 5965, 6177, 6464, 6819, 7149, 7444, 7767, 7964, 8189. 1. médiane, quartiles ; 2. diagramme en boite, commenter.
+  CL : 5257 ; 6464 ; 7444.
+- **Ex. 4** (p.178) : températures moyennes (°C), 25 stations. 2000 : 20.4, 20.2, 21.4, 21.5, 19.7, 21, 16.6, 20.7, 20, 20.4, 21.9, 22.1, 21.5, 22.7, 19.6, 19.7, 21.3, 20.4, 20.6, 23.2, 21.6, 22.2, 21.1, 23.3, 23.6.
+  2001 : 19.8, 19.6, 21.3, 21.1, 19.4, 20.7, 16.6, 20.7, 20.2, 20.3, 21.3, 22.7, 21.8, 23.1, 20.1, 20.1, 20.7, 22.1, 21.9, 24.6, 23.1, 23.2, 23, 23.2, 24.1. Diagrammes en boites, commenter.
+  CL : 2000 : 16,6 ; 20,4 ; 21,1 ; 21,9 ; 23,6 ; 2001 : 16,6 ; 20,2 ; 21,3 ; 23 ; 24,6.
+- **Ex. 5** (p.178) : 30 tirs, points 50, 30, 20, 10, 0 ; A : 8, 9, 8, 4, 1 ; B : 6, 16, 3, 3, 2. 1. moyenne, écart-type ; 2. le plus régulier ? CL : 29 et 29 ; σ_A ≈ 14,69, σ_B ≈ 13,75 ; B.
+- **Ex. 6** (p.178) : 40 notes de moyenne 9.5 et d'écart-type 2 ; f(x) = ax + b pour obtenir moyenne 10 et écart-type 3. Déterminer a et b. CL : a = 1,5, b = −4,25 (a = −1,5, b = 24,25 convient au calcul mais
+  inverserait le classement).
+- **Ex. 7** (p.178) : groupe A : notes 5, 7, 8, 9, 10, 11, 16, effectifs 1, 2, 1, 3, 2, 3, 1 ; B : 6, 7, 9, 10, 11, 13, 14, 16, effectifs 2, 1, 2, 2, 1, 3, 2, 1. 1. meilleure moyenne ; 2. comparer les dispersions.
+  CL : ≈ 9,46 et 10,79 : B ; σ ≈ 2,56 et 3,05.
+- **Ex. 8** (p.178) : A : 10, 15, 16, 13, 8, 11, 12, 12, 13, 15 ; B : 11, 9, 9, 10, 15, 7, 12, 12, 14, 13. Résultats les moins dispersés ? CL : 12,5 et 11,2 ; σ ≈ 2,33 et 2,36 ; A, de très peu.
+- **Ex. 9** (p.179) : polygone des fréquences cumulées croissantes des tailles de 40 élèves, classes d'amplitude 9, plus petite valeur 118. Abscisses 122.5, 131.5, …, 167.5, « 178.5 » [sic : lire **176.5**] ; ordonnées 0.075,
+  0.2, 0.425, 0.725, 0.85, 0.95 puis 1 ; pointillés à 0.25, 0.5, 0.75. 1. tableau ; 2. a. médiane, quartiles ; b. diagramme en boite ; 3. moyenne, écart-type ; 4. distribution normale ?
+  CL : classes [118, 127[ à [172, 181[ ; effectifs 3, 5, 9, 12, 5, 4, 2 ; moyenne 147,475 ; σ ≈ 13,72 ; lecture du graphique Q₁ ≈ 133,5, médiane ≈ 142,8, Q₃ ≈ 151,3 (lu sur la figure). [sic] Les points sont placés aux
+  CENTRES des classes et non à leurs bornes supérieures : le tracé correct donne Q₁ = 138, médiane 147,25, Q₃ = 155,8 (CL).
+- **Ex. 10** (p.179) : logiciel lancé en juillet 2006 ; courbes (%) de juillet à décembre (lu sur la figure) : publicité 1 ; 9,8 ; 9 ; 5 ; 3 ; 2 ; vente 2 ; 5,8 ; 5,8 ; 5,7 ; 5,5 ; 4. 1. comparer les variations ; 2. une hausse du
+  budget de publicité implique-t-elle une hausse des ventes ? 3. expliquer la baisse des ventes à partir de septembre. (Questions ouvertes ; aucune causalité à affirmer.)
+- **Ex. 11** (p.180) : production d'électricité (10⁶ KWH) et d'eau (10⁶ m³), indices 1995 à 2001 : électricité 100, 103, 110, 118, 130, 138, 148 ; eau 100, 99, 102, 104, 108, 112, 120. 1. coefficients de 1995 à 2001 ;
+  2. eau 2001 : 373·10⁶ m³, trouver 2000 ; 3. électricité 2001 : 10853·10⁶ KWH, trouver 2000 ; 4. estimer 2010. CL : 1,48 et 1,20 ; ≈ 348,1·10⁶ m³ ; ≈ 10 119,7·10⁶ KWH ; 4 dépend de la méthode. [sic] sur le graphique, les
+  sept points s'arrêtent à la graduation 2000 : se fier aux étiquettes, pas à l'axe.
+- **Ex. 12** (p.180) : popularité d'un directeur (lu sur la figure) : bonne 1996 : 60, 1997 : 45, 1998 : 50, 1999 : 44, 2001 : 48, 2002 : 40 ; mauvaise 38, 50, 42, 38, 45, 52 (2000 : segment sans point marqué, environ 46 et 41,5).
+  1. additionner chaque année ; 100 % ? explication ; 2. année de la plus forte popularité. CL : 98, 95, 92, 82, 93, 92 : les autres sont sans opinion ; 1996.
+- **Ex. 13** (p.181) : 14 ans à partir de 1990, X population (milliers), Y nombre de dentistes ; nuage, G ≈ (9075 ; 1145) (lu sur la figure), D : y = 0.42x − 2665.5. 1. répartition ; 2. dentistes pour 9 millions d'habitants ;
+  3. population pour au moins 1600 dentistes. CL : ≈ 1115 ; ≈ 10 156 milliers, soit environ 10,16 millions.
+- **Ex. 14** (p.181) : commerce extérieur (millions de dinars), 1990 à 2004. Importations X : 4826.4, 4788.9, 5688.8, 6172.1, 6647.3, 7464.3, 7498.8, 8793.5, 9489.5, 10070.5, 11738, 13697.3, 13510.9, 14038.9, 15960.3 ;
+  exportations Y : 3087.4, 3417.1, 3549.7, 3760, 4696.6, 5172.5, 5372, 6147.9, 6518.3, 6966.9, 8004.8, 9536.2, 9748.6, 10342.6, 12054.9. 1. moyennes, écarts-types ; 2. comparer les dispersions ; 3. a. placer G ; b. ajustement
+  affine ; c. exportations pour 17000 millions d'importations. CL : X̄ ≈ 9359,03, σ_X ≈ 3535,54 (37,8 %) ; Ȳ ≈ 6558,37, σ_Y ≈ 2727,62 (41,6 %) ; avec 8 + 7 points y ≈ 0,751x − 469 ; ≈ 12 300 millions. (La figure porte
+  un point de trop, vers (5200 ; 4500), absent du tableau.)
+- **Ex. 15** (p.182) : âge 36, 42, 48, 54, 60, 66 ; tension maximale 11.8, 14, 12.6, 15, 15.5, 15.1. 1. nuage ; 2. ajustement ; 3. tension à 25 ans. CL : G₁(42 ; 12,8), G₂(60 ; 15,2), y = (2/15)x + 7,2 ; ≈ 10,5.
+- **Ex. 16** (p.182) : poids de 12 pères 65, 63, 67, 64, 68, 62, 70, 66, 68, 67, 69, 71 ; de leurs fils aînés 68, 66, 68, 65, 69, 66, 68, 65, 71, 67, 68, 70. Poids du fils d'un homme de 87 kg ? CL : X rangés, 6 + 6 points :
+  y ≈ 0,654x + 24, ≈ 80,9 kg ; dans l'ordre du tableau : ≈ 74,1 kg. Extrapolation loin des données (62 à 71 kg), résultat très sensible au partage.
+- **Ex. 17** (p.182) : intensité de travail (kJ/min) 9.6, 12.8, 18.4, 31.2, 36.8, 47.2, 49.6, 56.8 ; fréquence cardiaque 70, 86, 90, 104, 120, 128, 144, 154. Fréquence pour 28.1 ? CL : G₁(18 ; 87,5), G₂(47,6 ; 136,5),
+  y ≈ 1,655x + 57,7 ; ≈ 104.
+- **Ex. 18** (p.182) : nuage surface corporelle X (m²), taille Y (cm) de « 15 sujets » (la figure montre 17 points, de (0,58 ; 86) à (2,2 ; 175), dont (1,2 ; 126) et (1,3 ; 132), lu sur la figure). Taille pour 1.24 m² ?
+  CL : environ 128 cm.
+- **Ex. 19** (p.182) : chiffre d'affaires (milliers de dinars) 1995 à 2004 : 200, 205, 211, 216, 220, 225, 240, 260, 280, 300. « Utiliser deux méthodes pour estimer le chiffre d'affaire de cette société dans 10 ans. »
+  CL (pour 2014) : ajustement 5 + 5 points, pente 10,12 par an : ≈ 382 ; coefficient moyen annuel (1,5)^{1/9} ≈ 1,046 : ≈ 471. (Méthodes non imposées, « dans 10 ans » sans année de départ.)
+- **Ex. 20** (p.183) : 100 voitures ; X kilomètres avant la première grande panne (moins de 60 ; [60, 100] ; [100, 140[ ; [140, 180[ ; [180, 220[ ; 220 et plus), Y puissance fiscale : 5 : 1, 2, 5, 6, 1, 0 ; 6 : 1, 3, 3, 8, 4, 1 ;
+  7 : 1, 1, 2, 5, 8, 3 ; 8 : 0, 1, 2, 5, 5, 2 ; 9 : 0, 0, 1, 6, 8, 5 ; 10 et plus : 0, 0, 1, 2, 4, 3. 1. nuage ; 2. G ; 3. ajustement affine possible ? 4. distributions marginales ; 5. dispersion de X. CL : X : 3, 7, 14, 32, 30,
+  14 ; Y : 15, 20, 20, 15, 20, 10 ; avec les centres conventionnels 40, 80, 120, 160, 200, 240 et « 10 et plus » = 10 : G(168,4 ; 7,35), σ_X ≈ 49,1. (Unité de X non précisée, sans doute milliers de km ; [60, 100] fermé [sic].)
+- **Ex. 21** (p.183) : naissances en 2001 selon l'âge de la mère, classes [15, 20] à [45, 50] : District de Tunis 298, 2983, 6256, 6505, 3761, 722, 33 ; Nord-Est 523, 4073, 6191, 5303, 2721, 493, 61 ; Nord-Ouest 265, 2492, 4545,
+  4124, 2325, 500, 67 ; Centre-Ouest 657, 4479, 7645, 6812, 4605, 1395, 195 ; Centre-Est 1060, 8437, 12641, 9858, 5486, 1132, 194 ; Sud-Ouest 164, 1436, 2803, 2843, 1898, 543, 73 ; Sud-Est 245, 2592, 4718, 4074, 2536, 720, 67.
+  1. distributions marginales ; 2. a. histogramme en bâtons de Y ; b. région au taux le plus élevé ; 3. a. moyenne de X, interpréter ; b. polygone des effectifs ; c. distribution normale ? CL : X : 3212, 26492, 44799, 39519,
+  23332, 5505, 690 ; Y : 20558, 19365, 14318, 25788, 38808, 9760, 14952 ; total 143549 ; Centre-Est (le plus grand NOMBRE ; un taux demanderait la population) ; ≈ 30,0 ans, σ ≈ 5,84 ; environ 65 %, 95,5 %, 99,8 % :
+  approximativement normale.
+
+**Avec l'ordinateur** (p.184) — Frais de publicité 600, 650, 650, 700, 800, 900, 1000, 1100, 1100, 1150 et chiffre d'affaires 22 000, 22 200, 22 800, 24 000, 24 400, 24 600, 25 000, 25 900, 26 800, 26 200 (dinars) : saisie au tableur,
+nuage de points, point moyen, courbe de tendance avec équation, estimation pour 1 300 dinars. [sic] La feuille imprimée porte 1100, **1150, 1200** pour les trois derniers frais : elle affiche le point moyen (875 ; 24390), alors que le
+tableau de l'énoncé donne (865 ; 24390). CL : estimation ≈ 27 650 (énoncé) ou 27 380 (feuille).
+
+**Math – culture** (p.185) — Naissance de la statistique à la fin du XVIIᵉ siècle : John Graunt, William Petty (Angleterre), Witt (Hollande) ; citation de Diderot (L'Encyclopédie). Illustration : graphique ancien des importations et
+exportations de l'Angleterre.
+
+### Notations et vocabulaire officiel
+
+- Q₁, Q₃, m ou m_e (médiane) ; [N/4] partie entière ; X̄, Ȳ, V, σ (σ_X, σ_Y, σ′) ; N effectif total ; G(X̄, Ȳ) ; G₁, G₂ ; (X, Y) série double ; z variable centrée réduite. Décimaux à point.
+- « diagramme en boite » (sans accent, comme imprimé) ; « écart interquartile », « écart interquartile relatif », « écart-type relatif » ; « distribution normale ou gaussienne » ; « polygone des fréquences cumulées croissantes » ;
+  « coefficient multiplicateur », « indice 100 » ; « distribution marginale » ; « nuage de points », « point moyen », « ajustement affine », « estimation » ; « prix d'équilibre ».
+- Le manuel ne nomme pas Mayer pour la droite (G₁G₂).
+
+### Bornes de scope
+
+- ✅ INCLUS : médiane et quartiles par le rang (définition du manuel), ou par les fréquences cumulées pour des classes ; diagramme en boite ; écart interquartile, absolu et relatif ; moyenne, variance, écart-type, écart-type relatif ;
+  effet de y = ax + b ; distribution normale par la règle 68-95-99 ; écart réduit (x − X̄)/σ ; coefficient multiplicateur et indice ; série double, distributions marginales, nuage, point moyen, ajustement affine par (G₁G₂), estimation.
+- ⛔ EXCLU (non abordé, souvent du Bac) : méthode des moindres carrés, droite de régression, covariance, coefficient de corrélation ; distributions conditionnelles ; ajustement par changement de variable (exponentiel, logarithme) ; loi normale
+  comme loi de probabilité, densité, table ; déciles ; écart moyen ; variance corrigée (N − 1) ; médiane par demi-somme (le manuel ne la donne pas ici).
+
+### Notions pour le chapitre
+
+1. Médiane, quartiles, écart interquartile (rang et fréquences cumulées).
+2. Diagramme en boite et comparaison de deux séries.
+3. Moyenne, variance, écart-type.
+4. Transformation y = ax + b sur les paramètres.
+5. Distribution normale : règle 68-95-99.
+6. Dispersions comparées : écarts relatifs, écart réduit.
+7. Séries chronologiques : coefficient multiplicateur, indice.
+8. Série double : distributions marginales, nuage, point moyen, ajustement (G₁G₂), estimation.
+
+### Lecture
+
+- Pages lues à l'image : p.157 à 185, 29 sur 29 (figures p.165, 168, 171, 175, 179, 180, 181, 182 relues agrandies). Tableaux recopiés de la couche texte et contrôlés sur l'image.
+- Erreurs de la source : p.159 « 25% » sans « au moins » pour Q₃ ; p.160 « représente » pour représentent ; p.163 **tableau des 220 employés** (celui de la fluorescence, total 80) ; p.163 § 2.2 **données insuffisantes** et « 3.5 »
+  parasite ; p.164 borne 180 pour 181 ; p.168 graduations d'années ; p.168–169 act. 2, deux années de baisse en lettres ; p.174 **six totaux de colonne faux** ; p.175 QCM 2 « deuxième quartile » ; p.178 « résultas », « ont été divisé » ;
+  p.179 **ex. 9, 178,5 pour 176,5 et points placés aux centres** ; p.180 graphique décalé ; p.181 point en trop ; p.182 17 points pour 15 sujets ; p.183 crochets ; p.184 **deux valeurs différentes entre tableau et feuille**.
+- Doutes : la médiane du manuel (rang [N/2] + 1) diffère de la demi-somme usuelle quand N est pair : ne poser à l'élève que des séries où l'on rappelle la définition, ou bien N impair. Vrai-faux 1, 2 et 5 (p.175) à reformuler. La définition
+  du QI (p.165) est la formule historique « âge mental / âge réel », à ne pas présenter comme la définition actuelle.
