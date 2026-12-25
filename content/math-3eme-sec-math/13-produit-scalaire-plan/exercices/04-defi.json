@@ -1,0 +1,105 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Carrés, cercles et lignes de niveau",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un carré de côté 6. E est le point de [BC] tel que BE = 2 et F le point de [CD] tel que CF = 2. Les droites (AE) et (BF) se coupent en K. Calculer AK².",
+      "answerKey": {
+        "value": 32.4
+      },
+      "explanation": "AE⃗.BF⃗ = (AB⃗ + (1/3)AD⃗).(AD⃗ − (1/3)AB⃗) = 0 : les droites sont perpendiculaires. K est donc le projeté de B sur (AE), d'où AK × AE = AE⃗.AB⃗ = AB² = 36. Comme AE² = 40 : AK² = 1296/40 = 32,4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "𝒞 est un cercle de centre O et de rayon 5. M est un point tel que MO = 3. Une droite passant par M coupe 𝒞 en A et B, avec MA = 2. Calculer MB.",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "MA⃗.MB⃗ = MO² − R² = 9 − 25 = −16. M est entre A et B, donc MA⃗ et MB⃗ sont de sens contraires : −2 × MB = −16 et MB = 8.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABC est un triangle tel que AB = 7, AC = 9, et la médiane [AA'] issue de A mesure 7. Calculer BC.",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "AB² + AC² = 2AA'² + BC²/2, soit 49 + 81 = 98 + BC²/2. Donc BC² = 64 et BC = 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B sont deux points tels que AB = 6. L'ensemble des points M tels que MA = 2MB est un cercle dont le centre C est sur la droite (AB), du côté de B par rapport à A. Quels sont AC et le rayon r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AC = 8 et r = 4"
+        },
+        {
+          "id": "b",
+          "text": "AC = 4 et r = 4"
+        },
+        {
+          "id": "c",
+          "text": "AC = 8 et r = 8"
+        },
+        {
+          "id": "d",
+          "text": "AC = 12 et r = 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "MA² − 4MB² = (MA⃗ − 2MB⃗).(MA⃗ + 2MB⃗) = 0. Avec G barycentre de (A, 1), (B, −2) et G' barycentre de (A, 1), (B, 2), cela donne MG⃗.MG'⃗ = 0 : cercle de diamètre [GG']. Or AG = 12 et AG' = 4 : AC = 8 et r = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un repère orthonormé, A(−2, 1), B(4, 3), C(1, −2) et A' est le milieu de [BC]. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗.AC⃗ = 12"
+        },
+        {
+          "id": "b",
+          "text": "cos BÂC = √5/5"
+        },
+        {
+          "id": "c",
+          "text": "AA'² = 20,5"
+        },
+        {
+          "id": "d",
+          "text": "Le triangle ABC a un angle obtus"
+        },
+        {
+          "id": "e",
+          "text": "Le triangle ABC est rectangle en A"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "AB⃗(6, 2) et AC⃗(3, −3) : AB⃗.AC⃗ = 12, cos BÂC = 12/(√40 × √18) = √5/5. A'(2,5 ; 0,5) donne AA'² = 20,25 + 0,25 = 20,5. De plus BA⃗.BC⃗ = 28 et CA⃗.CB⃗ = 6 : les trois angles sont aigus.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé, A(1, 3) et B(5, 1). Le point M décrit l'axe des abscisses. Quelle est la plus petite valeur de MA² + MB² ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "Avec I(3, 2), milieu de [AB] : MA² + MB² = 2MI² + AB²/2 = 2MI² + 10. MI est minimale quand M est le projeté de I sur l'axe, et vaut alors 2. Le minimum est 8 + 10 = 18.",
+      "difficulty": 3
+    }
+  ]
+}

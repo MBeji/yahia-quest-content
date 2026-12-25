@@ -1,0 +1,110 @@
+{
+  "title": "⭐⭐⭐ Boss : Traquer l'angle droit et les lieux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "A et B sont deux points tels que AB = 6 et I est le milieu de [AB]. L'ensemble des points M tels que MA² + MB² = 68 est un cercle de centre I. Calculer son rayon.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "MA² + MB² = 2MI² + AB²/2 = 2MI² + 18. L'égalité donne 2MI² = 50, donc MI² = 25 et le rayon vaut 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "A et B sont deux points tels que AB = 5. L'ensemble des points M tels que MA² − MB² = 15 est la perpendiculaire à (AB) en un point H de la droite (AB). Calculer la distance AH.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Avec I milieu de [AB] : MA² − MB² = 2 IM⃗.AB⃗ = 2 IH⃗.AB⃗. Donc IH⃗.AB⃗ = 7,5, d'où IH = 7,5/5 = 1,5 du côté de B. Ainsi AH = 2,5 + 1,5 = 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une base orthonormée, u⃗(m, 2) et v⃗(m − 5, 3), où m est un réel. Pour quelles valeurs de m les vecteurs u⃗ et v⃗ sont-ils orthogonaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 2 ou m = 3"
+        },
+        {
+          "id": "b",
+          "text": "m = −2 ou m = −3"
+        },
+        {
+          "id": "c",
+          "text": "m = 1 ou m = −6"
+        },
+        {
+          "id": "d",
+          "text": "m = −1 ou m = 6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u⃗.v⃗ = m(m − 5) + 6 = m² − 5m + 6 = (m − 2)(m − 3). Ce produit est nul pour m = 2 ou m = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABC est un triangle tel que AB = 4, AC = 5 et BC = √21. Quelle est la mesure de l'angle BÂC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3"
+        },
+        {
+          "id": "b",
+          "text": "π/6"
+        },
+        {
+          "id": "c",
+          "text": "2π/3"
+        },
+        {
+          "id": "d",
+          "text": "π/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "BC² = AB² + AC² − 2 AB⃗.AC⃗, donc 21 = 41 − 2 AB⃗.AC⃗ et AB⃗.AC⃗ = 10. Ensuite cos BÂC = 10/(4 × 5) = 1/2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un rectangle tel que AD = 3, et I est le milieu de [AB]. Les droites (DI) et (AC) sont perpendiculaires. Calculer AB².",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "DI⃗ = (1/2)AB⃗ − AD⃗ et AC⃗ = AB⃗ + AD⃗. Comme AB⃗.AD⃗ = 0 : DI⃗.AC⃗ = AB²/2 − AD². Ce réel est nul, donc AB² = 2 × 9 = 18.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "u⃗ et v⃗ vérifient ‖u⃗‖ = 2, ‖v⃗‖ = 6 et u⃗.v⃗ = −12. Que vaut ‖3u⃗ + v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "6√2",
+          "misconceptionTag": "math.vec.norme-somme-sans-double-produit"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "|u⃗.v⃗| = ‖u⃗‖ × ‖v⃗‖ : les vecteurs sont colinéaires, et de sens contraires car u⃗.v⃗ < 0. Donc v⃗ = −3u⃗ et 3u⃗ + v⃗ = 0⃗. On le vérifie : 36 + 36 − 72 = 0.",
+      "difficulty": 3
+    }
+  ]
+}

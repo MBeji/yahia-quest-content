@@ -69,3 +69,22 @@ type. »
 - **m6. Distribution marginale** : définie dans le cours, sans exemple ni question. Ajouter après la définition de la section 8 :
   « Par exemple, 60 élèves sont classés selon leur club et leur transport. Échecs : 8 à pied, 12 en bus. Théâtre : 15 à pied, 25 en bus. La
   distribution marginale du transport est : 23 à pied, 37 en bus. »
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Les 3 MAJOR et les 6 MINOR sont traités, contrôlés sur les fichiers. Reste : 0 BLOCKER, 0 MAJOR, 0 MINOR.
+
+- **M1** : texte juste et clair. Exemple des pointures inchangé et exact : rang 6, m = 41, contre 40 par la demi-somme de 2ᵉ. L'affirmation
+  sur les quartiles est exacte : la règle de 2ᵉ (première valeur dont le cumul atteint 25 % ou 75 %) donne un rang différent si et seulement
+  si N est multiple de 4, vérifié par script pour N de 1 à 1999. Pour N = 20 : 5ᵉ contre 6ᵉ. Pour N impair, même médiane.
+- **M2, boss Q2** : a, pommes, mauvaise série (le cours impose l'écart relatif quand les ordres de grandeur diffèrent) ; b, faux (12 %) ;
+  c, juste (400/5000 = 8 %) ; d, faux (8 %, pas 12 %). Une seule réponse défendable ; la clé n'est pas la plus longue.
+- **M3** : mode, étendue et associations présents dans le cours et le résumé, conformes au tableau de la p.193. Quiz Q6 inchangé, juste.
+- **m1, m2, m4** : étiquette retirée (défi Q3 a), ajoutée (quiz Q2 c), révision Q1 en difficulté 3 ; clés refaites : 11 760, 252, 5.
+- **m3, défi Q4** : a, b, c, d vraies (en x = 16 : 14,5 + 5 = 19,5), e fausse (10,33). Clé et explication justes.
+- **m5** : l'énoncé que j'avais proposé (y = −2x + 20) ressemblait trop au boss Q5 de 2ᵉ (y = −2x + 5). **Corrigé par l'auditeur** :
+  y = −0,5x + 10, réponses 7 et 0,75.
+- **m6** : exemple juste (8 + 15 = 23, 12 + 25 = 37, total 60).
+- **Résumé** relu en entier : juste et cohérent avec le cours. Les 5 figures sont inchangées depuis l'audit.
+- **Gates** : `content:check` et `content:figures:check` passent. `content:tranche` : clé la plus longue 0/13, aucune paire proche.
+  `content:qa:strict` sort en 1 à cause de 16 erreurs, toutes dans le chapitre 12 (étiquettes non déclarées) ; aucune ligne sur le chapitre 11.

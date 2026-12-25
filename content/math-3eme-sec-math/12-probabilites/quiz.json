@@ -88,12 +88,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Une boîte contient des jetons indiscernables numérotés de 1 à 40. On en tire un au hasard. Quelle est la probabilité que son numéro soit un multiple de 4 ou un multiple de 10 ? Donne un nombre décimal.",
-      "answerKey": {
-        "value": 0.3
-      },
-      "explanation": "Il y a 10 multiples de 4 et 4 multiples de 10. Les numéros 20 et 40 sont les deux. Cela fait 10 + 4 − 2 = 12 numéros, donc la probabilité 12/40 = 0,3.",
+      "prompt": "Une boîte contient des jetons indiscernables numérotés de 1 à 40. On en tire un au hasard. Quelle est la probabilité que son numéro soit un multiple de 4 ou un multiple de 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,35",
+          "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "0,30"
+        },
+        {
+          "id": "c",
+          "text": "0,25"
+        },
+        {
+          "id": "d",
+          "text": "0,05"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a 10 multiples de 4 et 4 multiples de 10. Les numéros 20 et 40 sont les deux. Cela fait 10 + 4 − 2 = 12 numéros, donc la probabilité 12/40 = 0,30. Les autres valeurs : 0,25 oublie les multiples de 10 seuls, 0,05 compte les seuls numéros communs.",
       "difficulty": 2
     },
     {

@@ -162,11 +162,11 @@ Les positions suivent ax + b. L'écart type est multiplié par |a|, sans ajout d
 :::
 
 ::: verifie À toi : un coefficient négatif
-Une série a pour moyenne 6 et pour écart type 1,5. On remplace chaque valeur x par y = −2x + 20. Que deviennent ces deux nombres ?
+Une série a pour moyenne 6 et pour écart type 1,5. On remplace chaque valeur x par y = −0,5x + 10. Que deviennent ces deux nombres ?
 
 ---
 
-La moyenne devient −2 × 6 + 20 = 8 et l'écart type |−2| × 1,5 = 3.
+La moyenne devient −0,5 × 6 + 10 = 7 et l'écart type |−0,5| × 1,5 = 0,75.
 :::
 
 ## 🔔 La distribution normale
