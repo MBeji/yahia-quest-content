@@ -33,42 +33,43 @@
       "difficulty": 2
     },
     {
-      "prompt": "Que vaut lim x→+∞ (5x + 2)/(x² − 3) ?",
+      "prompt": "Que vaut lim x→+∞ (3/x) × (x + √x) ?",
       "options": [
         {
           "id": "a",
-          "text": "−2/3",
-          "misconceptionTag": "math.lim.termes-negligeables-gardes"
-        },
-        {
-          "id": "b",
-          "text": "0"
-        },
-        {
-          "id": "c",
-          "text": "5",
+          "text": "0",
           "misconceptionTag": "math.lim.forme-indeterminee-concluse"
         },
         {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
           "id": "d",
-          "text": "+∞"
+          "text": "+∞",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
         }
       ],
       "correctOption": "b",
-      "explanation": "On a (1/x) × (5 + 2/x)/(1 − 3/x²) : le premier facteur tend vers 0 et le second vers 5. La limite est 0. Le quotient −2/3 utilise les termes constants.",
+      "explanation": "Forme 0 × ∞ : on développe. Pour x > 0, le produit vaut 3 + 3/√x, et 3/√x tend vers 0 : la limite est 3. La valeur 6 est celle du produit en x = 1.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Calculer lim x→1 (x² + 4x − 5)/(x − 1).",
+      "prompt": "Calculer lim x→0 (x² + 5 sin x)/x.",
       "answerKey": {
-        "value": 6
+        "value": 5
       },
-      "explanation": "Pour x ≠ 1, x² + 4x − 5 = (x − 1)(x + 5) : le quotient vaut x + 5, qui tend vers 6.",
+      "explanation": "Forme 0/0. Pour x ≠ 0, on sépare le quotient : x + 5 × sin x/x. Le premier terme tend vers 0 et sin x/x tend vers 1 : la limite est 0 + 5 × 1 = 5.",
       "difficulty": 2
     },
     {
-      "prompt": "Que vaut lim x→3⁻ 2x/(x − 3) ?",
+      "prompt": "Que vaut lim x→2⁺ (x + 3)/(2 − x) ?",
       "options": [
         {
           "id": "a",
@@ -80,7 +81,7 @@
         },
         {
           "id": "c",
-          "text": "6",
+          "text": "5",
           "misconceptionTag": "math.lim.termes-negligeables-gardes"
         },
         {
@@ -90,32 +91,34 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le numérateur tend vers 6. À gauche de 3, x − 3 est négatif et tend vers 0 : la limite est −∞.",
+      "explanation": "Le numérateur tend vers 5. À droite de 2, x > 2 donc 2 − x est négatif et tend vers 0 : la limite est −∞. Le piège est de croire que « à droite » veut dire dénominateur positif.",
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = x + |x − 5|/(x − 5). Que vaut lim x→5⁻ f(x) ?",
+      "prompt": "f(x) = (x² − 49)/|x − 7|. Quelle affirmation est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "−1"
+          "text": "La limite de f en 7 vaut −14",
+          "misconceptionTag": "math.lim.un-seul-cote-regarde"
         },
         {
           "id": "b",
-          "text": "4"
+          "text": "La limite de f en 7 vaut 0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
         },
         {
           "id": "c",
-          "text": "5"
+          "text": "La limite de f en 7 vaut 14",
+          "misconceptionTag": "math.num.valeur-absolue-signe-du-contenu-non-teste"
         },
         {
           "id": "d",
-          "text": "6",
-          "misconceptionTag": "math.num.valeur-absolue-signe-du-contenu-non-teste"
+          "text": "f n'a pas de limite en 7"
         }
       ],
-      "correctOption": "b",
-      "explanation": "À gauche de 5, x − 5 < 0, donc |x − 5| = −(x − 5) et le quotient vaut −1. La limite est 5 − 1 = 4. La valeur 6 est la limite à droite.",
+      "correctOption": "d",
+      "explanation": "Pour x > 7, |x − 7| = x − 7 et f(x) = x + 7, qui tend vers 14. Pour x < 7, |x − 7| = −(x − 7) et f(x) = −(x + 7), qui tend vers −14. Les deux côtés diffèrent : f n'a pas de limite en 7.",
       "difficulty": 2
     },
     {

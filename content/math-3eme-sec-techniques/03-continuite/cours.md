@@ -11,7 +11,7 @@ Les positions voisines de la date 2 annoncent-elles bien la position prise à la
 
 ::: definition
 Soit f une fonction définie sur un intervalle ouvert I de ℝ et x₀ ∈ I. On dit que f est **continue en x₀** si et seulement si f admet une limite en x₀ égale à f(x₀).
-$$ lim(x→x₀) f(x) = f(x₀) $$
+$$ lim x→x₀ f(x) = f(x₀) $$
 :::
 
 ::: figure Trois comportements en 2 : seul le cas 1 se trace sans lever le crayon
@@ -22,7 +22,7 @@ Cas 1 : la limite en 2 est la valeur f(2). Cas 2 : la limite existe, mais le poi
 
 ::: exemple Deux points à examiner
 
-1. Le chariot : lim(t→2) (t² + 1) = 5, par les opérations sur les limites.
+1. Le chariot : lim t→2 (t² + 1) = 5, par les opérations sur les limites.
 2. Or x(2) = 5 : la limite est la valeur, donc x est continue en 2.
 3. Soit g(x) = (x² − 9)/(x − 3) si x ≠ 3, et g(3) = 5. Pour x ≠ 3, on simplifie : g(x) = x + 3, donc la limite en 3 vaut 6.
 4. 6 ≠ g(3) = 5 : g n'est pas continue en 3. Sa courbe présente une « rupture ».
@@ -59,11 +59,11 @@ Un relais applique une tension u(t) : 0 V tant que t < 3, puis 12 V dès que t �
 La valeur prise à l'instant 3 s'accorde-t-elle avec ce qui précède, ou avec ce qui suit ?
 
 ::: definition
-Si f est définie sur [x₀, x₀ + h[, avec h > 0, f est **continue à droite en x₀** quand lim(x→x₀⁺) f(x) = f(x₀).
-Si f est définie sur ]x₀ − h, x₀], f est **continue à gauche en x₀** quand lim(x→x₀⁻) f(x) = f(x₀).
+Si f est définie sur [x₀, x₀ + h[, avec h > 0, f est **continue à droite en x₀** quand lim x→x₀⁺ f(x) = f(x₀).
+Si f est définie sur ]x₀ − h, x₀], f est **continue à gauche en x₀** quand lim x→x₀⁻ f(x) = f(x₀).
 :::
 
-::: figure La tension saute à 3 s : le point plein, qui donne u(3), termine le palier de droite
+::: figure La tension saute à 3 s : le point plein, qui donne u(3), commence le palier de droite
 <svg viewBox="0 0 340 190"><title>Tension qui passe de 0 V à 12 V à la date 3 s</title><path d="M30 157.35 H300 M61.76 175 V25" fill="none" stroke="#0f172a" stroke-width="1.5"/><path d="M306 157.35 l-8 -4 l0 8 z M61.76 19 l-4 8 l8 0 z" fill="#0f172a"/><text x="302" y="149.35" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">t (s)</text><text x="70.76" y="24" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u (V)</text><path d="M180.88 157.35 V51.47 H61.76" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><polyline points="61.76,157.35 63.75,157.35 65.74,157.35 67.72,157.35 69.71,157.35 71.69,157.35 73.68,157.35 75.66,157.35 77.65,157.35 79.63,157.35 81.62,157.35 83.6,157.35 85.59,157.35 87.57,157.35 89.56,157.35 91.54,157.35 93.53,157.35 95.51,157.35 97.5,157.35 99.49,157.35 101.47,157.35 103.46,157.35 105.44,157.35 107.43,157.35 109.41,157.35 111.4,157.35 113.38,157.35 115.37,157.35 117.35,157.35 119.34,157.35 121.32,157.35 123.31,157.35 125.29,157.35 127.28,157.35 129.26,157.35 131.25,157.35 133.24,157.35 135.22,157.35 137.21,157.35 139.19,157.35 141.18,157.35 143.16,157.35 145.15,157.35 147.13,157.35 149.12,157.35 151.1,157.35 153.09,157.35 155.07,157.35 157.06,157.35 159.04,157.35 161.03,157.35 163.01,157.35 165.0,157.35 166.99,157.35 168.97,157.35 170.96,157.35 172.94,157.35 174.93,157.35 176.91,157.35 178.9,157.35 180.88,157.35" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round"/><polyline points="180.88,51.47 182.6,51.47 184.32,51.47 186.04,51.47 187.76,51.47 189.49,51.47 191.21,51.47 192.93,51.47 194.65,51.47 196.37,51.47 198.09,51.47 199.81,51.47 201.53,51.47 203.25,51.47 204.97,51.47 206.69,51.47 208.41,51.47 210.13,51.47 211.85,51.47 213.57,51.47 215.29,51.47 217.01,51.47 218.74,51.47 220.46,51.47 222.18,51.47 223.9,51.47 225.62,51.47 227.34,51.47 229.06,51.47 230.78,51.47 232.5,51.47 234.22,51.47 235.94,51.47 237.66,51.47 239.38,51.47 241.1,51.47 242.82,51.47 244.54,51.47 246.26,51.47 247.99,51.47 249.71,51.47 251.43,51.47 253.15,51.47 254.87,51.47 256.59,51.47 258.31,51.47 260.03,51.47 261.75,51.47 263.47,51.47 265.19,51.47 266.91,51.47 268.63,51.47 270.35,51.47 272.07,51.47 273.79,51.47 275.51,51.47 277.24,51.47 278.96,51.47 280.68,51.47 282.4,51.47 284.12,51.47" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round"/><path d="M180.88 154.35 v6" stroke="#0f172a" stroke-width="1.2"/><text x="180.88" y="172.35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><path d="M58.76 51.47 h6" stroke="#0f172a" stroke-width="1.2"/><text x="54.76" y="55.47" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">12</text><circle cx="180.88" cy="157.35" r="4.5" fill="#ffffff" stroke="#0f6e56" stroke-width="2"/><circle cx="180.88" cy="51.47" r="4.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/></svg>
 :::
 
@@ -71,8 +71,8 @@ Le point plein (3 ; 12) est la valeur u(3) ; le point vide (3 ; 0) marque la hau
 
 ::: exemple Le relais, puis la partie entière
 
-1. lim(t→3⁺) u(t) = 12 = u(3) : u est continue à droite en 3.
-2. lim(t→3⁻) u(t) = 0, différent de u(3) : u n'est pas continue à gauche en 3.
+1. lim t→3⁺ u(t) = 12 = u(3) : u est continue à droite en 3.
+2. lim t→3⁻ u(t) = 0, différent de u(3) : u n'est pas continue à gauche en 3.
 3. Pour la partie entière E, sur [2, 3[ on a E(x) = 2 : la limite à droite en 2 vaut 2 = E(2).
 4. Sur [1, 2[, E(x) = 1 : la limite à gauche en 2 vaut 1 ≠ E(2). E est continue à droite seulement en 2.
 
@@ -120,8 +120,8 @@ L'arc vert est la loi 4x et l'arc orange la loi x² + 4 : leur point commun est 
 ::: exemple La force au changement de régime
 
 1. F(2) = 4 × 2 = 8, car la condition x ≤ 2 contient 2.
-2. À gauche : lim(x→2⁻) 4x = 8 = F(2).
-3. À droite : lim(x→2⁺) (x² + 4) = 8 = F(2).
+2. À gauche : lim x→2⁻ 4x = 8 = F(2).
+3. À droite : lim x→2⁺ (x² + 4) = 8 = F(2).
 4. Les deux côtés conviennent : F est continue en 2.
 
 :::
@@ -175,7 +175,7 @@ La hauteur commune aux deux morceaux, en x = 4, est ce que l'équation doit impo
 3. Résoudre l'équation, puis remplacer pour contrôler.
 :::
 
-Cas limite : il arrive qu'aucune valeur ne convienne. Si les limites à gauche et à droite diffèrent, aucune valeur f(x₀) ne les égale toutes les deux.
+Cas limite : il arrive qu'aucune valeur ne convienne. Si les limites à gauche et à droite diffèrent, aucune valeur f(x₀) ne les égale toutes les deux. Si l'une d'elles est infinie, aucune valeur ne convient non plus.
 
 ::: verifie À toi : trouve m
 p(x) = x + m si x ≤ 2, et p(x) = x² si x > 2. Pour quel m la fonction p est-elle continue en 2 ?
@@ -199,7 +199,7 @@ Sur un intervalle ouvert I, f est **continue sur I** quand elle est continue en 
 Sur [a, b], avec a < b, f est continue quand elle est continue sur ]a, b[, à droite en a et à gauche en b.
 :::
 
-Pour [a, b[ on demande la continuité sur ]a, b[ et à droite en a. Pour ]a, b], sur ]a, b[ et à gauche en b.
+Pour [a, b[ on demande la continuité sur ]a, b[ et à droite en a. Pour ]a, b], sur ]a, b[ et à gauche en b. Sur [a, +∞[, on demande la continuité sur ]a, +∞[ et à droite en a ; sur ]−∞, a], sur ]−∞, a[ et à gauche en a.
 
 ::: figure Le profil se suit de 0 à 2 compris, puis de 2 exclu à 4 : le saut est juste après 2
 <svg viewBox="0 0 340 205"><title>Fonction continue sur [0, 2] et sur ]2, 4]</title><path d="M30 163.18 H290 M58.89 185 V25" fill="none" stroke="#0f172a" stroke-width="1.5"/><path d="M296 163.18 l-8 -4 l0 8 z M58.89 19 l-4 8 l8 0 z" fill="#0f172a"/><text x="292" y="155.18" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="67.89" y="24" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text><path d="M155.19 163.18 V90.45 H58.89" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M155.19 163.18 V54.09 H58.89" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><polyline points="58.89,163.18 60.49,161.97 62.1,160.76 63.7,159.55 65.31,158.33 66.91,157.12 68.52,155.91 70.12,154.7 71.73,153.48 73.33,152.27 74.94,151.06 76.54,149.85 78.15,148.64 79.75,147.42 81.36,146.21 82.96,145.0 84.57,143.79 86.17,142.58 87.78,141.36 89.38,140.15 90.99,138.94 92.59,137.73 94.2,136.52 95.8,135.3 97.41,134.09 99.01,132.88 100.62,131.67 102.22,130.45 103.83,129.24 105.43,128.03 107.04,126.82 108.64,125.61 110.25,124.39 111.85,123.18 113.46,121.97 115.06,120.76 116.67,119.55 118.27,118.33 119.88,117.12 121.48,115.91 123.09,114.7 124.69,113.48 126.3,112.27 127.9,111.06 129.51,109.85 131.11,108.64 132.72,107.42 134.32,106.21 135.93,105.0 137.53,103.79 139.14,102.58 140.74,101.36 142.35,100.15 143.95,98.94 145.56,97.73 147.16,96.52 148.77,95.3 150.37,94.09 151.98,92.88 153.58,91.67 155.19,90.45" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round"/><polyline points="155.19,54.09 156.79,55.3 158.4,56.52 160.0,57.73 161.6,58.94 163.21,60.15 164.81,61.36 166.42,62.58 168.02,63.79 169.63,65.0 171.23,66.21 172.84,67.42 174.44,68.64 176.05,69.85 177.65,71.06 179.26,72.27 180.86,73.48 182.47,74.7 184.07,75.91 185.68,77.12 187.28,78.33 188.89,79.55 190.49,80.76 192.1,81.97 193.7,83.18 195.31,84.39 196.91,85.61 198.52,86.82 200.12,88.03 201.73,89.24 203.33,90.45 204.94,91.67 206.54,92.88 208.15,94.09 209.75,95.3 211.36,96.52 212.96,97.73 214.57,98.94 216.17,100.15 217.78,101.36 219.38,102.58 220.99,103.79 222.59,105.0 224.2,106.21 225.8,107.42 227.41,108.64 229.01,109.85 230.62,111.06 232.22,112.27 233.83,113.48 235.43,114.7 237.04,115.91 238.64,117.12 240.25,118.33 241.85,119.55 243.46,120.76 245.06,121.97 246.67,123.18 248.27,124.39 249.88,125.61 251.48,126.82" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linecap="round"/><circle cx="58.89" cy="163.18" r="4.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="155.19" cy="90.45" r="4.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><circle cx="155.19" cy="54.09" r="4.5" fill="#ffffff" stroke="#0f6e56" stroke-width="2"/><circle cx="251.48" cy="126.82" r="4.5" fill="#0f6e56" stroke="#0f6e56" stroke-width="2"/><path d="M155.19 160.18 v6" stroke="#0f172a" stroke-width="1.2"/><text x="155.19" y="178.18" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><path d="M251.48 160.18 v6" stroke="#0f172a" stroke-width="1.2"/><text x="251.48" y="178.18" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><path d="M55.89 90.45 h6" stroke="#0f172a" stroke-width="1.2"/><text x="51.89" y="94.45" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><path d="M55.89 54.09 h6" stroke="#0f172a" stroke-width="1.2"/><text x="51.89" y="58.09" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text></svg>
@@ -319,8 +319,8 @@ Les opérations conservent la continuité ; surveiller le dénominateur et le si
 
 ## 🚀 Calculer une limite par continuité
 
-On veut la limite de f(x) = 2x − 1 + (x + 2)/(x² − 1) quand x tend vers √3.
-Faut-il un tableau de valeurs, ou un seul calcul suffit-il ?
+Un montage de mesure affiche la tension f(x) = 2x − 1 + (x + 2)/(x² − 1), en volts, où x est la position d'un curseur. Le technicien amène ce curseur de plus en plus près de √3.
+Vers quelle tension l'affichage tend-il : faut-il un tableau de valeurs, ou un seul calcul suffit-il ?
 
 ::: methode
 1. Déterminer D_c et vérifier que x₀ lui appartient.
@@ -343,11 +343,11 @@ Faut-il un tableau de valeurs, ou un seul calcul suffit-il ?
 Cas limite : au point de jonction d'une fonction par morceaux, remplacer dans un seul morceau ne suffit pas. On calcule les deux limites latérales.
 
 ::: verifie À toi : une limite directe
-Calcule la limite de √(3x + 1) + x² quand x tend vers 5.
+Calcule la limite de √(2x + 6) + x² quand x tend vers 5.
 
 ---
 
-√(3x + 1) est continue en 5 et x² aussi : leur somme l'est. On remplace : √16 + 25 = 29.
+√(2x + 6) est continue en 5 et x² aussi : leur somme l'est. On remplace : √16 + 25 = 29.
 :::
 
 ::: retenir

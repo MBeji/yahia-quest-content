@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Que vaut lim x→−∞ (2x² − x)/(x + 4) ?",
+      "prompt": "On pose r(x) = (2x² − x)/(x + 4). Quelle limite a r(x) lorsque x tend vers −∞ ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Que vaut lim x→7 (√(x + 2) − 3)/(x − 7) ?",
+      "prompt": "Que vaut lim x→4 (√(2x + 1) − 3)/(x − 4) ?",
       "options": [
         {
           "id": "a",
@@ -76,15 +76,15 @@
         },
         {
           "id": "d",
-          "text": "6"
+          "text": "2/3"
         }
       ],
-      "correctOption": "b",
-      "explanation": "On multiplie par la quantité conjuguée : le quotient vaut 1/(√(x + 2) + 3), qui tend vers 1/6. La valeur 6 est la limite de ce dénominateur, et 1/3 oublie le terme + 3 dans la somme.",
+      "correctOption": "c",
+      "explanation": "On multiplie par la quantité conjuguée : le numérateur devient 2x + 1 − 9 = 2(x − 4). Pour x ≠ 4, le quotient vaut 2/(√(2x + 1) + 3), qui tend vers 2/6 = 1/3. La valeur 1/6 oublie le facteur 2, et 2/3 oublie le terme + 3 de la somme.",
       "difficulty": 2
     },
     {
-      "prompt": "Que vaut lim x→3 (x − 4)/(x² − 6x + 9) ?",
+      "prompt": "Le dénominateur de s(x) = (x − 4)/(x² − 6x + 9) s'annule en 3. Quelle est la limite de s en ce point ?",
       "options": [
         {
           "id": "a",
@@ -102,20 +102,20 @@
         {
           "id": "d",
           "text": "+∞",
-          "misconceptionTag": "math.lim.signe-du-denominateur-voisin"
+          "misconceptionTag": "math.int.produit-signes-negatifs"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le numérateur tend vers −1. Le dénominateur (x − 3)² tend vers 0 en restant positif des deux côtés : la limite est −∞.",
+      "explanation": "Le numérateur tend vers −1. Le dénominateur (x − 3)² tend vers 0 en restant positif des deux côtés : la limite est −∞. Répondre +∞, c'est oublier que le numérateur est négatif.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "f(x) = ax + 1 si x < 2, et f(x) = x² + a si x ≥ 2. Pour quel réel a la fonction f a-t-elle une limite en 2 ?",
+      "prompt": "On pose h(x) = (x² − x − 6)/(x² − 9). Autour de quelle valeur interdite h(x) prend-elle des valeurs aussi grandes que l'on veut en valeur absolue ?",
       "answerKey": {
-        "value": 3
+        "value": -3
       },
-      "explanation": "À gauche, la limite est 2a + 1 ; à droite, 4 + a. L'égalité 2a + 1 = 4 + a donne a = 3, et la limite commune vaut 7.",
+      "explanation": "Le dénominateur s'annule en 3 et en −3. En 3, forme 0/0 : h(x) = (x + 2)/(x + 3) après simplification, qui tend vers 5/6. En −3, le numérateur tend vers 6, non nul, et le dénominateur vers 0 : les limites sont infinies. Le piège courant est de répondre 3 sans lever la forme 0/0.",
       "difficulty": 3
     },
     {

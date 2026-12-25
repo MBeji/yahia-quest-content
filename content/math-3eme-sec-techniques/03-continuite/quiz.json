@@ -2,7 +2,7 @@
   "title": "Test de compréhension ⭐ : la continuité",
   "questions": [
     {
-      "prompt": "Une fonction f, définie sur ℝ, a pour limite 7 en 4, et f(4) = 5. Quelle conclusion est juste ?",
+      "prompt": "Une fonction f, définie sur ℝ, a pour limite 7 en 4, et f(4) = 5. Quelle conclusion est juste, avec sa raison ?",
       "options": [
         {
           "id": "a",
@@ -15,11 +15,11 @@
         },
         {
           "id": "c",
-          "text": "f est continue en 4, car 4 appartient à ℝ"
+          "text": "f est continue en 4, car f(4) existe"
         },
         {
           "id": "d",
-          "text": "f n'a pas de limite en 4, car 7 ≠ 5"
+          "text": "f n'est pas continue en 4, car 7 ≠ 4"
         }
       ],
       "correctOption": "b",
@@ -31,20 +31,20 @@
       "options": [
         {
           "id": "a",
-          "text": "lim(x→2⁺) f(x) = f(2)",
+          "text": "lim x→2⁺ f(x) = f(2)",
           "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
         },
         {
           "id": "b",
-          "text": "lim(x→2⁻) f(x) = lim(x→2⁺) f(x)"
+          "text": "lim x→2⁻ f(x) = lim x→2⁺ f(x)"
         },
         {
           "id": "c",
-          "text": "lim(x→2⁻) f(x) = f(2)"
+          "text": "lim x→2⁻ f(x) = f(2)"
         },
         {
           "id": "d",
-          "text": "lim(x→2⁻) f(x) = f(−2)"
+          "text": "lim x→2⁻ f(x) = f(−2)"
         }
       ],
       "correctOption": "c",
@@ -78,7 +78,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "f(x) = x² − 1 si x < 3, et f(x) = 2x + 1 si x ≥ 3. Que se passe-t-il en 3 ?",
+      "prompt": "f(x) = x² − 2x si x < 3, et f(x) = 2x + 1 si x ≥ 3. Que se passe-t-il en 3 ?",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "f(3) = 2 × 3 + 1 = 7. À droite, 2x + 1 tend vers 7 = f(3). À gauche, x² − 1 tend vers 8 ≠ 7 : la continuité n'a lieu qu'à droite.",
+      "explanation": "f(3) = 2 × 3 + 1 = 7. À droite, 2x + 1 tend vers 7 = f(3). À gauche, x² − 2x tend vers 3 ≠ 7 : la continuité n'a lieu qu'à droite.",
       "difficulty": 2
     },
     {

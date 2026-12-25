@@ -71,7 +71,7 @@ L'écart vertical entre la courbe et la droite est |R(x) − 6| : c'est lui qui 
 2. Pour x > 0, |R(x) − 6| = 36/(x + 6) : on mesure l'écart avec 6.
 3. Cet écart est inférieur à 0,01 dès que x + 6 > 3 600, soit x > 3 594. On peut faire de même avec tout écart : lim x→+∞ R(x) = 6.
 
-La résistance équivalente ne dépasse donc jamais celle de la branche fixe.
+Comme R(x) − 6 = −36/(x + 6) est négatif, la résistance équivalente reste toujours inférieure à celle de la branche fixe.
 :::
 
 ::: propriete
@@ -147,6 +147,14 @@ Deux termes grandissent en sens contraires : lequel gagne à la fin ?
 On rencontre quatre **formes indéterminées**, notées ∞ − ∞, 0 × ∞, ∞/∞ et 0/0. **Lever** l'indétermination, c'est changer l'écriture de f(x) pour que les règles s'appliquent.
 :::
 
+::: exemple Qui gagne dans P(x) ?
+1. x³ tend vers +∞ et −100x² vers −∞ : forme ∞ − ∞, on ne peut pas conclure.
+2. P(x) = x³(1 − 100/x), pour x ≠ 0 : on sort le terme de plus haut degré.
+3. 1 − 100/x tend vers 1, et x³ vers +∞ : lim x→+∞ P(x) = +∞.
+
+Avec un quotient : (4x² − x)/(2x² + 7) = (4 − 1/x)/(2 + 7/x²), qui tend vers 4/2 = 2.
+:::
+
 ::: methode
 Pour un polynôme ou un quotient de polynômes en +∞ ou en −∞ :
 1. mettre en facteur, en haut comme en bas, le terme de plus haut degré ;
@@ -156,16 +164,14 @@ Pour un polynôme ou un quotient de polynômes en +∞ ou en −∞ :
 Pour une différence de racines en +∞, on peut multiplier et diviser par la **quantité conjuguée** (la somme des deux racines).
 :::
 
-::: exemple Qui gagne dans P(x) ?
-1. x³ tend vers +∞ et −100x² vers −∞ : forme ∞ − ∞, on ne peut pas conclure.
-2. P(x) = x³(1 − 100/x), pour x ≠ 0 : on sort le terme de plus haut degré.
-3. 1 − 100/x tend vers 1, et x³ vers +∞ : lim x→+∞ P(x) = +∞.
-
-Avec un quotient : (4x² − x)/(2x² + 7) = (4 − 1/x)/(2 + 7/x²), qui tend vers 4/2 = 2.
-:::
-
 ::: piege Écrire ∞ − ∞ = 0 ou ∞/∞ = 1
 On répond 2 − 2 = 0 « car les infinis s'annulent ». Mais x³ − 100x² dépasse 900 millions en x = 1 000 : l'infini n'est pas un nombre que l'on soustrait ou que l'on simplifie.
+:::
+
+::: exemple Une différence de racines : √(x + 3) − √(x + 1) en +∞
+1. Les deux racines tendent vers +∞, car √(x + 1) > A dès que x > A² : forme ∞ − ∞.
+2. On multiplie et on divise par √(x + 3) + √(x + 1) : le numérateur devient (x + 3) − (x + 1) = 2.
+3. Il reste 2/(√(x + 3) + √(x + 1)) : le dénominateur tend vers +∞, donc la limite est 0.
 :::
 
 ::: verifie
@@ -306,6 +312,8 @@ Plus généralement, si f(x) tend vers ℓ ≠ 0 et g(x) vers 0, on admet :
 Si le signe du dénominateur est moins évident, on dresse son tableau de signes.
 :::
 
+Conséquence : si un quotient a une limite finie alors que son dénominateur tend vers 0, son numérateur tend aussi vers 0.
+
 ::: piege Ignorer le signe du dénominateur
 On écrit « 4/0 = +∞ » sans préciser le côté. Or en 2,999, x − 3 = −0,001 et h(x) est très négatif. Le signe de 0 se lit d'abord, la limite ensuite.
 :::
@@ -319,20 +327,13 @@ Le numérateur vaut −2 < 0 et (x − 1)² tend vers 0 en restant positif, des 
 :::
 
 ::: retenir
-Un quotient « ℓ sur 0 » avec ℓ ≠ 0 est infini : le signe de ℓ et celui du dénominateur donnent le signe.
+Un quotient « ℓ sur 0 » avec ℓ ≠ 0 tend vers +∞ ou −∞ de chaque côté où le dénominateur garde son signe ; si les deux côtés diffèrent, il n'y a pas de limite en x₀.
 :::
 
 ## 🔧 Lever une forme 0/0
 
 Un mobile parcourt d(t) = 5t² mètres en t secondes. Entre 2 s et t, sa vitesse moyenne est v(t) = (5t² − 20)/(t − 2).
 En t = 2 on lit 0/0 : quelle vitesse approche-t-on ?
-
-::: methode
-Face à 0/0 en x₀ :
-1. avec des polynômes, factoriser et simplifier par x − x₀ ;
-2. avec une différence comportant une racine, multiplier en haut et en bas par la **quantité conjuguée** (la même somme au lieu de la différence) ;
-3. recalculer la limite sur la nouvelle écriture.
-:::
 
 ::: exemple La vitesse à l'instant 2 s
 1. 5t² − 20 = 5(t − 2)(t + 2) : on fait apparaître t − 2.
@@ -348,7 +349,14 @@ Face à 0/0 en x₀ :
 
 ::: propriete
 Deux limites de trigonométrie, obtenues en levant 0/0, sont à retenir : lim x→0 (1 − cos x)/x² = 1/2 et lim x→0 (1 − cos x)/x = 0.
-La première vient de (1 − cos x)(1 + cos x) = sin²x ; la seconde en multipliant la première par x.
+La première vient de (1 − cos x)/x² = (sin x/x)² × 1/(1 + cos x), qui tend vers 1 × 1/2, car cos x est proche de 1 près de 0 ; la seconde en multipliant la première par x.
+:::
+
+::: methode
+Face à 0/0 en x₀ :
+1. avec des polynômes, factoriser et simplifier par x − x₀ ;
+2. avec une différence comportant une racine, multiplier en haut et en bas par la **quantité conjuguée** (la même somme au lieu de la différence) ;
+3. recalculer la limite sur la nouvelle écriture.
 :::
 
 ::: piege Répondre 0 ou 1 devant 0/0

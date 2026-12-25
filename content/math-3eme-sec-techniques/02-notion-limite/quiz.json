@@ -2,7 +2,7 @@
   "title": "Test de compréhension ⭐ : Notion de limite",
   "questions": [
     {
-      "prompt": "Que vaut lim x→+∞ (7 − 4/x²) ?",
+      "prompt": "Vers quel réel tend f(x) = 7 − 4/x² lorsque x devient très grand ?",
       "options": [
         {
           "id": "a",
@@ -86,19 +86,20 @@
       "difficulty": 1
     },
     {
-      "prompt": "f(x) = x² − 1 si x < 2, et f(x) = 5 − x si x > 2. Que vaut lim x→2 f(x) ?",
+      "prompt": "f est définie sur ℝ, avec lim x→2⁻ f(x) = 3, lim x→2⁺ f(x) = 3 et f(2) = 8. Que vaut lim x→2 f(x) ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
-        },
-        {
-          "id": "b",
           "text": "3"
         },
         {
+          "id": "b",
+          "text": "11/2"
+        },
+        {
           "id": "c",
-          "text": "6"
+          "text": "8",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
         },
         {
           "id": "d",
@@ -106,8 +107,8 @@
           "misconceptionTag": "math.lim.valeur-et-limite-confondues"
         }
       ],
-      "correctOption": "b",
-      "explanation": "À gauche : 2² − 1 = 3. À droite : 5 − 2 = 3. Les deux limites sont égales, donc la limite en 2 vaut 3, même si f n'est pas définie en 2.",
+      "correctOption": "a",
+      "explanation": "Les limites à gauche et à droite sont égales à 3, donc la limite en 2 vaut 3. La valeur f(2) = 8 n'intervient pas : la limite regarde les x voisins de 2.",
       "difficulty": 2
     },
     {

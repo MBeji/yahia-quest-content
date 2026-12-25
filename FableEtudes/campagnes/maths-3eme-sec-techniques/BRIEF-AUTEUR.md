@@ -13,7 +13,7 @@ Tu écris **un seul chapitre**, en entier et en un seul passage : `/home/user/ya
 3. Les chapitres déjà écrits de `content/math-3eme-sec-techniques/` : ne reprends pas leurs tâches ; ne suppose connu que ce qui vient avant toi, ou en 2ème.
 
 ## À écrire
-- `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain`, `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
+- `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain` (ch.01–07 « Analyse » ; ch.08–10 « Probabilités et statistiques » ; ch.11–19 « Algèbre et géométrie »), `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
 - `chapter.json` porte aussi `coursePitfalls` (voir les ch. 02 et 03 : étiquettes des pièges du cours).
 - `cours.md` au patron de notion : ancrer → nommer → voir → exemple résolu → erreur typique → règle → `::: verifie`, puis `::: retenir`. **8 notions au plus.** Ancrages pris si possible dans le domaine technique (électricité, mécanique), comme le manuel. Figures SVG exactes, **calculées par script**, pas dessinées à l'œil.
 - `resume.md` : une puce par notion, dans l'ordre du cours.
@@ -36,6 +36,8 @@ Constats des audits 01 et 02, à ne pas reproduire :
 ## Défauts récurrents à éviter
 Cours qui se contredit ; règle en absolu ; hypothèse de théorème oubliée ; distracteur absurde, équivalent à la clé (forme non simplifiée !) ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ou un exemple du cours ; difficulté 3 sur du rappel ; notion testée non enseignée ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée ; `misconceptionTag` qui ne dit pas l'erreur exécutée. Énoncé qui s'appuie sur une figure ou une courbe absente : décris-la en mots ou en tableau.
 Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, ligne vide entre un tableau et `:::`.
+
+Écritures communes à la matière : « lim x→2 f(x) » en ligne (jamais « lim(x→2) ») ; pas de `**gras**` dans un champ de question (refusé), une négation s'y écrit « PAS » ; intervalles et symboles comme dans la fiche.
 
 ## Vérifier, puis rendre
 - **Refais chaque clé par un script Python (sympy/fractions)** dans ton dossier `/tmp/claude-0/s/353442659350/scratchpad/<slug>/`, distracteurs compris : aucun n'est aussi juste.

@@ -32,108 +32,107 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quel est le domaine de continuité de h(x) = √(x + 3)/(x² − 4) ?",
+      "prompt": "Laquelle de ces fonctions a pour domaine de continuité [3, +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "[−3, +∞[ \\ {−2, 2}"
-        },
-        {
-          "id": "b",
-          "text": "]−∞, −2[ ∪ ]2, +∞["
-        },
-        {
-          "id": "c",
-          "text": "[−3, +∞[ \\ {2}",
+          "text": "x ↦ √(x − 3)/(x² − 16)",
           "misconceptionTag": "math.fn.domaine-condition-oubliee"
         },
         {
-          "id": "d",
-          "text": "ℝ \\ {−2, 2}"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "La racine demande x ≥ −3 ; le quotient demande x ≠ 2 et x ≠ −2. Les deux conditions se cumulent : [−3, +∞[ \\ {−2, 2}.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "f(x) = (√(x + 4) − 2)/x si x ≠ 0, et f(0) = a. Quelle valeur de a rend f continue en 0 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "a = 4"
-        },
-        {
           "id": "b",
-          "text": "a = 0"
+          "text": "x ↦ (x² − 4)/√(x − 3)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
         },
         {
           "id": "c",
-          "text": "a = 1/2"
+          "text": "x ↦ √(x − 3)/(x² − 4)"
         },
         {
           "id": "d",
-          "text": "a = 1/4"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "En multipliant par la quantité conjuguée, f(x) = 1/(√(x + 4) + 2) pour x ≠ 0. La limite en 0 vaut 1/(2 + 2) = 1/4, donc a = 1/4.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "f(x) = x² + a si x < 1, f(1) = 3, et f(x) = bx − 1 si x > 1. Pour quel couple (a ; b) la fonction f est-elle continue en 1 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(a ; b) = (4 ; 2)",
-          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
-        },
-        {
-          "id": "b",
-          "text": "(a ; b) = (2 ; 4)"
-        },
-        {
-          "id": "c",
-          "text": "(a ; b) = (2 ; 2)",
-          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
-        },
-        {
-          "id": "d",
-          "text": "(a ; b) = (2 ; 3)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les deux limites latérales doivent valoir f(1) = 3. À gauche, 1 + a = 3 donne a = 2. À droite, b − 1 = 3 donne b = 4.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "f(x) = |x − 5|/(x − 5) si x ≠ 5, et f(5) = a. Que peut-on dire du réel a ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La valeur a = 1 rend f continue en 5",
-          "misconceptionTag": "math.cont.un-seul-cote-verifie"
-        },
-        {
-          "id": "b",
-          "text": "La valeur a = −1 rend f continue en 5",
-          "misconceptionTag": "math.cont.un-seul-cote-verifie"
-        },
-        {
-          "id": "c",
-          "text": "Aucune valeur de a ne rend f continue en 5"
-        },
-        {
-          "id": "d",
-          "text": "La valeur a = 0, entre −1 et 1, rend f continue en 5"
+          "text": "x ↦ √(3 − x)/(x² + 4)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour x > 5, f(x) = 1 ; pour x < 5, f(x) = −1. Les limites latérales diffèrent : f n'a pas de limite en 5, quel que soit a.",
+      "explanation": "√(x − 3) demande x ≥ 3, et x² − 4 ne s'annule qu'en −2 et 2, hors de [3, +∞[ : rien d'autre n'est à retirer. Avec x² − 16, on retire 4 ; avec √(x − 3) au dénominateur, on retire 3 ; √(3 − x) demande x ≤ 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² − 3x − 4)/(x² − 16) pour x différent de 4 et de −4. En choisissant f(4) et f(−4), en quels points peut-on rendre f continue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 4 seulement"
+        },
+        {
+          "id": "b",
+          "text": "En −4 seulement"
+        },
+        {
+          "id": "c",
+          "text": "En 4 et en −4"
+        },
+        {
+          "id": "d",
+          "text": "Ni en 4 ni en −4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le quotient s'écrit (x − 4)(x + 1)/((x − 4)(x + 4)). En 4, on simplifie : la limite vaut 5/8, et f(4) = 5/8 convient. En −4, le numérateur tend vers 24 et le dénominateur vers 0 : pas de limite finie, aucune valeur ne convient.",
       "difficulty": 3
     },
     {
-      "prompt": "f et g sont continues en 2, avec f(2) = 3 et g(2) = −3. Pour quelle fonction les théorèmes sur les opérations ne permettent-ils pas de conclure en 2 ?",
+      "prompt": "f et g sont définies sur ℝ ; f est continue en 3, mais g ne l'est pas. Quelle affirmation est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f + g est continue en 3"
+        },
+        {
+          "id": "b",
+          "text": "f + g n'est pas continue en 3"
+        },
+        {
+          "id": "c",
+          "text": "f × g n'est pas continue en 3"
+        },
+        {
+          "id": "d",
+          "text": "|g| n'est pas continue en 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si f + g était continue en 3, alors g = (f + g) − f le serait aussi : contradiction. En revanche, f × g est continue si f est la fonction nulle, et |g| l'est si g vaut −1 avant 3 et 1 ensuite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = |x + 3|/(x + 3) si x ≠ −3, et f(−3) = a. Que peut-on dire du réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur a = 1 rend f continue en −3",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "b",
+          "text": "La valeur a = −1 rend f continue en −3",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "c",
+          "text": "Aucun réel a ne rend f continue en −3"
+        },
+        {
+          "id": "d",
+          "text": "La valeur a = 0 rend f continue en −3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > −3, f(x) = 1 ; pour x < −3, f(x) = −1. Les limites latérales diffèrent : f n'a pas de limite en −3, quel que soit a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f et g sont continues en 2, avec f(2) = 3 et g(2) = −3. Pour quelle fonction les théorèmes sur les opérations ne permettent-ils PAS de conclure en 2 ?",
       "options": [
         {
           "id": "a",

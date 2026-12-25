@@ -64,35 +64,35 @@
     },
     {
       "type": "numeric",
-      "prompt": "Calculer la limite de (x + 4)/√(x³ + 1) quand x tend vers 2. Saisir un nombre.",
+      "prompt": "f est continue en 2, et 3f(x) − x² tend vers 11 quand x tend vers 2. Que vaut f(2) ? Saisir un nombre.",
       "answerKey": {
-        "value": 2
+        "value": 5
       },
-      "explanation": "x³ + 1 est positive au voisinage de 2 et √9 = 3 ≠ 0 : la fonction est continue en 2. On remplace : 6/3 = 2.",
+      "explanation": "f et x² sont continues en 2 : la limite s'obtient en remplaçant x par 2, soit 3f(2) − 4. L'égalité 3f(2) − 4 = 11 donne f(2) = 5.",
       "difficulty": 2
     },
     {
-      "prompt": "Quel est le domaine de continuité de k(x) = x/(x² + 4) ?",
+      "prompt": "Pour quels réels c la fonction x ↦ x/(x² + c) est-elle continue sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "ℝ \\ {−2, 2}"
+          "text": "c < 0"
         },
         {
           "id": "b",
-          "text": "ℝ \\ {−4}"
+          "text": "c ≥ 0"
         },
         {
           "id": "c",
-          "text": "ℝ \\ {0}"
+          "text": "c > 0"
         },
         {
           "id": "d",
-          "text": "ℝ"
+          "text": "c ≠ 0"
         }
       ],
-      "correctOption": "d",
-      "explanation": "k est rationnelle et x² + 4 est toujours strictement positif : aucune valeur n'est interdite. D_c = ℝ ; le zéro du numérateur ne retire rien.",
+      "correctOption": "c",
+      "explanation": "Il faut que x² + c ne s'annule jamais. Si c > 0, x² + c est toujours strictement positif. Si c = 0, il s'annule en 0 ; si c < 0, il s'annule en deux réels opposés, par exemple −2 et 2 pour c = −4.",
       "difficulty": 2
     },
     {
@@ -125,7 +125,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Une fonction rationnelle n'est continue en aucun point de son domaine"
+          "text": "Pour tout réel x, g(x) = x + 1 : la conclusion est donc juste"
         },
         {
           "id": "b",

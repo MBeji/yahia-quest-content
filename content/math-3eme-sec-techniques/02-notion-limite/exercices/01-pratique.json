@@ -7,19 +7,21 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Que vaut lim x→+∞ (x² + √x) ?",
+      "prompt": "La fonction f(x) = √x + 10/x est définie sur ]0, +∞[. Vers quoi tend f(x) en +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "−∞"
+          "text": "0",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
         },
         {
           "id": "b",
-          "text": "0"
+          "text": "10"
         },
         {
           "id": "c",
-          "text": "2"
+          "text": "11",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
         },
         {
           "id": "d",
@@ -27,7 +29,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "x² et √x tendent tous les deux vers +∞ : leur somme tend vers +∞.",
+      "explanation": "√x tend vers +∞ et 10/x tend vers 0 : la somme tend vers +∞. La limite 0 est celle de 10/x seul, et 11 est la valeur en x = 1.",
       "difficulty": 1
     },
     {

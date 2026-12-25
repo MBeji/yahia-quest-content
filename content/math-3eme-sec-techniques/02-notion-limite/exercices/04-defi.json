@@ -7,39 +7,40 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Que vaut lim x→+∞ (√(x + 5) − √x) ?",
+      "prompt": "Pour x > 0, on pose q(x) = 1/(√(x + 5) − √x). Quelle est la limite de q en +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
         },
         {
           "id": "b",
-          "text": "√5",
-          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+          "text": "1/5",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
         },
         {
           "id": "c",
-          "text": "5"
+          "text": "1/√5",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
         },
         {
           "id": "d",
-          "text": "+∞",
-          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+          "text": "+∞"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Avec la quantité conjuguée : 5/(√(x + 5) + √x). Le dénominateur tend vers +∞, donc la limite est 0. La forme ∞ − ∞ ne permet pas de conclure directement.",
+      "correctOption": "d",
+      "explanation": "En multipliant en haut et en bas par la quantité conjuguée, on obtient (√(x + 5) + √x)/5. Les deux racines dépassent tout nombre A dès que x > A² : la limite est +∞. Répondre 0, c'est croire que la différence √(x + 5) − √x tend vers +∞.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "f(x) = (x² + ax − 6)/(x − 2) a une limite finie en 2. Que vaut cette limite ?",
+      "prompt": "f(x) = (x² + ax − 15)/(x − 3) a une limite finie en 3. Que vaut cette limite ?",
       "answerKey": {
-        "value": 5
+        "value": 8
       },
-      "explanation": "Le dénominateur tend vers 0 : pour une limite finie, le numérateur doit aussi tendre vers 0, soit 4 + 2a − 6 = 0 et a = 1. Alors f(x) = x + 3, qui tend vers 5.",
-      "difficulty": 2
+      "explanation": "Le dénominateur tend vers 0. Si le numérateur tendait vers un réel non nul, le quotient serait infini : il doit donc tendre vers 0, soit 9 + 3a − 15 = 0 et a = 2. Alors, pour x ≠ 3, f(x) = (x − 3)(x + 5)/(x − 3) = x + 5, qui tend vers 8.",
+      "difficulty": 3
     },
     {
       "prompt": "f(x) = (x³ − 8)/(x² − 4x + 4). Donner la limite à gauche puis la limite à droite de f en 2.",
@@ -72,11 +73,12 @@
       "options": [
         {
           "id": "a",
-          "text": "(−2 ; 3)"
+          "text": "(−2 ; 1/4)",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
         },
         {
           "id": "b",
-          "text": "(0 ; 3)"
+          "text": "(−2 ; 3)"
         },
         {
           "id": "c",
@@ -89,7 +91,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Une limite finie impose la disparition du terme en x² : m = 2. Alors f(x) = (3x + 1)/(x + 4), qui tend vers 3. Le quotient 1/4 des termes constants est la valeur en 0.",
+      "explanation": "Une limite finie impose la disparition du terme en x² : m = 2. Alors f(x) = (3x + 1)/(x + 4), qui tend vers 3. Le quotient 1/4 des termes constants est la valeur en 0. Prendre m = −2 est une erreur de signe dans m − 2 = 0.",
       "difficulty": 3
     },
     {
