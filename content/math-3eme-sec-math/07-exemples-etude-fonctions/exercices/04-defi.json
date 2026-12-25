@@ -17,12 +17,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "On admet que, pour tout x de [0, 1] : 1 + x/2 − x²/8 ≤ √(1 + x) ≤ 1 + x/2 − x²/8 + x³/16. Calcule la limite quand x tend vers 0 par la droite de (√(1 + x) − 1 − x/2)/x².",
+      "prompt": "Pour x ∈ ]0, 1], on pose q(x) = (√(1 + x) − 1 − x/2)/x². Calcule la limite de q(x) quand x tend vers 0 par la droite. (nombre décimal)",
       "answerKey": {
         "value": -0.125,
         "tolerance": 0.0001
       },
-      "explanation": "On retranche 1 + x/2 et on divise par x² > 0 : le quotient est compris entre −1/8 et −1/8 + x/16. Les deux bornes tendent vers −1/8 : c'est la limite, soit −0,125 (théorème des gendarmes).",
+      "explanation": "On multiplie par l'expression conjuguée √(1 + x) + 1 + x/2. Le numérateur devient 1 + x − (1 + x/2)² = −x²/4. Donc q(x) = −1/(4(√(1 + x) + 1 + x/2)), qui tend vers −1/8 = −0,125.",
       "difficulty": 3
     },
     {
@@ -94,27 +94,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un élève étudie f(x) = √(x² − 6x + 10). Il écrit : ① D = ℝ. ② La droite x = 3 est un axe de symétrie. ③ y = x − 3 est asymptote en +∞. ④ Par cette symétrie, y = x − 3 est aussi asymptote en −∞. Quelle étape est fausse ?",
+      "prompt": "a, b et c sont trois réels, avec a ≠ 0. L'équation ax⁴ + bx² + c = 0 admet exactement trois solutions réelles. Quelle condition est alors toujours vérifiée ?",
       "options": [
         {
           "id": "a",
-          "text": "L'étape ①"
+          "text": "c = 0 et ab > 0"
         },
         {
           "id": "b",
-          "text": "L'étape ②"
+          "text": "b = 0 et ac < 0"
         },
         {
           "id": "c",
-          "text": "L'étape ③"
+          "text": "c = 0 et ab < 0"
         },
         {
           "id": "d",
-          "text": "L'étape ④"
+          "text": "c < 0 et ab < 0"
         }
       ],
-      "correctOption": "d",
-      "explanation": "La symétrie d'axe x = 3 change la droite y = x − 3 en y = (6 − x) − 3 = 3 − x. C'est y = 3 − x qui est asymptote en −∞.",
+      "correctOption": "c",
+      "explanation": "x ↦ ax⁴ + bx² + c est paire : ses solutions non nulles vont par deux. Un nombre impair de solutions impose donc que 0 soit solution, soit c = 0. Il reste x²(ax² + b) = 0 : on veut x² = −b/a > 0, donc ab < 0. Si ab > 0, il n'y a que la solution 0.",
       "difficulty": 3
     }
   ]

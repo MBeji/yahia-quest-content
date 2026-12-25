@@ -264,7 +264,7 @@ Pour f(x) = x³ − 6x² + 9x − 2, on a f′(x) = 3(x − 1)(x − 3).
 :::
 
 ::: propriete
-**Compter les solutions** — f est **strictement croissante** sur un intervalle si a < b donne toujours f(a) < f(b), **strictement décroissante** si a < b donne toujours f(a) > f(b). Elle ne prend alors jamais deux fois la même valeur. Si de plus f est continue, l'équation f(x) = m a exactement une solution sur l'intervalle quand m est entre les valeurs (ou les limites) de f aux deux bouts. Une valeur au bout compte si ce bout appartient à l'intervalle. Sinon, il n'y a aucune solution.
+**Compter les solutions** — f est **strictement croissante** sur un intervalle si a < b donne toujours f(a) < f(b), **strictement décroissante** si a < b donne toujours f(a) > f(b). Dans les deux cas, f est **strictement monotone** : elle ne prend jamais deux fois la même valeur. Si de plus f est continue, l'équation f(x) = m a exactement une solution sur l'intervalle quand m est entre les valeurs (ou les limites) de f aux deux bouts. Une valeur au bout compte si ce bout appartient à l'intervalle. Sinon, il n'y a aucune solution.
 :::
 
 Dans un tableau de variation, une flèche se lit comme une variation stricte. Ici, c'est justifié : f′ ne s'annule qu'en 1 et en 3, donc f n'est constante sur aucun intervalle.
@@ -281,7 +281,7 @@ Dans un tableau de variation, une flèche se lit comme une variation stricte. Ic
 > ⚠️ Piège classique : compter une solution par flèche sans vérifier que m est entre les valeurs aux extrémités.
 
 ::: retenir
-Pour chaque flèche : m est-il entre les deux valeurs du bout ? Additionne seulement les « oui ».
+Pour chaque flèche : m est-il entre les deux valeurs du bout ? Additionne les « oui », mais compte une seule fois un extremum commun à deux flèches.
 :::
 
 ::: verifie À toi : changer m

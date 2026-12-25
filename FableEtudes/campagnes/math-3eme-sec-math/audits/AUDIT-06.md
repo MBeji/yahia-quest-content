@@ -93,3 +93,16 @@ Pour « 1 » : `x="144" y="76" text-anchor="start"`. Pour « −1 » de l'axe ho
 
 **m3. `03-revision.json` Q6 et `02-continuite/exercices/01-pratique.json` Q5** : paire signalée à 0,46 par `content:tranche`. À garder : seule
 la question finale se ressemble ; l'une se lit sur une parabole, l'autre demande une étude de signe.
+
+## Contre-vérification
+
+**Verdict : CONFORME. 0 BLOCKER, 0 MAJOR ; 2 MINOR trouvés et corrigés par l'auditeur.** Contrôle fait sur les fichiers.
+
+- **M1 à M4, m1, m2** : posés. m3 : gardé, comme prévu.
+- **Clés refaites** : quiz Q1 (b), quiz Q6 (a, b, c, e), boss Q3 (c), boss Q4 (b), boss Q6 (6750), défi Q5 (a, c, e) : toutes justes, explications
+  et étiquettes comprises. Aucun indice de forme : clé strictement la plus longue 0 sur 14, positions a 3, b 4, c 4, d 3.
+- **M1** : définition et justification justes. Deux défauts venaient de ma propre rédaction, corrigés dans `cours.md` :
+  - quiz Q6 dit « strictement monotone », terme que l'encadré ne nommait pas : il y est maintenant défini ;
+  - le `::: retenir` faisait additionner tous les « oui », ce qui donne 3 solutions pour f(x) = 2 au lieu des 2 du `::: verifie` : il précise
+    maintenant qu'un extremum commun à deux flèches compte une seule fois, comme le résumé.
+- **Figure de boss Q2** : rendue et regardée ; étiquettes dégagées de la courbe, tracé inchangé, clé non révélée.
