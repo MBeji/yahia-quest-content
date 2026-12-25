@@ -39,7 +39,7 @@ aux pages de garde et au manifeste.
 
 - Encadrés : 23 sur 23 vérifiés (11 orange, 12 bleus), plus l'introduction p.158 et le texte hors encadré p.169. Énoncés et formules
   conformes. Chapitrage et plages : conformes (deux « Activité 1 » en 2.1, réel). Aucun exercice résolu.
-- Pages auditées : 29 sur 29. Tableaux de données confrontés à la couche texte par programme, pages regardées à l'image ; médianes, quartiles, moyennes,
+- Pages auditées : 29 sur 29. Grands tableaux de données confrontés à la couche texte par programme, les autres à l'image seule ; médianes, quartiles, moyennes,
   écarts-types, ajustements et marginales recalculés par programme, tous conformes. QCM (5) et VRAI-FAUX (5) refaits, conformes.
 - `[sic]` confirmés, corrections justes : p.163 (tableau des 220 employés, total 80 ; données insuffisantes en 2.2), p.164 (borne 180),
   p.174 (six totaux de colonne), p.175 QCM 2, p.179 ex. 9 (178,5 et points placés aux centres), p.180 ex. 11, p.184 (865 ou 875).
@@ -53,7 +53,32 @@ aux pages de garde et au manifeste.
 | 167, encadré orange | « Il peut-être exprimé » | `[sic : peut être]` ajouté |
 | 168, encadré bleu | « L'écart […] est égale à » | `[sic : égal]` ajouté |
 
+- Non recompté sur un agrandissement complet : les 17 points du nuage de l'ex. 18 (15 attendus) et le point en trop de l'ex. 14 ; plausibles à l'image.
 - À savoir pour les auteurs : VRAI-FAUX 1, 2 et 5 (p.175) à reformuler ; p.163 § 2.2 inutilisable sans moyenne ni écart-type de départ ;
   rappeler la définition de la médiane du manuel (rang [N/2] + 1) quand N est pair.
 - Bornes et notions : conformes.
 - Verdict : **validée**.
+
+## Chapitre 20, Probabilités (p.186-203)
+
+- Encadrés : 9 sur 9 vérifiés (6 orange, 3 bleus), plus les 2 textes hors encadré (vocabulaire p.189, équiprobabilité p.190), conformes à
+  l'image. Chapitrage et plages : conformes. Aucun exercice résolu.
+- Pages auditées : 18 sur 18. QCM (5) et VRAI-FAUX (5) refaits, conformes ; CL recalculés (activités, situations 1 et 2, exercices 1 à 20), conformes.
+- `[sic]` confirmés, corrections justes : p.190 (« équiprobablité », « équiprobabilté », « chiffre » pour nombre), p.192 (deux « c »),
+  p.200 ex. 9, p.202 (A1 pour C1), p.203 (« De Ludo Alae »).
+- Écarts : aucun.
+- À savoir pour les auteurs : **ex. 9 p.200 faux tel qu'imprimé** (univers de 66 couples au lieu de 36 ; réponse juste 1/6) ; act. 7 p.191-192, fixer la
+  convention de rencontre (59/169 ou 37/169) ; act. 1 B p.190 et act. 5 d p.191 ambigus ; encadré p.194, lire p_n « si A₁, …, A_{n−1} sont réalisés ».
+- Bornes et notions : conformes.
+- Verdict : **validée**.
+
+## Bilan du lot D
+
+| Chapitre | Pages | Encadrés | Écarts substantiels | Écarts mineurs (corrigés) | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| 16 Produit scalaire dans l'espace | 16/16 | 14/14 | 0 | 1 | validée |
+| 17 Équations de droites et de plans | 16/16 | 7/7 | 0 | 1 | validée |
+| 18 Dénombrement | 17/17 | 14/14 | 0 | 0 | validée |
+| 19 Statistiques | 29/29 | 23/23 | 0 | 5 | validée |
+| 20 Probabilités | 18/18 | 9/9 | 0 | 0 | validée |
+| **Total** | **96/96** | **67/67** | **0** | **7** | **validée** |
