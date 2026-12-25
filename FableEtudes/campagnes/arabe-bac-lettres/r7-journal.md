@@ -7,3 +7,4 @@
 | C7-C9 | 100 % (t1 p.162-270, 276, 376) | 5 | 14 | validés |
 | C10-C12 | 100 % (t1 p.271-275, 277-376) | 6 | ~20 | validés après corrections ; vers omis rétablis |
 | C17-C20 | 100 % (t2 p.165-344, 347-351) | 3 | ~21 | validés |
+| C13-C16 | 100 % (t2 p.3-164, 345-347) | 10 | ~15 | validés ; réserve sur C15 : locuteur de la réplique 8 du texte 3 (p.109) non établi, à ne pas interroger |
