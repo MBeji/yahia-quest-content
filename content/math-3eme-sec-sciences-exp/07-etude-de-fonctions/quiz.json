@@ -28,28 +28,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "f est impaire sur ℝ. Sur [0 ; +∞[, elle décroît puis croît, avec un minimum égal à −5 en 2. Qu'a-t-elle sur ]−∞ ; 0] ?",
+      "prompt": "f est impaire sur ℝ, décroissante sur [0 ; 3] et croissante sur [3 ; +∞[. Que peut-on déduire à coup sûr ?",
       "options": [
         {
           "id": "a",
-          "text": "un minimum −5 en −2",
+          "text": "f est croissante sur [−3 ; 0]",
           "misconceptionTag": "math.fn.symetrie-mal-ecrite"
         },
         {
           "id": "b",
-          "text": "un maximum 5 en −2"
+          "text": "f est décroissante sur [−3 ; 3]"
         },
         {
           "id": "c",
-          "text": "un maximum −5 en −2"
+          "text": "f est décroissante sur ]−∞ ; −3]",
+          "misconceptionTag": "math.fn.symetrie-mal-ecrite"
         },
         {
           "id": "d",
-          "text": "un minimum 5 en −2"
+          "text": "f est croissante sur ]−∞ ; 0]"
         }
       ],
       "correctOption": "b",
-      "explanation": "La symétrie de centre O envoie le point (2 ; −5) sur (−2 ; 5) et transforme le creux en sommet : maximum 5 en −2 ✓. « Minimum −5 » replie la courbe comme pour une fonction paire. Les deux autres ne changent qu'une partie : l'abscisse seule, ou les deux coordonnées sans renverser le creux.",
+      "explanation": "La symétrie de centre O conserve le sens de variation : f décroît sur [−3 ; 0] comme sur [0 ; 3], donc sur [−3 ; 3] ✓. Croissante sur [−3 ; 0] ou décroissante sur ]−∞ ; −3] traite f comme une fonction paire ; sur ]−∞ ; 0], f croît jusqu'à −3 puis décroît.",
       "difficulty": 2
     },
     {
@@ -108,11 +109,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour tout x ≠ −2, (5x − 1)/(x + 2) = a + b/(x + 2), où a et b sont deux réels. Calcule b.",
+      "prompt": "Pour quelle valeur du réel m la droite y = m n'a-t-elle aucun point commun avec la courbe de f(x) = (4x − 1)/(x + 2), x ≠ −2 ?",
       "answerKey": {
-        "value": -11
+        "value": 4
       },
-      "explanation": "(x + 2)f(x) = 5x − 1 tend vers −11 quand x tend vers −2, et a(x + 2) + b tend vers b : donc b = −11 ✓ (et a = 5).",
+      "explanation": "f(x) = 4 − 9/(x + 2) et 9/(x + 2) n'est jamais nul : la valeur 4 n'est pas atteinte ✓. Si m ≠ 4, l'équation (4 − m)x = 2m + 1 a une solution, différente de −2.",
       "difficulty": 2
     },
     {
