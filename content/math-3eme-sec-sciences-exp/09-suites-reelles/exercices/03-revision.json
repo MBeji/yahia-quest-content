@@ -1,0 +1,151 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Variations et bornes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "(uₙ), n ≥ 0, est arithmétique avec u₄ = 11 et u₉ = −4.\nQuel est le premier rang n tel que uₙ < −20 ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "r = (−4 − 11)/5 = −3 et u₀ = 11 + 12 = 23, donc uₙ = 23 − 3n. L'inégalité 23 − 3n < −20 donne n > 43/3 : le premier rang est 15 ✓ (u₁₄ = −19, u₁₅ = −22).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève écrit, pour uₙ = −2ⁿ : « uₙ₊₁/uₙ = 2 > 1, donc la suite est croissante ».\nQue faut-il répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a raison : quotient > 1, suite croissante",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "b",
+          "text": "Il a tort : la suite est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "Il a tort : la suite n'est pas monotone"
+        },
+        {
+          "id": "d",
+          "text": "Il a raison, mais à partir du rang 1",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comparer le quotient à 1 suppose des termes strictement positifs. Ici ils sont négatifs : −1, −2, −4. Avec la différence, uₙ₊₁ − uₙ = −2ⁿ < 0 : la suite est décroissante ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces suites, définies pour tout n ≥ 0, est monotone ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = n + 8/(n + 1)",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (n − 2)(n − 5)",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 3 + (−1)ⁿ/(n + 1)",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (2n + 5)/(n + 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(2n + 5)/(n + 1) = 2 + 3/(n + 1), et 3/(n + 1) décroît : la suite est décroissante ✓. n + 8/(n + 1) vaut 8 au rang 0, descend à 14/3 au rang 2, puis remonte à 5 au rang 3 ; (n − 2)(n − 5) descend puis remonte ; 3 + (−1)ⁿ/(n + 1) oscille autour de 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ville compte 20 000 habitants. Chaque année, elle perd 3 % de sa population, puis 500 personnes s'y installent. uₙ est la population après n années.\nQuelle relation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ = 0,03uₙ + 500",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ = 0,97uₙ + 500"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ = 1,03uₙ + 500",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ = 0,97(uₙ + 500)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Perdre 3 % laisse 97 % : on multiplie par 0,97, puis on ajoute les 500 arrivants ✓. 0,03 est la part perdue, 1,03 correspond à une hausse, et 0,97(uₙ + 500) retire aussi 3 % aux arrivants.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces affirmations est vraie pour toute suite (uₙ), n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non minorée entraîne non bornée"
+        },
+        {
+          "id": "b",
+          "text": "Non bornée entraîne non majorée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Majorée entraîne bornée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Non croissante entraîne décroissante",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une suite bornée est en particulier minorée : sans minorant, elle n'est pas bornée ✓. La suite −n est non bornée, et pourtant majorée. Elle montre aussi qu'une suite majorée peut ne pas être bornée. Enfin (−1)ⁿ n'est ni croissante ni décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite vérifie xₙ₊₁ = 3xₙ − 8.\nPour quelles valeurs de x₀ est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x₀ ≤ 4",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "b",
+          "text": "x₀ ≥ 4"
+        },
+        {
+          "id": "c",
+          "text": "x₀ ≥ 8/3"
+        },
+        {
+          "id": "d",
+          "text": "pour tout x₀",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme a = 3 > 0, le sens est donné par le signe de x₁ − x₀ = 2x₀ − 8, positif ou nul quand x₀ ≥ 4 ✓. 8/3 est la condition x₁ ≥ 0, qui ne compare pas deux termes ; la fonction x ↦ 3x − 8 croît, mais cela ne fixe pas le sens de la suite.",
+      "difficulty": 2
+    }
+  ]
+}

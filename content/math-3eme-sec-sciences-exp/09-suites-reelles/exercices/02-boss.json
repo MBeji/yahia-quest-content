@@ -1,0 +1,152 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des rangs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Soit uₙ = n × 0,8ⁿ, n ≥ 1.\nÀ partir de quel plus petit rang p la suite est-elle décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p = 1",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "b",
+          "text": "p = 3"
+        },
+        {
+          "id": "c",
+          "text": "p = 4"
+        },
+        {
+          "id": "d",
+          "text": "p = 5",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les termes sont strictement positifs et uₙ₊₁/uₙ = 0,8(n + 1)/n. Ce quotient est ≤ 1 quand 0,8n + 0,8 ≤ n, soit n ≥ 4 ✓. La raison 0,8 < 1 ne suffit pas : au rang 3 le quotient dépasse 1. Au rang 4 il vaut 1, ce qui reste permis.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pₙ : « 1 × 2 + 2 × 3 + … + n(n + 1) = n(n + 1)(n + 2)/3 », n ≥ 1.\nPour l'hérédité, quel terme ajoute-t-on aux deux membres de Pₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n(n + 1) + 1",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(n + 1)(n + 2)"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)(n + 1)",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "d",
+          "text": "(n + 2)(n + 3)",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le terme suivant s'obtient en remplaçant n par n + 1 dans n(n + 1) : (n + 1)(n + 2) ✓. Alors n(n + 1)(n + 2)/3 + (n + 1)(n + 2) = (n + 1)(n + 2)(n + 3)/3, qui est le membre droit de Pₙ₊₁.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u₀ = 10, uₙ₊₁ = 0,5uₙ + 3 et vₙ = uₙ − 6.\nQuelle est l'expression de uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 × 0,5ⁿ",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "b",
+          "text": "6 + 10 × 0,5ⁿ",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "c",
+          "text": "10 × 0,5ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "6 + 4 × 0,5ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = 0,5uₙ − 3 = 0,5vₙ et v₀ = 4, donc vₙ = 4 × 0,5ⁿ et uₙ = 6 + 4 × 0,5ⁿ ✓. 4 × 0,5ⁿ est vₙ ; 10 × 0,5ⁿ traite (uₙ) comme géométrique ; 6 + 10 × 0,5ⁿ prend u₀ pour v₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u₀ = 2 et uₙ₊₁ = 4 − 3/uₙ. La fonction x ↦ 4 − 3/x est croissante sur ]0 ; +∞[.\nQuelle propriété est vraie pour tout n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ ≤ uₙ₊₁ ≤ 3"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≤ uₙ₊₁ ≤ 2,8",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ ≤ uₙ ≤ 4",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ ≤ uₙ ≤ 3",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u₀ = 2 ≤ u₁ = 2,5 ≤ 3. Si uₙ ≤ uₙ₊₁ ≤ 3, la fonction croissante conserve l'ordre et f(3) = 3 : uₙ₊₁ ≤ uₙ₊₂ ≤ 3 ✓. La borne 2,8 vaut u₂, mais u₃ la dépasse ; la suite ne décroît pas puisque u₁ > u₀.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit uₙ = 2 + 3 × (−1)ⁿ/(n + 1), n ≥ 0.\nCette suite est bornée. Quelle est la valeur de son plus petit terme ?",
+      "answerKey": {
+        "value": 0.5
+      },
+      "explanation": "Aux rangs pairs, uₙ > 2. Aux rangs impairs, uₙ = 2 − 3/(n + 1) croît avec n : le plus petit est u₁ = 2 − 1,5 = 0,5. Le plus petit terme de la suite est donc 0,5 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(vₙ), n ≥ 0, est géométrique de raison positive, avec v₁ = −12 et v₃ = −3.\nQuelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle décroît et n'est pas minorée",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "b",
+          "text": "Elle décroît et reste au-dessus de −24",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "c",
+          "text": "Elle croît et n'est pas majorée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Elle croît et reste sous 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "q² = v₃/v₁ = 1/4 et q > 0 : q = 1/2, puis v₀ = −24. Avec v₀ < 0 et 0 < q < 1, vₙ = −24 × 0,5ⁿ croît et reste négative : −24 ≤ vₙ < 0 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

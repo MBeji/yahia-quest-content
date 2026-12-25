@@ -1,0 +1,153 @@
+{
+  "title": "🌱 Pratique ⭐ : Terme après terme",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On donne u₀ = 2 et uₙ₊₁ = uₙ² − 3.\nCalcule u₃.",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "u₁ = 2² − 3 = 1, puis u₂ = 1² − 3 = −2, puis u₃ = (−2)² − 3 = 1 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une réunion, chaque personne serre une fois la main de chacune des autres. hₙ est le nombre de poignées de main pour n personnes, n ≥ 2.\nUne personne de plus arrive. Quelle relation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "hₙ₊₁ = 2hₙ"
+        },
+        {
+          "id": "b",
+          "text": "hₙ₊₁ = hₙ + n + 1",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "c",
+          "text": "hₙ₊₁ = hₙ + 1",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "d",
+          "text": "hₙ₊₁ = hₙ + n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La nouvelle personne serre la main des n personnes déjà là : hₙ₊₁ = hₙ + n ✓. Elle ne se serre pas la main à elle-même, donc pas n + 1 ; contrôle : h₂ = 1 et h₃ = 3 = 1 + 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit uₙ = (n + 1)/4ⁿ, n ≥ 0. Tous ses termes sont strictement positifs.\nQue vaut le quotient uₙ₊₁/uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4(n + 2)/(n + 1)",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "b",
+          "text": "(n + 2)/(n + 1)",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "c",
+          "text": "(n + 2)/(4(n + 1))"
+        },
+        {
+          "id": "d",
+          "text": "(n + 2)/(4ⁿ(n + 1))",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ = (n + 2)/4ⁿ⁺¹. En divisant par (n + 1)/4ⁿ, il reste (n + 2)/(4(n + 1)) ✓, inférieur à 1 : la suite décroît. 4(n + 2)/(n + 1) renverse les puissances de 4, (n + 2)/(n + 1) les oublie, et un 4ⁿ restant au dénominateur vient d'une simplification incomplète.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi ces quatre formules, où n ≥ 0, une seule donne une suite bornée. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 4 − n",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (n² + 1)/(n + 1)",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (−2)ⁿ",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 4 − 7/(n + 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour tout n ≥ 0, 0 < 7/(n + 1) ≤ 7, donc −3 ≤ 4 − 7/(n + 1) < 4 ✓. 4 − n n'est pas minorée ; (n² + 1)/(n + 1) = n − 1 + 2/(n + 1) n'est pas majorée ; (−2)ⁿ n'est ni majorée ni minorée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "(vₙ) est géométrique de raison 3 et v₂ = 2.\nQue vaut v₂ + v₃ + v₄ + v₅ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "26",
+          "misconceptionTag": "math.suite.nombre-de-termes-decale"
+        },
+        {
+          "id": "b",
+          "text": "80"
+        },
+        {
+          "id": "c",
+          "text": "242",
+          "misconceptionTag": "math.suite.nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "720",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a 5 − 2 + 1 = 4 termes, à partir de 2 : 2 × (1 − 3⁴)/(1 − 3) = 80 ✓. 26 compte 3 termes, 242 en compte 5, et 720 prend v₄ = 18 pour premier terme, comme si v₂ valait 2 × 3².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre sept points (n ; uₙ).\nQue peut-on affirmer à coup sûr sur la suite (uₙ), n ≥ 0 ?\n<svg viewBox=\"0 0 340 230\">\n<title>Les sept premiers points (n ; uₙ) d’une suite</title>\n<line x1=\"34.0\" y1=\"202.0\" x2=\"334.0\" y2=\"202.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"34.0\" y1=\"202.0\" x2=\"34.0\" y2=\"6.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"336.0,202.0 328.0,198.0 328.0,206.0\" fill=\"#0f172a\"/>\n<polygon points=\"34.0,4 30.0,12 38.0,12\" fill=\"#0f172a\"/>\n<text x=\"332.0\" y=\"194.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text>\n<text x=\"44.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">uₙ</text>\n<text x=\"25.0\" y=\"216.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<line x1=\"77.6\" y1=\"199.0\" x2=\"77.6\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"77.6\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"121.3\" y1=\"199.0\" x2=\"121.3\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"121.3\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"164.9\" y1=\"199.0\" x2=\"164.9\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"164.9\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"208.5\" y1=\"199.0\" x2=\"208.5\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"208.5\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<line x1=\"252.2\" y1=\"199.0\" x2=\"252.2\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"252.2\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text>\n<line x1=\"295.8\" y1=\"199.0\" x2=\"295.8\" y2=\"205.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"295.8\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text>\n<line x1=\"31.0\" y1=\"170.7\" x2=\"37.0\" y2=\"170.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"27.0\" y=\"174.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"31.0\" y1=\"139.3\" x2=\"37.0\" y2=\"139.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"27.0\" y=\"143.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"31.0\" y1=\"108.0\" x2=\"37.0\" y2=\"108.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"27.0\" y=\"112.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"31.0\" y1=\"76.7\" x2=\"37.0\" y2=\"76.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"27.0\" y=\"80.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<line x1=\"31.0\" y1=\"45.3\" x2=\"37.0\" y2=\"45.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"27.0\" y=\"49.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text>\n<circle cx=\"34.0\" cy=\"45.3\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"77.6\" cy=\"108.0\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"121.3\" cy=\"139.3\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"164.9\" cy=\"123.7\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"208.5\" cy=\"108.0\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"252.2\" cy=\"92.3\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<circle cx=\"295.8\" cy=\"76.7\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle n'est pas monotone"
+        },
+        {
+          "id": "b",
+          "text": "Elle est bornée",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "Elle croît à partir de n = 2",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "d",
+          "text": "Elle est minorée par 2",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Entre les rangs 0 et 1 les termes descendent, entre les rangs 3 et 4 ils montent : la suite n'est ni croissante ni décroissante ✓. Les autres phrases parlent aussi des termes non dessinés, dont la figure ne dit rien.",
+      "difficulty": 2
+    }
+  ]
+}
