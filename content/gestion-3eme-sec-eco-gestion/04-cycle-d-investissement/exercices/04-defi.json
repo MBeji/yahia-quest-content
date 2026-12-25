@@ -1,0 +1,112 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'audit des immobilisations",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La briqueterie Jebali achète une presse affichée 40 000 D hors taxe, avec une remise de 10 % puis une remise de 2 % sur le reste. Elle paie aussi, hors taxe, 320 D de transport et 1 400 D d'installation, puis 250 D de gazole pour faire tourner la presse le mois suivant. Quel est le coût réel d'acquisition, en D ?",
+      "answerKey": {
+        "value": 37000,
+        "unit": "D"
+      },
+      "explanation": "40 000 − 4 000 = 36 000 ; 36 000 − 720 = 35 280, net commercial. Ajouter 320 + 1 400 = 1 720. Coût : 37 000 D, soit 37000 D. Le gazole consommé est une charge.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Facture d'une machine-outil pour l'atelier Chebbi : machine 8 000 D HT avec TVA 18 % ; mise en service 600 D HT avec TVA 18 % ; port 250 D HT avec TVA 10 % (taux de l'exercice). Quel est le net à payer TTC, en D ?",
+      "answerKey": {
+        "value": 10423,
+        "unit": "D"
+      },
+      "explanation": "Machine : 9 440. Mise en service : 708. Port : 275. Net à payer : 9 440 + 708 + 275 = 10 423 D, soit 10423 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Fourati a inscrit une mélangeuse à 23 750 D, son coût réel d'acquisition. Ce coût comprend 500 D d'installation, 250 D de transport et le net commercial obtenu après une remise de 8 % sur le prix affiché. Montants hors taxe. Quel était le prix affiché, en D ?",
+      "answerKey": {
+        "value": 25000,
+        "unit": "D"
+      },
+      "explanation": "Net commercial = 23 750 − 750 = 23 000. Il représente 92 % du prix affiché : 23 000 ÷ 0,92 = 25 000 D, soit 25000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fabricant de savon dépense : 3 000 D pour acquérir une marque, 1 500 D pour un logiciel, 800 D pour former ses ouvriers, 2 200 D de recherche d'une nouvelle formule, 6 000 D pour des actions d'un fournisseur, 9 000 D pour une cuve et 2 000 D de soude consommée. Quel est le total des investissements immatériels, en D ?",
+      "answerKey": {
+        "value": 7500,
+        "unit": "D"
+      },
+      "explanation": "Sont immatériels : marque 3 000, logiciel 1 500, formation 800, recherche 2 200, soit 7500 D. Les actions sont financières, la cuve est matérielle, la soude est une charge.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un stagiaire calcule le coût d'acquisition d'une camionnette (montants hors TVA). ① Prix 30 000 D moins une remise de 1 000 D : 29 000 D. ② Ajout des frais de livraison, 200 D : 29 200 D. ③ Ajout de la vignette annuelle, 300 D : 29 500 D. ④ Ajout de l'aménagement de l'arrière avant mise en service, 900 D : 30 400 D. Quelle étape est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ①",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ②",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ③"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ④",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La vignette revient chaque année : c'est une charge. La remise, la livraison et l'aménagement initial sont bien pris en compte. Le coût correct est 30 100 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La laiterie Zghal décide : ① changer une écrémeuse usée par une écrémeuse équivalente ; ② ajouter une seconde remplisseuse identique car les commandes montent ; ③ acheter des actions d'une ferme ; ④ acheter un logiciel de tournées. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La décision ① vise à maintenir la capacité"
+        },
+        {
+          "id": "b",
+          "text": "La décision ② est une expansion qualitative"
+        },
+        {
+          "id": "c",
+          "text": "La décision ③ est un investissement financier"
+        },
+        {
+          "id": "d",
+          "text": "La décision ④ est matérielle, car le logiciel tourne sur un ordinateur"
+        },
+        {
+          "id": "e",
+          "text": "La décision ② est une expansion quantitative"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "① remplace à l'identique. ② ajoute la même machine : expansion quantitative et non qualitative. ③ porte sur des titres. ④ est immatériel : le programme n'a pas de substance physique.",
+      "difficulty": 3
+    }
+  ]
+}

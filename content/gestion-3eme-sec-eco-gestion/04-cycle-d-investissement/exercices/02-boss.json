@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les dossiers du gestionnaire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'atelier Guesmi (menuiserie) achète 3 établis à 1 200 D l'un et une scie à 2 400 D, hors taxe. Le fournisseur accorde une remise de 10 %, puis une remise de 5 % sur le reste. TVA 18 % (taux de l'exercice). Quel est le net à payer TTC, en D (trois décimales au plus) ?",
+      "answerKey": {
+        "value": 6053.4,
+        "unit": "D"
+      },
+      "explanation": "Brut : 3 600 + 2 400 = 6 000. Première remise : 600, reste 5 400. Seconde : 270, net commercial 5 130. TVA : 923,400. Net à payer : 6 053,4 D, soit 6053,4 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le cabinet comptable Louati reçoit une facture hors taxe : 2 ordinateurs à 1 900 D l'un, une imprimante 650 D, un logiciel de comptabilité 420 D, 20 rames de papier 180 D, 5 cartouches de toner 240 D. Quel est le montant hors taxe des immobilisations, en D ?",
+      "answerKey": {
+        "value": 4870,
+        "unit": "D"
+      },
+      "explanation": "Immobilisations : 3 800 + 650 + 420 = 4 870 D, soit 4870 D. Le logiciel en est une (incorporelle). Le papier et le toner, consommés, sont des charges.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'huilerie Ben Amor manque souvent d'olives. Elle achète des actions de la société agricole qui lui en livre, pour peser sur ses décisions. Quelle analyse est juste (nature, puis but) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matériel, pour augmenter sa capacité de trituration",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Immatériel, pour constituer sa propre clientèle",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Financier, pour contrôler ses approvisionnements"
+        },
+        {
+          "id": "d",
+          "text": "Financier, pour remplacer ses anciens pressoirs",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les actions sont des titres : investissement financier. En entrant au capital du producteur d'olives, l'huilerie cherche à contrôler une source d'approvisionnement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la conserverie Fourati, l'ancienne étiqueteuse fonctionne encore mais elle est dépassée. La nouvelle pose le même nombre d'étiquettes par jour, à un coût plus faible. Selon son objectif, quel est cet investissement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De remplacement",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "b",
+          "text": "De capacité",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "c",
+          "text": "De création",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "d",
+          "text": "De productivité"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le matériel n'est pas usé mais démodé, et le même volume est obtenu au moindre coût : investissement de productivité (ou de modernisation).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le traiteur Zghal achète un véhicule utilitaire : prix catalogue 42 000 D, remise 3 %, pose de rayonnages 650 D, livraison 200 D. Le même jour, il paie la vignette annuelle 300 D et un plein de carburant 80 D. Montants hors TVA. Quel est le coût réel d'acquisition du véhicule, en D ?",
+      "answerKey": {
+        "value": 41590,
+        "unit": "D"
+      },
+      "explanation": "Net commercial : 42 000 − 1 260 = 40 740. Frais accessoires : 650 + 200 = 850. Coût : 41 590 D, soit 41590 D. La vignette et le carburant sont des charges.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La laiterie Sfar fabrique du yaourt en pots. Coche tous les projets qui sont des investissements d'expansion qualitative.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter une remplisseuse identique car la demande de pots monte"
+        },
+        {
+          "id": "b",
+          "text": "Acheter une ligne différente pour lancer du yaourt à boire"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter un mixeur d'un autre type pour rendre le yaourt plus onctueux"
+        },
+        {
+          "id": "d",
+          "text": "Changer une cuve usée par une cuve équivalente"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "L'expansion qualitative emploie des machines différentes pour un produit nouveau ou amélioré. La remplisseuse identique est une expansion quantitative ; la cuve équivalente, un remplacement.",
+      "difficulty": 3
+    }
+  ]
+}
