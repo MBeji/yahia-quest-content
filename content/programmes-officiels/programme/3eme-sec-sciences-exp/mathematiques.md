@@ -2454,8 +2454,8 @@ résolu ni démonstration dans ce chapitre : le cours est porté par les activit
    → **O(0, 0)** (f impaire).
 2. Repère orthogonal ; f : x ↦ x²(1 − x)² admet pour axe de symétrie la droite ☐ x = 0 ☐ x = 1/2 ☐ x = 1.
    → **x = 1/2** (f(1 − x) = f(x)).
-3. La courbe de f : x ↦ x⁴ − 2x² + 15 est : trois graphiques (a : courbe non paire, qui descend des deux côtés avec un
-   maximum à droite de l'axe ; b : courbe paire qui tend vers −∞, minimum local en 0 entre deux maximums ; c : courbe
+3. La courbe de f : x ↦ x⁴ − 2x² + 15 est : trois graphiques (a : courbe non paire, allure de cubique : tend vers +∞ à gauche,
+   minimum à gauche de l'axe, maximum à droite, puis tend vers −∞ ; b : courbe paire qui tend vers −∞, minimum local en 0 entre deux maximums ; c : courbe
    paire qui tend vers +∞, maximum local en 0 entre deux minimums, toute au-dessus de l'axe). → **le troisième**
    (minimum 14 en ±1, f(0) = 15).
 4. f : x ↦ (3x² − 5x + 3)/(x − 1) = ax + b + c/(x − 1), x ≠ 1 : ☐ a = 3 ☐ c = −1 ☐ a = 0. → **a = 3** (b = −2, c = 1).
@@ -2808,7 +2808,7 @@ compétences** (p.150, 3 situations) · **Exercices et problèmes** (p.151–153
 - **Ex. 9** (p.151) : C courbe de f(x) = sin x sur [0, 2π], a réel. 1. équation de la tangente T à C au point d'abscisse a ;
   2. position de C et T suivant a. CL : y = cos a (x − a) + sin a ; au voisinage du point de contact, C sous T si 0 < a < π,
   au-dessus si π < a < 2π, traversée en a = π. (Sur tout [0, 2π] la réponse est plus délicate : pour a dans ]π/2, π[ assez grand,
-  a > 1,79 environ, C recoupe T.)
+  a > 1,79 environ, C recoupe T ; de même, par symétrie, pour a dans ]π ; 4,49[ environ.)
 - **Ex. 10** (p.151) : C et C′ courbes de sin et −sin. 1. ensemble E de leurs points communs ; 2. en M ∈ E d'abscisse x, les tangentes
   à C et C′ sont perpendiculaires. CL : (kπ, 0), pentes 1 et −1.
 - **Ex. 11** (p.152) : f(x) = −3sin(2x + 2π/3). 1. période ; 2. f′(x) ; f′(x) = 0 dans [0, π] ; 3. variations sur [0, π] ; 4. représenter
@@ -3179,7 +3179,8 @@ Dernier chapitre du tome 1.
   2. temps, arrondi à la seconde, aux essais 30, 50, 100, 1000, 10000 ; 3. à partir de quel essai t_n est-il une valeur approchée de 3 à
   10⁻⁶, 10⁻⁹, 10⁻¹⁵, 10⁻²⁵ près ? 4. interpréter. CL : 3 min 24 s ; 3 min 14 s ; 3 min 7 s ; 3 min 1 s ; 3 min 0 s ; n ≥ 12·10⁶,
   12·10⁹, 12·10¹⁵, 12·10²⁵.
-- **Act. 2** (p.176) : h : x ↦ (3 + 2x)/(2 + x). 1. solution positive de h(x) = x ; 2. figure : y = x, C_h, x₀ = 0, x₁ = 1,5, x₂ ; x_{n+1} image
+- **Act. 2** (p.176) : h : x ↦ (3 + 2x)/(2 + x). 1. solution positive de h(x) = x ; 2. figure : y = x, C_h, x₀ = 0, x₁ = 1,5, x₂ sur les axes
+  (le texte annonce « les trois premiers points A_n(n, x_n) », que la figure ne montre pas [sic]) ; x_{n+1} image
   par h de x_n : a. x_{n+1} en fonction de x_n ; b. construction de x₁ et x₂ ; 3. valeur exacte puis approchée à 10⁻⁶ de x_n, n ≤ 6 ;
   4. à partir de quel n a-t-on |√3 − x_n| ≤ 10⁻² ? 10⁻³ ? 10⁻⁵ ? CL : √3 ; 0, 3/2, 12/7, 45/26, 168/97, 627/362, 2340/1351
   (≈ 1,732050) ; n = 3, 4, 5.
@@ -3228,7 +3229,7 @@ Dernier chapitre du tome 1.
   CL : géométriques de raisons 1/2 et 1/4 ; p_n = 3/2^{n−1}, a_n = (√3/4)/4^{n−1} ; p : 3/2, 3/4, 3/8, 3/16 ; a : √3/16, √3/64, √3/256,
   √3/1024 ; 0 et 0.
 - **Act. 2** (p.182) : croissance annuelle de la population mondiale 2 %, P₀ = 6.2 milliards en 2000. 1. population en 2100, 2200 ; 2. surface
-  habitable « 20 × 10⁶ hectares », densité en 2200 ; 3. P_n ; 4. année de dépassement de 10 milliards, 100 milliards, un billion.
+  habitable « 20 × 10⁶ hectares » [sic : donnée invraisemblable, voir Doutes ; ne pas la reprendre], densité en 2200 ; 3. P_n ; 4. année de dépassement de 10 milliards, 100 milliards, un billion.
   CL : ≈ 44,9 et 325,4 milliards ; ≈ 16 270 habitants par hectare avec la donnée imprimée ; 6,2 × 1,02ⁿ ; 2025, 2141, 2257.
 - **Act. 3** (p.182) : 1. u_n = (−1/2)ⁿ : a. points, 0 ≤ n ≤ 4 ; b–d. à la calculatrice, N tel que pour tout n ≥ N, |(−1/2)ⁿ| ≤ 10⁻³ ; 10⁻⁵ ; 10⁻⁸ ;
   2. v_n = (−1)ⁿ : a. points, 0 ≤ n ≤ 20 ; b. convergente ? 3. w_n = (−2)ⁿ : a. points, 0 ≤ n ≤ 8 ; b. convergente ? CL : 10, 17, 27 ; non ; non.
