@@ -1,0 +1,122 @@
+{
+  "title": "Révision ⭐⭐ : Partager, mesurer, chauffer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux résistors R1 = 100 Ω et R2 = 300 Ω sont en série sous 12 V. Calculer la tension aux bornes de R1, en volt.",
+      "answerKey": {
+        "value": 3,
+        "unit": "V"
+      },
+      "explanation": "R = 400 Ω, I = 12 / 400 = 0,030 A, donc U1 = 100 × 0,030 = 3 V : R1 prend le quart de la tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un courant principal de 0,90 A arrive sur 30 Ω et 60 Ω montés en parallèle. Quelle intensité traverse le résistor de 30 Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,30 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "b",
+          "text": "0,45 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "c",
+          "text": "0,60 A"
+        },
+        {
+          "id": "d",
+          "text": "0,90 A",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Résistance équivalente : 20 Ω, donc U = 20 × 0,90 = 18 V et I = 18 / 30 = 0,60 A. La plus petite résistance reçoit le plus de courant ; 0,30 A est le courant de la branche de 60 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor de 100 Ω reste 5 min sous une tension de 12 V. Calculer l'énergie dégagée par effet Joule, en joule.",
+      "answerKey": {
+        "value": 432,
+        "unit": "J"
+      },
+      "explanation": "Δt = 300 s et E<sub>th</sub> = U²·Δt / R = 144 × 300 / 100 = 432 J.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux résistors de 2,0 kΩ à 5 % sont montés en série. Entre quelles valeurs se trouve la résistance équivalente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,6 à 4,4 kΩ",
+          "misconceptionTag": "phys.assoc.tolerances-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "3,8 à 4,2 kΩ"
+        },
+        {
+          "id": "c",
+          "text": "1,9 à 2,1 kΩ",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "d",
+          "text": "3,9 à 4,1 kΩ",
+          "misconceptionTag": "phys.assoc.tolerances-additionnees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque résistance est entre 1,9 et 2,1 kΩ, donc la somme est entre 3,8 et 4,2 kΩ. L'incertitude relative reste 5 % : elle ne passe pas à 10 %, ni à 2,5 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cinq mesures d'un résistor donnent 466, 470, 474, 468 et 472 Ω. On prend pour ΔR le plus grand écart à la moyenne. Calculer l'incertitude relative ΔR / R en pourcentage, au dixième.",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "La moyenne vaut 470 Ω et le plus grand écart 4 Ω. ΔR / R = 4 / 470 ≈ 0,0085, soit 0,9 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On relève (tension ; intensité) :\nX : (2 V ; 10 mA), (4 V ; 20 mA), (6 V ; 30 mA)\nY : (2 V ; 10 mA), (4 V ; 16 mA), (6 V ; 21 mA)\nQue peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équivalents : leur premier point coïncide",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        },
+        {
+          "id": "b",
+          "text": "Équivalents : les tensions sont les mêmes",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        },
+        {
+          "id": "c",
+          "text": "Non équivalents : les courants diffèrent"
+        },
+        {
+          "id": "d",
+          "text": "Équivalents : les courants croissent tous deux",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À 4 V, X est traversé par 20 mA et Y par 16 mA : les caractéristiques diffèrent. Un point commun à 2 V ne suffit pas, pas plus que des courants qui augmentent avec U.",
+      "difficulty": 2
+    }
+  ]
+}

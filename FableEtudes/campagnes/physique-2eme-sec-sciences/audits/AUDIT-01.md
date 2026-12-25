@@ -54,3 +54,11 @@ Même constante, même inconnue, même calcul, nombres changés ; l'exemple du c
 - **m7 — cours.md l.289** : 116 millimes est le prix du manuel, périmé. → « Au tarif du manuel, la STEG facture le kWh 116 millimes, toutes taxes comprises. »
 - **m8 — cours.md, `verifie` « lampe de voiture » (batterie de 6 V) et « cinq tours en trois minutes »** : données absentes de la fiche et non annoncées. → commencer chaque énoncé par « Valeurs d'illustration : ».
 - **m9 — 04-defi.json n° 1 et n° 6** : « (valeur d'illustration) » et « (valeurs d'illustration) » alourdissent l'énoncé ; la consigne ne les demande que dans le cours. → les supprimer.
+
+## Contre-vérification (`git diff` relu après corrections)
+**Verdict : publiable. 0 BLOCKER · 0 MAJOR · aucun constat restant à appliquer (m3 : rien à faire).**
+- M1, M2, M3, m1, m2 et m4 à m8 : appliqués fidèlement.
+- Questions neuves ou modifiées re-résolues : boss n° 3, 1500 × 0,2 / 2 = 150 tours ; boss n° 4, 12,5 A et limite 16,25 A, donc 16 A seul ; révision n° 2, clé a, seule réponse juste ; bouilloire, 880 / 220 = 4 A, donc 5 A.
+- m4 : l'écart de l'auteur est justifié, mon texte se contredisait (2000 W pendant 90 min font 3 kWh, pas 1,2). L'option retenue est fausse et l'explication la réfute (3 kWh attendus, moyenne 0,8 kW).
+- m9 : appliqué (vu dans la version commitée 14a5ec103) ; énoncés 04-defi n° 1 et n° 6 intacts par ailleurs, réponses 43,8 kWh et 14,8 h inchangées.
+- `content:check`, `content:qa:strict` (aucun avertissement sur ce chapitre) et `content:tranche` verts ; clé la plus longue 0/18.

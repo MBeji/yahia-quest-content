@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Dimensionner un réseau",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un résistor de 50 Ω est en série avec un rhéostat (0 à 200 Ω) sous 10 V. Sur quelle résistance, en ohm, régler le rhéostat pour avoir 80 mA ?",
+      "answerKey": {
+        "value": 75,
+        "unit": "Ω"
+      },
+      "explanation": "La résistance totale vaut 10 / 0,080 = 125 Ω. Le rhéostat doit donc présenter 125 − 50 = 75 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor R1 de 60 Ω est en parallèle avec un résistor R2 inconnu, sous 12 V. Le courant principal vaut 0,50 A. Calculer R2 en ohm.",
+      "answerKey": {
+        "value": 40,
+        "unit": "Ω"
+      },
+      "explanation": "R1 est traversé par 12 / 60 = 0,20 A, donc R2 reçoit 0,50 − 0,20 = 0,30 A. Ainsi R2 = 12 / 0,30 = 40 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux résistances identiques branchées en série dégagent une quantité de chaleur en 20 min. Sous la même tension, montées en parallèle, combien de temps faut-il pour la même chaleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 min"
+        },
+        {
+          "id": "b",
+          "text": "20 min"
+        },
+        {
+          "id": "c",
+          "text": "5 min"
+        },
+        {
+          "id": "d",
+          "text": "80 min",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La résistance équivalente passe de 2R à R/2, soit 4 fois plus petite : à U constante la puissance est multipliée par 4. La durée est divisée par 4 : 5 min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux résistors de 100 Ω et 400 Ω, chacun de puissance maximale 0,25 W, sont en série. Quelle tension maximale, en volt, peut-on appliquer à l'ensemble ?",
+      "answerKey": {
+        "value": 12.5,
+        "unit": "V"
+      },
+      "explanation": "Chaque résistor limite le courant : √(0,25/100) = 50 mA et √(0,25/400) = 25 mA. Le courant commun ne doit pas dépasser 25 mA, donc U = 500 × 0,025 = 12,5 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les mêmes composants, 100 Ω et 400 Ω de puissance maximale 0,25 W chacun, sont maintenant en parallèle. Quel courant principal maximal, en mA, au dixième, peut-on alors envoyer ?",
+      "answerKey": {
+        "value": 62.5,
+        "tolerance": 0.1,
+        "unit": "mA"
+      },
+      "explanation": "La tension est commune : √(0,25×100) = 5 V et √(0,25×400) = 10 V, on retient 5 V. I = 5/100 + 5/400 = 0,0625 A, soit 62,5 mA.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On utilise trois résistors identiques. Ranger ces montages de la plus petite à la plus grande résistance équivalente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les trois en série"
+        },
+        {
+          "id": "b",
+          "text": "Deux en parallèle, puis le troisième en série"
+        },
+        {
+          "id": "c",
+          "text": "Les trois en parallèle"
+        },
+        {
+          "id": "d",
+          "text": "Deux en série, le troisième en parallèle sur eux"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "b",
+          "a"
+        ]
+      },
+      "explanation": "Avec R commune : trois en parallèle donnent R/3, deux en série sur la troisième 2R/3, deux en parallèle plus une en série 1,5R, et trois en série 3R.",
+      "difficulty": 3
+    }
+  ]
+}

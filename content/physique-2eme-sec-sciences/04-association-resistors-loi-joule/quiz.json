@@ -1,0 +1,137 @@
+{
+  "title": "Test de compréhension ⭐ : Associer les résistors",
+  "questions": [
+    {
+      "prompt": "Deux dipôles X et Y sont dits équivalents lorsque…",
+      "options": [
+        {
+          "id": "a",
+          "text": "un de leurs points (I ; U) est commun aux deux",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        },
+        {
+          "id": "b",
+          "text": "sous toute tension, ils ont la même intensité"
+        },
+        {
+          "id": "c",
+          "text": "montés en série, ils ont la même intensité",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "d",
+          "text": "sous une tension choisie, ils ont le même courant",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux dipôles équivalents sont traversés par la même intensité quelle que soit la tension : leurs caractéristiques sont identiques. Une seule mesure commune ne suffit pas, et en série tous les dipôles partagent déjà la même intensité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux résistors de 100 Ω et 220 Ω sont en série. Quelle est la résistance équivalente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "320 Ω"
+        },
+        {
+          "id": "b",
+          "text": "68,75 Ω",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "c",
+          "text": "120 Ω"
+        },
+        {
+          "id": "d",
+          "text": "160 Ω"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En série les résistances s'ajoutent : R = 100 + 220 = 320 Ω. La valeur 68,75 Ω vient de la formule du parallèle ; 120 Ω et 160 Ω sont une différence et une moyenne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux résistors identiques de 200 Ω sont branchés en parallèle. Que vaut la résistance équivalente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "400 Ω",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "b",
+          "text": "200 Ω",
+          "misconceptionTag": "phys.assoc.equivalente-mal-encadree"
+        },
+        {
+          "id": "c",
+          "text": "100 Ω"
+        },
+        {
+          "id": "d",
+          "text": "0,010 Ω",
+          "misconceptionTag": "phys.assoc.inverse-non-repris"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1/R = 1/200 + 1/200 = 2/200, donc R = 100 Ω, la moitié d'une branche. 400 Ω serait la série, et 0,010 est l'inverse de R, qu'on doit encore retourner.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée et la résistance restent les mêmes, mais l'intensité du courant double. L'énergie dégagée par effet Joule…",
+      "options": [
+        {
+          "id": "a",
+          "text": "est multipliée par 2",
+          "misconceptionTag": "phys.ohm.puissance-carre-oublie"
+        },
+        {
+          "id": "b",
+          "text": "est divisée par 4",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "ne change pas"
+        },
+        {
+          "id": "d",
+          "text": "est multipliée par 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E<sub>th</sub> = R·I²·Δt : l'intensité intervient au carré, donc 2² = 4. Répondre « par 2 » oublie le carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comment sont associés les trois résistors entre A et B ?\n<svg viewBox=\"0 0 340 140\"><title>Trois résistors entre les points A et B</title><circle cx=\"20\" cy=\"75\" r=\"3\" fill=\"#0f172a\"/><text x=\"20\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"320\" cy=\"75\" r=\"3\" fill=\"#0f172a\"/><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M20 75 L50 75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"50\" y=\"65\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"75\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">R<tspan font-size=\"9\" dy=\"3\">1</tspan></text><path d=\"M100 75 L150 75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M180 40 L150 40 L150 110 L180 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"180\" y=\"30\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"205\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">R<tspan font-size=\"9\" dy=\"3\">2</tspan></text><rect x=\"180\" y=\"100\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"205\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">R<tspan font-size=\"9\" dy=\"3\">3</tspan></text><path d=\"M230 40 L265 40 L265 110 L230 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M265 75 L320 75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"150\" cy=\"75\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"265\" cy=\"75\" r=\"3\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "R1 en série avec (R2 // R3)"
+        },
+        {
+          "id": "b",
+          "text": "R1 // (R2 en série avec R3)",
+          "misconceptionTag": "phys.assoc.reduction-ordre-errone"
+        },
+        {
+          "id": "c",
+          "text": "R2 en série avec (R1 // R3)",
+          "misconceptionTag": "phys.assoc.reduction-ordre-errone"
+        },
+        {
+          "id": "d",
+          "text": "R1, R2 et R3 tous en série",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R2 et R3 sont entre les deux mêmes nœuds : ils sont en parallèle. Ce groupe est à la suite de R1, donc en série avec lui.",
+      "difficulty": 2
+    }
+  ]
+}
