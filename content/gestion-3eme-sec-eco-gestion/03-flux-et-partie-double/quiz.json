@@ -1,0 +1,177 @@
+{
+  "title": "Test de compréhension ⭐ : Les flux et la partie double",
+  "questions": [
+    {
+      "prompt": "Le garage Hamdi vit quatre événements au sujet de pneus. Lequel crée un flux économique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'envoi d'un bon de commande au grossiste"
+        },
+        {
+          "id": "b",
+          "text": "La remise d'un devis de pose à un client"
+        },
+        {
+          "id": "c",
+          "text": "La livraison des pneus par le grossiste"
+        },
+        {
+          "id": "d",
+          "text": "La promesse d'un client de repasser lundi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un flux économique est un mouvement mesurable de biens, de services ou de monnaie. Seule la livraison fait bouger un bien. La commande, le devis et la promesse annoncent un mouvement qui n'a pas encore eu lieu.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'imprimerie Chaabane note quatre mouvements. Lequel est un flux financier pour elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les rames de papier livrées par le grossiste",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "b",
+          "text": "La réparation de la presse par un technicien",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Les affiches imprimées remises à un client",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le virement envoyé à la société de transport"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un flux financier porte de la monnaie ou un autre moyen de règlement, comme un virement. Le papier et les affiches sont des biens, la réparation est un service : ce sont des flux réels.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque terme du compte en T à sa signification.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Débit"
+        },
+        {
+          "id": "l2",
+          "text": "Crédit"
+        },
+        {
+          "id": "l3",
+          "text": "Compte débiteur"
+        },
+        {
+          "id": "l4",
+          "text": "Compte créditeur"
+        },
+        {
+          "id": "r1",
+          "text": "Colonne de gauche, qui reçoit les emplois"
+        },
+        {
+          "id": "r2",
+          "text": "Colonne de droite, qui reçoit les ressources"
+        },
+        {
+          "id": "r3",
+          "text": "Le total de gauche dépasse celui de droite"
+        },
+        {
+          "id": "r4",
+          "text": "Le total de droite dépasse celui de gauche"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le débit est à gauche et reçoit les emplois ; le crédit est à droite et reçoit les ressources. Un compte est débiteur quand le total du débit l'emporte, créditeur quand c'est le total du crédit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'épicerie Dridi paie en espèces sa facture d'électricité de 340 D, le jour de sa réception. Quelle analyse est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emploi : Électricité ; ressource : Caisse"
+        },
+        {
+          "id": "b",
+          "text": "Emploi : Caisse ; ressource : Électricité",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Emploi : Électricité ; ressource : Banque"
+        },
+        {
+          "id": "d",
+          "text": "Emploi : Électricité ; ressource : Fournisseurs",
+          "misconceptionTag": "gestion.flux.credit-traite-comme-comptant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'argent part de la caisse : elle est l'origine, donc la ressource. Il sert à payer l'électricité consommée, qui est la destination, donc l'emploi. Le paiement est immédiat et en espèces : ni Banque ni Fournisseurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le compte Banque du studio photo Belhaj porte au débit 2 000 D, 750 D et 1 250 D, et au crédit 900 D, 400 D et 2 100 D. Additionne chaque côté et indique, en D, le plus grand des deux totaux.",
+      "answerKey": {
+        "value": 4000,
+        "unit": "D"
+      },
+      "explanation": "Débit : 2 000 + 750 + 1 250 = 4 000 D. Crédit : 900 + 400 + 2 100 = 3 400 D. Le débit l'emporte : le compte est débiteur, et le total demandé est 4 000 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La mercerie Sellami inscrit 500 D au débit du compte Achats de marchandises. Que faut-il encore pour respecter la partie double ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 D au débit d'un autre compte",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "b",
+          "text": "500 D au crédit d'un autre compte"
+        },
+        {
+          "id": "c",
+          "text": "500 D au crédit du même compte Achats"
+        },
+        {
+          "id": "d",
+          "text": "Rien, car une seule inscription suffit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Toute opération touche au moins deux comptes : un débit et un crédit de même montant. Au débit d'Achats répond donc un crédit de 500 D dans un autre compte, celui de l'origine (Caisse, Banque ou Fournisseurs).",
+      "difficulty": 2
+    }
+  ]
+}

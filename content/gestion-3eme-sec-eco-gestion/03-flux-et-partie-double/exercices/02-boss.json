@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la partie double",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fonderie Sahli a 500 D en caisse, inscrits au débit. Puis : vente encaissée en espèces 900 D ; achat à crédit 700 D ; salaire payé en espèces 450 D ; loyer payé par chèque 300 D ; fournitures payées en espèces 85 D. Quelle somme reste en caisse, en D ?",
+      "answerKey": {
+        "value": 865,
+        "unit": "D"
+      },
+      "explanation": "Débit de la Caisse : 500 + 900 = 1 400 D. Crédit : 450 + 85 = 535 D. Reste : 1 400 − 535 = 865 D. L'achat à crédit et le chèque ne touchent pas la caisse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le 5 mars, l'épicerie Oueslati reçoit des conserves, payables plus tard. Le 20 mars, elle règle cette facture par chèque. Quelle est l'analyse du 20 mars ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emploi : Achats de marchandises ; ressource : Banque",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "b",
+          "text": "Emploi : Banque ; ressource : Fournisseurs",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Emploi : Achats de marchandises ; ressource : Fournisseurs",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "d",
+          "text": "Emploi : Fournisseurs ; ressource : Banque"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'achat a été inscrit le 5 mars (emploi Achats, ressource Fournisseurs). Le 20 mars, le chèque part de la banque (ressource) pour éteindre la dette (emploi Fournisseurs). Le piège courant est d'inscrire un second achat.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Voici le compte Clients d'un grossiste en papeterie. Au débit : 3 juin, vente à crédit 1 200 D ; 9 juin, vente à crédit 800 D. Au crédit : 15 juin, chèque reçu 1 200 D. Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le total du débit est de 2 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Le compte est débiteur"
+        },
+        {
+          "id": "c",
+          "text": "Le client doit encore 800 D"
+        },
+        {
+          "id": "d",
+          "text": "La banque est créditée de 1 200 D le 15 juin"
+        },
+        {
+          "id": "e",
+          "text": "Le 15 juin crée une nouvelle vente"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Débit : 1 200 + 800 = 2 000 D, plus que le crédit de 1 200 D : compte débiteur, et 800 D restent dus. Le 15 juin, la banque reçoit l'argent, elle est donc débitée, et le chèque n'est pas une vente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La menuiserie Karoui achète une scie 4 800 D. Elle paie un quart par chèque et le reste dans deux mois. Quelle inscription est juste le jour de l'achat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Débit : Matériel 4 800 ; crédit : Banque 1 200 et Fournisseurs 3 600"
+        },
+        {
+          "id": "b",
+          "text": "Débit : Matériel 4 800 ; crédit : Banque 3 600 et Fournisseurs 1 200"
+        },
+        {
+          "id": "c",
+          "text": "Débit : Matériel 4 800 ; crédit : Banque 4 800",
+          "misconceptionTag": "gestion.flux.credit-traite-comme-comptant"
+        },
+        {
+          "id": "d",
+          "text": "Débit : Banque 1 200 et Fournisseurs 3 600 ; crédit : Matériel 4 800",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le matériel reçu vaut 4 800 D, au débit. Le quart, 4 800 ÷ 4 = 1 200 D, part de la banque. Le reste, 3 600 D, est une dette au compte Fournisseurs. Total crédité : 4 800 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En mai, un salon de coiffure relève : loyer payé 600 D ; fauteuil acheté 1 500 D ; produits de soin consommés 280 D ; remboursement d'emprunt 400 D ; intérêts payés sur cet emprunt 45 D ; salaire 700 D. Quel est le total des charges, en D ?",
+      "answerKey": {
+        "value": 1625,
+        "unit": "D"
+      },
+      "explanation": "Charges : loyer 600, produits consommés 280, intérêts 45, salaire 700, soit 1 625 D. Le fauteuil est un bien durable et le remboursement diminue une dette : ce ne sont pas des charges.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une élève analyse la vente à crédit, pour 900 D, de chaises fabriquées par l'atelier : ① flux réel sortant : les chaises ; ② flux financier entrant le jour même ; ③ ressource : Ventes de produits finis ; ④ montant : 900 D. Quelle étape est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ①"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ②"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ③"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ④"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vente est à crédit : aucune monnaie n'entre ce jour-là. L'atelier a seulement une créance au compte Clients, qui est l'emploi. Les chaises sortent bien, la ressource est la vente et le montant est de 900 D.",
+      "difficulty": 3
+    }
+  ]
+}
