@@ -11,3 +11,7 @@ Contexte vierge, UN chapitre que tu n'as pas écrit. Méthode : `.claude/skills/
 
 Rapport, écrit au fil de l'eau : `FableEtudes/campagnes/physique-2eme-sec-sciences/audits/AUDIT-<NN>.md` ; chaque constat BLOCKER / MAJOR / MINOR avec fichier, n° de question et **correction prête à appliquer**. Scripts et PNG dans `/tmp/claude-0/s/082605847149/scratchpad/audit-<NN>/`. Ne modifie pas le chapitre, pas de git, pas de sous-agent.
 Réponse finale ≤ 10 lignes : compte par sévérité, clés fausses, verdict.
+
+**Rendu** : aucune balise HTML hors SVG (le moteur l'échappe et l'élève la lit) ; indices chiffrés en Unicode, les autres en tiret bas (U_AB). `grep -rE "</?(su[bp]|br|b|i)>"` sur le dossier ne doit rien renvoyer.
+
+**Pas de LaTeX non plus**, même entre `$$ … $$` : `U_{AB}`, `I^2`, `\frac` s’affichent tels quels. Écrire `U_AB`, `I²`, `U² / R`.
