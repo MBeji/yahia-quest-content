@@ -4,7 +4,7 @@
 
 Les 29 questions ont été résolues avant lecture des clés : 29 accords sur 29. Les calculs du cours et des explications ont été refaits : tous justes. Clé strictement la plus longue : 0 avant et après correction.
 
-**Script** : `python3 /tmp/claude-0/s/082605847149/scratchpad/audit-15/applique.py [racine]` applique tout ce qui suit (idempotent). Il n'écrit que dans le dossier du chapitre : aucune étiquette n'est ajoutée ni supprimée, `etiquettes/15.json` et le registre ne changent pas. Essayé sur une copie : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons --strict-longest`, `check-figures` et prettier passent ; 0 paire proche.
+**Script** : `python3 /tmp/claude-0/s/082605847149/scratchpad/audit-15/applique.py [racine]` applique tout ce qui suit (idempotent). Il n'écrit que dans le dossier du chapitre : aucune étiquette n'est ajoutée ni supprimée, `etiquettes/15.json` et le registre ne changent pas. Essayé sur une copie : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons --strict-longest`, `check-figures` passent ; 0 paire proche ; prettier passe sur les JSON.
 
 ## MAJOR
 
@@ -64,3 +64,12 @@ Aucune question identique ou seulement re-chiffrée avec les chapitres 01 à 14,
 ## Figures
 Les 8 SVG ont été rendus et regardés avant et après correction. Longueurs des vecteurs, positions de G et C, fraction immergée et graduations justes, hors M1.
 Débordement de texte : aucun sur les 8 figures corrigées (variante du scratchpad, tolérance de calibration 1,5 u ; la calibration à 0,5 u du script officiel échoue sur ce poste, +10,8 mesuré pour +9,7 attendu).
+
+## Contre-vérification (2026-12-25)
+**Verdict : publiable. 0 BLOCKER, 0 MAJOR, 0 MINOR restant.**
+- **Fidélité** : le dossier du chapitre est identique, octet pour octet, au résultat attendu du script.
+- **Questions modifiées, re-résolues** : quiz n° 5 → b (alléger), réponse unique ; révision n° 3 → 1250 kg·m⁻³ ; défi n° 3 → 2,19, soit 2,2 kg. Clés justes.
+- **Figures** : les 8 SVG du dépôt ont été rendus de nouveau et regardés. Ressort plus court dans l'eau, flèches sur P, F et T′, rien ne se chevauche, aucun débordement.
+- **Étiquettes** : les 6 sont utilisées et enregistrées, aucune inconnue.
+- **Contrôles sur le dépôt réel** : `content:check`, `content:qa:strict`, `content:tranche` (clé la plus longue 0 dans ce chapitre, 0 paire proche) et `check-figures` passent.
+- **Prettier, rectificatif** : il passe sur les JSON, mais pas sur `cours.md`, contrairement à ce que l'audit annonçait. Les cours 10 à 14 sont dans le même cas. Ne pas lancer `--write` : il décale les `:::`.
