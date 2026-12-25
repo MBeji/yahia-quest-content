@@ -1442,7 +1442,6 @@ Commentaires du manuel : une combinaison est un échantillon sans remise et non 
 
 Pages 132 à 148 toutes lues sur image ; zooms p.141 (triangle) et p.143 (C_n^1). `[sic]` mathématiques : p.136 Act. 13 (triplets / quadruplets) ; p.140 exercice résolu 3 b) (rouges / noires) ; p.141 triangle, C_6^4 = 1 au lieu de 15 ; p.142 (C_n^p au lieu de C_n^k sous Σ) ; p.143 (C_n^1 = 1 au lieu de n) ; p.146 ex. 16 (main de 6 cartes). Numérotation : « Activité 24 » deux fois (p.139). Énoncés ambigus signalés : Act. 28, ex. 11 c), ex. 16 (dernier cas). `[?]` : 0.
 
-# Lot D — lecture du manuel 222351 (3ème année, Sciences techniques) : fiches 9, 10 et 11
 
 ## 2.9 Chapitre 9 — Probabilités (manuel 222351, p.149–165)
 
@@ -2104,8 +2103,6 @@ Aucune rubrique : le chapitre s'arrête à la p.206, le chapitre suivant commenc
 - `[sic]` relevés : (1) p.197, « π/4 + n.2π » pour n tours dans le sens négatif (juste : π/4 − n.2π) ; (2) p.197, ensemble des mesures de (ox⃗, oy'⃗) donné avec π/4 (juste : −π/4) ; (3) p.199, exercice 2, signe moins en trop ; (4) p.203, repère indirect avec kπ (juste : k2π).
 - Imprécisions sans erreur : p.195, figure de l'activité 2 dessinée à 45° environ pour π/3 ; p.196, « le sens contraire dans lequel tournent » (il manque « de celui ») ; p.205, ex. 07, triangle non nommé.
 
-# Lecture — lot E (manuel 222351, p.207–267)
-
 ## 2.12 Chapitre 12 — Formules trigonométriques (manuel 222351, p.207–217)
 
 *2ᵉ partie, chapitre 2.* Pas de page de garde ni de « plan du chapitre » : le chapitre s'ouvre directement sur l'introduction (p.207). Titres intérieurs imprimés : INTRODUCTION (p.207) ; Cours (bandeau p.209) ; FORMULES D'ADDITION (p.211) ; Résumé — PLANCHE DE TRIGONOMÉTRIE (p.213) ; Exercices et Problèmes (p.214–216) ; Math et Culture (p.217). Ni QCM ni Vrai-Faux.
@@ -2386,7 +2383,7 @@ Aucune page Math et Culture dans ce chapitre (p.231 clôt les exercices).
 
 ### Bornes de scope
 
-- ✅ INCLUS : cos x = a, sin x = a, tan x = c dans ℝ et dans un intervalle ; cos u = cos v, sin u = sin v, cos u = sin v avec u et v affines ; équations se ramenant au second degré en cos x ou sin x, ou à un produit nul ; inéquations cos x ≥ a, sin x > a (et sens contraires) lues sur le cercle ; inéquations du second degré en cos x ; signe d'un produit ou d'un quotient trigonométrique.
+- ✅ INCLUS : cos x = a, sin x = a, tan x = c dans ℝ et dans un intervalle ; cos u = cos v, sin u = sin v, cos u = sin v avec u et v affines ; équations se ramenant au second degré en cos x ou sin x, ou à un produit nul ; inéquations cos x ≥ a, sin x > a (et sens contraires) lues sur le cercle ; inéquations du second degré en cos x (exercice résolu) ou en sin x (n°68 et 69) ; signe d'un produit ou d'un quotient trigonométrique.
 - ⛔ EXCLU : équation a cos x + b sin x = c (aucune méthode donnée ici) ; fonctions réciproques Arccos, Arcsin, Arctan ; inéquations en tan x (aucune dans le chapitre) ; notation [2π] ; existence de l'unique x₀ tel que tan x₀ = c, admise.
 
 ### Sondage et incertitudes
