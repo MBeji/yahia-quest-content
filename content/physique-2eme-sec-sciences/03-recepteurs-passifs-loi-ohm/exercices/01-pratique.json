@@ -1,0 +1,136 @@
+{
+  "title": "Pratique ⭐ : Les premiers réflexes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La caractéristique tension-intensité d'un dipôle est le graphe de…",
+      "options": [
+        {
+          "id": "a",
+          "text": "U = f(I), avec I en abscisse",
+          "misconceptionTag": "phys.ohm.axes-caracteristique-inverses"
+        },
+        {
+          "id": "b",
+          "text": "I = g(U), avec U en abscisse"
+        },
+        {
+          "id": "c",
+          "text": "R = h(U), avec U en abscisse"
+        },
+        {
+          "id": "d",
+          "text": "𝒫 = k(I), avec I en abscisse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La caractéristique tension-intensité donne I en fonction de U : I = g(U), avec U en abscisse. Le graphe U = f(I) porte l'autre nom, intensité-tension ; la résistance et la puissance ne sont pas portées sur ces caractéristiques.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le point (I = 0,30 A ; U = 5,0 V) est sur la caractéristique d'un dipôle symétrique. Quel autre point y est aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(− 0,30 A ; 5,0 V)",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        },
+        {
+          "id": "b",
+          "text": "(0,30 A ; − 5,0 V)",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        },
+        {
+          "id": "c",
+          "text": "(5,0 A ; 0,30 V)",
+          "misconceptionTag": "phys.ohm.axes-caracteristique-inverses"
+        },
+        {
+          "id": "d",
+          "text": "(− 0,30 A ; − 5,0 V)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un dipôle symétrique a une caractéristique symétrique par rapport à l'origine : les deux coordonnées changent de signe ensemble, soit (− 0,30 A ; − 5,0 V). Changer un seul signe donne une symétrie par rapport à un axe, et échanger les nombres mélange I et U.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor de 150 Ω est soumis à une tension de 9,0 V. Calculer l'intensité du courant qui le traverse, en mA.",
+      "answerKey": {
+        "value": 60,
+        "unit": "mA"
+      },
+      "explanation": "De U = R·I on tire I = U / R = 9,0 / 150 = 0,060 A, soit 60 mA.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une diode est passante lorsque…",
+      "options": [
+        {
+          "id": "a",
+          "text": "son anode est du côté du pôle + du générateur"
+        },
+        {
+          "id": "b",
+          "text": "sa cathode est du côté du pôle + du générateur",
+          "misconceptionTag": "phys.ohm.diode-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "sa cathode est reliée à la borne + de l'alimentation",
+          "misconceptionTag": "phys.ohm.diode-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "son sens de branchement est quelconque, sans effet",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La diode conduit en sens direct : son anode est du côté du pôle + du générateur. Avec la cathode côté +, elle est en sens inverse et bloque pratiquement le courant. Ce n'est pas un dipôle symétrique : le sens de branchement compte.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor soumis à 6,0 V est parcouru par 25 mA. Calculer sa résistance, en ohm.",
+      "answerKey": {
+        "value": 240,
+        "unit": "Ω"
+      },
+      "explanation": "25 mA = 0,025 A, donc R = U / I = 6,0 / 0,025 = 240 Ω.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avant de mesurer un résistor à l'ohmmètre, il faut qu'il soit…",
+      "options": [
+        {
+          "id": "a",
+          "text": "traversé par le courant d'un générateur",
+          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+        },
+        {
+          "id": "b",
+          "text": "laissé dans le circuit, interrupteur fermé",
+          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+        },
+        {
+          "id": "c",
+          "text": "hors tension et séparé des autres dipôles"
+        },
+        {
+          "id": "d",
+          "text": "branché en dérivation sur d'autres circuits",
+          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un conducteur ohmique se mesure à l'ohmmètre ni sous tension ni en dérivation sur d'autres circuits. L'alimenter ou le laisser au milieu d'autres branches fausse la lecture et peut abîmer l'appareil.",
+      "difficulty": 1
+    }
+  ]
+}

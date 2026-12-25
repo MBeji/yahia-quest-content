@@ -1,0 +1,137 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la loi d'Ohm",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On relève trois couples sur un même résistor (valeurs d'illustration) : (40 mA ; 6,0 V), (58 mA ; 9,0 V) et (81 mA ; 12,0 V). On calcule R pour chaque couple puis on prend la moyenne. Quelle résistance obtient-on, en ohm, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 151,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "R₁ = 6,0 / 0,040 = 150 Ω ; R₂ = 9,0 / 0,058 ≈ 155,2 Ω ; R₃ = 12,0 / 0,081 ≈ 148,1 Ω. La moyenne (150 + 155,2 + 148,1) / 3 ≈ 151 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor AB de 12 Ω est parcouru par un courant de 0,25 A allant de B vers A. Que vaut U_AB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "− 3,0 V"
+        },
+        {
+          "id": "b",
+          "text": "+ 3,0 V",
+          "misconceptionTag": "phys.dip.tension-fleche-lue-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "− 48 V",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "+ 48 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le courant va de B vers A : U_BA = R·I_BA = 12 × 0,25 = 3,0 V, et U_AB = − U_BA = − 3,0 V. Répondre + 3,0 V oublie le sens du courant ; 48 vient d'une division de R par I à la place du produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois dipôles (valeurs d'illustration), mesurés aux mêmes intensités 0,10 A, 0,20 A et 0,30 A :\nX : 2,0 V ; 4,0 V ; 6,0 V\nY : 3,0 V ; 5,0 V ; 7,0 V\nZ : 1,0 V ; 3,0 V ; 6,0 V\nLesquels sont des conducteurs ohmiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X et Y",
+          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+        },
+        {
+          "id": "b",
+          "text": "X, Y et Z",
+          "misconceptionTag": "phys.ohm.loi-appliquee-dipole-non-ohmique"
+        },
+        {
+          "id": "c",
+          "text": "Y seulement",
+          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+        },
+        {
+          "id": "d",
+          "text": "X seulement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour X, U / I vaut toujours 20 Ω : droite par l'origine. Pour Y, les points sont alignés mais la droite coupe l'axe des tensions à 1,0 V (U / I vaut 30, 25 puis environ 23 Ω). Pour Z, les points ne sont même pas alignés. Seul X est ohmique.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les anneaux d'un résistor sont : jaune, violet, rouge, argenté. Quelle est la plus petite valeur de résistance, en ohm, compatible avec ce codage ?",
+      "answerKey": {
+        "value": 4230,
+        "unit": "Ω"
+      },
+      "explanation": "Jaune 4, violet 7, multiplicateur rouge 10² : R = 47 × 100 = 4700 Ω. L'anneau argenté autorise ± 10 %, soit 470 Ω. La plus petite valeur est 4700 − 470 = 4230 Ω.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un résistor de 100 Ω, de puissance maximale 0,25 W, doit être placé sous 6,0 V. Est-ce possible sans le détériorer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : il dissiperait 0,06 W",
+          "misconceptionTag": "phys.ohm.puissance-carre-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Non : il dissiperait 0,36 W"
+        },
+        {
+          "id": "c",
+          "text": "Oui : 6,0 V reste une tension faible",
+          "misconceptionTag": "phys.ohm.puissance-maximale-mal-comprise"
+        },
+        {
+          "id": "d",
+          "text": "Non : il dissiperait 600 W",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sous 6,0 V, 𝒫 = U² / R = 36 / 100 = 0,36 W, au-dessus de 0,25 W. Une tension faible ne garantit rien, c'est la puissance qu'on compare. 0,06 est l'intensité U / R en ampère, et 600 vient du produit U × R.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une diode idéale est en série avec un résistor de 250 Ω sur un générateur de 5,0 V ; sa cathode est du côté du pôle +. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = 20 mA et la diode a une tension nulle",
+          "misconceptionTag": "phys.ohm.diode-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "I = 0 et le résistor supporte les 5,0 V"
+        },
+        {
+          "id": "c",
+          "text": "I = 0 et la diode supporte les 5,0 V"
+        },
+        {
+          "id": "d",
+          "text": "I = 20 mA car le sens n'a pas d'effet",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En sens inverse, la diode idéale équivaut à une résistance infinie : I = 0. La tension du résistor R·I est alors nulle, et la diode supporte toute la tension du générateur, 5,0 V. Les 20 mA correspondraient au sens passant, 5,0 / 250.",
+      "difficulty": 3
+    }
+  ]
+}

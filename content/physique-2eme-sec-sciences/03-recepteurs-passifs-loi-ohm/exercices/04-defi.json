@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Protéger et décoder",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une diode LED (valeurs d'illustration : 2,0 V ; 15 mA au maximum) est alimentée par un générateur de 9,0 V avec un résistor de protection en série. Quelle est la plus petite résistance qui respecte les 15 mA, en ohm, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 467,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "La tension est partagée : le résistor supporte 9,0 − 2,0 = 7,0 V. Pour I = 0,015 A, R = 7,0 / 0,015 ≈ 467 Ω. Une résistance plus faible laisserait passer plus de 15 mA.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut brancher un résistor marqué 1,0 kΩ et 0,50 W. Au-delà de quelle tension, en volt, au dixième près, risque-t-il d'être détérioré ?",
+      "answerKey": {
+        "value": 22.4,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "1,0 kΩ = 1000 Ω. De 𝒫 = U² / R on tire U² = 𝒫·R = 0,50 × 1000 = 500, soit U = √500 ≈ 22,4 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor porte les anneaux orangé, orangé, marron, doré et peut dissiper au plus 0,25 W. Quelle est l'intensité maximale qui peut le traverser, en mA, au dixième près ? On prendra la valeur indiquée par les anneaux.",
+      "answerKey": {
+        "value": 27.5,
+        "tolerance": 0.2,
+        "unit": "mA"
+      },
+      "explanation": "Orangé 3, orangé 3, marron × 10 : R = 330 Ω. De 𝒫 = R·I² on tire I = √(0,25 / 330) ≈ 0,0275 A, soit 27,5 mA.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un résistor porte marron, noir, un troisième anneau effacé, puis doré. Sous 4,9 V, il est parcouru par 5,0 mA. Quelle est la couleur effacée, sachant que la tolérance est respectée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marron",
+          "misconceptionTag": "phys.ohm.code-couleurs-mal-lu"
+        },
+        {
+          "id": "b",
+          "text": "Rouge"
+        },
+        {
+          "id": "c",
+          "text": "Orangé",
+          "misconceptionTag": "phys.ohm.code-couleurs-mal-lu"
+        },
+        {
+          "id": "d",
+          "text": "Noir",
+          "misconceptionTag": "phys.ohm.code-couleurs-mal-lu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "R = U / I = 4,9 / 0,0050 = 980 Ω. Les deux premiers anneaux donnent 10, et le multiplicateur 10² (rouge) donne 1000 Ω, à ± 5 % : de 950 à 1050 Ω, qui contient 980 Ω. Marron donnerait 100 Ω, orangé 10 kΩ et noir 10 Ω.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois résistors de 0,50 W, de 100 Ω, 1,0 kΩ et 10 kΩ, sont placés chacun sous 10 V. Lesquels dépassent leur puissance maximale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seul celui de 100 Ω"
+        },
+        {
+          "id": "b",
+          "text": "Seul celui de 10 kΩ",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Ceux de 100 Ω et 1,0 kΩ",
+          "misconceptionTag": "phys.ohm.puissance-maximale-mal-comprise"
+        },
+        {
+          "id": "d",
+          "text": "Les trois résistors",
+          "misconceptionTag": "phys.ohm.puissance-maximale-mal-comprise"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sous la même tension, 𝒫 = U² / R : 100 / 100 = 1,0 W pour 100 Ω, au-delà de 0,50 W ; 100 / 1000 = 0,10 W pour 1,0 kΩ et 100 / 10000 = 0,010 W pour 10 kΩ, sans danger. À tension fixée, la plus grande résistance dissipe le moins.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La caractéristique d'un résistor est une droite passant par l'origine et par le point (200 mA ; 9,0 V). Quelle puissance dissipe-t-il quand il est parcouru par 300 mA, en watt, au centième près ?",
+      "answerKey": {
+        "value": 4.05,
+        "tolerance": 0.02,
+        "unit": "W"
+      },
+      "explanation": "R = 9,0 / 0,200 = 45 Ω. À 0,300 A : 𝒫 = R·I² = 45 × 0,09 = 4,05 W, soit U = 13,5 V et 13,5 × 0,300 = 4,05 W.",
+      "difficulty": 3
+    }
+  ]
+}
