@@ -313,3 +313,45 @@ Parallèles gardés : quiz Q5 / pratique Q5 / defi Q4 (rationnelle, racine, puis
 - Exhaustivité : chaque notion testée est enseignée ; rien hors bornes (ni « prolongement par continuité », ni théorème des valeurs intermédiaires énoncé).
 - Expérience : résumé en huit puces, dans l'ordre du cours.
 - Illustration : cinq figures vraies ; une légende à corriger (MINOR).
+
+## Revérification (2026-12-25)
+
+**Verdict : ne part pas** — il reste 1 MAJOR, né du croisement avec le chapitre 02 réécrit. Le remplacement est prêt ; une fois collé, le chapitre peut partir.
+
+- Les 13 MAJOR et les 10 MINOR sont appliqués. Les 9 questions remplacées et les questions retouchées (quiz Q1 et Q4, pratique Q1, boss Q5 et Q6, revision Q6, defi Q1, Q4 et Q6) ont été re-résolues sans les clés, puis comparées par script : **0 clé fausse**, explications justes.
+- Cours et résumé : corrections exactes. Le nouvel ancrage de la dernière section pose bien la question à laquelle l'exemple répond (limite en √3 = 5√3/2, recalculée).
+- Gates : `content:qa:strict` 0 erreur ; clé strictement la plus longue 0/27 ; 0 paire proche.
+- L'écriture « lim(x→x₀) » était encore en place à la lecture (`cours.md`, options de quiz Q2) ; son alignement est en cours, ce n'est pas un constat. Le résultat n'a pas été relu.
+
+### MAJOR
+
+**M14 — `exercices/02-boss.json` Q3** ((x² − 3x − 4)/(x² − 16), en 4 et en −4). La nouvelle 02 boss Q5 étudie (x² − x − 6)/(x² − 9) autour de 3 et de −3 : dans les deux cas, on factorise puis on trie les deux valeurs interdites entre 0/0 simplifiable et limite infinie. Même tâche, autres nombres ; `content:tranche` ne le voit pas. Remplacement, sur l'idée graphique de l'exercice 18 de la fiche, enseignée dans « Continuité sur un intervalle » et testée nulle part :
+
+```json
+{
+  "prompt": "f est définie sur [1, 6], avec f(1) = 4 et f(6) = −3. Sa courbe ne coupe pas l'axe des abscisses. Que peut-on en déduire ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "f est décroissante sur [1, 6]"
+    },
+    {
+      "id": "b",
+      "text": "f n'est continue en aucun point de [1, 6]"
+    },
+    {
+      "id": "c",
+      "text": "f n'est pas continue sur [1, 6]"
+    },
+    {
+      "id": "d",
+      "text": "f est continue sur [1, 6]"
+    }
+  ],
+  "correctOption": "c",
+  "explanation": "Une courbe continue sur [1, 6], avec f(1) et f(6) de signes contraires, couperait l'axe au moins une fois. Ce n'est pas le cas : f n'est pas continue sur [1, 6]. Un seul saut suffit, et rien n'impose que f soit décroissante.",
+  "difficulty": 3
+}
+```
+
+Vérifié sur une copie hors dépôt : `content:qa:strict` 0 erreur, 0 paire proche, clé la plus longue 0/27. Aucune étiquette : aucune du registre utilisée ici ne dit ces erreurs. La phrase du cours sur la limite infinie (« Choisir un paramètre ») reste juste et peut rester.

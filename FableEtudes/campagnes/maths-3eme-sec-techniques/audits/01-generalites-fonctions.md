@@ -95,3 +95,17 @@ Les énoncés proposés n'ont pas pu passer `content:tranche` (aucun fichier mod
 - Exhaustivité : manque la définition du sens de variation (M2) ; le domaine d'une fonction par morceaux est absent (M7).
 - Expérience : épigraphe présente, clôture absente ; le résumé suit l'ordre du cours.
 - Illustration : une figure au moins par notion, toutes exactes ; quelques étiquettes barrées.
+
+## Revérification (commit 4443234bc)
+
+**Verdict : ne part pas** — 1 MAJOR nouveau, dans le quiz q5 réécrit ; une phrase à changer. Tout le reste est réglé.
+
+- Questions réécrites ou permutées re-résolues sans les clés (quiz q1, q3, q4, q5 ; boss q1, q2, q3, q5 ; révision q2, q6 ; défi q1, q6) : 12, **0 clé fausse**, explications conformes.
+- M1 à M8 : appliqués et justes. MINOR 1 à 11 : appliqués.
+- Les 5 figures retouchées, rendues en PNG : justes, plus d'étiquette barrée ni au bord.
+- `content:qa:strict` : 0 erreur. `content:tranche` : clé la plus longue 2/30 (7 %) ; une seule paire, boss q6 ↔ défi q2, déjà jugée à garder.
+
+**MAJOR (nouveau) — `quiz` q5 : la prémisse est fausse.** L'énoncé dit que la copie se trompe en annonçant que x ↦ cos(4x + 3) « a pour période 8π ». Or cos(4(x + 8π) + 3) = cos(4x + 3 + 32π) = cos(4x + 3) : 8π = 16 × π/2 est bien une période, au sens de la définition du cours et de la règle f(x + kT) = f(x). L'erreur est dans l'application de la formule. Remplacer le seul énoncé ; options, clé a et explication restent valables :
+> Une copie applique la formule du cours à x ↦ cos(4x + 3) et trouve 8π. Quelle est son erreur ?
+
+Une fois cette phrase remplacée à l'identique, le chapitre **peut partir** sans nouvelle revérification.

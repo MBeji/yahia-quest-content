@@ -103,3 +103,15 @@ Faite sur la tâche, pas sur les mots ; étendue aux exemples du cours et au cha
 - `04` Q2 (réécrite) ↔ `03-continuite/04-defi` Q3 : une inconnue et la limite à trouver, contre un couple à partir d'une valeur donnée.
 
 Les réécritures proposées ont été recalculées avec sympy. Aucune n'a une clé strictement la plus longue.
+
+## Revérification (2026-12-25)
+
+**Verdict : ne part pas encore** — 0 BLOCKER, 1 MAJOR neuf, d'un seul mot ; « peut partir » dès qu'il est corrigé.
+
+- Questions réécrites ou reformulées : 14 re-résolues à l'aveugle puis avec sympy, 0 clé fausse, explications et étiquettes justes.
+- Les 10 MAJOR et les MINOR 1 à 7 sont corrigés dans les fichiers. MINOR 8 (notation) est traité côté chapitre 03, hors de cette revérification.
+- Cours : blocs ajoutés ou déplacés recalculés, justes. L'exemple √(x + 3) − √(x + 1) ne donne pas la réponse de `04-defi` Q1.
+- Gates : `content:qa:strict` 0 erreur ; clé strictement la plus longue 3/23 = 13 % ; 0 paire proche ; Prettier conforme.
+
+**MAJOR — `quiz` Q1, défaut introduit par la reformulation.** « Vers quel **réel** tend f(x)… » exclut l'option « +∞ », qui n'est pas un réel : elle s'élimine sans calcul.
+- énoncé : « Vers quoi tend f(x) = 7 − 4/x² lorsque x devient très grand ? » ; options, clé et explication inchangées.
