@@ -37,7 +37,7 @@ Prepare this practice line: "The old orange ___ smell sweet in spring."
 Some words stay **unused**. A word can belong to two classes ("cry" is also a noun), so read the whole line.
 :::
 
-Three words to keep: to **bloom** is to open into flowers; **blessed** means bringing happiness, as if favoured by heaven; **sacred** means holy, deserving great respect. To **shake hands** is to greet.
+Words to keep: to **bloom** is to open into flowers; **blessed** means bringing happiness, as if favoured by heaven; **sacred** means holy, deserving great respect. To **shake hands** is to greet.
 
 ::: verifie
 "My sister's roses ___ every May." Which class is missing, and which box word fits?
@@ -60,12 +60,12 @@ Where does the feeling come from?
 An **image** is a detail that lets you see, hear or feel something; **imagery** is the set of images. A **symbol** is a concrete thing that also stands for a bigger idea.
 :::
 
-| Images in Armstrong's song                            | What they show                   |
-| ----------------------------------------------------- | -------------------------------- |
-| trees, roses, skies, clouds, a rainbow                | wonder at nature                 |
-| bright days called blessed, dark nights called sacred | night is welcomed as much as day |
-| faces, friends shaking hands                          | warmth between people            |
-| babies growing                                        | life that goes on                |
+| Images in Armstrong's song                         | What they show                   |
+| -------------------------------------------------- | -------------------------------- |
+| trees, roses, skies, clouds, a rainbow             | wonder at nature                 |
+| daylight and darkness, both spoken of with respect | night is welcomed as much as day |
+| faces, friends shaking hands                       | warmth between people            |
+| babies growing                                     | life that goes on                |
 
 ::: exemple
 What can the growing babies symbolise?
@@ -165,15 +165,15 @@ Black also puts two **antonyms** side by side, **laugh** and **cry**. Together t
 > ⚠️ **Common mistake**: deciding that sunshine always means happiness. In Black's song the sun shines on a lonely person.
 
 ::: propriete
-Black's natural images can suggest **hope** (light, open sea) while the loneliness pulls the other way. Either reading needs proof. "Which is your favourite?" is open too: give a reason and an image.
+Black's natural images can suggest **hope** (light, open sea) while the loneliness pulls the other way. Either reading needs proof. "Which is your favourite?" is open too: give a reason and an image. The book prints no answer here: these readings are the course's own.
 :::
 
 ::: verifie
-Give one point the two songs share and one that separates them, using a linker.
+Two practice songs describe a harbour. In one, families wave from the quay; in the other, a man watches an empty boat. Give the common point, the difference and a proof.
 
 ---
 
-For example: both admire nature, **but** only Black's singer asks for company. "But" marks the contrast.
+Both show a harbour, **but** only the second singer seems alone: families wave in one, one man watches an empty boat in the other.
 :::
 
 ::: retenir
@@ -191,6 +191,8 @@ An **odd line** is a line that was not part of the text: it breaks something the
 
 Test three things while you listen: the **topic**, the **mood**, and the **music of the line** (length, rhyme, repeated words). Your ear has the last word.
 
+Check your answer on the book's song: stanza 1, line 5; stanza 2, line 6; stanza 3, line 4.
+
 ::: exemple
 A practice stanza: "The snow is falling on the hill / The lane is white, the air is still / I need to phone the bank today / The village sleeps till break of day".
 
@@ -203,7 +205,7 @@ A practice stanza: "The snow is falling on the hill / The lane is white, the air
 > ⚠️ **Common mistake**: crossing out any line that does not rhyme. Plenty of good lines do not rhyme: look at sense and mood too.
 
 ::: propriete
-A clever intruder may stay **on the topic**. Then only the recording can settle it.
+A clever intruder may stay **on the topic**. Then test the mood and the music of the line; if it passes those too, only the recording can settle it.
 :::
 
 ::: verifie
@@ -268,6 +270,8 @@ Spelling will not sort them for you. What will?
 A **vowel sound** is what you hear, not the letter you write.
 :::
 
+In a word of two syllables, sort the **stressed** vowel: **MA**gic, a**GAIN**, **BLESS**ed. As an adjective, "blessed" is said in two syllables: /ˈblesɪd/.
+
 | Sound | As in | From the page's list   |
 | ----- | ----- | ---------------------- |
 | /æ/   | cat   | magic, stand           |
@@ -287,7 +291,7 @@ Sort "friend".
 > ⚠️ **Common mistake**: putting "friend" under /aɪ/ because it has the letter "i".
 
 ::: propriete
-No printed word has /aɪ/, but the titles and lyrics give some: **life**, **sky**. Accents differ: "laugh" has /ɑː/ in British English and /æ/ in American; "again" is also said with /eɪ/.
+None of the seven words has /aɪ/, so that column stays empty; **life** and **sky** would go there. Accents differ: "laugh" has /ɑː/ in British English and /æ/ in American; "again" is also said with /eɪ/. In standard British English, **a** is often /ɑː/ before -ss, -st, -th or -nce: grass, last, path, chance. American English has /æ/ there. It is a tendency, not a law: "mass" has /æ/ in both.
 :::
 
 ::: verifie
@@ -315,10 +319,10 @@ Put verbs in the **past**, then join with **relative pronouns**, **conjunctions*
 | ------------------- | -------------------------------- | --------------------------------------------- |
 | who / which / where | add information                  | a home where boys were kept                   |
 | when / after        | place in time                    | when he was eleven; after his release         |
-| to                  | give a purpose in the notes      | to help feed his family                       |
+| to                  | give a purpose                   | to help feed his family                       |
 | on / in / at / for  | date, year or place, age, length | on 4 August; in 1919; at 22; for three months |
 
-The rest of the notes: at eleven he fired a pistol in the street on New Year's Eve, was arrested and sent to a waifs' home (a home for children with no proper care); released, he sold newspapers to help feed himself, his mother and sister; in 1919 he was hired to play on Mississippi river boats; at 22 he made his first recording; in 1930 he played in several American cities; in 1932 he toured Great Britain for three months; in 1954 he published **My Life in New Orleans**; in 1968 What a Wonderful World was a hit in Britain; on 6 July 1971 he passed away (died) in his sleep at home in Corona.
+The rest of the notes: at eleven he fired a pistol in the street on New Year's Eve, was arrested and sent to a waifs' home (a home for children with no proper care); released, he sold newspapers to help feed himself, his mother and sister; in 1919 he was hired to play on Mississippi river boats; at 22, according to the notes, he made his first recording; in 1930 he played in several American cities; in 1932 he toured Great Britain for three months; in 1954 he published **My Life in New Orleans**; in 1968 What a Wonderful World was a hit in Britain; on 6 July 1971 he passed away (died) in his sleep at home in Corona.
 
 ::: exemple
 Join: "born / New Orleans / August 4, 1901" and "first years / live / grandmother".
@@ -332,7 +336,7 @@ Join: "born / New Orleans / August 4, 1901" and "first years / live / grandmothe
 > ⚠️ **Common mistake**: joining with a comma only: "He was released, he sold newspapers." Use "after": "After he was released, he sold newspapers."
 
 ::: propriete
-**Where** replaces a place plus "in which"; **who** is for people, **which** for things. Commas surround extra information.
+After a place, **where** means "in which"; **who** is for people, **which** for things. Commas surround extra information.
 :::
 
 ::: verifie
