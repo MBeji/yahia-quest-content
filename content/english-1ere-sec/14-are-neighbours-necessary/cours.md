@@ -308,7 +308,7 @@ Edge case: **would** has other jobs you know. In _I'd rather stay_ it gives a pr
 :::
 
 ::: verifie
-Complete with **used to** or **would**, or both if both work: \_When I was small, we **_ have a dog, and every morning my brother _** walk it in the street.\_
+Complete with **used to** or **would**, or both if both work: _When I was small, we \_\_\_ have a dog, and every morning my brother \_\_\_ walk it in the street._
 
 ---
 
@@ -339,7 +339,7 @@ How do you choose the right word when two of them seem close?
 Read the middle column as the crossword reads: a meaning first, then the word that carries it.
 
 ::: exemple
-Choose the right phrase: \_Mrs Covell was very ill, so Mrs Bouldry _\_\_ her and her children._
+Choose the right phrase: _Mrs Covell was very ill, so Mrs Bouldry \_\_\_ her and her children._
 
 1. Find the meaning needed: somebody takes care of a sick woman and her children.
 2. Compare the candidates: _sit up_ is only about staying awake, _get on with_ is about being friendly.
@@ -350,7 +350,7 @@ Choose the right phrase: \_Mrs Covell was very ill, so Mrs Bouldry _\_\_ her and
 > ⚠️ The classic mistake: "_I lent a book from my neighbour._" ✗ **lend** and **borrow** look at the same act from two sides. You **borrow from** the owner: _I **borrowed** a book **from** my neighbour._ ✓ The owner **lends to** you: _My neighbour **lent** me a book._ ✓ Old Covell was always **borrowing**: the things were never his.
 
 ::: verifie
-Which word fits: \_We have never had a problem with the family next door. We _\_\_ very well with them._
+Which word fits: _We have never had a problem with the family next door. We \_\_\_ very well with them._
 
 ---
 

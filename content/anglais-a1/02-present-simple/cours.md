@@ -17,7 +17,7 @@ With most subjects you simply use the **base verb** (the dictionary form). But w
 | I / you / we / they | base verb     | _They **play** football._ |
 | he / she / it       | base + **-s** | _He **plays** football._  |
 
-\_I **work**. You **work**. We **work**. They **work**. → But: He **works**. She **works**. It **works**.
+_I **work**. You **work**. We **work**. They **work**._ → But: _He **works**. She **works**. It **works**._
 
 > 🗡️ One golden cue: **he / she / it = one extra -s**. Everything else keeps the plain base verb.
 

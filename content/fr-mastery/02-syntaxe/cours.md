@@ -30,7 +30,7 @@ La **phrase simple** ne contient qu'un seul verbe conjugué. La **phrase complex
 L'ordre canonique du français est **SVO** (Sujet — Verbe — Objet). Tout écart est porteur de sens :
 
 - **Antéposition du CC** : met l'accent sur la circonstance. Ex. : _Dans ce contexte précis, l'auteur adopte un ton polémique._
-- **Postposition du sujet** (inversion) : dans les propositions incises, les interrogatives directes et certains styles soutenus. Ex. : _« Partez ! » \_cria-t-il_.\_
+- **Postposition du sujet** (inversion) : dans les propositions incises, les interrogatives directes et certains styles soutenus. Ex. : _« Partez ! » cria-t-il._
 - **Détachement par virgule** : un groupe peut être détaché en tête ou en queue de phrase pour être mis en évidence. Ex. : _Cette hypothèse, il la rejetait catégoriquement._
 
 ## 4. Mise en relief
