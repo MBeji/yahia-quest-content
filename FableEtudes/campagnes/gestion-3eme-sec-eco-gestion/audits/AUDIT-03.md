@@ -95,3 +95,15 @@ Explication de Q5 : « L'apport vient d'un associé et la dette d'un fournisseur
 - **m7. `cours.md`, deuxième `::: verifie`** : « pour l'atelier, côté transporteur » se lit mal. Écrire « Pour l'atelier, quelle est la nature des deux flux échangés avec le transporteur ? »
 - **m8. `cours.md`, tableau provisoire/définitif** : « stocks » est provisoire, « achats de marchandises » est une charge ; rien ne relie les deux. Ajouter après le tableau : « Une marchandise achetée s'inscrit en charge, car elle sera vite vendue ; celle qui reste en magasin forme un stock, un actif. »
 - **m9. Formulations** : révision Q5 e, « Le loyer encaissé pour un coin prêté à un voisin » : écrire « loué » (un prêt n'a pas de loyer). Défi Q3, « 200 D de tabac reçus à crédit » : écrire « 200 D de boissons reçues à crédit » (public mineur).
+
+## Revérification
+
+2026-12-25, même auditeur, chapitre corrigé par son auteur. **Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 1 MINOR facultatif.
+
+- **Points de l'audit** : B1, M1 à M9 et m1 à m9 contrôlés un par un dans les fichiers, tous corrigés. Rangs changés : pratique Q4 à Q6 (ancien Q6 en Q4), boss Q2 et Q3 échangées ; la difficulté reste croissante dans chaque fichier.
+- **Questions réécrites, refaites avant lecture des clés** (17) : quiz Q1 b, Q4 a, Q5 a, Q6 b ; pratique Q1 a, Q2 a-b-d, Q4 a-b-c-d, Q6 b ; boss Q2 a-b-c, Q3 d, Q6 b ; révision Q1 (4 paires), Q5 a-d, Q6 a ; défi Q2 1 400 D, Q5 a-d, Q6 c. Toutes conformes, une seule réponse défendable à chaque fois. Limite : j'avais proposé moi-même la plupart de ces énoncés, ce n'est donc plus un regard neuf.
+- Révision Q4 et défi Q4 : seule l'étiquette a été retirée, énoncé et clé inchangés et justes.
+- **Cours et résumé** : « Rembourser » enseigné dans les deux ; nouveau `::: verifie` juste (Banque ressource, Emprunts emploi) ; phrase stock / charge sans contradiction avec le tableau.
+- **Mesures** : 14 QCM, 16 questions hors QCM ; clé strictement la plus longue 1/14 (7 %, défi Q4), la plus courte 2/14.
+- **Gates** : `content:check` et `content:figures:check` verts ; `content:tranche` : 0 paire proche, 0 gabarit ; `content:qa:strict` : seulement « not declared », à lever par la fusion des étiquettes avant livraison.
+- **MINOR facultatif** : révision Q1 (« Elle achète une voiture-école ») est proche du camion du dernier `::: verifie`. Y remplacer « un camion acheté » par « des étagères achetées pour l'atelier », et dans la réponse « Le camion dure » par « Les étagères durent ».

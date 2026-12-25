@@ -7,40 +7,23 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Une armoire réfrigérée à boissons est vendue par un fabricant. Pour lequel de ces acheteurs est-elle un investissement ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le grossiste qui la revend aussitôt à d'autres",
-          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
-        },
-        {
-          "id": "b",
-          "text": "Le magasin qui l'expose en vue de la vendre",
-          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
-        },
-        {
-          "id": "c",
-          "text": "L'exportateur qui l'emballe et la réexpédie",
-          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
-        },
-        {
-          "id": "d",
-          "text": "Le café qui y garde ses boissons des années"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La nature dépend de l'usage. Le café la garde pour son activité : investissement. Pour les autres, c'est une marchandise à revendre.",
+      "type": "numeric",
+      "prompt": "Un loueur de Djerba achète 10 vélos à 640 D l'un : il en louera 8 pendant quatre ans et vendra les 2 autres neufs. Il achète aussi pour 150 D de chambres à air. Quel est le montant de son investissement, en D ?",
+      "answerKey": {
+        "value": 5120,
+        "unit": "D"
+      },
+      "explanation": "Les 8 vélos loués restent des années au service de l'activité : 8 × 640 = 5 120 D (5120). Les 2 vélos à vendre sont des marchandises ; les chambres à air sont consommées.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "La société Mejri Invest achète 200 actions à 45 D l'une dans le capital d'un fournisseur. Elle paie en plus 350 D hors taxe de frais d'études et de conseil. Quel est le coût d'acquisition de ces titres, en D ?",
+      "prompt": "La société Mejri Invest a inscrit 200 actions à leur coût d'acquisition, 9 350 D. Ce coût comprend 350 D hors taxe de frais d'études et de conseils. Quel est le prix d'achat d'une action, en D ?",
       "answerKey": {
-        "value": 9350,
+        "value": 45,
         "unit": "D"
       },
-      "explanation": "Prix d'achat : 200 × 45 = 9 000. Coût d'une immobilisation financière : prix d'achat + frais d'études et de conseils HT = 9 350 D, soit 9350 D.",
+      "explanation": "Prix d'achat total : 9 350 − 350 = 9 000 D. Une action : 9 000 ÷ 200 = 45 D.",
       "difficulty": 2
     },
     {
@@ -104,27 +87,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Selon la synthèse du manuel, comment la notion d'investissement en gestion se situe-t-elle par rapport à la notion d'immobilisation en comptabilité financière ?",
+      "type": "matching",
+      "prompt": "En gestion, on investit pour atteindre des objectifs de performance. Associe chaque dépense au domaine visé en premier.",
       "options": [
         {
-          "id": "a",
-          "text": "Elle n'en forme qu'une toute petite partie"
+          "id": "l1",
+          "text": "Un appareil qui repère les pièces mal fabriquées"
         },
         {
-          "id": "b",
-          "text": "Elle la dépasse très largement"
+          "id": "l2",
+          "text": "Des titres gardés longtemps pour ce qu'ils rapportent"
         },
         {
-          "id": "c",
-          "text": "Elle désigne exactement les mêmes dépenses"
+          "id": "l3",
+          "text": "Un filtre qui nettoie les fumées rejetées"
         },
         {
-          "id": "d",
-          "text": "Elle n'a aucun point commun avec elle"
+          "id": "r1",
+          "text": "Social : l'environnement"
+        },
+        {
+          "id": "r2",
+          "text": "Production : la qualité"
+        },
+        {
+          "id": "r3",
+          "text": "Finance : la rentabilité"
         }
       ],
-      "correctOption": "b",
-      "explanation": "En gestion, l'entreprise investit dès qu'elle se donne les moyens d'atteindre des objectifs de performance : la notion dépasse largement celle d'immobilisation.",
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "On cherche le but premier : mieux produire, gagner de l'argent ou protéger l'environnement.",
       "difficulty": 2
     },
     {

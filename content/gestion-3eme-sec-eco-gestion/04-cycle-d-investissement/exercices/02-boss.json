@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "L'atelier Guesmi (menuiserie) achète 3 établis à 1 200 D l'un et une scie à 2 400 D, hors taxe. Le fournisseur accorde une remise de 10 %, puis une remise de 5 % sur le reste. TVA 18 % (taux de l'exercice). Quel est le net à payer TTC, en D (trois décimales au plus) ?",
+      "prompt": "L'atelier Guesmi achète 3 établis à 1 200 D l'un et une scie à 2 400 D, hors taxe. Le fournisseur accorde une remise de 10 %, puis une seconde remise sur le reste. Le net commercial est de 5 130 D. Quel est le taux de la seconde remise, en % ?",
       "answerKey": {
-        "value": 6053.4,
-        "unit": "D"
+        "value": 5,
+        "unit": "%"
       },
-      "explanation": "Brut : 3 600 + 2 400 = 6 000. Première remise : 600, reste 5 400. Seconde : 270, net commercial 5 130. TVA : 923,400. Net à payer : 6 053,4 D, soit 6053,4 D.",
-      "difficulty": 2
+      "explanation": "Brut : 3 600 + 2 400 = 6 000 D. Après 10 % : 5 400 D. Seconde remise : 5 400 − 5 130 = 270 D. Taux sur le reste : 270 ÷ 5 400 = 5 %.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -27,72 +27,71 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'huilerie Ben Amor manque souvent d'olives. Elle achète des actions de la société agricole qui lui en livre, pour peser sur ses décisions. Quelle analyse est juste (nature, puis but) ?",
+      "prompt": "Une pâtisserie de Tunis veut vendre à Sfax, où elle n'a aucun client. Elle achète la majorité des titres d'un pâtissier de Sfax et ne change rien à ses ateliers. Quelle analyse est juste (nature, puis but) ?",
       "options": [
         {
           "id": "a",
-          "text": "Matériel, pour augmenter sa capacité de trituration",
+          "text": "Matériel, pour s'implanter sur un nouveau marché",
           "misconceptionTag": "gestion.investissement.nature-confondue"
         },
         {
           "id": "b",
-          "text": "Immatériel, pour constituer sa propre clientèle",
+          "text": "Immatériel, pour constituer une clientèle nouvelle",
           "misconceptionTag": "gestion.investissement.nature-confondue"
         },
         {
           "id": "c",
-          "text": "Financier, pour contrôler ses approvisionnements"
+          "text": "Financier, pour contrôler un approvisionnement"
         },
         {
           "id": "d",
-          "text": "Financier, pour remplacer ses anciens pressoirs",
-          "misconceptionTag": "gestion.investissement.objectif-confondu"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Les actions sont des titres : investissement financier. En entrant au capital du producteur d'olives, l'huilerie cherche à contrôler une source d'approvisionnement.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "À la conserverie Fourati, l'ancienne étiqueteuse fonctionne encore mais elle est dépassée. La nouvelle pose le même nombre d'étiquettes par jour, à un coût plus faible. Selon son objectif, quel est cet investissement ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "De remplacement",
-          "misconceptionTag": "gestion.investissement.objectif-confondu"
-        },
-        {
-          "id": "b",
-          "text": "De capacité",
-          "misconceptionTag": "gestion.investissement.objectif-confondu"
-        },
-        {
-          "id": "c",
-          "text": "De création",
-          "misconceptionTag": "gestion.investissement.objectif-confondu"
-        },
-        {
-          "id": "d",
-          "text": "De productivité"
+          "text": "Financier, pour s'implanter sur un nouveau marché"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le matériel n'est pas usé mais démodé, et le même volume est obtenu au moindre coût : investissement de productivité (ou de modernisation).",
+      "explanation": "Elle obtient des titres : investissement financier. Le pâtissier de Sfax ne lui fournit rien ; il lui ouvre un marché.",
       "difficulty": 2
     },
     {
+      "prompt": "Un atelier a une étiqueteuse en bon état : 500 pots par heure, coût de 0,040 D par pot. Il étudie deux machines pour prendre sa place. A : 500 pots par heure, coût de 0,025 D par pot. B : 900 pots par heure, coût de 0,040 D par pot. Quel est l'objectif de chaque choix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : productivité ; B : capacité"
+        },
+        {
+          "id": "b",
+          "text": "A : capacité ; B : productivité",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "c",
+          "text": "A : remplacement ; B : productivité",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "d",
+          "text": "A : productivité ; B : remplacement",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A garde le volume et baisse le coût par pot : productivité. B garde le coût par pot et augmente le volume : capacité. L'ancienne machine n'est pas usée : ce n'est pas un simple remplacement.",
+      "difficulty": 3
+    },
+    {
       "type": "numeric",
-      "prompt": "Le traiteur Zghal achète un véhicule utilitaire : prix catalogue 42 000 D, remise 3 %, pose de rayonnages 650 D, livraison 200 D. Le même jour, il paie la vignette annuelle 300 D et un plein de carburant 80 D. Montants hors TVA. Quel est le coût réel d'acquisition du véhicule, en D ?",
+      "prompt": "Le traiteur Zghal compare deux offres pour le même four, hors TVA. Offre A : 12 000 D, remise 5 %, livraison et pose 900 D. Offre B : 11 800 D sans remise, livraison gratuite, pose 350 D. Quel est l'écart entre les deux coûts réels d'acquisition, en D ?",
       "answerKey": {
-        "value": 41590,
+        "value": 150,
         "unit": "D"
       },
-      "explanation": "Net commercial : 42 000 − 1 260 = 40 740. Frais accessoires : 650 + 200 = 850. Coût : 41 590 D, soit 41590 D. La vignette et le carburant sont des charges.",
+      "explanation": "A : 12 000 − 600 = 11 400, plus 900 = 12 300 D. B : 11 800 + 350 = 12 150 D. Écart : 150 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "La laiterie Sfar fabrique du yaourt en pots. Coche tous les projets qui sont des investissements d'expansion qualitative.",
+      "prompt": "La laiterie Sfar fabrique du yaourt en pots. Coche tous les projets d'expansion, quantitative ou qualitative.",
       "options": [
         {
           "id": "a",
@@ -100,7 +99,7 @@
         },
         {
           "id": "b",
-          "text": "Acheter une ligne différente pour lancer du yaourt à boire"
+          "text": "Changer un pasteurisateur démodé par un autre, de même débit, moins cher à l'usage"
         },
         {
           "id": "c",
@@ -113,11 +112,11 @@
       ],
       "answerKey": {
         "correct": [
-          "b",
+          "a",
           "c"
         ]
       },
-      "explanation": "L'expansion qualitative emploie des machines différentes pour un produit nouveau ou amélioré. La remplisseuse identique est une expansion quantitative ; la cuve équivalente, un remplacement.",
+      "explanation": "La remplisseuse identique est une expansion quantitative ; le mixeur différent, qui améliore le produit, une expansion qualitative. Le pasteurisateur relève de la productivité, la cuve du remplacement.",
       "difficulty": 3
     }
   ]

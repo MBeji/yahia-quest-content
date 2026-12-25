@@ -17,7 +17,7 @@ Un **investissement** est une **dépense** engagée maintenant, qui génère des
 En **gestion**, la notion est très large : l'entreprise investit dès qu'elle se donne les moyens d'atteindre des objectifs de performance, dans la production (quantité, qualité, productivité), la finance (rentabilité, efficacité) ou le social (environnement, droits des salariés). Cette notion dépasse largement celle d'immobilisation en comptabilité.
 :::
 
-Le manuel présente aussi trois façons de définir le mot :
+Il existe aussi trois façons de définir le mot :
 
 | Optique     | Ce qu'est l'investissement                                                                           |
 | ----------- | ---------------------------------------------------------------------------------------------------- |
@@ -147,7 +147,7 @@ Les **investissements immatériels** (ou **incorporels**) sont des éléments no
 
 Les investissements matériels servent à constituer le potentiel de production, à le remplacer, à accroître la capacité, à gagner en productivité, à innover ou à s'adapter.
 
-Le manuel range les investissements immatériels en quatre catégories :
+On range les investissements immatériels en quatre catégories :
 
 | Catégorie               | Orientée vers                                    |
 | ----------------------- | ------------------------------------------------ |
@@ -228,7 +228,7 @@ Nadia peut changer une presse usée, en choisir une plus rapide, ou en ajouter u
 Ces trois décisions répondent-elles au même motif ?
 
 ::: definition
-Selon l'**objectif** (le motif), la synthèse du manuel distingue quatre investissements :
+Selon l'**objectif** (le motif), on distingue quatre investissements :
 
 - de **création** : à la naissance, acquérir locaux, terrains, équipements ;
 - de **remplacement** : un équipement neuf remplace un ancien, usé, pour maintenir le capital technique, sans tenir compte du progrès ;
@@ -236,7 +236,7 @@ Selon l'**objectif** (le motif), la synthèse du manuel distingue quatre investi
 - d'**expansion** (ou **capacité**) : augmenter la capacité de production.
 :::
 
-L'encadré « À retenir » du manuel n'en cite que trois, sans la création. Il les résume en remplaçant une machine : **remplacement**, sans changer le volume de production ; **capacité**, pour des volumes supérieurs ; **productivité**, pour le même volume au moindre coût.
+On résume souvent trois de ces objectifs par le remplacement d'une machine : **remplacement**, sans changer le volume de production ; **capacité**, pour des volumes supérieurs ; **productivité**, pour le même volume au moindre coût. Quand une question donne les chiffres, regarde ce qui change : le volume (capacité) ou le coût (productivité).
 
 L'expansion peut prendre deux formes :
 
@@ -266,7 +266,7 @@ Une expansion, qualitative : la machine est différente et sert un produit nouve
 :::
 
 ::: retenir
-Création pour démarrer, remplacement pour maintenir, productivité pour le moindre coût, capacité pour produire plus.
+Création pour démarrer, remplacement pour maintenir, modernisation ou productivité pour un matériel plus performant, capacité pour produire plus.
 :::
 
 ## 🧾 Lire une facture d'immobilisation
@@ -287,6 +287,8 @@ Une **facture** détaille ce que le fournisseur vend à son client (« Doit : �
 | Net commercial                                                          | 4 104,000   |
 | TVA 18 % (taux de l'exercice)                                           | 738,720     |
 | Net à payer T T C                                                       | 4 842,720   |
+
+Net à payer = net commercial × 1,18 quand la TVA est de 18 % ; pour revenir au hors taxe, on divise par 1,18. Si la facture porte deux taux, on calcule la TVA de chaque ligne avec son taux.
 
 Une même facture peut mêler des immobilisations (copieur, ordinateur, logiciel) et des charges (rames de papier, toner). On les sépare avant de les comptabiliser.
 

@@ -2,7 +2,7 @@
   "title": "Test de compréhension ⭐ : Le cycle d'investissement",
   "questions": [
     {
-      "prompt": "Dans l'optique comptable présentée par le manuel, de quoi le mot « investissement » est-il synonyme ?",
+      "prompt": "Dans l'optique comptable, de quoi le mot « investissement » est-il synonyme ?",
       "options": [
         {
           "id": "a",
@@ -54,12 +54,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "La blanchisserie Chtioui achète une table à repasser industrielle affichée 3 200 D hors taxe. Le fournisseur retire une remise de 5 %. Avec une TVA de 18 % (taux de l'exercice), à combien s'élève la TVA de cette facture, en D (trois décimales au plus) ?",
+      "prompt": "Sur la facture d'une blanchisserie, une table à repasser industrielle est affichée 3 200 D hors taxe, avec une remise de 5 %. La TVA inscrite est de 547,200 D. Quel taux de TVA le fournisseur a-t-il appliqué, en % ?",
       "answerKey": {
-        "value": 547.2,
-        "unit": "D"
+        "value": 18,
+        "unit": "%"
       },
-      "explanation": "La TVA se calcule sur le net commercial : 3 200 − 160 = 3 040. TVA : 3 040 × 18 % = 547,200 D, soit 547,2 D.",
+      "explanation": "Net commercial : 3 200 − 160 = 3 040 D. Taux : 547,200 ÷ 3 040 = 0,18, soit 18 %.",
       "difficulty": 2
     },
     {
@@ -111,54 +111,40 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une entreprise de transport investit à sa création, puis chaque année. Selon le manuel, avec quel événement son cycle d'investissement s'achève-t-il ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La clôture de chaque exercice"
-        },
-        {
-          "id": "b",
-          "text": "Le règlement de la dernière facture"
-        },
-        {
-          "id": "c",
-          "text": "La première vente à un client"
-        },
-        {
-          "id": "d",
-          "text": "La disparition de l'entreprise"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le cycle d'investissement est long : il démarre à la création, s'amplifie avec la croissance et s'achève avec la cessation d'activité.",
+      "type": "numeric",
+      "prompt": "Un garage ouvre en 2011 avec un local et un pont élévateur. Il ajoute un second pont en 2016, remplace le premier en 2020 et cesse son activité en 2025. Combien d'années son cycle d'investissement a-t-il duré ?",
+      "answerKey": {
+        "value": 14,
+        "unit": "ans"
+      },
+      "explanation": "Le cycle démarre à la création et s'achève à la cessation : 2025 − 2011 = 14 ans. Les achats de 2016 et 2020 sont à l'intérieur du cycle.",
       "difficulty": 2
     },
     {
-      "prompt": "La briqueterie Jebali remplace un four usé par un four neuf de même capacité et de même technique, pour continuer comme avant. Selon son objectif, de quel investissement s'agit-il ?",
+      "prompt": "Un pressing déjà ouvert étudie quatre projets. Lequel maintient son capital technique en l'état ?",
       "options": [
         {
           "id": "a",
-          "text": "De modernisation",
-          "misconceptionTag": "gestion.investissement.objectif-confondu"
+          "text": "Changer une chaudière usée contre la même"
         },
         {
           "id": "b",
-          "text": "De remplacement"
+          "text": "Ajouter une presse pareille à la sienne",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
         },
         {
           "id": "c",
-          "text": "De capacité",
+          "text": "Quitter une machine démodée pour une plus sobre",
           "misconceptionTag": "gestion.investissement.objectif-confondu"
         },
         {
           "id": "d",
-          "text": "De création",
+          "text": "Acheter une machine à cuir, service nouveau",
           "misconceptionTag": "gestion.investissement.objectif-confondu"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Un équipement neuf prend la place d'un équipement usé et maintient le capital technique en l'état : c'est un remplacement.",
+      "correctOption": "a",
+      "explanation": "Remplacer un équipement usé par un équivalent maintient l'outil sans l'améliorer. Ajouter une presse ou un service augmente la capacité ; quitter une machine démodée, c'est moderniser.",
       "difficulty": 2
     }
   ]

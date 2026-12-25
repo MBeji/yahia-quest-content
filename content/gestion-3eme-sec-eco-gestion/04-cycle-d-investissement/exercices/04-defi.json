@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La briqueterie Jebali achète une presse affichée 40 000 D hors taxe, avec une remise de 10 % puis une remise de 2 % sur le reste. Elle paie aussi, hors taxe, 320 D de transport et 1 400 D d'installation, puis 250 D de gazole pour faire tourner la presse le mois suivant. Quel est le coût réel d'acquisition, en D ?",
+      "prompt": "Une briqueterie achète deux presses sur la même facture, hors taxe : A à 30 000 D et B à 10 000 D. Remise de 10 % sur les deux. Le transport commun, 800 D, est réparti selon le net commercial de chaque presse. Quel est le coût réel d'acquisition de la presse A, en D ?",
       "answerKey": {
-        "value": 37000,
+        "value": 27600,
         "unit": "D"
       },
-      "explanation": "40 000 − 4 000 = 36 000 ; 36 000 − 720 = 35 280, net commercial. Ajouter 320 + 1 400 = 1 720. Coût : 37 000 D, soit 37000 D. Le gazole consommé est une charge.",
-      "difficulty": 2
+      "explanation": "Nets : A 27 000, B 9 000, total 36 000 D. Part de A : 27 000 ÷ 36 000 = 3/4, soit 600 D de transport. Coût de A : 27 600 D (27600).",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -24,11 +24,11 @@
         "unit": "D"
       },
       "explanation": "Machine : 9 440. Mise en service : 708. Port : 275. Net à payer : 9 440 + 708 + 275 = 10 423 D, soit 10423 D.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "La société Fourati a inscrit une mélangeuse à 23 750 D, son coût réel d'acquisition. Ce coût comprend 500 D d'installation, 250 D de transport et le net commercial obtenu après une remise de 8 % sur le prix affiché. Montants hors taxe. Quel était le prix affiché, en D ?",
+      "prompt": "La société Hamrouni a inscrit une mélangeuse à 23 750 D, son coût réel d'acquisition. Ce coût comprend 500 D d'installation, 250 D de transport et le net commercial obtenu après une remise de 8 % sur le prix affiché. Montants hors taxe. Quel était le prix affiché, en D ?",
       "answerKey": {
         "value": 25000,
         "unit": "D"
@@ -47,65 +47,47 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un stagiaire calcule le coût d'acquisition d'une camionnette (montants hors TVA). ① Prix 30 000 D moins une remise de 1 000 D : 29 000 D. ② Ajout des frais de livraison, 200 D : 29 200 D. ③ Ajout de la vignette annuelle, 300 D : 29 500 D. ④ Ajout de l'aménagement de l'arrière avant mise en service, 900 D : 30 400 D. Quelle étape est fausse ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "L'étape ①",
-          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
-        },
-        {
-          "id": "b",
-          "text": "L'étape ②",
-          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
-        },
-        {
-          "id": "c",
-          "text": "L'étape ③"
-        },
-        {
-          "id": "d",
-          "text": "L'étape ④",
-          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La vignette revient chaque année : c'est une charge. La remise, la livraison et l'aménagement initial sont bien pris en compte. Le coût correct est 30 100 D.",
-      "difficulty": 2
+      "type": "numeric",
+      "prompt": "Une machine est affichée 30 000 D, avec une remise de 10 % sur ce seul prix. Il faut ajouter 500 D de livraison et 450 D de mise en service (montants hors TVA). Un stagiaire additionne les trois montants, puis retire 10 % du total. De combien son coût d'acquisition est-il trop faible, en D ?",
+      "answerKey": {
+        "value": 95,
+        "unit": "D"
+      },
+      "explanation": "Coût juste : 27 000 + 500 + 450 = 27 950 D. Calcul du stagiaire : 30 950 − 3 095 = 27 855 D. Écart : 95 D, soit 10 % des 950 D de frais.",
+      "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "La laiterie Zghal décide : ① changer une écrémeuse usée par une écrémeuse équivalente ; ② ajouter une seconde remplisseuse identique car les commandes montent ; ③ acheter des actions d'une ferme ; ④ acheter un logiciel de tournées. Coche toutes les affirmations exactes.",
+      "prompt": "La laiterie Trabelsi décide : ① changer une écrémeuse usée par une écrémeuse équivalente ; ② changer une remplisseuse en bon état mais démodée par une autre, de même débit et moins coûteuse à l'usage ; ③ acheter des actions d'une ferme ; ④ acheter un logiciel de tournées. Coche toutes les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "La décision ① vise à maintenir la capacité"
+          "text": "① et ② sont matérielles, avec deux objectifs différents"
         },
         {
           "id": "b",
-          "text": "La décision ② est une expansion qualitative"
+          "text": "② est un remplacement au sens strict, comme ①"
         },
         {
           "id": "c",
-          "text": "La décision ③ est un investissement financier"
+          "text": "③ donne à la laiterie des droits financiers"
         },
         {
           "id": "d",
-          "text": "La décision ④ est matérielle, car le logiciel tourne sur un ordinateur"
+          "text": "③ et ④ sont de même nature, car on ne peut pas les toucher"
         },
         {
           "id": "e",
-          "text": "La décision ② est une expansion quantitative"
+          "text": "① et ② augmentent la capacité de production"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "c",
-          "e"
+          "c"
         ]
       },
-      "explanation": "① remplace à l'identique. ② ajoute la même machine : expansion quantitative et non qualitative. ③ porte sur des titres. ④ est immatériel : le programme n'a pas de substance physique.",
+      "explanation": "① maintient l'outil usé ; ② remplace un matériel démodé : productivité. ③ porte sur des titres : financier. ④ est un programme : immatériel. Aucune des deux machines ne produit plus.",
       "difficulty": 3
     }
   ]

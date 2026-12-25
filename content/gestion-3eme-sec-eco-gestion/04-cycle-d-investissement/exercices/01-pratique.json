@@ -94,7 +94,7 @@
     },
     {
       "type": "matching",
-      "prompt": "Le manuel définit l'investissement selon trois optiques. Associe chaque optique à son idée principale.",
+      "prompt": "On définit l'investissement selon trois optiques. Associe chaque optique à son idée principale.",
       "options": [
         {
           "id": "l1",
@@ -141,12 +141,11 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un atelier de soudure paie un stage à ses ouvriers. Vers quoi cette catégorie d'investissement immatériel est-elle orientée, selon le manuel ?",
+      "prompt": "Un atelier de soudure paie un stage à ses ouvriers. Vers quoi cette catégorie d'investissement immatériel est-elle orientée ?",
       "options": [
         {
           "id": "a",
-          "text": "Le marché, ses besoins et la future clientèle",
-          "misconceptionTag": "gestion.investissement.nature-confondue"
+          "text": "Le marché, ses besoins et la future clientèle"
         },
         {
           "id": "b",
@@ -154,13 +153,11 @@
         },
         {
           "id": "c",
-          "text": "Le produit et les techniques de fabrication",
-          "misconceptionTag": "gestion.investissement.nature-confondue"
+          "text": "Le produit et les techniques de fabrication"
         },
         {
           "id": "d",
-          "text": "Les différents usages de l'informatique",
-          "misconceptionTag": "gestion.investissement.nature-confondue"
+          "text": "Les différents usages de l'informatique"
         }
       ],
       "correctOption": "b",
@@ -168,13 +165,30 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "La société Mansouri achète une machine à emballer : net commercial 5 600 D, transport 120 D, installation 380 D, tous hors TVA. Quel est son coût réel d'acquisition, en D ?",
-      "answerKey": {
-        "value": 6100,
-        "unit": "D"
-      },
-      "explanation": "Coût réel d'acquisition = net commercial + frais accessoires = 5 600 + 120 + 380 = 6 100 D, soit 6100 D.",
+      "prompt": "Un atelier achète une machine à emballer. Laquelle de ces dépenses n'entre pas dans son coût réel d'acquisition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le transport jusqu'à l'atelier",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "Le raccordement électrique",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        },
+        {
+          "id": "c",
+          "text": "Les essais de mise en service",
+          "misconceptionTag": "gestion.investissement.cout-acquisition-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "Le graissage de chaque mois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Transport, raccordement et essais sont nécessaires pour mettre la machine en service : frais accessoires. Le graissage revient chaque mois pendant l'utilisation : c'est une charge.",
       "difficulty": 1
     }
   ]
