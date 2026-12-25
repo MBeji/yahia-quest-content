@@ -11,7 +11,7 @@ Toute phrase articule des groupes qui entretiennent des **relations fonctionnell
 | **Sujet**                             | Être ou chose dont on dit quelque chose ; commande l'accord du verbe  | _La clarté de l'exposé_ convainc l'auditoire. |
 | **COD** (complément d'objet direct)   | Complète le verbe sans préposition ; répond à « quoi ? / qui ? »      | Il défend _ses idées_.                        |
 | **COI** (complément d'objet indirect) | Complète le verbe via une préposition (_à, de_)                       | Elle renonce _à ses certitudes_.              |
-| **Attribut du sujet**                 | Qualifie le sujet via un verbe d'état (_être, paraître, sembler_…)    | Ce texte _est remarquable_.                   |
+| **Attribut du sujet**                 | Qualifie le sujet via un verbe d'état (_être, paraître, sembler_…)    | Ce texte est _remarquable_.                   |
 | **Attribut du COD**                   | Qualifie le COD dans la même proposition                              | On juge cet argument _irrecevable_.           |
 | **Complément circonstanciel**         | Indique les circonstances (temps, lieu, manière, cause…) ; déplaçable | _À l'aube_, le débat reprit.                  |
 | **Complément du nom**                 | Précise un nom, généralement introduit par _de_                       | La rigueur _du raisonnement_ s'impose.        |
@@ -43,7 +43,6 @@ Deux constructions permettent de focaliser un élément :
 ## 5. Ponctuation à valeur syntaxique
 
 La ponctuation n'est pas ornementale : elle structure les relations entre propositions. La **virgule** sépare les éléments juxtaposés et isole les appositions ou les CC détachés. Le **point-virgule** équilibre deux propositions de même rang. Les **deux-points** annoncent une explication, une conséquence ou une énumération. Le **tiret** encadre une incise ou une parenthèse syntaxique.
-
 
 - **Relative ou complétive ?** La **relative** complète un nom (son antécédent) et son « que » est un pronom qui a une fonction dans la subordonnée : _L'argument **que tu avances** me convainc_ (= lequel tu avances). La **complétive** complète un verbe ; son « que » est une simple conjonction : _Je sais **que tu as raison**._
 - **Subordonnée sujet** : une complétive ou une relative sans antécédent peut être sujet du verbe. _**Que cette hypothèse soit réfutée** ne surprend personne._ — _**Quiconque a lu ce roman** en mesure la portée._ (Qu'est-ce qui… ? / Qui est-ce qui… ?)
