@@ -6,7 +6,7 @@ This session is for Arts students, and this time the storyteller is **you**. The
 
 > 🗡️ Already in your bag: in _The Winter's Tale_ (Unit 1, lesson 9) you studied how a narrative is read. The book sends you back there for detail. Here you use it to **write**.
 
-The examples below come from one short story, _Nine O'Clock_, written for this course. It is a model, not a text of your book: borrow its methods, not its events.
+Most examples below come from one story, _Nine O'Clock_, invented for this course: you will see its plan and a few of its sentences. It is a model, not a text of your book: borrow its methods, not its events.
 
 ## 🧱 1. Five paragraphs, five jobs
 
@@ -14,10 +14,12 @@ You have a good idea: a stranger leaves a watch in a repair shop. You start writ
 The answer is to know, before the first sentence, what each paragraph has to do.
 
 ::: definition
-The book says a **narrative** is composed of five elements. In a five-paragraph story, give each element one paragraph.
+The book says a **narrative** is composed of five elements. In a five-paragraph story, the simplest plan gives each element one paragraph.
+
+Lesson 9 names the stages of a plot; this list names the work of each part. Use this one to plan.
 :::
 
-| Paragraph | Its job (p. 128) | In _Nine O'Clock_ |
+| Paragraph | Its job (element of p. 128) | In _Nine O'Clock_ |
 | --- | --- | --- |
 | 1 | setting the scene | a rainy evening, a grandfather's repair shop, the narrator under the counter |
 | 2 | introducing the main characters, setting events in motion | a man leaves a watch and forbids anyone to open it |
@@ -30,7 +32,7 @@ Plan before you write. Step by step:
 
 1. **One event**: a watch that must not be opened. A short story has room for one main trouble.
 2. **One line per paragraph**: the five cells of the last column. You now know where you are going.
-3. **The ending first checked**: the paper explains why the man was careful, so the ending answers the question the story asked.
+3. **Check the ending before you write**: the paper explains why the man was careful, so the ending answers the question the story asked.
 
 :::
 
@@ -41,7 +43,7 @@ Write five one-line notes first, one for each job; only then write the paragraph
 :::
 
 ::: verifie
-A pupil's notes: (1) a school trip leaves at dawn; (2) Sami and Ines join it; (3) Ines loses her bag; (4) … ; (5) the bag is found. What kind of note belongs in line 4?
+A pupil's notes: (1) a school trip leaves at dawn; (2) Sami and Ines jump on at the last minute, her bag half open; (3) Ines loses her bag; (4) … ; (5) the bag is found. What kind of note belongs in line 4?
 
 ---
 
@@ -58,14 +60,14 @@ Your reader sees one line before your story: the title. What should it do?
 _A Story_ is a title too, so is every title as good as another?
 
 ::: definition
-A **suitable title** fits the story and makes a reader want to start it, without telling the ending.
+A **suitable title** fits the story and makes a reader want to start it, usually without telling the ending.
 :::
 
 ::: exemple
 Choosing a title for the watch story. Step by step:
 
 1. **_A Story_**: fits any text, so it says nothing about this one.
-2. **_The Family Note Hidden in the Watch_**: fits, but gives away the secret of the last paragraph.
+2. **_The Family Note Hidden in the Watch_**: fits, but gives away what paragraphs 4 and 5 reveal.
 3. **_Nine O'Clock_**: the hour the stranger promised to return. It belongs to this story and raises a question: what happens then?
 
 :::
@@ -112,7 +114,7 @@ Making the sentence tense. Step by step:
 
 :::
 
-> ⚠️ **Common mistake**: piling up adjectives: _the very dark, scary, horrible, frightening night_. ✗ It tempts you because more words seem stronger. Four adjectives saying the same thing slow the reader. One exact verb and one precise detail do more.
+> ⚠️ **Common mistake**: piling up adjectives: _the very dark, scary, horrible, frightening night_. ✗ It tempts you because more words seem stronger. Three adjectives saying the same thing slow the reader. One exact verb and one precise detail do more.
 
 ::: methode
 Name the feeling, pick verbs and details that serve it, and remove any word that breaks it. A sudden change of mood is possible, but make it on purpose.
@@ -182,7 +184,7 @@ The instruction of page 128: make the **final sentence** of each paragraph **pre
 | 3 | _"Grandpa, he told you not to!" I whispered, but the back was already coming loose._ | what is inside? |
 | 4 | _Someone was turning the door handle, and it was only twenty past eight._ | who is it, so early? |
 
-Paragraph 5 has no next paragraph, so its last sentence **closes** the story: _When nine struck, thirty clocks agreed for once, and my grandfather put the kettle on._
+The book says _each_ paragraph, but paragraph 5 has no next one and its job is concluding. So we read the instruction this way: its last sentence **closes** the story: _When nine struck, thirty clocks agreed for once, and my grandfather put the kettle on._
 
 ::: exemple
 Repairing a flat ending of paragraph 1: _It was an ordinary evening._ Step by step:
@@ -227,7 +229,7 @@ One pass for each kind of error. Step by step:
 
 1. **Grammar**: _say_ → _said_, _go_ → _went_, because the story is in the past; _quick_ → _quickly_, because it describes a verb.
 2. **Vocabulary**: _went quickly_ → _hurried off_, one exact verb.
-3. **Spelling and punctuation**: _dont_ → _don't_; a comma after _said_, a full stop inside the quotation marks and one at the end.
+3. **Spelling and punctuation**: _dont_ → _don't_; a comma after _said_, a full stop inside the quotation marks and one at the end. The long line is cut in two, and _Then_ replaces _and_.
 4. **Capitals**: _Yesterday_ opens the sentence, _Don't_ opens the speech.
 
 _Yesterday the man said, "Don't open it." Then he hurried off._
@@ -266,7 +268,7 @@ Answering the comment. Step by step:
 
 1. **Listen and name the point**: the rain at the opening.
 2. **Give the effect wanted**: _The rain empties the street, so the lit shop stands alone and a visitor becomes surprising._
-3. **Stay open**: _If it feels slow, I can put the bell in an earlier sentence._
+3. **Stay open**: _If it feels slow, I can cut one sentence so that the bell rings sooner._
 
 :::
 
