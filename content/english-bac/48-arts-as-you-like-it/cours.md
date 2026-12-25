@@ -4,7 +4,7 @@
 
 **Arts Session 6** (p. 186-188, Arts students) reads a short speech from **_As You Like It_**, a play by Shakespeare, under the title _"This wide and universal theatre"_, then asks you to tell the story of the play aloud. The aim is to understand and enjoy the speech, not to study every word: the notes in the margin help you, and so does this course.
 
-> 🗡️ WHAT I CAN DO NOW, p. 188: **Appreciate an extract from a Shakespeare play** · **Use metaphors** · **Rephrase parts of a scene** · **Understand theatre terms**.
+> 🗡️ WHAT I CAN DO NOW, p. 188: **Appreciate an extract from a Shakespeare play** · **Use metaphors** · **Rephrase parts of a scene** · **Understand theatre terms** · **Identify rhymes**.
 
 ## 🌍 1. One stage, one life — reading the metaphor
 
@@ -105,24 +105,27 @@ Baby, school-boy, lover, soldier, justice, the ageing man, the second child — 
 ## 🖌️ 3. Small details that paint an age
 
 To show someone is nervous, you can write "he was nervous", or you can show him biting his nails.
-The speech always chooses the second way. What does each detail tell us?
+The speech usually chooses the second way. What does each detail tell us?
 
 ::: definition
 A **telling detail** is a concrete action, object or body feature that makes you guess the age or the character.
 :::
 
-| Words in the speech   | Meaning today                    |
-| --------------------- | -------------------------------- |
-| mewling and puking    | crying weakly and being sick     |
-| whining               | complaining in a high voice      |
-| sighing like furnace  | letting out long hot sighs       |
-| woeful ballad         | sad song                         |
-| bearded like the pard | with whiskers like a leopard     |
-| capon                 | a fattened cockerel, a rich dish |
-| wise saws             | wise sayings                     |
-| hose, shank           | tight leg coverings, leg         |
-| childish treble       | a child's high voice             |
-| sans                  | without                          |
+| Words in the speech         | Meaning today                      |
+| --------------------------- | ---------------------------------- |
+| mewling and puking          | crying weakly and being sick       |
+| whining                     | complaining in a high voice        |
+| sighing like furnace        | letting out long hot sighs         |
+| woeful ballad               | sad song                           |
+| bearded like the pard       | with whiskers like a leopard       |
+| capon                       | a fattened cockerel, a rich dish   |
+| wise saws                   | wise sayings                       |
+| hose, shank                 | tight leg coverings, leg           |
+| sudden and quick in quarrel | quick to lose his temper and fight |
+| beard of formal cut         | a beard neatly trimmed, serious    |
+| modern instances            | everyday examples                  |
+| childish treble             | a child's high voice               |
+| sans                        | without                            |
 
 The right column is what you say in your own words; the left one is what the speech shows.
 
@@ -138,7 +141,9 @@ Read "creeping like snail / Unwilling to school":
 > ⚠️ **Common mistake**: reading "Full of strange oaths" as full of promises to keep the peace. It tempts you because an oath can be a solemn promise. Here, beside a quick-tempered soldier, _strange oaths_ are more naturally his **swear words**, the rough talk of camps.
 
 ::: propriete
-A comparison with _like_ (_like snail_, _like furnace_, _like the pard_) makes a detail sharper. A detail needs no comparison to work: _With spectacles on nose_ paints age by an object alone.
+A comparison with _like_ (_like snail_, _like furnace_) makes a detail sharper. A detail needs no comparison to work: _eyes severe_ paints the judge on its own.
+
+Listen to two lines of the sixth age: they end with _side_ and _wide_, and they **rhyme**. Most line ends do not (_infant, arms, snail, lover_): unlike the sonnet of Session 5, this speech has no regular rhyme scheme.
 :::
 
 ::: verifie
@@ -281,7 +286,7 @@ A **plot summary** tells the main events of a story in order, usually in the **p
 
 So Rosalind and Celia are **cousins**. Both quarrels are between brothers: Oliver refuses to give Orlando anything; Frederick has **usurped** (taken without right) Senior's throne.
 
-The events: Senior flees to the Forest of Ardennes. Orlando and Rosalind fall in love; Orlando leaves for the forest. Frederick **banishes** (sends away) Rosalind; she flees with Celia. Rosalind dresses as a young man, **Ganymede**; Celia as a shepherdess, **Aliena**. Frederick orders Oliver to lead the manhunt. In the forest, Senior welcomes Orlando, the son of a dear former friend; Orlando tells "Ganymede" that he is lovesick; he saves Oliver from a hungry lioness; Oliver and "Aliena" fall in love. Orlando marries Rosalind and Oliver marries Celia; a holy man convinces Frederick to live as a monk; the throne returns to Senior and all go back to court.
+The events: Senior flees to the Forest of Ardennes. Orlando and Rosalind fall in love; Orlando leaves for the forest. Frederick **banishes** (sends away) Rosalind; she flees with Celia. Rosalind dresses as a young man, **Ganymede**; Celia as a shepherdess, **Aliena**. Furious that his daughter has disappeared, Frederick orders Oliver to lead the manhunt. In the forest, Senior welcomes Orlando, the son of a dear former friend; Orlando tells "Ganymede" that he is lovesick; he saves Oliver from a hungry lioness; Oliver and "Aliena" fall in love. Orlando marries Rosalind and Oliver marries Celia; a holy man convinces Frederick to live as a monk; the throne returns to Senior and all go back to court.
 
 ::: exemple
 Who is Ganymede?
@@ -320,13 +325,13 @@ A verb that changes a situation is an event; a verb that only describes (_is lov
 ::: exemple
 Prepare the opening part:
 
-1. **Choose the verbs**: _usurps, flees, remains_.
+1. **Choose the verbs**: _usurps, flees_. _Remains_ is a state: keep it only because it explains where Rosalind is when Frederick banishes her.
 2. **Chain them with their cause**: _Duke Frederick takes his brother's throne, so Duke Senior flees to the forest, while Rosalind stays at court._
 3. **Add the signpost**: _First, let us look at the court._
 
 :::
 
-> ⚠️ **Common mistake**: beginning with the ending, or changing tense at random. Keep the order of the events and the present simple; use the past only for what happened **before** the story point (_Sir Rowland has just died_).
+> ⚠️ **Common mistake**: beginning with the ending, or changing tense at random. Keep the order of the events and the present simple; use the **present perfect** for what has already happened when the story opens (_Sir Rowland has just died_).
 
 ::: verifie
 Which of these carries more of the story: "Rosalind is at court" or "Frederick banishes Rosalind"?
