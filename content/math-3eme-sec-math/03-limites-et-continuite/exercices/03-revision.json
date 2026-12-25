@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐ Révision : Choisir le bon théorème",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "f est définie près de a, sauf peut-être en a. Associe chaque hypothèse à la conclusion qu'elle permet.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "f est définie en a et continue en a"
+        },
+        {
+          "id": "l2",
+          "text": "f(x) ≤ 0 pour x ≠ a, et f a une limite L en a"
+        },
+        {
+          "id": "l3",
+          "text": "g est continue en a, et f(x) = g(x) pour x ≠ a"
+        },
+        {
+          "id": "l4",
+          "text": "f a la même limite M à droite et à gauche en a"
+        },
+        {
+          "id": "r1",
+          "text": "L ≤ 0"
+        },
+        {
+          "id": "r2",
+          "text": "La limite de f en a est f(a)"
+        },
+        {
+          "id": "r3",
+          "text": "La limite de f en a est M"
+        },
+        {
+          "id": "r4",
+          "text": "La limite de f en a est g(a)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Ce sont les théorèmes sur la continuité, le signe, l'égalité avec une fonction continue et les limites d'un seul côté.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On a f(x) > 0 pour tout x ≠ a, et f a une limite L en a. Ces hypothèses suffisent-elles pour appliquer à 1/f le théorème sur la limite de l'inverse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car f(x) > 0 donne L > 0, donc L ≠ 0",
+          "misconceptionTag": "math.ana.inegalite-stricte-gardee-a-la-limite"
+        },
+        {
+          "id": "b",
+          "text": "Non, car L peut être nulle malgré f(x) > 0"
+        },
+        {
+          "id": "c",
+          "text": "Non, car L peut être négative malgré f(x) > 0"
+        },
+        {
+          "id": "d",
+          "text": "Oui, car f(x) ne s'annule pas pour x ≠ a"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème demande L ≠ 0. Or f(x) > 0 donne seulement L ≥ 0 : avec f(x) = (x − a)², la limite en a est 0. Le signe des valeurs f(x) ne suffit donc pas, il faut connaître L.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a f(x) ≥ 0 pour tout x ≠ a, et f a une limite L en a. La limite en a de f + √f vaut 6. Combien vaut L ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "f est positive, donc √f tend vers √L et L + √L = 6. On pose t = √L, avec t ≥ 0 : t² + t − 6 = 0 donne t = 2 ou t = −3. On garde t = 2, donc L = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = 7 − x si x < 2, f(2) = 4, et f(x) = x² si x > 2. Quelle phrase est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue à droite en 2, mais pas à gauche"
+        },
+        {
+          "id": "b",
+          "text": "f est continue à gauche en 2, mais pas à droite"
+        },
+        {
+          "id": "c",
+          "text": "f est continue à droite et à gauche en 2"
+        },
+        {
+          "id": "d",
+          "text": "f n'est continue ni à droite ni à gauche en 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À droite, f(x) tend vers 4 = f(2). À gauche, f(x) tend vers 5 ≠ 4. f est seulement continue à droite en 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en 0 de f(x) = ((x + 2)³ − 8)/x.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "(x + 2)³ − 8 = x³ + 6x² + 12x. Pour x ≠ 0, f(x) = x² + 6x + 12, qui tend vers 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut une fonction f sans limite en 1 alors que |f| a une limite en 1. Laquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = 4 si x < 1, et 4 si x > 1"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = x − 5 si x < 1, et −4 si x > 1"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 4 si x < 1, et −4 si x > 1"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = −4 si x < 1, et x − 5 si x > 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour la bonne fonction, |f(x)| = 4 pour x ≠ 1, mais f tend vers 4 à gauche et vers −4 à droite. Les trois autres ont une limite en 1.",
+      "difficulty": 2
+    }
+  ]
+}

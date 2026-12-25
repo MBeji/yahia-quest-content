@@ -1,0 +1,100 @@
+{
+  "title": "⭐⭐⭐⭐ Élite : Paramètres et pièges de limites",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "m est un réel et f(x) = (x³ + mx − m − 1)/(x − 1) pour x ≠ 1. Pour quel m la limite de f en 1 vaut-elle 7 ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Le numérateur vaut (x³ − 1) + m(x − 1). Pour x ≠ 1, f(x) = x² + x + 1 + m, de limite 3 + m. Donc m = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "k est un réel et f(x) = (x + k) × |x − 3|/(x − 3) pour x ≠ 3. Pour quel k la fonction f a-t-elle une limite en 3 ?",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "La limite à droite est 3 + k et la limite à gauche est −(3 + k). Elles sont égales seulement si 3 + k = 0, soit k = −3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en 1 de f(x) = (√(x + 3) − 2)/(√(x + 8) − 3). (nombre décimal)",
+      "answerKey": {
+        "value": 1.5
+      },
+      "explanation": "On utilise les deux conjugués. Pour x ≠ 1, f(x) = (√(x + 8) + 3)/(√(x + 3) + 2), de limite 6/4 = 1,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "f et g sont définies près de a, sauf peut-être en a. Coche toutes les affirmations vraies pour toutes les fonctions f et g.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si |f| a pour limite 0 en a, alors f a pour limite 0"
+        },
+        {
+          "id": "b",
+          "text": "Si f² a pour limite 4 en a, alors f a une limite"
+        },
+        {
+          "id": "c",
+          "text": "Si f et f + g ont une limite en a, alors g aussi"
+        },
+        {
+          "id": "d",
+          "text": "Si f × g a une limite en a, alors f et g aussi"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Une distance à 0 qui tend vers 0 force f vers 0. g = (f + g) − f a une limite par les opérations. Contre-exemple aux deux autres : f qui vaut −2 à gauche et 2 à droite (et g = f).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie près de 2, sauf en 2, et le quotient (f(x) − 5)/(x − 2) a pour limite 3 en 2. Calcule la limite en 2 de (f(x)² − 25)/(x − 2).",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "f(x) = 5 + (x − 2) × (f(x) − 5)/(x − 2) tend vers 5 + 0 × 3 = 5. Puis le quotient vaut (f(x) − 5)/(x − 2) × (f(x) + 5), qui tend vers 3 × 10 = 30.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sous la ligne en escalier et au-dessus de l'axe des abscisses, on colorie la région comprise entre les abscisses 0 et x, avec 0 < x ≤ 5. a(x) est son aire et p(x) son périmètre. Que se passe-t-il en 3 ?\n<svg viewBox=\"0 0 300 236\"><title>Profil en escalier : hauteur 2 jusqu'à x = 3, puis hauteur 5</title><line x1=\"24.0\" y1=\"214.0\" x2=\"24.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"214.0\" x2=\"56.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"88.0\" y1=\"214.0\" x2=\"88.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"214.0\" x2=\"120.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"152.0\" y1=\"214.0\" x2=\"152.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"184.0\" y1=\"214.0\" x2=\"184.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"216.0\" y1=\"214.0\" x2=\"216.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"214.0\" x2=\"216.0\" y2=\"214.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"182.0\" x2=\"216.0\" y2=\"182.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"150.0\" x2=\"216.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"118.0\" x2=\"216.0\" y2=\"118.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"86.0\" x2=\"216.0\" y2=\"86.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"54.0\" x2=\"216.0\" y2=\"54.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"22.0\" x2=\"216.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"24.0\" y1=\"214.0\" x2=\"221.0\" y2=\"214.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"214.0\" x2=\"24.0\" y2=\"17.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"225.0,214.0 216.0,210.0 216.0,218.0\" fill=\"#0f172a\"/><polygon points=\"24.0,13.0 20.0,22.0 28.0,22.0\" fill=\"#0f172a\"/><polyline points=\"24.0,150.0 120.0,150.0 120.0,54.0 184.0,54.0 184.0,214.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120.0\" y=\"229.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"184.0\" y=\"229.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"13.0\" y=\"154.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"13.0\" y=\"58.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"15.0\" y=\"229.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"225.0\" y=\"206.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"35.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "a est continue en 3, p ne l'est pas"
+        },
+        {
+          "id": "b",
+          "text": "p est continue en 3, a ne l'est pas"
+        },
+        {
+          "id": "c",
+          "text": "a et p sont toutes deux continues en 3"
+        },
+        {
+          "id": "d",
+          "text": "ni a ni p n'est continue en 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a(x) = 2x puis 5x − 9 : les deux limites en 3 valent 6. p(x) = 2x + 4 pour x ≤ 3, et 2x + 10 pour x > 3 : 10 d'un côté, 16 de l'autre.",
+      "difficulty": 3
+    }
+  ]
+}
