@@ -41,14 +41,14 @@ Que devient le pétrole entre le puits et ses utilisateurs ?
 </svg>
 :::
 
-Le pétrole est une **source d'énergie** pour l'industrie, les activités domestiques et le transport. Il n'est **pas renouvelable à l'échelle de la vie de l'Homme** : on doit le gérer de manière rationnelle, et l'on cherche à diversifier les sources d'énergie.
+Le pétrole est une **source d'énergie** pour l'industrie, les activités domestiques et le transport. Il n'est **pas renouvelable à l'échelle de la vie de l'Homme**, car sa formation demande des millions d'années : on doit le gérer de manière rationnelle, et l'on cherche à diversifier les sources d'énergie.
 
 ::: exemple Associer un besoin à un produit
 
 1. Un moteur de voiture demande un carburant : la raffinerie fournit les essences et le gasoil.
 2. Une cuisinière à bouteille brûle un gaz : propane ou butane.
 3. Des pièces qui frottent doivent être graissées : on emploie un lubrifiant.
-4. Aucun de ces produits ne sort tel quel du forage : tous passent par la raffinerie.
+4. Le brut, lui, ne peut servir à aucun de ces usages : il faut d'abord le transformer à la raffinerie.
 
 :::
 
@@ -91,7 +91,7 @@ Trois accidents fictifs déversent 4 000 t, 6 000 t et 2 000 t de pétrole. On a
 
 1. Additionner les masses : 4 000 + 6 000 + 2 000 = 12 000 t.
 2. Multiplier par la surface d'une tonne : 12 000 × 12 = 144 000 km².
-3. Conclure : même des accidents de quelques milliers de tonnes touchent de très grandes surfaces.
+3. Conclure : avec cette hypothèse, 12 000 t suffiraient à couvrir une très grande surface.
 
 :::
 
@@ -117,7 +117,7 @@ Des échantillons venus de gisements différents ne se ressemblent pas : l'un co
 Qu'ont-ils donc en commun pour porter le même nom ?
 
 ::: definition
-**Pétrole brut** — roche liquide d'odeur caractéristique, combustible, formée d'un mélange d'**hydrocarbures**, des composés riches en hydrogène et en carbone.
+**Pétrole brut** — roche liquide d'odeur caractéristique, combustible, formée d'un mélange d'**hydrocarbures**, des composés formés d'hydrogène et de carbone.
 :::
 
 ::: figure Après agitation puis repos, le pétrole reste au-dessus : il ne se dissout pas et il est moins dense que l'eau
@@ -251,8 +251,8 @@ Le pétrole a une **origine organique** : il provient de la matière organique d
 <text x="88" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">matière minérale</text>
 <text x="88" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(minéralisation)</text>
 <rect x="178" y="138" width="148" height="44" rx="6" fill="#fde68a" stroke="#0f172a" stroke-width="1.4"/>
-<text x="252" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">kérogène puis</text>
-<text x="252" y="171" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">hydrocarbures</text>
+<text x="252" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">matière en partie</text>
+<text x="252" y="171" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">conservée</text>
 </svg>
 :::
 
@@ -330,7 +330,7 @@ Que change cet enfoncement pour la matière emprisonnée ?
 
 Un bassin s'enfonce de 100 m par million d'années ; on suit une couche d'abord au fond, à 0 m.
 
-1. Après 5 millions d'années : 5 × 100 = 500 m. Elle est encore au-dessus de 1 km, le kérogène n'a pas donné de pétrole.
+1. Après 5 millions d'années : 5 × 100 = 500 m. Elle est à moins de 1 km de profondeur, le kérogène n'a pas donné de pétrole.
 2. Après 20 millions d'années : 20 × 100 = 2 000 m = 2 km. Elle est entre 1 et 3 km : pétrole liquide.
 3. Après 40 millions d'années : 4 000 m = 4 km. Elle est entre 3 et 4,5 km : gaz.
 
@@ -378,6 +378,7 @@ Où est-il passé, et qu'est-ce qui a pu le retenir ?
 <path d="M200.0 168.0 L200.0 87.0" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M200.0 82.0 L196.0 91.0 L204.0 91.0 Z" fill="#b91c1c"/>
 <path d="M250.0 168.0 L250.0 87.0" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M250.0 82.0 L246.0 91.0 L254.0 91.0 Z" fill="#b91c1c"/>
 <text x="294" y="98" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">arrêt ici</text>
+<text x="62" y="145" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">roche perméable</text>
 </svg>
 :::
 
@@ -447,28 +448,30 @@ Quelle disposition des roches le retient en un endroit ?
 ::: figure La faille a amené une argile imperméable en face du sable : le gaz et le pétrole ne passent pas
 <svg viewBox="0 0 340 240">
 <title>Coupe d'une faille : l'argile du bloc abaissé arrive en face du sable à gaz et à pétrole</title>
-<path d="M10.0 10.0 L210.0 10.0 L210.0 27.0 L10.0 87.0 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M10.0 87.0 L210.0 27.0 L210.0 87.0 L10.0 147.0 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M10.0 147.0 L210.0 87.0 L210.0 137.0 L10.0 197.0 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M10.0 197.0 L210.0 137.0 L210.0 230.0 L10.0 230.0 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M157.0 102.9 L158.0 102.6 L159.0 102.3 L160.0 102.0 L161.0 101.7 L162.0 101.4 L163.0 101.1 L164.0 100.8 L165.0 100.5 L166.0 100.2 L167.0 99.9 L168.0 99.6 L169.0 99.3 L170.0 99.0 L171.0 98.7 L172.0 98.4 L173.0 98.1 L174.0 97.8 L175.0 97.5 L176.0 97.2 L177.0 96.9 L178.0 96.6 L179.0 96.3 L180.0 96.0 L181.0 95.7 L182.0 95.4 L183.0 95.1 L184.0 94.8 L185.0 94.5 L186.0 94.2 L187.0 93.9 L188.0 93.6 L189.0 93.3 L190.0 93.0 L191.0 92.7 L192.0 92.4 L193.0 92.1 L194.0 91.8 L195.0 91.5 L196.0 91.2 L197.0 90.9 L198.0 90.6 L199.0 90.3 L200.0 90.0 L201.0 89.7 L202.0 89.4 L203.0 89.1 L204.0 88.8 L205.0 88.5 L206.0 88.2 L207.0 87.9 L208.0 87.6 L209.0 87.3 L210.0 87.0 L210.0 103.0 L209.0 103.0 L208.0 103.0 L207.0 103.0 L206.0 103.0 L205.0 103.0 L204.0 103.0 L203.0 103.0 L202.0 103.0 L201.0 103.0 L200.0 103.0 L199.0 103.0 L198.0 103.0 L197.0 103.0 L196.0 103.0 L195.0 103.0 L194.0 103.0 L193.0 103.0 L192.0 103.0 L191.0 103.0 L190.0 103.0 L189.0 103.0 L188.0 103.0 L187.0 103.0 L186.0 103.0 L185.0 103.0 L184.0 103.0 L183.0 103.0 L182.0 103.0 L181.0 103.0 L180.0 103.0 L179.0 103.0 L178.0 103.0 L177.0 103.0 L176.0 103.0 L175.0 103.0 L174.0 103.0 L173.0 103.0 L172.0 103.0 L171.0 103.0 L170.0 103.0 L169.0 103.0 L168.0 103.0 L167.0 103.0 L166.0 103.0 L165.0 103.0 L164.0 103.0 L163.0 103.0 L162.0 103.0 L161.0 103.0 L160.0 103.0 L159.0 103.0 L158.0 103.0 L157.0 103.0 Z" fill="#fef9c3" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
-<path d="M94.0 121.8 L95.0 121.5 L96.0 121.2 L97.0 120.9 L98.0 120.6 L99.0 120.3 L100.0 120.0 L101.0 119.7 L102.0 119.4 L103.0 119.1 L104.0 118.8 L105.0 118.5 L106.0 118.2 L107.0 117.9 L108.0 117.6 L109.0 117.3 L110.0 117.0 L111.0 116.7 L112.0 116.4 L113.0 116.1 L114.0 115.8 L115.0 115.5 L116.0 115.2 L117.0 114.9 L118.0 114.6 L119.0 114.3 L120.0 114.0 L121.0 113.7 L122.0 113.4 L123.0 113.1 L124.0 112.8 L125.0 112.5 L126.0 112.2 L127.0 111.9 L128.0 111.6 L129.0 111.3 L130.0 111.0 L131.0 110.7 L132.0 110.4 L133.0 110.1 L134.0 109.8 L135.0 109.5 L136.0 109.2 L137.0 108.9 L138.0 108.6 L139.0 108.3 L140.0 108.0 L141.0 107.7 L142.0 107.4 L143.0 107.1 L144.0 106.8 L145.0 106.5 L146.0 106.2 L147.0 105.9 L148.0 105.6 L149.0 105.3 L150.0 105.0 L151.0 104.7 L152.0 104.4 L153.0 104.1 L154.0 103.8 L155.0 103.5 L156.0 103.2 L157.0 103.0 L158.0 103.0 L159.0 103.0 L160.0 103.0 L161.0 103.0 L162.0 103.0 L163.0 103.0 L164.0 103.0 L165.0 103.0 L166.0 103.0 L167.0 103.0 L168.0 103.0 L169.0 103.0 L170.0 103.0 L171.0 103.0 L172.0 103.0 L173.0 103.0 L174.0 103.0 L175.0 103.0 L176.0 103.0 L177.0 103.0 L178.0 103.0 L179.0 103.0 L180.0 103.0 L181.0 103.0 L182.0 103.0 L183.0 103.0 L184.0 103.0 L185.0 103.0 L186.0 103.0 L187.0 103.0 L188.0 103.0 L189.0 103.0 L190.0 103.0 L191.0 103.0 L192.0 103.0 L193.0 103.0 L194.0 103.0 L195.0 103.0 L196.0 103.0 L197.0 103.0 L198.0 103.0 L199.0 103.0 L200.0 103.0 L201.0 103.0 L202.0 103.0 L203.0 103.0 L204.0 103.0 L205.0 103.0 L206.0 103.0 L207.0 103.0 L208.0 103.0 L209.0 103.0 L210.0 103.0 L210.0 122.0 L209.0 122.0 L208.0 122.0 L207.0 122.0 L206.0 122.0 L205.0 122.0 L204.0 122.0 L203.0 122.0 L202.0 122.0 L201.0 122.0 L200.0 122.0 L199.0 122.0 L198.0 122.0 L197.0 122.0 L196.0 122.0 L195.0 122.0 L194.0 122.0 L193.0 122.0 L192.0 122.0 L191.0 122.0 L190.0 122.0 L189.0 122.0 L188.0 122.0 L187.0 122.0 L186.0 122.0 L185.0 122.0 L184.0 122.0 L183.0 122.0 L182.0 122.0 L181.0 122.0 L180.0 122.0 L179.0 122.0 L178.0 122.0 L177.0 122.0 L176.0 122.0 L175.0 122.0 L174.0 122.0 L173.0 122.0 L172.0 122.0 L171.0 122.0 L170.0 122.0 L169.0 122.0 L168.0 122.0 L167.0 122.0 L166.0 122.0 L165.0 122.0 L164.0 122.0 L163.0 122.0 L162.0 122.0 L161.0 122.0 L160.0 122.0 L159.0 122.0 L158.0 122.0 L157.0 122.0 L156.0 122.0 L155.0 122.0 L154.0 122.0 L153.0 122.0 L152.0 122.0 L151.0 122.0 L150.0 122.0 L149.0 122.0 L148.0 122.0 L147.0 122.0 L146.0 122.0 L145.0 122.0 L144.0 122.0 L143.0 122.0 L142.0 122.0 L141.0 122.0 L140.0 122.0 L139.0 122.0 L138.0 122.0 L137.0 122.0 L136.0 122.0 L135.0 122.0 L134.0 122.0 L133.0 122.0 L132.0 122.0 L131.0 122.0 L130.0 122.0 L129.0 122.0 L128.0 122.0 L127.0 122.0 L126.0 122.0 L125.0 122.0 L124.0 122.0 L123.0 122.0 L122.0 122.0 L121.0 122.0 L120.0 122.0 L119.0 122.0 L118.0 122.0 L117.0 122.0 L116.0 122.0 L115.0 122.0 L114.0 122.0 L113.0 122.0 L112.0 122.0 L111.0 122.0 L110.0 122.0 L109.0 122.0 L108.0 122.0 L107.0 122.0 L106.0 122.0 L105.0 122.0 L104.0 122.0 L103.0 122.0 L102.0 122.0 L101.0 122.0 L100.0 122.0 L99.0 122.0 L98.0 122.0 L97.0 122.0 L96.0 122.0 L95.0 122.0 L94.0 122.0 Z" fill="#f87171" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
-<path d="M10.0 147.0 L11.0 146.7 L12.0 146.4 L13.0 146.1 L14.0 145.8 L15.0 145.5 L16.0 145.2 L17.0 144.9 L18.0 144.6 L19.0 144.3 L20.0 144.0 L21.0 143.7 L22.0 143.4 L23.0 143.1 L24.0 142.8 L25.0 142.5 L26.0 142.2 L27.0 141.9 L28.0 141.6 L29.0 141.3 L30.0 141.0 L31.0 140.7 L32.0 140.4 L33.0 140.1 L34.0 139.8 L35.0 139.5 L36.0 139.2 L37.0 138.9 L38.0 138.6 L39.0 138.3 L40.0 138.0 L41.0 137.7 L42.0 137.4 L43.0 137.1 L44.0 136.8 L45.0 136.5 L46.0 136.2 L47.0 135.9 L48.0 135.6 L49.0 135.3 L50.0 135.0 L51.0 134.7 L52.0 134.4 L53.0 134.1 L54.0 133.8 L55.0 133.5 L56.0 133.2 L57.0 132.9 L58.0 132.6 L59.0 132.3 L60.0 132.0 L61.0 131.7 L62.0 131.4 L63.0 131.1 L64.0 130.8 L65.0 130.5 L66.0 130.2 L67.0 129.9 L68.0 129.6 L69.0 129.3 L70.0 129.0 L71.0 128.7 L72.0 128.4 L73.0 128.1 L74.0 127.8 L75.0 127.5 L76.0 127.2 L77.0 126.9 L78.0 126.6 L79.0 126.3 L80.0 126.0 L81.0 125.7 L82.0 125.4 L83.0 125.1 L84.0 124.8 L85.0 124.5 L86.0 124.2 L87.0 123.9 L88.0 123.6 L89.0 123.3 L90.0 123.0 L91.0 122.7 L92.0 122.4 L93.0 122.1 L94.0 122.0 L95.0 122.0 L96.0 122.0 L97.0 122.0 L98.0 122.0 L99.0 122.0 L100.0 122.0 L101.0 122.0 L102.0 122.0 L103.0 122.0 L104.0 122.0 L105.0 122.0 L106.0 122.0 L107.0 122.0 L108.0 122.0 L109.0 122.0 L110.0 122.0 L111.0 122.0 L112.0 122.0 L113.0 122.0 L114.0 122.0 L115.0 122.0 L116.0 122.0 L117.0 122.0 L118.0 122.0 L119.0 122.0 L120.0 122.0 L121.0 122.0 L122.0 122.0 L123.0 122.0 L124.0 122.0 L125.0 122.0 L126.0 122.0 L127.0 122.0 L128.0 122.0 L129.0 122.0 L130.0 122.0 L131.0 122.0 L132.0 122.0 L133.0 122.0 L134.0 122.0 L135.0 122.0 L136.0 122.0 L137.0 122.0 L138.0 122.0 L139.0 122.0 L140.0 122.0 L141.0 122.0 L142.0 122.0 L143.0 122.0 L144.0 122.0 L145.0 122.0 L146.0 122.0 L147.0 122.0 L148.0 122.0 L149.0 122.0 L150.0 122.0 L151.0 122.0 L152.0 122.0 L153.0 122.0 L154.0 122.0 L155.0 122.0 L156.0 122.0 L157.0 122.0 L158.0 122.0 L159.0 122.0 L160.0 122.0 L161.0 122.0 L162.0 122.0 L163.0 122.0 L164.0 122.0 L165.0 122.0 L166.0 122.0 L167.0 122.0 L168.0 122.0 L169.0 122.0 L170.0 122.0 L171.0 122.0 L172.0 122.0 L173.0 122.0 L174.0 122.0 L175.0 122.0 L176.0 122.0 L177.0 122.0 L178.0 122.0 L179.0 122.0 L180.0 122.0 L181.0 122.0 L182.0 122.0 L183.0 122.0 L184.0 122.0 L185.0 122.0 L186.0 122.0 L187.0 122.0 L188.0 122.0 L189.0 122.0 L190.0 122.0 L191.0 122.0 L192.0 122.0 L193.0 122.0 L194.0 122.0 L195.0 122.0 L196.0 122.0 L197.0 122.0 L198.0 122.0 L199.0 122.0 L200.0 122.0 L201.0 122.0 L202.0 122.0 L203.0 122.0 L204.0 122.0 L205.0 122.0 L206.0 122.0 L207.0 122.0 L208.0 122.0 L209.0 122.0 L210.0 122.0 L210.0 137.0 L209.0 137.3 L208.0 137.6 L207.0 137.9 L206.0 138.2 L205.0 138.5 L204.0 138.8 L203.0 139.1 L202.0 139.4 L201.0 139.7 L200.0 140.0 L199.0 140.3 L198.0 140.6 L197.0 140.9 L196.0 141.2 L195.0 141.5 L194.0 141.8 L193.0 142.1 L192.0 142.4 L191.0 142.7 L190.0 143.0 L189.0 143.3 L188.0 143.6 L187.0 143.9 L186.0 144.2 L185.0 144.5 L184.0 144.8 L183.0 145.1 L182.0 145.4 L181.0 145.7 L180.0 146.0 L179.0 146.3 L178.0 146.6 L177.0 146.9 L176.0 147.2 L175.0 147.5 L174.0 147.8 L173.0 148.1 L172.0 148.4 L171.0 148.7 L170.0 149.0 L169.0 149.3 L168.0 149.6 L167.0 149.9 L166.0 150.2 L165.0 150.5 L164.0 150.8 L163.0 151.1 L162.0 151.4 L161.0 151.7 L160.0 152.0 L159.0 152.3 L158.0 152.6 L157.0 152.9 L156.0 153.2 L155.0 153.5 L154.0 153.8 L153.0 154.1 L152.0 154.4 L151.0 154.7 L150.0 155.0 L149.0 155.3 L148.0 155.6 L147.0 155.9 L146.0 156.2 L145.0 156.5 L144.0 156.8 L143.0 157.1 L142.0 157.4 L141.0 157.7 L140.0 158.0 L139.0 158.3 L138.0 158.6 L137.0 158.9 L136.0 159.2 L135.0 159.5 L134.0 159.8 L133.0 160.1 L132.0 160.4 L131.0 160.7 L130.0 161.0 L129.0 161.3 L128.0 161.6 L127.0 161.9 L126.0 162.2 L125.0 162.5 L124.0 162.8 L123.0 163.1 L122.0 163.4 L121.0 163.7 L120.0 164.0 L119.0 164.3 L118.0 164.6 L117.0 164.9 L116.0 165.2 L115.0 165.5 L114.0 165.8 L113.0 166.1 L112.0 166.4 L111.0 166.7 L110.0 167.0 L109.0 167.3 L108.0 167.6 L107.0 167.9 L106.0 168.2 L105.0 168.5 L104.0 168.8 L103.0 169.1 L102.0 169.4 L101.0 169.7 L100.0 170.0 L99.0 170.3 L98.0 170.6 L97.0 170.9 L96.0 171.2 L95.0 171.5 L94.0 171.8 L93.0 172.1 L92.0 172.4 L91.0 172.7 L90.0 173.0 L89.0 173.3 L88.0 173.6 L87.0 173.9 L86.0 174.2 L85.0 174.5 L84.0 174.8 L83.0 175.1 L82.0 175.4 L81.0 175.7 L80.0 176.0 L79.0 176.3 L78.0 176.6 L77.0 176.9 L76.0 177.2 L75.0 177.5 L74.0 177.8 L73.0 178.1 L72.0 178.4 L71.0 178.7 L70.0 179.0 L69.0 179.3 L68.0 179.6 L67.0 179.9 L66.0 180.2 L65.0 180.5 L64.0 180.8 L63.0 181.1 L62.0 181.4 L61.0 181.7 L60.0 182.0 L59.0 182.3 L58.0 182.6 L57.0 182.9 L56.0 183.2 L55.0 183.5 L54.0 183.8 L53.0 184.1 L52.0 184.4 L51.0 184.7 L50.0 185.0 L49.0 185.3 L48.0 185.6 L47.0 185.9 L46.0 186.2 L45.0 186.5 L44.0 186.8 L43.0 187.1 L42.0 187.4 L41.0 187.7 L40.0 188.0 L39.0 188.3 L38.0 188.6 L37.0 188.9 L36.0 189.2 L35.0 189.5 L34.0 189.8 L33.0 190.1 L32.0 190.4 L31.0 190.7 L30.0 191.0 L29.0 191.3 L28.0 191.6 L27.0 191.9 L26.0 192.2 L25.0 192.5 L24.0 192.8 L23.0 193.1 L22.0 193.4 L21.0 193.7 L20.0 194.0 L19.0 194.3 L18.0 194.6 L17.0 194.9 L16.0 195.2 L15.0 195.5 L14.0 195.8 L13.0 196.1 L12.0 196.4 L11.0 196.7 L10.0 197.0 Z" fill="#7dd3fc" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
-<path d="M210.0 10.0 L330.0 10.0 L330.0 46.0 L210.0 82.0 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M210.0 82.0 L330.0 46.0 L330.0 106.0 L210.0 142.0 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M210.0 142.0 L330.0 106.0 L330.0 156.0 L210.0 192.0 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M210.0 192.0 L330.0 156.0 L330.0 230.0 L210.0 230.0 Z" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M210.0 8.0 L210.0 232.0" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M10 10 L210 10 L210 27 L10 87 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M10 87 L210 27 L210 87 L10 147 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M10 147 L210 87 L210 137 L10 197 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M10 197 L210 137 L210 230 L10 230 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M156.7 103 L210 87 L210 103 Z" fill="#fef9c3" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M93.3 122 L156.7 103 L210 103 L210 122 Z" fill="#f87171" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M10 147 L93.3 122 L210 122 L210 137 L10 197 Z" fill="#7dd3fc" stroke="#0f172a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M210 10 L330 10 L330 46 L210 82 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M210 82 L330 46 L330 106 L210 142 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M210 142 L330 106 L330 156 L210 192 Z" fill="#fde68a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M210 192 L330 156 L330 230 L210 230 Z" fill="#d6d3d1" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M210 8 L210 232" fill="none" stroke="#b91c1c" stroke-width="3"/>
 <text x="60" y="35" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sable</text>
 <text x="60" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">argile</text>
-<text x="196" y="99" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz</text>
-<text x="172" y="119" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pétrole</text>
-<text x="48" y="161" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau salée</text>
 <text x="100" y="208" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">argile</text>
+<text x="270" y="40" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sable</text>
 <text x="270" y="98" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">argile</text>
 <text x="270" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sable</text>
-<text x="270" y="208" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">calcaire</text>
-<text x="203" y="20" text-anchor="end" font-size="10" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">faille</text>
+<text x="270" y="208" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">argile</text>
+<text x="190" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">faille</text>
+<text x="196" y="100" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz</text>
+<text x="172" y="116" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pétrole</text>
+<text x="130" y="140" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau salée</text>
+<text x="40" y="170" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sable</text>
 </svg>
 :::
 
@@ -500,3 +503,5 @@ Non : la structure est là, mais la roche couverture manque, et le pétrole peut
 ::: retenir
 Roche magasin + couverture imperméable + structure (anticlinal ou faille) : gaz en haut, pétrole au milieu, eau salée en bas.
 :::
+
+> 🏆 Chapitre franchi : tu sais suivre le pétrole de l'algue au piège, et juger où forer. Prochaine étape : les êtres vivants et leur milieu, avec la notion d'écosystème.
