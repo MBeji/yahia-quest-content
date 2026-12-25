@@ -40,7 +40,7 @@ Pour noter l'effet d'une relation, on écrit **+** (favorable), **−** (défavo
 :::
 
 ::: propriete
-Prédation et parasitisme profitent à un seul des deux (**+**) et nuisent à l'autre (**−**). La relation n'est **obligatoire** que pour celui qui profite : séparés, la proie et l'hôte ne subissent plus rien. La prédation maintient aussi une population de proies saine, en éliminant les proies blessées ou malades. Les prédateurs faibles, eux, manquent de nourriture.
+Prédation et parasitisme profitent à un seul des deux (**+**) et nuisent à l'autre (**−**). La relation n'est **obligatoire** que pour celui qui profite : séparés, la proie et l'hôte ne subissent plus rien. La prédation maintient aussi une population de proies saine, en éliminant les proies blessées ou malades. Les prédateurs faibles sont éliminés à leur tour, par manque de nourriture.
 :::
 
 ::: verifie À toi : la coccinelle
@@ -84,7 +84,7 @@ Les deux flèches de la figure vont en sens opposés : c'est la marque d'un éch
 :::
 
 ::: propriete
-La symbiose note **+** et **+** quand les deux sont réunis. Séparés, ils sont en général désavantagés : **−** et **−**. La dépendance n'est pas toujours totale : elle varie avec les espèces et le milieu. L'association permet de vivre dans des milieux que l'un des partenaires n'aurait pas tolérés seul, par exemple un sol pauvre en azote pour la fève.
+La symbiose note **+** et **+** quand les deux sont réunis. Séparés, ils sont en général désavantagés : **−** et **−**. Le mot « obligatoire » est à nuancer : la dépendance n'est pas toujours totale, elle varie avec les espèces et le milieu. L'association permet de vivre dans des milieux que l'un des partenaires n'aurait pas tolérés seul, par exemple un sol pauvre en azote pour la fève.
 :::
 
 ::: verifie À toi : la brebis
