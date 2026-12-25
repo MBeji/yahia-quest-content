@@ -2,7 +2,9 @@
 
 > 💡 "Fourteen lines, one question at the start, and an answer that is still being read."
 
-This is **Arts Session 5**, for the Arts section (p. 182-183). You read a poem by **William Shakespeare**, the Bard, with a **paraphrase** in modern English beside it. You will say what it is about, understand its old words, follow its argument, find its rhymes and define a **sonnet**.
+This is **Arts Session 5**, for the Arts section (p. 182-183). You read a poem by **William Shakespeare**, the Bard, with a **paraphrase** in modern English beside it. You will say what it is about, understand its old words, follow its argument, find its rhymes and define a **sonnet**. The quotations from his plays announced in the title are on page 184: you read them in _Check Your Punctuation_.
+
+> 🗡️ Already in your bag: _thou_ and _thee_ (_Check Your Punctuation_), the quatrain and the rhyme letters (_Art Shows_), the couplet (_The Daffodils_), the paraphrase (_Exploring a Song_). A **rhyme scheme** is the list of those letters.
 
 ## 🎯 1. What the sonnet is about
 
@@ -21,10 +23,10 @@ The **subject** of a poem is what it speaks about as a whole. Its **purpose** is
 
 :::
 
-The session offers three subjects. The teacher's book chooses **c**: _the power of love to immortalize poetry and the subject of that poetry_ — the poem lives, and so does the person it speaks of. **To immortalize** is to make someone or something live for ever. For the purpose, it chooses: **to express the poet's profound feelings**.
+The session offers three subjects: **a** the joy and beauty of love, **b** nature compared with love, **c** _the power of love to immortalize poetry and the subject of that poetry_. The teacher's book chooses **c**, the only one that includes the ending: love inspires the poem, the poem lasts, and the person it speaks of lasts with it. **To immortalize** is to make someone or something live for ever. For the purpose, it chooses **to express the poet's profound feelings** (**profound** = deep). Describing summer is not the aim, since summer is only the comparison. The role of poetry does appear, in the couplet, but it serves the feeling: the poet praises his verse because it keeps the loved one alive.
 
 ::: piege Stopping at the first line
-"It describes summer and its beauty." It tempts you because summer fills the first eight lines. But summer is there to be **beaten**: the loved one is more lovely. Judge the whole poem, not its opening.
+"It describes summer and its beauty." It tempts you because summer is present in most of the first eight lines. But summer is there to be **beaten**: the loved one is more lovely. Judge the whole poem, not its opening.
 :::
 
 ::: verifie
@@ -54,14 +56,14 @@ How do you read English written about four hundred years ago?
 | **thee**                          | you                    | the object: after a verb or _to_    |
 | **thy**                           | your                   | before a noun                       |
 | **thou art**                      | you are                | verb used with _thou_               |
-| **thou owest, growest, wander'st** | you possess, grow, wander | _-est_ or _-st_ goes with _thou_ |
+| **thou owest, growest, wander'st** | you possess, grow, wander | **-est** or **-st** goes with _thou_ |
 | **hath**                          | has                    | with _he, she, it_                  |
 | **dimm'd, untrimm'd**             | dimmed, untrimmed      | the apostrophe replaces the _e_     |
 
 ::: exemple Modernise "Nor lose possession of that fair thou owest"
 
 1. **thou** → _you_, because it does the action.
-2. **owest** → _possess_, because here _owe_ means **own**, and _-est_ only marks _thou_.
+2. **owest** → _possess_, because here _owe_ means **own**, and **-est** only marks _thou_.
 3. **fair** → _beauty_, because it follows _that_ and works as a noun.
 4. Result: _Nor will you lose the beauty that you have._
 
@@ -88,16 +90,13 @@ thou = you (subject) · thee = you (object) · thy = your · art = are · hath =
 "You are like a day in June." Is that the best a poet can say?
 What does this poet find wrong with the comparison?
 
-> _Shall I compare thee to a summer's day?_
-> _Thou art more lovely and more temperate:_
-> _Rough winds do shake the darling buds of May,_
-> _And summer's lease hath all too short a date:_
+> _Shall I compare thee to a summer's day?_ / _Thou art more lovely and more temperate:_ / _Rough winds do shake the darling buds of May,_ / _And summer's lease hath all too short a date:_
 
 ::: definition
 A **comparison** puts two things side by side to show how they are alike or different.
 :::
 
-**Temperate** means mild, never too much; the book's paraphrase says _delightful_. A **lease** is a loan for a fixed time: summer is only lent to us, and its **date**, its term, ends too soon.
+**Temperate** means mild, never too much; the book's paraphrase says _delightful_. A **lease** is an agreement to use something for a fixed time: summer is only ours for a while, and its **date**, its end, comes too soon.
 
 ::: exemple Read the four lines
 
@@ -128,10 +127,7 @@ Quatrain 1: the loved one is lovelier and milder than summer, which is rough and
 At noon the sun burns; an hour later a cloud hides it.
 If even the sun is not always perfect, what can stay beautiful?
 
-> _Sometime too hot the eye of heaven shines,_
-> _And often is his gold complexion dimm'd;_
-> _And every fair from fair sometime declines,_
-> _By chance or nature's changing course; untrimm'd_
+> _Sometime too hot the eye of heaven shines,_ / _And often is his gold complexion dimm'd;_ / _And every fair from fair sometime declines,_ / _By chance or nature's changing course; untrimm'd_
 
 ::: definition
 An **image** says one thing through the picture of another. **The eye of heaven** is an image for the sun.
@@ -168,10 +164,7 @@ Quatrain 2: the sun is too hot or hidden, and all beauty declines.
 So far, everything fades. Then line 9 begins with **But**.
 What can escape a law that spares nothing?
 
-> _But thy eternal summer shall not fade,_
-> _Nor lose possession of that fair thou owest;_
-> _Nor shall Death brag thou wander'st in his shade,_
-> _When in eternal lines to time thou growest:_
+> _But thy eternal summer shall not fade_ / _Nor lose possession of that fair thou owest;_ / _Nor shall Death brag thou wander'st in his shade,_ / _When in eternal lines to time thou growest:_
 
 ::: definition
 The **turn** is the point where a poem changes direction.
@@ -209,8 +202,7 @@ Death, spoken of as a person; his shade is the darkness of the dead.
 A song is alive as long as someone sings it.
 How long will this poem keep its promise?
 
-> _So long as men can breathe or eyes can see,_
-> _So long lives this, and this gives life to thee._
+> _So long as men can breathe or eyes can see,_ / _So long lives this and this gives life to thee._
 
 ::: definition
 A **couplet** is two lines that follow each other and usually rhyme.
@@ -228,7 +220,7 @@ A **couplet** is two lines that follow each other and usually rhyme.
 "This" is not _this life_ or _this summer_. It is **this poem**, the only thing that can give life by being read.
 :::
 
-The book's summary of the sonnet chooses, in turn: the quatrains **are** of a **parallel** structure; the hope comes in the **final** couplet; it lasts **as long as** mankind exists; **thus** the muse is immortal. A **muse** is the person who inspires a poet, and **thus** introduces a result.
+The book's summary of the sonnet chooses, in turn: the quatrains **are** of a **parallel** structure (the same shape, see section 7); the hope comes in the **final** couplet; it lasts **as long as** mankind exists; **thus** the muse is immortal. A **muse** is the person who inspires a poet, and **thus** introduces a result.
 
 ::: verifie
 Why does the summary write "thus" and not "however" before "ensuring the immortality of his muse"?
@@ -297,7 +289,7 @@ To **paraphrase** is to say the same meaning in your own words.
 ::: exemple Paraphrase lines 3 and 4
 
 1. **Old forms first**: _do shake_ = shake, _hath_ = has.
-2. **Images next**: _darling buds_ = much loved young flowers; _lease_ = the time lent.
+2. **Images next**: _darling buds_ = much loved young flowers; _lease_ = the time allowed.
 3. **Order last**: _Strong winds damage the flowers we love in May, and summer is over much too soon._
 
 :::
