@@ -108,3 +108,7 @@ Aucun.
 - **18/05 Q2 et 18/11 Q2** : quelques citations figurent déjà dans les cours 17 et 18, mais la tâche diffère.
 - **Pages non imprimées** : les missions de 16 et 18 n'affichent pas « (ص N) », comme une partie des autres chapitres. Le brief ne l'exige pas dans l'énoncé, je n'ai rien ajouté.
 - **Chapitres 13-14** : comparés par recherche de citations seulement, sans lecture intégrale. Aucun recoupement.
+
+## Seconde résolution (session)
+
+L'auditeur avait les clés sous les yeux pour 16/05 à 16/08 et 18/05 à 18/08. La session a donc résolu ces 8 missions sans voir la clé, après correction. Toutes les réponses concordent sauf 18/06 Q5 : l'option b (« هذه الأوتادُ تربطنا إلى الأرض », dite de ses jambes) reportait l'entrave sur le corps et se défendait. Elle est remplacée par « لا أريد العودة إلى الأرض ».
