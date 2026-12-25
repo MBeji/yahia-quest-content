@@ -35,7 +35,7 @@ En-tête imprimé : الجمهورية التونسية، وزارة الترب�
 
 إيمانوال كانط : تأسيس ميتافيزيقا الأخلاق
 
-الأسئلة انطلاقا من النصّ :
+أجب عن الأسئلة التالية انطلاقا من النص :
 
 1. صغ الإشكالية التي يعالجها الكاتب في هذا النص. (نقطتان)
 2. اُذكر حجّتين من بين الحجج التي دحض بها الكاتب فكرة تأسيس الأخلاقيّة على " مبدأ السعادة الشخصيّة ". (نقطتان)
@@ -55,6 +55,7 @@ En-tête imprimé : الجمهورية التونسية، وزارة الترب�
 
 ## Notes de lecture
 
+- Le texte est imprimé entre « et » ; les guillemets ne sont pas repris ici.
 - Page entièrement lisible, aucun mot douteux.
 - « الانسان » (sans hamza) est imprimé une fois. Les deux passages en gras le sont sur la page.
 - محاور : التمرين 1 → ch.03 ; التمرين 2 → ch.02 ; النصّ → ch.05 ; السؤال 1 → ch.02 ; السؤال 2 → ch.04.

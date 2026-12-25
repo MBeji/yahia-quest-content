@@ -37,7 +37,7 @@ En-tête imprimé : الجمهورية التونسية، وزارة الترب�
 
 سبينوزا–كتاب السياسة
 
-الأسئلة انطلاقا من النصّ :
+أنجز المهام التالية انطلاقا من النص :
 
 1. حددّ إشكاليّة النصّ (نقطتان).
 2. استخرج من النصّ حجّة تُثبت علاقة التلازم بين الطاعة والحريّة (نقطتان).
@@ -57,6 +57,7 @@ En-tête imprimé : الجمهورية التونسية، وزارة الترب�
 
 ## Notes de lecture
 
+- « أناسَ » [sic], transcrit « أناسٍ ».
 - Page entièrement lisible, aucun mot douteux.
 - Piège du texte : l'objection (« قد يُعترض علينا بالقول ») occupe trois phrases ; ce n'est pas la thèse de l'auteur, qui y répond ensuite.
 - « حددّ » [sic].
