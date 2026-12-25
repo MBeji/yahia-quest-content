@@ -1,0 +1,137 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Au-delà de l’horizon",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f, définie pour x ≠ 2, admet les asymptotes x = 2 et y = 3x − 1, avec f(x) = 3x − 1 + c/(x − 2). Elle passe par le point (3 ; 6). Que vaut f(4) ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "f(3) = 8 + c/1 = 6 donne c = −2. Alors f(4) = 11 − 2/2 = 10 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x + 1/(x − 2), pour x ≠ 2. À quoi est égal f(4 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)"
+        },
+        {
+          "id": "b",
+          "text": "2 − f(x)"
+        },
+        {
+          "id": "c",
+          "text": "4 − f(x)"
+        },
+        {
+          "id": "d",
+          "text": "−f(x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(4 − x) = 4 − x + 1/(2 − x) = 4 − (x + 1/(x − 2)) = 4 − f(x) ✓. Les points de la courbe d’abscisses x et 4 − x ont donc pour milieu (2 ; 2), le point où se coupent les asymptotes x = 2 et y = x : c’est un centre de symétrie. −f(x) perd le terme 4, 2 − f(x) n’en garde que la moitié, et f(x) supposerait la droite x = 2 axe de symétrie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche f(x) = (x³ + 2)/x par g(x) = x². Pour x > 0, quel est le plus petit réel B tel que x > B garantisse une erreur f(x) − g(x) inférieure à 0,001 ?",
+      "answerKey": {
+        "value": 2000
+      },
+      "explanation": "f(x) = x² + 2/x, donc l’erreur vaut 2/x. L’inégalité 2/x < 0,001 équivaut à x > 2000 : B = 2000 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ici f(x) est la racine d’un trinôme. De quelle droite sa courbe s’approche-t-elle quand x tend vers −∞ ?\nf(x) = √(x² + 6x + 10)",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 3",
+          "misconceptionTag": "math.num.racine-carre-sans-valeur-absolue"
+        },
+        {
+          "id": "b",
+          "text": "y = −x − 3"
+        },
+        {
+          "id": "c",
+          "text": "y = −x + 3"
+        },
+        {
+          "id": "d",
+          "text": "y = −x",
+          "misconceptionTag": "math.lim.oblique-ecart-non-nul"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² + 6x + 10 = (x + 3)² + 1, donc f(x) = √((x + 3)² + 1). En −∞, |x + 3| = −x − 3 et l’écart f(x) − (−x − 3) = 1/(f(x) − x − 3) tend vers 0 ✓. y = x + 3 prend √(u²) = u, −x + 3 se trompe de signe sur 3 et −x laisse un écart qui tend vers −3.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont vraies pour toute fonction f définie sur ℝ ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si lim +∞ f = 0, alors lim +∞ |f| = 0"
+        },
+        {
+          "id": "b",
+          "text": "Si f > 0 sur [1 ; +∞[, alors lim +∞ f = +∞"
+        },
+        {
+          "id": "c",
+          "text": "Si lim +∞ f = −∞, alors f(x) < 0 pour x assez grand"
+        },
+        {
+          "id": "d",
+          "text": "Si lim +∞ f = a, alors lim +∞ |f| = a"
+        },
+        {
+          "id": "e",
+          "text": "Si lim +∞ f = 2, alors lim −∞ f = 2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "|f| tend vers |0| = 0, et une fonction qui tend vers −∞ finit par passer sous 0 ✓. 1/x est positive mais tend vers 0 ; la fonction constante −1 montre que |f| tend vers |a| et non vers a ; une limite en +∞ ne dit rien de −∞.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En −∞, les deux termes de cette somme tirent en sens contraires. Vers quoi tend-elle ?\nf(x) = x + √(x² − 4x)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2"
+        },
+        {
+          "id": "b",
+          "text": "−∞"
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec le conjugué, f(x) = 4x/(x − √(x² − 4x)). Pour x < 0, √(x² − 4x) = −x√(1 − 4/x), donc f(x) = 4/(1 + √(1 − 4/x)), de limite 2 ✓. La valeur 0 ajoute −∞ et +∞ comme s’ils s’annulaient, −∞ ne garde que x et −2 perd un signe dans le conjugué.",
+      "difficulty": 3
+    }
+  ]
+}
