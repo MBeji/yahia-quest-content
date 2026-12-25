@@ -7,14 +7,11 @@
 > - **Manuel élève** (contenu/exemples/exercices) : `210402P00.pdf`
 >   (`cnp-officiel/manuels/secondaire/c4/eleve/`) — « كتاب الفلسفة — لتلاميذ السّنة الرّابعة من
 >   التّعليم الثانوي — الشّعب العلميّة ». **408 pages** (page PDF = page imprimée, **offset 0**).
->   **Pages lues** : p.1–6 (page de titre, copyright, التقديم, خارطة الكتاب, ouverture du محور 1),
->   **p.215–270 — le مبحث 2 en entier, à profondeur de génération**,
->   **p.271–402 — tout le محور 3 (مبحث 3.1 الدّولة et مبحث 3.2 الأخلاق), à profondeur de génération**,
->   p.404–408 (فهرس الكتاب intégral).
->   **Transcrit le** : 2026-08-04 → 2026-08-23. **Statut** : **`partielle` / profondeur `mixte`** —
->   ossature sur tout le programme, **profondeur de génération sur 3 chapitres sur 5** : le مبحث 2
->   et les deux مباحث du محور 3. ✅ Le محور 3 **a passé sa R-7 le 2026-08-23** (deux relectures
->   indépendantes en contexte vierge — 28 constats, tous corrigés ; voir §6).
+>   **Pages lues** : **les 408 pages** (p.1–408), à profondeur de génération pour les cinq مباحث.
+>   **Transcrit le** : 2026-08-04 → 2026-12-25. **Statut** : **`validee-r7` / profondeur `generation`** —
+>   les 5 chapitres sur 5. R-7 : مبحث 2 et محور 3 en août ; مبحث 1.1 (p.6–114, 109 pages sur 109,
+>   126 constats dont 30 substantiels) et مبحث 1.2 avec la p.403 (100 pages sur 100, 30 constats) le
+>   2026-12-25, par des relecteurs indépendants, tous corrigés (voir §6).
 >   **Langue d'enseignement** : `ar`. **gradeSlug porteur** : `bac-math`.
 >   **subject ids** attendus : `philosophie-bac-math`, `philosophie-bac-sciences-exp`,
 >   `philosophie-bac-eco-gestion`, `philosophie-bac-techniques`, `philosophie-bac-info`
@@ -190,13 +187,12 @@ titre « ما التوجّه في التفكير؟ », et la liste des concepts 
 > **نافذة مدخل** (p.7–14 : les trois وضعيّات استكشافيّة — غرامشي, أبيكتات, باسكال — et
 > الأبعاد الإشكاليّة), la **نافذة سندات** (p.15–74, les **29 سندات** un par un), la
 > **نافذة دعائم** (p.75–99 : 3 تحديدات مفهوميّة, 4 سياقات فكريّة, le بحث وتحقيق sur
-> مدرسة الظنّة), la **نافذة كيفيّات التفكير** (p.100–103), le **نصّ مطوّل de ديكارت** —
+> مدرسة الظّنة), la **نافذة كيفيّات التفكير** (p.100–103), le **نصّ مطوّل de ديكارت** —
 > *التأمّلات الميتافيزيقيّة*, التأمّل الثاني (p.104–112) — et les **11 مختصرات** (p.113–114).
 >
-> ⛔ **Ce مبحث n'est pourtant PAS encore générable** et ne figure pas dans
-> `chapitresGeneration` : **la R-7 n'est pas faite.** Transcrit ne veut pas dire vérifié — sur
-> ce manuel, trois R-7 ont trouvé une page entière manquante, six contresens par négation et
-> plusieurs détails inventés dans des tranches que leurs transcripteurs donnaient pour sûres.
+> ✅ **R-7 faite le 2026-12-25** : 109 pages sur 109 relues à l'image, 126 constats dont 30 substantiels
+> (négations inversées, sujets intervertis), tous corrigés — rapport
+> `FableEtudes/campagnes/philosophie-bac-sections/r7-mabhath-1-1.md`. Le chapitre est générable.
 > **Source** : manuel élève `210402` (كتاب الفلسفة — السّنة الرّابعة من التّعليم الثانوي —
 > الشّعب العلميّة, CNP).
 >
@@ -256,8 +252,8 @@ Aucune référence bibliographique (ni éditeur, ni page, ni ligne latine) n'acc
 ###### Page d'ouverture de la نافذة — p.7
 
 - **Titre de la نافذة (bandeau en haut à droite, sur deux lignes)** : **مدخل إلى** / **التفكير في المسألة**
-- **Illustration** : sculpture monochrome ocre — **un homme assis sur un rocher, penché en avant,
-  la main au menton** (posture du penseur), un outil/burin posé sur la pierre.
+- **Illustration** : sculpture monochrome ocre — **un homme assis dans un fauteuil taillé à même un
+  bloc de rocher, penché en avant, la main au menton** (posture du penseur).
 - **Encadré-citation (cadre rouge, colonne de droite) — verbatim** :
 > " من أنا؟ هل أعرف نفسي؟ وصلوا إلى القمر يفتحون صفحة جديدة في سفر التكوين الإنساني. سرت قليلا،
 > تعلّمت قليلا. امتلكت ثروة كالبحر، وأنا الآن واضع يديَّ على أرض يجري فيها الذهب أنهارا. حاولت أن
@@ -284,7 +280,7 @@ Aucune référence bibliographique complète, aucune ligne latine.
   texte ; (b) **image en couleurs** (profil de visage humain dessiné par des traits de lumière
   jaunes et rouges sur fond sombre), avec sa consigne propre.
 - **Consigne de l'image (verbatim)** :
-> ▲أتأمل هذه الصورة، أتأولها وأتثبّت إن كانت تعكس التساؤلات التي طرحها غرامشي.
+> ▲أتأمل هذه الصورة، أتأولها وأتتثّبت [sic] إن كانت تعكس التساؤلات التي طرحها غرامشي.
 
 **Thèse (reformulée)** : la question « qu'est-ce que l'homme ? » est la question première et
 fondamentale de la philosophie, mais elle **ne se laisse pas résoudre en cherchant une définition
@@ -339,9 +335,10 @@ bas à droite, **illisible** à 600 dpi). Aucune légende, aucun cartel imprimé
 **Thèse (reformulée)** : ce n'est pas le tyran qui enchaîne l'homme, ce sont **ses propres
 opinions**. Un homme libre par nature **ne peut être troublé ni empêché par un autre que par sa
 propre volonté** ; face à la menace « je vais t'enchaîner la jambe », celui qui donne du prix à sa
-jambe supplie, mais celui pour qui seule sa volonté a du prix répond : « enchaîne-la ». Le maître ne
-peut asservir que le corps : **l'esclave est celui qui prend son corps pour lui-même**, et le tyran
-qui croit posséder un homme ne possède que « ce cadavre qu'est mon corps ».
+jambe supplie, mais celui pour qui seule sa volonté a du prix répond : « enchaîne-la, si tu y vois une
+utilité ». Au tyran qui veut lui prouver qu'il est le maître, il oppose que **le dieu Zeus l'a laissé
+libre** et n'accepterait pas que son fils soit réduit en esclavage : le tyran n'est maître que de
+« ce cadavre qu'est mon corps » — « prends-le ».
 
 **Source imprimée (2 lignes)** :
 > **أبيكتات، محاورات، من كتاب " الرواقيون "**
@@ -401,8 +398,9 @@ qui croit posséder un homme ne possède que « ce cadavre qu'est mon corps ».
 - **Illustration** : **gravure** — portrait de Blaise Pascal en buste, longue chevelure, main
   repliée sous le menton (médaillon inséré dans le texte, p.12).
 
-**Thèse (reformulée)** : celui qui, à la fenêtre, regarde passer les gens **n'aime personne « pour
-lui-même »** — il ne pense pas à moi en propre. Aimer quelqu'un pour sa beauté n'est pas l'aimer
+**Thèse (reformulée)** : si je passe devant un homme posté à sa fenêtre pour regarder les passants, je
+**ne peux pas dire qu'il s'est mis là pour me voir** : il ne pense pas à moi en particulier. De même,
+aimer quelqu'un pour sa beauté n'est pas l'aimer
 vraiment, puisque la petite vérole, qui tue la beauté **sans** tuer la personne, mettrait fin à cet
 amour ; il en va de même si l'on m'aime pour la justesse de mon jugement ou la vivacité de ma
 mémoire, car **je peux perdre ces qualités sans me perdre moi-même**. Où est donc ce moi, **s'il
@@ -464,7 +462,7 @@ Page-atelier entièrement **à remplir par l'élève** (aucun contenu doctrinal 
 d'ouverture du محور (p.6) imprime `التّاريخ` et `اللاّوعي`. Variante de graphie interne au chapitre.
 
 **Tâche 3 (bandeau rose, n° 3)** :
-> أشتغل على الأسئلة: أوّلف بينها، أميّز بين مستويات طرحها وأصوغها في مشكلات فلسفية:
+> أشتغل على الأسئلة: أؤلّف بينها، أميّز بين مستويات طرحها وأصوغها في مشكلات فلسفية:
   → bloc vert de **3 lignes** numérotées 1 à 3.
   → bandeau orange :
 > أنتبه، في صياغة المشكلات، إلى التمفصل المنطقي بينها، راهنيّتها، وانهمامي بها…
@@ -529,7 +527,7 @@ perception et jugement des choses extérieures — **la conscience ne peut pas �
 l'animal**. Au sens strict, elle **n'appartient qu'à l'être qui prend son propre genre et sa propre
 essence pour objet** : l'animal est bien objet pour lui-même en tant qu'**individu** (d'où son
 sentiment de soi) mais **non** en tant qu'**espèce** — et c'est pourquoi la conscience lui manque.
-D'où : là où il y a conscience il y a science, et la science est conscience des espèces. L'animal
+D'où : là où il y a conscience il y a **capacité de science**, et la science est conscience des espèces. L'animal
 n'a qu'une vie **simple** (vie intérieure et vie extérieure ne font qu'un), l'homme a une vie
 **double** ; il pense, c'est-à-dire qu'il **s'adresse à autrui et se parle à lui-même**. L'animal ne
 peut accomplir aucune fonction générique sans un autre individu hors de lui ; l'homme, **sans la
@@ -671,7 +669,7 @@ tu perçois par les sens : si tu étais dépouillé de ton apparence et si tes m
 resterais **toi**. Ibn Sina écarte enfin l'objection selon laquelle « je n'affirme mon essence que
 par mon acte » : un acte **absolu** ne prouverait qu'un agent quelconque, non toi ; et un acte
 **propre** suppose déjà ton essence, comprise **avant** lui. Donc **ton essence est affirmée non par
-l'acte** — elle est ce par quoi l'acte est affirmé.
+l'acte** — elle est comprise avant lui ou, à tout le moins, **avec lui, non par lui**.
 
 **هوامش** : **aucun encadré de notes** pour ce سند (ni p.20 ni p.21). Le texte contient en revanche
 plusieurs **coupes imprimées** notées `( ... )`.
@@ -740,9 +738,9 @@ longtemps que je pense : car s'il se pouvait que je cesse entièrement de penser
 même coup d'exister**. Je n'admets donc rien qui ne soit nécessairement vrai : je **ne suis** rien
 d'autre, à parler exactement, qu'**une chose qui pense** — un esprit, un entendement, une raison,
 mots dont j'ignorais le sens auparavant. Et cette chose qui pense est celle qui doute, conçoit,
-affirme, nie, veut, ne veut pas, imagine aussi et sent. Descartes s'objecte le rêve et
-l'imagination : **la puissance d'imaginer ne me fait pas connaître ce que je suis** et n'est pas
-inséparable de mon existence ; de même, sentir, c'est encore **le même moi qui pense**. Même si ce
+affirme, nie, veut, ne veut pas, imagine aussi et sent. Descartes s'objecte le sommeil et la
+tromperie : même si rien de ce que j'imagine n'était vrai, **la puissance d'imaginer ne cesse pas
+d'exister en moi et fait partie de ma pensée** ; de même, c'est **le même moi qui sent**. Même si ce
 que je vois et entends n'était qu'apparence trompeuse, **il reste certain qu'il me semble voir,
 entendre, avoir chaud** — et cela, proprement, s'appelle **sentir**, et ce n'est rien d'autre que
 **penser**. Conclusion imprimée : je commence à me connaître moi-même avec **plus de clarté et de
@@ -813,8 +811,8 @@ d'un côté comme les choses de la nature, et de l'autre **il existe aussi pour 
 contemple, se représente à lui-même, se pense ; et il n'est esprit que par cette activité. Cette
 conscience de soi s'acquiert de **deux manières** : (1) **théoriquement**, en se repliant sur la
 conscience de tous les mouvements du cœur humain, en se contemplant et en se représentant ce qui le
-caractérise comme essence, puis en ne se reconnaissant que dans ce qu'il tire **de sa propre
-profondeur**, non dans les données reçues du dehors ; (2) **pratiquement**, par son activité —
+caractérise comme essence, enfin en ne reconnaissant que lui-même dans ce qu'il tire **de sa propre
+profondeur comme dans les données qu'il reçoit du dehors** ; (2) **pratiquement**, par son activité —
 poussé à se découvrir dans ce qui lui est immédiatement donné et offert du dehors. Il y parvient en
 **transformant les choses extérieures**, en les marquant du sceau de son intériorité et en n'y
 retrouvant plus que ses propres déterminations. Ainsi l'homme dispose librement de ce qui est
@@ -838,7 +836,7 @@ obtenu de sa propre activité**.
 > والواجب الذي تلتزم به الإرادة من الداخل. وقد أراد بهذا التوحيد الجمع بين الموضوعي والذاتي ضمن ما
 > يسمّيه بالأخلاقيّة الموضوعيّة ( " مبادئ فلسفة الحقّ "؛ 1821 ). وفي " علم الجمال " ( 1832 ) عرّف
 > الفنّ بما هو وحدة بين الواقعي والمجرّد واعتبره تجاوزا للطبيعة والمنطق في آن. واهتمّ كذلك بالدين
-> وبيّن أنه تماما كالفلسفة يطمح إلى التعبير عن المطلق لكنه لا يفعل ذلك باعتماد التأمّل المفهومي شأن
+> وبيّن أنه تماما كالفلسفة يطمح إلى التعبير عن المطلق لكنه يفعل ذلك لا باعتماد التأمّل المفهومي شأن
 > الفلسفة بل بواسطة التمثلات والمشاعر ( " دروس في فلسفة الدّين "؛ 1832 ). أمّا في " دروس في تاريخ
 > الفلسفة " ( 1833 – 1836 ) فقد عرض إمكانيّة التفكير في تاريخ الفلسفة عبر إجلاء الوحدة من الكثرة
 > ( كثرة الأنساق الفلسفيّة ) معتبرا الفلسفة أرقى صور الوعي الذي يتمكّن من تجاوز التحقق في الدين
@@ -897,7 +895,9 @@ l'individu** — alors que l'animal, au bout de quelques mois, est ce qu'il sera
 espèce au bout de mille ans ce qu'elle était la première année de ces mille ans. Pourquoi
 **l'homme seul est-il sujet à devenir imbécile ?** N'est-ce pas qu'il **retourne** ainsi à son état
 primitif, tandis que la bête, qui **n'a rien acquis** et n'a donc rien à perdre, reste toujours
-avec son instinct ? Rousseau y voit une conséquence **triste** : il faut reconnaître que cette
+avec son instinct — et qu'en perdant, par la vieillesse ou d'autres accidents, ce que sa
+perfectibilité lui avait fait acquérir, il retombe **plus bas que la bête même** ? Rousseau y voit
+une conséquence **triste** : il faut reconnaître que cette
 faculté distinctive et **illimitée** est **la source de presque tous les malheurs de l'homme** ;
 c'est elle qui l'arrache, avec le temps, à cet état originel où il aurait coulé des jours paisibles
 et innocents ; c'est elle qui, à la longue, **fait de lui le tyran de lui-même et de la nature**,
@@ -1123,8 +1123,8 @@ Les deux moitiés ne disent pas la même chose. Vérifié mot à mot à 600 dpi 
   irrégulière autour de `66 e. éd,`. Vérifié à 600 dpi.
 - **Illustrations** : (p.32) **photographie d'un buste de marbre** de Platon, barbu, dans le texte ;
   (p.33) **miniature enluminée médiévale** — un homme allongé, la tête soutenue par un personnage,
-  sous un arbre à **fleurs rouges** où se tient un **oiseau**, fond rouge et cadre grenat ; à sa
-  gauche, **petite vignette bleue** représentant des **mains** jointes/serrées.
+  sous un arbre à **fleurs rouges** où se tient un **oiseau**, fond crème et cadre grenat ; à sa
+  droite, **petite vignette bleue** représentant **une main qui pointe l'index** vers le lecteur.
 
 **التمهيد (verbatim)** :
 > إذا صحّ أنّ الإنسان كائن وعي وتفكير ألا تهتزّ عندنا هذه القناعة ونحن نشاهد وقائع الجهل والرّذيلة
@@ -1137,7 +1137,7 @@ vers la vérité. Il nous emplit d'amours, de désirs, de craintes et de chimèr
 bien que **nous ne pouvons pas avoir une seule pensée saine**. Guerres, séditions et batailles
 **n'ont pas d'autre cause que le corps et ses exigences** : c'est pour acquérir des biens qu'on se
 bat, et si l'on veut des biens c'est à cause du corps dont nous sommes les esclaves — et voilà
-pourquoi nous n'avons pas le loisir de philosopher. Pire encore : quand nous parvenons enfin à un
+pourquoi nous sommes **paresseux à philosopher**. Pire encore : quand nous parvenons enfin à un
 peu de repos et que nous nous tournons vers un objet de pensée, **le corps s'immisce de nouveau
 dans nos recherches** et y sème un trouble qui nous rend **incapables de discerner la vérité**. À
 l'inverse, il est prouvé que **si nous voulons connaître purement quelque chose, il nous faut nous
@@ -1368,7 +1368,7 @@ interne au chapitre, imprimé.
 **Thèse (reformulée)** : **dans la mesure où le corps est immédiatement existant, il n'est pas
 conforme à l'esprit** ; pour devenir l'organe naturel et le moyen vivant de l'esprit, **il faut
 d'abord que l'esprit en prenne possession**. Mais **aux yeux d'autrui**, quant à l'essence, je suis
-**un être libre dans mon corps**, tant que ma possession de ce corps est immédiate. Parce que je
+**un être libre dans mon corps**, même si la possession que j'en ai reste immédiate. Parce que je
 suis, en tant que vivant, un être qui vit **à l'intérieur de son corps**, cette existence vivante
 **ne doit pas être maltraitée ni traitée comme une bête de somme**. Et tant que je suis vivant, mon
 âme (concept de l'âme, ou terme plus élevé : **l'être libre**) **et mon corps ne sont pas
@@ -1391,10 +1391,10 @@ infligé à mon corps est un mal qui m'est infligé à moi aussi**.
 ⚠️ Cette note est la seule de la tranche à porter la mention de provenance **( عن المترجم )**.
 
 **الكاتب (p.39) — RENVOI, transcrit tel quel et NON résolu** :
-> **هيغل: أنظر التعريف به المصاحب للسند عدد 5**
+> **هيغل: اُنظر التعريف به المصاحب للسند عدد 5**
 
-⚠️ **Premier et seul RENVOI de la tranche p.6-46** (les 11 autres سندات portent une notice
-complète). Graphie imprimée `أنظر` (avec hamza sur alif), et non `انظر`.
+⚠️ **Premier et seul RENVOI de la tranche p.6-39** (les 11 autres سندات portent une notice
+complète). Graphie imprimée `اُنظر` (ḍamma sur alif, sans hamza).
 
 **المهام (verbatim, p.39 — encadré rose, 7 puces)** :
 - أيّة علاقة يراها الكاتب بين الرّوح والجسم؟
@@ -1434,7 +1434,7 @@ en porte deux aussi (p.46 et p.47) — constat établi après coup, en confronta
   **ادڤار موران، مقدمة للتفكير المركّب**
   **Edgar MORIN;** *Introduction à la pensée complexe,* éd Seuil, 2005, pp 88 - 89
 - **Illustrations** : (p.40) **photographie noir et blanc** insérée dans le corps du texte, en
-  haut à gauche — un homme âgé **assis**, chemise claire, **mains croisées** posées sur la
+  haut à droite — un homme âgé **assis**, chemise grise, **mains croisées** posées sur la
   jambe ; (p.41) **image en couleurs** (pastel/photo) en bas à gauche — des **figurines humaines
   orange et rouges** dressées sur de petits socles ronds sur un fond **jaune vif**, chacune
   projetant une **longue ombre** ; une figurine **grise** se détache seule en bas à droite.
@@ -1486,7 +1486,7 @@ l'expression et la rapporte au « **المركّب** » de Morin.
 > تنشأ الفوضى من النظام.
 
 ⚠️ **Notice la plus longue de la tranche p.6-46** : elle court sur **deux pages** (bas de p.40,
-haut de p.41), séparée par le pied de page — c'est la seule notice du مبحث dans ce cas.
+haut de p.41), séparée par le pied de page — comme celles des سندات 1, 3, 5, 6, 11, 15 et 20.
 ⚠️ **Quatre titres d'œuvres sont imprimés en BLEU CYAN** (`النجوم`, `وحدة الإنسان`,
 `العلم والضمير`, `المنهج`) alors que `الحجج` et `كاليفورنيا` sont en **noir gras** : la
 distinction typographique n'est pas systématique.
@@ -1528,7 +1528,7 @@ pour `وتابعا في الوقت ذاته`).
 - **Source imprimée (2 lignes, arabe puis latine)** :
   **مرلوبونتي، فينومينولوجيا الإدراك**
   **M. MERLEAU- PONTY** ,*Phénoménologie de la perception* , éd. Gallimard, pp.230-231
-- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à gauche du corps du
+- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à droite du corps du
   texte — **portrait d'homme** en veste et cravate, cheveux plaqués en arrière, regard vers
   l'objectif ; (p.43) **peinture en couleurs** en bas de page — un **homme nu debout dans un
   cylindre de verre lumineux**, main levée contre la paroi, et **trois figures nues** debout sur
@@ -1555,8 +1555,8 @@ dépassé**. Il n'y a **pas d'autre voie** pour connaître le corps humain que d
 **s'oppose** ainsi au mouvement réflexif qui **ne nous donne que** la pensée du corps ou le corps
 dans l'idée, **et non** l'expérience du corps ni le corps tel qu'il est.
 
-⚠️ Le texte imprime en toutes lettres l'expression conclusive **« الجسد بمثابة ذات طبيعيّة، مخطّطا
-مؤقّتا لكلّ كياني »** — reprise telle quelle par la 5ᵉ puce des مهامّ.
+⚠️ Le texte imprime en toutes lettres l'expression conclusive **« يكون جسدي بمثابة ذات طبيعيّة، مخطّطا
+مؤقّتا لكلّ كياني »** — reprise, légèrement reformulée, par la 5ᵉ puce des مهامّ.
 
 **هوامش** : **AUCUN encadré هامش** pour ce سند — ni p.42 ni p.43 ; **aucun appel de note** dans le
 corps du texte (vérifié à 600 dpi sur les quatre bandeaux de la page).
@@ -1594,7 +1594,7 @@ gras** : `أنا موجود`, `أنا أفكّر`, `العودة إلى الأش
 - أيّ فارق بين " الجسد في الفكرة " و " الجسد على حقيقته " ؟
 - الجسد " مخطط مؤقّت لكلّ كياني ": أمتحن هذه الفكرة في ضوء فهمي لجسدي؟ أحرّر فقرة في الغرض.
 
-⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 6) sans le nommer : `التحديد الديكارتي
+⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 4) sans le nommer : `التحديد الديكارتي
 للجسد`.
 ⚠️ La 5ᵉ puce est composée avec un **point d'interrogation là où l'on attendrait un point**
 (`أمتحن هذه الفكرة في ضوء فهمي لجسدي؟`), tel qu'imprimé.
@@ -1617,10 +1617,10 @@ gras** : `أنا موجود`, `أنا أفكّر`, `العودة إلى الأش
 - **Source imprimée (2 lignes, arabe puis latine)** :
   **إيمانيول ليفيناس، تأملات حول فلسفة هتلر**
   **Emmanuel  LEVINAS;** *Quelques réflexions sur la philosophie de l'hitlérisme*
-- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à gauche du corps —
+- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à droite du corps —
   **portrait d'homme âgé**, cheveux clairs dégarnis, costume sombre et cravate ; (p.45) **image
-  en couleurs** en bas de page — une **silhouette humaine bras écartés**, lumineuse (jaune et
-  blanc), superposée à un **globe terrestre**, cerclée d'**anneaux violets et bleus** sur fond
+  en couleurs** en bas de page — une **silhouette humaine noire, bras écartés**, cernée d'un halo jaune
+  et blanc, superposée à un **globe terrestre**, cerclée d'un **anneau violet et bleu** sur fond
   noir ; aucune légende.
 
 **التمهيد (verbatim)** :
@@ -1674,7 +1674,7 @@ Le manuel écrit ici **`ق م`** sans points, alors qu'il écrit **`ق. م`** ai
 > الوجود مع هوسرل وهيدغر " (1949) وقد استحضر فيه الجذور الفينومينولوجيّة لفلسفة الوجود كالقول
 > بالعودة إلى الأشياء – هوسرل – والانتباه لمعنى فعل الوجود – هيدغر –. " الشموليّة واللانهائي "
 > (1961) وفيه ينقد الشموليّة من جهة طلبها المعرفة المطلقة كما تظهر خاصّة مع فلسفة هيغل، ويؤكّد أن
-> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البيناذاتيّة، ويعدُّ هذا الكتاب دفاعا على
+> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البينذاتيّة، ويعدُّ هذا الكتاب دفاعا على
 > الذاتيّة المؤسّسة على فكرة اللاتناهي من جهة علاقة الأنا بالآخر. وفي " إنسانيّة الإنسان الآخر "
 > (1972) يقترح ليفيناس إنشاء إيتيقا جديرة بالإنسان قوامها تبادل المسؤوليّة بين الأنا والآخر. وفي
 > " الإيتيقا واللانهائي " (1982) يستعرض مسيرته الفلسفيّة التي انتهت به إلى اعتبار الإيتيقا الفلسفة
@@ -1688,7 +1688,7 @@ ouvrage de 1982 : c'est la **seule notice de la tranche p.40-46 dont l'intervall
 gras** : `الإيتيقا`, `الأنطلوجيا`, `وجه الآخر`.
 ⚠️ Graphie **`الأنطلوجيا`** (comme `أنطلوجيا` au سند 14, et non `الأنطولوجيا`).
 ⚠️ **`دفاعا على الذاتيّة`** [sic] tel qu'imprimé (la rection attendue est `دفاعا عن`).
-⚠️ Termes techniques relevés : **البيناذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
+⚠️ Termes techniques relevés : **البينذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
 **التحليلات القصديّة** (analyses intentionnelles), **مقولة الآخر**.
 
 **المهام (verbatim, p.45 — encadré, 7 puces)** :
@@ -1874,7 +1874,7 @@ intervalle) : 1951, 1956, 1957, 1968, 1970, 1974, 1982 (p.40-41) ; 1945, 1960, 1
   que par l'adjectif : `الديكارتي` (p.41 هامش 2, p.43 مهامّ), `الكوجيتو الديكارتي` (p.43).
 - **Termes translittérés relevés tels quels** : `الإيتيقا` · `أنطلوجيا` / `الأنطلوجيا` (p.43 et
   p.44 — **même graphie sans و après le ط** aux deux endroits, donc graphie de maison et non
-  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البيناذاتيّة` ·
+  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البينذاتيّة` ·
   `اللاتناهي` · `القصديّة` · `الشموليّة`.
 
 **Incertitudes résiduelles**
@@ -1960,7 +1960,7 @@ un copier-coller strict du texte. Vérifié à 600 dpi.
 
 - **Auteurs tels qu'imprimés** : ligne de source **كارل ماركس وف. انغلز** ; ligne latine
   **`Karl MARX et F. ENGELS`**. Notice : titre **الكاتبان** (duel), puis **ماركس: (1818 – 1883)** et
-  **فيدريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
+  **فيرديريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
 - **Titre du سند** : **هل الوعي كيان مستقل؟**
 - **Source imprimée** : **كارل ماركس وف. انغلز، الايديولوجيا الألمانيّة** —
   `Karl MARX et F. ENGELS; L'Idéologie allemande, éd. sociales` (pas de pagination imprimée).
@@ -1998,9 +1998,9 @@ vie, mais la vie qui détermine la conscience.**
 > الفلسفية للماركسية وللمادية التاريخية وبلور نظريّته في الملكيّة الخاصّة والصراع الطبقي. في حين تعلق
 > الأمر في « بؤس الفلسفة » (1847) بنقد فلسفة البؤس لبرودون. كما أصدر مع **أنغلز** « بيان الحزب
 > الشيوعي » (1848) لخّص فيه الأطروحات الأساسية للماركسية في لغة مبسطة ( العمل المأجور – رأس المال –
-> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » ( الكتاب الأول منه نشر
-> في حياته 1867) أهم أثر **لماركس** أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 نقد
-> فيه الاقتصاديين الإنقليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
+> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » أهم أثر **لماركس**
+> ( الكتاب الأول منه نشر في حياته 1867 أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 ) نقد
+> فيه الاقتصاديين الإنڤليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
 > استغلال العمل وواقع اغترابه الذي رصده ماركس في كل المجالات: الاقتصادي والديني والسياسي والإيديولوجي.
 > غير أن الاغتراب الاقتصادي اعتبر الصورة الجوهرية للاغتراب مادام يمسّ الشروط المادية للوجود ولذلك أكد
 > **ماركس** أن تحليل التحولات التاريخية ينبغي أن يكون بالأساس تحليلا للبنى التحتية ( علاقات وأدوات
@@ -2011,7 +2011,7 @@ vie, mais la vie qui détermine la conscience.**
 > تقود الطبقة العاملة إلى السلطة لتأسيس المجتمع الشيوعي الذي ينتفي فيه الصراع الطبقي بانتفاء الملكيّة
 > الخاصّة لوسائل الانتاج وتحلّ الحريّة محلّ الاستعباد والاغتراب.
 >
-> **فيدريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
+> **فيرديريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
 > الأمميّة الأولى (1864). ساهم معه في تأليف بعض الكتب، كما كانت له مؤلَّفاته الخاصّة ونذكر منها
 > « ضدّ دوهرينغ » (1878) الذي بيّن فيه دور العنف في التاريخ واعتبره عاملا رئيسيّا في تحقيق التوافق بين
 > البنية الفوقيّة السياسيّة والبنية التحتيّة الاقتصاديّة؛ وكذلك « أصل العائلة والملكيّة الخاصّة والدّولة »
@@ -2087,8 +2087,8 @@ isolé, comme un fauve, aurait pu s'en passer.
 > « ما وراء الخير والشر » (1886) التأسيس النيتشوي لأخلاق جديدة والتي تتجاوز التصورات القديمة للأخلاق
 > وللخير والشر، ويتضمن الكتاب نقدا لاذعا للمسيحية التي لا ترى في الأخلاق سوى نفيا للحياة وإعداما لها،
 > ويتواصل نظره الأخلاقي في كتابه « جنيالوجيا الأخلاق » (1887) والذي بحث فيه نيتشه عن أصل القيم
-> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك جنيالوجيا
-> نقدا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
+> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك نقدا
+> جنيالوجيا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
 > القوى الفعالة والتي تعبر عن نفسها في إرادة الاقتدار وثقافة العبيد والضعفاء التي ترد إلى القوى
 > الإرتكاسية وتعبر عن نفسها في إرادة الانحطاط والعدم، ليبشر بالإنسان الأسمى، المقابل الأرضي للإله.
 
@@ -2125,9 +2125,10 @@ d'époque baroque)** :
 une porte fermée, saluer une connaissance dans la rue en lui serrant la main — sont des
 **rituels matériels de la reconnaissance idéologique**. Par eux, « vous » et « moi » sommes
 **toujours-déjà** des sujets : des sujets au plein sens du mot, individuels, réels, distincts et
-irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance
-ininterrompue **ne nous donne que la « conscience » de notre pratique perpétuelle des rituels de la
-reconnaissance idéologique — elle ne nous en donne pas la connaissance (la science) du mécanisme**.
+irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance **nous
+donne seulement la « conscience » de notre pratique ininterrompue (éternelle) de la reconnaissance
+idéologique**. *(Le texte imprimé s'arrête là ; la différence entre cette conscience et la
+connaissance du mécanisme n'est posée que par la 3ᵉ puce des مهامّ, p.56.)*
 
 **هوامش** : **aucun encadré de notes** pour ce سند (ni p.55 ni p.56).
 
@@ -2211,7 +2212,7 @@ corps.**
 > الانضباط الذي يحدد الأفعال ويفصلها وفي نفس الوقت يولّد المعرفة (« المراقبة والمعاقبة »، 1975). أمّا
 > كتابه « إرادة المعرفة » (1976) فيمثل الجزء الأول من مؤلف ضخم لتاريخ الجنسانية، والذي حال موته دون
 > إتمامه، ويتضمن أطروحة جدّ مجددة مفادها أنّ الغرب لم يكبت الجنسانية فحسب وإنما جعل منها موضوع علم،
-> لينتهي بوضع التحليل النفسي ضمن منطوق إرادة المعرفة وإرادة المراقبة ما دام منطوق الجنسانيّة لا يتمّ
+> لينتهي بوضع التحليل النفسي ضمن منطوق إرادة المعرفة هذه وإرادة المراقبة ما دام منطوق الجنسانيّة لا يتمّ
 > التفكير فيه إلا انطلاقا من تقنيات السلطة. هكذا يبدو أن **فوكو** يحتل في الفلسفة المعاصرة منزلة جد
 > هامة، إذ يعد أول مفكر منح للفلسفة مواضيع جديدة.
 
@@ -2254,7 +2255,7 @@ chapitre sans encadré-citation**. Constaté, pas déduit.
 et la plus éclatante — celle qui les résume toutes — c'est **le corps**. Sa « redécouverte », après
 des siècles de puritanisme, sous le signe de la libération physique et sexuelle, sa présence
 massive dans la publicité et la mode, le culte de l'hygiène, de la diététique et de la thérapeutique,
-l'obsession de la jeunesse, de l'élégance, de la virilité et de la féminité, les soins, les régimes
+l'obsession des jeunes pour l'élégance et la virilité / la féminité, les soins, les régimes
 et les pratiques sacrificielles qui s'y attachent, le mythe du **plaisir** (`اللذة`) qui les enveloppe :
 tout atteste que le corps est devenu **objet de salut** et qu'il **a pris la place de l'âme** dans sa
 fonction morale et idéologique. La publicité nous rappelle sans cesse, à la manière des cantiques
@@ -2318,22 +2319,20 @@ deux blocs sont ainsi juxtaposés en colonnes.
   Encadré signé **فوكو**.
 - **Titre du سند** : **مساءلة الكوجيتو**
 - **Source imprimée** (trois lignes) :
-  **ميشال فوكو، الكلمات والاشياء، ترجمة فريق بإدارة مطاع صفدي، مركز الإنماء القومي، 1989–1990، ص 268 — 2 69 (مراجعة لجنة التأليف )**
+  **ميشال فوكو، الكلمات والأشياء، ترجمة فريق بإدارة مطاع صفدي، مركز الإنماء القومي، 1989–1990، ص 268 — 2 69 (مراجعة لجنة التأليف )**
   `Michel FOUCAULT, Les mots et les choses, Gallimard, 1966, pp 335 -336`
-  ⚠️ Deux anomalies **réelles**, vérifiées à 600 dpi : le titre arabe est imprimé ici
-  **`الكلمات والاشياء`** (sans hamza) alors que la notice p.58 imprime `الكلمات والأشياء` ; et la
-  pagination arabe est composée **`ص 268 — 2 69`** — espace parasite à l'intérieur de `269` [sic].
+  ⚠️ Une anomalie **réelle** : la pagination arabe est composée **`ص 268 — 2 69`** — espace parasite à l'intérieur de `269` [sic].
   Comme au سند 19, la traduction est déclarée **revue par la commission de rédaction**.
 - **Illustration** : le **même** portrait photographique de Foucault qu'au سند 21 (p.57), réemployé.
 
 **التمهيد (verbatim)** :
 > لعلّ أهميّة تجربة الشك الديكارتيّة لا تكمن فيما توصّلت إليه من نتائج وأهمّها الكوجيتو فقط، وإنّما كذلك
 > في مدّ الفكر الفلسفي بآليّة للتظنّن على كل ما يقدّم كبداهة، فإذا بالشكّ يغزو الحصن الذي لم يطله الشكّ
-> الديكارتي لُينقَل الشك في الأشياء إلى الشكّ في الذات نفسها وليستحيل ما كان واضحا وما عُدّ يقينا
+> الديكارتي لُينقَل الشك في الأشياء إلى الشكّ في الذات نفسها وليستحيل ما كان واضحا غامضا وما عُدّ يقينا
 > مستشكلا يستوجب النظر والنقد والمساءلة.
 
 **Thèse (reformulée)** : le « je pense » **ne conduit pas** à l'évidence du « je suis ». Dès que
-l'« il pense » (`أنا أفكّر`) surgit dans la profondeur — quasi présent, mais mû sur le mode d'une
+l'« je pense » (`أنا أفكّر`) surgit dans la profondeur — quasi présent, mais mû sur le mode d'une
 somnolence trouble —, il devient **impossible** de le faire suivre de « donc je suis ». Foucault peut
 dire qu'il est ce langage qu'il parle, où sa pensée se glisse jusqu'à y trouver tout le système de
 ses possibilités propres — mais il **n'y est que sous le poids de sédimentations** qu'il ne pourra
@@ -2345,7 +2344,7 @@ tout cela, et **il n'est aucune de ces choses également**. **Le cogito ne mène
 l'affirmation de l'être ; il ouvre sur une série d'interrogations qui portent sur la question de
 l'être** : que dois-je être, moi qui pense et qui suis ma pensée, pour être ce que je ne pense pas,
 pour que ma pensée soit ce que je ne suis pas ? Cet être qui scintille — ou plutôt qui luit par
-intermittence — dans l'ouverture du cogito **n'est pas donné avant lui ni entièrement à travers lui**.
+intermittence — dans l'ouverture du cogito **n'est pas donné par lui ni entièrement à travers lui**.
 Reste alors la question de la relation et de la difficile appartenance de l'être et de la pensée, et
 celle de l'essence de l'homme — cet être qu'on décrit si aisément comme « ayant une pensée », et qui
 est peut-être seul à posséder ceci : **être en relation essentielle et ineffaçable avec le
@@ -2358,14 +2357,14 @@ question, selon la dimension qui tourne la pensée vers le non-pensé et l'artic
 > أن يعرف ماهيّة ذاته بذاته إذ أنّ الذات في تصوّره لا تدرك إلاّ من خلال تمثّلاتها.
 
 **الكاتب** — ⚠️ **ce n'est pas une notice mais un RENVOI**, imprimé p.61 sous la référence, verbatim :
-> **فوكو: أنظر التعريف الوارد بالسند 21**
+> **فوكو: اُنظر التعريف الوارد بالسند 21**
 
 (Renvoi **interne** au chapitre : il pointe vers le سند 21 — *الجسد في لعبة السلطة*, p.57-58 — dont la
 notice **ميشال فوكو: ( 1926 – 1984 )** est transcrite plus haut dans ce même fragment.)
 
 **المهام (verbatim, 6 puces, p.62)** :
 - أستحضر الكوجيتو الديكارتي وأتبيّن العلاقة التي يقيمها بين الفكر والوجود.
-- لماذا يعتبر الكاتب أن الـ " أنا أفكّر " " لا يمكن أن يُتبعَ بـ " أنا موجود "؟
+- لماذا يعتبر الكاتب أن الـ " أنا أفكّر " لا يمكن أن يُتبعَ بـ " أنا موجود "؟
 - إذا كان الكوجيتو لا يؤدّى بداهة إلى تأكيد الكوجيتو فإلام يؤدّي حسب الكاتب؟
 - ماذا يعني القول بأنّ الكوجيتو يجعل الفكر يتّجه إلى اللامفكّر فيه ويتمفصل عليه؟
 - هل يمثّل التشكيك في علاقة الفكر بالوجود تشكيكا في الذاتيّة؟
@@ -2482,8 +2481,8 @@ C'est le **seul dispositif de ce type** rencontré dans la tranche p.47-74.
   toute date pour l'édition française.
 - **Illustration** : portrait photographique de Freud **différent** de celui du سند 24 (ici, Freud âgé,
   de trois-quarts, en noir et blanc).
-- **Ouverture** : le texte s'ouvre sur un **guillemet ouvrant** (`"حين يحاول…`) et se referme
-  p.66 — c'est une citation continue, sans coupure `(...)`.
+- **Ouverture** : le texte s'ouvre sur un **guillemet ouvrant** (`"حين يحاول…`) qui n'est jamais
+  refermé (p.66 : `جزءا من الأنا.`) — c'est une citation continue, sans coupure `(...)`.
 
 **التمهيد (verbatim)** :
 > من النفس بما هي جوهر بسيط إلى الجهاز النفسي بما هو بنية ديناميكيّة: صور تتهاوى وأخرى تنبعث ترجّ
@@ -2497,8 +2496,8 @@ satisfaction est ressentie comme plaisir, sa non-satisfaction engendre sans nul 
 et tourment. Le moi peut pourtant **s'abstenir** à cause d'obstacles extérieurs, s'il perçoit que
 l'acte l'exposerait à un danger grave. Or ce renoncement à la pulsion, cette soumission au **principe
 de réalité**, **n'est en aucun cas source de plaisir** pour l'homme et peut produire une tension
-durable, sauf si l'énergie est déchargée en la déplaçant ailleurs. Mais il arrive que le refoulement
-porte sur des mobiles **internes** : au cours du développement de l'individu, une part des forces
+durable, sauf si l'énergie est déchargée en la déplaçant ailleurs. Mais il arrive que ce renoncement
+se fasse **pour des motifs internes** : au cours du développement de l'individu, une part des forces
 extérieures inhibitrices est **intériorisée**, et se forme dans le moi une instance qui observe,
 surveille et interdit — **le surmoi** (`الأنا الأعلى`). Dès lors, avant de satisfaire les pulsions, le
 moi doit compter **non seulement** avec les dangers extérieurs **mais aussi** avec les exigences du
@@ -2542,7 +2541,7 @@ pas `إيروسي` sur place. À résoudre depuis la tranche qui porte les سي�
 **Encadré (p.66)** : ⚠️ **PAS d'encadré-citation.** À sa place, un **second dispositif d'écriture**
 (après celui du سند 24) : une **caricature en noir et blanc signée `ناجي العليّ`** — une pierre
 tombale portant l'inscription **« أنا أفكر إذاً أنا موجود »**, un croissant de lune, et un enfant vu
-de dos, aux cheveux hérissés, assis parmi les pierres — accompagnée d'une consigne encadrée en rose :
+de dos, aux cheveux hérissés, debout, les mains dans le dos — accompagnée d'une consigne encadrée en rose :
 > أتأمّل هذه الصورة وأتأوّلها مستأنسا بما ورد في النص.
 
 C'est **le seul document iconographique signé d'un auteur arabe** de la tranche.
@@ -2563,8 +2562,8 @@ C'est **le seul document iconographique signé d'un auteur arabe** de la tranche
 
 **التمهيد (verbatim, vérifié à 600 dpi)** :
 > قد تقتضي لحظة العبور إلى الآخر تحويله إلى موضوع نُميته في شيئيّته أو إلى ذات هيّ بمثابة الحدّ الذي
-> تنهكنا مواجهته حدثا مغايرا نكرهه على الانسحاب عنّا، وكأنّ العالم لا يحتضننا إلاّ لُيُنهينا. لكنّ
-> تجربتنا مع الآخر تغيّر وجه حضوره يجعله يعبر إلينا من وراء " ممكن " في تعبيريّة تحوينا حين تحويه.
+> تنهكنا مواجهته حدثا مغايرا نكرهه على الانسحاب عنّا، وكأنّ العالم لا يحتضننا إلاّ ليُنهينا. لكنّ
+> تجربتنا مع الآخر تغيّر وجه حضوره حين تجعله يعبر إلينا من وراء " ممكن " في تعبيريّة تحوينا حين تحويه.
 
 *(`هيّ` [sic] — shadda parasite sur `هي` ; graphie confirmée à 600 dpi.)*
 
@@ -2585,10 +2584,10 @@ structure, est expression d'un monde possible**, là où le sujet exprimant n'a 
 ce qui le fait exercer l'acte d'expression.
 
 **الهامش (verbatim, p.68 — UNE seule note, appelée `(1)` dans le texte p.67 ; vérifiée à 600 dpi)** :
-> 1– يشير الكاتب هنا إلى ما ذهب إليه ج. ب.، سارتر في " الوجود والعدم " حين جمع بين الحدّين فردّ الآخر
+> 1– يشير الكاتب هنا إلى ما ذهب إليه ج. ب، سارتر في " الوجود والعدم " حين جمع بين الحدّين فردّ الآخر
 > إلى مجرّد موضوع لنظرتنا في نفس السياق الذي تتحوّل فيه ذاتنا إلى موضوع أمام نظرة الآخر إلينا.
 
-*(Ponctuation imprimée `ج. ب.، سارتر` — la virgule est bien entre les initiales et le nom.)*
+*(Ponctuation imprimée `ج. ب، سارتر` — la virgule est bien entre les initiales et le nom.)*
 
 **الكاتب (notice, commencée p.67 et terminée p.68 — verbatim)** :
 > **جيل دولوز (1925 – 1995 )** — فيلسوف فرنسي، بدأ مسيرته الجامعية سنة 1957 بالسوربون حيث درّس تاريخ
@@ -2596,11 +2595,11 @@ ce qui le fait exercer l'acte d'expression.
 > يتدافع رسامون وموسيقيون وغيرهم لمتابعة محاضراته. وعلى غرار ميشال فوكو، عُرف دولوز برفضه للفكر الهيغلي
 > الذي يمحي الاختلاف اعتمادا على الجدل، إذ في مقابل الجدل الهيغلي ينتصر دولوز في « المعاودة والاختلاف »
 > (1968)، وضمن أفق نظر نيتشوي، إلى الإرادة الخلاّقة، إرادة خلق أشكال وقيم أصيلة ووسائط جديدة للخطاب
-> الفلسفي، كما يوؤكد وهمية الأنا أو الذات التي اتخذتها الفلسفة المثالية مركزا، وبالقطع مع الموقف
+> الفلسفي، كما يؤكد وهمية الأنا أو الذات التي اتخذتها الفلسفة المثالية مركزا، وبالقطع مع الموقف
 > المركزي لا يظهر سوى حقل غير مسمّى [مجهول/غير معروف] لا أثر فيه للذات وحيث تسود كثرة لا تقبل الاختزال،
 > بحيث يمكن للإنسان أن يكون أي شيء ما عدا أن يكون شخصا ولذلك يدعو دولوز إلى تحطيم الأنا وإذابتها لنمكّن
 > الإنسان من أن يتكلـم فينا دون هو أو أنا ودون نعوت لتتجلى الكثرة والاختلافات نسيجا كامنا فينا. أمّا في
-> « منطق المعنى » (1969) فقد تناول دولوز مشكل اللغة والعبارة والمعنى ملاحظا أن ما يوؤاخذه على بعض
+> « منطق المعنى » (1969) فقد تناول دولوز مشكل اللغة والعبارة والمعنى ملاحظا أن ما يؤاخذه على بعض
 > النظريات الفلسفية هو اختزالها للآخر تارة في موضوع خصوصي وطورا في ذات أخرى، في حين أنّ الآخر أو الغير
 > ليس ذاتا مغايرة لذاتي أو موضوعا لذاتي وإنما هو اقتحام لعالم ممكن في حقل محايث بحيث يدفعني الآخر بمجرد
 > حضوره على حدس تجارب جديدة، وعلى نقلي إلى المواقع التي يسكنها. وفي كتابه « ضدّ أوديب » (1972)، والذي
@@ -2663,7 +2662,7 @@ retrouvée** : le plus souvent, elle **a été écrite ailleurs**. Lacan énumè
 >   significations, à l'image de mon style de vie et de mon caractère ;
 > – dans les **traditions** (`العادات`) : les légendes qui racontent mon histoire sous une forme
 >   héroïque ;
-> – enfin dans les **résidus** (`البقايا`) que conservent nécessairement les distorsions rendues
+> – enfin dans les **résidus** (`البقايا`) que conservent nécessairement les tensions rendues
 >   nécessaires pour raccorder le chapitre falsifié aux chapitres qui l'entourent, et **dont mon
 >   interprétation rétablira le sens**.
 
@@ -2703,10 +2702,10 @@ p.70 et constitue à lui seul un **mini-cours sur le stade du miroir et l'Œdipe
 > هيكل مهزوز المضمون. بذلك أعطى بعدا جديدا للتحليل النفسي يعمّق ما ذهب إليه فرويد مستأنسا بمعطيات
 > علميّة ألسنية وبنيويّة ورياضيّة. صدر له مؤلَّف تحت عنوان « كتابات » (`Ecrits` 1966) تضمّن أعماله
 > الأساسيّة، منها « مرحلة المرآة وتكوّن الأنا » الذي بيّن فيه أن الإنسان ليس سيّد نظام دال وأنّ النظام
-> الذي يكوّنه الأنا ينزاح لفائدة ما لم يفلت منه، والشّعار الذي رفعه **لاكان** هو « العودة إلى فرويد »
+> الذي يكوّنه الأنا ينزاح لفائدة عالم يفلت منه، والشّعار الذي رفعه **لاكان** هو « العودة إلى فرويد »
 > وتمثلت الفكـرة الأساسيـة لـعمـله في الفكرتين التاليتين المتلازمتين: اللاوعي هو « خطاب الآخر » و
 > « اللاوعي مبني كلغة ». على هذا الأساس يطور خاصة ثلاث عبارات: الرغبة هي رغبة الآخر، النظام الخاص
-> يتطور ضمنه كل كائن إنساني تحدده اللغة التي تمثل للفرد دينا يحتاج إلى التسديد، والرغبة هي محرك الحياة
+> الذي يتطور ضمنه كل كائن إنساني تحدده اللغة التي تمثل للفرد دينا يحتاج إلى التسديد، والرغبة هي محرك الحياة
 > وحجر الزاوية للاوعي ولا يمكن أن يوجد إلا بعقدة الإخصاء.
 
 **المهام (verbatim, 5 puces, p.71)** :
@@ -2719,7 +2718,7 @@ p.70 et constitue à lui seul un **mini-cours sur le stade du miroir et l'Œdipe
 
 **Encadré-citation n° 1 (p.69, à côté d'un dessin au trait — un homme de dos devant un miroir dont le
 reflet porte un point d'interrogation à la place de la tête)** :
-> " اللاوعي هو هذا الفصل من تاريخي تمّ محوه أو الذي تحتلّه أكذوبة ".
+> " اللاوعي هو هذا الفصل من تاريخي الذي تمّ محوه أو الذي تحتلّه أكذوبة ".
 > — **لاكان**
 
 **Encadré-citation n° 2 (p.71, à côté d'une gravure ancienne sur fond bleu — une main tenant une
@@ -2763,7 +2762,7 @@ conduite par une sorte de fatalité héritée de l'enfance, Freud montre **qu'il
 vie adulte anticipée** : on trouve ainsi, dans les conduites de l'enfant qui contrôle ses sphincters
 (`sphinctériennes`), une capacité embryonnaire de choisir, dans ses rapports aux autres, entre la
 générosité et l'avarice. Et en interprétant le psychique par le corporel, il dévoile la signification
-du corps psychique comme il en dévoile la logique cachée ou latente : **avec la psychanalyse, l'esprit
+psychique du corps comme il en dévoile la logique cachée ou latente : **avec la psychanalyse, l'esprit
 pénètre dans le corps comme, à l'inverse, le corps pénètre dans l'esprit.**
 
 **الهامش (verbatim, p.72 — UNE seule note, appelée `(1)` dans le texte)** :
@@ -2812,10 +2811,10 @@ parenthèses, après `بعمليات البول والبِراز`.
 ⚠️ **`لكّن`** [sic] — la shadda est portée par le **ك** au lieu du **ن** (`لكنّ`). Vérifié à 600 dpi.
 
 **Thèse (reformulée)** : **l'homme se définit par son projet**. Cet être matériel dépasse en
-permanence la situation où il se trouve ; il se révèle et se détermine par le **dépassement**
-(`التعالي عليها`) de cette situation, pour s'objectiver par le travail, l'acte et le mouvement.
+permanence la situation où il se trouve ; il dévoile sa situation et la détermine par le **dépassement**
+(`التعالي عليها`) de celle-ci, pour s'objectiver par le travail, l'acte et le mouvement.
 **Il ne faut pas confondre le projet et la volonté**, même si le projet peut prendre parfois une
-forme volontaire : la conscience immédiate, distincte de soi, et cette production permanente de soi
+forme volontaire : la conscience immédiate avec l'Autre que soi, et cette production permanente de soi
 par le travail et la pratique, voilà notre structure propre — **ce n'est ni une volonté, ni un
 besoin, ni une passion**. Mais nos besoins, nos passions et nos pensées les plus abstraites relèvent
 de cette structure : ils sont **toujours hors d'eux-mêmes, vers…** — c'est ce que nous nommons
@@ -2837,13 +2836,13 @@ dépassement lui-même ni de la synthèse ultérieure — c'est au contraire cel
 les rend intelligibles. **La contradiction fondamentale n'est pour nous que l'un des facteurs qui
 délimitent et structurent le champ des possibles.** C'est **le choix** qu'il faut interroger si l'on
 veut expliquer les possibles de la vie dans leur détail, découvrir leur singularité et comprendre
-comment ils ont été vécus : l'effet ou l'acte de l'individu nous révèle le déroulement de ses
+comment ils ont été vécus : l'œuvre ou l'acte de l'individu nous révèle le déroulement de ses
 conditionnements — c'est **Voltaire, par son choix d'écrire, qui nous éclaire sur le sens de sa peur
 enfantine de la mort, et non l'inverse**. **L'homme est, à l'égard de lui-même et des autres, un être
 signifiant** (`كائن دالٌّ`), car on ne peut comprendre le moindre de ses mouvements sans dépasser le
 présent pur et l'expliquer par l'avenir. Il est en outre **créateur de signes** dans la mesure où il
-les utilise — toujours en se devançant lui-même — pour nommer certaines choses comme autres, futures
-ou à venir ; mais ces deux opérations se ramènent au dépassement pur et simple. **L'homme produit des
+utilise — toujours en se devançant lui-même — certaines choses pour en nommer d'autres, absentes ou
+futures ; mais ces deux opérations se ramènent au dépassement pur et simple. **L'homme produit des
 signes parce qu'il est signifiant dans sa vérité même, et il est signifiant parce qu'il est
 dépassement dialectique de tout ce qui est simplement donné.** Et **ce que nous nommons liberté, c'est
 l'impossibilité de ramener l'ordre culturel à l'ordre naturel.**
@@ -2890,7 +2889,7 @@ l'autre de profil en ocre, découpés et emboîtés comme des pièces de puzzle)
 | سندات couverts | **17 → 29**, soit **13 سندات** — plus la fin du سند 16 (p.47) |
 | étendue réelle | 17 : p.48-49 · 18 : p.**50-52** · 19 : p.53-54 · 20 : p.55-56 · 21 : p.57-58 · 22 : p.59-60 · 23 : p.61-62 · 24 : p.63-64 · 25 : p.65-66 · 26 : p.67-68 · 27 : p.**69-71** · 28 : p.**72 seule** · 29 : p.73-74 |
 | pagination du فهرس | **exacte** pour les 13 سندات (page d'ouverture vérifiée une à une) |
-| notices d'auteur complètes | **8** (17, 18 — deux notices, 19, 20, 21, 22, 24, 26, 27) |
+| notices d'auteur complètes | **9 سندات** (17, 18 — deux notices, 19, 20, 21, 22, 24, 26, 27) |
 | notices remplacées par un **RENVOI** | **4** : 23 → سند 21 · 25 → سند 24 · 28 → سند 14 · 29 → سند 16 |
 | سندات **avec** encadré هوامش | **9** sur 13 : 18 (2 notes), 21 (2), 22 (1), 23 (1), 25 (1), 26 (1), 27 (3), 28 (1), 29 (3). Les **4 sans** encadré sont 17, 19, 20, 24 |
 | سندات **sans** encadré-citation | **4** : 21 (rien), 24 (dispositif d'écriture à la place), 25 (dispositif d'écriture), 28 (rien) |
@@ -2907,8 +2906,7 @@ l'autre de profil en ocre, découpés et emboîtés comme des pièces de puzzle)
 3. **p.52** — trois mots collés dans les مهامّ : `معنىتمثّل`, `الفلسفةالألمانيّة` ; et **`يدفعونا`**
    pour `يدفعنا`.
 4. **p.59** — `Folilo - Essais` pour la collection **Folio**.
-5. **p.61** — `الكلمات والاشياء` (sans hamza) alors que la notice p.58 imprime `الكلمات والأشياء` ;
-   et pagination `ص 268 — 2 69` (espace parasite dans `269`).
+5. **p.61** — pagination `ص 268 — 2 69` (espace parasite dans `269`).
 6. **p.62** — 3ᵉ puce des مهامّ : `إذا كان الكوجيتو لا يؤدّى بداهة إلى تأكيد الكوجيتو` — `الكوجيتو`
    répété là où le texte parle de `تأكيد الوجود`.
 7. **p.66** — `ص 161 – 261` : plage de 100 pages pour un extrait d'une page.
@@ -2953,15 +2951,14 @@ normal, **pas une inversion**. Contrôle croisé fait sur Hume (dates connues, o
 | Deleuze | `جيل دولوز` (source, notice) · `دولوز` (encadré) |
 | Lacan | `ج. لاكان` (source p.69) · `جاك لاكان` (notice p.70) · `لاكان` (encadrés, هوامش) |
 | Merleau-Ponty | `م. مرلوبونتي` (source p.72) · `مرلوبونتي` (renvoi) — et `مرلوبونتي` dans la notice de Sartre p.47 |
-| Sartre | `سارتر` (source p.73, renvoi, encadré) · **`جان بول سارتر`** (notice p.47) · `ج. ب.، سارتر` (هامش p.68) |
+| Sartre | `سارتر` (source p.73, renvoi, encadré) · **`جان بول سارتر`** (notice p.47) · `ج. ب، سارتر` (هامش p.68) |
 
 ###### Incertitudes résiduelles
 
 - **p.53, ligne 5** : `دون هذا االتفكير` — le mot semble porter un **alif doublé** (`االتفكير`) comme
   p.48 ; lu à 150 dpi seulement, **non revérifié à 600 dpi**. À contrôler avant toute citation
   verbatim de cette ligne.
-- **p.67, `لُيُنهينا`** : la vocalisation exacte (damma sur le lâm ou kasra) n'est pas certaine à
-  600 dpi ; le squelette consonantique `لينهينا` est sûr.
+- **p.67, `ليُنهينا`** : vocalisation levée par agrandissement (ḍamma sur le ي seul).
 - **p.70, note 3** : `الأودييية` / `الاوديبية` — la forme avec hamza est nette, la seconde l'est
   moins ; le **fait** de la variation est sûr, la graphie exacte de la seconde occurrence l'est moins.
 - Les **numéros de renvoi** (`السند 14`, `السند 16`, `السند 21`, `السند 24`) sont lus sans ambiguïté ;
@@ -3005,8 +3002,8 @@ serait perdu** ; il est donc consigné ici.
 - هل من تماثل بين " تجربة الحب " (باسكال، الوضعيّة الاستكشافيّة الثالثة) وبين " تجربة الخجل " كما
   يعرضها سارتر؟ أحرّر فقرة في هذا الغرض.
 
-**Encadré-citation du سند 16 (p.47, à côté d'une peinture — deux masques de théâtre, l'un blanc,
-l'un noir)** :
+**Encadré-citation du سند 16 (p.47, à côté d'une image — deux personnages tenant chacun un masque clair
+devant le visage)** :
 > " أخجل من نفسي كما أظهر للآخرين ".
 > — **سارتر**
 
@@ -3200,7 +3197,7 @@ p.78)** — le manuel les annonce ainsi : `إن الحديث عن التأويل
 | :-- | :-- | :-- |
 | 1 | **الجرجاني** | Le التأويل *في الشرع* : détourner le mot de son sens apparent vers un sens qu'il peut recevoir, à condition que ce sens soit conforme au Coran et à la Sunna. Exemple imprimé : `يخرج الحي من الميت` — entendre la sortie de l'oiseau hors de l'œuf, c'est du **تفسير** ; entendre la sortie du croyant hors de l'incroyant, ou du savant hors de l'ignorant, c'est du **تأويل**. |
 | 2 | **ابن رشد** | Faire passer la signification du mot du sens **propre** au sens **figuré**, sans contrevenir à l'usage de la langue arabe en fait de métonymie : nommer une chose par ce qui lui ressemble, par sa cause, sa conséquence, ce qui l'accompagne, etc. |
-| 3 | **لييبنتز** | Le التأويل est « `مرادف للاستقراء` » : recherche des causes des choses pour remonter jusqu'à la **cause première**, qui est Dieu ; ce que le philosophe nomme induction, le théologien le nomme تأويل. Le but des deux voies est identique : connaître l'intérieur des choses. |
+| 3 | **ليبنتز** | Le التأويل est « `مرادف للاستقراء` » : recherche des causes des choses pour remonter jusqu'à la **cause première**, qui est Dieu ; ce que le philosophe nomme induction, le théologien le nomme تأويل. Le but des deux voies est identique : connaître l'intérieur des choses. |
 | 4 | **ريكور** | « `التأويل فهم النص انطلاقا من مقاصده وعلى أساس ما يريد قوله.` » (13 mots — verbatim) |
 | 5 | **ديلتاي** | « `نسمي تأويلا فن فهم التجليات المكتوبة عن الحياة` » (verbatim, 8 mots ; **sans point final** dans la source) |
 | 6 | **نيتشه** | « `المعرفة تؤوّل، تدخل معنى ولا تفسّر.` » (verbatim, 6 mots) |
@@ -3251,7 +3248,7 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
 
 > هو بنية لا محدودة مماثلة للمكان الذي يمكن أن تجري فيه الأحداث حيث يسجّل كلّ منها تاريخا، لكنّه
 > قد يكون هو بذاته معطى بكامله للفكر وبلا تجربة سواء كان موجودا بذاته (**نيوتن وكلارك**) أو لم
-> يكن موجودا إلاّ في الفكر (**لييبنتز وكانط**).
+> يكن موجودا إلاّ في الفكر (**ليبنيتز وكانط**).
 
 **Développement de la p.79** — mouvement reformulé, en respectant les distinctions imprimées :
 
@@ -3264,10 +3261,10 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
    où mesurer le temps revient à le déterminer **par l'espace** — la distance parcourue par un
    mobile d'un mouvement régulier.
 4. Les développements ultérieurs de la logique et des sciences contemporaines ont montré qu'il
-   **n'est pas possible** de penser le temps **indépendamment du mode de vie** ; ce qui ne veut
-   pas dire qu'on ne puisse le tenir que dans un cadre historique et civilisationnel.
-5. C'est ce qui a conduit **برغسون** à tenir le temps que nous mesurons pour un temps mesuré
-   **par comparaison avec** le `الزمن الحقيقي`, lequel coïncide avec `الديمومة` et `المعيش`, et
+   **n'est pas possible** de penser le temps **indépendamment du mode de vie** ; ce qui veut
+   dire qu'on ne peut le considérer que dans un cadre historique et civilisationnel.
+5. C'est ce qui a conduit **برغسون** à tenir le temps que nous mesurons pour un temps **hybride**
+   (`زمنا هجينا`) comparé au `الزمن الحقيقي`, lequel coïncide avec `الديمومة` et `المعيش`, et
    que la conscience saisit **immédiatement**, dans sa qualité propre et dans sa continuité ; le
    fragmenter en instants séparés est **arbitraire** (`تعسّف`).
 6. **Thèse de برغسون, imprimée en gras** : `الزمن المعيش` est, du fait de la conscience,
@@ -3282,11 +3279,11 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
    à partir de l'idée de **projet** (**سارتر**), et de **justification de l'angoisse** (`قلق`) de
    l'homme comme être-pour-la-**mort** (**هيدغر ونيتشه**).
 9. **Renvoi bibliographique imprimé** : `لقد لاحظ هيدغر في "الكينونة والزمن" (1927)` — l'homme,
-   **jeté** dans l'existence sans l'avoir voulu et sans pouvoir y revenir, confère à l'être le
-   sens qu'il juge digne de lui. C'est dans la **souffrance** et dans la compréhension du soi que
+   s'il a été **jeté** dans l'existence sans l'avoir voulu, c'est à lui qu'il revient de donner un
+   sens à l'être dont il se juge digne. C'est dans la **souffrance** et dans la compréhension du soi que
    l'homme se détermine, puisque son existence **anéantit à chaque instant** dans la mort, à
    laquelle nul autre être n'est soumis ; et c'est là que l'homme vit sa temporalité — ou plutôt
-   **une autre temporalité** (`زمنيّة أخرى` / `محدوديّة زمنيّة`).
+   **la finitude de sa temporalité** (`محدوديّة زمنيّته`).
 
 **■ الزمن بالديمومة** (p.79, second bloc `■` de la colonne de gauche) — verbatim :
 
@@ -3308,7 +3305,7 @@ astronomique** ancienne, cadran doré et bleu, sculptures en façade. **Ni lége
 
 **■ الزمن بالصيرورة** (p.80, colonne de droite) — verbatim :
 
-> ويتصل مفهوم `الزمن بالصيرورة` أيضا. وتفيد الصيرورة معاني التغيّر والتحرّك والتحوّل، ويمكن
+> ويتصل مفهوم `الزمن بالصيروة` [sic] أيضا. وتفيد الصيرورة معاني التغيّر والتحرّك والتحوّل، ويمكن
 > تعريفها، اصطلاحا، بما هي انتقال الشيء من حالة إلى أخرى وهو انتقال متزمّن بالضرورة. كما تدلّ
 > الصيرورة، فلسفيّا، على التبدّل بما هو انتقال من صورة إلى أخرى أو من حال إلى حال. كما تحيل
 > الصيرورة على حال متوسّطة بين الوجود والعدم، وتُفهم على أنّها نتاج صراع بين أضداد وهو المبدأ
@@ -3320,15 +3317,15 @@ astronomique** ancienne, cadran doré et bleu, sculptures en façade. **Ni lége
 > الأمر وعاقبته.
 
 **■ قيل في الزّمان** (p.80) — **6 auteurs**, comptés (le bloc court sur les deux colonnes : 4
-auteurs en colonne de droite, puis la fin de la citation de لييبنتز et 2 auteurs en colonne de
+auteurs en colonne de droite, puis la fin de la citation de ليبنيتز et 2 auteurs en colonne de
 gauche) :
 
 | n° | Auteur (tel qu'imprimé) | Teneur |
 | :-- | :-- | :-- |
 | 1 | **أرسطو** | Le زمان est la **mesure du mouvement de la sphère suprême** (`الفلك الأعظم`), parce que le temps varie en plus et en moins ; il est donc mesure d'une forme instable, à savoir le mouvement. |
-| 2 | **الجرجاني** | Le زمان est, chez les philosophes, la mesure du mouvement de la **sphère de l'Atlas** (`الفلك الأطلس`) ; chez les théologiens (المتكلّمين), il est un **renouvelé connu** dont on estime la mesure par un autre, supposé. |
+| 2 | **الجرجاني** | Le زمان est, chez les philosophes, la mesure du mouvement de la **sphère de l'Atlas** (`الفلك الأطلس`) ; chez les théologiens (المتكلّمين), il est un **renouvelé connu** par lequel on estime la mesure d'un autre, supposé. |
 | 3 | **الرّازي** | Le زمان, comme le mouvement, a **deux sens** : l'un existe **au dehors**, non divisé, et correspond au mouvement ; l'autre est une chose **imaginée**, sans existence au dehors. |
-| 4 | **لييبنتز** | Le مكان est **relatif** au même titre que le زمان : « `فالمكان هو نظام تواجد الأشياء، والزمان هو نظام تعاقبها` » (verbatim, 10 mots) |
+| 4 | **ليبنيتز** | Le مكان est **relatif** au même titre que le زمان : « `فالمكان هو نظام تواجد الأشياء، والزمان هو نظام تعاقبها` » (verbatim, 10 mots) |
 | 5 | **كانط** | L'idée de زمان **n'est pas** une donnée sensible : ce sont les sens qui la **présupposent**, car ce qu'ils perçoivent — instantanéité et succession — est impensable sans l'idée de زمان. Et « `ليس التعاقب هو ما يولّد فكرة الزّمان، بل هو ما يفترضها` ». |
 | 6 | **باشلار** | Le زمان n'a **qu'une seule réalité** : celle de l'**instant** ; il est enfermé dans le maintenant et **suspendu entre deux néants** (`معلّق بين عدمين اثنين`). |
 
@@ -3342,7 +3339,7 @@ gauche) :
 | 1 | **برغسون** | « `الديمومة هي أساس استمرار ما لم يعد موجودا فيما هو موجود` » |
 | 2 | **سبينوزا** | « `الديمومة هي الاستمرار اللا محدود للوجود` » |
 | 3 | **برانشفيك** | « `إنّ الزمان هو مقياس الديمومة` » |
-| 4 | **لييبنتز** | « `الديمومة هيّ نظام التعاقب بين الإدراكات الحقيقية والواقعيّة` » |
+| 4 | **ليبنتز** | « `الديمومة هيّ نظام التعاقب بين الإدراكات الحقيقية والواقعيّة` » |
 
 **■ قيل في الصيرورة** (p.80, colonne de gauche, bas) — **2 auteurs**, comptés :
 
@@ -3374,7 +3371,7 @@ oppose `الديمومة` à `الدهر` (p.79 : `الزمن المحدود ف�
 **■ فلسفيّا** — verbatim :
 
 > يطلق `الجوهر` عند الفلاسفة على معان: منها الموجود القائم بنفسه حادثا كان أو قديما، ويقابله
-> `العرض` القابلة الذات لتوارد الصفات المتضادة عليها، ومنها `الماهية` التي إذا وجدت في الأعيان
+> `العرض`؛ ومنها الذات القابلة لتوارد الصفات المتضادة عليها، ومنها `الماهية` التي إذا وجدت في الأعيان
 > كانت لا في موضوع، ومنها الموجود الغني عن محل يحل فيه.
 >
 > `الجوهر` إذن هو الموجود لا في موضوع ويقابله **العرض** بمعنى الموجود في موضوع، أي في محل مقوم
@@ -3443,12 +3440,12 @@ oppose `الديمومة` à `الدهر` (p.79 : `الزمن المحدود ف�
 
 | n° | Auteur (tel qu'imprimé) | Teneur |
 | :-- | :-- | :-- |
-| 1 | **أرسطو** | La substance est l'être **individuel**, en tant qu'il est immédiat et se distingue des attributs qu'on lui rapporte ou qu'on lui refuse ; elle n'est elle-même **attribut d'aucun sujet ni d'aucun agent**. |
-| 2 | **الخوارزمي** | « `العرض هو ما يتميز به الشيء عن الشيء لا في ذاته، كالبياض، والسواد، والحرارة، والبرودة` » |
+| 1 | **أرسطو** | La substance est l'être **individuel**, en tant qu'il est, directement et par excellence, le **sujet** auquel on rapporte ou refuse plusieurs attributs ; elle n'est elle-même **attribut d'aucun sujet ni d'aucun agent**. |
+| 2 | **الخوارزمي** | « `العرض هو ما يتميز به الشيء عن الشيء لا في ذاته، كالبياض، والسواد، والحرارة، والبرودة وغير ذلك` » |
 | 3 | **ابن سينا** (1) | « `الجوهر... هو كل ذات وجوده ليس في موضوع` » (verbatim, 8 mots ; **trois** points de suspension après `الجوهر`, vérifié à 600 dpi) |
 | 4 | **[ابن سينا] (2)** | « `كل ذات لم يكن في موضوع فهو جوهر، وكل ذات قوامها في موضوع فهي عرض` » — imprimé **sans nom d'auteur**, à la suite immédiate du précédent. |
 | 5 | **ديكارت** | « `هو الشيء الدائم الثابت الذي يقبل توارد الصفات المتضادة عليه، من دون أن يتغير` » — ⚠️ le nom est imprimé `ديكارت:"`, **guillemet ouvrant collé aux deux-points et composé dans la même couleur/graisse que le nom** ; ailleurs dans le bloc le guillemet suit une espace et reste noir. |
-| 6 | **لييبنتز** | La **monade** : substance **simple** qui entre dans la composition des composés ; « simple » signifiant qu'elle **ne se divise pas**, qu'elle n'a **pas de parties** et que ni l'étendue, ni la figure, ni la divisibilité n'y sont possibles. |
+| 6 | **ليبنيتز** | La **monade** : substance **simple** qui entre dans la composition des composés ; « simple » signifiant qu'elle **ne se divise pas**, qu'elle n'a **pas de parties** et que ni l'étendue, ni la figure, ni la divisibilité n'y sont possibles. |
 
 ⚠️ **Décompte** : 6 blocs de citation, **5 noms d'auteur imprimés**. Le 4ᵉ bloc est une seconde
 citation d'ابن سينا laissée sans nom. Vérifié à 600 dpi.
@@ -3608,13 +3605,13 @@ bleu** et son équivalent français **en bleu, en caractères latins**. **11 ent
 | 2b | `الأنا` | `Le moi` | 84 | L'instance qui assure la fonction **consciente** et ce qu'elle exige : concilier les exigences du `الهو` et celles du `الأنا الأعلى`. |
 | 2c | `الأنا الأعلى` | `Le sur moi` | 84 | Équivalent de la **conscience sociale** chez l'individu ; se forme par intériorisation, dans l'enfance, de l'autorité parentale ; garant de l'équilibre de la personnalité et de son accord avec le milieu, parce qu'il est **responsable du `الكبت`** par le contrôle qu'il exerce sur les pulsions venues de l'`اللاوعي`. Il est en outre **héritier du `عقدة أوديب`**, en ce qu'il intériorise dans la conscience de l'enfant l'autorité du père et ses commandements ; c'est lui qui **arbitre la satisfaction des `النزوعات`** — l'`الأنا` ne répond à une pulsion qu'après consultation et accord du `الأنا الأعلى`. |
 | 3 | `الجنسانية` | `Sexualité` | 84 | Concept ayant produit un tournant majeur dans la compréhension de la vie sexuelle humaine. **Distinction explicite** posée par le manuel : `"الجنس"` ≠ `"التناسل"`. Chez Freud le sexuel est la **forme fondamentale d'une pulsion de vie** : la vie sexuelle commence **très tôt**, dès la naissance, et prend des expressions variées, **indépendantes des organes génitaux** — tout lieu du corps peut devenir source de `لذّة`. Elle traverse l'enfance en plusieurs stades, marqués d'un équilibre relatif et provisoire entre la pression des `النزوعات` et les positions du milieu familial et social. La succession de ces stades est déterminée par des expériences oscillant entre **réussite heureuse** et **échec malheureux** : c'est une **structure inconsciente** de l'individu, exposée aux secousses, et qui peut prendre des formes violentes allant jusqu'à la **maladie mentale**. |
-| 4 | `النزوع` | `Pulsion` | 84-85 | Processus dynamique ou **énergie débordante** orientant l'appareil organique vers un but. La pulsion prend racine dans l'**excitation sexuelle** au sens large ; d'origine corporelle, elle résulte de la composition physiologique de l'homme et se manifeste dans sa dimension instinctive. Son but est de **se délivrer de l'état d'excitation** en trouvant un objet qui la satisfasse. **Distinction explicite en deux classes** : le **premier genre** est fait des `نزوعات الحياة`, `"الإيروس"` `Eros`, qui inclut le `الليبيدو` et l'instinct de conservation ; le **second** comprend les `نزوعات الموت`, `"تاناتوس"` `Thanatos`, qui se dirige d'abord **vers l'intérieur du sujet, pour le détruire**, puis se retourne, dans un second temps, **vers l'extérieur**, comme pulsion violente et destructrice. |
-| 5 | `الرغبة – الحاجة` | `Désir - Besoin` | 85 | **Distinction explicite.** Le `الرغبة` est une inclination consciente de son objet, un mouvement qui nous pousse vers un réel dont nous estimons qu'il représente une source de satisfaction. Le `الحاجة` s'en distingue : simple poussée physiologique produisant chez le sujet une **tension interne** ; il renvoie à un **manque** qui garantit la vie organique, se manifeste psychiquement dans un **état de douleur** accompagnant la privation, et est tenu pour **nécessaire à la vie**. |
+| 4 | `النزوع` | `Pulsion` | 84-85 | Processus dynamique ou **énergie débordante** orientant l'appareil organique vers un but. La pulsion prend racine dans l'**excitation sexuelle** au sens large ; d'origine corporelle, elle résulte de la composition physiologique de l'homme et se manifeste dans sa dimension instinctive. Son but est de **se délivrer de l'état d'excitation** en trouvant un objet qui la satisfasse. **Distinction explicite en deux classes** : le **premier genre** est fait des `نزوعات الحياة`, `"الإيروس"` `Eros`, qui inclut le `الليبيدو` et l'instinct de conservation ; le **second** comprend les `نزوعات الموت`, `"تناتوس"` `Thanatos`, qui se dirige d'abord **vers l'intérieur du sujet, pour le détruire**, puis se retourne, dans un second temps, **vers l'extérieur**, comme pulsion violente et destructrice. |
+| 5 | `الرغبة – الحاجة` | `Désir - Besoin` | 85 | **Distinction explicite.** Le `الرغبة` est une inclination consciente de son objet, un mouvement qui nous pousse vers un réel dont nous estimons qu'il représente une source de satisfaction. Le `الحاجة` s'en distingue : simple poussée physiologique produisant chez le sujet une **tension interne** ; il renvoie à ce qui **manque** au vivant pour assurer sa vie organique, se manifeste psychiquement dans un **état de douleur** accompagnant la privation, et est tenu pour **nécessaire à la vie**. |
 | 6 | `الليبيدو` | `Libido` | 85 | Concept employé par Freud pour dire l'énergie dynamique de la vie psychique, spécialement inconsciente ; il désigne la pulsion sexuelle et vaut comme l'**énergie orientée vers la réalisation de la `اللذّة`**. |
 | 7 | `مبدأ اللذة – مبدأ الواقع` | `principe de plaisir` / `principe de réalité` | 85 | **Distinction explicite.** Deux principes fondamentaux déterminant l'activité psychique. Le `مبدأ اللذة` vise à **éviter la douleur** et à obtenir du plaisir en réduisant la quantité de tension ; le plaisir est un état affectif né de la satisfaction des désirs. Le `مبدأ الواقع`, dont Freud a adopté l'usage **à partir de 1911**, réside dans une **modification du cours** du principe de plaisir : il infléchit la recherche de la satisfaction par **respect des exigences du milieu familial et social**. |
 | 8 | `الكبت` | `Refoulement` | 85 | Phénomène psychique **non conscient** par lequel l'`الأنا` repousse certaines inclinations ou certains événements vécus dans l'`اللاوعي`, parce qu'il estime que leur satisfaction **contredit les valeurs morales**. C'est le pilier fondamental sur lequel repose la psychanalyse, et Freud y voit un **mécanisme de défense** qu'il tient pour l'**origine du `العصاب` et du `الذهان`** et des divers troubles de la personnalité. L'une des tâches de la cure est de libérer le malade de ces troubles en **ramenant au champ de la conscience** les tendances refoulées. ⚠️ **Le manuel insiste** : `فالمكبوت يظلّ فاعلا ويمكن أن يتجلّى من جديد بعد أن تُجرى عليه تحويرات. (الأحلام، الأعراض المرضيّة تمثّل تجلّ للمكبوت).` — le refoulé **reste actif**. |
 | 9 | `التصعيد أو الإعلاء` | `Sublimation` | 85 | Processus par lequel l'`الأنا` déplace les mobiles — spécialement sexuels — et change leur cours sous la pression du `الكبت`, les convertissant en activités **non sexuelles socialement acceptables**, au premier rang desquelles les activités **artistiques**. C'est la conversion de ce qui est tenu pour inclination vile en **sentiments élevés**. |
-| 10 | `عقدة أوديب` | `Complexe d'OEdipe` | 85 | Désigne chez Freud la relation **triangulaire** nouée entre l'enfant (`بين الثالثة والخامسة من عمره`) et ses parents, et les désirs contradictoires qu'elle enferme, entre **amour** et **haine** : désir de mort du parent **de même sexe**, tenu pour un rival, et désir sexuelle (`بالمعنى النفسي`) envers l'autre. C'est là le **versant positif** du complexe ; son **versant négatif** se déclare dans les inclinations affectives inverses. Le complexe constitue une part majeure de l'histoire inconsciente de la personne, et son **dénouement** (`أفولُها`, `قبيل البلوغ`) annonce le début d'une étape nouvelle. Freud le tient pour l'équivalent d'une **seconde naissance** de l'enfant — une naissance **sociale**, où il apprend les interdits et le respect des lois. À son avis, le complexe d'Œdipe est une **structure universelle** gouvernant la formation de la personnalité de tout individu de l'espèce humaine — thèse que **certains penseurs contestent et n'admettent qu'avec réserve**. |
+| 10 | `عقدة أوديب` | `Complexe d'OEdipe` | 85 | Désigne chez Freud la relation **triangulaire** nouée entre l'enfant (`بين الثالثة والخامسة من عمره`) et ses parents, et les désirs contradictoires qu'elle enferme, entre **amour** et **haine** : désir de mort du parent **de même sexe**, tenu pour un rival, et désir sexuelle (`بالمعنى النفسي`) envers l'autre. C'est là le **versant positif** du complexe ; son **versant négatif** se déclare dans les inclinations affectives inverses. Le complexe constitue une part majeure de l'histoire inconsciente de la personne, et son **dénouement** (`أفولُها`, `قبيل البلوغ`) annonce le début d'une étape nouvelle. Freud le tient pour l'équivalent d'une **seconde naissance** de l'enfant — une naissance **sociale**, où il apprend les interdits et le respect des lois. À son avis, le complexe d'Œdipe est une **structure universelle** gouvernant la formation de la personnalité de tout individu de l'espèce humaine — thèse que **certains penseurs contestent**, jugeant que le complexe ne s'accorde qu'avec une culture semblable à celle que Freud a vécue dans la société autrichienne (p.86). |
 | 11 | `الحلُم` | `Le rêve` | 86 | Le mérite en revient à la psychanalyse d'avoir donné au rêve une signification **humaine** et de l'avoir tenu pour **la voie royale** menant à l'inconscient, parce qu'il représente la satisfaction imaginaire, pendant le sommeil, des désirs refoulés. **Distinction explicite** : `محتوى الحُلم الظاهر` ≠ `محتواه الكامن`. Derrière le contenu manifeste — souvent incohérent — la psychanalyse travaille à saisir la logique profonde et cachée (le contenu latent) ; d'où le caractère fortement **symbolique** et le codage extrême du rêve. |
 
 ⚠️ **Trois graphies latines fautives dans ce `الجهاز المفهومي`, vérifiées à 600 dpi** :
@@ -3626,8 +3623,8 @@ lettres** au lieu de la ligature `Œ` · et voir l'anomalie `Phychanalyse` ci-de
 c'est-à-dire l'**échec** du travail de déguisement — pas le fonctionnement normal du rêve. Le
 manuel conclut sur la formule `الحلم حارس النوم`.
 
-**Images p.84 et p.85** — deux photographies encadrées, en niveaux de gris : (p.84) deux fauteuils
-et un divan dans une pièce vide ; (p.85) une sculpture blanche de deux figures drapées. **Ni
+**Images p.84 et p.85** — deux photographies encadrées, en niveaux de gris : (p.84) une chaise à accoudoirs
+et une chaise longue sur fond de ciel nuageux ; (p.85) une sculpture blanche de deux figures drapées. **Ni
 légende, ni attribution** pour l'une comme pour l'autre.
 
 **`* تنبيهات`** (p.86) — **un seul avertissement**, compté :
@@ -3744,11 +3741,11 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
 1. **p.88, ouverture** : ce qui caractérise le concept husserlien de `القصدية` est que la chose
    visée est **immanente à la structure de l'acte** de conscience — pas d'acte sans son objet, pas
    d'objet sans son acte. D'où l'unité de l'`الأنا` qui pense et de l'objet pensé : la conscience
-   se détermine **nécessairement par son objet**, l'objet étant présent en permanence dans le
+   se détermine **nécessairement par son objet**, le **sujet** étant présent en permanence dans le
    monde, sans qu'on puisse **le représenter à part** de lui.
 2. La conscience **ne vient ni du dedans ni du dehors** : elle repose sur une **dialectique
-   dedans/dehors**. Elle ne déclare donc pas une relation de l'homme au monde, mais une relation
-   d'**implication**, dont l'énoncé propre est **`"أنا العالم"`** — retour du monde dans l'`الأنا`
+   dedans/dehors**. Elle ne déclare donc pas **seulement** une relation de l'homme au monde, mais une corrélation
+   (`تضايف`), une relation proche de l'**implication**, dont l'énoncé propre est **`"أنا العالم"`** — retour du monde dans l'`الأنا`
    et de l'`الأنا` au monde ; chaque conscience est **singulière**, et chaque *cogito* perçoit son
    objet selon sa manière propre et selon son expérience vécue dans le monde.
 3. Le philosophe a donc pour tâche d'analyser cette **`الألفة`** entre nous et le monde, par des
@@ -3767,8 +3764,8 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
    de la perception parce qu'elles ont **ignoré la nature du corps** : elles ont oublié le corps
    propre et l'ont occulté. **Distinction cardinale, explicite** : `الجسد الخاص` ≠ `الجسد الموضوع`
    — le corps dont parlent la science et les philosophies objectivistes est un **corps second**,
-   sans existence propre, un simple corps **pensé**, tandis que le `الجسد الموضوع` est corps
-   **en soi**, qui ne peut être un corps **quelconque**.
+   sans existence propre, un simple corps **pensé** : ce `الجسد الموضوع` est corps **en soi**, et
+   ne peut être le corps **de qui que ce soit**.
 7. D'où, au niveau de la perception, le sujet **est** le corps, ou une **`ذاتا متجسدة`** : je peux
    dire « je suis mon corps » ou « j'ai un corps conscient », ce corps propre étant pour chacun
    **une manière singulière d'habiter le monde**.
@@ -3781,7 +3778,9 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
    percevoir le monde, alors percevoir le monde doit être **l'autre face** de la perception du
    corps : le corps propre est au monde **ce que le cœur est au corps organique**, il maintient en
    vie le spectacle perçu, l'anime et le nourrit, et forme avec lui un **`"نسقا دائريا"`**.
-9. **p.89** : le corps est ainsi une perspective (`منظورية`) — un mouvement **unifiant** entre le
+9. **p.88-89** : l'espace (`المكان`) se comprend à partir de notre présence au monde, et le corps
+   phénoménal en est la source ; la perception n'est pas une fonction de connaissance, mais la forme
+   de ce que je peux faire. **p.89** : le corps est ainsi une perspective (`منظورية`) — un mouvement **unifiant** entre le
    sujet, l'objet, l'`الأنا` et le monde. ⚠️ **Négation à conserver** : cette unification
    **`ليست فعلا لوعي أو ذات مفكرة`**, mais une unification **corporelle**, qui n'exprime pas
    seulement l'unité du corps mais aussi l'unité de l'objet. Ce tissage fait apparaître le corps
@@ -3794,7 +3793,7 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
     sujets**, accompli dans un espace humain.
 11. **Retournement final imprimé** : si **سبينوزا** affirmait `"ليس أجدى للإنسان من الإنسان"`, on
     peut dire avec la phénoménologie `"ليس أجدى للذات من الذات"`, tant que toute subjectivité est
-    **`بيناذاتية`**.
+    **`بينذاتية`**.
 
 Deux citations en bloc bleu, **R-2, non recopiées** (p.89) : le corps propre `يرى نفسه رائيا
 ويلمس نفسه لامسا` ; et l'argument de l'œil blessé et de la maladie, qui conclut que le corps est
@@ -3806,11 +3805,11 @@ n'est accompagnée de son équivalent latin** :
 | n° | Terme | Page | Teneur |
 | :-- | :-- | :-- | :-- |
 | 1 | `القصدية` | 89 | Viser la chose, c'est se diriger vers elle : la conscience va **vers** quelque chose ; la représentation est représentation **de** quelque chose, le souvenir souvenir de quelque chose, l'amour amour de quelque chose, la perception perception de quelque chose. |
-| 2 | `العيان المقولي` | 89-90 | Dans l'usage de **هوسرل**, c'est la perception de la chose **en tant qu'elle est présente elle-même à la conscience**. ⚠️ **Distinction explicite** : `والعيان عنده يختلف عن كانط` — il n'est **pas** un simple عيان sensible, mais un عيان **مقولي**, condition nécessaire à l'obtention du عيان sensible, de sorte que rien ne le précède. Et هوسرل tient l'**a priori** (`القبلي`) pour le sens général : il est **au cœur** de l'objet de la perception et **non hors** de lui — l'a priori est **porteur de contenu**, non une simple forme rationnelle conférant à la conscience un contenu étranger. |
+| 2 | `العيان المقولي` | 89-90 | Dans l'usage de **هوسرل**, c'est la perception de la chose **en tant qu'elle est présente elle-même à la conscience**. ⚠️ **Distinction explicite** : `والعيان عنده يختلف عن كانط` — il n'est **pas** un simple عيان sensible, mais un عيان **مقولي**, condition nécessaire à l'obtention du عيان sensible, de sorte que rien ne le précède. Et هوسرل tient l'**a priori** (`القبلي`) pour le sens général : il est **au cœur** de l'objet de la perception et **non hors** de lui — l'a priori est **porteur de contenu**, non une simple forme rationnelle que la conscience conférerait à un contenu étranger. |
 | 3 | `العالم` | 90 | Dans la phénoménologie, un **horizon ouvert** où l'homme est présent avec son corps et sa pensée, créateur et agissant ; notre relation à lui est faite de solidarité, d'implication et de **familiarité**. Et parfois le monde est présent à nos esprits par la présence du **symbole** et de la **signification**. |
 | 4 | `الآخر` | 90 | Dans le lexique phénoménologique, **nécessaire à la conscience de soi** : `فهو ليس عدوا للأنا ولا هو غريب عنه`. Citation imprimée, verbatim (600 dpi) : « `الآخر يولد منّى كما يولد الأخر الأول من قطعة من ضلع آدم` ». Dans la phénoménologie l'autre est un **sujet**, un homme, une culture, une civilisation, que l'on rencontre sur le plan de la **communication** (`التواصل`). |
 | 5 | `الجسد الخاص` | 90 | Le corps subjectif et vécu, dit **par opposition** au `الجسم` en tant qu'objet, puisqu'il se distingue par un ensemble de propriétés qui le rendent différent du reste des objets — au point qu'il **n'est plus un objet** mais le sujet lui-même, et le sens incarné dans le monde vécu. C'est par lui que nous pouvons éprouver le monde, le comprendre et lui conférer le sens, de sorte que le monde devient **un prolongement de mon corps**, jusqu'à pouvoir dire : « `من حسدي يبدأ العالم` ». |
-| 6 | `المنظورية` | 90 | La conception corporelle : elle **n'apporte pas la connaissance** mais l'ordre des significations que confère au monde l'expérience du corps vécu — elle est **expressivité** du corps. Elle dit aussi le tissu relationnel entre le corps et le monde, et entre le corps et les autres corps : tissu où s'enracine le sens que les corps se partagent, et sur les frontières de cette relation naît le sens. Le corps propre devient ainsi notre **demeure d'interprétation**, porteur d'intentions et de symboles ; il se prolonge **hors** de sa surface matérielle et rejoint les autres sujets incarnés, si bien qu'il devient **non pas un espace d'expression mais la source de tout espace et le mouvement même de l'expression**. |
+| 6 | `المنظورية` | 90 | La conception corporelle : elle **ne désigne pas la connaissance** mais l'ordre des significations que confère au monde l'expérience du corps vécu — elle est **expressivité** du corps. Elle dit aussi le tissu relationnel entre le corps et le monde, et entre le corps et les autres corps : tissu où s'enracine le sens que les corps se partagent, et sur les frontières de cette relation naît le sens. Le corps propre devient ainsi notre **demeure d'interprétation**, porteur d'intentions et de symboles ; il se prolonge **hors** de sa surface matérielle et rejoint les autres sujets incarnés, si bien qu'il devient **un espace expressif, et même la source de tous les espaces et le mouvement même de l'expression**. |
 
 ⚠️ **`من حسدي يبدأ العالم` (p.90)** — le manuel imprime `حسدي` (avec **ح**, sans point) là où le
 sens exige `جسدي` (avec **ج**, pointé), « mon corps ». **Témoin de contrôle sur la même image
@@ -4001,7 +4000,7 @@ nommément :
 
 | n° | Terme | Teneur |
 | :-- | :-- | :-- |
-| 1 | `الحرية` | L'état de l'être agissant qui sait ce qu'il veut et pourquoi il le veut, et qui n'agit que **selon ce que sa volonté a déterminé** — ce qui revient à dire que la liberté **se conjugue à l'autonomie de la volonté**. Elle s'imagine ainsi sur le modèle de l'existence individuelle déterminée, ou de l'état de l'individu `الذي لا يعيش عبودية ولا يخضع للضرورة غير ضرورة الحرية`. |
+| 1 | `الحرية` | L'état de l'être agissant qui sait ce qu'il veut et pourquoi il le veut, et qui n'agit que **selon ce que sa volonté a déterminé** — ce qui revient à dire que la liberté **se conjugue à l'autonomie de la volonté**. Elle renvoie ainsi à l'état de l'existence individuelle déterminée, ou à l'état de l'individu `الذي لا يعيش عبودية ولا يخضع للضرورة غير ضرورة الحرية`. |
 | 2 | `المسؤولية` | L'engagement de l'individu par l'acte volontaire de ce qu'il a voulu, et ce qui lui incombe selon la valeur et la nature de l'acte, et le fait d'**assumer** ce qui s'y attache en blâme ou en éloge. Elle exige donc la conscience qu'a l'homme de ses actes, l'assomption de leurs conséquences, et la **reconnaissance qu'ils émanent de lui et de ses décisions libres**. |
 | 3 | `الوضع` | Une situation ou une limite que la conscience découvre, dont **le retour en arrière est impossible** et qui **n'est pas justifiable** — à la différence des situations circonstancielles, sur lesquelles on peut avoir prise. La découverte du وضع est conditionnée par la **participation** à celui-ci ; le وضع désigne donc la **première limite** que le sujet vit et à laquelle il s'engage — à la fois enfermement et profondeur. |
 | 4 | `الإنسان` | L'axe autour duquel tourne la philosophie existentielle, dans son existence subjective, sociale et morale. C'est cet homme qui ne cesse de poser les questions sur le monde, Dieu, l'histoire, la connaissance, la mort — et **il les pose dans la mesure de sa relation à ces objets**. |
@@ -4068,8 +4067,8 @@ l'influence de la pensée religieuse — elle n'est pas dite absente de ce momen
 
 **Le sens de la discipline (p.94)** — mouvement reformulé : la philosophie de l'histoire s'entend
 d'abord comme **achèvement de l'évolution naturelle** — celle qui a commencé avec la nature et
-abouti à l'homme —, comme un parcours orienté **vers le meilleur**, l'essence de cette évolution
-étant regardée du côté de ce que l'homme a accompli dans la nature et de la singularité de chaque
+abouti à l'homme —, comme un parcours orienté **vers le meilleur**, l'homme
+étant regardé comme l'essence de cette évolution, selon ce qu'il a accompli dans la nature et selon la singularité de chaque
 peuple et de chaque civilisation. Les peuples, dans leur développement, **ne se séparent pas les
 uns des autres** : ils forment des maillons se complétant organiquement, et c'est dans leur
 plénitude et leur complémentarité que s'accomplit la **perfection de la nature humaine**.
@@ -4081,7 +4080,7 @@ plénitude et leur complémentarité que s'accomplit la **perfection de la natur
 
 Puis, reformulé : هيغل a **soumis** la nature, l'humanité et les événements à une logique qui
 représente le réel dans sa totalité. Il détermine l'histoire comme **`صيرورة وعي الروح`** ; tout
-ce qui est vrai est, dans l'autre, une manifestation de cet Esprit. La logique est l'expression de
+ce qui est vrai est, en fin de compte, une manifestation de cet Esprit. La logique est l'expression de
 son mouvement créateur, `حركة جدلية` à **trois moments** :
 `الإثبات` · `والنفي` · `ونفي النفي` — **3 moments, comptés, verbatim.**
 
@@ -4136,7 +4135,9 @@ philosophie de l'histoire qui **ne prend pas** ce mouvement et ce réel pour obj
 « `قارة التاريخ وشكّل بذلك حدثا نظريا وسياسيا لا مثيل له في التاريخ الإنساني` » (**ألتوسير**) —
 ce que **ماركس** a ouvert par ce geste, en introduisant les concepts nouveaux de
 `القوى المنتجة` · `علاقات الإنتاج` · `أنماط الإنتاج` · `صراع الطبقات` ·
-`البنية التحتية والبنية الفوقية`. **5 concepts, comptés.**
+`البنية التحتية والبنية الفوقية`. **5 concepts, comptés.** Ce qui lui permet d'affirmer que
+l'histoire est la science par excellence de l'homme : il n'y a pas de nature humaine, mais un
+ensemble de rapports sociaux, et l'histoire est le parcours où l'homme se crée lui-même.
 
 **Les cinq étapes de l'histoire selon ماركس (p.95)** — verbatim, **5 étapes comptées** :
 
@@ -4165,7 +4166,7 @@ qualifie la démarche.
 ⚠️ **Composition irrégulière des trois parenthèses** : `Lefebvre` **précède** ses dates, `Bloch`
 les **suit**, `Braudel` les **précède**. Trois ordres pour trois notices consécutives.
 
-**`فلسفة التاريخ في التراث العربي`** (p.96) — sous-titre imprimé en **calligraphie rose**, sans
+**`فلسفة التاريخ في التراث العربي`** (p.96) — sous-titre imprimé en **calligraphie noire**, sans
 numéro ni puce, à l'intérieur du سياق 4.
 
 > يرتبط الحديث عن التاريخ في الفكر العربي **بابن خلدون** (1332 – 1406) من خلال كتابه
@@ -4237,7 +4238,7 @@ numéro.
 | 1 | `التاريخ` | La connaissance des états divers et successifs dans lesquels se trouvaient, dans le passé, des objets de connaissance — que cet objet soit un peuple, une institution, une espèce vivante, une science… |
 | 2 | `التاريخية` | Caractère de tout ce qui est historique, **distinct du légendaire et de l'imaginaire** ; c'est aussi, d'un autre côté, le propre de l'homme qui vit l'histoire et en prend conscience **en tant qu'il est un être historique**. |
 | 3 | `الحركة` | Le changement qui a lieu dans le monde — `إذ لا توجد مادة دون حركة`. |
-| 4 | `الجدلية` | **Hégéliennement**, le mouvement de la pensée qui pose la question, la nie, puis dépasse l'affirmation et la négation vers une **synthèse** qui les rassemble et les excède. **Marxiennement**, elle privilégie la **lutte** qui gouverne le réel matériel (`الجدلية المادية`). ⚠️ Deux acceptions **explicitement opposées** dans la même entrée. |
+| 4 | `الجدلية` | **Hégéliennement**, le mouvement de la pensée qui pose la question, la nie, puis dépasse l'affirmation et la négation vers une **synthèse** qui les rassemble et les excède. **Marxiennement**, elle renvoie à la **lutte** qui gouverne le réel matériel (`الجدلية المادية`). ⚠️ Deux acceptions **explicitement opposées** dans la même entrée. |
 | 5 | `الصيرورة` | Le passage de la chose d'un état à un autre, ou d'un temps à un autre. |
 
 **`* تنبيهات`** (p.97) — **2 avertissements en puce `■`**, comptés :
@@ -4280,15 +4281,15 @@ bâtiment ancien. **Ni légende, ni attribution.**
 
 ---
 
-###### § 1.1.3.3 — بحث وتحقيق : مدرسة الظنّة / L'école du soupçon — p.98-99
+###### § 1.1.3.3 — بحث وتحقيق : مدرسة الظّنة / L'école du soupçon — p.98-99
 
 **En-tête (p.98)** — deux titres calligraphiés :
 `نافذة دعائم التفكير في المسألة` (bandeau de la نافذة, filet grenat) puis **`بحث وتحقيق`**
 (titre de la sous-section, en calligraphie).
 
-⚠️ **Le titre imprimé est `مدرسة الظنّة`, pas `فلاسفة الظنّة`** que donne la consigne de tranche.
-Cartouche vert pâle, terme arabe à droite et équivalent français à gauche :
-**`مدرسة الظنّة`** / **`L'école du soupçon`**, suivi d'un **point d'interrogation rouge** dans le
+⚠️ **Le titre imprimé est `مدرسة الظّنة`, pas `فلاسفة الظنّة`** que donne la consigne de tranche.
+Cartouche vert pâle, terme arabe à gauche et équivalent français à droite :
+**`مدرسة الظّنة`** / **`L'école du soupçon`**, suivi d'un **point d'interrogation rouge** dans le
 coin gauche du cartouche. Le titre `فلاسفة الظنّة` n'apparaît **nulle part** dans p.98-99 ; en
 revanche le bandeau gris de la p.99 porte, lui, **`فلاسفة الظنّة`** — les **deux** formes sont
 donc imprimées, à une page d'écart.
@@ -4308,9 +4309,9 @@ de couleur.
   existentielle**, dans le contexte du renouvellement des **études hégéliennes** et des recherches
   **à orientation linguistique** — car il ne s'agit pas de toucher à tel ou tel thème de la
   réflexion philosophique et d'y revoir la vue, mais bien de viser **le projet philosophique tout
-  entier**. Le philosophe contemporain n'est loin **ni de فرويد ni de نيتشه ni de ماركس** : il a
+  entier**. Le philosophe contemporain **rencontre فرويد, non loin de نيتشه ni de ماركس** : il a
   devant lui **trois pôles de la ظنّة**, trois démasqueurs. Un problème neuf naît alors — celui
-  de la **fausseté de la conscience**, et de ce qu'est la fausseté de la conscience.
+  de la **fausseté de la conscience**, et celui de **la conscience en tant que fausseté**.
   Citation courte, attribuée : « `فيقف ثلاثتهم أمامه أقطاب الظنّة وكاشفي الأقنعة` »
   (بول ريكور, p.98).
   ⚠️ **Mots surlignés en bleu dans le سند** (le manuel les met en évidence) :
@@ -4331,12 +4332,12 @@ de couleur.
   6. `أفكّر في " راهنيّة المشكل " وأحدّد " الرهان " من معالجته.`
   7. `هل يمثّل المشكل الفلسفي المطروح جزءا من اهتماماتي؟ لماذا؟`
 
-  ⚠️ La 7ᵉ est numérotée **`7.`** (point) là où les six premières le sont **`1–` … `6 –`**
+  ⚠️ La 7ᵉ est numérotée **`7_`** (tiret bas) là où les six premières le sont **`1–` … `6 –`**
   (tiret). Et les tâches 4, 5 et 6 portent une **espace avant le tiret** (`4 –`, `5 –`, `6 –`),
   les tâches 1, 2, 3 non.
 
 - **Bandeau `معينات` (p.98, bas)** — trois cases blanches, chacune précédée d'une étiquette
-  verticale verte (`مصادر` / `مراجع` / `أنترنات`, lues de haut en bas). **Verbatim** :
+  verticale verte (`مصادر` / `مراجع` / `عناوين`, lues de haut en bas). **Verbatim** :
   1. `أستأنس بالنوافذ السابقة وأضبط قائمة المصادر :`
   2. `أستأنس بالنوافذ السابقة وأضبط قائمة المراجع:`
   3. `أجمع بعض المعلومات من العناوين المذكورة في النوافذ السابقة:`
@@ -4345,17 +4346,17 @@ de couleur.
 
 **`ثانيّا` (p.99)** :
 
-- **`1– أقرأ النصّوص التالية بتأنّ وأتثبّت في معانيها`** — **trois سندات** encadrés bleus, en trois
+- **`1– أقرأ النصّوص التّالية بتأنّ وأتثبّت في معانيها`** — **trois سندات** encadrés bleus, en trois
   colonnes, chacun surmonté du nom de son auteur **en bleu** et portant, en bas de cadre, un
   **portrait photographique noir et blanc non légendé**. De droite à gauche : **ماركس** ·
-  **نيتشه** · **فرويد**. Les trois cadres sont reliés par une **flèche rouge** descendant vers un
+  **نيتشه** · **فرويد**. Les trois cadres sont reliés par **trois flèches rouges**, une par cadre, montant du
   bandeau gris commun portant **`فلاسفة الظنّة`**.
   ⚠️ **Aucun des trois سندات ne porte de référence bibliographique** — ni ouvrage, ni traducteur,
   ni page. C'est la seule série de سندات de la tranche dans ce cas.
 
   | Auteur | Thèse (reformulée, R-2) |
   | :-- | :-- |
-  | **ماركس** | Dans la vie ordinaire, n'importe quel boutiquier sait parfaitement distinguer entre ce que **chacun prétend être** et ce qu'il est **effectivement** ; mais notre histoire, elle, **n'est pas encore parvenue** à cette connaissance courante. Chaque époque croit à la véracité de ce qu'elle dit d'elle-même, et aux **illusions qu'elle tisse à son propre sujet**. |
+  | **ماركس** | Dans la vie ordinaire, n'importe quel boutiquier sait parfaitement distinguer entre ce que **chacun prétend être** et ce qu'il est **effectivement** ; mais notre histoire, elle, **n'est pas encore parvenue** à cette connaissance courante. Pour chaque époque, **l'histoire** croit à la véracité de ce que cette époque dit d'elle-même, et aux **illusions qu'elle tisse à son propre sujet**. |
   | **نيتشه** | Interroger directement le sujet sur lui-même et sur les **ombres** que la pensée saisit d'elle-même, c'est une entreprise **pleine de périls** : il peut être utile et important, pour l'activité du sujet, qu'il **produise de soi une interprétation fausse**. |
   | **فرويد** | Notre expérience quotidienne la plus personnelle nous met devant des idées qui nous viennent **sans que nous en connaissions la source**, et devant le résultat d'une pensée dont les mécanismes de production nous **restent cachés**. Tous ces actes conscients demeurent **incohérents et incompréhensibles** si nous nous obstinons à prétendre que c'est **par la conscience** que se perçoit tout ce qui se passe en nous en fait de faits psychiques. |
 
@@ -4403,8 +4404,8 @@ sur fond noir. **Ni légende, ni attribution.**
 **`هيدغر`**, à côté d'un **portrait photographique** de l'auteur. Aucune référence
 bibliographique imprimée : ni ouvrage, ni traducteur, ni page. **R-2 : non recopié.**
 
-> **Thèse reformulée** : même quand la langue impose des **noms** à tout ce qui se répand dans
-> l'être, il faut encore trouver **un seul mot** — car l'être se dit en tout lieu, à chaque
+> **Thèse reformulée** : **pour que** la langue puisse donner des **noms** à tout ce qui se répand dans
+> l'être, il faut trouver **un mot unique** — car l'être **parle** en tout lieu, à chaque
 > instant, et à travers toute langue. Et la difficulté **n'est pas** de trouver dans l'esprit le
 > mot qui s'accorde à l'être : elle est de **tenir ce mot dans la discipline d'une pensée
 > véritable**.
@@ -4458,7 +4459,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   > – إبراز الطابع الإجرائي للمفهوم على اعتبار أن دلالته تسمح بحلّ مشكل ما.
 - **`التمشّيات:`** (p.102, cartouche ocre, quatre cases blanches) — **4 étapes, comptées**,
   verbatim :
-  1. `أستحضر دلالة شائعة للجسّد.`
+  1. `أستحضر دلالة شائعة للجسد.`
   2. `أبحث عن بعض المؤشّرات وأبيّن بها هشاشة هذه الدلالة.`
   3. `أختار مرجعيّة نظريّة وأحدّد من خلالها دلالة الجسد الخاص. أراعي في ذلك التوافق مع المؤشرات التي أثرتها في التمشّي الثاني.`
   4. `أبيّن إجرائيّة هذه الدلالة من خلال بيان ما تستطيعه لمعالجة مشكل ما.`
@@ -4476,7 +4477,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   négation qui distingue la مماثلة d'une simple comparaison.
 - **`السند`** — **extrait de ديكارت**, **R-2 : non recopié**. Référence imprimée, verbatim, en
   bas du cadre : **`ديكارت انفعالات النفس`** — sans traducteur, sans éditeur, sans page.
-  **Thèse reformulée** : la mort **ne survient pas** par une défaillance de l'âme, mais **seulement**
+  **Thèse reformulée** : la mort **ne survient jamais** par une défaillance de l'âme, mais **seulement**
   par la corruption de l'une des parties principales du corps. Il faut donc admettre que le corps
   d'un homme **vivant** diffère de celui d'un homme **mort** comme une horloge, ou toute autre
   machine automatique, diffère d'elle-même quand elle est montée et qu'elle contient en soi le
@@ -4484,7 +4485,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   fonctionnement — et cette même horloge, ou cette même machine, quand elle **se brise** et que
   son principe de mouvement s'arrête.
 
-  ⚠️ **Négation à conserver absolument** : `لنعتبر بأنّ الموت لا يأتي بسبب هفوة من النفس، ولكن
+  ⚠️ **Négation à conserver absolument** : `لنعتبر بأنّ الموت لا يأتي إطلاقا بسبب هفوة من النفس، ولكن
   فقط بسبب فساد أحد الأجزاء الرئيسيّة للجسم`. C'est **l'inverse** de la thèse populaire ; la
   perdre détruit l'argument que l'exercice demande d'évaluer.
 - **`المهام:`**, verbatim :
@@ -4521,9 +4522,9 @@ d'un filet grenat : **`نافذة`** / **`نص مطوّل`**.
 1. Haut de page, cadre noir : détail d'une **peinture** — deux mains tournant la page d'un
    **livre enluminé** ouvert, manche rouge et or, sur fond de tenture rouge. **Ni légende, ni
    attribution.**
-2. Colonne de droite, cadre noir : reproduction d'une **couverture de livre** portant, imprimé sur
+2. En bas à gauche, cadre noir : reproduction d'une **couverture de livre** portant, imprimé sur
    la couverture elle-même, `DESCARTES` / `méditations métaphysiques` / `GF-Flammarion`, avec un
-   détail de peinture (personnage vu de dos, tenant des jetons). **Deux légendes imprimées**,
+   détail de peinture (personnage vu de dos, tenant des cartes à jouer). **Deux légendes imprimées**,
    chacune précédée d'un triangle :
    - `▲ التأملات الميتافيزيقية`
    - `► ديكارت ( 1596 – 1650 )` puis, sur la ligne suivante, **`René DESCARTES`**
@@ -4750,34 +4751,37 @@ repères *de lecture* proprement dits sont au nombre de **25**.
     **sentir** — lequel, ainsi entendu, **n'est rien d'autre que penser**.
     ⚠️ **Point cardinal du repère R20** : `الإحساس ليس شيئا آخر غير التفكير` — la sensation est
     reconduite à la **pensée**, non au corps.
-17. **`في إثبات أن معرفة النفس أيسر من معرفة الجسم` (l.154-157)** — l'esprit se plaît à s'égarer et
+17. **`في إثبات أن معرفة النفس أيسر من معرفة الجسم` (l.143-157)** — il me semble pourtant encore
+    que les choses corporelles, que les sens éprouvent, sont connues bien plus distinctement que
+    cette partie de moi qui ne tombe pas sous l'imagination ; il serait pourtant étrange de mieux
+    connaître des choses douteuses et étrangères à moi que ma propre nature. L'esprit se plaît à s'égarer et
     ne souffre pas d'être tenu dans les bornes du vrai ; qu'on lui lâche donc la bride une fois
     encore, quitte à la reprendre **au moment opportun** : il sera alors plus facile à conduire.
 18. **`حجة بالخلف : قطعة الشمع` (l.158-205)** — prenons le **morceau de cire** tout juste tiré de
     la ruche : il garde le goût du miel, l'odeur des fleurs, sa couleur, sa figure, sa grandeur ;
     il est dur, froid, maniable, et rend un son si on le frappe. Approchons-le du feu : la saveur
     s'évanouit, l'odeur s'exhale, la couleur change, la figure se perd, la grandeur augmente, il
-    devient liquide et brûlant, on ne peut plus le toucher, et il ne rend plus de son. **La même
+    devient liquide et brûlant, il devient presque difficile à toucher, et il ne rend plus de son. **La même
     cire demeure-t-elle après tous ces changements ? Il faut avouer qu'elle demeure** — et
     personne n'en peut douter. Ce que nous connaissions donc en elle avec tant de distinction
     n'était **rien de ce que les sens y avaient remarqué**, puisque tout cela a changé et que la
     cire, elle, demeure. Reste seulement quelque chose d'**étendu, flexible et muable** ; or je ne
     puis parcourir par l'imagination l'infinité des changements dont elle est capable — donc ma
     conception de la cire **n'est pas le fruit de la faculté d'imaginer**. Et l'étendue elle-même
-    n'est pas connue autrement. Il faut donc admettre que **je ne saurais concevoir par
+    n'est-elle pas inconnue, elle aussi, puisqu'elle augmente quand la cire fond et s'échauffe ? Il faut donc admettre que **je ne saurais concevoir par
     l'imagination ce qu'est cette cire, et que seul mon esprit la conçoit**. Cette perception
     n'est **ni une vision, ni un attouchement, ni une imagination** : elle est **une inspection de
     l'esprit** (`لمحة من لمحات الذهن`), qui peut être imparfaite et confuse, ou claire et
     distincte, selon le degré d'attention porté aux éléments qui la composent.
     Citation courte, attribuée : « `الإدراك لمحة من لمحات الذهن` » (repère marginal, p.109-110).
 19. **`اللغة الجارية تكاد تخدعني` (l.206-219)** — les mots ordinaires trompent : nous disons
-    « **voir** » la cire, et non « **juger** » qu'elle est là. De la fenêtre, j'aperçois des hommes
+    « **voir** » la cire, et non « **juger** » que c'est bien elle, parce qu'elle en a la couleur et la figure. De la fenêtre, j'aperçois des hommes
     passer dans la rue et je dis que je **les vois** ; or je n'aperçois que des chapeaux et des
     manteaux, sous lesquels pourraient se cacher des automates. Je juge donc que ce sont des
     hommes : **ce que je croyais voir de mes yeux, je le comprends par la seule puissance de
     juger qui est en mon esprit.**
 20. **`الارتقاء عن المعرفة العامية` (l.220-232)** — qui veut s'élever au-dessus du savoir commun
-    doit se garder des tournures du langage courant, qui prêtent au doute. Ma conception première
+    doit se garder de chercher des occasions de douter dans les tournures du langage courant. Ma conception première
     de la cire, quand je croyais la connaître par les sens externes ou par le sens commun
     (c'est-à-dire par l'imagination), était-elle plus évidente que celle que j'en ai maintenant,
     après un examen plus soigneux ? Il serait **ridicule** d'en douter : qu'y avait-il de distinct
@@ -4786,7 +4790,9 @@ repères *de lecture* proprement dits sont au nombre de **25**.
     même si mon jugement peut encore errer — je ne puis la concevoir ainsi **sans un esprit
     humain**.
 21. **`إقرار أن معرفة الأنا أيسر` (l.233-247)** — que dire enfin de cet esprit, c'est-à-dire de
-    moi-même ? Si le jugement que la cire existe conclut à mon existence, alors la connaissance
+    moi-même ? Il se peut que ce que je vois ne soit pas de la cire, et même que je n'aie pas d'yeux ;
+    mais il est impossible que moi, **qui pense**, je ne sois rien quand je vois ou crois voir. Si le
+    jugement que la cire existe conclut à mon existence, alors la connaissance
     que j'ai de moi est **plus distincte encore**, puisque toute raison de conclure à l'existence
     de la cire conclut **a fortiori** à la mienne — et il en irait de même de toute autre cause.
 22. **`معرفة العالم متوقفة على معرفة الأنا` (l.248-257)** — ce qui vaut pour la cire vaut pour
@@ -4816,9 +4822,9 @@ attribution.** Elle est placée juste avant le passage du morceau de cire.
 
 ##### § نافذة 1.1.6 — مختصرات — p.113-114
 
-**Titre (p.113)** : **`مختصرات`** en calligraphie, dans un cadre blanc à filet noir, posé sur deux
-rectangles superposés — l'un **vert pâle**, l'autre **noir** — et flanqué à droite d'un rectangle
-**vert pâle à filet rouge**.
+**Titre (p.113)** : **`مختصرات`** en calligraphie, dans un cadre blanc à filet noir, posé à gauche
+sur un rectangle **vert pâle à filet rouge**, et flanqué à droite de deux rectangles superposés —
+l'un **vert pâle**, l'autre **noir**.
 
 **Image (p.113, haut à gauche, cadre à filet rouge)** : photographie d'une **plume d'oie** noire
 posée sur des feuillets manuscrits anciens, en camaïeu d'or. **Ni légende, ni attribution.**
@@ -4851,14 +4857,14 @@ sa moitié inférieure est **blanche**. Constaté sur la page, pas déduit.
 lire l'inconscient comme une négation de la liberté.
 ⚠️ **Le مختصر 11 est un encadré de clôture** du مبحث entier : il ne résume aucune notion
 particulière et se termine sur un **paradoxe**, `العمق ليس سوى سرّا سطحيا جدا`.
-⚠️ **Le مختصر 1 est le seul rédigé au présent d'ouverture** (`ما كانت تخامرني قبل اليوم`) ; les
-dix autres commencent tous par un **verbe de bilan à la 1ʳᵉ personne du passé** :
-`تبينت` (×3) · `تمكنت` · `أدركت` (×3) · `عرفت` · `انتهيت` · (et le 11ᵉ, `تلك هي`).
+⚠️ **Le مختصر 1 s'ouvre sur des questions** (`ما الإنسان؟ من أكون؟ من أنا؟`) ; huit autres commencent
+par un **verbe de bilan à la 1ʳᵉ personne du passé** : `تبينت` (×2) · `تمكنت` · `أدركت` (×3) ·
+`عرفت` · `انتهيت` ; le 5ᵉ s'ouvre sur `بما أن`, le 11ᵉ sur `تلك هي`.
 
 **Termes mis en gras par le manuel dans les مختصرات** — relevés :
 p.113 : `إنيتي` · `بالغيريّة` · `الوعي` · `الجسد` · `جسد خاص` · `التاريخ` · `الفعل الاجتماعي` ·
 `الذاتية` · `المعنى` — **9**.
-p.114 : `اللاوعي` · `مهمة` · `الغيرية` (×2) — **4 occurrences, 3 termes**.
+p.114 : `اللاوعي` · `مهمة` · `إنّيته` · `الغيرية` (×2) — **5 occurrences, 4 termes**.
 
 
 ---
@@ -4925,8 +4931,8 @@ p.114 : `اللاوعي` · `مهمة` · `الغيرية` (×2) — **4 occurre
    pour un doublon était le crénage très lâche de la ligne justifiée, qui écarte `ما` de `يريد`
    d'une largeur de mot. **Aucune répétition n'est imprimée.**
 2. **`لييتنز` (p.78) — faux témoin.** Lu ainsi à 150 dpi, ce qui aurait créé une quatrième graphie
-   de Leibniz. À 600 dpi les lettres sont nettes : **`لييبنتز`**, identique aux occurrences de la
-   p.80 et de la p.82. **Une seule graphie dans toute la sous-section.**
+   de Leibniz. À l'agrandissement les lettres sont nettes : **`ليبنتز`**. **Deux graphies dans la
+   sous-section** : `ليبنتز` (p.78, p.80) et `ليبنيتز` (p.79, p.80, p.82).
 3. **Encadré `مفاهيم` de la p.80 — répartition inversée.** À 150 dpi `الدهر` et `الثبات` semblent
    tomber dans le cadre `مجاورة`, parce que les deux cadres blancs sont **emboîtés en escalier**
    et que chaque liste est composée **en zigzag sur deux colonnes internes**. À 600 dpi la
@@ -4955,7 +4961,7 @@ imprimés sont des références : `ج3 ص 32` (p.76) et `ص 61` (p.76).
 - **Dilthey — 2 formes** : `ولهايم دلتاي` (p.76, col. gauche, en gras) · **`ديلتاي`** (p.78, bloc
   `قيل في التأويل`). Vérifié à 600 dpi : le ي après le د est **présent** p.78, **absent** p.76.
 - **Ricœur — 2 formes** : `بول ريكور` (p.76) · `ريكور` (p.78).
-- **Leibniz — 1 seule forme** : `لييبنتز` (p.78, p.80 ×2, p.82). Aucune variante.
+- **Leibniz — 2 formes** : `ليبنتز` (p.78, p.80) · `ليبنيتز` (p.79, p.80, p.82).
 - **Bergson — 1 forme** : `برغسون` (p.79 ×2, p.80 ×3).
 - **Cités sans aucune graphie latine** : `فوكو` · `ماركس` · `نيتشه` · `فرويد` · `هيدغر` ·
   `سارتر` · `هيغل` · `سبينوزا` · `برانشفيك` · `نيوتن وكلارك` · `كانط` · `أرسطو` · `ديكارت` ·
@@ -5110,10 +5116,10 @@ phénoménologie en France (p.88) et l'année de la 1ʳᵉ édition de Levinas (
   `Phychanalyse existentielle`, `Sartre`, `Libre projet`, `Choix originel`, `Personne`,
   `Freudo-marxisme`, `Marcus`, `Reich` (p.86) · `Phénoménologie`, `Lambert`, `Kant`, `Hegel`,
   `Husserl` (p.87). **Aucune** dans p.88, p.89 et p.90.
-- **Termes translittérés relevés tels quels** : `الليبيدو` · `الإيروس` · `تاناتوس` ·
+- **Termes translittérés relevés tels quels** : `الليبيدو` · `الإيروس` · `تناتوس` ·
   `العصاب` / `الذهان` / `هيستيرية` · `الفينومينولوجيا` / `فينومينولوجيات` / `فينومينولوجيين` ·
   `ترنسندنتالي` / `الترنسندنتالي` · `الظاهراتية` · `فينومو` / `لوغوس` · `الكوجيطو` ·
-  `الإيتيقا` · `بيناذاتية` · `الميتافيزيقا` · `قاليمار` (Gallimard) · `الهذا` (dans
+  `الإيتيقا` · `بينذاتية` · `الميتافيزيقا` · `قاليمار` (Gallimard) · `الهذا` (dans
   `الأنا والهذا`, titre de Freud).
 
 **Incertitudes (p.83-90)**
@@ -5217,8 +5223,8 @@ telle qu'elle s'affiche ; l'étalon impose que le nombre **logiquement premier s
 | p.96, ابن خلدون | `(1406 - 1332` | `1332 – 1406` | **ordre correct** |
 | p.92, article d'encyclopédie | `(1510 - 1509` | `ص 1509 – 1510` | **pagination, pas un intervalle de dates** |
 
-**Aucun intervalle retourné dans p.91-97 — ni dans toute la tranche p.75-97.** Sur les **18**
-intervalles de dates que porte la sous-section 1.1.3.2, **18 sont dans le bon ordre logique**.
+**Aucun intervalle retourné dans p.91-97 — ni dans toute la tranche p.75-97.** Sur les **17**
+intervalles de dates que porte la sous-section 1.1.3.2, **17 sont dans le bon ordre logique**.
 Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page de la
 `المقدمة`, p.96). L'étalon bidi établi au مبحث voisin (`(1908—1961)` rendu `1961—1908`) est
 **confirmé neuf fois de plus** ici.
@@ -5313,7 +5319,7 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
     شدّة posée sur le **ه** (l'orthographe attendue la met sur le **م** final, `المهامّ`),
     `التالية` **sans**. Les deux formes sont fautives, et symétriquement.
 34. **p.98 — numérotation des مهامّ irrégulière** : `1–`, `2–`, `3–` sans espace ; `4 –`, `5 –`,
-    `6 –` avec une espace avant le tiret ; la septième porte un **point** : `7.`.
+    `6 –` avec une espace avant le tiret ; la septième porte un **tiret bas** : `7_`.
 35. **p.100 — `كيفيات`** : le titre calligraphié de la نافذة est composé **sans شدّة** sur le ي.
 36. **p.104 vs p.105/112 — deux graphies du titre de l'œuvre** : `التأملات الميتافيزيقية` (légende
     p.104, **sans شدّة**) contre `التأملات الميتافيزيقيّة` (titre p.105 et référence p.112,
@@ -5343,7 +5349,7 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
 **Fausses pistes écartées (p.98-114)**
 
 13. **`فلاسفة الظنّة` cru absent — le piège exact que la consigne signale.** La consigne de tranche
-    annonce `بحث وتحقيق : فلاسفة الظنّة` ; le cartouche de la p.98 imprime `مدرسة الظنّة` /
+    annonce `بحث وتحقيق : فلاسفة الظنّة` ; le cartouche de la p.98 imprime `مدرسة الظّنة` /
     `L'école du soupçon`. J'ai failli écrire que le titre annoncé « n'existe pas ». **Il existe** :
     c'est le bandeau gris de la **p.99**, sous les trois portraits. Les **deux** formes sont
     imprimées, à une page d'écart. Constat correct : « `فلاسفة الظنّة` est absent **de la p.98** »,
@@ -5351,9 +5357,8 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
     ⚠️ **Seconde fausse piste, logée dans la première.** J'ai d'abord transcrit les deux titres
     `الظّنّة` (deux شدّة), puis cru voir la شدّة se **déplacer** de l'un à l'autre. Les deux
     lectures étaient fausses. Agrandissement 600 dpi recadré sur le seul mot, sur **chacune** des
-    deux pages : le ظ ne porte que **son propre point diacritique**, et **une unique شدّة est
-    posée sur le ن** — `الظنّة`, **identique** aux deux pages. La seule différence réelle entre les
-    deux titres est donc `مدرسة` contre `فلاسفة`. Le premier recadrage, trop à gauche, avait attrapé
+    deux pages : une unique شدّة par titre, posée sur le **ظ** p.98 (`مدرسة الظّنة`) et sur le
+    **ن** p.99 (`فلاسفة الظنّة`). Les deux titres diffèrent donc aussi par la place de la شدّة. Le premier recadrage, trop à gauche, avait attrapé
     `مدرسة` au lieu de `الظنّة` : **une vérification qui vise à côté du mot ne vérifie rien.**
 14. **Quatre repères comptés p.109 au lieu de trois.** Le troisième bloc marginal se termine par
     un retour à la ligne suivi de `الإدراك لمحة من لمحات الذهن`, ce qui, à 150 dpi, ressemble à un
@@ -5398,8 +5403,8 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 - **Graphies latines de p.98-114 — 6 en tout** : `L'école du soupçon` et
   `P.Ricoeur - Le conflit des interprétations` (p.98) ; `DESCARTES`, `méditations métaphysiques`,
   `GF-Flammarion` (reproduits sur la couverture) et `René DESCARTES` (p.104). **Les p.99, 100,
-  101, 102, 103 et 105 à 114 n'en portent aucune** — neuf pages consécutives sans un seul
-  caractère latin.
+  101, 102, 103 et 105 à 114 n'en portent aucune** — dix pages consécutives (105 à 114) sans un
+  seul caractère latin.
 - **Termes translittérés relevés tels quels** : `الظنّة` / `الظنّة` / `التظنّن` / `تظنن` ·
   `الفينومينولوجيا` (p.98) · `الميتافيزيقيّة` · `أنطولوجي` (p.113) · `الكينونة` · `الإنية` /
   `إنيتي` / `أنيتي` / `إنّيته` · `الغيريّة` / `الغيرية` · `اللاّ أنا` (p.114).
@@ -5424,8 +5429,8 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 - **`(مع مراجعة لجنة التأليف)` (p.112)** : le manuel indique que la commission de rédaction a
   **révisé** la traduction d'عثمان أمين. Le texte imprimé n'est donc pas identiquement celui de
   l'édition citée ; **je ne peux pas dire ce qui a été modifié**, et je ne le suppose pas.
-- **Titre de la sous-section 1.1.3.3** : deux titres sont imprimés (`مدرسة الظنّة` p.98,
-  `فلاسفة الظنّة` p.99). J'ai retenu **`مدرسة الظنّة`** en tête de section parce qu'il est dans le
+- **Titre de la sous-section 1.1.3.3** : deux titres sont imprimés (`مدرسة الظّنة` p.98,
+  `فلاسفة الظنّة` p.99). J'ai retenu **`مدرسة الظّنة`** en tête de section parce qu'il est dans le
   **cartouche de titre**, et signalé l'autre. Ce choix est **le mien**, il n'est pas dicté par le
   manuel.
 
@@ -5446,14 +5451,14 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 **Frontières réelles contre frontières annoncées** — quatre écarts constatés :
 1. Le سياق `التحليل النفسي` court jusqu'au **haut de la p.87** (annoncé p.83-86), et
    `الفينومينولوجيا` s'ouvre **au milieu** de la p.87.
-2. Le titre de la `1.1.3.3` est **`مدرسة الظنّة`** (p.98) et **`فلاسفة الظنّة`** (p.99), non l'un
+2. Le titre de la `1.1.3.3` est **`مدرسة الظّنة`** (p.98) et **`فلاسفة الظنّة`** (p.99), non l'un
    seulement.
 3. La `1.1.6 مختصرات` occupe **deux** pages, p.113 **et** p.114, non une seule.
 4. La p.114 **ne commence pas** le مبحث 1.2 : elle **achève** le مبحث 1.1.
 
-**Étalon bidi — bilan sur la tranche entière.** **21 intervalles de dates** ont été relevés dans
-p.75-114 (0 en p.75-82, 8 en p.83-90, 9 en p.91-97 dont un qui était une pagination, 2 en
-p.104-105, plus 2 paginations en p.92 et p.112). **Tous les 21 sont dans le bon ordre logique** ;
+**Étalon bidi — bilan sur la tranche entière.** **19 intervalles de dates** ont été relevés dans
+p.75-114 (0 en p.75-82, 8 en p.83-90, 9 en p.91-97, 2 en p.104-105), plus 2 paginations en p.92
+et p.112. **Tous les 19 sont dans le bon ordre logique** ;
 **aucun `[sic]` n'a été posé**. La méthode qui a permis de trancher sans jamais se fier à l'œil :
 `pdftotext -layout` sur la page isolée, dont la couche-texte est en **ordre visuel** et donne donc
 directement la séquence telle qu'elle s'affiche de gauche à droite — sur quoi l'étalon
@@ -5464,13 +5469,13 @@ s'applique mécaniquement. **Réutilisable tel quel sur les tranches suivantes.*
 
 - **Structure (فهرس, p.405–406)** :
   - `1.2.1` نافذة مدخل إلى التفكير في المسألة — p.116
-    - وضعيّة استكشافيّة أولى : نص **محمد ه** [?] — p.117 (nom tronqué au فهرس, voir §6)
+    - وضعيّة استكشافيّة أولى : نص **محمد عبده** — p.117 (nom tronqué au فهرس, lu sur la page)
     - وضعيّة استكشافيّة ثانية : مقطع من شريط « **مغامرات الحاخام يعقوب** » — p.119
     - وضعيّة استكشافيّة ثالثة : نص **مونتانيو** — p.121
     - الأبعاد الإشكاليّة للمسألة — p.122
   - `1.2.2` نافذة سندات التفكير في المسألة — p.123–176 — **28 سندات**
   - `1.2.3` نافذة دعائم للتفكير في المسألة — p.177
-    - `1.2.3.1` تحديدات وتمييزات مفهوميّة — p.178 : **الثقافة – الحضارة** p.178 · **العولمة** · **التمثّلات**
+    - `1.2.3.1` تحديدات وتمييزات مفهوميّة — p.178 : **الثقافة – الحضارة** p.178 · **العولمة** p.183 · **التمثّلات** p.186
     - `1.2.3.2` سياقات فكريّة — p.189 : **الأنثروبولوجيا** p.189 · **الاستشراق** p.195
   - `1.2.4` نافذة كيفيّات التفكير — p.197
   - `1.2.5` نافذة نصّ مطوّل — **بول ريكور** : *التاريخ والحقيقة*, الفصل الثاني — الجزء الثالث — p.201
@@ -5511,6 +5516,3491 @@ s'applique mécaniquement. **Réutilisable tel quel sur les tranches suivantes.*
 - **Bornes de scope** :
   - ✅ INCLUS : الهويّة · الاختلاف · التسامح · الثقافة/الحضارة · العولمة · التمثّلات · الصّورة · المقدّس · التعصّب ; anthropologie, orientalisme.
   - ⛔ EXCLU : idem 1.1 — le programme de شعبة الآداب.
+
+#### مبحث 1.2 — الخصوصيّة والكونيّة — transcription INTÉGRALE (p.115–214)
+
+> ✅ **Portée : p.115–214, le مبحث 1.2 en entier** (2026-12-25) : ouverture et نافذة مدخل (p.115-122), les
+> **28 سندات** (p.123-176), دعائم (p.177-196), كيفيّات (p.197-200), نصّ مطوّل de ريكور (p.201-213), les
+> **9 مختصرات** (p.214). Lu à l'image par trois lecteurs, puis **R-7 à 100 % des pages** par deux relecteurs
+> indépendants : 26 constats, dont 1 substantiel, tous corrigés (rapports :
+> `FableEtudes/campagnes/philosophie-bac-sections/r7-mabhath-1-2-a.md` et `-b.md`).
+>
+> ⚠️ **À ne pas transformer en question** : la phrase « حاولت التماثل » du سند 7 (p.134) ; p.207 l.199 ; p.208
+> `الغربيّة` ; p.211 l.351 ; les jugements datés du سند 13 (الطهطاوي) et les termes raciaux du سند 25.
+
+---
+
+###### Page d'ouverture du مبحث 1.2 — p.115
+
+- **Bandeau du محور** : **الإنساني بين الكثرة والوحدة**
+- **Numéro et titre du مبحث** : pastille bleue **2** — **الخصوصية والكونية** (imprimé sans shadda ici).
+- **Notions (cartouche bleu, dans l'ordre imprimé)** : **الآخر — الاختلاف — التواصل — الصورة — المقدس — الهويّة**
+- **Illustration** : quatre mains de carnations différentes, chacune saisissant le poignet de la
+  suivante et formant un carré, sur fond rouge.
+- **Encadré-citation (cadre rouge)** :
+> إنّ " الاعتراف بالاختلافات – الاعتراف المتبادل بالآخر في غيريّته – يمكن أن يصبح أيضا علامة لهويّة
+> مشتركة ".
+> ▲ **يورغن هابرمس** — **ليباراسيون 31–5–2003**
+
+---
+
+##### § نافذة 1.2.1 — مدخل إلى التفكير في المسألة — p.116-122
+
+###### Page d'ouverture de la نافذة — p.116
+
+- **Titre** : **مدخل إلى** / **التفكير في المسألة**
+- **Illustration** : photographie d'une statue de bronze patinée, un homme nu assis, le menton
+  appuyé sur la main (posture du penseur). Aucune légende.
+- **Encadré-citation (cadre rouge)** :
+> إنّ " كلّ هذا الذي يسمونه العالم الثالث يؤرقه التطلع إلى اللحاق بالعالم الصناعي، من بعض الزوايا على
+> الأقل، وإلى الأخذ بإحدى صورتيه أو بمزيج منهما. فما الذي يعنيه ذلك بالضبط؟ وإلى أي مدى ينبغي الذهاب
+> في هذا اللحاق الملتزم ليستطاع بلوغ ذلك الازدهار المطلوب؟ وهل ينبغي لشعوب العالم الثالث أن تذهب حتى
+> إلى التضحية بقيمها العزيزة عليها، تلك التي خلقت خصوصيتها وفرديتها وهويتها؟ وهل كانت تلك القيم هي
+> ذاتها منشأ التخلّف الذي أصبح الآن باديا للعيان؟ وكلّها أم بعضها فحسب ؟"
+> ▲ **مكسيم رودنسون** — الإسلام والرأسماليّة
+
+---
+
+###### وضعيّة استكشاف أولى — محمد عبده — p.117-118
+
+- **Numérotation imprimée** : pastille rouge **1**, bandeau gris **وضعية استكشاف أولى:**
+- **Auteur tel qu'imprimé** : signature **محمد عبده** (p.117) ; notice **محمد عبده** (p.118). C'est le nom
+  tronqué au فهرس (« محمد ه »). Aucune ligne latine pour lui.
+- **Consigne (encadré vert « أستحضر تمثلاتي... »)** :
+> … وأجيب عن هذا السؤال " هل يفضي الاختلاف بين الحضارات إلى الصدام؟ أعلل جوابي."
+- **Bandeau gris de consigne** : **أتابع التفكير: أقرأ النص بتأنّ، وأفكر…**
+- **Illustration** : portrait photographique ancien d'un homme à barbe blanche, coiffé d'un turban.
+
+**Contenu (reformulé)** : dialogue entre **سبنسر** et **الإمام**.
+1. Spencer demande à l'imam s'il connaît déjà l'Angleterre. Celui-ci y est venu vingt ans plus tôt,
+   dans un but politique particulier : discuter avec les hommes politiques de la question de l'Égypte
+   et du Soudan après l'occupation britannique. Séjour de quelques jours, tenu à sa mission ; arrivé
+   cette fois depuis quelques jours seulement, il n'a pas étudié l'état des gens et préfère
+   l'apprendre de Spencer.
+2. Spencer : les Anglais **régressent** (« يرجعون القهقرى ») ; ils sont aujourd'hui au-dessous de ce
+   qu'ils étaient. La régression touche **la morale et la vertu** ; sa cause est le progrès des **idées
+   matérialistes** (الأفكار الماديّة), qui ont corrompu les Latins d'abord, puis gagné les Anglais, et
+   de même les autres peuples d'Europe.
+3. L'imam place son espoir dans la sagesse d'hommes comme Spencer, pour faire triompher **le droit et la
+   vertu** sur les idées matérialistes. Spencer répond qu'il n'y a **pas d'espoir** : ce courant doit
+   aller jusqu'à son terme en Europe, où désormais **le droit appartient à la force**.
+4. L'imam : c'est aussi ce que croient les Orientaux ; **les manifestations de la force** les ont poussés
+   à **imiter les Européens dans ce qui n'est pas utile**, sans examiner d'où vient cette force.
+5. Spencer : l'idée du droit est effacée de l'esprit des Européens ; on verra les nations s'entrechoquer
+   pour savoir laquelle, la plus forte, dominera le monde.
+6. Il interroge ensuite l'imam sur le Créateur : est-il **dans** le monde ou **hors** de lui ? Trois
+   réponses sont distinguées : **علماء الأثر** (Dieu est au-dessus de toute chose, séparé du monde) ;
+   **المتكلمون** (il n'est **ni dans** le monde **ni hors** de lui) ; **الصوفيّة القائلون بوحدة الوجود** (toute
+   chose dans le monde est une manifestation de son existence). L'imam conclut : nous croyons que Dieu
+   est un existant **non personnifié** (« موجود غير مشخص »).
+7. Spencer, manifestement réjoui, juge l'idée difficile à comprendre et reconnaît dans ses
+   interlocuteurs des esprits qui approfondissent la pensée autant que les Européens.
+
+Portée pour la مسألة : deux hommes de civilisations différentes dialoguent, se corrigent et se
+reconnaissent mutuellement ; le texte sert à mettre en question l'idée que la différence mène au choc.
+
+**Source imprimée (1 ligne)** :
+> **محمد عبده** — **الأعمال الكاملة؛** ص 492 – 394.
+
+⚠️ Pagination **492 – 394** [sic] : bornes imprimées dans l'ordre décroissant.
+
+**Notice marginale sur l'interlocuteur (encadré vert, p.117) — verbatim** :
+> **سبنسر ( 1820 – 1903 )** `Herbert SPENCER` — فيلسوف أنڤليزي اهتمّ بعلوم الطبيعة. كانت له نزعة تطوريّة
+> بلورها في مؤلّفاته: الثبات الاجتماعي (1850)؛ مبادئ علم النفس (1855)؛ مبادئ البيولوجيا (1864)؛ مبادئ
+> علم الاجتماع (1877 – 1896)
+
+**الكاتب (notice, p.118) — verbatim** :
+> **محمد عبده : ( 1848 – 1905)** — مفكّر مصري، عمل رئيسا لتحرير جريدة" الوقائع المصرية " الرسمية
+> ( 1880 ). أسهم مع جمال الدين الأفغاني في تأسيس " الحزب الوطني الحر ". شارك في الثورة العرابية ونفي إلى
+> بيروت ( 1882 ) ثم التحق بالأفغاني بباريس ( 1883 ) حيث أدارا معا جمعية " العروة الوثقى" وأصدرا جريدة
+> باسمها. عاد إلى بيروت ( 1885 ) وأسس جمعية للتقريب بين الأديان. أعيد إلى مصر ( 1889 ) حيث اعتزل العمل
+> السياسي وانصرف إلى شؤون التربية والتعليم وإصلاح شؤون الأزهر. عُيّن مفتيا للديار المصرية ( 1905 )
+> واستقال من مجلس إدارة الأزهر احتجاجا على عرقلة الخديوي عباس لحركة إصلاح التعليم فيه.
+
+**المهامّ (verbatim, p.118 — 7 puces)** :
+- ينتمي الرجلان إلى زمان واحد وإلى حضارتين مختلفتين: أحدد ملامح هذه العناصر الثلاثة.
+- أحدد صورة الحضارة الأوروبيّة في ذهن سبنسر وفي ذهن محمد عبده. هل من تطابق بين الصورتين؟
+- أحدد صورة الحضارة العربيّة في ذهن سبنسر وفي ذهن محمد عبده. هل من تطابق بين الصورتين؟
+- كيف يتعقل الرجلان العلاقة بين الحضارتين؟
+- أستخلص القواسم المشتركة بين الرجلين.
+- هل يفضي اختلاف الحضارات بالضرورة إلى رفض التواصل بينها أم يبقى الاعتراف المتبادل ممكنا؟
+- أستعيد تمثلاتي السابقة وأمتحن وجاهتها في ضوء المهام التي أنجزتها. أحرّر فقرة في الغرض وأقارنها
+  بالفقرة التي سبق أن حررتها.
+
+---
+
+###### وضعيّة استكشاف ثانية — مقطع من شريط « مغامرات الحاخام يعقوب » — p.119-120
+
+- **Numérotation imprimée** : pastille rouge **2**, bandeau gris **وضعية استكشاف ثانية :**
+- **Consigne (encadré gris « أستحضر تمثلاتي... »)** :
+> …وأجيب عن هذا السؤال " هل يعي العنصري بعنصريته" ؟أعلّل جوابي:
+- **Bandeau gris de consigne** : **أتابع هذا المشهد من الفلم… وأفكّر:**
+- **Chapeau (verbatim)** :
+> **فكتور بيفار ( لويس دي فيناس ) صناعي ثري في طريقه إلى حفل زفاف ابنته صحبة سائقه. كان في عجلة من أمره
+> مما اضطرّه إلى مجاوزة قافلة السيارات منتهكا الخط المتواصل. أتابع الحوار الذي دار بينه وبين سلمان:**
+
+**Contenu (reformulé)** — dialogue sur deux colonnes (droite puis gauche) ; **ب** = بيفار, **س** = سلمان,
+plus **الفرنسي** et **حرس المرور** :
+1. En doublant la file, Pivert (بيفار) commente la nationalité des conducteurs : il n'aime pas les
+   Anglais ; Salomon (سلمان) répond qu'il les aime bien. Suivent un Suisse, un Allemand, un Belge :
+   « on n'est plus en France ici ». Les Belges ? « Ils nous polluent ».
+2. Il se trouve à côté d'une voiture propre, silencieuse, sans fumée, et s'en félicite : c'est un
+   Français. Or c'est ce Français qui l'insulte violemment pour n'être pas resté dans la file ; Pivert
+   se retourne aussitôt : voilà comment sont les Français.
+3. L'agent de la circulation montre un cortège de mariage. Pivert, qui marie lui aussi sa fille,
+   s'étonne que **la mariée soit noire** et le marié blanc ; l'agent répond : « et alors ? ».
+4. Salomon : cela n'arrivera pas à Monsieur, que sa fille épouse un Noir. Que veut-il dire ? Que
+   Monsieur est **un peu raciste**. Pivert nie avec indignation (« عنصري! أنا، عنصري! ») et, dans la même
+   phrase, remercie Dieu que sa fille épouse un Français **bien blanc**.
+
+Ressort de la situation : **la dénégation du racisme en est l'aveu** ; le raciste ne se sait pas raciste.
+Ses jugements ne reposent sur aucun fait : le « bon » Français contredit immédiatement le stéréotype.
+
+**Notice du film (encadré vert, p.119) — verbatim** :
+> **"مغامرات الحاخام يعقوب "** لجرار أوري، من أهم أفلام لويس دي فيناس. هذا الفلم الكوميدي شاهده الملايين من
+> الناس، تضمّن نقدا لاذعا لكلّ أشكال العنصريةّ.
+
+- **Illustration (p.119)** : image d'un couple noir en tenue de fête, bordée comme un timbre-poste,
+  portant en français : `Moi, raciste ! Salomon ! Ah non, Dieu merci !`
+
+**المهامّ (verbatim, p.120 — 5 puces)** :
+- عمّ يكشف سلوك بيفار؟ أتبيّن الصورة التي يحملها عن ذاته وعن الآخرين.
+- ينكر بيفار أن يكون عنصريّا: أعلّل موقفه.
+- هل سبق أن قمت بسلوك يشبه سلوك بيفار؟ أستحضره، وأتصوّر وقعه على الآخرين.
+- هل سبق أن كنت ضحيّة لمثل هذا التصرّف؟ أستحضر الواقعة وأصف شعوري وقتها؟
+- أحدّد بعض الأسباب التي تفسّر العنصريّة. لِمَ يجب أن نتطهّر منها؟ وكيف يكون ذلك ممكنا؟
+
+- **Illustration (p.120)** : gravure ancienne — un homme blanc à chapeau et canne pointe le doigt vers un
+  homme noir agenouillé près d'une caisse ; une femme noire porte un enfant ; tonneau, palmier, voilier.
+- **Encadré-citation (p.120, cadre rose, non signé)** :
+> "عنصري! أنا، عنصري! سلمان! عنصري! لا أبدا!"
+
+---
+
+###### وضعيّة استكشاف ثالثة — مونتانيو / Michel Eyquem de MONTAIGNE — p.121
+
+- **Numérotation imprimée** : pastille rouge **3**, bandeau gris **وضعية استكشاف ثالثة :**
+- **Auteur tel qu'imprimé** : signature et notice **ميشال إيكام دو مونتانيو** ; ligne latine
+  **`Michel Eyquem de MONTAIGNE`**.
+- **Consigne (encadré gris « أستحضر تمثلاتي... »)** :
+> … وأجيب عن هذا السؤال "هل توجد شعوب همجيّة ؟" أعلل جوابي مستندا إلى بعض الأمثلة من عاداتهم:
+- **Bandeau gris de consigne** : **أتابع التفكير: أقرأ النص وأفكر…**
+- **Illustration** : portrait peint de Montaigne, crâne dégarni, fraise blanche.
+
+**Thèse (reformulée)** : la diversité des mœurs d'une nation à l'autre **ne touche l'auteur que par le
+plaisir de la variété** : chaque conduite a sa justification. À l'étranger, quand on lui demandait par
+courtoisie s'il voulait être servi à la française, il s'en moquait et se jetait toujours vers les tables
+les plus remplies d'étrangers. Il **a honte** de ses compatriotes, entichés de cette sotte humeur qui
+s'effarouche des mœurs contraires aux leurs : ils se croient hors de leur élément dès qu'ils sont hors
+de leur village, s'accrochent partout à leurs usages, fuient les étrangers, fêtent comme une aventure la
+rencontre d'un compatriote en Hongrie et s'unissent à lui pour dénigrer les mœurs « barbares » qu'ils
+voient. Conclusion **ironique** : comment ne seraient-elles pas barbares, **puisqu'elles ne sont pas
+françaises** ? (« مادامت ليست فرنسية »). Le jugement de barbarie ne dit donc rien de l'autre ; il érige sa
+propre coutume en norme.
+
+**Source imprimée (2 lignes)** :
+> **ميشال إيكام دو مونتانيو** " المقالات " الكتاب 3 الفصل 9
+> `Michel Eyquem de MONTAIGNE`, *`Les Essais`*, `L III, chp. 9`
+
+**Notice marginale (encadré vert) — verbatim** :
+> **ميشال إيكام دو مونتانيو**(1533–1592) — أخلاقي فرنسي شهير وكاتب ممتاز ولد في قصر مونتانيو في أسرة
+> كاثوليكية وقد عرف باعتداله وتسامحه.
+
+**المهامّ (verbatim — 6 puces)** :
+- ما الذي يميّز موقف الكاتب من الغرباء عن موقف غيره من الفرنسيين؟
+- هل تواصل هذا النفور من الغرباء في زماننا الرّاهن؟ أسرد بعض الوقائع.
+- لو كنت مكان الكاتب هل أتصرّف إزاء الغرباء تصرّفه إزاءهم؟
+- أتخيّل نفسي في بلد أجنبي ووجدت من الناس نفورا: كيف أعيش هذا الوضع؟ وهل أبرّر تصرفهم تجاهي؟
+- هل في تنوع أحوال الأمم نعمة أم نقمة؟
+- أستخلص القيمة الأخلاقيّة لموقف الكاتب وأراجع في ضوئها تمثّلاتي السابقة.
+
+- **Illustration (bas)** : portrait d'un homme au visage peint d'ocre, coiffe à fleur, lance à la main.
+- **Encadré-citation (cadre rose)** :
+> " البربري هو من يعتقد في وجود البربريّة ".
+> **كلود ليفي ستراوس**
+
+---
+
+###### الأبعاد الإشكاليّة للمسألة — p.122
+
+Page-atelier à remplir par l'élève, sans contenu doctrinal.
+
+- **Bandeau gris** : **أستعيد تأملاتي السابقة تأسيسا للمتابعة وأُنجز المهام التاليّة:**
+
+**Tâche 1** :
+> ما قيمة التساؤل عن الخصوصيّة والكونيّة؟
+
+  → 3 lignes pointillées.
+
+**Tâche 2** :
+> ما هي أهمّ الأسئلة التي يمكن أن أطرحها في خصوص….
+
+  → deux colonnes de 5 lignes : à droite **الحضارة التي أنتمي إليها؟** — à gauche **علاقتها بالحضارات الأخرى؟**
+> أنتبه، في صياغة الأسئلة، إلى معاني: الآخر – الاختلاف – التواصل – الصورة – المقدس – الهوية.
+
+**Tâche 3** :
+> أشتغل على الأسئلة: أؤلّف بينها، أميّز بين مستويات طرحها وأصوغها في مشكلات فلسفية:
+
+  → 3 lignes.
+> أنتبه، في صياغة المشكلات، إلى التمفصل المنطقي بينها، راهنيّتها، وانهمامي بها…
+
+**Tâche 4** :
+> أحدد رهانتي [sic] من التفكير في هذه المشكلات
+
+  → 3 lignes.
+
+---
+
+##### § نافذة 1.2.2 — سندات التفكير في المسألة — p.123-149 (سندات 1→14)
+
+###### Page d'ouverture de la نافذة — p.123
+
+- **Titre** : **نافذة سندات** / **التفكير في المسألة**
+- **Illustrations** : (haut) frise gravée en couleur, scènes de personnages noirs en pagnes, avec arc,
+  cases et végétation ; (milieu) pile de livres anciens reliés, l'un ouvert au sommet ; (bas) léopard
+  rugissant face à un mouton, sur fond rouge.
+- **Encadré-citation 1 (cadre rouge)** :
+> " اتحاد انسجامي يجعل كلّ الأجزاء التي تبدو لنا متعارضة، تساهم في الخير العام للمجتمع، كما يساهم تنافر
+> الأصوات، في الموسيقى، في الاتفاق الكلّي،.. إنّه الانسجام الذي تنجم عنه السعادة، التي هي السلام الحقيقي.
+> إنّ هذا الحال هو كحال أجزاء هذا الكون المرتبطة أبديا بفعل بعضها، وبردّ فعل بعضها الآخر."
+> ▲ **مونتسكيو** — **روح القوانين**
+- **Encadré-citation 2 (cadre rose)** :
+> "ذات يوم خرجت أوروبا البشرية من أوروبا الجغرافية واستولت تدريجيا على سائر البسيطة. ليس في هذا الأمر ما
+> يدعو إلى الدهشة إذ سبقت شعوب أوروبا في هذا الميدان شعوب كثيرة في القارات الأخرى. "
+> **عبد الله العروي**
+
+---
+
+###### سند 1 — تايلور / Charles TAYLOR — « مساءلة الهوية » — p.124-125
+
+- **Auteur tel qu'imprimé** : **تشارلز تايلور** (source et notice) ; **تايلور** (encadré) ; ligne latine **`Charles TAYLOR`**.
+- **Titre du سند** : **مساءلة الهوية**
+- **Source imprimée (2 lignes)** :
+  **تشارلز تايلور**، منابع الأنا: تكوين الهوية المعاصرة
+  `Charles TAYLOR; Les sources du Moi, La formation de l'identité moderne, éd. Seuil, 1998, p46.`
+- **Illustrations** : (p.124) portrait photographique de l'auteur ; (p.125) silhouette humaine debout, au
+  centre d'un tourbillon de silhouettes superposées ocre et noires.
+
+**التمهيد (verbatim)** :
+> يكون الإنسان بهويّته يحملها قدرا مقذوفا إليه بحكم انتماء حدث بغلبة الظرف وقرار اللحظة. ويحدث للمرء أن
+> يتيه عن ذاته حين لا يرتضي انتماء لا يكون قد اختاره بقراره فينقلب الانتماء غربة تدعو إلى استحداث موقع
+> جديد يضفى [sic] المعنى على هويّة أصبحت من إنشائه.
+
+**Thèse (reformulée)** :
+1. Le meilleur accès au problème est la question de l'identité, que les gens posent spontanément sous la
+   forme « من أنا؟ ». On **ne peut pas** y répondre **nécessairement par un nom ou une généalogie** : la réponse
+   est la reconnaissance de ce qui compte essentiellement pour nous. Savoir qui je suis, c'est savoir
+   **quelle position (الموقع) j'occupe**.
+2. L'identité se détermine par les **engagements** (الالتزامات) et les modes d'accomplissement de soi qui
+   fixent le **cadre** (الإطار) ou l'**horizon** (الأفق) dans lequel je peux juger, cas par cas, ce qui est bon,
+   ce qu'il convient de faire, ce que j'accepte ou ce à quoi je m'oppose. C'est l'horizon à l'intérieur
+   duquel je peux **prendre position**.
+3. Deux déterminants : un engagement moral ou spirituel (être catholique, anarchiste) ; la nation ou la
+   tradition à laquelle on appartient (être arménien, québécois). Cela ne veut **pas seulement** dire qu'on y
+   est fortement attaché : ces appartenances **donnent le cadre** où l'on détermine sa position face au bien,
+   au digne et à l'admirable. Preuve par le contraire : si ces personnes perdaient leur engagement ou les
+   déterminants de leur identité, elles seraient comme **égarées** et ne sauraient plus ce que les choses
+   signifient pour elles.
+4. Cette situation existe : c'est la **« crise d'identité »** (« أزمة هويّة »), forme aiguë de désorientation. On
+   la décrit en disant que l'on ne sait plus qui l'on est ; c'est aussi une perte radicale de certitude
+   quant à sa situation. Le cadre où les choses prennent un sens stable manque, et les possibilités de la
+   vie ne peuvent plus être perçues comme bonnes ou mauvaises, pleines de sens ou creuses : expérience
+   **douloureuse et effrayante**.
+
+Cible : l'identité réduite à l'état civil ou à la simple appartenance de fait.
+
+**الهامشان (verbatim, p.125 — 2 notes)** :
+> 1– يشير الكاتب إلى أطروحته التي أعلن عنها في فقرة سابقة والقائلة بأنه يستحيل على الإنسان أن يتجاوز الأطر
+> المحددة للسلوك من زاوية إيتيقية. ويعني " الإطار " `Le cadre` أن الإنسان يستطيع أن يرقى إلى حياة أفضل تجعله
+> يستحق الاحترام، وأن حياته أو انتماءه مقدس لا يجب اختراقه.
+> 2– **الفوضويون**: نسبة إلى الفوضويّة وهي توجّه فلسفي للقضاء على الدولة والملكية الخاصّة. من أعلامها: برودون
+> ( 1809 – 1865) `Proudhon` وباكونين ( 1814 – 1876) `Bakounine` .
+
+**الكاتب (notice, p.125) — verbatim** :
+> **تشارلز تايلور : 1931** — فيلسوف أمريكي معاصر ولد سنة 1931 درّس الفلسفة وعلوم السياسة بجامعة ماك جيل
+> بمونتريال بكندا بعد أن درّس لعدة سنوات الفلسفة الأخلاقية بجامعة أكسفورد. يعتبر واحدا من أهم مؤرخي شمال
+> أمريكا لتعدد الثقافات. يقوم بتأملات تاريخية وفلسفية يراهن من خلالها على تحقيق الاعتراف بكل المجموعات
+> الإتنية والجماعات الدينية والجمعيات النسوية والأقليات السياسية والثقافية التي تتعايش في المجتمع نفسه. ويرى
+> أنه على الديمقراطية أن تضمن الحقوق، وحسن عيش المواطن و يبحث عن الثقافة التي تلائم كل الناس و تتلاءم مع
+> مستقبل الديمقراطية. أهم كتاباته: قلق الحداثة – تعدد الثقافات: الاختلاف والديمقراطيّة ( 1994 )؛ منابع
+> الأنا ( 1998 )…
+
+**المهام (verbatim, p.125 — 6 puces)** :
+- ضمن أيّ سجلّ يُطرح السؤال عن الهويّة؟
+- ما هيّ محدّدات الهويّة في نظر الكاتب؟
+- أستخلص إن كانت الهويّة مجرّد انتماء.
+- في أيّ معنى يتحدث الكاتب عن " أزمة هويّة " ؟
+- أتبيّن دلالة " الإطار " لدى الكاتب وأحدّد دوره في إضفاء المعنى على هويّتنا.
+- " أزمة الهويّة ": أزمة الأنا أم أزمة النحن؟ أمتحن جوابي في ضوء واقعنا الراهن. أحرّر فقرة في الغرض.
+
+**Encadré-citation (p.125, cadre rose)** :
+> "أن أعرف من أكون يعني أن أعرف الموقع الذي أحتلّه".
+> **تايلور**
+
+---
+
+###### سند 2 — موران / E. MORIN — « الهويّة المركّبة » — p.126
+
+- **Auteur tel qu'imprimé** : **ادغار موران** (sans hamza) ; ligne latine **`E. MORIN`**.
+- **Titre du سند** : **الهويّة المركّبة**
+- **Source imprimée (2 lignes)** :
+  **ادغار موران**، سياسة حضارة
+  `E. MORIN; Une politique de civilisation, éd. Erléa, 1997, p 118`
+- **Illustration** : photographie de l'auteur parlant devant un micro, main levée.
+
+**التمهيد (verbatim)** :
+> قدر الثقافات أن يظلّ لقاء بعضها ببعض متأرجحا بين وصل وفصل، لقاء بقدر ما نحتفي بحدوثه نخشى عواقبه، وبقدر ما
+> تبدو حيويّته نتنكّر لضرورته، دفاعا عن ثقافة هويّة يتهدّدها الفصل وخشية على هويّة ثقافية قد تتفتّت حين يفتنها
+> الوصل.
+
+**Thèse (reformulée)** :
+1. Les esprits incapables de concevoir **l'unité du multiple et la multiplicité de l'un** (« وحدة الكثرة
+   وكثرة الواحد ») ne peuvent valoriser que l'unité qui **homogénéise** ou la multiplicité qui **se referme
+   sur elle-même**. Or il y a une double exigence, complexe : **préserver la diversité** des cultures **et**
+   développer **l'unité culturelle de l'humanité**.
+2. Les rencontres où se **métissent** (تتلاقح) idées, cultures et ethnies créent de la diversité et du
+   nouveau. Il faut développer l'unité, le métissage et la diversité **contre** l'homogénéisation et la
+   fermeture ; substituer la **reliance** (إعادة الوصل) à la séparation, et appeler à une coexistence sage :
+   « حكمة العيش معا ».
+3. Le métissage **n'est pas seulement** création de diversité à partir de la rencontre : il devient produit et
+   **producteur** de reliance et d'unité dans le devenir de la planète ; il fait entrer le complexe au cœur
+   de l'identité métissée, culturelle ou ethnique.
+4. Chacun peut et doit développer une **identité aux sources multiples** qui intègre l'identité familiale,
+   régionale, ethnique, nationale, religieuse ou philosophique, continentale et terrestre. Celui qui est
+   métissé peut en outre trouver aux racines de son identité un **pôle familial double** et un pôle ethnique,
+   national, voire continental double, qui lui permet de former en lui une identité complexe **pleinement
+   humaine**.
+
+Cibles : l'uniformisation et le repli identitaire, renvoyés dos à dos.
+
+**الكاتب (verbatim)** :
+> **ادغار موران: انظر التعريف بالكاتب المصاحب للسند عدد 13 ( الإنيّة والغيريّة )**
+
+**المهام (verbatim — 8 puces)** :
+- أتبين معنى كثرة الواحد ووحدة الكثرة، أستحضر بعض الأمثلة من واقع الثقافات لتوضيح ذلك.
+- هل يمكّن هذا المعنى من تجاوز التناقض بين الوحدة والكثرة؟
+- هل من تناقض بين الدعوة إلى المحافظة على تنوع الثقافات وتطوير الوحدة الثقافية الإنسانية؟
+- ماذا تعني " حكمة العيش معا " ؟ ما هي شروط تحقيقها؟
+- أحدد طبيعة اللقاء بين الحضارات وأتبين معنى أن يكون هذا اللقاء مبدعا.
+- أنتبه إلى مستويات الهويّة التي يتحدّث عنها الكاتب وأستحضر أمثلة عنها.
+- أقارن بين الهوية الثقافية متعدّدة المنابع وبين الهوية الثقافية المتلاقحة وأتبين الفارق بينهما.
+- أستخلص دلالة الهوية المركّبة وأحرّر فقرة في الغرض.
+
+---
+
+###### سند 3 — مالبرانش / Nicolas MALEBRANCHE — « العقل الكوني » — p.127
+
+- **Auteur tel qu'imprimé** : **مالبرانش** (source et الكاتب) ; ligne latine **`Nicolas MALEBRANCHE`**.
+  Le فهرس imprime **مالبرونش**.
+- **Titre du سند** : **العقل الكوني**
+- **Source imprimée (2 lignes)** :
+  **مالبرانش**، إضاءات حول البحث عن الحقيقة
+  `Nicolas MALEBRANCHE : Eclaircissements sur la recherche de la vérité, éd. Gallimard, 1979, pp 902 - 903`
+- **Illustration** : portrait peint de l'auteur, cheveux longs, vêtement noir.
+
+**التمهيد (verbatim)** :
+> التنوّع مشهد كثيرا ما أحرج العقل الإنساني الذي درج على منطق الواحد فجرى السعي إلى فهمه بشدّه إلى كونيّ يحويه
+> وكأنّ الاختلاف مجرّد عرض يراه البصر ولا تراه البصيرة.
+
+**Thèse (reformulée)** :
+1. Deux évidences de domaines différents : **deux fois deux font quatre** (vérité mathématique) et **il faut
+   préférer son ami à son chien** (vérité morale). L'auteur est certain qu'il n'y a **personne au monde qui ne
+   puisse** le voir aussi bien que lui.
+2. Pourtant il ne voit **pas** ces vérités dans l'esprit des autres, **ni** les autres dans le sien. Il faut
+   donc admettre une **raison universelle** (« عقل كوني ») qui l'éclaire et éclaire tous les esprits.
+3. Si la raison qu'il consulte n'était pas **celle-là même qui répond aux Chinois**, il ne pourrait pas être
+   aussi sûr qu'il l'est que les Chinois voient les mêmes vérités que lui. La raison consultée quand on
+   **rentre en soi-même** est donc universelle.
+4. Précision : il ne parle **pas** de la raison que suit l'homme **sous l'emprise de la passion**. Celui qui
+   préfère la vie de son cheval à celle de son cocher a ses raisons, mais ce sont des **raisons
+   particulières**, dont tout homme raisonnable a horreur ; elles sont au fond **insensées** parce qu'elles **ne
+   s'accordent pas** avec la raison souveraine ou universelle qui guide tous les hommes.
+
+Distinctions : الكوني / الخاصّ ; العقل الكوني / مبرّرات الانفعال.
+
+**الكاتب (verbatim)** :
+> **مالبرانش: انظر التعريف بالكاتب المصاحب للسند عدد 10 ( الإنيّة والغيريّة )**
+
+**المهام (verbatim — 7 puces)** :
+- يستهلّ الكاتب النص بتقديم مثالين من مجالين مختلفين: أحدّد المجالين وأتبيّن قيمة هذا الخيار.
+- للكاتب يقين كامل في صدق الأحكام التي قدّمها: كيف فسّر ذلك؟
+- ينتمي الكاتب إلى حضارة تختلف عن الحضارة الصينيّة: كيف يفسّر صدق الأحكام نفسها في الحضارتين؟
+- أستخلص دلالة " العقل الكوني " وأحدّد قيمته.
+- إذا كان " العقل الكوني " يوحّد بين الناس فما الذي يفرّقهم؟
+- في ضوء أطروحة الكاتب، كيف يمكن أن أفسّر " الاختلاف " ؟
+- هل أستخلص من ذلك رفض الكاتب للاختلاف؟
+
+---
+
+###### سند 4 — كانط / Emmanuel KANT — « الأرض وطن للجميع » — p.128-129
+
+- **Auteur tel qu'imprimé** : **إيمانويل كانط** (source) ; **كانط** (notice, encadré) ; ligne latine **`Emmanuel KANT`**.
+- **Titre du سند** : **الأرض وطن للجميع**
+- **Source imprimée (3 lignes)** :
+  **إيمانويل كانط**، من أجل سلام دائم، الفصل 2. ص 59 – 60 – 61
+  ترجمة **علالة البوعزيزي وعبد العزيز زمزم ( مع تصرّف لجنة التأليف )**
+  `Emmanuel KANT, Pour la paix perpétuelle, 2 eme section. éd. PUL, 1985, pp 64- 65`
+- **Illustrations** : portrait peint de Kant ; globe terrestre soutenu par plusieurs mains de carnations
+  différentes, sur fond étoilé.
+
+**التمهيد (verbatim)** :
+> رغم أن وجود الإنسان في العالم وجود عرضي، إذ ليس ثمة ما يبرر أصلا أن يكون الإنسان على هيئة محددة أو مكان محدد،
+> ورغم أن الإنسان يسلم تبعا لذلك بالاختلاف والتنوع أمرا واقعا، فإنه مع ذلك يجد عسرا كبيرا في التعايش وفي قبول
+> الاختلاف والاعتراف به حقا للآخر. ما الذي يمنعه عن ذلك وهو " الموجود – مع – الآخرين " لا يسكن وحده العالم ؟ هل
+> من ضرورة أن نذكّره أن الكون يسع الجميع؟
+
+**Thèse (reformulée)** :
+1. Il ne s'agit **pas de philanthropie** (حب البشر) **mais de droit**. L'**hospitalité** (حسن الضيافة) est ici le
+   droit qu'a l'étranger, arrivant dans un autre pays que le sien, de **ne pas être traité en ennemi**.
+2. On peut **refuser** de l'accueillir si l'on **ne met pas** par là sa vie en danger ; mais on ne doit pas
+   lui être hostile tant qu'il se tient pacifiquement à sa place.
+3. Il ne s'agit **nullement** d'un droit d'être reçu comme hôte de la maison (cela supposerait une convention
+   particulière), mais d'un **droit de visite** (حقّ الزيارة) : celui de se donner à soi-même l'appartenance à la société.
+4. Fondement : ce droit appartient à **tous les hommes** en vertu du droit de **possession commune de la
+   surface de la terre**. Parce qu'elle est **sphérique**, ils **ne peuvent pas** s'y disperser à l'infini et
+   doivent finir par se supporter les uns à côté des autres. **À l'origine**, nul n'a plus de droit qu'un
+   autre à jouir des biens de la terre.
+5. Limite : ce droit **ne s'étend pas au-delà** des conditions qui permettent d'**essayer** de nouer une
+   relation avec les habitants d'origine.
+6. Horizon : des continents éloignés peuvent ainsi établir des relations **pacifiques**, qui prennent à la fin
+   la forme de lois publiques et rapprochent peu à peu le genre humain d'une **constitution cosmopolitique**
+   (« دستور كوني »).
+
+Distinctions : الحق / حب البشر ; حقّ الزيارة / صفة ضيف البيت.
+
+**الهامش (verbatim, p.129 — 1 note)** :
+> 1– الحق المقصود به الحق الكوسموبوليتي أو الحق الكوني الذي للإنسان، بوصفه مواطنا عالميا.
+
+**الكاتب (notice, p.129) — verbatim** :
+> **كانط : (1724 - 1804 )** — فيلسوف ألماني وأستاذ بجامعة كونسبرغ. تُعرف فلسفته بالفلسفة النقديّة، فقد تضمّنت نقدا
+> للعقل في قدرته المعرفيّة من خلال سؤاله النقدي " **ماذا يمكنني أن أعرف** ؟ " ضمن مشروع يهدف إلى التشريع للعلم
+> ورسم مجاله ( التجربة ) وتحديد أداته (الفاهمة أو الذهن ) متجاوزا في آن العقلانيّة الكلاسيكيّة والخبريّة. كما أرجع
+> كانط العقل إلى مهمته الحقيقيّة: الأخلاقيّة، على اعتبار أن الإنسان قادر على التصرّف وفقا لفكرة الواجب وذلك من خلال
+> طرحه للسؤال النقدي الثاني " **ماذا يجب عليّ أن أفعل؟**"
+> فيفتح بذلك الإيمان: الإيمان بالحريّة وخلود النفس والإله، وقد بلور هذا الإيمان من خلال سؤاله النقدي الثالث " **ماذا
+> يجوز لي أن آمل؟** ". هذه الأسئلة الثلاثة استكملها كانط ببحث في الحكم الجمالي وردها جميعا إلى سؤال انثروبولوجي
+> جامع " **ما الإنسان؟** " أكّد من خلاله الطابع الترنسندنتالي للإنسان الذي لا يرد إلى الخبري والذي بموجب شخصه ترفعه
+> كرامته فوق قوانين الطبيعة، يشهد بهذا إحساسه بالجمال الذي يفلت من الأنانيّة ويكون إحساسا بالجمال في حدّ ذاته دون
+> اعتبارات نفعيّة. من أهمّ ما ألّف كانط: " نقد العقل الخالص " (1781) وفيه وضع أسس فلسفته النقديّة مجيبا عن السؤال
+> النقدي الأوّل؛ " أسس ميتافيزيقا الأخلاق " (1785) وهو عبارة عن مقدّمة لمشروع نقد الأخلاق أنجزه كانط بعد ثلاث سنوات
+> في " نقد العقل العملي " (1788) وأجاب فيه عن السؤال النقدي الثاني؛ ثمّ " نقد ملكة الحكم " (1790) وفيه وصل بين فكرة
+> الحتميّة في المعرفة وفكرة الحريّة وذلك بالنظر في طبيعة الحكم الجمالي. كما كتب " الدين في حدود العقل " (1793) و
+> " رسالة من أجل سلام دائم " (1795)
+
+**المهام (verbatim, p.129 — 8 puces)** :
+- أي معنى لعلاقة الإنسان بالإنسان منظورا إليها من جهة الحق؟
+- ما هو حق الأجنبي علينا؟ ما الذي يؤسس هذا الحق؟ ما هي حدوده؟
+- هل من واجب للأجنبي تجاه أعضاء المجتمع الذي يقيم فيه؟
+- هل يكون للأجنبي حق الاندماج في المجتمع ؟ ما الذي يشرع لهذا الحق؟
+- كيف أفهم قول الكاتب: " في الأصل ليس لأي إنسان حقّ أكثر من غيره في التمتّع بمنافع الأرض"؟ ماذا يعني " الأصل " هنا ؟
+- ما الذي يستتبع هذا القول بشأن معنى المواطنة؟
+- أي معنى لدستور كوني وما قيمته في إقامة سلام دائم بين الشعوب؟
+- أستحضر ما أعرفه عن منزلة المهاجرين في البلدان الغربيّة: هل أجد فيها ما يتوافق مع أطروحة الكاتب؟
+
+**Encadré-citation (p.128, cadre rose)** :
+> " لا يتعلق الأمر ها هنا بحب البشر، وإنما بالحق …وهو حقّ لكل البشر بمقتضى حق الملكيّة المشتركة لسطح الأرض".
+> **كانط**
+
+---
+
+###### سند 5 — موران / Edgar MORIN — « في الاندماج » — p.130
+
+- **Auteur tel qu'imprimé** : **إدغار موران** (source, avec hamza) ; **ادغار موران** (الكاتب, sans hamza) ;
+  **موران** (encadré) ; ligne latine **`Edgar MORIN`**.
+- **Titre du سند** : **في الاندماج**
+- **Source imprimée (2 lignes)** :
+  **إدغار موران**، سياسة حضارة
+  `Edgar MORIN; Une politique de civilisation, Arléa 1997, p 13 - 14`
+  (l'éditeur est imprimé `Erléa` au سند 2, `Arléa` ici.)
+- **Illustrations** : même photographie de l'auteur qu'au سند 2 ; tapisserie ou broderie bleue figurant une
+  carte du monde, avec une ronde de petits personnages se tenant la main.
+
+**التمهيد (verbatim)** :
+> تحاصرنا الحرب من كلّ صوب لترسم لوحة قاتمة لوجود إنساني توهّم مصلحته في غلبة الآخر لا في السير معه، وحين
+> تصير الغلبة ذاتها وهما تغذيه مشاعر بَطُلَ سحرها يستيقظ فينا أمل ترعاه إرادة التوحّد ويوجهه مطلب الاندماج.
+
+**Thèse (reformulée)** :
+1. Le conflit entre **forces d'intégration** (قوى الاندماج) et **forces de dislocation** (قوى التفكيك) n'existe **pas
+   seulement** dans les relations entre sociétés, nations, ethnies et religions : il se trouve aussi au sein de
+   **chaque société** et à l'intérieur de **chaque individu**.
+2. Déferlent mondialement des forces aveugles, des rétroactions positives (« ردود أفعال إيجابيّة »), une folie
+   suicidaire ; **mais** il y a aussi une **mondialisation de la demande** de paix, de démocratie, de liberté et de
+   tolérance.
+3. Ce n'est donc **pas** une lutte entre une poussée **civilisée** et une poussée **barbare** : c'est une lutte
+   entre un **espoir collectif de salut** et un **danger de mort collectif**, une immense guerre entre la
+   **solidarité** et la **barbarie**. C'est le combat de ce siècle finissant, **sans** qu'il s'agisse forcément
+   de la lutte **finale** qui nous ferait sortir de « l'âge de fer » de la planète.
+4. Nous vivons une histoire instable, **incertaine**, où **rien n'est encore tranché**. Deux devoirs : **prendre
+   conscience** de l'aventure folle qui nous mène vers la dislocation, et chercher comment **l'orienter** pour
+   provoquer la mutation vitalement nécessaire.
+
+Thèse visée : le partage du monde entre peuples civilisés et peuples barbares.
+
+**الكاتب (verbatim)** :
+> **ادغار موران: انظر التعريف بالكاتب المصاحب للسند عدد 13 ( الإنيّة والغيريّة)**
+
+**المهام (verbatim — 6 puces)** :
+- عن أيّ صراع يتحدّث الكاتب في النص؟ أحدّد مستوياته مدعّما إجابتي بأمثلة.
+- ما هو الصراع الحقيقي الذي على البشر الانخراط فيه؟
+- هل من وجاهة لفكرة صراع بين أمم متحضّرة وأخرى همجيّة؟
+- ما هيّ مسؤوليّة البشر تجاه قوى التفكّك؟
+- بأيّ معنى يتوافق مطلب عولمة السلم والديمقراطيّة، كما يتحدّث عنها الكاتب، مع الإرادة الإنسانيّة في تجاوز خطر التفكك؟
+- في ضوء أطروحة الكاتب هل أقف في صفّ قوى الاندماج أم في صفّ قوى التفكك ؟
+
+**Encadré-citation (cadre rose)** :
+> " علينا أن نعي بالمغامرة الجنونية التي تقودنا نحو التفكّك "
+> **موران**
+
+---
+
+###### سند 6 — أ. كونت / Auguste COMTE — « العيش من أجل الآخرين » — p.131-133
+
+- **Auteur tel qu'imprimé** : **أ.كونت** (source) ; **أوغيست كونت** (notice) ; **أوغست كونت** (الهامش 1) ; **كونت**
+  (encadré) ; ligne latine **`Auguste COMTE`**.
+- **Titre du سند** : **العيش من أجل الآخرين**
+- **Source imprimée (2 lignes)** :
+  **أ.كونت**، العقيدة الوضعية، المحاورة التاسعة
+  `Auguste COMTE; Catéchisme positiviste, Neuvième entretien`
+- **Illustrations** : (p.131) portrait en noir et blanc de Comte ; (p.132) trois personnes au travail devant des
+  écrans et une grande carte du monde lumineuse.
+
+**التمهيد (verbatim)** :
+> من حاجة الإنسان بما هو كائن اجتماعي أن يثبت خصوصيته وأن يطلب اكتمال فرديته. غير أنه غالبا ما يُفرط في السعي وراء
+> مطلوبه فتغلبه أنانيته ويخفى عليه أنه مدين للآخرين بأكثر من فضل، وأنه لا سبيل لخلاص دَيْنه إلا بالعيش من أجل الآخرين.
+
+**Thèse (reformulée)** :
+1. **La dette** : l'homme le plus habile et le plus actif **ne peut rendre qu'**une part infime de ce qu'il reçoit.
+   Comme dans son enfance, il reste redevable à l'**Humanité** (الإنسانية) de sa nourriture, de sa protection, de son
+   développement. Seule la forme des services a changé : au lieu de tout recevoir par ses parents, il reçoit par
+   de multiples **intermédiaires indirects**, dont il **ne connaîtra jamais** la plupart.
+2. **Le devoir** : **vivre pour les autres** (العيش من أجل الآخرين) devient donc pour chacun le devoir continu qui
+   découle rigoureusement d'un fait irrécusable : **vivre par les autres** (العيش بالآخرين). C'est la conséquence
+   nécessaire d'une appréciation exacte de la réalité prise dans son ensemble, **sans aucun** enthousiasme
+   sentimental.
+3. **Le bonheur** : notre harmonie morale repose exclusivement sur l'**altruisme** (حب الغير), qui seul peut nous
+   donner la plus grande force de vie. Les êtres dégradés qui n'aspirent qu'à vivre renonceraient peut-être à leur
+   égoïsme brutal s'ils avaient assez goûté les **plaisirs du dévouement** (لذّات التفاني).
+4. **La liberté** : vivre pour les autres est « الوسيلة الوحيدة » de développer **librement** toute l'existence
+   humaine, en l'étendant au présent le plus vaste, au passé le plus reculé et à l'avenir le plus lointain. Les
+   instincts sympathiques seuls ont un élan inaltérable, parce que chacun y est secondé par tous les autres, qui en
+   retour contiennent ses penchants personnels.
+
+Distinctions : العيش بالآخرين (fait) / العيش من أجل الآخرين (devoir) ; حب الغير / الأنانية.
+
+**الهامشان (verbatim, p.133 — 2 notes)** :
+> 1– **حب الغير** `altruisme` : عبارة استحدثها أوغست كونت وتبناها سبنسر ليشيع استعمالها بعد ذلك في الكتابات الفلسفية.
+> وهي تعني من منظور أخلاقي، " نظرية في الخير ترتكز على مبدإ نفع الآخر الشبيه "( لالاند) وذلك على أساس" الحب مبدءًا
+> والنظام قاعدةً والتقدم هدفاً " ( كونت ). وتختزل حسب كتاب " العقيدة الوضعية " – منظورا إليها من جهة نفسية بما هي
+> شعور بحب الغير لعلاقة به أو لتجاوز الأنانية – في عبارات كونت " التعلق بالغير " و"الاحترام " و" الطيبة". يُقابَل" حب
+> الغير " بالأنانية وربما بالنفعية التي تجعل من النفع المادي مبدأ أخلاقيا.
+> 2– إشارة إلى إمرأة يتوجّه إليها الكاتب بالخطاب.
+
+**الكاتب (notice, p.131-132) — verbatim** :
+> **أوغيست كونت (1798-1857)** — فيلسوف وعالم اجتماع فرنسي مؤسس علم الاجتماع. درس في أفضل المدارس الفرنسية ليصبح عام
+> 1817 سكريتيرا لـ"**سان سيمون** ". غير أن الصلة انقطعت بينهما إثر خلاف حول نشر سان سيمون في كتابه "**العقيدة
+> الصناعية**" (الجزء الأول من كتاب أ.كونت " **نظام السياسة الوضعية** " دون الإشارة إلى اسم كونت). وفي عام 1826 ألقى كونت
+> " دروسا في الفلسفة الوضعية " جُمعت في كتاب بذات العنوان. وقد كان للقائه **بكلوتيلد دوفو** أثره العميق في شخصه. فبعد
+> موتها تعلقت همة كونت بإنشاء " دين للإنسانية " تمارس طقوسه تحت عنوان الوفاء لكلوتيلد. وفي عام 1848 أنشأ كونت
+> " **الجمعية الوضعية**" التي مازالت موجودة إلى حد الآن. وكان يحلم بنشر المذهب الوضعي في أرجاء المعمورة، غير أن الأجل
+> وافاه في باريس يوم 5 ديسمبر 1857. ويبدو أن لحلمه هذا أثرا في وضوح كتاباته وفي تحديد ضروب اهتماماته التي جعلت من
+> مفاهيم التقدم والنظام وحب الغير مفاهيم محورية في فلسفته. لأجل هذا كان أهم كتبه " دروس في الفلسفة الوضعية"
+> (1830–1842) والذي يضم ستة أجزاء، عرض فيه كونت مبادئ الإصلاح الذهني الضروري لإنشاء مجتمع جديد. وقد برز فيه جهد كونت
+> في الربط بين علوم خمس أساسية في نظره هي الرياضيات وعلم الفلك والفيزياء والكيمياء والبيولوجيا وعلم الاجتماع الذي يجب أن
+> يتوج هذه العلوم ويمنحها قيمة، لأن المقصد حسب كونت هو في نهاية الأمر اقتراح مجموع قيم مشتركة لكل الفئات الاجتماعية
+> تخول للجميع التقدم. ثم كان كتابه " بحث فلسفي في علم الفلك الشعبي" ( 1844) وهو عبارة عن درس في علم الفلك قدمه كونت
+> للعمال في بلدية المقاطعة الثالثة لباريس طيلة سبعة عشرة عاما ( 1830 – 1848) ليؤكد من خلال هذا الكتاب عزمه على ألاّ يكون
+> مجرد مفكر بل أيضا رجل ممارسة أو مناضلا يساهم فعليا في تجديد المجتمع. أما كتابه " نظام السياسة الوضعية" ( 1851 – 1854)
+> فهو مؤلف يترجم الحاجة إلى دين لتوحيد الارادات الفردية وإنشاء دولة الإنسانية المستقبلية، ولهذا كان عنوانه الثاني" بحث
+> في علم الاجتماع المكون لدين الإنسانية ". وليس هذا الدين سوى " **الوضعية** " التي تعوض الدين اللاهوتي الذي يعد البشرية
+> بمملكة اللاهوت بدين وضعي وهيمنة مفهوم الإنسانية. وهذا ما قاد كونت إلى إنشاء علم سادس رفيع هو علم الأخلاق الذي يسمح
+> بمسك الأساس الذاتي للدين. إن أعمال أ. **كونت** في مجملها أعمال رجل التعليم ورجل الممارسة في الآن نفسه، الذي كان يؤمن بأن
+> المعرفة الجديرة بأن تنقل هي التي تسمح لنا بحياة أفضل. من هنا نفهم لماذا كان **أوغيست كونت** عالما ومصلحا في ذات الوقت.
+
+⚠️ La notice annonce **cinq** sciences (« علوم خمس ») et en énumère **six** (« سادس » est ensuite la morale).
+
+**المهام (verbatim, p.133 — 7 puces)** :
+- على أي وجه يكون المرء في وجوده الاجتماعي مدينا للمجموعة التي ينتمي إليها؟
+- على أي أساس يكون " العيش من أجل الآخرين " واجبا ؟ أحدّد دلالة هذا الواجب وسجله.
+- هل يتعارض هذا الواجب مع الحق في الخصوصية والفردية ؟
+- أي معنى نقيض تستدعيه عبارة " العيش من أجل الآخرين "؟
+- ما دلالة قول الكاتب: " العيش من أجل الآخرين يوفر الوسيلة الوحيدة لتنمية الوجود الإنساني بحرية؟ "
+- أبحث عن وجاهة لهذا المطلب" العيش من أجل الآخرين " في واقع الإنسان المعاصر.
+- هل يجب أن أكفّ عن اعتبار الآخر خصما وعدوا؟
+
+**Encadré-citation (p.132, cadre rose)** :
+> " أن العيش من أجل الآخرين يوفر الوسيلة الوحيدة لتنمية كل الوجود الإنساني بحرية ".
+> **كونت**
+
+---
+
+###### سند 7 — كلود ليفي شتراوس — « تقريظ الاختلاف » — p.134-135
+
+- **Auteur tel qu'imprimé** : **كلود ليفي شتراوس** (source) ; **كلود ليفي – شتراوس** (notice). **Aucune ligne
+  latine.** (L'encadré de la p.121 écrit **كلود ليفي ستراوس**.)
+- **Titre du سند** : **تقريظ الاختلاف**
+- **Source imprimée (3 lignes)** :
+  **كلود ليفي شتراوس**، الأسطورة والمعنى
+  ترجمة صبحي حديدي
+  دار الحوار، الطبعة الأولى، 1985، ص 19
+- **Illustration** : portrait photographique de l'auteur, lunettes à monture noire.
+
+**التمهيد (verbatim)** :
+> إنّ ما يفصلنا عن الآخرين هو بالذات ما يصلنا بهم، وبدل طلب التماثل معهم يجدر تأكيد التمايز عنهم وحين تسمح
+> الإنسانيّة لنفسها تأسيس مستقبلها على حساب ما هو أصيل في كلّ ثقافة فإنّها تتنكّر بذلك لماضيها وتضيّع مستقبلها، وفي
+> الحالتين نخشى أن تتيه عن ذاتها.
+
+**Thèse (reformulée)** :
+1. Peut-être un des résultats de la recherche **anthropologique** (« وربّما كانت ») : malgré les différences culturelles entre les parties de
+   l'humanité, **l'esprit humain est partout le même** (« هو ذاته هنا وهناك ») et possède les mêmes capacités.
+2. Les différences **n'ont pas été voulues** : pendant des millénaires l'humanité n'a **pas** peuplé la terre en
+   grand nombre ; il était naturel que chaque groupe développe des traits propres et que les cultures diffèrent.
+   C'est la simple **conséquence des conditions** qui ont longtemps prévalu.
+3. Ces différences **ne sont ni nuisibles ni à surmonter** : elles sont fécondes et créatrices, et c'est **par
+   elles que le progrès s'est fait**.
+4. Le danger actuel est l'**excès de communication** (« إفراط الاتصال ») : la tendance à savoir exactement, en un point
+   du monde, tout ce qui se passe ailleurs. Pour qu'une culture soit vraiment elle-même et produise quelque
+   chose, elle et ses membres doivent tenir à la certitude de leur **originalité** (الأصالة) et, **dans une certaine
+   mesure**, de leur supériorité sur les autres ; elle peut tout produire dans des conditions de communication
+   **minimale**.
+5. Nous risquons de devenir de **simples consommateurs**, capables de consommer n'importe quoi, de n'importe quel
+   point du monde et de n'importe quelle culture, au prix de **toute notre originalité**.
+
+⚠️ Le deuxième paragraphe commence par nier que les cultures aient cherché méthodiquement « التماثل » entre elles
+(mot imprimé, vérifié). La suite (« فاختلفت فيما بينها. لم يكن هذا أمرا مقصودا ») parle de la **différenciation** non
+voulue : il est probable que le mot attendu soit « التمايز ». Ne pas bâtir de question sur cette phrase.
+
+**الهامش (verbatim, p.134 — 1 note)** :
+> 1–الأنثروبولوجي: أنظر نافذة دعائم للتفكير ، سياقات فكرية : أنثروبولوجيا
+
+**الكاتب (notice, p.135) — verbatim** :
+> **كلود ليفي – شتراوس(1908)** — فيلسوف وعالم بالأجناس البشرية وواحد من الوجوه الأبرز في الاتنولوجيا وفي الفكر المعاصر.
+> اقترن اسمه بالبنيوية التي عرفت رواجا في أوساط الفلاسفة والمفكرين في فرنسا بداية من سنة 1960 وهو أوّل من طبق المنهج
+> البنيوي على علم إنساني هو الاتنولوجيا. ولد ببروكسال وأنهى دروسه بباريس حتى نال مركز أستاذ للفلسفة. كرس وقته في البداية
+> للتعليم ثمّ سافر إلى البرازيل ليحتل مركز أستاذ علم الاجتماع في جامعة ساوباولو (1935). قاد هناك عدة بعثات علمية في الماتو
+> غروسو `Matto Grosso` وفي منطقة الأمازون الشمالية. كما اشتغل أستاذا بمدرسة نيويورك للأبحاث الاجتماعية (من 1942 إلى 1945)
+> قبل أن يعيّن مديرا للدراسات في المدرسة العلمية للدراسات العالمية (1950). من أهمّ مؤلّفاته:" البنى الأوّليّة للقرابة"
+> (1949) وفيه يستعيد ما سبق أن بيّنه في أطروحته ليثبت أنّ المحارم بنية يمكن إلحاقها بكلّ المجتمعات على تنوعها؛ أمّا
+> " مدارات حزينة " (1955) فقد كان بمثابة سيرة ذاتيّة عرض فيها ملاحظاته المتعلّقة ببعض القبائل التي زارها ودرسها؛ وفي
+> " الأنثروبولوجيا البنيويّة " (1958–1974) ميّز بين التاريخ والأنتروبولوجيا ثمّ بين الانثروبولوجيا والألسنيّة مبيّنا أهميّة
+> مفهوم " **البنية الاجتماعيّة** " الذي لا يحيل إلى واقع خبري وإنّما إلى نماذج تُبنى انطلاقا منه. وينتهي الكتاب بمقالة
+> " العرق والتاريخ "؛ وفي " التفكير المتوحّش " (1962) يبيّن أن المتوحّش ليس مدفوعا بالحاجة فقط وأثبت أنّ لدى الشعوب
+> البدائيّة شغفا ما بالمعرفة الموضوعيّة. كما اهتمّ بالطابع السحري والرمزي للتفكير المتوحّش مبيّنا أنه تفكير يتضمّن منطقا
+> ما؛ ويتساءل في " الطوطميّة اليوم " (1962) عن دلالة التنظيمات الاجتماعيّة التي تكوّنت حول الطوطم. وبيّن أن هذه التنظيمات
+> تفصح عن عقليّة منطقيّة على عكس ما ذهب إليه فرويد حين ربطها بتفكير عصابي مرضي…
+
+**المهام (verbatim, p.135 — 7 puces)** :
+- ما دلالة القول بأنّ العقل الإنساني هو ذاته هنا وهناك؟
+- إذا كان العقل واحدا فكيف يفسّر الكاتب الاختلاف؟
+- اعتبر الكاتب الفروقات عامل تقدّم: أفسّر هذا الموقف وأستحضر بعض الأمثلة أستدلّ بها على ذلك.
+- لِمَ اعتبر الكاتب " إفراط الاتصال " عامل تهديد؟ أحدد المفهوم، وأستحضر أمثلة على ذلك.
+- ما دلالة التمسّك بالأصالة؟ وهل تعني هذه الدعوة انغلاق الثقافات على نفسها؟
+- تحدّث الكاتب عن وجوب تمسك الثقافة بتفوّقها: ألا يشرّع هذا الموقف لهيمنة ثقافة على أخرى؟
+- فيمَ يساعدني موقف الكاتب حين أتصوّر الثقافة التي أنتمي إليها في علاقتها مع الثقافات الأخرى؟ أحرّر فقرة في الغرض.
+
+---
+
+###### سند 8 — تزفيتان تودوروف — « التسامح » — p.136-137
+
+- **Auteur tel qu'imprimé** : **تزفيتان تودوروف** (source et notice) ; **تودوروف** (encadré). **Aucune ligne latine.**
+- **Titre du سند** : **التسامح**
+- **Source imprimée (2 lignes)** :
+  **تزفيتان تودوروف**، اللانظام العالمي الجديد
+  **ترجمة وليد السويركي، أزمنة، عمان. ص 88 – 98**
+- **Illustrations** : (p.136) portrait photographique de l'auteur ; (p.137) dessin expressionniste : un homme
+  effrayé, mains levées, cerné de visages hostiles et de doigts accusateurs.
+
+**التمهيد (verbatim)** :
+> كل ثقافة تملك في ذاتها ما تعتبره خيرا أسمى ويغريها هذا الامتلاك على تعميم هذا الخير وفرضه. وعلى نبل المقصد، كان لابدّ
+> للإنسانيّة أن تحصّن نفسها من هذا الإغراء بالاعتراف للآخر بحقّه في الاختلاف والاستمرار فيه.
+
+**Thèse (reformulée)** :
+1. La **tolérance**, héritage de l'histoire religieuse, a aujourd'hui un sens **plus large**. Elle part d'un constat :
+   l'immense diversité des hommes et des sociétés. Elle trace une **séparation** entre les différences qui peuvent
+   être tolérées et celles qui **ne peuvent pas** l'être.
+2. **Limite** : ce qui n'est pas toléré dans le cadre de l'État est puni par la **loi**, crimes et délits,
+   c'est-à-dire la **violence mise au service du fanatisme** (التعصّب).
+3. **Champ ouvert** au reste : individus et groupes **ne sont pas obligés d'approuver** les façons de penser et de se
+   conduire des autres, **mais ils n'ont pas non plus le droit** de les empêcher de persister dans leurs choix, **ni**
+   de les persécuter. Tolérer n'est donc pas approuver.
+4. **Exemple de l'Europe** : diversité des langues, des coutumes et des traditions, de l'organisation du temps, de
+   l'espace public ou privé, des associations, des métiers, des partis. La petite taille de ses États a rendu les
+   relations inévitables. Après des siècles de guerres, de haine et de mépris réciproque, ses peuples ont fini par
+   vivre **en union**. Les différences **n'ont pas disparu** comme par magie ; elles **ne sont plus** source
+   d'hostilité, et leur existence même peut désormais être **valorisée**.
+
+Distinctions : التسامح / الموافقة ; ما يُتسامح فيه / ما لا يُتسامح فيه ; التسامح / التعصّب.
+
+**الهامش (verbatim, p.136 — 1 note)** :
+> 1– **التاريخ الديني**: إشارة إلى الحروب الدينيّة التي دارت في القرن السادس عشر.
+
+**الكاتب (notice, p.136-137) — verbatim** :
+> **تزفيتان تودوروف (1939)** — فيلسوف ومؤرّخ وُلد ببلغاريا ولجأ إلى فرنسا سنة 1963. اشتغل مديرا للبحوث بالمركز الوطني
+> للبحوث الاجتماعيّة. كتب ما يناهز 25 كتابا أهمها: " ذاكرة الشر " تعرّض فيه إلى تاريخ أوروبا في القرن العشرين بما هو تاريخ
+> لا ينفصل عن النظم الكليانيّة؛ " إغراء الخير " وفسّر فيه سقوط الاتحاد السوفياتي واعتبره موتا طبيعية [sic] لا هزيمة
+> عسكريّة، كما قارن بين مآل الشيوعيين ومآل النازيين؛ و" بحث في القرن" وفيه قارن بين نتائج الديمقراطية ونتائج الكليانيّة
+> معتبرا أنّ الفارق بينهما لا يظهر إلاّ على مستوى السياسة الداخليّة، أمّا في السياسة الخارجيّة فإنّ " الأطفال المسحوقين لا
+> يفرّقون بين قنابل كليانيّة وقنابل ديمقراطيّة؛ وفي " اللانظام العالمي الجديد " (2003) فقد تعرّض إلى الاحتلال الأمريكي
+> للعراق مبرزا أسبابه الحقيقيّة ضمن رؤية تؤسس لعلاقات دوليّة عادلة. كما أشرف على خمسة كتب جماعيّة.
+
+(Le guillemet ouvert devant « الأطفال » n'est pas refermé à l'impression.)
+
+**المهام (verbatim, p.137 — 7 puces)** :
+- كيف أفهم ردّ الكاتب " التسامح " إلى " التاريخ الديني" ؟
+- أتابع النص وأستخلص دلالة " التسامح ".
+- هل من حدود للتسامح؟
+- كيف نقل " التسامح " الشعوب الأوروبيّة من الحرب إلى الاتحاد.
+- هل الاختلافات بين الثقافات عامل صراع أم عامل ثراء؟
+- أتأمّل العالم من حولي: هل التسامح سمة غالبة على العلاقات بين الشعوب؟ أعلل جوابي باعتماد بعض الوقائع.
+- هل في الدعوة إلى " التسامح " ما يهدّد خصوصيّة الحضارات؟
+
+**Encadré-citation (p.137, cadre rose)** :
+> "أصبح مفهوم التسامح اليوم…أكثر اتساعا".
+> **تودوروف**
+
+---
+
+###### سند 9 — مونتانيو / Michel Eyquem de MONTAIGNE — « الهمجيّة » — p.138-139
+
+- **Auteur tel qu'imprimé** : **مونتانيو** (source, encadré) ; **ميشال إيكام دو مونتانيو** (notice) ; ligne latine
+  **`Michel Eyquem de MONTAIGNE`**.
+- **Titre du سند** : **الهمجيّة**
+- **Source imprimée (2 lignes)** :
+  **مونتانيو**: المقالات
+  `Michel Eyquem de MONTAIGNE; Essais, L1, éd. Seuil, 1867, pp. 99 - 101` (date telle qu'imprimée)
+- **Illustrations** : (p.138) portrait ancien d'un homme coiffé d'un béret noir, livre ouvert à la main (visage
+  différent du portrait de la p.121) ; (p.139) photographie d'un homme torse nu soufflant dans une sarbacane, en
+  forêt.
+
+**التمهيد (verbatim)** :
+> إنّ نزوع البشر إلى الهيمنة لا يفضي ضرورة إلى علاقة استعلاء بينهم مادام بإمكانهم – وهم ذوو العقل – أن يقبلوا اختلافهم
+> وأن يتحرّروا بالنقد من أوهامهم بشأن الآخر، والكفّ عن اعتباره متوحّشا غير جدير بالانتماء إلى الإنساني.
+
+**Thèse (reformulée)** :
+1. Dans tout ce qu'on lui a rapporté de cette nation, l'auteur **n'a trouvé ni barbarie ni sauvagerie**, **sinon** que
+   chacun appelle barbare **ce qui ne s'accorde pas avec ses usages**.
+2. De même pour la vérité et la raison : il semble que nous **n'ayons d'autre boussole** que l'exemple, les opinions
+   et les coutumes du **pays où nous vivons**, où se trouveraient **toujours** la religion parfaite, les institutions
+   parfaites, la conduite parfaite en toute chose. **Ironie** : c'est l'ethnocentrisme qu'il décrit, non sa position.
+3. Retournement de « sauvage » (متوحّش) : ces hommes sont sauvages comme les **fruits** que la nature produit d'elle-même.
+   En vérité, il faudrait plutôt appeler sauvages **ceux que nous avons altérés** par nos artifices et détournés de
+   l'ordre commun. Chez les premiers, vertus et propriétés vives, vigoureuses, vraies, utiles et naturelles ; nous
+   les avons **abâtardies** (هجّناها) pour les plier au plaisir de notre **goût corrompu**. Et pourtant, même à notre
+   goût, on trouve une saveur pure et fine dans les fruits de ces contrées sans culture.
+4. Ces nations ne lui paraissent donc « barbares » **que parce qu'**elles ont peu reçu de façon de l'esprit humain et
+   restent proches de leur **naïveté originelle** (سذاجتها الأصليّة).
+5. Conclusion : nous **n'avons le droit** de les dire barbares **que par rapport aux règles de la raison**, « لا قياسا
+   علينا نحن », nous qui les **surpassons en toute sorte de barbarie**.
+
+Distinction centrale : juger selon **قواعد العقل** / juger selon **nous-mêmes**.
+
+**الهامش (verbatim, p.138 — 1 note)** :
+> 1– يتحدث الكاتب هنا عن سلوكيات الأقوام البدائية بأمريكا الجنوبية وأخلاقياتهم.
+
+**الكاتب (notice, p.138-139) — verbatim** :
+> **ميشال إيكام دو مونتانيو(1533–1592)** — أخلاقي فرنسي شهير وكاتب متميّز ولد في قصر مونتانيو في أسرة كاثوليكية وقد عُرف
+> باعتداله وتسامحه. نشر سنة 1569 ترجمة لكتاب " اللاهوت الطبيعي" لـ:ريموند سبيوند، وشرع في تأليف "المقالات " التي هي
+> أقرب إلى المحاولات سنة 1572 وواصل كتابتها حتى وفاته سنة 1592. تتألف المقالات من 107 فصلا، يتجلى فيها موقفه الفكري القائم
+> على الشك. فقد استعرض مذاهب القدامى ورأى أنّ أحراها بالقبول هو مذهب البيرونيين وهم أتباع بيرون مؤسس مدرسة الشك في
+> اليونان، فهم حسب رأيه من كشف حقيقة الإنسان ومن بيّن ضعفه وعجزه.
+
+**المهام (verbatim, p.139 — 7 puces)** :
+- ما دلالة " الهمجي " ؟
+- علامَ يتأسّس الحكم على الآخرين بالهمجية؟
+- في أي معنى يكون التواصل مع الآخر تهجينا؟ أبيّن استتباعات ذلك موظّفا مثال إنتاج الطبيعة للثمار.
+- بأيّ معنى يذهب الكاتب إلى اعتبار الهمجيّة تُقاس في ضوء قواعد العقل؟ وهل من وجاهة في ذلك؟
+- هل أقبل أن يصفني أحدهم بالهمجي؟
+- أيّ حرج أخلاقي ينتابني لو حدث أن حكمت على الآخر بكونه همجيّا؟
+- هل يفضي الاعتزاز بالانتماء الحضاري بالضرورة إلى القول بدونيّة الآخر؟
+
+**Encadré-citation (p.139, cadre rose)** :
+> " لا يحقّ لنا إذن أن نسميهم همجيين إلاّ قياسا على قواعد العقل لا قياسا علينا نحن، نحن الذين نفوقهم في كل أشكال الهمجية".
+> **مونتانيو**
+
+---
+
+###### سند 10 — أبو حيان التوحيدي — « في المفاضلة بين الأمم » — p.140-141
+
+- **Auteur tel qu'imprimé** : **أبو حيان التوحيدي** (source) ; **أبو حيّان التوحيدي** (notice) ; **التوحيدي** (encadré).
+  Aucune ligne latine.
+- **Titre du سند** : **في المفاضلة بين الأمم**
+- **Source imprimée (2 lignes)** :
+  **أبو حيان التوحيدي؛** الإمتاع والمؤانسة– الليلة السادسة.
+  الجزء الأول:دار مكتبة الحياة– بيروت. ص73–78
+- **Illustrations** : (p.140) dessin au trait d'un homme barbu enturbanné ; (p.141) main d'adulte tendant un petit
+  globe terrestre à une main d'enfant.
+
+**التمهيد (verbatim)** :
+> حين يصيب الافتتان أمّة يجري مقامُها على سائر الأمم فينقلب الآخر وضيعا في تسلّله إلى منزلة تعود إليه بحكم الظرف لا
+> بموجب الحق. وحين يَبْطُل عنها الافتتان يصير الآخر صنوا في القيمة والمقام لا يغرِّبُه طبعُه ولا يُحَقِرهُ جنسه.
+
+**Thèse (reformulée)** — dialogue : **الوزير** pose le problème, l'auteur répond (**فقلت**).
+1. Le vizir : la description qui embellit ou enlaidit varie selon ce que chacun **croit** juste ou faux. La
+   supériorité d'une nation sur une autre est une des grandes questions disputées, et l'on n'y est **jamais parvenu** à
+   un accord solide.
+2. Réponse : « كل أمّة لها زمان على ضدّها » — toute nation a **son temps** de domination sur sa rivale. Exemples : la Grèce et
+   **Alexandre**, qui vainquit, gouverna, ordonna ; puis **كسرى أنوشروان**, chez qui l'on retrouve **les mêmes états**
+   sous d'autres dehors. Mot d'**أبو مسلم** : quels hommes sont les plus courageux ? — « Tout peuple est courageux quand
+   sa fortune (دولته) monte. »
+3. Toute nation, **au début de son bonheur**, est donc la plus vertueuse, la plus brave, la plus généreuse, la plus
+   éloquente, la plus véridique. L'observation vaut par degrés : du commun à toutes les nations, à une nation, à un
+   groupe, à une tribu, à une maison, à un individu.
+4. Ce passage de la prééminence d'une nation à l'autre signale l'effusion de la **générosité divine** sur **toutes**
+   les créatures, selon leur réceptivité et leur disposition.
+5. Condition du jugement : qui regarde de cette hauteur voit le vrai clairement. Seuls le troublent la **passion**
+   (الهوى), le **fanatisme** (التعصب) et l'obstination dans la dispute. Y accède l'esprit sain, équitable, **qui n'est pas**
+   asservi à l'**imitation** (التقليد), **ni** trompé par la familiarité, **ni** dominé par l'**habitude**. L'auteur s'étonne
+   que des gens de savoir et de raison refusent ce qu'il décrit.
+
+Thèse visée : la supériorité **par nature** d'une nation. L'excellence est liée au **moment**, elle circule.
+
+**الهوامش (verbatim, p.141 — 3 notes)** :
+> 1– **الوزير**:هو ابن سعدان الذي سامره التوحيدي طيلة أربعين ليلة.
+> 2– **الإسكندر**: إشارة إلى إسكندر مقدونيا التي بلغت في عهده أوج قوّتها.
+> 3– **كسرى أنوشروان**: ملك الفرس وقد بلغت الحضارة الفارسية في عهده عزتّها ورقيّها.
+
+**الكاتب (notice, p.141) — verbatim** :
+> **أبو حيّان التوحيدي (نحو 312/924–414/1023)** — هو أبو علي بن محمد بن العباس الملقب بالتوحيدي، إمّا لأن جدّه كان يبيع تمر
+> " التوحيد " أو لأنّه هو نفسه كان يقول بالتوحيد. ويُدرجه كتابه " الإشارات الإلهية " ضمن الصوفية إلا أن كتبه الأخرى وخاصة
+> " المقابسات " تدرجه ضمن زنادقة الإسلام المشهورين من أمثال الراوندي (توفي سنة245هـ) **وأبى العلاء المعري**
+> (363/973–449/1057). و" **المقابسات** " عبارة عن مجادلات فلسفية بين شخصيات عصره وأولهم أبو سليمان المنطقي. ويجمع في كتابه
+> " الإمتاع والمؤانسة " سبعا وثلاثين مجلسا من مجالس هذه الشخصيات. ويروى عنه أنه كان شكس الخلق مترفعا، فعاش في فقر حتى أنه
+> أقدم على حرق كتبه من شدة غيظه من أحواله، ومات منسيا.
+
+**المهام (verbatim, p.141 — 5 puces)** :
+- أصوغ مطلب الوزير في سؤال دقيق.
+- أصنّف الحجج التي يسوقها الكاتب لدحض موقف القائلين بالمفاضلة بين الأمم.
+- هل في اختلاف الأمم ما يشرّع المفاضلة بينها؟
+- أستنتج رهان الكاتب من وراء رفضه المفاضلة بين الأمم؟
+- هل أجد في هذا النص القديم راهنيّة ما؟
+
+**Encadré-citation (p.141, cadre rose)** :
+> " كل أمّة لها زمان على ضدّها ".
+> **التوحيدي**
+
+---
+
+###### سند 11 — غوسدورف / G.GUSDORF — « الثقافة ماهية الحضارة » — p.142-143
+
+- **Auteur tel qu'imprimé** : **جورج غوسدورف** (source, notice) ; **غوسدورف** (encadré) ; ligne latine **`G.GUSDORF`**.
+  Le فهرس imprime **غوستورف**.
+- **Titre du سند** : **الثقافة ماهية الحضارة**
+- **Source imprimée (2 lignes)** :
+  **جورج غوسدورف**، رسالة في الوجود الأخلاقي
+  `G.GUSDORF; Traité de L'existence Morale- éd . Armand colin p 372`
+- **Illustrations** : (p.142) portrait dessiné de l'auteur ; (p.143) tableau orientaliste, sphinx à demi ensablé,
+  pyramide et caravane au soleil couchant, légendé `David ROBERTS, Arrivée du simoun, Désert de Gizeh, in Egypt and
+  Nubia (1846-1850).`
+
+**التمهيد (verbatim)** :
+> إذا سلمنا بأن الإنسان كائن حضاري، فإن هذه الحضارية قد تجعل منه مغتربا بين ماض يفلت منه وبين مستقبل قد لا يتحكم فيه،
+> اغتراب قد يولد تأرجحه بين انشداد لما هو كائن يصله بجذوره وتطلع لما يجب أن يكون استجابة لنداء الإنسانية فيه، تأرجح بين
+> هوية ثقافية بريدها [sic] ثابتة وتاريخ سمته الحركة، وبين الثبات والحركة، قد توقظ فينا أزمةُ صلة الإنسان بهويته الوعيَ بأزمة
+> الثقافة الكونية.
+
+**Thèse (reformulée)** :
+1. La **culture** (الثقافة), comme **volonté de civilisation**, est une conscience qui reprend l'effort de civilisation
+   et cherche en même temps à **dépasser toute civilisation existante**.
+2. La **civilisation** (الحضارة) fixe l'horizon de l'univers humain **en un lieu et un temps déterminés**. La culture
+   demande, **au-delà** de cet horizon proche et de la pluralité des civilisations d'hier et d'aujourd'hui, l'horizon
+   plus lointain où l'humain s'affirme **dans sa totalité**.
+3. Il y a donc une **dialectique des civilisations** : jeu des contraires et progrès immanent au mouvement de
+   l'histoire totale. **Aucune** civilisation ne peut fixer pour toujours une structure de la souveraineté humaine, **ni**
+   un équilibre définitif des valeurs réalisées.
+4. La culture, essence de la civilisation, **n'est pas un donné** : elle est « ما يجب أن يكون », appel intérieur à
+   **humaniser** l'univers et l'homme ; car la civilisation a une visée **universelle**.
+
+Distinctions : الحضارة (située, plurielle, inachevée) / الثقافة (exigence, totalité) ; معطى / ما يجب أن يكون.
+
+**الكاتب (notice, p.142) — verbatim** :
+> **جورج غوسدورف (1912)** — فيلسوف ومؤرخ فرنسي للأفكار، تحصل على شهادة الدكتوراه في الآداب وصار أستاذا في جامعة ستراسبوغ
+> [sic] بعد أطروحتيه اكتشاف الذات والتجربة الإنسانية للتضحية " (1948) نشر " رسالة في الوجود الأخلاقي" (1949) و" الأسطورة
+> والميتافيزيقا " (1953) و" رسالة في الميتافيزيقا" و " مدخل إلى العلوم الإنسانية " (1960) ثم " علوم الإنسان والفكر الغربي"
+> وقد صدر في عدة مجلدات بين 1966 و1973.عمل غوسدورف في مختلف كتاباته على إعادة الاعتبار للميثولوجيا التي تعد في نظره
+> " **ميتافيزيقا أولى** " إذ رأى في الوجدان الأسطوري إغناء وتوسيعا للعقل، مؤكدا أن المطلوب ليس إضاعة العقل بل إنقاذه بالرجوع
+> إلى الإنسان المتكامل، وفي الوقت الذي يدعو فيه إلى إحياء الأساطير لأنها تنطق بمادة الواقع الإنساني وتحتوي القيم في حالتها
+> البدائية يطبق هذا الموقف في مجال الأخلاق لأن الإنسان في نظره يواجه مواقف درامية لا مشكلات منطقية، لا بد له فيها أن يتحمل
+> مسؤولية حريته الخاصة في مواجهة كافة مخاطر الوجود، ومقابل ذلك فإن هذه الحرية تسلب إذا ما ارتضى الإنسان بمعيار ميتافيزيقا
+> ما أو بقانون لإيمان أو ديانة ما أو بانضباطية حزب ما.
+
+**المهام (verbatim, p.143 — 5 puces)** :
+- يميز الكاتب بين " الحضارة " و " الثقافة ": أبحث عن أساس هذا التمييز.
+- ما دلالة تعريف الكاتب الثقافة بما هي" ما يجب أن يكون " ؟
+- هل يتعارض الإقرار بتعدد الحضارات مع القول بتاريخ كلي؟
+- هل يتحدد " الإنساني " بشكل نهائي؟ أحرر فقرة أبرز فيها استتباعات جوابي.
+- هل تساعدني أطروحة الكاتب على الفصل بين ما يعود إلى الثقافة وما يعود إلى الحضارة حين أتأمل وجودي الاجتماعي؟
+
+**Encadré-citation (p.143, cadre rose)** :
+> " تحدّد الحضارة أفق الكون الإنساني في مكان وزمان معينين ".
+> **غوسدورف**
+
+---
+
+###### سند 12 — دو براي / Régis DEBRAY — « وظيفة الصورة » — p.144-145
+
+- **Auteur tel qu'imprimé** : **روجيس دو براي** [sic] (source) ; **ريجيس دو بريه** (en-tête de la notice) ; **دو براي**
+  (corps de la notice, encadré, فهرس) ; ligne latine **`Régis DEBRAY`**.
+- **Titre du سند** : **وظيفة الصورة**
+- **Source imprimée (2 lignes)** :
+  **روجيس دو براي**، حياة الصورة وموتها
+  `Régis DEBRAY; Vie et mort de l'imge [sic], éd Gillimard [sic] collection Folio, 1992, p43`
+- **Illustrations** : (p.144) portrait photographique de l'auteur ; (p.145) étal d'icônes chrétiennes peintes sur
+  fond doré.
+
+**التمهيد (verbatim)** :
+> ينشدّ الإنسان إلى الصورة لسحر فيها، تفتنه فتعكس صورته الحضارية ويفتنها إذ يطوّعها حتى يكون بها كائن ثقافة ويتوسلها
+> ليحقق عبرها تواصلا مع ما قد يستعصي على التواصل.
+
+**Thèse (reformulée)** :
+1. Par son **origine** et par sa **fonction**, l'image est une **médiation** (وسيط) : entre les vivants et les morts, les
+   hommes et les dieux, une communauté et le cosmos, une société de sujets visibles et celle des forces invisibles
+   qui la gouvernent.
+2. Cette image **n'est pas une fin en soi, mais un moyen** : de divination, de défense, d'envoûtement, de guérison, de
+   célébration. Elle intègre la cité dans l'ordre naturel ou l'individu dans la hiérarchie cosmique ; elle est
+   « انسجام الكون ». Bref : un véritable **moyen de survie** (وسيلة حقيقية للبقاء).
+3. Sa vertu **métaphysique**, porter les puissances divines ou surnaturelles, la rend utile et **opératoire**. Elle
+   **n'est pas un luxe**. On **ne peut donc pas opposer** les œuvres d'art, objets porteurs de sens, aux outils utiles
+   du quotidien.
+4. Formule : l'image est le moyen des hommes **sans moyens** (« وسيلة بشر لا وسائل لهم »). L'objet orné a longtemps été
+   une **nécessité** de la vie.
+
+Thèse visée : l'image réduite à l'ornement ou au plaisir esthétique.
+
+**الكاتب (notice, p.144-145) — verbatim** :
+> **ريجيس دو بريه (1941)** — رجل سياسة وفيلسوف وأديب فرنسي، ولد بباريس تخرج من دار المعلمين العليا، حاصل على التبريز في
+> الفلسفة، متأثر بالفيلسوف ألتوسير. فضل الممارسة الثورية على التدريس بالجامعة، فالتحق بكاسترو في كوبا وتشي قيفارا في
+> بوليفيا. سُجن سنة 1967 ولم يخرج من السجن إلا سنة 1970 بفضل حركة تضامن عالمية. دخل الشيلي لاجئا سياسيا وأصبح صديقا
+> لألّندي `Allende` الذي كان ينادي بسياسة الوحدة الشعبية. عند عودته إلى فرنسا واصل نشاط الكتابة ثم انضمّ إلى الحزب الإشتراكي
+> سنة 1974 وعندما منحت له جائزة لقاء روايته "الثلج يحرق" (1977) تبرع بقيمتها إلى الرابطة الاشتراكية الثورية. صاحب فرانسوا
+> ميتران الذي كان صديقه في رحلات كثيرة إلى أمريكا اللاتينية وشارك في إتحاد الدراسات حول الحريات الذي أسسه قادة إشتراكيين.
+> التحق بالثوريين في نيكاراغوا وأصبح في ماي 1981 مكلفا بمهمة إلى جانب الكتابة العامة لرئاسة الجمهورية. كتاباته عديدة ومتنوعة
+> فلم تكن روايته موضوع الجائزة الوحيدة سببا في شهرته، إذ نجد أيضا " يوميات بورجوازي صغير بين نارين " و" أربعة حيطان "
+> (1976) وقد وردت تأملاته السياسية في" ثورة الثورة ". أما كتابه " حياة الصورة وموتها" (1992) فقد بين فيه أن للصورة دوما تأثيرا
+> على البشر، لكن العين الغربية لها تاريخها ولكل عصر نظرته المحملة بلاوعيه. ونظرتنا كانت سحرية قبل أن تكون فنية وأصبحت اليوم
+> إقتصادية. و في رأيه لا توجد صورة في ذاتها فوضعها وقدراتها تختلف حسب إرادة الثورات التقنية والاعتقادات الجماعية. إنه منطق
+> هذا التطور المذهل هو ما يجعلنا الكاتب نتتبع خطاه منذ رسوم الكهوف حتى شاشة الحاسوب. وبتمش منهجي يجمع بين المقاربات المادية
+> والروحية لعالم الفن ويكشف دو براي أن ميلاد الصورة لم يكن إلا قوسين وضعا بشكل سريع بين زمن الأصنام وزمن "الموتى". إن إعادة
+> النظر في الشفرات اللامرئية للمرئي تبدد في كل الحالات بعض الأساطير المستعصية مثل أسطورة " تاريخ الفن" أو " حضارة الصورة "
+> لتفسح المجال لعالم الفيديو مع القفزة الحاسمة من السينما إلى التلفزيون ثم الثورة الرقمية التي تجعلنا نقول وداعا " لحضارة
+> المشهد". من كتاباته أيضا:" نقد الأسلحة " (1974 )، " السلطة الفكريّة بفرنسا " (1975)، " نقد العقل السياسي " (1981)…
+
+**المهام (verbatim, p.145 — 7 puces)** :
+- عن أي صورة يتحدث الكاتب؟
+- أحدد وظيفة الصورة وأبين مجالات هذه الوظيفة.
+- بأي معنى تكون الصورة وسيلة بقاء؟ ما الذي يمكن إستنتاجه؟
+- هل في القول بأن " الصورة وسيلة بشر لا وسائل لهم " ما يفيد إمكان الإستغناء عن الصورة ووظيفتها في الحياة؟
+- هل تجد في النصّ ما يبرّر القول بأن حضارتنا اليوم أصبحت حضارة صورة؟
+- أستحضر صورة علقت بذهني وأتأوّلها في ضوء الوظائف التي ساقها الكاتب.
+- هل تتحاور اليوم الحضارات بالصورة أم بها تتصادم؟ أعلل جوابي باعتماد بعض الوقائع.
+
+**Encadré-citation (p.145, cadre rose)** :
+> " إن الصورة وسيلة بشر لا وسائل لهم".
+> **دو براي**
+
+---
+
+###### سند 13 — رفاعة رافع الطهطاوي — « صورة الإفرنج » — p.146-147
+
+- **Auteur tel qu'imprimé** : **رفاعة رافع الطهطاوي** (source et notice). Aucune ligne latine.
+- **Titre du سند** : **صورة الإفرنج**
+- **Source imprimée (1 ligne)** :
+  **رفاعة رافع الطهطاوي**، تخليص الإبريز في تلخيص باريز، ص 89 – 95
+- **Illustration** : portrait peint d'un homme enturbanné, de profil (p.146). Pas d'encadré-citation.
+
+**التمهيد (verbatim)** :
+> قد لا يكون الآخر غير الصّورة التي نحملها عنه، وسواء كانت هذه الصورة صادقة أو كاذبة فإنّ مفعولها الإدراكي يظلّ هو هو في
+> حالة الاندفاع إليه لأمر نطلبه أو في حالة الإعراض عنه لشأن نرفضه. ومهما كان الوضع تبقى هذه الصورة التي نحملها عنه نقطة
+> للإطلال عليه.
+
+**Contenu (reformulé)** : portrait des Parisiens par un voyageur, fait d'éloges et de réserves. Ces jugements sont
+ceux de l'auteur : le سند les donne à **analyser** (voir المهام).
+1. **Qualités de l'esprit** : intelligence, finesse, goût des questions difficiles. Ils **ne sont pas** prisonniers de
+   l'**imitation** (« وليسوا أسراء للتقليد أصلا ») et veulent toujours connaître l'origine d'une chose et en avoir la
+   preuve. Même les gens du commun savent lire et écrire et prennent part aux sujets sérieux. L'auteur construit
+   cet éloge par contraste avec d'autres groupes, qu'il juge durement (les chrétiens coptes, le commun des pays
+   « barbares »).
+2. **Savoir et métiers** : sciences, arts et métiers, même les plus humbles, sont consignés dans des livres ; l'artisan a
+   donc besoin de savoir lire. Chacun veut **inventer** dans son art ou **achever** ce qu'un autre a inventé. Moteurs :
+   le gain, mais aussi le goût de paraître, la réputation et le désir de laisser un nom.
+3. **Rapport à l'étranger** : ils aiment les étrangers et recherchent leur compagnie, **surtout** si l'étranger est
+   richement vêtu ; le mobile est la **curiosité** pour les pays et les usages.
+4. **Défauts relevés** : dépenses excessives pour les plaisirs, le divertissement et le jeu.
+5. **Les femmes** : selon lui, les hommes y sont « esclaves » des femmes et sous leur commandement, belles ou non. Il
+   rapporte un **mot attribué à un autre** (« قال بعضهم ») qui compare trois conditions : vouées à être égorgées chez les
+   « sauvages », meubles de maison en Orient, enfants gâtés chez les Francs. Il ajoute que les Francs **ne soupçonnent
+   pas** leurs femmes, bien que leurs écarts soient nombreux ; un mari peut établir l'infidélité, quitter sa femme et
+   s'en séparer à vie sans que les autres en tirent leçon. Il range parmi leurs « mauvais traits » le peu de chasteté de
+   beaucoup de femmes et le **défaut de jalousie** (الغيرة) des hommes, comparé à ce qu'elle est en Islam.
+
+Portée : l'image de l'autre parle **autant de celui qui regarde** : la norme de comparaison est la société de l'auteur.
+
+**الكاتب (notice, p.146-147) — verbatim** :
+> **رفاعة رافع الطهطاوي (1216هـ/1801– 1290هـ/1873)** — من روّاد النهضة العلمية في مصر محمد علي. وُلد في مدينة طهطا في صعيد مصر
+> من أسرة وجيهة، تولّى التدريس بالأزهر، توثقت صلته بشيخها العلامة حسن العطار. بعد عامين من التدريس اشتغل إماما وواعظا في
+> الجيش الذي أسسه محمد علي لتحقيق طموحه في تكوين إمبراطورية ترث الدولة العثمانية. يبدأ المنعطف الكبير في سيرة رفاعة مع سفره
+> سنة 1826 إلى فرنسا ضمن بعثة لدراسة العلوم الحديثة. وتجدر الإشارة إلى أن الرجل كان شديد التعطش للمعرفة، شديد الملاحظة محبّا
+> للإطلاع على الثقافات الأخرى، فاستوعب بفضل ذلك جوانب كثيرة من الثقافة الأجنبية، من تفاصيل الحياة اليومية إلى النظام التربوي
+> والسياسي إلى المعارف والعلوم. اطلع الطهطاوي على نصوص أفذاذ من الفرنسيين أمثال" منتسكيو"،" روسو"،" فولتير"رغم ما قيل فيه:" إنّه
+> لم يحسن النفاذ إليهم". من أهم مؤلفاته " تخليص الإبريز في تلخيص باريز " (1834) وترجم إلى الألمانية تحت عنوان " مسلم يكتشف
+> أوروبا " يتحدث فيه عن الانطباعات التي تركتها في نفسه إقامته في باريس من (1826 إلى 1831)، فبعدما كان العرب لا يعبئون بأوروبا
+> طيلة قرون خلت، جاء الكتاب ليقدم أول وصف عربي حديث لبلد أوروبي؛ ينقل رفاعة الطهطاوي في الكثير من المواضع وبفعل تحمسه للعلوم،
+> والنظام التربوي وما حققه الفرنسيون من نجاحات علمية، صورة مثالية عن فرنسا مفادها أن " كل الفرنسيين يجيدون القراءة والكتابة
+> ويمتلكون مكتبة ويتمتعون بروح البحث العلمي". كما الحال لدى الكثيرين من معاصريه، لم يهدأ حماس الطهطاوي أبدا للفكر التقدمي
+> ولمنجزات أوروبا العلمية التي لا بد من مواكبتها للسير على درب التطور مع احترامه لثقافته الخاصة ولكلّ خصوصيّة وإدراكه أنّه من
+> الأجدر ألاّ يؤخذ كل شيء عن أورويا [sic].
+
+**المهام (verbatim, p.147 — 7 puces)** :
+- أحدّد ملامح الصورة التي يرسمها الطهطاوي عن الباريسيين.
+- ما هيّ الخصال التي يستحسنها الكاتب لدى الباريسيين؟
+- ما هيّ الخصال التي يتحفّظ عليها الكاتب؟
+- أستفيد من المقارنات التي يقيمها الطهطاوي في شأن المرأة منظورا إليها بعين مثقّف عربي.
+- هل تعبّر أحكام الكاتب عن موقف موضوعي أم موقف ذاتي؟
+- هل الانبهار بحضارة الآخر علامة اغتراب أم علامة تواصل؟
+- "من خصالهم محبّة الغرباء والميل إلى معاشرتهم " : أمتحن راهنيّة هذا الموقف.
+
+---
+
+###### سند 14 — سيمون دو بوفوار / Simone de BEAUVOIR — « صورة المرأة » — p.148-149
+
+- **Auteur tel qu'imprimé** : **سيمون دو بوفوار** (source et notice) ; **دو بوفوار** (encadré) ; ligne latine
+  **`Simone de BEAUVOIR`**.
+- **Titre du سند** : **صورة المرأة**
+- **Source imprimée (2 lignes)** :
+  **سيمون دو بوفوار**، الجنس الثاني – المقدمة
+  `Simone de BEAUVOIR; Le deuxième sexe - Introduction, éd, Gallimard, 1949 pp 22 - 32`
+- **Illustrations** : (p.148) portrait photographique de l'autrice ; (p.149) carte à jouer déchirée par le milieu : valet
+  de cœur (`B`) en haut, dame de cœur (`D`) renversée en bas, deux anneaux entrelacés sur la déchirure.
+
+**التمهيد (verbatim)** :
+> لا يعدو " الآخر " أن يكون إلاّ صورة ذهنيّة تكرّس غيريّة ندافع من خلالها عن تفوّق ننسبه إلى ذواتنا حرصا على موقع أو تشبثا
+> بامتياز. لكن يحدث أن يعبّر " الآخر " عن هويّة مغتربة تتعرّف فيها الذات على صورتها الدونيّة فيغدو التعرّف اعترافا لا يربكه
+> خجل.
+
+**Thèse (reformulée)** :
+1. Au moment où les femmes commencent à prendre part à la formation du monde, ce monde **appartient encore aux hommes** :
+   eux **n'en doutent pas**, elles **en doutent à peine**.
+2. **Coût du refus** : refuser d'être l'**Autre** (الآخر), refuser la complicité avec l'homme, ce serait pour elles
+   **renoncer aux avantages** que confère l'alliance avec la caste supérieure. L'homme-maître protège matériellement la
+   femme-vassale et se charge de **justifier son existence** : avec le risque économique, elle esquive le **risque
+   métaphysique** d'une **liberté** qui doit inventer ses fins **sans aide**.
+3. **Double tendance** de tout individu : la prétention **éthique** à s'affirmer comme **sujet** (ذات), et la **tentation de
+   fuir sa liberté** et de se constituer en **chose** (شيء). Ce second chemin est **néfaste**, car passif, aliéné, perdu :
+   l'individu est la proie de volontés étrangères, coupé de sa **transcendance** (تعاليه), privé de toute valeur. Mais
+   c'est un chemin **facile** : on évite l'angoisse et la tension d'une existence **authentiquement assumée**.
+4. L'homme qui constitue la femme comme Autre trouve donc chez elle de **profondes complicités** (« ضروب من التواطئ عميقة »).
+5. Conclusion, **trois raisons** pour lesquelles la femme **ne se revendique pas comme sujet** : elle **n'a pas les moyens
+   concrets** de le faire ; elle éprouve le lien nécessaire qui la rattache à l'homme **sans en poser la réciprocité** ;
+   souvent, elle **se plaît** dans son rôle d'Autre.
+
+⚠️ L'autrice **explique** la complicité, elle ne la justifie pas : la dépendance n'est présentée ni comme naturelle ni
+comme souhaitable (la notice le confirme : اغتراب المرأة حدث ثقافي).
+
+Distinctions : ذات / آخر ; ذات / شيء ; توق إيتيقي / ميل للتنصّل من الحريّة ; خطر اقتصادي / خطر ميتافيزيقي.
+
+**الكاتب (notice, p.148-149) — verbatim** :
+> **سيمون دو بوفوار(1908–1986)** — كاتبة وأديبة فرنسيّة من أهمّ نساء عصرها، وجوديّة النزعة تبلور إنتاجها الفكري ضمن ثلاثة
+> أجناس رئيسيّة: الرواية، السيرة الذاتيّة ( 1958 – 1981 ) ودراسات متنوعّة الأغراض. عُرفت بصداقتها المتميّزة مع الفيلسوف جون بول
+> سارتر وكان لكتاباتها صدى عميق في الأوساط الفكريّة الفرنسيّة وخارجها نظرا لمقارباتها الطريفة لأهمّ مشكلات العصر وخصوصا تلك
+> المتعلّقة بقضايا المرأة حتى قيل عنها " إنها رائدة الحركة النسويّة في عصرها ". من أهم مؤلفاتها " من أجل أخلاق الغموض " (1947)
+> وفيه دافعت عن الوجوديّة ضدّ اتهامها بالقصور عن بناء أخلاق. اعتبرت الفعل الإنساني عملا خلاقا لأن الوجود الإنساني يحتل منتصف
+> المسافة بين عبثيّة بلا أخلاق وبين أخلاق مكتملة لا تترك مكانا للحريّة وهذا معنى " **الغموض** " بالنسبة إليها. أمّا في " الجنس
+> الثاني " (1949) فقد خصّصته لبيان تهافت القول " بطبيعة أنثويّة " واعتبرت أنّ اغتراب المرأة حدث ثقافي تدعّم تحت تأثير مجموع الأساطير
+> التي تشرّع لاستغلالها. انتهت إلى الجزم بأنّ العمل هو وسيلة المرأة للخروج من الدور السلبي الذي سجنت فيه. اهتمت أيضا بفئات
+> اجتماعيّة أخرى فكتبت " الشيخوخة " (1970) لتكشف عن اغتراب المسنين في المجتمعات المعاصرة. من مؤلّفاتها الأخرى: " الضيفة " (1943)،
+> " ذكريات فتاة مهذّبة " (1958)، " قوّة العمر" (1960)، " قوّة الأشياء " (1963)، " موت لطيف جدّا " (1964)…
+
+**المهام (verbatim, p.149 — 7 puces)** :
+- ما هي ملامح الصورة التي ترسمها الكاتبة عن المرأة؟
+- تبعيّة المرأة للرجل: طبع أم تطبّع؟
+- ما دلالة " الآخر " في النصّ؟
+- كيف تفسّر الكاتبة هيمنة الرجل على المرأة؟ وهل للمرأة نصيب في تكريس هذه الهيمنة؟
+- تحدّثت الكاتبة عن درب مشؤوم وسهل في آن: ما دلالة ذلك؟
+- هل يمكن أن أماثل بين علاقة" الرجل السيّد" بـ " المرأة التابعة " وبين علاقة " حضارة سيدة" بـ " حضارة تابعة "؟ أبني جدولا أقارن فيه بين العلاقتين.
+- هل تحافظ أطروحة الكاتبة على وجاهتها حين يتعلّق الأمر بالمرأة العربيّة؟ أعلّل جوابي في فقرة أصوغها في الغرض.
+
+**Encadré-citation (p.149, cadre rose)** :
+> " فالرّجل الذي يشكّل المرأة باعتبارها آخر يعثر عندها على ضروب من التواطئ عميقة ".
+> **دو بوفوار**
+
+---
+
+##### § Notes — p.115-149
+
+**Contenu page par page** :
+
+| p. | contenu |
+| --- | --- |
+| 115 | ouverture du مبحث 1.2, six notions, citation هابرمس |
+| 116 | ouverture de نافذة مدخل, citation رودنسون |
+| 117 | وضعيّة 1 : dialogue سبنسر / الإمام, notice de سبنسر |
+| 118 | وضعيّة 1 : notice de محمد عبده, 7 مهامّ |
+| 119 | وضعيّة 2 : scène du film |
+| 120 | وضعيّة 2 : 5 مهامّ, gravure, encadré |
+| 121 | وضعيّة 3 : مونتانيو, notice, 6 مهامّ, citation ليفي ستراوس |
+| 122 | الأبعاد الإشكاليّة للمسألة (page-atelier, 4 tâches) |
+| 123 | ouverture de نافذة سندات, citations مونتسكيو et العروي |
+| 124 | سند 1 : texte |
+| 125 | سند 1 : هامشان, notice, 6 مهام, encadré |
+| 126 | سند 2 complet, 8 مهام |
+| 127 | سند 3 complet, 7 مهام |
+| 128 | سند 4 : texte, encadré |
+| 129 | سند 4 : هامش, notice, 8 مهام |
+| 130 | سند 5 complet, 6 مهام |
+| 131 | سند 6 : texte, début de la notice |
+| 132 | سند 6 : fin de la notice, encadré |
+| 133 | سند 6 : هامشان, 7 مهام |
+| 134 | سند 7 : texte, هامش |
+| 135 | سند 7 : notice, 7 مهام |
+| 136 | سند 8 : texte, هامش, début de la notice |
+| 137 | سند 8 : fin de la notice, 7 مهام, encadré |
+| 138 | سند 9 : texte, هامش, début de la notice |
+| 139 | سند 9 : fin de la notice, 7 مهام, encadré |
+| 140 | سند 10 : texte |
+| 141 | سند 10 : هوامش, notice, 5 مهام, encadré |
+| 142 | سند 11 : texte, notice |
+| 143 | سند 11 : 5 مهام, encadré |
+| 144 | سند 12 : texte, début de la notice |
+| 145 | سند 12 : fin de la notice, 7 مهام, encadré |
+| 146 | سند 13 : texte, début de la notice |
+| 147 | سند 13 : fin de la notice, 7 مهام |
+| 148 | سند 14 : texte, début de la notice |
+| 149 | سند 14 : fin de la notice, 7 مهام, encadré |
+
+**Comptes** : 3 وضعيّات (18 مهامّ), 14 سندات (94 مهامّ).
+
+**Anomalies de la source** :
+1. Nom tronqué au فهرس pour la p.117 : c'est **محمد عبده**.
+2. Écarts فهرس / page : سند 3 **مالبرونش** / **مالبرانش** ; سند 11 **غوستورف** / **غوسدورف**.
+3. سند 12 : trois graphies de l'auteur (روجيس دو براي, ريجيس دو بريه, دو براي) ; `imge`, `Gillimard`.
+4. سندات 2 et 5 : même livre, éditeur imprimé `Erléa` puis `Arléa`.
+5. سند 7 : « التماثل » là où la suite du texte appelle « التمايز » (détail dans le سند).
+6. سند 9 : édition Seuil datée `1867` ; le portrait ne ressemble pas à celui de la p.121.
+7. سند 10 : « أربعين ليلة » (الهوامش) contre « سبعا وثلاثين مجلسا » (notice).
+8. سند 6 : « علوم خمس » suivi de six noms.
+9. p.117 : pagination « 492 – 394 » ; p.122 : « رهانتي » ; p.124 : « يضفى » ; p.142 : « بريدها » et « ستراسبوغ » ; p.147 : « أورويا ».
+
+**Incertitudes** :
+- p.119 : la notice du film ne donne pas de date ; aucune n'a été ajoutée.
+- سند 13 : « الهمّل » (terme du mot rapporté sur les femmes) est rendu par « sauvages » d'après le contexte.
+- Aucun passage `[?]` dans la plage.
+
+---
+
+##### § نافذة 1.2.2 (suite) — سندات التفكير في المسألة, سندات 15 à 28 — p.150-176
+
+###### سند 15 — هيغل / HEGEL — « بين الشرق والغرب » — p.150-151
+
+- **Auteur tel qu'imprimé** : signature **هيغل** ; ligne latine **`HEGEL`** ; notice **هيغل** ;
+  encadré-citation p.151 signé **هيغل**.
+- **Titre du سند** : **بين الشرق والغرب**
+- **Source imprimée (2 lignes)** :
+  **هيغل، العقل في التاريخ**
+  `HEGEL ; La raison dans l'Histoire, 10/18, pp 54-55`
+- **Illustrations** : (p.150) portrait gravé d'un homme de trois quarts, en médaillon ovale ; (p.151)
+  photographie couleur encadrée : grande figure humaine sculptée dans un tronc de bois, couchée dans
+  l'herbe, devant une forêt et des montagnes enneigées. Sans légende.
+
+**التمهيد (verbatim)** :
+> يعيد المرء تشكيل هويّته عبر مسافة يضطرّ إلى قطعها: مكانا، في اتجاه وصل بالآخر يُدرك بالاختلاف معه
+> خصوصيتَه، وزمانا، في اتجاه أصل يستدعيه دون أن يكرّر ذاته معه. فتستهويه لذّةُ التعرّف على إبداعات
+> هويّة لا يحرجها عدم الاستقرار ولا يربكها الاختلاف.
+
+**Thèse (reformulée)** : le texte part d'une idée que les Orientaux ont atteinte, peut-être la plus
+grande de leurs pensées et la plus haute de leur métaphysique : **« من الموت تنبعث الحياة جديدة »** — de la
+mort renaît la vie, nouvelle.
+1. **L'expression orientale de l'idée** : la métempsycose (`التناسق` [sic]) l'exprime pour
+   l'existence individuelle ; le **phénix** (`طائر الفينق`) l'exprime pour la **vie naturelle** : il
+   prépare éternellement son propre bûcher, s'y consume, et une vie nouvelle, rajeunie et fraîche,
+   sort éternellement de ses cendres.
+2. **La limite de cette image** : elle n'est qu'une image orientale, qui convient **à la vie du corps
+   plus qu'à la vie de l'esprit** (`الرّوح`).
+3. **L'idée de l'Occident** : l'esprit ne reparaît **pas seulement** rajeuni, mais **aussi plus fort
+   et plus clair**. Il s'affronte à lui-même, détruit la forme qu'il s'était donnée et **s'élève** à
+   une forme nouvelle. En dépouillant l'enveloppe de son existence sensible (`الشهواني`), il **ne se borne pas** à passer
+   dans une autre enveloppe : des cendres de la forme antérieure sort un esprit **plus pur**.
+4. **Rajeunir n'est pas revenir** : le rajeunissement de l'esprit **n'est pas un simple retour** à la
+   forme antérieure ; il est **purification et transformation de soi** (`تطهير لنفسه وتحويل لها`). En
+   résolvant ses problèmes, l'esprit se crée à nouveau et accroît la matière sur laquelle il travaille.
+5. **L'esprit dans l'histoire** : il se déploie en une multiplicité inépuisable de formes où il jouit
+   de lui-même ; mais son travail intensifie son activité et le consume de nouveau. Chaque création
+   où il a trouvé sa jouissance **s'oppose à lui comme une matière nouvelle** à travailler : ce qui
+   fut son œuvre devient matériau, à transformer en œuvre nouvelle.
+6. **Conclusion** : l'esprit affirme ainsi ses forces dans toutes les directions, et c'est par la
+   **multiplicité de ses productions et créations** que nous en saisissons la vérité (`حقيقتها`).
+
+Concepts : `الرّوح` (l'esprit), `الحياة الطبيعيّة` / `حياة الرّوح`, `التاريخ`, `الشكل` et `المادّة`,
+`التطهير` et `التحويل`. Opposition directrice : **répétition cyclique naturelle** (image orientale)
+/ **progrès de l'esprit par dépassement de ses formes** (idée occidentale).
+
+**الهامش (verbatim, 1 note)** :
+> 1– طائر الفينق `Phénix` ويُعرف كذلك بالعنقاء وهو طائر خرافي زُعم أنّه يعمّر خمسة قرون وبعد أن يحرق
+> نفسه ينبعث من رماده أتمّ شبابا وجمالا.
+
+**الكاتب (verbatim)** — simple renvoi :
+> هيغل: انظر التعريف بالكاتب المصاحب للسند عدد 5 (الإنيّة والغيريّة)
+
+**المهام (verbatim, p.151 — 8 puces)** :
+- أرصد الفكرة التي اعتبرها الكاتب إبداعا شرقيّا وأتبيّن دلالتها.
+- أحدّد الدلالة الرمزيّة لطائر الفينق وأتبيّن صلتها بالفكر الشرقي.
+- أيّة فكرة يعتبرها الكاتب مميّزة للغرب؟ أتبيّن وجوه تميّزها عن فكرة الشرقيين.
+- هل يمكنني أن أعثر على قاسم مشترك من وراء هذا الاختلاف ؟
+- أستخلص الصورة التي يقدّمها الكاتب عن الحضارة الشرقيّة ؟
+- ما دلالة العودة إلى الماضي في تحديد الهويّة ؟
+- هل يتعارض القول بخصوصيّة شرقيّة وأخرى غربيّة مع القول بتاريخ كوني ؟
+- هل في تقصّي هيغل لخصوصيّة الحضارة الشرقيّة ما يشهد على قيام حوار حضاري ؟
+
+**Encadré-citation (p.151)** :
+> " من الموت تنبعث الحياة جديدة "
+> **هيغل**
+
+---
+
+###### سند 16 — ابن خلدون — « الإقتداء بالغالب » — p.152-153
+
+- **Auteur tel qu'imprimé** : signature **ابن خلدون** ; notice **عبد الرحمان ابن خلدون**. Aucune ligne
+  latine.
+- **Titre du سند** : **الإقتداء بالغالب** [sic] (avec hamza ; le فهرس écrit `الاقتداء بالغالب`).
+- **Source imprimée (1 ligne)** : **ابن خلدون "المقدمة" دار العودة 1981ص 116–117**
+- **Illustration** : photographie d'une statue d'homme en turban et manteau, un livre contre lui.
+
+**التمهيد (verbatim)** :
+> إن ارتباط الناس بعضهم ببعض بحكم حاجة أو ما سواها، لا يخلو من دفع وتنازع يفسره اختلاف قواهم
+> وقدراتهم وتباين وجودهم نوعا ودرجة. وإذا كان لقلة منهم حظ الغلبة، فإن للآخرين ولع الإقتداء.
+
+**Thèse (reformulée)** : le texte explique **pourquoi le vaincu imite le vainqueur** (il s'ouvre
+directement sur « والسبب في ذلك »).
+1. **La cause est une croyance** : l'âme croit à la **perfection** (`الكمال`) de celui qui
+   l'a vaincue et à qui elle s'est soumise. Deux voies : ou bien la vénération qu'elle a pour lui le
+   lui fait voir parfait ; ou bien elle **se trompe elle-même** (`تغالط`) en se persuadant que sa
+   soumission **ne vient pas d'une domination naturelle** mais de la **perfection du vainqueur**.
+2. **De la croyance à l'imitation** : quand l'illusion s'installe, elle devient conviction ; l'âme
+   adopte toutes les manières du vainqueur et lui ressemble : c'est l'imitation (`الإقتداء`).
+3. **Seconde explication possible** : l'âme attribue la victoire **non à la `عصبية` ni à la force**
+   du vainqueur, mais aux **usages et manières** (`العوائد والمذاهب`) qu'il a adoptés : là encore elle
+   se trompe sur la cause de la domination. Cette explication **se ramène à la première**.
+4. **Exemples** : le vaincu imite le vainqueur dans le vêtement, la monture, les armes et tous ses
+   états ; les **fils** imitent leurs pères **parce qu'ils** croient en leur perfection ; dans chaque
+   pays, les habitants prennent la tenue des troupes et de l'armée du sultan, qui les dominent ; une
+   nation voisine d'une nation plus forte l'imite aussi : tel est, à l'époque de l'auteur, le cas de
+   **l'Andalousie avec les Galiciens** (`الجلالقة`), imités dans leurs vêtements, leurs emblèmes,
+   leurs coutumes, et jusque dans les figures peintes sur les murs, les ateliers et les maisons.
+5. **Le signe politique** : l'observateur averti y voit une **marque de domination**
+   (`علامات الاستيلاء`). D'où l'adage **« العامة على دين الملك »** : le roi domine ceux qui sont sous
+   lui, et les sujets l'imitent parce qu'ils le croient parfait, comme les enfants leurs parents et
+   les élèves leurs maîtres.
+
+⚠️ À ne pas inverser : l'auteur **ne dit pas** que le vainqueur est parfait ; il dit que le vaincu le
+**croit**, soit par **vénération** (`تعظيمه`), soit par **illusion** (`تغالط`, `غالطت`).
+
+Concepts : `الغالب` / `المغلوب`, `الإقتداء`, `التشبّه`, `اعتقاد الكمال`, `المغالطة`, `العصبية`,
+`العوائد`.
+
+**الهامش (verbatim, 1 note)** :
+> 1– الجلالقة : هم سكان جليقية وهي – كما جاء في "معجم البلدان" للحموي "ناحية قرب ساحل البحر المحيط
+> من ناحية شمال الأندلس في أقصاه من جهة الغرب. وصل إليها موسى بن نصير لما فتح الأندلس وقال ابن
+> ماكولا "الجليقي نسبة إلى بلد من بلاد الروم المتاخمة للأندلس يقال جِليقية. ومنها عبد الرحمان بن
+> مروان الجليقي من الخارجين بالأندلس في أيام بني أمية" (معجم البلدان الحموي ص157).
+
+**الكاتب (notice, p.153) — verbatim** :
+> **عبد الرحمان ابن خلدون (1332– 1406)** — مؤرخ وفيلسوف عربي ولد بتونس. اشتغل بمهمّات سياسية في
+> الأندلس وافريقية قبل أن ينكب على العلم والتعليم بتونس ثم بمصر حيث توفي. تميز فكر ابن خلدون
+> بأصالته وعمقه وثرائه. فقد كان سابقا لزمانه من جهة تنظيم المعرفة العلمية المتصلة بالتاريخ من خلال
+> استقرائه للبنى الاجتماعية للمجتمع العربي. يمكن اعتبار ابن خلدون من روّاد "علم اجتماع الحضر"
+> و"الاقتصاد السياسي" و"علم اجتماع المعرفة". عالج كل هذه المسائل في إطار علم مبتكر سماه "علم العمران
+> البشري" ويعني به العلم بالحياة الاجتماعية للبشر واتحاد الناس في مجتمع وما يستتبع ذلك من مظاهر
+> النشاط الاقتصادي والاجتماعي والسياسي والثقافي الخ .... ضمّن **"مقدمة"** كتابه الشهير "كتاب العبر
+> وديوان المبتدأ والخبر في أيام العرب والعجم والبربر ومن عاصرهم من ذوي السلطان الأكبر"، وهو أضخم كتاب
+> تاريخي لابن خلدون، الأسس النظرية لعلم التاريخ. وله بالإضافة إلى ذلك "كتاب التعريف بابن خلدون
+> ورحلته شرقا وغربا"، و"شفاء السائل"، و"لباب المحصل".
+> (أنظر لمزيد التوسع نافذة سياقات فكرية : فلسفة التاريخ بمسألة "الإنية والغيرية").
+
+**المهام (verbatim, p.153 — 6 puces)** :
+- حدد من خلال النص أسباب إقتداء المغلوب بالغالب.
+- يشير النص إلى بعض مظاهر التقليد، أستخرجها وأحدد دلالة التقليد ومنزلته.
+- يمثل التقليد مظهرا من مظاهر العلاقة مع الآخر : هل يمكن اعتباره شكلا من المثاقفة ؟
+- ابحث عن راهنية لهذا النص في ضوء واقع علاقتنا مع الآخر الثقافي : الغرب.
+- هل يمكن في رأيك أن نعتبر إقتداءنا بالغرب سبيلا لنهضة حضارية ؟
+- هل من سبيل للانفتاح على الآخر دون الذوبان فيه ؟ أحرّر فقرة في الغرض.
+
+---
+
+###### سند 17 — هانس جورج غادامار / H. G. GADAMER — « اللغة ومطلب التفاهم » — p.154-155
+
+- **Auteur tel qu'imprimé** : signature et notice **هانس جورج غادامار** ; ligne latine
+  **`H. G. GADAMER`**.
+- **Titre du سند** : **اللغة ومطلب التفاهم**
+- **Source imprimée (2 lignes)** :
+  **هانس جورج غادامار، مناهج وحقائق**
+  `H. G. GADAMER ; Méthodes et Vérités; Paragraphe 450, p 470` (titre au pluriel, tel qu'imprimé)
+- **Illustrations** : (p.154) portrait photographique de l'auteur âgé, main au menton ; (p.155)
+  photographie encadrée d'une sculpture en pierre : deux figures face contre face, enlacées, taillées
+  dans un seul bloc. Sans légende ni attribution.
+
+**التمهيد (verbatim)** :
+> لقاء الإنسان بالإنسان مناسبة لممارسة طقوس الاعتراف المتبادل، وإذا كانت اللغة ما به يتحقق هذا
+> الاعتراف عبر إحلال التوافق محل التنافر فإن هذا اللقاء قد تكون سمته التوتر في ظل غياب لغة مشتركة
+> مما يجعل من التواصل الحضاري إشكالا ومما يدفع إلى استئناف التفكير في اللغة بما يجعلها أرضية لقاء
+> لا يكون قاتلا للجميع.
+
+**Thèse (reformulée)** :
+1. **Ce que l'entente n'est pas** : `التفاهم` **n'est pas** un simple acte, **ni** une activité
+   intentionnelle du type de la fabrication de signes par lesquels je transmets mes demandes aux
+   autres. Comme telle, l'entente **n'a jamais besoin d'un moyen** au sens propre du mot.
+2. **Ce qu'elle est** : un **processus vivant** (`سيرورة حيّة`) où s'exprime une communauté vivante.
+   Sous cette seule définition, l'entente humaine dans le dialogue **ne diffère pas** de celle que les
+   animaux établissent entre eux.
+3. **La spécificité humaine** : il faut concevoir le langage humain comme un processus de vie
+   **particulier et unique**, dans lequel un **monde** se dévoile par l'entente fondée sur le langage.
+4. **Le monde commun** : l'entente langagière place son objet devant ceux qui y sont conviés, comme
+   on dépose l'objet du litige **au milieu**, entre les parties. Le monde est donc le **sol commun**
+   (`الأرض المشتركة`) que nul ne foule [pour se l'approprier — glose du lecteur, non imprimé] et que
+   tous reconnaissent, qui relie tous ceux qui se parlent.
+5. **Conclusion** : toutes les formes de communauté de vie sont pour l'homme des **communautés de
+   langage** (`تجمّع لغوي`) ; plus encore, elles **forment le langage**, car le langage est **par
+   essence langue de dialogue** (`لغة حوار`) : il ne constitue sa réalité propre qu'en permettant
+   l'entente. C'est pourquoi il **ne se réduit pas à un simple moyen** au service de l'entente.
+
+⚠️ Thèse combattue : la conception **instrumentale** du langage (signes fabriqués pour transmettre).
+
+Concepts : `التفاهم`, `اللغة`, `الحوار`, `العالم`, `الأرض المشتركة`, `سيرورة حيّة`, `وسيلة`.
+
+**الهوامش** : aucun.
+
+**الكاتب (notice, p.154-155) — verbatim** :
+> **هانس جورج غادامار (1900–2002)** — فيلسوف ألماني، درس الأدب وتاريخ الفنون والفلسفة، تناولت أطروحة
+> الدكتوراه التي قدّمها سنة 1922 فلسفة أفلاطون، وانطلاقا من 1923 درس الفلسفة على هوسرل ثم هيدغر كما
+> درس الفيلولوجيا التقليدية وتحصل على الدكتوراه التأهيلية سنة 1929 عن أطروحة موضوعها الفلسفة
+> الإغريقية تحت إشراف هيدغر. أصبح أستاذا للفلسفة بجامعة لايبتزيغ (1938) ثم جامعة فرانكفورت (1947)
+> وبعد سنتين خلف منصب كارل ياسبرز في جامعة هايدلبرغ. تبدو آثار غادامار وحدة لا يمكن الفصل بينها، إذ
+> تمثّل قراءة متواصلة للإرث الفلسفي، ويتخذ غادامار من التجربة الإنسانية في معناها الواسع نقطة انطلاق
+> والتي تنتقل عبر اللغة وتحتاج تأويلا، لذلك تعرف فلسفته بفلسفة التأويل أو الهرمينوطيقا والتي ضمّنها
+> مؤلفه الأساسي "مناهج وحقائق" الذي عرف ثلاث طبعات منقحة ومضافة (1960– 1965– [sic] والذي بيّن فيه أن
+> التفكير المنهجي في مجال الأخلاق لا يمكن أن يكون مقنعا، فلئن لم يرفض الاستفادة من الموضوعية في علوم
+> التاريخ والفن فإنه يلاحظ أنّ اعتمادها مبدأ لن ينتج سوى معنى خاطئ عن الذات، لذلك أكّد أنّ لا معنى
+> للحياد في تجربة الحياة. وتتنزّل فلسفة غادامار ضمن التقليد التأويلي الألماني الذي من بين أعلامه
+> ويليام ديلتاي (1833–1911) كما تتنزل ضمن التقليد الفلسفي الفينومنولوجي والوجودي.
+
+⚠️ Au passage de la p.154 à la p.155, la parenthèse des trois éditions reste ouverte : la troisième
+date **n'est pas imprimée**.
+
+**المهام (verbatim, p.155 — 7 puces)** :
+- أتبين معنى التفاهم الوارد في النص.
+- أي فارق يمكن بيانه بين التفاهم الإنساني والتفاهم الحيواني؟
+- أحدد منزلة اللغة في تحقيق التوافق بين البشر.
+- كيف أفهم قول الكاتب "إنّ كل أشكال تجمّع الحياة هي بالنسبة إلى الإنسان تجمّع لغوي" ؟
+- أستخلص وظيفة اللغة ومنزلتها في الوجود، وأفهم معنى قول الكاتب "اللغة هي بالماهية لغة حوار".
+- هل يمكن للإنسان أن يحقق التواصل خارج دائرة اللغة ؟
+- كيف يكون التواصل ممكنا بين ثقافات لا تمتلك لغة مشتركة ؟ أحرر فقرة في الغرض.
+
+---
+
+###### سند 18 — غاندي / GANDHI — « الحوار إقصاء للعنف » — p.156-157
+
+- **Auteur tel qu'imprimé** : signature **غاندي** ; ligne latine **`GANDHI`** ; notice **غاندي**, puis
+  **مهندس كرمشاند غاندي** [sic, `مهندس`] ; encadré-citation p.157 signé **غاندي**.
+- **Titre du سند** : **الحوار إقصاء للعنف**
+- **Source imprimée (2 lignes)** :
+  **غاندي، كل النّاس أخوة**
+  `GANDHI ; Tous les hommes sont frères, éd, Folio, 1969, pp 163-166`
+- **Illustrations** : (p.156) portrait photographique de Gandhi ; (p.157) photographie couleur d'une
+  manifestation, banderole « STOP THE WAR — COMMITTEE TO STOP WAR IN THE GULF ». Sans légende.
+
+**التمهيد (verbatim)** :
+> قد لا يدهشنا تعريف الإنسان بالعقل، لكن بين تعريفه وواقعه هوّة ترج صورة الإنسان التي نقشت في أذهاننا
+> وخلناها أبدية، صورة ارتقت به عن الحيوانية ولكن بريقها يخفت حين يواجهنا حدث العنف الملازم لوجوده،
+> بريق قد لا نستطيع استعادته إلا بمواجهة العنف وشروطه، مواجهة الإنساني لليأس من الإنساني.
+
+**Thèse (reformulée)** :
+1. **Le diagnostic** : la cause du désordre actuel (`الفوضى الرّاهنة`) est **l'exploitation**
+   (`الاستغلال`) ; l'auteur précise qu'il **ne dit pas** l'exploitation des nations faibles par les
+   plus fortes, mais celle des **nations sœurs** les unes par les autres.
+2. **La tentation des armes, puis son rejet** : s'il le pouvait, il détruirait le système actuel, et il
+   emploierait les armes les plus meurtrières **s'il était certain** qu'elles en viennent à bout. Mais
+   non (`كلاّ!`) : y recourir **ne ferait que perpétuer le système**, même si l'on réussissait à
+   écarter ceux qui le servent aujourd'hui.
+3. **Hommes et moyens** : qui cherche à détruire les **hommes** au lieu de détruire les **moyens**
+   finit par adopter ces moyens. En croyant que les moyens disparaissent avec leurs détenteurs, il
+   devient **pire** que ceux qu'il veut supprimer : il ignore où est la racine du mal.
+4. **La non-violence** : adopter le principe de `اللاعنف` conduit à se détourner de **toute forme
+   d'exploitation**. S'opposer à la guerre **ne signifie pas** vouloir empêcher ceux qui veulent y
+   prendre part : il cherche à les éclairer, expose ses vues et leur **laisse la liberté de décider**.
+5. **L'universalité de la souffrance** : à ses critiques, il demande de partager ses souffrances, qui
+   sont **non celles de l'Inde seule, mais celles du monde entier**, nées ou non de la guerre. Il ne
+   peut rester indifférent au carnage ; il est **indigne des hommes** de s'abandonner à cette
+   boucherie généralisée qu'est la guerre. Il ne doute pas qu'il **n'y a pas d'autre solution**.
+
+⚠️ La phrase sur « les armes les plus meurtrières » est une **hypothèse aussitôt rejetée**, non une
+position de l'auteur.
+
+Concepts : `الاستغلال`, `اللاعنف`, `الوسائل` / `البشر`, `النظام`, `حرية القرار`, `الحرب`.
+
+**الهوامش** : aucun.
+
+**الكاتب (notice, p.156-157) — verbatim** :
+> **غاندي: (1869–1979** [sic]**)** — هو **مهندس** [sic] **كرمشاند غاندي** الملقب بـ "المهاتما" أي صاحب
+> النفس العظيمة أو القديس، وهو زعيم روحي وسياسي هندي مشهور. درس القانون في بريطانيا و حصل سنة 1891 على
+> إجازة جامعية تخوّل له ممارسة مهنة المحاماة. أسس غاندي ما عرف في عالم السياسة بـ"المقاومة السلمية" أو
+> فلسفة اللاعنف (الساتياراها) ـ وهي مجموعة مبادئ تقوم على أسس دينية وسياسية واقتصادية في آن واحد،
+> ملخصها الشجاعة والحقيقة واللاعنف ؛ وتهدف إلى إلحاق الهزيمة بالمحتل عن طريق تكوين قوة قادرة على
+> مواجهته باللاعنف أولا، ثم بالعنف، إذا لم يوجد خيار آخر. وقد أوضح غاندي أن اللاعنف لا يعتبر عجزا أو
+> ضعفا ذلك أن "الامتناع عن المعاقبة لا يُعدّ تسامحا إلا إذا كانت القدرة على المعاقبة قائمة فعليا"، وعدم
+> المعاقبة لا يعني في رأيه عدم اللجوء إلى العنف مطلقا، "إنني قد ألجأ إلى العنف ألف مرة إذا كان البديل
+> إبادة عرق بشري بأكمله".
+
+⚠️ **1979** est bien imprimé ; ne pas reprendre cette date (Gandhi est mort en 1948 — fait hors page).
+
+**المهام (verbatim, p.157 — 7 puces)** :
+- أتبين ما يقصده الكاتب بـ"الفوضى الراهنة"، وأحدد أسبابها في نظره.
+- أي خيار ينتهجه الكاتب لمجابهة هذه "الفوضى"، وما هي حججه في رفضها ؟
+- أحدد مغزى الدعوة إلى اللاعنف وأكشف مرتكزاتها.
+- هل يقصي منطق اللاعنف منطق العنف مطلقا ؟
+- يقول الكاتب "من غير اللائق على البشر ممارسة العنف"، هل يفهم من هذا أن لا قيمة للعنف مطلقا؟
+- إلى أي مدى يمكن لمنطق اللاعنف القضاء على العنف ؟
+- هل أجد في سيرة غاندي تأسيسا لعلاقات جديدة بين الحضارات ؟
+
+⚠️ La phrase citée dans la 5ᵉ مهمّة ne figure pas sous cette forme dans le سند, qui vise la guerre
+(voir l'encadré-citation).
+
+**Encadré-citation (p.157)** :
+> " إنّه من غير اللائق على البشر بالخصوص أن يستسلموا إلى هذه المذبحة المعمّمة التي هي الحرب."
+> **غاندي**
+
+---
+
+###### سند 19 — فريدريك نيتشه / Friedrich NIETZSCHE — « حدود التواصل » — p.158
+
+- **Auteur tel qu'imprimé** : signature **فريدريك نيتشه** ; ligne latine **`Friedrich NIETZSCHE`** ;
+  notice **نيتشه**.
+- **Titre du سند** : **حدود التواصل** (فهرس : `حدود التّواصل`). سند complet sur **une seule page**.
+- **Source imprimée (2 lignes)** :
+  **فريدريك نيتشه، ما وراء الخير والشر**
+  `Friedrich NIETZSCHE ; Par - de là le bien et le mal, Coll. Boutique, §267, 1993` [sic]
+- **Illustration** : portrait photographique de l'auteur, moustache et lunettes.
+
+**التمهيد (verbatim)** :
+> إن اللقاء بالآخرين أمر عسير، ولكنّه دوما ممكن، ما دام الإنسان متكلّما يقدر على أن يجعل من اللغة أرض
+> تفاهم مشترك. غير أن ثراء تجربة الإنسان في الوجود وتنوعها وحاجة الإنسان أن يكون فردا فذا، تجعل من
+> التواصل مع الآخر أوسع أفقا من أن يكون تواصلا لغويا يجمِع بلا شك ولكن تجميع القطيع.
+
+**Thèse (reformulée)** :
+1. **Les mots ne suffisent pas** : pour se comprendre, il **ne suffit pas** d'employer les mêmes mots ;
+   il faut les employer pour le **même genre d'expériences intérieures** (`التجارب الداخلية`), et
+   finalement **avoir en commun** certaines expériences.
+2. **Conséquence** : les membres d'un même peuple se comprennent mieux que ceux de peuples différents,
+   **même si ces derniers usent de la même langue**. Un peuple naît quand des hommes ont vécu longtemps
+   ensemble dans des conditions semblables : même climat, même sol, mêmes dangers, mêmes besoins, même
+   travail. Il en sort « quelque chose qui se comprend » : un peuple (`شعب`).
+3. **L'abréviation** : dans toutes les âmes, un même nombre d'expériences revenant souvent l'emporte
+   sur celles qui reviennent rarement ; sur elles, on se comprend vite, de plus en plus vite. D'où la
+   formule **« تاريخ اللغة هو تاريخ سيرورة الاختصار »**. Cette compréhension rapide resserre l'union.
+4. **La sélection du commun** : si la nécessité n'a jamais rapproché **que** des hommes capables de
+   désigner par des signes semblables des besoins et des expériences semblables, il s'ensuit que, de
+   toutes les forces qui ont déterminé l'homme jusqu'ici, la plus puissante a été la **facilité avec
+   laquelle un besoin s'exprime** — ce qui veut dire que l'on **ne** partage **que** des expériences
+   simples et **ordinaires** (`ساذجة وعاديّة`).
+5. **Le sort de l'élite** : les hommes les plus semblables, les ordinaires, ont été et restent
+   avantagés ; l'élite (`النخبة`), les plus fins, les plus singuliers, les plus difficiles à
+   comprendre, restent souvent **seuls**, exposés aux accidents dans leur isolement, et laissent
+   rarement une descendance.
+6. **L'appel** : il faut susciter d'**immenses forces contraires** pour s'opposer à ce processus
+   naturel, « trop naturel », à ce progrès qui rend les hommes de plus en plus semblables, ordinaires,
+   simples, grégaires (`غَنَمِيين`) et vulgaires (`سوقيين`).
+
+⚠️ Le texte **constate** que la communication favorise le semblable ; il **ne l'approuve pas** : il
+appelle à y résister. Le mot « troupeau » (`القطيع`) est dans le تمهيد ; le سند dit `غَنَمِيين`.
+
+Concepts : `التفاهم`, `التجارب الداخلية`, `الشعب`, `سيرورة الاختصار`, `الضرورة`, `النخبة`,
+`التشابه` / `التفرّد`.
+
+**الهوامش** : aucun.
+
+**الكاتب (verbatim)** — simple renvoi :
+> نيتشه : انظر التعريف بالكاتب المصاحب للسند عدد 19 (الإنية والغيريّة).
+
+**المهام (verbatim, p.158 — 6 puces)** :
+- أحدّد منزلة اللغة في التواصل بين البشر.
+- ما هي حسب الكاتب الشروط التي تجعل من تفاهم البشر ممكنا وأوسع ما يكون ؟
+- هل يحول اختلاف البشر وتنوعهم دون تفاهمهم ؟
+- كيف تفهم القول بأن "تاريخ اللغة هو تاريخ الاختصار" ؟
+- يعتبر الكاتب أن أقوى القوى التي حددت الإنسان هي الضرورة الحياتية وهي في تقديره شرط تفاهم أو سع [sic]، كيف أفهم هذا الرأي ؟ وهل أتّفق معه على ذلك ؟
+- ما حظ النخبة والأفراد "المتميّزين" من تجربة التواصل مع الآخرين ؟
+
+⚠️ La 4ᵉ مهمّة abrège la formule du texte (`سيرورة` omis).
+
+---
+
+###### سند 20 — إميل دوركايم / Emile DURKHEIM — « المقدّس الديني » — p.159-160
+
+- **Auteur tel qu'imprimé** : signature et notice **إميل دوركايم** ; ligne latine
+  **`Emile DURKHEIM`**.
+- **Titre du سند** : **المقدّس الديني** (فهرس : `المقدّس الدّيني`).
+- **Source imprimée (2 lignes)** :
+  **إميل دوركايم ، الأشكال الأولية للحياة الدينية**
+  `Emile DURKHEIM ; Les Formes élémentaires de la vie religieuse ;éd. Le livre de poche ; 1991 ; p 92-93 et 103-109`
+- **Illustration** : portrait photographique de l'auteur, barbe et lorgnon.
+
+**التمهيد (verbatim)** :
+> بين الثقافة والمقدس علاقة قرابة ونسب تغذيّه بقدر ما تتغذّى به وتحميه بقدر ما تحتمي به، ليكون المقدس
+> ما يوجه الوجود الثقافي توجيها يتراوح بين الانغلاق والانفتاح، وبين الصدام والحوار، ليجعل، من إمكان
+> التواصل بين الثقافات، إشكالا.
+
+**Thèse (reformulée)** :
+1. **Le trait commun** : toutes les croyances religieuses connues, **simples ou complexes**, supposent
+   un classement des choses, réelles ou idéales, en **deux classes opposées**, que traduisent bien les
+   mots **profane** (`المدنّس`) et **sacré** (`المقدّس`). Cette **division du monde en deux domaines**
+   est le trait distinctif de la pensée religieuse.
+2. **Le rôle des croyances** : croyances, mythes, dictons et légendes sont des **représentations**
+   (`تمثّلات`) ou des systèmes de représentations, qui expriment la nature des choses sacrées, leurs
+   vertus et pouvoirs, leur histoire, leurs rapports entre elles et avec les choses profanes.
+3. **Le sacré n'est pas que les dieux** : il **ne faut pas** entendre par choses sacrées les seuls
+   êtres personnels appelés dieux ou esprits : un rocher, une source, un caillou, une pièce de bois,
+   une maison, **n'importe quelle chose** peut être sacrée. Le **rite** aussi : il **n'en est aucun**
+   qui n'ait quelque degré de sacré ; certaines paroles ne peuvent être dites que par des personnages
+   sacrés, certains gestes ne peuvent être faits par tout le monde.
+4. **Exemple du sacrifice védique** (`القربان الفيدي`) : si efficace que la mythologie en fait la
+   cause des dieux, il est **bien plus qu'un moyen** de gagner leur faveur : il possède une vertu
+   comparable à celle des êtres les plus sacrés.
+5. **Un cercle variable** : l'étendue des choses sacrées **ne peut être fixée une fois pour toutes** ;
+   elle varie à l'extrême selon les religions. **Exemple du bouddhisme** : il est une religion, car,
+   **s'il n'admet pas de dieux**, il admet des choses sacrées : les quatre vérités saintes et les
+   pratiques qui en dérivent.
+6. **La dimension collective** : les croyances proprement religieuses sont toujours **communes à un
+   groupe déterminé** qui les professe et pratique les rites liés. Elles **ne sont pas seulement**
+   admises individuellement par ses membres : elles sont la chose du groupe et en font l'**unité**.
+
+Concepts : `المقدّس` / `المدنّس`, `التمثّلات`, `الطقس`, `المعتقدات الدينية`, `المجموعة`, `الوحدة`.
+
+**الهوامش (verbatim, p.159-160 — 3 notes)** :
+> 1– القربان الفيدي : نسبة إلى الفيدا التي تمثل الشكل الأصلي للديانة الهندوسية والتي تعني المعرفة،
+> أنتجت بين القرنين العاشر والخامس قبل الميلاد وتؤكد على المكانة الأولية للبحث في الإله كما تفسر علل
+> وجود العالم والسلوك الإنساني وأهدافهما، والفيداس هي النصوص المقدسة لهذه الديانة.
+> 2– البوذية : ديانة نشأت في الهند في القرن السادس قبل الميلاد، ويعد سيّد هارتا مؤسسا لها والذي يطلق
+> عليه اسم بوذا الذي لا يعني الإله و إنما الرجل المستنير والذي أنكر وجود الإله الخالق كما أنكر ديانة
+> الفيدا، وتبشر البوذية بالخلاص من الألم عن طريق استبعاد الرغبة وتحقيق التنوير الذي يُعرف باسم
+> النيرفانا.
+> 3– الحقائق المقدسة الأربعة : هي في البوذية 1– وجود الألم في هذه الحياة. 2– ردّ الألم إلى الرغبة.
+> 3– القدرة على التحكم في الرغبة والتخلص من الألم. 4– الخلاص ويكمن في الانسحاب من الحياة أو ما يسمى
+> بالانعتاق الجميل.
+
+**الكاتب (notice, p.160) — verbatim** :
+> **إميل دوركايم : (1858–1917)** — عالم اجتماع فرنسي درس العلوم الاجتماعية بألمانيا، ثم عيّن أستاذا في
+> جامعة بوردو (1887)، قدّم أطروحة الدكتوراه حول "تقسيم العمل الاجتماعي" (1893) كشف فيها عن قانون تطور
+> المجتمعات من التكافل الآلي الذي يميز المجتمعات التقليدية وحيث يشترك الأفراد في الأحاسيس كما في
+> المعتقدات إلى التكافل العضوي خاصية المجتمعات الحديثة حيث يرتبط الأفراد فيما بينهم نتاج تكامل وظائفهم
+> وأدوارهم ضمن النسق الاجتماعي. ثم نشر كتابه "قواعد منهج علم الاجتماع" (1895) الذي أكد فيه على طبيعة
+> علم الاجتماع وطبيعة منهجه مبرزا ضرورة التعامل مع الظواهر الاجتماعية كما يتعامل عالم الفيزياء مع
+> الظواهر الفيزيائية طالما ينبغي النظر إلى الظواهر الاجتماعية "وكأنها أشياء". كما نشر كتابه عن
+> "الانتحار" (1897) وفيه أخضع ظاهرة الانتحار إلى الدراسة العلمية التي بينت أن الانتحار يتحدد ويختلف بما
+> هو ظاهرة بحسب الوسط الاجتماعي، أما في كتابه "الأشكال الأولية للحياة الدينية" (1912) فقد أبرز الطابع
+> الكوني للحياة الدينية وفسر التمييز بين المقدس والمدنس بإرجاعه إلى المجتمع بما هو قوة تتجاوز الأفراد
+> وتمارس عليهم سلطة أخلاقية تفرض الاحترام وتُردّ إلى ما يسميه دوركايم "بالضمير الجمعي" والذي يُعدّ أساس
+> ظاهرة التقديس.
+
+**المهام (verbatim, p.160 — 6 puces)** :
+- أتبين الخاصية المشتركة بين كل المعتقدات الدينية.
+- أحدد دلالة المقدس وأتبيّن الرؤية الضمنية التي يقوم عليها القول بالقداسة.
+- إذا كان المقدس خاصية مشتركة بين كل الثقافات ويختلف في تمظهراته باختلافها، فهل يعد عاملا مدعما للوحدة الثقافية أم عامل تكريس للتنوع والاختلاف ؟
+- هل يمكنني أن أفاضل بين الأديان ؟
+- هل يعد الدين أساس الصدام بين الحضارات أم أساس الحوار بينها ؟ أقدم أمثلة أدعم بها إجابتي.
+- هل يمكن للدين أن يكون قوام التواصل الحضاري ؟
+
+---
+
+###### سند 21 — بول ريكور / Paul RICŒUR — « صورة المقدّس » — p.161-162
+
+- **Auteur tel qu'imprimé** : signature et notice **بول ريكور** ; ligne latine **`Paul RICŒUR`**.
+- **Titre du سند** : **صورة المقدّس**
+- **Source imprimée (2 lignes)** :
+  **بول ريكور، في التأويل – الجزء الثاني**
+  `Paul RICŒUR ; De l'interprétation, 2éme partie, éd. Seuil, 1965, p 510`
+- **Illustration** : portrait photographique de l'auteur, lunettes, devant une bibliothèque.
+
+**التمهيد (verbatim)** :
+> يؤكد المقدس، بما هو أفق ممكن للوجود، حضورَه وفعاليته في العالم الإنساني بوجوه متعددة. وإذا كان هذا
+> الحضور يتعين في شكل رمزي أو تعبيرة ثقافية، تحيل إلى مفارق "يندمج في فلك انتمائنا"، فإنه يمثل مجال
+> رمزية ملتبسة تزعج العقل بإلغازها ولكنها تغريه بخوض مغامرة فهم ما لا يفترض الفهم.
+
+**Thèse (reformulée)** :
+1. **De l'horizon à l'objet** : la foi est la région du symbolique où la fonction d'**horizon**
+   (`الأفق`) déchoit **sans cesse** en fonction d'**objet** (`الموضوع`). Ainsi naissent les **idoles**
+   (`الأوثان`), figures religieuses de cette même **illusion** (`الوهم`) qui produit en métaphysique
+   les concepts d'être suprême, de substance première, de pensée absolue.
+2. **Définition de l'idole** : elle est la transformation de l'horizon **en chose**, l'effondrement du
+   **signe** (`العلامة`) en un objet supranaturel et supraculturel.
+3. **Deux fois à départager** : l'auteur dit que l'on **n'a jamais cessé** de préférer la foi
+   religieuse — foi au **Tout-Autre** (`الآخر – الكلّي`) qui s'approche — à la croyance à
+   l'**objet religieux**, qui s'ajoute aux objets de notre culture et s'intègre à notre sphère
+   d'appartenance.
+4. **Le sacré, lieu de ce combat** : en tant que séparation et mise à part, le sacré est ambigu. Il
+   peut être le **signe de ce qui ne nous appartient pas**, signe du Tout-Autre ; il peut être aussi
+   une **sphère d'objets séparés à l'intérieur** de notre monde culturel, à côté du profane. Il peut
+   porter le sens de la structure d'horizon propre au Tout-Autre qui s'approche, **ou** la réalité
+   idolâtrique que nous mettons à part dans notre culture, produisant l'**aliénation religieuse**
+   (`الاغتراب الديني`).
+5. **Une ambiguïté inévitable** : si le Tout-Autre s'approche, c'est **dans les signes du sacré** ;
+   mais le symbole tourne vite à l'idole, et l'objet culturel se scinde alors en deux parts, l'une
+   profane, l'autre sacrée, au sein de la sphère humaine.
+6. **Conclusion** : **« يجب أن يموت الوثن دوما لكي يحيا الرمز »** — l'idole doit toujours mourir pour que
+   vive le symbole.
+
+⚠️ L'auteur **ne condamne pas** le sacré ni le symbole : il combat leur **chosification** en idole.
+
+Concepts : `الأفق` / `الموضوع`, `الرمز` / `الوثن`, `العلامة`, `الوهم`, `الآخر – الكلّي`,
+`الاغتراب الديني`, `فلك الانتماء`.
+
+**الهامشان (verbatim, p.161 — 2 notes)** :
+> 1– الأفق : يعني به بول ريكور "مجازا لما يقترب (من عالمنا) دون أن يصير موضوع ملكية" (في التأويل بول
+> ريكور). وفي النص هو "الآخر الكلى" أي الآخر المطلق (الإله مثلا)، الذي يقترب من عالمنا من خلال "علامات
+> المقدس".
+> 2– الوهم : يحيل هنا إلى ما نؤمن به بما هو آخر فوق إنساني، متعال، ونموضعه أي نحوله إلى موضوع، رمزا كان
+> أو شيئا. ويمثل "المقدس الديني" شكلا من أشكال الوهم المتعددة التي تكون ما يسميه بول ريكور "فلك الوهم"
+> `sphère de l'illusion`.
+
+**الكاتب (notice, p.162) — verbatim** :
+> **بول ريكور : (1913–2005)** — فيلسوف فرنسي ولد بفالنس وعاش يتيم الأب والأم. درس الفلسفة في معهد "ران"
+> على يد "رولان دالبياز". وفي بحر سنوات 1930، تابع دراسته للفلسفة بصحبة "غابريال مارسال" و"إيمانويل
+> مونيي". وبعد عودته من الأسر في "بوميراني" (1940– 1945)، عين أستاذا في جامعة "ستراسبورغ" (1948– 1956)
+> ثمّ أستاذا بالسربون. درّس الفلسفة بعد ذلك في جامعة "نانتار" من (1956– 1970) حيث أصبح عميدا لكلية
+> الآداب في فترة مابين (1969–1970)، ثم أصبح مدرسا بجامعة شيكاغو. يمثل بول ريكور وجها بارزا للفلسفة
+> المعاصرة ذا صيت عالمي، صاحب فلسفة أصيلة بدأ مسارها منذ 1950 تحت عنوان **"فلسفة الإرادة"**. وبعد خمس
+> سنوات من العمل الدؤوب أفضى هذا المسار إلى التحول إلى **"فلسفة عمل"** ذات صلة عضوية بالفلسفة الأخلاقية
+> والسياسية. تتنزل فلسفة بول ريكور عند الشراح في سياق **الفينومينولوجيا والتأويلية** في آن واحد ؛ وذلك
+> لاهتماماته الخاصة بمسألة الرمز وتأويله. ففي كتابه "في التأويل ؛ مقالة في فكر فرويد" (1965) والذي صدر في
+> جزأين، اعتنى بول ريكور بتأويل فلسفي لعلم النفس التحليلي الذي أنشأه فرويد باحثا عن **"دسامة الخطاب
+> الفرويدي وثرائه"** على حدّ عبارته. وذلك في إطار عنايته بمسألة العلاقة بين "تأويلية الرمز وفلسفة التأمل
+> العملية". و في كتابه "صراع التآويل ؛ مقالات في التأويلية" – في جزأين – (1969) وضح الصلة بين التأويلية
+> والفينومينولوجيا بل جدّد الفينومينولوجيا بالتقائها بالتأويلية وذلك من خلال الاشتغال على مفهومي
+> **"الوجود"** و**"البنية"** ومفهومي **"الوعي واللاوعي"** في علاقة بالفن منظور إليه من جهة علم النفس
+> التحليلي، ليخلص إلى تأويل رمز **"الشر"** وتأويل الأسطورة والمقدس الخ... أمّا كتابه "المجاز الحي" (1975)
+> فقد عالج فيه مسألة المعنى وثناياها المتعددة. وفي كتاب "الزمن والحكاية" والذي صدر في ثلاثة أجزاء ما بين
+> (1983 و1984 و1985) بسط بول ريكور بحثا مهمّا موضوعه التاريخ من جهة تصوره وكتابته وما يتخفى في الحكاية،
+> وتطوّر مفاهيم الحدث والمؤامرة.. وقد تناول بول ريكور هذا المبحث في كتابه "التاريخ والحقيقة" (1955) حيث
+> عني بمسائل التاريخ والحقيقة القائمة في الفعل التاريخي، في القول والفعل وممارسة السلطة وفي العمل الخ..
+
+**المهام (verbatim, p.162 — 6 puces)** :
+- ما هي دلالة المقدّس في النص ؟
+- كيف يتحوّل المقدّس إلى موضوع ثقافي ؟
+- أبيّن المنزلة الثقافية للمقدّس ووظيفته.
+- ما دلالة انحطاط المقدّس إلى وثن وما استتباعات ذلك ؟
+- ما الذي يبرر ثنائية "المقدّس" و" المدنّس" ؟
+- هل نتحرر من عنف المقدّس حينما نقدّره رمزا لا وثنا ؟
+
+---
+
+###### سند 22 — فرويد — « ما وراء المثل الأعلى » — p.163-164
+
+- **Auteur tel qu'imprimé** : signature, notice et encadré-citation **فرويد**. **Aucune ligne latine**
+  (texte repris d'une traduction arabe publiée).
+- **Titre du سند** : **ما وراء المثل الأعلى**
+- **Source imprimée (3 lignes)** :
+  **فرويد، مستقبل وهم.**
+  ترجمة جورج طرابيشي
+  دار الطليعة بيروت؛ الطبعة الأولى 1974. ص 18 – 91 [sic]
+- **Illustrations** : (p.163) photographie de Freud âgé, de profil, lisant des feuillets ; (p.164)
+  photographie couleur encadrée : cinq moines en robe orange, de dos, devant une statue colossale
+  debout, taillée dans la roche, bras croisés sur la poitrine. Sans légende.
+
+**التمهيد (verbatim)** :
+> يحقّ لحضارة ما أن تفخر بما يمثّل هويّة لها، ويحقّ لها أن ترفع هذا الذي يمثل خصوصيّة فيها إلى مرتبة
+> المثل الأعلى، لكن ماذا يحصل لو حدث أن فكّرت هذه الحضارة في ظروف تشكّل هذا الذي يُعدُّ أصيلا فيها
+> وانتبهت إلى دوافع تكوّنه ومقاصد التشبّث به ؟
+
+**Thèse (reformulée)** :
+1. **Définition** : les **idéaux** (`المثل العليا`) font partie du patrimoine spirituel d'une
+   civilisation : ce sont ses jugements sur ce qui est le plus élevé et le plus souhaitable à réaliser.
+2. **Renversement de l'ordre apparent** : il **semble d'abord** que les idéaux déterminent les formes
+   d'activité du groupe culturel ; **l'ordre réel** est inverse : les idéaux se modèlent sur les
+   **premières activités** rendues possibles par des dons innés et des circonstances extérieures
+   propres à cette civilisation ; ces premières formes se fixent ensuite en idéal, à suivre en exemple.
+3. **La nature narcissique de la satisfaction** : la satisfaction que l'idéal donne aux membres d'une
+   civilisation est **de nature narcissique** ; elle repose sur la **fierté de ce qui a déjà été
+   accompli avec succès**.
+4. **De la fierté au mépris** : pour être complète, cette satisfaction exige la **comparaison** avec
+   les autres cultures, qui se sont vouées à d'autres tâches et ont érigé d'autres idéaux. Au nom de
+   ces différences, chaque civilisation s'arroge le **droit de mépriser** les autres. Les idéaux
+   culturels deviennent ainsi cause de **discorde, d'hostilité et de haine** entre groupes culturels et
+   entre nations.
+5. **La fonction interne** : cette même satisfaction est l'une des forces qui compensent le mieux
+   l'**hostilité à la civilisation** à l'intérieur du groupe. **Non seulement** les classes
+   privilégiées, **mais aussi les opprimés** (`المضطهَدون`) y ont part : le droit de mépriser ceux du
+   dehors les dédommage de l'injustice subie chez eux. **Exemple** : le misérable plébéien écrasé
+   d'impôts et de service militaire est en revanche **citoyen romain** ; il a sa part dans la tâche de
+   dominer les autres nations et de leur dicter des lois.
+6. **L'identification aux maîtres** : cette identification (`تقمّص`) des opprimés à la classe qui les
+   gouverne et les exploite **n'est qu'une partie** d'un ensemble plus vaste : ils peuvent en outre
+   être liés affectivement à leurs oppresseurs et, **malgré leur haine**, voir en eux leur idéal.
+7. **Conclusion** : sans ces relations, au fond satisfaisantes, on ne comprendrait pas comment tant de
+   civilisations ont pu durer si longtemps **malgré l'hostilité justifiée** des foules.
+
+Concepts : `المثل الأعلى` / `المثل العليا`, `النرجسيّة`, `الازدراء`, `التقمّص`, `المضطهَدون`,
+`العداء للحضارة`, `التعويض`.
+
+**الهوامش** : aucun.
+
+**الكاتب (verbatim, p.164)** — simple renvoi :
+> فرويد : انظر التعريف بالكاتب المصاحب للسند عدد 24 (الإنيّة والغيريّة)
+
+**المهام (verbatim, p.164 — 8 puces)** :
+- ما دلالة "المثل العليا" وما نسبتها إلى حضارة شعب ما ؟
+- أستحضر بعضا من هذه المثل التي تخصّ الحضارة التي أنتمي إليها وأبرز قيمتها.
+- أستحضر ما أعرفه عن التحليل النفسي وأفسّر تحليل الكاتب لتكوّن المثل العليا.
+- أيّة علاقة يقيمها الكاتب بين النرجسيّة والمثل العليا ؟
+- كيف تتحوّل "المثل العليا" من عامل وفاق إلى عامل شقاق ؟ هل في ذلك تناقض ؟
+- أي دور تقوم به "المثل العليا" في علاقة الطبقات داخل ثقافة واحدة ؟
+- كيف يفسّر فرويد دوام بعض الحضارات رغم مشاعر العداء إزاءها ؟
+- هل تدفعني تصورات فرويد إلى إعادة النظر في المثل العليا التي أنشدّ إليها ؟ أعلل جوابي وأحرر فقرة في الغرض.
+
+**Encadré-citation (p.164)** :
+> "وشعور الرضا والارتياح الذي يمنحه مثل من المثل العليا للمشاركين في حضارة معيّنة هو من طبيعة نرجسيّة".
+> **فرويد**
+
+---
+
+###### سند 23 — وليام جيمس / William JAMES — « تعدد الملل والنحل » — p.165-166
+
+- **Auteur tel qu'imprimé** : signature et notice **وليام جيمس** ; ligne latine **`William JAMES`** ;
+  encadré-citation p.166 signé **جيمس**.
+- **Titre du سند** : **تعدد الملل والنحل** (فهرس : `تعدّد الملل والنّحل`).
+- **Source imprimée (2 lignes)** :
+  **وليام جيمس؛ التجربة الدينيّة – مقالة في علم النفس الوصفي**
+  `William JAMES ; L'expérience religieuse - Essai psychologique descriptive, Alcan 1908, pp 406 - 407` [sic]
+- **Illustrations** : (p.165) portrait photographique de l'auteur, barbu ; (p.166) photographie couleur
+  encadrée : rangée d'hommes au crâne rasé, torse nu, accroupis, mains jointes, offrandes à leurs
+  pieds. Sans légende.
+
+**التمهيد (verbatim)** :
+> يبدو قبول الاختلاف مستعصيا على أذهان البشر خاصّة حين يغدو العنصر المميّز لهذه الجماعة أو تلك مقدّسا
+> ومثلا أعلى. قد يحتاج العقل الإنساني إلى إيتيقا جديدة تتسع لاختلاف تبقيه اختلافا.
+
+**Thèse (reformulée)** :
+1. **Trois questions** : faut-il admettre que l'élément religieux (`العنصر الديني`) se combine de la
+   même façon, chez tous les hommes, aux autres éléments de la pensée ? Doit-il être **le même** dans
+   la vie de tous ? Autrement dit, faut-il **regretter** la multiplicité des confessions, des croyances
+   et des sectes ?
+2. **La réponse** : un **non** résolu (`كلا !`). L'auteur **ne peut concevoir** que des êtres aussi
+   différents que les humains, par leurs capacités et leurs conditions, aient à remplir le **même
+   devoir spirituel** (`الواجب الروحي`).
+3. **Le divin est pluriel** : le divin (`الإلهي`) **ne désigne pas** une propriété unique ; c'est un
+   **ensemble de propriétés**, dont chacune peut servir d'**idéal** à des personnes différentes.
+4. **Un déchiffrement collectif** : chacune de ces attitudes **n'est qu'un mot** dans le registre des
+   aspirations humaines, dont le sens complet **ne se déchiffre que** par la coopération de tous.
+5. **Exemples** : il faut donc accepter que l'un ait besoin d'un « dieu de guerre » (`إله حرب`), un
+   autre d'un dieu de paix, père céleste ou maître du foyer.
+6. **Conclusion** : l'idéal, comme la vie, **ne forme jamais un tout achevé** ; nos idéaux sont des
+   parties qui **se complètent sans pouvoir se remplacer** l'une l'autre.
+
+⚠️ Thèse combattue : l'**uniformité** religieuse, et le regret de la diversité.
+
+Concepts : `العنصر الديني`, `الإلهي`, `تعدد الملل`, `الاختلاف`, `المثل الأعلى`, `التكامل`.
+
+**الهامش (verbatim, 1 note)** :
+> 1– العنصر الديني : يخلصه هنا جيمس من كل التصورات اللاهوتية التي تربطه بالنسق الديني وبالمؤسسات
+> الكنسيّة وينظر إليه من جهة ما هو "شعور" أي عنصر نفسي محدّد. ملتقيا بذلك مع جملة من التصورات الأخرى
+> التي تصفه بالشعور بالتبعية (دوركهايم) أو بالشعور بالخوف (مارك أورال، ولوكراس) أو بالحياة الجنسية
+> (فرويد)..
+
+⚠️ Durkheim est écrit ici `دوركهايم`, mais `دوركايم` au سند 20.
+
+**الكاتب (notice, p.165-166) — verbatim** :
+> **وليام جيمس: (1842-1910)** — فيلسوف أمريكي من عائلة إرلندية ثرية درس الطب و التشريح و الفيزيولوجيا ثم
+> اتجه بعد ذلك إلى علم النفس. أسس مخبرا سنة 1876 للفيزيوبسيكولوجيا قام فيه بدراسة العلاقة بين
+> الفيزيولوجيا وعلم النفس. وقد رأى بعض الباحثين أن هذا المخبر هو مهد المدرسة السلوكية. إهتمامه بعلم
+> النفس لم يصرفه عن الفلسفة فقد شغل الكرسي الشرفي للفلسفة بجامعة هافارد [sic] سنة 1895، ثم الكرسي
+> الشرفي لعلم النفس (1899). أسس جيمس تيارا فلسفيا أصبح مذهبا غذى الفلسفة الأمريكية هذا المذهب هو
+> الذرائعية `le pragmatisme` التي تعتبر أن كل شيء واقعي يتحدد في العقل بمعناه الواقعي. تأثر ببيرس الذي
+> كان أول من استعمل كلمة "براغما" التي أراد من خلالها أن يحيي الواقعية في العلم بواسطة المنطق الرياضي.
+> لكن جيمس تجاوزه بعد أن عاب عليه فكره التشخيصي والإحيائي وأقام مذهبه البراغماتي أو الذرائعي على
+> مبدأين أساسيين هما: 1– القيمة العملية هي معيار صدق الفكرة. 2– موضوع الظاهرة ليس إلا مجموع الأفكار التي
+> يمكن أن نكوّنها من خلال النتائج العملية أو التطبيقية خلال فعلها او من خلال مظاهرها.
+> بناء على ذلك يتصور جيمس أن حقيقة فكرة ما ليست كامنة فيها وليست ثابتة أو جامدة بل تحصل وتصبح حقيقة
+> بفعل الأحداث، فالحدث هو معيار اختبار حقيقة الفكرة وما دامت الفكرة غير مختبرة فهي مرشحة لأن تكون
+> حقيقية في المستقبل. يطبّق جيمس هذا العقل المحرر على كل المجالات. من أهم مؤلفاته: " تنوّع التجارب
+> الدينيّة " (1902)، " مبادىء علم النفس " (1890)، " الذرائعيّة " (1907).
+
+**المهام (verbatim, p.166 — 5 puces)** :
+- أنظر في الأسئلة التي يطرحها الكاتب في بداية النص وأستخلص مدارها.
+- ما الذي يؤسّس الاختلاف الديني بين البشر؟
+- ما دلالة تنوّع صورة " الإلهي " في نظر الكاتب؟
+- هل يكون هذا التنوع مصدر صدام أم مصدر وفاق؟
+- هل بلغت الإنسانيّة اليوم درجة الاعتراف المتبادل بالاختلاف الديني؟ أستند في جوابي على بعض الوقائع.
+
+**Encadré-citation (p.166)** :
+> " فالإلهي لا يدلّ على خاصيّة متفرّدة، إنه جملة خصائص يمكن لكلّ واحدة منها أن تستخدم مثلا أعلى لأشخاص
+> مختلفين".
+> **جيمس**
+
+---
+
+###### سند 24 — فولتير / VOLTAIRE — « داء التعصّب » — p.167-168
+
+- **Auteur tel qu'imprimé** : signature et notice **فولتير** ; ligne latine **`VOLTAIRE`**.
+- **Titre du سند** : **داء التعصّب**
+- **Source imprimée (2 lignes)** :
+  **فولتير؛ المعجم الفلسفي، التعصب 1764**
+  `VOLTAIRE ; Dictionnaire philosophique, 1764, Article : Le Fanatisme.`
+- **Illustration** : portrait peint de l'auteur, perruque longue.
+
+**التمهيد (verbatim)** :
+> التعصّب، هذا الداء اللذيذ، حين يصيب النفس يصيّرها قوّة عمياء شاغلها الوحيد أن تؤكّد نفسها على حساب
+> الآخرين. أمّا إذا جرى التلاعب بها لخدمة غرض وتحقيق مصلحة فإنّها ستزرع الدمار من حولها. يحسن إذن
+> تحصين النفس من مثل هذا الدّاء تحصينا لا بدّ أن يضطلع به فكر فلسفي ضمن مشروع ينقذ الإنسان من الإنسان
+> رهانا على الإنسان.
+
+**Thèse (reformulée)** :
+1. **Des analogies médicales** : le fanatisme est au « pessimisme » (`التشاؤم`, tel qu'imprimé) ce que
+   la contagion est à la fièvre et ce que la rage est à la colère.
+2. **Du visionnaire au meurtrier** : l'illuminé qui prend ses rêves pour des réalités et ses
+   imaginations pour des prophéties est un fanatique novice qui donne de grandes espérances ; il pourra
+   bientôt **tuer pour l'amour de Dieu**.
+3. **L'exemple majeur** : les bourgeois de Paris, qui, la **nuit de la Saint-Barthélemy**, coururent
+   tuer, égorger, jeter par les fenêtres et mettre en pièces leurs concitoyens qui n'allaient pas à la
+   messe (`الصّلاة`).
+4. **L'unique remède** : à cette épidémie, il **n'est d'autre remède que l'esprit philosophique**
+   (`الفكر الفلسفي`), qui, répandu de proche en proche, finit par adoucir les mœurs et prévient les
+   accès du mal ; car il faut fuir en attendant que l'air soit purifié.
+5. **Ni les lois ni la religion ne suffisent** : la religion, **loin d'être** un salut pour ces âmes,
+   **se tourne en poison** dans les âmes infectées. Les lois sont **encore plus impuissantes** : autant
+   lire un arrêt du conseil à un fou furieux. Ces gens croient que l'esprit saint qui les pénètre est
+   au-dessus des lois et que leur enthousiasme est la seule loi à écouter. Que répondre à qui préfère
+   obéir à Dieu plutôt qu'aux hommes et se croit sûr de gagner le ciel en vous égorgeant ?
+6. **Les manipulateurs** : ce sont **toujours des fourbes** (`المحتالون`) qui conduisent les
+   fanatiques et leur mettent le poignard en main ; ils ressemblent au **Vieux de la montagne**
+   (`شيخ الجبل`), qui faisait goûter à des sots les joies du paradis et leur en promettait l'éternité,
+   à condition de tuer ceux qu'il leur nommerait.
+7. **Conclusion** : **une seule** religion **n'a pas été** souillée par le fanatisme : celle des
+   lettrés de Chine. Quant aux écoles de philosophes, elles **n'étaient pas seulement** exemptes de
+   cette peste : elles **en étaient le remède**, car la philosophie rend l'âme tranquille, et le
+   fanatisme est **incompatible avec la tranquillité**.
+
+⚠️ L'auteur ne dit pas que toute religion est fanatisme : il dit qu'elle devient poison **dans les âmes
+infectées** et ne suffit pas à guérir.
+
+Concepts : `التعصّب`, `الفكر الفلسفي`, `الداء` / `الدواء`, `القوانين`, `الطمأنينة`, `المحتالون`.
+
+**الهامشان (verbatim, p.167-168 — 2 notes)** :
+> 1– لعل فولتير يقصد هنا حادثة قتل الأميرال دي كوليني `L'amiral de Coligny` القائد التاريخي للبروتستانت
+> الذي دخل عليه متعصبون من الكاثوليك صبيحة يوم 18 أوت 1572 وقتلوه ثم ألقوا بجثته من الشباك حتى دهستها
+> أقدام الثائرين من الكاثوليك.
+> 2– ليلة القديس سانت بارتيليمي `La nuit de saint-Barthélemy` : تسمية للمذبحة الدينية البروتستانتية التي
+> جرت بباريس إبان حكم شارل التاسع وذلك بين ليلتي 23 و 24 أوت بباريس والليالي التالية بضواحيها. خلفت
+> المذبحة أكثر من ثلاث مائة ألف ضحية بروتستانتي و تواصلت حتى الأيام الأولى من شهر أكتوبر من السنة نفسها
+> مخلفة ما بين ألفين و خمسة آلاف ضحية ويذكر المؤرخون أن الملكة كاترين دو ميديسيس هي المخططة للفتنة بين
+> الكاثوليك والبروتستانت والمحرضة عليها.
+
+⚠️ La note 2 donne **deux bilans incompatibles** (« plus de trois cent mille », puis « entre deux mille
+et cinq mille ») et la note 1 date du **18** août le meurtre de Coligny : ne tirer aucun chiffre ni date de ces notes.
+
+**الكاتب (notice, p.168) — verbatim** :
+> **فولتير : (1694–1778)** — كاتب ومفكر فرنسي شهير من الفلاسفة الموسوعيين ولد بباريس، درس بكلية لوي
+> لوقران التي كانت تابعة لليسوعيين كما توجه تحت إصرار والده إلى دراسة القانون. عُرف بهجائه اللاذع الذي
+> تسبّب في سجنه مرات عديدة بالباستيل. المرة الأولى بسبب هجائه للوصي على العرش دوق اورليان فنفي عدة أشهر
+> وغادر السجن سنة 1716، لكنه عاد إليه عندما هجاه ثانية واتهمه بأبشع الجرائم. وخلال إقامته تلك أعد مسرحيته
+> "أوديب" التي لاقت نجاحا هائلا. ورغم إلتحاقه بالبلاط فقد سجن مرة أخرى عندما هجا الفارس روهان شابو و لم
+> يفرج عنه إلا بشرط مغادرته لفرنسا : فألتحق بأنكلترة حيث تنوع تكوينه المعرفي والأدبي بعد أن أطلع على
+> الأدب الانكليزي وقرأ مؤلفات لوك وفلسفة نيوتن الطبيعية. عند عودته إلى فرنسا عُيّن رسميا مؤرخا للملك
+> وأنتخب عضوا في الأكاديمية الفرنسية للعلوم. له كتابات عديدة فلسفية ودينية وتاريخية وله مقالات في
+> الموسوعة الفرنسية التي كان يشرف على تحريرها دالمبير. لكن إيقاف صدور الموسوعة من طرف الحكومة الفرنسية
+> بعد أن أدانت محكمة برلمان باريس قصيدة له عن الدين الطبيعي، ممّا أثار هذا سخطه فشرع يكتب وينشر ضد
+> التعصب الديني وضد الدين بوجه عام. وقد عرف بدفاعه عن ضحايا التعصب الديني بفرنسا. له كذلك " المعجم
+> الفلسفي" (1764) و"رسالة في التسامح" (1763) و له "موعظة الخمس" (1749) الذي نقد فيه الكتاب المقدس.
+
+**المهام (verbatim, p.168 — 7 puces)** :
+- أرسم، في ضوء النصّ، ملامح المتعصّب.
+- لمَ اعتبر الكاتب التعصّب داء؟ أحلّل المماثلات التي قدّمها الكاتب، وأوظّفها في جوابي.
+- ماذا يترتّب على التعصّب؟
+- كيف يبرّر المتعصّب تصرّفاته؟
+- التعصب خاصيّة تسم الفرد وحده أم الجماعة أيضا؟ ماذا يترتب على ذلك؟
+- أي دور يمكن أن يقوم به الفكر الفلسفي لمواجهة التعصّب؟ كيف يؤسّس الكاتب هذا الدور؟
+- هل ترى أنّ الإنسانيّة اليوم في مأمن من التعصّب؟
+
+---
+
+###### سند 25 — صامويل هنتنجتون — « الحضارة العالميّة » — p.169-170
+
+- **Auteur tel qu'imprimé** : signature et notice **صامويل هنتنجتون** ; encadré-citation p.170 signé
+  **هنتنجتون**. **Aucune ligne latine** (traduction arabe publiée).
+- **Titre du سند** : **الحضارة العالميّة**
+- **Source imprimée (2 lignes)** :
+  **صامويل هنتنجتون، صدام الحضارات**
+  ترجمة طلعت الشايب شركة سطور، المعادى – القاهرة، ص 203
+- **Illustrations** : (p.169) photographie de l'auteur parlant au micro ; (p.170) peinture encadrée :
+  homme souriant à lunettes faisant tourner un globe terrestre sur le bout du doigt. Sans légende.
+
+**التمهيد (verbatim)** :
+> قد يرى البعض أن من الحداثة فَرْضَ الحداثة على الآخرين ما دامت تمثّل الخير الأسمى الذي يجب تعميمه.
+> لكننا نعرف أنّ كثيرا ما تشكّل المُثل النبيلة سلاحا خطابيا يبرر السيطرة وبسط النفوذ. إنّ إغراء الكلمات
+> كان في الغالب ينبوع أمل لا يتحقّق إلاّ في صورة خيبة نستيقظ معها على كوني وقد صار غريبا وعلى عالمي وقد
+> صار هجينا، وبين الغفلة واليقظة يستعيد الإنسان سؤاله الدائم عن هويته وهويّة الآخرين.
+
+**Thèse (reformulée)** :
+1. **Une notion occidentale** : la « civilisation mondiale » (`الحضارة العالمية`) est un **produit
+   distinctif de la civilisation occidentale**.
+2. **Sa fonction idéologique** : au XIXᵉ siècle, l'idée du « fardeau de l'homme blanc »
+   (`عبء الرجل الأبيض`) aidait à justifier la domination **politique et économique** de l'Occident sur
+   les sociétés non occidentales ; à la fin du XXᵉ siècle, la notion de civilisation mondiale aide à
+   justifier sa domination **culturelle** et le prétendu besoin qu'ont ces sociétés d'imiter les
+   pratiques et institutions occidentales. L'universalisme est l'**idéologie** de l'Occident face aux
+   cultures non occidentales.
+3. **Ses partisans venus d'ailleurs** : comme il arrive d'ordinaire avec les marginaux ou les
+   convertis, on trouve parmi les enthousiastes les **émigrés intellectuels** vers l'Occident, à qui cette notion offre une réponse
+   confortable à la question « qui suis-je ? ». Un intellectuel arabe a désigné ces émigrés d'un
+   terme que rapporte l'auteur (`زنوج الرجل الأبيض`).
+4. **Son peu d'écho** : l'idée **ne trouve que peu** de soutien dans les autres civilisations. Ce que
+   l'Occident voit comme **universel**, les non-Occidentaux le voient comme **occidental** (`غربيا` ;
+   la page imprime `غريبا`) ; ce que les Occidentaux saluent comme une heureuse intégration mondiale,
+   telle la diffusion planétaire des médias, ils le dénoncent comme un **impérialisme occidental**.
+   Dans la mesure où ils voient le monde comme un, ils y voient une **menace**.
+5. **L'identité par différence** : les gens **définissent leur identité par ce qu'ils ne sont pas**
+   (« بما هم ليسوا عليه »). L'essor des communications, du commerce et des déplacements multiplie les
+   contacts entre civilisations, et donne ainsi **plus de poids** à l'identité civilisationnelle.
+6. **Exemples** : un Allemand et un Français qui se rencontrent s'identifient l'un l'autre comme
+   allemand et français ; face à deux Arabes, un Saoudien et un Égyptien, ils se définissent comme
+   **Européens** et **Arabes**. L'immigration nord-africaine suscite l'hostilité en France, tandis que
+   celle de **Polonais européens et catholiques** y est de mieux en mieux acceptée.
+
+⚠️ L'auteur **ne défend pas** la « civilisation mondiale » : il en fait la critique. L'accroissement
+des échanges **ne dissout pas** les identités, il les **renforce**.
+
+Concepts : `الحضارة العالمية`, `العالمي` / `الكوني`, `السيطرة الثقافية`, `إيديولوجيا`, `الهوية
+الحضارية`, `الاستعمار`.
+
+**الهامش (verbatim, 1 note)** :
+> 1– عبء الرجل الأبيض : إشارة إلى ثقل القيم التنويرية في القرن التاسع عشر، وكذلك الثقل المعرفي على اثر
+> الثورات التي أنجزها الفكر الغربي، وتمتع بمنتجاتها الإنسان الغربي وقد رأت البرجوازية الصناعية في
+> الاستعمار بعدا إنسانويا ورهانا أنثروبولوجيا يهدف إلى تحرير بعض الشعوب من بربريتها وإكسابها عقلا غربيا
+> متفتحا.
+
+**الكاتب (notice, p.170) — verbatim** :
+> **صامويل هنتنجتون: (1927)** — مفكّر أمريكي وأستاذ العلوم السياسية بجامعة "هارفارد"، ينتمي إلى الاتجاه
+> المحافظ في الولايات المتحدة الأمريكية، يعتبره البعض من خطّط لما يسمى "بعلم المستقبليات". ألف عديد
+> الكتب والمقالات. أهم المقالات "صدام الحضارات" ونشرتها مجلة `foreign affairs` سنة 1993 وقد أثار هذا
+> البحث نقاشا واسعا في الأوساط الجامعية، وكذلك في الدوائر السياسية، داخل أمريكا وخارجها، وقد ازداد
+> النقاش اتساعا وحدة بعد أن شرح **هنتنجتون** نظريته في كتاب بالعنوان نفسه "صدام الحضارات" ويعتبر فيه أن
+> الفروق الكبرى بين الشعوب لم تعد في هذا القرن قائمة على اعتبارات سياسية أو مذاهب إيديولوجية أو مصالح
+> سياسية بل هي منصبة بصورة متزايدة على اهتمامات ثقافيّة بالمعنى الواسع، وتشمل اللغة والتاريخ والدين.
+> ويعتبر أن الفروق الحضارية هي التي تشكل من هنا فصاعدا أكبر المخاطر على السّلام في العالم. أما مؤلفه "من
+> نحن؟ الهوية القومية وصدام الثقافات" فقد اهتم فيه بأسس الهويّة وخاصة الهوية الأمريكية في مواجهة واسعة
+> مع المهاجرين ومع الهويات الأخرى.
+
+**المهام (verbatim, p.170 — 6 puces)** :
+- أحدّد دلالة مفهوم "الحضارة العالميّة" وأتبيّن وظيفته الإيديولوجيّة.
+- "الحضارة العالمية" إنتاج مميز للحضارة الغربية : أكشف عن دلالة هذا القول وأستخلص تبعاته.
+- أتبين الفارق بين طبيعة السيطرة والنفوذ في القرن 19 ومثيلتها في أواخر القرن 20.
+- هل يمثّل مفهوم "الحضارة العالميّة" استعادة لمفهوم "المركزيّة الثقافيّة" ؟
+- ماذا يعني القول بـ "يحدّد النّاس هويتهم بما هم ليسوا عليه" ؟
+- هل يمثل مفهوم "الحضارة العالمية" مجالا للحوار الحضاري أم مجالا للصدام ؟
+
+**Encadré-citation (p.170)** :
+> فكرة "**عبء الرجل الأبيض**" تساعد على تبرير بسط السيطرة الغربية السياسية والاقتصادية على المجتمعات غير
+> الغربية".
+> **هنتنجتون**
+
+---
+
+###### سند 26 — صامويل هنتنجتون — « السياسي والثقافي » — p.171-172
+
+- **Auteur tel qu'imprimé** : signature et notice **صامويل هنتنجتون** ; encadré-citation p.172 signé
+  **هنتنجتون**. Aucune ligne latine.
+- **Titre du سند** : **السياسي والثقافي** (فهرس : `السّياسي والثّقافي`).
+- **Source imprimée (3 lignes)** :
+  **صامويل هنتنجتون، صدام الحضارات**
+  ترجمة طلعت الشايب
+  شركة سطور، المعادى – القاهرة، ص 203 (même page que le سند 25, tel qu'imprimé)
+- **Illustrations** : (p.171) même photographie de l'auteur qu'à la p.169 ; (p.172) photographie sépia
+  encadrée : homme en uniforme, brassard au bras, vu de dos, face à des troupes massées en rangs. Sans
+  légende.
+
+**التمهيد (verbatim)** :
+> يفيق السياسي على وقع جغرافيّة ثقافيّة جديدة تتجاذب فيها قوى وتتباعد أخرى، ولتدارك ذهوله لا يملك إلاّ أن
+> ينثني على حدّها تابعا بعد أن كان متبوعا. إنّ إعادة ترتيب البيت السياسي قد يستلزم تحالفات جديدة لا تفضي
+> إلى تغيير الأصدقاء فحسب بل إلى تغيير ما نحن عليه في انتظار أمل نرغب أن نكون عليه.
+
+**Thèse (reformulée)** :
+1. **Le constat** : la politique mondiale se **recompose selon des lignes culturelles**. Les peuples de
+   cultures semblables se rapprochent, ceux de cultures différentes s'éloignent ; les alignements
+   fondés sur l'**idéologie** et les rapports avec les grandes puissances **cèdent la place** à ceux
+   que fondent la **culture et la civilisation**.
+2. **Frontières et conflits** : les frontières politiques sont redessinées pour coïncider avec les
+   frontières culturelles (ethniques, religieuses, civilisationnelles) ; les communautés culturelles
+   remplacent les blocs de la guerre froide, et les **lignes de partage entre civilisations** deviennent
+   les principales lignes de conflit.
+3. **La guerre froide : un choix possible** : un État pouvait être **non aligné**, comme beaucoup, ou
+   changer de camp ; ses dirigeants choisissaient selon leur sécurité, les rapports de force et leurs
+   préférences idéologiques.
+4. **Le monde nouveau** : l'**identité culturelle** est devenue le **facteur principal** qui détermine
+   les amitiés et les inimitiés d'un État. Pendant la guerre froide, un État pouvait éviter
+   l'alignement **sans perdre son identité** (la phrase imprimée s'arrête là, sans le second membre
+   qu'annonce `وبينما`).
+5. **Le changement de question** : « **qui es-tu ?** » a **remplacé** « **de quel côté es-tu ?** ».
+   Chaque État doit y répondre ; la réponse détermine son identité culturelle et sa place
+   dans la politique mondiale, comme elle détermine ses amis et ses ennemis.
+
+⚠️ Sens du remplacement : la question **nouvelle** est `من أنت ؟`, l'**ancienne** `إلى أي جانب أنت ؟`.
+
+Concepts : `السياسة الكونية`, `الهويّة الثقافيّة`, `الانحياز` / `عدم الانحياز`, `الحرب الباردة`,
+`خطوط التقسيم`, `الصراع`.
+
+**الهامش (verbatim, 1 note)** :
+> 1– الحرب الباردة : فترة التسابق نحو التسلّح بين المعسكرين الاتحاد السوفياتى والولايات المتحدة
+> الأمريكية، وقد شهدت هذه الحقبة توازن قوى، وعرفت كذلك بانحيازات لهذا الطرف أو ذاك أو كذلك بعدم الانحياز
+> أصلا. وانتهت الحرب الباردة بانهيار المعسكر الشرقي واستأثرت الولايات المتحدة بإعادة صنع النظام العالمي
+> الجديد.
+
+**الكاتب (verbatim)** — simple renvoi :
+> صامويل هنتنجتون : انظر التعريف بالكاتب المصاحب للسند 25
+
+**المهام (verbatim, p.172 — 5 puces)** :
+- على أي أساس يعاد تشكيل السياسة الكونية ؟
+- ما الذي ينجم عن اعتبار الثقافة والحضارة العامل المحدد للعلاقات السياسة [sic] بين الدول ؟ أتبين خطورة الصراع بين الثقافات في السياسة العالمية.
+- إلى أيّ مدى يمكن الإقرار بتغير موازين القوى في السياسة الكونية ؟ أتبين خلفيات صنع السياسة الكونية على أسس حضارية وثقافية.
+- "من سؤال إلى أي جانب أنت ؟ إلى سؤال من أنت ؟" ما دلالة هذا التحوّل ؟ أحرّر فقرة أتبين فيها دلالة السؤالين وأبحث لنفسي عن موقع أشغله.
+- هل توافق الكاتب على اعتبار العامل الثقافي والحضاري العامل الحاسم في إعادة تشكيل السياسة الكونية ؟
+
+**Encadré-citation (p.172)** :
+> وحلّ سؤال: "من أنت ؟" محل سؤال : "إلى أي جانب أنت ؟"
+> **هنتنجتون**
+
+---
+
+###### سند 27 — علي أحمد سعيد (أدونيس) — « أزمة هويّة » — p.173-174
+
+- **Auteur tel qu'imprimé** : signature **علي أحمد سعيد (أدونيس)** ; notice **علي أحمد سعيد – أدونيس** ;
+  encadré-citation p.174 signé **(أدونيس)**. Aucune ligne latine.
+- **Titre du سند** : **أزمة هويّة**
+- **Source imprimée (2 lignes)** :
+  **علي أحمد سعيد (أدونيس)، فاتحة لنهاية القرن**
+  دار العودة، بيروت ط الأولى 1980، ص 24 – 25
+- **Illustrations** : (p.173) photographie de l'auteur, mains jointes sous le menton ; (p.174)
+  photographie encadrée : homme en costume clair et cravate rouge, recroquevillé, la tête entre les
+  mains, comme enfermé derrière des vitres. Sans légende.
+
+**التمهيد (verbatim)** :
+> التواصل بين الحضارات: حدث دائم يرسم جغرافيّة التثاقف من خلال جدليّة الفعل وردّ الفعل بما يضمن تضمينا
+> لصورة الذات حين تُرى في ضوء صورة الآخر: قد تصير صورة الذات ظلاّ أو تنقسم إلى كيانين فتكون بلا خصوصيّة
+> تشدّها إلى أصل وبلا مشروع تُقبل به على كونيّة تُرى في مستقبل.
+
+**Thèse (reformulée)** :
+1. **Réviser d'abord l'homme** : repenser, c'est repenser **le soi, l'homme**, avant le monde ou la vie.
+   La question **n'est pas** que la vie arabe change **dans sa forme** ; elle est que l'homme arabe
+   change **de l'intérieur** (`من داخل`).
+2. **Le diagnostic** : nous vivons les conséquences **tragiques** (`الفاجعة`) de cinquante ans passés à
+   changer la vie **du dehors** en négligeant l'homme **au dedans**.
+3. **Changement extérieur, immobilité intérieure** : la vie arabe a changé, économiquement, socialement
+   et politiquement ; elle transpose vite les formes de civilisation européennes et américaines, use
+   des moyens de la science appliquée. Mais l'homme, dans sa **structure mentale profonde**
+   (`بنيته العقليّة العميقة`), **n'a pas changé** : fasciné, il ne sait que transposer plus vite et
+   davantage, croyant compenser la **qualité par la quantité** et l'**essence par la forme**. La
+   structure profonde de la société reste la même qu'il y a quinze siècles : l'individu y est comme un
+   vestige du Vᵉ siècle qui se mouvrait, par quelque miracle, au XXᵉ.
+4. **L'image des vêtements** : il porte les vêtements que le monde **ôte** au cours de sa marche
+   créatrice — vêtements de sueur, de peine, de découvertes, de changement — et se croit par là l'égal
+   du monde créateur. Ils lui font franchir la distance de la **forme**, **non** celle de
+   l'**essence**, qui est la distance de la **création civilisationnelle** (`الإبداع الحضاري`).
+5. **Double étrangeté** : l'Arabe **ne paraît pas seulement** étranger à son Orient, il l'est **aussi**
+   au monde. Son existence est **différée** (`وجود مؤجَّل`). Imitateur, il est une **branche
+   artificielle** sur l'arbre de la civilisation contemporaine, portant des fruits artificiels, collés,
+   que l'on veut souvent faire passer pour naturels.
+6. **Conclusion** : entre l'Arabe comme essence psychique et l'Arabe comme vie quotidienne s'étend une
+   longue distance, remplie de vide et d'émiettement. L'Arabe contemporain **vit en deux entités** :
+   un moi noyé dans l'ancien, une vie qui se rue sur les formes de la civilisation moderne.
+
+⚠️ L'auteur **ne rejette pas** la modernité : il critique l'**imitation de ses formes** sans
+transformation intérieure. Texte de critique interne, daté (1980) : le présenter comme la position de
+son auteur, non comme un fait sur « les Arabes ».
+
+Concepts : `الشكل` / `الجوهر`, `من خارج` / `من داخل`, `النقل والتقليد`, `الإبداع الحضاري`,
+`البنية العميقة`, `الاغتراب` (notion ; le texte dit `غريبا`), `وجود مؤجَّل`.
+
+**الهوامش** : aucun.
+
+**الكاتب (notice, p.174) — verbatim** :
+> **علي أحمد سعيد – أدونيس ( 1930 )** — شاعر ومفكّر سوري، عُرف بكنية أدونيس، سُجن بسوريا (1955) لنشاطه
+> السياسي وبعد خروجه أقام ببيروت وفيها أسس مجلّة "الشعر" (1957). درّس الآداب العربيّة بالجامعة اللبنانيّة
+> (1970 – 1985) هاجر إلى باريس (1980) ودرّس بجامعة السربون. من أهمّ ما ألّف :
+> – **مجموعات شعرية** : الأعمال الشعرية الكاملة (مجلدان)؛ مفرد بصيغة الجمع (1977)؛ كتاب القصائد الخمس
+> تليها المطابقات والأوائل (1979)
+> – **دراسات** : مقدمة للشعر العربي (1971)؛ زمن الشعر (1972)؛ الثابت والمتحول (1974) – ثلاثة أجزاء–؛ فاتحة
+> لنهاية القرن (1980)...
+> – **الترجمة** : ترجمات للمسرح العالمي...
+
+**المهام (verbatim, p.174 — 6 puces)** :
+- يتحدّث الكاتب عن "فاجعة" : ما دلالتها وما مضمونها ؟
+- أرصد ملامح التغيّر الذي لحق الحياة العربيّة وأستحضر أمثلة أخرى من معيشي.
+- أحدّد قيمة التغيير في علاقة مع "الشكل" و"الجوهر".
+- لمَ اعتبر الكاتب أنّ العربي يعيش في القرن العشرين بمعجزة ؟
+- يقيم الكاتب مماثلة بين الإنسان العربي والغصن في شجرة الحضارة : أتعرّف على عناصرها وأحدّد قيمتها الحجاجيّة.
+- "العربي المعاصر يحيا في كيانين" : أمتحن هذا الموقف في ضوء وعيي بذاتي. أحرر فقرة في الغرض.
+
+**Encadré-citation (p.174)** :
+> " هكذا لا يبدو العربي غريبا عن شرقه فحسب، وإنّما يبدو إلى ذلك غريبا عن العالم أيضا. إنّه وجود مؤجَّل ".
+> **(أدونيس)**
+
+---
+
+###### سند 28 — جان بودريار — « العالمي والكوني » — p.175-176
+
+- **Auteur tel qu'imprimé** : signature **جان بودريار** ; notice et encadré-citation p.176 **بودريار**.
+  Aucune ligne latine.
+- **Titre du سند** : **العالمي والكوني**
+- **Source imprimée (2 lignes)** :
+  **جان بودريار، السلطة الجهنميّة**
+  ترجمة د. بدر الدين عرودكي(ورد بمجلة "الفكر العربي المعاصر"، عدد 134 – 531 [sic]، شتاء 2006، تحت عنوان "عنف العالمي" ص 42)
+- **Illustrations** : (p.175) photographie de l'auteur, lunettes ; (p.176) peinture encadrée : homme
+  corpulent en costume retournant ses poches vides, une flèche brisée descendante sur le ventre
+  quadrillé. Sans légende.
+
+**التمهيد (verbatim)** :
+> العولمة : عنوان موت شيء ما خدمة لمصلحة ما، لكن حين ينتشر الموت قد يأتي على الإنسان نفسه. لذلك يحتاج
+> الموت إلى ستار يؤمّن مروره السلمي حتى يصير مقبولا من الجميع كضرب من الحياة. وإذا كان ستاره وصلا خادعا
+> بين العالمي والكوني فإن الوعي بالموت بما هو موت قد لا يكون ممكنا إلاّ بقلب الوصل إلى فصل.
+
+**Thèse (reformulée)** :
+1. **Une ressemblance trompeuse** : entre « mondial » (`العالمي`) et « universel » (`الكوني`), la
+   ressemblance est **trompeuse** (`تشابه خادع`). L'**universalité** est celle des droits de l'homme,
+   des libertés, de la culture, de la démocratie ; la **mondialisation** (`العولمة`) est celle des
+   techniques, du marché, du tourisme, de l'information. La seconde paraît irréversible, le premier
+   **en voie de disparition**, du moins tel qu'il s'est constitué en système de valeurs à l'échelle de
+   la **modernité occidentale**, sans équivalent dans une autre culture.
+2. **S'universaliser, c'est mourir** : toute culture qui s'universalise **perd sa singularité et
+   meurt**. Ce fut le sort des cultures que « nous » (l'Occident) avons détruites en les assimilant de
+   force ; c'est aussi celui de « notre » culture dans sa prétention à l'universel. **Différence** : les
+   autres cultures sont mortes **dans leur singularité** (`في خصوصيتها`), mort **naturelle** ; nous mourons de la
+   **perte de toute singularité** et de l'extermination de toutes nos valeurs, mort **violente**.
+3. **L'illusion de la promotion** : nous croyons que le destin idéal d'une valeur est de s'élever à
+   l'universel, sans mesurer le danger mortel de cette promotion : **moins une élévation** qu'une
+   réduction au **degré zéro de la valeur**. Aux Lumières, l'universalisation se faisait par excès,
+   selon un progrès ascendant ; aujourd'hui elle se fait par défaut, par fuite en avant vers le **plus
+   petit dénominateur commun**. Droits de l'homme, démocratie, liberté : leur extension répond à leur
+   **définition la plus faible**.
+4. **La mondialisation tue l'universel** : « الكوني يهلك بالعولمة ». La mondialisation des échanges met
+   fin à l'universalité des valeurs : triomphe de la **pensée unique** sur la pensée universelle. Ce
+   qui se mondialise, c'est d'abord le marché, la profusion des échanges et des produits, le flux
+   continu de l'argent ; culturellement, c'est la **promiscuité de tous les signes et de toutes les
+   valeurs**, que l'auteur compare, par provocation, à la pornographie. Au terme, il **n'y a plus de
+   différence** entre mondial et universel : l'universel est lui-même mondialisé ; démocratie et droits
+   de l'homme passent les frontières comme n'importe quel produit, comme le pétrole ou les capitaux.
+5. **Homogénéité et dispersion** : le passage de l'universel au mondial est à la fois
+   **homogénéisation** et **fragmentation** à l'infini. Ce n'est **pas le local** qui succède au
+   central, mais le **disloqué** (`المتفكك`) ; ce n'est **pas le décentré**, mais l'**excentrique**
+   (`المنحرف عن المركز`). Discrimination et exclusion **ne sont pas un accident** de la
+   mondialisation : elles sont **dans sa logique même**.
+
+⚠️ L'auteur **n'attaque pas** les droits de l'homme : il décrit leur **dégradation** par la
+mondialisation. Pour un public scolaire, rendre l'étape 4 par « mélange de tous les signes et de toutes
+les valeurs », sans la comparaison.
+
+Concepts : `العالمي` / `الكوني`, `العولمة` / `الكونيّة`, `الخصوصيّة`, `الفكر الوحيد`, `التجانس` /
+`التبعثر`, `التمييز والاستبعاد`.
+
+**الهامش (verbatim, p.176, 1 note)** :
+> 1– "العالمي" : `Mondial` – "الكوني" : `Universel`.
+
+**الكاتب (verbatim, p.176)** — simple renvoi :
+> بودريار : انظر التعريف بالكاتب المصاحب للسند عدد 22 (الإنيّة والغيريّة)
+
+**المهام (verbatim, p.176 — 7 puces)** :
+- كيف يميّز الكاتب بين "العالمي" و"الكوني" ؟ وهل من وجاهة في هذا التمييز ؟
+- يميّز الكاتب بين ضربين من موت الثقافات: أتبيّن الفارق بينهما.
+- كيف يكون ارتقاء القيم إلى مصاف الكونيّة موتا لها ؟
+- ماذا يحدث بعبور الكوني إلى العالمي ؟
+- أستخلص مخاطر العولمة مقدّما بعض الأمثلة.
+- لمَ اعتبر الكاتب مخاطر العولمة ناشئة عن منطق العولمة نفسه ؟ ماذا أستفيد من هذا التأكيد ؟
+- هل من إمكانيّة لتدارك هذه المخاطر ؟ أحرّر فقرة في الغرض.
+
+**Encadré-citation (p.176)** :
+> "الواقع أنّ الكوني يهلك بالعولمة. وعولمة التبادلات تضع نهاية لكونيّة القيم".
+> **بودريار**
+
+---
+
+##### § Notes — p.150-176
+
+**Contenu page par page** :
+
+| p. | Contenu |
+| :-- | :-- |
+| 150 | سند 15 (هيغل) : تمهيد, texte, source, هامش, renvoi الكاتب |
+| 151 | سند 15 : المهام, image, encadré-citation |
+| 152 | سند 16 (ابن خلدون) : تمهيد, texte, source, هامش |
+| 153 | سند 16 : الكاتب, المهام |
+| 154 | سند 17 (غادامار) : تمهيد, texte, source, الكاتب (début) |
+| 155 | سند 17 : الكاتب (fin), المهام, image |
+| 156 | سند 18 (غاندي) : تمهيد, texte, source, الكاتب (début) |
+| 157 | سند 18 : الكاتب (fin), المهام, image, encadré-citation |
+| 158 | سند 19 (نيتشه) : complet (تمهيد, texte, source, renvoi الكاتب, المهام) |
+| 159 | سند 20 (دوركايم) : تمهيد, texte, source, هامش 1 |
+| 160 | سند 20 : هوامش 2-3, الكاتب, المهام |
+| 161 | سند 21 (ريكور) : تمهيد, texte, source, 2 هوامش |
+| 162 | سند 21 : الكاتب, المهام |
+| 163 | سند 22 (فرويد) : تمهيد, texte, source |
+| 164 | سند 22 : renvoi الكاتب, المهام, image, encadré-citation |
+| 165 | سند 23 (جيمس) : تمهيد, texte, source, هامش, الكاتب (début) |
+| 166 | سند 23 : الكاتب (fin), المهام, image, encadré-citation |
+| 167 | سند 24 (فولتير) : تمهيد, texte, source, هامش 1 |
+| 168 | سند 24 : هامش 2, الكاتب, المهام |
+| 169 | سند 25 (هنتنجتون) : تمهيد, texte, source, هامش |
+| 170 | سند 25 : الكاتب, المهام, image, encadré-citation |
+| 171 | سند 26 (هنتنجتون) : تمهيد, texte, source, هامش, renvoi الكاتب |
+| 172 | سند 26 : المهام, image, encadré-citation |
+| 173 | سند 27 (أدونيس) : تمهيد, texte, source |
+| 174 | سند 27 : الكاتب, المهام, image, encadré-citation |
+| 175 | سند 28 (بودريار) : تمهيد, texte, source |
+| 176 | سند 28 : هامش, renvoi الكاتب, المهام, image, encadré-citation |
+
+**Décompte** : 14 سندات ; 90 مهامّ (8, 6, 7, 7, 6, 6, 6, 8, 5, 7, 6, 5, 6, 7) ; 8 encadrés-citation
+(سندات 15, 18, 22, 23, 25, 26, 27, 28).
+
+**Anomalies de la source** (à ne pas propager) :
+- سند 15 : `التناسق` pour l'idée de transmigration (sens attendu `التناسخ`).
+- سند 17 : troisième date des éditions absente entre p.154 et p.155.
+- سند 18 : `مهندس` pour le prénom ; mort en `1979` ; `الساتياراها` ; la 5ᵉ مهمّة prête à l'auteur
+  une phrase qui n'est pas celle du texte.
+- سند 22 : pages `18 – 91` (intervalle invraisemblable pour un extrait d'une page).
+- سند 24 : bilans contradictoires et date du 18 août dans les هوامش ; `الغيض` pour `الغيظ` dans le
+  texte ; `التشاؤم` là où le raisonnement attendrait un mot voisin de superstition.
+- سند 25 : `غريبا` dans le texte là où le raisonnement appelle `غربيا`.
+- سندات 25 et 26 : même référence `ص 203`.
+- سند 26 : phrase en `وبينما` sans second membre.
+- سند 28 : numéro de revue `134 – 531`.
+- Notices absentes ici, par renvoi au مبحث 1.1 : هيغل (سند 5), نيتشه (19), فرويد (24), بودريار (22) ;
+  هنتنجتون (سند 26) renvoie au سند 25 du même مبحث.
+
+**Incertitudes** : aucune zone illisible. Les équivalents français des concepts dans les thèses sont
+ceux du lecteur, sauf `Phénix`, `sphère de l'illusion`, `le pragmatisme`, `Mondial`, `Universel`,
+imprimés. Les remarques « sens attendu » sont des inférences du lecteur, non imprimées.
+
+---
+
+##### § نافذة 1.2.3 — دعائم للتفكير في المسألة — p.177-196
+
+**Page d'ouverture — p.177.** Titre sur deux lignes séparées d'un filet grenat : `نافذة دعائم` /
+`للتفكير في المسألة`. Bandeau vert de la p.178 : **`نافذة دعائم للتفكير في المسألة`**.
+
+**Image (p.177)** — détail de peinture, cadre noir : sur une étagère, un gros livre relié couché, un
+rouleau ou petit volume de parchemin posé dessus, fond brun-orangé. Ni légende ni attribution.
+
+**Encadré-citation (p.177, cadre grenat)** — signé `▲ جان بودريار` / `السلطة الجهنميّة` (nom puis titre
+de l'œuvre ; ni éditeur, ni page). Verbatim :
+
+> " امتلك الكوني خطّه التاريخي، أمّا اليوم وهو يواجه من جهة أخرى انحراف أو تمرّد الخصوصيّات، فإنّ
+> مفاهيم الحريّة والديمقراطيّة وحقوق الإنسان باتت باهتة بما أنّها لم تعد إلاّ أشباح كونيّ مندثر"
+
+- **Sens** : l'universel a eu sa chance historique ; confronté aujourd'hui à la dérive ou à la révolte
+  des particularités, il laisse les concepts de liberté, de démocratie et de droits de l'homme pâlis :
+  ils **ne sont plus que** les fantômes d'un universel disparu (`لم تعد إلاّ`, restriction).
+
+**Sommaire en croix (p.177)** — **deux** entrées seulement (les deux cases du bas sont vides) :
+
+| n° | Intitulé imprimé |
+| :-- | :-- |
+| 1 | `تحديدات وتمييزات مفهوميّة` |
+| 2 | `سياقات فكرية` |
+
+---
+
+Cartouche crème de la première sous-section (p.178) : **`تحديدات و تمييزات مفهومية :`**
+
+###### تحديد مفهومي — 1- الثقافة – الحضارة / Culture - Civilisation — p.178-182
+
+**■ لغة** — verbatim (p.178) :
+
+> للثقافة في لسان العرب لابن منظور دلالات مختلفة، نذكر منها ما يحيل على معنى **التقويم والتسويّة**،
+> كأن يقال ثقف الرمح قوّمه وسواه. وما يحيل على معنى الحذق والفطنة والذكاء، كأن نقول عن رجل إنّه
+> ثَقِفٌ أي حاذق وفَهِمٌ. كما تدلّ الكلمة على معنى الأدوات من ذلك الثِّقاف وهو حديدة يُقوّم بها الشيء
+> المعوج. وفي معنى قريب من التقويم والتسوية نجد الكلمة الفرنسيّة `Culture` وتدلّ في أصلها اللاتيني
+> على تسويّة الأرض أي الفلاحة قبل أن تأخذ معاني أخرى نذكرها فيما سيلحق.
+
+**■ فلسفيّا** — verbatim (p.178) :
+
+> استخدم **تايلور** (1869– 1945) في كتابه **"الثقافة البدائية"** مفهوم الثقافة مرادفا لمفهوم الحضارة
+> لأنه في مجال الحياة البدائية تتطابق الثقافة والحضارة. وكان يعتبر الثقافة أو الحضارة، مجالا
+> متشابكا يشمل المعرفة والعقيدة والفن والأخلاق والقانون والعادات وكل القدرات والممارسات الأخرى التي
+> يكتسبها الإنسان بما هو عضو في جماعة. وبهذا المعنى تكون لكل مجتمع ثقافته وحضارته. أمّا إذا اعتبرنا
+> أنّ للثقافة أطوارا وتاريخا ومراحل نفهم عندئذ لِمَ ذهب البعض إلى استعمال مفهوم الحضارة للدّلالة على
+> الأطوار المتأخّرة من الثقافة.
+>
+> والثقافة هيّ أيضا نقيض **الطبيعة** لأنّها تشمل كلّ ما اكتسبه الإنسان من محيطه الاجتماعي. لذلك يكون
+> الإنسان الكائن المثقّف الوحيد من بين الكائنات التي تعمّر الكون، وفيه تتداخل العناصر الطبيعيّة
+> والعناصر الثقافيّة حتّى أنّ الفصل بينها لا يكون ممكنا إلاّ على الصعيد المنهجي كما لاحظ ذلك **كلود
+> ليفي ستروس** (1908). إنّ هذه الدّلالة الأنثروبولوجيّة تقطع مع الفكرة السائدة التي تُقصر الثقافة على
+> فئة من الناس يمتازون بفكر ثاقب وسعة إطّلاع كما تقطع مع الرؤى التي تقصرها على مجتمعات دون أخرى
+> فتميّز بين شعوب متوحشّة وبربريّة وأخرى مثقّفة أو متحضّرة.
+>
+> الثقافة هي إذن نمط عيش مجتمع ما وتشمل أسلوب حياة الشعب ومحيطه الفكري ونظرته إلى الحياة، وتكون
+> نابعة من ظروفه واحتياجاته وبيئته الجغرافية. نسمّي إذن **ثقافة** هذا الكلّ السائد لدى مجموعة بشرية
+> ويضمّ اللغة، والمعمار وأنواع المآكل وطرق إعدادها وكيفيّة تناولها والملابس، والأمثال والحكايات
+> الشعبية وتصور أهلها للكون والحياة كما تضمّ الحرف وطرائق الصناعة والزراعة والتجارة، وباختصار ممارسة
+> الناس بشتى أشكالها وما يختفي وراء الممارسة من علوم ومعارف.
+>
+> يتسع أيضا مفهوم الثقافة فيشمل المأثورات الشعبية والتقاليد المتوارثة، وما يتغنى به الناس وما
+> يعزفون من موسيقى وما يستخدمون من آلات للعزف. وإذا شئنا التعميم لقلنا إن الثقافة هي كلّ العلاقات
+> المبتكرة التي تصل الناس بالطبيعة وتصل الناس بعضهم ببعض.
+
+⚠️ Double rupture portée par le sens anthropologique : la culture n'est réservée **ni** à une élite
+**ni** à certaines sociétés. Et la séparation nature / culture en l'homme **n'est possible que** sur le
+plan **méthodologique**.
+**Image (p.178)** : photographie de danseurs africains, corps peints, jupes de fibres, bâtons levés. Sans légende.
+
+**■ تطوّر المفهوم (p.178-179)** — étapes, dans l'ordre imprimé :
+
+1. D'abord l'**agriculture** (`الفلاحة`).
+2. À la **Renaissance** européenne (`عهد النهضة`), les arts et les lettres : on parle de culture des
+   beaux-arts, de culture des humanités ; le philosophe anglais **ج.لوك** (1632 – 1704) la tient pour
+   `تهذيبا للعقل أو للإنسان`. La culture est ainsi liée aux **humanités** (lettres, langue, logique,
+   philosophie, arts) **à l'exclusion des sciences** (`دون العلوم`).
+3. Au **XIXᵉ siècle**, les **Allemands** révisent ce sens ; **فون هردر** tient que
+   `"أن ثقافة الشعب هي دم وجوده"`. Le sens évolue avec **نيتشه** (1844– 1900) et **دلتاي** (1833– 1911)
+   et d'autres, du côté des **valeurs** que la culture contient et de la distinction entre l'objectif et
+   le personnel, et de leur rôle dans la mutation culturelle.
+4. Les **contemporains anglais** considèrent la **valeur pratique** de la culture : tentative
+   d'atteindre la perfection totale par la connaissance de ce qu'il y a de meilleur dans la pensée
+   humaine, ce qui mène à l'élévation de l'humanité.
+5. Depuis un demi-siècle, le concept se stabilise : `تهذيبا للطّبع ومحاولة لبلوغ الكمال` et somme des
+   connaissances humaines, englobant tout dans la vie d'un peuple (religion, mode de vie, façon de
+   penser, vision de la vie).
+
+Verbatim, conclusion (p.179) :
+
+> وعلى هذا الأساس تكون **الثقافة** ما به يتميز الإنسان عن الحيوان لأنه لا يظل قانعا بما لديه من غرائز،
+> بل يسعى باستمرار إلى اكتساب المهارات وتحصيل الصفات المعنوية والفكرية والثقافية. وهذا ما يؤكّد البعد
+> الديناميكي للثقافة على اعتبار أنّها في تغيّر مستمرّ رغم تشبّث المنتسبين إليها بإلفهم وعوائدهم التي
+> درجوا عليها.
+>
+> ومع هذا الوضوح فإنّ مفهوم الثقافة يثير إحراجات عديدة من جهة اتصاله بمفهوم الحضارة من ناحيّة ومن جهة
+> العلاقات التي تصل الثقافات فيما بينها من ناحيّة أخرى.
+
+**■ الحضارة (p.179-180)** — définition verbatim :
+
+> من الحضر، وتفيد التمدين؛ وهي، في المفهوم العام، ثمرة جهد يقوم به الإنسان لتحسين ظروف حياته، سواء
+> كانت هذه الثمرة مادية أم معنوية. وهذا المفهوم **للحضارة** مرتبط أشدّ الارتباط بالتاريخ لأنّ التاريخ
+> هو الزمن، والثمرات الحضارية تحتاج إلى زمن لكي تظهر وتتطوّر، لأنّها جزء من التاريخ.
+
+Développement résumé :
+- La valeur d'un fruit de civilisation n'apparaît **que** si l'homme l'a éprouvé à l'usage, en a connu
+  l'utilité et appris à le fabriquer quand il veut. Civilisation et histoire sont liées au point qu'on
+  **ne peut** parler de l'une **que** dans une connaissance de l'autre.
+- La civilisation est `ظاهرة إنسانية عامّة وكونيّة رغم خصوصيّة حضارة هذه الأمّة أو تلك` : toutes les
+  races humaines sont civilisées **à un degré et sous une forme quelconques**, **contrairement** à ceux
+  qui pensent que certaines races seraient civilisées et d'autres, proches de la sauvagerie, incapables
+  de s'élever à la civilisation (thèse **rejetée**).
+- Ce sont les **circonstances** qui poussent un peuple au mouvement et au progrès, ou qui l'entravent :
+  les civilisations sont exposées par principe à la floraison et au déclin (`الازدهار والنكوص`).
+- Y a-t-il des **critères** pour juger un homme ou un groupe civilisé ? `كلاّ؛ لا توجد جماعة لا نصيب لها
+  من التحضر والمسألة مسألة فرق في الدرجة لا غير.` (double négation : **tout** groupe a sa part de
+  civilisation ; il n'y a qu'une différence de degré).
+- Mesure du degré : le volume et la quantité de l'amélioration sur les plans **matériel et
+  intellectuel**. On peut faire passer le bien-être moral **avant** le bien-être matériel, car la fin
+  ultime de l'homme est le sentiment de sécurité et de quiétude, et des relations avec son groupe faites
+  de compréhension, d'entraide et d'amour.
+- **ماركس** (1818– 1883) donne à cette distinction un sens propre : infrastructure (`بنيته التحتية`,
+  ordre de la vie matérielle) / superstructure (`بنيته الفوقيّة`, ordre des significations et des
+  valeurs) ; le **premier** fonde le **second**, **à l'encontre** des théories idéalistes, qui nient la
+  base matérielle de la culture et en font le produit spirituel de l'élite.
+
+**Distinction الثقافة ≠ الحضارة** — verbatim (p.180) :
+
+> بيّن ممّا سبق أنّ بين الثقافة والحضارة قرابة متينة تصل حدّ التطابق. وقد سعى بعض المفكّرين إلى
+> التمييز بينهما من ذلك أنّ **ماكس فيبر** (1864– 1920) يستخدم مفهوم **الثقافة** للدلالة على القيم،
+> **والحضارة** للإشارة إلى الجانب التنظيمي المادي، واعتبر الحضارة نتاجا للتقدم العلمي والتكنولوجي،
+> وقال عنها إنّها تراكمية. أمّا الثقافة فهي، على عكس ذلك، تشمل المعاني والقيم التي يضفيها الإنسان على
+> الطبيعة أو أنّها التأويل الإنساني في صورة معاني وقيم كما تتجلّى في الفلسفة والدّين والفن.
+
+| | `الثقافة` (ماكس فيبر) | `الحضارة` (ماكس فيبر) |
+| :-- | :-- | :-- |
+| Porte sur | valeurs et significations données à la nature | organisation matérielle |
+| Provient de | l'interprétation humaine (philosophie, religion, art) | le progrès scientifique et technique |
+| Trait | « على عكس ذلك » | cumulative (`تراكمية`) |
+
+**Images (p.180)** : (1) façades colorées d'une place, tableaux exposés à la vente ; (2) lecteur attablé
+dans une bibliothèque. Sans légende.
+
+**■ صدام الحضارات / حوار الحضارات (p.180-181)** — développement résumé :
+
+1. La diversité géographique et historique des civilisations est un fait. La différence est **requise**
+   par la vie humaine ; l'acculturation (`التثاقف`), dans la dialectique du particulier et de
+   l'universel, est souhaitable car elle enrichit les cultures locales.
+2. Mais le concept de différence a subi de graves **dérives** : passage du **droit à la différence** à la
+   **provocation délibérée du conflit** (`تعمّد الخلاف`), au service d'intérêts arrangés d'avance.
+3. Le choc des civilisations **n'est pas entièrement nouveau** (`ليس جديدا تماما`) : il plonge dans
+   l'histoire des guerres qui visaient à détruire des civilisations précises, pour étendre l'influence
+   par la force, consacrer la culture raciste et s'emparer des richesses matérielles et morales de
+   l'autre.
+4. Aujourd'hui, `فما إشعال صدام الحضارات اليوم إلا ستارا يخفي إرادة النهب والسيطرة` : l'attiser **n'est
+   qu'**un rideau qui cache la volonté de pillage et de domination.
+5. La fin de la guerre froide, la chute du mur de Berlin et l'annonce de la **mondialisation** (culture,
+   consommation, communication) promettaient un grand bien ; mais sont vite apparus les plans de
+   **standardisation** (`النمذجة`) et les campagnes d'effacement de l'**identité culturelle et
+   civilisationnelle**, appuyées par des campagnes médiatiques de groupes de pression.
+6. Le choc s'aggrave avec les projets de **`"النظام العالمي الجديد"`**, qui réorganisent les relations
+   internationales au profit et sous la souveraineté des uns aux dépens des autres.
+7. **صامويل هنتجتون** (thèse **rapportée**, puis critiquée) : dans le monde d'aujourd'hui, il **n'y aura
+   pas** de relations étroites entre États et groupes de civilisations différentes ; elles seront le plus
+   souvent hostiles. Au niveau **restreint**, les lignes de fracture les plus violentes passent entre
+   l'islam et ses voisins orthodoxes, hindous, africains et chrétiens occidentaux ; au niveau
+   **général**, le partage dominant est celui de **`الغرب والآخرين`**.
+8. Le manuel concède que des cas d'opposition viennent de la différence des pays, des races, des langues
+   et des religions, **mais** ce qui domine dans le conflit actuel, ce sont des procédés planifiés qui
+   cachent un **conflit d'intérêts et d'ambitions** (`صراع المصالح والمطامع`).
+9. **Position inverse** : pour d'autres penseurs, la thèse du `صراع الحضارات` **n'a pas d'existence**
+   dans les relations internationales effectives ; elle n'existe **que** dans la pensée de personnes
+   impliquées dans l'extrémisme, qui exploitent les particularités pour attiser la discorde. D'où la
+   nécessité, pour les consciences vigilantes, de déjouer ces intrigues ; d'où les rencontres intitulées
+   `لقاء الثقافات`, `حوار الحضارات`, `حوار الأديان`…, qui rapprochent les cultures, renforcent leur
+   identité et l'élèvent à l'universalité de l'homme.
+
+Règles de conclusion — verbatim (p.181) :
+
+> فالحوار يسمح بإدماج البعد الكوني في صلب الهوية.
+>
+> يقتضى [sic] حوار الحضارات أن يتعايش الأنا مع الآخر، فالأنا أيا كان وأينما كان لا بد أن يكون الآخر
+> وأنّ الآخر أيا كان وأينما كان عليه أن يكون الأنا، إذ لابد من تبادل هذه الأدوار لأنه لا مناص
+> للاختلاف مع الآخر والاشتراك معه، اختلاف معه اعترافا بخصوصيته الثقافية والحضارية، واشتراك معه على
+> أرضية تواصل يغتني منه الطرفان. ذاك هو معنى الحوار واللقاء بين الخصوصية والكونية.
+
+**Images (p.181)** : céramique à motif étoilé vert et noir portant une inscription calligraphiée
+circulaire ; petite image d'un doigt soutenant le globe terrestre. Sans légende.
+
+**■ قيل في الثقافة (p.182)** — six auteurs, sept citations, sans référence d'ouvrage ; verbatim :
+
+> **رالف لنتون:** "الثقافة هي المظهر الخارجي للسلوك المكتسب ولنتائجه، السلوك الذي يشترك في العناصر
+> المؤلفة له أفراد مجتمع ما ويتناقلونه"
+>
+> **كلود ليفي شتراوس :** "تنمو الحضارة في دائرة النفعي، وتنمو الثقافة في دائرة القيمي"
+> "لا توجد ولا يمكن أن توجد حضارة عالمية بالمعنى الدقيق للكلمة، لان الحضارة تفترض تواجد ثقافات
+> متنوعة للغاية، بل هي تتمثل في هذا التواجد نفسه. ولا يمكن للحضارة العالمية أن تكون إلا تحالفا، على
+> الصعيد العالمي، بين ثقافات تحافظ كل واحدة منها على طابعها الخاص"
+>
+> **هريو:** "الثقافة هي ما يتبقى عندما ننسى كل شيء"
+>
+> **ليفي بريل :** "الثقافة هي الطريقة التي بها يكسر النسق"
+>
+> **نيتشه :** "لا يمكن أن تنشأ ثقافة سامية إلا داخل مجتمع ينقسم إلى فئتين : واحدة تشتغل وأخرى متفرغة
+> وقادرة حقا على التفرغ"
+>
+> **مالرو :** "لا تنقرض ثقافة ما إلا بفعل ضعفها الخاص"
+
+**Tableau des concepts (p.182, fond vert)** — verbatim :
+
+| `مفاهيم مجاورة` (6) | `مفاهيم مناقضة` (7) |
+| :-- | :-- |
+| التربية · الاكتساب · المعرفة · التهذيب · التكوين · الفلاحة | الجهل · الخشونة · الرعونة · البربرية · التوحش · التخلف · الطبيعة |
+
+**Image (p.182)** : vue aérienne peinte d'un cercle de pierres dressées. Sans légende. Bas de page blanc.
+
+---
+
+###### تحديد مفهومي — 2- العولمة / La Mondialisation — p.183-185
+
+**■ لغة** — verbatim (p.183) :
+
+> العولمة كلمة من أصل لاتيني "موندوس" `Mundus` وتعني الكون.
+
+**■ اصطلاحا** — verbatim (p.183) :
+
+> تفيد العولمة سيرورة انفتاح الاقتصاد المحلي لكل دولة – أمة على السوق العالمي أو الكوكبي إذ يستعمل
+> مصطلح العولمة في الغالب في المجال الاقتصادي رغم أنها تتعلّق بمختلف الأنشطة الإنسانية، الصناعة
+> والخدمات والتجارة والسياسة كما تهم الاتصال والتبادل بين سكان الأرض أو العالم الذي أصبح يُعرَف
+> "بالقرية الكوكبية" وبين مختلف الحضارات مما أنتج صعوبة انغلاق بلد ما على سوقه الداخلية.
+
+**Distinction العولمة ≠ الشموليّة (`Globalisation`)** — verbatim (p.183) :
+
+> نشير إلى العولمة أيضا بلفظ الشموليّة `Globalisation` ولئن كانت بين المصطلحين علاقة قرابة فإن هذا
+> التقارب لا ينفي إمكان تأوّله على نحو مختلف فمصطلح الشموليّة يفيد التوسع المفترض للنشاط الاقتصادي على
+> مختلف الأنشطة الإنسانية كما يعلن ارتباطه بالكرة الأرضية في حين أن مصطلح **العولمة** يفيد توسع التبادل
+> على صعيد الكوكب سواء كان ثقافيا أو سياسيا أو اقتصاديا وفي هذا الإطار يمكن لمصطلح العالم أن يفيد
+> المكان القريب من الأرض الذي يمكن تخطيه عن طريق الوسائل المتطورة لغزو الفضاء كما يمكن أن يحمل على
+> معان خاصة بكل ثقافة مثل العالم العربي أو الصيني. كما يمكننا أن ندرك الاختلاف بين المصطلحين بحيث تبدو
+> **الشموليّة** مرحلة لاحقة **للعولمة** والتي تقوم على تفكيك **الهويات القومية** وإزالة الحدود في صلب
+> شبكات التبادل العالمية.
+>
+> إنّ مصطلح **العولمة** يؤكّد ارتباط هذه السيرورة أساسا **بالعولمة الاقتصادية** وتنمية تبادل البضائع
+> والخدمات التي شهدت اتساعا انطلاقا من سنة 1980 عبر إنشاء أسواق مالية على الصعيد العالمي.
+
+**■ فلسفيّا (p.183-185)** — règle d'entrée, verbatim :
+
+> يعد مفهوم **العولمة** مفهوما خلافيا إذ يمكننا أن نميز بين تصورين مختلفين بل ومتناقضين الأول يمكن
+> تسميته **موحدا** والثاني **صداميا**
+
+**A. Conception unificatrice (`الموحّد`), p.183-184** — thèse des défenseurs, **rapportée** :
+- Le monde uni devient un village planétaire, sans frontières géographiques, idéologiques ni économiques.
+  La partagent les puissances dominantes, États-Unis en tête, et la plupart des grandes multinationales.
+- La clé du développement est la levée totale et rapide des entraves à la libre circulation des
+  capitaux, biens et services. Les **néolibéraux** (`الليبراليون الجدد`) privilégient la libéralisation du
+  commerce et l'investissement : ils pensent que cette liberté **ne produit que** les meilleures
+  richesses mondiales, la meilleure spécialisation de chaque nation, la meilleure division mondiale du
+  travail et la plus forte croissance.
+- C'est le cœur de l'approche de l'OMC (`منظمة التجارة العالمية`) et du FMI (`صندوق النقد الدولي`), dite
+  **idéologie de la mondialisation**, dont les principes sont détaillés en dix commandements :
+  **`اتفاق واشنطن`**, tenu pour `"إنجيل جديد"` du FMI et de la Banque mondiale.
+- La mondialisation serait une étape inévitable, permettant au tiers-monde de devenir industriel et
+  développé au lieu de rester simple exportateur de matières premières, et ouvrant les horizons de
+  l'homme par l'**échange interculturel** (`التبادل البينثقافي`).
+- Nécessité historique **irréversible** : d'où le discours des **fins** (`النهايات`) — fin de l'histoire,
+  dernier homme, victoire définitive du capitalisme, disparition des conflits idéologiques, économiques
+  et politiques. Unifier le monde, c'est entremêler cultures et techniques et intégrer l'économie
+  mondiale ; d'où l'idée de `ثقافة أو حضارة عالمية`, de gouvernement mondial, d'économie mondiale et de
+  `مواطن عالمي`.
+
+**B. Conception conflictuelle (`الصدامي`), p.184-185** — l'opposée :
+- Elle **ne voit** dans la mondialisation **que** la source des problèmes présents : élargissement du
+  fossé entre pauvreté et richesse ; le régime annoncé est `"إمبراطورية الفوضى"` selon **سمير أمين**.
+- Elle **n'est pas** un tournant qualitatif dans les rapports humains **ni** dans les rapports du
+  capital ; elle **n'est pas** une solution pour l'humanité mais une solution à la **crise du capital** :
+  récupérer les concessions faites au siècle passé par les puissances impérialistes sous la poussée des
+  résistances (mouvement syndical et politique au Nord, mouvements de libération nationale au Sud, État
+  des travailleurs à l'Est).
+- Elle **ne repose que** sur un triple démantèlement : `دولة الرفاه` au Nord, `دولة العمال` à l'Est,
+  `دولة التنمية` au Sud, joint à un contrôle accru des activités financières, commerciales, culturelles
+  et médiatiques. Son modèle est celui des marchés financiers et d'un surcroît d'hégémonie, le
+  `التواصل الإخضاعي` (communication assujettissante).
+- L'insistance sur la liberté des lois du marché fait tomber la société dans la logique économique pure,
+  soumise aux **monopoles** ; l'activité économique (production, distribution, consommation) est captive
+  du capital mondial : on passe de la `عولمة التبادل` à la `عولمة الإنتاج`, processus qui **ne peut être
+  que** réservé aux pays des monopoles et à l'État qui les représente.
+- Ainsi définie, elle **ne signifie pas** l'apparition d'institutions supra-étatiques ou supranationales,
+  **ni** celle de l'État mondial et du citoyen mondial : nous **ne vivons pas** un manque d'État-nation ou
+  un recul de sa présence, **mais** un **excès** d'État (`إفراطا في الدولة`) et son parti pris total pour
+  le pouvoir du capital. D'où son visage **inhumain** (`اللاّإنساني`) : elle est le titre de la crise du
+  capital et le moyen de la résoudre aux dépens de l'homme.
+- **Trois manifestations**, numérotées :
+  1. La contradiction du capital entre recherche du profit et baisse tendancielle du taux de profit,
+     c'est-à-dire entre capacité de production et incapacité d'écoulement (`عدم القدرة على التصريف`) :
+     d'où l'armement, l'investissement massif dans la publicité, les médias et la communication, et une
+     hégémonie accrue qui fait du capitalisme la formation la plus violente.
+  2. Le retour du **fascisme** comme `"عقد هيمنة"` par lequel les forces du capital tentent de résoudre
+     la crise selon leurs intérêts ; indices : recul de la quantité de travail, baisse continue du taux
+     de croissance, domination de la logique de guerre.
+  3. La mondialisation en crise **ne trouve pas** de meilleur contenu que la **religion** pour faire de sa
+     crise celle de l'humanité entière. Les États capitalistes, qui célébraient naguère leur laïcité tout
+     en exploitant la religion comme programme idéologique et politique dans les colonies contre le danger
+     communiste, transforment aujourd'hui la religion **de politique en théologique** : les problèmes de
+     la terre deviennent problèmes du ciel, `مما يؤكد عودة اللامعقول`.
+- **Clôture** (p.185) : l'image de la mondialisation est tranchée, conflictuelle, parfois catastrophique ;
+  les images prometteuses deviennent celles d'un danger imminent, ou d'une situation tragique où se
+  mêlent les signes de la mort et de la naissance, selon **ادغار موران**.
+
+**Images** : (p.183) échiquier sur carte du monde ; (p.184) liasses de billets et pièces ; (p.185) sphère
+sculptée monumentale, puis planisphère composé de visages. Sans légende.
+
+**■ قيل في العولمة (p.185)** — huit citations, sans référence ; verbatim :
+
+> **ادغار موران :** " لا نعلم إلى حد الآن ما إذا كانت العولمة تمثل الأمل الأخير أم هي سوء الطالع الأخير
+> بالنسبة إلى الإنسانية ".
+>
+> **رموناي إغناسيو :** " تظهر العولمة اليوم رؤية للعالم... تتحكم وتسير كل الأنشطة المالية والتجارية
+> والثقافية والإعلامية ".
+>
+> **لوك فارّي :** " أسوأ من سلطة خفية، إننا نكتشف مع العولمة غيابا خالصا للسلطة ".
+>
+> **جاك لو غوف :** " ليست العولمة رعبا ولا سعادة ".
+>
+> **جوزاف ستيغليتز :** " ليس المشكل في العولمة، وإنما في الطريقة التي بها تدار العولمة ".
+>
+> **ماركس وانغلز :** " باستغلالها السوق العالمي، فقد جعلت البورجوازية الإنتاج والاستهلاك عالميا في كل
+> البلدان ".
+>
+> **دومينيك ميدا :** " تحول العولمة العالم إلى حلبة صراع تتصادم فيها مجتمعات ذرية في حرب لا يمكن أن تظل
+> مجرد حرب تجارية ".
+>
+> **أطلس العالم الديبلوماسي :** " منظور إليها من إفريقيا تبدو " العولمة السعيدة " ما تكونه في الحقيقة :
+> احتيال كارثي ".
+
+**Tableau des concepts (p.185)** — verbatim :
+
+| `مفاهيم مجاورة` (5) | `مفاهيم مناقضة` (5) |
+| :-- | :-- |
+| الشموليّة · الدولية · العالمية · الأممية · الكونية | الأمة · القطرية · الخصوصية · الانغلاق · الفردية |
+
+---
+
+###### تحديد مفهومي — 3- التمثّلات / Les Représentations — p.186-188
+
+**■ لغة** — verbatim (p.186) :
+
+> التمثّلات جمع تمثُّل. جاء في لسان العرب: مثّل له الشيء " صوّره حتّى كأنّه ينظر إليه، وامتثله هو
+> تصوّره". وفي معنى قريب من هذا يستعمل **الخوارزمي** اللفظ في كتابه مفاتيح العلوم للتدليل على التخيل
+> والتصور، فيُقال " تصورت الشيء إذا تعمدت تصويره في نفسي وتمثلته كذلك ".
+
+**■ اصطلاحا** — verbatim (p.186) :
+
+> في المعنى العام نقول تمثل شيئا أي استحضره من خلال صورة ذهنية أو فكرة. كما يمكن أن يقال التمثل أيضا عن
+> فكرة مجرّدة أو شيء لا مادي، فالطقوس الدينية مثلا غايتها استحضار القوى الغيبية أو جعلها حاضرة. أمّا على
+> المستوى النفسي فيحيل التمثّل على معنى عملية نفسية تتشكل خلالها الصور والأفكار استجابة لعنصر خارجي.
+
+**■ فلسفيّا** — verbatim (p.186) :
+
+> يتضمّن التمثّل عند **أفلاطون** مثلا، فكرة الاسترجاع والتذكر لمعارف سابقة نمتلكها عن هذا الشيء أو ذاك،
+> وهو معنى يخالف المعاني التي نجدها عند فلاسفة آخرين **كديكارت** أو **كانط**. **فديكارت** مثلا يعتبر
+> **التمثل** استحضار الفكر لمحتوى يحدّده الحس المشترك. وفي فلسفة **كانط** يبقى **التمثّل** مرتبطا
+> بالذهن، حتى وإن كان موضوعه خارجيّا. ويؤسس **التمثّل** خاصية مشتركة وموحدة بين نمطي المعرفة المتأتية من
+> الحدس وتلك المتأتية من الذهن.
+>
+> إنّ هذه التحديدات على أهميّتها تبقى عامّة ويمكن أن ينشأ عنها خلط بين مفهومي التمثّل والتصوّر. وحتّى
+> تتبين الرؤية يجدر النظر إلى هذا المفهوم من جهة إجرائيته في حقول معرفيّة مختلفة.
+
+**■ الحقل الابستمولوجي (p.186-187)** — résumé :
+- Problème : comment pouvons-nous percevoir le monde extérieur ? L'idée de représentation repose sur une
+  **double métaphore** (`مجاز مضاعف`), le **théâtre** et la **diplomatie** (`الدبلوماسية أو اللباقة`, « ou le tact ») :
+  1. **Première métaphore** : rendre présent (`الاستحضار`). La représentation montre au spectateur, par des
+     expressions corporelles, des gestes et le cours des choses, une situation signifiante : ce qui **peut**
+     être vu dévoile ce qui **ne peut pas** l'être.
+  2. **Seconde métaphore** : le **substitut** (`البديل`). Une personne en représente une autre, agit à sa
+     place et en son nom, comme l'avocat qui représente l'accusé.
+- Les deux sont liées : dans une tragédie, le **destin** est présent, mais sa présence **ne se
+  personnifie pas** ; elle est dévoilée par des actes et paroles qui **n'ont pas** de vérité en eux-mêmes,
+  dont le rôle est **instrumental** (`أداتيا`), et qui **n'ont de sens que** par ces situations
+  imaginées. En retour, ces gestes donnent au destin une présence réelle.
+- La représentation présuppose donc **deux présences** : l'une effective et directe (personne, chose,
+  acte), l'autre **indirecte**, réalisée par la médiation de la première, qui **n'appartient pas** au champ
+  des impressions immédiates et qui pourtant détermine la première : celle-ci **n'est pas** exercée pour
+  elle-même, mais comme un outil d'expression.
+- Le réel représenté entre ainsi dans le champ de la compréhension **tout en gardant** la distance qui l'en
+  sépare. Connaître une chose, c'est se la représenter : l'intérioriser, la faire nôtre, lui donner une
+  présence forte en nous, **tout en** préservant son existence réelle indépendante et son indifférence à la
+  démarche par laquelle nous la connaissons.
+- La connaissance est une sorte de **redoublement du monde** (`مضاعفة العالم`), par lequel le monde est
+  produit pour la conscience, comme le destin est reproduit sur scène.
+
+Règle de clôture, verbatim (p.187) :
+
+> إن عملية التمثل في كل هذا تعني استحضار الأشياء أو عناصر منها مستعارة من الواقع المدرك حسيا، لكن هذا
+> الاستحضار يتم بعملية إعادة إنتاج عن طريق الصورة دون امتلاك لحقيقة ذلك الشيء.
+
+⚠️ `دون امتلاك لحقيقة ذلك الشيء` : la représentation reproduit la chose par l'image, elle **n'en possède
+pas** la vérité.
+
+**■ الحقل الاجتماعي (p.187-188)** — résumé :
+- **دوركهايم** (1858– 1917) — définition verbatim :
+  > يحيل مفهوم التمثل عند **دوركهايم** (1858– 1917) على **الوعي الجمعي**، لذا فهو يحمل معنى الفهم
+  > والاعتقادات والقيم والرموز... التي تنشأ عن التفاعل الاجتماعي الذي يُفرض على عناصر المجموعة والتي
+  > يكون لها معنى موحّد وتفرز ردود أفعال متشابهة.
+- Il divise les faits en **trois ordres** : **المورفولوجي** (type d'habitat, répartition démographique),
+  **الممارساتي** (activité économique, p. ex. division du travail), et **`طريقة التفكير والإحساس`**. Le
+  morphologique explique les pratiques ; le dernier ordre explique les **représentations collectives**,
+  qui à leur tour légifèrent les pratiques et garantissent la cohésion du groupe. Elles expriment toujours,
+  à des degrés divers, l'état du groupe : structure actuelle et manière de réagir à un événement ou à un
+  danger.
+- **مارسال موس** (1872– 1950) souligne le rôle intime du comportement et de la représentation collective
+  (`التمثل الجمعي`), qui comprend toutes les règles du comportement (politesse, langue, goûts, pratique).
+  Pour l'**expression symbolique**, il s'agit **non** d'une représentation unifiée d'une seule chose
+  **mais** de représentations sélectionnées arbitrairement, qui donnent sens à d'autres ou orientent les
+  conduites. La **religion** en est l'expression privilégiée : toute société produit des représentations
+  chargées de **sacré** ; par les dieux, les hommes ont conscience d'une appartenance ; la religion est un
+  lien social solide.
+- Pour دوركهايم et موس, toutes les représentations **et toutes les catégories logiques** ont une origine
+  **sociale**, y compris le **temps** et l'**espace** : après les avoir crues *a priori* (`قبليتان`), nous
+  en affirmons l'origine sociale, comme pour le genre (`النوع`), le nombre, la cause…
+- Bilan : dans le champ social, les représentations sont des systèmes de pensée qui se forment
+  progressivement et sélectivement : les données du réel sont extraites de leur contexte, converties en
+  images, puis en catégories servant à comprendre le monde et à lui donner sens. `من هنا يكون التمثل بناء
+  من التصورات الذهنية (أساطير، ديانات، أفكار، مفاهيم..) تبني عالما جديدا داخل العالم الذي نعيش فيه.`
+  Elle fournit des repères rassurants, devient support d'explication ou système de référence des valeurs ;
+  elle **évolue et change** d'une époque à l'autre.
+
+Définition de synthèse, verbatim (p.188) :
+
+> يمكن أن نعرف التمثل بكونه انخراطا ذهنيا ووجدانيا داخل نظام من الصور والأفكار والقيم التي تتكون عند
+> الإنسان بشكل نام ومتطور و ما يجعله كذلك هو عملية تأويل الواقع الباطني وذلك حتى يتمكن الإنسان من الفهم
+> ويحيا ويفعل.
+
+**■ الحقل النفسي (p.188)** — résumé :
+- **علم نفس الطفل** : l'individu **ne reçoit pas** les opinions de son entourage comme s'il était privé de
+  toute volonté. **جون بياجيه** (1896– 1980) a montré depuis 1926 que la représentation chez l'enfant
+  `"ليس إدراكا تقبليّا"` mais une activité complexe, processus **dialectique** d'intériorisation du réel et
+  d'accord avec lui ; construction progressive qui change au fil du développement.
+- **علم النفس الاجتماعي** : interprétation toujours renouvelée des faits ; on interprète ce qu'on observe à
+  la lumière de ce qu'on sait déjà, en l'intégrant aux catégories possédées.
+- **علم النفس التحليلي** : usage proche du sens philosophique classique (se représenter = rendre présent
+  mentalement) ; et un **second usage**, où la représentation dévie et devient **névrotique ou hystérique**.
+- L'**inconscient** : pulsions et fantasmes entièrement extérieurs à la conscience, qui jouent un rôle
+  essentiel dans les idées, attitudes et représentations ; système formé de ce qui **ne peut pas** être
+  rattaché à la conscience, car produit d'un **refoulement** (`كبت`), processus défensif du **moi** quand il
+  renonce à satisfaire pulsions et désirs. Ce lien étroit entre représentations et **illusion** (`الوهم`)
+  rend difficile de s'en délivrer.
+
+**Image (p.187)** : piton rocheux creusé d'ouvertures. Sans légende.
+
+**■ قيل في التمثّلات (p.188)** — neuf citations, sans référence ; verbatim :
+
+> **بلوتارك:** " التمثل انفعال... يحدث داخل النفس ويعبر عنها في الوقت نفسه الذي يعبر فيه عما أثارها ".
+>
+> **ليبنتز:** " لا يمكن الشك قط في إمكان تمثيل كهذا لعدة أشياء في شيء واحد، طالما أن نفسنا تقدم لنا مثلا
+> على ذلك. لكن هذا التمثيل يكون مصحوبا بوعي النفس العاقلة، وعندئذ يسمى التمثل فكرا ".
+>
+> **بوسّاي:** " تخيل المثلث يعني تمثله واحدا، ذا قياس واحد ".
+>
+> **تين:** " يبدو أن الطبيعة قد اضطلعت بمهمة تأسيس ممثلين لأحداثها فينا، وأنها توصلت إلى ذلك بأقصر
+> السبل... بواسطة هذه المطابقة ".
+>
+> **رونيفييه:** " التمثل هو الصورة العامة للمعرفة كلها ".
+>
+> **ألان:** " ليست الأشياء ماثلة أمامنا، بل نحن نستحضرها، أو بالأحرى إننا نتمثلها ".
+>
+> **دو لاكروا:** " إن الإنسان لا يدرك ولا يعرف، ولا يدرك ذاته ولا يعرفها إلا بقدر إنشائه اللغة؛ ولا يكتسي
+> التمثل قيمة موضوعية إلا بقدر ما يطبع بطابع اللغة ".
+>
+> **كارل ماركس:** " إن ما يميز أكسل مهندس عن أبرع نحلة هو انه يتمثل قبل أن ينجز ".
+>
+> **ريبو :** " في طور التجريدات العليا لا يظهر أي تمثل حسي ".
+
+**Tableau des concepts (p.188)** — verbatim :
+
+| `مفاهيم مجاورة` (7) | `مفاهيم مناقضة` (5) |
+| :-- | :-- |
+| التصوّر · التخيل · المحاكاة · المطابقة · المجاز · التشبيه · الاستعارة | المعرفة · الحقيقة · الفكرة · العلم · النظريّة |
+
+---
+
+###### سياق فكري — 1- الأنثروبولوجيا / Anthropologie — p.189-194
+
+La p.189 rouvre le bandeau vert `نافذة دعائم للتفكير في المسألة`, avec le cartouche crème de la seconde
+sous-section, imprimé **`سياقات فكيرة`** [sic] (la case 2 de la p.177 porte `سياقات فكرية`).
+
+**■ التعريف (p.189-190)** — verbatim pour l'ouverture (p.189) :
+
+> الأنثروبولوجيا عامّة هي دراسة الإنسان أو العلم الذي يدرس الإنسان كما يدلّ على ذلك اشتقاق المصطلح :
+> **أنثروبوس** ويعني إنسان **ولوغوس** ويعني دراسة أو علم. وللأنثروبولوجيا معنيان أحدهما فلسفي والآخر
+> علمي. أمّا عن المعنى الفلسفي، فيمكننا استحضار التحديد الكانطي الذي عرف الأنثروبولوجيا بما هي المجال
+> الذي ترد إليه كل مجالات الفلسفة (كتاب المنطق) إذ أن الإنسان هو محور البحث الفلسفي.
+
+**Les deux sens** :
+
+| Sens | Contenu |
+| :-- | :-- |
+| **philosophique** (Kant, `كتاب المنطق`) | domaine auquel **se ramènent** tous les domaines de la philosophie : aspects intellectuels et cognitifs (conditions et limites de la connaissance : métaphysique), pratiques (principes et fins des actes : morale), psychiques (goût artistique et croyance : esthétique et religion). Une approche anthropologique **part des caractères et de la nature de l'homme**, à l'opposé d'une approche métaphysique, qui part de principes concernant l'être en général |
+| **scientifique** | étude scientifique de l'homme : société, langue, coutumes, traditions, histoire ancienne, races ; `"دراسة المجموعات الإنسانية منظور إليها في كليتها، في خصائصها وفي علاقتها بالطبيعة"` (`معجم لالاند`) |
+
+Développement résumé :
+- L'anthropologie se fonde sur l'**ethnologie** des sociétés qui ont gardé une culture particulière et
+  authentique ; l'anthropologue compose les données pour prouver **l'unité et l'universalité de la raison
+  humaine**, malgré la diversité culturelle.
+- Son objet : l'ensemble des œuvres humaines qui interrogent l'homme. À partir de la fin du
+  **XVIIIᵉ siècle** se forme une science qui prend l'homme pour objet : pour la première fois on applique à
+  l'homme les méthodes de l'étude de la nature. Elle a d'abord pour objet les sociétés dites
+  `" بدائية "`, connues par leur différence d'avec la civilisation européenne et nord-américaine.
+- **Deux préoccupations** à sa naissance, numérotées :
+  1. L'intérêt des Occidentaux pour des sociétés qu'ils **ne comprennent pas** (`المتوحشة أو البدائية`),
+     rencontrées par l'expansion coloniale ; d'où une position **hiérarchisante** qui prend la culture
+     occidentale pour norme et modèle : la **`المركزيّة الثقافيّة أو الأثنيّة`** (ethnocentrisme).
+  2. Une conception générale de la science supposant la dualité **observateur / objet observé**, donc une
+     **distance**, ici **géographique** : d'où son objet initial, `" الشعوب التي لا تنتمي إلى الحضارة
+     الغربية "`.
+- Elle a d'abord cherché à tracer les **limites de l'humanité** : `" هل يعد المتوحش إنسانا؟ "`, et quels
+  peuples sont les plus humains, c'est-à-dire les plus civilisés ? Longtemps, elle a suivi la diversité des
+  sociétés éloignées de l'Occident (peuples de l'Amazone), collecté leurs objets (masques, armes) par des
+  missions ethniques et observé leurs rites et coutumes. Tâche initiale limitée à rassembler des données
+  ethniques pour l'**histoire naturelle** de l'homme (comparaison homme / animal, diversité et caractères
+  héréditaires des races, comparaison des sexes et de leurs fonctions sociales).
+- **Dénominations** (p.190), verbatim :
+  > والملاحظ أن ما يسميه الأمريكيون أنثروبولوجيا ثقافية يصطلح الفرنسيون على تسميته بالأثنولوجيا في حين
+  > يطلق عليه الإنڤليز تسمية الأنثروبولوجيا الاجتماعية التي تدرس السلوك الاجتماعي الذي يتخذ في العادة شكل
+  > نظم اجتماعية كالعائلة ونسق القرابة والتنظيم السياسي والإجراءات القانونية والعبادات الدينية
+- **Début du XXᵉ siècle** : révision de la méthode, l'objet traditionnel disparaissant. Les sociétés
+  primitives sont transformées par la colonisation au point qu'on parle d'`" إبادة عرقية "` selon **كلود لفي
+  ستراوس**, ce qui conduit à dépasser la distinction civilisé / sauvage. Avec `" موت البدائي "` (expression
+  de **بول مارسياي**), l'anthropologie remplace le primitif par son semblable, comme le villageois, ce
+  « sauvage » vivant dans les sociétés européennes.
+- Le changement touche **non seulement** l'objet **mais aussi** la méthode : elle dépasse la méthode
+  expérimentale empirique pour adopter la **`المنهج البنيوي`**. Elle interroge désormais le présent, parmi
+  les sciences humaines et sociales.
+- Aujourd'hui, elle étudie l'homme formé dans un milieu culturel ; l'homme existe toujours à travers les
+  **symboles**, toute existence sociale étant entourée d'un **monde symbolique** : le même fait observé peut
+  avoir un sens différent selon les cultures.
+
+Règle de clôture, verbatim (p.190) :
+
+> وبهذا المعنى فإن موضوع الأنثروبولوجيا لا يتحدد بحسب المكان الجغرافي، والثقافي أو التاريخي الخاص وإنما
+> بحسب طريقة نظر تنصب على :
+> 1– دراسة الإنسان في كليّته.
+> 2– دراسة الإنسان في كل المجتمعات بما فيها المجتمعات الأوروبية ودراسة كل العادات وفي كل الحالات وفي كلّ
+> الحقب.
+
+⚠️ L'objet **n'est pas** défini par le lieu mais par une **manière de regarder** : l'Europe en fait partie.
+
+**\* الجهاز المفهومي (p.191)** — **neuf** entrées, verbatim :
+
+> ■ **الثقافة** : نمط عيش مجتمع ما في زمن ما.
+> ■ **الحضارة** : المظهر الثقافي لمجتمع ما. (راجع : تحديدات مفهوميّة)
+> ■ **التوحّش** : ما يقابل التحضّر ويشير إلى نمط عيش الشعوب البدائيّة.
+> ■ **التثاقف** : يشير إلى ضرب من التواصل الثقافي بين ثقافتين أو أكثر ويفضي إلى تغيير في الأنماط
+> الثقافيّة السائدة في إحدى الثقافتين أو فيهما معا، كما يفيد إذن السمات الثقافيّة التي تأخذها الجماعات من
+> بعضها البعض وكيفيّة حدوثه وأسبابه وأسسه.
+> ■ **المركزيّة الثقافيّة** : القول بتفوّق ثقافة ما واعتبارها مركزا ونموذجا ومعيارا به نحكم على مدى تحضّر
+> الشعوب الأخرى. أصبح هذا المفهوم يشير إلى ضرب من العنصريّة لدى القائلين بخصوصيّة الثقافات والرافضين
+> للتفاضل بينها.
+> ■ **العرق** : يشير إلى السلالة بالمعنى البيولوجي، رتبة تأتي مباشرة تحت الجنس، كأن نميّز في الجنس البشري
+> بين عرق أبيض وعرق أصفر. من المفكّرين من اعتقد صلة بين التفوّق الحضاري والعرق. وفي هذا ضرب من العنصريّة
+> أيضا.
+> ■ **البنية** : تدلّ على كلّ متكوّن من ظواهر متضامنة بحيث تتوقّف الواحدة منها على البقيّة ولا يمكن لها أن
+> تكون على ما هيّ عليه إلاّ بفضل علاقتها بهذا الكلّ.
+> ■ **الإتنولوجيا** : الدراسة التفسيريّة للظواهر التي تدرسها الأنثروبولوجبا [sic].
+> ■ **الإتنوغرافيا** : تدلّ على الدراسة الوصفيّة لآداب الحياة والتقاليد والأعراف.
+
+⚠️ `المركزيّة الثقافيّة` : la qualifier de forme de racisme est le jugement de **ceux qui refusent** la
+hiérarchie des cultures. Ethnologie = **explicative**, ethnographie = **descriptive**.
+
+**\* تنبيهات (p.191-194)** — **cinq** courants, distingués selon la **méthode** (`طبقا للمناهج`) :
+
+1. **الاتجاه التطوري (p.191-192)** — étude descriptive, **analytique** et comparée des cultures ; `التطورية الثقافية` :
+   recherche des origines historiques des traits culturels. La culture est l'accumulation de l'activité
+   humaine dans le temps, le **progrès** est le but essentiel ; toutes les sociétés changent selon une
+   **loi fixe**, d'un stade inférieur à un stade supérieur, jusqu'au sommet incarné par la civilisation
+   européenne. La raison humaine **ne se comprend qu'**en rapport avec l'histoire ; l'histoire des hommes est
+   **une** (unité de la pensée humaine), les différences entre cultures naissent de circonstances
+   historiques. Idée du `التقدم المطرد` : de la barbarie (`الهمجية`), sociétés non européennes, à la
+   civilisation. Représentants : **إدوارد تايلور**, **فرايزر**, **لويس مورغان**.
+   **Critique** rapportée par le manuel : parti pris pour la culture européenne, prise pour sommet et
+   critère, alors que chaque société a un mode de vie accordé à son milieu et à ses valeurs ; le mode de vie
+   est **relatif**, donc `ليس كل ما هو غير أوروبي بدائيا أو همجيا أو متوحشا`. Ce courant est aussi accusé
+   d'avoir, par la croyance en la supériorité d'une civilisation, soutenu la **colonisation** et de lui avoir
+   donné une forme de légitimité.
+2. **الاتجاه التاريخي التجزيئي (p.192)** — veut dépasser l'évolutionnisme : le **contact** (`الاتصال`)
+   entre peuples a produit un `الاحتكاك الثقافي`, d'où la diffusion de tout ou partie des traits de
+   civilisation. Il **refuse** l'inévitabilité d'une évolution de toutes les sociétés selon une loi fixe et
+   l'idée d'une nature unique du développement culturel ; toute culture est le produit d'une croissance
+   historique déterminée. On étudie la forme et la répartition géographique des traits, leur migration et
+   leur emprunt. Conséquence : les cultures sont des **entités indépendantes** (`كيانات مستقلة`) ; on lui
+   doit la pluralité des cultures et la **`النسبية الثقافية`**, fondement de l'appel à accepter la différence
+   et à respecter la diversité. Représentants : **وليام سميث** (1868–1959), **فرانز بواز**.
+3. **الاتجاه البنائي – الوظيفي (p.192-193)** — `لا تطوريا ولا تاريخيا` : étudie chaque culture séparément,
+   dans sa réalité et son temps présents. Le refus de la méthode historique garantit, pour ses tenants, la
+   scientificité : la science s'attache moins à l'histoire du phénomène qu'aux relations effectives entre ses
+   éléments. **Analogie** (`المماثلة`) avec les êtres vivants : la culture est un **tout fonctionnel** ; on
+   **ne comprend** le rôle d'un organe **que** par sa relation aux autres. La **fonction** (`الوظيفة`) est le
+   rôle ou la contribution de chaque institution à la vie de la société entière. Concept de base :
+   `النظام الاجتماعي`. La culture naît et évolue pour satisfaire des **besoins** : nutrition, procréation,
+   sécurité, mouvement et croissance (ex. : la famille satisfait le besoin sexuel et la fonction de
+   procréation et d'éducation). Représentant : **مالينوفسكي** (1881– 1955).
+4. **الاتجاه التاريخي النفسي (p.193)** — comprendre la culture par l'histoire **et** par des concepts et
+   méthodes d'analyse de la psychologie. L'histoire **n'est pas seulement** la succession des faits dans le
+   temps ; elle peut servir de méthode pour les faits en cours dans une société, en tenant compte du **temps**
+   et du **lieu**. La culture unit expérience acquise dans le temps et expérience psychologique. On étudie,
+   dans les cultures primitives, les relations entre `الصيغ الثقافية` générales et `مظاهر الشخصية` chez les
+   individus. Le fonctionnalisme part de **l'individu** pour regarder la culture ; ce courant part des
+   **formes culturelles**, la conduite individuelle n'étant qu'un **accord** (`توافق`) avec les
+   enseignements, idéaux et institutions existants. Concept central : la **`الشخصية`**, ensemble des
+   caractères de conduite qui concordent avec les institutions et traits d'une culture. Pionniers :
+   **مارغريت ميد**, **رالف لنتون**.
+5. **الاتجاه البنيوي (p.193-194)** — **كلود لفي ستراوس**. La structure a le caractère d'un **système** :
+   toute transformation d'un élément entraîne celle des autres. But : atteindre les **relations** entre les
+   phénomènes, ce qui **n'est possible qu'en** dépassant leur apparence vers leur signification profonde. Il
+   **ne faut pas** voir les phénomènes comme des objets isolés, chacun expliqué par son histoire partielle,
+   **mais** les comparer, chercher écarts et ressemblances, établir une sorte de dialogue d'où ressort leur
+   message commun. Verbatim (p.193-194) :
+   > والحقيقة أن البنيوية ليست فلسفة أو نظرية وإنما هي منهج هدفه الكشف عن العمليات العقلية والإدراكية
+   > للأفراد داخل المجتمعات الإنسانية يسمح بتفسير تعدد الثقافات واختلافها.
+   - Ces opérations naissent **dans l'esprit humain**, apprises dès l'enfance par la **langue**, qui forme
+     les **`البنى العقلية`** façonnant les cultures. Les structures formelles de la syntaxe, abstraction faite
+     de toute langue et de tout sens particuliers, peuvent servir de modèle aux sciences humaines.
+   - **Trois systèmes de communication** : des **moyens** (`الوسائل`, langue), des **utilités** (`المنافع`,
+     économie), et **sexuelle** (`الجنسي`, mariage).
+   - Dans **`البنى الأساسية للقرابة`** : la structure de toute parenté repose sur l'**échange** (`التبادل`),
+     quelle qu'en soit la forme (général ou particulier, concret ou symbolique, direct ou indirect) ;
+     l'échange matrimonial ressemble à celui des mots dans la langue.
+
+**\* لمزيد التعمّق (p.194)** — verbatim : `م. موس : الطبيعة ووظيفة القربان.` · `ك. ل. سترواس [sic] : العرق
+والتاريخ. التفكير المتوحش.` · `ليفي برول : العقليّة البدائيّة.`
+
+**Images (p.189-194)**, toutes sans légende : homme aborigène taillant une lame (189) ; totem sculpté
+(190) ; Inuits et traîneau à chiens, enfants au visage peint (191) ; visage peint de blanc (192) ; homme en
+costume amérindien devant une butte rocheuse (193) ; grand bouddha doré, puis temple de pierre (194).
+
+---
+
+###### سياق فكري — 2- الاستشراق / Orientalisme — p.195-196
+
+**\* التعريف (p.195)** — verbatim pour les définitions :
+
+> يعرّف إدوارد سعيد "**المستشرق**" بكونه " كل شخص يدرس أو يكتب أو يقوم بأبحاث عن الشرق عامة أو مجال من
+> مجالاته الخاصة ويسري هذا على الأنتروبولوجي، كما على السوسيولوجي والمؤرخ والفيلولوجي " (**الإستشراق** –
+> ص7، ترجمة كمال أبوديب ).
+>
+> أمّا الإستشراق فهو تسمية تطلق على جملة من الدراسات ذات الطابع اللغوي والتاريخي، والتي شملت أول الأمر
+> لغات الشرق الأوسط وثقافته، ثم توسعت فيما بعد لتشمل الشرق بأكمله، أي مناطق آسيا وإفريقيا، كما تتناول
+> هذه الدراسات التأثيرات الشرقية على مناطق أخرى كالأندلس في اسبانيا أو على مناطق البلقان والقوقاز
+> وسواها. ويحدد الإستشراق إجمالا بكونه "حركة علمية تعنى بدراسة أوضاع الشرق وما له صلة بقديمه وحديثه
+> بعابره وحاضره وبنشر ما يتعلق باللغة العربية وبقية اللغات السامية الشرقية" (**الإستشراق**– ادوارد سعيد).
+
+**Repères historiques (p.195)** — résumé :
+- Le mouvement apparaît au **XIXᵉ siècle** avec l'**expansion coloniale**, qui suscite un intérêt
+  intellectuel, artistique et scientifique pour les pays du Moyen-Orient de culture islamique (Afrique du
+  Nord, Égypte, Syrie, Palestine, Turquie) ; après **1850**, il se tourne aussi vers l'Asie orientale (Chine
+  et Japon).
+- Parmi les œuvres de voyageurs et de missionnaires : la traduction française de `"ألف ليلة وليلة"` par
+  **قالان** (1721), qui contribue grandement à créer l'image de l'Orient depuis le XVIIIᵉ siècle.
+- Événements marquants : campagne de **بونبارت** en Égypte (1798), occupation de l'Algérie par la France
+  (1830), ouverture de la Chine et du Japon 25 ans après cette date, inauguration du canal de Suez (1869).
+  Ils créent les conditions de l'accueil de l'Orient dans les milieux artistiques et littéraires.
+- **يوهان جاكوب ريسكه** (1716–1774) peut être tenu pour le fondateur des études arabes scientifiques, ou le
+  premier orientaliste, en ce qu'il `"حاول تحرير اللغة العربية من بنيتها المقدسة ونظر إلى التاريخ الإسلامي
+  نظرة المؤرخ محاولا ربطه بالتاريخ العالمي"` (`موسوعة العالم الإسلامي`).
+- **Un siècle après**, les études islamiques deviennent un champ scientifique autonome, grâce à des savants
+  européens influencés par les écoles historiques :
+
+| Nom imprimé | Dates | Domaine |
+| :-- | :-- | :-- |
+| انياس غولدزيهر | 1850–1921 | الحديث |
+| كريستيان ستوك هورغرنييه | 1857–1936 | الفقه |
+| يوليوس فيلهوزن | 1844–1918 | التاريخ الإسلامي |
+| تيودورنولدكه | 1836–1930 | تاريخ القرآن |
+| ولهل بروتلد | 1869–1930 | تاريخ أواسط آسيا |
+| هلموت ريبر | 1892–1971 | آداب الشعوب الإسلامية |
+
+- Puis les noms se multiplient (pays islamiques, Amérique du Nord, et plus récemment Japon, Australie, Afrique
+  du Sud). Après la Seconde Guerre mondiale, d'autres appellations apparaissent (recherches sur l'Asie et
+  l'Afrique), ce qui élargit le cadre de cette science et l'éloigne des données linguistiques et historiques.
+
+**Champ actuel (p.196)** — résumé :
+- On **ne trouve** actuellement **qu'**une définition limitant le champ de l'orientaliste à l'Orient, et
+  surtout au Moyen-Orient ; l'orientalisme est souvent associé à l'**islam** (`علم الإسلاميات`,
+  `الإسلاميات`, `الأبحاث الإسلامية`…).
+- Ces études portent sur la religion islamique (diffusion, formes de manifestation), l'histoire du monde
+  islamique, les facteurs culturels et rationnels de son évolution : sciences religieuses et théologie
+  (`الكلامية`), fiqh, hadith, philosophie, morale, lettres ; histoire des sciences (médecine, sciences
+  naturelles) et liens avec le Moyen Âge européen ; questions ethniques ou folkloriques ; histoire de
+  l'économie et de la société, des mathématiques, de la géographie, de l'architecture : on parle même d'un
+  courant orientaliste **en art**.
+- Certains États en font une science enseignée à l'université (Allemagne) ; d'autres font de ces recherches
+  académiques des travaux parrainés par diverses institutions, à des fins **dépassant** l'intérêt culturel
+  (Amérique, Canada…). Cet intérêt croissant montre l'importance de cette science comme moyen de comprendre
+  **l'Autre** culturel (`الآخر الثقافي`), surtout après la montée des conflits dans le monde et l'essor de
+  forces économiques et politiques en Orient.
+
+**\* تنبيهات (p.196)** — deux jugements opposés, puis réserve du manuel :
+1. L'historien **إيدغار كيني** appelle l'orientalisme `"نهضة الشرق"` (dans `"عبقرية الأديان"`) : cette
+   **seconde Renaissance** vise à trouver des sources **communes** à l'Orient et à l'Occident, et à inspirer
+   un renouvellement de l'humanisme gréco-romain qui domine la culture classique de l'Europe depuis le
+   XVIᵉ siècle.
+2. **إدوارد سعيد** y voit `"أسلوبا في الهيمنة والسيطرة على الشرق"` (`الإستشراق 1976`), et tient que les
+   motifs des intellectuels et artistes européens **ne diffèrent pas essentiellement** des motifs coloniaux et
+   politiques généraux des États.
+3. Certains trouvent ce jugement **excessif** : il fait tort au rôle de l'orientalisme dans la connaissance de
+   la culture de l'Orient et dans la révision par les Occidentaux de beaucoup de règles de la pratique
+   culturelle, artistique et même politique.
+
+Clôture, verbatim :
+
+> والحق أن الاستشراق بصفته حركة علمية وثقافية ما يزال يثير عديد التساؤلات لا من جهة قيمته بل حتى من جهة
+> دلالته بما هو كذلك.
+
+⚠️ Pas de rubrique `الجهاز المفهومي` ni `لمزيد التعمّق` pour ce second سياق.
+**Images** : fidèles en prière dans la cour d'une mosquée (195) ; mains sur un Coran ouvert (196). Sans légende.
+
+---
+
+##### § نافذة 1.2.4 — كيفيّات التفكير — p.197-200
+
+**Page d'ouverture — p.197.** Bandeau vert, titre sur deux lignes : `كيفيات` / `التفكير`. Photographie : une
+chouette effraie dans l'embrasure d'une fenêtre à six carreaux. **Encadré-citation**, étiquette **`كانڤيلام`**
+et portrait photographique, sans référence ; verbatim :
+
+> " ليست الفلسفة معبدا، إنّها ورشة ".
+
+⚠️ Négation : la philosophie **n'est pas** un temple, c'est un **atelier**.
+
+**Quatre exercices** (p.198-200).
+
+**`تمرين 1` (p.198)**
+- **`المهارة المستهدفة`** : `الأعتراض [sic] على موقف ببيان استتباعاته.`
+- **`الموقف`** : `"تتحدّد هويّتنا بإرثنا الثقافي وحده"`
+- **`توضيح`**, verbatim :
+  > **الاستتباع** : هو كل ما يمكن أن يترتّب على موقف. والاعتراض بالاستتباع معناه بيان أن ما يترتب : خارق
+  > ولا يقبله العقل، أو يفضي إلى تناقض مع المنطلق، أو يتعارض مع نظريّة علميّة، أو يتناقض مع الواقع، أو
+  > يمثّل خطورة على الوجود الإنساني
+- **`المهام`**, verbatim (3) :
+  > – أشرح الموقف وأبيّن مضمونه.
+  > – أتساءل عمّ يترتب على هذا الموقف وأستحضر استتباعين على الأقلّ.
+  > – أبيّن أنّ هذين الاستتباعين لا يمكن الأخذ بهما وأعلّل ذلك مستأنسا بما ورد في "توضيح".
+
+**`تمرين 2` (p.198)**
+- **`المهارة المستهدفة`** : `تحديد دلالة مفهوم في سياق محدّد.`
+- **`ما دلالة`**, verbatim :
+  > "**الحوار**" حتى يكون هذا الموقف **لشارل تايلور** وجيها ؟
+  > "تتحدّد هويتي من خلال علاقاتي الحواريّة مع الآخرين".
+- **`توضيح`**, verbatim :
+  > **تقتضي هذه المهارة** :
+  > – استبعاد دلالة تجعل السياق بلا معنى أو متناقضا.
+  > – استحضار دلالة تجعل السياق الذي ورد فيه المفهوم وجيها من الناحيّة المنطقيّة ومن الناحيّة الواقعية.
+- **`التمشّيات:`**, verbatim (3) :
+  > أحدّد طبيعة العلاقة التي يقيمها تايلور بين مفهومي "الهوّية" و "الحوار".
+  > أستحضر دلالة للـ "**حوار**" تُفقد هذا الموقف وجاهته. أعلل جوابي.
+  > أستحضر دلالة للـ"**حوار**" تجعل هذا الموقف وجيها و يمكن الأخذ به. أعلل جوابي.
+
+⚠️ Ce **شارل تايلور** n'est pas le **تايلور** de `"الثقافة البدائية"` (p.178), ni **إدوارد تايلور** (p.192).
+
+**`تمرين 3` (p.199)**
+- **`المهارة المستهدفة`** : `الكشف عن حجاج يسوقه الكاتب لنقد أطروحة.`
+- **`توضيح`**, verbatim :
+  > – **الحجة** : هي ما يؤتي به لإثبات ما تمس الحاجة إلى إثباته أو إبطال ما تمس الحاجة إلى إبطاله.
+  > – **الأطروحة** : هي موقف من مسألة وتعدّ مرمى الحجاج.
+- **`السند`** — référence imprimée : **`لوسيان فيبر، من " أسياد وعبيد "، ص 18`** [sic : `فيبر`]. R-2 : non recopié.
+  **Thèse reformulée** : peut-il exister **une seule culture** où tous les hommes trouveraient leur culture
+  nationale ? Peut-on imaginer que la civilisation européenne, dont « nous sommes très fiers », devienne le
+  bien commun de tous les peuples ? L'auteur en **doute** : la comparaison est celle d'un **régime
+  alimentaire unique** imposé à tous les hommes sans précautions infinies, du Groenland au Niger et du
+  Kamtchatka à Bornéo. Les gouvernants vantent dans leurs discours les conquêtes de la science ; or, s'ils
+  interrogeaient un instant ce que dit la science, les pionniers de la jeune diététique leur apprendraient le
+  nombre de catastrophes causées au XIXᵉ siècle par la **bonne intention** et la générosité d'Européens. Pour
+  sauver de la famine de petits Groenlandais (`صغار الاڤرنديين` [sic]), ils les ont tués en masse en leur
+  donnant brusquement les aliments des Blancs, très riches : en **rompant violemment l'équilibre** d'un mode
+  de vie ancien, ils les ont fait périr en quelques mois.
+  - **Thèse visée** (combattue) : une culture unique est possible, et la civilisation européenne peut devenir le bien commun de
+    tous les peuples.
+  - **Nature des arguments** : analogie (culture / alimentation) et exemple historique.
+  - ⚠️ `إنّ ما أخشاه ليس أكثر من اعتماد نظام تغذيّة خاص بكلّ البشر دون اتخاذ احتياطات لا متناهيّة` :
+    tournure maladroite, mais le sens est fixé par la suite. L'auteur **craint** l'uniformisation : il
+    répond **non** aux deux questions, et l'exemple des Groenlandais le prouve. Ne pas lire « je ne
+    crains rien ».
+- **`المهام:`**, verbatim (4) :
+  > –أحدد المسألة الخلافيّة.
+  > – أصوغ في جملة الأطروحة التي سيناقشها الكاتب.
+  > – أحدد الحجج التي سيسوقها الكاتب لإبطال أطروحةخصومه: أحللها، أذكر طبيعتها وأتبيّن هدفها المخصوص.
+  > – أتثبّت من وجاهتها.
+
+**`تمرين 4` (p.199-200)**
+- **`المهارة المستهدفة`** : `القدرة على التأليف`
+- **`المهمّة`**, verbatim :
+  > **هل يمثّل الاختلاف الثقافي خطرا على الإنسانيّة؟**
+  > أجيب عن هذا السؤال في فقرة لا تتجاوز العشرين سطرا متبعا في ذلك التمشيات المصاحبة.
+- **Trois étapes (p.200)**, verbatim :
+
+| Étape | Consignes imprimées |
+| :-- | :-- |
+| **`مرحلة بناء المشكل`** | `– أبيّن ما يبرر معالجة هذا السؤال.` · `– أشير إلى أهميّة السؤال.` · `– أستخلص مشكلا فلسفيّا أصوغه بوضوح.` |
+| **`مرحلة بلورة الجواب`** | `– أبيّن دلالة الاختلاف الثقافي... ( مع تحديد المفاهيم )` · `– أستدل على وجوده من خلال بعض الأمثلة.` · `– أسوق بعض الأسباب التي تفسّر الاختلاف.` · `– أحدّد دلالة الخطر ومستوياته.` · `– أحدّد بعض الشروط التي يتحوّل فيها الاختلاف إلى عامل إثراء للإنسانيّة.` · `– أنزّل المسألة ضمن ثنائيّة " الخصوصيّة والكونيّة ".` |
+| **`مرحلة الاستخلاص`** | `– أستخلص الموقف النهائي.` · `– أشير إلى قيمته.` |
+
+**Encadré-citation (p.200)** — signé **أدنيس**, sans référence, à côté d'une photographie d'un homme au corps
+peint tenant un émetteur-récepteur ; verbatim :
+
+> " إنّنا نعيش النتائج الفاجعة لاهتمامنا، طوال السنوات الخمسين الأخيرة، بتغيير الحياة من خارج، وإهمال
+> الإنسان من داخل ".
+
+---
+
+##### § نافذة 1.2.5 — نصّ مطوّل — ريكور, الحقيقة و التاريخ — p.201-213
+
+**Page d'ouverture — p.201.** Titre : `نافذة` / `نص مطوّل`. Trois images : peinture de mains tournant une page
+de livre enluminé ; couverture `Paul Ricœur` / `HISTOIRE ET VÉRITÉ` (`idéa`, `cérès EDITIONS`) ; portrait
+photographique. Légendes : `▲ التاريخ والحقيقة` · `► ريكور (1913–2005)` · **`Paul RICŒUR`**.
+
+⚠️ Le titre arabe est `التاريخ والحقيقة` p.201 mais **`الحقيقة و التاريخ`** p.202 (ordre inversé).
+
+**Encadré-citation (p.201)** — signé **ريكور** : l'humanité, comme corps unique, entre dans **une seule
+civilisation universelle**, qui est à la fois un grand progrès pour tous et une tâche `عسيرة` : faire survivre
+le patrimoine culturel et l'adapter à ce cadre nouveau. (Même phrase au début du texte, p.202, l. 4-6, où la
+tâche est dite `جسيمة`.) R-2 : non recopié.
+
+**En-tête (p.202)** : `نص مطوّل` / **`الحقيقة و التاريخ`** / `الفصل الثاني` · `الجزء الثالث` / **`بول ريكور`**.
+Titre du texte, en bandeau : **`الحضارة الكونية و الثقافات القومية`**. Lignes numérotées de 5 en 5 ;
+colonne ocre d'analyse en marge ; trois parties numérotées **1**, **2**, **3** en rose.
+
+Le texte n'est pas recopié (R-2). Les **notes marginales** sont du manuel : verbatim.
+
+###### Ouverture — p.202, l. 1-11
+
+- **Marge** : `طرح المشكل وصياغته`
+- **Thèse** : le problème est commun aux nations les plus industrialisées, régies par un État national ancien,
+  et aux nations sortant du sous-développement, récemment indépendantes. L'humanité entre dans une seule
+  civilisation universelle : grand progrès **et** lourde tâche de survie et d'adaptation du patrimoine
+  culturel. Tous ressentent, à des degrés divers, la **tension** (`التوتّر`) entre la nécessité de ce passage
+  et l'exigence de sauver l'héritage. Ricœur précise que sa réflexion **ne part d'aucune haine** envers la
+  civilisation universelle moderne : il y a problème parce que nous subissons **deux nécessités** divergentes
+  mais également pressantes.
+
+###### 1. Les caractères de la civilisation universelle — p.202-204, l. 12-104
+
+- **Marges** : `التساؤل عن خصائص الحضارة الكونيّة:` · `■ البعد العقلاني العلمي.` · `■ البعد التقني.` ·
+  `● حجة على وجود تقنية عالميّة: لا تعارض بين الخصوصي (القومي) والكوني (الإنساني)` ·
+  `■ البعد السياسي العقلاني: دولة ديمقراطيّة بصفتها نموذج سياسيا وتعيينا للعقلانيّة السياسيّة.` ·
+  `– مظهر العقلانيّة السياسيّة: التنظيم الإداري.` ·
+  `■ بعد الاقتصاد العالمي: – اقتصاد تحكمه تقنية علميّة كونيّة تردّ في أصولها إلى العلوم الإنسانيّة.` ·
+  `■ وجود نمط حياة كونية وثقافة استهلاك عالميّة.` (imprimée p.205 en haut de marge)
+
+**Cinq** caractères, dans l'ordre :
+1. **Esprit scientifique** (l. 12-29). On a dit trop vite que cette civilisation est technique ; la technique
+   **n'est pas** le facteur décisif et fondamental : sa source est l'**esprit scientifique** lui-même, qui
+   unifie l'humanité à un niveau très abstrait, purement rationnel. La science est d'origine grecque, puis
+   européenne (Galilée, Descartes, Newton), mais elle développe ce pouvoir de rassembler l'espèce **non pas**
+   en tant que grecque ou européenne, **mais** en tant qu'**humaine**. Mot de **باسكال** cité par l'auteur :
+   l'humanité entière peut être considérée comme un seul homme qui apprend et se souvient sans cesse,
+   c'est-à-dire que tout homme, devant une preuve géométrique ou expérimentale, peut conclure de la même
+   façon s'il y est formé. Unité abstraite et rationnelle qui entraîne les autres traits.
+2. **Développement des techniques** (l. 30-56). Reprise des outils traditionnels à partir des conséquences et
+   applications de cette science unique. Livré à lui-même, l'outillage tend à se sédimenter dans une tradition
+   invincible ; il **ne change pas** par mouvement propre, **mais** par le choc de la connaissance
+   scientifique : l'outil devient **machine**. L'homme est une ruse universelle (`حيلة كونية`), être
+   artificiel qui crée ses rapports à la nature. Les techniques, comme science appliquée, **n'ont pas de
+   patrie** (`ليس لها وطن بالمرة`) : même si l'on peut attribuer à une nation l'écriture alphabétique,
+   l'imprimerie ou la machine à vapeur, l'invention appartient en principe à l'humanité ; sa diffusion peut
+   être retardée, **non** absolument empêchée. D'où une universalité **de fait**. Les révolutions techniques
+   échappent au cloisonnement culturel ; quand les révolutions nationales font accéder un peuple à la
+   modernisation, elles le font du même coup accéder à la mondialisation. Une conscience planétaire en naît,
+   un sentiment vif de la **rotondité de la terre**.
+3. **Politique rationnelle** (l. 57-82), avancée **avec prudence**. À travers la diversité des régimes se
+   développe une expérience unique de l'humanité, et même une technique politique unique : l'État moderne, en
+   tant qu'État, a une structure universelle. **هيغل**, dans `" مبادئ فلسفة الحق"`, est le premier à montrer
+   qu'un aspect de la rationalité et de l'universalité de l'homme est le développement d'un État qui mise sur
+   le **droit** et développe des moyens d'exécution sous forme d'**administration**. La critique de la
+   bureaucratie et de la technocratie **ne vise que** la forme **pathologique** (`المَرَضي`) de ce phénomène
+   rationnel. Plus encore, les régimes ont une trajectoire commune : ils évoluent de la forme **autocratique**
+   à la forme **démocratique**, une fois franchis certains degrés de bien-être, d'instruction et de culture ;
+   ils cherchent un équilibre entre la concentration, voire la personnalisation du pouvoir, qui rend la
+   décision possible, et l'organisation de la **discussion**, qui y associe le plus d'hommes. La
+   rationalisation du pouvoir par l'administration est un fait auquel la philosophie politique **n'est pas
+   habituée** à réfléchir. Un État moderne : une fonction publique, un corps de fonctionnaires qui préparent
+   et exécutent les décisions **sans être eux-mêmes responsables** de la décision politique. C'est un critère
+   d'accès d'un État à la scène mondiale.
+4. **Économie rationnelle universelle** (l. 83-96), avec une **prudence plus grande encore**. Derrière les
+   oppositions connues se développent des techniques économiques vraiment universelles : calculs de
+   conjoncture, régulation des marchés, plans de prévision et de décision, comparables par-delà l'opposition
+   du capitalisme et du socialisme **autoritaire**. Elles s'intègrent à des finalités économiques différentes
+   et créent, de gré ou de force, des **convergences** (`تقارب`). C'est que l'économie, comme la politique,
+   est pensée par les **sciences humaines**, qui n'ont pas de patrie.
+5. **Genre de vie universel** (l. 97-104) : uniformisation inévitable du logement et du vêtement (le même
+   costume court le monde), car les genres de vie sont eux-mêmes rationalisés par les techniques, qui **ne
+   sont pas seulement** de production **mais aussi** de transport, de relations, de bien-être, de loisir et
+   d'information. Culture élémentaire, plus exactement **culture de consommation** (`ثقافة استهلاك`), mondiale.
+
+###### 2. Le sens double de cette civilisation — p.205-208, l. 105-239
+
+- **Marges (p.205-207)** :
+  `تحديد دلالة الحضارة العالميّة: من خلال خاصيتي التراكم والتقدّم.` ·
+  `– تحديد خاصيّة التراكم الكمّي المقترن بتحوّل الأدوات.` ·
+  `– تحديد خاصيّة التراكم بما هو تراكم نوعي لا كمّي.` ·
+  `– تثمين الحضارة الكونية بما هي خير كلّي من جهة بعدها الإنساني.` ·
+  `● حجّة أولى على القول بأنّ الحضارة الكونيّة خير.` ·
+  `● حجّة ثانية على القول بأنّ الحضارة الكونيّة خير.` ·
+  `استخلاص قيمة الحضارة الكونيّة.` ·
+  `تنسيب قيمة الحضارة الكونية من جهة تهديدها للثقافات القوميّة: – للخصوصيّة الثقافيّة وللنواة الإبداعيّة فيها.` ·
+  `– الوجه السلبي لثقافة الاستهلاك.` ·
+  `طرح مشكل شروط التحديث: – الحفاظ على الشخصيّة الثقافية والدخول في العقلانيّة العلميّة.` ·
+  `– الكشف عن مفارقة الأصالة والمعاصرة.` ·
+  `– ابراز المبرّرات التاريخيّة والخبريّة لوهم المركزيّة الثقافيّة الأوروبيّة.`
+
+**A. Un progrès véritable (l. 106-167)**. Le sens est très ambigu ; c'est ce sens **double** qui crée le
+problème. Il y a progrès à **deux conditions** : **accumulation** (`تراكم`) **et amélioration** (`تحسين`).
+- *Accumulation* : plus facile à repérer, bien que ses limites ne soient pas fixes. « Outils » s'entend très
+  largement : moyens et machines, mais aussi médiations organisées au service de la science, de la politique,
+  de l'économie, genres de vie et loisirs. La transformation des moyens en moyens nouveaux explique qu'il y a
+  une histoire humaine et son caractère **irréversible** (`اللاإرتدادي`) : **rien ne se perd**, tout
+  s'additionne. Même des expériences malheureuses et des échecs politiques deviennent pour l'humanité une
+  expérience comparable à un outillage (ex. : certaines techniques de planification violente concernant la
+  paysannerie dispensent d'autres planificateurs de refaire les mêmes erreurs, s'ils suivent la voie
+  rationnelle).
+- *Amélioration* : nous **n'appellerons pas** progrès une simple accumulation ; il faut une amélioration à
+  plusieurs égards. L'universalité est **en elle-même un bien**, la conscience d'une humanité unique est
+  positive : une reconnaissance de l'homme par l'homme. La multiplication des relations fait de l'humanité un
+  réseau de plus en plus serré ; même le **péril nucléaire** accroît la conscience de l'unité de l'espèce,
+  menacée pour la première fois tout entière.
+- *1ʳᵉ raison* (l. 141-149) : l'accession des **masses** aux biens élémentaires ; **aucune** critique de la
+  technique ne peut contrebalancer le bénéfice **absolument positif** de la libération du besoin. Jusque-là
+  l'humanité a vécu, « si l'on peut dire, avec précaution » (`بحيطة`, tel qu'imprimé), à travers
+  quelques civilisations privilégiées ou groupes d'élite ; pour
+  la première fois, depuis environ deux siècles en Europe et depuis la seconde moitié du XXᵉ siècle pour
+  l'Asie, l'Afrique et l'Amérique du Sud, les masses peuvent accéder à un bien-être élémentaire.
+- *2ᵉ raison* (l. 150-159) : une mutation de l'attitude envers sa propre histoire. L'humanité a subi son
+  destin comme une fatalité affreuse ; l'accès des masses à la **dignité** et à l'**autonomie** est
+  irréversible et bon en soi. Des masses jusqu'ici **muettes et écrasées** accèdent à la scène mondiale ; de
+  plus en plus d'hommes ont conscience de **faire leur histoire** : véritable accès à l'âge adulte.
+- *Enfin* (l. 160-167) : l'auteur **ne méprise pas du tout** la culture de consommation, dont tous profitent ;
+  la culture élémentaire (lutte contre l'analphabétisme) en est l'aspect remarquable. Alors qu'il **n'y
+  avait**, il y a peu de décennies, **qu'**une petite partie des hommes sachant lire, l'humanité franchira en
+  quelques décennies le seuil d'une première culture élémentaire. **C'est un bien.**
+
+**B. Une destruction (l. 168-185)**. Mais ce même développement a un caractère **contradictoire** : en même
+temps que promotion de l'humanité, il est une forme de **destruction subtile** (`ضربا من التدمير البارع`),
+**non seulement** des cultures traditionnelles, ce qui ne serait peut-être pas un mal irréparable, **mais** du
+**noyau créateur** (`النواة الخلاّقة`) des grandes civilisations et cultures, à partir duquel nous interprétons
+la vie, qu'il nomme par anticipation **noyau éthique et mythique** de l'humanité (`النواة الإيتيقية
+والأسطورية`). La civilisation mondiale unique exerce une action d'**usure** aux dépens du fonds culturel qui a
+fait les grandes civilisations du passé. Contrepartie dérisoire de la culture élémentaire : partout le même
+mauvais film, les mêmes machines à sous, les mêmes horreurs en plastique et en aluminium, la même torsion du
+langage par la propagande ; comme si l'humanité, en accédant en masse à une première culture de consommation,
+s'était arrêtée à un niveau de **sous-culture** (`التخلّف الثقافي`).
+
+**C. Le paradoxe (l. 184-202)**. Problème crucial des peuples qui sortent du sous-développement : pour entrer
+dans la modernisation, faut-il jeter par-dessus bord (`عرض الحائط`) le vieux passé culturel, raison d'être d'un
+peuple ? Dilemme et cercle vicieux :
+- la lutte contre les puissances coloniales **n'a pu** être menée **qu'**en revendiquant une **personnalité
+  propre**, car elle **n'était pas seulement** motivée par l'exploitation économique, mais plus profondément par
+  l'**effacement de la personnalité** : il fallait donc retrouver cette personnalité et la réenraciner dans un
+  passé ;
+- mais il faut **en même temps**, pour entrer dans la civilisation moderne, entrer dans la rationalité
+  scientifique, technique et politique, qui exige souvent l'abandon pur et simple de tout le passé culturel.
+- Fait posé par l'auteur, tel qu'imprimé : `لا يمكن لأيةّ ثقافة أن تتحمل وأن تستوعب صدمة الحضارة العالمية`.
+  ⚠️ À la lettre, « aucune culture ne peut » ; mais la suite du texte impose « **toute** culture n'en est
+  pas capable » : p.211, les cultures n'ont pas toutes la même capacité de résistance et d'assimilation ;
+  p.212, la culture vivante, fidèle et créatrice, supporte la rencontre. Ne jamais donner « aucune
+  culture » pour la thèse de Ricœur. **Paradoxe** : « `كيف يمكن التحديث والرجوع إلى الأصول؟` » ; comment réveiller une
+  vieille culture endormie **et** entrer dans la civilisation universelle ?
+
+**D. Le même paradoxe pour les nations industrialisées (l. 203-239)**. Elles l'ont affronté aussi : la rencontre
+des **autres traditions culturelles** est une épreuve grave et toute nouvelle pour la culture européenne. Que la
+civilisation universelle ait jailli du foyer européen a entretenu l'**illusion** (`وهم`) que la culture
+européenne était, en droit et en fait, une culture **universelle** ; l'avance prise sur les autres semblait en
+fournir la preuve empirique ; et la rencontre des autres traditions était elle-même le fruit de cette avance et
+de la science occidentale, qui a inventé l'histoire, la géographie, l'ethnographie et la sociologie.
+Or cette rencontre fut une épreuve très grave pour « notre » culture, dont on **n'a pas encore tiré** toutes les
+leçons.
+
+- **Marges (p.208)** : `– تأكيد المفارقة من جهة مخاطر لقاء الثقافات.` · `– مخاطر الوعي بتعدّد الثقافات.` ·
+  `– خطر انتصار ثقافة الاستهلاك على القدرة الإبداعيّة وعلى الخصوصيّة الثقافيّة.`
+
+**E. Le danger de la pluralité découverte (p.208, l. 216-239)**. Il **n'est pas** facile de rester soi-même
+**et** de pratiquer la tolérance envers les autres civilisations, que ce soit par neutralité scientifique, par
+curiosité et enthousiasme pour les plus anciennes, par nostalgie du passé aboli ou par rêve d'innocence. La
+découverte de la pluralité des cultures **n'a jamais été** un exercice inoffensif ; le détachement désabusé
+envers notre passé, voire le ressentiment contre nous-mêmes, peuvent **nourrir en nous le désir** des
+cultures étrangères (`الثقافات الغربيّة` [sic], pour `الغريبة`), ce qui révèle bien la nature du danger qui
+nous menace. Découvrir qu'il y a
+**des** cultures et **non une** culture, c'est avouer la fin d'une sorte de **monopole culturel**, illusoire ou
+réel, et être menacé par sa propre découverte : il devient possible qu'il n'y ait plus que des **autres**
+(imprimé `أن يوجد أكثر من الآخرين` [sic], `الآخرين` en gras ; sens rétabli par la suite de la phrase) et que nous soyons nous-mêmes un autre parmi les autres. Tout sens et tout but disparus,
+on se promène entre les civilisations comme entre des vestiges ; l'humanité devient un **musée imaginaire**
+(ruines d'Angkor `Les ruines d'Angkor`, `Tivoli de Copenhague`). Tout homme de fortune **moyenne** pourra s'expatrier sans
+fin et goûter sa propre mort dans une sorte de voyage perpétuel, sans fin. À ce point extrême, le triomphe de la culture de consommation,
+partout identique et anonyme, est le **degré zéro de la culture de création** ; ce serait le **scepticisme** à
+l'échelle mondiale, le **nihilisme absolu** dans le triomphe du bien-être : danger au moins égal, et
+probablement plus probable, que la destruction atomique.
+
+###### 3. Les trois questions et les conditions de la rencontre — p.208-213, l. 240-431
+
+- **Marges** : `إعادة صياغة المشكل واستئناف التفكير فيه.` · `■ تحديد دلالة النواة الثقافيّة.` ·
+  `■ تحديد دلالة الإيتيقا في مقابل الأدوات.` ·
+  `● ابراز العلاقة التصادميّة بين القيم والوسائل استنادا إلى مثال.` ·
+  `● تأكيد العلاقة التصادميّة باستدعاء النموذج الإغريقي للحضارة.` ·
+  `■ يحدّد دلالة النواة الثقافيّة بما هي غطاء رمزي يستوجب جهدا تأويليّا.` ·
+  `● يعتبر أنّ القدرة الإبداعيّة لشعب ما أعمق دلالة من الأشكال الرمزيّة الخارجيّة.` ·
+  `● استمراريّة ثقافة شعب ما في الزّمن مشروطة بتجدّدها وتطوّرها.` ·
+  `● التأكيد على أنّ القدرة الإبداعيّة لشعب ما تفلت من كلّ حساب` ·
+  `■ تحديد شروط الإبداع الثقافي: الحريّة، الإبداع الفنّي نموذجا.` ·
+  `التساؤل عن شروط استمرار الإبداع الثقافي لشعب ما: – استيعاب المعقوليّة العلميّة والاستغلال التقني للطبيعة` ·
+  `التساؤل عن شروط التقاء الثقافات.` · `– تحديد شرط اللقاء المثمر.` ·
+  `تأكيد أنّ اللقاء المثمر بين الثقافات ليس من قبيل الحلم الطوباوي وإنّما من قبيل الإمكان التاريخي` ·
+  `رهان لقاء الحضارات` · `إستنتاج: ضرورة إنشاء فلسفات تاريخ لحلّ مشكلات التواجد.`
+
+**Les trois questions (l. 242-244)**, reformulées : (1) qu'est-ce qui constitue le noyau créateur d'une
+civilisation ? (2) à quelles conditions cette création peut-elle se poursuivre ? (3) comment la rencontre de
+cultures diverses est-elle possible ?
+
+**Question 1 — le noyau éthico-mythique (l. 245-345)**
+- Il **n'est pas** facile de comprendre la culture comme complexe de **valeurs** ou d'évaluations. On est tenté
+  d'en chercher le sens à un niveau trop rationnel ou trop réfléchi (littérature écrite, pensée élaborée,
+  philosophie). Il faut chercher plus lentement : le philosophe qui bâtit une morale **ne construit pas** la
+  morale, il **reflète** celle qui a une existence spontanée dans le peuple.
+- Les valeurs résident dans les **attitudes concrètes** face à la vie, en tant qu'elles forment système et
+  **ne sont pas** remises en question radicalement par les hommes influents et responsables : attitudes envers
+  la tradition, le changement, les concitoyens et les étrangers, et surtout l'usage des **outils**.
+- Outils = ensemble des **moyens** ; valeur = ensemble des **buts**. Ce sont les attitudes évaluatives qui
+  décident finalement du sens des outils.
+  - *Exemple 1* : **ليفي ستروس**, `" المدارات الحزينة"` : un groupe auquel on impose brutalement un outillage
+    civilisé **ne peut** l'assimiler, **non** par manque d'habileté **mais** parce que sa conception
+    fondamentale du temps, de l'espace et des relations humaines **ne permet pas** de donner valeur au
+    rendement, au bien-être, à la capitalisation des moyens ; il résiste de toute la force de sa préférence
+    fondamentale.
+  - *Exemple 2* : **شول** a montré que la technique grecque fut freinée par une conception du temps et de
+    l'histoire **sans** évaluation positive du progrès. L'abondance d'esclaves **n'est pas** à elle seule une
+    explication purement technique : si l'on n'a pas remplacé la force humaine par des machines, c'est qu'on
+    **n'y attachait pas** la valeur « alléger la peine des hommes », étrangère aux préférences de la culture
+    grecque.
+- L'outillage **n'est opérant qu'**à travers un processus de valorisation. Où est ce fonds de valeurs ? À
+  plusieurs profondeurs, sous des **enveloppes successives** :
+  1. les **mœurs** pratiques et la moralité de fait : surface, **pas encore** le phénomène créateur ; les mœurs,
+     comme l'outillage primitif, sont un phénomène d'**inertie** ;
+  2. les **institutions** traditionnelles, moins superficielles, mais simple reflet d'un état de pensée, de
+     volonté et de sentiment à un moment de l'histoire ; signe abstrait à **déchiffrer** ;
+  3. la couche d'**images et de symboles** (`الصور والرموز`), représentations fondamentales d'un peuple, au sens
+     qu'ils ont en psychanalyse. La description immédiate **ne les découvre pas** ; les intuitions de la
+     sympathie sont **trompeuses** : il faut un vrai déchiffrement, une **interprétation méthodique**. Les
+     phénomènes directement descriptibles sont comme les symptômes ou le rêve pour l'analyse ; il faut atteindre
+     les rêves permanents, le **rêve éveillé** (`حلم يقظة`) d'un groupe historique. Tel est le **noyau
+     éthico-mythique**.
+- L'énigme de la diversité humaine tient à cette structure pré-consciente ou inconsciente. L'étrange, c'est
+  qu'il y a **des cultures et non une seule humanité** ; la pluralité des langues déconcerte déjà. L'humanité
+  **ne s'est pas** formée dans un seul style culturel, elle a « pris » dans des figures historiques cohérentes
+  et closes : d'où la possibilité du dépaysement.
+- Pourtant cette couche **n'est pas** encore le phénomène le plus radical de la créativité : elle **n'en est
+  que** la dernière enveloppe.
+- **Deux rapports au temps** : l'outillage se conserve, se sédimente, se capitalise ; une tradition culturelle
+  **ne reste vivante que si** elle se recrée sans cesse. La civilisation développe le temps comme accumulation
+  et progrès ; la culture d'un peuple **meurt** dès qu'elle n'est plus renouvelée : il faut un écrivain, un
+  penseur, un sage, un spirituel pour la relancer et la risquer de nouveau dans une aventure et un risque total.
+- La création **échappe** à toute prévision, à toute planification, à toute décision de parti ou d'État.
+  L'**artiste** (témoin de la création culturelle) **n'exprime** son peuple **que s'il ne se le propose pas** et
+  si **nul ne le lui demande** ; si on pouvait le lui commander, son œuvre redirait la langue de la prose
+  quotidienne, technique et politique : **fausse création**. On **ne sait qu'après coup** s'il a rejoint le
+  fonds d'images de son peuple.
+- Les grandes créations commencent par un **scandale** : il faut briser les images fausses qu'un peuple ou un
+  régime se fait de lui-même ; la **loi du scandale** répond à celle de la `" الوعي الزائف"`. L'artiste **ne
+  rejoint** son peuple **que** dans la solitude, le refus et l'incompréhension : il produit ce qui choque et
+  égare d'abord et qui, longtemps après, sera tenu pour son expression vraie. **Loi tragique** (`القانون
+  التراجيدي`) de la création d'une culture, à l'opposé de l'accumulation tranquille des outils qui fait la
+  civilisation.
+
+**Question 2 — les conditions de la survie créatrice (l. 346-362)**
+- Question redoutable, posée par la civilisation universelle scientifique, technique, juridique et économique :
+  si toutes les cultures traditionnelles subissent son érosion, **toutes n'ont pas** la même capacité de
+  **résistance** ni surtout d'**assimilation** ; ce qui est à craindre, c'est qu'une culture **ne soit pas**
+  compatible avec elle (imprimé `ألاّ تكون الثقافة غير منسجمة` [sic] : une négation de trop ; ne pas en
+  tirer de question).
+- Conditions nécessaires : **seule** la culture capable d'intégrer la **rationalité scientifique** survivra et
+  renaîtra ; **seule** une foi qui fait appel à la compréhension de l'intelligence peut « épouser » son temps ;
+  **seule** une foi qui **désacralise la nature** et reporte le sacré sur l'**homme** peut assumer
+  l'exploitation technique de la nature ; **seule** une foi qui valorise le temps et le changement, et place
+  l'homme face au monde, à l'histoire et à sa vie, paraît en état de durer. **Sinon**, sa fidélité **ne serait
+  qu'**un simple décor **folklorique**.
+- Conclusion : le problème **n'est pas** de répéter le passé, **mais** de s'y **enraciner** pour inventer sans
+  cesse (« `التجذّر فيه لأجل أن نبدع باستمرار` »).
+
+**Question 3 — la rencontre des cultures (p.212-213, l. 363-431)**
+- Comment une rencontre qui **ne soit pas mortelle pour tous** ? Les réflexions précédentes semblent conclure à
+  des cultures **incommunicables** ; **pourtant** l'étrangeté de l'homme pour l'homme **n'est jamais absolue** :
+  étranger, il est aussi toujours un **semblable**. Exemple de l'auteur en **Chine** : malgré le dépaysement, on
+  n'y sort jamais de l'espèce humaine. Mais ce sentiment reste **aveugle** : il faut l'élever au rang de
+  **pari** et d'affirmation volontaire de l'identité de l'homme.
+- **La traduction** : pari de l'égyptologue (`عالم آثار مصرية`) devant des signes incompris : s'ils sont
+  humains, ils **peuvent et doivent** être traduits. Tout **ne passe pas** dans une traduction, **mais quelque
+  chose** passe toujours ; il **n'y a ni raison ni probabilité** qu'un système linguistique soit intraduisible.
+  Croire la traduction possible jusqu'à un certain point, c'est affirmer que l'étranger est un homme et que la
+  **communication** est possible. Cela vaut aussi pour les valeurs, images et symboles.
+- **Comprendre l'autre** par sympathie et par imagination, comme on comprend un personnage de roman, de théâtre
+  ou un ami réel mais différent : comprendre **sans répéter**, se représenter **sans revivre**, être autre **en
+  restant soi**. Être homme, c'est pouvoir rester soi-même et se transporter dans un autre centre de perspective.
+- **La confiance** : que deviennent mes valeurs quand je comprends celles des autres ? Aventure redoutable, où
+  tous les héritages risquent de sombrer dans un **syncrétisme** vague (`تلفيقية عائمة`). Réponse fragile et
+  provisoire : **seule** une culture **vivante**, à la fois **fidèle à ses origines** et **créatrice** (art,
+  littérature, philosophie, spiritualité), peut supporter la rencontre des autres, et **non seulement** la
+  supporter **mais** lui donner un sens. Quand la rencontre confronte des impulsions créatrices, elle est
+  elle-même créatrice. Entre créations il existe, **en l'absence de tout accord**, une **consonance**
+  (`التناغم`). Mot de **سبينوزا** cité : plus nous connaissons de choses singulières, plus nous connaissons Dieu
+  (sens) ; c'est en allant au fond de la **singularité** qu'on la sent consonner avec toutes les autres, d'une
+  façon indicible.
+- Conviction : le monde **islamique** en renaissance, le monde **indien**, dont les vieilles méditations
+  engendreraient une jeune histoire, auront avec la culture **européenne** cette proximité des créateurs ; là
+  finira le **scepticisme**. Pour l'Européen en particulier, le problème **n'est pas** de participer à une
+  croyance vague acceptable par tous ; sa tâche est celle que dit **هيدغر** : se dépayser dans ses propres
+  origines, revenir à l'origine **grecque**, **hébraïque**, **chrétienne**, pour être un interlocuteur valable
+  dans le grand dialogue des cultures : « `ولكي يكون أمامنا آخر غير ذاتنا، يجب أن يكون لنا ذات` ».
+- **Rien n'est plus éloigné** de la solution que le syncrétisme : phénomènes de retombée (`ظواهر إسقاطية`), **rien** de créateur,
+  simples `إسقاطات تاريخية`. Il faut lui opposer la **communication**, relation **dramatique** où tour à tour
+  je m'affirme dans mon origine et me livre à l'imagination de l'autre selon sa civilisation différente. La
+  vérité humaine **n'est que** dans ce procès (`المحاكمة`) où les civilisations s'affrontent à partir de ce
+  qu'elles ont de plus vivant et créateur. L'histoire sera une vaste scène de compréhension, où chacune
+  développera sa vision du monde dans l'affrontement avec toutes les autres.
+- Mais ce procès **commence à peine** ; c'est la tâche des générations à venir. **Nul ne peut dire** ce
+  qu'il adviendra de notre civilisation quand elle rencontrera vraiment les autres **autrement que** par le choc
+  de la conquête et de la domination ; et cette rencontre **n'a pas encore eu lieu** au niveau d'un vrai
+  dialogue. Nous sommes dans un **interrègne** (`فترة بلا رئيس`) : on **ne peut plus** pratiquer le dogmatisme de
+  la vérité unique, on **n'est pas encore** capable de vaincre le scepticisme ; dans le tunnel, au crépuscule du
+  dogmatisme, au seuil des vrais dialogues.
+- Toutes les philosophies de l'histoire sont **intérieures** à un cycle de civilisation : nous **n'avons pas**
+  de quoi penser la **coexistence** (`التواجد`) des styles multiples, **ni** de philosophie de l'histoire pour en
+  résoudre les problèmes. Si nous voyons le problème, nous **ne sommes pas** en état d'anticiper la totalité
+  humaine : elle sera le fruit de l'histoire même des hommes qui engageront ce redoutable dialogue.
+
+**Source imprimée (p.213)** : **`بول ريكور " الحقيقة والتاريخ"`** /
+`Paul RICŒUR; Histoire et Vérité, Idéa, Cérès Edition. 1995, pp 318-334`
+
+⚠️ Pas de rubrique `المهام`, pas de `الهوامش`, pas de notice d'auteur dans cette نافذة.
+
+---
+
+##### § نافذة 1.2.6 — مختصرات — p.214
+
+Une page, cadre ocre, vignette d'une plume sur des parchemins. **Neuf** encadrés, non numérotés sur la page ;
+verbatim, gras du manuel :
+
+1. > تبينت أن رحلة الإنسان على درب الوعي بكينونته لا يمكن أن يستوفيها سؤال" **من أنا** ؟ " إذ أدركت أن
+   > الإنسان يحيا مع الآخرين، بالآخرين ومن أجلهم فوقفت على حاجتي إلى البحث في سؤال أكثر خطورة وأشد تعقيدا
+   > هو سؤال "**من نحن؟** "
+2. > تبينت أن سؤال "**من نحن؟** " هو سؤال **الهوية** بامتياز وعرفت أن الهوية هي الأفق الذي بداخله يمكن أن
+   > أتخذ موقفا، كما تحققت من أن غياب مثل هذه الإجابة قد يفضي إلى أزمة هوية بما هي شكل حاد من الضياع غالبا
+   > ما يصفه الناس بالقول إنهم ما عادوا يعرفون قط من يكونون.
+3. > عرفت أن الهوية بما تعنيه من خصوصية لا ينبغي أن تحمل على معنى نفي **الكونية** أو الوحدة الثقافية
+   > للإنسانية طالما أن هوية الإنسان لا تتحدد بانغلاقه على نمط ثقافي خاص وإقصائه لكل نمط مغاير ومختلف،
+   > فالهوية الإنسانية **تركيب عجيب** يجمعني بذاتي ويصلني بالآخرين في آن.
+4. > أدركت الآخر " **صورة** " كثيرا ما أرسم ملامحها في ضوء حاجة أو رغبة، ومع ذلك تبقى اعترافا باختلاف نريده
+   > ثراء للوجود الإنساني بعيدا عن عقد النقص أو صلف التفوّق..
+5. > تفطّنت إلى أنّ ما أحياه تحت رمز **المقدّس**، وإن كان يميّزني عن الآخرين، فإنّه لا يهبني تفوّقا عليهم بل
+   > يشركني معهم في تجربة **تواصل** تضفي المعنى على الموجود من جهة طلبه المنشود.
+6. > تمكنت من بيان أن رفض **الاختلاف** وتشريع مبدأ المفاضلة بين الأمم لا يعكس إلا وعيا زائفا بحقيقة الوجود
+   > الإنساني ولا يمكن أن ينتج سوى منطق الهيمنة والصدام الذي من شأنه أن يعمق أزمة الهوية الإنسانية.
+7. > أدركت أن الاختلافات الحضارية لا تنفي وجود قواسم مشتركة كثيرة يلتقي فيها الإنسان بالإنسان دون أن يكون هذا
+   > اللقاء قاتلا للجميع، وتبينت بذلك إمكان تحقيق **التواصل** الحضاري رغم واقع التنوع والاختلاف، إذ لا نحتاج
+   > إلى استعمال الرموز نفسها لكي نتواصل مثلما لا نحتاج إلى استخدام نفس اللغة نفسها لكي نتفاهم.إذ تبينت أنّ
+   > التواصل إرادة عامّة في تشكيل **كوني إنساني** يحصل بالمشاركة لا بالإقصاء.
+8. > تبينت أن **الصراع الثقافي والحضاري** ضارب في القدم ومستفحل في الراهن يغذيه وباء التعصب سواء كان أساسه
+   > دينيا أو عرقيا أو اقتصاديّا، تحكمه في الغالب الرغبة في الهيمنة كما أصبحت تعبّر عنها **العولمة** في أيّامنا.
+9. > تبيّنت أخيرا أن الصراع الحضاري لا يدفع إلى اليأس من الإنسان لأنّ من ورائه يطلّ **حوار حضاري** يحسن التمييز
+   > بين إنسان وسيلة وإنسان غاية ويدرك أن قيم الحريّة والمساواة والعدالة هيّ التي تجمعنا في " **كونيّ** " نعمل
+   > على أن نكون جديرين به.
+
+⚠️ Négations à garder : 3 (l'identité **ne nie pas** l'universel) ; 5 (le sacré **ne donne pas** de supériorité) ;
+7 (`نفس اللغة نفسها` [sic], redoublement imprimé) ; 9 (le conflit **ne mène pas** au désespoir).
+
+---
+
+##### § Notes — p.177-214 et p.403
+
+**Contenu page par page**
+
+| Page | Contenu |
+| :-- | :-- |
+| 177 | ouverture de نافذة دعائم, citation de بودريار, sommaire en croix (2 entrées) |
+| 178 | الثقافة – الحضارة : لغة, فلسفيّا, début de تطوّر المفهوم |
+| 179 | تطوّر المفهوم (fin), الحضارة |
+| 180 | الحضارة (fin : ماركس, فيبر), صدام / حوار الحضارات |
+| 181 | هنتجتون, critique, حوار الحضارات |
+| 182 | قيل في الثقافة, tableau des concepts |
+| 183 | **العولمة** : لغة, اصطلاحا, الشموليّة, conception unificatrice |
+| 184 | conception unificatrice (fin), conception conflictuelle, manifestations 1-2 |
+| 185 | manifestations 2-3, clôture, قيل في العولمة, tableau |
+| 186 | **التمثّلات** : لغة, اصطلاحا, فلسفيّا, champ épistémologique |
+| 187 | champ épistémologique (fin), champ social |
+| 188 | champ social (fin), champ psychique, قيل في التمثّلات, tableau |
+| 189 | bandeau سياقات فكيرة [sic] ; الأنثروبولوجيا : التعريف |
+| 190 | الأنثروبولوجيا : histoire et objet |
+| 191 | الجهاز المفهومي (9), تنبيهات : الاتجاه التطوري |
+| 192 | critique du précédent, التاريخي التجزيئي, البنائي – الوظيفي |
+| 193 | البنائي – الوظيفي (fin), التاريخي النفسي, البنيوي |
+| 194 | البنيوي (fin), لمزيد التعمّق |
+| 195 | الاستشراق : التعريف, histoire |
+| 196 | الاستشراق : champ actuel, تنبيهات |
+| 197 | ouverture de كيفيات التفكير, citation de كانڤيلام |
+| 198 | تمرين 1, تمرين 2 |
+| 199 | تمرين 3 (سند de لوسيان فيبر), تمرين 4 |
+| 200 | تمرين 4 (trois étapes), citation de أدنيس |
+| 201 | ouverture de نصّ مطوّل, citation de ريكور |
+| 202-213 | texte de ريكور, l. 1-431 ; source p.213 |
+| 214 | مختصرات (9) |
+| 403 | مختصرات sur la السعادة (2), image |
+
+**Pages que le فهرس ne donne pas** : **العولمة = p.183-185** ; **التمثّلات = p.186-188**. Les autres :
+الثقافة – الحضارة = p.178-182 ; الأنثروبولوجيا = p.189-194 ; الاستشراق = p.195-196.
+
+**Comptes** : aucun سند numéroté dans la plage (نافذة sans سندات) ; un سند d'exercice (p.199) et un نصّ مطوّل.
+مهامّ : 3 (تمرين 1) + 4 (تمرين 3) ; التمشّيات : 3 (تمرين 2) ; une مهمّة à trois étapes de 3, 6 et 2 consignes
+(تمرين 4).
+
+**Anomalies de la source**
+- Graphies flottantes : `كلود ليفي ستروس` (178, et `ليفي ستروس` 209) / `شتراوس` (182) / `لفي ستراوس` (190, 193,
+  194) / `سترواس` (194) ; `ليفي بريل` (182) / `ليفي برول` (194) ; `الاستشراق` / `الإستشراق` (195-196) ;
+  `إدوارد` / `ادوارد سعيد` (195) ; `ماكس فيبر` (180) et `لوسيان فيبر` (199) s'écrivent de la même façon.
+- `الإتنولوجيا`, `الإتنوغرافيا` (191) avec ت, mais `الأثنولوجيا` et `أثنولوجيا` avec ث (189-190).
+- p.178 : `تايلور` est daté 1869– 1945 pour `"الثقافة البدائية"` ; p.192 le nom complet est `إدوارد تايلور`, sans
+  dates. Dates à ne pas reprendre sans vérification. Même réserve pour `وليام سميث` (1868–1959), `مالينوفسكي`
+  (1881– 1955), `الإستشراق 1976` et la traduction de `قالان` (1721).
+- p.196 : le sens de `النهضة الثانية` est donné par l'incise, « حسب هذا المؤرخ » : jugement de كيني, non du manuel.
+- Titre de l'œuvre de ريكور : `التاريخ والحقيقة` (201), `الحقيقة و التاريخ` (202, 213).
+- p.202 (l. 6) `مهمة جسيمة`, p.201 `مهمة عسيرة` pour la même phrase.
+
+**Incertitudes**
+- p.199, tranché : malgré la tournure, l'auteur craint l'uniformisation et répond non aux deux questions.
+- p.207 (l. 199), tranché : `لا يمكن لأيةّ ثقافة` est bien imprimé ; le sens requis par p.211-212 est « toute
+  culture n'en est pas capable ». Pas de question sur cette seule phrase.
+- p.208 (l. 222), tranché : `الغربيّة` est bien imprimé (chadda sur le yā') ; coquille pour `الغريبة`.
+- p.211 (l. 351) : `ألاّ تكون الثقافة غير منسجمة`, négation de trop dans l'imprimé.
+- p.181 : l'inscription calligraphiée de l'image n'a pas été déchiffrée.
 
 ### محور 2 : العلم بين الحقيقة والنمذجة — p.215–270
 
@@ -10740,7 +14230,7 @@ cette tranche.
     - `3.2.3.2` سياقات فكريّة — p.389 : **العدميّة** p.389 · **النفعيّة** p.391
     - `3.2.3.3` نافذة كيفيّات التفكير — p.393
   - `3.2.4` نافذة نصّ مطوّل — **نيتشه** : *أفول الأصنام*, « الأخلاق فضيلة مضادّة » — p.397
-  - `3.2.5` مختصرات — p.402
+  - `3.2.5` مختصرات — p.402-403
 - **Inventaire des 18 سندات** (فهرس p.408) :
 
   | #   | المؤلّف     | عنوان السّند                | ص.  |
@@ -12871,13 +16361,13 @@ formes. « Nous, les immoralistes, sommes la réponse à cette question. »
 الشيطان · **شوبنهاور** (l.105) · مملكة الرّبّ.
 
 > ✅ **FIN DU مبحث 3.2 ET DU CORPS DU MANUEL.** La p.402 porte les مختصرات (déjà transcrites) ;
-> p.403 est blanche ou non paginée ; le فهرس occupe p.404-408.
-> ✅ **Le محور 3 est intégralement transcrit** : مبحث 3.1 (p.271-346) et مبحث 3.2 (p.347-402).
+> la p.403 en porte la suite (encadrés 6 et 7) ; le فهرس occupe p.404-408.
+> ✅ **Le محور 3 est intégralement transcrit** : مبحث 3.1 (p.271-346) et مبحث 3.2 (p.347-403).
 
-##### 3.2.5 مختصرات — p.402
+##### 3.2.5 مختصرات — p.402-403
 
-> **Page lue** : p.402 (intégral). **Récapitulatif officiel du مبحث — reproduit verbatim**, dans
-> l'ordre des **5** encadrés imprimés. Illustration : plume d'oie noire sur un manuscrit ancien
+> **Pages lues** : p.402-403 (intégral). **Récapitulatif officiel du مبحث — reproduit verbatim**, dans
+> l'ordre des **7** encadrés imprimés (5 p.402, 2 p.403). Illustration : plume d'oie noire sur un manuscrit ancien
 > (même vignette que les مختصرات du مبحث 2, p.270).
 
 **■ Encadré 1 — le cadre : l'existence humaine est chargée de valeurs**
@@ -12916,8 +16406,26 @@ formes. « Nous, les immoralistes, sommes la réponse à cette question. »
 > تحقيق **اللذة** وتجنب الألم، دون أن يحمل هذا المعنى على طلب اللذّة أو تجنّب الألم بكل السبل، أو
 > دون أن تفهم السّعادة على معنى الإطلاقية، إذ لا نعرف سعادة مطلقة أو شقاء مطلقا.
 
-> ⚠️ **Cinq encadrés**, et non six comme au مبحث 2 — le nombre n'est pas un invariant du gabarit.
-> ✅ **Fin du corps du manuel** : p.402 est la dernière page de contenu ; le فهرس occupe p.404-408.
+**■ Encadré 6 (p.403) — la السّعادة devenue الرّفاه**
+
+> أدركت أنّ **السّعادة** اليوم أصبحت تفيد معنى **الرّفاه** الذي يجعل من السّعادة في المقام الأوّل اقتضاء
+> مساواة، تعبّر عن رغد عيش قابل للقيس وتقترن بالمثل الأعلى الاستهلاكي، و تبيّنت أن السّعادة وفق هذا التحديد
+> انزاحت من حقلها الأخلاقي إلى حقل سياسي، قوامه ديمقراطية صورية تواري الديمقراطية الغائبة والمساواة المفقودة.
+
+**■ Encadré 7 (p.403) — le bonheur, ni illusion ni don**
+
+> انتهيت إلى بيان أنّ ما يحيط **بالسّعادة** من عوائق، وبالحياة الأخلاقية من تظنن لا ينبغي أن يفهم منه أنّ
+> السّعادة مجرّد وهم، إذ أدركت أنّ الحياة السّعيدة والحرّة تظل أملا قائما يحتاج من ناحية إلى القطع مع القيم
+> الارتكاسية التي تعدم الحياة وخلق القيم الفاعلة التي تعبّر عن سعادة النزوع الأعظم، بما هي **قيم الحريّة
+> والرّغبة في الفرح والحياة**. كما أدركت أنّ ما نحياه من أزمة أخلاقيّة لا يردّ إلى الوعي وإنّما إلى الوجود،
+> إلى الحياة وليس إلى الفكر، وهو ما يستدعي من الإنسان وعيا بأنّ السّعادة كما الخير والحرية ليست عطاء يوهب أو
+> امتيازا حاصل **ملاءمة** الحظ، وإنما مكسبا يتحقّق عبر تجربة صراع مع من يغتال الحياة باسم الحياة ويرتكب جرما
+> في حق الإنسان باسم الإنسان. صراع هو الذي يجعل من الإنسانية جدارة قوامها الوعي والجسارة.
+
+> ⚠️ **Sept encadrés** (5 p.402, 2 p.403), et non six comme au مبحث 2 — le nombre n'est pas un invariant
+> du gabarit. Négations de l'encadré 7 : le bonheur **n'est pas** une simple illusion, **ni** un don, **ni** un
+> privilège de la chance ; la crise morale tient à l'existence et à la vie, **non** à la conscience.
+> ✅ **Fin du corps du manuel** : p.403 est la dernière page de contenu ; le فهرس occupe p.404-408.
 
 ## 3. Notes pédagogiques / méthode
 
@@ -12958,7 +16466,7 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
 | 2   | `02-khususiyya-kawniyya`        | المحور 1 — الخصوصيّة والكونيّة                  | `210402` · p.115–214        |
 | 3   | `03-ilm-haqiqa-namdhaja`        | المحور 2 — العلم بين الحقيقة والنمذجة           | `210402` · p.215–270        |
 | 4   | `04-dawla-siyada-muwatana`      | المحور 3 — الدّولة : السّيادة والمواطنة         | `210402` · p.271–346        |
-| 5   | `05-akhlaq-khayr-saada`         | المحور 3 — الأخلاق : الخير والسّعادة            | `210402` · p.347–402        |
+| 5   | `05-akhlaq-khayr-saada`         | المحور 3 — الأخلاق : الخير والسّعادة            | `210402` · p.347–403        |
 
 > Le manifeste est **répliqué à l'identique dans les cinq `manifest/bac-*.json`** (un par section
 > desservie) : c'est le même manuel, le même programme, les mêmes 5 chapitres. Le contenu est
@@ -12978,31 +16486,10 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
 
 ## 6. Incertitudes / à revérifier
 
-- ⚠️ **PROFONDEUR RÉELLE — `mixte` : ossature partout, génération sur TROIS chapitres sur cinq.**
-  - **L'ossature** — la page de titre et son verso (p.1–2), le التقديم (p.3), la خارطة الكتاب
-    (p.4–5), l'ouverture du محور 1 (p.6) et le **فهرس intégral** (p.404–408). Le §2 et le §4 en
-    dérivent : ils donnent le **scope, la structure et les plages de pages** exacts, ainsi que
-    l'inventaire nominatif des **113 سندات** (auteur + titre + page).
-  - **Le مبحث 2 « العلم بين الحقيقة والنمذجة » (p.215–270) à PROFONDEUR DE GÉNÉRATION**, intégral :
-    les deux organigrammes officiels, la نافذة مدخل complète, les **16 سندات** décrits un par un
-    (تمهيد verbatim, référence bibliographique imprimée, thèse reformulée, هوامش, notice d'auteur,
-    مهامّ verbatim), les **تحديدات** الواقع et البراديغم avec leur gabarit لغة/اصطلاحا/فلسفيا et
-    **leurs distinctions explicites**, les **سياقات فكريّة** (السييارنيطيقا, الإبستيمولوجيا
-    البنائيّة), les 4 exercices de **كيفيّات التفكير** avec leurs encadrés توضيح, le **نصّ مطوّل**
-    de بوبير restitué par ses 15 repères marginaux (texte non recopié — R-2) et les 6 encadrés de
-    **مختصرات** verbatim.
-  - **Le محور 3 en entier (p.271–402) à PROFONDEUR DE GÉNÉRATION**, transcrit du 2026-08-04 au
-    2026-08-23 : le **مبحث 3.1 الدّولة — السّيادة والمواطنة** (78 p., 22 سندات) et le
-    **مبحث 3.2 الأخلاق — الخير والسّعادة** (44 p., 18 سندات), avec leur apparat complet et les
-    **نصوص مطوّلة** de سبينوزا et نيتشه (non recopiés — R-2). R-7 faite le **2026-08-23**.
-
-    ⇒ **`chapitresGeneration: ["03-ilm-haqiqa-namdhaja", "04-dawla-siyada-muwatana",
-    "05-akhlaq-khayr-saada"]`** — **trois** chapitres générables (R-5 lu au chapitre).
-    ⚠️ **Le registre `suivi/bac-math.json` fait foi**, et `programme:check` refuse tout slug
-    absent du chapitrage du manifeste : ce sont ces trois slugs exactement.
-
-  **Ce qui n'est PAS transcrit** : p.7–214, soit les **deux chapitres du محور 1**
-  (1.1 الآنيّة والغيريّة, 1.2 الخصوصيّة والكونيّة). Le LOT B y reste **interdit**.
+- ✅ **PROFONDEUR : `generation` sur les cinq مباحث** (2026-12-25), 408 pages lues sur 408, R-7 faite partout. Les
+  **113 سندات** sont décrits un par un ; les نصوص مطوّلة (ديكارت, ريكور, بوبير, سبينوزا, نيتشه) sont restitués
+  par étapes, jamais recopiés (R-2).
+  ⚠️ **Le registre `suivi/bac-math.json` fait foi** pour les chapitres générables.
 
   ⚠️ **Ce que la R-7 du محور 3 impose à qui génère 04 et 05.** Sur ses 10 constats substantiels,
   la classe dominante est le **contresens par négation — 6 sur 10** : la définition **positive**
@@ -13110,15 +16597,16 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
   au plus vite : **3.2 الأخلاق** (p.347–402, 56 p.), puis **3.1 الدّولة** (p.271–346, 76 p.), puis
   **1.2 الخصوصيّة والكونيّة** (p.115–214, 100 p.), puis **1.1 الآنيّة والغيريّة** (p.6–114, 109 p.).
   **Ne pas relire** p.1–6, **p.215–270** ni p.404–408 (T-2/R-4).
-- `[?]` p.117 : le فهرس annonce « وضعيّة استكشافيّة أولى : نص **محمد ه** » — nom visiblement
-  **tronqué dans le sommaire lui-même**. À lire sur la page 117 pour rétablir l'auteur.
+- ✅ p.117 : l’auteur tronqué au فهرس est **محمد عبده** (signature p.117, notice p.118 ; 2026-12-25).
 - `[?]` p.4 : le bandeau latéral de la خارطة الكتاب est imprimé **en rotation** ; la série de termes
   relevée (مفاهيم — بنية — تقنيات — تمشّيات — سياقات — تأليف — مقالات — منهجيّة) est lisible mais à
   reconfirmer à 300 dpi.
-- Le فهرس ne donne **pas** de page pour deux entrées de 1.2.3.1 (**العولمة**, **التمثّلات**) : leurs
-  pages sont à relever sur p.178–188.
+- ✅ Pages relevées : العولمة p.183-185, التمثّلات p.186-188 (2026-12-25).
 - **Translittération des noms** : les auteurs sont transcrits **tels qu'imprimés en arabe** dans les
   inventaires §2. L'équivalent latin (Feuerbach, Ibn Tufayl, Malebranche, Le Moigne, Lévinas…) n'est
   **pas** donné par le فهرس ; ne pas l'inventer dans le contenu sans l'avoir lu dans un تعريف
   بالكاتب du manuel.
-- **R-7 non faite** (la fiche n'atteint pas la profondeur de génération) ⇒ `r7: null` au registre.
+- ✅ **R-7 faite sur les cinq مباحث** (dernière vague : 2026-12-25).
+- ✅ **Constat direct des cinq sections** : l'en-tête des sujets officiels du baccalauréat 2014, 2015, 2016 et 2019
+  énumère Mathématiques, Sciences expérimentales, Sciences techniques, Économie et gestion, Sciences de
+  l'informatique pour une seule et même épreuve de philosophie.
