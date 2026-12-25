@@ -157,8 +157,8 @@ Du bandeau large au bandeau étroit, on passe des caractères de tous les chiens
 
 ::: exemple Décrire un sloughi
 
-1. Espèce : son flair, ses crocs et ses chromosomes sont ceux de tous les chiens.
-2. Lignée : la forme de sa tête et de son corps sont celles des sloughis, qui le séparent des autres races.
+1. Espèce : il a les crocs et le nombre de chromosomes de tous les chiens.
+2. Lignée : la forme de sa tête et celle de son corps sont propres aux sloughis et le séparent des autres races.
 3. Individu : sa couleur et la longueur de ses pattes, de sa queue et de ses oreilles le distinguent des autres sloughis.
 
 :::
@@ -309,12 +309,12 @@ Le secteur B porte des colonies sur M1 mais n'en porte aucune sur M2.
 Compare d'abord le témoin, puis le milieu testé ; pour l'hérédité, suis le caractère sur les descendantes.
 :::
 
-::: verifie Une boîte sans colonie
-Une souche ne pousse ni sur M1 ni sur M2. Que conclure sur sa sensibilité ?
+::: verifie Un témoin oublié
+Un élève a oublié M1. Sur M2, une souche forme des colonies. Peut-on dire qu'elle est résistante à l'ampicilline ?
 
 ---
 
-Rien : sans croissance sur le témoin, on ne peut pas savoir si c'est l'antibiotique qui empêche le développement.
+Oui : elle pousse en présence de l'antibiotique, donc elle est vivante et résistante. Le témoin est indispensable quand rien ne pousse : lui seul montre alors que la souche était vivante.
 :::
 
 ::: retenir
