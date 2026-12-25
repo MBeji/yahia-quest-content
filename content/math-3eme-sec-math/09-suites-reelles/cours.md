@@ -213,7 +213,7 @@ Comment voir ces termes sans tout calculer ?
 ::: exemple Prouver une propriété pour tout n : u₀ = 1, uₙ₊₁ = uₙ/2 + 2
 
 1. Au départ, u₀ = 1 vérifie uₙ ≤ 4.
-2. Si uₙ ≤ 6 pour un entier n, alors uₙ₊₁ ≤ 4/2 + 2 = 4.
+2. Si uₙ ≤ 4 pour un entier n, alors uₙ₊₁ ≤ 4/2 + 2 = 4.
 3. La propriété passe de chaque rang au suivant : uₙ ≤ 4 pour tout n.
 4. Alors uₙ₊₁ − uₙ = 2 − uₙ/2 ≥ 0 : la suite est croissante.
 

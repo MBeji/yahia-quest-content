@@ -110,3 +110,6 @@ tient plus. Écrire : « 2. Si uₙ ≤ 4 pour un entier n, alors uₙ₊₁ ≤
 - **Doublons des questions nouvelles** : aucun trouvé (recherche par mots-clés dans les chapitres 01 à 08 et 10, la 2ᵉ et le Bac). Les
   encadrements par rectangles du Bac (chapitres 06 et 07) demandent un encadrement pour deux intervalles, pas un nombre d'intervalles.
 - **Gates** : `content:check`, `content:figures:check`, `content:qa:strict` et `content:tranche` rendent 0 ; clé la plus longue 0.
+
+**Levée du MAJOR (session de campagne, 2026-12-25)** : `cours.md` ligne 216 corrigée comme rédigé (« Si uₙ ≤ 4 pour un entier n, alors
+uₙ₊₁ ≤ 4/2 + 2 = 4 »), exemple relu en entier : les quatre étapes sont justes. M3 se règle dans le chapitre 10. **Chapitre CONFORME.**

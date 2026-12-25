@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "uₙ = (3n + 8)/(n + 1). La suite converge vers 3. Quel est le plus petit rang N tel que, pour tout n ≥ N, |uₙ − 3| < 0,01 ?",
+      "prompt": "On pose uₙ = n(4 + 2(−1)ⁿ) pour tout entier naturel n. Quel est le plus petit rang N tel que uₙ > 500 pour tout n ≥ N ?",
       "answerKey": {
-        "value": 500
+        "value": 250
       },
-      "explanation": "uₙ − 3 = 5/(n + 1). La condition 5/(n + 1) < 0,01 équivaut à n + 1 > 500, soit n > 499. Le plus petit rang est 500.",
+      "explanation": "Si n est pair, uₙ = 6n ; si n est impair, uₙ = 2n. Pour n impair, il faut 2n > 500, donc n ≥ 251, et u₂₄₉ = 498 ne convient pas. À partir de 250, tout convient : u₂₅₀ = 1500, u₂₅₁ = 502. Donc N = 250. Le piège est de s'arrêter à u₈₄ = 504, le premier terme qui dépasse 500 : u₈₅ = 170.",
       "difficulty": 3
     },
     {
@@ -76,11 +76,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "u₀ = 10 et uₙ₊₁ = 0,4uₙ + 9. La suite converge vers un réel L. Quel est le plus petit entier n tel que |uₙ − L| < 0,01 ?",
+      "prompt": "On pose a₀ = 2, a₁ = 11 et, pour tout entier naturel n, aₙ₊₂ = (aₙ + aₙ₊₁)/2. En étudiant la suite xₙ = aₙ₊₁ − aₙ, trouve la limite de (aₙ).",
       "answerKey": {
-        "value": 7
+        "value": 8
       },
-      "explanation": "L = 15 vérifie L = 0,4L + 9, et uₙ − 15 = −5 × 0,4ⁿ. Il faut 0,4ⁿ < 0,002 : 0,4⁶ = 0,004096 est trop grand, 0,4⁷ ≈ 0,0016 convient : le plus petit entier est n = 7.",
+      "explanation": "xₙ₊₁ = aₙ₊₂ − aₙ₊₁ = (aₙ − aₙ₊₁)/2 = −xₙ/2 : (xₙ) est géométrique de raison −1/2, avec x₀ = 9. En additionnant, aₙ − a₀ = x₀ + x₁ + … + xₙ₋₁ = 9 × (1 − (−1/2)ⁿ)/(3/2) = 6(1 − (−1/2)ⁿ), qui tend vers 6. La limite est 2 + 6 = 8.",
       "difficulty": 3
     },
     {

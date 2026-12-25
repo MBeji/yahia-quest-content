@@ -53,7 +53,7 @@ Tu sais déjà calculer des limites de fonctions en +∞. Une suite uₙ = f(n) 
 Ces limites peuvent-elles resservir ?
 
 ::: propriete
-**Limite de f(n)** — Soit f définie sur [0, +∞[ et uₙ = f(n). Si la limite de f en +∞ est égale à un réel a, alors lim uₙ = a. De même, si f tend vers +∞ (ou −∞) en +∞, alors (uₙ) tend vers +∞ (ou −∞).
+**Limite de f(n)** — Soit f définie sur [0, +∞[ et uₙ = f(n). Si la limite de f en +∞ est égale à un réel a, alors lim uₙ = a. De même, si f tend vers +∞ (ou −∞) en +∞, alors (uₙ) tend vers +∞ (ou −∞). Le résultat reste vrai si f est définie seulement sur ]0, +∞[ ou sur un intervalle [p, +∞[.
 :::
 
 ::: exemple Une fraction rationnelle
@@ -132,7 +132,7 @@ zₙ = (3 − 1/n)/(2 + 1/√n) pour n ≥ 1.
 
 :::
 
-> ⚠️ Piège classique : garder une inégalité stricte à la limite. 1/n > 0 pour tout n ≥ 1, et pourtant lim 1/n = 0.
+> ⚠️ Piège classique : croire qu'une suite strictement positive a une limite non nulle. 1/n > 0 pour tout n ≥ 1, et pourtant lim 1/n = 0.
 
 ::: retenir
 Limites finies : on ajoute, on multiplie, on inverse (limite non nulle).
@@ -203,6 +203,8 @@ Que fait leur somme ?
 | −∞ | −∞ | −∞ | +∞ |
 | +∞ | −∞ | (pas de règle) | −∞ |
 
+Pour la somme, L′ = 0 convient aussi : si vₙ tend vers 0, uₙ + vₙ a la même limite infinie que uₙ. Avec −∞ à la place de +∞ dans la deuxième ligne, la somme tend vers −∞ et le produit suit la règle des signes.
+
 :::
 
 Quand le tableau ne conclut pas, on transforme l'expression, souvent en mettant en facteur le terme dominant.
@@ -243,7 +245,7 @@ Que devient qⁿ selon le nombre q ?
 Pour q > 1, on écrit q = 1 + a avec a > 0. L'inégalité (1 + a)ⁿ ≥ 1 + na et la comparaison donnent +∞.
 
 ::: figure Les carrés de 1,3ⁿ montent de plus en plus vite ; les ronds de 0,7ⁿ descendent vers 0
-<svg viewBox="0 0 340 195"><title>Points des suites 1,3 puissance n et 0,7 puissance n pour n de 0 à 8</title><line x1="28" y1="170" x2="330" y2="170" stroke="#0f172a" stroke-width="1.4"/><line x1="40" y1="180" x2="40" y2="12" stroke="#0f172a" stroke-width="1.4"/><rect x="36.5" y="148.5" width="7" height="7" fill="#b45309"/><circle cx="40" cy="152" r="3.6" fill="#0f6e56"/><rect x="70.5" y="143.1" width="7" height="7" fill="#b45309"/><circle cx="74" cy="157.4" r="3.6" fill="#0f6e56"/><rect x="104.5" y="136.1" width="7" height="7" fill="#b45309"/><circle cx="108" cy="161.2" r="3.6" fill="#0f6e56"/><rect x="138.5" y="127" width="7" height="7" fill="#b45309"/><circle cx="142" cy="163.8" r="3.6" fill="#0f6e56"/><rect x="172.5" y="115.1" width="7" height="7" fill="#b45309"/><circle cx="176" cy="165.7" r="3.6" fill="#0f6e56"/><rect x="206.5" y="99.7" width="7" height="7" fill="#b45309"/><circle cx="210" cy="167" r="3.6" fill="#0f6e56"/><rect x="240.5" y="79.6" width="7" height="7" fill="#b45309"/><circle cx="244" cy="167.9" r="3.6" fill="#0f6e56"/><rect x="274.5" y="53.6" width="7" height="7" fill="#b45309"/><circle cx="278" cy="168.5" r="3.6" fill="#0f6e56"/><rect x="308.5" y="19.7" width="7" height="7" fill="#b45309"/><circle cx="312" cy="169" r="3.6" fill="#0f6e56"/><text x="40" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">0</text><text x="176" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">4</text><text x="312" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">8</text><line x1="37" y1="26" x2="43" y2="26" stroke="#0f172a" stroke-width="1.4"/><text x="33" y="30" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">8</text><text x="270" y="40" text-anchor="end" font-size="12" font-weight="700" fill="#b45309">1,3ⁿ (carrés)</text><text x="300" y="148" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">0,7ⁿ (ronds)</text></svg>
+<svg viewBox="0 0 340 195"><title>Points des suites 1,3 puissance n et 0,7 puissance n pour n de 0 à 8</title><line x1="28" y1="170" x2="330" y2="170" stroke="#0f172a" stroke-width="1.4"/><line x1="40" y1="174" x2="40" y2="12" stroke="#0f172a" stroke-width="1.4"/><rect x="36.5" y="148.5" width="7" height="7" fill="#b45309"/><circle cx="40" cy="152" r="3.6" fill="#0f6e56"/><rect x="70.5" y="143.1" width="7" height="7" fill="#b45309"/><circle cx="74" cy="157.4" r="3.6" fill="#0f6e56"/><rect x="104.5" y="136.1" width="7" height="7" fill="#b45309"/><circle cx="108" cy="161.2" r="3.6" fill="#0f6e56"/><rect x="138.5" y="127" width="7" height="7" fill="#b45309"/><circle cx="142" cy="163.8" r="3.6" fill="#0f6e56"/><rect x="172.5" y="115.1" width="7" height="7" fill="#b45309"/><circle cx="176" cy="165.7" r="3.6" fill="#0f6e56"/><rect x="206.5" y="99.7" width="7" height="7" fill="#b45309"/><circle cx="210" cy="167" r="3.6" fill="#0f6e56"/><rect x="240.5" y="79.6" width="7" height="7" fill="#b45309"/><circle cx="244" cy="167.9" r="3.6" fill="#0f6e56"/><rect x="274.5" y="53.6" width="7" height="7" fill="#b45309"/><circle cx="278" cy="168.5" r="3.6" fill="#0f6e56"/><rect x="308.5" y="19.7" width="7" height="7" fill="#b45309"/><circle cx="312" cy="169" r="3.6" fill="#0f6e56"/><text x="40" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">0</text><text x="176" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">4</text><text x="312" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">8</text><line x1="37" y1="26" x2="43" y2="26" stroke="#0f172a" stroke-width="1.4"/><text x="33" y="30" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">8</text><text x="270" y="40" text-anchor="end" font-size="12" font-weight="700" fill="#b45309">1,3ⁿ (carrés)</text><text x="300" y="148" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">0,7ⁿ (ronds)</text></svg>
 :::
 
 ::: exemple Trois lectures
