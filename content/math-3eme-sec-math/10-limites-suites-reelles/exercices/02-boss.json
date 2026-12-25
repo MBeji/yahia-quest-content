@@ -1,0 +1,119 @@
+{
+  "title": "⭐⭐⭐ Boss : Seuils et preuves",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "uₙ = (3n + 8)/(n + 1). La suite converge vers 3. Quel est le plus petit rang N tel que, pour tout n ≥ N, |uₙ − 3| < 0,01 ?",
+      "answerKey": {
+        "value": 500
+      },
+      "explanation": "uₙ − 3 = 5/(n + 1). La condition 5/(n + 1) < 0,01 équivaut à n + 1 > 500, soit n > 499. Le plus petit rang est 500.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, wₙ = 1/(n(3 + 2 sin n)). Quelle réponse donne la limite avec un raisonnement correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, car n(3 + 2 sin n) ≤ 5n, qui tend vers +∞",
+          "misconceptionTag": "math.suites.comparaison-mauvais-sens"
+        },
+        {
+          "id": "b",
+          "text": "1/3, car 2 sin n devient négligeable devant 3"
+        },
+        {
+          "id": "c",
+          "text": "0, car n(3 + 2 sin n) ≥ n, qui tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "Aucune, car la suite (sin n) n'a pas de limite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3 + 2 sin n ≥ 1, donc n(3 + 2 sin n) ≥ n > 0 : ce produit tend vers +∞ par comparaison, et son inverse tend vers 0. La majoration par 5n ne prouve rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite de uₙ = (2 × 5ⁿ + 3ⁿ)/(5ⁿ⁺¹ − 4ⁿ). Réponds en nombre décimal.",
+      "answerKey": {
+        "value": 0.4
+      },
+      "explanation": "On divise par 5ⁿ : uₙ = (2 + 0,6ⁿ)/(5 − 0,8ⁿ). Les puissances tendent vers 0, donc la limite est 2/5 = 0,4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est la limite de la suite uₙ = 3ⁿ − 4ⁿ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.ana.infini-moins-infini-nul"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ = 4ⁿ(0,75ⁿ − 1). 4ⁿ tend vers +∞ et la parenthèse vers −1 : le produit tend vers −∞.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "u₀ = 10 et uₙ₊₁ = 0,4uₙ + 9. La suite converge vers un réel L. Quel est le plus petit entier n tel que |uₙ − L| < 0,01 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "L = 15 vérifie L = 0,4L + 9, et uₙ − 15 = −5 × 0,4ⁿ. Il faut 0,4ⁿ < 0,002 : 0,4⁶ = 0,004096 est trop grand, 0,4⁷ ≈ 0,0016 convient.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut prouver que uₙ = n²/2ⁿ (n ≥ 3) converge vers 0. Range les étapes dans l'ordre logique.",
+      "options": [
+        {
+          "id": "c",
+          "text": "On en déduit que, pour tout n ≥ 3, 0 < uₙ ≤ u₃ × (8/9)ⁿ⁻³"
+        },
+        {
+          "id": "a",
+          "text": "On calcule, pour n ≥ 3, uₙ₊₁/uₙ = (1 + 1/n)²/2"
+        },
+        {
+          "id": "d",
+          "text": "Comme (8/9)ⁿ⁻³ tend vers 0, la suite (uₙ) converge vers 0"
+        },
+        {
+          "id": "b",
+          "text": "On majore ce quotient : uₙ₊₁/uₙ ≤ 8/9"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le quotient se calcule, puis se majore par sa valeur en n = 3, soit (4/3)²/2 = 8/9. En multipliant ces inégalités de proche en proche, on obtient un majorant géométrique, qui tend vers 0.",
+      "difficulty": 3
+    }
+  ]
+}

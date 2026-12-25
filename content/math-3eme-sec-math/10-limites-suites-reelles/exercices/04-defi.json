@@ -1,0 +1,138 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Sommes et pièges",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour n ≥ 1, uₙ = (1 + 2 + … + n)/(n² + 3n). Quelle est la limite de (uₙ) ? Réponds en nombre décimal.",
+      "answerKey": {
+        "value": 0.5
+      },
+      "explanation": "La somme vaut n(n + 1)/2, donc uₙ = (n + 1)/(2n + 6), qui tend vers 1/2. Additionner les limites terme à terme est impossible : le nombre de termes dépend de n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, Sₙ = 1/√1 + 1/√2 + … + 1/√n. Quel raisonnement donne correctement son comportement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque terme ajouté tend vers 0, donc Sₙ converge vers 0",
+          "misconceptionTag": "math.suites.somme-jugee-par-ses-termes"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ ≥ n × 1/√n = √n, donc Sₙ tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ ≤ n et n tend vers +∞, donc Sₙ tend vers +∞",
+          "misconceptionTag": "math.suites.comparaison-mauvais-sens"
+        },
+        {
+          "id": "d",
+          "text": "Les termes ajoutés tendent vers 0, donc Sₙ est bornée et converge",
+          "misconceptionTag": "math.suites.somme-jugee-par-ses-termes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les n termes sont tous au moins égaux au dernier, 1/√n. Donc Sₙ ≥ √n, qui tend vers +∞.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour quelles valeurs de x la suite de terme général ((x − 2)/3)ⁿ est-elle convergente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −1"
+        },
+        {
+          "id": "b",
+          "text": "x = 0"
+        },
+        {
+          "id": "c",
+          "text": "x = 4"
+        },
+        {
+          "id": "d",
+          "text": "x = 5"
+        },
+        {
+          "id": "e",
+          "text": "x = 6"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La raison vaut −1 ; −2/3 ; 2/3 ; 1 ; 4/3. La suite converge pour |q| < 1 (vers 0) et pour q = 1 (constante). Elle diverge pour q = −1 et q = 4/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n, uₙ > 0, et la suite uₙ/(1 + uₙ) converge vers 1. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) tend vers +∞"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) converge vers 1"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) converge vers 0"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) peut n'avoir aucune limite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1 − uₙ/(1 + uₙ) = 1/(1 + uₙ) tend vers 0, avec 1 + uₙ > 0. Donc 1 + uₙ tend vers +∞, et uₙ aussi.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un premier carré a pour côté 6. Chaque carré suivant a pour côté les 2/3 du précédent. Aₙ est la somme des aires et Pₙ la somme des périmètres des n premiers carrés. Quelle est la limite de Aₙ/Pₙ ? Réponds en nombre décimal.",
+      "answerKey": {
+        "value": 0.9
+      },
+      "explanation": "Les aires sont géométriques de raison 4/9 : Aₙ tend vers 36/(1 − 4/9) = 324/5. Les périmètres ont pour raison 2/3 : Pₙ tend vers 24/(1/3) = 72. Le quotient tend vers 324/360 = 0,9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule la limite de vₙ = (2n + 5) × 1/(n + 1) :\n① 1/(n + 1) tend vers 0\n② 2n + 5 tend vers +∞\n③ un produit dont un facteur tend vers 0 tend vers 0\n④ donc (vₙ) converge vers 0\nQuelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ①"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ②"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ④"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ③"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand un facteur tend vers 0 et l'autre vers l'infini, aucune règle ne s'applique. Ici vₙ = (2n + 5)/(n + 1) tend vers 2.",
+      "difficulty": 3
+    }
+  ]
+}

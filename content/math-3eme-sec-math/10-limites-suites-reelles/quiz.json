@@ -1,0 +1,133 @@
+{
+  "title": "Test de compréhension ⭐ : Limites de suites réelles",
+  "questions": [
+    {
+      "prompt": "Que signifie exactement « la suite (uₙ) converge vers 5 » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il existe ε > 0 et un rang N tels que si n ≥ N, |uₙ − 5| < ε"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout ε > 0 et tout rang N, si n ≥ N alors |uₙ − 5| < ε"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout ε > 0, il existe N tel que si n ≥ N, |uₙ − 5| < ε"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout ε > 0, il existe un rang N tel que |u_N − 5| < ε"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'écart ε est choisi d'abord, aussi petit qu'on veut ; ensuite seulement on trouve un rang N, à partir duquel TOUS les termes sont à moins de ε de 5.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite (|uₙ + 3|) converge vers 0. Quelle est la limite de (uₙ) ?",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "uₙ + 3 = uₙ − (−3). La suite (|uₙ − L|) converge vers 0 si, et seulement si, (uₙ) converge vers L : ici L = −3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi ces suites définies sur ℕ, laquelle est bornée mais divergente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = cos(nπ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (−0,5)ⁿ",
+          "misconceptionTag": "math.suites.limite-puissance-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = n × (−1)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 1/(n + 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos(nπ) = (−1)ⁿ vaut tour à tour 1 et −1 : bornée, sans limite. (−0,5)ⁿ et 1/(n + 1) convergent vers 0 ; n × (−1)ⁿ n'est pas bornée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose vₙ = (−5/√30)ⁿ. Que peut-on dire de la suite (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle tend vers −∞",
+          "misconceptionTag": "math.suites.limite-puissance-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "Elle n'a pas de limite",
+          "misconceptionTag": "math.suites.limite-puissance-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "Elle converge vers −1"
+        },
+        {
+          "id": "d",
+          "text": "Elle converge vers 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "√30 > 5, donc |−5/√30| < 1 : la puissance tend vers 0, même si ses termes changent de signe.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les suites (définies sur ℕ) qui tendent vers +∞.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 1,01ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = n + 3 cos n"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (−2)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 100 × 0,99ⁿ"
+        },
+        {
+          "id": "e",
+          "text": "uₙ = n(2 + (−1)ⁿ)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "1,01 > 1 ; n + 3 cos n ≥ n − 3 ; n(2 + (−1)ⁿ) ≥ n : ces trois suites tendent vers +∞. (−2)ⁿ n'a pas de limite et 100 × 0,99ⁿ tend vers 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "(uₙ) converge vers 4 et (vₙ) converge vers −2. Calcule la limite de (3uₙ + uₙ vₙ).",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "3 × 4 + 4 × (−2) = 12 − 8 = 4.",
+      "difficulty": 1
+    }
+  ]
+}
