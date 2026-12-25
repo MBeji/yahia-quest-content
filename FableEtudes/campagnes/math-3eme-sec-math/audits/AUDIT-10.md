@@ -118,3 +118,5 @@ copie : relancer les gates. Aucune clé proposée n'est strictement la plus long
 - **Corrigé ici** : `01-pratique.json` Q3, les options commencent par « Elle » sans que l'énoncé nomme la suite ; il finit maintenant par
   « Que peut-on affirmer de la suite (uₙ) ? ».
 - **Paire signalée par `content:tranche`** (03 pratique Q4 et 10 boss Q3, 0,50) : justifiée plus haut, tâches différentes.
+- **Gates relancés après correction** : `content:check`, `content:qa:strict` et `content:figures:check` passent. `content:tranche` sort en
+  échec à cause du seul `12-probabilites`, en cours d'écriture ; rien sur le chapitre 10.

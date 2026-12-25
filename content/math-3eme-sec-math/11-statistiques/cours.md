@@ -28,7 +28,10 @@ La médiane et les quartiles sont donc toujours des valeurs de la série.
 
 :::
 
-> ⚠️ Piège classique : faire la demi-somme des deux valeurs centrales, ici (39 + 41)/2 = 40. Avec la définition de ce chapitre, la médiane est la valeur de rang [N/2] + 1, soit 41.
+> ⚠️ Piège classique : garder la règle de 2ᵉ année. Pour N pair, tu prenais la demi-somme des deux valeurs centrales, ici (39 + 41)/2 = 40.
+> Dans ce chapitre, la définition change : la médiane est la valeur de rang [N/2] + 1, soit 41.
+
+Pour N impair, les deux règles donnent la même médiane. Les quartiles changent seulement si N est un multiple de 4 : pour N = 20, Q₁ est la 6ᵉ valeur, alors que la règle de 2ᵉ donnait la 5ᵉ.
 
 > ⚠️ Piège classique : prendre le rang [N/4] au lieu de [N/4] + 1. Pour N = 10, Q₁ est la 3ᵉ valeur, pas la 2ᵉ.
 
@@ -114,6 +117,8 @@ Pour des classes, on prend pour xᵢ le centre de chaque classe.
 
 :::
 
+À chaque paramètre de position correspond un paramètre de dispersion. Le mode, valeur la plus fréquente, va avec l'étendue, écart entre la plus grande et la plus petite valeur. La médiane et les quartiles vont avec l'écart interquartile, la moyenne avec la variance et l'écart type.
+
 > ⚠️ Piège classique : annoncer la variance comme écart type. L'écart type est la racine carrée de la variance, et il a la même unité que les valeurs.
 
 ::: retenir
@@ -156,12 +161,12 @@ Ajouter b décale la série : la dispersion ne change pas. Pour a > 0, l'écart 
 Les positions suivent ax + b. L'écart type est multiplié par |a|, sans ajout de b.
 :::
 
-::: verifie À toi : des notes doublées
-Une série de notes sur 10 a pour moyenne 6 et pour écart type 1,5. On double chaque note. Que deviennent ces deux nombres ?
+::: verifie À toi : un coefficient négatif
+Une série a pour moyenne 6 et pour écart type 1,5. On remplace chaque valeur x par y = −2x + 20. Que deviennent ces deux nombres ?
 
 ---
 
-La moyenne devient 12 et l'écart type 3.
+La moyenne devient −2 × 6 + 20 = 8 et l'écart type |−2| × 1,5 = 3.
 :::
 
 ## 🔔 La distribution normale
@@ -287,6 +292,7 @@ Peut-on prévoir Y quand on connaît X ?
 ::: definition
 On obtient une **série double** (X, Y) quand les deux caractères sont observés en même temps sur une même population.
 La **distribution marginale** de X est la distribution des seules valeurs de X ; celle de Y se définit de même. Dans un tableau à double entrée, on les lit avec les totaux.
+Par exemple, 60 élèves sont classés selon leur club et leur transport. Échecs : 8 à pied, 12 en bus. Théâtre : 15 à pied, 25 en bus. La distribution marginale du transport est : 23 à pied, 37 en bus.
 Le **nuage de points** est l'ensemble des points M(x, y), et le **point moyen** est G(X̄, Ȳ).
 :::
 

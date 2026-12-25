@@ -1,0 +1,165 @@
+{
+  "title": "⭐⭐ Révision : Contraires, arbres, tirages",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans un village, on interroge un habitant au hasard. La probabilité qu'il cultive des oliviers est 0,45, des figuiers 0,35, et aucun des deux 0,25. Quelle est la probabilité qu'il cultive les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,55"
+        },
+        {
+          "id": "b",
+          "text": "0,80",
+          "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+        },
+        {
+          "id": "c",
+          "text": "0,05"
+        },
+        {
+          "id": "d",
+          "text": "0,16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La probabilité de cultiver au moins l'un des deux est 1 − 0,25 = 0,75. Donc 0,75 = 0,45 + 0,35 − p(les deux), et p(les deux) = 0,05.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois réveils indépendants sonnent à l'heure avec les probabilités 0,9 ; 0,8 et 0,7. Quelle est la probabilité qu'au moins un sonne à l'heure ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.994
+      },
+      "explanation": "Le contraire est « aucun ne sonne » : 0,1 × 0,2 × 0,3 = 0,006. La probabilité cherchée est 1 − 0,006 = 0,994.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient 2 boules blanches et 3 noires. On tire deux fois une boule, en remettant la première. Quelle est la probabilité d'obtenir deux boules de même couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13/25"
+        },
+        {
+          "id": "b",
+          "text": "2/5",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "9/25",
+          "misconceptionTag": "math.prob.un-seul-chemin-compte"
+        },
+        {
+          "id": "d",
+          "text": "6/25"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux chemins favorables : deux blanches (2/5)² = 4/25 et deux noires (3/5)² = 9/25. Au total 13/25.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "On lance deux dés cubiques équilibrés, un rouge et un vert. Associe à chaque événement sa probabilité.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La somme vaut 4"
+        },
+        {
+          "id": "l2",
+          "text": "Les deux chiffres sont égaux"
+        },
+        {
+          "id": "l3",
+          "text": "Au moins un des dés montre 5"
+        },
+        {
+          "id": "l4",
+          "text": "Le produit est impair"
+        },
+        {
+          "id": "r1",
+          "text": "11/36"
+        },
+        {
+          "id": "r2",
+          "text": "1/4"
+        },
+        {
+          "id": "r3",
+          "text": "1/12"
+        },
+        {
+          "id": "r4",
+          "text": "1/6"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Sur 36 couples : somme 4, 3 couples (1/12) ; chiffres égaux, 6 couples (1/6) ; au moins un 5, 36 − 25 = 11 couples ; produit impair, 3 × 3 = 9 couples (1/4).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quatre amis choisissent chacun, au hasard et indépendamment, un jour parmi les 7 de la semaine. Quelle est la probabilité qu'au moins deux d'entre eux choisissent le même jour ? Arrondis à 10⁻³ près.",
+      "answerKey": {
+        "value": 0.65,
+        "tolerance": 0.001
+      },
+      "explanation": "Il y a 7⁴ = 2401 choix. Les jours tous différents : 7 × 6 × 5 × 4 = 840. La probabilité est 1 − 840/2401 = 1561/2401, soit 0,650.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient 8 billets dont 3 gagnants. Ali en prend un puis Mona en prend un autre, sans que le premier soit remis. On ignore ce qu'a obtenu Ali. Quelle est la probabilité que Mona gagne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15/56",
+          "misconceptionTag": "math.prob.un-seul-chemin-compte"
+        },
+        {
+          "id": "b",
+          "text": "3/8"
+        },
+        {
+          "id": "c",
+          "text": "2/7"
+        },
+        {
+          "id": "d",
+          "text": "3/7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux chemins : Ali gagne puis Mona, 3/8 × 2/7 = 6/56 ; Ali perd puis Mona gagne, 5/8 × 3/7 = 15/56. Total 21/56 = 3/8.",
+      "difficulty": 2
+    }
+  ]
+}

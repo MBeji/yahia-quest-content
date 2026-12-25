@@ -1,0 +1,121 @@
+{
+  "title": "⭐ Exercice : Premières chances",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un sac contient 8 billes indiscernables au toucher : 3 jaunes et 5 violettes. On en tire une au hasard. Quelle est la probabilité qu'elle soit violette ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.625
+      },
+      "explanation": "Les 8 billes ont la même chance d'être tirées et 5 sont violettes : la probabilité est 5/8 = 0,625.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance un dé cubique dont les faces sont numérotées de 1 à 6. Lequel de ces événements est incompatible avec « obtenir un nombre pair » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obtenir un multiple de 3"
+        },
+        {
+          "id": "b",
+          "text": "Obtenir 1 ou 5"
+        },
+        {
+          "id": "c",
+          "text": "Obtenir un nombre premier"
+        },
+        {
+          "id": "d",
+          "text": "Obtenir au moins 5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il ne faut aucune issue commune avec {2, 4, 6}. L'ensemble {1, 5} convient. Les multiples de 3 et « au moins 5 » contiennent 6 ; les nombres premiers contiennent 2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux lampes indépendantes éclairent un couloir. Chacune s'allume avec la probabilité 0,9. Quelle est la probabilité que les deux s'allument ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.81
+      },
+      "explanation": "Les deux événements sont indépendants : on multiplie, 0,9 × 0,9 = 0,81.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans laquelle de ces expériences les deux épreuves successives sont-elles dépendantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tirer deux cartes en remettant la première",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Lancer deux fois de suite le même dé"
+        },
+        {
+          "id": "c",
+          "text": "Tirer deux cartes sans remettre la première"
+        },
+        {
+          "id": "d",
+          "text": "Lancer une pièce puis un dé cubique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sans remise, la première carte manque au second tirage : le résultat du premier change les chances du second. Dans les trois autres cas, la seconde épreuve se déroule dans les mêmes conditions.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On tire au sort une équipe de 2 élèves parmi 8 ; Leïla est l'une des 8. Il y a C₈² = 28 équipes possibles. Quelle est la probabilité que Leïla soit dans l'équipe ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.25
+      },
+      "explanation": "Les équipes avec Leïla se forment en choisissant son partenaire parmi les 7 autres élèves : il y en a 7. La probabilité est 7/28 = 0,25.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On lance deux fois de suite une pièce équilibrée. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'univers compte 4 issues"
+        },
+        {
+          "id": "b",
+          "text": "La probabilité de deux piles est 1/4"
+        },
+        {
+          "id": "c",
+          "text": "La probabilité d'une pile et d'une face est 1/3"
+        },
+        {
+          "id": "d",
+          "text": "La probabilité d'au moins une pile est 3/4"
+        },
+        {
+          "id": "e",
+          "text": "La probabilité d'au moins une pile est 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les issues PP, PF, FP, FF sont équiprobables. Deux piles : 1/4. Une pile et une face : PF et FP, soit 1/2. Au moins une pile : 3 issues sur 4.",
+      "difficulty": 1
+    }
+  ]
+}
