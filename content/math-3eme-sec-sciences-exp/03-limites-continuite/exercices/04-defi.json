@@ -91,11 +91,12 @@
       "difficulty": 3
     },
     {
-      "prompt": "Que vaut la limite en 1 de la fonction suivante ?\nf(x) = 1/(x − 1) − 2/(x² − 1)",
+      "prompt": "Que vaut la limite en 1 de la fonction suivante ?\nf(x) = (1 − 2/(x + 1))/(x − 1)",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
         },
         {
           "id": "b",
@@ -112,7 +113,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Aucun des deux termes n’a de limite finie en 1 : on les réunit avant de conclure. f(x) = (x + 1 − 2)/(x² − 1) = (x − 1)/((x − 1)(x + 1)) = 1/(x + 1) pour x ≠ 1 et x ≠ −1. La limite vaut 1/2 ✓. La valeur 0 soustrait deux « limites » qui n’existent pas, −1/2 se trompe de signe et 1 simplifie « 0 sur 0 » en 1.",
+      "explanation": "Le haut et le bas tendent vers 0 : on réduit d’abord le numérateur. 1 − 2/(x + 1) = (x + 1 − 2)/(x + 1) = (x − 1)/(x + 1). Pour x ≠ 1 et x ≠ −1, f(x) = 1/(x + 1), fonction continue en 1 : la limite vaut 1/2 ✓. La valeur 0 ne lit que le numérateur, −1/2 se trompe de signe en réduisant et 1 simplifie « 0 sur 0 » en 1.",
       "difficulty": 3
     },
     {

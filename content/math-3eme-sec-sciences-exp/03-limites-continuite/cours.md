@@ -156,7 +156,7 @@ Soit f définie sur I, sauf peut-être en a, et g définie sur I. Si g est **con
 
 ::: exemple Multiplier par le conjugué
 
-1. Pour q(x) = (√(x + 3) − 2)/(x − 1), on multiplie haut et bas par √(x + 3) + 2 : la racine du haut disparaît.
+1. Pour q(x) = (√(x + 3) − 2)/(x − 1), on multiplie haut et bas par √(x + 3) + 2, le **conjugué** de √(x + 3) − 2 (même écriture, signe du milieu changé) : la racine du haut disparaît.
 2. Le numérateur devient x + 3 − 4 = x − 1 ; pour x ≠ 1, q(x) = 1/(√(x + 3) + 2).
 3. Cette fonction est continue en 1 : la limite vaut 1/4.
 
@@ -167,7 +167,7 @@ Soit f définie sur I, sauf peut-être en a, et g définie sur I. Si g est **con
 :::
 
 ::: methode
-Factorise par x − a, ou multiplie par le conjugué ; remplace √((x − a)²) par |x − a|. Simplifie pour x ≠ a, puis prends la valeur en a. Cas limite : s’il reste une valeur absolue qui change de signe en a, étudie chaque côté.
+Factorise par x − a, ou multiplie par le conjugué ; remplace √((x − a)²) par |x − a|. Simplifie pour x ≠ a, puis prends la valeur en a. Cas limite : s’il reste une valeur absolue dont le contenu change de signe en a, étudie chaque côté.
 :::
 
 ::: verifie À toi : une différence de carrés
@@ -317,7 +317,7 @@ f positive autour de a, de limite L en a : L ≥ 0 et lim a √f = √L.
 
 ## ↔️ Limite à droite, limite à gauche
 
-La fonction h vaut x + 1 avant 2 et x + 2 après 2.
+La fonction k vaut x + 1 avant 2 et x + 2 après 2.
 Vers quoi tend-elle en 2 ? La réponse dépend-elle du côté ?
 
 ::: definition
@@ -387,7 +387,7 @@ Soit u(x) = x + 1 si x < 1 et u(x) = 2x + p si x ≥ 1.
 Quelle valeur de p évite le saut en 1 ?
 
 ::: propriete
-f est continue à droite en a si et seulement si lim x→a⁺ f(x) = f(a) ; continue à gauche en a si et seulement si lim x→a⁻ f(x) = f(a). Sur un intervalle ouvert autour de a, f est continue en a si elle l’est des deux côtés.
+f est continue à droite en a si et seulement si lim x→a⁺ f(x) = f(a) ; continue à gauche en a si et seulement si lim x→a⁻ f(x) = f(a). Sur un intervalle ouvert autour de a, f est continue en a si et seulement si elle l’est à droite et à gauche.
 :::
 
 ::: figure Avec p = 2, le point plein (1 ; 4) et l’extrémité de gauche, à la hauteur 2, ne se touchent pas
