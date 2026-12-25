@@ -4,6 +4,8 @@
 
 En deuxième année, tu as étudié les suites arithmétiques et géométriques. Ce chapitre étudie des suites quelconques : leurs points, leur sens de variation, leurs bornes et les suites définies de proche en proche.
 
+Rappel de deuxième année : si (uₙ) est arithmétique de raison r, uₙ₊₁ = uₙ + r et uₙ = u₀ + nr. La somme de termes consécutifs vaut (nombre de termes) × (premier + dernier)/2.
+
 ## 🏷️ Définir une suite
 
 Une association compte ses adhérents chaque année. On obtient un nombre pour l'année 0, un pour l'année 1, un pour l'année 2.
@@ -16,7 +18,7 @@ Comment décrire toute cette liste avec une seule notation ?
 ::: exemple Premier rang et termes de uₙ = √(n − 3)/(n − 5)
 
 1. La racine exige n ≥ 3 et le dénominateur exige n ≠ 5.
-2. À partir d'un certain rang sans interruption : la suite est définie pour n ≥ 6.
+2. Pour n = 5, le terme n'existe pas. La suite est donc définie à partir du rang 6.
 3. Son premier terme est u₆ = √3.
 4. On remplace n par n + 1 : uₙ₊₁ = √(n − 2)/(n − 4).
 
@@ -88,7 +90,6 @@ Comment décrire le sens d'une suite ?
 - Si uₙ = f(n) avec f croissante (ou décroissante) sur [0, +∞[, la suite est croissante (ou décroissante).
 
 Une suite arithmétique de raison r vérifie uₙ₊₁ − uₙ = r : elle est croissante si r > 0, décroissante si r < 0, constante si r = 0.
-Rappel de deuxième année : la somme de termes consécutifs d'une suite arithmétique vaut (nombre de termes) × (premier + dernier)/2.
 :::
 
 ::: exemple Deux méthodes
@@ -123,7 +124,7 @@ Comment le dire pour une suite ?
 **Bornes** — Soit (uₙ) définie pour n ≥ p. Elle est **majorée** s'il existe un réel M tel que uₙ ≤ M pour tout n ≥ p. Elle est **minorée** s'il existe un réel m tel que uₙ ≥ m pour tout n ≥ p. Elle est **bornée** si elle est majorée et minorée.
 :::
 
-La définition imprimée dans le manuel, pour « minorée », contient une coquille : il faut bien lire uₙ ≥ m.
+Si tu as le manuel : page 161, la définition de « minorée » est imprimée avec uₙ ≤ m. C'est une coquille, il faut lire uₙ ≥ m.
 
 ::: propriete
 **Avec une fonction** — Si uₙ = f(n) et si f est majorée (ou minorée) sur [0, +∞[, alors (uₙ) est majorée (ou minorée).
@@ -158,7 +159,7 @@ Une somme placée à intérêts augmente, un médicament dans le sang diminue.
 Que décide la raison ?
 
 ::: propriete
-**Rappel de deuxième année** — Si (uₙ) est géométrique de raison q et de premier terme u₀, alors uₙ = u₀ × qⁿ. Si q ≠ 1, u₀ + u₁ + … + uₙ = u₀ × (1 − qⁿ⁺¹)/(1 − q).
+**Rappel de deuxième année** — Si uₙ₊₁ = q × uₙ pour tout n, (uₙ) est géométrique de raison q et uₙ = u₀ × qⁿ. Si q ≠ 1, u₀ + u₁ + … + uₙ = u₀ × (1 − qⁿ⁺¹)/(1 − q).
 :::
 
 ::: propriete
@@ -198,30 +199,30 @@ Chaque terme se calcule à partir du précédent.
 Comment voir ces termes sans tout calculer ?
 
 ::: definition
-**Suite récurrente** — Elle est donnée par son premier terme et une relation uₙ₊₁ = f(uₙ).
+**Suite récurrente** — Elle est donnée par son premier terme et une relation uₙ₊₁ = f(uₙ). La relation peut aussi contenir n, par exemple uₙ₊₁ = uₙ + n.
 :::
 
 ::: propriete
 **Construction avec la droite y = x** — On place u₀ sur l'axe des abscisses. On monte jusqu'à la courbe de f : l'ordonnée est u₁. On va horizontalement jusqu'à la droite y = x, puis on lit u₁ en abscisse. On recommence.
 :::
 
-::: figure L'escalier construit u₁ et u₂ à partir de u₀ = 1, avec f(x) = x/2 + 3
-<svg viewBox="0 0 302 288"><title>Construction en escalier des premiers termes avec la courbe de f et la droite y = x, à partir de u₀</title><line x1="68" y1="260" x2="68" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="102" y1="260" x2="102" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="136" y1="260" x2="136" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="170" y1="260" x2="170" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="204" y1="260" x2="204" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="238" y1="260" x2="238" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="272" y1="260" x2="272" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="226" x2="272" y2="226" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="192" x2="272" y2="192" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="158" x2="272" y2="158" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="124" x2="272" y2="124" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="90" x2="272" y2="90" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="56" x2="272" y2="56" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="22" x2="272" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="260" x2="283.9" y2="260" stroke="#0f172a" stroke-width="1.4"/><line x1="34" y1="260" x2="34" y2="10.1" stroke="#0f172a" stroke-width="1.4"/><text x="27" y="275" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a">O</text><text x="290" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">x</text><text x="44" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">y</text><line x1="34" y1="260" x2="272" y2="22" stroke="#94a3b8" stroke-width="1.8"/><polyline points="34,158 272,39.0" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round"/><polyline points="68,260 68,141.0 153.0,141.0 153.0,98.5 195.5,98.5 195.5,77.2 216.8,77.2" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round"/><line x1="68" y1="260" x2="68" y2="260" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="68" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₀</text><line x1="153.0" y1="260" x2="153.0" y2="141.0" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="153.0" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₁</text><line x1="195.5" y1="260" x2="195.5" y2="98.5" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="195.5" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₂</text><text x="243.1" y="83.2" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">y = x</text><text x="78.2" y="101.9" text-anchor="start" font-size="11" font-weight="700" fill="#0f6e56">y = f(x)</text></svg>
+::: figure L'escalier construit u₁ et u₂ à partir de u₀ = 1, avec f(x) = x/2 + 2
+<svg viewBox="0 0 294 280"><title>Construction en escalier des premiers termes avec la courbe de f et la droite y = x, à partir de u₀</title><line x1="80" y1="252" x2="80" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="126" y1="252" x2="126" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="172" y1="252" x2="172" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="218" y1="252" x2="218" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="264" y1="252" x2="264" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="206" x2="264" y2="206" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="160" x2="264" y2="160" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="114" x2="264" y2="114" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="68" x2="264" y2="68" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="22" x2="264" y2="22" stroke="#e2e8f0" stroke-width="1"/><line x1="34" y1="252" x2="280.1" y2="252" stroke="#0f172a" stroke-width="1.4"/><line x1="34" y1="252" x2="34" y2="5.9" stroke="#0f172a" stroke-width="1.4"/><text x="27" y="267" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a">O</text><text x="282" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">x</text><text x="44" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">y</text><line x1="34" y1="252" x2="264" y2="22" stroke="#94a3b8" stroke-width="1.8"/><polyline points="34,160 264,45.0" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round"/><polyline points="80,252 80,137.0 149.0,137.0 149.0,102.5 183.5,102.5 183.5,85.2 200.8,85.2" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round"/><line x1="80" y1="252" x2="80" y2="252" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="80" y="267" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₀</text><line x1="149.0" y1="252" x2="149.0" y2="137.0" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="149.0" y="267" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₁</text><line x1="183.5" y1="252" x2="183.5" y2="102.5" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3"/><text x="183.5" y="267" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">u₂</text><text x="241.0" y="72.6" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">y = x</text><text x="82.3" y="107.1" text-anchor="start" font-size="11" font-weight="700" fill="#0f6e56">y = f(x)</text></svg>
 :::
 
-::: exemple Prouver une propriété pour tout n : u₀ = 1, uₙ₊₁ = uₙ/2 + 3
+::: exemple Prouver une propriété pour tout n : u₀ = 1, uₙ₊₁ = uₙ/2 + 2
 
-1. Au départ, u₀ = 1 vérifie uₙ ≤ 6.
-2. Si uₙ ≤ 6 pour un entier n, alors uₙ₊₁ ≤ 6/2 + 3 = 6.
-3. La propriété passe de chaque rang au suivant : uₙ ≤ 6 pour tout n.
-4. Alors uₙ₊₁ − uₙ = 3 − uₙ/2 ≥ 0 : la suite est croissante.
+1. Au départ, u₀ = 1 vérifie uₙ ≤ 4.
+2. Si uₙ ≤ 6 pour un entier n, alors uₙ₊₁ ≤ 4/2 + 2 = 4.
+3. La propriété passe de chaque rang au suivant : uₙ ≤ 4 pour tout n.
+4. Alors uₙ₊₁ − uₙ = 2 − uₙ/2 ≥ 0 : la suite est croissante.
 
 :::
 
 > ⚠️ Piège classique : remplacer n au lieu de uₙ. Dans uₙ₊₁ = f(uₙ), la fonction s'applique au terme précédent, pas au rang.
 
 ::: retenir
-Vraie au premier rang et transmise d'un rang au suivant : la propriété est vraie pour tout n.
+Suite récurrente : chaque terme se calcule à partir du précédent. Pour prouver une propriété, vérifie le premier terme, puis le passage d'un terme au suivant.
 :::
 
 ::: verifie À toi : rester positif

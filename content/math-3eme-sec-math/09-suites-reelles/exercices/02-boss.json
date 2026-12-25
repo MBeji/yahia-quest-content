@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "On pose uₙ = (4n + 1)/(n + 3) pour tout entier naturel n. Quel est le plus petit entier n₀ tel que uₙ > 3,99 pour tout n ≥ n₀ ?",
+      "prompt": "On pose uₙ = (3n + a)/(n + 2) pour tout entier naturel n, où a est un entier. Quelle est la plus grande valeur de a pour laquelle la suite (uₙ) est croissante ?",
       "answerKey": {
-        "value": 1098
+        "value": 6
       },
-      "explanation": "uₙ = 4 − 11/(n + 3), donc la suite est croissante. uₙ > 3,99 équivaut à 11/(n + 3) < 0,01, soit n + 3 > 1100, donc n > 1097 : n₀ = 1098.",
+      "explanation": "uₙ₊₁ − uₙ = (6 − a)/((n + 2)(n + 3)). Le dénominateur est positif, donc la suite est croissante si a ≤ 6. Pour a = 6, elle est constante, donc croissante au sens de la définition. La plus grande valeur est 6.",
       "difficulty": 3
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Sous la courbe de f(x) = 4 − x², sur [0, 2], on découpe [0, 2] en n intervalles de même longueur. sₙ est la somme des aires des rectangles sous la courbe, Sₙ celle des rectangles qui la dépassent, et l'aire A vérifie sₙ ≤ A ≤ Sₙ. Quel est le plus petit n tel que Sₙ − sₙ ≤ 0,01 ?",
+      "prompt": "Soit f(x) = 4 − x², décroissante sur [0, 2]. On découpe [0, 2] en n intervalles de longueur 2/n. Sur chacun, on construit deux rectangles : leurs hauteurs sont les valeurs de f aux deux bouts de l'intervalle. sₙ est la somme des aires des petits rectangles, Sₙ celle des grands, et l'aire A sous la courbe vérifie sₙ ≤ A ≤ Sₙ. Quel est le plus petit n tel que Sₙ − sₙ ≤ 0,01 ?",
       "answerKey": {
         "value": 800
       },
@@ -81,7 +81,7 @@
           "d"
         ]
       },
-      "explanation": "Une suite géométrique de raison q telle que |q| ≤ 1 est bornée. Ici les raisons sont √3 − 2 ≈ −0,27, puis −5/6 et 2/3. En revanche √5 − 1 ≈ 1,24 et −7/5 ont une valeur absolue plus grande que 1.",
+      "explanation": "Une suite géométrique de raison q telle que |q| ≤ 1 est bornée. Ici les raisons sont √3 − 2 ≈ −0,27, puis −5/6 et 2/3 ; ajouter 4 ne change pas le fait d'être bornée. En revanche √5 − 1 ≈ 1,24 et −7/5 ont une valeur absolue plus grande que 1.",
       "difficulty": 3
     },
     {

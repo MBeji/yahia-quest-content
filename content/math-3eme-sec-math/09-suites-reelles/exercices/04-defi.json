@@ -112,12 +112,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour encadrer π, on utilise 1/rₙ < π < 1/r′ₙ, avec r′₂ₙ = (rₙ + r′ₙ)/2 et r₂ₙ = √(rₙ × r′₂ₙ). On donne r₄ = √2/4 et r′₄ = 1/4. Calcule 1/r₈, arrondi au centième.",
+      "prompt": "Un polygone régulier à n côtés a pour périmètre 2. rₙ est le rayon du cercle qui passe par ses sommets, r′ₙ celui du cercle tangent à ses côtés. On admet que 1/rₙ < π < 1/r′ₙ, r′₂ₙ = (rₙ + r′ₙ)/2 et r₂ₙ = √(rₙ × r′₂ₙ). On donne r₄ = √2/4 et r′₄ = 1/4. Parmi n = 4, 8, 16, 32, quel est le premier pour lequel 1/r′ₙ − 1/rₙ < 0,1 ?",
       "answerKey": {
-        "value": 3.06,
-        "tolerance": 0.001
+        "value": 16
       },
-      "explanation": "r′₈ = (√2/4 + 1/4)/2 ≈ 0,30178. Puis r₈ = √(r₄ × r′₈) ≈ √(0,35355 × 0,30178) ≈ 0,32664. Donc 1/r₈ ≈ 3,06.",
+      "explanation": "Pour n = 4, l'écart est 4 − 2√2 ≈ 1,17. Pour n = 8, r′₈ ≈ 0,3018 et r₈ ≈ 0,3266 : 3,314 − 3,061 ≈ 0,25. Pour n = 16, r′₁₆ ≈ 0,3142 et r₁₆ ≈ 0,3204 : 3,183 − 3,121 ≈ 0,06. Donc n = 16.",
       "difficulty": 3
     }
   ]
