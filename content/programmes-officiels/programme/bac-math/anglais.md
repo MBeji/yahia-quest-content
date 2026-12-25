@@ -8572,20 +8572,21 @@ qui porte la fiche (voir §6.5, point 4) — générable une fois `bac-lettres` 
 
 | #   | slug                                       | notion                                                            | manuel (241403) | Gén. |
 | --- | ------------------------------------------ | ----------------------------------------------------------------- | --------------- | ---- |
-| 43  | `43-arts-the-winters-tale-part-2`          | Arts Session 1 — The Winter's Tale (Part 2)                        | p.82–84         | 🟡  |
-| 44  | `44-arts-tale-end`                         | Arts Session 2 — Tale end…?                                        | p.85            | 🟡  |
-| 45  | `45-arts-later`                            | Arts Session 3 — Later                                             | p.124–127       | 🟡  |
-| 46  | `46-arts-writing-a-narrative`              | Arts Session 4 — Writing a Narrative                               | p.128           | 🟡  |
-| 47  | `47-arts-the-bards-sonnet-18`              | Arts Session 5 — The Bard's Sonnet 18 et citations de ses pièces   | p.182–183       | 🟡  |
-| 48  | `48-arts-as-you-like-it`                   | Arts Session 6 — As You Like It                                    | p.186–188       | 🟡  |
-| 49  | `49-arts-project-work-3`                   | Arts Session 7 — Project Work 3 (More on Text Structure)           | p.189–190       | 🟡  |
-| 50  | `50-arts-the-richer-the-poorer`            | Arts Session 8 — The Richer, The Poorer                            | p.235–239       | 🟡  |
-| 51  | `51-arts-a-secret-for-two`                 | Arts Session 9 — A Secret for Two                                  | p.240–244       | 🟡  |
-| 52  | `52-arts-what-a-wonderful-world`           | Arts Session 10 — What a Wonderful World!                          | p.245–247       | 🟡  |
+| 43  | `43-arts-the-winters-tale-part-2`          | Arts Session 1 — The Winter's Tale (Part 2)                        | p.82–84         | ✅  |
+| 44  | `44-arts-tale-end`                         | Arts Session 2 — Tale end…?                                        | p.85            | ✅  |
+| 45  | `45-arts-later`                            | Arts Session 3 — Later                                             | p.124–127       | ✅  |
+| 46  | `46-arts-writing-a-narrative`              | Arts Session 4 — Writing a Narrative                               | p.128           | ✅  |
+| 47  | `47-arts-the-bards-sonnet-18`              | Arts Session 5 — The Bard's Sonnet 18 et citations de ses pièces   | p.182–183       | ✅  |
+| 48  | `48-arts-as-you-like-it`                   | Arts Session 6 — As You Like It                                    | p.186–188       | ✅  |
+| 49  | `49-arts-project-work-3`                   | Arts Session 7 — Project Work 3 (More on Text Structure)           | p.189–190       | ✅  |
+| 50  | `50-arts-the-richer-the-poorer`            | Arts Session 8 — The Richer, The Poorer                            | p.235–239       | ✅  |
+| 51  | `51-arts-a-secret-for-two`                 | Arts Session 9 — A Secret for Two                                  | p.240–244       | ✅  |
+| 52  | `52-arts-what-a-wonderful-world`           | Arts Session 10 — What a Wonderful World!                          | p.245–247       | ✅  |
 
 **Totaux** — tronc commun : **42 chapitres, tous transcrits et déclarés générables**
-(`41` et `42` depuis le 2026-12-24). `bac-lettres` : **52 chapitres**, dont 42 déclarés ; ses **10 sessions Arts sont
-toutes transcrites** (les 7 premières au premier palier, les 3 dernières ici) mais non déclarées.
+(`41` et `42` depuis le 2026-12-24). `bac-lettres` : **52 chapitres** ; ses **10 sessions Arts sont
+écrites** depuis le 2026-12-25, réservées à la section Lettres par `gradeSlugs: ["bac-lettres"]`. Elles
+restent hors de `chapitresGeneration` : la fiche est portée par `bac-math`, dont le manifeste ne les connaît pas.
 
 **Hors chapitrage, volontairement** : les **ADD-ONS** ne sont pas des chapitres — ce sont des
 **référentiels transverses**, consultés par tous les chapitres. Ils appartiennent à la fiche (§2),
