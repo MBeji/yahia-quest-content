@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un générateur (24 V ; 1,0 Ω) alimente seul un moteur (f.c.é.m. 18 V ; résistance interne 2,0 Ω). Quel est le rendement du générateur, en pourcentage, à l'unité près ?",
+      "prompt": "Un générateur (24 V ; 1,0 Ω) alimente seul un moteur (f.c.é.m. 18 V ; résistance interne 2,0 Ω). Quel pourcentage de la puissance totale E·I engendrée par le générateur le moteur transforme-t-il en puissance mécanique ?",
       "answerKey": {
-        "value": 92,
-        "tolerance": 1,
+        "value": 75,
+        "tolerance": 0.5,
         "unit": "%"
       },
-      "explanation": "I = (24 − 18) / (1,0 + 2,0) = 2,0 A. La tension vaut U = 24 − 1,0 × 2,0 = 22 V, donc ρ = U / E = 22 / 24 ≈ 92 %.",
+      "explanation": "I = (24 − 18) / (1,0 + 2,0) = 2,0 A. Le générateur engendre E·I = 48 W ; il perd 1,0 × 2,0² = 4 W, et le moteur perd 2,0 × 2,0² = 8 W par effet Joule. La puissance mécanique est donc 48 − 4 − 8 = 36 W, soit E′·I = 18 × 2,0. Le rapport vaut 36 / 48 = 75 %. Le rendement du seul générateur, 22 / 24 ≈ 92 %, oublie les pertes du moteur.",
       "difficulty": 3
     },
     {
@@ -44,12 +44,12 @@
         {
           "id": "a",
           "text": "Y avant 0,50 A, puis X au-delà de 0,50 A",
-          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
         },
         {
           "id": "b",
           "text": "X avant 0,25 A, puis Y au-delà de 0,25 A",
-          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
         },
         {
           "id": "c",
@@ -94,12 +94,12 @@
         },
         {
           "id": "d",
-          "text": "environ 108 %",
+          "text": "environ 96 %",
           "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
         }
       ],
       "correctOption": "b",
-      "explanation": "La tension en charge vaut U = 12 + 0,50 × 2,0 = 13 V. La part chimique est E·I / (U·I) = 12 / 13 ≈ 92 %, les 8 % restants sont perdus en chaleur. Une part de 108 % reviendrait à retrancher r·I à E pour calculer U.",
+      "explanation": "La tension en charge vaut U = 12 + 0,50 × 2,0 = 13 V. La part chimique est E·I / (U·I) = 12 / 13 ≈ 92 % ; les 8 % restants sont perdus en chaleur. 100 % oublie cette perte, et 96 % (12 / 12,5) ajoute r à E au lieu de r·I.",
       "difficulty": 3
     }
   ]

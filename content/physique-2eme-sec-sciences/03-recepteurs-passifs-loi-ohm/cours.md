@@ -219,7 +219,7 @@ La figure le montre : quand I double, U double aussi. U et I sont proportionnell
 
 **Loi d'Ohm relative à un conducteur ohmique** : la tension U_AB aux bornes d'un conducteur ohmique est égale au produit de sa résistance R par l'intensité I_AB qui le traverse de A vers B.
 
-$$ U_{AB} = R × I_{AB} $$
+$$ U_AB = R × I_AB $$
 
 U en volt (V), R en ohm (Ω), I en ampère (A). L'**ohm** est la résistance d'un conducteur qui, soumis à une tension de 1 V, est traversé par une intensité de 1 A.
 

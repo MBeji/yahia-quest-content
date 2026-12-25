@@ -14,7 +14,7 @@
         "tolerance": 0.05,
         "unit": "A"
       },
-      "explanation": "r = |4,35 − 5,55| / (1,10 − 0,30) = 1,20 / 0,80 = 1,5 Ω. E = 5,55 + 1,5 × 0,30 = 6,0 V. Donc I_cc = E / r = 6,0 / 1,5 = 4,0 A.",
+      "explanation": "r = |4,35 − 5,55| / (1,10 − 0,30) = 1,20 / 0,80 = 1,5 Ω. E = 5,55 + 1,5 × 0,30 = 6,0 V. Donc I_cc = E / r = 6,0 / 1,5 = 4 A.",
       "difficulty": 3
     },
     {
@@ -28,7 +28,7 @@
         {
           "id": "b",
           "text": "9,0 Ω",
-          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
         },
         {
           "id": "c",
@@ -37,7 +37,7 @@
         {
           "id": "d",
           "text": "21 Ω",
-          "misconceptionTag": "phys.dip.bilan-puissances-mal-compte"
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
         }
       ],
       "correctOption": "c",
@@ -70,27 +70,27 @@
         {
           "id": "c",
           "text": "il passe d'environ 67 % à 33 %",
-          "misconceptionTag": "phys.gen.association-mal-composee"
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
         },
         {
           "id": "d",
-          "text": "il passe d'environ 33 % à 17 %",
-          "misconceptionTag": "phys.gen.rendement-mal-defini"
+          "text": "il passe d'environ 67 % à 92 %",
+          "misconceptionTag": "phys.gen.fem-association-mal-composee"
         }
       ],
       "correctOption": "a",
-      "explanation": "Seule : ρ = 1 − 1,5 × 1,0 / 4,5 ≈ 67 %. En parallèle, r = 0,75 Ω, donc ρ = 1 − 0,75 / 4,5 ≈ 83 %. 33 % et 17 % sont les parts perdues ; 33 % après association supposerait que r double.",
+      "explanation": "Seule : ρ = 1 − 1,5 × 1,0 / 4,5 ≈ 67 %. En parallèle, E reste 4,5 V et r = 0,75 Ω, donc ρ = 1 − 0,75 × 1,0 / 4,5 ≈ 83 %. 33 % supposerait que les résistances internes s'ajoutent (3,0 Ω), et 92 % que les f.é.m. s'ajoutent (9,0 V) au lieu de rester à 4,5 V.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "On charge un accumulateur (f.é.m. 6,0 V ; résistance interne 0,20 Ω) avec 2,5 A pendant 4,0 h. Quelle énergie, en kilojoule, est transformée en énergie chimique ?",
+      "prompt": "Un accumulateur (f.é.m. 6,0 V ; résistance interne 0,20 Ω) est chargé sous une tension constante de 6,5 V à ses bornes. Au bout de combien d'heures 324 kJ ont-ils été transformés en énergie chimique ?",
       "answerKey": {
-        "value": 216,
-        "tolerance": 1,
-        "unit": "kJ"
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "h"
       },
-      "explanation": "L'énergie de recharge vaut E·I·Δt avec Δt = 4,0 × 3600 = 14 400 s : 6,0 × 2,5 × 14 400 = 216 000 J = 216 kJ. Le terme r·I²·Δt part en chaleur et n'est pas stocké.",
+      "explanation": "En charge, U = E + r·I, donc I = (6,5 − 6,0) / 0,20 = 2,5 A. La puissance transformée en énergie chimique est E·I = 6,0 × 2,5 = 15 W. Δt = 324 000 / 15 = 21 600 s = 6 h. La puissance r·I² part en chaleur et n'est pas stockée.",
       "difficulty": 3
     },
     {

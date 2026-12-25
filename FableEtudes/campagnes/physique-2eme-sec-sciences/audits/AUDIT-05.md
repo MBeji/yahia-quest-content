@@ -324,3 +324,14 @@ Résumé, ligne « Électrolyseur » : « E′ = 0 et le dipôle est passif » �
 - **D2 — quiz n° 5, U < E′** : l'affirmation est juste, parce que l'énoncé dit « fonctionnement normal » et que E′ est lue à vitesse pratiquement constante. Un vrai moteur sous 6,0 V pourrait tourner plus lentement, avec une E′ plus petite. La nouvelle explication (M4) le dit.
 - **D3 — dipôle actif / récepteur actif** : cohérent avec les ch.01 et 03. Le critère 𝒫_e > 𝒫_J et celui du ch.01 (« une autre forme que la chaleur ou la lumière ») classent de même tous les appareils cités, lampe comprise. Seul le vocabulaire de l'anode soluble est à reprendre (M5).
 - **D4 — courbes du moteur** : acceptées. Le manuel n'imprime aucune valeur, la légende annonce « valeurs d'illustration », et le tracé est exact (E′ = 3,0 V, r′ = 8,0 Ω sur les deux droites).
+
+## Contre-vérification (2026-12-25)
+
+Portée : commit `c9724c2e4` et modifications non committées du chapitre 05.
+
+- **Fidélité** : `cours.md`, `chapter.json`, le quiz et les 4 exercices sont identiques à la copie corrigée de l'audit ; les 3 lignes du résumé sont conformes. Aucun écart.
+- **Clés** : 29/29 justes. Les deux questions neuves ont été recalculées : révision n° 3 (E′ = 8,0 V, ρ = 0,80, clé a) et défi n° 3 (E′ de 10 à 8,0 V, ρ de 0,83 à 0,67, clé c). Elles viennent de l'auditeur : aucun regard tiers ne les a relues.
+- **B1** : plus aucune balise `<sub>` dans le sujet ; cours du ch.05 rendu par `renderLesson` sans balise visible.
+- **Gates** : `content:check`, `content:qa:strict`, `content:figures:check` et `content:tranche --chapters 05` verts ; clé la plus longue 0/16, difficulté ≤ 3.
+
+**Verdict : 0 BLOCKER, 0 MAJOR, 0 MINOR restant. Publiable.**

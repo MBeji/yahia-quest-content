@@ -287,7 +287,7 @@ Dans un conducteur ohmique, l'énergie électrique reçue W_e se dégage **inté
 **Loi de Joule** — Dans un conducteur de résistance R parcouru durant Δt par un courant d'intensité I, l'énergie dégagée par effet Joule est proportionnelle au carré de l'intensité et à la durée du courant : E_th = R·I²·Δt.
 :::
 
-$$ E_{th} = R × I^2 × Δt = 𝒫_J × Δt = U × I × Δt = U^2 × Δt / R $$
+$$ E_th = R × I² × Δt = 𝒫_J × Δt = U × I × Δt = U² × Δt / R $$
 
 E_th en joule (J), 𝒫_J en watt (W), U en volt (V), I en ampère (A), Δt en seconde (s), R en ohm (Ω).
 

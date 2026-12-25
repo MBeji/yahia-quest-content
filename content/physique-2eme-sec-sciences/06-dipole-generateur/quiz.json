@@ -29,15 +29,15 @@
       "difficulty": 1
     },
     {
-      "prompt": "Tu veux mesurer la f.é.m. d'un générateur avec un voltmètre branché à ses bornes. Dans quel état le circuit doit-il être ?",
+      "prompt": "Tu veux mesurer la f.é.m. d'un générateur avec un voltmètre placé à ses bornes. Que faut-il brancher d'autre à ces bornes ?",
       "options": [
         {
           "id": "a",
-          "text": "aucun courant débité par le générateur"
+          "text": "rien : circuit ouvert"
         },
         {
           "id": "b",
-          "text": "une lampe qui brille à ses bornes",
+          "text": "une lampe qui brille",
           "misconceptionTag": "phys.gen.fem-lue-en-charge"
         },
         {
@@ -47,7 +47,7 @@
         },
         {
           "id": "d",
-          "text": "un fil reliant directement P et N",
+          "text": "un fil reliant P et N",
           "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
         }
       ],
@@ -56,30 +56,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un générateur de courant idéal (I₀ = 0,20 A) alimente un résistor de 20 Ω. On le remplace par un résistor de 40 Ω, sans dépasser la tension maximale. Que valent alors I et U ?",
+      "prompt": "Un générateur de courant idéal (I₀ = 0,50 A) n'est utilisable que si la tension à ses bornes reste inférieure à 24 V. À partir de quelle résistance branchée à ses bornes n'est-il plus utilisable ?",
       "options": [
         {
           "id": "a",
-          "text": "I = 0,10 A et U = 4,0 V",
-          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+          "text": "12 Ω",
+          "misconceptionTag": "phys.ohm.relation-inversee"
         },
         {
           "id": "b",
-          "text": "I = 0,20 A et U = 8,0 V"
+          "text": "48 Ω"
         },
         {
           "id": "c",
-          "text": "I = 0,20 A et U = 4,0 V",
-          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+          "text": "0,021 Ω",
+          "misconceptionTag": "phys.ohm.relation-inversee"
         },
         {
           "id": "d",
-          "text": "I = 0,40 A et U = 16 V",
+          "text": "aucune, car I₀ est imposé",
           "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le générateur de courant impose I = 0,20 A quel que soit le résistor, et U = R·I = 40 × 0,20 = 8,0 V. Passer à 0,10 A, c'est le traiter comme un générateur de tension ; 4,0 V est l'ancienne tension.",
+      "explanation": "Le générateur impose I₀ = 0,50 A, donc U = R·I₀ croît avec R. U atteint 24 V pour R = 24 / 0,50 = 48 Ω. 12 Ω multiplie 24 par 0,50 et 0,021 Ω inverse le quotient ; l'intensité est bien imposée, mais seulement tant que U reste sous sa limite.",
       "difficulty": 2
     },
     {
@@ -88,7 +88,7 @@
         {
           "id": "a",
           "text": "9,6 V",
-          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+          "misconceptionTag": "phys.gen.loi-generateur-signe"
         },
         {
           "id": "b",
@@ -110,30 +110,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Trois piles identiques (1,5 V ; 0,60 Ω) sont associées en série, le + de chacune relié au − de la suivante. Quel générateur équivalent obtient-on ?",
+      "prompt": "On associe en série, dans le même sens, des piles identiques (1,5 V ; 0,60 Ω) pour obtenir une f.é.m. de 6,0 V. Quelle est la résistance interne de l'ensemble ?",
       "options": [
         {
           "id": "a",
-          "text": "E = 4,5 V et r = 0,60 Ω",
-          "misconceptionTag": "phys.gen.association-mal-composee"
+          "text": "0,60 Ω",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
         },
         {
           "id": "b",
-          "text": "E = 1,5 V et r = 0,20 Ω",
-          "misconceptionTag": "phys.gen.association-mal-composee"
+          "text": "0,15 Ω",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
         },
         {
           "id": "c",
-          "text": "E = 4,5 V et r = 1,8 Ω"
+          "text": "2,4 Ω"
         },
         {
           "id": "d",
-          "text": "E = 1,5 V et r = 1,8 Ω",
-          "misconceptionTag": "phys.gen.association-mal-composee"
+          "text": "3,6 Ω",
+          "misconceptionTag": "phys.gen.fem-association-mal-composee"
         }
       ],
       "correctOption": "c",
-      "explanation": "En série, les f.é.m. s'ajoutent (3 × 1,5 = 4,5 V) et les résistances internes aussi (3 × 0,60 = 1,8 Ω). Une f.é.m. de 1,5 V est celle d'une association en parallèle.",
+      "explanation": "En série, les f.é.m. s'ajoutent : il faut 6,0 / 1,5 = 4 piles. Les résistances internes s'ajoutent aussi : r = 4 × 0,60 = 2,4 Ω. 0,60 Ω est celle d'une seule pile, 0,15 Ω celle de quatre piles en parallèle, et 3,6 Ω prend 6,0 pour le nombre de piles.",
       "difficulty": 2
     }
   ]

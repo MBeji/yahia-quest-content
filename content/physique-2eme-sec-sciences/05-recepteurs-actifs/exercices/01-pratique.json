@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Dans le schéma équivalent d'un moteur (moteur idéal en série avec un résistor), E′ = 8,0 V, r′ = 3,0 Ω et I = 0,40 A. Quelle est la tension aux bornes du résistor r′ seul, en V ?",
+      "prompt": "Un moteur (E′ = 8,0 V ; r′ = 3,0 Ω) en fonctionnement normal est traversé par 0,40 A. Que vaut la chute de tension dans sa résistance interne, en V ?",
       "answerKey": {
         "value": 1.2,
         "unit": "V"
       },
-      "explanation": "Le résistor obéit à U = r′·I = 3,0 × 0,40 = 1,2 V. La tension aux bornes du moteur entier serait 8,0 + 1,2 = 9,2 V.",
+      "explanation": "La chute de tension est r′·I = 3,0 × 0,40 = 1,2 V. La tension aux bornes du moteur vaut alors 8,0 + 1,2 = 9,2 V.",
       "difficulty": 1
     },
     {
@@ -29,7 +29,7 @@
         },
         {
           "id": "c",
-          "text": "Un générateur E′ en série avec un résistor r′"
+          "text": "Un moteur idéal r′ en série avec un résistor E′"
         },
         {
           "id": "d",
@@ -37,7 +37,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les tensions s'ajoutent, U = E′ + r′·I : il faut un récepteur idéal (E′) et un résistor (r′) traversés par le même courant, donc en série. E′ est une tension et r′ une résistance : on ne les additionne pas.",
+      "explanation": "Les tensions s'ajoutent, U = E′ + r′·I : le récepteur idéal et le résistor sont traversés par le même courant, donc en série. E′ est une tension, celle du moteur idéal ; r′ est la résistance du résistor : on ne peut ni les échanger ni les additionner.",
       "difficulty": 1
     },
     {
@@ -71,17 +71,17 @@
       "options": [
         {
           "id": "a",
-          "text": "X : E′ = 0 et r′ ≠ 0, c'est un récepteur actif",
+          "text": "X : E′ = 0 et r′ ≠ 0, récepteur actif",
           "misconceptionTag": "phys.joule.actif-passif-confondus"
         },
         {
           "id": "b",
-          "text": "X : r′ = 0 et E′ ≠ 0, c'est un récepteur actif",
+          "text": "X : r′ = 0 et E′ ≠ 0, récepteur actif",
           "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
         },
         {
           "id": "c",
-          "text": "X : E′ = 0 et r′ ≠ 0, c'est un dipôle passif"
+          "text": "X : E′ = 0 et r′ ≠ 0, récepteur passif"
         },
         {
           "id": "d",
@@ -108,24 +108,24 @@
       "options": [
         {
           "id": "a",
-          "text": "À augmenter r′ pour que la solution chauffe davantage"
+          "text": "Pour augmenter r′, donc chauffer davantage la solution"
         },
         {
           "id": "b",
-          "text": "À augmenter la f.c.é.m. E′ pour produire plus"
+          "text": "Pour augmenter la f.c.é.m. E′ et produire plus"
         },
         {
           "id": "c",
-          "text": "À annuler E′ pour rendre la cuve passive"
+          "text": "Pour annuler E′ et rendre la cuve passive"
         },
         {
           "id": "d",
-          "text": "À diminuer r′, donc les pertes par effet Joule"
+          "text": "Pour diminuer r′, donc les pertes par effet Joule"
         }
       ],
       "correctOption": "d",
       "explanation": "Ces choix réduisent la résistance interne r′ de l'électrolyte, donc la puissance r′·I² perdue en chaleur, pour la même intensité.",
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

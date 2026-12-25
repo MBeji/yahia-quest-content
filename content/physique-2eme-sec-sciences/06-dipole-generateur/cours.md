@@ -24,7 +24,7 @@ Un dipôle générateur a deux bornes : **P** (+) et **N** (−). La tension **U
 | ---------- | --------------------------------------- |
 | pile, batterie d'accumulateurs | chimique |
 | génératrice de bicyclette, éolienne | mécanique |
-| panneau photovoltaïque | rayonnante (solaire) |
+| panneau photovoltaïque (fait de photopiles) | rayonnante (solaire) |
 
 On distingue les générateurs à **courant continu** (pile, batterie) et à **courant alternatif** (génératrice de bicyclette, prise du secteur). La suite ne traite que du courant continu. Une pile ordinaire usée ne se recharge pas : on la confie à la récupération. Un **accumulateur**, lui, est rechargeable, car ses réactions chimiques sont réversibles : « recharger », c'est régénérer de l'énergie chimique, non entasser des charges électriques.
 
@@ -117,7 +117,7 @@ On relève la caractéristique avec le montage ci-dessous, en faisant varier l'i
 <svg viewBox="0 0 340 246"><title>Caractéristique d'une pile : partie droite MN puis partie courbe NH</title><path d="M115 30 V220" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M180 30 V220" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M245 30 V220" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M310 30 V220" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 182 H310" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 144 H310" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 106 H310" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 68 H310" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 30 H310" fill="none" stroke="#94a3b8" stroke-width="0.6"/><path d="M50 220 L326 220" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M326 220 L317.0 224.5 L317.0 215.5 Z" fill="#0f172a"/><path d="M50 220 L50 14" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M50 14 L54.5 23.0 L45.5 23.0 Z" fill="#0f172a"/><path d="M50 49.0 L180 140.2" fill="none" stroke="#0f6e56" stroke-width="2.8"/><path d="M180 140.2 Q219 167.6 245 220" fill="none" stroke="#0f6e56" stroke-width="2.8"/><path d="M180 140.2 L293.75 220" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5 4"/><circle cx="50" cy="49.0" r="3" fill="#0f172a"/><circle cx="180" cy="140.2" r="3" fill="#0f172a"/><circle cx="245" cy="220" r="3" fill="#0f172a"/><circle cx="293.75" cy="220" r="3" fill="#0f172a"/><g font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="62" y="40">M</text><text x="188" y="131">N</text><text x="255" y="212">H</text><text x="36" y="186">1</text><text x="36" y="148">2</text><text x="36" y="110">3</text><text x="36" y="72">4</text><text x="32" y="51">4,5</text><text x="115" y="236">1</text><text x="180" y="236">2</text><text x="239" y="236">I<tspan font-size="9" dy="3">max</tspan></text><text x="293.75" y="236">I<tspan font-size="9" dy="3">cc</tspan></text><text x="40" y="236">0</text><text x="318" y="208">I (A)</text><text x="78" y="20">U (V)</text></g></svg>
 :::
 
-Sur la figure, la partie **MN** est une droite partant de M, où U = E : un générateur dont on ne considère qu'une portion de droite affine est un **générateur linéaire**, caractérisé par le couple (E, r). Au-delà de N, la caractéristique n'est plus linéaire et la pile chauffe excessivement. Ordres de grandeur de r : 0,5 à 3 Ω pour une pile ordinaire, 0,01 Ω pour une batterie d'accumulateurs, de l'ordre du millième d'ohm pour une alimentation stabilisée.
+Sur la figure, la partie **MN** est une droite partant de M, où U = E : un générateur dont on ne considère qu'une portion de droite affine est un **générateur linéaire**, caractérisé par le couple (E, r). Au-delà de N, la caractéristique n'est plus linéaire et la pile chauffe excessivement. En H, la tension est nulle : ici, I_max désigne l'intensité réelle de court-circuit, et non la limite d'emploi d'un générateur idéal. Ordres de grandeur de r : 0,5 à 3 Ω pour une pile ordinaire, 0,01 Ω pour une batterie d'accumulateurs, de l'ordre du millième d'ohm pour une alimentation stabilisée.
 
 ::: exemple Exploiter la droite de la figure (valeurs d'illustration)
 1. On choisit deux points de MN : (0 A ; 4,5 V) et (2,0 A ; 2,1 V).
@@ -127,7 +127,7 @@ Sur la figure, la partie **MN** est une droite partant de M, où U = E : un gén
 :::
 
 ::: piege
-**Erreur : calculer r en divisant U par I en un seul point.** Au point N, U / I = 2,1 / 2,0 ≈ 1,05 Ω : ce n'est pas r. La droite ne passe pas par l'origine, il faut deux points et une **différence**.
+**Erreur : calculer r en divisant U par I en un seul point.** Au point N, U / I = 2,1 / 2,0 = 1,05 Ω : ce n'est pas r. La droite ne passe pas par l'origine, il faut deux points et une **différence**.
 :::
 
 ::: propriete
@@ -208,7 +208,7 @@ Pendant une durée Δt, la conservation de l'énergie s'écrit : **E·I·Δt = �
 
 ::: exemple Un générateur et un moteur (exercice du manuel)
 Un générateur (E = 12 V ; r = 5 Ω) alimente un moteur (f.c.é.m. E′ = 9 V ; résistance interne r′ = 10 Ω).
-1. Le moteur reçoit 𝒫_m = E′·I + r′·I² ; le générateur fournit 𝒫_u = E·I − r·I².
+1. Le moteur reçoit 𝒫_m = E′·I + r′·I² (E′·I devient de la puissance mécanique, r′·I² de la chaleur) ; le générateur fournit 𝒫_u = E·I − r·I².
 2. 𝒫_u = 𝒫_m, puis on divise par I : E − E′ = (r + r′)·I.
 3. I = (12 − 9) / (5 + 10) = 3 / 15 = 0,2 A.
 4. Contrôle : U = 12 − 5 × 0,2 = 11 V côté générateur, 9 + 10 × 0,2 = 11 V côté moteur.

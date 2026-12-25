@@ -65,3 +65,5 @@ Notions, nombre de questions, clé la plus longue n/N, étiquettes neuves, doute
 Toute notation employée dans une question (« // », indices, symboles) est présentée dans le cours.
 
 **Aucune balise HTML hors SVG** (`<sub>`, `<sup>`, `<br>`…) : le moteur échappe le HTML, l'élève lirait la balise. Indices chiffrés en Unicode (R₁), les autres en tiret bas (U_AB, 𝒫_e, I_max), exposants en Unicode. Contrôle : `grep -rE "</?(su[bp]|br|b|i)>" <ton dossier>` ne renvoie rien.
+
+**Pas de LaTeX non plus**, même entre `$$ … $$` : `U_{AB}`, `I^2`, `\frac` s’affichent tels quels. Écrire `U_AB`, `I²`, `U² / R`.

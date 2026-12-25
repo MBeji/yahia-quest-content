@@ -46,7 +46,7 @@ Un récepteur est actif quand sa puissance reçue U·I dépasse la puissance Jou
 On alimente un moteur avec un générateur réglable et on fait varier l'intensité, en relevant la tension à ses bornes.
 Quelle courbe obtient-on, et change-t-elle si le moteur ne peut pas tourner ?
 
-::: figure Montage d'étude : ampèremètre en série, voltmètre en dérivation entre A et B, interrupteur K ; le courant entre dans le moteur M par A
+::: figure Montage d'étude : ampèremètre en série, voltmètre en dérivation entre A et B, interrupteur K dessiné ouvert ; quand on le ferme, le courant I entre dans le moteur M par A
 <svg viewBox="0 0 340 224"><title>Montage d'étude d'un moteur : générateur réglable, interrupteur, ampèremètre en série, voltmètre en dérivation</title><path d="M50 190 V60 H320 V190 H50" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M150 60 V135 H270 V60" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="50" cy="125" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="100" cy="60" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="160" y="182" width="42" height="16" fill="#ffffff" stroke="none"/><path d="M160 190 L196 177" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="160.0" cy="190.0" r="3" fill="#0f172a"/><circle cx="202.0" cy="190.0" r="3" fill="#0f172a"/><circle cx="210" cy="60" r="20" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="210" cy="135" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="150.0" cy="60.0" r="3" fill="#0f172a"/><circle cx="270.0" cy="60.0" r="3" fill="#0f172a"/><path d="M136.0 60.0 L127.0 64.5 L127.0 55.5 Z" fill="#0f6e56"/><path d="M250 100 L170 100" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M170.0 100.0 L179.0 95.5 L179.0 104.5 Z" fill="#0f6e56"/><g font-size="12" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="50.0" y="130.0" text-anchor="middle" fill="#0f172a">G</text><text x="100.0" y="65.0" text-anchor="middle" fill="#0f172a">A</text><text x="210.0" y="65.0" text-anchor="middle" fill="#0f172a">M</text><text x="210.0" y="140.0" text-anchor="middle" fill="#0f172a">V</text><text x="150.0" y="47.0" text-anchor="middle" fill="#0f172a">A</text><text x="270.0" y="47.0" text-anchor="middle" fill="#0f172a">B</text><text x="128.0" y="82.0" text-anchor="middle" fill="#0f6e56">I</text><text x="228.0" y="94.0" text-anchor="middle" fill="#0f6e56">U<tspan font-size="9" dy="3">AB</tspan></text><text x="30.0" y="105.0" text-anchor="middle" fill="#0f172a">+</text><text x="30.0" y="152.0" text-anchor="middle" fill="#0f172a">−</text><text x="181.0" y="212.0" text-anchor="middle" fill="#0f172a">K</text></g></svg>
 :::
 
@@ -103,7 +103,7 @@ Que lit-on alors aux bornes du moteur ?
 4. La tension diminue ensuite avec la vitesse, jusqu'à s'annuler quand le disque s'arrête.
 :::
 
-Le mot « contre » vient de là : le pôle (+) du moteur est relié au pôle (+) de l'alimentation, donc la tension E′ s'oppose à celle du générateur. D'où le nom de récepteur actif pour le dipôle.
+Le mot « contre » vient de là : le pôle (+) du moteur est relié au pôle (+) de l'alimentation, donc la tension E′ s'oppose à celle du générateur.
 
 ::: piege
 **Erreur : confondre E′ avec la tension d'alimentation.** E′ est lue quand le courant est nul ; en marche, la tension aux bornes du moteur est **plus grande** que E′, car il faut en plus faire passer le courant dans les fils du moteur.
@@ -142,7 +142,7 @@ Sur la figure, la zone 1 correspond à un début de courant et la zone 2 au fonc
 3. Comme pour le moteur, E′ est donc une f.c.é.m., et l'électrolyseur un récepteur actif.
 :::
 
-**Tous les électrolyseurs ne sont pas des récepteurs actifs.** Avec une solution de sulfate de cuivre et deux électrodes en cuivre (**anode soluble**), la caractéristique est une droite passant par l'origine : E′ = 0, mais r′ ≠ 0. C'est un dipôle passif ; l'anode est rongée et la cathode reçoit la même quantité de cuivre.
+**Tous les électrolyseurs ne sont pas des récepteurs actifs.** Avec une solution de sulfate de cuivre et deux électrodes en cuivre (**anode soluble**), la caractéristique est une droite passant par l'origine : E′ = 0, mais r′ ≠ 0. C'est un **récepteur passif** ; l'anode est rongée et la cathode reçoit la même quantité de cuivre.
 
 ::: piege
 **Erreur : prendre U₀ pour la f.c.é.m.** U₀ est la tension où le dégagement gazeux commence. E′ s'obtient en prolongeant la **partie linéaire** jusqu'à l'axe des tensions : elle est plus grande que U₀.
@@ -157,7 +157,7 @@ Il est passif et E′ = 0 : il se comporte en résistor, r′ = U / I = 1,5 / 0,
 :::
 
 ::: retenir
-Électrodes inattaquables : E′ non nulle, récepteur actif ; anode soluble : E′ = 0, dipôle passif.
+Électrodes inattaquables : E′ non nulle, récepteur actif ; anode soluble : E′ = 0, récepteur passif.
 :::
 
 ## ⚖️ La loi d'Ohm d'un récepteur actif
@@ -176,7 +176,7 @@ Ainsi b = E′ (en V) et a = r′ (en Ω). Le produit r′·I_AB = U_AB − E′
 <svg viewBox="0 0 350 168"><title>Schéma équivalent d'un moteur : moteur idéal en série avec un résistor, les deux tensions s'ajoutent</title><path d="M30 90 H94" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M128 90 H190" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M260 90 H320" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="111" cy="90" r="17" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><rect x="190" y="78" width="70" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="30.0" cy="90.0" r="3" fill="#0f172a"/><circle cx="320.0" cy="90.0" r="3" fill="#0f172a"/><path d="M58.0 90.0 L49.0 94.5 L49.0 85.5 Z" fill="#0f6e56"/><path d="M132 52 L90 52" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M90.0 52.0 L99.0 47.5 L99.0 56.5 Z" fill="#0f172a"/><path d="M262 52 L188 52" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M188.0 52.0 L197.0 47.5 L197.0 56.5 Z" fill="#0f172a"/><path d="M318 142 L32 142" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M32.0 142.0 L41.0 137.5 L41.0 146.5 Z" fill="#0f6e56"/><path d="M30 90 V150 M320 90 V150" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/><g font-size="12" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="30.0" y="76.0" text-anchor="middle" fill="#0f172a">A</text><text x="320.0" y="76.0" text-anchor="middle" fill="#0f172a">B</text><text x="58.0" y="110.0" text-anchor="middle" fill="#0f6e56">I</text><text x="111.0" y="42.0" text-anchor="middle" fill="#0f172a">E′</text><text x="225.0" y="42.0" text-anchor="middle" fill="#0f172a">r′·I</text><text x="111.0" y="128.0" text-anchor="middle" fill="#0f172a">moteur idéal</text><text x="225.0" y="122.0" text-anchor="middle" fill="#0f172a">r′</text><text x="175.0" y="160.0" text-anchor="middle" fill="#0f6e56">U<tspan font-size="9" dy="3">AB</tspan></text><text x="111.0" y="95.0" text-anchor="middle" fill="#0f172a">M</text></g></svg>
 :::
 
-Sur la figure, les flèches E′ et r′·I mises bout à bout donnent la flèche U_AB : c'est exactement la loi d'Ohm écrite plus haut.
+Sur la figure, les flèches E′, r′·I et U_AB sont de même sens, opposé à celui du courant : les deux tensions s'ajoutent, U_AB = E′ + r′·I.
 
 ::: exemple La f.c.é.m. du petit moteur
 1. Données : U = 6 V, I = 0,075 A, r′ = 6,8 Ω.
@@ -256,8 +256,8 @@ Où passe le reste ?
 
 ::: propriete
 En multipliant la loi d'Ohm par I, on obtient le bilan :
-$$ 𝒫e = U·I = E′·I + r′·I² = 𝒫u + 𝒫J $$
-**Puissance utile** 𝒫_u = E′·I : la fraction transformée en une forme autre que la chaleur (mécanique pour le moteur, chimique pour l'électrolyseur). **Puissance Joule** 𝒫_J = r′·I² : elle élève la température du récepteur.
+$$ 𝒫_e = U·I = E′·I + r′·I² = 𝒫_u + 𝒫_J $$
+**Puissance utile** 𝒫_u = E′·I : la fraction transformée en une forme autre que la chaleur (mécanique pour le moteur, chimique pour l'électrolyseur). On néglige ici les frottements du moteur. **Puissance Joule** 𝒫_J = r′·I² : elle élève la température du récepteur.
 :::
 
 ::: figure La puissance reçue se partage entre la puissance utile et la chaleur perdue par effet Joule
@@ -268,8 +268,8 @@ Sur la figure, les deux flèches sortantes sont les deux termes E′·I et r′�
 
 ::: exemple Une heure d'électrolyse
 1. Données : E′ = 2,4 V, r′ = 10 Ω, I = 0,75 A, pendant 1 h = 3 600 s.
-2. Tension : U = 2,4 + 10 × 0,75 = 9,9 V ; puissance reçue : 𝒫_e = 9,9 × 0,75 ≈ 7,43 W.
-3. Énergie reçue : W_e ≈ 7,43 × 3 600 ≈ 26 730 J.
+2. Tension : U = 2,4 + 10 × 0,75 = 9,9 V ; puissance reçue : 𝒫_e = 9,9 × 0,75 = 7,425 W.
+3. Énergie reçue : W_e = 7,425 × 3 600 = 26 730 J.
 4. Énergie chimique : E_u = 2,4 × 0,75 × 3 600 = 6 480 J ; thermique : E_th = 10 × 0,75² × 3 600 = 20 250 J.
 5. Contrôle : 6 480 + 20 250 = 26 730 J.
 :::
@@ -313,7 +313,7 @@ Comme r′ n'est jamais nulle, ρ < 1 en marche. Les moteurs électriques ont l'
 :::
 
 ::: piege
-**Erreur : croire que le rendement est une constante de l'appareil.** ρ = E′ / (E′ + r′·I) dépend de I : pour un même E′ et un même r′, une intensité plus grande augmente la chute de tension et la part perdue en chaleur.
+**Erreur : croire que le rendement est une constante de l'appareil.** ρ = E′ / (E′ + r′·I) dépend de I. Dans la zone linéaire, E′ et r′ sont constantes : si I augmente, la chute de tension r′·I grandit, la part perdue en chaleur aussi, et ρ diminue. Si la vitesse change, E′ change : on la recalcule d'abord par E′ = U − r′·I.
 :::
 
 ::: propriete
@@ -329,7 +329,7 @@ U = 9,0 + 2,0 × 1,5 = 12 V ; ρ = 9,0 / 12 = 0,75, soit 75 %.
 :::
 
 ::: retenir
-Le rendement d'un récepteur actif est ρ = 𝒫u / 𝒫e = E′ / U, toujours inférieur à 1.
+Le rendement d'un récepteur actif est ρ = 𝒫_u / 𝒫_e = E′ / U, toujours inférieur à 1.
 :::
 
 > 🏆 Tu sais maintenant lire un moteur et une cuve comme un technicien : sa f.c.é.m., sa résistance interne et ce qu'il fait vraiment de l'énergie reçue.
