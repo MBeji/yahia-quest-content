@@ -188,7 +188,7 @@ The right sentence: _I look forward to **seeing** you._ ✓
 :::
 
 ::: verifie
-Complete with a word of the table: \_Ali is a _\_\_ friend: in ten years he has never once forgotten my birthday._
+Complete with a word of the table: _Ali is a \_\_\_ friend: in ten years he has never once forgotten my birthday._
 
 ---
 
@@ -310,7 +310,7 @@ The right sentence: _They wrote to each other **for** 50 years._ ✓
 :::
 
 ::: verifie
-Complete the narration: \_Violet answered the appeal in 1946. _\_\_ a letter arrived from America._ Then say why you did not choose _Several weeks ago_.
+Complete the narration: _Violet answered the appeal in 1946. \_\_\_ a letter arrived from America._ Then say why you did not choose _Several weeks ago_.
 
 ---
 
