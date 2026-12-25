@@ -1,0 +1,139 @@
+{
+  "title": "Test de compréhension ⭐ : Notion de limite",
+  "questions": [
+    {
+      "prompt": "Que vaut lim x→+∞ (7 − 4/x²) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "4/x² tend vers 0 quand x tend vers +∞, donc 7 − 4/x² tend vers 7. La valeur 0 est la limite de 4/x² seul, et 3 est la valeur en x = 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut lim x→−∞ (−2x⁵) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "b",
+          "text": "−2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'exposant 5 est impair : x⁵ tend vers −∞. Le produit par −2, négatif, donne +∞. L'erreur fréquente est de croire x⁵ positif, ce qui donne −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle écriture désigne une forme indéterminée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(+∞) + (+∞)"
+        },
+        {
+          "id": "b",
+          "text": "0 × (+∞)"
+        },
+        {
+          "id": "c",
+          "text": "5/(+∞)"
+        },
+        {
+          "id": "d",
+          "text": "(+∞) × (−∞)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0 × ∞ ne permet pas de conclure. La somme de deux +∞ donne +∞, 5/∞ donne 0 et le produit (+∞) × (−∞) donne −∞.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer lim x→5 √(3x + 1).",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "3x + 1 tend vers 16, qui est strictement positif : la limite de la racine est √16 = 4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = x² − 1 si x < 2, et f(x) = 5 − x si x > 2. Que vaut lim x→2 f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "Elle n'existe pas",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À gauche : 2² − 1 = 3. À droite : 5 − 2 = 3. Les deux limites sont égales, donc la limite en 2 vaut 3, même si f n'est pas définie en 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "lim x→+∞ f(x) = −2 et lim x→+∞ g(x) = −∞. Que vaut lim x→+∞ f(x) × g(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "b",
+          "text": "−2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le facteur f tend vers −2, non nul, et g vers −∞. Deux signes négatifs donnent un produit positif : la limite est +∞.",
+      "difficulty": 2
+    }
+  ]
+}

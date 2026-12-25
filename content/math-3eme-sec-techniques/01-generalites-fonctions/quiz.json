@@ -1,0 +1,160 @@
+{
+  "title": "Compréhension ⭐ : Fiche signalétique d’une fonction",
+  "questions": [
+    {
+      "prompt": "La fonction f est définie par f(x) = 1/(x² + 2x). Quel est son ensemble de définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ \\ {−2}",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "]0, +∞["
+        },
+        {
+          "id": "c",
+          "text": "ℝ \\ {−2, 0}"
+        },
+        {
+          "id": "d",
+          "text": "ℝ \\ {0, 2}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) existe quand x² + 2x = x(x + 2) ≠ 0, soit x ≠ 0 et x ≠ −2. D_f = ℝ \\ {−2, 0}. Retirer seulement −2 oublie le facteur x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x² + 3x. Quel est le taux d’accroissement de f entre 1 et 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24",
+          "misconceptionTag": "math.fn.pente-sans-quotient"
+        },
+        {
+          "id": "b",
+          "text": "32/5",
+          "misconceptionTag": "math.fn.pente-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "c",
+          "text": "1/8",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(1) = 4 et f(4) = 28. Le taux vaut (28 − 4)/(4 − 1) = 24/3 = 8. 24 est seulement l’écart des images ; il reste à diviser par 4 − 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur ℝ, périodique de période 5, et f(2) = −1. Que vaut f(17) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "17 = 3 × 5 + 2, donc f(17) = f(2) = −1. La période s’ajoute à la variable : on n’ajoute ni 3 ni 3 × 5 à l’image.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur [−2, 6]. Elle croît de 1 à 7 sur [−2, 1], décroît de 7 à 0 sur [1, 4], puis croît de 0 à 9 sur [4, 6]. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f a un maximum local en 1"
+        },
+        {
+          "id": "b",
+          "text": "f a un minimum local en −2",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "c",
+          "text": "f a un maximum absolu en 1",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "d",
+          "text": "f a un maximum local en 6",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Autour de 1, f monte puis descend : f(1) = 7 est un maximum local. Il n’est pas absolu, car f(6) = 9 > 7. Les nombres −2 et 6 sont des extrémités : aucun intervalle ouvert du domaine ne les contient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la période de x ↦ cos(4x + 3) donnée par le cours ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2"
+        },
+        {
+          "id": "b",
+          "text": "8π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "2π/3",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "2π/7",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ici a = 4 et b = 3 : T = 2π/|a| = 2π/4 = π/2. On divise par a sans lui ajouter b, et b ne compte pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut E(−2,3), partie entière de −2,3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,7",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a −3 ≤ −2,3 < −2, donc E(−2,3) = −3. 0,7 est la partie décimale −2,3 − (−3), et non la partie entière.",
+      "difficulty": 2
+    }
+  ]
+}

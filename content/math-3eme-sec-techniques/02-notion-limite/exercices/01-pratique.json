@@ -1,0 +1,128 @@
+{
+  "title": "⭐ Facile : Premiers pas vers la limite",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Que vaut lim x→+∞ (x² + √x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² et √x tendent tous les deux vers +∞ : leur somme tend vers +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut lim x→−∞ 9/x³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "9",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un quotient a/xⁿ tend vers 0 en −∞ comme en +∞ : ici 9/x³ tend vers 0, en restant négatif.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer lim x→2 (5x − 3).",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Pour une fonction ax + b, la limite en x₀ est ax₀ + b : 5 × 2 − 3 = 7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut lim x→0⁺ (−4/x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "−4"
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1/x tend vers +∞ à droite de 0. Multiplié par −4, négatif, le résultat tend vers −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut lim x→0 sin x/(4x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "sin x/(4x) = (1/4) × sin x/x, et sin x/x tend vers 1 : la limite est 1/4. L'oubli du coefficient donne 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer lim x→+∞ (6x − 1)/(2x + 5).",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "En mettant x en facteur : (6 − 1/x)/(2 + 5/x), qui tend vers 6/2 = 3.",
+      "difficulty": 2
+    }
+  ]
+}
