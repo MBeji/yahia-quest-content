@@ -1,0 +1,152 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Au-delà du tour",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π ; π], de l'équation suivante ?\n√3 cos x + sin x = √2",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−5π/12 ; π/12}",
+          "misconceptionTag": "math.trig.dephasage-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "{−π/12 ; 5π/12}"
+        },
+        {
+          "id": "c",
+          "text": "{−π/4 ; π/4}",
+          "misconceptionTag": "math.trig.dephasage-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "{5π/12 ; 11π/12}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "√3 cos x + sin x = 2cos(x − π/6). L'équation devient cos(x − π/6) = √2/2, soit x − π/6 = ±π/4 à 2kπ près : x = 5π/12 ou x = −π/12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On admet que cos(π/5) = (1 + √5)/4. Quelle est la valeur exacte de cos(3π/5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√5 − 1)/4",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "b",
+          "text": "(1 + √5)/2",
+          "misconceptionTag": "math.trig.formule-addition-linearisee"
+        },
+        {
+          "id": "c",
+          "text": "(1 − √5)/4"
+        },
+        {
+          "id": "d",
+          "text": "−(1 + √5)/4",
+          "misconceptionTag": "math.trig.angle-associe-mal-transforme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos(2π/5) = 2cos²(π/5) − 1 = (6 + 2√5)/8 − 1 = (√5 − 1)/4. Or 3π/5 = π − 2π/5, donc cos(3π/5) = −cos(2π/5) = (1 − √5)/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π ; π], de l'équation suivante ?\n2 sin²x − sin x − 1 = 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−5π/6 ; −π/6 ; π/2}"
+        },
+        {
+          "id": "b",
+          "text": "{−π/6 ; π/2}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "{−π/2 ; π/6 ; 5π/6}",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "d",
+          "text": "{−2π/3 ; 0 ; 2π/3}",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec X = sin x : 2X² − X − 1 = 0 donne X = 1 ou X = −1/2. sin x = 1 donne π/2 ; sin x = −1/2 donne −π/6 et −5π/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct : A(2 ; 3), B(4 ; 4), C(1 ; 0).\nQuelle est la mesure principale de (AB⃗, AC⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3π/4",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−π/4",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "c",
+          "text": "π/4"
+        },
+        {
+          "id": "d",
+          "text": "−3π/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AB⃗(2 ; 1) et AC⃗(−1 ; −3) : produit scalaire −5, déterminant 2×(−3) − 1×(−1) = −5, produit des normes 5√2. Donc cos = sin = −√2/2 : l'angle vaut −3π/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans [0 ; 2π[, de l'inéquation suivante ?\nsin x ≥ cos x",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; π/4] ∪ [5π/4 ; 2π[",
+          "misconceptionTag": "math.trig.arc-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 3π/4] ∪ [7π/4 ; 2π[",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "c",
+          "text": "[π/4 ; 5π/4]"
+        },
+        {
+          "id": "d",
+          "text": "[π/4 ; π/2[ ∪ [5π/4 ; 3π/2["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "sin x − cos x = √2 cos(x − 3π/4). Il faut cos(x − 3π/4) ≥ 0, soit x − 3π/4 ∈ [−π/2 ; π/2] : x ∈ [π/4 ; 5π/4].",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la plus grande valeur prise, quand x décrit ℝ, par l'expression suivante ?\n|5 cos x − 12 sin x − 4|",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "5 cos x − 12 sin x = 13 cos(x − φ) prend toutes les valeurs de [−13 ; 13]. En retirant 4 : [−17 ; 9]. La plus grande valeur absolue est 17.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du cercle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct : A(−1 ; 2), B(4 ; 0), C(1 ; 5).\nQuelle est l'aire du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "19",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "b",
+          "text": "11/2"
+        },
+        {
+          "id": "c",
+          "text": "19/2"
+        },
+        {
+          "id": "d",
+          "text": "2",
+          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(5 ; −2), AC⃗(2 ; 3), donc dét = 5×3 − (−2)×2 = 19. L'aire du triangle est la moitié de |dét| : 19/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces expressions est égale, pour tout réel x, à l'expression suivante ?\n√3 sin x − cos x",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 cos(x − 2π/3)"
+        },
+        {
+          "id": "b",
+          "text": "2 cos(x − π/3)",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "c",
+          "text": "2 cos(x + 2π/3)",
+          "misconceptionTag": "math.trig.dephasage-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "2 cos(x + π/6)",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "c = −1 (coefficient de cos x), d = √3, donc r = 2, cos φ = −1/2 et sin φ = √3/2 : φ = 2π/3. L'expression vaut 2cos(x − 2π/3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelles sont, dans ℝ, les solutions de l'équation suivante ? (k ∈ ℤ)\ncos(x + π/5) = cos 2x",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = π/5 + 2kπ ou x = −π/15 + 2kπ",
+          "misconceptionTag": "math.geo.congruence-divisee-sans-le-modulo"
+        },
+        {
+          "id": "b",
+          "text": "x = π/5 + 2kπ ou x = 4π/15 + 2kπ/3",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "x = π/5 + 2kπ ou x = π/15 + 2kπ/3"
+        },
+        {
+          "id": "d",
+          "text": "x = π/5 + 2kπ ou x = −π/15 + 2kπ/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Soit x + π/5 = 2x + 2kπ, qui donne x = π/5 + 2k′π ; soit x + π/5 = −2x + 2kπ, qui donne 3x = −π/5 + 2kπ, donc x = −π/15 + 2kπ/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'arc épais de la figure, extrémités comprises, porte les points M associés aux solutions d'une inéquation. Laquelle ?\n\n<svg viewBox=\"0 0 320 280\">\n<title>Un arc épais du cercle trigonométrique</title>\n<line x1=\"32.0\" y1=\"140.0\" x2=\"288.0\" y2=\"140.0\" stroke=\"#0f172a\" stroke-width=\"1\"/>\n<line x1=\"160.0\" y1=\"268.0\" x2=\"160.0\" y2=\"12.0\" stroke=\"#0f172a\" stroke-width=\"1\"/>\n<circle cx=\"160.0\" cy=\"140.0\" r=\"100.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\"/>\n<polyline points=\"210.0,53.4 206.9,51.7 203.8,50.1 200.7,48.6 197.5,47.3 194.2,46.0 190.9,44.9 187.6,43.9 184.2,43.0 180.8,42.2 177.4,41.5 173.9,41.0 170.5,40.5 167.0,40.2 163.5,40.1 160.0,40.0 156.5,40.1 153.0,40.2 149.5,40.5 146.1,41.0 142.6,41.5 139.2,42.2 135.8,43.0 132.4,43.9 129.1,44.9 125.8,46.0 122.5,47.3 119.3,48.6 116.2,50.1 113.1,51.7 110.0,53.4 107.0,55.2 104.1,57.1 101.2,59.1 98.4,61.2 95.7,63.4 93.1,65.7 90.5,68.1 88.1,70.5 85.7,73.1 83.4,75.7 81.2,78.4 79.1,81.2 77.1,84.1 75.2,87.0 73.4,90.0 71.7,93.1 70.1,96.2 68.6,99.3 67.3,102.5 66.0,105.8 64.9,109.1 63.9,112.4 63.0,115.8 62.2,119.2 61.5,122.6 61.0,126.1 60.5,129.5 60.2,133.0 60.1,136.5 60.0,140.0 60.1,143.5 60.2,147.0 60.5,150.5 61.0,153.9 61.5,157.4 62.2,160.8 63.0,164.2 63.9,167.6 64.9,170.9 66.0,174.2 67.3,177.5 68.6,180.7 70.1,183.8 71.7,186.9 73.4,190.0 75.2,193.0 77.1,195.9 79.1,198.8 81.2,201.6 83.4,204.3 85.7,206.9 88.1,209.5 90.5,211.9 93.1,214.3 95.7,216.6 98.4,218.8 101.2,220.9 104.1,222.9 107.0,224.8 110.0,226.6 113.1,228.3 116.2,229.9 119.3,231.4 122.5,232.7 125.8,234.0 129.1,235.1 132.4,236.1 135.8,237.0 139.2,237.8 142.6,238.5 146.1,239.0 149.5,239.5 153.0,239.8 156.5,239.9 160.0,240.0 163.5,239.9 167.0,239.8 170.5,239.5 173.9,239.0 177.4,238.5 180.8,237.8 184.2,237.0 187.6,236.1 190.9,235.1 194.2,234.0 197.5,232.7 200.7,231.4 203.8,229.9 206.9,228.3 210.0,226.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n<line x1=\"210.0\" y1=\"53.4\" x2=\"210.0\" y2=\"226.6\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n<circle cx=\"210.0\" cy=\"53.4\" r=\"3.5\" fill=\"#1d4ed8\"/>\n<text x=\"227.0\" y=\"39.3\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">π/3</text>\n<circle cx=\"210.0\" cy=\"226.6\" r=\"3.5\" fill=\"#1d4ed8\"/>\n<text x=\"227.0\" y=\"250.7\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−π/3</text>\n<text x=\"149.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text>\n<text x=\"224.0\" y=\"157.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1/2</text>\n<line x1=\"210.0\" y1=\"136.0\" x2=\"210.0\" y2=\"144.0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos x ≥ 1/2",
+          "misconceptionTag": "math.trig.arc-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "cos x ≤ 1/2"
+        },
+        {
+          "id": "c",
+          "text": "sin x ≤ 1/2",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "d",
+          "text": "cos x ≤ −1/2",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les points de l'arc ont une abscisse inférieure ou égale à 1/2 : c'est cos x ≤ 1/2. Les extrémités, d'abscisse 1/2, sont comprises.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel x, à quoi est égale la somme suivante ?\ncos x + cos(x + 2π/3) + cos(x − 2π/3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 cos x",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "b",
+          "text": "3 cos x − 1",
+          "misconceptionTag": "math.trig.formule-addition-linearisee"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−√3 sin x",
+          "misconceptionTag": "math.trig.formule-addition-mal-signee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos(x + 2π/3) + cos(x − 2π/3) = 2 cos x cos(2π/3) = −cos x, les termes en sin x se détruisent. La somme vaut cos x − cos x = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans [0 ; 2π[, de l'inéquation suivante ?\ncos(x + π/3) ≥ 1/2",
+      "options": [
+        {
+          "id": "a",
+          "text": "{0} ∪ [4π/3 ; 2π["
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 2π/3]",
+          "misconceptionTag": "math.trig.dephasage-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "[0 ; π/3] ∪ [5π/3 ; 2π[",
+          "misconceptionTag": "math.trig.dephasage-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "[0 ; 4π/3]",
+          "misconceptionTag": "math.trig.arc-mal-choisi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X = x + π/3 vérifie cos X ≥ 1/2 si X ∈ [−π/3 + 2kπ ; π/3 + 2kπ], soit x ∈ [−2π/3 + 2kπ ; 2kπ]. Dans [0 ; 2π[, il reste 0 et [4π/3 ; 2π[.",
+      "difficulty": 3
+    }
+  ]
+}

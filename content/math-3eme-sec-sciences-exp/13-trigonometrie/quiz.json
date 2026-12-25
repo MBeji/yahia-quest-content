@@ -1,0 +1,164 @@
+{
+  "title": "Test de compréhension ⭐ : Trigonométrie",
+  "questions": [
+    {
+      "prompt": "Quel est le couple (cos(29π/6) ; sin(29π/6)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√3/2 ; 1/2)",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "b",
+          "text": "(−1/2 ; √3/2)",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "c",
+          "text": "(−√3/2 ; 1/2)"
+        },
+        {
+          "id": "d",
+          "text": "(√3/2 ; −1/2)",
+          "misconceptionTag": "math.geo.angle-modulo-pi-au-lieu-de-2pi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "29π/6 − 4π = 5π/6, au deuxième quart : abscisse négative, ordonnée positive. Le couple est (−√3/2 ; 1/2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout réel x, à quoi est égale l'expression suivante ?\ncos(π + x) + sin(π − x) + cos(−x)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin x"
+        },
+        {
+          "id": "b",
+          "text": "−sin x",
+          "misconceptionTag": "math.trig.angle-associe-mal-transforme"
+        },
+        {
+          "id": "c",
+          "text": "2 cos x + sin x",
+          "misconceptionTag": "math.trig.angle-associe-mal-transforme"
+        },
+        {
+          "id": "d",
+          "text": "sin x − 2 cos x",
+          "misconceptionTag": "math.trig.parite-sin-cos-confondue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos(π + x) = −cos x, sin(π − x) = sin x et cos(−x) = cos x. La somme vaut −cos x + sin x + cos x = sin x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "M a pour coordonnées polaires (6 ; −3π/4). Quelles sont ses coordonnées cartésiennes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3√2 ; −3√2)",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "b",
+          "text": "(−√2/2 ; −√2/2)"
+        },
+        {
+          "id": "c",
+          "text": "(−3√2 ; 3√2)",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "d",
+          "text": "(−3√2 ; −3√2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x = 6cos(−3π/4) = 6 × (−√2/2) = −3√2 et y = 6sin(−3π/4) = −3√2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On a sin a = 3/5 avec a ∈ ]π/2 ; π[. Que vaut sin 2a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24/25",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+        },
+        {
+          "id": "b",
+          "text": "−24/25"
+        },
+        {
+          "id": "c",
+          "text": "6/5",
+          "misconceptionTag": "math.trig.formule-addition-linearisee"
+        },
+        {
+          "id": "d",
+          "text": "−12/25"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos²a = 1 − 9/25 = 16/25 et a est au deuxième quart : cos a = −4/5. Donc sin 2a = 2 × (3/5) × (−4/5) = −24/25.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans [0 ; 2π[, de l'équation suivante ?\ncos x = cos(2π/7)",
+      "options": [
+        {
+          "id": "a",
+          "text": "{2π/7 ; 5π/7}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "{2π/7 ; 9π/7}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "{2π/7 ; 12π/7}"
+        },
+        {
+          "id": "d",
+          "text": "{2π/7 ; −2π/7}",
+          "misconceptionTag": "math.geo.mesure-hors-de-l-intervalle-demande"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos x = cos b donne x = b + 2kπ ou x = −b + 2kπ. Dans [0 ; 2π[, −2π/7 devient −2π/7 + 2π = 12π/7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, u⃗(√3 ; 1) et v⃗(0 ; 2).\nQuelle est la mesure principale de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/3",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "π/6",
+          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
+        },
+        {
+          "id": "c",
+          "text": "−π/6"
+        },
+        {
+          "id": "d",
+          "text": "π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "‖u⃗‖ = ‖v⃗‖ = 2, u⃗·v⃗ = 2 et dét(u⃗, v⃗) = √3 × 2 − 1 × 0 = 2√3. Donc cos = 1/2 et sin = √3/2 : l'angle vaut π/3.",
+      "difficulty": 2
+    }
+  ]
+}
