@@ -1,0 +1,145 @@
+{
+  "title": "⭐ Exercice : Les premiers réflexes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = x² − 1 et g(x) = 3 − x. Que vaut (2f + g)(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(2) = 3 et g(2) = 1. Donc (2f + g)(2) = 2 × 3 + 1 = 7 ✓. Le coefficient 2 porte sur f seule : 2 × (3 + 1) = 8 serait 2(f + g)(2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "E est la partie entière. Quel est l'ensemble des réels x tels que E(x) = 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[5 ; 6["
+        },
+        {
+          "id": "b",
+          "text": "]5 ; 6]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "[5 ; 6]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "]4 ; 5]",
+          "misconceptionTag": "math.fn.partie-entiere-mal-lue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E(x) = 5 signifie que 5 est le plus grand entier inférieur ou égal à x, soit 5 ≤ x < 6 : l'ensemble est [5 ; 6[ ✓. En 6 la partie entière vaut déjà 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est l'ensemble de définition de f(x) = (x + 1)/(|x| − 5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ\\{−1 ; 5}"
+        },
+        {
+          "id": "b",
+          "text": "ℝ\\{−5 ; −1}"
+        },
+        {
+          "id": "c",
+          "text": "ℝ\\{5}"
+        },
+        {
+          "id": "d",
+          "text": "ℝ\\{−5 ; 5}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seul le dénominateur impose une condition : |x| − 5 ≠ 0, soit x ≠ 5 et x ≠ −5 ✓. Le nombre −1 annule le numérateur, ce qui est permis : f(−1) = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x − 3 sur ℝ. Sur quel ensemble les courbes de f et de |f| sont-elles confondues ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; 3]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        },
+        {
+          "id": "b",
+          "text": "[3 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[−3 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|f(x)| = f(x) exactement quand f(x) ≥ 0, soit x − 3 ≥ 0 : les deux courbes coïncident sur [3 ; +∞[ ✓. Avant 3, la courbe de |f| est la symétrique de celle de f par rapport à l'axe des abscisses.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit h la fonction affine par intervalles définie par h(x) = 2x + 1 si x < 1, et h(x) = 5 − x si x ≥ 1. Calculer h(1) + h(−2).",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "En x = 1 on utilise la seconde expression (x ≥ 1) : h(1) = 4. En −2 on utilise la première : h(−2) = −3. La somme vaut 4 + (−3) = 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est positive sur I et f(x) ≤ 16 pour tout x de I. Quel majorant de √f obtient-on en prenant la racine de cette inégalité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "misconceptionTag": "math.num.racine-confondue-avec-moitie"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "256",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour tout x de I, 0 ≤ f(x) ≤ 16, donc √f(x) ≤ √16 = 4 ✓ : √f est majorée par 4. Le nombre 16 majore f ; ce n'est pas la borne que donne la racine.",
+      "difficulty": 2
+    }
+  ]
+}

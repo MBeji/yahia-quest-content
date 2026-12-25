@@ -1,0 +1,120 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Problèmes de synthèse",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fonction f est définie sur ℝ par f(x) = |x − 1| + |x + 3|. Donne la plus grande solution de l'équation f(x) = 10.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Sur [−3, 1], f(x) = 4 : pas de solution. Sur [1, +∞[, f(x) = 2x + 2, donc 2x + 2 = 10 donne x = 4. Sur ]−∞, −3], la solution est −6. La plus grande est 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On note E la fonction partie entière. Parmi ces fonctions, lesquelles sont bornées sur leur ensemble de définition ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x²/(x² + 3)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x − E(x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ E(x)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ 1/x²"
+        },
+        {
+          "id": "e",
+          "text": "x ↦ 2x/(x² + 1)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "0 ≤ x²/(x² + 3) < 1 ; 0 ≤ x − E(x) < 1 ; et |2x| ≤ x² + 1 donne −1 ≤ 2x/(x² + 1) ≤ 1. En revanche E(x) prend tous les entiers, et 1/x² n'est pas majorée près de 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un rectangle MNPQ est inscrit dans un demi-disque de centre O et de rayon 5, avec [MQ] sur le diamètre [AB], les sommets N et P sur le demi-cercle et O milieu de [MQ]. On pose OM = x, avec 0 < x < 5. Quelle est l'aire maximale du rectangle ?\n<svg viewBox=\"0 0 328 194\"><title>Rectangle MNPQ inscrit dans un demi-disque de centre O et de diamètre AB</title><line x1=\"20\" y1=\"164\" x2=\"308\" y2=\"164\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"44,164 45.2,147.1 46.4,140.1 47.6,134.8 48.8,130.4 50,126.5 51.2,123.1 52.4,119.9 53.6,117 54.8,114.2 56,111.7 57.2,109.3 58.4,107 59.6,104.8 60.8,102.8 62,100.8 63.2,98.9 64.4,97.1 65.6,95.3 66.8,93.6 68,92 69.2,90.4 70.4,88.9 71.6,87.4 72.8,86 74,84.6 75.2,83.3 76.4,82 77.6,80.7 78.8,79.5 80,78.3 81.2,77.1 82.4,76 83.6,74.9 84.8,73.8 86,72.8 87.2,71.8 88.4,70.8 89.6,69.8 90.8,68.9 92,68 93.2,67.1 94.4,66.2 95.6,65.4 96.8,64.6 98,63.8 99.2,63 100.4,62.2 101.6,61.5 102.8,60.8 104,60.1 105.2,59.4 106.4,58.7 107.6,58.1 108.8,57.4 110,56.8 111.2,56.2 112.4,55.7 113.6,55.1 114.8,54.5 116,54 117.2,53.5 118.4,53 119.6,52.5 120.8,52 122,51.6 123.2,51.1 124.4,50.7 125.6,50.3 126.8,49.9 128,49.5 129.2,49.2 130.4,48.8 131.6,48.5 132.8,48.1 134,47.8 135.2,47.5 136.4,47.2 137.6,46.9 138.8,46.7 140,46.4 141.2,46.2 142.4,46 143.6,45.7 144.8,45.5 146,45.4 147.2,45.2 148.4,45 149.6,44.9 150.8,44.7 152,44.6 153.2,44.5 154.4,44.4 155.6,44.3 156.8,44.2 158,44.2 159.2,44.1 160.4,44.1 161.6,44 162.8,44 164,44 165.2,44 166.4,44 167.6,44.1 168.8,44.1 170,44.2 171.2,44.2 172.4,44.3 173.6,44.4 174.8,44.5 176,44.6 177.2,44.7 178.4,44.9 179.6,45 180.8,45.2 182,45.4 183.2,45.5 184.4,45.7 185.6,46 186.8,46.2 188,46.4 189.2,46.7 190.4,46.9 191.6,47.2 192.8,47.5 194,47.8 195.2,48.1 196.4,48.5 197.6,48.8 198.8,49.2 200,49.5 201.2,49.9 202.4,50.3 203.6,50.7 204.8,51.1 206,51.6 207.2,52 208.4,52.5 209.6,53 210.8,53.5 212,54 213.2,54.5 214.4,55.1 215.6,55.7 216.8,56.2 218,56.8 219.2,57.4 220.4,58.1 221.6,58.7 222.8,59.4 224,60.1 225.2,60.8 226.4,61.5 227.6,62.2 228.8,63 230,63.8 231.2,64.6 232.4,65.4 233.6,66.2 234.8,67.1 236,68 237.2,68.9 238.4,69.8 239.6,70.8 240.8,71.8 242,72.8 243.2,73.8 244.4,74.9 245.6,76 246.8,77.1 248,78.3 249.2,79.5 250.4,80.7 251.6,82 252.8,83.3 254,84.6 255.2,86 256.4,87.4 257.6,88.9 258.8,90.4 260,92 261.2,93.6 262.4,95.3 263.6,97.1 264.8,98.9 266,100.8 267.2,102.8 268.4,104.8 269.6,107 270.8,109.3 272,111.7 273.2,114.2 274.4,117 275.6,119.9 276.8,123.1 278,126.5 279.2,130.4 280.4,134.8 281.6,140.1 282.8,147.1 284,164\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"92,164 92,68 236,68 236,164 92,164\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"164\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"44\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"284\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"236\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"245\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><text x=\"83\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><text x=\"92\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text><circle cx=\"164\" cy=\"164\" r=\"3\" fill=\"#0f172a\"/><text x=\"200\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text></svg>",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "MQ = 2x et MN = √(25 − x²), donc S(x) = 2x·√(25 − x²) = 2·√(x²(25 − x²)). Or x²(25 − x²) = 625/4 − (x² − 25/2)² ≤ 625/4. Donc S(x) ≤ 2 × 25/2 = 25, atteint quand x² = 25/2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit g la fonction définie sur ]0, 4[ par g(x) = 8/(x² − 4x). Détermine la plus grande des valeurs prises par g.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "u(x) = x² − 4x = (x − 2)² − 4 vérifie −4 ≤ u(x) < 0 sur ]0, 4[. L'inverse renverse l'ordre des réels strictement négatifs : 1/u(x) ≤ −1/4. Donc g(x) ≤ −2, avec g(2) = −2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "h est une fonction impaire définie sur ℝ, et h(x) = x² − 2x pour tout x ≥ 0. Quelle est l'expression de h(x) pour x < 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(x) = x² + 2x"
+        },
+        {
+          "id": "b",
+          "text": "h(x) = x² − 2x"
+        },
+        {
+          "id": "c",
+          "text": "h(x) = −x² − 2x"
+        },
+        {
+          "id": "d",
+          "text": "h(x) = −x² + 2x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x < 0, −x > 0 et h(x) = −h(−x). Or h(−x) = (−x)² − 2(−x) = x² + 2x. Donc h(x) = −x² − 2x ✓. La formule x² + 2x serait celle d'une fonction paire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fonction v est définie, pour t ≥ 0, par v(t) = √(−t² + 12t + 13). Quelle description de ses variations est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v croît sur [0, 6] puis décroît sur [6, 13]"
+        },
+        {
+          "id": "b",
+          "text": "v décroît sur [0, 6] puis croît sur [6, 13]"
+        },
+        {
+          "id": "c",
+          "text": "v croît sur [0, 12] puis décroît sur [12, 13]"
+        },
+        {
+          "id": "d",
+          "text": "v croît sur [0, 7] puis décroît sur [7, 13]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "−t² + 12t + 13 = 49 − (t − 6)² est positif pour 0 ≤ t ≤ 13. Ce trinôme croît sur [0, 6] et décroît sur [6, 13], donc v aussi ✓. Le maximum de v est √49 = 7, atteint en 6.",
+      "difficulty": 3
+    }
+  ]
+}

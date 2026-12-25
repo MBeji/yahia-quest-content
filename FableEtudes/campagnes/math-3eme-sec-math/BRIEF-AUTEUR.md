@@ -31,7 +31,7 @@ manuel. Un résultat que le manuel admet est annoncé « admis ».
 `04-defi.json` (d4, 300/60) : 6 questions chacun, en-têtes comme le modèle. Varie : au moins 8 questions `numeric`, `multi`,
 `matching` ou `ordering` sur le chapitre ; les autres en QCM à 4 options (`a` à `d`), clés réparties.
 
-- **Cours** : 5 à 8 notions, chacune au patron : ancrer (situation et question) → nommer (`::: definition`, `propriete`, `theoreme`)
+- **Cours** : 5 à 8 notions, chacune au patron : ancrer (situation et question) → nommer (`::: definition` ou `::: propriete` ; un théorème s'écrit dans `::: propriete`, le moteur refuse `::: theoreme`)
   → voir (figure SVG vraie quand c'est visuel) → `::: exemple` résolu → `> ⚠️ Piège classique` → `::: retenir` → `::: verifie`.
   Couvre TOUS les encadrés du manuel de ton chapitre, avec leurs hypothèses exactes (intervalle ouvert, a ≠ 0, plan orienté…).
 - **Étiquettes d'erreur** (`misconceptionTag` sur les distracteurs) : d'abord les ids existants, liste filtrée
@@ -91,3 +91,9 @@ Chapitre 01 (audit du 2026-12-25) :
 - Modèle de forme désormais : `content/math-3eme-sec-math/01-generalites-fonctions/` (8 notions au même patron, accroche courte, 14
   questions sur 30 hors QCM). Virgule décimale dans nos textes ; intervalles écrits comme au manuel : [a, b], ]a, +∞[ ; si une borne est
   décimale, écris [0,5 ; 2].
+
+Chapitre 02 :
+
+- **Vérifie qu'aucun distracteur n'est vrai** : résous l'énoncé, puis teste chaque option une par une (« exactement deux solutions » était vraie).
+- Un outil employé dans une question (partie entière, valeur absolue…) est cité dans le cours ou défini dans l'énoncé.
+- Fiche définitive : `content/programmes-officiels/programme/3eme-sec-math/mathematiques.md` (mêmes textes que `parts/NN.md`).

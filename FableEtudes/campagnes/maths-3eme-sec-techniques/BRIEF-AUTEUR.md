@@ -14,12 +14,16 @@ Tu écris **un seul chapitre**, en entier et en un seul passage : `/home/user/ya
 
 ## À écrire
 - `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain`, `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
+- `chapter.json` porte aussi `coursePitfalls` (voir les ch. 02 et 03 : étiquettes des pièges du cours).
 - `cours.md` au patron de notion : ancrer → nommer → voir → exemple résolu → erreur typique → règle → `::: verifie`, puis `::: retenir`. **8 notions au plus.** Ancrages pris si possible dans le domaine technique (électricité, mécanique), comme le manuel. Figures SVG exactes, **calculées par script**, pas dessinées à l'œil.
 - `resume.md` : une puce par notion, dans l'ordre du cours.
 - `quiz.json` (6 questions) et `exercices/01-pratique.json`, `02-boss.json`, `03-revision.json`, `04-defi.json` (6 questions chacun, récompenses canoniques). Pas de mission d'examen.
 
 ## Longueur de la clé : mesurée dès l'écriture
 La bonne réponse n'est **strictement la plus longue** que dans **≤ 20 %** des questions du chapitre, et ce n'est pas remplacé par « la plus courte ». Clé nue, justification dans l'`explanation` ; distracteurs de même forme et de même longueur, chacun étant le **résultat d'une erreur précise exécutée**.
+
+## Une tâche par question
+`content:tranche` liste les paires proches. Deux questions qui demandent la même chose avec d'autres nombres (« ensemble de définition de… », « que vaut lim… ») sont un doublon : change la **tâche** (sens inverse, erreur à repérer dans une copie, paramètre, lecture d'un tableau, situation technique). L'outil en rate : compare toi-même chaque question du quiz et des quatre exercices, deux à deux, ainsi qu'aux exemples du cours. Vise 0 paire dans ton chapitre et avec les chapitres frères, dès l'écriture.
 
 ## Défauts récurrents à éviter
 Cours qui se contredit ; règle en absolu ; hypothèse de théorème oubliée ; distracteur absurde, équivalent à la clé (forme non simplifiée !) ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ou un exemple du cours ; difficulté 3 sur du rappel ; notion testée non enseignée ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée ; `misconceptionTag` qui ne dit pas l'erreur exécutée. Énoncé qui s'appuie sur une figure ou une courbe absente : décris-la en mots ou en tableau.
