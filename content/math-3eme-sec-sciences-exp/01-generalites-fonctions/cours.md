@@ -6,7 +6,8 @@ En 2ème année, tu as appris à lire une courbe : image, antécédent, variatio
 
 ## 🗺️ Courbe et ensemble de définition
 
-Un écran affiche une courbe, sans formule. Représente-t-elle une fonction, et pour quels x ? À l'inverse, on te donne f(x) = √(6 − 2x)/(x + 1) sans courbe : pour quels x ce nombre existe-t-il ?
+Un écran affiche une courbe, sans formule.
+Représente-t-elle une fonction, et pour quels x ? À l'inverse, on te donne f(x) = √(6 − 2x)/(x + 1) sans courbe : pour quels x ce nombre existe-t-il ?
 
 ::: definition
 L'**ensemble de définition** de f est l'ensemble des réels x pour lesquels f(x) existe. Sa **représentation graphique** C_f est l'ensemble des points M(x, f(x)) lorsque x le parcourt.
@@ -81,7 +82,8 @@ Ensemble de définition : toutes les conditions d'existence, réunies en même t
 
 ## 🔁 Variations ; les courbes de −f, |f| et 2f
 
-On connaît la courbe de f(x) = (x − 1)² − 2 sur [−1, 3]. Faut-il un nouveau tableau de valeurs pour tracer |f| ?
+On connaît la courbe de f(x) = (x − 1)² − 2 sur [−1, 3].
+Faut-il un nouveau tableau de valeurs pour tracer |f| ?
 
 ::: definition
 Sur un intervalle I, f est **croissante** si a ≤ b entraîne f(a) ≤ f(b), **décroissante** si a ≤ b entraîne f(a) ≥ f(b), et **constante** si f(a) = f(b) pour tous a et b de I. Elle est **monotone** sur I si elle est croissante ou décroissante sur I.
@@ -162,7 +164,8 @@ On transforme les ordonnées, jamais les abscisses ; multiplier par un négatif 
 
 ## 🪞 Fonctions paires, fonctions impaires
 
-Tu dois tracer x ↦ x² et x ↦ x³/3 en ne calculant que pour x ≥ 0. Comment obtenir l'autre moitié ?
+Tu dois tracer x ↦ x² et x ↦ x³/3 en ne calculant que pour x ≥ 0.
+Comment obtenir l'autre moitié ?
 
 ::: definition
 Soit f définie sur D, avec **−x dans D pour tout x de D**. f est **paire** si f(−x) = f(x) pour tout x de D ; f est **impaire** si f(−x) = −f(x) pour tout x de D.
@@ -232,7 +235,8 @@ Parité = ensemble de définition symétrique, puis comparaison de f(−x) avec 
 
 ## ✂️ Restriction d'une fonction
 
-Une parabole est tracée sur ℝ, mais le problème ne garde que les x de [0, 3], par exemple parce que x est une durée bornée. Quelle fonction étudie-t-on alors ?
+Une parabole est tracée sur ℝ, mais le problème ne garde que les x de [0, 3], par exemple parce que x est une durée bornée.
+Quelle fonction étudie-t-on alors ?
 
 ::: definition
 Soit f définie sur E et D une partie de E. La **restriction** de f à D est la fonction g définie sur D par g(x) = f(x).
@@ -304,7 +308,8 @@ Restreindre, c'est garder la formule et réduire l'ensemble : la courbe perd des
 
 ## 🏔️ Maximum, minimum ; fonction majorée, minorée, bornée
 
-La courbe de f(x) = 4/(x² + 2) − 1 descend des deux côtés sans passer sous la hauteur −1. Ce nombre −1 est-il un minimum ?
+La courbe de f(x) = 4/(x² + 2) − 1 descend des deux côtés sans passer sous la hauteur −1.
+Ce nombre −1 est-il un minimum ?
 
 ::: definition
 f admet un **maximum** en x₀ sur D si f(x) ≤ f(x₀) pour tout x de D, un **minimum** si f(x₀) ≤ f(x). f est **majorée** sur D s'il existe M tel que f(x) ≤ M, **minorée** s'il existe m tel que m ≤ f(x), pour tout x de D ; **bornée** si elle est les deux.
@@ -367,7 +372,8 @@ Majorant : au-dessus de toutes les valeurs ; maximum : un majorant qui est lui-m
 
 ## 🪜 Fonctions affines par intervalles et partie entière
 
-Une cuve contient 10 litres. Elle se remplit pendant 3 h jusqu'à 70 litres, reste pleine 2 h, puis se vide régulièrement et se trouve à sec à l'instant t = 10 h. Comment écrire le volume d(t) à tout instant ?
+Une cuve contient 10 litres.
+Elle se remplit pendant 3 h jusqu'à 70 litres, reste pleine 2 h, puis se vide régulièrement et se trouve à sec à l'instant t = 10 h. Comment écrire le volume d(t) à tout instant ?
 
 ::: definition
 Une fonction **affine par intervalles** est définie sur une réunion d'intervalles et sa restriction à chacun d'eux est affine. La **partie entière** E(x) d'un réel x est le plus grand entier inférieur ou égal à x.
@@ -485,7 +491,8 @@ Sur chaque intervalle, une expression ; pour E, n ≤ x < n + 1 donne E(x) = n.
 
 ## 🌱 La fonction √u
 
-Un rectangle a pour périmètre 12 et pour côtés x et 6 − x. Le carré de même aire a pour côté √(x(6 − x)). Comment ce côté varie-t-il, sans calcul nouveau ?
+Un rectangle a pour périmètre 12 et pour côtés x et 6 − x.
+Le carré de même aire a pour côté √(x(6 − x)). Comment ce côté varie-t-il, sans calcul nouveau ?
 
 ::: propriete
 Soit u une fonction **définie et positive** sur un intervalle I. Si u est croissante sur I, √u l'est aussi ; si u est décroissante sur I, √u l'est aussi ; si u est majorée sur I, √u est majorée sur I.
@@ -523,7 +530,7 @@ La courbe bleue est celle de u, la verte celle de √u : elles montent et descen
 1. u(x) = 6x − x² = x(6 − x) est positive ou nulle exactement sur [0, 6] : c'est l'ensemble de définition de h.
 2. u(x) = 9 − (x − 3)² : u est croissante sur [0, 3], décroissante sur [3, 6].
 3. Par le théorème, h a les mêmes variations.
-4. u ≤ 9, donc h ≤ √9 = 3, avec égalité en 3 : le côté est maximal pour le carré de côté 3.
+4. u ≤ 9, donc h ≤ √9 = 3, avec égalité en 3 : le côté est maximal quand le rectangle est lui-même un carré de côté 3.
 
 :::
 
@@ -547,7 +554,8 @@ On a 10 − 5x ≥ 0 si et seulement si x ≤ 2. Sur ]−∞, 2], u(x) = 10 − 
 
 ## ➕ Opérations sur les fonctions
 
-On additionne f(x) = x/2 et g(x) = √x. La somme monte-t-elle forcément, et que se passe-t-il avec un produit ou un quotient ?
+On additionne f(x) = x/2 et g(x) = √x.
+La somme monte-t-elle forcément, et que se passe-t-il avec un produit ou un quotient ?
 
 ::: definition
 Pour f et g définies sur D : (f + g)(x) = f(x) + g(x), (fg)(x) = f(x)g(x), (λf)(x) = λf(x). Si g(x) ≠ 0 sur D, on définit aussi 1/g et f/g.

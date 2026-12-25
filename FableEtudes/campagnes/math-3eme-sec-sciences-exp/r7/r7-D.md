@@ -22,3 +22,38 @@ aux pages de garde et au manifeste.
 - Écart mineur, corrigé : p.130 act. 4, le manuel annonce un repère **orthonormé** ; la fiche disait « parties 1 à 4 : repère cartésien ».
 - Bornes et notions : conformes.
 - Verdict : **validée**.
+
+## Chapitre 18, Dénombrement (p.140-156)
+
+- Encadrés : 14 sur 14 vérifiés, plus les 2 textes hors encadré (vocabulaire p.142, notation p.145), conformes. Chapitrage et plages : conformes.
+  Aucun exercice résolu.
+- Pages auditées : 17 sur 17. QCM (5) et VRAI-FAUX (5) refaits ; tous les dénombrements recalculés par programme (énumération directe pour V/F 5,
+  ex. 5, 9, 13 et 18), conformes.
+- `[sic]` confirmés : p.142-143 act. 4 (pas de question 2), p.145 (« permutation »), p.155 séquence 2 (lire C8, C8:K16, C7:K7).
+- Écarts : aucun.
+- À savoir pour les auteurs : **QCM 3 de la p.151 ambigu** (24 ou 4), à reformuler, comme la fiche le dit.
+- Bornes et notions : conformes.
+- Verdict : **validée**.
+
+## Chapitre 19, Statistiques (p.157-185)
+
+- Encadrés : 23 sur 23 vérifiés (11 orange, 12 bleus), plus l'introduction p.158 et le texte hors encadré p.169. Énoncés et formules
+  conformes. Chapitrage et plages : conformes (deux « Activité 1 » en 2.1, réel). Aucun exercice résolu.
+- Pages auditées : 29 sur 29. Tableaux de données confrontés à la couche texte par programme, pages regardées à l'image ; médianes, quartiles, moyennes,
+  écarts-types, ajustements et marginales recalculés par programme, tous conformes. QCM (5) et VRAI-FAUX (5) refaits, conformes.
+- `[sic]` confirmés, corrections justes : p.163 (tableau des 220 employés, total 80 ; données insuffisantes en 2.2), p.164 (borne 180),
+  p.174 (six totaux de colonne), p.175 QCM 2, p.179 ex. 9 (178,5 et points placés aux centres), p.180 ex. 11, p.184 (865 ou 875).
+- Écarts mineurs, corrigés (coquilles de la source recopiées sans signalement dans l'encadré, ou figure omise) :
+
+| Page | Avant | Après |
+| --- | --- | --- |
+| 159, encadré bleu | « et 25% des valeurs » (signalé seulement en « Lecture ») | `[sic : au moins 25%]` ajouté |
+| 162, encadré bleu | « variable statistique à variable quantitative » | `[sic : série statistique]` ajouté |
+| 165, encadré orange | figure de la cloche non mentionnée | figure décrite |
+| 167, encadré orange | « Il peut-être exprimé » | `[sic : peut être]` ajouté |
+| 168, encadré bleu | « L'écart […] est égale à » | `[sic : égal]` ajouté |
+
+- À savoir pour les auteurs : VRAI-FAUX 1, 2 et 5 (p.175) à reformuler ; p.163 § 2.2 inutilisable sans moyenne ni écart-type de départ ;
+  rappeler la définition de la médiane du manuel (rang [N/2] + 1) quand N est pair.
+- Bornes et notions : conformes.
+- Verdict : **validée**.

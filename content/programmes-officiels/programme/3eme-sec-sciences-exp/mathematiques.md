@@ -6036,7 +6036,7 @@ deux valeurs centrales. Les écarts-types sont calculés avec V = moyenne des ca
 
 > **Encadré bleu** (p.159) — « Soit une série statistique X dont les valeurs sont rangées dans l'ordre croissant. La médiane de X est telle que au moins 50% des valeurs lui sont inférieures et
 > au moins 50% des valeurs lui sont supérieures. Le premier quartile de X est tel que au moins 25% des valeurs lui sont inférieures et au moins 75% des valeurs lui sont supérieures. Le
-> troisième quartile de X est tel que au moins 75% des valeurs lui sont inférieures et 25% des valeurs lui sont supérieures. L'écart interquartile est l'étendue de la distribution sur laquelle
+> troisième quartile de X est tel que au moins 75% des valeurs lui sont inférieures et 25% [sic : au moins 25%] des valeurs lui sont supérieures. L'écart interquartile est l'étendue de la distribution sur laquelle
 > se trouve concentrée la moitié des éléments dont les valeurs de X sont les moins différentes de la médiane. On exclut alors de la distribution les 25% des valeurs les plus faibles et les 25%
 > des valeurs les plus élevées. »
 
@@ -6060,7 +6060,7 @@ deux valeurs centrales. Les écarts-types sont calculés avec V = moyenne des ca
 > C'est un nombre sans unité qui peut être exprimé en pourcentage. On utilise l'écart interquartile relatif lorsqu'on veut comparer les dispersions autour de la médiane de deux séries
 > statistiques dont les valeurs respectives ont des ordres de grandeur différents. Plus l'écart interquartile relatif est faible, plus la dispersion autour de la médiane est faible. »
 
-> **Encadré bleu** (p.162) — « L'écart-type est une mesure de dispersion qu'on utilise pour mesurer la dispersion des valeurs d'une variable statistique à variable quantitative autour de la
+> **Encadré bleu** (p.162) — « L'écart-type est une mesure de dispersion qu'on utilise pour mesurer la dispersion des valeurs d'une variable statistique [sic : série statistique] à variable quantitative autour de la
 > moyenne de cette série. »
 
 > **Encadré orange** (p.163) — « Soit X une série statistique de valeurs x₁, …, x_p d'effectifs respectifs n₁,…, n_p. On désigne par N l'effectif total (c'est à dire N = n₁ + n₂ +…+ n_p).
@@ -6071,20 +6071,21 @@ deux valeurs centrales. Les écarts-types sont calculés avec V = moyenne des ca
 
 > **Encadré orange** (p.165) — « Soit X une série statistique de moyenne X̄ et d'écart-type σ. On dit que X est une distribution normale ou gaussienne lorsque le polygone des effectifs est tel
 > que environ • 68% des effectifs sont situés dans l'intervalle [X̄ − σ, X̄ + σ] • 95% des effectifs sont situés dans l'intervalle [X̄ − 2σ, X̄ + 2σ], • 99% des effectifs sont situés dans
-> l'intervalle [X̄ − 3σ, X̄ + 3σ]. Dans ce cas, le polygone des effectifs a la forme d'une cloche symétrique par rapport à la moyenne. »
+> l'intervalle [X̄ − 3σ, X̄ + 3σ]. Dans ce cas, le polygone des effectifs a la forme d'une cloche symétrique par rapport à la moyenne. » (Figure : courbe en
+> cloche sur un histogramme, axe gradué de −3 à 3, segments « 68 % », « 95 % », « 99 % ».)
 
 > **Encadré bleu** (p.165) — « Le QI est le quotient intellectuel, il est égal au quotient de l'âge mental par l'âge exact exprimé sous forme d'un pourcentage. »
 
 > **Encadré bleu** (p.166) — « Soient X et Y deux séries statistiques dont les valeurs ont le même ordre de grandeur et d'écarts- type respectifs σ et σ'. Plus l'écart- type est faible, plus
 > la dispersion autour de la moyenne est faible. »
 
-> **Encadré orange** (p.167) — « Soit X une série statistique de moyenne X̄ et d'écart-type σ. Le réel σ/X̄ est dit écart-type relatif de X. Il peut-être exprimé en pourcentage. »
+> **Encadré orange** (p.167) — « Soit X une série statistique de moyenne X̄ et d'écart-type σ. Le réel σ/X̄ est dit écart-type relatif de X. Il peut-être [sic : peut être] exprimé en pourcentage. »
 
 > **Encadré bleu** (p.167) — « Pour comparer deux séries statistiques qui n'ont pas le même ordre de grandeur, on peut comparer leurs écarts-type relatifs respectifs. Plus l'écart-type relatif
 > est faible, plus la dispersion autour de la moyenne est faible. »
 
 > **Encadré bleu** (p.168) — « Soit une série à variable statistique X de moyenne X̄ et d'écart-type σ. L'écart d'une valeur x de la variable par rapport à la moyenne en unités d'écarts-type
-> est égale à (x − X̄)/σ. On l'utilise pour comparer la dispersion de deux valeurs prises par deux variables statistiques, par rapport à leurs moyennes respectives. »
+> est égale [sic : égal] à (x − X̄)/σ. On l'utilise pour comparer la dispersion de deux valeurs prises par deux variables statistiques, par rapport à leurs moyennes respectives. »
 
 > **Encadré orange** (p.169) — « On dit qu'un couple (X, Y) de variables statistiques définit une série double si les deux variables X et Y sont observées simultanément sur une même population.
 > Dans le cas où X et Y sont quantitatives, la série double correspondante est l'ensemble des couples de valeurs numériques prises respectivement par X et Y. »
@@ -6223,8 +6224,8 @@ exportations de l'Angleterre.
 ### Lecture
 
 - Pages lues à l'image : p.157 à 185, 29 sur 29 (figures p.165, 168, 171, 175, 179, 180, 181, 182 relues agrandies). Tableaux recopiés de la couche texte et contrôlés sur l'image.
-- Erreurs de la source : p.159 « 25% » sans « au moins » pour Q₃ ; p.160 « représente » pour représentent ; p.163 **tableau des 220 employés** (celui de la fluorescence, total 80) ; p.163 § 2.2 **données insuffisantes** et « 3.5 »
-  parasite ; p.164 borne 180 pour 181 ; p.168 graduations d'années ; p.168–169 act. 2, deux années de baisse en lettres ; p.174 **six totaux de colonne faux** ; p.175 QCM 2 « deuxième quartile » ; p.178 « résultas », « ont été divisé » ;
+- Erreurs de la source : p.159 « 25% » sans « au moins » pour Q₃ ; p.160 « représente » pour représentent ; p.163 **tableau des 220 employés** (celui de la fluorescence, total 80) ; p.162 « variable statistique à variable quantitative » ; p.163 § 2.2 **données insuffisantes** et « 3.5 »
+  parasite ; p.164 borne 180 pour 181 ; p.167 « peut-être exprimé » ; p.168 « l'écart […] est égale » et graduations d'années ; p.168–169 act. 2, deux années de baisse en lettres ; p.174 **six totaux de colonne faux** ; p.175 QCM 2 « deuxième quartile » ; p.178 « résultas », « ont été divisé » ;
   p.179 **ex. 9, 178,5 pour 176,5 et points placés aux centres** ; p.180 graphique décalé ; p.181 point en trop ; p.182 17 points pour 15 sujets ; p.183 crochets ; p.184 **deux valeurs différentes entre tableau et feuille**.
 - Doutes : la médiane du manuel (rang [N/2] + 1) diffère de la demi-somme usuelle quand N est pair : ne poser à l'élève que des séries où l'on rappelle la définition, ou bien N impair. Vrai-faux 1, 2 et 5 (p.175) à reformuler. La définition
   du QI (p.165) est la formule historique « âge mental / âge réel », à ne pas présenter comme la définition actuelle.

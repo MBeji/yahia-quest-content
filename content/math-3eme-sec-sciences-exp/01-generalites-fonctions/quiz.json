@@ -1,0 +1,152 @@
+{
+  "title": "Test de compréhension ⭐ : Généralités sur les fonctions",
+  "questions": [
+    {
+      "prompt": "On restreint la fonction x ↦ x² − 4x à un intervalle. Pour quel choix obtient-on une fonction croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 5]"
+        },
+        {
+          "id": "c",
+          "text": "[−1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 4]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = (x − 2)² − 4 : f décroît sur ]−∞, 2] puis croît sur [2, +∞[. La restriction à [2, 5] est donc croissante ✓. Chacun des autres intervalles contient des réels situés avant 2, où f décroît.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "E désigne la fonction partie entière. Que vaut E(−3,2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "−3",
+          "misconceptionTag": "math.fn.partie-entiere-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E(x) est le plus grand entier inférieur ou égal à x. Comme −4 ≤ −3,2 < −3, on a E(−3,2) = −4 ✓. Le nombre −3 est plus grand que −3,2 : il ne convient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est croissante sur [0, 2] et décroissante sur [2, 5]. Que peut-on dire de −f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "croissante puis décroissante",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        },
+        {
+          "id": "b",
+          "text": "décroissante puis décroissante"
+        },
+        {
+          "id": "c",
+          "text": "décroissante puis croissante"
+        },
+        {
+          "id": "d",
+          "text": "croissante puis croissante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Prendre l'opposé de chaque image renverse l'ordre : −f est décroissante sur [0, 2] puis croissante sur [2, 5] ✓. Sa courbe est symétrique de C_f par rapport à l'axe des abscisses.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = 3 − x² sur ℝ. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est minorée et non majorée"
+        },
+        {
+          "id": "b",
+          "text": "f est majorée et aussi minorée",
+          "misconceptionTag": "math.fn.majorant-confondu-avec-extremum"
+        },
+        {
+          "id": "c",
+          "text": "f n'est ni majorée ni minorée"
+        },
+        {
+          "id": "d",
+          "text": "f est majorée et non minorée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² ≥ 0 donne f(x) ≤ 3 : f est majorée. En revanche x² dépasse tout nombre quand x grandit, donc f(x) prend des valeurs aussi petites que l'on veut : f n'est pas minorée ✓. Avoir un maximum ne suffit pas pour être bornée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]0, +∞[, laquelle de ces fonctions est décroissante comme somme de deux fonctions décroissantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ 1/x − √x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 1/x + √x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x² − x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ √x − x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x ↦ 1/x est décroissante sur ]0, +∞[ et x ↦ −√x aussi (opposée d'une croissante) : leur somme 1/x − √x est décroissante ✓. Les autres écritures ajoutent une croissante et une décroissante, ce que la règle ne permet pas de conclure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions, définies sur ℝ, est impaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x² − x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x³ − x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x³ − 1"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ |x| + x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour f(x) = x³ − x, f(−x) = −x³ + x = −f(x) : f est impaire ✓. Pour les autres écritures, remplacer x par −x ne donne ni l'image ni son opposé, comme on le voit en x = 1 et x = −1.",
+      "difficulty": 2
+    }
+  ]
+}
