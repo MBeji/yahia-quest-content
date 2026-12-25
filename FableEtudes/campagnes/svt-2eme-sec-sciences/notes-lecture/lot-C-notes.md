@@ -36,12 +36,17 @@ noms arabes des chênes p.186 ; tableau de Taylor p.224 (absent) ; brin d'ADN p.
 - p.181 : plastes distingués « selon la nature du pigment », amyloplastes compris → l'amyloplaste contient de l'amidon, pas de pigment.
 - p.182 : chromosomes condensés dessinés dans un noyau à enveloppe intacte → en interphase, chromatine (p.207).
 - p.185 : « le loup et le chien […] ne sont pas interféconds » → **faux**, descendants fertiles ; chien = *Canis lupus familiaris*. Utiliser âne × cheval.
-- p.186 : le chêne zeen « ne se trouve que dans l'Afrique du nord » → aussi en péninsule Ibérique.
+- p.186 : le chêne zeen « ne se trouve que dans l'Afrique du nord » → aussi en péninsule Ibérique ; nom actuel du chêne zeen : *Quercus canariensis*.
 - p.188 : queue de la Sicilo-sarde « Large et fine » → contradictoire, sans doute « longue et fine ».
-- p.189 : enroulement de la langue donné comme caractère héréditaire → pas un caractère héréditaire simple ; à éviter.
+- p.189 : enroulement de la langue donné comme caractère héréditaire → pas un caractère héréditaire simple ; à éviter. Lobe de l'oreille : héréditaire, mais variation continue.
 - p.191 : le genre Citrus « regroupe 3 espèces » → trois exemples ; le genre en compte davantage.
 - p.192 : « systèmes A,B,O » avec phénotypes + et – → le signe relève du système Rhésus.
 - p.192 : « synthèse de l'hémoglobine par les hématies » → elle a lieu dans leurs cellules précurseurs.
+- p.192, 221 : hémoglobine S « incapable » de transporter les gaz → **inexact** : elle fixe le dioxygène, mais forme des fibres quand il manque ; hématies rigides, qui circulent mal.
+- p.183, IV-1 : « toute cellule animale » a mitochondries et ribosomes → sauf l'hématie mature des mammifères.
+- p.204, 213 : renard, 38 chromosomes → 2n = 34 chez le renard roux, plus des chromosomes surnuméraires (« paires » 17 et 18) ; comptage sur document seulement.
+- p.207 : le centrosome « en prophase se dédouble » → dédoublé en interphase, séparé en prophase.
+- p.222 : « Toute cellule subit un cycle » → seulement les cellules qui se divisent (p.208).
 - p.205 : âne, 66 chromosomes → 62.
 - p.208 : « Le caryotype est identique chez tous les individus » d'une espèce → le nombre l'est ; la paire sexuelle diffère (même page).
 - p.220 : ligne du bœuf, total 100,9 % → coquille probable ; préférer Homme, blé, levure ou colibacille.
@@ -49,6 +54,8 @@ noms arabes des chênes p.186 ; tableau de Taylor p.224 (absent) ; brin d'ADN p.
 - p.221, 225 : (A+T)/(G+C) ≠ 1 présenté comme preuve de l'ordre des bases, « même [entre] individus » → il mesure une proportion et caractérise l'espèce.
 
 ### Contradictions internes et renvois faux
+- p.207 : prophase « la plus longue (15 à 60 minutes) » / télophase « 30 à 60 minutes » → ne pas interroger sur la phase la plus longue.
+- p.203 : chromosomes « qui apparaissent au cours de la division » / p.208 « éléments permanents de la cellule » → retenir : permanents, visibles seulement en division.
 - p.170 : titre du ch. 2 « et d'information génétique » → objet du ch. 4 ; p.232 omet « et diversité » dans le titre du thème.
 - p.178 et p.203 : la numérotation des documents repart à 1 dans le chapitre.
 - p.179 / 182 : mitochondrie à « membrane » faite de deux feuillets / « double membrane » → retenir double membrane.
@@ -71,15 +78,15 @@ noms arabes des chênes p.186 ; tableau de Taylor p.224 (absent) ; brin d'ADN p.
 - p.196 « rought » → rough, « ensemensement » → ensemencement ; p.198 « da la mitose » ; p.203 « ches » → chez.
 - p.216 « énuclées » → énucléés ; p.217 « smouth » → smooth ; p.218 « ses informations » → ces, « protéines intactes? » → sans « ? ».
 - p.219 « L'ADN ou est donc » → mots manquants, « donne » → donné ; p.221 « animique » → anémique ; p.225 « doublle » ; p.227 « l'ors » → lors.
-- p.229 (lexique) : « قنفد » → قنفذ ; « أستعمال » → استعمال.
+- p.229 (lexique) : « قنفد » → قنفذ ; « أستعمال » → استعمال ; « فياضانات » → فيضانات ; « التّركيبة » → التّرتيبة ; « ألكتروني » → إلكتروني.
 
 ### Lu à l'œil ou incertain
 - p.178 : centriole, 9 groupes de 3 tubes (compté). p.204 : Pétunia, 14 chromosomes (compté).
 - p.183, V : repères 2, 3, 7, 9 et 16 incertains ; aucun corrigé imprimé.
-- p.198, 7b : numéros (1) à (6) sans légende ; ordre de (5) et (6) incertain.
-- p.213, non corrigé 2 : place du dessin C (aucun aster visible) la moins sûre.
+- p.198, 7b : numéros (1) à (6) sans légende ; ordre 5 puis 6 probable (cloison en pointillé en 6), non imprimé.
+- p.213, non corrigé 2 : place du dessin C (aucun aster visible) la moins sûre ; métaphase vue d'un pôle possible.
 - p.222 : proportions du disque du cycle cellulaire ; spirale chromosomique rognée.
-- p.226 : chute de la quantité d'ADN aux deux tiers environ de la bande « mitose » ; aucun chiffre sur les axes.
+- p.226 : chute de la quantité d'ADN aux trois quarts environ de la bande « mitose » ; aucun chiffre sur les axes.
 - Lexique, colonne « chapitres servis » : recherche de mots dans la couche texte, pas une lecture des thèmes 1 et 2 ; 14 termes non repérés.
 
 ## (e) Notions pour le manifeste

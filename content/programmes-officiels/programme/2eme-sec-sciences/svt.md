@@ -2507,7 +2507,7 @@ Sommaire du thème (« Dans cette partie, vous étudierez les chapitres suivants
 > ❱ La mer, les lacs, les forêts, les steppes et le Sahara sont des milieux de vie.
 > ❱ Un milieu de vie ou environnement est formé de deux composantes :
 > -les êtres vivants forment l'ensemble vivant.
-> -le lieu où vivent les êtres vivants forment l'ensemble non vivant.
+> -le lieu où vivent les êtres vivants forment [sic : forme] l'ensemble non vivant.
 > ❱ Différentes relations s'établissent entre les êtres vivants d'un même milieu : relations
 > alimentaires, défense du territoire, reproduction…
 > ❱ Une chaîne alimentaire est formée d'êtres vivants reliés par des relations de nutrition,
@@ -3141,7 +3141,7 @@ Données du texte :
 **Document 4** « Escargot avec son opercule » (photo). Texte encadré :
 
 > En hiver, l'escargot, pour se protéger du froid, se retire au fond de sa coquille après l'avoir
-> fermé [sic] avec un opercule calcaire.
+> fermé [sic] avec un opercule calcaire [sic, voir notes : épiphragme].
 >
 > L'opercule est une membrane qui isole le corps mou de l'escargot et le protège du milieu
 > extérieur.
@@ -3171,13 +3171,13 @@ Données du texte :
 >
 > Le fennec, comme d'autres mammifères du désert, présente un corps allongé comparativement aux
 > mammifères des régions froides qui présentent un corps en boule. Cette forme allongée est un
-> autre moyen pour rafraîchir le corps par une meilleure transpiration.
+> autre moyen pour rafraîchir le corps par une meilleure transpiration [sic, voir notes].
 >
 > Selon Bergman [sic], les extrémités du corps des animaux (oreilles, queues et membres)
 > augmentent de surface des régions froides aux régions chaudes.
 >
 > Cette augmentation de surface par rapport à la taille du corps permet un meilleur
-> refroidissement de l'organisme par transpiration.
+> refroidissement de l'organisme par transpiration [sic, voir notes].
 
 **Document 8** « Le varan du désert » et **document 9** « Le dromadaire » (photos). Texte encadré (p.104) :
 
@@ -3697,6 +3697,10 @@ Chaque espèce est un petit nuage ; position lue à l'œil :
 | Alfa | ≈ 17–18 | ≈ 200–400 |
 | Génevrier | ≈ 19–20 | < 200 |
 
+⚠️ Graphe à ne pas interroger pour le chêne liège : il le place vers 1 800–2 000 mm, au-dessus du chêne zen, alors que le texte du
+BILAN dit 600 à 1 800 mm et que le document 8 (p.116) met le chêne zen en humide supérieur et le chêne liège en humide inférieur et
+subhumide (complément du lecteur).
+
 > 2 - LES ETAGES BIOCLIMATIQUES ET LE QUOTIENT D'EMBERGER :
 >
 > Ainsi, le Chêne zen et le Chêne liège sont des plantes indicatrices d'un climat humide. L'Alfa,
@@ -3954,6 +3958,9 @@ Corrigé proposé (complément du lecteur, d'après le BILAN) :
 | Symbiose | + | + | − | − | pour les deux |
 | Compétition | − | − | 0 | 0 | non |
 
+(Pour la compétition, « − − » est la règle générale ; le BILAN ne donne pas de signes. Dans les documents du manuel, l'espèce gagnante est à
+peine touchée, donc proche de 0 : Holcus p.124, P. aurelia p.125, Lemna gibba p.152. Préciser l'exemple dans tout énoncé.)
+
 ### Activité 2 — « ORGANISATION DES RELATIONS ALIMENTAIRES DANS UN ÉCOSYSTÈME » (p.127–133)
 
 > Dans un écosystème, tous les êtres vivants sont reliés les uns aux autres par des relations
@@ -4197,7 +4204,7 @@ Question : « Comment évaluer le flux dans un écosystème ? »
 
 **Document 3 — « Pyramide des biomasses »** : P 1850 g/m² ; C1 97,9 g/m².
 
-**Exercice intégré** — « Représenter les pyramides des biomasses des deux écosystèmes (documents 4 et 5). » Colonne « Productivité (matière sèche en g / m²/an) » :
+**Exercice intégré** — « Représenter les pyramides des biomasses des deux écosystèmes (documents 4 et 5). » Colonne « Productivité (matière sèche en g / m²/an) » [sic : titres « biomasse », données de productivité] :
 
 | Document 4 : « Evolution de la biomasse dans une prairie pâturée » | | Document 5 : « Evolution de la biomasse dans un écosystème marin » | |
 | --- | --- | --- | --- |
@@ -4244,13 +4251,16 @@ excréments et 397 par respiration.)
 > quantité d'énergie utile, par unité de temps et par unité de surface, pour la production de la biomasse de chaque niveau
 > trophique.
 
-**Document 8 — « Pyramides des énergies d'une source chaude de Floride ( Kcal/m2/an) »** : P 8833 · C1 1478 · C2 67 · C3 6.
+**Document 8 — « Pyramides des énergies d'une source chaude [sic, voir notes] de Floride ( Kcal/m2/an) »** : P 8833 · C1 1478 · C2 67 · C3 6.
 
 **Document 9 — « Productivité d'une prairie pâturée par des bovins »** (p.137) :
 
+⚠️ Unité imprimée « /ha/an » **fausse, à lire « /m²/an »** (complément du lecteur) : c'est la prairie du document 12, où 782 g et 71 g ingérés par m²
+donnent, à environ 4,25 kcal/g, les 3 322 et 303 kcal du tableau. Même par m², les 99 000 kcal d'énergie solaire sont environ dix fois trop faibles.
+
 | Grandeur | Valeur imprimée |
 | --- | --- |
-| Energie solaire reçue | 99 000 Kcal/ha/an [sic, voir notes] |
+| Energie solaire reçue | 99 000 Kcal/ha/an [sic, valeur et unité, voir notes] |
 | Production primaire nette | 7 215 Kcal/ha/an |
 | Energie consommée par les bovins | 3 322 Kcal/ha/an |
 | Energie consommée par les invertébrés phytophages | 303 Kcal/ha/an |
@@ -4270,7 +4280,7 @@ Questions :
 > - des consommateurs d’invertébrés
 > 3. Tracer la pyramide des énergies de cette prairie.
 
-(Résolution, complément du lecteur : efficacité photosynthétique 7 215/99 000 ≈ 7,3 % ; bovins 520/3 322 ≈ 15,7 % ; invertébrés phytophages 28/303 ≈
+(Résolution, complément du lecteur : efficacité photosynthétique 7 215/99 000 ≈ 7,3 %, valeur irréaliste (de l'ordre de 1 % dans la réalité) : **ne pas la reprendre** ; bovins 520/3 322 ≈ 15,7 % ; invertébrés phytophages 28/303 ≈
 9,2 % ; consommateurs d'invertébrés 8/28 ≈ 28,6 %, si toute la production d'invertébrés est consommée, ce que l'énoncé ne dit pas. « Efficacité photosynthétique »
 n'est pas défini : production primaire / énergie solaire reçue × 100.)
 
@@ -4413,13 +4423,14 @@ fossilisation, consommateurs ». Éléments imprimés : « Energie solaire », �
 | --- | --- | --- |
 | a | sur le feuillage de l'arbre, flèche venant du CO2 atmosphérique | photosynthèse |
 | b | sur les flèches montant des êtres vivants vers le CO2 | respiration |
-| c | au-dessus de l'usine et du camion, flèche vers le CO2 | combustion |
+| c | au-dessus de l'usine et du camion, sur les deux flèches montant vers le CO2 (usine et four à chaux) | combustion |
 | d | sur la vache | consommateurs |
 | e | entre l'arbre et le maïs, flèches vers la vache et vers le sol | producteurs |
 | f | dans l'ovale du sol | décomposeurs |
 | g | flèche en tirets de l'arbre vers les roches carbonées | fossilisation |
 
-Autres flèches : roches carbonées → usine ; four à chaux (CaCO3) → CO2 atmosphérique, sans lettre.
+Autre flèche : roches carbonées → usine, sans lettre. Pour le four à chaux, une partie du CO2 vient de la décomposition du calcaire (CaCO3), pas d'une
+combustion (complément du lecteur) : ne pas interroger ce point.
 
 ### BILAN (p.143–147) — verbatim
 
@@ -4502,7 +4513,7 @@ Autres flèches : roches carbonées → usine ; four à chaux (CaCO3) → CO2 at
 > consommateurs de premier ordre (niveau trophique II).
 >
 > Les prédateurs et les parasites portent le nom de consommateurs de deuxième ordre (niveau
-> trophique III).
+> trophique III) [sic pour les parasites, voir notes].
 >
 > Les super prédateurs, qui constituent le niveau trophique IV, se nourrissent de prédateurs : ce
 > sont des consommateurs de troisième ordre.
@@ -4721,7 +4732,7 @@ de la p.136 (item ambigu) · **10** a, b · **11** a, b · **12** a, c, d · **1
 
 **1 — Le poisson-anémone**
 
-> 1- Dans la Mer rouge [sic], des poissons appelés poisson - anémone (Amphiprion percula) vivent
+> 1- Dans la Mer rouge [sic, voir notes], des poissons appelés poisson - anémone (Amphiprion percula) vivent
 > entre les tentacules d'une Anémone géante (invertébré). Dans ce type d'association, on constate
 > que tout ennemi, venant attraper le poisson, est dévoré par l'anémone et que le poisson se
 > nourrit des débris des aliments de l'anémone.
@@ -4737,7 +4748,8 @@ de la p.136 (item ambigu) · **10** a, b · **11** a, b · **12** a, c, d · **1
 > attirées par le poisson. Le poisson, protégé contre ses prédateurs, se nourrit des restes des proies dévorées par
 > l'anémone.
 
-Vérification : conforme aux définitions du BILAN.
+Vérification (complément du lecteur) : conforme aux définitions du BILAN ; l'association est toutefois peu « obligatoire » pour l'anémone, qui peut vivre sans le
+poisson. Ne pas reprendre le couple « Mer Rouge / Amphiprion percula » : cette espèce n'y vit pas.
 
 **2 — Le réseau alimentaire de l'océan Antarctique** (p.151)
 
@@ -4839,7 +4851,8 @@ Graphe 1 (« espèces A et B cultivées isolément ») et graphe 2 (« espèces 
 > 2. Commenter et expliquer les résultats obtenus.
 
 (Calcul, complément du lecteur : P = 14 929 000 g ; C1 = 4,8 g ; C2 = 1,2 g. Rapports : C1/P ≈ 0,000032 % ; C2/C1 = 25 %. Ce sont des rapports de biomasses, pas des rendements au
-sens de la p.136, l'ingéré n'étant pas donné.)
+sens de la p.136, l'ingéré n'étant pas donné. Les masses de consommateurs, 4,8 g et 1,2 g pour 500 m² contre près de 15 tonnes de végétaux, sont
+invraisemblables, sans doute données par m² : exercice à ne pas reprendre tel quel.)
 
 **6 — Le jeune corbeau** (p.153)
 
@@ -5155,7 +5168,7 @@ n'atteint 350 ppb. Document 16 : les deux courbes varient globalement en sens in
 > - les polluants organiques issus du rejet des eaux usées (égouts), des élevages, de certaines industries (fromagerie, industrie du papier, huilerie…)
 > - les polluants chimiques :
 >   * nitrates, phosphates issus de l'utilisation excessive d'engrais.
->   * pesticides détruisant les microorganismes nuisibles aux cultures.
+>   * pesticides détruisant les microorganismes nuisibles [sic, voir notes] aux cultures.
 >   * métaux lourds (plomb, mercure…) issus du rejet des déchets industriels, domestiques et agricoles (piles, ferrailles…)
 >   * substances radioactives.
 
@@ -5274,7 +5287,7 @@ Consigne de synthèse :
 > -l'air devient plus chargé en substances nocives (oxydes d'azote, oxydes de carbone) produites
 > par les activités industrielles et les moyens de transport.
 > -les déchets organiques, déversés en excès dans les cours d'eau et les lacs , entraînent une
-> eutrophisation ; leur dégradation par les bactéries devenant inefficaces. Les polluants non
+> eutrophisation ; leur dégradation par les bactéries devenant inefficaces [sic : inefficace]. Les polluants non
 > dégradables par les bactéries qui se retrouvent dans l'eau potable, sont responsables
 > d'intoxications et de maladies. Les pesticides et les métaux fixés par les végétaux sont de plus
 > en plus concentrés à chaque niveau trophique.
@@ -5339,7 +5352,7 @@ Grille de neuf lignes, une case bleue par ligne. Solution (complément du lecteu
 - **Déforestation** : causes (cultures, bois, liège, urbanisation) ; conséquences (ruissellement, érosion, perte de biotopes) ; stades de dégradation de la forêt à pin d'Alep.
 - **Désertification** : climat et activités humaines ; **surpâturage** ; ensablement des oasis.
 - **Salinisation** : eaux saumâtres sans drainage ; sécheresse physiologique des plantes.
-- **Pollution de l'air** : CO2, CO, oxydes d'azote, SO2, ozone, particules, COV, métaux ; origines et effets sur la santé ; ozone nocif au sol, protecteur en altitude (une phrase).
+- **Pollution de l'air** : CO2, CO, oxydes d'azote, SO2, ozone, particules, COV, métaux ; origines et effets sur la santé ; ozone nocif pour la santé, mais protecteur contre les ultraviolets (une phrase ; la distinction sol / altitude est un complément du lecteur, le manuel ne la fait pas).
 - **Pollution de l'eau** : polluants organiques et chimiques ; bactéries aérobies et chute de l'oxygène ; **eutrophisation** ; **concentration des pesticides et des métaux** le long de la chaîne alimentaire.
 - **Actions positives** : reboisement, parcs urbains, fixation des dunes, parcs et réserves, réglementation de la chasse et de la pêche, réintroduction d'espèces, stations d'épuration.
 - **Développement durable** : utilisation durable des ressources « en équilibre avec un développement économique ».
@@ -5723,11 +5736,12 @@ appareil de Golgi.)
 l'un d'entre eux. Indiquer cet intrus. »
 - a - « paroi squelettique, réticulum endoplasmique, cellule animale, noyau » → paroi squelettique.
 - b- « Appareil de Golgi, cellule végétale, centrosome, mitochondrie, chloroplaste. » → centrosome (le mot
-  n'est introduit qu'au chapitre 14, p.207 ; ici le manuel ne parle que de « centriole »).
+  n'est introduit qu'au chapitre 14, p.200 et 207 ; ici le manuel ne parle que de « centriole »).
 
 **IV** — « Pour chaque item, relever la (ou les) bonne(s) réponse(s) : »
 1. « Toute cellule animale montre la présence de : » a- mitochondries · b- plastes · c- ribosomes ·
-   d- paroi squelettique → **a, c**.
+   d- paroi squelettique → **a, c** (réponse du manuel ; « toute » est trop fort : l'hématie mature des
+   mammifères n'a ni noyau, ni mitochondries, ni ribosomes).
 2. « La cellule végétale est caractérisée par la présence : » a- de plastes · b- d'un réticulum
    endoplasmique · c- d'une paroi squelettique · d- d'un noyau → **a, c**.
 3. « La respiration cellulaire se déroule dans : » a- les mitochondries · b- le noyau · c- les
@@ -5883,7 +5897,8 @@ Données mises en tableau (complément de forme du lecteur) :
 | Production annuelle | 12 000 t de liège | 20 000 m³ de bois |
 
 (Complément du lecteur : « ne se trouve que dans l'Afrique du nord » est inexact, ce chêne pousse aussi
-dans la péninsule Ibérique ; à ne pas reprendre.)
+dans la péninsule Ibérique ; à ne pas reprendre. Le chêne zeen de Tunisie est aujourd'hui nommé *Quercus
+canariensis* : ne pas interroger sur le nom d'espèce « faginea ».)
 
 Consigne (verbatim) : « A partir du document 5 et du texte ci-dessus, comparer ces deux espèces en vue de
 déduire des critères de détermination des deux espèces de chêne »
@@ -5981,7 +5996,8 @@ Consignes (verbatim) :
 2. Parmi les différents caractères cités, préciser ceux qui sont héréditaires. »
 
 (Complément du lecteur : l'enroulement de la langue n'est pas un caractère héréditaire simple, de vrais
-jumeaux peuvent différer ; préférer la couleur des fleurs ou les groupes sanguins.)
+jumeaux peuvent différer. Le lobe de l'oreille est héréditaire, mais varie de façon continue entre « libre » et
+« soudé ». Préférer la couleur des fleurs ou les groupes sanguins.)
 
 #### 2- Un caractère, des phénotypes ! (p.190)
 
@@ -6043,6 +6059,9 @@ descriptif ou géographique et caractérise l'espèce.
 | L'oranger (chinois) | Citrus | Sinensis | Citrus sinensis |
 | Le mandarier [sic : mandarinier] | Citrus | reticulata | Citrus reticulata |
 
+(Complément du lecteur : « regroupe 3 espèces » est inexact, le genre Citrus en compte davantage ; ce sont trois
+exemples. Ne pas interroger sur ce nombre.)
+
 « **B -** Une espèce se définit par deux critères essentiels :
 – **le critère de ressemblance :** L'espèce regroupe les individus présentant entre eux des ressemblances
 morphologiques, biochimiques, chromosomiques et comportementales.
@@ -6094,7 +6113,10 @@ cellulaire qui à son tour détermine le phénotype macroscopique.
 respiratoires de façon efficace. »
 
 (Compléments du lecteur : les signes + et – relèvent du système Rhésus, pas du système ABO. La maladie n'est
-pas nommée ici ; c'est la drépanocytose, ch.15, p.221.)
+pas nommée ici ; c'est la drépanocytose, ch.15, p.221. L'hémoglobine est synthétisée dans les cellules
+précurseurs des hématies, non dans l'hématie mature. **« Incapable de transporter les gaz » est inexact** :
+l'hémoglobine S fixe le dioxygène, mais elle forme des fibres quand il manque ; les hématies déformées et rigides
+circulent mal et sont détruites. Ne pas en faire une réponse exacte.)
 
 **Schéma bilan (p.192)** — trois niveaux, individu sain à gauche, individu malade à droite :
 
@@ -6293,7 +6315,9 @@ goutte de carmin froide déposée sur une lame. »
 d'interprétation » : en haut, « chromosomes (cellule en division) » et « chromatine (cellule en
 interphase) » ; en bas, une file de cellules repérées (1) à (6), sans légende imprimée. Lecture (complément
 du lecteur) : (1) interphase, cinq cellules ; (2) prophase ; (3) métaphase ; (4) anaphase ; (5) et (6)
-télophase / cellules filles, l'ordre entre (5) et (6) n'étant pas sûr.
+télophase / cellules filles.
+L'ordre 5 puis 6 est le plus probable : (5) montre deux noyaux sans cloison, (6) une cloison en pointillé entre
+eux ; il n'est pas imprimé.
 
 Consignes (p.198, verbatim) :
 « 1. Réaliser la manipulation
@@ -6329,7 +6353,7 @@ animale (à droite). »
 
 | Phase | Commun aux deux cellules (légendes) | Végétale seulement | Animale seulement |
 | --- | --- | --- | --- |
-| Interphase | membranes nucléaires, chromatine, nucléoles ; puis chromosomes dupliqués | paroi | centrosome |
+| Interphase | membranes nucléaires, chromatine, nucléoles ; puis chromosomes dupliqués | (paroi, dessinée mais non légendée) | centrosome |
 | Prophase | chromosomes à chromatides spiralisées, gonflement du noyau ; puis fuseau achromatique, chromosomes bien individualisés | calotte polaire | deux asters |
 | Métaphase | « les chromosomes se placent à l'équateur du fuseau » | | |
 | Anaphase | « ascension polaire des chromatides filles formant deux lots identiques » | | |
@@ -6411,7 +6435,7 @@ la drosophile. »
 
 | Espèces (imprimé vide ; remplissage = complément du lecteur) | Homme | Renard | Drosophile |
 | --- | --- | --- | --- |
-| Nombre chromosomique caractéristique de l'espèce | 2n = 46 | 2n = 38 | 2n = 8 |
+| Nombre chromosomique caractéristique de l'espèce | 2n = 46 | 2n = 38 (comptage du manuel, voir la remarque sous le document 6) | 2n = 8 |
 | Nombre d'autosomes | 44 | 36 | 6 |
 | Nombre de chromosomes sexuels | 2 | 2 | 2 |
 | Origine des chromosomes (nombre, types et gamètes) | 23 du père (spermatozoïde), 23 de la mère (ovule) | 19 + 19 | 4 + 4 |
@@ -6433,8 +6457,11 @@ la drosophile. »
 | Lapin | 44 | | |
 
 (Compléments du lecteur : la valeur admise pour l'âne domestique est 62, non 66 ; éviter toute question sur
-l'âne. Deux espèces différentes peuvent avoir le même nombre — chimpanzé et pomme de terre, 48 ; chat et
-renard, 38 : le nombre seul n'identifie pas l'espèce.)
+l'âne. Deux espèces différentes peuvent avoir le même nombre — chimpanzé et pomme de terre, 48 ; pois
+et pétunia, 14 : le nombre seul n'identifie pas l'espèce. **Renard** : le manuel compte 38 chromosomes, p.204 et
+corrigé p.213 ; la valeur admise pour le renard roux est 2n = 34, plus un nombre variable de petits chromosomes
+surnuméraires, ici les « paires » 17 et 18. Ne l'utiliser qu'en comptage sur le document, jamais comme donnée à
+savoir, ni pour le comparer au chat.)
 
 Consigne (verbatim) : « Exploiter les informations dégagées des documents 2, 3, 4, 5 et 6 en vue de :
 - dégager les caractéristiques des chromosomes
@@ -6457,6 +6484,9 @@ cinq lettres a à e. Lecture (complément du lecteur) :
 | 5 | deux chromatides épaisses unies au centromère | a | métaphase |
 | 6 | deux chromatides qui se séparent, deux centromères | b | anaphase |
 | 7 | filament simple qui se déspiralise | c | télophase |
+
+(Sur le dessin de l'état 4, les deux chromatides sont confondues en un seul boudin : ne pas demander de les y
+compter. Le chromosome en a bien deux, de l'état 2 à l'état 5.)
 
 Encadrés (verbatim) : « Chaque cellule fille hérite le même nombre de chromosomes que la cellule-mère. » —
 « Une chromatide est un filament constituant un chromosome. Selon le stade de la division, le chromosome
@@ -6566,6 +6596,11 @@ filles issues d'une cellule mère. »
 pour le **nombre** ; le même BILAN montre que la paire sexuelle diffère entre mâle et femelle. Écrire :
 « le nombre de chromosomes est le même ».)
 
+(Contradiction interne, relevée à l'audit : la prophase est dite « la phase la plus longue (15 à 60 minutes) », mais
+la télophase reçoit « 30 à 60 minutes ». **Ne pas demander quelle phase est la plus longue** ; l'anaphase, 2 à 3 minutes,
+est sans ambiguïté la plus courte des durées chiffrées. Autre inexactitude : le centrosome se dédouble pendant
+l'interphase ; en prophase, les deux centrosomes se séparent.)
+
 **Schéma bilan (p.209, sans titre imprimé)** — cycle en spirale, code couleur « Avant la mitose (interphase) »
 en rose, « Mitose » en jaune, chaque secteur doublé d'une petite cellule :
 1. rose : « Duplication des chromosomes » : « Chromosome à 1 chromatide » → « Chromosome à 2 chromatides » ;
@@ -6674,7 +6709,8 @@ de la cellule, sans enveloppe nucléaire. (→ métaphase, plaque équatoriale v
 2) Rétablir, en le justifiant, l'ordre chronologique. » — quatre dessins : A deux lots de chromosomes qui
 s'écartent entre deux asters ; B chromosomes alignés à l'équateur entre deux asters ; C chromosomes groupés au
 centre ; D noyau encore arrondi avec chromosomes, un aster accolé. (→ 1) animale : asters, pas de paroi. 2) D – C –
-B – A : prophase, fin de prophase, métaphase, anaphase ; la place de C, sans aster dessiné, est la moins sûre.)
+B – A : prophase, fin de prophase, métaphase, anaphase ; la place de C, sans aster dessiné, est la moins sûre :
+ce peut aussi être une métaphase vue depuis un pôle, comme à l'exercice 1. Ne pas interroger sur la phase de C.)
 
 **3-** (p.214) « Le document suivant a été réalisé à partir d'une photographie des chromosomes d'une cellule, du
 découpage et du classement de ceux-ci.
@@ -6811,7 +6847,8 @@ l'information génétique » (→ dans le noyau.)
 pneumonie. Il en existe plusieurs souches. GRIFFITH, physiologiste anglais, utilise deux souches S et R ayant des
 caractéristiques différentes :
 S : présente un aspect lisse (smouth [sic : smooth]) grâce à la présence d'une capsule.
-R : sans capsule, a un aspect rugueux (rough). »
+R : sans capsule, a un aspect rugueux (rough).
+Les résultats de l'expérience de Griffith, sont résumés dans le tableau suivant : »
 
 **Document 3 — « les expériences de Griffith »** :
 
@@ -6928,6 +6965,8 @@ dioxygène. »
 
 - **Document 7a — « Hématie d'un individu normal »** (disque biconcave) ; **7b — « Hématie d'un individu animique [sic :
   anémique] (atteinte de drépanocytose) »** (en forme de faucille).
+- « Les documents 8a et 8b présentent deux fragments d'ADN appartenant à une personne saine et une personne atteinte de
+  drépanocytose. »
 - **Documents 8a — « Portion d'ADN d'une personne saine »**, **8b — « Portion d'ADN d'une personne anémique »** —
   dix paires, de haut en bas :
 
@@ -6945,7 +6984,8 @@ dioxygène. »
 | 10 | C – G | C – G |
 
 (Complément du lecteur : « A – A » est impossible, l'adénine ne s'associant qu'à la thymine ; la paire juste est **A – T**.
-Reprendre l'exemple avec A – T.)
+Reprendre l'exemple avec A – T. « Incapables de jouer leur rôle de transporteurs » est inexact : voir la remarque du
+ch.13, p.192.)
 
 Consignes (verbatim) :
 « 1. Comparer les deux portions d'ADN et indiquer la cause de la drépanocytose.
@@ -7087,7 +7127,7 @@ non l'individu ; il n'est pas une preuve de l'ordre des bases comme le laissent 
   brin » (vert ou gris) et « nouveau brin » (orange).
 - **Courbe (p.226, sans numéro)** — ordonnée « quantité d'ADN par cellule » (deux niveaux, Q et 2Q), abscisse « temps », sans
   valeurs. Palier Q pendant G1 ; montée de Q à 2Q pendant S ; palier 2Q pendant G2 et une partie de la mitose ; chute verticale à
-  Q au cours de la mitose (bande orange, vers ses deux tiers, lu à l'œil) ; palier Q ensuite. Accolades : interphase · mitose ·
+  Q au cours de la mitose (bande orange, aux trois quarts environ, lu à l'œil) ; palier Q ensuite. Accolades : interphase · mitose ·
   interphase.
 
 ### Exercices (p.227)
@@ -7124,7 +7164,8 @@ chacune avec un brin ancien et un brin nouveau.)
 | Quantité d'ADN : (q ou 2q) | q | 2q | 2q | q par pôle | q par noyau |
 
 (La consigne « n ou 2n » ne permet pas d'écrire 4n pour la cellule entière en anaphase, réponse pourtant attendue au ch.14,
-p.210, IV-3 : toujours préciser « par pôle » ou « par cellule ».)
+p.210, IV-3 : toujours préciser « par pôle » ou « par cellule ». Pour la cellule entière en anaphase, et en télophase avant
+le partage du cytoplasme : 4n chromosomes à une chromatide, quantité d'ADN 2q.)
 
 ### Concepts / notions — chapitre 15
 
@@ -7133,7 +7174,7 @@ p.210, IV-3 : toujours préciser « par pôle » ou « par cellule ».)
 - **Procaryote** : pas de noyau, chromosome dans le cytoplasme.
 - **Chromosome** = ADN + protéines (**histones**).
 - **Nucléotide** = acide phosphorique + désoxyribose + base azotée (A, T, G, C) ; ADN = **polymère de nucléotides**.
-- **Complémentarité** A–T et G–C, liaisons hydrogène ; A/T = G/C = 1 ; (A+T)/(G+C) variable selon l'espèce.
+- **Complémentarité** A–T et G–C, liaisons hydrogène ; A/T et G/C égaux à 1 (proches de 1 dans les mesures, p.220) ; (A+T)/(G+C) variable selon l'espèce.
 - **Double hélice** (Watson et Crick, 1953) : 2 nm, 3,4 nm par tour, 10 paires par tour.
 - **Information génétique** = séquence (nombre et ordre) des nucléotides ; exemple : drépanocytose, une paire de bases changée.
 - **Cycle cellulaire** : G1, S, G2, M ; quantité d'ADN q → 2q → q ; 15 à 20 h.
@@ -7182,6 +7223,8 @@ ADN polymérase, bases complémentaires.
 > 07–11 thème 2, 12–15 thème 3). Indication établie par recherche du mot dans la couche texte de chaque chapitre, trois
 > chapitres au plus, le plus fourni d'abord ; ce n'est pas une donnée du manuel. « transversal » = mot générique ;
 > « non repéré » = le mot n'apparaît dans la couche texte d'aucun chapitre (il peut figurer dans une image).
+> **Coquilles arabes imprimées, gardées telles quelles dans le tableau, à ne pas recopier** : « قنفد » → قنفذ (hérisson) ;
+> « أستعمال » → استعمال ; « فياضانات » → فيضانات (inondations) ; « التّركيبة » → التّرتيبة (ordonnée) ; « ألكتروني » → إلكتروني.
 
 ### A (p.228)
 
@@ -7591,7 +7634,7 @@ Un chapitre de la plate-forme par chapitre du manuel, dans l'ordre du livre : re
 
 ## 6. Incertitudes, erreurs de la source, à revérifier
 
-Relecture R-7 en cours.
+Relecture R-7 (2026-12-25, trois auditeurs opus en contexte vierge, un par thème) : tous les BILAN, encadrés et définitions comparés mot à mot à la couche texte par script, écarts relus à l'image, 0 mot faux (deux phrases d'introduction rétablies, p.217 et 221) ; 15 chapitres sur 15 conformes, titres et plages ; pages contrôlées à l'image hors sondage des lecteurs : 42 (thème 1), 59 (thème 2), 41 (thème 3). Écarts substantiels corrigés : 20, presque tous des erreurs du manuel recopiées sans signalement ou des corrections du lecteur trop affirmatives. Rapports : `FableEtudes/campagnes/svt-2eme-sec-sciences/r7/`.
 
 Tout ce qui est marqué `[sic]`, « valeur lue à l'œil » ou « contradiction » ne devient jamais une clé ni une affirmation d'un cours sans correction scientifique explicite.
 
@@ -7655,6 +7698,7 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 
 #### Chapitre 07 et présentation
 - p.79 / 93 / 118 : les titres des chapitres 08 et 10 diffèrent entre le sommaire du thème et la page de titre ; la fiche garde la page de titre.
+- p.80 « forment » → « forme » ; « animal végétarien » → « herbivore » ou « phytophage ».
 - p.82 « Elles abritent » → « Ils abritent » ; p.83 « pour mesure la » → « mesurer la » ; p.85 « pression, atmosphérique » → sans virgule ; p.92 « placer » → « placez ».
 - p.89 et 90 : deux formulations des facteurs biotiques ; retenir celle du BILAN.
 - p.91 item 3 : la bonne réponse (b) omet « vivant dans un milieu précis ».
@@ -7664,11 +7708,11 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 - p.93 : le sommaire renvoie à 97, l'activité commence p.94.
 - p.95 « Les plupart » → « La plupart ». « Rose du désert » qui accomplirait son cycle en quelques heures : douteux (sans doute la rose de Jéricho, qui se réhydrate).
 - p.96 : axe en « Lux » de 0 à 100, irréaliste pour une photosynthèse saturée ; sans doute klux. Ne pas interroger l'unité.
-- p.102 « fermé » → « fermée ».
+- p.102 « fermé » → « fermée ». L'« opercule » saisonnier de l'escargot terrestre s'appelle un **épiphragme** ; garder le mot du manuel, sans l'opposer à l'autre dans un exercice.
 - p.102 / 108 : cœur du hérisson actif 190 battements/min (été) ou 100 (printemps, automne) ; en hibernation 20 ou 8. Ne pas mélanger les deux séries.
 - p.103 « Selon Bergman, les extrémités… » : c'est la règle d'**Allen** ; celle de Bergmann porte sur la taille du corps.
-- p.103 : refroidissement du fennec « par transpiration » → surtout perte de chaleur par les vaisseaux des oreilles.
-- p.104 « 40°/° » → 40 % (valeur élevée, 25 à 30 % d'ordinaire) ; « température externe 41°C » → sans doute température du corps.
+- p.103 : refroidissement du fennec « par transpiration » (oreilles et corps allongé, deux passages) → surtout perte de chaleur par les vaisseaux des oreilles.
+- p.104 « 40°/° » → 40 % (valeur élevée, 25 à 30 % d'ordinaire) ; « température externe 41°C » → sans doute température du corps. Eau métabolique de la bosse : le gain net est discuté (la respiration nécessaire fait perdre de l'eau) ; s'en tenir au texte.
 - p.106 « au basses » → « aux basses » ; « impérméable » → « imperméable » ; tissus aquifères classés « physiologiques » au BILAN, anatomiques d'après p.100.
 - p.108 : fréquence « légèrement augmenté » alors qu'elle passe de 8 à 19 (plus du double) ; deux lignes identiques au tableau (4 / 8 / 4,5).
 - p.109 « peut développer » → sans doute « occuper ».
@@ -7677,9 +7721,9 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 - p.110 : sommaire 110, activité p.111. p.111 « emettre » → « émettre ».
 - p.113 / 117 : quotient « pluviothermique » puis « pluviométrique » → pluviothermique ; « degré Kelvin » → kelvin.
 - p.114 : la liste des valeurs de Q omet le « semi-aride moyen » et les humides supérieur et inférieur montrés sur la carte.
-- p.115 : totaux annuels imprimés / somme des mois : Tabarka 1032 / 1040, Thala 470 / 472, Djerba 209 / 219. Prendre un seul des deux pour Q et le dire.
-- p.116 : moyenne annuelle des maxima imprimée / calculée : Aïn Draham 20,2 / 19,3 ; Tunis 22,1 / 23,2 ; Médenine 28,7 / 27,0 (sans effet sur Q).
-- p.115–116, valeurs suspectes : Bizerte janvier M 10,5 (février 15,0) et mois de septembre à novembre identiques à Tunis ; Gafsa juillet m 22,9. Sans effet sur Q pour Bizerte ; valeurs gardées telles quelles.
+- p.115 : totaux annuels imprimés / somme des mois : Tabarka 1032 / 1040, Thala 470 / 472, Djerba 209 / 219. Prendre un seul des deux pour Q et le dire ; l'étage ne change pas (Q 148,4 / 149,6 ; 49,5 / 49,7 ; 29,3 / 30,7). Les 15 autres totaux sont justes, à l'arrondi près.
+- p.116 : moyenne annuelle des maxima imprimée / calculée : Aïn Draham 20,2 / 19,3 ; Tunis 22,1 / 23,2 ; Médenine 28,7 / 27,0 (sans effet sur Q). Écarts de 0,1 à Grombalia et Matmata, négligeables.
+- p.115–116, valeurs suspectes : Bizerte janvier M 10,5 (février 15,0) ; octobre, novembre, décembre et moyenne annuelle (24,9 ; 20,6 ; 16,0 ; 22,1) identiques à Tunis, sans doute recopiés d'une ligne à l'autre (septembre diffère : 29,2 et 30,2) ; Gafsa juillet m 22,9. Sans effet sur Q pour Bizerte ; valeurs gardées telles quelles.
 - p.116 doc 8 : colonne « P.A + G.o » sans aucun « + ».
 - p.117 : graphe, chêne liège ≈ 1 800–2 000 mm ; texte, 600 à 1 800 mm ; le graphe place le liège en plus humide que le zen, à l'inverse du doc 8. Exclure ce point des exercices.
 - p.117 : l'Alfa, une graminée, figure parmi les « arbres ». Rémada est citée sans séries de données.
@@ -7687,36 +7731,44 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 #### Chapitre 10
 - p.120 : chenille processionnaire présentée comme parasite du pin ; discutable (insecte phytophage).
 - p.122 : Rhizobium transforme l'azote de l'air en « nitrates » → en ammonium puis composés azotés ; « oraganiques » → « organiques ».
+- p.124–126, 152 : signes de la compétition ; « − − » en général, mais l'espèce gagnante est proche de 0 dans les documents. Préciser l'exemple.
 - p.124 « azotes » → « azote ». p.125 « idividus » → « individus » (et axes de 11a et 11b).
 - p.128 « NO2… » → NO3⁻ (le BILAN p.144 écrit NH4, NO3) ; « utiliseés pour les » → « utilisées par les ».
 - p.130 / 131 : numéro « 1-3 » répété → 1-4 ; p.130 steppe de Bouhedma « dépourvue d'arbres », p.165 « steppe arborée » : contradiction.
 - p.131 : omnivores rangés parmi les carnivores ; à ne pas reprendre.
+- p.132 : chiffres des cerfs de l'Arizona (plateau de Kaibab) aujourd'hui contestés ; les utiliser comme données d'exercice, pas comme faits établis.
 - p.135 : docs 4 et 5 titrés « biomasse », données en productivité (g/m²/an).
 - p.136 « pyramide des biomasse » → « biomasses » ; « pairies » → « prairies ».
-- p.137 : énergie solaire 99 000 kcal/ha/an, irréaliste (de l'ordre de 10¹⁰) ; unité suspecte. Les rapports restent calculables.
+- p.136 doc 8 : « source chaude de Floride » : sans doute Silver Springs, grande source d'eau douce tempérée et non thermale ; écrire « une source de Floride ».
+- p.137 doc 9 : unité « kcal/ha/an » fausse → **kcal/m²/an** (782 g × 4,25 ≈ 3 322 et 71 g × 4,27 ≈ 303, prairie du doc 12). Énergie solaire de 99 000 : encore dix fois trop faible par m² (environ 10⁶ kcal/m²/an ; 10¹⁰ par ha). Les rendements des consommateurs restent calculables ; l'efficacité photosynthétique de 7,3 % est irréaliste (ordre de 1 %) et ne se reprend pas.
 - p.138 : doc 12 « par hectare », alors que p.136 donne les mêmes 782, 290 et 10 en g/m²/an → par m² ; « Poucentage » → « Pourcentage ».
 - p.136 / 138 : croissance de la vache, 10 g (viande seule, Re 1,3 %) ou 95 g (avec le lait, 12,1 %) ; préciser lequel dans tout énoncé.
 - p.140 « tâches » → « taches ».
 - p.141 : sept termes pour six cases, sans corrigé ; la correspondance de la fiche est une proposition.
 - p.141 : carbone « élément le plus abondant du monde vivant et du monde minéral » : faux (l'oxygène dans les deux cas, en masse).
+- p.142 : la case c couvre aussi la flèche du four à chaux ; le CO2 du calcaire vient d'une décomposition, pas d'une combustion.
+- p.144 : parasites tous classés consommateurs de 2ème ordre : faux pour ceux des végétaux (orobanche, chenille processionnaire p.120), qui sont de 1er ordre. Ne pas interroger le niveau trophique d'un parasite.
 - p.146 : passage du carbone minéral à l'organique « exclusivement » par les végétaux chlorophylliens ; vrai à ce niveau, la chimiosynthèse est ignorée.
 - p.149 item 8 : aucune formule n'est celle du Re de la p.136 (P/I × 100) ; b est le rendement d'assimilation. À écarter. Items 9 et 13 ambigus.
+- p.150 : *Amphiprion percula* ne vit pas en mer Rouge ; le seul poisson-anémone y est *A. bicinctus*. Écrire « un poisson-anémone ».
 - p.150 item 14 : schémas b et c équivalents ; « néfastes » → « néfaste » ; symbiose anémone-poisson « obligatoire » : discutable.
 - p.151 : corrigés numérotés 2 et 3 au lieu de 1 et 2 ; océan Antarctique « le plus vaste écosystème » : douteux ; la flèche krill → plancton animal n'est pas exploitée.
 - p.152 : numéro 2 répété, titre « exercices non corrigés » absent.
-- p.153 ex. 5 : « rendement écologique de croissance » demandé à partir de seules biomasses : impossible au sens de la p.136.
+- p.153 ex. 5 : « rendement écologique de croissance » demandé à partir de seules biomasses : impossible au sens de la p.136. Consommateurs 4,8 g et 1,2 g pour 500 m² : invraisemblable, sans doute par m².
 - p.154 : 263 espèces annoncées, 222 détaillées (200 + 16 + 2 + 4).
 
 #### Chapitre 11
 - p.156 « Jandouba » → « Jendouba » ; p.165 « Accacia » → « Acacia », « Bouhadma » → « Bouhedma ».
 - p.158 : 16 km² = **1 600 ha**, pas « plus de 10 000 ha ».
+- p.159 « Medjarda » → « Medjerda ».
 - p.159 « contribuent » → « contribue » ; p.160 « tranport » → « transport » ; p.160 et 162 « souffre » → « soufre » ; p.162 « Effects » → « Effets », « Volatilles » → « Volatils ».
 - p.161 : ppb « partie par billion » → partie par **milliard** (10⁻⁹).
 - p.161 doc 16 : axes « en ppm », sans doute ppb ; titre « dioxyde d'azote », légende « Oxydes d'azote » ; décembre absent.
 - p.161–162 : ozone formé à partir de CO2 ou de SO2 : faux ; ses précurseurs sont NOx, CO et COV.
 - p.163 « matère » → « matière » ; « Une eau qui contient des substances organiques est polluée » : excessif.
+- p.163 : pesticides « détruisant les microorganismes nuisibles » : restrictif ; ils visent surtout insectes, champignons et mauvaises herbes.
 - p.163 : eutrophisation attribuée à la seule matière organique ; elle est due surtout aux nitrates et phosphates. S'en tenir au texte sans exclure ces causes.
-- p.167 « aux détriments » → « au détriment ». p.168 item 1 : b défendable.
+- p.167 « aux détriments » → « au détriment » ; « inefficaces » → « inefficace ». p.168 item 1 : b défendable.
 
 #### Valeurs lues à l'œil
 - p.84 (cartes), 94, 96, 111–112 (cartes), 114, 117, 124, 125, 132, 152, 161, 163 (allure seulement, axe non gradué) : à utiliser avec « environ ».
@@ -7733,12 +7785,17 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 - p.181 : plastes distingués « selon la nature du pigment », amyloplastes compris → l'amyloplaste contient de l'amidon, pas de pigment.
 - p.182 : chromosomes condensés dessinés dans un noyau à enveloppe intacte → en interphase, chromatine (p.207).
 - p.185 : « le loup et le chien […] ne sont pas interféconds » → **faux**, descendants fertiles ; chien = *Canis lupus familiaris*. Utiliser âne × cheval.
-- p.186 : le chêne zeen « ne se trouve que dans l'Afrique du nord » → aussi en péninsule Ibérique.
+- p.186 : le chêne zeen « ne se trouve que dans l'Afrique du nord » → aussi en péninsule Ibérique ; nom actuel du chêne zeen : *Quercus canariensis*.
 - p.188 : queue de la Sicilo-sarde « Large et fine » → contradictoire, sans doute « longue et fine ».
-- p.189 : enroulement de la langue donné comme caractère héréditaire → pas un caractère héréditaire simple ; à éviter.
+- p.189 : enroulement de la langue donné comme caractère héréditaire → pas un caractère héréditaire simple ; à éviter. Lobe de l'oreille : héréditaire, mais variation continue.
 - p.191 : le genre Citrus « regroupe 3 espèces » → trois exemples ; le genre en compte davantage.
 - p.192 : « systèmes A,B,O » avec phénotypes + et – → le signe relève du système Rhésus.
 - p.192 : « synthèse de l'hémoglobine par les hématies » → elle a lieu dans leurs cellules précurseurs.
+- p.192, 221 : hémoglobine S « incapable » de transporter les gaz → **inexact** : elle fixe le dioxygène, mais forme des fibres quand il manque ; hématies rigides, qui circulent mal.
+- p.183, IV-1 : « toute cellule animale » a mitochondries et ribosomes → sauf l'hématie mature des mammifères.
+- p.204, 213 : renard, 38 chromosomes → 2n = 34 chez le renard roux, plus des chromosomes surnuméraires (« paires » 17 et 18) ; comptage sur document seulement.
+- p.207 : le centrosome « en prophase se dédouble » → dédoublé en interphase, séparé en prophase.
+- p.222 : « Toute cellule subit un cycle » → seulement les cellules qui se divisent (p.208).
 - p.205 : âne, 66 chromosomes → 62.
 - p.208 : « Le caryotype est identique chez tous les individus » d'une espèce → le nombre l'est ; la paire sexuelle diffère (même page).
 - p.220 : ligne du bœuf, total 100,9 % → coquille probable ; préférer Homme, blé, levure ou colibacille.
@@ -7746,6 +7803,8 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 - p.221, 225 : (A+T)/(G+C) ≠ 1 présenté comme preuve de l'ordre des bases, « même [entre] individus » → il mesure une proportion et caractérise l'espèce.
 
 #### Contradictions internes et renvois faux
+- p.207 : prophase « la plus longue (15 à 60 minutes) » / télophase « 30 à 60 minutes » → ne pas interroger sur la phase la plus longue.
+- p.203 : chromosomes « qui apparaissent au cours de la division » / p.208 « éléments permanents de la cellule » → retenir : permanents, visibles seulement en division.
 - p.170 : titre du ch. 2 « et d'information génétique » → objet du ch. 4 ; p.232 omet « et diversité » dans le titre du thème.
 - p.178 et p.203 : la numérotation des documents repart à 1 dans le chapitre.
 - p.179 / 182 : mitochondrie à « membrane » faite de deux feuillets / « double membrane » → retenir double membrane.
@@ -7768,13 +7827,13 @@ Structure : aucun encadré « Objectifs » dans les six chapitres ; un seul sch�
 - p.196 « rought » → rough, « ensemensement » → ensemencement ; p.198 « da la mitose » ; p.203 « ches » → chez.
 - p.216 « énuclées » → énucléés ; p.217 « smouth » → smooth ; p.218 « ses informations » → ces, « protéines intactes? » → sans « ? ».
 - p.219 « L'ADN ou est donc » → mots manquants, « donne » → donné ; p.221 « animique » → anémique ; p.225 « doublle » ; p.227 « l'ors » → lors.
-- p.229 (lexique) : « قنفد » → قنفذ ; « أستعمال » → استعمال.
+- p.229 (lexique) : « قنفد » → قنفذ ; « أستعمال » → استعمال ; « فياضانات » → فيضانات ; « التّركيبة » → التّرتيبة ; « ألكتروني » → إلكتروني.
 
 #### Lu à l'œil ou incertain
 - p.178 : centriole, 9 groupes de 3 tubes (compté). p.204 : Pétunia, 14 chromosomes (compté).
 - p.183, V : repères 2, 3, 7, 9 et 16 incertains ; aucun corrigé imprimé.
-- p.198, 7b : numéros (1) à (6) sans légende ; ordre de (5) et (6) incertain.
-- p.213, non corrigé 2 : place du dessin C (aucun aster visible) la moins sûre.
+- p.198, 7b : numéros (1) à (6) sans légende ; ordre 5 puis 6 probable (cloison en pointillé en 6), non imprimé.
+- p.213, non corrigé 2 : place du dessin C (aucun aster visible) la moins sûre ; métaphase vue d'un pôle possible.
 - p.222 : proportions du disque du cycle cellulaire ; spirale chromosomique rognée.
-- p.226 : chute de la quantité d'ADN aux deux tiers environ de la bande « mitose » ; aucun chiffre sur les axes.
+- p.226 : chute de la quantité d'ADN aux trois quarts environ de la bande « mitose » ; aucun chiffre sur les axes.
 - Lexique, colonne « chapitres servis » : recherche de mots dans la couche texte, pas une lecture des thèmes 1 et 2 ; 14 termes non repérés.
