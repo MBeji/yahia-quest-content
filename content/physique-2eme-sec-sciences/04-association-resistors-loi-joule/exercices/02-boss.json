@@ -1,0 +1,117 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des réseaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calculer la résistance équivalente entre A et B, en ohm.\n<svg viewBox=\"0 0 340 165\"><title>Association mixte entre les points A et B</title><circle cx=\"20\" cy=\"60\" r=\"3\" fill=\"#0f172a\"/><text x=\"20\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"320\" cy=\"60\" r=\"3\" fill=\"#0f172a\"/><text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M20 60 L35 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"35\" y=\"50\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"60\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 Ω</text><path d=\"M85 60 L110 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M110 60 L110 25 L175 25\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"175\" y=\"15\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"200\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">36 Ω</text><path d=\"M225 25 L300 25 L300 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M110 60 L110 110 L115 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"115\" y=\"100\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"140\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 Ω</text><path d=\"M165 110 L190 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M190 110 L190 85 L210 85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"210\" y=\"75\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"235\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">24 Ω</text><path d=\"M260 85 L285 85 L285 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M190 110 L190 140 L210 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"210\" y=\"130\" width=\"50\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"235\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 Ω</text><path d=\"M260 140 L285 140 L285 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M285 110 L300 110 L300 60 L320 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"60\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"190\" cy=\"110\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"285\" cy=\"110\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"300\" cy=\"60\" r=\"3\" fill=\"#0f172a\"/></svg>",
+      "answerKey": {
+        "value": 20,
+        "unit": "Ω"
+      },
+      "explanation": "24 // 12 = 8 Ω ; avec 10 Ω en série : 18 Ω ; puis 36 // 18 = 12 Ω ; enfin 8 + 12 = 20 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois résistors identiques : R1 est en série avec l'association en parallèle de R2 et R3. R1 dissipe 8 W. Quelle puissance dissipe R2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 W",
+          "misconceptionTag": "phys.ohm.puissance-carre-oublie"
+        },
+        {
+          "id": "b",
+          "text": "2 W"
+        },
+        {
+          "id": "c",
+          "text": "8 W",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "d",
+          "text": "16 W"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "R2 et R3 sont identiques : le courant I de R1 se partage en deux moitiés. Avec 𝒫 = R·I², une intensité deux fois plus petite donne une puissance quatre fois plus petite : 8 / 4 = 2 W. Répondre 4 W oublie le carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un résistor sous tension constante dissipe 100 W. On place un second résistor identique en série avec lui, sur la même source. Quelle est la puissance dissipée par l'ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 W"
+        },
+        {
+          "id": "b",
+          "text": "200 W",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "c",
+          "text": "100 W",
+          "misconceptionTag": "phys.assoc.equivalente-mal-encadree"
+        },
+        {
+          "id": "d",
+          "text": "25 W"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La résistance équivalente double, à tension égale 𝒫 = U²/R est divisée par 2 : 50 W. Deux résistors en parallèle donneraient 200 W, et 25 W est la puissance d'un seul des deux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Résistors : 40 Ω en série avec l'association en parallèle de 60 Ω et 120 Ω, le tout sous 16 V. Calculer l'intensité dans le résistor de 120 Ω, en mA, à l'unité.",
+      "answerKey": {
+        "value": 67,
+        "tolerance": 1,
+        "unit": "mA"
+      },
+      "explanation": "60 // 120 = 40 Ω, total 80 Ω, I = 16 / 80 = 0,20 A. La tension du groupe est 40 × 0,20 = 8,0 V, donc I = 8,0 / 120 ≈ 0,067 A, soit 67 mA.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor de 25 Ω est parcouru par 2,0 A. Au bout de combien de minutes a-t-il dégagé 30 kJ ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "min"
+      },
+      "explanation": "𝒫 = R·I² = 25 × 4,0 = 100 W. Δt = 30 000 / 100 = 300 s, soit 5 min.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ne dispose que de résistors de 100 Ω, 220 Ω et 330 Ω (plusieurs de chaque). Quel montage donne 150 Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 Ω en parallèle avec deux 100 Ω en série"
+        },
+        {
+          "id": "b",
+          "text": "220 Ω en série avec deux 220 Ω en parallèle"
+        },
+        {
+          "id": "c",
+          "text": "330 Ω en parallèle avec deux 100 Ω en série"
+        },
+        {
+          "id": "d",
+          "text": "100 Ω en série avec deux 100 Ω en parallèle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux 100 Ω en parallèle valent 50 Ω, et 100 + 50 = 150 Ω. Les autres montages donnent environ 67 Ω, 330 Ω et 125 Ω.",
+      "difficulty": 3
+    }
+  ]
+}
