@@ -76,7 +76,7 @@ Soit f définie sur un intervalle ouvert I et a un réel de I. f est **continue 
 :::
 
 ::: propriete
-Un tracé continu de C_f sur un intervalle ouvert I montre que f est continue en tout réel de I. Un saut du tracé au point A(a, f(a)) montre que f est discontinue en a. Cas limite : une pointe (un angle) n'est pas un saut.
+Un tracé continu de C_f sur un intervalle ouvert I montre que f est continue en tout réel de I. Un saut du tracé au point A(a ; f(a)) montre que f est discontinue en a. Cas limite : une pointe (un angle) n'est pas un saut.
 :::
 
 ::: verifie À toi : une autre précision
@@ -253,7 +253,7 @@ Soit f définie et **positive** sur un intervalle ouvert I, et a un réel de I. 
 </svg>
 :::
 
-Le point marqué est (3, q(3)) : de part et d'autre, la courbe ne fait aucun saut.
+Le point marqué est (3 ; q(3)) : de part et d'autre, la courbe ne fait aucun saut.
 
 ::: exemple La continuité de q en 3
 
@@ -335,7 +335,7 @@ Soit g(x) = 2x − 1 si x ≤ 2, et g(x) = x² si x > 2.
 :::
 
 ::: piege
-**Erreur : tester un seul côté.** La branche de gauche passe bien par le point (2, 3), et l'on conclut trop vite « g est continue en 2 ». Il manque le côté droit.
+**Erreur : tester un seul côté.** La branche de gauche passe bien par le point (2 ; 3), et l'on conclut trop vite « g est continue en 2 ». Il manque le côté droit.
 :::
 
 ::: propriete
@@ -395,7 +395,7 @@ f est **continue sur ]a ; b[** si elle est continue en tout réel de ]a ; b[. Su
 
 1. La continuité en −1 impose à la droite la valeur −2.
 2. La continuité en 2 lui impose la valeur 2² = 4.
-3. Sa pente vaut (4 − (−2))/(2 − (−1)) = 2 ; passant par (2, 4), elle a pour équation y = 2x.
+3. Sa pente vaut (4 − (−2))/(2 − (−1)) = 2 ; passant par (2 ; 4), elle a pour équation y = 2x.
 
 :::
 
