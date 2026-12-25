@@ -84,29 +84,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est continue sur [1 ; 5], avec f(1) = −2 et f(5) = 3. Qu'est-ce qui est garanti ?",
+      "prompt": "On sait que f(2) = −1 et f(6) = 4. Quelle information supplémentaire suffit à garantir une solution de f(x) = 0 dans [2, 6] ?",
       "options": [
         {
           "id": "a",
-          "text": "f(x) = 0 a exactement une solution dans [1 ; 5]",
-          "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
+          "text": "f est définie sur [2, 6]",
+          "misconceptionTag": "math.ana.continuite-confondue-avec-definie"
         },
         {
           "id": "b",
-          "text": "f(x) = 4 n'a aucune solution dans l'intervalle [1 ; 5]",
-          "misconceptionTag": "math.ana.image-intervalle-par-les-bornes"
+          "text": "f est croissante sur [2, 6]"
         },
         {
           "id": "c",
-          "text": "f(x) = 0 a au moins une solution dans [1 ; 5]"
+          "text": "f est continue sur [2, 6]"
         },
         {
           "id": "d",
-          "text": "f est une fonction croissante sur [1 ; 5]"
+          "text": "f est continue à droite en 2"
         }
       ],
       "correctOption": "c",
-      "explanation": "0 est entre f(1) = −2 et f(5) = 3 : il y a au moins une solution. Le théorème ne dit ni combien il y en a, ni comment f varie, ni si f peut dépasser 3.",
+      "explanation": "0 est entre f(2) = −1 et f(6) = 4. Si f est continue sur [2, 6], le théorème donne au moins une solution. Une fonction seulement définie, ou même croissante, peut sauter de −1 à 4 sans passer par 0.",
       "difficulty": 2
     },
     {

@@ -1,0 +1,179 @@
+{
+  "title": "Test de compréhension ⭐ : Limites et continuité",
+  "questions": [
+    {
+      "prompt": "Dans la définition de la limite L de f en a, on écrit 0 < |x − a| < α, et non |x − a| < α. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour imposer x > a : on approche de a seulement par la droite"
+        },
+        {
+          "id": "b",
+          "text": "Pour que f(x) ne puisse jamais prendre la valeur L près de a"
+        },
+        {
+          "id": "c",
+          "text": "Pour écarter x = a : la valeur en a ne joue aucun rôle"
+        },
+        {
+          "id": "d",
+          "text": "Pour obliger la fonction f à être définie et continue en a"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La condition 0 < |x − a| signifie x ≠ a. La limite ne dépend pas de f(a), et f peut même ne pas être définie en a.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction f(x) = x³ + 3x² − 1 est un polynôme. Calcule la limite de f en −2.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Un polynôme est continu en −2 : la limite est f(−2) = −8 + 12 − 1 = 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = 2x − 3 pour tout réel x ≠ 4, et f(4) = 7. Quelle est la limite de f en 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "7",
+          "misconceptionTag": "math.ana.limite-confondue-avec-valeur"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "Pas de limite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour x ≠ 4, f(x) = 2x − 3, qui tend vers 5. La valeur f(4) = 7 n'intervient pas dans la limite.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "f et g sont définies près de a. En a, f a pour limite 4 et g a pour limite 0. Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "f + g a pour limite 4 en a"
+        },
+        {
+          "id": "b",
+          "text": "f × g a pour limite 0 en a"
+        },
+        {
+          "id": "c",
+          "text": "g/f a pour limite 0 en a"
+        },
+        {
+          "id": "d",
+          "text": "f/g a pour limite 0 en a"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Somme : 4 + 0 = 4. Produit : 4 × 0 = 0. Quotient g/f : 0/4 = 0, car la limite de f n'est pas nulle. Pour f/g, la limite du dénominateur est 0 : le théorème ne s'applique pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque limite en 0 à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "|3x|/x, à droite en 0"
+        },
+        {
+          "id": "l2",
+          "text": "|3x|/x, à gauche en 0"
+        },
+        {
+          "id": "l3",
+          "text": "3x²/|x|, en 0"
+        },
+        {
+          "id": "l4",
+          "text": "(x² + 2x)/x, en 0"
+        },
+        {
+          "id": "r1",
+          "text": "0"
+        },
+        {
+          "id": "r2",
+          "text": "−3"
+        },
+        {
+          "id": "r3",
+          "text": "2"
+        },
+        {
+          "id": "r4",
+          "text": "3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Si x > 0, |3x|/x = 3 ; si x < 0, |3x|/x = −3. Pour x ≠ 0, 3x²/|x| = 3|x| tend vers 0 et (x² + 2x)/x = x + 2 tend vers 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² + 4x)/x pour x ≠ 0. Quelle fonction F est le prolongement par continuité de f en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = f(x) si x ≠ 0, et F(0) = 0",
+          "misconceptionTag": "math.ana.zero-sur-zero-conclu"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = f(x) si x ≠ 4, et F(4) = 0"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = f(x) si x ≠ 0, et F(4) = 0"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = f(x) si x ≠ 0, et F(0) = 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x ≠ 0, f(x) = x + 4, donc la limite de f en 0 est 4. On pose F(0) = 4 et F(x) = f(x) ailleurs.",
+      "difficulty": 2
+    }
+  ]
+}

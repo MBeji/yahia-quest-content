@@ -7,81 +7,66 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "On cherche une fonction f qui n'est pas continue en 0 alors que |f| l'est. Laquelle convient ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "f(x) = 2 si x ≥ 0, et f(x) = −2 si x < 0"
-        },
-        {
-          "id": "b",
-          "text": "f(x) = 2 si x ≥ 0, et f(x) = −1 si x < 0"
-        },
-        {
-          "id": "c",
-          "text": "f(x) = x si x ≥ 0, et f(x) = −x si x < 0"
-        },
-        {
-          "id": "d",
-          "text": "f(x) = x si x ≥ 0, et f(x) = 2x si x < 0"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Pour la première, |f(x)| = 2 pour tout x : |f| est continue, mais f saute de −2 à 2. Pour la deuxième, |f| saute aussi. Les deux dernières sont continues en 0.",
+      "type": "numeric",
+      "prompt": "f(x) = x + 1 si x ≤ 2, et f(x) = 2x + m si x > 2. Pour quelle valeur de m la fonction |f| est-elle continue en 2 alors que f ne l'est pas ?",
+      "answerKey": {
+        "value": -7
+      },
+      "explanation": "f(2) = 3 et, à droite, 2x + m s'approche de 4 + m. |f| est continue en 2 si |4 + m| = 3, donc m = −1 ou m = −7. Avec m = −1, f est continue en 2. Avec m = −7, f saute de 3 à −3 : m = −7.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "h(x) = x² si x < −1 ; h(x) = ax + b si −1 ≤ x ≤ 2 ; h(x) = x² + 3 si x > 2. h est continue sur ℝ. Calcule h(1).",
+      "prompt": "c est un réel. On pose k(x) = x² si x ≤ c, et k(x) = 2x + 3 si x > c. Quel est le plus grand réel c pour lequel k est continue sur ℝ ?",
       "answerKey": {
-        "value": 5
+        "value": 3
       },
-      "explanation": "En −1 : −a + b = 1. En 2 : 2a + b = 7. On trouve a = 2 et b = 3. Donc h(1) = 2 + 3 = 5.",
+      "explanation": "Chaque morceau est continu : seul le raccord en c compte. Il faut c² = 2c + 3, soit (c − 3)(c + 1) = 0. Les valeurs sont −1 et 3 ; la plus grande est 3.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x² − 4x. Quelle est l'image f(]1 ; 5]) ?",
+      "prompt": "Soit f(x) = x² − 4x. Quelle est l'image f(]1, 5]) ?",
       "options": [
         {
           "id": "a",
-          "text": "]−3 ; 5]",
+          "text": "]−3, 5]",
           "misconceptionTag": "math.ana.image-intervalle-par-les-bornes"
         },
         {
           "id": "b",
-          "text": "[−4 ; −3["
+          "text": "[−4, −3["
         },
         {
           "id": "c",
-          "text": "[−3 ; 5]"
+          "text": "[−3, 5]"
         },
         {
           "id": "d",
-          "text": "[−4 ; 5]"
+          "text": "[−4, 5]"
         }
       ],
       "correctOption": "d",
-      "explanation": "f décroît sur ]1 ; 2] de −3 (exclu) à −4, puis croît sur [2 ; 5] de −4 à 5. L'image est [−4 ; 5] : le minimum −4 est atteint en 2.",
+      "explanation": "f décroît sur ]1, 2] de −3 (exclu) à −4, puis croît sur [2, 5] de −4 à 5. L'image est [−4, 5] : le minimum −4 est atteint en 2.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = √((x − 1)/(x + 2)). Quel est le plus grand ensemble sur les intervalles duquel f est continue ?",
+      "prompt": "Soit f(x) = √((x − 1)/(x + 2)). Quel est l'ensemble de définition de f, sur les intervalles duquel elle est continue ?",
       "options": [
         {
           "id": "a",
-          "text": "]−∞ ; −2] ∪ [1 ; +∞["
+          "text": "]−∞, −2] ∪ [1, +∞["
         },
         {
           "id": "b",
-          "text": "]−2 ; 1] ∪ [1 ; +∞["
+          "text": "]−2, 1]"
         },
         {
           "id": "c",
-          "text": "]−∞ ; −2[ ∪ [1 ; +∞["
+          "text": "]−∞, −2[ ∪ [1, +∞["
         },
         {
           "id": "d",
-          "text": "[1 ; +∞["
+          "text": "[1, +∞["
         }
       ],
       "correctOption": "c",
@@ -90,7 +75,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "f(x) = x³ + 2x − 6 est continue sur ℝ, avec f(1) = −3 et f(2) = 6. Fais trois pas de dichotomie à partir de [1 ; 2]. Quelle est la borne de gauche du dernier intervalle obtenu ? (nombre décimal)",
+      "prompt": "f(x) = x³ + 2x − 6 est continue sur ℝ, avec f(1) = −3 et f(2) = 6. Fais trois pas de dichotomie à partir de [1, 2]. Quelle est la borne de gauche du dernier intervalle obtenu ? (nombre décimal)",
       "answerKey": {
         "value": 1.375
       },
@@ -102,19 +87,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Pour tout h > 0, on a g(x) > 3 sur ]4 − h ; 4 + h["
+          "text": "Pour tout h > 0, on a g(x) > 3 sur ]4 − h, 4 + h["
         },
         {
           "id": "b",
-          "text": "Il existe h > 0 tel que g(x) > 3 sur ]4 − h ; 4 + h["
+          "text": "Il existe h > 0 tel que g(x) > 3 sur ]4 − h, 4 + h["
         },
         {
           "id": "c",
-          "text": "Il existe h > 0 tel que g(x) = 6 sur ]4 − h ; 4 + h["
+          "text": "Il existe h > 0 tel que g(x) = 6 sur ]4 − h, 4 + h["
         },
         {
           "id": "d",
-          "text": "Pour tout réel x de son ensemble, on a g(x) > 3"
+          "text": "Pour tout x où g est définie, on a g(x) > 3"
         }
       ],
       "correctOption": "b",

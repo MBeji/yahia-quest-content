@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐ Révision : Choisir le bon théorème",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "f est définie près du réel a. Associe chaque hypothèse à la conclusion qu'elle permet.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "f est définie en a et continue en a"
+        },
+        {
+          "id": "l2",
+          "text": "f(x) ≤ 0 pour x ≠ a, et f a une limite L en a"
+        },
+        {
+          "id": "l3",
+          "text": "g est continue en a, et f(x) = g(x) pour x ≠ a"
+        },
+        {
+          "id": "l4",
+          "text": "f a la même limite M à droite et à gauche en a"
+        },
+        {
+          "id": "r1",
+          "text": "L ≤ 0"
+        },
+        {
+          "id": "r2",
+          "text": "La limite de f en a est f(a)"
+        },
+        {
+          "id": "r3",
+          "text": "La limite de f en a est M"
+        },
+        {
+          "id": "r4",
+          "text": "La limite de f en a est g(a)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Ce sont les théorèmes sur la continuité, le signe, l'égalité avec une fonction continue et les limites d'un seul côté.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fonction f vérifie f(x) > 0 pour tout x ≠ a, et admet une limite L en a. Qu'est-ce qui est toujours vrai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L > 0",
+          "misconceptionTag": "math.ana.inegalite-stricte-gardee-a-la-limite"
+        },
+        {
+          "id": "b",
+          "text": "L = 0"
+        },
+        {
+          "id": "c",
+          "text": "L ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "L ≤ 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le signe passe à la limite au sens large : L ≥ 0. L'inégalité stricte peut se perdre : x² > 0 pour x ≠ 0, mais sa limite en 0 est 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en −2 de f(x) = √((x² + 13x + 22)/(x + 2)).",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "x² + 13x + 22 = (x + 2)(x + 11). Le quotient vaut x + 11, positif près de −2, et tend vers 9. Donc f tend vers √9 = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = 7 − x si x < 2, f(2) = 4, et f(x) = x² si x > 2. Quelle phrase est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Continue à droite en 2, mais pas à gauche"
+        },
+        {
+          "id": "b",
+          "text": "Continue à gauche en 2, mais pas à droite"
+        },
+        {
+          "id": "c",
+          "text": "Continue à droite et à gauche en 2"
+        },
+        {
+          "id": "d",
+          "text": "Ni à droite ni à gauche continue en 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À droite, f(x) tend vers 4 = f(2). À gauche, f(x) tend vers 5 ≠ 4. f est seulement continue à droite en 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en 0 de f(x) = ((x + 2)³ − 8)/x.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "(x + 2)³ − 8 = x³ + 6x² + 12x. Pour x ≠ 0, f(x) = x² + 6x + 12, qui tend vers 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut une fonction f sans limite en 1 alors que |f| a une limite en 1. Laquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = 4 si x < 1, et 4 si x > 1"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 4 si x < 1, et −4 si x > 1"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = x − 5 si x < 1, et −4 si x > 1"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = −4 si x < 1, et x − 5 si x > 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour la bonne fonction, |f(x)| = 4 pour x ≠ 1, mais f tend vers 4 à gauche et vers −4 à droite. Les trois autres ont une limite en 1.",
+      "difficulty": 2
+    }
+  ]
+}

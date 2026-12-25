@@ -7,5 +7,5 @@
 - **Côtés** : continue en a si et seulement si continue à droite et à gauche en a.
 - **Intervalle** : continue en tout point intérieur, et d'un seul côté aux bornes comprises.
 - **Image** : f(A) = {f(x) ; x ∈ A} ; l'image d'un intervalle par une fonction continue est un intervalle.
-- **f(x) = k** : f continue, k entre f(a) et f(b) : au moins une solution dans [a ; b]. Même signe des deux côtés de k : on ne peut rien dire.
+- **f(x) = k** : f continue, k entre f(a) et f(b) : au moins une solution dans [a, b]. Si k n'est pas entre f(a) et f(b), on ne peut rien dire.
 - **Dichotomie** : on coupe en deux et on garde la moitié où le signe de f(x) − k change.

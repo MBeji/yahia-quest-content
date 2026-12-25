@@ -1,0 +1,102 @@
+{
+  "title": "⭐⭐⭐ Difficile : Formes à transformer et raccords",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en 2 de f(x) = (x³ − 2x² − x + 2)/(x² + x − 6). (nombre décimal)",
+      "answerKey": {
+        "value": 0.6
+      },
+      "explanation": "Numérateur : (x − 2)(x² − 1). Dénominateur : (x − 2)(x + 3). Pour x ≠ 2, x ≠ −3, f(x) = (x² − 1)/(x + 3), de limite 3/5 = 0,6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en 5 de f(x) = (x² − 25)/(√(x + 4) − 3).",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "Avec le conjugué, le dénominateur devient x − 5. Pour x ≠ 5 proche de 5, f(x) = (x + 5)(√(x + 4) + 3), qui tend vers 10 × 6 = 60.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x² − x − 2)/|x − 2| pour x ≠ 2. Que valent ses limites à droite et à gauche en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À droite −3, à gauche 3"
+        },
+        {
+          "id": "b",
+          "text": "À droite 3, à gauche 3",
+          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
+        },
+        {
+          "id": "c",
+          "text": "À droite 1, à gauche −1"
+        },
+        {
+          "id": "d",
+          "text": "À droite 3, à gauche −3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² − x − 2 = (x − 2)(x + 1). Si x > 2, f(x) = x + 1 ; si x < 2, f(x) = −(x + 1). Les limites sont 3 à droite et −3 à gauche.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "a est un réel. f(x) = (√(2x + 10) − 4)/(x − 3) si x > 3, et f(x) = ax + 1 si x ≤ 3. Pour quel a la fonction f est-elle continue en 3 ? (nombre décimal)",
+      "answerKey": {
+        "value": -0.25
+      },
+      "explanation": "Avec le conjugué, pour x > 3, f(x) = 2/(√(2x + 10) + 4), de limite 0,25. À gauche, f(3) = 3a + 1. On résout 3a + 1 = 0,25 : a = −0,25.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les fonctions qui sont prolongeables par continuité en 1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x² − 1)/(x − 1)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ |x − 1|/(x − 1)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (x − 1)²/|x − 1|"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (√x − 1)/(x − 1)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les limites en 1 sont 2 pour la première, 0 pour la troisième (elle vaut |x − 1|) et 1/2 pour la dernière. La deuxième vaut −1 à gauche et 1 à droite : pas de limite.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En a, f a pour limite 2 et g a pour limite −3. Calcule la limite en a de (g² − f)/|f + 2g|. (nombre décimal)",
+      "answerKey": {
+        "value": 1.75
+      },
+      "explanation": "Numérateur : 9 − 2 = 7. Dénominateur : |2 − 6| = 4, non nul. La limite vaut 7/4 = 1,75.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -25,8 +25,7 @@ CH = [("01-generalites-fonctions","Généralités sur les fonctions","222343","5
 ("21-vecteurs-espace","Vecteurs de l'espace","222344","156-175"),
 ("22-produits-scalaire-vectoriel-espace","Produit scalaire – Produit vectoriel dans l'espace","222344","176-196"),
 ("23-droites-plans-sphere","Équations de droites et de plans. Équation d'une sphère","222344","197-216")]
-HEAD = """<!-- Fiche assemblée par FableEtudes/campagnes/math-3eme-sec-math/assembler-fiche.py à partir des
-     lectures par chapitre. Page PDF = page imprimée. -->
+HEAD = """<!-- Fiche de transcription, profondeur de génération. Page PDF = page imprimée dans les deux tomes. -->
 
 # Mathématiques : 3ᵉ année secondaire, section Mathématiques (`3eme-sec-math`) · manuel officiel CNP
 

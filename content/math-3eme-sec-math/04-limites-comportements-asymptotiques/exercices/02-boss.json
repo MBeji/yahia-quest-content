@@ -1,0 +1,124 @@
+{
+  "title": "⭐⭐⭐ Boss : conjugué, signes et asymptotes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calcule lim x→−∞ (√(4x² − 12x) + 2x).",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "On multiplie par l'expression conjuguée : √(4x² − 12x) + 2x = −12x/(√(4x² − 12x) − 2x). Pour x < 0, √(4x² − 12x) = −x·√(4 − 12/x), car √(x²) = −x. Le dénominateur vaut −x·(√(4 − 12/x) + 2). Le quotient égale donc 12/(√(4 − 12/x) + 2), qui tend vers 12/4 = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "m est un réel et f est définie sur ℝ par f(x) = ((m − 1)x² + 3x)/(2x² + 1). Pour quelle valeur de m la droite y = 4 est-elle asymptote horizontale à la courbe de f en +∞ ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "Pour m différent de 1, la limite en +∞ est celle de (m − 1)x²/(2x²) = (m − 1)/2. On veut (m − 1)/2 = 4, donc m = 9. Pour m = 1, la limite serait 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est définie sur ℝ \\ {3} par f(x) = (x² − 4x)/(x − 3). Sa courbe C a une asymptote oblique Δ en +∞. Quelle réponse donne Δ et la position de C pour x > 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x − 1 ; C sous Δ"
+        },
+        {
+          "id": "b",
+          "text": "y = x − 1 ; C au-dessus de Δ",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
+        },
+        {
+          "id": "c",
+          "text": "y = x − 4 ; C sous Δ"
+        },
+        {
+          "id": "d",
+          "text": "y = x − 4 ; C au-dessus de Δ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La division donne f(x) = x − 1 − 3/(x − 3). L'écart −3/(x − 3) tend vers 0, donc Δ a pour équation y = x − 1. Pour x > 3, cet écart est négatif : C est au-dessous de Δ. Simplifier seulement par x donnerait à tort y = x − 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est définie par f(x) = (x − 4)/(x² − x − 2) pour x ≠ −1 et x ≠ 2. Quelles sont ses limites à gauche puis à droite en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ à gauche et +∞ à droite",
+          "misconceptionTag": "math.ana.limite-infinie-signe-du-cote"
+        },
+        {
+          "id": "b",
+          "text": "+∞ à gauche et +∞ à droite"
+        },
+        {
+          "id": "c",
+          "text": "−∞ à gauche et −∞ à droite"
+        },
+        {
+          "id": "d",
+          "text": "+∞ à gauche et −∞ à droite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² − x − 2 = (x − 2)(x + 1). Près de 2, le numérateur tend vers −2 et x + 1 vers 3. À gauche, x − 2 est négatif : le quotient est positif et tend vers +∞. À droite, x − 2 est positif : le quotient tend vers −∞.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "f est définie sur [0, +∞[ par f(x) = √(x + 5) − √x. Range les étapes qui étudient sa limite en +∞.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multiplier par l'expression conjuguée pour obtenir f(x) = 5/(√(x + 5) + √x)"
+        },
+        {
+          "id": "b",
+          "text": "Montrer que chacune des deux racines du dénominateur tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "En déduire, par somme, que le dénominateur tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "Conclure, par quotient de 5 par ce dénominateur, que f(x) tend vers 0"
+        },
+        {
+          "id": "e",
+          "text": "Interpréter : la droite y = 0 est asymptote à la courbe de f en +∞"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Sans transformation, la différence de deux racines qui tendent vers +∞ ne donne rien. Le conjugué fait apparaître un quotient. On étudie alors le dénominateur, terme par terme puis en somme, avant le quotient. L'interprétation graphique vient à la fin.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur ℝ \\ {−3} par f(x) = 2x − 1 + 4/(x + 3). Ses deux asymptotes, l'une verticale et l'autre oblique, se coupent au point I. Quelle est l'ordonnée de I ?",
+      "answerKey": {
+        "value": -7
+      },
+      "explanation": "L'asymptote verticale est la droite x = −3, car 4/(x + 3) devient infini près de −3. L'asymptote oblique est y = 2x − 1, car 4/(x + 3) tend vers 0 à l'infini. En x = −3, on obtient y = −7.",
+      "difficulty": 3
+    }
+  ]
+}

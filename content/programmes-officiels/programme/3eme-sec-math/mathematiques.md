@@ -1,5 +1,4 @@
-<!-- Fiche assemblée par FableEtudes/campagnes/math-3eme-sec-math/assembler-fiche.py à partir des
-     lectures par chapitre. Page PDF = page imprimée. -->
+<!-- Fiche de transcription, profondeur de génération. Page PDF = page imprimée dans les deux tomes. -->
 
 # Mathématiques : 3ᵉ année secondaire, section Mathématiques (`3eme-sec-math`) · manuel officiel CNP
 
