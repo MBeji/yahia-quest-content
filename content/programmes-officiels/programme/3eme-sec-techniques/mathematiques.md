@@ -3400,7 +3400,7 @@ Aucune dans ce chapitre.
 
 > « Soit ABCDA'B'C'D' un parallélépipède de volume 𝒱. V = |(AB⃗ ∧ AD⃗).AA'⃗| »
 
-### Exercices et problèmes (p.332–334) — 19 exercices numérotés de 1 à 18 (deux portent le numéro 12)
+### Exercices et problèmes (p.332–334) — 18 exercices numérotés de 1 à 18 (deux portent le numéro 12, aucun le numéro 13)
 
 « Dans toute la suite l'espace ℰ est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). »
 
