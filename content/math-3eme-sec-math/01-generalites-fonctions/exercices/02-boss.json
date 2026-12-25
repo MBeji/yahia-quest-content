@@ -1,0 +1,138 @@
+{
+  "title": "⭐⭐⭐ Boss : Bornes, racines et parité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fonction g est définie sur ℝ par g(x) = 6/(|x| + 2) − 1. Quel est le maximum de g sur ℝ ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "|x| + 2 ≥ 2, donc 6/(|x| + 2) ≤ 6/2 = 3, car l'inverse renverse l'ordre des réels positifs. Ainsi g(x) ≤ 2, avec g(0) = 2 : le maximum est 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit h la fonction définie par h(x) = √(9 − 3x). Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h est décroissante sur ]−∞, 3]"
+        },
+        {
+          "id": "b",
+          "text": "h est croissante sur ]−∞, 3]"
+        },
+        {
+          "id": "c",
+          "text": "h est décroissante sur [3, +∞["
+        },
+        {
+          "id": "d",
+          "text": "h est croissante sur [3, +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h(x) existe si 9 − 3x ≥ 0, donc sur ]−∞, 3]. La fonction affine 9 − 3x y est positive et décroissante, donc h est décroissante sur ]−∞, 3] ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est une fonction paire et g une fonction impaire, toutes deux définies sur ℝ. Quelle affirmation est vraie pour toutes les fonctions f et g de ce type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fonction fg est paire"
+        },
+        {
+          "id": "b",
+          "text": "La fonction f + g est paire"
+        },
+        {
+          "id": "c",
+          "text": "La fonction fg est impaire"
+        },
+        {
+          "id": "d",
+          "text": "La fonction g² est impaire"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(fg)(−x) = f(−x)·g(−x) = f(x)·(−g(x)) = −(fg)(x) : fg est impaire ✓. g² est paire, et f + g n'a en général aucune parité (essaie x² + x).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On note E la fonction partie entière. Combien d'entiers n vérifient E(n/4) = 5 ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "E(n/4) = 5 signifie 5 ≤ n/4 < 6, donc 20 ≤ n < 24. Les entiers sont 20, 21, 22 et 23 : il y en a 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe ci-dessous représente une fonction f définie sur [−3, 4]. Le point vide n'appartient pas à la courbe. Quelle affirmation est vraie ?\n<svg viewBox=\"0 0 300 236\"><title>Un segment de (−3, 1) à (0, 4), point plein ; un second de (0, −1), point vide, à (4, 3)</title><line x1=\"20\" y1=\"216\" x2=\"20\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"216\" x2=\"48\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"76\" y1=\"216\" x2=\"76\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"104\" y1=\"216\" x2=\"104\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"132\" y1=\"216\" x2=\"132\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"160\" y1=\"216\" x2=\"160\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"216\" x2=\"188\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"216\" y1=\"216\" x2=\"216\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"216\" x2=\"244\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272\" y1=\"216\" x2=\"272\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"216\" x2=\"272\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"188\" x2=\"272\" y2=\"188\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"160\" x2=\"272\" y2=\"160\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"132\" x2=\"272\" y2=\"132\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"104\" x2=\"272\" y2=\"104\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"76\" x2=\"272\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"48\" x2=\"272\" y2=\"48\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"272\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"160\" x2=\"272\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"132\" y1=\"216\" x2=\"132\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"279,160 270,156 270,164\" fill=\"#0f172a\"/><polygon points=\"132,13 128,22 136,22\" fill=\"#0f172a\"/><polyline points=\"48,132 132,48\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"132,188 244,76\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"132\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"48\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"188\" r=\"4\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"244\" cy=\"76\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><text x=\"48\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><text x=\"188\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"244\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"126\" y=\"192\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><text x=\"126\" y=\"136\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"126\" y=\"80\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"126\" y=\"52\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"124\" y=\"174\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"272\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"143\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "f a pour minimum −1, atteint en 0",
+          "misconceptionTag": "math.ana.majorant-confondu-avec-maximum"
+        },
+        {
+          "id": "b",
+          "text": "f est minorée par −1, sans minimum"
+        },
+        {
+          "id": "c",
+          "text": "f a pour minimum 1, atteint en −3"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas minorée sur [−3, 4]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Toutes les ordonnées sont supérieures à −1, et s'en approchent quand x > 0 est proche de 0. Mais f(0) = 4 : la valeur −1 n'est jamais atteinte. f est donc minorée sans avoir de minimum. La valeur 1 n'est pas le minimum, car f prend des valeurs plus petites.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "u est une fonction positive et croissante sur un intervalle I. Range les étapes qui démontrent que √u est croissante sur I.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On prend deux réels a et b de I tels que a ≤ b"
+        },
+        {
+          "id": "b",
+          "text": "Comme u est croissante sur I, on obtient u(a) ≤ u(b)"
+        },
+        {
+          "id": "c",
+          "text": "Comme u est positive sur I, on précise 0 ≤ u(a) ≤ u(b)"
+        },
+        {
+          "id": "d",
+          "text": "La racine carrée conserve l'ordre des réels positifs : √(u(a)) ≤ √(u(b))"
+        },
+        {
+          "id": "e",
+          "text": "On conclut que la fonction √u est croissante sur I"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On part de deux réels rangés, on applique u, on vérifie que les images sont positives, ce qui autorise à prendre les racines, puis on conclut avec la définition.",
+      "difficulty": 3
+    }
+  ]
+}
