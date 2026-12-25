@@ -1,0 +1,124 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Problèmes de suites",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "H est la courbe de x ↦ 1/x. Les points Aₙ et Bₙ de H ont pour abscisses aₙ et bₙ non nulles. Pour tout n, la droite (AₙBₙ) a pour coefficient directeur 3 et (Aₙ₊₁Bₙ) a pour coefficient directeur 3/4. Sachant que a₀ = 1, calcule a₃.",
+      "answerKey": {
+        "value": 64
+      },
+      "explanation": "La droite joignant les points de H d'abscisses a et b a pour coefficient directeur −1/(ab). Donc aₙbₙ = −1/3 et aₙ₊₁bₙ = −4/3, d'où aₙ₊₁ = 4aₙ. La suite est géométrique et a₃ = 4³ = 64.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On trace n droites, deux à deux sécantes, trois quelconques non concourantes, et pₙ est le nombre de leurs points d'intersection. Quel est le plus petit n tel que pₙ > 100 ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "Une nouvelle droite coupe les n précédentes en n points nouveaux : pₙ₊₁ = pₙ + n, avec p₁ = 0. Donc pₙ = 1 + 2 + … + (n − 1) = n(n − 1)/2. On a p₁₄ = 91 et p₁₅ = 105, donc n = 15.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit a un réel non nul et uₙ = a/(n + 1). On pose vₙ = 1/(uₙ − uₙ₋₁) pour n ≥ 1, puis wₙ = vₙ − vₙ₋₁ pour n ≥ 2. Pour quels réels a la suite (wₙ) est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a > 0"
+        },
+        {
+          "id": "b",
+          "text": "−2 < a < 0"
+        },
+        {
+          "id": "c",
+          "text": "a < 0"
+        },
+        {
+          "id": "d",
+          "text": "tout réel a ≠ 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ − uₙ₋₁ = −a/(n(n + 1)), donc vₙ = −n(n + 1)/a et wₙ = −2n/a. La suite (wₙ) est arithmétique de raison −2/a. Elle croît si −2/a > 0, c'est-à-dire si a < 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose u₀ = α, réel, et uₙ₊₁ = 3uₙ − 8 pour tout entier naturel n. Pour quels réels α la suite (uₙ) est-elle décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α ≥ 4"
+        },
+        {
+          "id": "b",
+          "text": "α ≤ 4"
+        },
+        {
+          "id": "c",
+          "text": "α ≤ 8/3"
+        },
+        {
+          "id": "d",
+          "text": "aucun réel α",
+          "misconceptionTag": "math.suites.variations-geometrique-raison-seule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ − 4 est géométrique de raison 3, donc uₙ = 4 + (α − 4) × 3ⁿ et uₙ₊₁ − uₙ = 2(α − 4) × 3ⁿ. La suite décroît si α ≤ 4 ; pour α = 4, elle est constante.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On pose Sₙ = 1 + 1/2² + 1/3² + … + 1/n² pour n ≥ 1. Range les étapes qui démontrent que (Sₙ) est majorée par 2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout entier k ≥ 2, on a k² ≥ k(k − 1) > 0"
+        },
+        {
+          "id": "b",
+          "text": "En passant aux inverses, 1/k² ≤ 1/(k(k − 1)) = 1/(k − 1) − 1/k"
+        },
+        {
+          "id": "c",
+          "text": "On additionne de k = 2 à n : 1/2² + … + 1/n² ≤ 1 − 1/n"
+        },
+        {
+          "id": "d",
+          "text": "On ajoute 1 aux deux membres : Sₙ ≤ 2 − 1/n"
+        },
+        {
+          "id": "e",
+          "text": "Comme 1/n > 0, on conclut que Sₙ ≤ 2 pour tout n ≥ 1"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On majore chaque terme par une différence, puis on additionne : les termes intermédiaires se détruisent. Il reste 1 − 1/n.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour encadrer π, on utilise 1/rₙ < π < 1/r′ₙ, avec r′₂ₙ = (rₙ + r′ₙ)/2 et r₂ₙ = √(rₙ × r′₂ₙ). On donne r₄ = √2/4 et r′₄ = 1/4. Calcule 1/r₈, arrondi au centième.",
+      "answerKey": {
+        "value": 3.06,
+        "tolerance": 0.001
+      },
+      "explanation": "r′₈ = (√2/4 + 1/4)/2 ≈ 0,30178. Puis r₈ = √(r₄ × r′₈) ≈ √(0,35355 × 0,30178) ≈ 0,32664. Donc 1/r₈ ≈ 3,06.",
+      "difficulty": 3
+    }
+  ]
+}

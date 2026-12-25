@@ -95,3 +95,25 @@ rappel : le piège est celui du chapitre. Rien d'obligatoire.
 
 **m11. `03-revision.json` Q4** : la paire x − 2 + 1/(x − 1) reprend le geste du chapitre 04 boss Q6 (centre de 2x − 1 + 4/(x + 3)). Une paire
 sur quatre : acceptable.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** 0 BLOCKER, 0 MAJOR, 1 MINOR trouvé et corrigé. Jugé sur les fichiers, sans le rapport de l'auteur.
+
+- **M1, défi Q6** : clé **c** confirmée. Test sur tous les triplets entiers de [−4, 4] avec a ≠ 0 : a donne 1 solution, b en donne 2, c en
+  donne 3, d en donne 0, 2 ou 4 ; toute équation à trois solutions vérifie c = 0 et ab < 0. Options de même longueur, explication juste.
+  Aucun doublon : chapitres 01 à 08 (et début du 09), `math-bac-math` et `math-2eme-sec-sciences-info` triés par mots-clés (degré 4,
+  nombre de solutions). Les bicarrées de 2ème année (chapitre 02) sont des résolutions numériques.
+- **M2, défi Q2** : limite −1/8 refaite avec sympy et par l'expression conjuguée. Ni énoncé ni explication n'encadrent. Le mot « gendarmes »
+  est absent du chapitre ; la partie « Encadrer une racine » ne conclut sur aucune limite.
+- **M3, pratique Q5** : a suffit ; b contient 3, hors de D ; c et d omettent des réels positifs de D (0 et ]3, +∞[ pour c, [0, 3[ pour d).
+  Une seule option juste.
+- **m1 à m9** : posés. Boss Q4 : centre (1, 1), asymptote y = x, f(x) = 1 sans solution, f(x) = 4 deux solutions, clé a, b, c, e. Révision
+  Q3 : axe −5, minimum 3, y = x + 5 en +∞ seulement, clé a, b, c. Exemple du centre I(2, 1) recalculé. m9 : figures rendues et regardées,
+  « A » et « −3 » séparés, « −1 » hors de la courbe. m10 et m11 laissés tels quels, comme convenu.
+- **Corrigé par l'auditeur, `cours.md`, méthode « Racine d'un trinôme »** : la phrase que j'avais proposée en m5 était trop large
+  (√(−x² − 1) n'est définie nulle part). Elle dit maintenant : « Si le trinôme a deux racines distinctes […]. Si de plus le coefficient de
+  x² est négatif, D est un segment ».
+- **Gates, relancés après cette correction** : `content:check`, `content:figures:check`, `content:qa:strict` et `content:tranche` (chapitre
+  07) sortent en 0. Clé la plus longue 0 sur 12 ; positions a 2, b 3, c 4, d 3. Trois paires proches à 0,47, relues : savoir-faire
+  différents, acceptées.
