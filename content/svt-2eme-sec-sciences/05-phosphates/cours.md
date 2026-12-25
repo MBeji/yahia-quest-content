@@ -2,7 +2,7 @@
 
 > 💡 «Un caillou gris-brun qui sent mauvais quand on le chauffe : il devient engrais dans les champs, déchet près des usines, et il raconte une mer disparue.»
 
-En l'an 2000, la Tunisie a produit plus de 8 millions de tonnes de phosphate. Le premier gisement a été découvert en 1885 par le géologue Philippe Thomas, au nord de djebel Thelja (région de Metlaoui). Ce chapitre suit la roche : de la carrière à l'usine, de l'usine à l'environnement, puis de l'échantillon au bassin marin où elle s'est formée.
+En l'an 2000, la Tunisie a produit plus de 8 millions de tonnes de phosphate. Le premier gisement a été découvert en 1885 par le géologue Philippe Thomas, au nord de djebel Thelja (région de Metlaoui). Ce chapitre suit la roche : de la carrière à l'usine, de l'usine à l'environnement, puis de l'échantillon au bassin marin où elle s'est formée. Huit notions : le minerai, les fabrications, la pollution, les grains de la roche, les tests, les gisements et leur âge, les indices du milieu, la genèse.
 
 ## ⛏️ De la carrière au minerai
 
@@ -45,6 +45,7 @@ La roche est extraite dans des **carrières à ciel ouvert**. Le minerai obtenu 
 </g>
 </svg>
 :::
+Le broyage et le lavage se placent entre la carrière et le minerai : ce sont les deux étapes de préparation.
 
 ::: exemple Reconstituer le trajet d'un bloc de roche
 
@@ -55,7 +56,7 @@ La roche est extraite dans des **carrières à ciel ouvert**. Le minerai obtenu 
 
 :::
 
-Ces produits servent surtout en **agriculture** (engrais) et dans l'**industrie** : le triple superphosphate (TSP) et l'acide phosphorique, lequel intervient dans la fabrication d'engrais (DCP ou dicalcium phosphate, DAP ou phosphate d'ammonium, NPK), de détergents et de pesticides.
+L'usine en tire le **triple superphosphate (TSP)**, un engrais, et l'**acide phosphorique**. Cet acide sert à fabriquer d'autres engrais (DCP ou dicalcium phosphate, DAP ou phosphate d'ammonium, NPK), des détergents et des pesticides.
 
 ::: piege
 **Erreur : croire que la roche sort de la carrière prête à l'emploi.** Le mot « phosphate » désigne aussi l'engrais dans le langage courant, d'où la confusion. L'engrais est un produit fabriqué à partir de la roche, après préparation et traitement.
@@ -109,18 +110,11 @@ Le produit dépend de ce qu'on fait réagir avec la matière de départ. Chaque 
 <text x="180" y="170">DAP</text>
 <text x="290" y="43">gaz fluorés,</text><text x="290" y="56">phosphogypse</text>
 <text x="290" y="110">gaz fluorés</text>
-<text x="290" y="163">gaz, vapeur</text><text x="290" y="176">d'eau</text>
+<text x="290" y="163">gaz ammoniacaux,</text><text x="290" y="176">vapeur d'eau</text>
 </g>
 </svg>
 :::
-
-| Produit | Matière de départ | Réactif ajouté | Rejets |
-| --- | --- | --- | --- |
-| Acide phosphorique | minerai | acide sulfurique | gaz fluorés, phosphogypse |
-| TSP | minerai | acide phosphorique | gaz fluorés |
-| Engrais DAP | acide phosphorique | ammoniac | gaz ammoniacaux, vapeur d'eau |
-
-L'acide phosphorique sert aussi à fabriquer d'autres engrais, comme le **NPK** (engrais complet).
+Le phosphogypse n'apparaît que sur la première ligne. L'acide phosphorique sert aussi à fabriquer d'autres engrais, comme le **NPK** (engrais complet).
 
 ::: exemple Identifier un atelier à partir de ses déchets
 
@@ -157,10 +151,12 @@ Comment savoir si le dépôt l'a modifiée ?
 
 Ce déchet est stocké à l'air libre ou rejeté en mer, où il provoque l'**asphyxie de la flore marine**. Les usines rejettent aussi des **gaz toxiques**, notamment fluorés : certaines plantes cultivées disparaissent, la santé des animaux et des habitants voisins est troublée. En excès, la pollution touche l'air, le sol, les nappes et la mer.
 
-| Mesure (sans unité imprimée) | pH | Fluor | Phosphate | Mercure | Fer | Zinc |
+| Nappe | pH | Fluor | Phosphate | Mercure | Fer | Zinc |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nappe près du site | 3,4 | 87,25 | 10100 | 0,0022 | 18,22 | 15,71 |
-| Nappe loin du site | 6,5 à 9 | 5 | 0,1 | 0,001 | 1 | 10 |
+| Près du site | 3,4 | 87,25 | 10100 | 0,0022 | 18,22 | 15,71 |
+| Loin du site | 6,5 à 9 | 5 | 0,1 | 0,001 | 1 | 10 |
+
+Le document ne donne pas les unités : on compare les deux nappes, colonne par colonne.
 
 ::: exemple Analyser, interpréter, conclure
 
@@ -186,7 +182,7 @@ Compare le fer des deux nappes et dis ce que cela indique.
 :::
 
 ::: retenir
-Le phosphogypse et les gaz rejetés polluent l'eau, le sol, l'air et la mer ; on le démontre en comparant à un témoin éloigné.
+Le phosphogypse et les gaz rejetés polluent l'eau, le sol, l'air et la mer ; on le montre en comparant à un témoin éloigné.
 :::
 
 ## 🔎 L'aspect de la roche et ses grains
@@ -223,6 +219,7 @@ De quoi cette roche est-elle faite ?
 </g>
 </svg>
 :::
+Le pellet est rond ou ovale, le coprolithe allongé en cylindre.
 
 ::: exemple Décrire un échantillon (exemple d'illustration)
 
@@ -285,6 +282,7 @@ Comment savoir ce que contient une roche et comment l'eau s'y comporte ?
 </g>
 </svg>
 :::
+À gauche, l'eau reste dans les pores ; à droite, elle atteint le tube.
 
 | Test | Observation | Conclusion |
 | --- | --- | --- |
@@ -319,18 +317,14 @@ L'eau teste la porosité et la perméabilité, l'acide le calcaire, la chaleur l
 
 ## 🗺️ Où sont les gisements, et de quel âge ?
 
-La carte de Tunisie montre des gisements exploités et d'autres non exploités.
+Sur la carte de Tunisie, les gisements de phosphate ne sont pas répartis au hasard.
 Comment sont-ils disposés, et quand se sont-ils formés ?
 
-::: propriete
-Les gisements forment **trois ensembles autour de Kasserine** : au nord (région du Kef), à l'est (Nara, Meknassy) et au sud (région de Gafsa). Ils sont installés sur des terrains **éocènes** : les phosphates tunisiens sont d'âge éocène.
-:::
-
-| Ensemble | Gisements | Situation à l'époque du manuel |
-| --- | --- | --- |
-| Nord | Sra Ouertane, Kalaa Khasba | Kalaa Khasba exploité |
-| Est | Nara, Meknassy | non exploités |
-| Sud | Metlaoui, Redayef, Omm Lares, M'dhilla, Kef Eschfaïer, Kef Eddour | exploités |
+| Ensemble | Gisements |
+| --- | --- |
+| Nord | Sra Ouertane, Kalaa Khasba |
+| Est | Nara, Meknassy |
+| Sud | Metlaoui, Redayef, Omm Lares, M'dhilla, Kef Eschfaïer, Kef Eddour |
 
 ::: figure Schéma sans échelle : les bassins entourent l'ancienne île de Kasserine
 <svg viewBox="0 0 340 210">
@@ -357,17 +351,24 @@ Les gisements forment **trois ensembles autour de Kasserine** : au nord (région
 </g>
 </svg>
 :::
+Les trois bassins orange entourent l'île verte de Kasserine ; une autre île, Jaffara, se trouve plus au sud.
 
 ::: exemple Dater et expliquer un vide
 
-1. Les gisements reposent dans des terrains éocènes : le phosphate s'est donc déposé à l'Éocène, au fond d'une mer.
+1. Les gisements reposent dans des terrains éocènes : le phosphate s'est donc déposé à l'Éocène.
 2. Dans la région de Kasserine, il n'y a pas de dépôts éocènes.
 3. Kasserine était alors une **île** : sur une terre émergée, la mer n'a rien pu déposer.
 
 :::
 
+::: propriete
+Les gisements forment **trois ensembles autour de Kasserine** : au nord (région du Kef), à l'est (Nara, Meknassy) et au sud (région de Gafsa). Ils sont installés sur des terrains **éocènes** : les phosphates tunisiens sont d'âge éocène.
+:::
+
+En 1ère année, tu as vu une précision : les couches les plus basses de la série sont un peu plus anciennes (fin du Paléocène). Dans ce chapitre, on retient l'âge donné par le programme : l'Éocène.
+
 ::: piege
-**Erreur : déduire de l'absence d'Éocène à Kasserine qu'une mer profonde l'occupait.** Un manque de dépôt marin ne montre pas de profondeur. Il s'explique ici par l'émersion : Kasserine était une île.
+**Erreur : déduire de l'absence d'Éocène à Kasserine qu'une mer profonde l'occupait.** Un manque de dépôt marin ne montre pas de profondeur. Il s'explique ici par l'émersion : Kasserine était une île. L'érosion pourrait aussi enlever une couche ; ici, la carte de la Tunisie à l'Éocène montre bien une île.
 :::
 
 ::: verifie À toi : un gisement du sud
@@ -387,16 +388,35 @@ Trois ensembles de gisements entourent Kasserine, île à l'Éocène ; les phosp
 Dans le phosphate, on trouve des dents de requin et une carapace de tortue marine ; à côté, du gypse et des calcaires coquillers.
 Dans quelle mer, et sous quel climat, ces roches se sont-elles formées ?
 
-::: propriete
-Les fossiles marins indiquent une **mer** ; les calcaires coquillers, une mer **peu profonde** ; le gypse, des bassins d'eau salée sous un climat **chaud et sec**.
-:::
-
 | Indice | Ce qu'il montre |
 | --- | --- |
 | Dents de requin, tortue marine | milieu marin |
 | Calcaires coquillers | mer peu profonde |
-| Gypse | eau salée, climat chaud et sec |
-| Organismes planctoniques | mer peu profonde |
+| Gypse | eau salée qui s'évapore, climat chaud et sec |
+| Plancton marin | milieu marin |
+
+::: figure La formation phosphatée est encadrée par du calcaire, du gypse et du calcaire coquiller
+<svg viewBox="0 0 340 170">
+<title>Coupe simplifiée d'Oued Thelja : quatre bandes inclinées, dont la formation phosphatée</title>
+<g stroke="#0f172a" stroke-width="1.4">
+<path d="M10 40 L70 40 L100 130 L10 130 Z" fill="#e2e8f0"/>
+<path d="M70 40 L150 40 L180 130 L100 130 Z" fill="#bae6fd"/>
+<path d="M150 40 L220 40 L250 130 L180 130 Z" fill="#fdba74"/>
+<path d="M220 40 L330 40 L330 130 L250 130 Z" fill="#fef9c3"/>
+</g>
+<g font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">
+<text x="46" y="74">marne,</text><text x="48" y="86">calcaire</text><text x="50" y="98">dolomitique,</text><text x="54" y="110">gypse</text>
+<text x="125" y="74">calcaire,</text><text x="125" y="86">phosphate,</text><text x="125" y="98">dolomies</text>
+<text x="200" y="80">formation</text><text x="200" y="92">phosphatée</text>
+<text x="284" y="74">marnes,</text><text x="284" y="86">gypse, calcaire</text><text x="284" y="98">coquiller</text>
+<text x="46" y="26">formation Souar</text>
+<text x="215" y="26">formation Metlaoui</text>
+</g>
+<path d="M100 32 L330 32" stroke="#0f172a" stroke-width="1.2" fill="none"/>
+<text x="170" y="154" font-size="9" fill="#0f172a" text-anchor="middle">sans échelle</text>
+</svg>
+:::
+La bande orange est la formation phosphatée ; les roches qui l'accompagnent dans la formation Metlaoui renseignent sur son milieu.
 
 ::: exemple Croiser les indices sur la coupe d'Oued Thelja
 
@@ -407,16 +427,20 @@ Les fossiles marins indiquent une **mer** ; les calcaires coquillers, une mer **
 
 :::
 
+::: propriete
+Les fossiles marins indiquent une **mer** ; les calcaires coquillers, une mer **peu profonde** ; le gypse, des bassins d'eau salée sous un climat **chaud et sec**.
+:::
+
 ::: piege
 **Erreur : faire dire à un indice plus qu'il ne dit.** Une dent de requin montre que l'eau était marine ; elle ne donne pas à elle seule le climat. C'est la réunion des indices qui reconstitue le milieu.
 :::
 
-::: verifie À toi : le plancton
-On observe des organismes planctoniques qui vivent dans des mers peu profondes. Quel renseignement cela apporte-t-il ?
+::: verifie À toi : du gypse seul
+Dans une couche, on ne trouve que du gypse. Que peux-tu dire du climat ? Peux-tu affirmer que des requins vivaient là ?
 
 ---
 
-La roche qui les contient s'est déposée dans une mer peu profonde.
+Le gypse se dépose quand une eau salée s'évapore : le climat était chaud et sec. Il ne dit rien des animaux : il faudrait des fossiles.
 :::
 
 ::: retenir
@@ -453,20 +477,23 @@ Des **courants ascendants** ramènent vers la surface des éléments nutritifs :
 <text x="190" y="44">évaporation ↑</text>
 <text x="229" y="98">plancton</text>
 <text x="262" y="124">cadavres</text>
-<text x="314" y="76">île de</text><text x="314" y="88">Kasserine</text>
+<text x="314" y="76">île de</text><text x="314" y="88" font-size="8">Kasserine</text>
 <text x="48" y="54">courant ascendant</text>
 <text x="56" y="180">haut-fond</text>
 <text x="152" y="104">HPO₄²⁻ + Ca²⁺</text>
-<text x="192" y="130">peu de dioxygène</text>
+<text x="190" y="156">peu de dioxygène</text>
 <text x="208" y="194">sédiment phosphaté</text>
 </g>
 </svg>
 :::
+La flèche rouge en tirets est la voie minérale, la flèche noire la voie organique.
 
 | Origine | Ce qui se passe |
 | --- | --- |
 | **Organique** (la principale) | plancton et vertébrés (squelette, dents) concentrent le phosphate ; morts, ils sont décomposés en partie par des bactéries anaérobies, dans un fond pauvre en dioxygène |
 | **Minérale** | le phosphate dissous (HPO₄²⁻) précipite dans certaines conditions : température qui augmente, eau riche en Ca²⁺ |
+
+Les coprolithes et l'odeur fétide de la roche sont des traces de cette matière organique.
 
 ::: exemple Retracer la voie organique
 
@@ -490,5 +517,7 @@ La précipitation du phosphate dissous, avec le calcium, dans certaines conditio
 :::
 
 ::: retenir
-Dans des bassins peu profonds et fermés par des hauts-fonds, surtout la matière organique, et aussi la précipitation, donnent le phosphate.
+Dans des bassins peu profonds limités par des hauts-fonds, le phosphate vient surtout de la matière organique, et aussi d'une précipitation.
 :::
+
+> 🏆 Chapitre franchi : tu sais suivre le phosphate de la carrière à la nappe, et lire dans la roche la mer où il est né. Prochaine étape : une autre roche à intérêt économique, le pétrole.
