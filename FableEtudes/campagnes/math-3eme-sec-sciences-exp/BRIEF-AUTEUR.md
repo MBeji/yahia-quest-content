@@ -50,3 +50,17 @@ Ni `content:gates`, ni `content:catalogue`, ni `content:build`, ni git.
 
 ## Rapport (court)
 Notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées, doutes.
+
+## Leçons du chapitre pilote (audit du ch.01) — à appliquer d'emblée
+1. **Table piège → question → option** : chaque piège du cours a au moins un distracteur qui l'exécute.
+2. Aucun « seul », « toujours », « jamais » dans un `retenir`, une règle ou une légende sans l'avoir
+   confronté à tout le cours et aux cas limites (λ > 0, valeur nulle, borne).
+3. Un distracteur = **un calcul faux précis** que tu sais écrire ; jamais une combinaison de mots.
+4. L'étiquette d'erreur décrit l'erreur réelle de l'option.
+5. Tout terme d'un énoncé est défini dans le cours avant son premier emploi.
+6. **Regarde chaque figure rendue** (`content:figures:preview`, ou Chromium) : étiquette sur la bonne
+   courbe, aucune graduation barrée par un tracé, tout repère cité est marqué.
+7. Une question ne rejoue ni la tâche ni la réponse d'un exemple ou d'un `::: verifie`.
+8. Pars des ✅ INCLUS de la fiche, pas seulement de la liste des notions ; chacun est enseigné ou exercé.
+9. Si une affirmation est indécidable, demande ce qu'on peut « déduire à coup sûr ».
+10. Plusieurs questions font lire une courbe ou un tableau quand le chapitre s'y prête.
