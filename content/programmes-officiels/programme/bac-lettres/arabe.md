@@ -7853,7 +7853,7 @@ Autres rubriques : ورقة توجيهيّة (p.82-84), نصوص تكميليّ�
 
 **تنوير** (p.80-81)
 
-- *العشق والفناء* — المسعدي, تأصيلا لكيان ص 74 : dernière étape, «الكيانُ الصوفيُّ», «وسطٌ بين الحياةِ وحياةٍ أخرى» (p.80).
+- *العشق والفناء* — المسعدي, تأصيلا لكيان ص 74 : dernière étape, «الكيانُ الصوفيُّ», «كأنّه وسطٌ بين الحياةِ وحياةٍ أخرى» (p.80 ; la réserve «كأنّه» ne se coupe pas).
 - *وغاب أبو هريرة* — توفيق بكّار ص 37 : l'homme est incomplet et ne s'accomplit qu'en dépassant «عالم النسبة» vers l'absolu ; أبو المدائن est «رمز الرجل العادي» (p.80).
 - *التطهّر* — محمود طرشونة, 1980 ص 50 : «أوّلَ خطوة في التصوّف معرفةُ الإنسان ذاتَه» (p.81).
 - *Non repris (titre seul)* — بلوغ مقام الفناء (المنصف الوهايبي, p.80) ; أين مضى أبو هريرة ؟ (محمد الخبو, 1985 ص 60, p.80-81).
@@ -8002,6 +8002,8 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 - p.86-87 : «حتّى إذا بلغ أشدّه وبلغ أربعين سنة» renvoyé à «سورة الجاثية الآية 15» `[sic]` (le verset est dans سورة الأحقاف، الآية 15) ; «تعرج الملائكة والروح إليه...» renvoyé à «سورة المعارج الآية 5» `[sic]` (الآية 4). Ne pas citer ces deux références.
 - p.88 : l'auteur est «محمد آية ميهوب» sur la page, «محمد آية ميمون» au فهرس (p.346) `[sic]` : retenir ميهوب.
 - p.90 : la note renvoie au «عدد 40», la bibliographie (p.91) au numéro spécial de janvier-février 1981 sans numéro ; deux sections portent le numéro II.
+
+**Passages ajoutés à l'audit du chapitre 14** (relus dans le manuel) : p.50, 52, 60, 61, 72, 81, 86 ; texte exact dans `audits/audit-ch14.md` et dans les questions `02-boss` q1, `03-revision` q3 et q5, `04-defi` q4 et q6.
 
 ## C15 Chapitre 15 — الرواية : الشحّاذ لنجيب محفوظ — الأزمة والبحث (`15-riwaya-shahhadh-1`, tome 2, p.92–129)
 
