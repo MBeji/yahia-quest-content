@@ -173,6 +173,7 @@ Lecture des colonnes :
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 9/9 (2026-12-22) | — pas d'examen national | — |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
+| svt (`svt-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 0/15 | — pas d'examen national | écrire les 15 chapitres (en cours) |
 
 ### 3ᵉ année secondaire (6 sections)
 
@@ -317,6 +318,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
+| 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
 | Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
