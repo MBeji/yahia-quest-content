@@ -9,7 +9,7 @@ Script qui applique tout : `python3 /tmp/claude-0/s/082605847149/scratchpad/audi
 - **Forme** : clé strictement la plus longue 1/18 (révision n° 1), 0/18 après correction ; positions a5 b4 c5 d4 ; difficulté maximale 3.
 - **Figures** : 14 rendues en PNG et regardées (9 du cours, 5 de questions).
 - **Doublons** : énoncés comparés aux ch. 01 à 11, à `physique-1ere-sec`, aux `physique-3eme-sec-*` et au bac. Aucun énoncé identique ni seulement re-chiffré ; voisinages traités en m11 et en fin de rapport.
-- **Corrections** : appliquées ensemble sur une copie hors dépôt. `content:check` passe, `content:qa:strict` : 0 erreur et aucun avertissement sur ce chapitre, `check-figures` passe ; les 7 figures modifiées ont été regardées de nouveau. `check-overflow` n'a rien pu dire (calibration en échec sur ce poste).
+- **Corrections** : appliquées ensemble sur une copie hors dépôt. `content:check` passe, `content:qa:strict` : 0 erreur et aucun avertissement sur ce chapitre, `content:tranche` (0 paire proche, 0 candidat gabarit) et `check-figures` passent ; les 7 figures modifiées ont été regardées de nouveau. `check-overflow` n'a rien pu dire (calibration en échec sur ce poste).
 
 ## Points signalés par l'auteur
 1. **Boss n° 4 (couple moteur = couple résistant)** : à garder, dans les bornes. L'Infoscience p.181 énonce l'égalité, le cours l'enseigne, et ce n'est qu'une application de ∑ℳ_Δ = 0. Sont exclus la puissance du couple et la dynamique de rotation, absentes ici. Une étiquette à changer (m7).
