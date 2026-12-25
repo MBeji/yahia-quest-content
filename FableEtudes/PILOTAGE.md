@@ -115,7 +115,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | ✅ 16 sujets 2008-2026 · 33 missions (274 q.) | session 2025 à récupérer ; 9 points à arbitrer (`campagnes/arabe-6eme/arbitrages.md`) |
+| arabe (`arabic-6eme`) | ✅ complète 100 % (R-7 2026-12-24) | 19/19 | ✅ 16 sujets 2008-2026 · 33 missions (274 q.) | session 2025 à récupérer |
 | islamique (`education-islamique-6eme`) | ✅ validée R-7 | 20/20 | — pas d'épreuve au concours | — |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
@@ -197,7 +197,9 @@ Lecture des colonnes :
 | chimie (`chimie-bac-math`) | ✅ validée R-7 (2026-12-24) | 12/12 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions sur 44 | — (réponses imprimées fausses signalées dans chaque chapitre de la fiche ; corrigés du Ministère à établir) |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
 | anglais (`english-bac-lettres`) | ✅ validée R-7 (2026-12-24, fiche `bac-math/anglais`) | 42/52 | ✅ 21 sujets 2009-2019 · 63 missions (épreuve propre à la section Lettres ; contrôle 2014 absent du Drive) | écrire les 10 chapitres propres à la section Lettres (43-52) |
+| arabe (`arabic-bac-lettres`) | ✅ validée R-7 (2026-12-25) | 0/20 | 📥 22 sujets 2009-2019 transcrits et routés (66 مواضيع) · 0 mission | écrire les 20 chapitres, puis les missions (campagne en cours) |
 | anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 42/42 | ✅ 22 sujets 2009-2019 · 65 missions (épreuve commune math, sc. exp., éco-gestion, info) + section Techniques : 19 sujets 2009-2019 · 57 missions | — (restes : `campagnes/anglais-bac/RESTES.md`) |
+| arabe, tronc commun (`arabe-bac` × 5 sections) | ✅ validée R-7 (2026-12-25) | 4/16 (ch.01-04) | ✅ 22 sujets 2009-2019 transcrits · 5 missions sur 22 (ch.02, 04) | chapitres 05 à 16 et 17 missions, en cours ; sessions 2020 et suivantes absentes du Drive ; corrigés non lus, origine à établir |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06), publiées le 2026-12-24 | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
@@ -224,8 +226,6 @@ l'autre :
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
-| Bac Lettres | arabe | manuels `201421` + `201422` au Drive | rien — fiche à ouvrir |
-| Bac, toutes sections | arabe (tronc commun) | manuel `201403` au Drive | rien — fiche à ouvrir |
 | Tous niveaux | matières non recensées (histoire-géographie, éducation civique, technologie du collège, etc.) | manifestes `programmes-officiels/manifest/` | fiche à ouvrir ; `oeuvresARattacher` de `programme:etat` compte 113 manuels du CNP sans fiche |
 
 Les matières annexes (musique, dessin, EPS, 3ᵉ langue) ne sont pas traitées (`campagne` étape 1).
@@ -320,6 +320,8 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
+| Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
+| Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
