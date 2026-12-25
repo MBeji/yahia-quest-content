@@ -186,6 +186,7 @@ Lecture des colonnes :
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
+| maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 0/20 | — pas d'examen national | écrire les 20 chapitres (en cours ; énoncés du manuel à ne pas reprendre marqués `[sic]` dans la fiche) |
 | mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 0/23 | — pas d'examen national | écrire les 23 chapitres (campagne en cours) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
@@ -318,6 +319,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Mathématiques : mathématiques (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-math/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| 3ᵉ secondaire Sciences expérimentales : maths (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
 | 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |
