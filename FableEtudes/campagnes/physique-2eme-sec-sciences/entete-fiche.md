@@ -38,7 +38,7 @@ Un chapitre de la plate-forme par chapitre du manuel, sauf le chapitre 8 (24 pag
 Numéros de chapitre **du manuel** ; détail dans la rubrique « Erreurs et doutes » de chaque section T.
 
 - Ch.1 : lumière d'une lampe à filament « 20% » (≈ 5 %) ; ex.15a sans fusible convenable pour le projecteur ; ex.7a mal posé ; facture dont le montant n'est pas 736 × 102 ; Fig.19 en double.
-- Ch.2 : ex.7, 35,8 Ω au lieu de 54,7 Ω ; schéma p.29 « Ni » pour nichrome ; carbone classé semiconducteur hors intervalle ; renvoi « page 29 » pour 28 ; azote liquide −192 °C (−196 °C) ; foudre ; « Ti » pour Tl.
+- Ch.2 : p.29, résistivité du germanium fausse ; ex.7, 35,8 Ω au lieu de 54,7 Ω ; schéma p.29 « Ni » pour nichrome ; carbone classé semiconducteur hors intervalle ; renvoi « page 29 » pour 28 ; azote liquide −192 °C (−196 °C) ; foudre ; « Ti » pour Tl.
 - Ch.3 : axes « mA » gradués en ampères (Fig.7, 9, 10) ; signes p.41 ; Fig.6a et Fig.12 ; tolérance du noir ; p.54, base et pointe inversées.
 - p.59 « on a : I₁ + I₂ » : lire I = I₁ + I₂.
 - p.64 ex.3 : une proposition vide ; ex.2 : « insère » ambigu (série ou parallèle).
