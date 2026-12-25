@@ -138,3 +138,12 @@ Dans le SVG, remplacer `<text x="22" y="64.5">U</text>` par `<text x="22" y="59.
 
 ### m10 — chapter.json : pages
 La loi d'Ohm en valeurs efficaces (fiche, exp. 12) est à la page 119. `manuel.pages` : `"109-118"` → `"109-119"` ; dans `sources[0]`, « p.109–118 » → « p.109–119 ». La page est partagée avec le chapitre 09, qui commence à 119.
+
+## Contre-vérification (commit 6133c9c76)
+- **Fidélité** : chapitre comparé fichier par fichier à la copie corrigée de l'audit. M1 à M3 et m1 à m10 sont appliqués mot pour mot, sauf les deux écarts annoncés par l'auteur.
+- **Écart m4, tolérance 11 : accepté, meilleur que 6.** 𝒫 = 50 × 0,21² = 2,205 W donne 510 périodes, calcul juste que ± 6 refusait. Oublier √2 (Um pris pour U) donne 250 périodes, toujours refusé.
+- **Écart M2, 03-revision n° 5 option b sans étiquette : accepté.** L'étiquette `sinusoide-prise-pour-proportionnelle` reste employée à l'option c.
+- **Questions neuves ou modifiées re-résolues** (quiz n° 1, 01-pratique n° 5, 02-boss n° 5, 04-defi n° 1 et n° 3) : clés justes. Ensemble : 29/29, clé strictement la plus longue 1/17.
+- `content:check`, `content:qa:strict`, `content:figures:check`, `content:tranche` verts sur le dépôt ; aucune balise HTML hors SVG. `content:overflow:check` non mesuré (calibration, voir plus haut).
+
+**Verdict : 0 BLOCKER, 0 MAJOR, 0 MINOR restant. Publiable.**

@@ -45,31 +45,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une cabine d'ascenseur, tirée par un câble, transporte un passager. Pour quel système l'action du plancher sur le passager est-elle intérieure et la traction du câble extérieure ?",
+      "prompt": "Une grue soulève, par un câble, une benne où est posé un sac de sable. Pour quel système l'action de la benne sur le sac est-elle intérieure et la traction du câble extérieure ?",
       "options": [
         {
           "id": "a",
-          "text": "{passager}",
+          "text": "{sac}",
           "misconceptionTag": "phys.sys.interne-externe-confondues"
         },
         {
           "id": "b",
-          "text": "{cabine}",
+          "text": "{benne}",
           "misconceptionTag": "phys.sys.interne-externe-confondues"
         },
         {
           "id": "c",
-          "text": "{cabine, passager, câble}",
+          "text": "{benne, sac, câble}",
           "misconceptionTag": "phys.sys.interne-externe-confondues"
         },
         {
           "id": "d",
-          "text": "{cabine, passager}"
+          "text": "{benne, sac}"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le plancher appartient à la cabine : son action n'est intérieure que si cabine et passager sont tous deux dans le système. La traction du câble n'est extérieure que si le câble reste dehors. C'est {cabine, passager}.",
-      "difficulty": 3
+      "explanation": "L'action de la benne sur le sac n'est intérieure que si la benne et le sac sont tous deux dans le système. La traction du câble sur la benne n'est extérieure que si le câble reste dehors. Seul {benne, sac} remplit les deux conditions.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -84,7 +84,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Molécule d'eau : le milieu I du segment joignant les noyaux des deux atomes H est à 61 pm du noyau O. Les masses sont proportionnelles à 1 pour chaque H et à 16 pour O. À quelle distance de O est le centre d'inertie, en pm (au dixième) ?",
+      "prompt": "Molécule d'eau, atomes assimilés à des points : le milieu I du segment joignant les deux atomes H est à 61 pm de l'atome O. Les masses sont proportionnelles à 1 pour chaque H et à 16 pour O. À quelle distance de O est le centre d'inertie, en pm (au dixième) ?",
       "answerKey": {
         "value": 6.8,
         "tolerance": 0.1,

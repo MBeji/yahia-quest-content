@@ -1,0 +1,91 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Au bord du glissement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un solide de 5,0 kg est sur un plan rugueux incliné de 30°, retenu par un ressort parallèle au plan (k = 500 N·m⁻¹). Il reste immobile pour tout allongement compris entre 3,8 cm et 6,0 cm, pas au-delà. ‖g⃗‖ = 9,8 N·kg⁻¹. Quel est, en degrés au dixième, l'angle θ₀ ?",
+      "answerKey": {
+        "value": 7.4,
+        "tolerance": 0.1,
+        "unit": "°"
+      },
+      "explanation": "P sin 30° = 24,5 N. Aux limites la tension vaut 19 N (le frottement monte la pente) puis 30 N (il la descend) : ‖f⃗_lim‖ = 5,5 N. Avec ‖N⃗‖ = 49 × cos 30° ≈ 42,4 N, tg θ₀ = 5,5 / 42,4, donc θ₀ ≈ 7,4°.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un cylindre homogène de poids 25 N repose sans frottement entre deux plans : celui de gauche est incliné de 40° sur l'horizontale, celui de droite de 25°. Quelle est, en N au dixième, la valeur de la réaction du plan de gauche ?\n<svg viewBox=\"0 0 330 215\"><title>Cylindre posé entre deux plans lisses inclinés</title><path d=\"M60.4 101.4 L160 185\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M160 185 L295.9 121.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M20 185 L310 185\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"164.6\" cy=\"149.7\" r=\"30\" fill=\"#d1e7e0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"164.6\" cy=\"149.7\" r=\"2.6\" fill=\"#0f172a\"/><path d=\"M120 185 A40 40 0 0 1 129.4 159.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><path d=\"M206 185 A46 46 0 0 0 201.7 165.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><g font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"105\" y=\"175\" fill=\"#0f172a\">40°</text><text x=\"222\" y=\"177\" fill=\"#0f172a\">25°</text><text x=\"176.6\" y=\"153.7\" fill=\"#0f172a\">G</text></g></svg>",
+      "answerKey": {
+        "value": 11.7,
+        "tolerance": 0.15,
+        "unit": "N"
+      },
+      "explanation": "Sans frottement chaque réaction est normale à son plan : elle fait avec la verticale le même angle que le plan avec l'horizontale (40° et 25°). Horizontalement R_g sin 40° = R_d sin 25° ; verticalement R_g cos 40° + R_d cos 25° = 25. On trouve R_g = 25 sin 25° / sin 65° ≈ 11,7 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une masse de 6,0 kg pend à un anneau léger. L'anneau est tenu par un fil attaché au plafond et par un fil horizontal relié à un bloc de 12 kg posé sur une table (θ₀ = 25°, tg 25° ≈ 0,466). Quel angle maximal, en degrés au dixième, le fil du plafond peut-il faire avec la verticale sans que le bloc glisse ?",
+      "answerKey": {
+        "value": 43,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "Sur l'anneau, le fil horizontal a pour tension 6 g × tg α. Le bloc reste immobile tant que cette tension ne dépasse pas 12 g × tg θ₀. Donc tg α ≤ 2 × 0,466 = 0,933, soit un angle maximal de 43° ; g se simplifie.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une rampe lisse inclinée de 35°, un tonneau de poids 60 N est retenu par une force horizontale (et non parallèle à la rampe). Quelle est, en N au dixième, la valeur de la réaction de la rampe ?",
+      "answerKey": {
+        "value": 73.2,
+        "tolerance": 0.3,
+        "unit": "N"
+      },
+      "explanation": "La réaction est normale à la rampe : elle fait 35° avec la verticale, et la force horizontale n'a pas de composante verticale. Donc R cos 35° = 60, soit R = 60 / 0,819 ≈ 73,2 N, plus que le poids.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un enfant de 30 kg est assis sur une luge de 10 kg posée à plat. Sur une pente de même neige, la luge chargée décroche à 18°. On la tire horizontalement avec 100 N (g = 9,8 N·kg⁻¹, tg 18° ≈ 0,325). Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Immobile, avec ‖f⃗‖ = 100 N et ‖R⃗‖ ≈ 405 N"
+        },
+        {
+          "id": "b",
+          "text": "Immobile, avec ‖f⃗‖ ≈ 127 N et ‖R⃗‖ ≈ 405 N",
+          "misconceptionTag": "phys.equi.frottement-maximal-au-repos"
+        },
+        {
+          "id": "c",
+          "text": "Immobile, avec ‖f⃗‖ = 100 N et ‖R⃗‖ = 492 N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        },
+        {
+          "id": "d",
+          "text": "En mouvement, avec ‖f⃗‖ ≈ 127 N et ‖R⃗‖ ≈ 412 N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Poids total 392 N ; traction limite 392 × 0,325 ≈ 127 N. La traction de 100 N reste en dessous : la luge ne bouge pas, le frottement vaut juste 100 N et la réaction √(392² + 100²) ≈ 405 N (les valeurs de forces perpendiculaires ne s'additionnent pas).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lanterne de 12 N pend à un fil qui casse au-delà de 20 N. On l'écarte lentement de la verticale avec un fil horizontal solide. Quelle est, en N, la tension du fil horizontal au moment où le premier fil casse ?",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.1,
+        "unit": "N"
+      },
+      "explanation": "La rupture a lieu quand la tension oblique atteint 20 N. Le triangle des forces est rectangle : poids 12 N et tension horizontale sont les côtés de l'angle droit, 20 N l'hypoténuse. Donc √(20² − 12²) = √256 = 16 N.",
+      "difficulty": 3
+    }
+  ]
+}

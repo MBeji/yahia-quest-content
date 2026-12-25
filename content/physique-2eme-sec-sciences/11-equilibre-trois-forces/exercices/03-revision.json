@@ -1,0 +1,119 @@
+{
+  "title": "Révision ⭐⭐ : Réaction et frottement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un bloc est immobile sur un plan incliné rugueux, retenu en plus par un fil. Combien de forces extérieures écrit-on dans la condition d'équilibre du bloc ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quatre",
+          "misconceptionTag": "phys.equi.reaction-comptee-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "Deux",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "c",
+          "text": "Cinq",
+          "misconceptionTag": "phys.equi.reaction-comptee-deux-fois"
+        },
+        {
+          "id": "d",
+          "text": "Trois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les forces sont le poids, la tension du fil et la réaction R⃗ du plan. La normale et le frottement sont les composantes de R⃗ : les compter en plus de R⃗ reviendrait à compter deux fois l'action du plan.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une petite plaque est en équilibre sous trois forces non parallèles de même valeur 8,0 N. Quel angle, en degrés, font entre eux deux de ces vecteurs tracés depuis la même origine ?",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Mis bout à bout, les trois vecteurs forment un triangle équilatéral d'angles 60°. Ramenés à une même origine, deux vecteurs font entre eux 180° − 60° = 120°.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une gomme reste immobile sur un cahier incliné de 30°. La force de frottement qu'elle subit vaut 6,0 N. ‖g⃗‖ = 10 N·kg⁻¹. Quelle est, en kg, la masse de cette grosse gomme ?",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.02,
+        "unit": "kg"
+      },
+      "explanation": "Deux forces seulement : ‖f⃗‖ = ‖P⃗‖ sin 30°, donc ‖P⃗‖ = 6,0 / 0,5 = 12 N et m = 12 / 10 = 1,2 kg.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un même patin décroche d'une planche de bois inclinée à 28°, d'une vitre à 15° et d'un acier huilé à 6°. Posé à plat, on le tire horizontalement avec une force égale à 0,20 fois son poids. Sur quelles surfaces reste-t-il immobile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur le bois seulement"
+        },
+        {
+          "id": "b",
+          "text": "Sur le bois et sur la vitre"
+        },
+        {
+          "id": "c",
+          "text": "Sur les trois surfaces"
+        },
+        {
+          "id": "d",
+          "text": "Sur l'acier huilé seulement",
+          "misconceptionTag": "phys.equi.angle-limite-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La traction limite vaut ‖P⃗‖ tg θ₀ avec θ₀ égal à l'angle de décrochage : tg 28° ≈ 0,53, tg 15° ≈ 0,27, tg 6° ≈ 0,11. La traction 0,20 P est inférieure à la limite sur le bois et sur la vitre seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide immobile sur une table horizontale est tiré horizontalement par F⃗. Un élève écrit quatre égalités. Laquelle est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R⃗ = −(F⃗ + P⃗)"
+        },
+        {
+          "id": "b",
+          "text": "‖f⃗‖ = ‖F⃗‖"
+        },
+        {
+          "id": "c",
+          "text": "‖R⃗‖ = ‖P⃗‖"
+        },
+        {
+          "id": "d",
+          "text": "‖N⃗‖ = ‖P⃗‖"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici N⃗ compense le poids et f⃗ compense la traction. La réaction entière R⃗ = N⃗ + f⃗ est inclinée : sa valeur √(N² + f²) est plus grande que celle du poids.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un traîneau-jouet de 2,0 kg repose sur un plan lisse incliné de 35°, retenu par un ressort de raideur 250 N·m⁻¹ parallèle au plan. ‖g⃗‖ = 9,8 N·kg⁻¹ (sin 35° ≈ 0,574). De combien, en cm au dixième, le ressort est-il allongé ?",
+      "answerKey": {
+        "value": 4.5,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "La tension k x compense la composante du poids : 250 x = 2,0 × 9,8 × 0,574 ≈ 11,2 N, donc x ≈ 0,045 m, soit 4,5 cm.",
+      "difficulty": 2
+    }
+  ]
+}

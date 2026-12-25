@@ -1,0 +1,105 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des tensions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une lanterne de poids 12 N pend à un fil oblique ; un fil horizontal la retient de côté avec une tension de 9,0 N. Quel angle, en degrés au dixième, le fil oblique fait-il avec la verticale ?",
+      "answerKey": {
+        "value": 36.9,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "Verticalement ‖T⃗₁‖ cos α = 12 ; horizontalement ‖T⃗₁‖ sin α = 9. En divisant : tg α = 9 / 12 = 0,75, donc α ≈ 36,9°.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sac de poids 20 N est suspendu à un anneau tenu par deux cordes : celle de gauche fait 45° avec la verticale, celle de droite 30°. Quelle est, en N au dixième, la tension de la corde de droite ?",
+      "answerKey": {
+        "value": 14.6,
+        "tolerance": 0.15,
+        "unit": "N"
+      },
+      "explanation": "Horizontalement : T_g sin 45° = T_d sin 30°. Verticalement : T_g cos 45° + T_d cos 30° = 20. De la première, T_g ≈ 0,707 T_d ; la seconde donne T_d × (0,5 + 0,866) = 20, donc T_d ≈ 14,6 N. La corde la plus proche de la verticale est la plus tendue.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une barre homogène AB de poids 80 N s'appuie en A au pied d'un mur, sur le sol. Un fil horizontal BC la retient au mur. Elle fait 50° avec le sol. Quelle est, en N au dixième, la valeur de la réaction exercée en A ?\n<svg viewBox=\"0 0 230 215\"><title>Barre posée au pied d'un mur et retenue par un fil horizontal</title><path d=\"M60 30 L60 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M60 190 L210 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M60 75.1 L156.4 75.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M60 190 L156.4 75.1\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"6\"/><path d=\"M92 190 A32 32 0 0 0 80.6 165.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"60\" cy=\"190\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"156.4\" cy=\"75.1\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"108.2\" cy=\"132.5\" r=\"2.6\" fill=\"#0f172a\"/><g font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"101\" y=\"180\" fill=\"#0f172a\">50°</text><text x=\"50\" y=\"205\" fill=\"#0f172a\">A</text><text x=\"168.4\" y=\"77.1\" fill=\"#0f172a\">B</text><text x=\"48\" y=\"79.1\" fill=\"#0f172a\">C</text><text x=\"121.2\" y=\"140.5\" fill=\"#0f172a\">G</text></g></svg>",
+      "answerKey": {
+        "value": 86.8,
+        "tolerance": 0.3,
+        "unit": "N"
+      },
+      "explanation": "La droite du poids (verticale de G) coupe le fil BC en son milieu I : la réaction en A passe par I. Son écart horizontal est la moitié de celui de AB, son écart vertical celui de AB : tg de l'angle avec la verticale = 1 / (2 tg 50°). La tension vaut donc T = 80 / (2 tg 50°) ≈ 33,6 N et la réaction √(80² + 33,6²) ≈ 86,8 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une valise reste immobile sur un plan incliné rugueux. On y ajoute des livres sans changer l'inclinaison ni les surfaces. Que deviennent la force de frottement et l'angle auquel la valise décrocherait ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "‖f⃗‖ augmente et l'angle de décrochage devient plus petit",
+          "misconceptionTag": "phys.equi.angle-limite-depend-poids"
+        },
+        {
+          "id": "b",
+          "text": "‖f⃗‖ reste la même et l'angle de décrochage devient plus petit",
+          "misconceptionTag": "phys.equi.angle-limite-depend-poids"
+        },
+        {
+          "id": "c",
+          "text": "‖f⃗‖ reste la même et l'angle de décrochage devient plus grand",
+          "misconceptionTag": "phys.equi.angle-limite-depend-poids"
+        },
+        {
+          "id": "d",
+          "text": "‖f⃗‖ augmente et l'angle de décrochage reste le même qu'avant"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au repos ‖f⃗‖ = ‖P⃗‖ sin α : le poids augmente, donc le frottement aussi. L'angle de décrochage vaut θ₀, qui ne dépend que de la nature et de l'état des surfaces : il ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un coffre de 4,0 kg posé à plat sur une planche horizontale commence à glisser quand on le tire horizontalement avec 14 N. ‖g⃗‖ = 9,8 N·kg⁻¹. On incline ensuite cette planche sans tirer. Vers quel angle, en degrés au dixième, le coffre décroche-t-il ?",
+      "answerKey": {
+        "value": 19.7,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "À plat : tg θ₀ = F_lim / P = 14 / 39,2 ≈ 0,357, donc θ₀ ≈ 19,7°. Sur la planche inclinée le décrochage a lieu à α₀ ≈ θ₀ : environ 19,7°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide est en équilibre sous trois forces non parallèles. Deux d'entre elles valent 9 N et 14 N. Quelle valeur la troisième ne peut-elle pas avoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 N"
+        },
+        {
+          "id": "b",
+          "text": "4 N"
+        },
+        {
+          "id": "c",
+          "text": "15 N"
+        },
+        {
+          "id": "d",
+          "text": "22 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les trois vecteurs ferment un triangle : le troisième côté est plus long que 14 − 9 = 5 N et plus court que 14 + 9 = 23 N. Seule la valeur 4 N sort de cet intervalle.",
+      "difficulty": 3
+    }
+  ]
+}
