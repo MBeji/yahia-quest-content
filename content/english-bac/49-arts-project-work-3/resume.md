@@ -5,5 +5,5 @@
 - **Five structures:** Description, Sequence, Cause and Effect, Persuasion, Comparison and Contrast.
 - **Key words:** consists of, in fact / first, then, finally / because of, as a result / we should, despite / unlike, similarly, however.
 - **Clue, not proof:** one linker does not decide; the aim of the whole text does.
-- **Your text:** purpose, structure, draft with its key words, edit, present, keep in the PORTFOLIO.
+- **Your text:** purpose, structure, draft with its key words, revise and edit, present, keep in the PORTFOLIO.
 - **Report:** what you chose and why, what was hard, advice a classmate can use.

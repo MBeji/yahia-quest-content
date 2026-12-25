@@ -22,7 +22,7 @@ The book prints ten lines in a scrambled list. Five begin with **To** and name a
 | **purpose** | What is the writer after? | _To explain why something happens._        |
 | **feature** | What is on the page?      | _Both sides presented: arguments and counter-arguments._ |
 
-The first column gives the question to ask; the last one shows a line that answers it.
+The middle column gives the question to ask; the last one shows a line that answers it.
 
 ::: exemple
 Sort two remarks about a leaflet written for this course:
@@ -35,7 +35,7 @@ Sort two remarks about a leaflet written for this course:
 > ⚠️ **Common mistake**: calling "there are two points of view" the purpose of a text. It tempts you because it is the first thing you notice. But presenting two sides is a way of working; ask **what for**.
 
 ::: methode
-Put **to** and a verb in front of your remark. If the line naturally states an aim (_to compare, to explain_), it is a purpose. If it reports content or layout (_two sides, numbered steps_), it is a feature. Edge case: a line without _to_ can still hide an aim, so ask the question, not only the form.
+Try two beginnings. If your remark completes _The writer wants to…_ (_persuade us, explain why_), it is a purpose. If it completes _On the page I can see…_ (_two sides, numbered steps_), it is a feature. Edge case: _to present two sides_ begins with _to_, but it is a way of working: ask **what for**.
 :::
 
 ::: verifie
@@ -52,7 +52,7 @@ Purpose = what the writer wants to do (often "to…"); feature = what you can se
 
 ## 🔗 2. Five pairs: each purpose has its feature
 
-A key and a lock are useful only together.
+Your group has five purpose cards and five feature cards on the desk.
 The book's list has five purposes and five features. Which feature serves which purpose?
 
 ::: propriete
@@ -113,7 +113,7 @@ A **text structure** is the way a text is organised to reach its purpose.
 | **Persuasion**              | to get the reader to act or agree                 | _Save water now_                                 |
 | **Comparison and Contrast** | to show how things or people are alike or different | _Life in a village and life in a city_         |
 
-A title gives a first guess only; the purpose of the whole text decides.
+A title gives a first guess only; the purpose of the whole text decides. In _Alexander Graham Bell_, _explain_ meant saying how or why. Here the book also uses it for a description: _to explain a thing_ is to say what it is.
 
 ::: exemple
 Name the structure of a text that tells how olives become oil, from the picking to the bottle:
@@ -144,7 +144,7 @@ Description, Sequence, Cause and Effect, Persuasion, Comparison and Contrast: on
 
 ## 🔑 4. The book's key words
 
-A detective reads small clues before naming anyone.
+A page about your town has lost its title, and you must say how it is built.
 Which words on a page point to each structure?
 
 ::: definition
@@ -172,7 +172,7 @@ Build two sentences about a school trip:
 > ⚠️ **Common mistake**: writing _because of the bus was late_. It tempts you because _because_ takes a sentence. But **because of** takes a noun: _because of the late bus_; **because** takes a sentence: _because the bus was late_.
 
 ::: methode
-Learn each word with its job and its grammar: _consists of_ + parts, _as a result_ before a result, _despite_ + a noun or an _-ing_ form, _so that_ + the aim you have in mind.
+Learn each word with its job and its grammar: _consists of_ + parts, _as a result_ before a result, _despite_ + a noun or an **-ing** form, _so that_ + the aim you have in mind.
 :::
 
 ::: verifie
@@ -189,14 +189,14 @@ Description: consists of, in fact; sequence: first, then, finally; cause: becaus
 
 ## 🔍 5. One word is a clue, not a proof
 
-Someone who carries a ball is not always a footballer.
+A classmate spots _however_ in a text and stops reading: "Comparison!"
 Can a single key word tell you the structure of a whole text?
 
 ::: propriete
 A key word is a **clue**. The structure is decided by what the text, taken as a whole, is **trying to do**.
 :::
 
-Some words travel: _also_, _however_ or _therefore_ can appear in many kinds of text. _So that_, which the book puts with cause and effect, tells the **aim** of an action more than its result.
+Some words travel: _also_, _however_ or _therefore_ can appear in many kinds of text. _So that_, which the book puts with cause and effect, tells the **aim** of an action more than its result. It answers _what for?_: _We left early so that we could get a seat._ It can also give a result: _It rained for hours, so that the streets flooded._
 
 ::: exemple
 Read: _"Our town has two markets. The old one is small; however, the new one is large and has parking."_
@@ -233,14 +233,14 @@ A cook chooses the dish before buying the vegetables.
 Part Two asks you to choose your favourite text structure. What do you do before the first sentence, and after the last?
 
 ::: definition
-**Editing** is reading your draft again to correct it and make it clearer before you present it.
+**Editing** is correcting the form of your draft: spelling, grammar, punctuation. In _Writing as a Process_ you **revise** first (ideas and order), then you **edit**. The book's line, _finalize your text through editing_, leaves room for both.
 :::
 
 | Step (p. 190)                                   | What it means for you                               |
 | ----------------------------------------------- | --------------------------------------------------- |
 | choose a structure                              | pick the purpose you want to reach                  |
 | produce a text with the key words of activity 4 | use the set of that structure                       |
-| finalize through editing                        | check links, grammar, spelling, order               |
+| finalize through editing                        | revise ideas and order first, then check spelling and grammar               |
 | present it to the class, keep it in the PORTFOLIO | read it after reflecting and preparing your report |
 
 The second column is this course's advice on each step of the book.
@@ -251,14 +251,14 @@ Write a short sequence on making a school notice board:
 1. **Purpose**: to show the order of the work.
 2. **Draft**: _We painted the board. We collected the articles. We pinned them._
 3. **Add key words**: _**First** we painted the board. **Then** we collected the articles. **Finally**, we pinned them._
-4. **Edit**: check that each step comes where it happened and that the past forms are right.
+4. **Revise, then edit**: check that each step comes where it happened, then that the past forms are right.
 
 :::
 
 > ⚠️ **Common mistake**: filling a draft with key words to look organised: _First, unlike the board, therefore we pinned it._ It tempts you because more linkers look richer. A linker must show a **real** link.
 
 ::: methode
-Before presenting, read your text once for the **purpose**, once for the **order** of ideas, once for the **key words** (does each one link something?), once for **spelling and grammar**.
+Before presenting, read your text once for the **purpose**, once for the **order** of ideas, once for the **key words**, checking that each one links something (that is revising), then once for **spelling and grammar** (that is editing).
 :::
 
 ::: verifie
@@ -270,7 +270,7 @@ You want your classmates to join a clean-up day. Which structure do you choose, 
 :::
 
 ::: retenir
-Purpose → structure → draft with its key words → edit → present → PORTFOLIO.
+Purpose → structure → draft with its key words → revise and edit → present → PORTFOLIO.
 :::
 
 ## 🗣️ 7. Look back, report and advise
@@ -288,6 +288,7 @@ To **reflect** is to think back on what you did and why, so that you can do it b
 | was it easy to choose your structure? what made you choose it? | _I chose comparison because I know both sports well._     |
 | report orally and advise classmates                            | _Before you write, decide what you want the reader to do._ |
 | if you wish, email a report to keypals                         | _My text, my difficulty, my advice._                      |
+| what features need to be considered?                           | _For a comparison: two items, and the same points for both._ |
 
 A good report gives the experience first, then advice that another writer can follow.
 
