@@ -98,7 +98,7 @@ Le produit dépend de ce qu'on fait réagir avec la matière de départ. Chaque 
 <path d="M104 46 L134 46"/><path d="M104 106 L134 106"/><path d="M104 166 L134 166"/><path d="M224 46 L244 46"/><path d="M224 106 L244 106"/><path d="M224 166 L244 166"/>
 </g>
 <g fill="#0f172a">
-<path d="M128 42 L136 46 L128 50 Z"/><path d="M128 102 L136 106 L128 110 Z"/><path d="M128 162 L136 166 L128 170 Z"/>
+<path d="M128 42 L136 46 L128 50 Z"/><path d="M238 42 L246 46 L238 50 Z"/><path d="M238 102 L246 106 L238 110 Z"/><path d="M238 162 L246 166 L238 170 Z"/><path d="M128 102 L136 106 L128 110 Z"/><path d="M128 162 L136 166 L128 170 Z"/>
 </g>
 <g font-size="9" font-weight="600" fill="#0f172a" text-anchor="middle">
 <text x="54" y="43">minerai +</text><text x="54" y="56">acide sulfurique</text>
@@ -269,8 +269,8 @@ Comment savoir ce que contient une roche et comment l'eau s'y comporte ?
 </g>
 <g fill="#bae6fd" stroke="#0369a1" stroke-width="1">
 <ellipse cx="85" cy="62" rx="20" ry="9"/>
-<ellipse cx="255" cy="62" rx="14" ry="14"/>
-<rect x="232" y="124" width="46" height="18"/>
+<ellipse cx="255" cy="66" rx="11" ry="11"/>
+<path d="M232 124 L278 124 L278 132 Q278 144 255 144 Q232 144 232 132 Z"/>
 <circle cx="255" cy="92" r="4"/><circle cx="255" cy="108" r="4"/>
 </g>
 <g fill="none" stroke="#0f172a" stroke-width="1.8">
@@ -305,12 +305,12 @@ Comment savoir ce que contient une roche et comment l'eau s'y comporte ?
 **Erreur : lire l'effervescence comme la preuve du phosphate.** La roche testée est phosphatée, d'où la tentation. L'effervescence révèle le **calcaire** : on a d'ailleurs la même avec un bloc de calcaire. Certains échantillons de phosphate peuvent ne pas en donner.
 :::
 
-::: verifie À toi : poreuse ou perméable ?
-Un échantillon absorbe quelques gouttes, mais une grande quantité d'eau reste dans le creux sans le traverser. Conclus.
+::: verifie À toi : choisir le bon protocole
+Tu veux savoir si une roche laisse l'eau circuler entre ses éléments. Combien d'eau verses-tu, et que regardes-tu ?
 
 ---
 
-Il est poreux, car l'eau pénètre dans ses pores, et imperméable, car elle ne le traverse pas.
+Une grande quantité, car un peu d'eau ne testerait que la porosité ; on regarde si l'eau traverse la roche et tombe dans le tube.
 :::
 
 ::: retenir
@@ -445,7 +445,7 @@ Des **courants ascendants** ramènent vers la surface des éléments nutritifs :
 <path d="M14 150 Q60 130 82 86 Q95 78 124 92" fill="none" stroke="#dc2626" stroke-width="2"/>
 <path d="M115 82 L126 93 L111 95 Z" fill="#dc2626"/>
 <g fill="#0f6e56"><circle cx="190" cy="76" r="3.5"/><circle cx="214" cy="82" r="3.5"/><circle cx="240" cy="75" r="3.5"/><circle cx="264" cy="83" r="3.5"/></g>
-<path d="M240 90 L240 138" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="4 4" fill="none"/>
+<path d="M240 104 L240 138" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="4 4" fill="none"/>
 <path d="M236 134 L240 143 L244 134 Z" fill="#0f172a"/>
 <path d="M140 110 L140 140" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4 4" fill="none"/>
 <path d="M136 136 L140 145 L144 136 Z" fill="#dc2626"/>
@@ -453,11 +453,11 @@ Des **courants ascendants** ramènent vers la surface des éléments nutritifs :
 <text x="190" y="44">évaporation ↑</text>
 <text x="229" y="98">plancton</text>
 <text x="262" y="124">cadavres</text>
-<text x="318" y="76">île de</text><text x="318" y="88">Kasserine</text>
+<text x="314" y="76">île de</text><text x="314" y="88">Kasserine</text>
 <text x="48" y="54">courant ascendant</text>
 <text x="56" y="180">haut-fond</text>
 <text x="152" y="104">HPO₄²⁻ + Ca²⁺</text>
-<text x="180" y="130">peu de dioxygène</text>
+<text x="192" y="130">peu de dioxygène</text>
 <text x="208" y="194">sédiment phosphaté</text>
 </g>
 </svg>
