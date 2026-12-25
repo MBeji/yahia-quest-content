@@ -43,7 +43,8 @@ l'œil sur une figure n'est jamais une clé.
   point-virgule (`[a ; b]`, `]−∞ ; 2[`, `M(x ; y)`), virgule décimale (`1,25`), vrai signe moins `−`.
 
 ## Contrôle
-`bash FableEtudes/campagnes/math-3eme-sec-sciences-exp/chk.sh NN` : 0 erreur, avertissements de ton
+`bash FableEtudes/campagnes/math-3eme-sec-sciences-exp/chk.sh NN` : 0 erreur (l’étage `5-fresh` peut échouer sur le chapitre incomplet
+d’un autre auteur : le relancer à la fin, sans toucher à ce chapitre), avertissements de ton
 chapitre traités. Étiquette d'erreur : réutilise celles de `content/misconceptions.json` (`math.*`) ; si
 aucune ne convient, ajoute-la au format existant par insertion ciblée, après avoir relu le fichier.
 Ni `content:gates`, ni `content:catalogue`, ni `content:build`, ni git.
