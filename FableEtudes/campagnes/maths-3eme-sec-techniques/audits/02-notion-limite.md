@@ -115,3 +115,7 @@ Les réécritures proposées ont été recalculées avec sympy. Aucune n'a une c
 
 **MAJOR — `quiz` Q1, défaut introduit par la reformulation.** « Vers quel **réel** tend f(x)… » exclut l'option « +∞ », qui n'est pas un réel : elle s'élimine sans calcul.
 - énoncé : « Vers quoi tend f(x) = 7 − 4/x² lorsque x devient très grand ? » ; options, clé et explication inchangées.
+
+## Clôture
+
+Dernière correction demandée appliquée à l'identique (énoncé du quiz Q1 remplacé), contrôles relancés le 2026-12-25 : 0 erreur. **Peut partir.**

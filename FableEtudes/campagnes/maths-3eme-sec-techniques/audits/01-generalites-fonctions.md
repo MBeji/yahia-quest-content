@@ -109,3 +109,7 @@ Les énoncés proposés n'ont pas pu passer `content:tranche` (aucun fichier mod
 > Une copie applique la formule du cours à x ↦ cos(4x + 3) et trouve 8π. Quelle est son erreur ?
 
 Une fois cette phrase remplacée à l'identique, le chapitre **peut partir** sans nouvelle revérification.
+
+## Clôture
+
+Dernière correction demandée appliquée à l'identique (énoncé du quiz q5 remplacé), contrôles relancés le 2026-12-25 : 0 erreur. **Peut partir.**

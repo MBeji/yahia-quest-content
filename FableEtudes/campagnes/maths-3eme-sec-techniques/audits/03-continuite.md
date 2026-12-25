@@ -355,3 +355,7 @@ Parallèles gardés : quiz Q5 / pratique Q5 / defi Q4 (rationnelle, racine, puis
 ```
 
 Vérifié sur une copie hors dépôt : `content:qa:strict` 0 erreur, 0 paire proche, clé la plus longue 0/27. Aucune étiquette : aucune du registre utilisée ici ne dit ces erreurs. La phrase du cours sur la limite infinie (« Choisir un paramètre ») reste juste et peut rester.
+
+## Clôture
+
+Dernière correction demandée appliquée à l'identique (boss Q3 remplacé, écriture « lim x→… » alignée), contrôles relancés le 2026-12-25 : 0 erreur. **Peut partir.**
