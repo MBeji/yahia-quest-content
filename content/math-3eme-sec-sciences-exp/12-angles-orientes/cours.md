@@ -7,7 +7,7 @@ Jusqu'ici, un angle avait une ouverture : entre 0 et π radians. Ici, il a aussi
 ## 🔄 Arcs orientés et mesures
 
 Sur une piste ronde, deux coureurs partent de A et s'arrêtent en B, l'un dans un sens, l'autre dans l'autre.
-Ils n'ont ni le même chemin ni la même distance. Comment le dire avec un nombre ?
+Ils ne suivent pas le même chemin, et le plus souvent pas la même distance. Comment le dire avec un nombre ?
 
 ::: definition
 Orienter un cercle, c'est choisir un sens de parcours. Le **sens direct** est le sens contraire des aiguilles d'une montre ; l'autre est le **sens indirect**. Un **cercle trigonométrique** est un cercle de rayon 1 orienté dans le sens direct.
@@ -158,8 +158,8 @@ Une mesure de (u⃗, v⃗) se note (u⃗, v⃗)^. Elle ne dépend pas du point O
 <circle cx="79.0" cy="119.0" r="3.5" fill="#0f172a"/>
 <circle cx="150.0" cy="160.0" r="3.5" fill="#0f172a"/>
 <text x="150.0" y="179.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text>
-<text x="233.2" y="160.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text>
-<text x="85.0" y="108.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text>
+<text x="247.0" y="157.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text>
+<text x="62.0" y="133.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text>
 <path d="M287.6,102.9 L298.6,102.9 M295.1,100.1 L298.6,102.9 L295.1,105.7" fill="none" stroke="#1d4ed8" stroke-width="1.3"/>
 <text x="292.6" y="114.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text>
 <path d="M27.4,74.4 L38.4,74.4 M34.9,71.6 L38.4,74.4 L34.9,77.2" fill="none" stroke="#c2410c" stroke-width="1.3"/>
@@ -243,7 +243,7 @@ Pour des droites, le sens des vecteurs ne compte pas. Avec A ≠ B et C ≠ D :
 - (AB) et (CD) sont parallèles ⇔ (AB⃗, CD⃗)^ = kπ, k ∈ ℤ ;
 - (AB) et (CD) sont perpendiculaires ⇔ (AB⃗, CD⃗)^ = π/2 + kπ, k ∈ ℤ.
 
-::: figure v⃗ et w⃗ sont tous deux orthogonaux à u⃗, mais (u⃗, v⃗) vaut π/2 et (u⃗, w⃗) vaut −π/2
+::: figure v⃗ et w⃗ sont tous deux orthogonaux à u⃗, mais (u⃗, v⃗)^ vaut π/2 et (u⃗, w⃗)^ vaut −π/2
 <svg viewBox="0 0 300 240">
 <title>Deux vecteurs orthogonaux à u⃗ : le signe de l'angle les distingue</title>
 <line x1="110.0" y1="120.0" x2="250.0" y2="120.0" stroke="#0f172a" stroke-width="2.2"/>
@@ -323,7 +323,7 @@ Pour tous vecteurs non nuls :
 <polyline points="166.1,138.4 165.4,137.9 164.6,137.4 163.8,136.9 163.1,136.4 162.3,135.9 161.5,135.4 160.7,135.0 159.9,134.5 159.1,134.1 158.3,133.7 157.5,133.3 156.6,132.9 155.8,132.5 155.0,132.2 154.1,131.8 153.3,131.5 152.4,131.1 151.5,130.8 150.7,130.5 149.8,130.2 148.9,129.9 148.1,129.6 147.2,129.4 146.3,129.1 145.4,128.9 144.5,128.7 143.6,128.5 142.7,128.3 141.8,128.1 140.9,128.0 140.0,127.8 139.1,127.7 138.2,127.5 137.3,127.4 136.4,127.3 135.5,127.2 134.6,127.2 133.7,127.1 132.7,127.1 131.8,127.0 130.9,127.0 130.0,127.0 129.1,127.0 128.2,127.0 127.3,127.1 126.3,127.1 125.4,127.2 124.5,127.2 123.6,127.3 122.7,127.4 121.8,127.5 120.9,127.7 120.0,127.8 119.1,128.0 118.2,128.1 117.3,128.3 116.4,128.5 115.5,128.7 114.6,128.9 113.7,129.1 112.8,129.4 111.9,129.6 111.1,129.9 110.2,130.2 109.3,130.5 108.5,130.8 107.6,131.1 106.7,131.5 105.9,131.8 105.0,132.2 104.2,132.5 103.4,132.9 102.5,133.3 101.7,133.7 100.9,134.1 100.1,134.5 99.3,135.0 98.5,135.4 97.7,135.9 96.9,136.4 96.2,136.9 95.4,137.4 94.6,137.9 93.9,138.4 93.1,138.9 92.4,139.5 91.6,140.0 90.9,140.6 90.2,141.2 89.5,141.7" fill="none" stroke="#c2410c" stroke-width="2.4" stroke-linejoin="round"/>
 <polygon points="89.5,141.7 93.8,132.7 99.4,139.8" fill="#c2410c"/>
 <polyline points="231.9,172.0 231.5,169.7 231.0,167.3 230.4,165.0 229.8,162.6 229.2,160.3 228.4,158.0 227.7,155.7 226.8,153.5 226.0,151.2 225.0,149.0 224.1,146.8 223.0,144.6 221.9,142.5 220.8,140.3 219.6,138.2 218.4,136.2 217.1,134.1 215.8,132.1 214.4,130.1 213.0,128.2 211.6,126.3 210.1,124.4 208.5,122.6 206.9,120.7 205.3,119.0 203.6,117.2 201.9,115.5 200.1,113.9 198.4,112.3 196.5,110.7 194.7,109.2 192.8,107.7 190.8,106.3 188.9,104.9 186.9,103.5 184.8,102.2 182.8,101.0 180.7,99.8 178.6,98.6 176.5,97.5 174.3,96.5 172.1,95.4 169.9,94.5 167.7,93.6 165.4,92.7 163.1,91.9 160.8,91.2 158.5,90.5 156.2,89.9 153.9,89.3 151.5,88.8 149.2,88.3 146.8,87.9 144.4,87.5 142.0,87.2 139.6,86.9 137.2,86.8 134.8,86.6 132.4,86.5 130.0,86.5 127.6,86.5 125.2,86.6 122.8,86.8 120.4,86.9 118.0,87.2 115.6,87.5 113.2,87.9 110.8,88.3 108.5,88.8 106.1,89.3 103.8,89.9 101.5,90.5 99.2,91.2 96.9,91.9 94.6,92.7 92.3,93.6 90.1,94.5 87.9,95.4 85.7,96.5 83.5,97.5 81.4,98.6 79.3,99.8 77.2,101.0 75.2,102.2 73.1,103.5 71.1,104.9 69.2,106.3 67.2,107.7 65.3,109.2 63.5,110.7" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<polygon points="113.2,87.9 121.6,82.3 122.7,91.2" fill="#0f6e56"/>
+<polygon points="63.5,110.7 67.5,101.5 73.3,108.3" fill="#0f6e56"/>
 <circle cx="130.0" cy="190.0" r="3.5" fill="#0f172a"/>
 <path d="M292.5,145.9 L303.5,145.9 M300.0,143.1 L303.5,145.9 L300.0,148.7" fill="none" stroke="#0f172a" stroke-width="1.3"/>
 <text x="297.5" y="157.8" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text>
@@ -339,7 +339,7 @@ Pour tous vecteurs non nuls :
 Pour un triangle ABC : (AB⃗, AC⃗)^ + (BC⃗, BA⃗)^ + (CA⃗, CB⃗)^ ≡ π [2π].
 :::
 
-Dans un quadrilatère PQRS, la somme des quatre angles (PQ⃗, PS⃗) + (QR⃗, QP⃗) + (RS⃗, RQ⃗) + (SP⃗, SR⃗) est congrue à 0 modulo 2π.
+Dans un quadrilatère PQRS, la somme des quatre angles (PQ⃗, PS⃗)^ + (QR⃗, QP⃗)^ + (RS⃗, RQ⃗)^ + (SP⃗, SR⃗)^ est congrue à 0 modulo 2π.
 
 ::: exemple (u⃗, v⃗)^ ≡ π/5 et (v⃗, w⃗)^ ≡ π/2 : trouver (−2u⃗, 3w⃗)
 
@@ -370,7 +370,7 @@ Dans un triangle ABC, (AB⃗, AC⃗)^ ≡ π/7 et (CA⃗, CB⃗)^ ≡ 2π/7. Cal
 Des spectateurs sont assis sur un cercle qui passe par les deux poteaux d'un but.
 Voient-ils tous le but sous le même angle ?
 
-Un angle est **inscrit** dans un cercle quand son sommet est sur le cercle et que ses côtés recoupent ce cercle (l'un d'eux peut être tangent).
+Un angle est **inscrit** dans un cercle quand son sommet est sur le cercle et que ses côtés recoupent ce cercle (l'un d'eux peut être tangent). L'**angle au centre** associé à l'angle inscrit de côtés [MA) et [MB) est celui de sommet O et de côtés [OA) et [OB).
 
 ::: propriete Théorème
 Soit un cercle de centre O. Pour tous points distincts A, B, M du cercle :
@@ -380,7 +380,7 @@ Soit un cercle de centre O. Pour tous points distincts A, B, M du cercle :
 Si (AT) est tangente au cercle en A : (OA⃗, OB⃗)^ ≡ 2(AT⃗, AB⃗)^ [2π].
 :::
 
-Diviser une congruence par 2 divise aussi le modulo : **2x ≡ a [2π] ⇔ x ≡ a/2 [π]**. Il reste donc deux valeurs modulo 2π, a/2 et a/2 + π : une pour chaque arc.
+Si 2x ≡ a [2π], alors 2x = a + 2kπ, donc **x = a/2 + kπ, k ∈ ℤ**. Il reste donc deux valeurs modulo 2π, a/2 et a/2 + π : une pour chaque arc.
 
 ::: figure Les angles de sommets M (bleu) et N (orange) interceptent la corde [AB] de part et d'autre ; l'angle au centre est en vert
 <svg viewBox="0 0 320 270">
@@ -425,7 +425,7 @@ Si α est la mesure de (OA⃗, OB⃗) dans ]0 ; 2π[, alors (MA⃗, MB⃗)^ ≡ 
 :::
 
 ::: piege
-**Erreur : diviser par 2 sans toucher au modulo.** De 2(MA⃗, MB⃗)^ ≡ −4π/7 [2π], on tire seulement (MA⃗, MB⃗)^ ≡ −2π/7 [π]. Écrire « [2π] » perd la valeur 5π/7, celle de l'autre arc.
+**Erreur : diviser par 2 en gardant 2kπ.** De 2(MA⃗, MB⃗)^ ≡ −4π/7 [2π], on tire (MA⃗, MB⃗)^ = −2π/7 + kπ, k ∈ ℤ. Écrire (MA⃗, MB⃗)^ ≡ −2π/7 [2π] perd la valeur 5π/7, celle de l'autre arc.
 :::
 
 ::: verifie À toi : avec la tangente
@@ -458,7 +458,9 @@ Soit θ ≠ kπ et T un point tel que (AT⃗, AB⃗)^ ≡ θ [2π]. Il existe un
 
 On obtient ainsi un critère de **cocyclicité** : si A, B, M ne sont pas alignés et N est distinct de A et B, alors N est sur le cercle (ABM) si et seulement si 2(NA⃗, NB⃗)^ ≡ 2(MA⃗, MB⃗)^ [2π].
 
-::: figure L'arc bleu, ouvert en A et B, est l'ensemble des points M tels que (MA⃗, MB⃗) vaut π/3
+Par exemple, si (MA⃗, MB⃗)^ ≡ π/5 et (NA⃗, NB⃗)^ ≡ 3π/10, les doubles sont 2π/5 et 3π/5, non congrus modulo 2π : N n'est pas sur le cercle (ABM).
+
+::: figure L'arc bleu, ouvert en A et B, est l'ensemble des points M tels que (MA⃗, MB⃗)^ vaut π/3
 <svg viewBox="0 0 320 300">
 <title>L'arc ⌢BA du cercle tangent à (AT) en A</title>
 <polyline points="255.0,190.0 257.4,185.5 259.7,180.9 261.7,176.2 263.5,171.5 265.1,166.6 266.4,161.7 267.6,156.7 268.4,151.7 269.1,146.6 269.5,141.5 269.7,136.4 269.6,131.3 269.3,126.2 268.8,121.1 268.0,116.1 267.0,111.1 265.8,106.1 264.3,101.3 262.6,96.4 260.7,91.7 258.6,87.1 256.3,82.5 253.7,78.1 250.9,73.8 248.0,69.6 244.8,65.6 241.5,61.8 238.0,58.0 234.3,54.5 230.5,51.1 226.5,47.9 222.4,44.9 218.1,42.1 213.7,39.5 209.2,37.1 204.6,34.9 199.9,33.0 195.1,31.2 190.2,29.7 185.3,28.4 180.3,27.4 175.3,26.5 170.2,25.9 165.1,25.6 160.0,25.5 154.9,25.6 149.8,25.9 144.7,26.5 139.7,27.4 134.7,28.4 129.8,29.7 124.9,31.2 120.1,33.0 115.4,34.9 110.8,37.1 106.3,39.5 101.9,42.1 97.6,44.9 93.5,47.9 89.5,51.1 85.7,54.5 82.0,58.0 78.5,61.8 75.2,65.6 72.0,69.6 69.1,73.8 66.3,78.1 63.7,82.5 61.4,87.1 59.3,91.7 57.4,96.4 55.7,101.3 54.2,106.1 53.0,111.1 52.0,116.1 51.2,121.1 50.7,126.2 50.4,131.3 50.3,136.4 50.5,141.5 50.9,146.6 51.6,151.7 52.4,156.7 53.6,161.7 54.9,166.6 56.5,171.5 58.3,176.2 60.3,180.9 62.6,185.5 65.0,190.0" fill="none" stroke="#1d4ed8" stroke-width="3.2" stroke-linejoin="round"/>
@@ -491,7 +493,7 @@ On obtient ainsi un critère de **cocyclicité** : si A, B, M ne sont pas align�
 :::
 
 ::: piege
-**Erreur : prendre tout le cercle.** Sur l'autre arc, l'angle (MA⃗, MB⃗) vaut θ + π, pas θ. Tout le cercle privé de A et B correspond à 2(MA⃗, MB⃗)^ ≡ 2θ [2π].
+**Erreur : prendre tout le cercle.** Sur l'autre arc, l'angle (MA⃗, MB⃗)^ vaut θ + π, pas θ. Tout le cercle privé de A et B correspond à 2(MA⃗, MB⃗)^ ≡ 2θ [2π].
 :::
 
 ::: verifie À toi : un angle droit
