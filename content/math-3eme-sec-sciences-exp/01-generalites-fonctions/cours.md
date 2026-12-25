@@ -64,6 +64,10 @@ La verticale d'abscisse 2 représente le choix x = 2 : un seul point d'intersect
 **Erreur : ne garder que la condition la plus visible.** Répondre ]−∞ ; 3] tente, parce que la racine attire l'œil. Mais en x = −1 on diviserait par zéro : il faut que **toutes** les conditions soient vraies à la fois.
 :::
 
+::: methode
+Repère chaque opération interdite : dénominateur (≠ 0), radicande (≥ 0), racine placée au dénominateur (radicande > 0). Une valeur absolue ne crée aucune condition à elle seule.
+:::
+
 ::: exemple Résoudre graphiquement f(x) ≥ g(x), avec f(x) = 4 − x² et g(x) = x + 2
 
 1. Résoudre f(x) = g(x), c'est lire les abscisses des points communs aux deux courbes : −2 et 1.
@@ -90,13 +94,11 @@ La verticale d'abscisse 2 représente le choix x = 2 : un seul point d'intersect
 <circle cx="56" cy="165" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <circle cx="164" cy="75" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <text x="88.4" y="51" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
-<text x="219.8" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_g</text>
+<text x="225" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_g</text>
 </svg>
 :::
 
-::: methode
-Repère chaque opération interdite : dénominateur (≠ 0), radicande (≥ 0), racine placée au dénominateur (radicande > 0). Une valeur absolue ne crée aucune condition à elle seule.
-:::
+Entre les deux points orange, la courbe verte est au-dessus de la bleue : leurs abscisses, −2 et 1, bornent l'ensemble des solutions.
 
 ::: verifie À toi : une racine au dénominateur
 Quel est l'ensemble de définition de x ↦ 5/√(x − 4) ?
@@ -570,7 +572,7 @@ La courbe bleue est celle de f, la verte celle de √f : elles montent et descen
 
 Cas limite : si 0 < f(x) < 1, alors √f(x) > f(x) ; un majorant de f plus petit que 1 n'est donc pas toujours un majorant de √f.
 
-Courbes translatées : celle de √(x + 2) − 3 est celle de √x translatée de −2i⃗ − 3j⃗. De même, x² + 4x + 1 = (x + 2)² − 3 translate la courbe de x² de −2i⃗ − 3j⃗, et (2x + 3)/(x + 1) = 2 + 1/(x + 1) translate celle de 1/x de −i⃗ + 2j⃗.
+Courbes translatées : celle de √(x + 2) − 3 est celle de √x translatée de −2i⃗ − 3j⃗. De même, x² + 4x + 1 = (x + 2)² − 3 translate la courbe de x² de −2i⃗ − 3j⃗, et (2x + 3)/(x + 1) = 2 + 1/(x + 1) translate celle de 1/x de −i⃗ + 2j⃗. Dans chaque cas, x + b décale la courbe de −b i⃗, et + c la décale de c j⃗.
 
 ::: verifie À toi : variations de x ↦ √(10 − 5x)
 Donne l'ensemble de définition et le sens de variation.

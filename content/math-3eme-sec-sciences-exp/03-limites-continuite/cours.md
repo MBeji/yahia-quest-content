@@ -6,7 +6,8 @@ Au chapitre précédent, f(a) existait et la courbe passait par là. Ici, le poi
 
 ## 🔭 Limite finie en un réel
 
-La fonction f(x) = (2x² − 2)/(x − 1) n’existe pas en x = 1. Pourtant f(0,9) = 3,8, f(0,99) = 3,98 et f(1,01) = 4,02. Vers quelle valeur vont ces nombres ?
+La fonction f(x) = (2x² − 2)/(x − 1) n’existe pas en x = 1.
+Pourtant f(0,9) = 3,8, f(0,99) = 3,98 et f(1,01) = 4,02. Vers quelle valeur vont ces nombres ?
 
 ::: definition
 Soit f définie sur un intervalle ouvert I, sauf peut-être en un réel a de I. On dit que f(x) **tend vers le réel L lorsque x tend vers a** si, pour tout β > 0, il existe α > 0 tel que si x appartient à I et 0 < |x − a| < α, alors |f(x) − L| < β. On écrit lim x→a f(x) = L, ou lim a f = L.
@@ -76,7 +77,8 @@ lim a f = L : f(x) est aussi proche de L qu’on veut dès que x, différent de 
 
 ## 🔗 Limite et continuité en a
 
-Faut-il refaire le travail sur β et α pour g(x) = x² − 4x + 7 en 3, alors qu’on sait que g est continue ?
+Faut-il refaire le travail sur β et α pour g(x) = x² − 4x + 7 en 3,
+alors qu’on sait que g est continue ?
 
 ::: propriete
 Soit f définie sur un intervalle ouvert I et a un réel de I. f est **continue en a** si et seulement si lim x→a f(x) = f(a).
@@ -137,7 +139,8 @@ f continue en a ⟺ lim a f = f(a).
 
 ## 🧮 Calculer par une fonction égale sauf en a
 
-En x = 2, le quotient (x² + x − 6)/(x − 2) donne « 0 sur 0 » : on ne peut rien lire. Comment trouver sa limite ?
+En x = 2, le quotient (x² + x − 6)/(x − 2) donne « 0 sur 0 » : on ne peut rien lire.
+Comment trouver sa limite ?
 
 ::: propriete
 Soit f définie sur I, sauf peut-être en a, et g définie sur I. Si g est **continue en a** et si f(x) = g(x) pour tout x ≠ a, alors lim x→a f(x) = g(a).
@@ -181,7 +184,8 @@ On remplace f par g, continue en a et égale à f ailleurs : la limite est g(a).
 
 ## 🩹 Prolongement par continuité
 
-La courbe de f(x) = (x³ − x²)/(x − 1) est une parabole à laquelle manque un point. Quelle valeur donner en 1 pour boucher le trou ?
+La courbe de f(x) = (x³ − x²)/(x − 1) est une parabole à laquelle manque un point.
+Quelle valeur donner en 1 pour boucher le trou ?
 
 ::: propriete
 Soit f définie sur I sauf en a, admettant une limite L en a. La fonction F définie par F(x) = f(x) si x ≠ a et F(a) = L est continue en a. C’est le **prolongement par continuité** en a de f ; on dit que f est **prolongeable par continuité** en a.
@@ -239,7 +243,8 @@ f prolongeable en a ⟺ f a une limite finie L en a ; alors F(a) = L.
 
 ## ➕ Opérations sur les limites finies
 
-Près de a, f(x) est proche de 5 et g(x) proche de −1. De quoi le produit et le quotient sont-ils proches ?
+Près de a, f(x) est proche de 5 et g(x) proche de −1.
+De quoi le produit et le quotient sont-ils proches ?
 
 ::: propriete
 Si lim a f = L et lim a g = L′, alors lim a (f + g) = L + L′, lim a (kf) = kL pour tout réel k, lim a (fg) = LL′ et lim a |f| = |L|. Si L ≠ 0, lim a 1/f = 1/L. Si L′ ≠ 0, lim a f/g = L/L′.
@@ -275,7 +280,8 @@ Les limites finies s’ajoutent et se multiplient ; pour un quotient, la limite 
 
 ## ⚖️ Limite et ordre : signe et racine
 
-Si f(x) reste positive près de 3, sa limite peut-elle être négative ? Et que devient √f(x) ?
+Si f(x) reste positive près de 3, sa limite peut-elle être négative ?
+Et que devient √f(x) ?
 
 ::: propriete
 Soit f définie sur I, sauf peut-être en a, de limite L en a. Si f(x) est positif pour tout x ≠ a, alors L ≥ 0, et lim a √f = √L. Si f(x) est négatif pour tout x ≠ a, alors L ≤ 0.
@@ -306,12 +312,13 @@ Non : si f(x) est négatif pour tout x ≠ 1, sa limite L vérifie L ≤ 0. Or 2
 :::
 
 ::: retenir
-f positive autour de a : L ≥ 0 et lim a √f = √L.
+f positive autour de a, de limite L en a : L ≥ 0 et lim a √f = √L.
 :::
 
 ## ↔️ Limite à droite, limite à gauche
 
-La fonction h vaut x + 1 avant 2 et x + 2 après 2. Vers quoi tend-elle en 2 ? La réponse dépend-elle du côté ?
+La fonction h vaut x + 1 avant 2 et x + 2 après 2.
+Vers quoi tend-elle en 2 ? La réponse dépend-elle du côté ?
 
 ::: definition
 f admet pour **limite L à droite en a** si, pour tout β > 0, il existe α > 0 tel que si x ∈ I et 0 < x − a < α, alors |f(x) − L| < β. On écrit lim x→a⁺ f(x) = L. **À gauche** : même phrase avec 0 < a − x < α, notée lim x→a⁻ f(x) = L.
@@ -376,7 +383,8 @@ Limite en a : les deux côtés doivent exister et être égaux.
 
 ## 🧩 Continuité à droite, à gauche et raccords
 
-Soit u(x) = x + 1 si x < 1 et u(x) = 2x + p si x ≥ 1. Quelle valeur de p évite le saut en 1 ?
+Soit u(x) = x + 1 si x < 1 et u(x) = 2x + p si x ≥ 1.
+Quelle valeur de p évite le saut en 1 ?
 
 ::: propriete
 f est continue à droite en a si et seulement si lim x→a⁺ f(x) = f(a) ; continue à gauche en a si et seulement si lim x→a⁻ f(x) = f(a). Sur un intervalle ouvert autour de a, f est continue en a si elle l’est des deux côtés.
@@ -411,7 +419,7 @@ f est continue à droite en a si et seulement si lim x→a⁺ f(x) = f(a) ; cont
 ::: exemple Trouver p
 
 1. u(1) = 2 + p, avec l’expression valable en 1.
-2. À droite, lim x→1⁺ u(x) = 2 + p : u est toujours continue à droite en 1.
+2. À droite, lim x→1⁺ u(x) = 2 + p : u est donc continue à droite en 1, quel que soit p.
 3. À gauche, lim x→1⁻ u(x) = 2 : on impose 2 + p = 2, donc p = 0.
 
 :::
@@ -425,6 +433,7 @@ Calcule f(a), la limite à gauche, puis la limite à droite, chacune avec sa for
 :::
 
 ::: verifie À toi : la partie entière
+Rappel : E(x), la partie entière de x, est le plus grand entier inférieur ou égal à x.
 En 5, E est-elle continue à droite ? à gauche ?
 
 ---

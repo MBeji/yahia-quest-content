@@ -1,0 +1,129 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le passeur des trous",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "f(x) = x + 3 si x < −1, f(x) = x² + 1 si −1 ≤ x ≤ 2 et f(x) = 2x + 2 si x > 2. En quels réels f n’est-elle pas continue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En −1 seulement"
+        },
+        {
+          "id": "b",
+          "text": "En −1 et en 2"
+        },
+        {
+          "id": "c",
+          "text": "En aucun réel",
+          "misconceptionTag": "math.lim.un-seul-cote-teste"
+        },
+        {
+          "id": "d",
+          "text": "En 2 seulement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En −1 : la limite à gauche vaut 2, égale à f(−1) = 2 et à la limite à droite ; f y est continue. En 2 : f(2) = 5 et la limite à gauche vaut 5, mais la limite à droite vaut 6 ✓. S’arrêter à la limite à gauche ferait conclure qu’il n’y a aucun saut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le numérateur et le dénominateur de ce quotient s’annulent en 1. Détermine sa limite en 1.\n(x³ + x − 2)/(x² − 1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numérateur s’annule en 1 : x³ + x − 2 = (x − 1)(x² + x + 2). Comme x² − 1 = (x − 1)(x + 1), on a f(x) = (x² + x + 2)/(x + 1) pour x ≠ 1 et x ≠ −1. La limite vaut 4/2 = 2 ✓. La valeur 4 oublie le facteur x + 1 et 3/2 factorise sans le terme x.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "E désigne la partie entière. g(x) = x × E(x) + p si x < 3 et g(x) = x² si x ≥ 3. Quelle valeur du réel p rend g continue en 3 ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Juste à gauche de 3, E(x) = 2, donc g(x) = 2x + p, de limite 6 + p. La valeur g(3) = 9 est aussi la limite à droite. Il faut 6 + p = 9, soit p = 3 ✓. Prendre E(x) = 3 à gauche de 3 donnerait à tort p = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Haut et bas contiennent chacun une racine. Quelle est la limite en 2 de ce quotient ?\n(√(x + 2) − 2)/(√(x + 7) − 3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le conjugué donne √(x + 2) − 2 = (x − 2)/(√(x + 2) + 2) et √(x + 7) − 3 = (x − 2)/(√(x + 7) + 3). Pour x ≠ 2, f(x) = (√(x + 7) + 3)/(√(x + 2) + 2), de limite 6/4 = 3/2 ✓. La valeur 2/3 renverse ce quotient ; 1 ou 0 concluent sur « 0 sur 0 ».",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On sait que f(x) = (x² + ax − 6)/(x − 2) admet une limite finie en 2, a étant un réel. Quelle est cette limite ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Pour x ≠ 2, x² + ax − 6 = (x − 2) × f(x). Le second membre a pour limite 0 × lim 2 f = 0 ; le premier, polynôme, a pour limite 2a − 2. Donc a = 1. Alors x² + x − 6 = (x − 2)(x + 3) et la limite de f en 2 vaut 5 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est positive, f(x) ≠ 4 pour x ≠ 1 et lim 1 f = 4. Que vaut la limite en 1 de (f(x) − 4)/(√(f(x)) − 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≠ 1, f(x) − 4 = (√(f(x)) − 2)(√(f(x)) + 2), donc le quotient vaut √(f(x)) + 2. Comme lim 1 √f = √4 = 2, la limite est 4 ✓. La valeur 2 oublie le terme + 2, 1/4 renverse le résultat et 0 ne lit que le numérateur.",
+      "difficulty": 3
+    }
+  ]
+}

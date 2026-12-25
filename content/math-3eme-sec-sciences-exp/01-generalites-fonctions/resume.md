@@ -6,5 +6,5 @@
 - **Restriction** à D : même formule sur D seulement ; extremums et variations se relisent sur D.
 - **Majorant, maximum** : un extremum est un maximum ou un minimum ; un maximum est un majorant atteint ; un minimum, un minorant atteint ; bornée = majorée et minorée.
 - **Affine par intervalles** : une expression affine par intervalle ; partie entière : n ≤ x < n + 1 donne E(x) = n, y compris pour x négatif.
-- **√f** (f positive sur I) : mêmes variations que f ; majorée si f l'est ; x² + bx + c, (ax + b)/(cx + d) et √(x + b) + c : des courbes de référence translatées.
+- **√f** (f positive sur I) : mêmes variations que f ; majorée si f l'est ; (x + b)² + c, 1/(x + b) + c et √(x + b) + c : courbes de x², 1/x et √x translatées de −b i⃗ + c j⃗.
 - **Opérations** : calcul point par point ; f/g exige g(x) ≠ 0 ; somme de deux fonctions de même sens : même sens.
