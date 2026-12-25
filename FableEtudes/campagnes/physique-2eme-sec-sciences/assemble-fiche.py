@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble la fiche de programme à partir de lots/T*.md et pose le manifeste et le registre du couple."""
 import json, os, re
-ici = os.path.dirname(os.path.abspath(__file__)); po = os.path.join(ici, "../../../content/programmes-officiels")
+ici = os.path.dirname(os.path.abspath(__file__)); po = os.environ.get("PO") or os.path.join(ici, "../../../content/programmes-officiels")
 # numéro, slug, notion, pages, section T de la fiche
 CH = [tuple(l.rstrip("\n").split("\t")) for l in open(os.path.join(ici, "chapitres.tsv"), encoding="utf-8") if l.strip()]
 tete = open(os.path.join(ici, "entete-fiche.md"), encoding="utf-8").read()

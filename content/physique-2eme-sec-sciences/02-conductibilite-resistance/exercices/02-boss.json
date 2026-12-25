@@ -1,0 +1,119 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des fils",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Valeurs d'illustration : 0,40 m d'un fil de nichrome a une résistance de 2,2 Ω. Quelle longueur, en m, du même fil donne 9,9 Ω ?",
+      "answerKey": {
+        "value": 1.8,
+        "unit": "m"
+      },
+      "explanation": "R est proportionnelle à ℓ : ℓ = 0,40 × 9,9 / 2,2 = 1,8 m ✓ (9,9 est 4,5 fois 2,2, donc la longueur aussi).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux fils de même métal et de même longueur ont des diamètres de 0,3 mm et 0,9 mm. Par combien faut-il multiplier la résistance du gros pour obtenir celle du fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/9",
+          "misconceptionTag": "phys.res.section-effet-inverse"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "misconceptionTag": "phys.res.diametre-pris-pour-section"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La section est proportionnelle au carré du diamètre : (0,9 / 0,3)² = 9. Le gros fil a une section 9 fois plus grande, donc la résistance du fin est 9 fois celle du gros ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil de cuivre de 50 m a une section de 0,5 mm². Avec ρ = 1,72 × 10⁻⁸ Ω·m, calcule R en Ω (arrondi au centième).",
+      "answerKey": {
+        "value": 1.72,
+        "tolerance": 0.01,
+        "unit": "Ω"
+      },
+      "explanation": "S = 0,5 mm² = 0,5 × 10⁻⁶ m². R = ρ × ℓ / S = 1,72 × 10⁻⁸ × 50 / (0,5 × 10⁻⁶) = 1,72 Ω ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Valeurs d'illustration : un fil de 3,0 m et de section 0,20 mm² a une résistance de 4,5 Ω. Quelle est sa résistivité ? Donne le nombre qui multiplie 10⁻⁸ Ω·m.",
+      "answerKey": {
+        "value": 30,
+        "unit": "10⁻⁸ Ω·m"
+      },
+      "explanation": "ρ = R × S / ℓ = 4,5 × 0,20 × 10⁻⁶ / 3,0 = 3,0 × 10⁻⁷ Ω·m = 30 × 10⁻⁸ Ω·m ✓, la valeur du maillechort.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux fils de même longueur, l'un de cuivre (ρ = 1,72 × 10⁻⁸ Ω·m), l'autre d'aluminium (ρ = 2,83 × 10⁻⁸ Ω·m), ont la même résistance. La section de l'aluminium est celle du cuivre multipliée par combien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,61",
+          "misconceptionTag": "phys.cond.conductibilite-resistivite-inverses"
+        },
+        {
+          "id": "b",
+          "text": "1,00",
+          "misconceptionTag": "phys.cond.tous-metaux-identiques"
+        },
+        {
+          "id": "c",
+          "text": "1,65"
+        },
+        {
+          "id": "d",
+          "text": "2,83"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "R = ρ × ℓ / S est la même, ℓ aussi : S_Al / S_Cu = ρ_Al / ρ_Cu = 2,83 / 1,72 ≈ 1,65 ✓. L'aluminium, moins bon conducteur, demande un fil plus gros.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une lampe à filament de carbone est en série avec un rhéostat. On modifie le rhéostat pour augmenter l'intensité : le filament s'échauffe davantage. Que devient sa résistance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente, comme pour tout métal chauffé",
+          "misconceptionTag": "phys.res.temperature-meme-sens-pour-tous"
+        },
+        {
+          "id": "b",
+          "text": "Elle diminue avec l'échauffement"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste la même : le filament n'a pas changé"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'annule, le filament devient supraconducteur",
+          "misconceptionTag": "phys.res.supraconducteur-tous"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La résistivité du carbone décroît quand la température s'élève : la résistance du filament diminue ✓. La règle des métaux purs ne s'applique pas au carbone.",
+      "difficulty": 3
+    }
+  ]
+}

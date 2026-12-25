@@ -1,0 +1,139 @@
+{
+  "title": "⭐⭐ Révision : de la tension à la facture",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un petit moteur marqué 9 V est alimenté sous 12 V. Quelle description est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il tourne plus lentement et reçoit moins de puissance",
+          "misconceptionTag": "phys.pui.sous-surtension-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Il tourne à la même vitesse, sa puissance étant fixée",
+          "misconceptionTag": "phys.pui.nominale-toujours-recue"
+        },
+        {
+          "id": "c",
+          "text": "Il s'arrête, car la surtension coupe aussitôt le circuit"
+        },
+        {
+          "id": "d",
+          "text": "Il tourne plus vite et sa durée de vie est écourtée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sous 12 V, au-dessus des 9 V prévus, le moteur est en surtension : il reçoit plus de puissance, tourne plus vite et s'use plus vite. Seul un fusible, et non la surtension elle-même, coupe un circuit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour qu'un fusible protège une prise, comment doit-il être placé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En série sur l'un des deux conducteurs"
+        },
+        {
+          "id": "b",
+          "text": "En dérivation entre les deux conducteurs",
+          "misconceptionTag": "phys.fus.en-derivation"
+        },
+        {
+          "id": "c",
+          "text": "En dérivation aux bornes de l'appareil",
+          "misconceptionTag": "phys.fus.en-derivation"
+        },
+        {
+          "id": "d",
+          "text": "En dérivation sur un seul conducteur",
+          "misconceptionTag": "phys.fus.en-derivation"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le courant à contrôler doit traverser le fil calibré : le fusible est donc en série. En dérivation, sa fusion n'interromprait pas l'alimentation de l'appareil.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le graphique donne l'énergie consommée par un appareil en fonction de la durée de fonctionnement. Calcule la puissance de cet appareil, en watt (valeur exacte).\n<svg viewBox=\"0 0 340 250\"><title>Énergie consommée par un appareil en fonction de la durée</title>\n<path d=\"M140.7 208 V38.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M227.3 208 V38.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M314.0 208 V38.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M54 151.3 H314.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M54 94.7 H314.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M54 38.0 H314.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M54 24.0 V208 H328.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M54 16.0 L50 26.0 L58 26.0 Z M336.0 208 L326.0 204 L326.0 212 Z\" fill=\"#0f172a\"/>\n<path d=\"M54 208 L314.0 38.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">\n<text x=\"54.0\" y=\"225\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\">0</text>\n<text x=\"140.7\" y=\"225\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\">1</text>\n<text x=\"227.3\" y=\"225\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\">2</text>\n<text x=\"314.0\" y=\"225\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\">3</text>\n<text x=\"46\" y=\"155.3\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"12\">300</text>\n<text x=\"46\" y=\"98.7\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"12\">600</text>\n<text x=\"46\" y=\"42.0\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"12\">900</text>\n<text x=\"64\" y=\"20.0\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"13\">Eₑ (Wh)</text>\n<text x=\"314.0\" y=\"242\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"13\">Δt (h)</text>\n</g>\n</svg>",
+      "answerKey": {
+        "value": 300,
+        "tolerance": 1,
+        "unit": "W"
+      },
+      "explanation": "La droite passe par le point (2 h ; 600 Wh), donc 𝒫 = Eₑ / Δt = 600 / 2 = 300 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La consommation d'un foyer pendant une soirée est de 5,4·10⁶ J. Exprime-la en kWh (valeur exacte).",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.005,
+        "unit": "kWh"
+      },
+      "explanation": "1 kWh = 3,6·10⁶ J, donc Eₑ = 5,4 / 3,6 = 1,5 kWh.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces listes ne contient que des récepteurs actifs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moteur, fer à souder, électrolyseur",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Moteur, électrolyseur, batterie en charge"
+        },
+        {
+          "id": "c",
+          "text": "Radiateur, fer à repasser, perceuse",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Lampe à filament, radiateur, fer à repasser",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le moteur fournit une énergie mécanique, l'électrolyseur et la batterie en charge une énergie chimique : ces trois appareils sont actifs. Le fer à souder, le fer à repasser, le radiateur et la lampe à filament sont passifs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lampe de 20 W allumée assez longtemps consomme autant d'énergie qu'une lampe de 100 W allumée 2 h. Pendant combien de temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 min",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "2 h",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        },
+        {
+          "id": "c",
+          "text": "10 h"
+        },
+        {
+          "id": "d",
+          "text": "40 h",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La lampe de 100 W consomme 100 × 2 = 200 Wh. Il faut Δt = Eₑ / 𝒫 = 200 / 20 = 10 h à la lampe de 20 W : une puissance cinq fois plus petite demande une durée cinq fois plus grande.",
+      "difficulty": 3
+    }
+  ]
+}
