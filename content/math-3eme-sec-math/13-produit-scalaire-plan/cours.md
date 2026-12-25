@@ -46,7 +46,8 @@ AB⃗.AC⃗ = 2 × 2 × cos 60° = 2. Pour le second, CB⃗.BA⃗ = −BC⃗.BA�
 
 ## 🔧 Calculer avec le produit scalaire
 
-On connaît u⃗.u⃗ = 4 et u⃗.v⃗ = 3. Peut-on calculer (2u⃗ − v⃗).u⃗ sans figure ?
+On connaît u⃗.u⃗ = 4 et u⃗.v⃗ = 3.
+Peut-on calculer (2u⃗ − v⃗).u⃗ sans figure ?
 
 ::: propriete
 Pour tous vecteurs u⃗, v⃗, w⃗ et tous réels α et β :
@@ -82,7 +83,8 @@ u⃗.u⃗ − u⃗.v⃗ + v⃗.u⃗ − v⃗.v⃗ = ‖u⃗‖² − ‖v⃗‖�
 
 ## 📏 Normes d'une somme et d'une différence
 
-On connaît les longueurs OA = 2, OB = 3 et l'angle AÔB = 60°. Quelle est la longueur AB ?
+On connaît les longueurs OA = 2, OB = 3 et l'angle AÔB = 60°.
+Quelle est la longueur AB ?
 
 ::: propriete
 Pour tous vecteurs u⃗ et v⃗ :
@@ -122,7 +124,8 @@ Développer une norme au carré fait apparaître 2u⃗.v⃗ : c'est le lien entr
 
 ## ⟂ Vecteurs orthogonaux
 
-Dans un carré ABCD, I est le milieu de [CD] et J celui de [BC]. Les droites (AI) et (DJ) ont l'air de se couper à angle droit. Comment le prouver ?
+Dans un carré ABCD, I est le milieu de [CD] et J celui de [BC].
+Les droites (AI) et (DJ) ont l'air de se couper à angle droit. Comment le prouver ?
 
 ::: definition
 Deux vecteurs sont **orthogonaux** si leur produit scalaire est nul ; on note u⃗ ⊥ v⃗.
@@ -165,7 +168,8 @@ ABCD est un parallélogramme tel que AB = AD. Que vaut AC⃗.BD⃗ ?
 
 ## 🔦 Projection orthogonale
 
-Une lampe éclaire à la verticale un bâton [OB] posé en biais au-dessus du sol (OA). Quelle longueur d'ombre compte dans OA⃗.OB⃗ ?
+Une lampe éclaire à la verticale un bâton [OB] posé en biais au-dessus du sol (OA).
+Quelle longueur d'ombre compte dans OA⃗.OB⃗ ?
 
 ::: propriete
 Soit u⃗ = OA⃗ et v⃗ = OB⃗ non nuls. Si H est le projeté orthogonal de B sur la droite (OA), alors **u⃗.v⃗ = OA⃗.OH⃗**.
@@ -203,7 +207,8 @@ Le projeté de C sur (AB) est B : AB⃗.AC⃗ = AB² = 9.
 
 ## 🔗 Cauchy-Schwarz et colinéarité
 
-Les normes de u⃗ et v⃗ sont 2 et 5. Entre quelles valeurs u⃗.v⃗ peut-il varier ?
+Les normes de u⃗ et v⃗ sont 2 et 5.
+Entre quelles valeurs u⃗.v⃗ peut-il varier ?
 
 ::: propriete
 Pour tous vecteurs u⃗ et v⃗ : **|u⃗.v⃗| ≤ ‖u⃗‖ × ‖v⃗‖** (inégalité de Cauchy-Schwarz). De plus, |u⃗.v⃗| = ‖u⃗‖ × ‖v⃗‖ si et seulement si u⃗ et v⃗ sont colinéaires.
@@ -235,7 +240,8 @@ Non : |u⃗.v⃗| ≤ 6.
 
 ## 🧮 Dans une base orthonormée
 
-Avec seulement des composantes, comment trouver un angle sans rien mesurer ?
+Avec seulement des composantes,
+comment trouver un angle sans rien mesurer ?
 
 ::: propriete
 Soit (i⃗, j⃗) une base **orthonormée**. Si u⃗ a pour composantes (x, y) et v⃗ (x', y'), alors **u⃗.v⃗ = xx' + yy'**. En particulier, ‖u⃗‖ = √(x² + y²).
@@ -267,7 +273,8 @@ u⃗.v⃗ = 20 − 20 = 0 : oui.
 
 ## 🗺️ Lignes de niveau et médiane
 
-Sur une carte, une courbe de niveau réunit les points de même altitude. Où sont les points M du plan qui donnent la même valeur à une expression construite sur A et B ?
+Sur une carte, une courbe de niveau réunit les points de même altitude.
+Où sont les points M du plan qui donnent la même valeur à une expression construite sur A et B ?
 
 ::: propriete
 A et B sont deux points distincts, I le milieu de [AB], M un point quelconque :
