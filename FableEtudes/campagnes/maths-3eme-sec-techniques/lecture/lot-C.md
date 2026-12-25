@@ -331,3 +331,184 @@ Histoire des suites : tablette d'argile du Louvre donnant 1 + 2 + 2² + … + 2�
 
 Pages 108 à 131 toutes lues sur image ; zooms p.120, 122, 125, 126, 129, 130. `[sic]` mathématiques : p.117 (n^p, p ∈ ℕ) ; p.122 Act. 43 (V_n) ; p.125 ex. 1, ex. 2 e), ex. 6 (ii) ; p.126 ex. 10 ii), ex. 11 d), e), g), ex. 13 (mise a / A / p) ; p.129 ex. 29 (4), ex. 32 (V_n) ; p.130 ex. 33 (V_n). `[sic]` de forme : p.113 (« q'une ») ; p.114 Act. 20 (raison r / q) ; p.125 (ex. 3 numéroté 02). `[?]` : p.131, la raison de la suite géométrique évoquée par Archimède est **absente** du texte imprimé (blanc après « de raison ») ; p.126 ex. 11 d), donnée correcte non déterminable.
 
+---
+
+## 2.8 Chapitre 8 — Dénombrement (manuel 222351, p.132–148)
+
+*1ʳᵉ partie, chapitre 8.* Exergue (p.132) : « Le poète dort le jour pour compter les étoiles la nuit, le mathématicien dort la nuit pour compter le soleil le jour », « Aphorisme contemporain ». Titres du manuel : Introduction (Act. 1–7) ; Nombre d'applications d'un ensemble fini dans un ensemble fini (Act. 8–13) ; Nombre d'arrangements (Act. 14–18) ; Permutations (Act. 19–23) ; Nombre de combinaisons (Act. 24–28, propriétés, triangle de Pascal, Act. 29–30) ; Formule du binôme de Newton (Act. 31–34) ; Résumé (p.143) ; Exercices et Problèmes (18, p.144–146) ; Math et Culture (p.147–148). Le numéro « Activité 24 » est imprimé **deux fois** (p.139).
+
+### Introduction (p.132–133)
+
+- **Activité 1** (p.132) : classe de 25 élèves : 14 s'intéressent à la musique, 9 à la danse, 3 à la fois à la musique et à la danse. Combien ne s'intéressent ni à la musique ni à la danse ? (Complément du lecteur : 25 − (14 + 9 − 3) = 5.)
+- **Activité 2** (p.132) : dénombrer tous les carrés contenus dans la figure. Figure : grille carrée 5 × 5. (Complément du lecteur : 25 + 16 + 9 + 4 + 1 = 55.)
+- **Activité 3** (p.132) : menu d'un restaurant : une entrée parmi deux (E₁, E₂), un plat parmi trois (P₁, P₂, P₃), un dessert parmi trois (D₁, D₂, D₃). a) combien de menus différents ? b) combien comportant le plat P₂ ? (Complément du lecteur : 18 ; 6.)
+- **Activité 4** (p.132) : 1) combien peut-on former de nombres à deux chiffres distincts avec 1 ; 2 ; 3 ? 2) est-il simple de dénombrer les nombres à 5 chiffres distincts en utilisant 1 ; 2 ; … ; 9 ? (Repris à l'activité 18. Complément du lecteur : 6.)
+- **Activité 5** (p.132–133) : 1) quatre enfants d'une famille veulent participer à une excursion : a) combien de choix si les revenus du père ne permettent qu'à un seul de participer ? b) à deux enfants seulement ? 2) dans une classe de 30 élèves on permet seulement à 7 élèves de participer : pouvez-vous compter le nombre de choix possibles ? (Repris à l'activité 27. Complément du lecteur : 4 ; 6.)
+- **Activité 6** (p.133) : 30 élèves d'une classe de 3ᵉ sciences techniques : 16 aiment le Real Madrid et détestent le F.C Barcelone, 14 aiment le F.C Barcelone et détestent le Real Madrid ; aucun n'aime les deux. 1) Ziad, Hafedh et Taher sont 3 élèves de cette classe : combien peut-on faire de schémas décrivant les relations de ces 3 élèves avec les deux équipes ? 2) est-il simple de trouver le nombre de schémas pour les 30 élèves ? Schéma donné en exemple : Z → Real, H → Real, T → Barcelone. (Repris à l'activité 12. Complément du lecteur : 2³ = 8.)
+- **Activité 7** (p.133) : urne de 5 boules numérotées de 1 à 5. 1) tirer **successivement avec remise** deux boules : a) dénombrer les tirages ; b) B₁B₃ et B₃B₁ désignent-ils un même tirage ? c) peut-on donner dans chacun des cas précédents le nombre total d'échantillons ? Note en marge : « Voila un tirage possible B₃B₁ : on tire une première boule on obtient B₃, on la remet dans l'urne puis on tire une deuxième boule on obtient B₁ ». 2) **successivement sans remise** : a) dénombrer et comparer avec le résultat précédent ; b) B₁B₁ est-il un tirage possible ? c) nombre total d'échantillons ? 3) **simultanément** : a) dénombrer ; b) B₂B₄ et B₄B₂ désignent-ils un même tirage ? (Complément du lecteur : 25, non ; 20, non ; 10, oui.)
+
+### Cours — activités
+
+**Nombre d'applications d'un ensemble fini dans un ensemble fini (p.134–136)**
+
+- **Activité 8** (p.134) : le numéro gagnant d'une loterie est désigné en faisant tourner 3 roues divisées en secteurs numérotés de 1 à 5 (1ᵉʳ chiffre : centaines ; 2ᵉ : dizaines ; 3ᵉ : unités). Déterminer le nombre de résultats possibles à l'aide d'un arbre de choix incomplet ; combien de nombres à trois chiffres peut-on obtenir ? (Complément du lecteur : 5³ = 125.)
+  - Figure : trois disques à 5 secteurs ; tableau-arbre à 4 colonnes « 1er chiffre (5 choix) », « 2ème chiffre (5 choix) », « 3ème chiffre (5 choix) », « Résultats » : de 2 partent 5 flèches vers 1…5, de 3 partent 5 flèches vers 1…5, résultats 231, 232, 233, 234, 235.
+- **Activité 9** (p.135) : 1) représenter par une application de E dans F les résultats 241, 535, 444 ; 2) déterminer les résultats correspondant aux applications : (C1 → 2, C2 → 4, C3 → 1) et (C1 → 1, C2 → 1, C3 → 1). (Complément du lecteur : 241 ; 111.)
+- **Activité 10** (p.135) : montrer à l'aide d'un arbre de choix que le nombre d'applications d'un ensemble à 3 éléments dans un ensemble à 2 éléments est 8 (c'est-à-dire 2³).
+- **Activité 11** (p.135) : montrer que le nombre de p-uplets d'un ensemble à n éléments est égal à n^p.
+- **Activité 12** (p.136) : reprendre l'activité 6 (p.133) et répondre à la dernière question. (Complément du lecteur : 2³⁰ = 1 073 741 824.)
+- **Activité 13** (p.136) : on lance 4 fois de suite un dé cubique dont les faces sont numérotées de 1 à 6. Trouver le nombre de « triplets » **[sic]** possibles. Version juste (complément du lecteur) : 4 lancers donnent des **quadruplets**, 6⁴ = 1296 (6³ = 216 vaudrait pour 3 lancers).
+
+**Nombre d'arrangements (p.136–137)**
+
+- **Activité 14** (p.136) : quatre chevaux numérotés de 1 à 4 prennent le départ ; déterminer le nombre de tiercés dans l'ordre en complétant l'arbre de choix. Avec 13 chevaux, dénombrer les tiercés par une démarche analogue. Marge : « Problème équivalent : Tirer successivement et sans remise 3 boules d'une urne qui en contient 4 ». (Complément du lecteur : 4 × 3 × 2 = 24 ; 13 × 12 × 11 = 1716.)
+  - Figure : tableau-arbre « 1er cheval (4 choix) », « 2ème cheval (3 choix) », « 3ème cheval (2 choix) », « Résultats » : 1 → 2, 3, 4 ; 3 → 2, 4 ; résultats (1, 3, 2), (1, 3, 4).
+- **Activité 15** (p.137) : calculer A_6^3, A_11^2, A_4^4. (Complément du lecteur : 120 ; 110 ; 24.)
+- **Activité 16** (p.137) : nombre des arrangements de six lettres de l'alphabet français. (Complément du lecteur : A_26^6 = 165 765 600.)
+- **Activité 17** (p.137) : bureau régional de l'Association Tunisienne des Sciences Mathématiques (ATSM), 13 membres ; former un comité comprenant un président, un secrétaire général et un trésorier : combien de comités ? (Complément du lecteur : 1716.)
+- **Activité 18** (p.137) : reprendre l'activité 4, question 2 (nombres à 5 chiffres distincts avec 1, 2, …, 9). (Complément du lecteur : A_9^5 = 15 120.)
+
+**Permutations (p.137–139)**
+
+- **Activité 19** (p.137) : une revue propose une liste de 4 chanteurs et demande un classement par ordre de préférence : combien de classements ? « Commentaire: Si on note E = {C₁ , C₂ , C₃ , C₄} l'ensemble des quatre chanteurs. Chaque classement des quatre chanteurs est considéré comme un arrangement de 4 éléments d'un ensemble E à 4 éléments. On l'appelle permutation de l'ensemble E. » (Complément du lecteur : 24.)
+- **Activité 20** (p.138) : a) calculer 5! ; 7! ; 13!/12! ; 12!/10! ; b) simplifier n!/(n − 1)! ; n!/(n − 2)!, n ≥ 2 ; c) montrer que pour tout n ∈ ℕ* et tout entier p vérifiant 1 ≤ p ≤ n, A_n^p = n!/(n − p)!. (Complément du lecteur : 120 ; 5040 ; 13 ; 132 ; n ; n(n − 1).)
+- **Activité 21** (p.138) : a) déterminer les permutations de F = {1, 2} et de G = {1, 2, 3} ; b) dénombrer les permutations de H = {a, b, c, d, e, f} ; c) nombre des mots ayant un sens ou non qu'on peut former à partir du mot MATHS. (Complément du lecteur : 2 et 6 ; 720 ; 120.)
+- **Activité 22** (p.138) : urne de 20 boules numérotées de 1 à 20 ; on tire successivement et sans remise les vingt boules en notant chaque numéro : nombre de tirages. (Complément du lecteur : 20!.)
+- **Activité 23** (p.139) : championnat tunisien de première division de football, 14 équipes : nombre de classements possibles à la fin. (Complément du lecteur : 14!, sans ex æquo.)
+
+**Nombre de combinaisons (p.139–141)**
+
+- **Activité 24** (p.139) : une société emploie 7 techniciens, en choisir 3 pour un stage à l'étranger. 1) T = {a, b, c, d, e, f, g}, H = {a, b, c} partie de 3 éléments parmi 7 : a) H est-elle différente de {c, b, a} et de {b, a, c} ? b) de combien de façons peut-on arranger la partie H ? 2) N : nombre de parties de 3 éléments parmi 7 : a) montrer que 3!·N = A_7^3 ; b) en déduire N. (Complément du lecteur : non ; 6 ; 35.)
+- **Activité 24 (bis)** (p.139, numéro répété par le manuel) : montrer que pour tous entiers naturels n et p tels que 0 ≤ p ≤ n, C_n^p = n!/(p!(n − p)!).
+- **Activité 25** (p.140) : montrer en appliquant la formule puis en revenant à la définition : C_n^1 = n, C_n^0 = 1 et C_n^n = 1 pour tout n ∈ ℕ*.
+- **Activité 26** (p.140) : urne de 12 boules numérotées de 1 à 12 ; on tire simultanément 7 boules : nombre de tirages. (Complément du lecteur : 792.)
+- **Activité 27** (p.140) : répondre à la question 2 de l'activité 5 (7 élèves parmi 30). (Complément du lecteur : C_30^7 = 2 035 800.)
+- **Activité 28** (p.140) : 32 équipes qualifiées pour la phase finale de la coupe du monde ; tirage au sort pour former des groupes de quatre équipes : de combien de façons peut-on former ces groupes ? (Complément du lecteur : énoncé ambigu. Groupes nommés A à H : C_32^4 × C_28^4 × … × C_4^4 = 32!/(4!)⁸ ; groupes non nommés : diviser par 8!. À préciser avant toute reprise.)
+- **Activité 29** (p.141) : 1) calculer C_10^8, C_10^2 et C_2006^2003 ; 2) montrer que C_n^p = C_{n−2}^p + 2C_{n−2}^{p−1} + C_{n−2}^{p−2}. (Complément du lecteur : 45 ; 45 ; C_2006^3 = 1 343 358 020 ; le 2) suppose 2 ≤ p ≤ n − 2, condition que le manuel n'écrit pas.)
+- **Activité 30** (p.141) : a) expliquer la symétrie des coefficients sur chaque ligne du triangle ; b) recopier ce triangle et terminer les lignes 7 et 8 ; c) donner directement du tableau C_7^3 et C_8^4. (Complément du lecteur : 1 7 21 35 35 21 7 1 ; 1 8 28 56 70 56 28 8 1 ; 35 et 70.)
+
+**Formule du binôme de Newton (p.141–142)**
+
+- **Activité 31** (p.141) : vérifier que (a+b)² = C_2^0 a² + C_2^1 ab + C_2^2 b² ; (a+b)³ = C_3^0 a³ + C_3^1 a²b + C_3^2 ab² + C_3^3 b³.
+- **Activité 32** (p.142) : 1) développer (a+b)⁵, (1+x)⁵, (1−x)⁵, (1+x)ⁿ (n ∈ ℕ*) ; 2) en appliquant la formule du binôme et en s'aidant du triangle de Pascal, calculer (a+b)⁶ puis (a+b)⁷.
+- **Activité 33** (p.142) : E = {a₁, a₂, …, a_n}, n ∈ ℕ* ; déterminer le nombre de parties de E. 1) a) quelle est la partie contenant 0 élément ? b) n éléments ? c) déterminer toutes les parties contenant un élément ; combien sont-elles ? d) citer deux parties contenant chacune 3 éléments ; combien a-t-on de parties contenant exactement trois éléments ? 2) montrer que le nombre N de parties de E est N = C_n^0 + C_n^1 + … + C_n^p + … + C_n^n ; 3) a) développer (1+1)ⁿ par la formule du binôme ; b) en déduire N. (Complément du lecteur : N = 2ⁿ ; la question 1 d) suppose n ≥ 4 pour citer deux parties distinctes.)
+- **Activité 34** (p.142) : x réel strictement positif, n entier naturel supérieur ou égal à 2. a) développer (1 + x)ⁿ ; b) en déduire que (1 + x)ⁿ > 1 + nx.
+
+### Cours — définitions, théorèmes, propriétés à retenir (VERBATIM)
+
+> **Remarque** (p.134) — « On constate que chaque résultat peut être représenté par une application d'un ensemble à 3 éléments E = { C₁ , C₂ , C₃ } dans un ensemble à 5 éléments F = { 1, 2, 3, 4, 5} où Ci désigne le chiffre n° i ( i ∈ {1,2,3} ) » — « Exemple: Le nombre 123 est représenté par l'application suivante : » C₁ → 1, C₂ → 2, C₃ → 3 (schéma fléché).
+
+> **Théorème** (p.135) — « Soit E un ensemble de p éléments (p ∈ ℕ*) et F un ensemble de n éléments (n ∈ ℕ*) le nombre d'applications de E dans F est égal à n^p »
+
+> **Remarques** (p.135) — « ❖ Soit E un ensemble non vide • On sait qu'un élément de E x E s'appelle un couple. • On sait qu'un élément de E x E x E s'appelle un triplet • Plus généralement un élément de E × E × ··· × E (p fois) s'appelle un p-uplet. Exemple : Soit E = {a, b, c} L'élément (a, b, c, b) de E x E x E x E est un quadruplet ❖ Une application de l'ensemble E = {1, 2, ... , p} dans un ensemble F de n éléments est représentée par un p-uplet d'éléments de F »
+
+> **Définition** (p.136) — « Soit E un ensemble non vide à n éléments (n ∈ ℕ*) et p un entier vérifiant 1 ≤ p ≤ n On appelle arrangement de p éléments de E tout p-uplet formé de p éléments distincts de E »
+
+> **Théorème** (p.136) — « Soit n un entier naturel non nul et p un entier vérifiant 1 ≤ p ≤ n Le nombre d'arrangements de p éléments d'un ensemble à n éléments est égal à n (n - 1) ... (n - p + 1) et noté A_n^p » — marge : « Le symbole A_n^p se lit « A, n, p » »
+
+> **Remarque** (p.137) — « (a , b , c ,d ) est un arrangement de quatre lettres dans l'ensemble des lettres de l'alphabet français, (b , a , c ,d ) est un autre arrangement distinct du premier . »
+
+> **Définition** (p.138) — « Soit E un ensemble de n éléments (n ∈ ℕ) On appelle permutation de E, tout arrangement des n éléments de E. »
+
+> **Théorème** (p.138) — « Soit E un ensemble de n éléments (n ∈ ℕ) Le nombre des permutations de E est A_n^n = n(n − 1) × ··· × 1 » (Complément du lecteur : les deux encadrés impriment n ∈ ℕ ; l'arrangement n'étant défini que pour n ∈ ℕ*, lire n ∈ ℕ*, le cas n = 0 relevant de la convention 0! = 1.)
+
+> **Notation** (p.138) — « Pour tout n ∈ ℕ*, l'entier n(n - 1) x ... x 1 est noté n! (on lit factorielle n) Exemple : 1! = 1 2! = 2 x 1 3! = 3 x 2 x 1 = 6 **Par convention :** 0! = 1 »
+
+> **Définition** (p.139) — « Soit p et n deux entiers naturels vérifiant : p ≤ n. On appelle Combinaison de p éléments d'un ensemble E de n éléments, toute partie de p éléments de E. Le nombre de ces combinaisons est noté C_n^p (on lit "Cnp"). »
+
+> **Théorème** (p.139) — « Soit n et p deux entiers naturels vérifiant p ≤ n. C_n^p = A_n^p / p! » (Complément du lecteur : A_n^p n'ayant été défini que pour p ≥ 1, le cas p = 0 se lit sur la formule à factorielles : C_n^0 = 1.)
+
+> **Propriétés des nombres C_n^p** (p.141) — « Soit n et p deux entiers naturels, montrer les propriétés suivantes: P₁ pour 0 ≤ p ≤ n, C_n^p = C_n^{n−p} P₂ pour 0 < p < n, C_n^p = C_{n−1}^{p−1} + C_{n−1}^p (dite relation de Pascal). »
+
+> **Triangle de Pascal** (p.141) — « La relation de Pascal permet de calculer C_n^p connaissant C_{n−1}^{p−1} et C_{n−1}^p On peut donc calculer tous les C_n^p en utilisant le schéma : [C_{n−1}^{p−1} + C_{n−1}^p, au-dessous à droite = C_n^p] On dépose les calculs de la manière suivante : »
+
+| n \ p | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| 0 | 1 | | | | | | |
+| 1 | 1 | 1 | | | | | |
+| 2 | 1 | 2 | 1 | | | | |
+| 3 | 1 | 3 | 3 | 1 | | | |
+| 4 | 1 | 4 | 6 | 4 | 1 | | |
+| 5 | 1 | 5 | 10 | 10 | 5 | 1 | |
+| 6 | 1 | 6 | 15 | 20 | 1 **[sic : lire 15]** | 6 | 1 |
+
+  Ligne 6, colonne 4 : le manuel imprime « 1 » ; **version juste** C_6^4 = 10 + 5 = **15**. Équerres surlignées : 1 + 2 = 3 et 5 + 10 = 15, celle-ci légendée « C_5^1 + C_5^2 = C_6^2 ».
+
+> **Note en marge** (p.141) — « Ce tableau est appelé triangle de Pascal en hommage à Blaise Pascal qui écrivit en 1654 son traité du triangle arithmétique dans lequel il expose d'innombrables applications du ''triangle'' Ce triangle semble être connu des Arabes dès le XIIIᵉ siècle »
+
+> **Théorème (admis : « On admet le théorème suivant »)** (p.142) — « Pour tous réels a et b et pour tout entier naturel non nul n on a : (a+b)ⁿ = C_n^0 aⁿ + C_n^1 a^{n−1}b + ··· + C_n^p a^{n−p}b^p + ··· + C_n^n bⁿ »
+
+> **Note en marge** (p.142) — « Cette formule est appelée formule du binôme de Newton ou simplement la formule du binôme. On l'écrit aussi (a+b)ⁿ = Σ_{k=0}^{n} C_n^p · a^{n−k} · b^k » **[sic]** — **version juste** (complément du lecteur) : Σ_{k=0}^{n} **C_n^k** a^{n−k} b^k.
+
+> **Remarque** (p.142) — « Les coefficients de la formule du binôme sont fournis par le triangle de Pascal : (a + b)¹ → 1 1 ; (a + b)² → 1 2 1 ; (a + b)³ → 1 3 3 1 ; (a + b)⁴ → 1 4 6 4 1 ; ... »
+
+### Exemples et exercices résolus
+
+- **Exercice résolu 1** (p.135) : « De combien de manières, peut-on ranger 4 livres dans 3 tiroirs ? Un rangement sera réalisé lorsque chacun des 4 livres sera mis dans l'un des tiroirs. » Solution imprimée : « Il y a autant de manières possibles que d'applications de l'ensemble L des 4 livres vers l'ensemble T des tiroirs. Or il y a 3⁴ applications de L vers T. Il y a donc 81 manières de ranger 4 livres dans 3 tiroirs. » (Calcul refait : exact.)
+- **Exercice résolu 2** (p.137) : urne de 12 boules indiscernables au toucher numérotées de 1 à 12 ; on tire 4 boules successivement et sans remise ; nombre de résultats possibles ? Solution : « Un tirage successif sans remise de 4 boules parmi 12 peut être considéré comme un arrangement de 4 éléments parmi 12. Le nombre de possibilités est donc A_12^4 = 12 × 11 × 10 × 9 = 11880 ». (Exact.)
+- **Exercice résolu 3** (p.140–141) : urne de 4 boules rouges et 7 boules noires ; on tire simultanément 3 boules. Nombre de tirages : a) possibles ; b) contenant 3 boules de même couleur ; c) contenant exactement 2 boules noires ; d) contenant au moins 2 boules noires. Solution :
+  - a) un tirage est une partie de 3 boules parmi 11 : N = C_11^3 = 11!/(3!(11 − 3)!) = 165 ;
+  - b) 3 boules rouges parmi 4 : C_4^3 ; « 3 boules rouges parmi 7 » **[sic : lire 3 boules noires parmi 7]** : C_7^3 ; d'où C_4^3 + C_7^3 = 39 (4 + 35) ;
+  - c) un tirage contenant 2 boules noires contient nécessairement une boule rouge : C_7^2 choix de 2 noires, à chacun correspond C_4^1 choix d'une rouge : C_7^2 × C_4^1 = 21 × 4 = 84 ;
+  - d) (2 noires et 1 rouge) ou (3 noires) : C_7^2 × C_4^1 + C_7^3 × C_4^0 = 84 + 35 = 119. (Calculs refaits : exacts.)
+
+### Activités calculatrice / logiciel
+
+Néant.
+
+### Résumé du chapitre (p.143, VERBATIM)
+
+> « le nombre d'applications d'un ensemble à p éléments dans un ensemble à n éléments ou le nombre de p-uplet d'un ensemble à n éléments est égal à n^p ( n ∈ ℕ* ; p ∈ ℕ*) »
+
+> « le nombre d'arrangements de p éléments d'un ensemble à n éléments est A_n^p = n(n−1)...(n−p+1) = n!/(n−p)! , 1 ≤ p ≤ n »
+
+> « le nombre de permutations d'un ensemble à n éléments est égal à n! »
+
+> « le nombre de combinaisons de p éléments d'un ensemble à n éléments (ou le nombre de parties de p éléments d'un ensemble à n éléments) est égal à C_n^p , 0 ≤ p ≤ n »
+
+> « C_n^p = n!/(p!(n−p)!) ; 0 ≤ p ≤ n — C_n^0 = 1 ; C_n^1 = 1 **[sic]** ; C_n^p = C_n^{n−p} — C_{n−1}^{p−1} + C_{n−1}^p = C_n^p , 1 ≤ p < n » — **version juste** (complément du lecteur) : **C_n^1 = n** (et C_n^n = 1), comme à l'activité 25.
+
+> « Pour tous réels a et b et pour tout entier naturel non nul n (a+b)ⁿ = C_n^0 aⁿ + C_n^1 a^{n−1}b + ··· + C_n^p a^{n−p}b^p + ··· + C_n^n bⁿ »
+
+### Exercices et problèmes (p.144–146) — 18 exercices
+
+(Réponses entre parenthèses : complément du lecteur, recalculées par énumération pour les ex. 5, 6 et 15 à 18.)
+
+- **Ex. 1** (p.144) : nombre de codes de cadenas à 4 roues à 10 chiffres chacune ? (10⁴)
+- **Ex. 2** (p.144) : test d'aptitude de quatre questions auxquelles on répond par « Oui » ou « Non » ; un candidat répond au hasard : dénombrer toutes les possibilités. (16)
+- **Ex. 3** (p.144) : un octet est une liste de 8 éléments pris dans {0 ; 1} (exemples : 01001110 ; 11100101). 1) nombre d'octets possibles ; 2) commençant par 0 ; 3) contenant exactement trois 0. (256 ; 128 ; 56)
+- **Ex. 4** (p.144) : numéro de téléphone à 8 chiffres ; nombre de numéros : 1) avec 8 chiffres pairs ; 2) avec au moins un chiffre 9. (5⁸ = 390 625 ; 10⁸ − 9⁸ = 56 953 279)
+- **Ex. 5** (p.144) : 1) combien de nombres de trois chiffres distincts avec les six chiffres 2, 3, 5, 6, 7 et 9 ? 2) combien sont : (i) inférieurs à 500 ; (ii) pairs ; (iii) impairs ; (iv) multiples de cinq ? (120 ; 40 ; 40 ; 80 ; 20)
+- **Ex. 6** (p.144) : huit jetons portent chacun un chiffre ; on en dispose quatre en ligne pour former un nombre. Exemples : 1960 est un nombre à quatre chiffres, 0196 à trois chiffres, 0060 à deux chiffres, 0006 à un chiffre. Nombre de nombres distincts de quatre chiffres avec les jetons : a) 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; b) 0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; c) 1 ; 1 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; d) 0 ; 1 ; 1 ; 2 ; 1 ; 3 ; 4 ; 5 ; e) 0 ; 0 ; 0 ; 1 ; 1 ; 1 ; 2 ; 2. (Le premier chiffre étant non nul : 1680 ; 1470 ; 500 ; 427 ; 45)
+- **Ex. 7** (p.144) : la fabrication d'une pièce nécessite de passer sur quatre machines A, B, C, D. Nombre de trajets : a) ordre de passage indifférent ; b) la pièce doit d'abord passer par A ; c) elle doit passer en B avant C et D. (24 ; 6 ; 8)
+- **Ex. 8** (p.144–145) : « Les initiales d'une personne sont le couple formé par la première lettre de son prénom et la première lettre de son nom. » Dans un lycée d'au moins 677 élèves, montrer qu'il y a toujours des élèves ayant les mêmes initiales. (26² = 676 couples)
+- **Ex. 9** (p.145) : résoudre dans ℕ : a) C_n^2 = 190 ; b) C_n^8 = C_n^4 ; c) A_n^3 = 90n. (20 ; 12 ; 11)
+- **Ex. 10** (p.145) : classe comptant 15 filles ; une équipe de basket-ball est formée de 5 joueurs : combien d'équipes féminines ? (C_15^5 = 3003)
+- **Ex. 11** (p.145) : a) de combien de façons trois contremaîtres et deux ingénieurs peuvent-ils prendre place sur un banc ? b) si les ingénieurs s'assoient l'un à côté de l'autre ? c) si les contremaîtres **seulement** s'assoient l'un à côté de l'autre ? (120 ; 48 ; c) ambigu : 12 si les ingénieurs ne doivent pas être voisins, 36 si l'on demande seulement que les contremaîtres soient groupés)
+- **Ex. 12** (p.145) : lot de 20 petits moteurs électriques, on en prélève quatre. a) nombre de prélèvements ; b) quatre des 20 moteurs sont défectueux ; nombre de façons d'avoir : i) les 4 moteurs choisis non défectueux ; ii) un au moins défectueux ; iii) un et un seul défectueux ; iv) deux au moins défectueux. (4845 ; 1820 ; 3025 ; 2240 ; 785)
+- **Ex. 13** (p.145) : à l'écrit d'un examen, on doit traiter 8 exercices au choix parmi 10. a) nombre de choix ; b) même question si les deux premiers exercices sont obligatoires. (45 ; 28)
+- **Ex. 14** (p.145) : pour 0 ≤ p ≤ 51, u_p = C_51^p. a) montrer que pour 0 ≤ p ≤ 50, u_{p+1}/u_p = (51 − p)/(p + 1) ; b) en déduire que u₀ < u₁ < u₂ < … < u₂₅ et u₅₁ < u₅₀ < u₄₉ < … < u₂₆. (u₂₅ = u₂₆)
+- **Ex. 15** (p.145) : sac de 5 boules rouges (numéros 1, 1, 2, 2, 3), 7 blanches (numéros 1 à 7) et 10 noires (numéros 1, 1, 1, 2, 2, 2, 3, 4, 4, 5). On tire simultanément 5 boules. 1) nombre de tirages ; 2) nombre de tirages où : a) les 5 boules sont de même couleur ; b) aucune ne porte le numéro 1 ; c) au plus 2 portent le numéro 1 ; d) au moins 3 portent le numéro 1 ; e) les 5 boules sont de même couleur et portent des numéros différents. (26 334 ; 274 ; 4368 ; 23 688 ; 2646 ; 39)
+- **Ex. 16** (p.145–146) : jeu de 32 cartes, « main » de 5 cartes ; nombre de mains distinctes contenant : exactement un roi ; exactement 2 rois ; aucun roi ; au moins un roi ; 2 cœurs et 3 piques ; « 2 carreaux ; 3 piques et 1 cœur » **[sic : 6 cartes, impossible dans une main de 5]** ; 2 cœurs et trois dames. (81 900 ; 19 656 ; 98 280 ; 103 096 ; 1568 ; 0 tel qu'imprimé, correction non déterminable, à ne pas reprendre ; 462 pour exactement 2 cœurs et exactement 3 dames)
+- **Ex. 17** (p.146) : sac de 10 boules : 1 porte le numéro 1, 2 le numéro 2, 3 le numéro 3, 4 le numéro 4. On tire simultanément 3 boules. a) nombre de façons ; b) 3 boules portant le numéro 4 ; c) 3 boules portant le même numéro ; d) 3 boules portant des numéros distincts. (120 ; 4 ; 5 ; 50)
+- **Ex. 18** (p.146) : boîte de 8 jetons : 4 rouges (1, 2, 3, 4), 2 verts (1 et 5), 2 noirs (1 et 6). 1) on tire simultanément 3 jetons ; nombre de façons : a) aucun jeton noir ; b) les trois jetons sont d'une même parité ; c) un seul jeton porte le numéro 1 et un seul jeton est rouge ; d) somme égale à 6. 2) on place en ligne trois jetons et on lit le numéro obtenu ; combien de nombres peut-on lire : a) sans aucun chiffre 1 ; b) avec un seul chiffre 1 ; c) avec deux fois le chiffre 1 ; d) en déduire le nombre de résultats qu'on peut lire. (1 : 20 ; 11 ; 13 ; 6. 2 : 60 ; 60 ; 15 ; total 136, en ajoutant le nombre 111 que les questions a à c ne comptent pas)
+
+### Math et culture (p.147–148)
+
+« Pascal et les combinaisons » : extrait commenté de Blaise Pascal, « Usage de triangle arithmétique pour les combinaisons » (choisir 1, 2, 3 ou 4 lettres parmi A, B, C, D : 4, 6, 4, 1, total 15 ; l'ordre et la répétition ne comptent pas).
+Commentaires du manuel : une combinaison est un échantillon sans remise et non ordonné ; Pascal ne pense pas à C_n^0, il obtient Σ_{p=1}^{n} C_n^p = 2ⁿ − 1 au lieu de Σ_{p=0}^{n} C_n^p = 2ⁿ.
+
+### Vocabulaire et notations du manuel
+
+- Vocabulaire : dénombrer, application d'un ensemble dans un autre, arbre de choix, couple, triplet, quadruplet, p-uplet, arrangement, permutation, factorielle, combinaison, partie, tirage successif avec remise / sans remise, tirage simultané, échantillon, relation de Pascal, triangle de Pascal, formule du binôme (de Newton).
+- Notations : **A_n^p** et **C_n^p**, n en indice (bas), p en exposant (haut), lus « A, n, p » et « Cnp » ; jamais la notation (n p) en colonne ; n! « factorielle n » ; 0! = 1 ; produit cartésien E x E ; p-uplet entre parenthèses (a, b, c, d), partie entre accolades {a, b, c}. Le mot « cardinal » et la notation card ne figurent pas dans le chapitre.
+- Correspondance tirages / modèles (complément du lecteur, d'après les activités 7, 14, 22, 26 et les exercices résolus) : successif avec remise → p-uplets, n^p ; successif sans remise → arrangements, A_n^p ; simultané → combinaisons, C_n^p.
+
+### Bornes de scope observées
+
+- ✅ INCLUS : dénombrement par arbre et principe multiplicatif (utilisé, non énoncé) ; applications et p-uplets ; arrangements ; permutations et factorielle ; combinaisons ; symétrie et relation de Pascal ; triangle de Pascal ; binôme de Newton (admis) ; nombre de parties 2ⁿ (activité 33) ; tirages dans une urne, « au moins / au plus / exactement », passage au complémentaire en exercice.
+- ⛔ EXCLU : probabilités (absentes de ce chapitre) ; énoncé formel du principe additif, du principe multiplicatif et de card(A∪B) ; permutations avec répétition (formule) ; combinaisons avec répétition ; vocabulaire injection / bijection.
+
+### Sondage et incertitudes
+
+Pages 132 à 148 toutes lues sur image ; zooms p.141 (triangle) et p.143 (C_n^1). `[sic]` mathématiques : p.136 Act. 13 (triplets / quadruplets) ; p.140 exercice résolu 3 b) (rouges / noires) ; p.141 triangle, C_6^4 = 1 au lieu de 15 ; p.142 (C_n^p au lieu de C_n^k sous Σ) ; p.143 (C_n^1 = 1 au lieu de n) ; p.146 ex. 16 (main de 6 cartes). Numérotation : « Activité 24 » deux fois (p.139). Énoncés ambigus signalés : Act. 28, ex. 11 c), ex. 16 (dernier cas). `[?]` : 0.
