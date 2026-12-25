@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Calcule lim x→−∞ (√(4x² − 12x) + 2x).",
+      "prompt": "Calcule lim x→−∞ x·(√(x² + 5) + x). (nombre décimal)",
       "answerKey": {
-        "value": 3
+        "value": -2.5
       },
-      "explanation": "On multiplie par l'expression conjuguée : √(4x² − 12x) + 2x = −12x/(√(4x² − 12x) − 2x). Pour x < 0, √(4x² − 12x) = −x·√(4 − 12/x), car √(x²) = −x. Le dénominateur vaut −x·(√(4 − 12/x) + 2). Le quotient égale donc 12/(√(4 − 12/x) + 2), qui tend vers 12/4 = 3.",
+      "explanation": "L'expression conjuguée donne √(x² + 5) + x = 5/(√(x² + 5) − x). Pour x < 0, √(x² + 5) = −x·√(1 + 5/x²), donc le dénominateur vaut −x·(√(1 + 5/x²) + 1). Le produit égale −5/(√(1 + 5/x²) + 1), qui tend vers −5/2 = −2,5.",
       "difficulty": 3
     },
     {
@@ -25,28 +25,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "f est définie sur ℝ \\ {3} par f(x) = (x² − 4x)/(x − 3). Sa courbe C a une asymptote oblique Δ en +∞. Quelle réponse donne Δ et la position de C pour x > 3 ?",
+      "prompt": "f est définie sur ℝ \\ {1} par f(x) = −x + 2 + (x − 3)/(x − 1)². Sa courbe C a une asymptote oblique Δ en +∞. Sur quel ensemble C est-elle strictement au-dessus de Δ ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x − 1 ; C sous Δ"
+          "text": "]3, +∞["
         },
         {
           "id": "b",
-          "text": "y = x − 1 ; C au-dessus de Δ",
-          "misconceptionTag": "math.ana.position-asymptote-inversee"
+          "text": "]1, +∞["
         },
         {
           "id": "c",
-          "text": "y = x − 4 ; C sous Δ"
+          "text": "]−∞, 1[ ∪ ]1, 3[",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
         },
         {
           "id": "d",
-          "text": "y = x − 4 ; C au-dessus de Δ"
+          "text": "ℝ \\ {1}"
         }
       ],
       "correctOption": "a",
-      "explanation": "La division donne f(x) = x − 1 − 3/(x − 3). L'écart −3/(x − 3) tend vers 0, donc Δ a pour équation y = x − 1. Pour x > 3, cet écart est négatif : C est au-dessous de Δ. Simplifier seulement par x donnerait à tort y = x − 4.",
+      "explanation": "(x − 3)/(x − 1)² tend vers 0 en +∞, donc Δ a pour équation y = −x + 2. L'écart f(x) − (−x + 2) a le signe de x − 3, car (x − 1)² est positif. Il est strictement positif pour x > 3 seulement.",
       "difficulty": 3
     },
     {
@@ -113,11 +113,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "f est définie sur ℝ \\ {−3} par f(x) = 2x − 1 + 4/(x + 3). Ses deux asymptotes, l'une verticale et l'autre oblique, se coupent au point I. Quelle est l'ordonnée de I ?",
+      "prompt": "f est définie sur ℝ \\ {−3} par f(x) = 2x − 1 + 4/(x + 3). Sa courbe a pour centre de symétrie un point I d'abscisse −3. Quelle est l'ordonnée de I ?",
       "answerKey": {
         "value": -7
       },
-      "explanation": "L'asymptote verticale est la droite x = −3, car 4/(x + 3) devient infini près de −3. L'asymptote oblique est y = 2x − 1, car 4/(x + 3) tend vers 0 à l'infini. En x = −3, on obtient y = −7.",
+      "explanation": "Si I(−3, b) est le centre, alors f(−6 − x) + f(x) = 2b. Or f(−6 − x) = −2x − 13 − 4/(x + 3). En ajoutant f(x), les termes en x et les fractions se détruisent : la somme vaut −14. Donc b = −7.",
       "difficulty": 3
     }
   ]

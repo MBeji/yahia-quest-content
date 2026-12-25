@@ -13,7 +13,7 @@
         "value": 14
       },
       "explanation": "La division donne f(x) = ax + (a + b) + (a + b + 1)/(x − 1). L'asymptote en +∞ est donc y = ax + a + b. On obtient a = 2 puis b = 3. Alors f(3) = (18 + 9 + 1)/2 = 14.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "type": "multi",
@@ -51,28 +51,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "f est définie sur ℝ par f(x) = √(x² − 6x + 13). Quelle est l'équation de l'asymptote oblique à sa courbe en −∞ ?",
+      "prompt": "f est définie sur ℝ par f(x) = √(x² − 6x + 13). Quelle réponse donne l'asymptote oblique à sa courbe C en −∞, et la position de C ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x − 3",
+          "text": "y = x − 3 ; C au-dessus",
           "misconceptionTag": "math.ana.racine-carree-sans-valeur-absolue"
         },
         {
           "id": "b",
-          "text": "y = −x − 3"
+          "text": "y = −x + 3 ; C au-dessous",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
         },
         {
           "id": "c",
-          "text": "y = −x + 3"
+          "text": "y = −x + 3 ; C au-dessus"
         },
         {
           "id": "d",
-          "text": "y = x + 3"
+          "text": "y = −x − 3 ; C au-dessus"
         }
       ],
       "correctOption": "c",
-      "explanation": "x² − 6x + 13 = (x − 3)² + 4. En −∞, x − 3 est négatif, donc √((x − 3)²) = 3 − x. De plus f(x) − (3 − x) = 4/(f(x) + 3 − x), qui tend vers 0. L'asymptote est y = −x + 3.",
+      "explanation": "x² − 6x + 13 = (x − 3)² + 4. En −∞, x − 3 est négatif, donc √((x − 3)²) = 3 − x. De plus f(x) − (3 − x) = 4/(f(x) + 3 − x), qui tend vers 0. L'asymptote est y = −x + 3. Cet écart est positif : C est au-dessus.",
       "difficulty": 3
     },
     {
