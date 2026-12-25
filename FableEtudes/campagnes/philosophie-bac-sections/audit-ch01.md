@@ -129,3 +129,29 @@ Une question a une seconde réponse défendable (M4) ; une clé est littéraleme
 
 68 questions, 0 clé divergente, 0 BLOCKER, 14 MAJOR, 13 MINOR. Verdict : corriger les MAJOR avant de livrer. Questions à reprendre pour un
 MAJOR : `02` Q4 et Q6, `03` Q5, `04` Q6, `06` Q1, Q3, Q6 et Q7, `08` Q5, `09` Q1 (10).
+
+## Re-vérification
+
+Réponses à l'aveugle (notées avant toute lecture d'une clé) : quiz Q3 a · 02 Q4 c, Q6 c · 03 Q3 b, Q5 a+b · 04 Q5 b, Q6 c · 05 Q3 a+b ·
+06 Q1 c, Q3 d, Q6 a+b, Q7 a · 07 Q4 d · 08 Q5 d · 09 Q1 c, Q2 a+b+d · 10 Q5 b · 11 Q4 b, Q5 d.
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 2 MINOR facultatifs.
+
+- **Clés** : 20 questions neuves ou retouchées, 20 réponses à l'aveugle égales à la clé. Aucune seconde réponse défendable, aucune clé
+  simple strictement la plus longue, aucune question qui en livre une autre. Aucune autre question n'a changé depuis la version auditée (diff par script).
+- **Cours** : M1, M2, M11, M12, m1, m2, m3, m12, m13 corrigés. الفينومينولوجيا conforme (p.87 relue à l'image : « وعيا بشيء ما », mise entre
+  parenthèses sans nier le monde, سيلان et non جوهر). فلسفة التاريخ conforme (fiche p.94-97 ; p.96 relue à l'image pour ابن خلدون).
+- **Carte en 29 lignes** : auteurs dans l'ordre des سندات, 29 thèses comparées à la fiche, négations respectées (18, 21, 23 [p.61 à l'image], 25, 26, 28).
+- **Citations** du manuel dans le cours : toutes retrouvées dans la fiche par script. Rien de recopié hors citations courtes ; l'exemple « أكره الظلم »
+  développe la remarque de la p.87 (objet non matériel, الكراهية) sans en reprendre le texte.
+- **Figures** rendues (`chromium.launch()` sans option) et regardées : légende de la figure 2 juste (droite : de l'أنا ; gauche : autre que l'أنا),
+  dernière ligne à 12 unités du bord.
+- **Résumé** : les trois puces neuves sont exactes.
+- **Gates** : `content:check` et `content:figures:check` verts ; `content:qa:strict` 0 erreur, aucun avertissement sur ce chapitre.
+
+MINOR restants (n'empêchent pas la livraison) :
+
+- **r1. `04` Q6, appui incomplet dans le cours.** La clé dit « الناس يصنعونه » ; le cours expose les conditions matérielles chez ماركس, mais pas que
+  l'histoire est l'œuvre de l'homme (fiche, p.95). Avant : « والوجود الاجتماعيّ يحدّد الوعي. » ; après : « والوجود الاجتماعيّ يحدّد الوعي،
+  وإن كان التاريخ من صنع الإنسان. »
+- **r2. `10` Q5, difficulté.** « أنا » et « أنت » désignent la clé dès qu'on cherche l'autre dans le moi. Avant : `difficulty` 3 ; après : 2.
