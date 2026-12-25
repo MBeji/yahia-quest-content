@@ -66,7 +66,7 @@ La pente de (AB) est 4, celle de (AC) est 3 : en rapprochant le second point de 
 :::
 
 ::: piege
-**Erreur : écrire (a + h)² = a² + h².** L'écriture tente parce qu'elle « distribue » le carré. Avec f(x) = x² + 3x en −2, on obtient alors (3h + h²)/h = h + 3 et f′(−2) = 3 au lieu de −1. Le double produit 2ah est justement le terme qui porte la pente.
+**Erreur : écrire (a + h)² = a² + h².** L'écriture tente parce qu'elle « distribue » le carré. Avec f(x) = x² + 3x en −2, on obtient alors (3h + h²)/h = h + 3 et f′(−2) = 3 au lieu de −1. Le double produit 2ah compte dans la pente : il ne disparaît pas après division par h.
 :::
 
 ::: propriete
@@ -147,8 +147,43 @@ Le vecteur u⃗ de coordonnées (1 ; f′(a)) est un **vecteur directeur** de ce
 
 Sur une courbe déjà tracée avec sa tangente, f′(a) se lit : on prend deux points **de la tangente** et on divise l'écart des ordonnées par l'écart des abscisses. Si f′(a) = 0, la tangente est parallèle à l'axe des abscisses.
 
+::: figure La tangente en A coupe l'axe en P, tout près du point où la courbe le coupe
+<svg viewBox="0 0 340 240">
+<title>Courbe de f(x) = x² − 5 et sa tangente au point A(2 ; −1), qui coupe l'axe des abscisses au point P d'abscisse 2,25, près de la racine de 5</title>
+<line x1="8" y1="108.22" x2="336" y2="108.22" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="54" y1="236" x2="54" y2="4" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="336,108.22 328,104.22 328,112.22" fill="#0f172a"/>
+<polygon points="54,4 50,12 58,12" fill="#0f172a"/>
+<line x1="134" y1="105.22" x2="134" y2="111.22" stroke="#0f172a" stroke-width="1.2"/>
+<text x="134" y="124.22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<line x1="214" y1="105.22" x2="214" y2="111.22" stroke="#0f172a" stroke-width="1.2"/>
+<text x="214" y="101.22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<line x1="51" y1="206.37" x2="57" y2="206.37" stroke="#0f172a" stroke-width="1.2"/>
+<text x="48" y="210.37" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−5</text>
+<line x1="51" y1="127.85" x2="57" y2="127.85" stroke="#0f172a" stroke-width="1.2"/>
+<text x="48" y="131.85" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
+<polyline points="54,206.37 56.07,206.36 58.13,206.32 60.2,206.25 62.27,206.16 64.33,206.04 66.4,205.9 68.47,205.73 70.53,205.53 72.6,205.31 74.67,205.06 76.73,204.79 78.8,204.48 80.87,204.16 82.93,203.8 85,203.42 87.07,203.02 89.13,202.58 91.2,202.13 93.27,201.64 95.33,201.13 97.4,200.59 99.47,200.03 101.53,199.44 103.6,198.82 105.67,198.18 107.73,197.51 109.8,196.82 111.87,196.1 113.93,195.35 116,194.58 118.07,193.78 120.13,192.96 122.2,192.1 124.27,191.23 126.33,190.32 128.4,189.39 130.47,188.44 132.53,187.45 134.6,186.45 136.67,185.41 138.73,184.35 140.8,183.26 142.87,182.15 144.93,181.01 147,179.84 149.07,178.65 151.13,177.43 153.2,176.19 155.27,174.92 157.33,173.62 159.4,172.3 161.47,170.95 163.53,169.57 165.6,168.17 167.67,166.74 169.73,165.29 171.8,163.81 173.87,162.3 175.93,160.77 178,159.21 180.07,157.63 182.13,156.01 184.2,154.38 186.27,152.71 188.33,151.02 190.4,149.31 192.47,147.56 194.53,145.8 196.6,144 198.67,142.18 200.73,140.33 202.8,138.46 204.87,136.56 206.93,134.63 209,132.68 211.07,130.7 213.13,128.7 215.2,126.67 217.27,124.61 219.33,122.53 221.4,120.42 223.47,118.29 225.53,116.12 227.6,113.94 229.67,111.72 231.73,109.48 233.8,107.22 235.87,104.92 237.93,102.6 240,100.26 242.07,97.89 244.13,95.49 246.2,93.07 248.27,90.62 250.33,88.14 252.4,85.64 254.47,83.11 256.53,80.56 258.6,77.98 260.67,75.37 262.73,72.74 264.8,70.08 266.87,67.39 268.93,64.68 271,61.94 273.07,59.18 275.13,56.39 277.2,53.57 279.27,50.73 281.33,47.86 283.4,44.96 285.47,42.04 287.53,39.1 289.6,36.12 291.67,33.12 293.73,30.1 295.8,27.04 297.87,23.97 299.93,20.86 302,17.73" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="134" y1="206.37" x2="302" y2="41.48" stroke="#b45309" stroke-width="1.8"/>
+<line x1="214" y1="108.22" x2="214" y2="127.85" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3 3"/>
+<circle cx="214" cy="127.85" r="3.8" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="234" cy="108.22" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="224" y="137.85" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text>
+<text x="232" y="100.22" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text>
+<text x="280" y="27.73" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
+</svg>
+:::
+
+::: exemple Approcher √5 par la méthode de Newton
+
+1. √5 est la solution positive de f(x) = x² − 5 = 0. On part de a = 2 : f(2) = −1 et (f(2 + h) − f(2))/h = 4 + h, donc f′(2) = 4.
+2. La tangente est y = 4(x − 2) − 1 = 4x − 9.
+3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25, valeur approchée de √5 (√5 ≃ 2,236).
+4. On peut recommencer avec la tangente au point d'abscisse 2,25 pour affiner.
+
+:::
+
 ::: verifie À toi : la tangente en 3
-Pour la même fonction f(x) = x² − 2x, écrire la tangente au point d'abscisse 3.
+Pour la fonction f(x) = x² − 2x, écrire la tangente au point d'abscisse 3.
 
 ---
 
@@ -168,7 +203,7 @@ combien vaut à peu près l'aire d'un carré de côté 5,002 ?
 Soit f définie sur un intervalle ouvert I et a un réel de I. Si f est dérivable en a, alors f est continue en a.
 :::
 
-La réciproque est fausse : une courbe peut être continue en un point sans y être dérivable (voir la section des demi-tangentes).
+La réciproque est fausse : une courbe peut être continue en un point sans y être dérivable (voir la section Nombres dérivés à droite et à gauche).
 
 ::: definition
 Si f est dérivable en a, le réel f(a) + f′(a)h est une **approximation affine** de f(a + h), et on écrit f(a + h) ≃ f(a) + f′(a)h pour h voisin de 0.
@@ -284,7 +319,7 @@ Calculer le nombre dérivé en 2 de x ↦ √(x + 7).
 :::
 
 ::: retenir
-Pour une fonction usuelle, repérer les coefficients puis appliquer la formule, sans oublier α, le coefficient de x.
+Pour une fonction usuelle, comparer avec la forme du tableau pour lire α, β, λ, γ, puis appliquer la formule. Dans 1/(αx + β), α passe au numérateur, avec un signe −.
 :::
 
 ## 🧮 Opérations et racine carrée
@@ -328,41 +363,6 @@ Deux droites non verticales sont parallèles quand elles ont le même coefficien
 
 :::
 
-::: figure La tangente en A coupe l'axe en P, tout près du point où la courbe le coupe
-<svg viewBox="0 0 340 240">
-<title>Courbe de f(x) = x² − 5 et sa tangente au point A(2 ; −1), qui coupe l'axe des abscisses au point P d'abscisse 2,25, près de la racine de 5</title>
-<line x1="8" y1="108.22" x2="336" y2="108.22" stroke="#0f172a" stroke-width="1.4"/>
-<line x1="54" y1="236" x2="54" y2="4" stroke="#0f172a" stroke-width="1.4"/>
-<polygon points="336,108.22 328,104.22 328,112.22" fill="#0f172a"/>
-<polygon points="54,4 50,12 58,12" fill="#0f172a"/>
-<line x1="134" y1="105.22" x2="134" y2="111.22" stroke="#0f172a" stroke-width="1.2"/>
-<text x="134" y="124.22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
-<line x1="214" y1="105.22" x2="214" y2="111.22" stroke="#0f172a" stroke-width="1.2"/>
-<text x="214" y="101.22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
-<line x1="51" y1="206.37" x2="57" y2="206.37" stroke="#0f172a" stroke-width="1.2"/>
-<text x="48" y="210.37" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−5</text>
-<line x1="51" y1="127.85" x2="57" y2="127.85" stroke="#0f172a" stroke-width="1.2"/>
-<text x="48" y="131.85" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
-<polyline points="54,206.37 56.07,206.36 58.13,206.32 60.2,206.25 62.27,206.16 64.33,206.04 66.4,205.9 68.47,205.73 70.53,205.53 72.6,205.31 74.67,205.06 76.73,204.79 78.8,204.48 80.87,204.16 82.93,203.8 85,203.42 87.07,203.02 89.13,202.58 91.2,202.13 93.27,201.64 95.33,201.13 97.4,200.59 99.47,200.03 101.53,199.44 103.6,198.82 105.67,198.18 107.73,197.51 109.8,196.82 111.87,196.1 113.93,195.35 116,194.58 118.07,193.78 120.13,192.96 122.2,192.1 124.27,191.23 126.33,190.32 128.4,189.39 130.47,188.44 132.53,187.45 134.6,186.45 136.67,185.41 138.73,184.35 140.8,183.26 142.87,182.15 144.93,181.01 147,179.84 149.07,178.65 151.13,177.43 153.2,176.19 155.27,174.92 157.33,173.62 159.4,172.3 161.47,170.95 163.53,169.57 165.6,168.17 167.67,166.74 169.73,165.29 171.8,163.81 173.87,162.3 175.93,160.77 178,159.21 180.07,157.63 182.13,156.01 184.2,154.38 186.27,152.71 188.33,151.02 190.4,149.31 192.47,147.56 194.53,145.8 196.6,144 198.67,142.18 200.73,140.33 202.8,138.46 204.87,136.56 206.93,134.63 209,132.68 211.07,130.7 213.13,128.7 215.2,126.67 217.27,124.61 219.33,122.53 221.4,120.42 223.47,118.29 225.53,116.12 227.6,113.94 229.67,111.72 231.73,109.48 233.8,107.22 235.87,104.92 237.93,102.6 240,100.26 242.07,97.89 244.13,95.49 246.2,93.07 248.27,90.62 250.33,88.14 252.4,85.64 254.47,83.11 256.53,80.56 258.6,77.98 260.67,75.37 262.73,72.74 264.8,70.08 266.87,67.39 268.93,64.68 271,61.94 273.07,59.18 275.13,56.39 277.2,53.57 279.27,50.73 281.33,47.86 283.4,44.96 285.47,42.04 287.53,39.1 289.6,36.12 291.67,33.12 293.73,30.1 295.8,27.04 297.87,23.97 299.93,20.86 302,17.73" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="134" y1="206.37" x2="302" y2="41.48" stroke="#b45309" stroke-width="1.8"/>
-<line x1="214" y1="108.22" x2="214" y2="127.85" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3 3"/>
-<circle cx="214" cy="127.85" r="3.8" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
-<circle cx="234" cy="108.22" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
-<text x="224" y="137.85" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text>
-<text x="232" y="100.22" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text>
-<text x="280" y="27.73" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
-</svg>
-:::
-
-::: exemple Approcher √5 par la méthode de Newton
-
-1. √5 est la solution positive de f(x) = x² − 5 = 0. On part de a = 2 : f(2) = −1 et f′(2) = 4.
-2. La tangente est y = 4(x − 2) − 1 = 4x − 9.
-3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25, valeur approchée de √5 (√5 ≃ 2,236).
-4. On peut recommencer avec la tangente au point d'abscisse 2,25 pour affiner.
-
-:::
-
 ::: verifie À toi : un produit
 u(2) = 5, u′(2) = 1, v(2) = 2 et v′(2) = −3. Calculer (uv)′(2).
 
@@ -381,6 +381,7 @@ Une courbe est faite de la parabole y = x² jusqu'à x = 1, puis de la droite y 
 Elle ne saute pas en 1. A-t-elle pour autant une tangente à cet endroit ?
 
 ::: definition
+f est définie sur un intervalle [a ; b[ (à droite) ou ]b ; a] (à gauche).
 Le **nombre dérivé à droite** f′_d(a) est la limite finie de (f(a + h) − f(a))/h quand h tend vers 0⁺ ; le **nombre dérivé à gauche** f′_g(a), la limite finie quand h tend vers 0⁻.
 Pour f′_d(a), la courbe admet en A(a ; f(a)) la **demi-tangente** y = f′_d(a)(x − a) + f(a), x ≥ a, de vecteur directeur (1 ; f′_d(a)). Pour f′_g(a) : même équation avec f′_g(a) et x ≤ a, de vecteur directeur (−1 ; −f′_g(a)).
 :::
@@ -414,7 +415,7 @@ Pour f′_d(a), la courbe admet en A(a ; f(a)) la **demi-tangente** y = f′_d(a
 :::
 
 ::: propriete
-Soit f définie sur un intervalle ouvert I et a dans I. f est dérivable en a si, et seulement si, elle est dérivable à droite et à gauche en a **et** f′_g(a) = f′_d(a).
+Soit f définie sur un intervalle ouvert I et a dans I. f est dérivable en a si, et seulement si, elle est dérivable à droite et à gauche en a **et** f′_g(a) = f′_d(a). Dans ce cas, f′(a) = f′_g(a) = f′_d(a).
 :::
 
 ::: exemple La courbe en x = 1
@@ -557,7 +558,7 @@ Soit f continue en a à droite (ou à gauche). Si (f(a + h) − f(a))/h tend ver
 
 ::: exemple f(x) = √(4 − x²) en −2
 
-1. f(−2) = 0 et f(−2 + h) = √(4h − h²) = √(h(4 − h)), pour 0 < h < 4.
+1. f(−2) = 0 et f(−2 + h) = √(4h − h²) = √(h(4 − h)), pour 0 < h < 4. f est continue à droite en −2, car √(4h − h²) tend vers 0.
 2. Le quotient est √(h(4 − h))/h = √((4 − h)/h).
 3. Il tend vers +∞ quand h tend vers 0⁺ : demi-tangente verticale au point (−2 ; 0), dirigée vers le haut.
 
@@ -574,9 +575,11 @@ f(x) = √(x − 1) sur [1 ; +∞[. Étudier la dérivabilité à droite en 1.
 
 ---
 
-Le quotient √h/h = 1/√h tend vers +∞ : f n'est pas dérivable à droite en 1, et sa courbe a en (1 ; 0) une demi-tangente verticale dirigée vers le haut.
+√h tend vers 0 = f(1) : f est continue à droite en 1. Le quotient √h/h = 1/√h tend vers +∞ : f n'est pas dérivable à droite en 1, et sa courbe a en (1 ; 0) une demi-tangente verticale dirigée vers le haut.
 :::
 
 ::: retenir
-Quotient de limite infinie : pas de nombre dérivé, demi-tangente verticale.
+f continue du côté étudié et quotient de limite infinie : pas de nombre dérivé de ce côté, demi-tangente verticale.
 :::
+
+> 🏆 Tu sais mesurer la pente d'une courbe en un point. Au chapitre suivant, on la calculera en tous les points à la fois.

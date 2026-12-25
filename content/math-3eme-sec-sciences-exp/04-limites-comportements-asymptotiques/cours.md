@@ -50,7 +50,7 @@ Le nombre A est la hauteur à dépasser ; B est une **condition suffisante sur x
 
 Les autres cas suivent le même moule. Pour une limite −∞, on demande f(x) < A pour tout A < 0. En −∞, f est définie sur ]−∞ ; a] et on demande x < B avec B < 0.
 
-On dit « au voisinage de +∞ » pour parler des x aussi grands qu’on veut. En prenant A = 1 ou A = −1 : une fonction qui tend vers +∞ finit par rester positive, une fonction qui tend vers −∞ par rester négative.
+On dit « au voisinage de +∞ » pour parler des x positifs aussi grands qu’on veut, et « au voisinage de −∞ » pour les x négatifs dont |x| est aussi grand qu’on veut. En prenant A = 1 ou A = −1 : une fonction qui tend vers +∞ finit par rester positive, une fonction qui tend vers −∞ par rester négative.
 
 ::: propriete
 Pour tout réel a et tout entier naturel n non nul : lim x→+∞ (x − a)ⁿ = +∞ et lim x→+∞ √(x − a) = +∞ ; lim x→−∞ √(a − x) = +∞ ; en −∞, (x − a)ⁿ tend vers +∞ si n est pair et vers −∞ si n est impair.
