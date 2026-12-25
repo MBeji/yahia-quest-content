@@ -154,3 +154,10 @@ Elle demande le moment d'une force **non orthogonale** à l'axe (⛔ en §T11 : 
 - Pratique n° 2 et `physique-3eme-sec-sciences-exp/03-force-de-laplace` quiz n° 6 : même notion (bras de levier), autre figure et autre calcul.
 - Défi n° 1 et `physique-3eme-sec-techniques/09-energie-cinetique` quiz n° 7 : même trappe, l'un en équilibre, l'autre en travail du poids.
 - Quiz n° 1, option a : même geste que le `verifie` de la porte d'armoire ; simple distracteur au niveau 1.
+
+## Contre-vérification (commit 19f19b7e9)
+**Verdict : conforme, rien à corriger.** Le chapitre livré est identique à la copie corrigée et testée pendant l'audit, sauf deux écarts voulus, acceptés :
+- **Révision n° 1, option d** : « F⃗, exercée par la clé sur l'axe ». L'écart est justifié : mon option (−F⃗ exercée par la main) contredisait « une seule force ». La nouvelle est fausse sans ambiguïté (elle agit sur l'axe et a le sens de F⃗) ; b reste la seule bonne réponse et l'explication couvre les trois distracteurs. Le JSON de M7 ci-dessus est donc périmé sur ce point.
+- **Quiz n° 5, option d** : majuscule initiale, sans effet sur la clé (c).
+
+Questions re-résolues : quiz n° 4 → a (seul levier inter-moteur) ; révision n° 1 → b ; défi n° 1 → 62,2 N ; défi n° 5 → tan α = 1,5 × 6,0 / 8,0 = 1,125, soit 48,4° (clé 48 ± 0,5). Les 29 clés concordent. `etiquettes/12.json` et le registre sont identiques pour les 10 étiquettes. `content:check`, `content:qa:strict` (0 erreur, aucun avertissement sur le chapitre), `check-figures` et `content:tranche` passent : clé la plus longue 0/18, positions a5 b4 c5 d4, 0 paire proche.
