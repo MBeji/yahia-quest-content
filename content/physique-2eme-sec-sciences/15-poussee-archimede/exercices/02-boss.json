@@ -1,0 +1,104 @@
+{
+  "title": "Boss ⭐⭐⭐ : Entre deux eaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un objet plein donne 5,4 N dans l'air et 3,4 N entièrement dans l'eau (ρ = 1000 kg·m⁻³, ‖g⃗‖ = 10 N·kg⁻¹). Quelle est, en kg·m⁻³, la masse volumique de sa matière ?",
+      "answerKey": {
+        "value": 2700,
+        "tolerance": 10,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "Poussée : 5,4 − 3,4 = 2,0 N, d'où V = 2,0 / (1000 × 10) = 2,0 × 10⁻⁴ m³. Masse : 5,4 / 10 = 0,54 kg. ρ_c = 0,54 / (2,0 × 10⁻⁴) = 2700 kg·m⁻³.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut identifier un liquide avec un lest de 6,0 N pendu à un dynamomètre. Lest entièrement immergé dans l'eau (ρ = 1000 kg·m⁻³) : 4,0 N. Entièrement immergé dans le liquide inconnu : 4,4 N. Quelle est, en kg·m⁻³, la masse volumique de ce liquide ?",
+      "answerKey": {
+        "value": 800,
+        "tolerance": 5,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "Poussées : 2,0 N dans l'eau et 1,6 N dans l'autre liquide. Le volume immergé est le même, donc la poussée est proportionnelle à ρ : ρ = 1000 × 1,6 / 2,0 = 800 kg·m⁻³.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un bloc homogène de 2,0 L, de masse volumique 750 kg·m⁻³, flotte sur l'eau (ρ = 1000 kg·m⁻³). Quelle masse, en g, faut-il poser dessus pour qu'il soit juste entièrement immergé, la charge restant hors de l'eau ?",
+      "answerKey": {
+        "value": 500,
+        "tolerance": 5,
+        "unit": "g"
+      },
+      "explanation": "Entièrement immergé, il déplace 2,0 L d'eau, soit une poussée égale au poids de 2,0 kg d'eau. Le bloc a une masse de 750 × 2,0 × 10⁻³ = 1,5 kg. À l'équilibre il faut 2,0 − 1,5 = 0,5 kg, soit 500 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un glaçon d'eau pure flotte dans un verre d'eau pure. Que devient le niveau de l'eau quand le glaçon a entièrement fondu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il monte, la partie émergée s'ajoutant au reste",
+          "misconceptionTag": "phys.pouss.volume-immerge-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Il baisse, l'eau liquide tenant moins de place que la glace"
+        },
+        {
+          "id": "c",
+          "text": "Il monte, la glace pesant plus que l'eau déplacée"
+        },
+        {
+          "id": "d",
+          "text": "Il reste le même, l'eau de fusion comblant le creux laissé"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le glaçon flotte : le poids de l'eau qu'il déplace égale son poids. L'eau de fusion a ce même poids, donc exactement le volume qui était déplacé : le niveau ne change pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux blocs pleins de 1 kg chacun, l'un en aluminium, l'autre en plomb (plus dense), pendent à deux dynamomètres et sont entièrement immergés dans l'eau. Lequel indique la plus grande valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celui du plomb, qui subit la plus petite poussée"
+        },
+        {
+          "id": "b",
+          "text": "Celui de l'aluminium, qui subit la plus petite poussée"
+        },
+        {
+          "id": "c",
+          "text": "Aucun : les masses égales donnent la même indication",
+          "misconceptionTag": "phys.pouss.poussee-depend-poids"
+        },
+        {
+          "id": "d",
+          "text": "Celui du plomb, qui subit la plus grande poussée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À masse égale, le plomb, plus dense, a le plus petit volume, donc la plus petite poussée. Les poids étant égaux, c'est son dynamomètre qui indique le plus.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boule creuse en fer a une masse de 780 g (ρ_fer = 7800 kg·m⁻³). On veut qu'elle ne coule pas dans l'eau. Quel volume minimal, en cm³, doit avoir sa cavité ?",
+      "answerKey": {
+        "value": 680,
+        "tolerance": 5,
+        "unit": "cm³"
+      },
+      "explanation": "Pour ne pas couler, son volume extérieur doit déplacer au moins 780 g d'eau, soit 780 cm³. Le fer occupe 780 / 7,8 = 100 cm³. La cavité vaut donc au moins 780 − 100 = 680 cm³.",
+      "difficulty": 3
+    }
+  ]
+}
