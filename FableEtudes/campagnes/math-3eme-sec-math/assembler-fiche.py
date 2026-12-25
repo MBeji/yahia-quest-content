@@ -21,10 +21,10 @@ CH = [("01-generalites-fonctions","Généralités sur les fonctions","222343","5
 ("16-rotations","Rotations","222344","70-90"),
 ("17-nombres-complexes","Nombres complexes","222344","91-108"),
 ("18-denombrement","Dénombrement","222344","109-125"),
-("19-divisibilite","Divisibilité dans ℤ","222344","126-142"),
+("19-divisibilite","Divisibilité dans ℕ","222344","126-142"),
 ("20-nombres-premiers","Nombres premiers","222344","143-155"),
 ("21-vecteurs-espace","Vecteurs de l'espace","222344","156-175"),
-("22-produits-scalaire-vectoriel-espace","Produit scalaire et produit vectoriel dans l'espace","222344","176-196"),
+("22-produits-scalaire-vectoriel-espace","Produit scalaire – Produit vectoriel dans l'espace","222344","176-196"),
 ("23-droites-plans-sphere","Équations de droites et de plans. Équation d'une sphère","222344","197-216")]
 HEAD = """<!-- Fiche assemblée par FableEtudes/campagnes/math-3eme-sec-math/assembler-fiche.py à partir des
      lectures par chapitre. Page PDF = page imprimée. -->
