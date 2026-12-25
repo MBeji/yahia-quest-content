@@ -1,0 +1,121 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Études de synthèse",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "f(x) = (x + 1)²/(x − 1). La droite y = mx coupe la courbe de f en deux points M et N, et K est le milieu de [MN]. Quand m varie, K reste sur la courbe d'une fonction φ. Calcule φ(2).",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Les abscisses vérifient (1 − m)x² + (2 + m)x + 1 = 0, donc x_K = (m + 2)/(2(m − 1)) et y_K = m·x_K. x_K = 2 donne m = 2 (deux points existent bien) : y_K = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x ∈ ]0, 1], on pose q(x) = (√(1 + x) − 1 − x/2)/x². Calcule la limite de q(x) quand x tend vers 0 par la droite. (nombre décimal)",
+      "answerKey": {
+        "value": -0.125,
+        "tolerance": 0.0001
+      },
+      "explanation": "On multiplie par l'expression conjuguée √(1 + x) + 1 + x/2. Le numérateur devient 1 + x − (1 + x/2)² = −x²/4. Donc q(x) = −1/(4(√(1 + x) + 1 + x/2)), qui tend vers −1/8 = −0,125.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "g(x) = √(−x² + 6x − 5) est définie sur [1, 5]. Le repère est orthonormé et C est la courbe de g. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C est un demi-cercle de centre (3, 0) et de rayon 2"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout x de [−2, 2], g(x + 3) = √(4 − x²)"
+        },
+        {
+          "id": "c",
+          "text": "L'équation g(x) = x − 1 admet deux solutions"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout m de [0, 2], g(x) = m a deux solutions"
+        },
+        {
+          "id": "e",
+          "text": "La fonction g est dérivable sur tout [1, 5]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "g(x) = √(4 − (x − 3)²), soit (x − 3)² + y² = 4 avec y ≥ 0. g(x) = x − 1 donne 2x² − 8x + 6 = 0, soit 1 et 3, tous deux valables. Pour m = 2 il n'y a qu'une solution, et en 1 et 5 les demi-tangentes sont verticales.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x² − 4x + 4)/(x² + 1) est définie sur ℝ. Pour quels réels m l'équation f(x) = m admet-elle exactement deux solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ∈ [0, 1[ ∪ ]1, 5]"
+        },
+        {
+          "id": "b",
+          "text": "m ∈ ]0, 4[ ∪ ]4, 5["
+        },
+        {
+          "id": "c",
+          "text": "m ∈ ]0, 1[ ∪ ]1, 5["
+        },
+        {
+          "id": "d",
+          "text": "m ∈ ]−∞, 0[ ∪ ]5, +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation est (1 − m)x² − 4x + 4 − m = 0. Pour m = 1, elle est du premier degré : une seule solution. Sinon Δ = 4m(5 − m), positif strictement pour 0 < m < 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Repère orthonormé. La droite y = 2x + 3 coupe la parabole y = x² en A et B. M est un point de la parabole dont l'abscisse x est comprise entre celles de A et de B. Quelle est l'aire maximale du triangle AMB ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "x² = 2x + 3 donne −1 et 3. La parallèle à (Oy) passant par M découpe le triangle en deux : son aire vaut ½ × (2x + 3 − x²) × 4 = 2(4 − (x − 1)²). Le maximum est 8, en x = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "a, b et c sont trois réels, avec a ≠ 0. L'équation ax⁴ + bx² + c = 0 admet exactement trois solutions réelles. Quelle condition est alors toujours vérifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c = 0 et ab > 0"
+        },
+        {
+          "id": "b",
+          "text": "b = 0 et ac < 0"
+        },
+        {
+          "id": "c",
+          "text": "c = 0 et ab < 0"
+        },
+        {
+          "id": "d",
+          "text": "c < 0 et ab < 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x ↦ ax⁴ + bx² + c est paire : ses solutions non nulles vont par deux. Un nombre impair de solutions impose donc que 0 soit solution, soit c = 0. Il reste x²(ax² + b) = 0 : on veut x² = −b/a > 0, donc ab < 0. Si ab > 0, il n'y a que la solution 0.",
+      "difficulty": 3
+    }
+  ]
+}

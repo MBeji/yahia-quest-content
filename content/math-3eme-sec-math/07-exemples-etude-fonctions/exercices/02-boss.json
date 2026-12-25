@@ -1,0 +1,124 @@
+{
+  "title": "⭐⭐⭐ Boss : Courbes sous enquête",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "f(x) = x³ + ax² + bx est définie sur ℝ. Sa courbe admet I(1, −4) pour centre de symétrie. Calcule b.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "f(2 − x) + f(x) = −8 pour tout x. En développant, la somme vaut (6 + 2a)x² − (12 + 4a)x + 8 + 4a + 2b. Donc a = −3, puis −4 + 2b = −8, soit b = −2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "g(x) = 1 − √(x² + 4x) est définie sur ]−∞, −4] ∪ [0, +∞[. Quelle droite est asymptote à sa courbe en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −x − 1",
+          "misconceptionTag": "math.ana.racine-carree-sans-valeur-absolue"
+        },
+        {
+          "id": "b",
+          "text": "y = x + 3"
+        },
+        {
+          "id": "c",
+          "text": "y = x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = x + 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² + 4x = (x + 2)² − 4, et en −∞ la racine est proche de |x + 2| = −x − 2. Donc g(x) est proche de 1 + x + 2 = x + 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f(x) = x⁴ − 8x² + 7 est définie sur ℝ. Pour quelle valeur de m l'équation |f(x)| = m a-t-elle exactement sept solutions ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "f est paire, avec f(0) = 7 et un minimum −9 en ±2. Pour |f|, on a un maximum local 7 en 0 et des maximums 9 en ±2. À la hauteur 7, la droite touche la courbe en 0 et la coupe six autres fois.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "f(x) = (x² − x + 1)/(x − 1) est définie sur ℝ \\ {1}. C est sa courbe. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point (1, 1) est un centre de symétrie de C"
+        },
+        {
+          "id": "b",
+          "text": "La droite y = x est asymptote à C"
+        },
+        {
+          "id": "c",
+          "text": "C est au-dessus de cette asymptote sur ]1, +∞["
+        },
+        {
+          "id": "d",
+          "text": "L'équation f(x) = 1 admet deux solutions"
+        },
+        {
+          "id": "e",
+          "text": "L'équation f(x) = 4 admet deux solutions"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "f(x) = x + 1/(x − 1), et f(2 − x) = 2 − f(x). L'écart avec y = x est 1/(x − 1). f(x) = 1 donne x² − 2x + 2 = 0, sans solution ; f(x) = 4 donne x² − 5x + 5 = 0, deux solutions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe de f admet I(5, 4) pour centre de symétrie. Quel est le centre de symétrie de la courbe de x ↦ −f(x + 3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(8, −4)",
+          "misconceptionTag": "math.ana.translation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "(−2, −4)"
+        },
+        {
+          "id": "d",
+          "text": "(2, −4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x ↦ f(x + 3) translate la courbe de −3·i⃗ : le centre devient (2, 4). Le signe moins fait ensuite la symétrie d'axe (O, i⃗) : (2, −4).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur [0, 4]. Sur [0, 2[, f(x) = x³ + ax² ; pour tout x de [0, 2], f(x + 2) = f(x). De plus f est continue à gauche en 2. Calcule f(3,5).",
+      "answerKey": {
+        "value": -1.125,
+        "tolerance": 0.0001
+      },
+      "explanation": "f(2) = f(0) = 0 et la limite à gauche en 2 est 8 + 4a. La continuité donne a = −2. Puis f(3,5) = f(1,5) = 3,375 − 4,5 = −1,125.",
+      "difficulty": 3
+    }
+  ]
+}
