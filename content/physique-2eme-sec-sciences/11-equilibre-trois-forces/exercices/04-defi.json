@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un solide de 5,0 kg est sur un plan rugueux incliné de 30°, retenu par un ressort parallèle au plan (k = 500 N·m⁻¹). Il reste immobile pour tout allongement compris entre 3,8 cm et 6,0 cm, pas au-delà. ‖g⃗‖ = 9,8 N·kg⁻¹. Quel est, en degrés au dixième, l'angle θ₀ ?",
+      "prompt": "Un solide de 5,0 kg est sur un plan rugueux incliné de 30°, retenu par un ressort parallèle au plan (k = 500 N·m⁻¹). Il reste immobile pour tout allongement compris entre 3,8 cm et 6,0 cm, et glisse en dehors de ces limites. ‖g⃗‖ = 9,8 N·kg⁻¹. Quel est, en degrés au dixième, l'angle θ₀ ?",
       "answerKey": {
         "value": 7.4,
         "tolerance": 0.1,
@@ -36,7 +36,7 @@
         "tolerance": 0.2,
         "unit": "°"
       },
-      "explanation": "Sur l'anneau, le fil horizontal a pour tension 6 g × tg α. Le bloc reste immobile tant que cette tension ne dépasse pas 12 g × tg θ₀. Donc tg α ≤ 2 × 0,466 = 0,933, soit un angle maximal de 43° ; g se simplifie.",
+      "explanation": "Sur l'anneau, le fil horizontal a pour tension 6,0 × ‖g⃗‖ × tg α. Le bloc reste immobile tant que cette tension ne dépasse pas 12 × ‖g⃗‖ × tg θ₀. Donc tg α ≤ 2 × 0,466 = 0,932, soit un angle maximal de 43° ; ‖g⃗‖ se simplifie.",
       "difficulty": 3
     },
     {
@@ -51,7 +51,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un enfant de 30 kg est assis sur une luge de 10 kg posée à plat. Sur une pente de même neige, la luge chargée décroche à 18°. On la tire horizontalement avec 100 N (g = 9,8 N·kg⁻¹, tg 18° ≈ 0,325). Que se passe-t-il ?",
+      "prompt": "Un enfant de 30 kg est assis sur une luge de 10 kg posée à plat. Sur une pente de même neige, la luge chargée décroche à 18°. On la tire horizontalement avec 100 N (‖g⃗‖ = 9,8 N·kg⁻¹, tg 18° ≈ 0,325). Que se passe-t-il ?",
       "options": [
         {
           "id": "a",
@@ -78,13 +78,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une cloche de 15 N pend à un fil qui casse au-delà de 25 N. On l'écarte lentement de la verticale avec un fil horizontal solide. Quelle est, en N, la tension du fil horizontal au moment où le premier fil casse ?",
+      "prompt": "Une caisse homogène de poids 60 N, large de 30 cm et haute de 80 cm, est posée sur un sol horizontal (tg θ₀ = 0,40). Une corde fixée à 50 cm du sol la tire horizontalement, de plus en plus fort. À partir de quelle traction, en N, l'équilibre devient-il impossible ?",
       "answerKey": {
-        "value": 20,
-        "tolerance": 0.1,
+        "value": 18,
+        "tolerance": 0.2,
         "unit": "N"
       },
-      "explanation": "La rupture a lieu quand la tension oblique atteint 25 N. Le triangle des forces est rectangle : poids 15 N et tension horizontale sont les côtés de l'angle droit, 25 N l'hypoténuse. Donc √(25² − 15²) = √400 = 20 N.",
+      "explanation": "Le glissement demanderait 60 × 0,40 = 24 N. Mais la réaction s'applique au plus loin au bord de la caisse, à 15 cm de la verticale de G : 50 × tg θ = 15 donne tg θ = 0,30, soit une traction de 0,30 × 60 = 18 N. Cette limite est atteinte la première : la caisse bascule avant de glisser.",
       "difficulty": 3
     }
   ]

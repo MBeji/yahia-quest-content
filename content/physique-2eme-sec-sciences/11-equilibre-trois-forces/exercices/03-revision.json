@@ -7,30 +7,29 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un bloc est immobile sur un plan incliné rugueux, retenu en plus par un fil. Combien de forces extérieures écrit-on dans la condition d'équilibre du bloc ?",
+      "prompt": "Un bloc est immobile sur un plan incliné rugueux, retenu en plus par un fil. T⃗ est la tension du fil, R⃗ la réaction du plan, N⃗ et f⃗ ses composantes. Quelle condition d'équilibre est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "Quatre",
+          "text": "P⃗ + T⃗ + R⃗ + f⃗ = 0⃗",
           "misconceptionTag": "phys.equi.reaction-comptee-deux-fois"
         },
         {
           "id": "b",
-          "text": "Deux",
-          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+          "text": "P⃗ + T⃗ + N⃗ = 0⃗"
         },
         {
           "id": "c",
-          "text": "Cinq",
+          "text": "P⃗ + T⃗ + R⃗ + N⃗ + f⃗ = 0⃗",
           "misconceptionTag": "phys.equi.reaction-comptee-deux-fois"
         },
         {
           "id": "d",
-          "text": "Trois"
+          "text": "P⃗ + T⃗ + R⃗ = 0⃗"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les forces sont le poids, la tension du fil et la réaction R⃗ du plan. La normale et le frottement sont les composantes de R⃗ : les compter en plus de R⃗ reviendrait à compter deux fois l'action du plan.",
+      "explanation": "Trois forces extérieures agissent : le poids, la tension du fil et la réaction du plan, d'où P⃗ + T⃗ + R⃗ = 0⃗. Comme R⃗ = N⃗ + f⃗, ajouter f⃗ ou N⃗ à R⃗ compte deux fois l'action du plan ; ne garder que N⃗ oublie le frottement.",
       "difficulty": 1
     },
     {
@@ -46,7 +45,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un dictionnaire reste immobile sur un pupitre incliné de 30°. La force de frottement qu'elle subit vaut 6,0 N. ‖g⃗‖ = 10 N·kg⁻¹. Quelle est, en kg, la masse du dictionnaire ?",
+      "prompt": "Un dictionnaire reste immobile sur un pupitre incliné de 30°. La force de frottement qu'il subit vaut 6,0 N. ‖g⃗‖ = 10 N·kg⁻¹. Quelle est, en kg, la masse du dictionnaire ?",
       "answerKey": {
         "value": 1.2,
         "tolerance": 0.02,
@@ -81,27 +80,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un solide immobile sur une table horizontale est tiré horizontalement par F⃗. Un élève écrit quatre égalités. Laquelle est fausse ?",
+      "prompt": "Un carton posé sur le sol est tiré vers la droite par un fil horizontal, sans bouger. On accroche le fil plus haut, sans changer la valeur de la traction ; le carton reste immobile. Que fait le point d'application de la réaction R⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "R⃗ = −(F⃗ + P⃗)"
+          "text": "Il reste sur la verticale de G",
+          "misconceptionTag": "phys.equi.reaction-mal-appliquee"
         },
         {
           "id": "b",
-          "text": "‖f⃗‖ = ‖F⃗‖"
+          "text": "Il s'éloigne de la verticale de G, vers la gauche"
         },
         {
           "id": "c",
-          "text": "‖R⃗‖ = ‖P⃗‖"
+          "text": "Il s'éloigne de la verticale de G, vers la droite"
         },
         {
           "id": "d",
-          "text": "‖N⃗‖ = ‖P⃗‖"
+          "text": "Il quitte le sol et se rapproche de G",
+          "misconceptionTag": "phys.equi.reaction-mal-appliquee"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ici N⃗ compense le poids et f⃗ compense la traction. La réaction entière R⃗ = N⃗ + f⃗ est inclinée : sa valeur √(N² + f²) est plus grande que celle du poids.",
+      "explanation": "La droite de R⃗ passe par I, où le fil coupe la verticale de G, et garde la même inclinaison puisque ‖F⃗‖ et ‖P⃗‖ n'ont pas changé. I étant plus haut, cette droite rencontre le sol plus loin de la verticale de G, du côté de la traction : vers la droite.",
       "difficulty": 2
     },
     {

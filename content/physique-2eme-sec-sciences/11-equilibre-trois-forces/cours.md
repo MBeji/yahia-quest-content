@@ -92,7 +92,7 @@ Une lampe de poids 12 N pend à un fil ; une main la tire de côté avec un seco
 Le premier fil fait 30° avec la verticale. Quelles sont les deux tensions ?
 
 ::: methode
-**Quatre étapes** — 1. Nommer le solide, lister les forces extérieures (contact et distance). 2. Représenter le solide seul avec ces forces. 3. Choisir des axes commodes et écrire les coordonnées de chaque force. 4. Écrire F⃗₁ + F⃗₂ + F⃗₃ = 0⃗ sur chaque axe et résoudre.
+**Quatre étapes** — 1. Nommer le solide, faire le diagramme des interactions et en déduire les forces extérieures (contact et distance). 2. Représenter le solide seul avec ces forces. 3. Choisir des axes commodes et écrire les coordonnées de chaque force. 4. Écrire F⃗₁ + F⃗₂ + F⃗₃ = 0⃗ sur chaque axe et résoudre.
 :::
 
 Une force de valeur F, faisant l'angle α avec un axe, se projette sur cet axe en F × cos α et sur l'axe perpendiculaire en F × sin α, avec un signe selon le sens. Ici les axes sont x′x horizontal vers la droite et y′y vertical **vers le bas**.
@@ -101,7 +101,7 @@ Une force de valeur F, faisant l'angle α avec un axe, se projette sur cet axe e
 <svg viewBox="0 0 340 262"><title>Schéma d'analyse : deux tensions, le poids et les axes</title><path d="M30 135 L301 135" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M310 135 L301 139.3 L301 130.7 Z" fill="#0f172a" stroke="#0f172a" stroke-width="0.5"/><path d="M150 24 L150 241" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M150 250 L145.7 241 L154.3 241 Z" fill="#0f172a" stroke="#0f172a" stroke-width="0.5"/><path d="M94.6 39 L94.6 135" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/><path d="M94.6 39 L150 39" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/><path d="M150 135 L99.1 46.8" fill="none" stroke="#b91c1c" stroke-width="2.6"/><path d="M94.6 39 L102.8 44.6 L95.3 49 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="0.5"/><path d="M150 135 L196.4 135" fill="none" stroke="#b91c1c" stroke-width="2.6"/><path d="M205.4 135 L196.4 139.3 L196.4 130.7 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="0.5"/><path d="M150 135 L150 222" fill="none" stroke="#b91c1c" stroke-width="2.6"/><path d="M150 231 L145.7 222 L154.3 222 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="0.5"/><circle cx="150" cy="135" r="3.2" fill="#0f172a"/><path d="M150 101 A34 34 0 0 0 133 105.6" fill="none" stroke="#0f172a" stroke-width="1.2"/><path d="M71.2 30.6 L81.2 30.6 M78.2 28.1 L81.2 30.6 L78.2 33.1" fill="none" stroke="#b91c1c" stroke-width="1.1"/><path d="M202 112.7 L212.1 112.7 M209.1 110.2 L212.1 112.7 L209.1 115.2" fill="none" stroke="#b91c1c" stroke-width="1.1"/><path d="M161.5 202.7 L171.5 202.7 M168.5 200.2 L171.5 202.7 L168.5 205.2" fill="none" stroke="#b91c1c" stroke-width="1.1"/><g font-size="12" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="318" y="139" fill="#0f172a">x</text><text x="32" y="151" fill="#0f172a">x′</text><text x="162" y="252" fill="#0f172a">y</text><text x="162" y="32" fill="#0f172a">y′</text><text x="139" y="95" fill="#0f172a">α</text><text x="78.6" y="43" fill="#b91c1c" font-size="13">T₁</text><text x="209.4" y="125" fill="#b91c1c" font-size="13">T₂</text><text x="166" y="215" fill="#b91c1c" font-size="13">P</text><text x="138" y="150" fill="#0f172a">O</text></g></svg>
 :::
 
-T⃗₁ va vers la gauche et vers le haut : ses coordonnées sont toutes deux négatives. Le segment pointillé vertical montre que sa projection horizontale est le côté opposé à α.
+T⃗₁ va vers la gauche et vers le haut : ses coordonnées sont toutes deux négatives. Le segment pointillé horizontal est le côté opposé à α : il mesure la projection horizontale, ‖T⃗₁‖ × sin α. Le segment pointillé vertical, parallèle à y′y, mesure ‖T⃗₁‖ × cos α.
 
 ::: exemple Les deux tensions (exercice du manuel)
 ‖P⃗‖ = 12 N, α = 30°. Forces : T⃗₁(−‖T⃗₁‖ sin α ; −‖T⃗₁‖ cos α), T⃗₂(‖T⃗₂‖ ; 0), P⃗(0 ; ‖P⃗‖).
@@ -110,7 +110,7 @@ T⃗₁ va vers la gauche et vers le haut : ses coordonnées sont toutes deux n�
 3. Vérification : T⃗₁ est plus grande que le poids, car elle porte le poids **et** résiste au fil horizontal.
 :::
 
-La notation **tg α** désigne la tangente (touche tan de la calculatrice).
+La notation **tg α** désigne la tangente (touche tan de la calculatrice). Pour retrouver un angle, on emploie les touches sin⁻¹, cos⁻¹ ou tan⁻¹ : tg α = 0,50 donne α ≈ 26,6°.
 
 ::: piege
 **Erreur : échanger sinus et cosinus.** « La force est inclinée, je prends sinus » : réflexe trompeur, tout dépend de l'axe avec lequel l'angle est mesuré. Teste α = 0° : un fil vertical n'a pas de composante horizontale, donc c'est sin α qui va sur l'horizontale.
@@ -170,7 +170,7 @@ Un meuble posé sur un carrelage horizontal est tiré horizontalement, mais ne b
 Le sol n'agit-il que verticalement ?
 
 ::: definition
-**Réaction R⃗** — Les actions d'un support, réparties sur la surface de contact, se remplacent par une force unique R⃗ appliquée en un point de cette surface. Sa composante N⃗ est **normale** (perpendiculaire) à la surface, sa composante f⃗, parallèle, est la **force de frottement** : R⃗ = N⃗ + f⃗. Le frottement s'oppose au glissement.
+**Réaction R⃗** — Les actions d'un support, réparties sur la surface de contact, se remplacent par une force unique R⃗ appliquée en un point de cette surface. Sa composante N⃗ est **normale** (perpendiculaire) à la surface, sa composante f⃗ (notée aussi R⃗_T), parallèle, est la **force de frottement** : R⃗ = N⃗ + f⃗. Le frottement s'oppose au glissement.
 :::
 
 Sans traction, R⃗ = −P⃗ : verticale. Avec une traction F⃗, la condition c) donne R⃗ = −(F⃗ + P⃗) : R⃗ **s'incline du côté opposé à F⃗**. La condition b) impose que sa droite passe par le point I où se coupent la droite de F⃗ et la verticale de G.
@@ -188,7 +188,7 @@ Solide de poids 10 N, tiré avec F = 4 N, immobile.
 3. Angle θ entre R⃗ et la normale : tg θ = 4 / 10, donc θ ≈ 21,8°.
 :::
 
-La même inclinaison place le point d'application : I est à la hauteur h de la traction au-dessus du sol, et le point décalé est à h × tg θ de la verticale de G. Pour h = 8 cm et tg θ = 0,4 : 3,2 cm.
+La même inclinaison place le point d'application : I est à la hauteur h de la traction au-dessus du sol, et le point décalé est à h × tg θ de la verticale de G. Pour h = 8 cm et tg θ = 0,4 : 3,2 cm. Ce point ne peut pas sortir de la surface de contact : si h × tg θ dépasse la distance entre la verticale de G et le bord, l'équilibre est impossible et le solide **bascule**.
 
 ::: piege
 **Erreur : garder R⃗ verticale et égale au poids.** La table « porte » le solide, d'où le réflexe ‖R⃗‖ = ‖P⃗‖. C'est vrai pour N⃗ sur ce sol horizontal avec une traction horizontale ; R⃗ entière est plus grande dès que f⃗ existe.
@@ -218,7 +218,7 @@ Jusqu'où le frottement peut-il suivre ?
 Tant que le solide reste immobile, f⃗ = −F⃗. Mais R⃗ ne peut pas s'incliner au-delà d'une valeur limite.
 
 ::: definition
-**Angle limite θ₀** — Inclinaison maximale de R⃗ par rapport à la normale. La force de frottement maximale vaut ‖f⃗_lim‖ = ‖R⃗‖ × sin θ₀, ce qui s'écrit aussi ‖N⃗‖ × tg θ₀. F⃗_lim est la traction au moment du glissement.
+**Angle limite θ₀** — Inclinaison maximale de R⃗ par rapport à la normale. La force de frottement maximale vaut ‖f⃗_lim‖ = ‖R⃗‖ × sin θ₀. Comme ‖N⃗‖ = ‖R⃗‖ × cos θ₀, elle s'écrit aussi ‖f⃗_lim‖ = ‖N⃗‖ × tg θ₀. F⃗_lim est la traction au moment du glissement.
 :::
 
 θ₀ ne dépend que de la **nature et de l'état** des surfaces : grand si elles sont rugueuses, faible si elles sont lisses, pratiquement nul avec un lubrifiant ou des billes. Pour des surfaces données, ‖f⃗_lim‖ ne dépend **pas de l'aire** de contact, seulement de la force pressante.
@@ -303,7 +303,7 @@ Sans frottement, R⃗ reste **perpendiculaire au plan**, quel que soit α. P⃗ 
 
 En projetant sur la direction du plan : **‖F⃗‖ = ‖P⃗‖ × sin α**. Comme sin α < 1, on a ‖F⃗‖ < ‖P⃗‖ : le plan incliné est une **machine simple**, utilisée pour charger un camion ou tracer une route en lacets. La normale donne ‖R⃗‖ = ‖P⃗‖ × cos α.
 
-Un ressort de raideur k placé le long du plan exerce la tension ‖T⃗‖ = k × x, où x est son allongement (vu en 1ʳᵉ année) : il peut jouer le rôle de F⃗.
+Un ressort de raideur k placé le long du plan exerce la tension ‖T⃗‖ = k × x, où x est son allongement en mètres (loi de Hooke, vue en 1ʳᵉ année avec la notation Δl) : il peut jouer le rôle de F⃗.
 
 ::: exemple Monter une caisse (valeurs d'illustration)
 Caisse de 50 kg, ‖g⃗‖ = 9,8 N·kg⁻¹, rampe de 20°, sans frottement.
@@ -312,7 +312,7 @@ Caisse de 50 kg, ‖g⃗‖ = 9,8 N·kg⁻¹, rampe de 20°, sans frottement.
 3. La force utile est environ le tiers du poids à soulever verticalement.
 :::
 
-Si la force de retenue est **horizontale**, la projection change : sur la direction du plan, ‖F⃗‖ × cos α = ‖P⃗‖ × sin α. Il faut toujours projeter les trois forces.
+Si la force de retenue est **horizontale**, la projection change : sur la direction du plan, ‖F⃗‖ × cos α = ‖P⃗‖ × sin α, et ‖R⃗‖ ne vaut plus ‖P⃗‖ × cos α. Il faut reprendre la projection des trois forces.
 
 ::: piege
 **Erreur : croire que la retenue vaut le poids.** Un objet « pèse » et on croit devoir le tenir avec P entier. Seule la composante du poids le long du plan doit être compensée, le support se charge du reste.
