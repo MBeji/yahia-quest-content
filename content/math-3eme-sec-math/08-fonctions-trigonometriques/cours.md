@@ -236,7 +236,7 @@ La période se vérifie directement : ω(x + 2π/ω) + a = ωx + a + 2π.
 
 ::: exemple Étudier f(x) = cos(2x − π/3) sur une période
 
-1. La période est 2π/2 = π : on étudie f sur [π/6, 7π/6].
+1. Une période est 2π/2 = π : on étudie f sur [π/6, 7π/6].
 2. f′(x) = −2 sin(2x − π/3). Quand x va de π/6 à 2π/3, l'angle 2x − π/3 va de 0 à π : f′ ≤ 0.
 3. f décroît donc de 1 à −1, puis croît de −1 à 1 sur [2π/3, 7π/6].
 
@@ -271,7 +271,7 @@ Pour résoudre f(x) = k avec la courbe, on compte ses points communs avec la dro
 
 ::: exemple Le plus grand rectangle sous un demi-cercle
 
-Un rectangle a un côté sur le diamètre d'un demi-cercle de rayon 1. Un sommet est M(cos θ, sin θ), avec θ ∈ ]0, π/2[.
+Un rectangle a un côté sur le diamètre d'un demi-cercle de centre O et de rayon 1. Dans un repère orthonormé d'origine O, un sommet est M(cos θ, sin θ), avec θ ∈ ]0, π/2[.
 
 1. L'aire vaut S(θ) = 2 cos θ × sin θ.
 2. S′(θ) = 2(cos²θ − sin²θ) = 2(cos θ − sin θ)(cos θ + sin θ).
@@ -290,5 +290,5 @@ Sur quel intervalle suffit-il d'étudier x ↦ cos(3x) ?
 
 ---
 
-La période est 2π/3 et la fonction est paire : [0, π/3] suffit.
+Une période est 2π/3 et la fonction est paire : [0, π/3] suffit.
 :::

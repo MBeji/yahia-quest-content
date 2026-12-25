@@ -169,7 +169,7 @@ Et que fait la courbe à son point de départ, en −3 ?
 > ⚠️ Piège classique : « la limite du taux est infinie, donc la tangente est horizontale ». Une pente qui grandit sans limite donne une demi-droite verticale. La tangente horizontale vient d'un taux qui tend vers 0.
 
 ::: methode
-**Racine d'un trinôme** — Cherche D, puis écris la forme canonique. Pour √(x² − 2x + 10) = √((x − 1)² + 9) : D = ℝ et la droite x = 1 est un axe. L'écart avec |x − 1| tend vers 0 à l'infini (expression conjuguée) : y = x − 1 est asymptote en +∞, y = 1 − x en −∞. Si le trinôme a deux racines, étudie la demi-tangente à chaque bord de D. Si le coefficient de x² est négatif, D est un segment : pas d'asymptote.
+**Racine d'un trinôme** — Cherche D, puis écris la forme canonique. Pour √(x² − 2x + 10) = √((x − 1)² + 9) : D = ℝ et la droite x = 1 est un axe. L'écart avec |x − 1| tend vers 0 à l'infini (expression conjuguée) : y = x − 1 est asymptote en +∞, y = 1 − x en −∞. Si le trinôme a deux racines distinctes, étudie la demi-tangente à chaque bord de D. Si de plus le coefficient de x² est négatif, D est un segment : pas d'asymptote.
 :::
 
 ::: retenir

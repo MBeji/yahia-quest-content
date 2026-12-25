@@ -106,3 +106,17 @@ sa longueur est L(θ) = 1/sin θ + 8/cos θ (en mètres). Calcule la valeur mini
 Les formules des remplacements M2, M4, m5, m6 et m7 ont été vérifiées avec sympy, et la valeur du maximum de M3 aussi. Les
 remplacements n'ont pas été posés sur une copie : relancer les gates et la mesure de clé la plus longue (aucune clé proposée n'est
 strictement la plus longue à la lecture).
+
+## Contre-vérification
+
+**Verdict : CONFORME.** 0 BLOCKER, 0 MAJOR restant ; 3 MINOR trouvés et corrigés par l'auditeur.
+
+- **M1 à M4, m1 à m10** : tous relus sur les fichiers, tous traités. Clés des questions nouvelles ou modifiées refaites (sympy pour les
+  limites et les dérivées) : justes, explications et étiquettes comprises.
+- **m3** : retirer « orthonormé » de l'introduction convient ; l'accroche parle maintenant d'une « pente égale à 1 », vraie dans tout
+  repère. Un seul texte supposait encore des unités égales, l'exemple du rectangle : « Dans un repère orthonormé d'origine O » ajouté.
+- **m4** : juste et honnête. L'encadrement est démontré, avec A, B, C et H définis ; seul le passage à la limite est admis, et c'est dit. Le
+  théorème d'encadrement est ⛔ aux chapitres 3 et 4, donc ne pas le nommer est cohérent.
+- **m2** : il restait deux « La période est » (exemple cos(2x − π/3) et dernier `::: verifie`) ; passés à « Une période est ».
+- **Paire boss Q2 / défi Q3** : conservée, tâches différentes (zéros de f′ ; tableau de variation puis comptage des solutions). Mais même
+  rappel et même réponse, 4. Le défi demande maintenant f(x) = −1, valeur du maximum local en π : solutions π/2, π et 3π/2, réponse 3.
