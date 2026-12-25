@@ -117,3 +117,20 @@ se résout par une seule substitution, faible pour une difficulté 3. Garder la 
 
 Les valeurs numériques des remplacements (M1 Q2, M2, M3, M4, M5, m2) sont calculées par sympy ; les autres à la main. Relancer
 `content:tranche` après pose : la règle de longueur n'a été contrôlée qu'à l'œil sur les nouvelles options.
+
+## Contre-vérification (2026-12-25, fichiers de 18 h 17)
+
+**Verdict : CONFORME.** 0 BLOCKER, 0 MAJOR restant. Contrôle fait sur les fichiers, par l'auditeur qui avait proposé les corrections.
+
+- **MAJOR** : M1 à M5 posés. La décomposition est enseignée dans l'exemple « Étudier f(x) = (x² − x)/(x − 2) » avant d'être demandée
+  (défi Q1). Boss Q6 demande l'ordonnée du centre de symétrie, avec la relation f(2a − x) + f(x) = 2b dans l'explication. La réponse
+  s'obtient aussi en plaçant x = −3 dans 2x − 1, comme dans la figure du cours : chemin admis.
+- **MINOR** : m1 à m11 posés.
+- **Clés** : les 10 questions modifiées (quiz Q3 ; pratique Q1, Q2, Q6 ; boss Q1, Q3, Q6 ; révision Q5 ; défi Q1, Q3) refaites, numériquement ou
+  à la main ; clés et explications justes, aucun distracteur vrai, aucune clé strictement la plus longue.
+- **Figures** : 4 SVG rendues et regardées, 19 à 32 points par branche, écart entre tracé et courbe d'au plus 0,14 px, étiquettes « O »
+  et « y = 2 » bien placées. Le cours passe de 137 à 28 Ko, 01-pratique de 70 à 9 Ko.
+- **Corrigé ici, dans `04-defi.json`** (explications seulement) : Q1 disait encore « la division donne », elle suit maintenant la méthode du
+  cours ; Q3, « cet écart » nommé explicitement.
+- **Gates** : `content:check`, `content:figures:check`, `content:tranche` sortent en 0. `content:qa:strict` est rouge pour une seule erreur,
+  au chapitre 05.

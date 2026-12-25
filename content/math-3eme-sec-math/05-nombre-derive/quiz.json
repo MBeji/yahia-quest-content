@@ -16,7 +16,7 @@
         {
           "id": "a",
           "text": "f(2) = 7 et f′(2) = −4",
-          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+          "misconceptionTag": "math.ana.tangente-sans-decalage"
         },
         {
           "id": "b",
@@ -108,30 +108,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est continue en 1. On a f′_g(1) = 3 (à gauche) et f′_d(1) = −3 (à droite). Que peut-on dire de f en 1 ?",
+      "prompt": "f est continue en 1, avec f′_g(1) = 3 (à gauche) et f′_d(1) = −3 (à droite). Quel raisonnement est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle est dérivable en 1 et f′(1) = 0",
-          "misconceptionTag": "math.ana.derivable-un-seul-cote"
+          "text": "f est continue en 1, donc f est dérivable en 1",
+          "misconceptionTag": "math.ana.continue-donc-derivable"
         },
         {
           "id": "b",
-          "text": "Elle est dérivable en 1 et f′(1) = 3",
+          "text": "f′_g(1) et f′_d(1) existent, donc f est dérivable en 1",
           "misconceptionTag": "math.ana.derivable-un-seul-cote"
         },
         {
           "id": "c",
-          "text": "Elle n'est pas dérivable en 1"
+          "text": "f′_g(1) ≠ f′_d(1), donc f n'est pas dérivable en 1"
         },
         {
           "id": "d",
-          "text": "Elle est dérivable en 1 et f′(1) = −3",
-          "misconceptionTag": "math.ana.derivable-un-seul-cote"
+          "text": "f′_d(1) est négatif, donc f n'est pas dérivable en 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "f est dérivable en 1 seulement si f′_g(1) et f′_d(1) existent et sont égaux. Ici 3 ≠ −3 : f n'est pas dérivable en 1 ✓. Elle reste définie et continue en 1.",
+      "explanation": "f est dérivable en 1 si et seulement si f′_g(1) et f′_d(1) existent et sont égaux. Ici 3 ≠ −3 : f n'est pas dérivable en 1 ✓. La continuité ne suffit pas, et le signe de f′_d(1) ne prouve rien.",
       "difficulty": 2
     },
     {
