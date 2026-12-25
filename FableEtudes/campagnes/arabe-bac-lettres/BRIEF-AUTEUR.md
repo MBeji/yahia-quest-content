@@ -86,3 +86,4 @@ Fichiers, notions, nombre de questions, résultat des commandes, résultat du co
 - L'auteur du passage est nommé dans l'énoncé, et la citation va jusqu'à la phrase qui prouve la clé.
 - Tout terme technique qui fait la clé (type de question, procédé, notion d'un critique) est enseigné dans `cours.md`.
 - Un distracteur nomme un procédé ou une idée que le passage pourrait suggérer ; jamais un procédé dont il ne contient aucune trace.
+- Question d'ordre : les étapes ne s'affichent jamais déjà dans l'ordre de la réponse (clé a, b, c, d interdite).
