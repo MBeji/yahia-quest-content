@@ -32,7 +32,7 @@ Soit f définie sur un intervalle ouvert I et a un réel de I. f est **continue 
 <text x="51" y="90.67" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text>
 <line x1="55" y1="153.33" x2="61" y2="153.33" stroke="#0f172a" stroke-width="1.2"/>
 <text x="51" y="157.33" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
-<text x="310" y="75" text-anchor="end" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">bande |y − 5| &lt; 0,3</text>
+<text x="310" y="107.33" text-anchor="end" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">bande |y − 5| &lt; 0,3</text>
 <text x="208.5" y="213.33" text-anchor="start" font-size="12" font-weight="700" fill="#15803d" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">|x − 2| &lt; 0,1</text>
 <text x="260" y="24" text-anchor="end" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
 </svg>
@@ -99,6 +99,31 @@ par exemple x⁴ − 3x + 2 ? Non : des résultats admis le font une fois pour t
 ::: propriete
 (Théorème admis.) Les fonctions constantes, affines, x ↦ x² et plus généralement les fonctions **polynômes** sont continues en tout réel. x ↦ 1/x est continue en tout réel non nul. x ↦ √x est continue en tout réel strictement positif. Toute fonction **rationnelle** est continue en tout réel où elle est définie.
 :::
+
+::: figure Le tracé de x ↦ 1/x est continu de chaque côté de 0
+<svg viewBox="0 0 320 220">
+<title>La courbe de x ↦ 1/x : deux branches, de part et d'autre de 0</title>
+<line x1="30" y1="110" x2="290" y2="110" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="154.35" y1="205" x2="154.35" y2="15" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="290,110 282,106 282,114" fill="#0f172a"/>
+<polygon points="154.35,15 150.35,23 158.35,23" fill="#0f172a"/>
+<polyline points="41.3,116.88 43.04,116.99 44.78,117.1 46.52,117.22 48.26,117.34 50,117.46 51.74,117.58 53.48,117.72 55.22,117.85 56.96,117.99 58.7,118.14 60.44,118.29 62.18,118.44 63.92,118.61 65.66,118.77 67.4,118.95 69.14,119.13 70.88,119.32 72.62,119.52 74.36,119.73 76.1,119.94 77.84,120.17 79.58,120.41 81.32,120.66 83.06,120.92 84.79,121.19 86.53,121.48 88.27,121.78 90.01,122.1 91.75,122.43 93.49,122.79 95.23,123.16 96.97,123.56 98.71,123.99 100.45,124.44 102.19,124.92 103.93,125.44 105.67,125.99 107.41,126.58 109.15,127.22 110.89,127.91 112.63,128.65 114.37,129.46 116.11,130.35 117.85,131.32 119.59,132.39 121.33,133.57 123.07,134.88 124.81,136.34 126.55,137.99 128.29,139.86 130.02,141.99 131.76,144.46 133.5,147.33 135.24,150.73 136.98,154.81 138.72,159.8 140.46,166.04 142.2,174.07 143.94,184.78 145.68,199.79" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="163.01,20.21 164.75,35.22 166.49,45.93 168.23,53.96 169.97,60.2 171.71,65.19 173.45,69.27 175.19,72.67 176.93,75.54 178.67,78.01 180.41,80.14 182.15,82.01 183.89,83.66 185.63,85.12 187.37,86.43 189.11,87.61 190.85,88.68 192.59,89.65 194.33,90.54 196.07,91.35 197.81,92.09 199.55,92.78 201.29,93.42 203.03,94.01 204.77,94.56 206.5,95.08 208.24,95.56 209.98,96.01 211.72,96.44 213.46,96.84 215.2,97.21 216.94,97.57 218.68,97.9 220.42,98.22 222.16,98.52 223.9,98.81 225.64,99.08 227.38,99.34 229.12,99.59 230.86,99.83 232.6,100.06 234.34,100.27 236.08,100.48 237.82,100.68 239.56,100.87 241.3,101.05 243.04,101.23 244.78,101.39 246.52,101.56 248.26,101.71 250,101.86 251.73,102.01 253.47,102.15 255.21,102.28 256.95,102.42 258.69,102.54 260.43,102.66 262.17,102.78 263.91,102.9 265.65,103.01 267.39,103.12" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="192.03" y1="107" x2="192.03" y2="113" stroke="#0f172a" stroke-width="1.2"/>
+<text x="192.03" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<line x1="116.67" y1="107" x2="116.67" y2="113" stroke="#0f172a" stroke-width="1.2"/>
+<text x="116.67" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
+<line x1="151.35" y1="89.35" x2="157.35" y2="89.35" stroke="#0f172a" stroke-width="1.2"/>
+<text x="147.35" y="93.35" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<line x1="151.35" y1="130.65" x2="157.35" y2="130.65" stroke="#0f172a" stroke-width="1.2"/>
+<text x="161.35" y="134.65" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
+<circle cx="192.03" cy="89.35" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<circle cx="116.67" cy="130.65" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="252.32" y="92.06" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y = 1/x</text>
+</svg>
+:::
+
+En 0, x ↦ 1/x n'est pas définie : ses deux branches correspondent aux x < 0 et aux x > 0.
 
 ::: exemple Justifier la continuité en un réel
 
@@ -202,6 +227,33 @@ Est-elle continue en 3 ?
 ::: propriete
 Soit f définie et **positive** sur un intervalle ouvert I, et a un réel de I. Si f est continue en a, alors √f est continue en a.
 :::
+
+::: figure La courbe de q se trace d'un seul trait autour du point d'abscisse 3
+<svg viewBox="0 0 330 215">
+<title>La courbe de q : elle part du point d'abscisse 1 et passe par le point d'abscisse 3 sans saut</title>
+<line x1="30" y1="169.29" x2="300" y2="169.29" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="46.88" y1="195" x2="46.88" y2="15" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="300,169.29 292,165.29 292,173.29" fill="#0f172a"/>
+<polygon points="46.88,15 42.88,23 50.88,23" fill="#0f172a"/>
+<polyline points="80.62,169.29 81.13,160.22 81.64,156.49 82.14,153.66 82.65,151.28 83.16,149.21 83.66,147.34 84.17,145.64 84.68,144.07 85.18,142.61 85.69,141.23 86.19,139.93 86.7,138.7 87.21,137.52 87.71,136.4 88.22,135.33 88.72,134.29 89.23,133.3 89.74,132.34 90.24,131.42 90.75,130.52" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.75,130.52 93.96,125.43 97.16,121.11 100.37,117.35 103.58,114.02 106.78,111.03 109.99,108.33 113.19,105.86 116.4,103.59 119.61,101.5 122.81,99.56 126.02,97.75 129.23,96.06 132.43,94.48 135.64,93 138.84,91.6 142.05,90.28 145.26,89.03 148.46,87.85 151.67,86.73 154.88,85.66 158.08,84.64 161.29,83.67 164.49,82.75 167.7,81.86 170.91,81.01 174.11,80.2 177.32,79.42 180.53,78.68 183.73,77.96 186.94,77.27 190.14,76.61 193.35,75.97 196.56,75.35 199.76,74.75 202.97,74.18 206.18,73.63 209.38,73.09 212.59,72.57 215.79,72.07 219,71.58 222.21,71.11 225.41,70.66 228.62,70.21 231.83,69.78 235.03,69.37 238.24,68.96 241.44,68.57 244.65,68.19 247.86,67.81 251.06,67.45 254.27,67.1 257.48,66.76 260.68,66.42 263.89,66.1 267.09,65.78 270.3,65.47 273.51,65.17 276.71,64.88 279.92,64.59 283.12,64.31" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80.62" cy="169.29" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<circle cx="148.12" cy="87.97" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<line x1="148.12" y1="169.29" x2="148.12" y2="87.97" stroke="#0f172a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="46.88" y1="87.97" x2="148.12" y2="87.97" stroke="#0f172a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="80.62" y1="166.29" x2="80.62" y2="172.29" stroke="#0f172a" stroke-width="1.2"/>
+<text x="80.62" y="184.29" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<line x1="148.12" y1="166.29" x2="148.12" y2="172.29" stroke="#0f172a" stroke-width="1.2"/>
+<text x="148.12" y="184.29" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
+<line x1="43.88" y1="87.97" x2="49.88" y2="87.97" stroke="#0f172a" stroke-width="1.2"/>
+<text x="39.88" y="91.97" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">q(3)</text>
+<line x1="43.88" y1="40.71" x2="49.88" y2="40.71" stroke="#0f172a" stroke-width="1.2"/>
+<text x="39.88" y="44.71" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<text x="259.5" y="56.54" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_q</text>
+</svg>
+:::
+
+Le point marqué est (3, q(3)) : de part et d'autre, la courbe ne fait aucun saut.
 
 ::: exemple La continuité de q en 3
 
@@ -348,7 +400,7 @@ f est **continue sur ]a ; b[** si elle est continue en tout réel de ]a ; b[. Su
 :::
 
 ::: piege
-**Erreur : exiger les deux côtés aux bornes.** Sur [2 ; 3], la partie entière vaut 2 puis 3 en x = 3 : E n'est pas continue à gauche en 3. Elle est continue sur [2 ; 3[, pas sur [2 ; 3] ; en 2, le seul côté droit suffit.
+**Erreur : exiger les deux côtés aux bornes.** Sur [2 ; 3], la partie entière vaut 2 puis 3 en x = 3 : E n'est pas continue à gauche en 3. Elle est continue sur [2 ; 3[, pas sur [2 ; 3] ; en 2, le seul côté droit suffit. E est continue **sur** [2 ; 3[, et pourtant discontinue **en** 2 : sur [2 ; 3[, on ne regarde pas ce qui se passe avant 2.
 :::
 
 ::: propriete
@@ -425,7 +477,7 @@ L'intervalle vert I est sur l'axe des abscisses ; le segment bleu f(I) rassemble
 :::
 
 ::: methode
-Découpe l'intervalle là où le sens de variation change. Sur un morceau [u ; v] : croissante donne [f(u) ; f(v)], décroissante donne [f(v) ; f(u)]. Réunis. Cas limite : si f est strictement monotone, une borne exclue donne une borne exclue.
+Découpe l'intervalle là où le sens de variation change. Sur un morceau [u ; v] : croissante donne [f(u) ; f(v)], décroissante donne [f(v) ; f(u)]. Réunis. Cas limite : si f est strictement monotone, une borne exclue donne une borne exclue. Sur un intervalle infini, on lit la courbe : x ↦ x² envoie [2 ; +∞[ sur [4 ; +∞[.
 :::
 
 ::: verifie À toi : une fonction décroissante
@@ -473,14 +525,14 @@ A-t-elle pourtant une solution ?
 </svg>
 :::
 
-Le point α est l'abscisse d'un point de C_f de hauteur k = 0.
+α est l'abscisse du point bleu, où C_f coupe l'axe : sa hauteur est k = 0.
 
 ::: exemple Prouver puis approcher la solution
 
 1. f(x) = x³ + x − 1 est un polynôme, continu sur [0 ; 1].
 2. f(0) = −1 et f(1) = 1 : 0 est entre les deux, donc f(x) = 0 a au moins une solution α dans [0 ; 1].
 3. Milieux successifs : f(0,5) < 0 donc α ∈ [0,5 ; 1] ; f(0,75) > 0 donc α ∈ [0,5 ; 0,75].
-4. Balayage : f(0,6) = −0,184 et f(0,7) = 0,043, donc 0,6 est une valeur approchée de α à 0,1 près par défaut.
+4. Balayage : f(0,6) = −0,184 et f(0,7) = 0,043, donc 0,6 < α < 0,7. À 0,1 près, 0,6 est la valeur approchée de α **par défaut**, 0,7 celle **par excès**.
 
 :::
 
