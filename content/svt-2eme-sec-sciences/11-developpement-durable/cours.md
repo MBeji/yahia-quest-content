@@ -2,7 +2,7 @@
 
 > 💡 «Une ressource que l’on prend plus vite qu’elle ne se refait finit par manquer à ceux qui en vivent.»
 
-Le sol, l’eau, les végétaux et les animaux sont les principales ressources naturelles. Leur surexploitation peut dégrader le milieu de façon irréversible. Huit notions : la déforestation, la désertification, la salinisation, la pollution de l’air, la pollution de l’eau, la concentration des polluants dans les chaînes alimentaires, les actions qui protègent, le développement durable.
+Le sol, l’eau, les végétaux et les animaux sont les principales ressources naturelles. Leur surexploitation peut dégrader le milieu de façon irréversible. L’explosion démographique et industrielle accentue cette pression. Huit notions : la déforestation, la désertification, la salinisation, la pollution de l’air, la pollution de l’eau, la concentration des polluants dans les chaînes alimentaires, les actions qui protègent, le développement durable.
 
 ## 🪓 La déforestation
 
@@ -10,7 +10,7 @@ Le sol, l’eau, les végétaux et les animaux sont les principales ressources n
 Que devient le milieu quand les arbres disparaissent ?
 
 ::: definition
-**Déforestation** — destruction de la forêt par l’Homme : coupe du bois, mise en culture, extension des villes.
+**Déforestation** — destruction de la forêt par l’Homme : coupe excessive du bois, mise en culture, extension des villes.
 :::
 
 ::: figure Les stades de dégradation d’une forêt de pin d’Alep (d’après le manuel)
@@ -100,16 +100,16 @@ D’où vient ce sel ?
 
 Une eau **saumâtre** est une eau moyennement salée.
 
-::: figure L’irrigation avec une eau saumâtre, sans drainage
-<svg viewBox="0 0 340 200"><title>Sol irrigué avec une eau saumâtre et non drainé : les sels restent dans la couche superficielle</title><rect x="1" y="1" width="338" height="198" fill="#ffffff"/><rect x="20" y="92" width="300" height="36" rx="0" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><rect x="20" y="128" width="300" height="62" rx="0" fill="#d6a46a" stroke="#0f172a" stroke-width="1.5"/><circle cx="32" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="53" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="74" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="95" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="116" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="137" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="158" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="179" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="200" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="221" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="242" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="263" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="284" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="305" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><line x1="75" y1="30" x2="75.0" y2="82.0" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><path d="M75.0 88.0 L78.5 80.8 L71.5 80.8 Z" fill="#1d4ed8"/><text x="86" y="36" text-anchor="start" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">irrigation à l’eau saumâtre</text><path d="M250 92 C250 70 252 56 262 52 C276 48 282 62 284 72" fill="none" stroke="#854d0e" stroke-width="3"/><path d="M252 70 C238 66 232 74 230 86" fill="none" stroke="#854d0e" stroke-width="3"/><text x="262" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">plante qui se fane</text><text x="150" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">couche superficielle : les sels s’accumulent</text><text x="170" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau non évacuée : pas de drainage</text></svg>
+::: figure L’irrigation avec une eau saumâtre, sans drainage : l’eau s’évapore, le sel reste
+<svg viewBox="0 0 340 200"><title>Sol irrigué avec une eau saumâtre et non drainé : les sels restent dans la couche superficielle</title><rect x="1" y="1" width="338" height="198" fill="#ffffff"/><rect x="20" y="92" width="300" height="36" rx="0" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><rect x="20" y="128" width="300" height="62" rx="0" fill="#d6a46a" stroke="#0f172a" stroke-width="1.5"/><circle cx="32" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="53" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="74" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="95" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="116" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="137" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="158" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="179" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="200" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="221" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="242" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="263" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="284" cy="99" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><circle cx="305" cy="106" r="3.5" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><line x1="75" y1="30" x2="75.0" y2="82.0" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><path d="M75.0 88.0 L78.5 80.8 L71.5 80.8 Z" fill="#1d4ed8"/><text x="20" y="20" text-anchor="start" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">irrigation à l’eau saumâtre</text><path d="M250 92 C250 70 252 56 262 52 C276 48 282 62 284 72" fill="none" stroke="#854d0e" stroke-width="3"/><path d="M252 70 C238 66 232 74 230 86" fill="none" stroke="#854d0e" stroke-width="3"/><line x1="165" y1="90" x2="165" y2="50" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M165 42 L161.5 51 L168.5 51 Z" fill="#0f172a"/><text x="165" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">évaporation</text><text x="262" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">plante qui se fane</text><text x="150" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">couche superficielle : les sels s’accumulent</text><text x="170" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau non évacuée : pas de drainage</text></svg>
 :::
 
-Le sel arrive avec l’eau d’arrosage ; faute d’évacuation, il reste en haut du sol, là où sont les racines.
+Le sel arrive avec l’eau d’arrosage. L’eau s’évapore ou est absorbée par les plantes ; le sel, lui, reste en haut du sol, là où sont les racines.
 
 ::: exemple Expliquer la plante fanée
 
 1. **Cause** : l’eau d’irrigation est saumâtre, donc elle apporte du sel à chaque arrosage.
-2. **Condition** : l’eau n’est pas évacuée (pas de drainage), donc le sel s’accumule en surface.
+2. **Condition** : sans drainage, rien n’emporte ce sel ; l’eau s’évapore et le sel s’accumule en surface, arrosage après arrosage.
 3. **Effet** : la plante subit une **sécheresse physiologique** : tout se passe comme si elle était privée d’eau.
 4. **Conséquence** : les plantes exigeantes en eau disparaissent, ce qui favorise la désertification.
 
@@ -121,16 +121,16 @@ Le sel arrive avec l’eau d’arrosage ; faute d’évacuation, il reste en hau
 
 La basse vallée de la Medjerda, le Cap Bon, la région de Kairouan et les oasis sont touchés. Des terres abandonnées ou mal entretenues se salinisent aussi.
 
-::: verifie À toi : en Tunisie
-Cite deux régions ou milieux où de nouvelles terres salées sont apparues parmi les terres irriguées.
+::: verifie À toi : avec drainage
+Un agriculteur installe un drainage mais garde son eau saumâtre. Que devient le sel ?
 
 ---
 
-Deux parmi la basse vallée de la Medjerda, le Cap Bon, la région de Kairouan et les oasis : ce sont des terres irriguées, donc exposées si l’eau est saumâtre et mal évacuée.
+Une grande partie part avec l’eau évacuée : il s’accumule beaucoup moins en surface.
 :::
 
 ::: retenir
-Eau saumâtre et absence de drainage : les sels montent en surface et les plantes souffrent comme d’une sécheresse.
+Eau saumâtre et absence de drainage : les sels s’accumulent en surface et les plantes souffrent comme d’une sécheresse.
 :::
 
 ## 🌫️ La pollution de l’air
@@ -162,7 +162,7 @@ Chaque courbe suit une ville heure par heure : la hauteur donne la concentration
 
 1. **Analyser** : deux pics, environ 190 ppb vers 8 h et environ 160 ppb vers 20-21 h ; Sfax reste vers 70 ppb au plus.
 2. **Interpréter** : ces heures sont celles d’une forte circulation, et les véhicules rejettent des oxydes d’azote.
-3. **Conclure** : le trafic explique les pics. La limite tunisienne, 350 ppb par heure, n’est pas atteinte sur ce document.
+3. **Conclure** : le trafic explique les pics. La limite tunisienne citée par le manuel, 350 ppb en moyenne sur une heure, n’est pas atteinte sur ce document.
 
 :::
 
@@ -172,12 +172,12 @@ Un autre gaz, l’**ozone nocif** pour la santé, n’a pas la même histoire : 
 **Erreur : confondre les deux ozones.** L’ozone des villes polluées irrite les voies respiratoires. L’ozone présent en faible quantité plus haut dans l’atmosphère, lui, **protège** les êtres vivants contre les rayons ultraviolets.
 :::
 
-::: verifie À toi : les particules fines
-Cite deux origines des particules fines en suspension.
+::: verifie À toi : à 4 h du matin
+Vers 4 h, Bab Saadoun est à environ 23 ppb. Pourquoi si peu ?
 
 ---
 
-Deux parmi les combustions industrielles, les chauffages et l’incinération des déchets : toutes libèrent des particules dans l’air.
+La circulation est très faible la nuit : la principale source d’oxydes d’azote est presque à l’arrêt.
 :::
 
 ::: retenir
@@ -195,7 +195,7 @@ Pourquoi des déchets « naturels » tuent-ils des poissons ?
 | chimiques | nitrates et phosphates (engrais en excès), pesticides, métaux lourds, substances radioactives |
 
 ::: definition
-**Eutrophisation** — après un rejet trop important, l’oxygène devient très faible ; la plupart des animaux et des herbes aquatiques disparaissent au profit d’algues responsables d’odeurs nauséabondes.
+**Eutrophisation** — dégradation d’une eau trop chargée en matière organique ou en engrais (nitrates, phosphates) : l’oxygène devient très faible ; la plupart des animaux et des herbes aquatiques disparaissent au profit d’algues responsables d’odeurs nauséabondes.
 :::
 
 ::: figure Un cours d’eau qui reçoit des eaux usées (allure des courbes, sans graduation)
@@ -213,7 +213,11 @@ La ligne en pointillés verticaux marque le rejet : à cet endroit la courbe de 
 
 :::
 
+Les nitrates et les phosphates nourrissent les algues, qui prolifèrent. Quand elles meurent, les bactéries dégradent aussi cette matière et consomment encore de l’oxygène.
+
 On évalue d’ailleurs la pollution organique en mesurant la quantité d’oxygène qu’il faut aux bactéries pour dégrader cette matière.
+
+Les **nitrates** des engrais atteignent aussi les nappes des régions de forte production agricole et se retrouvent dans l’eau potable. À forte dose, ils provoquent chez le nourrisson une asphyxie et de nombreux troubles.
 
 ::: piege
 **Erreur : « le rejet apporte de la nourriture, donc plus d’oxygène et de poissons ».** La matière organique nourrit surtout des bactéries, qui consomment l’oxygène.
@@ -228,7 +232,7 @@ Le premier : un grand besoin en oxygène signifie qu’il y a beaucoup de matiè
 :::
 
 ::: retenir
-La matière organique rejetée fait proliférer des bactéries qui consomment l’oxygène ; en excès, c’est l’eutrophisation.
+La matière organique rejetée fait proliférer des bactéries qui consomment l’oxygène ; un excès de cette matière ou d’engrais mène à l’eutrophisation.
 :::
 
 ## 🐟 La concentration des polluants dans les chaînes alimentaires
@@ -239,7 +243,7 @@ Un oiseau mangeur de poissons est-il à l’abri ?
 Un **pesticide** sert à détruire des êtres nuisibles aux cultures : insectes, champignons, mauvaises herbes.
 
 ::: propriete
-**Concentration le long de la chaîne** — les pesticides et les métaux, non dégradés par les bactéries, sont de plus en plus concentrés à chaque niveau trophique.
+**Concentration le long de la chaîne** — les pesticides non dégradables et des métaux comme le mercure sont de plus en plus concentrés à chaque niveau trophique.
 :::
 
 ::: figure Taux de pesticides dans une chaîne alimentaire marine
@@ -261,27 +265,27 @@ On lit de bas en haut : chaque flèche va de l’être mangé vers celui qui le 
 **Erreur : « le polluant se dilue en passant d’un animal à l’autre ».** Il n’est pas détruit : il se retrouve plus concentré chez le consommateur. L’Homme, qui mange des poissons, peut être intoxiqué.
 :::
 
-::: verifie À toi : les nitrates
-En région de forte production agricole, où les nitrates peuvent-ils se retrouver, et avec quel risque pour un nourrisson ?
+::: verifie À toi : le premier saut
+Le zooplancton contient 20 fois plus de pesticide que le phytoplancton, alors qu’ils vivent dans la même eau. Pourquoi ?
 
 ---
 
-Dans les nappes puis dans l’eau potable ; à forte dose, ils provoquent chez le nourrisson une asphyxie et de nombreux troubles.
+Le zooplancton mange de grandes quantités de phytoplancton. Le pesticide n’est pas dégradé : celui de chaque repas s’ajoute au précédent.
 :::
 
 ::: retenir
-Un polluant non dégradable se concentre d’un maillon au suivant : le dernier consommateur en reçoit le plus.
+Un polluant non dégradable se concentre d’un maillon au suivant : le dernier consommateur est le plus contaminé.
 :::
 
 ## 🌱 Les actions qui protègent
 
-Vers 1957, entre Gafsa et Sidi Bouzid, il ne restait que quelques gommiers d’une ancienne steppe arborée. Au parc national de Bouhedma, cette steppe a été régénérée.
+En 1957, entre Gafsa et Sidi Bouzid, il ne restait que quelques gommiers d’une ancienne steppe arborée. Au parc national de Bouhedma, cette steppe a été régénérée.
 Que peut faire l’Homme pour réparer et préserver ?
 
 | Action | Effet attendu |
 |---|---|
 | reboisement | flore et faune reconstituées, sol régénéré, moins d’érosion |
-| parcs urbains | la photosynthèse diminue le CO₂ de l’air |
+| parcs urbains | la photosynthèse contribue à diminuer le CO₂ de l’air |
 | fixation des dunes (barrières) | moins d’érosion par le vent, désertification freinée |
 | parcs et réserves naturelles | faune et flore protégées |
 | réglementation de la chasse et de la pêche | espèces moins menacées |
@@ -297,7 +301,7 @@ Dans le bassin d’aération, les bactéries font à l’abri ce qu’elles fera
 ::: exemple Juger une station
 
 1. La station retient d’abord les matières en suspension.
-2. Des bactéries dégradent ensuite la matière organique dans des bassins d’aération.
+2. Des bactéries dégradent ensuite la matière organique dans des bassins d’aération, car ces bactéries ont besoin d’oxygène.
 3. La station montrée par le manuel en élimine environ 80 % : il en reste donc environ 20 %.
 4. **Conclure** : la pollution est fortement atténuée avant le rejet, sans être supprimée.
 
