@@ -109,3 +109,14 @@ Méthode : diff du commit lu en entier, passages corrigés relus avec leur voisi
 misconceptions.json : seuls changent les libellés fr, ar et en de `arabe.tamyiz.bila-mubham`. Aucune clé (`correctOption`) modifiée dans le commit.
 
 Non fait : content:check, lot-lint et prettier n'ont pas été lancés par l'auditeur, pour aucun des deux lots.
+
+# Recontrôle du lot 2 (commit 306ddd91) : 14 points sur 14 corrigés
+07-M1, 07-m2, 08-M1, 08-m2, 08-m3, 09-M1, 10-m1, 13-M2, 13-M3, 13-m4, 13-m5, 13-m6 : conformes. Questions modifiées ou déplacées résolues de nouveau : clés justes, une seule réponse défendable.
+- 13-M1, adaptation « ياء ساكنة » : acceptée, meilleure que mon texte (« ياء » seule aurait donné la نبرة à يَؤُمُّ). Ligne et phrase de بَرِيئَة : cohérentes avec la methode.
+- 10-m2, question passée à la fin de 02-revision, difficulté 2 : acceptée ; clé a, 05-entrainement garde 6 questions de niveau 3.
+- misconceptions.json : seuls changent les trois libellés de `arabe.hamza.sukun-aqwa`.
+- Chapitre 13 relu en entier (cours, résumé, quiz, exercices 01 à 05 ; il n'a pas de mission d'examen) : aucun mot ne contredit la règle. Après une ياء ساكنة, au milieu : هَيْئَة، بَرِيئَة، شَيْئًا ; en fin de mot, sur la ligne : شَيْء، يَجِيءُ، يُضِيءُ.
+
+### 13-m7 mineur nouveau (texte ancien), cours.md, propriete de « حينَ تنتقلُ الهمزةُ »
+La règle y est donnée sans l'exception : appliquée à شَيْء + ًا (02 Q8), elle mène à « شَيْأً ».
+`في الوسطِ ← الحركةُ الأقوى.` → `في الوسطِ ← الحركةُ الأقوى، أو النّبرةُ بعدَ ياءٍ ساكنة.`
