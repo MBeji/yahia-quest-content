@@ -145,8 +145,8 @@ Comment le lire sur une carte ?
 **Carte piézométrique** — représentation d'une nappe par ses courbes isopièzes, avec le relief en courbes de niveau.
 :::
 
-::: formula
-$$ \text{profondeur de la nappe} = \text{altitude du sol} - \text{altitude de la nappe} $$
+::: propriete
+Profondeur de la nappe = altitude du sol − altitude de la nappe.
 :::
 
 ::: figure Carte d'illustration : courbes de niveau brunes, isopièzes bleues (en m), oued en tirets ; les flèches vertes donnent le sens d'écoulement et S est une source
@@ -166,7 +166,7 @@ $$ \text{profondeur de la nappe} = \text{altitude du sol} - \text{altitude de la
 :::
 
 ::: verifie À toi : une profondeur
-En un point, le sol est à 90 m et la nappe à 72 m. Quelle est la profondeur de la nappe ?
+Exemple d'illustration : en un point, le sol est à 90 m et la nappe à 72 m. Quelle est la profondeur de la nappe ?
 
 ---
 
@@ -203,7 +203,7 @@ Près d'un oued, les courbes isopièzes peuvent se plier en V, la pointe vers l'
 :::
 
 ::: verifie À toi : le sens
-L'isopièze 30 passe au nord d'une ferme et l'isopièze 40 au sud. Dans quel sens coule la nappe ?
+Exemple d'illustration : l'isopièze 30 passe au nord d'une ferme et l'isopièze 40 au sud. Dans quel sens coule la nappe ?
 
 ---
 
@@ -236,7 +236,7 @@ Comment prévoir un tel endroit sur la carte ?
 :::
 
 ::: verifie À toi : source ou pas ?
-En P se croisent la courbe de niveau 45 et l'isopièze 45 ; en Q, la courbe 45 et l'isopièze 30. Où y a-t-il une source ?
+Exemple d'illustration : en P se croisent la courbe de niveau 45 et l'isopièze 45 ; en Q, la courbe 45 et l'isopièze 30. Où y a-t-il une source ?
 
 ---
 
