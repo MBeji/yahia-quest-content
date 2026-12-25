@@ -210,7 +210,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
-| philosophie (`philosophie-…` × 5 sections) | ✅ validée R-7 (2026-12-25) | 3/5 | ⏳ 11 sujets 2009-2019 (épreuve commune aux cinq sections) ; missions du ch.03 livrées | ch.01 et 02 et missions des ch.01, 02, 04 et 05, en audit (branche `wip/philosophie-bac`) |
+| philosophie (`philosophie-…` × 5 sections) | ✅ validée R-7 | 5/5 | ✅ 11 sujets 2009-2019 · 43 missions | — (sessions de contrôle et sessions 2020 et suivantes absentes à la source ; corrigés non lus, origine à établir ; paliers `03-revision` du ch.03 et `04-defi` des ch.03 à 05 non écrits) |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie physique) · 66 missions sur 66 | — (annexe p. 5 du contrôle 2016 absente à la source) ; étiquettes d'erreur de filtres, d'ondes et de bobines absentes du registre |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir ; étiquettes d'erreur d'ondes, de Fresnel, d'atome et de radioactivité absentes du registre |
@@ -242,8 +242,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
   `examens-nationaux/bac/`) : mathématiques des sections Sciences de
   l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
   2009-2019 sont déjà transcrits, seule leur partie chimie a ses missions) ; chimie de Sciences
-  expérimentales ; informatique ; technologie ; philosophie (sections scientifiques) ;
-  anglais.
+  expérimentales ; informatique ; technologie ; anglais.
 - **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
   mathématiques de Sciences expérimentales,
   session principale 2015 (PDF illisible à la source).
@@ -253,7 +252,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 - 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
-- Bac : anglais, les 10 chapitres propres à la section Lettres (43-52) ; philosophie des sections scientifiques 2 chapitres sur 5.
+- Bac : anglais, les 10 chapitres propres à la section Lettres (43-52).
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en
@@ -264,9 +263,9 @@ place ne sont pas adossés au manuel page par page)
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
 
-**D. Sujets à rattacher à leur fiche** (étape A5.4, 22 sujets) : français et mathématiques
-(informatique) de 2ᵉ secondaire ; anglais de 3ᵉ secondaire (5 sections) ; anglais, français et
-philosophie du Bac (4 ou 5 sections chacun).
+**D. Sujets à rattacher à leur fiche** (étape A5.4, 18 sujets) : français et mathématiques
+(informatique) de 2ᵉ secondaire ; anglais de 3ᵉ secondaire (5 sections) ; anglais et français
+du Bac (4 ou 5 sections chacun).
 
 **E. Défauts connus à corriger**
 
@@ -322,7 +321,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
 | Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
-| Bac, cinq sections : philosophie (briefs, fragments de lecture, relectures R-7, routage des examens, audits) | `campagnes/philosophie-bac-sections/` |
+| Bac, cinq sections : philosophie (briefs, relectures R-7, routage des examens, audits) | `campagnes/philosophie-bac-sections/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |
