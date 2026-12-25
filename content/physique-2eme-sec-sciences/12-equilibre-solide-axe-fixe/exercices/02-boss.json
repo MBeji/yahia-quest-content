@@ -43,7 +43,7 @@
         {
           "id": "c",
           "text": "750 N",
-          "misconceptionTag": "phys.stat.bras-force-proportion-inversee"
+          "misconceptionTag": "phys.stat.moments-mal-combines"
         },
         {
           "id": "d",
@@ -56,14 +56,30 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Un moteur tourne à vitesse constante. Sur sa poulie de rayon 12 cm, un frein exerce une force tangente de 8,0 N ; les paliers ajoutent un moment résistant de 0,14 N·m. Quel est le moment du couple moteur, en N·m ?",
-      "answerKey": {
-        "value": 1.1,
-        "tolerance": 0.005,
-        "unit": "N·m"
-      },
-      "explanation": "À vitesse constante, la somme des moments est nulle : le moment moteur compense 8,0 × 0,12 = 0,96 N·m et 0,14 N·m, soit 1,10 N·m. On écrit 1,1.",
+      "prompt": "Un moteur tourne à vitesse constante. Sur sa poulie de rayon 12 cm, un frein exerce une force tangente de 8,0 N ; les paliers ajoutent un moment résistant de 0,14 N·m. Quel est le moment du couple moteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus de 1,10 N·m, sinon il s'arrêterait",
+          "misconceptionTag": "phys.stat.condition-moments-crue-suffisante"
+        },
+        {
+          "id": "b",
+          "text": "0,96 N·m, autant que le frein seul",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "1,10 N·m, autant que les résistances"
+        },
+        {
+          "id": "d",
+          "text": "0,82 N·m, frein moins les paliers",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À vitesse constante, la somme des moments est nulle : le moment moteur compense 8,0 × 0,12 = 0,96 N·m et 0,14 N·m, soit 1,10 N·m. Aucun excédent n'est nécessaire pour entretenir la rotation.",
       "difficulty": 3
     },
     {
