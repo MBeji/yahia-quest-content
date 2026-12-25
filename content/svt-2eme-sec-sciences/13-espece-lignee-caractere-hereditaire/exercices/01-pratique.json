@@ -71,33 +71,37 @@
     },
     {
       "type": "multi",
-      "prompt": "Coche les ressemblances sur lesquelles on s'appuie pour réunir des individus dans une même espèce.",
+      "prompt": "Pour réunir des individus dans une même espèce, on compare plusieurs éléments. Coche-les.",
       "options": [
         {
           "id": "a",
-          "text": "Les ressemblances morphologiques"
+          "text": "La forme de leur corps"
         },
         {
           "id": "b",
-          "text": "Les ressemblances biochimiques"
+          "text": "Les molécules qui les constituent"
         },
         {
           "id": "c",
-          "text": "Les ressemblances chromosomiques"
+          "text": "Leurs chromosomes"
         },
         {
           "id": "d",
-          "text": "Les ressemblances comportementales"
+          "text": "Leur comportement"
         },
         {
           "id": "e",
-          "text": "Le voisinage de leurs lieux de vie"
+          "text": "Le lieu où ils vivent"
+        },
+        {
+          "id": "f",
+          "text": "Leur nombre dans ce lieu"
         }
       ],
       "answerKey": {
         "correct": ["a", "b", "c", "d"]
       },
-      "explanation": "Le critère de ressemblance porte sur la forme, la biochimie, les chromosomes et le comportement. Vivre au même endroit ne fait pas partie de ce critère : des espèces très différentes partagent un milieu.",
+      "explanation": "Le critère de ressemblance est morphologique, biochimique, chromosomique et comportemental. Le lieu de vie et le nombre d'individus n'en font pas partie : des espèces très différentes partagent un même milieu.",
       "difficulty": 1
     },
     {
@@ -128,29 +132,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "« Chez la drosophile, les ailes sont longues ou vestigiales (réduites). » Dans cette phrase, qu'est-ce qui est le caractère ?",
+      "prompt": "« Chez le lapin, les poils sont courts, ou longs comme chez l'angora. » Dans cette phrase, qu'est-ce qui est le caractère ?",
       "options": [
         {
           "id": "a",
-          "text": "La longueur des ailes"
+          "text": "La longueur des poils"
         },
         {
           "id": "b",
-          "text": "Les ailes longues",
+          "text": "Les poils courts du lapin",
           "misconceptionTag": "bio.espece.caractere-phenotype-confondus"
         },
         {
           "id": "c",
-          "text": "Les ailes vestigiales",
+          "text": "Les poils longs de l'angora",
           "misconceptionTag": "bio.espece.caractere-phenotype-confondus"
         },
         {
           "id": "d",
-          "text": "L'espèce drosophile"
+          "text": "L'espèce lapin"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le caractère est ce qui varie : la longueur des ailes. « Longues » et « vestigiales » sont ses deux phénotypes.",
+      "explanation": "Le caractère est ce qui varie : la longueur des poils. « Courts » et « longs » sont ses deux phénotypes.",
       "difficulty": 2
     },
     {
@@ -172,12 +176,12 @@
         },
         {
           "id": "d",
-          "text": "Deux plants d'une seule et même variété",
-          "misconceptionTag": "bio.espece.niveaux-caracteres-confondus"
+          "text": "Deux genres d'une seule espèce",
+          "misconceptionTag": "bio.espece.nom-scientifique-mal-lu"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ils se ressemblent assez pour se croiser et leurs descendants sont fertiles : une seule espèce. Leurs caractères distinctifs en font deux variétés, c'est-à-dire deux lignées.",
+      "explanation": "Leurs descendants sont fertiles : c'est une seule espèce. Leurs caractères distinctifs en font deux variétés, c'est-à-dire deux lignées.",
       "difficulty": 2
     }
   ]

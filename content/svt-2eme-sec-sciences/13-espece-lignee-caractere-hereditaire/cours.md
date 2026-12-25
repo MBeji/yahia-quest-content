@@ -18,7 +18,7 @@ L'âne et le cheval sont-ils pour autant de la même espèce ?
 <svg viewBox="0 0 390 104"><title>Deux croisements entre l'âne et le cheval, donnant des hybrides stériles</title><rect x="8" y="8" width="82" height="34" rx="8" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/><text x="49" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">âne ♂</text><text x="101" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">×</text><rect x="112" y="8" width="82" height="34" rx="8" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/><text x="153" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">jument ♀</text><line x1="202" y1="25" x2="242" y2="25" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/><path d="M235.0 28.8 L242 25 L235.0 21.2" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="250" y="8" width="132" height="34" rx="8" fill="#fef3c7" stroke="#0f172a" stroke-width="1.5"/><text x="316" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">mulet : stérile</text><rect x="8" y="58" width="82" height="34" rx="8" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/><text x="49" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">cheval ♂</text><text x="101" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">×</text><rect x="112" y="58" width="82" height="34" rx="8" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/><text x="153" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">ânesse ♀</text><line x1="202" y1="75" x2="242" y2="75" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/><path d="M235.0 78.8 L242 75 L235.0 71.2" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="250" y="58" width="132" height="34" rx="8" fill="#fef3c7" stroke="#0f172a" stroke-width="1.5"/><text x="316" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">bardot : stérile</text></svg>
 :::
 
-Sur le schéma, chaque croisement donne un petit, mais aucun de ces petits ne peut avoir de descendants.
+Sur le schéma, chaque croisement donne un petit, mais ces petits sont stériles.
 
 ::: exemple L'âne et le cheval
 
@@ -33,7 +33,7 @@ Sur le schéma, chaque croisement donne un petit, mais aucun de ces petits ne pe
 :::
 
 ::: propriete
-L'interfécondité est le critère **déterminant**. La ressemblance aide, mais deux individus très ressemblants peuvent appartenir à deux espèces. Deux espèces différentes ne sont pas interfécondes ou, si elles sont très proches, donnent des hybrides stériles.
+L'interfécondité est le critère **déterminant**. La ressemblance aide, mais deux individus très ressemblants peuvent appartenir à deux espèces. **En général**, deux espèces différentes ne sont pas interfécondes ; si elles sont très proches, elles peuvent donner des hybrides, le plus souvent stériles. Ce critère ne s'applique qu'aux êtres vivants à reproduction sexuée.
 :::
 
 ::: verifie Deux poissons qui se ressemblent
@@ -61,7 +61,7 @@ Comment désigner une espèce de la même façon partout ?
 <svg viewBox="0 0 360 118"><title>Le nom scientifique Citrus limon : le genre puis l'espèce</title><rect x="60" y="10" width="240" height="40" rx="8" fill="#dcfce7" stroke="#0f172a" stroke-width="1.5"/><text x="128" y="37" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Citrus</text><text x="232" y="37" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">limon</text><line x1="128" y1="50" x2="110" y2="78" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/><line x1="232" y1="50" x2="250" y2="78" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/><rect x="40" y="80" width="140" height="30" rx="8" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/><text x="110" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">genre</text><rect x="200" y="80" width="100" height="30" rx="8" fill="#fef3c7" stroke="#0f172a" stroke-width="1.5"/><text x="250" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">espèce</text></svg>
 :::
 
-Le schéma montre que « Citrus » est partagé par les agrumes voisins, tandis que « limon » désigne le citronnier.
+Le schéma montre que « Citrus » est partagé par les agrumes voisins, tandis que « limon » précise de quelle espèce de Citrus il s'agit.
 
 ::: exemple Les agrumes et les chênes
 
@@ -76,15 +76,15 @@ Le schéma montre que « Citrus » est partagé par les agrumes voisins, tandis 
 :::
 
 ::: methode
-Lis d'abord le premier mot (genre), puis le second (espèce). Même premier mot : espèces voisines ; premiers mots différents : genres différents.
+Lis d'abord le premier mot (genre), puis le second (espèce). Même premier mot : espèces voisines ; premiers mots différents : genres différents. Deux mots identiques : même espèce.
 :::
 
 ::: verifie Chêne liège et chêne vert
-Le mot « chêne » est commun aux deux. Que suffit-il de dire du genre et de l'espèce ?
+Le chêne liège se nomme Quercus suber et le chêne vert Quercus ilex. Sont-ils du même genre ? De la même espèce ?
 
 ---
 
-Ils appartiennent au genre Quercus, mais ce sont deux espèces différentes de chêne.
+Même genre, car le premier mot, Quercus, est commun. Deux espèces, car les seconds mots, suber et ilex, diffèrent.
 :::
 
 ::: retenir
@@ -101,7 +101,7 @@ Que sont ces groupes à l'intérieur d'une espèce ?
 :::
 
 ::: figure Une seule espèce, trois lignées (races) ovines
-<svg viewBox="0 0 390 178"><title>Une espèce, le mouton, qui comprend trois races élevées en Tunisie</title><rect x="6" y="8" width="378" height="164" rx="14" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/><text x="195" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">espèce : mouton</text><ellipse cx="76" cy="92" rx="34" ry="23" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="40" cy="74" r="13" fill="#1f2937" stroke="#0f172a" stroke-width="1.8"/><line x1="58" y1="113" x2="58" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="94" y1="113" x2="94" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><ellipse cx="206" cy="92" rx="34" ry="23" fill="#475569" stroke="#0f172a" stroke-width="1.8"/><circle cx="170" cy="74" r="13" fill="#475569" stroke="#0f172a" stroke-width="1.8"/><line x1="188" y1="113" x2="188" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="224" y1="113" x2="224" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><ellipse cx="326" cy="92" rx="34" ry="23" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="290" cy="74" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><line x1="308" y1="113" x2="308" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="344" y1="113" x2="344" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><text x="70" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Barbarine</text><text x="200" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Noire de Thibar</text><text x="326" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Sicilo-sarde</text></svg>
+<svg viewBox="0 0 390 178"><title>Une espèce, le mouton, qui comprend trois races élevées en Tunisie</title><rect x="6" y="8" width="378" height="164" rx="14" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/><text x="195" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">espèce : mouton</text><ellipse cx="76" cy="92" rx="34" ry="23" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="40" cy="74" r="13" fill="#1f2937" stroke="#0f172a" stroke-width="1.8"/><line x1="58" y1="113" x2="58" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="94" y1="113" x2="94" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><ellipse cx="206" cy="92" rx="34" ry="23" fill="#1f2937" stroke="#0f172a" stroke-width="1.8"/><circle cx="170" cy="74" r="13" fill="#1f2937" stroke="#0f172a" stroke-width="1.8"/><line x1="188" y1="113" x2="188" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="224" y1="113" x2="224" y2="132" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><ellipse cx="326" cy="92" rx="34" ry="23" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><circle cx="290" cy="74" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/><line x1="308" y1="113" x2="308" y2="142" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><line x1="344" y1="113" x2="344" y2="142" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><text x="70" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Barbarine</text><text x="200" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Noire de Thibar</text><text x="326" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Sicilo-sarde</text></svg>
 :::
 
 Les trois animaux du schéma sont dans le même cadre : ils sont de la même espèce, avec des caractères qui les séparent en races.
@@ -114,7 +114,7 @@ Les trois animaux du schéma sont dans le même cadre : ils sont de la même esp
 
 ::: exemple Que disent ces données ?
 
-1. Analyser : les trois groupes sont des moutons, mais diffèrent par la couleur, les pattes et d'autres aptitudes.
+1. Analyser : les trois groupes sont des moutons, mais diffèrent par la couleur, la longueur des pattes ou certaines aptitudes.
 2. Interpréter : des caractères communs à chaque groupe le distinguent des autres à l'intérieur de la même espèce.
 3. Conclure : ce sont des races, donc des lignées. Il en va de même pour les tomates Jalta et Carmello, deux variétés qui diffèrent notamment par le calibre et le poids du fruit.
 
@@ -125,7 +125,7 @@ Les trois animaux du schéma sont dans le même cadre : ils sont de la même esp
 :::
 
 ::: propriete
-Une espèce comprend souvent plusieurs lignées. Pour l'espèce humaine, la science juge **non valide** le concept de « races humaines » : deux personnes de même couleur de peau peuvent avoir des différences génétiques et moléculaires importantes, et deux personnes de couleurs différentes des ressemblances plus grandes.
+Une espèce comprend souvent plusieurs lignées. Pour l'espèce humaine, la science juge **non valide** le concept de « races humaines » : deux personnes de même couleur de peau peuvent différer davantage, sur le plan génétique et moléculaire, que deux personnes de couleurs différentes. Tous les humains forment une seule espèce.
 :::
 
 ::: verifie Jalta et Carmello
@@ -143,10 +143,10 @@ La lignée (race, variété, souche) est un sous-ensemble d'une espèce, défini
 ## 🧩 Trois types de caractères
 
 Un chien sloughi aboie comme les autres chiens, a l'allure de sa race, et se reconnaît pourtant parmi ses frères.
-D'où viennent ces trois sortes de ressemblances et de différences ?
+Comment classer ces ressemblances et ces différences ?
 
 ::: definition
-**Caractères spécifiques** — propres à l'espèce. **Caractères de lignée** — propres à la lignée. **Caractères individuels** — ils distinguent un individu des autres individus de son espèce et de sa lignée (masse, taille, couleur…).
+**Caractères spécifiques** — communs à tous les individus de l'espèce. **Caractères de lignée** — propres à la lignée. **Caractères individuels** — ils distinguent un individu des autres individus de son espèce et de sa lignée (masse, taille, couleur…).
 :::
 
 ::: figure Le même chien porte les trois types de caractères
@@ -157,7 +157,7 @@ Du bandeau large au bandeau étroit, on passe des caractères de tous les chiens
 
 ::: exemple Décrire un sloughi
 
-1. Espèce : il présente tout ce qui caractérise le chien, comme les autres chiens.
+1. Espèce : son flair, ses crocs et ses chromosomes sont ceux de tous les chiens.
 2. Lignée : la forme de sa tête et de son corps sont celles des sloughis, qui le séparent des autres races.
 3. Individu : sa couleur et la longueur de ses pattes, de sa queue et de ses oreilles le distinguent des autres sloughis.
 
@@ -168,7 +168,7 @@ Du bandeau large au bandeau étroit, on passe des caractères de tous les chiens
 :::
 
 ::: methode
-Pour classer un caractère, cherche le plus petit groupe où il est partagé : l'espèce, la lignée ou un seul individu.
+Pour classer un caractère, cherche le **plus grand** groupe dont tous les membres le portent : toute l'espèce (caractère spécifique), toute la lignée seulement (caractère de lignée), un seul individu (caractère individuel).
 :::
 
 ::: verifie Un olivier
@@ -211,7 +211,7 @@ Pourquoi le changement ne passe-t-il pas aux petits ?
 :::
 
 ::: propriete
-Certains caractères héréditaires sont observables (couleur, forme, taille) ; d'autres se déterminent par des analyses (groupes sanguins, présence d'une enzyme). Un caractère héréditaire ne se retrouve pas forcément chez chaque descendant, et la ressemblance avec un parent ne prouve pas seule l'hérédité.
+Certains caractères héréditaires sont observables (couleur des yeux, forme des lobes des oreilles, taille) ; d'autres se déterminent par des analyses (groupes sanguins, présence d'une enzyme). Un caractère héréditaire ne se retrouve pas forcément chez chaque descendant, et la ressemblance avec un parent ne prouve pas seule l'hérédité.
 :::
 
 ::: verifie Le bronzage
@@ -280,7 +280,7 @@ Le phénotype est la forme d'expression d'un caractère héréditaire.
 Certaines bactéries E. coli (le colibacille) se développent en présence d'un antibiotique, l'ampicilline ; d'autres non.
 Comment reconnaître le phénotype d'une souche ?
 
-On ensemence deux souches sur deux boîtes : la souche 1 en secteur A, la souche 2 en secteur B. M1 est un milieu nutritif sans antibiotique, M2 le même avec ampicilline. Chaque point dessine une colonie.
+On ensemence (on dépose) deux souches sur deux boîtes : la souche 1 en secteur A, la souche 2 en secteur B. M1 est un milieu nutritif sans antibiotique, M2 le même avec ampicilline. Chaque point dessine une colonie, un amas de bactéries visible à l'œil nu.
 
 ::: definition
 **Milieu témoin** — milieu sans le produit testé ; il vérifie que les bactéries sont vivantes et capables de pousser.
@@ -297,7 +297,7 @@ Le secteur B porte des colonies sur M1 mais n'en porte aucune sur M2.
 1. Analyser : les deux souches poussent sur M1 ; sur M2, seule la souche 1 (secteur A) pousse.
 2. Interpréter : M1 montre que les deux sont vivantes, donc l'absence en M2 vient de l'antibiotique.
 3. Conclure : la souche 1 est **résistante**, la souche 2 est **sensible** à l'ampicilline.
-4. Vérifier l'hérédité : repiquer plusieurs fois la souche 1 sans antibiotique, puis sur M2. Ses descendantes y poussent encore : la résistance est transmise.
+4. Vérifier l'hérédité : repiquer (reporter sur un milieu neuf) plusieurs fois la souche 1 sans antibiotique, puis sur M2. Ses descendantes y poussent encore : la résistance est transmise.
 
 :::
 
@@ -338,7 +338,7 @@ Dans chaque colonne du schéma, les flèches descendent de l'hémoglobine à l'h
 
 ::: exemple L'hémoglobine et la drépanocytose
 
-1. Moléculaire : la synthèse de l'hémoglobine est héréditaire. L'hémoglobine normale HbA reste dissoute ; l'hémoglobine HbS peut se lier en fibres rigides, notamment quand le dioxygène manque.
+1. Moléculaire : le type d'hémoglobine fabriqué est héréditaire. L'hémoglobine normale HbA reste dissoute ; l'hémoglobine HbS peut se lier en fibres rigides, notamment quand le dioxygène manque.
 2. Cellulaire : les hématies, normalement biconcaves, deviennent falciformes (en faucille), rigides, et circulent mal.
 3. Macroscopique : la personne peut souffrir d'une gêne respiratoire et avoir du mal à fournir un effort. La drépanocytose est une maladie héréditaire.
 
@@ -349,15 +349,15 @@ Dans chaque colonne du schéma, les flèches descendent de l'hémoglobine à l'h
 :::
 
 ::: propriete
-L'hémoglobine HbS n'est pas incapable de fixer le dioxygène : c'est surtout la forme rigide des hématies qui gêne leur circulation, et donc le transport des gaz.
+L'hémoglobine HbS fixe le dioxygène ; c'est surtout la forme rigide des hématies qui gêne leur circulation, et donc le transport des gaz.
 :::
 
-::: verifie Trois constats
-Classe : « hématies en faucille », « gêne à l'effort », « hémoglobine HbS ».
+::: verifie Une hémoglobine normale
+Une personne ne fabrique que de l'hémoglobine HbA. Quelle forme attendre pour ses hématies, et pourquoi ?
 
 ---
 
-HbS est moléculaire, les hématies en faucille cellulaires, la gêne à l'effort macroscopique ; c'est aussi l'ordre de la cause vers l'effet.
+Une forme biconcave : HbA reste dissoute et ne forme pas de fibres. Le niveau moléculaire conditionne le niveau cellulaire.
 :::
 
 ::: retenir
