@@ -6,23 +6,23 @@
       "options": [
         {
           "id": "a",
-          "text": "[0, 3]"
+          "text": "[0 ; 3]"
         },
         {
           "id": "b",
-          "text": "[2, 5]"
+          "text": "[2 ; 5]"
         },
         {
           "id": "c",
-          "text": "[−1, 2]"
+          "text": "[−1 ; 2]"
         },
         {
           "id": "d",
-          "text": "[1, 4]"
+          "text": "[1 ; 4]"
         }
       ],
       "correctOption": "b",
-      "explanation": "f(x) = (x − 2)² − 4 : f décroît sur ]−∞, 2] puis croît sur [2, +∞[. La restriction à [2, 5] est donc croissante ✓. Chacun des autres intervalles contient des réels situés avant 2, où f décroît.",
+      "explanation": "f(x) = (x − 2)² − 4 : f décroît sur ]−∞ ; 2] puis croît sur [2 ; +∞[. La restriction à [2 ; 5] est donc croissante ✓. Chacun des autres intervalles contient des réels situés avant 2, où f décroît.",
       "difficulty": 1
     },
     {
@@ -51,28 +51,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "f est croissante sur [0, 2] et décroissante sur [2, 5]. Que peut-on dire de −f ?",
+      "prompt": "f est définie sur [0 ; 5], croissante sur [0 ; 2] et décroissante sur [2 ; 5]. Que peut-on dire de −f ?",
       "options": [
         {
           "id": "a",
-          "text": "croissante puis décroissante",
+          "text": "croissante sur [0 ; 2], décroissante sur [2 ; 5]",
           "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         },
         {
           "id": "b",
-          "text": "décroissante puis décroissante"
+          "text": "croissante sur [−5 ; −2], décroissante sur [−2 ; 0]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         },
         {
           "id": "c",
-          "text": "décroissante puis croissante"
+          "text": "décroissante sur [0 ; 2], croissante sur [2 ; 5]"
         },
         {
           "id": "d",
-          "text": "croissante puis croissante"
+          "text": "décroissante sur [−5 ; −2], croissante sur [−2 ; 0]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         }
       ],
       "correctOption": "c",
-      "explanation": "Prendre l'opposé de chaque image renverse l'ordre : −f est décroissante sur [0, 2] puis croissante sur [2, 5] ✓. Sa courbe est symétrique de C_f par rapport à l'axe des abscisses.",
+      "explanation": "Prendre l'opposé de chaque image renverse l'ordre : −f est décroissante sur [0 ; 2] puis croissante sur [2 ; 5] ✓. Les abscisses ne changent pas : −f reste définie sur [0 ; 5]. Sa courbe est symétrique de C_f par rapport à l'axe des abscisses.",
       "difficulty": 1
     },
     {
@@ -101,51 +103,52 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur ]0, +∞[, laquelle de ces fonctions est décroissante comme somme de deux fonctions décroissantes ?",
+      "prompt": "f et g sont croissantes sur ℝ. Laquelle de ces fonctions est à coup sûr croissante sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "x ↦ 1/x − √x"
+          "text": "f + g"
         },
         {
           "id": "b",
-          "text": "x ↦ 1/x + √x"
+          "text": "f − g"
         },
         {
           "id": "c",
-          "text": "x ↦ x² − x"
+          "text": "fg"
         },
         {
           "id": "d",
-          "text": "x ↦ √x − x"
+          "text": "|f|",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         }
       ],
       "correctOption": "a",
-      "explanation": "x ↦ 1/x est décroissante sur ]0, +∞[ et x ↦ −√x aussi (opposée d'une croissante) : leur somme 1/x − √x est décroissante ✓. Les autres écritures ajoutent une croissante et une décroissante, ce que la règle ne permet pas de conclure.",
+      "explanation": "On ajoute membre à membre deux inégalités de même sens : f + g est croissante ✓. Avec f(x) = x et g(x) = 2x, f − g vaut −x, fg vaut 2x² et |f| vaut |x| : aucune des trois n'est croissante sur ℝ.",
       "difficulty": 2
     },
     {
-      "prompt": "Laquelle de ces fonctions, définies sur ℝ, est impaire ?",
+      "prompt": "Laquelle de ces fonctions est impaire ?",
       "options": [
         {
           "id": "a",
-          "text": "x ↦ x² − x"
+          "text": "x ↦ x² − x sur ℝ"
         },
         {
           "id": "b",
-          "text": "x ↦ x³ − x"
+          "text": "x ↦ x³ − x sur ℝ"
         },
         {
           "id": "c",
-          "text": "x ↦ x³ − 1"
+          "text": "x ↦ x³ sur [−1 ; 2]"
         },
         {
           "id": "d",
-          "text": "x ↦ |x| + x"
+          "text": "x ↦ |x| + x sur ℝ"
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour f(x) = x³ − x, f(−x) = −x³ + x = −f(x) : f est impaire ✓. Pour les autres écritures, remplacer x par −x ne donne ni l'image ni son opposé, comme on le voit en x = 1 et x = −1.",
+      "explanation": "Pour f(x) = x³ − x, f(−x) = −x³ + x = −f(x) pour tout réel x : f est impaire ✓. Sur [−1 ; 2], x ↦ x³ ne l'est pas : 2 est dans l'ensemble de définition, −2 n'y est pas. Pour les deux autres, les images de 1 et de −1 ne sont pas opposées.",
       "difficulty": 2
     }
   ]

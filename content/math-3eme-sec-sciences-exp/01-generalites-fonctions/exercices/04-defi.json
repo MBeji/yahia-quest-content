@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "f est paire sur ℝ, croissante sur [0, +∞[, avec f(0) = −1, et f(x) ≤ 5 pour tout x. Sélectionne toutes les affirmations vraies.",
+      "prompt": "f est paire sur ℝ, croissante sur [0 ; +∞[, avec f(0) = −1, et f(x) ≤ 5 pour tout x. Sélectionne toutes les affirmations que l'on peut déduire à coup sûr.",
       "options": [
         {
           "id": "a",
-          "text": "f est décroissante sur ]−∞, 0]"
+          "text": "f est décroissante sur ]−∞ ; 0]"
         },
         {
           "id": "b",
@@ -34,7 +34,7 @@
       "answerKey": {
         "correct": ["a", "b", "d"]
       },
-      "explanation": "La symétrie par rapport à l'axe des ordonnées renverse le sens : f est décroissante sur ]−∞, 0] et son minimum est f(0) = −1. Avec −1 ≤ f(x) ≤ 5, f est bornée. En revanche 5 n'est qu'un majorant : rien ne dit qu'il est atteint. Enfin f(0) ≠ 0 interdit que f soit impaire.",
+      "explanation": "La symétrie par rapport à l'axe des ordonnées renverse le sens : f est décroissante sur ]−∞ ; 0] et son minimum est f(0) = −1. Avec −1 ≤ f(x) ≤ 5, f est bornée. En revanche 5 n'est qu'un majorant : rien ne dit qu'il est atteint. Enfin f(0) ≠ 0 interdit que f soit impaire.",
       "difficulty": 2
     },
     {
@@ -42,25 +42,25 @@
       "options": [
         {
           "id": "a",
-          "text": "]−∞, 0] et [2, 4]",
+          "text": "]−∞ ; 0] et [2 ; 4]",
           "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         },
         {
           "id": "b",
-          "text": "]−∞, 2] et [4, +∞["
+          "text": "]−∞ ; 2] et [4 ; +∞["
         },
         {
           "id": "c",
-          "text": "[0, 2] et [4, +∞["
+          "text": "[0 ; 2] et [4 ; +∞["
         },
         {
           "id": "d",
-          "text": "[2, 4] et [4, +∞[",
+          "text": "[2 ; 4] et [4 ; +∞[",
           "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
         }
       ],
       "correctOption": "c",
-      "explanation": "f s'annule en 0 et 4, et f est décroissante puis croissante, de sommet en 2. |f| = −f sur [0, 4] : le sens y est renversé, donc |f| croît sur [0, 2]. Sur [4, +∞[, |f| = f croît. D'où [0, 2] et [4, +∞[ ✓.",
+      "explanation": "f s'annule en 0 et 4, et f est décroissante puis croissante, de sommet en 2. |f| = −f sur [0 ; 4] : le sens y est renversé, donc |f| croît sur [0 ; 2]. Sur [4 ; +∞[, |f| = f croît. D'où [0 ; 2] et [4 ; +∞[ ✓.",
       "difficulty": 2
     },
     {
@@ -72,8 +72,7 @@
         },
         {
           "id": "b",
-          "text": "f + g est majorée par 4",
-          "misconceptionTag": "math.fn.majorant-confondu-avec-extremum"
+          "text": "f + g est majorée par 4"
         },
         {
           "id": "c",
@@ -81,7 +80,7 @@
         },
         {
           "id": "d",
-          "text": "f × g est majorée par 3"
+          "text": "fg est majorée par 3"
         }
       ],
       "correctOption": "a",
@@ -109,7 +108,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "g est paire. Sur [0, +∞[, g(x) = x² − 6x = (x − 3)² − 9 : minimum −9 en 3. Par symétrie, la même valeur est atteinte en −3 ✓. En 0, g vaut 0, qui n'est pas la plus petite valeur.",
+      "explanation": "g est paire. Sur [0 ; +∞[, g(x) = x² − 6x = (x − 3)² − 9 : minimum −9 en 3. Par symétrie, la même valeur est atteinte en −3 ✓. En 0, g vaut 0, qui n'est pas la plus petite valeur.",
       "difficulty": 3
     },
     {

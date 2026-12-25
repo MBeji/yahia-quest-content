@@ -10,7 +10,7 @@ Un écran affiche une courbe, sans formule.
 Représente-t-elle une fonction, et pour quels x ? À l'inverse, on te donne f(x) = √(6 − 2x)/(x + 1) sans courbe : pour quels x ce nombre existe-t-il ?
 
 ::: definition
-L'**ensemble de définition** de f est l'ensemble des réels x pour lesquels f(x) existe. Sa **représentation graphique** C_f est l'ensemble des points M(x, f(x)) lorsque x le parcourt.
+L'**ensemble de définition** de f est l'ensemble des réels x pour lesquels f(x) existe. Sa **représentation graphique** C_f est l'ensemble des points M(x ; f(x)) lorsque x le parcourt.
 :::
 
 ::: figure Une verticale coupe la courbe d'une fonction en un point au plus
@@ -23,7 +23,7 @@ L'**ensemble de définition** de f est l'ensemble des réels x pour lesquels f(x
 <line x1="79" y1="113" x2="79" y2="107" stroke="#0f172a" stroke-width="1.2"/>
 <text x="79" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
 <line x1="111" y1="113" x2="111" y2="107" stroke="#0f172a" stroke-width="1.2"/>
-<text x="111" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="119" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <line x1="143" y1="113" x2="143" y2="107" stroke="#0f172a" stroke-width="1.2"/>
 <text x="143" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <polyline points="47,110 47.64,105.47 48.28,103.6 48.92,102.16 49.56,100.95 50.2,99.88 50.84,98.91 51.48,98.03 52.12,97.2 52.76,96.42 53.4,95.69 54.04,94.99 54.68,94.32 55.32,93.68 55.96,93.07 56.6,92.47 57.24,91.9 57.88,91.34 58.52,90.8 59.16,90.27 59.8,89.76 60.44,89.26 61.08,88.77 61.72,88.3 62.36,87.83 63,87.37 63.64,86.92 64.28,86.48 64.92,86.05 65.56,85.63 66.2,85.21 66.84,84.8 67.48,84.4 68.12,84 68.76,83.61 69.4,83.23 70.04,82.85 70.68,82.47 71.32,82.1 71.96,81.74 72.6,81.38 73.24,81.02 73.88,80.67 74.52,80.32 75.16,79.98 75.8,79.64 76.44,79.31 77.08,78.97 77.72,78.65 78.36,78.32 79,78 79.64,77.68 80.28,77.37 80.92,77.05 81.56,76.74 82.2,76.44 82.84,76.13 83.48,75.83 84.12,75.53 84.76,75.24 85.4,74.95 86.04,74.65 86.68,74.37 87.32,74.08 87.96,73.8 88.6,73.51 89.24,73.23 89.88,72.96 90.52,72.68 91.16,72.41 91.8,72.14 92.44,71.87 93.08,71.6 93.72,71.33 94.36,71.07 95,70.81 95.64,70.55 96.28,70.29 96.92,70.03 97.56,69.78 98.2,69.52 98.84,69.27 99.48,69.02 100.12,68.77 100.76,68.52 101.4,68.28 102.04,68.03 102.68,67.79 103.32,67.55 103.96,67.31 104.6,67.07 105.24,66.83 105.88,66.59 106.52,66.36 107.16,66.12 107.8,65.89 108.44,65.66 109.08,65.43 109.72,65.2 110.36,64.97 111,64.75 111.64,64.52 112.28,64.29 112.92,64.07 113.56,63.85 114.2,63.63 114.84,63.41 115.48,63.19 116.12,62.97 116.76,62.75 117.4,62.54 118.04,62.32 118.68,62.11 119.32,61.89 119.96,61.68 120.6,61.47 121.24,61.26 121.88,61.05 122.52,60.84 123.16,60.63 123.8,60.43 124.44,60.22 125.08,60.01 125.72,59.81 126.36,59.61 127,59.4 127.64,59.2 128.28,59 128.92,58.8 129.56,58.6 130.2,58.4 130.84,58.2 131.48,58.01 132.12,57.81 132.76,57.61 133.4,57.42 134.04,57.22 134.68,57.03 135.32,56.84 135.96,56.65 136.6,56.45 137.24,56.26 137.88,56.07 138.52,55.88 139.16,55.69 139.8,55.51 140.44,55.32 141.08,55.13 141.72,54.95 142.36,54.76 143,54.57 143.64,54.39 144.28,54.21 144.92,54.02 145.56,53.84 146.2,53.66 146.84,53.48 147.48,53.3 148.12,53.12 148.76,52.94 149.4,52.76 150.04,52.58 150.68,52.4 151.32,52.22 151.96,52.05 152.6,51.87 153.24,51.69 153.88,51.52 154.52,51.34 155.16,51.17 155.8,50.99 156.44,50.82 157.08,50.65 157.72,50.48 158.36,50.3 159,50.13 159.64,49.96 160.28,49.79 160.92,49.62 161.56,49.45 162.2,49.28 162.84,49.12 163.48,48.95 164.12,48.78 164.76,48.61 165.4,48.45 166.04,48.28 166.68,48.11 167.32,47.95 167.96,47.78 168.6,47.62 169.24,47.46 169.88,47.29 170.52,47.13 171.16,46.97 171.8,46.81 172.44,46.64 173.08,46.48 173.72,46.32 174.36,46.16 175,46" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -38,7 +38,7 @@ L'**ensemble de définition** de f est l'ensemble des réels x pour lesquels f(x
 <line x1="264" y1="113" x2="264" y2="107" stroke="#0f172a" stroke-width="1.2"/>
 <text x="264" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
 <line x1="296" y1="113" x2="296" y2="107" stroke="#0f172a" stroke-width="1.2"/>
-<text x="296" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="304" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <line x1="328" y1="113" x2="328" y2="107" stroke="#0f172a" stroke-width="1.2"/>
 <text x="328" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <polyline points="360,174 357.45,173.36 354.93,172.72 352.44,172.08 349.96,171.44 347.52,170.8 345.1,170.16 342.71,169.52 340.34,168.88 338,168.24 335.68,167.6 333.39,166.96 331.12,166.32 328.88,165.68 326.67,165.04 324.48,164.4 322.32,163.76 320.18,163.12 318.07,162.48 315.98,161.84 313.92,161.2 311.88,160.56 309.88,159.92 307.89,159.28 305.93,158.64 304,158 302.09,157.36 300.21,156.72 298.36,156.08 296.52,155.44 294.72,154.8 292.94,154.16 291.19,153.52 289.46,152.88 287.76,152.24 286.08,151.6 284.43,150.96 282.8,150.32 281.2,149.68 279.63,149.04 278.08,148.4 276.56,147.76 275.06,147.12 273.59,146.48 272.14,145.84 270.72,145.2 269.32,144.56 267.96,143.92 266.61,143.28 265.29,142.64 264,142 262.73,141.36 261.49,140.72 260.28,140.08 259.08,139.44 257.92,138.8 256.78,138.16 255.67,137.52 254.58,136.88 253.52,136.24 252.48,135.6 251.47,134.96 250.48,134.32 249.52,133.68 248.59,133.04 247.68,132.4 246.8,131.76 245.94,131.12 245.11,130.48 244.3,129.84 243.52,129.2 242.76,128.56 242.04,127.92 241.33,127.28 240.65,126.64 240,126 239.37,125.36 238.77,124.72 238.2,124.08 237.64,123.44 237.12,122.8 236.62,122.16 236.15,121.52 235.7,120.88 235.28,120.24 234.88,119.6 234.51,118.96 234.16,118.32 233.84,117.68 233.55,117.04 233.28,116.4 233.04,115.76 232.82,115.12 232.63,114.48 232.46,113.84 232.32,113.2 232.2,112.56 232.12,111.92 232.05,111.28 232.01,110.64 232,110 232.01,109.36 232.05,108.72 232.12,108.08 232.2,107.44 232.32,106.8 232.46,106.16 232.63,105.52 232.82,104.88 233.04,104.24 233.28,103.6 233.55,102.96 233.84,102.32 234.16,101.68 234.51,101.04 234.88,100.4 235.28,99.76 235.7,99.12 236.15,98.48 236.62,97.84 237.12,97.2 237.64,96.56 238.2,95.92 238.77,95.28 239.37,94.64 240,94 240.65,93.36 241.33,92.72 242.04,92.08 242.76,91.44 243.52,90.8 244.3,90.16 245.11,89.52 245.94,88.88 246.8,88.24 247.68,87.6 248.59,86.96 249.52,86.32 250.48,85.68 251.47,85.04 252.48,84.4 253.52,83.76 254.58,83.12 255.67,82.48 256.78,81.84 257.92,81.2 259.08,80.56 260.28,79.92 261.49,79.28 262.73,78.64 264,78 265.29,77.36 266.61,76.72 267.96,76.08 269.32,75.44 270.72,74.8 272.14,74.16 273.59,73.52 275.06,72.88 276.56,72.24 278.08,71.6 279.63,70.96 281.2,70.32 282.8,69.68 284.43,69.04 286.08,68.4 287.76,67.76 289.46,67.12 291.19,66.48 292.94,65.84 294.72,65.2 296.52,64.56 298.36,63.92 300.21,63.28 302.09,62.64 304,62 305.93,61.36 307.89,60.72 309.88,60.08 311.88,59.44 313.92,58.8 315.98,58.16 318.07,57.52 320.18,56.88 322.32,56.24 324.48,55.6 326.67,54.96 328.88,54.32 331.12,53.68 333.39,53.04 335.68,52.4 338,51.76 340.34,51.12 342.71,50.48 345.1,49.84 347.52,49.2 349.96,48.56 352.44,47.92 354.93,47.28 357.45,46.64 360,46" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -56,12 +56,42 @@ La verticale d'abscisse 2 représente le choix x = 2 : un seul point d'intersect
 
 1. La racine exige un radicande positif ou nul : 6 − 2x ≥ 0, donc x ≤ 3 (on a divisé par −2, le sens change).
 2. Le quotient exige un dénominateur non nul : x + 1 ≠ 0, donc x ≠ −1.
-3. Les deux conditions doivent être vraies en même temps : l'ensemble de définition est ]−∞, −1[ ∪ ]−1, 3].
+3. Les deux conditions doivent être vraies en même temps : l'ensemble de définition est ]−∞ ; −1[ ∪ ]−1 ; 3].
 
 :::
 
 ::: piege
-**Erreur : ne garder que la condition la plus visible.** Répondre ]−∞, 3] tente, parce que la racine attire l'œil. Mais en x = −1 on diviserait par zéro : il faut écrire **toutes** les conditions, puis les réunir.
+**Erreur : ne garder que la condition la plus visible.** Répondre ]−∞ ; 3] tente, parce que la racine attire l'œil. Mais en x = −1 on diviserait par zéro : il faut que **toutes** les conditions soient vraies à la fois.
+:::
+
+::: exemple Résoudre graphiquement f(x) ≥ g(x), avec f(x) = 4 − x² et g(x) = x + 2
+
+1. Résoudre f(x) = g(x), c'est lire les abscisses des points communs aux deux courbes : −2 et 1.
+2. Résoudre f(x) ≥ g(x), c'est lire les abscisses où C_f est au-dessus de C_g ou la rencontre : [−2 ; 1].
+
+:::
+
+::: figure Les solutions se lisent sur l'axe des abscisses
+<svg viewBox="0 0 256 210">
+<title>Parabole de f(x) = 4 − x² et droite de g(x) = x + 2, qui se coupent aux points d'abscisses −2 et 1</title>
+<line x1="20" y1="165" x2="236" y2="165" stroke="#0f172a" stroke-width="1.4"/>
+<line x1="128" y1="195" x2="128" y2="15" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="236,165 228,161 228,169" fill="#0f172a"/>
+<polygon points="128,15 124,23 132,23" fill="#0f172a"/>
+<line x1="56" y1="168" x2="56" y2="162" stroke="#0f172a" stroke-width="1.2"/>
+<text x="44" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
+<line x1="164" y1="168" x2="164" y2="162" stroke="#0f172a" stroke-width="1.2"/>
+<text x="164" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<line x1="125.12" y1="45" x2="130.88" y2="45" stroke="#0f172a" stroke-width="1.2"/>
+<text x="138.8" y="40.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text>
+<polyline points="48.8,190.2 50.12,185.4 51.44,180.68 52.76,176.04 54.08,171.49 55.4,167.01 56.72,162.61 58.04,158.3 59.36,154.06 60.68,149.91 62,145.83 63.32,141.84 64.64,137.93 65.96,134.1 67.28,130.35 68.6,126.68 69.92,123.09 71.24,119.58 72.56,116.15 73.88,112.8 75.2,109.53 76.52,106.35 77.84,103.24 79.16,100.22 80.48,97.27 81.8,94.41 83.12,91.63 84.44,88.92 85.76,86.3 87.08,83.76 88.4,81.3 89.72,78.92 91.04,76.62 92.36,74.4 93.68,72.27 95,70.21 96.32,68.23 97.64,66.34 98.96,64.52 100.28,62.79 101.6,61.13 102.92,59.56 104.24,58.07 105.56,56.66 106.88,55.33 108.2,54.08 109.52,52.91 110.84,51.82 112.16,50.81 113.48,49.88 114.8,49.03 116.12,48.27 117.44,47.58 118.76,46.98 120.08,46.45 121.4,46.01 122.72,45.65 124.04,45.36 125.36,45.16 126.68,45.04 128,45 129.32,45.04 130.64,45.16 131.96,45.36 133.28,45.65 134.6,46.01 135.92,46.45 137.24,46.98 138.56,47.58 139.88,48.27 141.2,49.03 142.52,49.88 143.84,50.81 145.16,51.82 146.48,52.91 147.8,54.07 149.12,55.33 150.44,56.66 151.76,58.07 153.08,59.56 154.4,61.13 155.72,62.79 157.04,64.52 158.36,66.34 159.68,68.23 161,70.21 162.32,72.27 163.64,74.4 164.96,76.62 166.28,78.92 167.6,81.3 168.92,83.76 170.24,86.3 171.56,88.92 172.88,91.63 174.2,94.41 175.52,97.27 176.84,100.22 178.16,103.24 179.48,106.35 180.8,109.53 182.12,112.8 183.44,116.15 184.76,119.58 186.08,123.09 187.4,126.68 188.72,130.35 190.04,134.1 191.36,137.93 192.68,141.84 194,145.83 195.32,149.91 196.64,154.06 197.96,158.3 199.28,162.61 200.6,167.01 201.92,171.49 203.24,176.04 204.56,180.68 205.88,185.4 207.2,190.2" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="27.2,189 28.73,187.73 30.26,186.45 31.79,185.17 33.32,183.9 34.85,182.62 36.38,181.35 37.91,180.07 39.44,178.8 40.97,177.53 42.5,176.25 44.03,174.97 45.56,173.7 47.09,172.42 48.62,171.15 50.15,169.88 51.68,168.6 53.21,167.32 54.74,166.05 56.27,164.77 57.8,163.5 59.33,162.22 60.86,160.95 62.39,159.67 63.92,158.4 65.45,157.12 66.98,155.85 68.51,154.57 70.04,153.3 71.57,152.03 73.1,150.75 74.63,149.47 76.16,148.2 77.69,146.93 79.22,145.65 80.75,144.38 82.28,143.1 83.81,141.82 85.34,140.55 86.87,139.28 88.4,138 89.93,136.73 91.46,135.45 92.99,134.18 94.52,132.9 96.05,131.62 97.58,130.35 99.11,129.07 100.64,127.8 102.17,126.52 103.7,125.25 105.23,123.98 106.76,122.7 108.29,121.43 109.82,120.15 111.35,118.88 112.88,117.6 114.41,116.33 115.94,115.05 117.47,113.78 119,112.5 120.53,111.22 122.06,109.95 123.59,108.67 125.12,107.4 126.65,106.12 128.18,104.85 129.71,103.58 131.24,102.3 132.77,101.03 134.3,99.75 135.83,98.48 137.36,97.2 138.89,95.93 140.42,94.65 141.95,93.38 143.48,92.1 145.01,90.82 146.54,89.55 148.07,88.27 149.6,87 151.13,85.72 152.66,84.45 154.19,83.18 155.72,81.9 157.25,80.63 158.78,79.35 160.31,78.08 161.84,76.8 163.37,75.53 164.9,74.25 166.43,72.97 167.96,71.7 169.49,70.43 171.02,69.15 172.55,67.88 174.08,66.6 175.61,65.33 177.14,64.05 178.67,62.78 180.2,61.5 181.73,60.23 183.26,58.95 184.79,57.68 186.32,56.4 187.85,55.12 189.38,53.85 190.91,52.58 192.44,51.3 193.97,50.03 195.5,48.75 197.03,47.48 198.56,46.2 200.09,44.93 201.62,43.65 203.15,42.37 204.68,41.1 206.21,39.83 207.74,38.55 209.27,37.27 210.8,36" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="164" y1="165" x2="164" y2="75" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="56" cy="165" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<circle cx="164" cy="75" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
+<text x="88.4" y="51" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
+<text x="219.8" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_g</text>
+</svg>
 :::
 
 ::: methode
@@ -73,16 +103,16 @@ Quel est l'ensemble de définition de x ↦ 5/√(x − 4) ?
 
 ---
 
-Le radicande doit être positif ou nul, et la racine, au dénominateur, ne doit pas être nulle. Les deux conditions donnent x − 4 > 0 : l'ensemble de définition est ]4, +∞[.
+Le radicande doit être positif ou nul, et la racine, au dénominateur, ne doit pas être nulle. Les deux conditions donnent x − 4 > 0 : l'ensemble de définition est ]4 ; +∞[.
 :::
 
 ::: retenir
-Ensemble de définition : toutes les conditions d'existence, réunies en même temps.
+Ensemble de définition : toutes les conditions d'existence, vraies en même temps.
 :::
 
 ## 🔁 Variations ; les courbes de −f, |f| et 2f
 
-On connaît la courbe de f(x) = (x − 1)² − 2 sur [−1, 3].
+On connaît la courbe de f(x) = (x − 1)² − 2 sur [−1 ; 3].
 Faut-il un nouveau tableau de valeurs pour tracer |f| ?
 
 ::: definition
@@ -91,7 +121,7 @@ Sur un intervalle I, f est **croissante** si a ≤ b entraîne f(a) ≤ f(b), **
 
 ::: figure Replier sous l'axe : la courbe de |f| se déduit de celle de f
 <svg viewBox="0 0 380 215">
-<title>À gauche la courbe de f sur [−1, 3], avec f(x) = (x − 1)² − 2 ; à droite celle de |f|, obtenue en repliant au-dessus de l'axe des abscisses la partie située en dessous</title>
+<title>À gauche la courbe de f sur [−1 ; 3], avec f(x) = (x − 1)² − 2 ; à droite celle de |f|, obtenue en repliant au-dessus de l'axe des abscisses la partie située en dessous</title>
 <line x1="15" y1="110" x2="175" y2="110" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="63" y1="190" x2="63" y2="30" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="175,110 167,106 167,114" fill="#0f172a"/>
@@ -135,9 +165,9 @@ Là où la courbe de f est sous l'axe, on prend son symétrique par rapport à l
 
 ::: exemple Les variations de −f, |f| et 2f
 
-1. f est décroissante sur [−1, 1] et croissante sur [1, 3] ; elle s'annule en 1 − √2 et en 1 + √2.
-2. −f change chaque ordonnée en son opposée : l'ordre des images est renversé. −f est croissante sur [−1, 1] et décroissante sur [1, 3].
-3. |f| vaut f là où f est positive et −f là où f est négative : elle est décroissante sur [−1, 1 − √2], croissante sur [1 − √2, 1], décroissante sur [1, 1 + √2], croissante sur [1 + √2, 3].
+1. f est décroissante sur [−1 ; 1] et croissante sur [1 ; 3] ; elle s'annule en 1 − √2 et en 1 + √2.
+2. −f change chaque ordonnée en son opposée : l'ordre des images est renversé. −f est croissante sur [−1 ; 1] et décroissante sur [1 ; 3].
+3. |f| vaut f là où f est positive et −f là où f est négative : elle est décroissante sur [−1 ; 1 − √2], croissante sur [1 − √2 ; 1], décroissante sur [1 ; 1 + √2], croissante sur [1 + √2 ; 3].
 4. 2f double chaque ordonnée sans changer l'ordre : mêmes variations que f, avec 2f(1) = −4.
 
 :::
@@ -151,11 +181,11 @@ Là où la courbe de f est sous l'axe, on prend son symétrique par rapport à l
 :::
 
 ::: verifie À toi : un point qui voyage
-Le point A(4, −3) est sur C_f. Quels points obtient-on sur les courbes de −f, de |f| et de 2f ?
+Le point A(4 ; −3) est sur C_f. Quels points obtient-on sur les courbes de −f, de |f| et de 2f ?
 
 ---
 
-L'abscisse ne change pas, seule l'ordonnée est transformée : (4, 3) pour −f (opposée), (4, 3) pour |f| (valeur absolue de −3), (4, −6) pour 2f (double).
+L'abscisse ne change pas, seule l'ordonnée est transformée : (4 ; 3) pour −f (opposée), (4 ; 3) pour |f| (valeur absolue de −3), (4 ; −6) pour 2f (double).
 :::
 
 ::: retenir
@@ -178,27 +208,27 @@ Soit f définie sur D, avec **−x dans D pour tout x de D**. f est **paire** si
 <line x1="95" y1="202" x2="95" y2="20" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="175,146 167,142 167,150" fill="#0f172a"/>
 <polygon points="95,20 91,28 99,28" fill="#0f172a"/>
-<line x1="31" y1="149" x2="31" y2="143" stroke="#0f172a" stroke-width="1.2"/>
-<text x="31" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
-<line x1="159" y1="149" x2="159" y2="143" stroke="#0f172a" stroke-width="1.2"/>
-<text x="159" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <polyline points="31,34 32.07,37.7 33.13,41.34 34.2,44.92 35.27,48.44 36.33,51.89 37.4,55.28 38.47,58.61 39.53,61.88 40.6,65.08 41.67,68.22 42.73,71.3 43.8,74.32 44.87,77.28 45.93,80.17 47,83 48.07,85.77 49.13,88.48 50.2,91.12 51.27,93.7 52.33,96.22 53.4,98.68 54.47,101.08 55.53,103.41 56.6,105.68 57.67,107.89 58.73,110.04 59.8,112.12 60.87,114.14 61.93,116.1 63,118 64.07,119.84 65.13,121.61 66.2,123.32 67.27,124.97 68.33,126.56 69.4,128.08 70.47,129.54 71.53,130.94 72.6,132.28 73.67,133.56 74.73,134.77 75.8,135.92 76.87,137.01 77.93,138.04 79,139 80.07,139.9 81.13,140.74 82.2,141.52 83.27,142.24 84.33,142.89 85.4,143.48 86.47,144.01 87.53,144.48 88.6,144.88 89.67,145.22 90.73,145.5 91.8,145.72 92.87,145.88 93.93,145.97 95,146 96.07,145.97 97.13,145.88 98.2,145.72 99.27,145.5 100.33,145.22 101.4,144.88 102.47,144.48 103.53,144.01 104.6,143.48 105.67,142.89 106.73,142.24 107.8,141.52 108.87,140.74 109.93,139.9 111,139 112.07,138.04 113.13,137.01 114.2,135.92 115.27,134.77 116.33,133.56 117.4,132.28 118.47,130.94 119.53,129.54 120.6,128.08 121.67,126.56 122.73,124.97 123.8,123.32 124.87,121.61 125.93,119.84 127,118 128.07,116.1 129.13,114.14 130.2,112.12 131.27,110.04 132.33,107.89 133.4,105.68 134.47,103.41 135.53,101.08 136.6,98.68 137.67,96.22 138.73,93.7 139.8,91.12 140.87,88.48 141.93,85.77 143,83 144.07,80.17 145.13,77.28 146.2,74.32 147.27,71.3 148.33,68.22 149.4,65.08 150.47,61.88 151.53,58.61 152.6,55.28 153.67,51.89 154.73,48.44 155.8,44.92 156.87,41.34 157.93,37.7 159,34" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="47" cy="83" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <circle cx="143" cy="83" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <line x1="47" y1="83" x2="143" y2="83" stroke="#b45309" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="47" y1="146" x2="47" y2="83" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="143" y1="146" x2="143" y2="83" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="47" y="161.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−x</text>
+<text x="143" y="161.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text>
 <text x="95" y="196.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">paire</text>
 <line x1="205" y1="111" x2="365" y2="111" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="285" y1="202" x2="285" y2="20" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="365,111 357,107 357,115" fill="#0f172a"/>
 <polygon points="285,20 281,28 289,28" fill="#0f172a"/>
-<line x1="221" y1="114" x2="221" y2="108" stroke="#0f172a" stroke-width="1.2"/>
-<text x="221" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
-<line x1="349" y1="114" x2="349" y2="108" stroke="#0f172a" stroke-width="1.2"/>
-<text x="349" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <polyline points="221,185.67 222.07,182 223.13,178.45 224.2,175.02 225.27,171.71 226.33,168.51 227.4,165.43 228.47,162.46 229.53,159.61 230.6,156.85 231.67,154.21 232.73,151.67 233.8,149.23 234.87,146.89 235.93,144.65 237,142.5 238.07,140.45 239.13,138.48 240.2,136.61 241.27,134.82 242.33,133.12 243.4,131.51 244.47,129.97 245.53,128.51 246.6,127.13 247.67,125.82 248.73,124.59 249.8,123.42 250.87,122.33 251.93,121.3 253,120.33 254.07,119.43 255.13,118.59 256.2,117.8 257.27,117.08 258.33,116.4 259.4,115.78 260.47,115.21 261.53,114.68 262.6,114.2 263.67,113.77 264.73,113.37 265.8,113.02 266.87,112.7 267.93,112.42 269,112.17 270.07,111.95 271.13,111.76 272.2,111.6 273.27,111.46 274.33,111.35 275.4,111.25 276.47,111.18 277.53,111.12 278.6,111.07 279.67,111.04 280.73,111.02 281.8,111.01 282.87,111 283.93,111 285,111 286.07,111 287.13,111 288.2,110.99 289.27,110.98 290.33,110.96 291.4,110.93 292.47,110.88 293.53,110.82 294.6,110.75 295.67,110.65 296.73,110.54 297.8,110.4 298.87,110.24 299.93,110.05 301,109.83 302.07,109.58 303.13,109.3 304.2,108.98 305.27,108.63 306.33,108.23 307.4,107.8 308.47,107.32 309.53,106.79 310.6,106.22 311.67,105.6 312.73,104.92 313.8,104.2 314.87,103.41 315.93,102.57 317,101.67 318.07,100.7 319.13,99.67 320.2,98.58 321.27,97.41 322.33,96.18 323.4,94.87 324.47,93.49 325.53,92.03 326.6,90.49 327.67,88.88 328.73,87.18 329.8,85.39 330.87,83.52 331.93,81.55 333,79.5 334.07,77.35 335.13,75.11 336.2,72.77 337.27,70.33 338.33,67.79 339.4,65.15 340.47,62.39 341.53,59.54 342.6,56.57 343.67,53.49 344.73,50.29 345.8,46.98 346.87,43.55 347.93,40 349,36.33" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="237" cy="142.5" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <circle cx="333" cy="79.5" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <line x1="237" y1="142.5" x2="333" y2="79.5" stroke="#b45309" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="237" y1="111" x2="237" y2="142.5" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="333" y1="111" x2="333" y2="79.5" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="237" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−x</text>
+<text x="333" y="126.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text>
 <text x="313.8" y="192.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">impaire</text>
 </svg>
 :::
@@ -207,14 +237,14 @@ Les points orange d'abscisses x et −x ont la même ordonnée dans le cas pair,
 
 ::: exemple La parité de f(x) = x³/(x² − 1)
 
-1. f est définie quand x² − 1 ≠ 0, sur ℝ\{1, −1} : avec chaque x, cet ensemble contient −x.
+1. f est définie quand x² − 1 ≠ 0, sur ℝ\{1 ; −1} : avec chaque x, cet ensemble contient −x.
 2. f(−x) = (−x)³/((−x)² − 1) = −x³/(x² − 1), car le cube garde le signe et le carré le perd.
 3. Donc f(−x) = −f(x) : f est impaire, sa courbe est symétrique par rapport à l'origine.
 
 :::
 
 ::: piege
-**Erreur : calculer f(−x) sans regarder D.** Pour h(x) = x² sur [−1, 2], l'égalité h(−x) = h(x) se vérifie quand les deux nombres existent, et l'on conclut « paire ». Or 2 est dans D et −2 n'y est pas : h n'est ni paire ni impaire.
+**Erreur : calculer f(−x) sans regarder D.** Pour h(x) = x² sur [−1 ; 2], l'égalité h(−x) = h(x) se vérifie quand les deux nombres existent, et l'on conclut « paire ». Or 2 est dans D et −2 n'y est pas : h n'est ni paire ni impaire.
 :::
 
 ::: propriete
@@ -235,7 +265,7 @@ Parité = ensemble de définition symétrique, puis comparaison de f(−x) avec 
 
 ## ✂️ Restriction d'une fonction
 
-Une parabole est tracée sur ℝ, mais le problème ne garde que les x de [0, 3], par exemple parce que x est une durée bornée.
+Une parabole est tracée sur ℝ, mais le problème ne garde que les x de [0 ; 3], par exemple parce que x est une durée bornée.
 Quelle fonction étudie-t-on alors ?
 
 ::: definition
@@ -250,11 +280,11 @@ Soit f définie sur E et D une partie de E. La **restriction** de f à D est la 
 <polygon points="285,132 277,128 277,136" fill="#0f172a"/>
 <polygon points="105,20 101,28 109,28" fill="#0f172a"/>
 <line x1="65" y1="135" x2="65" y2="129" stroke="#0f172a" stroke-width="1.2"/>
-<text x="65" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
+<text x="54" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
 <line x1="145" y1="135" x2="145" y2="129" stroke="#0f172a" stroke-width="1.2"/>
 <text x="145" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
 <line x1="225" y1="135" x2="225" y2="129" stroke="#0f172a" stroke-width="1.2"/>
-<text x="225" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
+<text x="233" y="147" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <line x1="102" y1="212" x2="108" y2="212" stroke="#0f172a" stroke-width="1.2"/>
 <text x="99" y="216" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−4</text>
 <line x1="102" y1="32" x2="108" y2="32" stroke="#0f172a" stroke-width="1.2"/>
@@ -268,26 +298,26 @@ Soit f définie sur E et D une partie de E. La **restriction** de f à D est la 
 </svg>
 :::
 
-L'arc orange est la courbe de g : ce sont les points de C_f dont l'abscisse appartient à D = [0, 3].
+L'arc orange est la courbe de g : ce sont les points de C_f dont l'abscisse appartient à D = [0 ; 3].
 
-::: exemple Restreindre f(x) = x² − 2x − 3 à [0, 3]
+::: exemple Restreindre f(x) = x² − 2x − 3 à [0 ; 3]
 
-1. g est définie sur [0, 3] seulement, avec g(x) = x² − 2x − 3 : la formule ne change pas, l'ensemble change.
-2. On écrit f(x) = (x − 1)² − 4 : le minimum −4, atteint en 1, reste sur l'arc car 1 appartient à [0, 3].
+1. g est définie sur [0 ; 3] seulement, avec g(x) = x² − 2x − 3 : la formule ne change pas, l'ensemble change.
+2. On écrit f(x) = (x − 1)² − 4 : le minimum −4, atteint en 1, reste sur l'arc car 1 appartient à [0 ; 3].
 3. Le maximum de g vaut g(3) = 0, alors que f n'a pas de maximum sur ℝ.
 
 :::
 
 ::: exemple Se débarrasser d'une valeur absolue
 
-1. Soit f(x) = |x + 5| − 3x sur ℝ, et g sa restriction à [−5, +∞[.
+1. Soit f(x) = |x + 5| − 3x sur ℝ, et g sa restriction à [−5 ; +∞[.
 2. Sur cet intervalle x + 5 ≥ 0, donc |x + 5| = x + 5.
 3. g(x) = x + 5 − 3x = 5 − 2x : la restriction est affine, f ne l'est pas sur ℝ.
 
 :::
 
 ::: piege
-**Erreur : prêter à g les propriétés de f sans regarder D.** La formule est la même, d'où la confusion. Mais un extremum, une symétrie ou un sens de variation dépendent de l'ensemble sur lequel on se place.
+**Erreur : prêter à g les propriétés de f sans regarder D.** La formule est la même, d'où la confusion. Mais un maximum ou un minimum, une symétrie ou un sens de variation dépendent de l'ensemble sur lequel on se place.
 :::
 
 ::: propriete
@@ -295,7 +325,7 @@ La courbe de g est la partie de C_f d'abscisses dans D. Cas limite : si f est cr
 :::
 
 ::: verifie À toi : de l'autre côté
-Avec f(x) = |x + 5| − 3x, donne l'expression de la restriction de f à ]−∞, −5].
+Avec f(x) = |x + 5| − 3x, donne l'expression de la restriction de f à ]−∞ ; −5].
 
 ---
 
@@ -312,7 +342,7 @@ La courbe de f(x) = 4/(x² + 2) − 1 descend des deux côtés sans passer sous 
 Ce nombre −1 est-il un minimum ?
 
 ::: definition
-f admet un **maximum** en x₀ sur D si f(x) ≤ f(x₀) pour tout x de D, un **minimum** si f(x₀) ≤ f(x). f est **majorée** sur D s'il existe M tel que f(x) ≤ M, **minorée** s'il existe m tel que m ≤ f(x), pour tout x de D ; **bornée** si elle est les deux.
+f admet un **maximum** sur D en un réel x₀ de D si f(x) ≤ f(x₀) pour tout x de D, un **minimum** si f(x₀) ≤ f(x). Un **extremum** est un maximum ou un minimum. f est **majorée** sur D s'il existe M tel que f(x) ≤ M pour tout x de D ; M est alors un **majorant** de f. f est **minorée** s'il existe m tel que m ≤ f(x) pour tout x de D ; m est un **minorant**. f est **bornée** si elle est majorée et minorée.
 :::
 
 ::: figure La courbe touche y = 1, mais reste au-dessus de y = −1
@@ -325,9 +355,9 @@ f admet un **maximum** en x₀ sur D si f(x) ≤ f(x₀) pour tout x de D, un **
 <line x1="54" y1="111" x2="54" y2="105" stroke="#0f172a" stroke-width="1.2"/>
 <text x="54" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−4</text>
 <line x1="122" y1="111" x2="122" y2="105" stroke="#0f172a" stroke-width="1.2"/>
-<text x="122" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
+<text x="122" y="101" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
 <line x1="258" y1="111" x2="258" y2="105" stroke="#0f172a" stroke-width="1.2"/>
-<text x="258" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="258" y="101" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <line x1="326" y1="111" x2="326" y2="105" stroke="#0f172a" stroke-width="1.2"/>
 <text x="326" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text>
 <polyline points="26.8,154.21 28.16,154.08 29.52,153.94 30.88,153.8 32.24,153.65 33.6,153.5 34.96,153.35 36.32,153.19 37.68,153.03 39.04,152.87 40.4,152.7 41.76,152.53 43.12,152.35 44.48,152.17 45.84,151.99 47.2,151.8 48.56,151.6 49.92,151.41 51.28,151.2 52.64,150.99 54,150.78 55.36,150.56 56.72,150.33 58.08,150.1 59.44,149.86 60.8,149.62 62.16,149.37 63.52,149.11 64.88,148.85 66.24,148.57 67.6,148.29 68.96,148.01 70.32,147.71 71.68,147.41 73.04,147.1 74.4,146.78 75.76,146.45 77.12,146.11 78.48,145.76 79.84,145.4 81.2,145.03 82.56,144.64 83.92,144.25 85.28,143.85 86.64,143.43 88,143 89.36,142.56 90.72,142.1 92.08,141.63 93.44,141.14 94.8,140.64 96.16,140.13 97.52,139.59 98.88,139.04 100.24,138.47 101.6,137.89 102.96,137.28 104.32,136.65 105.68,136.01 107.04,135.34 108.4,134.65 109.76,133.94 111.12,133.2 112.48,132.44 113.84,131.65 115.2,130.84 116.56,129.99 117.92,129.12 119.28,128.23 120.64,127.29 122,126.33 123.36,125.34 124.72,124.31 126.08,123.25 127.44,122.15 128.8,121.02 130.16,119.84 131.52,118.63 132.88,117.38 134.24,116.09 135.6,114.75 136.96,113.38 138.32,111.96 139.68,110.5 141.04,108.99 142.4,107.44 143.76,105.85 145.12,104.21 146.48,102.53 147.84,100.81 149.2,99.05 150.56,97.24 151.92,95.4 153.28,93.52 154.64,91.61 156,89.67 157.36,87.7 158.72,85.71 160.08,83.7 161.44,81.69 162.8,79.67 164.16,77.65 165.52,75.64 166.88,73.66 168.24,71.7 169.6,69.78 170.96,67.91 172.32,66.1 173.68,64.36 175.04,62.71 176.4,61.15 177.76,59.69 179.12,58.36 180.48,57.15 181.84,56.08 183.2,55.16 184.56,54.39 185.92,53.79 187.28,53.35 188.64,53.09 190,53 191.36,53.09 192.72,53.35 194.08,53.79 195.44,54.39 196.8,55.16 198.16,56.08 199.52,57.15 200.88,58.36 202.24,59.69 203.6,61.15 204.96,62.71 206.32,64.36 207.68,66.1 209.04,67.91 210.4,69.78 211.76,71.7 213.12,73.66 214.48,75.64 215.84,77.65 217.2,79.67 218.56,81.69 219.92,83.7 221.28,85.71 222.64,87.7 224,89.67 225.36,91.61 226.72,93.52 228.08,95.4 229.44,97.24 230.8,99.05 232.16,100.81 233.52,102.53 234.88,104.21 236.24,105.85 237.6,107.44 238.96,108.99 240.32,110.5 241.68,111.96 243.04,113.38 244.4,114.75 245.76,116.09 247.12,117.38 248.48,118.63 249.84,119.84 251.2,121.02 252.56,122.15 253.92,123.25 255.28,124.31 256.64,125.34 258,126.33 259.36,127.29 260.72,128.23 262.08,129.12 263.44,129.99 264.8,130.84 266.16,131.65 267.52,132.44 268.88,133.2 270.24,133.94 271.6,134.65 272.96,135.34 274.32,136.01 275.68,136.65 277.04,137.28 278.4,137.89 279.76,138.47 281.12,139.04 282.48,139.59 283.84,140.13 285.2,140.64 286.56,141.14 287.92,141.63 289.28,142.1 290.64,142.56 292,143 293.36,143.43 294.72,143.85 296.08,144.25 297.44,144.64 298.8,145.03 300.16,145.4 301.52,145.76 302.88,146.11 304.24,146.45 305.6,146.78 306.96,147.1 308.32,147.41 309.68,147.71 311.04,148.01 312.4,148.29 313.76,148.57 315.12,148.85 316.48,149.11 317.84,149.37 319.2,149.62 320.56,149.86 321.92,150.1 323.28,150.33 324.64,150.56 326,150.78 327.36,150.99 328.72,151.2 330.08,151.41 331.44,151.6 332.8,151.8 334.16,151.99 335.52,152.17 336.88,152.35 338.24,152.53 339.6,152.7 340.96,152.87 342.32,153.03 343.68,153.19 345.04,153.35 346.4,153.5 347.76,153.65 349.12,153.8 350.48,153.94 351.84,154.08 353.2,154.21" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -355,7 +385,7 @@ La droite du haut correspond au majorant M = 1, atteint : c'est le maximum. Cell
 :::
 
 ::: propriete
-Un maximum de f sur D est un majorant atteint. Cas limite : une fonction bornée peut n'avoir ni maximum ni minimum, comme x ↦ x sur ]0, 1[.
+Un maximum de f sur D est un majorant atteint. Cas limite : une fonction bornée peut n'avoir ni maximum ni minimum, comme x ↦ x sur ]0 ; 1[.
 :::
 
 ::: verifie À toi : bornée, et après ?
@@ -413,9 +443,9 @@ Chaque segment de la ligne brisée correspond à un intervalle de temps et à un
 
 ::: exemple Le volume d(t)
 
-1. Sur [0, 3] : la cuve gagne 60 L en 3 h, soit 20 L par heure, donc d(t) = 20t + 10.
-2. Sur [3, 5] : le volume ne change pas, d(t) = 70.
-3. Sur [5, 10] : elle perd 70 L en 5 h, soit 14 L par heure, donc d(t) = 70 − 14(t − 5) = 140 − 14t.
+1. Sur [0 ; 3] : la cuve gagne 60 L en 3 h, soit 20 L par heure, donc d(t) = 20t + 10.
+2. Sur [3 ; 5] : le volume ne change pas, d(t) = 70.
+3. Sur [5 ; 10] : elle perd 70 L en 5 h, soit 14 L par heure, donc d(t) = 70 − 14(t − 5) = 140 − 14t.
 4. Contrôle aux raccords : 20 × 3 + 10 = 70 et 140 − 14 × 5 = 70.
 
 :::
@@ -424,7 +454,7 @@ La partie entière est l'exemple d'une fonction en paliers.
 
 ::: figure La partie entière monte d'une marche à chaque entier
 <svg viewBox="0 0 250 215">
-<title>Courbe en escalier de la partie entière sur [−2, 3[ : sur chaque intervalle [n, n + 1[, un palier de hauteur n, fermé à gauche et ouvert à droite</title>
+<title>Courbe en escalier de la partie entière sur [−2 ; 3[ : sur chaque intervalle [n ; n + 1[, un palier de hauteur n, fermé à gauche et ouvert à droite</title>
 <line x1="20" y1="110.2" x2="230.8" y2="110.2" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="108.4" y1="198.6" x2="108.4" y2="15" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="230.8,110.2 222.8,106.2 222.8,114.2" fill="#0f172a"/>
@@ -474,33 +504,33 @@ La partie entière est l'exemple d'une fonction en paliers.
 :::
 
 ::: propriete
-Si x appartient à [n, n + 1[, avec n entier, alors E(x) = n. La restriction de E à chaque [n, n + 1[ est donc constante. Cas limite : la borne n + 1 appartient à la marche suivante.
+Si x appartient à [n ; n + 1[, avec n entier, alors E(x) = n. La restriction de E à chaque [n ; n + 1[ est donc constante. Cas limite : la borne n + 1 appartient à la marche suivante.
 :::
 
 ::: verifie À toi : un palier dilaté
-Que vaut E(x/2) quand x appartient à [4, 6[ ?
+Que vaut E(x/2) quand x appartient à [4 ; 6[ ?
 
 ---
 
-Si 4 ≤ x < 6, alors 2 ≤ x/2 < 3 : x/2 est dans [2, 3[, donc E(x/2) = 2.
+Si 4 ≤ x < 6, alors 2 ≤ x/2 < 3 : x/2 est dans [2 ; 3[, donc E(x/2) = 2.
 :::
 
 ::: retenir
 Sur chaque intervalle, une expression ; pour E, n ≤ x < n + 1 donne E(x) = n.
 :::
 
-## 🌱 La fonction √u
+## 🌱 La fonction √f
 
 Un rectangle a pour périmètre 12 et pour côtés x et 6 − x.
 Le carré de même aire a pour côté √(x(6 − x)). Comment ce côté varie-t-il, sans calcul nouveau ?
 
 ::: propriete
-Soit u une fonction **définie et positive** sur un intervalle I. Si u est croissante sur I, √u l'est aussi ; si u est décroissante sur I, √u l'est aussi ; si u est majorée sur I, √u est majorée sur I.
+Soit f une fonction **définie et positive** sur un intervalle I. Si f est croissante sur I, √f l'est aussi ; si f est décroissante sur I, √f l'est aussi ; si f est majorée sur I, √f est majorée sur I.
 :::
 
-::: figure La racine garde le sens de variation et tasse les hauteurs
+::: figure La racine garde le sens de variation : même abscisse du sommet, hauteur 3 au lieu de 9
 <svg viewBox="0 0 285 235">
-<title>Courbes de u(x) = 6x − x² et de sa racine carrée sur [0, 6] : elles montent jusqu'à x = 3 puis descendent ; les sommets ont pour ordonnées 9 et 3</title>
+<title>Courbes de f(x) = 6x − x² et de sa racine carrée sur [0 ; 6] : elles montent jusqu'à x = 3 puis descendent ; les sommets ont pour ordonnées 9 et 3</title>
 <line x1="20" y1="195" x2="260" y2="195" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="50" y1="209.4" x2="50" y2="15" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="260,195 252,191 252,199" fill="#0f172a"/>
@@ -518,38 +548,40 @@ Soit u une fonction **définie et positive** sur un intervalle I. Si u est crois
 <line x1="50" y1="33" x2="140" y2="33" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="50" y1="141" x2="140" y2="141" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="140" y1="195" x2="140" y2="33" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="197" y="60" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_u</text>
-<text x="206" y="135.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_√u</text>
+<text x="197" y="60" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
+<text x="107" y="171.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_√f</text>
 </svg>
 :::
 
-La courbe bleue est celle de u, la verte celle de √u : elles montent et descendent sur les mêmes intervalles.
+La courbe bleue est celle de f, la verte celle de √f : elles montent et descendent sur les mêmes intervalles.
 
 ::: exemple Étudier h(x) = √(6x − x²)
 
-1. u(x) = 6x − x² = x(6 − x) est positive ou nulle exactement sur [0, 6] : c'est l'ensemble de définition de h.
-2. u(x) = 9 − (x − 3)² : u est croissante sur [0, 3], décroissante sur [3, 6].
+1. f(x) = 6x − x² = x(6 − x) est positive ou nulle exactement sur [0 ; 6] : c'est l'ensemble de définition de h.
+2. f(x) = 9 − (x − 3)² : f est croissante sur [0 ; 3], décroissante sur [3 ; 6].
 3. Par le théorème, h a les mêmes variations.
-4. u ≤ 9, donc h ≤ √9 = 3, avec égalité en 3 : le côté est maximal quand le rectangle est lui-même un carré de côté 3.
+4. f ≤ 9, donc h ≤ √9 = 3, avec égalité en 3 : le côté est maximal quand le rectangle est lui-même un carré de côté 3.
 
 :::
 
 ::: piege
-**Erreur : garder le majorant de u pour √u, ou oublier sa racine.** De u(x) ≤ 9 on tire h(x) ≤ √9 = 3. Annoncer 9 n'est pas faux comme majorant, mais ce n'est pas le maximum : il n'est pas atteint.
+**Erreur : garder le majorant de f pour √f, ou oublier sa racine.** De f(x) ≤ 9 on tire h(x) ≤ √9 = 3. Annoncer 9 n'est pas faux comme majorant, mais ce n'est pas le maximum : il n'est pas atteint.
 :::
 
-Cas particulier à connaître : x ↦ √(x + b) + c a pour courbe la translatée de celle de x ↦ √x, de vecteur −b i⃗ + c j⃗.
+Cas limite : si 0 < f(x) < 1, alors √f(x) > f(x) ; un majorant de f plus petit que 1 n'est donc pas toujours un majorant de √f.
+
+Courbes translatées : celle de √(x + 2) − 3 est celle de √x translatée de −2i⃗ − 3j⃗. De même, x² + 4x + 1 = (x + 2)² − 3 translate la courbe de x² de −2i⃗ − 3j⃗, et (2x + 3)/(x + 1) = 2 + 1/(x + 1) translate celle de 1/x de −i⃗ + 2j⃗.
 
 ::: verifie À toi : variations de x ↦ √(10 − 5x)
 Donne l'ensemble de définition et le sens de variation.
 
 ---
 
-On a 10 − 5x ≥ 0 si et seulement si x ≤ 2. Sur ]−∞, 2], u(x) = 10 − 5x est positive et décroissante, donc √u est décroissante.
+On a 10 − 5x ≥ 0 si et seulement si x ≤ 2. Sur ]−∞ ; 2], f(x) = 10 − 5x est positive et décroissante, donc √f est décroissante.
 :::
 
 ::: retenir
-√u vit là où u ≥ 0 et varie comme u.
+√f vit là où f ≥ 0 et, sur un intervalle, varie comme f.
 :::
 
 ## ➕ Opérations sur les fonctions
@@ -561,7 +593,7 @@ La somme monte-t-elle forcément, et que se passe-t-il avec un produit ou un quo
 Pour f et g définies sur D : (f + g)(x) = f(x) + g(x), (fg)(x) = f(x)g(x), (λf)(x) = λf(x). Si g(x) ≠ 0 sur D, on définit aussi 1/g et f/g.
 :::
 
-::: figure La somme de deux fonctions croissantes monte plus vite que chacune
+::: figure La somme de deux fonctions croissantes est croissante
 <svg viewBox="0 0 300 250">
 <title>Courbes de f(x) = x/2, de g(x) = √x et de leur somme f + g sur l'intervalle allant de 0 à 4,6 : les trois montent</title>
 <line x1="25" y1="205" x2="277" y2="205" stroke="#0f172a" stroke-width="1.4"/>
@@ -591,7 +623,7 @@ Pour f et g définies sur D : (f + g)(x) = f(x) + g(x), (fg)(x) = f(x)g(x), (λf
 
 À chaque abscisse, l'ordonnée verte est la somme des ordonnées bleue et orange : en x = 4, 2 + 2 = 4.
 
-::: exemple Variations de f + g sur [0, +∞[
+::: exemple Variations de f + g sur [0 ; +∞[
 
 1. a ≤ b entraîne a/2 ≤ b/2 : f est croissante.
 2. a ≤ b entraîne √a ≤ √b : g est croissante.
@@ -612,11 +644,11 @@ f(x) = x + 2 et g(x) = x² − 9. Où f/g est-elle définie, et que vaut (f/g)(1
 
 ---
 
-Il faut g(x) ≠ 0, donc x ≠ 3 et x ≠ −3 : f/g est définie sur ℝ\{3, −3}. Puis (f/g)(1) = 3/(−8) = −3/8.
+Il faut g(x) ≠ 0, donc x ≠ 3 et x ≠ −3 : f/g est définie sur ℝ\{3 ; −3}. Puis (f/g)(1) = 3/(−8) = −3/8.
 :::
 
 ::: retenir
-Sommes et produits se calculent point par point ; un quotient exclut les zéros du dénominateur ; seule la somme de même sens transmet la monotonie ici.
+Sommes et produits se calculent point par point ; un quotient exclut les zéros du dénominateur ; la somme de deux fonctions de même sens garde ce sens, le produit pas toujours.
 :::
 
 > 🏆 Tu sais désormais fabriquer une fonction et prévoir sa courbe. Au chapitre suivant, on demandera à cette courbe de se tracer sans lever le crayon.
