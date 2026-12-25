@@ -106,3 +106,27 @@ Quelle photo ne permet **pas** de dire si la cellule est animale ou végétale ?
 - **Trajet** ribosomes, RE, Golgi, vésicules, exocytose : juste et constant, sauf l'À retenir (m3).
 - **Termes exclus** : aucun (gène, mutation, allèle, méiose, chromosome, bactérie, procaryote, osmose).
 - **Doublons** : aucun avec le collège (pas de chapitre sur la cellule). En 1ère sec, ch.02 (Élodée, chloroplaste) et ch.04 (paramécie, taille réelle, levure à × 1000) traitent des notions voisines ; aucune question n'est reprise, seule la formule de la taille réelle revient. Vocabulaire : la 1ère dit « paroi pectocellulosique », ce chapitre « paroi squelettique », comme son manuel.
+
+---
+
+# Revérification du chapitre corrigé (commit 051a6128)
+
+**Verdict : NE PART PAS** — un seul MAJOR, introduit par la question de remplacement que j'avais proposée en M5 ; deux phrases du cours et du résumé le règlent.
+
+B1, M1 à M4, M6 et m1 à m12 : réglés. M5 : doublon levé, mais voir R1. Les 29 questions ont été re-résolues : 0 clé fausse. 12 figures rendues telles qu'écrites, chaque trait arrive sur son élément. `verifier-chapitre.sh 12` : tout à 0, clé la plus longue 0/19.
+
+## MAJOR
+
+**R1. `04-defi.json` q3 : la photo 2 est une seconde réponse défendable.** Pour la classer, il faut savoir que la cellule végétale n'a pas de centriole. Le cours dit seulement qu'il « intervient dans les divisions des cellules animales » ; le manuel n'énonce l'absence qu'au chapitre 14 (p.207).
+→ `cours.md`, après la figure de l'ultrastructure : « Le **centriole** intervient dans les divisions des cellules animales ; les cellules des plantes à fleurs, comme l'oignon, n'en ont pas. »
+→ `resume.md`, puce Ultrastructure : « … le centriole, absent des plantes à fleurs, intervient dans les divisions des cellules animales. »
+→ Énoncé du défi : « … une partie d'une cellule d'animal ou de plante à fleurs (exemple d'illustration). » Question : « Quelle photo ne permet **pas** de dire si la cellule est animale ou végétale ? » (la négation n'est pas en gras aujourd'hui).
+→ Explication, fin : « … signalent une cellule végétale ; le centriole, absent des plantes à fleurs, signale une cellule animale. »
+
+## MINOR
+
+**r1. `02-boss.json` q5, explication : elle finit sur « dans le cytoplasme », sans nommer la bonne réponse** (texte que j'avais proposé). → « Elles s'accumulent donc d'abord dans ces vésicules. »
+
+**r2. `cours.md`, `::: verifie` « Une cellule peu active » : le titre est inexact.** Une cellule qui exporte peu peut être très active autrement. → titre « Une autre cellule ».
+
+**r3. `cours.md`, `::: verifie` « La place du noyau » : la réponse est déjà écrite sous la figure** (« repoussés contre la paroi par la grande vacuole »). → Phrase sous la figure : « On voit la paroi à l'extérieur, la membrane juste dessous, et le cytoplasme réduit à une mince bande autour de la vacuole. »
