@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une bille d'acier lance une chaîne de chocs avec 50 mJ. Il y a cinq billes identiques en ligne : à chacun des quatre chocs, la bille frappée reçoit 90 % de l'énergie cinétique de la précédente. Quelle énergie la cinquième bille reçoit-elle, en mJ (à 0,1 près) ?",
+      "prompt": "Cinq billes d'acier identiques sont en ligne. La première frappe la deuxième avec 50 mJ d'énergie cinétique, la deuxième frappe la troisième, et ainsi de suite. À chacun des quatre chocs, la bille frappée reçoit 90 % de l'énergie cinétique de celle qui la frappe. Quelle énergie la cinquième bille reçoit-elle, en mJ (à 0,1 près) ?",
       "answerKey": {
         "value": 32.8,
         "tolerance": 0.1,
@@ -18,7 +18,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quatre véhicules roulent en translation. Camionnette : 2,0 t à 72 km/h. Voiture : 1,0 t à 25 m/s. Minibus : 3,0 t à 18 m/s. Berline : 1,5 t à 90 km/h. Quelle comparaison la règle « Ec croît avec la masse et la vitesse » permet-elle d'affirmer ?",
+      "prompt": "Quatre véhicules roulent en translation. Camionnette : 2,0 t à 72 km/h. Voiture : 1,0 t à 25 m·s⁻¹. Minibus : 3,0 t à 18 m·s⁻¹. Berline : 1,5 t à 90 km/h. Quelle comparaison la règle « Ec croît avec la masse et la vitesse » permet-elle d'affirmer ?",
       "options": [
         {
           "id": "a",
@@ -41,12 +41,12 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La berline (1,5 t, 25 m/s) est plus lourde que la voiture (1,0 t) à la même vitesse : elle a plus d'Ec. Ailleurs, masse et vitesse varient en sens contraires.",
+      "explanation": "La berline (1,5 t, 25 m·s⁻¹) est plus lourde que la voiture (1,0 t) à la même vitesse : elle a plus d'Ec. Ailleurs, masse et vitesse varient en sens contraires.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une voiture du manuel a 400 kJ à 100 km/h et 100 kJ à 50 km/h. Elle freine de 100 à 50 km/h. Ses quatre freins identiques reçoivent ensemble, par chaleur, 90 % de l'énergie cinétique perdue. Quelle énergie reçoit chaque frein, en kJ ?",
+      "prompt": "Une voiture du manuel a 400 kJ à 100 km/h et 100 kJ à 50 km/h. Elle freine de 100 à 50 km/h. Ses quatre freins reçoivent ensemble, par chaleur, 90 % de l'énergie cinétique perdue, à parts égales. Quelle énergie reçoit chaque frein, en kJ ?",
       "answerKey": {
         "value": 67.5,
         "tolerance": 0.5,
@@ -56,27 +56,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un solide, lancé par un corps qui descend au bout d'un fil, fait remonter ce corps après avoir déroulé tout le fil. Au point le plus bas, on ajoute vite des surcharges au corps. Que devient le nombre de tours n' pendant la remontée ?",
+      "prompt": "Un corps descend au bout d'un fil et lance un solide, qui fait n = 12 tours. Le fil s'enroule ensuite dans l'autre sens et, malgré les frottements, le corps remonte pendant n' = 12 tours. Qu'a-t-on fait, très vite, au point le plus bas ?",
       "options": [
         {
           "id": "a",
-          "text": "Il augmente, le corps étant désormais bien plus lourd"
+          "text": "On a ajouté une surcharge au corps"
         },
         {
           "id": "b",
-          "text": "Il diminue, l'énergie étant plus vite consommée"
+          "text": "On a retiré une surcharge du corps"
         },
         {
           "id": "c",
-          "text": "Il ne change pas, l'énergie étant la même"
+          "text": "On n'a rien changé à l'ensemble"
         },
         {
           "id": "d",
-          "text": "Il devient nul, le corps restant en bas"
+          "text": "On a freiné le solide avec la main",
+          "misconceptionTag": "phys.ec.motrice-resistante-confondues"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'énergie cinétique au point bas ne change pas, mais un corps plus lourd en demande davantage à chaque tour de remontée : il faut moins de tours pour la consommer.",
+      "explanation": "Sans rien changer, les frottements donneraient n' plus petit que n. Pour faire autant de tours avec la même énergie cinétique au départ, il faut en consommer moins à chaque tour : le corps à soulever a été allégé.",
       "difficulty": 3
     },
     {
@@ -91,7 +92,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Deux enfants montent sur une trottinette et ne poussent plus. Cas 1 : A court en poussant B déjà monté, puis saute à la vitesse V de l'engin. Cas 2 : B roule seul à V ; A, immobile au bord, saute au passage. Que dire des distances d₁ et d₂ parcourues ensuite ?",
+      "prompt": "Deux enfants montent sur une trottinette et ne poussent plus ; la route est plate. Cas 1 : A court en poussant B déjà monté, puis saute à la vitesse V de l'engin. Cas 2 : B roule seul à V ; A, immobile au bord, saute au passage. Que dire des distances d₁ et d₂ parcourues ensuite ?",
       "options": [
         {
           "id": "a",

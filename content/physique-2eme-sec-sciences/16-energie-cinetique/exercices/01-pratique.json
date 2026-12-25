@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Deux voiturettes identiques sont en translation. La première roule à 18 km/h, la seconde à 6,0 m/s. De combien la vitesse de celle qui a la plus grande énergie cinétique dépasse-t-elle l'autre, en m/s ?",
+      "prompt": "Deux voiturettes identiques sont en translation. La première roule à 18 km/h, la seconde à 6,0 m·s⁻¹. De combien la vitesse de celle qui a la plus grande énergie cinétique dépasse-t-elle l'autre, en m·s⁻¹ ?",
       "answerKey": {
         "value": 1.0,
         "tolerance": 0.05,
-        "unit": "m/s"
+        "unit": "m·s⁻¹"
       },
-      "explanation": "18 km/h = 18 / 3,6 = 5,0 m/s. Même masse : la plus rapide a la plus grande Ec, ici celle à 6,0 m/s. L'écart vaut 6,0 − 5,0, soit 1 m/s.",
+      "explanation": "18 km/h = 18 / 3,6 = 5,0 m·s⁻¹. Même masse : la plus rapide a la plus grande Ec, ici celle à 6,0 m·s⁻¹. L'écart vaut 6,0 − 5,0, soit 1 m·s⁻¹.",
       "difficulty": 1
     },
     {
@@ -55,28 +55,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un cheval fait tourner une noria qui monte l'eau d'un puits. Dans cette chaîne, quel est le convertisseur qui produit la force motrice ?",
+      "type": "ordering",
+      "prompt": "Un cycliste roule de nuit ; la dynamo de son phare frotte contre la roue arrière. Range les maillons de cette chaîne, de la source d'énergie jusqu'au phare.",
       "options": [
         {
           "id": "a",
-          "text": "Le fourrage et l'oxygène que le cheval consomme en travaillant",
-          "misconceptionTag": "phys.ec.source-convertisseur-confondus"
+          "text": "La roue arrière qui tourne"
         },
         {
           "id": "b",
-          "text": "Les muscles du cheval, en tournant autour du puits"
+          "text": "Les muscles du cycliste"
         },
         {
           "id": "c",
-          "text": "L'eau qui est montée du fond vers la surface"
+          "text": "La dynamo, qui alimente le phare"
         },
         {
           "id": "d",
-          "text": "La nature, qui a fait pousser le fourrage"
+          "text": "Les aliments et l'oxygène"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les muscles convertissent l'énergie de la combustion des aliments en force motrice. Le fourrage et l'oxygène forment le réservoir ; la noria et l'eau reçoivent l'énergie.",
+      "answerKey": {
+        "order": ["d", "b", "a", "c"]
+      },
+      "explanation": "Les aliments et l'oxygène sont le réservoir. Les muscles les convertissent en force motrice, qui donne à la roue de l'énergie cinétique de rotation. La roue entraîne la dynamo, qui alimente le phare.",
       "difficulty": 1
     },
     {
@@ -113,7 +115,7 @@
         "tolerance": 0.05,
         "unit": "voitures"
       },
-      "explanation": "5 MJ = 5 000 kJ. 5 000 / 400 = 12,5 voitures, soit l'énergie cinétique de 12,5 voitures.",
+      "explanation": "5 MJ = 5 000 kJ. 5 000 / 400 = 12,5 : il faudrait 12,5 voitures. Le camion va moins vite, mais sa masse est bien plus grande.",
       "difficulty": 2
     }
   ]
