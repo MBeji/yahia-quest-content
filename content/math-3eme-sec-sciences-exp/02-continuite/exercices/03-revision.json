@@ -1,0 +1,162 @@
+{
+  "title": "⭐⭐ Révision : Images et solutions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = x³ − 3x − 1. Dans lequel de ces intervalles le théorème garantit-il une solution de f(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−3 ; −2]"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "[1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2 ; 3]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f est un polynôme, continu sur ℝ. f(1) = −3 et f(2) = 1 : 0 est entre les deux. Sur [−3 ; −2], f va de −19 à −3 ; sur [0 ; 1], de −1 à −3 ; sur [2 ; 3], de 1 à 17 : aucun changement de signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x² + 2x − 1. Quelle est l'image f([−3 ; 0]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−2 ; −1]"
+        },
+        {
+          "id": "b",
+          "text": "[−2 ; 2]"
+        },
+        {
+          "id": "c",
+          "text": "[−1 ; 2]",
+          "misconceptionTag": "math.fn.image-intervalle-par-les-bornes"
+        },
+        {
+          "id": "d",
+          "text": "[−2 ; 14]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = (x + 1)² − 2 décroît sur [−3 ; −1] puis croît sur [−1 ; 0]. f(−3) = 2, f(−1) = −2 et f(0) = −1 : l'image est [−2 ; 2]. [−1 ; 2] ne regarde que les bornes, [−2 ; −1] oublie le morceau de gauche et 14 vient de 2 × (−3) calculé avec le signe +.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = √(x + 4) − 1. Quelle est l'image f(]−3 ; 5]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 2[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 2[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "]1 ; 3]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue et strictement croissante. La borne −3 est exclue et la racine vaut 1 en −3 : f(x) > 0. La borne 5 est prise : f(5) = 3 − 1 = 2. L'image est ]0 ; 2]. ]1 ; 3] oublie de retrancher 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue sur ℝ, avec f(x) = x + 5 si x ≤ −2 et f(x) = x² − 4 si x ≥ 1. Sur ]−2 ; 1[, f est affine. Quelle est son expression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−x/2 + 2",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−2x + 1"
+        },
+        {
+          "id": "c",
+          "text": "−2x − 1"
+        },
+        {
+          "id": "d",
+          "text": "2x + 7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La continuité impose les valeurs f(−2) = 3 et f(1) = −3. La pente est (−3 − 3)/(1 − (−2)) = −2, et la droite passe par (−2 ; 3) : y = −2x − 1. La droite −x/2 + 2 inverse le quotient de la pente, −2x + 1 manque les deux points et 2x + 7 donne 9 en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "E désigne la partie entière et f(x) = x + E(x). Lequel de ces intervalles ne contient aucun point de discontinuité de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 2["
+        },
+        {
+          "id": "b",
+          "text": "[1 ; 2["
+        },
+        {
+          "id": "c",
+          "text": "[1 ; 2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "]1 ; 3]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [1 ; 2[, E(x) = 1 : la fonction est x + 1, affine, donc continue. [1 ; 2] ajoute la borne 2, où la valeur saute de près de 3 à 4. [0 ; 2[ contient un saut en 1, et ]1 ; 3] un saut en 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "g(x) = x³ + 2x − 5 change de signe sur [1 ; 2]. Après deux calculs en des milieux successifs, quel intervalle contient la solution de g(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; 1,25]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        },
+        {
+          "id": "b",
+          "text": "[1,25 ; 1,5]"
+        },
+        {
+          "id": "c",
+          "text": "[1,5 ; 1,75]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        },
+        {
+          "id": "d",
+          "text": "[1,75 ; 2]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(1) = −2 et g(2) = 7. Premier milieu : g(1,5) = 1,375 > 0, on garde [1 ; 1,5]. Deuxième milieu : g(1,25) ≈ −0,55 < 0, on garde [1,25 ; 1,5].",
+      "difficulty": 2
+    }
+  ]
+}

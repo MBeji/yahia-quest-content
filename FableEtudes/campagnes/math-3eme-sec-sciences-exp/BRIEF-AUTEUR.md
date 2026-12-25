@@ -39,7 +39,8 @@ l'œil sur une figure n'est jamais une clé.
 - Pas d'option absurde, synonyme, « consensus » ou seule marquée ; pas d'explication qui cite une option
   par lettre ou rang ; pas de question qui en révèle une autre ou qui rejoue un `::: verifie` ;
   pas de difficulté 3 sur du rappel ; rien de testé qui ne soit enseigné ; pas deux questions à même tâche.
-- Pas de LaTeX : Unicode. Calculable à la main.
+- Pas de LaTeX : Unicode. Calculable à la main. **Notation unique de la matière** : intervalles et couples au
+  point-virgule (`[a ; b]`, `]−∞ ; 2[`, `M(x ; y)`), virgule décimale (`1,25`), vrai signe moins `−`.
 
 ## Contrôle
 `bash FableEtudes/campagnes/math-3eme-sec-sciences-exp/chk.sh NN` : 0 erreur, avertissements de ton

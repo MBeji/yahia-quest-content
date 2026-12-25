@@ -6,7 +6,8 @@ Tu sais lire une courbe et repérer un saut. Ce chapitre donne un sens précis �
 
 ## 🔬 Continuité en un réel
 
-Une machine calcule y = 3x − 1. On veut une sortie à moins de 0,3 de la valeur 5, obtenue en x = 2. Avec quelle précision faut-il régler x autour de 2 ?
+Une machine calcule y = 3x − 1.
+On veut une sortie à moins de 0,3 de la valeur 5, obtenue en x = 2. Avec quelle précision faut-il régler x autour de 2 ?
 
 ::: definition
 Soit f définie sur un intervalle ouvert I et a un réel de I. f est **continue en a** si, pour tout nombre β > 0, il existe un nombre α > 0 tel que si x appartient à I et |x − a| < α, alors |f(x) − f(a)| < β. Sinon, f est **discontinue en a**.
@@ -66,7 +67,8 @@ Soit f définie sur un intervalle ouvert I et a un réel de I. f est **continue 
 <line x1="186" y1="165" x2="186" y2="171" stroke="#0f172a" stroke-width="1.2"/>
 <text x="186" y="183" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <line x1="79" y1="134" x2="85" y2="134" stroke="#0f172a" stroke-width="1.2"/>
-<text x="75" y="138" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
+<text x="75" y="138" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"></text>
+<text x="73" y="127" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text>
 <line x1="79" y1="66" x2="85" y2="66" stroke="#0f172a" stroke-width="1.2"/>
 <text x="75" y="70" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <text x="269.2" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_h</text>
@@ -91,7 +93,8 @@ Continue en a : pour tout β > 0, on trouve α > 0 qui garde f(x) à moins de β
 
 ## 🧱 Les fonctions usuelles
 
-Faudra-t-il chercher un α pour chaque nouvelle formule, par exemple x⁴ − 3x + 2 ? Non : des résultats admis le font une fois pour toutes.
+Faudra-t-il chercher un α pour chaque nouvelle formule,
+par exemple x⁴ − 3x + 2 ? Non : des résultats admis le font une fois pour toutes.
 
 ::: propriete
 (Théorème admis.) Les fonctions constantes, affines, x ↦ x² et plus généralement les fonctions **polynômes** sont continues en tout réel. x ↦ 1/x est continue en tout réel non nul. x ↦ √x est continue en tout réel strictement positif. Toute fonction **rationnelle** est continue en tout réel où elle est définie.
@@ -127,7 +130,8 @@ Polynôme : continue partout ; rationnelle : continue là où elle est définie.
 
 ## ➕ Valeur absolue et opérations
 
-La fonction m(x) = |x² − 4x| + 1/(x + 1) n'appartient à aucune famille. Comment justifier sa continuité en 2 ?
+La fonction m(x) = |x² − 4x| + 1/(x + 1) n'appartient à aucune famille.
+Comment justifier sa continuité en 2 ?
 
 ::: propriete
 Soit f et g définies sur un intervalle ouvert I, a un réel de I et k un réel. Si f est continue en a, alors |f| l'est. Si f et g sont continues en a, alors f + g, fg et kf le sont ; 1/f l'est si f(a) ≠ 0 ; f/g l'est si g(a) ≠ 0.
@@ -153,7 +157,8 @@ Soit f et g définies sur un intervalle ouvert I, a un réel de I et k un réel.
 <circle cx="85" cy="41.67" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <circle cx="85" cy="128.33" r="3.8" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
 <line x1="82" y1="41.67" x2="88" y2="41.67" stroke="#0f172a" stroke-width="1.2"/>
-<text x="78" y="45.67" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="78" y="45.67" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"></text>
+<text x="76" y="34.67" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <line x1="82" y1="128.33" x2="88" y2="128.33" stroke="#0f172a" stroke-width="1.2"/>
 <text x="92" y="132.33" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−2</text>
 <text x="120" y="32.67" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
@@ -165,7 +170,8 @@ Soit f et g définies sur un intervalle ouvert I, a un réel de I et k un réel.
 <polyline points="265,41.67 266.17,41.67 267.33,41.67 268.5,41.67 269.67,41.67 270.83,41.67 272,41.67 273.17,41.67 274.33,41.67 275.5,41.67 276.67,41.67 277.83,41.67 279,41.67 280.17,41.67 281.33,41.67 282.5,41.67 283.67,41.67 284.83,41.67 286,41.67 287.17,41.67 288.33,41.67 289.5,41.67 290.67,41.67 291.83,41.67 293,41.67 294.17,41.67 295.33,41.67 296.5,41.67 297.67,41.67 298.83,41.67 300,41.67 301.17,41.67 302.33,41.67 303.5,41.67 304.67,41.67 305.83,41.67 307,41.67 308.17,41.67 309.33,41.67 310.5,41.67 311.67,41.67 312.83,41.67 314,41.67 315.17,41.67 316.33,41.67 317.5,41.67 318.67,41.67 319.83,41.67 321,41.67 322.17,41.67 323.33,41.67 324.5,41.67 325.67,41.67 326.83,41.67 328,41.67 329.17,41.67 330.33,41.67 331.5,41.67 332.67,41.67 333.83,41.67 335,41.67" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="265" cy="41.67" r="3.8" fill="#b45309" stroke="#b45309" stroke-width="1.8"/>
 <line x1="262" y1="41.67" x2="268" y2="41.67" stroke="#0f172a" stroke-width="1.2"/>
-<text x="258" y="45.67" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="258" y="45.67" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"></text>
+<text x="256" y="34.67" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
 <text x="300" y="32.67" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_|f|</text>
 </svg>
 :::
@@ -190,7 +196,8 @@ Somme, produit, |f| : la continuité se transmet ; pour un quotient, le dénomin
 
 ## 🌱 La racine carrée d'une fonction
 
-Pour q(x) = √((x − 1)/(x + 2)), la racine porte sur un quotient. Est-elle continue en 3 ?
+Pour q(x) = √((x − 1)/(x + 2)), la racine porte sur un quotient.
+Est-elle continue en 3 ?
 
 ::: propriete
 Soit f définie et **positive** sur un intervalle ouvert I, et a un réel de I. Si f est continue en a, alors √f est continue en a.
@@ -222,7 +229,8 @@ x² − 2x + 5 = (x − 1)² + 4 : ce polynôme est continu et positif sur ℝ. 
 
 ## ↔️ Continuité à droite, à gauche
 
-La partie entière E monte par paliers. En 2, elle saute : mais saute-t-elle des deux côtés ?
+La partie entière E monte par paliers.
+En 2, elle saute : mais saute-t-elle des deux côtés ?
 
 ::: definition
 Soit f définie sur un intervalle I et a dans I. f est **continue à droite en a** si, pour tout β > 0, il existe α > 0 tel que si x ∈ I et 0 ≤ x − a < α, alors |f(x) − f(a)| < β. **Continue à gauche en a** : même phrase avec 0 ≤ a − x < α.
@@ -296,7 +304,8 @@ Continue en a = continue à droite et à gauche ; au bord d'un domaine, un seul 
 
 ## 📏 Continuité sur un intervalle
 
-On impose : f(x) = −2 si x ≤ −1, f(x) = x² si x ≥ 2, f affine entre les deux, et aucun saut. Quelle droite relie les morceaux ?
+On impose : f(x) = −2 si x ≤ −1, f(x) = x² si x ≥ 2, f affine entre les deux, et aucun saut.
+Quelle droite relie les morceaux ?
 
 ::: definition
 f est **continue sur ]a ; b[** si elle est continue en tout réel de ]a ; b[. Sur ]a ; b], il faut en plus la continuité à gauche en b ; sur [a ; b[, à droite en a ; sur [a ; b], les deux. Les bornes ouvertes peuvent être infinies.
@@ -360,7 +369,8 @@ Sur un intervalle : l'intérieur d'abord, puis le seul côté utile à chaque bo
 
 ## 🎞️ Image d'un intervalle
 
-Entre x = −2 et x = 1, quelles valeurs prend x² ? Les bornes donnent 4 et 1 : est-ce pour autant [1 ; 4] ?
+Entre x = −2 et x = 1,
+quelles valeurs prend x² ? Les bornes donnent 4 et 1 : est-ce pour autant [1 ; 4] ?
 
 ::: definition
 L'image d'une partie A par f est l'ensemble f(A) = {f(x) ; x ∈ A}.
@@ -432,7 +442,8 @@ Variations d'abord, images ensuite ; la continuité assure que tout ce qui est e
 
 ## 🎯 L'équation f(x) = k
 
-L'équation x³ + x − 1 = 0 ne se résout avec aucune formule connue de toi. A-t-elle pourtant une solution ?
+L'équation x³ + x − 1 = 0 ne se résout avec aucune formule connue de toi.
+A-t-elle pourtant une solution ?
 
 ::: propriete
 (Théorème admis.) Soit f **continue** sur un intervalle I, a et b dans I avec a < b. Pour tout réel k compris entre f(a) et f(b), l'équation f(x) = k possède **au moins** une solution dans [a ; b].
@@ -458,7 +469,7 @@ L'équation x³ + x − 1 = 0 ne se résout avec aucune formule connue de toi. A
 <line x1="64.86" y1="194.31" x2="70.86" y2="194.31" stroke="#0f172a" stroke-width="1.2"/>
 <text x="60.86" y="198.31" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text>
 <text x="190.58" y="115.34" text-anchor="end" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">α</text>
-<text x="275.86" y="22.18" text-anchor="start" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
+<text x="285.86" y="28.18" text-anchor="start" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C_f</text>
 </svg>
 :::
 
@@ -482,7 +493,7 @@ Vérifie la continuité, calcule f(a) et f(b), place k. Pour approcher, garde à
 :::
 
 ::: verifie À toi : un seul pas
-On sait que α est l'unique solution de x³ + x − 3 = 0 dans [1 ; 2]. Dans quelle moitié se trouve-t-elle ?
+On admet que x³ + x − 3 = 0 a une seule solution α, située dans [1 ; 2]. Dans quelle moitié de cet intervalle est-elle ?
 
 ---
 

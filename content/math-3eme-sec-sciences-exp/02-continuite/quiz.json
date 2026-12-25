@@ -1,0 +1,184 @@
+{
+  "title": "Test de compréhension ⭐ : Continuité",
+  "questions": [
+    {
+      "prompt": "Soit f(x) = 5x + 2. Laquelle de ces valeurs de α garantit que |x − 1| < α entraîne |f(x) − 7| < 0,2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = 0,04"
+        },
+        {
+          "id": "b",
+          "text": "α = 0,1"
+        },
+        {
+          "id": "c",
+          "text": "α = 0,2",
+          "misconceptionTag": "math.fn.alpha-pris-egal-a-beta"
+        },
+        {
+          "id": "d",
+          "text": "α = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(1) = 7 et |f(x) − 7| = |5x − 5| = 5 × |x − 1|. Cette quantité est inférieure à 0,2 dès que |x − 1| < 0,04. Avec α = 0,1, l'écart sur f(x) peut approcher 0,5 ; avec 0,2 (la valeur de β elle-même), 1 ; avec 1 (la valeur de a), 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi les quatre courbes ci-dessous, une seule représente une fonction discontinue en 1. Laquelle ?\n<svg viewBox=\"0 0 300 230\">\n<title>Quatre courbes notées C_f, C_g, C_h et C_k, observées en x = 1</title>\n<line x1=\"10\" y1=\"92.16\" x2=\"140\" y2=\"92.16\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"31.67\" y1=\"105\" x2=\"31.67\" y2=\"10\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"140,92.16 132,88.16 132,96.16\" fill=\"#0f172a\"/>\n<polygon points=\"31.67,10 27.67,18 35.67,18\" fill=\"#0f172a\"/>\n<line x1=\"75\" y1=\"89.16\" x2=\"75\" y2=\"95.16\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"75\" y=\"107.16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<polyline points=\"31.67,62.26 33.33,63.04 34.99,63.79 36.65,64.5 38.31,65.18 39.97,65.82 41.63,66.44 43.29,67.01 44.96,67.55 46.62,68.06 48.28,68.54 49.94,68.98 51.6,69.38 53.26,69.76 54.92,70.1 56.58,70.4 58.24,70.67 59.91,70.91 61.57,71.11 63.23,71.28 64.89,71.42 66.55,71.52 68.21,71.58 69.87,71.62 71.53,71.62 73.19,71.58 74.86,71.51 76.52,71.41 78.18,71.27 79.84,71.1 81.5,70.9 83.16,70.66 84.82,70.39 86.48,70.08 88.14,69.74 89.81,69.37 91.47,68.96 93.13,68.52 94.79,68.04 96.45,67.53 98.11,66.99 99.77,66.41 101.43,65.8 103.09,65.15 104.76,64.47 106.42,63.76 108.08,63.01 109.74,62.23 111.4,61.41 113.06,60.56 114.72,59.68 116.38,58.76 118.04,57.81 119.71,56.82 121.37,55.81 123.03,54.75 124.69,53.66 126.35,52.54 128.01,51.39 129.67,50.2 131.33,48.98\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<text x=\"114\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n<line x1=\"160\" y1=\"92.16\" x2=\"290\" y2=\"92.16\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"181.67\" y1=\"105\" x2=\"181.67\" y2=\"10\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"290,92.16 282,88.16 282,96.16\" fill=\"#0f172a\"/>\n<polygon points=\"181.67,10 177.67,18 185.67,18\" fill=\"#0f172a\"/>\n<line x1=\"225\" y1=\"89.16\" x2=\"225\" y2=\"95.16\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"225\" y=\"107.16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<polyline points=\"181.67,25.41 203.33,48.51 225,71.62\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"225,71.62 253.17,48.26 281.33,24.89\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<text x=\"264\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_g</text>\n<line x1=\"10\" y1=\"207.16\" x2=\"140\" y2=\"207.16\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"31.67\" y1=\"220\" x2=\"31.67\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"140,207.16 132,203.16 132,211.16\" fill=\"#0f172a\"/>\n<polygon points=\"31.67,125 27.67,133 35.67,133\" fill=\"#0f172a\"/>\n<line x1=\"75\" y1=\"204.16\" x2=\"75\" y2=\"210.16\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"75\" y=\"222.16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<polyline points=\"31.67,166.08 32.39,165.74 33.11,165.4 33.83,165.05 34.56,164.71 35.28,164.37 36,164.03 36.72,163.68 37.44,163.34 38.17,163 38.89,162.66 39.61,162.32 40.33,161.97 41.06,161.63 41.78,161.29 42.5,160.95 43.22,160.6 43.94,160.26 44.67,159.92 45.39,159.58 46.11,159.23 46.83,158.89 47.56,158.55 48.28,158.21 49,157.86 49.72,157.52 50.44,157.18 51.17,156.84 51.89,156.5 52.61,156.15 53.33,155.81 54.06,155.47 54.78,155.13 55.5,154.78 56.22,154.44 56.94,154.1 57.67,153.76 58.39,153.41 59.11,153.07 59.83,152.73 60.56,152.39 61.28,152.05 62,151.7 62.72,151.36 63.44,151.02 64.17,150.68 64.89,150.33 65.61,149.99 66.33,149.65 67.06,149.31 67.78,148.96 68.5,148.62 69.22,148.28 69.94,147.94 70.67,147.59 71.39,147.25 72.11,146.91 72.83,146.57 73.56,146.23 74.28,145.88 75,145.54\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"75,186.62 75.94,186.45 76.88,186.29 77.82,186.12 78.76,185.95 79.69,185.79 80.63,185.62 81.57,185.45 82.51,185.29 83.45,185.12 84.39,184.95 85.33,184.79 86.27,184.62 87.21,184.45 88.14,184.29 89.08,184.12 90.02,183.95 90.96,183.78 91.9,183.62 92.84,183.45 93.78,183.28 94.72,183.12 95.66,182.95 96.59,182.78 97.53,182.62 98.47,182.45 99.41,182.28 100.35,182.12 101.29,181.95 102.23,181.78 103.17,181.61 104.11,181.45 105.04,181.28 105.98,181.11 106.92,180.95 107.86,180.78 108.8,180.61 109.74,180.45 110.68,180.28 111.62,180.11 112.56,179.95 113.49,179.78 114.43,179.61 115.37,179.45 116.31,179.28 117.25,179.11 118.19,178.94 119.13,178.78 120.07,178.61 121.01,178.44 121.94,178.28 122.88,178.11 123.82,177.94 124.76,177.78 125.7,177.61 126.64,177.44 127.58,177.28 128.52,177.11 129.46,176.94 130.39,176.78 131.33,176.61\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<circle cx=\"75\" cy=\"145.54\" r=\"3.8\" fill=\"#b45309\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<circle cx=\"75\" cy=\"186.62\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<text x=\"114\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_h</text>\n<line x1=\"160\" y1=\"207.16\" x2=\"290\" y2=\"207.16\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"181.67\" y1=\"220\" x2=\"181.67\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"290,207.16 282,203.16 282,211.16\" fill=\"#0f172a\"/>\n<polygon points=\"181.67,125 177.67,133 185.67,133\" fill=\"#0f172a\"/>\n<line x1=\"225\" y1=\"204.16\" x2=\"225\" y2=\"210.16\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"225\" y=\"222.16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<polyline points=\"181.67,199.45 182.77,199.45 183.88,199.45 184.99,199.44 186.1,199.44 187.2,199.44 188.31,199.43 189.42,199.42 190.53,199.41 191.63,199.4 192.74,199.38 193.85,199.36 194.96,199.34 196.06,199.31 197.17,199.27 198.28,199.22 199.39,199.16 200.49,199.08 201.6,198.99 202.71,198.86 203.81,198.71 204.92,198.52 206.03,198.28 207.14,197.99 208.24,197.62 209.35,197.16 210.46,196.59 211.57,195.89 212.67,195.04 213.78,194 214.89,192.74 216,191.23 217.1,189.45 218.21,187.37 219.32,184.98 220.43,182.27 221.53,179.28 222.64,176.05 223.75,172.63 224.86,169.11 225.96,165.58 227.07,162.12 228.18,158.83 229.29,155.78 230.39,153 231.5,150.52 232.61,148.36 233.71,146.5 234.82,144.93 235.93,143.61 237.04,142.51 238.14,141.61 239.25,140.87 240.36,140.27 241.47,139.79 242.57,139.4 243.68,139.08 244.79,138.83 245.9,138.63 247,138.47 248.11,138.34 249.22,138.24 250.33,138.16 251.43,138.09 252.54,138.04 253.65,138 254.76,137.97 255.86,137.94 256.97,137.92 258.08,137.9 259.19,137.89 260.29,137.88 261.4,137.87 262.51,137.86 263.61,137.86 264.72,137.85 265.83,137.85 266.94,137.85 268.04,137.85 269.15,137.84 270.26,137.84 271.37,137.84 272.47,137.84 273.58,137.84 274.69,137.84 275.8,137.84 276.9,137.84 278.01,137.84 279.12,137.84 280.23,137.84 281.33,137.84\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<text x=\"264\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_k</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_f"
+        },
+        {
+          "id": "b",
+          "text": "C_g",
+          "misconceptionTag": "math.fn.point-anguleux-juge-discontinu"
+        },
+        {
+          "id": "c",
+          "text": "C_h"
+        },
+        {
+          "id": "d",
+          "text": "C_k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C_h présente un saut en 1 : le point plein est en haut, et la branche de droite repart plus bas, d'un point vide. C_f est lisse, C_g fait une pointe mais se trace sans lever le crayon, C_k monte très vite sans aucun saut. Ni une pointe ni une forte pente ne sont des discontinuités.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est continue sur [0 ; 5], croissante sur [0 ; 2] et décroissante sur [2 ; 5], avec f(0) = 1, f(2) = 6 et f(5) = −1. Quelle est f([0 ; 5]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−1 ; 1]",
+          "misconceptionTag": "math.fn.image-intervalle-par-les-bornes"
+        },
+        {
+          "id": "b",
+          "text": "[−1 ; 6]"
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 5]"
+        },
+        {
+          "id": "d",
+          "text": "[1 ; 6]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [0 ; 2], f prend les valeurs de 1 à 6 ; sur [2 ; 5], les valeurs de 6 à −1. La réunion est [−1 ; 6]. [−1 ; 1] ne regarde que les images des bornes et manque le sommet ; [1 ; 6] oublie la descente ; [0 ; 5] est l'intervalle des x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur lequel de ces intervalles la fonction x ↦ (x + 1)/(x² − x − 2) est-elle continue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−2 ; 1[",
+          "misconceptionTag": "math.fn.condition-de-definition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "]−1 ; 2["
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 3[",
+          "misconceptionTag": "math.fn.condition-de-definition-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "]1 ; 4[",
+          "misconceptionTag": "math.fn.condition-de-definition-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² − x − 2 = (x + 1)(x − 2) s'annule en −1 et en 2. La fonction est rationnelle : elle est continue sur tout intervalle qui ne contient ni −1 ni 2, donc sur ]−1 ; 2[. L'intervalle ]−2 ; 1[ contient −1 (le facteur x + 1 du numérateur ne le rend pas définie) ; ]0 ; 3[ et ]1 ; 4[ contiennent 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe ci-dessous est celle d'une fonction f. Comment est f en 1 ?\n<svg viewBox=\"0 0 300 230\">\n<title>Courbe en deux morceaux : un point plein d'ordonnée 3 et un point vide d'ordonnée 1 à l'abscisse 1</title>\n<line x1=\"25\" y1=\"176.85\" x2=\"275\" y2=\"176.85\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"129.17\" y1=\"205\" x2=\"129.17\" y2=\"15\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"275,176.85 267,172.85 267,180.85\" fill=\"#0f172a\"/>\n<polygon points=\"129.17,15 125.17,23 133.17,23\" fill=\"#0f172a\"/>\n<polyline points=\"45.83,176.85 47.92,175.09 50,173.33 52.08,171.57 54.17,169.81 56.25,168.06 58.33,166.3 60.42,164.54 62.5,162.78 64.58,161.02 66.67,159.26 68.75,157.5 70.83,155.74 72.92,153.98 75,152.22 77.08,150.46 79.17,148.7 81.25,146.94 83.33,145.19 85.42,143.43 87.5,141.67 89.58,139.91 91.67,138.15 93.75,136.39 95.83,134.63 97.92,132.87 100,131.11 102.08,129.35 104.17,127.59 106.25,125.83 108.33,124.07 110.42,122.31 112.5,120.56 114.58,118.8 116.67,117.04 118.75,115.28 120.83,113.52 122.92,111.76 125,110 127.08,108.24 129.17,106.48 131.25,104.72 133.33,102.96 135.42,101.2 137.5,99.44 139.58,97.69 141.67,95.93 143.75,94.17 145.83,92.41 147.92,90.65 150,88.89 152.08,87.13 154.17,85.37 156.25,83.61 158.33,81.85 160.42,80.09 162.5,78.33 164.58,76.57 166.67,74.81 168.75,73.06 170.83,71.3\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"170.83,141.67 172.43,141.64 174.03,141.56 175.62,141.43 177.22,141.25 178.82,141.02 180.42,140.74 182.01,140.4 183.61,140.01 185.21,139.57 186.81,139.08 188.4,138.54 190,137.94 191.6,137.3 193.19,136.6 194.79,135.85 196.39,135.05 197.99,134.2 199.58,133.29 201.18,132.33 202.78,131.33 204.38,130.27 205.97,129.15 207.57,127.99 209.17,126.78 210.76,125.51 212.36,124.19 213.96,122.82 215.56,121.4 217.15,119.93 218.75,118.4 220.35,116.82 221.94,115.19 223.54,113.51 225.14,111.78 226.74,110 228.33,108.16 229.93,106.28 231.53,104.34 233.12,102.35 234.72,100.3 236.32,98.21 237.92,96.06 239.51,93.87 241.11,91.62 242.71,89.32 244.31,86.97 245.9,84.56 247.5,82.11 249.1,79.6 250.69,77.04 252.29,74.43 253.89,71.76 255.49,69.05 257.08,66.28 258.68,63.47 260.28,60.6 261.88,57.68 263.47,54.7 265.07,51.68 266.67,48.6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<circle cx=\"170.83\" cy=\"71.3\" r=\"3.8\" fill=\"#b45309\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<circle cx=\"170.83\" cy=\"141.67\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<line x1=\"170.83\" y1=\"173.85\" x2=\"170.83\" y2=\"179.85\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"170.83\" y=\"191.85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"126.17\" y1=\"141.67\" x2=\"132.17\" y2=\"141.67\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"122.17\" y=\"145.67\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"126.17\" y1=\"71.3\" x2=\"132.17\" y2=\"71.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"122.17\" y=\"75.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"170.83\" y1=\"176.85\" x2=\"170.83\" y2=\"71.3\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<line x1=\"129.17\" y1=\"71.3\" x2=\"170.83\" y2=\"71.3\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<text x=\"254.17\" y=\"38.11\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Continue des deux côtés",
+          "misconceptionTag": "math.fn.continuite-un-seul-cote"
+        },
+        {
+          "id": "b",
+          "text": "Continue d'aucun côté"
+        },
+        {
+          "id": "c",
+          "text": "Continue à droite seulement",
+          "misconceptionTag": "math.fn.continuite-un-seul-cote"
+        },
+        {
+          "id": "d",
+          "text": "Continue à gauche seulement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le point plein d'abscisse 1 a pour ordonnée 3 : f(1) = 3. La branche de gauche arrive à ce point, donc f est continue à gauche en 1. La branche de droite part du point vide d'ordonnée 1 : f(x) reste loin de 3, donc f n'est pas continue à droite, ni continue en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ℝ par f(x) = 2 si x ≥ 0 et f(x) = −2 si x < 0. Quelle affirmation sur le réel 0 est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue, car |f| l'est",
+          "misconceptionTag": "math.fn.valeur-absolue-reciproque"
+        },
+        {
+          "id": "b",
+          "text": "f est continue, mais |f| ne l'est pas"
+        },
+        {
+          "id": "c",
+          "text": "|f| est continue, mais f ne l'est pas"
+        },
+        {
+          "id": "d",
+          "text": "Ni f ni |f| n'est continue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|f(x)| vaut 2 pour tout x : c'est une fonction constante, continue en 0. La fonction f, elle, vaut −2 à gauche de 0 et 2 en 0 : elle saute. La continuité de f entraîne celle de |f|, jamais l'inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces informations suffit pour affirmer que f(x) = 0 a au moins une solution dans [1 ; 3] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f définie sur [1 ; 3], f(1) = −2 et f(3) = 5",
+          "misconceptionTag": "math.fn.theoreme-sans-continuite"
+        },
+        {
+          "id": "b",
+          "text": "f continue sur [1 ; 3], f(1) = 2 et f(3) = 5"
+        },
+        {
+          "id": "c",
+          "text": "f continue sur ]1 ; 3[, f(1) = −2 et f(3) = 5",
+          "misconceptionTag": "math.fn.theoreme-sans-continuite"
+        },
+        {
+          "id": "d",
+          "text": "f continue sur [1 ; 3], f(1) = −2 et f(3) = 5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut la continuité sur [1 ; 3], bornes comprises, et 0 entre f(1) et f(3). Une fonction seulement définie peut sauter par-dessus 0 ; la continuité sur ]1 ; 3[ laisse un saut possible aux bornes. Avec 2 et 5, le théorème ne dit rien : 0 n'est pas entre les deux.",
+      "difficulty": 2
+    }
+  ]
+}
