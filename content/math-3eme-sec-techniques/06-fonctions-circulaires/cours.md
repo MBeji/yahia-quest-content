@@ -57,7 +57,7 @@ Sinus : impair ; cosinus : pair ; les deux : période 2π. Étude sur [0, π].
 La charge d'un circuit oscillant est q(t) = sin 5t. Juste après l'instant 0, on veut connaître le rapport q(t)/t.
 Vers quel nombre tend sin 5t / t quand t tend vers 0 ?
 
-::: propriete
+::: propriete Rappel : les dérivées
 Pour a ≠ 0, les fonctions x ↦ sin(ax + b) et x ↦ cos(ax + b) sont dérivables sur ℝ :
 - (sin(ax + b))' = a cos(ax + b) ;
 - (cos(ax + b))' = −a sin(ax + b).
@@ -250,12 +250,12 @@ Une période complète va d'une montée par zéro à la suivante, de π/4 à 9π
 
 Cas limite : la phase n'est définie qu'à un multiple de 2π près ; u(t) = 3 sin(t + 7π/4) est la même tension.
 
-::: verifie À toi : une autre trace
-Une tension s'écrit U sin(wt), U > 0, avec une crête à 5 et une période de 4π. Trouver U et w.
+::: verifie À toi : une amplitude négative ?
+Écrire u(t) = −5 sin 2t sous la forme b sin(2t + c) avec b > 0, puis donner son amplitude.
 
 ---
 
-La crête donne U = 5. La période vaut 2π/w = 4π, donc w = 1/2.
+Comme sin(X + π) = −sin X, on a u(t) = 5 sin(2t + π). L'amplitude est 5 : c'est |−5|, jamais un nombre négatif.
 :::
 
 ::: retenir

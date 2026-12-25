@@ -20,15 +20,15 @@
         },
         {
           "id": "c",
-          "text": "x ↦ x sin x"
+          "text": "x ↦ sin x + x²",
+          "misconceptionTag": "math.trig.parite-sinus-cosinus-confondues"
         },
         {
           "id": "d",
-          "text": "x ↦ sin x + x²",
-          "misconceptionTag": "math.trig.parite-sinus-cosinus-confondues"
+          "text": "x ↦ x sin x"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "explanation": "(−x) sin(−x) = (−x)(−sin x) = x sin x : la fonction est paire. x cos x est impaire, et les deux sommes mêlent un terme pair et un terme impair.",
       "difficulty": 2
     },
@@ -37,12 +37,12 @@
       "options": [
         {
           "id": "a",
-          "text": "1/2",
-          "misconceptionTag": "math.trig.coefficient-interne-oublie"
+          "text": "1"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "1/2",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
         },
         {
           "id": "c",
@@ -54,35 +54,33 @@
           "text": "2"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "explanation": "C'est le nombre dérivé en 0 de t ↦ sin(2t + π/3), dont la dérivée est 2 cos(2t + π/3). La limite vaut 2 × cos(π/3) = 1.",
       "difficulty": 2
     },
     {
-      "prompt": "La courbe de x ↦ sin(2x + 1) est l'image de celle de x ↦ sin 2x par une translation. De quel vecteur ?",
+      "prompt": "Pour étudier f(x) = sin(π/3 − 2x) sur [0, π], on pose X = π/3 − 2x. Quel intervalle X décrit-il ?",
       "options": [
         {
           "id": "a",
-          "text": "−i⃗",
+          "text": "[−2π/3, π/3]",
           "misconceptionTag": "math.trig.coefficient-interne-oublie"
         },
         {
           "id": "b",
-          "text": "−(1/2) i⃗"
+          "text": "[π/3, 7π/3]"
         },
         {
           "id": "c",
-          "text": "(1/2) i⃗",
-          "misconceptionTag": "math.fn.translation-sens-inverse"
+          "text": "[−5π/3, π/3]"
         },
         {
           "id": "d",
-          "text": "i⃗",
-          "misconceptionTag": "math.fn.translation-sens-inverse"
+          "text": "[−2π, 0]"
         }
       ],
-      "correctOption": "b",
-      "explanation": "sin(2x + 1) = sin(2(x + 1/2)) : le décalage porte sur x et vaut 1/2 vers la gauche, soit le vecteur −(1/2) i⃗.",
+      "correctOption": "c",
+      "explanation": "X vaut π/3 en x = 0 et π/3 − 2π = −5π/3 en x = π. Comme le coefficient de x est négatif, X décroît : il décrit [−5π/3, π/3].",
       "difficulty": 2
     },
     {
@@ -130,18 +128,19 @@
         },
         {
           "id": "b",
-          "text": "f(x) = |sin x| − 1"
-        },
-        {
-          "id": "c",
           "text": "f(x) = 1 − |sin x|"
         },
         {
+          "id": "c",
+          "text": "f(x) = |sin x| − 1"
+        },
+        {
           "id": "d",
-          "text": "f(x) = |sin x − 1|"
+          "text": "f(x) = |sin x − 1|",
+          "misconceptionTag": "math.fn.courbes-deduites-confondues"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "f(0) = −1 et f(π/2) = 0, avec des valeurs toujours négatives ou nulles : f(x) = |sin x| − 1. Les deux dernières expressions ne sont jamais négatives.",
       "difficulty": 2
     }
