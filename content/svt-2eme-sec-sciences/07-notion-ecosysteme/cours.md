@@ -31,7 +31,7 @@ Sur ce plan, on trace avant de partir l'itinéraire qui mène du chalet vert au 
 ::: exemple Rapporter un végétal et un petit animal
 
 1. Le végétal va dans un **sachet** en plastique, parce qu'il faut le rapporter pour l'identifier.
-2. Le petit animal se prend avec des **pinces** et va dans un **flacon**, pour ne pas le blesser avec les doigts.
+2. Le petit animal se prend avec des **pinces** et va dans un **flacon**, parce qu'il peut piquer ou mordre ; on le serre à peine pour ne pas le blesser.
 3. Chaque échantillon reçoit une **étiquette** à son nom, sinon on le confond au retour.
 
 :::
@@ -76,7 +76,7 @@ L'inclinaison des arbres indique la direction des **vents dominants**.
 
 ::: exemple Trouver la nature d'un sol
 
-1. On verse de l'acide chlorhydrique : une effervescence (des bulles) révèle du **calcaire**.
+1. On verse de l'acide chlorhydrique dilué : une effervescence (des bulles) révèle du **calcaire**.
 2. On mouille le sol à la pissette : une pâte que l'on peut modeler indique de l'**argile**.
 3. On frotte des grains sur une lame de verre : des grains durs qui la rayent font penser à du **sable**.
 
@@ -113,12 +113,12 @@ Peut-on affirmer qu'ils n'y vivent pas ?
 :::
 
 ::: figure Trois indices qui signalent un animal que l'on ne voit pas (dessin d'illustration)
-<svg viewBox="0 0 360 160"><title>Trois indices de présence : empreintes, crottes, nid de guêpes</title><rect x="4" y="4" width="352" height="152" rx="0" fill="#fefce8" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="40" cy="88" rx="9" ry="11" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="31" cy="74" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="40" cy="70" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="49" cy="74" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><ellipse cx="72" cy="58" rx="9" ry="11" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="63" cy="44" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="72" cy="40" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="81" cy="44" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><ellipse cx="162" cy="80" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="182" cy="70" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="194" cy="88" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="174" cy="94" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><path d="M273 47 L282 42 L291 47 L291 57 L282 62 L273 57 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M291 47 L300 42 L309 47 L309 57 L300 62 L291 57 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M264 63 L273 58 L282 63 L282 73 L273 78 L264 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M282 63 L291 58 L300 63 L300 73 L291 78 L282 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 63 L309 58 L318 63 L318 73 L309 78 L300 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M273 79 L282 74 L291 79 L291 89 L282 94 L273 89 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M291 79 L300 74 L309 79 L309 89 L300 94 L291 89 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><line x1="120" y1="14" x2="120" y2="146" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="240" y1="14" x2="240" y2="146" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/><text x="60" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">empreintes</text><text x="180" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">crottes</text><text x="291" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">nid de guêpes</text></svg>
+<svg viewBox="0 0 360 160"><title>Trois indices de présence : empreintes, crottes, nid de guêpes</title><rect x="4" y="4" width="352" height="152" rx="0" fill="#fefce8" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="40" cy="88" rx="9" ry="11" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="28" cy="76" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="36" cy="70" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="44" cy="70" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="52" cy="76" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><ellipse cx="72" cy="58" rx="9" ry="11" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="60" cy="46" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="68" cy="40" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="76" cy="40" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><circle cx="84" cy="46" r="3.6" fill="#a16207" stroke="#0f172a" stroke-width="1"/><ellipse cx="162" cy="80" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="182" cy="70" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="194" cy="88" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><ellipse cx="174" cy="94" rx="11" ry="8" fill="#78350f" stroke="#0f172a" stroke-width="1"/><path d="M273 47 L282 42 L291 47 L291 57 L282 62 L273 57 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M291 47 L300 42 L309 47 L309 57 L300 62 L291 57 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M264 63 L273 58 L282 63 L282 73 L273 78 L264 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M282 63 L291 58 L300 63 L300 73 L291 78 L282 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 63 L309 58 L318 63 L318 73 L309 78 L300 73 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M273 79 L282 74 L291 79 L291 89 L282 94 L273 89 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><path d="M291 79 L300 74 L309 79 L309 89 L300 94 L291 89 Z" fill="#fcd34d" stroke="#0f172a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><line x1="120" y1="14" x2="120" y2="146" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/><line x1="240" y1="14" x2="240" y2="146" stroke="#94a3b8" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/><text x="60" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">empreintes</text><text x="180" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">crottes</text><text x="291" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">nid de guêpes</text></svg>
 :::
 
 Chacun de ces trois indices permet de noter une présence sans avoir vu l'animal.
 
-Pour les végétaux, on repère les **strates** : des étages de végétation de hauteurs différentes.
+Pour les végétaux, on repère les **strates** : des niveaux de végétation de hauteurs différentes (en géologie, le mot désignait une couche de roche).
 
 ::: figure La végétation d'une forêt se répartit sur plusieurs hauteurs (schéma d'illustration)
 <svg viewBox="0 0 360 210"><title>Profil de végétation à trois hauteurs : arbres, arbustes, herbes</title><rect x="4" y="4" width="352" height="202" rx="0" fill="#f0f9ff" stroke="#0f172a" stroke-width="1.5"/><line x1="10" y1="176" x2="350" y2="176" stroke="#92400e" stroke-width="3" stroke-linecap="round"/><line x1="60" y1="176" x2="60" y2="86" stroke="#92400e" stroke-width="6" stroke-linecap="round"/><ellipse cx="60" cy="66" rx="28" ry="26" fill="#16a34a" stroke="#0f172a" stroke-width="1.5"/><line x1="110" y1="176" x2="110" y2="86" stroke="#92400e" stroke-width="6" stroke-linecap="round"/><ellipse cx="110" cy="66" rx="28" ry="26" fill="#16a34a" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="170" cy="154" rx="22" ry="21" fill="#4ade80" stroke="#0f172a" stroke-width="1.5"/><ellipse cx="215" cy="154" rx="22" ry="21" fill="#4ade80" stroke="#0f172a" stroke-width="1.5"/><path d="M262 175 L257 163 M262 175 L262 160 M262 175 L267 163" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M278 175 L273 163 M278 175 L278 160 M278 175 L283 163" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M294 175 L289 163 M294 175 L294 160 M294 175 L299 163" fill="none" stroke="#15803d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="85" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">arbres</text><text x="192" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">arbustes</text><text x="278" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">herbes</text><text x="180" y="196" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Trois hauteurs de végétation au même endroit</text></svg>
@@ -232,16 +232,16 @@ Dans le schéma, un ovale blanc représente une population : une seule espèce.
 Une population a deux conditions : **une seule espèce** et **un milieu précis**. Les pins d'Alep d'une forêt en forment une ; les pins d'Alep d'une autre forêt en forment une autre.
 :::
 
-::: verifie À toi : deux forêts
-Les renards de Boukornine et ceux d'une forêt d'Aïn Draham forment-ils une seule population ?
+::: verifie À toi : petits et grands
+Un carnet note, au même endroit, 15 grands lentisques et 4 jeunes lentisques. Combien de populations cela fait-il ?
 
 ---
 
-Non : l'espèce est la même, mais le milieu précis diffère. Ce sont deux populations.
+Une seule : ce sont des individus d'une même espèce dans un même milieu, quels que soient leur âge et leur taille.
 :::
 
 ::: retenir
-Population : une espèce dans un milieu précis ; peuplement : plusieurs populations.
+Population : une espèce dans un milieu précis ; peuplement : ensemble des populations, végétales ou animales, d'une biocénose.
 :::
 
 ## ⚖️ Facteurs abiotiques et biotiques
@@ -262,6 +262,7 @@ Est-ce la faute du sol, du manque de lumière ou d'un animal qui la piétine ?
 | feuilles rongées par un animal | biotique |
 
 Le tableau se lit avec une seule question : ce qui agit, est-ce un être vivant ?
+Les facteurs abiotiques appartiennent au biotope, la partie non vivante de l'écosystème.
 
 ::: exemple La jeune plante au pied du rocher
 
@@ -318,7 +319,7 @@ Chaque flèche du schéma est une action possible : aucune partie n'est isolée.
 :::
 
 ::: piege
-**Erreur : croire que le biotope agit, et que les êtres vivants ne font que subir.** Ils agissent aussi sur les facteurs : un arbre crée de l'ombre, des feuilles mortes enrichissent le sol en matière organique.
+**Erreur : croire que le biotope agit, et que les êtres vivants ne font que subir.** Ils agissent aussi sur les facteurs : un arbre, par son ombre, change la lumière reçue au sol.
 :::
 
 ::: methode
@@ -339,7 +340,7 @@ Relations positives ou négatives, dans une population ou entre populations ; da
 
 ## 🌍 La taille des écosystèmes
 
-Un rocher retourné abrite de petites plantes et des insectes ; la Méditerranée abrite des milliers d'espèces.
+Sous un rocher retourné vivent des fourmis et des cloportes ; la Méditerranée abrite des milliers d'espèces.
 Peut-on appeler les deux des écosystèmes ?
 
 ::: definition
@@ -347,7 +348,7 @@ Selon la taille du biotope : **micro écosystème** (sous une pierre), **méso �
 :::
 
 ::: figure Du rocher à la planète : la taille du biotope augmente de gauche à droite (les cercles ne sont pas à l'échelle)
-<svg viewBox="0 0 380 180"><title>Quatre tailles d'écosystèmes, du dessous d'un rocher à la planète Terre, en cercles de plus en plus grands</title><rect x="4" y="4" width="372" height="172" rx="0" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="46" cy="82" r="18" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="46" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">micro</text><text x="46" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">un rocher</text><circle cx="106" cy="82" r="32" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.5"/><text x="106" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">méso</text><text x="106" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">une forêt</text><circle cx="190" cy="82" r="44" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/><text x="190" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">macro</text><text x="190" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">une mer</text><circle cx="302" cy="82" r="60" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><text x="302" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">général</text><text x="302" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">la Terre</text></svg>
+<svg viewBox="0 0 380 180"><title>Quatre tailles d'écosystèmes, du dessous d'un rocher à la planète Terre, en cercles de plus en plus grands</title><rect x="4" y="4" width="372" height="172" rx="0" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><circle cx="46" cy="82" r="18" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/><text x="46" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">micro</text><text x="46" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">sous un rocher</text><circle cx="106" cy="82" r="32" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.5"/><text x="106" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">méso</text><text x="106" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">une forêt</text><circle cx="190" cy="82" r="44" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5"/><text x="190" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">macro</text><text x="190" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">une mer</text><circle cx="302" cy="82" r="60" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><text x="302" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">général</text><text x="302" y="171" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">la Terre</text></svg>
 :::
 
 Chaque cercle désigne un biotope : plus il est étendu, plus on avance dans le classement.
