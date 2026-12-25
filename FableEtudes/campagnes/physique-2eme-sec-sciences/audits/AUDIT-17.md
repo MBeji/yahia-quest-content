@@ -100,3 +100,11 @@ Explication : « E_M = 2,8 kJ est conservée ; ce qui manque à E_c + E_pp est d
 
 ## Figures
 Les 12 SVG (10 du cours, 2 des exercices) ont été rendus et regardés ; les trois modifiés l'ont été de nouveau. Échelles et valeurs contrôlées : courbe D(d), hauteurs des deux observateurs, barres du pendule, profil du boss n° 2, graphe de la révision n° 2. Justes.
+
+## Contre-vérification (dépôt réel, après application)
+**Conforme, rien de cassé.** Le dossier du chapitre est identique, fichier par fichier, à la copie corrigée pendant l'audit, sauf trois énoncés retouchés à la main par l'auteur ; les 4 étiquettes de `etiquettes/17.json` sont inchangées dans le registre. **Ne pas relancer le script** : il écraserait les deux premières retouches.
+- **Pratique n° 5**, « une énergie potentielle non nulle » : mieux que le texte proposé. Le système {bille, Terre} a une E_pp nulle au niveau de référence, la réponse 3 est maintenant sans équivoque.
+- **Boss n° 6**, « perche droite » retiré, « L'énergie mécanique vaut 2,8 kJ » ajouté : l'énoncé n'écarte plus lui-même l'instant 1, et les données restent suffisantes. E_pe : 0 ; 1,0 ; 1,2 ; 0,2 kJ, donc l'instant 3.
+- **Révision n° 1**, « que faut-il faire, si c'est possible ? » : la question s'accorde avec l'option « c'est impossible » et ne révèle pas la clé.
+- Questions remplacées ou retouchées (pratique 2, 5 ; boss 4, 6 ; révision 1 ; défi 3, 4, 5, 6) relues et re-résolues : clés justes.
+- `content:check`, `content:qa:strict`, `content:tranche --fresh --strict-lessons --strict-longest` (clé la plus longue 0/14, 0 paire proche, 0 groupe « gabarit »), `check-figures`, débordement de texte (12 figures) et prettier : verts.
