@@ -83,7 +83,7 @@ Cas limite : le fabricant donne parfois une tension maximale U_max, à ne jamais
 :::
 
 ::: verifie À toi : une lampe de voiture
-Une lampe de feu arrière marquée 12 V-15 W est branchée sur une batterie de 6 V. Dans quelle situation se trouve-t-elle, et son éclat est-il normal ?
+Valeurs d'illustration : une lampe de feu arrière marquée 12 V-15 W est branchée sur une batterie de 6 V. Dans quelle situation se trouve-t-elle, et son éclat est-il normal ?
 
 ---
 
@@ -286,7 +286,7 @@ Sur la figure, chaque droite a pour coefficient directeur la puissance de la lam
 Le joule est l'unité légale d'énergie du Système International. Un wattheure vaut 1 W pendant 3600 s, soit **1 Wh = 3600 J**, et 1 kWh = 1000 Wh = 3,6·10⁶ J. On peut aussi écrire 𝒫 = Eₑ / Δt : la puissance est un débit d'énergie entre le générateur et le récepteur, et **1 watt = 1 joule par seconde**.
 
 ::: exemple Le four électrique
-Données : plaque 220 V-1500 W ; le four reste allumé 32 minutes. La STEG facture ici le kWh 116 millimes, toutes taxes comprises.
+Données : plaque 220 V-1500 W ; le four reste allumé 32 minutes. Au tarif du manuel, la STEG facture le kWh 116 millimes, toutes taxes comprises.
 
 1. En joules, la durée se met en secondes : Δt = 32 × 60 = 1920 s, car le watt est un joule par seconde.
 2. Eₑ = 𝒫·Δt = 1500 × 1920 = 2 880 000 J, soit 2,88·10⁶ J.
@@ -384,7 +384,7 @@ Cas limite : si tous les appareils sont débranchés, le disque est à l'arrêt 
 :::
 
 ::: verifie À toi : cinq tours en trois minutes
-Un compteur de constante c = 2 Wh/tr fait 5 tours en 3 minutes avec un seul appareil allumé. Quelle est la puissance de cet appareil ?
+Valeurs d'illustration : un compteur de constante c = 2 Wh/tr fait 5 tours en 3 minutes avec un seul appareil allumé. Quelle est la puissance de cet appareil ?
 
 ---
 
@@ -457,7 +457,7 @@ L'effet Joule est recherché dans les appareils de chauffage. Ailleurs il est g�
 Cas limite : la lampe à incandescence donne chaleur et lumière, et se range parmi les récepteurs passifs.
 :::
 
-::: verifie À toi : ventilateur et chargeur
+::: verifie À toi : ventilateur et radiateur
 Dans quelle famille ranges-tu un ventilateur et un radiateur électrique ? Justifie à partir des formes d'énergie produites.
 
 ---
@@ -506,26 +506,26 @@ Valeurs d'illustration : radiateur 2000 W sous 220 V ; fusibles disponibles de 5
 
 1. On calcule l'intensité normale : I = 𝒫 / U = 2000 / 220 ≈ 9,09 A.
 2. On écarte 5 A : le fil fondrait dès la mise en marche, car 9,09 A dépasse 5 A.
-3. On retient 10 A, le calibre situé juste au-dessus de l'intensité normale.
-4. On écarte 16 A : le fusible laisserait passer un courant anormal sans couper, et la protection serait mauvaise.
+3. On retient 10 A : parmi les calibres disponibles, c'est le plus petit qui dépasse l'intensité normale.
+4. On écarte 16 A : le fusible laisserait passer, sans couper, un courant bien plus fort que l'intensité normale ; la protection serait moins bonne.
 
 :::
 
 ::: piege
-**Erreur : placer le fusible en dérivation.** En dérivation, le courant de l'appareil ne passe pas par le fusible : sa fusion ne couperait rien et l'appareil resterait alimenté. Le fusible se place **en série** dans le circuit à protéger.
+**Erreur : placer le fusible en dérivation.** En dérivation, le courant de l'appareil ne passe pas par le fusible : sa fusion ne protégerait pas l'appareil, qui resterait alimenté. Pire, relier ainsi les deux conducteurs de la ligne par un simple fil créerait un court-circuit. Le fusible se place **en série** dans le circuit à protéger.
 :::
 
 ::: propriete
-**Rôle du fusible.** En série, avec un calibre un peu supérieur à l'intensité normale, le fusible coupe le circuit dès que l'intensité dépasse la valeur prévue.
+**Rôle du fusible.** Placé en série, le fusible coupe le circuit quand l'intensité dépasse son calibre. Pour le choisir, on prend en général, parmi les calibres disponibles, le plus petit qui dépasse l'intensité normale. Si l'énoncé fixe une marge (par exemple « pas plus de 30 % au-dessus »), c'est elle qui décide.
 Cas limite : un fusible fondu (dit « grillé ») ne se répare pas en remettant n'importe quel fil ; on le remplace par un fusible de même calibre.
 :::
 
 ::: verifie À toi : une petite bouilloire
-Une bouilloire de 440 W fonctionne sous 220 V. Les fusibles disponibles ont pour calibres 1 A, 5 A et 16 A. Lequel choisis-tu ?
+Valeurs d'illustration : une bouilloire de 880 W fonctionne sous 220 V. Les fusibles disponibles ont pour calibres 1 A, 5 A et 16 A. Lequel choisis-tu ?
 
 ---
 
-L'intensité normale vaut I = 440 / 220 = 2 A. Le calibre 1 A fondrait tout de suite ; 16 A protégerait mal. On choisit 5 A, juste au-dessus de 2 A.
+L'intensité normale vaut I = 880 / 220 = 4 A. Le calibre 1 A fondrait en fonctionnement normal ; 16 A protégerait mal. On choisit 5 A, le plus petit calibre qui dépasse 4 A.
 
 :::
 

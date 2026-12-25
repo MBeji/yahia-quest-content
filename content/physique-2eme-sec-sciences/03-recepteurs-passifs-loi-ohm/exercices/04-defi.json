@@ -7,14 +7,27 @@
   "displayOrder": 4,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Une diode LED (2,0 V ; 15 mA au maximum) est alimentée par un générateur de 9,0 V avec un résistor de protection en série. Quelle est la plus petite résistance qui respecte les 15 mA, en ohm, arrondie à l'unité ?",
-      "answerKey": {
-        "value": 467,
-        "tolerance": 1,
-        "unit": "Ω"
-      },
-      "explanation": "La tension est partagée : le résistor supporte 9,0 − 2,0 = 7,0 V. Pour I = 0,015 A, R = 7,0 / 0,015 ≈ 467 Ω. Une résistance plus faible laisserait passer plus de 15 mA.",
+      "prompt": "Une diode LED (2,0 V ; 15 mA au maximum) est protégée par un résistor de 470 Ω en série, sous 9,0 V. On remplace le générateur par un autre de 12 V ; la tension de la LED reste 2,0 V. Est-elle encore protégée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : I ≈ 14,9 mA"
+        },
+        {
+          "id": "b",
+          "text": "Non : I ≈ 25,5 mA"
+        },
+        {
+          "id": "c",
+          "text": "Non : I ≈ 21,3 mA"
+        },
+        {
+          "id": "d",
+          "text": "Oui : I ≈ 4,3 mA"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le résistor supporte 12 − 2,0 = 10 V, donc I = 10 / 470 ≈ 0,0213 A = 21,3 mA, plus que 15 mA. 14,9 mA est l'intensité sous 9,0 V ; 25,5 mA oublie la tension de la LED ; 4,3 mA n'utilise que cette tension.",
       "difficulty": 3
     },
     {

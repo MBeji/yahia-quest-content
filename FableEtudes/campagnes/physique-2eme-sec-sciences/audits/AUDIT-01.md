@@ -8,7 +8,7 @@
 - **Figures** : 7 (6 du cours, 1 de 03-revision n° 3) rendues en PNG et regardées. Wattmètre (I en série, U aux bornes de L), droites 100 W et 200 W, droite de 300 W, compteur, fusible en série : justes, rien ne se chevauche.
 - **Fidélité** : aucun ⛔ (ni R, ni loi d'Ohm, ni rendement, ni facteur de puissance) ; aucun `[sic]` repris (ni les 20 % de lumière, ni 736 × 102, ni la durée de vie écourtée en sous-tension).
 - **Doublons** : énoncés de 1ʳᵉ sec. (ch. 2 à 5 et 14) et des ch. 2-3 du sujet triés par mots-clés ; aucun jumeau. Les ch. de 3ᵉ sec. n'ont pas ce thème (d'après les titres de chapitres).
-- **Gates** : `content:check` et `content:tranche` verts ; `content:qa:strict` : voir en fin de rapport. `overflow:check` non concluant ici (sa calibration échoue sur ce poste) : débordements jugés à l'œil seulement.
+- **Gates** : `content:check`, `content:qa:strict` (aucun avertissement sur ce chapitre), `check-figures` et `content:tranche --chapters 01` verts. `overflow:check` non concluant ici (sa calibration échoue sur ce poste) : débordements jugés à l'œil seulement.
 
 ## Point à trancher : « calibre juste au-dessus de l'intensité normale »
 **La règle est juste comme repère, mais formulée trop fermement (M1).** Le cours du manuel (p.15, p.18) dit seulement que le fusible fond au-delà d'une valeur connue. Une marge n'apparaît qu'à l'ex. 15 (p.20), comme **donnée d'énoncé**, et elle change d'une question à l'autre : au plus le double de l'intensité nominale par ligne, au plus 30 % de plus pour le fusible général. Le chapitre en fait une loi sans dire d'où elle vient, et son propre `::: verifie` sort de la marge du manuel.

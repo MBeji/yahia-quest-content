@@ -6,4 +6,4 @@
 - **Énergie** : Eₑ = 𝒫·Δt = U·I·Δt ; joule (unité SI) ou wattheure ; 1 Wh = 3600 J ; 1 kWh = 1000 Wh ; 1 W = 1 J par seconde. Puissance et énergie ne se confondent pas : la durée compte.
 - **Compteur** : Eₑ = n·c, c énergie d'un tour du disque ; consommation facturée = nouvel index − ancien index.
 - **Effet Joule** : transformation de l'énergie électrique en chaleur dans les conducteurs. Récepteur passif : chaleur (et lumière pour une lampe) ; récepteur actif : aussi une énergie mécanique ou chimique.
-- **Fusible** : en série, fil calibré qui fond quand l'intensité dépasse le calibre ; calibre choisi juste au-dessus de l'intensité normale.
+- **Fusible** : en série, fil calibré qui fond quand l'intensité dépasse le calibre ; en général, on choisit le plus petit calibre disponible qui dépasse l'intensité normale, dans la marge fixée par l'énoncé.

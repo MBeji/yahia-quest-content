@@ -11,16 +11,16 @@
         },
         {
           "id": "b",
-          "text": "Une cellule photovoltaïque",
+          "text": "Une cellule photovoltaïque éclairée",
           "misconceptionTag": "phys.ohm.actif-passif-confondus"
         },
         {
           "id": "c",
-          "text": "Un haut-parleur débranché"
+          "text": "Un haut-parleur"
         },
         {
           "id": "d",
-          "text": "Une génératrice de vélo",
+          "text": "Une génératrice de vélo en marche",
           "misconceptionTag": "phys.ohm.actif-passif-confondus"
         }
       ],
@@ -56,30 +56,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Parmi ces caractéristiques intensité-tension, laquelle est celle d'un conducteur ohmique ?",
+      "prompt": "Sur un même graphe U = f(I), les caractéristiques de deux dipôles X et Y sont deux droites passant par l'origine. Celle de X monte plus vite que celle de Y. Que peut-on dire ?",
       "options": [
         {
           "id": "a",
-          "text": "Une droite passant par le point (0 A ; 4 V)",
-          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+          "text": "R_X est plus petite que R_Y",
+          "misconceptionTag": "phys.ohm.axes-caracteristique-inverses"
         },
         {
           "id": "b",
-          "text": "Une courbe symétrique passant par l'origine",
-          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+          "text": "R_X est égale à R_Y"
         },
         {
           "id": "c",
-          "text": "Une droite parallèle à l'axe des intensités",
+          "text": "Seul Y est un conducteur ohmique",
           "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
         },
         {
           "id": "d",
-          "text": "Un segment de droite passant par l'origine"
+          "text": "R_X est plus grande que R_Y"
         }
       ],
       "correctOption": "d",
-      "explanation": "Un conducteur ohmique a une caractéristique qui est un segment de droite passant par l'origine : U et I sont proportionnelles. Une droite coupant l'axe des tensions à 4 V, une courbe (même symétrique) ou une droite horizontale ne traduisent pas cette proportionnalité.",
+      "explanation": "Sur U = f(I), le coefficient directeur de la droite est R = U / I. À intensité égale, la tension est plus grande pour X : R_X est plus grande. Ce serait l'inverse sur un graphe I = g(U).",
       "difficulty": 2
     },
     {
@@ -96,17 +95,17 @@
         },
         {
           "id": "c",
-          "text": "11 kV",
+          "text": "11 V",
           "misconceptionTag": "phys.ohm.relation-inversee"
         },
         {
           "id": "d",
-          "text": "0,091 mV",
+          "text": "0,091 V",
           "misconceptionTag": "phys.ohm.relation-inversee"
         }
       ],
       "correctOption": "a",
-      "explanation": "20 mA = 0,020 A, donc U = R·I = 220 × 0,020 = 4,4 V. Garder 20 à la place de 0,020 donne 4400 V ; diviser une grandeur par l'autre au lieu de les multiplier donne les deux autres valeurs.",
+      "explanation": "20 mA = 0,020 A, donc U = R·I = 220 × 0,020 = 4,4 V. Garder 20 à la place de 0,020 donne 4400 V ; diviser 220 par 20, ou 20 par 220, inverse la relation.",
       "difficulty": 2
     },
     {

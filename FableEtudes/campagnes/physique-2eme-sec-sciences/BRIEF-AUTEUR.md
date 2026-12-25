@@ -49,3 +49,14 @@ npx prettier --check "content/physique-2eme-sec-sciences/<slug>/**/*.json"
 
 ## Réponse finale (≤ 15 lignes)
 Notions, nombre de questions, clé la plus longue n/N, étiquettes neuves, doutes.
+
+## Défauts relevés par les audits des ch. 01 à 03 — relis tes 29 questions contre cette liste avant de rendre
+1. **Question qui rejoue le cours** : même démarche qu'un `::: verifie` ou qu'un exemple résolu, nombres changés. Pose le problème inverse, ajoute une étape ou change la grandeur cherchée.
+2. **Jumelle d'une question de 1ʳᵉ sec.** (`physique-1ere-sec`) ou d'un chapitre voisin : liste leurs énoncés du même thème et compare un par un.
+3. **Deux distracteurs synonymes**, ou **clé seule de sa forme** (seule « en série », seule nuancée, seule plausible en ordre de grandeur) : elle se devine sans savoir.
+4. **Distracteur absurde** (« sans générateur », 4400 V pour une lampe) : chacun doit être le résultat d'une erreur plausible, calculée.
+5. **Repère pratique présenté comme une loi** : dire « en général », et mettre dans l'énoncé la donnée qui rend la réponse unique.
+6. **Mot employé dans deux sens** entre chapitres (dipôle actif / récepteur actif) : le signaler.
+7. **Notion testée mais non enseignée** : chaque question renvoie à une phrase précise du cours.
+8. Dans le cours, toute donnée absente de la fiche porte « valeurs d'illustration », `::: verifie` compris ; un prix ou un tarif du manuel est dit « du manuel ».
+9. Figures : aucune étiquette sur une droite, un point de mesure ou un trait.

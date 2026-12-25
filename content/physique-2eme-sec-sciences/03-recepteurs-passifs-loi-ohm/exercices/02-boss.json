@@ -18,29 +18,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un résistor AB de 12 Ω est parcouru par un courant de 0,25 A allant de B vers A. Que vaut U_AB ?",
+      "prompt": "Un résistor AB de 40 Ω est soumis à U_AB = + 6,0 V. On échange les deux fils qui le relient au générateur. Que valent alors U_AB et I_AB ?",
       "options": [
         {
           "id": "a",
-          "text": "− 3,0 V"
+          "text": "− 6,0 V et − 0,15 A"
         },
         {
           "id": "b",
-          "text": "+ 3,0 V",
+          "text": "− 6,0 V et + 0,15 A",
           "misconceptionTag": "phys.dip.tension-fleche-lue-a-l-envers"
         },
         {
           "id": "c",
-          "text": "− 48 V",
-          "misconceptionTag": "phys.ohm.relation-inversee"
+          "text": "+ 6,0 V et − 0,15 A",
+          "misconceptionTag": "phys.dip.tension-fleche-lue-a-l-envers"
         },
         {
           "id": "d",
-          "text": "+ 48 V"
+          "text": "+ 6,0 V et + 0,15 A",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le courant va de B vers A : U_BA = R·I_BA = 12 × 0,25 = 3,0 V, et U_AB = − U_BA = − 3,0 V. Répondre + 3,0 V oublie le sens du courant ; 48 vient d'une division de R par I à la place du produit.",
+      "explanation": "Le générateur impose maintenant U_BA = + 6,0 V, donc U_AB = − 6,0 V. La loi d'Ohm donne I_AB = U_AB / R = − 6,0 / 40 = − 0,15 A. U_AB et I_AB sont toujours de même signe.",
       "difficulty": 2
     },
     {

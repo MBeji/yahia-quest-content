@@ -82,55 +82,54 @@
         },
         {
           "id": "c",
-          "text": "sa cathode est reliée à la borne + de l'alimentation",
-          "misconceptionTag": "phys.ohm.diode-sens-inverse"
+          "text": "elle est en série avec un résistor, dans les deux sens",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
         },
         {
           "id": "d",
-          "text": "son sens de branchement est quelconque, sans effet",
-          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+          "text": "la tension à ses bornes dépasse 400 V"
         }
       ],
       "correctOption": "a",
-      "explanation": "La diode conduit en sens direct : son anode est du côté du pôle + du générateur. Avec la cathode côté +, elle est en sens inverse et bloque pratiquement le courant. Ce n'est pas un dipôle symétrique : le sens de branchement compte.",
+      "explanation": "La diode conduit en sens direct : son anode est du côté du pôle + du générateur. Avec la cathode côté +, elle est en sens inverse et bloque pratiquement le courant. Ce n'est pas un dipôle symétrique : le sens de branchement compte ; 400 V est l'ordre de grandeur de la tension inverse à ne pas dépasser.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Un résistor soumis à 6,0 V est parcouru par 25 mA. Calculer sa résistance, en ohm.",
+      "prompt": "Un résistor soumis à 6,0 V est parcouru par 25 mA. Quelle intensité, en mA, le traverse sous 15 V ?",
       "answerKey": {
-        "value": 240,
-        "unit": "Ω"
+        "value": 62.5,
+        "tolerance": 0.1,
+        "unit": "mA"
       },
-      "explanation": "25 mA = 0,025 A, donc R = U / I = 6,0 / 0,025 = 240 Ω.",
+      "explanation": "R = 6,0 / 0,025 = 240 Ω, donc I = 15 / 240 = 0,0625 A = 62,5 mA.",
       "difficulty": 1
     },
     {
-      "prompt": "Avant de mesurer un résistor à l'ohmmètre, il faut qu'il soit…",
+      "prompt": "Un résistor marqué 330 Ω est resté soudé à d'autres dipôles ; le courant est coupé. L'ohmmètre affiche 180 Ω. Que faut-il faire ?",
       "options": [
         {
           "id": "a",
-          "text": "traversé par le courant d'un générateur",
-          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+          "text": "Garder 180 Ω, puisque le courant est bien coupé",
+          "misconceptionTag": "phys.res.mesure-sous-tension"
         },
         {
           "id": "b",
-          "text": "laissé dans le circuit, interrupteur fermé",
-          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+          "text": "Remettre le courant, puis refaire la mesure",
+          "misconceptionTag": "phys.res.mesure-sous-tension"
         },
         {
           "id": "c",
-          "text": "hors tension et séparé des autres dipôles"
+          "text": "L'isoler des autres dipôles, puis remesurer"
         },
         {
           "id": "d",
-          "text": "branché en dérivation sur d'autres circuits",
-          "misconceptionTag": "phys.ohm.ohmmetre-sous-tension"
+          "text": "Doubler la valeur lue pour trouver sa résistance"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un conducteur ohmique se mesure à l'ohmmètre ni sous tension ni en dérivation sur d'autres circuits. L'alimenter ou le laisser au milieu d'autres branches fausse la lecture et peut abîmer l'appareil.",
-      "difficulty": 1
+      "explanation": "Couper le courant ne suffit pas : les dipôles restés en dérivation faussent la valeur affichée. On isole le résistor, puis on refait la mesure.",
+      "difficulty": 2
     }
   ]
 }
