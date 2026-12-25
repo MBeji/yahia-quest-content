@@ -69,7 +69,7 @@
       "options": [
         {
           "id": "a",
-          "text": "des arches jointives, deux fois moins hautes",
+          "text": "des arches jointives, plus basses",
           "misconceptionTag": "phys.redr.chemin-pont-mal-suivi"
         },
         {
@@ -78,12 +78,12 @@
         },
         {
           "id": "c",
-          "text": "aucune tension, car le pont entier est coupé",
+          "text": "aucune tension, à aucun moment",
           "misconceptionTag": "phys.redr.chemin-pont-mal-suivi"
         },
         {
           "id": "d",
-          "text": "une sinusoïde entière, positive puis négative",
+          "text": "une sinusoïde, positive et négative",
           "misconceptionTag": "phys.redr.chemin-pont-mal-suivi"
         }
       ],
@@ -92,30 +92,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une personne, debout sur un tapis isolant, touche d'une main la phase et de l'autre le neutre. L'installation a un différentiel de 30 mA. Coupe-t-il à cause de ce contact ?",
+      "prompt": "Une personne touche d'une main la phase et de l'autre le neutre. Il entre 80 mA dans son corps par la phase ; 70 mA ressortent par le neutre, le reste par ses pieds vers le sol. Que fait un différentiel de 30 mA ?",
       "options": [
         {
           "id": "a",
-          "text": "oui : le corps reçoit bien plus que 30 mA",
+          "text": "il coupe : le corps reçoit 80 mA",
           "misconceptionTag": "phys.elec.differentiel-disjoncteur-confondus"
         },
         {
           "id": "b",
-          "text": "oui : la personne touche le fil de phase",
-          "misconceptionTag": "phys.elec.disjoncteur-protege-personnes"
+          "text": "il coupe : une partie du courant va au sol",
+          "misconceptionTag": "phys.elec.differentiel-disjoncteur-confondus"
         },
         {
           "id": "c",
-          "text": "non : le courant revient entier par le neutre"
+          "text": "il ne coupe pas : l'écart est de 10 mA"
         },
         {
           "id": "d",
-          "text": "non : sur un tapis isolant, aucun courant ne passe",
-          "misconceptionTag": "phys.elec.escabeau-isolant-suffit"
+          "text": "il ne coupe pas : c'est au fusible de fondre",
+          "misconceptionTag": "phys.elec.court-circuit-mal-identifie"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le courant entre par la phase, traverse le corps et repart par le neutre : les deux conducteurs portent la même intensité, rien ne part à la terre. Le différentiel ne voit aucune différence, et la personne est pourtant en danger.",
+      "explanation": "Le différentiel compare la phase et le neutre : 80 − 70 = 10 mA, moins que 30 mA. Il ne coupe pas, alors que 80 mA dans le corps peuvent tuer. Il ne dispense donc jamais de couper le courant avant une intervention.",
       "difficulty": 3
     }
   ]

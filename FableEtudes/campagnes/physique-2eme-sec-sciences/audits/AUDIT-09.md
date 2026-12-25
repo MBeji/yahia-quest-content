@@ -276,3 +276,11 @@ par :
 ```
 dès que la différence atteint 30 mA = 0,030 A, donc quand le neutre ne ramène plus que 3,250 − 0,030 = 3,22 A.
 ```
+
+## Contre-vérification (corrections appliquées, avant commit)
+**0 BLOCKER · 0 MAJOR restant · 1 MINOR nouveau. Clés fausses : 0/29.** Verdict : publiable.
+- **Fidélité** : chapitre comparé champ par champ au résultat de `fix.py` appliqué à la version auditée. Seul écart : `phys.elec.disjoncteur-protege-personnes` et `phys.elec.neutre-cru-sous-tension` retirées des distracteurs et de `coursePitfalls`, comme décidé. Ces distracteurs n'ont plus d'étiquette ; textes et clés inchangés. Le m6 devient sans objet.
+- **Questions neuves re-résolues** : pratique n° 2 (d), boss n° 6 (c, 80 − 70 = 10 mA), révision n° 1 (1,2 V), révision n° 3 (b). Clés et explications concordent.
+- **Sécurité** : cours, résumé, légendes, énoncés, options et explications relus en entier. Plus aucune phrase n'invite à un geste dangereux ni ne promet une protection sans dire sa limite.
+- **Gates** : `content:check`, `qa:strict`, `content:tranche` (clé la plus longue 0/14 ; a4 b3 c4 d3), figures, débordement et `prettier` verts ; aucune balise HTML hors SVG.
+- **MINOR nouveau (n1), oublié au premier passage** : quiz n° 2 décrit des mesures sur une prise sans dire qui les fait, contrairement au cours corrigé (M2). Énoncé proposé : « Sur une prise aux bornes repérées 1, 2 et 3, le professeur relève au voltmètre alternatif 220 V entre 1 et 2, 220 V entre 2 et 3, et 0 V entre 1 et 3. Quelle borne est reliée au fil de phase ? » Options, clé et explication inchangées.

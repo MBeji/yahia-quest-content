@@ -2,7 +2,7 @@
 
 > 💡 « La prise donne 220 V alternatifs ; le téléphone réclame quelques volts continus. Il y a un long chemin entre les deux. »
 
-Ouvre un chargeur : tu y trouves de quoi **abaisser** la tension, puis de quoi **imposer un seul sens** au courant. Ce chapitre suit ce chemin en huit notions : le transformateur, son rapport, ses intensités, sa puissance, le courant du secteur, ses dangers, puis le redressement par une et par quatre diodes. On suppose connus, pour une tension alternative sinusoïdale, la période, la fréquence N, l'amplitude Um, la valeur efficace U = Um / √2 et, pour un conducteur ohmique, U = R·I et 𝒫 = U·I.
+Dans un chargeur, il y a de quoi **abaisser** la tension, puis de quoi **imposer un seul sens** au courant. (N'en ouvre jamais un : même débranché, il peut garder une tension dangereuse.) Ce chapitre suit ce chemin en huit notions : le transformateur, son rapport, ses intensités, sa puissance, le courant du secteur, ses dangers, puis le redressement par une et par quatre diodes. On suppose connus, pour une tension alternative sinusoïdale, la période, la fréquence N, l'amplitude Um, la valeur efficace U = Um / √2 et, pour un conducteur ohmique, U = R·I et 𝒫 = U·I.
 
 ## 🧲 Le transformateur : deux circuits sans fil commun
 
@@ -27,6 +27,7 @@ Primaire alimenté en alternatif, le secondaire donne une tension de **même for
 :::
 
 ::: exemple Reconnaître les bobines à l'ohmmètre
+Le transformateur est **débranché** : on n'utilise jamais un ohmmètre sur un appareil relié au secteur.
 1. Entre les deux bornes d'un côté, on lit 50 Ω : c'est une bobine, ici le primaire, au fil long et fin.
 2. Entre les deux bornes de l'autre côté, on lit 2,5 Ω : c'est le secondaire, au gros fil.
 3. Entre une borne du primaire et une du secondaire, la résistance est pratiquement infinie : les deux circuits sont bien isolés.
@@ -45,7 +46,7 @@ On relie le primaire d'un transformateur à une pile de 9 V et un voltmètre au 
 
 ---
 
-0 V : la pile donne une tension continue, et un transformateur ne transmet rien en continu.
+0 V : la pile donne une tension continue, et un transformateur ne transmet rien en continu. (Ne fais pas l'essai : le primaire peut s'abîmer et donner une secousse quand on débranche la pile.)
 :::
 
 ::: retenir
@@ -188,7 +189,7 @@ Les alternateurs des centrales produisent 50 Hz sous 20 kV efficaces. On **élè
 :::
 
 ::: exemple L'amplitude à la prise
-Un voltmètre branché sur une prise indique U = 218 V.
+Le professeur relève U = 218 V à une prise, avec un voltmètre à cordons de sécurité (mesure à ne pas refaire toi-même).
 1. La tension est sinusoïdale : Um = U × √2.
 2. Um = 218 × 1,414 ≈ 308 V.
 3. La prise monte donc, à chaque alternance, à environ 308 V en valeur absolue.
@@ -212,15 +213,17 @@ Secteur : sinusoïdal, 50 Hz, 220 V efficaces ; on élève la tension pour la tr
 
 ## 🛡️ Prise, dangers et protection
 
-On pose la pointe d'un tournevis-testeur dans les deux trous d'une prise : la lampe témoin s'allume d'un côté, pas de l'autre.
-Pourquoi les deux bornes ne sont-elles pas équivalentes ? (Démonstration du manuel : ne la refais pas seul.)
+Le professeur pose la pointe d'un tournevis-testeur dans un trou d'une prise, puis dans l'autre : la lampe témoin s'allume d'un côté, pas de l'autre.
+Pourquoi les deux bornes ne sont-elles pas équivalentes ? (Démonstration du manuel, réservée au professeur : ne la refais jamais toi-même.)
 
 ::: definition
 **La prise** a deux bornes femelles et une borne mâle. La borne A est la **phase** (fil noir, rouge ou autre), la borne B est le **neutre** (bleu). La broche mâle est la **terre** (jaune, ou jaune et vert), reliée à une barre métallique enfoncée dans le sol.
 La tension du secteur est disponible entre la phase et le neutre : environ 220 V. Entre la phase et la terre, on lit presque la même chose ; entre le neutre et la terre, **zéro**, car le neutre est aussi relié à la terre au poste.
 :::
 
-**Électrocution.** Le corps est conducteur, surtout humide. Quelques dizaines de mA (100 mA au maximum) peuvent tuer. Les tensions supportables sans danger sont 25 V ou 50 V selon l'humidité. On est en danger en touchant à la fois la phase et le neutre (ou la terre), mais aussi la **phase seule** : le courant passe de la main aux pieds et se referme par le sol. Un oiseau posé sur un seul fil, au contraire, ne ferme aucun circuit.
+**Électrocution.** Le corps est conducteur, surtout humide. Quelques dizaines de mA peuvent suffire à tuer (100 mA au maximum, selon le manuel), et un courant plus fort est encore plus dangereux. Les tensions dites sans danger ne dépassent pas 50 V, et seulement 25 V si le corps est humide : 220 V est très au-dessus. On est en danger en touchant à la fois la phase et le neutre (ou la terre), mais aussi la **phase seule** : le courant passe de la main aux pieds et se referme par le sol. Un oiseau posé sur un seul fil ne ferme aucun circuit ; une personne ne peut pas l'imiter, car elle touche presque toujours le sol, un mur ou un autre objet conducteur.
+
+**Ne touche jamais une borne, même celle du neutre.** Rien n'indique à coup sûr où est la phase : les fils peuvent avoir été inversés, et un neutre coupé peut se trouver sous tension.
 
 ::: figure Une main sur la phase, les pieds au sol : le courant traverse le corps et revient au neutre par la terre
 <svg viewBox="0 0 340 232"><title>Électrocution par contact avec la phase seule : le circuit se ferme par le sol</title><path d="M20 40 H320" fill="none" stroke="#1d4ed8" stroke-width="2.4"/><path d="M20 70 H320" fill="none" stroke="#b91c1c" stroke-width="2.4"/><text x="310" y="32" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="end">neutre</text><text x="310" y="86" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="end">phase</text><path d="M45 40 V62 A8 8 0 0 1 45 78 V168" fill="none" stroke="#1d4ed8" stroke-width="2.4"/><path d="M45 168 V176" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M33 176 H57" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M37 181 H53" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M41 186 H49" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="45" cy="40" r="3" fill="#1d4ed8"/><path d="M70 190 H320" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M80 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M98 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M116 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M134 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M152 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M170 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M188 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M206 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M224 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M242 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M260 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M278 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M296 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><path d="M314 190 l-8 9" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="220" cy="103" r="10" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M220 113 V150" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M220 150 L205 190" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M220 150 L235 190" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M220 122 L246 100 L250 70" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M220 122 L198 142" fill="none" stroke="#0f172a" stroke-width="1.8"/><circle cx="250" cy="70" r="3" fill="#b91c1c"/><path d="M264 98 L264 155" fill="none" stroke="#0f6e56" stroke-width="2.4"/><path d="M264.0 155.0 L259.5 146.0 L268.5 146.0 Z" fill="#0f6e56"/><text x="276" y="130" font-size="11" font-weight="700" fill="#0f6e56" text-anchor="start">courant</text><path d="M186 208 L100 208" fill="none" stroke="#0f6e56" stroke-width="2.4"/><path d="M100.0 208.0 L109.0 203.5 L109.0 212.5 Z" fill="#0f6e56"/><text x="143" y="224" font-size="11" font-weight="700" fill="#0f6e56" text-anchor="middle">retour par le sol</text></svg>
@@ -250,11 +253,12 @@ Différentiel 30 mA. La phase porte 2,040 A, le neutre ramène 2,000 A.
 :::
 
 ::: piege
-**Erreur : croire que le disjoncteur ordinaire protège les personnes.** Il coupe en cas de surcharge, à des intensités bien plus grandes que celles qui peuvent tuer. Le différentiel et la prise de terre protègent les personnes.
+**Erreur : croire que le disjoncteur ordinaire protège les personnes.** Il coupe en cas de surcharge, à des intensités bien plus grandes que celles qui peuvent tuer. Le différentiel, avec la prise de terre, réduit le risque en cas de fuite vers la terre, sans le supprimer. Si l'on touche à la fois la phase et le neutre, le courant peut revenir presque entier par le neutre, et le différentiel peut ne pas couper.
 :::
 
 ::: methode
 **À éviter.** Toucher un appareil branché avec les mains mouillées, le dépanner sans le débrancher, laisser des fils dénudés à portée des enfants, poser une barre de fer près d'une ligne extérieure, laisser traîner un câble branché sur un carrelage mouillé.
+Un interrupteur ouvert ne suffit pas : l'appareil peut garder une borne reliée à la phase. Avant toute intervention sur l'installation, on ouvre le disjoncteur général, et c'est le travail d'un adulte compétent. Si quelqu'un reste accroché à un fil, ne le touche pas : coupe d'abord le courant, puis appelle les secours.
 :::
 
 ::: verifie À toi : une fuite faible (valeurs d'illustration)
@@ -262,11 +266,11 @@ Un différentiel de 30 mA mesure 1,512 A dans la phase et 1,500 A dans le neutre
 
 ---
 
-Non : la différence est de 12 mA, inférieure à 30 mA.
+Non : la différence est de 12 mA, inférieure à 30 mA. La fuite existe pourtant : l'installation est à faire réparer.
 :::
 
 ::: retenir
-La phase seule peut électrocuter ; fusible et disjoncteur protègent l'installation ; terre et différentiel (≤ 30 mA) protègent les personnes.
+La phase seule peut électrocuter ; fusible et disjoncteur protègent l'installation ; terre et différentiel (≤ 30 mA) protègent les personnes d'une fuite vers la terre, pas d'un contact phase–neutre.
 :::
 
 ## ➡️ Une diode : le redressement monoalternance
@@ -331,7 +335,7 @@ Dans les deux cas, le courant va **de P vers N** dans R. Le GBF suivi du pont se
 <svg viewBox="0 0 340 115"><title>Tension redressée double alternance : une arche toutes les 10 ms pour une entrée de 50 Hz</title><path d="M50 90 L312.0 90" fill="none" stroke="#0f172a" stroke-width="1.5"/><path d="M312.0 90.0 L303.0 94.5 L303.0 85.5 Z" fill="#0f172a"/><path d="M50 100 L50 16" fill="none" stroke="#0f172a" stroke-width="1.5"/><path d="M50.0 16.0 L54.5 25.0 L45.5 25.0 Z" fill="#0f172a"/><text x="58" y="20" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">u<tspan font-size="9" dy="3">R</tspan><tspan dy="-3"> (V)</tspan></text><text x="312.0" y="108" font-size="11" font-weight="700" fill="#0f172a" text-anchor="end">t (ms)</text><path d="M50 90 L52.1 84.3 L54.1 78.6 L56.2 73 L58.3 67.6 L60.3 62.5 L62.4 57.7 L64.5 53.2 L66.5 49.1 L68.6 45.5 L70.7 42.4 L72.7 39.8 L74.8 37.7 L76.9 36.2 L78.9 35.3 L81 35 L83.1 35.3 L85.1 36.2 L87.2 37.7 L89.3 39.8 L91.3 42.4 L93.4 45.5 L95.5 49.1 L97.5 53.2 L99.6 57.7 L101.7 62.5 L103.7 67.6 L105.8 73 L107.9 78.6 L109.9 84.3 L112 90 L114.1 84.3 L116.1 78.6 L118.2 73 L120.3 67.6 L122.3 62.5 L124.4 57.7 L126.5 53.2 L128.5 49.1 L130.6 45.5 L132.7 42.4 L134.7 39.8 L136.8 37.7 L138.9 36.2 L140.9 35.3 L143 35 L145.1 35.3 L147.1 36.2 L149.2 37.7 L151.3 39.8 L153.3 42.4 L155.4 45.5 L157.5 49.1 L159.5 53.2 L161.6 57.7 L163.7 62.5 L165.7 67.6 L167.8 73 L169.9 78.6 L171.9 84.3 L174 90 L176.1 84.3 L178.1 78.6 L180.2 73 L182.3 67.6 L184.3 62.5 L186.4 57.7 L188.5 53.2 L190.5 49.1 L192.6 45.5 L194.7 42.4 L196.7 39.8 L198.8 37.7 L200.9 36.2 L202.9 35.3 L205 35 L207.1 35.3 L209.1 36.2 L211.2 37.7 L213.3 39.8 L215.3 42.4 L217.4 45.5 L219.5 49.1 L221.5 53.2 L223.6 57.7 L225.7 62.5 L227.7 67.6 L229.8 73 L231.9 78.6 L233.9 84.3 L236 90 L238.1 84.3 L240.1 78.6 L242.2 73 L244.3 67.6 L246.3 62.5 L248.4 57.7 L250.5 53.2 L252.5 49.1 L254.6 45.5 L256.7 42.4 L258.7 39.8 L260.8 37.7 L262.9 36.2 L264.9 35.3 L267 35 L269.1 35.3 L271.1 36.2 L273.2 37.7 L275.3 39.8 L277.3 42.4 L279.4 45.5 L281.5 49.1 L283.5 53.2 L285.6 57.7 L287.7 62.5 L289.7 67.6 L291.8 73 L293.9 78.6 L295.9 84.3 L298 90" fill="none" stroke="#b91c1c" stroke-width="2.8"/><text x="112.0" y="108" font-size="11" fill="#0f172a" text-anchor="middle">10</text><path d="M112.0 90 v4" fill="none" stroke="#0f172a" stroke-width="1.2"/><text x="174.0" y="108" font-size="11" fill="#0f172a" text-anchor="middle">20</text><path d="M174.0 90 v4" fill="none" stroke="#0f172a" stroke-width="1.2"/><text x="236.0" y="108" font-size="11" fill="#0f172a" text-anchor="middle">30</text><path d="M236.0 90 v4" fill="none" stroke="#0f172a" stroke-width="1.2"/></svg>
 :::
 
-Un **adaptateur** associe un transformateur, qui abaisse la tension, et un pont, qui la redresse. La sortie du pont reste ondulée, alors qu'un adaptateur du commerce donne une trace presque plate : il faut pour cela un composant de plus, un condensateur, qui n'est pas étudié ici. Une batterie, un bac à électrolyse ou l'alternateur d'une voiture se contentent d'un courant de **sens constant**, sans qu'il soit parfaitement continu.
+Un **adaptateur** associe un transformateur, qui abaisse la tension, et un pont, qui la redresse. La sortie du pont reste ondulée, alors qu'un adaptateur du commerce donne une trace presque plate : il faut pour cela un composant de plus, un condensateur, qui n'est pas étudié ici. Pour charger une batterie ou alimenter un bac à électrolyse, un courant de **sens constant** suffit, sans qu'il soit parfaitement continu. C'est pourquoi l'alternateur d'une voiture est muni d'un redresseur.
 
 ::: exemple Suivre le courant à 2 Hz (valeurs d'illustration)
 Un GBF de 2 Hz alimente un pont fait de quatre LED.
