@@ -1,0 +1,92 @@
+# Brief commun des auteurs : `gestion-3eme-sec-eco-gestion` (procédure `campagne`, étape 4)
+
+Tu es l'auteur d'UN chapitre de `content/gestion-3eme-sec-eco-gestion/` (Gestion, 3ᵉ année secondaire, section Économie et gestion,
+langue `fr`). D'autres auteurs écrivent en parallèle dans le même arbre : **aucun fichier hors de ton dossier de chapitre** (et de ton
+fichier d'étiquettes), pas de git, pas de sous-agent.
+
+## Source
+
+La partie de ton chapitre : `FableEtudes/campagnes/gestion-3eme-sec-eco-gestion/parts/NN.md` (ou, après publication de la fiche, la
+section 2.NN de `content/programmes-officiels/programme/3eme-sec-eco-gestion/gestion.md`). On ne rouvre pas le PDF. **Vocabulaire,
+définitions, numéros et intitulés de comptes, modèles de documents : ceux du manuel.** Une erreur imprimée (`[sic]`) ne se recopie pas ;
+un « complément du lecteur » se re-calcule. Une notion testée est enseignée dans `cours.md` ; une notion ⛔ n'est ni enseignée ni testée
+(le programme du Bac ne s'anticipe pas). Les énoncés du manuel sont une matière première : reformule, change l'entreprise et les
+données, recalcule. Une valeur choisie par toi n'est pas attribuée au manuel ; un taux ou un montant daté (TVA, CNSS, SMIG, impôt) est
+donné dans l'énoncé et annoncé comme donnée de l'exercice.
+
+## À lire avant d'écrire
+
+- `.claude/skills/content-engine/SKILL.md`, puis dans `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md`
+  (patron de notion), `course-figures.md`, `rewards-and-modes.md`, `expert-exercises.md`, `interactive-formats.md`
+  (types `numeric`, `multi`, `matching`, `ordering`, `dropdown`…) ;
+- modèle de FORME (fichiers, en-têtes, blocs `:::`) : `content/gestion-bac-eco-gestion/08-couts-complets/` ; puis, en diagonale, le
+  chapitre du Bac le plus proche du tien (nommé dans ta consigne) et les chapitres voisins déjà écrits de ce sujet, pour ne poser aucune
+  question identique ni simplement re-chiffrée. Le Bac n'est ni modifié ni anticipé.
+
+## Fichiers à écrire dans `content/gestion-3eme-sec-eco-gestion/<slug>/`
+
+`chapter.json` (`title` court sans « Chapitre N », `description`, `displayOrder`, `manuel` {`code`: "229364P00", `pages`}, `sources[]`),
+`cours.md`, `resume.md`, `quiz.json` (6 questions, d1-2), `exercices/01-pratique.json` (d1, 50/10), `02-boss.json` (d3, 120/30),
+`03-revision.json` (d2, 75/15), `04-defi.json` (d4, 300/60) : 6 questions chacun, en-têtes comme le modèle. Au moins 8 questions
+hors QCM sur le chapitre (`numeric` dès qu'il y a un calcul) ; les QCM ont 4 options (`a` à `d`), clés réparties.
+
+- **Cours** : 4 à 8 notions, chacune au patron : ancrer (situation d'une entreprise tunisienne fictive et question) → nommer
+  (`::: definition`) → voir (tableau, document commercial en tableau Markdown, ou figure SVG vraie) → `::: exemple` résolu → `::: piege`
+  → `::: verifie` → `::: retenir`. Couvre 100 % de l'encadré « À retenir » et de la Synthèse du manuel. Au moins un schéma SVG quand la
+  notion est un circuit, un cycle ou une structure.
+- **Étiquettes d'erreur** (`misconceptionTag` sur les distracteurs) : aucune n'existe en gestion. Crée-en **4 à 6** pour ton chapitre,
+  sans toucher `content/misconceptions.json`, dans `FableEtudes/campagnes/gestion-3eme-sec-eco-gestion/etiquettes/NN.json` :
+  `{"gestion.<domaine>.<erreur-en-kebab>": {"subject": "gestion", "labels": {"fr": "Tu …", "en": "You …", "ar": "…"}}}` ; regarde d'abord
+  celles des chapitres frères pour les réutiliser. Une étiquette = une erreur précise, en une phrase, avec la bonne règle. Applique
+  l'erreur décrite : elle doit mener à CE distracteur. En attendant la fusion, « not declared » sur tes ids n'est pas une erreur.
+
+## Longueur des options, dès l'écriture
+
+Une bonne réponse ne se devine pas à sa longueur : **au plus 20 % des QCM du chapitre ont leur clé strictement la plus longue** (vise
+0 à 10 %), et la clé n'est pas non plus systématiquement la plus courte. Écris les 4 options sur la même structure et presque la même
+longueur ; ne rallonge pas la clé avec une condition ou un « donc ». Mesure avant de rendre (`python3 extraire.py <slug> --mesure`, même dossier que ce brief) et donne le taux.
+
+## Défauts récurrents à éviter
+
+Cours qui se contredit (tableau, exemple, piège, résumé) ; règle énoncée en absolu ; distracteur absurde, contredit par l'énoncé, aussi
+vrai que la clé, ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite une option par sa
+lettre ou son rang ; question qui en révèle une autre, ou qui rejoue un `::: verifie` ou un exemple avec la même suite d'étapes ;
+difficulté 3-4 sur du rappel (d3 = au moins deux étapes ou un document à interpréter) ; notion testée non enseignée ; plus de 8 notions ;
+légende qui cite un repère absent du dessin. Chaque énoncé se lit SEUL (le donjon tire les questions au hasard) : redis l'entreprise, le
+document, les données, la méthode et l'arrondi demandé. En gestion, une définition « de cours » a souvent deux réponses défendables :
+l'énoncé doit rendre une seule réponse vraie.
+Calculs : HT / TTC dits, chaque réduction en cascade dans son ordre, écritures équilibrées, montants à 3 décimales au plus.
+Rendu : pas de liste dans une citation (`> - …`), pas de `>` seul, pas de gras sur deux lignes, ligne vide entre un tableau et un `:::`.
+Français simple, phrases courtes, tutoiement comme le modèle.
+
+## Valider avant de rendre (depuis `/home/user/engine`)
+
+```bash
+npm run -s content:check
+npm run -s content:qa:strict 2>&1 | grep -A3 "gestion-3eme-sec-eco-gestion/<ton slug>"
+npm run -s content:figures:check 2>&1 | grep "<ton slug>"
+npm run -s content:tranche -- --changed --fresh --strict-lessons
+```
+
+0 erreur imputable à TON chapitre. Regarde le rendu de tes SVG (`npm run content:figures:preview`, PNG lu avec Read). Calcule chaque clé
+deux fois : à la main, puis par un script Python jetable (scratchpad de la session, sous-dossier `auteur-NN/`). Écris les fichiers au
+fil de l'eau. Réponse finale : 10 lignes au plus (fichiers, nombre de questions par type, taux de clé la plus longue, doutes).
+
+## Leçons des audits (à appliquer dès l'écriture)
+
+Chapitre 01 (audit du 2026-12-25) :
+
+1. **Compare chaque question à chaque `::: piege`, `::: verifie` et `::: exemple`.** Même situation et même raisonnement avec un autre nom
+   ou un autre chiffre : réécris-la. Change la notion mobilisée, l'inconnue ou le sens de la question.
+2. **Tableau notion → questions** : chaque notion du cours a au moins une question ; une notion vue dans un seul exercice du manuel n'en
+   prend pas cinq.
+3. **L'énoncé donne des faits, pas leur nom.** S'il dit « précises, fiables et à jour », il élimine ces options : décris le document,
+   laisse l'élève nommer la qualité, le compte ou la nature.
+4. **Un mot du cours garde un seul sens** dans le chapitre ; s'il en a deux, définis les deux avant de les tester.
+5. **Un `multi` a au moins deux distracteurs plausibles.** Évite les distracteurs trahis par « toujours », « jamais », « se limite à »,
+   et la clé seule à reprendre le mot de la définition.
+6. **Une figure dit la même chose que le texte** (sens des flèches) ; aucun texte ne touche un bord. Légende obligatoire :
+   `::: figure <texte>`, sans « Figure N ».
+7. **Une étiquette** se pose seulement si l'erreur décrite mène à CETTE option ; chaque `::: piege` devrait avoir un distracteur étiqueté.
+8. **Difficulté 3** = deux étapes ou un document à interpréter ; une définition reconnue vaut 1 ou 2. L'énoncé ne renvoie jamais au
+   « manuel », que l'élève n'a pas sous les yeux.

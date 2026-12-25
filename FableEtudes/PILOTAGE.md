@@ -194,6 +194,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 0/33 | — pas d'examen national | écrire les 33 chapitres (campagne en cours) |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 
@@ -232,6 +233,7 @@ l'autre :
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
+| 3ᵉ sec. Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Tous niveaux | matières non recensées (histoire-géographie, éducation civique, technologie du collège, etc.) | manifestes `programmes-officiels/manifest/` | fiche à ouvrir ; `oeuvresARattacher` de `programme:etat` compte 113 manuels du CNP sans fiche |
 
 Les matières annexes (musique, dessin, EPS, 3ᵉ langue) ne sont pas traitées (`campagne` étape 1).
@@ -322,6 +324,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Mathématiques : mathématiques (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-math/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
+| 3ᵉ secondaire Économie et gestion : gestion (consignes, relectures R-7, audits) | `campagnes/gestion-3eme-sec-eco-gestion/` |
 | 3ᵉ secondaire Sciences techniques : maths (consignes, relectures R-7, audits par chapitre) | `campagnes/maths-3eme-sec-techniques/` |
 | 3ᵉ secondaire Sciences expérimentales : maths (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
