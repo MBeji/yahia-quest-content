@@ -76,3 +76,18 @@ npm run -s content:tranche -- --changed --fresh --strict-lessons
 fois : à la main, puis par un script Python jetable (dossier `/tmp/claude-0/s/076569942386/scratchpad/auteur-NN/`, hors dépôt).
 Écris les fichiers au fil de l'eau. Réponse finale : 12 lignes au plus (fichiers, nombre de questions et de types, taux de clé la
 plus longue, doutes).
+
+## Leçons des audits (à appliquer dès l'écriture)
+
+Chapitre 01 (audit du 2026-12-25) :
+
+- **Une mission ne rejoue pas un `::: verifie`** ni un exemple : si la suite des étapes est la même, change la tâche, pas les nombres.
+  Avant de rendre, relis chaque question à côté des `::: verifie`, des exemples, des chapitres voisins et des chapitres déjà écrits.
+- **Difficulté 3 = au moins deux étapes** : une règle écrite dans le cours ne fait pas une question de boss ou de défi.
+- **Teste chaque étiquette** : applique l'erreur décrite, elle doit mener à ce distracteur (pas à la clé).
+- **Quatre options plausibles** : chaque distracteur vient d'une erreur réelle.
+- **Chaque « donc » du cours est une déduction vraie**, hypothèses du manuel reprises en entier (« pour tout x de D »).
+- **Figures** : une étiquette avec halo blanc efface la courbe qu'elle touche ; déplace-la.
+- Modèle de forme désormais : `content/math-3eme-sec-math/01-generalites-fonctions/` (8 notions au même patron, accroche courte, 14
+  questions sur 30 hors QCM). Virgule décimale dans nos textes ; intervalles écrits comme au manuel : [a, b], ]a, +∞[ ; si une borne est
+  décimale, écris [0,5 ; 2].
