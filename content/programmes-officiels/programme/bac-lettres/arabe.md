@@ -8578,14 +8578,14 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 2. Le même mot est retourné : « تطوّر » positif chez مصطفى, négatif chez عثمان (ق2) ; pour عثمان, la vérité ne dépend pas de ceux qui la portent (ق1).
 3. عثمان raisonne par alternative totale (إمّا… وإمّا, ق3) ; مصطفى répond par la dérision de soi (ق4) : principe contre accommodement.
 4. Collectif contre moi : la conscience des millions rend vaine la quête du moi (ق5) ; عمر objecte que la question du sens survit à l'État juste (ق6). C'est le nœud argumentatif du texte.
-5. عمر se tait, regarde le Nil et la lune, puis dit « اعتبره مرضا » (p.131) : il se retire du débat, il ne le perd pas.
-6. La violence reste contenue : l'amitié tempère (« صديقنا », « أنا آسف », p.131), sans accord.
+5. عمر se tait, regarde le Nil et la lune, puis dit « اعتبره مرضا » (p.131) : il veut clore le sujet, sans céder ; il revient aussitôt dans le débat avec ق6 (p.131). Le vrai retrait vient à la fin du texte 8 (« لماذا أتعب نفسي », p.137).
+6. La violence reste contenue : l'amitié tempère (« يعاني صديقنا ألما حقيقيّا », مصطفى, p.131), sans accord ; la dernière réplique, « أنا آسف وأخشى أن أظلّ آسفا إلى الأبد », n'est pas une conciliation.
 
 ### النصّ عدد 8 — عصر العلم (p.136-140)
 
 **التمهيد** (p.136) : استرسل الأصدقاء الثلاثة عمر ومصطفى وعثمان في الحديث عن قضايا الفنّ والعلم والفلسفة وما طرأ بين هذه الميادين من تناقض صارخ تصّدع به كيان الإنسان.
 
-**ملخّص النصّ** (p.136-137) — تتواصل السهرة. عمر : ألا يسعفنا القلب إن فاتنا أن نكون من العلماء ؟ عثمان : القلب مضخّة، ومن الخرافة أن نتصوّره وسيلة إلى الحقيقة ؛ عمر عمره ضائع إن لم يعتمد العقل والعلم والعمل. يعلّق السارد من وعي عمر : عثمان لم يشهد الفجر في الصحراء. يقرأ مصطفى قصيدة قديمة لعمر، ثائرة على العقل ؛ صمت ثقيل ؛ عثمان لا يفهم، وعمر يسمّيها هلوسة. ثمّ جدل الفنّ الحديث : عثمان يراه أنين نظام يحتضر ؛ مصطفى يراه أزمة فنّان أعياه المضمون وخلعه العلم عن العرش، فلجأ إلى الشاذّ والمبهم. يضحك عثمان لأوّل مرّة ؛ مصطفى اختار أن يكون مسلّيا ؛ عمر لا يهمّه النقاش.
+**ملخّص النصّ** (p.136-137) — تتواصل السهرة. عمر : ألا يسعفنا القلب إن فاتنا أن نكون من العلماء ؟ عثمان : القلب مضخّة، ومن الخرافة أن نتصوّره وسيلة إلى الحقيقة ؛ عمر عمره ضائع إن لم يعتمد العقل والعلم والعمل. يعلّق السارد من وعي عمر : عثمان لم يشهد الفجر في الصحراء. يقرأ مصطفى قصيدة كتبها عمر « في الفترة الأخيرة قبل أن ينبذ الشّعر نهائيّا » (p.136)، ثائرة على العقل ؛ صمت ثقيل ؛ عثمان لا يفهم، وعمر يسمّيها هلوسة. ثمّ جدل الفنّ الحديث : عثمان يراه أنين نظام يحتضر ؛ مصطفى يراه أزمة فنّان أعياه المضمون وخلعه العلم عن العرش، فلجأ إلى الشاذّ والمبهم. يضحك عثمان لأوّل مرّة ؛ مصطفى اختار أن يكون مسلّيا ؛ عمر لا يهمّه النقاش.
 
 **شواهد**
 - ق1 : «القلب مضخّة تعمل بواسطة الشّرايين والأوردة، ومن الخرافة أن نتصوّره وسيلةً إلى الحقيقة» (عثمان, p.136)
@@ -8645,7 +8645,7 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 
 **(déduit)**
 1. Deux voies de connaissance s'opposent : la preuve (ق1, ق3) et l'extase sans preuve (ق4) ; le même mot قلب est organe pour عثمان, refuge pour عمر (ق2).
-2. ق4 est un commentaire venu de la conscience de عمر à la 3ᵉ personne : l'argument n'est pas prononcé, l'incompréhension reste muette (question 7, p.138).
+2. ق4 est un commentaire du السارد (question 7, p.138), à la 3ᵉ personne, accordé à ce que عمر a vécu : l'argument n'est pas prononcé, l'incompréhension reste muette (question 7, p.138).
 3. Le poème (ق5) relance le débat du savoir vers l'art ; il ne loue qu'insomnie, arbre qui ne plie pas, édifice sans sommeil. عمر le renie aussitôt (« كنت أهلوس », p.137).
 4. مصطفى explique l'art obscur par la jalousie envers la science (ق7) et l'épuisement des thèmes (ق6) ; عثمان par la mort d'un ordre social (ق6). Culture contre politique.
 5. Trois issues : agir (عثمان), divertir (مصطفى, « أن أكون مسلّيا »), se retirer (عمر, ق8).
@@ -8726,7 +8726,7 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 2. Les visions 2 à 5 remontent l'histoire humaine : chasse, guerre des groupes, agriculture et commerce, pensée savante (ق3). عمر la refuse tout entière : aucune étape n'est « وجهه ».
 3. L'objet du désir n'est jamais nommé (وجهه) ; il est lié à l'extase du désert (ق4 ; texte 6, chapitre 15).
 4. La sixième vision ramène la famille et les amis à la place du visage attendu : le monde fui revient, d'où la déception (ق5).
-5. Le rêve vire au cauchemar puis au grotesque : êtres mêlés, animaux à rôles inversés (ق6, ق7) ; dans la vache chimiste reviennent les débats sur la science.
+5. Le rêve vire au cauchemar puis au grotesque : êtres mêlés, animaux à rôles inversés (ق6, ق7) ; dans la vache chimiste revient le thème de la science. Lecture opposée dans le manuel : قسومة y voit l'harmonie, « وتتناغم كلّ الكائنات في تآلف عجيب » (p.158) ; ne pas donner « العبث » comme un fait.
 6. L'espoir de vision finit en épuisement et « استسلمت » (p.142) : انفراج puis تأزّم.
 
 ### النصّ عدد 10 — بثينة تنتظر مولودا (p.147-151)
@@ -8785,12 +8785,12 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 - 3 **وظائف الشخصيّة الروائيّة** (الكيلاني 1990، ص 131) : مرحلة أولى : نفس ترغب وتكافح، وظيفتها نفسيّة ؛ مرحلة ثانية : «حلّ "الفرد الإشكالي" محلّ الفرد المنفتح الهادئ النفس المستقرّ البال» ؛ فصارت الرواية «مسارا نحو الذات».
 
 **(déduit)**
-1. Dialogue de sourds : عثمان parle faits et urgence (ق3), عمر répond par les images du rêve (« كما لفظت الحيّة أنيابها السامّة ورقصت », p.148) : deux mondes dans le même échange.
+1. Le manuel demande de séparer rêve et réalité et ne tranche pas (question 1, p.149). « أما توقظك الأخبار العجيبة » (عثمان, p.148). Dialogue de sourds : عثمان parle faits et urgence (ق3), عمر répond par les images du rêve (« كما لفظت الحيّة أنيابها السامّة ورقصت », p.148) : deux mondes dans le même échange.
 2. عمر tient les autres pour l'obstacle entre lui et l'absolu (ق1) ; عثمان devient pour lui « الشيطان » (p.147-149) : le réel est lu comme tentation.
 3. Mariage de عثمان et بثينة (ق2) : l'enfant à naître est à la fois fils de l'un et petit-fils de l'autre ; la vie continue par ceux que عمر a quittés.
 4. Le renversement ق5 résume le débat : inexistence du but selon l'un, inexistence du monde selon l'autre.
 5. ق4 : la quête est souffrance et échec de compréhension, non paix ; ق6 puis ق7 marquent la rupture politique et amicale.
-6. Le récit passe de « أنا » (فتساءلت، فهتفت, p.147) à « هو » (« وهزّه مرّة أخرى », p.148) : la voix même se dédouble.
+6. Le récit passe de « أنا » (« فتساءلت », « فهتفت », p.147 ; « فهزّني », p.148) à « هو » (« وهزّه مرّة أخرى », p.148) : la voix même se dédouble.
 
 ### النصّ عدد 11 — إن تكن تريدني حقّا فلِمَ هجرتني ؟ (p.152-156)
 
@@ -8855,7 +8855,7 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 2. La blessure fait la bascule : douleur d'abord « كأنّه » réelle (ق3), puis conscience du retour au monde (ق6). Le corps ramène au réel ce que la pensée avait quitté.
 3. La désorientation (ق4) et l'inventaire des créatures du rêve (« لقد تكلّمت الصفصافة… », p.153) montrent que rêve et veille se chevauchent jusqu'au bout.
 4. Refus des hommes (ق5) et présence de عثمان dans la même voiture : la solitude voulue est démentie par la scène.
-5. Le vers final (ق7) renverse la quête : celui qui cherchait est aussi celui qui a déserté. Retour de la poésie, que عمر reniait (p.137).
+5. Le vers final (ق7) est une question sans locuteur ni destinataire nommés. Que le chercheur soit le déserteur est la lecture de طرابيشي, « حكم نجيب محفوظ الأخير » (p.155), pas un fait du texte. Retour de la poésie, que عمر reniait (p.137).
 6. Fin ouverte : le manuel la dit « أشبه بلغز محيّر » (p.152) et donne deux lectures opposées, engagement (طرابيشي) et sauvetage artificiel (الراعي), p.155-156.
 
 ### نصوص تكميليّة 1 — النزعة الذهنيّة في رواية "الشحّاذ" (p.157-159)
@@ -8936,7 +8936,7 @@ Onze jugements ; critiques modernes, donc une idée et une citation courte chacu
 
 ### تحليل نصّ — خرس الفجر (p.163)
 
-**ملخّص النصّ** — صمت الفجر : لا جواب من النيل ولا الشرفة ولا الصحراء. تمرّ الأشباح في رأس عمر : مارجريت، وردة، زينب، ضحكات مصطفى، صخب عثمان. يعده أمل قاتم بالخراب ؛ تهون القضايا وميزانيّة البيت ؛ يقرّر الرحيل. مكالمة وردة : يجيبها بفتور ؛ تحدّثه بلغة القلب، فيردّ : «إنّه مضخّة» [عبارة عثمان، cf. p.136]. سرعة جنونيّة بالسيّارة ورحلات بلا هدف وليال بلا نوم. في المكتب يسأله عثمان عمّا يدور في رأسه، فيجيب بتفجير الذرّة أو القتل أو الانتحار.
+**ملخّص النصّ** — صمت الفجر : لا جواب من النيل ولا الشرفة ولا الصحراء. تمرّ الأشباح في رأس عمر : مارجريت، وردة، زينب، ضحكات مصطفى، صخب عثمان. يعده أمل قاتم بالخراب ؛ تهون القضايا وميزانيّة البيت ؛ يقرّر الرحيل. مكالمة وردة : يجيبها بفتور ؛ ثمّ يقول أحدهما « أنا أحدّثك بلغة القلب » فيجيب الآخر « القلب ؟.. إنّه مضخّة » [لفظ عثمان، cf. p.136 ؛ المتكلّمان غير مسمّيين : تعاقب المطّات كما طُبع يعطي الجواب لوردة، والمعنى يرجّح عمر إن كان سطر « أهلا وردة ...ألا تزورنا » قد جمع كلامين ؛ ne pas en faire une question d'attribution]. سرعة جنونيّة بالسيّارة ورحلات بلا هدف وليال بلا نوم. في المكتب يسأله عثمان عمّا يدور في رأسه، فيجيب بتفجير الذرّة أو القتل أو الانتحار.
 
 **شواهد** (p.163)
 - ق1 : «خرس الفجر وليس من شاهد على أنّه تكلّم ذات مرّة إلاّ ذاكرة محطّمة»
@@ -10153,7 +10153,7 @@ Source du manuel : «عن محمّد المديوني»، «المسرحيّة �
 **2. الفنّ المسرحي وممارسته عند سعد اللّه ونّوس** (p.255-256) — «محمد العيد المدْيُوني/المسرحية العربية المعاصرة درس مخطوط 1993 ص ص 24 / 26».
 - الجمهور المختار : «إنّنا نريد مسرحا للجماهير، أي الطبقات الكادحة من الشعب». اختياره «اتّخاذَ موقف فكريّ واجتماعي وتحديدَ مضمون الأعمال والأفكار التي تحويها.» (p.255)
 - **العلاقة المسرحيّة** : «مجملَ الوسائل الواجبِ استخدامُها" حتّى يتحقّق تفاعلٌ أكيد مع المتفرّجين» (p.255).
-- **الأصالة** : ليست بحثا عن «العراقة» ولا عن جذور قديمة، بل إدراج المسرح «ضمن صيرورة تاريخيّة تعطي لتلك الممارسة معناها وتحدّد لها وظيفتها» (p.255)
+- **الأصالة** : ليست بحثا عن «العراقة» ولا عن جذور قديمة، بل إدراج المسرح «ضمن صيرورة تاريخيّة تعطي لتلك الممارسة معناها وتحدّد لها وظيفتها» (p.255 ; phrase du critique محمّد المديوني, pas de ونّوس)
 
 **3. الجوع إلى الحوار** (p.256) — سعد الله ونّوس، رسالة يوم المسرح العالميّ 1996 (أنترنات).
 - عنوان الاحتفال : «الجوع إلى الحوار»، «حوار متعدّد، مركّب، وشامل».
@@ -10665,6 +10665,8 @@ Titre au فهرس (p.350) : «في التدبير جاهز يا مولاي» `[s
 
 **Sondage image** : p.251, 257, 259, 264-267, 270-271, 273-274, 278, 281, 285-287, 289, 293-294, 296, 299-300 ; aucun écart de fond avec le texte décodé.
 
+**Passages ajoutés à l'audit du chapitre 19** (relus dans le manuel) : p.272 «بالتّسييس أردت أن أمضي خطوة أعمق في تعريف المسرح السياسي» (ونّوس) ; autres passages p.262, 267, 276, 281, 282, 288, 290, 291, 298, texte exact dans `audits/audit-ch19.md` et dans les questions du chapitre.
+
 ## C20 Chapitre 20 — المسرحيّة : مغامرة رأس المملوك جابر — من المناورة إلى الرسالة (`20-masrahiya-jabir-2`, tome 2, p.303–344)
 
 > Lecture : suite du chapitre 19 (textes 7 à 11, نصوص تكميليّة, أنشطة تأليفيّة, اختبارات, بيبليوغرافيا). Auteur moderne : résumés et citations courtes exactes ; encadrés et questions verbatim. `(س. N)` = numéro de ligne imprimé, approché. Édition citée : سعد الله ونوس، مغامرة رأس المملوك جابر، الأعمال الكاملة، دار الآداب، بيروت 2004.
@@ -11172,7 +11174,7 @@ Résumé : أمام الفرن، يتوقّع أهل بغداد العاصفة �
 5. **الرسالة** : lettre qui tue et message au public ; نهاية مفتوحة (p.329-332).
 6. **التغريب ومسرح التسييس en acte** : répétition d'acteurs, mime, السيّاف et المجموعة face au public ; rôle du متفرّج (p.321, 325, 328, 330, 338-339).
 7. **الصراع، الحجاج، السجع والترديد** (p.307, 315-316, 329-330, 333).
-8. **التراث مادّة لا غاية** : source de الصفدي, سيرة الظاهر, مسرح الحكواتي (p.316, 322, 327-328, 335-336).
+8. **التراث مادّة لا غاية** : récit parallèle rapporté de الصفدي (le manuel ne dit pas que ونّوس l'a pris là : il dit avoir trouvé la حكاية dans سيرة الظاهر بيبرس, p. 335), سيرة الظاهر, مسرح الحكواتي (p.316, 322, 327-328, 335-336).
 
 **Vocabulaire officiel** : المناورة، المساومة، الحجاج، المحاصرة وسدّ الذرائع، المشهد الإيمائيّ، المحكيّ والمرئيّ، الطِرادة، الترديد، المأساة، الملهاة، المصير الفاجع، التطهير، التوعية، التغريب، المسرح داخل المسرح، التضمين، القناع، العدول، الخطّة البيانيّة، التأصيل، التجريب، النهاية المفتوحة.
 
