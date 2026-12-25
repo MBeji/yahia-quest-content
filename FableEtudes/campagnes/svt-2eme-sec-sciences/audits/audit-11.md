@@ -131,3 +131,13 @@ Longueurs des options proposées mesurées : la clé n'est jamais strictement la
 - **Exhaustivité** : BILAN couvert sauf l'explosion démographique (m10) ; rien hors programme.
 - **Expérience** : résumé en 8 puces, une par section.
 - **Illustration** : 7 figures de cours et 2 de questions, vraies ; m1 seul défaut.
+
+---
+
+# Contre-audit (commit bcbeaa1d)
+
+**Verdict : PEUT PARTIR.** B1, M1 à M9 et m1 à m12 sont réglés ; 0 BLOCKER, 0 MAJOR. Les questions réécrites ont été re-résolues : clés justes, une seule réponse défendable, clé strictement la plus longue 0/22. m6 : l'ancien énoncé est préférable au mien, qui donnait la réponse.
+
+Restes, MINOR, non bloquants :
+- `cours.md`, pollution de l'eau : « On évalue d'ailleurs la pollution organique… » est séparé de l'exemple par le paragraphe sur les algues, et « cette matière » y perd son référent. → Replacer cette phrase juste après l'exemple « Exploiter les deux courbes », avant « Les nitrates et les phosphates nourrissent les algues… ».
+- `exercices/04-defi.json` q5, option a : « La pâture est sans effet : même départ » est elliptique. → « Sans effet : A et B partaient du même couvert » (45 caractères, clé 50, leurre le plus long 59).

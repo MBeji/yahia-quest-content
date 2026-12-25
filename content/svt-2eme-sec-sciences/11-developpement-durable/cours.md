@@ -213,9 +213,9 @@ La ligne en pointillés verticaux marque le rejet : à cet endroit la courbe de 
 
 :::
 
-Les nitrates et les phosphates nourrissent les algues, qui prolifèrent. Quand elles meurent, les bactéries dégradent aussi cette matière et consomment encore de l’oxygène.
-
 On évalue d’ailleurs la pollution organique en mesurant la quantité d’oxygène qu’il faut aux bactéries pour dégrader cette matière.
+
+Les nitrates et les phosphates nourrissent les algues, qui prolifèrent. Quand elles meurent, les bactéries dégradent aussi cette matière et consomment encore de l’oxygène.
 
 Les **nitrates** des engrais atteignent aussi les nappes des régions de forte production agricole et se retrouvent dans l’eau potable. À forte dose, ils provoquent chez le nourrisson une asphyxie et de nombreux troubles.
 
