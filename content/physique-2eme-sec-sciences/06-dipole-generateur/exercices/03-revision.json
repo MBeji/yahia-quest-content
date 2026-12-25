@@ -1,0 +1,140 @@
+{
+  "title": "Révision ⭐⭐ : Lire, calculer, comparer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La figure donne la caractéristique d'un générateur. Que vaut sa résistance interne ?\n<svg viewBox=\"0 0 320 196\"><title>Caractéristique U = f(I) d'un générateur : droite de (0 A ; 6 V) à (2 A ; 2 V)</title><path d=\"M50 126 H290\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M50 82 H290\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M50 38 H290\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M100 20 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M150 20 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M200 20 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M250 20 V170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><path d=\"M50 170 L310 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M310 170 L301.0 174.5 L301.0 165.5 Z\" fill=\"#0f172a\"/><path d=\"M50 170 L50 12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M50 12 L54.5 21.0 L45.5 21.0 Z\" fill=\"#0f172a\"/><path d=\"M50 38 L250 126\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"50\" cy=\"38\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"250\" cy=\"126\" r=\"3\" fill=\"#0f172a\"/><g font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"36\" y=\"130\">2</text><text x=\"36\" y=\"86\">4</text><text x=\"36\" y=\"42\">6</text><text x=\"100\" y=\"186\">0,5</text><text x=\"150\" y=\"186\">1,0</text><text x=\"200\" y=\"186\">1,5</text><text x=\"250\" y=\"186\">2,0</text><text x=\"40\" y=\"186\">0</text><text x=\"308\" y=\"158\">I (A)</text><text x=\"78\" y=\"18\">U (V)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 Ω",
+          "misconceptionTag": "phys.gen.pente-prise-pour-quotient"
+        },
+        {
+          "id": "b",
+          "text": "3,0 Ω",
+          "misconceptionTag": "phys.gen.pente-prise-pour-quotient"
+        },
+        {
+          "id": "c",
+          "text": "0,50 Ω",
+          "misconceptionTag": "phys.ohm.axes-caracteristique-inverses"
+        },
+        {
+          "id": "d",
+          "text": "2,0 Ω"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite passe par (0 A ; 6,0 V) et (2,0 A ; 2,0 V). r = |2,0 − 6,0| / (2,0 − 0) = 2,0 Ω. 1,0 Ω et 3,0 Ω divisent une seule tension par 2,0 A, et 0,50 Ω inverse la pente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une batterie peut fournir en tout 40 A·h. Des lampes oubliées lui prennent 2,5 A pendant 6,0 h. Quel pourcentage de ces 40 A·h lui reste-t-il ?",
+      "answerKey": {
+        "value": 62.5,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "Q = I·Δt = 2,5 × 6,0 = 15 A·h. Il reste 40 − 15 = 25 A·h, soit 25 / 40 = 62,5 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur (12 V ; 0,50 Ω) débite 4,0 A. Quelle puissance fournit-il au circuit extérieur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "48 W",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "8,0 W",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "56 W",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "40 W"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U = 12 − 0,50 × 4,0 = 10 V, donc la puissance utile est U·I = 40 W. 48 W est la puissance totale E·I, 8,0 W la perte r·I², et 56 W ajoute la perte au lieu de la retrancher.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On trace U = f(I) d'un accumulateur pendant sa charge, I étant le courant qui y entre. Quelle allure obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une droite qui descend depuis l'ordonnée E",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "une droite qui monte depuis l'ordonnée E"
+        },
+        {
+          "id": "c",
+          "text": "une droite qui monte depuis le point origine",
+          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+        },
+        {
+          "id": "d",
+          "text": "une droite horizontale à l'ordonnée E",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En charge, U = E + r·I : à courant nul la tension vaut E, puis elle augmente avec I. La droite descendante est celle de l'accumulateur qui débite, et la droite par l'origine celle d'un résistor.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élément d'accumulateur au plomb a pour f.é.m. 2,0 V et pour résistance interne 0,004 Ω. Six éléments en série alimentent un démarreur qui prend 150 A. Quelle tension, en volt, a-t-on aux bornes de la batterie ?",
+      "answerKey": {
+        "value": 8.4,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "E = 6 × 2,0 = 12 V et r = 6 × 0,004 = 0,024 Ω. U = 12 − 0,024 × 150 = 12 − 3,6 = 8,4 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pile (4,5 V ; 1,5 Ω) est mise en court-circuit, sa caractéristique étant supposée droite jusqu'au bout. Que devient la puissance E·I qu'elle engendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle est toute dissipée dans la pile"
+        },
+        {
+          "id": "b",
+          "text": "elle est toute fournie au fil extérieur",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "elle se partage moitié pile, moitié fil",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "d",
+          "text": "elle est nulle puisque U vaut zéro",
+          "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En court-circuit U = 0, donc la puissance utile U·I est nulle. Le courant I = E / r = 3,0 A circule pourtant : E·I = r·I² = 13,5 W est dissipée dans la pile, qui chauffe fortement.",
+      "difficulty": 2
+    }
+  ]
+}

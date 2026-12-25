@@ -1,0 +1,104 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du rendement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un moteur a E′ = 12 V et r′ = 2,0 Ω. Jusqu'à quelle intensité maximale, en A, son rendement reste-t-il au moins égal à 0,80 ? Réponds au dixième.",
+      "answerKey": {
+        "value": 1.5,
+        "unit": "A"
+      },
+      "explanation": "ρ = E′ / (E′ + r′·I) ≥ 0,80 impose 12 + 2,0 × I ≤ 12 / 0,80 = 15, donc I ≤ 1,5 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur sous 12 V reçoit 24 W avec un rendement de 0,90. Quelle est sa résistance interne, en Ω, au dixième ?",
+      "answerKey": {
+        "value": 0.6,
+        "unit": "Ω"
+      },
+      "explanation": "I = 24 / 12 = 2,0 A. Puissance Joule : (1 − 0,90) × 24 = 2,4 W. r′ = 2,4 / 2,0² = 0,6 Ω.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On charge davantage un moteur en zone linéaire (E′ inchangée) : son intensité augmente. Que devient son rendement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente, car la puissance utile E′·I augmente",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        },
+        {
+          "id": "b",
+          "text": "Il reste constant, car E′ et r′ ne changent pas",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        },
+        {
+          "id": "c",
+          "text": "Il diminue, car la chute r′·I pèse plus devant E′"
+        },
+        {
+          "id": "d",
+          "text": "Il augmente, car la puissance reçue U·I augmente",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ρ = E′ / (E′ + r′·I) : quand I augmente, le dénominateur grandit et ρ diminue. La puissance utile peut augmenter alors que la part perdue augmente davantage.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électrolyseur en zone linéaire donne (0,50 A ; 4,0 V) et (1,0 A ; 5,5 V). Quel est son rendement pour I = 2,0 A ? Réponds au centième.",
+      "answerKey": {
+        "value": 0.29,
+        "tolerance": 0.005
+      },
+      "explanation": "r′ = 1,5 / 0,50 = 3,0 Ω ; E′ = 4,0 − 3,0 × 0,50 = 2,5 V. À 2,0 A : U = 2,5 + 6,0 = 8,5 V et ρ = 2,5 / 8,5 ≈ 0,29.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sous la même tension de 12 V, M₁ (E′ = 10 V, r′ = 1,0 Ω) et M₂ (E′ = 10 V, r′ = 4,0 Ω) sont en marche. Compare-les.",
+      "options": [
+        {
+          "id": "a",
+          "text": "M₁ plus puissant ; rendements égaux"
+        },
+        {
+          "id": "b",
+          "text": "M₁ plus puissant et de meilleur rendement",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        },
+        {
+          "id": "c",
+          "text": "M₂ plus puissant ; rendements égaux",
+          "misconceptionTag": "phys.rec.puissances-confondues"
+        },
+        {
+          "id": "d",
+          "text": "M₂ de meilleur rendement ; puissances égales",
+          "misconceptionTag": "phys.rec.puissances-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M₁ absorbe (12 − 10) / 1,0 = 2,0 A et M₂ 0,50 A. Puissances utiles : 20 W et 5,0 W. Les rendements valent tous deux E′ / U = 10 / 12 ≈ 0,83.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électrolyseur (r′ = 1,5 Ω), traversé par 2,0 A, a un rendement de 0,40. Quelle énergie chimique produit-il en 1 h, en kJ, au dixième ?",
+      "answerKey": {
+        "value": 14.4,
+        "unit": "kJ"
+      },
+      "explanation": "La puissance Joule vaut r′·I² = 1,5 × 2,0² = 6,0 W, soit 60 % de la puissance reçue : 𝒫e = 6,0 / 0,60 = 10 W et 𝒫u = 0,40 × 10 = 4,0 W. En 3600 s : 4,0 × 3600 = 14 400 J = 14,4 kJ.",
+      "difficulty": 3
+    }
+  ]
+}

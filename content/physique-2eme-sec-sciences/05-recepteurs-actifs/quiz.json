@@ -1,0 +1,117 @@
+{
+  "title": "Test de compréhension ⭐ : Les récepteurs actifs",
+  "questions": [
+    {
+      "prompt": "Lequel de ces appareils, sous tension, se comporte comme un récepteur passif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un moteur qui entraîne une hélice",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une cuve d'eau acidulée qui dégage des gaz",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un moteur dont on bloque l'arbre"
+        },
+        {
+          "id": "d",
+          "text": "Un moteur qui tourne à vide",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Bloqué, le moteur ne fournit plus de mouvement : toute l'énergie reçue devient chaleur par effet Joule, comme dans un résistor r′. Les trois autres donnent aussi du mouvement ou de l'énergie chimique.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sous 12 V, un moteur en marche laisse passer 0,60 A, et sa f.c.é.m. vaut 10,5 V. Que vaut sa résistance interne, en Ω, au dixième ?",
+      "answerKey": {
+        "value": 2.5,
+        "unit": "Ω"
+      },
+      "explanation": "La chute de tension vaut U − E′ = 12 − 10,5 = 1,5 V. Comme cette chute est r′·I, r′ = 1,5 / 0,60 = 2,5 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel dipôle représente ce symbole ?\n<svg viewBox=\"0 0 140 90\"><title>Symbole d'un dipôle</title><path d=\"M15 45 H53 M87 45 H125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"45\" r=\"17\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M65 36 V54 M75 36 V54\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><g font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un moteur bloqué"
+        },
+        {
+          "id": "b",
+          "text": "Un électrolyseur"
+        },
+        {
+          "id": "c",
+          "text": "Un générateur de tension"
+        },
+        {
+          "id": "d",
+          "text": "Un interrupteur ouvert"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un cercle contenant deux traits verticaux parallèles est le symbole de l'électrolyseur ; le moteur est un cercle marqué M.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pendant le relevé de la caractéristique d'un moteur, on lui fait entraîner une hélice. Dans quel but ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour empêcher le moteur de s'emballer"
+        },
+        {
+          "id": "b",
+          "text": "Pour augmenter la résistance interne du bobinage"
+        },
+        {
+          "id": "c",
+          "text": "Pour annuler la force contre électromotrice E′"
+        },
+        {
+          "id": "d",
+          "text": "Pour supprimer tout effet Joule dans les fils"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La charge évite une vitesse de rotation exagérée et garde la vitesse pratiquement constante à chaque mesure. À vide, le moteur s'emballerait.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La partie linéaire de la caractéristique d'un moteur donne E′ = 9,0 V. Que dire d'un fonctionnement normal sous U = 6,0 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est possible, avec un courant qui s'inverse",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Il est possible : E′ s'ajoute alors à U",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Il est possible si r′ est très petite",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Il est impossible : U doit atteindre E′"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En fonctionnement normal, U = E′ + r′·I avec r′·I ≥ 0, donc U ≥ E′. Une tension de 6,0 V est inférieure à 9,0 V : le moteur ne peut pas fonctionner normalement.",
+      "difficulty": 2
+    }
+  ]
+}

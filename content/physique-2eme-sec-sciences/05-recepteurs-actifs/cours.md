@@ -93,7 +93,7 @@ Sur l'arbre d'un moteur, on monte un grand disque, on lance le moteur, puis on o
 Que lit-on alors aux bornes du moteur ?
 
 ::: definition
-**Force contre électromotrice (f.c.é.m.) E′** — C'est la tension qui apparaît aux bornes du récepteur, pour le courant qui s'annule ; elle s'oppose à l'alimentation. Elle s'exprime en volt. C'est aussi l'ordonnée à l'origine de la partie linéaire prolongée de la caractéristique.
+**Force contre électromotrice (f.c.é.m.) E′** — C'est la tension qui reste aux bornes du récepteur au moment où le courant s'annule ; elle s'oppose à l'alimentation. Elle s'exprime en volt. C'est aussi l'ordonnée à l'origine de la partie linéaire prolongée de la caractéristique.
 :::
 
 ::: exemple L'expérience du disque

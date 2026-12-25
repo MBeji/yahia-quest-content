@@ -1,0 +1,140 @@
+{
+  "title": "Test de compréhension ⭐ : Le dipôle générateur",
+  "questions": [
+    {
+      "prompt": "Une photopile posée au soleil fait tourner un petit ventilateur. Quelle conversion la photopile réalise-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "électrique en rayonnante",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "chimique en électrique",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "rayonnante en électrique"
+        },
+        {
+          "id": "d",
+          "text": "électrique en mécanique",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La photopile reçoit le rayonnement solaire et fournit de l'énergie électrique. La conversion en énergie mécanique est faite ensuite par le moteur du ventilateur, et l'énergie chimique est celle d'une pile.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Tu veux mesurer la f.é.m. d'un générateur avec un voltmètre branché à ses bornes. Dans quel état le circuit doit-il être ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aucun courant débité par le générateur"
+        },
+        {
+          "id": "b",
+          "text": "une lampe qui brille à ses bornes",
+          "misconceptionTag": "phys.gen.fem-lue-en-charge"
+        },
+        {
+          "id": "c",
+          "text": "un rhéostat réglé au minimum",
+          "misconceptionTag": "phys.gen.fem-lue-en-charge"
+        },
+        {
+          "id": "d",
+          "text": "un fil reliant directement P et N",
+          "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La f.é.m. est la tension entre les bornes quand le générateur ne débite aucun courant. Avec une lampe ou un rhéostat il débite et la tension est plus petite ; un fil entre P et N le met en court-circuit, avec une tension nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur de courant idéal (I₀ = 0,20 A) alimente un résistor de 20 Ω. On le remplace par un résistor de 40 Ω, sans dépasser la tension maximale. Que valent alors I et U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = 0,10 A et U = 4,0 V",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        },
+        {
+          "id": "b",
+          "text": "I = 0,20 A et U = 8,0 V"
+        },
+        {
+          "id": "c",
+          "text": "I = 0,20 A et U = 4,0 V",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "I = 0,40 A et U = 16 V",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le générateur de courant impose I = 0,20 A quel que soit le résistor, et U = R·I = 40 × 0,20 = 8,0 V. Passer à 0,10 A, c'est le traiter comme un générateur de tension ; 4,0 V est l'ancienne tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pile de f.é.m. 9,0 V et de résistance interne 2,0 Ω débite 0,30 A. Quelle tension a-t-on à ses bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,6 V",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "9,0 V",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "0,60 V",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "8,4 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U = E − r·I = 9,0 − 2,0 × 0,30 = 8,4 V. 9,6 V ajoute la chute au lieu de la retrancher, 9,0 V l'ignore, et 0,60 V est la chute r·I seule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois piles identiques (1,5 V ; 0,60 Ω) sont associées en série, le + de chacune relié au − de la suivante. Quel générateur équivalent obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = 4,5 V et r = 0,60 Ω",
+          "misconceptionTag": "phys.gen.association-mal-composee"
+        },
+        {
+          "id": "b",
+          "text": "E = 1,5 V et r = 0,20 Ω",
+          "misconceptionTag": "phys.gen.association-mal-composee"
+        },
+        {
+          "id": "c",
+          "text": "E = 4,5 V et r = 1,8 Ω"
+        },
+        {
+          "id": "d",
+          "text": "E = 1,5 V et r = 1,8 Ω",
+          "misconceptionTag": "phys.gen.association-mal-composee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En série, les f.é.m. s'ajoutent (3 × 1,5 = 4,5 V) et les résistances internes aussi (3 × 0,60 = 1,8 Ω). Une f.é.m. de 1,5 V est celle d'une association en parallèle.",
+      "difficulty": 2
+    }
+  ]
+}

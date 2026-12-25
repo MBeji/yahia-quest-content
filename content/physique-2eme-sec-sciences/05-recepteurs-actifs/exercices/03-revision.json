@@ -1,0 +1,119 @@
+{
+  "title": "⭐⭐ Révision : lire la courbe et compter",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La figure donne la caractéristique d'un électrolyseur. Que vaut sa f.c.é.m. E′ ?\n<svg viewBox=\"0 0 290 245\"><title>Caractéristique d'un électrolyseur</title><path d=\"M95.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M145.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M195.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M245.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 172.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 124.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 76.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 28.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45 220 H259.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M263.0 220.0 L254.0 224.5 L254.0 215.5 Z\" fill=\"#0f172a\"/><path d=\"M45 220 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M45.0 14.0 L49.5 23.0 L40.5 23.0 Z\" fill=\"#0f172a\"/><path d=\"M45 148.0 C55.0 126.4 75.0 109.60000000000001 95.0 100.0 L245.0 28.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M95.0 100.0 L45 124.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><g font-size=\"11\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"95.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,1</text><text x=\"145.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,2</text><text x=\"195.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,3</text><text x=\"245.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,4</text><text x=\"37.0\" y=\"176.0\" text-anchor=\"end\" fill=\"#0f172a\">1</text><text x=\"37.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#0f172a\">2</text><text x=\"37.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#0f172a\">3</text><text x=\"37.0\" y=\"32.0\" text-anchor=\"end\" fill=\"#0f172a\">4</text><text x=\"53.0\" y=\"20.0\" text-anchor=\"start\" fill=\"#0f172a\">U (V)</text><text x=\"255.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#0f172a\">I (A)</text><text x=\"37.0\" y=\"234.0\" text-anchor=\"end\" fill=\"#0f172a\">0</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V"
+        },
+        {
+          "id": "b",
+          "text": "1,5 V",
+          "misconceptionTag": "phys.rec.u0-pris-pour-fcem"
+        },
+        {
+          "id": "c",
+          "text": "2,0 V"
+        },
+        {
+          "id": "d",
+          "text": "4,0 V",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On prolonge la partie linéaire jusqu'à I = 0 : elle coupe l'axe des tensions à 2,0 V. La valeur 1,5 V est la tension U₀ où le gaz commence à se dégager.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Arbre bloqué, un moteur sous 2,4 V est traversé par 0,30 A. Libéré, il est alimenté sous 9,0 V et absorbe 0,15 A. Que vaut sa f.c.é.m. en marche, en V, au dixième ?",
+      "answerKey": {
+        "value": 7.8,
+        "unit": "V"
+      },
+      "explanation": "Bloqué : r′ = 2,4 / 0,30 = 8,0 Ω. En marche : E′ = U − r′·I = 9,0 − 8,0 × 0,15 = 7,8 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut le rendement d'un moteur dont l'arbre est bloqué ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "0,50",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        },
+        {
+          "id": "c",
+          "text": "0,90",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "phys.rec.rendement-mal-juge"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Bloqué, E′ = 0 : la puissance utile E′·I est nulle, donc ρ = 0. Toute l'énergie reçue devient chaleur. La valeur 0,90 est un bon rendement en marche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un électrolyseur, on relève quatre couples (I ; U). Lequel ne doit pas servir à déterminer E′ et r′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,10 A ; 2,9 V)",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        },
+        {
+          "id": "b",
+          "text": "(0,005 A ; 2,4 V)"
+        },
+        {
+          "id": "c",
+          "text": "(0,20 A ; 3,3 V)",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        },
+        {
+          "id": "d",
+          "text": "(0,30 A ; 3,7 V)",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les trois points à 0,10 ; 0,20 et 0,30 A sont alignés (pente 4,0 Ω, E′ = 2,5 V). Le point (0,005 A ; 2,4 V) est hors de la droite, sous la valeur attendue 2,52 V : il appartient à la zone courbe.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur reçoit 12 W et perd 1,8 W par effet Joule dans ses bobinages. Quel est son rendement, au centième (nombre sans unité) ?",
+      "answerKey": {
+        "value": 0.85
+      },
+      "explanation": "La puissance utile vaut 12 − 1,8 = 10,2 W. ρ = 10,2 / 12 = 0,85.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur de résistance interne 1,5 Ω est parcouru par 2,0 A pendant 5 min. Quelle énergie thermique ses bobinages dégagent-ils, en J ?",
+      "answerKey": {
+        "value": 1800,
+        "unit": "J"
+      },
+      "explanation": "Durée : 5 min = 300 s. E_th = r′·I²·Δt = 1,5 × 2,0² × 300 = 1800 J.",
+      "difficulty": 2
+    }
+  ]
+}

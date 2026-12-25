@@ -1,0 +1,131 @@
+{
+  "title": "⭐ Pratique : reconnaître et calculer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans le schéma équivalent d'un moteur (moteur idéal en série avec un résistor), E′ = 8,0 V, r′ = 3,0 Ω et I = 0,40 A. Quelle est la tension aux bornes du résistor r′ seul, en V ?",
+      "answerKey": {
+        "value": 1.2,
+        "unit": "V"
+      },
+      "explanation": "Le résistor obéit à U = r′·I = 3,0 × 0,40 = 1,2 V. La tension aux bornes du moteur entier serait 8,0 + 1,2 = 9,2 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Comment représente-t-on un récepteur actif par un schéma équivalent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un moteur idéal E′ en dérivation sur un résistor r′"
+        },
+        {
+          "id": "b",
+          "text": "Un moteur idéal E′ en série avec un résistor r′"
+        },
+        {
+          "id": "c",
+          "text": "Un générateur E′ en série avec un résistor r′"
+        },
+        {
+          "id": "d",
+          "text": "Un résistor unique de résistance égale à E′ + r′"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les tensions s'ajoutent, U = E′ + r′·I : il faut un récepteur idéal (E′) et un résistor (r′) traversés par le même courant, donc en série. E′ est une tension et r′ une résistance : on ne les additionne pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On ouvre l'interrupteur d'un moteur qui entraîne un disque lourd. Juste quand I s'annule, le voltmètre indique 4,2 V, puis la valeur diminue. Que représentent ces 4,2 V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La f.c.é.m. E′ du moteur à cet instant"
+        },
+        {
+          "id": "b",
+          "text": "La chute de tension r′·I dans le bobinage",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "La tension que fournit encore le générateur"
+        },
+        {
+          "id": "d",
+          "text": "La tension E′ + r′·I d'avant l'ouverture",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quand I = 0, la chute r′·I est nulle : la tension aux bornes du moteur est sa f.c.é.m. E′. Elle diminue ensuite avec la vitesse de rotation. Le générateur, lui, est débranché.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les caractéristiques de deux électrolyseurs X et Y sont tracées. Quelle affirmation est juste ?\n<svg viewBox=\"0 0 280 195\"><title>Caractéristiques de deux électrolyseurs X et Y</title><path d=\"M40 170 H260\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M266.0 170.0 L257.0 174.5 L257.0 165.5 Z\" fill=\"#0f172a\"/><path d=\"M40 170 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40.0 12.0 L44.5 21.0 L35.5 21.0 Z\" fill=\"#0f172a\"/><path d=\"M40 170 L230 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M40 120 C70 85 100 75 120 68 L230 30\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><g font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"52.0\" y=\"18.0\" text-anchor=\"start\" fill=\"#0f172a\">U</text><text x=\"262.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#0f172a\">I</text><text x=\"30.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#0f172a\">0</text><text x=\"244.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#0f6e56\">X</text><text x=\"244.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#c2410c\">Y</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "X : E′ = 0 et r′ ≠ 0, c'est un récepteur actif",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "X : r′ = 0 et E′ ≠ 0, c'est un récepteur actif",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        },
+        {
+          "id": "c",
+          "text": "X : E′ = 0 et r′ ≠ 0, c'est un dipôle passif"
+        },
+        {
+          "id": "d",
+          "text": "Y : E′ = 0, car sa courbe est d'abord incurvée",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite X passe par l'origine : E′ = 0, mais sa pente n'est pas nulle, donc r′ ≠ 0 : X se comporte en résistor, il est passif (anode soluble). La partie droite de Y, prolongée, coupe l'axe des tensions au-dessus de 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur sous U = 6,0 V a une résistance interne r′ = 2,0 Ω et absorbe I = 0,50 A. Calcule sa puissance utile, en W, arrondie au dixième.",
+      "answerKey": {
+        "value": 2.5,
+        "unit": "W"
+      },
+      "explanation": "E′ = U − r′·I = 6,0 − 2,0 × 0,50 = 5,0 V. Puissance utile : E′·I = 5,0 × 0,50 = 2,5 W (la puissance reçue est 3,0 W).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cuve industrielle, on prend des électrodes de grande surface, rapprochées, dans une solution concentrée. Dans quel but ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À augmenter r′ pour que la solution chauffe davantage"
+        },
+        {
+          "id": "b",
+          "text": "À augmenter la f.c.é.m. E′ pour produire plus"
+        },
+        {
+          "id": "c",
+          "text": "À annuler E′ pour rendre la cuve passive"
+        },
+        {
+          "id": "d",
+          "text": "À diminuer r′, donc les pertes par effet Joule"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ces choix réduisent la résistance interne r′ de l'électrolyte, donc la puissance r′·I² perdue en chaleur, pour la même intensité.",
+      "difficulty": 2
+    }
+  ]
+}
