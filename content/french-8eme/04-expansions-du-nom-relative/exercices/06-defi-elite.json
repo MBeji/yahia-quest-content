@@ -34,12 +34,12 @@
       "prompt": "Quelle phrase transforme correctement « un poème dont j'ignore l'auteur » sans changer le sens ?",
       "options": [
         { "id": "a", "text": "un poème dont l'auteur m'est inconnu" },
-        { "id": "b", "text": "un poème que j'ignore l'auteur" },
-        { "id": "c", "text": "un poème qui j'ignore l'auteur" },
-        { "id": "d", "text": "un poème où j'ignore l'auteur" }
+        { "id": "b", "text": "un poème que l'auteur m'est inconnu" },
+        { "id": "c", "text": "un poème dont son auteur m'est inconnu" },
+        { "id": "d", "text": "un poème que son auteur m'est inconnu" }
       ],
       "correctOption": "a",
-      "explanation": "« dont » remplace « de » : « j'ignore l'auteur DE ce poème » équivaut à « l'auteur de ce poème m'est inconnu », donc « dont l'auteur m'est inconnu ». « que » et « qui » ne conviennent pas à un complément en « de », et « où » marque le lieu ou le temps.",
+      "explanation": "« dont » remplace « de » : « j'ignore l'auteur DE ce poème » équivaut à « l'auteur de ce poème m'est inconnu », donc « dont l'auteur m'est inconnu ». « dont » contient déjà « de ce poème » : on n'ajoute pas « son ». « que » est COD : il ne remplace pas un complément en « de », avec ou sans « son ».",
       "difficulty": 3
     },
     {
@@ -71,23 +71,23 @@
       "options": [
         {
           "id": "a",
-          "text": "La pièce que raconte cette histoire, dont je t'ai parlé, se joue à Tunis."
+          "text": "La pièce que raconte ces histoires, dont je t'ai parlé, se joue à Tunis."
         },
         {
           "id": "b",
-          "text": "La pièce qui raconte cette histoire, dont je t'ai parlé, se joue à Tunis."
+          "text": "La pièce qui raconte ces histoires, dont je t'ai parlé, se joue à Tunis."
         },
         {
           "id": "c",
-          "text": "La pièce qui raconte cette histoire, que je t'ai parlé, se joue à Tunis."
+          "text": "La pièce qui raconte ces histoires, que je t'ai parlé, se joue à Tunis."
         },
         {
           "id": "d",
-          "text": "La pièce dont raconte cette histoire, qui je t'ai parlé, se joue à Tunis."
+          "text": "La pièce que raconte ces histoires, que je t'ai parlé, se joue à Tunis."
         }
       ],
       "correctOption": "b",
-      "explanation": "« la pièce raconte cette histoire » : la pièce est sujet → « qui ». « je t'ai parlé DE la pièce » : complément en « de » → « dont ». Seule la phrase b combine correctement « qui » (sujet) et « dont » (parler de).",
+      "explanation": "« la pièce raconte ces histoires » : la pièce est sujet → « qui » (« que » ne peut pas être sujet). « je t'ai parlé DE la pièce » : complément en « de » → « dont » (« que » serait COD). Seule la phrase « La pièce qui raconte ces histoires, dont je t'ai parlé, se joue à Tunis » combine correctement « qui » (sujet) et « dont » (parler de).",
       "difficulty": 3
     }
   ]
