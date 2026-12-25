@@ -157,29 +157,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "u est dérivable sur [0 ; 4], avec u′ ≤ 0 sur [0 ; 3] et u′ ≥ 0 sur [3 ; 4]. On sait que u(0) = 10, u(3) = 2 et u(4) = 5. Quelle inégalité vaut pour tout x de [0 ; 4] ?",
+      "prompt": "Soit d(x) = x³ − 12x + 21 sur [0 ; 3]. Quelle inégalité vaut pour tout x de [0 ; 3] ?",
       "options": [
         {
           "id": "a",
-          "text": "u(x) ≥ 2"
+          "text": "d(x) ≥ 5"
         },
         {
           "id": "b",
-          "text": "u(x) ≤ 5"
+          "text": "d(x) ≤ 12",
+          "misconceptionTag": "math.der.extremum-juge-aux-bornes"
         },
         {
           "id": "c",
-          "text": "u(x) ≥ 5",
+          "text": "d(x) ≥ 12",
           "misconceptionTag": "math.der.extremum-juge-aux-bornes"
         },
         {
           "id": "d",
-          "text": "u(x) ≥ 10",
+          "text": "d(x) ≥ 21",
           "misconceptionTag": "math.der.extremum-juge-aux-bornes"
         }
       ],
       "correctOption": "a",
-      "explanation": "u décroît jusqu'en 3 puis croît : son minimum est u(3) = 2, donc u(x) ≥ 2 ✓. Ne comparer que les bornes ferait croire que u reste au moins égale à 5. Or u(0) = 10 est le maximum, et u(3) = 2 est inférieur à 5.",
+      "explanation": "d′(x) = 3(x − 2)(x + 2) : d décroît sur [0 ; 2] puis croît, son minimum est d(2) = 5 ✓. 21 et 12 sont les valeurs aux bornes, d(0) et d(3) : entre elles, d descend plus bas.",
       "difficulty": 2
     }
   ]

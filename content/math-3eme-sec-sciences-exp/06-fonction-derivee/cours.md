@@ -6,16 +6,16 @@ Au chapitre précédent, tu calculais le nombre dérivé f′(a) en un réel a c
 
 ## 🚀 La fonction dérivée
 
-Une balle lancée vers le haut est à la hauteur h(t) = 20t − 5t² mètres après t secondes.
-Quelle est sa vitesse à t = 1, puis à t = 3, puis à t = 3,5 ? Faut-il calculer trois limites ?
+Une balle lancée vers le haut est à la hauteur h(t) = 30t − 5t² mètres après t secondes.
+Quelle est sa vitesse à t = 1, puis à t = 4, puis à t = 4,5 ? Faut-il calculer trois limites ?
 
 ::: definition
 Soit f une fonction définie et dérivable sur un intervalle ouvert I. La **fonction dérivée** de f, notée **f′**, associe à tout réel x de I le nombre dérivé f′(x) de f en x.
 :::
 
-::: figure La tangente à la courbe de h est horizontale à l'instant t = 2, là où la droite de h′ coupe l'axe
+::: figure La tangente à la courbe de h est horizontale à l'instant t = 3, là où la droite de h′ coupe l'axe
 <svg viewBox="0 0 340 320">
-<title>En haut la courbe de h(t) = 20t − 5t² et sa tangente horizontale au point d’abscisse 2 ; en bas la droite h′(t) = 20 − 10t, qui coupe l’axe en 2</title>
+<title>En haut la courbe de h(t) = 30t − 5t² et sa tangente horizontale au point d’abscisse 3 ; en bas la droite h′(t) = 30 − 10t, qui coupe l’axe en 3</title>
 <line x1="30.0" y1="157.3" x2="326.0" y2="157.3" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="53.7" y1="176.0" x2="53.7" y2="8.0" stroke="#0f172a" stroke-width="1.4"/>
 <polygon points="326.0,157.3 318.0,153.3 318.0,161.3" fill="#0f172a"/>
@@ -29,11 +29,11 @@ Soit f une fonction définie et dérivable sur un intervalle ouvert I. La **fonc
 <line x1="172.1" y1="157.3" x2="172.1" y2="32.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
 <line x1="53.7" y1="32.9" x2="107.0" y2="32.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
 <line x1="172.1" y1="154.3" x2="172.1" y2="160.3" stroke="#0f172a" stroke-width="1.4"/>
-<text x="172.1" y="173.3" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="172.1" y="173.3" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <line x1="290.5" y1="154.3" x2="290.5" y2="160.3" stroke="#0f172a" stroke-width="1.4"/>
-<text x="290.5" y="173.3" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text>
+<text x="290.5" y="173.3" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">6</text>
 <line x1="50.7" y1="32.9" x2="56.7" y2="32.9" stroke="#0f172a" stroke-width="1.4"/>
-<text x="46.7" y="36.9" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">20</text>
+<text x="46.7" y="36.9" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">45</text>
 <text x="255.0" y="64.0" text-anchor="start" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">courbe de h</text>
 <line x1="30.0" y1="252.5" x2="326.0" y2="252.5" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="53.7" y1="310.0" x2="53.7" y2="190.0" stroke="#0f172a" stroke-width="1.4"/>
@@ -45,14 +45,14 @@ Soit f une fonction définie et dérivable sur un intervalle ouvert I. La **fonc
 <polyline points="53.7,202.5 55.7,203.3 57.6,204.2 59.6,205.0 61.6,205.8 63.5,206.7 65.5,207.5 67.5,208.3 69.5,209.2 71.4,210.0 73.4,210.8 75.4,211.7 77.4,212.5 79.3,213.3 81.3,214.2 83.3,215.0 85.3,215.8 87.2,216.7 89.2,217.5 91.2,218.3 93.1,219.2 95.1,220.0 97.1,220.8 99.1,221.7 101.0,222.5 103.0,223.3 105.0,224.2 107.0,225.0 108.9,225.8 110.9,226.7 112.9,227.5 114.9,228.3 116.8,229.2 118.8,230.0 120.8,230.8 122.7,231.7 124.7,232.5 126.7,233.3 128.7,234.2 130.6,235.0 132.6,235.8 134.6,236.7 136.6,237.5 138.5,238.3 140.5,239.2 142.5,240.0 144.5,240.8 146.4,241.7 148.4,242.5 150.4,243.3 152.3,244.2 154.3,245.0 156.3,245.8 158.3,246.7 160.2,247.5 162.2,248.3 164.2,249.2 166.2,250.0 168.1,250.8 170.1,251.7 172.1,252.5 174.1,253.3 176.0,254.2 178.0,255.0 180.0,255.8 181.9,256.7 183.9,257.5 185.9,258.3 187.9,259.2 189.8,260.0 191.8,260.8 193.8,261.7 195.8,262.5 197.7,263.3 199.7,264.2 201.7,265.0 203.7,265.8 205.6,266.7 207.6,267.5 209.6,268.3 211.5,269.2 213.5,270.0 215.5,270.8 217.5,271.7 219.4,272.5 221.4,273.3 223.4,274.2 225.4,275.0 227.3,275.8 229.3,276.7 231.3,277.5 233.3,278.3 235.2,279.2 237.2,280.0 239.2,280.8 241.1,281.7 243.1,282.5 245.1,283.3 247.1,284.2 249.0,285.0 251.0,285.8 253.0,286.7 255.0,287.5 256.9,288.3 258.9,289.2 260.9,290.0 262.9,290.8 264.8,291.7 266.8,292.5 268.8,293.3 270.7,294.2 272.7,295.0 274.7,295.8 276.7,296.7 278.6,297.5 280.6,298.3 282.6,299.2 284.6,300.0 286.5,300.8 288.5,301.7 290.5,302.5" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="172.1" cy="252.5" r="3.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
 <line x1="172.1" y1="249.5" x2="172.1" y2="255.5" stroke="#0f172a" stroke-width="1.4"/>
-<text x="180.1" y="269.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text>
+<text x="180.1" y="269.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <line x1="290.5" y1="249.5" x2="290.5" y2="255.5" stroke="#0f172a" stroke-width="1.4"/>
-<text x="290.5" y="245.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text>
+<text x="290.5" y="245.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">6</text>
 <line x1="50.7" y1="202.5" x2="56.7" y2="202.5" stroke="#0f172a" stroke-width="1.4"/>
-<text x="46.7" y="206.5" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">20</text>
+<text x="46.7" y="206.5" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">30</text>
 <line x1="50.7" y1="302.5" x2="56.7" y2="302.5" stroke="#0f172a" stroke-width="1.4"/>
-<text x="46.7" y="306.5" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−20</text>
-<text x="219.5" y="275.0" text-anchor="start" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">courbe de h′</text>
+<text x="46.7" y="306.5" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−30</text>
+<text x="205.0" y="290.0" text-anchor="end" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">courbe de h′</text>
 </svg>
 :::
 
@@ -60,9 +60,9 @@ La hauteur de la droite bleue en t est la pente de la courbe verte en t : positi
 
 ::: exemple La vitesse de la balle à tout instant
 
-1. h est un polynôme : en chaque réel t, son nombre dérivé est 20 − 5 × 2t (résultat sur les polynômes).
-2. La fonction dérivée est donc h′(t) = 20 − 10t : c'est la **vitesse instantanée** à l'instant t.
-3. h′(1) = 10, h′(3) = −10 et h′(3,5) = −15 (en m/s) : une seule formule, trois vitesses.
+1. h est un polynôme : en chaque réel t, son nombre dérivé est 30 − 5 × 2t (résultat sur les polynômes).
+2. La fonction dérivée est donc h′(t) = 30 − 10t : c'est la **vitesse instantanée** à l'instant t.
+3. h′(1) = 20, h′(4) = −10 et h′(4,5) = −15 (en m/s) : une seule formule, trois vitesses.
 
 :::
 
@@ -77,15 +77,15 @@ Si f est définie sur [a ; b], dérivable sur ]a ; b[, à droite en a et à gauc
 :::
 
 ::: piege
-**Erreur : remplacer t par sa valeur, puis dériver.** Pour la vitesse à t = 3, on calcule h(3) = 15, et la dérivée du nombre 15 donne « 0 m/s ». L'ordre est tentant car il est court. Il faut dériver d'abord, remplacer ensuite : h′(3) = −10 m/s.
+**Erreur : remplacer t par sa valeur, puis dériver.** Pour la vitesse à t = 4, on calcule h(4) = 40, et la dérivée du nombre 40 donne « 0 m/s ». L'ordre est tentant car il est court. Il faut dériver d'abord, remplacer ensuite : h′(4) = −10 m/s.
 :::
 
 ::: verifie À toi : un mobile
-Un mobile a pour abscisse x(t) = t³ − 3t sur [0 ; +∞[. Quelle est sa vitesse à t = 2, et à quel instant s'annule-t-elle ?
+Un mobile a pour abscisse x(t) = t³ − 3t sur [0 ; +∞[. À quel instant sa vitesse vaut-elle 24 ?
 
 ---
 
-On dérive d'abord : x′(t) = 3t² − 3. Alors x′(2) = 9, et x′(t) = 0 donne t² = 1, soit t = 1 puisque t ≥ 0.
+x′(t) = 3t² − 3 = 24 donne t² = 9, soit t = 3 puisque t ≥ 0.
 :::
 
 ::: retenir
@@ -182,7 +182,7 @@ Soit f une fonction dérivable et **strictement positive** sur un intervalle I. 
 
 :::
 
-Avec α = −1 et β = 0, ce théorème relie les parités de f et de f′. Si f est paire et dérivable sur ]−c ; c[, on a f(−x) = f(x) ; en dérivant, −f′(−x) = f′(x) : **f′ est impaire**. Si f est impaire, **f′ est paire**.
+Avec α = −1 et β = 0, ce théorème relie les parités de f et de f′. Si f est paire et dérivable sur ]−c ; c[ (c > 0), on a f(−x) = f(x) ; en dérivant, −f′(−x) = f′(x) : **f′ est impaire**. De même, si f est impaire et dérivable, **f′ est paire**.
 
 ::: figure La fonction carré est paire : aux abscisses −1 et 1, les pentes −2 et 2 sont opposées
 <svg viewBox="0 0 340 230">
@@ -438,7 +438,7 @@ Le **tableau de variation** rassemble les bornes et les valeurs de x où f′ s'
 :::
 
 ::: propriete
-Sur un intervalle où f est croissante sans être constante sur aucun intervalle qu'il contient (ou décroissante de même), deux réels différents ont des images différentes : f(x) = m y a **au plus une** solution. La continuité donne « au moins une » quand m est entre les valeurs prises. Les trois branches de ce tableau sont dans ce cas.
+Sur un intervalle où f est croissante sans être constante sur aucun intervalle qu'il contient (ou décroissante de même), deux réels différents ont des images différentes : f(x) = m y a **au plus une** solution. La continuité donne « au moins une » quand m est entre les valeurs prises. Les trois branches de ce tableau sont dans ce cas : f′ ne s'annule qu'en −1 et en 2, elle n'est donc nulle sur aucun intervalle [c ; d] avec c < d.
 :::
 
 ::: figure La droite horizontale y = −5 coupe la courbe une fois sur chaque branche
@@ -489,7 +489,7 @@ Combien l'équation f(x) = 12 a-t-elle de solutions ?
 :::
 
 ::: retenir
-Pour f(x) = m : sur chaque flèche, regarder si m est entre les deux valeurs du bout.
+Pour f(x) = m : sur chaque flèche, regarder si m est entre les deux valeurs du bout. Une valeur commune à deux flèches ne compte qu'une fois.
 :::
 
 ## ⚖️ Démontrer une inégalité
@@ -594,8 +594,8 @@ Méthode : choisir la variable et dire dans quel intervalle elle vit ; exprimer 
 
 ::: exemple La balle du début
 
-1. Sur [0 ; 4], h(t) = 20t − 5t² a pour dérivée 20 − 10t.
-2. h′ change de signe en 2 : la hauteur maximale est h(2) = 20 m.
+1. Sur [0 ; 6], h(t) = 30t − 5t² a pour dérivée 30 − 10t.
+2. h′ change de signe en 3 : la hauteur maximale est h(3) = 45 m.
 
 :::
 
