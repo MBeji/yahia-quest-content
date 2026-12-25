@@ -1,0 +1,164 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le sous-sol sous enquête",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La légende de cette carte est effacée : il ne reste que les lettres H et J et les signes de pendage.\n<svg viewBox=\"0 0 340 96\"><title>Bandes H, J, H avec des pendages qui s'écartent de J</title><rect x=\"20\" y=\"10\" width=\"90\" height=\"76\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"65.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">H</text><rect x=\"110\" y=\"10\" width=\"120\" height=\"76\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"170.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">J</text><rect x=\"230\" y=\"10\" width=\"90\" height=\"76\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"275.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">H</text><line x1=\"110\" y1=\"75\" x2=\"110\" y2=\"53\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"64\" x2=\"101\" y2=\"64\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"92\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">40</text><line x1=\"230\" y1=\"53\" x2=\"230\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"64\" x2=\"239\" y2=\"64\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"248\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">40</text><line x1=\"332\" y1=\"32\" x2=\"332\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"332.0,12.0 328.0,20.0 336.0,20.0\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"332\" y=\"43\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">N</text></svg>\nQue peut-on établir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J est plus récent que H : la structure est un anticlinal",
+          "misconceptionTag": "bio.strati.coeur-pli-inverse"
+        },
+        {
+          "id": "b",
+          "text": "J est plus ancien que H : la structure est un anticlinal"
+        },
+        {
+          "id": "c",
+          "text": "J est plus récent que H : la structure est un synclinal",
+          "misconceptionTag": "bio.carte.pendage-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "J est plus ancien que H : la structure est un synclinal",
+          "misconceptionTag": "bio.strati.plis-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux pendages s'écartent de J : les couches s'élèvent vers le centre, c'est un anticlinal. Or la couche au cœur d'un anticlinal est la plus ancienne, donc J est plus ancien que H.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une carte au 1/25 000, un affleurement forme une bande large de 1,2 cm. Quelle est sa largeur sur le terrain ? Donne le résultat en mètres.",
+      "answerKey": {
+        "value": 300,
+        "unit": "m"
+      },
+      "explanation": "D = d × X = 1,2 × 25 000 = 30 000 cm, soit 300 m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici la coupe d'illustration d'une région. Les couches, numérotées par ordre d'âge, sont coupées par une faille verticale.\n<svg viewBox=\"0 0 340 218\"><title>Coupe de couches inclinées vers l'ouest et décalées par une faille verticale</title><rect x=\"20\" y=\"40\" width=\"110\" height=\"110\" fill=\"#86efac\" stroke=\"none\" stroke-width=\"1\"/><polygon points=\"20.0,40.0 20.0,109.3 21.8,108.2 23.7,107.2 25.5,106.1 27.3,105.0 29.2,104.0 31.0,102.9 32.8,101.9 34.7,100.8 36.5,99.8 38.3,98.7 40.2,97.6 42.0,96.6 43.8,95.5 45.7,94.5 47.5,93.4 49.3,92.3 51.2,91.3 53.0,90.2 54.8,89.2 56.7,88.1 58.5,87.1 60.3,86.0 62.2,84.9 64.0,83.9 65.8,82.8 67.7,81.8 69.5,80.7 71.3,79.6 73.2,78.6 75.0,77.5 76.8,76.5 78.7,75.4 80.5,74.4 82.3,73.3 84.2,72.2 86.0,71.2 87.8,70.1 89.7,69.1 91.5,68.0 93.3,66.9 95.2,65.9 97.0,64.8 98.8,63.8 100.7,62.7 102.5,61.7 104.3,60.6 106.2,59.5 108.0,58.5 109.8,57.4 111.7,56.4 113.5,55.3 115.3,54.2 117.2,53.2 119.0,52.1 120.8,51.1 122.7,50.0 124.5,48.9 126.3,47.9 128.2,46.8 130.0,45.8 130.0,40.0\" fill=\"#fde68a\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M20.0 109.3 L21.8 108.2 L23.7 107.2 L25.5 106.1 L27.3 105.0 L29.2 104.0 L31.0 102.9 L32.8 101.9 L34.7 100.8 L36.5 99.8 L38.3 98.7 L40.2 97.6 L42.0 96.6 L43.8 95.5 L45.7 94.5 L47.5 93.4 L49.3 92.3 L51.2 91.3 L53.0 90.2 L54.8 89.2 L56.7 88.1 L58.5 87.1 L60.3 86.0 L62.2 84.9 L64.0 83.9 L65.8 82.8 L67.7 81.8 L69.5 80.7 L71.3 79.6 L73.2 78.6 L75.0 77.5 L76.8 76.5 L78.7 75.4 L80.5 74.4 L82.3 73.3 L84.2 72.2 L86.0 71.2 L87.8 70.1 L89.7 69.1 L91.5 68.0 L93.3 66.9 L95.2 65.9 L97.0 64.8 L98.8 63.8 L100.7 62.7 L102.5 61.7 L104.3 60.6 L106.2 59.5 L108.0 58.5 L109.8 57.4 L111.7 56.4 L113.5 55.3 L115.3 54.2 L117.2 53.2 L119.0 52.1 L120.8 51.1 L122.7 50.0 L124.5 48.9 L126.3 47.9 L128.2 46.8 L130.0 45.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"20.0,40.0 20.0,74.6 21.8,73.6 23.7,72.5 25.5,71.5 27.3,70.4 29.2,69.3 31.0,68.3 32.8,67.2 34.7,66.2 36.5,65.1 38.3,64.1 40.2,63.0 42.0,61.9 43.8,60.9 45.7,59.8 47.5,58.8 49.3,57.7 51.2,56.6 53.0,55.6 54.8,54.5 56.7,53.5 58.5,52.4 60.3,51.4 62.2,50.3 64.0,49.2 65.8,48.2 67.7,47.1 69.5,46.1 71.3,45.0 73.2,43.9 75.0,42.9 76.8,41.8 78.7,40.8 80.5,40.0 82.3,40.0 84.2,40.0 86.0,40.0 87.8,40.0 89.7,40.0 91.5,40.0 93.3,40.0 95.2,40.0 97.0,40.0 98.8,40.0 100.7,40.0 102.5,40.0 104.3,40.0 106.2,40.0 108.0,40.0 109.8,40.0 111.7,40.0 113.5,40.0 115.3,40.0 117.2,40.0 119.0,40.0 120.8,40.0 122.7,40.0 124.5,40.0 126.3,40.0 128.2,40.0 130.0,40.0 130.0,40.0\" fill=\"#93c5fd\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M20.0 74.6 L21.8 73.6 L23.7 72.5 L25.5 71.5 L27.3 70.4 L29.2 69.3 L31.0 68.3 L32.8 67.2 L34.7 66.2 L36.5 65.1 L38.3 64.1 L40.2 63.0 L42.0 61.9 L43.8 60.9 L45.7 59.8 L47.5 58.8 L49.3 57.7 L51.2 56.6 L53.0 55.6 L54.8 54.5 L56.7 53.5 L58.5 52.4 L60.3 51.4 L62.2 50.3 L64.0 49.2 L65.8 48.2 L67.7 47.1 L69.5 46.1 L71.3 45.0 L73.2 43.9 L75.0 42.9 L76.8 41.8 L78.7 40.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"40\" width=\"110\" height=\"110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"40\" width=\"190\" height=\"110\" fill=\"#86efac\" stroke=\"none\" stroke-width=\"1\"/><polygon points=\"130.0,40.0 130.0,115.1 133.2,113.2 136.3,111.4 139.5,109.6 142.7,107.7 145.8,105.9 149.0,104.1 152.2,102.3 155.3,100.4 158.5,98.6 161.7,96.8 164.8,94.9 168.0,93.1 171.2,91.3 174.3,89.5 177.5,87.6 180.7,85.8 183.8,84.0 187.0,82.1 190.2,80.3 193.3,78.5 196.5,76.7 199.7,74.8 202.8,73.0 206.0,71.2 209.2,69.3 212.3,67.5 215.5,65.7 218.7,63.9 221.8,62.0 225.0,60.2 228.2,58.4 231.3,56.6 234.5,54.7 237.7,52.9 240.8,51.1 244.0,49.2 247.2,47.4 250.3,45.6 253.5,43.8 256.7,41.9 259.8,40.1 263.0,40.0 266.2,40.0 269.3,40.0 272.5,40.0 275.7,40.0 278.8,40.0 282.0,40.0 285.2,40.0 288.3,40.0 291.5,40.0 294.7,40.0 297.8,40.0 301.0,40.0 304.2,40.0 307.3,40.0 310.5,40.0 313.7,40.0 316.8,40.0 320.0,40.0 320.0,40.0\" fill=\"#fde68a\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M130.0 115.1 L133.2 113.2 L136.3 111.4 L139.5 109.6 L142.7 107.7 L145.8 105.9 L149.0 104.1 L152.2 102.3 L155.3 100.4 L158.5 98.6 L161.7 96.8 L164.8 94.9 L168.0 93.1 L171.2 91.3 L174.3 89.5 L177.5 87.6 L180.7 85.8 L183.8 84.0 L187.0 82.1 L190.2 80.3 L193.3 78.5 L196.5 76.7 L199.7 74.8 L202.8 73.0 L206.0 71.2 L209.2 69.3 L212.3 67.5 L215.5 65.7 L218.7 63.9 L221.8 62.0 L225.0 60.2 L228.2 58.4 L231.3 56.6 L234.5 54.7 L237.7 52.9 L240.8 51.1 L244.0 49.2 L247.2 47.4 L250.3 45.6 L253.5 43.8 L256.7 41.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130.0,40.0 130.0,80.4 133.2,78.6 136.3,76.8 139.5,74.9 142.7,73.1 145.8,71.3 149.0,69.4 152.2,67.6 155.3,65.8 158.5,64.0 161.7,62.1 164.8,60.3 168.0,58.5 171.2,56.6 174.3,54.8 177.5,53.0 180.7,51.2 183.8,49.3 187.0,47.5 190.2,45.7 193.3,43.8 196.5,42.0 199.7,40.2 202.8,40.0 206.0,40.0 209.2,40.0 212.3,40.0 215.5,40.0 218.7,40.0 221.8,40.0 225.0,40.0 228.2,40.0 231.3,40.0 234.5,40.0 237.7,40.0 240.8,40.0 244.0,40.0 247.2,40.0 250.3,40.0 253.5,40.0 256.7,40.0 259.8,40.0 263.0,40.0 266.2,40.0 269.3,40.0 272.5,40.0 275.7,40.0 278.8,40.0 282.0,40.0 285.2,40.0 288.3,40.0 291.5,40.0 294.7,40.0 297.8,40.0 301.0,40.0 304.2,40.0 307.3,40.0 310.5,40.0 313.7,40.0 316.8,40.0 320.0,40.0 320.0,40.0\" fill=\"#93c5fd\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M130.0 80.4 L133.2 78.6 L136.3 76.8 L139.5 74.9 L142.7 73.1 L145.8 71.3 L149.0 69.4 L152.2 67.6 L155.3 65.8 L158.5 64.0 L161.7 62.1 L164.8 60.3 L168.0 58.5 L171.2 56.6 L174.3 54.8 L177.5 53.0 L180.7 51.2 L183.8 49.3 L187.0 47.5 L190.2 45.7 L193.3 43.8 L196.5 42.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"130\" y=\"40\" width=\"190\" height=\"110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"150\" stroke=\"#111827\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">faille</text><text x=\"34\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"100\" y=\"125\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"150\" y=\"55\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"215\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"295\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"12\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"330\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">E</text><rect x=\"20\" y=\"160\" width=\"20\" height=\"12\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"170\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3 : le plus récent</text><rect x=\"20\" y=\"178\" width=\"20\" height=\"12\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"188\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><rect x=\"20\" y=\"196\" width=\"20\" height=\"12\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"206\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 : le plus ancien</text></svg>\nQuel compartiment a été soulevé, et quel indice le montre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'est : la couche 3, la plus récente, y touche la faille en surface",
+          "misconceptionTag": "bio.carte.faille-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "L'est : c'est là que la couche 1, la plus ancienne, affleure",
+          "misconceptionTag": "bio.carte.faille-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "L'ouest : sa couche 2 arrive à la hauteur de la couche 3 de l'est"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : les couches penchent du même côté dans les deux blocs",
+          "misconceptionTag": "bio.carte.faille-mal-lue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Contre la faille, en surface, on trouve la couche 2 à l'ouest et la couche 3 à l'est. La couche 2, normalement sous la 3, est donc remontée à l'ouest : le compartiment ouest est soulevé. La comparaison se fait au niveau de la faille, pas à l'autre bout de la coupe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève a ajouté quatre signes de pendage sur cette carte, qui montre deux plis. Les âges de la légende sont sûrs.\n<svg viewBox=\"0 0 340 172\"><title>Carte en bandes L, M, L, K, L avec quatre signes de pendage numérotés</title><rect x=\"20\" y=\"10\" width=\"35\" height=\"76\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"37.5\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">L</text><rect x=\"55\" y=\"10\" width=\"90\" height=\"76\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"100.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">M</text><rect x=\"145\" y=\"10\" width=\"50\" height=\"76\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"170.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">L</text><rect x=\"195\" y=\"10\" width=\"90\" height=\"76\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"240.0\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">K</text><rect x=\"285\" y=\"10\" width=\"35\" height=\"76\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"302.5\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">L</text><line x1=\"55\" y1=\"49\" x2=\"55\" y2=\"71\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"55\" y1=\"60\" x2=\"64\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"145\" y1=\"71\" x2=\"145\" y2=\"49\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"145\" y1=\"60\" x2=\"136\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"195\" y1=\"71\" x2=\"195\" y2=\"49\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"195\" y1=\"60\" x2=\"186\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"285\" y1=\"71\" x2=\"285\" y2=\"49\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"285\" y1=\"60\" x2=\"276\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"55\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">signe 1</text><text x=\"145\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">signe 2</text><text x=\"195\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">signe 3</text><text x=\"285\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">signe 4</text><line x1=\"332\" y1=\"32\" x2=\"332\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"332.0,12.0 328.0,20.0 336.0,20.0\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"332\" y=\"43\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">N</text><rect x=\"20\" y=\"116\" width=\"20\" height=\"12\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"126\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">M : le plus récent</text><rect x=\"20\" y=\"134\" width=\"20\" height=\"12\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"144\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">L</text><rect x=\"20\" y=\"152\" width=\"20\" height=\"12\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"48\" y=\"162\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">K : le plus ancien</text></svg>\nQuel signe est incompatible avec les âges ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le signe 1",
+          "misconceptionTag": "bio.strati.coeur-pli-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le signe 2",
+          "misconceptionTag": "bio.carte.pendage-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Le signe 3",
+          "misconceptionTag": "bio.strati.plis-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le signe 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M, le plus récent, est au cœur d'un synclinal : les signes 1 et 2 doivent pointer vers M. K, le plus ancien, est au cœur d'un anticlinal : les signes 3 et 4 doivent s'en écarter, le 3 vers l'ouest et le 4 vers l'est. Le signe 4 pointe vers l'ouest : il est faux.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Au cœur d'un anticlinal d'une carte affleure l'aptien, entouré de l'albien puis du cénomanien, plissés ensemble. Remets dans l'ordre l'histoire de cette région.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'érosion met l'aptien à nu au cœur du pli"
+        },
+        {
+          "id": "b",
+          "text": "Les couches albiennes se déposent à l'horizontale"
+        },
+        {
+          "id": "c",
+          "text": "La compression plisse les trois ensembles"
+        },
+        {
+          "id": "d",
+          "text": "Les couches aptiennes se déposent à l'horizontale"
+        },
+        {
+          "id": "e",
+          "text": "Les couches cénomaniennes se déposent à l'horizontale"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "e",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Les dépôts viennent d'abord, du plus ancien au plus récent : aptien, albien, cénomanien. Comme les trois sont plissés ensemble, la compression est postérieure au dernier dépôt. L'érosion doit enfin enlever le sommet du pli pour que l'aptien affleure.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur cette colline d'illustration, les limites d'affleurement (traits noirs épais) suivent les courbes de niveau. La légende a été perdue.\n<svg viewBox=\"0 0 325 170\"><title>Colline avec trois terrains concentriques : T au sommet, S au milieu, R en bas</title><rect x=\"20\" y=\"10\" width=\"260\" height=\"150\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1\"/><ellipse cx=\"150\" cy=\"85\" rx=\"104\" ry=\"58\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"85\" rx=\"48\" ry=\"31\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"85\" rx=\"128\" ry=\"70\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1\"/><text x=\"150\" y=\"19\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">500</text><ellipse cx=\"150\" cy=\"85\" rx=\"78\" ry=\"45\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1\"/><text x=\"150\" y=\"44\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">540</text><ellipse cx=\"150\" cy=\"85\" rx=\"24\" ry=\"16\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1\"/><text x=\"150\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">580</text><text x=\"150\" y=\"89\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">T</text><text x=\"150\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">S</text><text x=\"34\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">R</text><line x1=\"305\" y1=\"40\" x2=\"305\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"305.0,20.0 301.0,28.0 309.0,28.0\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"305\" y=\"51\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">N</text></svg>\nQuel terrain est le plus ancien, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R : couches horizontales, la plus basse est la première"
+        },
+        {
+          "id": "b",
+          "text": "T : il est au centre, comme le cœur d'un anticlinal",
+          "misconceptionTag": "bio.carte.pli-par-relief"
+        },
+        {
+          "id": "c",
+          "text": "R : il occupe la plus grande surface sur la carte"
+        },
+        {
+          "id": "d",
+          "text": "T : la couche la plus haute s'est déposée la toute première",
+          "misconceptionTag": "bio.strati.superposition-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les limites parallèles aux courbes indiquent des couches horizontales, donc non plissées : le principe de superposition s'applique. La couche la plus basse, R, est la plus ancienne ; T, au sommet, est la plus récente. La disposition en cercles vient du relief, pas d'un pli.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -10,7 +10,7 @@ Dans un bécher rempli d'eau, on verse du sable brun, puis du sable blanc, puis 
 Comment les trois sables sont-ils rangés au fond, et qu'est-ce que cela apprend sur les roches en couches ?
 
 ::: definition
-**Sédimentation** — dépôt de matériaux transportés par les eaux ou le vent dans un bassin sédimentaire (la mer).
+**Sédimentation** — dépôt de matériaux transportés par les eaux ou le vent dans un bassin sédimentaire (le plus souvent la mer).
 **Strate** — couche de roche issue d'un dépôt.
 **Chronologie relative** — elle permet de dater les événements de l'histoire de la Terre les uns par rapport aux autres.
 :::
@@ -142,7 +142,8 @@ Peut-on comparer les âges de roches différentes, situées à distance ?
 <rect x="200" y="48" width="130" height="40" rx="0" fill="#86efac" stroke="#0f172a" stroke-width="1.5"/>
 <text x="265" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">marnocalcaires</text>
 <rect x="200" y="88" width="130" height="45" rx="0" fill="#fca5a5" stroke="#0f172a" stroke-width="1.5"/>
-<text x="265" y="114.5" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">à ammonites</text>
+<text x="265" y="107.5" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">calcaires et marnes</text>
+<text x="265" y="121.5" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">à ammonites</text>
 <rect x="200" y="133" width="130" height="50" rx="0" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
 <text x="265" y="162" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">calcaires, dolomies</text>
 <path d="M140 24 L200 48" fill="none" stroke="#475569" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4"/>
@@ -185,7 +186,7 @@ Ces fossiles peuvent-ils servir à comparer leurs âges ?
 
 ::: definition
 **Fossiles** — restes ou empreintes d'êtres vivants conservés dans les roches.
-**Fossile stratigraphique** (ou chronostratigraphique) — marqueur de temps : durée de vie courte et large répartition géographique.
+**Fossile stratigraphique** (ou chronostratigraphique) — marqueur de temps : durée de vie courte (celle de l'espèce, pas de l'individu) et large répartition géographique.
 **Fossile de faciès** — fossile qui caractérise un milieu de dépôt ; il a vécu pendant plusieurs périodes.
 :::
 
@@ -194,34 +195,29 @@ Ces fossiles peuvent-ils servir à comparer leurs âges ?
 :::
 
 ::: figure Une durée de vie courte date ; une longue durée indique surtout le milieu
-<svg viewBox="0 0 340 156">
-<title>Durées comparées : les Nummulites de l'Éocène et Ostrea, du Miocène à l'actuel</title>
-<path d="M30 110 L330 110" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M55 106 L55 115" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="55" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-55</text>
-<path d="M155 106 L155 115" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="155" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-35</text>
-<path d="M215 106 L215 115" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="215" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-23</text>
-<path d="M305 106 L305 115" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="305" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-5</text>
-<path d="M330 106 L330 115" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+<svg viewBox="0 0 350 156">
+<title>Durées comparées de deux espèces fossiles : P, courte, et Q, longue</title>
+<path d="M30 110 L330 110" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M30 106 L30 115 M132.4 106 L132.4 115 M234.9 106 L234.9 115 M330 106 L330 115" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+<text x="30" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-205</text>
+<text x="132.4" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-135</text>
+<text x="234.9" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">-65</text>
 <text x="330" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">0</text>
-<rect x="55" y="30" width="100" height="20" rx="0" fill="#fdba74" stroke="#0f172a" stroke-width="1.5"/>
-<text x="105" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Nummulites</text>
-<rect x="215" y="70" width="115" height="20" rx="0" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
-<text x="272.5" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Ostrea</text>
+<rect x="95.9" y="30" width="14.6" height="20" fill="#fdba74" stroke="#0f172a" stroke-width="1.5"/>
+<text x="103" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">fossile P</text>
+<rect x="30" y="70" width="300" height="20" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5"/>
+<text x="180" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">fossile Q</text>
 <text x="180" y="148" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">âge en millions d'années (actuel = 0)</text>
 </svg>
 :::
-La barre des Nummulites tient dans l'Éocène ; celle d'Ostrea, un mollusque marin, va du Miocène jusqu'à l'actuel.
+Exemple d'illustration : P n'a vécu que de -160 à -150 Ma, il date ; Q a vécu de -205 Ma à l'actuel, il ne date pas.
 
 ::: exemple Classer trois fossiles et lire ce qu'ils disent
 
-1. Nummulites : elles se trouvent dans des sédiments de l'Éocène. Une roche qui en contient est datée de l'Éocène, en milieu marin chaud.
+1. Nummulites : très abondantes dans les mers chaudes de l'Éocène ; certaines espèces ne se trouvent que dans ces sédiments. Une roche qui contient une de ces espèces est datée de l'Éocène.
 2. Certaines espèces d'ammonites, des céphalopodes marins, datent de façon précise les étages de l'ère secondaire : ce sont des fossiles stratigraphiques.
-3. Ostrea : on la trouve du Miocène à l'actuel. Elle ne date pas finement, mais elle indique un milieu marin : fossile de faciès.
-4. Conclure : la question à poser à un fossile est « combien de temps a-t-il vécu ? ».
+3. Ostrea : on le trouve dans des roches dont l'âge peut aller du Miocène à l'actuel. Il ne date pas finement, mais il indique un milieu marin : fossile de faciès.
+4. Conclure : la question à poser à un fossile est « combien de temps son espèce a-t-elle existé ? ».
 
 :::
 
@@ -261,16 +257,21 @@ Où se place cette époque dans l'histoire de la Terre ?
 | Secondaire | Crétacé | -135 | -65 |
 | Secondaire | Jurassique | -205 | -135 |
 | Secondaire | Trias | -245 | -205 |
-| Primaire | du Cambrien au Permien | -540 | -245 |
+| Primaire | Permien | -290 | -245 |
+| Primaire | Carbonifère | -380 | -290 |
+| Primaire | Dévonien | -410 | -380 |
+| Primaire | Silurien | -435 | -410 |
+| Primaire | Ordovicien | -500 | -435 |
+| Primaire | Cambrien | -540 | -500 |
 | — | Précambrien | -4500 | -540 |
 
 Le tableau se lit de bas en haut : le plus ancien est en bas, comme dans une pile de strates non déformées.
 
-> ⚠️ Le tableau du manuel saute le Paléocène et arrête l'ère secondaire à -55 Ma ; la limite entre le Secondaire et le Tertiaire se situe à environ -65 Ma.
+> ⚠️ Le tableau du manuel saute le Paléocène et arrête l'ère secondaire à -55 Ma ; la limite entre le Secondaire et le Tertiaire se situe à environ -65 Ma (66 Ma dans l'échelle actuelle).
 
-::: exemple Situer une roche à Nummulites
+::: exemple Situer une roche à Nummulites de l'Éocène
 
-1. Lire le fossile : des Nummulites, donc Éocène.
+1. Lire le fossile : une espèce de Nummulites propre à l'Éocène.
 2. Chercher la ligne : ère tertiaire, de -55 à -35 Ma.
 3. Calculer la durée : 55 - 35 = 20 Ma, car on soustrait les deux limites.
 4. Conclure : la roche s'est déposée pendant cet intervalle, après le Crétacé et avant le Miocène.
@@ -399,7 +400,7 @@ Comment les distinguer, et où se trouve la couche la plus ancienne ?
 <text x="170" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">flanc</text>
 </svg>
 :::
-Les numéros suivent l'ordre de dépôt : la couche 1 s'est déposée avant la 2, elle-même avant la 3.
+Les numéros suivent l'ordre de dépôt : la couche 1 s'est déposée avant la 2, elle-même avant la 3. La règle sur l'âge du cœur vaut quand la série n'est pas renversée.
 
 ::: exemple Identifier un pli droit à partir de sa coupe
 
@@ -516,7 +517,7 @@ Ici le même bloc de droite est plus haut que l'autre et le surplombe : le terra
 
 :::
 
-La longueur gagnée ou perdue se lit sur le **rejet horizontal**. Le bloc de paraffine comprimé entre les deux planchettes montre que des roches rigides peuvent se fissurer.
+La longueur gagnée ou perdue se lit sur le **rejet horizontal**. Expérience : on place un bloc de paraffine refroidie entre deux planchettes et on les rapproche. Des fissures obliques le traversent : une roche rigide comprimée peut se casser.
 
 ::: exemple Exploiter la coupe : la faille normale
 

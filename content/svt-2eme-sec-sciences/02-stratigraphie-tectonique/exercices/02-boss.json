@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Cette coupe à sommet arasé montre trois couches, repérées X, Y et Z.\n<svg viewBox=\"0 0 340 190\">\n<title>Surface plane où affleurent des bandes symétriques, repérées X, Y et Z</title>\n<rect x=\"20\" y=\"60\" width=\"300\" height=\"120\" rx=\"0\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n<path d=\"M31 180 L45 100 A125 125 0 0 1 51.6 60 L288.4 60 A125 125 0 0 1 295 100 L309 180 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n<path d=\"M81 180 L95 100 A75 75 0 0 1 106.6 60 L233.4 60 A75 75 0 0 1 245 100 L259 180 Z\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n<text x=\"35.8\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">X</text>\n<text x=\"79.1\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Y</text>\n<text x=\"170\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Z</text>\n<text x=\"260.9\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Y</text>\n<text x=\"304.2\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">X</text>\n<path d=\"M20 60 L320 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n</svg>\nQue peut-on dire, sachant que la série n'est pas renversée ?",
+      "prompt": "Cette coupe à sommet arasé montre trois couches, repérées X, Y et Z.\n<svg viewBox=\"0 0 340 190\">\n<title>Surface plane où affleurent des bandes symétriques, repérées X, Y et Z</title>\n<rect x=\"20\" y=\"60\" width=\"300\" height=\"120\" rx=\"0\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n<path d=\"M31 180 L45 100 A125 125 0 0 1 51.6 60 L288.4 60 A125 125 0 0 1 295 100 L309 180 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n<path d=\"M81 180 L95 100 A75 75 0 0 1 106.6 60 L233.4 60 A75 75 0 0 1 245 100 L259 180 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n<text x=\"35.8\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">X</text>\n<text x=\"79.1\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Y</text>\n<text x=\"170\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Z</text>\n<text x=\"260.9\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Y</text>\n<text x=\"304.2\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">X</text>\n<path d=\"M20 60 L320 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n</svg>\nQue peut-on dire, sachant que la série n'est pas renversée ?",
       "options": [
         {
           "id": "a",
@@ -44,7 +44,7 @@
         {
           "id": "b",
           "text": "Un anticlinal, puisque la couche centrale est la plus ancienne",
-          "misconceptionTag": "bio.strati.plis-confondus"
+          "misconceptionTag": "bio.strati.echelle-temps-mal-lue"
         },
         {
           "id": "c",
@@ -58,6 +58,15 @@
       ],
       "correctOption": "c",
       "explanation": "L'Éocène, au milieu, est plus récent que le Crétacé et le Jurassique. Une couche centrale plus récente caractérise un synclinal.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Exemple d'illustration : un terrain mesurait 600 m de large avant une faille. Après la faille, il occupe 625 m. Quel rejet horizontal, en mètres, a provoqué cet allongement ?",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "Pour une faille normale, le rejet horizontal correspond à l'allongement : 625 - 600 = 25 m.",
       "difficulty": 2
     },
     {
@@ -76,7 +85,7 @@
         {
           "id": "c",
           "text": "Faille normale : le bloc de droite est abaissé par étirement",
-          "misconceptionTag": "bio.strati.contrainte-inversee"
+          "misconceptionTag": "bio.strati.failles-confondues"
         },
         {
           "id": "d",
@@ -85,15 +94,6 @@
       ],
       "correctOption": "d",
       "explanation": "Le plan descend vers la gauche : c'est le bloc de gauche qui repose au-dessus. Ses couches sont plus hautes, donc il est soulevé : faille inverse, due à une compression.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Un terrain mesurait 600 m de large avant une faille. Après la faille, il occupe 625 m. Quel rejet horizontal, en mètres, a provoqué cet allongement ?",
-      "answerKey": {
-        "value": 25
-      },
-      "explanation": "Pour une faille normale, le rejet horizontal correspond à l'allongement : 625 - 600 = 25 m.",
       "difficulty": 3
     },
     {
