@@ -1,0 +1,193 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Du noyau à la réplication",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque phase du cycle cellulaire à ce qui s'y passe.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "G1"
+        },
+        {
+          "id": "l2",
+          "text": "S"
+        },
+        {
+          "id": "l3",
+          "text": "G2"
+        },
+        {
+          "id": "l4",
+          "text": "M"
+        },
+        {
+          "id": "r1",
+          "text": "La cellule se partage en deux cellules filles"
+        },
+        {
+          "id": "r2",
+          "text": "La cellule poursuit sa croissance après la synthèse d'ADN"
+        },
+        {
+          "id": "r3",
+          "text": "La cellule grandit avant de copier son ADN"
+        },
+        {
+          "id": "r4",
+          "text": "La cellule synthétise une copie de son ADN"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "G1 précède la synthèse, S copie l'ADN, G2 suit la synthèse, M est la mitose.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bactérie est une cellule procaryote. Où son chromosome se trouve-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enfermé dans un petit noyau",
+          "misconceptionTag": "bio.adn.localisation-mal-placee"
+        },
+        {
+          "id": "b",
+          "text": "Libre dans le cytoplasme"
+        },
+        {
+          "id": "c",
+          "text": "Logé dans la capsule externe",
+          "misconceptionTag": "bio.adn.localisation-mal-placee"
+        },
+        {
+          "id": "d",
+          "text": "Collé à la face de la capsule",
+          "misconceptionTag": "bio.adn.localisation-mal-placee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une cellule procaryote n'a pas de noyau : son chromosome baigne directement dans le cytoplasme.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'ADN d'une espèce, l'adénine représente 30 % des bases (exemple d'illustration). Calcule le rapport (A+T)/(G+C), arrondi au dixième.",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.01
+      },
+      "explanation": "A = T = 30 %, donc A + T = 60 % et G + C = 40 %. Le rapport vaut 60 ÷ 40 = 1,5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un ADN à deux chaînes, que vaut le rapport (A+G)/(T+C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, chez l'Homme seulement",
+          "misconceptionTag": "bio.adn.proportions-bases-mal-calculees"
+        },
+        {
+          "id": "b",
+          "text": "Une valeur propre à chaque espèce",
+          "misconceptionTag": "bio.adn.information-composition-confondues"
+        },
+        {
+          "id": "c",
+          "text": "1, chez toutes les espèces"
+        },
+        {
+          "id": "d",
+          "text": "2, chez toutes les espèces",
+          "misconceptionTag": "bio.adn.proportions-bases-mal-calculees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A = T et G = C, donc A + G = T + C : le rapport vaut 1 chez toutes les espèces. C'est (A+T)/(G+C) qui varie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au niveau de l'ADN, qu'est-ce qui distingue une personne drépanocytaire d'une personne saine dans la portion étudiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un chromosome entier perdu",
+          "misconceptionTag": "bio.gen.une-base-aucun-effet"
+        },
+        {
+          "id": "b",
+          "text": "Une chaîne d'ADN entière en moins",
+          "misconceptionTag": "bio.adn.structure-mal-connue"
+        },
+        {
+          "id": "c",
+          "text": "Un désoxyribose remplacé",
+          "misconceptionTag": "bio.adn.structure-mal-connue"
+        },
+        {
+          "id": "d",
+          "text": "Une paire de bases changée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une seule paire de bases diffère : T–A est remplacée par A–T. Le reste de la portion est identique.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les événements de la réplication d'un fragment d'ADN.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des nucléotides complémentaires se placent face à chaque chaîne"
+        },
+        {
+          "id": "b",
+          "text": "On obtient deux molécules identiques à la première"
+        },
+        {
+          "id": "c",
+          "text": "La double hélice s'ouvre et ses deux chaînes se séparent"
+        },
+        {
+          "id": "d",
+          "text": "Les nouveaux nucléotides sont reliés en une chaîne"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Les chaînes doivent d'abord se séparer pour servir de matrice ; les nucléotides s'apparient, sont reliés, et deux molécules identiques en résultent.",
+      "difficulty": 2
+    }
+  ]
+}

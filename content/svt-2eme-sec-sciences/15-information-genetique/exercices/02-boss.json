@@ -1,0 +1,163 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le code des quatre bases",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'analyse de l'ADN d'un être vivant donne 22 % de cytosine (exemple d'illustration). Quel est le pourcentage de thymine ?",
+      "answerKey": {
+        "value": 28,
+        "unit": "%"
+      },
+      "explanation": "G = C = 22 %, donc G + C = 44 %. Il reste 100 − 44 = 56 % pour A + T, et A = T : T = 28 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le brin complémentaire de celui-ci, écrit dans le même sens de lecture de gauche à droite ?<svg viewBox=\"0 0 360 92\"><title>Un brin d'ADN de sept bases, de gauche à droite : T A C G G A T</title><text x=\"180\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">brin donné</text><line x1=\"44\" y1=\"40\" x2=\"316\" y2=\"40\" stroke=\"#0f6e56\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"204\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"54\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"284\" y=\"54\" width=\"32\" height=\"28\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "T A C G G A T",
+          "misconceptionTag": "bio.gen.complementarite-bases-inversee"
+        },
+        {
+          "id": "b",
+          "text": "A T G C C T A"
+        },
+        {
+          "id": "c",
+          "text": "C G T A A G C",
+          "misconceptionTag": "bio.gen.complementarite-bases-inversee"
+        },
+        {
+          "id": "d",
+          "text": "G C A T T C G",
+          "misconceptionTag": "bio.gen.complementarite-bases-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On met A en face de T, T en face de A, C en face de G et G en face de C : A T G C C T A.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Exemple d'illustration : des bactéries sensibles à un antibiotique reçoivent un extrait de bactéries résistantes tuées.\n\n| Tube | Extrait ajouté | Colonies résistantes |\n|---|---|---|\n| 1 | aucun | non |\n| 2 | extrait complet | oui |\n| 3 | protéines détruites | oui |\n| 4 | ADN détruit | non |\n\nCoche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tube 1 sert de témoin"
+        },
+        {
+          "id": "b",
+          "text": "La transformation a lieu sans les protéines de l'extrait"
+        },
+        {
+          "id": "c",
+          "text": "L'ADN de l'extrait porte l'information de la résistance"
+        },
+        {
+          "id": "d",
+          "text": "Les protéines portent l'information de la résistance"
+        },
+        {
+          "id": "e",
+          "text": "L'ADN et les protéines de l'extrait sont nécessaires ensemble"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Sans extrait (témoin), rien ne change. La résistance apparaît même sans les protéines, mais plus quand l'ADN est détruit : l'ADN porte cette information.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Exemple d'illustration : des cellules commencent ensemble leur phase G1, qui dure 8 h, suivie de S (6 h), de G2 (4 h) puis de la mitose (2 h). La quantité d'ADN en G1 vaut q. Que trouve-t-on dans une cellule à la 15ᵉ heure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "q, en phase G1",
+          "misconceptionTag": "bio.adn.cycle-phases-confondues"
+        },
+        {
+          "id": "b",
+          "text": "2q, en phase M",
+          "misconceptionTag": "bio.adn.cycle-phases-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2q, en phase G2"
+        },
+        {
+          "id": "d",
+          "text": "Entre q et 2q, en phase S",
+          "misconceptionTag": "bio.adn.cycle-phases-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G1 va de 0 à 8 h, S de 8 à 14 h, G2 de 14 à 18 h. À 15 h la cellule est en G2 et son ADN a doublé : 2q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une molécule d'ADN dont les deux brins sont marqués se réplique deux fois de suite dans un milieu sans marque (exemple d'illustration). Parmi les quatre molécules obtenues, lesquelles sont marquées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une, sur ses deux brins",
+          "misconceptionTag": "bio.adn.replication-modele-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Quatre, chacune sur un seul brin",
+          "misconceptionTag": "bio.adn.replication-modele-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Aucune des quatre molécules",
+          "misconceptionTag": "bio.adn.replication-modele-confondu"
+        },
+        {
+          "id": "d",
+          "text": "Deux, chacune sur un seul brin"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La 1ʳᵉ réplication donne deux molécules à un brin marqué. À la 2ᵉ, chaque brin marqué passe dans une seule molécule : 2 molécules sur 4 sont marquées, sur un brin.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Voici deux fragments d'ADN de deux êtres vivants (exemple d'illustration). Que peut-on en dire ?<svg viewBox=\"0 0 340 192\"><title>Deux fragments d'ADN de six paires de bases, X et Y</title><text x=\"180\" y=\"16\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fragment X</text><rect x=\"44\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><rect x=\"84\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><rect x=\"124\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"140\" y1=\"50\" x2=\"140\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><rect x=\"164\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><rect x=\"204\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"220\" y1=\"50\" x2=\"220\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"204\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><rect x=\"244\" y=\"26\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"260\" y1=\"50\" x2=\"260\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"62\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"180\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fragment Y</text><rect x=\"44\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"60\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><rect x=\"84\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"100\" y1=\"150\" x2=\"100\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"84\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><rect x=\"124\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><line x1=\"140\" y1=\"150\" x2=\"140\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><rect x=\"164\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><line x1=\"180\" y1=\"150\" x2=\"180\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><rect x=\"204\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"204\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><rect x=\"244\" y=\"126\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"260\" y1=\"150\" x2=\"260\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"162\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"260\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leurs informations diffèrent"
+        },
+        {
+          "id": "b",
+          "text": "Leurs informations sont égales",
+          "misconceptionTag": "bio.adn.information-composition-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Leurs rapports (A+T)/(G+C) diffèrent",
+          "misconceptionTag": "bio.adn.proportions-bases-mal-calculees"
+        },
+        {
+          "id": "d",
+          "text": "Leurs brins ne sont pas appariés",
+          "misconceptionTag": "bio.gen.complementarite-bases-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque fragment a 2 paires A–T et 4 paires G–C : même rapport, 0,5. Mais l'ordre des bases n'est pas le même, donc l'information diffère.",
+      "difficulty": 3
+    }
+  ]
+}
