@@ -22152,6 +22152,7 @@
       "ar": "تجمع نسب التفاوت: الارتياب النسبي لا يتضاعف عند تركيب مقاومتين"
     }
   },
+<<<<<<< HEAD
   "phys.rec.fcem-moteur-bloque": {
     "subject": "phys",
     "labels": {
@@ -22294,6 +22295,310 @@
       "fr": "Tu calcules mal la quantité d'électricité : Q = I·Δt, avec 1 A·h = 3600 C",
       "en": "You miscompute the charge: Q = I·Δt, with 1 A·h = 3600 C",
       "ar": "تخطئ في كمّيّة الكهرباء: Q = I·Δt و1 A·h = 3600 C"
+=======
+  "math.ana.courbe-valeur-absolue-symetrie-totale": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu symétrises toute la courbe pour tracer |f| : seules les parties sous l'axe des abscisses se replient, les autres ne bougent pas",
+      "en": "You reflect the whole curve to draw |f|: only the parts below the x-axis flip, the rest stays",
+      "ar": "تناظر كامل المنحنى لرسم |f| : لا يُطوى إلا الجزء الواقع تحت محور الفاصلات"
+    }
+  },
+  "math.ana.parite-ensemble-non-symetrique": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus sur la parité sans vérifier l'ensemble de définition : il doit contenir −x dès qu'il contient x",
+      "en": "You decide parity without checking the domain: it must contain −x whenever it contains x",
+      "ar": "تحكم على الزوجية دون التثبت من مجموعة التعريف : يجب أن تحتوي −x كلما احتوت x"
+    }
+  },
+  "math.ana.partie-entiere-negatif-tronquee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu effaces la virgule d'un nombre négatif : E(x) est le plus grand entier inférieur ou égal à x, donc E(−2,4) = −3",
+      "en": "You just drop the decimals of a negative number: E(x) is the greatest integer not above x, so E(−2.4) = −3",
+      "ar": "تحذف الفاصلة من عدد سالب : E(x) هو أكبر عدد صحيح أصغر من x أو يساويه، إذن E(−2.4) = −3"
+    }
+  },
+  "math.ana.majorant-confondu-avec-maximum": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds une borne avec un extremum : un maximum ou un minimum doit être une valeur atteinte par la fonction",
+      "en": "You confuse a bound with an extremum: a maximum or minimum must be a value the function actually takes",
+      "ar": "تخلط بين الحد والقيمة القصوى : يجب أن تبلغ الدالة قيمتها القصوى أو الدنيا"
+    }
+  },
+  "math.ana.condition-de-definition-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies une condition de définition : le contenu d'une racine est positif et un dénominateur ne s'annule jamais",
+      "en": "You miss a domain condition: what is under a root is non-negative and a denominator never vanishes",
+      "ar": "تنسى أحد شروط التعريف : ما تحت الجذر موجب والمقام لا ينعدم أبدا"
+    }
+  },
+  "math.ana.continuite-confondue-avec-definie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois qu'une fonction définie en a est forcément continue en a : il faut encore que f(x) s'approche de f(a)",
+      "en": "You think being defined at a is enough for continuity: f(x) must also approach f(a)",
+      "ar": "تظن أن تعريف الدالة في a يكفي لاتصالها : يجب أن تقترب f(x) من f(a)"
+    }
+  },
+  "math.ana.continuite-un-seul-cote": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à la continuité en a à partir d'un seul côté : il faut la continuité à droite et à gauche",
+      "en": "You conclude continuity at a from one side only: you need both right and left continuity",
+      "ar": "تستنتج الاتصال في a من جهة واحدة : يلزم الاتصال على اليمين وعلى اليسار"
+    }
+  },
+  "math.ana.meme-signe-aucune-solution": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus qu'il n'y a pas de solution car f(a) et f(b) ont le même signe : le théorème ne dit alors rien",
+      "en": "You conclude there is no solution because f(a) and f(b) share a sign: the theorem then says nothing",
+      "ar": "تستنتج غياب الحل لأن f(a) وf(b) لهما نفس العلامة : المبرهنة لا تقول شيئا حينئذ"
+    }
+  },
+  "math.ana.existence-confondue-avec-unicite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis « au moins une solution » comme « exactement une » : le théorème ne compte pas les solutions",
+      "en": "You read 'at least one solution' as 'exactly one': the theorem does not count solutions",
+      "ar": "تقرأ « حل على الأقل » كأنه « حل وحيد » : المبرهنة لا تعد الحلول"
+    }
+  },
+  "math.ana.image-intervalle-par-les-bornes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu trouves l'image d'un intervalle avec les seules images des bornes : il faut suivre les variations",
+      "en": "You find the image of an interval from the endpoint values only: you must follow the variations",
+      "ar": "تحدد صورة مجال بصورتي طرفيه فقط : يجب تتبع تغيرات الدالة"
+    }
+  },
+  "math.ana.limite-confondue-avec-valeur": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends f(a) pour la limite en a : la limite ne dépend que des valeurs de f pour x différent de a",
+      "en": "You take f(a) for the limit at a: the limit only depends on f(x) for x other than a",
+      "ar": "تأخذ f(a) على أنها النهاية في a : النهاية لا تتعلق إلا بقيم f من أجل x مخالف لـ a"
+    }
+  },
+  "math.ana.zero-sur-zero-conclu": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à partir de 0/0 : ce n'est pas un résultat, simplifie d'abord l'expression pour x différent de a",
+      "en": "You conclude from 0/0: it is not a result, first simplify the expression for x other than a",
+      "ar": "تستنتج النتيجة من 0/0 : ليست هذه نتيجة، اختصر العبارة أولا من أجل x مخالف لـ a"
+    }
+  },
+  "math.ana.valeur-absolue-simplifiee-sans-signe": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu simplifies |x − a| par x − a sans regarder le côté : on trouve 1 à droite de a et −1 à gauche",
+      "en": "You cancel |x − a| with x − a without checking the side: it is 1 on the right of a and −1 on the left",
+      "ar": "تختصر |x − a| مع x − a دون اعتبار الجهة : الناتج 1 على يمين a و−1 على يساره"
+    }
+  },
+  "math.ana.inegalite-stricte-gardee-a-la-limite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu gardes l'inégalité stricte en passant à la limite : f(x) > 0 donne seulement L ≥ 0",
+      "en": "You keep the strict inequality in the limit: f(x) > 0 only gives L ≥ 0",
+      "ar": "تحافظ على المتباينة القطعية عند المرور إلى النهاية : f(x) > 0 تعطي فقط L ≥ 0"
+    }
+  },
+  "math.ana.limite-un-seul-cote": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à l'existence de la limite avec un seul côté : il faut deux limites, à droite et à gauche, égales",
+      "en": "You conclude the limit exists from one side: the right and left limits must both exist and be equal",
+      "ar": "تستنتج وجود النهاية من جهة واحدة : يجب أن توجد النهايتان على اليمين وعلى اليسار وأن تتساويا"
+    }
+  },
+  "math.ana.puissance-moins-infini-parite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies la parité de l'exposant en −∞ : une puissance paire d'un nombre négatif est positive, une puissance impaire est négative",
+      "en": "You ignore the parity of the exponent at −∞: an even power of a negative number is positive, an odd power is negative",
+      "ar": "تنسى زوجية الأسّ عند −∞ : القوة الزوجية لعدد سالب موجبة والقوة الفردية سالبة"
+    }
+  },
+  "math.ana.limite-infinie-signe-du-cote": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu donnes à la limite infinie le mauvais signe : étudie le signe du numérateur et du dénominateur de chaque côté",
+      "en": "You give the infinite limit the wrong sign: check the sign of numerator and denominator on each side",
+      "ar": "تخطئ في علامة النهاية اللانهائية : ادرس علامة البسط والمقام من كل جهة"
+    }
+  },
+  "math.ana.asymptotes-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les asymptotes : limite infinie en a donne x = a, limite finie L à l'infini donne y = L",
+      "en": "You mix up asymptotes: an infinite limit at a gives x = a, a finite limit L at infinity gives y = L",
+      "ar": "تخلط بين المقاربات : نهاية لانهائية في a تعطي x = a ونهاية منتهية L في اللانهاية تعطي y = L"
+    }
+  },
+  "math.ana.infini-moins-infini-nul": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu écris que +∞ plus −∞ vaut 0 : les tableaux ne concluent pas, il faut transformer l'expression",
+      "en": "You write that +∞ plus −∞ equals 0: the tables give no answer, you must transform the expression",
+      "ar": "تعتبر أن مجموع +∞ و−∞ يساوي 0 : الجداول لا تسمح بالاستنتاج ويجب تحويل العبارة"
+    }
+  },
+  "math.ana.racine-carree-sans-valeur-absolue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu écris √(x²) = x pour x négatif : √(x²) = |x|, donc √(x²) = −x en −∞",
+      "en": "You write √(x²) = x for negative x: √(x²) = |x|, so √(x²) = −x at −∞",
+      "ar": "تكتب √(x²) = x من أجل x سالب : √(x²) = |x| إذن √(x²) = −x عند −∞"
+    }
+  },
+  "math.ana.position-asymptote-inversee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis à l'envers le signe de f(x) − (αx + β) : s'il est positif, la courbe est au-dessus de la droite",
+      "en": "You read the sign of f(x) − (αx + β) backwards: if it is positive, the curve is above the line",
+      "ar": "تقرأ علامة f(x) − (αx + β) بالعكس : إذا كانت موجبة فالمنحنى فوق المستقيم"
+    }
+  },
+  "math.fn.transformation-de-courbe-confondue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les transformations d'une courbe : −f, |f| et 2f changent les ordonnées, pas les abscisses, et un signe moins renverse les variations",
+      "en": "You mix up curve transformations: −f, |f| and 2f change ordinates, not abscissas, and a minus sign reverses the variations",
+      "ar": "تخلط بين تحويلات المنحنى: −f و|f| و2f تغيّر التراتيب لا الفواصل، وإشارة الطرح تعكس التغيّرات"
+    }
+  },
+  "math.fn.majorant-confondu-avec-extremum": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds majorant, minorant et extremum : un majorant borne par le haut, un minorant par le bas, et seul un extremum est une valeur atteinte",
+      "en": "You mix up upper bound, lower bound and extremum: only an extremum is a value the function actually takes",
+      "ar": "تخلط بين الحدّ من فوق والحدّ من تحت والقيمة القصوى: القيمة القصوى وحدها تبلغها الدالة"
+    }
+  },
+  "math.fn.partie-entiere-mal-lue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis mal la partie entière : E(x) est le plus grand entier inférieur ou égal à x, et E(x) = n équivaut à n ≤ x < n + 1",
+      "en": "You misread the integer part: E(x) is the greatest integer less than or equal to x, and E(x) = n means n ≤ x < n + 1",
+      "ar": "تخطئ في الجزء الصحيح: E(x) هو أكبر عدد صحيح أصغر من x أو يساويه، وE(x) = n يعني n ≤ x < n + 1"
+    }
+  },
+  "math.fn.alpha-pris-egal-a-beta": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu choisis α sans le relier à β : α règle l'écart sur x, β l'écart sur f(x), et il faut calculer |f(x) − f(a)| pour passer de l'un à l'autre",
+      "en": "You pick α without linking it to β: α bounds the gap in x, β the gap in f(x); compute |f(x) − f(a)| to go from one to the other",
+      "ar": "تختار α دون ربطه بـ β: α يضبط الفارق في x و β الفارق في f(x)، احسب |f(x) − f(a)| للمرور من أحدهما إلى الآخر"
+    }
+  },
+  "math.fn.image-intervalle-par-les-bornes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends pour image d'un intervalle les seules images de ses bornes, sans regarder les variations entre elles",
+      "en": "You take the images of the endpoints as the image of an interval without checking the variations in between",
+      "ar": "تأخذ صورتي طرفي المجال صورةً للمجال دون النظر إلى تغيّرات الدالة بينهما"
+    }
+  },
+  "math.fn.continuite-un-seul-cote": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne vérifies qu'un côté au point de raccord : la continuité en a demande la continuité à droite et à gauche, et il faut savoir de quel côté est le point plein",
+      "en": "You check only one side at a junction: continuity at a needs both right and left continuity, and the filled dot tells which side holds",
+      "ar": "تتحقّق من جهة واحدة عند نقطة الوصل: الاتصال في a يستلزم الاتصال على اليمين وعلى اليسار"
+    }
+  },
+  "math.fn.theoreme-sans-continuite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à une solution de f(x) = k sans la continuité sur tout l'intervalle, bornes comprises",
+      "en": "You conclude that f(x) = k has a solution without continuity on the whole interval, endpoints included",
+      "ar": "تستنتج وجود حلّ للمعادلة f(x) = k دون اتصال الدالة على كامل المجال بطرفيه"
+    }
+  },
+  "math.fn.valeur-absolue-reciproque": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois que la continuité de |f| entraîne celle de f : le théorème ne va que de f vers |f|",
+      "en": "You think continuity of |f| implies that of f: the theorem only goes from f to |f|",
+      "ar": "تعتقد أنّ اتصال |f| يستلزم اتصال f: المبرهنة تسير من f إلى |f| فقط"
+    }
+  },
+  "math.fn.point-anguleux-juge-discontinu": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends une pointe de la courbe pour une discontinuité : seul un saut ou un trou coupe le tracé",
+      "en": "You mistake a corner for a discontinuity: only a jump or a hole breaks the graph",
+      "ar": "تعدّ النقطة الزاوية انقطاعًا: القفزة أو الثقب وحدهما يقطعان المنحنى"
+    }
+  },
+  "math.fn.milieu-mauvaise-moitie": {
+    "subject": "math",
+    "labels": {
+      "fr": "En prenant des milieux successifs, tu gardes la mauvaise moitié : garde celle aux bornes de laquelle f change de signe",
+      "en": "When bisecting you keep the wrong half: keep the one where f changes sign at the endpoints",
+      "ar": "عند أخذ المنتصفات المتتالية تحتفظ بالنصف الخطأ: احتفظ بالنصف الذي تتغيّر فيه إشارة f"
+    }
+  },
+  "math.fn.condition-de-definition-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies une condition d'existence : dénominateur non nul et radicande positif ou nul, toutes à la fois",
+      "en": "You forget a domain condition: non-zero denominator and non-negative radicand, all at once",
+      "ar": "تنسى شرطًا من شروط الوجود: مقام غير منعدم وما تحت الجذر موجب أو منعدم، كلّها معًا"
+    }
+  },
+  "math.lim.non-definie-donc-sans-limite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois qu'une fonction non définie en a n'a pas de limite en a : la limite ne regarde que les x différents de a",
+      "en": "You think a function undefined at a has no limit there: a limit only looks at x different from a",
+      "ar": "تظنّ أنّ الدالة غير المعرَّفة في a لا نهاية لها فيه: النهاية لا تنظر إلا إلى قيم x المخالفة لـ a"
+    }
+  },
+  "math.lim.valeur-en-a-prise-pour-limite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends la valeur f(a) pour la limite sans vérifier que f est continue en a",
+      "en": "You take the value f(a) as the limit without checking that f is continuous at a",
+      "ar": "تعتبر القيمة f(a) هي النهاية دون التثبّت من اتصال f في a"
+    }
+  },
+  "math.lim.zero-sur-zero-conclu": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus sur « 0 sur 0 » : ce signe demande de transformer l'écriture avant de chercher la limite",
+      "en": "You conclude from “0 over 0”: it only tells you to rewrite the expression before looking for the limit",
+      "ar": "تستنتج من «0 على 0»: هذه الصيغة تدعو فقط إلى تحويل العبارة قبل البحث عن النهاية"
+    }
+  },
+  "math.lim.valeur-absolue-signe-ignore": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu enlèves la valeur absolue sans regarder le signe de son contenu de chaque côté de a",
+      "en": "You drop the absolute value without checking the sign of its content on each side of a",
+      "ar": "تحذف القيمة المطلقة دون النظر في إشارة ما بداخلها على كلّ جهة من a"
+    }
+  },
+  "math.lim.un-seul-cote-teste": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne regardes qu'un côté : il faut la limite à gauche et la limite à droite",
+      "en": "You look at one side only: both the left-hand and right-hand limits are needed",
+      "ar": "تنظر إلى جهة واحدة فقط: يلزم النهاية على اليسار والنهاية على اليمين"
+    }
+  },
+  "math.fn.absence-de-solution-conclue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus qu'il n'y a pas de solution parce que les images des bornes ont le même signe : le théorème donne une condition suffisante, pas nécessaire",
+      "en": "You conclude there is no solution because the endpoint values share a sign: the theorem gives a sufficient condition, not a necessary one",
+      "ar": "تستنتج غياب الحلّ لأنّ لصورتي الطرفين الإشارة نفسها: المبرهنة تعطي شرطًا كافيًا لا شرطًا لازمًا"
+>>>>>>> origin/main
     }
   }
 }

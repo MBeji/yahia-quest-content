@@ -39,13 +39,29 @@ l'œil sur une figure n'est jamais une clé.
 - Pas d'option absurde, synonyme, « consensus » ou seule marquée ; pas d'explication qui cite une option
   par lettre ou rang ; pas de question qui en révèle une autre ou qui rejoue un `::: verifie` ;
   pas de difficulté 3 sur du rappel ; rien de testé qui ne soit enseigné ; pas deux questions à même tâche.
-- Pas de LaTeX : Unicode. Calculable à la main.
+- Pas de LaTeX : Unicode. Calculable à la main. **Notation unique de la matière** : intervalles et couples au
+  point-virgule (`[a ; b]`, `]−∞ ; 2[`, `M(x ; y)`), virgule décimale (`1,25`), vrai signe moins `−`.
 
 ## Contrôle
-`bash FableEtudes/campagnes/math-3eme-sec-sciences-exp/chk.sh NN` : 0 erreur, avertissements de ton
+`bash FableEtudes/campagnes/math-3eme-sec-sciences-exp/chk.sh NN` : 0 erreur (l’étage `5-fresh` peut échouer sur le chapitre incomplet
+d’un autre auteur : le relancer à la fin, sans toucher à ce chapitre), avertissements de ton
 chapitre traités. Étiquette d'erreur : réutilise celles de `content/misconceptions.json` (`math.*`) ; si
 aucune ne convient, ajoute-la au format existant par insertion ciblée, après avoir relu le fichier.
 Ni `content:gates`, ni `content:catalogue`, ni `content:build`, ni git.
 
 ## Rapport (court)
 Notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées, doutes.
+
+## Leçons du chapitre pilote (audit du ch.01) — à appliquer d'emblée
+1. **Table piège → question → option** : chaque piège du cours a au moins un distracteur qui l'exécute.
+2. Aucun « seul », « toujours », « jamais » dans un `retenir`, une règle ou une légende sans l'avoir
+   confronté à tout le cours et aux cas limites (λ > 0, valeur nulle, borne).
+3. Un distracteur = **un calcul faux précis** que tu sais écrire ; jamais une combinaison de mots.
+4. L'étiquette d'erreur décrit l'erreur réelle de l'option.
+5. Tout terme d'un énoncé est défini dans le cours avant son premier emploi.
+6. **Regarde chaque figure rendue** (`content:figures:preview`, ou Chromium) : étiquette sur la bonne
+   courbe, aucune graduation barrée par un tracé, tout repère cité est marqué.
+7. Une question ne rejoue ni la tâche ni la réponse d'un exemple ou d'un `::: verifie`.
+8. Pars des ✅ INCLUS de la fiche, pas seulement de la liste des notions ; chacun est enseigné ou exercé.
+9. Si une affirmation est indécidable, demande ce qu'on peut « déduire à coup sûr ».
+10. Plusieurs questions font lire une courbe ou un tableau quand le chapitre s'y prête.

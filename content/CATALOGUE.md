@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**129 subjects · 1423 chapters · 8771 exercises · 6 themes · 0 stub(s)**
+**131 subjects · 1430 chapters · 8799 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -78,8 +78,10 @@
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 16 | 64 | 16 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 15 | 60 | 15 |
+| `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 4 | 16 | 4 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 12 | 48 | 12 |
+| `math-3eme-sec-sciences-exp` | Mathématiques | 3eme-sec-sciences-exp | fr | 3 | 12 | 3 |
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |
