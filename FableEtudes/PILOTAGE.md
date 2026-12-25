@@ -196,7 +196,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
 | chimie (`chimie-bac-math`) | ✅ validée R-7 (2026-12-24) | 12/12 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions sur 44 | — (réponses imprimées fausses signalées dans chaque chapitre de la fiche ; corrigés du Ministère à établir) |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie chimie) · 44 missions, publiées le 2026-12-24 | étiquettes d'erreur absentes du registre ; 2 passages à relire sur le PDF (2011 contrôle ex. 2 q. 3-b, 2012 contrôle ex. 1 q. 2-a) |
-| anglais (`english-bac-lettres`) | ✅ validée R-7 (2026-12-24, fiche `bac-math/anglais`) | 42/52 | ✅ 21 sujets 2009-2019 · 63 missions (épreuve propre à la section Lettres ; contrôle 2014 absent du Drive) | écrire les 10 chapitres propres à la section Lettres (43-52) |
+| anglais (`english-bac-lettres`) | ✅ validée R-7 (2026-12-24, fiche `bac-math/anglais`) | 52/52 (les 10 sessions Arts, 43-52, écrites le 2026-12-25, réservées à cette section) | ✅ 21 sujets 2009-2019 · 63 missions (épreuve propre à la section Lettres ; contrôle 2014 absent du Drive) | — (restes : `campagnes/anglais-bac/RESTES.md`) |
 | arabe (`arabic-bac-lettres`) | ✅ validée R-7 (2026-12-25) | 12/20 | 📥 22 sujets 2009-2019 transcrits et routés (66 مواضيع) · 0 mission | écrire les chapitres 13 à 20, puis les missions (campagne en cours) |
 | anglais (`english-…` × 5 sections) | ✅ validée R-7 (2026-12-24) | 42/42 | ✅ 22 sujets 2009-2019 · 65 missions (épreuve commune math, sc. exp., éco-gestion, info) + section Techniques : 19 sujets 2009-2019 · 57 missions | — (restes : `campagnes/anglais-bac/RESTES.md`) |
 | arabe, tronc commun (`arabe-bac` × 5 sections) | ✅ validée R-7 (2026-12-25) | 8/16 (ch.01-08) | ✅ 22 sujets 2009-2019 transcrits · 8 missions sur 22 (ch.02, 04 à 07) | chapitres 09 à 16 et 14 missions, en cours ; sessions 2020 et suivantes absentes du Drive ; corrigés non lus, origine à établir |
@@ -252,7 +252,6 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 - 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
-- Bac : anglais, les 10 chapitres propres à la section Lettres (43-52).
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en

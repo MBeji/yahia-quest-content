@@ -3,10 +3,10 @@
 Livré : chapitres 41-42 ; 185 missions d'examen (65 épreuve commune, 57 section Techniques, 63 section Lettres),
 une par sujet et par volet (lecture, écriture, langue), auditées puis revérifiées.
 
-## À faire
+## Sessions Arts (chapitres 43-52, section Lettres) — livrées le 2026-12-25
 
-- Les 10 chapitres propres à la section Lettres (43-52).
-
+- Réservées à `bac-lettres` par `gradeSlugs` dans chaque `chapter.json` ; les cinq autres sections ne les reçoivent pas.
+- Sessions 8 et 9 (nouvelles) et 10 (chanson) : textes sous droits, seuls de courts extraits utiles aux questions.
 ## Anomalies des sources (dossier Drive `cnp-officiel`, à revoir si une autre copie arrive)
 
 - Commune, 2014 principale : la page de langue manque (la source porte à sa place une page Lettres) —
