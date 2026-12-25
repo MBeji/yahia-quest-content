@@ -14,7 +14,7 @@ The notes, in order: a ship, a storm and the coast of Bohemia · the baby left t
 
 ## 🔎 Who does it? — the person a note leaves out
 
-A note reads _ship / drive / storm / coast_. Four words and a verb, but which of them acts? Read them in the printed order and you could write that the ship drove the storm.
+A note reads _ship / drive / storm / coast_. Three nouns and a verb, but which of them acts? Read them in the printed order and you could write that the ship drove the storm.
 
 **So who drives whom?**
 
@@ -34,7 +34,7 @@ Develop _ship / drive / storm / coast of Bohemia_.
 > ⚠️ **Common mistake**: copying the order of the note. ✗ _The ship drove the storm to Bohemia._ It tempts you because the note starts with _ship_. ✓ The order of a note is not the order of subject, verb and object.
 
 ::: methode
-Verb first, then ask _who or what can do this?_ Then choose: **active** when the doer matters, **passive** when the person or thing affected matters or the doer is obvious. Edge case: a note with no doer at all, such as _leave / baby / there_, can stay passive: _The baby was left there_. Here the story also lets you name the doer: _Antigonus left her there._
+Verb first, then ask _who or what can do this?_ Then choose: **active** when the doer matters, **passive** when the person or thing affected matters or the doer is obvious. Edge case: a note with no doer at all, such as _baby princess / Perdita / leave / there_, can stay passive: _The baby was left there_. Here the story also lets you name the doer: _Antigonus left her there._ When the note hides the doer, look at its neighbours: _to become wealthy / sell / Perdita's jewels_ follows the note about a **poor** shepherd, and Perdita is still a baby, so the seller is the shepherd.
 :::
 
 ::: verifie
@@ -51,7 +51,7 @@ verb first, then the doer · the note's order is not the sentence's order · no 
 
 ## 👶 Bring up, grow up, nurse — three verbs around one child
 
-Two notes speak of a shepherd's wife who can _nurse_ and of a girl who is _to grow up_. A third pairs _bring up_ with the shepherd. All three concern a child, but they do not build the same sentence.
+One note puts _bring up_, _wife_ and _to nurse_ side by side; another says that Perdita is _to grow up_. All these words concern a child, but they do not build the same sentence.
 
 **Who brings up, who grows up, and who is nursed?**
 
@@ -82,7 +82,7 @@ Develop _shepherd / bring up / Perdita_ and then _Perdita / grow up_.
 :::
 
 ::: verifie
-Complete with the right form of _bring up_ or _grow up_: _My grandfather ___ on a farm, and it was his uncle who ___ him ___._
+Complete with the right form of _bring up_ or _grow up_: "My grandfather ___ on a farm, and it was his uncle who ___ him ___."
 
 ---
 
@@ -119,7 +119,7 @@ Events told in order → past simple. A step back to something already done → 
 :::
 
 ::: verifie
-_When the sailor reached the harbour, the last boat ___ (leave)._ The boat was gone before the sailor arrived.
+"When the sailor reached the harbour, the last boat ___ (leave)." The boat was gone before the sailor arrived.
 
 ---
 
@@ -206,7 +206,7 @@ one possible person → pronoun · two → name again.
 
 ## 🧩 The necessary details — enough, and not too much
 
-The book asks you to add _all the necessary details_ and still produce a **summary**. A note such as _wealthy / sell jewels_ gives the fact; your sentence must let the reader understand it.
+The book asks you to add _all the necessary details_ and still produce a **summary**. A note such as _to become wealthy / sell / Perdita's jewels_ gives the fact; your sentence must let the reader understand it.
 
 **How much should you add?**
 
@@ -214,11 +214,11 @@ The book asks you to add _all the necessary details_ and still produce a **summa
 A **necessary detail** makes the chain clear: who, why, how, when. It must agree with the story you already know and with the other notes.
 :::
 
-| Addition                                                     | Verdict                                      |
-| ------------------------------------------------------------ | -------------------------------------------- |
-| _He sold her jewels, **so** the poor man became rich._       | necessary: it explains the change            |
-| _The jewels shone in a red leather box with golden corners._ | decoration: a summary drops it               |
-| _Leontes sent the shepherd to fetch her._                    | contradiction: the king wanted her abandoned |
+| Addition                                                      | Verdict                                      |
+| ------------------------------------------------------------- | -------------------------------------------- |
+| _The shepherd sold her jewels, **so** he was no longer poor._ | necessary: it explains the change            |
+| _The jewels shone in a red leather box with golden corners._  | decoration: a summary drops it               |
+| _Leontes sent the shepherd to fetch her._                     | contradiction: the king wanted her abandoned |
 
 ::: exemple
 Develop _later / found / poor shepherd_.
@@ -236,11 +236,11 @@ Keep a detail if the reader would miss it. Edge case: a short feeling (_the kind
 :::
 
 ::: verifie
-_The man sold the old painting and could buy a boat._ Which is the better addition: _the painting showed a blue sea_ or _it was worth a great deal of money_?
+_The girl missed the last bus and slept at the station._ Which is the better addition: _the bus was painted green_ or _no other bus left before morning_?
 
 ---
 
-_It was worth a great deal of money._ It explains how selling it could pay for a boat; the blue sea changes nothing in the chain.
+_No other bus left before morning._ It explains why she had to stay; the colour changes nothing in the chain.
 :::
 
 ::: retenir
@@ -267,9 +267,9 @@ A **peer reader** is a classmate who reads your draft as its first reader. A use
 A draft says: _A poor shepherd found the baby he took her home._
 
 1. **The space between the lines** leaves room for the mark.
-2. **The peer points at the join**: two sentences run together after _baby_.
-3. **You revise**: _A poor shepherd found the baby\**, and\** he took her home._
-4. **Final reading**: check capitals (_Bohemia_, _Perdita_), spelling (_shepherd_) and commas.
+2. **The peer marks the join** with the correction code (_Checking Year 3 Programme_): **P**, because two sentences run together after _baby_.
+3. **You revise**: _A poor shepherd found the baby, **and** he took her home._
+4. **Edit and proofread** the final version: capitals (_Bohemia_, _Perdita_), spelling (_shepherd_) and commas.
 
 :::
 
@@ -284,7 +284,7 @@ Punctuate: _after the storm ended the ship reached bohemia_
 
 ---
 
-_**A**fter the storm ended\**,*\* the ship reached **B**ohemia\**.**_ An opening time clause takes a comma; names of countries take a capital.
+_After the storm ended, the ship reached Bohemia._ Capital **A**, comma after _ended_, capital **B**, full stop at the end. An opening time clause takes a comma; names of countries take a capital.
 :::
 
 ::: retenir
