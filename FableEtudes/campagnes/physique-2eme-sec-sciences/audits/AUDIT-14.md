@@ -45,3 +45,11 @@ Aucune question identique ou seulement re-chiffrée avec les chapitres 01 à 13 
 
 ## Figures
 Les 14 SVG ont été rendus et regardés, puis les deux figures corrigées. Le reste est juste : échelles des deux graphes, normale à la paroi du quiz n° 1, triangle 30-40-50 de pratique n° 3, niveaux. Aucun texte hors cadre.
+
+## Contre-vérification (2026-12-25)
+**Verdict : publiable. 0 BLOCKER, 0 MAJOR, 0 MINOR restant.**
+- **Fidélité** : le chapitre du dépôt est identique, fichier par fichier, à la version auditée passée par le script.
+- **Questions modifiées, re-résolues** : défi n° 6 → 10 000 N (d) ; boss n° 2 → 850 kg·m⁻³ ; révision n° 6 → c, qui n'est plus l'option la plus longue. Clés justes, réponse unique.
+- **Figures** : les deux figures retouchées ont été regardées (flèches plus longues en profondeur et toujours normales aux parois, bouchon du manomètre) ; aucun texte hors cadre sur les 14.
+- **Contrôles relancés sur le dépôt réel** : `content:check`, `content:qa:strict` (0 erreur, aucun avertissement sur ce chapitre), `check-figures`, `content:tranche` (0 paire proche).
+- **Étiquette `longueur-prise-pour-h`** : portée par un seul distracteur (révision n° 3, option c), accepté.
