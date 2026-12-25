@@ -208,7 +208,7 @@ Report _"Will you read me a story in it?"_
 
 :::
 
-So _"Look, Daddy."_ becomes _Marge **asked her father to look** at her book._ _Invited him to look_ is possible too: she is offering to share something. The teacher's guide prints no key for these four sentences, so another verb is right if it fits what the speaker wants.
+So _"Look, Daddy."_ becomes _Marge **asked her father to look** at her book._ _Invited him to look_ is possible too: she is offering to share something. The teacher's guide prints no key for the four sentences of page 127, so another verb is right if it fits what the speaker wants.
 
 ::: propriete
 **verb + person + to + base verb** · negative: **verb + person + not to + base verb**. _"Don't be late," she said to him._ → _She warned him **not to** be late._ For a fact, _warn_ and _remind_ also take **that**: _He reminded us **that** the shop closed at six._
