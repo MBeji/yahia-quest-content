@@ -1,0 +1,161 @@
+{
+  "title": "Test de compréhension ⭐ : Suites réelles",
+  "questions": [
+    {
+      "prompt": "La suite uₙ = √(n² − 10) est définie pour tout n ≥ n₀.\nQuel est le plus petit entier naturel n₀ possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut n² ≥ 10 : 3² = 9 < 10 et 4² = 16 ≥ 10. Le premier terme possible est u₄ ✓. Au rang 3, le nombre sous la racine vaut −1 ; au rang 0, il vaut −10.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit uₙ = n² − 2n.\nQuelle est l'expression de uₙ₊₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n² − 2n + 1",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "b",
+          "text": "n² − 1"
+        },
+        {
+          "id": "c",
+          "text": "n² − 2n − 1",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "d",
+          "text": "n² + 2",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ = (n + 1)² − 2(n + 1) = n² + 2n + 1 − 2n − 2 = n² − 1 ✓. n² − 2n + 1 est uₙ + 1 ; n² − 2n − 1 oublie le double produit ; n² + 2 ne distribue pas le −2 sur le 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pₙ est une propriété. On a montré que, pour tout n ≥ 0, si Pₙ est vraie alors Pₙ₊₁ est vraie. On sait de plus que P₃ est vraie.\nQue peut-on déduire à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pₙ est vraie pour tout n ≥ 0",
+          "misconceptionTag": "math.suite.recurrence-sans-initialisation"
+        },
+        {
+          "id": "b",
+          "text": "Pₙ est fausse pour tout n < 3"
+        },
+        {
+          "id": "c",
+          "text": "Pₙ est vraie pour n = 3 et n = 4 seulement"
+        },
+        {
+          "id": "d",
+          "text": "Pₙ est vraie pour tout n ≥ 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "P₃ est l'initialisation et l'hérédité transmet la propriété aux rangs 4, 5, et ainsi de suite : Pₙ est vraie pour tout n ≥ 3 ✓. Rien n'est prouvé avant le rang 3, ni dans un sens ni dans l'autre, et l'hérédité ne s'arrête pas au rang 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit uₙ = 4 − n², n ≥ 0.\nQue peut-on dire de cette suite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "majorée, non minorée"
+        },
+        {
+          "id": "b",
+          "text": "minorée, non majorée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "c",
+          "text": "bornée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        },
+        {
+          "id": "d",
+          "text": "ni majorée ni minorée",
+          "misconceptionTag": "math.suite.majoree-minoree-bornee-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n² ≥ 0 donne uₙ ≤ 4 : la suite est majorée ✓. Mais 4 − n² descend au-dessous de tout réel : elle n'est pas minorée, donc pas bornée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces suites géométriques est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = −5 × 1,5ⁿ",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = −5 × (−2)ⁿ",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = 5 × 0,4ⁿ",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = −5 × 0,4ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour −5 × 0,4ⁿ, on a v₀ < 0 et 0 < q < 1 : −5, −2, −0,8, la suite croît ✓. −5 × 1,5ⁿ décroît, 5 × 0,4ⁿ décroît aussi, et une raison négative empêche la monotonie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre C_f, la droite y = x et u₀. La suite vérifie uₙ₊₁ = f(uₙ).\nConstruis les termes suivants. Quel est leur ordre ?\n<svg viewBox=\"0 0 340 300\">\n<title>La droite C_f, qui descend, la droite y = x et le réel u₀ placé sur l’axe des abscisses</title>\n<line x1=\"34.0\" y1=\"272.0\" x2=\"334.0\" y2=\"272.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"34.0\" y1=\"272.0\" x2=\"34.0\" y2=\"6.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"336.0,272.0 328.0,268.0 328.0,276.0\" fill=\"#0f172a\"/>\n<polygon points=\"34.0,4 30.0,12 38.0,12\" fill=\"#0f172a\"/>\n<text x=\"332.0\" y=\"264.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"44.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text>\n<text x=\"25.0\" y=\"286.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<line x1=\"72.9\" y1=\"269.0\" x2=\"72.9\" y2=\"275.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"72.9\" y=\"288.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u₀</text>\n<line x1=\"34.0\" y1=\"272.0\" x2=\"298.6\" y2=\"23.3\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n<line x1=\"34.0\" y1=\"37.9\" x2=\"306.4\" y2=\"191.5\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n<line x1=\"72.9\" y1=\"272.0\" x2=\"72.9\" y2=\"59.9\" stroke=\"#b91c1c\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n<text x=\"55.4\" y=\"32.5\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n<text x=\"287.0\" y=\"52.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y = x</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₀ < u₁ < u₂ < u₃",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "u₀ < u₂ < u₃ < u₁"
+        },
+        {
+          "id": "c",
+          "text": "u₁ < u₃ < u₂ < u₀"
+        },
+        {
+          "id": "d",
+          "text": "u₃ < u₂ < u₁ < u₀",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De u₀ on monte à C_f pour lire u₁, très à droite ; comme C_f descend, u₂ revient à gauche de u₁, puis u₃ repart à droite sans atteindre u₁. L'escalier tourne : u₀ < u₂ < u₃ < u₁ ✓. La suite n'est pas monotone : le sens de f ne donne pas celui de la suite.",
+      "difficulty": 2
+    }
+  ]
+}
