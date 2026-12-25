@@ -103,3 +103,18 @@ s'affichera en quatrième. La déplacer après Q4.
 
 Les réponses proposées (8, 250, −3, −4) ont été calculées à la main ; 8 et 250 aussi en Python. Les remplacements n'ont pas été posés sur une
 copie : relancer les gates. Aucune clé proposée n'est strictement la plus longue.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** 0 BLOCKER, 0 MAJOR restant ; 1 MINOR trouvé et corrigé par l'auditeur.
+
+- **M1, M2, m1 à m11** : relus un par un sur les fichiers, tous traités.
+- **Clés refaites** (questions nouvelles ou modifiées) : quiz Q6 = −4 ; pratique Q3 = c, Q6 = −3 ; boss Q1 = 250 et Q5 = 8 (ces deux-là aussi en
+  Python) ; révision Q2 = a et d, Q5 inchangée. Explications justes, étiquettes conformes, aucun distracteur vrai.
+- **Clé strictement la plus longue** : 0 QCM sur 14.
+- **m5** : plus aucune explication ne cite une option par son rang. **m6** : −∞ + 0 est enseigné sous le tableau, avant la révision Q4.
+  **m7** : plus aucun passage à la limite dans une inégalité, ni dans le cours, ni dans les questions.
+- **Cours relu en entier** : exemples et `::: verifie` recalculés, aucune ancienne valeur restante.
+- **Corrigé ici** : `01-pratique.json` Q3, les options commencent par « Elle » sans que l'énoncé nomme la suite ; il finit maintenant par
+  « Que peut-on affirmer de la suite (uₙ) ? ».
+- **Paire signalée par `content:tranche`** (03 pratique Q4 et 10 boss Q3, 0,50) : justifiée plus haut, tâches différentes.
