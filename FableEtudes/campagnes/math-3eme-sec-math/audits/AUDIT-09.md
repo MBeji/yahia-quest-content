@@ -92,3 +92,21 @@ changer, ou prendre f(x) = x/2 + 2 (majorant 4) en recalculant la figure.
 ## Après correction
 
 Les réponses proposées (6, 16, 11) ont été recalculées. Les remplacements n'ont pas été posés sur une copie : relancer les gates.
+
+## Contre-vérification
+
+**Verdict : NON CONFORME. 1 MAJOR nouveau, une seule ligne à corriger ; conforme dès qu'elle est posée.** 0 BLOCKER.
+
+**MAJOR (introduit par la correction m11). `cours.md`, exemple « Prouver une propriété pour tout n », étape 2 (ligne 216).** Il reste
+l'ancien majorant : « Si uₙ ≤ 6 pour un entier n, alors uₙ₊₁ ≤ 4/2 + 2 = 4 ». La déduction est fausse (uₙ = 6 donne uₙ₊₁ = 5) et la preuve ne
+tient plus. Écrire : « 2. Si uₙ ≤ 4 pour un entier n, alors uₙ₊₁ ≤ 4/2 + 2 = 4. » Laissé en l'état : la consigne limite l'auditeur aux MINOR.
+
+- **M1, M2, m1 à m10** : relus sur les fichiers, tous traités. **m11** : étapes 1, 3 et 4 justes, résumé non concerné ; reste l'étape 2.
+- **M3** : ouvert côté chapitre 10. Au moment de cette lecture, son boss Q5 est inchangé (0,4uₙ + 9, plus petit n).
+- **Clés refaites** : boss Q1 = 6 (test des entiers a par script), boss Q3 = 800 (799 ne suffit pas), défi Q6 = 16 (écarts 1,17 ; 0,25 ; 0,06),
+  quiz Q6 = 11, quiz Q4 = c. Explications et étiquettes justes.
+- **Figure** : coordonnées recalculées (u₁ = 2,5 ; u₂ = 3,25 ; point fixe 4) et rendue, juste. MINOR corrigé par l'auditeur : le « x » touchait le
+  bout de l'axe, décalé de 5 unités.
+- **Doublons des questions nouvelles** : aucun trouvé (recherche par mots-clés dans les chapitres 01 à 08 et 10, la 2ᵉ et le Bac). Les
+  encadrements par rectangles du Bac (chapitres 06 et 07) demandent un encadrement pour deux intervalles, pas un nombre d'intervalles.
+- **Gates** : `content:check`, `content:figures:check`, `content:qa:strict` et `content:tranche` rendent 0 ; clé la plus longue 0.
