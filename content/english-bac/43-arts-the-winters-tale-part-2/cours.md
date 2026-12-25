@@ -6,6 +6,8 @@ This is **Arts Session 1**, for the Arts section. It continues the tale by **Wil
 
 **Where Part 1 stopped.** Leontes, king of Sicily, wrongly suspected his queen, Hermione, and his friend Polixenes, king of Bohemia. Camillo, a lord, warned Polixenes and escaped with him. Leontes sent Hermione to prison, where she had a baby daughter, and sent Cleomenes and Dion to ask the oracle at Delphos for the truth.
 
+**Part 2 in short.** Paulina, wife of the lord Antigonus, offers through Emilia to take the baby to the king. Her husband, who fears the king's anger, tries to hold her back, but she goes in, defends the queen and leaves the child at its father's feet, hoping he will pity it once they are alone. He does not: he tells Antigonus to abandon it on an empty shore, and Antigonus, unlike Camillo, obeys. The king will not wait for his messengers and has the queen tried. They arrive during the trial and the oracle's answer is read aloud: Hermione is innocent, Polixenes blameless, and the king will have no heir "unless that which was lost is found". He calls it a lie. Then news comes that Prince Mamillius has died of grief; the queen faints, and the king begins to pity her. Paulina takes her away, then reports her death. Thinking that his cruelty has broken her heart, Leontes at last believes she was innocent, and spends many years in sorrow.
+
 ## 🗺️ 1. Mapping the story with a flow chart
 
 A classmate missed the lesson, and you have one minute to tell them who did what.
@@ -58,12 +60,14 @@ How can you make it sound like a story?
 A **connector** is a word or group of words that shows how two events are linked: in time, by cause, by result or by contrast.
 :::
 
-| Link     | Connectors                                        |
-| -------- | ------------------------------------------------- |
-| time     | _first_, _then_, _after that_, _while_, _finally_ |
-| cause    | _because_, _as_, _since_                          |
-| result   | _so_, _as a result_, _therefore_                  |
-| contrast | _but_, _however_, _although_                      |
+| Link     | Connectors                                                                          |
+| -------- | ----------------------------------------------------------------------------------- |
+| time     | _first_, _then_, _after that_, _while_, _as soon as_, _no sooner … than_, _finally_ |
+| cause    | _because_, _as_, _since_                                                            |
+| result   | _so_, _as a result_, _therefore_                                                    |
+| contrast | _but_, _however_, _although_                                                        |
+
+_No sooner had the bell rung **than** the pupils left_ = they left as soon as it rang (note the word order: _had the bell rung_).
 
 ::: exemple
 Turn the three short sentences into a story.
@@ -109,6 +113,8 @@ An **opinion** is what **you** think. It is convincing when an **attitude word**
 | He has a baby abandoned to die                  | _pitiless_                |
 | He begins to feel pity, then feels deeply sorry | _regretful_, _remorseful_ |
 
+The tale itself uses _jealous_, _cruel_, _pitiless_ and _deeply sorry_. _Unjust_, _stubborn_, _regretful_ and _remorseful_ are this course's judgements.
+
 ::: exemple
 Write an opinion about the trial.
 
@@ -138,7 +144,7 @@ opinion marker + attitude word + proof.
 
 ## 🔮 4. Predicting what happens later
 
-The tale stops with a king who has no heir and a daughter who was taken away to sea.
+**Part 2** stops with a king who has no heir and a daughter who was taken away to sea.
 What can you say about the future when the story has not told you?
 
 ::: definition
@@ -163,7 +169,7 @@ Predict something about the baby.
 > ⚠️ **Common mistake**: ✗ _She **might to** survive_ or _she **will probably survives**_. It tempts you because other verbs take _to_ or _-s_. After _will_, _may_, _might_ and _could_, use the **base form**: _she might survive_.
 
 ::: propriete
-A good prediction starts from a clue and uses a degree of certainty. With a condition about the future, _if_ takes the present: _**If** the girl **is** found, the king **may** be happy again._
+A good prediction starts from a clue and uses a degree of certainty. With a condition about the future, _if_ takes the present: _**If** the girl **is** found, the king **may** be happy again._ **Unless** means "if … not": _**Unless** it rains, we will go out._
 :::
 
 ::: verifie
@@ -194,26 +200,26 @@ A **point of view** is the place from which a story is told. A character who tel
 | Polixenes | none of Part 2: he had left Sicily | everything                    |
 
 ::: exemple
-Tell Paulina's visit to the king as Hermione.
+Tell what happened to the baby as Hermione.
 
-1. **Change the person**: _Hermione gave up her baby_ → _I gave up my baby_.
-2. **Mark what you did not see**: _I **was told** that Paulina laid my child at the king's feet._
-3. **Add a feeling that fits**: _I still hoped he would pity her._ It matches the moment, and it changes no event.
+1. **Change the person**: _Hermione's child was taken away_ → _**My** child was taken away_.
+2. **Mark what you did not see**: _I **was told** that Antigonus had sailed away with my child._
+3. **Add a feeling that fits**: _I still hoped that someone would save her._ It matches the moment, and it changes no event.
 
 :::
 
 > ⚠️ **Common mistake**: letting the teller know everything, as when Polixenes says _I watched the queen faint_. ✗ It tempts you because **you** have read the whole page. But he was far away: _I **heard** that the queen fainted_.
 
 ::: methode
-Choose the teller, change _he / she_ to _I_ and _his / her_ to _my_, keep the past tense, and add _I was told_ or _I heard_ for the rest. Edge case: inside your story, other people stay _he_ or _she_.
+Choose the teller, change _he / she_ to _I_ and _his / her_ to _my_, keep the past tense, and add _I was told_ or _I heard_ for the rest. Edge case: inside your story, other people stay _he_ or _she_. As Hermione, end your story when you faint: Part 2 gives her nothing to tell after that.
 :::
 
 ::: verifie
-Say this as Leontes: _He thought the oracle was a lie made up by the queen's friends._
+Say this as Leontes: _He wanted to recover his lost daughter._
 
 ---
 
-_**I** thought the oracle was a lie made up by **my** queen's friends._ The teller becomes _I_, the queen becomes _my queen_, and the tense stays in the past.
+_**I** wanted to recover **my** lost daughter._ The teller becomes _I_, _his_ becomes _my_, and the tense stays in the past.
 :::
 
 ::: retenir
@@ -270,7 +276,7 @@ Compare two sentences: _Paulina was **brave**._ and _Paulina spoke **bravely**._
 The quality is the same, so why does the word change?
 
 ::: definition
-An **adjective** describes a person or a thing. An **adverb of manner** describes **how** an action is done; many are formed with **adjective + -ly**.
+An **adjective** describes a person or a thing. An **adverb of manner** describes **how** an action is done; an adverb can also qualify an adjective or a sentence. Many are formed with **adjective + -ly**.
 :::
 
 | Adjective | Adverb    |
@@ -283,7 +289,7 @@ An **adjective** describes a person or a thing. An **adverb of manner** describe
 | unhappy   | unhappily |
 
 ::: exemple
-Complete: _The queen waited ___ for news._ (anxious)
+Complete: "The queen waited … for news." (anxious)
 
 1. **What is described?** The verb _waited_: how she waited.
 2. **So** an adverb is needed.
@@ -294,11 +300,11 @@ Complete: _The queen waited ___ for news._ (anxious)
 > ⚠️ **Common mistake**: ✗ _She looked **sadly**_, meaning that she seemed sad. It tempts you because _looked_ is a verb. But here it links _she_ to a description, so the adjective is needed: _She looked **sad**_. In _She looked sadly at the door_, it is the action of looking, so the adverb is right.
 
 ::: propriete
-Add _-ly_; after a consonant, final _-y_ becomes _-ily_. Edge cases: _good_ → _well_; _fast_ and _hard_ do not change; _friendly_ and _lovely_ end in _-ly_ but are adjectives.
+Add _-ly_; after a consonant, final _-y_ becomes _-ily_. Edge cases: _good_ → _well_; _fast_ and _hard_ do not change; _friendly_ and _lovely_ end in _-ly_ but are adjectives; an adverb can also qualify an adjective (_**deeply** sorry_) or a whole sentence (_**Luckily**, the ship arrived_).
 :::
 
 ::: verifie
-Complete: _Emilia thanked Paulina ___._ (warm)
+Complete: "Emilia thanked Paulina …" (warm)
 
 ---
 
@@ -306,7 +312,7 @@ _**warmly**_: the word says how she thanked, so an adverb is formed with _warm_ 
 :::
 
 ::: retenir
-describes a noun → adjective; says how an action is done → usually adjective + -ly.
+describes a noun → adjective; describes a verb, an adjective or a sentence → adverb, often adjective + -ly.
 :::
 
 > 🏆 Arts quest cleared! You can chain the events, speak with another voice, judge a king with proof and guess carefully at what comes next. **Session 2** will give you notes for the rest of the story.
