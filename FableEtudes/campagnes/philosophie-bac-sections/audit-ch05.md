@@ -145,3 +145,29 @@ La comparaison des transcriptions aux images n'a pas été refaite (confiée à 
 ## 7. Bilan
 
 39 questions, 7 missions · 0 clé fausse · **0 BLOCKER · 4 MAJOR (11 questions) · 10 MINOR** · 7 questions sans aveugle.
+
+## Re-vérification
+
+Extraction par liste blanche (énoncé et options seulement), contrôlée avant affichage. ⚠️ L'auditeur se souvient des clés du
+premier passage : seuls les options et énoncés neufs sont jugés à neuf. Réponses notées avant lecture des clés :
+05 Q2 b, Q3 d, Q4 abc, Q6 b, Q7 c · 06 Q4 abc, Q5 b · 07 Q4 abc, Q5 c · 08 Q1 c, Q3 l1r2 l2r3 l3r4 l4r1, Q5 b ·
+09 Q4 cdab, Q5 d · 10 Q4 c, Q6 d · 11 Q3 b, Q4 ab, Q5 d
+
+**19 concordances sur 19. Verdict : LIVRABLE**, après deux retouches mineures conseillées.
+
+- **R-1 (MINOR) · 05 Q3** : défaut né du correctif m-1 de l'audit. L'énoncé cite maintenant deux propos, et « هذه الملاحظة » peut viser le second.
+  avant « ما وظيفة هذه الملاحظة في حجاجه؟ » ; après « ما وظيفة ملاحظته الأولى، المستمدّة من التجربة، في حجاجه؟ »
+- **R-2 (MINOR) · 08 Q5, explication** : « سواء قيل بوحدة المضمون أو باختلافه » ne décrit aucune option (celle qui pose un contenu
+  unique fait dépendre les conditions d'autrui).
+  avant « أمّا ردّ الشروط إلى الفرد وحده، سواء قيل بوحدة المضمون أو باختلافه، فيخالف » ;
+  après « أمّا ردّ الشروط إلى الفرد وحده، ولو مع الإقرار باختلاف المضمون، فيخالف »
+
+Contrôles :
+- **11 Q4, سبينوزا** : thèse appuyée par `cours.md` l. 91 (« بالجهد الذي يبذله للمثابرة في الوجود »). L'option définit la vertu et ne dit rien
+  du plaisir ni du bonheur : elle n'objecte pas au propos. Deux justes sur cinq, m-7 est réglé.
+- **Seconde réponse défendable** : aucune. 10 Q6 a vise la réciproque et l'explication le dit ; 10 Q4 b ne se défend plus.
+- **Forme** : aucune clé de QCM seule plus longue ; les options de M-3 ont désormais le même patron.
+- **Fuites** : 09 Q4 a ne livre plus Q2 ni Q3. Proximité tolérable entre 10 Q4 (clé) et 10 Q6 (clé), qui en est l'objection, et entre
+  06 Q4 (options a, b) et 06 Q5, qui en fait la synthèse.
+- **Citations ajoutées** (05 Q2, Q3, Q4, Q6) : exactes, une fois retirées les marques de gras de la transcription.
+- Non fait : gates, rendu Chromium.

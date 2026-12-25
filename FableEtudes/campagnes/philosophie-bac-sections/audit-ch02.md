@@ -106,7 +106,9 @@ En passer au moins deux à trois bonnes réponses :
 
 **Cours contre fiche (مبحث 1.2, lu en entier)** : thèses, attributions et négations conformes, sauf B-1, m-1 et m-2. Résumé conforme. Omission sans gravité : chez Baudrillard, l'idée qu'une culture qui s'universalise meurt.
 
-**R-2 (سندات non recopiés)** : comparaison par script des suites de 6 mots et plus, cours contre fiche : 13 suites, 12 mots au plus, toutes des citations courtes, des encadrés du manuel ou des titres. La fiche ne recopie pas les سندات, donc ce script ne peut pas détecter une reprise du manuel lui-même ; je n'ai pas relu les سندات dans le PDF pour ce contrôle.
+**R-2 (سندات non recopiés)** : comparaison par script des suites de 6 mots et plus, cours contre fiche : 13 suites, 12 mots au plus, toutes des citations courtes, des encadrés du manuel ou des titres. La fiche ne recopie pas les سندات, donc ce script ne peut pas détecter une reprise du manuel lui-même ; la couche texte du PDF est inexploitable (police mal encodée) et je n'ai pas relu les سندات à l'image pour ce contrôle.
+
+**Moteur** : `content:check` passe ; `content:qa:strict` ne signale rien sur ce chapitre.
 
 **Exemple « من الاختلاف إلى العنف »** : il ne reprend le texte d'aucune option des missions. Il donne en revanche la réponse de 03 Q1 (question de révision, rappel assumé) et énonce la thèse du sujet 2012, à justifier en 14 Q2 et Q4. Les clés de ces deux questions (refus d'écouter ; deux collègues) restent à trouver. Il oriente aussi 10 Q5, sans la donner. Verdict : pas de fuite bloquante, m-7 suffit.
 
