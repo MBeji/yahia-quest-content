@@ -166,7 +166,7 @@ Comment décrire sa direction ?
 Soit f un polynôme de degré n ≥ 2. Alors f(x)/x tend vers l'infini quand x tend vers +∞ ou vers −∞. On dit que sa courbe admet une **branche parabolique de direction (O, j⃗)**, au voisinage de l'infini.
 :::
 
-::: exemple Une fonction bicarrée : f(x) = x⁴/4 − 2x²
+::: exemple Un polynôme de degré 4 : f(x) = x⁴/4 − 2x²
 
 1. f est paire ; f′(x) = x³ − 4x = x(x − 2)(x + 2).
 2. Sur [0 ; +∞[, f descend de 0 à f(2) = −4, puis monte vers +∞.
@@ -317,7 +317,7 @@ Sous quelle écriture voit-on d'un coup ses limites ?
 ::: methode Décomposer par des limites
 Pour f(x) = a + b/(x − α) : b est la limite de (x − α)f(x) en α, puis a est la limite de f à l'infini.
 
-Avec deux pôles, f(x) = a + b/(x − α) + c/(x − β), α ≠ β : b est la limite de (x − α)f(x) en α, c celle de (x − β)f(x) en β, a celle de f à l'infini.
+Avec deux valeurs qui annulent le dénominateur, f(x) = a + b/(x − α) + c/(x − β), α ≠ β : b est la limite de (x − α)f(x) en α, c celle de (x − β)f(x) en β, a celle de f à l'infini.
 :::
 
 ::: exemple f(x) = (3x + 2)/(x − 2)
@@ -329,7 +329,7 @@ Avec deux pôles, f(x) = a + b/(x − α) + c/(x − β), α ≠ β : b est la l
 
 :::
 
-Avec deux pôles, la courbe a deux asymptotes verticales.
+Avec deux valeurs interdites, la courbe peut avoir deux asymptotes verticales.
 
 ::: figure La courbe suit les droites x = 0 (l'axe des ordonnées), x = 2 et y = 1
 <svg viewBox="0 0 340 260">
@@ -379,7 +379,7 @@ Si le dénominateur du second degré n'a pas de racine, comme x² + 1, la courbe
 :::
 
 ::: retenir
-Pôle α : asymptote x = α si la limite y est infinie ; limite finie a à l'infini : asymptote y = a.
+En une valeur interdite α : asymptote x = α si la limite y est infinie ; limite finie a à l'infini : asymptote y = a.
 :::
 
 ## 📐 Fonctions rationnelles à asymptote oblique
@@ -584,12 +584,12 @@ Une étude peut aussi **encadrer** une fonction et donner une valeur approchée.
 
 Dans un **modèle**, l'asymptote dit ce que devient la grandeur quand le temps s'allonge.
 
-::: verifie À toi : un élevage
-Après t mois, un élevage compte N(t) = 50 − 200/(t + 5) lapins. À partir de quand en compte-t-il au moins 30, et vers quelle valeur tend N ?
+::: verifie À toi : une droite
+Combien de points communs ont la droite y = 2 et la courbe de x ↦ (x² + 1)/(x − 1), pour x ≠ 1 ?
 
 ---
 
-N(t) ≥ 30 équivaut à 200/(t + 5) ≤ 20, soit t + 5 ≥ 10 : à partir de 5 mois. N tend vers 50, sans l'atteindre.
+(x² + 1)/(x − 1) = 2 s'écrit x² + 1 = 2x − 2, soit x² − 2x + 3 = 0. Δ = 4 − 12 = −8 < 0 : aucun point commun.
 :::
 
 ::: retenir

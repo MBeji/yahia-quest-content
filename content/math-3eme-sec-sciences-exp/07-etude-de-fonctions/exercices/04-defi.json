@@ -1,0 +1,112 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : La courbe à l'envers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f(x) = x³ + ax² + bx + c admet le point I(1 ; −2) pour centre de symétrie et f(0) = 3. Que vaut b ?",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "f(2 − x) = −4 − f(x). En x = 1 : f(1) = −2. En x = 0 : f(2) = −4 − 3 = −7. On a c = 3, puis 1 + a + b + 3 = −2 et 8 + 4a + 2b + 3 = −7 : a + b = −6 et 2a + b = −9, donc a = −3 et b = −3 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x² + mx + 3)/(x − 1), x ≠ 1, avec m ≠ −4, et Δ son asymptote oblique. Pour quels réels m la courbe est-elle au-dessus de Δ sur ]1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m < −4"
+        },
+        {
+          "id": "b",
+          "text": "m > −4"
+        },
+        {
+          "id": "c",
+          "text": "m > −1"
+        },
+        {
+          "id": "d",
+          "text": "m > 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = x + m + 1 + (m + 4)/(x − 1), car (x + m + 1)(x − 1) + m + 4 = x² + mx + 3. Sur ]1 ; +∞[, x − 1 > 0 : l'écart avec Δ a le signe de m + 4, positif si m > −4 ✓. m < −4 place la courbe au-dessous ; m > −1 étudie le terme m + 1 de la droite ; m > 4 perd un signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(x² − 4x + 5). Pour quels réels m l'équation f(x) = x + m admet-elle une solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m > −2"
+        },
+        {
+          "id": "b",
+          "text": "m ≥ −2"
+        },
+        {
+          "id": "c",
+          "text": "m > −1"
+        },
+        {
+          "id": "d",
+          "text": "m > 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d(x) = f(x) − x a pour dérivée (x − 2)/f(x) − 1 < 0, car f(x) > |x − 2|. d décroît, de +∞ en −∞ vers −2 en +∞ (y = x − 2 est asymptote), sans l'atteindre : solution si, et seulement si, m > −2 ✓. m ≥ −2 croit la limite atteinte ; −1 est d(2) et 1 le minimum de f.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = 2x − 1 + 6/(x − 3) pour x > 3, et Δ : y = 2x − 1. À partir de quel entier x l'écart f(x) − (2x − 1) est-il inférieur ou égal à 0,05 ?",
+      "answerKey": {
+        "value": 123
+      },
+      "explanation": "L'écart vaut 6/(x − 3), positif et décroissant. 6/(x − 3) ≤ 0,05 équivaut à x − 3 ≥ 120, soit x ≥ 123 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe de f, définie sur ℝ, a pour centre de symétrie I(2 ; −5). Laquelle de ces fonctions est à coup sûr impaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ f(x − 2) − 5",
+          "misconceptionTag": "math.fn.courbe-deduite-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ f(x + 2) − 5",
+          "misconceptionTag": "math.fn.courbe-deduite-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f(x + 2) + 5"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ f(x − 2) + 5",
+          "misconceptionTag": "math.fn.courbe-deduite-mal-lue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut amener I en O : translation de vecteur −2 i⃗ + 5 j⃗, soit f(x + 2) + 5 ✓. Avec x − 2, on éloigne le centre en abscisse ; avec − 5, on l'éloigne en ordonnée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f(x) = √(ax² + bx + c), avec a > 0, a pour axe de symétrie la droite x = 3, pour asymptote en +∞ la droite y = 2x − 6, et passe par le point (5 ; 5). Que vaut c ?",
+      "answerKey": {
+        "value": 45
+      },
+      "explanation": "La forme canonique est a(x − 3)² + β, et l'asymptote y = √a (x − 3) impose √a = 2, donc a = 4. f(5) = √(16 + β) = 5 donne β = 9. Ainsi ax² + bx + c = 4x² − 24x + 45 et c = 45 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

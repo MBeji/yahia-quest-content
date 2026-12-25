@@ -1,0 +1,149 @@
+{
+  "title": "⭐ Exercice : Le motif et ses courbes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "f est périodique de période 6 et, pour x dans [0 ; 6[, f(x) = x² − 4x.\nQuelle est l’expression de f(x) pour x dans [6 ; 12[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² − 4x",
+          "misconceptionTag": "math.trig.formule-hors-de-l-intervalle-de-base"
+        },
+        {
+          "id": "b",
+          "text": "(x − 6)² − 4(x − 6)"
+        },
+        {
+          "id": "c",
+          "text": "(x + 6)² − 4(x + 6)"
+        },
+        {
+          "id": "d",
+          "text": "x² − 4x + 6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si x est dans [6 ; 12[, x − 6 est dans [0 ; 6[ et f(x) = f(x − 6) = (x − 6)² − 4(x − 6) ✓. Garder x² − 4x applique la formule hors de son intervalle ; x + 6 s’éloigne encore de l’intervalle connu, et le « + 6 » final ajoute la période à l’image.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos est croissante sur [π ; 2π]"
+        },
+        {
+          "id": "b",
+          "text": "sin est décroissante sur [3π/2 ; 5π/2]"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ sin|x| est paire"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ |sin x| est impaire"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "cos croît sur [−π ; 0], donc sur [π ; 2π] par période de 2π. Sur [3π/2 ; 5π/2], sin se comporte comme sur [−π/2 ; π/2] : elle croît. |−x| = |x|, donc sin|x| est paire. Enfin |sin(−x)| = |sin x| : la fonction |sin x| est paire, non impaire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de x ↦ cos(x − 2) se déduit de celle de cos par une translation. De quel vecteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2i⃗"
+        },
+        {
+          "id": "b",
+          "text": "2j⃗"
+        },
+        {
+          "id": "c",
+          "text": "−2i⃗",
+          "misconceptionTag": "math.trig.translation-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "−2j⃗"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La valeur que cos prend en 0 est atteinte par la nouvelle fonction en x = 2 : la courbe glisse de 2 vers la droite, vecteur 2i⃗ ✓. Le vecteur −2i⃗ suit le signe écrit, et les vecteurs en j⃗ déplacent en hauteur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec une approximation affine, donne la valeur approchée de cos(π/2 + 0,01).",
+      "answerKey": {
+        "value": -0.01
+      },
+      "explanation": "Avec a = π/2 et h = 0,01 : cos a = 0 et (cos)′(a) = −sin a = −1. Donc cos(a + h) ≈ 0 − 1 × 0,01 = −0,01 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la limite de sin x / (x − π) quand x tend vers π ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "−1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "sin π = 0 : le quotient est (sin x − sin π)/(x − π). Sa limite est le nombre dérivé de sin en π, soit cos π = −1 ✓. La valeur 1 applique la limite usuelle, qui est prise en 0 ; 0 recopie sin π.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe ci-dessous est celle d’une fonction f de la forme x ↦ a cos(ωx), avec a > 0 et ω > 0. Quelle est f(x) ?\n<svg viewBox=\"0 0 340 200\">\n<title>Sinusoïde entre 0 et 8, comprise entre −2 et 2, maximale en 0, 4 et 8</title>\n<line x1=\"10.0\" y1=\"101.5\" x2=\"334.0\" y2=\"101.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"38.7\" y1=\"190.0\" x2=\"38.7\" y2=\"6.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"334.0,101.5 326.0,97.5 326.0,105.5\" fill=\"#0f172a\"/>\n<polygon points=\"38.7,6.0 34.7,14.0 42.7,14.0\" fill=\"#0f172a\"/>\n<text x=\"330.0\" y=\"94.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"48.7\" y=\"13.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text>\n<text x=\"30.7\" y=\"114.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<polyline points=\"38.7,40.4 39.8,40.5 40.9,40.8 41.9,41.2 43.0,41.8 44.1,42.5 45.2,43.4 46.3,44.5 47.3,45.7 48.4,47.1 49.5,48.6 50.6,50.3 51.7,52.1 52.7,54.1 53.8,56.1 54.9,58.3 56.0,60.6 57.1,63.1 58.1,65.6 59.2,68.3 60.3,71.0 61.4,73.8 62.5,76.7 63.6,79.6 64.6,82.6 65.7,85.7 66.8,88.8 67.9,92.0 69.0,95.1 70.0,98.3 71.1,101.5 72.2,104.7 73.3,107.9 74.4,111.1 75.4,114.2 76.5,117.3 77.6,120.4 78.7,123.4 79.8,126.4 80.8,129.3 81.9,132.1 83.0,134.8 84.1,137.4 85.2,140.0 86.2,142.4 87.3,144.7 88.4,146.9 89.5,149.0 90.6,151.0 91.6,152.8 92.7,154.4 93.8,156.0 94.9,157.3 96.0,158.6 97.1,159.6 98.1,160.5 99.2,161.3 100.3,161.9 101.4,162.3 102.5,162.5 103.5,162.6 104.6,162.5 105.7,162.3 106.8,161.9 107.9,161.3 108.9,160.5 110.0,159.6 111.1,158.6 112.2,157.3 113.3,156.0 114.3,154.4 115.4,152.8 116.5,151.0 117.6,149.0 118.7,146.9 119.7,144.7 120.8,142.4 121.9,140.0 123.0,137.4 124.1,134.8 125.2,132.1 126.2,129.3 127.3,126.4 128.4,123.4 129.5,120.4 130.6,117.3 131.6,114.2 132.7,111.1 133.8,107.9 134.9,104.7 136.0,101.5 137.0,98.3 138.1,95.1 139.2,92.0 140.3,88.8 141.4,85.7 142.4,82.6 143.5,79.6 144.6,76.7 145.7,73.8 146.8,71.0 147.8,68.3 148.9,65.6 150.0,63.1 151.1,60.6 152.2,58.3 153.2,56.1 154.3,54.1 155.4,52.1 156.5,50.3 157.6,48.6 158.7,47.1 159.7,45.7 160.8,44.5 161.9,43.4 163.0,42.5 164.1,41.8 165.1,41.2 166.2,40.8 167.3,40.5 168.4,40.4 169.5,40.5 170.5,40.8 171.6,41.2 172.7,41.8 173.8,42.5 174.9,43.4 175.9,44.5 177.0,45.7 178.1,47.1 179.2,48.6 180.3,50.3 181.3,52.1 182.4,54.1 183.5,56.1 184.6,58.3 185.7,60.6 186.8,63.1 187.8,65.6 188.9,68.3 190.0,71.0 191.1,73.8 192.2,76.7 193.2,79.6 194.3,82.6 195.4,85.7 196.5,88.8 197.6,92.0 198.6,95.1 199.7,98.3 200.8,101.5 201.9,104.7 203.0,107.9 204.0,111.1 205.1,114.2 206.2,117.3 207.3,120.4 208.4,123.4 209.4,126.4 210.5,129.3 211.6,132.1 212.7,134.8 213.8,137.4 214.8,140.0 215.9,142.4 217.0,144.7 218.1,146.9 219.2,149.0 220.3,151.0 221.3,152.8 222.4,154.4 223.5,156.0 224.6,157.3 225.7,158.6 226.7,159.6 227.8,160.5 228.9,161.3 230.0,161.9 231.1,162.3 232.1,162.5 233.2,162.6 234.3,162.5 235.4,162.3 236.5,161.9 237.5,161.3 238.6,160.5 239.7,159.6 240.8,158.6 241.9,157.3 242.9,156.0 244.0,154.4 245.1,152.8 246.2,151.0 247.3,149.0 248.4,146.9 249.4,144.7 250.5,142.4 251.6,140.0 252.7,137.4 253.8,134.8 254.8,132.1 255.9,129.3 257.0,126.4 258.1,123.4 259.2,120.4 260.2,117.3 261.3,114.2 262.4,111.1 263.5,107.9 264.6,104.7 265.6,101.5 266.7,98.3 267.8,95.1 268.9,92.0 270.0,88.8 271.0,85.7 272.1,82.6 273.2,79.6 274.3,76.7 275.4,73.8 276.4,71.0 277.5,68.3 278.6,65.6 279.7,63.1 280.8,60.6 281.9,58.3 282.9,56.1 284.0,54.1 285.1,52.1 286.2,50.3 287.3,48.6 288.3,47.1 289.4,45.7 290.5,44.5 291.6,43.4 292.7,42.5 293.7,41.8 294.8,41.2 295.9,40.8 297.0,40.5 298.1,40.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<line x1=\"103.5\" y1=\"98.5\" x2=\"103.5\" y2=\"104.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"103.5\" y=\"94.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"168.4\" y1=\"98.5\" x2=\"168.4\" y2=\"104.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"168.4\" y=\"116.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<line x1=\"233.2\" y1=\"98.5\" x2=\"233.2\" y2=\"104.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"233.2\" y=\"94.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text>\n<line x1=\"298.1\" y1=\"98.5\" x2=\"298.1\" y2=\"104.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"298.1\" y=\"116.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text>\n<line x1=\"35.7\" y1=\"40.4\" x2=\"41.7\" y2=\"40.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"31.7\" y=\"44.4\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"35.7\" y1=\"162.6\" x2=\"41.7\" y2=\"162.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"31.7\" y=\"166.6\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text>\n<line x1=\"38.7\" y1=\"40.4\" x2=\"298.1\" y2=\"40.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<line x1=\"38.7\" y1=\"162.6\" x2=\"298.1\" y2=\"162.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 cos(4x)",
+          "misconceptionTag": "math.trig.periode-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "2 cos(πx/2)"
+        },
+        {
+          "id": "c",
+          "text": "2 cos(πx/4)",
+          "misconceptionTag": "math.trig.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "4 cos(πx/2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le maximum vaut 2, donc a = 2. Deux sommets voisins sont en 0 et 4 : T = 4 et ω = 2π/4 = π/2 ✓. L’écriture 2 cos(4x) prend la période pour ω, πx/4 correspond à une période 8, et 4 compte l’écart entre le creux et le sommet.",
+      "difficulty": 1
+    }
+  ]
+}
