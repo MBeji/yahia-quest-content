@@ -16,28 +16,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit q(x) = (3x − 1)/(x + 4), définie sur ]−4, +∞[. Quelle est sa fonction dérivée q′(x) ?",
+      "prompt": "Soit q(x) = x²/(x − 3), définie pour x ≠ 3. En quels réels la tangente à sa courbe est-elle horizontale ?",
       "options": [
         {
           "id": "a",
-          "text": "3",
+          "text": "En 0 seulement",
           "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
         },
         {
           "id": "b",
-          "text": "−13/(x + 4)²"
+          "text": "En 0 et en 3"
         },
         {
           "id": "c",
-          "text": "13/(x + 4)²"
+          "text": "En 0 et en 6"
         },
         {
           "id": "d",
-          "text": "(6x + 11)/(x + 4)²"
+          "text": "En 3 et en 6"
         }
       ],
       "correctOption": "c",
-      "explanation": "q′(x) = (3(x + 4) − (3x − 1) × 1)/(x + 4)² = 13/(x + 4)² ✓. Dériver séparément le haut et le bas n'est pas permis.",
+      "explanation": "q′(x) = (2x(x − 3) − x²)/(x − 3)² = x(x − 6)/(x − 3)². La tangente est horizontale quand q′(x) = 0, donc en 0 et en 6 ✓. Dériver séparément le haut et le bas n'est pas permis.",
       "difficulty": 1
     },
     {
@@ -101,7 +101,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f(x) = −x² + 8x − 3, définie sur ℝ. Quel est le maximum de f, et où est-il atteint ?",
+      "prompt": "f est dérivable sur ℝ, avec f(4) = 13 et f(8) = −3. On sait que f′ est positive sur ]−∞, 4] et négative sur [4, +∞[. Quel est le maximum de f, et où est-il atteint ?",
       "options": [
         {
           "id": "a",
@@ -114,7 +114,7 @@
         },
         {
           "id": "c",
-          "text": "−3, atteint en 4"
+          "text": "−3, atteint en 8"
         },
         {
           "id": "d",
@@ -122,7 +122,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(x) = −2x + 8 passe du signe + au signe − en 4. Le maximum est f(4) = −16 + 32 − 3 = 13, atteint en 4 ✓.",
+      "explanation": "f est croissante jusqu'à 4, puis décroissante. Le maximum est donc la valeur f(4) = 13, et il est atteint en 4 ✓.",
       "difficulty": 1
     },
     {
@@ -135,28 +135,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f(x) = 2x³ + 3x² − 36x + 4, définie sur ℝ. Sur quel intervalle f est-elle décroissante ?",
+      "prompt": "Soit f(x) = x³ + 6x² + ax, définie sur ℝ, où a est un réel. Pour quelles valeurs de a la fonction f est-elle croissante sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "[−3, 2]"
+          "text": "a ≥ 12"
         },
         {
           "id": "b",
-          "text": "[−2, 3]"
+          "text": "a ≤ 12"
         },
         {
           "id": "c",
-          "text": "]−∞, −3]"
+          "text": "a ≥ 0"
         },
         {
           "id": "d",
-          "text": "[2, +∞["
+          "text": "a ≥ −12"
         }
       ],
       "correctOption": "a",
-      "explanation": "f′(x) = 6x² + 6x − 36 = 6(x + 3)(x − 2). Elle est négative ou nulle entre ses racines : f est décroissante sur [−3, 2] ✓.",
-      "difficulty": 1
+      "explanation": "Il faut f′(x) = 3x² + 12x + a ≥ 0 pour tout x. Ce trinôme de coefficient positif le vérifie quand son discriminant 144 − 12a est négatif ou nul, soit a ≥ 12 ✓.",
+      "difficulty": 2
     }
   ]
 }

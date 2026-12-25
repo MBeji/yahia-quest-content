@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision : Décomposer, transformer, compter",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour x différent de 0 et de 2, f(x) = (2x² + x − 6)/(x² − 2x) s'écrit a + b/x + c/(x − 2). Calcule c.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "c est la limite en 2 de (x − 2)f(x) = (2x² + x − 6)/x, soit (8 + 2 − 6)/2 = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x² − 4x est définie sur ℝ. On pose g(x) = f(|x|). Quelle est l'expression de g(x) pour x < 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = −x² + 4x",
+          "misconceptionTag": "math.ana.valeur-absolue-variable-confondue-image"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = x² + 4x"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = x² − 4x"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = −x² − 4x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x < 0, |x| = −x, donc g(x) = f(−x) = x² + 4x. Ce n'est pas |f(x)| : ici on remplace la variable.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f(x) = √(x² + 6x + 13) est définie sur ℝ. Dans un repère orthogonal, coche toutes les affirmations vraies sur sa courbe C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite x = −3 est un axe de symétrie de C"
+        },
+        {
+          "id": "b",
+          "text": "Le minimum de f est égal à 2"
+        },
+        {
+          "id": "c",
+          "text": "La droite y = x + 3 est asymptote à C en +∞"
+        },
+        {
+          "id": "d",
+          "text": "La droite y = x + 3 est asymptote à C en −∞"
+        },
+        {
+          "id": "e",
+          "text": "C admet une demi-tangente verticale en x = −3"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "f(x) = √((x + 3)² + 4) : axe x = −3, minimum 2, asymptotes y = x + 3 en +∞ et y = −x − 3 en −∞. Le radicande ne s'annule jamais : f est dérivable partout.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction au centre de symétrie de sa courbe.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ (x + 1)/(x − 2)"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ x³ + 3x²"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ (4x + 3)/(x + 1)"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ x − 2 + 1/(x − 1)"
+        },
+        {
+          "id": "r1",
+          "text": "(2, 1)"
+        },
+        {
+          "id": "r2",
+          "text": "(−1, 2)"
+        },
+        {
+          "id": "r3",
+          "text": "(−1, 4)"
+        },
+        {
+          "id": "r4",
+          "text": "(1, −1)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Une fraction de ce type a pour centre le croisement de ses asymptotes. x³ + 3x² = (x + 1)³ − 3(x + 1) + 2, d'où (−1, 2). Pour x − 2 + 1/(x − 1), les asymptotes x = 1 et y = x − 2 se coupent en (1, −1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (2x − 5)/(x + 3) est définie sur ℝ \\ {−3}. Selon le réel m, combien sa courbe a-t-elle de points communs avec la droite y = m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un seul, quel que soit le réel m",
+          "misconceptionTag": "math.ana.solutions-comptees-sans-image"
+        },
+        {
+          "id": "b",
+          "text": "Aucun si m = −3, un seul sinon",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Deux si m = 2, un seul sinon"
+        },
+        {
+          "id": "d",
+          "text": "Aucun si m = 2, un seul sinon"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) = m équivaut à (2 − m)x = 3m + 5. Si m = 2, on obtient 0 = 11 : aucune solution. Sinon x = (3m + 5)/(2 − m), différent de −3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On admet que, pour tout x de [0, 1], 1 + x/2 − x²/8 ≤ √(1 + x). En écrivant √4,08 = 2√1,02, quel minorant de √4,08 obtient-on ? (valeur décimale exacte)",
+      "answerKey": {
+        "value": 2.0199,
+        "tolerance": 1e-06
+      },
+      "explanation": "Pour x = 0,02 : 1 + 0,01 − 0,00005 = 1,00995. On double : 2,0199.",
+      "difficulty": 2
+    }
+  ]
+}

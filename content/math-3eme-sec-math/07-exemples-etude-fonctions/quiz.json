@@ -1,0 +1,151 @@
+{
+  "title": "Test de compréhension ⭐ : Exemples d'étude de fonctions",
+  "questions": [
+    {
+      "prompt": "f est définie sur ℝ. Pour savoir si la droite d'équation x = −2 est un axe de symétrie de sa courbe (repère orthogonal), à quoi compare-t-on f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(−2 − x)",
+          "misconceptionTag": "math.ana.axe-symetrie-formule-a-moins-x"
+        },
+        {
+          "id": "b",
+          "text": "f(4 − x)"
+        },
+        {
+          "id": "c",
+          "text": "f(x − 4)"
+        },
+        {
+          "id": "d",
+          "text": "f(−4 − x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec a = −2, on a 2a − x = −4 − x. On compare donc f(−4 − x) à f(x).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = −x³ + 5x est définie sur ℝ. Que présente sa courbe au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une branche parabolique de direction (O, i⃗)",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Une branche parabolique de direction (O, j⃗)"
+        },
+        {
+          "id": "c",
+          "text": "Une asymptote oblique d'équation y = 5x"
+        },
+        {
+          "id": "d",
+          "text": "Une asymptote horizontale d'équation y = 5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est un polynôme de degré 3 : f(x)/x = −x² + 5 tend vers −∞. La branche parabolique a la direction (O, j⃗).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x ≠ −2, f(x) = (4x − 3)/(x + 2) s'écrit a + b/(x + 2). Calcule b.",
+      "answerKey": {
+        "value": -11
+      },
+      "explanation": "b est la limite en −2 de (x + 2)f(x) = 4x − 3, soit −11.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "C est la courbe de f. Comment obtient-on la courbe de la fonction x ↦ f(x + 3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par la translation de vecteur 3·i⃗",
+          "misconceptionTag": "math.ana.translation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Par la translation de vecteur 3·j⃗"
+        },
+        {
+          "id": "c",
+          "text": "Par la translation de vecteur −3·i⃗"
+        },
+        {
+          "id": "d",
+          "text": "Par la translation de vecteur −3·j⃗"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au réel x, la nouvelle fonction prend la valeur que f prend en x + 3 : chaque point recule de 3 en abscisse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = √(3x − 6) est définie sur [2, +∞[. Le taux (f(x) − f(2))/(x − 2) tend vers +∞ quand x tend vers 2 par la droite. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La courbe admet en (2, 0) une demi-tangente verticale"
+        },
+        {
+          "id": "b",
+          "text": "La courbe admet en (2, 0) une demi-tangente horizontale",
+          "misconceptionTag": "math.ana.taux-infini-lu-comme-derivable"
+        },
+        {
+          "id": "c",
+          "text": "La droite x = 2 est une asymptote verticale de la courbe",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La fonction f est dérivable à droite en 2 et f′_d(2) = 0",
+          "misconceptionTag": "math.ana.taux-infini-lu-comme-derivable"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un taux de limite infinie donne une demi-tangente verticale, et f n'est pas dérivable à droite en 2. f(2) = 0 est finie : il n'y a pas d'asymptote.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f est définie sur ℝ et sa courbe passe par A(−4, −7). Coche toutes les affirmations sûrement vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La courbe de x ↦ |f(x)| passe par (−4, 7)"
+        },
+        {
+          "id": "b",
+          "text": "La courbe de x ↦ f(−x) passe par (4, −7)"
+        },
+        {
+          "id": "c",
+          "text": "La courbe de x ↦ f(|x|) passe par (4, −7)"
+        },
+        {
+          "id": "d",
+          "text": "La courbe de x ↦ f(x − 1) passe par (−3, −7)"
+        },
+        {
+          "id": "e",
+          "text": "La courbe de x ↦ f(x + 1) passe par (−3, −7)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "On sait seulement que f(−4) = −7. |f(−4)| = 7 ; f(−x) en x = 4 donne f(−4) ; f(x − 1) en x = −3 donne f(−4). Les deux autres demandent f(4) et f(−2), inconnus.",
+      "difficulty": 2
+    }
+  ]
+}

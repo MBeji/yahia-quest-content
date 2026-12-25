@@ -1,0 +1,148 @@
+{
+  "title": "⭐ Exercice : Symétries et branches infinies",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "f(x) = 2x² + 12x + 1 est définie sur ℝ. La droite d'équation x = a est un axe de symétrie de sa courbe. Détermine a.",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "f(x) = 2(x + 3)² − 17 : la droite x = −3 est l'axe. On a bien f(−6 − x) = f(x).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur ℝ \\ {2}. Quelle égalité, vraie pour tout x ≠ 2, prouve que I(2, 5) est un centre de symétrie de sa courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(4 − x) = −f(x)",
+          "misconceptionTag": "math.ana.centre-symetrie-ordonnee-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "f(4 − x) = 5 − f(x)"
+        },
+        {
+          "id": "c",
+          "text": "f(4 − x) = 10 − f(x)"
+        },
+        {
+          "id": "d",
+          "text": "f(2 − x) = 10 − f(x)",
+          "misconceptionTag": "math.ana.axe-symetrie-formule-a-moins-x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec a = 2 et b = 5 : 2a − x = 4 − x et 2b − f(x) = 10 − f(x).",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction au comportement de sa courbe au voisinage de +∞.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ x⁴ − x"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ √(7x + 2)"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ (2x + 1)/(x − 3)"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ x + 4/x"
+        },
+        {
+          "id": "r1",
+          "text": "Branche parabolique de direction (O, j⃗)"
+        },
+        {
+          "id": "r2",
+          "text": "Branche parabolique de direction (O, i⃗)"
+        },
+        {
+          "id": "r3",
+          "text": "Asymptote horizontale y = 2"
+        },
+        {
+          "id": "r4",
+          "text": "Asymptote oblique y = x"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Un polynôme de degré 4 donne (O, j⃗), la racine d'une fonction affine donne (O, i⃗), la fraction tend vers 2, et x + 4/x − x = 4/x tend vers 0.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x ≠ 1, f(x) = (3x² − 2x + 4)/(x − 1) s'écrit ax + b + c/(x − 1). Calcule b.",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "a = lim f(x)/x = 3 et c = lim (x − 1)f(x) en 1, soit 5. Comme f(0) = −4 = b − 5, b = 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = x²/(x² − 9) est paire. Sur quel ensemble suffit-il de l'étudier pour tracer toute sa courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0, 3[ ∪ ]3, +∞["
+        },
+        {
+          "id": "b",
+          "text": "[0, 3] ∪ [3, +∞[",
+          "misconceptionTag": "math.ana.condition-de-definition-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "]−3, 0[ ∪ ]0, 3["
+        },
+        {
+          "id": "d",
+          "text": "]−3, 3[ ∪ ]3, +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une fonction paire s'étudie sur les réels positifs de D. Le dénominateur s'annule en 3, qui est exclu ; 0 est dans D.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f admet le point I(3, −1) pour centre de symétrie et f(5) = 4. Calcule f(1).",
+      "answerKey": {
+        "value": -6
+      },
+      "explanation": "2a − 5 = 1, donc f(1) = 2b − f(5) = −2 − 4 = −6.",
+      "difficulty": 1
+    }
+  ]
+}

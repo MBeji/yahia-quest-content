@@ -81,3 +81,19 @@ enseigné mais jamais testé (QCM, difficulté 1) :
   changement. Le brief demande de changer les données : par exemple √(x² + 2x + 5) (discriminant −16) et −2x + 7 sur [1, 4].
 
 À garder : boss Q1 (√(x² + 12)) est proche de pratique Q5 (√(x² + 9)), mais y ajoute l'approximation affine.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Aucun BLOCKER ni MAJOR restant. Contrôle fait sur les fichiers, comparés à la version auditée.
+
+- **B1, M1, M2, m1, m2** : posés mot pour mot. Clés refaites par le calcul : quiz Q5 (3 ≠ −3), révision Q5 (les quatre taux en 2 : +∞, 0, −∞
+  à droite, −∞ à gauche ; seule −√(x − 2) convient), boss Q4 (a = 4, b = −4). Explications justes, aucun distracteur vrai. Réserve : ces
+  questions sont celles que l'auditeur a proposées, sa relecture n'est donc pas un second regard indépendant.
+- **m3, m4, m6 à m9** : faits et justes ; m3 est aussi repris dans le `::: retenir` et le résumé. Discriminant de x² + 2x + 5 : −16.
+- **m5** : écart accepté. (√x − 2)/(x − 4) tend bien vers 1/4 en 4, et aucune question du sujet ne le rejoue. L'exemple d'abord proposé,
+  (√x − 1)/(x − 1), est une option d'une question de boss du chapitre 03 : le choix de l'auteur est meilleur.
+- **Figures 2 et 3** : rendues et regardées ; « droite » est dégagée de sa flèche, « verticale » est lisible.
+- **Corrigé pendant la contre-vérification (MINOR)** : pratique Q1, proposée à t = 2, réutilisait la pente −1/4 de 1/x en 2, donnée par deux
+  `::: verifie`. Passée à t = 4 : options −1/4, 1/4, 1, 4 ; clé b (1/4) ; explication recalculée.
+- **Gates relancés après cette retouche** : `content:check`, `content:figures:check` et `content:tranche` verts (0 clé la plus longue).
+  `content:qa:strict` : 0 erreur pour le chapitre 05 ; les erreurs restantes viennent toutes des chapitres 06 et 07, en cours d'écriture.
