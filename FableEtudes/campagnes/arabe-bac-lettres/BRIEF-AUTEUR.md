@@ -72,3 +72,12 @@ Fichiers, notions, nombre de questions, résultat des commandes, résultat du co
 - Étiquette : elle nomme l'erreur du distracteur. Un distracteur qui prête au vers une idée absente prend
   `arabe.hamasa.ma3na-ghayr-madhkur`, pas une étiquette voisine.
 - Terme de وزن ou de عروض : vérifié lettre par lettre, ou absent.
+- Rappel déguisé : une question difficile (d3) ne reprend ni le tableau, ni l'exemple, ni le `::: verifie` du cours. Prends un vers ou un passage
+  que le cours ne commente pas.
+- Clé visible : la bonne option ne doit être ni la seule nuancée (« لكنّ »), ni la seule avec des guillemets, ni la plus longue.
+- Citation de critique : reprends la phrase avec ses réserves (« في بعض الأحيان »، « إلاّ ما ندر ») ; ne coupe jamais une restriction.
+- Vers isolé : ce que la clé affirme doit être prouvé par le vers cité seul, sinon l'énoncé donne la situation.
+- Libellé `fr` d'une étiquette : en français.
+- `cours.md` : ligne vide avant chaque `:::` qui suit une liste, puis Prettier (commande : depuis la racine du corpus,
+  `../engine/node_modules/.bin/prettier --config ../engine/.prettierrc --write "content/arabic-bac-lettres/<slug>/**/*.{md,json}"`) ;
+  aucun `:::` indenté après coup.
