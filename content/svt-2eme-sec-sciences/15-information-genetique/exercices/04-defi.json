@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un fragment d'ADN à deux chaînes compte 500 nucléotides, dont 110 à adénine (exemple d'illustration). Combien de nucléotides à guanine contient-il ?",
+      "prompt": "Exemple d'illustration : un brin d'un fragment d'ADN compte 20 A, 35 T, 15 G et 30 C. Combien de nucléotides à guanine le fragment entier, à deux brins, contient-il ?",
       "answerKey": {
-        "value": 140
+        "value": 45
       },
-      "explanation": "A = T = 110, soit 220. Il reste 500 − 220 = 280 nucléotides pour G et C, et G = C : 280 ÷ 2 = 140.",
+      "explanation": "Face à chaque C du brin donné se trouve un G : 30 G sur le brin complémentaire. Avec les 15 G du brin donné, cela fait 45. Contrôle : sur 200 nucléotides, G = C = 45 et A = T = 55.",
       "difficulty": 2
     },
     {
@@ -78,84 +78,84 @@
       "difficulty": 3
     },
     {
-      "prompt": "Exemple d'illustration : une cellule de plante (2n = 8) copie son ADN avec de la thymine radioactive, se divise, puis ses filles copient le leur sans thymine radioactive. À la métaphase qui suit cette seconde copie, combien de chromatides d'une cellule sont radioactives ?",
+      "prompt": "On prolonge l'expérience de Taylor : après l'étape 1, des racines passent trois cycles cellulaires, au lieu de deux, sur le milieu sans radioactivité. Quelle part des chromosomes a encore une chromatide radioactive ?",
       "options": [
         {
           "id": "a",
-          "text": "16 chromatides sur 16",
+          "text": "100 %",
           "misconceptionTag": "bio.adn.replication-modele-confondu"
         },
         {
           "id": "b",
-          "text": "4 chromatides sur 16",
+          "text": "50 %",
           "misconceptionTag": "bio.adn.replication-modele-confondu"
         },
         {
           "id": "c",
-          "text": "8 chromatides sur 8",
-          "misconceptionTag": "bio.mitose.chromosomes-chromatides-confondus"
+          "text": "25 %"
         },
         {
           "id": "d",
-          "text": "8 chromatides sur 16"
+          "text": "12,5 %",
+          "misconceptionTag": "bio.adn.replication-modele-confondu"
         }
       ],
-      "correctOption": "d",
-      "explanation": "La cellule a 8 chromosomes à deux chromatides, soit 16 chromatides. Chaque chromosome n'a qu'une chromatide marquée : 8 sur 16.",
+      "correctOption": "c",
+      "explanation": "À chaque cycle, le nombre de chromosomes double, mais les chromatides marquées ne se multiplient pas. Sans marque, 100 % des chromosomes en ont une après un cycle, 50 % après deux, 25 % après trois.",
       "difficulty": 3
     },
     {
-      "prompt": "Supposons que la réplication soit conservative. Une cellule copie son ADN une seule fois en milieu radioactif. Qu'observerait-on à la métaphase qui suit cette copie ?",
+      "prompt": "Exemple d'illustration : une molécule d'ADN non marquée se réplique une fois en milieu radioactif, puis on sépare les quatre brins des deux molécules filles. Qu'observerait-on si la réplication était dispersive ?",
       "options": [
         {
           "id": "a",
-          "text": "Une chromatide marquée par chromosome"
+          "text": "Chaque brin est marqué en des endroits"
         },
         {
           "id": "b",
-          "text": "Deux chromatides marquées par chromosome",
+          "text": "Un brin sur deux est marqué en entier",
           "misconceptionTag": "bio.adn.replication-modele-confondu"
         },
         {
           "id": "c",
-          "text": "Aucune chromatide marquée",
+          "text": "Tous les brins sont marqués en entier",
           "misconceptionTag": "bio.adn.replication-modele-confondu"
         },
         {
           "id": "d",
-          "text": "La moitié des chromosomes sans aucune marque",
+          "text": "Un brin sur quatre est marqué en entier",
           "misconceptionTag": "bio.adn.replication-modele-confondu"
         }
       ],
       "correctOption": "a",
-      "explanation": "En modèle conservatif, la molécule ancienne reste entière dans une chromatide et la molécule neuve, marquée, va dans l'autre. Taylor observe deux chromatides marquées : ce modèle est rejeté.",
+      "explanation": "Dans le modèle dispersif, chaque brin mêle des tronçons anciens, non marqués, et des tronçons nouveaux, marqués. Un brin sur deux marqué en entier est le résultat attendu avec des brins qui restent entiers, comme dans le modèle semi-conservatif.",
       "difficulty": 3
     },
     {
-      "prompt": "Exemple d'illustration : une cellule d'un animal à 2n = 24 est en phase G2. Combien de molécules d'ADN (une par chromatide) son noyau contient-il ?",
+      "prompt": "Exemple d'illustration : en phase G2, un noyau d'une cellule animale contient 48 molécules d'ADN (une par chromatide). Quel est le nombre 2n de l'espèce, et combien de ces molécules chaque cellule fille reçoit-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "24",
-          "misconceptionTag": "bio.mitose.duplication-mal-placee"
-        },
-        {
-          "id": "b",
-          "text": "48"
-        },
-        {
-          "id": "c",
-          "text": "12",
+          "text": "2n = 48 ; 24 par cellule fille",
           "misconceptionTag": "bio.mitose.chromosomes-chromatides-confondus"
         },
         {
-          "id": "d",
-          "text": "96",
+          "id": "b",
+          "text": "2n = 24 ; 24 par cellule fille"
+        },
+        {
+          "id": "c",
+          "text": "2n = 24 ; 48 par cellule fille",
           "misconceptionTag": "bio.adn.cycle-phases-confondues"
+        },
+        {
+          "id": "d",
+          "text": "2n = 48 ; 48 par cellule fille",
+          "misconceptionTag": "bio.mitose.chromosomes-chromatides-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "La cellule a 24 chromosomes ; après la phase S chacun a deux chromatides, soit 24 × 2 = 48 molécules d'ADN.",
+      "explanation": "En G2, chaque chromosome a deux chromatides, donc deux molécules d'ADN : 48 ÷ 2 = 24 chromosomes. La mitose sépare les chromatides : chaque fille reçoit 24 molécules.",
       "difficulty": 3
     }
   ]
