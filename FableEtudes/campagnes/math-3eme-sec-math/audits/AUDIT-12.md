@@ -84,3 +84,23 @@ Successivement sans remise : 7 × 6 × 5 = 210. Avec remise : 7³ = 343. »
 - **m5. `03-revision.json` Q5, explication** : « soit environ 0,650, ou 0,65 » se lit mal. Écrire « soit 0,650 à 10⁻³ près ».
 - **m6. `cours.md`, « Épreuves successives dépendantes »** : seule notion d'arbre sans arbre, alors que les branches y changent. Ajouter la
   figure de l'urne 4 rouges, 3 vertes : branches 4/7 et 3/7, puis 3/6 et 3/6, puis 4/6 et 2/6.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Les 3 MAJOR et les 6 MINOR sont traités, contrôlés sur les fichiers. Reste : 0 BLOCKER, 0 MAJOR, 0 MINOR. Aucune
+correction de l'auditeur n'a été nécessaire.
+
+- **M1** : « card E » défini dans la propriété, n! et p (nombre d'objets) dans le bloc même des formules, avant l'exemple. C₉³ et C₅³ sont
+  calculés ; le mot « rappel » a disparu. Résumé complété, même formule.
+- **M2, quiz Q6** : 35, 210, 343 refaits par énumération ; paires et explication justes. Plus de doublon avec le bac.
+- **M3** : urne 4 rouges, 3 vertes : 2/7, 4/7 et 1/7 par énumération ; légende, arbre, exemple et `::: verifie` concordent, aucune ancienne
+  valeur ne reste. Le résumé ne cite pas l'urne et aucune question ne s'en sert. Les fractions sur 8 de la révision Q6 sont celles de ses
+  propres billets. Trois pièces : 7/8. Rouge plus grand que vert : 5/12. Boss Q5 : 0,167 ; 0,306 ; 0,482 ; 0,75, ordre d, a, c, b.
+- **m2 à m5** : étiquette retirée (quiz Q2 c) et ajoutée (boss Q2 b) ; boss Q4 c = 54/125, exact avec remise, donc faux ici ; explication de
+  la révision Q5 juste.
+- **m1, figure des fréquences** (rendue) : légende honnête sur la valeur programmée, étiquette 0,36 au-dessus des pointillés, rien ne se
+  touche. Courbe inchangée.
+- **m6, arbre sans remise** (rendu) : branches 4/7, 3/7, 3/6, 3/6, 4/6, 2/6 justes, lisible. L'absence de probabilités aux extrémités est un
+  bon choix : l'arbre montre ce qui change au second tirage, et la réponse 1/7 du `::: verifie` n'est pas donnée.
+- **Gates** : `content:check` et `content:figures:check` passent. `content:tranche` : clé la plus longue 0/14, aucune paire proche.
+  `content:qa:strict` sort en 1 pour 26 erreurs, toutes dans le chapitre 14 (étiquettes non déclarées) ; aucune ligne sur le chapitre 12.
