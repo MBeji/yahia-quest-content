@@ -210,7 +210,7 @@ Lecture des colonnes :
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
-| philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
+| philosophie (`philosophie-…` × 5 sections) | ✅ validée R-7 (2026-12-25) | 3/5 | ⏳ 11 sujets 2009-2019 transcrits (épreuve commune aux cinq sections), missions en écriture | écrire les ch.01 et 02 ; missions d’examen (branche `wip/philosophie-bac`) |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 22 sujets 2009-2019 (partie physique) · 66 missions sur 66 | — (annexe p. 5 du contrôle 2016 absente à la source) ; étiquettes d'erreur de filtres, d'ondes et de bobines absentes du registre |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées | corrigés du Ministère à établir ; étiquettes d'erreur d'ondes, de Fresnel, d'atome et de radioactivité absentes du registre |
@@ -263,7 +263,6 @@ place ne sont pas adossés au manuel page par page)
 - 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
 - 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
-- Bac : philosophie des sections scientifiques (75 %).
 
 **D. Sujets à rattacher à leur fiche** (étape A5.4, 22 sujets) : français et mathématiques
 (informatique) de 2ᵉ secondaire ; anglais de 3ᵉ secondaire (5 sections) ; anglais, français et
@@ -323,6 +322,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
 | Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
+| Bac, cinq sections : philosophie (briefs, fragments de lecture, relectures R-7, routage des examens, audits) | `campagnes/philosophie-bac-sections/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
 | Bac Économie-gestion : missions d'examen de gestion (4 rapports d'audit) | `campagnes/gestion-bac-eco-gestion/` |

@@ -7,14 +7,11 @@
 > - **Manuel élève** (contenu/exemples/exercices) : `210402P00.pdf`
 >   (`cnp-officiel/manuels/secondaire/c4/eleve/`) — « كتاب الفلسفة — لتلاميذ السّنة الرّابعة من
 >   التّعليم الثانوي — الشّعب العلميّة ». **408 pages** (page PDF = page imprimée, **offset 0**).
->   **Pages lues** : p.1–6 (page de titre, copyright, التقديم, خارطة الكتاب, ouverture du محور 1),
->   **p.215–270 — le مبحث 2 en entier, à profondeur de génération**,
->   **p.271–402 — tout le محور 3 (مبحث 3.1 الدّولة et مبحث 3.2 الأخلاق), à profondeur de génération**,
->   p.404–408 (فهرس الكتاب intégral).
->   **Transcrit le** : 2026-08-04 → 2026-08-23. **Statut** : **`partielle` / profondeur `mixte`** —
->   ossature sur tout le programme, **profondeur de génération sur 3 chapitres sur 5** : le مبحث 2
->   et les deux مباحث du محور 3. ✅ Le محور 3 **a passé sa R-7 le 2026-08-23** (deux relectures
->   indépendantes en contexte vierge — 28 constats, tous corrigés ; voir §6).
+>   **Pages lues** : **les 408 pages** (p.1–408), à profondeur de génération pour les cinq مباحث.
+>   **Transcrit le** : 2026-08-04 → 2026-12-25. **Statut** : **`validee-r7` / profondeur `generation`** —
+>   les 5 chapitres sur 5. R-7 : مبحث 2 et محور 3 en août ; مبحث 1.1 (p.6–114, 109 pages sur 109,
+>   126 constats dont 30 substantiels) et مبحث 1.2 avec la p.403 (100 pages sur 100, 30 constats) le
+>   2026-12-25, par des relecteurs indépendants, tous corrigés (voir §6).
 >   **Langue d'enseignement** : `ar`. **gradeSlug porteur** : `bac-math`.
 >   **subject ids** attendus : `philosophie-bac-math`, `philosophie-bac-sciences-exp`,
 >   `philosophie-bac-eco-gestion`, `philosophie-bac-techniques`, `philosophie-bac-info`
@@ -190,13 +187,12 @@ titre « ما التوجّه في التفكير؟ », et la liste des concepts 
 > **نافذة مدخل** (p.7–14 : les trois وضعيّات استكشافيّة — غرامشي, أبيكتات, باسكال — et
 > الأبعاد الإشكاليّة), la **نافذة سندات** (p.15–74, les **29 سندات** un par un), la
 > **نافذة دعائم** (p.75–99 : 3 تحديدات مفهوميّة, 4 سياقات فكريّة, le بحث وتحقيق sur
-> مدرسة الظنّة), la **نافذة كيفيّات التفكير** (p.100–103), le **نصّ مطوّل de ديكارت** —
+> مدرسة الظّنة), la **نافذة كيفيّات التفكير** (p.100–103), le **نصّ مطوّل de ديكارت** —
 > *التأمّلات الميتافيزيقيّة*, التأمّل الثاني (p.104–112) — et les **11 مختصرات** (p.113–114).
 >
-> ⛔ **Ce مبحث n'est pourtant PAS encore générable** et ne figure pas dans
-> `chapitresGeneration` : **la R-7 n'est pas faite.** Transcrit ne veut pas dire vérifié — sur
-> ce manuel, trois R-7 ont trouvé une page entière manquante, six contresens par négation et
-> plusieurs détails inventés dans des tranches que leurs transcripteurs donnaient pour sûres.
+> ✅ **R-7 faite le 2026-12-25** : 109 pages sur 109 relues à l'image, 126 constats dont 30 substantiels
+> (négations inversées, sujets intervertis), tous corrigés — rapport
+> `FableEtudes/campagnes/philosophie-bac-sections/r7-mabhath-1-1.md`. Le chapitre est générable.
 > **Source** : manuel élève `210402` (كتاب الفلسفة — السّنة الرّابعة من التّعليم الثانوي —
 > الشّعب العلميّة, CNP).
 >
@@ -256,8 +252,8 @@ Aucune référence bibliographique (ni éditeur, ni page, ni ligne latine) n'acc
 ###### Page d'ouverture de la نافذة — p.7
 
 - **Titre de la نافذة (bandeau en haut à droite, sur deux lignes)** : **مدخل إلى** / **التفكير في المسألة**
-- **Illustration** : sculpture monochrome ocre — **un homme assis sur un rocher, penché en avant,
-  la main au menton** (posture du penseur), un outil/burin posé sur la pierre.
+- **Illustration** : sculpture monochrome ocre — **un homme assis dans un fauteuil taillé à même un
+  bloc de rocher, penché en avant, la main au menton** (posture du penseur).
 - **Encadré-citation (cadre rouge, colonne de droite) — verbatim** :
 > " من أنا؟ هل أعرف نفسي؟ وصلوا إلى القمر يفتحون صفحة جديدة في سفر التكوين الإنساني. سرت قليلا،
 > تعلّمت قليلا. امتلكت ثروة كالبحر، وأنا الآن واضع يديَّ على أرض يجري فيها الذهب أنهارا. حاولت أن
@@ -284,7 +280,7 @@ Aucune référence bibliographique complète, aucune ligne latine.
   texte ; (b) **image en couleurs** (profil de visage humain dessiné par des traits de lumière
   jaunes et rouges sur fond sombre), avec sa consigne propre.
 - **Consigne de l'image (verbatim)** :
-> ▲أتأمل هذه الصورة، أتأولها وأتثبّت إن كانت تعكس التساؤلات التي طرحها غرامشي.
+> ▲أتأمل هذه الصورة، أتأولها وأتتثّبت [sic] إن كانت تعكس التساؤلات التي طرحها غرامشي.
 
 **Thèse (reformulée)** : la question « qu'est-ce que l'homme ? » est la question première et
 fondamentale de la philosophie, mais elle **ne se laisse pas résoudre en cherchant une définition
@@ -339,9 +335,10 @@ bas à droite, **illisible** à 600 dpi). Aucune légende, aucun cartel imprimé
 **Thèse (reformulée)** : ce n'est pas le tyran qui enchaîne l'homme, ce sont **ses propres
 opinions**. Un homme libre par nature **ne peut être troublé ni empêché par un autre que par sa
 propre volonté** ; face à la menace « je vais t'enchaîner la jambe », celui qui donne du prix à sa
-jambe supplie, mais celui pour qui seule sa volonté a du prix répond : « enchaîne-la ». Le maître ne
-peut asservir que le corps : **l'esclave est celui qui prend son corps pour lui-même**, et le tyran
-qui croit posséder un homme ne possède que « ce cadavre qu'est mon corps ».
+jambe supplie, mais celui pour qui seule sa volonté a du prix répond : « enchaîne-la, si tu y vois une
+utilité ». Au tyran qui veut lui prouver qu'il est le maître, il oppose que **le dieu Zeus l'a laissé
+libre** et n'accepterait pas que son fils soit réduit en esclavage : le tyran n'est maître que de
+« ce cadavre qu'est mon corps » — « prends-le ».
 
 **Source imprimée (2 lignes)** :
 > **أبيكتات، محاورات، من كتاب " الرواقيون "**
@@ -401,8 +398,9 @@ qui croit posséder un homme ne possède que « ce cadavre qu'est mon corps ».
 - **Illustration** : **gravure** — portrait de Blaise Pascal en buste, longue chevelure, main
   repliée sous le menton (médaillon inséré dans le texte, p.12).
 
-**Thèse (reformulée)** : celui qui, à la fenêtre, regarde passer les gens **n'aime personne « pour
-lui-même »** — il ne pense pas à moi en propre. Aimer quelqu'un pour sa beauté n'est pas l'aimer
+**Thèse (reformulée)** : si je passe devant un homme posté à sa fenêtre pour regarder les passants, je
+**ne peux pas dire qu'il s'est mis là pour me voir** : il ne pense pas à moi en particulier. De même,
+aimer quelqu'un pour sa beauté n'est pas l'aimer
 vraiment, puisque la petite vérole, qui tue la beauté **sans** tuer la personne, mettrait fin à cet
 amour ; il en va de même si l'on m'aime pour la justesse de mon jugement ou la vivacité de ma
 mémoire, car **je peux perdre ces qualités sans me perdre moi-même**. Où est donc ce moi, **s'il
@@ -464,7 +462,7 @@ Page-atelier entièrement **à remplir par l'élève** (aucun contenu doctrinal 
 d'ouverture du محور (p.6) imprime `التّاريخ` et `اللاّوعي`. Variante de graphie interne au chapitre.
 
 **Tâche 3 (bandeau rose, n° 3)** :
-> أشتغل على الأسئلة: أوّلف بينها، أميّز بين مستويات طرحها وأصوغها في مشكلات فلسفية:
+> أشتغل على الأسئلة: أؤلّف بينها، أميّز بين مستويات طرحها وأصوغها في مشكلات فلسفية:
   → bloc vert de **3 lignes** numérotées 1 à 3.
   → bandeau orange :
 > أنتبه، في صياغة المشكلات، إلى التمفصل المنطقي بينها، راهنيّتها، وانهمامي بها…
@@ -529,7 +527,7 @@ perception et jugement des choses extérieures — **la conscience ne peut pas �
 l'animal**. Au sens strict, elle **n'appartient qu'à l'être qui prend son propre genre et sa propre
 essence pour objet** : l'animal est bien objet pour lui-même en tant qu'**individu** (d'où son
 sentiment de soi) mais **non** en tant qu'**espèce** — et c'est pourquoi la conscience lui manque.
-D'où : là où il y a conscience il y a science, et la science est conscience des espèces. L'animal
+D'où : là où il y a conscience il y a **capacité de science**, et la science est conscience des espèces. L'animal
 n'a qu'une vie **simple** (vie intérieure et vie extérieure ne font qu'un), l'homme a une vie
 **double** ; il pense, c'est-à-dire qu'il **s'adresse à autrui et se parle à lui-même**. L'animal ne
 peut accomplir aucune fonction générique sans un autre individu hors de lui ; l'homme, **sans la
@@ -671,7 +669,7 @@ tu perçois par les sens : si tu étais dépouillé de ton apparence et si tes m
 resterais **toi**. Ibn Sina écarte enfin l'objection selon laquelle « je n'affirme mon essence que
 par mon acte » : un acte **absolu** ne prouverait qu'un agent quelconque, non toi ; et un acte
 **propre** suppose déjà ton essence, comprise **avant** lui. Donc **ton essence est affirmée non par
-l'acte** — elle est ce par quoi l'acte est affirmé.
+l'acte** — elle est comprise avant lui ou, à tout le moins, **avec lui, non par lui**.
 
 **هوامش** : **aucun encadré de notes** pour ce سند (ni p.20 ni p.21). Le texte contient en revanche
 plusieurs **coupes imprimées** notées `( ... )`.
@@ -740,9 +738,9 @@ longtemps que je pense : car s'il se pouvait que je cesse entièrement de penser
 même coup d'exister**. Je n'admets donc rien qui ne soit nécessairement vrai : je **ne suis** rien
 d'autre, à parler exactement, qu'**une chose qui pense** — un esprit, un entendement, une raison,
 mots dont j'ignorais le sens auparavant. Et cette chose qui pense est celle qui doute, conçoit,
-affirme, nie, veut, ne veut pas, imagine aussi et sent. Descartes s'objecte le rêve et
-l'imagination : **la puissance d'imaginer ne me fait pas connaître ce que je suis** et n'est pas
-inséparable de mon existence ; de même, sentir, c'est encore **le même moi qui pense**. Même si ce
+affirme, nie, veut, ne veut pas, imagine aussi et sent. Descartes s'objecte le sommeil et la
+tromperie : même si rien de ce que j'imagine n'était vrai, **la puissance d'imaginer ne cesse pas
+d'exister en moi et fait partie de ma pensée** ; de même, c'est **le même moi qui sent**. Même si ce
 que je vois et entends n'était qu'apparence trompeuse, **il reste certain qu'il me semble voir,
 entendre, avoir chaud** — et cela, proprement, s'appelle **sentir**, et ce n'est rien d'autre que
 **penser**. Conclusion imprimée : je commence à me connaître moi-même avec **plus de clarté et de
@@ -813,8 +811,8 @@ d'un côté comme les choses de la nature, et de l'autre **il existe aussi pour 
 contemple, se représente à lui-même, se pense ; et il n'est esprit que par cette activité. Cette
 conscience de soi s'acquiert de **deux manières** : (1) **théoriquement**, en se repliant sur la
 conscience de tous les mouvements du cœur humain, en se contemplant et en se représentant ce qui le
-caractérise comme essence, puis en ne se reconnaissant que dans ce qu'il tire **de sa propre
-profondeur**, non dans les données reçues du dehors ; (2) **pratiquement**, par son activité —
+caractérise comme essence, enfin en ne reconnaissant que lui-même dans ce qu'il tire **de sa propre
+profondeur comme dans les données qu'il reçoit du dehors** ; (2) **pratiquement**, par son activité —
 poussé à se découvrir dans ce qui lui est immédiatement donné et offert du dehors. Il y parvient en
 **transformant les choses extérieures**, en les marquant du sceau de son intériorité et en n'y
 retrouvant plus que ses propres déterminations. Ainsi l'homme dispose librement de ce qui est
@@ -838,7 +836,7 @@ obtenu de sa propre activité**.
 > والواجب الذي تلتزم به الإرادة من الداخل. وقد أراد بهذا التوحيد الجمع بين الموضوعي والذاتي ضمن ما
 > يسمّيه بالأخلاقيّة الموضوعيّة ( " مبادئ فلسفة الحقّ "؛ 1821 ). وفي " علم الجمال " ( 1832 ) عرّف
 > الفنّ بما هو وحدة بين الواقعي والمجرّد واعتبره تجاوزا للطبيعة والمنطق في آن. واهتمّ كذلك بالدين
-> وبيّن أنه تماما كالفلسفة يطمح إلى التعبير عن المطلق لكنه لا يفعل ذلك باعتماد التأمّل المفهومي شأن
+> وبيّن أنه تماما كالفلسفة يطمح إلى التعبير عن المطلق لكنه يفعل ذلك لا باعتماد التأمّل المفهومي شأن
 > الفلسفة بل بواسطة التمثلات والمشاعر ( " دروس في فلسفة الدّين "؛ 1832 ). أمّا في " دروس في تاريخ
 > الفلسفة " ( 1833 – 1836 ) فقد عرض إمكانيّة التفكير في تاريخ الفلسفة عبر إجلاء الوحدة من الكثرة
 > ( كثرة الأنساق الفلسفيّة ) معتبرا الفلسفة أرقى صور الوعي الذي يتمكّن من تجاوز التحقق في الدين
@@ -897,7 +895,9 @@ l'individu** — alors que l'animal, au bout de quelques mois, est ce qu'il sera
 espèce au bout de mille ans ce qu'elle était la première année de ces mille ans. Pourquoi
 **l'homme seul est-il sujet à devenir imbécile ?** N'est-ce pas qu'il **retourne** ainsi à son état
 primitif, tandis que la bête, qui **n'a rien acquis** et n'a donc rien à perdre, reste toujours
-avec son instinct ? Rousseau y voit une conséquence **triste** : il faut reconnaître que cette
+avec son instinct — et qu'en perdant, par la vieillesse ou d'autres accidents, ce que sa
+perfectibilité lui avait fait acquérir, il retombe **plus bas que la bête même** ? Rousseau y voit
+une conséquence **triste** : il faut reconnaître que cette
 faculté distinctive et **illimitée** est **la source de presque tous les malheurs de l'homme** ;
 c'est elle qui l'arrache, avec le temps, à cet état originel où il aurait coulé des jours paisibles
 et innocents ; c'est elle qui, à la longue, **fait de lui le tyran de lui-même et de la nature**,
@@ -1123,8 +1123,8 @@ Les deux moitiés ne disent pas la même chose. Vérifié mot à mot à 600 dpi 
   irrégulière autour de `66 e. éd,`. Vérifié à 600 dpi.
 - **Illustrations** : (p.32) **photographie d'un buste de marbre** de Platon, barbu, dans le texte ;
   (p.33) **miniature enluminée médiévale** — un homme allongé, la tête soutenue par un personnage,
-  sous un arbre à **fleurs rouges** où se tient un **oiseau**, fond rouge et cadre grenat ; à sa
-  gauche, **petite vignette bleue** représentant des **mains** jointes/serrées.
+  sous un arbre à **fleurs rouges** où se tient un **oiseau**, fond crème et cadre grenat ; à sa
+  droite, **petite vignette bleue** représentant **une main qui pointe l'index** vers le lecteur.
 
 **التمهيد (verbatim)** :
 > إذا صحّ أنّ الإنسان كائن وعي وتفكير ألا تهتزّ عندنا هذه القناعة ونحن نشاهد وقائع الجهل والرّذيلة
@@ -1137,7 +1137,7 @@ vers la vérité. Il nous emplit d'amours, de désirs, de craintes et de chimèr
 bien que **nous ne pouvons pas avoir une seule pensée saine**. Guerres, séditions et batailles
 **n'ont pas d'autre cause que le corps et ses exigences** : c'est pour acquérir des biens qu'on se
 bat, et si l'on veut des biens c'est à cause du corps dont nous sommes les esclaves — et voilà
-pourquoi nous n'avons pas le loisir de philosopher. Pire encore : quand nous parvenons enfin à un
+pourquoi nous sommes **paresseux à philosopher**. Pire encore : quand nous parvenons enfin à un
 peu de repos et que nous nous tournons vers un objet de pensée, **le corps s'immisce de nouveau
 dans nos recherches** et y sème un trouble qui nous rend **incapables de discerner la vérité**. À
 l'inverse, il est prouvé que **si nous voulons connaître purement quelque chose, il nous faut nous
@@ -1368,7 +1368,7 @@ interne au chapitre, imprimé.
 **Thèse (reformulée)** : **dans la mesure où le corps est immédiatement existant, il n'est pas
 conforme à l'esprit** ; pour devenir l'organe naturel et le moyen vivant de l'esprit, **il faut
 d'abord que l'esprit en prenne possession**. Mais **aux yeux d'autrui**, quant à l'essence, je suis
-**un être libre dans mon corps**, tant que ma possession de ce corps est immédiate. Parce que je
+**un être libre dans mon corps**, même si la possession que j'en ai reste immédiate. Parce que je
 suis, en tant que vivant, un être qui vit **à l'intérieur de son corps**, cette existence vivante
 **ne doit pas être maltraitée ni traitée comme une bête de somme**. Et tant que je suis vivant, mon
 âme (concept de l'âme, ou terme plus élevé : **l'être libre**) **et mon corps ne sont pas
@@ -1391,10 +1391,10 @@ infligé à mon corps est un mal qui m'est infligé à moi aussi**.
 ⚠️ Cette note est la seule de la tranche à porter la mention de provenance **( عن المترجم )**.
 
 **الكاتب (p.39) — RENVOI, transcrit tel quel et NON résolu** :
-> **هيغل: أنظر التعريف به المصاحب للسند عدد 5**
+> **هيغل: اُنظر التعريف به المصاحب للسند عدد 5**
 
-⚠️ **Premier et seul RENVOI de la tranche p.6-46** (les 11 autres سندات portent une notice
-complète). Graphie imprimée `أنظر` (avec hamza sur alif), et non `انظر`.
+⚠️ **Premier et seul RENVOI de la tranche p.6-39** (les 11 autres سندات portent une notice
+complète). Graphie imprimée `اُنظر` (ḍamma sur alif, sans hamza).
 
 **المهام (verbatim, p.39 — encadré rose, 7 puces)** :
 - أيّة علاقة يراها الكاتب بين الرّوح والجسم؟
@@ -1434,7 +1434,7 @@ en porte deux aussi (p.46 et p.47) — constat établi après coup, en confronta
   **ادڤار موران، مقدمة للتفكير المركّب**
   **Edgar MORIN;** *Introduction à la pensée complexe,* éd Seuil, 2005, pp 88 - 89
 - **Illustrations** : (p.40) **photographie noir et blanc** insérée dans le corps du texte, en
-  haut à gauche — un homme âgé **assis**, chemise claire, **mains croisées** posées sur la
+  haut à droite — un homme âgé **assis**, chemise grise, **mains croisées** posées sur la
   jambe ; (p.41) **image en couleurs** (pastel/photo) en bas à gauche — des **figurines humaines
   orange et rouges** dressées sur de petits socles ronds sur un fond **jaune vif**, chacune
   projetant une **longue ombre** ; une figurine **grise** se détache seule en bas à droite.
@@ -1486,7 +1486,7 @@ l'expression et la rapporte au « **المركّب** » de Morin.
 > تنشأ الفوضى من النظام.
 
 ⚠️ **Notice la plus longue de la tranche p.6-46** : elle court sur **deux pages** (bas de p.40,
-haut de p.41), séparée par le pied de page — c'est la seule notice du مبحث dans ce cas.
+haut de p.41), séparée par le pied de page — comme celles des سندات 1, 3, 5, 6, 11, 15 et 20.
 ⚠️ **Quatre titres d'œuvres sont imprimés en BLEU CYAN** (`النجوم`, `وحدة الإنسان`,
 `العلم والضمير`, `المنهج`) alors que `الحجج` et `كاليفورنيا` sont en **noir gras** : la
 distinction typographique n'est pas systématique.
@@ -1528,7 +1528,7 @@ pour `وتابعا في الوقت ذاته`).
 - **Source imprimée (2 lignes, arabe puis latine)** :
   **مرلوبونتي، فينومينولوجيا الإدراك**
   **M. MERLEAU- PONTY** ,*Phénoménologie de la perception* , éd. Gallimard, pp.230-231
-- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à gauche du corps du
+- **Illustrations** : (p.42) **photographie noir et blanc** insérée en haut à droite du corps du
   texte — **portrait d'homme** en veste et cravate, cheveux plaqués en arrière, regard vers
   l'objectif ; (p.43) **peinture en couleurs** en bas de page — un **homme nu debout dans un
   cylindre de verre lumineux**, main levée contre la paroi, et **trois figures nues** debout sur
@@ -1555,8 +1555,8 @@ dépassé**. Il n'y a **pas d'autre voie** pour connaître le corps humain que d
 **s'oppose** ainsi au mouvement réflexif qui **ne nous donne que** la pensée du corps ou le corps
 dans l'idée, **et non** l'expérience du corps ni le corps tel qu'il est.
 
-⚠️ Le texte imprime en toutes lettres l'expression conclusive **« الجسد بمثابة ذات طبيعيّة، مخطّطا
-مؤقّتا لكلّ كياني »** — reprise telle quelle par la 5ᵉ puce des مهامّ.
+⚠️ Le texte imprime en toutes lettres l'expression conclusive **« يكون جسدي بمثابة ذات طبيعيّة، مخطّطا
+مؤقّتا لكلّ كياني »** — reprise, légèrement reformulée, par la 5ᵉ puce des مهامّ.
 
 **هوامش** : **AUCUN encadré هامش** pour ce سند — ni p.42 ni p.43 ; **aucun appel de note** dans le
 corps du texte (vérifié à 600 dpi sur les quatre bandeaux de la page).
@@ -1594,7 +1594,7 @@ gras** : `أنا موجود`, `أنا أفكّر`, `العودة إلى الأش
 - أيّ فارق بين " الجسد في الفكرة " و " الجسد على حقيقته " ؟
 - الجسد " مخطط مؤقّت لكلّ كياني ": أمتحن هذه الفكرة في ضوء فهمي لجسدي؟ أحرّر فقرة في الغرض.
 
-⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 6) sans le nommer : `التحديد الديكارتي
+⚠️ La 1ʳᵉ puce **renvoie implicitement à Descartes** (سند 4) sans le nommer : `التحديد الديكارتي
 للجسد`.
 ⚠️ La 5ᵉ puce est composée avec un **point d'interrogation là où l'on attendrait un point**
 (`أمتحن هذه الفكرة في ضوء فهمي لجسدي؟`), tel qu'imprimé.
@@ -1617,10 +1617,10 @@ gras** : `أنا موجود`, `أنا أفكّر`, `العودة إلى الأش
 - **Source imprimée (2 lignes, arabe puis latine)** :
   **إيمانيول ليفيناس، تأملات حول فلسفة هتلر**
   **Emmanuel  LEVINAS;** *Quelques réflexions sur la philosophie de l'hitlérisme*
-- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à gauche du corps —
+- **Illustrations** : (p.44) **photographie noir et blanc** insérée en haut à droite du corps —
   **portrait d'homme âgé**, cheveux clairs dégarnis, costume sombre et cravate ; (p.45) **image
-  en couleurs** en bas de page — une **silhouette humaine bras écartés**, lumineuse (jaune et
-  blanc), superposée à un **globe terrestre**, cerclée d'**anneaux violets et bleus** sur fond
+  en couleurs** en bas de page — une **silhouette humaine noire, bras écartés**, cernée d'un halo jaune
+  et blanc, superposée à un **globe terrestre**, cerclée d'un **anneau violet et bleu** sur fond
   noir ; aucune légende.
 
 **التمهيد (verbatim)** :
@@ -1674,7 +1674,7 @@ Le manuel écrit ici **`ق م`** sans points, alors qu'il écrit **`ق. م`** ai
 > الوجود مع هوسرل وهيدغر " (1949) وقد استحضر فيه الجذور الفينومينولوجيّة لفلسفة الوجود كالقول
 > بالعودة إلى الأشياء – هوسرل – والانتباه لمعنى فعل الوجود – هيدغر –. " الشموليّة واللانهائي "
 > (1961) وفيه ينقد الشموليّة من جهة طلبها المعرفة المطلقة كما تظهر خاصّة مع فلسفة هيغل، ويؤكّد أن
-> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البيناذاتيّة، ويعدُّ هذا الكتاب دفاعا على
+> التجربة الأساسيّة للإنسان إنّما تكمن في العلاقة البينذاتيّة، ويعدُّ هذا الكتاب دفاعا على
 > الذاتيّة المؤسّسة على فكرة اللاتناهي من جهة علاقة الأنا بالآخر. وفي " إنسانيّة الإنسان الآخر "
 > (1972) يقترح ليفيناس إنشاء إيتيقا جديرة بالإنسان قوامها تبادل المسؤوليّة بين الأنا والآخر. وفي
 > " الإيتيقا واللانهائي " (1982) يستعرض مسيرته الفلسفيّة التي انتهت به إلى اعتبار الإيتيقا الفلسفة
@@ -1688,7 +1688,7 @@ ouvrage de 1982 : c'est la **seule notice de la tranche p.40-46 dont l'intervall
 gras** : `الإيتيقا`, `الأنطلوجيا`, `وجه الآخر`.
 ⚠️ Graphie **`الأنطلوجيا`** (comme `أنطلوجيا` au سند 14, et non `الأنطولوجيا`).
 ⚠️ **`دفاعا على الذاتيّة`** [sic] tel qu'imprimé (la rection attendue est `دفاعا عن`).
-⚠️ Termes techniques relevés : **البيناذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
+⚠️ Termes techniques relevés : **البينذاتيّة** (intersubjectivité), **اللاتناهي** (l'infini),
 **التحليلات القصديّة** (analyses intentionnelles), **مقولة الآخر**.
 
 **المهام (verbatim, p.45 — encadré, 7 puces)** :
@@ -1874,7 +1874,7 @@ intervalle) : 1951, 1956, 1957, 1968, 1970, 1974, 1982 (p.40-41) ; 1945, 1960, 1
   que par l'adjectif : `الديكارتي` (p.41 هامش 2, p.43 مهامّ), `الكوجيتو الديكارتي` (p.43).
 - **Termes translittérés relevés tels quels** : `الإيتيقا` · `أنطلوجيا` / `الأنطلوجيا` (p.43 et
   p.44 — **même graphie sans و après le ط** aux deux endroits, donc graphie de maison et non
-  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البيناذاتيّة` ·
+  coquille isolée) · `الابستيمولوجيّة` · `الفينومينولوجيا` / `فينومينولوجيا` · `البينذاتيّة` ·
   `اللاتناهي` · `القصديّة` · `الشموليّة`.
 
 **Incertitudes résiduelles**
@@ -1960,7 +1960,7 @@ un copier-coller strict du texte. Vérifié à 600 dpi.
 
 - **Auteurs tels qu'imprimés** : ligne de source **كارل ماركس وف. انغلز** ; ligne latine
   **`Karl MARX et F. ENGELS`**. Notice : titre **الكاتبان** (duel), puis **ماركس: (1818 – 1883)** et
-  **فيدريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
+  **فيرديريك انغلز (1820 – 1895)**. Encadré-citation signé **ماركس**.
 - **Titre du سند** : **هل الوعي كيان مستقل؟**
 - **Source imprimée** : **كارل ماركس وف. انغلز، الايديولوجيا الألمانيّة** —
   `Karl MARX et F. ENGELS; L'Idéologie allemande, éd. sociales` (pas de pagination imprimée).
@@ -1998,9 +1998,9 @@ vie, mais la vie qui détermine la conscience.**
 > الفلسفية للماركسية وللمادية التاريخية وبلور نظريّته في الملكيّة الخاصّة والصراع الطبقي. في حين تعلق
 > الأمر في « بؤس الفلسفة » (1847) بنقد فلسفة البؤس لبرودون. كما أصدر مع **أنغلز** « بيان الحزب
 > الشيوعي » (1848) لخّص فيه الأطروحات الأساسية للماركسية في لغة مبسطة ( العمل المأجور – رأس المال –
-> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » ( الكتاب الأول منه نشر
-> في حياته 1867) أهم أثر **لماركس** أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 نقد
-> فيه الاقتصاديين الإنقليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
+> التبادل الحر – تاريخ المجتمع – تاريخ الصراع الطبقي ). يُعدُّ « رأس المال » أهم أثر **لماركس**
+> ( الكتاب الأول منه نشر في حياته 1867 أما الكتاب الثاني والثالث فقد نشرهما أنغلز سنتي 1885 و1894 ) نقد
+> فيه الاقتصاديين الإنڤليزيين ( **سميث وريكاردو** ) وحدد فيه دلالة الربح وفائض القيمة مؤكدا على مظاهر
 > استغلال العمل وواقع اغترابه الذي رصده ماركس في كل المجالات: الاقتصادي والديني والسياسي والإيديولوجي.
 > غير أن الاغتراب الاقتصادي اعتبر الصورة الجوهرية للاغتراب مادام يمسّ الشروط المادية للوجود ولذلك أكد
 > **ماركس** أن تحليل التحولات التاريخية ينبغي أن يكون بالأساس تحليلا للبنى التحتية ( علاقات وأدوات
@@ -2011,7 +2011,7 @@ vie, mais la vie qui détermine la conscience.**
 > تقود الطبقة العاملة إلى السلطة لتأسيس المجتمع الشيوعي الذي ينتفي فيه الصراع الطبقي بانتفاء الملكيّة
 > الخاصّة لوسائل الانتاج وتحلّ الحريّة محلّ الاستعباد والاغتراب.
 >
-> **فيدريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
+> **فيرديريك انغلز (1820 – 1895)** — فيلسوف وعالم اقتصاد ألماني، التقى بماركس سنة 1844 وأسّس معه
 > الأمميّة الأولى (1864). ساهم معه في تأليف بعض الكتب، كما كانت له مؤلَّفاته الخاصّة ونذكر منها
 > « ضدّ دوهرينغ » (1878) الذي بيّن فيه دور العنف في التاريخ واعتبره عاملا رئيسيّا في تحقيق التوافق بين
 > البنية الفوقيّة السياسيّة والبنية التحتيّة الاقتصاديّة؛ وكذلك « أصل العائلة والملكيّة الخاصّة والدّولة »
@@ -2087,8 +2087,8 @@ isolé, comme un fauve, aurait pu s'en passer.
 > « ما وراء الخير والشر » (1886) التأسيس النيتشوي لأخلاق جديدة والتي تتجاوز التصورات القديمة للأخلاق
 > وللخير والشر، ويتضمن الكتاب نقدا لاذعا للمسيحية التي لا ترى في الأخلاق سوى نفيا للحياة وإعداما لها،
 > ويتواصل نظره الأخلاقي في كتابه « جنيالوجيا الأخلاق » (1887) والذي بحث فيه نيتشه عن أصل القيم
-> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك جنيالوجيا
-> نقدا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
+> الأخلاقية التي تعلن الزهد في الحياة وتنكر الغرائز والتي جعلت من العبيد أسيادا، ليقدم بذلك نقدا
+> جنيالوجيا للدين وللقيم الحضارية السائدة، ويميز في هذا المجال بين ثقافة الأقوياء أو السادة التي ترد إلى
 > القوى الفعالة والتي تعبر عن نفسها في إرادة الاقتدار وثقافة العبيد والضعفاء التي ترد إلى القوى
 > الإرتكاسية وتعبر عن نفسها في إرادة الانحطاط والعدم، ليبشر بالإنسان الأسمى، المقابل الأرضي للإله.
 
@@ -2125,9 +2125,10 @@ d'époque baroque)** :
 une porte fermée, saluer une connaissance dans la rue en lui serrant la main — sont des
 **rituels matériels de la reconnaissance idéologique**. Par eux, « vous » et « moi » sommes
 **toujours-déjà** des sujets : des sujets au plein sens du mot, individuels, réels, distincts et
-irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance
-ininterrompue **ne nous donne que la « conscience » de notre pratique perpétuelle des rituels de la
-reconnaissance idéologique — elle ne nous en donne pas la connaissance (la science) du mécanisme**.
+irremplaçables. Écrire et lire ce texte relève du même rituel. Mais cette reconnaissance **nous
+donne seulement la « conscience » de notre pratique ininterrompue (éternelle) de la reconnaissance
+idéologique**. *(Le texte imprimé s'arrête là ; la différence entre cette conscience et la
+connaissance du mécanisme n'est posée que par la 3ᵉ puce des مهامّ, p.56.)*
 
 **هوامش** : **aucun encadré de notes** pour ce سند (ni p.55 ni p.56).
 
@@ -2211,7 +2212,7 @@ corps.**
 > الانضباط الذي يحدد الأفعال ويفصلها وفي نفس الوقت يولّد المعرفة (« المراقبة والمعاقبة »، 1975). أمّا
 > كتابه « إرادة المعرفة » (1976) فيمثل الجزء الأول من مؤلف ضخم لتاريخ الجنسانية، والذي حال موته دون
 > إتمامه، ويتضمن أطروحة جدّ مجددة مفادها أنّ الغرب لم يكبت الجنسانية فحسب وإنما جعل منها موضوع علم،
-> لينتهي بوضع التحليل النفسي ضمن منطوق إرادة المعرفة وإرادة المراقبة ما دام منطوق الجنسانيّة لا يتمّ
+> لينتهي بوضع التحليل النفسي ضمن منطوق إرادة المعرفة هذه وإرادة المراقبة ما دام منطوق الجنسانيّة لا يتمّ
 > التفكير فيه إلا انطلاقا من تقنيات السلطة. هكذا يبدو أن **فوكو** يحتل في الفلسفة المعاصرة منزلة جد
 > هامة، إذ يعد أول مفكر منح للفلسفة مواضيع جديدة.
 
@@ -2254,7 +2255,7 @@ chapitre sans encadré-citation**. Constaté, pas déduit.
 et la plus éclatante — celle qui les résume toutes — c'est **le corps**. Sa « redécouverte », après
 des siècles de puritanisme, sous le signe de la libération physique et sexuelle, sa présence
 massive dans la publicité et la mode, le culte de l'hygiène, de la diététique et de la thérapeutique,
-l'obsession de la jeunesse, de l'élégance, de la virilité et de la féminité, les soins, les régimes
+l'obsession des jeunes pour l'élégance et la virilité / la féminité, les soins, les régimes
 et les pratiques sacrificielles qui s'y attachent, le mythe du **plaisir** (`اللذة`) qui les enveloppe :
 tout atteste que le corps est devenu **objet de salut** et qu'il **a pris la place de l'âme** dans sa
 fonction morale et idéologique. La publicité nous rappelle sans cesse, à la manière des cantiques
@@ -2318,22 +2319,20 @@ deux blocs sont ainsi juxtaposés en colonnes.
   Encadré signé **فوكو**.
 - **Titre du سند** : **مساءلة الكوجيتو**
 - **Source imprimée** (trois lignes) :
-  **ميشال فوكو، الكلمات والاشياء، ترجمة فريق بإدارة مطاع صفدي، مركز الإنماء القومي، 1989–1990، ص 268 — 2 69 (مراجعة لجنة التأليف )**
+  **ميشال فوكو، الكلمات والأشياء، ترجمة فريق بإدارة مطاع صفدي، مركز الإنماء القومي، 1989–1990، ص 268 — 2 69 (مراجعة لجنة التأليف )**
   `Michel FOUCAULT, Les mots et les choses, Gallimard, 1966, pp 335 -336`
-  ⚠️ Deux anomalies **réelles**, vérifiées à 600 dpi : le titre arabe est imprimé ici
-  **`الكلمات والاشياء`** (sans hamza) alors que la notice p.58 imprime `الكلمات والأشياء` ; et la
-  pagination arabe est composée **`ص 268 — 2 69`** — espace parasite à l'intérieur de `269` [sic].
+  ⚠️ Une anomalie **réelle** : la pagination arabe est composée **`ص 268 — 2 69`** — espace parasite à l'intérieur de `269` [sic].
   Comme au سند 19, la traduction est déclarée **revue par la commission de rédaction**.
 - **Illustration** : le **même** portrait photographique de Foucault qu'au سند 21 (p.57), réemployé.
 
 **التمهيد (verbatim)** :
 > لعلّ أهميّة تجربة الشك الديكارتيّة لا تكمن فيما توصّلت إليه من نتائج وأهمّها الكوجيتو فقط، وإنّما كذلك
 > في مدّ الفكر الفلسفي بآليّة للتظنّن على كل ما يقدّم كبداهة، فإذا بالشكّ يغزو الحصن الذي لم يطله الشكّ
-> الديكارتي لُينقَل الشك في الأشياء إلى الشكّ في الذات نفسها وليستحيل ما كان واضحا وما عُدّ يقينا
+> الديكارتي لُينقَل الشك في الأشياء إلى الشكّ في الذات نفسها وليستحيل ما كان واضحا غامضا وما عُدّ يقينا
 > مستشكلا يستوجب النظر والنقد والمساءلة.
 
 **Thèse (reformulée)** : le « je pense » **ne conduit pas** à l'évidence du « je suis ». Dès que
-l'« il pense » (`أنا أفكّر`) surgit dans la profondeur — quasi présent, mais mû sur le mode d'une
+l'« je pense » (`أنا أفكّر`) surgit dans la profondeur — quasi présent, mais mû sur le mode d'une
 somnolence trouble —, il devient **impossible** de le faire suivre de « donc je suis ». Foucault peut
 dire qu'il est ce langage qu'il parle, où sa pensée se glisse jusqu'à y trouver tout le système de
 ses possibilités propres — mais il **n'y est que sous le poids de sédimentations** qu'il ne pourra
@@ -2345,7 +2344,7 @@ tout cela, et **il n'est aucune de ces choses également**. **Le cogito ne mène
 l'affirmation de l'être ; il ouvre sur une série d'interrogations qui portent sur la question de
 l'être** : que dois-je être, moi qui pense et qui suis ma pensée, pour être ce que je ne pense pas,
 pour que ma pensée soit ce que je ne suis pas ? Cet être qui scintille — ou plutôt qui luit par
-intermittence — dans l'ouverture du cogito **n'est pas donné avant lui ni entièrement à travers lui**.
+intermittence — dans l'ouverture du cogito **n'est pas donné par lui ni entièrement à travers lui**.
 Reste alors la question de la relation et de la difficile appartenance de l'être et de la pensée, et
 celle de l'essence de l'homme — cet être qu'on décrit si aisément comme « ayant une pensée », et qui
 est peut-être seul à posséder ceci : **être en relation essentielle et ineffaçable avec le
@@ -2358,14 +2357,14 @@ question, selon la dimension qui tourne la pensée vers le non-pensé et l'artic
 > أن يعرف ماهيّة ذاته بذاته إذ أنّ الذات في تصوّره لا تدرك إلاّ من خلال تمثّلاتها.
 
 **الكاتب** — ⚠️ **ce n'est pas une notice mais un RENVOI**, imprimé p.61 sous la référence, verbatim :
-> **فوكو: أنظر التعريف الوارد بالسند 21**
+> **فوكو: اُنظر التعريف الوارد بالسند 21**
 
 (Renvoi **interne** au chapitre : il pointe vers le سند 21 — *الجسد في لعبة السلطة*, p.57-58 — dont la
 notice **ميشال فوكو: ( 1926 – 1984 )** est transcrite plus haut dans ce même fragment.)
 
 **المهام (verbatim, 6 puces, p.62)** :
 - أستحضر الكوجيتو الديكارتي وأتبيّن العلاقة التي يقيمها بين الفكر والوجود.
-- لماذا يعتبر الكاتب أن الـ " أنا أفكّر " " لا يمكن أن يُتبعَ بـ " أنا موجود "؟
+- لماذا يعتبر الكاتب أن الـ " أنا أفكّر " لا يمكن أن يُتبعَ بـ " أنا موجود "؟
 - إذا كان الكوجيتو لا يؤدّى بداهة إلى تأكيد الكوجيتو فإلام يؤدّي حسب الكاتب؟
 - ماذا يعني القول بأنّ الكوجيتو يجعل الفكر يتّجه إلى اللامفكّر فيه ويتمفصل عليه؟
 - هل يمثّل التشكيك في علاقة الفكر بالوجود تشكيكا في الذاتيّة؟
@@ -2482,8 +2481,8 @@ C'est le **seul dispositif de ce type** rencontré dans la tranche p.47-74.
   toute date pour l'édition française.
 - **Illustration** : portrait photographique de Freud **différent** de celui du سند 24 (ici, Freud âgé,
   de trois-quarts, en noir et blanc).
-- **Ouverture** : le texte s'ouvre sur un **guillemet ouvrant** (`"حين يحاول…`) et se referme
-  p.66 — c'est une citation continue, sans coupure `(...)`.
+- **Ouverture** : le texte s'ouvre sur un **guillemet ouvrant** (`"حين يحاول…`) qui n'est jamais
+  refermé (p.66 : `جزءا من الأنا.`) — c'est une citation continue, sans coupure `(...)`.
 
 **التمهيد (verbatim)** :
 > من النفس بما هي جوهر بسيط إلى الجهاز النفسي بما هو بنية ديناميكيّة: صور تتهاوى وأخرى تنبعث ترجّ
@@ -2497,8 +2496,8 @@ satisfaction est ressentie comme plaisir, sa non-satisfaction engendre sans nul 
 et tourment. Le moi peut pourtant **s'abstenir** à cause d'obstacles extérieurs, s'il perçoit que
 l'acte l'exposerait à un danger grave. Or ce renoncement à la pulsion, cette soumission au **principe
 de réalité**, **n'est en aucun cas source de plaisir** pour l'homme et peut produire une tension
-durable, sauf si l'énergie est déchargée en la déplaçant ailleurs. Mais il arrive que le refoulement
-porte sur des mobiles **internes** : au cours du développement de l'individu, une part des forces
+durable, sauf si l'énergie est déchargée en la déplaçant ailleurs. Mais il arrive que ce renoncement
+se fasse **pour des motifs internes** : au cours du développement de l'individu, une part des forces
 extérieures inhibitrices est **intériorisée**, et se forme dans le moi une instance qui observe,
 surveille et interdit — **le surmoi** (`الأنا الأعلى`). Dès lors, avant de satisfaire les pulsions, le
 moi doit compter **non seulement** avec les dangers extérieurs **mais aussi** avec les exigences du
@@ -2542,7 +2541,7 @@ pas `إيروسي` sur place. À résoudre depuis la tranche qui porte les سي�
 **Encadré (p.66)** : ⚠️ **PAS d'encadré-citation.** À sa place, un **second dispositif d'écriture**
 (après celui du سند 24) : une **caricature en noir et blanc signée `ناجي العليّ`** — une pierre
 tombale portant l'inscription **« أنا أفكر إذاً أنا موجود »**, un croissant de lune, et un enfant vu
-de dos, aux cheveux hérissés, assis parmi les pierres — accompagnée d'une consigne encadrée en rose :
+de dos, aux cheveux hérissés, debout, les mains dans le dos — accompagnée d'une consigne encadrée en rose :
 > أتأمّل هذه الصورة وأتأوّلها مستأنسا بما ورد في النص.
 
 C'est **le seul document iconographique signé d'un auteur arabe** de la tranche.
@@ -2563,8 +2562,8 @@ C'est **le seul document iconographique signé d'un auteur arabe** de la tranche
 
 **التمهيد (verbatim, vérifié à 600 dpi)** :
 > قد تقتضي لحظة العبور إلى الآخر تحويله إلى موضوع نُميته في شيئيّته أو إلى ذات هيّ بمثابة الحدّ الذي
-> تنهكنا مواجهته حدثا مغايرا نكرهه على الانسحاب عنّا، وكأنّ العالم لا يحتضننا إلاّ لُيُنهينا. لكنّ
-> تجربتنا مع الآخر تغيّر وجه حضوره يجعله يعبر إلينا من وراء " ممكن " في تعبيريّة تحوينا حين تحويه.
+> تنهكنا مواجهته حدثا مغايرا نكرهه على الانسحاب عنّا، وكأنّ العالم لا يحتضننا إلاّ ليُنهينا. لكنّ
+> تجربتنا مع الآخر تغيّر وجه حضوره حين تجعله يعبر إلينا من وراء " ممكن " في تعبيريّة تحوينا حين تحويه.
 
 *(`هيّ` [sic] — shadda parasite sur `هي` ; graphie confirmée à 600 dpi.)*
 
@@ -2585,10 +2584,10 @@ structure, est expression d'un monde possible**, là où le sujet exprimant n'a 
 ce qui le fait exercer l'acte d'expression.
 
 **الهامش (verbatim, p.68 — UNE seule note, appelée `(1)` dans le texte p.67 ; vérifiée à 600 dpi)** :
-> 1– يشير الكاتب هنا إلى ما ذهب إليه ج. ب.، سارتر في " الوجود والعدم " حين جمع بين الحدّين فردّ الآخر
+> 1– يشير الكاتب هنا إلى ما ذهب إليه ج. ب، سارتر في " الوجود والعدم " حين جمع بين الحدّين فردّ الآخر
 > إلى مجرّد موضوع لنظرتنا في نفس السياق الذي تتحوّل فيه ذاتنا إلى موضوع أمام نظرة الآخر إلينا.
 
-*(Ponctuation imprimée `ج. ب.، سارتر` — la virgule est bien entre les initiales et le nom.)*
+*(Ponctuation imprimée `ج. ب، سارتر` — la virgule est bien entre les initiales et le nom.)*
 
 **الكاتب (notice, commencée p.67 et terminée p.68 — verbatim)** :
 > **جيل دولوز (1925 – 1995 )** — فيلسوف فرنسي، بدأ مسيرته الجامعية سنة 1957 بالسوربون حيث درّس تاريخ
@@ -2596,11 +2595,11 @@ ce qui le fait exercer l'acte d'expression.
 > يتدافع رسامون وموسيقيون وغيرهم لمتابعة محاضراته. وعلى غرار ميشال فوكو، عُرف دولوز برفضه للفكر الهيغلي
 > الذي يمحي الاختلاف اعتمادا على الجدل، إذ في مقابل الجدل الهيغلي ينتصر دولوز في « المعاودة والاختلاف »
 > (1968)، وضمن أفق نظر نيتشوي، إلى الإرادة الخلاّقة، إرادة خلق أشكال وقيم أصيلة ووسائط جديدة للخطاب
-> الفلسفي، كما يوؤكد وهمية الأنا أو الذات التي اتخذتها الفلسفة المثالية مركزا، وبالقطع مع الموقف
+> الفلسفي، كما يؤكد وهمية الأنا أو الذات التي اتخذتها الفلسفة المثالية مركزا، وبالقطع مع الموقف
 > المركزي لا يظهر سوى حقل غير مسمّى [مجهول/غير معروف] لا أثر فيه للذات وحيث تسود كثرة لا تقبل الاختزال،
 > بحيث يمكن للإنسان أن يكون أي شيء ما عدا أن يكون شخصا ولذلك يدعو دولوز إلى تحطيم الأنا وإذابتها لنمكّن
 > الإنسان من أن يتكلـم فينا دون هو أو أنا ودون نعوت لتتجلى الكثرة والاختلافات نسيجا كامنا فينا. أمّا في
-> « منطق المعنى » (1969) فقد تناول دولوز مشكل اللغة والعبارة والمعنى ملاحظا أن ما يوؤاخذه على بعض
+> « منطق المعنى » (1969) فقد تناول دولوز مشكل اللغة والعبارة والمعنى ملاحظا أن ما يؤاخذه على بعض
 > النظريات الفلسفية هو اختزالها للآخر تارة في موضوع خصوصي وطورا في ذات أخرى، في حين أنّ الآخر أو الغير
 > ليس ذاتا مغايرة لذاتي أو موضوعا لذاتي وإنما هو اقتحام لعالم ممكن في حقل محايث بحيث يدفعني الآخر بمجرد
 > حضوره على حدس تجارب جديدة، وعلى نقلي إلى المواقع التي يسكنها. وفي كتابه « ضدّ أوديب » (1972)، والذي
@@ -2663,7 +2662,7 @@ retrouvée** : le plus souvent, elle **a été écrite ailleurs**. Lacan énumè
 >   significations, à l'image de mon style de vie et de mon caractère ;
 > – dans les **traditions** (`العادات`) : les légendes qui racontent mon histoire sous une forme
 >   héroïque ;
-> – enfin dans les **résidus** (`البقايا`) que conservent nécessairement les distorsions rendues
+> – enfin dans les **résidus** (`البقايا`) que conservent nécessairement les tensions rendues
 >   nécessaires pour raccorder le chapitre falsifié aux chapitres qui l'entourent, et **dont mon
 >   interprétation rétablira le sens**.
 
@@ -2703,10 +2702,10 @@ p.70 et constitue à lui seul un **mini-cours sur le stade du miroir et l'Œdipe
 > هيكل مهزوز المضمون. بذلك أعطى بعدا جديدا للتحليل النفسي يعمّق ما ذهب إليه فرويد مستأنسا بمعطيات
 > علميّة ألسنية وبنيويّة ورياضيّة. صدر له مؤلَّف تحت عنوان « كتابات » (`Ecrits` 1966) تضمّن أعماله
 > الأساسيّة، منها « مرحلة المرآة وتكوّن الأنا » الذي بيّن فيه أن الإنسان ليس سيّد نظام دال وأنّ النظام
-> الذي يكوّنه الأنا ينزاح لفائدة ما لم يفلت منه، والشّعار الذي رفعه **لاكان** هو « العودة إلى فرويد »
+> الذي يكوّنه الأنا ينزاح لفائدة عالم يفلت منه، والشّعار الذي رفعه **لاكان** هو « العودة إلى فرويد »
 > وتمثلت الفكـرة الأساسيـة لـعمـله في الفكرتين التاليتين المتلازمتين: اللاوعي هو « خطاب الآخر » و
 > « اللاوعي مبني كلغة ». على هذا الأساس يطور خاصة ثلاث عبارات: الرغبة هي رغبة الآخر، النظام الخاص
-> يتطور ضمنه كل كائن إنساني تحدده اللغة التي تمثل للفرد دينا يحتاج إلى التسديد، والرغبة هي محرك الحياة
+> الذي يتطور ضمنه كل كائن إنساني تحدده اللغة التي تمثل للفرد دينا يحتاج إلى التسديد، والرغبة هي محرك الحياة
 > وحجر الزاوية للاوعي ولا يمكن أن يوجد إلا بعقدة الإخصاء.
 
 **المهام (verbatim, 5 puces, p.71)** :
@@ -2719,7 +2718,7 @@ p.70 et constitue à lui seul un **mini-cours sur le stade du miroir et l'Œdipe
 
 **Encadré-citation n° 1 (p.69, à côté d'un dessin au trait — un homme de dos devant un miroir dont le
 reflet porte un point d'interrogation à la place de la tête)** :
-> " اللاوعي هو هذا الفصل من تاريخي تمّ محوه أو الذي تحتلّه أكذوبة ".
+> " اللاوعي هو هذا الفصل من تاريخي الذي تمّ محوه أو الذي تحتلّه أكذوبة ".
 > — **لاكان**
 
 **Encadré-citation n° 2 (p.71, à côté d'une gravure ancienne sur fond bleu — une main tenant une
@@ -2763,7 +2762,7 @@ conduite par une sorte de fatalité héritée de l'enfance, Freud montre **qu'il
 vie adulte anticipée** : on trouve ainsi, dans les conduites de l'enfant qui contrôle ses sphincters
 (`sphinctériennes`), une capacité embryonnaire de choisir, dans ses rapports aux autres, entre la
 générosité et l'avarice. Et en interprétant le psychique par le corporel, il dévoile la signification
-du corps psychique comme il en dévoile la logique cachée ou latente : **avec la psychanalyse, l'esprit
+psychique du corps comme il en dévoile la logique cachée ou latente : **avec la psychanalyse, l'esprit
 pénètre dans le corps comme, à l'inverse, le corps pénètre dans l'esprit.**
 
 **الهامش (verbatim, p.72 — UNE seule note, appelée `(1)` dans le texte)** :
@@ -2812,10 +2811,10 @@ parenthèses, après `بعمليات البول والبِراز`.
 ⚠️ **`لكّن`** [sic] — la shadda est portée par le **ك** au lieu du **ن** (`لكنّ`). Vérifié à 600 dpi.
 
 **Thèse (reformulée)** : **l'homme se définit par son projet**. Cet être matériel dépasse en
-permanence la situation où il se trouve ; il se révèle et se détermine par le **dépassement**
-(`التعالي عليها`) de cette situation, pour s'objectiver par le travail, l'acte et le mouvement.
+permanence la situation où il se trouve ; il dévoile sa situation et la détermine par le **dépassement**
+(`التعالي عليها`) de celle-ci, pour s'objectiver par le travail, l'acte et le mouvement.
 **Il ne faut pas confondre le projet et la volonté**, même si le projet peut prendre parfois une
-forme volontaire : la conscience immédiate, distincte de soi, et cette production permanente de soi
+forme volontaire : la conscience immédiate avec l'Autre que soi, et cette production permanente de soi
 par le travail et la pratique, voilà notre structure propre — **ce n'est ni une volonté, ni un
 besoin, ni une passion**. Mais nos besoins, nos passions et nos pensées les plus abstraites relèvent
 de cette structure : ils sont **toujours hors d'eux-mêmes, vers…** — c'est ce que nous nommons
@@ -2837,13 +2836,13 @@ dépassement lui-même ni de la synthèse ultérieure — c'est au contraire cel
 les rend intelligibles. **La contradiction fondamentale n'est pour nous que l'un des facteurs qui
 délimitent et structurent le champ des possibles.** C'est **le choix** qu'il faut interroger si l'on
 veut expliquer les possibles de la vie dans leur détail, découvrir leur singularité et comprendre
-comment ils ont été vécus : l'effet ou l'acte de l'individu nous révèle le déroulement de ses
+comment ils ont été vécus : l'œuvre ou l'acte de l'individu nous révèle le déroulement de ses
 conditionnements — c'est **Voltaire, par son choix d'écrire, qui nous éclaire sur le sens de sa peur
 enfantine de la mort, et non l'inverse**. **L'homme est, à l'égard de lui-même et des autres, un être
 signifiant** (`كائن دالٌّ`), car on ne peut comprendre le moindre de ses mouvements sans dépasser le
 présent pur et l'expliquer par l'avenir. Il est en outre **créateur de signes** dans la mesure où il
-les utilise — toujours en se devançant lui-même — pour nommer certaines choses comme autres, futures
-ou à venir ; mais ces deux opérations se ramènent au dépassement pur et simple. **L'homme produit des
+utilise — toujours en se devançant lui-même — certaines choses pour en nommer d'autres, absentes ou
+futures ; mais ces deux opérations se ramènent au dépassement pur et simple. **L'homme produit des
 signes parce qu'il est signifiant dans sa vérité même, et il est signifiant parce qu'il est
 dépassement dialectique de tout ce qui est simplement donné.** Et **ce que nous nommons liberté, c'est
 l'impossibilité de ramener l'ordre culturel à l'ordre naturel.**
@@ -2890,7 +2889,7 @@ l'autre de profil en ocre, découpés et emboîtés comme des pièces de puzzle)
 | سندات couverts | **17 → 29**, soit **13 سندات** — plus la fin du سند 16 (p.47) |
 | étendue réelle | 17 : p.48-49 · 18 : p.**50-52** · 19 : p.53-54 · 20 : p.55-56 · 21 : p.57-58 · 22 : p.59-60 · 23 : p.61-62 · 24 : p.63-64 · 25 : p.65-66 · 26 : p.67-68 · 27 : p.**69-71** · 28 : p.**72 seule** · 29 : p.73-74 |
 | pagination du فهرس | **exacte** pour les 13 سندات (page d'ouverture vérifiée une à une) |
-| notices d'auteur complètes | **8** (17, 18 — deux notices, 19, 20, 21, 22, 24, 26, 27) |
+| notices d'auteur complètes | **9 سندات** (17, 18 — deux notices, 19, 20, 21, 22, 24, 26, 27) |
 | notices remplacées par un **RENVOI** | **4** : 23 → سند 21 · 25 → سند 24 · 28 → سند 14 · 29 → سند 16 |
 | سندات **avec** encadré هوامش | **9** sur 13 : 18 (2 notes), 21 (2), 22 (1), 23 (1), 25 (1), 26 (1), 27 (3), 28 (1), 29 (3). Les **4 sans** encadré sont 17, 19, 20, 24 |
 | سندات **sans** encadré-citation | **4** : 21 (rien), 24 (dispositif d'écriture à la place), 25 (dispositif d'écriture), 28 (rien) |
@@ -2907,8 +2906,7 @@ l'autre de profil en ocre, découpés et emboîtés comme des pièces de puzzle)
 3. **p.52** — trois mots collés dans les مهامّ : `معنىتمثّل`, `الفلسفةالألمانيّة` ; et **`يدفعونا`**
    pour `يدفعنا`.
 4. **p.59** — `Folilo - Essais` pour la collection **Folio**.
-5. **p.61** — `الكلمات والاشياء` (sans hamza) alors que la notice p.58 imprime `الكلمات والأشياء` ;
-   et pagination `ص 268 — 2 69` (espace parasite dans `269`).
+5. **p.61** — pagination `ص 268 — 2 69` (espace parasite dans `269`).
 6. **p.62** — 3ᵉ puce des مهامّ : `إذا كان الكوجيتو لا يؤدّى بداهة إلى تأكيد الكوجيتو` — `الكوجيتو`
    répété là où le texte parle de `تأكيد الوجود`.
 7. **p.66** — `ص 161 – 261` : plage de 100 pages pour un extrait d'une page.
@@ -2953,15 +2951,14 @@ normal, **pas une inversion**. Contrôle croisé fait sur Hume (dates connues, o
 | Deleuze | `جيل دولوز` (source, notice) · `دولوز` (encadré) |
 | Lacan | `ج. لاكان` (source p.69) · `جاك لاكان` (notice p.70) · `لاكان` (encadrés, هوامش) |
 | Merleau-Ponty | `م. مرلوبونتي` (source p.72) · `مرلوبونتي` (renvoi) — et `مرلوبونتي` dans la notice de Sartre p.47 |
-| Sartre | `سارتر` (source p.73, renvoi, encadré) · **`جان بول سارتر`** (notice p.47) · `ج. ب.، سارتر` (هامش p.68) |
+| Sartre | `سارتر` (source p.73, renvoi, encadré) · **`جان بول سارتر`** (notice p.47) · `ج. ب، سارتر` (هامش p.68) |
 
 ###### Incertitudes résiduelles
 
 - **p.53, ligne 5** : `دون هذا االتفكير` — le mot semble porter un **alif doublé** (`االتفكير`) comme
   p.48 ; lu à 150 dpi seulement, **non revérifié à 600 dpi**. À contrôler avant toute citation
   verbatim de cette ligne.
-- **p.67, `لُيُنهينا`** : la vocalisation exacte (damma sur le lâm ou kasra) n'est pas certaine à
-  600 dpi ; le squelette consonantique `لينهينا` est sûr.
+- **p.67, `ليُنهينا`** : vocalisation levée par agrandissement (ḍamma sur le ي seul).
 - **p.70, note 3** : `الأودييية` / `الاوديبية` — la forme avec hamza est nette, la seconde l'est
   moins ; le **fait** de la variation est sûr, la graphie exacte de la seconde occurrence l'est moins.
 - Les **numéros de renvoi** (`السند 14`, `السند 16`, `السند 21`, `السند 24`) sont lus sans ambiguïté ;
@@ -3005,8 +3002,8 @@ serait perdu** ; il est donc consigné ici.
 - هل من تماثل بين " تجربة الحب " (باسكال، الوضعيّة الاستكشافيّة الثالثة) وبين " تجربة الخجل " كما
   يعرضها سارتر؟ أحرّر فقرة في هذا الغرض.
 
-**Encadré-citation du سند 16 (p.47, à côté d'une peinture — deux masques de théâtre, l'un blanc,
-l'un noir)** :
+**Encadré-citation du سند 16 (p.47, à côté d'une image — deux personnages tenant chacun un masque clair
+devant le visage)** :
 > " أخجل من نفسي كما أظهر للآخرين ".
 > — **سارتر**
 
@@ -3200,7 +3197,7 @@ p.78)** — le manuel les annonce ainsi : `إن الحديث عن التأويل
 | :-- | :-- | :-- |
 | 1 | **الجرجاني** | Le التأويل *في الشرع* : détourner le mot de son sens apparent vers un sens qu'il peut recevoir, à condition que ce sens soit conforme au Coran et à la Sunna. Exemple imprimé : `يخرج الحي من الميت` — entendre la sortie de l'oiseau hors de l'œuf, c'est du **تفسير** ; entendre la sortie du croyant hors de l'incroyant, ou du savant hors de l'ignorant, c'est du **تأويل**. |
 | 2 | **ابن رشد** | Faire passer la signification du mot du sens **propre** au sens **figuré**, sans contrevenir à l'usage de la langue arabe en fait de métonymie : nommer une chose par ce qui lui ressemble, par sa cause, sa conséquence, ce qui l'accompagne, etc. |
-| 3 | **لييبنتز** | Le التأويل est « `مرادف للاستقراء` » : recherche des causes des choses pour remonter jusqu'à la **cause première**, qui est Dieu ; ce que le philosophe nomme induction, le théologien le nomme تأويل. Le but des deux voies est identique : connaître l'intérieur des choses. |
+| 3 | **ليبنتز** | Le التأويل est « `مرادف للاستقراء` » : recherche des causes des choses pour remonter jusqu'à la **cause première**, qui est Dieu ; ce que le philosophe nomme induction, le théologien le nomme تأويل. Le but des deux voies est identique : connaître l'intérieur des choses. |
 | 4 | **ريكور** | « `التأويل فهم النص انطلاقا من مقاصده وعلى أساس ما يريد قوله.` » (13 mots — verbatim) |
 | 5 | **ديلتاي** | « `نسمي تأويلا فن فهم التجليات المكتوبة عن الحياة` » (verbatim, 8 mots ; **sans point final** dans la source) |
 | 6 | **نيتشه** | « `المعرفة تؤوّل، تدخل معنى ولا تفسّر.` » (verbatim, 6 mots) |
@@ -3251,7 +3248,7 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
 
 > هو بنية لا محدودة مماثلة للمكان الذي يمكن أن تجري فيه الأحداث حيث يسجّل كلّ منها تاريخا، لكنّه
 > قد يكون هو بذاته معطى بكامله للفكر وبلا تجربة سواء كان موجودا بذاته (**نيوتن وكلارك**) أو لم
-> يكن موجودا إلاّ في الفكر (**لييبنتز وكانط**).
+> يكن موجودا إلاّ في الفكر (**ليبنيتز وكانط**).
 
 **Développement de la p.79** — mouvement reformulé, en respectant les distinctions imprimées :
 
@@ -3264,10 +3261,10 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
    où mesurer le temps revient à le déterminer **par l'espace** — la distance parcourue par un
    mobile d'un mouvement régulier.
 4. Les développements ultérieurs de la logique et des sciences contemporaines ont montré qu'il
-   **n'est pas possible** de penser le temps **indépendamment du mode de vie** ; ce qui ne veut
-   pas dire qu'on ne puisse le tenir que dans un cadre historique et civilisationnel.
-5. C'est ce qui a conduit **برغسون** à tenir le temps que nous mesurons pour un temps mesuré
-   **par comparaison avec** le `الزمن الحقيقي`, lequel coïncide avec `الديمومة` et `المعيش`, et
+   **n'est pas possible** de penser le temps **indépendamment du mode de vie** ; ce qui veut
+   dire qu'on ne peut le considérer que dans un cadre historique et civilisationnel.
+5. C'est ce qui a conduit **برغسون** à tenir le temps que nous mesurons pour un temps **hybride**
+   (`زمنا هجينا`) comparé au `الزمن الحقيقي`, lequel coïncide avec `الديمومة` et `المعيش`, et
    que la conscience saisit **immédiatement**, dans sa qualité propre et dans sa continuité ; le
    fragmenter en instants séparés est **arbitraire** (`تعسّف`).
 6. **Thèse de برغسون, imprimée en gras** : `الزمن المعيش` est, du fait de la conscience,
@@ -3282,11 +3279,11 @@ lumière ; un panneau bleu translucide en oblique. **Ni légende, ni attribution
    à partir de l'idée de **projet** (**سارتر**), et de **justification de l'angoisse** (`قلق`) de
    l'homme comme être-pour-la-**mort** (**هيدغر ونيتشه**).
 9. **Renvoi bibliographique imprimé** : `لقد لاحظ هيدغر في "الكينونة والزمن" (1927)` — l'homme,
-   **jeté** dans l'existence sans l'avoir voulu et sans pouvoir y revenir, confère à l'être le
-   sens qu'il juge digne de lui. C'est dans la **souffrance** et dans la compréhension du soi que
+   s'il a été **jeté** dans l'existence sans l'avoir voulu, c'est à lui qu'il revient de donner un
+   sens à l'être dont il se juge digne. C'est dans la **souffrance** et dans la compréhension du soi que
    l'homme se détermine, puisque son existence **anéantit à chaque instant** dans la mort, à
    laquelle nul autre être n'est soumis ; et c'est là que l'homme vit sa temporalité — ou plutôt
-   **une autre temporalité** (`زمنيّة أخرى` / `محدوديّة زمنيّة`).
+   **la finitude de sa temporalité** (`محدوديّة زمنيّته`).
 
 **■ الزمن بالديمومة** (p.79, second bloc `■` de la colonne de gauche) — verbatim :
 
@@ -3308,7 +3305,7 @@ astronomique** ancienne, cadran doré et bleu, sculptures en façade. **Ni lége
 
 **■ الزمن بالصيرورة** (p.80, colonne de droite) — verbatim :
 
-> ويتصل مفهوم `الزمن بالصيرورة` أيضا. وتفيد الصيرورة معاني التغيّر والتحرّك والتحوّل، ويمكن
+> ويتصل مفهوم `الزمن بالصيروة` [sic] أيضا. وتفيد الصيرورة معاني التغيّر والتحرّك والتحوّل، ويمكن
 > تعريفها، اصطلاحا، بما هي انتقال الشيء من حالة إلى أخرى وهو انتقال متزمّن بالضرورة. كما تدلّ
 > الصيرورة، فلسفيّا، على التبدّل بما هو انتقال من صورة إلى أخرى أو من حال إلى حال. كما تحيل
 > الصيرورة على حال متوسّطة بين الوجود والعدم، وتُفهم على أنّها نتاج صراع بين أضداد وهو المبدأ
@@ -3320,15 +3317,15 @@ astronomique** ancienne, cadran doré et bleu, sculptures en façade. **Ni lége
 > الأمر وعاقبته.
 
 **■ قيل في الزّمان** (p.80) — **6 auteurs**, comptés (le bloc court sur les deux colonnes : 4
-auteurs en colonne de droite, puis la fin de la citation de لييبنتز et 2 auteurs en colonne de
+auteurs en colonne de droite, puis la fin de la citation de ليبنيتز et 2 auteurs en colonne de
 gauche) :
 
 | n° | Auteur (tel qu'imprimé) | Teneur |
 | :-- | :-- | :-- |
 | 1 | **أرسطو** | Le زمان est la **mesure du mouvement de la sphère suprême** (`الفلك الأعظم`), parce que le temps varie en plus et en moins ; il est donc mesure d'une forme instable, à savoir le mouvement. |
-| 2 | **الجرجاني** | Le زمان est, chez les philosophes, la mesure du mouvement de la **sphère de l'Atlas** (`الفلك الأطلس`) ; chez les théologiens (المتكلّمين), il est un **renouvelé connu** dont on estime la mesure par un autre, supposé. |
+| 2 | **الجرجاني** | Le زمان est, chez les philosophes, la mesure du mouvement de la **sphère de l'Atlas** (`الفلك الأطلس`) ; chez les théologiens (المتكلّمين), il est un **renouvelé connu** par lequel on estime la mesure d'un autre, supposé. |
 | 3 | **الرّازي** | Le زمان, comme le mouvement, a **deux sens** : l'un existe **au dehors**, non divisé, et correspond au mouvement ; l'autre est une chose **imaginée**, sans existence au dehors. |
-| 4 | **لييبنتز** | Le مكان est **relatif** au même titre que le زمان : « `فالمكان هو نظام تواجد الأشياء، والزمان هو نظام تعاقبها` » (verbatim, 10 mots) |
+| 4 | **ليبنيتز** | Le مكان est **relatif** au même titre que le زمان : « `فالمكان هو نظام تواجد الأشياء، والزمان هو نظام تعاقبها` » (verbatim, 10 mots) |
 | 5 | **كانط** | L'idée de زمان **n'est pas** une donnée sensible : ce sont les sens qui la **présupposent**, car ce qu'ils perçoivent — instantanéité et succession — est impensable sans l'idée de زمان. Et « `ليس التعاقب هو ما يولّد فكرة الزّمان، بل هو ما يفترضها` ». |
 | 6 | **باشلار** | Le زمان n'a **qu'une seule réalité** : celle de l'**instant** ; il est enfermé dans le maintenant et **suspendu entre deux néants** (`معلّق بين عدمين اثنين`). |
 
@@ -3342,7 +3339,7 @@ gauche) :
 | 1 | **برغسون** | « `الديمومة هي أساس استمرار ما لم يعد موجودا فيما هو موجود` » |
 | 2 | **سبينوزا** | « `الديمومة هي الاستمرار اللا محدود للوجود` » |
 | 3 | **برانشفيك** | « `إنّ الزمان هو مقياس الديمومة` » |
-| 4 | **لييبنتز** | « `الديمومة هيّ نظام التعاقب بين الإدراكات الحقيقية والواقعيّة` » |
+| 4 | **ليبنتز** | « `الديمومة هيّ نظام التعاقب بين الإدراكات الحقيقية والواقعيّة` » |
 
 **■ قيل في الصيرورة** (p.80, colonne de gauche, bas) — **2 auteurs**, comptés :
 
@@ -3374,7 +3371,7 @@ oppose `الديمومة` à `الدهر` (p.79 : `الزمن المحدود ف�
 **■ فلسفيّا** — verbatim :
 
 > يطلق `الجوهر` عند الفلاسفة على معان: منها الموجود القائم بنفسه حادثا كان أو قديما، ويقابله
-> `العرض` القابلة الذات لتوارد الصفات المتضادة عليها، ومنها `الماهية` التي إذا وجدت في الأعيان
+> `العرض`؛ ومنها الذات القابلة لتوارد الصفات المتضادة عليها، ومنها `الماهية` التي إذا وجدت في الأعيان
 > كانت لا في موضوع، ومنها الموجود الغني عن محل يحل فيه.
 >
 > `الجوهر` إذن هو الموجود لا في موضوع ويقابله **العرض** بمعنى الموجود في موضوع، أي في محل مقوم
@@ -3443,12 +3440,12 @@ oppose `الديمومة` à `الدهر` (p.79 : `الزمن المحدود ف�
 
 | n° | Auteur (tel qu'imprimé) | Teneur |
 | :-- | :-- | :-- |
-| 1 | **أرسطو** | La substance est l'être **individuel**, en tant qu'il est immédiat et se distingue des attributs qu'on lui rapporte ou qu'on lui refuse ; elle n'est elle-même **attribut d'aucun sujet ni d'aucun agent**. |
-| 2 | **الخوارزمي** | « `العرض هو ما يتميز به الشيء عن الشيء لا في ذاته، كالبياض، والسواد، والحرارة، والبرودة` » |
+| 1 | **أرسطو** | La substance est l'être **individuel**, en tant qu'il est, directement et par excellence, le **sujet** auquel on rapporte ou refuse plusieurs attributs ; elle n'est elle-même **attribut d'aucun sujet ni d'aucun agent**. |
+| 2 | **الخوارزمي** | « `العرض هو ما يتميز به الشيء عن الشيء لا في ذاته، كالبياض، والسواد، والحرارة، والبرودة وغير ذلك` » |
 | 3 | **ابن سينا** (1) | « `الجوهر... هو كل ذات وجوده ليس في موضوع` » (verbatim, 8 mots ; **trois** points de suspension après `الجوهر`, vérifié à 600 dpi) |
 | 4 | **[ابن سينا] (2)** | « `كل ذات لم يكن في موضوع فهو جوهر، وكل ذات قوامها في موضوع فهي عرض` » — imprimé **sans nom d'auteur**, à la suite immédiate du précédent. |
 | 5 | **ديكارت** | « `هو الشيء الدائم الثابت الذي يقبل توارد الصفات المتضادة عليه، من دون أن يتغير` » — ⚠️ le nom est imprimé `ديكارت:"`, **guillemet ouvrant collé aux deux-points et composé dans la même couleur/graisse que le nom** ; ailleurs dans le bloc le guillemet suit une espace et reste noir. |
-| 6 | **لييبنتز** | La **monade** : substance **simple** qui entre dans la composition des composés ; « simple » signifiant qu'elle **ne se divise pas**, qu'elle n'a **pas de parties** et que ni l'étendue, ni la figure, ni la divisibilité n'y sont possibles. |
+| 6 | **ليبنيتز** | La **monade** : substance **simple** qui entre dans la composition des composés ; « simple » signifiant qu'elle **ne se divise pas**, qu'elle n'a **pas de parties** et que ni l'étendue, ni la figure, ni la divisibilité n'y sont possibles. |
 
 ⚠️ **Décompte** : 6 blocs de citation, **5 noms d'auteur imprimés**. Le 4ᵉ bloc est une seconde
 citation d'ابن سينا laissée sans nom. Vérifié à 600 dpi.
@@ -3608,13 +3605,13 @@ bleu** et son équivalent français **en bleu, en caractères latins**. **11 ent
 | 2b | `الأنا` | `Le moi` | 84 | L'instance qui assure la fonction **consciente** et ce qu'elle exige : concilier les exigences du `الهو` et celles du `الأنا الأعلى`. |
 | 2c | `الأنا الأعلى` | `Le sur moi` | 84 | Équivalent de la **conscience sociale** chez l'individu ; se forme par intériorisation, dans l'enfance, de l'autorité parentale ; garant de l'équilibre de la personnalité et de son accord avec le milieu, parce qu'il est **responsable du `الكبت`** par le contrôle qu'il exerce sur les pulsions venues de l'`اللاوعي`. Il est en outre **héritier du `عقدة أوديب`**, en ce qu'il intériorise dans la conscience de l'enfant l'autorité du père et ses commandements ; c'est lui qui **arbitre la satisfaction des `النزوعات`** — l'`الأنا` ne répond à une pulsion qu'après consultation et accord du `الأنا الأعلى`. |
 | 3 | `الجنسانية` | `Sexualité` | 84 | Concept ayant produit un tournant majeur dans la compréhension de la vie sexuelle humaine. **Distinction explicite** posée par le manuel : `"الجنس"` ≠ `"التناسل"`. Chez Freud le sexuel est la **forme fondamentale d'une pulsion de vie** : la vie sexuelle commence **très tôt**, dès la naissance, et prend des expressions variées, **indépendantes des organes génitaux** — tout lieu du corps peut devenir source de `لذّة`. Elle traverse l'enfance en plusieurs stades, marqués d'un équilibre relatif et provisoire entre la pression des `النزوعات` et les positions du milieu familial et social. La succession de ces stades est déterminée par des expériences oscillant entre **réussite heureuse** et **échec malheureux** : c'est une **structure inconsciente** de l'individu, exposée aux secousses, et qui peut prendre des formes violentes allant jusqu'à la **maladie mentale**. |
-| 4 | `النزوع` | `Pulsion` | 84-85 | Processus dynamique ou **énergie débordante** orientant l'appareil organique vers un but. La pulsion prend racine dans l'**excitation sexuelle** au sens large ; d'origine corporelle, elle résulte de la composition physiologique de l'homme et se manifeste dans sa dimension instinctive. Son but est de **se délivrer de l'état d'excitation** en trouvant un objet qui la satisfasse. **Distinction explicite en deux classes** : le **premier genre** est fait des `نزوعات الحياة`, `"الإيروس"` `Eros`, qui inclut le `الليبيدو` et l'instinct de conservation ; le **second** comprend les `نزوعات الموت`, `"تاناتوس"` `Thanatos`, qui se dirige d'abord **vers l'intérieur du sujet, pour le détruire**, puis se retourne, dans un second temps, **vers l'extérieur**, comme pulsion violente et destructrice. |
-| 5 | `الرغبة – الحاجة` | `Désir - Besoin` | 85 | **Distinction explicite.** Le `الرغبة` est une inclination consciente de son objet, un mouvement qui nous pousse vers un réel dont nous estimons qu'il représente une source de satisfaction. Le `الحاجة` s'en distingue : simple poussée physiologique produisant chez le sujet une **tension interne** ; il renvoie à un **manque** qui garantit la vie organique, se manifeste psychiquement dans un **état de douleur** accompagnant la privation, et est tenu pour **nécessaire à la vie**. |
+| 4 | `النزوع` | `Pulsion` | 84-85 | Processus dynamique ou **énergie débordante** orientant l'appareil organique vers un but. La pulsion prend racine dans l'**excitation sexuelle** au sens large ; d'origine corporelle, elle résulte de la composition physiologique de l'homme et se manifeste dans sa dimension instinctive. Son but est de **se délivrer de l'état d'excitation** en trouvant un objet qui la satisfasse. **Distinction explicite en deux classes** : le **premier genre** est fait des `نزوعات الحياة`, `"الإيروس"` `Eros`, qui inclut le `الليبيدو` et l'instinct de conservation ; le **second** comprend les `نزوعات الموت`, `"تناتوس"` `Thanatos`, qui se dirige d'abord **vers l'intérieur du sujet, pour le détruire**, puis se retourne, dans un second temps, **vers l'extérieur**, comme pulsion violente et destructrice. |
+| 5 | `الرغبة – الحاجة` | `Désir - Besoin` | 85 | **Distinction explicite.** Le `الرغبة` est une inclination consciente de son objet, un mouvement qui nous pousse vers un réel dont nous estimons qu'il représente une source de satisfaction. Le `الحاجة` s'en distingue : simple poussée physiologique produisant chez le sujet une **tension interne** ; il renvoie à ce qui **manque** au vivant pour assurer sa vie organique, se manifeste psychiquement dans un **état de douleur** accompagnant la privation, et est tenu pour **nécessaire à la vie**. |
 | 6 | `الليبيدو` | `Libido` | 85 | Concept employé par Freud pour dire l'énergie dynamique de la vie psychique, spécialement inconsciente ; il désigne la pulsion sexuelle et vaut comme l'**énergie orientée vers la réalisation de la `اللذّة`**. |
 | 7 | `مبدأ اللذة – مبدأ الواقع` | `principe de plaisir` / `principe de réalité` | 85 | **Distinction explicite.** Deux principes fondamentaux déterminant l'activité psychique. Le `مبدأ اللذة` vise à **éviter la douleur** et à obtenir du plaisir en réduisant la quantité de tension ; le plaisir est un état affectif né de la satisfaction des désirs. Le `مبدأ الواقع`, dont Freud a adopté l'usage **à partir de 1911**, réside dans une **modification du cours** du principe de plaisir : il infléchit la recherche de la satisfaction par **respect des exigences du milieu familial et social**. |
 | 8 | `الكبت` | `Refoulement` | 85 | Phénomène psychique **non conscient** par lequel l'`الأنا` repousse certaines inclinations ou certains événements vécus dans l'`اللاوعي`, parce qu'il estime que leur satisfaction **contredit les valeurs morales**. C'est le pilier fondamental sur lequel repose la psychanalyse, et Freud y voit un **mécanisme de défense** qu'il tient pour l'**origine du `العصاب` et du `الذهان`** et des divers troubles de la personnalité. L'une des tâches de la cure est de libérer le malade de ces troubles en **ramenant au champ de la conscience** les tendances refoulées. ⚠️ **Le manuel insiste** : `فالمكبوت يظلّ فاعلا ويمكن أن يتجلّى من جديد بعد أن تُجرى عليه تحويرات. (الأحلام، الأعراض المرضيّة تمثّل تجلّ للمكبوت).` — le refoulé **reste actif**. |
 | 9 | `التصعيد أو الإعلاء` | `Sublimation` | 85 | Processus par lequel l'`الأنا` déplace les mobiles — spécialement sexuels — et change leur cours sous la pression du `الكبت`, les convertissant en activités **non sexuelles socialement acceptables**, au premier rang desquelles les activités **artistiques**. C'est la conversion de ce qui est tenu pour inclination vile en **sentiments élevés**. |
-| 10 | `عقدة أوديب` | `Complexe d'OEdipe` | 85 | Désigne chez Freud la relation **triangulaire** nouée entre l'enfant (`بين الثالثة والخامسة من عمره`) et ses parents, et les désirs contradictoires qu'elle enferme, entre **amour** et **haine** : désir de mort du parent **de même sexe**, tenu pour un rival, et désir sexuelle (`بالمعنى النفسي`) envers l'autre. C'est là le **versant positif** du complexe ; son **versant négatif** se déclare dans les inclinations affectives inverses. Le complexe constitue une part majeure de l'histoire inconsciente de la personne, et son **dénouement** (`أفولُها`, `قبيل البلوغ`) annonce le début d'une étape nouvelle. Freud le tient pour l'équivalent d'une **seconde naissance** de l'enfant — une naissance **sociale**, où il apprend les interdits et le respect des lois. À son avis, le complexe d'Œdipe est une **structure universelle** gouvernant la formation de la personnalité de tout individu de l'espèce humaine — thèse que **certains penseurs contestent et n'admettent qu'avec réserve**. |
+| 10 | `عقدة أوديب` | `Complexe d'OEdipe` | 85 | Désigne chez Freud la relation **triangulaire** nouée entre l'enfant (`بين الثالثة والخامسة من عمره`) et ses parents, et les désirs contradictoires qu'elle enferme, entre **amour** et **haine** : désir de mort du parent **de même sexe**, tenu pour un rival, et désir sexuelle (`بالمعنى النفسي`) envers l'autre. C'est là le **versant positif** du complexe ; son **versant négatif** se déclare dans les inclinations affectives inverses. Le complexe constitue une part majeure de l'histoire inconsciente de la personne, et son **dénouement** (`أفولُها`, `قبيل البلوغ`) annonce le début d'une étape nouvelle. Freud le tient pour l'équivalent d'une **seconde naissance** de l'enfant — une naissance **sociale**, où il apprend les interdits et le respect des lois. À son avis, le complexe d'Œdipe est une **structure universelle** gouvernant la formation de la personnalité de tout individu de l'espèce humaine — thèse que **certains penseurs contestent**, jugeant que le complexe ne s'accorde qu'avec une culture semblable à celle que Freud a vécue dans la société autrichienne (p.86). |
 | 11 | `الحلُم` | `Le rêve` | 86 | Le mérite en revient à la psychanalyse d'avoir donné au rêve une signification **humaine** et de l'avoir tenu pour **la voie royale** menant à l'inconscient, parce qu'il représente la satisfaction imaginaire, pendant le sommeil, des désirs refoulés. **Distinction explicite** : `محتوى الحُلم الظاهر` ≠ `محتواه الكامن`. Derrière le contenu manifeste — souvent incohérent — la psychanalyse travaille à saisir la logique profonde et cachée (le contenu latent) ; d'où le caractère fortement **symbolique** et le codage extrême du rêve. |
 
 ⚠️ **Trois graphies latines fautives dans ce `الجهاز المفهومي`, vérifiées à 600 dpi** :
@@ -3626,8 +3623,8 @@ lettres** au lieu de la ligature `Œ` · et voir l'anomalie `Phychanalyse` ci-de
 c'est-à-dire l'**échec** du travail de déguisement — pas le fonctionnement normal du rêve. Le
 manuel conclut sur la formule `الحلم حارس النوم`.
 
-**Images p.84 et p.85** — deux photographies encadrées, en niveaux de gris : (p.84) deux fauteuils
-et un divan dans une pièce vide ; (p.85) une sculpture blanche de deux figures drapées. **Ni
+**Images p.84 et p.85** — deux photographies encadrées, en niveaux de gris : (p.84) une chaise à accoudoirs
+et une chaise longue sur fond de ciel nuageux ; (p.85) une sculpture blanche de deux figures drapées. **Ni
 légende, ni attribution** pour l'une comme pour l'autre.
 
 **`* تنبيهات`** (p.86) — **un seul avertissement**, compté :
@@ -3744,11 +3741,11 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
 1. **p.88, ouverture** : ce qui caractérise le concept husserlien de `القصدية` est que la chose
    visée est **immanente à la structure de l'acte** de conscience — pas d'acte sans son objet, pas
    d'objet sans son acte. D'où l'unité de l'`الأنا` qui pense et de l'objet pensé : la conscience
-   se détermine **nécessairement par son objet**, l'objet étant présent en permanence dans le
+   se détermine **nécessairement par son objet**, le **sujet** étant présent en permanence dans le
    monde, sans qu'on puisse **le représenter à part** de lui.
 2. La conscience **ne vient ni du dedans ni du dehors** : elle repose sur une **dialectique
-   dedans/dehors**. Elle ne déclare donc pas une relation de l'homme au monde, mais une relation
-   d'**implication**, dont l'énoncé propre est **`"أنا العالم"`** — retour du monde dans l'`الأنا`
+   dedans/dehors**. Elle ne déclare donc pas **seulement** une relation de l'homme au monde, mais une corrélation
+   (`تضايف`), une relation proche de l'**implication**, dont l'énoncé propre est **`"أنا العالم"`** — retour du monde dans l'`الأنا`
    et de l'`الأنا` au monde ; chaque conscience est **singulière**, et chaque *cogito* perçoit son
    objet selon sa manière propre et selon son expérience vécue dans le monde.
 3. Le philosophe a donc pour tâche d'analyser cette **`الألفة`** entre nous et le monde, par des
@@ -3767,8 +3764,8 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
    de la perception parce qu'elles ont **ignoré la nature du corps** : elles ont oublié le corps
    propre et l'ont occulté. **Distinction cardinale, explicite** : `الجسد الخاص` ≠ `الجسد الموضوع`
    — le corps dont parlent la science et les philosophies objectivistes est un **corps second**,
-   sans existence propre, un simple corps **pensé**, tandis que le `الجسد الموضوع` est corps
-   **en soi**, qui ne peut être un corps **quelconque**.
+   sans existence propre, un simple corps **pensé** : ce `الجسد الموضوع` est corps **en soi**, et
+   ne peut être le corps **de qui que ce soit**.
 7. D'où, au niveau de la perception, le sujet **est** le corps, ou une **`ذاتا متجسدة`** : je peux
    dire « je suis mon corps » ou « j'ai un corps conscient », ce corps propre étant pour chacun
    **une manière singulière d'habiter le monde**.
@@ -3781,7 +3778,9 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
    percevoir le monde, alors percevoir le monde doit être **l'autre face** de la perception du
    corps : le corps propre est au monde **ce que le cœur est au corps organique**, il maintient en
    vie le spectacle perçu, l'anime et le nourrit, et forme avec lui un **`"نسقا دائريا"`**.
-9. **p.89** : le corps est ainsi une perspective (`منظورية`) — un mouvement **unifiant** entre le
+9. **p.88-89** : l'espace (`المكان`) se comprend à partir de notre présence au monde, et le corps
+   phénoménal en est la source ; la perception n'est pas une fonction de connaissance, mais la forme
+   de ce que je peux faire. **p.89** : le corps est ainsi une perspective (`منظورية`) — un mouvement **unifiant** entre le
    sujet, l'objet, l'`الأنا` et le monde. ⚠️ **Négation à conserver** : cette unification
    **`ليست فعلا لوعي أو ذات مفكرة`**, mais une unification **corporelle**, qui n'exprime pas
    seulement l'unité du corps mais aussi l'unité de l'objet. Ce tissage fait apparaître le corps
@@ -3794,7 +3793,7 @@ gauche : `هوسرل` · `مرلوبونتي` · `هيدغر` · `ريكور`.
     sujets**, accompli dans un espace humain.
 11. **Retournement final imprimé** : si **سبينوزا** affirmait `"ليس أجدى للإنسان من الإنسان"`, on
     peut dire avec la phénoménologie `"ليس أجدى للذات من الذات"`, tant que toute subjectivité est
-    **`بيناذاتية`**.
+    **`بينذاتية`**.
 
 Deux citations en bloc bleu, **R-2, non recopiées** (p.89) : le corps propre `يرى نفسه رائيا
 ويلمس نفسه لامسا` ; et l'argument de l'œil blessé et de la maladie, qui conclut que le corps est
@@ -3806,11 +3805,11 @@ n'est accompagnée de son équivalent latin** :
 | n° | Terme | Page | Teneur |
 | :-- | :-- | :-- | :-- |
 | 1 | `القصدية` | 89 | Viser la chose, c'est se diriger vers elle : la conscience va **vers** quelque chose ; la représentation est représentation **de** quelque chose, le souvenir souvenir de quelque chose, l'amour amour de quelque chose, la perception perception de quelque chose. |
-| 2 | `العيان المقولي` | 89-90 | Dans l'usage de **هوسرل**, c'est la perception de la chose **en tant qu'elle est présente elle-même à la conscience**. ⚠️ **Distinction explicite** : `والعيان عنده يختلف عن كانط` — il n'est **pas** un simple عيان sensible, mais un عيان **مقولي**, condition nécessaire à l'obtention du عيان sensible, de sorte que rien ne le précède. Et هوسرل tient l'**a priori** (`القبلي`) pour le sens général : il est **au cœur** de l'objet de la perception et **non hors** de lui — l'a priori est **porteur de contenu**, non une simple forme rationnelle conférant à la conscience un contenu étranger. |
+| 2 | `العيان المقولي` | 89-90 | Dans l'usage de **هوسرل**, c'est la perception de la chose **en tant qu'elle est présente elle-même à la conscience**. ⚠️ **Distinction explicite** : `والعيان عنده يختلف عن كانط` — il n'est **pas** un simple عيان sensible, mais un عيان **مقولي**, condition nécessaire à l'obtention du عيان sensible, de sorte que rien ne le précède. Et هوسرل tient l'**a priori** (`القبلي`) pour le sens général : il est **au cœur** de l'objet de la perception et **non hors** de lui — l'a priori est **porteur de contenu**, non une simple forme rationnelle que la conscience conférerait à un contenu étranger. |
 | 3 | `العالم` | 90 | Dans la phénoménologie, un **horizon ouvert** où l'homme est présent avec son corps et sa pensée, créateur et agissant ; notre relation à lui est faite de solidarité, d'implication et de **familiarité**. Et parfois le monde est présent à nos esprits par la présence du **symbole** et de la **signification**. |
 | 4 | `الآخر` | 90 | Dans le lexique phénoménologique, **nécessaire à la conscience de soi** : `فهو ليس عدوا للأنا ولا هو غريب عنه`. Citation imprimée, verbatim (600 dpi) : « `الآخر يولد منّى كما يولد الأخر الأول من قطعة من ضلع آدم` ». Dans la phénoménologie l'autre est un **sujet**, un homme, une culture, une civilisation, que l'on rencontre sur le plan de la **communication** (`التواصل`). |
 | 5 | `الجسد الخاص` | 90 | Le corps subjectif et vécu, dit **par opposition** au `الجسم` en tant qu'objet, puisqu'il se distingue par un ensemble de propriétés qui le rendent différent du reste des objets — au point qu'il **n'est plus un objet** mais le sujet lui-même, et le sens incarné dans le monde vécu. C'est par lui que nous pouvons éprouver le monde, le comprendre et lui conférer le sens, de sorte que le monde devient **un prolongement de mon corps**, jusqu'à pouvoir dire : « `من حسدي يبدأ العالم` ». |
-| 6 | `المنظورية` | 90 | La conception corporelle : elle **n'apporte pas la connaissance** mais l'ordre des significations que confère au monde l'expérience du corps vécu — elle est **expressivité** du corps. Elle dit aussi le tissu relationnel entre le corps et le monde, et entre le corps et les autres corps : tissu où s'enracine le sens que les corps se partagent, et sur les frontières de cette relation naît le sens. Le corps propre devient ainsi notre **demeure d'interprétation**, porteur d'intentions et de symboles ; il se prolonge **hors** de sa surface matérielle et rejoint les autres sujets incarnés, si bien qu'il devient **non pas un espace d'expression mais la source de tout espace et le mouvement même de l'expression**. |
+| 6 | `المنظورية` | 90 | La conception corporelle : elle **ne désigne pas la connaissance** mais l'ordre des significations que confère au monde l'expérience du corps vécu — elle est **expressivité** du corps. Elle dit aussi le tissu relationnel entre le corps et le monde, et entre le corps et les autres corps : tissu où s'enracine le sens que les corps se partagent, et sur les frontières de cette relation naît le sens. Le corps propre devient ainsi notre **demeure d'interprétation**, porteur d'intentions et de symboles ; il se prolonge **hors** de sa surface matérielle et rejoint les autres sujets incarnés, si bien qu'il devient **un espace expressif, et même la source de tous les espaces et le mouvement même de l'expression**. |
 
 ⚠️ **`من حسدي يبدأ العالم` (p.90)** — le manuel imprime `حسدي` (avec **ح**, sans point) là où le
 sens exige `جسدي` (avec **ج**, pointé), « mon corps ». **Témoin de contrôle sur la même image
@@ -4001,7 +4000,7 @@ nommément :
 
 | n° | Terme | Teneur |
 | :-- | :-- | :-- |
-| 1 | `الحرية` | L'état de l'être agissant qui sait ce qu'il veut et pourquoi il le veut, et qui n'agit que **selon ce que sa volonté a déterminé** — ce qui revient à dire que la liberté **se conjugue à l'autonomie de la volonté**. Elle s'imagine ainsi sur le modèle de l'existence individuelle déterminée, ou de l'état de l'individu `الذي لا يعيش عبودية ولا يخضع للضرورة غير ضرورة الحرية`. |
+| 1 | `الحرية` | L'état de l'être agissant qui sait ce qu'il veut et pourquoi il le veut, et qui n'agit que **selon ce que sa volonté a déterminé** — ce qui revient à dire que la liberté **se conjugue à l'autonomie de la volonté**. Elle renvoie ainsi à l'état de l'existence individuelle déterminée, ou à l'état de l'individu `الذي لا يعيش عبودية ولا يخضع للضرورة غير ضرورة الحرية`. |
 | 2 | `المسؤولية` | L'engagement de l'individu par l'acte volontaire de ce qu'il a voulu, et ce qui lui incombe selon la valeur et la nature de l'acte, et le fait d'**assumer** ce qui s'y attache en blâme ou en éloge. Elle exige donc la conscience qu'a l'homme de ses actes, l'assomption de leurs conséquences, et la **reconnaissance qu'ils émanent de lui et de ses décisions libres**. |
 | 3 | `الوضع` | Une situation ou une limite que la conscience découvre, dont **le retour en arrière est impossible** et qui **n'est pas justifiable** — à la différence des situations circonstancielles, sur lesquelles on peut avoir prise. La découverte du وضع est conditionnée par la **participation** à celui-ci ; le وضع désigne donc la **première limite** que le sujet vit et à laquelle il s'engage — à la fois enfermement et profondeur. |
 | 4 | `الإنسان` | L'axe autour duquel tourne la philosophie existentielle, dans son existence subjective, sociale et morale. C'est cet homme qui ne cesse de poser les questions sur le monde, Dieu, l'histoire, la connaissance, la mort — et **il les pose dans la mesure de sa relation à ces objets**. |
@@ -4068,8 +4067,8 @@ l'influence de la pensée religieuse — elle n'est pas dite absente de ce momen
 
 **Le sens de la discipline (p.94)** — mouvement reformulé : la philosophie de l'histoire s'entend
 d'abord comme **achèvement de l'évolution naturelle** — celle qui a commencé avec la nature et
-abouti à l'homme —, comme un parcours orienté **vers le meilleur**, l'essence de cette évolution
-étant regardée du côté de ce que l'homme a accompli dans la nature et de la singularité de chaque
+abouti à l'homme —, comme un parcours orienté **vers le meilleur**, l'homme
+étant regardé comme l'essence de cette évolution, selon ce qu'il a accompli dans la nature et selon la singularité de chaque
 peuple et de chaque civilisation. Les peuples, dans leur développement, **ne se séparent pas les
 uns des autres** : ils forment des maillons se complétant organiquement, et c'est dans leur
 plénitude et leur complémentarité que s'accomplit la **perfection de la nature humaine**.
@@ -4081,7 +4080,7 @@ plénitude et leur complémentarité que s'accomplit la **perfection de la natur
 
 Puis, reformulé : هيغل a **soumis** la nature, l'humanité et les événements à une logique qui
 représente le réel dans sa totalité. Il détermine l'histoire comme **`صيرورة وعي الروح`** ; tout
-ce qui est vrai est, dans l'autre, une manifestation de cet Esprit. La logique est l'expression de
+ce qui est vrai est, en fin de compte, une manifestation de cet Esprit. La logique est l'expression de
 son mouvement créateur, `حركة جدلية` à **trois moments** :
 `الإثبات` · `والنفي` · `ونفي النفي` — **3 moments, comptés, verbatim.**
 
@@ -4136,7 +4135,9 @@ philosophie de l'histoire qui **ne prend pas** ce mouvement et ce réel pour obj
 « `قارة التاريخ وشكّل بذلك حدثا نظريا وسياسيا لا مثيل له في التاريخ الإنساني` » (**ألتوسير**) —
 ce que **ماركس** a ouvert par ce geste, en introduisant les concepts nouveaux de
 `القوى المنتجة` · `علاقات الإنتاج` · `أنماط الإنتاج` · `صراع الطبقات` ·
-`البنية التحتية والبنية الفوقية`. **5 concepts, comptés.**
+`البنية التحتية والبنية الفوقية`. **5 concepts, comptés.** Ce qui lui permet d'affirmer que
+l'histoire est la science par excellence de l'homme : il n'y a pas de nature humaine, mais un
+ensemble de rapports sociaux, et l'histoire est le parcours où l'homme se crée lui-même.
 
 **Les cinq étapes de l'histoire selon ماركس (p.95)** — verbatim, **5 étapes comptées** :
 
@@ -4165,7 +4166,7 @@ qualifie la démarche.
 ⚠️ **Composition irrégulière des trois parenthèses** : `Lefebvre` **précède** ses dates, `Bloch`
 les **suit**, `Braudel` les **précède**. Trois ordres pour trois notices consécutives.
 
-**`فلسفة التاريخ في التراث العربي`** (p.96) — sous-titre imprimé en **calligraphie rose**, sans
+**`فلسفة التاريخ في التراث العربي`** (p.96) — sous-titre imprimé en **calligraphie noire**, sans
 numéro ni puce, à l'intérieur du سياق 4.
 
 > يرتبط الحديث عن التاريخ في الفكر العربي **بابن خلدون** (1332 – 1406) من خلال كتابه
@@ -4237,7 +4238,7 @@ numéro.
 | 1 | `التاريخ` | La connaissance des états divers et successifs dans lesquels se trouvaient, dans le passé, des objets de connaissance — que cet objet soit un peuple, une institution, une espèce vivante, une science… |
 | 2 | `التاريخية` | Caractère de tout ce qui est historique, **distinct du légendaire et de l'imaginaire** ; c'est aussi, d'un autre côté, le propre de l'homme qui vit l'histoire et en prend conscience **en tant qu'il est un être historique**. |
 | 3 | `الحركة` | Le changement qui a lieu dans le monde — `إذ لا توجد مادة دون حركة`. |
-| 4 | `الجدلية` | **Hégéliennement**, le mouvement de la pensée qui pose la question, la nie, puis dépasse l'affirmation et la négation vers une **synthèse** qui les rassemble et les excède. **Marxiennement**, elle privilégie la **lutte** qui gouverne le réel matériel (`الجدلية المادية`). ⚠️ Deux acceptions **explicitement opposées** dans la même entrée. |
+| 4 | `الجدلية` | **Hégéliennement**, le mouvement de la pensée qui pose la question, la nie, puis dépasse l'affirmation et la négation vers une **synthèse** qui les rassemble et les excède. **Marxiennement**, elle renvoie à la **lutte** qui gouverne le réel matériel (`الجدلية المادية`). ⚠️ Deux acceptions **explicitement opposées** dans la même entrée. |
 | 5 | `الصيرورة` | Le passage de la chose d'un état à un autre, ou d'un temps à un autre. |
 
 **`* تنبيهات`** (p.97) — **2 avertissements en puce `■`**, comptés :
@@ -4280,15 +4281,15 @@ bâtiment ancien. **Ni légende, ni attribution.**
 
 ---
 
-###### § 1.1.3.3 — بحث وتحقيق : مدرسة الظنّة / L'école du soupçon — p.98-99
+###### § 1.1.3.3 — بحث وتحقيق : مدرسة الظّنة / L'école du soupçon — p.98-99
 
 **En-tête (p.98)** — deux titres calligraphiés :
 `نافذة دعائم التفكير في المسألة` (bandeau de la نافذة, filet grenat) puis **`بحث وتحقيق`**
 (titre de la sous-section, en calligraphie).
 
-⚠️ **Le titre imprimé est `مدرسة الظنّة`, pas `فلاسفة الظنّة`** que donne la consigne de tranche.
-Cartouche vert pâle, terme arabe à droite et équivalent français à gauche :
-**`مدرسة الظنّة`** / **`L'école du soupçon`**, suivi d'un **point d'interrogation rouge** dans le
+⚠️ **Le titre imprimé est `مدرسة الظّنة`, pas `فلاسفة الظنّة`** que donne la consigne de tranche.
+Cartouche vert pâle, terme arabe à gauche et équivalent français à droite :
+**`مدرسة الظّنة`** / **`L'école du soupçon`**, suivi d'un **point d'interrogation rouge** dans le
 coin gauche du cartouche. Le titre `فلاسفة الظنّة` n'apparaît **nulle part** dans p.98-99 ; en
 revanche le bandeau gris de la p.99 porte, lui, **`فلاسفة الظنّة`** — les **deux** formes sont
 donc imprimées, à une page d'écart.
@@ -4308,9 +4309,9 @@ de couleur.
   existentielle**, dans le contexte du renouvellement des **études hégéliennes** et des recherches
   **à orientation linguistique** — car il ne s'agit pas de toucher à tel ou tel thème de la
   réflexion philosophique et d'y revoir la vue, mais bien de viser **le projet philosophique tout
-  entier**. Le philosophe contemporain n'est loin **ni de فرويد ni de نيتشه ni de ماركس** : il a
+  entier**. Le philosophe contemporain **rencontre فرويد, non loin de نيتشه ni de ماركس** : il a
   devant lui **trois pôles de la ظنّة**, trois démasqueurs. Un problème neuf naît alors — celui
-  de la **fausseté de la conscience**, et de ce qu'est la fausseté de la conscience.
+  de la **fausseté de la conscience**, et celui de **la conscience en tant que fausseté**.
   Citation courte, attribuée : « `فيقف ثلاثتهم أمامه أقطاب الظنّة وكاشفي الأقنعة` »
   (بول ريكور, p.98).
   ⚠️ **Mots surlignés en bleu dans le سند** (le manuel les met en évidence) :
@@ -4331,12 +4332,12 @@ de couleur.
   6. `أفكّر في " راهنيّة المشكل " وأحدّد " الرهان " من معالجته.`
   7. `هل يمثّل المشكل الفلسفي المطروح جزءا من اهتماماتي؟ لماذا؟`
 
-  ⚠️ La 7ᵉ est numérotée **`7.`** (point) là où les six premières le sont **`1–` … `6 –`**
+  ⚠️ La 7ᵉ est numérotée **`7_`** (tiret bas) là où les six premières le sont **`1–` … `6 –`**
   (tiret). Et les tâches 4, 5 et 6 portent une **espace avant le tiret** (`4 –`, `5 –`, `6 –`),
   les tâches 1, 2, 3 non.
 
 - **Bandeau `معينات` (p.98, bas)** — trois cases blanches, chacune précédée d'une étiquette
-  verticale verte (`مصادر` / `مراجع` / `أنترنات`, lues de haut en bas). **Verbatim** :
+  verticale verte (`مصادر` / `مراجع` / `عناوين`, lues de haut en bas). **Verbatim** :
   1. `أستأنس بالنوافذ السابقة وأضبط قائمة المصادر :`
   2. `أستأنس بالنوافذ السابقة وأضبط قائمة المراجع:`
   3. `أجمع بعض المعلومات من العناوين المذكورة في النوافذ السابقة:`
@@ -4345,17 +4346,17 @@ de couleur.
 
 **`ثانيّا` (p.99)** :
 
-- **`1– أقرأ النصّوص التالية بتأنّ وأتثبّت في معانيها`** — **trois سندات** encadrés bleus, en trois
+- **`1– أقرأ النصّوص التّالية بتأنّ وأتثبّت في معانيها`** — **trois سندات** encadrés bleus, en trois
   colonnes, chacun surmonté du nom de son auteur **en bleu** et portant, en bas de cadre, un
   **portrait photographique noir et blanc non légendé**. De droite à gauche : **ماركس** ·
-  **نيتشه** · **فرويد**. Les trois cadres sont reliés par une **flèche rouge** descendant vers un
+  **نيتشه** · **فرويد**. Les trois cadres sont reliés par **trois flèches rouges**, une par cadre, montant du
   bandeau gris commun portant **`فلاسفة الظنّة`**.
   ⚠️ **Aucun des trois سندات ne porte de référence bibliographique** — ni ouvrage, ni traducteur,
   ni page. C'est la seule série de سندات de la tranche dans ce cas.
 
   | Auteur | Thèse (reformulée, R-2) |
   | :-- | :-- |
-  | **ماركس** | Dans la vie ordinaire, n'importe quel boutiquier sait parfaitement distinguer entre ce que **chacun prétend être** et ce qu'il est **effectivement** ; mais notre histoire, elle, **n'est pas encore parvenue** à cette connaissance courante. Chaque époque croit à la véracité de ce qu'elle dit d'elle-même, et aux **illusions qu'elle tisse à son propre sujet**. |
+  | **ماركس** | Dans la vie ordinaire, n'importe quel boutiquier sait parfaitement distinguer entre ce que **chacun prétend être** et ce qu'il est **effectivement** ; mais notre histoire, elle, **n'est pas encore parvenue** à cette connaissance courante. Pour chaque époque, **l'histoire** croit à la véracité de ce que cette époque dit d'elle-même, et aux **illusions qu'elle tisse à son propre sujet**. |
   | **نيتشه** | Interroger directement le sujet sur lui-même et sur les **ombres** que la pensée saisit d'elle-même, c'est une entreprise **pleine de périls** : il peut être utile et important, pour l'activité du sujet, qu'il **produise de soi une interprétation fausse**. |
   | **فرويد** | Notre expérience quotidienne la plus personnelle nous met devant des idées qui nous viennent **sans que nous en connaissions la source**, et devant le résultat d'une pensée dont les mécanismes de production nous **restent cachés**. Tous ces actes conscients demeurent **incohérents et incompréhensibles** si nous nous obstinons à prétendre que c'est **par la conscience** que se perçoit tout ce qui se passe en nous en fait de faits psychiques. |
 
@@ -4403,8 +4404,8 @@ sur fond noir. **Ni légende, ni attribution.**
 **`هيدغر`**, à côté d'un **portrait photographique** de l'auteur. Aucune référence
 bibliographique imprimée : ni ouvrage, ni traducteur, ni page. **R-2 : non recopié.**
 
-> **Thèse reformulée** : même quand la langue impose des **noms** à tout ce qui se répand dans
-> l'être, il faut encore trouver **un seul mot** — car l'être se dit en tout lieu, à chaque
+> **Thèse reformulée** : **pour que** la langue puisse donner des **noms** à tout ce qui se répand dans
+> l'être, il faut trouver **un mot unique** — car l'être **parle** en tout lieu, à chaque
 > instant, et à travers toute langue. Et la difficulté **n'est pas** de trouver dans l'esprit le
 > mot qui s'accorde à l'être : elle est de **tenir ce mot dans la discipline d'une pensée
 > véritable**.
@@ -4458,7 +4459,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   > – إبراز الطابع الإجرائي للمفهوم على اعتبار أن دلالته تسمح بحلّ مشكل ما.
 - **`التمشّيات:`** (p.102, cartouche ocre, quatre cases blanches) — **4 étapes, comptées**,
   verbatim :
-  1. `أستحضر دلالة شائعة للجسّد.`
+  1. `أستحضر دلالة شائعة للجسد.`
   2. `أبحث عن بعض المؤشّرات وأبيّن بها هشاشة هذه الدلالة.`
   3. `أختار مرجعيّة نظريّة وأحدّد من خلالها دلالة الجسد الخاص. أراعي في ذلك التوافق مع المؤشرات التي أثرتها في التمشّي الثاني.`
   4. `أبيّن إجرائيّة هذه الدلالة من خلال بيان ما تستطيعه لمعالجة مشكل ما.`
@@ -4476,7 +4477,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   négation qui distingue la مماثلة d'une simple comparaison.
 - **`السند`** — **extrait de ديكارت**, **R-2 : non recopié**. Référence imprimée, verbatim, en
   bas du cadre : **`ديكارت انفعالات النفس`** — sans traducteur, sans éditeur, sans page.
-  **Thèse reformulée** : la mort **ne survient pas** par une défaillance de l'âme, mais **seulement**
+  **Thèse reformulée** : la mort **ne survient jamais** par une défaillance de l'âme, mais **seulement**
   par la corruption de l'une des parties principales du corps. Il faut donc admettre que le corps
   d'un homme **vivant** diffère de celui d'un homme **mort** comme une horloge, ou toute autre
   machine automatique, diffère d'elle-même quand elle est montée et qu'elle contient en soi le
@@ -4484,7 +4485,7 @@ ocre, encadré d'explication) → puis, selon l'exercice, `السند` + `الم
   fonctionnement — et cette même horloge, ou cette même machine, quand elle **se brise** et que
   son principe de mouvement s'arrête.
 
-  ⚠️ **Négation à conserver absolument** : `لنعتبر بأنّ الموت لا يأتي بسبب هفوة من النفس، ولكن
+  ⚠️ **Négation à conserver absolument** : `لنعتبر بأنّ الموت لا يأتي إطلاقا بسبب هفوة من النفس، ولكن
   فقط بسبب فساد أحد الأجزاء الرئيسيّة للجسم`. C'est **l'inverse** de la thèse populaire ; la
   perdre détruit l'argument que l'exercice demande d'évaluer.
 - **`المهام:`**, verbatim :
@@ -4521,9 +4522,9 @@ d'un filet grenat : **`نافذة`** / **`نص مطوّل`**.
 1. Haut de page, cadre noir : détail d'une **peinture** — deux mains tournant la page d'un
    **livre enluminé** ouvert, manche rouge et or, sur fond de tenture rouge. **Ni légende, ni
    attribution.**
-2. Colonne de droite, cadre noir : reproduction d'une **couverture de livre** portant, imprimé sur
+2. En bas à gauche, cadre noir : reproduction d'une **couverture de livre** portant, imprimé sur
    la couverture elle-même, `DESCARTES` / `méditations métaphysiques` / `GF-Flammarion`, avec un
-   détail de peinture (personnage vu de dos, tenant des jetons). **Deux légendes imprimées**,
+   détail de peinture (personnage vu de dos, tenant des cartes à jouer). **Deux légendes imprimées**,
    chacune précédée d'un triangle :
    - `▲ التأملات الميتافيزيقية`
    - `► ديكارت ( 1596 – 1650 )` puis, sur la ligne suivante, **`René DESCARTES`**
@@ -4750,34 +4751,37 @@ repères *de lecture* proprement dits sont au nombre de **25**.
     **sentir** — lequel, ainsi entendu, **n'est rien d'autre que penser**.
     ⚠️ **Point cardinal du repère R20** : `الإحساس ليس شيئا آخر غير التفكير` — la sensation est
     reconduite à la **pensée**, non au corps.
-17. **`في إثبات أن معرفة النفس أيسر من معرفة الجسم` (l.154-157)** — l'esprit se plaît à s'égarer et
+17. **`في إثبات أن معرفة النفس أيسر من معرفة الجسم` (l.143-157)** — il me semble pourtant encore
+    que les choses corporelles, que les sens éprouvent, sont connues bien plus distinctement que
+    cette partie de moi qui ne tombe pas sous l'imagination ; il serait pourtant étrange de mieux
+    connaître des choses douteuses et étrangères à moi que ma propre nature. L'esprit se plaît à s'égarer et
     ne souffre pas d'être tenu dans les bornes du vrai ; qu'on lui lâche donc la bride une fois
     encore, quitte à la reprendre **au moment opportun** : il sera alors plus facile à conduire.
 18. **`حجة بالخلف : قطعة الشمع` (l.158-205)** — prenons le **morceau de cire** tout juste tiré de
     la ruche : il garde le goût du miel, l'odeur des fleurs, sa couleur, sa figure, sa grandeur ;
     il est dur, froid, maniable, et rend un son si on le frappe. Approchons-le du feu : la saveur
     s'évanouit, l'odeur s'exhale, la couleur change, la figure se perd, la grandeur augmente, il
-    devient liquide et brûlant, on ne peut plus le toucher, et il ne rend plus de son. **La même
+    devient liquide et brûlant, il devient presque difficile à toucher, et il ne rend plus de son. **La même
     cire demeure-t-elle après tous ces changements ? Il faut avouer qu'elle demeure** — et
     personne n'en peut douter. Ce que nous connaissions donc en elle avec tant de distinction
     n'était **rien de ce que les sens y avaient remarqué**, puisque tout cela a changé et que la
     cire, elle, demeure. Reste seulement quelque chose d'**étendu, flexible et muable** ; or je ne
     puis parcourir par l'imagination l'infinité des changements dont elle est capable — donc ma
     conception de la cire **n'est pas le fruit de la faculté d'imaginer**. Et l'étendue elle-même
-    n'est pas connue autrement. Il faut donc admettre que **je ne saurais concevoir par
+    n'est-elle pas inconnue, elle aussi, puisqu'elle augmente quand la cire fond et s'échauffe ? Il faut donc admettre que **je ne saurais concevoir par
     l'imagination ce qu'est cette cire, et que seul mon esprit la conçoit**. Cette perception
     n'est **ni une vision, ni un attouchement, ni une imagination** : elle est **une inspection de
     l'esprit** (`لمحة من لمحات الذهن`), qui peut être imparfaite et confuse, ou claire et
     distincte, selon le degré d'attention porté aux éléments qui la composent.
     Citation courte, attribuée : « `الإدراك لمحة من لمحات الذهن` » (repère marginal, p.109-110).
 19. **`اللغة الجارية تكاد تخدعني` (l.206-219)** — les mots ordinaires trompent : nous disons
-    « **voir** » la cire, et non « **juger** » qu'elle est là. De la fenêtre, j'aperçois des hommes
+    « **voir** » la cire, et non « **juger** » que c'est bien elle, parce qu'elle en a la couleur et la figure. De la fenêtre, j'aperçois des hommes
     passer dans la rue et je dis que je **les vois** ; or je n'aperçois que des chapeaux et des
     manteaux, sous lesquels pourraient se cacher des automates. Je juge donc que ce sont des
     hommes : **ce que je croyais voir de mes yeux, je le comprends par la seule puissance de
     juger qui est en mon esprit.**
 20. **`الارتقاء عن المعرفة العامية` (l.220-232)** — qui veut s'élever au-dessus du savoir commun
-    doit se garder des tournures du langage courant, qui prêtent au doute. Ma conception première
+    doit se garder de chercher des occasions de douter dans les tournures du langage courant. Ma conception première
     de la cire, quand je croyais la connaître par les sens externes ou par le sens commun
     (c'est-à-dire par l'imagination), était-elle plus évidente que celle que j'en ai maintenant,
     après un examen plus soigneux ? Il serait **ridicule** d'en douter : qu'y avait-il de distinct
@@ -4786,7 +4790,9 @@ repères *de lecture* proprement dits sont au nombre de **25**.
     même si mon jugement peut encore errer — je ne puis la concevoir ainsi **sans un esprit
     humain**.
 21. **`إقرار أن معرفة الأنا أيسر` (l.233-247)** — que dire enfin de cet esprit, c'est-à-dire de
-    moi-même ? Si le jugement que la cire existe conclut à mon existence, alors la connaissance
+    moi-même ? Il se peut que ce que je vois ne soit pas de la cire, et même que je n'aie pas d'yeux ;
+    mais il est impossible que moi, **qui pense**, je ne sois rien quand je vois ou crois voir. Si le
+    jugement que la cire existe conclut à mon existence, alors la connaissance
     que j'ai de moi est **plus distincte encore**, puisque toute raison de conclure à l'existence
     de la cire conclut **a fortiori** à la mienne — et il en irait de même de toute autre cause.
 22. **`معرفة العالم متوقفة على معرفة الأنا` (l.248-257)** — ce qui vaut pour la cire vaut pour
@@ -4816,9 +4822,9 @@ attribution.** Elle est placée juste avant le passage du morceau de cire.
 
 ##### § نافذة 1.1.6 — مختصرات — p.113-114
 
-**Titre (p.113)** : **`مختصرات`** en calligraphie, dans un cadre blanc à filet noir, posé sur deux
-rectangles superposés — l'un **vert pâle**, l'autre **noir** — et flanqué à droite d'un rectangle
-**vert pâle à filet rouge**.
+**Titre (p.113)** : **`مختصرات`** en calligraphie, dans un cadre blanc à filet noir, posé à gauche
+sur un rectangle **vert pâle à filet rouge**, et flanqué à droite de deux rectangles superposés —
+l'un **vert pâle**, l'autre **noir**.
 
 **Image (p.113, haut à gauche, cadre à filet rouge)** : photographie d'une **plume d'oie** noire
 posée sur des feuillets manuscrits anciens, en camaïeu d'or. **Ni légende, ni attribution.**
@@ -4851,14 +4857,14 @@ sa moitié inférieure est **blanche**. Constaté sur la page, pas déduit.
 lire l'inconscient comme une négation de la liberté.
 ⚠️ **Le مختصر 11 est un encadré de clôture** du مبحث entier : il ne résume aucune notion
 particulière et se termine sur un **paradoxe**, `العمق ليس سوى سرّا سطحيا جدا`.
-⚠️ **Le مختصر 1 est le seul rédigé au présent d'ouverture** (`ما كانت تخامرني قبل اليوم`) ; les
-dix autres commencent tous par un **verbe de bilan à la 1ʳᵉ personne du passé** :
-`تبينت` (×3) · `تمكنت` · `أدركت` (×3) · `عرفت` · `انتهيت` · (et le 11ᵉ, `تلك هي`).
+⚠️ **Le مختصر 1 s'ouvre sur des questions** (`ما الإنسان؟ من أكون؟ من أنا؟`) ; huit autres commencent
+par un **verbe de bilan à la 1ʳᵉ personne du passé** : `تبينت` (×2) · `تمكنت` · `أدركت` (×3) ·
+`عرفت` · `انتهيت` ; le 5ᵉ s'ouvre sur `بما أن`, le 11ᵉ sur `تلك هي`.
 
 **Termes mis en gras par le manuel dans les مختصرات** — relevés :
 p.113 : `إنيتي` · `بالغيريّة` · `الوعي` · `الجسد` · `جسد خاص` · `التاريخ` · `الفعل الاجتماعي` ·
 `الذاتية` · `المعنى` — **9**.
-p.114 : `اللاوعي` · `مهمة` · `الغيرية` (×2) — **4 occurrences, 3 termes**.
+p.114 : `اللاوعي` · `مهمة` · `إنّيته` · `الغيرية` (×2) — **5 occurrences, 4 termes**.
 
 
 ---
@@ -4925,8 +4931,8 @@ p.114 : `اللاوعي` · `مهمة` · `الغيرية` (×2) — **4 occurre
    pour un doublon était le crénage très lâche de la ligne justifiée, qui écarte `ما` de `يريد`
    d'une largeur de mot. **Aucune répétition n'est imprimée.**
 2. **`لييتنز` (p.78) — faux témoin.** Lu ainsi à 150 dpi, ce qui aurait créé une quatrième graphie
-   de Leibniz. À 600 dpi les lettres sont nettes : **`لييبنتز`**, identique aux occurrences de la
-   p.80 et de la p.82. **Une seule graphie dans toute la sous-section.**
+   de Leibniz. À l'agrandissement les lettres sont nettes : **`ليبنتز`**. **Deux graphies dans la
+   sous-section** : `ليبنتز` (p.78, p.80) et `ليبنيتز` (p.79, p.80, p.82).
 3. **Encadré `مفاهيم` de la p.80 — répartition inversée.** À 150 dpi `الدهر` et `الثبات` semblent
    tomber dans le cadre `مجاورة`, parce que les deux cadres blancs sont **emboîtés en escalier**
    et que chaque liste est composée **en zigzag sur deux colonnes internes**. À 600 dpi la
@@ -4955,7 +4961,7 @@ imprimés sont des références : `ج3 ص 32` (p.76) et `ص 61` (p.76).
 - **Dilthey — 2 formes** : `ولهايم دلتاي` (p.76, col. gauche, en gras) · **`ديلتاي`** (p.78, bloc
   `قيل في التأويل`). Vérifié à 600 dpi : le ي après le د est **présent** p.78, **absent** p.76.
 - **Ricœur — 2 formes** : `بول ريكور` (p.76) · `ريكور` (p.78).
-- **Leibniz — 1 seule forme** : `لييبنتز` (p.78, p.80 ×2, p.82). Aucune variante.
+- **Leibniz — 2 formes** : `ليبنتز` (p.78, p.80) · `ليبنيتز` (p.79, p.80, p.82).
 - **Bergson — 1 forme** : `برغسون` (p.79 ×2, p.80 ×3).
 - **Cités sans aucune graphie latine** : `فوكو` · `ماركس` · `نيتشه` · `فرويد` · `هيدغر` ·
   `سارتر` · `هيغل` · `سبينوزا` · `برانشفيك` · `نيوتن وكلارك` · `كانط` · `أرسطو` · `ديكارت` ·
@@ -5110,10 +5116,10 @@ phénoménologie en France (p.88) et l'année de la 1ʳᵉ édition de Levinas (
   `Phychanalyse existentielle`, `Sartre`, `Libre projet`, `Choix originel`, `Personne`,
   `Freudo-marxisme`, `Marcus`, `Reich` (p.86) · `Phénoménologie`, `Lambert`, `Kant`, `Hegel`,
   `Husserl` (p.87). **Aucune** dans p.88, p.89 et p.90.
-- **Termes translittérés relevés tels quels** : `الليبيدو` · `الإيروس` · `تاناتوس` ·
+- **Termes translittérés relevés tels quels** : `الليبيدو` · `الإيروس` · `تناتوس` ·
   `العصاب` / `الذهان` / `هيستيرية` · `الفينومينولوجيا` / `فينومينولوجيات` / `فينومينولوجيين` ·
   `ترنسندنتالي` / `الترنسندنتالي` · `الظاهراتية` · `فينومو` / `لوغوس` · `الكوجيطو` ·
-  `الإيتيقا` · `بيناذاتية` · `الميتافيزيقا` · `قاليمار` (Gallimard) · `الهذا` (dans
+  `الإيتيقا` · `بينذاتية` · `الميتافيزيقا` · `قاليمار` (Gallimard) · `الهذا` (dans
   `الأنا والهذا`, titre de Freud).
 
 **Incertitudes (p.83-90)**
@@ -5217,8 +5223,8 @@ telle qu'elle s'affiche ; l'étalon impose que le nombre **logiquement premier s
 | p.96, ابن خلدون | `(1406 - 1332` | `1332 – 1406` | **ordre correct** |
 | p.92, article d'encyclopédie | `(1510 - 1509` | `ص 1509 – 1510` | **pagination, pas un intervalle de dates** |
 
-**Aucun intervalle retourné dans p.91-97 — ni dans toute la tranche p.75-97.** Sur les **18**
-intervalles de dates que porte la sous-section 1.1.3.2, **18 sont dans le bon ordre logique**.
+**Aucun intervalle retourné dans p.91-97 — ni dans toute la tranche p.75-97.** Sur les **17**
+intervalles de dates que porte la sous-section 1.1.3.2, **17 sont dans le bon ordre logique**.
 Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page de la
 `المقدمة`, p.96). L'étalon bidi établi au مبحث voisin (`(1908—1961)` rendu `1961—1908`) est
 **confirmé neuf fois de plus** ici.
@@ -5313,7 +5319,7 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
     شدّة posée sur le **ه** (l'orthographe attendue la met sur le **م** final, `المهامّ`),
     `التالية` **sans**. Les deux formes sont fautives, et symétriquement.
 34. **p.98 — numérotation des مهامّ irrégulière** : `1–`, `2–`, `3–` sans espace ; `4 –`, `5 –`,
-    `6 –` avec une espace avant le tiret ; la septième porte un **point** : `7.`.
+    `6 –` avec une espace avant le tiret ; la septième porte un **tiret bas** : `7_`.
 35. **p.100 — `كيفيات`** : le titre calligraphié de la نافذة est composé **sans شدّة** sur le ي.
 36. **p.104 vs p.105/112 — deux graphies du titre de l'œuvre** : `التأملات الميتافيزيقية` (légende
     p.104, **sans شدّة**) contre `التأملات الميتافيزيقيّة` (titre p.105 et référence p.112,
@@ -5343,7 +5349,7 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
 **Fausses pistes écartées (p.98-114)**
 
 13. **`فلاسفة الظنّة` cru absent — le piège exact que la consigne signale.** La consigne de tranche
-    annonce `بحث وتحقيق : فلاسفة الظنّة` ; le cartouche de la p.98 imprime `مدرسة الظنّة` /
+    annonce `بحث وتحقيق : فلاسفة الظنّة` ; le cartouche de la p.98 imprime `مدرسة الظّنة` /
     `L'école du soupçon`. J'ai failli écrire que le titre annoncé « n'existe pas ». **Il existe** :
     c'est le bandeau gris de la **p.99**, sous les trois portraits. Les **deux** formes sont
     imprimées, à une page d'écart. Constat correct : « `فلاسفة الظنّة` est absent **de la p.98** »,
@@ -5351,9 +5357,8 @@ Dates **isolées** : `1983`, `1952`, `1964` (bibliographie p.93) · `582` (page 
     ⚠️ **Seconde fausse piste, logée dans la première.** J'ai d'abord transcrit les deux titres
     `الظّنّة` (deux شدّة), puis cru voir la شدّة se **déplacer** de l'un à l'autre. Les deux
     lectures étaient fausses. Agrandissement 600 dpi recadré sur le seul mot, sur **chacune** des
-    deux pages : le ظ ne porte que **son propre point diacritique**, et **une unique شدّة est
-    posée sur le ن** — `الظنّة`, **identique** aux deux pages. La seule différence réelle entre les
-    deux titres est donc `مدرسة` contre `فلاسفة`. Le premier recadrage, trop à gauche, avait attrapé
+    deux pages : une unique شدّة par titre, posée sur le **ظ** p.98 (`مدرسة الظّنة`) et sur le
+    **ن** p.99 (`فلاسفة الظنّة`). Les deux titres diffèrent donc aussi par la place de la شدّة. Le premier recadrage, trop à gauche, avait attrapé
     `مدرسة` au lieu de `الظنّة` : **une vérification qui vise à côté du mot ne vérifie rien.**
 14. **Quatre repères comptés p.109 au lieu de trois.** Le troisième bloc marginal se termine par
     un retour à la ligne suivi de `الإدراك لمحة من لمحات الذهن`, ce qui, à 150 dpi, ressemble à un
@@ -5398,8 +5403,8 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 - **Graphies latines de p.98-114 — 6 en tout** : `L'école du soupçon` et
   `P.Ricoeur - Le conflit des interprétations` (p.98) ; `DESCARTES`, `méditations métaphysiques`,
   `GF-Flammarion` (reproduits sur la couverture) et `René DESCARTES` (p.104). **Les p.99, 100,
-  101, 102, 103 et 105 à 114 n'en portent aucune** — neuf pages consécutives sans un seul
-  caractère latin.
+  101, 102, 103 et 105 à 114 n'en portent aucune** — dix pages consécutives (105 à 114) sans un
+  seul caractère latin.
 - **Termes translittérés relevés tels quels** : `الظنّة` / `الظنّة` / `التظنّن` / `تظنن` ·
   `الفينومينولوجيا` (p.98) · `الميتافيزيقيّة` · `أنطولوجي` (p.113) · `الكينونة` · `الإنية` /
   `إنيتي` / `أنيتي` / `إنّيته` · `الغيريّة` / `الغيرية` · `اللاّ أنا` (p.114).
@@ -5424,8 +5429,8 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 - **`(مع مراجعة لجنة التأليف)` (p.112)** : le manuel indique que la commission de rédaction a
   **révisé** la traduction d'عثمان أمين. Le texte imprimé n'est donc pas identiquement celui de
   l'édition citée ; **je ne peux pas dire ce qui a été modifié**, et je ne le suppose pas.
-- **Titre de la sous-section 1.1.3.3** : deux titres sont imprimés (`مدرسة الظنّة` p.98,
-  `فلاسفة الظنّة` p.99). J'ai retenu **`مدرسة الظنّة`** en tête de section parce qu'il est dans le
+- **Titre de la sous-section 1.1.3.3** : deux titres sont imprimés (`مدرسة الظّنة` p.98,
+  `فلاسفة الظنّة` p.99). J'ai retenu **`مدرسة الظّنة`** en tête de section parce qu'il est dans le
   **cartouche de titre**, et signalé l'autre. Ce choix est **le mien**, il n'est pas dicté par le
   manuel.
 
@@ -5446,14 +5451,14 @@ trois ou quatre chiffres hors des numéros de page et des numéros de ligne. Seu
 **Frontières réelles contre frontières annoncées** — quatre écarts constatés :
 1. Le سياق `التحليل النفسي` court jusqu'au **haut de la p.87** (annoncé p.83-86), et
    `الفينومينولوجيا` s'ouvre **au milieu** de la p.87.
-2. Le titre de la `1.1.3.3` est **`مدرسة الظنّة`** (p.98) et **`فلاسفة الظنّة`** (p.99), non l'un
+2. Le titre de la `1.1.3.3` est **`مدرسة الظّنة`** (p.98) et **`فلاسفة الظنّة`** (p.99), non l'un
    seulement.
 3. La `1.1.6 مختصرات` occupe **deux** pages, p.113 **et** p.114, non une seule.
 4. La p.114 **ne commence pas** le مبحث 1.2 : elle **achève** le مبحث 1.1.
 
-**Étalon bidi — bilan sur la tranche entière.** **21 intervalles de dates** ont été relevés dans
-p.75-114 (0 en p.75-82, 8 en p.83-90, 9 en p.91-97 dont un qui était une pagination, 2 en
-p.104-105, plus 2 paginations en p.92 et p.112). **Tous les 21 sont dans le bon ordre logique** ;
+**Étalon bidi — bilan sur la tranche entière.** **19 intervalles de dates** ont été relevés dans
+p.75-114 (0 en p.75-82, 8 en p.83-90, 9 en p.91-97, 2 en p.104-105), plus 2 paginations en p.92
+et p.112. **Tous les 19 sont dans le bon ordre logique** ;
 **aucun `[sic]` n'a été posé**. La méthode qui a permis de trancher sans jamais se fier à l'œil :
 `pdftotext -layout` sur la page isolée, dont la couche-texte est en **ordre visuel** et donne donc
 directement la séquence telle qu'elle s'affiche de gauche à droite — sur quoi l'étalon
@@ -16461,7 +16466,7 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
 | 2   | `02-khususiyya-kawniyya`        | المحور 1 — الخصوصيّة والكونيّة                  | `210402` · p.115–214        |
 | 3   | `03-ilm-haqiqa-namdhaja`        | المحور 2 — العلم بين الحقيقة والنمذجة           | `210402` · p.215–270        |
 | 4   | `04-dawla-siyada-muwatana`      | المحور 3 — الدّولة : السّيادة والمواطنة         | `210402` · p.271–346        |
-| 5   | `05-akhlaq-khayr-saada`         | المحور 3 — الأخلاق : الخير والسّعادة            | `210402` · p.347–402        |
+| 5   | `05-akhlaq-khayr-saada`         | المحور 3 — الأخلاق : الخير والسّعادة            | `210402` · p.347–403        |
 
 > Le manifeste est **répliqué à l'identique dans les cinq `manifest/bac-*.json`** (un par section
 > desservie) : c'est le même manuel, le même programme, les mêmes 5 chapitres. Le contenu est
@@ -16481,31 +16486,10 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
 
 ## 6. Incertitudes / à revérifier
 
-- ⚠️ **PROFONDEUR RÉELLE — `mixte` : ossature partout, génération sur TROIS chapitres sur cinq.**
-  - **L'ossature** — la page de titre et son verso (p.1–2), le التقديم (p.3), la خارطة الكتاب
-    (p.4–5), l'ouverture du محور 1 (p.6) et le **فهرس intégral** (p.404–408). Le §2 et le §4 en
-    dérivent : ils donnent le **scope, la structure et les plages de pages** exacts, ainsi que
-    l'inventaire nominatif des **113 سندات** (auteur + titre + page).
-  - **Le مبحث 2 « العلم بين الحقيقة والنمذجة » (p.215–270) à PROFONDEUR DE GÉNÉRATION**, intégral :
-    les deux organigrammes officiels, la نافذة مدخل complète, les **16 سندات** décrits un par un
-    (تمهيد verbatim, référence bibliographique imprimée, thèse reformulée, هوامش, notice d'auteur,
-    مهامّ verbatim), les **تحديدات** الواقع et البراديغم avec leur gabarit لغة/اصطلاحا/فلسفيا et
-    **leurs distinctions explicites**, les **سياقات فكريّة** (السييارنيطيقا, الإبستيمولوجيا
-    البنائيّة), les 4 exercices de **كيفيّات التفكير** avec leurs encadrés توضيح, le **نصّ مطوّل**
-    de بوبير restitué par ses 15 repères marginaux (texte non recopié — R-2) et les 6 encadrés de
-    **مختصرات** verbatim.
-  - **Le محور 3 en entier (p.271–402) à PROFONDEUR DE GÉNÉRATION**, transcrit du 2026-08-04 au
-    2026-08-23 : le **مبحث 3.1 الدّولة — السّيادة والمواطنة** (78 p., 22 سندات) et le
-    **مبحث 3.2 الأخلاق — الخير والسّعادة** (44 p., 18 سندات), avec leur apparat complet et les
-    **نصوص مطوّلة** de سبينوزا et نيتشه (non recopiés — R-2). R-7 faite le **2026-08-23**.
-
-    ⇒ **`chapitresGeneration: ["03-ilm-haqiqa-namdhaja", "04-dawla-siyada-muwatana",
-    "05-akhlaq-khayr-saada"]`** — **trois** chapitres générables (R-5 lu au chapitre).
-    ⚠️ **Le registre `suivi/bac-math.json` fait foi**, et `programme:check` refuse tout slug
-    absent du chapitrage du manifeste : ce sont ces trois slugs exactement.
-
-  **Ce qui n'est PAS transcrit** : p.7–214, soit les **deux chapitres du محور 1**
-  (1.1 الآنيّة والغيريّة, 1.2 الخصوصيّة والكونيّة). Le LOT B y reste **interdit**.
+- ✅ **PROFONDEUR : `generation` sur les cinq مباحث** (2026-12-25), 408 pages lues sur 408, R-7 faite partout. Les
+  **113 سندات** sont décrits un par un ; les نصوص مطوّلة (ديكارت, ريكور, بوبير, سبينوزا, نيتشه) sont restitués
+  par étapes, jamais recopiés (R-2).
+  ⚠️ **Le registre `suivi/bac-math.json` fait foi** pour les chapitres générables.
 
   ⚠️ **Ce que la R-7 du محور 3 impose à qui génère 04 et 05.** Sur ses 10 constats substantiels,
   la classe dominante est le **contresens par négation — 6 sur 10** : la définition **positive**
@@ -16622,4 +16606,7 @@ Cinq chapitres = les cinq **مباحث** du programme. Les plages de pages sont 
   inventaires §2. L'équivalent latin (Feuerbach, Ibn Tufayl, Malebranche, Le Moigne, Lévinas…) n'est
   **pas** donné par le فهرس ; ne pas l'inventer dans le contenu sans l'avoir lu dans un تعريف
   بالكاتب du manuel.
-- **R-7 non faite** (la fiche n'atteint pas la profondeur de génération) ⇒ `r7: null` au registre.
+- ✅ **R-7 faite sur les cinq مباحث** (dernière vague : 2026-12-25).
+- ✅ **Constat direct des cinq sections** : l'en-tête des sujets officiels du baccalauréat 2014, 2015, 2016 et 2019
+  énumère Mathématiques, Sciences expérimentales, Sciences techniques, Économie et gestion, Sciences de
+  l'informatique pour une seule et même épreuve de philosophie.
