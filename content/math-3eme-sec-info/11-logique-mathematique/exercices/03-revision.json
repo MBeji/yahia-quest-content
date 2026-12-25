@@ -1,0 +1,174 @@
+{
+  "title": "⭐⭐ Révision : Nier, retourner, comparer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans la table de vérité de trois propositions p, q et r, combien de lignes donnent exactement deux propositions vraies ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "La table a 8 lignes. Celles qui contiennent exactement deux 1 sont (1 ; 1 ; 0), (1 ; 0 ; 1) et (0 ; 1 ; 1) : il y en a 3. La ligne (1 ; 1 ; 1) en contient trois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est un réel. Quelle est la contraposée de l'implication suivante ?\nx² ≠ 25 ⇒ x ≠ 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≠ 5 ⇒ x² ≠ 25"
+        },
+        {
+          "id": "b",
+          "text": "x² = 25 ⇒ x = 5"
+        },
+        {
+          "id": "c",
+          "text": "x = 5 ⇒ x² ≠ 25"
+        },
+        {
+          "id": "d",
+          "text": "x = 5 ⇒ x² = 25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec p : x² ≠ 25 et q : x ≠ 5, la contraposée est non q ⇒ non p, soit x = 5 ⇒ x² = 25. La formule x ≠ 5 ⇒ x² ≠ 25 est la réciproque (fausse : x = −5) ; les autres ne nient pas correctement les deux parties.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un robot est décrit par : « Il est rapide ou précis. » Quelle est la négation de cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'est pas rapide ou pas précis"
+        },
+        {
+          "id": "b",
+          "text": "Il n'est ni rapide ni précis"
+        },
+        {
+          "id": "c",
+          "text": "Il est lent ou imprécis"
+        },
+        {
+          "id": "d",
+          "text": "Il n'est pas rapide mais il est précis"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par les lois de Morgan, non (p ∨ q) a la même valeur que (non p) ∧ (non q) : ni rapide ni précis. « Pas rapide ou pas précis » est la négation du « et » : un robot rapide mais imprécis la vérifie tout en vérifiant la phrase initiale.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Lesquels de ces énoncés sont des propositions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17 est un multiple de 3"
+        },
+        {
+          "id": "b",
+          "text": "x + 2 > 0"
+        },
+        {
+          "id": "c",
+          "text": "Tout carré est un losange"
+        },
+        {
+          "id": "d",
+          "text": "Quelle heure est-il ?"
+        },
+        {
+          "id": "e",
+          "text": "IR est inclus dans IN"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "17 n'est pas multiple de 3 et IR n'est pas inclus dans IN : deux propositions fausses, mais tranchées. « Tout carré est un losange » est vraie. « x + 2 > 0 » dépend de x (fonction propositionnelle) et une question n'est ni vraie ni fausse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces équivalences est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(6 est pair) ⇔ (8 est un nombre premier)"
+        },
+        {
+          "id": "b",
+          "text": "(2 < 3) ⇔ (5 < 4 et 1 = 1)"
+        },
+        {
+          "id": "c",
+          "text": "(6 est impair) ⇔ (8 est premier)"
+        },
+        {
+          "id": "d",
+          "text": "(7 > 9) ⇔ (1 + 1 = 2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une équivalence est vraie quand les deux côtés ont la même valeur. « 6 est impair » et « 8 est premier » sont toutes deux fausses : l'équivalence est vraie. Les trois autres réunissent une proposition vraie et une fausse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A = {n ∈ IN ; n multiple de 6} et B = {n ∈ IN ; n multiple de 3}. Quelle relation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A ⊂ B"
+        },
+        {
+          "id": "b",
+          "text": "B ⊂ A"
+        },
+        {
+          "id": "c",
+          "text": "A = B"
+        },
+        {
+          "id": "d",
+          "text": "A ∩ B = Ø"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un multiple de 6 s'écrit 6k = 3 × (2k) : l'implication p(n) ⇒ q(n) est vraie, donc A ⊂ B. La réciproque est fausse (n = 3 est dans B et pas dans A), d'où ni B ⊂ A ni A = B ; et 6 est dans les deux ensembles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans IR, A = {x ∈ IR ; −2 ≤ x < 3}. Quelle condition définit le complémentaire de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≤ −2 ou x > 3"
+        },
+        {
+          "id": "b",
+          "text": "x < −2 et x ≥ 3"
+        },
+        {
+          "id": "c",
+          "text": "x < −2 ou x > 3"
+        },
+        {
+          "id": "d",
+          "text": "x < −2 ou x ≥ 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A est défini par (x ≥ −2) et (x < 3). La négation d'un « et » est un « ou » avec chaque condition niée : x < −2 ou x ≥ 3. La borne 3, exclue de A, appartient au complémentaire, et −2, inclus dans A, n'y est pas. « x < −2 et x ≥ 3 » ne contient aucun réel.",
+      "difficulty": 3
+    }
+  ]
+}

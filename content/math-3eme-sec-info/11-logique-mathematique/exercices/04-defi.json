@@ -1,0 +1,198 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Le paradoxe du juge",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quelles propositions sont vraies quelles que soient les valeurs de p et q (tautologies) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p ∨ non p"
+        },
+        {
+          "id": "b",
+          "text": "(p ∨ q) ⇒ p"
+        },
+        {
+          "id": "c",
+          "text": "p ⇒ (p ∨ q)"
+        },
+        {
+          "id": "d",
+          "text": "(p ⇒ q) ⇒ (q ⇒ p)"
+        },
+        {
+          "id": "e",
+          "text": "(p ∧ q) ⇒ q"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "p ∨ non p vaut 1 dans les deux cas. Si p est vraie, p ∨ q l'est ; si p ∧ q est vraie, q l'est : ces implications ne sont jamais « vraie puis fausse ». En revanche (p ∨ q) ⇒ p est fausse pour p = 0 et q = 1, et (p ⇒ q) ⇒ (q ⇒ p) est fausse aussi pour p = 0, q = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un prisonnier doit dire une phrase. Si elle est vraie, il ira à la tour nord ; si elle est fausse, à la tour sud. Quelle phrase rend les deux sentences impossibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« J'irai à la tour sud »"
+        },
+        {
+          "id": "b",
+          "text": "« J'irai à la tour nord »"
+        },
+        {
+          "id": "c",
+          "text": "« Je suis un prisonnier »"
+        },
+        {
+          "id": "d",
+          "text": "« 2 est un nombre impair »"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si « J'irai à la tour sud » est vraie, il doit aller au nord, ce qui la contredit ; si elle est fausse, il doit aller au sud, ce qui la rend vraie. Aucun sort ne convient. « J'irai à la tour nord » est sans contradiction, et les deux dernières phrases sont simplement vraie et fausse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "E = {n ∈ IN ; 1 ≤ n ≤ 30}. On note p(n) : « n est premier » et q(n) : « n ≤ 12 ». Combien d'éléments a l'ensemble {n ∈ E ; p(n) ⇒ q(n)} ?",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "p(n) ⇒ q(n) est fausse seulement quand n est premier et n > 12 : 13, 17, 19, 23 et 29, soit 5 nombres. Il en reste 30 − 5 = 25, dont tous les non premiers et les premiers 2, 3, 5, 7, 11.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour deux parties A et B de E, on a :\n1_A(x) + 1_B(x) − 2 × 1_A(x) × 1_B(x) = 1\nQue signifie cette égalité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ∈ A ∩ B ou x ∈ A̅ ∩ B̅"
+        },
+        {
+          "id": "b",
+          "text": "x ∈ A ∪ B"
+        },
+        {
+          "id": "c",
+          "text": "x ∈ A ∩ B"
+        },
+        {
+          "id": "d",
+          "text": "x ∈ A ∩ B̅ ou x ∈ A̅ ∩ B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On teste les quatre cas : (1 ; 1) donne 1 + 1 − 2 = 0, (1 ; 0) donne 1, (0 ; 1) donne 1, (0 ; 0) donne 0. x est donc dans un et un seul des deux ensembles. L'autre formulation, avec les deux ou aucun, correspond à la valeur 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle proposition est la négation de la suivante ?\n(p ∨ q) ⇒ r",
+      "options": [
+        {
+          "id": "a",
+          "text": "(non p ∧ non q) ∧ r"
+        },
+        {
+          "id": "b",
+          "text": "(p ∨ q) ∧ non r"
+        },
+        {
+          "id": "c",
+          "text": "(p ∨ q) ⇒ non r"
+        },
+        {
+          "id": "d",
+          "text": "(non p ∨ non q) ∨ r"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La négation de P ⇒ r est P ∧ non r, avec P = p ∨ q. On obtient (p ∨ q) ∧ non r. (p ∨ q) ⇒ non r n'est pas une négation : les deux implications sont vraies quand p ∨ q est fausse. Les autres nient la mauvaise partie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels a et b l'équivalence suivante est-elle fausse ?\na = b ⇔ a² = b²",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 2 ; b = 2"
+        },
+        {
+          "id": "b",
+          "text": "a = 2 ; b = 3"
+        },
+        {
+          "id": "c",
+          "text": "a = −2 ; b = 2"
+        },
+        {
+          "id": "d",
+          "text": "a = −3 ; b = 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a = b ⇒ a² = b² est toujours vraie ; l'équivalence échoue si a² = b² sans a = b, donc pour b = −a avec a non nul : (−2 ; 2). Pour (2 ; 2), les deux côtés sont vrais ; pour (2 ; 3) et (−3 ; 2), les deux côtés sont faux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les trois implications p ⇒ q, q ⇒ r et r ⇒ p sont vraies. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p, q et r ont la même valeur de vérité"
+        },
+        {
+          "id": "b",
+          "text": "p, q et r sont toutes les trois vraies"
+        },
+        {
+          "id": "c",
+          "text": "p, q et r sont toutes les trois fausses"
+        },
+        {
+          "id": "d",
+          "text": "p et r ont la même valeur, q une autre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par transitivité, q ⇒ r et r ⇒ p donnent q ⇒ p : avec p ⇒ q, on a p ⇔ q. De même q ⇔ r. Les trois ont donc la même valeur, qui peut être 1 pour toutes ou 0 pour toutes : on ne peut pas choisir. C'est l'analogue de A ⊂ B ⊂ C ⊂ A, d'où A = B = C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux candidats A et B reçoivent chacun un chapeau pris parmi deux noirs et un blanc ; chacun voit celui de l'autre. A voit un chapeau noir sur B ; B ne dit rien. A conclut : « le mien est noir ». Quelle implication permet ce raisonnement par contraposée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si A portait la noire, B parlerait"
+        },
+        {
+          "id": "b",
+          "text": "Si B se taisait, A porterait la blanche"
+        },
+        {
+          "id": "c",
+          "text": "Si A portait la blanche, B parlerait"
+        },
+        {
+          "id": "d",
+          "text": "Si B parlait, A porterait la noire"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si A portait le seul chapeau blanc, B verrait ce blanc et saurait aussitôt que le sien est noir : « A blanc ⇒ B parle » est vraie. Sa contraposée, « B se tait ⇒ A n'est pas blanc », s'applique : B se tait, donc A est noir. Les trois autres implications sont fausses ou ne mènent pas à cette conclusion.",
+      "difficulty": 3
+    }
+  ]
+}

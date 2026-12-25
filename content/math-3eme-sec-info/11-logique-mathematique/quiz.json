@@ -1,0 +1,125 @@
+{
+  "title": "Test de compréhension ⭐ : Logique mathématique",
+  "questions": [
+    {
+      "prompt": "Laquelle de ces phrases est une proposition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« 21 est un nombre premier »"
+        },
+        {
+          "id": "b",
+          "text": "« Ce roman est très passionnant »"
+        },
+        {
+          "id": "c",
+          "text": "« 3x + 1 = 10, x étant réel »"
+        },
+        {
+          "id": "d",
+          "text": "« Ferme la porte, s'il te plaît »"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une proposition est vraie ou fausse sans ambiguïté : « 21 est un nombre premier » est fausse (21 = 3 × 7), c'est donc bien une proposition. L'avis sur un roman dépend de la personne, « 3x + 1 = 10 » dépend de x (fonction propositionnelle) et un ordre n'est ni vrai ni faux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "p est vraie et q est fausse. Laquelle de ces propositions est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p ∧ q"
+        },
+        {
+          "id": "b",
+          "text": "non p"
+        },
+        {
+          "id": "c",
+          "text": "p ∨ q"
+        },
+        {
+          "id": "d",
+          "text": "p ⇒ q"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec p = 1 et q = 0 : p ∨ q vaut 1, car une proposition vraie suffit. p ∧ q vaut 0 car q est fausse, non p vaut 0 car p est vraie, et p ⇒ q vaut 0 : c'est le cas vrai-puis-faux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "x est un réel. Quelle est la négation de « x ≥ 7 » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≤ 7"
+        },
+        {
+          "id": "b",
+          "text": "x < 7"
+        },
+        {
+          "id": "c",
+          "text": "x > 7"
+        },
+        {
+          "id": "d",
+          "text": "x ≤ −7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La négation de x ≥ 7 rassemble tous les réels qui ne vérifient pas la condition : x < 7. Avec x ≤ 7, le nombre 7 vérifierait à la fois la proposition et sa négation. Ni x > 7 ni x ≤ −7 (opposé de la borne) ne couvrent tous les autres réels.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans quel cas l'implication p ⇒ q est-elle fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p fausse et q vraie"
+        },
+        {
+          "id": "b",
+          "text": "p fausse et q fausse"
+        },
+        {
+          "id": "c",
+          "text": "p vraie et q vraie"
+        },
+        {
+          "id": "d",
+          "text": "p vraie et q fausse"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p ⇒ q a la même valeur que (non p) ∨ q : elle n'est fausse que si non p est fausse et q fausse, c'est-à-dire p vraie et q fausse. Quand p est fausse, l'implication est vraie quelle que soit q.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la contraposée de p ⇒ q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "non q ⇒ non p"
+        },
+        {
+          "id": "b",
+          "text": "non p ⇒ non q"
+        },
+        {
+          "id": "c",
+          "text": "q ⇒ p"
+        },
+        {
+          "id": "d",
+          "text": "p ⇒ non q"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La contraposée nie les deux propositions et échange leur place : non q ⇒ non p. Elle a la même valeur de vérité que p ⇒ q. « q ⇒ p » est la réciproque et « non p ⇒ non q » nie sans échanger : aucune des deux ne la remplace.",
+      "difficulty": 2
+    }
+  ]
+}
