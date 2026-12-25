@@ -1,0 +1,167 @@
+{
+  "title": "Test de compréhension ⭐ : Limites de suites",
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) converge vers 5.\nQu'est-il sûr d'affirmer d'après la définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque terme uₙ est dans ]4,9 ; 5,1[",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        },
+        {
+          "id": "b",
+          "text": "Dès un certain rang, 4,9 < uₙ < 5,1"
+        },
+        {
+          "id": "c",
+          "text": "Dès un certain rang, uₙ est égal à 5",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        },
+        {
+          "id": "d",
+          "text": "L'écart |uₙ − 5| décroît à chaque rang",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec ε = 0,1, il existe N tel que n ≥ N entraîne |uₙ − 5| < 0,1 ✓. Les premiers termes peuvent être hors de l'intervalle, la suite peut ne jamais valoir 5, et l'écart peut remonter de temps en temps.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "lim uₙ = −2 et lim vₙ = 4.\nQuelle est la limite de uₙvₙ − 6/vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−13/2",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "−14",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "−19/2"
+        },
+        {
+          "id": "d",
+          "text": "−7/2",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "lim uₙvₙ = −2 × 4 = −8 et, comme 4 ≠ 0, lim 6/vₙ = 6/4 = 3/2. La limite est −8 − 3/2 = −19/2 ✓. −13/2 change le signe du second terme, −14 retranche 6 sans diviser par vₙ, et −7/2 ajoute les limites au lieu de les multiplier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout n ≥ 0, on a uₙ ≤ 8 − n/2.\nQue peut-on déduire à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) tend vers −∞"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) est décroissante",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) reste négative",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) converge vers 8",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "8 − n/2 tend vers −∞ et uₙ reste au-dessous : par comparaison, uₙ tend vers −∞ ✓. La majoration n'impose ni un sens de variation ni le signe des premiers termes : u₀ peut valoir 8.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces suites converge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (−1,02)ⁿ",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (√10/3)ⁿ",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (π/3)ⁿ",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (−0,98)ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "|−0,98| < 1, donc (−0,98)ⁿ tend vers 0 ✓, même avec des signes alternés. √10/3 ≈ 1,054 et π/3 ≈ 1,047 dépassent 1 ; −1,02 est inférieur à −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut deux suites telles que uₙ → +∞, vₙ → −∞ et uₙ + vₙ → 4.\nQuel couple convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 2n et vₙ = 4 − n",
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = n + 4 et vₙ = −n"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = n² + 4 et vₙ = −n",
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = n + 4 et vₙ = 4 − n",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(n + 4) + (−n) = 4 pour tout n ✓. Les sommes des autres couples valent n + 4, n² − n + 4 et 8 : une différence ∞ − ∞ peut donner des résultats très différents.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u₀ = 3 et uₙ₊₁ = −0,5uₙ + 9.\nVers quoi tend (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+        },
+        {
+          "id": "b",
+          "text": "18",
+          "misconceptionTag": "math.suite.point-fixe-pris-pour-limite"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "α = −0,5α + 9 donne α = 6. uₙ − 6 = −3 × (−0,5)ⁿ tend vers 0, donc uₙ tend vers 6 ✓. 9 oublie le terme en α, 18 résout α = 0,5α + 9, et 0 est la limite de uₙ − 6.",
+      "difficulty": 2
+    }
+  ]
+}
