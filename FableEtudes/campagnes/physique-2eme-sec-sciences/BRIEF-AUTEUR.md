@@ -67,3 +67,5 @@ Toute notation employée dans une question (« // », indices, symboles) est pr�
 **Aucune balise HTML hors SVG** (`<sub>`, `<sup>`, `<br>`…) : le moteur échappe le HTML, l'élève lirait la balise. Indices chiffrés en Unicode (R₁), les autres en tiret bas (U_AB, 𝒫_e, I_max), exposants en Unicode. Contrôle : `grep -rE "</?(su[bp]|br|b|i)>" <ton dossier>` ne renvoie rien.
 
 **Pas de LaTeX non plus**, même entre `$$ … $$` : `U_{AB}`, `I^2`, `\frac` s’affichent tels quels. Écrire `U_AB`, `I²`, `U² / R`.
+
+**Étiquette existante : lis son libellé avant de l'employer.** L'élève le voit. Un libellé qui cite une notion hors du programme (`ΣF⃗ = m·a⃗`, théorème du centre d'inertie, ½·m·v², m·g·h…) ne s'emploie pas : prends-en une autre, crées-en une, ou n'en mets pas. Peu d'étiquettes neuves, chacune utile à au moins deux distracteurs.

@@ -72,3 +72,15 @@ Q4 est la liste des étapes, Q5 un classement direct, Q6 la chaîne blé, farine
 - **m8. `multi`** : les trois ont exactement trois réponses justes sur cinq (a, b, c), régularité repérable. M6 en retire une ; dans `04-defi.json` Q4, remplacer « Le crédit accordé au client est de 30 jours » par « Le crédit accordé au client est de 45 jours » (faux) et adapter la clé à a, c. L'explication reste juste.
 - **m9. `04-defi.json` Q2** : proche de la figure de l'axe du cours, crédits au-dessus et stockage en dessous. Acceptable en d2 ; pour un vrai défi, placer le paiement du fournisseur après la vente.
 - **m10. `cours.md`, premier piège** : même titre que dans Bac 23 (« Arrêter le cycle à la vente »), exemple parallèle. Notion commune aux deux programmes ; renommer « Croire que vendre suffit à finir le cycle ».
+
+## Revérification (2026-12-25, après corrections de l'auteur)
+
+**Verdict : LIVRABLE.** Les 6 MAJOR et les 10 MINOR sont levés ; 0 BLOCKER, 0 MAJOR, 1 MINOR facultatif.
+
+- Questions revues, clés masquées cette fois (tous types) : quiz Q1, Q2 ; pratique Q1 ; révision Q1, Q3, Q6 ; boss Q3 à Q6 ; défi Q2, Q4, Q5, Q6. 14/14 clés retrouvées, une seule réponse défendable, explications et étiquettes justes.
+- Quiz Q1 (version de l'auteur, différente de la mienne) : ne rejoue plus le `::: verifie`, distracteurs distincts. Révision Q1 demande désormais le cycle le plus long (chantier naval) : clé juste, exemples absents du cours.
+- Clé strictement la plus longue : 0/15 QCM ; strictement la plus courte : 3/15.
+- Figure du défi Q2 rendue et regardée : X (1 à 2) stockage, Y (2 à 4) crédit clients, Z (1 à 3) crédit fournisseurs ; lisible, clé non révélée, disposition différente de celle du cours.
+- `cours.md` : rôle du stock, approvisionnement, emprunt et apport enseignés ; paiement du fournisseur avant ou après l'encaissement ; aucune contradiction nouvelle.
+- `content:check` et `content:figures:check` verts ; `content:qa:strict` : rien d'autre que « not declared » sur les étiquettes en attente de fusion.
+- MINOR facultatif, `resume.md`, dernière puce : l'aligner sur la définition du cours. Écrire « encaissements des ventes − dépenses engagées pour la production, ou pour l'achat des marchandises chez un commerçant. »
