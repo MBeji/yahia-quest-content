@@ -101,8 +101,6 @@ Pour tous vecteurs u⃗, v⃗, w⃗ et tous réels α, β :
 <text x="150.0" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text>
 <text x="68.0" y="113.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text>
 <text x="90" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text>
-<text x="246.0" y="83.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u⃗ + v⃗</text>
-<text x="200.0" y="131.0" text-anchor="end" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u⃗ − v⃗</text>
 </svg>
 :::
 
@@ -479,6 +477,8 @@ On écrit AB⃗ = AI⃗ − (1/2)BC⃗ et AC⃗ = AI⃗ + (1/2)BC⃗, puis on d�
 :::
 
 **Les hauteurs.** Pour quatre points quelconques, HA⃗ · BC⃗ + HB⃗ · CA⃗ + HC⃗ · AB⃗ = 0. Si H est l'intersection des hauteurs issues de A et de B, les deux premiers termes sont nuls, donc le troisième aussi : les trois hauteurs sont concourantes.
+
+**La droite d'Euler.** Soit O le centre du cercle circonscrit, de rayon r, G le centre de gravité et H le point tel que OH⃗ = OA⃗ + OB⃗ + OC⃗. Alors AH⃗ · BC⃗ = (OB⃗ + OC⃗) · (OC⃗ − OB⃗) = r² − r² = 0, et de même BH⃗ · AC⃗ = 0 : H est l'orthocentre. Comme OH⃗ = 3OG⃗, les points O, G et H sont alignés.
 
 **La règle du sinus.** Avec a = BC, b = AC et c = AB, la hauteur vaut AH = c sin B̂ = b sin Ĉ. Il en résulte a/sin Â = b/sin B̂ = c/sin Ĉ.
 

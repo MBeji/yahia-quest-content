@@ -1,0 +1,169 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des tours",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Sur la figure, ABC est un triangle équilatéral avec (AB⃗, AC⃗)^ ≡ π/3, et ACDE est un carré construit à l'extérieur.\nQuelle est la mesure principale de (BA⃗, CD⃗) ?\n\n<svg viewBox=\"0 0 280 250\">\n<title>Triangle équilatéral ABC et carré ACDE à l'extérieur</title>\n<polyline points=\"135.0,200.0 245.0,200.0 190.0,104.7 135.0,200.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<polyline points=\"135.0,200.0 190.0,104.7 94.7,49.7 39.7,145.0 135.0,200.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<circle cx=\"135.0\" cy=\"200.0\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"245.0\" cy=\"200.0\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"190.0\" cy=\"104.7\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"94.7\" cy=\"49.7\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"39.7\" cy=\"145.0\" r=\"3.5\" fill=\"#0f172a\"/>\n<text x=\"135.0\" y=\"219.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text>\n<text x=\"257.0\" y=\"212.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text>\n<text x=\"203.0\" y=\"105.6\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text>\n<text x=\"94.7\" y=\"40.6\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text>\n<text x=\"26.7\" y=\"149.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "5π/6",
+          "misconceptionTag": "math.geo.vecteur-oppose-demi-tour-mal-applique"
+        },
+        {
+          "id": "c",
+          "text": "−5π/6"
+        },
+        {
+          "id": "d",
+          "text": "−π/6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "CD⃗ = AE⃗. Chasles : (AB⃗, AE⃗) ≡ π/3 + π/2 ≡ 5π/6. Comme BA⃗ = −AB⃗, on ajoute π : 11π/6, soit −π/6 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(u⃗, v⃗)^ ≡ 3π/4 et (u⃗, w⃗)^ ≡ −π/3 [2π].\nQuelle est la mesure principale de (v⃗, w⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−13π/12",
+          "misconceptionTag": "math.geo.mesure-hors-de-l-intervalle-demande"
+        },
+        {
+          "id": "b",
+          "text": "11π/12"
+        },
+        {
+          "id": "c",
+          "text": "5π/12",
+          "misconceptionTag": "math.geo.chasles-angles-mal-enchaines"
+        },
+        {
+          "id": "d",
+          "text": "−11π/12",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(v⃗, w⃗) ≡ (v⃗, u⃗) + (u⃗, w⃗) ≡ −3π/4 − π/3 = −13π/12. On ajoute 2π : 11π/12 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un quadrilatère PQRS : (PQ⃗, PS⃗)^ ≡ 2π/5, (QR⃗, QP⃗)^ ≡ π/2 et (RS⃗, RQ⃗)^ ≡ 3π/5.\nQuelle est la mesure principale de (SP⃗, SR⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2"
+        },
+        {
+          "id": "b",
+          "text": "−π/2",
+          "misconceptionTag": "math.geo.chasles-angles-mal-enchaines"
+        },
+        {
+          "id": "c",
+          "text": "3π/2",
+          "misconceptionTag": "math.geo.mesure-hors-de-l-intervalle-demande"
+        },
+        {
+          "id": "d",
+          "text": "3π/10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La somme des quatre angles est congrue à 0. Les trois angles connus font 3π/2, donc le quatrième vaut −3π/2, soit π/2 ✓ après ajout de 2π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, (OA⃗, OB⃗)^ ≡ 2π/5 et M est sur l'arc orienté ⌢AB.\nQuelle est la mesure principale de (MA⃗, MB⃗) ?\n\n<svg viewBox=\"0 0 280 250\">\n<title>Cercle de centre O avec les points A, M et B</title>\n<circle cx=\"135.0\" cy=\"130.0\" r=\"100.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"135.0\" y1=\"130.0\" x2=\"229.0\" y2=\"95.8\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<line x1=\"135.0\" y1=\"130.0\" x2=\"131.5\" y2=\"30.1\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<line x1=\"190.9\" y1=\"47.1\" x2=\"229.0\" y2=\"95.8\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n<line x1=\"190.9\" y1=\"47.1\" x2=\"131.5\" y2=\"30.1\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n<circle cx=\"135.0\" cy=\"130.0\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"229.0\" cy=\"95.8\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"190.9\" cy=\"47.1\" r=\"3.5\" fill=\"#0f172a\"/>\n<circle cx=\"131.5\" cy=\"30.1\" r=\"3.5\" fill=\"#0f172a\"/>\n<text x=\"123.0\" y=\"142.9\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text>\n<text x=\"243.0\" y=\"98.7\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text>\n<text x=\"199.9\" y=\"40.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text>\n<text x=\"127.5\" y=\"20.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/5",
+          "misconceptionTag": "math.geo.angle-inscrit-arc-oppose-ignore"
+        },
+        {
+          "id": "b",
+          "text": "2π/5",
+          "misconceptionTag": "math.geo.angle-inscrit-egal-au-centre"
+        },
+        {
+          "id": "c",
+          "text": "−4π/5"
+        },
+        {
+          "id": "d",
+          "text": "4π/5",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M est sur ⌢AB : (MA⃗, MB⃗) ≡ π/5 + π = 6π/5, soit −4π/5 ✓ en mesure principale. On voit d'ailleurs un angle obtus en M.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B sont distincts sur un cercle de centre O, et (OA⃗, OB⃗)^ ≡ −2π/9 [2π].\nM décrit le cercle privé de A et B. Que peut-on affirmer à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(MA⃗, MB⃗)^ ≡ −π/9 [2π]",
+          "misconceptionTag": "math.geo.congruence-divisee-sans-le-modulo"
+        },
+        {
+          "id": "b",
+          "text": "(MA⃗, MB⃗)^ ≡ −π/9 [π]"
+        },
+        {
+          "id": "c",
+          "text": "(MA⃗, MB⃗)^ ≡ −2π/9 [π]",
+          "misconceptionTag": "math.geo.angle-inscrit-egal-au-centre"
+        },
+        {
+          "id": "d",
+          "text": "(MA⃗, MB⃗)^ ≡ π/9 [π]",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2(MA⃗, MB⃗) ≡ −2π/9 [2π] donne (MA⃗, MB⃗) ≡ −π/9 [π] ✓. Sur un arc on lit −π/9, sur l'autre −π/9 + π : l'écriture modulo 2π n'est vraie que sur un seul arc.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "𝒞 est le cercle passant par A et B et tangent en A à (AT), avec (AT⃗, AB⃗)^ ≡ −π/6 [2π].\nQuel est l'ensemble des points M tels que (MA⃗, MB⃗)^ ≡ −13π/6 [2π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'arc ⌢BA de 𝒞, privé de A et B",
+          "misconceptionTag": "math.geo.lieu-arc-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "Tout le cercle 𝒞, privé de A et B",
+          "misconceptionTag": "math.geo.lieu-arc-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "L'arc ⌢AB de 𝒞, avec A et B"
+        },
+        {
+          "id": "d",
+          "text": "L'arc ⌢AB de 𝒞, privé de A et B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−13π/6 + 2π = −π/6, mesure principale négative : c'est l'arc ⌢AB ✓, privé de A et B puisque MA⃗ et MB⃗ doivent être non nuls.",
+      "difficulty": 3
+    }
+  ]
+}
