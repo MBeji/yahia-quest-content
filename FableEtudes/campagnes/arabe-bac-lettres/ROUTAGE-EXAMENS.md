@@ -89,7 +89,7 @@ propre au premier ; le chapitre voisin est donné en complément.
 | `09-tawhidi-marifa-lugha` | 5 |
 | `10-ghufran-rihla-1` | 4 |
 | `11-ghufran-rihla-2` | 6 |
-| `12-manhajiyat-maqal-tahlil` | 0 |
+| `12-waraqat-manhajiya` | 0 |
 | `13-riwaya-masadi-1` | 0 |
 | `14-riwaya-masadi-2` | 5 |
 | `15-riwaya-shahhadh-1` | 4 |
