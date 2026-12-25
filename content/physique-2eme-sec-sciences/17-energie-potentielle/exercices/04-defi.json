@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Faire le bilan",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La boule d'un pendule de 1,0 m est lâchée sans vitesse, à 50 cm au-dessus de son point le plus bas. Sur la verticale, à 30 cm sous le point d'attache, un clou arrête le haut du fil. Sans frottement, à quelle hauteur maximale la boule remonte-t-elle de l'autre côté, en cm ?",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "Le clou ne fournit ni ne retire d'énergie : E_M est conservée et la vitesse est nulle aux extrémités. La boule remonte à la même altitude, 50 cm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un sauteur à l'élastique tombe d'un pont. L'élastique se tend après 15 m de chute, et la vitesse augmente encore jusqu'à 20 m. Entre 15 m et 20 m, comment évoluent les énergies du système {sauteur, élastique, Terre} ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E_pp diminue, E_pe augmente, E_c augmente"
+        },
+        {
+          "id": "b",
+          "text": "E_pp diminue, E_pe augmente, E_c diminue",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "E_pp augmente, E_pe augmente, E_c diminue",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "d",
+          "text": "E_pp diminue, E_pe reste nulle, E_c augmente",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le sauteur descend : E_pp diminue. L'élastique s'allonge : E_pe augmente. La vitesse croît encore : E_c augmente, car la perte de E_pp dépasse le gain de E_pe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot part du point A avec E_M = 40 kJ. Sur chaque mètre de piste, les frottements transfèrent 0,20 kJ par chaleur. Au point B, à 30 m le long de la piste, E_pp vaut 18 kJ. Quelle est son énergie cinétique en B, en kJ ?",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.2,
+        "unit": "kJ"
+      },
+      "explanation": "Perte : 30 × 0,20 = 6 kJ. E_M en B = 40 − 6 = 34 kJ. E_c = 34 − 18 = 16 kJ. Oublier la perte donnerait 22 kJ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un corps suspendu à un ressort vertical non déformé est lâché sans vitesse. Jusqu'au point le plus bas, le ressort gagne 0,80 J. À mi-chemin, E_pp a diminué de la moitié de sa diminution totale et le ressort possède 0,20 J. Sans frottement, que vaut E_c à mi-chemin, en J ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "J"
+      },
+      "explanation": "Aux deux extrémités E_c = 0 : la diminution totale de E_pp égale le gain du ressort, 0,80 J. À mi-chemin, E_pp a perdu 0,40 J, dont 0,20 J dans le ressort : E_c = 0,40 − 0,20 = 0,20 J.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec la table pour référence, E_pp d'un système vaut +12 J en A et −8,0 J en B. Un autre élève prend le niveau de B pour référence. Quelle valeur trouve-t-il pour E_pp en A, en J ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.1,
+        "unit": "J"
+      },
+      "explanation": "La variation de B à A ne dépend pas de la référence : 12 − (−8,0) = 20 J. Avec B pour référence, E_pp est nulle en B, donc vaut 20 J en A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux billes identiques sont lâchées sans vitesse de la même hauteur, sur deux pistes sans frottement : l'une en pente raide, l'autre longue et douce. Toutes deux arrivent au même sol. Que dire de leurs vitesses au bas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La piste raide donne la plus grande vitesse",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        },
+        {
+          "id": "b",
+          "text": "La piste longue donne la plus grande vitesse",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Les deux vitesses au bas sont égales"
+        },
+        {
+          "id": "d",
+          "text": "La piste raide donne une vitesse double",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La différence d'altitude est la même, donc la variation de E_pp aussi. Sans frottement, les deux billes gagnent la même énergie cinétique : même vitesse.",
+      "difficulty": 3
+    }
+  ]
+}
