@@ -189,3 +189,10 @@ Option c (Q, centre de la barre) : étiquette `phys.sys.centre-inertie-suppose-d
 - Pratique n° 2 et `physique-1ere-sec/11`, pratique n° 3 : même notion, avec ici le piège du mot « plastique ».
 - Pratique n° 4 et `physique-3eme-sec-info/09`, pratique n° 2 : même tâche, situation différente.
 - Révision n° 4, boss n° 2, boss n° 5, défis n° 5 et n° 6 partent des exercices 4, 5, 9, 10 et 8 du manuel : reprise permise, manuel cité dans `sources[]`.
+
+## Contre-vérification (2026-12-25)
+**Verdict : publiable. 0 BLOCKER, 0 MAJOR, 0 MINOR restant.**
+- **Fidélité** : le dossier du chapitre est identique, fichier par fichier, au résultat attendu des corrections B1, M1 à M3 et m1 à m11.
+- **Questions remplacées, re-résolues** : pratique n° 5 → 3 flèches (Terre–livre du bas, Terre–livre du haut, table–livre du bas) ; boss n° 3 → {benne, sac} (d) ; révision n° 5 → entre 5,0 et 5,8 cm, donc 5,4 cm (b). Une seule réponse chacune, clés justes.
+- **Étiquettes** : `phys.sys.masse-exprimee-comme-force` a disparu du corpus et de `etiquettes/10.json` ; les neuf restantes sont enregistrées et utilisées ; aucune étiquette du chapitre n'est inconnue.
+- **Gates sur le dépôt réel** : `content:check`, `content:qa:strict` (0 erreur), `content:tranche` et `check-figures` passent. `check-overflow` n'a pas été relancé (calibration en échec sur ce poste).

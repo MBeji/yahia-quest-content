@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Équilibres à plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une trappe homogène de 8,0 kg, articulée par un bord, est tenue horizontale par une corde fixée au bord opposé et faisant 40° avec la trappe. Avec ‖g⃗‖ = 10 N·kg⁻¹, quelle est la tension de la corde, en N ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 62.2,
+        "tolerance": 0.15,
+        "unit": "N"
+      },
+      "explanation": "Si L est la largeur, le bras du poids est L/2 et celui de la corde L × sin 40°. T × L × sin 40° = 80 × L/2, donc T = 40 / sin 40° ≈ 62,2 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le levier coudé de la figure, de poids négligeable, porte en B une charge de poids 60 N et reste en équilibre grâce au fil horizontal fixé en C. Quelle est la valeur de la réaction de l'axe O, en N ? Arrondis à l'unité.\n<svg viewBox=\"0 0 340 215\"><title>Levier coudé mobile autour de O, charge en B et fil horizontal en C</title><path d=\"M110 50 L110 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"6\"/><path d=\"M110 150 L260 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"6\"/><circle cx=\"110\" cy=\"150\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"150\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"260\" cy=\"150\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"110\" cy=\"50\" r=\"3.2\" fill=\"#0f172a\"/><path d=\"M260 150 L260 193\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><path d=\"M260 200 L256.4 192 L263.6 192 Z\" fill=\"#b91c1c\"/><path d=\"M273 177.5 L280.1 177.5\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.2\"/><path d=\"M284 177.5 L279.1 179.7 L279.1 175.3 Z\" fill=\"#b91c1c\"/><text x=\"278\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M110 50 L47 50\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><path d=\"M40 50 L48 46.4 L48 53.6 Z\" fill=\"#1d4ed8\"/><path d=\"M53 29.5 L60 29.5\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><path d=\"M64 29.5 L59 31.7 L59 27.3 Z\" fill=\"#1d4ed8\"/><text x=\"58\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"96\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"270\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"122\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"185\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30 cm</text><text x=\"140\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 cm</text></svg>",
+      "answerKey": {
+        "value": 108,
+        "tolerance": 0.6,
+        "unit": "N"
+      },
+      "explanation": "Autour de O : T × 20 = 60 × 30, donc T = 90 N. La réaction compense T⃗ (horizontale) et P⃗ (verticale) : √(90² + 60²) ≈ 108 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une barre pivote en son milieu ; ses crochets sont numérotés de chaque côté à partir de l'axe, régulièrement espacés. À gauche : trois masses au crochet 2 et une au crochet 4. Toutes les masses sont identiques. À quel crochet de droite accrocher deux masses pour l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au crochet 6",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "b",
+          "text": "Au crochet 5"
+        },
+        {
+          "id": "c",
+          "text": "Au crochet 10",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "d",
+          "text": "Au crochet 3",
+          "misconceptionTag": "phys.stat.bras-force-proportion-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Moments en unités « masse × crochet » : à gauche 3 × 2 + 1 × 4 = 10. À droite 2 × n = 10, donc n = 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une balance à bras inégaux, un objet placé sur G est équilibré par 306 g sur D. Une double pesée donne ensuite sa vraie masse : 300 g. Sachant que CD = 10,0 cm, quelle est la longueur du bras CG, en cm ?",
+      "answerKey": {
+        "value": 10.2,
+        "tolerance": 0.02,
+        "unit": "cm"
+      },
+      "explanation": "La simple pesée donne M × CG = m × CD, avec M = 300 g et m = 306 g : CG = 306 × 10,0 / 300 = 10,2 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tige homogène de 0,80 kg pend par un bout à un axe horizontal. Une force horizontale de 6,0 N appliquée à l'autre bout la maintient écartée. Avec ‖g⃗‖ = 10 N·kg⁻¹, quel angle fait-elle avec la verticale, en degrés ? Arrondis à l'unité.",
+      "answerKey": {
+        "value": 56,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Moments : F × ℓ × cos α = m × g × (ℓ/2) × sin α, d'où tan α = 2F / (mg) = 12 / 8 = 1,5 et α ≈ 56°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une tige très légère est tenue horizontale. La main gauche, à un bout, sert d'appui ; la main droite, à 30 cm, la soulève. Un objet de 8,0 N pend à 150 cm de la main gauche. Quelle force la main gauche exerce-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32 N, vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "32 N, vers le haut",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "48 N, vers le bas",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "d",
+          "text": "8,0 N, vers le bas",
+          "misconceptionTag": "phys.stat.type-levier-confondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Autour de la main gauche : F × 30 = 8,0 × 150, donc la main droite pousse de 40 N vers le haut. La somme des forces est nulle : la main gauche exerce 40 − 8,0 = 32 N vers le bas.",
+      "difficulty": 3
+    }
+  ]
+}
