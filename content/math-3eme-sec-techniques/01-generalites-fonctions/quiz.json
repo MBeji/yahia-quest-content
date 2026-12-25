@@ -54,27 +54,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "f est définie sur ℝ, périodique de période 5, et f(2) = −1. Que vaut f(17) ?",
+      "prompt": "f est définie sur ℝ, périodique de période 5, et f(2) = −1. Lequel de ces réels a forcément −1 pour image par f ?",
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "−12"
         },
         {
           "id": "b",
-          "text": "−1"
+          "text": "−13"
         },
         {
           "id": "c",
-          "text": "14"
+          "text": "10"
         },
         {
           "id": "d",
-          "text": "−3"
+          "text": "15"
         }
       ],
       "correctOption": "b",
-      "explanation": "17 = 3 × 5 + 2, donc f(17) = f(2) = −1. La période s’ajoute à la variable : on n’ajoute ni 3 ni 3 × 5 à l’image.",
+      "explanation": "−13 = 2 − 3 × 5, donc f(−13) = f(2) = −1. −12 n’est pas obtenu à partir de 2 par des périodes entières : rien ne fixe son image. Il en va de même pour 10 et 15, multiples de la période, qui ont l’image de 0.",
       "difficulty": 1
     },
     {
@@ -105,30 +105,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la période de x ↦ cos(4x + 3) donnée par le cours ?",
+      "prompt": "Une copie annonce que x ↦ cos(4x + 3) a pour période 8π. Quelle est son erreur ?",
       "options": [
         {
           "id": "a",
-          "text": "π/2"
+          "text": "Elle a multiplié 2π par 4 au lieu de le diviser"
         },
         {
           "id": "b",
-          "text": "8π",
+          "text": "Elle a oublié d’ajouter le terme 3 à la période",
           "misconceptionTag": "math.fn.periode-mal-calculee"
         },
         {
           "id": "c",
-          "text": "2π/3",
+          "text": "Elle a utilisé 2π au lieu de π pour un cosinus",
           "misconceptionTag": "math.fn.periode-mal-calculee"
         },
         {
           "id": "d",
-          "text": "2π/7",
-          "misconceptionTag": "math.fn.periode-mal-calculee"
+          "text": "Elle a pris le terme 3 à la place du coefficient 4"
         }
       ],
       "correctOption": "a",
-      "explanation": "Ici a = 4 et b = 3 : T = 2π/|a| = 2π/4 = π/2. On divise par a sans lui ajouter b, et b ne compte pas.",
+      "explanation": "La période est 2π/|a| = 2π/4 = π/2, et 8π = 2π × 4 : la copie a multiplié au lieu de diviser. Le terme 3 ne change pas la période, et un cosinus a, comme un sinus, 2π au numérateur.",
       "difficulty": 2
     },
     {
@@ -137,7 +136,7 @@
         {
           "id": "a",
           "text": "0,7",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
         },
         {
           "id": "b",
