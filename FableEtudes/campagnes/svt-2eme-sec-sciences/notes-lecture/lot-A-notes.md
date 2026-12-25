@@ -30,16 +30,22 @@ Pages confrontées : 14, 28, 46, 54, 55, 62, 69, 76 (8 sur 78, dont quatre pages
 
 Erreurs scientifiques ou de données
 - p.20, doc 6a : Crétacé terminé à -55 Ma, Paléocène omis → limite Secondaire/Tertiaire à -65 Ma (66 aujourd'hui).
+- p.20, légendes 6b et 6c : globigérines « de l'éocène » → le groupe vit encore ; ammonites « des mers profondes » → pas toutes.
 - p.21 : Nummulites « des mers assez profondes » → mers chaudes peu profondes.
 - p.28 : faille normale, « compartiment abaissé situé du côté du plan de faille » → au-dessus du plan de faille.
-- p.30 : calcaires à polypiers de Zaghouan/Ressas/Boukornine avec fossiles « seulement au Crétacé » → connus comme jurassiques ; et le doc 5 (p.19) ne montre pas de calcaire à polypiers à Boukornine.
+- p.30 : calcaires à polypiers de Zaghouan/Ressas/Boukornine avec fossiles « seulement au Crétacé » → âge douteux, à éviter (formation Ressas : Kimméridgien à Berriasien, surtout Jurassique supérieur) ; ne pas imprimer « jurassique » comme correction ; et le doc 5 (p.19) ne montre pas de calcaire à polypiers à Boukornine.
 - p.35, QCM 4 : aucun item exact pour le synclinal ; c dit « couche centrale plus ancienne » → plus récente (bilan p.28).
 - p.37 : « L'eau douce, utilisable par l'Homme, ne représente que 3 % » → 3 % est l'eau douce totale ; la part utilisable est inférieure à 1 %.
 - p.40 et p.47 : « la surface piézométrique est la limite supérieure de la nappe » → vrai pour une nappe libre ; au-dessus du toit pour une nappe captive (doc 7b).
+- p.52 : Tunisie « troisième producteur » de phosphate → rang douteux, à éviter (quatre pays au-dessus de 11 Mt en 1999).
 - p.54 : nitrate d'ammonium présenté comme dérivé de l'acide phosphorique → fabriqué avec ammoniac et acide nitrique, sans phosphore.
-- p.54 : phosphogypse « 13000 t/an » → plusieurs millions de tonnes par an (connaissance générale du lecteur, à sourcer avant tout usage).
+- p.54 : phosphogypse « 13000 t/an » → valeur invraisemblable, à éviter ; probablement 13 000 t par **jour** (rejets de Gabès estimés entre 12 500 et 15 000 t/j). Les 310 000 t/an (p.6 et p.54) sont à éviter aussi.
+- p.55 : phosphogypse, « surtout des métaux lourds » → surtout du gypse (sulfate de calcium), métaux lourds en impuretés ; « non recyclable » trop absolu.
+- p.55, doc 7 : DAP à partir de « Potasse et Nitrate » → acide phosphorique et ammoniac.
 - p.59, doc 15 : numéros 9 (M'dhilla) et 10 (Metlaoui) vraisemblablement intervertis → Metlaoui à l'ouest-sud-ouest de Gafsa, M'dhilla au sud (cf. doc 19, p.61).
-- p.69 : plateforme du Brésil « 350000 t de gasoil » → environ 1 200 t (connaissance générale du lecteur, à sourcer avant tout usage).
+- p.69 : plateforme du Brésil « 350000 t de gasoil » → valeur invraisemblable, à éviter (environ 1 200 m³ de gasoil, près de 1 000 t, et 300 m³ de brut).
+- p.69 : Prestige 77 000 t = cargaison (environ 63 000 t déversées) ; San Jorge 53 000 t → environ 5 000 t déversées ; Nakhodka 4 400 t → environ 6 200 t. Seule la ligne Erika est confirmée.
+- p.72 : El Borma découvert en « 1963 » → 1964 selon Eni ; ne pas interroger sur l'année.
 - p.70 : « flamme éclairante d'hydrogène » → combustion d'hydrocarbures ; la fumée noire est du carbone imbrûlé.
 
 Contradictions et données fragiles
