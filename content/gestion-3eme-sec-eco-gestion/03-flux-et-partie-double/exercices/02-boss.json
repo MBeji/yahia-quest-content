@@ -17,33 +17,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'épicerie Oueslati envoie un chèque de 640 D à la conserverie Baccar, pour des conserves livrées à crédit le mois dernier. Comment chacune inscrit-elle ce règlement, hors compte Banque ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Épicerie : débit Achats ; conserverie : crédit Ventes",
-          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
-        },
-        {
-          "id": "b",
-          "text": "Épicerie : crédit Fournisseurs ; conserverie : débit Clients",
-          "misconceptionTag": "gestion.compte.debit-credit-inverses"
-        },
-        {
-          "id": "c",
-          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Ventes",
-          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
-        },
-        {
-          "id": "d",
-          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Clients"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "L'achat et la vente ont été inscrits à la livraison. Le chèque éteint la dette de l'épicerie, qui débite Fournisseurs et crédite Banque. Il éteint aussi la créance de la conserverie, qui débite Banque et crédite Clients.",
-      "difficulty": 3
-    },
-    {
       "type": "multi",
       "prompt": "Un grossiste en papeterie n'a qu'un client à crédit, une école. Voici son compte Clients. Au débit : 3 juin, vente à crédit 1 200 D ; 9 juin, vente à crédit 800 D. Au crédit : 15 juin, chèque reçu 1 200 D. Coche toutes les affirmations justes.",
       "options": [
@@ -77,6 +50,33 @@
       },
       "explanation": "Débit : 1 200 + 800 = 2 000 D, plus que le crédit de 1 200 D : compte débiteur, et 800 D restent dus. Le 15 juin, la banque reçoit l'argent, elle est donc débitée, et le chèque n'est pas une vente.",
       "difficulty": 2
+    },
+    {
+      "prompt": "L'épicerie Oueslati envoie un chèque de 640 D à la conserverie Baccar, pour des conserves livrées à crédit le mois dernier. Comment chacune inscrit-elle ce règlement, hors compte Banque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Épicerie : débit Achats ; conserverie : crédit Ventes",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "b",
+          "text": "Épicerie : crédit Fournisseurs ; conserverie : débit Clients",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Ventes",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "d",
+          "text": "Épicerie : débit Fournisseurs ; conserverie : crédit Clients"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'achat et la vente ont été inscrits à la livraison. Le chèque éteint la dette de l'épicerie, qui débite Fournisseurs et crédite Banque. Il éteint aussi la créance de la conserverie, qui débite Banque et crédite Clients.",
+      "difficulty": 3
     },
     {
       "prompt": "La menuiserie Karoui achète une scie 4 800 D. Elle paie un quart par chèque et le reste dans deux mois. Quelle inscription est juste le jour de l'achat ?",

@@ -58,6 +58,8 @@ Les deux achats ont-ils le même rôle dans l'entreprise ?
 Une opération d'**investissement** procure un **bien durable**, destiné à rester plusieurs années dans l'entreprise pour servir à son activité : c'est un **bien de production**.
 
 Une opération d'**exploitation** concerne ce que l'activité courante consomme ou revend : matières premières, marchandises, fournitures, salaires, factures courantes. Son coût est une **charge**.
+
+Ce critère sert à juger l'achat d'un **bien**. Une dépense sans bien physique, comme une formation, une recherche ou l'achat de titres, est aussi un investissement si ses avantages durent plusieurs années.
 :::
 
 | Opération de Nadia                     | Ce que devient le bien ou la dépense | Nature         |
@@ -88,7 +90,7 @@ Les légumes sont consommés : exploitation. La cuisinière sert des années à 
 :::
 
 ::: retenir
-Bien gardé plusieurs années pour produire : investissement ; bien consommé ou revendu : exploitation.
+Bien gardé des années pour l'activité, ou dépense aux avantages durables : investissement ; bien consommé ou revendu : exploitation.
 :::
 
 ## 🔄 Un cycle long
@@ -100,7 +102,7 @@ Sur quelle durée se déroule le cycle d'investissement ?
 Le **cycle d'investissement** est un **cycle long**, de plusieurs années. Il **démarre** à la création de l'entreprise, avec l'acquisition des immobilisations nécessaires (locaux, terrains, machines). Il **s'amplifie** avec la croissance. Il **s'achève** avec la disparition de l'entreprise, la cessation d'activité.
 :::
 
-L'entreprise doit investir à sa création, mais aussi chaque année, pour assurer sa **survie** (renouvellement et adaptation des matériels) et son **développement** (investissements d'innovation et de capacité).
+L'entreprise doit investir à sa création, mais aussi chaque année, pour assurer sa **survie** (renouvellement et adaptation des matériels) et son **développement** (investissements d'innovation et de capacité). L'investissement joue ainsi un rôle primordial dans la politique de l'entreprise : il maintient la croissance de son activité.
 
 ::: figure Les trois temps du cycle d'investissement
 <svg viewBox="0 0 360 120"><rect x="6" y="24" width="96" height="52" rx="4" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.2"/><rect x="132" y="24" width="96" height="52" rx="4" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/><rect x="258" y="24" width="96" height="52" rx="4" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.2"/><text x="54" y="46" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Démarrage</text><text x="54" y="62" font-size="9" text-anchor="middle" fill="#0f172a">création</text><text x="180" y="46" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Amplification</text><text x="180" y="62" font-size="9" text-anchor="middle" fill="#0f172a">croissance</text><text x="306" y="46" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Fin</text><text x="306" y="62" font-size="9" text-anchor="middle" fill="#0f172a">cessation</text><line x1="102" y1="50" x2="130" y2="50" stroke="#0f172a" stroke-width="1.3"/><polygon points="130.0,50.0 123.7,53.0 123.7,47.0" fill="#0f172a"/><line x1="228" y1="50" x2="256" y2="50" stroke="#0f172a" stroke-width="1.3"/><polygon points="256.0,50.0 249.7,53.0 249.7,47.0" fill="#0f172a"/><line x1="6" y1="96" x2="352" y2="96" stroke="#0f172a" stroke-width="1.3"/><polygon points="354.0,96.0 347.7,99.0 347.7,93.0" fill="#0f172a"/><text x="180" y="112" font-size="9" text-anchor="middle" fill="#0f172a">temps : plusieurs années</text></svg>
