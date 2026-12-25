@@ -18,80 +18,90 @@
       "difficulty": 1
     },
     {
-      "prompt": "Parmi ces corps déformés, lequel l'est par torsion ?",
+      "prompt": "Pour comprimer de 5 cm deux ressorts à spires non jointives, il faut 10 N pour le ressort A et 25 N pour le ressort B. Ainsi comprimés, lequel stocke le plus d'énergie ?",
       "options": [
         {
           "id": "a",
-          "text": "Une lame de scie qui plie sous une charge"
-        },
-        {
-          "id": "b",
-          "text": "Un gaz poussé par un piston"
-        },
-        {
-          "id": "c",
-          "text": "Le fil d'une roue-jouet tordu de plusieurs tours"
-        },
-        {
-          "id": "d",
-          "text": "Un ressort tiré à ses deux bouts"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Le fil que l'on tourne sur lui-même est tordu. La lame est fléchie, le gaz comprimé, le ressort allongé.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Un ressort est étiré de 4 cm. Un second ressort, identique, est comprimé de 6 cm. Comment se comparent leurs énergies potentielles élastiques ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le premier en a davantage, l'énergie du second étant négative",
-          "misconceptionTag": "phys.ep.formes-confondues"
-        },
-        {
-          "id": "b",
-          "text": "Ils en ont autant, puisque les deux ressorts sont identiques",
+          "text": "Le ressort A, plus facile à comprimer",
           "misconceptionTag": "phys.ep.facteur-oublie"
         },
         {
-          "id": "c",
-          "text": "Le second en a davantage que le premier"
-        },
-        {
-          "id": "d",
-          "text": "Le premier en a davantage, puisqu'il est étiré"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Seule la valeur de la déformation compte, étirement ou compression. 6 cm dépasse 4 cm, et E_pe croît avec d : le second en a davantage.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Le bouchon d'une bouteille de boisson gazeuse saute en l'air quand on le libère. Où se trouvait l'énergie qui l'a lancé ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Dans le bouchon, sous forme cinétique",
-          "misconceptionTag": "phys.ep.formes-confondues"
-        },
-        {
           "id": "b",
-          "text": "Dans le gaz comprimé, sous forme élastique"
+          "text": "Le ressort B, car sa raideur est plus grande"
         },
         {
           "id": "c",
-          "text": "Dans le système {bouchon, Terre}, liée à l'altitude",
-          "misconceptionTag": "phys.ep.formes-confondues"
+          "text": "Aucun : la déformation est la même",
+          "misconceptionTag": "phys.ep.facteur-oublie"
         },
         {
           "id": "d",
-          "text": "Dans le verre, déformé par la main"
+          "text": "Le ressort A, car il résiste moins à la main",
+          "misconceptionTag": "phys.ep.facteur-oublie"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le gaz comprimé sous le bouchon est un corps élastique déformé : il possède de l'énergie potentielle élastique, qu'il transfère au bouchon.",
-      "difficulty": 1
+      "explanation": "‖T⃗‖ = K·d : à 5 cm, B exerce une tension plus grande, donc sa raideur est plus grande. À déformation égale, E_pe croît avec K : B en stocke plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Voici quatre ressorts comprimés (raideur ; déformation). Range-les de la plus petite énergie élastique à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 N/m ; 5 cm"
+        },
+        {
+          "id": "b",
+          "text": "40 N/m ; 2 cm"
+        },
+        {
+          "id": "c",
+          "text": "100 N/m ; 8 cm"
+        },
+        {
+          "id": "d",
+          "text": "40 N/m ; 5 cm"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "E_pe croît avec K et avec d. À 40 N/m : 2 cm puis 5 cm. À 5 cm : 40 N/m puis 100 N/m. À 100 N/m : 5 cm puis 8 cm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une petite voiture à ressort remonté démarre au pied d'une rampe et s'immobilise plus haut, ressort détendu. Frottements négligés. Quel bilan est correct entre ces deux instants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perte de E_pe égale le gain de E_pp"
+        },
+        {
+          "id": "b",
+          "text": "La perte de E_pe égale le gain de E_c",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "La perte de E_c égale le gain de E_pp",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La perte de E_pp égale le gain de E_pe",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La voiture est immobile au départ et à l'arrivée : E_c = 0 les deux fois. L'énergie cédée par le ressort se retrouve sous forme de pesanteur.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -101,18 +111,18 @@
         "tolerance": 0.05,
         "unit": "m"
       },
-      "explanation": "Le trottoir est 4,0 m plus bas que la terrasse : toute altitude vue par Mouna vaut celle d'Ali augmentée de 4,0 m. Finale : −2,0 + 4,0 = 2,0 m.",
+      "explanation": "Le trottoir est 4,0 m plus bas que la terrasse : toute altitude vue par Mouna vaut celle d'Ali augmentée de 4,0 m. Finale : −2,0 + 4,0 = 2 m.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un jouet lance une bille vers le haut. Au départ, le ressort comprimé possède 0,60 J, la bille est immobile au niveau de référence. Plus haut, le ressort est détendu et E_pp vaut 0,45 J. Sans frottement, quelle est l'énergie cinétique de la bille, en J ?",
+      "prompt": "Un jouet lance une bille vers le haut. Au départ, le ressort comprimé possède 0,60 J, la bille est immobile au niveau de référence. Un peu plus haut, le ressort, pas encore détendu, a 0,15 J et E_pp vaut 0,20 J. Sans frottement, quelle est alors l'énergie cinétique de la bille, en J ?",
       "answerKey": {
-        "value": 0.15,
+        "value": 0.25,
         "tolerance": 0.005,
         "unit": "J"
       },
-      "explanation": "E_M = 0,60 J est conservée. Plus haut : E_pe = 0 et E_pp = 0,45 J, donc E_c = 0,60 − 0,45 = 0,15 J.",
+      "explanation": "E_M = 0,60 J est conservée. Il faut retirer les deux énergies potentielles : E_c = 0,60 − 0,15 − 0,20 = 0,25 J.",
       "difficulty": 2
     }
   ]

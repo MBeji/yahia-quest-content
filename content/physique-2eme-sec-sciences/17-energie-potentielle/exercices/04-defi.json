@@ -8,40 +8,24 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La boule d'un pendule de 1,0 m est lâchée sans vitesse, à 50 cm au-dessus de son point le plus bas. Sur la verticale, à 30 cm sous le point d'attache, un clou arrête le haut du fil. Sans frottement, à quelle hauteur maximale la boule remonte-t-elle de l'autre côté, en cm ?",
+      "prompt": "Un pendule de 1,0 m, attaché en O, est lâché sans vitesse à 50 cm au-dessus de son point le plus bas. Un clou, placé à 30 cm sous O sur la verticale, arrête le haut du fil. Sans frottement, quand la boule est au plus haut de l'autre côté, à combien de centimètres sous le niveau du clou se trouve-t-elle ?",
       "answerKey": {
-        "value": 50,
+        "value": 20,
         "tolerance": 0.5,
         "unit": "cm"
       },
-      "explanation": "Le clou ne fournit ni ne retire d'énergie : E_M est conservée et la vitesse est nulle aux extrémités. La boule remonte à la même altitude, 50 cm.",
+      "explanation": "Au plus haut la boule retrouve son altitude de départ, 50 cm au-dessus du bas, soit 100 − 50 = 50 cm sous O. Le clou est à 30 cm sous O : elle est 20 cm sous lui.",
       "difficulty": 3
     },
     {
-      "prompt": "Un sauteur à l'élastique tombe d'un pont. L'élastique se tend après 15 m de chute, et la vitesse augmente encore jusqu'à 20 m. Entre 15 m et 20 m, comment évoluent les énergies du système {sauteur, élastique, Terre} ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "E_pp diminue, E_pe augmente, E_c augmente"
-        },
-        {
-          "id": "b",
-          "text": "E_pp diminue, E_pe augmente, E_c diminue",
-          "misconceptionTag": "phys.ep.formes-confondues"
-        },
-        {
-          "id": "c",
-          "text": "E_pp augmente, E_pe augmente, E_c diminue",
-          "misconceptionTag": "phys.ep.formes-confondues"
-        },
-        {
-          "id": "d",
-          "text": "E_pp diminue, E_pe reste nulle, E_c augmente",
-          "misconceptionTag": "phys.ep.formes-confondues"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le sauteur descend : E_pp diminue. L'élastique s'allonge : E_pe augmente. La vitesse croît encore : E_c augmente, car la perte de E_pp dépasse le gain de E_pe.",
+      "type": "numeric",
+      "prompt": "Un sauteur à l'élastique tombe d'un pont. Quand l'élastique commence à se tendre, E_c = 9,0 kJ. De cet instant au point le plus bas, où le sauteur s'arrête, E_pp diminue encore de 11 kJ. Sans frottement, quelle énergie élastique possède alors l'élastique, en kJ ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.2,
+        "unit": "kJ"
+      },
+      "explanation": "Quand il se tend, l'élastique ne possède encore rien. Au point le plus bas, E_c = 0 : les 9,0 kJ de E_c et les 11 kJ perdus par E_pp sont dans l'élastique, soit 20 kJ.",
       "difficulty": 3
     },
     {
@@ -63,7 +47,7 @@
         "tolerance": 0.005,
         "unit": "J"
       },
-      "explanation": "Aux deux extrémités E_c = 0 : la diminution totale de E_pp égale le gain du ressort, 0,80 J. À mi-chemin, E_pp a perdu 0,40 J, dont 0,20 J dans le ressort : E_c = 0,40 − 0,20 = 0,20 J.",
+      "explanation": "Aux deux extrémités E_c = 0 : la diminution totale de E_pp égale le gain du ressort, 0,80 J. À mi-chemin, E_pp a perdu 0,40 J, dont 0,20 J dans le ressort : E_c = 0,40 − 0,20 = 0,2 J.",
       "difficulty": 3
     },
     {
@@ -78,30 +62,35 @@
       "difficulty": 3
     },
     {
-      "prompt": "Deux billes identiques sont lâchées sans vitesse de la même hauteur, sur deux pistes sans frottement : l'une en pente raide, l'autre longue et douce. Toutes deux arrivent au même sol. Que dire de leurs vitesses au bas ?",
+      "type": "ordering",
+      "prompt": "Quatre billes identiques sont lâchées sans vitesse, sans frottement. Altitudes de départ puis d'arrivée. Piste P : 3,0 m et 2,0 m ; piste Q : 2,5 m et 0,5 m ; piste R : 1,8 m et 0,3 m ; piste S : 5,0 m et 4,4 m. Range les pistes de la plus petite vitesse d'arrivée à la plus grande.",
       "options": [
         {
           "id": "a",
-          "text": "La piste raide donne la plus grande vitesse",
-          "misconceptionTag": "phys.ep.facteur-oublie"
+          "text": "Piste P"
         },
         {
           "id": "b",
-          "text": "La piste longue donne la plus grande vitesse",
-          "misconceptionTag": "phys.ep.facteur-oublie"
+          "text": "Piste Q"
         },
         {
           "id": "c",
-          "text": "Les deux vitesses au bas sont égales"
+          "text": "Piste R"
         },
         {
           "id": "d",
-          "text": "La piste raide donne une vitesse double",
-          "misconceptionTag": "phys.ep.facteur-oublie"
+          "text": "Piste S"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La différence d'altitude est la même, donc la variation de E_pp aussi. Sans frottement, les deux billes gagnent la même énergie cinétique : même vitesse.",
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "c",
+          "b"
+        ]
+      },
+      "explanation": "Seule la différence d'altitude compte : P 1,0 m ; Q 2,0 m ; R 1,5 m ; S 0,6 m. Plus elle est grande, plus l'énergie cinétique gagnée et la vitesse sont grandes : S, P, R, Q.",
       "difficulty": 3
     }
   ]
