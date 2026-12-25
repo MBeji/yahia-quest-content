@@ -135,3 +135,18 @@ En passer au moins deux à trois bonnes réponses :
 | Figures à retoucher | 1 / 3 |
 
 **Verdict** : chapitre livrable après B-1, B-2 et les quatre MAJOR.
+
+## Re-vérification
+
+**Verdict : LIVRABLE.** Aucun BLOCKER ni MAJOR restant, 1 MINOR facultatif.
+
+- **À l'aveugle** : 26 questions relues sans clé (03 Q6 ; 05 Q3, Q4, Q5 ; 07 Q5 ; 14 Q3, Q5 ; les 8 « multi » ; les distracteurs neufs ; 02 Q3 et Q4). 26 accords sur 26, aucune seconde réponse défendable. Relecteur non neuf : j'avais proposé la plupart de ces textes.
+- **« Multi »** : 05 Q3 et 07 Q5 ont trois bonnes réponses, les six autres deux ; les places varient. L'ordre de 05 Q5 est désormais imposé par l'énoncé.
+- **Longueurs** : clé strictement la plus longue dans 10 Q4 seulement, d'un caractère.
+- **Cours contre fiche** : B-1 (« الأدوات تتراكم »), موران (« pas seulement entre nations ») et فولتير (« toujours des fourbes ») conformes. Kant : « ما دام مسالما » conforme. Définition du تسامح : l'ajout « وأنا قادر على الاعتراض » est cohérent avec la notice de غاندي (il n'y a tolérance que si l'on a le pouvoir d'agir) et enseigne ce que 14 Q3 demande. L'étape 4 de l'exemple n'énonce plus la thèse du sujet 2012, et l'étape 3 fonde toujours 03 Q1.
+- **Figure « عقل مشترك »** : vue à l'image, أولى à droite, ثالثة à gauche, rien de coupé ni de superposé.
+- **Moteur** : `content:check` passe ; `content:qa:strict` ne signale rien sur ce chapitre.
+
+**MINOR facultatif · 03 Q6, explication** (formule venue de ma proposition) : la tournure « استبدال للعلم به » se lit dans les deux sens.
+- **avant** : `فلا هو محو للمقدّس ولا استبدال للعلم به.`
+- **après** : `فليس المقصود محو المقدّس، ولا إحلال العلم محلّه.`
