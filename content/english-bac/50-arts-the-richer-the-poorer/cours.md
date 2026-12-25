@@ -153,7 +153,7 @@ Lottie believes she lives **frugally** to enjoy comfort later. The narrator judg
 | ----------------------- | ----------- | ------------------------------------------------ |
 | money and a house       | yes         | no                                               |
 | experiences and stories | very few    | many places and people                           |
-| love of life            | put off     | lights up even the poorest place in her memories |
+| love of life            | put off     | warms every memory she shares |
 
 ::: exemple
 Why can Lottie be called the poorer woman in one sense?
