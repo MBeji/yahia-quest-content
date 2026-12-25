@@ -191,6 +191,7 @@ Lecture des colonnes :
 | mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 0/23 | — pas d'examen national | écrire les 23 chapitres (campagne en cours) |
 | maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 0/20 | — pas d'examen national | écrire les 20 chapitres (en cours ; énoncés du manuel à ne pas reprendre marqués `[sic]` dans la fiche) |
 | mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 4/23 (01 à 04) | — pas d'examen national | écrire les chapitres 05 à 23 (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 0/33 | — pas d'examen national | écrire les 33 chapitres (campagne en cours) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
@@ -231,6 +232,7 @@ l'autre :
 
 | Niveau | Matière | Source | Ce qui bloque |
 | --- | --- | --- | --- |
+| 3ᵉ sec. Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | Tous niveaux | matières non recensées (histoire-géographie, éducation civique, technologie du collège, etc.) | manifestes `programmes-officiels/manifest/` | fiche à ouvrir ; `oeuvresARattacher` de `programme:etat` compte 113 manuels du CNP sans fiche |
 
@@ -321,6 +323,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
 | 3ᵉ secondaire Mathématiques : mathématiques (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-math/` |
+| 3ᵉ secondaire Économie et gestion : gestion (consignes, relectures R-7, audits) | `campagnes/gestion-3eme-sec-eco-gestion/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | 3ᵉ secondaire Sciences expérimentales : maths (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-sciences-exp/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
