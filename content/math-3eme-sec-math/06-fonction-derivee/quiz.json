@@ -2,29 +2,28 @@
   "title": "Test de compréhension ⭐ : Fonction dérivée",
   "questions": [
     {
-      "prompt": "Soit u(x) = (x² + 3)(2x − 1), définie sur ℝ. Quelle est sa fonction dérivée u′(x) ?",
+      "prompt": "Soit u(x) = 3x − 5/x², définie sur ]0, +∞[. Quelle est sa fonction dérivée u′(x) ?",
       "options": [
         {
           "id": "a",
-          "text": "4x",
-          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+          "text": "3 − 10/x³"
         },
         {
           "id": "b",
-          "text": "6x² − 2x + 6"
+          "text": "3 + 10/x³"
         },
         {
           "id": "c",
-          "text": "2x + 2",
+          "text": "3 − 5/(2x)",
           "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
         },
         {
           "id": "d",
-          "text": "6x² + 2x + 6"
+          "text": "3 + 10/x⁴"
         }
       ],
       "correctOption": "b",
-      "explanation": "C'est un produit : u′(x) = 2x(2x − 1) + 2(x² + 3) = 6x² − 2x + 6 ✓. On ne multiplie pas les deux dérivées entre elles.",
+      "explanation": "La dérivée de 1/x² est −2/x³. Donc celle de −5/x² est +10/x³, et u′(x) = 3 + 10/x³ ✓. On ne dérive pas seulement le dénominateur.",
       "difficulty": 1
     },
     {
@@ -115,7 +114,7 @@
     },
     {
       "type": "multi",
-      "prompt": "g est dérivable sur [−4, +∞[. Son tableau de variation : g(−4) = 3, puis g monte jusqu'à g(−1) = 6, descend jusqu'à g(2) = −2, puis monte vers +∞. La monotonie est stricte sur chacun de ces trois intervalles. Coche toutes les affirmations justes.",
+      "prompt": "g est dérivable sur [−4, +∞[. Son tableau de variation : g(−4) = 3, puis g monte jusqu'à g(−1) = 6, descend jusqu'à g(2) = −2, puis monte vers +∞. g est strictement monotone sur chacun de ces trois intervalles. Coche toutes les affirmations justes.",
       "options": [
         {
           "id": "a",

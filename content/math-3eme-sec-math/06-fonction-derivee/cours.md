@@ -146,7 +146,7 @@ f est dérivable sur ℝ avec f′(x) = 1/(1 + x²), et g(x) = f(2x − 1).
 > ⚠️ Piège classique : oublier le facteur α, et écrire g′(x) = f′(αx + β).
 
 ::: retenir
-La dérivée de f(αx + β) est α·f′(αx + β). Paire donne dérivée impaire, et inversement.
+La dérivée de f(αx + β) est α·f′(αx + β). f paire : f′ impaire. f impaire : f′ paire.
 :::
 
 ::: verifie À toi : le bon ensemble
@@ -264,10 +264,10 @@ Pour f(x) = x³ − 6x² + 9x − 2, on a f′(x) = 3(x − 1)(x − 3).
 :::
 
 ::: propriete
-**Compter les solutions** — Sur un intervalle où f est continue et strictement monotone, l'équation f(x) = m a une solution si m est une valeur prise par f sur cet intervalle. Elle n'en a alors qu'une. Sinon, elle n'en a aucune.
+**Compter les solutions** — f est **strictement croissante** sur un intervalle si a < b donne toujours f(a) < f(b), **strictement décroissante** si a < b donne toujours f(a) > f(b). Elle ne prend alors jamais deux fois la même valeur. Si de plus f est continue, l'équation f(x) = m a exactement une solution sur l'intervalle quand m est entre les valeurs (ou les limites) de f aux deux bouts. Une valeur au bout compte si ce bout appartient à l'intervalle. Sinon, il n'y a aucune solution.
 :::
 
-Pour les fonctions de cet exemple, on admet que chaque flèche traduit une variation stricte.
+Dans un tableau de variation, une flèche se lit comme une variation stricte. Ici, c'est justifié : f′ ne s'annule qu'en 1 et en 3, donc f n'est constante sur aucun intervalle.
 
 ::: exemple Résoudre graphiquement f(x) = 1
 

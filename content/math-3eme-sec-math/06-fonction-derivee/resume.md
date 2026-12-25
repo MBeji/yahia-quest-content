@@ -8,5 +8,5 @@
 - **Parité** : f paire donne f′ impaire ; f impaire donne f′ paire.
 - **Variations** (sur un intervalle) : f′ = 0 partout, f constante ; f′ ≥ 0, croissante ; f′ ≤ 0, décroissante.
 - **Extremum local** (intervalle ouvert) : il impose f′(a) = 0. Si f′ s'annule en changeant de signe, il y en a un.
-- **Équation f(x) = m** : sur chaque intervalle de stricte monotonie (f continue), au plus une solution ; vérifie que m est atteint.
+- **Équation f(x) = m** (f continue) : pour chaque flèche du tableau, une solution si m est entre les valeurs des deux bouts, aucune sinon. Un extremum commun à deux flèches compte une seule fois.
 - **Optimisation** : variable, intervalle, fonction, signe de la dérivée, conclusion.
