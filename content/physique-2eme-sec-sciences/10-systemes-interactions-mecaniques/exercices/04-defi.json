@@ -1,0 +1,122 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Chercher le centre d'inertie",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un chien tire un traîneau sur lequel est assis un enfant. On néglige l'air et on compte une force par flèche traversant la frontière. De {traîneau, enfant} à {chien, traîneau, enfant}, comment évolue le nombre de forces extérieures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il passe de 4 à 6",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        },
+        {
+          "id": "b",
+          "text": "Il passe de 4 à 5"
+        },
+        {
+          "id": "c",
+          "text": "Il passe de 4 à 7",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        },
+        {
+          "id": "d",
+          "text": "Il passe de 4 à 3",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au départ : deux poids, l'action de la neige et la traction du chien, soit 4. Ensuite : trois poids, la neige sur le traîneau et la neige sur les pattes, soit 5. La traction est devenue intérieure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil homogène de 30 cm est plié à angle droit : une branche de 20 cm sur l'axe x, une de 10 cm sur l'axe y. Quelles sont les coordonnées de son centre d'inertie, en cm ?\n<svg viewBox=\"0 0 320 170\"><title>Fil homogène plié à angle droit</title><path d=\"M260 130 L60 130 L60 30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"4\"/><text x=\"50\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"160\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 cm (axe x)</text><text x=\"68\" y=\"84\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cm (axe y)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3,3 ; 3,3)",
+          "misconceptionTag": "phys.dyn.barycentre-cote-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(5,0 ; 2,5)",
+          "misconceptionTag": "phys.dyn.barycentre-moyenne-simple"
+        },
+        {
+          "id": "c",
+          "text": "(6,7 ; 1,7)"
+        },
+        {
+          "id": "d",
+          "text": "(10 ; 5,0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les masses sont proportionnelles aux longueurs. Centres des branches : (10 ; 0) pour 20 cm et (0 ; 5) pour 10 cm. x = 20 × 10 / 30 ≈ 6,7 cm et y = 10 × 5 / 30 ≈ 1,7 cm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Debout sur le sol, un élève tire fortement sur ses propres chaussures pour se soulever. Pourquoi est-ce impossible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Force intérieure : elle ne peut déplacer son G"
+        },
+        {
+          "id": "b",
+          "text": "Ses bras tirent moins fort que la Terre ne l'attire",
+          "misconceptionTag": "phys.sys.interieures-deplacent-centre-inertie"
+        },
+        {
+          "id": "c",
+          "text": "La traction est annulée par la réaction du sol",
+          "misconceptionTag": "phys.sys.interne-externe-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La force des mains a le même sens que son poids"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les mains et les chaussures font partie du même système : la traction et la force opposée sont intérieures. Elles ne peuvent modifier ni la position ni la vitesse du centre d'inertie, quelle que soit la force musclaire.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tige très légère porte 200 g à l'abscisse 0 et 300 g à l'abscisse 40 cm. À quelle abscisse faut-il fixer une troisième masse de 500 g pour que le centre d'inertie soit à 35 cm, en cm ?",
+      "answerKey": {
+        "value": 46,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "La masse totale est 1 000 g : 1 000 × 35 = 200 × 0 + 300 × 40 + 500 × x. Donc 500 x = 23 000 et x = 46 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un disque homogène de rayon 12 cm (centre O) est percé d'un trou circulaire de rayon 4,0 cm, de centre C, tangent au bord en P (voir figure). À quelle distance de O se trouve le centre d'inertie de la pièce restante, en cm ?\n<svg viewBox=\"0 0 320 210\"><title>Disque percé d'un trou circulaire tangent au bord en P</title><circle cx=\"140\" cy=\"105\" r=\"90\" fill=\"#d1e7e0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"105\" r=\"30\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40 105 L262 105\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"6 3\"/><circle cx=\"140\" cy=\"105\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"140\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"200\" cy=\"105\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"200\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"230\" cy=\"105\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"241\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "Les aires sont comme les carrés des rayons : le trou vaut 1/9 du disque, la pièce 8/9, et OC = 8,0 cm. Disque entier = pièce + trou : 0 = (8/9)·(−OG) + (1/9)·8,0, donc OG = 1,0 cm, à l'opposé du trou.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une meule de 450 g est abîmée : son centre d'inertie G se trouve à 2,0 mm de son axe. On colle une petite masselotte ponctuelle à 9,0 cm de l'axe, du côté opposé à G. Quelle masse faut-il pour ramener le centre d'inertie de l'ensemble sur l'axe, en g ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "Le barycentre de la meule (en G) et de la masselotte doit être sur l'axe : 450 × 2,0 = m × 90, les distances étant en millimètres. Donc m = 10 g.",
+      "difficulty": 3
+    }
+  ]
+}
