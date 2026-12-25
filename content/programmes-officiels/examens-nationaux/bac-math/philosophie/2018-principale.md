@@ -57,7 +57,6 @@ En-tête imprimé : الجمهورية التونسية، وزارة الترب�
 
 ## Notes de lecture
 
-- « أناسَ » [sic], transcrit « أناسٍ ».
 - Page entièrement lisible, aucun mot douteux.
 - Piège du texte : l'objection (« قد يُعترض علينا بالقول ») occupe trois phrases ; ce n'est pas la thèse de l'auteur, qui y répond ensuite.
 - « حددّ » [sic].

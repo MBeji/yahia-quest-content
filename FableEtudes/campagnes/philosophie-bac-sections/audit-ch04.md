@@ -130,3 +130,34 @@ suffit à répondre. Textes proposés (clé marquée ✔) :
 55 questions (46 QCM, 4 multi, 3 appariements, 2 ordres) · 0 clé fausse · 0 BLOCKER · 11 MAJOR · 19 MINOR (3 de transcription ou de citation, 16 de rédaction).
 Lettres des 46 QCM : a 12, b 11, c 13, d 10. Doublon avec `philosophie-bac-lettres` : aucun relevé, sur énoncés et clés du chapitre 06 seulement.
 Les textes proposés ont été mesurés en longueur, pas passés dans les gates ni relus par un tiers.
+
+## Re-vérification
+
+Extraction refaite sans clés sur les dix missions, 55 questions relues, réponses arrêtées avant lecture des clés : **55/55 identiques**.
+Nouvelles : 06 Q1 c · Q2 b · Q3 a · Q4 d-c-a-e-b · Q5 a,b ; 09 Q4 a · Q5 c ; 14 Q1 a,c,e · Q4 c · Q5 a.
+
+**Verdict : LIVRABLE après un seul correctif (R1, MAJOR).** 0 BLOCKER, 0 clé fausse, aucune seconde réponse défendable. Six MINOR facultatifs.
+
+### Constat à corriger
+
+- **R1 · MAJOR · 12 Q3 · l'énoncé ne se lit plus seul.** Il demande une preuve de « موقف الكاتب من صلة الطاعة بالحريّة » sans dire ce qu'est cette position :
+  les options a (« من أطاع فقد تخلّى عن حريّته ») et c deviennent plausibles pour qui n'a pas le texte. L'explication parle encore de « التلازم », et la consigne officielle est déformée.
+  Avant : « استخراج حجّة من نصّ سبينوزا تسند موقف الكاتب من صلة الطاعة بالحريّة »
+  Après : « استخراج حجّة من نصّ سبينوزا تُثبت علاقة التلازم بين الطاعة والحريّة » (mots du sujet ; la légère aide donnée à Q5, m8, est préférable).
+
+### MINOR
+
+- **R2 · 07 Q5.** Depuis mon correctif m2, la clé répète l'énoncé (« ليست سببا كافيا للامتثال »). Après : « أنّ صحّة القانون شكلا لا تضمن وحدها حقّ المواطن، فيلزم النظر في عدالته ».
+- **R3 · 14 Q4.** Depuis mon correctif M6, la clé est la seule sans « لأنّ ». Après : « يصلح لأنّه ينفي حاجتها إلى سلطة تعلو الدول، لكن يبقى بيان كيف تُمارَس معها ».
+- **R4 · 06 Q1, Q2, Q3.** Clé la plus longue trois fois de suite, d'un caractère ou à égalité.
+  Q1 c, après : « قد يدلّ على الانتماء إلى دولة بعينها أو على مواطنة تتجاوزها، فيتغيّر الجواب معه ». Q3 b, après : « …ولا يزيدها العيش مع الناس شيئا يُذكر ».
+- **R5 · 06 Q5, explication, langue.** Avant « أمّا قول نيتشه … وقول إيبكتات بأصل أعلى من البلد يدفعان » — après « … فيدفعان ».
+- **R6 · 14 Q5 et 07 Q3.** Même distinction de كاستلاس (politique / nationale) dans deux missions. Tolérable : tâches différentes.
+- **R7 · `2018-principale.md`, notes.** La première note (« [sic], transcrit « أناسٍ » ») est devenue fausse, puisque le texte porte « أناسَ » ; elle double l'autre note [sic]. La supprimer.
+
+### Contrôles
+
+- **Appuis** : ابن خلدون (09 Q5), ماركس et هيوم (06 Q2, Q5), تاسان et كاستلاس (14 Q1, Q5) se retrouvent dans le cours, dans le bon sens.
+- **Doublons** avec `quiz.json`, `01-pratique`, `02-boss` et `03-revision` : M1, m4 et m5 levés ; aucun nouveau. Restent proches, sous un autre angle, 09 Q4 et `03-revision` Q3 (راولس).
+- **Fuites** : M3, M4, M11, m6 et m7 levées.
+- **Transcriptions** : « سياديٍّ عالميٍّ » (2016) et « أناسَ » (2018) conformes à l'image ; citations reportées dans 11 et 14 exactes.
