@@ -1,0 +1,133 @@
+{
+  "title": "⭐⭐ Révision (type examen) : résistance et matériaux",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La valeur numérique de la résistivité d'un métal (en Ω·m) est égale à la résistance, en Ω, de quel échantillon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un fil de 1 m et de section 1 mm²"
+        },
+        {
+          "id": "b",
+          "text": "Un cube de 1 mm d'arête, entre deux faces"
+        },
+        {
+          "id": "c",
+          "text": "Un cube de 1 m d'arête, entre deux faces"
+        },
+        {
+          "id": "d",
+          "text": "Un fil quelconque, quelle que soit sa forme",
+          "misconceptionTag": "phys.res.rho-depend-des-dimensions"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par définition, ρ est la résistance entre deux faces opposées d'un cube d'arête 1 m ✓. Un fil de 1 m et de section 1 mm² a une résistance un million de fois plus grande.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Exprime 470 000 Ω en MΩ.",
+      "answerKey": {
+        "value": 0.47,
+        "unit": "MΩ"
+      },
+      "explanation": "1 MΩ = 10⁶ Ω, donc 470 000 Ω = 470 000 / 10⁶ = 0,47 MΩ ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On remplace un fil de cuivre par un autre fil de cuivre deux fois plus long, à la même température. Que devient la résistivité du métal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste la même"
+        },
+        {
+          "id": "b",
+          "text": "Elle double",
+          "misconceptionTag": "phys.res.rho-depend-des-dimensions"
+        },
+        {
+          "id": "c",
+          "text": "Elle est divisée par 2",
+          "misconceptionTag": "phys.res.rho-depend-des-dimensions"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La résistivité caractérise le matériau, pas la forme : elle reste la même ✓. C'est la résistance R qui double avec la longueur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois brins identiques de 12 Ω chacun sont accolés sur toute leur longueur, comme un seul conducteur de section triple. Quelle est sa résistance en Ω ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "Ω"
+      },
+      "explanation": "La section est triplée et la longueur inchangée : R est proportionnelle à 1/S, donc R = 12 / 3 = 4 Ω ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À l'ohmmètre, un échantillon donne 820 Ω à 20 °C puis 460 Ω à 60 °C. Lequel de ces échantillons peut convenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un fil de fer",
+          "misconceptionTag": "phys.res.temperature-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Un fil de nichrome",
+          "misconceptionTag": "phys.res.temperature-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Un fil de constantan"
+        },
+        {
+          "id": "d",
+          "text": "De l'eau salée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La résistance diminue nettement quand la température s'élève : c'est le comportement d'une solution conductrice ✓. Celle du fer augmente, celle du nichrome augmente peu, celle du constantan ne change presque pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces affirmations sur la supraconductivité est exacte (θc : température critique) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tout métal devient supraconducteur s'il est assez froid",
+          "misconceptionTag": "phys.res.supraconducteur-tous"
+        },
+        {
+          "id": "b",
+          "text": "Au-dessous de θc, la résistivité devient nulle"
+        },
+        {
+          "id": "c",
+          "text": "À 20 °C, le cuivre est supraconducteur"
+        },
+        {
+          "id": "d",
+          "text": "Au-dessous de θc, la résistivité devient très grande",
+          "misconceptionTag": "phys.cond.conductibilite-resistivite-inverses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour certains matériaux, au-dessous d'une température critique θc, la résistivité devient nulle ✓. Ce n'est pas le cas de tous les matériaux, ni à la température ambiante.",
+      "difficulty": 2
+    }
+  ]
+}
