@@ -428,3 +428,217 @@ Page « Al-KASHI ou Al-KASHANI, Gamshid ibn Messaoud, perse, 1350?-1439? » : as
 - p.235 Activité 9 : unité OI déduite de la figure, non écrite dans l'énoncé.
 - `[?]` : aucun.
 
+## 2.15 Chapitre 15 — Les Nombres Complexes (manuel 222351, p.247–267)
+
+*2ᵉ partie, chapitre 5.* Titre exact : « Les Nombres Complexes ». Exergue (p.247) : « L'esprit de la géométrie circule à peu prés partout dans l'immense corps des mathématiques et c'est une erreur pédagogique majeure de chercher à l'éliminer » René Thom. Titres intérieurs : INTRODUCTION (p.247) ; Cours : OPÉRATIONS SUR LES NOMBRES COMPLEXES (p.248) ; CONJUGUÉ D'UN NOMBRE COMPLEXE (p.250) ; REPRÉSENTATION GÉOMÉTRIQUE D'UN NOMBRE COMPLEXE (p.252) ; MODULE D'UN NOMBRE COMPLEXE (p.253) ; PROPRIÉTÉS DU MODULE D'UN NOMBRE COMPLEXE (p.255) ; ARGUMENT D'UN NOMBRE COMPLEXE NON NUL (p.256) ; FORME TRIGONOMÉTRIQUE D'UN NOMBRE COMPLEXE (p.257) ; COLINÉARITÉ ET ORTHOGONALITÉ DE DEUX VECTEURS (p.260) ; Résumé (p.262–263) ; Exercices et Problèmes (p.264–266) ; Math et Culture (p.267).
+
+*Convention de cette fiche* : z̄ = conjugué ; le conjugué d'une expression longue est écrit conj(…), là où le manuel met une barre au-dessus de toute l'expression.
+
+### Introduction / activités préliminaires (p.247)
+
+- **Activité 1** : 1) résoudre dans ℕ puis dans ℤ x + 3 = 0 ; que remarquez-vous ? 2) dans ℤ puis dans ℚ 2x + 1 = 0 ; 3) dans ℚ puis dans ℝ x² − 2 = 0 ; 4) dans ℝ x² + 1 = 0. Suivent les deux bandeaux admis (voir VERBATIM), les exemples z₁ = 3 − 4i, z₂ = 5, z₃ = 2i et le vocabulaire.
+- **Activité 2** : 1) a, b, x, y réels ; montrer que si a + ib = x + iy alors a = x et b = y. 2) justifier : [Si a + ib = 0 alors a = 0 et b = 0]. 3) déterminer les réels x et y vérifiant (2x − 3y) + i(x − y) = 7 − 4i. (Complément du lecteur : x = −19, y = −15.)
+
+### Cours — activités
+
+**OPÉRATIONS SUR LES NOMBRES COMPLEXES** (p.248–249)
+
+- **Activité 3** (p.248) : mettre sous la forme x + iy les nombres z + z' et z − z' : 1) z = 1 + i, z' = 2 − 3i ; 2) z = 1/2 − 5i, z' = √2 + i ; 3) z = 7i, z' = −1 − 7i. (Complément du lecteur : 3 − 2i et −1 + 4i ; (1/2 + √2) − 4i et (1/2 − √2) − 6i ; −1 et 1 + 14i.)
+- **Activité 4** (p.248) : « En appliquant les mêmes règles de calcul que dans ℝ », calculer et mettre sous forme algébrique z·z' : 1) z = 2 + 3i, z' = −1 + i ; 2) z = 2i, z' = −3i ; 3) z = −1 + 5i, z' = 1/5 + 2i. Bandeau : « N'oublie pas que i² = −1 ». (Complément du lecteur : −5 − i ; 6 ; −51/5 − i.)
+- **Activité 5** (p.248) : z = a + ib, z' = a' + ib' ; donner la forme algébrique de z·z'.
+- **Activité 6** (p.248) : a) u = 5 − 3i, déterminer u' tel que u·u' = 1 ; b) z = a + ib non nul ; montrer qu'il existe un nombre complexe non nul z' tel que z·z' = 1 ; « z' est appelé l'inverse de z ; on le note 1/z ». (Complément du lecteur : u' = (5 + 3i)/34.)
+- **Activité 7** (p.249) : mettre sous forme algébrique : (1 + (1/3)i) + (−3 + (2/3)i) ; (−1 − i) + (1 + (1/2)i) ; −(−1 − i) ; (−3 + (2/3)i) − (1 + (1/3)i) ; (3 − 2i)·(1/3 + (1/2)i) ; 1/(3 − 4i) ; 1/i. (Complément du lecteur : −2 + i ; −i/2 ; 1 + i ; −4 + i/3 ; 2 + (5/6)i ; (3 + 4i)/25 ; −i.)
+- **Activité 8** (p.249) : avec les notations de la définition du quotient, montrer que z/z' = (1/(a'² + b'²))·[(aa' + bb') + i(a'b − ab')] ; déterminer la partie réelle puis la partie imaginaire de z/z'.
+- **Activité 9** (p.249) : 1) mettre sous forme algébrique (1 + i)/(1 − i) et (√2 + i)/(1 + 3i). 2) z₁ = √2 + i, z₂ = 1 + i√2, z₃ = −4 + 3i : forme algébrique de 1/z₂ ; 1/z₃ ; z₁/z₂ ; z₁/z₃. (Complément du lecteur : i ; [(3 + √2) + i(1 − 3√2)]/10 ; (1 − i√2)/3 ; (−4 − 3i)/25 ; (2√2 − i)/3 ; [(3 − 4√2) − i(4 + 3√2)]/25.)
+
+**CONJUGUÉ D'UN NOMBRE COMPLEXE** (p.250–251)
+
+- **Activité 10** (p.250) : conjugués de 2 + 3i ; √7 − i ; 2i + 1 ; i − 1 ; 2i ; 5/4.
+- **Activité 11** (p.250) : z ∈ ℂ ; a) comparer z et z̄ si z est réel ; b) si z est imaginaire pur.
+- **Activité 12** (p.250) : z = a + ib non nul. 1) montrer que z z̄ = a² + b² ; 2) en déduire 1/z = (1/(a² + b²))(a − ib) ; 3) forme algébrique de l'inverse de z = 3 − 2i, u = 1 + i, v = −1/2 + i√3/2. (Complément du lecteur : (3 + 2i)/13 ; (1 − i)/2 ; −1/2 − i√3/2.)
+- **Activité 13** (p.250) : z' ≠ 0. 1) vérifier que z/z' = (1/(z'·z̄'))×(z·z̄') ; 2) en déduire z/z' = (1/(a'² + b'²))[(aa' + bb') + i(a'b − ab')].
+- **Activité 14** (p.251) : montrer que pour tous z et z' : • conj(z + z') = z̄ + z̄' ; • conj(zz') = z̄·z̄' ; • conj(zⁿ) = (z̄)ⁿ, n entier naturel non nul ; • si z' ≠ 0 : conj(1/z') = 1/z̄' et conj(z/z') = z̄/z̄'.
+- **Activité 15** (p.251) : 1) z₀ = π − (2/5)i et λ = 5/(2π) ; forme algébrique de λz₀, λz̄₀ et conj(λz₀) ; que remarquez-vous ? 2) z ∈ ℂ, λ ∈ IR ; montrer que conj(λz) = λz̄. (Complément du lecteur : 5/2 − i/π ; 5/2 + i/π ; 5/2 + i/π.)
+- **Activité 16** (p.251) : 1) conjugué (forme algébrique non demandée) de 2 − 3i ; 8 + 5i ; (2 − 3i)/(8 + 5i) ; (1 − i)(5 + 6i) ; (3 + 5i)⁶. 2) forme algébrique de 1/(4 − 3i) et (3 + 2i)/(1 − i). (Complément du lecteur : 2) (4 + 3i)/25 ; (1 + 5i)/2.)
+- **Activité 17** (p.251) : z = a + ib. 1) a) calculer z̄ + z et z − z̄ ; b) en déduire Re(z) = (1/2)(z + z̄) et Im(z) = (1/(2i))(z − z̄). 2) établir : z est réel si et seulement si z = z̄ ; z est imaginaire pur si et seulement si z = −z̄.
+- **Activité 18** (p.251) : u complexe vérifiant u·ū = 1 et u ≠ 1. a) montrer que Z₁ = (1 + u)/(1 − u) est imaginaire pur ; b) montrer que pour tout complexe z, Z₂ = (z − u z̄)/(1 − u) est réel.
+
+**REPRÉSENTATION GÉOMÉTRIQUE D'UN NOMBRE COMPLEXE** (p.252–253)
+
+- Texte (p.252) : « On munit le plan d'un repère orthonormé (O, i⃗, j⃗). Ce plan est appelé alors le plan complexe. A tout nombre complexe z = x + iy où x et y sont deux réels, on associe l'unique point M(x, y) du plan et réciproquement. »
+- **Activité 19** (p.252) : 1) affixes de I, J, A, B, C et K sur la figure ; 2) affixes de OJ⃗ et OC⃗. Figure (coordonnées lues sur la figure) : I(1, 0), J(0, 1), A(−2, 3), B(4, 2), C(2, −2), K(0, −2).
+- **Activité 20** (p.252) : placer E(1 + i), F(−1), G(−i), H(−1 + 2i).
+- **Activité 21** (p.252) : 1) u⃗, v⃗ deux vecteurs, k réel ; montrer que a) z_{u⃗+v⃗} = z_u⃗ + z_v⃗ ; b) z_{ku⃗} = k z_u⃗. 2) montrer que z_{AB⃗} = z_B − z_A.
+- **Activité 22** (p.253) : E et F d'affixes 3 + 4i et 5 + 2i ; affixe du point G tel que OEFG soit un parallélogramme ; faire une figure. (Complément du lecteur : 2 − 2i.)
+- **Activité 23** (p.253) : 1) placer deux points distincts quelconques M et N ; 2) z₁, z₂ leurs affixes ; représenter S d'affixe z₁ + z₂ ; 3) représenter M₁ et M₂, images de z̄₁ et (−z₁) ; que remarquez-vous ?
+- **Activité 24** (p.253) : 1) I milieu de [AB] ; montrer que z_I = (z_A + z_B)/2 ; 2) G centre de gravité du triangle ABC ; montrer que z_G = (z_A + z_B + z_C)/3.
+
+**MODULE D'UN NOMBRE COMPLEXE** (p.253–254)
+
+- **Activité 25** (p.253) : z = x + iy, M(z). 1) exprimer OM en fonction de x et y ; 2) exprimer z z̄ en fonction de x et y ; conclure. Figure : M(z) dans le premier quadrant, projetés x et y en pointillés, vecteur OM⃗.
+- **Activité 26** (p.254) : M(z₁), N(z₂) ; montrer que MN = |z₂ − z₁|.
+- **Activité 27** (p.254) : 1) modules de 1 + i ; 1 − 2i ; √3/2 − (1/2)i ; 13 ; 5i ; −2 ; −3i ; cos θ + i sin θ (θ ∈ IR). 2) modules de 1 ; i ; −1 ; −i ; √2/2 + (√2/2)i ; montrer que les points images de ces cinq nombres appartiennent à un cercle que l'on précisera. (Complément du lecteur : 1) √2 ; √5 ; 1 ; 13 ; 5 ; 2 ; 3 ; 1.)
+- **Activité 28** (p.254) : z_A = 1 − (1/2)i, z_B = (5/2)i, z_C = 2 + (3/2)i. 1) représenter A, B, C ; 2) calculer AB, AC, BC ; 3) montrer que ABC est rectangle et isocèle. (Complément du lecteur : √10, √5, √5 ; rectangle isocèle en C.)
+- **Activité 29** (p.254) : z ∈ ℂ, comparer |z|, |z̄|, |−z| et |−z̄|.
+- **Activité 30** (p.254) : déterminer puis tracer l'ensemble des points M d'affixe z vérifiant : a) |z| = 1 ; b) |z − i + 2| = 2 ; c) |z − i| = 2 ; d) |z − 2| = |z − i| ; e) |z − 1 − i| = |z + i|. (Complément du lecteur : cercles de centre O et rayon 1, de centre d'affixe −2 + i et rayon 2, de centre d'affixe i et rayon 2 ; droites 4x − 2y − 3 = 0 et 2x + 4y − 1 = 0, médiatrices.)
+
+**PROPRIÉTÉS DU MODULE** (p.255)
+
+- **Activité 31** : vérifier que (z·z')·conj(zz') = (z z̄)·(z' z̄') ; en déduire |zz'| = |z||z'|.
+- **Activité 32** : 1) prouver : a) |z| = 0 ⇔ z = 0 ; b) |1/z| = 1/|z| (z ≠ 0) ; c) |z + z'| ≤ |z| + |z'| (Réfléchir à l'inégalité triangulaire). 2) en déduire : |zⁿ| = |z|ⁿ (n ∈ IN*) ; |z/z'| = |z|/|z'| (z' ≠ 0) ; |λz| = |λ||z| pour tout réel λ.
+- **Activité 33** : 1) calculer de deux façons le module de (1 − 2i)(1 + 3i) ; 2) module de a) (√3 + i)/(5 + 3i) ; b) (√3 − i)⁵/(1 + i√2)². (Complément du lecteur : 5√2 ; 2/√34 ; 32/3.)
+
+**ARGUMENT D'UN NOMBRE COMPLEXE NON NUL** (p.256–257)
+
+- **Activité 34** (p.256) : figure, repère orthonormé direct ; a) affixe du point R ; b) ensemble des mesures de l'angle (i⃗, OR⃗). Figure (lue) : R(1, 1), K(3, 3), T(4, 4), S(−2, −2), L(2, −2).
+- **Activité 35** (p.256) : 1) a) parmi les affixes de L, S, K et T, lesquelles ont même argument, à 2kπ près, que l'affixe de R ? b) un argument de l'affixe de chacun des autres points. 2) déterminer, en utilisant leurs images : arg(1), arg(i), arg(7), arg(−7) et arg(λi) où λ ∈ ℝ*. (Complément du lecteur : K et T ; S : −3π/4 ; L : −π/4 ; 0 ; π/2 ; 0 ; π ; π/2 si λ > 0, −π/2 si λ < 0.)
+- **Activité 36** (p.256) : lecture graphique d'un argument de 1 + i ; 3 + 3i ; 1 − i ; −1 + i ; −1 − i.
+- **Activité 37** (p.257) : z, z' non nuls. 1) interpréter géométriquement l'égalité de leurs modules ; 2) celle de leurs arguments à 2kπ près ; 3) en déduire : {z et z' sont non nuls ; z = z'} ⇔ {|z| = |z'| ; arg(z) = arg(z') + 2kπ, k ∈ ℤ}.
+- **Activité 38** (p.257) : 1) déduire du schéma les relations entre a) arg(z̄) et arg z ; b) arg(−z) et arg z ; c) arg(−z̄) et arg z. 2) déterminer arg z̄ et arg(−z) si a) arg(z) = 2π/3 + 2kπ ; b) arg(z) = −3π/5 + 2nπ. Schéma : rectangle centré en O, M(z) en haut à droite, M₁(z̄) en bas à droite, M₂(−z̄) en haut à gauche, M₃(−z) en bas à gauche. (Complément du lecteur : 1) −arg z ; π + arg z ; π − arg z, à 2kπ près ; 2) a) −2π/3 et −π/3 ; b) 3π/5 et 2π/5.)
+- **Activité 39** (p.257) : déterminer et représenter l'ensemble des points M d'affixe z : a) arg(z) = π/3 + 2kπ ; b) arg(2z) = π/2 + 2kπ ; c) arg(−2z) = π/4 + 2kπ ; d) arg(z̄) = π/4 + 2kπ, k ∈ ℤ. (Complément du lecteur : demi-droites d'origine O privées de O, d'angles π/3, π/2, −3π/4, −π/4.)
+
+**FORME TRIGONOMÉTRIQUE D'UN NOMBRE COMPLEXE** (p.257–260)
+
+- **Activité 40** (p.257–258) : z non nul, z = x + iy, M son image, r = OM, θ une mesure de (i⃗, OM⃗). 1) a) exprimer x et y en fonction de r et θ ; b) en déduire z = r(cos θ + i sin θ). 2) réciproquement, z = r(cos θ + i sin θ), r réel strictement positif : a) montrer que |z| = r ; b) α un argument de z, exprimer z en fonction de r et α ; c) en déduire α = θ + 2kπ, k ∈ ℤ. Figure p.258 : M(z), segment r, angle imprimé « ? » au lieu de θ (caractère perdu).
+- **Activité 41** (p.259) : 1) forme trigonométrique de √3 ; i√5 ; 1 + i ; 1/2 − i√3/2 ; cos α − i sin α ; −7(cos α + i sin α), α ∈ ℝ. 2) forme algébrique de z si a) |z| = 2 et arg z = π/3 + 2kπ ; b) |z| = 3 et arg z = −π/4 + 2kπ. (Complément du lecteur : [√3, 0] ; [√5, π/2] ; [√2, π/4] ; [1, −π/3] ; [1, −α] ; [7, α + π] ; 1 + i√3 ; (3√2/2)(1 − i).)
+- **Activité 42** (p.259) : z = r(cos α + i sin α), z' = r'(cos α' + i sin α'), r > 0, r' > 0. 1) forme trigonométrique de zz' ; en déduire arg(zz') = arg z + arg z' + 2kπ. 2) montrer que arg(1/z) = −arg z + 2kπ ; en déduire arg(z/z') = arg z − arg z' + 2kπ. 3) montrer que arg(zⁿ) = n arg z + 2kπ, k ∈ ℤ.
+- **Activité 43** (p.259) : 1) calculer de deux façons le module et un argument de (√3 − i)² ; 2) un argument de (√3 − i)¹². (Complément du lecteur : 4 et −π/3 ; 0.)
+- **Activité 44** (p.259) : forme trigonométrique de 2(1 + i) ; (1 − i)(1 + i√3) ; (−√2 − i√6)/i ; (−1 + i)³/(√3 + i)². (Complément du lecteur : [2√2, π/4] ; [2√2, π/12] ; [2√2, 5π/6] ; [√2/2, −π/12].)
+- **Activité 45** (p.260) : un argument de z si a) z réel strictement positif ; b) z réel strictement négatif ; c) z imaginaire pur (complément du lecteur : non nul ; π/2 ou −π/2 selon le signe de Im z).
+- **Activité 46** (p.260, « Choix d'un repère du plan adopté à une figure et travail avec les affixes ») : trois carrés isométriques accolés ; montrer, en utilisant les nombres complexes, que α + β = γ (on pourra considérer le repère orthonormé direct (A, AB⃗, AH⃗)). Figure : A, B, C, D alignés en bas, H, G, F, E en haut (E au-dessus de D) ; α, β, γ angles de [AE), [BE), [CE) avec la droite (AD). (Complément du lecteur : α = arg(3 + i), β = arg(2 + i), γ = arg(1 + i) et (3 + i)(2 + i) = 5 + 5i.)
+
+**COLINÉARITÉ ET ORTHOGONALITÉ DE DEUX VECTEURS** (p.260–261)
+
+- Texte (p.260) : A et B distincts d'affixes z_A et z_B, M défini par OM⃗ = AB⃗ : « On a alors z_M = z_B − z_A ».
+- **Activité 47** (p.260–261) : 1) démontrer les deux résultats encadrés en jaune a) et b) ; 2) en déduire les deux critères (alignement, perpendicularité), encadrés en jaune (voir VERBATIM).
+- **Activité 48** (p.261) : z_R = 2 + i, z_S = 4 + 2i, z_T = 5 + (5/2)i, z_M = 3 − i. a) affixes de RS⃗, RT⃗ et RM⃗ ; b) montrer que R, S, T sont alignés ; c) montrer que RSM est rectangle en R. (Complément du lecteur : 2 + i ; 3 + (3/2)i = (3/2)(2 + i) ; 1 − 2i = −i(2 + i).)
+
+### Cours — définitions, théorèmes, propriétés à retenir (VERBATIM)
+
+> **Bandeau admis** (p.247) — « On admet les deux résultats suivants: • Il existe un ensemble noté ℂ qui contient IR et dont l'un des éléments noté i est solution de l'équation x² + 1 = 0. • ℂ est appelé l'ensemble des nombres complexes • Tout élément z de ℂ s'écrit de manière unique sous la forme z = a + ib où a et b sont deux réels. » / « i est un élément de l'ensemble ℂ qui vérifie i² = −1 »
+
+> **Vocabulaire** (p.247) — « Si z = a + ib où a et b sont deux réels. a est la partie réelle de z, on la note Re (z). b est la partie imaginaire de z, on la note Im (z). L'écriture z = a + ib est appelée la forme algébrique de z (dite aussi forme cartésienne de z). • Si b = Im (z) = 0, z est dit réel. • Si a = Re (z) = 0, z est dit imaginaire pur. »
+
+> **Somme** (p.248) — « Par définition : z + z' = (a + a') + i (b + b') »
+
+> **Bandeau** (p.248) — « Les propriétés des opérations dans ℂ sont les mêmes que celles dans ℝ, avec i² = −1 »
+
+> **Théorème** (p.249) — « Pour tous nombres complexes z et z' avec z = a + ib et z' = a' + ib' où a, b, a' et b' sont des réels : z + z' = (a + a') + i (b + b') ; −z = −a − ib ; z − z' = (a − a') + i (b − b') ; zz' = (aa' − bb') + i (ab' + ba') ; Si z ≠ 0, 1/z = a/(a² + b²) + i (−b)/(a² + b²) »
+
+> **Définition** (p.249) — « Si z = a + ib et z' = a' + ib' où a, b, a' et b' sont des réels avec (a', b') ≠ (0,0). Le nombre complexe noté z/z' est défini par z/z' = z·(1/z') est appelé le quotient des deux nombres complexes z et z' »
+
+> **Définition** (p.250) — « Soit z = a + ib un nombre complexe où a et b sont deux réels. On appelle conjugué de z Le nombre complexe noté z̄ et défini par z̄ = a − ib »
+
+> **Méthode** (p.250) — « Pour déterminer la forme algébrique d'un quotient de deux nombres complexes, on multiplie le numérateur et le dénominateur par le conjugué du dénominateur »
+
+> **Définition** (p.252) — « Le point M du plan complexe qui représente le nombre z = x + iy ; est appelé le point image de z dans le plan complexe, on note M (z). On dit aussi que z est l'affixe du point M notée z_M ; ou encore z est l'affixe du vecteur OM⃗ et on la note z_{OM⃗} (ou Aff (OM⃗)) »
+
+> **Encadré** (p.252) — « • Deux points sont confondus si seulement si ils ont la même affixe. • Deux vecteurs sont égaux si seulement si ils ont la même affixe. • z_{MN⃗} = z_N − z_M » (« si seulement si » : tel qu'imprimé)
+
+> **Encadré** (p.253) — « - M(z) et N(z̄) sont symétriques par rapport à l'axe (O, i⃗) - M(z) et M'(−z) sont symétriques par rapport à l'origine O »
+
+> **Définition** (p.254) — « Soit z = x + iy où x et y sont des réels. On appelle module du nombre complexe z, le réel positif noté |z| et défini par : |z| = √(z z̄). On a ainsi |z| = OM »
+
+> **Définition** (p.256) — « Soit z un nombre complexe non nul d'image M dans le plan complexe muni du repère orthonormé direct (O, i⃗, j⃗). Toute mesure de l'angle (i⃗, OM⃗) est appelée un argument de z. »
+
+> **Notation** (p.256) — « Un argument d'un nombre complexe non nul z est noté arg(z) »
+
+> **Remarques** (p.256) — « • Le nombre complexe 0 est le seul qui n'a pas d'argument. • Si θ est un argument de z, tout autre argument de z est de la forme θ + 2kπ où k ∈ ℤ. On écrit arg(z) = θ + 2kπ »
+
+> **Théoréme et définition** (p.258) — « Soit z un nombre complexe non nul. • z s'écrit : z = r (cos θ + isin θ) avec r = |z| et θ = arg (z) + 2kπ, (k ∈ ℤ) • Si z = r (cos θ + isin θ) avec r > 0 Alors r = |z| et θ = arg (z) + 2kπ, (k ∈ ℤ). L'écriture z = r (cos θ + isin θ) est la forme trigonométrique de z. » En marge : « r et θ sont les coordonnées polaires du point M (z). On note z = [r , θ] »
+
+> **Bandeau de passage** (p.258) — « Forme algébrique z = x + iy → Forme trigonométrique z = r (cosθ + isinθ), r > 0 » : à l'aller « r = √(x² + y²) ; cosθ = x/r ; sinθ = y/r », au retour « x = r cosθ ; y = r sinθ »
+
+> **Encadré** (p.259) — « [r, θ].[r, θ'] = [rr', θ + θ'] `[sic : lire [r, θ].[r', θ']]` ; 1/[r, θ] = [1/r, −θ] ; [r, θ]/[r', θ] = [r/r', θ − θ'] `[sic : lire [r, θ]/[r', θ']]` ; [r, θ]ⁿ = [rⁿ, nθ], n ∈ IN* »
+
+> **Encadrés jaunes** (p.260) — « Soit A et B deux points distincts du plan : arg(z_B − z_A) = (i⃗, AB⃗) + 2kπ, k ∈ ℤ » / « Soit A, B et C trois points du plan ; deux à deux distincts : arg((z_C − z_A)/(z_B − z_A)) = (AB⃗,^AC⃗) + 2kπ, k ∈ ℤ »
+
+> **Encadrés jaunes** (p.261) — « Soit A, B et C trois points du plan, deux à deux distincts. a) A, B et C sont alignés si et seulement si : arg((z_C − z_A)/(z_B − z_A)) = kπ, k ∈ ℤ b) Les droites (AB) et (AC) sont perpendiculaires si et seulement si : arg((z_C − z_A)/(z_B − z_A)) = π/2 + kπ, k ∈ ℤ »
+
+### Exemples et exercices résolus
+
+- **Exemples** (p.258) : 1) z = √3 + i ; |z| = √(3 + 1) = 2 ; d'où z = 2(√3/2 + (1/2)i) = 2(cos π/6 + i sin π/6) ; « C'est la forme trigonométrique de z et on a ainsi |z| = 2 et arg z = π/6 + 2kπ, (k ∈ ℤ) ». 2) α ∈ IR ; « Cos α + iSin α est le nombre complexe de module 1 et dont un argument est α. » (Calculs refaits : justes.)
+- Aucun exercice résolu dans ce chapitre.
+
+### Activités calculatrice / logiciel
+
+Aucune.
+
+### Résumé du chapitre (p.262–263, verbatim)
+
+> « Le plan est rapporté au repère orthonormé direct (O, i⃗, j⃗). »
+> « L'affixe du point M de coordonnées (a, b) où a et b sont deux réels est le nombre complexe z = a + ib, on note z_M l'affixe de M. Un point M d'affixe z sera noté M (z). »
+> « L'affixe du vecteur u⃗(a ; b) où a et b sont deux réels est le nombre complexe z_u⃗ = a + ib »
+> « - M' (−z) est le symétrique de M (z) par rapport à O. - Si z = a + ib où a et b sont deux réels Le nombre complexe z̄ = a − ib est appelé le conjugué de z, M" (z̄) est le symétrique de M (z) par rapport à l'axe (O, i⃗) »
+> « |z| = √(a² + b²) = √(z.z̄). Quels que soient les nombres complexes non nuls z et z' : »
+
+> | Module | Argument (à chaque fois + 2kπ, k ∈ ℤ) |
+> |---|---|
+> | \|z.z'\| = \|z\|.\|z'\| | arg(zz') = argz + argz' + 2kπ |
+> | \|zⁿ\| = \|z\|ⁿ, n ∈ IN | arg(zⁿ) = n.argz + 2kπ |
+> | \|1/z\| = 1/\|z\| | arg(1/z) = −argz + 2kπ |
+> | \|z/z'\| = \|z\|/\|z'\|, (z' ≠ 0) | arg(z/z') = argz − argz' + 2kπ |
+> | \|z̄\| = \|z\| | arg(z̄) = −argz + 2kπ |
+> | \|−z\| = \|z\| | arg(−z) = π + argz + 2kπ |
+
+> (p.263) « [r, θ].[r, θ'] = [r.r', θ + θ'] `[sic : lire [r', θ']]` ; 1/[r, θ] = [1/r, −θ] ; [r, θ]/[r', θ'] = [r/r', θ − θ'] ; [r, θ]ⁿ = [rⁿ, nθ], n ∈ IN* »
+> (p.263) « - Soit z un nombre complexe non nul et M son image |z| = OM et arg (z) = (i⃗,^OM⃗) + 2kπ, k ∈ ℤ. - Soit M et M' les points d'affixes respectives z et z', (i⃗,^MM'⃗) = arg(z' − z) + 2kπ, k ∈ ℤ. MM' = |z' − z| - Soit u⃗ et u'⃗ deux vecteurs non nuls d'affixes respectives z et z', alors arg(z'/z) = (u⃗,^u'⃗) + 2kπ, k ∈ ℤ. »
+
+### Exercices et problèmes (p.264–266)
+
+« Pour tous les exercices, le plan est supposé muni d'un repère orthonormé (O, i⃗, j⃗) direct. » Consigne imprimée : « Dans les exercices de 1 à 7 mettre chacun des nombres complexes sous forme algébrique x + iy » `[sic : lire 1 à 4, les exercices 5 à 7 ayant leur propre consigne (conjugué)]`.
+
+1. (p.264) a) i − (3 + 2i) ; b) 3(4 + i) − 2(6 − 5i) ; c) (5 + 3i)² ; d) (5 − 3i)² ; e) (5 + 3i)(5 − 3i) ; f) i(i − 1).
+2. a) (1 + i)¹¹ ; b) (1 + i)⁴ ; c) (1 + i)²⁰⁰⁶.
+3. a) 1/i ; b) 1/(1 − i) ; c) 1/(2 − 3i) ; d) 1/(1/2 − i√3/2).
+4. a) (3 + 2i)/i ; b) (3 − 5i)/(2 − i) ; c) 1/(2 + i) ; d) (i − 1)/(i + 1) ; e) (√3 + i)/(√3 − i) ; f) (−5 + i)/(11 + 3i).
+   « Dans les exercices suivants de 5 à 7 déterminer le conjugué de chaque nombre complexe (on ne demande pas forcement la forme algébrique). »
+5. a) 11 − 3i ; b) 7i ; c) 5i − 9 ; d) i(13 − 6i).
+6. a) (−13i − 2)(2 + i) ; b) (2 + 5i)⁵ ; c) (2 + i)(1 − 3i)⁴.
+7. a) (8 + 5i)/(2 − 3i) ; b) i(1 − 8i)/(7 + 3i)² ; c) 2/(1 + i) − 3/(1 − i).
+8. α = (3 − i)/(7 + 12i) et β = (3 + i)/(7 − 12i) ; montrer sans faire de calcul que α + β est réel et que α − β est imaginaire pur.
+9. Module et un argument de a = 5 ; b = −√3 ; c = π/4 ; d = −i ; e = 13i.
+10. Module et un argument de z₁ = 1/2 + (√3/2)i ; z₂ = √2/2 − (√2/2)i ; z₃ = −1 − i√3 ; z₄ = −3 + 4i ; z₅ = −5(cos π/25 + i sin π/25) ; z₆ = 5(sin π/25 + i cos π/25). (Complément du lecteur : z₄ n'a pas d'argument remarquable : cos θ = −3/5, sin θ = 4/5.)
+11. Parties réelles et imaginaires, module ρ et argument θ donnés : a) ρ = 5, θ = 0 ; b) ρ = 3, θ = π ; c) ρ = 1/2, θ = 10π ; d) ρ = 2, θ = 2π/3 ; e) ρ = 1, θ = 143π/3.
+12. z = (5 + 11i√3)/(7 − 4i√3). a) forme algébrique ; b) module et un argument de z. (Complément du lecteur : z = −1 + i√3.)
+13. (p.265) z₁ = 1 + i, z₂ = √3 − i. a) modules et arguments ; b) forme algébrique et forme trigonométrique de z₁·z₂ ; c) en déduire les valeurs exactes de cos π/12 et sin π/12.
+14. Ensemble des points M dont l'affixe z vérifie a) |z| = 3 ; b) arg(z) = π/4 + 2kπ.
+    « Dans les exercices de 15 à 17 ; déterminer et représenter l'ensemble E des points M dont l'affixe z vérifie la condition imposée de l'une de deux manières suivantes (à votre choix) : • Algébriquement ; en posant z = x + iy. • Géométriquement ; en interprétant le module en terme de distance. »
+15. a) |z| = 2√2 ; b) |z − 5i| = 3.
+16. |z − 1 + i| = 3/2 ; |z̄ + i| = 2 ; |z| = |z − 1 − 3i| ; |z − 2 + i| = |z̄ + 3i|.
+17. |z'| = 4 où z' = −2iz + 1 − 4i ; |z"| = 1 où z" = (z + i)/(1 + i − z).
+18. Quels sont les nombres complexes z tels que z et z² aient le même module ?
+19. Figure (coordonnées lues sur la figure) : A(1, 1), B(−1, 2), C(−2, 0), D(3, −1), E(0, −2). 1) affixes a) des points O, A, B, C, D, E ; b) des vecteurs OB⃗, AD⃗, BC⃗, CD⃗ et EB⃗. 2) vérifier que ADEC est un parallélogramme.
+20. j = −1/2 + i√3/2. 1) calculer j² et en déduire 1 + j + j² = 0 ; j³ = 1 ; 1/j = j² = j̄. 2) A(1), H(j), K(j²) : a) calculer |j| et |j²| ; b) placer A, H, K ; c) montrer que AHK est équilatéral par l'une des deux méthodes : i) calcul de AH, AK et KH ; ii) détermination de deux angles parmi les trois angles du triangle.
+21. Forme trigonométrique de −5 ; 3 ; 2/i ; 3i ; −3/i ; 3 − 3i ; 2i − 2√3.
+22. (p.266) Forme trigonométrique de (1 + i)⁵ ; (1 + i√3)⁴ ; (1 + i√3)⁴/(1 + i)⁵ ; cos π/7 − i sin π/7 ; sin π/7 + i cos π/7 ; (i/(1 + i))²⁰⁰⁷.
+23. Montrer que (−1 − i)¹⁵ = −128 + 128i. (Complément du lecteur : égalité vérifiée.)
+24. z = 1 − i√3. 1) forme trigonométrique ; 2) en déduire la forme algébrique de Z = (1 − i√3)⁹. (Complément du lecteur : −512.)
+25. x réel, z = (x − 1)(cos π/4 + i sin π/4). 1) module et un argument de z ; 2) montrer que z²⁰⁰⁸ est un nombre réel, préciser son signe. (Complément du lecteur : trois cas x > 1, x < 1, x = 1 ; pour x = 1, z = 0 n'a pas d'argument.)
+26. 1) module et un argument de z₁ = −1 − i et z₂ = −1 + i√3 ; 2) Z = z₁/z₂, partie réelle et partie imaginaire de Z ; 3) en déduire cos 7π/12 et sin 7π/12.
+27. 1) forme algébrique puis forme trigonométrique de Z = (−1 + i√3)/(1 + i) ; 2) en déduire les valeurs exactes de cos 5π/12 et sin 5π/12.
+28. a = 3 + i ; α, β, γ arguments respectifs de a, ia et −ia. 1) comparer les modules de a, ia et −ia ; 2) exprimer β puis γ en fonction de α ; 3) placer A, B, C d'affixes a, ia et −ia ; 4) « Quelle est la nature du triangle OBC » `[sic : B(ia) et C(−ia) sont symétriques par rapport à O, donc O, B, C sont alignés et il n'y a pas de triangle ; probablement ABC, rectangle isocèle en A]` ; 5) en remarquant que (OA⃗,^OB⃗) = (i⃗,^OB⃗) − (i⃗,^OA⃗) + 2kπ, déterminer une mesure de (OA⃗, OB⃗) ; en déduire la nature du triangle OAB. (Complément du lecteur : π/2 ; OAB rectangle isocèle en O.)
+
+### Math et culture (p.267)
+
+« L'évolution vers des théories rigoureuses » : tableau L'intuition (XVIᵉ siècle, Italie, naissance des nombres imaginaires) ; Le doute (colonne vide) ; 1746 d'Alembert « démontre » que tous les complexes sont du type a + ib ; La rigueur : fin XVIIIᵉ – début XIXᵉ, Wessel, Gauss, Argand, Cauchy (représentation géométrique) ; 1853 Hamilton (théorie rigoureuse).
+« La paternité du vocabulaire » : Imaginaire : Descartes, 1637 ; Nombre complexe : Gauss, 1831 ; Module : Argand, 1806 ; Notation |z| : Weierstrass ; Argument : Cauchy, 1838 ; Notation i : Euler, 1777.
+
+### Vocabulaire et notations du manuel
+
+- Ensemble ℂ ; i² = −1 ; forme algébrique (ou cartésienne) z = a + ib ; Re(z), Im(z) ; réel, imaginaire pur (0 est donc à la fois réel et imaginaire pur selon la définition imprimée).
+- Conjugué z̄ ; module |z| ; argument arg(z) = θ + 2kπ, k ∈ ℤ (jamais [2π]) ; forme trigonométrique r(cos θ + i sin θ), notée **[r, θ]** (coordonnées polaires).
+- Plan complexe, point image M(z), affixe z_M, affixe d'un vecteur z_{AB⃗} ou Aff(OM⃗) ; repère orthonormé (direct dès qu'il y a un argument) (O, i⃗, j⃗), et non (O, u⃗, v⃗).
+- Module et argument notés aussi ρ et θ (ex. 11) ; j = −1/2 + i√3/2 (ex. 20).
+
+### Bornes de scope
+
+- ✅ INCLUS : opérations, inverse, quotient, conjugué et ses propriétés ; affixe d'un point, d'un vecteur, d'un milieu, d'un centre de gravité ; module et distance ; argument et angle orienté ; forme trigonométrique, produit, inverse, quotient, puissance n ∈ IN* ; ensembles de points |z − a| = r, |z − a| = |z − b|, arg z = θ ; alignement et orthogonalité par arg((z_C − z_A)/(z_B − z_A)).
+- ⛔ EXCLU : notation exponentielle e^{iθ} ; formules nommées de Moivre et d'Euler ; équations du second degré dans ℂ ; racines n-ièmes ; écriture complexe des transformations du plan.
+
+### Sondage et incertitudes
+
+- Pages lues sur image : 247 à 267, toutes ; agrandissements p.251, 259 et 265.
+- `[sic]` : p.259 encadré (deux primes oubliés) et p.263 (un prime oublié) ; p.264 consigne « de 1 à 7 » ; p.266 ex. 28 4) (triangle OBC plat). Caractère perdu : p.258 figure (« ? » pour θ). La couche texte imprime « r < 0 » p.258 : l'image porte r > 0.
+- Coordonnées des points des figures p.252, 256 et 265 : lues sur les figures.
+- `[?]` : aucun.

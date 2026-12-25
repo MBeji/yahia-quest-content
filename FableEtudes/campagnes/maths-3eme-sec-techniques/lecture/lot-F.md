@@ -385,3 +385,176 @@ Pas de page « Math et culture » dans ce chapitre (seulement les deux citations
 - Erreurs `[sic]` : p.287 (ligne répétée du plan) ; p.292 (act. 13, c' oublié) ; p.295 (act. 20, « de P ») ; p.295 (act. 21, v⃗ puis u'⃗) ; p.296 (act. 21, D' pour D'') ; p.296 (équations des 2ᵉ et 3ᵉ droites) ; p.300 (act. 27 : d pour d', « a b c ≠ 0 », signe de a'). S'y ajoute l'énoncé imprécis de l'encadré p.295 (vecteur nul).
 - Aucun `[?]`.
 
+## 2.18 Chapitre 18 — Produit scalaire dans l'espace. Activités dans un repère orthonormé (manuel 222351, p.306–322)
+
+2ᵉ partie, chapitre 8. Plan constaté : Introduction (p.306–307) ; Cours (p.308–318 : « Produit scalaire dans l'espace » ; « Orthogonalité et produit scalaire » ; « Activité dans un repère orthonormé de l'espace » ; « Vecteur normal à un plan » ; « Distance d'un point à un plan ») ; Résumé (p.319) ; Exercices et Problèmes (p.320–322). Ni page « Math et culture », ni activité calculatrice/logiciel.
+
+### Introduction / activités préliminaires (p.306–307)
+
+- **Activité 1** (p.306) : cube ABCDEFGH. a- Montrer que les droites (AB) et (DH) sont orthogonales. b- Citer d'autres droites orthogonales à (AB). *Figure* : ABCD en bas, E au-dessus de A, F de B, G de C, H de D ; D sommet caché. (Complément du lecteur : (AE), (BF), (CG), (AD), (BC), (EH), (FG)…)
+- **Activité 2** (p.306) : tétraèdre ABCD tel que (AB) ⊥ (CD) ; H est le pied de la hauteur issue de B dans le triangle BCD. a- Montrer que (CD) est perpendiculaire au plan (ABH). b- En déduire que [AH] est la hauteur issue de A dans le triangle ABH [sic ; juste : dans le triangle ACD]. *Figure* : A en haut, B à gauche, D à droite, C en bas, H sur [CD] ; [BD] et [BH] en pointillés.
+- **Activité 3** (p.306) : « Compléter les phrases suivantes et répondre aux questions : • Si les droites D et D' sont parallèles et D est perpendiculaire au plan P alors... • Si les droites D et D' sont perpendiculaires au plan P alors... • Si les deux plans P et P' sont parallèles et si la droite D est perpendiculaire à P alors... • Etant donné un plan P et un point M de l'espace. Existe-t-il une droite D passant par M et perpendiculaire à P ? est-elle unique ? • Etant donné une droite D et un point M de l'espace. Existe-il un plan P passant par M et perpendiculaire à D ? P est il unique ? »
+  Réponses (complément du lecteur) : D' ⊥ P ; D // D' ; D ⊥ P' ; oui, unique ; oui, unique.
+- **Activité 4** (p.307) : parallélépipède rectangle ABCDA'B'C'D', AB = a, AD = b, AA' = c. 1) a) Montrer que ACC' est un triangle rectangle. b) En déduire que AC' = √(a² + b² + c²). 2) a) Montrer que les plans (ABC) et (ACC') sont perpendiculaires. b) Citer d'autres plans perpendiculaires à (ABC). *Figure* : impression défectueuse (faces en noir) ; [AC] et [AC'] en pointillés.
+- **Activité 5** (p.307) : répondre par vrai ou faux (réponses : complément du lecteur ; il n'y a pas d'item g).
+  a) « Deux plans perpendiculaires à un même troisième sont parallèles » (faux).
+  b) « Si deux plans sont parallèles, toute droite perpendiculaire à l'un est perpendiculaire à l'autre » (vrai).
+  c) « Par un point on peut mener un plan et un seul perpendiculaire à un plan donné. » (faux, il y en a une infinité)
+  d) « Si deux plans sont perpendiculaires toute droite perpendiculaire à l'un est parallèle à l'autre. » (vrai, le cas « contenue dans » étant compris)
+  e) « Si deux plans sont perpendiculaires toute droite parallèle à l'un est perpendiculaire à l'autre. » (faux)
+  f) « Si deux droites sont parallèles tout plan perpendiculaire à l'une est perpendiculaire à l'autre. » (vrai)
+  h) « Si deux plans sont perpendiculaires à un même plan alors leur intersection est une droite perpendiculaire à ce plan. » (faux tel quel, les deux plans pouvant être parallèles ; vrai s'ils sont sécants)
+
+### Cours — activités (p.308–316)
+
+**Produit scalaire dans l'espace (p.308–309)**
+
+- **Activité 6** (p.308) : cube ABCDA'B'C'D' de côté a. a) Montrer que A'C'⃗ = AC⃗. b) En déduire que AB⃗.A'C'⃗ = a². c) Calculer AB⃗.B'D'⃗ et BC⃗.A'B'⃗. (Complément du lecteur : −a² ; 0.)
+- **Activité 7** (p.309) : tétraèdre ABCD tel que AB = AC = 3, AD = 4, (AB) ⊥ (AC), (AD) ⊥ (AB) et (AD) ⊥ (AC). H milieu de [BC]. a- Montrer que (DH) ⊥ (BC). b- Calculer AB⃗.AD⃗ ; AC⃗.CB⃗ ; BA⃗.BD⃗ ; DA⃗.DH⃗ ; HA⃗.HD⃗ ; BC⃗.BD⃗ et BA⃗.BH⃗. *Figure* : D au-dessus de A (sommet caché), B à gauche, C à droite, H sur [BC].
+  Réponses (complément du lecteur) : 0 ; −9 ; 9 ; 16 ; 9/2 ; 9 ; 9/2.
+- **Activité 8** (p.309) : « On admet que le produit scalaire dans 𝒲 possède les mêmes propriétés que le produit scalaire dans 𝒱, rappeler ces propriétés. »
+  Rappel (complément du lecteur) : u⃗.v⃗ = v⃗.u⃗ ; u⃗.(v⃗ + w⃗) = u⃗.v⃗ + u⃗.w⃗ ; (αu⃗).v⃗ = α(u⃗.v⃗) ; (u⃗ ± v⃗)² = u⃗² ± 2u⃗.v⃗ + v⃗² ; (u⃗ + v⃗).(u⃗ − v⃗) = u⃗² − v⃗².
+- **Exercice** (p.309) : ‖u⃗‖ = 1, ‖v⃗‖ = 2 et u⃗.v⃗ = 3/2. Calculer (u⃗ + v⃗)², (u⃗ − v⃗)², (u⃗ + v⃗).(u⃗ − v⃗). (Complément du lecteur : 8 ; 2 ; −3.)
+
+**Orthogonalité et produit scalaire (p.309–310)**
+
+- **Activité 9** (p.309) : u⃗ et v⃗ deux vecteurs de 𝒲, A, B, C tels que u⃗ = AB⃗, v⃗ = AC⃗. Montrer que (AB) ⊥ (AC) équivaut à u⃗.v⃗ = 0. (Complément du lecteur : u⃗ et v⃗ supposés non nuls.)
+- **Exercice 1** (p.310) : tétraèdre ABCD vérifiant (AC) ⊥ (BD) et (AB) ⊥ (CD). Démontrer que BC⃗.AD⃗ = 0. *Figure* : A en haut, B à gauche, D à droite, C en bas, [BD] en pointillés.
+- **Exercice 2** (p.310) : ‖u⃗‖ = ‖v⃗‖. Montrer que (u⃗ + v⃗) ⊥ (u⃗ − v⃗).
+
+**Activité dans un repère orthonormé de l'espace (p.310–312)**
+
+- **Activité 10** (p.310) : parallélépipède rectangle ABCOEFGH tel que OA = 4, AB = 5 et AE = 3. I, J, K points de [OA], [OC] et [OH] tels que OI = OJ = OK = 1. 1°) Calculer OI⃗.OJ⃗, OI⃗.OK⃗, OJ⃗.OK⃗, OI⃗², OJ⃗², OK⃗². 2°) Repère (O, OI⃗, OJ⃗, OK⃗) ; u⃗(x, y, z) et v⃗(x', y', z'). Calculer u⃗.v⃗ et comparer avec le réel xx' + yy' + zz' : a) u⃗ = AB⃗, v⃗ = EG⃗ ; b) u⃗ = GF⃗, v⃗ = OC⃗ ; c) u⃗ = OF⃗, v⃗ = OB⃗. *Figure* : O derrière à gauche en bas, A devant à gauche, B devant à droite, C derrière à droite ; E, F, G, H au-dessus de A, B, C, O.
+  Réponses (complément du lecteur) : 0, 0, 0, 1, 1, 1 ; a) 25 ; b) 0 ; c) 41.
+- **Activité 11** (p.311) : base orthonormée B ; u⃗(x, y, z) et v⃗(x', y', z'). Montrer que : a) u⃗.v⃗ = xx' + yy' + zz' ; b) ‖u⃗‖ = √(x² + y² + z²) ; c) u⃗ ⊥ v⃗ ⇔ xx' + yy' + zz' = 0.
+- **Exercice** (p.311) : base orthonormée ; u⃗(2, 5, 3), v⃗(4, 3, −2) et w⃗(3, 0, −2). a- Calculer u⃗.v⃗, u⃗.w⃗, v⃗.w⃗, u⃗.(2u⃗ − 3v⃗), ‖u⃗‖ et ‖v⃗‖. b- h⃗(x, 1, 4) : déterminer x tel que h⃗ ⊥ u⃗. (Complément du lecteur : 17 ; 0 ; 16 ; 25 ; √38 ; √29 ; x = −17/2.)
+- **Activité 12** (p.311) : repère orthonormé ; A(3, −1, 2), B(−2, 3, 4) et C(5, 2, 1). a- Calculer AB, AC et BC. b- Calculer AB⃗.AC⃗. En déduire que (AB) ⊥ (AC). c- Retrouver ce résultat en utilisant le théorème de Pythagore. (Complément du lecteur : √45 = 3√5 ; √14 ; √59 ; 0.)
+- **Activité 13** (p.312) : base orthonormée B ; a⃗(3, 0, 4), b⃗(−4, 5, 3) et c⃗(−4, −5, 3). 1) Calculer a⃗.b⃗, a⃗.c⃗, b⃗.c⃗, ‖a⃗‖, ‖b⃗‖ et ‖c⃗‖. 2) a'⃗ = (1/5)a⃗, b'⃗ = (1/(5√2))b⃗ et c'⃗ = (1/(5√2))c⃗ : vérifier que B' = (a'⃗, b'⃗, c'⃗) est une base orthonormée de 𝒲. 3) u⃗(x, y, z) dans B ; on pose u⃗ = Xa'⃗ + Yb'⃗ + Zc'⃗. a- Montrer que X = u⃗.a'⃗, Y = u⃗.b'⃗ et Z = u⃗.c'⃗. b- En déduire X, Y et Z en fonction de x, y et z.
+  Réponses (complément du lecteur) : 0, 0, 0, 5, 5√2, 5√2 ; X = (3x + 4z)/5, Y = (−4x + 5y + 3z)/(5√2), Z = (−4x − 5y + 3z)/(5√2).
+- **Exercices** (p.312) : 1) A(1, 1, 1), B(2, −1, 2) et C(4, −1, −6). a- Montrer que AB⃗ et AC⃗ sont orthogonaux. b- Calculer CA⃗.CB⃗ et cos ACB. 2) A(1, −2, 3), B(4, 3, 2) et u⃗(2, −1, 3). Déterminer l'ensemble des points M de ℰ tels que (MA⃗ + MB⃗).u⃗ = 0.
+  (Complément du lecteur : 1) 62 ; √(31/34) ; 2) le plan 2x − y + 3z − 12 = 0, passant par le milieu de [AB] et de vecteur normal u⃗.)
+
+**Vecteur normal à un plan (p.313–315)**
+
+- **Activité 14** (p.313) : A(−2, 1, 3), n⃗(1, −1, 3), E = {M(x, y, z) ∈ ℰ, AM⃗.n⃗ = 0}. a- Montrer que M ∈ E ⇔ x − y + 3z − 6 = 0. b- Reconnaître l'ensemble E et vérifier que A ∈ E.
+- **Activité 15** (p.313) : P : ax + by + cz + d = 0 ; A(x₀, y₀, z₀) un point de P et n⃗(a, b, c). a- Montrer que M ∈ P ⇔ a(x − x₀) + b(y − y₀) + c(z − z₀) = 0. b- En déduire que M ∈ P ⇔ AM⃗.n⃗ = 0.
+- **Activité 16** (p.313–314) : P : 6x − 4y + 2z + 5 = 0 ; D : { x = 1 − 3α ; y = 2 + 2α ; z = −1 − α } et D' : { x = 2 − β ; y = 3 + β ; z = −4 + 5β }. 1°) a- Vecteur normal n⃗ à P et vecteur directeur u⃗ de D. b- Montrer que n⃗ et u⃗ sont colinéaires. c- Qu'en déduit-on pour P et D ? 2°) a- Vecteur directeur u'⃗ de D'. b- Calculer n⃗.u'⃗. c- Qu'en déduit-on pour P et D' ? 3°) Montrer que D et D' sont orthogonales. (Complément du lecteur : n⃗ = −2u⃗, D ⊥ P ; n⃗.u'⃗ = 0, D' // P, strictement.)
+- **Activité 17** (p.314) : P : x − 3y + 2y − 3 = 0 [sic ; juste : x − 3y + 2z − 3 = 0], P' : x + y + z − 5 = 0, P'' : −3x + 9y − 6z + 8 = 0. a- Vecteurs normaux n⃗, n'⃗ et n''⃗ de P, P' et P''. b- Calculer n⃗.n'⃗. Qu'en déduit-on pour P et P' ? c- Montrer que n⃗ et n''⃗ sont colinéaires. Qu'en déduit-on pour P et P'' ? (Complément du lecteur : 0, P ⊥ P' ; n''⃗ = −3n⃗, P // P'', strictement.)
+- **Exercice** (p.315) : P : x + 2y + 2z + 1 = 0 ; Q : 2x + y − 2z − 1 = 0. 1°) a- Montrer que Q ⊥ P. b- Représentation paramétrique de Δ, intersection de P et Q. c- Vecteur directeur u⃗ de Δ. 2°) a- Équation cartésienne du plan R perpendiculaire à Δ et passant par A(1, −1, 0). c- [numérotation du manuel, pas de b-] Vérifier que R est perpendiculaire aux deux plans P et Q. (Complément du lecteur : u⃗(2, −2, 1), A ∈ Δ ; R : 2x − 2y + z − 4 = 0.)
+
+**Distance d'un point à un plan (p.315–316)**
+
+- **Activité 18** (p.315) : P : x − 3y + √6 z + 3 = 0 et A(1, 2, √6). 1) Représentation paramétrique de la droite D passant par A et perpendiculaire à P. 2) a) Coordonnées du point d'intersection H de D et P. b) Calculer AH. (Complément du lecteur : H(3/4, 11/4, 3√6/4) ; AH = 1.)
+- **Activité 19** (p.316) : P : ax + by + cz + d = 0 et A(x₀, y₀, z₀). La droite D passant par A et perpendiculaire à P coupe P en H(x₁, y₁, z₁) ; n⃗(a, b, c) normal à P. But : calculer « **la distance de A au plan P** c'est-à-dire la distance AH ». 1) a) Montrer qu'il existe un réel α tel que AH⃗ = αn⃗. b) En déduire que AH = |α|√(a² + b² + c²) (1) et { x₁ = x₀ + αa ; y₁ = y₀ + αb ; z₁ = z₀ + αc }. 2) a) Montrer que a(x₀ + αa) + b(y₀ + αb) + c(z₀ + αc) + d = 0. b) En déduire que α = −(ax₀ + by₀ + cz₀ + d)/(a² + b² + c²) (2). c) Déduire de (1) et (2) que AH = |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²). *Figure* : droite verticale D passant par A et H ; le plan n'est pas visible à l'impression.
+- **Exercice** (p.316) : déterminer d(A, P) : a) A(1, −1, 1), P : 2x − 3y + 2z − 4 = 0 ; b) A(3, −1, 2), P : −x − 2y + 3z − 5 = 0 ; c) A(2, 1, 3), P : { x = 1 + 3α − β ; y = 2 − α ; z = −1 + 2α − β }. (Complément du lecteur : 3/√17 ; 0 ; P : x + y − z − 4 = 0, d = 4/√3.)
+
+### Cours — définitions, théorèmes, propriétés à retenir (VERBATIM)
+
+> **(Encadré, p.306)** — « Deux droites de l'espace sont orthogonales lorsque leurs parallèles menées par un même point sont perpendiculaires »
+
+> **(Encadré, p.306)** — « • Une droite est perpendiculaire à un plan lorsqu'elle est orthogonale à toute droite de ce plan. • Une droite est perpendiculaire à un plan si et seulement si elle est orthogonale à deux droites sécantes de ce plan. »
+
+> **(Encadré, p.307)** — « Deux plans sont perpendiculaires lorsque l'un contient une droite perpendiculaire à l'autre »
+
+> **Définition** (p.308) — « Soient u⃗ et v⃗ deux vecteurs de 𝒲, A, B et C des points de ℰ tels que AB⃗ = u⃗ et AC⃗ = v⃗ Le produit scalaire de u⃗ et v⃗ est le réel noté u⃗.v⃗ défini comme suit : -Si u⃗ = o⃗ ou v⃗ = o⃗ alors u⃗.v⃗ = 0 -Si u⃗ ≠ o⃗ et v⃗ ≠ o⃗ alors u⃗.v⃗ = AB⃗.AC⃗ »
+
+> **(Encadré, p.308)** — « H le projeté orthogonal de C sur (AB) • AB⃗.AC⃗ = AB.AH si AB⃗ et AH⃗ sont de même sens • AB⃗.AC⃗ = - AB.AH si AB⃗ et AH⃗ sont de sens contraires • AB⃗.AC⃗ = AB.AC cos BAC » [angle BAC surmonté d'un chapeau]
+> *Figures* : à gauche H est du côté de B, « u⃗.v⃗ = AB.AH » ; à droite H est de l'autre côté de A, « u⃗.v⃗ = - AB.AH ».
+
+> **(Encadré, p.309)** — « u⃗ = AB⃗, u⃗.u⃗ = AB⃗.AB⃗ = AB² = ‖u⃗‖² et ‖u⃗‖ = √(u⃗²) »
+
+> **Définition** (p.309) — « On dit que deux vecteurs u⃗ et v⃗ de 𝒲 sont orthogonaux et l'on note u⃗ ⊥ v⃗ lorsque l'une des conditions suivantes est vérifiée : • u⃗ = 0⃗ ou v⃗ = 0⃗ • u⃗ et v⃗ sont non nuls et leurs directions sont orthogonales »
+
+> **Propriété** (p.310) — « Soient u⃗ et v⃗ deux vecteurs de 𝒲, u⃗ ⊥ v⃗ ⇔ u⃗.v⃗ = 0 »
+
+> **Définition** (p.310) — « Soit B = (i⃗ , j⃗ , k⃗) une base une base [répétition du manuel] de 𝒲 et O un point de ℰ. On dit que B est une base orthonormée si { i⃗.j⃗ = i⃗.k⃗ = j⃗.k⃗ = 0 ; i⃗² = j⃗² = k⃗² = 1 } Dans ce cas le repère (O, i⃗ , j⃗ , k⃗) est un repère orthonormé de ℰ. »
+
+> **Remarque** (p.311) — « Le repère (O, i⃗ , j⃗ , k⃗) est un repère orthonormé de ℰ équivaut à { i⃗ ⊥ j⃗ , i⃗ ⊥ k⃗ , j⃗ ⊥ k⃗ ; ‖i⃗‖ = ‖j⃗‖ = ‖k⃗‖ = 1 } »
+
+> **(Encadré, p.311)** — « Soient dans l'espace ℰ rapporté à un repère orthonormé les points A (x_A , y_A , z_A) et B (x_B , y_B , z_B). On a : AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²). »
+
+> **Théorème et définition** (p.313) — « Soit dans l'espace ℰ rapporté à un repère orthonormé (O, i⃗ , j⃗ , k⃗). un plan P dont une équation cartésienne est : ax + by + cz + d = 0. Le vecteur n⃗ (a ; b ; c) est orthogonal à tout vecteur de P. On dit que le vecteur n⃗ est un vecteur normal à P. »
+
+> **(Encadré, p.314)** — « Soient n⃗ un vecteur normal à un plan P et u⃗ un vecteur directeur d'une droite D. • D ⊥ P ⇔ n⃗ et u⃗ sont colinéaires. • D // P ⇔ n⃗.u'⃗ = 0. » [sic ; juste : n⃗.u⃗ = 0]
+> *Figures* : D perpendiculaire à P avec u⃗ et n⃗ parallèles ; D parallèle à P avec u⃗ horizontal et n⃗ vertical.
+
+> **(Encadré, p.314)** — « Soient deux plans P et P', n⃗ un vecteur normal à P et n'⃗ un vecteur normal à P'. P ⊥ P' ⇔ n⃗.n'⃗ = 0 P // P' ⇔ n⃗ et n'⃗ sont colinéaires. » (Figures en haut de la p.315.)
+
+La formule de la distance d'un point à un plan n'est encadrée qu'au Résumé (p.319) ; elle est établie dans l'activité 19 (p.316).
+
+### Exemples et exercices résolus (calculs refaits)
+
+- **Exercice résolu 1** (p.316–317) : P : 2x − y + z − 3 = 0, Q : x + 3y + z + 2 = 0 et A(3, 1, 4). 1) Vérifier que P ⊥ Q. 2) Calculer d(A, P) et d(A, Q). 3) En déduire la distance du point A à la droite d'intersection Δ de P et Q.
+  *Solution* — 1) n⃗(2, −1, 1) est normal à P et n'⃗(1, 3, 1) est normal à Q ; n⃗.n'⃗ = 0 donc P ⊥ Q.
+  2) d(A, P) = |6 − 1 + 4 − 3|/√(4 + 1 + 1) = 6 [sic ; juste : 6/√6 = √6, valeur bien employée à la question 3] ; d(A, Q) = |3 + 3 + 4 + 2|/√(1 + 9 + 1) = 12/√11.
+  3) « • Les droites perpendiculaires respectivement à P et à Q et issues de A coupent ces plans en I et J. • Le plan (AIJ) est perpendiculaire à P et à Q donc il est perpendiculaire à leur intersection Δ en un point H. • (AH) est donc perpendiculaire à Δ et par suite d(A, Δ) = AH • D'autre part P et Q étant perpendiculaires on a : (AI) ⊥ (AJ) et par suite AIHJ est un rectangle. Conséquence : AH² = AI² + HI² = AI² + AJ² = (√6)² + (12/√11)² = 210/11 ; d(A, Δ) = √(210/11). » (Exact.)
+  *Figure* : P horizontal jaune, Q vertical bleu, rectangle AIHJ rouge, I dans P, J dans Q, H sur Δ.
+- **Exercice résolu 2** (p.317–318) : A(3, −1, −2) et D : { x = −1 + α ; y = −2 + 3α ; z = 2 − α }, α ∈ ℝ. Déterminer la distance de A à D.
+  *Solution* — soit P le plan passant par A et perpendiculaire à D ; il coupe D en H et la distance de A à D est AH. u⃗(1, 3, −1) est directeur de D ; comme D ⊥ P, u⃗ est normal à P, d'où P : x + 3y − z + h = 0. A ∈ P donne 3 − 3 + 2 + h = 0, donc h = −2 et P : x + 3y − z − 2 = 0. H vérifie (−1 + α) + 3(−2 + 3α) − (2 − α) − 2 = 0, donc α = 1 et H(0, 1, 1). Conclusion : AH = √((0 − 3)² + (1 + 1)² + (1 + 2)²) = √22. (Exact.)
+
+### Activités calculatrice / logiciel
+
+Aucune dans ce chapitre.
+
+### Résumé du chapitre (p.319, VERBATIM)
+
+> « Soit B = (i⃗ , j⃗ , k⃗) une base orthonormée de 𝒲 et les vecteurs u⃗ (x ; y ; z) et v⃗ (x' ; y' ; z') On a : • u⃗.v⃗ = xx' + yy' + zz'. • ‖u⃗‖ = √(x² + y² + z²). • u⃗ ⊥ v⃗ ⇔ xx' + yy' + zz' = 0. »
+
+> « Dans l'espace rapporté à un repère orthonormé (O, i⃗ , j⃗ , k⃗), on considère le plan P dont une équation cartésienne : ax + by + cz + d = 0 , (a, b, c) ≠ (0, 0, 0) On a : • Le vecteur n⃗ (a ; b ; c) est un vecteur normal à P. • n⃗ est orthogonal à tout vecteur de P. »
+
+> « n⃗ est un vecteur normal au plan P et n'⃗ est un vecteur normal au plan P', on a : P ⊥ P' ⇔ n⃗.n'⃗ = 0. P // P' ⇔ n⃗ et n'⃗ sont colinéaires. »
+
+> « Dans l'espace rapporté à un repère orthonormé, on considère le plan P : ax + by + cz + d = 0 et le point A(x₀ , y₀ , z₀). On a : d(A, P) = |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²). »
+
+### Exercices et problèmes (p.320–322) — 20 exercices
+
+Tous les repères sont orthonormés, notés (O, i⃗, j⃗, k⃗).
+
+- **Ex. 1** (p.320) : u⃗ = OA⃗ et v⃗ = OB⃗. Calculer u⃗.v⃗ : a) ‖u⃗‖ = 2, ‖v⃗‖ = 3, AÔB = π/3 ; b) ‖u⃗‖ = 4, ‖v⃗‖ = 1, AÔB = 3π/4. (Complément du lecteur : 3 ; −2√2.)
+- **Ex. 2** (p.320) : mêmes hypothèses, déterminer AÔB : a) ‖u⃗‖ = 5, ‖v⃗‖ = 4, u⃗.v⃗ = −10 ; b) ‖u⃗‖ = √2, ‖v⃗‖ = √6, u⃗.v⃗ = √3. (Complément du lecteur : 2π/3 ; π/3.)
+- **Ex. 3** (p.320) : 1) a) Montrer que u⃗.v⃗ = (1/2)(‖u⃗‖² + ‖v⃗‖² − ‖u⃗ − v⃗‖²). b) En déduire que u⃗ ⊥ v⃗ ⇔ ‖u⃗ − v⃗‖² = ‖u⃗‖² + ‖v⃗‖². 2) AB = 8, AC = 6 et BC = 10. a) Calculer BC⃗.BA⃗. b) Montrer que (AB) ⊥ (AC). (Complément du lecteur : 64.)
+- **Ex. 4** (p.320) : parallélépipède rectangle ABCDA'B'C'D', AB = 2, AD = AA' = 1. Calculer AB⃗.D'C'⃗, AB⃗.C'A'⃗, AB⃗.C'B'⃗, BC⃗.AD'⃗ et AD⃗.CB'⃗. (Complément du lecteur : 4 ; −4 ; 0 ; 1 ; −1.)
+- **Ex. 5** (p.320) : calculer AB⃗.AC⃗ : a) A(1, −1, 2), B(1, 3, 4), C(2, 5, −3) ; b) A(2, −1, 0), B(−1, 3, 7), C(1, 0, −1). (Complément du lecteur : 14 ; 0.)
+- **Ex. 6** (p.320) : A(λ, 2, −3), B(2, 0, −1) et C(−1, 4, 0). Déterminer λ pour que ABC soit un triangle rectangle. (Complément du lecteur : rectangle en A pour λ ∈ {0, 1} ; en B pour λ = 4 ; en C pour λ = −14/3.)
+
+*Consigne 7 à 9* : « écrire les équations cartésiennes des plans P vérifiant les conditions données ».
+- **Ex. 7** (p.320) : P passe par A(−1, 2, 1) et est perpendiculaire à D : { x = 1 + 2λ ; y = 2 − 3λ ; z = −1 + λ }. (Complément du lecteur : 2x − 3y + z + 7 = 0.)
+- **Ex. 8** (p.320) : P passe par A(1, 2, −3), B(0, 1, 2) et est perpendiculaire à P' : x + y + z − 1 = 0. (Complément du lecteur : x − y + 1 = 0.)
+- **Ex. 9** (p.320) : P passe par A(0, 1, −2) et est perpendiculaire à P' : x − 2y + 3z − 4 = 0 et P'' : x + y + −z + 1 = 0 [sic ; juste : x + y − z + 1 = 0]. (Complément du lecteur : x − 4y − 3z − 2 = 0.)
+
+*Consigne 10 et 11* : « Écrire les représentations paramétriques de la droite D vérifiant les conditions données ».
+- **Ex. 10** (p.320) : D passe par A(1, −3, 5) et est perpendiculaire à P : x − y − z + 3 = 0.
+- **Ex. 11** (p.320) : D passe par A(1, 2, 1) et est perpendiculaire aux droites D' : (x − 1)/2 = y/3 = (1 − z)/4 et D'' : { x = 3 + t ; y = −1 + 6t ; z = 2 − 2t }. (Complément du lecteur : vecteur directeur (2, 0, 1) ; { x = 1 + 2t ; y = 2 ; z = 1 + t }. « Perpendiculaire » veut dire ici orthogonale.)
+- **Ex. 12** (p.321) : distance de A à P : a) A(−3, 1, 4), P : 2x − 3y + z − 4 = 0 ; b) A(2, 1, 3), P : { x = 1 − 3α + 2β ; y = 2 + α + β ; z = 7 − α − β }. (Complément du lecteur : 9/√14 ; P : y + z − 9 = 0, distance 5/√2.)
+- **Ex. 13** (p.321) : P : x + y + z − 6 = 0 et P' : 3x + 2y − 5z − 4 = 0. a) Montrer que P et P' sont perpendiculaires. b) D leur droite d'intersection et A(1, 2, −3). Calculer d(A, D). (Complément du lecteur : √(12 + 162/19) = √(390/19).)
+- **Ex. 14** (p.321) : D : { x = 3 − 2t ; y = 2 + 3t ; z = −1 + t }. Distance de A(−5, 4, −2) à D. (Complément du lecteur : √(75/2) = 5√6/2.)
+- **Ex. 15** (p.321) : A(3, 1, 2) et B(5, −1, 6). Démontrer que l'ensemble des points M de ℰ tels que MA² − MB² = 8 est un plan orthogonal à (AB). Calculer les coordonnées du point d'intersection de ce plan avec (AB). (Complément du lecteur : x − y + 2z − 14 = 0 ; (13/3, −1/3, 14/3).)
+- **Ex. 16** (p.321) : A(0, 2, 1) et u⃗(1, 3, −2). Démontrer que l'ensemble des points M tels que u⃗.AM⃗ = −3 est un plan orthogonal à D(A, u⃗). Préciser l'intersection de ce plan avec D(A, u⃗). (Complément du lecteur : x + 3y − 2z − 1 = 0 ; (−3/14, 19/14, 10/7).)
+- **Ex. 17** (p.321) : A, B, C trois points non alignés de ℰ. a) Démontrer que l'ensemble des points M tels que ‖2MA⃗ + MB⃗‖ = ‖MB⃗ + 2MC⃗‖ est un plan que l'on précisera. b) Retrouver analytiquement ce résultat pour A(1, −1, 0), B(2, −1, 3), C(−1, 0, 2). (Complément du lecteur : plan médiateur de [GG'], 2GA⃗ + GB⃗ = 0⃗ et G'B⃗ + 2G'C⃗ = 0⃗ ; 6x − 3y − 6z + 4 = 0.)
+- **Ex. 18** (p.321) : D et D' passent par A(1, 1, 0) et B(0, 2, 3), de vecteurs directeurs u⃗(1, 2, 1) et u'⃗(2, 1, 0). a) Équation cartésienne du plan P contenant D et parallèle à D'. b) En déduire un vecteur directeur de la perpendiculaire commune à D et D'. c) Équation cartésienne du plan Q contenant D' et perpendiculaire à P. d) Représentation paramétrique de la perpendiculaire commune Δ à D et D'. e) Calculer la distance des deux droites.
+  (Complément du lecteur : P : x − 2y + 3z + 1 = 0 ; (1, −2, 3) ; Q : 3x − 6y − 5z + 27 = 0 ; Δ passe par (19/7, 31/7, 12/7) ; distance 6/√14 = 3√14/7.)
+- **Ex. 19** (p.322) : Pₘ : (m − 1)x + my + z + m + 2 = 0. a) Démontrer que P₀ et P₁ se coupent suivant une droite D. Déterminer un point A et un vecteur directeur u⃗ de D. b) Démontrer que D est incluse dans tous les plans Pₘ. c) Retrouver le résultat de b) en montrant que M(x, y, z) appartient à tous les plans Pₘ si et seulement si x + y + 1 = 0 et −x + z + 2 = 0. d) Démontrer que pour tout réel m différent de 1/2, il existe un réel m' et un seul tel que Pₘ et Pₘ' soient perpendiculaires. (Complément du lecteur : A(2, −3, 0), u⃗(1, −1, 1) ; m' = (m − 2)/(2m − 1).)
+- **Ex. 20** (p.322) : 1) Montrer que quels que soient les points A, B, C, D de ℰ, on a : AB⃗.CD⃗ + AC⃗.BD⃗ + AD⃗.BC⃗ = 0 [sic ; juste : AB⃗.CD⃗ + AC⃗.**DB⃗** + AD⃗.BC⃗ = 0 ; la version imprimée est fausse en général]. 2) En déduire que les trois hauteurs d'un triangle ABC sont concourantes (on désignera par D l'intersection des deux hauteurs). 3) ABCD un tétraèdre. Montrer que si (AB) ⊥ (CD) et (AC) ⊥ (BD) alors (AD) ⊥ (BC). (Tout tétraèdre possédant cette propriété s'appelle tétraèdre orthocentrique.) 4) Montrer que, pour tout tétraèdre orthocentrique, la projection orthogonale d'un sommet sur la face opposée est l'orthocentre de cette face. 5) Chaque droite reliant un sommet à l'orthocentre de la face opposée s'appelle une « hauteur » du tétraèdre. Montrer qu'un tétraèdre est orthocentrique si et seulement si ses hauteurs sont concourantes.
+
+### Math et culture
+
+Pas de page « Math et culture » dans ce chapitre.
+
+### Vocabulaire et notations du manuel
+
+- Produit scalaire noté avec un point : u⃗.v⃗ (« u⃗ scalaire v⃗ » n'est pas écrit) ; u⃗² pour u⃗.u⃗ ; norme ‖u⃗‖ ; AB pour la distance ; AB.AH pour un produit de longueurs.
+- **Orthogonales** pour deux droites de l'espace, sécantes ou non ; **perpendiculaires** pour droite et plan et pour deux plans. Les exercices 11 et 20 ne respectent pas toujours la nuance pour deux droites.
+- « Base orthonormée », « repère orthonormé » (jamais « orthonormal »). Vecteur normal n⃗. d(A, P), d(A, D), d(A, Δ). D ⊥ P, D // P, P ⊥ P', P // P'.
+- Angle géométrique en radians, AÔB ou BAC avec chapeau.
+
+### Bornes de scope
+
+- ✅ INCLUS : orthogonalité droite-droite, droite-plan, plan-plan ; définition du produit scalaire par projection ou cosinus ; propriétés admises ; expression analytique, norme, distance ; base et repère orthonormés ; vecteur normal ; positions droite-plan et plan-plan par vecteur normal ; distance d'un point à un plan ; distance d'un point à une droite par un plan perpendiculaire ou deux plans perpendiculaires ; ensembles de points (plans) ; perpendiculaire commune (exercice).
+- ⛔ EXCLU : sphère et son équation ; produit vectoriel et mixte (chapitre 19) ; formule générale de la distance d'un point à une droite ; angle de deux plans ou d'une droite et d'un plan ; démonstration des propriétés du produit scalaire (admises).
+
+### Sondage et incertitudes
+
+- Pages lues sur image : 306 à 322, toutes. Zooms 200 dpi : p.314 (encadré), 317 (d(A, P)), 320 (ex. 1 à 5), 322 (ex. 20).
+- Erreurs `[sic]` : p.306 (act. 2, triangle ABH) ; p.314 (encadré, u'⃗ pour u⃗) ; p.314 (act. 17, « + 2y » pour « + 2z ») ; p.317 (d(A, P) = 6 au lieu de √6) ; p.320 ex. 9 (« + −z ») ; p.322 ex. 20 (BD⃗ pour DB⃗). Défauts de numérotation : p.307 (pas d'item g), p.315 (2° a puis c).
+- Aucun `[?]`.
+
