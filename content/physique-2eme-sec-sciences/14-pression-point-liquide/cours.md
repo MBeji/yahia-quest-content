@@ -109,7 +109,7 @@ La dénivellation est nulle quand la capsule affleure la surface : elle mesure e
 :::
 
 ::: verifie À toi : même plan
-Deux points d'une cuve d'eau au repos sont éloignés de 80 cm, mais à 15 cm sous la surface tous les deux. Comparer leurs pressions.
+Deux points d'une cuve d'eau au repos sont éloignés de 80 cm, mais à 15 cm sous la surface tous les deux (valeurs d'illustration). Comparer leurs pressions.
 
 ---
 
@@ -190,7 +190,7 @@ La droite ne passe pas par zéro : à la profondeur 0, la pression vaut déjà p
 :::
 
 ::: verifie À toi : le double de l'air
-Avec p_atm = 10⁵ Pa, à quelle profondeur d'eau la pression vaut-elle 2·10⁵ Pa ? (‖g⃗‖ = 10 N·kg⁻¹)
+Avec p_atm = 10⁵ Pa, à quelle profondeur d'eau la pression vaut-elle 2·10⁵ Pa ? (‖g⃗‖ = 10 N·kg⁻¹, valeurs d'illustration)
 
 ---
 

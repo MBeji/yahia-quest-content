@@ -1,0 +1,120 @@
+{
+  "title": "Pratique ⭐ : Premiers plongeons",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un cylindre suspendu à un dynamomètre donne 3,0 N dans l'air et 2,6 N quand il est immergé à moitié dans l'eau. Quelle indication donnera, en N, le dynamomètre quand il sera entièrement immergé ?",
+      "answerKey": {
+        "value": 2.2,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "À moitié immergé, la poussée vaut 3,0 − 2,6 = 0,4 N. Le volume immergé double, la poussée aussi : 0,8 N. Indication : 3,0 − 0,8 = 2,2 N.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On descend lentement un solide pendu à un dynamomètre dans une cuve d'eau profonde, sans toucher le fond. Comment varie l'indication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue tant que le solide s'enfonce, sans s'arrêter",
+          "misconceptionTag": "phys.pouss.poussee-depend-profondeur"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste fixe pendant l'entrée dans l'eau, puis diminue",
+          "misconceptionTag": "phys.pouss.poussee-depend-profondeur"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue pendant l'entrée dans l'eau, puis reste fixe"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente pendant l'entrée dans l'eau, puis reste fixe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pendant l'entrée, le volume immergé grandit : la poussée croît et la tension diminue. Une fois le solide sous la surface, la profondeur ne change plus la poussée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un cube d'arête 5,0 cm est maintenu dans l'eau, immergé à moitié (‖g⃗‖ = 10 N·kg⁻¹). Quelle est, en N au millième près, la valeur de la poussée ?",
+      "answerKey": {
+        "value": 0.625,
+        "tolerance": 0.005,
+        "unit": "N"
+      },
+      "explanation": "Volume du cube : 5³ = 125 cm³ ; volume immergé : 62,5 cm³ = 62,5 × 10⁻⁶ m³. Poussée : 1000 × 62,5 × 10⁻⁶ × 10 = 0,625 N.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour lequel de ces objets le centre de poussée C et le centre de gravité G sont-ils confondus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une bille d'acier pleine entièrement dans l'eau"
+        },
+        {
+          "id": "b",
+          "text": "Un cube de bois plein qui flotte sur l'eau",
+          "misconceptionTag": "phys.pouss.centre-confondu-gravite"
+        },
+        {
+          "id": "c",
+          "text": "Un tube lesté à un bout, entièrement dans l'eau",
+          "misconceptionTag": "phys.pouss.centre-confondu-gravite"
+        },
+        {
+          "id": "d",
+          "text": "Une boule en bois et plomb, entièrement dans l'eau",
+          "misconceptionTag": "phys.pouss.centre-confondu-gravite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut un solide homogène et entièrement immergé. Le cube qui flotte a C au milieu de sa seule partie immergée ; les deux derniers objets sont hétérogènes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un glaçon d'eau pure flotte sur l'eau mais coule dans un alcool. Quel classement des masses volumiques traduit ces deux faits ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ρ_glace < ρ_alcool < ρ_eau"
+        },
+        {
+          "id": "b",
+          "text": "ρ_alcool < ρ_glace < ρ_eau"
+        },
+        {
+          "id": "c",
+          "text": "ρ_alcool < ρ_eau < ρ_glace"
+        },
+        {
+          "id": "d",
+          "text": "ρ_eau < ρ_glace < ρ_alcool"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il flotte sur l'eau, donc ρ_glace < ρ_eau. Il coule dans l'alcool, donc ρ_glace > ρ_alcool.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un petit bateau de masse 1200 kg flotte en eau douce (ρ = 1000 kg·m⁻³). Quel volume d'eau, en m³, déplace-t-il ?",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.01,
+        "unit": "m³"
+      },
+      "explanation": "Il flotte : ρ.V.‖g⃗‖ = m.‖g⃗‖. ‖g⃗‖ se simplifie : V = 1200 / 1000 = 1,2 m³.",
+      "difficulty": 1
+    }
+  ]
+}

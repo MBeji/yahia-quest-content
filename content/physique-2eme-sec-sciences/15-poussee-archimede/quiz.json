@@ -1,0 +1,119 @@
+{
+  "title": "Test de compréhension ⭐ : La poussée d'Archimède",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un solide A pèse 8 N ; entièrement dans l'eau, le dynamomètre qui le porte indique 3 N. Un solide B pèse 6 N et son volume est la moitié de celui de A. Quelle indication donne, en N, le dynamomètre quand B est entièrement dans l'eau ?",
+      "answerKey": {
+        "value": 3.5,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "La poussée sur A vaut 8 − 3 = 5 N. Dans la même eau, un volume moitié donne une poussée moitié, 2,5 N, quel que soit le poids. Le dynamomètre indique 6 − 2,5 = 3,5 N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux billes pleines sont maintenues entièrement dans l'eau par des tiges fines : une en fer de 10 cm³, une en bois de 30 cm³. Comment se comparent les poussées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle sur le fer est triple : le fer est plus lourd",
+          "misconceptionTag": "phys.pouss.poussee-depend-poids"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont égales : le liquide est le même pour les deux"
+        },
+        {
+          "id": "c",
+          "text": "Celle sur le bois est triple : il déplace plus d'eau"
+        },
+        {
+          "id": "d",
+          "text": "Celle sur le fer est plus grande : le bois flotte",
+          "misconceptionTag": "phys.pouss.poussee-depend-poids"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La poussée est proportionnelle au volume immergé, ici 30 cm³ contre 10 cm³. La matière et le poids de la bille n'interviennent pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un cylindre homogène de 9,0 cm de haut flotte debout, immergé sur les deux tiers de sa hauteur. À quelle distance de sa base se trouve le centre de poussée C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 cm"
+        },
+        {
+          "id": "b",
+          "text": "4,5 cm",
+          "misconceptionTag": "phys.pouss.centre-confondu-gravite"
+        },
+        {
+          "id": "c",
+          "text": "6,0 cm"
+        },
+        {
+          "id": "d",
+          "text": "7,5 cm"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La partie immergée est un cylindre de 6,0 cm de haut. C est le centre de gravité du liquide déplacé, au milieu de ce cylindre : 3,0 cm de la base. Le point à 4,5 cm est G.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un objet de poids 2,0 N et de volume 250 cm³ est lâché au fond d'un récipient d'eau (‖g⃗‖ = 10 N·kg⁻¹). Comment évolue-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il monte et flotte, avec une poussée finale de 2,5 N",
+          "misconceptionTag": "phys.pouss.volume-immerge-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Il reste au fond, avec une poussée de 2,5 N"
+        },
+        {
+          "id": "c",
+          "text": "Il reste entre deux eaux, avec une poussée de 2,0 N"
+        },
+        {
+          "id": "d",
+          "text": "Il monte et flotte, avec une poussée finale de 2,0 N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Immergé, il subit 1000 × 250 × 10⁻⁶ × 10 = 2,5 N, plus que son poids : il remonte. À la surface il est en équilibre, la poussée égale alors le poids, 2,0 N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une barque chargée passe d'une rivière à la mer, dont l'eau est plus dense. La charge ne change pas. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La poussée augmente et la barque s'enfonce moins",
+          "misconceptionTag": "phys.pouss.flottant-poussee-superieure"
+        },
+        {
+          "id": "b",
+          "text": "La poussée reste la même et la barque s'enfonce moins"
+        },
+        {
+          "id": "c",
+          "text": "La poussée reste la même et la barque s'enfonce davantage",
+          "misconceptionTag": "phys.pouss.liquide-dense-enfonce-plus"
+        },
+        {
+          "id": "d",
+          "text": "La poussée augmente et la barque s'enfonce davantage",
+          "misconceptionTag": "phys.pouss.liquide-dense-enfonce-plus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La barque flotte dans les deux cas : la poussée égale son poids, qui ne change pas. Avec une eau plus dense, il faut moins de volume immergé pour obtenir cette poussée.",
+      "difficulty": 2
+    }
+  ]
+}

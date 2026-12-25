@@ -1,0 +1,119 @@
+{
+  "title": "Révision ⭐⭐ : Flotter ou couler",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne la poussée sur un solide en fonction de son volume immergé dans un liquide (‖g⃗‖ = 10 N·kg⁻¹). Quelle est, en kg·m⁻³, la masse volumique de ce liquide ?\n<svg viewBox=\"0 0 310 230\"><title>Poussée en fonction du volume immergé</title><path d=\"M112.5 190 L112.5 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M170 190 L170 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M227.5 190 L227.5 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M285 190 L285 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M55 150 L285 150\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M55 110 L285 110\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M55 70 L285 70\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M55 30 L285 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M55 18 L55 190 L299 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M55 190 L285 30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"112.5\" y=\"206\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"11\">25</text><text x=\"170\" y=\"206\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"11\">50</text><text x=\"227.5\" y=\"206\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"11\">75</text><text x=\"285\" y=\"206\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"11\">100</text><text x=\"48\" y=\"154\" fill=\"#0f172a\" text-anchor=\"end\" font-size=\"11\">0,3</text><text x=\"48\" y=\"114\" fill=\"#0f172a\" text-anchor=\"end\" font-size=\"11\">0,6</text><text x=\"48\" y=\"74\" fill=\"#0f172a\" text-anchor=\"end\" font-size=\"11\">0,9</text><text x=\"48\" y=\"34\" fill=\"#0f172a\" text-anchor=\"end\" font-size=\"11\">1,2</text><text x=\"48\" y=\"206\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"11\">0</text><text x=\"285\" y=\"222\" fill=\"#0f172a\" text-anchor=\"middle\" font-size=\"12\">V (cm³)</text><text x=\"63\" y=\"24\" fill=\"#0f172a\" text-anchor=\"start\" font-size=\"12\">F (N)</text></g></svg>",
+      "answerKey": {
+        "value": 1200,
+        "tolerance": 20,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "La droite atteint 1,2 N pour 100 cm³ = 1,0 × 10⁻⁴ m³. ρ = ‖F⃗‖ / (V.‖g⃗‖) = 1,2 / (1,0 × 10⁻⁴ × 10) = 1200 kg·m⁻³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sous-marin, moteurs arrêtés, est immobile en pleine eau. Il laisse entrer encore un peu d'eau dans ses ballasts. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il descend : la poussée diminue, le poids restant fixe"
+        },
+        {
+          "id": "b",
+          "text": "Il descend : le poids augmente, la poussée restant fixe"
+        },
+        {
+          "id": "c",
+          "text": "Il remonte : la poussée augmente avec l'eau admise"
+        },
+        {
+          "id": "d",
+          "text": "Il reste immobile : poids et poussée augmentent ensemble"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La coque ne change pas de volume : la poussée reste la même. L'eau admise s'ajoute au poids, qui dépasse alors la poussée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le même densimètre émerge de 6 cm dans un liquide L₁ et de 2 cm dans un liquide L₂. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L₂ est plus dense : le densimètre s'y enfonce plus",
+          "misconceptionTag": "phys.pouss.liquide-dense-enfonce-plus"
+        },
+        {
+          "id": "b",
+          "text": "L₁ est plus dense : la poussée y est plus grande",
+          "misconceptionTag": "phys.pouss.flottant-poussee-superieure"
+        },
+        {
+          "id": "c",
+          "text": "L₁ est plus dense : il y déplace moins de volume"
+        },
+        {
+          "id": "d",
+          "text": "L₂ est plus dense : la poussée y est plus grande",
+          "misconceptionTag": "phys.pouss.flottant-poussee-superieure"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La poussée égale le poids du densimètre dans les deux liquides. Dans L₁ il émerge plus, donc déplace moins de volume : L₁ est plus dense.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une balle sphérique creuse, lestée d'un seul côté, est lâchée en pleine eau, le lest à droite de son centre. Comment commence-t-elle à tourner, vue de face ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lest monte : sens inverse des aiguilles d'une montre"
+        },
+        {
+          "id": "b",
+          "text": "Le lest descend : sens inverse des aiguilles d'une montre"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne tourne pas : C et G sont confondus",
+          "misconceptionTag": "phys.pouss.centre-confondu-gravite"
+        },
+        {
+          "id": "d",
+          "text": "Le lest descend : sens des aiguilles d'une montre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C est au centre de la sphère, G est à droite, près du lest. P⃗ tire G vers le bas pendant que F⃗ soulève C : le côté droit descend, c'est le sens des aiguilles d'une montre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un bloc homogène flotte sur l'eau avec le quart de son volume hors de l'eau. On le pose ensuite sur une eau salée de ρ = 1200 kg·m⁻³. Quel pourcentage de son volume est alors émergé ?",
+      "answerKey": {
+        "value": 37.5,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "Sur l'eau, V_i / V = 0,75, donc ρ_c = 750 kg·m⁻³. Sur l'eau salée, V_i / V = 750 / 1200 = 0,625 : 37,5 % émergent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide de 300 cm³ donne 5,0 N au dynamomètre dans l'air. On l'immerge dans l'eau au tiers de son volume (‖g⃗‖ = 10 N·kg⁻¹). Quelle indication, en N, lit-on ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "Volume immergé : 100 cm³. Poussée : 1000 × 100 × 10⁻⁶ × 10 = 1,0 N. Indication : 5 − 1 = 4 N.",
+      "difficulty": 2
+    }
+  ]
+}
