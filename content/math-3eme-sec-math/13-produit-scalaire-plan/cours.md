@@ -19,7 +19,7 @@ Soit u⃗ et v⃗ deux vecteurs et O, A, B des points tels que u⃗ = OA⃗ et v
 Le point O peut être choisi librement : l'angle AÔB ne change pas. Comme cos 0 = 1, on a toujours **u⃗.u⃗ = ‖u⃗‖²**. Pour des vecteurs non nuls, u⃗.v⃗ est positif si l'angle est aigu, négatif s'il est obtus.
 
 ::: figure Deux vecteurs de même origine O : on lit leurs longueurs et l'angle entre eux
-<svg viewBox="0 0 260 180"><title>Triangle formé par O, A et B avec l'angle AOB de 60 degrés</title><line x1="40.0" y1="150.0" x2="220.0" y2="150.0" stroke="#0f172a" stroke-width="2"/><line x1="40.0" y1="150.0" x2="107.5" y2="33.1" stroke="#0f172a" stroke-width="2"/><line x1="220.0" y1="150.0" x2="107.5" y2="33.1" stroke="#0f6e56" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M 64.0 150.0 A 24 24 0 0 0 52.0 129.2" fill="none" stroke="#0f6e56" stroke-width="1.5"/><circle cx="40.0" cy="150.0" r="3" fill="#0f172a"/><circle cx="220.0" cy="150.0" r="3" fill="#0f172a"/><circle cx="107.5" cy="33.1" r="3" fill="#0f172a"/><text x="28.0" y="162.0" font-size="13" fill="#0f172a" text-anchor="middle">O</text><text x="232.0" y="162.0" font-size="13" fill="#0f172a" text-anchor="middle">A</text><text x="107.5" y="24.1" font-size="13" fill="#0f172a" text-anchor="middle">B</text><text x="130.0" y="169.0" font-size="13" fill="#0f172a" text-anchor="middle">OA = 4</text><text x="62.0" y="88.0" font-size="13" fill="#0f172a" text-anchor="middle">OB = 3</text><text x="82.0" y="134.0" font-size="13" fill="#0f6e56" text-anchor="middle">60°</text></svg>
+<svg viewBox="0 0 260 180"><title>Triangle formé par O, A et B avec l'angle AOB de 60 degrés</title><line x1="40.0" y1="150.0" x2="220.0" y2="150.0" stroke="#0f172a" stroke-width="2"/><line x1="40.0" y1="150.0" x2="107.5" y2="33.1" stroke="#0f172a" stroke-width="2"/><line x1="220.0" y1="150.0" x2="107.5" y2="33.1" stroke="#0f6e56" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M 64.0 150.0 A 24 24 0 0 0 52.0 129.2" fill="none" stroke="#0f6e56" stroke-width="1.5"/><circle cx="40.0" cy="150.0" r="3" fill="#0f172a"/><circle cx="220.0" cy="150.0" r="3" fill="#0f172a"/><circle cx="107.5" cy="33.1" r="3" fill="#0f172a"/><text x="28.0" y="162.0" font-size="13" fill="#0f172a" text-anchor="middle">O</text><text x="232.0" y="162.0" font-size="13" fill="#0f172a" text-anchor="middle">A</text><text x="107.5" y="24.1" font-size="13" fill="#0f172a" text-anchor="middle">B</text><text x="130.0" y="169.0" font-size="13" fill="#0f172a" text-anchor="middle">OA = 4</text><text x="46.0" y="88.0" font-size="13" fill="#0f172a" text-anchor="middle">OB = 3</text><text x="82.0" y="134.0" font-size="13" fill="#0f6e56" text-anchor="middle">60°</text></svg>
 :::
 
 ::: exemple Avec les deux cordes, puis avec une ouverture de 120°
@@ -36,12 +36,12 @@ Le point O peut être choisi librement : l'angle AÔB ne change pas. Comme cos 0
 u⃗.v⃗ = ‖u⃗‖ × ‖v⃗‖ × cos θ, où θ est l'angle des deux vecteurs ramenés à la même origine. Et u⃗.u⃗ = ‖u⃗‖².
 :::
 
-::: verifie À toi : un triangle équilatéral
-ABC est équilatéral de côté 2. Calculer AB⃗.AC⃗, puis CB⃗.BA⃗.
+::: verifie À toi : retrouver l'angle
+‖u⃗‖ = 3, ‖v⃗‖ = 2 et u⃗.v⃗ = −3. Quel est l'angle entre u⃗ et v⃗ ?
 
 ---
 
-AB⃗.AC⃗ = 2 × 2 × cos 60° = 2. Pour le second, CB⃗.BA⃗ = −BC⃗.BA⃗ = −2.
+cos θ = −3/(3 × 2) = −1/2, donc θ = 2π/3.
 :::
 
 ## 🔧 Calculer avec le produit scalaire
@@ -114,12 +114,12 @@ Avec u⃗ = OA⃗ et v⃗ = OB⃗, on a u⃗ − v⃗ = BA⃗. La deuxième éga
 Développer une norme au carré fait apparaître 2u⃗.v⃗ : c'est le lien entre longueurs et produit scalaire.
 :::
 
-::: verifie À toi : retrouver le produit scalaire
-‖u⃗‖ = 1, ‖v⃗‖ = 2 et ‖u⃗ + v⃗‖ = 3. Calculer u⃗.v⃗.
+::: verifie À toi : une longueur
+ABC est tel que AB = 3, AC = 5 et BÂC = 2π/3. Calculer BC.
 
 ---
 
-9 = 1 + 4 + 2u⃗.v⃗, donc u⃗.v⃗ = 2.
+AB⃗.AC⃗ = 3 × 5 × (−1/2) = −7,5. Donc BC² = 9 + 25 + 15 = 49 et BC = 7.
 :::
 
 ## ⟂ Vecteurs orthogonaux
@@ -197,12 +197,12 @@ Si H et K sont les projetés de B et C sur (OA), alors OA⃗.BC⃗ = OA⃗.HK⃗
 On remplace un vecteur par son projeté sur la droite de l'autre ; il ne reste qu'un produit de longueurs avec un signe.
 :::
 
-::: verifie À toi : un triangle rectangle
-ABC est rectangle en B avec AB = 3. Calculer AB⃗.AC⃗.
+::: verifie À toi : retrouver le projeté
+OA = 5 et OA⃗.OB⃗ = −10. Où se trouve le projeté orthogonal H de B sur (OA) ?
 
 ---
 
-Le projeté de C sur (AB) est B : AB⃗.AC⃗ = AB² = 9.
+Le signe est négatif : H est sur la demi-droite opposée à [OA). De plus 5 × OH = 10, donc OH = 2.
 :::
 
 ## 🔗 Cauchy-Schwarz et colinéarité
@@ -230,12 +230,12 @@ Pour des vecteurs non nuls, cela vient de |cos θ| ≤ 1, avec égalité quand �
 u⃗.v⃗ reste entre −‖u⃗‖ × ‖v⃗‖ et ‖u⃗‖ × ‖v⃗‖ ; les bornes sont atteintes pour des vecteurs colinéaires.
 :::
 
-::: verifie À toi : possible ou non ?
-‖u⃗‖ = 1 et ‖v⃗‖ = 6. Peut-on avoir u⃗.v⃗ = −8 ?
+::: verifie À toi : avec des composantes connues
+On donne u⃗.v⃗ = 26, ‖u⃗‖ = √13 et ‖v⃗‖ = √52. Que peut-on dire de u⃗ et v⃗ ?
 
 ---
 
-Non : |u⃗.v⃗| ≤ 6.
+√13 × √52 = √676 = 26 : c'est le cas d'égalité. Les vecteurs sont colinéaires, de même sens car le produit est positif.
 :::
 
 ## 🧮 Dans une base orthonormée
