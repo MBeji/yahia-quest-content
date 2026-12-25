@@ -1,0 +1,168 @@
+{
+  "title": "⭐⭐ Révision : Lire et raisonner",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On cherche une solution de f(x) = 0 par la méthode de Newton. On a f(1) = −2, et la tangente au point d'abscisse 1 coupe l'axe des abscisses en x = 1,5. Que vaut f′(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4/3",
+          "misconceptionTag": "math.der.tangente-sans-decalage"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La tangente y = f′(1)(x − 1) − 2 s'annule en 1,5 : f′(1) × 0,5 = 2, donc f′(1) = 4. La valeur 4/3 écrit y = f′(1)x − 2, sans le décalage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = |x² − 4x| sur ℝ. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable sur [0 ; 4]"
+        },
+        {
+          "id": "b",
+          "text": "f est dérivable sur [−1 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable en 4",
+          "misconceptionTag": "math.der.continuite-prise-pour-derivabilite"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable sur ]0 ; 4[, pas sur [0 ; 4]",
+          "misconceptionTag": "math.der.borne-traitee-comme-interieur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; 4], f(x) = 4x − x² : dérivable à l'intérieur, à droite en 0 (nombre dérivé 4) et à gauche en 4 (nombre dérivé −4). En 0 et en 4, les deux côtés donnent des nombres opposés : f n'y est pas dérivable, et [−1 ; 1] contient 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe de f fait une pointe en A ; ses deux demi-tangentes en A sont tracées. Que valent f′_g(2) et f′_d(2) ?\n<svg viewBox=\"0 0 300 230\">\n<title>Courbe de f avec une pointe en A(2 ; 1) : la demi-tangente à gauche passe par le point (0 ; 0), la demi-tangente à droite passe par le point (3 ; 3)</title>\n<line x1=\"8\" y1=\"184.92\" x2=\"296\" y2=\"184.92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"51.52\" y1=\"226\" x2=\"51.52\" y2=\"4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"296,184.92 288,180.92 288,188.92\" fill=\"#0f172a\"/>\n<polygon points=\"51.52,4 47.52,12 55.52,12\" fill=\"#0f172a\"/>\n<line x1=\"98.41\" y1=\"181.92\" x2=\"98.41\" y2=\"187.92\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"98.41\" y=\"200.92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"145.31\" y1=\"181.92\" x2=\"145.31\" y2=\"187.92\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"145.31\" y=\"200.92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"192.21\" y1=\"181.92\" x2=\"192.21\" y2=\"187.92\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"192.21\" y=\"200.92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"239.1\" y1=\"181.92\" x2=\"239.1\" y2=\"187.92\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"239.1\" y=\"200.92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<line x1=\"48.52\" y1=\"146.08\" x2=\"54.52\" y2=\"146.08\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"45.52\" y=\"150.08\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"48.52\" y1=\"107.23\" x2=\"54.52\" y2=\"107.23\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"45.52\" y=\"111.23\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"48.52\" y1=\"68.38\" x2=\"54.52\" y2=\"68.38\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"45.52\" y=\"72.38\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"48.52\" y1=\"29.54\" x2=\"54.52\" y2=\"29.54\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"45.52\" y=\"33.54\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<polyline points=\"51.52,216 52.3,215.16 53.08,214.33 53.86,213.49 54.64,212.67 55.43,211.85 56.21,211.03 56.99,210.21 57.77,209.4 58.55,208.6 59.33,207.8 60.11,207 60.9,206.21 61.68,205.42 62.46,204.64 63.24,203.86 64.02,203.09 64.8,202.32 65.59,201.55 66.37,200.79 67.15,200.03 67.93,199.28 68.71,198.53 69.49,197.78 70.28,197.04 71.06,196.31 71.84,195.58 72.62,194.85 73.4,194.13 74.18,193.41 74.97,192.69 75.75,191.98 76.53,191.28 77.31,190.58 78.09,189.88 78.87,189.19 79.66,188.5 80.44,187.81 81.22,187.13 82,186.46 82.78,185.79 83.56,185.12 84.34,184.46 85.13,183.8 85.91,183.14 86.69,182.5 87.47,181.85 88.25,181.21 89.03,180.57 89.82,179.94 90.6,179.31 91.38,178.69 92.16,178.07 92.94,177.45 93.72,176.84 94.51,176.24 95.29,175.63 96.07,175.04 96.85,174.44 97.63,173.85 98.41,173.27 99.2,172.69 99.98,172.11 100.76,171.54 101.54,170.97 102.32,170.41 103.1,169.85 103.89,169.3 104.67,168.75 105.45,168.2 106.23,167.66 107.01,167.12 107.79,166.59 108.57,166.06 109.36,165.53 110.14,165.01 110.92,164.5 111.7,163.99 112.48,163.48 113.26,162.98 114.05,162.48 114.83,161.98 115.61,161.49 116.39,161.01 117.17,160.53 117.95,160.05 118.74,159.58 119.52,159.11 120.3,158.65 121.08,158.19 121.86,157.73 122.64,157.28 123.43,156.83 124.21,156.39 124.99,155.95 125.77,155.52 126.55,155.09 127.33,154.66 128.11,154.24 128.9,153.83 129.68,153.41 130.46,153.01 131.24,152.6 132.02,152.2 132.8,151.81 133.59,151.42 134.37,151.03 135.15,150.65 135.93,150.27 136.71,149.9 137.49,149.53 138.28,149.17 139.06,148.8 139.84,148.45 140.62,148.1 141.4,147.75 142.18,147.41 142.97,147.07 143.75,146.73 144.53,146.4 145.31,146.08\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"145.31,146.08 146.09,144.79 146.87,143.51 147.66,142.24 148.44,140.98 149.22,139.72 150,138.48 150.78,137.25 151.56,136.03 152.34,134.82 153.13,133.61 153.91,132.42 154.69,131.24 155.47,130.06 156.25,128.9 157.03,127.75 157.82,126.6 158.6,125.47 159.38,124.34 160.16,123.23 160.94,122.12 161.72,121.03 162.51,119.94 163.29,118.86 164.07,117.8 164.85,116.74 165.63,115.69 166.41,114.66 167.2,113.63 167.98,112.61 168.76,111.6 169.54,110.6 170.32,109.61 171.1,108.63 171.89,107.66 172.67,106.7 173.45,105.75 174.23,104.81 175.01,103.88 175.79,102.96 176.57,102.05 177.36,101.15 178.14,100.26 178.92,99.38 179.7,98.5 180.48,97.64 181.26,96.79 182.05,95.94 182.83,95.11 183.61,94.29 184.39,93.47 185.17,92.67 185.95,91.87 186.74,91.09 187.52,90.31 188.3,89.55 189.08,88.79 189.86,88.05 190.64,87.31 191.43,86.58 192.21,85.87 192.99,85.16 193.77,84.46 194.55,83.77 195.33,83.09 196.11,82.43 196.9,81.77 197.68,81.12 198.46,80.48 199.24,79.85 200.02,79.23 200.8,78.62 201.59,78.02 202.37,77.43 203.15,76.85 203.93,76.28 204.71,75.71 205.49,75.16 206.28,74.62 207.06,74.09 207.84,73.56 208.62,73.05 209.4,72.55 210.18,72.05 210.97,71.57 211.75,71.1 212.53,70.63 213.31,70.18 214.09,69.73 214.87,69.3 215.66,68.87 216.44,68.45 217.22,68.05 218,67.65 218.78,67.26 219.56,66.89 220.34,66.52 221.13,66.16 221.91,65.81 222.69,65.48 223.47,65.15 224.25,64.83 225.03,64.52 225.82,64.22 226.6,63.93 227.38,63.65 228.16,63.38 228.94,63.12 229.72,62.87 230.51,62.63 231.29,62.4 232.07,62.17 232.85,61.96 233.63,61.76 234.41,61.57 235.2,61.38 235.98,61.21 236.76,61.05 237.54,60.89 238.32,60.75 239.1,60.62\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<line x1=\"145.31\" y1=\"146.08\" x2=\"51.52\" y2=\"184.92\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<polygon points=\"51.52,184.92 58.11,177.32 61.55,185.64\" fill=\"#b45309\"/>\n<line x1=\"145.31\" y1=\"146.08\" x2=\"192.21\" y2=\"68.38\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n<polygon points=\"192.21,68.38 191.41,78.42 183.7,73.76\" fill=\"#7c3aed\"/>\n<circle cx=\"145.31\" cy=\"146.08\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n<circle cx=\"51.52\" cy=\"184.92\" r=\"3\" fill=\"#b45309\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<circle cx=\"192.21\" cy=\"68.38\" r=\"3\" fill=\"#7c3aed\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n<text x=\"153.31\" y=\"158.08\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text>\n<text x=\"251.1\" y=\"64.62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′_g(2) = −1/2 et f′_d(2) = 2"
+        },
+        {
+          "id": "b",
+          "text": "f′_g(2) = 1/2 et f′_d(2) = 2"
+        },
+        {
+          "id": "c",
+          "text": "f′_g(2) = 1 et f′_d(2) = 3",
+          "misconceptionTag": "math.der.ordonnee-prise-pour-nombre-derive"
+        },
+        {
+          "id": "d",
+          "text": "f′_g(2) = 2 et f′_d(2) = 1/2",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À gauche, la demi-tangente passe par (0 ; 0) et (2 ; 1) : pente (1 − 0)/(2 − 0) = 1/2. À droite, elle passe par (2 ; 1) et (3 ; 3) : pente 2. Aller vers la gauche ne change pas le signe d'une pente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g(x) = 3 − √(1 − x) sur ]−∞ ; 1]. Quelle demi-tangente la courbe de g admet-elle au point d'abscisse 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verticale, dirigée vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "Verticale, dirigée vers le haut",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        },
+        {
+          "id": "c",
+          "text": "Horizontale, dirigée vers la gauche",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        },
+        {
+          "id": "d",
+          "text": "Oblique, de coefficient directeur 1/2",
+          "misconceptionTag": "math.der.formule-usuelle-mal-appliquee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour h < 0, (g(1 + h) − g(1))/h = −√(−h)/h tend vers +∞ : la demi-tangente est verticale. À gauche de 1, g(x) < 3 = g(1) : elle descend. Le signe de la limite ne suffit pas à donner le sens.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = (x² − 5)⁵. Que vaut f′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−20",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "5",
+          "misconceptionTag": "math.der.facteur-interieur-oublie"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec u(x) = x² − 5 : u(2) = −1 et u′(2) = 4. f′(2) = 5 × u′(2) × u(2)⁴ = 5 × 4 × 1 = 20. La valeur −20 garde l'exposant 5, 5 oublie u′(2) et 4 oublie le facteur 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable en 2 avec f(2) = 7. L'approximation affine de f(2 + h), pour h = 0,001, donne 7,006. Que vaut f′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,006",
+          "misconceptionTag": "math.der.approximation-mal-formee"
+        },
+        {
+          "id": "b",
+          "text": "0,6",
+          "misconceptionTag": "math.der.approximation-mal-formee"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7006",
+          "misconceptionTag": "math.der.approximation-mal-formee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'approximation affine s'écrit 7 + f′(2) × 0,001 = 7,006, donc f′(2) = 0,006/0,001 = 6. La valeur 0,006 oublie de diviser par h, 0,6 prend h = 0,01 et 7006 divise 7,006 par h sans avoir retranché f(2).",
+      "difficulty": 2
+    }
+  ]
+}
