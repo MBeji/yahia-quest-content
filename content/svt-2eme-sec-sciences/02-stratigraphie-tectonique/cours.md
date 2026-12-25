@@ -107,12 +107,12 @@ Des strates inclinées ou pliées ne sont plus dans leur position de dépôt : u
 **Erreur : appliquer « dessous = plus ancien » à n'importe quelle roche.** La règle est si simple qu'on l'applique les yeux fermés. Dans des strates très déformées, une couche ancienne peut se retrouver au-dessus d'une plus récente : il faut d'abord vérifier que la série n'a pas été renversée.
 :::
 
-::: verifie À toi : des strates inclinées
-Des strates sont inclinées à 40°. Étaient-elles inclinées au moment du dépôt ?
+::: verifie À toi : trois strates à plat
+Dans une série non déformée, une argile recouvre un grès, qui recouvre un calcaire. Quelle strate est la plus récente ?
 
 ---
 
-Non : les couches se déposent horizontalement. Leur inclinaison vient d'une déformation postérieure au dépôt.
+L'argile : une couche est plus récente que celle qu'elle recouvre, et aucune autre ne la surmonte.
 :::
 
 ::: retenir
@@ -166,12 +166,12 @@ Les tirets relient les limites correspondantes : la couche du milieu des deux co
 **Erreur : « roches différentes, donc âges différents ».** L'aspect de la roche saute aux yeux, mais il ne donne pas l'âge. Ce qui compte ici est la position entre les mêmes strates repères.
 :::
 
-::: verifie À toi : une troisième coupe
-Une troisième coupe montre, entre les deux mêmes strates repères, un grès. Que dire de son âge ?
+::: verifie À toi : deux épaisseurs
+Une même marne se suit d'une coupe à une autre : elle mesure 2 m ici et 10 m là-bas. A-t-elle le même âge aux deux endroits ?
 
 ---
 
-Il a le même âge que les deux couches du milieu : il occupe la même position entre les mêmes repères.
+Oui : une même couche a le même âge en tous ses points, quelle que soit son épaisseur.
 :::
 
 ::: retenir
@@ -272,7 +272,7 @@ Le tableau se lit de bas en haut : le plus ancien est en bas, comme dans une pil
 
 1. Lire le fossile : des Nummulites, donc Éocène.
 2. Chercher la ligne : ère tertiaire, de -55 à -35 Ma.
-3. Calculer la durée : $55 - 35 = 20$ Ma, car on soustrait les deux limites.
+3. Calculer la durée : 55 - 35 = 20 Ma, car on soustrait les deux limites.
 4. Conclure : la roche s'est déposée pendant cet intervalle, après le Crétacé et avant le Miocène.
 
 :::
@@ -286,7 +286,7 @@ Quelle est la durée du Jurassique dans ce tableau ?
 
 ---
 
-Il va de -205 à -135 Ma : $205 - 135 = 70$ Ma.
+Il va de -205 à -135 Ma : 205 - 135 = 70 Ma.
 :::
 
 ::: retenir
@@ -352,12 +352,12 @@ La flèche épaisse représente la force forte, la flèche fine la force faible 
 **Erreur : croire qu'un pli est une cassure.** La forme très courbée fait penser à une rupture. Un pli est une déformation souple : les couches restent continues.
 :::
 
-::: verifie À toi : des forces inégales
-Des couches sont comprimées par une force forte venant de l'ouest et une force faible venant de l'est. De quel côté le pli se couche-t-il ?
+::: verifie À toi : remonter aux forces
+Un pli a un plan axial vertical et deux flancs symétriques. Que dire des deux forces qui l'ont formé ?
 
 ---
 
-Vers l'est : le pli se couche du côté de l'intensité la plus faible.
+C'est un pli droit : les deux forces compressives avaient la même intensité.
 :::
 
 ::: retenir
@@ -432,12 +432,12 @@ En surface, on rencontre de gauche à droite les couches 3, 2, 1, 2, 3 : la sym�
 **Erreur : « le milieu en surface est le point le plus haut, donc le plus récent ».** Après érosion, la surface est plane : seul l'âge des couches compte. Au cœur d'un anticlinal, c'est la plus ancienne.
 :::
 
-::: verifie À toi : des âges en surface
-Sur une coupe à surface plane, les couches les plus récentes sont au milieu et les plus anciennes sur les côtés. Quel pli reconnaît-on ?
+::: verifie À toi : chercher la couche ancienne
+Dans un pli dont la courbure est dirigée vers le bas, la couche la plus ancienne est-elle au cœur ou à l'extérieur ?
 
 ---
 
-Un synclinal : la couche centrale d'un synclinal est la plus récente.
+À l'extérieur : c'est un synclinal, dont la couche centrale est la plus récente.
 :::
 
 ::: retenir
