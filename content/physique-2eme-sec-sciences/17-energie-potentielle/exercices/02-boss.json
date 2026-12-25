@@ -55,12 +55,7 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "a",
-          "c",
-          "d",
-          "b"
-        ]
+        "order": ["a", "c", "d", "b"]
       },
       "explanation": "E_M est conservée : plus le point est bas, plus E_pp est petite et plus E_c est grande. Altitudes : A 20 m, C 14 m, E 10 m, B 5 m. D'où A, C, E, B.",
       "difficulty": 3
@@ -78,13 +73,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Sur une balançoire, référence au point le plus bas : E_pp = 90 J au sommet de gauche, où l'enfant est immobile, puis E_c = 84 J au point bas. Les frottements prélèvent autant à la remontée qu'à la descente. Que vaut E_pp au sommet de droite, en J ?",
+      "prompt": "Sur une balançoire sans frottement, référence au point le plus bas : E_pp = 90 J au sommet, où l'enfant est immobile. En un point M de la descente, E_c est le double de E_pp. Que vaut E_pp en M, en J ?",
       "answerKey": {
-        "value": 78,
+        "value": 30,
         "tolerance": 0.5,
         "unit": "J"
       },
-      "explanation": "À la descente, 90 − 84 = 6 J sont transférés par chaleur. Autant à la remontée : E_pp = 84 − 6 = 78 J. Sans ces pertes, on aurait retrouvé 90 J.",
+      "explanation": "E_M = 90 J est conservée. En M, E_c vaut deux fois E_pp : les 90 J se partagent en trois parts égales, une pour E_pp et deux pour E_c. Donc E_pp = 90 ÷ 3 = 30 J, et E_c = 60 J.",
       "difficulty": 3
     },
     {
@@ -109,25 +104,35 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "a",
-          "c"
-        ]
+        "order": ["b", "d", "a", "c"]
       },
       "explanation": "E_pp diminue pendant la chute : 900, 300, 150 puis 0 J. La toile ne se déforme qu'après le contact, et au plus bas E_c est nulle. La somme reste 900 J.",
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Au saut à la perche, sans frottement, l'athlète a 2,8 kJ d'énergie cinétique à la fin de l'élan, perche droite ; référence à la hauteur de son centre pendant l'élan. Plus tard, E_c = 0,90 kJ et E_pp = 0,50 kJ. Quelle énergie élastique la perche possède-t-elle, en kJ ?",
-      "answerKey": {
-        "value": 1.4,
-        "tolerance": 0.02,
-        "unit": "kJ"
-      },
-      "explanation": "E_M = 2,8 kJ est conservée. E_pe = 2,8 − 0,90 − 0,50 = 1,4 kJ.",
+      "prompt": "Un saut à la perche est filmé ; on néglige les frottements et l'effort des bras. L'énergie mécanique vaut 2,8 kJ. Relevés de (E_c ; E_pp), en kJ. Instant 1, fin de l'élan : (2,8 ; 0). Instant 2 : (1,2 ; 0,6). Instant 3 : (0,5 ; 1,1). Instant 4 : (0,3 ; 2,3). Auquel de ces instants la perche est-elle la plus fléchie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'instant 1",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "À l'instant 2"
+        },
+        {
+          "id": "c",
+          "text": "À l'instant 3"
+        },
+        {
+          "id": "d",
+          "text": "À l'instant 4",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E_M = 2,8 kJ est conservée ; ce qui manque à E_c + E_pp est dans la perche : 0, puis 1,0, puis 1,2, puis 0,2 kJ. E_pe croît avec la déformation : la perche est la plus fléchie à l'instant 3.",
       "difficulty": 3
     }
   ]

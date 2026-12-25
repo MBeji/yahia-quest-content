@@ -14,7 +14,7 @@ La flèche n'est pas encore partie : où est l'énergie qui va la lancer ?
 :::
 
 ::: figure Pour déformer un corps élastique, il faut au moins deux forces opposées
-<svg viewBox="0 0 390 126"><title>Trois corps élastiques déformés : ressort, arc, gaz sous un piston</title><path d="M52.0 58.0 L56.0 49.0 L64.0 67.0 L72.0 49.0 L80.0 67.0 L88.0 49.0 L96.0 67.0 L104.0 49.0 L108.0 58.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M14 58 L45 58" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M50 58 L42.0 61.6 L42.0 54.4 Z" fill="#b91c1c"/><path d="M146 58 L115 58" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M110 58 L118.0 54.4 L118.0 61.6 Z" fill="#b91c1c"/><text x="30" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">F</text><path d="M24 36 L35 36" fill="none" stroke="#b91c1c" stroke-width="1.2"/><path d="M37 36 L33 33.5 L33 38.5 Z" fill="#b91c1c"/><text x="130" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">F'</text><path d="M124 36 L135 36" fill="none" stroke="#b91c1c" stroke-width="1.2"/><path d="M137 36 L133 33.5 L133 38.5 Z" fill="#b91c1c"/><text x="80" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ressort comprimé</text><path d="M224 24 Q272 60 224 96" fill="none" stroke="#0f6e56" stroke-width="3"/><path d="M224 24 L198 60" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M198 60 L224 96" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M198 60 L179 60" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M174 60 L182.0 56.4 L182.0 63.6 Z" fill="#b91c1c"/><path d="M248 60 L277 60" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M282 60 L274.0 63.6 L274.0 56.4 Z" fill="#b91c1c"/><text x="222" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">arc tendu</text><rect x="322" y="48" width="48" height="48" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><rect x="322" y="40" width="48" height="9" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><path d="M346 10 L346 34" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M346 39 L342.4 31.0 L349.6 31.0 Z" fill="#b91c1c"/><text x="346" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz</text><text x="346" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz comprimé</text></svg>
+<svg viewBox="0 0 390 146"><title>Trois corps élastiques déformés : ressort, arc, gaz sous un piston</title><path d="M52.0 58.0 L56.0 49.0 L64.0 67.0 L72.0 49.0 L80.0 67.0 L88.0 49.0 L96.0 67.0 L104.0 49.0 L108.0 58.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M14 58 L45 58" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M50 58 L42.0 61.6 L42.0 54.4 Z" fill="#b91c1c"/><path d="M146 58 L115 58" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M110 58 L118.0 54.4 L118.0 61.6 Z" fill="#b91c1c"/><text x="30" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">F</text><path d="M24 36 L35 36" fill="none" stroke="#b91c1c" stroke-width="1.2"/><path d="M37 36 L33 33.5 L33 38.5 Z" fill="#b91c1c"/><text x="130" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">F'</text><path d="M124 36 L135 36" fill="none" stroke="#b91c1c" stroke-width="1.2"/><path d="M137 36 L133 33.5 L133 38.5 Z" fill="#b91c1c"/><text x="80" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ressort comprimé</text><path d="M224 24 Q272 60 224 96" fill="none" stroke="#0f6e56" stroke-width="3"/><path d="M224 24 L198 60" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M198 60 L224 96" fill="none" stroke="#0f172a" stroke-width="1.3"/><path d="M198 60 L179 60" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M174 60 L182.0 56.4 L182.0 63.6 Z" fill="#b91c1c"/><path d="M248 60 L277 60" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M282 60 L274.0 63.6 L274.0 56.4 Z" fill="#b91c1c"/><text x="222" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">arc tendu</text><rect x="322" y="48" width="48" height="48" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><rect x="322" y="40" width="48" height="9" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/><path d="M346 10 L346 34" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M346 39 L342.4 31.0 L349.6 31.0 Z" fill="#b91c1c"/><text x="346" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz</text><path d="M346 126 L346 103" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M346 98 L349.6 106.0 L342.4 106.0 Z" fill="#b91c1c"/><text x="346" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz comprimé</text></svg>
 :::
 
 Une seule force ne suffit pas à déformer un ressort : il en faut au moins **deux, opposées**. Une **torsion** (un linge qu'on essore) ou une **flexion** (un plongeoir) demande des **couples** de forces. Tant que la cause de la déformation reste, l'énergie reste **en réserve** ; quand le corps se détend contre un solide libre, il la lui **transfère** sous forme d'énergie cinétique.
@@ -23,7 +23,7 @@ Une seule force ne suffit pas à déformer un ressort : il en faut au moins **de
 |---|---|
 | ressort du balancier d'un réveil, axe tourné d'un demi-tour | 80 μJ |
 | dynamomètre indiquant 15 N, allongé de 10 cm | 0,75 J |
-| ressort de raideur 500 N/m comprimé de 10 cm | 2,5 J |
+| ressort de raideur 500 N·m⁻¹ comprimé de 10 cm | 2,5 J |
 
 ::: exemple Comparer deux réserves
 1. Dynamomètre : 0,75 J. Réveil : 80 μJ.
@@ -57,10 +57,10 @@ Comment le montrer par des mesures ?
 :::
 
 ::: figure Le ressort comprimé de d lance le solide, qui monte d'une distance D avant de rebrousser chemin
-<svg viewBox="0 0 390 200"><title>Lanceur à ressort sur un banc incliné : distance D parcourue avant le rebroussement</title><path d="M30 170 L380 170" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M30 170 L368.3 46.9" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M30 170 L19.1 139.9" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M27.1 156.2 L33.5 161.3 L36.7 145.2 L49.5 155.5 L52.7 139.4 L65.4 149.7 L68.6 133.6 L81.4 143.8 L84.6 127.8 L91.0 132.9" fill="none" stroke="#0f6e56" stroke-width="1.6"/><path d="M95.4 145.1 L119.9 136.2 L111.0 111.8 L86.5 120.7 Z" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><path d="M311.6 66.5 L336.0 57.6 L327.1 33.1 L302.7 42.0 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="93" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">départ (S)</text><text x="308" y="22" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">arrêt</text><path d="M101.057 84.5433 L288.056 16.4813" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M292.755 14.7712 L286.5 20.9 L284.0 14.1 Z" fill="#b91c1c"/><text x="190" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">D</text><path d="M85 170 A55 55 0 0 0 81.7 151.2" fill="none" stroke="#0f172a" stroke-width="1"/><text x="104" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">α</text><text x="130" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ressort comprimé de d au départ</text></svg>
+<svg viewBox="0 0 390 200"><title>Lanceur à ressort sur un banc incliné : distance D parcourue avant le rebroussement</title><path d="M30 170 L380 170" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M30 170 L368.3 46.9" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M30 170 L19.1 139.9" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M27.1 156.2 L33.5 161.3 L36.7 145.2 L49.5 155.5 L52.7 139.4 L65.4 149.7 L68.6 133.6 L81.4 143.8 L84.6 127.8 L91.0 132.9" fill="none" stroke="#0f6e56" stroke-width="1.6"/><path d="M95.4 145.1 L119.9 136.2 L111.0 111.8 L86.5 120.7 Z" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><path d="M311.6 66.5 L336.0 57.6 L327.1 33.1 L302.7 42.0 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><text x="80" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">départ (S)</text><text x="356" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">arrêt</text><path d="M96 88 L307.5 11" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M312.2 9.3 L305.9 15.4 L303.5 8.7 Z" fill="#b91c1c"/><text x="190" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">D</text><path d="M85 170 A55 55 0 0 0 81.7 151.2" fill="none" stroke="#0f172a" stroke-width="1"/><text x="104" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">α</text><text x="130" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ressort comprimé de d au départ</text></svg>
 :::
 
-Sur un banc à coussin d'air incliné, les frottements sont éliminés. Plus le solide part vite, plus il monte loin : **D renseigne sur l'énergie reçue du ressort**. L'expérience du manuel utilise un solide de 50 g, un ressort de raideur 50 N/m et un angle α = 20°.
+Sur un banc à coussin d'air incliné, les frottements sont éliminés. Plus le solide part vite, plus il monte loin : **D renseigne sur l'énergie reçue du ressort**. L'expérience du manuel utilise un solide de 50 g, un ressort de raideur 50 N·m⁻¹ et un angle α = 20°.
 
 | d (cm) | 3 | 4,5 | 5,5 | 6,5 | 7,5 | 8,5 |
 |---|---|---|---|---|---|---|
@@ -103,7 +103,7 @@ Stockent-ils la même énergie ?
 **Raideur** — l'énergie potentielle élastique emmagasinée dans un ressort est une **fonction croissante de sa raideur K** et de sa déformation d.
 :::
 
-La **raideur K**, en N/m, caractérise le ressort. Pour un ressort à spires non jointives, la **loi de Hooke** donne la tension : ‖T⃗‖ = K·d. Il faut donc une force plus grande pour déformer un ressort plus raide.
+La **raideur K**, en N·m⁻¹, caractérise le ressort. Pour un ressort à spires non jointives, la **loi de Hooke** donne la tension : ‖T⃗‖ = K·d. Il faut donc une force plus grande pour déformer un ressort plus raide.
 
 ::: figure La tension T⃗ du ressort comprimé de d est dirigée vers l'extrémité libre
 <svg viewBox="0 0 280 170"><title>Ressort à vide puis comprimé : la tension T est dirigée vers l'extrémité libre</title><path d="M30 21 L30 69" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M30 101 L30 149" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M32.0 45.0 L42.0 36.0 L62.0 54.0 L82.0 36.0 L102.0 54.0 L122.0 36.0 L142.0 54.0 L162.0 36.0 L182.0 54.0 L202.0 36.0 L222.0 54.0 L232.0 45.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M32.0 125.0 L38.5 116.0 L51.5 134.0 L64.5 116.0 L77.5 134.0 L90.5 116.0 L103.5 134.0 L116.5 116.0 L129.5 134.0 L142.5 116.0 L155.5 134.0 L162.0 125.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M232 60 L232 150" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M162 100 L162 162" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M162 155 L227 155" fill="none" stroke="#0f6e56" stroke-width="1.8"/><path d="M232 155 L224.0 158.6 L224.0 151.4 Z" fill="#0f6e56"/><path d="M232 155 L167 155" fill="none" stroke="#0f6e56" stroke-width="1.8"/><path d="M162 155 L170.0 151.4 L170.0 158.6 Z" fill="#0f6e56"/><text x="197" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">d</text><path d="M162 125 L217 125" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M222 125 L214.0 128.6 L214.0 121.4 Z" fill="#b91c1c"/><text x="210" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">T</text><path d="M204 104 L215 104" fill="none" stroke="#b91c1c" stroke-width="1.2"/><path d="M217 104 L213 101.5 L213 106.5 Z" fill="#b91c1c"/><text x="135" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">longueur naturelle</text><text x="97" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">comprimé de d</text></svg>
@@ -111,13 +111,13 @@ La **raideur K**, en N/m, caractérise le ressort. Pour un ressort à spires non
 
 Voici l'essai du manuel : même solide de 50 g, même déformation d = 6 cm, même angle de 20°.
 
-| K (N/m) | 25 | 50 | 75 | 100 |
+| K (N·m⁻¹) | 25 | 50 | 75 | 100 |
 |---|---|---|---|---|
 | D (m) | 0,265 | 0,530 | 0,80 | 1,065 |
 
 ::: exemple Changer seulement de ressort
 1. La déformation reste 6 cm : seule la raideur change.
-2. De 25 à 100 N/m, D passe de 0,265 m à 1,065 m.
+2. De 25 à 100 N·m⁻¹, D passe de 0,265 m à 1,065 m.
 3. Le ressort le plus raide a cédé le plus d'énergie : E_pe **croît avec K**.
 :::
 
@@ -128,11 +128,11 @@ La règle s'étend à tout corps élastique : E_pe croît avec la déformation e
 :::
 
 ::: verifie À toi : deux ressorts
-Valeurs d'illustration. Deux ressorts, de raideurs 40 N/m et 200 N/m, sont comprimés chacun de 3 cm. Lequel stocke le plus ?
+Valeurs d'illustration. Deux ressorts, de raideurs 40 N·m⁻¹ et 200 N·m⁻¹, sont comprimés chacun de 3 cm. Lequel stocke le plus ?
 
 ---
 
-Celui de 200 N/m : à déformation égale, E_pe croît avec la raideur.
+Celui de 200 N·m⁻¹ : à déformation égale, E_pe croît avec la raideur.
 :::
 
 ::: retenir
@@ -195,7 +195,7 @@ Lequel fera le plus de dégâts, et pourquoi ?
 
 | h (m) | 0,8 | 1,0 | 1,2 | 1,4 | 1,6 | 1,8 |
 |---|---|---|---|---|---|---|
-| V (m/s) | 4 | 4,4 | 4,9 | 5,2 | 5,6 | 5,9 |
+| V (m·s⁻¹) | 4 | 4,4 | 4,9 | 5,2 | 5,6 | 5,9 |
 
 Plus le corps part de haut, plus il arrive vite : la réserve de départ était plus grande.
 
@@ -208,7 +208,7 @@ Plus le corps part de haut, plus il arrive vite : la réserve de départ était 
 **La pesanteur.** ‖g⃗‖ dépend du lieu : E_pp en dépend aussi.
 
 ::: exemple Lire les deux expériences
-1. Chute : quand h passe de 0,8 m à 1,8 m, V passe de 4 à 5,9 m/s. Donc E_pp croît avec h.
+1. Chute : quand h passe de 0,8 m à 1,8 m, V passe de 4 à 5,9 m·s⁻¹. Donc E_pp croît avec h.
 2. Pointes : la hauteur est la même, l'empreinte la plus profonde est celle des 2 kg. Donc E_pp croît avec m.
 3. Dans chaque expérience, un seul facteur change.
 :::
@@ -244,7 +244,7 @@ Deux élèves regardent le même vase : qui a raison ?
 <svg viewBox="0 0 390 226"><title>Deux observateurs mesurent les altitudes d'un même corps depuis deux niveaux de référence</title><path d="M10 200 L380 200" fill="none" stroke="#0f172a" stroke-width="2"/><rect x="10" y="140" width="90" height="60" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/><path d="M100 140 L380 140" fill="none" stroke="#0f6e56" stroke-width="1" stroke-dasharray="6 4"/><rect x="190" y="57" width="16" height="16" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><rect x="190" y="102" width="16" height="16" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><text x="214" y="69.0" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">position 1</text><text x="214" y="114" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">position 2</text><path d="M182 65 L190 65" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M182 110 L190 110" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M130 140 L130 70" fill="none" stroke="#0f6e56" stroke-width="1.4"/><path d="M130 65 L133.6 73.0 L126.4 73.0 Z" fill="#0f6e56"/><path d="M165 140 L165 115" fill="none" stroke="#0f6e56" stroke-width="1.4"/><path d="M165 110 L168.6 118.0 L161.4 118.0 Z" fill="#0f6e56"/><text x="124" y="92.0" text-anchor="end" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">h₁ = 2,5 m</text><text x="171" y="129.5" text-anchor="start" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">h'₁ = 1 m</text><path d="M300 200 L300 70" fill="none" stroke="#1d4ed8" stroke-width="1.4"/><path d="M300 65 L303.6 73.0 L296.4 73.0 Z" fill="#1d4ed8"/><path d="M345 200 L345 115" fill="none" stroke="#1d4ed8" stroke-width="1.4"/><path d="M345 110 L348.6 118.0 L341.4 118.0 Z" fill="#1d4ed8"/><text x="294" y="164.0" text-anchor="end" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">h₂ = 4,5 m</text><text x="345" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">h'₂ = 3 m</text><text x="52" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">terrasse : obs. 1</text><text x="60" y="218" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sol : obs. 2</text></svg>
 :::
 
-Le choix est arbitraire : E_pp n'est pas connue « dans l'absolu », seules ses **variations** comptent. Elles dépendent de la **différence d'altitude** entre le départ et l'arrivée : E_pp **augmente** à la montée et **diminue** à la descente. Sous le plan de référence, E_pp est plus petite qu'au niveau de référence, donc inférieure à zéro.
+Le choix est arbitraire : E_pp n'est pas connue « dans l'absolu », seules ses **variations** comptent. Elles dépendent de la **différence d'altitude** entre le départ et l'arrivée : E_pp **augmente** à la montée et **diminue** à la descente. Sous le plan de référence, l'altitude est négative et E_pp est plus petite qu'au niveau de référence : elle est donc inférieure à zéro. C'est possible pour E_pp, jamais pour E_pe.
 
 ::: exemple Deux observateurs (valeurs d'illustration)
 1. Observateur 1 (terrasse) : le corps descend de h₁ = 2,5 m à h'₁ = 1 m.
@@ -274,7 +274,7 @@ La boule d'un pendule descend, remonte, redescend.
 Qu'est-ce qui reste constant dans ce va-et-vient ?
 
 ::: propriete
-**Conservation** — l'énergie mécanique totale est **E_M = E_c + E_pe + E_pp**, avec E_c l'énergie cinétique. Dans un système **sans frottement** et **mécaniquement isolé** (aucune action extérieure motrice ou résistante), E_M est **conservée**.
+**Conservation** — l'énergie mécanique totale est **E_M = E_c + E_pe + E_pp**, avec E_c l'énergie cinétique (écrite Ec au chapitre précédent). Dans un système **sans frottement** et **mécaniquement isolé** (aucune action extérieure motrice ou résistante), E_M est **conservée**.
 :::
 
 ::: figure L'énergie change de forme, la somme reste la même (valeurs d'illustration)
@@ -293,7 +293,7 @@ Les formes se transforment les unes dans les autres, mais la somme ne change pas
 1. Choisir le système et le plan de référence.
 2. Écrire les formes présentes à chaque instant (les autres valent zéro).
 3. Sans frottement ni action extérieure : la somme est la même aux deux instants.
-4. Avec frottement : E_M à la fin = E_M au début − énergie transférée par chaleur.
+4. Avec frottement : E_M est plus petite à la fin ; ce qui manque a été transféré par chaleur.
 :::
 
 ::: piege
@@ -301,11 +301,11 @@ Les formes se transforment les unes dans les autres, mais la somme ne change pas
 :::
 
 ::: verifie À toi : le toboggan
-Valeurs d'illustration. Au sommet d'un toboggan, un enfant immobile : E_pp = 300 J (référence en bas). En bas : E_c = 210 J. Quelle énergie les frottements ont-ils prélevée ?
+Valeurs d'illustration. Au sommet d'un toboggan, un enfant immobile : E_pp = 300 J (référence en bas). En bas : E_c = 210 J. Y a-t-il eu des frottements ?
 
 ---
 
-E_M passe de 300 J à 210 J, donc 90 J ont été transférés par chaleur.
+Oui. Au sommet, E_M = 300 J ; en bas, E_M = 210 J. Elle a diminué : une partie a été transférée par chaleur.
 :::
 
 ::: retenir
@@ -340,7 +340,7 @@ Sans frottement, le chariot lâché en A atteint au plus le niveau de A. Avec fr
 **Des réserves utiles.** Les barrages retiennent l'eau en altitude : son énergie de pesanteur devient cinétique dans la descente, puis sert à produire de l'électricité. Les châteaux d'eau, sur les collines, alimentent les derniers étages **sans motopompe**.
 
 ::: figure L'eau d'un réservoir haut arrive sans pompe dans un immeuble situé plus bas
-<svg viewBox="0 0 400 200"><title>Château d'eau sur une colline alimentant un immeuble plus bas</title><path d="M10 190 L390 190" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M10 190 L70 110 L120 110 L170 190" fill="none" stroke="#0f6e56" stroke-width="2"/><rect x="72" y="50" width="46" height="40" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><path d="M82 90 L82 110" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M108 90 L108 110" fill="none" stroke="#0f172a" stroke-width="2"/><text x="95" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">réservoir</text><rect x="270" y="100" width="80" height="90" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.5"/><rect x="282" y="118" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="320" y="118" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="282" y="148" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="320" y="148" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><path d="M118 80 L140 80 L140 184 L250 184 L250 164 L270 164" fill="none" stroke="#1d4ed8" stroke-width="3"/><path d="M118 50 L385 50" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M375 190 L375 56" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M375 51 L378.6 59.0 L371.4 59.0 Z" fill="#b91c1c"/><text x="368" y="82" text-anchor="end" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">altitude</text><text x="230" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">canalisation</text><text x="310" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">immeuble</text></svg>
+<svg viewBox="0 0 400 200"><title>Château d'eau sur une colline alimentant un immeuble plus bas</title><path d="M10 190 L390 190" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M10 190 L70 110 L120 110 L170 190" fill="none" stroke="#0f6e56" stroke-width="2"/><rect x="72" y="50" width="46" height="40" fill="#dbeafe" stroke="#0f172a" stroke-width="1.5"/><path d="M82 90 L82 110" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M108 90 L108 110" fill="none" stroke="#0f172a" stroke-width="2"/><text x="95" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">réservoir</text><rect x="270" y="100" width="80" height="90" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.5"/><rect x="282" y="118" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="320" y="118" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="282" y="148" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><rect x="320" y="148" width="16" height="16" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/><path d="M118 80 L140 80 L140 184 L250 184 L250 164 L270 164" fill="none" stroke="#1d4ed8" stroke-width="3"/><path d="M118 50 L385 50" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/><path d="M375 190 L375 56" fill="none" stroke="#b91c1c" stroke-width="1.8"/><path d="M375 51 L378.6 59.0 L371.4 59.0 Z" fill="#b91c1c"/><text x="368" y="70" text-anchor="end" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">altitude</text><text x="205" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">canalisation</text><text x="310" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">immeuble</text></svg>
 :::
 
 **Des réserves dangereuses.** Glissements de terrain et météorites libèrent une énergie de pesanteur qui devient cinétique.
