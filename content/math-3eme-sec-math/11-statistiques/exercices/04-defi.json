@@ -1,0 +1,125 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Remonter aux données",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Des prix, en dinars, ont Q₁ = 40, médiane 48 et Q₃ = 60. Après la transformation y = ax + b, avec a > 0, les quartiles deviennent 55 et 85. Quelle est la nouvelle médiane ?",
+      "answerKey": {
+        "value": 67
+      },
+      "explanation": "a × 40 + b = 55 et a × 60 + b = 85 donnent a = 1,5 et b = −5. La médiane devient 1,5 × 48 − 5 = 67.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux classes de 10 élèves chacune : la classe A a pour moyenne 10 et écart type 2, la classe B a pour moyenne 14 et écart type 2. Quel est l'écart type des 20 notes réunies, arrondi au centième ?",
+      "answerKey": {
+        "value": 2.83
+      },
+      "explanation": "La moyenne des carrés vaut V + X̄² : 104 pour A, 200 pour B, donc 152 pour l'ensemble. La moyenne est 12, V = 152 − 144 = 8 et σ = √8 ≈ 2,83.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La consommation d'eau d'une ville avait l'indice 100 en 2007 et 140 en 2015, année où elle valait 8 400 milliers de m³. On suppose qu'elle est multipliée par le même coefficient tous les 8 ans. Quelle est l'estimation pour 2023, en milliers de m³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 800",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "b",
+          "text": "15 120"
+        },
+        {
+          "id": "c",
+          "text": "11 760"
+        },
+        {
+          "id": "d",
+          "text": "9 600"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient sur 8 ans est 140/100 = 1,4, donc 8400 × 1,4 = 11 760. Ajouter la même quantité, 2 400, donnerait 10 800 : ce n'est pas le modèle demandé.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Huit élèves : (heures de travail x, score y) = (2, 8), (3, 9), (5, 11), (6, 10), (8, 13), (9, 14), (11, 15), (12, 16). G₁ est le point moyen des quatre premiers, G₂ celui des quatre derniers. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "G a pour coordonnées (7 ; 12)"
+        },
+        {
+          "id": "b",
+          "text": "La droite (G₁G₂) passe par G"
+        },
+        {
+          "id": "c",
+          "text": "La pente de (G₁G₂) est 5/6"
+        },
+        {
+          "id": "d",
+          "text": "Pour x = 10, la droite estime y = 14,5"
+        },
+        {
+          "id": "e",
+          "text": "Le point (5 ; 11) est sur (G₁G₂)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "G₁(4 ; 9,5), G₂(10 ; 14,5) et G(7 ; 12). La pente est 5/6. En x = 10 on a l'ordonnée de G₂. En x = 5 la droite donne 9,5 + 5/6 ≈ 10,33, et non 11.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un contrôle, Karim a 15, ce qui correspond à z = 1,5, et Ines a 9, ce qui correspond à z = −0,5, avec z = (x − X̄)/σ pour la même série. Quelle est la moyenne X̄ ?",
+      "answerKey": {
+        "value": 10.5
+      },
+      "explanation": "15 = X̄ + 1,5σ et 9 = X̄ − 0,5σ. En soustrayant, 6 = 2σ, donc σ = 3 et X̄ = 10,5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des sachets ont des masses normalement réparties : environ 95 % sont entre 240 g et 260 g, intervalle centré sur la moyenne. Quel pourcentage environ pèse plus de 265 g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 %",
+          "misconceptionTag": "math.stat.normale-queue-non-partagee"
+        },
+        {
+          "id": "b",
+          "text": "0,5 %"
+        },
+        {
+          "id": "c",
+          "text": "2,5 %",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "16 %",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X̄ = 250 et 2σ = 10, donc σ = 5 et 265 = X̄ + 3σ. Hors de l'intervalle à 3σ il reste environ 1 %, la moitié au-dessus : 0,5 %.",
+      "difficulty": 3
+    }
+  ]
+}

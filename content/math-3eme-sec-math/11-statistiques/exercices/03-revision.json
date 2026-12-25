@@ -1,0 +1,147 @@
+{
+  "title": "⭐⭐ Révision : Lire, calculer, ajuster",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À la question « combien de repas par semaine à la cantine ? », 5 élèves répondent 1, 9 répondent 2, 11 répondent 3 et 7 répondent 4. D'autres élèves répondent ensuite 1. Combien en faut-il au minimum pour que la médiane devienne 2 ? On prend pour médiane la valeur de rang [N/2] + 1.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Avec k réponses en plus, la médiane est au rang [(32 + k)/2] + 1 et la valeur 2 occupe les rangs jusqu'à 14 + k. Pour k = 4, le rang 19 dépasse 18 ; pour k = 5, le rang 19 convient.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Les ventes d'un libraire sont de 500 livres en 2019, 400 en 2020, 300 en 2021, 600 en 2022 et 420 en 2023. Avec la base 100 en 2020, associe chaque année à son indice.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "2019"
+        },
+        {
+          "id": "l2",
+          "text": "2021"
+        },
+        {
+          "id": "l3",
+          "text": "2022"
+        },
+        {
+          "id": "l4",
+          "text": "2023"
+        },
+        {
+          "id": "r1",
+          "text": "125"
+        },
+        {
+          "id": "r2",
+          "text": "75"
+        },
+        {
+          "id": "r3",
+          "text": "150"
+        },
+        {
+          "id": "r4",
+          "text": "105"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Indice = 100 × ventes/400 : 125, 75, 150 et 105.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un groupe, les notes sont 8 (4 élèves), 11 (n élèves), 14 (6 élèves) et 17 (2 élèves). La moyenne est 12. Trouve n.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "4 × 8 + 11n + 6 × 14 + 2 × 17 = 12 × (12 + n), soit 150 + 11n = 144 + 12n, donc n = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des notes ont pour moyenne 9 et pour écart type 2. On les remplace par y = ax + b, avec a > 0, pour obtenir une moyenne de 11 et un écart type de 3. Quelles valeurs de a et b conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 1,5 et b = 2"
+        },
+        {
+          "id": "b",
+          "text": "a = 1 et b = 2"
+        },
+        {
+          "id": "c",
+          "text": "a = 2,25 et b = −9,25",
+          "misconceptionTag": "math.stat.variance-multipliee-par-a-au-lieu-de-a-carre"
+        },
+        {
+          "id": "d",
+          "text": "a = 1,5 et b = −2,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "σ' = a × 2 = 3 donne a = 1,5. Puis 1,5 × 9 + b = 11 donne b = −2,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une série double a pour ajustement affine la droite qui passe par les points moyens G₁(3 ; 14) et G₂(9 ; 32). Quelle valeur de x estime-t-on lorsque y = 50 ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "La pente est (32 − 14)/(9 − 3) = 3 et la droite est y = 3x + 5. 3x + 5 = 50 donne x = 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nuage de 10 points est partagé en deux : une partie de 6 points, de point moyen (4 ; 20), et une partie de 4 points, de point moyen (9 ; 35). Quel est le point moyen G du nuage entier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(6 ; 26)"
+        },
+        {
+          "id": "b",
+          "text": "(6,5 ; 27,5)",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "c",
+          "text": "(7 ; 29)"
+        },
+        {
+          "id": "d",
+          "text": "(13 ; 55)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque partie compte selon son effectif : (6 × 4 + 4 × 9)/10 = 6 et (6 × 20 + 4 × 35)/10 = 26.",
+      "difficulty": 2
+    }
+  ]
+}

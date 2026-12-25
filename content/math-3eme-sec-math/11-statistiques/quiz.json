@@ -1,0 +1,182 @@
+{
+  "title": "Test de compréhension ⭐ : Statistiques",
+  "questions": [
+    {
+      "prompt": "Les durées, en minutes, mises par 10 élèves pour finir un puzzle sont, rangées : 4, 6, 7, 9, 11, 14, 15, 18, 20, 23. La médiane est la valeur de rang [N/2] + 1. Combien vaut-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,5 minutes",
+          "misconceptionTag": "math.stat.mediane-demi-somme-au-lieu-du-rang"
+        },
+        {
+          "id": "b",
+          "text": "11 minutes",
+          "misconceptionTag": "math.stat.rang-quartile-sans-plus-un"
+        },
+        {
+          "id": "c",
+          "text": "14 minutes"
+        },
+        {
+          "id": "d",
+          "text": "12,7 minutes",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "[10/2] + 1 = 6 : la médiane est la 6ᵉ valeur, 14. La demi-somme des 5ᵉ et 6ᵉ valeurs, 12,5, n'est pas la définition utilisée ici.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les salaires d'un atelier ont pour premier quartile 620 dinars et pour troisième quartile 860 dinars. Chaque salaire est augmenté de 5 %, puis d'une prime de 30 dinars. Quel est le nouvel écart interquartile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "252 dinars"
+        },
+        {
+          "id": "b",
+          "text": "282 dinars",
+          "misconceptionTag": "math.stat.ecart-type-modifie-par-translation"
+        },
+        {
+          "id": "c",
+          "text": "270 dinars"
+        },
+        {
+          "id": "d",
+          "text": "240 dinars"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "y = 1,05x + 30 avec 1,05 > 0 : les quartiles deviennent 681 et 933. Leur écart est 1,05 × 240 = 252 : la prime se simplifie dans la différence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les masses de paquets de café suivent une distribution normale de moyenne 500 g et d'écart type 4 g. Quel intervalle contient environ 95 % des paquets ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[496, 504]",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "[492, 508]"
+        },
+        {
+          "id": "c",
+          "text": "[488, 512]",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "[498, 502]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Environ 95 % des effectifs sont à moins de deux écarts types de la moyenne : 500 − 8 = 492 et 500 + 8 = 508.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la base 100 en 2010, le prix d'un abonnement a l'indice 125 en 2015 et 150 en 2020. De quel pourcentage a-t-il augmenté entre 2015 et 2020 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 %",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "b",
+          "text": "50 %",
+          "misconceptionTag": "math.stat.indice-pris-pour-taux-d-evolution"
+        },
+        {
+          "id": "c",
+          "text": "17 %",
+          "misconceptionTag": "math.stat.coefficient-multiplicateur-a-l-envers"
+        },
+        {
+          "id": "d",
+          "text": "20 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On divise les indices : 150/125 = 1,2, soit une hausse de 20 %. La différence 150 − 125 = 25 est en pourcentage du prix de 2010.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le point moyen d'un nuage de quatre points est G(6 ; 22). Trois de ces points sont (2 ; 30), (5 ; 24) et (7 ; 21). Le quatrième a pour abscisse 10. Quelle est son ordonnée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "88"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La somme des quatre ordonnées vaut 4 × 22 = 88. Il reste 88 − (30 + 24 + 21) = 13.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe à chaque paramètre de position le paramètre de dispersion qui lui est lié.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Mode"
+        },
+        {
+          "id": "l2",
+          "text": "Médiane"
+        },
+        {
+          "id": "l3",
+          "text": "Moyenne"
+        },
+        {
+          "id": "r1",
+          "text": "Étendue"
+        },
+        {
+          "id": "r2",
+          "text": "Écart interquartile"
+        },
+        {
+          "id": "r3",
+          "text": "Écart type"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le manuel associe le mode à l'étendue, la médiane et les quartiles à l'écart interquartile, la moyenne à la variance et à l'écart type.",
+      "difficulty": 1
+    }
+  ]
+}

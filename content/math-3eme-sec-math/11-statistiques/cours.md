@@ -271,12 +271,12 @@ Une prévision à partir du passé suppose que l'évolution continue de la même
 Entre deux dates, on divise la valeur d'arrivée par la valeur de départ, ou les deux indices.
 :::
 
-::: verifie À toi : de l'indice au pourcentage
-Un prix a l'indice 160 en 2019 et 200 en 2023. De quel pourcentage a-t-il augmenté entre ces deux années ?
+::: verifie À toi : retrouver un indice
+Un prix a l'indice 160 en 2019. De 2019 à 2023, il augmente de 25 %. Quel est son indice en 2023 ?
 
 ---
 
-200/160 = 1,25 : il a augmenté de 25 %.
+Le coefficient multiplicateur est 1,25 : l'indice devient 160 × 1,25 = 200.
 :::
 
 ## 🔮 Deux caractères : nuage et ajustement affine

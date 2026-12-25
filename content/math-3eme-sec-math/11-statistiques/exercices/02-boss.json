@@ -1,0 +1,144 @@
+{
+  "title": "⭐⭐⭐ Boss : Comparer et prévoir",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Voici la courbe des fréquences cumulées croissantes des durées d'un examen blanc. Lis Q₁, la médiane et Q₃, puis donne l'écart interquartile relatif en pourcentage, arrondi à l'unité.\n<svg viewBox=\"0 0 320 244\"><title>Courbe des fréquences cumulées croissantes de durées, de 20 à 70 minutes</title><path d=\"M46 200.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 191 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 181.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 172 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 162.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 153 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 143.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 134 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 124.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 115 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 105.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 96 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 86.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 77 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 67.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 58 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 48.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 39 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 29.5 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 20 H296\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M71 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M96 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M121 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M146 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M171 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M196 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M221 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M246 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M271 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M296 210 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" opacity=\"0.55\"/><path d=\"M46 210 H304 M46 210 V12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"40\" y=\"214\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"40\" y=\"166.5\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,25</text><text x=\"40\" y=\"119\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,5</text><text x=\"40\" y=\"71.5\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,75</text><text x=\"40\" y=\"24\" font-size=\"11\" text-anchor=\"end\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"96\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><text x=\"146\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><text x=\"196\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><text x=\"246\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><text x=\"296\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><path d=\"M46 210 L96 162.5 L146 134 L196 96 L246 67.5 L296 20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><circle cx=\"46\" cy=\"210\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"96\" cy=\"162.5\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"146\" cy=\"134\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"196\" cy=\"96\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"246\" cy=\"67.5\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"296\" cy=\"20\" r=\"3.2\" fill=\"#0f6e56\"/><text x=\"175\" y=\"238\" font-size=\"11\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">durée (min)</text><text x=\"52\" y=\"10\" font-size=\"11\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">fréquence cumulée</text></svg>",
+      "answerKey": {
+        "value": 67
+      },
+      "explanation": "Aux ordonnées 0,25 ; 0,5 et 0,75 on lit Q₁ = 30, m = 45 et Q₃ = 60. (60 − 30)/45 ≈ 0,667, soit environ 67 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Masses de pommes : Q₁ = 141 g, médiane 150 g, Q₃ = 159 g. Masses de pastèques : Q₁ = 4 800 g, médiane 5 000 g, Q₃ = 5 200 g. Quelle série est la moins dispersée autour de sa médiane ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pommes : écart de 18 g seulement",
+          "misconceptionTag": "math.stat.dispersions-comparees-sans-rapporter"
+        },
+        {
+          "id": "b",
+          "text": "Pommes : écart relatif de 8 %"
+        },
+        {
+          "id": "c",
+          "text": "Pastèques : écart relatif de 8 %"
+        },
+        {
+          "id": "d",
+          "text": "Pastèques : écart de 400 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Écarts interquartiles relatifs : 18/150 = 12 % pour les pommes, 400/5000 = 8 % pour les pastèques. Les pastèques sont donc les moins dispersées, malgré un écart brut bien plus grand.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La durée de vie de 4 000 lampes suit une distribution normale de moyenne 1 200 h et d'écart type 100 h. Environ combien de lampes durent entre 1 100 h et 1 400 h ? Utilise les pourcentages 68 % et 95 %.",
+      "answerKey": {
+        "value": 3260
+      },
+      "explanation": "De X̄ − σ à X̄ : 68/2 = 34 %. De X̄ à X̄ + 2σ : 95/2 = 47,5 %. Total 81,5 % de 4 000, soit 3 260 lampes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Yasmine saute 5,10 m en longueur : dans son groupe, la moyenne est 4,50 m et l'écart type 0,40 m. Elle court 100 m en 14,0 s : la moyenne est 15,0 s et l'écart type 0,5 s. Où se détache-t-elle le plus, en mieux que la moyenne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au saut : 1,5 écart type"
+        },
+        {
+          "id": "b",
+          "text": "À la course : 2 écarts types"
+        },
+        {
+          "id": "c",
+          "text": "À la course : 1,0 écart type"
+        },
+        {
+          "id": "d",
+          "text": "Au saut : 0,6 écart type"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Saut : (5,10 − 4,50)/0,40 = 1,5. Course : (14,0 − 15,0)/0,5 = −2 ; un temps plus petit est meilleur, donc elle est à 2 écarts types du bon côté.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces quatre séries de la moins dispersée à la plus dispersée autour de sa moyenne, à l'aide de l'écart type relatif.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moyenne 20, écart type 3"
+        },
+        {
+          "id": "b",
+          "text": "Moyenne 400, écart type 40"
+        },
+        {
+          "id": "c",
+          "text": "Moyenne 5, écart type 1"
+        },
+        {
+          "id": "d",
+          "text": "Moyenne 1 500, écart type 90"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Les quotients σ/X̄ sont 15 %, 10 %, 20 % et 6 %. On les range : 6 %, 10 %, 15 %, 20 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Les tailles des élèves d'un grand lycée suivent une distribution normale de moyenne 170 cm et d'écart type 8 cm. Coche toutes les affirmations correctes, les pourcentages étant approximatifs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 % mesurent plus de 178 cm"
+        },
+        {
+          "id": "b",
+          "text": "2,5 % mesurent moins de 154 cm"
+        },
+        {
+          "id": "c",
+          "text": "95 % mesurent entre 162 et 178 cm"
+        },
+        {
+          "id": "d",
+          "text": "50 % mesurent moins de 170 cm"
+        },
+        {
+          "id": "e",
+          "text": "34 % mesurent entre 154 et 170 cm"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "178 = X̄ + σ : (100 − 68)/2 = 16 %. 154 = X̄ − 2σ : 2,5 %. Entre 162 et 178 il y a 68 %. Entre 154 et 170 il y a 95/2 = 47,5 %.",
+      "difficulty": 3
+    }
+  ]
+}
