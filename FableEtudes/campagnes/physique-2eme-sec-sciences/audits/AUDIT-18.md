@@ -55,3 +55,10 @@ Huit notions, physique juste, notations du manuel. Rien d'exclu dans le cours : 
 - `content:check`, version finale : vert. `content:qa:strict` : 0 erreur, lancé avant une dernière retouche de mots dans l'option juste du défi n° 3.
 - `content:tranche` sur la matière, version finale : 0 paire proche, 0 groupe gabarit ; clé la plus longue 5/302 pour toute la matière.
 - Restent à passer après application au dépôt : `content:gates -- --tranche` complet.
+
+## Contre-vérification (dépôt réel, après application)
+**Conforme, rien de cassé.** Le dossier du chapitre est identique, fichier par fichier, à la copie corrigée ; les étiquettes de `etiquettes/18.json` sont inchangées dans le registre.
+- Quiz n° 3 (a), révision n° 2 (a) et défi n° 3 (c, rédaction finale) relus et re-résolus : clés justes, une seule bonne réponse chacun.
+- Figures retouchées (paraffine, caloporteur, courbe du boss n° 3) rendues et regardées : justes, sans chevauchement ni texte hors cadre.
+- `content:check` vert ; `content:qa:strict`, relancé sur la version finale : 0 erreur, aucun avertissement sur ce chapitre ; `content:tranche --strict` sur le chapitre : clé la plus longue 0/16, clés réparties 4/4/4/4, 0 paire proche, 0 gabarit.
+- `content:gates -- --tranche` complet non lancé ici : il reste à passer à la livraison.

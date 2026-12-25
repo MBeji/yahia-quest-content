@@ -1,0 +1,138 @@
+{
+  "title": "Pratique ⭐ : Premiers reflets",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Sur ce schéma, quels angles désignent, dans l'ordre, l'angle d'incidence i et l'angle de réflexion r ?\n<svg viewBox=\"0 0 320 200\"><title>Rayon incident, rayon réfléchi, normale et quatre angles</title><path d=\"M20 160 L300 160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M24 160 L19 167 M32 160 L27 167 M40 160 L35 167 M48 160 L43 167 M56 160 L51 167 M64 160 L59 167 M72 160 L67 167 M80 160 L75 167 M88 160 L83 167 M96 160 L91 167 M104 160 L99 167 M112 160 L107 167 M120 160 L115 167 M128 160 L123 167 M136 160 L131 167 M144 160 L139 167 M152 160 L147 167 M160 160 L155 167 M168 160 L163 167 M176 160 L171 167 M184 160 L179 167 M192 160 L187 167 M200 160 L195 167 M208 160 L203 167 M216 160 L211 167 M224 160 L219 167 M232 160 L227 167 M240 160 L235 167 M248 160 L243 167 M256 160 L251 167 M264 160 L259 167 M272 160 L267 167 M280 160 L275 167 M288 160 L283 167 M296 160 L291 167\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><path d=\"M160 160 L160 20\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><path d=\"M60.4 76.4 L160 160\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.9\"/><path d=\"M118.3 125 L109.8 122.6 L114.4 117.1 Z\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"0.5\"/><path d=\"M160 160 L259.6 76.4\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.9\"/><path d=\"M217.8 111.5 L214 119.4 L209.4 113.9 Z\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"0.5\"/><path d=\"M114 160 A46 46 0 0 1 124.8 130.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><path d=\"M132.4 136.9 A36 36 0 0 1 160 124\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><path d=\"M160 124 A36 36 0 0 1 187.6 136.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><path d=\"M195.2 130.4 A46 46 0 0 1 206 160\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><circle cx=\"160\" cy=\"160\" r=\"3\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"101.7\" y=\"142.8\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">α</text><text x=\"138\" y=\"116.9\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">β</text><text x=\"182\" y=\"116.9\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">γ</text><text x=\"218.3\" y=\"142.8\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">δ</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "i = α et r = δ",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "b",
+          "text": "i = α et r = γ",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "c",
+          "text": "i = β et r = γ"
+        },
+        {
+          "id": "d",
+          "text": "i = β et r = δ",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les angles d'incidence et de réflexion se mesurent entre chaque rayon et la normale (le trait en pointillés), et non entre le rayon et le miroir.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On tourne une lanterne pour que l'angle d'incidence sur un miroir fixe passe de 25° à 40°. De combien augmente l'angle entre le rayon incident et le rayon réfléchi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente de 30°"
+        },
+        {
+          "id": "b",
+          "text": "Il augmente de 15°",
+          "misconceptionTag": "phys.opt.angle-entre-rayons-pris-pour-r"
+        },
+        {
+          "id": "c",
+          "text": "Il augmente de 80°",
+          "misconceptionTag": "phys.opt.angle-entre-rayons-pris-pour-r"
+        },
+        {
+          "id": "d",
+          "text": "Il augmente de 50°"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'angle entre les deux rayons vaut 2i : il passe de 50° à 80°, soit 30° de plus.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fourmi est à 30 cm d'un miroir plan et marche droit vers lui à 2,0 cm/s. Quelle distance, en cm, la sépare de son image au bout de 5,0 s ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "En 5,0 s elle avance de 10 cm : elle est à 20 cm du miroir. Son image est à 20 cm derrière : 40 cm les séparent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lina, haute de 1,30 m, est à 1,0 m d'un miroir plan vertical. Son frère, haut de 1,60 m, est 2,0 m derrière elle. Que peut-on dire de leurs deux images ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,30 m et 1,60 m de haut, à 4,0 m l'une de l'autre",
+          "misconceptionTag": "phys.opt.distance-objet-image-non-doublee"
+        },
+        {
+          "id": "b",
+          "text": "1,30 m et 0,80 m de haut, à 2,0 m l'une de l'autre",
+          "misconceptionTag": "phys.opt.image-miroir-taille-changee"
+        },
+        {
+          "id": "c",
+          "text": "1,30 m et 1,60 m de haut, à 1,0 m l'une de l'autre"
+        },
+        {
+          "id": "d",
+          "text": "1,30 m et 1,60 m de haut, à 2,0 m l'une de l'autre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque image est symétrique de son objet : mêmes hauteurs, à 1,0 m et 3,0 m derrière le miroir. Elles sont donc à 2,0 m l'une de l'autre, comme Lina et son frère.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau va d'une source S à un capteur T en se réfléchissant en I sur un miroir. Le rayon IT fait 25° avec la surface du miroir. On échange la source et le capteur. Quel est, en degrés, le nouvel angle d'incidence ?",
+      "answerKey": {
+        "value": 65,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Par retour inverse, la lumière suit le même chemin de T vers S : le rayon incident est TI, qui fait 25° avec le miroir, donc 90° − 25° = 65° avec la normale.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le trait noir vertical représente un miroir plan vu de profil et la lettre bleue est posée devant lui. Quel dessin montre correctement son image, en vert ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "<svg viewBox=\"0 0 120 100\"><title>Dessin proposé</title><path d=\"M60 8 L60 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M22 20 L22 80\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 20 L42 20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 48 L36 48\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M78 20 L78 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M78 20 L98 20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M78 48 L92 48\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "<svg viewBox=\"0 0 120 100\"><title>Dessin proposé</title><path d=\"M60 8 L60 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M22 20 L22 80\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 20 L42 20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 48 L36 48\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M78 80 L78 20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M78 80 L98 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M78 52 L92 52\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "<svg viewBox=\"0 0 120 100\"><title>Dessin proposé</title><path d=\"M60 8 L60 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M22 20 L22 80\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 20 L42 20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 48 L36 48\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M98 80 L98 20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M98 80 L78 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M98 52 L84 52\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "<svg viewBox=\"0 0 120 100\"><title>Dessin proposé</title><path d=\"M60 8 L60 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><path d=\"M22 20 L22 80\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 20 L42 20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M22 48 L36 48\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><path d=\"M98 20 L98 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M98 20 L78 20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M98 48 L84 48\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/></svg>"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque point de l'image est symétrique du point correspondant par rapport au miroir : les barres horizontales, tournées vers le miroir pour l'objet, le sont aussi pour l'image, et le haut reste en haut.",
+      "difficulty": 1
+    }
+  ]
+}

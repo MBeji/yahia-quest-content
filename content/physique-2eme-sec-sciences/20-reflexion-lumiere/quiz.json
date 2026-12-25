@@ -1,0 +1,104 @@
+{
+  "title": "Test de compréhension ⭐ : La réflexion de la lumière",
+  "questions": [
+    {
+      "prompt": "La nuit, sur une route sèche, les phares d'une voiture ne donnent pas de reflet net. Après la pluie, on voit au contraire dans la chaussée le reflet net des phares venant en face. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La couche d'eau diffuse mieux que le goudron sec",
+          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
+        },
+        {
+          "id": "b",
+          "text": "La couche d'eau laisse passer toute la lumière"
+        },
+        {
+          "id": "c",
+          "text": "La surface d'eau lisse renvoie dans une direction"
+        },
+        {
+          "id": "d",
+          "text": "La surface d'eau ajoute sa propre lumière aux phares"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le goudron sec, rugueux, diffuse la lumière dans toutes les directions : pas d'image. Une nappe d'eau offre une surface lisse entre deux milieux transparents, qui en réfléchit une partie dans une direction déterminée : on voit le reflet.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau se réfléchit sur un miroir plan. Les rayons incident et réfléchi font entre eux un angle de 104°. Quel angle, en degrés, le rayon réfléchi fait-il avec la surface du miroir ?",
+      "answerKey": {
+        "value": 38,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "L'angle entre les rayons vaut i + r = 2i, donc i = r = 52°. La normale est perpendiculaire au miroir : le rayon réfléchi fait 90° − 52° = 38° avec la surface.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un miroir est posé à plat sur une table. Un pinceau venant du sud descend vers le point I en restant dans le plan vertical nord-sud. Comment repart-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le haut, du côté sud, dans le plan nord-sud"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut, du côté est, dans le plan est-ouest"
+        },
+        {
+          "id": "c",
+          "text": "À plat vers le nord, dans le plan du miroir",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "d",
+          "text": "Vers le haut, du côté nord, dans le plan nord-sud"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La normale en I est verticale, donc le plan d'incidence est le plan vertical nord-sud : le rayon réfléchi y reste. Il repart de l'autre côté de la normale, vers le nord, avec r = i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Face à un miroir vertical, tu vois dans celui-ci l'horloge sans chiffres accrochée au mur derrière toi. L'image indique 4 h 00. Quelle heure est-il en réalité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est 8 h 00"
+        },
+        {
+          "id": "b",
+          "text": "Il est 4 h 00",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Il est 2 h 30",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Il est 10 h 30",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le miroir échange la droite et la gauche, pas le haut et le bas. La grande aiguille reste sur le 12 ; la petite, vue à la position de 4 heures dans l'image, est en réalité à la position symétrique : il est 8 h 00.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tu photographies dans un miroir plan ton ami placé derrière toi. L'appareil est à 0,50 m du miroir et ton ami à 1,20 m du miroir, tous deux sur la même perpendiculaire au miroir. À quelle distance, en m, faut-il mettre au point sur son image ?",
+      "answerKey": {
+        "value": 1.7,
+        "tolerance": 0.01,
+        "unit": "m"
+      },
+      "explanation": "L'image de l'ami est à 1,20 m derrière le miroir. L'appareil est à 0,50 m devant : la distance est 0,50 + 1,20 = 1,7 m.",
+      "difficulty": 2
+    }
+  ]
+}

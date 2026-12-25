@@ -1,0 +1,105 @@
+{
+  "title": "Boss ⭐⭐⭐ : Rayons à la trace",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux miroirs plans font entre eux un angle de 80°. Un pinceau frappe le premier avec un angle d'incidence de 35°, se réfléchit et atteint le second. Quel est l'angle d'incidence sur le second miroir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il vaut 35° sur ce miroir",
+          "misconceptionTag": "phys.opt.normale-non-redessinee"
+        },
+        {
+          "id": "b",
+          "text": "Il vaut 55° sur ce miroir",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "c",
+          "text": "Il vaut 65° sur ce miroir"
+        },
+        {
+          "id": "d",
+          "text": "Il vaut 45° sur ce miroir"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur le premier, r = 35° : le rayon fait 55° avec ce miroir. Dans le triangle formé par les deux miroirs et le rayon, il fait 180° − 80° − 55° = 45° avec le second. L'incidence, mesurée depuis la normale, y vaut 90° − 45° = 45°.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur le quadrillage (carreaux de 1 cm), un pinceau part de A, se réfléchit sur le miroir (M) et passe par B. Quelle longueur totale, en cm, parcourt-il de A à B ?\n<svg viewBox=\"0 0 260 230\"><title>Miroir et deux points sur un quadrillage de carreaux de 1 cm</title><path d=\"M20 25 L20 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M60 25 L60 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M100 25 L100 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M140 25 L140 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M180 25 L180 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M220 25 L220 205\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M20 195 L228 195\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M20 155 L228 155\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M20 115 L228 115\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M20 75 L228 75\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M20 35 L228 35\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><path d=\"M180 25 L180 205\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M180 29 L187 24 M180 37 L187 32 M180 45 L187 40 M180 53 L187 48 M180 61 L187 56 M180 69 L187 64 M180 77 L187 72 M180 85 L187 80 M180 93 L187 88 M180 101 L187 96 M180 109 L187 104 M180 117 L187 112 M180 125 L187 120 M180 133 L187 128 M180 141 L187 136 M180 149 L187 144 M180 157 L187 152 M180 165 L187 160 M180 173 L187 168 M180 181 L187 176 M180 189 L187 184 M180 197 L187 192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><circle cx=\"140\" cy=\"195\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"60\" cy=\"75\" r=\"4\" fill=\"#b91c1c\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"130\" y=\"187\" text-anchor=\"middle\" font-size=\"14\" fill=\"#b91c1c\">A</text><text x=\"48\" y=\"67\" text-anchor=\"middle\" font-size=\"14\" fill=\"#b91c1c\">B</text><text x=\"202\" y=\"41\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">(M)</text></g></svg>",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "Le trajet A → I → B a la même longueur que le segment joignant A à l'image B′ de B. B′ est à 3 cm derrière le miroir : A et B′ sont séparés de 1 + 3 = 4 cm perpendiculairement au miroir et de 3 cm parallèlement. AB′ = √(4² + 3²) = 5 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une source S est à 20 cm d'un miroir plan, un détecteur T à 30 cm du même côté. Les pieds H et K des perpendiculaires au miroir menées de S et de T sont distants de 100 cm. À quelle distance de H, en cm, le pinceau allant de S à T doit-il frapper le miroir ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "La droite joignant l'image S′ (à 20 cm derrière) à T coupe le miroir au point I. Les triangles semblables donnent HI / 20 = (100 − HI) / 30, soit HI = 40 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour mesurer un arbre, on pose un miroir à plat sur le sol, à 12 m du pied de l'arbre. Un observateur dont les yeux sont à 1,50 m du sol voit la cime dans le miroir quand il se tient à 2,0 m de celui-ci. Quelle est la hauteur de l'arbre, en m ?",
+      "answerKey": {
+        "value": 9.0,
+        "tolerance": 0.05,
+        "unit": "m"
+      },
+      "explanation": "L'angle d'incidence égale l'angle de réflexion : les deux triangles rectangles (observateur et arbre) sont semblables. h / 12 = 1,50 / 2,0, donc h = 9 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un projecteur envoie un faisceau qui converge en un point B situé à 90 cm de lui. On interpose un miroir plan, perpendiculaire à l'axe du faisceau, à 65 cm du projecteur. À quelle distance du projecteur, en cm, faut-il placer un écran pour y recueillir un point net ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "B, à 90 − 65 = 25 cm derrière le miroir, est un objet virtuel. Son image réelle B′ est à 25 cm devant le miroir, soit à 65 − 25 = 40 cm du projecteur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un objet immobile est placé devant un miroir plan. On recule le miroir de 15 cm, en le gardant parallèle à lui-même. Que devient l'image ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste exactement à la même place"
+        },
+        {
+          "id": "b",
+          "text": "Elle s'éloigne de l'objet de 15 cm",
+          "misconceptionTag": "phys.opt.distance-objet-image-non-doublee"
+        },
+        {
+          "id": "c",
+          "text": "Elle s'éloigne de l'objet de 30 cm"
+        },
+        {
+          "id": "d",
+          "text": "Elle se rapproche de l'objet de 15 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La distance objet–miroir augmente de 15 cm, et la distance miroir–image augmente d'autant : la distance entre l'objet et son image augmente de 30 cm.",
+      "difficulty": 3
+    }
+  ]
+}
