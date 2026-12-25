@@ -1,0 +1,143 @@
+{
+  "title": "⭐ Exercice : premiers raccords",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Voici la courbe d'une fonction f définie sur ℝ.\n<svg viewBox=\"0 0 290 215\"><title>Courbe de f</title><path d=\"M30 175.0 H260 M54.64 192 V22\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M266 175.0 l-8 -4 l0 8 z M54.64 16 l-4 8 l8 0 z\" fill=\"#0f172a\"/><text x=\"262\" y=\"167.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"66.64\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><path d=\"M136.79 175.0 V61.67 H54.64\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M136.79 175.0 V118.33 H54.64\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"54.64,146.67 57.65,145.63 60.67,144.59 63.68,143.55 66.69,142.51 69.7,141.47 72.71,140.43 75.73,139.39 78.74,138.36 81.75,137.32 84.76,136.28 87.77,135.24 90.79,134.2 93.8,133.16 96.81,132.12 99.82,131.08 102.83,130.04 105.85,129.01 108.86,127.97 111.87,126.93 114.88,125.89 117.89,124.85 120.9,123.81 123.92,122.77 126.93,121.73 129.94,120.69 132.95,119.66 135.96,118.62 138.98,117.58 141.99,116.54 145.0,115.5 148.01,114.46 151.02,113.42 154.04,112.38 157.05,111.34 160.06,110.31 163.07,109.27 166.08,108.23 169.1,107.19 172.11,106.15 175.12,105.11 178.13,104.07 181.14,103.03 184.15,101.99 187.17,100.96 190.18,99.92 193.19,98.88 196.2,97.84 199.21,96.8 202.23,95.76 205.24,94.72 208.25,93.68 211.26,92.64 214.27,91.61 217.29,90.57 220.3,89.53 223.31,88.49 226.32,87.45 229.33,86.41 232.35,85.37 235.36,84.33\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"136.79\" cy=\"118.33\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"136.79\" cy=\"61.67\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><path d=\"M136.79 172.0 v6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"136.79\" y=\"190.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><path d=\"M51.64 118.33 h6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"47.64\" y=\"122.33\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><path d=\"M51.64 61.67 h6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"47.64\" y=\"65.67\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text></svg>\nQue lit-on au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite en 2 vaut 4, et f(2) vaut 2"
+        },
+        {
+          "id": "b",
+          "text": "La limite en 2 et f(2) valent toutes deux 4"
+        },
+        {
+          "id": "c",
+          "text": "La limite en 2 et f(2) valent toutes deux 2",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La limite en 2 vaut 2, et f(2) vaut 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe arrive des deux côtés vers le point vide de hauteur 2 : la limite vaut 2. La valeur f(2) est donnée par le point plein : 4. f n'est pas continue en 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "g(x) = (x² − 36)/(x − 6) si x ≠ 6, et g(6) = 12. Quelle affirmation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite en 6 vaut 0 : g n'est pas continue en 6"
+        },
+        {
+          "id": "b",
+          "text": "La limite en 6 vaut 12 : g est continue en 6"
+        },
+        {
+          "id": "c",
+          "text": "La limite en 6 vaut 6 : g n'est pas continue en 6"
+        },
+        {
+          "id": "d",
+          "text": "La limite en 6 vaut 12 : g n'est pas continue en 6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≠ 6, g(x) = x + 6, qui tend vers 12. Comme g(6) = 12, la limite est égale à la valeur : g est continue en 6.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f(x) = (x² − 4x)/(2x) si x ≠ 0, et f(0) = a. Quelle valeur du réel a rend f continue en 0 ? Saisir un nombre.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "Pour x ≠ 0, on simplifie par x : f(x) = (x − 4)/2, qui tend vers −2 quand x tend vers 0. Il faut donc a = −2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = x + E(x), où E est la partie entière. Que peut-on dire de f en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue à droite en 1 seulement"
+        },
+        {
+          "id": "b",
+          "text": "f est continue à gauche en 1 seulement",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "c",
+          "text": "f est continue en 1, des deux côtés",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "d",
+          "text": "f n'est continue d'aucun côté en 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(1) = 1 + 1 = 2. Sur [1, 2[, f(x) = x + 1 tend vers 2 à droite. Sur [0, 1[, f(x) = x tend vers 1 à gauche, différent de 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le domaine de continuité de h(x) = √(2x + 10) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞, −5]"
+        },
+        {
+          "id": "b",
+          "text": "[5, +∞["
+        },
+        {
+          "id": "c",
+          "text": "[−5, +∞["
+        },
+        {
+          "id": "d",
+          "text": "[−10, +∞[",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h est de la forme √(ax + b) : elle est continue sur son domaine de définition. 2x + 10 ≥ 0 donne x ≥ −5, donc D_c = [−5, +∞[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la limite de |x² − 4x − 2| quand x tend vers 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|f| est continue quand f l'est : on remplace x par 3. 9 − 12 − 2 = −5, puis |−5| = 5.",
+      "difficulty": 2
+    }
+  ]
+}

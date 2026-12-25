@@ -1,0 +1,157 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'atelier des raccords",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "En combien de réels de l'intervalle ]0, 7[ la fonction x ↦ E(x/2) n'est-elle pas continue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La partie entière saute quand x/2 est entier, donc quand x est pair. Dans ]0, 7[, cela donne 2, 4 et 6 : il y a 3 réels.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x − 2) × E(x), où E est la partie entière. Que peut-on dire de f en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue à droite en 2 seulement"
+        },
+        {
+          "id": "b",
+          "text": "f est continue à gauche en 2 seulement"
+        },
+        {
+          "id": "c",
+          "text": "f n'est continue d'aucun côté en 2"
+        },
+        {
+          "id": "d",
+          "text": "f est continue en 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(2) = 0. À gauche, f(x) = x − 2 tend vers 0 ; à droite, f(x) = 2(x − 2) tend vers 0. f est continue en 2 alors que E ne l'est pas : le théorème sur le produit ne s'applique pas, mais il n'interdit rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² + ax + b)/(x − 2) si x ≠ 2, et f(2) = 5. Pour quel couple (a ; b) la fonction f est-elle continue en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a ; b) = (3 ; −10)"
+        },
+        {
+          "id": "b",
+          "text": "(a ; b) = (−1 ; −6)"
+        },
+        {
+          "id": "c",
+          "text": "(a ; b) = (1 ; −6)"
+        },
+        {
+          "id": "d",
+          "text": "(a ; b) = (−5 ; 6)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour avoir une limite finie, le numérateur s'annule en 2 : il vaut (x − 2)(x − c). La limite 2 − c = 5 donne c = −3, d'où (x − 2)(x + 3) = x² + x − 6 : a = 1 et b = −6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le domaine de continuité de x ↦ √(6 − 2x) + 1/(x² − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞, 3] \\ {0, 1}"
+        },
+        {
+          "id": "b",
+          "text": "]−∞, 6] \\ {0, 1}",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "c",
+          "text": "[3, +∞[ \\ {0, 1}",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "d",
+          "text": "]−∞, 3] \\ {−1, 0}",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La racine demande 6 − 2x ≥ 0, soit x ≤ 3. Le quotient demande x(x − 1) ≠ 0, soit x ≠ 0 et x ≠ 1. On cumule : ]−∞, 3] \\ {0, 1}.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = 2x + 1 si x < −1 ; f(x) = ax + b si −1 ≤ x ≤ 2 ; f(x) = x² + 1 si x > 2. Pour quel couple (a ; b) f est-elle continue sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a ; b) = (6 ; −7)"
+        },
+        {
+          "id": "b",
+          "text": "(a ; b) = (1 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "(a ; b) = (2 ; −3)"
+        },
+        {
+          "id": "d",
+          "text": "(a ; b) = (2 ; 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En −1 : −a + b = 2 × (−1) + 1 = −1. En 2 : 2a + b = 5. En soustrayant, 3a = 6, donc a = 2 puis b = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = −1 si x < 0, et f(x) = 1 si x ≥ 0. Laquelle de ces fonctions n'est pas continue en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ |f(x)|"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x × f(x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f(x) + x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ f(x) × f(x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) + x tend vers −1 à gauche et vaut 1 en 0 : pas de continuité. |f(x)| et f(x) × f(x) valent toujours 1, et x × f(x) = |x| : ces trois fonctions sont continues en 0.",
+      "difficulty": 3
+    }
+  ]
+}

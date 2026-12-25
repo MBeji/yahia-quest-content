@@ -1,0 +1,160 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien des raccords",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "f(x) = √(x + 7) si x ≤ 2, et f(x) = kx² − 5 si x > 2. Pour quel réel k la fonction f est-elle continue en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = −1/2",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "k = 3/4"
+        },
+        {
+          "id": "c",
+          "text": "k = 2"
+        },
+        {
+          "id": "d",
+          "text": "k = 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(2) = √9 = 3 et la limite à droite vaut 4k − 5. L'égalité 4k − 5 = 3 donne 4k = 8, soit k = 2. Contrôle : 2 × 4 − 5 = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le domaine de continuité de h(x) = √(x + 3)/(x² − 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−3, +∞[ \\ {−2, 2}"
+        },
+        {
+          "id": "b",
+          "text": "]−∞, −2[ ∪ ]2, +∞["
+        },
+        {
+          "id": "c",
+          "text": "[−3, +∞[ \\ {2}",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "ℝ \\ {−2, 2}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La racine demande x ≥ −3 ; le quotient demande x ≠ 2 et x ≠ −2. Les deux conditions se cumulent : [−3, +∞[ \\ {−2, 2}.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (√(x + 4) − 2)/x si x ≠ 0, et f(0) = a. Quelle valeur de a rend f continue en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 4"
+        },
+        {
+          "id": "b",
+          "text": "a = 0"
+        },
+        {
+          "id": "c",
+          "text": "a = 1/2"
+        },
+        {
+          "id": "d",
+          "text": "a = 1/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En multipliant par la quantité conjuguée, f(x) = 1/(√(x + 4) + 2) pour x ≠ 0. La limite en 0 vaut 1/(2 + 2) = 1/4, donc a = 1/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = x² + a si x < 1, f(1) = 3, et f(x) = bx − 1 si x > 1. Pour quel couple (a ; b) la fonction f est-elle continue en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a ; b) = (4 ; 2)",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "b",
+          "text": "(a ; b) = (2 ; 4)"
+        },
+        {
+          "id": "c",
+          "text": "(a ; b) = (2 ; 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "(a ; b) = (2 ; 3)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux limites latérales doivent valoir f(1) = 3. À gauche, 1 + a = 3 donne a = 2. À droite, b − 1 = 3 donne b = 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = |x − 5|/(x − 5) si x ≠ 5, et f(5) = a. Que peut-on dire du réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur a = 1 rend f continue en 5",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "b",
+          "text": "La valeur a = −1 rend f continue en 5",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "c",
+          "text": "Aucune valeur de a ne rend f continue en 5"
+        },
+        {
+          "id": "d",
+          "text": "La valeur a = 0, entre −1 et 1, rend f continue en 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 5, f(x) = 1 ; pour x < 5, f(x) = −1. Les limites latérales diffèrent : f n'a pas de limite en 5, quel que soit a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f et g sont continues en 2, avec f(2) = 3 et g(2) = −3. Pour quelle fonction les théorèmes sur les opérations ne permettent-ils pas de conclure en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f × g − f"
+        },
+        {
+          "id": "b",
+          "text": "|g|/f"
+        },
+        {
+          "id": "c",
+          "text": "f + |g|"
+        },
+        {
+          "id": "d",
+          "text": "g/(f + g)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La règle du quotient exige un dénominateur non nul en 2. Or f(2) + g(2) = 0 : elle ne s'applique pas à g/(f + g). Les trois autres ont un dénominateur non nul ou n'en ont pas.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "Test de compréhension ⭐ : la continuité",
+  "questions": [
+    {
+      "prompt": "Une fonction f, définie sur ℝ, a pour limite 7 en 4, et f(4) = 5. Quelle conclusion est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue en 4, car la limite existe",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas continue en 4, car 7 ≠ 5"
+        },
+        {
+          "id": "c",
+          "text": "f est continue en 4, car 4 appartient à ℝ"
+        },
+        {
+          "id": "d",
+          "text": "f n'a pas de limite en 4, car 7 ≠ 5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La continuité demande que la limite soit égale à la valeur. Ici la limite vaut 7 et f(4) = 5 : f n'est pas continue en 4, bien que la limite existe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle égalité traduit que f est continue à gauche en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim(x→2⁺) f(x) = f(2)",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "b",
+          "text": "lim(x→2⁻) f(x) = lim(x→2⁺) f(x)"
+        },
+        {
+          "id": "c",
+          "text": "lim(x→2⁻) f(x) = f(2)"
+        },
+        {
+          "id": "d",
+          "text": "lim(x→2⁻) f(x) = f(−2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À gauche, on prend les x inférieurs à 2, notés 2⁻, et l'on compare leur limite à la valeur f(2). L'égalité des deux limites latérales ne dit rien de f(2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces fonctions est continue sur ℝ tout entier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ 1/(x² − 4x)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (x + 1)/(x − 4)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ √(x − 4)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ x³ − 4x + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x³ − 4x + 1 est un polynôme : il est continu sur ℝ. Les deux quotients ont des valeurs interdites et la racine n'existe que pour x ≥ 4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f(x) = x² − 1 si x < 3, et f(x) = 2x + 1 si x ≥ 3. Que se passe-t-il en 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue à droite en 3 seulement"
+        },
+        {
+          "id": "b",
+          "text": "f est continue à gauche en 3 seulement",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "c",
+          "text": "f est continue en 3, de valeur commune 7",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "d",
+          "text": "f n'est continue d'aucun côté en 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(3) = 2 × 3 + 1 = 7. À droite, 2x + 1 tend vers 7 = f(3). À gauche, x² − 1 tend vers 8 ≠ 7 : la continuité n'a lieu qu'à droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le domaine de continuité de g(x) = (x − 1)/(x² − x − 6) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ \\ {−3, 2}",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "b",
+          "text": "ℝ \\ {−2, 3}"
+        },
+        {
+          "id": "c",
+          "text": "ℝ \\ {1}"
+        },
+        {
+          "id": "d",
+          "text": "ℝ \\ {−2, 1, 3}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g est rationnelle : elle est continue là où x² − x − 6 ≠ 0. Ce trinôme s'annule en −2 et en 3, donc D_c = ℝ \\ {−2, 3}. Le zéro du numérateur reste dans le domaine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Calculer, par continuité, la limite de (x² − 3x)/(x + 3) quand x tend vers −1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction est rationnelle et −1 n'annule pas x + 3 : on remplace x par −1. On obtient (1 + 3)/2 = 2.",
+      "difficulty": 2
+    }
+  ]
+}
