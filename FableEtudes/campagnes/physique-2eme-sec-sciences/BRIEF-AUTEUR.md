@@ -1,0 +1,51 @@
+# Consigne commune — auteur d'un chapitre, physique 2ᵉ année secondaire Sciences
+
+Tu écris **un seul chapitre**, en entier, en un passage, dans `content/physique-2eme-sec-sciences/<slug>/`. D'autres auteurs écrivent les chapitres voisins : ne touche qu'à ton dossier. Élèves de 16 ans, français, première rencontre avec la notion.
+
+`C` = /home/user/yahia-quest-content · `E` = /home/user/engine (son `content/` est un lien vers `C/content`).
+
+## Source unique : la fiche
+`C/content/programmes-officiels/programme/2eme-sec-sciences/physique.md`, section `T<n>` de ton chapitre, et ce qui le concerne au §6. N'ouvre aucun PDF.
+- Notations, unités et vocabulaire **du manuel** ; rien hors des bornes ✅/⛔ ; rien d'inventé.
+- Une valeur marquée `[sic]` ne se reprend jamais : écris la version juste ou évite le point. Un résultat « (complément du lecteur) » se recalcule.
+- Une valeur « lu à l'œil » n'est jamais une clé exacte.
+- Toute donnée qui n'est pas dans la fiche est annoncée « valeurs d'illustration ».
+
+## À lire avant d'écrire
+1. `C/.claude/skills/content-engine/SKILL.md` et ses `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md`, `course-figures.md`, `rewards-and-modes.md`, `expert-exercises.md`, `math-and-notation.md`.
+2. Modèle de forme : `C/content/chimie-2eme-sec-sciences/06-electrolytes/` (même classe) et un chapitre de `C/content/physique-3eme-sec-sciences-exp/` (même discipline). Mêmes fichiers, mêmes champs.
+3. Les chapitres déjà écrits de `C/content/physique-2eme-sec-sciences/` et les chapitres de `C/content/physique-1ere-sec/` et `physique-3eme-sec-*/` sur le même thème (énoncés des questions) : **change la tâche, pas seulement le décor**.
+
+## Fichiers
+- `chapter.json` : `title` (titre — sous-titre), `description` (notions précises), `displayOrder` = numéro, `manuel` = `{ "code": "223231P00", "pages": "X-Y" }`, `coursePitfalls` (étiquettes des pièges du cours), `sources` : « Programme officiel — Physique, 2ème année de l'enseignement secondaire (section Sciences), CNP Tunisie ; manuel élève 223231 (<titre>, p.X–Y) » puis « Transcription du programme officiel — content/programmes-officiels/programme/2eme-sec-sciences/physique.md (§T<n>) ».
+- `cours.md` au patron de notion : ancrer → nommer → voir → exemple résolu → erreur typique → règle → `::: verifie`. **8 notions au plus** (regroupe si le manuel en a davantage). Exemple résolu : calcul ou expérience pas à pas, unités à chaque étape, ordre de grandeur vérifié ; données exactes de la fiche de préférence. Vise 25 à 45 Ko, figures comprises.
+- Figures SVG inline (`course-figures.md`) : montages avec symboles normalisés, schémas de forces, graphiques gradués avec axes et unités, tracés de rayons. Calcule les coordonnées par un script ; un vecteur a la direction et la longueur annoncées ; la légende ne cite que ce qui est dessiné. Rends chaque figure en PNG et **regarde-la** avant de finir.
+- `resume.md` : une puce par notion, dans l'ordre du cours.
+- `quiz.json` : 5 questions. `exercices/` : `01-pratique`, `02-boss`, `03-revision`, `04-defi`, 6 questions chacun, récompenses canoniques. Au moins 8 réponses numériques (`numeric`) si le chapitre calcule. Aucune mission d'examen.
+
+## La bonne réponse ne se devine pas
+- **Clé strictement la plus longue : ≤ 20 % des QCM du chapitre, dès l'écriture** (vise 0 à 2 questions). Clé nue, justification dans `explanation`. Pas davantage la plus courte, ni la seule nuancée, chiffrée ou marquée. Positions a/b/c/d équilibrées.
+- Chaque distracteur exécute **une** erreur réelle d'élève, sans se contredire ni contredire l'énoncé, sans être synonyme d'un autre.
+- L'explication ne cite jamais une option par son rang ou sa lettre. Une question n'en révèle pas une autre et ne rejoue pas un `::: verifie`.
+- Difficulté 3 ou 4 = plusieurs étapes, jamais du rappel. Rien de testé qui ne soit enseigné.
+- Cours cohérent partout (tableau, exemple, piège, résumé) ; pas de règle absolue fausse.
+- `numeric` : données suffisantes, unité, arrondi et tolérance annoncés ; g donné dans l'énoncé.
+
+## Étiquettes d'erreur
+Cherche d'abord une étiquette existante : `grep -oE '"phys\.[a-z]+\.[^"]*"' C/content/misconceptions.json`. S'il en manque une, écris-la dans `C/FableEtudes/campagnes/physique-2eme-sec-sciences/etiquettes/<NN>.json` (format en tête de `ajoute-etiquettes.py`, trois langues) puis lance ce script. N'édite jamais `misconceptions.json` à la main.
+
+## Contrôles obligatoires
+Refais **chaque** calcul par un script Python dans `/tmp/claude-0/s/082605847149/scratchpad/auteur-<NN>/`. Puis, depuis `E` :
+```
+npm run -s content:check -- --subject physique-2eme-sec-sciences
+npm run -s content:qa:strict -- --subject physique-2eme-sec-sciences
+node scripts/content/svg/check-figures.mjs content/physique-2eme-sec-sciences/<slug>
+node /tmp/claude-0/s/082605847149/scratchpad/overflow.mjs content/physique-2eme-sec-sciences/<slug>   # texte rogné (mesure large d'environ 1 unité)
+node scripts/content/svg/preview.mjs content/physique-2eme-sec-sciences/<slug>/cours.md <png>          # puis Read du PNG
+npm run -s content:tranche -- --subject physique-2eme-sec-sciences --chapters <NN> --fresh --strict-lessons --strict-longest
+npx prettier --check "content/physique-2eme-sec-sciences/<slug>/**/*.json"
+```
+0 erreur dans ton chapitre. Ni git, ni `content:catalogue`, ni `content:build`, ni SQL, ni sous-agent.
+
+## Réponse finale (≤ 15 lignes)
+Notions, nombre de questions, clé la plus longue n/N, étiquettes neuves, doutes.
