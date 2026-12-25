@@ -120,3 +120,19 @@ Non fait : content:check, lot-lint et prettier n'ont pas été lancés par l'aud
 ### 13-m7 mineur nouveau (texte ancien), cours.md, propriete de « حينَ تنتقلُ الهمزةُ »
 La règle y est donnée sans l'exception : appliquée à شَيْء + ًا (02 Q8), elle mène à « شَيْأً ».
 `في الوسطِ ← الحركةُ الأقوى.` → `في الوسطِ ← الحركةُ الأقوى، أو النّبرةُ بعدَ ياءٍ ساكنة.`
+
+# Audit des trois sections complétées (commit 67c0cfd5) : 0 critique, 0 majeur, 3 mineurs
+Point 13-m7 : corrigé dans 0a3d5c20 (diff relu).
+- 15 الاستباق : juste, rien à changer. Verifie : une seule réponse (« ستصيرُ… ظلِّها »).
+- 16 التّشبيه : juste, deux explications à ajuster (16-m4, 16-m5).
+- 17 المشهد المسرحيّ : juste, exemple à terminer (17-m6). Verifie juste ; « (يدخلُ مرتجفًا) » serait la même réponse.
+- Recherche des mots des exemples dans les quiz, exercices et missions des trois chapitres : aucun exemple ne reprend un énoncé ni ne livre une clé.
+
+### 16-m4 mineur, exemple, étape 1 : Marwan décrit la pastèque à son ami, pas à nous
+`**لأنّ** مروانَ يريدُ أن يُريَنا إيّاها.` → `**لأنّ** مروانَ يريدُ أن يصفَها لصديقِه.`
+
+### 16-m5 mineur, verifie : la raison donnée (la vitesse) ne justifie pas « علوَّه »
+`ترتدُّ عن الأرضِ بسرعة.` → `ترتدُّ عن الأرضِ خفيفةً وترتفعُ عاليًا.`
+
+### 17-m6 mineur, exemple : la réplique complète n'est jamais montrée
+`**لأنّ** الاسمَ يكفي لمعرفةِ القائل.` → `**لأنّ** الاسمَ يكفي لمعرفةِ القائل ← «البائعُ: (يرفعُ سلّتَه ويصيح) تينٌ طازج!»`
