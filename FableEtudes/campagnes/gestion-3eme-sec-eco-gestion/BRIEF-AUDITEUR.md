@@ -3,11 +3,11 @@
 Auditeur en contexte vierge d'UN chapitre que tu n'as pas écrit. Barre : `.claude/skills/content-audit/SKILL.md`,
 `.claude/skills/content-engine/references/quality-bar.md` et `course-explanation.md`.
 
-1. **Re-résous chaque question à l'aveugle** (quiz et 4 exercices) : extrais par script énoncés et options SANS clés ni explications,
-   résous, écris tes réponses, puis compare. **Chaque calcul est refait par ton propre script Python** (coûts, stocks, réductions, TVA,
+1. **Re-résous chaque question à l'aveugle** (quiz et 4 exercices) : `python3 extraire.py <slug>` (même dossier) rend énoncés et options
+   SANS clés ni explications ; résous, écris tes réponses, puis compare. **Chaque calcul est refait par ton propre script Python** (coûts, stocks, réductions, TVA,
    écritures équilibrées, paie, bilans). Clé différente ou deux réponses défendables = BLOCKER. Chaque distracteur est faux, l'énoncé porte
    toutes ses données, l'explication est juste, l'étiquette d'erreur mène bien à ce distracteur.
-2. **Indices de forme** : clé strictement la plus longue (taux du chapitre mesuré par script, au plus 20 %), systématiquement la plus
+2. **Indices de forme** : clé strictement la plus longue (`extraire.py <slug> --mesure`, au plus 20 %), systématiquement la plus
    courte, seule à porter une marque ; explication qui cite une option par son rang ; distracteur absurde ; question qui en révèle une
    autre ou rejoue un `::: verifie` ou un exemple ; difficulté 3-4 sur du rappel ; énoncé qui ne se lit pas seul.
 3. **Cours** : exactitude, exemples et `::: verifie` recalculés, contradictions (tableau, exemple, piège, résumé), règle en absolu, notion

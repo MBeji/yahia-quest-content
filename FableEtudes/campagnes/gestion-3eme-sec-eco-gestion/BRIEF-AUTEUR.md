@@ -44,7 +44,7 @@ hors QCM sur le chapitre (`numeric` dès qu'il y a un calcul) ; les QCM ont 4 op
 
 Une bonne réponse ne se devine pas à sa longueur : **au plus 20 % des QCM du chapitre ont leur clé strictement la plus longue** (vise
 0 à 10 %), et la clé n'est pas non plus systématiquement la plus courte. Écris les 4 options sur la même structure et presque la même
-longueur ; ne rallonge pas la clé avec une condition ou un « donc ». Mesure par script avant de rendre et donne le taux.
+longueur ; ne rallonge pas la clé avec une condition ou un « donc ». Mesure avant de rendre (`python3 extraire.py <slug> --mesure`, même dossier que ce brief) et donne le taux.
 
 ## Défauts récurrents à éviter
 
@@ -74,4 +74,19 @@ fil de l'eau. Réponse finale : 10 lignes au plus (fichiers, nombre de questions
 
 ## Leçons des audits (à appliquer dès l'écriture)
 
-(complétées après la première tranche)
+Chapitre 01 (audit du 2026-12-25) :
+
+1. **Compare chaque question à chaque `::: piege`, `::: verifie` et `::: exemple`.** Même situation et même raisonnement avec un autre nom
+   ou un autre chiffre : réécris-la. Change la notion mobilisée, l'inconnue ou le sens de la question.
+2. **Tableau notion → questions** : chaque notion du cours a au moins une question ; une notion vue dans un seul exercice du manuel n'en
+   prend pas cinq.
+3. **L'énoncé donne des faits, pas leur nom.** S'il dit « précises, fiables et à jour », il élimine ces options : décris le document,
+   laisse l'élève nommer la qualité, le compte ou la nature.
+4. **Un mot du cours garde un seul sens** dans le chapitre ; s'il en a deux, définis les deux avant de les tester.
+5. **Un `multi` a au moins deux distracteurs plausibles.** Évite les distracteurs trahis par « toujours », « jamais », « se limite à »,
+   et la clé seule à reprendre le mot de la définition.
+6. **Une figure dit la même chose que le texte** (sens des flèches) ; aucun texte ne touche un bord. Légende obligatoire :
+   `::: figure <texte>`, sans « Figure N ».
+7. **Une étiquette** se pose seulement si l'erreur décrite mène à CETTE option ; chaque `::: piege` devrait avoir un distracteur étiqueté.
+8. **Difficulté 3** = deux étapes ou un document à interpréter ; une définition reconnue vaut 1 ou 2. L'énoncé ne renvoie jamais au
+   « manuel », que l'élève n'a pas sous les yeux.
