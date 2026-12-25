@@ -2,16 +2,16 @@
 
 > 💡 « Ce qui tourne finit toujours par repasser au même endroit. »
 
-Courant alternatif, marées, battements du cœur : ces phénomènes se répètent. Ce chapitre étudie les fonctions qui les décrivent : sinus, cosinus, tangente. Les repères sont orthonormés et les angles sont en radians.
+Courant alternatif, marées, battements du cœur : ces phénomènes se répètent. Ce chapitre étudie les fonctions qui les décrivent : sinus, cosinus, tangente. Les angles sont en radians.
 
-**Boîte à outils** (démontrée au chapitre de trigonométrie, que tu verras plus loin) :
+**Boîte à outils** (en partie vue en 2ᵉ ; le reste est démontré au chapitre de trigonométrie, que tu verras plus loin) :
 
 | x | 0 | π/6 | π/4 | π/3 | π/2 |
 | --- | --- | --- | --- | --- | --- |
 | cos x | 1 | √3/2 | √2/2 | 1/2 | 0 |
 | sin x | 0 | 1/2 | √2/2 | √3/2 | 1 |
 
-Pour tout réel x : cos²x + sin²x = 1, −1 ≤ cos x ≤ 1, −1 ≤ sin x ≤ 1, cos(π − x) = −cos x, sin(π − x) = sin x, cos(π + x) = −cos x, sin(π + x) = −sin x.
+Pour tout réel x : cos²x + sin²x = 1, −1 ≤ cos x ≤ 1, −1 ≤ sin x ≤ 1, cos(π − x) = −cos x, sin(π − x) = sin x, cos(π + x) = −cos x, sin(π + x) = −sin x. Enfin, sin(a + b) = sin a cos b + cos a sin b, et donc sin 2x = 2 sin x cos x.
 
 ## 🔁 Fonctions périodiques
 
@@ -107,13 +107,13 @@ Sinus décroît sur [π/2, π], donc sin 2 > sin 3.
 En x = 0, le quotient (sin x)/x n'existe pas.
 De quel nombre s'approche-t-il pourtant ?
 
-Pour x ∈ ]0, π/2[, on compare les aires : triangle OAB < secteur OAB < triangle OAC. On obtient sin x < x < (sin x)/(cos x).
+Pour x ∈ ]0, π/2[, A et B sont les points du cercle trigonométrique associés à 0 et à x ; C est le point de (OB) sur la tangente en A, et H est le projeté de B sur (OA), avec BH = sin x. On compare les aires : triangle OAB < secteur OAB < triangle OAC, soit (sin x)/2 < x/2 < (sin x)/(2 cos x). On obtient sin x < x < (sin x)/(cos x).
 
 ::: figure Le triangle OAB tient dans le secteur, qui tient dans le triangle OAC : d'où l'encadrement de x
 <svg viewBox="0 0 250 215"><title>Triangle OAB, secteur OAB et triangle OAC emboîtés</title><line x1="40" y1="190" x2="240" y2="190" stroke="#0f172a" stroke-width="1.4"/><line x1="40" y1="190" x2="205" y2="36.3" stroke="#0f172a" stroke-width="1.4"/><line x1="205" y1="190" x2="205" y2="36.3" stroke="#b45309" stroke-width="2.4"/><line x1="205" y1="190" x2="160.7" y2="77.5" stroke="#0f6e56" stroke-width="2.4"/><polyline points="205,190 204.9,183.8 204.5,177.6 204,171.5 203.1,165.3 202.1,159.2 200.8,153.2 199.3,147.2 197.6,141.2 195.7,135.4 193.5,129.6 191.2,123.9 188.6,118.2 185.8,112.7 182.8,107.3 179.6,102 176.2,96.8 172.6,91.8 168.8,86.9 164.9,82.1 160.7,77.5" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="160.7" y1="77.5" x2="160.7" y2="190" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><circle cx="40" cy="190" r="3.5" fill="#0f172a"/><circle cx="205" cy="190" r="3.5" fill="#0f172a"/><circle cx="160.7" cy="77.5" r="3.5" fill="#0f172a"/><circle cx="205" cy="36.3" r="3.5" fill="#0f172a"/><text x="30" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">O</text><text x="215" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">A</text><text x="150.7" y="69.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">B</text><text x="217" y="38.3" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">C</text><text x="160.7" y="207" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">H</text><text x="78" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">x</text></svg>
 :::
 
-On en tire cos x < (sin x)/x < 1, encadrement encore vrai pour x ∈ ]−π/2, 0[ par parité. La fonction cosinus étant continue en 0, le quotient est coincé entre deux quantités qui tendent vers 1.
+On en tire cos x < (sin x)/x < 1, encadrement encore vrai pour x ∈ ]−π/2, 0[ par parité. La fonction cosinus étant continue en 0, le quotient est coincé entre deux quantités qui tendent vers 1 (on admet ce passage à la limite).
 
 ::: propriete
 **Limites usuelles** — lim x→0 (sin x)/x = 1 ; lim x→0 (1 − cos x)/x = 0 ; lim x→0 (1 − cos x)/x² = 1/2.
@@ -145,7 +145,7 @@ Le quotient s'écrit [(1 − cos x)/x²] × [x/sin x]. La limite vaut 1/2 × 1 =
 
 ## 📐 Dériver sinus et cosinus
 
-La courbe du sinus monte à 45° à l'origine, puis s'aplatit au sommet.
+La courbe du sinus monte avec une pente égale à 1 à l'origine, puis s'aplatit au sommet.
 Quelle fonction donne sa pente en chaque point ?
 
 ::: propriete
@@ -242,7 +242,7 @@ La période se vérifie directement : ω(x + 2π/ω) + a = ωx + a + 2π.
 
 :::
 
-> ⚠️ Piège classique : prendre ω pour la période, ou 2π pour toutes. La période de sin(ωx + a) est 2π/|ω|.
+> ⚠️ Piège classique : prendre ω pour la période, ou 2π pour toutes. Une période de sin(ωx + a) est 2π/|ω|.
 
 > ⚠️ Piège classique : oublier le facteur ω en dérivant.
 

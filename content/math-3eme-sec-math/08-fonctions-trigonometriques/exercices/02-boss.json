@@ -42,12 +42,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Soit f(x) = √(4 + sin 2x). À l'aide du nombre dérivé en 0, donne une valeur approchée de f(0,01). Donne trois décimales.",
+      "prompt": "Soit a > 0. La fonction f est définie par f(x) = (1 − cos(ax))/x² si x ≠ 0, et f(0) = 8. Pour quelle valeur de a est-elle continue en 0 ?",
       "answerKey": {
-        "value": 2.005,
-        "tolerance": 0.0002
+        "value": 4
       },
-      "explanation": "f(0) = 2. Avec u(x) = 4 + sin 2x, f′(0) = u′(0)/(2√u(0)) = 2/4 = 0,5. Donc f(0,01) ≃ 2 + 0,5 × 0,01 = 2,005 ✓.",
+      "explanation": "Pour x ≠ 0, f(x) = a² × (1 − cos(ax))/(ax)², qui tend vers a²/2 en 0. Il faut a²/2 = 8, soit a² = 16. Comme a > 0, a = 4 ✓.",
       "difficulty": 3
     },
     {
@@ -114,7 +113,7 @@
         },
         {
           "id": "l3",
-          "text": "(cos x − 1) / (x tan x)"
+          "text": "(sin x − tan x) / x³"
         },
         {
           "id": "l4",
@@ -157,7 +156,7 @@
           ]
         ]
       },
-      "explanation": "1) tan(2x)/x tend vers 2. 2) Le numérateur vaut environ 3x, le dénominateur x/2. 3) (cos x − 1)/x² tend vers −1/2 et x/tan x vers 1. 4) (1 − cos 2x)/x² tend vers 2 et x/sin x vers 1.",
+      "explanation": "1) tan(2x)/x tend vers 2. 2) Le numérateur vaut environ 3x, le dénominateur x/2. 3) sin x − tan x = tan x (cos x − 1) ; tan x / x tend vers 1 et (cos x − 1)/x² vers −1/2. 4) (1 − cos 2x)/x² tend vers 2 et x/sin x vers 1.",
       "difficulty": 3
     }
   ]

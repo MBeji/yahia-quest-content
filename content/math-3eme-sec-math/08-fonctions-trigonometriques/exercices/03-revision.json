@@ -16,55 +16,54 @@
       "difficulty": 2
     },
     {
-      "prompt": "En reconnaissant un taux d'accroissement, détermine la limite en π/2 du quotient (cos x)/(x − π/2).",
+      "prompt": "Quelle est la limite en π/2 du quotient (cos x)/(2x − π) ?",
       "options": [
         {
           "id": "a",
-          "text": "1",
+          "text": "1/2",
           "misconceptionTag": "math.trig.derivee-sinus-cosinus-signe"
         },
         {
           "id": "b",
-          "text": "0"
-        },
-        {
-          "id": "c",
           "text": "−1"
         },
         {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
           "id": "d",
-          "text": "+∞"
+          "text": "−π/2"
         }
       ],
       "correctOption": "c",
-      "explanation": "Comme cos(π/2) = 0, le quotient est le taux d'accroissement de cosinus en π/2. Sa limite vaut −sin(π/2) = −1 ✓.",
+      "explanation": "2x − π = 2(x − π/2), et (cos x)/(x − π/2) est le taux d'accroissement de cosinus en π/2, qui tend vers −sin(π/2) = −1. La limite vaut −1/2 ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la dérivée sur ℝ de f(x) = cos(π/3 − 2x) ?",
+      "prompt": "Quelle est la dérivée sur ℝ de f(x) = cos(π/4 − 3x) ?",
       "options": [
         {
           "id": "a",
-          "text": "−2 sin(π/3 − 2x)",
+          "text": "−3 sin(π/4 − 3x)",
           "misconceptionTag": "math.trig.derivee-sinus-cosinus-signe"
         },
         {
           "id": "b",
-          "text": "2 sin(π/3 − 2x)"
+          "text": "3 sin(π/4 − 3x)"
         },
         {
           "id": "c",
-          "text": "−sin(π/3 − 2x)",
+          "text": "−sin(π/4 − 3x)",
           "misconceptionTag": "math.ana.derivee-affine-coefficient-oublie"
         },
         {
           "id": "d",
-          "text": "sin(π/3 − 2x)",
-          "misconceptionTag": "math.ana.derivee-affine-coefficient-oublie"
+          "text": "sin(π/4 − 3x)"
         }
       ],
       "correctOption": "b",
-      "explanation": "C'est cos(ωx + a) avec ω = −2. La dérivée est −ω sin(ωx + a) = 2 sin(π/3 − 2x) ✓.",
+      "explanation": "C'est cos(ωx + a) avec ω = −3. La dérivée est −ω sin(ωx + a) = 3 sin(π/4 − 3x) ✓.",
       "difficulty": 2
     },
     {
@@ -77,7 +76,7 @@
         },
         {
           "id": "l2",
-          "text": "x ↦ cos²x"
+          "text": "x ↦ cos³x"
         },
         {
           "id": "l3",
@@ -93,7 +92,7 @@
         },
         {
           "id": "r2",
-          "text": "−2 sin x cos x"
+          "text": "−3 sin x cos²x"
         },
         {
           "id": "r3",
@@ -124,7 +123,7 @@
           ]
         ]
       },
-      "explanation": "(u²)′ = 2u′u et (1/u)′ = −u′/u². Pour 1/cos x, les deux signes moins se compensent ; pour 1/sin x, il en reste un.",
+      "explanation": "(uᵏ)′ = k u′ uᵏ⁻¹ et (1/u)′ = −u′/u². Pour 1/cos x, les deux signes moins se compensent ; pour 1/sin x, il en reste un.",
       "difficulty": 2
     },
     {
@@ -154,7 +153,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans un port, la hauteur d'eau (en mètres) t heures après minuit est h(t) = 5 + 2 cos(πt/6). La mer est haute à t = 0. À quel instant t > 0 est-elle haute pour la première fois ensuite ?",
+      "prompt": "Dans un port, la hauteur d'eau (en mètres) t heures après minuit est h(t) = 5 + 2 cos(πt/6). La mer est haute à t = 0. À quel instant t > 0 est-elle haute pour la première fois ensuite ? Donne la réponse en heures.",
       "answerKey": {
         "value": 12
       },
