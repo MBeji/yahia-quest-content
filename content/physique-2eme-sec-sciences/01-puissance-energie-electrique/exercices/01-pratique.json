@@ -1,0 +1,138 @@
+{
+  "title": "⭐ Pratique : lire une plaque et calculer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Sur la plaque d'un transformateur, on lit « 40 VA ». Que désigne cette indication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une énergie consommée à chaque mise en marche",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        },
+        {
+          "id": "b",
+          "text": "La tension maximale à ne pas dépasser"
+        },
+        {
+          "id": "c",
+          "text": "L'intensité nominale de l'appareil"
+        },
+        {
+          "id": "d",
+          "text": "Une puissance propre à cet appareil"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le voltampère (VA) sert à exprimer une puissance : c'est le produit U·I, que l'on note ainsi pour certains appareils comme les transformateurs. Une tension s'exprime en V, une intensité en A, une énergie en J ou en Wh.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un poste radio portatif fonctionne sous 4,5 V en courant continu et appelle 0,2 A. Calcule la puissance qu'il reçoit, en watt (valeur exacte).",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.005,
+        "unit": "W"
+      },
+      "explanation": "𝒫 = U·I = 4,5 × 0,2 = 0,9 W.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une relation entre l'énergie Eₑ, la puissance 𝒫 et la durée Δt est correcte. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δt = Eₑ / 𝒫"
+        },
+        {
+          "id": "b",
+          "text": "Δt = 𝒫 / Eₑ",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "𝒫 = Eₑ × Δt",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Eₑ = 𝒫 / Δt",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On part de Eₑ = 𝒫·Δt. En isolant la durée, on obtient Δt = Eₑ / 𝒫 ; en isolant la puissance, 𝒫 = Eₑ / Δt.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi ces appareils, lequel est un récepteur passif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perceuse électrique",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le fer à repasser"
+        },
+        {
+          "id": "c",
+          "text": "Le sèche-cheveux",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "La batterie en charge",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le fer à repasser transforme l'énergie reçue en chaleur seulement. La perceuse fournit un mouvement, le sèche-cheveux met l'air en mouvement et la batterie en charge stocke une énergie chimique : ils sont actifs.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fer à repasser de 1000 W a consommé 250 Wh. Pendant combien de minutes a-t-il fonctionné (valeur exacte) ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0,
+        "unit": "min"
+      },
+      "explanation": "Δt = Eₑ / 𝒫 = 250 / 1000 = 0,25 h, soit 0,25 × 60 = 15 min.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une facture, l'ancien index est 4215 kWh et le nouvel index 4530 kWh. Quelle énergie a été consommée sur la période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4530 kWh",
+          "misconceptionTag": "phys.ener.index-pris-pour-consommation"
+        },
+        {
+          "id": "b",
+          "text": "8745 kWh",
+          "misconceptionTag": "phys.ener.index-pris-pour-consommation"
+        },
+        {
+          "id": "c",
+          "text": "315 kWh"
+        },
+        {
+          "id": "d",
+          "text": "315 Wh",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La consommation est la différence des index : 4530 − 4215 = 315 kWh. Les index sont en kilowattheures, et non en wattheures.",
+      "difficulty": 2
+    }
+  ]
+}
