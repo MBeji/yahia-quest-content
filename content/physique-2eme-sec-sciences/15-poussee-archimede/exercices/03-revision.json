@@ -18,54 +18,25 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un sous-marin, moteurs arrêtés, est immobile en pleine eau. Il laisse entrer encore un peu d'eau dans ses ballasts. Que se passe-t-il ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Il descend : la poussée diminue, le poids restant fixe"
-        },
-        {
-          "id": "b",
-          "text": "Il descend : le poids augmente, la poussée restant fixe"
-        },
-        {
-          "id": "c",
-          "text": "Il remonte : la poussée augmente avec l'eau admise"
-        },
-        {
-          "id": "d",
-          "text": "Il reste immobile : poids et poussée augmentent ensemble"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "La coque ne change pas de volume : la poussée reste la même. L'eau admise s'ajoute au poids, qui dépasse alors la poussée.",
+      "type": "numeric",
+      "prompt": "Un sous-marin de volume extérieur 1000 m³ et de masse 900 t, ballasts vides, flotte en mer (ρ = 1030 kg·m⁻³). Quelle masse d'eau, en tonnes, doit-il admettre dans ses ballasts pour rester immobile en pleine eau, entièrement immergé ?",
+      "answerKey": {
+        "value": 130,
+        "tolerance": 1,
+        "unit": "t"
+      },
+      "explanation": "Entièrement immergé, il déplace 1000 m³, soit 1030 t d'eau de mer. En plongée stabilisée, sa masse totale doit valoir 1030 t : il faut admettre 1030 − 900 = 130 t.",
       "difficulty": 2
     },
     {
-      "prompt": "Le même densimètre émerge de 6 cm dans un liquide L₁ et de 2 cm dans un liquide L₂. Que peut-on conclure ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "L₂ est plus dense : le densimètre s'y enfonce plus",
-          "misconceptionTag": "phys.pouss.liquide-dense-enfonce-plus"
-        },
-        {
-          "id": "b",
-          "text": "L₁ est plus dense : la poussée y est plus grande",
-          "misconceptionTag": "phys.pouss.flottant-poussee-superieure"
-        },
-        {
-          "id": "c",
-          "text": "L₁ est plus dense : il y déplace moins de volume"
-        },
-        {
-          "id": "d",
-          "text": "L₂ est plus dense : la poussée y est plus grande",
-          "misconceptionTag": "phys.pouss.flottant-poussee-superieure"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La poussée égale le poids du densimètre dans les deux liquides. Dans L₁ il émerge plus, donc déplace moins de volume : L₁ est plus dense.",
+      "type": "numeric",
+      "prompt": "Un densimètre de poids 0,30 N a une tige de section 0,50 cm². Dans un liquide, il émerge de 10 cm de plus que dans l'eau (ρ = 1000 kg·m⁻³, ‖g⃗‖ = 10 N·kg⁻¹). Quelle est, en kg·m⁻³, la masse volumique de ce liquide ?",
+      "answerKey": {
+        "value": 1200,
+        "tolerance": 10,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "Dans l'eau il déplace 0,30 / (1000 × 10) = 30 × 10⁻⁶ m³ = 30 cm³. Dans le liquide : 30 − 0,50 × 10 = 25 cm³. La poussée est la même, donc ρ = 1000 × 30 / 25 = 1200 kg·m⁻³.",
       "difficulty": 2
     },
     {
