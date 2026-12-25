@@ -3400,7 +3400,7 @@ Angle d'incidence i₁, angle de réfraction i₂, angle de réflexion r ; indic
 
 ### Bornes
 ✅ INCLUS : réfraction, définitions ; deux lois de Descartes avec l'indice **relatif** ; retour inverse (1/n) ; plus ou moins réfringent ; angle limite, réflexion totale et ses deux conditions ; applications (prisme à 45°, fibre et veine liquide, dispersion par le prisme, arc-en-ciel et mirage qualitatifs).
-⛔ EXCLU : dioptre entre deux milieux dont aucun n'est l'air (« Attention », p.305 ; la fibre cœur-gaine n'est traitée que qualitativement ; les ex.6, 8 et 10 prennent deux milieux quelconques (1) et (2), mais toujours par l'indice **relatif**) ; indice absolu n = c/v et forme n₁ sin i₁ = n₂ sin i₂ (jamais écrits) ; formules du prisme et calcul de déviation ; ouverture numérique ; image donnée par un dioptre, calcul de profondeur apparente ; lentilles ; longueur d'onde.
+⛔ EXCLU : dioptre entre deux milieux dont aucun n'est l'air (« Attention », p.305 ; la fibre cœur-gaine n'est traitée que qualitativement ; les ex.6, 8 et 10 prennent deux milieux quelconques (1) et (2), sans calcul autre que l'indice **relatif** donné à l'ex.6) ; indice absolu n = c/v et forme n₁ sin i₁ = n₂ sin i₂ (jamais écrits) ; formules du prisme et calcul de déviation ; ouverture numérique ; image donnée par un dioptre, calcul de profondeur apparente ; lentilles ; longueur d'onde.
 
 ### Erreurs et doutes de la source
 - p.304, Fig.5 et 6 : **les courbes ne correspondent pas au tableau du plexiglas mais à l'eau.** Fig.5 : i₁ = 60° ↔ i₂ ≈ 41° et i₁ = 90° ↔ i₂ ≈ 49° (lu à l'œil), contre 36° et ≈ 43° ; Fig.6 : sin i₂ ≈ 0,76 pour sin i₁ = 1 (lu à l'œil), soit une pente ≈ 1,32 et non 1,47. Utiliser le tableau, pas ces figures.
@@ -3609,7 +3609,7 @@ Fig.5 à redessiner : cuvette de mercure, A à la surface libre de la cuvette ; 
 - Interprétation : la pression en un point « est due à la colonne d'air verticale qui surmonte ce point » ; quand on s'élève, cette colonne diminue.
 - Attention : « Les gaz sont compressibles et leur masse volumique varie dans de larges limites en fonction de la pression et de la température. On ne peut pour ces raisons appliquer à l'atmosphère la même expression du principe fondamental de l'hydrostatique. »
 - **Altimètre** : baromètre métallique gradué directement en altitudes (aviateurs, parachutistes).
-- Application (p.330) : aux altitudes élevées, difficultés respiratoires (« manque d'air ») ; cabines des avions (vol à plus de 9000 m) « pressurisées » à une pression de l'ordre de 800 hPa.
+- Application (p.330) : aux altitudes élevées, difficultés respiratoires (« manque d'air ») ; nécessité de « pressuriser » les cabines des avions (vol à plus de 9000 m), à une pression de l'ordre de 800 hPa.
 
 **Variations avec le lieu et le temps (p.330).** Au niveau de la mer, au même instant, p_atm diffère d'un endroit à l'autre ; en un même lieu, elle varie au cours de la journée. « l'atmosphère n'est pas un fluide en équilibre » : des masses d'air de température et de densité différentes sont en mouvement permanent ; d'où les phénomènes **météorologiques** (vent, pluie, neige, sirocco…).
 
@@ -3654,7 +3654,8 @@ Fig.9 : Europe et Atlantique ; isobares de 5 en 5 hPa ; dépression principale D
 | Chaud | rouge continu | demi-cercles noirs |
 | Froid en altitude | bleu tireté | triangles blancs |
 | Chaud en altitude | rouge tireté | demi-cercles blancs |
-| Occlusion (caractère chaud ou froid) | violet continu | triangles et demi-cercles alternés du même côté |
+| Occlusion à caractère de front chaud | violet continu | demi-cercles noirs et triangles blancs alternés, du même côté |
+| Occlusion à caractère de front froid | violet continu | triangles noirs et demi-cercles blancs alternés, du même côté |
 | Stationnaire | bleu et rouge alternés | demi-cercles d'un côté, triangles de l'autre |
 
 **Méthodes de prévision (p.333-334).** La plupart utilisent des modèles théoriques (logiciels) sur de puissants calculateurs.
