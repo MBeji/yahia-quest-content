@@ -8,59 +8,44 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La fonction g est définie sur ℝ par g(x) = 6/(|x| + 2) − 1. Quel est le maximum de g sur ℝ ?",
+      "prompt": "La fonction g est définie sur ℝ par g(x) = (x² − 3)/(x² + 1). Quel est le minimum de g sur ℝ ?",
       "answerKey": {
-        "value": 2
+        "value": -3
       },
-      "explanation": "|x| + 2 ≥ 2, donc 6/(|x| + 2) ≤ 6/2 = 3, car l'inverse renverse l'ordre des réels positifs. Ainsi g(x) ≤ 2, avec g(0) = 2 : le maximum est 2.",
-      "difficulty": 2
+      "explanation": "g(x) = 1 − 4/(x² + 1), car x² − 3 = (x² + 1) − 4. Or x² + 1 ≥ 1, donc 4/(x² + 1) ≤ 4 et g(x) ≥ −3. Comme g(0) = −3, cette valeur est atteinte : le minimum est −3.",
+      "difficulty": 3
     },
     {
-      "prompt": "Soit h la fonction définie par h(x) = √(9 − 3x). Quelle affirmation est vraie ?",
+      "prompt": "Soit k la fonction définie par k(x) = √(x² − 6x + 5). Quelle affirmation est vraie ?",
       "options": [
         {
           "id": "a",
-          "text": "h est décroissante sur ]−∞, 3]"
+          "text": "k est décroissante sur ]−∞, 1]"
         },
         {
           "id": "b",
-          "text": "h est croissante sur ]−∞, 3]"
+          "text": "k est décroissante sur ]−∞, 3]"
         },
         {
           "id": "c",
-          "text": "h est décroissante sur [3, +∞["
+          "text": "k est croissante sur ]−∞, 1]"
         },
         {
           "id": "d",
-          "text": "h est croissante sur [3, +∞["
+          "text": "k est croissante sur [3, +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "h(x) existe si 9 − 3x ≥ 0, donc sur ]−∞, 3]. La fonction affine 9 − 3x y est positive et décroissante, donc h est décroissante sur ]−∞, 3] ✓.",
-      "difficulty": 2
+      "explanation": "x² − 6x + 5 = (x − 3)² − 4 est positif ou nul sur ]−∞, 1] et sur [5, +∞[. Sur ]−∞, 1], ce trinôme est décroissant et positif, donc k est décroissante. Entre 1 et 5, k n'existe pas : on ne peut pas parler de ses variations sur ]−∞, 3] ni sur [3, +∞[.",
+      "difficulty": 3
     },
     {
-      "prompt": "f est une fonction paire et g une fonction impaire, toutes deux définies sur ℝ. Quelle affirmation est vraie pour toutes les fonctions f et g de ce type ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La fonction fg est paire"
-        },
-        {
-          "id": "b",
-          "text": "La fonction f + g est paire"
-        },
-        {
-          "id": "c",
-          "text": "La fonction fg est impaire"
-        },
-        {
-          "id": "d",
-          "text": "La fonction g² est impaire"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "(fg)(−x) = f(−x)·g(−x) = f(x)·(−g(x)) = −(fg)(x) : fg est impaire ✓. g² est paire, et f + g n'a en général aucune parité (essaie x² + x).",
+      "type": "numeric",
+      "prompt": "f est une fonction paire et g une fonction impaire, toutes deux définies sur ℝ, avec f(2) = 5 et g(2) = −3. On pose h(x) = f(x)·g(x) + f(x). Que vaut h(−2) ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "f(−2) = f(2) = 5 et g(−2) = −g(2) = 3. Donc h(−2) = 5 × 3 + 5 = 20. Comme h(2) = −15 + 5 = −10, h n'est ni paire ni impaire : on calcule terme par terme.",
       "difficulty": 3
     },
     {
@@ -77,7 +62,7 @@
       "options": [
         {
           "id": "a",
-          "text": "f a pour minimum −1, atteint en 0",
+          "text": "f admet −1 pour minimum, atteint en 0",
           "misconceptionTag": "math.ana.majorant-confondu-avec-maximum"
         },
         {
@@ -86,7 +71,7 @@
         },
         {
           "id": "c",
-          "text": "f a pour minimum 1, atteint en −3"
+          "text": "f admet 1 pour minimum, atteint en −3"
         },
         {
           "id": "d",
