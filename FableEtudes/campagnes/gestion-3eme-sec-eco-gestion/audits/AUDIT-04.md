@@ -148,3 +148,16 @@ laiterie « Trabelsi » et la société « Hamrouni ».
 8 QCM (quiz Q1, Q2, Q6 ; pratique Q1, Q5, Q6 ; boss Q3, Q4), 22 questions hors QCM ; clés a 2, b 2, c 2, d 2. Options proposées mesurées :
 aucune clé strictement la plus longue (0/8). Clés chiffrées proposées (18 ; 5 ; 150 ; 95 ; 5 120 ; 45 ; 27 600 ; 14) calculées par script.
 Les 4 étiquettes restent toutes employées. À l'application, ajuster le `misconceptionTag` des seules options citées.
+
+## Revérification (2026-12-25)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, aucun défaut nouveau.
+
+- **Questions** : les 30 refaites à partir de l'extraction sans clés, puis comparées : 30/30 identiques. Clés chiffrées recalculées par script,
+  dont les réécrites : 18 % ; 14 ans ; 5 % ; 150 ; 5 120 ; 45 ; 27 600 ; 95. Explications relues : justes.
+- **M1 à M13** : tous posés et constatés dans les fichiers (cours § 2 et § 3, résumé, questions). Boss Q4 : l'ajout « coût de » aux trois
+  montants est bon, il lève l'ambiguïté avec un prix de vente.
+- **MINOR** : m1, m2, m4 à m9 posés ; plus aucun renvoi au « manuel ». m3 laissé (sans action demandée). Résumé conforme au cours sur les objectifs.
+- **Forme** : 8 QCM, clé strictement la plus longue 0/8, la plus courte 1/8, clés a 2, b 2, c 2, d 2. Étiquettes cohérentes avec leurs options.
+- **Figure** : SVG relu dans le code, sans nouveau rendu ; il correspond au texte.
+- **Gates** : `content:check`, `content:figures:check`, `content:qa:strict` sortent en 0, sans message sur ce chapitre.

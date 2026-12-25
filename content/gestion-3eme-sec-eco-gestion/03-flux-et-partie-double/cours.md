@@ -357,11 +357,11 @@ On écrit « l'emprunt de 5 000 D est un produit, car l'argent entre ». Cela te
 :::
 
 ::: verifie
-Classe : le loyer payé pour le local ; l'apport d'un associé ; un camion acheté.
+Classe : le loyer payé pour le local ; l'apport d'un associé ; des étagères achetées pour l'atelier.
 
 ---
 
-Le loyer est consommé : charge (emploi définitif). L'apport est une ressource provisoire. Le camion dure : emploi provisoire.
+Le loyer est consommé : charge (emploi définitif). L'apport est une ressource provisoire. Les étagères durent : emploi provisoire.
 :::
 
 ::: retenir
