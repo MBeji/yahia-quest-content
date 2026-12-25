@@ -184,7 +184,7 @@ Lecture des colonnes :
 | chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 15/15 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
-| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | ❌ 0/19 | — pas d'examen national | écrire les 19 chapitres (réservé : `wip/math-3eme-sec-techniques`) |
+| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | 3/19 | — pas d'examen national | écrire les chapitres restants (en cours : `wip/math-3eme-sec-techniques`) |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
