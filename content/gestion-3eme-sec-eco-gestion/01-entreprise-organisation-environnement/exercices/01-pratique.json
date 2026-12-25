@@ -111,11 +111,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Le bon de commande"
+          "text": "Le règlement intérieur"
         },
         {
           "id": "b",
-          "text": "La facture de vente"
+          "text": "La liste du personnel"
         },
         {
           "id": "c",
@@ -127,33 +127,34 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La structure fixe les relations hiérarchiques ; on la représente par un organigramme. Les autres documents servent à commander, à vendre ou à payer.",
+      "explanation": "La structure fixe les relations hiérarchiques ; on la représente par un organigramme. Les autres documents ne montrent pas qui dépend de qui.",
       "difficulty": 1
     },
     {
-      "prompt": "Une biscuiterie vend surtout à une très grande chaîne de magasins. Où se situe cette chaîne dans l'environnement de la biscuiterie ?",
+      "prompt": "Une limonaderie de Sfax note deux faits : sa banque refuse de lui prêter davantage, et les habitudes alimentaires changent dans tout le pays. Où se situe chaque fait dans son environnement ?",
       "options": [
         {
           "id": "a",
-          "text": "Dans le macro-environnement, à cause de sa taille",
+          "text": "Banque : macro ; habitudes : macro",
           "misconceptionTag": "gestion.environnement.micro-macro-confondus"
         },
         {
           "id": "b",
-          "text": "Dans le micro-environnement, car elle est cliente"
+          "text": "Banque : micro ; habitudes : macro"
         },
         {
           "id": "c",
-          "text": "Parmi les partenaires internes, à cause des ventes"
+          "text": "Banque : micro ; habitudes : micro",
+          "misconceptionTag": "gestion.environnement.micro-macro-confondus"
         },
         {
           "id": "d",
-          "text": "Dans le macro-environnement économique général",
+          "text": "Banque : macro ; habitudes : micro",
           "misconceptionTag": "gestion.environnement.micro-macro-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "Un client est en relation directe avec l'entreprise, quelle que soit sa taille : il appartient au micro-environnement. Il reste un partenaire externe.",
+      "explanation": "La banque est un partenaire en relation directe : micro-environnement. Les habitudes de tout un pays sont un aspect sociologique général : macro-environnement.",
       "difficulty": 2
     },
     {
@@ -182,7 +183,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À la savonnerie « Zitouna », le responsable signe l'achat d'une chaîne d'emballage qui servira dix ans. Comment classer l'impact de cette décision ?",
+      "prompt": "À la savonnerie « Zitouna », le responsable signe l'achat, pour une somme modeste, d'une chaîne d'emballage qui servira dix ans. Comment classer l'impact de cette décision ?",
       "options": [
         {
           "id": "a",
@@ -198,11 +199,12 @@
         },
         {
           "id": "d",
-          "text": "Aucun impact avant la panne de la machine"
+          "text": "Court terme, car la somme payée est modeste",
+          "misconceptionTag": "gestion.decision.impact-selon-le-montant"
         }
       ],
       "correctOption": "c",
-      "explanation": "On juge l'impact à la durée de l'engagement : la machine sert dix ans. La rapidité de la signature ou du paiement ne change rien.",
+      "explanation": "On juge l'impact à la durée de l'engagement : la machine sert dix ans. La somme, la signature ou le paiement ne changent rien.",
       "difficulty": 2
     }
   ]

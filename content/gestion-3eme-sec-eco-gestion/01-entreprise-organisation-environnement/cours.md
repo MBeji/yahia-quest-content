@@ -4,7 +4,7 @@
 
 Sami ouvre une petite biscuiterie à Sfax. Il lui faut des personnes, de l'argent, des machines et un local. Il devra aussi compter avec ses clients, ses fournisseurs, sa banque et l'État. Chaque semaine, il faudra trancher : quoi acheter, qui embaucher, à quel prix vendre. Ce chapitre répond à ces questions en huit notions.
 
-Les entreprises citées sont inventées et les chiffres sont des données d'exercice. Les montants sont en dinars (D).
+Les entreprises citées sont inventées, sauf la S.N.C.F.T, et les chiffres sont des données d'exercice. Les montants sont en dinars (D).
 
 ## 🧩 L'entreprise, une organisation qui produit pour vendre
 
@@ -145,7 +145,7 @@ L'entreprise réunit des hommes, du capital, des machines et des bâtiments, ré
 
 ## 🌍 L'environnement de l'entreprise
 
-Cette année, la biscuiterie de Sami subit une hausse du prix de la farine, une nouvelle règle d'étiquetage et l'ouverture d'un concurrent. Rien de cela n'a été décidé chez elle.
+Cette année, la biscuiterie de Sami voit son meunier augmenter ses prix, puis subit une nouvelle règle d'étiquetage et l'ouverture d'un concurrent. Rien de cela n'a été décidé chez elle.
 Comment nommer tout ce qui l'entoure et pèse sur elle ?
 
 ::: definition
@@ -153,10 +153,12 @@ L'**environnement** est l'ensemble des éléments **extérieurs** à l'entrepris
 
 - le **macro-environnement** est l'environnement le plus général : aspects économiques, sociologiques, juridiques, technologiques, valeurs politiques ;
 - le **micro-environnement** est l'environnement proche ou immédiat : clients, fournisseurs, concurrents, banques.
+
+L'environnement impose des **contraintes externes** : un marché saturé, une demande qui change, un prix réglementé. Une contrainte **interne** vient de l'entreprise elle-même : un matériel trop ancien, des salariés mal formés.
 :::
 
 ::: figure L'entreprise, son micro-environnement et son macro-environnement
-<svg viewBox="0 0 360 270"><ellipse cx="180" cy="135" rx="176" ry="131" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><ellipse cx="180" cy="142" rx="116" ry="82" fill="#dbeafe" stroke="#0f172a" stroke-width="1.2"/><text x="180" y="22" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Macro-environnement</text><text x="180" y="39" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">économique</text><text x="74" y="62" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">social</text><text x="286" y="62" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">juridique</text><text x="34" y="140" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">culturel</text><text x="326" y="140" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">naturel</text><text x="180" y="250" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">technologique</text><text x="180" y="75" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Micro-environnement</text><text x="180" y="101" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">clients</text><text x="100" y="145" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">fournisseurs</text><text x="261" y="145" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">concurrents</text><text x="180" y="206" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">banques</text><rect x="145" y="126" width="70" height="32" rx="4" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/><text x="180" y="145" font-size="10" text-anchor="middle" fill="#0f172a">Entreprise</text><line x1="180" y1="108" x2="180" y2="124" stroke="#0f172a" stroke-width="1.3"/><polygon points="180.0,124.0 177.0,117.7 183.0,117.7" fill="#0f172a"/><line x1="132" y1="142" x2="143" y2="142" stroke="#0f172a" stroke-width="1.3"/><polygon points="143.0,142.0 136.7,145.0 136.7,139.0" fill="#0f172a"/><line x1="228" y1="142" x2="217" y2="142" stroke="#0f172a" stroke-width="1.3"/><polygon points="217.0,142.0 223.3,139.0 223.3,145.0" fill="#0f172a"/><line x1="180" y1="194" x2="180" y2="160" stroke="#0f172a" stroke-width="1.3"/><polygon points="180.0,160.0 183.0,166.3 177.0,166.3" fill="#0f172a"/></svg>
+<svg viewBox="0 0 360 270"><ellipse cx="180" cy="135" rx="176" ry="131" fill="#fef3c7" stroke="#0f172a" stroke-width="1.2"/><ellipse cx="180" cy="142" rx="116" ry="82" fill="#dbeafe" stroke="#0f172a" stroke-width="1.2"/><text x="180" y="22" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Macro-environnement</text><text x="180" y="39" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">économique</text><text x="74" y="62" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">social</text><text x="286" y="62" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">juridique</text><text x="34" y="140" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">culturel</text><text x="326" y="140" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">naturel</text><text x="180" y="250" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">technologique</text><text x="180" y="84" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Micro-environnement</text><text x="180" y="101" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">clients</text><text x="93" y="145" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">fournisseurs</text><text x="268" y="145" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">concurrents</text><text x="180" y="206" font-size="9" font-weight="normal" text-anchor="middle" fill="#0f172a">banques</text><rect x="145" y="126" width="70" height="32" rx="4" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/><text x="180" y="145" font-size="10" text-anchor="middle" fill="#0f172a">Entreprise</text><line x1="180" y1="108" x2="180" y2="124" stroke="#0f172a" stroke-width="1.3"/><polygon points="180.0,124.0 177.0,117.7 183.0,117.7" fill="#0f172a"/><line x1="121" y1="142" x2="143" y2="142" stroke="#0f172a" stroke-width="1.3"/><polygon points="143.0,142.0 136.7,145.0 136.7,139.0" fill="#0f172a"/><line x1="239" y1="142" x2="217" y2="142" stroke="#0f172a" stroke-width="1.3"/><polygon points="217.0,142.0 223.3,139.0 223.3,145.0" fill="#0f172a"/><line x1="180" y1="194" x2="180" y2="160" stroke="#0f172a" stroke-width="1.3"/><polygon points="180.0,160.0 183.0,166.3 177.0,166.3" fill="#0f172a"/><polygon points="180,108 177,114.3 183,114.3" fill="#0f172a"/><polygon points="121,142 127.3,139 127.3,145" fill="#0f172a"/><polygon points="239,142 232.7,139 232.7,145" fill="#0f172a"/><polygon points="180,194 177,187.7 183,187.7" fill="#0f172a"/></svg>
 :::
 
 La figure place l'entreprise au centre : le micro-environnement la touche de près, le macro-environnement entoure l'ensemble.
@@ -165,7 +167,7 @@ La figure place l'entreprise au centre : le micro-environnement la touche de pr�
 
 1. La nouvelle règle d'étiquetage s'impose à toutes les entreprises du secteur et au-delà : c'est un élément juridique, donc du macro-environnement.
 2. Le concurrent qui ouvre dispute les mêmes épiceries : c'est un acteur proche, donc le micro-environnement.
-3. La farine plus chère arrive par le fournisseur de Sami : la relation est directe, donc le micro-environnement.
+3. Le meunier qui augmente ses prix est le fournisseur de Sami : la relation est directe, donc le micro-environnement.
 
 :::
 
@@ -235,7 +237,7 @@ Le four de la biscuiterie tombe en panne un jeudi. Sami peut le réparer, en lou
 Que fait-il quand il choisit, et qu'est-ce qui gêne son choix ?
 
 ::: definition
-La **prise de décisions** est l'acte par lequel un ou des **décideurs** opèrent un choix entre plusieurs **options**, pour apporter une solution satisfaisante à un problème donné.
+La **prise de décisions** est l'acte par lequel un ou des **décideurs** opèrent un choix entre plusieurs **options**, pour apporter une solution satisfaisante à un problème donné. Elle est **individuelle** si une seule personne tranche, **collégiale** si plusieurs décident ensemble.
 
 Elle exige une réflexion préalable, mais des **contraintes** peuvent affecter la rationalité du choix :
 
@@ -299,6 +301,8 @@ Diffusées rapidement, ciblées et codifiées, elles permettent de piloter l'ent
 Pour cet exercice, le **coût de revient** est la somme de ces dépenses, et la **marge brute** est ce que le prix de vente ajoute à ce coût.
 
 ::: exemple Décider du prix de la bouteille de sirop
+
+L'avis des voisins ne suffit pas : il n'est ni précis ni fiable.
 
 1. Coût de revient = 1,850 + 0,600 + 0,200 + 0,150 = 2,800 D : on additionne tous les postes.
 2. Sami veut une marge brute de 0,900 D : prix de vente = 2,800 + 0,900 = 3,700 D.

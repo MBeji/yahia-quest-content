@@ -44,7 +44,7 @@ hors QCM sur le chapitre (`numeric` dès qu'il y a un calcul) ; les QCM ont 4 op
 
 Une bonne réponse ne se devine pas à sa longueur : **au plus 20 % des QCM du chapitre ont leur clé strictement la plus longue** (vise
 0 à 10 %), et la clé n'est pas non plus systématiquement la plus courte. Écris les 4 options sur la même structure et presque la même
-longueur ; ne rallonge pas la clé avec une condition ou un « donc ». Mesure par script avant de rendre et donne le taux.
+longueur ; ne rallonge pas la clé avec une condition ou un « donc ». Mesure avant de rendre (`python3 extraire.py <slug> --mesure`, même dossier que ce brief) et donne le taux.
 
 ## Défauts récurrents à éviter
 

@@ -7,39 +7,89 @@
   "displayOrder": 2,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Un artisan prépare des pots de harissa. Par pot : piments, épices et huile 1,250 D ; bocal 0,300 D ; salaires 0,500 D ; loyer 0,150 D ; électricité et eau 0,100 D. Quel est le coût de revient d'un pot, en D (trois décimales) ?",
+      "type": "matching",
+      "prompt": "Une imprimerie de Monastir répartit quatre tâches. Associe chaque tâche à la fonction dont elle relève.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Choisir un fournisseur de papier"
+        },
+        {
+          "id": "l2",
+          "text": "Relier les cahiers imprimés"
+        },
+        {
+          "id": "l3",
+          "text": "Visiter des écoles pour obtenir des commandes"
+        },
+        {
+          "id": "l4",
+          "text": "Organiser les congés du personnel"
+        },
+        {
+          "id": "r1",
+          "text": "Commerciale"
+        },
+        {
+          "id": "r2",
+          "text": "Ressources humaines"
+        },
+        {
+          "id": "r3",
+          "text": "Production"
+        },
+        {
+          "id": "r4",
+          "text": "Approvisionnement"
+        }
+      ],
       "answerKey": {
-        "value": 2.3,
-        "unit": "D"
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
       },
-      "explanation": "Le coût de revient additionne tous les postes : 1,250 + 0,300 + 0,500 + 0,150 + 0,100 = 2,300 D, soit 2,3 D ✓.",
+      "explanation": "On cherche le but de la tâche : acheter (approvisionnement), fabriquer (production), vendre (commerciale) ou gérer le personnel (ressources humaines).",
       "difficulty": 2
     },
     {
-      "prompt": "Un transporteur public fait payer les billets à ses voyageurs ; son capital appartient à l'État. Quelle affirmation est exacte ?",
+      "prompt": "Deux organismes appartiennent à l'État. Le premier vend de l'eau en bouteille aux épiceries. Le second vaccine gratuitement les élèves. Quelle affirmation est exacte ?",
       "options": [
         {
           "id": "a",
-          "text": "C'est une administration, car son capital est public",
-          "misconceptionTag": "gestion.organisation.statut-public-exclut-entreprise"
+          "text": "Les deux sont des entreprises, car l'État les possède"
         },
         {
           "id": "b",
-          "text": "C'est une entreprise publique, car il vend un service"
+          "text": "Seul le premier est une entreprise : il vend sa production"
         },
         {
           "id": "c",
-          "text": "C'est une association, car il rend service à tous",
-          "misconceptionTag": "gestion.organisation.categorie-selon-l-apparence"
+          "text": "Aucun n'est une entreprise, car leur capital est public",
+          "misconceptionTag": "gestion.organisation.statut-public-exclut-entreprise"
         },
         {
           "id": "d",
-          "text": "Ce n'est pas une entreprise, car il ne fabrique aucun bien"
+          "text": "Seul le second est une entreprise : il rend service à tous",
+          "misconceptionTag": "gestion.organisation.categorie-selon-l-apparence"
         }
       ],
       "correctOption": "b",
-      "explanation": "Vendre un service sur le marché fait de lui une entreprise ; son capital public en fait une entreprise publique.",
+      "explanation": "Le premier vend sur le marché : c'est une entreprise publique. Le second offre un service non marchand : il relève de l'État et des établissements publics.",
       "difficulty": 2
     },
     {
@@ -79,12 +129,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une fromagerie de Béja calcule le coût de revient d'un fromage : lait 2,400 D, salaires 0,750 D, emballage 0,200 D, autres frais 0,250 D. Elle veut une marge brute de 0,900 D (ce que le prix ajoute au coût de revient). Quel prix de vente doit-elle fixer, en D (trois décimales) ?",
+      "prompt": "Une fromagerie de Béja vend un fromage 4,500 D, avec une marge brute de 0,900 D (ce que le prix ajoute au coût de revient). Le coût de revient comprend : lait 2,300 D, salaires 0,750 D, emballage 0,200 D et autres frais. À combien s'élèvent les autres frais, en D (trois décimales) ?",
       "answerKey": {
-        "value": 4.5,
+        "value": 0.35,
         "unit": "D"
       },
-      "explanation": "Coût de revient = 2,400 + 0,750 + 0,200 + 0,250 = 3,600 D. Prix de vente = coût de revient + marge brute = 3,600 + 0,900 = 4,500 D, soit 4,5 D ✓.",
+      "explanation": "Coût de revient = 4,500 − 0,900 = 3,600 D. Autres frais = 3,600 − 2,300 − 0,750 − 0,200 = 0,350 D, soit 0,35 D ✓.",
       "difficulty": 3
     },
     {
@@ -112,30 +162,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le gérant d'une imprimerie dispose de ventes précises, fiables et à jour sur les cahiers. Il les reçoit après la date limite pour commander le papier. Quelle qualité fait défaut ?",
+      "prompt": "Le gérant d'une imprimerie commande son papier le 2 du mois. Le 5, il reçoit le relevé de caisse du mois écoulé : chaque cahier vendu y est compté à l'unité. Quelle qualité manquait à cette information au moment de commander ?",
       "options": [
         {
           "id": "a",
-          "text": "La disponibilité au moment de décider"
+          "text": "La disponibilité"
         },
         {
           "id": "b",
-          "text": "La précision des quantités vendues",
+          "text": "La précision",
           "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
         },
         {
           "id": "c",
-          "text": "La fiabilité de la source des chiffres",
+          "text": "La fiabilité",
           "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
         },
         {
           "id": "d",
-          "text": "La fraîcheur des données reçues",
+          "text": "Le caractère récent",
           "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'énoncé dit les données précises, fiables et à jour. Elles arrivent trop tard : elles n'étaient pas disponibles quand la décision devait être prise.",
+      "explanation": "Un relevé de caisse est fiable, le compte à l'unité est précis et il porte sur le mois qui vient de finir. Mais il arrive trois jours après la commande : il n'était pas disponible.",
       "difficulty": 3
     }
   ]
