@@ -173,7 +173,7 @@ Lecture des colonnes :
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 9/9 (2026-12-22) | — pas d'examen national | — |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
-| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 0/23 | — pas d'examen national | écrire les 23 chapitres (en cours) |
+| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 3/23 | — pas d'examen national | écrire les 23 chapitres (en cours) |
 | svt (`svt-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 0/15 | — pas d'examen national | écrire les 15 chapitres (en cours) |
 
 ### 3ᵉ année secondaire (6 sections)
