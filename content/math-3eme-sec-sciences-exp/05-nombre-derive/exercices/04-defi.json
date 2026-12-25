@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Le maître des tangentes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quelle est la limite de (√(x² + 5) − 3)/(x − 2) quand x tend vers 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "b",
+          "text": "1/6",
+          "misconceptionTag": "math.der.facteur-interieur-oublie"
+        },
+        {
+          "id": "c",
+          "text": "2/3"
+        },
+        {
+          "id": "d",
+          "text": "4/3",
+          "misconceptionTag": "math.der.regle-operation-mal-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec f(x) = √(x² + 5), on a f(2) = 3 : la limite cherchée est f′(2) = 2 × 2/(2 × 3) = 2/3. La valeur 1/6 oublie le nombre dérivé 4 de x² + 5, et 4/3 oublie le 2 du dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quelles abscisses a la tangente à la courbe de x ↦ x² + 3 passe-t-elle par l'origine O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune abscisse",
+          "misconceptionTag": "math.der.tangente-sans-decalage"
+        },
+        {
+          "id": "b",
+          "text": "a = 0 seulement"
+        },
+        {
+          "id": "c",
+          "text": "a = −√3 ou a = √3"
+        },
+        {
+          "id": "d",
+          "text": "a = −3 ou a = 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La tangente est y = 2a(x − a) + a² + 3. Elle passe par O si 0 = −2a² + a² + 3, soit a² = 3 : a = −√3 ou a = √3. Écrire y = 2ax + a² + 3 conduirait à croire qu'aucune tangente ne passe par O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est une fonction paire, dérivable sur ℝ, avec f′(3) = 4. Que vaut f′(−3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "−1/4"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme f(−x) = f(x), le quotient (f(−3 + h) − f(−3))/h vaut (f(3 − h) − f(3))/h. En posant k = −h, c'est −(f(3 + k) − f(3))/k, de limite −4 : les tangentes en ±3 sont symétriques par rapport à l'axe des ordonnées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose f(x) = x² + px + q. La tangente à C_f au point d'abscisse 1 a pour équation y = 5x − 4. Que valent p et q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p = 3 et q = −8"
+        },
+        {
+          "id": "b",
+          "text": "p = 3 et q = −3"
+        },
+        {
+          "id": "c",
+          "text": "p = 3 et q = 1"
+        },
+        {
+          "id": "d",
+          "text": "p = 5 et q = −4",
+          "misconceptionTag": "math.der.tangente-sans-decalage"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(1) = 2 + p est la pente 5, donc p = 3. Le point de contact est sur la tangente : f(1) = 5 − 4 = 1, soit 1 + 3 + q = 1 et q = −3. Recopier 5 et −4 confond la tangente avec la courbe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x² − x si x ≤ 1 et f(x) = √(x − 1) si x > 1. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable en 1 et f′(1) = 1",
+          "misconceptionTag": "math.der.continuite-prise-pour-derivabilite"
+        },
+        {
+          "id": "b",
+          "text": "f est continue en 1, non dérivable en 1"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à droite et à gauche en 1",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas continue en 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(1) = 0 et √(x − 1) tend vers 0 : f est continue en 1. À gauche, le quotient tend vers 1 ; à droite, √h/h tend vers +∞. La courbe a une demi-tangente de pente 1 d'un côté, verticale de l'autre : pas de dérivabilité à droite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, P est la courbe de x ↦ x². En quelle abscisse la tangente à P est-elle perpendiculaire à la tangente au point d'abscisse 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "−1/2"
+        },
+        {
+          "id": "c",
+          "text": "−1/4"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La tangente en 1 a pour pente 2 et celle en a pour pente 2a. Elles sont perpendiculaires si 2 × 2a = −1, soit a = −1/4. La valeur −1/2 est la pente cherchée, pas l'abscisse.",
+      "difficulty": 3
+    }
+  ]
+}

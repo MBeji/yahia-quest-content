@@ -268,7 +268,7 @@ Voici d'où vient une ligne : pour f(x) = (x − α)² + β, la différence f(a 
 :::
 
 ::: piege
-**Erreur : écrire la dérivée de 1/(3 − x) en 1 comme −1/(3 − 1)².** Le 1 du numérateur fait oublier α, le coefficient de x. Ici α = −1, donc le nombre dérivé vaut −(−1)/2² = 1/4, positif : la fonction monte quand x approche de 1 par la droite.
+**Erreur : écrire la dérivée de 1/(3 − x) en 1 comme −1/(3 − 1)².** Le 1 du numérateur fait oublier α, le coefficient de x. Ici α = −1, donc le nombre dérivé vaut −(−1)/2² = 1/4, et non −1/4.
 :::
 
 ::: verifie À toi : une racine
@@ -353,7 +353,7 @@ Deux droites non verticales sont parallèles quand elles ont le même coefficien
 
 1. √5 est la solution positive de f(x) = x² − 5 = 0. On part de a = 2 : f(2) = −1 et f′(2) = 4.
 2. La tangente est y = 4(x − 2) − 1 = 4x − 9.
-3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25 : une valeur approchée de √5 ≃ 2,236.
+3. Elle coupe l'axe des abscisses en x = 9/4 = 2,25, valeur approchée de √5 ≃ 2,236.
 4. On peut recommencer avec la tangente au point d'abscisse 2,25 pour affiner.
 
 :::

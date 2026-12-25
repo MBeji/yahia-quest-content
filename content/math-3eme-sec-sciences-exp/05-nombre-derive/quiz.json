@@ -1,0 +1,187 @@
+{
+  "title": "Test de compréhension ⭐ : Nombre dérivé",
+  "questions": [
+    {
+      "prompt": "Pour tout h ≠ 0, une fonction f vérifie (f(1 + h) − f(1))/h = 4 + 3h. Que vaut f′(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(1) est la limite du quotient quand h tend vers 0 : 4 + 3h tend vers 4. La valeur 7 vient de h = 1, 3 est le coefficient de h, et 0 confond le « 0 sur 0 » du quotient avec sa limite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La droite (AB) est la tangente à C_f au point A. Que vaut f′(1) ?\n<svg viewBox=\"0 0 300 230\">\n<title>Tangente à une courbe au point A(1 ; 3) ; la tangente passe aussi par le point B(3 ; −1)</title>\n<line x1=\"8\" y1=\"150.49\" x2=\"296\" y2=\"150.49\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"62.57\" y1=\"226\" x2=\"62.57\" y2=\"4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"296,150.49 288,146.49 288,154.49\" fill=\"#0f172a\"/>\n<polygon points=\"62.57,4 58.57,12 66.57,12\" fill=\"#0f172a\"/>\n<line x1=\"111.14\" y1=\"147.49\" x2=\"111.14\" y2=\"153.49\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"111.14\" y=\"166.49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"208.29\" y1=\"147.49\" x2=\"208.29\" y2=\"153.49\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"208.29\" y=\"143.49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<line x1=\"59.57\" y1=\"177.78\" x2=\"65.57\" y2=\"177.78\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"56.57\" y=\"181.78\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text>\n<line x1=\"59.57\" y1=\"68.59\" x2=\"65.57\" y2=\"68.59\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"56.57\" y=\"72.59\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text>\n<polyline points=\"52.86,-24.43 54.31,-21.44 55.77,-18.48 57.23,-15.55 58.69,-12.66 60.14,-9.8 61.6,-6.97 63.06,-4.18 64.51,-1.43 65.97,1.3 67.43,3.98 68.89,6.63 70.34,9.25 71.8,11.84 73.26,14.39 74.71,16.9 76.17,19.38 77.63,21.83 79.09,24.24 80.54,26.62 82,28.96 83.46,31.27 84.91,33.54 86.37,35.78 87.83,37.99 89.29,40.16 90.74,42.29 92.2,44.4 93.66,46.46 95.11,48.5 96.57,50.5 98.03,52.46 99.49,54.39 100.94,56.29 102.4,58.15 103.86,59.98 105.31,61.77 106.77,63.53 108.23,65.25 109.69,66.94 111.14,68.59 112.6,70.22 114.06,71.8 115.51,73.35 116.97,74.87 118.43,76.35 119.89,77.8 121.34,79.22 122.8,80.6 124.26,81.94 125.71,83.25 127.17,84.53 128.63,85.77 130.09,86.98 131.54,88.15 133,89.29 134.46,90.4 135.91,91.47 137.37,92.5 138.83,93.51 140.29,94.47 141.74,95.41 143.2,96.3 144.66,97.17 146.11,98 147.57,98.79 149.03,99.55 150.49,100.28 151.94,100.97 153.4,101.63 154.86,102.25 156.31,102.84 157.77,103.4 159.23,103.92 160.69,104.4 162.14,104.85 163.6,105.27 165.06,105.65 166.51,106 167.97,106.31 169.43,106.59 170.89,106.84 172.34,107.05 173.8,107.22 175.26,107.37 176.71,107.47 178.17,107.55 179.63,107.58 181.09,107.59 182.54,107.56 184,107.49 185.46,107.39 186.91,107.26 188.37,107.09 189.83,106.89 191.29,106.65 192.74,106.38 194.2,106.08 195.66,105.74 197.11,105.36 198.57,104.95 200.03,104.51 201.49,104.03 202.94,103.52 204.4,102.98 205.86,102.4 207.31,101.78 208.77,101.13 210.23,100.45 211.69,99.73 213.14,98.98 214.6,98.19 216.06,97.37 217.51,96.51 218.97,95.62 220.43,94.7 221.89,93.74 223.34,92.75 224.8,91.72 226.26,90.66 227.71,89.56\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<line x1=\"77.14\" y1=\"30.38\" x2=\"227.71\" y2=\"199.62\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<line x1=\"111.14\" y1=\"150.49\" x2=\"111.14\" y2=\"68.59\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n<line x1=\"62.57\" y1=\"68.59\" x2=\"111.14\" y2=\"68.59\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n<line x1=\"208.29\" y1=\"150.49\" x2=\"208.29\" y2=\"177.78\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n<line x1=\"62.57\" y1=\"177.78\" x2=\"208.29\" y2=\"177.78\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n<circle cx=\"111.14\" cy=\"68.59\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n<circle cx=\"208.29\" cy=\"177.78\" r=\"3.8\" fill=\"#b45309\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n<text x=\"120.14\" y=\"62.59\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text>\n<text x=\"218.29\" y=\"187.78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text>\n<text x=\"241.71\" y=\"133.23\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C_f</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4",
+          "misconceptionTag": "math.fn.pente-sans-quotient"
+        },
+        {
+          "id": "b",
+          "text": "−2"
+        },
+        {
+          "id": "c",
+          "text": "−1/2",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "3",
+          "misconceptionTag": "math.der.ordonnee-prise-pour-nombre-derive"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(1) est le coefficient directeur de la tangente : (−1 − 3)/(3 − 1) = −4/2 = −2. L'écart −4 doit encore être divisé par 2, et 3 est f(1), l'ordonnée de A.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On sait que f(2) = 5 et f′(2) = −3. Lequel de ces vecteurs est un vecteur directeur de la tangente à C_f au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⃗(1 ; −3)"
+        },
+        {
+          "id": "b",
+          "text": "u⃗(1 ; 5)",
+          "misconceptionTag": "math.der.ordonnee-prise-pour-nombre-derive"
+        },
+        {
+          "id": "c",
+          "text": "u⃗(2 ; 5)"
+        },
+        {
+          "id": "d",
+          "text": "u⃗(−3 ; 1)",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tangente a pour coefficient directeur f′(2) = −3 : u⃗(1 ; −3) la dirige. Le couple (2 ; 5) donne le point de contact, pas une direction.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur ℝ et dérivable en 3, avec f(3) = 4 et f′(3) = 7. Quelle est la limite de f(x) quand x tend vers 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7",
+          "misconceptionTag": "math.der.ordonnee-prise-pour-nombre-derive"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dérivable en 3 entraîne continue en 3, donc la limite de f(x) est f(3) = 4. La valeur 0 est la limite de f(x) − f(3), et 7 est la pente de la tangente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions est continue en 0 mais n'est pas dérivable en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x|x + 2|",
+          "misconceptionTag": "math.der.continuite-prise-pour-derivabilite"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ |x² + 2x|"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ |x² + x³|",
+          "misconceptionTag": "math.der.continuite-prise-pour-derivabilite"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ 2 + 1/x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour f(x) = |x² + 2x|, le quotient (f(h) − f(0))/h vaut |h(h + 2)|/h : il tend vers 2 à droite et vers −2 à gauche. Pour x|x + 2| le quotient tend vers 2 des deux côtés, pour |x² + x³| il tend vers 0, et 2 + 1/x n'est même pas définie en 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose f(x) = (x − α)² + 1. Pour quel réel α a-t-on f′(5) = 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1",
+          "misconceptionTag": "math.der.formule-usuelle-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "math.der.formule-usuelle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(5) = 2(5 − α). L'équation 2(5 − α) = 6 donne 5 − α = 3, donc α = 2. Avec α = −1 on a oublié le facteur 2 ; avec α = 8, on a écrit 2(α − 5).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue à droite en 2 et (f(2 + h) − f(2))/h tend vers +∞ quand h tend vers 0⁺. Qu'admet C_f au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une demi-tangente verticale"
+        },
+        {
+          "id": "b",
+          "text": "Une demi-tangente horizontale",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        },
+        {
+          "id": "c",
+          "text": "Une asymptote verticale",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        },
+        {
+          "id": "d",
+          "text": "Une asymptote horizontale",
+          "misconceptionTag": "math.der.limite-infinie-mal-interpretee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un quotient de limite infinie signale une demi-tangente verticale au point (2 ; f(2)). Une pente nulle donnerait l'horizontale ; une asymptote concerne une branche infinie, alors qu'ici la courbe passe par le point.",
+      "difficulty": 1
+    }
+  ]
+}
