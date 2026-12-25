@@ -99,27 +99,12 @@
       "difficulty": 2
     },
     {
-      "prompt": "Laquelle de ces équivalences est vraie ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(6 est pair) ⇔ (8 est un nombre premier)"
-        },
-        {
-          "id": "b",
-          "text": "(2 < 3) ⇔ (5 < 4 et 1 = 1)"
-        },
-        {
-          "id": "c",
-          "text": "(6 est impair) ⇔ (8 est premier)"
-        },
-        {
-          "id": "d",
-          "text": "(7 > 9) ⇔ (1 + 1 = 2)"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Une équivalence est vraie quand les deux côtés ont la même valeur. « 6 est impair » et « 8 est premier » sont toutes deux fausses : l'équivalence est vraie. Les trois autres réunissent une proposition vraie et une fausse.",
+      "type": "numeric",
+      "prompt": "Dans une classe de 30 élèves, 18 sont inscrits au club de robotique, 12 au club d'échecs et 5 aux deux clubs. Combien d'élèves ne sont inscrits à aucun des deux ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les inscrits à au moins un club forment la réunion : 18 + 12 − 5 = 25, car les 5 élèves des deux clubs seraient comptés deux fois. Les élèves hors de la réunion sont 30 − 25 = 5.",
       "difficulty": 2
     },
     {
@@ -151,7 +136,8 @@
       "options": [
         {
           "id": "a",
-          "text": "x ≤ −2 ou x > 3"
+          "text": "x ≤ −2 ou x > 3",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
         },
         {
           "id": "b",

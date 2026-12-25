@@ -127,7 +127,7 @@ La table s'applique élément par élément : x est dans A̅ exactement quand p(
 :::
 
 ::: piege Remplacer par le « contraire »
-**Erreur : nier « la case est noire » par « la case est blanche ».** Cela tente car noir et blanc s'opposent. Mais une case rouge n'est ni l'une ni l'autre. La bonne négation est « la case n'est pas noire ».
+**Erreur : nier « la case est noire » par « la case est blanche ».** Cela tente car noir et blanc s'opposent. Mais une case rouge n'est ni l'une ni l'autre. La bonne négation est « la case n'est pas noire ». Même vigilance avec les bornes : la négation de x ≤ 5 est x > 5, et non x ≥ 5.
 :::
 
 ::: propriete

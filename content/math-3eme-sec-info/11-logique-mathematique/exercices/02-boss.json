@@ -144,27 +144,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une proposition composée de p et q a, sur les lignes (1;1), (1;0), (0;1), (0;0), la colonne de vérité 0, 1, 0, 0. Laquelle est-ce ?",
+      "prompt": "Une proposition composée de p et q a, sur les lignes (1;1), (1;0), (0;1), (0;0), la colonne de vérité 0, 0, 1, 0. Laquelle est-ce ?",
       "options": [
         {
           "id": "a",
-          "text": "non p ∧ q"
-        },
-        {
-          "id": "b",
           "text": "p ∧ non q"
         },
         {
+          "id": "b",
+          "text": "non p ∧ q"
+        },
+        {
           "id": "c",
-          "text": "p ∨ non q"
+          "text": "non p ∨ q"
         },
         {
           "id": "d",
-          "text": "non (p ∧ q)"
+          "text": "non (p ∨ q)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une seule ligne vaut 1 : (1 ; 0), c'est-à-dire p vraie et q fausse, donc p ∧ non q (c'est la négation de p ⇒ q). non p ∧ q vaut 1 sur (0 ; 1), p ∨ non q donne 1, 1, 0, 1 et non (p ∧ q) donne 0, 1, 1, 1.",
+      "explanation": "Une seule ligne vaut 1 : (0 ; 1), c'est-à-dire p fausse et q vraie, donc non p ∧ q. p ∧ non q vaut 1 sur (1 ; 0) seulement, non p ∨ q donne 1, 0, 1, 1 et non (p ∨ q) donne 0, 0, 0, 1.",
       "difficulty": 3
     },
     {

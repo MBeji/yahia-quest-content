@@ -99,75 +99,60 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle proposition est la négation de la suivante ?\n(p ∨ q) ⇒ r",
+      "prompt": "A = {x ∈ E ; p(x)} et B = {x ∈ E ; q(x)}. Quelle écriture en compréhension définit l'ensemble suivant ?\n(A ∪ B) ∩ B̅",
       "options": [
         {
           "id": "a",
-          "text": "(non p ∧ non q) ∧ r"
+          "text": "{x ∈ E ; q(x) et non p(x)}"
         },
         {
           "id": "b",
-          "text": "(p ∨ q) ∧ non r"
+          "text": "{x ∈ E ; p(x) et non q(x)}"
         },
         {
           "id": "c",
-          "text": "(p ∨ q) ⇒ non r"
+          "text": "{x ∈ E ; p(x) ou non q(x)}"
         },
         {
           "id": "d",
-          "text": "(non p ∨ non q) ∨ r"
+          "text": "{x ∈ E ; p(x) et non p(x)}"
         }
       ],
       "correctOption": "b",
-      "explanation": "La négation de P ⇒ r est P ∧ non r, avec P = p ∨ q. On obtient (p ∨ q) ∧ non r. (p ∨ q) ⇒ non r n'est pas une négation : les deux implications sont vraies quand p ∨ q est fausse. Les autres nient la mauvaise partie.",
+      "explanation": "On traduit : (p ∨ q) ∧ non q. Par distributivité, c'est (p ∧ non q) ∨ (q ∧ non q) ; la seconde parenthèse est toujours fausse, il reste p ∧ non q. « p ou non q » garde des éléments de B, « q et non p » est B ∩ A̅, et « p et non p » définit l'ensemble vide.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour quels réels a et b l'équivalence suivante est-elle fausse ?\na = b ⇔ a² = b²",
+      "prompt": "A = {1 ; 2 ; 3}. On cherche l'ensemble B tel que :\nA ∩ B = {2} et A ∪ B = {1 ; 2 ; 3 ; 5 ; 7}\nQuel est B ?",
       "options": [
         {
           "id": "a",
-          "text": "a = 2 ; b = 2"
+          "text": "{5 ; 7}"
         },
         {
           "id": "b",
-          "text": "a = 2 ; b = 3"
+          "text": "{1 ; 3 ; 5 ; 7}"
         },
         {
           "id": "c",
-          "text": "a = −2 ; b = 2"
+          "text": "{2 ; 5 ; 7}"
         },
         {
           "id": "d",
-          "text": "a = −3 ; b = 2"
+          "text": "{1 ; 2 ; 3 ; 5 ; 7}"
         }
       ],
       "correctOption": "c",
-      "explanation": "a = b ⇒ a² = b² est toujours vraie ; l'équivalence échoue si a² = b² sans a = b, donc pour b = −a avec a non nul : (−2 ; 2). Pour (2 ; 2), les deux côtés sont vrais ; pour (2 ; 3) et (−3 ; 2), les deux côtés sont faux.",
+      "explanation": "B contient 2, seul élément commun avec A, et ne contient ni 1 ni 3. Il contient aussi les éléments de la réunion absents de A : 5 et 7. Donc B = {2 ; 5 ; 7}. {5 ; 7} oublie la partie commune, et les deux autres ensembles contiennent 1 et 3, ce qui agrandirait l'intersection.",
       "difficulty": 3
     },
     {
-      "prompt": "Les trois implications p ⇒ q, q ⇒ r et r ⇒ p sont vraies. Que peut-on affirmer ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "p, q et r ont la même valeur de vérité"
-        },
-        {
-          "id": "b",
-          "text": "p, q et r sont toutes les trois vraies"
-        },
-        {
-          "id": "c",
-          "text": "p, q et r sont toutes les trois fausses"
-        },
-        {
-          "id": "d",
-          "text": "p et r ont la même valeur, q une autre"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Par transitivité, q ⇒ r et r ⇒ p donnent q ⇒ p : avec p ⇒ q, on a p ⇔ q. De même q ⇔ r. Les trois ont donc la même valeur, qui peut être 1 pour toutes ou 0 pour toutes : on ne peut pas choisir. C'est l'analogue de A ⊂ B ⊂ C ⊂ A, d'où A = B = C.",
+      "type": "numeric",
+      "prompt": "Sur les 8 lignes de la table de vérité de p, q et r, combien rendent vraie la proposition suivante ?\n(p ⇒ q) ∧ (q ⇒ r)",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Il ne faut ni « p vraie, q fausse », ni « q vraie, r fausse » : une fois qu'un 1 apparaît dans l'ordre p, q, r, il se maintient. Les lignes sont (0 ; 0 ; 0), (0 ; 0 ; 1), (0 ; 1 ; 1) et (1 ; 1 ; 1), soit 4 lignes.",
       "difficulty": 3
     },
     {
