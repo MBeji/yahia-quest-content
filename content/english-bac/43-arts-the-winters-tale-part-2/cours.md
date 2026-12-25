@@ -166,7 +166,7 @@ Predict something about the baby.
 
 :::
 
-> ⚠️ **Common mistake**: ✗ _She **might to** survive_ or _she **will probably survives**_. It tempts you because other verbs take _to_ or _-s_. After _will_, _may_, _might_ and _could_, use the **base form**: _she might survive_.
+> ⚠️ **Common mistake**: ✗ _She **might to** survive_ or _she **will probably survives**_. It tempts you because other verbs take _to_ or **-s**. After _will_, _may_, _might_ and _could_, use the **base form**: _she might survive_.
 
 ::: propriete
 A good prediction starts from a clue and uses a degree of certainty. With a condition about the future, _if_ takes the present: _**If** the girl **is** found, the king **may** be happy again._ **Unless** means "if … not": _**Unless** it rains, we will go out._
@@ -252,10 +252,10 @@ Shorten _a lady who has a warm heart_.
 
 :::
 
-> ⚠️ **Common mistake**: ✗ _open-**mindeds** parents_ or _open-**minds** parents_. It tempts you because _parents_ is plural. An English adjective takes no plural _-s_: _open-minded parents_.
+> ⚠️ **Common mistake**: ✗ _open-**mindeds** parents_ or _open-**minds** parents_. It tempts you because _parents_ is plural. An English adjective takes no plural **-s**: _open-minded parents_.
 
 ::: propriete
-Adjective + noun + _-ed_ → compound adjective. Edge case: a plural idea stays singular inside it, so someone with blue eyes is _blue-eyed_. Other compounds follow other patterns, such as _hard-working_.
+Adjective + noun + **-ed** → compound adjective. Edge case: a plural idea stays singular inside it, so someone with blue eyes is _blue-eyed_. Other compounds follow other patterns, such as _hard-working_.
 :::
 
 ::: verifie
@@ -263,7 +263,7 @@ Make one adjective: _a child who has fair hair_.
 
 ---
 
-_a **fair-haired** child_: adjective _fair_ + noun _hair_ + _-ed_, joined by a hyphen.
+_a **fair-haired** child_: adjective _fair_ + noun _hair_ + **-ed**, joined by a hyphen.
 :::
 
 ::: retenir
@@ -293,14 +293,14 @@ Complete: "The queen waited … for news." (anxious)
 
 1. **What is described?** The verb _waited_: how she waited.
 2. **So** an adverb is needed.
-3. **Form it**: _anxious_ + _-ly_ → _The queen waited **anxiously** for news._
+3. **Form it**: _anxious_ + **-ly** → _The queen waited **anxiously** for news._
 
 :::
 
 > ⚠️ **Common mistake**: ✗ _She looked **sadly**_, meaning that she seemed sad. It tempts you because _looked_ is a verb. But here it links _she_ to a description, so the adjective is needed: _She looked **sad**_. In _She looked sadly at the door_, it is the action of looking, so the adverb is right.
 
 ::: propriete
-Add _-ly_; after a consonant, final _-y_ becomes _-ily_. Edge cases: _good_ → _well_; _fast_ and _hard_ do not change; _friendly_ and _lovely_ end in _-ly_ but are adjectives; an adverb can also qualify an adjective (_**deeply** sorry_) or a whole sentence (_**Luckily**, the ship arrived_).
+Add **-ly**; after a consonant, final **-y** becomes **-ily**. Edge cases: _good_ → _well_; _fast_ and _hard_ do not change; _friendly_ and _lovely_ end in **-ly** but are adjectives; an adverb can also qualify an adjective (_**deeply** sorry_) or a whole sentence (_**Luckily**, the ship arrived_).
 :::
 
 ::: verifie
@@ -308,7 +308,7 @@ Complete: "Emilia thanked Paulina …" (warm)
 
 ---
 
-_**warmly**_: the word says how she thanked, so an adverb is formed with _warm_ + _-ly_.
+_**warmly**_: the word says how she thanked, so an adverb is formed with _warm_ + **-ly**.
 :::
 
 ::: retenir
