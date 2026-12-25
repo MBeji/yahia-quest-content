@@ -1,0 +1,152 @@
+{
+  "title": "Test de compréhension ⭐ : Fonction dérivée",
+  "questions": [
+    {
+      "prompt": "Soit u(x) = (x² + 3)(2x − 1), définie sur ℝ. Quelle est sa fonction dérivée u′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4x",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "b",
+          "text": "6x² − 2x + 6"
+        },
+        {
+          "id": "c",
+          "text": "2x + 2",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "d",
+          "text": "6x² + 2x + 6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est un produit : u′(x) = 2x(2x − 1) + 2(x² + 3) = 6x² − 2x + 6 ✓. On ne multiplie pas les deux dérivées entre elles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est dérivable sur [0, 6] et f(x) > 0 sur cet intervalle. On sait que f′(x) ≤ 0 sur [0, 4] et f′(x) ≥ 0 sur [4, 6]. Que peut-on dire de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur [0, 4], croissante sur [4, 6]",
+          "misconceptionTag": "math.ana.variations-lues-hors-signe-derivee"
+        },
+        {
+          "id": "b",
+          "text": "Croissante sur [0, 4], décroissante sur [4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "Décroissante sur [0, 4], croissante sur [4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "Décroissante sur [0, 4], décroissante sur [4, 6]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le sens de variation se lit dans le signe de f′ : f′ ≤ 0 donne une fonction décroissante sur [0, 4], f′ ≥ 0 une fonction croissante sur [4, 6] ✓. Le signe de f n'intervient pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est une fonction dérivable sur ℝ avec f′(1) = −5. On pose g(x) = f(4x − 7). Calcule g′(2).",
+      "answerKey": {
+        "value": -20
+      },
+      "explanation": "g′(x) = 4·f′(4x − 7). Pour x = 2, on a 4x − 7 = 1. Donc g′(2) = 4 × (−5) = −20 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit k(x) = √(3x² − 2x + 8), définie sur ℝ. Quelle est sa fonction dérivée k′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(2√(3x² − 2x + 8))",
+          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "(6x − 2)/√(3x² − 2x + 8)"
+        },
+        {
+          "id": "c",
+          "text": "1/(2√(6x − 2))"
+        },
+        {
+          "id": "d",
+          "text": "(3x − 1)/√(3x² − 2x + 8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le polynôme sous la racine est strictement positif (discriminant négatif). Sa dérivée est 6x − 2. Donc k′(x) = (6x − 2)/(2√(3x² − 2x + 8)), soit (3x − 1)/√(3x² − 2x + 8) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur ℝ. Elle admet en 3 un maximum local, avec f(3) = 5. Quelle affirmation est sûrement vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) ≤ 5 sur un intervalle ouvert contenant 3"
+        },
+        {
+          "id": "b",
+          "text": "f(x) ≤ 5 pour tout réel x, sans exception",
+          "misconceptionTag": "math.ana.extremum-local-pris-pour-absolu"
+        },
+        {
+          "id": "c",
+          "text": "f(x) ≥ 5 sur un intervalle ouvert contenant 3"
+        },
+        {
+          "id": "d",
+          "text": "f(x) ≤ 3 sur un intervalle ouvert contenant 5",
+          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un maximum local compare f(3) aux seules valeurs voisines : il existe un intervalle ouvert contenant 3 sur lequel f(x) ≤ f(3) = 5 ✓. Plus loin, f peut dépasser 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "g est dérivable sur [−4, +∞[. Son tableau de variation : g(−4) = 3, puis g monte jusqu'à g(−1) = 6, descend jusqu'à g(2) = −2, puis monte vers +∞. La monotonie est stricte sur chacun de ces trois intervalles. Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "g admet en −1 un maximum local égal à 6"
+        },
+        {
+          "id": "b",
+          "text": "g′(x) ≤ 0 pour tout x de [−1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "−2 est le minimum de g sur [−4, +∞["
+        },
+        {
+          "id": "d",
+          "text": "6 est le maximum de g sur [−4, +∞["
+        },
+        {
+          "id": "e",
+          "text": "L'équation g(x) = 0 a exactement deux solutions"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "g passe de la montée à la descente en −1 : maximum local 6, mais g dépasse 6 ensuite car elle tend vers +∞. g descend sur [−1, 2], donc g′ ≤ 0. La plus petite valeur prise est −2. La valeur 0 est atteinte une fois sur [−1, 2] et une fois après 2.",
+      "difficulty": 2
+    }
+  ]
+}

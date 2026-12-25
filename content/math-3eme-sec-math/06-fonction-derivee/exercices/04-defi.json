@@ -1,0 +1,122 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le stratège des variations",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé, un rectangle a deux sommets sur l'axe des abscisses et les deux autres sur la parabole y = 12 − x², au-dessus de cet axe. L'axe des ordonnées est un axe de symétrie du rectangle. Quelle est l'aire maximale d'un tel rectangle ?",
+      "answerKey": {
+        "value": 32
+      },
+      "explanation": "Avec un sommet d'abscisse x dans ]0, √12[, l'aire est A(x) = 2x(12 − x²) = 24x − 2x³. A′(x) = 24 − 6x² passe de + à − en 2. L'aire maximale est A(2) = 32 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit g(x) = (1 + x)/(1 − x), définie pour x ≠ 1. On note g⁽³⁾ la dérivée de g″, elle-même dérivée de g′. Calcule g⁽³⁾(0).",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "On écrit g(x) = −1 + 2/(1 − x). La règle sur 1/uᵏ, avec u = 1 − x et u′ = −1, donne g′ = 2/(1 − x)², g″ = 4/(1 − x)³ et g⁽³⁾ = 12/(1 − x)⁴. Donc g⁽³⁾(0) = 12 ✓. L'erreur classique est d'oublier u′ = −1 et d'alterner les signes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine est sur la rive d'une rivière rectiligne large de 600 m. Le point H, face à l'usine sur l'autre rive, est à 2000 m d'une centrale située sur cette autre rive. Un câble va de l'usine à un point P de [HC] sous l'eau (5 D le mètre), puis de P à la centrale C sur la rive (3 D le mètre). Quel est le coût minimal, en dinars ?",
+      "answerKey": {
+        "value": 8400
+      },
+      "explanation": "Avec x = HP, C(x) = 5√(x² + 600²) + 3(2000 − x) sur [0, 2000]. C′(x) = 5x/√(x² + 600²) − 3 s'annule quand 25x² = 9(x² + 600²), soit x = 450, et passe de − à +. Le coût vaut C(450) = 5 × 750 + 3 × 1550 = 8400 D ✓. L'erreur classique est d'aller tout droit vers C ou vers H sans dériver.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x²/(x − 1), définie pour x ≠ 1. Pour quels réels m l'équation f(x) = m n'a-t-elle aucune solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ∈ ]0, 4["
+        },
+        {
+          "id": "b",
+          "text": "m ∈ ]−∞, 4[",
+          "misconceptionTag": "math.ana.extremum-local-pris-pour-absolu"
+        },
+        {
+          "id": "c",
+          "text": "m ∈ ]0, 2[",
+          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+        },
+        {
+          "id": "d",
+          "text": "m ∈ [0, 4]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = x(x − 2)/(x − 1)². Sur ]−∞, 1[, f monte de −∞ à f(0) = 0 puis descend vers −∞. Sur ]1, +∞[, elle descend de +∞ à f(2) = 4 puis remonte. Les valeurs de ]0, 4[ ne sont jamais prises ✓. L'erreur classique est de prendre le minimum local 4 pour un minimum sur tout l'ensemble.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour un réel m, on pose fₘ(x) = x³ − 3mx + 2 sur ℝ. On admet que la monotonie de fₘ est stricte entre les zéros de sa dérivée. Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si m ≤ 0, fₘ est croissante sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "Si m = 0, fₘ admet un extremum local en 0"
+        },
+        {
+          "id": "c",
+          "text": "Si m = 1, le minimum local de fₘ vaut 0"
+        },
+        {
+          "id": "d",
+          "text": "Si m > 0, fₘ(x) = 0 a toujours trois solutions"
+        },
+        {
+          "id": "e",
+          "text": "Si m = 4, fₘ(x) = 0 a trois solutions"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "fₘ′(x) = 3(x² − m). Si m ≤ 0, elle est positive ou nulle ; pour m = 0 elle ne change pas de signe. Si m = 1, le minimum local est f(1) = 0 : l'équation n'a alors que deux solutions. Si m = 4, le maximum local vaut 18 et le minimum local −14 : trois solutions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé. Une droite de coefficient directeur α < 0 passe par M(1 ; 2). Elle coupe l'axe des abscisses en A et l'axe des ordonnées en B. Quelle est l'aire minimale du triangle OAB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/2, atteinte pour α = −1"
+        },
+        {
+          "id": "b",
+          "text": "4, atteinte pour α = −2"
+        },
+        {
+          "id": "c",
+          "text": "2, atteinte pour α = −2"
+        },
+        {
+          "id": "d",
+          "text": "8, atteinte pour α = −2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite a pour équation y = α(x − 1) + 2. D'où A(1 − 2/α ; 0) et B(0 ; 2 − α). L'aire vaut S(α) = (4 − α − 4/α)/2. S′(α) = (−1 + 4/α²)/2 s'annule en −2 sur ]−∞, 0[ et passe de − à +. S(−2) = 4 ✓. L'erreur classique est d'oublier le facteur 1/2 de l'aire.",
+      "difficulty": 3
+    }
+  ]
+}
