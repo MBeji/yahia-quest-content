@@ -161,7 +161,7 @@ Le document ne donne pas les unités : on compare les deux nappes, colonne par c
 ::: exemple Analyser, interpréter, conclure
 
 1. Analyser : près du site, le pH est 3,4 au lieu de 6,5 à 9, et les teneurs en fluor, phosphate, mercure, fer et zinc sont plus élevées.
-2. Comparer les écarts : le fluor passe de 5 à 87,25, soit environ 17 fois plus ; le mercure de 0,001 à 0,0022, soit 2,2 fois plus.
+2. Comparer les rapports : le fluor passe de 5 à 87,25, soit environ 17 fois plus ; le mercure de 0,001 à 0,0022, soit 2,2 fois plus.
 3. Interpréter : un pH de 3,4 est acide ; la nappe éloignée sert de témoin.
 4. Conclure : les éléments du dépôt passent dans la nappe voisine et la polluent.
 
