@@ -84,11 +84,11 @@ Translate the difficult words, find the image, then write the lesson in one plai
 :::
 
 ::: verifie
-A friend says, "I will tell only my four best friends." Which of the three proverbs would you answer with?
+Rim says, "Today I decide who knows my plan. Once I tell you, I no longer decide." Which of the three proverbs says the same thing?
 
 ---
 
-The third: **Three may keep a secret, if two of them are dead.** With four listeners, the secret will probably not stay hidden.
+The second: **Thy secret is thy prisoner, if thou let it go, thou art a prisoner to it.** Rim controls her secret only while she keeps it.
 :::
 
 ::: retenir
