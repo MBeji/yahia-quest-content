@@ -119,3 +119,30 @@ Défi Q3, Q4 et Q6 adaptent les exercices 13, 5 et 15 du manuel avec d'autres do
 - **Regarde chaque figure rendue** : une étiquette d'axe avec halo blanc efface la courbe qu'elle touche (m5). Déplace-la de l'autre côté.
 - **À reprendre tel quel** : 8 notions au même patron, situation d'accroche courte, options de longueurs voisines, 14 questions sur 30 hors QCM,
   explications qui nomment l'erreur.
+
+## Contre-vérification
+
+Portée : points corrigés et questions réécrites seulement. **Verdict : CONFORME, chapitre 01 livrable** ; m9 reste ouvert, dans le chapitre 02.
+
+| Point | Verdict |
+| ----- | ------- |
+| M1, quiz Q5 | Corrigé : clé d juste, à égalité de longueur avec c |
+| M2, boss Q1 | Corrigé : −3 |
+| M3, boss Q2 | Corrigé : clé a juste, à égalité de longueur avec b |
+| M4, boss Q3 | Corrigé : 20 |
+| M5, révision Q3 | Corrigé : clé b, seule somme de deux fonctions de même sens |
+| M6, pratique Q2 | Corrigé : clé c, étiquettes justes sur a, b et d |
+| M7, pratique Q3 | Corrigé : étiquette fausse retirée |
+| M8, cours, exemple des bornes, étape 5 | Corrigé : la déduction est juste |
+| m1, m2, définitions du cours | Corrigés |
+| m3, boss Q5 ; m4, révision Q6 | Corrigés : aucune clé du chapitre n'est la plus longue |
+| m5, étiquettes des figures | Corrigé par l'auteur, sauf un reste sur révision Q6 : le « 2 » de l'axe des y touchait la courbe. **Déplacé à droite de l'axe par l'auditeur**, rendu regardé |
+| m6, défi Q3 | Corrigé : N et P sont dits sur le demi-cercle |
+| m7, m8, révision Q4 (neuve, avec figure) | Corrigés : voir ci-dessous |
+| m9, chapitre 02, pratique Q4 | **Ouvert** : la question est inchangée ; à corriger dans le chapitre 02 |
+
+**Révision Q4** (nombre de solutions de |f(x)| = x/2 + 2 sur [−4, 4]) : résolue à l'aveugle, puis en fractions exactes. Solutions −14/5, −2, −2/5
+et 2, soit **4**, comme la clé. En x = 2, la courbe de |f| touche la droite par un sommet : la figure le permet, car f(2) = −3 est gradué et
+g(2) = 3 tombe sur un nœud du quadrillage. Figure juste et lisible, clé non révélée. La question couvre la résolution graphique (m8).
+
+Gates relancés après la retouche : `content:check` et `content:figures:check` verts, `content:qa:strict` sans ligne sur ce chapitre.
