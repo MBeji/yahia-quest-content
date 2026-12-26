@@ -1,0 +1,141 @@
+{
+  "title": "Test de compréhension ⭐ : Les prévisions des ventes",
+  "questions": [
+    {
+      "prompt": "Nous sommes le 1er mars de l'année N chez un marchand de vélos. Quelle note de son carnet est une prévision des ventes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous avons vendu 90 vélos pendant tout le mois de février",
+          "misconceptionTag": "gestion.commercial.prevision-confondue-constat"
+        },
+        {
+          "id": "b",
+          "text": "Nous gardons 40 vélos au dépôt depuis ce matin"
+        },
+        {
+          "id": "c",
+          "text": "Nous pensons vendre 130 vélos au mois d'avril"
+        },
+        {
+          "id": "d",
+          "text": "Nous avons reçu 60 vélos de notre fournisseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une prévision anticipe des ventes à venir : celles d'avril. Les autres notes décrivent des ventes passées, un stock et une réception.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Nous sommes le 3 mars de l'année N. Une entreprise de peinture établit quatre prévisions. Laquelle est à moyen terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pots à livrer entre le 4 et le 9 mars N"
+        },
+        {
+          "id": "b",
+          "text": "Les pots à vendre d'avril à juin de l'année N",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Les pots à vendre pendant toute l'année N+1"
+        },
+        {
+          "id": "d",
+          "text": "Les pots à vendre de l'année N+1 à l'année N+5",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le moyen terme couvre l'année qui suit, parfois les deux prochaines : ici N+1. Quelques jours relèvent de l'immédiat, quelques mois du court terme, cinq ans du long terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fabrique de sandales regroupe les prévisions de ses vendeurs. L'un annonce 900 paires, alors que sa région n'en a jamais acheté plus de 300 par an et que rien n'y a changé. Que faire de ce chiffre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le garder, car ce vendeur connaît bien ses clients",
+          "misconceptionTag": "gestion.commercial.prevision-sans-ajustement"
+        },
+        {
+          "id": "b",
+          "text": "Le vérifier avec ce vendeur, puis le corriger"
+        },
+        {
+          "id": "c",
+          "text": "Le supprimer, avec les ventes de toute sa région"
+        },
+        {
+          "id": "d",
+          "text": "Le doubler, pour couvrir les commandes imprévues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les données des vendeurs sont regroupées puis ajustées : un chiffre très éloigné des habitudes est vérifié et corrigé. Retirer la région ferait disparaître de vraies ventes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fabricant de parasols veut prévoir l'été prochain. Laquelle de ces actions relève d'une technique tournée vers le futur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relever ses factures des trois derniers étés"
+        },
+        {
+          "id": "b",
+          "text": "Compter les parasols rapportés l'été dernier"
+        },
+        {
+          "id": "c",
+          "text": "Lire les statistiques de la branche de l'an passé"
+        },
+        {
+          "id": "d",
+          "text": "Demander aux hôtels leurs achats prévus"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Demander ce que les clients comptent commander donne une estimation de l'avenir. Les factures, les statistiques de l'an passé et les retours décrivent des faits passés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une prévision annonce pour juin : 400 matelas à Bizerte, 600 à Gabès et 500 à Gafsa. Comment est-elle présentée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En quantité, détaillée par région"
+        },
+        {
+          "id": "b",
+          "text": "En valeur, détaillée par région",
+          "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
+        },
+        {
+          "id": "c",
+          "text": "En quantité, détaillée par produit"
+        },
+        {
+          "id": "d",
+          "text": "En valeur, détaillée par produit",
+          "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Des nombres de matelas sont des quantités, sans dinars. Le détail suit trois villes : il est géographique. Il n'y a qu'un produit.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détaillant achète une lampe 32 D HT. Il veut une marge commerciale égale à 20 % du prix de vente HT. Quel prix de vente HT prévoit-il, en D ?",
+      "answerKey": {
+        "value": 40,
+        "unit": "D"
+      },
+      "explanation": "Le coût d'achat représente 100 % − 20 % = 80 % du prix de vente. Prix = 32 ÷ 0,80 = 40 D. Vérification : marge 8 D, soit 8 ÷ 40 = 20 %.",
+      "difficulty": 2
+    }
+  ]
+}

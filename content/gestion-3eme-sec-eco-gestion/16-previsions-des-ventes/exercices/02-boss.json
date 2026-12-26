@@ -1,0 +1,86 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le prévisionniste",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un fleuriste a vendu 10 000 D en mars et prévoit 20 % de croissance d'un mois à l'autre jusqu'en juin. Un stagiaire calcule juin en ajoutant à mars trois fois 20 % de mars. De combien de dinars sa prévision de juin est-elle trop faible ?",
+      "answerKey": {
+        "value": 1280,
+        "unit": "D"
+      },
+      "explanation": "Avril : 12 000 D ; mai : 14 400 D ; juin : 17 280 D. Le stagiaire trouve 10 000 + 3 × 2 000 = 16 000 D. Écart : 17 280 − 16 000 = 1 280 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier a vendu 200 000 D en N-1, puis 4 % de plus en N. Pour N+1, il vise 30 % de plus qu'en N-1. Quel taux d'accroissement doit-il réaliser de N à N+1, en % ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "%"
+      },
+      "explanation": "N : 200 000 × 1,04 = 208 000 D. Objectif N+1 : 200 000 × 1,30 = 260 000 D. Taux : (260 000 − 208 000) ÷ 208 000 × 100 = 25 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. Elle prévoit d'augmenter sa part de 25 % (hausse relative, et non en points), sur un marché qui atteindra 3 600 000 D. Quel chiffre d'affaires prévoit-elle, en D ?",
+      "answerKey": {
+        "value": 360000,
+        "unit": "D"
+      },
+      "explanation": "Nouvelle part : 8 % × 1,25 = 10 %. Chiffre d'affaires : 3 600 000 × 10 % = 360 000 D. Le marché actuel de 3 000 000 D ne sert pas au calcul demandé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine de jus prévoit N+1 à partir des cartons vendus en N par ses représentants :\n• Lotfi : 2 000 cartons, prévu +10 %\n• Sonia : 3 000 cartons, prévu +5 %\n• Karim : 1 000 cartons, prévu −20 %\nChaque carton se vendra 15 D HT. Quel est le chiffre d'affaires HT prévu pour N+1, en D ?",
+      "answerKey": {
+        "value": 92250,
+        "unit": "D"
+      },
+      "explanation": "Lotfi : 2 200 cartons ; Sonia : 3 150 ; Karim : 800. Total : 6 150 cartons. Valeur : 6 150 × 15 = 92 250 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une savonnerie compare ses ventes HT :\n• N-1 : savon dur 60 000 D, savon liquide 40 000 D\n• N : savon dur 66 000 D, savon liquide 84 000 D\nQuelle conclusion est exacte pour le savon dur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses ventes baissent et sa part des ventes baisse",
+          "misconceptionTag": "gestion.commercial.part-montant-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Ses ventes montent mais sa part des ventes baisse"
+        },
+        {
+          "id": "c",
+          "text": "Ses ventes montent et sa part des ventes monte",
+          "misconceptionTag": "gestion.commercial.part-montant-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Ses ventes baissent mais sa part des ventes monte"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ventes : de 60 000 à 66 000 D, en hausse. Part : 60 000 ÷ 100 000 = 60 %, puis 66 000 ÷ 150 000 = 44 %. Le total monte plus vite que le savon dur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin d'électroménager a vendu 180 000 D HT en N et prévoit 10 % de plus en N+1. Sa marge commerciale représente 25 % du prix de vente HT. Quelle marge commerciale prévoit-il pour N+1, en D ?",
+      "answerKey": {
+        "value": 49500,
+        "unit": "D"
+      },
+      "explanation": "Chiffre d'affaires N+1 : 180 000 × 1,10 = 198 000 D. Marge : 198 000 × 25 % = 49 500 D.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -88,12 +88,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans une entreprise, une erreur de saisie indique dans la gamme 2 h par pièce en fraisage au lieu de 0,2 h. Une commande de 150 pièces est planifiée avec cette gamme. De combien d'heures la charge du fraisage est-elle surestimée ?",
+      "prompt": "Dans une entreprise, une erreur de saisie indique dans la gamme au poste de perçage 1,2 h par pièce au lieu de 0,2 h. Une commande de 150 pièces est planifiée avec cette gamme. De combien d'heures la charge du perçage est-elle surestimée ?",
       "answerKey": {
-        "value": 270,
+        "value": 150,
         "unit": "h"
       },
-      "explanation": "Temps alloué affiché : 150 × 2 = 300 h. Temps alloué correct : 150 × 0,2 = 30 h. Surestimation : 270 h, qui fait croire à une surcharge du poste.",
+      "explanation": "Temps alloué affiché : 150 × 1,2 = 180 h. Temps alloué correct : 150 × 0,2 = 30 h. Surestimation : 150 h, qui fait croire à une surcharge du poste.",
       "difficulty": 2
     },
     {
@@ -122,37 +122,36 @@
     },
     {
       "type": "multi",
-      "prompt": "Charges d'un article vendu 6,500 D HTVA :\n• matières consommées : 3,000 D\n• main-d'œuvre directe : 1,500 D\n• autres charges de production : 0,700 D\n• emballage : 0,300 D (compté après la production)\n• transport au client : 0,500 D\nCoche toutes les affirmations exactes.",
+      "prompt": "Une entreprise compte l'emballage après la production. Elle étudie cinq changements, un à la fois. Coche ceux qui diminuent le coût de revient d'un article sans changer son coût de production.",
       "options": [
         {
           "id": "a",
-          "text": "Le coût de production est de 6,000 D"
+          "text": "Un transporteur moins cher pour livrer les clients"
         },
         {
           "id": "b",
-          "text": "Le coût de revient est de 6,000 D"
+          "text": "Une matière première achetée à un prix plus bas"
         },
         {
           "id": "c",
-          "text": "Le résultat unitaire est de 1,300 D"
+          "text": "Un prix de vente HTVA augmenté de 0,500 D"
         },
         {
           "id": "d",
-          "text": "Le coût de production est de 5,200 D"
+          "text": "Un temps de travail plus court pour les ouvriers"
         },
         {
           "id": "e",
-          "text": "Un transport plus cher de 0,600 D rendrait le résultat négatif"
+          "text": "Un carton d'emballage plus simple et moins cher"
         }
       ],
       "answerKey": {
         "correct": [
-          "b",
-          "d",
+          "a",
           "e"
         ]
       },
-      "explanation": "Production : 3,000 + 1,500 + 0,700 = 5,200 D. Revient : 5,200 + 0,300 + 0,500 = 6,000 D. Résultat : 0,500 D. Avec 0,600 D de transport en plus, il devient − 0,100 D.",
+      "explanation": "Le transport au client et l'emballage s'ajoutent après la production : ils ne touchent que le coût de revient. La matière et le travail des ouvriers changent les deux coûts. Le prix de vente change le résultat, pas les coûts.",
       "difficulty": 2
     }
   ]

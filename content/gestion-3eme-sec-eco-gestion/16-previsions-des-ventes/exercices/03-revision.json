@@ -1,0 +1,133 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Prévisions en situation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Trois vendeurs annoncent des ventes de radiateurs : 1 200, 800 et 500. Le deuxième a gardé dans ses 800 une commande de 100 qui vient d'être annulée. Les spécialistes prévoient ensuite 10 % de ventes en moins à cause d'une hausse du prix. Quelle prévision retiennent-ils, en radiateurs ?",
+      "answerKey": {
+        "value": 2160,
+        "unit": "radiateurs"
+      },
+      "explanation": "Ajustement : 800 − 100 = 700. Regroupement : 1 200 + 700 + 500 = 2 400. Étude des spécialistes : 2 400 × 0,90 = 2 160 radiateurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les ventes d'une parfumerie sont passées de 400 000 D en N-1 à 440 000 D en N. Elle prévoit de garder en N+1 le même taux d'accroissement. Quel chiffre d'affaires prévoit-elle pour N+1, en D ?",
+      "answerKey": {
+        "value": 484000,
+        "unit": "D"
+      },
+      "explanation": "Taux de N : (440 000 − 400 000) ÷ 400 000 = 10 %. Prévision : 440 000 × 1,10 = 484 000 D. Ajouter encore 40 000 D donnerait un taux plus faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fabricant de cartables prévoit la rentrée à partir de ses seules ventes de l'an passé. Quelle décision réduit le mieux l'aléa de sa prévision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer les factures par l'avis d'un seul vendeur",
+          "misconceptionTag": "gestion.commercial.indicateur-unique"
+        },
+        {
+          "id": "b",
+          "text": "Reprendre les mêmes factures sur une période bien plus longue",
+          "misconceptionTag": "gestion.commercial.indicateur-unique"
+        },
+        {
+          "id": "c",
+          "text": "Refaire le même calcul avec une seconde personne"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter l'avis des libraires et les effectifs des écoles"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Croiser plusieurs indicateurs réduit l'aléa : avis des libraires et effectifs s'ajoutent aux ventes passées. Les autres choix gardent une seule source.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Prévision de vente, en quantités, d'un menuisier :\n• Amine : 100 chaises et 40 tables\n• Rania : 80 chaises et 60 tables\nUne chaise se vendra 30 D et une table 90 D. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les chaises apportent plus de dinars que les tables"
+        },
+        {
+          "id": "b",
+          "text": "Amine et Rania ont le même nombre d'articles prévu"
+        },
+        {
+          "id": "c",
+          "text": "Rania a le plus grand montant de ventes prévu"
+        },
+        {
+          "id": "d",
+          "text": "On prévoit plus de tables que de chaises"
+        },
+        {
+          "id": "e",
+          "text": "Le chiffre d'affaires total prévu est de 14 400 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Quantités : 140 pour chacun. Montants : Amine 6 600 D, Rania 7 800 D, total 14 400 D. Chaises : 180 × 30 = 5 400 D ; tables : 100 × 90 = 9 000 D. Il y a moins de tables que de chaises.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détaillant prévoit de vendre 120 radios. Il les achète 40 D HT pièce et sa marge commerciale représente 30 % du coût d'achat. Quelle marge commerciale totale prévoit-il, en D ?",
+      "answerKey": {
+        "value": 1440,
+        "unit": "D"
+      },
+      "explanation": "Marge par radio : 40 × 30 % = 12 D. Marge totale : 12 × 120 = 1 440 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une société connaît ses ventes HT et sa part du marché national pour quatre articles. Range les articles du marché national le plus grand au plus petit, en dinars.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poêle : ventes 120 000 D, part de marché 12 %"
+        },
+        {
+          "id": "b",
+          "text": "Marmite : ventes 90 000 D, part de marché 5 %"
+        },
+        {
+          "id": "c",
+          "text": "Plateau : ventes 200 000 D, part de marché 25 %"
+        },
+        {
+          "id": "d",
+          "text": "Théière : ventes 60 000 D, part de marché 4 %"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Marché = ventes ÷ part. Marmite : 1 800 000 D ; théière : 1 500 000 D ; poêle : 1 000 000 D ; plateau : 800 000 D. Les plus grosses ventes de la société ne désignent pas le plus grand marché.",
+      "difficulty": 2
+    }
+  ]
+}

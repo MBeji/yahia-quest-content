@@ -101,7 +101,7 @@ On écrit « la chemise est très résistante, donc elle est de qualité ». Cel
 :::
 
 ::: verifie
-Un atelier contrôle le tissu à sa réception, avant toute coupe. Ce contrôle a-t-il lieu avant ou après la fabrication ?
+Un atelier contrôle le tissu à sa réception. Ce contrôle a-t-il lieu avant, pendant ou après la fabrication ?
 
 ---
 
@@ -213,7 +213,7 @@ Non : l'essai détruit la bouteille. Il ne resterait rien à vendre, elle contr�
 :::
 
 ::: retenir
-Peu d'unités et essai non destructif : le 100 % est possible. Grande série ou essai destructif : on échantillonne.
+Essai destructif : on échantillonne presque toujours. Essai non destructif : le 100 % est possible, surtout si la production est limitée ; en grande série, on échantillonne souvent pour gagner du temps.
 :::
 
 ## ⏱️ Le contrôle des délais
@@ -226,7 +226,7 @@ Le **contrôle des délais** vise à éviter tout retard dans le déroulement de
 
 - Un **temps standard** est le temps normalement nécessaire à une tâche. Il se fixe en mesurant correctement les temps et les vitesses de production : c'est une **norme**.
 - Le **temps opératoire** est ici le temps d'une opération sur une pièce. Le **temps alloué** est le temps accordé à une quantité : temps d'une pièce × nombre de pièces.
-- La **gamme de fabrication** est la liste ordonnée des opérations, avec leurs temps.
+- La **gamme de fabrication** indique notamment les opérations, dans l'ordre, avec leurs temps.
 
 :::
 
@@ -234,7 +234,7 @@ Le contrôle peut se faire à tous les niveaux : approvisionnement, lancement, f
 
 Une erreur dans la gamme peut créer une **surcharge** (plus de travail prévu que le poste ne peut en faire) ou un **sur-stockage** (des produits fabriqués trop tôt).
 
-Dans ce chapitre : **écart = réel − prévu**. Pour un temps, un écart positif est **défavorable** (plus long que prévu) et un écart négatif est **favorable**.
+Dans ce chapitre : **écart = réel − prévu**. Pour un temps, un écart positif est **défavorable** (plus long que prévu) et un écart négatif est **favorable**. Pour une quantité produite, le sens s'inverse : avoir fabriqué moins que prévu donne un écart négatif, défavorable.
 
 ::: exemple Le rabotage des fenêtres
 Temps standard : 0,5 h par cadre. Quantité : 80 cadres. Temps réel : 46 h.
@@ -333,7 +333,7 @@ Un **défaut de fabrication** rend le produit non conforme. Ses conséquences po
 
 Chaque défaut a un coût. On l'évalue en suivant le chemin du produit défectueux dans l'entreprise. Un **catalogue des défauts** (leur liste) permet de relever les quantités, puis de les classer par atelier et par origine (matière première, main-d'œuvre). On voit alors où agir. Plus un défaut est vu tard, plus la pièce a déjà reçu de travail et de matière.
 
-La façon de contrôler évolue. D'abord, des contrôleurs vérifient **en bout de chaîne** et envoient les pièces à la retouche. Ensuite, les opérateurs sont responsabilisés : avec un contrôleur, ils surveillent **chaque tronçon** et retouchent sur place. Enfin, ils pratiquent l'**autocontrôle** : ils notent les malfaçons sur une **fiche de contrôle** et, en **cercle de qualité** (un groupe d'opérateurs qui étudie la qualité), tiennent des statistiques de défauts. « La qualité se fabrique, elle ne se contrôle pas » : mieux vaut éviter le défaut que le découvrir.
+La façon de contrôler évolue. D'abord, des contrôleurs vérifient **en bout de chaîne** et envoient les pièces à la retouche. Ensuite, les opérateurs sont responsabilisés : avec un contrôleur, ils surveillent **chaque tronçon** et retouchent sur place. Enfin, ils pratiquent l'**autocontrôle** : ils notent les malfaçons sur une **fiche de contrôle** et, en **cercle de qualité** (au sens usuel, un petit groupe d'opérateurs qui se réunit régulièrement pour étudier les problèmes de qualité et proposer des solutions), tiennent des statistiques de défauts. « La qualité se fabrique, elle ne se contrôle pas » : mieux vaut éviter le défaut que le découvrir.
 
 ::: exemple La semaine de la poterie
 
@@ -374,7 +374,7 @@ Dans les calculs par unité de ce chapitre :
 
 :::
 
-Ici, l'emballage est compté après la production ; un énoncé doit dire où le ranger.
+Dans le chapitre sur les processus, on réunissait toutes les dépenses, emballage et publicité compris, pour comparer des quantités. Ici, on sépare : l'emballage et la distribution s'ajoutent **après** la production. Selon l'entreprise, l'emballage peut être rangé autrement : l'énoncé le précise.
 
 ::: exemple La bouteille de Ksouri
 Matières 0,700 D ; main-d'œuvre directe 0,200 D ; autres charges de production 0,300 D ; conditionnement 0,150 D ; distribution 0,250 D. Vente : 10 000 bouteilles.

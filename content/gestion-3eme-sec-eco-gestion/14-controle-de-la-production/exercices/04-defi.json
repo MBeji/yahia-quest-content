@@ -52,7 +52,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une entreprise vend un article 10 D HTVA.\n• Unité 1 : coût de revient 8,200 D ; elle vendrait 39 000 articles\n• Unité 2 : coût de production 6,800 D et charges de distribution 0,600 D par article\nQuelle quantité minimale l'unité 2 doit-elle vendre pour obtenir un résultat global au moins égal à celui de l'unité 1 ?",
+      "prompt": "Une entreprise vend un article 10 D HTVA.\n• Unité 1 : coût de revient 8,200 D ; elle vendrait 39 000 articles\n• Unité 2 : coût de production 6,800 D et charges de distribution 0,600 D par article, sans autre charge\nQuelle quantité minimale l'unité 2 doit-elle vendre pour obtenir un résultat global au moins égal à celui de l'unité 1 ?",
       "answerKey": {
         "value": 27000,
         "unit": "articles"
@@ -62,62 +62,62 @@
     },
     {
       "type": "matching",
-      "prompt": "Quatre commandes ont chacune un problème. Associe chaque dossier à la correction qui vise sa cause.",
+      "prompt": "Pour chacune de quatre commandes, on avait prévu 100 m de tissu à 10 D le mètre et 50 h de travail à 6 D l'heure. Un seul élément a changé dans chaque commande. Associe chaque relevé à la cause possible.",
       "options": [
         {
           "id": "l1",
-          "text": "Cuir prévu : 500 m² à 30 D. Payé : 500 m² à 34 D"
+          "text": "Tissu : 1 120 D pour 100 m"
         },
         {
           "id": "l2",
-          "text": "Cuir prévu : 500 m² à 30 D. Payé : 580 m² à 30 D"
+          "text": "Tissu : 1 120 D pour 112 m"
         },
         {
           "id": "l3",
-          "text": "Couture : 200 h prévues, 238 h réelles, ouvriers nouveaux"
+          "text": "Travail : 336 D pour 56 h"
         },
         {
           "id": "l4",
-          "text": "Cuir et heures conformes, mais machine arrêtée trois jours"
+          "text": "Travail : 336 D pour 50 h"
         },
         {
           "id": "r1",
-          "text": "Revoir la découpe pour réduire les chutes"
+          "text": "Des heures payées à un taux majoré"
         },
         {
           "id": "r2",
-          "text": "Organiser un entretien régulier des machines"
+          "text": "Des chutes trop nombreuses à la coupe"
         },
         {
           "id": "r3",
-          "text": "Renégocier le prix ou changer de fournisseur"
+          "text": "Des couseuses ralenties par des pannes"
         },
         {
           "id": "r4",
-          "text": "Former les ouvriers à la méthode de travail"
+          "text": "Un fournisseur plus cher"
         }
       ],
       "answerKey": {
         "pairs": [
           [
             "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r1"
-          ],
-          [
-            "l3",
             "r4"
           ],
           [
-            "l4",
+            "l2",
             "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
           ]
         ]
       },
-      "explanation": "Dossier 1 : seul le prix a changé. Dossier 2 : seule la quantité consommée. Dossier 3 : le temps réel dépasse le temps standard avec des débutants. Dossier 4 : la panne fait perdre de la capacité.",
+      "explanation": "Les montants sont égaux deux à deux : il faut regarder la quantité. 100 m et 50 h sont conformes : c'est le prix du mètre (11,200 D) ou de l'heure (6,720 D) qui a monté. 112 m et 56 h dépassent la prévision, aux prix prévus.",
       "difficulty": 3
     },
     {

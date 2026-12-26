@@ -1,0 +1,110 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : La cellule des prévisions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une société vend en N 4 000 balais à 12 D et 1 500 seaux à 40 D. Pour N+1, elle prévoit 20 % de balais en plus au même prix, et autant de seaux à un prix supérieur de 5 %. Quelle part du chiffre d'affaires prévu viendra des seaux, en % arrondi au centième ?",
+      "answerKey": {
+        "value": 52.24,
+        "unit": "%",
+        "tolerance": 0.005
+      },
+      "explanation": "Balais : 4 800 × 12 = 57 600 D. Seaux : 1 500 × 42 = 63 000 D. Total : 120 600 D. Part : 63 000 ÷ 120 600 × 100 = 52,24 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une société avait prévu : produit P 250 000 D, Q 150 000 D, R 100 000 D. Le chiffre d'affaires total réalisé est bien celui prévu, avec ces parts réelles : P 40 %, Q 30 %, R 30 %. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "P a reculé de 10 % par rapport à sa prévision"
+        },
+        {
+          "id": "b",
+          "text": "R a dépassé sa prévision de 50 %"
+        },
+        {
+          "id": "c",
+          "text": "Chaque produit est conforme, puisque le total est atteint"
+        },
+        {
+          "id": "d",
+          "text": "Q a vendu plus que prévu"
+        },
+        {
+          "id": "e",
+          "text": "Il manque 50 000 D aux ventes prévues de P"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Total : 500 000 D. Réel : P 200 000, Q 150 000, R 150 000 D. R : +50 000 sur 100 000, soit 50 %. P : −50 000 D sur 250 000, soit 20 % de recul. Q est conforme.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boutique a vendu 264 000 D en N. Ses ventes avaient augmenté de 20 % de N-2 à N-1, puis de 10 % de N-1 à N. Quel était son chiffre d'affaires en N-2, en D ?",
+      "answerKey": {
+        "value": 200000,
+        "unit": "D"
+      },
+      "explanation": "N-1 : 264 000 ÷ 1,10 = 240 000 D. N-2 : 240 000 ÷ 1,20 = 200 000 D. Retirer 30 % de 264 000 D serait faux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise est passée de 400 000 D de ventes en N-1 à 460 000 D en N. Les ventes de sa branche, elle comprise, sont passées de 2 000 000 D à 2 200 000 D. Si chacune garde son taux d'accroissement, quelle sera la part de marché de l'entreprise en N+1, en % arrondi au centième ?",
+      "answerKey": {
+        "value": 21.86,
+        "unit": "%",
+        "tolerance": 0.005
+      },
+      "explanation": "Entreprise : taux 15 %, soit 529 000 D en N+1. Branche : taux 10 %, soit 2 420 000 D. Part : 529 000 ÷ 2 420 000 × 100 = 21,86 %.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour le budget de N+1, une laiterie interroge ses représentants, additionne leurs chiffres et corrige les erreurs. Le directeur ajoute ensuite 5 % « comme d'habitude ». Or un concurrent lance un nouveau yaourt et une forte publicité. Que manque-t-il à la démarche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La consultation des représentants sur leurs clients"
+        },
+        {
+          "id": "b",
+          "text": "Le regroupement des chiffres remis par le terrain"
+        },
+        {
+          "id": "c",
+          "text": "La programmation des livraisons de la semaine"
+        },
+        {
+          "id": "d",
+          "text": "L'étude de l'environnement par des spécialistes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux premières étapes sont faites. Il manque l'étude par un groupe de spécialistes, qui examine les changements autour de l'entreprise. Un ajout automatique ne les analyse pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un horloger vend en N 500 montres à 80 D, avec une marge commerciale de 25 % du prix de vente. Pour N+1, il prévoit un prix inférieur de 5 %, le même coût d'achat et 20 % de montres en plus. De quel pourcentage sa marge commerciale totale variera-t-elle ? Mets un signe moins si elle baisse.",
+      "answerKey": {
+        "value": -4,
+        "unit": "%"
+      },
+      "explanation": "N : marge 20 D par montre, coût d'achat 60 D, total 10 000 D. N+1 : prix 76 D, marge 16 D, 600 montres, total 9 600 D. Variation : −400 ÷ 10 000 = −4 %, alors que le chiffre d'affaires monte.",
+      "difficulty": 3
+    }
+  ]
+}
