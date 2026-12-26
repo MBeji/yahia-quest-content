@@ -1,0 +1,162 @@
+{
+  "title": "⭐⭐⭐ Boss : Le maître des trajectoires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "En repère orthonormé, A(7, 1, 6) et M(1 + t, 1 − 2t, 2t) parcourt une droite D quand t décrit ℝ. Pour quelle valeur de t la longueur AM est-elle la plus petite ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Le minimum est atteint quand AM⃗ est orthogonal au vecteur directeur (1, −2, 2). Avec AM⃗(t − 6, −2t, 2t − 6), on obtient (t − 6) + 4t + 2(2t − 6) = 9t − 18 = 0, donc t = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En repère orthonormé direct, D : x = 1 + s ; y = 2 + s ; z = 0 et Δ : x = 4 ; y = 1 + t ; z = 2 + t, avec s et t réels. Quelle est la distance entre D et Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√3"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.esp.distance-au-plan-sans-norme"
+        },
+        {
+          "id": "c",
+          "text": "√14"
+        },
+        {
+          "id": "d",
+          "text": "3√2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La perpendiculaire commune a pour direction (1, 1, 0) ∧ (0, 1, 1) = (1, −1, 1). Le plan contenant D et de normale (1, −1, 1) a pour équation x − y + z + 1 = 0. La distance de (4, 1, 2), point de Δ, à ce plan vaut 6/√3 = 2√3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En repère orthonormé, P a pour équation 2x − 2y + z − 1 = 0 et A(5, −3, 3). A' est le symétrique de A par rapport à P : le projeté orthogonal de A sur P est le milieu de [AA']. Quelle est l'abscisse de A' ?",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "La perpendiculaire à P passant par A est x = 5 + 2t ; y = −3 − 2t ; z = 3 + t. En substituant, 18 + 9t = 0, donc t = −2 pour le projeté. Le symétrique correspond à t = −4 : abscisse 5 − 8 = −3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En repère orthonormé, S : x² + y² + z² − 2x − 4z − 20 = 0 et P : 2x + 2y − z + m = 0. Pour quelles valeurs de m le plan P coupe-t-il S suivant un cercle de rayon 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 3 ou m = −3",
+          "misconceptionTag": "math.esp.distance-au-plan-sans-norme"
+        },
+        {
+          "id": "b",
+          "text": "m = 15 ou m = −15"
+        },
+        {
+          "id": "c",
+          "text": "m = 9 seulement"
+        },
+        {
+          "id": "d",
+          "text": "m = 9 ou m = −9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "S a pour centre (1, 0, 2) et pour rayon 5. Un cercle de rayon 4 impose une distance √(25 − 16) = 3 du centre au plan. Cette distance vaut |m| / 3, donc |m| = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "En repère orthonormé, D a pour représentation x = 1 + t ; y = 2 − t ; z = 3t. Associe à chaque plan la position de D par rapport à lui.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le plan x + y − 3 = 0"
+        },
+        {
+          "id": "l2",
+          "text": "Le plan x + y = 0"
+        },
+        {
+          "id": "l3",
+          "text": "Le plan x − y + 3z − 1 = 0"
+        },
+        {
+          "id": "l4",
+          "text": "Le plan x + z − 5 = 0"
+        },
+        {
+          "id": "r1",
+          "text": "D est incluse dans le plan"
+        },
+        {
+          "id": "r2",
+          "text": "D est strictement parallèle au plan"
+        },
+        {
+          "id": "r3",
+          "text": "D est perpendiculaire au plan"
+        },
+        {
+          "id": "r4",
+          "text": "D coupe le plan sans lui être perpendiculaire"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La direction (1, −1, 3) est orthogonale à (1, 1, 0) : D est parallèle aux deux premiers plans, incluse dans celui qui contient (1, 2, 0). Elle est colinéaire à la normale du troisième. Pour le dernier, le produit scalaire vaut 4 et les vecteurs ne sont pas colinéaires.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En repère orthonormé, D est l'intersection des plans x + y − z = 2 et 2x − y + z = 1. Quel système, avec t ∈ ℝ, est une représentation paramétrique de D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1 ; y = 1 − t ; z = t"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 ; y = 1 + t ; z = t"
+        },
+        {
+          "id": "c",
+          "text": "x = 1 + t ; y = 1 ; z = t"
+        },
+        {
+          "id": "d",
+          "text": "x = t ; y = 1 + t ; z = t"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En additionnant les équations, 3x = 3, donc x = 1. La première donne alors y = 1 + z. On pose z = t.",
+      "difficulty": 3
+    }
+  ]
+}
