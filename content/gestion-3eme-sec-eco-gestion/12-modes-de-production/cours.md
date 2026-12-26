@@ -14,7 +14,7 @@ Même produit, même quantité : qu'est-ce qui change ?
 ::: definition
 Le **mode de production** se classe ici selon la **nature de la relation avec le client**. Il n'y en a que deux : la production **sur stock** et la production **sur commande**.
 
-- Une **commande ferme** est un engagement du client : il demande un produit précis, en quantité précise, et s'oblige à l'acheter.
+- Une **commande ferme** est un engagement du client : il demande un produit précis, en quantité précise, et s'oblige à l'acheter. Un **devis** resté sans réponse (une simple proposition de prix) n'en est pas une.
 - La **demande prévisionnelle** est l'estimation de ce que les clients achèteront. Personne ne s'est encore engagé.
 
 :::
@@ -209,6 +209,7 @@ La production sur commande pose généralement deux problèmes : son **coût** e
 
 ::: definition
 - Les **immobilisations en stocks** désignent ici l'**argent immobilisé** : dépensé pour fabriquer, et bloqué tant que le produit n'est pas vendu. On le compte au coût de production. Ce n'est pas le compte d'immobilisations (machines, bâtiments).
+- Le **bénéfice** est la recette des ventes moins le coût. Un article **soldé** est vendu à prix réduit.
 - La **dépréciation** d'un stock est sa perte de valeur : produit démodé, abîmé ou périmé.
 
 :::

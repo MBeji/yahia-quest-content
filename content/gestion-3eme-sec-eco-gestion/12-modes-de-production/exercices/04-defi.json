@@ -62,7 +62,7 @@
     },
     {
       "type": "multi",
-      "prompt": "En mars, une savonnerie fabrique 8 000 savons d'après ses ventes prévues, à 0,800 D l'un. Des grossistes en commandent ensuite 6 500, pris dans ce lot et vendus 1,100 D. Coche toutes les affirmations exactes.",
+      "prompt": "En mars, une savonnerie fabrique 8 000 savons d'après ses ventes prévues, à 0,800 D de coût l'un. Des grossistes en commandent ensuite 6 500, pris dans ce lot et vendus 1,100 D l'un. Coche toutes les affirmations exactes.",
       "options": [
         {
           "id": "a",
@@ -70,29 +70,24 @@
         },
         {
           "id": "b",
-          "text": "Il reste 1 500 savons dans le stock de produits finis"
+          "text": "Jeter les savons restants laisserait ce lot bénéficiaire"
         },
         {
           "id": "c",
-          "text": "1 200 D sont immobilisés dans les savons invendus"
+          "text": "Vendus 0,800 D l'un, les restants ne perdraient rien sur leur coût"
         },
         {
           "id": "d",
-          "text": "Les soldes à 0,600 D l'un feraient perdre 300 D sur leur coût"
-        },
-        {
-          "id": "e",
-          "text": "1 650 D sont immobilisés dans les savons invendus"
+          "text": "Soldés à 0,600 D l'un, les restants perdraient 900 D sur leur coût"
         }
       ],
       "answerKey": {
         "correct": [
           "b",
-          "c",
-          "d"
+          "c"
         ]
       },
-      "explanation": "Le lot a été fabriqué avant les commandes : sur stock. Reste 1 500 savons. L'argent immobilisé se compte au coût : 1 500 × 0,800 = 1 200 D, et non au prix de vente. Perte en solde : 1 500 × 0,200 = 300 D.",
+      "explanation": "Le lot précède les commandes : sur stock. Recette de 6 500 × 1,100 = 7 150 D pour 6 400 D de coût total : le lot gagne déjà 750 D. Au coût, rien n'est perdu. À 0,600 D, la perte est de 1 500 × 0,200 = 300 D.",
       "difficulty": 3
     },
     {

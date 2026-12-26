@@ -2,29 +2,29 @@
   "title": "Test de compréhension ⭐ : Les modes de production",
   "questions": [
     {
-      "prompt": "La ciergerie Nour a lancé le 3 mars un lot de 800 bougies, d'après ses ventes prévues. Le 10 mars, un hôtel commande 800 bougies : elle lui envoie ce lot. Quel a été le mode de production de ce lot ?",
+      "prompt": "Le 10 mars, un hôtel commande ferme 800 bougies à une ciergerie. Elle en prend 500 dans un lot fabriqué le 3 mars d'après ses ventes prévues. Elle lance les 300 autres le 11 mars, pour l'hôtel. Comment qualifier la production de ces bougies ?",
       "options": [
         {
           "id": "a",
-          "text": "Sur stock, car son lancement précède la commande"
+          "text": "500 sur stock et 300 sur commande"
         },
         {
           "id": "b",
-          "text": "Sur commande, car un hôtel a bien commandé ce lot",
+          "text": "800 sur commande, car l'hôtel a commandé",
           "misconceptionTag": "gestion.production.commande-sans-declenchement"
         },
         {
           "id": "c",
-          "text": "Sur commande, car le lot entier part chez un client"
+          "text": "800 sur stock, car la bougie est courante",
+          "misconceptionTag": "gestion.production.mode-selon-le-produit"
         },
         {
           "id": "d",
-          "text": "Sur stock, car la bougie est un produit très courant",
-          "misconceptionTag": "gestion.production.mode-selon-le-produit"
+          "text": "300 sur stock et 500 sur commande"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le 3 mars, aucun client n'avait commandé : le lot a été fabriqué d'avance. La commande du 10 mars est servie avec un produit déjà prévu, elle n'a rien déclenché.",
+      "explanation": "Le mode se juge sur ce qui a déclenché la fabrication. Les 500 bougies existaient avant la commande : sur stock. Les 300 autres ont attendu la commande : sur commande.",
       "difficulty": 1
     },
     {

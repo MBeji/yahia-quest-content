@@ -62,68 +62,64 @@
     },
     {
       "type": "multi",
-      "prompt": "Une fabrique vend des rideaux de trois tailles standard, pris dans son stock. Elle décide de ne plus fabriquer qu'après commande, aux mesures de chaque fenêtre. Coche tous les effets qu'elle peut normalement attendre.",
+      "prompt": "Une fabrique gardait en moyenne 200 rideaux finis en stock, à 30 D de coût l'un, livrés en 1 jour. Elle passe sur commande et écoule l'ancien stock : coût de 38 D par rideau, puis 2 jours d'attente, 3 de fabrication et 1 de livraison. Elle vend toujours 100 rideaux par mois au même prix. Coche toutes les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Moins d'argent bloqué dans des rideaux finis"
+          "text": "6 000 D ne sont plus immobilisés dans des rideaux finis"
         },
         {
           "id": "b",
-          "text": "Une attente plus longue pour le client"
+          "text": "Le client attend 5 jours de plus qu'auparavant"
         },
         {
           "id": "c",
-          "text": "Un coût de fabrication plus élevé par rideau"
+          "text": "Le client attend 6 jours de plus qu'auparavant"
         },
         {
           "id": "d",
-          "text": "Des rideaux mieux adaptés à chaque fenêtre"
+          "text": "Le bénéfice d'un mois baisse de 800 D"
         },
         {
           "id": "e",
-          "text": "Des mesures fixées d'avance par les prévisions des ventes"
-        },
-        {
-          "id": "f",
-          "text": "Plus de rideaux finis qui se démodent en magasin"
+          "text": "Le bénéfice d'un mois baisse de 3 800 D"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
           "b",
-          "c",
           "d"
         ]
       },
-      "explanation": "Sur commande, il n'y a plus de stock de produits finis et le produit est adapté, mais il coûte plus cher et se fait attendre. Les mesures viennent alors du client, pas des prévisions, et rien ne s'accumule en magasin.",
+      "explanation": "Ancien stock : 200 × 30 = 6 000 D. Délai : 2 + 3 + 1 = 6 jours contre 1, soit 5 de plus. Le coût monte de 8 D par rideau : 100 × 8 = 800 D de bénéfice en moins. 3 800 D est le nouveau coût total d'un mois, pas la baisse.",
       "difficulty": 3
     },
     {
-      "prompt": "Une fromagerie fabrique ses fromages d'avance, d'après les ventes prévues. Quel changement suffit à faire de cette fabrication une production sur commande ?",
+      "prompt": "Une fromagerie fabriquait d'avance, d'après ses ventes prévues. Elle dit être passée à la production sur commande pour ses fromages. Quel constat le prouve ?",
       "options": [
         {
           "id": "a",
-          "text": "Servir depuis sa réserve des bons de commande signés",
-          "misconceptionTag": "gestion.production.commande-sans-declenchement"
+          "text": "Sa réserve de lait et de présure a presque disparu",
+          "misconceptionTag": "gestion.production.stock-de-matieres-confondu"
         },
         {
           "id": "b",
-          "text": "Attendre un bon de commande signé avant chaque lancement"
+          "text": "Chaque lancement suit un bon de commande signé"
         },
         {
           "id": "c",
-          "text": "Lancer de plus petits lots, d'après des prévisions précises",
-          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
+          "text": "Les bons de commande sont plus nombreux qu'avant",
+          "misconceptionTag": "gestion.production.commande-sans-declenchement"
         },
         {
           "id": "d",
-          "text": "Coller le nom de l'acheteur sur des fromages déjà prêts"
+          "text": "Les lots lancés sont devenus nettement plus petits",
+          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
         }
       ],
       "correctOption": "b",
-      "explanation": "Seul le déclenchement compte : la fabrication doit attendre la commande ferme. Servir une commande avec des fromages déjà faits, réduire les lots ou coller un nom ne change pas ce qui a lancé la fabrication.",
+      "explanation": "Seul l'ordre des faits le prouve : la commande ferme précède chaque lancement. La réserve de matières, le nombre de commandes et la taille des lots ne disent pas ce qui déclenche la fabrication.",
       "difficulty": 3
     }
   ]
