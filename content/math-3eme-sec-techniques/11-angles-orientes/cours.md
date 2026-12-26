@@ -260,7 +260,7 @@ Où se trouve M quand il les voit alignées, ou sous un angle droit ?
 
 ::: propriete
 u⃗ et v⃗ non nuls sont **colinéaires** si et seulement si (u⃗, v⃗)^ = kπ, et **orthogonaux** si et seulement si (u⃗, v⃗)^ = π/2 + kπ, avec k ∈ ℤ.
-Pour A et B distincts et M différent de A et de B :
+Pour A et B distincts et M différent de A et de B, on a les équivalences suivantes :
 - (MA⃗, MB⃗)^ = π + k.2π : M est sur le segment [AB] ;
 - (MA⃗, MB⃗)^ = k.2π : M est sur la droite (AB), hors du segment ;
 - (MA⃗, MB⃗)^ = π/2 + kπ : M est sur le cercle de diamètre [AB] ;
