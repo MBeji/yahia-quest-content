@@ -1,0 +1,157 @@
+{
+  "title": "🐉 Boss ⭐⭐⭐ : Le gardien du plan complexe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quel est l'ensemble des solutions dans ℂ de l'équation suivante ?\nz⁴ − 5z² − 36 = 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−3 ; 3}",
+          "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
+        },
+        {
+          "id": "b",
+          "text": "{−3 ; 3 ; −2 ; 2}",
+          "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
+        },
+        {
+          "id": "c",
+          "text": "{−3 ; 3 ; −2i ; 2i}"
+        },
+        {
+          "id": "d",
+          "text": "{−3i ; 3i ; −2 ; 2}",
+          "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On pose Z = z² : Z² − 5Z − 36 = 0 a pour racines 9 et −4. z² = 9 donne 3 et −3 ; z² = −4 donne 2i et −2i ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que vaut (√3 + i)⁶ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−64"
+        },
+        {
+          "id": "b",
+          "text": "64",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "64i",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "−12",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(√3 + i)² = 2 + 2i√3, de module 4 et d'argument π/3. En élevant au carré puis en multipliant encore par ce nombre, on obtient le module 4 × 4 × 4 = 64 et l'argument π/3 + π/3 + π/3 = π. Donc (√3 + i)⁶ = −64 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On note A et B deux points du plan. Quel est l'ensemble des points M(z) tels que |iz + 3| = |z − 1| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La médiatrice de [AB], avec A(−3i) et B(1)",
+          "misconceptionTag": "math.cplx.lieu-mal-identifie"
+        },
+        {
+          "id": "b",
+          "text": "La médiatrice de [AB], avec A(−3) et B(1)",
+          "misconceptionTag": "math.cplx.lieu-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de centre B(1) et de rayon 3",
+          "misconceptionTag": "math.cplx.lieu-mal-identifie"
+        },
+        {
+          "id": "d",
+          "text": "La médiatrice de [AB], avec A(3i) et B(1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "iz + 3 = i(z − 3i), car i × (−3i) = 3. Comme |i| = 1, |iz + 3| = |z − 3i|. La condition |z − 3i| = |z − 1| donne la médiatrice de [AB] avec A(3i) et B(1) ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les points A, B et C ont pour affixes 1 + i, 3 + 4i et m + 10i, où m est un réel.\nPour quelle valeur de m sont-ils alignés ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Affixe de AB⃗ : 2 + 3i. Affixe de AC⃗ : (m − 1) + 9i. Il faut AC⃗ = λ AB⃗ avec λ réel : les parties imaginaires donnent λ = 3, puis m − 1 = 6. Donc m = 7 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "z a pour module 2 et pour argument 3π/5. On pose w = z²/(i z̄).\nQuels sont le module et la mesure principale d'un argument de w ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Module 2, argument π/10",
+          "misconceptionTag": "math.cplx.conjugue-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "Module 2, argument −7π/10"
+        },
+        {
+          "id": "c",
+          "text": "Module 2, argument 3π/10",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "Module 4, argument −7π/10",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|w| = |z|²/(1 × |z̄|) = 4/2 = 2. arg(w) ≡ 2 × 3π/5 − π/2 − (−3π/5) = 9π/5 − π/2 = 13π/10 ≡ −7π/10 [2π] ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "z et z′ sont des complexes quelconques. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si z² est un réel strictement négatif, alors z est imaginaire pur"
+        },
+        {
+          "id": "b",
+          "text": "Pour tous z et z′, ℜe(zz′) = ℜe(z) × ℜe(z′)"
+        },
+        {
+          "id": "c",
+          "text": "Si |z| = 1, alors z̄ = 1/z"
+        },
+        {
+          "id": "d",
+          "text": "Pour tous z et z′, |z − z′| = |z| − |z′|"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Si z² = α < 0, alors z = i√|α| ou −i√|α|, imaginaire pur. Si |z| = 1, z z̄ = 1, donc z̄ = 1/z. En revanche ℜe(i × i) = −1 alors que ℜe(i) × ℜe(i) = 0, et |1 − (−1)| = 2 alors que |1| − |−1| = 0.",
+      "difficulty": 2
+    }
+  ]
+}
