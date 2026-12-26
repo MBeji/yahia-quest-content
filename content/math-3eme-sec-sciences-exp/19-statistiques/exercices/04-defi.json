@@ -1,0 +1,116 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter aux données",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une série de N valeurs, Q₁ occupe le rang 8, la médiane le rang 16 et Q₃ le rang 23, selon les rangs [N/4] + 1, [N/2] + 1 et [3N/4] + 1.\nCombien vaut N ?",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "[N/4] = 7 donne N de 28 à 31 ; [N/2] = 15 donne 30 ou 31 ; [3N/4] = 22 exige 3N/4 < 23, ce qui écarte 31 (23,25). Donc N = 30 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cinq mesures valent 6, 9, 11, x et y, avec x < y. La série a pour moyenne 10 et pour variance 6,8.\nCombien vaut y ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "La somme vaut 50, donc x + y = 24. La moyenne des carrés vaut 6,8 + 100 = 106,8, donc la somme des carrés vaut 534 et x² + y² = 534 − 238 = 296. Avec 2xy = 24² − 296 = 280, xy = 140 : x et y sont 10 et 14, donc y = 14 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une distribution normale a environ 16 % de ses valeurs au-dessous de 42 et 2,5 % au-dessus de 57.\nQuels sont sa moyenne et son écart-type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X̄ = 49,5 et σ = 7,5",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "X̄ = 52 et σ = 5",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "X̄ = 47 et σ = 5"
+        },
+        {
+          "id": "d",
+          "text": "X̄ = 47 et σ = 10",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "16 % sous 42 signifie 42 = X̄ − σ ; 2,5 % au-dessus de 57 signifie 57 = X̄ + 2σ. En soustrayant, 3σ = 15 : σ = 5 et X̄ = 47 ✓. (49,5 ; 7,5) suppose les bornes symétriques, (52 ; 5) échange les rôles des deux pourcentages et σ = 10 oublie un des trois écarts-types.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des tailles suivent une distribution normale de moyenne 30 cm et d'écart-type 2 cm.\nQuel pourcentage environ des tailles est compris entre 32 cm et 34 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "27 %",
+          "misconceptionTag": "math.stat.normale-queue-non-partagee"
+        },
+        {
+          "id": "b",
+          "text": "13,5 %"
+        },
+        {
+          "id": "c",
+          "text": "16 %",
+          "misconceptionTag": "math.stat.classes-concernees-incompletes"
+        },
+        {
+          "id": "d",
+          "text": "47,5 %",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre 30 et 34 (deux écarts-types) : 95/2 = 47,5 %. Entre 30 et 32 (un écart-type) : 68/2 = 34 %. La différence est 13,5 % ✓. 27 % compte les deux côtés, 16 % toute la queue au-delà de 32 et 47,5 % part de la moyenne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le prix d'un article augmente de p %, puis baisse de p %. Il a alors l'indice 84, avec la base 100 au prix de départ.\nQuelle est la valeur de p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "84",
+          "misconceptionTag": "math.stat.indice-pris-pour-taux-d-evolution"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les coefficients se multiplient : (1 + p/100)(1 − p/100) = 0,84, soit 1 − (p/100)² = 0,84. Donc (p/100)² = 0,16 et p = 40 ✓. 8 partage à parts égales la baisse de 16, 16 lit la baisse globale comme le taux et 84 lit l'indice comme le taux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajuste le nuage (1 ; 3), (2 ; 5), (3 ; 7), (4 ; 10), (5 ; 11), (6 ; k) par la droite (G₁G₂), avec les trois premiers points d'un côté et les trois derniers de l'autre. Cette droite a pour coefficient directeur 2.\nCombien vaut k ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "G₁(2 ; 5) et G₂(5 ; (21 + k)/3). Le coefficient directeur est ((21 + k)/3 − 5)/3 = 2, donc (21 + k)/3 = 11 et k = 12 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

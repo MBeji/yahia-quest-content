@@ -1,0 +1,167 @@
+{
+ "title": "🐉 Boss ⭐⭐⭐ : Compter et brancher",
+ "difficulty": 3,
+ "mode": "boss",
+ "xpReward": 120,
+ "rewardCoins": 30,
+ "displayOrder": 2,
+ "questions": [
+  {
+   "prompt": "Un dé cubique est pipé. La probabilité d'obtenir un nombre pair est 0,7 et celle d'obtenir 6 est 0,3. Les faces 2 et 4 ont la même probabilité ; les faces 1, 3 et 5 aussi.\nQuelle est la probabilité d'obtenir 3 au plus ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,5",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    },
+    {
+     "id": "b",
+     "text": "0,6"
+    },
+    {
+     "id": "c",
+     "text": "0,3"
+    },
+    {
+     "id": "d",
+     "text": "0,4"
+    }
+   ],
+   "correctOption": "d",
+   "explanation": "p(2) = p(4) = (0,7 − 0,3)/2 = 0,2 et p(1) = p(3) = p(5) = (1 − 0,7)/3 = 0,1. Donc p(1) + p(2) + p(3) = 0,1 + 0,2 + 0,1 = 0,4 ✓. 0,5 suppose le dé équilibré, 0,6 est la probabilité du contraire et 0,3 donne 0,1 à chacune des trois faces.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Karim appelle deux fois un service. Les deux appels sont indépendants et chacun aboutit avec la même probabilité x. La probabilité qu'au moins un appel aboutisse est 0,64.\nQue vaut x ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,32",
+     "misconceptionTag": "math.prob.au-moins-un-somme-des-chances"
+    },
+    {
+     "id": "b",
+     "text": "0,40"
+    },
+    {
+     "id": "c",
+     "text": "0,60"
+    },
+    {
+     "id": "d",
+     "text": "0,80",
+     "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Aucun appel n'aboutit avec la probabilité 1 − 0,64 = 0,36, donc (1 − x)² = 0,36, 1 − x = 0,6 et x = 0,40 ✓. 0,32 = 0,64/2 additionne les chances, 0,60 est la probabilité d'un échec et 0,80 vient de x² = 0,64, qui décrit deux appels aboutis.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Les 200 élèves d'un lycée se répartissent ainsi.\n\n| | Demi-pensionnaires | Externes |\n|---|---|---|\n| Filles | 36 | 74 |\n| Garçons | 24 | 66 |\n\nOn choisit un élève au hasard. Quelle est la probabilité que ce soit une fille ou un demi-pensionnaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,67"
+    },
+    {
+     "id": "b",
+     "text": "0,85",
+     "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+    },
+    {
+     "id": "c",
+     "text": "0,18"
+    },
+    {
+     "id": "d",
+     "text": "0,49"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "Filles : 36 + 74 = 110 ; demi-pensionnaires : 36 + 24 = 60 ; les deux : 36. Réunion : 110 + 60 − 36 = 134, soit 134/200 = 0,67 ✓. 0,85 = 170/200 compte deux fois les 36, 0,18 est « et » et 0,49 = 98/200 les retire deux fois.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Un sac contient 5 jetons rouges et 7 bleus, indiscernables au toucher. On en tire 3 simultanément, au hasard.\nQuelle est la probabilité d'obtenir au moins 2 rouges ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "7/22",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
+     "id": "b",
+     "text": "5/11",
+     "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+    },
+    {
+     "id": "c",
+     "text": "4/11"
+    },
+    {
+     "id": "d",
+     "text": "2/33",
+     "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+    }
+   ],
+   "correctOption": "c",
+   "explanation": "card E = C₁₂³ = 220. Deux rouges et un bleu : C₅² × 7 = 70 ; trois rouges : C₅³ = 10. Donc p = 80/220 = 4/11 ✓. 7/22 oublie les trois rouges, 5/11 = C₅² × 10/220 compte plusieurs fois chaque trio rouge et 2/33 = 80/1320 divise des groupes par des listes ordonnées.",
+   "difficulty": 3
+  },
+  {
+   "prompt": "Une urne contient 4 boules noires et 5 blanches. On en tire 3 au hasard, l'une après l'autre, sans remise.\nQuelle est la probabilité que deux boules tirées à la suite n'aient jamais la même couleur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5/42",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "b",
+     "text": "5/18"
+    },
+    {
+     "id": "c",
+     "text": "10/63",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "20/81",
+     "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Deux chemins conviennent. Noire, blanche, noire : 4/9 × 5/8 × 3/7 = 60/504. Blanche, noire, blanche : 5/9 × 4/8 × 4/7 = 80/504. Somme : 140/504 = 5/18 ✓. 5/42 et 10/63 ne gardent qu'un chemin ; 20/81 laisse l'urne inchangée.",
+   "difficulty": 3
+  },
+  {
+   "prompt": "Une basketteuse réussit un lancer franc avec la probabilité 2/3, à chaque essai et indépendamment des autres. Elle tire 4 lancers.\nQuelle est la probabilité qu'elle en réussisse au moins 3 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "16/27"
+    },
+    {
+     "id": "b",
+     "text": "32/81",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
+     "id": "c",
+     "text": "8/27",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "16/81",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "Exactement 3 : 4 chemins de probabilité (2/3)³ × 1/3 = 8/81, soit 32/81. Les 4 : (2/3)⁴ = 16/81. Total : 48/81 = 16/27 ✓. 32/81 oublie les 4 réussites, 16/81 ne garde qu'elles et 8/27 = 8/81 + 16/81 ne compte qu'un chemin à 3 réussites.",
+   "difficulty": 3
+  }
+ ]
+}

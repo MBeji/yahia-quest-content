@@ -1,0 +1,172 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'inspecteur des données",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Les durées de 50 randonnées sont groupées en classes d'amplitude 10. Aux abscisses 10, 20, 30, 40, 50, le polygone ci-dessous a pour ordonnées 0,12 ; 0,36 ; 0,76 ; 0,92 ; 1.\n<svg viewBox=\"0 0 340 240\">\n<title>Polygone des fréquences cumulées croissantes</title>\n<line x1=\"42.0\" y1=\"155.5\" x2=\"318.0\" y2=\"155.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"36.0\" y=\"159.5\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0,25</text>\n<line x1=\"42.0\" y1=\"115.0\" x2=\"318.0\" y2=\"115.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"36.0\" y=\"119.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0,5</text>\n<line x1=\"42.0\" y1=\"74.5\" x2=\"318.0\" y2=\"74.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"36.0\" y=\"78.5\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0,75</text>\n<line x1=\"42.0\" y1=\"34.0\" x2=\"318.0\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"36.0\" y=\"38.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text>\n<line x1=\"97.2\" y1=\"196.0\" x2=\"97.2\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<line x1=\"152.4\" y1=\"196.0\" x2=\"152.4\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<line x1=\"207.6\" y1=\"196.0\" x2=\"207.6\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<line x1=\"262.8\" y1=\"196.0\" x2=\"262.8\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<line x1=\"318.0\" y1=\"196.0\" x2=\"318.0\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<polyline points=\"42.0,196.0 97.2,176.6 152.4,137.7 207.6,72.9 262.8,47.0 318.0,34.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n<circle cx=\"42.0\" cy=\"196.0\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<circle cx=\"97.2\" cy=\"176.6\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<circle cx=\"152.4\" cy=\"137.7\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<circle cx=\"207.6\" cy=\"72.9\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<circle cx=\"262.8\" cy=\"47.0\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<circle cx=\"318.0\" cy=\"34.0\" r=\"3.8\" fill=\"#1d4ed8\"/>\n<line x1=\"42.0\" y1=\"196.0\" x2=\"328.0\" y2=\"196.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"42.0\" y1=\"196.0\" x2=\"42.0\" y2=\"24.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"42.0\" y1=\"196.0\" x2=\"42.0\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"42.0\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">0</text>\n<line x1=\"97.2\" y1=\"196.0\" x2=\"97.2\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"97.2\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">10</text>\n<line x1=\"152.4\" y1=\"196.0\" x2=\"152.4\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"152.4\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">20</text>\n<line x1=\"207.6\" y1=\"196.0\" x2=\"207.6\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"207.6\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">30</text>\n<line x1=\"262.8\" y1=\"196.0\" x2=\"262.8\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"262.8\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">40</text>\n<line x1=\"318.0\" y1=\"196.0\" x2=\"318.0\" y2=\"200.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"318.0\" y=\"213.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">50</text>\n<text x=\"180.0\" y=\"230.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">Durée (min)</text>\n<text x=\"6.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\">Fréquence cumulée croissante</text>\n</svg>\nQuel est l'effectif de la classe [20 ; 30[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "38",
+          "misconceptionTag": "math.stat.effectif-cumule-non-cumule"
+        },
+        {
+          "id": "b",
+          "text": "18",
+          "misconceptionTag": "math.stat.cumul-decale-d-une-classe"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "40",
+          "misconceptionTag": "math.stat.effectif-frequence-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fréquence de la classe est 0,76 − 0,36 = 0,40, soit 0,40 × 50 = 20 randonnées ✓. 38 compte toutes les durées de moins de 30 min, 18 celles de moins de 20 min, et 40 est le pourcentage et non l'effectif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les masses de barres de céréales suivent une distribution normale de moyenne 84 g et d'écart-type 1,5 g. On écarte environ les 2,5 % les plus légères et les 16 % les plus lourdes.\nQuel intervalle de masses, en grammes, garde-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[81 ; 85,5]"
+        },
+        {
+          "id": "b",
+          "text": "[82,5 ; 87]",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "[81 ; 87]",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "[79,5 ; 85,5]",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2,5 % est la moitié des 5 % hors de [X̄ − 2σ ; X̄ + 2σ] : borne basse 84 − 3 = 81. 16 % est la moitié des 32 % hors de [X̄ − σ ; X̄ + σ] : borne haute 85,5 ✓. [82,5 ; 87] échange les deux côtés, [81 ; 87] prend deux écarts-types en haut, et [79,5 ; 85,5] place la borne basse à trois écarts-types.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Deux séries de valeurs positives sont résumées ainsi.\n\n| série | X̄ | σ | Q₁ | m | Q₃ |\n|---|---|---|---|---|---|\n| A | 50 | 4 | 46 | 50 | 52 |\n| B | 400 | 24 | 360 | 400 | 420 |\n\nSélectionne toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Autour de la moyenne, B est relativement moins dispersée"
+        },
+        {
+          "id": "b",
+          "text": "Autour de la médiane, A est relativement moins dispersée"
+        },
+        {
+          "id": "c",
+          "text": "L'écart-type relatif de B est 24 %"
+        },
+        {
+          "id": "d",
+          "text": "L'écart interquartile relatif de A est 6 %"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "σ/X̄ : 4/50 = 8 % pour A et 24/400 = 6 % pour B, donc B est plus resserrée autour de sa moyenne ✓. (Q₃ − Q₁)/m : 6/50 = 12 % pour A et 60/400 = 15 % pour B, donc A l'est autour de sa médiane ✓. Les deux mesures ne classent pas les séries de la même façon. 24 et 6 sont les écarts bruts, non rapportés à X̄ ou à m.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Une série X a pour moyenne 20 et pour écart-type 4. Associe à chaque nouvelle série sa moyenne et son écart-type.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "y = x + 5"
+        },
+        {
+          "id": "l2",
+          "text": "y = 2x − 15"
+        },
+        {
+          "id": "l3",
+          "text": "y = −x"
+        },
+        {
+          "id": "l4",
+          "text": "y = −2x + 20"
+        },
+        {
+          "id": "r1",
+          "text": "moyenne 25, écart-type 4"
+        },
+        {
+          "id": "r2",
+          "text": "moyenne 25, écart-type 8"
+        },
+        {
+          "id": "r3",
+          "text": "moyenne −20, écart-type 4"
+        },
+        {
+          "id": "r4",
+          "text": "moyenne −20, écart-type 8"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La moyenne devient a × 20 + b : 25, 25, −20 et −20. L'écart-type devient |a| × 4 : 4, 8, 4 et 8 ✓. Ajouter un nombre ne change pas l'écart-type, et il reste positif quand a est négatif.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un produit est proposé à la vente : l'offre est proportionnelle au prix x, en dinars, avec 24 milliers d'unités pour 3 dinars. La demande y, en milliers d'unités, est ajustée par la droite (G₁G₂), avec G₁(3 ; 52) et G₂(7 ; 28).\nÀ quel prix, en dinars, estime-t-on que l'offre égale la demande ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Offre : y = 8x. Demande : coefficient directeur (28 − 52)/(7 − 3) = −6, donc y = −6x + 70. 8x = −6x + 70 donne 14x = 70, soit x = 5 dinars ✓ (40 milliers d'unités).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une série de 9 valeurs a pour moyenne 12 et pour variance 10. On lui ajoute une dixième valeur, égale à 12.\nQuelle est la nouvelle variance ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "La moyenne reste 12. La variance est aussi la moyenne des carrés moins 144 : la somme des 9 carrés vaut 9 × (10 + 144) = 1 386. Avec 144, elle devient 1 530, et 1 530/10 − 144 = 9 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
