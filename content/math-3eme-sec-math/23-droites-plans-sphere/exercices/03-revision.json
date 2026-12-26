@@ -37,7 +37,7 @@
           "d"
         ]
       },
-      "explanation": "La deuxième donne x² + (y + 1)² + z² = 1. La quatrième donne x² + y² + z² = 4. La première est vide, la cinquième est un point, et la troisième n'a pas le bon signe devant z².",
+      "explanation": "x² + y² + z² + 2y = 0 donne x² + (y + 1)² + z² = 1, et 2x² + 2y² + 2z² − 8 = 0 donne x² + y² + z² = 4 : deux sphères. L'équation en −4x devient (x − 2)² + y² + z² = −1 : ensemble vide. Celle en −6z devient x² + y² + (z − 3)² = 0 : un point. Dans x² + y² − z² = 4, le signe devant z² ne convient pas.",
       "difficulty": 2
     },
     {
@@ -86,7 +86,7 @@
     },
     {
       "type": "matching",
-      "prompt": "En repère orthonormé, A et B sont deux points distincts. Associe chaque condition sur M à l'ensemble décrit.",
+      "prompt": "En repère orthonormé, A(1, 2, 0) et B(5, 2, 0). Associe à chaque condition sur M(x, y, z) une équation de l'ensemble décrit.",
       "options": [
         {
           "id": "l1",
@@ -106,19 +106,19 @@
         },
         {
           "id": "r1",
-          "text": "La sphère de diamètre [AB]"
+          "text": "(x − 3)² + (y − 2)² + z² = 4"
         },
         {
           "id": "r2",
-          "text": "Le plan médiateur de [AB]"
+          "text": "x = 3"
         },
         {
           "id": "r3",
-          "text": "Le plan perpendiculaire à (AB) en A"
+          "text": "x = 1"
         },
         {
           "id": "r4",
-          "text": "La sphère de centre I et de rayon AB"
+          "text": "(x − 3)² + (y − 2)² + z² = 16"
         }
       ],
       "answerKey": {
@@ -141,7 +141,7 @@
           ]
         ]
       },
-      "explanation": "La première est la sphère de diamètre [AB]. L'égalité des distances donne le plan médiateur. AM⃗ orthogonal à AB⃗ donne un plan passant par A. La dernière fixe la distance au point I : une sphère de rayon AB, deux fois plus grand que la première.",
+      "explanation": "Le milieu de [AB] est I(3, 2, 0) et AB = 4. MA⃗.MB⃗ = 0 donne la sphère de diamètre [AB], de rayon 2. MA = MB donne le plan médiateur, normal à AB⃗(4, 0, 0) et passant par I : x = 3. AM⃗.AB⃗ = 4(x − 1) = 0 donne x = 1. IM = 4 donne la sphère de centre I et de rayon 4.",
       "difficulty": 2
     },
     {
@@ -154,7 +154,7 @@
         },
         {
           "id": "b",
-          "text": "Les plans x − 2y + 2z − 10 = 0 et x − 2y + 2z + 10 = 0"
+          "text": "Les plans x − 2y + 2z + 8 = 0 et x − 2y + 2z − 10 = 0"
         },
         {
           "id": "c",
