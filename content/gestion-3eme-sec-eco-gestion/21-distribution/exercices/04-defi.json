@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un producteur vend un paquet de dattes 0,900 D à un grossiste, qui ajoute 10 % à son prix d'achat et revend à un détaillant. Le paquet ne doit pas dépasser 1,188 D pour le client. Quel taux maximal de marge, en % de son prix d'achat, le détaillant peut-il appliquer ?",
+      "prompt": "Un producteur vend un paquet de dattes 0,900 D à un grossiste, qui ajoute 10 % à son prix d'achat et revend à un détaillant. Le paquet ne doit pas dépasser 1,188 D pour le client. Quel taux maximal de marge, en % de son prix d'achat, le détaillant peut-il appliquer ? On ne tient pas compte de la TVA.",
       "answerKey": {
         "value": 20,
         "unit": "%"
@@ -18,7 +18,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un sirop doit coûter 12 D au consommateur ; il coûte 7 D à produire. Deux projets (les taux portent sur le prix d'achat) :\n• A : par des détaillants (20 %), 1 D de frais de distribution par bouteille, 3 000 bouteilles ;\n• B : par un grossiste (25 %) puis des détaillants (20 %), 0,200 D de frais par bouteille, 9 000 bouteilles.\nDe combien le résultat du producteur avec B dépasse-t-il celui avec A, en D ?",
+      "prompt": "Une bouteille de sirop doit coûter 12 D au consommateur ; elle coûte 7 D à produire. Le producteur paie les frais de distribution. Deux projets (les taux portent sur le prix d'achat) :\n• A : par des détaillants (20 %), 1 D de frais de distribution par bouteille, 3 000 bouteilles ;\n• B : par un grossiste (25 %) puis des détaillants (20 %), 0,200 D de frais par bouteille, 9 000 bouteilles.\nOn ne tient pas compte de la TVA. De combien le résultat du producteur avec B dépasse-t-il celui avec A, en D ?",
       "answerKey": {
         "value": 1200,
         "unit": "D"
@@ -28,27 +28,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Un stagiaire d'une conserverie écrit cinq phrases. Coche les phrases fausses.",
+      "prompt": "Coche les phrases fausses. On ne tient pas compte de la TVA.",
       "options": [
         {
           "id": "a",
-          "text": "Notre boutique d'usine et les épiceries servies forment deux canaux."
+          "text": "Baisser de 6 D à 5 D un pot que nous avons acheté 4 D n'est pas une vente à perte."
         },
         {
           "id": "b",
-          "text": "Notre magasin de 900 m², où l'on remplit des chariots, est une grande surface."
+          "text": "Un détaillant vend 12 D, avec une marge de 20 % de son prix d'achat : il a payé 9,600 D."
         },
         {
           "id": "c",
-          "text": "Nos ventes aux épiceries, sans grossiste mais par transporteur loué, sont en circuit court."
+          "text": "Ouvrir un second canal, en gardant le premier, agrandit notre réseau."
         },
         {
           "id": "d",
-          "text": "Un détaillant vend 12 D avec 20 % de marge : son prix d'achat est 12 moins 20 %."
+          "text": "Le poids et le volume d'un produit sont des contraintes liées aux clients."
         },
         {
           "id": "e",
-          "text": "Passer un pot acheté 4 D de 6 D à 5 D est une vente à perte."
+          "text": "Un seul grossiste nous achète et fournit des épiciers : un seul client, donc circuit court."
         }
       ],
       "answerKey": {
@@ -58,34 +58,34 @@
           "e"
         ]
       },
-      "explanation": "900 m² est une moyenne surface. Le prix d'achat est 12 ÷ 1,20 = 10 D. À 5 D pour un pot acheté 4 D, on gagne encore : ce n'est pas une vente à perte.",
+      "explanation": "Prix d'achat du détaillant : 12 ÷ 1,20 = 10 D, et non 9,600 D. Le poids et le volume concernent le produit. Grossiste puis épiciers : deux intermédiaires, circuit long. Un pot acheté 4 D et vendu 5 D rapporte encore 1 D.",
       "difficulty": 3
     },
     {
-      "prompt": "Une marque lance une cuisinière haut de gamme, à prix élevé, pour des ménages aisés des grandes villes. Sa pose demande un conseil. L'usine est à Zarzis. Quel projet est le plus cohérent ?",
+      "prompt": "Une usine du Kef fabrique des chaudières. Ses acheteurs sont 60 hôtels de Sousse et de Hammamet, qui s'en servent eux-mêmes. Un technicien règle chaque appareil sur place ; l'usine en emploie huit, qui savent aussi vendre. Ses rivaux passent par des grossistes. Quel choix est le mieux justifié ?",
       "options": [
         {
           "id": "a",
-          "text": "De nombreux hypermarchés, avec un vendeur conseil",
+          "text": "Le circuit long, car ses rivaux l'emploient déjà",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "b",
-          "text": "Des grossistes servant tous les marchands du pays",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Le circuit court, car les hôtels sont des détaillants",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "c",
-          "text": "La seule vente à l'usine, avec ses techniciens",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Le circuit direct, car ses acheteurs sont peu nombreux"
         },
         {
           "id": "d",
-          "text": "Des magasins spécialisés choisis dans ces villes"
+          "text": "Le circuit long, car ses acheteurs sont loin de l'usine",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Le prix élevé appelle peu de points choisis, les clients sont dans les grandes villes, et un magasin spécialisé sait conseiller.",
+      "correctOption": "c",
+      "explanation": "Soixante acheteurs regroupés dans deux villes, un réglage technique et huit techniciens qui savent vendre : l'usine peut traiter seule. Les hôtels se servent des chaudières, ils ne les revendent pas. L'exemple des rivaux ne suffit pas.",
       "difficulty": 3
     },
     {
@@ -115,35 +115,38 @@
       "difficulty": 3
     },
     {
-      "type": "ordering",
-      "prompt": "Un article coûte 13,200 D au client dans quatre projets. Les taux portent sur le prix d'achat. Classe les projets selon le prix unitaire reçu par le producteur, du plus élevé au plus faible.",
+      "type": "multi",
+      "prompt": "Le réseau d'une laiterie a trois canaux : sa boutique, qui sert les familles ; un magasin de 900 m² qu'elle fournit ; un grossiste qui fournit des épiciers du Nord et du Sud. Trois changements ont lieu : la boutique ferme ; le magasin passe à 1 200 m² ; au Sud seulement, un demi-grossiste s'ajoute entre le grossiste et les épiciers. Coche les phrases exactes.",
       "options": [
         {
-          "id": "p",
-          "text": "Un détaillant, taux 20 %"
+          "id": "a",
+          "text": "Le réseau garde un circuit direct"
         },
         {
-          "id": "q",
-          "text": "Un grossiste à 5 %, puis un détaillant à 10 %"
+          "id": "b",
+          "text": "Tout le lait passe désormais par au moins un intermédiaire"
         },
         {
-          "id": "r",
-          "text": "Un détaillant, taux 10 %"
+          "id": "c",
+          "text": "Le réseau compte toujours trois canaux"
         },
         {
-          "id": "t",
-          "text": "Un grossiste à 20 %, puis un détaillant à 25 %"
+          "id": "d",
+          "text": "Le magasin fourni par la laiterie change de catégorie de surface"
+        },
+        {
+          "id": "e",
+          "text": "La vente au Sud passe d'un circuit court à un circuit long"
         }
       ],
       "answerKey": {
-        "order": [
-          "r",
-          "q",
-          "p",
-          "t"
+        "correct": [
+          "b",
+          "c",
+          "d"
         ]
       },
-      "explanation": "Prix reçus : 13,200 ÷ 1,10 = 12 D ; 13,200 ÷ 1,10 ÷ 1,05 = 11,429 D environ ; 13,200 ÷ 1,20 = 11 D ; 13,200 ÷ 1,25 ÷ 1,20 = 8,800 D. Un circuit long à faibles taux peut laisser plus qu'un circuit court.",
+      "explanation": "La boutique, seul circuit direct, disparaît. Le Nord et le Sud n'ont plus les mêmes intermédiaires : avec le magasin, cela fait trois canaux. Au Sud, le circuit était déjà long. De 900 à 1 200 m², le magasin passe de moyenne à grande surface.",
       "difficulty": 3
     }
   ]

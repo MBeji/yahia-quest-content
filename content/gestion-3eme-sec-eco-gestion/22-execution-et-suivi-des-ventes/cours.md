@@ -54,7 +54,7 @@ Comment arriver à un accord sans tout céder ?
 ::: definition
 La **négociation** passe par plusieurs étapes : **préparation**, **approche et accueil** du prospect, **argumentation**, **conclusion**, **suivi après la négociation**.
 
-**Argumenter**, c'est donner des raisons d'acheter. **Vendre ses avantages**, c'est montrer ce qu'une caractéristique du produit apporte à ce client-là. Une **objection** est une réserve que le client exprime avant d'accepter ; le vendeur y répond.
+**Argumenter**, c'est donner des raisons d'acheter. Les arguments changent avec le client : un professionnel regarde le rendement, un consommateur final regarde souvent l'usage et le prix. **Vendre ses avantages**, c'est montrer ce qu'une caractéristique du produit apporte à ce client-là. Une **objection** est une réserve que le client exprime avant d'accepter ; le vendeur y répond.
 
 La négociation moderne cherche à **fidéliser** le client (le faire revenir) plus qu'à vendre à court terme. Elle part de ses **besoins** et de ses **contraintes** (budget, place, délai) pour construire une solution.
 
@@ -161,7 +161,7 @@ Avant de livrer, l'entreprise vérifie ses **fiches de stock** et ses existants.
 
 stock prévu = stock actuel + entrées prévues − sorties prévues, jusqu'à cette date.
 
-La commande est **livrable** si le stock prévu est au moins égal à la quantité commandée. Si l'entreprise veut garder son **stock minimum**, elle ne peut livrer que : stock prévu − stock minimum.
+La commande est **livrable** si le stock prévu est au moins égal à la quantité commandée. Le **stock minimum** est le niveau à partir duquel on réapprovisionne ; certaines entreprises refusent de descendre plus bas. Si l'entreprise veut garder son stock minimum, elle ne peut livrer que : stock prévu − stock minimum.
 
 Si un transporteur livre, on le **prévient à l'avance** : la date limite est la date de livraison moins ce délai.
 :::
@@ -179,6 +179,7 @@ Le stock minimum est de 5 boîtes. Le transporteur veut être prévenu 48 h à l
 2. Après livraison : 17 − 14 = 3, sous le minimum de 5 : il faudra réapprovisionner.
 3. En gardant le minimum, on ne livrerait que 17 − 5 = 12 boîtes.
 4. Le transporteur est prévenu au plus tard le 8 mai.
+5. Pour livrer 14 boîtes et en garder 5, il aurait fallu, si l'entrée du 6 mai était à fixer : 14 + 5 + 25 − 12 = 32 boîtes.
 :::
 
 ::: piege Juger avec le seul stock du jour
@@ -206,6 +207,8 @@ Comment prouver ensuite que la livraison a eu lieu ?
 La livraison donne lieu au **bon de livraison**, qui confirme le **transfert de la propriété** de la marchandise au client. Si le fournisseur fait appel à un **transporteur**, une entreprise extérieure chargée du transport, ce bon est remplacé par un **bon d'expédition**.
 
 Le client vérifie que les marchandises sont **conformes** au bon. S'il les accepte, il signe le **bon de réception** (souvent le double du bon de livraison). Le fournisseur ou le transporteur est alors **déchargé de sa responsabilité**. Le bon signé **retourne au fournisseur** : c'est sa preuve de livraison, et il peut facturer.
+
+Au chapitre sur la réception, le client avait son propre bon de réception numéroté. Les deux façons existent.
 :::
 
 ::: figure La preuve de livraison : le bon signé revient chez le fournisseur

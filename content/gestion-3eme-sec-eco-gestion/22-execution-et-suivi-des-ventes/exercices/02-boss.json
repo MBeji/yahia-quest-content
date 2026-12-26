@@ -7,13 +7,27 @@
   "displayOrder": 2,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Un vendeur affiche une cuisine 2 400 D et s'est fixé un butoir de 2 160 D. Au cours de l'entretien, il a déjà offert la livraison, qui lui coûte 90 D, puis la pose, qui lui coûte 60 D. Le client demande encore une remise. Quelle remise maximale, en D, peut-il accorder sans passer son butoir ?",
-      "answerKey": {
-        "value": 90,
-        "unit": "D"
-      },
-      "explanation": "Marge : 2 400 − 2 160 = 240 D. Services déjà offerts : 90 + 60 = 150 D. Reste : 240 − 150 = 90 D.",
+      "prompt": "Un vendeur de tracteurs répare les pannes, fait une visite d'entretien par an et échange les pièces hors d'usage. Bilan de ses 40 derniers appels :\n• 9 pannes, toutes réparées en deux jours ;\n• 5 visites d'entretien, faites à la date prévue ;\n• 26 machines en bon état, employées avec un réglage qui ne convient pas au terrain.\nQue doit-il renforcer en priorité dans son service après-vente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les visites d'entretien, plus rapprochées"
+        },
+        {
+          "id": "b",
+          "text": "Les réparations, plus rapides sur place"
+        },
+        {
+          "id": "c",
+          "text": "Les conseils d'utilisation et la notice"
+        },
+        {
+          "id": "d",
+          "text": "L'échange des machines mal réglées"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les pannes et l'entretien sont bien traités. Les 26 autres appels viennent de machines sans défaut : c'est leur emploi qu'il faut expliquer. Le service après-vente comprend aussi le conseil et la notice.",
       "difficulty": 3
     },
     {
@@ -26,7 +40,7 @@
         },
         {
           "id": "b",
-          "text": "La commande n'est pas livrable : il en manque 32",
+          "text": "La commande n'est pas livrable : il en manque 4",
           "misconceptionTag": "gestion.vente.stock-a-la-date-mal-projete"
         },
         {
@@ -45,27 +59,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Compte rendu d'une visite d'un vendeur de Mobi-Cherguia :\n• la fiche du client indique une remise de 5 % déjà accordée ; le vendeur, sans l'avoir relue, a proposé 2 % ;\n• il a d'abord demandé au client la place disponible ;\n• il a ensuite montré qu'une table pliante tenait dans la petite salle ;\n• son butoir était de 900 D ; il a accepté 920 D en offrant un montage qui lui coûte 40 D.\nCoche les deux fautes commises.",
+      "prompt": "Compte rendu d'une visite d'un vendeur de Mobi-Cherguia :\n• fiche du client : remise de 5 % accordée depuis l'an dernier ;\n• le vendeur demande d'abord la place disponible ;\n• il montre ensuite une table pliante, qui tient dans la petite salle ;\n• il annonce la table à 980 D, avec une remise de 2 % ; son butoir est de 900 D, services offerts déduits ;\n• ils s'accordent sur 920 D, montage offert ; ce montage coûte 40 D au magasin.\nCoche les erreurs du vendeur.",
       "options": [
         {
           "id": "a",
-          "text": "Proposer une condition sans avoir relu la fiche"
+          "text": "Proposer une remise de 2 % à ce client"
         },
         {
           "id": "b",
-          "text": "Questionner le client avant de présenter un produit"
+          "text": "Demander la place avant de montrer un produit"
         },
         {
           "id": "c",
-          "text": "Présenter la table comme une réponse au manque de place"
+          "text": "Choisir une table pliante pour ce client"
         },
         {
           "id": "d",
-          "text": "Accepter un accord qui fait passer sous le butoir"
+          "text": "Conclure à 920 D avec le montage offert"
         },
         {
           "id": "e",
-          "text": "Accepter un prix différent de celui annoncé au départ"
+          "text": "Descendre au-dessous des 980 D annoncés"
         }
       ],
       "answerKey": {
@@ -74,12 +88,12 @@
           "d"
         ]
       },
-      "explanation": "La fiche aurait montré la remise de 5 %. L'accord ne laisse que 920 − 40 = 880 D, sous le butoir de 900 D. Questionner, répondre au besoin et concéder dans la marge sont normaux.",
+      "explanation": "Ce client a déjà 5 % : relire la fiche aurait évité de lui proposer moins. L'accord laisse 920 − 40 = 880 D, sous le butoir de 900 D. Questionner, répondre au besoin et baisser le prix dans la limite du butoir sont normaux.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Un client de Papet-Bizertine a reçu deux factures de 3 540 D et 2 360 D TTC, puis une facture d'avoir. Il a réglé 4 000 D et il doit encore 1 664 D. Quel était le montant de l'avoir, en D ?",
+      "prompt": "Un client de Papet-Bizertine a reçu deux factures de 3 540 D et 2 360 D TTC, puis une facture d'avoir. Il a réglé 4 000 D et il doit encore 1 664 D. Quel était le montant de l'avoir, en D TTC ?",
       "answerKey": {
         "value": 236,
         "unit": "D"
@@ -89,7 +103,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un grossiste a livré 50 cartons à un hôtel, qui en a accepté 46. La facture, de 2 000 D TTC, a été acceptée. Le grossiste a ensuite envoyé une facture d'avoir de 150 D, puis l'hôtel a réglé 500 D.\nCoche les affirmations exactes.",
+      "prompt": "Un grossiste a livré 50 cartons à un hôtel, qui en a accepté 46. La facture, de 2 000 D TTC, a été acceptée. Le grossiste a ensuite envoyé une facture d'avoir de 150 D pour une remise oubliée, puis l'hôtel a réglé 500 D.\nCoche les affirmations exactes.",
       "options": [
         {
           "id": "a",
@@ -123,30 +137,37 @@
       "difficulty": 3
     },
     {
-      "prompt": "Journal d'un vendeur de fours :\n• lundi : il salue un boulanger et l'écoute décrire son atelier ;\n• mercredi : il lui explique ce que tel four apporte à sa production ;\n• vendredi : le boulanger donne son accord ;\n• dix jours après : le vendeur l'appelle pour savoir s'il est satisfait.\nAucune autre action n'a été faite. Quelle étape de la négociation manque ?",
+      "type": "multi",
+      "prompt": "Un fabricant de Béja confie 20 armoires à un transporteur. Le client en accepte 18, en refuse 2 rayées pendant le trajet et signe le bon de réception pour 18. Au retour, le transporteur perd ce bon signé. Coche les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "L'argumentation",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "Le transporteur est déchargé pour les 18 armoires acceptées"
         },
         {
           "id": "b",
-          "text": "La conclusion",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "La signature du transporteur au départ suffit au fabricant comme preuve"
         },
         {
           "id": "c",
-          "text": "Le suivi après la négociation",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "Le transporteur est déchargé aussi pour les 2 armoires refusées"
         },
         {
           "id": "d",
-          "text": "La préparation"
+          "text": "Les 18 armoires acceptées appartiennent maintenant au client"
+        },
+        {
+          "id": "e",
+          "text": "Faute de bon rendu, la livraison des 18 armoires n'a pas eu lieu"
         }
       ],
-      "correctOption": "d",
-      "explanation": "L'écoute est l'accueil, l'explication l'argumentation, l'accord la conclusion et l'appel le suivi. Le vendeur n'a rien préparé avant de rencontrer le boulanger.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'acceptation décharge le transporteur, pour les seules armoires acceptées, et la livraison en transfère la propriété au client. La perte du bon n'annule pas la livraison : elle prive le fabricant de sa preuve, qui est le bon de réception signé et retourné.",
       "difficulty": 3
     }
   ]

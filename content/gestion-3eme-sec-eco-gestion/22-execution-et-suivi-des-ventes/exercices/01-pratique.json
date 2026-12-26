@@ -11,22 +11,22 @@
       "options": [
         {
           "id": "a",
-          "text": "À l'usine, tant que rien n'est payé",
+          "text": "À l'usine, car rien n'est encore payé",
           "misconceptionTag": "gestion.vente.preuve-de-livraison-mal-comprise"
         },
         {
           "id": "b",
-          "text": "À l'usine, tant que rien n'est facturé",
+          "text": "À l'usine, car rien n'est encore facturé",
           "misconceptionTag": "gestion.vente.preuve-de-livraison-mal-comprise"
         },
         {
           "id": "c",
-          "text": "Aux deux, tant que le délai de paiement court",
+          "text": "Aux deux, car le prix reste à régler",
           "misconceptionTag": "gestion.vente.preuve-de-livraison-mal-comprise"
         },
         {
           "id": "d",
-          "text": "À l'hôtel, qui en a reçu la propriété"
+          "text": "À l'hôtel, car la livraison est faite"
         }
       ],
       "correctOption": "d",
@@ -52,49 +52,54 @@
         },
         {
           "id": "b",
-          "text": "Une réclamation",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "Une réclamation"
         },
         {
           "id": "c",
-          "text": "Un butoir",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "Un argument"
         },
         {
           "id": "d",
-          "text": "Un accusé de réception",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+          "text": "Un butoir"
         }
       ],
       "correctOption": "a",
-      "explanation": "C'est une réserve exprimée avant l'accord : une objection. Une réclamation est une plainte après l'achat, et le butoir est la limite que se fixe le vendeur.",
+      "explanation": "C'est une réserve exprimée avant l'accord : une objection. Une réclamation est une plainte après l'achat, un argument est donné par le vendeur et le butoir est la limite qu'il se fixe.",
       "difficulty": 1
     },
     {
-      "prompt": "Chez une marque d'électroménager de Gabès :\n• d'abord, les dépanneurs signalent qu'une charnière casse souvent, et l'atelier la remplace par une pièce en métal ;\n• ensuite, des acheteurs inconnus viennent en disant qu'on la dit sérieuse.\nQuels effets du service après-vente apparaissent, dans cet ordre ?",
+      "type": "multi",
+      "prompt": "Pour économiser, une fabrique de réfrigérateurs ferme son service après-vente. Un an plus tard, sa directrice note cinq faits. Coche ceux que cette fermeture peut expliquer.",
       "options": [
         {
           "id": "a",
-          "text": "Image de marque, puis produits améliorés",
-          "misconceptionTag": "gestion.vente.effet-du-sav-confondu"
+          "text": "Des bons de réception signés ne reviennent plus à l'usine"
         },
         {
           "id": "b",
-          "text": "Lien avec la clientèle, puis produits améliorés",
-          "misconceptionTag": "gestion.vente.effet-du-sav-confondu"
+          "text": "L'usine ignore qu'un joint de porte se fend souvent"
         },
         {
           "id": "c",
-          "text": "Produits améliorés, puis image de marque"
+          "text": "Des commandes sont acceptées sans vérifier le stock"
         },
         {
           "id": "d",
-          "text": "Produits améliorés, puis lien avec la clientèle",
-          "misconceptionTag": "gestion.vente.effet-du-sav-confondu"
+          "text": "Le fichier ne dit plus comment les appareils servent"
+        },
+        {
+          "id": "e",
+          "text": "Des commerçants jugent la marque moins sérieuse"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Corriger la charnière à partir des pannes, c'est améliorer le produit. La réputation de sérieux qui attire des inconnus, c'est l'image de marque.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le service après-vente fait connaître les pannes, renseigne le fichier clients et soigne l'image de marque : ces trois apports disparaissent. Le retour du bon signé relève de la livraison, et le stock se vérifie avant d'accepter la commande.",
       "difficulty": 2
     },
     {

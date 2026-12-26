@@ -18,17 +18,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le 2 mai, un fournisseur a 22 bouilloires. Il attend 12 bouilloires le 12 mai. Il envisage d'accepter deux commandes : 20 bouilloires à livrer le 10 mai et 25 à livrer le 14 mai. Aucun autre mouvement n'est prévu. S'il accepte les deux et sert la première en entier, combien de bouilloires lui manqueront le 14 mai ?",
+      "prompt": "Le 2 mai, un fournisseur a 22 bouilloires. Il accepte deux commandes : 20 bouilloires à livrer le 10 mai et 25 à livrer le 14 mai. Une seule entrée est possible, le 12 mai, et il n'y a aucun autre mouvement. Il veut encore 6 bouilloires en stock après la seconde livraison. Combien de bouilloires, au moins, doit-il faire entrer le 12 mai ?",
       "answerKey": {
-        "value": 11,
+        "value": 29,
         "unit": "bouilloires"
       },
-      "explanation": "Le 10 : 22 − 20 = 2. Le 12 : 2 + 12 = 14. Il manque 25 − 14 = 11 bouilloires pour le 14 : il ne doit pas accuser réception de la seconde commande telle quelle.",
+      "explanation": "Après la première livraison : 22 − 20 = 2. Pour le 14, il faut 25 + 6 = 31. Entrée nécessaire : 31 − 2 = 29.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Au 30 avril, le compte d'un client montre : factures de doit 4 200 D et 2 600 D, avoir de 300 D, règlements 3 000 D. Une autre commande de 900 D est acceptée, pas encore facturée. Règle de l'entreprise : le reste dû, augmenté des commandes acceptées non facturées, ne dépasse pas 5 000 D. Quel montant maximal, en D, peut avoir une nouvelle commande ?",
+      "prompt": "Au 30 avril, le compte d'un client montre : factures de doit 4 200 D et 2 600 D, avoir de 300 D, règlements 3 000 D. Une autre commande de 900 D est acceptée, pas encore facturée. Tous les montants sont TTC. Règle de l'entreprise : le reste dû, augmenté des commandes acceptées non facturées, ne dépasse pas 5 000 D. Quel montant maximal, en D, peut avoir une nouvelle commande ?",
       "answerKey": {
         "value": 600,
         "unit": "D"
@@ -81,13 +81,38 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Un transporteur livre 50 chaises pour un fabricant. Le client en refuse 4, fêlées, accepte les autres et signe le bon de réception, qui revient au fabricant. Une semaine plus tard, il affirme sans preuve que 2 autres chaises manquaient. La chaise vaut 45 D HT et il n'y a ni remise ni frais. Quel montant HT, en D, le fabricant facture-t-il à bon droit ?",
+      "type": "multi",
+      "prompt": "Dossier de vente d'un fabricant de lits de Monastir :\n• 3 mai : il reçoit un bon de commande de 40 lits pour le 20 mai ;\n• 5 mai : il envoie son accusé de réception ;\n• 6 mai : il calcule le stock prévu au 20 mai, 34 lits ;\n• 20 mai : un transporteur livre 34 lits, avec un bon de livraison ;\n• le même jour : le client en accepte 32, en refuse 2 et signe le double du bon ;\n• 21 mai : le double signé revient ; le fabricant facture 34 lits.\nCoche les erreurs du fabricant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le calcul du stock fait après l'accusé de réception"
+        },
+        {
+          "id": "b",
+          "text": "Le double du bon présenté à la signature du client"
+        },
+        {
+          "id": "c",
+          "text": "Le document qui accompagne les lits du transporteur"
+        },
+        {
+          "id": "d",
+          "text": "La facture établie après le retour du double signé"
+        },
+        {
+          "id": "e",
+          "text": "La quantité de lits portée sur la facture"
+        }
+      ],
       "answerKey": {
-        "value": 2070,
-        "unit": "D"
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
       },
-      "explanation": "Acceptées : 50 − 4 = 46 chaises. L'acceptation signée prouve la livraison de ces 46 chaises ; la réclamation tardive ne la remet pas en cause ici. 46 × 45 = 2 070 D HT.",
+      "explanation": "Le stock se vérifie avant l'accusé, qui engage : 40 lits étaient promis pour 34 prévus. Avec un transporteur, il faut un bon d'expédition. On facture les 32 lits acceptés. Faire signer le double et facturer après son retour sont corrects.",
       "difficulty": 3
     }
   ]

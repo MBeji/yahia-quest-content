@@ -39,81 +39,62 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une marque d'huile étudie quatre magasins. Lequel est une moyenne surface ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Une vaste épicerie de 240 m²",
-          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
-        },
-        {
-          "id": "b",
-          "text": "Un magasin discret de 270 m²"
-        },
-        {
-          "id": "c",
-          "text": "Un supermarché de 1 050 m²",
-          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
-        },
-        {
-          "id": "d",
-          "text": "Un magasin très connu de 1 500 m²",
-          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "La moyenne surface se situe entre 250 et 1 000 m². Seuls les 270 m² sont dans cet intervalle.",
+      "type": "numeric",
+      "prompt": "Un commerçant de Kairouan a un magasin de 185 m². Il veut l'agrandir, et qu'il reste une petite surface. Combien de m² peut-il ajouter au plus ?",
+      "answerKey": {
+        "value": 65,
+        "unit": "m²"
+      },
+      "explanation": "Une petite surface va jusqu'à 250 m². 250 − 185 = 65 m².",
       "difficulty": 1
     },
     {
-      "prompt": "Mme Rym achète des caisses de sardines à un grossiste et les revend à des épiceries de sa délégation. Quel est son rôle dans ce circuit ?",
+      "prompt": "Dans un circuit de savon, Amel vend à Badr, Chiheb vend à Dalel, Dalel vend à Amel et Badr vend aux familles. Chiheb fabrique le savon. Qui est le demi-grossiste ?",
       "options": [
         {
           "id": "a",
-          "text": "Grossiste"
+          "text": "Amel"
         },
         {
           "id": "b",
-          "text": "Utilisateur final"
+          "text": "Badr"
         },
         {
           "id": "c",
-          "text": "Détaillant"
+          "text": "Chiheb"
         },
         {
           "id": "d",
-          "text": "Demi-grossiste"
+          "text": "Dalel"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Elle achète à un grossiste et revend à des détaillants, pas aux consommateurs : c'est un demi-grossiste.",
-      "difficulty": 1
+      "correctOption": "a",
+      "explanation": "La chaîne est : Chiheb (producteur) → Dalel (grossiste) → Amel (demi-grossiste) → Badr (détaillant) → familles. Amel achète au grossiste et revend au détaillant.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans la ville de Nadia, des épiceries, des supermarchés et des grossistes de diverses entreprises vendent des produits. Comment nomme-t-on l'ensemble de ces formes d'entreprises commerciales ?",
+      "prompt": "Quelle phrase emploie correctement l'expression « appareil commercial » ?",
       "options": [
         {
           "id": "a",
-          "text": "Le réseau d'une entreprise",
-          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+          "text": "L'appareil commercial d'une laiterie réunit les canaux où passe son lait"
         },
         {
           "id": "b",
-          "text": "L'assortiment d'un magasin"
+          "text": "L'appareil commercial d'une épicerie réunit les articles qu'elle propose"
         },
         {
           "id": "c",
-          "text": "Le circuit long d'un produit",
-          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+          "text": "L'appareil commercial d'une ville réunit les produits qu'on y vend"
         },
         {
           "id": "d",
-          "text": "L'appareil commercial"
+          "text": "L'appareil commercial d'une ville réunit ses épiceries et ses grossistes"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les différentes formes d'entreprises commerciales constituent l'appareil commercial. Un réseau est celui d'une seule entreprise.",
-      "difficulty": 1
+      "explanation": "L'appareil commercial est constitué des différentes formes d'entreprises commerciales. Les canaux d'une laiterie forment son réseau ; les articles d'une épicerie forment son assortiment.",
+      "difficulty": 2
     },
     {
       "type": "multi",

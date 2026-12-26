@@ -4,7 +4,7 @@
 
 Le produit est prêt, son prix est fixé, le public le connaît. Il reste à le mettre à portée de la main du client. Ce chapitre présente la distribution, ses circuits, les magasins, le choix d'un circuit et le prix le long de ce circuit.
 
-Les entreprises et les chiffres sont inventés pour s'entraîner. Les montants sont en dinars (D).
+Les entreprises et les chiffres sont inventés pour s'entraîner. Les montants sont en dinars (D) et l'on ne tient pas compte de la TVA.
 
 ## 📦 La distribution : servir le client là où il est
 
@@ -60,7 +60,7 @@ Sami, artisan de Kairouan, tisse des tapis. Il en vend dans son atelier et en co
 Ces deux chemins sont-ils de même longueur ?
 
 ::: definition
-Un **canal de distribution** est un chemin suivi par le produit jusqu'à l'**utilisateur final** (celui qui s'en sert). On parle aussi de **circuit**, en précisant sa longueur.
+Un **canal de distribution** est un chemin suivi par le produit jusqu'à l'**utilisateur final** (celui qui s'en sert). On parle aussi de **circuit**, en précisant sa longueur. Deux ventes suivent le **même canal** quand elles passent par les mêmes sortes d'intermédiaires, dans le même ordre : vendre à dix épiciers, même dans dix villes, ne fait qu'un canal.
 
 Le **réseau de distribution** d'une entreprise est l'**ensemble des canaux** qu'elle utilise. L'entreprise peut en adopter un ou plusieurs.
 
@@ -77,40 +77,40 @@ La longueur se juge au **nombre d'intermédiaires**. Le producteur et le consomm
 - **Circuit long** : plus d'un intermédiaire.
 :::
 
-::: figure Les trois circuits : on compte les intermédiaires entre le producteur et le consommateur
-<svg viewBox="0 0 360 180">
+::: figure Les trois circuits : on compte les intermédiaires entre le producteur et le client
+<svg viewBox="0 0 360 190">
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
 <rect x="10" y="30" width="70" height="30" rx="5"/>
 <rect x="280" y="30" width="70" height="30" rx="5"/>
 <rect x="10" y="90" width="70" height="30" rx="5"/>
 <rect x="145" y="90" width="70" height="30" rx="5"/>
 <rect x="280" y="90" width="70" height="30" rx="5"/>
-<rect x="10" y="140" width="70" height="30" rx="5"/>
-<rect x="100" y="140" width="70" height="30" rx="5"/>
-<rect x="190" y="140" width="70" height="30" rx="5"/>
-<rect x="280" y="140" width="70" height="30" rx="5"/>
+<rect x="10" y="150" width="70" height="30" rx="5"/>
+<rect x="100" y="150" width="70" height="30" rx="5"/>
+<rect x="190" y="150" width="70" height="30" rx="5"/>
+<rect x="280" y="150" width="70" height="30" rx="5"/>
 </g>
 <g stroke="#0f172a" stroke-width="1.5" fill="none">
 <path d="M80 45 L280 45 M272 40 L280 45 L272 50"/>
 <path d="M80 105 L145 105 M137 100 L145 105 L137 110"/>
 <path d="M215 105 L280 105 M272 100 L280 105 L272 110"/>
-<path d="M80 155 L100 155 M94 151 L100 155 L94 159"/>
-<path d="M170 155 L190 155 M184 151 L190 155 L184 159"/>
-<path d="M260 155 L280 155 M274 151 L280 155 L274 159"/>
+<path d="M80 165 L100 165 M94 161 L100 165 L94 169"/>
+<path d="M170 165 L190 165 M184 161 L190 165 L184 169"/>
+<path d="M260 165 L280 165 M274 161 L280 165 L274 169"/>
 </g>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
 <text x="180" y="20">Direct</text>
 <text x="180" y="80">Court</text>
-<text x="180" y="134">Long</text>
+<text x="180" y="142">Long</text>
 <text x="45" y="49">Producteur</text>
 <text x="315" y="49">Client</text>
 <text x="45" y="109">Producteur</text>
 <text x="180" y="109">Détaillant</text>
 <text x="315" y="109">Client</text>
-<text x="45" y="159">Producteur</text>
-<text x="135" y="159">Grossiste</text>
-<text x="225" y="159">Détaillant</text>
-<text x="315" y="159">Client</text>
+<text x="45" y="169">Producteur</text>
+<text x="135" y="169">Grossiste</text>
+<text x="225" y="169">Détaillant</text>
+<text x="315" y="169">Client</text>
 </g>
 </svg>
 :::
@@ -140,14 +140,14 @@ Direct : aucun intermédiaire ; court : un détaillant ; long : plus d'un interm
 
 ## 🏬 Les magasins selon leur surface
 
-À Sousse, la marque de biscuits Zitounette vend dans une épicerie de 40 m² et dans un hypermarché de 4 000 m².
+À Sousse, une marque de biscuits vend dans une épicerie de 40 m² et dans un hypermarché de 4 000 m².
 Comment classer ces magasins ?
 
 ::: definition
 Les magasins de vente sont classés surtout selon leur **taille** :
 
 - **petite surface** : jusqu'à 250 m² ;
-- **moyenne surface** : entre 250 et 1 000 m² ;
+- **moyenne surface** : au-delà de 250 et jusqu'à 1 000 m² ;
 - **grande surface** : au-delà de 1 000 m².
 
 Les différentes formes d'entreprises commerciales (épiceries, supermarchés, hypermarchés, grossistes…) constituent l'**appareil commercial**.
@@ -163,7 +163,7 @@ Les différentes formes d'entreprises commerciales (épiceries, supermarchés, h
 Un magasin mesure 90 m², un autre 600 m², un troisième 2 400 m².
 
 1. 90 m² ne dépasse pas 250 m² : petite surface.
-2. 600 m² est entre 250 et 1 000 m² : moyenne surface.
+2. 600 m² dépasse 250 m² sans dépasser 1 000 m² : moyenne surface.
 3. 2 400 m² dépasse 1 000 m² : grande surface.
 :::
 
@@ -180,7 +180,7 @@ Grande surface, car 1 300 m² dépasse 1 000 m².
 :::
 
 ::: retenir
-Petite : jusqu'à 250 m² ; moyenne : de 250 à 1 000 m² ; grande : au-delà de 1 000 m².
+Petite : jusqu'à 250 m² ; moyenne : au-delà de 250 et jusqu'à 1 000 m² ; grande : au-delà de 1 000 m².
 :::
 
 ## 🧭 Choisir un circuit

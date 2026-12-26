@@ -6,7 +6,7 @@ Mettre à jour et relire la fiche client ou prospect (commandes, conditions, vol
 
 ## Négocier
 
-Préparation, approche et accueil, argumentation, conclusion, suivi. Découvrir besoins et contraintes, vendre les avantages utiles, répondre aux objections, fidéliser. Un butoir par condition ; marge = prix de départ − butoir.
+Préparation, approche et accueil, argumentation, conclusion, suivi. Découvrir besoins et contraintes, vendre les avantages utiles, répondre aux objections, fidéliser. Un butoir par condition ; marge = prix de départ − butoir, donc prix de départ = butoir + marge. Un service offert consomme la marge.
 
 ## La commande
 
@@ -14,7 +14,7 @@ Vérifier quantité, qualité, coloris, taille, prix et délai. Le contrat est c
 
 ## La livraison
 
-Stock prévu à la date = stock actuel + entrées − sorties prévues. Livrable si ce stock atteint la quantité commandée. Prévenir le transporteur à temps.
+Stock prévu à la date = stock actuel + entrées − sorties prévues. Livrable si ce stock atteint la quantité commandée. Pour garder le stock minimum : quantité livrable = stock prévu − stock minimum. Date limite pour prévenir le transporteur = date de livraison − son délai.
 
 ## La réception
 
