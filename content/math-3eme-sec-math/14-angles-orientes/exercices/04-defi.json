@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : la chasse aux angles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, ABC est un triangle dont les trois angles sont aigus, avec (AB⃗, AC⃗) ≡ 2π/5 [2π]. H est son orthocentre et H′ le symétrique de H par rapport à (BC). On admet que (AB⃗, AC⃗) ≡ π − (HB⃗, HC⃗) [2π]. La mesure principale de (H′B⃗, H′C⃗) s'écrit kπ/5. Calculer k.",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "(HB⃗, HC⃗) ≡ π − 2π/5 = 3π/5. La symétrie d'axe (BC) laisse B et C, envoie H sur H′ et change le signe : (H′B⃗, H′C⃗) ≡ −3π/5, donc k = −3. Comme −3π/5 ≡ 2π/5 − π, H′ est sur le cercle circonscrit.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un cercle trigonométrique de centre O et d'origine A, le point Mₙ, pour n entier naturel, est tel que (OA⃗, OMₙ⃗) ≡ π/3 + 5nπ/12 [2π]. Quel est le plus petit n pour lequel Mₙ est diamétralement opposé à A ?",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "Il faut π/3 + 5nπ/12 ≡ π [2π], soit 4 + 5n = 12 + 24k, donc 5n = 8 + 24k. Le plus petit entier naturel solution est n = 16 (k = 3).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans le plan orienté, A, B et M sont trois points non alignés avec (MA⃗, MB⃗) ≡ π/7 [2π]. N est un point tel que (NA⃗, NB⃗) ait la mesure proposée. Coche toutes les mesures qui garantissent que N est sur le cercle passant par A, B et M.",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/7"
+        },
+        {
+          "id": "b",
+          "text": "−6π/7"
+        },
+        {
+          "id": "c",
+          "text": "8π/7"
+        },
+        {
+          "id": "d",
+          "text": "−π/7"
+        },
+        {
+          "id": "e",
+          "text": "6π/7"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "N est sur ce cercle quand (NA⃗, NB⃗) = π/7 + kπ : π/7 sur l'arc de M, et −6π/7 ≡ 8π/7 sur l'autre arc. Les valeurs −π/7 et 6π/7 donnent des points d'un autre cercle, symétrique par rapport à (AB).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, EFGH est un parallélogramme avec EF = 6, EH = 4 et (EF⃗, EH⃗) ≡ −5π/6 [2π]. Que vaut dét(EF⃗, EH⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "b",
+          "text": "−12√3",
+          "misconceptionTag": "math.geo.determinant-confondu-avec-produit-scalaire"
+        },
+        {
+          "id": "c",
+          "text": "−12"
+        },
+        {
+          "id": "d",
+          "text": "−24",
+          "misconceptionTag": "math.vec.produit-scalaire-sans-cosinus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Soit u′⃗ le vecteur EF⃗ tourné de +π/2 : (u′⃗, EH⃗) ≡ −5π/6 − π/2 ≡ 2π/3. Donc dét(EF⃗, EH⃗) = 6 × 4 × cos(2π/3) = −12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "A, B, C sont sur un cercle de centre O du plan orienté, avec (OA⃗, OB⃗) ≡ 2π/9 [2π] et (OB⃗, OC⃗) ≡ 2π/3 [2π]. La mesure principale de (BC⃗, BA⃗) s'écrit kπ/9. Calculer k.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Par Chasles, (OC⃗, OA⃗) ≡ −2π/9 − 2π/3 = −8π/9. Or 2(BC⃗, BA⃗) ≡ (OC⃗, OA⃗) ≡ −8π/9, donc (BC⃗, BA⃗) vaut −4π/9 ou 5π/9. Comme 2π/9 + 2π/3 < 2π, les points A, B, C se suivent dans le sens direct : l'angle est positif, il vaut 5π/9 et k = 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, AMB est un triangle avec (MA⃗, MB⃗) ≡ π/5 [2π] et I est le centre de son cercle inscrit. Quelle est la mesure principale de (IA⃗, IB⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/10"
+        },
+        {
+          "id": "b",
+          "text": "4π/5"
+        },
+        {
+          "id": "c",
+          "text": "−3π/5",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "d",
+          "text": "3π/5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les angles en A et B ont pour somme π − π/5 = 4π/5. I est sur les bissectrices, donc l'angle AÎB vaut π − 2π/5 = 3π/5. Les triangles AIB et AMB tournent dans le même sens : (IA⃗, IB⃗) ≡ 3π/5.",
+      "difficulty": 3
+    }
+  ]
+}

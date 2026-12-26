@@ -1,0 +1,163 @@
+{
+  "title": "Test de compréhension ⭐ : Probabilité",
+  "questions": [
+    {
+      "prompt": "On contrôle trois ampoules. Quel est le contraire de l'événement « au moins une des trois ampoules est défectueuse » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les trois ampoules sont défectueuses",
+          "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
+        },
+        {
+          "id": "b",
+          "text": "Aucune ampoule n'est défectueuse"
+        },
+        {
+          "id": "c",
+          "text": "Une seule ampoule est défectueuse",
+          "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
+        },
+        {
+          "id": "d",
+          "text": "Au plus une ampoule est défectueuse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'événement est réalisé avec une, deux ou trois ampoules défectueuses. Son contraire contient le cas qui reste : zéro, c'est-à-dire aucune ampoule défectueuse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un sac opaque contient des jetons rouges et des jetons bleus, en nombres inconnus. On tire 4000 fois un jeton avec remise et on obtient 1012 fois du rouge. Quelle estimation de la probabilité de tirer un jeton rouge est la meilleure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 0,75"
+        },
+        {
+          "id": "b",
+          "text": "Environ 0,50",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "Environ 0,34"
+        },
+        {
+          "id": "d",
+          "text": "Environ 0,25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur un grand nombre de tirages, la fréquence estime la probabilité : 1012/4000 = 0,253, soit environ 0,25. La valeur 0,75 estime la probabilité du bleu.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une toupie s'arrête sur rouge, bleu ou vert. La probabilité du bleu est le double de celle du rouge. La probabilité du vert dépasse de 0,2 celle du rouge. Quelle est la probabilité du bleu ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.4
+      },
+      "explanation": "Avec p(rouge) = x : p(bleu) = 2x et p(vert) = x + 0,2. La somme vaut 1, donc 4x + 0,2 = 1 et x = 0,2. La probabilité du bleu est 0,4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B sont deux événements incompatibles. On sait que p(A) = 0,3 et que la probabilité du contraire de B vaut 0,6. Que vaut p(A ∪ B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,90"
+        },
+        {
+          "id": "b",
+          "text": "0,58"
+        },
+        {
+          "id": "c",
+          "text": "0,70"
+        },
+        {
+          "id": "d",
+          "text": "0,12",
+          "misconceptionTag": "math.prob.somme-et-produit-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(B) = 1 − 0,6 = 0,4. A et B sont incompatibles, donc p(A ∪ B) = 0,3 + 0,4 = 0,70.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient des jetons indiscernables numérotés de 1 à 40. On en tire un au hasard. Quelle est la probabilité que son numéro soit un multiple de 4 ou un multiple de 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,35",
+          "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "0,30"
+        },
+        {
+          "id": "c",
+          "text": "0,25"
+        },
+        {
+          "id": "d",
+          "text": "0,05"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a 10 multiples de 4 et 4 multiples de 10. Les numéros 20 et 40 sont les deux. Cela fait 10 + 4 − 2 = 12 numéros, donc la probabilité 12/40 = 0,30. Les autres valeurs : 0,25 oublie les multiples de 10 seuls, 0,05 compte les seuls numéros communs.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Une urne contient 7 boules numérotées de 1 à 7. On en prélève 3. Associe à chaque façon de tirer le nombre de résultats possibles.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Les 3 boules d'un seul coup"
+        },
+        {
+          "id": "l2",
+          "text": "Une par une, sans remise, ordre noté"
+        },
+        {
+          "id": "l3",
+          "text": "Une par une, avec remise, ordre noté"
+        },
+        {
+          "id": "r1",
+          "text": "343"
+        },
+        {
+          "id": "r2",
+          "text": "210"
+        },
+        {
+          "id": "r3",
+          "text": "35"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "D'un seul coup : C₇³ = 35. Successivement sans remise : 7 × 6 × 5 = 210. Avec remise : 7³ = 343.",
+      "difficulty": 2
+    }
+  ]
+}

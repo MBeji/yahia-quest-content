@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐⭐ Boss : Chemins et comptages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un dé cubique est truqué. La probabilité de chaque face k, de 1 à 6, est proportionnelle à 7 − k. Quelle est la probabilité d'obtenir un nombre pair ? Arrondis à 10⁻³ près.",
+      "answerKey": {
+        "value": 0.429,
+        "tolerance": 0.001
+      },
+      "explanation": "Les poids des faces 1 à 6 sont 6, 5, 4, 3, 2, 1, de somme 21. Les faces paires ont les poids 5, 3 et 1, de somme 9. La probabilité est 9/21 = 3/7, soit 0,429.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois capteurs indépendants détectent une fumée avec les probabilités 0,5 ; 0,6 et 0,8. Quelle est la probabilité qu'exactement deux capteurs la détectent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,06",
+          "misconceptionTag": "math.prob.un-seul-chemin-compte"
+        },
+        {
+          "id": "b",
+          "text": "0,24",
+          "misconceptionTag": "math.prob.un-seul-chemin-compte"
+        },
+        {
+          "id": "c",
+          "text": "0,70"
+        },
+        {
+          "id": "d",
+          "text": "0,46"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Trois chemins : les deux premiers seuls 0,5 × 0,6 × 0,2 = 0,06 ; le premier et le troisième seuls 0,5 × 0,4 × 0,8 = 0,16 ; les deux derniers seuls 0,5 × 0,6 × 0,8 = 0,24. Total : 0,46.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un lot de 10 composants en contient 3 défectueux. On les teste un par un, au hasard, sans remise. Quelle est la probabilité que le premier composant défectueux soit trouvé exactement au troisième test ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.175
+      },
+      "explanation": "Il faut bon, bon, défectueux : 7/10 × 6/9 × 3/8 = 126/720 = 0,175.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On tire au sort, en une seule fois, 3 élèves parmi 6 filles et 4 garçons. Quelle est la probabilité que le groupe compte exactement 2 filles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "1/12",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "54/125",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "d",
+          "text": "1/8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les groupes possibles : C₁₀³ = 120. Les groupes favorables : C₆² × 4 = 15 × 4 = 60. La probabilité est 60/120 = 1/2.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Les dés et les pièces sont équilibrés. Range ces événements du moins probable au plus probable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au moins un 6 en deux lancers d'un dé"
+        },
+        {
+          "id": "b",
+          "text": "Au moins une pile en deux lancers d'une pièce"
+        },
+        {
+          "id": "c",
+          "text": "Aucun 6 en quatre lancers d'un dé"
+        },
+        {
+          "id": "d",
+          "text": "Une somme égale à 7 avec deux dés"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "c",
+          "b"
+        ]
+      },
+      "explanation": "Somme 7 : 6/36 ≈ 0,17. Au moins un 6 en deux lancers : 1 − 25/36 = 11/36 ≈ 0,31. Aucun 6 en quatre lancers : 625/1296 ≈ 0,48. Au moins une pile : 3/4 = 0,75.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une urne contient 6 boules numérotées de 1 à 6. On en tire 2 simultanément, au hasard. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme est paire avec la probabilité 2/5"
+        },
+        {
+          "id": "b",
+          "text": "La somme vaut 7 avec la probabilité 1/6"
+        },
+        {
+          "id": "c",
+          "text": "Le produit est pair avec la probabilité 4/5"
+        },
+        {
+          "id": "d",
+          "text": "La boule 6 est tirée avec la probabilité 1/3"
+        },
+        {
+          "id": "e",
+          "text": "La somme est impaire avec la probabilité 1/2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Il y a C₆² = 15 tirages. Somme paire : deux pairs ou deux impairs, 3 + 3 = 6, soit 2/5 ; somme impaire : 3/5. Somme 7 : 3 tirages, soit 1/5. Produit pair : 1 − 3/15 = 4/5. Boule 6 : 5 tirages, soit 1/3.",
+      "difficulty": 3
+    }
+  ]
+}
