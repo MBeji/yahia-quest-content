@@ -95,3 +95,21 @@ certaines polices). Prendre « Ā » partout : 2 fois dans `cours.md`, 1 fois da
 - **Figures** : les 4 du cours et celle du boss rendues dans Chrome et regardées. Justes, légendes conformes, clé non révélée ; un défaut (m10).
 - **Forme** : clé la plus longue 0 sur 13 QCM ; la plus courte 1 sur 13 (m3). Clés QCM réparties entre a, b, c et d. 17 questions hors QCM.
 - **Gates** : `content:check` passe ; `content:qa:strict` et `content:figures:check` ne signalent rien sur ce chapitre.
+
+## Contre-vérification (2026-12-26)
+
+**Verdict : CONFORME. 0 BLOCKER, 0 MAJOR, 0 MINOR restant.** M1, M2 et m1 à m11 vérifiés un par un dans les fichiers : tous posés. Aucune retouche de
+ma part. Script : `/tmp/claude-0/s/076569942386/scratchpad/audit-18/cv.py`.
+
+- **Valeurs nouvelles recomptées** : 6 choix numérotés et 3 partages de {A, B, C, D} ; 10 mots de 3 D et 2 H ; (a + b)⁶ ; (3x − 2)³, dont l'option c
+  vient bien de l'erreur décrite par son étiquette ; pratique Q3 : 16 − 3 = 13 ; quiz Q5 : C₁₂³ = C₁₂⁹ ; défi Q4 : 64 parties contiennent 1 et 2.
+- **Options** : dans les 13 QCM, une seule option vraie, et c'est la clé. Dans les 4 `multi`, les options vraies sont exactement celles de la clé
+  (3, 3, 3 et 4 réponses exactes). Clé strictement la plus longue ou la plus courte : 0 sur 13.
+- **M1** : le cours suffit. Il montre la division par 2! et sa raison, étend à 3! pour trois groupes, et code un trajet par un mot. Restent à
+  l'élève : C₉³ × C₆³ × C₃³ puis la division (défi Q1), le passage par M et le complémentaire (boss Q1), les cas selon le nombre de pas doubles
+  (défi Q2). Aucun de ces nombres n'est dans l'exemple. Section : 53 lignes sur 60.
+- **m4** : libellé identique dans `content/misconceptions.json` et `etiquettes/12.json`, juste et concordant en fr, en et ar. Il convient aux
+  probabilités (`12/quiz` Q5, option 0,35) comme aux cardinaux (`18/quiz` Q1, option 3).
+- **Figures** : les cinq rendues de nouveau ; « soupe » ne touche plus la branche.
+- **Gates** : `content:check` et `content:figures:check` passent. `content:tranche` sort en 0, aucune paire proche affichée pour le 18.
+  `content:qa:strict` sort en 1 : 17 erreurs, toutes des étiquettes non déclarées du chapitre 20 ; rien sur le 12 ni le 18.
