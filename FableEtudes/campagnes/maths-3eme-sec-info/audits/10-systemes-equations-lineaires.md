@@ -393,3 +393,66 @@ Données et tâches cherchées dans tous les `content/math*` (questions, cours, 
 ## Verdict
 
 **À corriger avant merge** : M1 à M9, puis m1 à m5 et m8. Aucune clé fausse. Après correction, contre-vérifier les questions remplacées et les deux dernières sections du cours.
+
+## Contre-vérification
+
+Portée : le diff depuis `0f9ab2fd4`. L'extrait sans clés attendu n'existait pas : il a été refait depuis le diff, sans afficher clés ni explications. Les 8 questions modifiées ont été résolues avant l'ouverture des clés, chaque solution reportée dans chaque équation : **8 réponses sur 8 conformes aux clés**, une seule lecture, une seule option juste, aucun distracteur éliminable sans calcul.
+
+### Constats
+
+**CV1 (MAJOR) — cours, ouverture (M1) : le remplacement retombe sur un autre exercice de `content/math/05-systemes/cours.md`.** Son `::: verifie` des l. 266-272 porte aussi sur deux prix (1 cahier + 4 stylos = 11 ; 3 cahiers + 2 stylos = 13) : même équation x + 4y = 11, même isolement x = 11 − 4y, même solution (3 ; 2). Seule la seconde équation diffère. L'affirmation « aucun équivalent trouvé » ci-dessus est donc inexacte. Données proposées, solution (5 ; 2), sans équivalent trouvé dans `content/math*` :
+
+- `un café et quatre thés coûtent 11 dinars. Deux cafés coûtent 4 dinars de plus` → `un café et quatre thés coûtent 13 dinars. Deux cafés coûtent 8 dinars de plus`
+- `L'énoncé donne x + 4y = 11, puis 2x = y + 4, soit 2x − y = 4.` → `L'énoncé donne x + 4y = 13, puis 2x = y + 8, soit 2x − y = 8.`
+- `::: exemple Résoudre x + 4y = 11 et 2x − y = 4` → `::: exemple Résoudre x + 4y = 13 et 2x − y = 8`
+- `La première équation donne x = 11 − 4y, car le coefficient de x y vaut 1.` → `La première équation donne x = 13 − 4y, car x a pour coefficient 1.` (corrige aussi CV2)
+- `2(11 − 4y) − y = 4.` → `2(13 − 4y) − y = 8.`
+- `3. 22 − 9y = 4, donc y = 2, puis x = 11 − 8 = 3.` → `3. 26 − 9y = 8, donc y = 2, puis x = 13 − 8 = 5.`
+- `4. Contrôle : 3 + 8 = 11 et 6 − 2 = 4. S = {(3 ; 2)} : un café coûte 3 dinars, un thé 2 dinars.` → `4. Contrôle : 5 + 8 = 13 et 10 − 2 = 8. S = {(5 ; 2)} : un café coûte 5 dinars, un thé 2 dinars.`
+- `« (7 ; 1) vérifie x + 4y = 11, c'est la solution ».** Or 2 × 7 − 1 = 13, et non 4.` → `« (9 ; 1) vérifie x + 4y = 13, c'est la solution ».** Or 2 × 9 − 1 = 17, et non 8.`
+
+Figure (dix remplacements, chacun trouvé une fois ; résultat regardé en PNG, I en (5 ; 2)) :
+
+- `x1="45.8" y1="82.9" x2="284" y2="142.3"` → `x1="45.8" y1="68" x2="284" y2="127.4"`
+- `x1="75.6" y1="224" x2="179.8" y2="16"` → `x1="135.1" y1="224" x2="239.4" y2="16"`
+- `x1="135.1" y1="164.6" x2="135.1" y2="105.1"` → `x1="194.7" y1="164.6" x2="194.7" y2="105.1"`
+- `x1="45.8" y1="105.1" x2="135.1" y2="105.1"` → `x1="45.8" y1="105.1" x2="194.7" y2="105.1"`
+- `cx="135.1" cy="105.1"` → `cx="194.7" cy="105.1"`
+- `x="113" y="178.6"` → `x="105.3" y="178.6"`
+- `x="164.9" y="178.6"` → `x="173" y="178.6"`
+- `x="150" y="127"` → `x="209.6" y="129"`
+- `x="242.3" y="122"` → `x="254.2" y="110"`
+- `x="192" y="33.8"` → `x="251.6" y="33.8"`
+
+**CV2 (MINOR) — cours : le pronom « y » se lit comme l'inconnue y**, dans « le coefficient de x y vaut 1 » (ouverture, réglé par CV1) et dans « le coefficient de y y est nul » (ajout de M8).
+
+- `après L₂ ↔ L₃ si le coefficient de y y est nul.` → `après L₂ ↔ L₃ si la deuxième ne contient pas y.`
+
+### Corrections contrôlées
+
+| Correction | Ancien → nouveau | Constat |
+| --- | --- | --- |
+| M1 ouverture | x + 2y = 7, 3x − y = 7 → x + 4y = 11, 2x − y = 4 | calculs et figure justes, I(3 ; 2) ; **doublon : CV1** |
+| M2 pratique 8 | abonnement, 49 → jetons, 28 | 24 et 24, puis 32 et 16 ; 20 = jetons de Lina : juste |
+| M3 quiz 5 | calculer Δ, 26 → trouver a, 7 | −1, 1 et 4 redonnés : juste |
+| M4 défi 3 | f(10) = 9,5 → montée, 5 km | 20, 5 et 15 km ; 2 h et 2 h 40 : juste |
+| M5 révision 1 | L₂ ← 2L₂ − 5L₁ → retrouver L₂ − 4L₁ | (1 −10 ; −1), (8 11 ; 13) et (0 13 ; 3) redonnés : juste |
+| M6 révision 7 | identification (3 ; 2) → y = 3 | (0 ; 3 ; 2) vérifie les trois équations : juste |
+| M7 boss 7 | (−2 ; 3), (−4 ; 3) → (2 ; 3), (4 ; 1) | S = ∅ ; les trois erreurs redonnent leur couple : juste |
+| M8 pivot à 3 | condition L₂ ↔ L₃ ajoutée | juste ; formulation : CV2 |
+| M9 mise en équation | section sans problème → classe, n = 20, moyenne 9,5 | 200/20 = 10 et 220/20 = 11 ; `::: verifie` a = 2, b = 3 ; tableau 2 × 3 : justes |
+| M9 changer d'inconnue | propriété isolée → section propre | (4 ; 3) vérifie les deux équations ; conditions sur X justes |
+| m1 Pascal | système écrit, cours et révision 4 | dx = e*d − f*b ; erreurs citées justes |
+| m2 discussion | mx + y = 2 → mx + 3y = 6 | Δ, Δx, Δy, m = 3 et m = −2 : justes ; `::: verifie` : m ≠ 10, juste |
+| m3, m4, m5 | trois phrases | justes |
+| m8 figure pratique 6 | D′ raccourcie | x + y = 5 et x − 2y = −1 ; l'étiquette « −2 » est dégagée |
+
+**Résumé** : inchangé depuis `0f9ab2fd4` ; relu, règles et conditions justes. **Affichage** : cours et résumé rendus avec `renderLesson` : aucune italique ni aucun soulignement créés, les trois lignes Pascal gardent leurs astérisques ; de même pour l'énoncé, les options et l'explication de la révision 4. **375 px** : 0 débordement (33 questions, 2 textes). **Vocabulaire** : « méthode des déterminants » ; ni « Cramer », ni déterminant d'ordre 3. **Doublons** : recherche par motifs (données et tâche) dans `content/math*` ; aucun autre que CV1.
+
+### Verdict
+
+**Non publiable en l'état, à cause de CV1.** Publiable dès que CV1 et CV2 sont appliqués ; aucune clé à changer.
+
+### Application de CV1 et CV2
+
+Les 19 remplacements sont appliqués (un seul endroit chacun). Système refait (5 ; 2), figure regardée en PNG, aucune trace des anciennes données, aucun équivalent dans `content/math*`, 375 px : 0 débordement, Prettier vert. **Le chapitre est publiable.**
