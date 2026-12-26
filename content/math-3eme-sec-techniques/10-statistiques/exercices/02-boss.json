@@ -1,0 +1,115 @@
+{
+  "title": "⚔️ Boss : L'atelier des mesures",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un élève étudie X, nombre d'interventions, à partir des effectifs marginaux 14, 16 et 10 des valeurs 0, 1 et 2. Voici sa copie.\n\n(1) n = 14 + 16 + 10 = 40\n\n(2) X̄ = (0×14 + 1×16 + 2×10)/40 = 0,9\n\n(3) La moyenne des carrés vaut (0×14 + 1×16 + 4×10)/40 = 1,4\n\n(4) V(X) = 1,4 − 0,9 = 0,5\n\n(5) σ(X) = √0,5 ≈ 0,71\n\nQuelle est la première ligne fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne 2"
+        },
+        {
+          "id": "b",
+          "text": "Ligne 3"
+        },
+        {
+          "id": "c",
+          "text": "Ligne 4"
+        },
+        {
+          "id": "d",
+          "text": "Ligne 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La variance est la moyenne des carrés moins le carré de la moyenne : 1,4 − 0,9² = 0,59. La ligne 4 retranche la moyenne sans l'élever au carré, et la ligne 5 reprend ce résultat faux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "X est le nombre de postes, Y la durée d'un réglage, en minutes.\n\n| X \\ Y | [0 ; 10[ | [10 ; 30[ |\n| --- | --- | --- |\n| 2 | 12 | 3 |\n| 4 | 6 | 9 |\n\nQuelles sont les coordonnées du point moyen G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 12,5)",
+          "misconceptionTag": "math.stat.moyenne-sans-ponderation"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 11)"
+        },
+        {
+          "id": "c",
+          "text": "(11 ; 3)",
+          "misconceptionTag": "math.vec.coordonnees-point-inversees"
+        },
+        {
+          "id": "d",
+          "text": "(3 ; 4)",
+          "misconceptionTag": "math.stat.borne-de-classe-au-lieu-du-centre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les marges de X sont 15 et 15 : X̄ = 3. Celles de Y sont 18 et 12, avec les centres 5 et 20 : Ȳ = (18×5 + 12×20)/30 = 11. D'où G(3 ; 11).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un histogramme d'amplitude unité 5 représente des durées d'intervention en minutes : [0 ; 10[ a la hauteur 7, [10 ; 15[ la hauteur 12 et [15 ; 30[ la hauteur 8. Quel pourcentage des interventions dure moins de 15 minutes ? Saisir un nombre.",
+      "answerKey": {
+        "value": 52
+      },
+      "explanation": "n = h × a/u : les effectifs sont 7×10/5 = 14, 12×5/5 = 12 et 8×15/5 = 24, soit 50 en tout. Moins de 15 minutes : 14 + 12 = 26, c'est-à-dire 52 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des masses sont réparties ainsi, en grammes : [30 ; 40[ : 14 pièces ; [40 ; 50[ : k pièces ; [50 ; 60[ : 20 pièces. Le polygone des effectifs cumulés croissants atteint la hauteur n/2 à l'abscisse 46, où n est l'effectif total. Que vaut k ? Saisir un nombre.",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "n = 34 + k et n/2 = 17 + k/2. L'interpolation donne 46 = 40 + (17 + k/2 − 14)/k × 10, donc 0,6k = 3 + 0,5k et k = 30.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le polygone des fréquences cumulées croissantes, en %, de la durée de charge de batteries (en minutes) joint les points (20 ; 0), (30 ; 16), (40 ; 56), (50 ; 88) et (60 ; 100). Quelle durée, en minutes, est dépassée par 20 % des batteries ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7,5",
+          "misconceptionTag": "math.stat.interpolation-borne-inferieure-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "31",
+          "misconceptionTag": "math.stat.cumul-croissant-decroissant-confondus"
+        },
+        {
+          "id": "c",
+          "text": "45",
+          "misconceptionTag": "math.stat.mediane-egale-centre-ou-borne-de-la-classe"
+        },
+        {
+          "id": "d",
+          "text": "47,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dépassée par 20 % signifie que 80 % sont en dessous. 80 est entre 56 et 88 : 40 + (80 − 56)/32 × 10 = 47,5 minutes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un nuage de 12 points est coupé en deux sous-nuages : 9 points de point moyen G₁, d'abscisse 4, et 3 points de point moyen G₂, d'abscisse 8. La droite (G₁G₂) a pour équation y = 3x + 2. Quelle est l'ordonnée du point moyen G du nuage entier ? Saisir un nombre.",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "L'abscisse de G est pondérée par les effectifs : (9×4 + 3×8)/12 = 60/12 = 5. G est sur (G₁G₂), donc son ordonnée est 3×5 + 2 = 17. Prendre le milieu de 4 et 8 oublie que G₁ compte trois fois plus de points.",
+      "difficulty": 3
+    }
+  ]
+}

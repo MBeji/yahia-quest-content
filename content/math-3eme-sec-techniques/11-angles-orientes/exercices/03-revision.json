@@ -1,0 +1,151 @@
+{
+  "title": "Révision ⭐⭐ : Le contrôle des réglages",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une copie écrit : « 29π/5 = 5π + 4π/5, donc la mesure principale est 4π/5. » Quel est le bon jugement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La méthode est juste : 4π/5 est dans ]−π, π]",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "b",
+          "text": "5π n'est pas un nombre entier de tours"
+        },
+        {
+          "id": "c",
+          "text": "Il fallait retirer 4π et répondre 9π/5",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "d",
+          "text": "Le reste 4π/5 devait être changé en −4π/5",
+          "misconceptionTag": "math.angle.oriente-confondu-avec-geometrique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ne retire que des multiples de 2π, et 5π n'en est pas un. 29π/5 − 3 × 2π = −π/5.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour quel entier n, avec 20 ≤ n ≤ 27, le réel nπ/4 mesure-t-il le même angle orienté que −3π/4 ? Saisir un nombre.",
+      "answerKey": {
+        "value": 21
+      },
+      "explanation": "Il faut nπ/4 = −3π/4 + 2kπ, donc n = −3 + 8k. Le seul entier de cette forme entre 20 et 27 est 21, pour k = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a (u⃗, v⃗)^ = π/6. Laquelle de ces mesures de (v⃗, w⃗) rend u⃗ et w⃗ orthogonaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2π/3"
+        },
+        {
+          "id": "b",
+          "text": "2π/3",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "c",
+          "text": "−π/3",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "d",
+          "text": "π/2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(u⃗, w⃗)^ = π/6 + (v⃗, w⃗)^. Avec −2π/3, on obtient −π/2 : les vecteurs sont orthogonaux. Avec 2π/3, −π/3 ou π/2, la mesure de (u⃗, w⃗) serait 5π/6, −π/6 ou 2π/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La mesure principale de (ox⃗, oy⃗) est π. Quelle est celle de (oy⃗, ox⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2π",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "d",
+          "text": "π"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'opposé de π est −π, qui n'appartient pas à ]−π, π]. En ajoutant 2π, on retrouve π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un parallélogramme avec (AB⃗, AD⃗)^ = 2π/5. Quelle est la mesure principale de (BC⃗, BA⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3π/5",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "b",
+          "text": "2π/5",
+          "misconceptionTag": "math.angle.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "c",
+          "text": "3π/5"
+        },
+        {
+          "id": "d",
+          "text": "−2π/5",
+          "misconceptionTag": "math.angle.vecteur-oppose-sans-pi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "BC⃗ = AD⃗ et BA⃗ = −AB⃗. Donc (BC⃗, BA⃗)^ = (AD⃗, AB⃗)^ + π = −2π/5 + π = 3π/5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "(O, i⃗, j⃗) est un repère orthonormé direct. Lequel de ces repères est indirect ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(O, j⃗, −i⃗)"
+        },
+        {
+          "id": "b",
+          "text": "(O, −i⃗, −j⃗)",
+          "misconceptionTag": "math.angle.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "c",
+          "text": "(O, −j⃗, −i⃗)"
+        },
+        {
+          "id": "d",
+          "text": "(O, −j⃗, i⃗)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(−j⃗, −i⃗)^ = (j⃗, i⃗)^ = −π/2 : ce repère est indirect. Pour les trois autres, la mesure principale vaut π/2.",
+      "difficulty": 2
+    }
+  ]
+}
