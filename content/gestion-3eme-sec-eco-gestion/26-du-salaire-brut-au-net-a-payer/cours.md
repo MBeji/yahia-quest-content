@@ -46,11 +46,11 @@ On écrit « je baisse les paies, donc mes résultats montent ». Cela tente, ca
 :::
 
 ::: verifie
-Un ouvrier n'a signé aucun papier. Il travaille chaque jour sous les ordres de son patron, qui le paie chaque samedi. Y a-t-il contrat de travail ?
+L'atelier verse 500 D à son polisseur. Que représente cette somme pour chacun ?
 
 ---
 
-Oui : la convention peut être verbale. Services, direction et rémunération sont réunis.
+Un revenu pour le polisseur, un coût pour l'atelier.
 :::
 
 ::: retenir
@@ -338,8 +338,8 @@ Le **net à payer** est la somme réellement versée au salarié. Les autres ret
 <g font-size="12" fill="#0f172a" text-anchor="start">
 <text x="115" y="69">moins la CNSS</text>
 <text x="115" y="144">moins l'IRPP</text>
-<text x="115" y="209">moins avances, acomptes,</text>
-<text x="185" y="223">cessions, oppositions</text>
+<text x="115" y="204">moins avances, acomptes,</text>
+<text x="115" y="218">cessions, oppositions</text>
 </g>
 </svg>
 :::
