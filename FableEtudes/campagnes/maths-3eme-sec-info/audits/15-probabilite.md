@@ -88,3 +88,22 @@ Sans elle, `card(A)/card(E)` ne s'applique pas (la pratique n° 4 a justement de
 
 ## Verdict
 **À corriger avant merge** : 1 BLOCKER, 7 MAJOR, 2 MINOR. 34 questions re-résolues, 34 clés exactes. Contre-vérification à faire sur les questions remplacées.
+
+## Contre-vérification (2026-12-26, commit bfa4e9c1c)
+
+Relu : tout le diff. Recalculé par énumération : boss 1, 2, 3, 4, 5, 7 ; révision 3 à 7 ; défi 2, 3, 4, 5, 7, 8. **17/17 clés exactes et uniques** ; chaque erreur citée redonne son distracteur.
+
+- **B1 : corrigé.** `readln(m, n)` reçoit 3 et 2 (séparés par une espace ou par Entrée) et vide la ligne ; `readln(rep)` reçoit 1. Puis t = 5, a = 8, b = 13, branche `rep = 1`, p = 8/20, affiché 0.40. Suivi à la main, sans compilateur. À 375 px : une instruction par ligne, aucune coupure.
+- **M1 à M6 : corrigés**, avec un défaut d'affichage en M1 (voir C1). Révision n° 4 (ordre croissant, 20/120 = 1/6) : aucune question équivalente au chapitre 14 ni dans les `content/math-*`.
+- **M7, m1, m2 : corrigés.**
+- **Ajouts : justes.** Défi 2 (un par un, avec remise), 5 (même chance pour chaque parfum), 8 (cartons indiscernables). Cours : `writeln(s / 1000 : 5 : 3)` est correct et affiche trois décimales.
+- Gates : `content:check` vert ; `content:tranche` vert (0 clé la plus longue, 0 paire proche).
+
+### C1 — MAJOR : des données de l'énoncé sont hors écran à 375 px
+Une ligne faite seulement de notation devient un bloc qui défile sans passer à la ligne. Sur téléphone, `p(d) = 0,2` du boss n° 1 est invisible sans défilement latéral, et rien ne le signale. Ce texte vient de ma proposition M1. Le même défaut existait dans deux questions que je n'avais pas relevées au premier passage. Mesuré (largeur du texte / largeur disponible) : 418/309, 417/309 et 749/309. Ce sont les trois seules lignes du chapitre dans ce cas. Seuls des retours à la ligne changent ; les trois versions corrigées tiennent dans la largeur (mesuré).
+- `exercices/02-boss.json` n° 1 : `p({a ; b}) = 0,6 ; p({b ; c}) = 0,45 ; p(d) = 0,2` → `p({a ; b}) = 0,6\np({b ; c}) = 0,45\np(d) = 0,2`
+- `quiz.json` n° 3 : `p(a) = 0,1 ; p(b) = 0,4 ; p(c) = 0,2 ; p(d) = 0,3` → `p(a) = 0,1 ; p(b) = 0,4\np(c) = 0,2 ; p(d) = 0,3`
+- `exercices/01-pratique.json` n° 4 : `p(20) = 0,1 ; p(21) = 0,25 ; p(22) = 0,15 ; p(23) = 0,2 ; p(24) = 0,05 ; p(25) = 0,25` → `p(20) = 0,1 ; p(21) = 0,25\np(22) = 0,15 ; p(23) = 0,2\np(24) = 0,05 ; p(25) = 0,25`
+
+### Verdict
+**Publiable dès que C1 est appliqué** (trois retours à la ligne, textes ci-dessus déjà vérifiés ; pas de troisième passage nécessaire). Aucun autre défaut ouvert.

@@ -366,9 +366,9 @@ Comment demander à la machine le capital après n années ?
 Placement à **intérêt composé** au taux t : à la fin de chaque année, les intérêts s'ajoutent au capital. Le capital est donc multiplié par 1 + t chaque année.
 :::
 
-| année n        | 0    | 1    | 2       | 3       |
-| -------------- | ---- | ---- | ------- | ------- |
-| capital cₙ (D) | 2000 | 2120 | 2247,20 | 2382,03 |
+| n      | 0    | 1    | 2       | 3       |
+| ------ | ---- | ---- | ------- | ------- |
+| cₙ (D) | 2000 | 2120 | 2247,20 | 2382,03 |
 
 ::: exemple Algorithme qui calcule cₙ et la somme c₁ + … + cₙ
 

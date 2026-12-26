@@ -349,11 +349,13 @@ C'est le développement de (1 + 2)ⁿ, avec a = 1 et b = 2 : la somme vaut 3ⁿ.
 Une urne contient 5 jetons numérotés de 1 à 5 et l'on en tire 2.
 Le nombre de résultats est-il le même selon la façon de tirer ?
 
-| tirage de p objets parmi n | ordre | répétition | nombre | pour 2 parmi 5 |
-| -------------------------- | ----- | ---------- | ------ | -------------- |
-| simultané                  | non   | non        | Cₙᵖ    | 10             |
-| successif sans remise      | oui   | non        | Aₙᵖ    | 20             |
-| successif avec remise      | oui   | oui        | nᵖ     | 25             |
+| tirage                | ordre | répétition | nombre |
+| --------------------- | ----- | ---------- | ------ |
+| simultané             | non   | non        | Cₙᵖ    |
+| successif sans remise | oui   | non        | Aₙᵖ    |
+| successif avec remise | oui   | oui        | nᵖ     |
+
+Ici on tire p objets parmi n. Pour 2 jetons parmi 5, les trois nombres sont, dans l'ordre du tableau, 10, 20 et 25.
 
 ::: definition
 **Avec remise** : l'objet tiré retourne dans l'urne avant le tirage suivant. **Sans remise** : il reste dehors. Deux objets de même couleur restent deux objets différents : on les compte comme s'ils étaient numérotés.

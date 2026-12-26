@@ -106,3 +106,23 @@ Explication : « Pour 200 unités de plus, X ajoute 800 D, soit 4 D par unité ;
 9. `cours.md`, méthode du choix, étape 3 : vraie seulement si l'un a les coûts fixes les plus bas et l'autre le coût variable le plus bas. Ajouter :
    « Si un processus a les deux plus bas, il est toujours le moins cher : il n'y a pas d'égalité à chercher. » `resume.md` : « Exact désir du
    client » devient « Répond au désir exact du client ».
+
+## Revérification
+
+2026-12-26, même auditeur, sur les fichiers corrigés. **Verdict : LIVRABLE.** Les 6 MAJOR et les 9 MINOR sont appliqués ; 0 BLOCKER, 0 MAJOR
+restant, 2 retouches facultatives.
+
+- **Limite** : la plupart des questions remplacées suivent les textes proposés par ce rapport. Elles ont été résolues de nouveau et recalculées par
+  script, mais ce n'est pas une lecture vierge.
+- **Clés** : toutes confirmées. Boss Q3 : 3 800 ; boss Q5 : 30 000 ; boss Q6 : 10,500 (12,500 si la salle est oubliée) ; révision Q5 : X 4 D et
+  11 600 D, Y 21 D et 3 000 D, Z 11 D et 6 000 D ; défi Q3 : a, c, e ; défi Q4 : 2.
+- **Seconde lecture** : aucune ne change une clé. Boss Q3 dit qui paie les coûts fixes, boss Q5 que les machines se réinstallent, boss Q6 que les
+  autres coûts fixes ne bougent pas (ajout utile de l'auteur).
+- **Seuil de rentabilité** : plus aucune trace, ni mot (« seuil », « marge », « bénéfice », « rentab ») ni calcul prix moins coût variable.
+- **Écart de quiz Q4** : accepté. La clé garde un « car » comme les autres options ; sa formule est un peu floue (retouche 1).
+- **Mesures** : clé la plus longue 1/11 (9 %) ; la plus courte 5/11 ; positions a 3, b 2, c 3, d 3. `content:check` passe ; `qa:strict` ne sort
+  que les étiquettes « not declared » et les « not echoed » connus ; `figures:check` ne signale rien.
+
+Retouches facultatives :
+1. `quiz` Q4, option a : « Accepter, car ce changement est possible, mais il a un coût ».
+2. `03-revision` Q5, après « puis pour 300 unités. », ajouter : « Pour chacun, les coûts fixes et le coût variable par unité ne changent pas. »

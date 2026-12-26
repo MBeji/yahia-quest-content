@@ -1,0 +1,113 @@
+{
+  "title": "⭐ Pratique : Repérer les vecteurs",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "ABCDEFGH est un cube : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. À quel vecteur la somme DC⃗ + EH⃗ + BF⃗ est-elle égale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AC⃗",
+          "misconceptionTag": "math.vec.chasles-relais-incomplet"
+        },
+        {
+          "id": "b",
+          "text": "BH⃗"
+        },
+        {
+          "id": "c",
+          "text": "AG⃗"
+        },
+        {
+          "id": "d",
+          "text": "AF⃗",
+          "misconceptionTag": "math.vec.chasles-relais-incomplet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "DC⃗ = AB⃗, EH⃗ = AD⃗ et BF⃗ = AE⃗. La somme AB⃗ + AD⃗ + AE⃗ est la grande diagonale AG⃗. AC⃗ oublie BF⃗ et AF⃗ oublie EH⃗.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère de l'espace, A(3, −1, 4) et le milieu de [AB] est I(1, 2, −1). Quelle est la cote de B ?",
+      "answerKey": {
+        "value": -6
+      },
+      "explanation": "La cote de I est la demi-somme : −1 = (4 + z)/2, donc z = −6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère de l'espace, M(2, −1, 5) et N(−1, 3, 4). Quelles sont les composantes de MN⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3, −4, 1)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "b",
+          "text": "(−3, 4, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1, 2, 9)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "(−3, 2, −1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On fait extrémité moins origine : (−1 − 2, 3 − (−1), 4 − 5) = (−3, 4, −1).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCDEFGH est un cube : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. Dans le repère (A, AB⃗, AD⃗, AE⃗), on note K le centre de la face BCGF. Quelle est la somme des trois coordonnées de K ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "K est le milieu de [BG], avec B(1, 0, 0) et G(1, 1, 1). Donc K(1 ; 0,5 ; 0,5) et la somme vaut 2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "A et B sont deux points distincts et M le point tel que AM⃗ = 3AB⃗. Quelle est l'abscisse de M dans le repère (B, A) ?",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "BM⃗ = BA⃗ + AM⃗ = BA⃗ − 3BA⃗ = −2BA⃗. L'abscisse de M dans le repère (B, A) vaut −2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ABCDEFGH est un cube : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. Quel autre sommet du cube appartient au plan 𝒫(A, AB⃗, AH⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C"
+        },
+        {
+          "id": "b",
+          "text": "E"
+        },
+        {
+          "id": "c",
+          "text": "F"
+        },
+        {
+          "id": "d",
+          "text": "G"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AG⃗ = AH⃗ + HG⃗ = AH⃗ + AB⃗ : G est dans le plan. AC⃗, AE⃗ et AF⃗ ne s'écrivent pas xAB⃗ + yAH⃗.",
+      "difficulty": 1
+    }
+  ]
+}

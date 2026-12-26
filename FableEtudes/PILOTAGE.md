@@ -187,14 +187,14 @@ Lecture des colonnes :
 | mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | 12/19 | — pas d'examen national | écrire les chapitres restants (en cours : `wip/math-3eme-sec-techniques`) |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
-| mathematiques (`math-3eme-sec-info`) | ✅ validée R-7 (2026-12-26) | 6/15 (01, 02, 11, 12, 13, 14) | — pas d'examen national | écrire les 9 chapitres restants (campagne en cours) |
+| mathematiques (`math-3eme-sec-info`) | ✅ validée R-7 (2026-12-26) | 9/15 (01, 02, 03, 04, 11, 12, 13, 14, 15) | — pas d'examen national | écrire les 6 chapitres restants (campagne en cours) |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
-| maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 18/20 | — pas d'examen national | écrire les 20 chapitres (en cours ; énoncés du manuel à ne pas reprendre marqués `[sic]` dans la fiche) |
-| mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 20/23 (01 à 20) | — pas d'examen national | écrire les chapitres 21 à 23 (campagne en cours) |
+| maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 20/20 | — pas d'examen national | — |
+| mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | ✅ 23/23 | — pas d'examen national | — |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
-| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 10/33 | — pas d'examen national | écrire les 23 chapitres restants (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 12/33 | — pas d'examen national | écrire les 21 chapitres restants (campagne en cours) |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 

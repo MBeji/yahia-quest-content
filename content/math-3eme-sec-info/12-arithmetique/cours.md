@@ -18,6 +18,7 @@ alors Pₙ est vraie pour tout entier n ≥ k. C'est le **raisonnement par récu
 :::
 
 ::: exemple Prouver que 2 + 4 + … + 2n = n(n + 1)
+
 1. **Rang de départ** n = 1 : la somme vaut 2 et 1 × 2 = 2. P₁ est vraie.
 2. **Hypothèse** : pour un n ≥ 1, on suppose 2 + 4 + … + 2n = n(n + 1).
 3. **Rang suivant** : on ajoute le terme 2(n + 1), car c'est lui qui fait passer au rang n + 1.
@@ -64,6 +65,7 @@ Si d divise a mais ne divise pas b, alors d ne divise pas a + b.
 :::
 
 ::: exemple Partager sans calculer, puis chercher n
+
 1. 7 divise 84 000 = 7 × 12 000 et 364 = 7 × 52 : il divise donc leur somme.
 2. Pour quels n > 2 le quotient (n + 5)/(n − 2) est-il un entier naturel ? On écrit n + 5 = (n − 2) + 7, pour isoler une partie fixe.
 3. Le quotient vaut 1 + 7/(n − 2) : il faut que n − 2 divise 7.
@@ -108,6 +110,7 @@ a est le **dividende**, b le **diviseur**, q le **quotient** et r le **reste**.
 :::
 
 ::: exemple 157 par 12, puis 5000 par 37
+
 1. 12 × 13 = 156 et 12 × 14 = 168 dépasse 157, donc 157 = 12 × 13 + 1 : 13 dossiers, 1 fichier.
 2. La calculatrice affiche 5000 ÷ 37 ≈ 135,135 : le quotient est la partie entière, 135.
 3. Le reste se calcule ensuite : 5000 − 37 × 135 = 5. Les décimales ne sont pas le reste.
@@ -151,6 +154,7 @@ Soit a et b deux entiers naturels non nuls. Leur **plus grand commun diviseur**,
 :::
 
 ::: exemple 42 ∧ 30 par l'algorithme d'Euclide
+
 1. 42 = 30 × 1 + 12 : les diviseurs communs de 42 et 30 sont ceux de 30 et 12.
 2. 30 = 12 × 2 + 6 : on recommence avec le diviseur et le reste.
 3. 12 = 6 × 2 + 0 : le reste est nul, on s'arrête.
@@ -170,7 +174,10 @@ En Turbo Pascal, avec a > b > 0, b contient le PGCD à la sortie de cette boucle
 ```pascal
 r := a mod b;
 while r <> 0 do
-begin a := b; b := r; r := a mod b; end;
+begin
+  a := b; b := r;
+  r := a mod b;
+end;
 ```
 
 :::
@@ -200,6 +207,7 @@ a et b, non nuls, sont **premiers entre eux** lorsque a ∧ b = 1.
 :::
 
 ::: exemple Résoudre 4a = 3b dans IN
+
 1. 3 divise 4a, et 3 est premier avec 4 : d'après Gauss, 3 divise a.
 2. On pose a = 3k ; alors 12k = 3b, donc b = 4k.
 3. Les couples (3k ; 4k) conviennent tous. Si de plus a ∧ b = 18, alors k = 18, car 3k ∧ 4k = k.
@@ -211,6 +219,7 @@ Si d = a ∧ b, a = da′ et b = db′, alors a′ ∧ b′ = 1. Conséquence : 
 :::
 
 ::: exemple Trouver a et b avec a + b = 96 et a ∧ b = 12
+
 1. On pose a = 12a′ et b = 12b′ avec a′ ∧ b′ = 1, d'où a′ + b′ = 8.
 2. Avec a ≤ b : (1 ; 7) et (3 ; 5) conviennent ; (2 ; 6) et (4 ; 4) non, car ils ne sont pas premiers entre eux.
 3. Donc (a ; b) = (12 ; 84) ou (36 ; 60), et leurs symétriques.
@@ -218,6 +227,7 @@ Si d = a ∧ b, a = da′ et b = db′, alors a′ ∧ b′ = 1. Conséquence : 
 :::
 
 ::: exemple Un code secret affine
+
 1. Une lettre de rang x (de 0 à 25) est codée par le reste de 5x + 8 par 26.
 2. Si x ≥ x′ ont le même code, 26 divise 5(x − x′).
 3. 26 est premier avec 5, donc 26 divise x − x′, qui est entre 0 et 25 : x = x′.
@@ -268,6 +278,7 @@ Avec d = a ∧ b, a = da′, b = db′ : a ∨ b = da′b′. De plus a ∧ b = 
 :::
 
 ::: exemple 24 ∨ 32
+
 1. L'algorithme d'Euclide donne 32 = 24 + 8, puis 24 = 8 × 3 : 24 ∧ 32 = 8.
 2. Donc 24 ∨ 32 = (24 × 32) ÷ 8 = 96, car le produit des deux nombres compte 8 une fois de trop.
 3. Les voyants se retrouvent toutes les 96 secondes.
@@ -307,6 +318,7 @@ Deux premiers **jumeaux** diffèrent de 2, comme 11 et 13. Tout premier p > 3 s'
 :::
 
 ::: exemple Tester 221, puis 167
+
 1. On essaie 2, 3, 5, 7, 11, 13 : 221 = 13 × 17, il est composé.
 2. Pour 167, les restes par 2, 3, 5, 7, 11 sont non nuls.
 3. Le premier suivant est 13, et 13² = 169 > 167 : inutile d'aller plus loin, 167 est premier.
@@ -346,6 +358,7 @@ Comment les faire apparaître d'un seul coup d'œil ?
 :::
 
 ::: exemple 360 et 84
+
 1. On divise par les premiers successifs : 360 = 2³ × 3² × 5 et 84 = 2² × 3 × 7.
 2. Un diviseur commun ne peut contenir que des facteurs présents dans les deux, avec le plus petit exposant : 360 ∧ 84 = 2² × 3 = 12.
 3. Un multiple commun doit contenir tous les facteurs, avec le plus grand exposant : 360 ∨ 84 = 2³ × 3² × 5 × 7 = 2520.
