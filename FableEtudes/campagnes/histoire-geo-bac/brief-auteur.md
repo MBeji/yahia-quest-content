@@ -1,0 +1,105 @@
+# Consignes — auteur d'un chapitre, التاريخ والجغرافيا, Bac Lettres et Économie-gestion (`histoire-geo-bac`)
+
+Tu écris UN chapitre complet dans `/home/user/yahia-quest-content/content/histoire-geo-bac/<slug>/`. D'autres écrivent les
+voisins : aucun autre dossier. Pas de git, pas de SQL, pas de sous-agent, aucun PDF. Élèves de 18-19 ans, deux sections
+(Lettres et Économie-gestion) : n'adresse jamais le texte à une seule des deux.
+
+## Source unique
+La section de ta leçon, fichier `FableEtudes/campagnes/histoire-geo-bac/parts/<CODE>.md` (copie exacte de la fiche
+`content/programmes-officiels/programme/bac-lettres/histoire-geo.md`, à citer dans `sources`), avec sa « Synthèse » et ses « Anomalies ». Glossaire et
+notices : `parts/HL.md` (histoire), `parts/GL.md` (géographie). Slug, titre et pages : `chapitres.tsv`.
+- **Aucune date, aucun chiffre, aucun nom, aucune citation qui ne soit dans la fiche.** Une citation entre « » est verbatim, avec
+  son auteur. Un passage donné en résumé se paraphrase sans guillemets.
+- Un élément marqué `[sic]`, `[?]`, « estimée » ou listé dans « anomalies » ne devient ni une question, ni une affirmation du cours.
+- **Statistique : l'année est dans l'énoncé** (« سنة 2009 حسب كتاب الجغرافيا »), et le cours la dit aussi. Jamais « اليوم » ou « حاليا »
+  pour un chiffre du manuel.
+- **Sujets sensibles** (colonisation, conflits, Palestine, partis, personnalités) : les mots et l'analyse du manuel, aucun jugement ni
+  adjectif ajouté. Une opinion citée est attribuée à son auteur.
+
+## À lire avant d'écrire (`/home/user/yahia-quest-content/.claude/skills/`)
+`content-engine/SKILL.md` ; `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md`, `course-figures.md`,
+`course-quality.md`, `style-guide.md`, `rewards-and-modes.md`, `expert-exercises.md` ; `prof-histoire-geo-lycee/SKILL.md` (sa carte de programme
+n'est pas une source). Modèle de forme (JSON, ton) : `content/arabe-bac/02-manhaj-bahth-ilmi/`, sans les missions `*examen*`. Lis
+les chapitres déjà écrits de `content/histoire-geo-bac/` : change la TÂCHE, pas seulement le sujet.
+
+## À écrire
+- `chapter.json` : `title`, `description`, `displayOrder`, `domain` (التاريخ / الجغرافيا), `manuel` {code, pages}, `coursePattern: "notion"`,
+  `coursePitfalls`, `sources` (programme officiel + manuel avec pages + fiche).
+- `cours.md` au patron de notion : ancrer → nommer (`::: definition`) → voir → exemple résolu (`::: exemple`, chaque pas avec son
+  « لأنّ ») → erreur typique (`::: piege`) → règle ou lien de cause à effet (`::: propriete` / `::: methode`) → `::: verifie` ; `::: retenir`.
+  **5 à 8 notions.** Histoire : une frise SVG des dates clés (dates de la fiche) ; géographie : au moins un graphique ou un schéma
+  SVG dont chaque valeur est dans la fiche. Pas de carte dessinée de mémoire : un schéma sans prétention de tracé suffit.
+  L'examen demande un مقال et une دراسة وثائق : montre comment chaque notion y sert.
+- `resume.md` : une puce par notion, même ordre, avec dates ou chiffres clés.
+- `quiz.json` : 6 questions. `exercices/01-pratique.json` (d1, practice 50/10), `02-boss.json` (d3, boss 120/30), `03-revision.json`
+  (d2, practice 75/15), `04-defi.json` (d4, challenge 300/60) : 6 questions chacun. Aucune mission d'examen (aucun sujet au corpus).
+
+## Ce qui se teste
+Lire un document (texte, tableau, graphique décrit dans l'énoncé), relier cause / facteur / conséquence, ordonner, situer, comparer deux
+espaces ou deux périodes, distinguer deux notions voisines, choisir la donnée qui prouve une idée, bâtir une إشكاليّة ou un plan. Date ou
+chiffre à restituer seul : 1 question sur 6 au plus, jamais en d3 ou d4. L'énoncé contient toute donnée dont la question a besoin.
+
+## Défauts que l'audit rejettera
+- **Clé strictement la plus longue dans plus de 20 % des questions du chapitre** (mesure : `python3 …/histoire-geo-bac/controle.py <slug>`),
+  ou clé la plus courte, seule nuancée, seule chiffrée, seule à reprendre un mot de l'énoncé.
+- Deux réponses défendables : en histoire, une cause « principale » ne se demande que si le manuel la hiérarchise.
+- Distracteur absurde, synonyme d'un autre ou vrai par ailleurs ; option « tout à la fois ».
+- Explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue le tableau, l'exemple ou le `::: verifie` du cours.
+- Question d'ordre à plusieurs ordres possibles, ou étapes déjà affichées dans l'ordre.
+- Rappel classé d3 ou d4 ; notion ou terme testé non enseigné ; règle en absolu ; cours, figure, tableau et résumé qui se contredisent.
+- Lien de cause à effet que la fiche ne donne pas. Pourcentage mal recalculé ; part confondue avec un volume ; `%` et points confondus.
+L'explication dit pourquoi la clé est juste ET pourquoi le distracteur tentant ne l'est pas.
+
+## Étiquettes
+Cherche d'abord dans `content/misconceptions.json` (`hist.*`, `geo.*`). S'il en manque une, SEULEMENT par
+`python3 /home/user/yahia-quest-content/FableEtudes/campagnes/histoire-geo-bac/addtag.py <id> "<fr>" "<en>" "<ar>"` (`hist.<famille>.<erreur>` ou
+`geo.<famille>.<erreur>`). Le libellé nomme l'erreur commise, réutilisable d'un chapitre à l'autre (ex. cause et conséquence inversées,
+part prise pour un volume). Chacun dans sa langue.
+
+## Rendu
+Pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, une ligne vide entre un tableau ou une liste
+et un `:::`. Chiffres 0-9. Puis, depuis la racine du corpus : `../engine/node_modules/.bin/prettier --config ../engine/.prettierrc --write
+"content/histoire-geo-bac/<slug>/**/*.json"` (jamais sur `cours.md` s'il a un tableau collé à un `:::`).
+
+## Validation, depuis `/home/user/engine` : lance les quatre ensemble (`&` puis `wait`)
+`npm run -s content:check` ; `content:qa:strict` ; `content:figures:check` ; `content:tranche -- --changed --fresh --strict-lessons`. 0 erreur
+sur ton chapitre. Ni `content:gates`, ni `content:catalogue`, ni `content:build`. Puis `controle.py <slug>` : clé la plus longue ≤ 20 %, et
+chaque nombre et chaque citation signalés « absents de la fiche » sont justifiés ou corrigés.
+
+## Rapport (12 lignes au plus)
+Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou citations absents de la fiche, doutes.
+
+## Leçons de l'audit du chapitre 01 (s'imposent à tous les chapitres)
+
+1. Le **plan du manuel** (titres I / II / III) ouvre le cours ; chaque notion se rattache à une de ses parties.
+2. Les **termes du manuel**, vérifiés dans le texte transcrit de la leçon, jamais ceux de la seule « Synthèse » du lecteur.
+3. Aucune distinction, typologie ou opposition absente du manuel. Une aide de méthode de ta main se présente comme telle.
+4. « لأنّ », « بسبب », « أدّى إلى » seulement si le manuel établit cette cause, et dans le seul sens qu'il donne. Pas de cause dite : on constate.
+5. Tout fait testé est **enseigné dans le cours** ; relis chaque question avec le cours sous les yeux.
+6. Le vocabulaire du patron (« حالة حدّية »…) ne paraît jamais dans le texte de l'élève.
+7. Un même piège sert une fois par chapitre, deux au plus. Aucune question ne rejoue un exemple résolu du cours.
+8. Un chiffre garde son périmètre exact (monde / Europe, année, unité). Une notion tient en 60 lignes.
+
+## Leçons de l'audit du chapitre 02
+
+9. Un « défi » (d3/d4) croise deux données, applique une notion à un cas neuf ou critique une thèse. Un rappel du cours n'est jamais un défi.
+10. Un même contenu s'interroge deux fois au plus sur tout le chapitre (quiz compris) ; l'ancrage d'une notion ne donne pas une réponse.
+11. Un schéma garde la hiérarchie et le sens de celui du manuel (sommet, base, flèches) et couvre toute la période du titre.
+12. Dans une question, deux options ne disent jamais la même chose en d'autres mots.
+13. Clé la plus longue : vise 10 à 15 %, pas le plafond de 20 %.
+
+## Leçons de l'audit du chapitre 03
+
+14. Un document fictif ne se présente jamais comme une « وثيقة » ni entre guillemets de source : « يقول تلميذ… » seulement. Sinon, un vrai document du manuel, attribué.
+15. Les notions exigées par les consignes et le lexique de la leçon (مفاهيم, « عرّف ») sont toutes définies dans le cours.
+16. Un distracteur ne s'élimine pas à sa seule forme (hors période, absurde, seul de son genre) : il faut savoir pour l'écarter.
+17. Le classement du manuel se garde (qui est rangé sous quel titre), surtout pour les partis et les régimes. Page ambiguë : pas de question.
+18. Pourcentage calculé : la valeur juste à une décimale (« 28,4 % »), pas « environ » mal arrondi ; « valeur » et « volume » distingués.
+
+## Leçons de l'audit du chapitre 04
+
+19. Question de méthode (plan, إشكالية) : vérifie que la clé couvre **exactement** le sujet donné, et qu'elle suit la partie du manuel qui y répond.
+20. Les documents exigés par les consignes et le bilan de la leçon (programmes de partis, traités, lois) sont dans le cours.
+21. Une série de chiffres se donne entière : une valeur omise qui changerait la lecture est une faute.
+22. L'énoncé ne contient pas la clé ; une traduction de ta main porte « (ترجمتنا) ».
+23. Frise : vérifie l'ordre mois par mois, pas seulement année par année.

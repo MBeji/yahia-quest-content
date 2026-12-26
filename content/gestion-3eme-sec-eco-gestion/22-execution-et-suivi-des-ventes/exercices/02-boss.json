@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le vendeur à l'épreuve",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un vendeur affiche une cuisine 2 400 D et s'est fixé un butoir de 2 160 D. Au cours de l'entretien, il a déjà offert la livraison, qui lui coûte 90 D, puis la pose, qui lui coûte 60 D. Le client demande encore une remise. Quelle remise maximale, en D, peut-il accorder sans passer son butoir ?",
+      "answerKey": {
+        "value": 90,
+        "unit": "D"
+      },
+      "explanation": "Marge : 2 400 − 2 160 = 240 D. Services déjà offerts : 90 + 60 = 150 D. Reste : 240 − 150 = 90 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fiche d'un magasin au 10 septembre : 20 tablettes. Sortie prévue le 12 : 8. Entrée prévue le 15 : 30. Une commande de 32 tablettes doit partir le 18. Le 11, le fournisseur annonce que l'entrée de 30 n'arrivera que le 22. Que peut-on conclure pour le 18 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La commande est livrable, avec 10 tablettes en reste",
+          "misconceptionTag": "gestion.vente.stock-a-la-date-mal-projete"
+        },
+        {
+          "id": "b",
+          "text": "La commande n'est pas livrable : il en manque 32",
+          "misconceptionTag": "gestion.vente.stock-a-la-date-mal-projete"
+        },
+        {
+          "id": "c",
+          "text": "La commande n'est pas livrable : il en manque 20"
+        },
+        {
+          "id": "d",
+          "text": "La commande n'est pas livrable : il en manque 12",
+          "misconceptionTag": "gestion.vente.stock-a-la-date-mal-projete"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le 18, l'entrée n'est pas encore là : 20 − 8 = 12 tablettes. Il en manque 32 − 12 = 20.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Compte rendu d'une visite d'un vendeur de Mobi-Cherguia :\n• la fiche du client indique une remise de 5 % déjà accordée ; le vendeur, sans l'avoir relue, a proposé 2 % ;\n• il a d'abord demandé au client la place disponible ;\n• il a ensuite montré qu'une table pliante tenait dans la petite salle ;\n• son butoir était de 900 D ; il a accepté 920 D en offrant un montage qui lui coûte 40 D.\nCoche les deux fautes commises.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer une condition sans avoir relu la fiche"
+        },
+        {
+          "id": "b",
+          "text": "Questionner le client avant de présenter un produit"
+        },
+        {
+          "id": "c",
+          "text": "Présenter la table comme une réponse au manque de place"
+        },
+        {
+          "id": "d",
+          "text": "Accepter un accord qui fait passer sous le butoir"
+        },
+        {
+          "id": "e",
+          "text": "Accepter un prix différent de celui annoncé au départ"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "La fiche aurait montré la remise de 5 %. L'accord ne laisse que 920 − 40 = 880 D, sous le butoir de 900 D. Questionner, répondre au besoin et concéder dans la marge sont normaux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un client de Papet-Bizertine a reçu deux factures de 3 540 D et 2 360 D TTC, puis une facture d'avoir. Il a réglé 4 000 D et il doit encore 1 664 D. Quel était le montant de l'avoir, en D ?",
+      "answerKey": {
+        "value": 236,
+        "unit": "D"
+      },
+      "explanation": "Factures : 3 540 + 2 360 = 5 900 D. Reste après règlement : 5 900 − 4 000 = 1 900 D. Avoir : 1 900 − 1 664 = 236 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le registre du service après-vente d'un fabricant de cafetières compte 40 appels en un mois :\n• 27 clients ont versé l'eau dans le bac à café, car les deux ouvertures se ressemblent ;\n• 8 signalent une résistance grillée ;\n• 5 une peinture rayée.\nQuelle modification du produit exploite le mieux ce registre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donner aux deux ouvertures des formes bien différentes"
+        },
+        {
+          "id": "b",
+          "text": "Monter une résistance plus solide sur tous les modèles"
+        },
+        {
+          "id": "c",
+          "text": "Appliquer une peinture plus résistante sur le boîtier"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter en fin de notice la liste des pannes connues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La cause la plus fréquente (27 appels sur 40) vient de la conception : les deux ouvertures se confondent. La modifier supprime la source de la majorité des appels.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Journal d'un vendeur de fours :\n• lundi : il relit la fiche d'une boulangerie et se fixe un objectif ;\n• jeudi : il salue le boulanger, l'écoute, puis explique ce que le four apporte à son atelier ;\n• jeudi soir : le boulanger dit oui ; le vendeur classe le dossier et n'y revient plus.\nQuelle étape de la négociation manque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La préparation",
+          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+        },
+        {
+          "id": "b",
+          "text": "L'approche et l'accueil",
+          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+        },
+        {
+          "id": "c",
+          "text": "La conclusion",
+          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+        },
+        {
+          "id": "d",
+          "text": "Le suivi après la négociation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La relecture de la fiche est la préparation, le salut l'accueil, l'explication l'argumentation et le oui la conclusion. Après, rien n'est suivi.",
+      "difficulty": 3
+    }
+  ]
+}
