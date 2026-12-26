@@ -71,3 +71,19 @@ le plus petit diviseur tout court. Écrire : « si n est composé, soit p son pl
 - **Figures : 2 rendues et regardées, justes.** Crible : 49 cases de 2 à 50, vertes si et seulement si premières, barrées sinon. Grille : les 12 diviseurs de 72.
   Aucun texte superposé, légendes conformes.
 - **Forme** : clé strictement la plus longue 0 fois sur 11 QCM. Étiquettes d'erreur conformes à leurs libellés. 8 notions.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Les 12 corrections (M1, m1 à m11) sont dans les fichiers, relues une à une. Aucun reste à corriger ; je n'ai rien modifié dans le chapitre.
+
+- **Calculs relancés** (`calc.py`, mis à jour pour boss Q3 et l'option d de pratique Q4) : toutes les clés, chaque option des QCM et des `multi`, tout concorde.
+  Pratique Q3 : 209 = 11 × 19, 253 = 11 × 23, 247 = 13 × 19, 223 premier. Pratique Q4 : a, b et c valent 388 800, d vaut 583 200 ; seule b n'a que des bases
+  premières. Boss Q3 : 160. Révision Q5 : 21, 15 et 25 conviennent ; 13, 22 et 39 non. Défi Q4 : 17, seule solution entre 0 et 25.
+- **Diviseurs** : nombre et somme justifiés, énoncés pour pᵃ et pᵃ × qᵇ seulement, dans le cours, le « retenir » et le résumé. Défi Q1 (trois facteurs)
+  compte des choix d'exposants, sans formule.
+- **⛔** : règle min / max absente du cours, du résumé et des explications ; l'inverse modulo 26 a disparu de l'explication du défi Q4.
+- **Doublons** : aucun. 209 figure aussi dans `math-bac-math/17`, examen 2022 principale (décomposition de 209, puis congruences), mais ici c'est un
+  distracteur d'une question de primalité. 160, 253, 21 et 22 ne rejouent aucune question.
+- **Gates** : `content:check` et `content:figures:check` verts. `content:tranche --chapters 20` vert : clé la plus longue 0 sur 11, aucun candidat gabarit. Il
+  signale une paire proche (0,47), révision Q4 et défi Q4 : voulue, l'une fait crypter quatre lettres, l'autre décrypter un rang avec d'autres coefficients.
+  `content:qa:strict` sort en 1 : 13 erreurs, toutes au chapitre 21 (étiquettes `math.vec.*` non déclarées). Aucune ligne, erreur ou avertissement, sur le 20.

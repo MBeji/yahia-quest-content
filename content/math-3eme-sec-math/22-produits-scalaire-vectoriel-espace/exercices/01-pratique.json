@@ -1,0 +1,122 @@
+{
+  "title": "⭐ Pratique : Premiers produits dans l'espace",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un tétraèdre régulier d'arête 6. Calculer AB⃗.CA⃗.",
+      "answerKey": {
+        "value": -18
+      },
+      "explanation": "CA⃗ = −AC⃗. La face ABC est équilatérale : AB⃗.AC⃗ = 6 × 6 × 1/2 = 18. Donc AB⃗.CA⃗ = −18.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'espace orienté, u⃗ ∧ v⃗ a pour composantes (1, −2, 3). Quelles sont les composantes de v⃗ ∧ u⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, −2, 3)",
+          "misconceptionTag": "math.vec.produit-vectoriel-ordre-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(−3, 2, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(−1, 2, −3)"
+        },
+        {
+          "id": "d",
+          "text": "(1, 2, 3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le produit vectoriel est antisymétrique : v⃗ ∧ u⃗ = −(u⃗ ∧ v⃗), soit (−1, 2, −3).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux vecteurs ont pour normes ‖u⃗‖ = 3 et ‖v⃗‖ = 7. Quelle est la plus petite valeur possible de u⃗.v⃗ ?",
+      "answerKey": {
+        "value": -21
+      },
+      "explanation": "D'après Cauchy-Schwarz, |u⃗.v⃗| ≤ 21. La valeur −21 est atteinte quand les vecteurs sont colinéaires et de sens contraires.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La base (i⃗, j⃗, k⃗) est orthonormée directe. Que vaut k⃗ ∧ j⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i⃗",
+          "misconceptionTag": "math.vec.produit-vectoriel-ordre-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−i⃗"
+        },
+        {
+          "id": "c",
+          "text": "0⃗"
+        },
+        {
+          "id": "d",
+          "text": "j⃗ + k⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "j⃗ ∧ k⃗ = i⃗. En échangeant l'ordre, on change le signe : k⃗ ∧ j⃗ = −i⃗.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct, AB⃗ a pour composantes (2, 1, −2) et AC⃗ (1, 2, 2). Calculer l'aire du triangle ABC.",
+      "answerKey": {
+        "value": 4.5
+      },
+      "explanation": "AB⃗ ∧ AC⃗ a pour composantes (6, −6, 3), de norme 9. L'aire du triangle est la moitié : 4,5.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans une base orthonormée, coche tous les vecteurs unitaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2/3, −1/3, 2/3)"
+        },
+        {
+          "id": "b",
+          "text": "(1/3, 1/3, 1/3)"
+        },
+        {
+          "id": "c",
+          "text": "(0, −1, 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1/2, 1/2, 1/2)"
+        },
+        {
+          "id": "e",
+          "text": "(√2/2, 0, −√2/2)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Un vecteur est unitaire si x² + y² + z² = 1. C'est le cas pour 4/9 + 1/9 + 4/9, pour 1 et pour 1/2 + 1/2. Les deux autres donnent 1/3 et 3/4.",
+      "difficulty": 1
+    }
+  ]
+}

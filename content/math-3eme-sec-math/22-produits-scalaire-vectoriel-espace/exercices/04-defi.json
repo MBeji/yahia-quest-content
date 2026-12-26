@@ -1,0 +1,123 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : L'architecte des solides",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "ABCDEFGH est un cube d'arête 4. I, J, K, L, M, N sont les milieux de [BC], [CD], [DH], [HE], [EF], [FB]. On admet que IJKLMN est un hexagone régulier plan, de centre O, milieu de [AG]. Calculer le volume de la pyramide de sommet A et de base IJKLMN.",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "Le côté IJ vaut 2√2, donc l'aire de l'hexagone est 6 × (√3/4) × 8 = 12√3. Dans un repère orthonormé porté par les arêtes, AG⃗(4, 4, 4) est orthogonal à IJ⃗(−2, 2, 0) et à JK⃗(−2, 0, 2) : (AO) est la hauteur, de longueur 2√3. Le volume vaut 12√3 × 2√3/3 = 24.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 1 et M est un point variable de la diagonale [AG]. Quelle est la plus petite valeur de l'aire du triangle MBD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/3",
+          "misconceptionTag": "math.vec.aire-triangle-sans-demi"
+        },
+        {
+          "id": "b",
+          "text": "√2/4"
+        },
+        {
+          "id": "c",
+          "text": "√3/6"
+        },
+        {
+          "id": "d",
+          "text": "1/6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans (A, AB⃗, AD⃗, AE⃗), M(t, t, t). BD⃗ ∧ BM⃗ = (t, t, 1 − 2t), de norme au carré 6t² − 4t + 1. Le minimum, pour t = 1/3, est 1/3. L'aire vaut la moitié de √(1/3), soit √3/6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCDEFGH est un pavé droit : ABCD est un rectangle, E, F, G, H sont au-dessus de A, B, C, D. On donne AB = 5 et AE = 3. Calculer AD pour que les diagonales (AG) et (BH) soient orthogonales.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Dans un repère orthonormé porté par les arêtes, avec AD = d : AG⃗(5, d, 3) et BH⃗(−5, d, 3). Le produit scalaire vaut −25 + d² + 9. Il est nul pour d² = 16, donc d = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "A, B, C, D sont quatre points non coplanaires de l'espace orienté et s⃗ = AB⃗ ∧ AC⃗ + AC⃗ ∧ AD⃗ + AD⃗ ∧ AB⃗. Coche tous les vecteurs égaux à s⃗.",
+      "options": [
+        {
+          "id": "a",
+          "text": "BC⃗ ∧ BD⃗"
+        },
+        {
+          "id": "b",
+          "text": "BD⃗ ∧ BC⃗"
+        },
+        {
+          "id": "c",
+          "text": "CD⃗ ∧ CB⃗"
+        },
+        {
+          "id": "d",
+          "text": "AB⃗ ∧ CD⃗"
+        },
+        {
+          "id": "e",
+          "text": "DB⃗ ∧ DC⃗"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "En écrivant BC⃗ = AC⃗ − AB⃗ et BD⃗ = AD⃗ − AB⃗, on développe BC⃗ ∧ BD⃗ et on retrouve s⃗. Le même calcul depuis C et depuis D donne CD⃗ ∧ CB⃗ et DB⃗ ∧ DC⃗. BD⃗ ∧ BC⃗ est l'opposé de s⃗.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux vecteurs vérifient ‖u⃗‖ = 3, ‖v⃗‖ = 5 et ‖u⃗ + v⃗‖ = 8. Calculer ‖2u⃗ − v⃗‖.",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "‖u⃗ + v⃗‖ = ‖u⃗‖ + ‖v⃗‖ : c'est le cas d'égalité de Minkowski. Les vecteurs sont colinéaires de même sens, donc v⃗ = (5/3) u⃗. Alors 2u⃗ − v⃗ = (1/3) u⃗, de norme 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une base orthonormée directe, i'⃗ a pour composantes (1/3)(2, 2, 1) et j'⃗ (1/3)(1, −2, 2). Ils sont unitaires et orthogonaux. Quel vecteur k'⃗ fait de (i'⃗, j'⃗, k'⃗) une base orthonormée directe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/3)(−2, 1, 2)",
+          "misconceptionTag": "math.vec.produit-vectoriel-ordre-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(1/3)(2, −1, −2)"
+        },
+        {
+          "id": "c",
+          "text": "(1/3)(2, 1, −2)",
+          "misconceptionTag": "math.vec.produit-vectoriel-composante-j-signe"
+        },
+        {
+          "id": "d",
+          "text": "(1/3)(−2, −1, 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le vecteur cherché est i'⃗ ∧ j'⃗ : orthogonal aux deux, de norme 1 et dans le bon sens. Le calcul donne (1/9)(6, −3, −6) = (1/3)(2, −1, −2).",
+      "difficulty": 3
+    }
+  ]
+}

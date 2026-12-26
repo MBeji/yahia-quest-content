@@ -1,0 +1,96 @@
+{
+  "title": "⭐⭐⭐ Boss : Le gardien de la troisième dimension",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un tétraèdre avec AC = 8 et BD = 6. E, F, G, H sont les milieux de [AD], [BC], [AB] et [CD]. Calculer EF⃗.GH⃗.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "2 EF⃗ = AC⃗ + DB⃗ et 2 GH⃗ = AC⃗ + BD⃗. Donc 4 EF⃗.GH⃗ = (AC⃗ − BD⃗).(AC⃗ + BD⃗) = AC² − BD² = 28. Le produit vaut 7.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'espace orienté, u⃗ et v⃗ vérifient ‖u⃗‖ = 3, ‖v⃗‖ = 5 et u⃗.v⃗ = 9. Calculer ‖u⃗ ∧ v⃗‖.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "cos α = 9/15 = 3/5, donc sin α = 4/5 car α est entre 0 et π. La norme vaut 3 × 5 × 4/5 = 12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé direct. Le plan P a pour vecteurs directeurs u⃗(1, 0, 1) et v⃗(0, 1, 2). Le plan Q a pour vecteur normal n⃗(m, 1, 3). Pour quel réel m les plans P et Q sont-ils perpendiculaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 5",
+          "misconceptionTag": "math.vec.produit-vectoriel-composante-j-signe"
+        },
+        {
+          "id": "b",
+          "text": "m = −3"
+        },
+        {
+          "id": "c",
+          "text": "m = 1"
+        },
+        {
+          "id": "d",
+          "text": "m = −1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un vecteur normal à P est u⃗ ∧ v⃗ = (−1, −2, 1). Les plans sont perpendiculaires si (u⃗ ∧ v⃗).n⃗ = 0, soit −m − 2 + 3 = 0, donc m = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'espace orienté, ABC est un triangle rectangle en A avec AB = 2 et AC = 6. Les points M tels que AM⃗ ∧ AB⃗ = AC⃗ forment une droite parallèle à (AB). À quelle distance de (AB) se trouve-t-elle ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Soit H le projeté de M sur (AB). ‖AM⃗ ∧ AB⃗‖ = MH × AB (distance d'un point à une droite). Cette norme doit valoir AC = 6, donc MH = 6/2 = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé direct. A(1, 1, 1), B(2, 2, 1), C(1, 2, 2) et D(4, 1, t). Pour quelles valeurs de t le volume du tétraèdre ABCD vaut-il 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 4 ou t = −8"
+        },
+        {
+          "id": "b",
+          "text": "t = 10 uniquement"
+        },
+        {
+          "id": "c",
+          "text": "t = 0 ou t = −4",
+          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+        },
+        {
+          "id": "d",
+          "text": "t = 10 ou t = −14"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AB⃗ ∧ AC⃗ = (1, −1, 1) et AD⃗(3, 0, t − 1) : leur produit scalaire vaut t + 2. On veut |t + 2|/6 = 2, soit |t + 2| = 12 : t = 10 ou t = −14.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base orthonormée, les réels a, b, c vérifient a² + b² + c² = 4. Quelle est la plus grande valeur possible de 2a − b + 2c ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Avec u⃗(a, b, c) et v⃗(2, −1, 2), l'expression est u⃗.v⃗. Cauchy-Schwarz donne u⃗.v⃗ ≤ 2 × 3 = 6, atteint pour u⃗ = (2/3) v⃗.",
+      "difficulty": 3
+    }
+  ]
+}

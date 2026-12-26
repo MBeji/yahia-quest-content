@@ -1,0 +1,156 @@
+{
+  "title": "⭐⭐ Révision : Lieux, distances et pièges",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "A, B et C sont trois points non alignés de l'espace orienté. Quel est l'ensemble des points M tels que AB⃗ ∧ CM⃗ = 0⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite passant par C et parallèle à (AB)"
+        },
+        {
+          "id": "b",
+          "text": "Le plan passant par C et perpendiculaire à (AB)"
+        },
+        {
+          "id": "c",
+          "text": "La droite passant par C et perpendiculaire à (AB)"
+        },
+        {
+          "id": "d",
+          "text": "La droite passant par A et parallèle à (BC)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ est non nul, donc le produit est nul si et seulement si CM⃗ est colinéaire à AB⃗. Les points M forment la droite passant par C et parallèle à (AB).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'espace orienté, deux vecteurs vérifient ‖u⃗ ∧ v⃗‖ = 5. Calculer ‖(u⃗ + v⃗) ∧ (u⃗ − v⃗)‖.",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "En développant : u⃗ ∧ u⃗ − u⃗ ∧ v⃗ + v⃗ ∧ u⃗ − v⃗ ∧ v⃗ = −2 (u⃗ ∧ v⃗). La norme vaut 2 × 5 = 10.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct, les droites D et Δ sont parallèles, de vecteur directeur u⃗(2, 2, 1). D passe par A(1, 0, 2) et Δ par B(7, 3, 2). Calculer la distance entre D et Δ.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "La distance cherchée est celle de A à Δ. AB⃗(6, 3, 0) et AB⃗ ∧ u⃗ = (3, −6, 6), de norme 9. Comme ‖u⃗‖ = 3, la distance vaut 9/3 = 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "u⃗ et v⃗ sont deux vecteurs non nuls de l'espace orienté. Associe chaque égalité à ce qu'elle dit d'eux.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "u⃗.v⃗ = 0"
+        },
+        {
+          "id": "l2",
+          "text": "u⃗.v⃗ = ‖u⃗‖ × ‖v⃗‖"
+        },
+        {
+          "id": "l3",
+          "text": "u⃗.v⃗ = −‖u⃗‖ × ‖v⃗‖"
+        },
+        {
+          "id": "l4",
+          "text": "‖u⃗ ∧ v⃗‖ = |u⃗.v⃗|"
+        },
+        {
+          "id": "r1",
+          "text": "Ils sont orthogonaux"
+        },
+        {
+          "id": "r2",
+          "text": "Ils sont colinéaires de même sens"
+        },
+        {
+          "id": "r3",
+          "text": "Ils sont colinéaires de sens contraires"
+        },
+        {
+          "id": "r4",
+          "text": "Leur angle vaut π/4 ou 3π/4"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "cos α vaut 0, 1 ou −1 dans les trois premiers cas. Dans le dernier, sin α = |cos α|, donc α = π/4 ou 3π/4.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "u⃗, v⃗ et w⃗ sont trois vecteurs non nuls de l'espace orienté. Coche toutes les affirmations toujours vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si u⃗ ∧ v⃗ = 0⃗, alors u⃗ et v⃗ sont colinéaires"
+        },
+        {
+          "id": "b",
+          "text": "Si u⃗ ∧ v⃗ = u⃗ ∧ w⃗, alors v⃗ = w⃗"
+        },
+        {
+          "id": "c",
+          "text": "Si u⃗ et v⃗ sont normaux à un même plan, alors u⃗ ∧ v⃗ = 0⃗"
+        },
+        {
+          "id": "d",
+          "text": "Si u⃗ ⊥ w⃗ et v⃗ ⊥ w⃗, alors u⃗ et v⃗ sont colinéaires"
+        },
+        {
+          "id": "e",
+          "text": "u⃗ ∧ v⃗ est orthogonal à u⃗ + v⃗"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La première et la troisième viennent du cours. La cinquième aussi : u⃗ ∧ v⃗ est orthogonal à u⃗ et à v⃗. La deuxième est fausse avec w⃗ = v⃗ + u⃗. La quatrième est fausse avec i⃗ et j⃗, tous deux orthogonaux à k⃗.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "A, B, C, D sont quatre points distincts tels que (AB) et (CD) soient orthogonales. On donne CA = 7, CB = 5 et DB = 1. Calculer DA.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les droites sont orthogonales, donc CA² − CB² = DA² − DB². Ainsi DA² = 49 − 25 + 1 = 25, et DA = 5.",
+      "difficulty": 2
+    }
+  ]
+}

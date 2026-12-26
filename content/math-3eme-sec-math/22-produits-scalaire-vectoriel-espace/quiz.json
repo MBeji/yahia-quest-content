@@ -1,0 +1,183 @@
+{
+  "title": "Test de compréhension ⭐ : Produits scalaire et vectoriel dans l'espace",
+  "questions": [
+    {
+      "prompt": "ABCDEFGH est un cube : ABCD est la base, E, F, G, H sont au-dessus de A, B, C, D. Son arête mesure 4. Que vaut EB⃗.EG⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32",
+          "misconceptionTag": "math.vec.produit-scalaire-sans-cosinus"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "16√2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les segments [EB], [EG] et [BG] sont des diagonales de faces, de longueur 4√2. Le triangle EBG est équilatéral, donc EB⃗.EG⃗ = 4√2 × 4√2 × cos(π/3) = 16.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé (O, i⃗, j⃗, k⃗), un vecteur u⃗ vérifie u⃗.i⃗ = −4, u⃗.j⃗ = 4 et u⃗.k⃗ = 7. Calculer ‖u⃗‖.",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "En base orthonormée, les composantes de u⃗ sont u⃗.i⃗, u⃗.j⃗ et u⃗.k⃗ : u⃗(−4, 4, 7). Donc ‖u⃗‖ = √(16 + 16 + 49) = 9.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "ABCDEFGH est un cube : ABCD est la base, E, F, G, H sont au-dessus de A, B, C, D. La base (AB⃗, AD⃗, AE⃗) est directe. Coche toutes les bases directes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(AD⃗, AE⃗, AB⃗)"
+        },
+        {
+          "id": "b",
+          "text": "(AD⃗, AB⃗, AE⃗)"
+        },
+        {
+          "id": "c",
+          "text": "(−AB⃗, −AD⃗, AE⃗)"
+        },
+        {
+          "id": "d",
+          "text": "(AB⃗, AD⃗, −AE⃗)"
+        },
+        {
+          "id": "e",
+          "text": "(AE⃗, AB⃗, AD⃗)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Un échange ou un changement de signe inverse l'orientation. Les deux permutations circulaires demandent deux échanges : elles sont directes. Deux signes changés gardent le sens. Un seul échange, ou un seul signe, donne une base indirecte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'espace orienté, deux vecteurs u⃗ et v⃗ vérifient ‖u⃗‖ = 4, ‖v⃗‖ = 5 et ‖u⃗ ∧ v⃗‖ = 10. Que peut valoir leur angle géométrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3 ou 2π/3",
+          "misconceptionTag": "math.vec.produit-vectoriel-sinus-cosinus"
+        },
+        {
+          "id": "b",
+          "text": "π/6 seulement"
+        },
+        {
+          "id": "c",
+          "text": "π/6 ou 5π/6"
+        },
+        {
+          "id": "d",
+          "text": "π/3 seulement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "‖u⃗ ∧ v⃗‖ = 4 × 5 × sin α = 10 donne sin α = 1/2. Entre 0 et π, deux angles conviennent : π/6 et 5π/6.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "ABCDEFGH est un cube : ABCD est la base, E, F, G, H sont au-dessus de A, B, C, D. Son arête vaut 1 et la base (AB⃗, AD⃗, AE⃗) est directe. Associe chaque produit vectoriel à son résultat.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "AB⃗ ∧ AD⃗"
+        },
+        {
+          "id": "l2",
+          "text": "AD⃗ ∧ AB⃗"
+        },
+        {
+          "id": "l3",
+          "text": "AE⃗ ∧ AB⃗"
+        },
+        {
+          "id": "l4",
+          "text": "AB⃗ ∧ DC⃗"
+        },
+        {
+          "id": "r1",
+          "text": "AE⃗"
+        },
+        {
+          "id": "r2",
+          "text": "EA⃗"
+        },
+        {
+          "id": "r3",
+          "text": "AD⃗"
+        },
+        {
+          "id": "r4",
+          "text": "0⃗"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "AB⃗ ∧ AD⃗ = AE⃗. Changer l'ordre donne l'opposé, EA⃗. Par permutation circulaire, AE⃗ ∧ AB⃗ = AD⃗. Enfin DC⃗ = AB⃗ : le produit d'un vecteur par lui-même est nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux plans P et Q ont pour vecteurs normaux n⃗ et n'⃗. Quelle égalité caractérise P perpendiculaire à Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n⃗ ∧ n'⃗ = 0⃗"
+        },
+        {
+          "id": "b",
+          "text": "n⃗ . n'⃗ = 0"
+        },
+        {
+          "id": "c",
+          "text": "n⃗ . n'⃗ = 1"
+        },
+        {
+          "id": "d",
+          "text": "‖n⃗‖ = ‖n'⃗‖"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux plans sont perpendiculaires si et seulement si leurs vecteurs normaux sont orthogonaux, donc n⃗.n'⃗ = 0. Un produit vectoriel nul signifierait des vecteurs colinéaires : les plans seraient parallèles.",
+      "difficulty": 1
+    }
+  ]
+}
