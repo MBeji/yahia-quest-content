@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des arcs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Résoudre dans ℝ : tan 3x = tan x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = kπ/2",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "b",
+          "text": "x = 2kπ",
+          "misconceptionTag": "math.trig.periode-des-solutions-errone"
+        },
+        {
+          "id": "c",
+          "text": "x = kπ"
+        },
+        {
+          "id": "d",
+          "text": "x = kπ/4",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Hors des valeurs interdites, 3x = x + kπ donne x = kπ/2. Or x = π/2 + nπ n'a pas de tangente : ces valeurs sont rejetées, et il reste x = kπ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de solutions l'équation cos 5x = 1/3 a-t-elle dans [0 ; π] ? Saisir un nombre.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "On pose X = 5x, qui décrit [0 ; 5π], soit deux tours et demi. Il y a 2 solutions par tour complet (4), plus 1 sur le dernier demi-tour [4π ; 5π], où le cosinus passe une fois par 1/3 : au total 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre dans [0 ; π] l'inéquation 2cos 2x + 1 ≤ 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[π/3 ; 2π/3]"
+        },
+        {
+          "id": "b",
+          "text": "[2π/3 ; 4π/3]",
+          "misconceptionTag": "math.trig.coefficient-interne-oublie"
+        },
+        {
+          "id": "c",
+          "text": "[π/6 ; 5π/6]",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "[0 ; π/3] ∪ [2π/3 ; π]",
+          "misconceptionTag": "math.trig.inequation-arc-errone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos 2x ≤ −1/2 avec 2x ∈ [0 ; 2π] donne 2x ∈ [2π/3 ; 4π/3], donc x ∈ [π/3 ; 2π/3].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions dans [0 ; 2π[ de 2cos²x + √3 cos x = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{5π/6 ; 7π/6}",
+          "misconceptionTag": "math.trig.division-par-facteur-perd-solutions"
+        },
+        {
+          "id": "b",
+          "text": "{π/2 ; 5π/6 ; 7π/6 ; 3π/2}"
+        },
+        {
+          "id": "c",
+          "text": "{π/6 ; π/2 ; 3π/2 ; 11π/6}",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "d",
+          "text": "{π/2 ; 2π/3 ; 4π/3 ; 3π/2}",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos x (2cos x + √3) = 0 : cos x = 0 donne π/2 et 3π/2 ; cos x = −√3/2 donne 5π/6 et 7π/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Résoudre dans ℝ : tan²x − (1 + √3) tan x + √3 = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −π/4 + kπ ou x = −π/3 + kπ",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "b",
+          "text": "x = π/4 + 2kπ ou x = π/3 + 2kπ",
+          "misconceptionTag": "math.trig.periode-des-solutions-errone"
+        },
+        {
+          "id": "c",
+          "text": "x = π/4 + kπ ou x = π/6 + kπ",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "d",
+          "text": "x = π/4 + kπ ou x = π/3 + kπ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec t = tan x, le trinôme t² − (1 + √3)t + √3 = (t − 1)(t − √3) donne t = 1 ou t = √3 : x = π/4 + kπ ou x = π/3 + kπ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Résoudre dans [0 ; 2π[ l'inéquation 2sin²x + 3 sin x + 1 < 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "]7π/6 ; 3π/2[ ∪ ]3π/2 ; 11π/6["
+        },
+        {
+          "id": "b",
+          "text": "]7π/6 ; 11π/6[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "]π/6 ; π/2[ ∪ ]π/2 ; 5π/6[",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "d",
+          "text": "[0 ; 7π/6[ ∪ ]11π/6 ; 2π[",
+          "misconceptionTag": "math.trig.inequation-arc-errone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le trinôme en t = sin x est négatif entre ses racines −1 et −1/2 : −1 < sin x < −1/2. On obtient ]7π/6 ; 11π/6[ privé de 3π/2, où sin x = −1.",
+      "difficulty": 3
+    }
+  ]
+}

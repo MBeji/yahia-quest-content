@@ -1,0 +1,160 @@
+{
+  "title": "Compréhension ⭐ : Le produit scalaire",
+  "questions": [
+    {
+      "prompt": "u⃗ et v⃗ sont non nuls et u⃗.v⃗ = −‖u⃗‖ × ‖v⃗‖. Quelle est la mesure principale de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "−π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'égalité impose cos (u⃗, v⃗)^ = −1 : les vecteurs sont colinéaires et de sens contraires, la mesure principale est π. La valeur 0 donnerait +‖u⃗‖ × ‖v⃗‖.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "A, H et B sont alignés, A entre H et B, avec AB = 7 et AH = 3. C est sur la perpendiculaire à (AB) en H. Que vaut AB⃗.AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−21"
+        },
+        {
+          "id": "b",
+          "text": "21",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "−70"
+        },
+        {
+          "id": "d",
+          "text": "70"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "H est le projeté de C sur (AB) et AH⃗ est de sens contraire à AB⃗ : AB⃗.AC⃗ = −7 × 3 = −21. Le nombre 10 = HB ne convient pas, car la projection se mesure à partir de A.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le développement de (2u⃗ − v⃗)² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4u⃗² − 2u⃗.v⃗ + v⃗²",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "b",
+          "text": "4u⃗² − v⃗²",
+          "misconceptionTag": "math.alg.carre-difference-ecrit-difference-carres"
+        },
+        {
+          "id": "c",
+          "text": "2u⃗² − 4u⃗.v⃗ + v⃗²",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        },
+        {
+          "id": "d",
+          "text": "4u⃗² − 4u⃗.v⃗ + v⃗²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(2u⃗ − v⃗)² = (2u⃗)² − 2 × (2u⃗).v⃗ + v⃗² = 4u⃗² − 4u⃗.v⃗ + v⃗². Le réel 2 est élevé au carré dans le premier terme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(1 ; 2), B(4 ; 0) et C(3 ; 7). Que vaut BA⃗.BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−17",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "−23",
+          "misconceptionTag": "math.vec.ps-coordonnees-croisees"
+        },
+        {
+          "id": "d",
+          "text": "49",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "BA⃗(−3 ; 2) et BC⃗(−1 ; 7) : BA⃗.BC⃗ = (−3) × (−1) + 2 × 7 = 17. En prenant AB⃗ au lieu de BA⃗, on trouverait −17.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, u⃗(3 ; 4). Quel est l'ensemble des points M tels que u⃗.OM⃗ = 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite 3x + 4y = 10"
+        },
+        {
+          "id": "b",
+          "text": "La droite 4x − 3y = 10",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La droite 3x + 4y = 2"
+        },
+        {
+          "id": "d",
+          "text": "La droite 4x + 3y = 10",
+          "misconceptionTag": "math.vec.ps-coordonnees-croisees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec M(x ; y), u⃗.OM⃗ = 3x + 4y : l'ensemble est la droite 3x + 4y = 10, de vecteur normal u⃗. Elle est à la distance 10/5 = 2 de O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(−1 ; 1) et B(7 ; 5). Lequel de ces points M vérifie MA⃗.MB⃗ = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M(3 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "M(7 ; 11)",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "M(1 ; 7)"
+        },
+        {
+          "id": "d",
+          "text": "M(7 ; 3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour M(1 ; 7) : MA⃗(−2 ; −6) et MB⃗(6 ; −2), donc MA⃗.MB⃗ = −12 + 12 = 0. Le point (3 ; 3) est le milieu de [AB] : il donne −20, et non 0.",
+      "difficulty": 2
+    }
+  ]
+}
