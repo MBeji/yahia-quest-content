@@ -7,27 +7,28 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Une bille est lancée en biais vers le haut ; on néglige l’air. Imaginons que son poids disparaisse juste quand elle atteint le sommet de sa trajectoire. Comment bougerait-elle ensuite ?",
+      "prompt": "Un corps en chute libre se déplace sur une droite verticale. Pendant des durées égales successives, il parcourt 25 cm, puis 15 cm, puis 5 cm. Dans quel sens se déplace-t-il, et quel est le sens de son poids ?",
       "options": [
         {
           "id": "a",
-          "text": "Droite verticale, dirigée vers le bas"
+          "text": "Il descend, son poids est vers le bas"
         },
         {
           "id": "b",
-          "text": "Droite horizontale, vitesse constante"
+          "text": "Il monte, son poids est vers le haut",
+          "misconceptionTag": "phys.grav.force-dans-sens-du-mouvement"
         },
         {
           "id": "c",
-          "text": "La même courbe qu’avant, jusqu’au sol"
+          "text": "Il monte, son poids est vers le bas"
         },
         {
           "id": "d",
-          "text": "Aucun : elle s’arrêterait à cette hauteur"
+          "text": "Il descend, son poids est vers le haut"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Au sommet, la vitesse est horizontale. Sans aucune force, le principe de l’inertie la conserve.",
+      "correctOption": "c",
+      "explanation": "Les distances diminuent : le corps ralentit. Le poids, toujours dirigé vers le bas, ralentit un corps qui monte ; il accélérerait un corps qui descend.",
       "difficulty": 2
     },
     {
@@ -57,37 +58,36 @@
       "difficulty": 2
     },
     {
-      "prompt": "Valeurs de ‖g⃗‖ à la surface, en N·kg⁻¹ :\n\n| Lune | Mars | Terre | Jupiter |\n|---|---|---|---|\n| 1,6 | 3,7 | 9,8 | 24,9 |\n\nUn dynamomètre indique 18,5 N quand on y suspend un corps immobile de masse 5,0 kg. Sur quel astre se trouve-t-on ?",
+      "prompt": "Valeurs de ‖g⃗‖ à la surface, en N·kg⁻¹ :\n\n| Lune | Mars | Terre | Jupiter |\n|---|---|---|---|\n| 1,6 | 3,7 | 9,8 | 24,9 |\n\nUn dynamomètre indique 29,4 N quand on y suspend un corps sur Terre. Sur un autre astre, avec le même corps, il indique 4,8 N. Quel est cet astre ?",
       "options": [
         {
           "id": "a",
-          "text": "Sur la Lune"
+          "text": "Jupiter"
         },
         {
           "id": "b",
-          "text": "Sur la Terre",
+          "text": "Un astre absent du tableau",
           "misconceptionTag": "phys.grav.masse-poids-confondus"
         },
         {
           "id": "c",
-          "text": "Sur Mars"
+          "text": "La Lune"
         },
         {
           "id": "d",
-          "text": "Sur Jupiter"
+          "text": "Mars"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le dynamomètre mesure le poids : ‖g⃗‖ = 18,5 / 5,0 = 3,7 N·kg⁻¹, la valeur de Mars.",
-      "difficulty": 1
+      "explanation": "La masse du corps est 29,4 / 9,8 = 3,0 kg, la même partout. Sur l’autre astre, ‖g⃗‖ = 4,8 / 3,0 = 1,6 N·kg⁻¹ : c’est la Lune.",
+      "difficulty": 2
     },
     {
       "prompt": "Deux planètes sphériques A et B ont la même masse. À la surface de A, un astronaute se sent « plus léger » qu’à la surface de B. Que peut-on en déduire ?",
       "options": [
         {
           "id": "a",
-          "text": "Le diamètre de A est plus petit que celui de B",
-          "misconceptionTag": "phys.grav.distance-surface-au-lieu-des-centres"
+          "text": "Le diamètre de A est plus petit que celui de B"
         },
         {
           "id": "b",
@@ -116,8 +116,7 @@
         },
         {
           "id": "b",
-          "text": "Dans la paire de bois",
-          "misconceptionTag": "phys.grav.distance-surface-au-lieu-des-centres"
+          "text": "Dans la paire de bois"
         },
         {
           "id": "c",
@@ -126,7 +125,8 @@
         },
         {
           "id": "d",
-          "text": "Aucune : au contact, pas d’attraction"
+          "text": "Aucune : d vaut zéro au contact",
+          "misconceptionTag": "phys.grav.distance-surface-au-lieu-des-centres"
         }
       ],
       "correctOption": "a",
