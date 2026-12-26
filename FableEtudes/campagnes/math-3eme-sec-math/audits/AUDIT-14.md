@@ -72,3 +72,23 @@ moyen de le reconnaître. Remplacer l'étape 4 par : « On garde l'arc situé, p
 
 **m6. `exercices/02-boss.json` Q6 : difficulté 3 pour une lecture du cours.** Les conditions 0 [2π] et π [2π] y sont résolues mot pour mot. Passer
 `difficulty` à 2.
+
+## Contre-vérification (26/12)
+
+**Verdict : CONFORME. M1 et m1 à m6 traités, 0 constat restant.** Contrôle fait sur les fichiers ; rien n'a été modifié par l'auditeur.
+
+- **M1, boss Q5** : clé −1 confirmée. A(0, 0), B(6, 0) : l'arc où (MA⃗, MB⃗) vaut 2π/3 est sur le cercle de centre (3, −√3), et (AB⃗, AO⃗) y vaut −π/6 ;
+  l'autre centre possible, (3, √3), donne π/3 et −2π/3, donc est exclu. Énoncé complet, explication juste. Question numérique : ni option, ni
+  étiquette, ni indice. Plus aucun rayon à calculer : le doublon de 2ᵉ a disparu, et aucun autre exercice de 2ᵉ ne pose cette question.
+- **Boss Q5 dans le chapitre** : quiz Q5 (paire signalée, 0,51) s'arrête à (OA⃗, OB⃗) ; boss Q1 part d'un triangle isocèle donné. Ici, il faut
+  passer du lieu au centre, puis à l'angle à la base et à son signe. Pas un doublon.
+- **m2, défi Q5** : clé 5 confirmée par coordonnées (A, B, C à 0, 2π/9, 8π/9) ; 5π/9 ne figure plus dans l'énoncé ; explication juste.
+- **m1** : étiquette `vecteur-oppose-sans-pi` sur b (−π/3), a sans étiquette. **m6** : difficulté 2.
+- **m3** : `<title>` corrigé ; les 7 figures rendues à nouveau, image identique à la précédente. **m4** : « ≡ » aux deux endroits. **m5** : étape 4 juste et
+  conforme à la figure (T sous (AB), arc gardé au-dessus).
+- **Autres clés** : inchangées, toujours 30 justes sur 30.
+- **Gates** : `content:check` et `content:figures:check` passent. `content:qa:strict` : 23 erreurs, toutes au chapitre 16 (étiquettes non fusionnées),
+  aucune ligne sur le 14. `content:tranche` (chapitre 14) : clé la plus longue 0 sur 14, aucun gabarit, 6 paires proches, toutes internes.
+- **Paires proches, admises** : pratique Q3 et boss Q1, quiz Q5 et boss Q5 (voir plus haut) ; les quatre autres (quiz Q2, boss Q4, révision Q1 et Q4)
+  se ressemblent par la phrase « Quelle est la mesure principale », pas par la tâche : réduire, enchaîner par Chasles, réduire un négatif, gérer
+  un coefficient négatif.
