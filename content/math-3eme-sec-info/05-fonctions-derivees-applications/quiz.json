@@ -1,0 +1,127 @@
+{
+  "questions": [
+    {
+      "prompt": "La fonction f est dérivable sur un intervalle I et f′ est nulle sur I. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f prend seulement la valeur 0 sur I"
+        },
+        {
+          "id": "b",
+          "text": "f prend une seule valeur sur I"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = x + c, avec c constant, sur I"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = cx, avec c constant, sur I"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′ nulle sur un intervalle équivaut à f constante : une seule valeur, qui n'est pas forcément 0. Les fonctions x + c et cx ont pour dérivées 1 et c, qui ne sont pas nulles en général.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f et g sont dérivables sur un intervalle I. Quelle est la dérivée du produit f × g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′ × g′",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "b",
+          "text": "f′g − fg′"
+        },
+        {
+          "id": "c",
+          "text": "f′g + fg′"
+        },
+        {
+          "id": "d",
+          "text": "(f′g − fg′)/g²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(fg)′ = f′g + fg′ : un seul facteur est dérivé dans chaque terme. f′ × g′ dérive chaque morceau séparément ; (f′g − fg′)/g² est la dérivée du quotient f/g.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit le polynôme suivant.\nP(x) = 2x³ + 4x² − 9x + 1\nQuelle est sa dérivée seconde P″(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12x + 8"
+        },
+        {
+          "id": "b",
+          "text": "6x² + 8x − 9"
+        },
+        {
+          "id": "c",
+          "text": "12x² + 8"
+        },
+        {
+          "id": "d",
+          "text": "6x + 8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "P′(x) = 6x² + 8x − 9, puis P″(x) = 12x + 8. La réponse 6x² + 8x − 9 s'arrête à la première dérivée ; dans 12x² + 8, l'exposant de x n'a pas baissé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est dérivable sur un intervalle ouvert contenant 2 et f′(2) = 0. Quelle information de plus donne un maximum local en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′ est négative avant 2, positive après",
+          "misconceptionTag": "math.ana.variations-lues-hors-signe-derivee"
+        },
+        {
+          "id": "b",
+          "text": "f′ est positive avant 2, positive après",
+          "misconceptionTag": "math.ana.derivee-nulle-extremum-sans-changement"
+        },
+        {
+          "id": "c",
+          "text": "f(2) est positif et f′ ne change pas de signe"
+        },
+        {
+          "id": "d",
+          "text": "f′ est positive avant 2, négative après"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Près de 2, f doit monter puis descendre : f′ passe de + à −. Le passage de − à + donne un minimum ; sans changement de signe strict, on n'a pas cette montée suivie d'une descente ; le signe de f(2) n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le théorème qui relie le signe de f′ au sens de variation de f demande une hypothèse sur l'ensemble étudié. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est symétrique par rapport à 0"
+        },
+        {
+          "id": "b",
+          "text": "C'est un intervalle"
+        },
+        {
+          "id": "c",
+          "text": "Il ne contient pas le réel 0"
+        },
+        {
+          "id": "d",
+          "text": "Il contient ses deux extrémités"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction f est dérivable sur un intervalle I. Sur une réunion d'intervalles comme IR*, la conclusion peut être fausse : −1/x a une dérivée positive mais n'est pas croissante sur IR*.",
+      "difficulty": 2
+    }
+  ]
+}
