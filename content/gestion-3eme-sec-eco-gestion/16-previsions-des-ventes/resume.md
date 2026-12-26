@@ -11,8 +11,12 @@
 | --- | --- |
 | Valeur | quantité × prix |
 | Taux d'accroissement | (N − N-1) ÷ N-1 × 100 |
-| Prévision | départ × (1 + taux) |
+| Prévision | départ × (1 + taux), avec 8 % = 0,08 |
+| Valeur de départ | arrivée ÷ (1 + taux) |
 | Part de marché | ventes de l'entreprise ÷ ventes du marché × 100 |
+| Marché | ventes de l'entreprise ÷ part, avec 12 % = 0,12 |
 | Marge commerciale | prix de vente − coût d'achat |
+| Marge, taux sur le prix de vente | prix de vente × taux |
+| Marge, taux sur le coût d'achat | coût d'achat × taux |
 
 > ⚠️ Une part « augmentée de 10 % » n'est pas une part augmentée de 10 points. Un taux de marge dit toujours sur quoi il porte.

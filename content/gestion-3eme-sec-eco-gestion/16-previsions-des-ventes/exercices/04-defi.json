@@ -62,24 +62,37 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Une entreprise est passée de 400 000 D de ventes en N-1 à 460 000 D en N. Les ventes de sa branche, elle comprise, sont passées de 2 000 000 D à 2 200 000 D. Si chacune garde son taux d'accroissement, quelle sera la part de marché de l'entreprise en N+1, en % arrondi au centième ?",
-      "answerKey": {
-        "value": 21.86,
-        "unit": "%",
-        "tolerance": 0.005
-      },
-      "explanation": "Entreprise : taux 15 %, soit 529 000 D en N+1. Branche : taux 10 %, soit 2 420 000 D. Part : 529 000 ÷ 2 420 000 × 100 = 21,86 %.",
+      "prompt": "Ventes HT de deux représentants en N : Hela 60 000 D, Nizar 40 000 D. Pour N+1, on prévoit 5 % de plus pour Hela et 30 % de plus pour Nizar. Que deviendront les ventes de Hela et sa part dans le total, à l'unité près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses ventes montent, et sa part monte à 63 %"
+        },
+        {
+          "id": "b",
+          "text": "Ses ventes montent, et sa part reste à 60 %"
+        },
+        {
+          "id": "c",
+          "text": "Ses ventes montent, et sa part tombe à 55 %"
+        },
+        {
+          "id": "d",
+          "text": "Ses ventes reculent, et sa part tombe à 55 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Hela : 60 000 × 1,05 = 63 000 D. Nizar : 40 000 × 1,30 = 52 000 D. Total : 115 000 D. Part de Hela : 63 000 ÷ 115 000 × 100 = 54,78 %, soit 55 %, contre 60 % en N. Elle vend plus, mais le total monte plus vite.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Les vendeurs d'une savonnerie prévoient 5 000 boîtes pour N+1. Les spécialistes annoncent deux effets successifs : la publicité ajoute 12 % aux quantités, puis une hausse du prix en retire 8 %. Le prix passe de 10 D à 11 D. Quel chiffre d'affaires prévoient-ils, en D ?",
+      "prompt": "Les vendeurs d'une savonnerie prévoient 5 000 boîtes pour N+1. Les spécialistes annoncent deux effets successifs : la publicité ajoute 12 % aux quantités, puis l'arrivée d'un concurrent en retire 8 %. Le prix passe aussi de 10 D à 11 D. Quel chiffre d'affaires prévoient-ils, en D ?",
       "answerKey": {
         "value": 56672,
         "unit": "D"
       },
-      "explanation": "Publicité : 5 000 × 1,12 = 5 600 boîtes. Prix : 5 600 × 0,92 = 5 152 boîtes. Valeur au nouveau prix : 5 152 × 11 = 56 672 D.",
+      "explanation": "Publicité : 5 000 × 1,12 = 5 600 boîtes. Concurrent : 5 600 × 0,92 = 5 152 boîtes. Valeur au nouveau prix : 5 152 × 11 = 56 672 D.",
       "difficulty": 3
     },
     {

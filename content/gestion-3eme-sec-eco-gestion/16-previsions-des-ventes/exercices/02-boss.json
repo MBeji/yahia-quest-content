@@ -29,12 +29,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. L'an prochain, le marché atteindra 3 600 000 D et elle veut y vendre 360 000 D. De quel pourcentage sa part de marché doit-elle augmenter (hausse relative, et non en points) ?",
+      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. L'an prochain, le marché atteindra 3 600 000 D et elle veut y vendre 378 000 D. De quel pourcentage sa part de marché doit-elle augmenter (hausse relative, et non en points), en % avec deux décimales ?",
       "answerKey": {
-        "value": 25,
-        "unit": "%"
+        "value": 31.25,
+        "unit": "%",
+        "tolerance": 0.005
       },
-      "explanation": "Part visée : 360 000 ÷ 3 600 000 = 10 %. Hausse relative : (10 − 8) ÷ 8 × 100 = 25 %. L'écart est de 2 points, mais ce n'est pas la hausse relative.",
+      "explanation": "Part visée : 378 000 ÷ 3 600 000 = 10,5 %. Hausse relative : (10,5 − 8) ÷ 8 × 100 = 31,25 %. L'écart est de 2,5 points, mais ce n'est pas la hausse relative.",
       "difficulty": 3
     },
     {
@@ -61,8 +62,7 @@
         },
         {
           "id": "c",
-          "text": "Sami progresse plus vite et il gagne plus de dinars",
-          "misconceptionTag": "gestion.commercial.taux-montant-confondus"
+          "text": "Sami progresse plus vite et il gagne plus de dinars"
         },
         {
           "id": "d",
@@ -74,13 +74,37 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Un magasin d'électroménager a vendu 180 000 D HT en N et prévoit 10 % de plus en N+1. Sa marge commerciale représente 25 % du prix de vente HT. Quelle marge commerciale prévoit-il pour N+1, en D ?",
+      "type": "multi",
+      "prompt": "Une société d'eaux minérales prépare une prévision en janvier N :\n• Trois vendeurs annoncent 5 000, 4 000 et 3 000 packs pour l'année N.\n• Le service commercial fait le total dès leur réception : 12 000 packs.\n• Les spécialistes ajoutent 10 %, car une publicité est prévue : 13 200 packs.\n• La direction décide avec ce chiffre d'une usine qui ouvrira en N+4.\nCoche tous les défauts de cette démarche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les spécialistes ont tenu compte de la publicité"
+        },
+        {
+          "id": "b",
+          "text": "Les chiffres des vendeurs n'ont pas été vérifiés"
+        },
+        {
+          "id": "c",
+          "text": "Les vendeurs ont été consultés avant les spécialistes"
+        },
+        {
+          "id": "d",
+          "text": "L'horizon de la prévision ne convient pas à la décision"
+        },
+        {
+          "id": "e",
+          "text": "La prévision est donnée en volume et non en valeur"
+        }
+      ],
       "answerKey": {
-        "value": 49500,
-        "unit": "D"
+        "correct": [
+          "b",
+          "d"
+        ]
       },
-      "explanation": "Chiffre d'affaires N+1 : 180 000 × 1,10 = 198 000 D. Marge : 198 000 × 25 % = 49 500 D.",
+      "explanation": "Il manque l'ajustement : le total est fait sans vérification. Une prévision de l'année N est à court terme, une usine pour N+4 demande du long terme. Consulter d'abord les vendeurs et étudier la publicité sont des étapes normales, et une prévision peut être en volume.",
       "difficulty": 3
     }
   ]

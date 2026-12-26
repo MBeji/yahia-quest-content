@@ -19,7 +19,7 @@ La fonction commerciale définit ainsi le **chiffre d'affaires** à venir, c'est
 
 ::: exemple Ce que la prévision de Selma déclenche
 
-1. Le service des achats programme le sucre et les amandes : les approvisionnements suivent le programme des ventes.
+1. Le service des achats programme le sucre et les amandes : les approvisionnements suivent le programme des ventes. Pour 6 000 boîtes à 0,200 kg de sucre, il faut 1 200 kg de sucre.
 2. Le service financier prépare ses **budgets** (des prévisions chiffrées de recettes et de dépenses).
 3. La direction commerciale fixe un objectif à chaque vendeur.
 
@@ -59,7 +59,7 @@ L'**horizon** d'une prévision est la durée qu'elle couvre. On distingue le **c
 
 Le **budget de fonctionnement** est la prévision chiffrée de l'activité courante. Le long terme demande de bien connaître le marché, l'économie du pays et du monde, les techniques et la politique.
 
-::: figure Plus on s'éloigne d'aujourd'hui, plus la période couverte est longue
+::: figure De l'immédiat au long terme, la période couverte s'allonge (barres sans échelle)
 <svg viewBox="0 0 360 180">
 <g stroke="#0f172a" stroke-width="1.5" fill="#0f6e56" fill-opacity="0.15">
 <rect x="92" y="20" width="36" height="24" rx="4"/>
@@ -119,7 +119,7 @@ La démarche généralement suivie compte trois étapes : la **consultation des 
 
 On consulte vendeurs et représentants parce qu'ils sont en relation avec le marché. Les spécialistes tiennent compte de l'**environnement** de l'entreprise : les facteurs autour d'elle qui agissent sur ses ventes, comme la **variation du produit**, de la **publicité** et du **prix**. D'autres démarches sont possibles.
 
-::: figure La prévision monte du terrain vers les spécialistes, qui regardent l'environnement
+::: figure La prévision part du terrain et arrive aux spécialistes, qui regardent l'environnement
 <svg viewBox="0 0 360 220">
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
 <rect x="20" y="16" width="190" height="40" rx="6"/>
@@ -261,7 +261,7 @@ La librairie Amal a fait 200 000 D de ventes en N-1 et 230 000 D en N. N désign
 Comment dire sa progression, puis prévoir N+1 ?
 
 ::: definition
-Le **taux d'accroissement** compare deux périodes : **(valeur N − valeur N-1) ÷ valeur N-1 × 100**. S'il est négatif, c'est une **régression**. La prévision se calcule alors : **valeur prévue = valeur de départ × (1 + taux)**.
+Le **taux d'accroissement** compare deux périodes : **(valeur N − valeur N-1) ÷ valeur N-1 × 100**. S'il est négatif, c'est une **régression**. La prévision se calcule alors avec le taux écrit en nombre décimal (8 % = 8 ÷ 100 = 0,08) : **valeur prévue = valeur de départ × (1 + taux)**.
 :::
 
 En sens inverse : **valeur de départ = valeur d'arrivée ÷ (1 + taux)**. Quand la croissance se répète d'un mois à l'autre, chaque mois part du mois précédent.
@@ -273,6 +273,7 @@ En sens inverse : **valeur de départ = valeur d'arrivée ÷ (1 + taux)**. Quand
 3. Son rayon papier passe de 50 000 à 47 000 D : −6 %, une régression.
 4. Son rayon jeux atteint 99 000 D après 10 % de hausse : avant, il faisait 99 000 ÷ 1,10 = 90 000 D.
 5. Ses agendas : 5 000 D en mars, puis 10 % de plus chaque mois : avril 5 500 D, mai 6 050 D.
+6. Elle prévoyait 20 000 D de cartes et en vend 23 000 D : (23 000 − 20 000) ÷ 20 000 × 100 = 15 % de plus que prévu.
 
 :::
 
@@ -299,6 +300,8 @@ Que pèse chaque représentant ? Que pèse la société ?
 
 ::: definition
 La **part** d'un produit ou d'un représentant = ses ventes ÷ ventes totales de l'entreprise × 100. La **part de marché** = ventes de l'entreprise ÷ ventes de tout le marché × 100. Le marché comprend aussi les concurrents. Les ventes de toutes les entreprises d'une même activité forment les ventes de la **branche**.
+
+En sens inverse, avec la part écrite en nombre décimal (12 % = 0,12) : **ventes de l'entreprise = marché × part** ; **marché = ventes de l'entreprise ÷ part**. Le même calcul vaut pour la part d'un représentant et le total de l'entreprise.
 :::
 
 Deux hausses à ne pas confondre : « la part augmente de 20 % » la multiplie par 1,20 ; « la part augmente de 20 **points** » ajoute 20 à son pourcentage.
