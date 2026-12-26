@@ -106,3 +106,13 @@ Aucune question identique ou re-chiffrée avec les chapitres 01 à 19, `physique
 - `content:check`, `content:qa:strict` (0 erreur, 0 avertissement), `check-figures`, débordement de texte (0 sur 15 figures), prettier : verts.
 - `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/15, positions a 4 · b 3 · c 4 · d 4, 0 paire proche, 0 gabarit.
 - Figures corrigées et figure neuve rendues et regardées. Aucune balise HTML hors SVG.
+
+## Contre-vérification
+
+**Verdict : conforme, chapitre prêt à livrer.** Dépôt réel comparé fichier par fichier à la copie corrigée de l'audit : seuls les deux écarts annoncés diffèrent.
+
+- **Quiz n° 1, option d** (« vers le haut, suivant la normale ») : accepté, et meilleur que le texte proposé, « dans ses yeux », qui contredisait la chaussée presque noire. L'option reste fausse : l'incidence des phares n'est pas nulle.
+- **Révision n° 3, option c** (« la vitre diffuse dans tous les sens la lumière de la pièce ») : accepté. Fausse, puisque la même vitre est transparente la nuit ; l'étiquette de diffusion correspond à l'erreur.
+- **Questions remplacées ou à réponse changée, résolues de nouveau** : quiz n° 1 c, pratique n° 1 a (rayon à 180°) et n° 3 (12,5 s), boss n° 6 c (20 cm), révision n° 2 c et n° 3 a, défi n° 2 (55°). Clés et explications justes.
+- **Figure de la pratique n° 1** rendue et regardée : miroir à 30°, SI à 60°, rayons 1 à 4 de 30° en 30°, hachures du côté non réfléchissant, aucune étiquette sur un trait.
+- **Contrôles sur le dépôt** : `content:check`, `content:qa:strict`, `content:tranche` (clé la plus longue 0/15, positions 4-3-4-4), `check-figures`, débordement (0 sur 15) et prettier verts ; aucune balise HTML hors SVG.
