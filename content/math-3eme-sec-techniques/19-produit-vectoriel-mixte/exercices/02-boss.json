@@ -1,0 +1,165 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître des orientations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "‖u⃗‖ = 3, ‖v⃗‖ = 5 et u⃗.v⃗ = −9. Que vaut ‖u⃗ ∧ v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "15",
+          "misconceptionTag": "math.vec.vectoriel-sinus-oublie"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cos θ = −9/15 = −3/5. Comme θ est entre 0 et π, sin θ = √(1 − 9/25) = 4/5, et la norme vaut 15 × 4/5 = 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗ et v⃗ ne sont pas colinéaires. Pour quel réel m les vecteurs 2u⃗ + v⃗ et mu⃗ + 3v⃗ sont-ils colinéaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 6"
+        },
+        {
+          "id": "b",
+          "text": "m = −6",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "m = 3/2"
+        },
+        {
+          "id": "d",
+          "text": "m = 2/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(2u⃗ + v⃗) ∧ (mu⃗ + 3v⃗) = 6u⃗ ∧ v⃗ + m v⃗ ∧ u⃗ = (6 − m) u⃗ ∧ v⃗. Comme u⃗ ∧ v⃗ ≠ 0⃗, il faut m = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Repère orthonormé direct : A(2, 0, 0) et B(1, t, 2). Pour quels réels t le triangle OAB a-t-il pour aire √13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 3 seulement",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "t = −3 ou t = 3"
+        },
+        {
+          "id": "c",
+          "text": "Aucun réel t",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "t = −9 ou t = 9",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "OA⃗ ∧ OB⃗ = (0, −4, 2t), de norme √(16 + 4t²). L'aire est la moitié : √(4 + t²). Elle vaut √13 quand t² = 9, soit t = −3 ou t = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Repère orthonormé direct. Un levier tourne autour de O. En A, avec OA⃗(2, 1, 0), agit F⃗(0, 0, 3) ; en B, avec OB⃗(−4, −2, 0), agit F′⃗(0, 0, m). Pour quel réel m la somme des deux moments en O est-elle nulle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −3/2"
+        },
+        {
+          "id": "b",
+          "text": "m = 6"
+        },
+        {
+          "id": "c",
+          "text": "m = 3/2"
+        },
+        {
+          "id": "d",
+          "text": "m = 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "OA⃗ ∧ F⃗ = (3, −6, 0) et OB⃗ ∧ F′⃗ = (−2m, 4m, 0). La somme (3 − 2m, −6 + 4m, 0) est nulle pour m = 3/2 : deux fois plus loin de O, il faut une force deux fois plus petite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Repère orthonormé direct. P est le plan passant par A(2, 1, 0), de vecteurs directeurs u⃗(1, 0, 1) et v⃗(0, 1, 2). Pour quels réels t le point B(3, 1, t) est-il du même côté de P que O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t < 1"
+        },
+        {
+          "id": "b",
+          "text": "t > 5",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
+        },
+        {
+          "id": "c",
+          "text": "t < 5",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
+        },
+        {
+          "id": "d",
+          "text": "t > 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (−1, −2, 1). Avec AO⃗(−2, −1, 0), le produit (u⃗ ∧ v⃗).AO⃗ vaut 2 + 2 = 4, positif. Avec AB⃗(1, 0, t), il vaut t − 1, qui doit être positif aussi : t > 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le parallélépipède construit sur AB⃗, AD⃗ et AE⃗ a pour volume 30, et I est le milieu de [AE]. Quel est le volume du tétraèdre ABDI ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/2"
+        },
+        {
+          "id": "b",
+          "text": "5",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "15/2",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "15",
+          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(AB⃗ ∧ AD⃗).AI⃗ est la moitié de (AB⃗ ∧ AD⃗).AE⃗, de valeur absolue 15. Le tétraèdre en prend le sixième : 15/6 = 5/2.",
+      "difficulty": 3
+    }
+  ]
+}
