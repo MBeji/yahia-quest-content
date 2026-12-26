@@ -1,0 +1,69 @@
+# Consignes — auteur d'un chapitre, التاريخ والجغرافيا, Bac Lettres et Économie-gestion (`histoire-geo-bac`)
+
+Tu écris UN chapitre complet dans `/home/user/yahia-quest-content/content/histoire-geo-bac/<slug>/`. D'autres écrivent les
+voisins : aucun autre dossier. Pas de git, pas de SQL, pas de sous-agent, aucun PDF. Élèves de 18-19 ans, deux sections
+(Lettres et Économie-gestion) : n'adresse jamais le texte à une seule des deux.
+
+## Source unique
+La section de ta leçon dans `content/programmes-officiels/programme/bac-lettres/histoire-geo.md` (ton message donne son code et ses
+lignes), avec sa « Synthèse ». Le glossaire et les notices de personnages y sont aussi.
+- **Aucune date, aucun chiffre, aucun nom, aucune citation qui ne soit dans la fiche.** Une citation entre « » est verbatim, avec
+  son auteur. Un passage donné en résumé se paraphrase sans guillemets.
+- Un élément marqué `[sic]`, `[?]`, « estimée » ou listé dans « anomalies » ne devient ni une question, ni une affirmation du cours.
+- **Statistique : l'année est dans l'énoncé** (« سنة 2009 حسب كتاب الجغرافيا »), et le cours la dit aussi. Jamais « اليوم » ou « حاليا »
+  pour un chiffre du manuel.
+- **Sujets sensibles** (colonisation, conflits, Palestine, partis, personnalités) : les mots et l'analyse du manuel, aucun jugement ni
+  adjectif ajouté. Une opinion citée est attribuée à son auteur.
+
+## À lire avant d'écrire (`/home/user/yahia-quest-content/.claude/skills/`)
+`content-engine/SKILL.md` ; `references/` : `content-schema.md`, `quality-bar.md`, `course-explanation.md`, `course-figures.md`,
+`course-quality.md`, `style-guide.md`, `rewards-and-modes.md`, `expert-exercises.md` ; `prof-histoire-geo-lycee/SKILL.md` (sa carte de programme
+n'est pas une source). Modèle de forme (JSON, ton) : `content/arabe-bac/02-manhaj-bahth-ilmi/`, sans les missions `*examen*`. Lis
+les chapitres déjà écrits de `content/histoire-geo-bac/` : change la TÂCHE, pas seulement le sujet.
+
+## À écrire
+- `chapter.json` : `title`, `description`, `displayOrder`, `domain` (التاريخ / الجغرافيا), `manuel` {code, pages}, `coursePattern: "notion"`,
+  `coursePitfalls`, `sources` (programme officiel + manuel avec pages + fiche).
+- `cours.md` au patron de notion : ancrer → nommer (`::: definition`) → voir → exemple résolu (`::: exemple`, chaque pas avec son
+  « لأنّ ») → erreur typique (`::: piege`) → règle ou lien de cause à effet (`::: propriete` / `::: methode`) → `::: verifie` ; `::: retenir`.
+  **5 à 8 notions.** Histoire : une frise SVG des dates clés (dates de la fiche) ; géographie : au moins un graphique ou un schéma
+  SVG dont chaque valeur est dans la fiche. Pas de carte dessinée de mémoire : un schéma sans prétention de tracé suffit.
+  L'examen demande un مقال et une دراسة وثائق : montre comment chaque notion y sert.
+- `resume.md` : une puce par notion, même ordre, avec dates ou chiffres clés.
+- `quiz.json` : 6 questions. `exercices/01-pratique.json` (d1, practice 50/10), `02-boss.json` (d3, boss 120/30), `03-revision.json`
+  (d2, practice 75/15), `04-defi.json` (d4, challenge 300/60) : 6 questions chacun. Aucune mission d'examen (aucun sujet au corpus).
+
+## Ce qui se teste
+Lire un document (texte, tableau, graphique décrit dans l'énoncé), relier cause / facteur / conséquence, ordonner, situer, comparer deux
+espaces ou deux périodes, distinguer deux notions voisines, choisir la donnée qui prouve une idée, bâtir une إشكاليّة ou un plan. Date ou
+chiffre à restituer seul : 1 question sur 6 au plus, jamais en d3 ou d4. L'énoncé contient toute donnée dont la question a besoin.
+
+## Défauts que l'audit rejettera
+- **Clé strictement la plus longue dans plus de 20 % des questions du chapitre** (mesure : `python3 …/histoire-geo-bac/controle.py <slug>`),
+  ou clé la plus courte, seule nuancée, seule chiffrée, seule à reprendre un mot de l'énoncé.
+- Deux réponses défendables : en histoire, une cause « principale » ne se demande que si le manuel la hiérarchise.
+- Distracteur absurde, synonyme d'un autre ou vrai par ailleurs ; option « tout à la fois ».
+- Explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue le tableau, l'exemple ou le `::: verifie` du cours.
+- Question d'ordre à plusieurs ordres possibles, ou étapes déjà affichées dans l'ordre.
+- Rappel classé d3 ou d4 ; notion ou terme testé non enseigné ; règle en absolu ; cours, figure, tableau et résumé qui se contredisent.
+- Lien de cause à effet que la fiche ne donne pas. Pourcentage mal recalculé ; part confondue avec un volume ; `%` et points confondus.
+L'explication dit pourquoi la clé est juste ET pourquoi le distracteur tentant ne l'est pas.
+
+## Étiquettes
+Cherche d'abord dans `content/misconceptions.json` (`hist.*`, `geo.*`). S'il en manque une, SEULEMENT par
+`python3 /home/user/yahia-quest-content/FableEtudes/campagnes/histoire-geo-bac/addtag.py <id> "<fr>" "<en>" "<ar>"` (`hist.<famille>.<erreur>` ou
+`geo.<famille>.<erreur>`). Le libellé nomme l'erreur commise, réutilisable d'un chapitre à l'autre (ex. cause et conséquence inversées,
+part prise pour un volume). Chacun dans sa langue.
+
+## Rendu
+Pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, une ligne vide entre un tableau ou une liste
+et un `:::`. Chiffres 0-9. Puis, depuis la racine du corpus : `../engine/node_modules/.bin/prettier --config ../engine/.prettierrc --write
+"content/histoire-geo-bac/<slug>/**/*.json"` (jamais sur `cours.md` s'il a un tableau collé à un `:::`).
+
+## Validation, depuis `/home/user/engine` : lance les quatre ensemble (`&` puis `wait`)
+`npm run -s content:check` ; `content:qa:strict` ; `content:figures:check` ; `content:tranche -- --changed --fresh --strict-lessons`. 0 erreur
+sur ton chapitre. Ni `content:gates`, ni `content:catalogue`, ni `content:build`. Puis `controle.py <slug>` : clé la plus longue ≤ 20 %, et
+chaque nombre et chaque citation signalés « absents de la fiche » sont justifiés ou corrigés.
+
+## Rapport (12 lignes au plus)
+Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou citations absents de la fiche, doutes.
