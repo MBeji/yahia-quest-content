@@ -61,8 +61,7 @@
         },
         {
           "id": "b",
-          "text": "Un fabricant de biscuits livre avec son camion un hypermarché qui les revend",
-          "misconceptionTag": "gestion.distribution.circuit-juge-sur-le-transport"
+          "text": "Un fabricant de biscuits livre avec son camion un hypermarché qui les revend"
         },
         {
           "id": "c",
@@ -70,8 +69,7 @@
         },
         {
           "id": "d",
-          "text": "Une usine de yaourts vend à un grossiste qui fournit les épiceries",
-          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+          "text": "Une usine de yaourts vend à un grossiste qui fournit les épiceries"
         },
         {
           "id": "e",
@@ -125,7 +123,7 @@
         },
         {
           "id": "b",
-          "text": "Le vendre au seul magasin de la savonnerie",
+          "text": "Le vendre au seul grand magasin de la savonnerie",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
@@ -143,13 +141,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Un détaillant de Gabès achète 60 bouteilles d'eau de rose à 1,500 D l'une. Il ajoute une marge de 20 % du prix d'achat et vend tout. Quelle marge totale réalise-t-il, en D ?",
-      "answerKey": {
-        "value": 18,
-        "unit": "D"
-      },
-      "explanation": "Marge par bouteille : 1,500 × 0,20 = 0,300 D. Pour 60 bouteilles : 0,300 × 60 = 18 D.",
+      "prompt": "Un grossiste de Gabès ajoute 20 % au prix payé au producteur. Le détaillant ajoute ensuite 25 % au prix payé au grossiste. De combien le prix du client dépasse-t-il celui du producteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 45 % de ce prix",
+          "misconceptionTag": "gestion.distribution.taux-additionnes"
+        },
+        {
+          "id": "b",
+          "text": "De 50 % de ce prix"
+        },
+        {
+          "id": "c",
+          "text": "De 25 % de ce prix"
+        },
+        {
+          "id": "d",
+          "text": "De 20 % de ce prix"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Prix du client = prix du producteur × 1,20 × 1,25 = prix du producteur × 1,50, soit 50 % de plus.",
       "difficulty": 2
     }
   ]
