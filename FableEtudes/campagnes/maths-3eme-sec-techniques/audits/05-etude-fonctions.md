@@ -239,3 +239,17 @@ Chaque étiquette de `coursePitfalls` garde au moins un distracteur.
 - **Avec 04** : la dérivée de √(ax + b) et la demi-tangente verticale y sont déjà enseignées ; ici elles servent à l'étude complète, comme dans le manuel (act. 31). Rien à changer. Aucun doublon de question avec 01 à 04.
 - **Avec la 2ème, cours seulement** : le projectile h(t) = −5t² + 20t + 25 est la pierre de 2ème 02 defi Q4, avec la même question du choc au sol. Gardé : l'exemple sert ici à la dérivée et à l'axe de symétrie, et ses nombres reviennent dans deux sections et une figure.
 - **Parallèles gardés avec le Bac** : boss Q2 / 02 defi Q4 (a par l'inflexion, puis ordonnée ici, tangente là-bas) ; quiz Q2 / 04 quiz Q2 (centre ici, axe là-bas) ; pratique Q1 / 02 quiz Q6 (lecture de f', intervalle ici, extremum là-bas).
+
+## Revérification
+
+**Verdict : peut partir** (0 BLOCKER, 0 MAJOR, 0 MINOR ouvert). Il remplace le verdict initial.
+
+Méthode : les huit fichiers du chapitre, tels qu'ils sont, ont été comparés un à un à la copie de référence de l'audit (chapitre d'origine plus les corrections du rapport).
+
+- **M1 à M4, m1 à m10 : tous appliqués.** Aucune modification hors rapport. Seule différence : dans `chapter.json`, l'étiquette ajoutée par m3 est en fin de `coursePitfalls` au lieu d'être en deuxième place, sans effet.
+- **7 questions réécrites** (pratique Q4 ; boss Q1, Q4, Q5 ; defi Q2, Q4, Q5) : textes identiques à ceux résolus et contrôlés avec sympy pendant l'audit, 0 clé fausse, une seule réponse juste. Pratique est bien dans l'ordre de difficulté 1, 1, 1, 2, 2, 2.
+- **Cours** : piège de la bicarrée, étape 5 de la rampe et contexte de √(2x + 4) en place et justes. Les deux étiquettes de figure ne touchent plus la courbe (rendu regardé).
+- **Chapitre 04 dans sa version figée** : aucun doublon avec ses 30 questions actuelles. Parallèles gardés : 05 defi Q4 / 04 boss Q5 et pratique Q6 (paramètre tiré d'une dérivée ; ici deux conditions, image et pente).
+- **Gates sur les fichiers réels** : `content:check`, `content:qa:strict` (1 avertissement de matière, domaine unique), contrôle des figures et Prettier (JSON) à 0 erreur ; `content:tranche --strict-lessons` vert, 0 paire proche, clé la plus longue 1/26, positions a 5 · b 8 · c 8 · d 5.
+
+Reste hors de ce chapitre : le rappel des courbes déduites, à alléger côté 06.

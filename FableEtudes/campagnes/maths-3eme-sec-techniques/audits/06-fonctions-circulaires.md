@@ -176,3 +176,14 @@ x'' = −36 x pour cos(6t + 1), contre f'' = −9 f pour cos 3x : même relation
 - Exhaustivité : manques couverts par M1 et M3 ; le reste de la fiche est traité.
 - Expérience : résumé en six puces, dans l'ordre du cours.
 - Illustration : cinq figures exactes dans le cours, deux dans les exercices.
+
+## Revérification (2026-12-26)
+
+**Verdict : peut partir** (0 BLOCKER, 0 MAJOR, 0 MINOR restant).
+
+- Contrôle fait sur les fichiers, pas sur déclaration : la version d'avant audit, corrigée par script avec les correctifs de ce rapport, a été comparée au chapitre actuel. Les 7 MAJOR et les 8 MINOR sont appliqués à l'identique ; les seuls écarts sont les deux passages de « Courbes déduites » signalés par l'auteur.
+- Les 3 questions remplacées (pratique Q4, boss Q2 et Q4) et les questions retouchées (quiz Q2, Q4, Q5, boss Q3, révision Q6, défi Q1 et Q6) sont re-résolues : **0 clé fausse**, explications justes, étiquettes conformes.
+- **« Courbes déduites »** : cohérent. Le rappel en une ligne est juste et renvoie au bon chapitre. La méthode peut garder « retourner ou translater » : l'exemple 2 sin 2x − 1 et la vérification |cos x| − 1 emploient les deux gestes. Le nouveau `::: retenir` est vrai et porte sur ce que le chapitre apporte de neuf, la période π. La puce du résumé rappelle |f| et f + k, puis donne cette période : à garder, révision Q6 et boss Q4 s'en servent.
+- **Croisement avec 04 et 05 dans leur version actuelle** : aucun doublon. 04 révision Q3 porte désormais sur f''(0) pour x sin x ; 04 pratique Q5 n'a pas changé et 06 pratique Q4 n'en reprend plus la tâche.
+- Figures : la lettre C est au-dessus d'une crête de la courbe C ; rendu regardé, aucun chevauchement.
+- Gates relancés : `content:check`, `content:qa:strict` et `content:figures:check` à 0 erreur ; `content:tranche --strict-lessons` vert, clé la plus longue 3/25, 0 paire proche.
