@@ -82,3 +82,14 @@ Rien d'identique ni de re-chiffré avec les chapitres 01 à 20, `physique-1ere-s
 - `content:check`, `content:qa:strict` (0 erreur ; les 3 avertissements visent le ch. 22), `check-figures`, débordement (0 sur 12 figures), prettier : verts.
 - `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/16, positions a 4 · b 4 · c 4 · d 4, 2 paires proches (justifiées ci-dessus), 0 gabarit.
 - Figures corrigées rendues et regardées. Aucune balise HTML hors SVG.
+
+## Contre-vérification (dépôt réel, après application par l'auteur)
+**Verdict : publiable. Rien à corriger.**
+- **Fidélité** : le script, rejoué sur une copie, ne donne qu'une seule différence avec le dépôt : l'option d de quiz n° 5.
+- **Écart 1, quiz n° 5 d** « Dans tout le verre, qui les crée » : accepté. Elle répond mieux à « où », porte l'erreur visée, et la clé reste unique.
+- **Écart 2, étiquettes notant r l'angle de réfraction** : retrait accepté, il règle m10 pour ce chapitre (le registre, lui, ne change pas). Aucun libellé restant n'emploie r.
+- **`coursePitfalls`** : les quatre étiquettes ont chacune au moins un distracteur (`refringence-inversee` 5, `angle-mesure-depuis-surface` 3, `reflexion-totale-depuis-air` 1, `prisme-cree-couleurs` 1). `refringence-inversee` s'appuie sur la définition de la réfringence, pas sur un encadré « piège ».
+- **Pièges sans étiquette** : « garder sin i₁ / n en sortant » a perdu la sienne avec l'écart 2. Les pièges i₁ = n · i₂, sin i_ℓ = n, enveloppe opaque et mirage n'en avaient déjà pas. Acceptable : aucun n'est déclaré dans `coursePitfalls`, et l'erreur de sens reste proposée en distracteur (quiz n° 3, pratique n° 2 et 5, défi n° 2).
+- **Questions remplacées ou modifiées, re-résolues** : quiz n° 4 d, quiz n° 5 b, boss n° 1 2,15 m, boss n° 6 d, révision n° 2 a. Toutes conformes.
+- **Figures** : les 9 du cours regardées ; mirage juste (rayon courbé vers le haut, symétrique autour de R, tangente en O passant par M′).
+- **Contrôles** : `content:check`, `qa:strict`, `check-figures`, débordement, prettier verts ; clé la plus longue 0/16, positions 4-4-4-4 ; mêmes 2 paires proches justifiées ; aucune balise HTML.
