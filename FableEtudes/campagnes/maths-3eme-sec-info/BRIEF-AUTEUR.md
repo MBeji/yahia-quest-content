@@ -25,7 +25,7 @@ Tu écris UN chapitre, seul, sans sous-agent, sans git. Corpus : `/home/user/yah
 - Une question ne donne pas la réponse d'une autre (chaque énoncé se suffit ; le tirage est au hasard). Pas de questions miroirs ni de doublon.
 - Explication : montre le calcul, nomme l'erreur de chaque distracteur tentant en citant son TEXTE ou l'erreur, jamais sa lettre ni son rang.
 - Répartis `correctOption` sur a/b/c/d (≤ 40 % par lettre).
-- `misconceptionTag` : seulement une étiquette existante de `content/misconceptions.json` (`grep '"math\.'`) quand l'erreur produit exactement cette option ; sinon rien. Un `coursePitfalls` vide se remplace par l'absence du champ.
+- `misconceptionTag` : seulement une étiquette existante de `content/misconceptions.json` (`grep '"math\.'`) quand l'erreur produit exactement cette option ; sinon rien. `coursePitfalls` est OBLIGATOIRE (au moins une étiquette, portée par un distracteur du chapitre : la CI le vérifie). Le registre a été complété le 26-12 : analyse et trigonométrie `math.ana.*`, `math.trig.*`, suites `math.suite.*`, `math.vec.*`, `math.log.*`, `math.arith.*`, `math.base.*`, `math.denomb.*`, `math.prob.*`.
 - Figures vraies : utilise `FableEtudes/campagnes/maths-3eme-sec-info/svgplot.py` (lire son en-tête ; importer par `sys.path`), y compris pour les questions de lecture graphique. Pas de noms ou valeurs qui donnent la clé. Toute légende correspond au dessin. Regarde le rendu de chaque figure (Playwright déjà installé : page HTML → PNG → Read) au moins une fois.
 - Règle énoncée avec ses conditions ; cours, tableau, exemple, piège et résumé cohérents entre eux.
 
