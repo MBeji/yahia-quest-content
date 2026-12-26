@@ -25497,9 +25497,9 @@
   "math.prob.reunion-intersection-non-retranchee": {
     "subject": "math",
     "labels": {
-      "fr": "Tu additionnes p(A) et p(B) alors que A et B peuvent se réaliser ensemble : retranche p(A ∩ B)",
-      "en": "You add p(A) and p(B) although A and B can happen together: subtract p(A ∩ B)",
-      "ar": "تجمع p(A) و p(B) رغم أنّ A و B قد يتحقّقان معا: اطرح p(A ∩ B)"
+      "fr": "Tu additionnes A et B alors qu'ils ont une partie commune : retranche une fois ce qui correspond à A ∩ B",
+      "en": "You add A and B although they share a common part: subtract once what corresponds to A ∩ B",
+      "ar": "تجمع A و B رغم أنّ لهما جزءا مشتركا: اطرح مرّة واحدة ما يقابل A ∩ B"
     }
   },
   "math.prob.contraire-au-moins-un-mal-nie": {
@@ -26461,6 +26461,126 @@
       "ar": "تعتبر الوسيط هو البعد: الطول يساوي |t| مضروبًا في معيار الشعاع الموجّه"
     },
     "competency": "math.esp.solides-espace"
+  },
+  "math.prob.denombrement-lettres-identiques-distinguees": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu comptes comme différents des mots identiques : divise par k! pour chaque lettre qui apparaît k fois",
+      "en": "You count identical words as different: divide by k! for each letter that appears k times",
+      "ar": "تعدّ الكلمات المتطابقة كلمات مختلفة: اقسم على k! لكلّ حرف يتكرّر k مرّة"
+    }
+  },
+  "math.prob.binome-puissance-du-terme-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Dans le binôme, tu n'élèves pas un terme entier à sa puissance : le coefficient du terme est élevé à la puissance lui aussi",
+      "en": "In the binomial formula you do not raise a whole term to its power: the term's coefficient is raised too",
+      "ar": "في ثنائي الحدّ لا ترفع الحدّ كاملا إلى قوّته: معامل الحدّ يُرفع إلى القوّة أيضا"
+    }
+  },
+  "math.prob.denombrement-cas-compte-deux-fois": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu comptes plusieurs fois le même choix : sépare en cas qui ne se recouvrent pas, ou compte le complémentaire",
+      "en": "You count the same choice several times: split into non-overlapping cases, or count the complement",
+      "ar": "تعدّ الاختيار نفسه أكثر من مرّة: قسّم إلى حالات منفصلة أو عُدّ المتمّمة"
+    }
+  },
+  "math.prob.au-moins-et-exactement-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds « au moins » et « exactement » : « au moins deux » réunit les cas deux, trois, et plus",
+      "en": "You confuse \"at least\" with \"exactly\": \"at least two\" gathers the cases two, three and more",
+      "ar": "تخلط بين «على الأقلّ» و«بالضبط»: «على الأقلّ اثنان» تجمع حالات اثنين وثلاثة وأكثر"
+    }
+  },
+  "math.arith.recurrence-initialisation-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus avec la seule hérédité : une récurrence exige aussi que la propriété soit vraie au premier rang",
+      "en": "You conclude from the induction step alone: induction also requires the property to hold at the first rank",
+      "ar": "تستنتج من الوراثة وحدها: الاستدلال بالتراجع يقتضي أيضا أن تكون الخاصيّة صحيحة في الرتبة الأولى"
+    }
+  },
+  "math.arith.somme-divisible-termes-supposes-divisibles": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois que si un entier divise une somme, il divise chaque terme : 5 divise 2 + 3 sans diviser 2 ni 3",
+      "en": "You think that if an integer divides a sum it divides each term: 5 divides 2 + 3 but neither 2 nor 3",
+      "ar": "تظنّ أنّ العدد إذا قسم مجموعا قسم كلّ حدّ: 5 يقسم 2 + 3 ولا يقسم 2 ولا 3"
+    }
+  },
+  "math.arith.euclide-nombre-garde-faux": {
+    "subject": "math",
+    "labels": {
+      "fr": "Dans l'algorithme d'Euclide, tu gardes un quotient : on continue avec le diviseur et le reste, car a ∧ b = b ∧ r",
+      "en": "In Euclid's algorithm you keep a quotient: you must continue with the divisor and the remainder, since a ∧ b = b ∧ r",
+      "ar": "في خوارزميّة إقليدس تحتفظ بخارج القسمة: نواصل بالقاسم والباقي لأنّ a ∧ b = b ∧ r"
+    }
+  },
+  "math.arith.gauss-sans-premiers-entre-eux": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques le lemme de Gauss sans vérifier que les deux entiers sont premiers entre eux : simplifie d'abord par leur PGCD",
+      "en": "You apply Gauss's lemma without checking that the two integers are coprime: first divide by their GCD",
+      "ar": "تطبّق مبرهنة قوس دون التثبّت من أنّ العددين أوّليّان فيما بينهما: اختزل أوّلا بقاسمهما المشترك الأكبر"
+    }
+  },
+  "math.arith.base-chiffres-rangs-inverses": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu attribues les puissances de la base aux chiffres dans le mauvais sens : le chiffre de droite est celui des unités",
+      "en": "You assign the powers of the base to the digits in the wrong order: the rightmost digit is the units digit",
+      "ar": "تسند قوى الأساس إلى الأرقام بالاتّجاه الخاطئ: الرقم الأيمن هو رقم الآحاد"
+    }
+  },
+  "math.arith.un-compte-comme-premier": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu comptes 1 parmi les nombres premiers : un nombre premier a exactement deux diviseurs, 1 et lui-même",
+      "en": "You count 1 as a prime: a prime number has exactly two divisors, 1 and itself",
+      "ar": "تعدّ 1 عددا أوّليّا: للعدد الأوّلي قاسمان بالضبط، 1 ونفسه"
+    }
+  },
+  "math.arith.primalite-test-arrete-trop-tot": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu arrêtes le test de primalité trop tôt : il faut essayer tous les nombres premiers p tels que p² ≤ n",
+      "en": "You stop the primality test too early: you must try every prime p with p² ≤ n",
+      "ar": "توقف اختبار الأوّليّة قبل الأوان: يجب تجربة كلّ عدد أوّلي p حيث p² ≤ n"
+    }
+  },
+  "math.arith.produit-premiers-plus-un-premier": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois que le produit de nombres premiers plus 1 est toujours premier : ses diviseurs premiers sont seulement hors de la liste",
+      "en": "You think a product of primes plus 1 is always prime: its prime divisors are only outside the list",
+      "ar": "تظنّ أنّ جداء أعداد أوّليّة زائد 1 أوّلي دائما: قواسمه الأوّليّة خارج القائمة فحسب"
+    }
+  },
+  "math.arith.decomposition-facteur-non-premier": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu laisses une base non première dans la décomposition : chaque facteur doit être un nombre premier",
+      "en": "You leave a non-prime base in the factorisation: every factor must be a prime number",
+      "ar": "تترك أساسا غير أوّلي في التفكيك: يجب أن يكون كلّ عامل عددا أوّليّا"
+    }
+  },
+  "math.arith.nombre-diviseurs-exposants-non-augmentes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu comptes les diviseurs sans ajouter 1 à l'exposant : l'exposant 0, qui donne le diviseur 1, compte aussi",
+      "en": "You count divisors without adding 1 to the exponent: exponent 0, giving the divisor 1, counts too",
+      "ar": "تعدّ القواسم دون إضافة 1 إلى الأسّ: الأسّ 0 الذي يعطي القاسم 1 يُحسب أيضا"
+    }
+  },
+  "math.arith.fermat-hypothese-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques le théorème de Fermat à un nombre qui n'est pas premier : vérifie d'abord que p est premier",
+      "en": "You apply Fermat's little theorem to a non-prime number: first check that p is prime",
+      "ar": "تطبّق مبرهنة فيرما على عدد غير أوّلي: تثبّت أوّلا من أنّ p أوّلي"
+    }
   },
   "gestion.ecriture.achat-vente-inverses": {
     "subject": "gestion",

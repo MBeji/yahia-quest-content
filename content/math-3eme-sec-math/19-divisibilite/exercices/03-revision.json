@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision : Critères, PPCM et bases",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Soit a et b dans ℕ et c dans ℕ*, tels que c divise a et ne divise pas b. Range les étapes qui démontrent que c ne divise pas a + b.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Or, par hypothèse, c ne divise pas b : on a une contradiction"
+        },
+        {
+          "id": "b",
+          "text": "On raisonne par l'absurde : on suppose que c divise a + b"
+        },
+        {
+          "id": "c",
+          "text": "La supposition est fausse : c ne divise pas a + b"
+        },
+        {
+          "id": "d",
+          "text": "c divise donc la différence (a + b) − a, c'est-à-dire b"
+        },
+        {
+          "id": "e",
+          "text": "Par hypothèse, c divise aussi a, et l'on a a + b ≥ a"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On suppose le contraire du résultat, on utilise que c divise a, on soustrait pour atteindre b, on constate la contradiction avec l'hypothèse, puis on conclut.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'écriture décimale 5a7b, a est le chiffre des centaines et b celui des unités. Quel est le plus grand entier de cette forme qui soit divisible par 15 ?",
+      "answerKey": {
+        "value": 5970
+      },
+      "explanation": "15 divise l'entier si, et seulement si, 3 et 5 le divisent. Donc b = 0 ou b = 5. Si b = 0, la somme 12 + a est un multiple de 3 pour a = 0, 3, 6, 9 : le plus grand est 5 970. Si b = 5, la somme 17 + a convient pour a = 1, 4, 7 : le plus grand est 5 775. La réponse est 5970.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a, b et c trois entiers naturels, c non nul, tels que c divise a + b. Quelle affirmation est toujours vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c divise a et c divise aussi b",
+          "misconceptionTag": "math.arith.somme-divisible-termes-supposes-divisibles"
+        },
+        {
+          "id": "b",
+          "text": "c divise au moins l'un de a et b"
+        },
+        {
+          "id": "c",
+          "text": "Si c divise a, alors c divise b"
+        },
+        {
+          "id": "d",
+          "text": "Si c ne divise pas a, c divise b"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si c divise a et a + b, il divise leur différence b. En revanche 5 divise 2 + 3 sans diviser ni 2 ni 3 : la divisibilité d'une somme ne passe pas aux termes.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Soit n un entier naturel non nul. Associe chaque expression à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(6n) ∧ (4n)"
+        },
+        {
+          "id": "l2",
+          "text": "(6n) ∨ (4n)"
+        },
+        {
+          "id": "l3",
+          "text": "n ∧ (n + 1)"
+        },
+        {
+          "id": "l4",
+          "text": "n ∨ (n + 1)"
+        },
+        {
+          "id": "r1",
+          "text": "2n"
+        },
+        {
+          "id": "r2",
+          "text": "12n"
+        },
+        {
+          "id": "r3",
+          "text": "1"
+        },
+        {
+          "id": "r4",
+          "text": "n(n + 1)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "(6n) ∧ (4n) = 2n × (3 ∧ 2) = 2n et (6n) ∨ (4n) = 2n × (3 ∨ 2) = 12n. Deux entiers consécutifs non nuls sont premiers entre eux : leur PPCM est leur produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le plus petit multiple commun aux entiers 391 et 493 qui soit supérieur à 20 000 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 009",
+          "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
+        },
+        {
+          "id": "b",
+          "text": "34 017"
+        },
+        {
+          "id": "c",
+          "text": "192 763"
+        },
+        {
+          "id": "d",
+          "text": "22 678"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "493 = 391 + 102 ; 391 = 102 × 3 + 85 ; 102 = 85 + 17 ; 85 = 17 × 5. Donc 391 ∧ 493 = 17 et 391 ∨ 493 = 391 × 493 ÷ 17 = 11 339. Les multiples communs sont les multiples de 11 339 : le premier qui dépasse 20 000 est 22 678.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le système de numération à base a, un entier s'écrit 132. Son écriture décimale est 56. Trouve la base a.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "1 × a² + 3a + 2 = 56, soit a² + 3a − 54 = 0, donc (a − 6)(a + 9) = 0. La base est un entier naturel : a = 6, qui dépasse bien les chiffres 1, 3 et 2.",
+      "difficulty": 2
+    }
+  ]
+}
