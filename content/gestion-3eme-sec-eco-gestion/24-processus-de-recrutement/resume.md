@@ -17,6 +17,7 @@ Départ, mutation, promotion, réorganisation, création de poste. Le responsabl
 - **Analyse de poste** : on interroge le titulaire. Fiche : identification, mission, activités et tâches, moyens, conditions.
 - Poste nouveau : définir la fonction à partir des raisons de sa création.
 - **Définition** : ce qu'on fait. **Profil** : les capacités attendues, avec leur niveau.
+- Le sexe, l'âge, l'origine ou l'état de santé sans lien avec le poste ne sont pas des critères.
 
 ## Campagne et sélection
 

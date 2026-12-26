@@ -46,53 +46,62 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une cimenterie de Gabès apprend en mars que son seul électricien part à la retraite en avril. Le poste reste vide quatre mois. Qu'est-ce qui aurait permis de l'éviter ?",
+      "type": "multi",
+      "prompt": "Une cimenterie de Gabès n'a publié qu'une offre cette année, le 10 mars, pour un poste d'électricien. Coche les candidatures spontanées.",
       "options": [
         {
           "id": "a",
-          "text": "Une période d'essai plus longue pour le remplaçant"
+          "text": "Un électricien écrit le 15 mars pour le poste publié"
         },
         {
           "id": "b",
-          "text": "Un livret d'accueil préparé pour le remplaçant"
+          "text": "Une chimiste écrit le 20 mars pour entrer au laboratoire"
         },
         {
           "id": "c",
-          "text": "Une gestion prévisionnelle du personnel"
+          "text": "Un ancien stagiaire de l'usine écrit le 12 mars pour le poste publié"
         },
         {
           "id": "d",
-          "text": "Un tri plus rapide des lettres reçues"
+          "text": "Un ancien ouvrier écrit le 25 mars pour devenir gardien"
+        },
+        {
+          "id": "e",
+          "text": "Une électricienne écrit le 2 mars pour devenir électricienne à l'usine"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Une retraite se prévoit longtemps à l'avance. La gestion prévisionnelle du personnel prépare les besoins à moyen terme ; les autres mesures n'agissent qu'une fois la recherche lancée.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Une candidature est spontanée quand aucune offre n'est publiée pour l'emploi demandé : avant le 10 mars, ou pour un autre emploi. Connaître déjà l'usine n'y change rien.",
       "difficulty": 2
     },
     {
-      "prompt": "Une banque choisit son chef d'agence sur un seul critère : un essai d'une heure au guichet, très réussi. Six mois après, la personne sert bien les clients mais ne sait pas apprendre à diriger. L'essai a-t-il donné un résultat faux ?",
+      "prompt": "Une banque hésite entre deux candidats. Elle a leurs CV, leurs diplômes et leurs certificats de travail. Quelle question reste sans réponse avec ces trois sortes de documents ?",
       "options": [
         {
           "id": "a",
-          "text": "Oui, car un essai d'une heure est bien trop court",
-          "misconceptionTag": "gestion.rh.methode-selection-surestimee"
+          "text": "Quels emplois ont-ils déjà tenus ?"
         },
         {
           "id": "b",
-          "text": "Oui, car il aurait dû mesurer sa vitesse de service",
-          "misconceptionTag": "gestion.rh.methode-selection-surestimee"
+          "text": "Quel niveau d'études ont-ils atteint ?"
         },
         {
           "id": "c",
-          "text": "Non, car cet échec vient sûrement de son accueil"
+          "text": "Savent-ils présenter un parcours avec clarté ?"
         },
         {
           "id": "d",
-          "text": "Non, car il montrait sa pratique, pas son potentiel"
+          "text": "Faisaient-ils bien leur travail précédent ?"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'essai a bien montré le savoir-faire du moment, que la personne garde. Il ne dit rien de sa capacité à apprendre à diriger. L'erreur est d'avoir choisi sur lui seul.",
+      "explanation": "Le certificat indique les emplois tenus, le diplôme le niveau d'études, et le CV montre l'ordre et la clarté. Aucun des trois ne juge la qualité du travail fait.",
       "difficulty": 2
     },
     {
@@ -100,7 +109,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Trier d'abord les dossiers, puis tester les présélectionnés"
+          "text": "Lire d'abord les dossiers, puis tester ceux qui conviennent"
         },
         {
           "id": "b",
@@ -109,12 +118,12 @@
         },
         {
           "id": "c",
-          "text": "Remplacer le tri et l'entretien par ces seuls tests",
+          "text": "Garder cet ordre, car un test est plus fiable que la lecture",
           "misconceptionTag": "gestion.rh.methode-selection-surestimee"
         },
         {
           "id": "d",
-          "text": "Tester les 300, puis lire les dossiers des mieux classés",
+          "text": "Garder cet ordre, puis lire les dossiers des mieux classés",
           "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
         }
       ],
@@ -123,28 +132,41 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour un poste de caissier sans responsabilité particulière, une supérette exige un diplôme d'ingénieur et dix ans d'expérience. Quel est le défaut principal ?",
+      "type": "multi",
+      "prompt": "Une supérette écrit le profil de son poste de caissier. Coche les exigences qui se justifient par le travail à faire.",
       "options": [
         {
           "id": "a",
-          "text": "Le niveau demandé n'est pas noté sur une échelle"
+          "text": "Être un homme, car la caisse ferme à 21 heures"
         },
         {
           "id": "b",
-          "text": "Les exigences dépassent ce que demande le poste"
+          "text": "Rester poli devant une longue file de clients"
         },
         {
           "id": "c",
-          "text": "Le profil décrit les tâches au lieu des capacités",
-          "misconceptionTag": "gestion.rh.poste-et-profil-confondus"
+          "text": "Avoir moins de 25 ans, pour donner une image jeune"
         },
         {
           "id": "d",
-          "text": "La définition du poste est trop peu détaillée"
+          "text": "Pouvoir soulever les packs d'eau posés sur la caisse"
+        },
+        {
+          "id": "e",
+          "text": "N'avoir aucune maladie, quelle qu'elle soit"
+        },
+        {
+          "id": "f",
+          "text": "Avoir un diplôme d'ingénieur, pour bien encaisser"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les exigences doivent découler du travail. Ici, elles écartent des personnes capables de tenir la caisse : l'adéquation est manquée. Diplôme et expérience sont bien des capacités, pas des tâches.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Une exigence se justifie par une tâche ou une condition du poste. La politesse et le port des packs en font partie. Le sexe, l'âge et une maladie sans effet sur le travail n'empêchent pas de tenir la caisse. Un diplôme d'ingénieur dépasse ce que demande le poste.",
       "difficulty": 2
     },
     {
@@ -153,7 +175,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Les heures d'une collègue qui lui apprend le classement"
+          "text": "Les heures du chef qui corrige avec elle ses premiers courriers"
         },
         {
           "id": "b",
@@ -161,7 +183,7 @@
         },
         {
           "id": "c",
-          "text": "Les erreurs répétées sur les factures après un mois"
+          "text": "Les dossiers bloqués par une dispute avec un collègue"
         },
         {
           "id": "d",
@@ -183,7 +205,7 @@
           "e"
         ]
       },
-      "explanation": "L'adaptation comprend l'accueil, l'apprentissage et la formation. Le cabinet et le tri relèvent du recrutement ; les erreurs répétées sont un coût caché.",
+      "explanation": "L'adaptation comprend l'accueil, l'apprentissage et la formation. Le cabinet et le tri relèvent du recrutement ; le conflit est un coût caché.",
       "difficulty": 2
     }
   ]

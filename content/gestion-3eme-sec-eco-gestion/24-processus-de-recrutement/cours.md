@@ -126,17 +126,17 @@ Analyser un poste, c'est décrire le travail et ses conditions avant de chercher
 
 ## 📐 Du poste au profil
 
-L'hôtel Dar-Jasmin sait ce que fait son réceptionniste. Il n'a pas encore dit qui il cherche.
+Un hôtel de Tozeur sait ce que fait son réceptionniste. Il n'a pas encore dit qui il cherche.
 Comment passer du travail à la personne ?
 
 ::: definition
 Les **exigences du poste** sont les connaissances, les aptitudes professionnelles (les savoir-faire) et les traits de personnalité recherchés chez les candidats.
 
-Le **profil de poste** les présente avec le **niveau** attendu pour chaque capacité : formation générale, formation professionnelle, expérience, aptitudes, traits de caractère. Dans le modèle du manuel, le niveau va de 1 (faible) à 4 (bien).
+Le **profil de poste** les présente avec le **niveau** attendu pour chaque capacité : formation générale, formation professionnelle, expérience, aptitudes, traits de caractère. Dans le modèle du manuel, le niveau est noté 1 (faible), 2 (passable), 3 (assez bien) ou 4 (bien).
 
 Recruter demande trois évaluations : les exigences du poste, les capacités du candidat, puis l'**adéquation** entre les deux.
 
-La définition de poste dit **ce qu'on fait**. Le profil dit **ce qu'il faut savoir et savoir être**. Un critère de choix se justifie par le travail à faire : le sexe, l'origine ou l'état de santé sans lien avec le poste ne sont pas des critères.
+La définition de poste dit **ce qu'on fait**. Le profil dit **ce qu'il faut savoir et savoir être**. Un critère de choix se justifie par le travail à faire : le sexe, l'âge, l'origine ou l'état de santé sans lien avec le poste ne sont pas des critères.
 :::
 
 ::: exemple Le profil du réceptionniste
@@ -204,7 +204,7 @@ Une annonce se rédige en cinq rubriques.
 :::
 
 ::: piege Croire que recruter, c'est publier une annonce
-On écrit « un poste à pourvoir, donc une annonce ». Cela tente, car l'annonce est le moyen le plus visible. Mais il faut d'abord regarder les salariés en place, puis choisir le moyen selon le profil.
+On écrit « un poste à pourvoir, donc une annonce ». Cela tente, car l'annonce est le moyen le plus visible. Mais l'entreprise peut aussi choisir un salarié en place, et l'annonce n'est qu'un moyen parmi d'autres.
 :::
 
 ::: verifie
@@ -273,7 +273,7 @@ Aucune méthode ne montre tout.
 | CV | parcours, clarté, ordre | appréciation subjective |
 | Certificats de travail | emplois déjà tenus | un même nom de poste peut cacher des travaux différents ; la qualité du travail n'est pas jugée |
 | Diplômes | niveau d'études, connaissances | pas la compétence pratique |
-| Tests psychotechniques (tests d'aptitude et de personnalité) | aptitudes et caractère | coût, résultats partiels et plus ou moins fiables |
+| Tests psychotechniques (aptitude, intelligence, personnalité) | aptitudes, raisonnement et caractère | coût, résultats partiels et plus ou moins fiables |
 | Essai professionnel | savoir-faire pratique immédiat | ne montre pas le potentiel ; inadapté aux métiers longs à apprendre |
 | Attestations | avis personnel sur le candidat | l'amitié peut influencer l'avis |
 | Entretien | personnalité, compétence, expérience | risque de subjectivité |
@@ -311,7 +311,7 @@ Amira signe son contrat de vendeuse lundi matin dans un magasin de Sousse.
 Le recrutement est-il terminé ?
 
 ::: definition
-La sélection finit par le choix du candidat. Le recrutement a pour borne la signature du **contrat de travail**. Puis vient la période d'**accueil** et d'**insertion** dans l'entreprise.
+La sélection finit par le choix du candidat. La signature du **contrat de travail** termine la recherche, mais pas tout le recrutement : la troisième phase continue avec la période d'**accueil** et d'**insertion** dans l'entreprise.
 
 - L'**accueil** présente le site, les personnes et les activités du service.
 - L'**intégration** est le temps d'apprentissage et de familiarisation avec les tâches, les procédures (les façons de faire prévues) et les relations de travail.
