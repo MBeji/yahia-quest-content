@@ -1,0 +1,162 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : jusqu’à l’infini",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "La somme 1 + x + x² + … + xⁿ tend vers 4 quand n tend vers +∞. Quelle est la valeur de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "4/5",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une limite finie impose −1 < x < 1, et elle vaut alors 1/(1 − x). De 1/(1 − x) = 4 on tire x = 3/4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une bille lâchée de 3 m remonte après chaque choc aux 2/3 de la hauteur précédente. Quelle distance totale parcourt-elle avant de s'immobiliser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 m"
+        },
+        {
+          "id": "b",
+          "text": "12 m",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "c",
+          "text": "18 m",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "15 m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les remontées valent 2 m, puis 4/3 m, … : leur somme tend vers 2/(1 − 2/3) = 6 m. La bille monte et redescend chacune d'elles : 3 + 2 × 6 = 15 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une suite vérifie Uₙ₊₁ = (5Uₙ + 4)/(Uₙ + 2). Pour quelles valeurs de U₀ est-elle constante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 et −4/5"
+        },
+        {
+          "id": "b",
+          "text": "−4 et 1",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "c",
+          "text": "−1 et 4"
+        },
+        {
+          "id": "d",
+          "text": "4 seulement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U est constante si U₁ = U₀, soit 5x + 4 = x(x + 2) avec x = U₀. On obtient x² − 3x − 4 = (x + 1)(x − 4) = 0 : x = −1 ou x = 4. Aucune de ces valeurs n'annule x + 2, et tous les termes suivants restent égaux à U₀.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est décroissante sur [0, +∞[ et Uₙ₊₁ = f(Uₙ), avec des termes positifs, U₀ = 3 et U₁ = 7. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₂ ≥ U₁"
+        },
+        {
+          "id": "b",
+          "text": "U₂ ≤ U₁"
+        },
+        {
+          "id": "c",
+          "text": "U₂ ≤ U₀"
+        },
+        {
+          "id": "d",
+          "text": "U₂ = U₀"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "U₀ ≤ U₁ et f décroissante donnent f(U₀) ≥ f(U₁), soit U₁ ≥ U₂ : l'ordre s'inverse à chaque pas, comme dans une spirale. La position de U₂ par rapport à U₀ dépend de f.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "U₀ = 1 et Uₙ₊₁ = aUₙ + 6, avec −1 < a < 1. Pour quelle valeur de a la suite converge-t-elle vers 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "3/4"
+        },
+        {
+          "id": "c",
+          "text": "−1/4",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "7/8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La suite Uₙ − α est géométrique de raison a et tend vers 0, avec α = 6/(1 − a). De 6/(1 − a) = 8 on tire a = 1/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "U₀ = 1, Uₙ₊₁ = Uₙ/3 + 4 et Sₙ = U₀ + U₁ + … + Uₙ. Quelle est la limite de Sₙ − 6n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−15/2",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "b",
+          "text": "+∞",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "d",
+          "text": "−3/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Vₙ = Uₙ − 6 = −5/3ⁿ. La somme des n + 1 termes est Sₙ = 6(n + 1) + (V₀ + … + Vₙ), et la somme des Vₖ tend vers −5/(1 − 1/3) = −15/2. Donc Sₙ − 6n tend vers 6 − 15/2 = −3/2.",
+      "difficulty": 3
+    }
+  ]
+}
