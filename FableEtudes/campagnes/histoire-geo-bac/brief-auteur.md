@@ -5,8 +5,9 @@ voisins : aucun autre dossier. Pas de git, pas de SQL, pas de sous-agent, aucun 
 (Lettres et Économie-gestion) : n'adresse jamais le texte à une seule des deux.
 
 ## Source unique
-La section de ta leçon dans `content/programmes-officiels/programme/bac-lettres/histoire-geo.md` (ton message donne son code et ses
-lignes), avec sa « Synthèse ». Le glossaire et les notices de personnages y sont aussi.
+La section de ta leçon, fichier `FableEtudes/campagnes/histoire-geo-bac/parts/<CODE>.md` (copie exacte de la fiche
+`content/programmes-officiels/programme/bac-lettres/histoire-geo.md`, à citer dans `sources`), avec sa « Synthèse » et ses « Anomalies ». Glossaire et
+notices : `parts/HL.md` (histoire), `parts/GL.md` (géographie). Slug, titre et pages : `chapitres.tsv`.
 - **Aucune date, aucun chiffre, aucun nom, aucune citation qui ne soit dans la fiche.** Une citation entre « » est verbatim, avec
   son auteur. Un passage donné en résumé se paraphrase sans guillemets.
 - Un élément marqué `[sic]`, `[?]`, « estimée » ou listé dans « anomalies » ne devient ni une question, ni une affirmation du cours.
