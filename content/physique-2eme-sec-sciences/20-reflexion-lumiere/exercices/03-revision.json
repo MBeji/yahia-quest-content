@@ -32,54 +32,55 @@
       "difficulty": 2
     },
     {
-      "prompt": "Après réflexion sur un miroir plan, un écran placé devant le miroir reçoit un point lumineux net. Qu'a donc reçu le miroir ?",
+      "prompt": "Un faisceau convergent se réfléchit sur un miroir plan (M₁) et se dirige vers un point B₁. Avant d'atteindre B₁, il rencontre un second miroir plan (M₂). Pour (M₂), quelle est la nature de B₁, et celle de l'image finale ?",
       "options": [
         {
           "id": "a",
-          "text": "Des rayons divergents issus d'un objet réel",
+          "text": "B₁ est un objet réel, l'image finale est virtuelle",
           "misconceptionTag": "phys.lent.reel-virtuel-confondus"
         },
         {
           "id": "b",
-          "text": "Des rayons parallèles issus d'un objet réel"
-        },
-        {
-          "id": "c",
-          "text": "Des rayons divergents visant un objet virtuel",
+          "text": "B₁ est un objet réel, l'image finale est réelle",
           "misconceptionTag": "phys.lent.reel-virtuel-confondus"
         },
         {
+          "id": "c",
+          "text": "B₁ est un objet virtuel, l'image finale est réelle"
+        },
+        {
           "id": "d",
-          "text": "Des rayons convergents visant un objet virtuel"
+          "text": "B₁ est un objet virtuel, l'image finale est virtuelle",
+          "misconceptionTag": "phys.lent.reel-virtuel-confondus"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Un point reçu sur un écran est une image réelle. Un miroir plan ne la donne que pour un objet virtuel, c'est-à-dire un faisceau convergent intercepté avant son sommet.",
+      "correctOption": "c",
+      "explanation": "Après (M₁), le faisceau est encore convergent. (M₂) l'intercepte avant B₁ : seuls les prolongements des rayons passent par B₁, objet virtuel pour (M₂). Les rayons renvoyés par (M₂) se croisent vraiment : l'image finale est réelle.",
       "difficulty": 2
     },
     {
-      "prompt": "Un écran de cinéma est blanc et mat, pas en métal poli. Pourquoi ce choix permet-il à toute la salle de voir le film ?",
+      "prompt": "De jour, depuis la rue, on voit surtout le reflet de la rue dans la vitre d'une pièce, et mal l'intérieur. La nuit, dans la rue sombre, on voit très bien la pièce éclairée à travers la même vitre. Pourquoi ?",
       "options": [
         {
           "id": "a",
-          "text": "Chaque point renvoie la lumière vers toute la salle"
+          "text": "Le jour, le reflet de la rue couvre la faible lumière de la pièce"
         },
         {
           "id": "b",
-          "text": "Chaque point renvoie plus de lumière qu'un métal poli"
+          "text": "Le jour, la vitre réfléchit une plus grande part de la lumière"
         },
         {
           "id": "c",
-          "text": "Chaque point produit sa propre lumière quand on l'éclaire"
+          "text": "Le jour, la vitre diffuse dans tous les sens la lumière de la pièce",
+          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
         },
         {
           "id": "d",
-          "text": "Chaque point renvoie la lumière dans une seule direction",
-          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
+          "text": "La nuit, la vitre ne réfléchit plus du tout la lumière qu'elle reçoit"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une surface mate diffuse : chaque point éclairé renvoie de la lumière dans toutes les directions, donc vers chaque spectateur. Un métal poli ne l'enverrait que dans une direction par point.",
+      "explanation": "La vitre fait toujours la même réflexion vitreuse, partielle. Ce qui change, c'est la lumière reçue : le jour, la rue est très éclairée et la part réfléchie l'emporte sur la lumière venue de la pièce ; la nuit, c'est l'inverse.",
       "difficulty": 2
     },
     {
@@ -102,7 +103,7 @@
         {
           "id": "d",
           "text": "Longue de 6,0 cm, la pointe tournée vers le miroir",
-          "misconceptionTag": "phys.opt.distance-objet-image-non-doublee"
+          "misconceptionTag": "phys.opt.image-miroir-taille-changee"
         }
       ],
       "correctOption": "c",
