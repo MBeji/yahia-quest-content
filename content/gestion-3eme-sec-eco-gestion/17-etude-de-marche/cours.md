@@ -237,7 +237,7 @@ On cherche des informations sur :
 
 - les **acheteurs** : leurs modes et habitudes de consommation (comment et quand ils utilisent le produit), leurs habitudes d'achat (comment et quand ils l'obtiennent), le nombre d'achats, le lieu ;
 - l'**environnement** : technologique (techniques nouvelles), culturel (traditions, manières de vivre), institutionnel (lois, règlements, organismes publics), socio-économique (revenus, emploi, population) ;
-- les **autres intervenants** : les **distributeurs** (commerçants qui revendent le produit) et les **guides d'opinion**, qui renseignent sur les avis ou les orientent (exemple du manuel : les sondages) ;
+- les **autres intervenants** : les **distributeurs** (commerçants qui revendent le produit) et les **guides d'opinion**, qui renseignent sur les avis ou les orientent (exemple du manuel : les sondages, c'est-à-dire des questions posées à un groupe de personnes) ;
 - la **concurrence** : nombre de rivaux, zone couverte, stratégies, résultats.
 
 Un **prescripteur** est une personne qui conseille ou recommande un produit à d'autres, sans forcément l'acheter.
