@@ -112,3 +112,12 @@
 - G12 docs 5, 7, 8, 9, 12 : idées résumées → texte intégral.
 - G12 Synthèse : « universités ⇒ innovation ⇒ reconversion » (causalité non établie) → les industries de remplacement font sortir de la crise ; les universités portent l'innovation. Chicago retirée des exclusions (absente des docs de la leçon).
 - G12 anomalies : 4 complétée (Yale aussi mal située), 13 complétée (« الاقتصاي », trois aéroports de New York).
+
+## Relecture R-7 géographie, Union européenne (p. 151, G13 à G18, GM2) — tout à l'image (170 dpi, agrandi si besoin)
+- P. 151 (dans G13) : introduction de l'axe et tableau des horaires conformes.
+- G13 (p. 152-163 vues) : tous les tableaux et graphiques (docs 1, 3-5, 7-11, 15-17), cartes p. 156 et 158, encadré PAC et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G13 docs 2, 12, 13, 18 : idées résumées → texte intégral ; doc 19 : cultures méditerranéennes du Portugal reformulées d'après la carte.
+- G13 Synthèse : « fin des quotas ⇒ recul du textile » → concurrence après la fin des quotas (p. 161) ; « PAC ⇒ rendements » → une dizaine d'années après son lancement (p. 163) ; causes de l'essor des services complétées (p. 160). Anomalie 9 ajoutée, 8 complétée.
+- G14 (p. 164-172 vues) : tous les tableaux et graphiques (docs 1-11, 14, 15), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues confirmées à l'image et recalculées : doc 14 (4,21 % sous l'UE, 1,73 % sous les États-Unis : colonnes très probablement inversées), doc 11 (parts incompatibles avec les valeurs).
+- G14 docs 12, 13 : idées résumées → texte intégral ; titre I-2-ج abrégé → complet (« في العالم »).
+- G14 Synthèse : le déficit commercial a trois causes (énergie, haute technologie, agriculture, p. 170), non la seule énergie ; « politologue » (qualité non imprimée) retiré. Anomalie 10 ajoutée (doc 9 : l'Amérique, non les États-Unis).
