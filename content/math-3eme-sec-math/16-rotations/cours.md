@@ -45,9 +45,9 @@ Dans un repère orthonormé direct, si la rotation a pour centre Ω et pour angl
 
 - X′ = X cos θ − Y sin θ ;
 - Y′ = X sin θ + Y cos θ.
-
-Ces formules sont admises ici ; on les démontre en exercice avec les coordonnées polaires.
 :::
+
+Pourquoi ? Pour M ≠ Ω, posons ρ = ΩM et α une mesure de (i⃗, ΩM⃗) : X = ρ cos α et Y = ρ sin α. Le point M′ est à la même distance ρ de Ω, avec l'angle α + θ. Donc X′ = ρ cos(α + θ) = ρ cos α cos θ − ρ sin α sin θ = X cos θ − Y sin θ. De même, Y′ = ρ sin(α + θ) = X sin θ + Y cos θ. Pour M = Ω, tout est nul.
 
 Pour θ = π/2, elles donnent X′ = −Y et Y′ = X. Pour θ = −π/2, elles donnent X′ = Y et Y′ = −X.
 
@@ -78,7 +78,7 @@ R(O ; θ)(M) = M′ si et seulement si R(O ; −θ)(M′) = M.
 Soit A et A′ deux points **distincts** et θ un réel différent de 2kπ (k ∈ ℤ). Il existe une seule rotation d'angle θ qui envoie A sur A′. Une rotation est donc déterminée par son angle, un point et son image.
 :::
 
-Son centre O vérifie OA = OA′ : il est sur la médiatrice de [AA′]. Il vérifie aussi (OA⃗, OA⃗′) ≡ θ. Si θ = π, c'est le milieu de [AA′]. Si θ ≠ kπ, le triangle OAA′ est isocèle en O, donc ses angles en A et A′ valent (π − |α|)/2, où α est la mesure principale de θ.
+Son centre O vérifie OA = OA′ : il est sur la médiatrice de [AA′]. Il vérifie aussi (OA⃗, OA⃗′) ≡ θ. Si θ ≡ π [2π], c'est le milieu de [AA′]. Si θ ≠ kπ, le triangle OAA′ est isocèle en O, donc ses angles en A et A′ valent (π − |α|)/2, où α est la mesure principale de θ.
 
 ::: figure Ici l'angle vaut 2π/3 : le centre O est sur la médiatrice de [AA′], du côté qui donne le bon sens
 <svg viewBox="0 0 260 207"><title>Le centre O est sur la médiatrice de [AA′] et voit [AA′] sous l'angle de la rotation</title><line x1="30.0" y1="150.0" x2="230.0" y2="150.0" stroke="#0f172a" stroke-width="1.6"/><line x1="130.0" y1="173.3" x2="130.0" y2="33.3" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="6 4"/><line x1="130.0" y1="92.3" x2="30.0" y2="150.0" stroke="#0f6e56" stroke-width="1.6"/><line x1="130.0" y1="92.3" x2="230.0" y2="150.0" stroke="#0f6e56" stroke-width="1.6"/><polyline points="104.0,107.3 105.1,109.0 106.4,110.7 107.7,112.3 109.2,113.8 110.7,115.2 112.4,116.5 114.1,117.7 115.9,118.8 117.8,119.7 119.7,120.5 121.7,121.1 123.8,121.6 125.8,122.0 127.9,122.2 130.0,122.3 132.1,122.2 134.2,122.0 136.2,121.6 138.3,121.1 140.3,120.5 142.2,119.7 144.1,118.8 145.9,117.7 147.6,116.5 149.3,115.2 150.8,113.8 152.3,112.3 153.6,110.7 154.9,109.0 156.0,107.3" fill="none" stroke="#0f6e56" stroke-width="2.2"/><path d="M 156.0 107.3 L 154.5 116.1 L 148.0 111.4 Z" fill="#0f6e56"/><path d="M 139.0 150.0 L 139.0 141.0 L 130.0 141.0" fill="none" stroke="#0f172a" stroke-width="1.3"/><circle cx="30.0" cy="150.0" r="3" fill="#0f172a"/><text x="19.0" y="155.0" font-size="14" fill="#0f172a" text-anchor="middle">A</text><circle cx="230.0" cy="150.0" r="3" fill="#0f172a"/><text x="243.0" y="155.0" font-size="14" fill="#0f172a" text-anchor="middle">A′</text><circle cx="130.0" cy="92.3" r="3" fill="#0f172a"/><text x="118.0" y="88.3" font-size="14" fill="#0f172a" text-anchor="middle">O</text><text x="154.0" y="130.3" font-size="13" fill="#0f6e56" text-anchor="middle">2π/3</text></svg>
@@ -102,7 +102,7 @@ ABCD est un carré de centre I avec (AB⃗, AD⃗) ≡ π/2. Quelle rotation de 
 
 ---
 
-(ID⃗, IA⃗) ≡ −π/2 : c'est R(I ; −π/2). Sa réciproque R(I ; π/2) envoie A sur D.
+(ID⃗, IA⃗) ≡ π/2 : c'est R(I ; π/2). Sa réciproque R(I ; −π/2) envoie A sur D.
 :::
 
 ## 📏 Une rotation est une isométrie
@@ -167,7 +167,7 @@ R a pour angle 5π/6 et AB⃗ = −2CD⃗. Cherchons (CD⃗, A′B⃗′).
 3. Par Chasles : (CD⃗, A′B⃗′) ≡ π + 5π/6 = 11π/6, de mesure principale −π/6.
 :::
 
-> ⚠️ Piège classique : croire qu'un vecteur est égal ou parallèle à son image, comme avec une translation. L'angle entre les deux est θ.
+> ⚠️ Piège classique : croire qu'un vecteur est égal ou parallèle à son image, comme avec une translation. L'angle entre les deux est θ : ils ne sont pas parallèles, sauf si θ = kπ.
 
 ::: retenir
 (AB⃗, A′B⃗′) ≡ θ. Les angles entre vecteurs et les coefficients de colinéarité sont conservés.
@@ -231,7 +231,7 @@ A-t-il tourné ? Autour de quel point ?
 **Théorème.** Soit A, B, C, D tels que A ≠ B, AB = CD et AB⃗ ≠ CD⃗. Il existe une rotation et une seule qui envoie A sur C et B sur D. Son angle est (AB⃗, CD⃗). Son centre est sur les médiatrices de [AC] et de [BD].
 :::
 
-Si AB⃗ = CD⃗, aucune rotation ne convient : son angle serait nul. C'est la translation de vecteur AC⃗ qui fait le travail.
+Si AB⃗ = CD⃗ et A ≠ C, aucune rotation ne convient : son angle serait nul. C'est la translation de vecteur AC⃗ qui fait le travail.
 
 ::: figure Les segments [AB] et [CD] ont la même longueur ; les médiatrices de [AC] et de [BD] passent par O
 <svg viewBox="0 0 260 202"><title>Le centre O est à égale distance de A et C, et de B et D</title><line x1="210.6" y1="162.3" x2="230.0" y2="88.1" stroke="#0f172a" stroke-width="2.4"/><line x1="130.0" y1="49.4" x2="55.8" y2="30.0" stroke="#0f6e56" stroke-width="2.4"/><line x1="210.6" y1="162.3" x2="130.0" y2="49.4" stroke="#6d28d9" stroke-width="1" stroke-dasharray="3 3"/><line x1="113.9" y1="146.1" x2="184.4" y2="95.7" stroke="#6d28d9" stroke-width="1.4" stroke-dasharray="7 4"/><path d="M 163.0 111.0 L 157.7 103.7 L 165.1 98.5" fill="none" stroke="#6d28d9" stroke-width="1.3"/><circle cx="170.3" cy="105.8" r="2.2" fill="#6d28d9"/><line x1="230.0" y1="88.1" x2="55.8" y2="30.0" stroke="#b45309" stroke-width="1" stroke-dasharray="3 3"/><line x1="113.9" y1="146.1" x2="150.2" y2="37.3" stroke="#b45309" stroke-width="1.4" stroke-dasharray="7 4"/><path d="M 140.1 67.5 L 131.5 64.7 L 134.4 56.2" fill="none" stroke="#b45309" stroke-width="1.3"/><circle cx="142.9" cy="59.0" r="2.2" fill="#b45309"/><circle cx="113.9" cy="146.1" r="3" fill="#0f172a"/><text x="103.9" y="160.1" font-size="14" fill="#0f172a" text-anchor="middle">O</text><circle cx="210.6" cy="162.3" r="3" fill="#0f172a"/><text x="222.6" y="170.3" font-size="14" fill="#0f172a" text-anchor="middle">A</text><circle cx="230.0" cy="88.1" r="3" fill="#0f172a"/><text x="242.0" y="86.1" font-size="14" fill="#0f172a" text-anchor="middle">B</text><circle cx="130.0" cy="49.4" r="3" fill="#0f6e56"/><text x="134.0" y="39.4" font-size="14" fill="#0f6e56" text-anchor="middle">C</text><circle cx="55.8" cy="30.0" r="3" fill="#0f6e56"/><text x="44.8" y="28.0" font-size="14" fill="#0f6e56" text-anchor="middle">D</text></svg>
@@ -276,17 +276,18 @@ Une figure F est **globalement invariante** par R si R(F) = F. Ses points peuven
 :::
 
 ::: exemple Trois figures
-1. Segment [AB] : seules l'identité et la symétrie centrale autour de son milieu le laissent globalement invariant.
+1. Segment [AB] : parmi les rotations, seules l'identité et la symétrie centrale autour de son milieu le laissent globalement invariant.
 2. Carré de centre O : les rotations R(O ; kπ/2), soit quatre rotations.
 3. Triangle équilatéral de centre O : les rotations R(O ; 2kπ/3), soit trois rotations.
 :::
 
 ::: exemple Deux symétries d'axes sécants
-ABD est un triangle avec (BA⃗, BD⃗) ≡ π/5. On applique la symétrie d'axe (BA), puis la symétrie d'axe (BD).
+ABD est un triangle avec (BA⃗, BD⃗) ≡ π/8, et M ≠ B. La symétrie d'axe (BA) envoie M sur M₁, puis la symétrie d'axe (BD) envoie M₁ sur M₂.
 
 1. Chacune conserve la distance à B : BM₂ = BM.
-2. Les angles donnent (BM⃗, BM₂⃗) ≡ 2 × (BA⃗, BD⃗) ≡ 2π/5.
-3. La composée est la rotation R(B ; 2π/5).
+2. La symétrie d'axe (BA) donne (BM⃗, BA⃗) ≡ (BA⃗, BM₁⃗), et celle d'axe (BD) donne (BM₁⃗, BD⃗) ≡ (BD⃗, BM₂⃗).
+3. Par Chasles, (BM⃗, BM₂⃗) ≡ 2(BA⃗, BM₁⃗) + 2(BM₁⃗, BD⃗) ≡ 2(BA⃗, BD⃗) ≡ π/4.
+4. La composée est la rotation R(B ; π/4).
 :::
 
 > ⚠️ Piège classique : soustraire ou multiplier les angles d'une composée. Pour deux rotations de même centre, on les **ajoute**.

@@ -7,27 +7,28 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z tels que z² + 2z̄ soit un réel ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z tels que |z − 2| = 2 |z + 1| ?",
       "options": [
         {
           "id": "a",
-          "text": "La réunion de l'axe (O, v⃗) et de la droite d'équation y = 1"
+          "text": "Le cercle de centre d'affixe 2 et de rayon 2",
+          "misconceptionTag": "math.cplx.centre-cercle-signe"
         },
         {
           "id": "b",
-          "text": "La réunion de l'axe (O, v⃗) et de la droite d'équation x = 1"
+          "text": "Le cercle de centre d'affixe −2 et de rayon 4"
         },
         {
           "id": "c",
-          "text": "La réunion de l'axe (O, u⃗) et de la droite d'équation x = 1"
+          "text": "Le cercle de centre d'affixe −2 et de rayon 2"
         },
         {
           "id": "d",
-          "text": "La réunion de l'axe (O, u⃗) et de la droite d'équation x = −1"
+          "text": "La droite d'équation x = 0,5"
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec z = x + iy : la partie imaginaire de z² + 2z̄ vaut 2xy − 2y = 2y(x − 1). Elle est nulle si et seulement si y = 0 ou x = 1.",
+      "explanation": "Avec z = x + iy, on élève au carré : (x − 2)² + y² = 4((x + 1)² + y²). Il reste x² + y² + 4x = 0, soit (x + 2)² + y² = 4. Le facteur 2 empêche d'obtenir une médiatrice.",
       "difficulty": 3
     },
     {

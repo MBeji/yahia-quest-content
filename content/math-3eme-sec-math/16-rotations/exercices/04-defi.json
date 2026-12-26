@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Dans un repère orthonormé direct : A(4 ; 3), B(3 ; 5), C(0 ; 5), D(−2 ; 4). Une rotation envoie A sur C et B sur D. Calculer la somme des coordonnées de son centre.",
+      "prompt": "Dans le plan orienté, ABC vérifie (AB⃗, AC⃗) ≡ π/3, AB = 7 et AC = 15. P décrit la demi-droite [BA) privée de B, et Q est le point de la demi-droite [CA) tel que CQ = BP. Une même rotation envoie B sur C et chaque point P sur le point Q associé. Calculer la distance de son centre à B.",
       "answerKey": {
-        "value": 3
+        "value": 13
       },
-      "explanation": "AB⃗(−1 ; 2) et CD⃗(−2 ; −1) : l'angle est π/2. Avec Ω(a ; b), ΩC⃗ = (−(3 − b) ; 4 − a), soit −a = b − 3 et 5 − b = 4 − a. On trouve a = 1 et b = 2, de somme 3.",
+      "explanation": "L'angle de la rotation est (BP⃗, CQ⃗) ≡ (BA⃗, CA⃗) ≡ (AB⃗, AC⃗) ≡ π/3. Son centre O vérifie OB = OC et (OB⃗, OC⃗) ≡ π/3 : OBC est équilatéral, donc OB = BC. Or BC² = AB² + AC² − 2 AB⃗.AC⃗ = 49 + 225 − 105 = 169 : OB = 13.",
       "difficulty": 3
     },
     {
@@ -29,8 +29,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le demi-cercle de diamètre [BE] évitant J, sans B ni E",
-          "misconceptionTag": "math.geo.rotation-sens-inverse"
+          "text": "Le demi-cercle de diamètre [BE] évitant J, sans B ni E"
         },
         {
           "id": "b",
@@ -60,7 +59,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Dans le plan orienté, AIJ est isocèle en A avec (AI⃗, AJ⃗) ≡ 2π/3. Les cercles C de centre I et C′ de centre J passent par A et se recoupent en B. R = R(A ; 2π/3), M est un point de C distinct de A et B, et N = R(M). Coche les affirmations vraies.",
+      "prompt": "Dans le plan orienté, AIJ est isocèle en A avec (AI⃗, AJ⃗) ≡ 2π/3. Les cercles C de centre I et C′ de centre J passent par A et se recoupent en B. R = R(A ; 2π/3), B′ = R(B), M est un point de C distinct de A et B, et N = R(M). Coche les affirmations vraies.",
       "options": [
         {
           "id": "a",
@@ -80,7 +79,7 @@
         },
         {
           "id": "e",
-          "text": "La droite (BR(B)) est tangente au cercle C"
+          "text": "La droite (BB′) est tangente au cercle C"
         }
       ],
       "answerKey": {
@@ -91,7 +90,7 @@
           "e"
         ]
       },
-      "explanation": "R envoie I sur J et fixe A, donc C sur C′. Le triangle AMN a des côtés AM = AN et un angle de 2π/3, d'où MN = AM√3. Les angles inscrits donnent l'alignement de M, B, N, puis (BR(B)) tangente en B à C.",
+      "explanation": "R envoie I sur J et fixe A, donc C sur C′. Le triangle AMN a des côtés AM = AN et un angle de 2π/3, d'où MN = AM√3. Les angles inscrits donnent l'alignement de M, B, N, puis (BB′) tangente en B à C.",
       "difficulty": 3
     },
     {
@@ -117,7 +116,7 @@
       ],
       "correctOption": "c",
       "explanation": "L'homothétie de rapport 2 multiplie les vecteurs par 2 : les angles sont conservés, les distances doublent. La symétrie axiale, elle, change les angles en leurs opposés.",
-      "difficulty": 3
+      "difficulty": 2
     }
   ]
 }

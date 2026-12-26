@@ -7,30 +7,30 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Dans le plan orienté, ABC est équilatéral avec (AB⃗, AC⃗) ≡ π/3, et I est le symétrique de B par rapport à (AC). Une rotation d'angle π/3 envoie A sur C. Quel est son centre ?",
+      "prompt": "Dans le plan orienté, ABC est équilatéral avec (AB⃗, AC⃗) ≡ π/3, et I est le symétrique de B par rapport à (AC). Une rotation d'angle −2π/3 envoie A sur C. Quel est son centre ?",
       "options": [
         {
           "id": "a",
-          "text": "Le point I"
+          "text": "Le centre de gravité de ABC"
         },
         {
           "id": "b",
-          "text": "Le point B",
+          "text": "Le centre de gravité de ACI",
           "misconceptionTag": "math.geo.rotation-sens-inverse"
         },
         {
           "id": "c",
-          "text": "Le milieu de [AC]",
+          "text": "Le point B",
           "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
         },
         {
           "id": "d",
-          "text": "Le centre de gravité de ABC",
+          "text": "Le point I",
           "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
         }
       ],
       "correctOption": "a",
-      "explanation": "ACI est équilatéral comme ABC, avec IA = IC et (IA⃗, IC⃗) ≡ π/3. Depuis B, l'angle (BA⃗, BC⃗) vaut −π/3.",
+      "explanation": "Soit G le centre de gravité de ABC : GA = GC et (GA⃗, GB⃗) ≡ (GB⃗, GC⃗) ≡ 2π/3, donc (GA⃗, GC⃗) ≡ 4π/3 ≡ −2π/3. Les autres points sont aussi sur la médiatrice de [AC], mais l'angle y vaut 2π/3 (centre de ACI), −π/3 (B) ou π/3 (I).",
       "difficulty": 3
     },
     {
@@ -44,11 +44,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans le plan orienté, une rotation d'angle θ envoie A sur A′ et B sur B′, avec AB = 4, AB⃗.A′B⃗′ = −8 et dét(AB⃗, A′B⃗′) = −8√3. La mesure principale de θ s'écrit kπ/3. Calculer k.",
+      "prompt": "Dans le plan orienté, ABC est un triangle avec AB = 3 et AC = 5. R est la rotation d'angle (AB⃗, AC⃗) qui envoie A sur B, et B′ = R(B). On a BB′⃗ = x AC⃗. Calculer le réel x.",
       "answerKey": {
-        "value": -2
+        "value": 0.6
       },
-      "explanation": "A′B′ = 4. On a cos θ = −8/16 = −1/2 et sin θ = −8√3/16 = −√3/2. Donc θ = −2π/3 et k = −2.",
+      "explanation": "R envoie A sur B et B sur B′ : BB′ = AB = 3 et (AB⃗, BB′⃗) ≡ (AB⃗, AC⃗). Les vecteurs BB′⃗ et AC⃗ sont donc colinéaires et de même sens : x = BB′/AC = 3/5 = 0,6.",
       "difficulty": 3
     },
     {
