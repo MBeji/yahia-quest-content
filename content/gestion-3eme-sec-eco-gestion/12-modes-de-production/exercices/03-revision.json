@@ -1,0 +1,162 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Stock ou commande",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un client consulte quatre vendeurs de la même table. Range-les du délai le plus court au plus long entre sa commande et la réception.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rim : table en stock, 3 jours de livraison"
+        },
+        {
+          "id": "b",
+          "text": "Sami : 2 jours d'attente, 4 de fabrication, 1 de livraison"
+        },
+        {
+          "id": "c",
+          "text": "Tarek : table en stock, 1 jour de livraison"
+        },
+        {
+          "id": "d",
+          "text": "Wafa : fabrication immédiate en 3 jours, 2 de livraison"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Tarek : 1 jour. Rim : 3 jours. Wafa : 3 + 2 = 5 jours. Sami : 2 + 4 + 1 = 7 jours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bottier fabrique d'avance ses modèles et garde beaucoup d'invendus démodés. Il veut réduire ce risque. Quel changement convient, avec sa contrepartie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fabriquer après commande, et voir le coût par paire baisser",
+          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+        },
+        {
+          "id": "b",
+          "text": "Fabriquer de plus grandes séries, et payer moins chaque paire"
+        },
+        {
+          "id": "c",
+          "text": "Fabriquer après commande, et faire attendre ses clients"
+        },
+        {
+          "id": "d",
+          "text": "Fabriquer d'avance plus de modèles, et garder plus de paires"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Fabriquer après commande évite les paires sans acheteur, mais le client attend et la paire coûte en général plus cher. De plus grandes séries ou plus de modèles d'avance augmentent le risque.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pâtisserie prépare chaque matin des tartes pour sa vitrine. Elle prépare aussi une pièce de mariage, après la commande ferme d'un couple. Quelle affirmation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux modes : la pièce sur commande, les tartes sur stock"
+        },
+        {
+          "id": "b",
+          "text": "Sur commande pour tout, car un gâteau est personnalisable",
+          "misconceptionTag": "gestion.production.mode-selon-le-produit"
+        },
+        {
+          "id": "c",
+          "text": "Sur stock pour tout, car une entreprise a un seul mode"
+        },
+        {
+          "id": "d",
+          "text": "Deux modes : la pièce sur stock, car elle est unique",
+          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le mode se juge produit par produit. Les tartes sont faites avant toute demande : sur stock. La pièce de mariage attend la commande : sur commande.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier dispose de 5 400 D pour fabriquer des bavoirs. Un bavoir brodé au prénom coûte 45 D, un bavoir standard 36 D. Avec ce budget entier, combien de bavoirs de plus obtient-il en standard qu'en brodé ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "bavoirs"
+      },
+      "explanation": "Standard : 5 400 ÷ 36 = 150. Brodés : 5 400 ÷ 45 = 120. Écart : 150 − 120 = 30 bavoirs.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les faits qui montrent un inconvénient de la production sur stock.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 000 télécommandes d'un ancien modèle sont bradées"
+        },
+        {
+          "id": "b",
+          "text": "30 000 D restent bloqués dans des radiateurs en magasin jusqu'à l'hiver"
+        },
+        {
+          "id": "c",
+          "text": "Un client attend cinq semaines sa porte fabriquée sur mesure"
+        },
+        {
+          "id": "d",
+          "text": "Une enseigne faite pour un seul café coûte très cher"
+        },
+        {
+          "id": "e",
+          "text": "Un acheteur veut une teinte spéciale que le stock ne propose pas"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La perte de valeur, l'argent immobilisé et l'absence de personnalisation touchent la production sur stock. L'attente et le coût élevé d'un produit à part sont les problèmes de la production sur commande.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fabrique de balais produit sur stock. Pour fixer sa fabrication de juillet, son responsable connaît le stock au 1er juillet et le stock voulu au 31. Quelle donnée lui manque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nom de chaque personne qui achètera un balai"
+        },
+        {
+          "id": "b",
+          "text": "Le cahier des charges remis par chaque acheteur"
+        },
+        {
+          "id": "c",
+          "text": "La date de la commande ferme de chaque acheteur"
+        },
+        {
+          "id": "d",
+          "text": "La quantité de balais qu'il prévoit de vendre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur stock, on fabrique selon la demande prévisionnelle. Les acheteurs ne sont pas connus d'avance et n'ont remis ni commande ni cahier des charges.",
+      "difficulty": 2
+    }
+  ]
+}

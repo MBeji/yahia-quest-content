@@ -1,0 +1,129 @@
+{
+  "title": "Test de compréhension ⭐ : Les modes de production",
+  "questions": [
+    {
+      "prompt": "La ciergerie Nour a lancé le 3 mars un lot de 800 bougies, d'après ses ventes prévues. Le 10 mars, un hôtel commande 800 bougies : elle lui envoie ce lot. Quel a été le mode de production de ce lot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur stock, car son lancement précède la commande"
+        },
+        {
+          "id": "b",
+          "text": "Sur commande, car un hôtel a bien commandé ce lot",
+          "misconceptionTag": "gestion.production.commande-sans-declenchement"
+        },
+        {
+          "id": "c",
+          "text": "Sur commande, car le lot entier part chez un client"
+        },
+        {
+          "id": "d",
+          "text": "Sur stock, car la bougie est un produit très courant",
+          "misconceptionTag": "gestion.production.mode-selon-le-produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le 3 mars, aucun client n'avait commandé : le lot a été fabriqué d'avance. La commande du 10 mars est servie avec un produit déjà prévu, elle n'a rien déclenché.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine d'ampoules fabrique d'avance, en série, un seul modèle courant qu'elle garde en stock. Quelle demande d'un client ne peut-elle pas satisfaire sans changer de mode de production ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emporter aujourd'hui trente ampoules du modèle courant"
+        },
+        {
+          "id": "b",
+          "text": "Obtenir un culot conçu pour sa vieille lampe de famille"
+        },
+        {
+          "id": "c",
+          "text": "Racheter le mois prochain exactement le même modèle"
+        },
+        {
+          "id": "d",
+          "text": "Prendre une grosse quantité si la réserve est suffisante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un culot conçu pour une seule lampe est un produit personnalisé. Il faudrait le fabriquer après la demande du client. Les trois autres demandes portent sur le modèle standard.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un atelier a livré des uniformes à une compagnie, qui les avait commandés. La compagnie affirme que le tissu n'est pas celui qu'elle avait exigé. Quel document les deux parties doivent-elles relire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La prévision des ventes d'uniformes de l'atelier"
+        },
+        {
+          "id": "b",
+          "text": "La fiche de stock du tissu utilisé par l'atelier"
+        },
+        {
+          "id": "c",
+          "text": "Le cahier des charges qui accompagnait la commande"
+        },
+        {
+          "id": "d",
+          "text": "Le programme de fabrication des autres clients"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le cahier des charges fixe les caractéristiques techniques exigées, donc le tissu. La fiche de stock montre les quantités entrées et sorties, pas ce que le client a demandé.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique a produit d'avance 900 cartables, à un coût de production de 15 D l'un. Aujourd'hui, 3 600 D sont immobilisés dans les cartables invendus. Combien de cartables a-t-elle vendus ?",
+      "answerKey": {
+        "value": 660,
+        "unit": "cartables"
+      },
+      "explanation": "Invendus : 3 600 ÷ 15 = 240 cartables. Vendus : 900 − 240 = 660 cartables.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La conserverie Zarrouk, sans stock au départ, fabrique 16 000 bocaux de harissa par mois d'octobre à décembre, puis s'arrête. Elle en vend 4 000 par mois, dès octobre. Après le 31 décembre, pendant combien de mois son stock permet-il encore de vendre à ce rythme ?",
+      "answerKey": {
+        "value": 9,
+        "unit": "mois"
+      },
+      "explanation": "Stock au 31 décembre : 3 × 16 000 − 3 × 4 000 = 36 000 bocaux. Durée : 36 000 ÷ 4 000 = 9 mois.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les fabrications qui sont des productions sur commande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un atelier envoie un devis pour des stores et les fabrique avant d'avoir une réponse"
+        },
+        {
+          "id": "b",
+          "text": "Un fabricant lance un modèle de son catalogue après le bon de commande signé d'un magasin"
+        },
+        {
+          "id": "c",
+          "text": "Un grossiste dit qu'il prendra sans doute des nattes, et l'artisan les tisse aussitôt"
+        },
+        {
+          "id": "d",
+          "text": "Un traiteur cuisine les plateaux après qu'une société les a commandés ferme"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Un devis sans réponse et un « sans doute » ne sont pas des commandes fermes : ces fabrications sont sur stock. Un modèle de catalogue fabriqué après la commande est bien produit sur commande, tout comme les plateaux.",
+      "difficulty": 2
+    }
+  ]
+}

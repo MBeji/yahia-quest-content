@@ -1,0 +1,133 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le dossier des deux ateliers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un maroquinier relève trois lots d'avril. A : 500 sacs lancés sans commande, coût 18 D l'un, 380 vendus. B : 300 ceintures à 6 D, lancées après commande ferme, terminées, à livrer demain au client. C : 200 portefeuilles à 9 D, lancés sans commande ; 140 ont ensuite été commandés et livrés. Quel montant, en D, est immobilisé dans les produits fabriqués sans commande et encore invendus ?",
+      "answerKey": {
+        "value": 2700,
+        "unit": "D"
+      },
+      "explanation": "Lots sans commande : A et C. A : 500 − 380 = 120 sacs, soit 2 160 D. C : 200 − 140 = 60, soit 540 D. Total : 2700 D. Les ceintures sont déjà commandées : elles attendent seulement la livraison.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des sacs de plage se vendent 20 D. Fabriqués d'avance, 500 sacs coûtent 12 D l'un, et les invendus sont soldés 5 D. Sur commande, chaque sac coûte 15 D et on ne fabrique que les sacs demandés. La demande est la même : 500 moins les invendus. Pour combien d'invendus les deux bénéfices sont-ils égaux ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "sacs"
+      },
+      "explanation": "Avec n invendus, sur stock : 20 × (500 − n) + 5 × n − 6 000 = 4 000 − 15n. Sur commande : 5 × (500 − n) = 2 500 − 5n. Égalité : 1 500 = 10n, donc n = 150 sacs.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un atelier ne travaille que le fer. Il est occupé 10 jours, puis fabrique 5 rampes par jour ; la livraison prend 1 jour. Une rampe en fer lui coûte 90 D et il ne vend pas à perte. Chaque commande est étudiée seule. Coche toutes celles qu'il peut accepter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 rampes en fer, sous 25 jours, à 120 D"
+        },
+        {
+          "id": "b",
+          "text": "60 rampes en fer, sous 20 jours, à 130 D"
+        },
+        {
+          "id": "c",
+          "text": "20 rampes en fer, sous 18 jours, à 85 D"
+        },
+        {
+          "id": "d",
+          "text": "30 rampes en inox, sous 30 jours, à 200 D"
+        },
+        {
+          "id": "e",
+          "text": "25 rampes en fer, sous 16 jours, à 95 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "Première : 10 + 8 + 1 = 19 jours, prix suffisant. Dernière : 10 + 5 + 1 = 16 jours, juste à temps. La deuxième demande 23 jours, la troisième est sous le coût, et l'atelier ne travaille pas l'inox.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "En mars, une savonnerie fabrique 8 000 savons d'après ses ventes prévues, à 0,800 D l'un. Des grossistes en commandent ensuite 6 500, pris dans ce lot et vendus 1,100 D. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les 6 500 savons commandés ont été produits sur commande"
+        },
+        {
+          "id": "b",
+          "text": "Il reste 1 500 savons dans le stock de produits finis"
+        },
+        {
+          "id": "c",
+          "text": "1 200 D sont immobilisés dans les savons invendus"
+        },
+        {
+          "id": "d",
+          "text": "Les soldes à 0,600 D l'un feraient perdre 300 D sur leur coût"
+        },
+        {
+          "id": "e",
+          "text": "1 650 D sont immobilisés dans les savons invendus"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le lot a été fabriqué avant les commandes : sur stock. Reste 1 500 savons. L'argent immobilisé se compte au coût : 1 500 × 0,800 = 1 200 D, et non au prix de vente. Perte en solde : 1 500 × 0,200 = 300 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise fabrique d'avance quatre articles. Parasols : 2 % d'invendus, 12 jours de fabrication, le client accepte 2 jours d'attente. Barnums : 30 %, 10 jours, 21 jours acceptés. Transats : 28 %, 9 jours, 1 jour accepté. Glacières : 1 %, 4 jours, 15 jours acceptés. Elle veut réduire de gros invendus sans perdre ses clients. Quel article passer sur commande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les parasols"
+        },
+        {
+          "id": "b",
+          "text": "Les transats"
+        },
+        {
+          "id": "c",
+          "text": "Les barnums"
+        },
+        {
+          "id": "d",
+          "text": "Les glacières"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut beaucoup d'invendus et une attente que le client accepte. Les barnums réunissent les deux : 10 jours de fabrication pour 21 acceptés. Les transats ont des invendus, mais le client n'attend pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour mai, un atelier prépare deux fabrications. Tabouret courant, sur stock : ventes prévues 1 400, stock au 1er mai 250, stock voulu au 31 mai 100. Tabouret sur mesure, sur commande : deux commandes fermes de 80 et 65, et un devis de 90 resté sans réponse. Combien de tabourets doit-il fabriquer en tout en mai ?",
+      "answerKey": {
+        "value": 1395,
+        "unit": "tabourets"
+      },
+      "explanation": "Sur stock : 1 400 + 100 − 250 = 1 250. Sur commande : 80 + 65 = 145, le devis sans réponse ne compte pas. Total : 1395 tabourets.",
+      "difficulty": 3
+    }
+  ]
+}

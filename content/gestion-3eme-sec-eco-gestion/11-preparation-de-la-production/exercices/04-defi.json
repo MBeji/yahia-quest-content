@@ -1,0 +1,125 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Tout préparer sans rien oublier",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier doit emboutir 600 boîtiers en une seule journée de 8 heures. Chaque presse est d'abord réglée pendant 1 heure, puis produit 40 boîtiers par heure. Les presses travaillent en même temps. Combien de presses faut-il au minimum ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "presses"
+      },
+      "explanation": "Chaque presse produit pendant 8 − 1 = 7 heures, soit 7 × 40 = 280 boîtiers. Besoin : 600 ÷ 280 = 2,14, donc 3 presses.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le cahier des charges d'un tabouret pliant exige : poids de 1,2 kg au plus, charge supportée de 80 kg au moins, coût de revient de 30 D au plus, pliage en 5 secondes au plus. Le prototype pèse 1,2 kg, supporte 95 kg, se plie en 4 secondes, et son coût est évalué à 31,500 D. Coche tous les jugements exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'exigence de poids est respectée"
+        },
+        {
+          "id": "b",
+          "text": "L'exigence de charge est respectée"
+        },
+        {
+          "id": "c",
+          "text": "L'exigence de pliage est respectée"
+        },
+        {
+          "id": "d",
+          "text": "L'exigence de coût est respectée"
+        },
+        {
+          "id": "e",
+          "text": "Le projet définitif peut être arrêté sans retouche"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "1,2 kg respecte la limite « au plus », 95 kg dépasse le minimum et 4 secondes sont sous la limite. Le coût de 31,500 D dépasse 30 D : il faut retoucher le projet avant de l'arrêter.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une usine de stylos veut baisser le coût de fabrication du capuchon sans rien changer au produit ni aux fournisseurs. Quelle proposition du bureau des méthodes répond à cette demande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer le plastique du capuchon par un autre",
+          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Avancer d'une semaine le lancement du prochain lot",
+          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Mouler quatre capuchons à la fois au lieu de deux"
+        },
+        {
+          "id": "d",
+          "text": "Acheter la matière chez un vendeur moins cher"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Mouler quatre capuchons à la fois change le mode opératoire et réduit le temps par pièce, donc le coût. Changer le plastique change le produit, changer de vendeur touche les achats, et avancer la date ne réduit aucun temps.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici le déroulement actuel d'un lot.\n\n<svg viewBox=\"0 0 300 248\"><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"24\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"29\" font-size=\"12\" fill=\"#0f172a\">Opération : découper (12 min)</text><path d=\"M50 40 L50 56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><rect x=\"26\" y=\"60\" width=\"48\" height=\"24\"/></g><text x=\"92\" y=\"77\" font-size=\"12\" fill=\"#0f172a\">Contrôle (3 min)</text><path d=\"M50 88 L50 104\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 108 L54 108 C78 108 78 132 54 132 L30 132 Z\"/></g><text x=\"92\" y=\"125\" font-size=\"12\" fill=\"#0f172a\">Attente (16 min)</text><path d=\"M50 136 L50 152\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 164 L54 164 L54 158 L74 168 L54 178 L54 172 L30 172 Z\"/></g><text x=\"92\" y=\"173\" font-size=\"12\" fill=\"#0f172a\">Transport (9 min)</text><path d=\"M50 184 L50 200\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"216\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"221\" font-size=\"12\" fill=\"#0f172a\">Opération : assembler (20 min)</text></svg>\n\nEn rapprochant les postes, le transport tombe à 3 minutes. Un meilleur programme ramène l'attente à 4 minutes. Le reste ne change pas. De quel pourcentage la durée totale du lot diminue-t-elle ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "%"
+      },
+      "explanation": "Avant : 12 + 3 + 16 + 9 + 20 = 60 minutes. Après : 12 + 3 + 4 + 3 + 20 = 42 minutes. Gain : 18 minutes, soit 18 ÷ 60 = 30 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une commande de 360 nappes est confiée à deux ateliers qui travaillent jusqu'à la livrer entière. L'atelier Nord est libre dès le début du jour 3 et coud 30 nappes par jour. L'atelier Sud le rejoint au début du jour 6 et en coud 60 par jour. Tous les jours sont ouvrables. À la fin de quel jour numéroté la commande est-elle terminée ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "(numéro du jour)"
+      },
+      "explanation": "Nord seul les jours 3, 4 et 5 : 90 nappes. Il en reste 270. À deux, on fait 90 nappes par jour : 270 ÷ 90 = 3 jours, soit les jours 6, 7 et 8. Fin au jour 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fiche suiveuse d'un lot de 200 chaises est arrêtée ce soir.\n\n| Poste | À traiter | Traité |\n| ----- | --------- | ------ |\n| Découpe | 200 | 200 |\n| Perçage | 200 | 200 |\n| Peinture | 200 | 140 |\n| Montage | 200 | 0 |\n\nLa peinture est arrêtée jusqu'à après-demain. Le montage utilise seulement des pièces peintes. Que peut programmer le lancement au montage pour demain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au plus 60 chaises, les pièces qui restent à peindre"
+        },
+        {
+          "id": "b",
+          "text": "Au plus 140 chaises, les pièces déjà passées à la peinture"
+        },
+        {
+          "id": "c",
+          "text": "Les 200 chaises, puisque toutes les pièces sont percées"
+        },
+        {
+          "id": "d",
+          "text": "Aucune chaise, tant que le lot entier n'est pas peint"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le montage a besoin de pièces peintes : il y en a 140. Les 60 autres attendent la reprise de la peinture. Rien n'oblige à attendre le lot entier pour commencer à monter.",
+      "difficulty": 3
+    }
+  ]
+}
