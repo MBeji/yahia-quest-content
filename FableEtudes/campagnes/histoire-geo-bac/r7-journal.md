@@ -63,3 +63,9 @@
 - HM1 (p. 306-310 vues à l'image, comparées mot à mot dans les deux sens) : aucun écart de texte ; note sur la décimale de « 3,7 » (p. 310) corrigée d'après l'image.
 - HM2 (p. 311-316 vues à l'image, graphique p. 313 agrandi) : texte et corrigé conformes ; « 10000 » → « 10.000 » (p. 313) ; production ≈ 99 en 1930 ajoutée aux lectures estimées ; anomalie « سيرينالي » / SIRINELLI (p. 314/313) ajoutée.
 - HL (p. 317-325 vues à l'image, 318-325 agrandies ; 62 notices et 49 entrées comptées) : texte conforme ; اللاسامية non touchée. Anomalies : حزب الشعب الجزائري 1936 (p. 321) / مارس 1937 (p. 228) ajoutée ; deux données douteuses signalées (الشابي, ريغن) ; « الأدغم à confronter à H16 » retirée après contrôle (dates concordantes, p. 290, 298).
+
+## Relecture R-7 géographie, axe 1 (G01 à G06, GM1) — tout à l'image
+- G00 p. 4 (introduction de l'axe) : texte et tableau des horaires conformes.
+- G01 (p. 5-15 vues, carte p. 5 agrandie) : tous les tableaux, courbes et chiffres (doc 1 à 6, 10, 11, 14) et le النصّ التأليفي conformes ; aucun chiffre faux.
+- G01 docs 7, 8, 12, 15 : idées résumées → texte intégral.
+- G01 Synthèse, causes : « hausse du revenu ⇒ tourisme de masse » → deux liens distincts (p. 12 / p. 13) ; « attentats » → 11 سبتمبر ; renvois au glossaire (GL) ajoutés ; anomalies 12 (tsunami 2004) et 13 (doc 15) ajoutées.
