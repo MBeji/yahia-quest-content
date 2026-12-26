@@ -6,7 +6,7 @@ livrable.
 
 Mesures : 11 QCM, 13 `numeric`, 4 `multi`, 2 `ordering`. Clé la plus longue 1/11 (9 %, boss Q3) ; la plus courte 4/11 ; positions a 3, b 3, c 3, d 2.
 `qa:strict` : seulement des étiquettes « not declared » (fusion à venir) et des « not echoed » (faux positif connu). `figures:check` : rien.
-`content:check` s'arrête sur `19-produit/exercices/04-defi.json` (difficulté 4, chapitre en cours d'écriture) : **à relancer** pour le 18.
+`content:check` passe.
 
 ## Points demandés
 
