@@ -1,0 +1,152 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Retrouver les montants",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une société de Sousse attribue à un chef des ventes un logement de fonction, évalué à 200 D par mois. Son salaire de base (850 D) et ses primes (90 D) ne changent pas. La cotisation CNSS salariale est de 7,75 % du salaire brut (donnée de l'exercice). De combien augmente la cotisation retenue sur sa paie chaque mois, en D ?",
+      "answerKey": {
+        "value": 15.5,
+        "unit": "D"
+      },
+      "explanation": "L'avantage en nature entre dans le salaire brut, qui augmente de 200 D. La cotisation porte sur tout le brut : elle augmente de 200 × 0,0775 = 15,500 D. La base et les primes étaient déjà comptées.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un hôtel de Djerba recense cinq dépenses liées à son personnel. Coche les charges sociales facultatives.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cotisation patronale versée à la CNSS"
+        },
+        {
+          "id": "b",
+          "text": "La cantine que l'hôtel a accepté de financer en partie"
+        },
+        {
+          "id": "c",
+          "text": "La taxe de formation professionnelle sur les salaires bruts"
+        },
+        {
+          "id": "d",
+          "text": "La cotisation CNSS retenue sur la paie des femmes de chambre"
+        },
+        {
+          "id": "e",
+          "text": "La colonie de vacances des enfants, prévue par un accord"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La cantine et la colonie résultent d'un accord : elles sont facultatives. Les deux cotisations CNSS sont obligatoires. La TFP est une charge fiscale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine accorde à une ouvrière une prime de 200 D. Données de l'exercice : CNSS salariale 7,75 %, CNSS patronale 16 %, TFP 1 %, FOPROLOS 1 %. On ne tient pas compte de l'IRPP. Quel est l'écart, en D, entre ce que cette prime coûte à l'usine et ce que l'ouvrière en reçoit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20,500",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "b",
+          "text": "47,500"
+        },
+        {
+          "id": "c",
+          "text": "51,500"
+        },
+        {
+          "id": "d",
+          "text": "83,500",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Coût pour l'usine : 200 × 1,18 = 236 D. Reçu par l'ouvrière : 200 − 200 × 0,0775 = 184,500 D. Écart : 51,500 D. Les 47,500 D ne comptent que la CNSS et oublient les deux taxes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une usine au régime de 40 heures par semaine, une fiche de pointage porte : lundi 10 h, mardi 10 h, mercredi 10 h, jeudi 0 h (absence), vendredi 8 h, samedi 4 h. Combien d'heures supplémentaires cette semaine compte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "b",
+          "text": "2 heures"
+        },
+        {
+          "id": "c",
+          "text": "4 heures",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "d",
+          "text": "6 heures",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Total de la semaine : 42 heures, donc 42 − 40 = 2 heures supplémentaires. Le décompte se fait sur la semaine, ni par journée ni selon le jour.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans une pharmacie, la base annuelle du barème est de 4 000 D pour la caissière et de 8 000 D pour le préparateur. Barème donné : de 0 à 1 500 D : 0 % ; de 1 500,001 à 5 000 D : 15 % ; de 5 000,001 à 10 000 D : 20 %. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le préparateur paie le double de l'impôt de la caissière"
+        },
+        {
+          "id": "b",
+          "text": "La caissière doit 375 D d'impôt pour l'année"
+        },
+        {
+          "id": "c",
+          "text": "Chacun a 1 500 D de sa base qui ne supportent aucun impôt"
+        },
+        {
+          "id": "d",
+          "text": "La base du préparateur est entièrement taxée à 20 %"
+        },
+        {
+          "id": "e",
+          "text": "Le préparateur doit 1 125 D d'impôt pour l'année"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Caissière : 2 500 × 0,15 = 375 D. Préparateur : 3 500 × 0,15 + 3 000 × 0,2 = 1 125 D, soit le triple. Chaque taux ne frappe que sa tranche.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un représentant hésite entre deux contrats. Contrat A : 700 D de salaire de base, sans commission. Contrat B : 460 D de salaire de base et une commission de 3 % de ses ventes. Les deux ajoutent 40 D d'indemnité de transport. Pour quel montant de ventes du mois les deux salaires bruts sont-ils égaux, en D ?",
+      "answerKey": {
+        "value": 8000,
+        "unit": "D"
+      },
+      "explanation": "L'indemnité est la même des deux côtés. La commission doit combler l'écart de base : 700 − 460 = 240 D. Ventes : 240 ÷ 0,03 = 8 000 D.",
+      "difficulty": 2
+    }
+  ]
+}

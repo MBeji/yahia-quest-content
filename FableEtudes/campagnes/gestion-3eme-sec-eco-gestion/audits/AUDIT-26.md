@@ -107,3 +107,35 @@ La figure 2 est lisible et juste.
 - **`qa:strict`** : hors M7, les erreurs d'étiquettes viennent de la fusion à faire ; les alertes « not echoed » sont des faux positifs connus.
 
 Les remplacements sont recalculés par script et relus contre le cours, les autres questions, les chapitres 23 à 25 et le Bac ; ils n'ont pas été relus par un tiers.
+
+## Contre-audit
+
+2026-12-26, second auditeur en contexte vierge. 30 questions résolues sans les clés, avant la lecture de ce rapport : **30 clés sur 30 retrouvées**. Tous les calculs
+des questions et les égalités du cours sont refaits par script : aucun chiffre faux. Les 8 MAJOR et les 8 MINOR ci-dessus sont traités dans le chapitre.
+
+**Verdict : NON LIVRABLE en l'état, pour une seule question. 0 BLOCKER, 1 MAJOR, 1 MINOR.** Il devient LIVRABLE dès que C1 est posée telle quelle et que les gates passent.
+
+### MAJOR
+
+**C1. `02-boss` Q6 : l'explication donne raison à l'option b.** L'option b dit « Il a retranché l'avance du net à payer au lieu du salaire net », et l'explication
+« Ôter l'avance du net à payer est juste ». Or, dans le cours, l'avance s'ôte **du salaire net** pour obtenir le net à payer, et c'est ce que fait le comptable.
+L'élève ne peut pas comprendre pourquoi b est fausse. Énoncé, options a, c, d, clé **a** et étiquettes inchangés.
+
+- b Il a ôté l'avance en dernier, alors qu'elle réduit le salaire net (étiquette `net-et-net-a-payer-confondus`, inchangée)
+
+Explication : « 69,750 D est 7,75 % de 900 D, soit 1 000 − 100. La cotisation porte sur le brut entier : 77,500 D, et le net à payer est 732,500 D. Ôter l'avance en dernier est juste : elle ne réduit que le net à payer, pas le salaire net. »
+
+(Contrôle : 1 000 × 0,0775 = 77,500 ; 1 000 − 77,500 − 90 − 100 = 732,500. b décrit bien ce que le comptable a fait, mais sa raison est fausse : une seule réponse. Longueurs 64, 65, 65, 57 : la clé n'est pas la plus longue.)
+
+### MINOR
+
+- **c1. `resume.md`, « Salaire brut »** : la différence testée au quiz Q2 manque. Ajouter : « Prime : liée aux résultats ou à la conduite du salarié. Indemnité : liée au poste, à l'horaire ou à des frais. »
+
+### Points contrôlés
+
+- **Erreurs classiques appliquées aux données** : majoration unique à 25 %, heures payées sans majoration, taux patronal à la place du salarial, part patronale ôtée de la paie,
+  taux unique sur tout le revenu, absence appliquée au brut entier, 12 paies au lieu de 13, taxes oubliées. Aucune ne redonne la clé, et les distracteurs chiffrés viennent d'erreurs réelles.
+- **Pratique Q4** (options réécrites par l'auteur) : à garder. Seule a est juste : la prime ne touche ni les candidats, ni la performance, ni les coûts.
+- **Figure 1** : rendue et regardée. Textes dégagés, flèches dans le bon sens, ordre conforme aux deux formules du cours. Figure 2 : juste et lisible.
+- **Autres questions (29)** : une seule réponse, données complètes, notion enseignée ; ni rejeu, ni doublon avec les chapitres 23 à 25 ou le chapitre 19 du Bac. Le chapitre 27 n'existe pas encore : il devra éviter ces calculs.
+- Le texte de C1 n'a pas été relu par un tiers.
