@@ -179,7 +179,7 @@ Le stock minimum est de 5 boîtes. Le transporteur veut être prévenu 48 h à l
 2. Après livraison : 17 − 14 = 3, sous le minimum de 5 : il faudra réapprovisionner.
 3. En gardant le minimum, on ne livrerait que 17 − 5 = 12 boîtes.
 4. Le transporteur est prévenu au plus tard le 8 mai.
-5. Pour livrer 14 boîtes et en garder 5, il aurait fallu, si l'entrée du 6 mai était à fixer : 14 + 5 + 25 − 12 = 32 boîtes.
+5. Pour livrer 14 boîtes et en garder 5, l'entrée du 6 mai devrait être d'au moins 14 + 5 + 25 − 12 = 32 boîtes.
 :::
 
 ::: piege Juger avec le seul stock du jour
