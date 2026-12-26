@@ -81,7 +81,7 @@ Un QCM a 6 questions ; à chacune, on coche une des 3 réponses A, B ou C.
 :::
 
 ::: piege
-**Erreur : échanger la base et l'exposant, ou additionner.** 6³ = 216 serait le nombre de grilles d'un QCM de 3 questions à 6 réponses ; 6 × 3 = 18 additionne les choix. La base est le nombre de choix à chaque étape, l'exposant le nombre d'étapes.
+**Erreur : échanger la base et l'exposant, ou additionner.** 6³ = 216 serait le nombre de grilles d'un QCM de 3 questions à 6 réponses ; 3 + 3 + 3 + 3 + 3 + 3 = 18 additionne les choix au lieu de les multiplier. La base est le nombre de choix à chaque étape, l'exposant le nombre d'étapes.
 :::
 
 ::: propriete
