@@ -1,0 +1,154 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La chasse aux solutions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Résoudre dans ℝ : cos 3x = −cos x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = kπ ou x = kπ/2",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "x = π/4 + kπ/2",
+          "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "x = π/4 + kπ/2 ou x = π/2 + 2kπ",
+          "misconceptionTag": "math.trig.periode-des-solutions-errone"
+        },
+        {
+          "id": "d",
+          "text": "x = π/4 + kπ/2 ou x = π/2 + kπ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−cos x = cos(π − x) : 3x = π − x + 2kπ donne x = π/4 + kπ/2 ; 3x = x − π + 2kπ donne x = −π/2 + kπ, soit π/2 + kπ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La somme des solutions de sin(x/2) = 1/2 dans [0 ; 4π] est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "π",
+          "misconceptionTag": "math.trig.coefficient-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "2π"
+        },
+        {
+          "id": "c",
+          "text": "π/2",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "d",
+          "text": "4π",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x/2 décrit [0 ; 2π] : x/2 = π/6 ou 5π/6, donc x = π/3 ou 5π/3, de somme 2π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre dans [0 ; 2π[ : (cos x)/(sin x − 1) ≥ 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; π/2[ ∪ [3π/2 ; 2π[",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "b",
+          "text": "[π/2 ; 3π/2]",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "c",
+          "text": "]π/2 ; 3π/2]"
+        },
+        {
+          "id": "d",
+          "text": "]π/2 ; 3π/2[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "π/2 est interdit. Ailleurs sin x − 1 < 0, donc le quotient est positif ou nul quand cos x ≤ 0 : S = ]π/2 ; 3π/2].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quels angles de [0 ; 2π[ donnent à cos 2x et à sin x des valeurs opposées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{π/2 ; 7π/6 ; 11π/6}"
+        },
+        {
+          "id": "b",
+          "text": "{π/6 ; 5π/6 ; 3π/2}",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "c",
+          "text": "{π/2 ; 2π/3 ; 4π/3}",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        },
+        {
+          "id": "d",
+          "text": "{7π/6 ; 11π/6}",
+          "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos 2x = 1 − 2sin²x (chapitre 12) donne 2sin²x − sin x − 1 = 0 : sin x = 1 ou −1/2, soit π/2, 7π/6 et 11π/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quel réel m l'équation 2 sin x = m + 1 a-t-elle exactement une solution dans [0 ; π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −1",
+          "misconceptionTag": "math.trig.solutions-intervalle-mal-comptees"
+        },
+        {
+          "id": "b",
+          "text": "m = −3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "c",
+          "text": "m = 0",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "d",
+          "text": "m = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; π], sin x prend deux fois chaque valeur de [0 ; 1[ et une seule fois la valeur 1. Il faut (m + 1)/2 = 1, soit m = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On résout sin 3x = sin x sur un tour, [0 ; 2π[. Parmi les réels trouvés, combien ont un cosinus strictement négatif ? Saisir un nombre.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "3x = x + 2kπ donne 0 et π ; 3x = π − x + 2kπ donne π/4, 3π/4, 5π/4 et 7π/4. Le cosinus est négatif en π, 3π/4 et 5π/4 : 3 solutions.",
+      "difficulty": 3
+    }
+  ]
+}

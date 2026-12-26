@@ -73,3 +73,9 @@ Réponse finale courte : notions, nombre de questions, taux de clé la plus long
 - **Une option juste sous une autre convention** est une deuxième réponse juste : l'énoncé fixe la convention.
 - Une notion testée a un exemple calculé au cours.
 - Clés réparties dès l'écriture sur a, b, c, d.
+
+## Constats des audits 13 et 14
+
+- Le rejeu vise aussi les **pièges** et les **cas limites** : une question ne redemande pas la valeur, l'angle ou la conclusion qu'un piège du cours écrit déjà.
+- Une question teste un cas (point, vide, valeur interdite trouvée) : ce cas est montré au cours, avec d'autres données.
+- Deux distracteurs équivalents entre eux s'éliminent ensemble ; un énoncé qui dit « trois solutions » élimine les options à deux.
