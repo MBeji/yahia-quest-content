@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Seul le troisième message est un engagement d'acheter. Les autres annoncent une intention, demandent un prix ou font une prévision.",
+      "explanation": "Seul « Nous commandons… » est un engagement d'acheter. Une intention, une demande de prix ou une prévision n'engagent personne.",
       "difficulty": 1
     },
     {
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La bouteille d'eau est un produit de grande consommation, identique pour tous. Les trois autres sont faits pour les besoins précis d'un client.",
+      "explanation": "La bouteille d'eau est un produit de grande consommation, identique pour tous. Les trois autres sont faits pour les besoins précis d'un client. Le produit rend la série possible ; c'est l'absence de commande qui fait la production sur stock.",
       "difficulty": 1
     },
     {
@@ -115,40 +115,38 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Une usine de brosses fabrique sur stock. Le 1er mai, elle a 400 brosses. Elle en fabrique 3 000 en mai et il lui en reste 900 le 31 mai. Aucune n'est perdue. Combien de brosses a-t-elle vendues en mai ?",
-      "answerKey": {
-        "value": 2500,
-        "unit": "brosses"
-      },
-      "explanation": "400 + 3 000 − vendues = 900, donc vendues = 3 400 − 900 = 2500 brosses.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Une fabrique de sandales observe quatre faits. Lequel est une dépréciation de son stock ?",
+      "prompt": "Une usine de brosses fabrique sur stock 3 000 brosses par mois, vendables dès le mois de fabrication. Le 1er mai, elle en a 400 en stock. Ventes prévues : 3 200 en mai, 3 300 en juin, 3 400 en juillet, 2 600 en août. Quel est le premier mois où elle ne pourra pas servir toutes les ventes prévues ?",
       "options": [
         {
           "id": "a",
-          "text": "Des sandales sur mesure coûtent plus cher que les autres",
-          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+          "text": "Mai"
         },
         {
           "id": "b",
-          "text": "Des sandales restées en magasin se démodent et valent moins"
+          "text": "Juin"
         },
         {
           "id": "c",
-          "text": "Une cliente attend trois semaines ses sandales sur mesure",
-          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+          "text": "Juillet"
         },
         {
           "id": "d",
-          "text": "Des sandales sont vendues le jour de leur mise en rayon"
+          "text": "Août"
         }
       ],
       "correctOption": "b",
-      "explanation": "La dépréciation est la perte de valeur d'un stock. Ici, les sandales invendues se démodent. Les autres faits concernent le coût, le délai ou une vente rapide.",
-      "difficulty": 1
+      "explanation": "Fin mai : 400 + 3 000 − 3 200 = 200 brosses, les ventes sont servies grâce au stock. En juin : 200 + 3 000 = 3 200 brosses pour 3 300 demandées, il en manque 100.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique solde un vieux stock de lampes à 17 D l'une. Chaque lampe avait coûté 25 D à fabriquer. Sur ce stock, elle perd 480 D par rapport à son coût. Combien de lampes a-t-elle soldées ?",
+      "answerKey": {
+        "value": 60,
+        "unit": "lampes"
+      },
+      "explanation": "Perte par lampe : 25 − 17 = 8 D. Nombre de lampes : 480 ÷ 8 = 60.",
+      "difficulty": 2
     }
   ]
 }

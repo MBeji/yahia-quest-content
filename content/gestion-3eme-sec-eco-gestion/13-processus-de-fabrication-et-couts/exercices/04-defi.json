@@ -87,39 +87,22 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une usine comptait vendre 6 000 lampadaires et a installé une chaîne : 30 000 D de coûts fixes et 6 D par unité. Ses anciens ateliers auraient coûté 8 000 D de coûts fixes et 12 D par unité. Elle n'en fabrique finalement que 3 000. De combien la chaîne coûte-t-elle plus cher que les ateliers, en D ?",
+      "prompt": "Une usine comptait vendre 6 000 lampadaires et a installé une chaîne : 32 000 D de coûts fixes et 6 D par unité. Ses anciens ateliers auraient coûté 8 000 D de coûts fixes et 12 D par unité. Elle n'en fabrique que 3 000. Combien de lampadaires de plus lui faudrait-il pour que la chaîne ne coûte pas plus cher que les ateliers ?",
       "answerKey": {
-        "value": 4000,
-        "unit": "D"
+        "value": 1000,
+        "unit": "lampadaires"
       },
-      "explanation": "Pour 3 000 : chaîne 30 000 + 18 000 = 48 000 D ; ateliers 8 000 + 36 000 = 44 000 D. La chaîne coûte 4 000 D de plus, alors qu'elle gagnait à 6 000 unités.",
+      "explanation": "Les deux processus coûtent autant à (32 000 − 8 000) ÷ (12 − 6) = 4 000 unités. Il en manque 4 000 − 3 000 = 1 000.",
       "difficulty": 3
     },
     {
-      "type": "ordering",
-      "prompt": "Pour 2 000 paniers : à l'unité, 1 000 D de coûts fixes et 30 D par panier ; discontinu, 8 000 D et 20 D ; continu, 30 000 D et 12 D. Classe les trois processus, du moins cher au plus cher pour cette quantité.",
-      "options": [
-        {
-          "id": "a",
-          "text": "À l'unité"
-        },
-        {
-          "id": "b",
-          "text": "Discontinu"
-        },
-        {
-          "id": "c",
-          "text": "Continu"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Une vannerie dispose de 40 000 D pour fabriquer des paniers et choisit son processus. À l'unité : 1 000 D de coûts fixes et 30 D par panier. Discontinu : 8 000 D et 20 D. Continu : 30 000 D et 12 D. Combien de paniers au maximum peut-elle fabriquer avec ce budget, en choisissant le mieux ?",
       "answerKey": {
-        "order": [
-          "b",
-          "c",
-          "a"
-        ]
+        "value": 1600,
+        "unit": "paniers"
       },
-      "explanation": "À l'unité : 61 000 D. Discontinu : 48 000 D. Continu : 54 000 D. Ordre : discontinu, continu, à l'unité.",
+      "explanation": "À l'unité : 39 000 ÷ 30 = 1 300 paniers. Discontinu : 32 000 ÷ 20 = 1 600. Continu : 10 000 ÷ 12 = 833. On retient le discontinu : 1 600 paniers.",
       "difficulty": 3
     }
   ]

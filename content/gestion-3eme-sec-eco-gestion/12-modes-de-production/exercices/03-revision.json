@@ -7,59 +7,37 @@
   "displayOrder": 3,
   "questions": [
     {
-      "type": "ordering",
-      "prompt": "Un client consulte quatre vendeurs de la même table. Range-les du délai le plus court au plus long entre sa commande et la réception.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Rim : table en stock, 3 jours de livraison"
-        },
-        {
-          "id": "b",
-          "text": "Sami : 2 jours d'attente, 4 de fabrication, 1 de livraison"
-        },
-        {
-          "id": "c",
-          "text": "Tarek : table en stock, 1 jour de livraison"
-        },
-        {
-          "id": "d",
-          "text": "Wafa : fabrication immédiate en 3 jours, 2 de livraison"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Un client veut sa porte sur mesure 21 jours au plus après sa commande. L'atelier mettra 6 jours à la fabriquer et 2 jours à la livrer. Avant elle, il doit terminer d'autres commandes, de 3 jours chacune. Combien de ces commandes, au maximum, peuvent passer avant la porte ?",
       "answerKey": {
-        "order": [
-          "c",
-          "a",
-          "d",
-          "b"
-        ]
+        "value": 4,
+        "unit": "commandes"
       },
-      "explanation": "Tarek : 1 jour. Rim : 3 jours. Wafa : 3 + 2 = 5 jours. Sami : 2 + 4 + 1 = 7 jours.",
+      "explanation": "Attente possible : 21 − 6 − 2 = 13 jours. 13 ÷ 3 = 4,3 : quatre commandes prennent 12 jours, une cinquième ferait dépasser la date. Réponse : 4 commandes.",
       "difficulty": 2
     },
     {
-      "prompt": "Quatre ateliers prévoient leurs ventes des quatre prochains mois. Lequel présente un flux régulier, qui permet à la série de baisser les coûts ?",
+      "prompt": "Quatre ateliers ont chacun 2 000 articles en stock au départ. Voici leurs quatre mois suivants. Lequel a un flux de production régulier ?",
       "options": [
         {
           "id": "a",
-          "text": "Jouets : 100, puis 900, puis 50, puis 1 200"
+          "text": "Jouets : 100, 900, 50 puis 1 200 fabriqués ; 500 vendus chaque mois"
         },
         {
           "id": "b",
-          "text": "Fanions : 0, puis 0, puis 2 000, puis 0"
+          "text": "Fanions : 0, 0, 2 000 puis 0 fabriqués ; 300 vendus chaque mois"
         },
         {
           "id": "c",
-          "text": "Craies : 500, puis 510, puis 495, puis 505"
+          "text": "Craies : 500 fabriquées par mois ; 100, 900, 50 puis 1 200 vendues"
         },
         {
           "id": "d",
-          "text": "Masques : 3 000, puis 200, puis 0, puis 100"
+          "text": "Masques : 800, 200, 0 puis 600 fabriqués ; 400 vendus chaque mois"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les ventes de craies restent presque les mêmes chaque mois, même si elles ne sont pas très fortes. La fabrication peut tourner sans à-coups, avec les mêmes opérations répétées.",
+      "explanation": "Le flux de production est ce qui sort des ateliers. Les craies sortent au rythme de 500 par mois ; le stock absorbe les ventes irrégulières. Les trois autres ont des ventes régulières, mais une fabrication irrégulière.",
       "difficulty": 2
     },
     {
@@ -93,66 +71,42 @@
         "value": 30,
         "unit": "bavoirs"
       },
-      "explanation": "Standard : 5 400 ÷ 36 = 150. Brodés : 5 400 ÷ 45 = 120. Écart : 150 − 120 = 30 bavoirs.",
+      "explanation": "Standard : 5 400 ÷ 36 = 150. Brodés : 5 400 ÷ 45 = 120. Écart : 150 − 120 = 30 bavoirs. C'est l'avantage de coût de l'article standard.",
       "difficulty": 2
     },
     {
-      "type": "multi",
-      "prompt": "Coche tous les faits qui montrent un inconvénient de la production sur stock.",
+      "prompt": "Une fabrique produit des ventilateurs sur stock. Fin juin, l'argent immobilisé dans ses ventilateurs finis dépasse ce qu'elle avait prévu. Quel fait peut l'expliquer ?",
       "options": [
         {
           "id": "a",
-          "text": "2 000 télécommandes d'un ancien modèle sont bradées"
+          "text": "Elle a relevé le prix de vente de 5 D, sans effet sur les ventes"
         },
         {
           "id": "b",
-          "text": "30 000 D restent bloqués dans des radiateurs en magasin jusqu'à l'hiver"
+          "text": "Elle a acheté d'avance des moteurs pour les prochains lots",
+          "misconceptionTag": "gestion.production.stock-de-matieres-confondu"
         },
         {
           "id": "c",
-          "text": "Un client attend cinq semaines sa porte fabriquée sur mesure"
+          "text": "Elle a servi une commande imprévue avec des ventilateurs finis"
         },
         {
           "id": "d",
-          "text": "Une enseigne faite pour un seul café coûte très cher"
-        },
-        {
-          "id": "e",
-          "text": "Un acheteur veut une teinte spéciale que le stock ne propose pas"
-        }
-      ],
-      "answerKey": {
-        "correct": [
-          "a",
-          "b",
-          "e"
-        ]
-      },
-      "explanation": "La perte de valeur, l'argent immobilisé et l'absence de personnalisation touchent la production sur stock. L'attente et le coût élevé d'un produit à part sont les problèmes de la production sur commande.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Une fabrique de balais produit sur stock. Pour fixer sa fabrication de juillet, son responsable connaît le stock au 1er juillet et le stock voulu au 31. Quelle donnée lui manque ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le nom de chaque personne qui achètera un balai"
-        },
-        {
-          "id": "b",
-          "text": "Le cahier des charges remis par chaque acheteur"
-        },
-        {
-          "id": "c",
-          "text": "La date de la commande ferme de chaque acheteur"
-        },
-        {
-          "id": "d",
-          "text": "La quantité de balais qu'il prévoit de vendre"
+          "text": "Elle a vendu moins que prévu, sans ralentir la fabrication"
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur stock, on fabrique selon la demande prévisionnelle. Les acheteurs ne sont pas connus d'avance et n'ont remis ni commande ni cahier des charges.",
+      "explanation": "Fabriquer autant et vendre moins laisse plus de ventilateurs finis en magasin. L'argent immobilisé se compte au coût, pas au prix de vente. Les moteurs sont des matières, et une commande servie fait baisser le stock.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique de balais produit sur stock. Pour juillet, elle prévoyait de vendre 1 200 balais et de finir le mois avec 150 en stock. Elle a fabriqué exactement la quantité prévue, aucun balai n'est perdu, et il en reste 420 le 31 juillet. Combien en a-t-elle vendu en juillet ?",
+      "answerKey": {
+        "value": 930,
+        "unit": "balais"
+      },
+      "explanation": "La fabrication a suivi le programme : le stock en trop vient des ventes manquées. 420 − 150 = 270 balais de moins que prévu, donc 1 200 − 270 = 930 vendus.",
       "difficulty": 2
     }
   ]

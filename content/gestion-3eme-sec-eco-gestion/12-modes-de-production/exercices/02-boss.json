@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La menuiserie Trad relève quatre lots de mars. Lot 1 : 120 chaises lancées le 2, commandées par une école le 9. Lot 2 : 45 bureaux commandés ferme le 4, lancés le 8 pour ce client. Lot 3 : 300 tabourets lancés le 5, sans commande. Lot 4 : 600 pupitres commandés ferme le 10, lancés le 15 pour ce client. Combien de meubles ont été produits sur commande ?",
+      "prompt": "En mars, la menuiserie Trad livre 900 meubles, tous commandés ferme. Une partie vient de son stock de meubles fabriqués sans commande : 320 meubles au 1er mars, 150 ajoutés en mars, 200 restants le 31 mars. Aucun n'est perdu. Les autres meubles livrés ont été lancés après leur commande. Combien des meubles livrés ont été produits sur commande ?",
       "answerKey": {
-        "value": 645,
+        "value": 630,
         "unit": "meubles"
       },
-      "explanation": "La fabrication a suivi une commande ferme pour les lots 2 et 4 : 45 + 600 = 645 meubles. Le lot 1 a été lancé avant la commande de l'école, et le lot 3 sans commande.",
+      "explanation": "Sortis du stock : 320 + 150 − 200 = 270 meubles, produits sur stock même si un client les a ensuite commandés. Produits sur commande : 900 − 270 = 630.",
       "difficulty": 3
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Une fabrique gardait en moyenne 200 rideaux finis en stock, à 30 D de coût l'un, livrés en 1 jour. Elle passe sur commande et écoule l'ancien stock : coût de 38 D par rideau, puis 2 jours d'attente, 3 de fabrication et 1 de livraison. Elle vend toujours 100 rideaux par mois au même prix. Coche toutes les affirmations exactes.",
+      "prompt": "Une fabrique gardait en moyenne 200 rideaux finis en stock, à 30 D de coût l'un, livrés en 1 jour. Elle passe sur commande. Une fois l'ancien stock écoulé : coût de 38 D par rideau, puis 2 jours d'attente, 3 de fabrication et 1 de livraison. Elle vend toujours 100 rideaux par mois au même prix. Coche toutes les affirmations exactes à partir de ce moment.",
       "options": [
         {
           "id": "a",
@@ -96,30 +96,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une fromagerie fabriquait d'avance, d'après ses ventes prévues. Elle dit être passée à la production sur commande pour ses fromages. Quel constat le prouve ?",
+      "prompt": "Une fromagerie affirme qu'elle ne travaille plus que sur commande. Voici son registre de mai.\n• Lot 1 : 900 fromages ; devis le 2 ; commande ferme le 4 ; lancement le 6 ; livraison le 12\n• Lot 2 : 60 fromages ; devis le 5 ; commande ferme le 9 ; lancement le 7 ; livraison le 14\n• Lot 3 : 200 fromages ; aucun devis ; commande ferme le 8 ; lancement le 15 ; livraison le 27\n• Lot 4 : 20 fromages ; devis le 10 ; commande ferme le 11 ; lancement le 12 ; livraison le 16\nQuel lot contredit cette affirmation ?",
       "options": [
         {
           "id": "a",
-          "text": "Sa réserve de lait et de présure a presque disparu",
-          "misconceptionTag": "gestion.production.stock-de-matieres-confondu"
+          "text": "Le lot 1",
+          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
         },
         {
           "id": "b",
-          "text": "Chaque lancement suit un bon de commande signé"
+          "text": "Le lot 2"
         },
         {
           "id": "c",
-          "text": "Les bons de commande sont plus nombreux qu'avant",
-          "misconceptionTag": "gestion.production.commande-sans-declenchement"
+          "text": "Le lot 3"
         },
         {
           "id": "d",
-          "text": "Les lots lancés sont devenus nettement plus petits",
-          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
+          "text": "Le lot 4"
         }
       ],
       "correctOption": "b",
-      "explanation": "Seul l'ordre des faits le prouve : la commande ferme précède chaque lancement. La réserve de matières, le nombre de commandes et la taille des lots ne disent pas ce qui déclenche la fabrication.",
+      "explanation": "Le lot 2 a été lancé le 7, alors que le client ne s'est engagé que le 9 : un devis n'est pas une commande ferme. Les autres ont attendu la commande. Ni la quantité, ni la longueur du délai ne changent le mode.",
       "difficulty": 3
     }
   ]

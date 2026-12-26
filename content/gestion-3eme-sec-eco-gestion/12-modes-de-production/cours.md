@@ -55,7 +55,7 @@ La papeterie Ben Salem vend surtout ses cahiers à la rentrée. Elle ne peut pas
 Comment être prête à temps ?
 
 ::: definition
-La **production sur stock**, ou **en série**, consiste à fabriquer un grand nombre d'articles identiques, dont la conception et les caractéristiques sont **définitivement établies**. On **produit puis on vend**.
+La **production sur stock**, ou **en série**, consiste à fabriquer un grand nombre d'articles identiques, dont la conception et les caractéristiques sont **définitivement établies**. On **produit puis on vend**. C'est le cas courant. Une pièce isolée fabriquée sans commande est aussi sur stock : le critère reste la commande.
 
 - Les quantités et les moyens (hommes, machines, matières, énergie) sont fixés d'avance, selon la demande prévisionnelle.
 - La fabrication est découpée en **opérations élémentaires et répétitives**, refaites pour chaque article.
@@ -111,7 +111,7 @@ La clinique Essalem veut des armoires aux dimensions exactes de ses salles. Aucu
 Comment le menuisier doit-il procéder ?
 
 ::: definition
-La **production sur commande**, dite aussi **unitaire**, consiste à produire **ce qui est commandé par le client**, selon ses besoins précis. Le produit est **personnalisé**.
+La **production sur commande**, dite aussi **unitaire**, consiste à produire **ce qui est commandé par le client**, selon ses besoins précis. Le produit est **en général personnalisé** : fait aux dimensions, au motif ou au nom du client.
 
 - Il n'existe pas de stock de produits finis : le produit terminé est **livré directement** au client.
 - Le **cahier des charges** accompagne la commande. Il précise les caractéristiques techniques, les dates de livraison et les conditions de prix.
@@ -147,7 +147,7 @@ La **production sur commande**, dite aussi **unitaire**, consiste à produire **
 <g font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">
 <text x="36" y="55">Ventes</text>
 <text x="36" y="69">prévues</text>
-<text x="108" y="62">Fabrication</text>
+<text x="108" y="62" font-size="9">Fabrication</text>
 <text x="180" y="55">Stock de</text>
 <text x="180" y="69">produits</text>
 <text x="252" y="55">Demande</text>
@@ -199,7 +199,7 @@ Que gagne-t-il et que perd-il dans chaque cas ?
 
 | Point comparé     | Sur stock                                | Sur commande                              |
 | ----------------- | ---------------------------------------- | ----------------------------------------- |
-| Coût d'un produit | plus bas, grâce à la série               | plus élevé, car le produit est à part     |
+| Coût d'un produit | plus bas, grâce à la série               | plus élevé en général : pas de grande série |
 | Attente du client | courte : le produit existe déjà          | longue : fabrication puis livraison       |
 | Choix du client   | un article standard                      | un produit adapté à son besoin            |
 | Invendus          | risque présent                           | risque réduit                             |
@@ -220,6 +220,15 @@ Il lui reste 250 sacs, fabriqués d'avance à 18 D l'un.
 1. Argent immobilisé : 250 × 18 = 4 500 D, car ils ont coûté mais rien rapporté.
 2. Démodés, ils sont soldés à 14 D. Recette : 250 × 14 = 3 500 D.
 3. La dépréciation coûte 4 500 − 3 500 = 1 000 D.
+
+:::
+
+::: exemple Le bénéfice d'un lot avec des invendus
+Un atelier fabrique d'avance 100 trousses à 20 D l'une. Il en vend 70 à 30 D, puis solde les 30 autres à 5 D.
+
+1. Coût : 100 × 20 = 2 000 D, car on paie aussi la fabrication des invendus.
+2. Recette : 70 × 30 + 30 × 5 = 2 100 + 150 = 2 250 D.
+3. Bénéfice : 2 250 − 2 000 = 250 D.
 
 :::
 
