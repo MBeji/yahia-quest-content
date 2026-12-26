@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐ Moyen : Recompter sans oublier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ensemble E a 3 éléments. Il existe exactement 216 applications de E dans un ensemble F. Combien F a-t-il d'éléments ? Saisir un nombre.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Le nombre d'applications est n³, où n est le nombre d'éléments de F. De n³ = 216 on tire n = 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dix coureurs disputent une course sans ex æquo. Combien de podiums (les trois premiers, dans l'ordre) ont le coureur au dossard 1 pour vainqueur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "36",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "81",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le vainqueur est fixé. Les 2e et 3e places se prennent dans l'ordre parmi les 9 autres : A₉² = 9 × 8 = 72.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les écritures égales à C₉⁴.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₉⁵"
+        },
+        {
+          "id": "b",
+          "text": "C₈³ + C₈⁴"
+        },
+        {
+          "id": "c",
+          "text": "C₉³ + C₉⁴"
+        },
+        {
+          "id": "d",
+          "text": "A₉⁴"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "C₉⁵ = C₉⁴ par symétrie, et C₈³ + C₈⁴ = C₉⁴ par la relation de Pascal. La somme C₉³ + C₉⁴ donne C₁₀⁴, et A₉⁴ vaut 4! fois C₉⁴.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de diagonales un octogone convexe a-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "40",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un segment joignant deux sommets est une paire : C₈² = 28. On enlève les 8 côtés : 28 − 8 = 20. Le calcul 8 × 5 = 40 compte chaque diagonale à ses deux extrémités.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ensemble a 6 éléments. Combien de ses parties contiennent au moins 2 éléments ? Saisir un nombre.",
+      "answerKey": {
+        "value": 57
+      },
+      "explanation": "Il y a 2⁶ = 64 parties. On enlève la partie vide et les 6 parties à un élément : 64 − 1 − 6 = 57.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient 8 jetons numérotés de 1 à 8. On tire 3 jetons successivement avec remise. Combien de résultats font apparaître au moins une fois le numéro 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "169"
+        },
+        {
+          "id": "b",
+          "text": "192",
+          "misconceptionTag": "math.prob.au-moins-compte-en-double"
+        },
+        {
+          "id": "c",
+          "text": "147"
+        },
+        {
+          "id": "d",
+          "text": "343",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans aucun 1, il y a 7³ = 343 résultats parmi 8³ = 512 : il en reste 169. Le calcul 3 × 8² = 192 compte plusieurs fois les résultats où le 1 sort deux ou trois fois ; 147 n'en compte qu'un seul.",
+      "difficulty": 2
+    }
+  ]
+}

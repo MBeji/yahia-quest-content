@@ -1,0 +1,148 @@
+{
+  "title": "⭐ Facile : Premiers décomptes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Que vaut A₈³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "56"
+        },
+        {
+          "id": "b",
+          "text": "512",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "336"
+        },
+        {
+          "id": "d",
+          "text": "21",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A₈³ = 8 × 7 × 6 = 336 : trois facteurs qui diminuent. Le nombre 512 = 8³ autorise les répétitions et 56 = C₈³ ne tient pas compte de l'ordre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle égalité est vraie pour tout entier n ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n! = n(n − 1) × (n − 2)!"
+        },
+        {
+          "id": "b",
+          "text": "n!/(n − 2)! = (n/(n − 2))!"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)! = (n + 1) × n × (n − 2)!"
+        },
+        {
+          "id": "d",
+          "text": "(2n)! = 2 × n × (n − 1)!"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La factorielle n! commence par n puis (n − 1), suivis du produit (n − 2)!. Une fraction de factorielles ne se simplifie pas en factorielle d'une fraction ; (n + 1)! exige aussi le facteur n − 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois voyants sont alignés ; chacun est éteint, vert, orange ou rouge. Combien de signaux différents peut-on afficher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "81",
+          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
+        },
+        {
+          "id": "b",
+          "text": "24",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "64"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un signal est un triplet d'éléments d'un ensemble à 4 états : 4³ = 64. Le calcul 3⁴ = 81 échange les rôles, et 24 interdit à deux voyants d'avoir le même état.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On prélève simultanément 2 résistances dans une boîte de 10. Une copie écrit : « 10 × 9 = 90 prélèvements ». Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle compte chaque paire deux fois"
+        },
+        {
+          "id": "b",
+          "text": "Elle permet de tirer deux fois la même",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Elle devait ajouter 10 et 9",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "Elle devait élever 10 au carré",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un prélèvement simultané n'a pas d'ordre : {r ; s} est compté une fois comme r puis s, et une fois comme s puis r. Il y en a C₁₀² = 90/2 = 45.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une équipe de maintenance réunit exactement 2 électriciens pris parmi 5 et exactement 1 mécanicien pris parmi 4. Combien d'équipes peut-on former ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "80",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "84"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On choisit les électriciens, C₅² = 10, puis le mécanicien, C₄¹ = 4 : 10 × 4 = 40. Le nombre 84 = C₉³ ne respecte pas la composition imposée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entier p est différent de 4 et vérifie C₃₀ᵖ = C₃₀⁴. Que vaut p ? Saisir un nombre.",
+      "answerKey": {
+        "value": 26
+      },
+      "explanation": "La symétrie donne C₃₀⁴ = C₃₀³⁰⁻⁴ = C₃₀²⁶ : choisir 4 éléments revient à choisir les 26 qu'on laisse.",
+      "difficulty": 1
+    }
+  ]
+}

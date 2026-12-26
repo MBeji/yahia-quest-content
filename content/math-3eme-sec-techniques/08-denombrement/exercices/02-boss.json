@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des combinaisons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Combien de nombres pairs de trois chiffres distincts peut-on écrire avec les chiffres 0, 1, 2, 3 et 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36",
+          "misconceptionTag": "math.prob.denombrement-zero-en-tete-compte"
+        },
+        {
+          "id": "b",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si le dernier chiffre est 0 : 4 × 3 = 12 nombres. S'il est 2 ou 4 : le premier chiffre n'est ni 0 ni celui-là, soit 2 × 3 × 3 = 18. Au total 30 ; 36 laisse passer des nombres commençant par 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On aligne 6 disjoncteurs distincts sur un rail. Deux d'entre eux, R et S, ne doivent PAS être côte à côte. Combien d'alignements conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "480"
+        },
+        {
+          "id": "b",
+          "text": "240",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "600"
+        },
+        {
+          "id": "d",
+          "text": "720"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il y a 6! = 720 alignements. Ceux où R et S sont voisins : on les groupe, 5! = 120 places du bloc et des autres, fois 2 ordres dans le bloc, soit 240. Reste 720 − 240 = 480.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un lot de 15 roulements en contient 3 défectueux. On en prélève 3 simultanément. Combien de prélèvements contiennent au moins un défectueux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "198"
+        },
+        {
+          "id": "b",
+          "text": "273",
+          "misconceptionTag": "math.prob.au-moins-compte-en-double"
+        },
+        {
+          "id": "c",
+          "text": "220",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "235"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le contraire est « aucun défectueux » : C₁₂³ = 220. On a donc C₁₅³ − 220 = 455 − 220 = 235. Le calcul 3 × C₁₄² = 273 compte plusieurs fois les prélèvements à deux ou trois défectueux ; 198 n'en compte qu'un.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On forme une équipe de 4 personnes parmi 5 électriciens et 6 mécaniciens, avec au moins une personne de chaque spécialité. Combien d'équipes sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "325"
+        },
+        {
+          "id": "b",
+          "text": "310"
+        },
+        {
+          "id": "c",
+          "text": "1080",
+          "misconceptionTag": "math.prob.au-moins-compte-en-double"
+        },
+        {
+          "id": "d",
+          "text": "315"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On retire de C₁₁⁴ = 330 les équipes d'une seule spécialité : C₅⁴ = 5 et C₆⁴ = 15, soit 330 − 20 = 310. Fixer d'abord un de chaque puis compléter (5 × 6 × C₉²) compte plusieurs fois la même équipe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Résoudre Aₙ³ = 20n, n entier supérieur ou égal à 3. Saisir la valeur de n.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Aₙ³ = n(n − 1)(n − 2). Comme n ≠ 0, on divise par n : (n − 1)(n − 2) = 20 = 5 × 4, produit de deux entiers consécutifs. Donc n = 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le coefficient de x³ dans le développement de (2 − x)⁵ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "b",
+          "text": "−80"
+        },
+        {
+          "id": "c",
+          "text": "−40"
+        },
+        {
+          "id": "d",
+          "text": "−10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le terme en x³ est C₅³ × 2² × (−x)³ = 10 × 4 × (−x³) = −40x³. Oublier la puissance 2² donne −10, et la puissance impaire de −x garde le signe moins.",
+      "difficulty": 3
+    }
+  ]
+}

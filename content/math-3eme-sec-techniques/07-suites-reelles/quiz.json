@@ -1,0 +1,165 @@
+{
+  "title": "Test de compréhension ⭐ : les suites réelles",
+  "questions": [
+    {
+      "prompt": "Une colonne A d'un tableur contient les rangs n = 0, 1, 2, … et B2 contient U₀ = 3. On a Uₙ₊₁ = 2Uₙ − n. Quelle formule, saisie en B3, peut être recopiée vers le bas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "=2*A2−A2",
+          "misconceptionTag": "math.suite.recurrence-et-explicite-confondues"
+        },
+        {
+          "id": "b",
+          "text": "=2*A2−B2"
+        },
+        {
+          "id": "c",
+          "text": "=2*B2−A3",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "=2*B2−A2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B3 reçoit U₁ = 2U₀ − 0 : le terme précédent est en B2 et le rang correspondant en A2. La formule =2*B2−A2 garde ce décalage à la recopie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit Uₙ = 7 × 4⁻ⁿ pour tout n ∈ ℕ. Comment qualifier cette suite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Géométrique de raison 1/4"
+        },
+        {
+          "id": "b",
+          "text": "Géométrique de raison −4"
+        },
+        {
+          "id": "c",
+          "text": "Arithmétique de raison 1/4",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Géométrique de raison 4",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "4⁻ⁿ = (1/4)ⁿ, donc Uₙ = 7 × (1/4)ⁿ : chaque terme est le précédent multiplié par 1/4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On pose Vₙ = 0ⁿ pour tout n ∈ ℕ, avec 0⁰ = 1. Que peut-on dire de la suite V ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constante dès le premier rang",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "Croissante puis stationnaire",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "Décroissante et stationnaire"
+        },
+        {
+          "id": "d",
+          "text": "Ni croissante ni décroissante",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les termes sont 1, 0, 0, 0, … : aucun terme n'est plus grand que le précédent, et tous sont égaux à partir du rang 1. V n'est pas constante sur ℕ, car V₀ = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout n ≥ 1, laquelle de ces suites est convergente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uₙ = (n² + 1)/n",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ = (6n + 1)/n"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ = (−1)ⁿ + 6",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ = 6 + √n",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(6n + 1)/n = 6 + 1/n tend vers 6, un réel. Les autres suites tendent vers +∞ ou oscillent sans limite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces suites n'a aucune limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1,1)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "(−0,9)ⁿ",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "(1,1)ⁿ",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "(0,9)ⁿ",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La raison −1,1 est inférieure à −1 : les signes alternent et les valeurs absolues grandissent. Les raisons −0,9 et 0,9 donnent la limite 0, et 1,1 donne +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut démontrer par récurrence que 3ⁿ ≥ 2n + 1. Dans l'hérédité, on suppose cette inégalité au rang n. Que faut-il démontrer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3ⁿ⁺¹ ≥ 2n + 1",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "b",
+          "text": "3ⁿ + 1 ≥ 2n + 2",
+          "misconceptionTag": "math.suite.terme-suivant-et-terme-plus-un-confondus"
+        },
+        {
+          "id": "c",
+          "text": "3ⁿ⁺¹ ≥ 2n + 2",
+          "misconceptionTag": "math.suite.terme-suivant-et-terme-plus-un-confondus"
+        },
+        {
+          "id": "d",
+          "text": "3ⁿ⁺¹ ≥ 2n + 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On remplace partout n par n + 1 : 3ⁿ⁺¹ ≥ 2(n + 1) + 1, soit 3ⁿ⁺¹ ≥ 2n + 3.",
+      "difficulty": 2
+    }
+  ]
+}

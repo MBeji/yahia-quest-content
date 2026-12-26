@@ -1,0 +1,125 @@
+{
+  "title": "Compréhension ⭐ : L'inventaire des choix",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un catalogue annonce 60 versions d'un ventilateur : chaque version associe un diamètre, une des 4 couleurs et une des 3 vitesses maximales, toutes les associations étant proposées. Combien y a-t-il de diamètres ? Saisir un nombre.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les choix se multiplient : d × 4 × 3 = 60, d étant le nombre de diamètres. On obtient d = 60/12 = 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi 8 moteurs distincts, dans quelle situation le nombre de résultats est-il C₈³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Désigner le premier, le deuxième et le troisième au banc d'essai",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Prélever en une fois 3 moteurs à contrôler"
+        },
+        {
+          "id": "c",
+          "text": "Noter, à trois reprises, un moteur choisi parmi les 8",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Affecter 3 moteurs à trois ateliers différents, un par atelier",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un prélèvement en une fois est une partie de 3 éléments : l'ordre ne compte pas. Un podium ou trois ateliers différents distinguent l'ordre (A₈³) ; trois choix avec reprise possible en donnent 8³.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pièce passe une fois sur chacune des 5 machines A, B, C, D, E. Elle doit commencer par A ; l'ordre des autres est libre. Combien de parcours sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "120"
+        },
+        {
+          "id": "c",
+          "text": "256",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A est fixée en tête : il reste à ordonner les 4 autres machines, soit 4! = 24. Le nombre 120 oublie la contrainte et 256 = 4⁴ autorise de repasser sur une machine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Cinq ouvriers entrent chacun par l'une des 3 portes d'un atelier. Quel calcul donne le nombre de répartitions des ouvriers entre les portes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5³",
+          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
+        },
+        {
+          "id": "b",
+          "text": "A₅³"
+        },
+        {
+          "id": "c",
+          "text": "5 × 3"
+        },
+        {
+          "id": "d",
+          "text": "3⁵"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À chaque ouvrier on associe une porte : c'est une application de l'ensemble des 5 ouvriers dans l'ensemble des 3 portes, soit 3⁵. Le calcul 5³ ferait choisir un ouvrier à chaque porte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On sait que C₁₁⁴ = 330 et C₁₁⁵ = 462. Que vaut C₁₂⁵ ? Saisir un nombre.",
+      "answerKey": {
+        "value": 792
+      },
+      "explanation": "Relation de Pascal : C₁₂⁵ = C₁₁⁴ + C₁₁⁵ = 330 + 462 = 792.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le coefficient de a⁴b² dans le développement de (a + b)⁶ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le terme en a⁴b² est C₆² a⁴b², avec C₆² = 15. Le nombre 30 = A₆² distingue à tort l'ordre des deux facteurs qui donnent b.",
+      "difficulty": 2
+    }
+  ]
+}
