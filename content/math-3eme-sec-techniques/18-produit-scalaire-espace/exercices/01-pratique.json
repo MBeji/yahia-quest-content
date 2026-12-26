@@ -7,56 +7,57 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "ABCD est un tétraèdre régulier d'arête 6. Que vaut AB⃗.DA⃗ ?",
+      "prompt": "OABC est un tétraèdre dont les arêtes [OA], [OB] et [OC] sont deux à deux perpendiculaires, avec OA = 4 et OB = OC = 3. Que vaut AB⃗.AC⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "18",
-          "misconceptionTag": "math.vec.ps-origines-differentes"
-        },
-        {
-          "id": "b",
-          "text": "−36",
+          "text": "25",
           "misconceptionTag": "math.vec.ps-cosinus-oublie"
         },
         {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
           "id": "c",
-          "text": "−18"
+          "text": "16"
         },
         {
           "id": "d",
-          "text": "0"
+          "text": "−16",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
         }
       ],
       "correctOption": "c",
-      "explanation": "DA⃗ = −AD⃗, donc AB⃗.DA⃗ = −AB⃗.AD⃗ = −6 × 6 × cos (π/3) = −18. Les arêtes [AB] et [AD] d'un tétraèdre régulier ne sont pas orthogonales.",
+      "explanation": "AB⃗ = OB⃗ − OA⃗ et AC⃗ = OC⃗ − OA⃗. Les produits OB⃗.OC⃗, OB⃗.OA⃗ et OA⃗.OC⃗ sont nuls : il reste AB⃗.AC⃗ = OA² = 16. L'angle droit est en O, pas en A, et 25 serait AB × AC.",
       "difficulty": 1
     },
     {
-      "prompt": "On a ‖u⃗‖ = 5, ‖v⃗‖ = 3 et ‖u⃗ − v⃗‖ = 7. Que vaut u⃗.v⃗ ?",
+      "prompt": "Deux vecteurs u⃗ et v⃗ de l'espace vérifient ‖u⃗‖ = 5 et (u⃗ + v⃗).(u⃗ − v⃗) = 16. Que vaut ‖v⃗‖ ?",
       "options": [
         {
           "id": "a",
-          "text": "15/2",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
+          "text": "√41",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         },
         {
           "id": "b",
-          "text": "−15",
-          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+          "text": "9",
+          "misconceptionTag": "math.vec.ps-norme-non-elevee-au-carre"
         },
         {
           "id": "c",
-          "text": "1/2",
-          "misconceptionTag": "math.geo.pythagore-sans-carres"
+          "text": "1",
+          "misconceptionTag": "math.alg.difference-carres-confondue"
         },
         {
           "id": "d",
-          "text": "−15/2"
+          "text": "3"
         }
       ],
       "correctOption": "d",
-      "explanation": "49 = (u⃗ − v⃗)² = 25 − 2u⃗.v⃗ + 9, donc 2u⃗.v⃗ = −15 et u⃗.v⃗ = −15/2.",
+      "explanation": "(u⃗ + v⃗).(u⃗ − v⃗) = u⃗² − v⃗² = 25 − ‖v⃗‖². Donc ‖v⃗‖² = 25 − 16 = 9 et ‖v⃗‖ = 3.",
       "difficulty": 1
     },
     {
@@ -65,7 +66,7 @@
         {
           "id": "a",
           "text": "1",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         },
         {
           "id": "b",
@@ -86,7 +87,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Lequel de ces vecteurs est normal au plan d'équation x = 2z − 5 ?",
+      "prompt": "Dans un repère orthonormé, lequel de ces vecteurs est normal au plan d'équation x = 2z − 5 ?",
       "options": [
         {
           "id": "a",
@@ -111,7 +112,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un foret avance selon la droite de points (1 + 2α, 3, 4 − α). Quelle face plane attaque-t-il à angle droit ?",
+      "prompt": "Dans un repère orthonormé, un foret avance selon la droite de points (1 + 2α, 3, 4 − α). Quelle face plane attaque-t-il à angle droit ?",
       "options": [
         {
           "id": "a",
@@ -136,7 +137,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quatre capteurs sont posés devant la paroi x + 2y − 2z + 1 = 0. Lequel en est le plus près ?",
+      "prompt": "Dans un repère orthonormé, quatre capteurs sont posés devant la paroi x + 2y − 2z + 1 = 0. Lequel en est le plus près ?",
       "options": [
         {
           "id": "a",

@@ -59,34 +59,32 @@
       "difficulty": 3
     },
     {
-      "prompt": "A et B sont distants de 10. P est l'ensemble des points M tels que MA² − MB² = 40. Que vaut d(A, P) ?",
+      "prompt": "ABCDEFGH est un cube d'arête 4. Quel est l'ensemble des points M tels que MG² − MA² = 16 ?",
       "options": [
         {
           "id": "a",
-          "text": "7"
+          "text": "Le plan (BDE)"
         },
         {
           "id": "b",
-          "text": "3",
+          "text": "Le plan (CFH)",
           "misconceptionTag": "math.vec.ps-signe-oublie"
         },
         {
           "id": "c",
-          "text": "9",
-          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+          "text": "Le plan (BDG)"
         },
         {
           "id": "d",
-          "text": "2",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "Le plan médiateur de [AG]"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec I milieu de [AB], 2 AB⃗.IM⃗ = 40, donc AB⃗.IM⃗ = 20. P est perpendiculaire à (AB) au point H de [IB] tel que IH = 2. D'où d(A, P) = AH = 5 + 2 = 7.",
+      "explanation": "MA² − MG² = −16 : l'ensemble est un plan de vecteur normal AG⃗. B en fait partie, car BG² − BA² = 32 − 16 = 16 ; D et E aussi, pour la même raison. C'est donc le plan (BDE). Pour C, F et H, la différence vaut −16.",
       "difficulty": 3
     },
     {
-      "prompt": "On donne A(3, 0, 1), B(1, 2, 5) et D : x = α ; y = α ; z = α (α réel). Quelle est la plus petite valeur de MA² + MB² quand M décrit D ?",
+      "prompt": "Dans un repère orthonormé, on donne A(3, 0, 1), B(1, 2, 5) et D : x = α ; y = α ; z = α (α réel). Quelle est la plus petite valeur de MA² + MB² quand M décrit D ?",
       "options": [
         {
           "id": "a",
@@ -104,8 +102,7 @@
         },
         {
           "id": "d",
-          "text": "40",
-          "misconceptionTag": "math.esp.distance-au-plan-est-la-plus-courte"
+          "text": "40"
         }
       ],
       "correctOption": "c",
@@ -138,7 +135,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Les plans P : 2x + y − 2z = 1 et Q : x + 2y + 2z = 4 se coupent suivant une droite Δ. Que vaut la distance de A(4, 1, 1) à Δ ?",
+      "prompt": "Dans un repère orthonormé, les plans P : 2x + y − 2z = 1 et Q : x + 2y + 2z = 4 se coupent suivant une droite Δ. Que vaut la distance de A(4, 1, 1) à Δ ?",
       "options": [
         {
           "id": "a",

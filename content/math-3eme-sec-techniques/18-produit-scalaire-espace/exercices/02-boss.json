@@ -7,6 +7,60 @@
   "displayOrder": 2,
   "questions": [
     {
+      "prompt": "Un capteur A est à 8 dm d'un sol plan et à 17 dm de la droite où ce sol rencontre un mur perpendiculaire. À quelle distance, en dm, est-il du mur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "√353",
+          "misconceptionTag": "math.geo.hypotenuse-mal-choisie"
+        },
+        {
+          "id": "d",
+          "text": "225",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sol et le mur sont perpendiculaires, donc 17² = 8² + d². Ainsi d² = 289 − 64 = 225 et d = 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(2, 1, 5) et B(3, −2, 1). Quel point de l'axe (O, k⃗) est équidistant de A et de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, 0, −2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "(0, 0, 3)",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "(0, 0, 4/3)",
+          "misconceptionTag": "math.alg.carre-difference-signes"
+        },
+        {
+          "id": "d",
+          "text": "(0, 0, 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour M(0, 0, z) : MA² = 4 + 1 + (z − 5)² et MB² = 9 + 4 + (z − 1)². L'égalité donne 30 − 10z = 14 − 2z, donc z = 2. Le point (0, 0, 3) a seulement la cote du milieu de [AB].",
+      "difficulty": 2
+    },
+    {
       "prompt": "ABCD est un tétraèdre régulier d'arête 8, I et J les milieux de [AB] et [CD]. Quelle est la longueur IJ ?",
       "options": [
         {
@@ -59,7 +113,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "P a pour équation x − y + 2z = 0 et D est dirigée par u⃗(1, 2, −1). Lequel de ces plans est perpendiculaire à P et parallèle à D ?",
+      "prompt": "Dans un repère orthonormé, P a pour équation x − y + 2z = 0 et D est dirigée par u⃗(1, 2, −1). Lequel de ces plans est perpendiculaire à P et parallèle à D ?",
       "options": [
         {
           "id": "a",
@@ -86,7 +140,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour quels réels k le point A(2, −1, k) est-il à la distance 4 du plan x + 2y − 2z + 3 = 0 ?",
+      "prompt": "Dans un repère orthonormé, pour quels réels k le point A(2, −1, k) est-il à la distance 4 du plan x + 2y − 2z + 3 = 0 ?",
       "options": [
         {
           "id": "a",
@@ -110,60 +164,6 @@
       "correctOption": "c",
       "explanation": "La distance vaut |3 − 2k|/3. Elle vaut 4 lorsque 3 − 2k = 12 ou 3 − 2k = −12, soit k = −9/2 ou k = 15/2 : un point de chaque côté du plan.",
       "difficulty": 3
-    },
-    {
-      "prompt": "Un capteur A est à 8 dm d'un sol plan et à 17 dm de la droite où ce sol rencontre un mur perpendiculaire. À quelle distance, en dm, est-il du mur ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "9",
-          "misconceptionTag": "math.geo.pythagore-sans-carres"
-        },
-        {
-          "id": "b",
-          "text": "15"
-        },
-        {
-          "id": "c",
-          "text": "√353",
-          "misconceptionTag": "math.geo.hypotenuse-mal-choisie"
-        },
-        {
-          "id": "d",
-          "text": "225",
-          "misconceptionTag": "math.vec.distance-sans-racine"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Le sol et le mur sont perpendiculaires, donc 17² = 8² + d². Ainsi d² = 289 − 64 = 225 et d = 15.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans un repère orthonormé, A(2, 1, 5) et B(3, −2, 1). Quel point de l'axe (O, k⃗) est équidistant de A et de B ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(0, 0, −2)",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
-        },
-        {
-          "id": "b",
-          "text": "(0, 0, 3)",
-          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
-        },
-        {
-          "id": "c",
-          "text": "(0, 0, 4/3)",
-          "misconceptionTag": "math.alg.carre-difference-signes"
-        },
-        {
-          "id": "d",
-          "text": "(0, 0, 2)"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Pour M(0, 0, z) : MA² = 4 + 1 + (z − 5)² et MB² = 9 + 4 + (z − 1)². L'égalité donne 30 − 10z = 14 − 2z, donc z = 2. Le point (0, 0, 3) a seulement la cote du milieu de [AB].",
-      "difficulty": 2
     }
   ]
 }

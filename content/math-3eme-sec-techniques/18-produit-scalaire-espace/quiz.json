@@ -2,29 +2,56 @@
   "title": "Compréhension ⭐ : Le produit scalaire dans l'espace",
   "questions": [
     {
-      "prompt": "ABCDEFGH est un pavé droit avec AB = 5 et AD = 3. Lequel de ces produits scalaires vaut −25 ?",
+      "prompt": "Dans un repère orthonormé, P est le plan d'équation x + 3y − z + 2 = 0 et n⃗(1, 3, −1). A et B sont deux points quelconques de P. Que vaut n⃗.AB⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "AB⃗.HF⃗",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "AB⃗.GE⃗"
+          "text": "−2"
         },
         {
           "id": "c",
-          "text": "AB⃗.BG⃗"
+          "text": "11",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
         },
         {
           "id": "d",
-          "text": "AD⃗.GE⃗"
+          "text": "√11",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n⃗ est normal à P, donc orthogonal au vecteur AB⃗ de P : n⃗.AB⃗ = 0. La valeur 11 est n⃗², obtenue si l'on croit AB⃗ égal à n⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "SABCD est une pyramide dont la base ABCD est un carré et dont les huit arêtes mesurent 10. Que vaut SA⃗.SC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50",
+          "misconceptionTag": "math.geo.segment-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "100",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "d",
+          "text": "−50"
         }
       ],
       "correctOption": "b",
-      "explanation": "GE⃗ = CA⃗ = −AC⃗, et le projeté de C sur (AB) est B : AB⃗.GE⃗ = −AB² = −25. Avec HF⃗ = DB⃗ on obtient +25 ; BG⃗ est orthogonal à AB⃗ ; AD⃗.GE⃗ vaut −9.",
-      "difficulty": 1
+      "explanation": "AC = 10√2 est une diagonale du carré, et SA² + SC² = 200 = AC² : le triangle SAC est rectangle en S, donc SA⃗.SC⃗ = 0. La valeur 50 est celle de SA⃗.SB⃗, car SAB est équilatéral.",
+      "difficulty": 2
     },
     {
       "prompt": "u⃗, v⃗ et w⃗ sont deux à deux orthogonaux, de normes respectives 2, 3 et 6. Que vaut ‖u⃗ − v⃗ + w⃗‖ ?",
@@ -54,30 +81,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un tétraèdre ABCD, la droite (AB) est orthogonale à (AC) et à (AD). Que peut-on affirmer ?",
+      "prompt": "Les plans P et Q sont perpendiculaires, et la droite D est perpendiculaire à P. Que peut-on affirmer ?",
       "options": [
         {
           "id": "a",
-          "text": "(AC) est orthogonale à (AD)",
-          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+          "text": "D est perpendiculaire à Q",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
         },
         {
           "id": "b",
-          "text": "(AB) est orthogonale à (BC)",
-          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+          "text": "D est contenue dans Q",
+          "misconceptionTag": "math.esp.parallele-au-plan-cru-inclus"
         },
         {
           "id": "c",
-          "text": "(CD) est orthogonale à (AD)",
-          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+          "text": "D est parallèle à la droite P ∩ Q"
         },
         {
           "id": "d",
-          "text": "(AB) est orthogonale à (CD)"
+          "text": "D est parallèle à Q"
         }
       ],
       "correctOption": "d",
-      "explanation": "(AC) et (AD) sont sécantes en A : (AB) est perpendiculaire au plan (ACD), donc orthogonale à toute droite de ce plan, dont (CD). Rien n'est dit sur l'angle CAD^.",
+      "explanation": "Un vecteur directeur u⃗ de D est normal à P. Comme P ⊥ Q, u⃗ est orthogonal à un vecteur normal à Q, donc D // Q : D peut être contenue dans Q ou strictement parallèle à Q. Elle est orthogonale à la droite P ∩ Q, qui est dans P.",
       "difficulty": 2
     },
     {
@@ -86,7 +112,7 @@
         {
           "id": "a",
           "text": "z = 11 seulement",
-          "misconceptionTag": "math.alg.produit-nul-une-seule-solution"
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
         },
         {
           "id": "b",
@@ -99,8 +125,7 @@
         },
         {
           "id": "d",
-          "text": "z = −2 ou z = 12",
-          "misconceptionTag": "math.geo.pythagore-sans-carres"
+          "text": "z = −2 ou z = 12"
         }
       ],
       "correctOption": "c",
@@ -108,33 +133,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "P est le plan d'équation x + 3y − z + 2 = 0 et n⃗(1, 3, −1). A et B sont deux points quelconques de P. Que vaut n⃗.AB⃗ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "0"
-        },
-        {
-          "id": "b",
-          "text": "−2"
-        },
-        {
-          "id": "c",
-          "text": "11",
-          "misconceptionTag": "math.vec.normal-directeur-confondus"
-        },
-        {
-          "id": "d",
-          "text": "√11",
-          "misconceptionTag": "math.vec.normal-directeur-confondus"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "n⃗ est normal à P, donc orthogonal au vecteur AB⃗ de P : n⃗.AB⃗ = 0. La valeur 11 est n⃗², obtenue si l'on croit AB⃗ égal à n⃗.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Les plans P : 2x − y + 2z − 3 = 0 et Q : 2x − y + 2z − 15 = 0 sont parallèles. A est un point de P. Que vaut d(A, Q) ?",
+      "prompt": "Dans un repère orthonormé, les plans P : 2x − y + 2z − 3 = 0 et Q : 2x − y + 2z − 15 = 0 sont parallèles. A est un point de P. Que vaut d(A, Q) ?",
       "options": [
         {
           "id": "a",
