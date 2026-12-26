@@ -131,3 +131,9 @@
 - G17 (p. 195-206 toutes vues) : tableaux, cartes, encadrés, plan et chiffres du النصّ التأليفي conformes. Doc 4 : anomalie CONFIRMÉE à l'image (lignes nucléaire et renouvelables très probablement interverties ; quatre totaux = 100).
 - G17 docs 7, 13, 18, 19, 20 : idées résumées → texte intégral.
 - G17 : anomalie 1 complétée (Madrid : doc 19 « وطنية » contre « européenne » texte et carte ; la fiche la donnait pour concordante), 14 ajoutée ; Synthèse : centralisation parisienne = thèse du doc 20 ; « أطراف مشلولة » → « مهدّدة بالشلل ».
+- Glossaire p. 313-317 vu à l'image : toutes les définitions citées dans G13 à G18 conformes.
+- G18 (p. 207-217 toutes vues, première seconde passe) : plan, cartes, tableaux (docs 5, 8, 9, 18), schémas, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G18 docs 7, 10, 11, 12, 13, 15, 16 : idées résumées → texte intégral ; doc 6 : deux zones en crise oubliées ajoutées.
+- G18 Synthèse : cause et conséquence inversées (« accumulation ⇒ grandes découvertes ») → l'accumulation RÉSULTE des découvertes et du commerce triangulaire (p. 216) ; « capitalisme financier » (étranger au manuel) retiré ; le rôle de centre mondial vient de l'expansion coloniale. Anomalies 12 et 13 ajoutées.
+- GM2 (p. 218-227 toutes vues, première seconde passe) : typologie, consignes de méthode, tableaux, carte et données des cinq documents, texte du doc 5 et التعليمات conformes. Les DEUX formules imprimées fausses confirmées (ضارب التغيّر p. 221 ; croissance annuelle p. 220).
+- GM2 : la formule de croissance annuelle n'était pas recopiée telle qu'imprimée → « 1- (ن√…) X 100 [sic] » avec la formule cohérente à côté ; anomalies 10 et 11 ajoutées (deux définitions de la dépendance ; p. 219).
