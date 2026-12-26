@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On répartit 5 pièces distinctes entre deux bacs, B₁ et B₂, sans qu'aucun bac reste vide. Combien de répartitions sont possibles ?",
+      "prompt": "On répartit 5 pièces distinctes entre deux bacs, B₁ et B₂, chaque bac recevant au moins une pièce. Combien de répartitions sont possibles ?",
       "options": [
         {
           "id": "a",
@@ -76,7 +76,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "D'un jeu de 32 cartes (8 cartes par couleur, 4 rois), on tire simultanément 4 cartes. Combien de mains contiennent exactement un roi et exactement deux cœurs ? Saisir un nombre.",
+      "prompt": "D'un jeu de 32 cartes (4 couleurs de 8 cartes, avec un seul roi dans chaque couleur), on tire simultanément 4 cartes. Combien de mains contiennent exactement un roi et exactement deux cœurs ? Saisir un nombre.",
       "answerKey": {
         "value": 2793
       },
@@ -84,15 +84,16 @@
       "difficulty": 3
     },
     {
-      "prompt": "On choisit 3 techniciens parmi 6 et 2 ingénieurs parmi 4, puis on aligne les 5 personnes choisies pour une photo, les 2 ingénieurs côte à côte. Combien de photos différentes sont possibles ?",
+      "prompt": "On choisit 3 techniciens parmi 6 et 2 ingénieurs parmi 4, puis on aligne les 5 personnes choisies pour une photo, un ingénieur à chaque extrémité. Combien de photos différentes sont possibles ?",
       "options": [
         {
           "id": "a",
-          "text": "2880"
+          "text": "720",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
         },
         {
           "id": "b",
-          "text": "5760"
+          "text": "1440"
         },
         {
           "id": "c",
@@ -100,12 +101,11 @@
         },
         {
           "id": "d",
-          "text": "120",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "240"
         }
       ],
       "correctOption": "b",
-      "explanation": "Choix : C₆³ × C₄² = 20 × 6 = 120. Alignement : le bloc des ingénieurs et 3 techniciens font 4! = 24 ordres, fois 2 dans le bloc, soit 48. Total 120 × 48 = 5760.",
+      "explanation": "Choix : C₆³ × C₄² = 20 × 6 = 120. Alignement : 2 façons de placer les ingénieurs aux extrémités, puis 3! = 6 ordres pour les techniciens au milieu, soit 12. Total : 120 × 12 = 1440. Le nombre 14400 = 120 × 5! oublie la contrainte, et 720 oublie que les ingénieurs peuvent échanger leurs places.",
       "difficulty": 3
     }
   ]

@@ -32,7 +32,7 @@ Un **arbre de choix** représente une suite de choix : un niveau par choix, une 
 ::: methode
 1. Découper la situation en choix successifs.
 2. Compter les possibilités de chaque choix.
-3. Multiplier. Si les cas sont séparés (soit l'un, soit l'autre, jamais les deux), on les compte à part puis on les ajoute.
+3. Multiplier, à condition que le nombre de possibilités de chaque choix soit le même quels que soient les choix précédents. Si les cas sont séparés (soit l'un, soit l'autre, jamais les deux), on les compte à part puis on les ajoute.
 :::
 
 Cas limite : quand un choix ne laisse qu'une possibilité, il ne change pas le total, car on multiplie par 1.
@@ -46,7 +46,7 @@ Trois choix successifs : 3 × 4 × 2 = 24 câbles.
 :::
 
 ::: retenir
-Choix successifs : on multiplie les nombres de possibilités.
+Choix successifs : on multiplie, si le nombre de possibilités de chacun ne dépend pas des choix précédents.
 :::
 
 ## 🎰 Applications et p-uplets
@@ -131,6 +131,16 @@ Combien de nombres de trois chiffres distincts avec 0, 2, 4, 6, 8 ?
 
 :::
 
+::: exemple Quand un choix change le suivant
+Parmi 3 électriciens et 2 mécaniciens, on désigne un chef et un adjoint de spécialités différentes. Combien de désignations ?
+
+1. Le nombre d'adjoints possibles dépend de la spécialité du chef : on sépare donc les cas.
+2. Chef électricien : 3 choix, puis l'adjoint est l'un des 2 mécaniciens, soit 3 × 2 = 6.
+3. Chef mécanicien : 2 choix, puis l'adjoint est l'un des 3 électriciens, soit 2 × 3 = 6.
+4. Les cas sont séparés, on ajoute : 6 + 6 = 12 désignations.
+
+:::
+
 ::: piege
 **Erreur : 5 × 5 × 5 = 125, puis 5 × 4 × 3 = 60.** La première reprend un chiffre alors qu'on les veut distincts ; la seconde laisse commencer par 0. On compte d'abord la place la plus contrainte.
 :::
@@ -138,7 +148,7 @@ Combien de nombres de trois chiffres distincts avec 0, 2, 4, 6, 8 ?
 ::: methode
 1. Vérifier que l'ordre compte et que les éléments sont distincts.
 2. S'il y a une place interdite à certains éléments, la compter en premier.
-3. Multiplier les choix restants.
+3. Multiplier les choix restants ; si leur nombre dépend du choix déjà fait, séparer les cas et ajouter.
 :::
 
 Cas limite : si p = 1, Aₙ¹ = n.
@@ -291,7 +301,7 @@ Pour 0 < p < n : **Cₙᵖ = Cₙ₋₁ᵖ⁻¹ + Cₙ₋₁ᵖ** (relation de P
 
 1. C₁₀⁸ = C₁₀², car choisir 8 revient à écarter 2.
 2. C₁₀² = 10 × 9/2 = 45, donc C₁₀⁸ = 45.
-3. Réciproquement, si Cₙ⁵ = Cₙ³ (deux rangs différents), alors 5 = n − 3 : n = 8.
+3. Sur une ligne du triangle, deux cases égales de rangs différents sont symétriques (on l'admet). Donc Cₙ⁵ = Cₙ³, avec n ≥ 5, donne 5 = n − 3 : n = 8.
 
 :::
 
@@ -366,7 +376,7 @@ Zéro : C₇³ = 35. Exactement un : 3 × C₇² = 3 × 21 = 63. Total 98.
 :::
 
 ::: retenir
-« Au moins un » : total moins « aucun ». Jamais fixer un objet puis compléter.
+« Au moins un » : total moins « aucun », et non un objet fixé puis complété au hasard.
 :::
 
 ## 🧮 Binôme de Newton et nombre de parties
@@ -420,3 +430,5 @@ Ligne 5 : 1, 5, 10, 10, 5, 1, avec b = −x : 1 − 5x + 10x² − 10x³ + 5x⁴
 ::: retenir
 (a + b)ⁿ : coefficients Cₙᵖ ; nombre de parties : 2ⁿ.
 :::
+
+> 🏆 Tu sais compter sans dresser la liste : ordre, répétition, cas séparés, contraire. Prochaine étape : les probabilités, où ces nombres deviennent des chances.

@@ -36,7 +36,8 @@
         },
         {
           "id": "b",
-          "text": "Géométrique de raison −4"
+          "text": "Géométrique de raison −4",
+          "misconceptionTag": "math.num.exposant-negatif-donne-nombre-negatif"
         },
         {
           "id": "c",
@@ -46,39 +47,12 @@
         {
           "id": "d",
           "text": "Géométrique de raison 4",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "misconceptionTag": "math.num.exposant-negatif-donne-nombre-negatif"
         }
       ],
       "correctOption": "a",
       "explanation": "4⁻ⁿ = (1/4)ⁿ, donc Uₙ = 7 × (1/4)ⁿ : chaque terme est le précédent multiplié par 1/4.",
       "difficulty": 1
-    },
-    {
-      "prompt": "On pose Vₙ = 0ⁿ pour tout n ∈ ℕ, avec 0⁰ = 1. Que peut-on dire de la suite V ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Constante dès le premier rang",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
-        },
-        {
-          "id": "b",
-          "text": "Croissante puis stationnaire",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
-        },
-        {
-          "id": "c",
-          "text": "Décroissante et stationnaire"
-        },
-        {
-          "id": "d",
-          "text": "Ni croissante ni décroissante",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Les termes sont 1, 0, 0, 0, … : aucun terme n'est plus grand que le précédent, et tous sont égaux à partir du rang 1. V n'est pas constante sur ℕ, car V₀ = 1.",
-      "difficulty": 2
     },
     {
       "prompt": "Pour tout n ≥ 1, laquelle de ces suites est convergente ?",
@@ -135,12 +109,38 @@
       "difficulty": 1
     },
     {
+      "prompt": "La suite U est décroissante sur ℕ, et U₄ = U₇. Laquelle de ces relations est alors certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₅ > U₆"
+        },
+        {
+          "id": "b",
+          "text": "U₇ = U₈",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "U₅ = U₆"
+        },
+        {
+          "id": "d",
+          "text": "U₃ = U₄",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U est décroissante : U₄ ≥ U₅ ≥ U₆ ≥ U₇. Comme U₇ = U₄, ces quatre termes sont égaux, donc U₅ = U₆. Rien n'oblige U₃ ni U₈ à prendre la même valeur.",
+      "difficulty": 2
+    },
+    {
       "prompt": "On veut démontrer par récurrence que 3ⁿ ≥ 2n + 1. Dans l'hérédité, on suppose cette inégalité au rang n. Que faut-il démontrer ?",
       "options": [
         {
           "id": "a",
           "text": "3ⁿ⁺¹ ≥ 2n + 1",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "misconceptionTag": "math.suite.terme-suivant-et-terme-plus-un-confondus"
         },
         {
           "id": "b",

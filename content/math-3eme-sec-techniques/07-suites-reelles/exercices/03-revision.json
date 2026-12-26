@@ -25,8 +25,7 @@
         },
         {
           "id": "d",
-          "text": "Uₙ₊₁ = 10Uₙ + 1",
-          "misconceptionTag": "math.suite.recurrence-et-explicite-confondues"
+          "text": "Uₙ₊₁ = 10Uₙ + 1"
         }
       ],
       "correctOption": "c",
@@ -53,7 +52,7 @@
         {
           "id": "d",
           "text": "20 × 0,03ⁿ",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "misconceptionTag": "math.percent.of-confused-with-off"
         }
       ],
       "correctOption": "b",
@@ -61,30 +60,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour quels réels a la suite (aⁿ), n ∈ ℕ, est-elle strictement décroissante ?",
+      "prompt": "Pour n ∈ ℕ, on pose Sₙ = −2 − 2 × 1,5 − 2 × 1,5² − … − 2 × 1,5ⁿ. Quelle est la limite de la suite S ?",
       "options": [
         {
           "id": "a",
-          "text": "0 < a < 1"
+          "text": "−∞"
         },
         {
           "id": "b",
-          "text": "a < 1",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "−4",
+          "misconceptionTag": "math.suite.somme-infinie-sans-condition-sur-raison"
         },
         {
           "id": "c",
-          "text": "−1 < a < 1",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "4",
+          "misconceptionTag": "math.suite.somme-infinie-sans-condition-sur-raison"
         },
         {
           "id": "d",
-          "text": "a < 0",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "+∞"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour 0 < a < 1, on a aⁿ⁺¹ − aⁿ = aⁿ(a − 1) < 0. Pour a < 0 les signes alternent, et pour a = 0 la suite stationne.",
+      "explanation": "La raison 1,5 dépasse 1 : la formule premier/(1 − q), qui donnerait 4, ne s'applique pas. Sₙ = −2 × (1 − 1,5ⁿ⁺¹)/(1 − 1,5) = 4 − 4 × 1,5ⁿ⁺¹ tend vers −∞.",
       "difficulty": 2
     },
     {
@@ -115,30 +113,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux puissances se disputent le quotient Uₙ = (2ⁿ − 5ⁿ)/(5ⁿ + 3ⁿ). Vers quoi tend la suite U ?",
+      "prompt": "On pose Uₙ = 0,4ⁿ × 3ⁿ pour tout n ∈ ℕ. Quelle est la limite de U ?",
       "options": [
         {
           "id": "a",
-          "text": "1",
+          "text": "0",
           "misconceptionTag": "math.lim.termes-negligeables-gardes"
         },
         {
           "id": "b",
-          "text": "−1"
-        },
-        {
-          "id": "c",
-          "text": "0",
+          "text": "1",
           "misconceptionTag": "math.lim.forme-indeterminee-concluse"
         },
         {
+          "id": "c",
+          "text": "1,2"
+        },
+        {
           "id": "d",
-          "text": "−∞",
-          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+          "text": "+∞"
         }
       ],
-      "correctOption": "b",
-      "explanation": "On divise par 5ⁿ : ((2/5)ⁿ − 1)/(1 + (3/5)ⁿ) tend vers −1/1 = −1.",
+      "correctOption": "d",
+      "explanation": "0,4ⁿ tend vers 0 et 3ⁿ vers +∞ : c'est une forme indéterminée. On regroupe : Uₙ = (0,4 × 3)ⁿ = 1,2ⁿ, et 1,2 > 1, donc U tend vers +∞.",
       "difficulty": 2
     },
     {
@@ -146,13 +143,13 @@
       "options": [
         {
           "id": "a",
-          "text": "3ⁿ − 2",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "2 − 3ⁿ",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         },
         {
           "id": "b",
-          "text": "3ⁿ⁺¹ + 2",
-          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+          "text": "3ⁿ + 4n",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
         },
         {
           "id": "c",
@@ -160,8 +157,8 @@
         },
         {
           "id": "d",
-          "text": "3ⁿ⁺¹",
-          "misconceptionTag": "math.suite.limite-auxiliaire-prise-pour-celle-de-u"
+          "text": "5 × 3ⁿ − 4",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
         }
       ],
       "correctOption": "c",

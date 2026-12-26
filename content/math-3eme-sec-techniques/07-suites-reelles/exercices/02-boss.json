@@ -7,6 +7,59 @@
   "displayOrder": 2,
   "questions": [
     {
+      "prompt": "Soit Uₙ = −5 × 0,8ⁿ pour tout n ∈ ℕ. Quel est le sens de variation de U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strictement décroissante",
+          "misconceptionTag": "math.num.ordre-des-negatifs-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Strictement croissante"
+        },
+        {
+          "id": "c",
+          "text": "Non monotone",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Croissante, non strictement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Uₙ₊₁ − Uₙ = −5 × 0,8ⁿ × (0,8 − 1) = 0,8ⁿ > 0. Le rapport vaut 0,8 < 1, mais les termes sont négatifs : le sens s'inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "U₀ = 10 et Uₙ₊₁ = −0,5Uₙ + 6. La solution de −0,5x + 6 = x est 4. Comment sont rangés U₀, U₁, U₂ et 4 sur l'axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₁ < U₂ < 4 < U₀",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "U₂ < U₁ < 4 < U₀",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "4 < U₂ < U₁ < U₀",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "U₁ < 4 < U₂ < U₀"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U₁ = 1 et U₂ = 5,5. Comme la raison −0,5 est négative, les termes passent d'un côté à l'autre de 4 en s'en rapprochant : c'est une spirale.",
+      "difficulty": 2
+    },
+    {
       "prompt": "On a U₀ = 4 et Uₙ₊₁ = 2Uₙ − 3, et Vₙ = Uₙ − 3 est géométrique. Que vaut U₀ + U₁ + … + U₉ ?",
       "options": [
         {
@@ -60,81 +113,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit Uₙ = −5 × 0,8ⁿ pour tout n ∈ ℕ. Quel est le sens de variation de U ?",
+      "prompt": "On étudie Uₙ₊₁ = (4Uₙ − 2)/(Uₙ + 1), avec U₀ = 3 et Uₙ > 2, à l'aide de Vₙ = (Uₙ − 2)/(Uₙ − 1). Étape 1 : Vₙ₊₁ = (Uₙ₊₁ − 2)/(Uₙ₊₁ − 1). Étape 2 : Vₙ₊₁ = (2Uₙ − 4)/(3Uₙ − 3). Étape 3 : Vₙ₊₁ = (2/3)Vₙ. Étape 4 : V tend vers 0, donc U aussi. Quelle est la première étape fausse ?",
       "options": [
         {
           "id": "a",
-          "text": "Strictement décroissante",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "L'étape 1"
         },
         {
           "id": "b",
-          "text": "Strictement croissante"
+          "text": "L'étape 2"
         },
         {
           "id": "c",
-          "text": "Non monotone",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "L'étape 3"
         },
         {
           "id": "d",
-          "text": "Constante"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Uₙ₊₁ − Uₙ = −5 × 0,8ⁿ × (0,8 − 1) = 0,8ⁿ > 0. Le rapport vaut 0,8 < 1, mais les termes sont négatifs : le sens s'inverse.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Uₙ₊₁ = (4Uₙ − 2)/(Uₙ + 1), avec des termes différents de 1 et de −1. La suite Vₙ = (Uₙ − 2)/(Uₙ − 1) est géométrique. Quelle est sa raison ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3/2"
-        },
-        {
-          "id": "b",
-          "text": "4"
-        },
-        {
-          "id": "c",
-          "text": "2/3"
-        },
-        {
-          "id": "d",
-          "text": "2"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Vₙ₊₁ = (4Uₙ − 2 − 2(Uₙ + 1))/(4Uₙ − 2 − (Uₙ + 1)) = 2(Uₙ − 2)/(3(Uₙ − 1)) = (2/3)Vₙ.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "U₀ = 10 et Uₙ₊₁ = −0,5Uₙ + 6. La solution de −0,5x + 6 = x est 4. Comment sont rangés U₀, U₁, U₂ et 4 sur l'axe ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "U₁ < U₂ < 4 < U₀",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
-        },
-        {
-          "id": "b",
-          "text": "U₂ < U₁ < 4 < U₀",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
-        },
-        {
-          "id": "c",
-          "text": "4 < U₂ < U₁ < U₀",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
-        },
-        {
-          "id": "d",
-          "text": "U₁ < 4 < U₂ < U₀"
+          "text": "L'étape 4"
         }
       ],
       "correctOption": "d",
-      "explanation": "U₁ = 1 et U₂ = 5,5. Comme la raison −0,5 est négative, les termes passent d'un côté à l'autre de 4 en s'en rapprochant : c'est une spirale.",
-      "difficulty": 2
+      "explanation": "4Uₙ − 2 − 2(Uₙ + 1) = 2Uₙ − 4 et 4Uₙ − 2 − (Uₙ + 1) = 3Uₙ − 3 : la raison 2/3 est juste, et V tend vers 0. Mais Uₙ = (2 − Vₙ)/(1 − Vₙ) tend vers 2, et non vers 0 : l'erreur est à l'étape 4.",
+      "difficulty": 3
     },
     {
       "prompt": "Quelle fraction est égale à 2,3181818… (le bloc 18 se répète) ?",

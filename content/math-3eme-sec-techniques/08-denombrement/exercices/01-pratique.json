@@ -108,29 +108,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une équipe de maintenance réunit exactement 2 électriciens pris parmi 5 et exactement 1 mécanicien pris parmi 4. Combien d'équipes peut-on former ?",
+      "prompt": "Un lot contient 5 relais neufs et 4 relais usagés. On en prélève 3 simultanément. Quels prélèvements le calcul C₄¹ × C₅² + C₅³ compte-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "14",
-          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+          "text": "Ceux avec au moins un usagé",
+          "misconceptionTag": "math.prob.contraire-au-moins-mal-forme"
         },
         {
           "id": "b",
-          "text": "40"
+          "text": "Ceux avec au plus un usagé"
         },
         {
           "id": "c",
-          "text": "80",
-          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+          "text": "Ceux avec exactement un usagé"
         },
         {
           "id": "d",
-          "text": "84"
+          "text": "Ceux avec au plus un neuf"
         }
       ],
       "correctOption": "b",
-      "explanation": "On choisit les électriciens, C₅² = 10, puis le mécanicien, C₄¹ = 4 : 10 × 4 = 40. Le nombre 84 = C₉³ ne respecte pas la composition imposée.",
+      "explanation": "C₄¹ × C₅² compte 1 usagé et 2 neufs ; C₅³ compte 3 neufs, donc aucun usagé. Les deux cas réunis donnent 0 ou 1 usagé, c'est-à-dire au plus un usagé : 40 + 10 = 50 prélèvements.",
       "difficulty": 1
     },
     {

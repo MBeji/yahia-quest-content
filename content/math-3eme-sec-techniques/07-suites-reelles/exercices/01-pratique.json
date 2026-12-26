@@ -11,80 +11,49 @@
       "options": [
         {
           "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
           "text": "10",
           "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
         },
         {
-          "id": "b",
+          "id": "c",
           "text": "11"
         },
         {
-          "id": "c",
-          "text": "5",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
-        },
-        {
           "id": "d",
-          "text": "6",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+          "text": "21"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "E(10/n) = 0 exactement lorsque 10/n < 1, soit n > 10. Au rang 10 le terme vaut encore 1 : le premier rang nul est 11. La suite est stationnaire.",
       "difficulty": 1
     },
     {
-      "prompt": "U est arithmétique de raison −3 et U₁₂ = 40. Que vaut U₅ ?",
+      "prompt": "U est une suite arithmétique et U₂ + U₈ = 30. Que vaut U₅ ?",
       "options": [
         {
           "id": "a",
-          "text": "19",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "3"
         },
         {
           "id": "b",
-          "text": "55",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "6"
         },
         {
           "id": "c",
-          "text": "61"
+          "text": "15"
         },
         {
           "id": "d",
-          "text": "76",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "30"
         }
       ],
       "correctOption": "c",
-      "explanation": "U₅ = U₁₂ + (5 − 12) × (−3) = 40 + 21 = 61. Le résultat 19 correspond à un écart de signe contraire.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Pour montrer que 5ⁿ − 1 est un multiple de 4, on suppose 5ⁿ − 1 = 4k. À quoi est alors égal 5ⁿ⁺¹ − 1 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "20k − 1",
-          "misconceptionTag": "math.alg.distribution-partielle"
-        },
-        {
-          "id": "b",
-          "text": "4k + 4",
-          "misconceptionTag": "math.suite.terme-suivant-et-terme-plus-un-confondus"
-        },
-        {
-          "id": "c",
-          "text": "20k",
-          "misconceptionTag": "math.suite.terme-suivant-et-terme-plus-un-confondus"
-        },
-        {
-          "id": "d",
-          "text": "20k + 4"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "5ⁿ = 4k + 1, donc 5ⁿ⁺¹ − 1 = 5(4k + 1) − 1 = 20k + 4 = 4(5k + 1).",
+      "explanation": "Si r est la raison, U₂ = U₅ − 3r et U₈ = U₅ + 3r. La somme vaut 2U₅ = 30, donc U₅ = 15.",
       "difficulty": 1
     },
     {
@@ -102,7 +71,7 @@
         {
           "id": "c",
           "text": "Décroissante puis croissante",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+          "misconceptionTag": "math.fn.derivee-lue-comme-la-fonction"
         },
         {
           "id": "d",
@@ -165,6 +134,33 @@
       "correctOption": "b",
       "explanation": "α résout 0,8x − 4 = x, soit −0,2x = 4, donc x = −20.",
       "difficulty": 1
+    },
+    {
+      "prompt": "On sait que P₂ est vraie et que, pour tout n ≥ 5, Pₙ entraîne Pₙ₊₁. Quelles propriétés sont alors assurées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pₙ pour tout n ≥ 2",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "Pₙ pour tout n ≥ 5",
+          "misconceptionTag": "math.suite.initialisation-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "P₂ et Pₙ pour tout n ≥ 5",
+          "misconceptionTag": "math.suite.initialisation-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Seule la propriété P₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'hérédité ne part que du rang 5, et rien ne dit que P₅ est vraie. On ne passe pas de P₂ à P₃ : seule P₂ est acquise.",
+      "difficulty": 2
     }
   ]
 }

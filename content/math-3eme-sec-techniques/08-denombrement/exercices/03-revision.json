@@ -16,29 +16,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Dix coureurs disputent une course sans ex æquo. Combien de podiums (les trois premiers, dans l'ordre) ont le coureur au dossard 1 pour vainqueur ?",
+      "prompt": "Dix coureurs disputent une course sans ex æquo. Combien de podiums (les trois premiers, dans l'ordre) comprennent le coureur au dossard 1, à n'importe laquelle des trois places ?",
       "options": [
         {
           "id": "a",
-          "text": "90"
+          "text": "72",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
         },
         {
           "id": "b",
-          "text": "72"
+          "text": "216"
         },
         {
           "id": "c",
-          "text": "36",
+          "text": "108",
           "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
         },
         {
           "id": "d",
-          "text": "81",
+          "text": "243",
           "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le vainqueur est fixé. Les 2e et 3e places se prennent dans l'ordre parmi les 9 autres : A₉² = 9 × 8 = 72.",
+      "explanation": "On choisit la place du dossard 1 : 3 possibilités. Les deux autres places se remplissent dans l'ordre avec les 9 autres coureurs : A₉² = 9 × 8 = 72. Total : 3 × 72 = 216. Le nombre 72 ne compte que les podiums où sa place est fixée.",
       "difficulty": 2
     },
     {
@@ -114,7 +115,8 @@
         },
         {
           "id": "b",
-          "text": "192"
+          "text": "192",
+          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
         },
         {
           "id": "c",

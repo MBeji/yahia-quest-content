@@ -7,12 +7,36 @@
   "displayOrder": 4,
   "questions": [
     {
+      "prompt": "La somme 1 + x + x² + … + xⁿ tend vers 4 quand n tend vers +∞. Quelle est la valeur de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "4/5",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une limite finie impose −1 < x < 1, et elle vaut alors 1/(1 − x). De 1/(1 − x) = 4 on tire x = 3/4.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Une bille lâchée de 3 m remonte après chaque choc aux 2/3 de la hauteur précédente. Quelle distance totale parcourt-elle avant de s'immobiliser ?",
       "options": [
         {
           "id": "a",
-          "text": "9 m",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "9 m"
         },
         {
           "id": "b",
@@ -34,83 +58,52 @@
       "difficulty": 3
     },
     {
-      "prompt": "La somme 1 + x + x² + … + xⁿ tend vers 4 quand n tend vers +∞. Quelle est la valeur de x ?",
+      "prompt": "Une suite vérifie Uₙ₊₁ = (5Uₙ + 4)/(Uₙ + 2). Pour quelles valeurs de U₀ est-elle constante ?",
       "options": [
         {
           "id": "a",
-          "text": "3/4"
+          "text": "−2 et −4/5"
         },
         {
           "id": "b",
-          "text": "1/4"
+          "text": "−4 et 1",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
         },
         {
           "id": "c",
-          "text": "4/5",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+          "text": "−1 et 4"
         },
         {
           "id": "d",
-          "text": "−3",
-          "misconceptionTag": "math.suite.somme-infinie-sans-condition-sur-raison"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Une limite finie impose −1 < x < 1, et elle vaut alors 1/(1 − x). De 1/(1 − x) = 4 on tire x = 3/4.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "U₀ = 3, Uₙ₊₁ = 4 − 4/Uₙ avec Uₙ > 2, et Vₙ = 1/(Uₙ − 2) est arithmétique. Que vaut U₁₀ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "24/11",
-          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
-        },
-        {
-          "id": "b",
-          "text": "1/6",
-          "misconceptionTag": "math.suite.limite-auxiliaire-prise-pour-celle-de-u"
-        },
-        {
-          "id": "c",
-          "text": "13/6"
-        },
-        {
-          "id": "d",
-          "text": "6",
-          "misconceptionTag": "math.suite.limite-auxiliaire-prise-pour-celle-de-u"
+          "text": "4 seulement"
         }
       ],
       "correctOption": "c",
-      "explanation": "Vₙ₊₁ = Uₙ/(2Uₙ − 4) = 1/2 + Vₙ et V₀ = 1, donc V₁₀ = 6. Alors U₁₀ = 2 + 1/V₁₀ = 13/6.",
+      "explanation": "U est constante si U₁ = U₀, soit 5x + 4 = x(x + 2) avec x = U₀. On obtient x² − 3x − 4 = (x + 1)(x − 4) = 0 : x = −1 ou x = 4. Aucune de ces valeurs n'annule x + 2, et tous les termes suivants restent égaux à U₀.",
       "difficulty": 3
     },
     {
-      "prompt": "f est croissante sur [0, +∞[, Uₙ₊₁ = f(Uₙ) avec des termes positifs, U₀ = 8 et U₁ = 5. Que peut-on affirmer ?",
+      "prompt": "f est décroissante sur [0, +∞[ et Uₙ₊₁ = f(Uₙ), avec des termes positifs, U₀ = 3 et U₁ = 7. Que peut-on affirmer ?",
       "options": [
         {
           "id": "a",
-          "text": "La suite U est croissante",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+          "text": "U₂ ≥ U₁"
         },
         {
           "id": "b",
-          "text": "La suite U est décroissante"
+          "text": "U₂ ≤ U₁"
         },
         {
           "id": "c",
-          "text": "La suite U est non monotone",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+          "text": "U₂ ≤ U₀"
         },
         {
           "id": "d",
-          "text": "La suite U converge vers 0",
-          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+          "text": "U₂ = U₀"
         }
       ],
       "correctOption": "b",
-      "explanation": "U₁ ≤ U₀. Si Uₙ₊₁ ≤ Uₙ, f croissante donne Uₙ₊₂ ≤ Uₙ₊₁. Par récurrence, U est décroissante ; le sens de f ne donne pas celui de la suite.",
+      "explanation": "U₀ ≤ U₁ et f décroissante donnent f(U₀) ≥ f(U₁), soit U₁ ≥ U₂ : l'ordre s'inverse à chaque pas, comme dans une spirale. La position de U₂ par rapport à U₀ dépend de f.",
       "difficulty": 3
     },
     {
@@ -131,8 +124,7 @@
         },
         {
           "id": "d",
-          "text": "7/4",
-          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+          "text": "7/8"
         }
       ],
       "correctOption": "a",
