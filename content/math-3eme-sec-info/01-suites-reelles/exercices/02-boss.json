@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une suite arithmétique vérifie u₅ = 17 et u₁₂ = −11.\nCalcule son premier terme u₀.",
+      "prompt": "Une suite arithmétique vérifie u₅ = 17 et u₁₂ = −11.\nPour quel entier n a-t-on uₙ = −63 ?",
       "answerKey": {
-        "value": 37
+        "value": 25
       },
-      "explanation": "De u₅ à u₁₂ il y a 7 pas : −11 = 17 + 7r, donc r = −4. Puis u₅ = u₀ + 5r donne u₀ = 17 + 20 = 37.",
+      "explanation": "De u₅ à u₁₂ il y a 7 pas : −11 = 17 + 7r, donc r = −4. Puis uₙ = 17 − 4(n − 5) = 37 − 4n, et 37 − 4n = −63 donne n = 25.",
       "difficulty": 2
     },
     {
@@ -50,27 +50,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une suite géométrique (uₙ) de raison q vérifie :\nu₀ + u₁ + u₂ = 38 et u₀u₂ = 144\nTous ses termes sont positifs et u₀ > u₁. Que vaut q ?",
+      "prompt": "Une suite géométrique (uₙ) de raison q vérifie :\nu₀ + u₁ + u₂ = 37 et u₀u₂ = 144\nTous ses termes sont positifs et u₀ > u₁. Que vaut q ?",
       "options": [
         {
           "id": "a",
-          "text": "2/3"
-        },
-        {
-          "id": "b",
-          "text": "3/2"
-        },
-        {
-          "id": "c",
           "text": "3/4"
         },
         {
+          "id": "b",
+          "text": "4/3"
+        },
+        {
+          "id": "c",
+          "text": "2/3"
+        },
+        {
           "id": "d",
-          "text": "1/3"
+          "text": "1/4"
         }
       ],
       "correctOption": "a",
-      "explanation": "u₀u₂ = u₁², donc u₁ = 12. Alors 12/q + 12 + 12q = 38, soit 6q² − 13q + 6 = 0 : q = 2/3 ou q = 3/2. La condition u₀ > u₁, avec des termes positifs, impose q < 1, donc q = 2/3 (u₀ = 18, u₂ = 8).",
+      "explanation": "u₀u₂ = u₁², donc u₁ = 12. Alors 12/q + 12 + 12q = 37, soit 12q² − 25q + 12 = 0 : q = 3/4 ou q = 4/3. La condition u₀ > u₁, avec des termes positifs, impose q < 1, donc q = 3/4 (u₀ = 16, u₂ = 9).",
       "difficulty": 3
     },
     {
@@ -96,7 +96,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "α = α/3 + 4 donne α = 6. vₙ = uₙ − 6 est géométrique de raison 1/3 avec v₀ = 4, donc uₙ = 6 + 4 × (1/3)ⁿ. 4 × (1/3)ⁿ est vₙ ; prendre v₀ = 10 oublie de retrancher α ; la dernière écriture échange α et v₀.",
+      "explanation": "α = α/3 + 4 donne α = 6. vₙ = uₙ − 6 est géométrique de raison 1/3 avec v₀ = 4, donc uₙ = 6 + 4 × (1/3)ⁿ. 4 × (1/3)ⁿ est vₙ ; prendre v₀ = 10 oublie de retrancher α ; 4 + 6 × (1/3)ⁿ prend b = 4 pour α, d'où v₀ = 10 − 4 = 6.",
       "difficulty": 3
     },
     {

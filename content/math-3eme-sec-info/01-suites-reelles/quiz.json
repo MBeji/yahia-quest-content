@@ -26,33 +26,32 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une suite arithmétique de raison 3 vérifie u₄ = 7.\nQue vaut u₁₀ ?",
+      "prompt": "Une suite arithmétique de raison −3 vérifie u₉ = 5.\nQue vaut u₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "25"
+          "text": "26"
         },
         {
           "id": "b",
-          "text": "37",
-          "misconceptionTag": "math.suite.decalage-du-rang"
+          "text": "−16"
         },
         {
           "id": "c",
-          "text": "22",
+          "text": "23",
           "misconceptionTag": "math.suite.decalage-du-rang"
         },
         {
           "id": "d",
-          "text": "34"
+          "text": "−1"
         }
       ],
       "correctOption": "a",
-      "explanation": "De u₄ à u₁₀ il y a 10 − 4 = 6 pas : u₁₀ = 7 + 6 × 3 = 25. 37 ajoute 10 fois la raison comme si l'on partait du rang 0 ; 22 ne compte que 5 pas ; 34 en compte 9.",
+      "explanation": "u₂ = u₉ + (2 − 9) × (−3) = 5 + 21 = 26. −16 ajoute 7 fois la raison au lieu de reculer ; 23 ne compte que 6 pas ; −1 prend u₉ pour u₀.",
       "difficulty": 1
     },
     {
-      "prompt": "Laquelle de ces suites a pour limite 0 ?",
+      "prompt": "Laquelle de ces suites n'admet pas de limite ?",
       "options": [
         {
           "id": "a",
@@ -61,21 +60,20 @@
         },
         {
           "id": "b",
-          "text": "uₙ = (−1,2)ⁿ",
+          "text": "uₙ = (−0,7)ⁿ",
           "misconceptionTag": "math.suite.limite-q-puissance-n"
         },
         {
           "id": "c",
-          "text": "uₙ = (−1)ⁿ",
-          "misconceptionTag": "math.suite.limite-q-puissance-n"
+          "text": "uₙ = 0,7ⁿ"
         },
         {
           "id": "d",
-          "text": "uₙ = 0,7ⁿ"
+          "text": "uₙ = (−1,2)ⁿ"
         }
       ],
       "correctOption": "d",
-      "explanation": "qⁿ tend vers 0 seulement si −1 < q < 1, ce qui est le cas de q = 0,7. 1,2ⁿ tend vers +∞ (q > 1) ; (−1,2)ⁿ et (−1)ⁿ n'ont pas de limite (q ≤ −1).",
+      "explanation": "Une suite (qⁿ) n'a pas de limite si q ≤ −1, ce qui est le cas de q = −1,2. 1,2ⁿ tend vers +∞ (q > 1) ; (−0,7)ⁿ et 0,7ⁿ tendent vers 0 (−1 < q < 1).",
       "difficulty": 1
     },
     {
@@ -100,7 +98,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La somme de u₀ à u₇ compte 7 − 0 + 1 = 8 termes : u₀ (1 − q⁸)/(1 − q). L'exposant 7 oublie un terme, le dénominateur 1 + 2 change de signe la raison, et la dernière écriture oublie le premier terme 5.",
+      "explanation": "La somme de u₀ à u₇ compte 7 − 0 + 1 = 8 termes : u₀ (1 − q⁸)/(1 − q). L'exposant 7 oublie un terme, le dénominateur 1 + 2 change de signe la raison, et (1 − 2⁸)/(1 − 2) oublie le premier terme 5.",
       "difficulty": 2
     },
     {
