@@ -1,0 +1,165 @@
+{
+  "title": "Mise en route ⭐ : Les premières mesures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "OABC est un tétraèdre dont les arêtes [OA], [OB] et [OC] sont deux à deux perpendiculaires, avec OA = 4 et OB = OC = 3. Que vaut AB⃗.AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "−16",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗ = OB⃗ − OA⃗ et AC⃗ = OC⃗ − OA⃗. Les produits OB⃗.OC⃗, OB⃗.OA⃗ et OA⃗.OC⃗ sont nuls : il reste AB⃗.AC⃗ = OA² = 16. L'angle droit est en O, pas en A, et 25 serait AB × AC.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux vecteurs u⃗ et v⃗ de l'espace vérifient ‖u⃗‖ = 5 et (u⃗ + v⃗).(u⃗ − v⃗) = 16. Que vaut ‖v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√41",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "9",
+          "misconceptionTag": "math.vec.ps-norme-non-elevee-au-carre"
+        },
+        {
+          "id": "c",
+          "text": "1",
+          "misconceptionTag": "math.alg.difference-carres-confondue"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(u⃗ + v⃗).(u⃗ − v⃗) = u⃗² − v⃗² = 25 − ‖v⃗‖². Donc ‖v⃗‖² = 25 − 16 = 9 et ‖v⃗‖ = 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée, u⃗(3, −1, 2) et v⃗(2, 4, k). Pour quel réel k les vecteurs sont-ils orthogonaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−5",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "d",
+          "text": "−2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u⃗.v⃗ = 6 − 4 + 2k = 2 + 2k. Ce nombre est nul pour k = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, lequel de ces vecteurs est normal au plan d'équation x = 2z − 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 0, −2)"
+        },
+        {
+          "id": "b",
+          "text": "(1, 0, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 0, 1)",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "(1, −2, 5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équation s'écrit x + 0y − 2z + 5 = 0 : n⃗(1, 0, −2) est normal. Le vecteur (2, 0, 1) vérifie n⃗.(2, 0, 1) = 0 : c'est un vecteur du plan.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, un foret avance selon la droite de points (1 + 2α, 3, 4 − α). Quelle face plane attaque-t-il à angle droit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 2z = 5",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "b",
+          "text": "x + 3y + 4z = 7"
+        },
+        {
+          "id": "c",
+          "text": "2x + 3y − z = 0"
+        },
+        {
+          "id": "d",
+          "text": "−4x + 2z = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite est dirigée par u⃗(2, 0, −1). Le plan −4x + 2z = 1 a pour normale (−4, 0, 2) = −2u⃗. La normale (1, 0, 2) est orthogonale à u⃗ : le plan x + 2z = 5 est parallèle à la droite ou la contient.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, quatre capteurs sont posés devant la paroi x + 2y − 2z + 1 = 0. Lequel en est le plus près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, −4, 0)",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "(0, 0, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1, 1, 1)"
+        },
+        {
+          "id": "d",
+          "text": "(3, 0, 0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La distance vaut |x + 2y − 2z + 1|/3. Les numérateurs sont 2 pour (1, 1, 1), 7 pour (0, −4, 0), 3 pour (0, 0, −1) et 4 pour (3, 0, 0). C'est la valeur absolue qu'on compare, pas le nombre −7.",
+      "difficulty": 1
+    }
+  ]
+}

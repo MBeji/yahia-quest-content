@@ -1,0 +1,162 @@
+{
+  "title": "Compréhension ⭐ : Orienter et mesurer",
+  "questions": [
+    {
+      "prompt": "La base (i⃗, j⃗, k⃗) est directe. Laquelle de ces bases est directe elle aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−i⃗, −j⃗, −k⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "b",
+          "text": "(j⃗, −i⃗, −k⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "c",
+          "text": "(−i⃗, −j⃗, k⃗)"
+        },
+        {
+          "id": "d",
+          "text": "(k⃗, j⃗, i⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On compte les renversements depuis (i⃗, j⃗, k⃗). Pour (−i⃗, −j⃗, k⃗), deux signes changés : l'orientation est conservée. Les autres bases en comptent un ou trois, un nombre impair : elles sont indirectes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Base orthonormée directe : u⃗(1, 2, 1), v⃗(t, 4, 2) et w⃗(3, t, 2), où t est un réel. Pour quels réels t ces trois vecteurs sont-ils coplanaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 2 ou t = 4"
+        },
+        {
+          "id": "b",
+          "text": "t = 2 seulement",
+          "misconceptionTag": "math.vec.coplanaires-exige-deux-colineaires"
+        },
+        {
+          "id": "c",
+          "text": "t = −4 ou t = 2",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "d",
+          "text": "t = 4 seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u⃗ ∧ v⃗ = (0, t − 2, 4 − 2t), donc (u⃗ ∧ v⃗).w⃗ = t(t − 2) + 2(4 − 2t) = (t − 2)(t − 4), nul pour t = 2 ou t = 4. Pour t = 2, u⃗ et v⃗ sont colinéaires ; pour t = 4, aucun couple ne l'est, et les trois vecteurs sont pourtant coplanaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 1 et le repère (A, AB⃗, AD⃗, AE⃗) est orthonormé direct. Quel vecteur est égal à AC⃗ ∧ AE⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "DB⃗"
+        },
+        {
+          "id": "b",
+          "text": "BD⃗",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "0⃗",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
+        },
+        {
+          "id": "d",
+          "text": "CA⃗"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AC⃗ = AB⃗ + AD⃗. En distribuant, AB⃗ ∧ AE⃗ + AD⃗ ∧ AE⃗ = −AD⃗ + AB⃗ = DB⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'espace orienté, ‖u⃗‖ = 6, ‖v⃗‖ = 5 et ‖u⃗ ∧ v⃗‖ = 15. Quelles mesures peut avoir l'angle géométrique de u⃗ et v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3 ou 2π/3",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "π/6 ou 5π/6"
+        },
+        {
+          "id": "c",
+          "text": "π/6 seulement"
+        },
+        {
+          "id": "d",
+          "text": "π/3 seulement",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "15 = 30 × sin θ donne sin θ = 1/2. Entre 0 et π, deux angles ont ce sinus : π/6 et 5π/6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗(1, 2, −1) et v⃗(m, 1, 3), dans une base orthonormée directe. Pour quel réel m a-t-on u⃗ ∧ v⃗ = (7, −5, −3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −8",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "m = −1",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "m = −2"
+        },
+        {
+          "id": "d",
+          "text": "m = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (7, −m − 3, 1 − 2m). Les deux dernières coordonnées donnent −m − 3 = −5 et 1 − 2m = −3, soit m = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, un tétraèdre ABCD a pour volume 5. Quelles valeurs peut prendre (AB⃗ ∧ AC⃗).AD⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 seulement",
+          "misconceptionTag": "math.num.valeur-absolue-une-seule-solution"
+        },
+        {
+          "id": "b",
+          "text": "−30 ou 30"
+        },
+        {
+          "id": "c",
+          "text": "−15 ou 15",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "−5/6 ou 5/6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le volume est |m|/6, où m est le produit mixte. |m| = 30 donne m = 30 ou m = −30, selon l'ordre des sommets.",
+      "difficulty": 2
+    }
+  ]
+}
