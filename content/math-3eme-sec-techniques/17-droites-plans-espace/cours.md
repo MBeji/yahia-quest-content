@@ -58,7 +58,7 @@ Dans un atelier, deux cloisons planes se coupent suivant une arête. Cette arêt
 Peut-on la décrire sans paramètre, avec les seules équations des deux cloisons ?
 
 ::: definition
-Une **représentation cartésienne** d'une droite est un système de **deux** équations du premier degré en x, y, z, celles de deux plans sécants. La droite est l'ensemble des points qui vérifient les deux.
+Une **représentation cartésienne** d'une droite est un système de **deux** équations du premier degré en x, y, z, celles de deux plans sécants (les équations de plans sont étudiées plus loin). La droite est l'ensemble des points qui vérifient les deux.
 :::
 
 ::: figure Le plan x = 2 et le plan z = 3 se coupent suivant la droite D des points (2, y, 3)
