@@ -26,6 +26,86 @@
     },
     "competency": "math.frac.comparaison"
   },
+  "math.fn.domaine-condition-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies une condition d’existence : chaque dénominateur doit être non nul et chaque radicande positif ou nul",
+      "en": "You forget a domain condition: every denominator must be non-zero and every radicand non-negative",
+      "ar": "تنسى شرطًا من شروط الوجود: كلّ مقام غير منعدم وكلّ ما تحت الجذر موجب أو منعدم"
+    }
+  },
+  "math.fn.extremum-local-absolu-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds extremum local et extremum absolu : le local se juge autour du point, l’absolu sur tout le domaine",
+      "en": "You confuse local and absolute extrema: local is judged near the point, absolute over the whole domain",
+      "ar": "تخلط بين الأقصى المحلّي والأقصى المطلق: المحلّي بجوار النقطة والمطلق على كامل المجال"
+    }
+  },
+  "math.fn.periode-mal-calculee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes sur la période : pour sin(ax + b) ou cos(ax + b) elle vaut 2π/|a|, et c’est le motif complet qui se répète",
+      "en": "You get the period wrong: for sin(ax + b) or cos(ax + b) it is 2π/|a|, and the whole pattern repeats",
+      "ar": "تخطئ في الدور: دور sin(ax + b) أو cos(ax + b) هو 2π/|a| والنمط يتكرّر كاملًا"
+    }
+  },
+  "math.lim.forme-indeterminee-concluse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus sur une forme indéterminée (∞ − ∞, ∞/∞, 0 × ∞, 0/0) : elle ne donne pas la limite, transforme d'abord l'écriture",
+      "en": "You conclude from an indeterminate form: transform the expression first",
+      "ar": "تستنتج النهاية من صيغة غير محدّدة: حوّل العبارة أوّلًا"
+    }
+  },
+  "math.lim.signe-du-denominateur-voisin": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne regardes pas le signe du dénominateur près de x₀ : 0⁺ et 0⁻ ne donnent pas le même infini",
+      "en": "You ignore the sign of the denominator near x₀: 0⁺ and 0⁻ give different infinities",
+      "ar": "تهمل إشارة المقام بجوار x₀: 0⁺ و0⁻ لا يعطيان نفس اللانهاية"
+    }
+  },
+  "math.lim.termes-negligeables-gardes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu gardes la limite d'un seul morceau, ou les termes constants, au lieu de voir ce qui compte réellement à la limite",
+      "en": "You keep a single piece or the constant terms instead of what matters at the limit",
+      "ar": "تحتفظ بجزء واحد أو بالحدود الثابتة بدل ما يحدّد النهاية"
+    }
+  },
+  "math.lim.valeur-et-limite-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds la limite en x₀ avec la valeur de f en un point : la limite regarde les x voisins de x₀",
+      "en": "You confuse the limit at x₀ with a value of f at a point",
+      "ar": "تخلط بين النهاية عند x₀ وقيمة الدالة في نقطة"
+    }
+  },
+  "math.cont.un-seul-cote-verifie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne vérifies qu'un seul côté : en x₀, il faut la continuité à droite et à gauche",
+      "en": "You check only one side: continuity at x₀ needs both right and left continuity",
+      "ar": "تتحقّق من جهة واحدة: الاستمرارية في x₀ تقتضي الاستمرارية على اليمين وعلى اليسار"
+    }
+  },
+  "math.cont.cotes-ou-morceaux-echanges": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu échanges la gauche et la droite : x < x₀ est à gauche, x > x₀ à droite, chacun avec sa formule",
+      "en": "You swap left and right: x < x₀ is the left side, x > x₀ the right side, each with its own formula",
+      "ar": "تخلط بين اليسار واليمين: x < x₀ على اليسار و x > x₀ على اليمين، ولكلّ عبارته"
+    }
+  },
+  "math.lim.un-seul-cote-regarde": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne calcules qu'un seul côté : f a une limite en x₀ si la limite à gauche et la limite à droite sont égales",
+      "en": "You compute only one side: f has a limit at x₀ when the left and right limits are equal",
+      "ar": "تحسب النهاية من جهة واحدة: للدالة نهاية عند x₀ إذا تساوت النهايتان على اليمين وعلى اليسار"
+    }
+  },
   "math.dec.compare-by-length": {
     "subject": "math",
     "labels": {
@@ -25288,84 +25368,92 @@
       "ar": "تحسب u⃗.v⃗ عوض dét(u⃗, v⃗) : أدر أولا u⃗ بربع دورة في الاتجاه المباشر ثم احسب الجداء السلمي"
     }
   },
-  "math.fn.domaine-condition-oubliee": {
-    "subject": "math",
+  "phys.grav.reciprocite-masse-inegale": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu oublies une condition d’existence : chaque dénominateur doit être non nul et chaque radicande positif ou nul",
-      "en": "You forget a domain condition: every denominator must be non-zero and every radicand non-negative",
-      "ar": "تنسى شرطًا من شروط الوجود: كلّ مقام غير منعدم وكلّ ما تحت الجذر موجب أو منعدم"
+      "fr": "Tu crois que le corps le plus massif exerce la force la plus grande : les deux forces d'une interaction gravitationnelle ont la même intensité",
+      "en": "You think the more massive body exerts the larger force: the two forces of a gravitational interaction have the same magnitude",
+      "ar": "تظنّ أنّ الجسم الأكبر كتلة يسلّط القوّة الأكبر: قوّتا التأثير المتبادل التجاذبي لهما نفس الشدّة"
     }
   },
-  "math.fn.extremum-local-absolu-confondus": {
-    "subject": "math",
+  "phys.grav.portee-limitee": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu confonds extremum local et extremum absolu : le local se juge autour du point, l’absolu sur tout le domaine",
-      "en": "You confuse local and absolute extrema: local is judged near the point, absolute over the whole domain",
-      "ar": "تخلط بين الأقصى المحلّي والأقصى المطلق: المحلّي بجوار النقطة والمطلق على كامل المجال"
+      "fr": "Tu crois que la gravitation s'arrête dans le vide ou au-delà d'une certaine distance : elle agit à distance, sa portée est infinie et son intensité diminue seulement quand on s'éloigne",
+      "en": "You think gravity stops in a vacuum or beyond some distance: it acts at a distance, its range is infinite and it only gets weaker farther away",
+      "ar": "تظنّ أنّ الجاذبيّة تنعدم في الفراغ أو بعد مسافة معيّنة: إنّها تؤثّر عن بعد ومداها لا نهائي وشدّتها تنقص فقط بالابتعاد"
     }
   },
-  "math.fn.periode-mal-calculee": {
-    "subject": "math",
+  "phys.grav.force-dans-sens-du-mouvement": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu te trompes sur la période : pour sin(ax + b) ou cos(ax + b) elle vaut 2π/|a|, et c’est le motif complet qui se répète",
-      "en": "You get the period wrong: for sin(ax + b) or cos(ax + b) it is 2π/|a|, and the whole pattern repeats",
-      "ar": "تخطئ في الدور: دور sin(ax + b) أو cos(ax + b) هو 2π/|a| والنمط يتكرّر كاملًا"
+      "fr": "Tu places une force dans la direction du mouvement pour l'entretenir : l'attraction vise le centre de l'astre, et la vitesse n'est pas une force",
+      "en": "You put a force along the motion to keep it going: the attraction points to the centre of the body, and velocity is not a force",
+      "ar": "تضع قوّة في اتّجاه الحركة لتُبقيها: الجذب متّجه نحو مركز الجرم، والسرعة ليست قوّة"
     }
   },
-  "math.lim.forme-indeterminee-concluse": {
-    "subject": "math",
+  "phys.grav.comparaison-un-seul-facteur": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu conclus sur une forme indéterminée (∞ − ∞, ∞/∞, 0 × ∞, 0/0) : elle ne donne pas la limite, transforme d'abord l'écriture",
-      "en": "You conclude from an indeterminate form: transform the expression first",
-      "ar": "تستنتج النهاية من صيغة غير محدّدة: حوّل العبارة أوّلًا"
+      "fr": "Tu compares deux attractions en ne regardant qu'un facteur : il faut considérer les masses et la distance ensemble",
+      "en": "You compare two attractions using only one factor: masses and distance must be considered together",
+      "ar": "تقارن جذبين بالنظر إلى عامل واحد: يجب اعتبار الكتلتين والمسافة معًا"
     }
   },
-  "math.lim.signe-du-denominateur-voisin": {
-    "subject": "math",
+  "phys.grav.maree-un-seul-bourrelet": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu ne regardes pas le signe du dénominateur près de x₀ : 0⁺ et 0⁻ ne donnent pas le même infini",
-      "en": "You ignore the sign of the denominator near x₀: 0⁺ and 0⁻ give different infinities",
-      "ar": "تهمل إشارة المقام بجوار x₀: 0⁺ و0⁻ لا يعطيان نفس اللانهاية"
+      "fr": "Tu places la marée haute du seul côté de la Lune : il y a deux bourrelets d'eau opposés",
+      "en": "You put high tide only on the side facing the Moon: there are two opposite bulges of water",
+      "ar": "تجعل المدّ في الجهة المقابلة للقمر فقط: يوجد انتفاخان مائيّان متقابلان"
     }
   },
-  "math.lim.termes-negligeables-gardes": {
-    "subject": "math",
+  "phys.atm.vide-aspire": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu gardes la limite d'un seul morceau, ou les termes constants, au lieu de voir ce qui compte réellement à la limite",
-      "en": "You keep a single piece or the constant terms instead of what matters at the limit",
-      "ar": "تحتفظ بجزء واحد أو بالحدود الثابتة بدل ما يحدّد النهاية"
+      "fr": "Tu crois que le vide aspire ou tire : c'est l'air, du côté où la pression est la plus forte, qui pousse",
+      "en": "You think a vacuum sucks or pulls: it is the air, on the higher-pressure side, that pushes",
+      "ar": "تظنّ أنّ الفراغ يمتصّ أو يجذب: الهواء من جهة الضغط الأكبر هو الذي يدفع"
     }
   },
-  "math.lim.valeur-et-limite-confondues": {
-    "subject": "math",
+  "phys.atm.air-appuie-vers-le-bas": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu confonds la limite en x₀ avec la valeur de f en un point : la limite regarde les x voisins de x₀",
-      "en": "You confuse the limit at x₀ with a value of f at a point",
-      "ar": "تخلط بين النهاية عند x₀ وقيمة الدالة في نقطة"
+      "fr": "Tu crois que l'air n'appuie que de haut en bas : ses forces pressantes agissent sur toute surface, perpendiculairement à elle",
+      "en": "You think air only pushes downward: its pressure forces act on every surface, at right angles to it",
+      "ar": "تظنّ أنّ الهواء يضغط من الأعلى إلى الأسفل فقط: قواه الضاغطة تؤثّر على كلّ سطح وبصفة متعامدة معه"
     }
   },
-  "math.cont.un-seul-cote-verifie": {
-    "subject": "math",
+  "phys.atm.unites-pression-confondues": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu ne vérifies qu'un seul côté : en x₀, il faut la continuité à droite et à gauche",
-      "en": "You check only one side: continuity at x₀ needs both right and left continuity",
-      "ar": "تتحقّق من جهة واحدة: الاستمرارية في x₀ تقتضي الاستمرارية على اليمين وعلى اليسار"
+      "fr": "Tu confonds les unités de pression : 1 hPa = 1 mbar = 100 Pa et 1 bar = 10⁵ Pa",
+      "en": "You mix up pressure units: 1 hPa = 1 mbar = 100 Pa and 1 bar = 10⁵ Pa",
+      "ar": "تخلط بين وحدات الضغط: ‎1 hPa = 1 mbar = 100 Pa‎ و ‎1 bar = 10⁵ Pa‎"
     }
   },
-  "math.cont.cotes-ou-morceaux-echanges": {
-    "subject": "math",
+  "phys.atm.circulation-vent-inversee": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu échanges la gauche et la droite : x < x₀ est à gauche, x > x₀ à droite, chacun avec sa formule",
-      "en": "You swap left and right: x < x₀ is the left side, x > x₀ the right side, each with its own formula",
-      "ar": "تخلط بين اليسار واليمين: x < x₀ على اليسار و x > x₀ على اليمين، ولكلّ عبارته"
+      "fr": "Tu te trompes de sens pour le vent : l'air va des hautes vers les basses pressions et, dans l'hémisphère Nord, tourne dans le sens horaire autour d'un anticyclone",
+      "en": "You get the wind direction wrong: air goes from high to low pressure and, in the Northern Hemisphere, turns clockwise around an anticyclone",
+      "ar": "تخطئ في اتّجاه الريح: يتّجه الهواء من الضغط المرتفع إلى المنخفض ويدور في نصف الكرة الشمالي مع عقارب الساعة حول المرتفع الجوّي"
     }
   },
-  "math.lim.un-seul-cote-regarde": {
-    "subject": "math",
+  "phys.atm.code-station-mal-lu": {
+    "subject": "phys",
     "labels": {
-      "fr": "Tu ne calcules qu'un seul côté : f a une limite en x₀ si la limite à gauche et la limite à droite sont égales",
-      "en": "You compute only one side: f has a limit at x₀ when the left and right limits are equal",
-      "ar": "تحسب النهاية من جهة واحدة: للدالة نهاية عند x₀ إذا تساوت النهايتان على اليمين وعلى اليسار"
+      "fr": "Tu lis le code de la station comme une pression : les centaines, les milliers et la virgule sont omis, il faut les rétablir",
+      "en": "You read the station code as the pressure itself: hundreds, thousands and the decimal point are left out and must be restored",
+      "ar": "تقرأ رمز المحطّة كأنّه قيمة الضغط: رقما المئات والآلاف والفاصلة محذوفة ويجب إرجاعها"
+    }
+  },
+  "phys.atm.fronts-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds front froid et front chaud : triangles et averses brèves pour le froid, demi-cercles et pluie continue pour le chaud",
+      "en": "You confuse cold and warm fronts: triangles and short heavy showers for cold, half-circles and steady rain for warm",
+      "ar": "تخلط بين الجبهة الباردة والساخنة: مثلّثات وزخّات قويّة للباردة، وأنصاف دوائر ومطر متواصل للساخنة"
     }
   }
 }

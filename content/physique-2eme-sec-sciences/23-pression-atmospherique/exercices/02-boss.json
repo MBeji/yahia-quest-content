@@ -1,0 +1,104 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le pilote et le météorologue",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un altimètre réglé le matin indique 0 m sur un terrain au niveau de la mer. L’après-midi, au même endroit, la pression a baissé de 10 hPa. Qu’indique-t-il, sachant que près du sol la pression baisse d’environ 1 hPa tous les 10 m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 m, puisqu’il n’a pas bougé"
+        },
+        {
+          "id": "b",
+          "text": "Environ −100 m"
+        },
+        {
+          "id": "c",
+          "text": "Environ 10 m"
+        },
+        {
+          "id": "d",
+          "text": "Environ 100 m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L’altimètre ne mesure que la pression : il traduit une baisse de 10 hPa par une montée de 10 × 10 = 100 m, alors que l’appareil n’a pas bougé. Le pilote doit le régler avant de s’y fier.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un avion vole là où la pression extérieure vaut 240 hPa. Un hublot plan de 800 cm² subit, de la part de l’air des deux côtés, une résultante de 4 240 N dirigée vers l’extérieur. Quelle est la pression dans la cabine, en hPa ?",
+      "answerKey": {
+        "value": 770,
+        "tolerance": 3,
+        "unit": "hPa"
+      },
+      "explanation": "La différence de pression vaut 4 240 / 0,0800 = 53 000 Pa = 530 hPa, et la cabine est à la plus forte pression : 240 + 530 = 770 hPa.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un baromètre à mercure indique 750 mm. Au même endroit, un tube de Torricelli rempli d’un autre liquide montre une colonne de 8,50 m. Quelle est la masse volumique de ce liquide, en kg·m⁻³ ? (mercure : ρ = 13,6·10³ kg·m⁻³ ; les deux pressions au sommet sont nulles)",
+      "answerKey": {
+        "value": 1200,
+        "tolerance": 10,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "La même p_atm soutient les deux colonnes : ρ·‖g⃗‖·8,50 = 13 600 × ‖g⃗‖ × 0,750. Donc ρ = 13 600 × 0,750 / 8,50 = 1200 kg·m⁻³.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un peu d’air est resté au sommet d’un baromètre à mercure : il indique 700 mm alors que la pression atmosphérique correspond à 760 mm. Quelle est la pression de cet air, en hPa ? (ρ = 13,6·10³ kg·m⁻³ ; ‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 1,
+        "unit": "hPa"
+      },
+      "explanation": "p_A − p_B = ρ·‖g⃗‖·H, avec ici p_B non nulle. p_B = ρ·‖g⃗‖·(0,760 − 0,700) = 13 600 × 9,8 × 0,060 ≈ 8,0·10³ Pa, soit 80 hPa.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans l’hémisphère Sud, les images montrent l’air tournant ainsi autour d’un centre C (nord en haut). Qu’est-ce que C, et quel temps faut-il en attendre ?\n<svg viewBox=\"0 0 340 190\"><title>Sens de rotation de l’air autour d’un centre C</title><circle cx=\"170\" cy=\"100\" r=\"30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\"/><circle cx=\"170\" cy=\"100\" r=\"55\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\"/><circle cx=\"170\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\"/><circle cx=\"170\" cy=\"100\" r=\"4\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"0\"/><text x=\"170\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><path d=\"M203.5 42 L206 43.5 L208.4 45.1 L210.8 46.8 L213.1 48.7 L215.3 50.6 L217.4 52.6 L219.4 54.7 L221.3 56.9 L223.2 59.2 L224.9 61.6 L226.5 64 L228 66.5 L229.4 69.1 L230.7 71.7 L231.9 74.4 L233 77.1 L233.9 79.9 L234.7 82.7 L235.4 85.5 L236 88.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M236 88.4 L230.1 80.4 L237.9 78.7 Z\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"0.5\"/><path d=\"M228 133.5 L226.5 136 L224.9 138.4 L223.2 140.8 L221.3 143.1 L219.4 145.3 L217.4 147.4 L215.3 149.4 L213.1 151.3 L210.8 153.2 L208.4 154.9 L206 156.5 L203.5 158 L200.9 159.4 L198.3 160.7 L195.6 161.9 L192.9 163 L190.1 163.9 L187.3 164.7 L184.5 165.4 L181.6 166\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M181.6 166 L189.6 160.1 L191.3 167.9 Z\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"0.5\"/><path d=\"M136.5 158 L134 156.5 L131.6 154.9 L129.2 153.2 L126.9 151.3 L124.7 149.4 L122.6 147.4 L120.6 145.3 L118.7 143.1 L116.8 140.8 L115.1 138.4 L113.5 136 L112 133.5 L110.6 130.9 L109.3 128.3 L108.1 125.6 L107 122.9 L106.1 120.1 L105.3 117.3 L104.6 114.5 L104 111.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M104 111.6 L109.9 119.6 L102.1 121.3 Z\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"0.5\"/><path d=\"M112 66.5 L113.5 64 L115.1 61.6 L116.8 59.2 L118.7 56.9 L120.6 54.7 L122.6 52.6 L124.7 50.6 L126.9 48.7 L129.2 46.8 L131.6 45.1 L134 43.5 L136.5 42 L139.1 40.6 L141.7 39.3 L144.4 38.1 L147.1 37 L149.9 36.1 L152.7 35.3 L155.5 34.6 L158.4 34\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M158.4 34 L150.4 39.9 L148.7 32.1 Z\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"0.5\"/><path d=\"M310 55 L310 28\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\"/><path d=\"M310 22 L314 31 L306 31 Z\" fill=\"#64748b\" stroke=\"#64748b\" stroke-width=\"0.5\"/><text x=\"310\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un anticyclone : beau temps probable",
+          "misconceptionTag": "phys.atm.circulation-vent-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Une dépression : temps gris et pluie probables"
+        },
+        {
+          "id": "c",
+          "text": "Un anticyclone : temps gris et pluie probables",
+          "misconceptionTag": "phys.atm.circulation-vent-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Une dépression : beau temps probable"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L’air tourne dans le sens des aiguilles d’une montre. Dans l’hémisphère Sud, les sens sont inversés par rapport au Nord : ce sens entoure une dépression, qui apporte en général un temps gris et pluvieux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici une station. Si la pression continue de baisser au même rythme, dans combien d’heures atteindra-t-elle 989,5 hPa ?\n<svg viewBox=\"0 0 340 135\"><title>Station météorologique à décoder</title><path d=\"M174.4 72.8 L185.7 41.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"85\" r=\"13\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"140\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">+4</text><text x=\"210\" y=\"71\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">967</text><text x=\"206\" y=\"93\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−18</text><text x=\"170\" y=\"119\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">+3</text></svg>",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.1,
+        "unit": "h"
+      },
+      "explanation": "Le code 967 signifie 996,7 hPa. La variation −18 signifie une baisse de 1,8 hPa en 3 h, soit 0,6 hPa par heure. Il reste 996,7 − 989,5 = 7,2 hPa, atteints en 7,2 / 0,6 = 12 h.",
+      "difficulty": 3
+    }
+  ]
+}
