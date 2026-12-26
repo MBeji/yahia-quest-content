@@ -1,0 +1,161 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien des registres",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quelle est l'écriture en base huit de (3B7)ˢᵉⁱᶻᵉ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1667"
+        },
+        {
+          "id": "b",
+          "text": "7331",
+          "misconceptionTag": "math.base.groupement-par-la-gauche"
+        },
+        {
+          "id": "c",
+          "text": "3137"
+        },
+        {
+          "id": "d",
+          "text": "7661"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On éclate en blocs de quatre : 0011 1011 0111, puis on regroupe par trois depuis la droite : 1 · 110 · 110 · 111, soit 1667. 7331 groupe depuis la gauche (111 · 011 · 011 · 1) ; 3137 convertit chaque chiffre hexadécimal séparément (3, 13 → 13, 7) ; 7661 lit les blocs à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Effectuer en base seize l'addition suivante.\n(4C9)ˢᵉⁱᶻᵉ + (2A8)ˢᵉⁱᶻᵉ",
+      "options": [
+        {
+          "id": "a",
+          "text": "837",
+          "misconceptionTag": "math.base.retenue-en-base-dix"
+        },
+        {
+          "id": "b",
+          "text": "771"
+        },
+        {
+          "id": "c",
+          "text": "671"
+        },
+        {
+          "id": "d",
+          "text": "661"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Unités : 9 + 8 = 17 = 16 + 1, on pose 1 et on retient 1. Puis C + A + 1 = 12 + 10 + 1 = 23 = 16 + 7, on pose 7 et on retient 1. Enfin 4 + 2 + 1 = 7 : (771)ˢᵉⁱᶻᵉ, soit 1225 + 680 = 1905. 837 retient dès dix ; 671 perd la seconde retenue ; 661 les perd toutes les deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ce programme Pascal est exécuté avec q := 200.\ni := 0;\nrepeat i := i + 1; T[i] := q mod 8; q := q div 8; until q = 0;\nfor k := 1 to i do write(T[k]);\nT est un tableau d'entiers. Qu'affiche-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "310"
+        },
+        {
+          "id": "b",
+          "text": "031"
+        },
+        {
+          "id": "c",
+          "text": "013"
+        },
+        {
+          "id": "d",
+          "text": "130"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "T[1] = 200 mod 8 = 0, puis q = 25 ; T[2] = 1, puis q = 3 ; T[3] = 3, puis q = 0. La boucle finale écrit T[1], T[2], T[3], dans l'ordre du calcul : 013. L'écriture en base huit de 200 est bien 310, mais il faudrait écrire de k = i jusqu'à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose n = (10111010)ᵈᵉᵘˣ. Quelle est l'écriture en base seize du nombre 2n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BA0",
+          "misconceptionTag": "math.base.groupement-par-la-gauche"
+        },
+        {
+          "id": "b",
+          "text": "174"
+        },
+        {
+          "id": "c",
+          "text": "564"
+        },
+        {
+          "id": "d",
+          "text": "BA"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Doubler un nombre écrit en base deux, c'est ajouter un 0 à droite : 2n = (101110100)ᵈᵉᵘˣ. Par blocs de quatre depuis la droite : 1 · 0111 · 0100, soit (174)ˢᵉⁱᶻᵉ (372 en base dix). BA0 groupe depuis la gauche, 564 est l'écriture de 2n en base huit et BA est l'écriture de n.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Jeu des cartes : la carte numéro k contient les entiers de 1 à 63 dont le k-ième chiffre binaire, compté à partir de la droite, vaut 1. Le nombre choisi figure sur les cartes 2, 4 et 5, et sur aucune autre. Quel est ce nombre ?",
+      "answerKey": {
+        "value": 26
+      },
+      "explanation": "Il a un 1 aux rangs 2, 4 et 5, et 0 ailleurs : (11010)ᵈᵉᵘˣ. Sa valeur est 2¹ + 2³ + 2⁴ = 2 + 8 + 16 = 26. La carte numéro k correspond à la puissance 2ᵏ⁻¹, pas à 2ᵏ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base a, l'écriture (304)ᵃ désigne le nombre qui vaut 151 en base dix. Que vaut a ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "3a² + 0×a + 4 = 151, donc 3a² = 147 et a² = 49 : a = 7. La base 7 convient, car elle est plus grande que les chiffres 3, 0 et 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Effectuer en base huit la multiplication suivante.\n(46)ʰᵘⁱᵗ × (35)ʰᵘⁱᵗ",
+      "options": [
+        {
+          "id": "a",
+          "text": "1102"
+        },
+        {
+          "id": "b",
+          "text": "1610",
+          "misconceptionTag": "math.base.retenue-en-base-dix"
+        },
+        {
+          "id": "c",
+          "text": "460"
+        },
+        {
+          "id": "d",
+          "text": "2116"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "46 × 5 = (276)ʰᵘⁱᵗ et 46 × 3 = (162)ʰᵘⁱᵗ, cette seconde ligne étant décalée d'un rang : 276 + 1620 = (2116)ʰᵘⁱᵗ, soit 38 × 29 = 1102. L'écriture 1102 est le produit en base dix, 1610 pose tout comme en base dix, et 460 additionne les deux lignes sans décalage.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une base a vérifie l'égalité suivante.\n(13)ᵃ × (24)ᵃ = (334)ᵃ\nDéterminer a.",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "(a + 3)(2a + 4) = 3a² + 3a + 4, soit 2a² + 10a + 12 = 3a² + 3a + 4, donc a² − 7a − 8 = 0 : a = 8 ou a = −1. La base est 8. Contrôle : 11 × 20 = 220 = (334)ʰᵘⁱᵗ.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -40,3 +40,6 @@ Rapport (≤ 20 lignes) : fichiers, nombre de questions, taux de clé la plus lo
 - Une explication qui attribue à un distracteur une erreur qui n'est pas la sienne : refaire l'erreur et vérifier qu'elle donne bien ce texte.
 - Une hypothèse implicite dans un problème (règle du jeu, tirage, domaine) : l'écrire dans l'énoncé.
 - Une étiquette de figure coupée par le bord : garder une marge dans le viewBox et regarder le rendu.
+- Une règle classée ⛔ dans la fiche qui revient dans le résumé, ou un mot absent du manuel (« hérédité », « initialisation ») dans une explication.
+- Une clé dont chaque distracteur ne change qu'un seul élément : elle se retrouve par comparaison des options, sans calcul.
+- Un quasi-doublon d'une question d'un voisin publié (même tâche, autres nombres).

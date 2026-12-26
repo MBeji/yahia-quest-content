@@ -1,0 +1,130 @@
+{
+  "title": "Test de compréhension ⭐ : Systèmes de numération",
+  "questions": [
+    {
+      "prompt": "Laquelle de ces écritures est possible en base cinq ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "205"
+        },
+        {
+          "id": "b",
+          "text": "351"
+        },
+        {
+          "id": "c",
+          "text": "142"
+        },
+        {
+          "id": "d",
+          "text": "460"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En base cinq, les seuls chiffres sont 0, 1, 2, 3 et 4 : seule l'écriture 142 les respecte. 205 et 351 contiennent le chiffre 5, qui est la base elle-même et s'écrit (10) en base cinq ; 460 contient un 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le développement de (3051)ʰᵘⁱᵗ suivant les puissances de 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3×8³ + 0×8² + 5×8 + 1"
+        },
+        {
+          "id": "b",
+          "text": "3×8⁴ + 0×8³ + 5×8² + 1×8",
+          "misconceptionTag": "math.base.puissance-decalee"
+        },
+        {
+          "id": "c",
+          "text": "1×8³ + 5×8² + 0×8 + 3"
+        },
+        {
+          "id": "d",
+          "text": "3×10³ + 0×10² + 5×10 + 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le chiffre de droite est multiplié par 8⁰ = 1, puis on monte d'une puissance à chaque rang : 3×8³ + 0×8² + 5×8 + 1. Partir de 8⁴ décale toutes les puissances ; 1×8³ + … lit les chiffres à l'envers ; les puissances de 10 traitent l'écriture comme un nombre décimal.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Après des divisions successives par a, comment obtient-on les chiffres qui suivent le dernier quotient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les restes, du premier obtenu au dernier",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "Les restes, du dernier obtenu au premier"
+        },
+        {
+          "id": "c",
+          "text": "Les quotients, du dernier obtenu au premier"
+        },
+        {
+          "id": "d",
+          "text": "Les restes, rangés du plus grand au plus petit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le premier reste est le chiffre des unités, le plus à droite. On écrit donc le dernier quotient, puis les restes en remontant, du dernier obtenu au premier. Les lire dans l'ordre du calcul renverse le nombre ; les quotients intermédiaires ne sont pas des chiffres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour passer directement de la base deux à la base seize, comment découpe-t-on l'écriture binaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En blocs de quatre, à partir de la gauche",
+          "misconceptionTag": "math.base.groupement-par-la-gauche"
+        },
+        {
+          "id": "b",
+          "text": "En blocs de trois, à partir de la droite"
+        },
+        {
+          "id": "c",
+          "text": "En blocs de trois, à partir de la gauche",
+          "misconceptionTag": "math.base.groupement-par-la-gauche"
+        },
+        {
+          "id": "d",
+          "text": "En blocs de quatre, à partir de la droite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "16 = 2⁴ : un chiffre hexadécimal remplace quatre chiffres binaires, et les blocs se forment depuis les unités, donc depuis la droite. Les blocs de trois servent à la base huit (8 = 2³).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En base deux, que vaut la somme 1 + 1 + 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "misconceptionTag": "math.base.retenue-en-base-dix"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "111"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La somme vaut trois, soit 2 + 1 = (11)ᵈᵉᵘˣ : on pose 1 et on retient 1. Le chiffre 3 n'existe pas en base deux ; 10 est la somme 1 + 1 seulement ; 111 recopie les trois termes au lieu de les additionner.",
+      "difficulty": 2
+    }
+  ]
+}

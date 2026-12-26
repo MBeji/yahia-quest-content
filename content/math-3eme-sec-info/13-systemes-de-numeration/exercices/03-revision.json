@@ -1,0 +1,199 @@
+{
+  "title": "⭐⭐ Révision : Bits, octets et puissances",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Lesquelles de ces écritures désignent le nombre qui vaut 30 en base dix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(11110)ᵈᵉᵘˣ"
+        },
+        {
+          "id": "b",
+          "text": "(30)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "c",
+          "text": "(36)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "d",
+          "text": "(1111)ᵈᵉᵘˣ"
+        },
+        {
+          "id": "e",
+          "text": "(1E)ˢᵉⁱᶻᵉ"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "(11110)ᵈᵉᵘˣ = 16 + 8 + 4 + 2 = 30 ; (36)ʰᵘⁱᵗ = 3×8 + 6 = 30 ; (1E)ˢᵉⁱᶻᵉ = 16 + 14 = 30. En revanche (30)ʰᵘⁱᵗ = 24 et (1111)ᵈᵉᵘˣ = 15.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut écrire 200 en base huit. Quelle somme de puissances de 8 doit-on former pour cela ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2×8² + 8×8 + 8",
+          "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
+        },
+        {
+          "id": "b",
+          "text": "3×8² + 1×8 + 0"
+        },
+        {
+          "id": "c",
+          "text": "3×8³ + 1×8² + 0×8",
+          "misconceptionTag": "math.base.puissance-decalee"
+        },
+        {
+          "id": "d",
+          "text": "0×8² + 1×8 + 3",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "200 = 8×25 + 0, puis 25 = 8×3 + 1, et 3 < 8 : 200 = 3×8² + 1×8 + 0. La somme 2×8² + 8×8 + 8 vaut bien 200, mais ses coefficients 8 ne sont pas strictement plus petits que 8. 3×8³ + … décale les puissances et 0×8² + 1×8 + 3 range les restes à l'envers.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la valeur en base dix de (B2)ˢᵉⁱᶻᵉ ?",
+      "answerKey": {
+        "value": 178
+      },
+      "explanation": "B vaut 11 : (B2)ˢᵉⁱᶻᵉ = 11×16 + 2 = 176 + 2 = 178.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est l'écriture en base seize de (2535)ʰᵘⁱᵗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB5",
+          "misconceptionTag": "math.base.groupement-par-la-gauche"
+        },
+        {
+          "id": "b",
+          "text": "D55"
+        },
+        {
+          "id": "c",
+          "text": "55D"
+        },
+        {
+          "id": "d",
+          "text": "5D5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On éclate chaque chiffre sur trois bits : 010 101 011 101. Par blocs de quatre depuis la droite : 101 · 0101 · 1101, soit 5, 5 et D : (55D)ˢᵉⁱᶻᵉ. AB5 groupe 10101011101 depuis la gauche ; D55 range les blocs à l'envers ; 5D5 intervertit les deux derniers blocs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec a > 3, quelle est l'écriture en base a du nombre 3a² + 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "320"
+        },
+        {
+          "id": "b",
+          "text": "032"
+        },
+        {
+          "id": "c",
+          "text": "3002"
+        },
+        {
+          "id": "d",
+          "text": "302"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "3a² + 2 = 3×a² + 0×a + 2 : les chiffres sont 3, 0 et 2, soit (302)ᵃ. L'écriture 320 vaut 3a² + 2a, 032 vaut 3a + 2 et 3002 vaut 3a³ + 2. Le terme en a, absent, garde sa place avec un 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le code ASCII du caractère 'R' est 82. Quelle est son écriture en base deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1010010"
+        },
+        {
+          "id": "b",
+          "text": "0100101",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "10000010"
+        },
+        {
+          "id": "d",
+          "text": "1010100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "82 = 64 + 16 + 2, soit (1010010)ᵈᵉᵘˣ, sept chiffres. 0100101 lit les restes dans l'ordre des divisions ; 10000010 convertit les chiffres 8 et 2 comme de l'hexadécimal ; 1010100 vaut 84.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un octet est un paquet de huit bits. Associer chaque octet à son écriture hexadécimale.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "10110100"
+        },
+        {
+          "id": "l2",
+          "text": "01001011"
+        },
+        {
+          "id": "l3",
+          "text": "11010010"
+        },
+        {
+          "id": "l4",
+          "text": "00101101"
+        },
+        {
+          "id": "r1",
+          "text": "D2"
+        },
+        {
+          "id": "r2",
+          "text": "2D"
+        },
+        {
+          "id": "r3",
+          "text": "B4"
+        },
+        {
+          "id": "r4",
+          "text": "4B"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Chaque moitié de quatre bits donne un chiffre : 1011 0100 → B4 ; 0100 1011 → 4B ; 1101 0010 → D2 ; 0010 1101 → 2D. L'ordre des deux moitiés compte : B4 et 4B sont deux octets différents.",
+      "difficulty": 2
+    }
+  ]
+}
