@@ -8,82 +8,49 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une distillerie vend de l'eau florale. En avril, elle en a vendu 1 200 bouteilles, toutes au même prix, pour un chiffre d'affaires HT de 5 400 D. Quel est le prix unitaire HT, en D ?",
+      "prompt": "Une distillerie vend de l'eau florale au même prix en avril et en mai. Elle en a écoulé 700 bouteilles en avril et 500 en mai, pour un chiffre d'affaires HT de 5 400 D sur les deux mois. Quel est le prix unitaire HT, en D ?",
       "answerKey": {
         "value": 4.5,
         "unit": "D"
       },
-      "explanation": "Prix unitaire = chiffre d'affaires ÷ quantité = 5 400 ÷ 1 200 = 4,500 D.",
+      "explanation": "Quantité des deux mois : 700 + 500 = 1 200 bouteilles. Prix unitaire = 5 400 ÷ 1 200 = 4,500 D.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Une lampe est affichée 47,200 D TTC. Le taux de TVA est de 18 %. Quel est le montant de la TVA comprise dans ce prix, en D ?",
+      "prompt": "Un magasin a vendu 150 lampes dans le mois, chacune affichée 47,200 D TTC. Le taux de TVA est de 18 %. Quel est son chiffre d'affaires HT du mois sur ces lampes, en D ?",
       "answerKey": {
-        "value": 7.2,
+        "value": 6000,
         "unit": "D"
       },
-      "explanation": "Prix HT = 47,200 ÷ 1,18 = 40 D. TVA = 47,200 − 40 = 7,200 D. La TVA porte sur le prix HT, pas sur le prix affiché.",
+      "explanation": "Prix HT d'une lampe : 47,200 ÷ 1,18 = 40 D. Chiffre d'affaires HT : 150 × 40 = 6 000 D.",
       "difficulty": 1
     },
     {
-      "type": "matching",
-      "prompt": "Une fabrique de glaces prépare ses prix. Associe chaque information à l'élément qu'elle concerne.",
+      "prompt": "Une fabrique de glaces choisit le prix HT d'un pot qui lui revient à 0,600 D. Les marques voisines vendent entre 1,800 et 2,200 D. Les enfants du quartier n'achètent pas au-delà de 2 D. Quel prix respecte ces trois informations ?",
       "options": [
         {
-          "id": "l1",
-          "text": "Le lait et le sucre reviennent à 0,600 D par pot"
+          "id": "a",
+          "text": "0,500 D, pour vendre plus que les voisines",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
         },
         {
-          "id": "l2",
-          "text": "Les enfants du quartier refusent de payer plus de 2 D"
+          "id": "b",
+          "text": "2,100 D, comme certaines marques voisines",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
         },
         {
-          "id": "l3",
-          "text": "La marque d'en face vend son pot 1,800 D"
+          "id": "c",
+          "text": "1,900 D, proche des marques voisines"
         },
         {
-          "id": "l4",
-          "text": "Les salaires stagnent dans tout le pays et les achats ralentissent"
-        },
-        {
-          "id": "r1",
-          "text": "Les concurrents"
-        },
-        {
-          "id": "r2",
-          "text": "La conjoncture"
-        },
-        {
-          "id": "r3",
-          "text": "Le coût de revient"
-        },
-        {
-          "id": "r4",
-          "text": "Les consommateurs"
+          "id": "d",
+          "text": "2,400 D, pour gagner plus sur chaque pot",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
         }
       ],
-      "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r2"
-          ]
-        ]
-      },
-      "explanation": "La dépense en lait et en sucre entre dans le coût de revient. La limite de paiement vient des consommateurs. Le pot d'en face est la concurrence. La situation des salaires et des achats du pays est la conjoncture.",
+      "correctOption": "c",
+      "explanation": "1,900 D dépasse le coût de 0,600 D, reste sous la limite de 2 D et se situe parmi les prix voisins. 0,500 D vend à perte ; 2,100 et 2,400 D dépassent ce que les enfants paient.",
       "difficulty": 1
     },
     {
