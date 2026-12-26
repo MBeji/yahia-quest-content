@@ -85,3 +85,79 @@
 - G06 (p. 72-80 vues, carte p. 72 et docs 4-5 agrandis) : tableaux, étiquettes du doc 3, définitions et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalie du doc 3 confirmée : cinq barres (Nobel, R-D, PIB, exportations, population) ne suivent pas leur étiquette ; se fier aux étiquettes.
 - G06 docs 4, 5, 7, 8, 10, 12, 14 (et son encadré), 16 : idées résumées → texte intégral. Carte : liste des NPI précisée (Thaïlande colorée en IDH moyen). 3 titres rétablis. Synthèse : trois causalités (États-Unis, Japon, pétrole) ramenées à ce que dit le manuel. Anomalies 9 et 10 complétées.
 - GM1 (p. 81-85 vues) : méthode, durées (30 / 60 / 10 min), définitions et tableaux conformes. Deux phrases d'introduction oubliées et trois titres rétablis ; une remarque de notre cru retirée (« et » de comparaison / de relation).
+
+## Relecture R-7 géographie, États-Unis (p. 86-87, G07 à G12) — tout à l'image (170 dpi, agrandi si besoin)
+- P. 86-87 (dans G07) : textes et tableaux des horaires conformes.
+- G07 (p. 88-103 vues) : tableaux et graphiques (docs 1, 2, 4-8, 10, 11, 13, 15, 18, 19, 21, 25), cartes p. 90, 94, 96 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G07 docs 14, 17, 26 : idées résumées → texte intégral ; [sic] injustifié sur « المنتفعون » (doc 26) retiré.
+- G07 doc 20 : trois villes « مستفيدة من التحويل » oubliées ajoutées. النصّ : cause des quotas textiles de 2005 (p. 101), but des maquiladoras (p. 101), « الصناعات المتطوّرة » (p. 101) ajoutés ; « تبدو ... مناقضة » (p. 103) rétabli.
+- G07 Synthèse : « externalisation » → mots du manuel ; quotas de 2005 et mutation des ceintures rattachés à leurs causes exactes ; confusions doc 13 / doc 15 et 13.5 % / 21,8 % ajoutées. Anomalies : riz ; graphies.
+- G08 (p. 104-113 vues) : tableaux, graphique, cartes et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G08 docs 6, 7, 12, 13 : idées résumées → texte intégral. Carte p. 109 : stations de surveillance ajoutées. النصّ : liens oubliés ajoutés (dollar et compétitivité des autres économies, bourses, diffusion auprès des élites, buts des axes 1 et 2, p. 111-113).
+- G08 Synthèse : contresens corrigé (l'affaiblissement de l'ONU est une cause de la contestation, non son effet, p. 113) ; « unilatéralisme » n'est pas la cause donnée ; chaîne des importations alignée sur p. 110. Anomalies 12 et 13 ajoutées, 2 complétée.
+- G09 (p. 114-123 vues) : courbe, histogramme, diagramme, tableaux (docs 1-6, 8, 13-16, 18), encadrés, carte p. 118 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G09 docs 7, 9, 11 : idées résumées → texte intégral (« البراغمائيّة » [sic]).
+- G09 p. 122 : « نسبة التحرّكيّة المجاليّة » dite sans définition → définition du glossaire (GL n° 73). Phrase d'introduction du I-2 ajoutée. Anomalie 3 complétée (28 millions 1950-2005 / doc 2), 11 complétée, 12 (coquilles) ajoutée ; Synthèse conforme, une confusion ajoutée (PIB par habitant / revenu).
+- G10 (p. 124-133 vues) : tableaux (docs 8, 10, 16, 17), graphiques (docs 6, 7, 15, 18), schéma du doc 12, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G10 docs 1, 2, 3, 4, 5, 9, 11, 13, 14 : idées résumées → texte intégral.
+- G10 p. 131 : [sic] injustifié sur « أواسط الثمانينات » retiré (les 1978 du doc 5 ne concernent que l'aérien).
+- G10 Synthèse : le déficit et la dette viennent du soutien de l'État dans son ensemble, non des seules aides agricoles ; complexe militaro-industriel issu des politiques étrangère et de défense, renforcé depuis la guerre froide ; flexibilité → croissance ; « droit à l'échec » (terme étranger au manuel) retiré ; remarque sur l'Éco-gestion (ajout) retirée.
+- G10 anomalies 11 (docs 15-17 / texte) et 12 (coquilles) ajoutées, 7 complétée ; deux phrases d'introduction oubliées ajoutées (III-1, III-2-أ).
+- G11 (p. 134-142 vues) : tableaux (docs 7, 8, 11), graphique (doc 4), cartes (docs 2, 3, 6, 9, 10, 14 : chaque date et chaque ville) et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G11 docs 1, 5, 12, 13 : idées résumées → texte intégral (répétition imprimée du doc 12 signalée).
+- G11 doc 14 : troisième flèche de migration interne : vers le Sud-Est, non « la Floride ».
+- G11 Synthèse : « dépendance énergétique » (terme étranger) → recours à l'importation ; ONU à New York (non dite ici) → formule du manuel ; lien climat → fleuves ajouté.
+- G11 anomalie 1 complétée, 12 et 13 ajoutées.
+- G12 (p. 143-150 vues) : cartes (docs 1, 2, 13 : villes, classes de taille et de croissance), graphiques (docs 3, 4), tableau (doc 10), schéma (doc 11), définitions, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G12 docs 5, 7, 8, 9, 12 : idées résumées → texte intégral.
+- G12 Synthèse : « universités ⇒ innovation ⇒ reconversion » (causalité non établie) → les industries de remplacement font sortir de la crise ; les universités portent l'innovation. Chicago retirée des exclusions (absente des docs de la leçon).
+- G12 anomalies : 4 complétée (Yale aussi mal située), 13 complétée (« الاقتصاي », trois aéroports de New York).
+
+## Relecture R-7 géographie, Union européenne (p. 151, G13 à G18, GM2) — tout à l'image (170 dpi, agrandi si besoin)
+- P. 151 (dans G13) : introduction de l'axe et tableau des horaires conformes.
+- G13 (p. 152-163 vues) : tous les tableaux et graphiques (docs 1, 3-5, 7-11, 15-17), cartes p. 156 et 158, encadré PAC et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G13 docs 2, 12, 13, 18 : idées résumées → texte intégral ; doc 19 : cultures méditerranéennes du Portugal reformulées d'après la carte.
+- G13 Synthèse : « fin des quotas ⇒ recul du textile » → concurrence après la fin des quotas (p. 161) ; « PAC ⇒ rendements » → une dizaine d'années après son lancement (p. 163) ; causes de l'essor des services complétées (p. 160). Anomalie 9 ajoutée, 8 complétée.
+- G14 (p. 164-172 vues) : tous les tableaux et graphiques (docs 1-11, 14, 15), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues confirmées à l'image et recalculées : doc 14 (4,21 % sous l'UE, 1,73 % sous les États-Unis : colonnes très probablement inversées), doc 11 (parts incompatibles avec les valeurs).
+- G14 docs 12, 13 : idées résumées → texte intégral ; titre I-2-ج abrégé → complet (« في العالم »).
+- G14 Synthèse : le déficit commercial a trois causes (énergie, haute technologie, agriculture, p. 170), non la seule énergie ; « politologue » (qualité non imprimée) retiré. Anomalie 10 ajoutée (doc 9 : l'Amérique, non les États-Unis).
+- G15 (p. 173-183 vues) : traités et dates (doc 2), cartes des élargissements (p. 174) et de l'euro (p. 179) pays par pays, schémas (docs 5, 8), tableaux (docs 6, 9, 10, 13), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues (16 pays / « plus de la moitié » hors zone, refus de 2004, 336 / 343,8 milliards) confirmées.
+- G15 docs 1, 3, 7, 11, 12, 16, 17 : idées résumées → texte intégral.
+- G15 Synthèse : retard de la politique étrangère : cause première = primauté de l'économie (p. 183), oubliée → ajoutée ; anomalies 10 et 11 complétées.
+- G16 (p. 184-194 vues, carte p. 185 agrandie pays par pays) : tableaux et graphiques (docs 1-3, 5, 7-10, 12, 15-17, 19), carte de l'Airbus, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G16 docs 11, 13, 14, 18 : idées résumées → texte intégral.
+- G16 Synthèse : contresens « politiques nationales ⇒ immigration clandestine » → c'est le traitement du dossier qui se complique (p. 192). Anomalies 11 complétée, 12 et 13 ajoutées (221,8 millions « في سن الشغل » douteux, à ne pas interroger).
+- G16 : anomalies 14 à 16 ajoutées (PME et population active, « الصناعية », hausse de la R&D).
+- G17 (p. 195-206 toutes vues) : tableaux, cartes, encadrés, plan et chiffres du النصّ التأليفي conformes. Doc 4 : anomalie CONFIRMÉE à l'image (lignes nucléaire et renouvelables très probablement interverties ; quatre totaux = 100).
+- G17 docs 7, 13, 18, 19, 20 : idées résumées → texte intégral.
+- G17 : anomalie 1 complétée (Madrid : doc 19 « وطنية » contre « européenne » texte et carte ; la fiche la donnait pour concordante), 14 ajoutée ; Synthèse : centralisation parisienne = thèse du doc 20 ; « أطراف مشلولة » → « مهدّدة بالشلل ».
+- Glossaire p. 313-317 vu à l'image : toutes les définitions citées dans G13 à G18 conformes.
+- G18 (p. 207-217 toutes vues, première seconde passe) : plan, cartes, tableaux (docs 5, 8, 9, 18), schémas, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G18 docs 7, 10, 11, 12, 13, 15, 16 : idées résumées → texte intégral ; doc 6 : deux zones en crise oubliées ajoutées.
+- G18 Synthèse : cause et conséquence inversées (« accumulation ⇒ grandes découvertes ») → l'accumulation RÉSULTE des découvertes et du commerce triangulaire (p. 216) ; « capitalisme financier » (étranger au manuel) retiré ; le rôle de centre mondial vient de l'expansion coloniale. Anomalies 12 et 13 ajoutées.
+- GM2 (p. 218-227 toutes vues, première seconde passe) : typologie, consignes de méthode, tableaux, carte et données des cinq documents, texte du doc 5 et التعليمات conformes. Les DEUX formules imprimées fausses confirmées (ضارب التغيّر p. 221 ; croissance annuelle p. 220).
+- GM2 : la formule de croissance annuelle n'était pas recopiée telle qu'imprimée → « 1- (ن√…) X 100 [sic] » avec la formule cohérente à côté ; anomalies 10 et 11 ajoutées (deux définitions de la dépendance ; p. 219).
+## Relecture R-7 géographie, Brésil et Sahel (p. 228-229, 269, G19 à G23, GM3, GL) — tout à l'image (150 dpi, agrandi si besoin)
+- P. 228-229 (dans G19) : introductions et horaires conformes.
+- G19 (p. 230-240 toutes vues) : tableaux (docs 1, 5, 9, 11-13), graphiques (docs 14, 15), carte p. 231, encadré, définition, plan et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G19 docs 3, 4, 6, 10, 16 : idées résumées → texte intégral. Doc 8 : l'élevage bovin en grandes exploitations est aussi dans la zone d'élevage extensif, non dans la seule zone forestière.
+- G19 Synthèse : « hausse des prix ⇒ recul des manufacturés » → le manuel dit « تزامن » ; baisse des droits ⇒ hausse des importations (non « des échanges ») ; « crise de 1930 ⇒ » → « après ». Anomalies 14 à 16 ajoutées (stagnation du vivrier contredite par le doc 9).
+- G20 (p. 241-254 toutes vues, première seconde passe) : tableaux (docs 5-8, 14, 21, 23, 24 ; totaux du doc 23 recalculés), cartes (docs 9-12, 15, 16, 20), encadrés, définitions, plan et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G20 docs 1, 2, 3, 4, 17, 18, 22, 25 : idées résumées → texte intégral.
+- G20 Synthèse : faillites et chômage attribués aux privatisations → à la politique d'ouverture (p. 252) ; « baisse des exportations » → « répercussions » (doc 1) ; passage au 2ᵉ modèle : causalité non établie par le manuel ; besoins financiers nés de la maîtrise de l'espace, non de l'immensité seule. Anomalies 15 à 17 ajoutées (Brasília financée par l'emprunt / modèle sans capitaux étrangers).
+- G21 (p. 255-268 toutes vues, première seconde passe) : tableaux et graphiques (docs 1-3, 5, 7, 12 ; totaux recalculés), carte du doc 16, schémas (docs 17, 19), définitions, plan et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G21 docs 4, 6, 8, 11, 13, 15, 18 : idées résumées → texte intégral (sc. oubliées : le second chef militaire libre, doc 8 ; le bois avant le soja, doc 15).
+- G21 doc 17 : flux de devises incomplets → aussi étranger ⇒ Sud-Est et Sud-Est ⇒ étranger ; barrières douanières ouvertes sur la façade active.
+- G21 Synthèse : cause première de la pauvreté (répartition de la richesse) oubliée → ajoutée ; émeutes ⇒ recours à la FAO ; « ville duale » (étranger au manuel) retiré. Anomalies 17 à 19 ajoutées (esclaves dans le café : p. 252 contre p. 266), 5 et 16 complétées.
+- G22 (p. 269-285 toutes vues) : 16 tableaux, taux de couverture recalculés, courbe, cartes (docs 1, 12, 21), encadrés, définitions, plan et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies annoncées (80 %, 30 %, noix, 603, Mali) confirmées à l'image.
+- G22 docs 5, 8, 19, 26 et texte d'évaluation sans numéro (p. 280) : idées résumées → texte intégral.
+- G22 anomalie 14 : « 4 pays sous 50 % (dont le Mali à 57,4 %) » → 3 sur 4. Anomalies 18 à 20 ajoutées (revenu du Mali, malnutrition 8-38 %, dates des famines).
+- G22 Synthèse : hausse des prix et chute du bétail données comme causes de la famine de 2005 → conséquences ; inflation rattachée à la sécheresse ; causes du secteur informel complétées ; « sorgho » retiré (étranger au manuel).
+- G23 (p. 286-303 toutes vues, première seconde passe) : tableaux (docs 1, 2, 7, 8, 19, 20, 25-28, 32 ; total du doc 1 recalculé), graphique du doc 15, cartes (docs 3, 4, 13, 14, 23, 30), définitions, encadrés, plan et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Tunisie 20649, Sankara, bois 80/90 % confirmés à l'image.
+- G23 docs 6, 9, 10, 11, 16, 17, 18, 21, 22, 24, 29, 31, 33 : idées résumées → texte intégral.
+- G23 doc 4 : « الهجرة البيئيّة » (absent de la légende) → « الهجرة ببلدان الساحل ». P. 302-303 : deux fins de phrase coupées rétablies (la dette « تعيق بشدّة »… ; recettes perdues pour la lutte contre la pauvreté).
+- G23 Synthèse : « régime socialiste » → « توجّه اشتراكي » ; corruption ajoutée aux causes du faible IDE. Anomalies 19 à 21 ajoutées (180 M€ / 177 M$ ; IDE du Mali ; réforme agraire burkinabè).
+- GM3 (p. 304-312 toutes vues, première seconde passe) : consignes, étapes, tableaux, échelles, tableaux à remplir et comptes des cartes (11 villes p. 311) conformes, verbatim ; aucun chiffre faux.
+- GM3 anomalie 4 : « carte de même fond p. 287, 291 » et « zéro perdu » → cartes voisines à 500 كم, échelle inutilisable (le même fond, p. 274, n'a pas d'échelle). Synthèse : subjectivité rattachée à la carte synthétique ; les deux sens de « القيمة » distingués.
+- GL (p. 313-317 toutes vues, première seconde passe) : les 80 entrées, leurs dates, montants, listes de pays et termes français comparés un à un, verbatim ; aucun chiffre faux.
+- GL n° 46 : « الطريق 28 » marqué [sic] (128 ailleurs dans le manuel). Anomalies 11 à 14 ajoutées (route 28/128 ; 33 ou 34 PMA africains ; Japon dans le plan Marshall ; mesure de l'ouverture). Synthèse : entrées non classées réparties.
