@@ -1,0 +1,143 @@
+{
+  "title": "🔁 Révision ⭐⭐ : L'enquêteur en action",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un stagiaire classe quatre décisions d'un fabricant de cahiers. Quel classement est faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« Vente moins chère aux écoles » : politique du produit"
+        },
+        {
+          "id": "b",
+          "text": "« Couverture plastifiée garantie un an » : politique du produit",
+          "misconceptionTag": "gestion.marche.politiques-du-plan-confondues"
+        },
+        {
+          "id": "c",
+          "text": "« Vente dans 30 librairies du pays » : distribution",
+          "misconceptionTag": "gestion.marche.politiques-du-plan-confondues"
+        },
+        {
+          "id": "d",
+          "text": "« Affiches devant les collèges » : politique de promotion",
+          "misconceptionTag": "gestion.marche.politiques-du-plan-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un tarif différent selon le client relève de la politique des prix, pas du produit. La garantie, les librairies et les affiches sont bien classés.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un gérant de supérette commande une étude de marché sur les jus frais. Coche tout ce que l'étude lui permet à elle seule, avant toute autre action.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Connaître ce que proposent déjà les vendeurs rivaux"
+        },
+        {
+          "id": "b",
+          "text": "Attirer vers ses jus les clients qui les évitent"
+        },
+        {
+          "id": "c",
+          "text": "Comprendre pourquoi des clients évitent ces jus"
+        },
+        {
+          "id": "d",
+          "text": "Obtenir un délai de paiement de son fournisseur"
+        },
+        {
+          "id": "e",
+          "text": "Estimer les quantités que les clients prendraient"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "L'étude analyse l'offre et la demande, en qualité et en quantité, pour éclairer le gérant. Attirer des clients relève de la promotion, et un délai se négocie avec le fournisseur : ce sont des actions, pas des informations.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un torréfacteur veut connaître les habitudes d'achat de ses clients. Quelle question choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec quoi accompagnez-vous votre café du matin ?",
+          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+        },
+        {
+          "id": "b",
+          "text": "Comment préparez-vous votre café à la maison ?",
+          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+        },
+        {
+          "id": "c",
+          "text": "Quel jour et dans quel magasin trouvez-vous votre café ?"
+        },
+        {
+          "id": "d",
+          "text": "Combien de tasses de café buvez-vous en moyenne par jour ?",
+          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le lieu et le moment où l'on se procure le produit décrivent les habitudes d'achat. La préparation, l'accompagnement et les tasses bues décrivent la consommation.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une enquête porte sur 900 personnes, dont 540 femmes. 300 personnes habitent la banlieue, dont 180 femmes. Un magasin veut viser les hommes qui n'habitent pas la banlieue. Combien de personnes compte ce segment ?",
+      "answerKey": {
+        "value": 240,
+        "unit": "personnes"
+      },
+      "explanation": "Hommes : 900 − 540 = 360. Hommes de banlieue : 300 − 180 = 120. Hommes hors banlieue : 360 − 120 = 240.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fabricant de céréales apprend deux choses. Les enfants, qui les mangent, veulent un goût chocolat. Les parents, qui les paient, refusent les paquets trop sucrés. Quelle décision tient compte à la fois du consommateur et de l'acheteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un goût chocolat très sucré, avec un jeu dans le paquet"
+        },
+        {
+          "id": "b",
+          "text": "Un goût chocolat peu sucré, indiqué sur le paquet"
+        },
+        {
+          "id": "c",
+          "text": "Un goût nature peu sucré, indiqué sur le paquet"
+        },
+        {
+          "id": "d",
+          "text": "Un goût nature très sucré, avec un jeu dans le paquet"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le consommateur est l'enfant : il veut du chocolat. L'acheteur est le parent : il veut peu de sucre, et doit pouvoir le lire. Une seule décision répond aux deux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une huilerie de Sfax vend 4 000 litres à des clients de Sfax et de ses environs, 6 000 litres dans le reste de la Tunisie et 15 000 litres à l'étranger. Combien de litres vend-elle sur le marché national ?",
+      "answerKey": {
+        "value": 10000,
+        "unit": "litres"
+      },
+      "explanation": "Le marché national est tout le pays, Sfax comprise : 4 000 + 6 000 = 10 000 litres. Les 15 000 litres relèvent du marché international.",
+      "difficulty": 2
+    }
+  ]
+}
