@@ -1,0 +1,139 @@
+{
+  "title": "Révision ⭐⭐ : Travail, puissance et machines",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un élève pousse une caisse avec 80 N pendant 5 s : elle ne bouge pas. Il pousse alors avec 100 N, dans le sens du mouvement : elle avance de 3,0 m. Il la lâche et elle glisse encore seule sur 2,0 m. Quel travail total sa poussée a-t-elle fourni ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 J"
+        },
+        {
+          "id": "b",
+          "text": "300 J"
+        },
+        {
+          "id": "c",
+          "text": "540 J"
+        },
+        {
+          "id": "d",
+          "text": "700 J"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans déplacement, la poussée de 80 N ne travaille pas, quelle que soit la durée. Ensuite : 100 × 3,0 = 300 J. Une fois la caisse lâchée, la poussée n'existe plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élève de 60 kg monte en 12 s un escalier de 40 marches, chacune haute de 15 cm. Quelle puissance moyenne développe-t-il contre son poids, en W (‖g⃗‖ = 10 N·kg⁻¹) ?",
+      "answerKey": {
+        "value": 300,
+        "tolerance": 3,
+        "unit": "W"
+      },
+      "explanation": "Dénivelé : 40 × 0,15 = 6,0 m. Travail à fournir : 600 × 6,0 = 3 600 J. 𝒫 = 3 600 / 12 = 300 W.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un vent exerce sur une planche à voile une force constante de 400 N vers l'est. La planche va de A à B par une courbe de 170 m. B est à 50 m à l'est et 120 m au nord de A, soit 130 m en ligne droite. Quel travail fournit le vent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 kJ"
+        },
+        {
+          "id": "b",
+          "text": "48 kJ",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        },
+        {
+          "id": "c",
+          "text": "52 kJ",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        },
+        {
+          "id": "d",
+          "text": "68 kJ",
+          "misconceptionTag": "phys.travail.longueur-du-trajet"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Force constante : seul compte le vecteur déplacement. ‖AB⃗‖ × cos (AB⃗, F⃗) est la part du déplacement vers l'est, soit 50 m. W = 400 × 50 = 20 000 J.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un treuil, la manivelle a un rayon de 40 cm et le tambour un rayon de 10 cm. La charge pèse 500 N et le rendement est 0,80. Quelle force faut-il exercer sur la manivelle pour la monter lentement, en N ?",
+      "answerKey": {
+        "value": 156,
+        "tolerance": 1,
+        "unit": "N"
+      },
+      "explanation": "Sans pertes : ‖F⃗‖ = 500 × 10 / 40 = 125 N. Avec ρ = 0,80, il faut fournir davantage pour le même résultat : 125 / 0,80 ≈ 156 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une cycliste développe la même puissance sur deux routes plates, à vitesse constante. Sur la seconde, les forces résistantes, parallèles à la route, valent le double. Sa vitesse sur la seconde route est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "le double de la première"
+        },
+        {
+          "id": "b",
+          "text": "le quart de la première"
+        },
+        {
+          "id": "c",
+          "text": "la moitié de la première"
+        },
+        {
+          "id": "d",
+          "text": "la même que sur la première"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À vitesse constante, la force motrice compense les forces résistantes : elle double. Comme 𝒫 = ‖F⃗‖ × V est inchangée, V est divisée par 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces quatre machines par puissance moyenne croissante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle fournit 6 kJ en 5 s"
+        },
+        {
+          "id": "b",
+          "text": "Elle fournit 90 kJ en 1 min"
+        },
+        {
+          "id": "c",
+          "text": "Elle fournit 1,8 MJ en 1 h"
+        },
+        {
+          "id": "d",
+          "text": "Elle tire avec 400 N, dans le sens du mouvement, à 2 m·s⁻¹"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Puissances : 6 000 / 5 = 1 200 W ; 90 000 / 60 = 1 500 W ; 1 800 000 / 3 600 = 500 W ; 400 × 2 = 800 W.",
+      "difficulty": 2
+    }
+  ]
+}

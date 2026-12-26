@@ -1,0 +1,190 @@
+{
+  "title": "Test de compréhension ⭐ : Produit scalaire dans le plan",
+  "questions": [
+    {
+      "prompt": "‖u⃗‖ = 4, ‖v⃗‖ = 5 et l'angle entre u⃗ et v⃗ mesure 2π/3 radians. Que vaut u⃗ · v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20",
+          "misconceptionTag": "math.ps.cosinus-oublie"
+        },
+        {
+          "id": "b",
+          "text": "10",
+          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
+        },
+        {
+          "id": "c",
+          "text": "−10"
+        },
+        {
+          "id": "d",
+          "text": "10√3",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos(2π/3) = −1/2, donc u⃗ · v⃗ = 4 × 5 × (−1/2) = −10 ✓. 20 oublie le cosinus, 10 prend cos(π/3), et 10√3 vient du sinus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u⃗ et v⃗ vérifient u⃗ · v⃗ = 3. Que vaut (−2u⃗) · (5v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "30",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "c",
+          "text": "−6"
+        },
+        {
+          "id": "d",
+          "text": "−30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(αu⃗) · (βv⃗) = αβ (u⃗ · v⃗) avec αβ = −10 : le produit vaut −30 ✓. 30 perd le signe, −6 n'utilise qu'un des deux coefficients, et 9 les additionne au lieu de les multiplier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le plan, w⃗ est non nul, u⃗ ⊥ w⃗ et v⃗ ⊥ w⃗. Que peut-on déduire à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⃗ et v⃗ sont orthogonaux",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
+        },
+        {
+          "id": "b",
+          "text": "u⃗ et v⃗ sont colinéaires"
+        },
+        {
+          "id": "c",
+          "text": "u⃗ et v⃗ sont égaux"
+        },
+        {
+          "id": "d",
+          "text": "l'un des deux est nul",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans le plan, les vecteurs orthogonaux à w⃗ (non nul) portent tous la même direction : u⃗ et v⃗ sont colinéaires ✓. Avec w⃗ = j⃗ et u⃗ = i⃗, v⃗ = 2i⃗ : ils ne sont ni orthogonaux, ni égaux, ni nuls.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, H est le projeté orthogonal de M sur (AB). Que vaut AB⃗ · AM⃗ ?\n<svg viewBox=\"0 0 340 230\">\n<title>Point M et son projeté H sur la droite AB, H du côté opposé à B</title>\n<line x1=\"9.0\" y1=\"200\" x2=\"335.0\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n<line x1=\"45\" y1=\"200\" x2=\"45\" y2=\"61.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<polyline points=\"45.0,191.0 54.0,191.0 54.0,200.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/>\n<line x1=\"125\" y1=\"200\" x2=\"325\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2.4\"/>\n<polygon points=\"325,200 316.8,196.3 316.8,203.7\" fill=\"#0f172a\"/>\n<line x1=\"125\" y1=\"200\" x2=\"45\" y2=\"61.4\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n<polygon points=\"45,61.4 45.9,70.4 52.3,66.7\" fill=\"#1d4ed8\"/>\n<circle cx=\"125\" cy=\"200\" r=\"3.6\" fill=\"#0f172a\"/>\n<text x=\"125\" y=\"218\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text>\n<circle cx=\"325\" cy=\"200\" r=\"3.6\" fill=\"#0f172a\"/>\n<text x=\"325\" y=\"218\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text>\n<circle cx=\"45\" cy=\"200\" r=\"3.6\" fill=\"#0f172a\"/>\n<text x=\"45\" y=\"218\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">H</text>\n<circle cx=\"45\" cy=\"61.4\" r=\"3.6\" fill=\"#0f172a\"/>\n<text x=\"34\" y=\"57.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text>\n<text x=\"225.0\" y=\"191\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">AB = 5</text>\n<text x=\"85\" y=\"193\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<text x=\"95\" y=\"128.7\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "misconceptionTag": "math.ps.projete-mal-utilise"
+        },
+        {
+          "id": "b",
+          "text": "20",
+          "misconceptionTag": "math.ps.projete-mal-utilise"
+        },
+        {
+          "id": "c",
+          "text": "−20",
+          "misconceptionTag": "math.ps.projete-mal-utilise"
+        },
+        {
+          "id": "d",
+          "text": "−10"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AB⃗ · AM⃗ = AB⃗ · AH⃗, et AH⃗ est de sens contraire à AB⃗ : −5 × 2 = −10 ✓. 10 oublie le sens ; 20 et −20 prennent la longueur oblique AM = 4 à la place de AH.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée, u⃗ (3 ; −2) et v⃗ (4 ; 5). Que vaut u⃗ · v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "22",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "7",
+          "misconceptionTag": "math.ps.expression-analytique-melangee"
+        },
+        {
+          "id": "d",
+          "text": "9",
+          "misconceptionTag": "math.ps.expression-analytique-melangee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u⃗ · v⃗ = 3 × 4 + (−2) × 5 = 12 − 10 = 2 ✓. 22 perd le signe de −2, 7 croise les composantes (3 × 5 − 2 × 4), et 9 multiplie les sommes 3 − 2 et 4 + 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "A et B sont distincts. Quel est l'ensemble des points M tels que AB⃗ · BM⃗ = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite perpendiculaire à (AB) en A",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "La médiatrice du segment [AB]",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "La droite perpendiculaire à (AB) en B"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de diamètre [AB]",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗ · BM⃗ = 0 signifie que M = B ou que (BM) est perpendiculaire à (AB) : c'est la perpendiculaire à (AB) en B ✓. En A, on aurait AB⃗ · AM⃗ = 0 ; le cercle de diamètre [AB] correspond à MA⃗ · MB⃗ = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "I est le milieu de [BC], avec AI = 5 et BC = 6. Que vaut AB⃗ · AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "34"
+        },
+        {
+          "id": "b",
+          "text": "−11",
+          "misconceptionTag": "math.ps.relation-mediane-coefficient"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "7",
+          "misconceptionTag": "math.ps.relation-mediane-coefficient"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗ · AC⃗ = AI² − BC²/4 = 25 − 9 = 16 ✓. −11 retranche BC² entier, 7 retranche BC²/2, et 34 ajoute au lieu de retrancher.",
+      "difficulty": 2
+    }
+  ]
+}

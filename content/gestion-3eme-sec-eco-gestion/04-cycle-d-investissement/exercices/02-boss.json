@@ -1,0 +1,123 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les dossiers du gestionnaire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'atelier Guesmi achète 3 établis à 1 200 D l'un et une scie à 2 400 D, hors taxe. Le fournisseur accorde une remise de 10 %, puis une seconde remise sur le reste. Le net commercial est de 5 130 D. Quel est le taux de la seconde remise, en % ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "%"
+      },
+      "explanation": "Brut : 3 600 + 2 400 = 6 000 D. Après 10 % : 5 400 D. Seconde remise : 5 400 − 5 130 = 270 D. Taux sur le reste : 270 ÷ 5 400 = 5 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le cabinet comptable Louati reçoit une facture hors taxe : 2 ordinateurs à 1 900 D l'un, une imprimante 650 D, un logiciel de comptabilité 420 D, 20 rames de papier 180 D, 5 cartouches de toner 240 D. Quel est le montant hors taxe des immobilisations, en D ?",
+      "answerKey": {
+        "value": 4870,
+        "unit": "D"
+      },
+      "explanation": "Immobilisations : 3 800 + 650 + 420 = 4 870 D, soit 4870 D. Le logiciel en est une (incorporelle). Le papier et le toner, consommés, sont des charges.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pâtisserie de Tunis veut vendre à Sfax, où elle n'a aucun client. Elle achète la majorité des titres d'un pâtissier de Sfax et ne change rien à ses ateliers. Quelle analyse est juste (nature, puis but) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matériel, pour s'implanter sur un nouveau marché",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Immatériel, pour constituer une clientèle nouvelle",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Financier, pour contrôler un approvisionnement"
+        },
+        {
+          "id": "d",
+          "text": "Financier, pour s'implanter sur un nouveau marché"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Elle obtient des titres : investissement financier. Le pâtissier de Sfax ne lui fournit rien ; il lui ouvre un marché.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atelier a une étiqueteuse en bon état : 500 pots par heure, coût de 0,040 D par pot. Il étudie deux machines pour prendre sa place. A : 500 pots par heure, coût de 0,025 D par pot. B : 900 pots par heure, coût de 0,040 D par pot. Quel est l'objectif de chaque choix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : productivité ; B : capacité"
+        },
+        {
+          "id": "b",
+          "text": "A : capacité ; B : productivité",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "c",
+          "text": "A : remplacement ; B : productivité",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        },
+        {
+          "id": "d",
+          "text": "A : productivité ; B : remplacement",
+          "misconceptionTag": "gestion.investissement.objectif-confondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A garde le volume et baisse le coût par pot : productivité. B garde le coût par pot et augmente le volume : capacité. L'ancienne machine n'est pas usée : ce n'est pas un simple remplacement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le traiteur Zghal compare deux offres pour le même four, hors TVA. Offre A : 12 000 D, remise 5 %, livraison et pose 900 D. Offre B : 11 800 D sans remise, livraison gratuite, pose 350 D. Quel est l'écart entre les deux coûts réels d'acquisition, en D ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "D"
+      },
+      "explanation": "A : 12 000 − 600 = 11 400, plus 900 = 12 300 D. B : 11 800 + 350 = 12 150 D. Écart : 150 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La laiterie Sfar fabrique du yaourt en pots. Coche tous les projets d'expansion, quantitative ou qualitative.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter une remplisseuse identique car la demande de pots monte"
+        },
+        {
+          "id": "b",
+          "text": "Changer un pasteurisateur démodé par un autre, de même débit, moins cher à l'usage"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter un mixeur d'un autre type pour rendre le yaourt plus onctueux"
+        },
+        {
+          "id": "d",
+          "text": "Changer une cuve usée par une cuve équivalente"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La remplisseuse identique est une expansion quantitative ; le mixeur différent, qui améliore le produit, une expansion qualitative. Le pasteurisateur relève de la productivité, la cuve du remplacement.",
+      "difficulty": 3
+    }
+  ]
+}

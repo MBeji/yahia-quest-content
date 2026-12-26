@@ -1,0 +1,138 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Ondes et angles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = sin x − sin²x sur [0 ; 2π]. Combien de solutions l’équation f(x) = 1/8 admet-elle ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "f′(x) = cos x (1 − 2 sin x). f(0) = 0 ; f monte à 1/4 en π/6, descend à 0 en π/2, remonte à 1/4 en 5π/6, descend à −2 en 3π/2, puis remonte à 0 en 2π. La valeur 1/8 est atteinte sur chacune des quatre premières flèches et pas ensuite : 4 solutions ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit h(x) = sin 2x + cos 3x sur ℝ. Lequel de ces réels est une période de h ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π"
+        },
+        {
+          "id": "b",
+          "text": "2π/3"
+        },
+        {
+          "id": "c",
+          "text": "2π"
+        },
+        {
+          "id": "d",
+          "text": "5π"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "π est une période de sin 2x et 2π/3 une période de cos 3x ; 2π = 2 × π = 3 × 2π/3 est commune aux deux ✓. π et 5π changent le signe de cos 3x, et 2π/3 ne laisse pas sin 2x inchangé.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un rectangle est inscrit dans un demi-disque de rayon 1, sa base sur le diamètre ; un sommet est M(cos θ ; sin θ), 0 < θ < π/2.\nQuel est le plus grand périmètre de ce rectangle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3√2"
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "misconceptionTag": "math.der.extremum-juge-aux-bornes"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2√5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "P(θ) = 4 cos θ + 2 sin θ et P′(θ) = 2 cos θ − 4 sin θ, positive puis négative ; elle s’annule pour tan θ = 1/2. Alors cos²θ = 1/(1 + 1/4) = 4/5, cos θ = 2/√5, sin θ = 1/√5 et P = 10/√5 = 2√5 ✓. La valeur 3√2 prend θ = π/4, 4 est la limite au bord, et 6 ajoute les maximums séparés.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est la limite de (1 − cos 3x)/(x tan x) quand x tend vers 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/2"
+        },
+        {
+          "id": "b",
+          "text": "3/2",
+          "misconceptionTag": "math.trig.coefficient-oublie-dans-la-limite"
+        },
+        {
+          "id": "c",
+          "text": "1/2",
+          "misconceptionTag": "math.trig.coefficient-oublie-dans-la-limite"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(1 − cos 3x)/x² = 9 × (1 − cos 3x)/(3x)² tend vers 9/2, et tan x / x tend vers 1. La limite est 9/2 ✓. La valeur 3/2 ne met pas le 3 au carré, 1/2 l’oublie et 9 oublie le 1/2 de la limite usuelle.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit g(x) = tan x − 2x sur ]−π/2 ; π/2[. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est impaire"
+        },
+        {
+          "id": "b",
+          "text": "g′(x) = tan²x − 1"
+        },
+        {
+          "id": "c",
+          "text": "g est décroissante sur [−π/4 ; π/4]"
+        },
+        {
+          "id": "d",
+          "text": "g admet un minimum local en −π/4"
+        },
+        {
+          "id": "e",
+          "text": "g est croissante sur ]−π/2 ; π/2["
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "g est la différence de deux fonctions impaires. g′(x) = 1 + tan²x − 2 = tan²x − 1, négative ou nulle entre −π/4 et π/4, où g décroît. En −π/4, g′ passe de + à − : c’est un maximum local, pas un minimum. g n’est donc pas croissante sur tout l’intervalle.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "f(x) = a sin(ωx), avec a > 0 et ω > 0. La période 2π/ω de f vaut π et f′(0) = 6. Calcule f(π/12).",
+      "answerKey": {
+        "value": 1.5
+      },
+      "explanation": "On a 2π/ω = π, donc ω = 2. Puis f′(x) = aω cos(ωx), donc f′(0) = 2a = 6 et a = 3. Alors f(π/12) = 3 sin(π/6) = 1,5 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

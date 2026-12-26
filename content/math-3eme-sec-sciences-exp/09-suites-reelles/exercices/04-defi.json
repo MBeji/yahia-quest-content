@@ -1,0 +1,155 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : La chaîne sans fin",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "u₀ = 3 et uₙ₊₁ = 2uₙ − n + 1. On pose vₙ = uₙ − n.\nCalcule u₁₀.",
+      "answerKey": {
+        "value": 3082
+      },
+      "explanation": "vₙ₊₁ = 2uₙ − n + 1 − (n + 1) = 2uₙ − 2n = 2vₙ, avec v₀ = 3. Donc v₁₀ = 3 × 1024 = 3072 et u₁₀ = 3072 + 10 = 3082 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "u₀ = 1, uₙ₊₁ = uₙ/3 + 2 et vₙ = uₙ − 3.\nQue vaut u₀ + u₁ + u₂ + u₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/27",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "b",
+          "text": "55/9",
+          "misconceptionTag": "math.suite.nombre-de-termes-decale"
+        },
+        {
+          "id": "c",
+          "text": "244/27"
+        },
+        {
+          "id": "d",
+          "text": "−80/27",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "vₙ = −2 × (1/3)ⁿ, donc v₀ + v₁ + v₂ + v₃ = −80/27. Chacun des 4 termes uₙ vaut vₙ + 3 : la somme est 12 − 80/27 = 244/27 ✓. −80/27 est la somme des vₙ, 1/27 n'ajoute 3 qu'une fois, et 55/9 ne prend que trois termes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "a est un réel strictement supérieur à 1 et vₙ = (3 − a)(a − 1)ⁿ, n ≥ 0.\nPour quels a la suite est-elle strictement croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a dans ]1 ; 2[",
+          "misconceptionTag": "math.suite.variation-mal-etablie"
+        },
+        {
+          "id": "b",
+          "text": "a dans ]3 ; +∞[",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "c",
+          "text": "a dans ]2 ; +∞[",
+          "misconceptionTag": "math.suite.raison-sans-premier-terme"
+        },
+        {
+          "id": "d",
+          "text": "a dans ]2 ; 3["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v₀ = 3 − a et q = a − 1 > 0. Il faut v₀ > 0 avec q > 1 (soit 2 < a < 3), ou v₀ < 0 avec 0 < q < 1 (impossible, car a > 3 donne q > 2). D'où a dans ]2 ; 3[ ✓. Au-delà de 3, la suite décroît ; entre 1 et 2, elle décroît aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On étudie Pₙ : « 2ⁿ ≥ n² ».\nQuel est le plus petit entier n₀ tel que Pₙ soit vraie pour tout n ≥ n₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "P₀, P₁ et P₂ sont vraies, mais P₃ est fausse (8 < 9). À partir de 4 (16 ≥ 16), l'hérédité marche : 2ⁿ⁺¹ ≥ 2n² ≥ (n + 1)² car n² − 2n − 1 ≥ 0. Donc n₀ = 4 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "(uₙ), n ≥ 0, est une suite croissante, et wₙ = −uₙ.\nSélectionne toutes les affirmations que l'on peut déduire à coup sûr.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) est minorée par u₀"
+        },
+        {
+          "id": "b",
+          "text": "(wₙ) est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ²) est croissante"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) n'est pas majorée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Une suite croissante vérifie uₙ ≥ u₀ : elle est minorée par u₀. Multiplier par −1 renverse l'ordre : (wₙ) est décroissante. La suite n − 5 a des carrés qui décroissent d'abord, et la suite −1/(n + 1) croît tout en restant majorée par 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "u₀ = 1/2 et uₙ₊₁ = uₙ/(1 + uₙ). Tous les termes sont strictement positifs. On pose vₙ = 1/uₙ.\nQue vaut u₂₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/22"
+        },
+        {
+          "id": "b",
+          "text": "22",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "c",
+          "text": "1/21",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "d",
+          "text": "1/42"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "vₙ₊₁ = (1 + uₙ)/uₙ = vₙ + 1 : (vₙ) est arithmétique de raison 1 avec v₀ = 2. Donc v₂₀ = 22 et u₂₀ = 1/22 ✓. 22 est v₂₀ ; 1/21 compte un rang de moins ; 1/42 prend la raison 2.",
+      "difficulty": 3
+    }
+  ]
+}

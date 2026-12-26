@@ -1,0 +1,151 @@
+{
+  "title": "⭐ Exercice : Calculer un produit scalaire",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "ABC est rectangle en A, avec AB = 3 et BC = 6. Que vaut AB⃗ · BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
+        },
+        {
+          "id": "b",
+          "text": "18",
+          "misconceptionTag": "math.ps.cosinus-oublie"
+        },
+        {
+          "id": "c",
+          "text": "−18",
+          "misconceptionTag": "math.ps.cosinus-oublie"
+        },
+        {
+          "id": "d",
+          "text": "−9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A est le projeté de C sur (AB) : BA⃗ · BC⃗ = BA² = 9, donc AB⃗ · BC⃗ = −9 ✓. 9 calcule l'angle en B avec le mauvais sens ; ±18 multiplie les longueurs sans le cosinus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "‖u⃗‖ = 3, ‖v⃗‖ = 4 et u⃗ · v⃗ = −6. Que vaut ‖u⃗ + v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7",
+          "misconceptionTag": "math.ps.norme-somme-additionnee"
+        },
+        {
+          "id": "b",
+          "text": "√13"
+        },
+        {
+          "id": "c",
+          "text": "√19",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "d",
+          "text": "√37",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "‖u⃗ + v⃗‖² = 9 + 16 + 2 × (−6) = 13, donc la norme vaut √13 ✓. 7 ajoute les normes, √19 oublie le facteur 2, √37 change le signe du double produit.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un rectangle tel que AB = 7 et AD = 3. Calcule AC⃗ · DB⃗.",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "AC⃗ = AB⃗ + AD⃗ et DB⃗ = AB⃗ − AD⃗. Comme le produit AB⃗ · AD⃗ est nul et que les termes croisés se compensent, AC⃗ · DB⃗ = AB² − AD² = 49 − 9 = 40 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(1 ; −1), B(4 ; 3) et C(6 ; 11). Que vaut cos BÂC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "63/65"
+        },
+        {
+          "id": "b",
+          "text": "33/65",
+          "misconceptionTag": "math.ps.expression-analytique-melangee"
+        },
+        {
+          "id": "c",
+          "text": "56/65",
+          "misconceptionTag": "math.ps.expression-analytique-melangee"
+        },
+        {
+          "id": "d",
+          "text": "63/169"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ (3 ; 4) et AC⃗ (5 ; 12) : AB⃗ · AC⃗ = 15 + 48 = 63, AB = 5 et AC = 13, donc cos BÂC = 63/65 ✓. 33/65 soustrait les deux produits, 56/65 croise les composantes, 63/169 divise par AC².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une base orthonormée, u⃗ (2m ; 3) et v⃗ (m ; −6). Pour quels réels m les vecteurs u⃗ et v⃗ sont-ils orthogonaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −9 ou m = 9"
+        },
+        {
+          "id": "b",
+          "text": "m = −3√2 ou m = 3√2"
+        },
+        {
+          "id": "c",
+          "text": "m = −3 ou m = 3"
+        },
+        {
+          "id": "d",
+          "text": "m = 0 seulement",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u⃗ · v⃗ = 2m² − 18, nul quand m² = 9, soit m = −3 ou m = 3 ✓. ±9 oublie la racine carrée, ±3√2 oublie le coefficient 2, et m = 0 rend les vecteurs colinéaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "AB = 4. Quel est l'ensemble des points M tels que AM⃗ · AB⃗ = −6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perpendiculaire à (AB) en H, avec AH⃗ = (3/8)AB⃗",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "La perpendiculaire à (AB) en H, avec AH⃗ = −(3/8)AB⃗"
+        },
+        {
+          "id": "c",
+          "text": "La perpendiculaire à (AB) en H, avec AH⃗ = −(3/2)AB⃗",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de centre A et de rayon 3/2",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut H sur (AB) avec AH⃗ · AB⃗ = −6 : H est à l'opposé de B et AH × 4 = 6, donc AH = 3/2, soit AH⃗ = −(3/8)AB⃗ ✓. Le signe + place H du côté de B ; −(3/2)AB⃗ prend la longueur AH pour un coefficient.",
+      "difficulty": 2
+    }
+  ]
+}
