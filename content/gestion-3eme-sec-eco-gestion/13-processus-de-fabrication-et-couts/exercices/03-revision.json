@@ -1,0 +1,161 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Processus et coûts",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une fabrique d'uniformes livre à la date prévue les 500 tenues commandées. Chacune lui coûte 60 D, contre 20 D chez ses concurrents pour la même tenue. Que penser de son processus de fabrication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est réussi, car la quantité demandée est livrée"
+        },
+        {
+          "id": "b",
+          "text": "Il est à revoir, car son coût n'est pas acceptable"
+        },
+        {
+          "id": "c",
+          "text": "Il est réussi, car les tenues partent à la date prévue"
+        },
+        {
+          "id": "d",
+          "text": "Il est à revoir, car les tenues devaient partir plus tôt"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un processus doit donner les quantités demandées, au moment adéquat et à un coût acceptable : une condition manque.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tisseuse note pour trois tapis : « dessin changé en route », « 40 jours », « motif demandé par le client ». Un hôtel commande 300 tapis identiques à livrer en deux mois. Que lui conseiller ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Revoir son processus, trop lent pour une telle commande"
+        },
+        {
+          "id": "b",
+          "text": "Garder ce processus, car son habileté garantit la vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Garder ce processus, car les tapis seront tous identiques"
+        },
+        {
+          "id": "d",
+          "text": "Revoir son processus, qui ne sait faire qu'un seul motif"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ces notes décrivent une fabrication à l'unité, lente et rarement identique. Elle convient mal à 300 tapis identiques en deux mois ; elle s'adapte pourtant à tous les motifs.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cinq entreprises veulent installer une chaîne de production. Coche celles à qui il manque une condition importante pour la réussir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une limonaderie vend beaucoup toute l'année, mais son sucre arrive avec des retards imprévisibles"
+        },
+        {
+          "id": "b",
+          "text": "Une briqueterie vend un seul modèle en masse toute l'année et extrait son argile sur place"
+        },
+        {
+          "id": "c",
+          "text": "Un lunetier vend 90 000 paires par an, en 1 500 modèles fabriqués par petites quantités"
+        },
+        {
+          "id": "d",
+          "text": "Un glacier vend un seul parfum en masse en juillet et en août, puis presque rien"
+        },
+        {
+          "id": "e",
+          "text": "Une sucrerie remplit chaque jour le même sachet pour tout le pays et reçoit son sucre chaque matin"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La limonaderie n'a pas d'approvisionnement sûr, le lunetier a un produit trop varié, le glacier une demande irrégulière. La briqueterie et la sucrerie réunissent les conditions.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une imprimerie constate un coût unitaire de 30 D quand elle produit 100 agendas, et de 21 D quand elle en produit 400. Ses coûts fixes et son coût variable unitaire ne changent pas. Quel est le montant de ses coûts fixes, en D ?",
+      "answerKey": {
+        "value": 1200,
+        "unit": "D"
+      },
+      "explanation": "Totaux : 100 × 30 = 3 000 D et 400 × 21 = 8 400 D. Coût variable : 5 400 ÷ 300 = 18 D. Coûts fixes : 3 000 − 1 800 = 1 200 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Un même produit peut suivre trois processus, notés X, Y et Z. On connaît seulement leur coût total pour 100 unités, puis pour 300 unités. Pour chacun, les coûts fixes et le coût variable par unité ne changent pas. Associe chacun au processus qui lui ressemble le plus.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "X : 12 000 D pour 100 unités, 12 800 D pour 300"
+        },
+        {
+          "id": "l2",
+          "text": "Y : 5 100 D pour 100 unités, 9 300 D pour 300"
+        },
+        {
+          "id": "l3",
+          "text": "Z : 7 100 D pour 100 unités, 9 300 D pour 300"
+        },
+        {
+          "id": "r1",
+          "text": "À l'unité"
+        },
+        {
+          "id": "r2",
+          "text": "Discontinu"
+        },
+        {
+          "id": "r3",
+          "text": "Continu"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Pour 200 unités de plus, X ajoute 800 D, soit 4 D par unité ; Y ajoute 4 200 D, soit 21 D ; Z ajoute 2 200 D, soit 11 D. Coûts fixes : 11 600 D pour X, 3 000 D pour Y, 6 000 D pour Z. Le plus fort coût fixe et le plus faible coût variable : le continu. L'inverse : l'unité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise fabrique 5 000 gourdes et 100 trophées, chacun avec son propre équipement. Pour chaque produit, elle choisit entre P1 (1 000 D fixes, 12 D par unité) et P2 (9 000 D fixes, 8 D par unité). Quel est le coût total le plus faible pour les deux produits, en D ?",
+      "answerKey": {
+        "value": 51200,
+        "unit": "D"
+      },
+      "explanation": "Gourdes : P1 donne 61 000 D, P2 49 000 D. Trophées : P1 donne 2 200 D, P2 9 800 D. On retient P2 puis P1 : 49 000 + 2 200 = 51 200 D.",
+      "difficulty": 3
+    }
+  ]
+}
