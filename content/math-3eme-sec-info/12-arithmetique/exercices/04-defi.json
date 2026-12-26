@@ -1,0 +1,125 @@
+{
+  "title": "🔥 Défi ⭐⭐⭐⭐ : Le coffre de Gauss",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Des entiers naturels a et b vérifient :\na ∧ b = 12 et a × b = 4320\nParmi tous les couples possibles, quelle est la plus petite valeur de a + b ?",
+      "answerKey": {
+        "value": 132
+      },
+      "explanation": "a = 12a′, b = 12b′, a′ ∧ b′ = 1 et a′b′ = 4320 ÷ 144 = 30. Les couples (a′ ; b′) sont, à l'ordre près, (1 ; 30), (2 ; 15), (3 ; 10), (5 ; 6). La plus petite somme est 12 × 11 = 132.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève calcule n² + n + 17 pour n = 0, 1, 2, 3, 4, 5, trouve six nombres premiers et affirme : « n² + n + 17 est premier pour tout n ». Quelle réponse est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : n = 5 donne 7 × 7"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : six essais suffisent",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "Faux : n = 16 donne 17²"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : ce nombre est impair"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour n = 16 : 256 + 16 + 17 = 289 = 17², composé. Pour n = 5 on obtient 47, premier. Des essais ne prouvent rien, et être impair n'entraîne pas être premier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "p est un nombre premier strictement supérieur à 3.\nQuel est le reste de la division euclidienne de p² par 24 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p = 6k + 1 ou 6k + 5. Dans le premier cas p² − 1 = 12k(3k + 1) ; dans le second p² − 1 = 12(k + 1)(3k + 2). Les deux produits après 12 sont pairs, donc 24 divise p² − 1 : le reste est 1. Avec p = 5 : 25 = 24 + 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La somme de deux entiers naturels vaut 132 et leur plus petit commun multiple vaut 216.\nQuel est le plus grand des deux ?",
+      "answerKey": {
+        "value": 108
+      },
+      "explanation": "a ∧ b = (a + b) ∧ (a ∨ b) = 132 ∧ 216 = 12. Avec a = 12a′, b = 12b′ : a′ + b′ = 11 et a′b′ = 216 ÷ 12 = 18, d'où a′ = 2, b′ = 9. Ainsi a = 24 et b = 108.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des entiers naturels a ≥ 3 et b ≥ 2 vérifient :\n12(a − 3) = 21(b − 2)\nCombien de couples (a ; b) vérifient de plus a + b ≤ 100 ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "On simplifie par 3 : 4(a − 3) = 7(b − 2). Par Gauss, 7 divise a − 3 : a = 7k + 3 et b = 4k + 2. Alors a + b = 11k + 5 ≤ 100 donne k ≤ 8, soit k de 0 à 8 : 9 couples.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Les lettres ont les rangs 0 à 25. La lettre de rang x est codée par le reste de ax + 1 par 26. Pour quelles valeurs de a deux lettres distinctes ont-elles toujours des codes distincts ? Coche-les.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 3"
+        },
+        {
+          "id": "b",
+          "text": "a = 4"
+        },
+        {
+          "id": "c",
+          "text": "a = 11"
+        },
+        {
+          "id": "d",
+          "text": "a = 13"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Il faut a ∧ 26 = 1, ce qui est le cas de 3 et 11 : par Gauss, 26 divise alors x − x′. Pour a = 4, les rangs 0 et 13 ont le même code ; pour a = 13, les rangs 0 et 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On admet que, pour n non nul :\n1³ + 2³ + … + n³ = (n(n + 1)/2)²\nPour quel entier n cette somme vaut-elle 4356 ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "4356 = 2² × 3² × 11² = 66². Donc n(n + 1)/2 = 66, soit n(n + 1) = 132 = 11 × 12 : n = 11.",
+      "difficulty": 3
+    }
+  ]
+}

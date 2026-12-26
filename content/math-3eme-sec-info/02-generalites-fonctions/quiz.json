@@ -1,0 +1,125 @@
+{
+  "questions": [
+    {
+      "prompt": "On pose f(x) = √(4 − x)/(x + 1). Lequel de ces réels n'a pas d'image par f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En −1, le dénominateur x + 1 vaut 0 : f(−1) n'existe pas. En 4, la racine vaut √0 = 0, donc f(4) = 0/5 = 0. En −5, 4 − x = 9 : la racine existe et f(−5) = 3/(−4) = −3/4. En 0, f(0) = 2/1 = 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Entre −2 et 6, le taux de variation d'une fonction f vaut 3. On sait que f(−2) = 4. Que vaut f(6) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T = (f(6) − f(−2))/(6 − (−2)) = 3, donc f(6) − f(−2) = 3 × 8 = 24 et f(6) = 4 + 24 = 28. Le nombre 24 est seulement la différence des images ; 16 vient de 6 − 2 = 4 au lieu de 6 − (−2) = 8 ; 7 ajoute le taux sans le multiplier par l'écart.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On sait seulement que f(x) < 6 pour tout réel x. Qu'en déduit-on à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est minorée sur IR"
+        },
+        {
+          "id": "b",
+          "text": "f est majorée sur IR"
+        },
+        {
+          "id": "c",
+          "text": "6 est le maximum de f",
+          "misconceptionTag": "math.ana.majorant-confondu-avec-maximum"
+        },
+        {
+          "id": "d",
+          "text": "f est bornée sur IR"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "6 est un majorant : f est majorée. Rien ne dit que la valeur 6 est atteinte (ici elle ne l'est même pas), donc 6 n'est pas un maximum ; et aucune minoration n'est donnée, donc on ne peut dire ni minorée ni bornée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction f est croissante sur IR. Laquelle de ces fonctions est à coup sûr décroissante sur IR ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ −2f(x)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 2f(x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f(x) + 2"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ f(x) − 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2f est croissante (produit par un réel positif), donc son opposé −2f est décroissante. Ajouter ou retrancher 2 ne change pas le sens : f(x) + 2 et f(x) − 2 restent croissantes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthogonal, la courbe d'une fonction f a pour centre de symétrie I(2 ; 1). On sait que f(5) n'existe pas. Quel autre réel n'a, à coup sûr, pas d'image par f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si x est dans D, alors 2a − x = 4 − x y est aussi. Si −1 était dans D, 4 − (−1) = 5 y serait : c'est faux, donc f(−1) n'existe pas. Le réel −5 est le symétrique de 5 par rapport à 0, pas à 2 ; −3 vient de 2 − 5, et 3 de 5 − 2.",
+      "difficulty": 2
+    }
+  ]
+}
