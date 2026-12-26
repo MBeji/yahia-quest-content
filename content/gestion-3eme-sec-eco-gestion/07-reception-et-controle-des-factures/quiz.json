@@ -1,0 +1,184 @@
+{
+  "title": "Test de compréhension ⭐ : Réception et contrôle des factures",
+  "questions": [
+    {
+      "prompt": "Une école signe la commande de 30 tableaux blancs. Les conditions générales de vente précisent : « ni reprise ni échange ». Les tableaux livrés sont conformes, mais la directrice préférerait maintenant une autre couleur. Que peut-elle obtenir selon ce contrat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un échange, car la couleur ne lui plaît pas"
+        },
+        {
+          "id": "b",
+          "text": "Une reprise, car les tableaux sont neufs"
+        },
+        {
+          "id": "c",
+          "text": "Aucun retour, car la clause est signée"
+        },
+        {
+          "id": "d",
+          "text": "Un avoir, car la facture est déjà réglée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une fois le contrat signé, ses conditions s'appliquent. Les tableaux sont conformes : la clause « ni reprise ni échange » joue. Il fallait la lire avant de signer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une conserverie a gardé les quatre documents d'un même achat. Lequel sert de pièce justificative pour l'enregistrer en comptabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bon de livraison signé"
+        },
+        {
+          "id": "b",
+          "text": "Le bon de commande confirmé"
+        },
+        {
+          "id": "c",
+          "text": "Le bon de réception numéroté"
+        },
+        {
+          "id": "d",
+          "text": "La facture du fournisseur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La facture est la pièce justificative de l'achat. Les trois bons sont des flux d'information : ils ne s'enregistrent pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Un salon de coiffure achète des shampooings. Associe chaque usage au document qui le remplit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Demander au fournisseur les produits voulus"
+        },
+        {
+          "id": "l2",
+          "text": "Accompagner les cartons pendant leur remise au salon"
+        },
+        {
+          "id": "l3",
+          "text": "Noter chez le salon ce qui est accepté à l'arrivée"
+        },
+        {
+          "id": "l4",
+          "text": "Réclamer au salon la somme due"
+        },
+        {
+          "id": "r1",
+          "text": "Facture"
+        },
+        {
+          "id": "r2",
+          "text": "Bon de réception"
+        },
+        {
+          "id": "r3",
+          "text": "Bon de commande"
+        },
+        {
+          "id": "r4",
+          "text": "Bon de livraison"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La commande exprime la demande. Le bon de livraison accompagne les produits. Le bon de réception constate ce que le salon accepte. La facture réclame le prix.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un grossiste a facturé 30 cartons de verres à un café. Le café en renvoie 4, cassés. Quel document le grossiste établit-il alors pour diminuer la somme due ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une facture d'avoir"
+        },
+        {
+          "id": "b",
+          "text": "Une facture de doit"
+        },
+        {
+          "id": "c",
+          "text": "Un bon de réception",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Un bon de commande",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La facture d'avoir diminue la créance du vendeur, ici à cause d'un retour. La facture de doit, au contraire, fait naître la créance.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une mercerie de Kairouan reçoit une facture : montant brut 4 500 D HT, remise 8 %, emballages consignés 160 D, avance déjà versée 500 D. Il n'y a ni escompte ni port. Sur quel montant, en D, la TVA se calcule-t-elle ?",
+      "answerKey": {
+        "value": 4140,
+        "unit": "D"
+      },
+      "explanation": "Remise : 4 500 × 8 % = 360. Net commercial : 4 140 D. Sans escompte, c'est le dernier net. Les emballages consignés sont sans TVA et l'avance se retire à la fin.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un hôtel a acheté des lave-linge il y a six mois. Il veut faire son retour d'expérience sur cet achat. Coche toutes les actions qui en font partie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparer les pannes constatées avec les performances annoncées"
+        },
+        {
+          "id": "b",
+          "text": "Comparer le prix payé avec celui obtenu par d'autres hôtels"
+        },
+        {
+          "id": "c",
+          "text": "Compter les appareils le jour où le camion les apporte"
+        },
+        {
+          "id": "d",
+          "text": "Chiffrer l'eau et l'électricité réellement consommées"
+        },
+        {
+          "id": "e",
+          "text": "Demander des offres avant de passer la première commande"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le retour d'expérience est un bilan après l'achat : technique (pannes), commercial (prix) et financier (coût d'usage). Compter à l'arrivée relève de la réception. Demander des offres précède la commande.",
+      "difficulty": 2
+    }
+  ]
+}

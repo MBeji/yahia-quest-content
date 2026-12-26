@@ -56,3 +56,20 @@ Réponse finale courte : notions, nombre de questions, taux de clé la plus long
 - **Exemple qui masque un coefficient** (w = −1, a = 1) : prends une valeur qui montre le rôle du coefficient.
 - **Explication** : aucun rang (« les deux dernières ») ; une même lettre ne désigne pas deux objets dans une section.
 - `01-pratique` : difficulté 1, 50 / 10, comme les chapitres 01 à 04.
+
+## Constats des audits 07 et 08
+
+- **Rejouer le cours est le défaut le plus fréquent** : aucune question ne reprend un exemple, un `::: verifie` ou une phrase du cours avec d'autres nombres. Avant de rendre, mets chaque question face aux exemples et `::: verifie` de sa section, une par une : la démarche ou la donnée de départ doit changer.
+- Compare aussi aux **missions d'examen** du Bac (`content/math-bac-techniques/`), pas seulement aux quiz et exercices.
+- **Une étiquette par erreur réelle** : pour chaque distracteur, écris le calcul fautif qui le donne ; l'étiquette nomme cette erreur-là. Pas d'étiquette passe-partout.
+- Chaque piège de `coursePitfalls` est exécuté par au moins un distracteur étiqueté.
+- Une clé ne doit pas se trouver en testant un cas simple (n = 0) ni en écartant des options que l'énoncé interdit.
+- Une règle s'énonce avec sa condition, dans le cours et dans le résumé.
+
+## Constats des audits 10 et 11
+
+- **Vecteurs dans une figure** : jamais le caractère U+20D7 (i⃗) dans un `<text>` de SVG, il peut s'afficher « i□ ». Lettre seule dans `<text>`, flèche tracée : pour une lettre centrée en (x ; y), `<path d="M(x−6) (y−14) H(x+5) M(x+2) (y−17) L(x+6) (y−14) L(x+2) (y−11)" fill="none" stroke="…" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>` (coordonnées calculées). Dans le texte du cours, i⃗ reste permis.
+- **La figure trace les valeurs du texte** : si le texte dit π/3, l'angle dessiné fait 60°.
+- **Une option juste sous une autre convention** est une deuxième réponse juste : l'énoncé fixe la convention.
+- Une notion testée a un exemple calculé au cours.
+- Clés réparties dès l'écriture sur a, b, c, d.

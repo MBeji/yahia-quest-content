@@ -1,0 +1,164 @@
+{
+  "title": "⭐⭐ Révision : Nier, retourner, comparer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans la table de vérité de trois propositions p, q et r, combien de lignes donnent exactement deux propositions vraies ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "La table a 8 lignes. Celles qui contiennent exactement deux 1 sont (1 ; 1 ; 0), (1 ; 0 ; 1) et (0 ; 1 ; 1) : il y en a 3. La ligne (1 ; 1 ; 1) en contient trois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est un réel. Quelle est la contraposée de l'implication suivante ?\nx² ≠ 25 ⇒ x ≠ 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≠ 5 ⇒ x² ≠ 25",
+          "misconceptionTag": "math.log.implication-et-reciproque-confondues"
+        },
+        {
+          "id": "b",
+          "text": "x² = 25 ⇒ x = 5"
+        },
+        {
+          "id": "c",
+          "text": "x = 5 ⇒ x² ≠ 25"
+        },
+        {
+          "id": "d",
+          "text": "x = 5 ⇒ x² = 25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec p : x² ≠ 25 et q : x ≠ 5, la contraposée est non q ⇒ non p, soit x = 5 ⇒ x² = 25. La formule x ≠ 5 ⇒ x² ≠ 25 est la réciproque (fausse : x = −5). « x² = 25 ⇒ x = 5 » nie les deux parties sans les échanger. « x = 5 ⇒ x² ≠ 25 » les échange, mais oublie de nier x² ≠ 25.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un robot est décrit par : « Il est rapide ou précis. » Quelle est la négation de cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'est pas rapide ou pas précis",
+          "misconceptionTag": "math.log.negation-et-ou-non-echanges"
+        },
+        {
+          "id": "b",
+          "text": "Il n'est ni rapide ni précis"
+        },
+        {
+          "id": "c",
+          "text": "Il est à la fois rapide et précis"
+        },
+        {
+          "id": "d",
+          "text": "Il n'est pas rapide mais il est précis"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par les lois de Morgan, non (p ∨ q) a la même valeur que (non p) ∧ (non q) : ni rapide ni précis. « Pas rapide ou pas précis » est la négation du « et » : un robot rapide mais imprécis la vérifie tout en vérifiant la phrase initiale. « À la fois rapide et précis » remplace le « ou » par « et » sans rien nier.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Lesquels de ces énoncés sont des propositions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17 est un multiple de 3"
+        },
+        {
+          "id": "b",
+          "text": "x + 2 > 0"
+        },
+        {
+          "id": "c",
+          "text": "Tout carré est un losange"
+        },
+        {
+          "id": "d",
+          "text": "Quelle heure est-il ?"
+        },
+        {
+          "id": "e",
+          "text": "IR est inclus dans IN"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "17 n'est pas multiple de 3 et IR n'est pas inclus dans IN : deux propositions fausses, mais tranchées. « Tout carré est un losange » est vraie. « x + 2 > 0 » dépend de x (fonction propositionnelle) et une question n'est ni vraie ni fausse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une classe de 30 élèves, 18 sont inscrits au club de robotique, 12 au club d'échecs et 5 aux deux clubs. Combien d'élèves ne sont inscrits à aucun des deux ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les inscrits à au moins un club forment la réunion : 18 + 12 − 5 = 25, car les 5 élèves des deux clubs seraient comptés deux fois. Les élèves hors de la réunion sont 30 − 25 = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A = {n ∈ IN ; n multiple de 6} et B = {n ∈ IN ; n multiple de 3}. Quelle relation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A ⊂ B"
+        },
+        {
+          "id": "b",
+          "text": "B ⊂ A"
+        },
+        {
+          "id": "c",
+          "text": "A = B"
+        },
+        {
+          "id": "d",
+          "text": "A ∩ B = Ø"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un multiple de 6 s'écrit 6k = 3 × (2k) : l'implication « n multiple de 6 ⇒ n multiple de 3 » est vraie, donc A ⊂ B. La réciproque est fausse (n = 3 est dans B et pas dans A), d'où ni B ⊂ A ni A = B ; et 6 est dans les deux ensembles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans IR, A = {x ∈ IR ; −2 ≤ x < 3}. Quelle condition définit le complémentaire de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≤ −2 ou x > 3",
+          "misconceptionTag": "math.log.negation-inegalite"
+        },
+        {
+          "id": "b",
+          "text": "x < −2 et x ≥ 3",
+          "misconceptionTag": "math.log.negation-et-ou-non-echanges"
+        },
+        {
+          "id": "c",
+          "text": "x < −2 ou x > 3",
+          "misconceptionTag": "math.log.negation-inegalite"
+        },
+        {
+          "id": "d",
+          "text": "x < −2 ou x ≥ 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A est défini par (x ≥ −2) et (x < 3). La négation d'un « et » est un « ou » avec chaque condition niée : x < −2 ou x ≥ 3. La borne 3, exclue de A, appartient au complémentaire, et −2, inclus dans A, n'y est pas. « x < −2 et x ≥ 3 » ne contient aucun réel.",
+      "difficulty": 3
+    }
+  ]
+}

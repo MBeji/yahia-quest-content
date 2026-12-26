@@ -120,3 +120,20 @@ Chapitres 09 à 13 :
 - **Chaque lettre d'un énoncé est définie dans l'énoncé** (hauteurs, rₙ, G et G′).
 - **Un symbole d'un chapitre ultérieur** (n!, card) est défini avant usage, et une même lettre ne désigne pas deux choses.
 - Quand la règle du manuel diffère de celle de 2ᵉ (médiane), dis-le à l'élève et rappelle la règle dans l'énoncé.
+
+Chapitres 14 à 16 :
+
+- **Les `::: verifie` se recalculent par script comme les questions**, sens des rotations et des angles compris (ch. 16 : un sens inversé,
+  seul point bloquant de la campagne à ce jour).
+- **Deux options d'un QCM ne désignent jamais le même objet** : ensembles de solutions modulo kπ ou 2kπ, angles, fractions, vecteurs.
+- **« Admis » se dit seulement de ce que le manuel admet** ; si la preuve est annoncée, elle est dans le chapitre, et courte.
+- L'énoncé ne donne pas la réponse, même sous une autre lettre ou une autre écriture ; une donnée inutile est un indice, retire-la.
+- Un `::: verifie` ne reprend ni les nombres d'une question ni ceux d'un exemple.
+
+Chapitres 17 à 19 :
+
+- **Teste par script la vérité de CHAQUE option** d'un QCM ou d'un `multi`, pas seulement celle de la clé (ch. 19 : deux options vraies).
+- **Une méthode dont une mission se sert a son exemple développé dans le cours**, même si le manuel ne la donne que dans une activité.
+- Une propriété sans preuve le dit (« admise ici ») ; une preuve traite les cas 0 et 1, et l'ensemble est exact (ℕ ou ℕ*).
+- Les annales et devoirs du bac comptent dans la recherche de doublons : compare énoncé par énoncé, pas par mots-clés.
+- Dans les `multi`, le nombre de bonnes réponses varie d'une question à l'autre.

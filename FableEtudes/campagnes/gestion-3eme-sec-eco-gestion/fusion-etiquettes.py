@@ -13,7 +13,7 @@ for n in sys.argv[1:]:
         if k in d: continue
         if k not in used: print("inutilisée :", k); continue
         assert v["subject"] == "gestion" and set(v["labels"]) == {"fr", "en", "ar"}, k
-        new[k] = v
+        v["labels"] = {l: t.rstrip(". ") for l, t in v["labels"].items()}; new[k] = v
 if new:
     body = json.dumps(new, ensure_ascii=False, indent=2)[1:]
     txt = txt.rstrip()[:-1].rstrip() + "," + body + "\n"

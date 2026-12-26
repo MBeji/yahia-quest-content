@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐ Révision : Centres et composées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, ABCD est un losange avec (AB⃗, AD⃗) ≡ π/3 [2π]. La rotation de centre A qui envoie D sur B a pour mesure principale kπ/3. Calculer k.",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "AD = AB et (AD⃗, AB⃗) ≡ −(AB⃗, AD⃗) ≡ −π/3, donc k = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, on donne A(1 ; 0) et A′(5 ; 2). Quel est le centre de la rotation d'angle π/2 qui envoie A sur A′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4 ; −1)",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 1)",
+          "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 5)",
+          "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour Ω(2 ; 3) : ΩA⃗(−1 ; −3) et le quart de tour direct donne (3 ; −1) = ΩA⃗′. Le point (4 ; −1) donne le quart de tour indirect.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le plan orienté, toutes ces rotations ont le même centre O ; on note R(α) la rotation de centre O et d'angle α. Associe à chaque composée sa nature.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "R(π/3)∘R(2π/3)"
+        },
+        {
+          "id": "l2",
+          "text": "R(π/4)∘R(−π/4)"
+        },
+        {
+          "id": "l3",
+          "text": "R(3π/4)∘R(3π/4)"
+        },
+        {
+          "id": "l4",
+          "text": "R(−π/6)∘R(2π/3)"
+        },
+        {
+          "id": "r1",
+          "text": "Symétrie centrale de centre O"
+        },
+        {
+          "id": "r2",
+          "text": "Identité du plan"
+        },
+        {
+          "id": "r3",
+          "text": "R(−π/2)"
+        },
+        {
+          "id": "r4",
+          "text": "R(π/2)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "On ajoute les angles : π, puis 0, puis 3π/2 ≡ −π/2, puis π/2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct, la rotation f associe à M(x ; y) le point M′(x′ ; y′) avec x′ = −y + 4 et y′ = x − 2. Calculer la somme des coordonnées de son centre.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Le centre est invariant : x = −y + 4 et y = x − 2. On trouve x = 3 et y = 1, de somme 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, les cercles C de centre I, rayon 2, et C′ de centre J, rayon 5, sont tangents extérieurement. R est la rotation de centre I et d'angle π/3, et J′ = R(J). Calculer la distance JJ′.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Les cercles sont tangents extérieurement : IJ = 2 + 5 = 7. Comme IJ′ = IJ et l'angle en I vaut π/3, le triangle IJJ′ est équilatéral : JJ′ = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une rotation envoie A sur C et B sur D. Un élève veut construire son centre Ω. Quelle étape est fausse ? ① Comme la rotation envoie A sur C, on a ΩA = ΩC. ② Donc Ω est sur la médiatrice de [AC]. ③ De même, Ω est sur la médiatrice de [CD]. ④ Si les deux médiatrices tracées sont sécantes, Ω est leur point commun.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ③"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ①"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ②"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ④"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'image de B est D : ΩB = ΩD, donc Ω est sur la médiatrice de [BD], et non sur celle de [CD].",
+      "difficulty": 2
+    }
+  ]
+}

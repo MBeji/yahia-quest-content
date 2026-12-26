@@ -1,0 +1,112 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : La chaîne de montage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On répartit 5 pièces distinctes entre deux bacs, B₁ et B₂, chaque bac recevant au moins une pièce. Combien de répartitions sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "25",
+          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque pièce reçoit un bac : 2⁵ = 32 applications. On retire les deux cas où toutes vont dans le même bac : 32 − 2 = 30. Le nombre 31 n'en retire qu'un.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On range sur une étagère 3 livres de maths, 4 de physique et 2 d'informatique, tous distincts, ceux d'une même matière restant côte à côte. Combien de rangements sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1728"
+        },
+        {
+          "id": "b",
+          "text": "288"
+        },
+        {
+          "id": "c",
+          "text": "362880"
+        },
+        {
+          "id": "d",
+          "text": "38",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On ordonne les 3 blocs (3! = 6), puis les livres dans chaque bloc (3! × 4! × 2! = 288) : 6 × 288 = 1728. Le nombre 288 oublie l'ordre des blocs et 362880 = 9! oublie la contrainte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de codes de 4 chiffres (de 0 à 9, le premier pouvant être 0) contiennent exactement deux fois le chiffre 7 ? Saisir un nombre.",
+      "answerKey": {
+        "value": 486
+      },
+      "explanation": "On choisit les 2 places des 7 : C₄² = 6. Chacune des 2 autres places reçoit un des 9 chiffres différents de 7 : 9² = 81. Total : 6 × 81 = 486.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coefficient de x² dans le développement de (1 + ax)⁶, avec a > 0, vaut 135. Que vaut a ? Saisir un nombre.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le terme en x² est C₆² (ax)² = 15a²x². De 15a² = 135 on tire a² = 9, et a > 0 donne a = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "D'un jeu de 32 cartes (4 couleurs de 8 cartes, avec un seul roi dans chaque couleur), on tire simultanément 4 cartes. Combien de mains contiennent exactement un roi et exactement deux cœurs ? Saisir un nombre.",
+      "answerKey": {
+        "value": 2793
+      },
+      "explanation": "Avec le roi de cœur : 1 autre cœur (7) et 2 cartes ni roi ni cœur (C₂₁² = 210), soit 1470. Avec un autre roi (3) : 2 cœurs non rois (C₇² = 21) et 1 carte ni roi ni cœur (21), soit 1323. Total 2793.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On choisit 3 techniciens parmi 6 et 2 ingénieurs parmi 4, puis on aligne les 5 personnes choisies pour une photo, un ingénieur à chaque extrémité. Combien de photos différentes sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "720",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "b",
+          "text": "1440"
+        },
+        {
+          "id": "c",
+          "text": "14400"
+        },
+        {
+          "id": "d",
+          "text": "240"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Choix : C₆³ × C₄² = 20 × 6 = 120. Alignement : 2 façons de placer les ingénieurs aux extrémités, puis 3! = 6 ordres pour les techniciens au milieu, soit 12. Total : 120 × 12 = 1440. Le nombre 14400 = 120 × 5! oublie la contrainte, et 720 oublie que les ingénieurs peuvent échanger leurs places.",
+      "difficulty": 3
+    }
+  ]
+}
