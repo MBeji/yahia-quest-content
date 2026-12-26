@@ -1,0 +1,161 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Volumes cachés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Repère orthonormé direct : D passe par A(1, 0, 2), dirigée par u⃗(1, 1, 0) ; D′ passe par B(3, 1, h), dirigée par v⃗(1, −1, 2). Pour quels réels h leur perpendiculaire commune (HH′) donne-t-elle HH′ = √3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h = 0 seulement",
+          "misconceptionTag": "math.num.valeur-absolue-une-seule-solution"
+        },
+        {
+          "id": "b",
+          "text": "h = 3 seulement"
+        },
+        {
+          "id": "c",
+          "text": "h = 3/2 ou h = 9/2"
+        },
+        {
+          "id": "d",
+          "text": "h = 0 ou h = 6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (2, −2, −2), de norme 2√3, et (u⃗ ∧ v⃗).AB⃗ = 6 − 2h. Il faut |6 − 2h|/(2√3) = √3, soit |6 − 2h| = 6 : h = 0 ou h = 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(AB⃗ ∧ AC⃗).AD⃗ = −12 et E est le symétrique de D par rapport à A. Que vaut (AC⃗ ∧ AB⃗).AE⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "b",
+          "text": "−12"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Échanger les facteurs change le signe, et AE⃗ = −AD⃗ le change une seconde fois : le produit mixte vaut encore −12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le triangle ABC, AB = 3, AC = 8, l'aire vaut 6√3 et l'angle en A est obtus. Que vaut BC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√97"
+        },
+        {
+          "id": "b",
+          "text": "7",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "√85",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "d",
+          "text": "√73"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "6√3 = (1/2) × 3 × 8 × sin Â donne sin Â = √3/2, donc Â = 2π/3. Alors BC² = 9 + 64 − 2 × 3 × 8 × (−1/2) = 97.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le triangle ABC a pour aire 6. M est un point quelconque et w⃗ = MA⃗ ∧ MB⃗ + MB⃗ ∧ MC⃗ + MC⃗ ∧ MA⃗. Que vaut ‖w⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "Cela dépend de M"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En écrivant MB⃗ = MA⃗ + AB⃗ et MC⃗ = MA⃗ + AC⃗, tous les termes en MA⃗ s'éliminent : w⃗ = AB⃗ ∧ AC⃗, de norme deux fois l'aire, soit 12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un tétraèdre de volume 7 et AE⃗ = 2AB⃗ − AC⃗ + 3AD⃗. Quel est le volume du tétraèdre ABCE ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(AB⃗ ∧ AC⃗) est orthogonal à AB⃗ et à AC⃗ : seul le terme 3AD⃗ reste. Le produit mixte, donc le volume, est multiplié par 3 : 21.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé direct : A(3, 0, 0), B(4, 2, 2) et M(0, t, 4), où t est un réel. Quelle est la plus petite aire possible du triangle ABM ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3√5"
+        },
+        {
+          "id": "b",
+          "text": "6√5",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "c",
+          "text": "5√2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(1, 2, 2) et AM⃗(−3, t, 4) donnent AB⃗ ∧ AM⃗ = (8 − 2t, −10, t + 6). Le carré de la norme vaut 5t² − 20t + 200 = 5(t − 2)² + 180 : son minimum, 180, est atteint pour t = 2. L'aire vaut alors √180/2 = 3√5.",
+      "difficulty": 3
+    }
+  ]
+}
