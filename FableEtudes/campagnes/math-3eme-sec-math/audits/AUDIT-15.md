@@ -75,5 +75,6 @@ correction de l'auditeur (preuve des formules, ci-dessous).
   Étiquettes lisibles, rien ne se touche, légende conforme.
 - **m3, m4, m6, m7** : textes posés et justes. **m5** (rendu) : « r » et « −1/2 » sont dégagés.
 - **m8** : pratique Q3, M(−2√3, 2) donne r = 4 et θ = 5π/6 ; chaque distracteur redonne un autre point, étiquettes justes.
-- **Gates** : `content:check`, `content:figures:check` et `content:qa:strict` sortent en 0. `content:tranche` : clé la plus longue 0/14 ;
+- **Gates** : `content:check` et `content:figures:check` passent. `content:qa:strict` sort en 1 pour 14 erreurs, toutes dans le chapitre 17
+  (étiquettes `math.cplx.*` non déclarées) ; aucune ligne sur le 15. `content:tranche` : clé la plus longue 0/14 ;
   mêmes six paires proches qu'à l'audit, déjà lues et justifiées.
