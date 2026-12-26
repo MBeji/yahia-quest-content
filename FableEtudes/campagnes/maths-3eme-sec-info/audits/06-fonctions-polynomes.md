@@ -102,3 +102,20 @@ Les 11 rendus sont lisibles, sans étiquette coupée ni fuite de clé. Coordonn�
 ## Verdict
 
 30 questions re-résolues. **0 BLOCKER, 8 MAJOR, 13 MINOR.** Publiable après correction des MAJOR ; contre-vérifier les cinq questions remplacées (M4 à M8) et la figure de M1.
+
+## Contre-vérification
+
+Portée : seulement les endroits modifiés depuis `660927f5f`. Les numéros sont ceux du fichier corrigé (pratique : l'ancien n° 4 est devenu n° 3, l'appariement est n° 4).
+
+- **Corrections** : M1 à M8 et les 13 MINOR sont en place.
+- **Questions remplacées ou retouchées** (quiz 1 ; pratique 3, 4, 5, 6, 7 ; boss 4 ; révision 1 et 6 ; défi 4) : clés justes et uniques, chaque erreur citée redonne son distracteur.
+  - Quiz 1 (écart voulu) : sommet (−5 ; 2), donc y = (x + 5)² + 2 ; x − 5 va à droite, − 2 descend. Expression et vecteur introuvables ailleurs dans `content/math-*`.
+  - Boss 4 : m = −4 donne {0 ; 2}, m = 0 donne {0 ; 4}, m = −3 donne {0 ; 1 ; 3}, m = −5 donne {0}. Clé confirmée.
+- **Cours et résumé** : lecture du tableau, forme a(x − p)² + q et direction (y'Oy) relues ; justes, cohérentes entre elles et avec le chapitre 03. Plus de f(J) ni de « point anguleux ».
+- **Doublons** : recherche par motifs (expressions et tâches), cours et résumés de `content/math-*` compris : aucun remplacement déjà résolu dans un cours.
+- **Figure de la pratique 3** : courbe de x³ − 3x² + 3 (écart maximal 0,02), prolongée jusqu'à (−1,1 ; −1,96) ; le croisement avec y = −1 en x = −1 est net, graduations −1 et −2 lisibles, rien de coupé.
+- **Forme** : difficultés non décroissantes ; clés a 4, b 4, c 5, d 4 ; aucune clé strictement la plus longue. 375 px : 0 débordement.
+
+Aucun nouveau défaut. Gates du moteur non lancés par l'auditeur.
+
+**Verdict : publiable** (0 BLOCKER, 0 MAJOR, 0 MINOR restant).
