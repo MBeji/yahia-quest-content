@@ -96,3 +96,22 @@ résultat dit « admis », la division euclidienne, est énoncé sans preuve au 
 **Figure.** Rendue avec `content:figures:preview` : carrés 12, 12, 9 et 3, 3, 3 à l'échelle, textes lisibles, légende juste.
 
 **Forme.** 13 QCM à clé unique : clé strictement la plus longue 0 fois, strictement la plus courte 0 fois. Étiquettes d'erreur toutes conformes au distracteur.
+
+## Contre-vérification
+
+**Verdict : CONFORME. 0 BLOCKER, 0 MAJOR, 0 MINOR restant.** B1, M1 et m1 à m9 sont appliqués, constat fait sur les fichiers.
+
+- **Options** : la vérité de chaque option des 13 QCM et des 3 `multi` a été testée par script (`scratchpad/audit-19/contre.py`, options vraies comparées aux
+  clés du fichier), sauf quiz Q1, question de méthode relue à la main. Une seule option vraie par QCM. Défi Q2 (12) : c seule vraie. Boss Q6 : a, c et e
+  vraies, b et d fausses.
+- **Valeurs** : les 11 réponses numériques sont confirmées, dont 5970 et 285 ; `::: verifie` « éliminer l'inconnue » : 1, 3 et 9, toutes atteintes.
+  Associations et rangement inchangés, déjà vérifiés au premier passage.
+- **Preuves ajoutées** : justes. Premières propriétés : a non nul permet de simplifier. Combinaisons : c dans ℕ*, a ≥ b posé. PGCD : a, b, k dans ℕ*. Gauss
+  étendu à c = 0, donc applicable aux équations dans ℕ et au k du PPCM. Un manque corrigé par moi dans `cours.md` : la preuve du PPCM ne disait pas que
+  da′b′ est lui-même un multiple commun (une phrase ajoutée).
+- **Critères « vus en 2ᵉ, admis ici »** : vrai. `math-2eme-sec-sciences-info/04-arithmetique` énonce les critères de 3, 8, 9 et 11 ; il justifie 8, puis 3
+  et 9 sur quatre chiffres, et donne pour 11 l'idée sans preuve générale. Acceptable : le manuel demande seulement d'« énoncer les règles » de 4, 8 et 11
+  (p.129, act. 2) et utilise celles de 3 et 9 sans les démontrer.
+- **Contrôles** : `content:check` et `content:figures:check` passent. `content:qa:strict` sort en erreur : 17 erreurs, toutes au chapitre 20 (étiquettes non
+  fusionnées), aucune ligne sur le 19. `content:tranche` (chapitre 19) passe, clé la plus longue 0/13, avec deux paires proches : boss Q2 et défi Q3, jugée plus
+  haut et gardée ; quiz Q4 et Q5, qui ne partagent que l'ouverture « Soit a et b deux entiers naturels non nuls » (Euclide d'un côté, PPCM de l'autre).

@@ -275,7 +275,7 @@ Quand se rallumeront-ils ensemble ?
 - **(a ∧ b) × (a ∨ b) = ab.**
 :::
 
-Preuve des deux dernières : on pose d = a ∧ b, a = da′ et b = db′. Un multiple commun s'écrit ak. Comme b divise ak, b′ divise a′k. Or a′ ∧ b′ = 1, donc b′ divise k. Les multiples communs sont donc les multiples de da′b′ : a ∨ b = da′b′, et d × da′b′ = ab. Les deux premières en découlent, avec les propriétés du PGCD.
+Preuve des deux dernières : on pose d = a ∧ b, a = da′ et b = db′. Un multiple commun s'écrit ak. Comme b divise ak, b′ divise a′k. Or a′ ∧ b′ = 1, donc b′ divise k. Réciproquement, da′b′ = ab′ = ba′ est un multiple commun. Les multiples communs sont donc les multiples de da′b′ : a ∨ b = da′b′, et d × da′b′ = ab. Les deux premières en découlent, avec les propriétés du PGCD.
 
 ::: exemple Les deux voyants
 
