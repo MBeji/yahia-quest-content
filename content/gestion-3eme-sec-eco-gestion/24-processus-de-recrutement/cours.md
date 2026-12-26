@@ -159,11 +159,11 @@ On écrit « il nous faut quelqu'un comme Mme Salwa : même âge, mêmes habitud
 :::
 
 ::: verifie
-« Saisit les factures » et « connaît un logiciel de comptabilité » : quelle phrase va dans le profil ?
+Un recruteur cherche le niveau de rigueur attendu d'un futur comptable. Dans quel document le trouve-t-il ?
 
 ---
 
-« Connaît un logiciel de comptabilité » : c'est une capacité de la personne. L'autre phrase décrit le travail.
+Dans le profil de poste, qui donne le niveau attendu pour chaque capacité.
 :::
 
 ::: retenir
@@ -203,8 +203,8 @@ Une annonce se rédige en cinq rubriques.
 
 :::
 
-::: piege Croire qu'une personne connue est forcément un candidat interne
-On écrit « il connaît la maison, c'est un recrutement interne ». Cela tente, car son visage est familier. Mais est interne le salarié en place : une personne extérieure au personnel reste un candidat externe.
+::: piege Croire que recruter, c'est publier une annonce
+On écrit « un poste à pourvoir, donc une annonce ». Cela tente, car l'annonce est le moyen le plus visible. Mais il faut d'abord regarder les salariés en place, puis choisir le moyen selon le profil.
 :::
 
 ::: verifie
@@ -283,7 +283,7 @@ Aucune méthode ne montre tout.
 
 ::: exemple L'entretien d'une hôtesse d'accueil
 
-1. Avant : le recruteur relit le dossier et le profil, puis prépare les mêmes questions pour chaque candidate.
+1. Avant : le recruteur relit le dossier et le profil, puis prépare ses questions.
 2. Pendant : il les reçoit au calme. Une candidate détendue montre mieux ce qu'elle sait faire.
 3. Il observe le comportement et laisse poser des questions : elles peuvent montrer l'intérêt porté à l'entreprise.
 

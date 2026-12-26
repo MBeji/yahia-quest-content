@@ -1,0 +1,174 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil en formation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux recrues d'une boulangerie industrielle. Sans formation, le cumul à la fin de la 4e semaine est de 58 cartons. Avec formation, la recrue a fait 0, 14 et 26 cartons les trois premières semaines. Combien doit-elle en faire la 4e semaine pour avoir un cumul supérieur de 6 cartons à l'autre ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "cartons"
+      },
+      "explanation": "Cumul visé : 58 + 6 = 64. Cumul après 3 semaines : 0 + 14 + 26 = 40. Semaine 4 : 64 − 40 = 24 cartons.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Dans un atelier de reliure, deux recrues font, de la semaine 1 à la semaine 5 :\n• sans formation : 10, 16, 22, 26, 28 livres ;\n• avec formation : 0, 0, 20, 34, 40 livres.\nQue peut-on conclure à la fin de la semaine 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La recrue formée va plus vite, mais n'a pas rattrapé son retard total"
+        },
+        {
+          "id": "b",
+          "text": "La formation a échoué, puisque le total de la recrue formée reste plus bas",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        },
+        {
+          "id": "c",
+          "text": "La recrue formée a rattrapé son retard dès la semaine 4, où elle passe devant",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        },
+        {
+          "id": "d",
+          "text": "La recrue formée a perdu son avance, puisque son cumul est inférieur",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cumuls : 102 sans formation, 94 avec. La recrue formée fait plus par semaine depuis la semaine 4, mais il lui manque encore 8 livres : le suivi doit continuer.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Note d'un directeur. Coche les phrases fausses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "« Nos apprentis suivent une formation initiale, car ils apprennent un métier. »"
+        },
+        {
+          "id": "b",
+          "text": "« Le stage imposé par une école chez nous est continu, car il a lieu ici. »",
+          "misconceptionTag": "gestion.formation.mode-initial-confondu"
+        },
+        {
+          "id": "c",
+          "text": "« Les cours du soir de nos salariés sont initiaux, car on y apprend. »",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "d",
+          "text": "« La journée de notre juriste avec d'autres sociétés est inter-entreprises, car les participants sont mêlés. »"
+        },
+        {
+          "id": "e",
+          "text": "« L'élève en alternance n'est pas en formation initiale, car elle est en entreprise. »",
+          "misconceptionTag": "gestion.formation.mode-initial-confondu"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le lieu ne décide pas : un stage d'école fait partie d'une formation initiale, comme l'alternance. Les salariés en activité suivent une formation continue, même s'ils apprennent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Donnée de l'exercice (dispositif d'une date passée), trois aides : la ristourne sur la TFP, l'aide liée aux investissements technologiques et le PRONAFOC. Une société a déjà utilisé toute la ristourne que lui permet sa TFP. Elle doit former à une ligne robotisée qu'elle vient d'acheter, et former ses magasiniers à tenir les fiches de stock, sans technologie nouvelle. Quel choix est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aide technologique pour la ligne, PRONAFOC pour les magasiniers"
+        },
+        {
+          "id": "b",
+          "text": "PRONAFOC pour la ligne, aide technologique pour les magasiniers",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "c",
+          "text": "Aide technologique pour les deux, puisque la société a investi",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "d",
+          "text": "Une nouvelle ristourne pour les deux, puisque la société paie la TFP",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La formation liée à la ligne robotisée relève de l'investissement technologique. Les fiches de stock n'y sont pas liées et la TFP est déjà utilisée : le PRONAFOC complète la ristourne.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Une société de Bizerte doit former 25 agents de saisie. Elle veut qu'ils s'exercent ensemble, sur ses propres dossiers, et les agents refusent les séances après le travail. Quelle formule répond à ces trois conditions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des cours du soir dans un institut de la ville",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Une formation à distance, suivie seul par chaque agent"
+        },
+        {
+          "id": "c",
+          "text": "Un séminaire intra-entreprise en journée"
+        },
+        {
+          "id": "d",
+          "text": "Un séminaire inter-entreprises en journée",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois conditions sont : ensemble, sur les dossiers de la société, en journée. Seul le séminaire réservé au personnel de la société les réunit toutes.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un an après une formation des tisserands, un rapport note :\n• commandes livrées à temps : de 86 % à 97 % ;\n• tapis à refaire : de 12 à 5 par mois ;\n• bénéfice en hausse, l'année où un métier à tisser plus rapide a aussi été acheté.\nLe rapport ne dit rien sur les tisserands eux-mêmes. Coche les conclusions que ces faits permettent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les délais et la qualité, deux résultats économiques, se sont améliorés"
+        },
+        {
+          "id": "b",
+          "text": "La hausse du bénéfice vient entièrement de la formation"
+        },
+        {
+          "id": "c",
+          "text": "La hausse du bénéfice peut avoir plusieurs causes, dont le nouveau métier à tisser"
+        },
+        {
+          "id": "d",
+          "text": "Il faut d'autres informations pour savoir si les tisserands sont satisfaits"
+        },
+        {
+          "id": "e",
+          "text": "Un objectif social est atteint, puisque le bénéfice augmente",
+          "misconceptionTag": "gestion.formation.economique-social-confondus"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les deux premiers chiffres sont économiques. Le bénéfice monte aussi avec la nouvelle machine. Rien ici ne renseigne sur la satisfaction ou la situation des tisserands.",
+      "difficulty": 3
+    }
+  ]
+}

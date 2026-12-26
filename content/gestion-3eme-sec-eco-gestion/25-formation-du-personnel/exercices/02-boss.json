@@ -1,0 +1,179 @@
+{
+  "title": "⚔️ Boss ⭐⭐⭐ : Les dossiers de formation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une feuille d'atelier donne les pièces faites par une recrue : 6, 11, 16, 19 et 20 pièces pour les semaines 1 à 5. La ligne des cumuls indique : 6, 17, 31, 50, 70. Quelle est la première semaine dont le cumul est faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La semaine 2",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        },
+        {
+          "id": "b",
+          "text": "La semaine 3"
+        },
+        {
+          "id": "c",
+          "text": "La semaine 4",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        },
+        {
+          "id": "d",
+          "text": "La semaine 5",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On refait la somme : 6, puis 17, puis 17 + 16 = 33 et non 31. Les cumuls suivants reprennent cette erreur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux recrues d'un atelier de chaussures. Semaines 1 et 2 : sans formation, 14 puis 18 paires ; avec formation, 0 puis 8 paires. Ensuite, chaque semaine, la recrue formée fait 25 paires et l'autre 19. Combien de semaines après la 2e faut-il à la recrue formée pour avoir le même cumul que l'autre ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "semaines"
+      },
+      "explanation": "Retard après la semaine 2 : (14 + 18) − (0 + 8) = 24 paires. Gain par semaine : 25 − 19 = 6. Il faut 24 ÷ 6 = 4 semaines.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une conserverie a formé ses ouvrières. Bilan :\n• les boîtes mal fermées sont passées de 9 % à 4 % ;\n• moins d'ouvrières disent vouloir partir ;\n• aucune n'a changé de poste ni de salaire, alors qu'elles l'espéraient.\nCoche les constats exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur espoir d'une meilleure situation est satisfait",
+          "misconceptionTag": "gestion.formation.attente-salarie-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Un objectif économique est servi : la qualité s'améliore"
+        },
+        {
+          "id": "c",
+          "text": "Il n'y a aucun effet social, puisque les salaires n'ont pas bougé",
+          "misconceptionTag": "gestion.formation.economique-social-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Elles se sont reconverties, puisqu'elles travaillent mieux",
+          "misconceptionTag": "gestion.formation.attente-salarie-confondue"
+        },
+        {
+          "id": "e",
+          "text": "La formation ne répond qu'en partie aux attentes des salariées"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Moins de boîtes mal fermées : objectif économique. Moins d'envies de départ : un effet social existe. Mais l'espoir de monter est déçu. Elles gardent leur emploi : pas de reconversion.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Programme d'une menuiserie :\n① un collègue montre aux ouvriers, à l'atelier, un nouveau réglage ;\n② un jeune sans métier apprend la menuiserie à l'atelier ;\n③ un futur vernisseur apprend ce métier dans un centre, pour la menuiserie ;\n④ la comptable en poste suit des cours du soir dans un institut.\nQuelle action est à la fois une formation continue et hors de l'entreprise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'action ①",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "b",
+          "text": "L'action ②",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "c",
+          "text": "L'action ③",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "d",
+          "text": "L'action ④"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Continue : la personne est déjà en activité. Hors de l'entreprise : à l'institut. Le futur vernisseur est aussi hors de l'entreprise, mais il apprend un métier : formation initiale.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Donnée de l'exercice (dispositif d'une date passée), trois aides : la ristourne sur la TFP, l'aide liée aux investissements technologiques et le PRONAFOC. Une société paie la TFP et achète un procédé de teinture nouveau qu'elle doit apprendre à maîtriser. Son voisin, un artisan teinturier, n'est pas soumis à la TFP. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La société obtient le remboursement du prix de son nouveau matériel",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "b",
+          "text": "Une partie des dépenses de formation liées au procédé peut être couverte"
+        },
+        {
+          "id": "c",
+          "text": "La société peut déduire de sa TFP une partie ou la totalité, selon un barème"
+        },
+        {
+          "id": "d",
+          "text": "L'artisan peut obtenir la même ristourne que la société",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "e",
+          "text": "L'aide liée à la technologie paie les salaires du voisin",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "f",
+          "text": "L'artisan peut demander le PRONAFOC pour former son personnel"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "Les aides portent sur la formation, pas sur le prix du matériel. La ristourne suppose une TFP payée. L'artisan relève du PRONAFOC, et l'aide de la société ne va pas au voisin.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le service de paie d'une société est supprimé ; ses trois employées passeront à l'accueil des clients. La direction leur propose un stage pour mieux maîtriser le logiciel de paie. Quelle critique est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il faut une formation initiale, réservée aux personnes sans emploi",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Le stage convient, car elles perfectionnent des compétences déjà acquises",
+          "misconceptionTag": "gestion.formation.attente-salarie-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Il faut les préparer à l'accueil, leur futur emploi"
+        },
+        {
+          "id": "d",
+          "text": "Le stage convient à condition d'être suivi hors de la société"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Elles changent d'emploi : il faut les reconvertir vers l'accueil. Mieux maîtriser la paie sert un emploi qu'elles quittent, où que le stage ait lieu.",
+      "difficulty": 3
+    }
+  ]
+}
