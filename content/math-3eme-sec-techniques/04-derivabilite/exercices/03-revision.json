@@ -40,53 +40,36 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour laquelle de ces fonctions a-t-on f''(x) = −9 f(x) pour tout réel x ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "x ↦ cos 9x",
-          "misconceptionTag": "math.deriv.facteur-interne-oublie"
-        },
-        {
-          "id": "b",
-          "text": "x ↦ 9 cos x"
-        },
-        {
-          "id": "c",
-          "text": "x ↦ cos 3x"
-        },
-        {
-          "id": "d",
-          "text": "x ↦ cos x + 9"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Pour f(x) = cos 3x, f'(x) = −3 sin 3x puis f''(x) = −9 cos 3x = −9 f(x).",
+      "type": "numeric",
+      "prompt": "Soit f(x) = x sin x. Que vaut f''(0) ? Saisir un nombre.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Le produit donne f'(x) = sin x + x cos x. On dérive encore : f''(x) = cos x + cos x − x sin x = 2 cos x − x sin x. En 0, il reste 2 cos 0 = 2.",
       "difficulty": 2
     },
     {
-      "prompt": "Le taux de f entre 1 et 1 + h vaut 2,1 puis 2,01 puis 2,001 pour h = 0,1 ; 0,01 ; 0,001. Il vaut −1,9 puis −1,99 puis −1,999 pour h = −0,1 ; −0,01 ; −0,001. Que suggèrent ces valeurs ?",
+      "prompt": "On sait que f est dérivable sur [0, 3], et aussi sur [3, 6]. Quelle affirmation est certaine ?",
       "options": [
         {
           "id": "a",
-          "text": "f'(1) vaut 0, moyenne des deux côtés"
+          "text": "f est dérivable en 3"
         },
         {
           "id": "b",
-          "text": "f'(1) vaut 2, d'après les taux à droite",
-          "misconceptionTag": "math.lim.un-seul-cote-regarde"
+          "text": "f n'est pas dérivable en 3"
         },
         {
           "id": "c",
-          "text": "f n'est pas continue au point 1"
+          "text": "f a une demi-tangente verticale en 3"
         },
         {
           "id": "d",
-          "text": "f n'est pas dérivable au point 1"
+          "text": "f'_g(3) et f'_d(3) existent"
         }
       ],
       "correctOption": "d",
-      "explanation": "À droite, le taux semble tendre vers 2 ; à gauche, vers −2. Deux nombres dérivés différents : f ne semble pas dérivable en 1. Les valeurs ne disent rien d'un défaut de continuité.",
+      "explanation": "Dérivable sur [0, 3] entraîne dérivable à gauche en 3 ; dérivable sur [3, 6] entraîne dérivable à droite en 3. Rien ne dit que ces deux nombres finis sont égaux : f peut être dérivable en 3 ou y avoir un point anguleux.",
       "difficulty": 2
     },
     {
