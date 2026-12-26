@@ -1,0 +1,160 @@
+{
+  "title": "⚔️ Boss ⭐⭐⭐ : Le contrôleur de la paie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La laiterie Laitazur applique le régime de 40 heures : majoration de 25 % pour les heures 41 à 48, de 50 % au-delà. Un laitier, à 3 D l'heure normale, a fait 53 heures dans la semaine. Le comptable a payé les 13 heures supplémentaires à 25 %. Combien lui doit-on encore, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,750"
+        },
+        {
+          "id": "b",
+          "text": "7,500",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "c",
+          "text": "9,750",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "d",
+          "text": "22,500",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seules les heures 49 à 53, soit 5 heures, relèvent de 50 %. Il manque 25 % de 3 D par heure : 5 × 3 × 0,25 = 3,750 D. Le reste est déjà payé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une infirmière d'une clinique privée reçoit 537,500 D de net à payer. Sa paie porte une retenue d'IRPP de 70,500 D, un acompte de 90 D et une opposition de 40 D. La cotisation CNSS salariale est de 7,75 % du brut (donnée de l'exercice). Quel est son salaire brut, en D ?",
+      "answerKey": {
+        "value": 800,
+        "unit": "D"
+      },
+      "explanation": "Salaire imposable : 537,500 + 90 + 40 + 70,500 = 738 D. Il reste 0,9225 du brut : 738 ÷ 0,9225 = 800 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Deux entreprises ont chacune 3 000 D de salaires bruts ce mois-ci : une usine de câbles (industrie) et un magasin de meubles (commerce). Données : CNSS salariale 7,75 %, CNSS patronale 16 %, TFP 1 % dans l'industrie et 2 % dans le commerce, FOPROLOS 1 %. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le magasin retient sur ses salariés une CNSS plus forte que l'usine"
+        },
+        {
+          "id": "b",
+          "text": "Chacune supporte 480 D de cotisation patronale"
+        },
+        {
+          "id": "c",
+          "text": "Le magasin paie 60 D de FOPROLOS, le double de l'usine"
+        },
+        {
+          "id": "d",
+          "text": "La TFP du magasin dépasse de 30 D celle de l'usine"
+        },
+        {
+          "id": "e",
+          "text": "Les charges salariales de l'usine sont de 3 540 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Les taux CNSS ne dépendent pas du secteur ici : 3 000 × 0,16 = 480 D. TFP : 60 D contre 30 D. FOPROLOS : 30 D dans les deux cas. Usine : 3 000 + 480 + 30 + 30 = 3 540 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur un trimestre, la société Marbrazur (secteur privé) a retenu 558 D de CNSS sur les paies, au taux salarial de 7,75 %. Le taux patronal est de 16 % (données de l'exercice). Quel montant total doit-elle verser à la CNSS pour ce trimestre, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "558",
+          "misconceptionTag": "gestion.paie.versement-cnss-mal-compris"
+        },
+        {
+          "id": "b",
+          "text": "647,280",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "1 152",
+          "misconceptionTag": "gestion.paie.versement-cnss-mal-compris"
+        },
+        {
+          "id": "d",
+          "text": "1 710"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Brut du trimestre : 558 ÷ 0,0775 = 7 200 D. Part patronale : 7 200 × 0,16 = 1 152 D. Total des deux parts : 558 + 1 152 = 1 710 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Données de l'exercice : la base annuelle du barème vaut 90 % du salaire imposable annuel, moins 150 D pour le chef de famille et 90 D pour le premier enfant. La tranche de 5 000,001 à 10 000 D est taxée à 20 %. M. Sami, marié, sans enfant, a un salaire imposable de 700 D, payé 12 fois par an. Son premier enfant naît. De combien baisse sa retenue d'IRPP par paie, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,125"
+        },
+        {
+          "id": "b",
+          "text": "1,500"
+        },
+        {
+          "id": "c",
+          "text": "7,500"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avant la naissance, la base est 8 400 × 0,9 − 150 = 7 410 D, et après 7 320 D : les deux sont dans la tranche à 20 %. Impôt annuel en moins : 90 × 0,2 = 18 D, soit 18 ÷ 12 = 1,500 D par paie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un comptable débutant traite la paie d'un magasinier : brut 1 000 D, IRPP 90 D, avance à retenir 100 D, CNSS salariale 7,75 %. Il écrit :\n• cotisation CNSS : 69,750 D ;\n• net à payer : 1 000 − 69,750 − 90 − 100 = 740,250 D.\nQuelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a pris pour base de la cotisation le brut diminué de l'avance"
+        },
+        {
+          "id": "b",
+          "text": "Il a retranché l'avance une fois de trop dans le net à payer",
+          "misconceptionTag": "gestion.paie.net-et-net-a-payer-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Il a calculé la cotisation sur le brut diminué de l'impôt",
+          "misconceptionTag": "gestion.paie.base-de-calcul-mal-choisie"
+        },
+        {
+          "id": "d",
+          "text": "Il a appliqué à ce salarié le taux de cotisation patronal",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "69,750 D est 7,75 % de 900 D, soit 1 000 − 100. La cotisation porte sur le brut entier : 77,500 D, et le net à payer est 732,500 D.",
+      "difficulty": 3
+    }
+  ]
+}

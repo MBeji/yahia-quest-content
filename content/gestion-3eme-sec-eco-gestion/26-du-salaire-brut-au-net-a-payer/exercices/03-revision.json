@@ -1,0 +1,153 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Retrouver les montants",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À la savonnerie Jasminor, l'horaire normal du mois est de 200 heures. Un conditionneur a été absent 10 heures. Il a reçu un brut de 602 D, qui comprend son salaire de base diminué de l'absence et une indemnité de transport de 32 D, non touchée par l'absence. Quel est son salaire de base pour un mois complet, en D ?",
+      "answerKey": {
+        "value": 600,
+        "unit": "D"
+      },
+      "explanation": "Base versée : 602 − 32 = 570 D. Part travaillée : 190 ÷ 200 = 0,95. Base entière : 570 ÷ 0,95 = 600 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un hôtel de Djerba recense cinq dépenses liées à son personnel. Coche les charges sociales facultatives.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cotisation patronale versée à la CNSS"
+        },
+        {
+          "id": "b",
+          "text": "La cantine que l'hôtel a accepté de financer en partie"
+        },
+        {
+          "id": "c",
+          "text": "La taxe de formation professionnelle sur les salaires bruts"
+        },
+        {
+          "id": "d",
+          "text": "La cotisation CNSS retenue sur la paie des femmes de chambre"
+        },
+        {
+          "id": "e",
+          "text": "La colonie de vacances des enfants, prévue par un accord"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La cantine et la colonie résultent d'un accord : elles sont facultatives. Les deux cotisations CNSS sont obligatoires. La TFP est une charge fiscale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin de Kairouan (commerce) a 2 975 D de charges salariales pour le mois. Données : CNSS patronale 16 %, TFP 2 %, FOPROLOS 1 %. Quelle est sa cotisation patronale à la CNSS, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "193,750",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "b",
+          "text": "400"
+        },
+        {
+          "id": "c",
+          "text": "475",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "476",
+          "misconceptionTag": "gestion.paie.base-de-calcul-mal-choisie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Charges = brut × 1,19, donc brut = 2 975 ÷ 1,19 = 2 500 D. Cotisation patronale : 2 500 × 0,16 = 400 D. 475 D serait l'ensemble des charges ajoutées au brut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une usine au régime de 40 heures par semaine, une fiche de pointage porte : lundi 10 h, mardi 10 h, mercredi 10 h, jeudi 0 h (absence), vendredi 8 h, samedi 0 h. Combien d'heures supplémentaires cette semaine compte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune"
+        },
+        {
+          "id": "b",
+          "text": "2 heures",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "c",
+          "text": "4 heures",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "d",
+          "text": "6 heures",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Total de la semaine : 38 heures, sous les 40 heures. Le décompte se fait sur la semaine et non journée par journée.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La base annuelle du barème d'une pharmacienne salariée est de 7 000 D. Barème donné : de 0 à 1 500 D : 0 % ; de 1 500,001 à 5 000 D : 15 % ; de 5 000,001 à 10 000 D : 20 %. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses 1 500 premiers dinars ne supportent aucun impôt"
+        },
+        {
+          "id": "b",
+          "text": "Les 7 000 D sont entièrement taxés à 20 %"
+        },
+        {
+          "id": "c",
+          "text": "Son impôt annuel s'élève à 925 D"
+        },
+        {
+          "id": "d",
+          "text": "Seuls 2 000 D de sa base sont taxés à 20 %"
+        },
+        {
+          "id": "e",
+          "text": "La pharmacie verse cet impôt à la CNSS"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "3 500 × 0,15 + 2 000 × 0,2 = 525 + 400 = 925 D. Chaque taux ne frappe que sa tranche, et l'impôt va au Trésor.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un représentant d'une fabrique de peintures a un salaire brut de 930 D, formé d'un salaire de base de 600 D, d'une indemnité de transport de 50 D et d'une commission de 2 % sur ses ventes du mois. Quel est le montant de ses ventes, en D ?",
+      "answerKey": {
+        "value": 14000,
+        "unit": "D"
+      },
+      "explanation": "Commission : 930 − 600 − 50 = 280 D. Ventes : 280 ÷ 0,02 = 14 000 D.",
+      "difficulty": 2
+    }
+  ]
+}

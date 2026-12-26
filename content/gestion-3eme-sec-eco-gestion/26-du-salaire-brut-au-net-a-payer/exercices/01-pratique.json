@@ -1,0 +1,125 @@
+{
+  "title": "🛠️ Pratique ⭐ : Les lignes de la paie",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une briqueterie de Béja emploie les cinq personnes ci-dessous. Coche celles dont la paie porte le nom d'appointements, au sens du cours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le mouleur, payé d'après les briques qu'il façonne"
+        },
+        {
+          "id": "b",
+          "text": "La responsable des achats, qui reçoit 1 100 D fixes par mois"
+        },
+        {
+          "id": "c",
+          "text": "Le cuiseur du four, payé selon ses heures de fabrication"
+        },
+        {
+          "id": "d",
+          "text": "La secrétaire, qui reçoit 650 D fixes chaque mois"
+        },
+        {
+          "id": "e",
+          "text": "Le manœuvre qui charge l'argile, payé à la journée de travail"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les appointements sont des forfaits, en général mensuels, versés à ceux qui ne participent pas directement à la production : la responsable des achats et la secrétaire. Les trois autres touchent un salaire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La menuiserie Cèdrelune mensualise ses paies. En juin, l'horaire normal est de 200 heures. Une ponceuse, dont le salaire de base est de 600 D, est absente 2 journées de 8 heures. Elle reçoit aussi 25 D d'indemnité de transport et 18 D de prime de rendement, non touchées par l'absence. Quel est son salaire brut, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "643",
+          "misconceptionTag": "gestion.paie.salaire-brut-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "595"
+        },
+        {
+          "id": "c",
+          "text": "552",
+          "misconceptionTag": "gestion.paie.salaire-brut-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "591,560",
+          "misconceptionTag": "gestion.paie.salaire-brut-mal-compose"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Absence : 16 heures. Base due : 600 × 184 ÷ 200 = 552 D. Brut : 552 + 25 + 18 = 595 D. L'absence ne réduit ici que la base.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la conserverie Olivazur (régime de 40 heures, heures 41 à 48 majorées de 25 %), un cariste est payé 3 D l'heure normale. Cette semaine, ses heures supplémentaires lui rapportent 22,500 D, toutes à 25 %. Combien d'heures a-t-il travaillé en tout dans la semaine ?",
+      "answerKey": {
+        "value": 46,
+        "unit": "heures"
+      },
+      "explanation": "Une heure à 25 % vaut 3 × 1,25 = 3,750 D. Heures supplémentaires : 22,500 ÷ 3,750 = 6. Total : 40 + 6 = 46 heures.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mme Hela enseigne dans un lycée public. Sa sœur vend des tissus dans une boutique privée. À quel organisme va la cotisation sociale de chacune ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enseignante : CNSS ; vendeuse : CNRPS"
+        },
+        {
+          "id": "b",
+          "text": "Enseignante : CNRPS ; vendeuse : CNSS"
+        },
+        {
+          "id": "c",
+          "text": "Enseignante : CNSS ; vendeuse : CNSS"
+        },
+        {
+          "id": "d",
+          "text": "Enseignante : Trésor ; vendeuse : CNSS"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La CNRPS concerne les agents de la fonction publique et la CNSS le secteur privé. Le Trésor reçoit les impôts, pas les cotisations sociales.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Barème annuel donné pour l'exercice : de 0 à 1 500 D : 0 % ; de 1 500,001 à 5 000 D : 15 % ; de 5 000,001 à 10 000 D : 20 % ; de 10 000,001 à 20 000 D : 25 %. La base annuelle d'un ingénieur, après tous les abattements, est de 12 000 D. Quel est son impôt annuel, en D ?",
+      "answerKey": {
+        "value": 2025,
+        "unit": "D"
+      },
+      "explanation": "3 500 × 0,15 = 525 ; 5 000 × 0,2 = 1 000 ; 2 000 × 0,25 = 500. Total : 2 025 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise de Sousse a fait une avance de 300 D à une opératrice. Règle donnée : chaque retenue de remboursement ne dépasse pas 1/10 du salaire dû, qui est de 850 D par mois. L'entreprise retient le maximum permis à chaque paie, jusqu'au remboursement complet. Quel est le montant, en D, de la dernière retenue ?",
+      "answerKey": {
+        "value": 45,
+        "unit": "D"
+      },
+      "explanation": "Maximum : 850 ÷ 10 = 85 D. Trois retenues font 255 D. La quatrième et dernière vaut 300 − 255 = 45 D.",
+      "difficulty": 2
+    }
+  ]
+}
