@@ -122,29 +122,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "On tire simultanément 2 boules parmi 2 rouges et 8 noires indiscernables. Pour « une boule de chaque couleur », une copie écrit :\n(1) card Ω = C₁₀² = 45.\n(2) Cas favorables : 2 × 8 × 2 = 32.\n(3) p = 32/45.\nQuelle est la première étape fausse ?",
+      "prompt": "Une urne contient 2 boules rouges et 8 noires indiscernables. On note p₁ la probabilité d'obtenir une boule de chaque couleur en tirant 2 boules simultanément, et p₂ la même probabilité en tirant 2 boules successivement sans remise.\nQuelles sont les valeurs de p₁ et p₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "L'étape (2)"
+          "text": "p₁ = 16/45, p₂ = 16/45"
         },
         {
           "id": "b",
-          "text": "L'étape (1)",
+          "text": "p₁ = 32/45, p₂ = 16/45",
           "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
         },
         {
           "id": "c",
-          "text": "L'étape (3)"
+          "text": "p₁ = 16/45, p₂ = 8/45",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
         },
         {
           "id": "d",
-          "text": "Aucune étape",
-          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+          "text": "p₁ = 8/45, p₂ = 8/45"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'étape (2) se trompe. Le tirage est simultané : une paire n'a pas d'ordre, donc il y a C₂¹ × C₈¹ = 16 cas favorables, sans doubler. La bonne probabilité est 16/45.",
+      "explanation": "Simultané : 2 × 8 = 16 paires sur C₁₀² = 45. Successif : deux ordres, soit 2 × 8 + 8 × 2 = 32 couples sur 10 × 9 = 90. Les deux modes donnent 16/45.",
       "difficulty": 2
     }
   ]

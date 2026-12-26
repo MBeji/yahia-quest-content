@@ -37,12 +37,12 @@ Sur la figure, les six nombres sont les éventualités : lire un évènement, c'
 
 Deux évènements contraires sont toujours incompatibles. L'inverse est faux : il faut en plus que leur réunion soit Ω.
 
-::: verifie À toi : incompatibles ou contraires ?
-Avec le même connecteur, C est l'évènement « au plus 1 broche tordue ». A et C sont-ils incompatibles ? contraires ?
+::: verifie À toi : un troisième évènement
+Avec le même connecteur, C est l'évènement « au plus 1 broche tordue ». Écrire C ∩ B, puis le contraire de C en une phrase.
 
 ---
 
-C = {0, 1} et A = {3, 4, 5} n'ont aucun élément commun : ils sont incompatibles. Leur réunion oublie 2, donc ils ne sont pas contraires.
+C = {0, 1} et B = {0, 2, 4}, donc C ∩ B = {0}. Le contraire de C est {2, 3, 4, 5} : « au moins 2 broches tordues ».
 :::
 
 ::: retenir
