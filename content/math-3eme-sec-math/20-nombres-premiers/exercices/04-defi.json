@@ -1,0 +1,105 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Les secrets des premiers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien de diviseurs de 2⁵ × 3⁴ × 5² sont des carrés parfaits ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "Un diviseur s'écrit 2ⁱ × 3ʲ × 5ᵏ. C'est un carré si les trois exposants sont pairs : i vaut 0, 2 ou 4 ; j vaut 0, 2 ou 4 ; k vaut 0 ou 2. Il y en a 3 × 3 × 2 = 18.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien d'entiers compris entre 100 et 1 000 admettent exactement trois diviseurs dans ℕ ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Un entier à deux facteurs premiers distincts a au moins quatre diviseurs. Il faut donc n = pᵃ avec a + 1 = 3 : n = p², p premier. 100 ≤ p² ≤ 1 000 donne p = 11, 13, 17, 19, 23, 29, 31.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On admet que, pour x ≥ 2 et m dans ℕ*, x − 1 divise xᵐ − 1. Parmi ces nombres premiers, lesquels divisent 2¹⁵ − 1 ? Coche-les tous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        },
+        {
+          "id": "e",
+          "text": "151"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "2¹⁵ − 1 = 8⁵ − 1 = 32³ − 1 : il est divisible par 7 et par 31. Puis 32 767 = 7 × 31 × 151. La somme de ses chiffres vaut 25 et il se termine par 7 : ni 3 ni 5 ne le divisent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un cryptage affine, la lettre de rang x (de 0 à 25) devient la lettre dont le rang est le reste de 11x + 4 par 26. Une lettre cryptée a le rang 9. Quel est le rang x de la lettre d'origine ?",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "26 divise 11x + 4 − 9 = 11x − 5. Or 19 × 11 = 209 = 8 × 26 + 1, donc 26 divise x − 19 × 5 = x − 95. Entre 0 et 25, x = 95 − 3 × 26 = 17. Contrôle : 11 × 17 + 4 = 191 = 7 × 26 + 9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le plus grand entier qui divise p⁴ − 1 pour tous les nombres premiers p ≥ 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "80"
+        },
+        {
+          "id": "c",
+          "text": "480"
+        },
+        {
+          "id": "d",
+          "text": "240"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p n'est multiple ni de 3 ni de 5 : 3 divise p² − 1, et 5 divise p⁴ − 1 (Fermat). p impair donne 16 divise p⁴ − 1. Donc 240 le divise toujours. Comme 7⁴ − 1 = 2 400 et 11⁴ − 1 = 14 640 ont pour PGCD 240, on ne peut pas faire mieux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit k dans ℕ* et n = 2ᵏ × 31. On sait que la somme des diviseurs de n autres que n lui-même est égale à n. Trouve k.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "La somme de tous les diviseurs vaut 2n, soit (2ᵏ⁺¹ − 1) × 32 = 2ᵏ⁺¹ × 31. On obtient 2ᵏ⁺¹ = 32, donc k = 4 et n = 496.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "⭐⭐ Révision : Décomposer, crypter, vérifier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On donne a = 2⁴ × 3² × 7 et b = 2² × 3⁵ × 5. Calcule a ∧ b.",
+      "answerKey": {
+        "value": 36
+      },
+      "explanation": "Un diviseur commun n'utilise que les premiers présents dans a et dans b : 2 et 3, avec le plus petit des deux exposants. a ∧ b = 2² × 3² = 36.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne a = 2³ × 5 × 7² et b = 2 × 3² × 7. Quelle est la décomposition de a ∨ b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 × 7",
+          "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2⁴ × 3² × 5 × 7³"
+        },
+        {
+          "id": "c",
+          "text": "2³ × 3² × 5 × 7²"
+        },
+        {
+          "id": "d",
+          "text": "2³ × 3² × 7²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un multiple commun contient chaque premier présent dans a ou dans b, avec au moins le plus grand des exposants. Donc a ∨ b = 2³ × 3² × 5 × 7². Le produit 2 × 7 est le PGCD.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel est le plus petit entier naturel non nul par lequel il faut multiplier 2⁴ × 3 × 5² pour obtenir le cube d'un entier ?",
+      "answerKey": {
+        "value": 180
+      },
+      "explanation": "Dans un cube, chaque exposant est un multiple de 3. Il faut porter 4, 1 et 2 à 6, 3 et 3 : on multiplie par 2² × 3² × 5 = 180.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans un cryptage affine, la lettre de rang x (A = 0, …, Z = 25) devient la lettre dont le rang est le reste de 7x + 2 par 26. Associe chaque lettre à la lettre qui la crypte.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "S"
+        },
+        {
+          "id": "l2",
+          "text": "L"
+        },
+        {
+          "id": "l3",
+          "text": "U"
+        },
+        {
+          "id": "l4",
+          "text": "N"
+        },
+        {
+          "id": "r1",
+          "text": "Y"
+        },
+        {
+          "id": "r2",
+          "text": "B"
+        },
+        {
+          "id": "r3",
+          "text": "M"
+        },
+        {
+          "id": "r4",
+          "text": "P"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "S a le rang 18 : 7 × 18 + 2 = 128 laisse le reste 24 (Y). L : 79 laisse 1 (B). U : 142 laisse 12 (M). N : 93 laisse 15 (P).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un cryptage affine utilise le reste de ax + b par 26. Pour quelles valeurs de a deux lettres distinctes sont-elles toujours cryptées par deux lettres distinctes ? Coche-les toutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        },
+        {
+          "id": "e",
+          "text": "25"
+        },
+        {
+          "id": "f",
+          "text": "39"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La condition est a ∧ 26 = 1, avec 26 = 2 × 13. Elle est vraie pour 9, 15 et 25. Elle est fausse pour 13 et 39, multiples de 13, et pour 4, pair.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève affirme que 15 divise 2¹⁴ − 1, « d'après le théorème de Fermat ». Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai, car 2 et 15 sont premiers entre eux",
+          "misconceptionTag": "math.arith.fermat-hypothese-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Vrai, car le théorème vaut pour 15, impair",
+          "misconceptionTag": "math.arith.fermat-hypothese-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Faux, car 2¹⁴ − 1 laisse le reste 14 par 15"
+        },
+        {
+          "id": "d",
+          "text": "Faux, car 2¹⁴ − 1 laisse le reste 3 par 15"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le théorème exige un nombre premier, et 15 = 3 × 5 ne l'est pas. Comme 2⁴ = 16 laisse le reste 1, 2¹⁴ = (2⁴)³ × 4 laisse le reste 4, donc 2¹⁴ − 1 laisse 3.",
+      "difficulty": 2
+    }
+  ]
+}

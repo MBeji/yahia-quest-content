@@ -11,7 +11,7 @@ Comment le prouver pour **tous** les entiers, alors qu'on ne peut pas les essaye
 
 ::: propriete
 **Principe de récurrence** — Soit n₀ un entier naturel et Pₙ une propriété dépendant d'un entier naturel n ≥ n₀. Si les deux conditions suivantes sont vérifiées :
-- P_{n₀} est vraie (initialisation),
+- P(n₀), la propriété au rang n₀, est vraie (initialisation),
 - si Pₙ est vraie alors Pₙ₊₁ est vraie (hérédité),
 
 alors Pₙ est vraie pour tout n ≥ n₀.
@@ -59,6 +59,8 @@ Quelles largeurs de rangée sont possibles ?
 Et si d (non nul) divise a, alors d divise ab pour tout entier naturel b.
 :::
 
+Elles viennent de l'égalité a = dk. Par exemple, si a = bk et b = ak′, alors a = akk′, donc kk′ = 1 et a = b.
+
 **Critères de divisibilité** (on lit le nombre en base dix) :
 
 | Diviseur | L'entier est divisible si et seulement si |
@@ -69,7 +71,7 @@ Et si d (non nul) divise a, alors d divise ab pour tout entier naturel b.
 | 11 | l'écart entre les deux sommes de chiffres pris de deux en deux est divisible par 11 |
 | 6 ; 15 | il est divisible par 2 et 3 ; par 3 et 5 |
 
-Le critère de 4 vient de n = 100q + r : 4 divise 100q, donc tout dépend de r, formé par les deux derniers chiffres. Les critères de 6 et 15 sont justifiés avec le lemme de Gauss.
+Les critères de 3, 8, 9 et 11 ont été vus en 2ᵉ année : on les admet ici. Le critère de 4 vient de n = 100q + r : 4 divise 100q, donc tout dépend de r, formé par les deux derniers chiffres. Les critères de 6 et 15 sont justifiés avec le lemme de Gauss.
 
 ::: exemple Les diviseurs de 40
 
@@ -82,7 +84,7 @@ Le critère de 4 vient de n = 100q + r : 4 divise 100q, donc tout dépend de r, 
 > ⚠️ Piège classique : « divisible par 2 et par 6, donc par 12 ». C'est faux : 18 le contredit. Il faut deux diviseurs sans facteur commun.
 
 ::: retenir
-a = dk avec d ≠ 0 : d divise a. Tout entier non nul d divise 0, et 0 n'a qu'un multiple, lui-même.
+a = dk avec d ≠ 0 : d divise a. Tout entier non nul divise 0, mais 0 n'est le diviseur d'aucun entier.
 :::
 
 ::: verifie À toi : un produit
@@ -104,6 +106,8 @@ Que peut-on dire de 1 339, ou de 1 261, sans calculer le quotient ?
 Si c divise a et ne divise pas b, alors c ne divise pas a + b.
 :::
 
+Preuve : si a = ck et b = ck′, alors αa + βb = c(αk + βk′), et a − b = c(k − k′) lorsque a ≥ b. Enfin, si c divisait a + b et a, il diviserait la différence b.
+
 ::: exemple Trouver les n de ℕ* qui divisent 3n + 14
 
 1. n divise n, donc n divise 3n.
@@ -120,11 +124,11 @@ Un diviseur commun de a et b divise leurs sommes, leurs différences et leurs mu
 :::
 
 ::: verifie À toi : éliminer l'inconnue
-Soit n dans ℕ. Un entier d divise 4n + 9 et 2n + 3. Quelles valeurs d peut-il prendre ?
+Soit n dans ℕ. Un entier d divise 5n + 12 et 2n + 3. Quelles valeurs d peut-il prendre ?
 
 ---
 
-d divise (4n + 9) − 2(2n + 3) = 3. Donc d vaut 1 ou 3.
+d divise 2(5n + 12) − 5(2n + 3) = 9. Donc d vaut 1, 3 ou 9. Pour n = 3, les deux nombres sont 27 et 9 : les trois valeurs sont atteintes.
 :::
 
 ## ➗ La division euclidienne et les restes
@@ -178,7 +182,7 @@ Quel côté choisir ?
 - Pour tout k de ℕ*, (ka) ∧ (kb) = k(a ∧ b).
 :::
 
-La deuxième propriété vient des combinaisons linéaires : un diviseur de b et r divise bq + r = a, et un diviseur de a et b divise a − bq = r. En répétant les divisions, les restes décroissent strictement : l'un d'eux finit par être nul.
+La première propriété est immédiate. La deuxième vient des combinaisons linéaires : un diviseur de b et r divise bq + r = a, et un diviseur de a et b divise a − bq = r. En répétant les divisions, les restes décroissent strictement : l'un d'eux finit par être nul. Les deux dernières propriétés en découlent : les diviseurs communs restent les mêmes d'une division à la suivante, et multiplier a et b par k multiplie chaque reste par k.
 
 ::: propriete
 **Algorithme d'Euclide** — a ∧ b est le **dernier reste non nul** de la suite des divisions euclidiennes (si b divise a, c'est b).
@@ -225,7 +229,9 @@ Si 9 divise 10c, que peut-on dire de c ?
 **Lemme de Gauss** — Soit a, b, c dans ℕ*. Si a ∧ b = 1 et si a divise bc, alors a divise c.
 :::
 
-Preuve : (ac) ∧ (bc) = c × (a ∧ b) = c. Or a divise ac et bc, donc a divise c.
+Preuve de la réduction : d = (da′) ∧ (db′) = d(a′ ∧ b′), donc a′ ∧ b′ = 1.
+
+Preuve du lemme : (ac) ∧ (bc) = c × (a ∧ b) = c. Or a divise ac et bc, donc a divise c. Si c = 0, la conclusion reste vraie, car a divise 0. On peut donc appliquer le lemme avec c dans ℕ.
 
 Conséquence : si a et b divisent c et si a ∧ b = 1, alors ab divise c. En effet c = ak et b divise ak, donc b divise k. Cela justifie les critères de 6 et de 15.
 
@@ -233,7 +239,7 @@ Conséquence : si a et b divisent c et si a ∧ b = 1, alors ab divise c. En eff
 
 1. Couples (a, b) de ℕ tels que 10a = 14b : on simplifie, 5a = 7b.
 2. 7 divise 5a et 7 ∧ 5 = 1, donc a = 7k, puis b = 5k, avec k dans ℕ.
-3. Couples (a, b) de ℕ tels que a + b = 72 et a ∧ b = 12 : a = 12a′, b = 12b′, a′ + b′ = 6, a′ ∧ b′ = 1.
+3. Couples (a, b) de ℕ* tels que a + b = 72 et a ∧ b = 12 : a = 12a′, b = 12b′, a′ + b′ = 6, a′ ∧ b′ = 1.
 4. Les couples (a′, b′) sont (1, 5) et (5, 1). On trouve (12, 60) et (60, 12).
 
 :::
@@ -268,6 +274,8 @@ Quand se rallumeront-ils ensemble ?
 - Les multiples communs de a et b sont les multiples de a ∨ b.
 - **(a ∧ b) × (a ∨ b) = ab.**
 :::
+
+Preuve des deux dernières : on pose d = a ∧ b, a = da′ et b = db′. Un multiple commun s'écrit ak. Comme b divise ak, b′ divise a′k. Or a′ ∧ b′ = 1, donc b′ divise k. Les multiples communs sont donc les multiples de da′b′ : a ∨ b = da′b′, et d × da′b′ = ab. Les deux premières en découlent, avec les propriétés du PGCD.
 
 ::: exemple Les deux voyants
 

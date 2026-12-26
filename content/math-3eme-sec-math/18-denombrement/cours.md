@@ -13,7 +13,7 @@ Combien d'élèves ne font aucune de ces deux activités ?
 Un ensemble qui a un nombre fini d'éléments est **fini**. Son **cardinal**, noté card E, est le nombre de ses éléments. L'ensemble **vide**, noté ∅, n'a aucun élément.
 A ∩ B (« A inter B ») contient les éléments qui sont à la fois dans A et dans B. Si A ∩ B = ∅, A et B sont **disjoints**.
 A ∪ B (« A union B ») contient les éléments qui sont dans A ou dans B.
-Si A est une partie de E, son **complémentaire** A̅ contient les éléments de E qui ne sont pas dans A.
+Si A est une partie de E, son **complémentaire** Ā contient les éléments de E qui ne sont pas dans A.
 :::
 
 ::: propriete
@@ -21,12 +21,14 @@ Soit A et B deux ensembles finis.
 - Si A et B sont disjoints : card(A ∪ B) = card A + card B.
 - Dans tous les cas : card(A ∪ B) = card A + card B − card(A ∩ B).
 
-Soit E un ensemble fini et A une partie de E : card A̅ = card E − card A.
+Soit E un ensemble fini et A une partie de E : card Ā = card E − card A.
 :::
 
 ::: figure La zone commune, 5 élèves, est dans les deux disques : en faisant 18 + 13 on la compte deux fois
 <svg viewBox="0 0 340 220"><title>Diagramme de deux ensembles : 13, 5 et 8 élèves dans les zones des disques, 4 à l’extérieur</title><rect x="10" y="10" width="320" height="200" fill="none" stroke="#0f172a" stroke-width="1.6"/><circle cx="132" cy="112" r="72" fill="none" stroke="#0f6e56" stroke-width="2.6"/><circle cx="212" cy="112" r="72" fill="none" stroke="#b45309" stroke-width="2.6"/><text x="94" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">natation : 18</text><text x="262" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">échecs : 13</text><text x="98" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">13</text><text x="172" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">5</text><text x="246" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">8</text><text x="302" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4</text><text x="24" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">E</text></svg>
 :::
+
+Au moins une activité : 18 + 13 − 5 = 26 élèves. Aucune des deux : 30 − 26 = 4.
 
 ::: exemple Les multiples de 3 ou de 4
 
@@ -67,7 +69,7 @@ Si E est non vide : card(Eᵖ) = (card E)ᵖ.
 :::
 
 ::: figure Chaque chemin de gauche à droite donne un couple (entrée, plat) : 2 fois 3 chemins
-<svg viewBox="0 0 340 222"><title>Arbre de choix : 2 entrées, puis 3 plats pour chacune, soit 6 menus</title><circle cx="30" cy="115" r="3.5" fill="#0f172a"/><line x1="30" y1="115" x2="120" y2="60" stroke="#0f172a" stroke-width="1.6"/><circle cx="120" cy="60" r="3.5" fill="#0f172a"/><text x="120" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">salade</text><line x1="120" y1="60" x2="220" y2="28" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="28" r="3.5" fill="#b45309"/><text x="232" y="32" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, pâtes)</text><line x1="120" y1="60" x2="220" y2="60" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="60" r="3.5" fill="#b45309"/><text x="232" y="64" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, riz)</text><line x1="120" y1="60" x2="220" y2="92" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="92" r="3.5" fill="#b45309"/><text x="232" y="96" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, poisson)</text><line x1="30" y1="115" x2="120" y2="170" stroke="#0f172a" stroke-width="1.6"/><circle cx="120" cy="170" r="3.5" fill="#0f172a"/><text x="120" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">soupe</text><line x1="120" y1="170" x2="220" y2="138" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="138" r="3.5" fill="#b45309"/><text x="232" y="142" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, pâtes)</text><line x1="120" y1="170" x2="220" y2="170" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="170" r="3.5" fill="#b45309"/><text x="232" y="174" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, riz)</text><line x1="120" y1="170" x2="220" y2="202" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="202" r="3.5" fill="#b45309"/><text x="232" y="206" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, poisson)</text></svg>
+<svg viewBox="0 0 340 222"><title>Arbre de choix : 2 entrées, puis 3 plats pour chacune, soit 6 menus</title><circle cx="30" cy="115" r="3.5" fill="#0f172a"/><line x1="30" y1="115" x2="120" y2="60" stroke="#0f172a" stroke-width="1.6"/><circle cx="120" cy="60" r="3.5" fill="#0f172a"/><text x="120" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">salade</text><line x1="120" y1="60" x2="220" y2="28" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="28" r="3.5" fill="#b45309"/><text x="232" y="32" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, pâtes)</text><line x1="120" y1="60" x2="220" y2="60" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="60" r="3.5" fill="#b45309"/><text x="232" y="64" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, riz)</text><line x1="120" y1="60" x2="220" y2="92" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="92" r="3.5" fill="#b45309"/><text x="232" y="96" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(salade, poisson)</text><line x1="30" y1="115" x2="120" y2="170" stroke="#0f172a" stroke-width="1.6"/><circle cx="120" cy="170" r="3.5" fill="#0f172a"/><text x="112" y="190" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">soupe</text><line x1="120" y1="170" x2="220" y2="138" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="138" r="3.5" fill="#b45309"/><text x="232" y="142" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, pâtes)</text><line x1="120" y1="170" x2="220" y2="170" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="170" r="3.5" fill="#b45309"/><text x="232" y="174" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, riz)</text><line x1="120" y1="170" x2="220" y2="202" stroke="#94a3b8" stroke-width="1.6"/><circle cx="220" cy="202" r="3.5" fill="#b45309"/><text x="232" y="206" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(soupe, poisson)</text></svg>
 :::
 
 ::: exemple Un code en deux parties
@@ -207,9 +209,13 @@ Chaque partie à p éléments se range de p! façons : elle donne p! arrangement
 
 :::
 
-Si des groupes de même taille n'ont ni nom ni numéro, les échanger ne change pas le partage. On compte avec des groupes numérotés, puis on divise par le nombre de façons de permuter les groupes.
+::: exemple Groupes sans nom, chemins
 
-Un trajet vers la droite ou le haut sur un quadrillage s'écrit comme un mot en D et H. Choisir les places des H suffit à le décrire : c'est une combinaison.
+1. Partager A, B, C, D en deux groupes de 2 : avec un groupe 1 et un groupe 2, C₄² = 6 choix. Sans numéro, « AB puis CD » et « CD puis AB » sont le même partage. On divise par 2! : **3** partages.
+2. Avec trois groupes de même taille, on diviserait par 3!, le nombre de façons de permuter les groupes.
+3. Aller 3 fois à droite (D) et 2 fois en haut (H), c'est écrire un mot comme DHDDH. On choisit les 2 places des H parmi 5 : C₅² = **10** chemins.
+
+:::
 
 > ⚠️ Piège classique : pour « au moins une fille », choisir d'abord une fille puis 3 personnes parmi les 11 restantes. On trouve 825 comités, plus que les 495 possibles : les comités à plusieurs filles sont comptés plusieurs fois.
 
@@ -267,7 +273,7 @@ La ligne n = 6 est 1, 6, 15, 20, 15, 6, 1. Écris la ligne n = 7.
 ## ✨ Le binôme de Newton
 
 Tu connais (a + b)² et tu peux développer (a + b)³.
-Comment obtenir (a + b)⁶ sans six multiplications ?
+Comment obtenir (a + b)⁶ sans multiplier six facteurs ?
 
 ::: propriete
 **Binôme de Newton** (admis). Soit a et b deux réels et n un entier naturel non nul :
@@ -275,6 +281,7 @@ Comment obtenir (a + b)⁶ sans six multiplications ?
 :::
 
 Les coefficients se lisent sur la ligne n du triangle de Pascal. Les puissances de a descendent, celles de b montent, et leur somme vaut toujours n.
+Avec la ligne 6 : (a + b)⁶ = a⁶ + 6a⁵b + 15a⁴b² + 20a³b³ + 15a²b⁴ + 6ab⁵ + b⁶.
 
 ::: exemple Développer (x − 2)⁴
 

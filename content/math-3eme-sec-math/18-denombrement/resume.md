@@ -1,6 +1,6 @@
 # 📜 Résumé : Dénombrement
 
-- **Cardinal** : card(A ∪ B) = card A + card B − card(A ∩ B) ; si A et B sont disjoints, on ne retranche rien. Complémentaire : card A̅ = card E − card A.
+- **Cardinal** : card(A ∪ B) = card A + card B − card(A ∩ B) ; si A et B sont disjoints, on ne retranche rien. Complémentaire : card Ā = card E − card A.
 - **Produit cartésien** : card(E × F) = card E × card F ; il y a (card E)ᵖ p-uplets d'un ensemble E non vide (ordre compté, répétition permise).
 - **Permutations** : n! rangements de n éléments distincts ; 0! = 1. Des lettres identiques obligent à diviser par le nombre de leurs échanges.
 - **Arrangements** : Aₙᵖ = n!/(n − p)! (ordre compté, sans répétition). C'est aussi le nombre d'injections d'un ensemble à p éléments vers un ensemble à n éléments.

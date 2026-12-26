@@ -16,27 +16,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "On cherche un multiple non nul de 13 dont l'écriture décimale ne contient que des 0 et des 1. Quel raisonnement prouve qu'il en existe un ?",
+      "prompt": "On cherche un multiple non nul de 12 dont l'écriture décimale ne contient que des 0 et des 1. Quel raisonnement prouve qu'il en existe un ?",
       "options": [
         {
           "id": "a",
-          "text": "Parmi 1, 11, …, les 13 premiers, l'un d'eux a forcément pour reste 0 par 13"
+          "text": "Parmi 1, 11, …, les 12 premiers, l'un d'eux a forcément pour reste 0 par 12"
         },
         {
           "id": "b",
-          "text": "Parmi 1, 11, …, les 14 premiers, la somme de deux d'entre eux convient"
+          "text": "Parmi 1, 11, …, les 13 premiers, la somme de deux d'entre eux convient"
         },
         {
           "id": "c",
-          "text": "Parmi 1, 11, …, les 14 premiers, la différence de deux d'entre eux convient"
+          "text": "Parmi 1, 11, …, les 13 premiers, la différence de deux d'entre eux convient"
         },
         {
           "id": "d",
-          "text": "Parmi 1, 11, …, les 13 premiers, le produit de deux d'entre eux convient"
+          "text": "Parmi 1, 11, …, les 12 premiers, le produit de deux d'entre eux convient"
         }
       ],
       "correctOption": "c",
-      "explanation": "Il n'y a que 13 restes possibles : parmi 14 entiers, deux ont le même reste, donc 13 divise leur différence. Cette différence s'écrit avec des 1 suivis de 0. Avec 13 entiers seulement, les restes pourraient être tous différents sans que ce comptage donne le reste 0.",
+      "explanation": "Il n'y a que 12 restes possibles : parmi 13 entiers, deux ont le même reste, donc 12 divise leur différence. Celle-ci s'écrit avec des 1 suivis de 0. Les nombres 1, 11, 111… sont impairs, leurs produits aussi : aucun n'est multiple de 12. La somme de deux d'entre eux se termine par 2.",
       "difficulty": 3
     },
     {
@@ -108,11 +108,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "On applique l'algorithme d'Euclide à deux entiers naturels a et b, avec a > b. Il s'arrête à la troisième division (reste nul), les quotients successifs sont 2, 1 et 3, et a ∧ b = 18. Trouve a.",
+      "prompt": "On applique l'algorithme d'Euclide à deux entiers naturels a et b, avec a > b. Il s'arrête à la troisième division (reste nul), les quotients successifs sont 3, 1 et 4, et a ∧ b = 15. Trouve a.",
       "answerKey": {
-        "value": 198
+        "value": 285
       },
-      "explanation": "Le dernier reste non nul est 18. La troisième division donne r₁ = 3 × 18 = 54. La deuxième donne b = 1 × 54 + 18 = 72. La première donne a = 2 × 72 + 54 = 198.",
+      "explanation": "Le dernier reste non nul est 15. La troisième division donne r₁ = 4 × 15 = 60. La deuxième donne b = 1 × 60 + 15 = 75. La première donne a = 3 × 75 + 60 = 285.",
       "difficulty": 3
     }
   ]

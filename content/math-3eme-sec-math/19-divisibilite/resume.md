@@ -1,6 +1,6 @@
 # 📜 Résumé : Divisibilité dans ℕ
 
-- **Récurrence** : Pₙ₀ vraie, et Pₙ vraie entraîne Pₙ₊₁ vraie ; alors Pₙ est vraie pour tout n ≥ n₀.
+- **Récurrence** : P(n₀) vraie, et Pₙ vraie entraîne Pₙ₊₁ vraie ; alors Pₙ est vraie pour tout n ≥ n₀.
 - **Divisibilité** : d ≠ 0 divise a si a = dk ; si c divise a et b, il divise a + b, a − b (a ≥ b) et αa + βb.
 - **Critères** : derniers chiffres pour 2, 4, 5, 8 ; somme des chiffres pour 3, 9 ; chiffres de deux en deux pour 11 ; 6 = 2 et 3, 15 = 3 et 5.
 - **Division euclidienne** : a = bq + r avec 0 ≤ r < b (b ≠ 0) ; couple (q, r) unique.
