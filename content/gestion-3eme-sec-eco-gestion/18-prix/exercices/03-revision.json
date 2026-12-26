@@ -1,0 +1,149 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Le prix sous tous les angles",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Le taux de TVA est de 18 %. Classe ces quatre offres d'un même article, de la moins chère à la plus chère pour un particulier qui paie la TVA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boutique A : 46 D TTC"
+        },
+        {
+          "id": "b",
+          "text": "Boutique B : 40 D HT, sans remise"
+        },
+        {
+          "id": "c",
+          "text": "Boutique C : 52 D TTC, puis remise de 5 %"
+        },
+        {
+          "id": "d",
+          "text": "Boutique D : 45 D HT, puis remise de 10 %"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "Prix TTC payés : A = 46 D ; B = 40 × 1,18 = 47,200 D ; D = 45 × 0,90 × 1,18 = 47,790 D ; C = 52 × 0,95 = 49,400 D. Comparer 40 D HT à 46 D TTC tromperait : il faut les mêmes bases.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une marque présente ses sacs cousus main comme haut de gamme, dans une vitrine luxueuse. Elle les vend pourtant au prix des sacs en plastique. Quel problème ce prix pose-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il empêche la marque de calculer son coût de revient"
+        },
+        {
+          "id": "b",
+          "text": "Il réserve les sacs à une clientèle trop restreinte",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "c",
+          "text": "Il oblige la marque à vendre ses sacs avec d'autres",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "d",
+          "text": "Il contredit le reste de la politique commerciale"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Produit, vitrine et prix doivent dire la même chose. Un prix très bas peut faire douter de la qualité annoncée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une chemiserie a vendu 800 chemises à un prix moyen de 35 D HT. Parmi elles, 300 ont été vendues 40 D HT et toutes les autres à un même prix. Quel est cet autre prix HT, en D ?",
+      "answerKey": {
+        "value": 32,
+        "unit": "D"
+      },
+      "explanation": "Chiffre d'affaires total : 800 × 35 = 28 000 D. Part à 40 D : 300 × 40 = 12 000 D. Reste : 16 000 D pour 500 chemises, soit 32 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fabricant vend une machine à café 60 D, alors qu'elle lui revient à 70 D. Ses capsules sont les seules qu'elle accepte : chaque acheteur en prend 200, avec 0,150 D de bénéfice par capsule. Quel bénéfice le fabricant tire-t-il d'un acheteur, en D ?",
+      "answerKey": {
+        "value": 20,
+        "unit": "D"
+      },
+      "explanation": "Sur la machine : 60 − 70 = −10 D. Sur les capsules : 200 × 0,150 = 30 D. Ensemble : 20 D. La vente liée se juge sur le tout.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un commerçant fixe ses prix. Coche les couples pour lesquels le prix du premier article doit être pensé avec les ventes du second, par vente liée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un riz d'une marque et le riz d'une marque rivale"
+        },
+        {
+          "id": "b",
+          "text": "Un rasoir et les seules lames qui s'y adaptent"
+        },
+        {
+          "id": "c",
+          "text": "Une console et les jeux faits pour elle seule"
+        },
+        {
+          "id": "d",
+          "text": "Un jean et une veste montrés dans la même vitrine"
+        },
+        {
+          "id": "e",
+          "text": "Un stylo et les recharges que lui seul accepte"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Il y a vente liée quand acheter l'un entraîne l'achat de l'autre : lames, jeux et recharges propres au premier article. Deux riz rivaux se remplacent, et le jean se porte sans la veste.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaise vendue 75 D HT revient à 45 D HT. La TVA est de 18 %. Le commerçant annonce « 40 % de bénéfice ». Sur quelle base a-t-il calculé ce taux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coût de revient de la chaise",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Le prix de vente HT de la chaise"
+        },
+        {
+          "id": "c",
+          "text": "Le prix de vente TTC de la chaise",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le coût de revient augmenté de la TVA"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Bénéfice : 75 − 45 = 30 D. Or 30 ÷ 75 = 0,40 : le taux porte sur le prix de vente HT. Sur le coût, on aurait 30 ÷ 45, soit environ 67 %.",
+      "difficulty": 2
+    }
+  ]
+}

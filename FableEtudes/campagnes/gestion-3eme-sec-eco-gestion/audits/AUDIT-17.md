@@ -131,3 +131,27 @@ plus répandu ni la part la plus forte ne suffisent : il faut les deux. »
 
 Composition attendue : 15 QCM, 7 `numeric`, 5 `multi`, 2 `matching`, 1 `ordering`. Clés des QCM : a 4, b 3, c 4, d 4. Refaire
 `extraire.py 17-etude-de-marche --mesure`, puis `content:check` et `qa:strict`.
+
+## Revérification
+
+2026-12-26, même auditeur (il a rédigé les remplacements : regard moins neuf que celui d'un tiers). **Verdict : LIVRABLE une fois R1 et R2 posées**, sans
+nouvel audit.
+
+- **8 MAJOR et 13 MINOR : tous appliqués**, relus dans les fichiers. La ligne sur les trois rôles dans `resume.md` est juste.
+- **Questions remplacées ou réécrites** : résolues depuis `extraire.py`, clés et explications concordantes. Boss Q6 par script : 210, 108, 240, 290, clé d.
+  Les 7 `numeric` et l'`ordering` recalculés : inchangés et justes.
+- **Grossiste, détaillant** : plus aucune occurrence (cours, résumé, questions, étiquettes).
+- **Mesures** : 15 QCM, 7 `numeric`, 5 `multi`, 2 `matching`, 1 `ordering`. Clé la plus longue 0/15, la plus courte 2/15 ; a 4, b 3, c 4, d 4.
+- **Gates** : `content:check` et `figures:check` passent ; `qa:strict` ne sort que les « not declared » (fusion à venir) et 4 « not echoed » (faux positif
+  connu). Figures identiques au premier rendu.
+
+Retouches, toutes issues de textes proposés par cet audit :
+
+- **R1, à poser. `03-revision` Q2, énoncé : seconde lecture.** « Ce qu'il peut en attendre » peut couvrir b, car on commande une étude pour finir par attirer
+  des clients. Écrire : « Un gérant de supérette commande une étude de marché sur les jus frais. Coche tout ce que l'étude lui permet à elle seule, avant toute
+  autre action. »
+- **R2, à poser. `cours.md`, trois rôles : l'exemple contredit sa phrase.** « Une même personne peut tenir plusieurs rôles : » est suivi de deux personnes
+  différentes. Écrire : « Une même personne peut tenir plusieurs rôles, mais pas toujours : pour un livre scolaire, le parent est l'acheteur et l'élève le
+  consommateur. »
+- **R3, facultative. `01-pratique` Q4, l4** : « commande » et « propose » évoquent aussi l'acheteur et le prescripteur ; l'association reste unique. Écrire :
+  « Le pharmacien a ces tubes en rayon et les vend aux familles ».

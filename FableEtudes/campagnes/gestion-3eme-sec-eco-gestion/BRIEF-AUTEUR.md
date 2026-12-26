@@ -129,3 +129,5 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
 25. **Un taux défini « × 100 » s'emploie en décimal dans une formule** : écris « 12 % = 0,12 » avant tout « ventes ÷ part » ou « 1 + taux », dans le
     cours ET le résumé. **Toute relation inverse testée est énoncée et montrée** dans un exemple du cours. Au plus 5 ou 6 questions sur 30 pour
     un même calcul.
+26. **Un nom de marque inventé peut exister** : prends un mot composé peu probable, ou « une marque », et évite les prénoms seuls et les mots courants
+    (Nakhla est une vraie marque de tabac). **La réponse ne doit pas se trouver sans le cours** : si le bon sens ou un mot de l'énoncé suffit, refais.
