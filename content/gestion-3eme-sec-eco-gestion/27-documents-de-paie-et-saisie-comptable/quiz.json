@@ -7,7 +7,7 @@
       "options": [
         {
           "id": "a",
-          "text": "La fiche individuelle de salaire est le document qui remplace le bulletin remis au salarié"
+          "text": "La fiche individuelle de salaire remplace le bulletin remis au salarié"
         },
         {
           "id": "b",
@@ -46,40 +46,40 @@
       "difficulty": 2
     },
     {
-      "prompt": "Au journal de paie de l'hôtel Sable-Corail, l'écriture des retenues porte au crédit du compte 427 un montant de 75 D. Que raconte cette ligne ?",
+      "prompt": "Fin avril, le compte 427 de l'hôtel Sable-Corail est créditeur de 75 D. Quelle opération le soldera ?",
       "options": [
         {
           "id": "a",
-          "text": "75 D retenus sur une paie sont dus à un tiers"
+          "text": "Le versement de 75 D au créancier d'un salarié"
         },
         {
           "id": "b",
-          "text": "75 D prêtés à un salarié sont repris sur sa paie de ce mois",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "Une retenue de 75 D de plus sur la paie d'un salarié",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
         },
         {
           "id": "c",
-          "text": "75 D versés plus tôt à un salarié sont repris",
+          "text": "Le versement au Trésor des 75 D d'impôt retenu",
           "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
         },
         {
           "id": "d",
-          "text": "75 D d'impôt retenus doivent aller au Trésor",
+          "text": "Le versement des 75 D de salaire à un salarié",
           "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le 427 reçoit les oppositions et cessions : des sommes retenues pour un tiers (un créancier, par exemple). Les avances et acomptes vont au 421, l'IRPP au 432.",
+      "explanation": "Le 427 est crédité quand on retient une opposition ou une cession, et débité quand on paie le tiers. S'il reste créditeur, la retenue est faite et le tiers attend son argent.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "À l'imprimerie Encrevive, l'écriture des charges patronales de juin porte 520 D au crédit du compte 453. Données : CNSS patronale 16 % et CNSS salariale 7,75 % du salaire brut. Quel montant a-t-on retenu sur les salariés au titre de la CNSS en juin, en D (3 décimales) ?",
+      "prompt": "Pour la paie de juin de l'imprimerie Encrevive, le compte 453 a reçu deux crédits : 325,500 D et 672 D. L'un vient de l'écriture des retenues, l'autre de celle des charges patronales. Données : CNSS salariale 7,75 % et patronale 16 % du salaire brut. Quel est le total porté au débit du compte 64 pour cette paie, en D ?",
       "answerKey": {
-        "value": 251.875,
+        "value": 4872,
         "unit": "D"
       },
-      "explanation": "Salaires bruts : 520 ÷ 0,16 = 3 250 D. Retenue salariale : 3 250 × 0,0775 = 251,875 D.",
+      "explanation": "La part patronale est la plus grande : 672 D. Salaires bruts : 672 ÷ 0,16 = 4 200 D (contrôle : 4 200 × 0,0775 = 325,500 D). Débit du 64 : 4 200 + 672 = 4 872 D. La part salariale est déjà dans le brut.",
       "difficulty": 2
     },
     {
@@ -87,7 +87,7 @@
       "options": [
         {
           "id": "a",
-          "text": "La dette du 453 est soldée et la charge est seulement juste",
+          "text": "La charge est juste et la dette du 453 est soldée",
           "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
         },
         {
@@ -101,7 +101,7 @@
         },
         {
           "id": "d",
-          "text": "La banque est juste et rien d'autre n'est faussé",
+          "text": "La charge est comptée deux fois et la dette au 453 est soldée",
           "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
         }
       ],
@@ -110,30 +110,37 @@
       "difficulty": 2
     },
     {
-      "prompt": "Bulletin d'un soudeur : salaire brut 900 D ; CNSS 69,750 D ; salaire imposable 830,250 D ; IRPP 40,250 D ; acompte 100 D. Quelle somme écrit-on après « Arrêté la présente fiche de paie à la somme de » ?",
+      "type": "multi",
+      "prompt": "La paie d'avril d'une miroiterie est calculée, mais rien n'est encore écrit au journal. On apprend qu'une opposition de 50 D frappe la paie d'un tailleur de verre. Coche ce que cette opposition modifie.",
       "options": [
         {
           "id": "a",
-          "text": "900 D",
-          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+          "text": "Le total de la colonne « reste à payer » de l'état de paie"
         },
         {
           "id": "b",
-          "text": "830,250 D",
-          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+          "text": "Le salaire imposable sur le bulletin du tailleur de verre"
         },
         {
           "id": "c",
-          "text": "790 D",
-          "misconceptionTag": "gestion.paie.net-et-net-a-payer-confondus"
+          "text": "Le débit du compte 64 pour les salaires bruts du mois"
         },
         {
           "id": "d",
-          "text": "690 D"
+          "text": "Le débit du compte 425 dans l'écriture des retenues"
+        },
+        {
+          "id": "e",
+          "text": "Le crédit du compte 453 dans l'écriture des retenues"
         }
       ],
-      "correctOption": "d",
-      "explanation": "On écrit le reste à payer : 830,250 − 40,250 − 100 = 690 D. Les 790 D sont le salaire net, avant l'acompte.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'opposition se retire après le salaire imposable : le brut, la CNSS et l'imposable ne changent pas, donc ni le 64 ni le 453. Le reste à payer baisse de 50 D. L'écriture des retenues gagne 50 D : au débit du 425 et au crédit du 427.",
       "difficulty": 2
     }
   ]

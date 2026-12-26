@@ -11,8 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le débit du 425 devrait porter les 4 000 D de salaires bruts",
-          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+          "text": "Le débit du 425 devrait porter les 4 000 D de salaires bruts"
         },
         {
           "id": "b",
@@ -97,8 +96,7 @@
         },
         {
           "id": "b",
-          "text": "L'opposition a été enregistrée deux fois avec les retenues",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "L'opposition a été enregistrée deux fois avec les retenues"
         },
         {
           "id": "c",
@@ -107,8 +105,7 @@
         },
         {
           "id": "d",
-          "text": "L'opposition a été virée au salarié en plus du reste",
-          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+          "text": "L'acompte d'un salarié a été retenu en plus de l'opposition"
         }
       ],
       "correctOption": "a",
@@ -116,30 +113,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le 12 mars, un peintre reçoit en espèces un acompte de 200 D (débit 421, crédit 54). À la paie, l'acompte est oublié : il n'est pas retiré du reste à payer ni repris dans l'écriture des retenues, et ce reste est viré. Quelle est la conséquence ?",
+      "prompt": "Le 12 mars, un peintre reçoit en espèces un acompte de 200 D, bien enregistré ce jour-là. À la paie, l'acompte est oublié : il n'est pas retiré du reste à payer ni repris dans l'écriture des retenues, et ce reste est viré. Quel compte garde la trace de l'erreur ?",
       "options": [
         {
           "id": "a",
-          "text": "Le 425 reste créditeur de 200 D et le peintre est encore à payer",
-          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+          "text": "Le 425, débiteur de 200 D",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
         },
         {
           "id": "b",
-          "text": "Le 421 reste débiteur de 200 D et le peintre a reçu 200 D de trop"
+          "text": "Le 421, débiteur de 200 D"
         },
         {
           "id": "c",
-          "text": "Le 421 devient créditeur de 200 D et le peintre a reçu 200 D de moins",
+          "text": "Le 421, créditeur de 200 D",
           "misconceptionTag": "gestion.compte.debit-credit-inverses"
         },
         {
           "id": "d",
-          "text": "Le 64 baisse de 200 D et le peintre a reçu exactement son dû",
-          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+          "text": "Le 425, créditeur de 200 D",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'argent a été versé deux fois : en mars, puis avec la paie complète. Le 421 n'est jamais crédité : il garde 200 D au débit. Le 425, lui, est soldé et le 64 porte le brut.",
+      "explanation": "L'acompte a été débité au 421, qui n'est jamais crédité : il garde 200 D au débit, car le peintre a reçu cette somme deux fois. Le 425 est soldé : les retenues et le virement font ensemble tout le brut.",
       "difficulty": 3
     }
   ]

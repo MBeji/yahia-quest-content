@@ -7,40 +7,52 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "À la menuiserie, les bulletins d'avril additionnés donnent 18 150 D de salaires bruts. L'état de paie global d'avril, pour le même personnel, en affiche 18 400. Que conclure ?",
+      "prompt": "À la menuiserie, les bulletins d'avril, tous justes, donnent 18 150 D de salaires bruts. L'état de paie du même mois, pour le même personnel, affiche 18 400 D de salaires bruts. Quelle erreur peut expliquer cet écart ?",
       "options": [
         {
           "id": "a",
-          "text": "Écart anormal : chercher l'erreur avant d'écrire"
+          "text": "La prime de 250 D d'un ouvrier manque dans l'état de paie"
         },
         {
           "id": "b",
-          "text": "Écart anormal : retenir le total le plus élevé des deux",
-          "misconceptionTag": "gestion.paie.documents-de-paie-confondus"
+          "text": "La prime de 250 D d'un ouvrier compte double dans l'état"
         },
         {
           "id": "c",
-          "text": "Écart normal : l'état ajoute au brut la part patronale",
-          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+          "text": "L'acompte de 250 D d'un ouvrier est oublié dans l'état"
         },
         {
           "id": "d",
-          "text": "Écart normal : le bulletin ôte du brut les avances",
-          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+          "text": "L'IRPP de 250 D d'un ouvrier est oublié dans l'état de paie"
         }
       ],
-      "correctOption": "a",
-      "explanation": "L'état de paie reproduit les mentions des bulletins : les totaux doivent concorder. Ni la part patronale ni les avances ne changent le salaire brut.",
+      "correctOption": "b",
+      "explanation": "L'état dépasse les bulletins de 250 D : un gain y est compté en trop. Une prime oubliée donnerait un total plus petit. L'acompte et l'IRPP se retirent après le brut : les oublier change le reste à payer, pas le brut.",
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Sur le bulletin d'un magasinier : salaire brut 720 D ; CNSS 55,800 D ; IRPP 34,200 D ; une retenue d'avance illisible ; reste à payer 560 D. Aucune autre retenue. Quel est le montant de l'avance retenue, en D ?",
-      "answerKey": {
-        "value": 70,
-        "unit": "D"
-      },
-      "explanation": "Après la CNSS et l'IRPP, il reste 720 − 55,800 − 34,200 = 630 D. Le reste à payer étant de 560 D, l'avance retenue est de 70 D.",
+      "prompt": "Un acompte de 200 D remis en espèces a été écrit par erreur : débit 64 ; crédit 54. À la paie, les salaires bruts et toutes les retenues, acompte compris, sont enregistrés correctement. Quel est le résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La charge dépasse de 200 D et le 421 est créditeur de 200 D"
+        },
+        {
+          "id": "b",
+          "text": "La charge dépasse de 200 D et le 421 est débiteur de 200 D",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "c",
+          "text": "La charge est juste et le 421 est créditeur de 200 D"
+        },
+        {
+          "id": "d",
+          "text": "La charge dépasse de 200 D et le 421 est soldé par la retenue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le 64 porte le brut, plus 200 D qui ne sont pas une charge. La retenue crédite le 421 de 200 D, mais le versement ne l'a jamais débité : il reste créditeur.",
       "difficulty": 2
     },
     {

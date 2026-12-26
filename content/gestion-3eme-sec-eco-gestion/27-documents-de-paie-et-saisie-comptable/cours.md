@@ -163,7 +163,7 @@ Les comptes de la paie :
 ::: exemple Deux sommes, deux natures chez Argilève
 1. Le travail de mars des potiers coûte à la société : 64 est débité.
 2. Une somme prêtée à un potier sera rendue : ce n'est pas une charge. Elle va au 421, et le potier doit cette somme à l'entreprise (une créance).
-3. Une somme due à un autre et pas encore payée est une dette : on la porte au crédit d'un compte 42, 43 ou 45.
+3. Dans la paie, une somme due et pas encore payée est une dette : on la porte au crédit d'un compte 42, 43 ou 45.
 
 :::
 
@@ -221,11 +221,11 @@ Acompte : 421 au débit. Salaires bruts : 64 au débit, 425 au crédit.
 
 ## ✂️ Étape 3 : les retenues sur salaires
 
-La société Argilève ne versera pas 2 400 D à ses potiers : une partie appartient à d'autres.
-Comment sortir ces parts de la dette envers le personnel ?
+La société Argilève ne versera pas 2 400 D à ses potiers : une partie est due à d'autres, une autre a déjà été versée en acompte.
+Comment sortir ces sommes de la dette envers le personnel ?
 
 ::: definition
-On **débite le 425** du total des retenues et on crédite chaque bénéficiaire :
+On **débite le 425** du total des retenues et on crédite un compte par retenue :
 
 | Retenue | Compte crédité |
 |---|---|
@@ -237,7 +237,7 @@ On **débite le 425** du total des retenues et on crédite chaque bénéficiaire
 Après cette écriture, le solde du 425 est le **reste à payer** au personnel.
 :::
 
-::: figure La dette envers le personnel se partage en parts dues à d'autres et en reste à payer
+::: figure Ce que devient la dette envers le personnel : quatre retenues et un reste à payer
 <svg viewBox="0 0 360 275">
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
 <rect x="14" y="112" width="110" height="50" rx="6"/>
@@ -248,11 +248,11 @@ Après cette écriture, le solde du 425 est le **reste à payer** au personnel.
 <rect x="212" y="222" width="136" height="40" rx="6"/>
 </g>
 <g stroke="#0f6e56" stroke-width="2" fill="none">
-<path d="M124 118 L204 30"/>
+<path d="M124 118 L206 29"/>
 <path d="M124 127 L204 83"/>
 <path d="M124 136 L204 136"/>
 <path d="M124 146 L204 189"/>
-<path d="M124 155 L204 242"/>
+<path d="M124 155 L206 244"/>
 </g>
 <g fill="#0f6e56">
 <path d="M212 22 L202 26 L209 33 Z"/>
@@ -290,7 +290,7 @@ Montant effacé : 500 − 217 − 120 − 100 = 63 D.
 :::
 
 ::: piege Inverser le sens de l'écriture
-On crédite le 425 et on débite le 453 et le 432. Cela tente, car les retenues viennent « de la paie ». Mais la dette envers le personnel diminue : le 425 est au débit, les nouvelles dettes au crédit.
+On crédite le 425 et on débite le 453 et le 432. Cela tente, car les retenues viennent « de la paie ». Mais la dette envers le personnel diminue : le 425 est au débit. Au crédit, le 453, le 432 et le 427 montrent de nouvelles dettes, et le 421 solde l'acompte.
 :::
 
 ::: verifie

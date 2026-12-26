@@ -12,7 +12,7 @@
         {
           "id": "a",
           "text": "La paie a retenu 150 D sur la somme due à un salarié",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
         },
         {
           "id": "b",
@@ -33,30 +33,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le journal de la société de transport Routelongue porte : débit 427 : 60 D ; crédit 532 : 60 D. Quelle opération a eu lieu ?",
+      "prompt": "Une écriture du journal de paie d'une société de transport porte : débit 425 : 340 D. Le numéro du seul compte crédité est effacé. L'écriture est juste. Quel compte ne peut pas être celui-là ?",
       "options": [
         {
           "id": "a",
-          "text": "La paie a retenu 60 D pour le compte d'un tiers",
-          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+          "text": "432"
         },
         {
           "id": "b",
-          "text": "La banque a payé au Trésor les 60 D d'impôt retenus",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "54"
         },
         {
           "id": "c",
-          "text": "La banque a payé au tiers les 60 D retenus"
+          "text": "427"
         },
         {
           "id": "d",
-          "text": "La banque a versé à un salarié une avance de 60 D",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "64"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Débiter le 427 éteint la dette envers le tiers bénéficiaire de l'opposition ou de la cession, et le 532 montre le paiement. La retenue, elle, crédite le 427.",
+      "correctOption": "d",
+      "explanation": "On débite le 425 pour une retenue (crédit 453, 432, 421 ou 427) ou pour le paiement du personnel (crédit 532 ou 54). Avec le 64, le 425 est au crédit : c'est l'écriture des salaires bruts.",
       "difficulty": 1
     },
     {
@@ -70,30 +67,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "À la paie d'avril, on retient à une caissière 50 D sur une avance reçue et 30 D au profit de son créancier. Quels comptes sont crédités de ces sommes ?",
+      "prompt": "Une caissière reçoit une avance de 300 D en espèces, enregistrée au compte 421. On retient 50 D sur sa paie de mai, puis 50 D sur celle de juin, pour la rembourser. Quel est le solde du 421 après la paie de juin ?",
       "options": [
         {
           "id": "a",
-          "text": "421 pour 80 D, et aucun montant au 427",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "Débiteur de 100 D"
         },
         {
           "id": "b",
-          "text": "421 pour 50 D, puis 427 pour 30 D"
+          "text": "Créditeur de 200 D",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
         },
         {
           "id": "c",
-          "text": "427 pour 50 D, puis 421 pour 30 D",
-          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+          "text": "Débiteur de 200 D"
         },
         {
           "id": "d",
-          "text": "425 pour 80 D, et aucun au compte 421",
+          "text": "Créditeur de 100 D",
           "misconceptionTag": "gestion.compte.debit-credit-inverses"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La retenue d'avance se crédite au 421, celle au profit du créancier au 427. Le 425 est débité du total, 80 D.",
+      "correctOption": "c",
+      "explanation": "Le 421 est débité de 300 D au versement, puis crédité de 50 D à chaque retenue : 300 − 100 = 200 D au débit. La caissière doit encore 200 D à l'entreprise.",
       "difficulty": 1
     },
     {

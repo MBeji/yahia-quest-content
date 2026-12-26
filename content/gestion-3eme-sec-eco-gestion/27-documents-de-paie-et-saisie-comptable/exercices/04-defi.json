@@ -26,7 +26,7 @@
         },
         {
           "id": "b",
-          "text": "② débit 425 : 1 150 / crédits 453 : 620, 432 : 330, 427 : 200"
+          "text": "② débit 425 : 2 430 / crédits 453 : 1 900, 432 : 330, 421 : 200"
         },
         {
           "id": "c",
@@ -48,17 +48,17 @@
           "e"
         ]
       },
-      "explanation": "② l'acompte va au 421, pas au 427. ③ la part patronale se crédite au 453. ⑤ le paiement de l'IRPP débite le 432. ① est le brut et ④ vaut 8 000 − 1 150 = 6 850 D.",
+      "explanation": "② la part patronale (1 280 D) n'est pas retenue aux salariés : le débit du 425 est 620 + 330 + 200 = 1 150 D. ③ la part patronale se crédite au 453. ⑤ le paiement de l'IRPP débite le 432. ① est le brut et ④ vaut 8 000 − 1 150 = 6 850 D.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Au 30 novembre, le compte 453 d'une société est créditeur de 4 100 D. En décembre : salaires de base 5 200 D, primes et indemnités 800 D, IRPP 410 D. CNSS : 7,75 % salariale, 16 % patronale. Quel montant virer à la CNSS le 15 janvier, pour le 4ᵉ trimestre, en D ?",
+      "prompt": "Le 15 janvier, une société vire 4 275 D à la CNSS : les deux parts de tout le 4ᵉ trimestre. Les salaires bruts étaient de 5 800 D en octobre et de 5 700 D en novembre. CNSS : 7,75 % salariale, 16 % patronale. Quel montant a été porté au débit du compte 64 pour les charges patronales de décembre, en D ?",
       "answerKey": {
-        "value": 5525,
+        "value": 1040,
         "unit": "D"
       },
-      "explanation": "Brut de décembre : 5 200 + 800 = 6 000 D. Les deux parts : 6 000 × 0,2375 = 1 425 D. Virement : 4 100 + 1 425 = 5 525 D. L'IRPP va au Trésor.",
+      "explanation": "Bruts du trimestre : 4 275 ÷ 0,2375 = 18 000 D. Décembre : 18 000 − 5 800 − 5 700 = 6 500 D. Part patronale : 6 500 × 0,16 = 1 040 D. La part salariale, 503,750 D, ne passe pas par cette écriture.",
       "difficulty": 3
     },
     {
@@ -72,7 +72,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Bruts d'un trimestre : 16 000 D ; CNSS salariale 7,75 %, patronale 16 %. Toutes les écritures de paie sont passées. Après le versement à la CNSS, le 453 reste créditeur de 1 240 D. Quelle explication convient ?",
+      "prompt": "Bruts d'un trimestre : 16 000 D ; CNSS salariale 7,75 %, patronale 16 %. Toutes les écritures de paie sont passées correctement. Après le versement à la CNSS, le 453 reste créditeur de 1 240 D. Quelle explication convient ?",
       "options": [
         {
           "id": "a",
@@ -90,12 +90,12 @@
         },
         {
           "id": "d",
-          "text": "La société a versé le total sans enregistrer la part patronale",
-          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+          "text": "La société a calculé les deux parts sur les salaires imposables",
+          "misconceptionTag": "gestion.paie.base-de-calcul-mal-choisie"
         }
       ],
       "correctOption": "c",
-      "explanation": "Parts : retenue 16 000 × 0,0775 = 1 240 D, patronale 2 560 D. Le solde égale la part retenue : seule la patronale a été versée. Les deux premières erreurs inversées laisseraient 2 560 D, la dernière un solde débiteur.",
+      "explanation": "Part retenue : 16 000 × 0,0775 = 1 240 D ; part patronale : 2 560 D. Le solde créditeur égale la part retenue : elle n'a pas été versée. Oublier la part patronale, ou l'enregistrer deux fois, laisserait 2 560 D. Verser sur les salaires imposables ne laisserait que 294,500 D.",
       "difficulty": 3
     },
     {
