@@ -67,33 +67,33 @@
       "difficulty": 1
     },
     {
-      "prompt": "E désigne la partie entière. Que vaut le couple (E(−2,7) ; E(3,8)) ?",
+      "prompt": "Un thermomètre affiche E(t), la partie entière de la température t en degrés. Il affiche −4. Quelle peut être la valeur de t ?",
       "options": [
         {
           "id": "a",
-          "text": "(−3 ; 3)"
-        },
-        {
-          "id": "b",
-          "text": "(−2 ; 3)",
+          "text": "−4,3",
           "misconceptionTag": "math.ana.partie-entiere-negatif-tronquee"
         },
         {
+          "id": "b",
+          "text": "−3"
+        },
+        {
           "id": "c",
-          "text": "(−2 ; 4)"
+          "text": "−5"
         },
         {
           "id": "d",
-          "text": "(−3 ; 4)"
+          "text": "−3,6"
         }
       ],
-      "correctOption": "a",
-      "explanation": "E(x) est le plus grand entier inférieur ou égal à x : −3 ≤ −2,7 < −2 donne E(−2,7) = −3, et 3 ≤ 3,8 < 4 donne E(3,8) = 3. Écrire −2 efface la virgule d'un nombre négatif ; 4 arrondit au lieu de prendre la partie entière.",
+      "correctOption": "d",
+      "explanation": "E(t) = −4 signifie −4 ≤ t < −3 : seul −3,6 convient. E(−4,3) = −5, car −5 ≤ −4,3 < −4 : effacer la virgule d'un nombre négatif donne à tort −4. E(−3) = −3 (la borne −3 est exclue) et E(−5) = −5.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Dans un tableur, on saisit en colonne A les valeurs 5,9 ; 5,99 ; 5,999 ; puis 6,001 ; 6,01 ; 6,1. On recopie en colonne B la formule suivante.\n=(A2^2−A2−30)/(A2−6)\nVers quel nombre les valeurs de la colonne B se rapprochent-elles quand A se rapproche de 6 ?",
+      "prompt": "Dans un tableur, on saisit en colonne A les valeurs 5,9 ; 5,99 ; 5,999 ; puis 6,001 ; 6,01 ; 6,1. On recopie en colonne B la formule suivante.\n=(A2^2-A2-30)/(A2-6)\nVers quel nombre les valeurs de la colonne B se rapprochent-elles quand A se rapproche de 6 ?",
       "answerKey": {
         "value": 11
       },
@@ -126,7 +126,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour une fonction f, on a les deux résultats suivants en +∞.\nlim f(x) = +∞ et lim f(x)/x = 0\nQue présente la courbe de f en +∞ ?",
+      "prompt": "Un tableur donne ces valeurs d'une fonction f.\n\n| x | 10² | 10⁴ | 10⁶ |\n| --- | --- | --- | --- |\n| f(x) | 20 | 200 | 2 000 |\n\nOn suppose que cette tendance se poursuit. Quelle branche infinie la courbe de f présente-t-elle en +∞ ?",
       "options": [
         {
           "id": "a",
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "Une asymptote verticale"
+          "text": "Une asymptote oblique"
         }
       ],
       "correctOption": "b",
-      "explanation": "La limite de f est infinie, donc pas d'asymptote horizontale. Comme f(x)/x → 0, la direction est celle de l'axe des abscisses, (x'Ox). Avec f(x)/x → ∞ ce serait (y'Oy) ; une asymptote verticale se produit en un réel.",
+      "explanation": "f(x) grandit sans borne (20, 200, 2 000) : pas d'asymptote horizontale. Le quotient f(x)/x vaut 0,2, puis 0,02, puis 0,002 : il tend vers 0, donc la direction est (x'Ox). Pour (y'Oy), f(x)/x tendrait vers l'infini ; pour une asymptote oblique, vers un réel non nul.",
       "difficulty": 2
     }
   ]

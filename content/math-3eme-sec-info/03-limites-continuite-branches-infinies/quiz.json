@@ -27,31 +27,6 @@
       "difficulty": 1
     },
     {
-      "prompt": "Trois nombres décrivent f en 3 : la limite à gauche, la limite à droite et f(3). Dans quel cas f est-elle continue à droite en 3 sans être continue en 3 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "gauche 4 ; droite 1 ; f(3) = 4",
-          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
-        },
-        {
-          "id": "b",
-          "text": "gauche 4 ; droite 4 ; f(3) = 4"
-        },
-        {
-          "id": "c",
-          "text": "gauche 1 ; droite 4 ; f(3) = 4"
-        },
-        {
-          "id": "d",
-          "text": "gauche 1 ; droite 1 ; f(3) = 4"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Continue à droite : la limite à droite vaut f(3) = 4. Non continue : la limite à gauche (1) diffère de 4. Avec « gauche 4 ; droite 1 », f est continue à gauche seulement ; les trois égaux à 4 donnent la continuité ; « gauche 1 ; droite 1 » n'est continue d'aucun côté.",
-      "difficulty": 2
-    },
-    {
       "prompt": "Laquelle de ces limites vaut +∞ ?",
       "options": [
         {
@@ -77,31 +52,6 @@
       "difficulty": 1
     },
     {
-      "prompt": "On sait que lim x→+∞ f(x) = +∞ et lim x→+∞ g(x) = −3. Que vaut la limite de f × g en +∞ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "−∞"
-        },
-        {
-          "id": "b",
-          "text": "+∞",
-          "misconceptionTag": "math.ana.limite-infinie-signe-du-cote"
-        },
-        {
-          "id": "c",
-          "text": "−3"
-        },
-        {
-          "id": "d",
-          "text": "On ne peut pas conclure"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "f grandit sans borne et g s'approche de −3, un réel négatif non nul : le produit est très grand en valeur absolue et négatif, donc −∞. Répondre +∞ oublie la règle des signes.",
-      "difficulty": 2
-    },
-    {
       "prompt": "Une fonction f vérifie lim x→−2⁺ f(x) = −∞. Quelle droite est alors asymptote à sa courbe ?",
       "options": [
         {
@@ -125,6 +75,55 @@
       "correctOption": "b",
       "explanation": "Une limite infinie en un réel x₀ = −2 donne l'asymptote verticale x = −2. y = −2 serait une asymptote horizontale, qui demande une limite finie à l'infini.",
       "difficulty": 1
+    },
+    {
+      "prompt": "Trois nombres décrivent f en 3 : la limite à gauche, la limite à droite et f(3). Dans quel cas f est-elle continue à droite en 3 sans être continue en 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "gauche 4 ; droite 1 ; f(3) = 4",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "b",
+          "text": "gauche 4 ; droite 4 ; f(3) = 4"
+        },
+        {
+          "id": "c",
+          "text": "gauche 1 ; droite 4 ; f(3) = 4"
+        },
+        {
+          "id": "d",
+          "text": "gauche 1 ; droite 1 ; f(3) = 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Continue à droite : la limite à droite vaut f(3) = 4. Non continue : la limite à gauche (1) diffère de 4. Avec « gauche 4 ; droite 1 », f est continue à gauche seulement ; les trois égaux à 4 donnent la continuité ; « gauche 1 ; droite 1 » n'est continue d'aucun côté.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait que lim x→+∞ f(x) = +∞ et lim x→+∞ g(x) = −3. Que vaut la limite de g/f en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "−3"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g s'approche de −3 et f grandit sans borne : on divise un nombre proche de −3 par un nombre immense, le quotient tend vers 0. Le résultat infini serait celui de f/g (−∞, par la règle des signes) ; −3 oublie la division par f.",
+      "difficulty": 2
     }
   ]
 }

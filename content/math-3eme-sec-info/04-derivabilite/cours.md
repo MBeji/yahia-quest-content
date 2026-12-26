@@ -16,8 +16,8 @@ f est **dérivable en x₀** si la fonction x ↦ (f(x) − f(x₀))/(x − x₀
 
 :::
 
-| t | 0,9 | 0,99 | 1,01 | 1,1 |
-| --- | --- | --- | --- | --- |
+| t                     | 0,9 | 0,99 | 1,01 | 1,1 |
+| --------------------- | --- | ---- | ---- | --- |
 | (d(t) − d(1))/(t − 1) | 3,9 | 3,99 | 4,01 | 4,1 |
 
 Les vitesses moyennes se rapprochent de 4 : la **vitesse instantanée** à la date 1 est 4 m/s.
@@ -59,13 +59,13 @@ Non : quelques résultats, démontrés une fois, servent partout.
 ::: propriete
 a, b, c sont trois réels donnés.
 
-| fonction | dérivable en | nombre dérivé en x₀ |
-| --- | --- | --- |
-| x ↦ ax² + bx + c | tout réel x₀ | 2ax₀ + b |
-| x ↦ ax + b | tout réel x₀ | a |
-| x ↦ c (constante) | tout réel x₀ | 0 |
-| x ↦ √x | tout réel x₀ > 0 | 1/(2√x₀) |
-| x ↦ 1/x | tout réel x₀ ≠ 0 | −1/x₀² |
+| fonction          | dérivable en     | nombre dérivé en x₀ |
+| ----------------- | ---------------- | ------------------- |
+| x ↦ ax² + bx + c  | tout réel x₀     | 2ax₀ + b            |
+| x ↦ ax + b        | tout réel x₀     | a                   |
+| x ↦ c (constante) | tout réel x₀     | 0                   |
+| x ↦ √x            | tout réel x₀ > 0 | 1/(2√x₀)            |
+| x ↦ 1/x           | tout réel x₀ ≠ 0 | −1/x₀²              |
 
 :::
 
@@ -80,7 +80,7 @@ a, b, c sont trois réels donnés.
 ::: exemple Calculer f'(4) pour f(x) = √(x + 5)
 
 1. f(4) = 3. Cette fonction n'est pas dans le tableau : on revient à la définition.
-2. On multiplie et divise par la même expression à signe changé, √(x + 5) + 3, car (√(x + 5) − 3)(√(x + 5) + 3) = x + 5 − 9 = x − 4.
+2. On multiplie et divise par la même expression, avec + au lieu de − au milieu, √(x + 5) + 3, car (√(x + 5) − 3)(√(x + 5) + 3) = x + 5 − 9 = x − 4.
 3. Pour x ≠ 4, le quotient (√(x + 5) − 3)/(x − 4) vaut donc 1/(√(x + 5) + 3).
 4. Quand x tend vers 4, il tend vers 1/6 : f'(4) = 1/6.
 
@@ -300,12 +300,12 @@ Soit f continue en x₀. Si (f(x) − f(x₀))/(x − x₀) tend vers +∞ ou �
 
 Le sens se déduit du signe de la limite et du côté.
 
-| côté | limite du quotient | la demi-tangente va vers |
-| --- | --- | --- |
-| à droite | +∞ | le haut |
-| à droite | −∞ | le bas |
-| à gauche | +∞ | le bas |
-| à gauche | −∞ | le haut |
+| côté     | limite du quotient | la demi-tangente va vers |
+| -------- | ------------------ | ------------------------ |
+| à droite | +∞                 | le haut                  |
+| à droite | −∞                 | le bas                   |
+| à gauche | +∞                 | le bas                   |
+| à gauche | −∞                 | le haut                  |
 
 ::: exemple Le demi-cercle f(x) = √(4 − x²) au point d'abscisse 2
 
