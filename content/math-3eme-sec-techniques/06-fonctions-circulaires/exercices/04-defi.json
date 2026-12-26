@@ -1,0 +1,129 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La résonance",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien d'extremums f(x) = cos(3x − 3π/4) a-t-elle dans l'intervalle ]0, 2π[ ? Saisir un nombre.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "f'(x) = −3 sin X avec X = 3x − 3π/4. Quand x décrit ]0, 2π[, X décrit ]−3π/4, 21π/4[ : sin X s'y annule en changeant de signe pour X = 0, π, 2π, 3π, 4π et 5π, soit 6 extremums.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des valeurs prises par f(x) = |2 sin 3x − 1| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[−3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 1]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2 sin 3x − 1 parcourt [−3, 1]. La valeur absolue retourne la partie négative : on obtient [0, 3]. Prendre [1, 3] oublie que 2 sin 3x − 1 passe par 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la tangente à la courbe de x ↦ sin(2x − π/3) au point d'abscisse π/6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x − π/6",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "y = 2x − π/6"
+        },
+        {
+          "id": "c",
+          "text": "y = x − π/3",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "d",
+          "text": "y = 2x − π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En π/6, l'angle 2x − π/3 est nul : la valeur est 0 et la dérivée 2 cos 0 = 2. La tangente est y = 2(x − π/6), soit y = 2x − π/3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile a pour loi horaire x(t) = a cos wt, avec a > 0 et w > 0. Sa vitesse maximale est 12 et son accélération maximale est 48. Que vaut a ? Saisir un nombre.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "La vitesse maximale est aw et l'accélération maximale aw². Le quotient donne w = 48/12 = 4, puis a = 12/4 = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe du sinus est l'image de celle du cosinus par la translation de vecteur (π/2) i⃗. Quel autre vecteur convient aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−(π/2) i⃗",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(3π/2) i⃗",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "−(3π/2) i⃗"
+        },
+        {
+          "id": "d",
+          "text": "π i⃗"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le cosinus ayant pour période 2π, on peut ajouter à π/2 un multiple de 2π : π/2 − 2π = −3π/2. Les trois autres vecteurs diffèrent de π/2 d'une quantité qui n'est pas un multiple de 2π.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Range cos(−3), cos 1 et cos 2 dans l'ordre croissant (angles en radians).",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos 2 < cos 1 < cos(−3)",
+          "misconceptionTag": "math.trig.parite-sinus-cosinus-confondues"
+        },
+        {
+          "id": "b",
+          "text": "cos(−3) < cos 2 < cos 1"
+        },
+        {
+          "id": "c",
+          "text": "cos 1 < cos 2 < cos(−3)"
+        },
+        {
+          "id": "d",
+          "text": "cos(−3) < cos 1 < cos 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le cosinus est pair : cos(−3) = cos 3. Sur [0, π] il décroît, et 1 < 2 < 3 : donc cos 3 < cos 2 < cos 1.",
+      "difficulty": 3
+    }
+  ]
+}

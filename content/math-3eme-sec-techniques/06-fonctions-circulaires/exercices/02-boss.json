@@ -1,0 +1,149 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître de l'oscilloscope",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "f(x) = sin(x/2 + π/3) est étudiée sur [0, 4π]. Quel est son sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle croît jusqu'à π/2, décroît jusqu'à 3π/2, puis croît",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "Elle décroît jusqu'à π/2, croît jusqu'à 3π/2, puis décroît",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "Elle croît jusqu'à π/3, décroît jusqu'à 7π/3, puis croît"
+        },
+        {
+          "id": "d",
+          "text": "Elle décroît jusqu'à π/3, croît jusqu'à 7π/3, puis décroît"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f'(x) = (1/2) cos X avec X = x/2 + π/3, qui décrit [π/3, 7π/3]. cos X s'annule pour X = π/2 et 3π/2, soit x = π/3 et 7π/3, et il est positif, négatif, puis positif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour loi horaire x(t) = a cos(wt + φ), avec a > 0 et w > 0. Que peut-on dire à un instant où il passe par le point x = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa vitesse est nulle, mais pas son accélération"
+        },
+        {
+          "id": "b",
+          "text": "Son accélération est nulle, mais pas sa vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Sa vitesse et son accélération sont nulles"
+        },
+        {
+          "id": "d",
+          "text": "Ni sa vitesse ni son accélération n'est nulle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'accélération x''(t) = −aw² cos(wt + φ) s'annule en même temps que le cosinus, donc quand x(t) = 0. Au même instant, le sinus vaut 1 ou −1 : la vitesse x'(t) = −aw sin(wt + φ) vaut −aw ou aw, elle n'est pas nulle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la plus petite période de x ↦ |cos 2x| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "2π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "π/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos 2x a pour période π : sur une période, sa courbe a une arche au-dessus de l'axe et une au-dessous, de même largeur π/2. La valeur absolue retourne la seconde : le motif se répète tous les π/2. π est aussi une période, mais pas la plus petite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction x ↦ a sin 2x + b, avec a > 0, a pour minimum −1 et pour maximum 5. Que vaut b ? Saisir un nombre.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "a sin 2x varie de −a à a, donc a sin 2x + b varie de b − a à b + a. Les égalités b − a = −1 et b + a = 5 donnent 2b = 4, soit b = 2, puis a = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici la courbe de U(θ) = a sin(θ + φ), avec a > 0.\n<svg viewBox=\"0 0 370 200\"><title>Courbe de U sur [0, 9π/4]</title><path d=\"M24 101.7 H356 M54.9 184 V16\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M362 101.7 l-8 -4 l0 8 z M54.9 10 l-4 8 l8 0 z\" fill=\"#0f172a\"/><text x=\"358.0\" y=\"93.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ</text><text x=\"63.9\" y=\"16.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U</text><polyline points=\"54.88,55.67 56.71,54.54 58.54,53.50 60.38,52.56 62.21,51.71 64.04,50.97 65.87,50.32 67.70,49.77 69.54,49.32 71.37,48.97 73.20,48.73 75.03,48.59 76.86,48.55 78.70,48.62 80.53,48.79 82.36,49.06 84.19,49.44 86.02,49.92 87.86,50.50 89.69,51.18 91.52,51.96 93.35,52.83 95.18,53.80 97.02,54.86 98.85,56.02 100.68,57.26 102.51,58.59 104.34,60.01 106.18,61.50 108.01,63.08 109.84,64.72 111.67,66.45 113.50,68.24 115.34,70.09 117.17,72.01 119.00,73.98 120.83,76.01 122.66,78.09 124.50,80.21 126.33,82.38 128.16,84.59 129.99,86.82 131.82,89.09 133.66,91.38 135.49,93.69 137.32,96.02 139.15,98.36 140.98,100.70 142.82,103.05 144.65,105.39 146.48,107.72 148.31,110.05 150.14,112.36 151.98,114.64 153.81,116.90 155.64,119.14 157.47,121.33 159.30,123.49 161.14,125.61 162.97,127.68 164.80,129.70 166.63,131.66 168.46,133.57 170.30,135.41 172.13,137.19 173.96,138.90 175.79,140.53 177.62,142.09 179.46,143.57 181.29,144.97 183.12,146.29 184.95,147.51 186.78,148.65 188.62,149.70 190.45,150.65 192.28,151.51 194.11,152.27 195.94,152.93 197.78,153.49 199.61,153.95 201.44,154.30 203.27,154.56 205.10,154.71 206.94,154.76 208.77,154.70 210.60,154.54 212.43,154.28 214.26,153.92 216.10,153.45 217.93,152.88 219.76,152.21 221.59,151.45 223.42,150.58 225.26,149.62 227.09,148.57 228.92,147.43 230.75,146.19 232.58,144.87 234.42,143.47 236.25,141.98 238.08,140.41 239.91,138.77 241.74,137.06 243.58,135.28 245.41,133.43 247.24,131.52 249.07,129.55 250.90,127.53 252.74,125.45 254.57,123.33 256.40,121.17 258.23,118.97 260.06,116.74 261.90,114.47 263.73,112.19 265.56,109.88 267.39,107.55 269.22,105.22 271.06,102.87 272.89,100.53 274.72,98.18 276.55,95.85 278.38,93.52 280.22,91.21 282.05,88.92 283.88,86.66 285.71,84.42 287.54,82.22 289.38,80.06 291.21,77.93 293.04,75.86 294.87,73.83 296.70,71.86 298.54,69.95 300.37,68.10 302.20,66.32 304.03,64.60 305.86,62.96 307.70,61.39 309.53,59.90 311.36,58.49 313.19,57.17 315.02,55.93 316.86,54.78 318.69,53.72 320.52,52.76 322.35,51.89 324.18,51.12 326.02,50.45 327.85,49.88 329.68,49.41 331.51,49.04 333.34,48.77 335.18,48.61 337.01,48.55 338.84,48.60 340.67,48.74 342.50,48.99 344.34,49.35 346.17,49.80 348.00,50.36\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"54.9\" y1=\"48.6\" x2=\"76.6\" y2=\"48.6\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><line x1=\"54.9\" y1=\"154.8\" x2=\"206.9\" y2=\"154.8\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><line x1=\"76.6\" y1=\"101.7\" x2=\"76.6\" y2=\"48.6\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M51.9 48.6 h6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"47.9\" y=\"52.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><path d=\"M51.9 154.8 h6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"47.9\" y=\"158.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><path d=\"M76.6 98.7 v6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"76.6\" y=\"116.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">π/6</text><path d=\"M141.7 98.7 v6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"131.7\" y=\"116.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2π/3</text><path d=\"M272.0 98.7 v6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"286.0\" y=\"116.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5π/3</text><circle cx=\"76.6\" cy=\"48.6\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"141.7\" cy=\"101.7\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"272.0\" cy=\"101.7\" r=\"3.8\" fill=\"#0f172a\"/></svg>\nQuel est le couple (a ; φ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; −π/3)",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(4 ; π/3)",
+          "misconceptionTag": "math.trig.amplitude-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; −π/3)",
+          "misconceptionTag": "math.trig.amplitude-mal-lue"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; π/3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La crête est à 2, donc a = 2. La descente par zéro a lieu en θ = 2π/3, là où θ + φ = π : φ = π/3. La crête en π/6 le confirme : π/6 + π/3 = π/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(t) = sin(wt + φ), avec w > 0 et φ dans [0, π/2], a pour période π/2 et f(0) = √3/2. Quel est le couple (w ; φ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4 ; π/6)",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(4 ; π/3)"
+        },
+        {
+          "id": "c",
+          "text": "(1/4 ; π/3)",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "(1/4 ; π/6)",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2π/w = π/2 donne w = 4. Puis f(0) = sin φ = √3/2 avec φ dans [0, π/2], donc φ = π/3 ; π/6 est l'angle dont le cosinus vaut √3/2.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "⭐⭐ Moyen : Révision des limites",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Que vaut lim x→−∞ (−x³ + 4x² − 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "b",
+          "text": "−1",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On factorise : x³ × (−1 + 4/x − 1/x³). La parenthèse tend vers −1 et x³ vers −∞ : le produit tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→+∞ (3/x) × (x + √x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Forme 0 × ∞ : on développe. Pour x > 0, le produit vaut 3 + 3/√x, et 3/√x tend vers 0 : la limite est 3. La valeur 6 est celle du produit en x = 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer lim x→0 (x² + 5 sin x)/x.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Forme 0/0. Pour x ≠ 0, on sépare le quotient : x + 5 × sin x/x. Le premier terme tend vers 0 et sin x/x tend vers 1 : la limite est 0 + 5 × 1 = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→2⁺ (x + 3)/(2 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "5",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.lim.signe-du-denominateur-voisin"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numérateur tend vers 5. À droite de 2, x > 2 donc 2 − x est négatif et tend vers 0 : la limite est −∞. Le piège est de croire que « à droite » veut dire dénominateur positif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² − 49)/|x − 7|. Quelle affirmation est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite de f en 7 vaut −14",
+          "misconceptionTag": "math.lim.un-seul-cote-regarde"
+        },
+        {
+          "id": "b",
+          "text": "La limite de f en 7 vaut 0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "c",
+          "text": "La limite de f en 7 vaut 14",
+          "misconceptionTag": "math.num.valeur-absolue-signe-du-contenu-non-teste"
+        },
+        {
+          "id": "d",
+          "text": "f n'a pas de limite en 7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 7, |x − 7| = x − 7 et f(x) = x + 7, qui tend vers 14. Pour x < 7, |x − 7| = −(x − 7) et f(x) = −(x + 7), qui tend vers −14. Les deux côtés diffèrent : f n'a pas de limite en 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "f(x) = 3 + 5/x². Quel est le plus petit réel A tel que, pour tout x > A, on ait |f(x) − 3| < 0,05 ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "|f(x) − 3| = 5/x². L'inégalité 5/x² < 0,05 équivaut à x² > 100, soit x > 10 pour x positif. Donc A = 10.",
+      "difficulty": 2
+    }
+  ]
+}
