@@ -22,19 +22,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Acheter ses propres camions à la place d'un transporteur loué, avec les mêmes acheteurs"
+          "text": "Acheter des camions à la place d'un transporteur loué, avec les mêmes acheteurs"
         },
         {
           "id": "b",
-          "text": "Fournir elle-même les détaillants, sans grossiste ni demi-grossiste"
+          "text": "Porter ses produits à chaque détaillant et encaisser elle-même ses paiements"
         },
         {
           "id": "c",
-          "text": "Remplacer son grossiste par un autre grossiste"
+          "text": "Livrer elle-même le grossiste, au lieu de le laisser venir à l'usine"
         },
         {
           "id": "d",
-          "text": "Obliger le grossiste à vendre directement aux détaillants"
+          "text": "Demander au grossiste de vendre aux détaillants à la place du demi-grossiste"
         },
         {
           "id": "e",
@@ -47,7 +47,7 @@
           "d"
         ]
       },
-      "explanation": "Seules la livraison aux détaillants par l'usine et la suppression du demi-grossiste retirent des intermédiaires. Changer de véhicule, de commerçant ou de magasin n'en retire aucun.",
+      "explanation": "Vendre elle-même aux détaillants retire deux intermédiaires ; faire vendre le grossiste aux détaillants en retire un. Changer de véhicule, de livreur ou de magasin n'en retire aucun.",
       "difficulty": 3
     },
     {
@@ -123,30 +123,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un fromage frais de Béja doit arriver chez le client en 3 jours au plus. Le fromager veut servir tout le gouvernorat. Vente à la ferme : 1 jour, mais quelques familles voisines seulement. Vente par des épiceries : 2 jours, dans tout le gouvernorat. Vente par grossiste puis épiceries : 5 jours, dans tout le pays. Que choisir ?",
+      "prompt": "Un fromage frais de Béja doit atteindre le client en 3 jours au plus, dans tout le gouvernorat. Trois projets :\n• la ferme vend sur place : 1 jour, quelques familles voisines ;\n• le fromager livre lui-même des épiceries de tout le gouvernorat : 2 jours ;\n• un grossiste fournit des épiceries de tout le pays : 5 jours.\nQuel circuit retenir ?",
       "options": [
         {
           "id": "a",
-          "text": "Le circuit direct, car c'est le plus rapide des trois",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Le circuit direct",
+          "misconceptionTag": "gestion.distribution.circuit-juge-sur-le-transport"
         },
         {
           "id": "b",
-          "text": "Le circuit long, car il couvre le plus grand territoire",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Le circuit court"
         },
         {
           "id": "c",
-          "text": "Le circuit long, car le grossiste évite de livrer les épiceries",
+          "text": "Le circuit long",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "d",
-          "text": "Le circuit court, car il respecte le délai et la zone visée"
+          "text": "Aucun des trois",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Deux conditions comptent ensemble : au plus 3 jours et tout le gouvernorat. Le direct manque la zone, le long dépasse le délai.",
+      "correctOption": "b",
+      "explanation": "Seules les épiceries livrées par le fromager respectent le délai et la zone. Elles revendent : malgré la livraison par le producteur, le circuit est court.",
       "difficulty": 3
     }
   ]

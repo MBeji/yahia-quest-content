@@ -8,15 +8,21 @@
 
 Communication non personnelle et unilatérale, sur un support payé par un annonceur, vers une cible. Elle informe et cherche à faire acheter. Elle agit lentement, sur l'attitude.
 
+Objectifs partiels : faire connaître, faire essayer, fidéliser, créer et améliorer une image de marque, accroître la notoriété.
+
 Charge par unité = coût de la campagne ÷ quantités prévues sur toute la durée de son effet.
 
 ## Choisir un média
 
 Selon le budget, le produit, la cible et la loi. Médias : presse, télévision, radio, cinéma, affichage, courrier, Internet.
 
+Quatre erreurs possibles : de message, de moyen, de cible ou d'objectif.
+
 ## La promotion des ventes
 
-Effet rapide, provisoire, limité dans le temps, sur le comportement d'achat : dégustation, jeu, loterie, concours, prime.
+Effet rapide, provisoire, limité dans le temps, sur le comportement d'achat : dégustation, jeu, loterie, concours, prime, réduction de prix.
+
+Évolution des ventes = (ventes après − ventes avant) ÷ ventes avant × 100.
 
 ## La force de vente
 

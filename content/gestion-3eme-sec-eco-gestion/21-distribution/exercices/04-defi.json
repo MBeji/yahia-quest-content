@@ -32,15 +32,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Notre boutique d'usine et les épiciers servis forment deux canaux."
+          "text": "Notre boutique d'usine et les épiceries servies forment deux canaux."
         },
         {
           "id": "b",
-          "text": "Notre magasin de 700 m² est une grande surface, car il est plus grand qu'une épicerie."
+          "text": "Notre magasin de 900 m², où l'on remplit des chariots, est une grande surface."
         },
         {
           "id": "c",
-          "text": "Vendre à perte est une pratique interdite."
+          "text": "Nos ventes aux épiceries, sans grossiste mais par transporteur loué, sont en circuit court."
         },
         {
           "id": "d",
@@ -48,7 +48,7 @@
         },
         {
           "id": "e",
-          "text": "Le choix d'un circuit peut se refaire chaque semaine, sans effet durable."
+          "text": "Passer un pot acheté 4 D de 6 D à 5 D est une vente à perte."
         }
       ],
       "answerKey": {
@@ -58,91 +58,93 @@
           "e"
         ]
       },
-      "explanation": "700 m² est une moyenne surface. Le prix d'achat est 12 ÷ 1,20 = 10 D, et non 9,600 D. Le choix d'un circuit engage l'entreprise à long terme.",
+      "explanation": "900 m² est une moyenne surface. Le prix d'achat est 12 ÷ 1,20 = 10 D. À 5 D pour un pot acheté 4 D, on gagne encore : ce n'est pas une vente à perte.",
       "difficulty": 3
     },
     {
-      "prompt": "Une marque lance une cuisinière haut de gamme, à prix élevé, pour des ménages aisés des grandes villes. Sa pose demande un conseil technique. L'usine est à Zarzis. Quel projet est le plus cohérent ?",
+      "prompt": "Une marque lance une cuisinière haut de gamme, à prix élevé, pour des ménages aisés des grandes villes. Sa pose demande un conseil. L'usine est à Zarzis. Quel projet est le plus cohérent ?",
       "options": [
         {
           "id": "a",
-          "text": "Des grossistes qui fournissent 600 épiceries de quartier",
+          "text": "De nombreux hypermarchés, avec un vendeur conseil",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "b",
-          "text": "Des hypermarchés en libre-service, avec des rabais permanents",
+          "text": "Des grossistes servant tous les marchands du pays",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "c",
-          "text": "La seule vente à l'usine, sur un stand à Zarzis",
+          "text": "La seule vente à l'usine, avec ses techniciens",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "d",
-          "text": "Des magasins spécialisés choisis, avec un technicien"
+          "text": "Des magasins spécialisés choisis dans ces villes"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le prix élevé appelle peu de points choisis, la technicité un conseil, et les clients sont dans les grandes villes.",
+      "explanation": "Le prix élevé appelle peu de points choisis, les clients sont dans les grandes villes, et un magasin spécialisé sait conseiller.",
       "difficulty": 3
     },
     {
-      "prompt": "Une société a deux produits. Son pain de mie est acheté chaque jour par des familles de tout le pays. Ses grands fours sont achetés par vingt boulangeries, avec réglage par ses techniciens. Quel réseau lui convient ?",
+      "prompt": "Une pâtisserie industrielle de Sfax a deux camionnettes et deux produits. Son pain de mie est acheté chaque jour par des familles de tout le pays. Ses gâteaux de mariage sont choisis avec son chef par des familles de Sfax. Quel réseau lui convient ?",
       "options": [
         {
           "id": "a",
-          "text": "Un canal long pour les fours, un canal direct pour le pain",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Gâteaux : circuit direct ; pain : circuit long"
         },
         {
           "id": "b",
-          "text": "Un canal direct pour les fours, un canal long pour le pain"
+          "text": "Gâteaux : circuit court ; pain : circuit long",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "c",
-          "text": "Un canal long pour les deux, afin de tout vendre pareil",
+          "text": "Gâteaux : circuit direct ; pain : circuit direct",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "d",
-          "text": "Un canal direct pour les deux, afin de tout maîtriser",
+          "text": "Gâteaux : circuit direct ; pain : circuit court",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le pain de mie demande une large présence : circuit long. Les fours sont techniques, avec peu de clients : circuit direct. Le réseau réunit les deux.",
+      "correctOption": "a",
+      "explanation": "Les gâteaux se décident avec le chef : vente directe. Le pain doit être partout chaque jour, et deux camionnettes ne servent pas tous les détaillants : circuit long.",
       "difficulty": 3
     },
     {
-      "type": "multi",
-      "prompt": "Une pâtisserie livre une épicerie voisine des clients. Le relevé d'un vendredi indique :\n• les clients veulent acheter à l'épicerie de leur rue : c'est le cas ;\n• ils demandent 40 boîtes, l'épicerie en reçoit 15 ;\n• ils les veulent à 8 h, elles arrivent à 16 h ;\n• ils veulent les trois parfums : les trois sont livrés.\nCoche les attentes mal servies.",
+      "type": "ordering",
+      "prompt": "Un article coûte 13,200 D au client dans quatre projets. Les taux portent sur le prix d'achat. Classe les projets selon le prix unitaire reçu par le producteur, du plus élevé au plus faible.",
       "options": [
         {
-          "id": "a",
-          "text": "L'endroit"
+          "id": "p",
+          "text": "Un détaillant, taux 20 %"
         },
         {
-          "id": "b",
-          "text": "La quantité"
+          "id": "q",
+          "text": "Un grossiste à 5 %, puis un détaillant à 10 %"
         },
         {
-          "id": "c",
-          "text": "Le moment"
+          "id": "r",
+          "text": "Un détaillant, taux 10 %"
         },
         {
-          "id": "d",
-          "text": "L'assortiment"
+          "id": "t",
+          "text": "Un grossiste à 20 %, puis un détaillant à 25 %"
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c"
+        "order": [
+          "r",
+          "q",
+          "p",
+          "t"
         ]
       },
-      "explanation": "15 boîtes pour 40 demandées : la quantité manque. Une arrivée à 16 h au lieu de 8 h : le moment est manqué. La rue et les parfums conviennent.",
+      "explanation": "Prix reçus : 13,200 ÷ 1,10 = 12 D ; 13,200 ÷ 1,10 ÷ 1,05 = 11,429 D environ ; 13,200 ÷ 1,20 = 11 D ; 13,200 ÷ 1,25 ÷ 1,20 = 8,800 D. Un circuit long à faibles taux peut laisser plus qu'un circuit court.",
       "difficulty": 3
     }
   ]

@@ -8,7 +8,7 @@ Les entreprises et les chiffres sont inventés pour s'entraîner. Les montants s
 
 ## 💬 Communiquer : transmettre un message
 
-La boulangerie Hamdi, à Monastir, colle sur sa vitrine : « Pain complet chaque matin dès 6 h ». Les passants lisent l'affiche.
+Une boulangerie de Monastir colle sur sa vitrine : « Pain complet chaque matin dès 6 h ». Les passants lisent l'affiche.
 Qui parle, à qui, pour dire quoi, et par quoi ?
 
 ::: definition
@@ -54,7 +54,7 @@ Les quatre moyens les plus utilisés sont la publicité, la promotion des ventes
 
 ::: exemple L'affiche de la boulangerie
 
-1. Émetteur : la boulangerie Hamdi.
+1. Émetteur : la boulangerie.
 2. Message : le pain complet est disponible dès 6 h.
 3. Récepteur : les passants.
 4. Moyen : l'affiche sur la vitrine.
@@ -78,7 +78,7 @@ Communiquer, c'est échanger ; quatre éléments : émetteur, message, récepteu
 
 ## 📺 La publicité
 
-La conserverie Salma met en vente une nouvelle harissa. Les familles ne la connaissent pas.
+Une conserverie de Nabeul met en vente une nouvelle harissa. Les familles ne la connaissent pas.
 Comment leur parler à toutes à la fois ?
 
 ::: definition
@@ -108,7 +108,7 @@ La publicité est un **investissement** : une dépense faite aujourd'hui pour de
 charge par unité = coût de la campagne ÷ quantités prévues pendant toute la durée de son effet.
 :::
 
-::: exemple La campagne de la conserverie Salma
+::: exemple La campagne de la conserverie de Nabeul
 La campagne coûte 42 000 D. Son effet dure trois ans, avec 12 000, 18 000 et 30 000 pots prévus.
 
 1. Quantité totale : 12 000 + 18 000 + 30 000 = 60 000 pots.
@@ -135,7 +135,7 @@ Publicité : communication non personnelle, support payé par un annonceur, vers
 
 ## 🗞️ Choisir un média
 
-L'atelier Nour brode des robes aux couleurs vives. Il a un petit budget.
+Un atelier de broderie brode des robes aux couleurs vives. Il a un petit budget.
 Télévision, radio ou revue ?
 
 ::: definition
@@ -156,6 +156,8 @@ Le choix des médias dépend :
 | Cinéma     | public choisi, bonne qualité de diffusion              | public restreint, peu de répétition                 |
 | Courrier   | message personnalisé et développé, ciblage, faible coût | fichier à tenir à jour, peu de réponses            |
 | Internet   | ciblage, message actualisable, vente immédiate possible | site à faire connaître, le client doit le consulter |
+
+Pour l'atelier de broderie, la revue convient : elle montre les couleurs, et la télévision dépasse son budget. Le courrier est à part : il s'adresse à une personne précise, pas à la masse.
 
 L'**audience** est le nombre de personnes qui voient ou entendent le message.
 
@@ -178,9 +180,8 @@ Elle veut faire entendre le jeu de ses élèves aux parents, avec un petit budge
 
 1. Le produit s'écoute : la radio peut le faire entendre.
 2. La cible : les parents écoutent la station locale en voiture.
-3. Le budget et la loi permettent une annonce sur cette station : elle la retient.
+3. La radio est souvent coûteuse, mais cette station locale demande 300 D et l'école en a 500. La loi l'autorise : elle la retient.
 4. La ville compte 30 000 habitants et la cible 4 000 parents : le public hors cible est de 26 000 personnes.
-5. Si l'annonce touche 40 % = 0,40 de la cible : 4 000 × 0,40 = 1 600 parents.
 :::
 
 ::: piege Choisir un média sur un seul critère
@@ -203,7 +204,7 @@ On choisit un média selon le budget, le produit, la cible et la loi.
 
 ## 🎁 La promotion des ventes
 
-La fabrique de limonade Jasmin veut vider ses caisses avant la fin du mois.
+Une fabrique de limonade veut vider ses caisses avant la fin du mois.
 Que faire pour que le client achète tout de suite ?
 
 ::: definition
@@ -215,7 +216,8 @@ Quelques techniques (définitions usuelles) :
 - le **jeu** : le client participe à une animation pour gagner un lot ;
 - la **loterie** : le gagnant est désigné par le hasard (tirage au sort) ;
 - le **concours** : les participants sont départagés selon leurs réponses ou leur talent ;
-- la **prime** : un cadeau ou un avantage donné avec l'achat.
+- la **prime** : un cadeau ou un avantage donné avec l'achat ;
+- la **réduction de prix** : un prix baissé pendant quelques jours.
 
 Jeux et loteries sont plus souvent choisis que les concours : ils demandent moins d'effort, donc attirent plus de monde.
 :::
@@ -230,7 +232,7 @@ L'évolution des ventes se calcule ainsi : (ventes après − ventes avant) ÷ v
 
 Après une promotion, les ventes peuvent passer sous leur rythme habituel : des clients ont acheté d'avance.
 
-::: exemple La dégustation de limonade Jasmin
+::: exemple La dégustation de la fabrique de limonade
 Ventes par semaine : 400 bouteilles avant, 900 pendant la dégustation, 420 après.
 
 1. Évolution pendant l'action : (900 − 400) ÷ 400 × 100 = + 125 %.
@@ -256,7 +258,7 @@ Promotion des ventes : des techniques à effet rapide, provisoire et limité dan
 
 ## 🤵 La force de vente
 
-À la société Ines, les ventes de cahiers baissent alors que les concurrents vendent davantage.
+Dans une société de papeterie, les ventes de cahiers baissent alors que les concurrents vendent davantage.
 Qui, dans l'entreprise, est au contact des clients ?
 
 ::: definition
@@ -267,18 +269,18 @@ La **force de vente** est constituée de l'ensemble des personnels chargés d'**
 | **internes** (dans l'entreprise) | **vendeurs par téléphone** ; **administrateurs de vente** (suivent les commandes) ; **correspondanciers** (répondent aux clients par écrit) |
 | **externes** (sur le terrain) | **représentants** (visitent les clients au nom de l'entreprise) ; **prospecteurs** (cherchent de nouveaux clients) |
 
-L'entreprise peut agir sur sa force de vente par la formation, le recrutement et les encouragements : **en numéraire** (en argent) ou **en nature** (un bien ou un service). L'action n'est pas forcément la même pour tous : les métiers et les difficultés diffèrent.
+L'entreprise peut agir sur sa force de vente par la formation, le recrutement et les encouragements : **en numéraire** (en argent) ou **en nature** (un bien ou un service). Ici, la **prime** est une somme versée au vendeur ; dans une promotion, c'est un cadeau joint à l'achat. L'action n'est pas forcément la même pour tous : les métiers et les difficultés diffèrent.
 
 La **part de marché** = ventes de l'entreprise ÷ (ventes de l'entreprise + ventes des concurrents). Si le secteur monte et que la part de l'entreprise baisse, on cherche la cause, par exemple dans la force de vente.
 :::
 
-::: exemple La société Ines
-Ventes d'Ines : 90 000 D en N, 72 000 D en N+1. Ventes des concurrents : 210 000 D, puis 288 000 D.
+::: exemple La société de papeterie
+Ventes de la société : 90 000 D en N, 72 000 D en N+1. Ventes des concurrents : 210 000 D, puis 288 000 D.
 
-1. Évolution d'Ines : (72 000 − 90 000) ÷ 90 000 × 100 = − 20 %.
+1. Évolution de la société : (72 000 − 90 000) ÷ 90 000 × 100 = − 20 %.
 2. Part en N : 90 000 ÷ 300 000 = 30 %. En N+1 : 72 000 ÷ 360 000 = 20 %.
-3. Le marché monte et Ines recule. Le diagnostic montre des vendeurs mal formés : on les forme.
-4. Retour : ventes = part × marché = 0,20 × 360 000 = 72 000 D.
+3. Le marché monte et la société recule. Le diagnostic montre des vendeurs mal formés : on les forme.
+4. Retour : ventes = part × marché = 0,20 × 360 000 = 72 000 D ; et marché = ventes ÷ part = 72 000 ÷ 0,20 = 360 000 D.
 5. Encouragements décidés : une prime de 150 D (numéraire) et un week-end à Tabarka (nature).
 :::
 
@@ -300,11 +302,11 @@ Force de vente : les personnels qui administrent ou réalisent les ventes ; inte
 
 ## 🏅 Le parrainage (sponsoring)
 
-La laiterie Zahra finance une grande partie d'un tournoi de handball et le nom « Zahra » est partout dans la salle.
+Une laiterie de Béja finance une grande partie d'un tournoi de handball et son nom est partout dans la salle.
 Que cherche-t-elle ?
 
 ::: definition
-Le **parrainage** (ou **sponsoring**) est une opération par laquelle une entreprise attache son nom à un événement, le plus souvent sportif, qu'elle finance en partie ou en totalité. Elle en attend un bénéfice de communication : être vue, améliorer son image de marque.
+Le **parrainage** (ou **sponsoring**) est une opération par laquelle une entreprise attache son nom à un événement, le plus souvent sportif, qu'elle finance en partie ou en totalité. L'aide peut être de l'argent ou du matériel. Elle en attend un bénéfice de communication : être vue, améliorer son image de marque.
 
 L'entreprise qui finance est le **sponsor** (ou **commanditaire**). Le **sponsorisé** est celui qu'elle soutient : un organisateur, un sportif, l'auteur d'une œuvre ou d'un exploit. Un contrat les lie.
 
@@ -313,12 +315,12 @@ L'entreprise qui finance est le **sponsor** (ou **commanditaire**). Le **sponsor
 La politique de communication a ainsi plusieurs formes. La difficulté est de les accorder pour donner de l'entreprise une image **cohérente**, à l'extérieur comme à l'intérieur.
 :::
 
-::: exemple La laiterie Zahra
+::: exemple La laiterie de Béja
 
 1. Le sponsor est la laiterie ; le sponsorisé est l'organisateur du tournoi.
 2. La laiterie paie 60 % des frais : un financement partiel suffit.
 3. En échange, son nom figure sur les maillots et les banderoles.
-4. Le bénéfice attendu : le public associe « Zahra » au sport.
+4. Le bénéfice attendu : le public associe la laiterie au sport.
 :::
 
 ::: piege Appeler parrainage toute annonce faite autour du sport

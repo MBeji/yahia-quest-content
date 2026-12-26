@@ -8,23 +8,23 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Range ces quatre chemins de vente, de celui qui a le moins d'intermédiaires à celui qui en a le plus.",
+      "prompt": "Range ces quatre ventes, de celle qui a le moins d'intermédiaires à celle qui en a le plus.",
       "options": [
         {
           "id": "w",
-          "text": "Le savon va de l'atelier à un grossiste, puis à un demi-grossiste, puis à un détaillant, puis au client"
+          "text": "Le savon quitte l'atelier pour un grossiste ; un demi-grossiste le lui achète et le vend à un détaillant, où va le client"
         },
         {
           "id": "x",
-          "text": "La poterie va du potier au client venu à l'atelier"
+          "text": "Le potier emballe un plat, le confie à un transporteur loué, qui le porte chez le client"
         },
         {
           "id": "y",
-          "text": "Le jus va de l'usine à un grossiste, puis à un détaillant, puis au client"
+          "text": "L'usine de jus vend à un grossiste ; le détaillant se sert chez lui et vend au client"
         },
         {
           "id": "z",
-          "text": "Le pain va de la boulangerie à une épicerie, puis au client"
+          "text": "La boulangerie livre elle-même une épicerie, où le client achète son pain"
         }
       ],
       "answerKey": {
@@ -35,61 +35,60 @@
           "w"
         ]
       },
-      "explanation": "On compte les commerçants entre le producteur et le client : aucun pour la poterie, un pour le pain, deux pour le jus, trois pour le savon.",
-      "difficulty": 1
+      "explanation": "On compte les commerçants qui revendent : aucun pour le plat (le transporteur ne revend rien), un pour le pain, deux pour le jus, trois pour le savon.",
+      "difficulty": 2
     },
     {
       "prompt": "Une marque d'huile étudie quatre magasins. Lequel est une moyenne surface ?",
       "options": [
         {
           "id": "a",
-          "text": "Une épicerie de 150 m² ouverte jour et nuit",
+          "text": "Une vaste épicerie de 240 m²",
           "misconceptionTag": "gestion.distribution.magasin-mal-classe"
         },
         {
           "id": "b",
-          "text": "Un magasin de 800 m² au centre de Gafsa"
+          "text": "Un magasin discret de 270 m²"
         },
         {
           "id": "c",
-          "text": "Un hypermarché de 1 600 m² à Ariana",
+          "text": "Un supermarché de 1 050 m²",
           "misconceptionTag": "gestion.distribution.magasin-mal-classe"
         },
         {
           "id": "d",
-          "text": "Un magasin de 3 000 m² près de Nabeul",
+          "text": "Un magasin très connu de 1 500 m²",
           "misconceptionTag": "gestion.distribution.magasin-mal-classe"
         }
       ],
       "correctOption": "b",
-      "explanation": "La moyenne surface se situe entre 250 et 1 000 m². Seuls les 800 m² sont dans cet intervalle.",
+      "explanation": "La moyenne surface se situe entre 250 et 1 000 m². Seuls les 270 m² sont dans cet intervalle.",
       "difficulty": 1
     },
     {
-      "prompt": "Une entreprise de Sfax fabrique de grosses presses à huile. Chacune est réglée sur place par ses techniciens. Ses acheteurs sont une quinzaine d'huileries. Quel circuit convient le mieux ?",
+      "prompt": "Mme Rym achète des caisses de sardines à un grossiste et les revend à des épiceries de sa délégation. Quel est son rôle dans ce circuit ?",
       "options": [
         {
           "id": "a",
-          "text": "Un circuit direct, sans aucun intermédiaire"
+          "text": "Grossiste",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "b",
-          "text": "Un circuit court, avec un détaillant de quartier",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Utilisateur final"
         },
         {
           "id": "c",
-          "text": "Un circuit long, avec un grossiste et des détaillants",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Détaillant",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "d",
-          "text": "Un circuit long, avec trois niveaux de commerçants",
-          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+          "text": "Demi-grossiste"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Le produit est lourd et technique, les clients sont peu nombreux : le fabricant peut les servir lui-même, sans intermédiaire.",
+      "correctOption": "d",
+      "explanation": "Elle achète à un grossiste et revend à des détaillants, pas aux consommateurs : c'est un demi-grossiste.",
       "difficulty": 1
     },
     {
@@ -124,23 +123,23 @@
       "options": [
         {
           "id": "a",
-          "text": "L'appareil pèse 60 kg et occupe beaucoup de place"
+          "text": "La pose chez l'acheteur demande un technicien qualifié"
         },
         {
           "id": "b",
-          "text": "Les acheteurs sont éparpillés dans tout le pays"
+          "text": "Dans le pays, les foyers à équiper sont très éparpillés"
         },
         {
           "id": "c",
-          "text": "Un rival vend déjà ses modèles en grandes surfaces"
+          "text": "Un rival propose déjà ses modèles aux ménages en grandes surfaces"
         },
         {
           "id": "d",
-          "text": "La plupart des ménages n'en achètent qu'un tous les dix ans"
+          "text": "Un foyer ne remplace son appareil que tous les dix ans"
         },
         {
           "id": "e",
-          "text": "La pose demande un technicien qualifié"
+          "text": "La loi impose un contrôle avant tout branchement chez le client"
         }
       ],
       "answerKey": {
@@ -149,7 +148,7 @@
           "d"
         ]
       },
-      "explanation": "La dispersion des acheteurs et leur fréquence d'achat concernent les clients. Le poids et la pose concernent le produit, le rival les concurrents.",
+      "explanation": "La dispersion des foyers et leur fréquence d'achat concernent les clients. La pose concerne le produit, le rival les concurrents, la loi la réglementation.",
       "difficulty": 2
     },
     {
@@ -157,26 +156,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Une conserverie qui vend à trente épiciers, lesquels revendent",
+          "text": "Elle vend à des épiciers de Sfax et à des épiciers de Gabès, qui revendent",
           "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
         },
         {
           "id": "b",
-          "text": "Une conserverie qui vend à deux grossistes, qui fournissent chacun des détaillants",
+          "text": "Elle vend à un grossiste du nord et à un grossiste du sud, qui fournissent des détaillants",
           "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
         },
         {
           "id": "c",
-          "text": "Une conserverie qui vend à son usine à des familles, et à des épiciers qui revendent"
+          "text": "Elle vend à des hypermarchés qui revendent et à un grossiste qui fournit des épiciers"
         },
         {
           "id": "d",
-          "text": "Une conserverie qui livre un seul hypermarché avec deux camions",
+          "text": "Elle livre des hypermarchés avec ses camions et avec un transporteur loué",
           "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
         }
       ],
       "correctOption": "c",
-      "explanation": "Il faut deux chemins différents : ici, direct vers les familles et court par les épiciers. Plusieurs clients ou camions sur le même chemin ne font qu'un canal.",
+      "explanation": "Il faut deux chemins de longueurs ou d'intermédiaires différents : ici, court par les hypermarchés et long par le grossiste. Changer de ville ou de véhicule ne crée pas un canal.",
       "difficulty": 2
     }
   ]

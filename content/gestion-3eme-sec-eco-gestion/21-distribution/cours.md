@@ -43,11 +43,11 @@ On écrit « distribuer, c'est transporter ». Cela tente, car on voit passer le
 :::
 
 ::: verifie
-Une boutique a les sandales voulues par ses clients, mais seulement en pointure 44. Quelle attente est mal servie ?
+Une boulangerie ne sort son pain qu'à 11 h, alors que ses clients le veulent à 7 h. Quelle attente est mal servie ?
 
 ---
 
-L'assortiment : les tailles proposées ne couvrent pas la demande.
+Le moment : le pain arrive trop tard.
 :::
 
 ::: retenir

@@ -2,54 +2,55 @@
   "title": "Test de compréhension ⭐ : La distribution",
   "questions": [
     {
-      "prompt": "Fin août, une librairie de Béja a, près de l'école, des centaines de cahiers déjà en rayon. Les parents veulent aussi des crayons et de la colle : la librairie n'en vend pas. Quelle attente est mal servie ?",
+      "prompt": "Quatre papeteries déçoivent leurs clients. Laquelle a un problème d'assortiment ?",
       "options": [
         {
           "id": "a",
-          "text": "L'endroit où l'on vend"
+          "text": "Elle reçoit les cahiers de la rentrée en novembre"
         },
         {
           "id": "b",
-          "text": "La quantité en rayon"
+          "text": "Elle a trois cahiers pour dix demandés"
         },
         {
           "id": "c",
-          "text": "Le moment de la vente"
+          "text": "Elle vend à 40 km du quartier de ses clients"
         },
         {
           "id": "d",
-          "text": "L'assortiment proposé"
+          "text": "Elle a mille cahiers, tous du même modèle"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le lieu, la quantité et la date conviennent. Il manque des articles dans le choix proposé : c'est l'assortiment.",
+      "explanation": "L'assortiment est le choix d'articles proposés. Mille cahiers identiques : la quantité y est, pas le choix. Les autres cas touchent le moment, la quantité et l'endroit.",
       "difficulty": 1
     },
     {
-      "prompt": "Une huilerie de Sfax vend à des familles à son moulin, à des épiceries qui revendent, et à un grossiste qui fournit des détaillants. Comment nomme-t-on l'ensemble de ces trois voies ?",
+      "prompt": "Une usine de Sfax vend ses fours, sans aucun commerçant, à des boulangeries qui y cuisent leur pain. Qui est l'utilisateur final du four, et quel est le circuit ?",
       "options": [
         {
           "id": "a",
-          "text": "Son circuit long de distribution",
-          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+          "text": "La boulangerie ; circuit direct"
         },
         {
           "id": "b",
-          "text": "Son réseau de distribution"
+          "text": "La boulangerie ; circuit court",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "c",
-          "text": "Son canal direct de distribution",
-          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+          "text": "L'acheteur du pain ; circuit court",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "d",
-          "text": "Son assortiment de distribution"
+          "text": "L'acheteur du pain ; circuit long",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         }
       ],
-      "correctOption": "b",
-      "explanation": "L'ensemble des canaux utilisés par une entreprise est son réseau de distribution. Chaque voie n'en est qu'un canal.",
-      "difficulty": 1
+      "correctOption": "a",
+      "explanation": "La boulangerie se sert du four : elle en est l'utilisateur final et ne le revend pas. Aucun intermédiaire : le circuit est direct.",
+      "difficulty": 2
     },
     {
       "type": "multi",
@@ -61,7 +62,7 @@
         },
         {
           "id": "b",
-          "text": "Un fabricant de biscuits livre avec son camion un hypermarché qui les revend"
+          "text": "Un fabricant de biscuits livre avec son propre camion un hypermarché de Tunis"
         },
         {
           "id": "c",
@@ -69,7 +70,7 @@
         },
         {
           "id": "d",
-          "text": "Une usine de yaourts vend à un grossiste qui fournit les épiceries"
+          "text": "Une laiterie apporte elle-même ses yaourts aux épiceries de la rue voisine"
         },
         {
           "id": "e",
@@ -83,61 +84,61 @@
           "e"
         ]
       },
-      "explanation": "Le circuit est direct quand aucun commerçant ne se place entre le producteur et le consommateur. Ni le stand ni la poste n'achètent pour revendre. L'hypermarché et le grossiste, eux, revendent.",
+      "explanation": "Le circuit est direct quand aucun commerçant ne revend entre le producteur et le consommateur. L'hypermarché et les épiceries revendent, même livrés par le producteur. Ni le stand ni la poste n'achètent pour revendre.",
       "difficulty": 2
     },
     {
-      "prompt": "Un magasin de Kairouan mesure 180 m². Il emploie douze vendeurs et réalise de très fortes ventes. Dans quelle catégorie se classe-t-il ?",
+      "prompt": "Un magasin de Kairouan mesure 950 m². Il emploie quarante vendeurs, réalise de très fortes ventes et les habitants le disent « géant ». Dans quelle catégorie se classe-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Petite surface de vente"
+          "text": "Moyenne surface de vente"
         },
         {
           "id": "b",
-          "text": "Moyenne surface de vente",
-          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
-        },
-        {
-          "id": "c",
           "text": "Grande surface de vente",
           "misconceptionTag": "gestion.distribution.magasin-mal-classe"
         },
         {
+          "id": "c",
+          "text": "Petite surface de vente",
+          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
+        },
+        {
           "id": "d",
-          "text": "Surface inconnue sans les ventes",
+          "text": "Grossiste, hors des surfaces",
           "misconceptionTag": "gestion.distribution.magasin-mal-classe"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le classement suit la surface. 180 m² ne dépasse pas 250 m² : c'est une petite surface, malgré les vendeurs et les ventes.",
+      "explanation": "Le classement suit la surface. 950 m² est entre 250 et 1 000 m² : moyenne surface, malgré les vendeurs, les ventes et le surnom.",
       "difficulty": 1
     },
     {
-      "prompt": "Une savonnerie de Sousse lance un savon courant à prix bas, pour gagner vite un grand nombre d'acheteurs. Quel choix de distribution est cohérent avec ce prix ?",
+      "prompt": "Une savonnerie vend un savon de luxe dans cinq parfumeries. Elle en lance un second, avec une politique de pénétration. Quel choix de distribution lui correspond ?",
       "options": [
         {
           "id": "a",
-          "text": "Le vendre dans quelques boutiques de luxe",
+          "text": "Les mêmes cinq parfumeries",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "b",
-          "text": "Le vendre au seul grand magasin de la savonnerie",
+          "text": "La seule boutique de l'usine",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         },
         {
           "id": "c",
-          "text": "Le vendre dans un grand nombre de commerces"
+          "text": "Des commerces dans tout le pays"
         },
         {
           "id": "d",
-          "text": "Le vendre sur commande à quelques hôtels",
+          "text": "Des magasins spécialisés choisis",
           "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un prix bas de pénétration vise beaucoup d'acheteurs : le savon doit être présent dans de nombreux points de vente.",
+      "explanation": "La pénétration veut gagner vite beaucoup de clients avec un prix bas : il faut de nombreux points de vente.",
       "difficulty": 2
     },
     {
