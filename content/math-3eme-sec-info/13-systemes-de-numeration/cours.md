@@ -164,7 +164,8 @@ Avec l'outil informatique, `mod` donne le reste et `div` le quotient. Chaque nou
 s := '';
 repeat
   r := q mod 2;
-  if r = 0 then s := '0' + s else s := '1' + s;
+  if r = 0 then s := '0' + s
+  else s := '1' + s;
   q := q div 2;
 until q = 0;
 writeln(s);
