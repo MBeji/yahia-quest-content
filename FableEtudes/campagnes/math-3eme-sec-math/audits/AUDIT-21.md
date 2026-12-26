@@ -24,3 +24,14 @@
 - **M7. `04-defi.json` Q2 et Q3 (et boss Q2).** Trois réponses valent 1/4, dont deux de suite. Correction pour le défi Q2 : I est le point tel que AI⃗ = (1/3)AE⃗ ; réponse 0,2. Explication : « AG⃗ = AB⃗ + AD⃗ + 3AI⃗, donc AM⃗ = kAB⃗ + kAD⃗ + 3kAI⃗. M est dans (BDI) quand la somme des coefficients vaut 1 : en effet, BM⃗ est alors combinaison de BD⃗ et BI⃗. Donc 5k = 1 et k = 0,2. »
 - **M8. Étiquettes manquantes.** Boss Q1 d : `math.geo.centre-gravite-tiers-inverse`. Pratique Q1 d (AF⃗ oublie EH⃗) : `math.vec.chasles-relais-incomplet`.
 - **M9. `04-defi.json` Q5, options a, b, c.** « La famille (…) est une base » mélange deux notations : le manuel et le cours écrivent {…} pour une famille et (…) pour une base. Correction : « Le triplet (…) est une base. » dans les trois options.
+
+## Contre-vérification (2026-12-26)
+
+**Verdict : CONFORME. 0 défaut restant, aucune retouche de ma part.**
+
+- **M1 à M9** : tous posés, constatés dans les fichiers. M1 et M2 rendus avec Chrome : DC⃗ est en pointillés, la flèche ne couvre plus que u ou v.
+- **Défi Q2** : AI⃗ = (1/3)AE⃗ donne k = 1/5 par déterminant ; clé 0,2 et explication justes.
+- **Quiz Q5** : AM⃗ = AD⃗ + xAB⃗ + yAC⃗ décrit le plan parallèle à (ABC) passant par D (A n'y est pas). Quatre ensembles distincts, un seul appariement. La paire commune avec le quiz Q2 du chapitre 23 a disparu.
+- **Notation (x, y, z)** : aucune oubliée ; seul K(1 ; 0,5 ; 0,5) garde le point-virgule (pratique Q4), aucune virgule ambiguë. Options et explications concordent ; clés inchangées, sauf la valeur voulue du défi Q2.
+- **Étiquettes** : boss Q1 d (tiers inversé : 2/3 au lieu de 1/3 depuis le milieu) et pratique Q1 d (EH⃗ oublié) correspondent à l'erreur.
+- **Gates** : `content:check`, `content:figures:check` et `content:qa:strict` en code 0, aucun avertissement sur le chapitre 21. `content:tranche --chapters 21` en code 0 : clé la plus longue 0/13, positions 3/4/3/3, 0 gabarit. Ses 20 paires proches (12 affichées) : les 12 lues partagent la présentation du cube, avec des tâches différentes.

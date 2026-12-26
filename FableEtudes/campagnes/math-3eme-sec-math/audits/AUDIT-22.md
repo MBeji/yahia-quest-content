@@ -44,3 +44,13 @@ Géométrie juste. Bases : à gauche directe, à droite indirecte. u⃗ ∧ v⃗
 ## Notations
 
 Définitions, propriétés, ‖u⃗‖, ⊥, 𝒲, base et repère : concordent avec 13 et 21. Seul écart : 21 écrit (x ; y ; z) ; 13, 22 et 23 écrivent (x, y, z), comme le manuel. À trancher côté 21, rien à changer ici.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Le MAJOR et les 8 MINOR sont corrigés dans les fichiers ; aucune retouche de l'auditeur.
+
+- **Pratique Q1** : AB⃗.DI⃗ = 9 par coordonnées ; explication juste. **Défi Q5** : ‖u⃗ + v⃗‖ = 8 et norme cherchée 4 par coordonnées ; explication juste. Réponses numériques : ni options, ni étiquettes, ni indices. Pas de doublon avec 13, 21, 23 ou le 15 du bac.
+- **Quiz** : Q4, étiquette passée sur d ; Q1, Q3, Q5, « face du bas » ; Q6, « n⃗.n'⃗ ». Boss Q2 en difficulté 2. `retenir` d'« Orthogonalité » reformulé.
+- **Figures** : 5 rendues, plus aucune étiquette barrée ; orientation et pointillés intacts.
+- **Notation** : (x, y, z) partout, aucun triplet à points-virgules.
+- **Gates** : `content:check` et `content:figures:check` verts. `content:qa:strict` sort en 1 : 13 erreurs, toutes au chapitre 23 (étiquettes `math.esp.*` non déclarées) ; aucune ligne sur le 22. `content:tranche` (chapitre 22) vert : clé la plus longue 0/10. Il compte 13 paires proches et en affiche 12 : cadre commun du cube, ou données de normes suivies de calculs différents ; aucune à réécrire.
