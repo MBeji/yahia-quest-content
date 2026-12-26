@@ -1,0 +1,127 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien des entiers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On cherche les entiers naturels n > 3 pour lesquels le quotient suivant est un entier :\n(n + 19)/(n − 3)\nQuelle est la somme de toutes ces valeurs de n ?",
+      "answerKey": {
+        "value": 48
+      },
+      "explanation": "n + 19 = (n − 3) + 22, donc le quotient vaut 1 + 22/(n − 3) : n − 3 divise 22, soit 1, 2, 11 ou 22. D'où n = 4, 5, 14, 25, de somme 48.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n entier naturel, on pose a = 5n + 8 et b = 3n + 5. Quelle égalité prouve que a et b sont toujours premiers entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a − b = 2n + 3"
+        },
+        {
+          "id": "b",
+          "text": "5b − 3a = 1"
+        },
+        {
+          "id": "c",
+          "text": "3a − b = 12n + 19"
+        },
+        {
+          "id": "d",
+          "text": "2b − a = n + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "5b − 3a = 15n + 25 − 15n − 24 = 1. Un diviseur commun de a et b divise 5b − 3a, donc divise 1 : a ∧ b = 1. Les autres égalités sont justes, mais leur second membre dépend de n et ne borne pas le PGCD.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Ce rectangle est découpé en carrés, en prenant à chaque étape le plus grand carré possible. Les deux plus petits carrés ont 4 cm de côté.\n<svg viewBox=\"0 0 360 180\"><title>Rectangle entièrement découpé en carrés de trois tailles</title><rect x=\"20\" y=\"20\" width=\"140\" height=\"140\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"160\" y=\"20\" width=\"140\" height=\"140\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"300\" y=\"20\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"300\" y=\"60\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"300\" y=\"100\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"300\" y=\"140\" width=\"20\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"320\" y=\"140\" width=\"20\" height=\"20\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/></svg>\nQuelle est la longueur du rectangle, en cm ?",
+      "answerKey": {
+        "value": 64
+      },
+      "explanation": "On remonte l'algorithme d'Euclide. Carré moyen : 2 × 4 = 8 cm. Grand carré (la largeur) : 3 × 8 + 4 = 28 cm. Longueur : 2 × 28 + 8 = 64 cm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux entiers naturels a < b vérifient :\na + b = 180 et a ∧ b = 15\nQuels sont tous les couples (a ; b) possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(15 ; 165), (45 ; 135) et (75 ; 105)"
+        },
+        {
+          "id": "b",
+          "text": "(30 ; 150) et (75 ; 105)"
+        },
+        {
+          "id": "c",
+          "text": "(45 ; 135) et (75 ; 105)"
+        },
+        {
+          "id": "d",
+          "text": "(15 ; 165) et (75 ; 105)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a = 15a′, b = 15b′ avec a′ + b′ = 12, a′ < b′ et a′ ∧ b′ = 1 : (1 ; 11) et (5 ; 7). Le couple (45 ; 135) vient de (3 ; 9), non premiers entre eux : son PGCD est 45. Celui de (30 ; 150) est 30. Il reste (15 ; 165) et (75 ; 105).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un phare émet un feu rouge toutes les 45 secondes et un feu jaune toutes les 2 minutes 30. Les deux feux sont émis ensemble à minuit.\nAprès minuit et jusqu'à 1 h incluse, combien de fois sont-ils de nouveau émis ensemble ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "2 min 30 = 150 s. 45 ∧ 150 = 15, donc 45 ∨ 150 = 45 × 150 ÷ 15 = 450 s. Dans 3600 s il y a 3600 ÷ 450 = 8 coïncidences après minuit.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour n ≥ 6, on pose p = n² − 8n + 15.\nPour quelle valeur de n l'entier p est-il premier ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "p = (n − 3)(n − 5), produit de deux entiers naturels. Il n'est premier que si le plus petit facteur vaut 1 : n − 5 = 1, donc n = 6 et p = 3, qui est bien premier.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les lettres sont numérotées A = 0, B = 1, …, Z = 25. La lettre de rang x est codée par la lettre dont le rang est le reste de 7x + 3 par 26.\nQuel est le code du mot SAC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ZDR"
+        },
+        {
+          "id": "b",
+          "text": "VDR"
+        },
+        {
+          "id": "c",
+          "text": "ZCR"
+        },
+        {
+          "id": "d",
+          "text": "ZDO"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S = 18 : 7 × 18 + 3 = 129 = 26 × 4 + 25, soit Z. A = 0 donne 3, soit D. C = 2 donne 17, soit R. Le code est ZDR. VDR, ZCR et ZDO se trompent chacun sur une lettre (reste ou rang mal lu).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel est le plus petit entier naturel par lequel il faut multiplier 756 pour obtenir un carré parfait ?",
+      "answerKey": {
+        "value": 21
+      },
+      "explanation": "756 = 2² × 3³ × 7. Les exposants de 3 et de 7 sont impairs : on multiplie par 3 × 7 = 21, et 756 × 21 = 15876 = 126².",
+      "difficulty": 3
+    }
+  ]
+}
