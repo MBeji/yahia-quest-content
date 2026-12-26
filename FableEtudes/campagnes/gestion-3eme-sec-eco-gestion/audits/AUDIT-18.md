@@ -122,3 +122,20 @@ redonne de la marge sans toucher au prix. Le coût du concurrent est inconnu : s
 
 Composition inchangée : 11 QCM, 13 `numeric`, 4 `multi`, 2 `ordering` ; clés des QCM a 3, b 3, c 3, d 2 ; clé la plus longue attendue 0/11. Refaire
 `extraire.py 18-prix --mesure`, puis `content:check` et `qa:strict`.
+
+## Revérification
+
+2026-12-26, même auditeur. **Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 1 MINOR nouveau, à poser avant de livrer.
+
+- **8 MAJOR et MINOR 1 à 12 appliqués**, contrôlés un par un dans les fichiers. MINOR 13 ne demandait rien.
+- **Questions remplacées ou rechiffrées** : calculs refaits par script, toutes les clés justes. Cette relecture n'est pas à l'aveugle au sens strict :
+  j'avais proposé ces questions. Clés : quiz Q6 750 ; pratique Q1 5 ; boss Q1 25 ; défi Q2 95 ; révision Q1 a, b, d, c ; défi Q3 b (5 000 ; 6 800 ;
+  6 000, et 7 200 à 27 D si l'on oublie le seuil) ; défi Q4 a, d, e ; défi Q5 b, d, a, c ; révision Q6 b (40 %, contre 67, 34 et 56 % sur les autres bases).
+- **Ajout de l'auteur** (« bénéfice par unité = bénéfice total ÷ quantité », retour 900 ÷ 300 = 3 D) : juste, sans contradiction avec le reste. Il montre
+  l'opération que demande défi Q2 sans en donner la suite d'étapes.
+- **Seconde lecture** : cherchée dans chaque énoncé réécrit ; une seule trouvée, ci-dessous.
+- **Mesures** : clé la plus longue 0/11 ; la plus courte 3/11 ; positions a 3, b 3, c 3, d 2. `content:check` et `figures:check` passent ; `qa:strict` : étiquettes
+  « not declared » (à fusionner) et 2 « not echoed » (faux positif connu). Figure 2 rendue et regardée : les deux libellés sont alignés.
+
+**MINOR 14. `04-defi` Q4, e : le prix n'est pas dit.** Aux 15 D d'avant, 8 000 pièces suffisent ; 16 000 ne vaut qu'à 13 D. Remplacer l'option par
+« À 13 D, il faudrait 16 000 pièces pour retrouver l'ancien bénéfice ». Clé et explication inchangées.
