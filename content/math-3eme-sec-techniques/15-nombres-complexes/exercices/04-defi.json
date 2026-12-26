@@ -1,0 +1,172 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La géométrie par le calcul",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Soit x un réel tel que x < 1, et z = (x − 1)(cos π/4 + i sin π/4). Quelle est la forme [r, θ] de z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[x − 1, π/4]",
+          "misconceptionTag": "math.cplx.forme-trigo-module-negatif"
+        },
+        {
+          "id": "b",
+          "text": "[1 − x, −3π/4]"
+        },
+        {
+          "id": "c",
+          "text": "[1 − x, π/4]",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        },
+        {
+          "id": "d",
+          "text": "[1 − x, −π/4]",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x − 1 < 0, donc z = (1 − x) × (−1) × [1, π/4]. Comme −1 = [1, π], z = [1 − x, 5π/4] = [1 − x, −3π/4].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A, B et C ont pour affixes 2i, √3 + i et √3 + 3i. Que peut-on affirmer du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilatéral, (AB⃗, AC⃗)^ = −π/3",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "b",
+          "text": "Aplati, (AB⃗, AC⃗)^ = 0",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        },
+        {
+          "id": "c",
+          "text": "Isocèle en A, (AB⃗, AC⃗)^ = π/6",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "Équilatéral, (AB⃗, AC⃗)^ = π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(z_C − z_A)/(z_B − z_A) = (√3 + i)/(√3 − i) = (1 + i√3)/2 = [1, π/3] : AC = AB et l'angle vaut π/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des points M(z) tels que |2iz − 6 + 4i| = 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cercle de centre 2 + 3i, de rayon 5",
+          "misconceptionTag": "math.cplx.centre-signe-apparent"
+        },
+        {
+          "id": "b",
+          "text": "Cercle de centre −2 − 3i, de rayon 10",
+          "misconceptionTag": "math.cplx.rayon-cercle-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "Cercle de centre −2 − 3i, de rayon 5"
+        },
+        {
+          "id": "d",
+          "text": "Cercle de centre 3 − 2i, de rayon 5",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2iz − 6 + 4i = 2i(z + 2 + 3i), de module 2|z + 2 + 3i|. Donc |z + 2 + 3i| = 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des points M(z) tels que |z²| = |z| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point O et le cercle de centre O et de rayon 1"
+        },
+        {
+          "id": "b",
+          "text": "Le cercle de centre O et de rayon 1, sans le point O",
+          "misconceptionTag": "math.alg.division-par-inconnue-perd-solution"
+        },
+        {
+          "id": "c",
+          "text": "Le point O et le cercle de centre O et de rayon 2",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "d",
+          "text": "Le point O et le point d'affixe 1 seulement",
+          "misconceptionTag": "math.cplx.module-confondu-avec-le-nombre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "|z²| = |z|², donc |z|(|z| − 1) = 0 : |z| = 0 ou |z| = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose Z = (−1 + i√3)(1 + i). Que vaut cos(arg(Z)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√6 − √2)/4",
+          "misconceptionTag": "math.cplx.forme-trigo-cos-sin-echanges"
+        },
+        {
+          "id": "b",
+          "text": "−(√6 + √2)/4"
+        },
+        {
+          "id": "c",
+          "text": "−(√3 + 1)/2",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        },
+        {
+          "id": "d",
+          "text": "−(√6 − √2)/4",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Z = [2, 2π/3] × [√2, π/4] = [2√2, 11π/12]. Or Z = (−1 − √3) + i(√3 − 1), donc cos(11π/12) = (−1 − √3)/(2√2) = −(√6 + √2)/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel nombre z vérifie à la fois |z − 2| = 2 et arg(z) = π/6 + 2kπ, k ∈ ℤ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3 + i",
+          "misconceptionTag": "math.cplx.distance-mesuree-depuis-o"
+        },
+        {
+          "id": "b",
+          "text": "2√3 + 2i",
+          "misconceptionTag": "math.cplx.rayon-cercle-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "3 − i√3",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        },
+        {
+          "id": "d",
+          "text": "3 + i√3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec z = [r, π/6] : |z − 2|² = r² − 2√3 r + 4. La condition donne r = 2√3 (r > 0), d'où z = 3 + i√3.",
+      "difficulty": 3
+    }
+  ]
+}

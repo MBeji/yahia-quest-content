@@ -1,0 +1,172 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître du plan complexe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quel nombre complexe z vérifie l'équation suivante ?\n2z + z̄ = 9 − 4i",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 + 4i",
+          "misconceptionTag": "math.cplx.conjugue-mauvaise-partie"
+        },
+        {
+          "id": "b",
+          "text": "3 − 4i/3",
+          "misconceptionTag": "math.cplx.conjugue-oublie"
+        },
+        {
+          "id": "c",
+          "text": "9 − 4i/3",
+          "misconceptionTag": "math.cplx.conjugue-mauvaise-partie"
+        },
+        {
+          "id": "d",
+          "text": "3 − 4i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec z = a + ib : 2z + z̄ = 3a + ib. On identifie : 3a = 9 et b = −4, donc z = 3 − 4i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre dans ℂ l'équation suivante.\n(1 + 2i) z̄ = 7 − i",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 + 15i",
+          "misconceptionTag": "math.num.rationalisation-denominateur-oublie"
+        },
+        {
+          "id": "b",
+          "text": "1 + 3i"
+        },
+        {
+          "id": "c",
+          "text": "9/5 + 3i",
+          "misconceptionTag": "math.cplx.i-carre-signe"
+        },
+        {
+          "id": "d",
+          "text": "1 − 3i",
+          "misconceptionTag": "math.cplx.conjugue-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z̄ = (7 − i)(1 − 2i)/((1 + 2i)(1 − 2i)) = (5 − 15i)/5 = 1 − 3i. On revient à z en prenant le conjugué : 1 + 3i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le centre de gravité G du triangle ABC a pour affixe 1 − i. On a z_A = 2 + i et z_B = −4 + 3i. Quelle est l'affixe de C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 − 7i"
+        },
+        {
+          "id": "b",
+          "text": "3 − 5i",
+          "misconceptionTag": "math.cplx.centre-gravite-facteur-oublie"
+        },
+        {
+          "id": "c",
+          "text": "1 + i",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "−3i",
+          "misconceptionTag": "math.geo.centre-gravite-milieu-mediane"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_G = (z_A + z_B + z_C)/3, donc z_C = 3z_G − z_A − z_B = (3 − 3i) − (−2 + 4i) = 5 − 7i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux nombres complexes vérifient |z| = 5 et |z̄ w²| = 45. Quel est le module de w ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.cplx.module-racine-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "9/2",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "c",
+          "text": "2√10",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "|z̄ w²| = |z| × |w|² = 5|w|². Donc |w|² = 9 et, un module étant positif, |w| = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quels nombres z vérifient à la fois |z − 1| = |z − 5| et |z − 3 − 2i| = 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 et 3 − 4i",
+          "misconceptionTag": "math.cplx.centre-signe-apparent"
+        },
+        {
+          "id": "b",
+          "text": "1 + 2i et 5 + 2i",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "3 et 3 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "3 − 2i et 3 + 6i",
+          "misconceptionTag": "math.cplx.rayon-cercle-mal-lu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La première égalité donne la médiatrice x = 3 ; la seconde le cercle de centre 3 + 2i et de rayon 2. Ils se coupent en 3 et 3 + 4i.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On donne z = [6, π/3] et w = [2, −π/4]. Quelle est la forme [r, θ] de z̄/w ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3, −7π/12]",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        },
+        {
+          "id": "b",
+          "text": "[3, −π/12]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 7π/12]",
+          "misconceptionTag": "math.cplx.conjugue-oublie"
+        },
+        {
+          "id": "d",
+          "text": "[4, −π/12]",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z̄ = [6, −π/3]. On divise les modules et on soustrait les arguments : [3, −π/3 + π/4] = [3, −π/12].",
+      "difficulty": 3
+    }
+  ]
+}
