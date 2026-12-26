@@ -7,7 +7,7 @@
  "displayOrder": 2,
  "questions": [
   {
-   "prompt": "Un dé cubique est pipé : les faces 1, 2 et 3 ont chacune la probabilité k, les faces 4 et 5 chacune 2k, la face 6 a la probabilité 3k.\nQuelle est la probabilité d'obtenir un nombre pair ?",
+   "prompt": "Un dé cubique est pipé. La probabilité d'obtenir un nombre pair est 0,7 et celle d'obtenir 6 est 0,3. Les faces 2 et 4 ont la même probabilité ; les faces 1, 3 et 5 aussi.\nQuelle est la probabilité d'obtenir 3 au plus ?",
    "options": [
     {
      "id": "a",
@@ -16,46 +16,45 @@
     },
     {
      "id": "b",
-     "text": "0,4"
+     "text": "0,6"
     },
     {
      "id": "c",
-     "text": "0,3",
-     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+     "text": "0,3"
     },
     {
      "id": "d",
-     "text": "0,6"
+     "text": "0,4"
     }
    ],
    "correctOption": "d",
-   "explanation": "La somme vaut 1 : 3k + 4k + 3k = 10k, donc k = 0,1. Faces paires : p(2) + p(4) + p(6) = 0,1 + 0,2 + 0,3 = 0,6 ✓. 0,5 suppose le dé équilibré, 0,4 donne les impairs et 0,3 ne garde que la face 6.",
+   "explanation": "p(2) = p(4) = (0,7 − 0,3)/2 = 0,2 et p(1) = p(3) = p(5) = (1 − 0,7)/3 = 0,1. Donc p(1) + p(2) + p(3) = 0,1 + 0,2 + 0,1 = 0,4 ✓. 0,5 suppose le dé équilibré, 0,6 est la probabilité du contraire et 0,3 donne 0,1 à chacune des trois faces.",
    "difficulty": 2
   },
   {
-   "prompt": "Karim appelle trois fois un service. Chaque appel aboutit avec la probabilité 0,3, indépendamment des autres.\nQuelle est la probabilité qu'au moins un appel aboutisse ?",
+   "prompt": "Karim appelle deux fois un service. Les deux appels sont indépendants et chacun aboutit avec la même probabilité x. La probabilité qu'au moins un appel aboutisse est 0,64.\nQue vaut x ?",
    "options": [
     {
      "id": "a",
-     "text": "0,900",
+     "text": "0,32",
      "misconceptionTag": "math.prob.au-moins-un-somme-des-chances"
     },
     {
      "id": "b",
-     "text": "0,657"
+     "text": "0,40"
     },
     {
      "id": "c",
-     "text": "0,343"
+     "text": "0,60"
     },
     {
      "id": "d",
-     "text": "0,441",
-     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+     "text": "0,80",
+     "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
     }
    ],
    "correctOption": "b",
-   "explanation": "Aucun appel n'aboutit : 0,7³ = 0,343. Au moins un : 1 − 0,343 = 0,657 ✓. 0,900 = 3 × 0,3 additionne les chances, 0,343 est le contraire et 0,441 = 3 × 0,3 × 0,7² compte exactement un appel abouti.",
+   "explanation": "Aucun appel n'aboutit avec la probabilité 1 − 0,64 = 0,36, donc (1 − x)² = 0,36, 1 − x = 0,6 et x = 0,4 ✓. 0,32 = 0,64/2 additionne les chances, 0,60 est la probabilité d'un échec et 0,80 vient de x² = 0,64, qui décrit deux appels aboutis.",
    "difficulty": 2
   },
   {
@@ -138,28 +137,30 @@
    "difficulty": 3
   },
   {
-   "prompt": "Une basketteuse réussit un lancer franc avec la probabilité 2/3, à chaque essai et indépendamment des autres. Elle tire 4 lancers.\nQuelle est la probabilité qu'elle en réussisse exactement 3 ?",
+   "prompt": "Une basketteuse réussit un lancer franc avec la probabilité 2/3, à chaque essai et indépendamment des autres. Elle tire 4 lancers.\nQuelle est la probabilité qu'elle en réussisse au moins 3 ?",
    "options": [
     {
      "id": "a",
-     "text": "32/81"
-    },
-    {
-     "id": "b",
      "text": "16/27"
     },
     {
+     "id": "b",
+     "text": "32/81",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
      "id": "c",
-     "text": "8/81",
+     "text": "8/27",
      "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "d",
-     "text": "16/81"
+     "text": "16/81",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
     }
    ],
    "correctOption": "a",
-   "explanation": "Un chemin à 3 réussites : (2/3)³ × 1/3 = 8/81. Le lancer manqué peut être l'un des 4, donc p = 4 × 8/81 = 32/81 ✓. 8/81 ne compte qu'un de ces 4 chemins, 16/27 compte « au moins 3 » et 16/81 « les 4 ».",
+   "explanation": "Exactement 3 : 4 chemins de probabilité (2/3)³ × 1/3 = 8/81, soit 32/81. Les 4 : (2/3)⁴ = 16/81. Total : 48/81 = 16/27 ✓. 32/81 oublie les 4 réussites, 16/81 ne garde qu'elles et 8/27 = 8/81 + 16/81 ne compte qu'un chemin à 3 réussites.",
    "difficulty": 3
   }
  ]
