@@ -32,7 +32,7 @@
         },
         {
           "id": "f",
-          "text": "Le menuisier envoie une facture d'avoir pour les deux chaises"
+          "text": "Le menuisier corrige la somme due pour les deux chaises"
         }
       ],
       "answerKey": {
@@ -110,16 +110,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un magasin commande 60 lampes à 25 D HT. La facture en compte 60, mais le bon de réception n'en accepte que 54. Le fournisseur accorde 10 % de remise et facture 80 D HT de port. TVA : 18 % sur les lampes, 10 % sur le port. Quel doit être le net à payer de la facture corrigée, en D ?",
+      "prompt": "Un magasin a commandé 60 lampes à 25 D HT, avec une remise de 10 %. Les 60 lampes sont acceptées. La facture en compte 60 à 26,500 D HT et oublie la remise. TVA : 18 %, aucune autre ligne. Quel doit être le net à payer de la facture corrigée, en D ?",
       "answerKey": {
-        "value": 1521.7,
+        "value": 1593,
         "unit": "D"
       },
-      "explanation": "Brut accepté : 54 × 25 = 1 350. Remise : 135, net commercial 1 215. TVA : 218,700. Port 80 et sa TVA 8. Net à payer : 1 215 + 218,7 + 80 + 8 = 1521,7 D.",
+      "explanation": "Prix et remise sont ceux de la commande : 60 × 25 = 1 500 ; remise 150 ; net commercial 1 350. TVA : 243. Net à payer : 1 593 D.",
       "difficulty": 3
     },
     {
-      "prompt": "Une stagiaire prépare une facture (TVA 18 %) : brut 6 000 ; remise 5 % : 300 ; net commercial 5 700 ; escompte 2 % : 120 ; net financier 5 580 ; TVA : 1 004,400 ; net à payer 6 584,400. Quelle est la première ligne fausse ?",
+      "prompt": "Une stagiaire prépare une facture (montants en D, TVA 18 %) : brut 6 000 ; remise 5 % : 300 ; net commercial 5 700 ; escompte 2 % : 120 ; net financier 5 580 ; TVA : 1 004,400 ; net à payer 6 584,400. Quelle est la première ligne fausse ?",
       "options": [
         {
           "id": "a",
@@ -146,12 +146,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une facture de boissons a un net à payer de 2 274 D. Elle comprend une remise de 10 % sur le montant brut, une TVA de 18 % sur le net commercial et 150 D d'emballages consignés. Il n'y a rien d'autre. Quel est le montant brut HT, en D ?",
+      "prompt": "Une facture de boissons a un net à payer de 1 773 D. Elle porte : montant brut 1 500 D HT, remise 10 %, TVA 18 %, et des caisses consignées à 12 D l'une. Il n'y a rien d'autre. Combien de caisses sont consignées ?",
       "answerKey": {
-        "value": 2000,
-        "unit": "D"
+        "value": 15,
+        "unit": "caisses"
       },
-      "explanation": "Les emballages sont sans TVA : 2 274 − 150 = 2 124 D TTC. Net commercial : 2 124 ÷ 1,18 = 1 800. La remise laisse 90 % du brut : 1 800 ÷ 0,90 = 2000 D.",
+      "explanation": "Net commercial : 1 500 − 150 = 1 350. TVA : 243. Marchandises TTC : 1 593. Emballages : 1 773 − 1 593 = 180 D, soit 180 ÷ 12 = 15 caisses.",
       "difficulty": 3
     },
     {
@@ -169,7 +169,7 @@
         },
         {
           "id": "c",
-          "text": "Celle du dossier M"
+          "text": "Celle du dossier M, car tout y concorde"
         },
         {
           "id": "d",

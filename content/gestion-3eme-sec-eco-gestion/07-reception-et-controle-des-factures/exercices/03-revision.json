@@ -35,8 +35,7 @@
         },
         {
           "id": "d",
-          "text": "Faire une relance pour délai dépassé",
-          "misconceptionTag": "gestion.suivi.relance-confondue"
+          "text": "Faire une relance pour délai dépassé"
         }
       ],
       "correctOption": "b",
@@ -45,12 +44,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une facture d'eau minérale porte : brut 8 000 D, remise 5 %, escompte 2 %, TVA 18 % sur les marchandises, port 150 D HT avec TVA 10 %, emballages consignés 300 D. Quel est le total de la TVA, en D (à 3 décimales au plus) ?",
+      "prompt": "Une facture d'eau minérale porte un total de TVA de 735 D : 18 % sur les marchandises et 10 % sur un port de 150 D HT. Elle comprend aussi 300 D d'emballages consignés. Il n'y a pas d'escompte. Quel est le net commercial, en D ?",
       "answerKey": {
-        "value": 1355.64,
+        "value": 4000,
         "unit": "D"
       },
-      "explanation": "Net commercial : 7 600. Escompte : 152, net financier 7 448. TVA : 1 340,640. TVA du port : 15. Les emballages ne portent pas de TVA. Total : 1355,64 D.",
+      "explanation": "TVA du port : 15. Les emballages sont sans TVA. TVA des marchandises : 735 − 15 = 720. Net commercial : 720 ÷ 0,18 = 4 000 D.",
       "difficulty": 2
     },
     {
@@ -93,8 +92,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aucun écart, puisque le compte suit le bon de livraison",
-          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+          "text": "Aucun écart, puisque le compte suit le bon de livraison"
         },
         {
           "id": "b",

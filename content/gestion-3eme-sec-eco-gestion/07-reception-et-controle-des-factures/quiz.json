@@ -2,54 +2,51 @@
   "title": "Test de compréhension ⭐ : Réception et contrôle des factures",
   "questions": [
     {
-      "prompt": "Un fabricant de cartables a relancé son fournisseur de fermetures à chaque commande. Les retards continuent. Que peut-il inscrire dans le prochain contrat pour inciter ce fournisseur à respecter les délais ?",
+      "prompt": "Une école signe la commande de 30 tableaux blancs. Les conditions générales de vente précisent : « ni reprise ni échange ». Les tableaux livrés sont conformes, mais la directrice préférerait maintenant une autre couleur. Que peut-elle obtenir selon ce contrat ?",
       "options": [
         {
           "id": "a",
-          "text": "Un escompte de règlement"
+          "text": "Un échange, car la couleur ne lui plaît pas"
         },
         {
           "id": "b",
-          "text": "Une consignation d'emballages"
+          "text": "Une reprise, car les tableaux sont neufs"
         },
         {
           "id": "c",
-          "text": "Une pénalité de retard"
+          "text": "Aucun retour, car la clause est signée"
         },
         {
           "id": "d",
-          "text": "Une remise sur la quantité"
+          "text": "Un avoir, car la facture est déjà réglée"
         }
       ],
       "correctOption": "c",
-      "explanation": "La pénalité de retard coûte de l'argent au fournisseur qui ne tient pas le délai. L'escompte récompense un paiement rapide, la remise diminue un prix et la consignation concerne les emballages.",
+      "explanation": "Une fois le contrat signé, ses conditions s'appliquent. Les tableaux sont conformes : la clause « ni reprise ni échange » joue. Il fallait la lire avant de signer.",
       "difficulty": 1
     },
     {
-      "prompt": "À l'arrivée de 12 caisses, le magasinier d'une conserverie remplit un imprimé de sa propre entreprise, numéroté d'avance. Il y inscrit ce qu'il compte et ce qu'il garde. Quel document établit-il ?",
+      "prompt": "Une conserverie a gardé les quatre documents d'un même achat. Lequel sert de pièce justificative pour l'enregistrer en comptabilité ?",
       "options": [
         {
           "id": "a",
-          "text": "Le bon de livraison",
-          "misconceptionTag": "gestion.reception.documents-confondus"
+          "text": "Le bon de livraison signé"
         },
         {
           "id": "b",
-          "text": "Le bon de commande",
-          "misconceptionTag": "gestion.reception.documents-confondus"
+          "text": "Le bon de commande confirmé"
         },
         {
           "id": "c",
-          "text": "La facture d'avoir",
-          "misconceptionTag": "gestion.reception.documents-confondus"
+          "text": "Le bon de réception numéroté"
         },
         {
           "id": "d",
-          "text": "Le bon de réception"
+          "text": "La facture du fournisseur"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le client établit le bon de réception à chaque entrée, sur un document pré-numéroté. Le bon de livraison vient du fournisseur.",
+      "explanation": "La facture est la pièce justificative de l'achat. Les trois bons sont des flux d'information : ils ne s'enregistrent pas.",
       "difficulty": 1
     },
     {
@@ -121,8 +118,7 @@
         },
         {
           "id": "b",
-          "text": "Une facture de doit",
-          "misconceptionTag": "gestion.reception.documents-confondus"
+          "text": "Une facture de doit"
         },
         {
           "id": "c",
@@ -141,12 +137,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une mercerie de Kairouan reçoit une facture : montant brut 4 500 D HT, remise 8 %, puis escompte de règlement 3 %. Quel est le net financier, en D (à 3 décimales au plus) ?",
+      "prompt": "Une mercerie de Kairouan reçoit une facture : montant brut 4 500 D HT, remise 8 %, emballages consignés 160 D, avance déjà versée 500 D. Il n'y a ni escompte ni port. Sur quel montant, en D, la TVA se calcule-t-elle ?",
       "answerKey": {
-        "value": 4015.8,
+        "value": 4140,
         "unit": "D"
       },
-      "explanation": "Remise : 4 500 × 8 % = 360, net commercial 4 140. Escompte : 4 140 × 3 % = 124,200. Net financier : 4 140 − 124,2 = 4015,8 D.",
+      "explanation": "Remise : 4 500 × 8 % = 360. Net commercial : 4 140 D. Sans escompte, c'est le dernier net. Les emballages consignés sont sans TVA et l'avance se retire à la fin.",
       "difficulty": 2
     },
     {

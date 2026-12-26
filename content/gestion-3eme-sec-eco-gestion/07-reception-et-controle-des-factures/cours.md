@@ -19,7 +19,7 @@ Relancer une commande, c'est rappeler au fournisseur ce qu'il doit livrer. Il ex
 
 :::
 
-Pour inciter le fournisseur à respecter les délais, le contrat peut prévoir une **pénalité de retard** : le fournisseur en retard perd une partie de la somme.
+Pour inciter le fournisseur à respecter les délais, le contrat peut prévoir une **pénalité de retard** : en cas de retard, elle est **déduite du net à payer**.
 
 Le client aussi a des devoirs. Avant de signer, il lit les **conditions générales de vente** : délai garanti, reprise, échange. Une fois le contrat signé, ces conditions s'appliquent.
 
@@ -143,7 +143,7 @@ Une commande non confirmée reste sans suite. Une livraison ou une facture refus
 Commande : 100 ramettes à 9 D. Réception : 100 ramettes acceptées. Facture : 100 ramettes à 9,500 D.
 
 1. Quantité : 100 commandées, acceptées et facturées. Elle concorde.
-2. Prix : 9 D sur la commande, 9,500 D sur la facture. Elle ne concorde pas.
+2. Prix : 9 D sur la commande, 9,500 D sur la facture. Il ne concorde pas.
 3. Écart : 100 × 0,500 = 50 D HT de trop. La facture n'est pas mise en paiement : il faut la faire corriger.
 
 :::
@@ -200,7 +200,7 @@ La facture porte : « Ameublement Zitouna », « Doit : cabinet Saidi », « Bur
 :::
 
 ::: piege Enregistrer le bon de commande comme un achat
-On écrit « j'ai commandé, donc je comptabilise ». Cela tente, car la décision d'acheter est prise. Mais seule la facture s'enregistre : la commande n'est qu'une information.
+On écrit « j'ai commandé, donc je comptabilise ». Cela tente, car la décision d'acheter est prise. Mais, de ces quatre documents, seule la facture s'enregistre : la commande n'est qu'une information.
 :::
 
 ::: verifie
@@ -224,11 +224,18 @@ Dans quel ordre calculer ?
 Les **réductions commerciales** sont le rabais, la remise et la ristourne. La **réduction financière** est l'**escompte de règlement**, accordé à un client qui paie vite. Les **emballages consignés** sont prêtés au client contre un dépôt d'argent.
 :::
 
+| Réduction              | Pourquoi elle est accordée                                |
+| ---------------------- | --------------------------------------------------------- |
+| Rabais                 | un défaut, une non-conformité ou un retard de livraison   |
+| Remise                 | l'importance de la commande ou la qualité du client       |
+| Ristourne              | le total des achats d'une période, souvent l'année        |
+| Escompte de règlement  | un paiement rapide : c'est la seule réduction financière  |
+
 L'ordre est toujours le même. On n'utilise que les lignes présentes sur la facture.
 
-| Étape | Calcul                                              |
-| ----- | --------------------------------------------------- |
-| 1     | montant brut HT − remise = **net commercial**       |
+| Étape | Calcul                                                  |
+| ----- | ------------------------------------------------------- |
+| 1     | montant brut HT − remise ou rabais = **net commercial** |
 | 2     | net commercial − escompte = **net financier**       |
 | 3     | + TVA des marchandises, calculée sur le dernier net |
 | 4     | + port HT + TVA du port                             |
@@ -281,7 +288,7 @@ Contrôle dans l'ordre :
 
 :::
 
-Parfois, on connaît seulement le montant toutes taxes comprises (TTC). Pour revenir au montant hors taxes (HT) avec une TVA de 18 %, on divise par 1,18.
+Parfois, on connaît seulement le montant toutes taxes comprises (TTC). Pour revenir au montant hors taxes (HT) avec une TVA de 18 %, on divise par 1,18. Avec une TVA de 10 %, on divise par 1,10.
 
 ::: exemple La facture des craies
 Commandé : 50 boîtes à 12 D. Accepté : 45. Facturé : 50 boîtes à 12 D, TVA 18 %. Facture du 10 mai, payable à 30 jours.
@@ -374,7 +381,7 @@ L'acte d'achat est une suite d'étapes : le **cycle de l'achat**.
 | Améliorer  | faire le retour d'expérience et suivre la garantie                                              |
 
 ::: exemple Le bilan du pétrin
-1. Le pétrin chauffe au bout d'une heure : bilan technique. Il faudra préciser la durée d'usage en définissant le besoin.
+1. Le pétrin chauffe au bout d'une heure : bilan technique. Il faudra demander un essai avant le prochain achat.
 2. Un confrère a payé moins cher un modèle égal : bilan commercial. Il faudra consulter plus de fournisseurs.
 3. L'électricité consommée est élevée : bilan financier. Il faudra en tenir compte au prochain choix.
 

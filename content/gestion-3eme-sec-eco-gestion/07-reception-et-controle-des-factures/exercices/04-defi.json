@@ -18,17 +18,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une tache cache le taux de remise sur le double d'une facture d'un quincaillier. On lit encore : brut 5 000 D ; TVA 18 % ; port 100 D HT, taxé à 10 % ; caisses consignées pour 250 D ; avance retranchée de 500 D ; somme à verser 4 580 D. Il n'y a pas d'escompte. Retrouve ce taux, en %.",
+      "prompt": "Une tache cache le port sur le double d'une facture d'un quincaillier. On lit encore : brut 5 000 D HT ; remise 20 % ; TVA 18 % sur les marchandises ; port taxé à 10 % ; caisses consignées pour 250 D ; avance retranchée de 500 D ; net à payer 4 580 D. Il n'y a pas d'escompte. Quel est le montant du port HT, en D ?",
       "answerKey": {
-        "value": 20,
-        "unit": "%"
+        "value": 100,
+        "unit": "D"
       },
-      "explanation": "TTC des marchandises : 4 580 + 500 − 250 − 110 = 4 720. Net commercial : 4 720 ÷ 1,18 = 4 000. Remise : 1 000 sur 5 000, soit 20 %.",
+      "explanation": "Net commercial : 4 000 ; TVA : 720 ; soit 4 720 TTC. Avec les caisses et l'avance : 4 720 + 250 − 500 = 4 470. Port TTC : 4 580 − 4 470 = 110. Port HT : 110 ÷ 1,10 = 100 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Commande n° 87 d'un cabinet : 10 chaises à 70 D et 2 tables à 200 D, paiement à 30 jours. Réception : 10 chaises et 2 tables acceptées. Facture du 6 juillet : « commande n° 78 » ; 10 chaises à 70 D : 700 ; 2 bureaux à 200 D : 400 ; total HT 1 100 ; échéance 5 août. Coche toutes les anomalies.",
+      "prompt": "Commande n° 87 d'un cabinet : 10 chaises à 70 D et 2 tables à 200 D, paiement à 30 jours. Réception : 10 chaises et 2 tables acceptées. Facture du 6 juillet : « commande n° 87 » ; 10 chaises à 70 D : 700 ; 2 bureaux à 200 D : 400 ; total HT 1 100 ; échéance 20 août. Coche toutes les anomalies.",
       "options": [
         {
           "id": "a",
@@ -53,11 +53,11 @@
       ],
       "answerKey": {
         "correct": [
-          "a",
-          "b"
+          "b",
+          "d"
         ]
       },
-      "explanation": "La commande est la n° 87 et non la n° 78 ; des tables ont été commandées, pas des bureaux. Les montants sont justes (700 + 400 = 1 100) et le 5 août est bien 30 jours après le 6 juillet (25 jours en juillet, 5 en août).",
+      "explanation": "Des tables ont été commandées, pas des bureaux. À 30 jours, l'échéance est le 5 août (25 jours en juillet, 5 en août), pas le 20. Le numéro de commande est le bon et les montants sont justes (700 + 400 = 1 100).",
       "difficulty": 3
     },
     {
