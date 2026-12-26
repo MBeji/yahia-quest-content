@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le recrutement à l'épreuve",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le profil d'un poste de magasinier demande : informatique 3, expérience 2, rigueur 4 (1 = faible, 4 = bien). L'entreprise refuse tout niveau inférieur au niveau demandé. Niveaux dans l'ordre informatique, expérience, rigueur :\n• Anis : 4, 4, 3\n• Basma : 3, 2, 4\n• Chokri : 4, 3, 2\n• Dorra : 2, 4, 4\nQui retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anis, dont le total des niveaux est le plus élevé"
+        },
+        {
+          "id": "b",
+          "text": "Basma, qui atteint chaque niveau demandé"
+        },
+        {
+          "id": "c",
+          "text": "Chokri, qui dépasse la demande en informatique"
+        },
+        {
+          "id": "d",
+          "text": "Dorra, qui a le maximum en rigueur et en expérience"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare ligne par ligne. Anis manque de rigueur, Chokri aussi, Dorra d'informatique. Seule Basma atteint les trois niveaux, même avec un total plus faible qu'Anis (9 contre 11).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois responsables reçoivent l'un après l'autre la même candidate pour un poste de vendeuse. Chacun pose les questions qui lui viennent. Les avis : « excellente », « moyenne », « à écarter ». Quelle décision corrige le mieux ce problème ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Garder seulement l'avis du responsable le plus ancien"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer les entretiens par la lecture du CV"
+        },
+        {
+          "id": "c",
+          "text": "Préparer des questions communes tirées du profil"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter un quatrième responsable pour départager"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le désaccord montre la subjectivité de l'entretien. Des questions communes, liées au profil, font juger les mêmes choses. Un avis seul ou un avis de plus reste une impression, et le CV ne remplace pas l'échange.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une nouvelle employée d'une société de transport a visité les locaux et salué tous ses collègues. Ensuite, on lui a confié des dossiers sans lui montrer les méthodes ni les procédures. Au bout de deux mois, elle se sent perdue et veut partir. Qu'est-ce qui a été manqué ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La définition du besoin"
+        },
+        {
+          "id": "b",
+          "text": "La campagne de recrutement"
+        },
+        {
+          "id": "c",
+          "text": "L'accueil",
+          "misconceptionTag": "gestion.rh.accueil-integration-confondus"
+        },
+        {
+          "id": "d",
+          "text": "L'intégration"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La visite et les présentations montrent que l'accueil a eu lieu. L'apprentissage des tâches et des procédures, qui forme l'intégration, a manqué.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une fabrique de meubles, le montage compte 16 ouvriers. Il en partira 5 et il faudra tenir 18 postes. La peinture aura 3 ouvriers en trop : 2 peuvent être mutés au montage, le troisième ne peut pas tenir ces postes. Combien d'ouvriers faut-il recruter à l'extérieur pour le montage ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "ouvriers"
+      },
+      "explanation": "Montage disponible : 16 − 5 = 11. Manque : 18 − 11 = 7. Deux mutations en couvrent 2 : 7 − 2 = 5 recrutements externes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Carnet d'un recrutement, dans l'ordre :\n① le chef de dépôt transmet sa demande par la hiérarchie ;\n② le service publie une annonce ;\n③ il lit les CV reçus ;\n④ il fixe les connaissances et les aptitudes exigées ;\n⑤ il reçoit des candidats en entretien.\nQuelle remarque est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ④ devait précéder l'annonce et le tri"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ③ devait précéder la publication de l'annonce",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ① devait suivre la publication de l'annonce",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ⑤ devait précéder la lecture des CV",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans exigences fixées, on ne sait ni rédiger l'annonce ni trier les CV. On ne lit pas des CV avant de les avoir reçus, et on trie avant de convoquer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise constate chez ses recrues récentes : absences nombreuses et pièces souvent mal faites. Elle veut réduire ces coûts cachés. Quelle décision agit sur leur cause, sachant que ces recrues ne savaient pas tenir leur poste à l'arrivée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Publier désormais une annonce moins chère dans la presse",
+          "misconceptionTag": "gestion.rh.couts-entree-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier le savoir-faire par un essai avant le choix"
+        },
+        {
+          "id": "c",
+          "text": "Raccourcir tous les entretiens pour embaucher plus vite"
+        },
+        {
+          "id": "d",
+          "text": "Supprimer les jours d'apprentissage prévus à l'arrivée",
+          "misconceptionTag": "gestion.rh.couts-entree-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Mauvais rendement et absences sont des coûts cachés. Un essai fait choisir des personnes capables de tenir le poste. Les autres idées baissent un coût visible, et peuvent aggraver le problème.",
+      "difficulty": 3
+    }
+  ]
+}
