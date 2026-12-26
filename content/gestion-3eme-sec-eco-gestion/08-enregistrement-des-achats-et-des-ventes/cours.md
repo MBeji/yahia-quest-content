@@ -332,7 +332,7 @@ Elle se fait pour un retour de marchandises, une réduction accordée après la 
 | Motif de l'avoir              | Chez le client                       | Chez le fournisseur                  |
 | ----------------------------- | ------------------------------------ | ------------------------------------ |
 | Retour de marchandises        | débit 401 ; crédit 607 et 4366       | débit 707 et 4367 ; crédit 411       |
-| Rabais (commercial) après doit | débit 401 ; crédit 609 et 4366       | débit 709 et 4367 ; crédit 411       |
+| Rabais après la facture de doit | débit 401 ; crédit 609 et 4366       | débit 709 et 4367 ; crédit 411       |
 | Retour d'emballages consignés | débit 401 ; crédit 4096              | débit 4196 ; crédit 411              |
 
 Le **609** reçoit les rabais, remises et ristournes obtenus sur achats. Le **709** reçoit ceux que l'entreprise accorde. Ils servent quand une réduction **commerciale** arrive **après** la facture de doit.
