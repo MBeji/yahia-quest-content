@@ -1,0 +1,112 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le diagnostic du personnel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une société de services a deux équipes. L'accueil a 10 postes et 12 personnes qui conviennent à ces postes, mais à aucun poste de l'atelier. L'atelier a 9 postes et 9 personnes, dont 5 seulement conviennent. Combien de postes n'ont pas de personne qui convient ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "postes"
+      },
+      "explanation": "L'accueil a assez de personnes qui conviennent : 0 poste manquant. L'atelier : 9 − 5 = 4. Le surplus de l'accueil ne sait pas tenir ces postes, même si le total des salariés (21) dépasse le total des postes (19).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société veut mesurer l'objectif « garder les employés compétents ». Départs de l'année :\n• une très bonne comptable part à la retraite ;\n• un excellent vendeur démissionne pour un rival ;\n• un magasinier est renvoyé pour vol ;\n• une saisonnière part à la fin prévue de son contrat ;\n• un régleur très compétent démissionne, faute de perspectives ;\n• une bonne infographiste démissionne à cause d'un conflit non réglé ;\n• un stagiaire termine son stage.\nCombien de ces départs montrent un échec de cet objectif ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "départs"
+      },
+      "explanation": "Il faut une personne compétente qui choisit de partir alors qu'on voulait la garder : le vendeur, le régleur et l'infographiste. La retraite, la fin de contrat, la fin de stage et le renvoi ne comptent pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une entreprise de Sousse compare ses postes et son personnel. Coche les constats qui montrent une inadéquation entre emplois et ressources.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 postes de soudeur et 6 soudeurs qui maîtrisent le travail demandé"
+        },
+        {
+          "id": "b",
+          "text": "6 postes d'infographiste et 6 personnes qui savent seulement saisir du texte"
+        },
+        {
+          "id": "c",
+          "text": "9 postes de caisse et 12 caissiers formés, sans autre tâche à leur confier"
+        },
+        {
+          "id": "d",
+          "text": "Un fil de coton plus cher qu'avant, pour le même travail des mêmes personnes"
+        },
+        {
+          "id": "e",
+          "text": "4 postes de comptable et 3 comptables compétents"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Il y a inadéquation quand les personnes sont mal préparées, trop nombreuses ou trop peu. Le prix du coton ne concerne ni les postes ni les personnes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Semaine d'un responsable des ressources humaines :\n• lundi : il vérifie les déclarations sociales ;\n• mardi : il met à jour les dossiers ;\n• mercredi : il explique la nouvelle organisation aux équipes ;\n• jeudi : il transmet à la direction les remarques des ateliers ;\n• vendredi : il applique le règlement après des retards répétés.\nQuelle mission n'apparaît dans aucune de ces journées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Administrer le personnel selon la réglementation",
+          "misconceptionTag": "gestion.rh.missions-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Communiquer pour faire circuler l'information",
+          "misconceptionTag": "gestion.rh.missions-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : les trois missions sont présentes",
+          "misconceptionTag": "gestion.rh.missions-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Gérer les besoins en personnel et les aspirations"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Lundi, mardi et vendredi relèvent de l'administration ; mercredi et jeudi de la communication. Rien ne porte sur les besoins en personnel ni sur les souhaits des salariés.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une conserverie supprime le poste d'un technicien et économise 2 400 D de salaire et charges par mois. Sans lui, les pannes augmentent : elle fabrique 150 boîtes de moins par mois, et chaque boîte perdue lui retire 22 D de bénéfice. Quelle perte nette par mois la décision entraîne-t-elle, en D ?",
+      "answerKey": {
+        "value": 900,
+        "unit": "D"
+      },
+      "explanation": "Bénéfice perdu : 150 × 22 = 3 300 D. Économie : 2 400 D. Perte nette : 3 300 − 2 400 = 900 D. Le personnel était une ressource, pas seulement un coût.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une chaiserie de Jendouba a des commandes de 430 chaises pour la semaine. Ses machines permettent d'en faire 500 et son bois 450. Ses 9 menuisiers en montent chacun 42 par semaine, sans renfort possible. Combien de chaises commandées ne pourront pas être faites cette semaine ?",
+      "answerKey": {
+        "value": 52,
+        "unit": "chaises"
+      },
+      "explanation": "Main-d'œuvre : 9 × 42 = 378 chaises, soit moins que les machines (500), le bois (450) et les commandes (430). C'est le goulot d'étranglement. Manque : 430 − 378 = 52 chaises.",
+      "difficulty": 3
+    }
+  ]
+}

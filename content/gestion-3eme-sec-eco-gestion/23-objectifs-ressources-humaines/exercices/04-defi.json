@@ -1,0 +1,148 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil au directeur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de confection passe à la découpe laser : il lui faudra 12 pilotes. Il en a 5 qui conviennent. Il a aussi 9 découpeurs à la main : 4 apprennent vite et veulent ce poste, et il les préparera avec succès ; les 5 autres ne pourront pas le tenir. Combien de pilotes devra-t-il chercher à l'extérieur ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "pilotes"
+      },
+      "explanation": "Ressources internes : 5 pilotes + 4 découpeurs préparés = 9. À trouver dehors : 12 − 9 = 3. Les 5 autres découpeurs ne comptent pas pour ces postes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société a 25 postes de technicien, tous occupés. Deux titulaires ne conviennent pas encore. Quatre autres, compétents, veulent partir : la nouvelle politique en retient trois, le quatrième s'en va et n'est pas remplacé. L'un des deux premiers apprend ce qui lui manque. Après ces changements, combien de postes n'ont pas de titulaire qui convient ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "postes"
+      },
+      "explanation": "Il reste 1 titulaire qui ne convient pas (2 − 1) et 1 poste vide (le départ non remplacé). Total : 2 postes. Les trois personnes retenues gardent leur poste.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Une entreprise perd chaque année 10 personnes, dont 4 très compétentes. Elle teste deux plans :\n• plan X : 4 départs par an, dont les mêmes 4 très compétentes ;\n• plan Y : 8 départs par an, dont 1 très compétente.\nQuel plan sert le mieux l'objectif de garder le personnel compétent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan X, puisqu'il divise bien plus le nombre total de départs",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le plan X, puisqu'il laisse l'effectif le plus complet en fin d'année",
+          "misconceptionTag": "gestion.rh.quantite-qualite-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Les deux plans, puisque chacun fait baisser le nombre de départs",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le plan Y, puisqu'il retient 3 des 4 personnes très compétentes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'objectif vise d'abord les personnes compétentes. Avec X, aucune des 4 n'est retenue ; avec Y, 3 le sont, même si le total des départs baisse moins.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Portrait d'une société : les dossiers sont à jour et la loi respectée ; chaque poste est occupé par une personne qui convient ; personne ne demande aux salariés leurs souhaits ; les plus doués n'apprennent rien de nouveau et commencent à chercher ailleurs. Coche les constats exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'administration du personnel est assurée"
+        },
+        {
+          "id": "b",
+          "text": "Les effectifs conviennent aujourd'hui en quantité et en qualité"
+        },
+        {
+          "id": "c",
+          "text": "La mission de gérer répond aux aspirations du personnel"
+        },
+        {
+          "id": "d",
+          "text": "L'objectif de faire progresser n'est pas atteint"
+        },
+        {
+          "id": "e",
+          "text": "L'objectif de garder les meilleurs est menacé"
+        },
+        {
+          "id": "f",
+          "text": "La finalité sociale est pleinement atteinte"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Dossiers et loi : administration. Postes bien tenus : quantité et qualité. Les souhaits ignorés excluent de répondre aux aspirations et de dire la finalité sociale pleinement atteinte ; les talents stagnent et risquent de partir.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Un café de plage a besoin de 12 serveurs de septembre à juin et de 18 en juillet et août. Il a 12 serveurs permanents, et une personne embauchée en permanence reste toute l'année. Quelle décision ajuste le mieux les ressources aux emplois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Engager 6 permanents de plus, pour être prêt en été",
+          "misconceptionTag": "gestion.rh.quantite-qualite-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Engager 6 saisonniers pour les mois de juillet et août"
+        },
+        {
+          "id": "c",
+          "text": "Engager 3 permanents, à mi-chemin entre les deux besoins",
+          "misconceptionTag": "gestion.rh.quantite-qualite-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Garder 12 serveurs et refuser les clients en plus l'été",
+          "misconceptionTag": "gestion.rh.personnel-vu-comme-cout"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les saisonniers couvrent les 18 postes l'été sans surplus le reste de l'année. 6 permanents seraient en trop dix mois ; 3 permanents laisseraient un surplus puis un manque.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le patron d'une agence de voyages de Hammamet raisonne en quatre phrases :\n① « Nous créons cinq postes : il faut trouver du monde en quantité. »\n② « Ces postes demandent l'italien : il faudra vérifier que chacun le parle. »\n③ « Notre meilleure conseillère veut partir : en embaucher une autre, c'est l'avoir gardée. »\n④ « Un guide très doué pourra diriger une équipe après une préparation. »\nQuelle phrase est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La phrase ①"
+        },
+        {
+          "id": "b",
+          "text": "La phrase ②"
+        },
+        {
+          "id": "c",
+          "text": "La phrase ③"
+        },
+        {
+          "id": "d",
+          "text": "La phrase ④"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Embaucher une autre personne répond à l'objectif de trouver. Garder veut dire que la conseillère compétente reste dans l'agence.",
+      "difficulty": 3
+    }
+  ]
+}

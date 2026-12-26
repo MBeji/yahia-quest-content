@@ -142,28 +142,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un grossiste de Gabès ajoute 20 % au prix payé au producteur. Le détaillant ajoute ensuite 25 % au prix payé au grossiste. De combien le prix du client dépasse-t-il celui du producteur ?",
+      "prompt": "Un producteur de Gabès vend un flacon 2 D à un grossiste. Celui-ci ajoute 20 % à son prix d'achat, puis le détaillant ajoute 25 % au sien. Quelle somme gagnent ensemble les deux intermédiaires sur un flacon ?",
       "options": [
         {
           "id": "a",
-          "text": "De 45 % de ce prix",
+          "text": "Ils gagnent 0,900 D",
           "misconceptionTag": "gestion.distribution.taux-additionnes"
         },
         {
           "id": "b",
-          "text": "De 50 % de ce prix"
+          "text": "Ils gagnent 1,000 D"
         },
         {
           "id": "c",
-          "text": "De 25 % de ce prix"
+          "text": "Ils gagnent 0,600 D",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         },
         {
           "id": "d",
-          "text": "De 20 % de ce prix"
+          "text": "Ils gagnent 0,400 D",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
         }
       ],
       "correctOption": "b",
-      "explanation": "Prix du client = prix du producteur × 1,20 × 1,25 = prix du producteur × 1,50, soit 50 % de plus.",
+      "explanation": "Grossiste : 2 × 1,20 = 2,400 D. Détaillant : 2,400 × 1,25 = 3,000 D. Les deux marges réunies : 3 − 2 = 1,000 D.",
       "difficulty": 2
     }
   ]
