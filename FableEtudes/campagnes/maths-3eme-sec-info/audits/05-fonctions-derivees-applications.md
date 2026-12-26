@@ -199,3 +199,31 @@ Courbes f et f′ du cours : « (C) » est posé sur la courbe en tirets (C′).
 ## Verdict
 
 32 questions re-résolues, 32 clés justes. 0 BLOCKER, 4 MAJOR, 6 MINOR. **À corriger avant publication (M1 à M4)** ; le cours est juste, aux trois formulations de m5 près. Les remplacements ont été calculés avec sympy et cherchés dans le corpus ; aucune clé ne devient l'option la plus longue. Après application, relancer les gates : elles n'ont pas été lancées pendant cet audit.
+
+## Contre-vérification
+
+Portée : diff `7b776fc6d` → état courant du chapitre. Les 42 corrections sont en place, plus les deux `answerKey` (boss n° 6 : 256 ; boss n° 7 : 40).
+
+- **Questions refaites** : pratique n° 1, boss n° 1, 2, 3, 5, 6, 7, quiz n° 1, 2, 4 ; révision n° 5, dont seule la figure change. Les clés sont justes et uniques ; les erreurs citées redonnent leur distracteur. Hypothèses complètes : intervalle de a au boss n° 6, position du rectangle au boss n° 7, changement de signe vérifié au boss n° 5.
+- **Cours voisins** : aucun remplacement n'est déjà résolu dans un cours de `content/math*`. Le plus proche est x³ + 3x² − 4 (`math-bac-techniques/04-etude-de-fonctions`), étudié pour son centre de symétrie, et non pour ses extremums sur un intervalle.
+- **Figures** : les deux étiquettes déplacées sont lisibles, près de leur courbe ou de leur graduation.
+- **Mesure à 375 px** : 0 débordement, aussi avec C1 appliquée en mémoire.
+
+### C1 (MINOR) — exemple de cours x³ + 3x² − 9x + 1 : à remplacer
+`math-3eme-sec-math/06-fonction-derivee/cours.md` résout x³ + 3x² − 9x + 2 : même dérivée, même factorisation, mêmes intervalles. Ce n'est pas une erreur, et le public diffère ; mais le remplacement ne coûte que six retouches. Nouvelle fonction : x³ + 9x² + 15x + 3, absente du corpus. f′(x) = 3(x + 5)(x + 1), f(−5) = 28, f(−1) = −4 : les images et les signes du tableau restent, seules les deux abscisses changent. L'étape 3 et la légende sont inchangées. Dans `cours.md` :
+
+- ancien : « Variations de f(x) = x³ + 3x² − 9x + 1 »
+  - nouveau : « Variations de f(x) = x³ + 9x² + 15x + 3 »
+- ancien : « avec f′(x) = 3x² + 6x − 9. »
+  - nouveau : « avec f′(x) = 3x² + 18x + 15. »
+- ancien : « f′(x) = 3(x + 3)(x − 1), ce qui donne les zéros −3 et 1. »
+  - nouveau : « f′(x) = 3(x + 5)(x + 1), ce qui donne les zéros −5 et −1. »
+- ancien : « On calcule f(−3) = 28 et f(1) = −4 »
+  - nouveau : « On calcule f(−5) = 28 et f(−1) = −4 »
+- ancien : « <text x="138" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">−3</text> »
+  - nouveau : « <text x="138" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">−5</text> »
+- ancien : « <text x="222" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1</text> »
+  - nouveau : « <text x="222" y="22" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">−1</text> »
+
+### Verdict
+**Publiable** : 0 BLOCKER, 0 MAJOR restant. C1 est conseillée, sans bloquer. Gates non lancées pendant cette contre-vérification.
