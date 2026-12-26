@@ -1,0 +1,136 @@
+{
+  "title": "Mise en route ⭐ : Les premiers repères",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La pointe d'un traceur suit la droite D : x = 3 + 2α ; y = 1 − α ; z = 4α. Quelle est la cote du point de D d'abscisse 9 ? Saisir un nombre.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "3 + 2α = 9 donne α = 3, puis z = 4×3 = 12.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "D : x = 1 + 2α ; y = −α ; z = 3 + α. Laquelle de ces représentations est aussi celle de D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3 + 4β ; y = −1 + 2β ; z = 4 + 2β",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "b",
+          "text": "x = 3 − 4β ; y = −1 + 2β ; z = 4 − 2β"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + β ; y = −1 ; z = 1 + 3β",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        },
+        {
+          "id": "d",
+          "text": "x = 1 + 2β ; y = −β ; z = 3 − β",
+          "misconceptionTag": "math.esp.colinearite-testee-sur-deux-composantes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(−4, 2, −2) = −2×(2, −1, 1), et le point (3, −1, 4) est sur D pour α = 1. Les autres écritures ont un vecteur qui n'est pas colinéaire à (2, −1, 1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pièce doit être posée sur l'arête commune aux cloisons x + y − z − 2 = 0 et 2x − y + z − 7 = 0. Lequel de ces emplacements convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 1, 0)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "b",
+          "text": "(3, 4, 1)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "c",
+          "text": "(4, 2, 1)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "d",
+          "text": "(3, 1, 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(3, 1, 2) vérifie les deux : 3 + 1 − 2 − 2 = 0 et 6 − 1 + 2 − 7 = 0. Les autres ne vérifient pas les deux équations à la fois, même si leur somme ou l'une d'elles convient.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'espace, que représente l'ensemble des points M(x, y, z) tels que y = x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un plan contenant l'axe (O, k⃗)"
+        },
+        {
+          "id": "b",
+          "text": "Une droite du plan (O, i⃗, j⃗)",
+          "misconceptionTag": "math.esp.equation-a-deux-inconnues-prise-pour-une-droite"
+        },
+        {
+          "id": "c",
+          "text": "Un plan contenant l'axe (O, i⃗)",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "d",
+          "text": "Un plan contenant l'axe (O, j⃗)",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x − y = 0 est une équation de plan. La cote z est libre : le vecteur k⃗ est un vecteur de ce plan, qui passe par O.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le plan 2x − y + 3z + d = 0 passe par A(4, 1, −2). Quelle est la valeur du réel d ? Saisir un nombre.",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "8 − 1 − 6 + d = 0 donne d = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La droite D passe par A(2, 1, 0) avec le vecteur directeur u⃗(1, −1, 2). À quel plan est-elle parallèle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − y + 2z = 0",
+          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
+        },
+        {
+          "id": "b",
+          "text": "2x + y − 5 = 0",
+          "misconceptionTag": "math.esp.parallelisme-teste-sur-un-point"
+        },
+        {
+          "id": "c",
+          "text": "x + 3y + z = 0"
+        },
+        {
+          "id": "d",
+          "text": "x + y − z = 0",
+          "misconceptionTag": "math.esp.signe-perdu-dans-le-test"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On teste u⃗ : pour x + 3y + z = 0, on a 1 − 3 + 2 = 0. Le plan 2x + y − 5 = 0 passe par A, mais 2×1 − 1 = 1 ≠ 0.",
+      "difficulty": 1
+    }
+  ]
+}
