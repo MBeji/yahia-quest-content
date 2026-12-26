@@ -1,0 +1,174 @@
+{
+  "title": "⭐ Exercice : Premiers calculs dans ℂ",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Écris sous forme cartésienne le produit (4 − 3i)(2 + i).",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 − 2i",
+          "misconceptionTag": "math.cplx.i-carre-mal-reduit"
+        },
+        {
+          "id": "b",
+          "text": "11 − 2i"
+        },
+        {
+          "id": "c",
+          "text": "11 + 2i"
+        },
+        {
+          "id": "d",
+          "text": "8 − 3i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(4 − 3i)(2 + i) = 8 + 4i − 6i − 3i². Comme −3i² = 3, on obtient 11 − 2i.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit z = 3 + 4i. Calcule la partie imaginaire de 1/z (réponse décimale).",
+      "answerKey": {
+        "value": -0.16
+      },
+      "explanation": "1/z = (3 − 4i)/(9 + 16) = (3 − 4i)/25. La partie imaginaire est −4/25 = −0,16.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), le point A a pour affixe 2 + i et le vecteur AB⃗ a pour affixe −5 + 3i. Quelle est l'affixe de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 − 2i",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "b",
+          "text": "−7 + 2i",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "−3 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "−13 + i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "z_B − z_A = −5 + 3i, donc z_B = (2 + i) + (−5 + 3i) = −3 + 4i.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit z = a + 6i, où a est un réel strictement positif. Le module de z est 10. Calcule a.",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "|z|² = a² + 6² = 100, donc a² = 64. Comme a > 0, a = 8.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe à chaque nombre complexe la mesure principale de son argument.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "4i"
+        },
+        {
+          "id": "l2",
+          "text": "−7"
+        },
+        {
+          "id": "l3",
+          "text": "−2i"
+        },
+        {
+          "id": "l4",
+          "text": "3 − 3i"
+        },
+        {
+          "id": "r4",
+          "text": "−π/4"
+        },
+        {
+          "id": "r2",
+          "text": "π"
+        },
+        {
+          "id": "r1",
+          "text": "π/2"
+        },
+        {
+          "id": "r3",
+          "text": "−π/2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "4i est sur le demi-axe des ordonnées positives, −7 est un réel négatif, −2i est sur le demi-axe des ordonnées négatives. 3 − 3i est sur la bissectrice du quatrième quadrant.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), E est l'ensemble des points M d'affixe z tels que |z − 1 − i| = 5. Coche les affixes des points qui sont sur E.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 + 5i"
+        },
+        {
+          "id": "b",
+          "text": "5 + 5i"
+        },
+        {
+          "id": "c",
+          "text": "−3 − 2i"
+        },
+        {
+          "id": "d",
+          "text": "1 − 4i"
+        },
+        {
+          "id": "e",
+          "text": "6 + 6i"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On calcule |z − 1 − i|. Pour 4 + 5i : |3 + 4i| = 5. Pour −3 − 2i : |−4 − 3i| = 5. Pour 1 − 4i : |−5i| = 5. Pour 5 + 5i et 6 + 6i, on trouve 4√2 et 5√2.",
+      "difficulty": 1
+    }
+  ]
+}
