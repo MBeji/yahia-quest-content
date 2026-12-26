@@ -53,11 +53,15 @@ cos(7π/6) = cos(π + π/6) = −√3/2 et sin(−π/6) = −1/2.
 
 ## 📏 Tangente d'un réel
 
-La droite (OM) coupe la tangente au cercle au point I(1, 0).
-Quelle est l'ordonnée du point d'intersection ? C'est sin θ / cos θ.
+On trace la tangente au cercle en I(1, 0). La droite (OM), si elle n'est pas verticale, la coupe en un point T.
+Quelle est l'ordonnée de T ? C'est sin θ / cos θ.
 
 ::: definition
 **Tangente** — Pour tout réel θ tel que θ ≠ π/2 + kπ, k ∈ ℤ, on pose **tan θ = sin θ / cos θ**.
+:::
+
+::: figure La droite (OM) coupe en T la tangente au cercle en I : l'ordonnée de T est tan θ
+<svg viewBox="0 0 250 240"><title>Cercle trigonométrique, point M, tangente en I et point T d'ordonnée tangente de thêta</title><line x1="10" y1="140" x2="235" y2="140" stroke="#0f172a" stroke-width="1.4"/><line x1="100" y1="230" x2="100" y2="20" stroke="#0f172a" stroke-width="1.4"/><circle cx="100" cy="140" r="80" fill="none" stroke="#0f172a" stroke-width="1.6"/><line x1="180" y1="225" x2="180" y2="30" stroke="#64748b" stroke-width="1.4"/><line x1="100" y1="140" x2="180" y2="84" stroke="#0f6e56" stroke-width="2.2"/><line x1="180" y1="140" x2="180" y2="84" stroke="#b45309" stroke-width="3"/><polyline points="126,140 126,139.5 126,138.9 126,138.4 125.9,137.9 125.9,137.4 125.8,136.8 125.7,136.3 125.7,135.8 125.6,135.3 125.5,134.7 125.4,134.2 125.2,133.7 125.1,133.2 125,132.7 124.8,132.2 124.6,131.7 124.5,131.2 124.3,130.7 124.1,130.2 123.9,129.7 123.7,129.2 123.4,128.7 123.2,128.3 123,127.8 122.7,127.3 122.4,126.9 122.2,126.4 121.9,126 121.6,125.5 121.3,125.1" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"/><circle cx="100" cy="140" r="3.5" fill="#0f172a"/><circle cx="165.5" cy="94.1" r="3.5" fill="#0f6e56"/><circle cx="180" cy="140" r="3.5" fill="#0f172a"/><circle cx="180" cy="84" r="3.5" fill="#b45309"/><text x="89" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">O</text><text x="159.5" y="85.1" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">M</text><text x="189" y="157" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">I</text><text x="190" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#b45309">T</text><text x="135" y="135" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">θ</text><text x="189" y="116" text-anchor="start" font-size="12" font-weight="700" fill="#b45309">tan θ</text></svg>
 :::
 
 ::: propriete
@@ -78,11 +82,11 @@ tan θ = sin θ / cos θ ; période π ; tan(−θ) = −tan θ.
 :::
 
 ::: verifie À toi : une tangente
-Calcule tan(5π/6).
+Calcule tan(10π/3).
 
 ---
 
-tan(5π/6) = tan(5π/6 − π) = tan(−π/6) = −√3/3.
+tan(10π/3) = tan(π/3 + 3π) = tan(π/3) = √3.
 :::
 
 ## 🧭 Coordonnées polaires
@@ -97,7 +101,7 @@ Comment passer d'un repérage à l'autre ?
 :::
 
 ::: figure Coordonnées polaires (r, θ) : r mesure la distance à O, θ oriente la demi-droite [OM)
-<svg viewBox="0 0 290 205"><title>Point M repéré par sa distance r à O et son angle θ, avec ses coordonnées cartésiennes</title><line x1="25" y1="170" x2="245" y2="170" stroke="#0f172a" stroke-width="1.4"/><line x1="60" y1="200" x2="60" y2="25" stroke="#0f172a" stroke-width="1.4"/><line x1="60" y1="170" x2="170" y2="90.1" stroke="#0f6e56" stroke-width="2.4"/><line x1="170" y1="90.1" x2="170" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="170" y1="90.1" x2="60" y2="90.1" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><polyline points="92,170 92,169.3 92,168.7 91.9,168 91.9,167.3 91.8,166.7 91.7,166 91.7,165.3 91.6,164.7 91.4,164 91.3,163.3 91.2,162.7 91,162 90.8,161.4 90.6,160.8 90.4,160.1 90.2,159.5 90,158.8 89.8,158.2 89.5,157.6 89.2,157 89,156.4 88.7,155.8 88.4,155.2 88,154.6 87.7,154 87.4,153.4 87,152.9 86.7,152.3 86.3,151.7 85.9,151.2" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"/><circle cx="60" cy="170" r="3.5" fill="#0f172a"/><circle cx="170" cy="90.1" r="3.5" fill="#0f6e56"/><text x="184" y="86.1" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">M</text><text x="48" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">O</text><text x="170" y="187" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">x = r cos θ</text><text x="66" y="83.1" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">y = r sin θ</text><text x="101" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">θ</text><text x="124" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">r</text></svg>
+<svg viewBox="0 0 290 205"><title>Point M repéré par sa distance r à O et son angle θ, avec ses coordonnées cartésiennes</title><line x1="25" y1="170" x2="245" y2="170" stroke="#0f172a" stroke-width="1.4"/><line x1="60" y1="200" x2="60" y2="25" stroke="#0f172a" stroke-width="1.4"/><line x1="60" y1="170" x2="170" y2="90.1" stroke="#0f6e56" stroke-width="2.4"/><line x1="170" y1="90.1" x2="170" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="170" y1="90.1" x2="60" y2="90.1" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><polyline points="92,170 92,169.3 92,168.7 91.9,168 91.9,167.3 91.8,166.7 91.7,166 91.7,165.3 91.6,164.7 91.4,164 91.3,163.3 91.2,162.7 91,162 90.8,161.4 90.6,160.8 90.4,160.1 90.2,159.5 90,158.8 89.8,158.2 89.5,157.6 89.2,157 89,156.4 88.7,155.8 88.4,155.2 88,154.6 87.7,154 87.4,153.4 87,152.9 86.7,152.3 86.3,151.7 85.9,151.2" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"/><circle cx="60" cy="170" r="3.5" fill="#0f172a"/><circle cx="170" cy="90.1" r="3.5" fill="#0f6e56"/><text x="184" y="86.1" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">M</text><text x="48" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">O</text><text x="170" y="187" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">x = r cos θ</text><text x="66" y="83.1" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">y = r sin θ</text><text x="101" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">θ</text><text x="106" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">r</text></svg>
 :::
 
 Si A est un point hors de l'axe des ordonnées et (i⃗, OA⃗) ≡ θ [2π], la droite (OA) a pour équation **y = x tan θ**.
@@ -141,7 +145,7 @@ Dans une base orthonormée directe, avec u⃗(x, y) et v⃗(x′, y′) : u⃗.v
 **Aires** : le triangle ABC a pour aire ½ |dét(AB⃗, AC⃗)| ; le parallélogramme ABCD a pour aire |dét(AB⃗, AD⃗)|.
 :::
 
-La formule du sinus vient de la définition dét(u⃗, v⃗) = v⃗.u′⃗ : l'angle entre u′⃗ et v⃗ est (u⃗, v⃗) − π/2, et cos(α − π/2) = sin α.
+La formule du sinus vient de la définition dét(u⃗, v⃗) = v⃗.u′⃗, où u′⃗ est u⃗ tourné d'un quart de tour direct : l'angle entre u′⃗ et v⃗ est (u⃗, v⃗) − π/2, et cos(α − π/2) = sin α.
 
 ::: exemple Mesurer un angle dans un triangle
 
@@ -183,6 +187,8 @@ Pour tous réels a et b :
 - cos 2a = cos²a − sin²a et sin 2a = 2 sin a cos a.
 :::
 
+Pourquoi ? Prends OA⃗(cos a, sin a) et OB⃗(cos b, sin b), de norme 1. L'angle (OA⃗, OB⃗) vaut b − a. Le produit scalaire donne cos(b − a) = cos(a − b). Le déterminant donne sin(b − a), l'opposé de sin(a − b). Remplace ensuite b par −b, puis b par a.
+
 ::: exemple Calculer cos(π/12)
 
 1. cos(π/12) = cos(π/3 − π/4).
@@ -194,7 +200,7 @@ Pour tous réels a et b :
 > ⚠️ Piège classique : écrire cos(a + b) = cos a + cos b. Avec a = b = 0, on trouverait 1 = 2. Attention aussi au signe : cos(a + b) contient un moins.
 
 ::: retenir
-Cosinus : « cos cos, sin sin », signe contraire. Sinus : « sin cos, cos sin », même signe.
+Cosinus : « cos cos, sin sin », signe contraire. Sinus : « sin cos, cos sin », même signe. Avec cos²a + sin²a = 1, tu peux déduire cos²a ou sin²a de cos 2a.
 :::
 
 ::: verifie À toi : un autre douzième
@@ -294,7 +300,7 @@ Comment les écrire sans se tromper de bornes ?
 :::
 
 ::: figure En vert, les points du cercle dont l'abscisse est inférieure ou égale à −1/2
-<svg viewBox="0 0 290 230"><title>Cercle trigonométrique : arc situé à gauche de la droite d'abscisse moins un demi</title><line x1="45" y1="115" x2="260" y2="115" stroke="#0f172a" stroke-width="1.4"/><line x1="150" y1="215" x2="150" y2="15" stroke="#0f172a" stroke-width="1.4"/><circle cx="150" cy="115" r="80" fill="none" stroke="#64748b" stroke-width="1.4"/><polyline points="110,45.7 105.3,48.7 100.7,52 96.5,55.5 92.5,59.4 88.7,63.6 85.3,68 82.2,72.6 79.4,77.4 76.9,82.5 74.8,87.6 73.1,92.9 71.7,98.4 70.8,103.9 70.2,109.4 70,115 70.2,120.6 70.8,126.1 71.7,131.6 73.1,137.1 74.8,142.4 76.9,147.5 79.4,152.6 82.2,157.4 85.3,162 88.7,166.4 92.5,170.6 96.5,174.5 100.7,178 105.3,181.3 110,184.3" fill="none" stroke="#0f6e56" stroke-width="5" stroke-linecap="round"/><line x1="110" y1="45.7" x2="110" y2="184.3" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/><circle cx="110" cy="45.7" r="3.5" fill="#0f6e56"/><circle cx="110" cy="184.3" r="3.5" fill="#0f6e56"/><text x="104" y="36.7" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">2π/3</text><text x="104" y="201.3" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">−2π/3</text><text x="110" y="132" text-anchor="start" font-size="12" font-weight="700" fill="#b45309">−1/2</text><text x="244" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1</text></svg>
+<svg viewBox="0 0 290 230"><title>Cercle trigonométrique : arc situé à gauche de la droite d'abscisse moins un demi</title><line x1="45" y1="115" x2="260" y2="115" stroke="#0f172a" stroke-width="1.4"/><line x1="150" y1="215" x2="150" y2="15" stroke="#0f172a" stroke-width="1.4"/><circle cx="150" cy="115" r="80" fill="none" stroke="#64748b" stroke-width="1.4"/><polyline points="110,45.7 105.3,48.7 100.7,52 96.5,55.5 92.5,59.4 88.7,63.6 85.3,68 82.2,72.6 79.4,77.4 76.9,82.5 74.8,87.6 73.1,92.9 71.7,98.4 70.8,103.9 70.2,109.4 70,115 70.2,120.6 70.8,126.1 71.7,131.6 73.1,137.1 74.8,142.4 76.9,147.5 79.4,152.6 82.2,157.4 85.3,162 88.7,166.4 92.5,170.6 96.5,174.5 100.7,178 105.3,181.3 110,184.3" fill="none" stroke="#0f6e56" stroke-width="5" stroke-linecap="round"/><line x1="110" y1="45.7" x2="110" y2="184.3" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/><circle cx="110" cy="45.7" r="3.5" fill="#0f6e56"/><circle cx="110" cy="184.3" r="3.5" fill="#0f6e56"/><text x="104" y="36.7" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">2π/3</text><text x="104" y="201.3" text-anchor="end" font-size="12" font-weight="700" fill="#0f6e56">−2π/3</text><text x="116" y="132" text-anchor="start" font-size="12" font-weight="700" fill="#b45309">−1/2</text><text x="244" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1</text></svg>
 :::
 
 ::: exemple Résoudre cos x ≤ −1/2
@@ -312,7 +318,7 @@ Comment les écrire sans se tromper de bornes ?
 
 :::
 
-> ⚠️ Piège classique : écrire [2π/3, −2π/3]. Un intervalle va du plus petit au plus grand ; quand l'arc traverse π, il faut une réunion.
+> ⚠️ Piège classique : écrire [2π/3, −2π/3]. Un intervalle va du plus petit au plus grand ; dans ]−π, π], quand l'arc traverse π, il faut une réunion.
 
 ::: retenir
 Dessine le cercle avant d'écrire. Dans ℝ, ajoute 2kπ aux deux bornes (kπ pour la tangente).
