@@ -1,0 +1,152 @@
+{
+  "title": "Test de compréhension ⭐ : la dérivabilité",
+  "questions": [
+    {
+      "prompt": "Pour h ≠ 0, le taux d'accroissement de f entre 2 et 2 + h vaut 3h − 4. Que vaut f'(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "−4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f'(2) est la limite du taux quand h tend vers 0 : 3h − 4 tend vers −4. La valeur −1 n'est que le taux pour h = 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un mobile suit la loi horaire x = f(t), en mètres et secondes. Que signifie f'(2) = 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'instant 2 s, la vitesse est de 6 m/s"
+        },
+        {
+          "id": "b",
+          "text": "À l'instant 2 s, la position est à 6 m",
+          "misconceptionTag": "math.deriv.valeur-et-nombre-derive-confondus"
+        },
+        {
+          "id": "c",
+          "text": "De 0 à 2 s, la vitesse moyenne est 6 m/s"
+        },
+        {
+          "id": "d",
+          "text": "De 0 à 2 s, la distance parcourue est 6 m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre dérivé d'une loi horaire est la vitesse instantanée : à 2 s, le mobile va à 6 m/s. La position serait f(2), et une vitesse moyenne porte sur une durée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fonction f, définie sur ℝ, n'est PAS continue en 2. Quelle conclusion est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f peut tout de même être dérivable en 2"
+        },
+        {
+          "id": "b",
+          "text": "f est dérivable en 2, car f(2) existe"
+        },
+        {
+          "id": "c",
+          "text": "f a une demi-tangente horizontale en 2"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas dérivable en 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Toute fonction dérivable en 2 est continue en 2. Par contraposée, une fonction non continue en 2 n'est pas dérivable en 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fiche de révision donne quatre formules de dérivées. Laquelle n'est PAS juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x⁵ donne 5x⁴"
+        },
+        {
+          "id": "b",
+          "text": "√x donne 1/(2√x), si x > 0"
+        },
+        {
+          "id": "c",
+          "text": "1/x donne 1/x², si x ≠ 0"
+        },
+        {
+          "id": "d",
+          "text": "sin x donne cos x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée de 1/x est −1/x² : il manque le signe moins, pour tout x ≠ 0. Les trois autres lignes sont celles du tableau des dérivées usuelles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u et v sont dérivables, avec u(2) = 3, u'(2) = −1, v(2) = 5 et v'(2) = 4. Que vaut le nombre dérivé de u × v en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4",
+          "misconceptionTag": "math.deriv.formule-terme-a-terme"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(uv)'(2) = u'(2) v(2) + u(2) v'(2) = (−1) × 5 + 3 × 4 = 7. Le produit des deux dérivées, −4, n'est pas la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la dérivée de la fonction x ↦ cos(5x − 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5 sin(5x − 1)"
+        },
+        {
+          "id": "b",
+          "text": "−sin(5x − 1)",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "c",
+          "text": "5 sin(5x − 1)"
+        },
+        {
+          "id": "d",
+          "text": "−5 cos(5x − 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dérivée de cos(ax + b) est −a sin(ax + b). Avec a = 5 : −5 sin(5x − 1).",
+      "difficulty": 2
+    }
+  ]
+}

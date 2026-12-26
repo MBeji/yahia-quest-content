@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐⭐ Boss : Briser les formes indéterminées",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On pose r(x) = (2x² − x)/(x + 4). Quelle limite a r(x) lorsque x tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit x × (2 − 1/x)/(1 + 4/x). Le quotient tend vers 2 et x vers −∞ : la limite est −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→2 (x² − 5x + 6)/(x² − 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3/2",
+          "misconceptionTag": "math.lim.valeur-et-limite-confondues"
+        },
+        {
+          "id": "b",
+          "text": "−1/4"
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Forme 0/0. On a (x − 2)(x − 3)/((x − 2)(x + 2)) = (x − 3)/(x + 2), qui tend vers −1/4. Le quotient des termes constants, −3/2, est la valeur en 0, pas la limite en 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→4 (√(2x + 1) − 3)/(x − 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "1/6"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On multiplie par la quantité conjuguée : le numérateur devient 2x + 1 − 9 = 2(x − 4). Pour x ≠ 4, le quotient vaut 2/(√(2x + 1) + 3), qui tend vers 2/6 = 1/3. La valeur 1/6 oublie le facteur 2, et 2/3 oublie le terme + 3 de la somme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le dénominateur de s(x) = (x − 4)/(x² − 6x + 9) s'annule en 3. Quelle est la limite de s en ce point ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "−1",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numérateur tend vers −1. Le dénominateur (x − 3)² tend vers 0 en restant positif des deux côtés : la limite est −∞. Répondre +∞, c'est oublier que le numérateur est négatif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose h(x) = (x² − x − 6)/(x² − 9). Autour de quelle valeur interdite h(x) prend-elle des valeurs aussi grandes que l'on veut en valeur absolue ?",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "Le dénominateur s'annule en 3 et en −3. En 3, forme 0/0 : h(x) = (x + 2)/(x + 3) après simplification, qui tend vers 5/6. En −3, le numérateur tend vers 6, non nul, et le dénominateur vers 0 : les limites sont infinies. Le piège courant est de répondre 3 sans lever la forme 0/0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que vaut lim x→0 (1 − cos x)/(x sin x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "1",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit le quotient ((1 − cos x)/x²) × (x/sin x). Le premier tend vers 1/2 et le second vers 1 : la limite est 1/2. Le piège courant est de conclure 0 ou 1 sur la forme 0/0.",
+      "difficulty": 3
+    }
+  ]
+}

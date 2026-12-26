@@ -1,0 +1,147 @@
+{
+  "title": "Révision ⭐⭐ : asymptotes et branches",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour quel réel m la courbe de f(x) = (3x − m)/(2x − 4) n'a-t-elle PAS d'asymptote verticale ? Saisir un nombre.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Il faut ad − bc = 0 : 3 × (−4) − (−m) × 2 = 0, soit m = 6. Alors f(x) = 3/2 pour tout x différent de 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche une fonction dont la courbe s'aplatit vers la hauteur 4 pour les très grandes valeurs de x. Laquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x + 1)/(x − 4)",
+          "misconceptionTag": "math.fn.asymptotes-verticale-horizontale-confondues"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (4x + 1)/(x − 3)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (x + 4)/(x − 1)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (4x + 1)/(4x − 3)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La limite de (4x + 1)/(x − 3) à l'infini vaut 4/1 = 4. Pour (x + 1)/(x − 4), 4 est la valeur interdite : la droite est x = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe de f(x) = (3x² + 1)/(x² + x + 1) a pour asymptote la droite y = 3. En combien de points la coupe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En aucun point",
+          "misconceptionTag": "math.fn.asymptote-crue-jamais-coupee"
+        },
+        {
+          "id": "b",
+          "text": "En deux points"
+        },
+        {
+          "id": "c",
+          "text": "En un seul point"
+        },
+        {
+          "id": "d",
+          "text": "En trois points"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) = 3 donne 3x² + 1 = 3x² + 3x + 3, soit x = −2/3 : un seul point. Une asymptote peut être coupée par la courbe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions a une courbe qui admet en +∞ une branche parabolique de direction (O, j⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ √(x + 7)",
+          "misconceptionTag": "math.fn.branches-infinies-confondues"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x + 1/x",
+          "misconceptionTag": "math.fn.branches-infinies-confondues"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (3x + 1)/(x + 2)",
+          "misconceptionTag": "math.fn.branches-infinies-confondues"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ x² − 3x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x² − 3x, f(x) et f(x)/x = x − 3 tendent vers +∞. √(x + 7) donne la direction (O, i⃗) ; les deux autres courbes ont des asymptotes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ et f'(x) = (x − 2)²/(x² + 1). Quelle affirmation est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) < f(3)"
+        },
+        {
+          "id": "b",
+          "text": "f(3) < f(1)"
+        },
+        {
+          "id": "c",
+          "text": "f(1) = f(3)"
+        },
+        {
+          "id": "d",
+          "text": "f(2) est un extremum",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f' est positive et ne s'annule qu'en 2 : f est strictement croissante sur ℝ, donc f(1) < f(3). En 2, f' ne change pas de signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x² − 6x + 5, g(x) = f(|x|) et k(x) = |f(x)|. Que vaut le couple (g(−2) ; k(−2)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(21 ; 3)",
+          "misconceptionTag": "math.fn.courbes-deduites-confondues"
+        },
+        {
+          "id": "b",
+          "text": "(21 ; 21)",
+          "misconceptionTag": "math.fn.courbes-deduites-confondues"
+        },
+        {
+          "id": "c",
+          "text": "(−3 ; 21)"
+        },
+        {
+          "id": "d",
+          "text": "(−3 ; 3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g(−2) = f(|−2|) = f(2) = −3, et k(−2) = |f(−2)| = |21| = 21. La valeur absolue ne s'applique pas au même endroit.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le contrôleur des signaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Pour f(x) = √(x² − 4)/(x − 3), une copie donne D_f = [2, 3[ ∪ ]3, +∞[. Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle oublie l’intervalle [−2, 2]"
+        },
+        {
+          "id": "b",
+          "text": "Elle oublie l’intervalle ]−∞, −2]"
+        },
+        {
+          "id": "c",
+          "text": "Elle garde 2, alors qu’il faut l’exclure",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "Elle exclut 3, alors qu’il faut le garder",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² − 4 ≥ 0 équivaut à x ≤ −2 ou x ≥ 2 : la copie a perdu les réels de ]−∞, −2]. Le nombre 2 convient, car √0 existe ; 3 annule le dénominateur, il faut l’exclure. D_f = ]−∞, −2] ∪ [2, 3[ ∪ ]3, +∞[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]−2, +∞[, soit f(x) = x/(x + 2). Quel est le taux d’accroissement de f entre deux réels distincts a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/((a + 2)(b + 2))"
+        },
+        {
+          "id": "b",
+          "text": "−2/((a + 2)(b + 2))"
+        },
+        {
+          "id": "c",
+          "text": "2(b − a)/((a + 2)(b + 2))",
+          "misconceptionTag": "math.fn.pente-sans-quotient"
+        },
+        {
+          "id": "d",
+          "text": "2/((a + 2)(b + 2))"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(b) − f(a) = (b(a + 2) − a(b + 2))/((a + 2)(b + 2)) = 2(b − a)/((a + 2)(b + 2)). On divise par b − a : le taux vaut 2/((a + 2)(b + 2)). Il est strictement positif sur l’intervalle, donc f y croît.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici la courbe d’une fonction f définie sur [−3, 5]. Combien f a-t-elle d’extremums locaux ?\n<svg viewBox=\"0 0 340 250\"><title>Courbe de f sur [−3, 5]</title><line x1=\"30.0\" y1=\"145.5\" x2=\"320.0\" y2=\"145.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"144.79\" y1=\"222.0\" x2=\"144.79\" y2=\"18.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"326.0,145.5 318.0,141.5 318.0,149.5\" fill=\"#0f172a\"/><polygon points=\"144.79,12.0 140.79,20.0 148.79,20.0\" fill=\"#0f172a\"/><line x1=\"54.17\" y1=\"142.5\" x2=\"54.17\" y2=\"148.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"54.17\" y=\"160.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">−3</text><line x1=\"114.58\" y1=\"142.5\" x2=\"114.58\" y2=\"148.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"114.58\" y=\"160.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">−1</text><line x1=\"175.0\" y1=\"142.5\" x2=\"175.0\" y2=\"148.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"175.0\" y=\"160.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">1</text><line x1=\"235.42\" y1=\"142.5\" x2=\"235.42\" y2=\"148.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"235.42\" y=\"138.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">3</text><line x1=\"295.83\" y1=\"142.5\" x2=\"295.83\" y2=\"148.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"295.83\" y=\"160.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">5</text><line x1=\"141.79\" y1=\"196.5\" x2=\"147.79\" y2=\"196.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"137.79\" y=\"200.0\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">−2</text><line x1=\"141.79\" y1=\"94.5\" x2=\"147.79\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"137.79\" y=\"98.0\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">2</text><line x1=\"141.79\" y1=\"69.0\" x2=\"147.79\" y2=\"69.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"137.79\" y=\"72.5\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">3</text><line x1=\"141.79\" y1=\"43.5\" x2=\"147.79\" y2=\"43.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"151.79\" y=\"47.0\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"10\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">4</text><text x=\"330.0\" y=\"138.5\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x</text><text x=\"152.79\" y=\"16.0\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.2\" stroke-linejoin=\"round\">y</text><line x1=\"54.17\" y1=\"145.5\" x2=\"54.17\" y2=\"43.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"144.79\" y1=\"43.5\" x2=\"54.17\" y2=\"43.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"175.0\" y1=\"145.5\" x2=\"175.0\" y2=\"69.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"144.79\" y1=\"69.0\" x2=\"175.0\" y2=\"69.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"235.42\" y1=\"145.5\" x2=\"235.42\" y2=\"196.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"144.79\" y1=\"196.5\" x2=\"235.42\" y2=\"196.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"295.83\" y1=\"145.5\" x2=\"295.83\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"144.79\" y1=\"94.5\" x2=\"295.83\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"54.17,43.5 114.58,145.5 175.0,69.0 235.42,196.5 295.83,94.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"54.17\" cy=\"43.5\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"114.58\" cy=\"145.5\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"175.0\" cy=\"69.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"235.42\" cy=\"196.5\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"295.83\" cy=\"94.5\" r=\"3.8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Minimum local en −1, maximum local en 1, minimum local en 3 : 3 extremums locaux. Répondre 5 compte aussi les extrémités −3 et 5, qu’aucun intervalle ouvert du domaine ne contient. Répondre 2 compte les deux extremums absolus, atteints en −3 et en 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u est périodique de période 5, et u(t) = t² pour t dans [−2, 3[. Que vaut u(99) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9801"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "99 = 20 × 5 − 1, donc u(99) = u(−1) = (−1)² = 1. Le reste 4 n’est pas dans [−2, 3[ : la formule t² ne s’applique ni en 4 ni en 99.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quel réel a > 0 la formule du cours donne-t-elle la période 6 à la fonction x ↦ sin(ax + 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3"
+        },
+        {
+          "id": "b",
+          "text": "3/π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "12π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "3",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2π/a = 6 donne a = 2π/6 = π/3. 12π vient de 2π × 6, 3/π du quotient inversé et 3 d’un π oublié. Le terme 2 n’intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = |x − 2| + |x + 1|. Quel est le minimum absolu de f, et où est-il atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, sur tout [−1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "0, en −1 et 2 seuls"
+        },
+        {
+          "id": "c",
+          "text": "3, en −1 et 2 seuls"
+        },
+        {
+          "id": "d",
+          "text": "3, sur tout [−1, 2]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [−1, 2], |x − 2| = 2 − x et |x + 1| = x + 1 : f(x) = 3. Pour x < −1, f(x) = 1 − 2x > 3 ; pour x > 2, f(x) = 2x − 1 > 3. Le minimum 3 est atteint en tout x de [−1, 2]. Les deux valeurs absolues ne s’annulent pas au même point.",
+      "difficulty": 3
+    }
+  ]
+}
