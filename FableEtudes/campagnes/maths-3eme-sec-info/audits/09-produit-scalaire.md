@@ -281,3 +281,53 @@ Les 10 figures ont été recalculées depuis leurs coordonnées et regardées en
 ## Verdict
 
 **À corriger avant merge** : M1 à M8. Aucune clé ni formule fausse ; le défaut du chapitre est la reprise de données des voisins.
+
+## Contre-vérification
+
+Portée : le diff depuis `bdb030be1`, par un agent qui n'a ni écrit ni audité le chapitre. Les 10 questions modifiées ont été résolues à l'aveugle : **10 clés sur 10 confirmées, une seule option juste à chaque fois**. Toutes les explications sont justes et chaque erreur citée redonne son distracteur.
+
+### À corriger
+
+**CV1 (MAJOR) — cours, tableur, ligne A10 : la formule affichée est fausse.** Défaut introduit par m11. Les astérisques sont lus comme de l'italique : `renderLesson` du moteur produit `=A6<em>A6+A8</em>A8`, donc l'élève lit « =A6A6+A8A8 », sans aucun signe de multiplication. La mesure à 375 px ne voit que les débordements. Les questions ne sont pas touchées (`03-revision` n° 1 affiche bien `=A6*A6+A8*A8`). Correction, essayée avec le moteur :
+- `=A6*A6+A8*A8` → `=A6\*A6+A8\*A8` (dans `cours.md` seulement)
+
+**CV2 (MINOR) — `01-pratique` n° 7 : une seconde lecture existe.** Une direction est celle d'une droite ; « l'angle de leurs directions » peut donc être l'angle aigu des deux droites alors que les vecteurs font π − θ. On aurait 576 = 1,44 F² et F = 20, valeur ronde elle aussi, dans une question à saisie numérique.
+- `L'angle θ de leurs directions vérifie cos θ = 0,28` → `L'angle θ entre les deux vecteurs vérifie cos θ = 0,28`
+
+### Corrections contrôlées
+
+| Correction | Ancien → nouveau | Constat |
+| --- | --- | --- |
+| M1 quiz 4 | 4, 6, 120° → 3, 7, 120° | 79 ; 37, 58 et 100 redonnés : juste |
+| M2 pratique 4 | 2, 7, −14 → u⃗.v⃗ = u⃗.w⃗ | a seule certaine ; le contre-exemple écarte b, c et d : juste |
+| M3 pratique 7 | 3, 5, 60° → F, 0,28, 24 N | 15 ; voir CV2 |
+| M4 boss 4 | AB = 8, k → tangente 5, 13 | 144 ; 156 redonné : juste |
+| M5 révision 5 | 6, 7, 5 → 10, 9, IH = 1,6 | 49 ; 65, 97 et 113 redonnés ; le triangle existe : juste |
+| M6 révision 2 | 2x − 3y + 1 → 5x + 2y − 3 | appariement unique : juste |
+| M7 Alkashi | 8, 5 → 21, 16 (60°) | 361, BC = 19, piège 1033 : juste |
+| M8 médiane | 6, 5 → 8, 6 | 20 et 104 : juste |
+| m1 quiz 1 | « AB par AC » → « AH par AC » | juste |
+| m2 quiz 5 | −9 → 57, clé b → c | 57 = 32 + 25, 66 = 16 + 50, 132 = 32 + 100 : juste |
+| m3 pratique 1 | étiquette de −64 retirée | juste ; l'étiquette reste portée par le quiz 1 |
+| m4 révision 8 | « c'est fini » retiré | ordre a, b, c, d unique : juste |
+| m5 forces | 3, 4, 6 → 4, 6, 10 | √72 ≈ 8,49 ; 10 ≤ 24 ; piège 52 : juste |
+| m6 `::: verifie` | trois jeux de données | 21 ; 42 − 42 = 0 ; AH = √3 : justes |
+| m7 épigraphe | remplacée | sans objection |
+| m8 figure distance | nom H déplacé | lisible, ne recouvre plus l'angle droit |
+| m9 droites | « si » → « si et seulement si » | juste |
+| m10 méthode | point G ajouté | juste |
+| m11 tableur | A10 et A12 ajoutées | formules justes dans le source, **A10 mal affichée : CV1** |
+| m12 résumé | signe si H = A, θ défini | juste |
+| m13 tableaux | largeurs, espace en tête | sans effet sur le sens |
+
+**Figures** (regardées en PNG, recalculées) : Alkashi à 10,21 px par unité, AC = 16,0, BC = 19,0, angle 60° ; médiane, rapport CI/AB = 0,746 pour 6/8 = 0,75 ; distance, H(3,2 ; 0,6) sur D et AH = 3.
+
+**Doublons** : recherche par motifs (données et tâche) dans les questions, cours et résumés de tout `content/math-*` : aucun doublon des données nouvelles. Les deux proximités signalées sont **acceptées** :
+- `math-2eme-sec-sciences-info/14-trigonometrie/04-defi` n° 4 : AC = 16 et BC = 19, mais AB = 5, Â = 2π/3, et on demande le rayon du cercle circonscrit ;
+- `math-bac-sciences-exp/13-…/02-boss` n° 1 : la fausse simplification y est une affirmation sur cinq, dans l'espace ; ici on cherche la conséquence vraie, u⃗ ⊥ v⃗ − w⃗.
+
+**Vocabulaire** : aucun des quatre termes interdits ; « Alkashi » partout. **Mesure 375 px** : 0 débordement (33 questions, 2 textes).
+
+### Verdict
+
+**Non publiable en l'état, à cause de CV1.** Publiable dès que CV1 est corrigé ; CV2 est à prendre dans le même passage. Aucune clé à changer.

@@ -175,7 +175,7 @@ Si u⃗ et v⃗ sont non nuls, cos θ = u⃗.v⃗ / (‖u⃗‖ ‖v⃗‖), où
 | ---------- | ---------------------- |
 | A6, B6, C6 | =B2-A2, =C2-A2, =C2-B2 |
 | A8, B8, C8 | =B4-A4, =C4-A4, =C4-B4 |
-| A10        | =A6*A6+A8*A8           |
+| A10        | =A6\*A6+A8\*A8         |
 | A12        | =RACINE(A10)           |
 
 Les colonnes A, B, C des lignes 6 et 8 donnent donc AB⃗, AC⃗ et BC⃗ ; A10 contient AB² et A12 la longueur AB. Pour BA⃗, on prend les opposés des coordonnées de AB⃗.
