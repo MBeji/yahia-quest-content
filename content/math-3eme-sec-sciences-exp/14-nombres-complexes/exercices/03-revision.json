@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Quelle est la partie imaginaire de (2 + i)³ ?",
+      "prompt": "Dans le plan complexe, on place A(1 + i), B(4 + 2i) et C(−1 + mi), avec m réel.\nQuel réel m rend le triangle ABC rectangle en A ?",
       "answerKey": {
-        "value": 11
+        "value": 7
       },
-      "explanation": "(2 + i)² = 4 + 4i + i² = 3 + 4i. Puis (3 + 4i)(2 + i) = 6 + 11i + 4i² = 2 + 11i. La partie imaginaire est 11 ✓.",
+      "explanation": "AB² = |3 + i|² = 10, AC² = 4 + (m − 1)² et BC² = 25 + (m − 2)². L'égalité AB² + AC² = BC² donne 14 + (m − 1)² = 25 + (m − 2)², soit 2m = 14. Donc m = 7 ✓.",
       "difficulty": 2
     },
     {
@@ -29,7 +29,7 @@
         },
         {
           "id": "c",
-          "text": "10 (cos(−π/2) + i sin(−π/2))",
+          "text": "10√2 (cos(−π/2) + i sin(−π/2))",
           "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
         },
         {
@@ -43,7 +43,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La demi-droite tracée est privée de l'origine O. Quelle condition caractérise ses points M(z) ?\n\n<svg viewBox=\"0 0 292 256\"><title>Une demi-droite d'origine O, privée de O, qui passe par un nœud du quadrillage</title><line x1=\"20.0\" y1=\"236.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"236.0\" x2=\"56.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"236.0\" x2=\"92.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"128.0\" y1=\"236.0\" x2=\"128.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"236.0\" x2=\"164.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"236.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"236.0\" y1=\"236.0\" x2=\"236.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.0\" y1=\"236.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"236.0\" x2=\"272.0\" y2=\"236.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"272.0\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"164.0\" x2=\"272.0\" y2=\"164.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"128.0\" x2=\"272.0\" y2=\"128.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"92.0\" x2=\"272.0\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"56.0\" x2=\"272.0\" y2=\"56.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"92.0\" x2=\"284.6\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"284.6,92.0 275.6,96.0 275.6,88.0\" fill=\"#0f172a\"/><line x1=\"164.0\" y1=\"236.0\" x2=\"164.0\" y2=\"7.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"164.0,7.4 168.0,16.4 160.0,16.4\" fill=\"#0f172a\"/><line x1=\"200.0\" y1=\"95.6\" x2=\"200.0\" y2=\"88.4\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"160.4\" y1=\"56.0\" x2=\"167.6\" y2=\"56.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"164.0\" y1=\"92.0\" x2=\"30.8\" y2=\"225.2\" stroke=\"#1d4ed8\" stroke-width=\"2.8\"/><circle cx=\"164.0\" cy=\"92.0\" r=\"4\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"92.0\" cy=\"164.0\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"154.0\" y=\"108.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"200.0\" y=\"109.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"154.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i</text><text x=\"92.0\" y=\"85.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><text x=\"178.0\" y=\"169.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text></svg>",
+      "prompt": "La demi-droite tracée est privée de l'origine O. Quelle condition caractérise ses points M(z) ?\n\n<svg viewBox=\"0 0 292 256\"><title>Une demi-droite d'origine O, privée de O, qui passe par un nœud du quadrillage</title><line x1=\"20.0\" y1=\"236.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"236.0\" x2=\"56.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"236.0\" x2=\"92.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"128.0\" y1=\"236.0\" x2=\"128.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"236.0\" x2=\"164.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"236.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"236.0\" y1=\"236.0\" x2=\"236.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.0\" y1=\"236.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"236.0\" x2=\"272.0\" y2=\"236.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"272.0\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"164.0\" x2=\"272.0\" y2=\"164.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"128.0\" x2=\"272.0\" y2=\"128.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"92.0\" x2=\"272.0\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"56.0\" x2=\"272.0\" y2=\"56.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"272.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"92.0\" x2=\"284.6\" y2=\"92.0\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"284.6,92.0 275.6,96.0 275.6,88.0\" fill=\"#0f172a\"/><line x1=\"164.0\" y1=\"236.0\" x2=\"164.0\" y2=\"7.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"164.0,7.4 168.0,16.4 160.0,16.4\" fill=\"#0f172a\"/><line x1=\"200.0\" y1=\"95.6\" x2=\"200.0\" y2=\"88.4\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"160.4\" y1=\"56.0\" x2=\"167.6\" y2=\"56.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"164.0\" y1=\"92.0\" x2=\"30.8\" y2=\"225.2\" stroke=\"#1d4ed8\" stroke-width=\"2.8\"/><circle cx=\"164.0\" cy=\"92.0\" r=\"4\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"92.0\" cy=\"164.0\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"177\" y=\"109\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"200.0\" y=\"109.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"154.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i</text><text x=\"92.0\" y=\"85.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><text x=\"178.0\" y=\"169.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text></svg>",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         },
         {
           "id": "r3",
-          "text": "Translation de vecteur d'affixe 2i"
+          "text": "Translation de vecteur 2v⃗"
         },
         {
           "id": "r4",

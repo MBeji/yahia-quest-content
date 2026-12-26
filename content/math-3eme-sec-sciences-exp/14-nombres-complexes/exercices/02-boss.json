@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Quel est l'ensemble des solutions dans ℂ de l'équation suivante ?\nz⁴ − 5z² − 36 = 0",
+      "prompt": "Quel est l'ensemble des solutions dans ℂ de l'équation suivante ?\nz⁴ + 7z² − 144 = 0",
       "options": [
         {
           "id": "a",
@@ -16,52 +16,52 @@
         },
         {
           "id": "b",
-          "text": "{−3 ; 3 ; −2 ; 2}",
+          "text": "{−3 ; 3 ; −4 ; 4}",
           "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
         },
         {
           "id": "c",
-          "text": "{−3 ; 3 ; −2i ; 2i}"
+          "text": "{−3 ; 3 ; −4i ; 4i}"
         },
         {
           "id": "d",
-          "text": "{−3i ; 3i ; −2 ; 2}",
+          "text": "{−3i ; 3i ; −4 ; 4}",
           "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
         }
       ],
       "correctOption": "c",
-      "explanation": "On pose Z = z² : Z² − 5Z − 36 = 0 a pour racines 9 et −4. z² = 9 donne 3 et −3 ; z² = −4 donne 2i et −2i ✓.",
+      "explanation": "On pose Z = z² : Z² + 7Z − 144 = (Z − 9)(Z + 16), donc Z = 9 ou Z = −16. z² = 9 donne 3 et −3 ; z² = −16 donne 4i et −4i ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "Que vaut (√3 + i)⁶ ?",
+      "prompt": "Que vaut (1 + i√3)⁵ ?",
       "options": [
         {
           "id": "a",
-          "text": "−64"
+          "text": "16 − 16i√3"
         },
         {
           "id": "b",
-          "text": "64",
-          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+          "text": "16 + 16i√3",
+          "misconceptionTag": "math.cplx.argument-quadrant-mal-choisi"
         },
         {
           "id": "c",
-          "text": "64i",
-          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+          "text": "−16 + 16i√3",
+          "misconceptionTag": "math.cplx.argument-quadrant-mal-choisi"
         },
         {
           "id": "d",
-          "text": "−12",
+          "text": "5 − 5i√3",
           "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
         }
       ],
       "correctOption": "a",
-      "explanation": "(√3 + i)² = 2 + 2i√3, de module 4 et d'argument π/3. En élevant au carré puis en multipliant encore par ce nombre, on obtient le module 4 × 4 × 4 = 64 et l'argument π/3 + π/3 + π/3 = π. Donc (√3 + i)⁶ = −64 ✓.",
+      "explanation": "(1 + i√3)² = −2 + 2i√3, puis (1 + i√3)³ = (−2 + 2i√3)(1 + i√3) = −8. Donc (1 + i√3)⁵ = −8(−2 + 2i√3) = 16 − 16i√3 ✓. Contrôle : module 2 × 2 × 2 × 2 × 2 = 32.",
       "difficulty": 3
     },
     {
-      "prompt": "On note A et B deux points du plan. Quel est l'ensemble des points M(z) tels que |iz + 3| = |z − 1| ?",
+      "prompt": "Quel est l'ensemble des points M(z) tels que |iz + 3| = |z − 1| ?",
       "options": [
         {
           "id": "a",
@@ -89,11 +89,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Les points A, B et C ont pour affixes 1 + i, 3 + 4i et m + 10i, où m est un réel.\nPour quelle valeur de m sont-ils alignés ?",
+      "prompt": "Les points A, B et C ont pour affixes 2 − i, 5 + i et m + 7i, où m est un réel.\nPour quelle valeur de m sont-ils alignés ?",
       "answerKey": {
-        "value": 7
+        "value": 14
       },
-      "explanation": "Affixe de AB⃗ : 2 + 3i. Affixe de AC⃗ : (m − 1) + 9i. Il faut AC⃗ = λ AB⃗ avec λ réel : les parties imaginaires donnent λ = 3, puis m − 1 = 6. Donc m = 7 ✓.",
+      "explanation": "Affixe de AB⃗ : 3 + 2i. Affixe de AC⃗ : (m − 2) + 8i. Il faut AC⃗ = λ AB⃗ avec λ réel : les parties imaginaires donnent λ = 4, puis m − 2 = 12. Donc m = 14 ✓.",
       "difficulty": 2
     },
     {
