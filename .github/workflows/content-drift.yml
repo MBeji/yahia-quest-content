@@ -348,8 +348,10 @@ jobs:
   # - Un run d'apply-content en cours ou en attente ⇒ on ne lance rien : il ne journalise
   #   qu'à la fin, ses sujets paraissent donc encore en retard et seraient réécrits pour
   #   rien (vécu le 2026-12-24, dix sujets en double). À sa fin il rappelle cette garde.
+  # - `calcule_sur` dit à apply-content sur quel commit cette liste a été dressée : un merge
+  #   tombé entre ce calcul et le dispatch est ainsi repris à la fin du run (2026-12-26).
   # - Pas de boucle : après un succès, apply-content ne demande de publier que si `main` a
-  #   avancé pendant le run. Un échec reste rouge, repris au prochain merge ou au cron.
+  #   avancé depuis ce commit. Un échec reste rouge, repris au prochain merge ou au cron.
   publier:
     name: Publier les sujets en retard
     needs: drift
@@ -363,6 +365,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       NB: ${{ needs.drift.outputs.nb }}
       SLUGS: ${{ needs.drift.outputs.slugs }}
+      CALCULE_SUR: ${{ github.sha }}
     steps:
       - name: Dispatcher apply-content sur les seuls sujets en retard
         run: |
@@ -380,7 +383,8 @@ jobs:
             echo "Une publication tourne ou attend déjà : elle rappellera cette garde à sa fin."
             exit 0
           fi
-          gh workflow run apply-content.yml --ref main -f subjects="${SLUGS}" -f dry_run=false
+          gh workflow run apply-content.yml --ref main -f subjects="${SLUGS}" -f dry_run=false \
+            -f calcule_sur="${CALCULE_SUR}"
           echo "### Publication lancée : \`${SLUGS}\`" >> "$GITHUB_STEP_SUMMARY"
 
   # Relais de sauvegarde (R1e, 2026-12-11) : un cron de plus qui, si la dernière sauvegarde PROD
