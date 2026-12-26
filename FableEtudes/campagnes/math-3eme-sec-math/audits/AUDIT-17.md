@@ -76,3 +76,22 @@ d'ajouter donne −7 + 2i, l'option b. Mettre `math.vec.coordonnees-vecteur-inve
 - **Figures** : les 4 rendues. 1, 2 et 4 conformes (coordonnées, angles, libellés sans chevauchement, y compris les libellés changés) ; 3 : m1.
 - **Indices de forme** : clé strictement la plus longue 0 sur 14, positions 3/4/4/3, aucune explication qui cite un rang.
 - **Gates** : `content:check` et `content:figures:check` passent ; `content:qa:strict` : 12 erreurs, toutes au chapitre 18, aucune ligne sur le 17.
+
+## Contre-vérification (26/12)
+
+**Verdict : CONFORME. M1 à M3 et m1 à m7 traités, 0 constat restant.** Contrôle fait sur les fichiers. L'auditeur a retouché deux points (ci-dessous).
+
+- **M1, défi Q4** (z + 1/z réel) : clé confirmée par script, options toutes différentes. **Retouché** : le cercle figurait dans trois options et l'axe
+  (O, u⃗) dans deux, donc la clé se devinait par recoupement (défaut de la proposition de l'audit). L'option b devient « L'axe (O, v⃗) privé de O, et lui
+  seul » ; c et d échangées, **clé d**. Les positions de clé redeviennent équilibrées (3/4/4/3).
+- **M2, défi Q1** (z z̄ = 3(z + z̄) + 16) : clé c confirmée par script ; quatre cercles différents ; étiquette de a juste ; explication juste.
+- **M3, pratique Q4** : clé 8 confirmée ; énoncé complet (a > 0).
+- **Doublons des trois neuves** : aucun avec 13 à 16 ni avec le bac 10, annales comprises. Le plus proche, `09-examen-2017-controle` Q7, demande de
+  justifier l'équation d'un cercle donné ; le défi Q1 demande de trouver le cercle.
+- **Paire boss Q3 et défi Q4 (0,60)** : admise. Boss Q3 factorise un coefficient dans un module et lit un cercle ; défi Q4 annule une partie imaginaire
+  et trouve une réunion axe et cercle. Seule la phrase du repère est commune. Même conclusion pour défi Q1 (développer z z̄).
+- **m3, z⁻ⁿ** : dans les bornes (manuel p.95, activité 5). **Retouché** : l'hypothèse manquait ; « Pour z non nul et n entier naturel, on note… ».
+- **m1** : figure 3 rendue, « v⃗ » et « O » séparés ; les trois autres inchangées. **m2, m4, m5** : textes en place et justes. **m6** : étiquettes de
+  pratique Q3 échangées. **m7** : les deux étiquettes ajoutées.
+- **Gates, après retouches** : `content:check`, `content:figures:check` et `content:qa:strict` passent (0 erreur, aucune ligne sur le 17).
+  `content:tranche` : clé la plus longue 0 sur 14, 13 paires proches, toutes internes, dues surtout à la phrase du repère.
