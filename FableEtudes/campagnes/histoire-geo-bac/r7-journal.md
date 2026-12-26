@@ -121,3 +121,6 @@
 - G14 (p. 164-172 vues) : tous les tableaux et graphiques (docs 1-11, 14, 15), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues confirmées à l'image et recalculées : doc 14 (4,21 % sous l'UE, 1,73 % sous les États-Unis : colonnes très probablement inversées), doc 11 (parts incompatibles avec les valeurs).
 - G14 docs 12, 13 : idées résumées → texte intégral ; titre I-2-ج abrégé → complet (« في العالم »).
 - G14 Synthèse : le déficit commercial a trois causes (énergie, haute technologie, agriculture, p. 170), non la seule énergie ; « politologue » (qualité non imprimée) retiré. Anomalie 10 ajoutée (doc 9 : l'Amérique, non les États-Unis).
+- G15 (p. 173-183 vues) : traités et dates (doc 2), cartes des élargissements (p. 174) et de l'euro (p. 179) pays par pays, schémas (docs 5, 8), tableaux (docs 6, 9, 10, 13), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues (16 pays / « plus de la moitié » hors zone, refus de 2004, 336 / 343,8 milliards) confirmées.
+- G15 docs 1, 3, 7, 11, 12, 16, 17 : idées résumées → texte intégral.
+- G15 Synthèse : retard de la politique étrangère : cause première = primauté de l'économie (p. 183), oubliée → ajoutée ; anomalies 10 et 11 complétées.
