@@ -29,55 +29,54 @@
       "difficulty": 1
     },
     {
-      "prompt": "M, A, B, C sont quatre points de l'espace. Que vaut MB⃗ − MA⃗ + BC⃗ ?",
+      "prompt": "SABCD est une pyramide dont la base ABCD est un parallélogramme. Que vaut SA⃗ + SC⃗ − SB⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "MC⃗",
+          "text": "SB⃗ + SD⃗",
           "misconceptionTag": "math.vec.chasles-relais-incomplet"
         },
         {
           "id": "b",
-          "text": "CA⃗",
+          "text": "DS⃗",
           "misconceptionTag": "math.vec.chasles-sens-inverse"
         },
         {
           "id": "c",
-          "text": "BA⃗ + BC⃗",
-          "misconceptionTag": "math.vec.chasles-sens-inverse"
+          "text": "BD⃗"
         },
         {
           "id": "d",
-          "text": "AC⃗"
+          "text": "SD⃗"
         }
       ],
       "correctOption": "d",
-      "explanation": "MB⃗ − MA⃗ = AM⃗ + MB⃗ = AB⃗, puis AB⃗ + BC⃗ = AC⃗ ✓. MC⃗ oublie le terme −MA⃗ ; BA⃗ + BC⃗ lit la différence à l'envers.",
+      "explanation": "SA⃗ − SB⃗ = BA⃗ = CD⃗, puis SC⃗ + CD⃗ = SD⃗ ✓. SB⃗ + SD⃗ oublie −SB⃗ ; BD⃗ retranche SB⃗ deux fois.",
       "difficulty": 1
     },
     {
-      "prompt": "On sait que ‖u⃗‖ = 4. Que vaut ‖−3u⃗‖ ?",
+      "prompt": "On sait que ‖u⃗‖ = 3 et ‖αu⃗‖ = 12. Quelles sont les valeurs possibles du réel α ?",
       "options": [
         {
           "id": "a",
-          "text": "12"
+          "text": "−4 et 4"
         },
         {
           "id": "b",
-          "text": "−12",
+          "text": "4 seulement",
           "misconceptionTag": "math.vec.norme-signe-du-coefficient"
         },
         {
           "id": "c",
-          "text": "7"
+          "text": "−9 et 9"
         },
         {
           "id": "d",
-          "text": "1"
+          "text": "−36 et 36"
         }
       ],
       "correctOption": "a",
-      "explanation": "‖αu⃗‖ = |α| × ‖u⃗‖ = 3 × 4 = 12 ✓. Une norme n'est jamais négative ; 7 ajoute 3 et 4, et 1 les ajoute avec le signe.",
+      "explanation": "|α| × 3 = 12, donc |α| = 4 : α = 4 ou α = −4 ✓. 4 seulement oublie la valeur absolue ; 9 soustrait, 36 multiplie.",
       "difficulty": 1
     },
     {
@@ -94,7 +93,7 @@
         },
         {
           "id": "c",
-          "text": "Elles sont parallèles ou confondues"
+          "text": "Elles sont parallèles, peut-être confondues"
         },
         {
           "id": "d",
@@ -107,7 +106,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "u⃗ et v⃗ ne sont pas colinéaires et w⃗ = u⃗ + v⃗. Comment est la famille {u⃗, v⃗, w⃗} ?",
+      "prompt": "u⃗(1 ; 0 ; 2), v⃗(0 ; 1 ; 1) et w⃗(2 ; −1 ; 3). Comment est la famille {u⃗, v⃗, w⃗} ?",
       "options": [
         {
           "id": "a",
@@ -125,38 +124,37 @@
         },
         {
           "id": "d",
-          "text": "Libre, car w⃗ diffère de u⃗ et de v⃗"
+          "text": "Libre, car les trois vecteurs sont distincts"
         }
       ],
       "correctOption": "a",
-      "explanation": "w⃗ est une combinaison linéaire de u⃗ et v⃗ : la famille est liée. Comme u⃗ et v⃗ ne sont pas colinéaires, w⃗ n'est le multiple d'aucun des deux ✓.",
+      "explanation": "w⃗ = 2u⃗ − v⃗ : la famille est liée. Aucun des trois n'est le multiple d'un autre ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère, A(2 ; −1 ; 3) et B(−4 ; 5 ; 1). Quelles sont les composantes de AB⃗ ?",
+      "prompt": "Dans un repère, AB⃗(−2 ; 5 ; 3) et B(4 ; 1 ; −1). Quelles sont les coordonnées de A ?",
       "options": [
         {
           "id": "a",
-          "text": "(6 ; −6 ; 2)",
+          "text": "(2 ; 6 ; 2)",
           "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
         },
         {
           "id": "b",
-          "text": "(−2 ; 4 ; 4)",
-          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+          "text": "(−6 ; 4 ; 4)"
         },
         {
           "id": "c",
-          "text": "(−3 ; 3 ; −1)"
+          "text": "(1 ; 3 ; 1)"
         },
         {
           "id": "d",
-          "text": "(−6 ; 6 ; −2)"
+          "text": "(6 ; −4 ; −4)"
         }
       ],
       "correctOption": "d",
-      "explanation": "AB⃗ = B − A : (−4 − 2 ; 5 − (−1) ; 1 − 3) = (−6 ; 6 ; −2) ✓. (6 ; −6 ; 2) est BA⃗, (−2 ; 4 ; 4) additionne, (−3 ; 3 ; −1) prend la moitié.",
-      "difficulty": 1
+      "explanation": "A = B − AB⃗ : (4 + 2 ; 1 − 5 ; −1 − 3) = (6 ; −4 ; −4) ✓. (2 ; 6 ; 2) ajoute AB⃗ à B, (−6 ; 4 ; 4) est l'opposé, (1 ; 3 ; 1) prend une demi-somme.",
+      "difficulty": 2
     },
     {
       "prompt": "Dans une base ℬ, u⃗(1 ; 2 ; 0), v⃗(0 ; 1 ; 3) et w⃗(2 ; 0 ; 1). Que vaut det_ℬ(u⃗, v⃗, w⃗) ?",

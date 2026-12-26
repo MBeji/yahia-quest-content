@@ -388,5 +388,5 @@ On multiplie par cos(π/3) + i sin(π/3) = 1/2 + i√3/2 : l'affixe est 1 + i√
 :::
 
 ::: retenir
-Pour z et z′ non nuls : produit, modules multipliés, arguments ajoutés ; quotient : modules divisés, arguments soustraits ; wz avec |w| = 1 tourne autour de O.
+Pour z et z′ non nuls, produit : modules multipliés, arguments ajoutés ; quotient : modules divisés, arguments soustraits ; wz avec |w| = 1 tourne autour de O.
 :::

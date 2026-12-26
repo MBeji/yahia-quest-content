@@ -132,7 +132,7 @@ Quel déplacement unique résume les trois ?
 <circle cx="34.0" cy="102.4" r="3.2" fill="#0f172a"/>
 <text x="23.0" y="103.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">E</text>
 <circle cx="196.0" cy="102.4" r="3.2" fill="#0f172a"/>
-<text x="187.0" y="95.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text>
+<text x="208" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text>
 <circle cx="262.2" cy="46.9" r="3.2" fill="#0f172a"/>
 <text x="274.2" y="43.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">G</text>
 <circle cx="100.2" cy="46.9" r="3.2" fill="#0f172a"/>
@@ -177,6 +177,8 @@ Soit u⃗ = OA⃗ un vecteur non nul et α un réel. **αu⃗** est le vecteur O
 Ainsi, pour A ≠ B : AM⃗ = αAB⃗ équivaut à dire que M est sur (AB), avec l'abscisse α dans le repère (A, B).
 :::
 
+Le point cherché vérifie AM⃗ = −3AB⃗.
+
 ::: propriete
 Pour tous vecteurs u⃗, v⃗ et tous réels α, β :
 - (α + β)u⃗ = αu⃗ + βu⃗ ; α(βu⃗) = (αβ)u⃗ ; α(u⃗ + v⃗) = αu⃗ + αv⃗ ;
@@ -185,10 +187,12 @@ Pour tous vecteurs u⃗, v⃗ et tous réels α, β :
 - ‖αu⃗‖ = |α| × ‖u⃗‖.
 :::
 
+La dernière règle vient de la définition : α est l'abscisse de M, donc OM = |α| × OA.
+
 **Centre de gravité.** Soit ABC un triangle, J le milieu de [BC] et G son centre de gravité. Alors AG⃗ = (2/3)AJ⃗, GA⃗ + GB⃗ + GC⃗ = 0⃗, et pour tout point M de l'espace MA⃗ + MB⃗ + MC⃗ = 3MG⃗.
 
 ::: figure G est aux deux tiers de la médiane [BI] du triangle BCD ; en orange, le vecteur AG⃗
-<svg viewBox="0 0 300 245">
+<svg viewBox="0 -8 300 253">
 <title>Tétraèdre ABCD : I milieu de CD, G centre de gravité du triangle BCD</title>
 <line x1="141.4" y1="16.9" x2="36.0" y2="175.0" stroke="#0f172a" stroke-width="1.7"/>
 <line x1="141.4" y1="16.9" x2="127.3" y2="212.9" stroke="#0f172a" stroke-width="1.7"/>
@@ -401,7 +405,7 @@ Oui : EG⃗ = AC⃗ = AB⃗ + AD⃗.
 :::
 
 ::: retenir
-u⃗, v⃗ non colinéaires : M ∈ 𝒫(A, u⃗, v⃗) ⇔ AM⃗ = xu⃗ + yv⃗. Quatre points O, A, B, C coplanaires ⇔ {OA⃗, OB⃗, OC⃗} liée.
+u⃗, v⃗ non colinéaires : M ∈ 𝒫(A, u⃗, v⃗) ⇔ il existe x, y tels que AM⃗ = xu⃗ + yv⃗. Quatre points O, A, B, C coplanaires ⇔ {OA⃗, OB⃗, OC⃗} liée.
 :::
 
 ## 🪟 Parallélisme avec un plan
@@ -418,7 +422,7 @@ Soit u⃗ et v⃗ non colinéaires, u′⃗ et v′⃗ non colinéaires. Les pla
 :::
 
 ::: figure En orange, PQ⃗ ; en bleu, les deux directions BC⃗ et AD⃗ qui suffisent à l'écrire
-<svg viewBox="0 0 300 245">
+<svg viewBox="0 -8 300 253">
 <title>Tétraèdre ABCD : P sur AB au quart à partir de A, Q sur DC au quart à partir de D</title>
 <line x1="141.4" y1="16.9" x2="36.0" y2="175.0" stroke="#0f172a" stroke-width="1.7"/>
 <line x1="141.4" y1="16.9" x2="127.3" y2="212.9" stroke="#0f172a" stroke-width="1.7"/>
@@ -454,6 +458,12 @@ Dans le tétraèdre ABCD, AP⃗ = (1/4)AB⃗ et DQ⃗ = (1/4)DC⃗. Soit R un po
 1. Par Chasles, PQ⃗ = PA⃗ + AD⃗ + DQ⃗ = −(1/4)AB⃗ + AD⃗ + (1/4)DC⃗.
 2. DC⃗ = AC⃗ − AD⃗, donc PQ⃗ = (1/4)(AC⃗ − AB⃗) + (3/4)AD⃗ = (1/4)BC⃗ + (3/4)AD⃗.
 3. (BC) et (AD) ne sont pas parallèles : les deux vecteurs dirigent un plan. PQ⃗ en est une combinaison, donc (PQ) est parallèle à 𝒫(R, BC⃗, AD⃗).
+
+:::
+
+::: exemple Deux plans
+
+Dans le tétraèdre ABCD, AI⃗ = (1/3)AB⃗, AJ⃗ = (1/3)AC⃗ et AK⃗ = (1/3)AD⃗. Alors IJ⃗ = (1/3)BC⃗ et IK⃗ = (1/3)BD⃗ : les familles {BC⃗, BD⃗, IJ⃗} et {BC⃗, BD⃗, IK⃗} sont liées, donc (IJK) est parallèle à (BCD).
 
 :::
 
@@ -581,7 +591,7 @@ On le développe selon la première colonne : a(b′c″ − c′b″) − b(a�
 :::
 
 ::: propriete
-Trois vecteurs forment une base si, et seulement si, leur déterminant dans une base quelconque est différent de 0.
+On admet que trois vecteurs forment une base si, et seulement si, leur déterminant dans une base quelconque est différent de 0.
 :::
 
 On en déduit : det = 0 équivaut à « famille liée ». Cela teste quatre points coplanaires (avec AB⃗, AC⃗, AD⃗) et le parallélisme d'une droite et d'un plan (avec leurs directeurs).
