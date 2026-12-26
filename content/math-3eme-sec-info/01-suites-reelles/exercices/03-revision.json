@@ -1,0 +1,166 @@
+{
+  "title": "📚 Révision ⭐⭐ : L'atelier du programmeur",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Parmi ces suites, lesquelles ont pour limite 0 ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (2/3)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (−0,9)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 5 × (−1)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (√5/3)ⁿ"
+        },
+        {
+          "id": "e",
+          "text": "uₙ = (−√2)ⁿ"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "On a une limite nulle quand −1 < q < 1 : q = 2/3, q = −0,9 et q = √5/3 ≈ 0,75. Pour q = −1 et q = −√2 ≈ −1,41, on a q ≤ −1 : pas de limite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une feuille de tableur calcule la suite u₀ = 2 et uₙ = (3/8)uₙ₋₁ − 1/2. La cellule B2 contient u₀ ; la cellule B3 doit contenir u₁, et l'on recopie B3 vers le bas.\nQuelle formule faut-il saisir en B3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "=3/8*B3-1/2"
+        },
+        {
+          "id": "b",
+          "text": "=3/8*A2-1/2"
+        },
+        {
+          "id": "c",
+          "text": "=3/8*B1-1/2"
+        },
+        {
+          "id": "d",
+          "text": "=3/8*B2-1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque terme se calcule à partir de celui de la ligne du dessus : la formule =3/8*B2-1/2 désigne B2, soit u₀, et la recopie fait glisser la référence (8 reste 8, 1 reste 1). B3 se désignerait elle-même ; A2 ne contient pas le terme précédent ; B1 est au-dessus de u₀.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un programme exécute les instructions suivantes.\nu ← 3 ; S ← 0\nPour i de 1 à 4 :\n  u ← 3u − 4\n  S ← S + u\nAfficher S\nQuelle valeur est affichée ?",
+      "answerKey": {
+        "value": 128
+      },
+      "explanation": "Les valeurs successives de u sont 5, 11, 29 et 83. S = 5 + 11 + 29 + 83 = 128.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "u₀ = 3 et uₙ₊₁ = 0,8uₙ + 2. Range les étapes qui donnent la limite de (uₙ).",
+      "options": [
+        {
+          "id": "c",
+          "text": "On écrit vₙ = −7 × 0,8ⁿ"
+        },
+        {
+          "id": "e",
+          "text": "On conclut : lim uₙ = 10"
+        },
+        {
+          "id": "a",
+          "text": "On résout α = 0,8α + 2 et on trouve α = 10"
+        },
+        {
+          "id": "d",
+          "text": "On écrit uₙ = 10 − 7 × 0,8ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "On pose vₙ = uₙ − 10 et on montre que vₙ₊₁ = 0,8vₙ"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "Il faut d'abord α, puis la suite auxiliaire géométrique, sa formule avec v₀ = 3 − 10 = −7, le retour à uₙ = vₙ + 10, enfin la limite, car 0,8ⁿ tend vers 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La population d'un village diminue de 8 % chaque année. (Pₙ) désigne la population après n années ; elle est géométrique.\nQuelle est sa raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,92"
+        },
+        {
+          "id": "b",
+          "text": "0,08",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "c",
+          "text": "1,08",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "d",
+          "text": "−0,08",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Perdre 8 %, c'est garder 100 % − 8 % = 92 % : Pₙ₊₁ = 0,92 Pₙ. 0,08 ne donne que la part perdue ; 1,08 correspond à une hausse de 8 % ; −0,08 rendrait les populations négatives une année sur deux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On place 8000 dinars à intérêt composé au taux annuel de 5 %.\nAu bout de combien d'années entières le capital dépasse-t-il 12 000 dinars pour la première fois ? (Utilise la calculatrice.)",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "cₙ = 8000 × 1,05ⁿ et il faut 1,05ⁿ > 1,5. On a 1,05⁸ ≈ 1,4775 (cela ne suffit pas) et 1,05⁹ ≈ 1,5513 : il faut 9 ans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre d = 4,181818… a une période égale à 18. On l'écrit 4 + 18/100 + 18/10⁴ + …, somme d'une suite géométrique.\nQuelle fraction est égale à d ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "209/50"
+        },
+        {
+          "id": "b",
+          "text": "46/11"
+        },
+        {
+          "id": "c",
+          "text": "418/99",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "418/999"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La partie périodique est la limite de la somme de premier terme 0,18 et de raison 0,01 : 0,18/0,99 = 2/11. Donc d = 4 + 2/11 = 46/11. 209/50 = 4,18 arrête la somme au premier terme ; 418/99 et 418/999 changent le dénominateur de la période.",
+      "difficulty": 2
+    }
+  ]
+}

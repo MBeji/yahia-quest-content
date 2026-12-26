@@ -1,0 +1,134 @@
+{
+  "title": "Test de compréhension ⭐ : Les suites réelles",
+  "questions": [
+    {
+      "prompt": "On pose, pour tout n ∈ IN :\nuₙ = 10/(n + 1)\nQuel point appartient à la représentation graphique de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(1,5 ; 4)"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "(4 ; 10)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u₄ = 10/5 = 2, donc le point M₄ a pour coordonnées (4 ; 2). (2 ; 4) inverse le rang et le terme. (1,5 ; 4) vérifie la formule, mais 1,5 n'est pas un rang : les points ne se relient pas. (4 ; 10) oublie de diviser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une suite arithmétique de raison 3 vérifie u₄ = 7.\nQue vaut u₁₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "37",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "c",
+          "text": "22",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "d",
+          "text": "34"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De u₄ à u₁₀ il y a 10 − 4 = 6 pas : u₁₀ = 7 + 6 × 3 = 25. 37 ajoute 10 fois la raison comme si l'on partait du rang 0 ; 22 ne compte que 5 pas ; 34 en compte 9.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces suites a pour limite 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 1,2ⁿ",
+          "misconceptionTag": "math.suite.limite-q-puissance-n"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (−1,2)ⁿ",
+          "misconceptionTag": "math.suite.limite-q-puissance-n"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (−1)ⁿ",
+          "misconceptionTag": "math.suite.limite-q-puissance-n"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 0,7ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "qⁿ tend vers 0 seulement si −1 < q < 1, ce qui est le cas de q = 0,7. 1,2ⁿ tend vers +∞ (q > 1) ; (−1,2)ⁿ et (−1)ⁿ n'ont pas de limite (q ≤ −1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "(uₙ) est géométrique avec u₀ = 5 et q = 2.\nQuelle expression est égale à la somme suivante ?\nu₀ + u₁ + … + u₇",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 × (1 − 2⁷)/(1 − 2)",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "b",
+          "text": "5 × (1 − 2⁸)/(1 − 2)"
+        },
+        {
+          "id": "c",
+          "text": "5 × (1 − 2⁸)/(1 + 2)"
+        },
+        {
+          "id": "d",
+          "text": "(1 − 2⁸)/(1 − 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La somme de u₀ à u₇ compte 7 − 0 + 1 = 8 termes : u₀ (1 − q⁸)/(1 − q). L'exposant 7 oublie un terme, le dénominateur 1 + 2 change de signe la raison, et la dernière écriture oublie le premier terme 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour étudier la suite suivante, quelle suite auxiliaire est géométrique ?\nuₙ₊₁ = −0,5uₙ + 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = uₙ − 4"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = uₙ + 4",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = uₙ − 6",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = uₙ − 12",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On résout α = −0,5α + 6, soit 1,5α = 6 et α = 4, puis vₙ = uₙ − α. uₙ + 4 se trompe de signe ; uₙ − 6 prend b pour α ; uₙ − 12 divise 6 par 0,5 au lieu de 1,5.",
+      "difficulty": 2
+    }
+  ]
+}
