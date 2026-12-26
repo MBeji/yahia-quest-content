@@ -1,0 +1,170 @@
+{
+  "title": "⭐⭐ Révision : Vrai partout ?",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "(uₙ) converge vers −2. Laquelle de ces affirmations est forcément vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ < −2 à partir d'un certain rang"
+        },
+        {
+          "id": "b",
+          "text": "uₙ < 0 à partir d'un certain rang"
+        },
+        {
+          "id": "c",
+          "text": "uₙ < 0 pour tout entier naturel n"
+        },
+        {
+          "id": "d",
+          "text": "uₙ ≠ −2 pour tout entier naturel n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec ε = 2, il existe N tel que −4 < uₙ < 0 pour n ≥ N. Les premiers termes peuvent être positifs, et les termes peuvent dépasser −2 ou l'égaler.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations vraies pour toute suite réelle (uₙ).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si uₙ tend vers +∞, alors uₙ > 0 à partir d'un certain rang"
+        },
+        {
+          "id": "b",
+          "text": "Si uₙ > 0 pour tout n et converge, alors sa limite n'est pas nulle"
+        },
+        {
+          "id": "c",
+          "text": "Si uₙ ≠ 0 pour tout n et converge, alors (1/uₙ) converge"
+        },
+        {
+          "id": "d",
+          "text": "Si |uₙ| converge vers 0, alors uₙ converge vers 0"
+        },
+        {
+          "id": "e",
+          "text": "Si uₙ n'est pas convergente, alors elle tend vers +∞ ou vers −∞"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Si uₙ tend vers +∞, la définition avec A = 1 donne uₙ > 1 à partir d'un rang. Si |uₙ| tend vers 0, la conséquence avec L = 0 donne uₙ → 0. 1/(n + 1) est strictement positive et tend vers 0, et son inverse n + 1 ne converge pas. (−1)ⁿ ne converge pas et n'a pas de limite infinie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "aₙ = 0,4545…45, où le bloc « 45 » est écrit n fois après la virgule. La limite de (aₙ) est p/11. Que vaut p ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "aₙ = 45 × (0,01 + 0,01² + … + 0,01ⁿ). La somme tend vers 0,01/0,99 = 1/99, donc aₙ tend vers 45/99 = 5/11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "(uₙ) converge vers −3 et (vₙ) tend vers +∞, avec vₙ > 0. Que vaut la limite de (uₙ vₙ + 1/vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le produit a une limite infinie, de signe négatif : −∞. L'inverse 1/vₙ tend vers 0. La somme tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque suite (n ≥ 1) à la description exacte.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "uₙ = (−1)ⁿ/n²"
+        },
+        {
+          "id": "l2",
+          "text": "uₙ = 3 + (−1)ⁿ"
+        },
+        {
+          "id": "l3",
+          "text": "uₙ = n sin(nπ/2)"
+        },
+        {
+          "id": "l4",
+          "text": "uₙ = n + (−1)ⁿ"
+        },
+        {
+          "id": "r4",
+          "text": "tend vers +∞"
+        },
+        {
+          "id": "r3",
+          "text": "ni bornée, ni de limite infinie"
+        },
+        {
+          "id": "r1",
+          "text": "converge vers 0"
+        },
+        {
+          "id": "r2",
+          "text": "bornée, sans limite"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "|(−1)ⁿ/n²| = 1/n² tend vers 0. 3 + (−1)ⁿ vaut 2 ou 4. n sin(nπ/2) vaut 0 si n est pair, et n ou −n si n est impair. n + (−1)ⁿ ≥ n − 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une balle est lâchée de 9 m. Après chaque choc, elle remonte aux 2/3 de la hauteur précédente. La distance totale parcourue, montées et descentes, au fil des rebonds a une limite. Quelle est cette limite, en mètres ?",
+      "answerKey": {
+        "value": 45
+      },
+      "explanation": "Il y a une descente de 9 m, puis pour chaque rebond une montée et une descente : 6 m, 4 m, … La somme 6 + 4 + … tend vers 6/(1 − 2/3) = 18. La limite est 9 + 2 × 18 = 45 m.",
+      "difficulty": 3
+    }
+  ]
+}

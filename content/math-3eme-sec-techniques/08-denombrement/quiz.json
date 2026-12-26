@@ -1,0 +1,124 @@
+{
+  "title": "Compréhension ⭐ : L'inventaire des choix",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un catalogue annonce 60 versions d'un ventilateur : chaque version associe un diamètre, une des 4 couleurs et une des 3 vitesses maximales, toutes les associations étant proposées. Combien y a-t-il de diamètres ? Saisir un nombre.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les choix se multiplient : d × 4 × 3 = 60, d étant le nombre de diamètres. On obtient d = 60/12 = 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi 8 moteurs distincts, dans quelle situation le nombre de résultats est-il C₈³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Désigner le premier, le deuxième et le troisième au banc d'essai",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Prélever en une fois 3 moteurs à contrôler"
+        },
+        {
+          "id": "c",
+          "text": "Noter, à trois reprises, un moteur choisi parmi les 8",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Affecter 3 moteurs à trois ateliers différents, un par atelier",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un prélèvement en une fois est une partie de 3 éléments : l'ordre ne compte pas. Un podium ou trois ateliers différents distinguent l'ordre (A₈³) ; trois choix avec reprise possible en donnent 8³.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pièce passe une fois sur chacune des 5 machines A, B, C, D, E. Elle doit commencer par A ; l'ordre des autres est libre. Combien de parcours sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "120"
+        },
+        {
+          "id": "c",
+          "text": "256",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A est fixée en tête : il reste à ordonner les 4 autres machines, soit 4! = 24. Le nombre 120 oublie la contrainte et 256 = 4⁴ autorise de repasser sur une machine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un cadenas a 4 roues, portant chacune les 10 chiffres. On lui ajoute une cinquième roue identique. Par combien le nombre de codes possibles est-il multiplié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "10⁵",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un code associe un chiffre à chaque roue : 10⁴ codes avec 4 roues, 10⁵ avec 5 roues. Le rapport 10⁵/10⁴ vaut 10 : à chaque ancien code, la nouvelle roue ajoute 10 suites possibles. Le nombre 5/4 est le rapport des nombres de roues, pas celui des nombres de codes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On sait que C₁₁⁴ = 330 et C₁₁⁵ = 462. Que vaut C₁₂⁵ ? Saisir un nombre.",
+      "answerKey": {
+        "value": 792
+      },
+      "explanation": "Relation de Pascal : C₁₂⁵ = C₁₁⁴ + C₁₁⁵ = 330 + 462 = 792.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le développement de (a + b)⁶, quel terme porte le plus grand coefficient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a⁵b"
+        },
+        {
+          "id": "b",
+          "text": "a⁴b²"
+        },
+        {
+          "id": "c",
+          "text": "a³b³"
+        },
+        {
+          "id": "d",
+          "text": "a⁶"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne 6 du triangle est 1, 6, 15, 20, 15, 6, 1. Le plus grand nombre, 20 = C₆³, est au milieu : il porte sur a³b³.",
+      "difficulty": 2
+    }
+  ]
+}

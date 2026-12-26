@@ -1,0 +1,148 @@
+{
+  "title": "Test de compréhension ⭐ : Les nombres premiers",
+  "questions": [
+    {
+      "prompt": "Quel est l'ensemble des nombres premiers inférieurs à 12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{1, 2, 3, 5, 7, 11}",
+          "misconceptionTag": "math.arith.un-compte-comme-premier"
+        },
+        {
+          "id": "b",
+          "text": "{3, 5, 7, 9, 11}"
+        },
+        {
+          "id": "c",
+          "text": "{2, 3, 5, 7, 11}"
+        },
+        {
+          "id": "d",
+          "text": "{2, 3, 5, 7, 9, 11}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un nombre premier a exactement deux diviseurs. L'entier 1 n'en a qu'un, et 9 en a trois : 1, 3 et 9. L'entier 2 est premier bien qu'il soit pair. La liste est {2, 3, 5, 7, 11}.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel est le plus petit diviseur de 319 distinct de 1 ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "Les nombres 2, 3, 5 et 7 ne divisent pas 319. En revanche 319 = 11 × 29. Le plus petit diviseur distinct de 1 est donc 11, qui est premier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On applique le critère de la racine carrée à l'entier 211. Quels sont exactement les nombres premiers à essayer comme diviseurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2, 3, 5, 7, 11 et 13"
+        },
+        {
+          "id": "b",
+          "text": "2, 3, 5 et 7",
+          "misconceptionTag": "math.arith.primalite-test-arrete-trop-tot"
+        },
+        {
+          "id": "c",
+          "text": "3, 5, 7, 9, 11 et 13"
+        },
+        {
+          "id": "d",
+          "text": "2, 3, 5, 7, 11, 13, 17 et 19"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "14² = 196 ≤ 211 < 225 = 15². On essaie donc les nombres premiers inférieurs ou égaux à 14 : 2, 3, 5, 7, 11 et 13.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit p₁, p₂, …, pₖ des nombres premiers et N = p₁ × p₂ × … × pₖ + 1. Quelle affirmation est vraie dans tous les cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N est lui-même un nombre premier",
+          "misconceptionTag": "math.arith.produit-premiers-plus-un-premier"
+        },
+        {
+          "id": "b",
+          "text": "N a un diviseur premier parmi ceux de la liste"
+        },
+        {
+          "id": "c",
+          "text": "N est un nombre composé impair"
+        },
+        {
+          "id": "d",
+          "text": "N a un diviseur premier hors de la liste"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "N ≥ 2 a un diviseur premier. Aucun pᵢ ne le divise, car il diviserait alors 1 : ce diviseur est hors de la liste. N peut être premier (2 + 1 = 3) ou composé (30 031 = 59 × 509).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les quatre entiers suivants sont donnés par leur décomposition en facteurs premiers. Lequel est un carré parfait ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2⁹ × 5² × 7²"
+        },
+        {
+          "id": "b",
+          "text": "3² × 5⁴ × 11²"
+        },
+        {
+          "id": "c",
+          "text": "2⁴ × 3³ × 11²"
+        },
+        {
+          "id": "d",
+          "text": "3⁵ × 5⁵ × 7²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut que tous les exposants soient pairs. C'est le cas de 3² × 5⁴ × 11², carré de 3 × 5² × 11. L'exposant 9 est un carré, mais il est impair.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tout nombre impair supérieur à 2 est premier"
+        },
+        {
+          "id": "b",
+          "text": "Le produit de deux nombres premiers est composé"
+        },
+        {
+          "id": "c",
+          "text": "La somme de deux nombres premiers est toujours composée"
+        },
+        {
+          "id": "d",
+          "text": "Deux nombres premiers distincts sont premiers entre eux"
+        },
+        {
+          "id": "e",
+          "text": "La somme de trois entiers non nuls consécutifs est composée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le produit pq a au moins le diviseur p, distinct de 1 et de pq. Deux premiers distincts n'ont que 1 comme diviseur commun. La somme (n − 1) + n + (n + 1) = 3n, avec n ≥ 2, est composée. Contre-exemples : 9 est impair et composé ; 2 + 3 = 5 est premier.",
+      "difficulty": 2
+    }
+  ]
+}

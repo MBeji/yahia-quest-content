@@ -1,0 +1,102 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'architecte des résistances",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un fil de résistance 20 Ω est coupé en deux moitiés, qu'on accole côte à côte comme un seul conducteur. Quelle est sa résistance, en Ω ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "Ω"
+      },
+      "explanation": "La longueur est divisée par 2 et la section doublée : R est multipliée par 1/2 × 1/2 = 1/4, soit 20 / 4 = 5 Ω ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux fils de nichrome : A a une longueur de 2,0 m et un diamètre de 0,50 mm ; B a une longueur de 3,0 m et un diamètre de 0,25 mm. Calcule le rapport R(B) / R(A).",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Longueur : 3,0 / 2,0 = 1,5. Section : (0,50 / 0,25)² = 4, donc S(B) est 4 fois plus petite. R(B) / R(A) = 1,5 × 4 = 6 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut une résistance de 40 Ω avec un fil de nichrome (ρ = 110 × 10⁻⁸ Ω·m) de section 0,22 mm². Quelle longueur faut-il, en m ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "m"
+      },
+      "explanation": "De R = ρ × ℓ / S vient ℓ = R × S / ρ = 40 × 0,22 × 10⁻⁶ / (110 × 10⁻⁸) = 8 m ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bobine de cuivre mesure 39 Ω à 0 °C. ρ du cuivre vaut 1,56 × 10⁻⁸ Ω·m à 0 °C et 2,24 × 10⁻⁸ Ω·m à 100 °C. Quelle est sa résistance à 100 °C, en Ω (dimensions supposées inchangées) ?",
+      "answerKey": {
+        "value": 56,
+        "unit": "Ω"
+      },
+      "explanation": "R est proportionnelle à ρ à dimensions fixées : R = 39 × 2,24 / 1,56 = 56 Ω ✓. La résistance du métal augmente avec la température.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fil 1 : cuivre, longueur ℓ, section S. Fil 2 : aluminium, longueur ℓ, section 2S. Fil 3 : cuivre, longueur 2ℓ, section S. (ρ : cuivre 1,72 ; aluminium 2,83, en 10⁻⁸ Ω·m.) Range les résistances de la plus petite à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fil 1, fil 2, fil 3",
+          "misconceptionTag": "phys.res.section-effet-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Fil 2, fil 1, fil 3"
+        },
+        {
+          "id": "c",
+          "text": "Fil 3, fil 1, fil 2",
+          "misconceptionTag": "phys.res.longueur-effet-inverse"
+        },
+        {
+          "id": "d",
+          "text": "Fil 1, fil 3, fil 2",
+          "misconceptionTag": "phys.res.section-effet-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En prenant ℓ/S pour unité : fil 1, 1,72 ; fil 2, 2,83 / 2 ≈ 1,42 ; fil 3, 2 × 1,72 = 3,44. Ordre : fil 2, fil 1, fil 3 ✓. La section doublée compense la résistivité de l'aluminium.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Hors circuit, à froid, le filament d'une lampe à incandescence mesure 48 Ω. À sa température de fonctionnement, vers 2 500 °C, quelle valeur est plausible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 4,8 Ω",
+          "misconceptionTag": "phys.res.temperature-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Environ 48 Ω",
+          "misconceptionTag": "phys.res.temperature-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "Environ 530 Ω"
+        },
+        {
+          "id": "d",
+          "text": "Environ 48 000 Ω"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le filament est un métal : sa résistance à chaud est 10 à 12 fois sa valeur à froid, soit entre 480 Ω et 576 Ω ; environ 530 Ω ✓. Diviser par 10 inverse le sens de variation.",
+      "difficulty": 3
+    }
+  ]
+}

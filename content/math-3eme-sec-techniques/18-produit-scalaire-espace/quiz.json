@@ -1,0 +1,162 @@
+{
+  "title": "Compréhension ⭐ : Le produit scalaire dans l'espace",
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé, P est le plan d'équation x + 3y − z + 2 = 0 et n⃗(1, 3, −1). A et B sont deux points quelconques de P. Que vaut n⃗.AB⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−2"
+        },
+        {
+          "id": "c",
+          "text": "11",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "√11",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n⃗ est normal à P, donc orthogonal au vecteur AB⃗ de P : n⃗.AB⃗ = 0. La valeur 11 est n⃗², obtenue si l'on croit AB⃗ égal à n⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "SABCD est une pyramide dont la base ABCD est un carré et dont les huit arêtes mesurent 10. Que vaut SA⃗.SC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50",
+          "misconceptionTag": "math.geo.segment-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "100",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "d",
+          "text": "−50"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AC = 10√2 est une diagonale du carré, et SA² + SC² = 200 = AC² : le triangle SAC est rectangle en S, donc SA⃗.SC⃗ = 0. La valeur 50 est celle de SA⃗.SB⃗, car SAB est équilatéral.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗, v⃗ et w⃗ sont deux à deux orthogonaux, de normes respectives 2, 3 et 6. Que vaut ‖u⃗ − v⃗ + w⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "c",
+          "text": "√31",
+          "misconceptionTag": "math.alg.carre-difference-signes"
+        },
+        {
+          "id": "d",
+          "text": "11",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les doubles produits sont nuls, donc (u⃗ − v⃗ + w⃗)² = 4 + 9 + 36 = 49 et la norme vaut 7. Le signe moins disparaît dans le carré de −v⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les plans P et Q sont perpendiculaires, et la droite D est perpendiculaire à P. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D est perpendiculaire à Q",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "b",
+          "text": "D est contenue dans Q",
+          "misconceptionTag": "math.esp.parallele-au-plan-cru-inclus"
+        },
+        {
+          "id": "c",
+          "text": "D est parallèle à la droite P ∩ Q"
+        },
+        {
+          "id": "d",
+          "text": "D est parallèle à Q"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un vecteur directeur u⃗ de D est normal à P. Comme P ⊥ Q, u⃗ est orthogonal à un vecteur normal à Q, donc D // Q : D peut être contenue dans Q ou strictement parallèle à Q. Elle est orthogonale à la droite P ∩ Q, qui est dans P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(3, −2, 5) et B(1, 1, z). Pour quelles valeurs de z a-t-on AB = 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 11 seulement",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "z = −31 ou z = 41",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "z = −1 ou z = 11"
+        },
+        {
+          "id": "d",
+          "text": "z = −2 ou z = 12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB² = 4 + 9 + (z − 5)² = 49, donc (z − 5)² = 36 : z − 5 = 6 ou z − 5 = −6, soit z = 11 ou z = −1. Les écarts d'abscisse et d'ordonnée comptent aussi dans la distance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, les plans P : 2x − y + 2z − 3 = 0 et Q : 2x − y + 2z − 15 = 0 sont parallèles. A est un point de P. Que vaut d(A, Q) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "4/3",
+          "misconceptionTag": "math.esp.distance-plan-denominateur-sans-racine"
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme A est dans P, 2x_A − y_A + 2z_A = 3. Donc d(A, Q) = |3 − 15|/√(4 + 1 + 4) = 12/3 = 4, quel que soit le point A choisi dans P.",
+      "difficulty": 2
+    }
+  ]
+}

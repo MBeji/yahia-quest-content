@@ -1,0 +1,167 @@
+{
+  "title": "⭐⭐ Révision : Ordre, répétition, choix",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une anagramme est un mot, avec ou sans sens, formé de toutes les lettres d'un mot donné. Combien d'anagrammes du mot TUNISIE commencent par la lettre T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "720",
+          "misconceptionTag": "math.prob.denombrement-lettres-identiques-distinguees"
+        },
+        {
+          "id": "b",
+          "text": "2520"
+        },
+        {
+          "id": "c",
+          "text": "120"
+        },
+        {
+          "id": "d",
+          "text": "360"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La lettre T est fixée. Il reste à ranger U, N, I, S, I, E, soit six lettres dont deux I identiques : 6!/2! = 720/2 = 360.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On écrit des mots de 4 lettres avec les lettres A, B, C, D, E, avec ou sans sens. L'ordre des lettres compte. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "625 mots, si une lettre peut être répétée"
+        },
+        {
+          "id": "b",
+          "text": "120 mots, si les 4 lettres sont distinctes"
+        },
+        {
+          "id": "c",
+          "text": "369 mots contiennent au moins un A, répétition permise"
+        },
+        {
+          "id": "d",
+          "text": "500 mots contiennent au moins un A, répétition permise"
+        },
+        {
+          "id": "e",
+          "text": "60 mots à lettres distinctes commencent par A"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Avec répétition : 5⁴ = 625. Sans répétition : A₅⁴ = 120. Sans aucun A : 4⁴ = 256, donc au moins un A : 625 − 256 = 369. Lettres distinctes commençant par A : A₄³ = 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un service compte 5 médecins et 8 infirmiers. On forme une équipe de 4 personnes, sans rôle particulier. Combien d'équipes comptent au moins deux médecins ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "550",
+          "misconceptionTag": "math.prob.denombrement-cas-compte-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "280",
+          "misconceptionTag": "math.prob.au-moins-et-exactement-confondus"
+        },
+        {
+          "id": "c",
+          "text": "365"
+        },
+        {
+          "id": "d",
+          "text": "350"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On sépare les cas : deux médecins C₅² × C₈² = 280, trois médecins C₅³ × C₈¹ = 80, quatre médecins C₅⁴ = 5. Total : 365.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces nombres du plus petit au plus grand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₇³"
+        },
+        {
+          "id": "b",
+          "text": "4!"
+        },
+        {
+          "id": "c",
+          "text": "3⁴"
+        },
+        {
+          "id": "d",
+          "text": "A₇²"
+        },
+        {
+          "id": "e",
+          "text": "2⁵"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "4! = 24, 2⁵ = 32, C₇³ = 35, A₇² = 42 et 3⁴ = 81.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cinq élèves reçoivent chacun un casier parmi 8 casiers numérotés. Deux élèves ne peuvent pas avoir le même casier. Combien d'attributions différentes sont possibles ?",
+      "answerKey": {
+        "value": 6720
+      },
+      "explanation": "Chaque attribution est une application injective des 5 élèves vers les 8 casiers : A₈⁵ = 8 × 7 × 6 × 5 × 4 = 6720.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le développement de (3x − 2)³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "27x³ + 54x² + 36x + 8"
+        },
+        {
+          "id": "b",
+          "text": "27x³ − 54x² + 36x − 8"
+        },
+        {
+          "id": "c",
+          "text": "3x³ − 18x² + 36x − 8",
+          "misconceptionTag": "math.prob.binome-puissance-du-terme-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "27x³ − 54x² + 36x + 8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les coefficients sont 1, 3, 3, 1. On élève 3x et −2 aux puissances voulues : 27x³ + 3 × 9x² × (−2) + 3 × 3x × 4 + (−8), soit 27x³ − 54x² + 36x − 8.",
+      "difficulty": 2
+    }
+  ]
+}

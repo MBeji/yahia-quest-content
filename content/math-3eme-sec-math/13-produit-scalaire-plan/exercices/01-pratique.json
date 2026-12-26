@@ -1,0 +1,163 @@
+{
+  "title": "⭐ Pratique : Longueurs, angles et projetés",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "ABCD est un carré de côté 5. Que vaut AB⃗.AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25√2",
+          "misconceptionTag": "math.vec.produit-scalaire-sans-cosinus"
+        },
+        {
+          "id": "b",
+          "text": "50"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le projeté orthogonal de C sur (AB) est B. Donc AB⃗.AC⃗ = AB⃗.AB⃗ = 25.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "‖u⃗‖ = 4, ‖v⃗‖ = 3√2 et l'angle géométrique entre u⃗ et v⃗ (ramenés à la même origine) mesure 3π/4. Calculer u⃗.v⃗.",
+      "answerKey": {
+        "value": -12
+      },
+      "explanation": "cos(3π/4) = −√2/2. Donc u⃗.v⃗ = 4 × 3√2 × (−√2/2) = −12.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur la figure, H est le projeté orthogonal de B sur la droite (OA). On donne OA = 6, OH = 2 et OB = 5. Que vaut OA⃗.OB⃗ ? <svg viewBox=\"0 0 260 165\"><title>Points O et A, et H projeté orthogonal de B sur la droite (OA), placé de l'autre côté de O par rapport à A</title><line x1=\"42.0\" y1=\"135.0\" x2=\"90.0\" y2=\"135.0\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"90.0\" y1=\"135.0\" x2=\"234.0\" y2=\"135.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"135.0\" x2=\"42.0\" y2=\"25.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"42.0\" y1=\"25.0\" x2=\"42.0\" y2=\"135.0\" stroke=\"#0f6e56\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"51.0,135.0 51.0,126.0 42.0,126.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"90.0\" cy=\"135.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"234.0\" cy=\"135.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"42.0\" cy=\"25.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"42.0\" cy=\"135.0\" r=\"3\" fill=\"#0f6e56\"/><text x=\"92.0\" y=\"153.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">O</text><text x=\"234.0\" y=\"153.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><text x=\"42.0\" y=\"153.0\" font-size=\"13\" fill=\"#0f6e56\" text-anchor=\"middle\">H</text><text x=\"30.0\" y=\"29.0\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"middle\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "math.vec.projete-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−12"
+        },
+        {
+          "id": "c",
+          "text": "−30"
+        },
+        {
+          "id": "d",
+          "text": "30",
+          "misconceptionTag": "math.vec.produit-scalaire-sans-cosinus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "OA⃗.OB⃗ = OA⃗.OH⃗. Les vecteurs OA⃗ et OH⃗ sont de sens contraires : le produit vaut −6 × 2 = −12.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On donne ‖u⃗‖ = 3, ‖v⃗‖ = 4 et u⃗.v⃗ = −2. Calculer ‖u⃗ − v⃗‖².",
+      "answerKey": {
+        "value": 29
+      },
+      "explanation": "‖u⃗ − v⃗‖² = ‖u⃗‖² + ‖v⃗‖² − 2 u⃗.v⃗ = 9 + 16 + 4 = 29.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée, on donne u⃗(3, −2). Lequel de ces vecteurs est orthogonal à u⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−3, 2)"
+        },
+        {
+          "id": "b",
+          "text": "(2, −3)"
+        },
+        {
+          "id": "c",
+          "text": "(4, 6)"
+        },
+        {
+          "id": "d",
+          "text": "(3, 2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule xx' + yy'. Pour (4, 6) : 12 − 12 = 0. (−3, 2) donne −13, (2, −3) donne 12 et (3, 2) donne 5.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "u⃗ et v⃗ ont pour normes 2 et 6. Associe à chaque mesure de l'angle entre u⃗ et v⃗ (même origine) la valeur de u⃗.v⃗.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "θ = 0"
+        },
+        {
+          "id": "l2",
+          "text": "θ = π/3"
+        },
+        {
+          "id": "l3",
+          "text": "θ = π/2"
+        },
+        {
+          "id": "l4",
+          "text": "θ = 2π/3"
+        },
+        {
+          "id": "r4",
+          "text": "−6"
+        },
+        {
+          "id": "r2",
+          "text": "6"
+        },
+        {
+          "id": "r1",
+          "text": "12"
+        },
+        {
+          "id": "r3",
+          "text": "0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "u⃗.v⃗ = 2 × 6 × cos θ, avec cos 0 = 1, cos π/3 = 1/2, cos π/2 = 0 et cos 2π/3 = −1/2.",
+      "difficulty": 1
+    }
+  ]
+}

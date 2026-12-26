@@ -1,0 +1,106 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Rendements et montages piégés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un générateur (24 V ; 1,0 Ω) alimente seul un moteur (f.c.é.m. 18 V ; résistance interne 2,0 Ω). Quel pourcentage de la puissance totale E·I engendrée par le générateur le moteur transforme-t-il en puissance mécanique ?",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "I = (24 − 18) / (1,0 + 2,0) = 2,0 A. Le générateur engendre E·I = 48 W ; il perd 1,0 × 2,0² = 4 W, et le moteur perd 2,0 × 2,0² = 8 W par effet Joule. La puissance mécanique est donc 48 − 4 − 8 = 36 W, soit E′·I = 18 × 2,0. Le rapport vaut 36 / 48 = 75 %. Le rendement du seul générateur, 22 / 24 ≈ 92 %, oublie les pertes du moteur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile de f.é.m. 4,5 V débite 0,60 A avec un rendement de 80 %. Que vaut sa résistance interne, en ohm ?",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.05,
+        "unit": "Ω"
+      },
+      "explanation": "ρ = 1 − r·I / E, donc r·I = (1 − 0,80) × 4,5 = 0,90 V et r = 0,90 / 0,60 = 1,5 Ω.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des éléments identiques (1,5 V ; 0,40 Ω) sont montés en série. Combien en faut-il au minimum pour avoir au moins 12 V aux bornes quand l'ensemble débite 0,75 A ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "éléments"
+      },
+      "explanation": "Chaque élément apporte 1,5 − 0,40 × 0,75 = 1,2 V en charge. Il faut n × 1,2 ≥ 12, soit n = 10. Avec les seules f.é.m., on en compterait 8, ce qui ne donne que 9,6 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux piles, X (4,5 V ; 2,0 Ω) et Y (4,0 V ; 1,0 Ω), débitent chacune la même intensité I. Laquelle présente la plus grande tension, selon I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y avant 0,50 A, puis X au-delà de 0,50 A",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "X avant 0,25 A, puis Y au-delà de 0,25 A",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "X avant 0,50 A, puis Y au-delà de 0,50 A"
+        },
+        {
+          "id": "d",
+          "text": "X pour toute intensité, car sa f.é.m. domine",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les tensions sont 4,5 − 2,0·I et 4,0 − 1,0·I. Elles sont égales quand 0,5 = 1,0·I, soit I = 0,50 A. En dessous, X est devant grâce à sa f.é.m. ; au-delà, sa plus forte résistance interne la fait passer derrière Y.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Six éléments identiques de 1,5 V, en série, devraient donner 9,0 V à vide. Le voltmètre lit 3,0 V. Combien d'éléments sont montés à l'envers ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "éléments"
+      },
+      "explanation": "Avec k éléments retournés, E = (6 − k) × 1,5 − k × 1,5 = 9,0 − 3,0·k. Pour 3,0 V, 3,0·k = 6,0, donc k = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un accumulateur (12 V ; 0,50 Ω) est chargé avec un courant de 2,0 A. Quelle part de la puissance électrique qu'il reçoit est transformée en énergie chimique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "environ 8 %",
+          "misconceptionTag": "phys.gen.bilan-pertes-mal-place"
+        },
+        {
+          "id": "b",
+          "text": "environ 92 %"
+        },
+        {
+          "id": "c",
+          "text": "environ 100 %",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "environ 96 %",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tension en charge vaut U = 12 + 0,50 × 2,0 = 13 V. La part chimique est E·I / (U·I) = 12 / 13 ≈ 92 % ; les 8 % restants sont perdus en chaleur. 100 % oublie cette perte, et 96 % (12 / 12,5) ajoute r à E au lieu de r·I.",
+      "difficulty": 3
+    }
+  ]
+}

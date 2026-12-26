@@ -1,0 +1,131 @@
+{
+  "title": "⭐ Exercice : conducteurs, rhéostat et mesures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Entre les deux pinces d'un montage d'essai alimenté sous 6 kV, on place un tube de verre chauffé et un appareil très sensible. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun courant : le verre est un isolant parfait",
+          "misconceptionTag": "phys.cond.isolant-cru-nul"
+        },
+        {
+          "id": "b",
+          "text": "Un faible courant : le verre chauffé conduit"
+        },
+        {
+          "id": "c",
+          "text": "Un courant aussi fort qu'avec une tige de cuivre"
+        },
+        {
+          "id": "d",
+          "text": "Un courant qui s'arrête si l'on chauffe plus",
+          "misconceptionTag": "phys.res.temperature-meme-sens-pour-tous"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les isolants conduisent très faiblement et leurs propriétés isolantes se dégradent quand la température s'élève : le verre chauffé sous forte tension conduit ✓, sans devenir aussi bon que le cuivre.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Convertis 2,2 MΩ en kΩ (donne le nombre de kΩ).",
+      "answerKey": {
+        "value": 2200,
+        "unit": "kΩ"
+      },
+      "explanation": "1 MΩ = 1 000 kΩ, donc 2,2 MΩ = 2,2 × 1 000 = 2200 kΩ ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 20 °C, les résistivités (en 10⁻⁸ Ω·m) sont : cuivre 1,72 ; aluminium 2,83 ; fer 10,06 ; nichrome 110. Lequel conduit le mieux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "b",
+          "text": "L'aluminium"
+        },
+        {
+          "id": "c",
+          "text": "Le fer"
+        },
+        {
+          "id": "d",
+          "text": "Le nichrome",
+          "misconceptionTag": "phys.cond.conductibilite-resistivite-inverses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La meilleure conduction correspond à la plus petite résistivité : le cuivre, 1,72 × 10⁻⁸ Ω·m ✓. Le nichrome a la plus grande, il conduit le moins bien.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un rhéostat est monté en série avec une lampe : le courant entre par le curseur C et sort par la borne B, C glissant entre A et B. Vers où déplacer C pour que la lampe brille le plus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la borne A",
+          "misconceptionTag": "phys.res.rheostat-longueur-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Au milieu de [AB]"
+        },
+        {
+          "id": "c",
+          "text": "Vers la borne B"
+        },
+        {
+          "id": "d",
+          "text": "N'importe où : l'éclat ne change pas"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul le fil entre C et B est parcouru. En rapprochant C de B, ce fil raccourcit, la résistance diminue et l'intensité augmente ✓. Vers A, c'est le contraire.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil de 2 m a une résistance de 3 Ω. Quelle est, en Ω, la résistance d'un fil de même métal et de même section, long de 5 m ?",
+      "answerKey": {
+        "value": 7.5,
+        "unit": "Ω"
+      },
+      "explanation": "À section et métal égaux, R est proportionnelle à ℓ : R = 3 × 5 / 2 = 7,5 Ω ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi un fil métallique s'échauffe-t-il quand le courant le traverse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions du métal se déplacent et frottent entre eux",
+          "misconceptionTag": "phys.res.porteurs-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Les électrons sont détruits en traversant le fil"
+        },
+        {
+          "id": "c",
+          "text": "Les atomes du réseau avancent avec le courant"
+        },
+        {
+          "id": "d",
+          "text": "Les électrons libres heurtent les atomes du réseau"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans un métal, les électrons libres en mouvement entrent en collision avec les atomes fixes du réseau ; ce freinage dégage de la chaleur, l'effet Joule ✓.",
+      "difficulty": 2
+    }
+  ]
+}

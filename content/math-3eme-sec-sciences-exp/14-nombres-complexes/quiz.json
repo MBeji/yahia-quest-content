@@ -1,0 +1,211 @@
+{
+  "title": "Test de compréhension ⭐ : Nombres complexes",
+  "questions": [
+    {
+      "prompt": "Soit z = (2 − 5i) + 3i.\nQue vaut ℑm(z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2i",
+          "misconceptionTag": "math.cplx.partie-imaginaire-confondue"
+        },
+        {
+          "id": "b",
+          "text": "−2"
+        },
+        {
+          "id": "c",
+          "text": "2",
+          "misconceptionTag": "math.cplx.partie-imaginaire-confondue"
+        },
+        {
+          "id": "d",
+          "text": "−5",
+          "misconceptionTag": "math.cplx.partie-imaginaire-confondue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z = 2 + (−5 + 3)i = 2 − 2i. La partie imaginaire est le réel qui multiplie i : ℑm(z) = −2 ✓. 2 est la partie réelle, et −5 ne tient pas compte du terme 3i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit z = 1 + 3i.\nQue vaut z² − 2z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "misconceptionTag": "math.cplx.i-carre-mal-reduit"
+        },
+        {
+          "id": "b",
+          "text": "−10 + 12i",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "c",
+          "text": "−10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "z² = 1 + 6i + 9i² = −8 + 6i et 2z = 2 + 6i. Donc z² − 2z = −8 + 6i − 2 − 6i = −10 ✓. Avec i² = 1, on trouverait 8. −10 + 12i vient de −2z écrit −2 + 6i au lieu de −2 − 6i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le conjugué de z = 5i − 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 − 5i"
+        },
+        {
+          "id": "b",
+          "text": "2 − 5i",
+          "misconceptionTag": "math.cplx.conjugue-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "2 + 5i",
+          "misconceptionTag": "math.cplx.conjugue-mal-forme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit d'abord z = −2 + 5i. Le conjugué change le signe de la partie imaginaire seulement : z̄ = −2 − 5i ✓. 2 − 5i est l'opposé de z, et 2 + 5i change le signe de la partie réelle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelles sont les solutions dans ℂ de l'équation z² = −12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√3 et −2√3",
+          "misconceptionTag": "math.cplx.racines-reel-negatif-mal-ecrites"
+        },
+        {
+          "id": "b",
+          "text": "6i et −6i",
+          "misconceptionTag": "math.num.racine-confondue-avec-moitie"
+        },
+        {
+          "id": "c",
+          "text": "4i√3 et −4i√3",
+          "misconceptionTag": "math.num.facteur-racine-sans-carre"
+        },
+        {
+          "id": "d",
+          "text": "2i√3 et −2i√3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "α = −12 est négatif : les solutions sont i√12 et −i√12. Or √12 = √(4 × 3) = 2√3, donc 2i√3 et −2i√3 ✓. Les réels ±2√3 ont pour carré 12, et non −12.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le module de 8 − 15i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23",
+          "misconceptionTag": "math.cplx.module-mal-calcule"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "√161",
+          "misconceptionTag": "math.cplx.module-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "289",
+          "misconceptionTag": "math.cplx.module-mal-calcule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|8 − 15i| = √(8² + (−15)²) = √289 = 17 ✓. 23 ajoute 8 et 15, √161 soustrait les carrés et 289 oublie la racine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la mesure principale d'un argument de z = −2√3 − 2i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6",
+          "misconceptionTag": "math.cplx.argument-quadrant-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "5π/6",
+          "misconceptionTag": "math.cplx.argument-quadrant-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "−5π/6"
+        },
+        {
+          "id": "d",
+          "text": "−2π/3",
+          "misconceptionTag": "math.cplx.argument-quadrant-mal-choisi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|z| = √(12 + 4) = 4, cos θ = −√3/2 et sin θ = −1/2. Les deux sont négatifs : θ = −5π/6 ✓. π/6 a la même tangente, mais ses deux rapports sont positifs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "z a pour module 3 et pour argument 5π/7. z′ a pour module 2 et pour argument 4π/7.\nQuels sont le module et la mesure principale d'un argument de zz′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Module 6, argument −5π/7"
+        },
+        {
+          "id": "b",
+          "text": "Module 5, argument −5π/7",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "Module 6, argument π/7",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "Module 6, argument 20π/49",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les modules se multiplient : 3 × 2 = 6. Les arguments s'ajoutent : 5π/7 + 4π/7 = 9π/7, soit 9π/7 − 2π = −5π/7 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "z est un complexe non nul. Les points A et B ont pour affixes z et −4z.\nQuelle description de leurs positions est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A est entre O et B, et OB = 16 OA",
+          "misconceptionTag": "math.cplx.facteur-negatif-ignore"
+        },
+        {
+          "id": "b",
+          "text": "O est entre A et B, et OB = 16 OA",
+          "misconceptionTag": "math.cplx.module-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "A est entre O et B, et OB = 4 OA",
+          "misconceptionTag": "math.cplx.facteur-negatif-ignore"
+        },
+        {
+          "id": "d",
+          "text": "O est entre A et B, et OB = 4 OA"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "|−4z| = 4|z|, donc OB = 4 OA. Le facteur −4 est négatif : il ajoute π à l'argument. B est de l'autre côté de O par rapport à A ✓.",
+      "difficulty": 2
+    }
+  ]
+}

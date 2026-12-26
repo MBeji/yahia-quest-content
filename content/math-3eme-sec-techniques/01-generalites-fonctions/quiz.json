@@ -1,0 +1,159 @@
+{
+  "title": "Compréhension ⭐ : Fiche signalétique d’une fonction",
+  "questions": [
+    {
+      "prompt": "Laquelle de ces fonctions a pour ensemble de définition ℝ \\ {−2, 0} ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ 1/(x + 2)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 1/(x² − 2x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ 1/(x² + 2x)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ 1/√(x² + 2x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x² + 2x = x(x + 2) s’annule en 0 et en −2 : x ↦ 1/(x² + 2x) existe partout ailleurs. 1/(x + 2) n’interdit que −2 ; x² − 2x s’annule en 0 et en 2 ; la racine au dénominateur exige en plus x² + 2x > 0, donc exclut tout [−2, 0].",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x² + 3x. Quel est le taux d’accroissement de f entre 1 et 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24",
+          "misconceptionTag": "math.fn.pente-sans-quotient"
+        },
+        {
+          "id": "b",
+          "text": "32/5",
+          "misconceptionTag": "math.fn.pente-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "c",
+          "text": "1/8",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(1) = 4 et f(4) = 28. Le taux vaut (28 − 4)/(4 − 1) = 24/3 = 8. 24 est seulement l’écart des images ; il reste à diviser par 4 − 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur ℝ, périodique de période 5, et f(2) = −1. Lequel de ces réels a forcément −1 pour image par f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−12"
+        },
+        {
+          "id": "b",
+          "text": "−13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "−13 = 2 − 3 × 5, donc f(−13) = f(2) = −1. −12 n’est pas obtenu à partir de 2 par des périodes entières : rien ne fixe son image. Il en va de même pour 10 et 15, multiples de la période, qui ont l’image de 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur [−2, 6]. Elle croît de 1 à 7 sur [−2, 1], décroît de 7 à 0 sur [1, 4], puis croît de 0 à 9 sur [4, 6]. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f a un maximum local en 6",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "b",
+          "text": "f a un minimum local en −2",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "c",
+          "text": "f a un maximum absolu en 1",
+          "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
+        },
+        {
+          "id": "d",
+          "text": "f a un maximum local en 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Autour de 1, f monte puis descend : f(1) = 7 est un maximum local. Il n’est pas absolu, car f(6) = 9 > 7. Les nombres −2 et 6 sont des extrémités : aucun intervalle ouvert du domaine ne les contient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie applique la formule du cours à x ↦ cos(4x + 3) et trouve 8π. Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a multiplié 2π par 4 au lieu de le diviser"
+        },
+        {
+          "id": "b",
+          "text": "Elle a oublié d’ajouter le terme 3 à la période",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "Elle a utilisé 2π au lieu de π pour un cosinus",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "Elle a pris le terme 3 à la place du coefficient 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La période est 2π/|a| = 2π/4 = π/2, et 8π = 2π × 4 : la copie a multiplié au lieu de diviser. Le terme 3 ne change pas la période, et un cosinus a, comme un sinus, 2π au numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut E(−2,3), partie entière de −2,3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,7",
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a −3 ≤ −2,3 < −2, donc E(−2,3) = −3. 0,7 est la partie décimale −2,3 − (−3), et non la partie entière.",
+      "difficulty": 2
+    }
+  ]
+}

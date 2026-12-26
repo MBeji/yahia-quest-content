@@ -1,0 +1,138 @@
+{
+  "title": "⭐ Pratique : lire et calculer une limite",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "En +∞, f tend vers −3 et g tend vers −∞. Calcule lim x→+∞ (2|f(x)| + 5/g(x)).",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "|f| tend vers |−3| = 3, donc 2|f| tend vers 6. g tend vers −∞, donc 5/g tend vers 0. La somme tend vers 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle fonction tend vers −∞ en +∞ et vers +∞ en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ 4x² − x³"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x³ − 4x²"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ 4x² − x⁴"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ x⁴ − 4x²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le terme de plus haut degré décide. −x³ tend vers −∞ en +∞ et vers +∞ en −∞. x³ fait l'inverse. −x⁴ tend vers −∞ des deux côtés, et x⁴ tend vers +∞ des deux côtés. La fonction cherchée est donc x ↦ 4x² − x³.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut lim x→5⁻ 3/(x − 5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞",
+          "misconceptionTag": "math.ana.limite-infinie-signe-du-cote"
+        },
+        {
+          "id": "b",
+          "text": "−∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−3/5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x tend vers 5 en restant inférieur à 5, x − 5 tend vers 0 en restant négatif. Le quotient d'un nombre positif par ce dénominateur tend vers −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur ℝ \\ {−1} par f(x) = (6 − 2x)/(x + 1). Quelle droite est asymptote horizontale à sa courbe en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite x = −1",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "La droite y = 6"
+        },
+        {
+          "id": "c",
+          "text": "La droite y = −2"
+        },
+        {
+          "id": "d",
+          "text": "La droite x = −2",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En +∞, f(x) a la même limite que −2x/x = −2. La droite d'équation y = −2 est donc asymptote horizontale. La droite x = −1 est l'asymptote verticale.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "C est la courbe d'une fonction f définie sur ℝ \\ {1}. Les droites en pointillés, x = 1 et y = −1, sont ses asymptotes. Coche toutes les limites bien lues.\n<svg viewBox=\"0 0 288 280\"><title>Courbe C et ses deux asymptotes en pointillés</title><line x1=\"20\" y1=\"260\" x2=\"20\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"44\" y1=\"260\" x2=\"44\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"68\" y1=\"260\" x2=\"68\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"92\" y1=\"260\" x2=\"92\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"116\" y1=\"260\" x2=\"116\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"260\" x2=\"140\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"164\" y1=\"260\" x2=\"164\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"260\" x2=\"188\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"212\" y1=\"260\" x2=\"212\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"236\" y1=\"260\" x2=\"236\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"260\" y1=\"260\" x2=\"260\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"260\" x2=\"260\" y2=\"260\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"236\" x2=\"260\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"212\" x2=\"260\" y2=\"212\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"188\" x2=\"260\" y2=\"188\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"164\" x2=\"260\" y2=\"164\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"92\" x2=\"260\" y2=\"92\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"68\" x2=\"260\" y2=\"68\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"44\" x2=\"260\" y2=\"44\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"20\" x2=\"260\" y2=\"20\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"20\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"116\" y1=\"260\" x2=\"116\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"267,116 258,112 258,120\" fill=\"#0f172a\"/><polygon points=\"116,13 112,22 120,22\" fill=\"#0f172a\"/><line x1=\"20\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"140\" y1=\"260\" x2=\"140\" y2=\"20\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><polyline points=\"20,130.4 36.7,128.9 52.4,126.9 65,124.7 76.9,121.8 85.3,119 93.3,115.4 100.1,111.2 105.7,106.5 107.9,104.2 110.9,100.5 114.9,94.2 117.9,88 119.7,83.4 121.5,77.9 124.5,65.9 126.7,53.7 128.9,36.6 130.4,20.3\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"149.6,259.7 151.1,243.4 153.3,226.3 155.5,214.1 158.5,202.1 160.3,196.6 162.1,192 165.1,185.8 169.1,179.5 172.1,175.8 174.3,173.5 179.9,168.8 186.7,164.6 194.7,161 203.1,158.2 215,155.3 227.6,153.1 243.3,151.1 260,149.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"188\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"236\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"110\" y=\"216\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><text x=\"110\" y=\"72\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"68\" y=\"109\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><text x=\"147\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"110\" y=\"153\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><text x=\"108\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"236\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim x→1⁻ f(x) = +∞"
+        },
+        {
+          "id": "b",
+          "text": "lim x→1⁺ f(x) = −∞"
+        },
+        {
+          "id": "c",
+          "text": "lim x→+∞ f(x) = −1"
+        },
+        {
+          "id": "d",
+          "text": "lim x→−∞ f(x) = 1"
+        },
+        {
+          "id": "e",
+          "text": "lim x→1⁺ f(x) = −1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Juste à gauche de 1, la courbe monte sans fin ; juste à droite, elle descend sans fin. Loin à droite comme loin à gauche, elle se rapproche de la droite y = −1. La valeur 1 est l'abscisse de l'asymptote verticale, pas une limite de f.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est positive sur [0, +∞[ et la droite y = 25 est asymptote à sa courbe en +∞. Calcule lim x→+∞ (√(f(x)) − 2).",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "L'asymptote y = 25 signifie que f(x) tend vers 25. Donc √(f(x)) tend vers √25 = 5, et √(f(x)) − 2 tend vers 3.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Révision : démontrer et optimiser",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On veut démontrer que x³ + 4 ≥ 3x² pour tout réel x ≥ 0. Range les étapes de la démonstration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire le signe : φ′ ≤ 0 sur [0, 2], φ′ ≥ 0 après 2"
+        },
+        {
+          "id": "b",
+          "text": "Conclure : x³ + 4 ≥ 3x² pour tout x ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "Poser φ(x) = x³ − 3x² + 4 sur [0, +∞["
+        },
+        {
+          "id": "d",
+          "text": "En déduire que le minimum de φ est φ(2) = 0"
+        },
+        {
+          "id": "e",
+          "text": "Calculer et factoriser : φ′(x) = 3x(x − 2)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "e",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "On définit d'abord la différence, puis on la dérive. Le signe de la dérivée donne les variations, donc le minimum. L'inégalité vient en dernier, car ce minimum est nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ, avec f(2) = 3 et f′(2) = −4. On pose p(x) = x·f(2x). Que vaut p′(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1",
+          "misconceptionTag": "math.ana.derivee-affine-coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−8",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "c",
+          "text": "−5"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p est un produit : p′(x) = f(2x) + x × 2f′(2x). Pour x = 1 : p′(1) = 3 + 2 × (−4) = −5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un atelier, la quantité produite après t heures est q(t) = −t³ + 6t² + 15t, avec 0 ≤ t ≤ 5. Le rendement instantané est r(t) = q′(t). Après combien d'heures le rendement instantané est-il maximal ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "r(t) = −3t² + 12t + 15, puis r′(t) = −6t + 12. r′ passe du signe + au signe − en 2 : le rendement est maximal après 2 heures ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si f′ = g′ sur un intervalle I, alors f − g est constante sur I"
+        },
+        {
+          "id": "b",
+          "text": "Si f est dérivable sur ℝ et f′(a) = 0, f admet un extremum en a"
+        },
+        {
+          "id": "c",
+          "text": "Si f, dérivable sur ℝ, a un extremum local en a, alors f′(a) = 0"
+        },
+        {
+          "id": "d",
+          "text": "La fonction x ↦ |x| a un minimum en 0 sans être dérivable en 0"
+        },
+        {
+          "id": "e",
+          "text": "Si f′ ≥ 0 sur un intervalle I, alors f ≥ 0 sur I"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "(f − g)′ = 0 donne f − g constante. La fonction x³ montre qu'une dérivée nulle ne suffit pas. L'extremum local impose f′(a) = 0 pour une fonction dérivable sur ℝ. La valeur absolue a son minimum en une pointe. La fonction x ↦ x est croissante sans être positive partout.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (x − 1)/(x² + 3), définie sur ℝ. Quels sont ses extrema locaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minimum −1 en x = −1/2, maximum 3 en x = 1/6",
+          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Minimum 1/6 en x = 3, maximum −1/2 en x = −1"
+        },
+        {
+          "id": "c",
+          "text": "Minimum −2 en x = −1, maximum 2 en x = 3"
+        },
+        {
+          "id": "d",
+          "text": "Minimum −1/2 en x = −1, maximum 1/6 en x = 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = (x² + 3 − 2x(x − 1))/(x² + 3)² = −(x − 3)(x + 1)/(x² + 3)². Elle passe de − à + en −1, puis de + à − en 3. Le minimum local est f(−1) = −1/2 et le maximum local f(3) = 1/6 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit S(x) = x + 25/(x − 2), définie sur ]2, +∞[. Quelle est la plus petite valeur prise par S ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "S′(x) = 1 − 25/(x − 2)². Sur ]2, +∞[, elle s'annule en 7, où elle passe de − à +. Le minimum est S(7) = 7 + 5 = 12 ✓.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le directeur d'atelier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "En mars, la menuiserie Trad livre 900 meubles, tous commandés ferme. Une partie vient de son stock de meubles fabriqués sans commande : 320 meubles au 1er mars, 150 ajoutés en mars, 200 restants le 31 mars. Aucun n'est perdu. Les autres meubles livrés ont été lancés après leur commande. Combien des meubles livrés ont été produits sur commande ?",
+      "answerKey": {
+        "value": 630,
+        "unit": "meubles"
+      },
+      "explanation": "Sortis du stock : 320 + 150 − 200 = 270 meubles, produits sur stock même si un client les a ensuite commandés. Produits sur commande : 900 − 270 = 630.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier fabrique des lampions sur stock, la même quantité chaque mois de janvier à août, puis rien en septembre. Il en vend 500 par mois de janvier à août et 20 000 en septembre. Sans stock au départ, il veut finir septembre sans aucun lampion. Combien doit-il en fabriquer par mois ?",
+      "answerKey": {
+        "value": 3000,
+        "unit": "lampions"
+      },
+      "explanation": "Ventes totales : 8 × 500 + 20 000 = 24 000 lampions. Répartis sur 8 mois de fabrication : 24 000 ÷ 8 = 3 000 par mois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une maison fabrique d'avance 1 000 robes à 22 D l'une. Elle en vend 850 à 35 D et solde les 150 autres à 17 D. Sur commande, elle n'aurait fabriqué que les 850 robes, à 26 D l'une, vendues 35 D. De combien, en D, le bénéfice sur stock aurait-il dépassé celui sur commande ?",
+      "answerKey": {
+        "value": 2650,
+        "unit": "D"
+      },
+      "explanation": "Sur stock : 850 × 35 + 150 × 17 = 32 300 D de recettes, moins 22 000 D, soit 10 300 D. Sur commande : 850 × (35 − 26) = 7 650 D. Écart : 2 650 D. Les invendus ne suffisent pas ici à annuler l'avantage du coût.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un restaurant veut 40 chaises à sa couleur, le bleu, reçues dans 10 jours au plus, et paie le moins possible. Amel livre en 2 jours des chaises blanches de son stock, à 34 D. Les trois autres fabriquent en bleu après commande. Borj : 3 jours d'attente, 5 de fabrication, 1 de livraison, à 45 D. Cyrine : 5, 5 et 1 jours, à 36 D. Dorra : 2, 6 et 1 jours, à 47 D. Qui choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fournisseur Amel"
+        },
+        {
+          "id": "b",
+          "text": "Le fournisseur Cyrine"
+        },
+        {
+          "id": "c",
+          "text": "Le fournisseur Dorra"
+        },
+        {
+          "id": "d",
+          "text": "Le fournisseur Borj"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Amel n'offre pas la couleur. Borj demande 9 jours, Cyrine 11 et Dorra 9. Cyrine est trop lent. Entre Borj et Dorra, Borj est le moins cher.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une fabrique gardait en moyenne 200 rideaux finis en stock, à 30 D de coût l'un, livrés en 1 jour. Elle passe sur commande. Une fois l'ancien stock écoulé : coût de 38 D par rideau, puis 2 jours d'attente, 3 de fabrication et 1 de livraison. Elle vend toujours 100 rideaux par mois au même prix. Coche toutes les affirmations exactes à partir de ce moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 000 D ne sont plus immobilisés dans des rideaux finis"
+        },
+        {
+          "id": "b",
+          "text": "Le client attend 5 jours de plus qu'auparavant"
+        },
+        {
+          "id": "c",
+          "text": "Le client attend 6 jours de plus qu'auparavant"
+        },
+        {
+          "id": "d",
+          "text": "Le bénéfice d'un mois baisse de 800 D"
+        },
+        {
+          "id": "e",
+          "text": "Le bénéfice d'un mois baisse de 3 800 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Ancien stock : 200 × 30 = 6 000 D. Délai : 2 + 3 + 1 = 6 jours contre 1, soit 5 de plus. Le coût monte de 8 D par rideau : 100 × 8 = 800 D de bénéfice en moins. 3 800 D est le nouveau coût total d'un mois, pas la baisse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fromagerie affirme qu'elle ne travaille plus que sur commande. Voici son registre de mai.\n• Lot 1 : 900 fromages ; devis le 2 ; commande ferme le 4 ; lancement le 6 ; livraison le 12\n• Lot 2 : 60 fromages ; devis le 5 ; commande ferme le 9 ; lancement le 7 ; livraison le 14\n• Lot 3 : 200 fromages ; aucun devis ; commande ferme le 8 ; lancement le 15 ; livraison le 27\n• Lot 4 : 20 fromages ; devis le 10 ; commande ferme le 11 ; lancement le 12 ; livraison le 16\nQuel lot contredit cette affirmation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lot 1",
+          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
+        },
+        {
+          "id": "b",
+          "text": "Le lot 2"
+        },
+        {
+          "id": "c",
+          "text": "Le lot 3"
+        },
+        {
+          "id": "d",
+          "text": "Le lot 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le lot 2 a été lancé le 7, alors que le client ne s'est engagé que le 9 : un devis n'est pas une commande ferme. Les autres ont attendu la commande. Ni la quantité, ni la longueur du délai ne changent le mode.",
+      "difficulty": 3
+    }
+  ]
+}

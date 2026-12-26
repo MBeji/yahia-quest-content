@@ -1,0 +1,158 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Qualité, temps et coûts",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque contrôle à sa description (type et façon).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Un confiseur ouvre 40 bonbons sur 20 000 pour voir le fourrage"
+        },
+        {
+          "id": "l2",
+          "text": "Un bijoutier pèse chacune des 12 bagues fabriquées"
+        },
+        {
+          "id": "l3",
+          "text": "Une verrerie mesure 50 verres pris parmi 8 000"
+        },
+        {
+          "id": "l4",
+          "text": "Un artificier allume chacune des 3 fusées d'essai d'un prototype"
+        },
+        {
+          "id": "r1",
+          "text": "Destructif, à 100 %"
+        },
+        {
+          "id": "r2",
+          "text": "Destructif, par échantillonnage"
+        },
+        {
+          "id": "r3",
+          "text": "Non destructif, à 100 %"
+        },
+        {
+          "id": "r4",
+          "text": "Non destructif, par échantillonnage"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le bonbon ouvert et la fusée allumée sont perdus : destructif. La pesée et la mesure conservent le produit. Une partie seulement testée : échantillonnage ; toutes les unités concernées : 100 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique a produit 240 cadres. Le coût prévu est de 14,500 D par cadre. L'écart global (réel − prévu) est de − 360 D, donc favorable. Quel est le coût réel d'un cadre, en D ?",
+      "answerKey": {
+        "value": 13,
+        "unit": "D"
+      },
+      "explanation": "Écart par cadre : − 360 ÷ 240 = − 1,500 D. Coût réel : 14,500 − 1,500 = 13 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pièce défectueuse est repérable dès la première opération. La jeter à ce moment fait perdre 3 D. Si elle n'est écartée qu'à la fin, quatre opérations de plus ont ajouté chacune 2 D. Pour 20 pièces défectueuses, combien de dinars un contrôle dès la première opération évite-t-il de perdre ?",
+      "answerKey": {
+        "value": 160,
+        "unit": "D"
+      },
+      "explanation": "Perte évitée par pièce : 4 × 2 = 8 D, car elle aurait coûté 11 D à la fin au lieu de 3 D. Pour 20 pièces : 160 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une entreprise, une erreur de saisie dans la gamme indique 1,2 h par pièce au poste de perçage, au lieu de 0,2 h. Une commande de 150 pièces est planifiée avec cette gamme. De combien d'heures la charge du perçage est-elle surestimée ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "h"
+      },
+      "explanation": "Temps alloué affiché : 150 × 1,2 = 180 h. Temps alloué correct : 150 × 0,2 = 30 h. Surestimation : 150 h, qui fait croire à une surcharge du poste.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tannerie a fabriqué la quantité prévue. Elle a consommé exactement les 300 kg de produit tannant prévus, mais chaque kilo a coûté 4,600 D au lieu de 4 D. Quelle correction faut-il proposer en priorité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Former les ouvriers pour gaspiller moins de produit"
+        },
+        {
+          "id": "b",
+          "text": "Comparer les fournisseurs et renégocier le prix"
+        },
+        {
+          "id": "c",
+          "text": "Réparer les cuves pour éviter les fuites de produit"
+        },
+        {
+          "id": "d",
+          "text": "Contrôler davantage de peaux pour réduire les rebuts"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La consommation est conforme : la cause de l'écart de 180 D, défavorable, est le prix d'achat. Les autres mesures agiraient sur la quantité consommée ou sur la qualité.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une entreprise compte l'emballage après la production. Elle étudie cinq changements, un à la fois. Coche ceux qui diminuent le coût de revient d'un article sans changer son coût de production.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un transporteur moins cher pour livrer les clients"
+        },
+        {
+          "id": "b",
+          "text": "Une matière première achetée à un prix plus bas"
+        },
+        {
+          "id": "c",
+          "text": "Un prix de vente HTVA augmenté de 0,500 D"
+        },
+        {
+          "id": "d",
+          "text": "Un temps de travail plus court par article"
+        },
+        {
+          "id": "e",
+          "text": "Un carton d'emballage plus simple et moins cher"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "Le transport au client et l'emballage s'ajoutent après la production : ils ne touchent que le coût de revient. La matière et le travail des ouvriers changent les deux coûts. Le prix de vente change le résultat, pas les coûts.",
+      "difficulty": 2
+    }
+  ]
+}

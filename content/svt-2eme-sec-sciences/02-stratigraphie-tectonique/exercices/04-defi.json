@@ -1,0 +1,156 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Reconstituer le passé d'une région",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une faille coupe une série horizontale : au-dessus du plan de faille, le bloc est soulevé. Quel ensemble de conséquences est exact ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étirement du terrain accompagné d'un allongement horizontal",
+          "misconceptionTag": "bio.strati.failles-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Compression du terrain et allongement horizontal",
+          "misconceptionTag": "bio.strati.contrainte-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Compression du terrain avec un raccourcissement horizontal"
+        },
+        {
+          "id": "d",
+          "text": "Étirement du terrain et raccourcissement horizontal",
+          "misconceptionTag": "bio.strati.contrainte-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un bloc supérieur soulevé définit une faille inverse : compression, chevauchement et raccourcissement du terrain.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Les couches A (la plus basse) et B se sont déposées à plat. Elles sont plissées en anticlinal, puis l'érosion arase le sommet du pli. Range les événements du plus ancien au plus récent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Érosion du sommet du pli"
+        },
+        {
+          "id": "b",
+          "text": "Dépôt de la couche A"
+        },
+        {
+          "id": "c",
+          "text": "Plissement des deux couches"
+        },
+        {
+          "id": "d",
+          "text": "Dépôt de la couche B"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "A, en bas, s'est déposée avant B. Les deux couches existent ensuite quand la compression les plisse, et l'érosion ne peut araser le sommet que d'un pli déjà formé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici deux sites éloignés. Site A, de bas en haut : grès, calcaire à ammonite d'espèce K, argile. Site B, de bas en haut : marne à ammonite d'espèce K, sable, gypse. K est un fossile stratigraphique et les séries ne sont pas renversées. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sable du site B est plus récent que le grès du site A"
+        },
+        {
+          "id": "b",
+          "text": "Le gypse du site B est plus ancien que le calcaire du site A",
+          "misconceptionTag": "bio.strati.superposition-inversee"
+        },
+        {
+          "id": "c",
+          "text": "L'argile du site A est plus ancienne que la marne du site B",
+          "misconceptionTag": "bio.strati.superposition-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Le grès du site A a le même âge que la marne du site B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'espèce K date le calcaire de A et la marne de B du même âge. Le sable est au-dessus de la marne, donc plus récent que ce repère ; le grès est sous le calcaire, donc plus ancien. Le sable est donc plus récent que le grès.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un pli couché, un flanc est resté à l'endroit et l'autre est renversé. Dans le flanc renversé, on lit de haut en bas les couches 1, 2 et 3. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 et 3 ont le même âge, car elles sont du même pli"
+        },
+        {
+          "id": "b",
+          "text": "1 est la plus ancienne, car l'empilement y est retourné"
+        },
+        {
+          "id": "c",
+          "text": "1 est la plus récente, car elle est au-dessus des autres",
+          "misconceptionTag": "bio.strati.superposition-hors-limite"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas les ordonner, car elles sont déformées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans un flanc renversé, l'ordre de dépôt est retourné : la couche déposée la première se retrouve au-dessus. De haut en bas, on va donc de la plus ancienne (1) à la plus récente (3). Appliquer la superposition sans vérifier la position des couches donnerait l'ordre inverse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Exemple d'illustration : un terrain mesure 1 000 m de large. Une faille normale de rejet horizontal 30 m l'affecte, puis une faille inverse de rejet horizontal 50 m. Quelle est sa largeur finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "920 m",
+          "misconceptionTag": "bio.strati.failles-confondues"
+        },
+        {
+          "id": "b",
+          "text": "980 m"
+        },
+        {
+          "id": "c",
+          "text": "1 020 m",
+          "misconceptionTag": "bio.strati.contrainte-inversee"
+        },
+        {
+          "id": "d",
+          "text": "1 080 m",
+          "misconceptionTag": "bio.strati.failles-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La faille normale allonge le terrain, la faille inverse le raccourcit : 1 000 + 30 - 50 = 980 m. Trouver 1 020 m, c'est échanger les effets des deux failles.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une couche de calcaire contient des Nummulites de l'Éocène (-55 à -35 Ma). Sous elle, une marne porte des ammonites du Jurassique (-205 à -135 Ma). Au minimum, combien de millions d'années séparent les deux dépôts ?",
+      "answerKey": {
+        "value": 80
+      },
+      "explanation": "La marne la plus jeune possible date de -135 Ma et le calcaire le plus vieux possible de -55 Ma : 135 - 55 = 80 millions d'années au minimum.",
+      "difficulty": 3
+    }
+  ]
+}

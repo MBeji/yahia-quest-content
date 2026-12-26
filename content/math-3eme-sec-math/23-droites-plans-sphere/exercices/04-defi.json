@@ -1,0 +1,128 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Au plus court dans l'espace",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "En repère orthonormé, A(4, 0, 0), B(0, t, 0) et C(0, 0, 18/t), avec t > 0. Quelle est la plus grande valeur de la distance de O au plan (ABC) quand t varie ?",
+      "answerKey": {
+        "value": 2.4
+      },
+      "explanation": "Le plan (ABC) a pour équation x/4 + y/t + tz/18 − 1 = 0. La distance d vérifie 1/d² = 1/16 + 1/t² + t²/324. Or 1/t² + t²/324 = (1/t − t/18)² + 1/9. Le minimum de 1/d² est 25/144, atteint pour t² = 18 : d = 12/5 = 2,4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En repère orthonormé direct, D : x = 1 + α ; y = α ; z = 1 et Δ : x = 1 + β ; y = 2 − β ; z = −3 + β. Quelle représentation, avec k ∈ ℝ, est celle de leur perpendiculaire commune ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 2 + k ; y = 1 − k ; z = 1 − 2k"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 + k ; y = −k ; z = 1 − 2k"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + k ; y = 1 + k ; z = 1 − 2k"
+        },
+        {
+          "id": "d",
+          "text": "x = 1 + k ; y = 2 − k ; z = −3 − 2k"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La direction est (1, 1, 0) ∧ (1, −1, 1) = (1, −1, −2). On cherche I(1 + α, α, 1) et J sur Δ avec IJ⃗ colinéaire à ce vecteur : on trouve α = 1 et β = 2, soit I(2, 1, 1) et J(3, 0, −1).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "En repère orthonormé, S : x² + y² + z² − 2x + 4y − 4 = 0. Coche tous les plans qui coupent S suivant un cercle de rayon non nul.",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 3"
+        },
+        {
+          "id": "b",
+          "text": "z = 2"
+        },
+        {
+          "id": "c",
+          "text": "x + 2y + 2z = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x − y + 2z + 8 = 0"
+        },
+        {
+          "id": "e",
+          "text": "x − y + z − 3 = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "S a pour centre (1, −2, 0) et pour rayon 3. La distance du centre vaut 3 pour z = 3, 2 pour z = 2, 1 pour x + 2y + 2z = 0, 4 pour 2x − y + 2z + 8 = 0 et 0 pour x − y + z − 3 = 0. Il y a un cercle quand elle est strictement inférieure à 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En repère orthonormé, la sphère d'équation x² + y² + z² − 8x + 2y − 6z + d = 0 coupe le plan 2x + y − 2z + 8 = 0 suivant un cercle de rayon 3. Quelle est la valeur de d ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Le centre est (4, −1, 3). Sa distance au plan vaut |8 − 1 − 6 + 8| / 3 = 3. Donc R² = 9 + 9 = 18. Or R² = 16 + 1 + 9 − d, d'où d = 8.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En repère orthonormé, les plans 2x − y + 2z − 1 = 0 et x + 2y = 0 sont perpendiculaires. Quelle est la distance du point A(3, 1, 1) à leur droite d'intersection ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les distances de A aux deux plans sont 6/3 = 2 et 5/√5 = √5. Les plans étant perpendiculaires, le carré de la distance à la droite est 4 + 5 = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Δ et Δ' sont deux droites non coplanaires, (IJ) leur perpendiculaire commune (I sur Δ, J sur Δ'). M est sur Δ et N sur Δ'. Remets dans l'ordre la preuve que MN ≥ IJ.",
+      "options": [
+        {
+          "id": "s1",
+          "text": "Le double produit disparaît alors : MN² = IJ² + ‖w⃗‖²."
+        },
+        {
+          "id": "s2",
+          "text": "On décompose : MN⃗ = IJ⃗ + w⃗, avec w⃗ = MI⃗ + JN⃗."
+        },
+        {
+          "id": "s3",
+          "text": "Comme ‖w⃗‖² ≥ 0, on conclut que MN ≥ IJ."
+        },
+        {
+          "id": "s4",
+          "text": "MI⃗ dirige Δ ou est nul, JN⃗ dirige Δ' ou est nul, et (IJ) est perpendiculaire aux deux droites : IJ⃗.w⃗ = 0."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s2",
+          "s4",
+          "s1",
+          "s3"
+        ]
+      },
+      "explanation": "On décompose par Chasles, on établit l'orthogonalité, on développe le carré de la norme, puis on minore.",
+      "difficulty": 3
+    }
+  ]
+}

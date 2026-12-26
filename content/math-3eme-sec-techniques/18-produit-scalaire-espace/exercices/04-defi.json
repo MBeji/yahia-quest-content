@@ -1,0 +1,165 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La mesure sans règle",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "A, B, C, D sont quatre points de l'espace tels que AB⃗.CD⃗ = 5 et AC⃗.DB⃗ = −8. Que vaut AD⃗.BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "13",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "−13",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec CD⃗ = AD⃗ − AC⃗, DB⃗ = AB⃗ − AD⃗ et BC⃗ = AC⃗ − AB⃗, les six termes s'éliminent deux à deux : AB⃗.CD⃗ + AC⃗.DB⃗ + AD⃗.BC⃗ = 0. Donc AD⃗.BC⃗ = −(5 − 8) = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A, B et C ne sont pas alignés et I est le milieu de [AB]. Quel est l'ensemble des points M de l'espace tels que ‖MA⃗ + MB⃗‖ = ‖2MC⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan médiateur de [AC]"
+        },
+        {
+          "id": "b",
+          "text": "Le plan médiateur de [IC]"
+        },
+        {
+          "id": "c",
+          "text": "Le plan passant par I, de normale IC⃗",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "d",
+          "text": "Le seul milieu du segment [IC]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I est le milieu de [AB], donc MA⃗ + MB⃗ = 2MI⃗. La condition devient MI = MC, avec I distinct de C : c'est le plan médiateur de [IC].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 4. Quel est l'ensemble des points M tels que MG² − MA² = 16 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan (BDE)"
+        },
+        {
+          "id": "b",
+          "text": "Le plan (CFH)",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Le plan (BDG)"
+        },
+        {
+          "id": "d",
+          "text": "Le plan médiateur de [AG]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "MA² − MG² = −16 : l'ensemble est un plan de vecteur normal AG⃗. B en fait partie, car BG² − BA² = 32 − 16 = 16 ; D et E aussi, pour la même raison. C'est donc le plan (BDE). Pour C, F et H, la différence vaut −16.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, on donne A(3, 0, 1), B(1, 2, 5) et D : x = α ; y = α ; z = α (α réel). Quelle est la plus petite valeur de MA² + MB² quand M décrit D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour M(α, α, α), MA² + MB² = 6α² − 24α + 40 = 6(α − 2)² + 16. Le minimum vaut 16, atteint au projeté orthogonal sur D du milieu (2, 1, 3) de [AB].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEFGH est un pavé droit avec AB = 3, AD = 4 et AE = 10. M est sur [AE] et AM = t. Pour quelles valeurs de t les droites (MC) et (MF) sont-elles orthogonales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 1 seulement",
+          "misconceptionTag": "math.alg.produit-nul-une-seule-solution"
+        },
+        {
+          "id": "b",
+          "text": "t = 5 seulement"
+        },
+        {
+          "id": "c",
+          "text": "t = 0 ou t = 10"
+        },
+        {
+          "id": "d",
+          "text": "t = 1 ou t = 9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans la base portée par [AB], [AD], [AE] : MC⃗(3, 4, −t) et MF⃗(3, 0, 10 − t). Le produit vaut 9 − t(10 − t) = (t − 1)(t − 9). Il est nul pour t = 1 ou t = 9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, les plans P : 2x + y − 2z = 1 et Q : x + 2y + 2z = 4 se coupent suivant une droite Δ. Que vaut la distance de A(4, 1, 1) à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10/3",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "b",
+          "text": "2√13/3"
+        },
+        {
+          "id": "c",
+          "text": "2√13/9",
+          "misconceptionTag": "math.esp.distance-plan-denominateur-sans-racine"
+        },
+        {
+          "id": "d",
+          "text": "2√5/3",
+          "misconceptionTag": "math.geo.hypotenuse-mal-choisie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(2, 1, −2).(1, 2, 2) = 0 : P ⊥ Q. d(A, P) = 6/3 = 2 et d(A, Q) = 4/3. Donc d(A, Δ)² = 4 + 16/9 = 52/9 et d(A, Δ) = 2√13/3.",
+      "difficulty": 3
+    }
+  ]
+}

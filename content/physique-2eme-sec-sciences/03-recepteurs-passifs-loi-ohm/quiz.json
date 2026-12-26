@@ -1,0 +1,139 @@
+{
+  "title": "Test de compréhension ⭐ : Les récepteurs passifs",
+  "questions": [
+    {
+      "prompt": "Lequel de ces dipôles est un dipôle passif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une pile rechargeable",
+          "misconceptionTag": "phys.ohm.actif-passif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une cellule photovoltaïque éclairée",
+          "misconceptionTag": "phys.ohm.actif-passif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un haut-parleur"
+        },
+        {
+          "id": "d",
+          "text": "Une génératrice de vélo en marche",
+          "misconceptionTag": "phys.ohm.actif-passif-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un haut-parleur isolé n'affiche aucune tension et ne peut fournir aucun courant : il est passif. La pile, la cellule éclairée et la génératrice en marche peuvent fournir un courant à un circuit extérieur : ce sont des dipôles actifs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour relever les points de fonctionnement d'un dipôle D, comment brancher le voltmètre (V) et l'ampèremètre (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V en série avec D, A en dérivation sur D",
+          "misconceptionTag": "phys.ohm.appareil-de-mesure-mal-branche"
+        },
+        {
+          "id": "b",
+          "text": "V en dérivation sur D, A en série avec D"
+        },
+        {
+          "id": "c",
+          "text": "V et A tous deux en série avec le dipôle D",
+          "misconceptionTag": "phys.ohm.appareil-de-mesure-mal-branche"
+        },
+        {
+          "id": "d",
+          "text": "V et A tous deux en dérivation sur D",
+          "misconceptionTag": "phys.ohm.appareil-de-mesure-mal-branche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tension se mesure entre les deux bornes : le voltmètre est en dérivation sur D. L'intensité est celle du courant qui traverse D : l'ampèremètre est placé en série. Les autres montages inversent ou confondent ces deux branchements.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un même graphe U = f(I), les caractéristiques de deux dipôles X et Y sont deux droites passant par l'origine. Celle de X monte plus vite que celle de Y. Que peut-on dire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R_X est plus petite que R_Y",
+          "misconceptionTag": "phys.ohm.axes-caracteristique-inverses"
+        },
+        {
+          "id": "b",
+          "text": "R_X est égale à R_Y"
+        },
+        {
+          "id": "c",
+          "text": "Seul Y est un conducteur ohmique",
+          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+        },
+        {
+          "id": "d",
+          "text": "R_X est plus grande que R_Y"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur U = f(I), le coefficient directeur de la droite est R = U / I. À intensité égale, la tension est plus grande pour X : R_X est plus grande. Ce serait l'inverse sur un graphe I = g(U).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor de 220 Ω est traversé par un courant de 20 mA. Quelle tension y a-t-il à ses bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,4 V"
+        },
+        {
+          "id": "b",
+          "text": "4400 V",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        },
+        {
+          "id": "c",
+          "text": "11 V",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "0,091 V",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "20 mA = 0,020 A, donc U = R·I = 220 × 0,020 = 4,4 V. Garder 20 à la place de 0,020 donne 4400 V ; diviser 220 par 20, ou 20 par 220, inverse la relation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor de 40 Ω est parcouru par un courant de 0,50 A. Quelle puissance dissipe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 W",
+          "misconceptionTag": "phys.ohm.puissance-carre-oublie"
+        },
+        {
+          "id": "b",
+          "text": "80 W",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "10 W"
+        },
+        {
+          "id": "d",
+          "text": "160 W",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "𝒫 = R·I² = 40 × 0,50² = 40 × 0,25 = 10 W. Le produit R·I = 20 est la tension en volt et non une puissance ; diviser R par I (80) ou par I² (160) inverse la relation.",
+      "difficulty": 2
+    }
+  ]
+}

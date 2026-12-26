@@ -1,0 +1,89 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Le secret d'Archimède",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un flotteur est un cylindre de bois de 30 cm de long (ρ = 650 kg·m⁻³) lesté à sa base d'un cylindre de fer de même diamètre et de 1,0 cm (ρ = 7800 kg·m⁻³). Il flotte debout sur l'eau (ρ = 1000 kg·m⁻³). Quelle hauteur, en cm au dixième, est immergée, fer compris ?",
+      "answerKey": {
+        "value": 27.3,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Flottaison : le poids de l'eau déplacée égale le poids total. Avec la section S commune : 1000 × h = 650 × 30 + 7800 × 1,0, soit h = 27,3 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bougie cylindrique de 8,0 cm de haut et de 2,0 cm de diamètre (ρ = 800 kg·m⁻³) porte à sa base une rondelle de fer de 2,0 g dont on néglige le volume. Elle flotte debout sur l'eau (ρ = 1000 kg·m⁻³). De combien, en cm au centième, dépasse-t-elle de l'eau ?",
+      "answerKey": {
+        "value": 0.96,
+        "tolerance": 0.02,
+        "unit": "cm"
+      },
+      "explanation": "Section : π × 1,0² = π cm². Masse de la paraffine : 0,800 × 8,0 × π ≈ 20,1 g ; total ≈ 22,1 g, donc 22,1 cm³ d'eau déplacés. Hauteur immergée : 22,1 / π ≈ 7,04 cm ; elle dépasse de 8,0 − 7,04 = 0,96 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un plongeur équipé a une masse de 84 kg et un volume de 86 L en eau douce (ρ = 1000 kg·m⁻³). Quelle masse de plomb (ρ = 11 300 kg·m⁻³), en kg au dixième, doit-il ajouter à sa ceinture pour tenir à profondeur constante ?",
+      "answerKey": {
+        "value": 2.2,
+        "tolerance": 0.05,
+        "unit": "kg"
+      },
+      "explanation": "Équilibre : 84 + m = 1000 × (0,086 + m / 11 300). Le plomb déplace aussi de l'eau. On obtient m × (1 − 1/11,3) = 2, soit m ≈ 2,2 kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un bouchon de liège de 200 cm³ (ρ = 240 kg·m⁻³) est retenu au fond d'un récipient d'eau par un fil vertical, entièrement immergé (‖g⃗‖ = 10 N·kg⁻¹). Quelle est, en N au centième, la tension du fil ?",
+      "answerKey": {
+        "value": 1.52,
+        "tolerance": 0.01,
+        "unit": "N"
+      },
+      "explanation": "La poussée vaut 1000 × 2,0 × 10⁻⁴ × 10 = 2,0 N ; le poids 240 × 2,0 × 10⁻⁴ × 10 = 0,48 N. Le fil tire vers le bas, comme le poids : 2,0 = 0,48 + T, soit T = 1,52 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un petit bassin, une barque porte une grosse pierre. On jette la pierre dans le bassin, où elle coule. Que devient le niveau de l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il monte, la pierre déplaçant maintenant de l'eau"
+        },
+        {
+          "id": "b",
+          "text": "Il reste le même, la pierre restant dans le bassin"
+        },
+        {
+          "id": "c",
+          "text": "Il baisse, la pierre déplaçant alors moins d'eau"
+        },
+        {
+          "id": "d",
+          "text": "Il monte puis revient, la barque remontant ensuite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans la barque, la pierre fait déplacer un poids d'eau égal au sien, donc un volume d'eau supérieur au sien, car elle est plus dense que l'eau. Au fond, elle ne déplace que son propre volume : le niveau baisse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide est pendu à un dynamomètre et entièrement immergé : il indique 3,0 N dans l'eau (ρ = 1000 kg·m⁻³) et 2,6 N dans une eau salée (ρ = 1200 kg·m⁻³), avec ‖g⃗‖ = 10 N·kg⁻¹. Quel est, en N, le poids du solide ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "Passer de l'eau à l'eau salée augmente la poussée de 0,4 N = (1200 − 1000) × V × 10, d'où V = 2,0 × 10⁻⁴ m³. Dans l'eau la poussée vaut 2,0 N, et le poids 3 + 2 = 5 N.",
+      "difficulty": 3
+    }
+  ]
+}

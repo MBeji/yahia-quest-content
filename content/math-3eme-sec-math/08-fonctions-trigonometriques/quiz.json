@@ -1,0 +1,190 @@
+{
+  "title": "Test de compréhension ⭐ : Fonctions trigonométriques",
+  "questions": [
+    {
+      "prompt": "f est définie sur ℝ, périodique de période 2. Sa courbe passe par le point A(0,5 ; 3). Par quel point passe-t-elle forcément ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,5 ; 5)"
+        },
+        {
+          "id": "b",
+          "text": "(6,5 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "(2,5 ; 5)"
+        },
+        {
+          "id": "d",
+          "text": "(1,0 ; 6)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "6,5 = 0,5 + 3 × 2. La translation de 6 i⃗ envoie A sur le point (6,5 ; 3), qui est sur la courbe ✓. La période s'ajoute à l'abscisse, jamais à l'ordonnée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces fonctions, définies sur ℝ, est paire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x cos x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ sin x + cos x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x sin x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ sin x cos x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En −x : (−x) sin(−x) = (−x)(−sin x) = x sin x. La fonction x ↦ x sin x est donc paire ✓. x cos x et sin x cos x sont impaires.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la limite de sin(4x)/sin(7x) quand x tend vers 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.trig.limite-usuelle-sans-ajuster"
+        },
+        {
+          "id": "b",
+          "text": "7/4"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4/7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On écrit sin(4x)/sin(7x) = [sin(4x)/(4x)] × [7x/sin(7x)] × 4/7. Les deux crochets tendent vers 1 : la limite vaut 4/7 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la dérivée sur ℝ de x ↦ x² cos x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x cos x + x² sin x",
+          "misconceptionTag": "math.trig.derivee-sinus-cosinus-signe"
+        },
+        {
+          "id": "b",
+          "text": "2x cos x − x² sin x"
+        },
+        {
+          "id": "c",
+          "text": "−2x sin x",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "d",
+          "text": "x² sin x − 2x cos x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u = x² et v = cos x : u′v + uv′ = 2x cos x + x² × (−sin x) = 2x cos x − x² sin x ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à sa période donnée par la formule 2π/|ω|.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ cos(4x)"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ sin(x/2)"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ cos(πx)"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ sin(πx/4)"
+        },
+        {
+          "id": "r1",
+          "text": "π/2"
+        },
+        {
+          "id": "r2",
+          "text": "4π"
+        },
+        {
+          "id": "r3",
+          "text": "2"
+        },
+        {
+          "id": "r4",
+          "text": "8"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Les valeurs de ω sont 4, 1/2, π et π/4. Les quotients 2π/ω valent π/2, 4π, 2 et 8 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la fonction tangente, x ↦ tan x. Laquelle de ces affirmations est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan est croissante sur ]0, π[ privé de π/2",
+          "misconceptionTag": "math.trig.tangente-croissante-sur-tout-le-domaine"
+        },
+        {
+          "id": "b",
+          "text": "tan est croissante sur tout son domaine",
+          "misconceptionTag": "math.trig.tangente-croissante-sur-tout-le-domaine"
+        },
+        {
+          "id": "c",
+          "text": "tan est croissante sur ]π/2, 3π/2["
+        },
+        {
+          "id": "d",
+          "text": "tan est décroissante sur ]π/2, π["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "tan a pour période π : sa branche sur ]π/2, 3π/2[ recopie celle de ]−π/2, π/2[, croissante ✓. D'une branche à la suivante, elle retombe : tan(π/4) = 1 mais tan(3π/4) = −1.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "⭐⭐ Moyen : l’atelier des suites",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une suite commence par U₁ = 7, U₂ = 77, U₃ = 777 ; Uₙ s'écrit avec n chiffres 7. Quelle relation de récurrence la définit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uₙ₊₁ = Uₙ + 70",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ₊₁ = 11Uₙ",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ₊₁ = 10Uₙ + 7"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ₊₁ = 10Uₙ + 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ajouter un 7 à droite revient à multiplier par 10 puis à ajouter 7. La relation + 70 ne marche que de U₁ à U₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pièce de 20 mm passe sous une presse : chaque coup lui retire 3 % de son épaisseur. Quelle est l'épaisseur Uₙ, en mm, après n coups ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 − 0,6n",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "20 × 0,97ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "20 × 1,03ⁿ",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "20 × 0,03ⁿ",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Retirer 3 % multiplie l'épaisseur par 0,97 : la suite est géométrique et Uₙ = 20 × 0,97ⁿ. Retirer 0,6 mm à chaque coup supposerait une perte fixe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ∈ ℕ, on pose Sₙ = −2 − 2 × 1,5 − 2 × 1,5² − … − 2 × 1,5ⁿ. Quelle est la limite de la suite S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "−4",
+          "misconceptionTag": "math.suite.somme-infinie-sans-condition-sur-raison"
+        },
+        {
+          "id": "c",
+          "text": "4",
+          "misconceptionTag": "math.suite.somme-infinie-sans-condition-sur-raison"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La raison 1,5 dépasse 1 : la formule premier/(1 − q), qui donnerait 4, ne s'applique pas. Sₙ = −2 × (1 − 1,5ⁿ⁺¹)/(1 − 1,5) = 4 − 4 × 1,5ⁿ⁺¹ tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la limite de Uₙ = (2n² + 1)/(n + 3) − 2n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "+∞",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "1",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "−6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au même dénominateur, Uₙ = (1 − 6n)/(n + 3), dont la limite est −6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose Uₙ = 0,4ⁿ × 3ⁿ pour tout n ∈ ℕ. Quelle est la limite de U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "c",
+          "text": "1,2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0,4ⁿ tend vers 0 et 3ⁿ vers +∞ : c'est une forme indéterminée. On regroupe : Uₙ = (0,4 × 3)ⁿ = 1,2ⁿ, et 1,2 > 1, donc U tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "U₀ = 1 et Uₙ₊₁ = 3Uₙ + 4. Quelle est l'expression de Uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − 3ⁿ",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "3ⁿ + 4n",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "3ⁿ⁺¹ − 2"
+        },
+        {
+          "id": "d",
+          "text": "5 × 3ⁿ − 4",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3x + 4 = x donne α = −2. Vₙ = Uₙ + 2 est géométrique de raison 3 avec V₀ = 3, donc Vₙ = 3ⁿ⁺¹ et Uₙ = 3ⁿ⁺¹ − 2.",
+      "difficulty": 2
+    }
+  ]
+}

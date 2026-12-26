@@ -1,0 +1,173 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Emplois, ressources et classement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une nouvelle auto-école fait quatre opérations. Associe chacune à sa nature, parmi les emplois et les ressources.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Elle achète une voiture-école"
+        },
+        {
+          "id": "l2",
+          "text": "La banque lui prête de l'argent"
+        },
+        {
+          "id": "l3",
+          "text": "Elle encaisse des leçons de conduite"
+        },
+        {
+          "id": "l4",
+          "text": "Elle paie l'assurance de l'année"
+        },
+        {
+          "id": "r1",
+          "text": "Emploi provisoire : actif"
+        },
+        {
+          "id": "r2",
+          "text": "Ressource provisoire : passif"
+        },
+        {
+          "id": "r3",
+          "text": "Ressource définitive : produit"
+        },
+        {
+          "id": "r4",
+          "text": "Emploi définitif : charge"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La voiture-école dure : actif, emploi provisoire. L'emprunt devra être rendu : passif, ressource provisoire. Les leçons encaissées enrichissent (produit) et l'assurance est consommée (charge).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une quincaillerie réalise le même jour : achat de marchandises à crédit 1 350 D ; vente encaissée en espèces 640 D ; dépôt de 500 D de la caisse à la banque. Quel est le total inscrit au débit de tous les comptes, en D ?",
+      "answerKey": {
+        "value": 2490,
+        "unit": "D"
+      },
+      "explanation": "Débits : Achats 1 350, Caisse 640, Banque 500, soit 2 490 D. Le total des crédits (Fournisseurs, Ventes, Caisse) est aussi de 2 490 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un grossiste vend à crédit à la même boutique 1 750 D puis 930 D de marchandises. La boutique règle ensuite 1 200 D par chèque. Quelle créance le grossiste garde-t-il sur elle, en D ?",
+      "answerKey": {
+        "value": 1480,
+        "unit": "D"
+      },
+      "explanation": "Débit du compte Clients : 1 750 + 930 = 2 680 D. Crédit : 1 200 D. Il reste 2 680 − 1 200 = 1 480 D à recevoir.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise de transport a prêté de l'argent à un partenaire. Ce mois-ci, elle reçoit 60 D d'intérêts. Comment classer ces 60 D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une charge financière"
+        },
+        {
+          "id": "b",
+          "text": "Un produit d'exploitation"
+        },
+        {
+          "id": "c",
+          "text": "Un produit financier"
+        },
+        {
+          "id": "d",
+          "text": "Une charge d'exploitation"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les intérêts reçus enrichissent l'entreprise : c'est un produit. Ils viennent d'un prêt accordé et non de l'activité normale de transport : ce produit est financier.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un nouveau cybercafé liste ses ressources. Coche toutes les ressources provisoires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'apport en argent d'un associé"
+        },
+        {
+          "id": "b",
+          "text": "Les heures de connexion vendues"
+        },
+        {
+          "id": "c",
+          "text": "Les intérêts reçus sur un placement"
+        },
+        {
+          "id": "d",
+          "text": "La dette envers le vendeur des ordinateurs"
+        },
+        {
+          "id": "e",
+          "text": "Le loyer encaissé pour un coin loué à un voisin"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'apport vient d'un associé et la dette d'un fournisseur : ce sont des ressources provisoires. Les heures vendues, les intérêts reçus et le loyer encaissé enrichissent le cybercafé : ce sont des produits, ressources définitives.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un potier livre aujourd'hui des jarres à un hôtel, qui paiera dans 45 jours. Pour le potier, que se passe-t-il aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un flux réel sortant, sans flux financier ce jour"
+        },
+        {
+          "id": "b",
+          "text": "Un flux réel sortant et un flux financier entrant",
+          "misconceptionTag": "gestion.flux.credit-traite-comme-comptant"
+        },
+        {
+          "id": "c",
+          "text": "Un flux réel entrant, sans flux financier ce jour"
+        },
+        {
+          "id": "d",
+          "text": "Un flux financier entrant, sans flux réel ce jour"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les jarres quittent l'atelier : flux réel sortant. L'argent n'arrivera que dans 45 jours : aujourd'hui, le potier a seulement une créance sur l'hôtel.",
+      "difficulty": 2
+    }
+  ]
+}

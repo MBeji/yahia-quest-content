@@ -1,0 +1,133 @@
+{
+  "title": "Révision ⭐⭐ : Profondeur, surface et presse",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On a mesuré la pression à différentes profondeurs dans un liquide inconnu.\n<svg viewBox=\"0 0 340 245\"><title>Pression mesurée dans un liquide inconnu en fonction de la profondeur</title><path d=\"M70 178 L310 178\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 156 L310 156\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 134 L310 134\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 112 L310 112\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 90 L310 90\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 68 L310 68\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 46 L310 46\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"62\" y=\"160\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,4</text><text x=\"62\" y=\"116\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,8</text><text x=\"62\" y=\"72\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1,2</text><path d=\"M70 200 L70 46\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"70\" y=\"219\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M150 200 L150 46\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"150\" y=\"219\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M230 200 L230 46\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"230\" y=\"219\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M310 200 L310 46\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"310\" y=\"219\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><path d=\"M70 200 L321 200\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M330 200 L321 204.3 L321 195.7 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><path d=\"M70 200 L70 23\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M70 14 L74.3 23 L65.7 23 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><path d=\"M70 90 L310 63.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"70\" cy=\"90\" r=\"3.5\" fill=\"#0f6e56\"/><circle cx=\"310\" cy=\"63.6\" r=\"3.5\" fill=\"#0f6e56\"/><text x=\"72\" y=\"107\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1,00</text><text x=\"310\" y=\"54.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1,24</text><text x=\"62\" y=\"204\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"78\" y=\"18\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">p (10⁵ Pa)</text><text x=\"200\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">profondeur (m)</text></svg>\nQuelle est la masse volumique du liquide, en kg·m⁻³ ? (‖g⃗‖ = 10 N·kg⁻¹)",
+      "answerKey": {
+        "value": 800,
+        "tolerance": 8,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "De 0 à 3 m, la pression augmente de 0,24·10⁵ Pa = 24 000 Pa. Or Δp = ρ·‖g⃗‖·h : ρ = 24 000 / (10 × 3) = 800 kg·m⁻³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 10 m sous la surface d'un lac, la pression vaut 2,0·10⁵ Pa ; à la surface, elle vaut 1,0·10⁵ Pa. Que vaut-elle à 20 m de profondeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁵ Pa",
+          "misconceptionTag": "phys.hydro.pression-atmospherique-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁵ Pa"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁵ Pa",
+          "misconceptionTag": "phys.hydro.pression-atmospherique-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "5,0·10⁵ Pa"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque tranche de 10 m d'eau ajoute 1,0·10⁵ Pa à la pression de l'air : p = 1,0·10⁵ + 2 × 1,0·10⁵ = 3,0·10⁵ Pa. Doubler la profondeur ne double pas la pression totale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'eau seule exerce une force de 2,0 N sur un petit élément de paroi situé à 40 cm sous la surface libre. Quelle force exerce-t-elle sur un élément identique situé à 1,0 m sous la surface ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 N"
+        },
+        {
+          "id": "b",
+          "text": "0,80 N"
+        },
+        {
+          "id": "c",
+          "text": "3,0 N",
+          "misconceptionTag": "phys.hydro.longueur-prise-pour-h"
+        },
+        {
+          "id": "d",
+          "text": "5,0 N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pression due à l'eau seule, ρ·‖g⃗‖·h, est proportionnelle à la profondeur sous la surface libre. h passe de 0,40 à 1,0 m, soit 2,5 fois plus : la force devient 5,0 N.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une presse, le petit piston a une section de 5,0 cm² et le grand de 200 cm². À chaque coup, le petit piston descend de 8,0 cm, et des soupapes empêchent le grand de redescendre. Combien de coups faut-il pour monter la charge de 3,0 cm ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0,
+        "unit": "coups"
+      },
+      "explanation": "Volume chassé à chaque coup : 5,0 × 8,0 = 40 cm³. Montée du grand piston : 40 / 200 = 0,20 cm. Il faut 3,0 / 0,20 = 15 coups.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un réservoir opaque et fermé contient de l'eau surmontée d'air comprimé. Un tube de verre, ouvert à l'air libre en haut, part du bas du réservoir et s'élève à côté. Où l'eau se stabilise-t-elle dans le tube ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus haut que dans le réservoir"
+        },
+        {
+          "id": "b",
+          "text": "Au même niveau que dans le réservoir"
+        },
+        {
+          "id": "c",
+          "text": "Plus bas que dans le réservoir"
+        },
+        {
+          "id": "d",
+          "text": "Au niveau du fond du réservoir"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux surfaces ne sont pas au contact du même gaz. L'air comprimé presse plus que l'air libre : il faut une colonne d'eau supplémentaire côté tube, qui monte donc plus haut. Ce tube n'est donc pas ici un indicateur de niveau fidèle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boule est immobile, entièrement immergée dans l'eau. Que peut-on dire des forces pressantes exercées sur de petits éléments égaux de sa surface ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles visent le centre et sont toutes égales"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont toutes verticales et plus fortes en bas",
+          "misconceptionTag": "phys.hydro.force-pressante-mal-orientee"
+        },
+        {
+          "id": "c",
+          "text": "Elles visent le centre et sont plus fortes en bas"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont verticales et toutes égales",
+          "misconceptionTag": "phys.hydro.force-pressante-mal-orientee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque force est normale à la sphère, sa droite d'action passe donc par le centre. La pression croît avec la profondeur : les éléments du bas reçoivent des forces plus grandes.",
+      "difficulty": 2
+    }
+  ]
+}

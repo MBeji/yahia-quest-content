@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐⭐⭐ Élite : Le défi des limites",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour x > 0, on pose q(x) = 1/(√(x + 5) − √x). Quelle est la limite de q en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "1/5",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "1/√5",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En multipliant en haut et en bas par la quantité conjuguée, on obtient (√(x + 5) + √x)/5. Les deux racines dépassent tout nombre A dès que x > A² : la limite est +∞. Répondre 0, c'est croire que la différence √(x + 5) − √x tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "f(x) = (x² + ax − 15)/(x − 3) a une limite finie en 3. Que vaut cette limite ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Le dénominateur tend vers 0. Si le numérateur tendait vers un réel non nul, le quotient serait infini : il doit donc tendre vers 0, soit 9 + 3a − 15 = 0 et a = 2. Alors, pour x ≠ 3, f(x) = (x − 3)(x + 5)/(x − 3) = x + 5, qui tend vers 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x³ − 8)/(x² − 4x + 4). Donner la limite à gauche puis la limite à droite de f en 2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ puis −∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞ puis −∞",
+          "misconceptionTag": "math.lim.signe-du-denominateur-voisin"
+        },
+        {
+          "id": "c",
+          "text": "−∞ puis +∞"
+        },
+        {
+          "id": "d",
+          "text": "+∞ puis +∞",
+          "misconceptionTag": "math.lim.signe-du-denominateur-voisin"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≠ 2, f(x) = (x² + 2x + 4)/(x − 2). Le numérateur tend vers 12, et x − 2 est négatif à gauche, positif à droite : −∞ puis +∞.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = ((m − 2)x² + 3x + 1)/(x + 4). Quel couple (m ; limite) donne une limite finie à f en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; 1/4)",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "b",
+          "text": "(−2 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 1/4)",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une limite finie impose la disparition du terme en x² : m = 2. Alors f(x) = (3x + 1)/(x + 4), qui tend vers 3. Le quotient 1/4 des termes constants est la valeur en 0. Prendre m = −2 est une erreur de signe dans m − 2 = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que vaut lim x→4 (x² − 16)/(√(x + 5) − 3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "math.lim.termes-negligeables-gardes"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On multiplie par la quantité conjuguée : le dénominateur devient x − 4, qui se simplifie avec (x − 4)(x + 4). Il reste (x + 4)(√(x + 5) + 3), qui tend vers 8 × 6 = 48.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Calcul de lim x→1⁻ (x + 2)/(x² − 1). Étape 1 : x + 2 tend vers 3. Étape 2 : x² − 1 tend vers 0. Étape 3 : à gauche de 1 et près de 1, x² − 1 > 0. Étape 4 : la limite est +∞. Quelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour 0 < x < 1, on a x² < 1, donc x² − 1 < 0. Le dénominateur tend vers 0⁻ et la limite est −∞. La première étape fausse est donc l'étape 3 : l'erreur porte sur le signe du dénominateur.",
+      "difficulty": 3
+    }
+  ]
+}

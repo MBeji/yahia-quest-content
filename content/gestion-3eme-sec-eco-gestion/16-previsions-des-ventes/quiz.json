@@ -1,0 +1,142 @@
+{
+  "title": "Test de compréhension ⭐ : Les prévisions des ventes",
+  "questions": [
+    {
+      "prompt": "Nous sommes le 1er mars de l'année N chez un marchand de vélos. Quelle note de son carnet est une prévision des ventes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous avons vendu 90 vélos pendant tout le mois de février",
+          "misconceptionTag": "gestion.commercial.prevision-confondue-constat"
+        },
+        {
+          "id": "b",
+          "text": "Nous gardons 40 vélos au dépôt depuis ce matin"
+        },
+        {
+          "id": "c",
+          "text": "Nous pensons vendre 130 vélos au mois d'avril"
+        },
+        {
+          "id": "d",
+          "text": "Nous avons reçu 60 vélos de notre fournisseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une prévision anticipe des ventes à venir : celles d'avril. Les autres notes décrivent des ventes passées, un stock et une réception.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Nous sommes le 3 mars de l'année N. Une entreprise de peinture établit quatre prévisions. Laquelle est à moyen terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pots à livrer entre le 4 et le 9 mars N"
+        },
+        {
+          "id": "b",
+          "text": "Les pots à vendre d'avril à juin de l'année N",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Les pots à vendre pendant toute l'année N+1"
+        },
+        {
+          "id": "d",
+          "text": "Les pots à vendre de l'année N+1 à l'année N+5",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le moyen terme couvre l'année qui suit, parfois les deux prochaines : ici N+1. Quelques jours relèvent de l'immédiat, quelques mois du court terme, cinq ans du long terme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour la prévision de juin, un représentant annonce 40 caisses de 12 bouteilles. Un second annonce 600 bouteilles, mais il a oublié la commande ferme d'un hôtel : 5 caisses de 12. Après ajustement et regroupement, combien de bouteilles sont prévues ?",
+      "answerKey": {
+        "value": 1140,
+        "unit": "bouteilles"
+      },
+      "explanation": "On exprime tout en bouteilles : 40 × 12 = 480. Le second chiffre est corrigé : 600 + 5 × 12 = 660. Regroupement : 480 + 660 = 1 140 bouteilles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fabricant de parasols veut prévoir l'été prochain. Laquelle de ces actions relève d'une technique tournée vers le futur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relever ses factures d'été, mois par mois"
+        },
+        {
+          "id": "b",
+          "text": "Compter les parasols rapportés l'été dernier"
+        },
+        {
+          "id": "c",
+          "text": "Lire les statistiques de la branche de l'an passé"
+        },
+        {
+          "id": "d",
+          "text": "Demander aux hôtels ce qu'ils comptent acheter"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Demander ce que les clients comptent commander donne une estimation de l'avenir. Les factures, les statistiques de l'an passé et les retours décrivent des faits passés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le responsable d'un atelier de confitures doit commander les couvercles de juin. Chaque format de pot a son propre couvercle. Quelle prévision des ventes lui sert le mieux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En quantité, détaillée par format"
+        },
+        {
+          "id": "b",
+          "text": "En valeur, détaillée par format",
+          "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
+        },
+        {
+          "id": "c",
+          "text": "En quantité, détaillée par région"
+        },
+        {
+          "id": "d",
+          "text": "En valeur, détaillée par région",
+          "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut compter des pots, format par format, pour commander les bons couvercles. Des dinars ne disent pas combien de pots, et un détail par région ne dit pas quel format.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un détaillant d'articles de plage prévoit sa saison, prix et coûts d'achat HT à la pièce. Quel article lui apportera la plus grande marge commerciale totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaises : 300 pièces, achat 20 D, vente 24 D",
+          "misconceptionTag": "gestion.commercial.vente-jugee-sans-benefice"
+        },
+        {
+          "id": "b",
+          "text": "Parasols : 100 pièces, achat 30 D, vente 45 D"
+        },
+        {
+          "id": "c",
+          "text": "Glacières : 40 pièces, achat 50 D, vente 80 D"
+        },
+        {
+          "id": "d",
+          "text": "Nattes : 500 pièces, achat 10 D, vente 12 D",
+          "misconceptionTag": "gestion.commercial.vente-jugee-sans-benefice"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Marge totale = (prix de vente − coût d'achat) × quantité. Chaises : 1 200 D. Parasols : 1 500 D. Glacières : 1 200 D. Nattes : 1 000 D. Les parasols l'emportent, sans la plus grande quantité ni la plus grande marge à la pièce.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître de l'énergie",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un téléviseur en veille consomme 6 W, 20 h par jour, pendant 365 jours. Calcule l'énergie consommée par la veille sur l'année, en kWh, à 0,1 près.",
+      "answerKey": {
+        "value": 43.8,
+        "tolerance": 0.05,
+        "unit": "kWh"
+      },
+      "explanation": "Eₑ = 6 × 20 × 365 = 43 800 Wh = 43,8 kWh. Une petite puissance finit par compter quand la durée est longue.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une ligne 220 V, seuls une lampe de 100 W et un appareil de chauffage fonctionnent. Le disque du compteur (c = 2 Wh/tr) fait 30 tours en 5 minutes. Calcule l'intensité dans l'appareil de chauffage, en ampère, à 0,01 près.",
+      "answerKey": {
+        "value": 2.82,
+        "tolerance": 0.01,
+        "unit": "A"
+      },
+      "explanation": "Puissance totale : Eₑ = 30 × 2 = 60 Wh en 5/60 h, soit 𝒫 = 60 × 12 = 720 W. L'appareil reçoit 720 − 100 = 620 W et I = 620 / 220 ≈ 2,82 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une prise 220 V est protégée par un fusible de 16 A. On y branche en dérivation des radiateurs de 1000 W chacun (chauffage : 𝒫 = U·I). Combien de radiateurs peut-on faire fonctionner ensemble, au maximum, sans dépasser 16 A ?",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0,
+        "unit": "radiateurs"
+      },
+      "explanation": "Puissance maximale : 220 × 16 = 3520 W. Trois radiateurs demandent 3000 W, soit 13,6 A ; quatre demanderaient 4000 W, soit 18,2 A. On peut en brancher 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un lave-linge dont la notice indique 2000 W n'a consommé que 1,2 kWh pendant un cycle de 90 minutes. Quelle explication est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa puissance maximale n'est appelée qu'une partie du cycle"
+        },
+        {
+          "id": "b",
+          "text": "L'énergie dissipée en chaleur n'est pas comptée par le compteur",
+          "misconceptionTag": "phys.joule.actif-passif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Il est resté en surtension pendant toute la durée du cycle",
+          "misconceptionTag": "phys.pui.sous-surtension-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Il a reçu 2000 W en continu pendant les 90 minutes du cycle",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec 2 kW pendant 1,5 h on aurait 3 kWh. La consommation de 1,2 kWh correspond à une puissance moyenne de 0,8 kW : le chauffage de l'eau, très puissant, ne fonctionne qu'une partie du temps. Le compteur enregistre toute l'énergie, chaleur comprise.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En une journée, quel appareil consomme le plus d'énergie : fer de 1500 W pendant 20 min, réfrigérateur dont le moteur de 150 W tourne 6 h, lampe de 60 W pendant 10 h ou four de 2000 W pendant 12 min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le four de 2000 W",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Le fer de 1500 W",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Le réfrigérateur"
+        },
+        {
+          "id": "d",
+          "text": "La lampe de 60 W"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Fer : 1500 × 20/60 = 500 Wh. Réfrigérateur : 150 × 6 = 900 Wh. Lampe : 60 × 10 = 600 Wh. Four : 2000 × 12/60 = 400 Wh. Le réfrigérateur, peu puissant mais longtemps en marche, l'emporte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une batterie chargée débite 0,4 A pendant 5 h sous 3,7 V. Avec la même énergie, pendant combien d'heures alimenterait-elle un appareil de 0,5 W ? Réponse en heures (valeur exacte).",
+      "answerKey": {
+        "value": 14.8,
+        "tolerance": 0.05,
+        "unit": "h"
+      },
+      "explanation": "Eₑ = U·I·Δt = 3,7 × 0,4 × 5 = 7,4 Wh. Pour un appareil de 0,5 W, Δt = Eₑ / 𝒫 = 7,4 / 0,5 = 14,8 h.",
+      "difficulty": 3
+    }
+  ]
+}

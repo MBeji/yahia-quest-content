@@ -1,0 +1,190 @@
+{
+  "title": "Test de compréhension ⭐ : Les flux et la partie double",
+  "questions": [
+    {
+      "prompt": "Le garage Hamdi note quatre mouvements. Lequel est un flux interne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des pneus livrés par un grossiste de Sousse"
+        },
+        {
+          "id": "b",
+          "text": "Des pneus portés de la réserve à l'atelier"
+        },
+        {
+          "id": "c",
+          "text": "Un chèque remis à la société d'assurance"
+        },
+        {
+          "id": "d",
+          "text": "Une voiture réparée rendue à son client"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un flux interne reste dans l'entreprise : les pneus passent de la réserve à l'atelier du même garage. Le grossiste, l'assureur et le client sont des partenaires : les autres flux sont externes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'imprimerie Chaabane note quatre mouvements. Lequel est un flux financier pour elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les rames de papier livrées par le grossiste",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "b",
+          "text": "La réparation de la presse par un technicien",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Les affiches imprimées remises à un client",
+          "misconceptionTag": "gestion.flux.reel-financier-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le virement envoyé à la société de transport"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un flux financier porte de la monnaie ou un autre moyen de règlement, comme un virement. Le papier et les affiches sont des biens, la réparation est un service : ce sont des flux réels.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque terme du compte en T à sa signification.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Débit"
+        },
+        {
+          "id": "l2",
+          "text": "Crédit"
+        },
+        {
+          "id": "l3",
+          "text": "Compte débiteur"
+        },
+        {
+          "id": "l4",
+          "text": "Compte créditeur"
+        },
+        {
+          "id": "r1",
+          "text": "Colonne de gauche, qui reçoit les emplois"
+        },
+        {
+          "id": "r2",
+          "text": "Colonne de droite, qui reçoit les ressources"
+        },
+        {
+          "id": "r3",
+          "text": "Le total de gauche dépasse celui de droite"
+        },
+        {
+          "id": "r4",
+          "text": "Le total de droite dépasse celui de gauche"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le débit est à gauche et reçoit les emplois ; le crédit est à droite et reçoit les ressources. Un compte est débiteur quand le total du débit l'emporte, créditeur quand c'est le total du crédit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans les comptes de l'épicerie Dridi, une opération a pour emploi Clients et pour ressource Ventes. Quelle est cette opération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une vente que le client paiera plus tard"
+        },
+        {
+          "id": "b",
+          "text": "Un chèque reçu pour une vente ancienne",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "c",
+          "text": "Une vente encaissée en espèces le jour même"
+        },
+        {
+          "id": "d",
+          "text": "Un achat à payer plus tard au fournisseur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La ressource Ventes montre qu'il s'agit d'une vente. L'emploi est Clients, et non Caisse ou Banque : l'argent n'est pas encore entré, l'épicerie a une créance. Un chèque pour une vente ancienne donnerait Banque et Clients.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le compte Banque du studio photo Belhaj porte, dans cet ordre : au débit 2 000 D, 750 D et 1 250 D, puis au crédit 900 D, 400 D et 2 100 D. Quel est l'état du compte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Débiteur, car 4 000 D dépasse 3 400 D"
+        },
+        {
+          "id": "b",
+          "text": "Créditeur, car la dernière ligne est au crédit"
+        },
+        {
+          "id": "c",
+          "text": "Créditeur, car 4 000 D dépasse 3 400 D"
+        },
+        {
+          "id": "d",
+          "text": "Débiteur, car la première ligne est au débit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Débit : 2 000 + 750 + 1 250 = 4 000 D. Crédit : 900 + 400 + 2 100 = 3 400 D. On compare les totaux, jamais une seule ligne : le débit l'emporte, le compte est débiteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La mercerie Sellami inscrit 500 D au débit du compte Achats de marchandises. Que faut-il encore pour respecter la partie double ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 D au débit d'un autre compte",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "b",
+          "text": "500 D au crédit d'un autre compte"
+        },
+        {
+          "id": "c",
+          "text": "500 D au crédit du même compte Achats"
+        },
+        {
+          "id": "d",
+          "text": "1 000 D au crédit d'un autre compte"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Toute opération touche au moins deux comptes : un débit et un crédit de même montant. Au débit d'Achats répond donc un crédit de 500 D dans un autre compte, celui de l'origine (Caisse, Banque ou Fournisseurs).",
+      "difficulty": 2
+    }
+  ]
+}

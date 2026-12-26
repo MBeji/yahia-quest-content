@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Gardien de l'axe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un disque de rayon 20 cm porte un tambour de rayon 8,0 cm, de même axe. Au bord du disque, F⃗₁ = 12 N est tangente et F⃗₂ = 10 N fait 30° avec le rayon : toutes deux tendent à le faire tourner dans le même sens. Quelle force tangente au tambour, en sens contraire, assure l'équilibre, en N ?",
+      "answerKey": {
+        "value": 42.5,
+        "tolerance": 0.1,
+        "unit": "N"
+      },
+      "explanation": "Bras de levier : 0,20 m pour F⃗₁, 0,20 × sin 30° = 0,10 m pour F⃗₂, 0,080 m pour la force cherchée F. Donc 12 × 0,20 + 10 × 0,10 = F × 0,080, soit F = 3,4 / 0,080 = 42,5 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une barrière homogène de 3,0 m et 12 kg tourne autour d'un axe situé à 0,50 m de son bout A. Un contrepoids ponctuel fixé en A la tient horizontale sans autre appui. Avec ‖g⃗‖ = 10 N·kg⁻¹, quelle est la valeur de la réaction de l'axe, en N ?",
+      "answerKey": {
+        "value": 360,
+        "tolerance": 2,
+        "unit": "N"
+      },
+      "explanation": "G est à 1,0 m de l'axe et A à 0,50 m : m × 0,50 = 12 × 1,0, donc m = 24 kg. Puis ∑F⃗ = 0⃗ : la réaction, verticale vers le haut, vaut (24 + 12) × 10 = 360 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une planche homogène de poids 150 N pivote autour de son milieu. Ana, de poids 300 N, assise à 1,2 m de l'axe, est équilibrée par Ben assis de l'autre côté à 0,90 m. Quelle est la valeur de la réaction de l'axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "850 N"
+        },
+        {
+          "id": "b",
+          "text": "700 N",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "750 N",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "d",
+          "text": "250 N",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les moments donnent 300 × 1,2 = P × 0,90, donc le poids de Ben est 400 N. La réaction porte les trois poids : 300 + 400 + 150 = 850 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur tourne à vitesse constante. Sur sa poulie de rayon 12 cm, un frein exerce une force tangente de 8,0 N ; les paliers ajoutent un moment résistant de 0,14 N·m. Quel est le moment du couple moteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus de 1,10 N·m, sinon il s'arrêterait",
+          "misconceptionTag": "phys.stat.condition-moments-crue-suffisante"
+        },
+        {
+          "id": "b",
+          "text": "0,96 N·m, autant que le frein seul",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "c",
+          "text": "1,10 N·m, autant que les résistances"
+        },
+        {
+          "id": "d",
+          "text": "0,82 N·m, frein moins les paliers",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À vitesse constante, la somme des moments est nulle : le moment moteur compense 8,0 × 0,12 = 0,96 N·m et 0,14 N·m, soit 1,10 N·m. Aucun excédent n'est nécessaire pour entretenir la rotation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une brouette chargée pèse 600 N ; son centre d'inertie est à 40 cm de l'axe de la roue. Le maçon soulève les poignées, à 140 cm de l'axe, par une force verticale. Immobile, quelle force verticale le sol exerce-t-il sur la roue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "171 N",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "600 N",
+          "misconceptionTag": "phys.stat.reaction-axe-force-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "771 N",
+          "misconceptionTag": "phys.stat.moments-mal-combines"
+        },
+        {
+          "id": "d",
+          "text": "429 N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Autour de l'axe de la roue : F × 1,40 = 600 × 0,40, donc F ≈ 171 N. Le sol porte le reste : 600 − 171 ≈ 429 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un treuil de rayon 12 cm à manivelle de 45 cm, un ouvrier peut exercer au plus 160 N, perpendiculairement à la manivelle. Avec ‖g⃗‖ = 10 N·kg⁻¹, quelle masse maximale peut-il monter lentement, en kg ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "kg"
+      },
+      "explanation": "L'équilibre donne F × L = m‖g⃗‖ × r, donc m = 160 × 0,45 / (10 × 0,12) = 60 kg.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître du relief",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "f est une fonction bicarrée ax⁴ + bx² + c. Voici son tableau de variation sur [0 ; +∞[.\n<svg viewBox=\"0 0 310 128\"><title>Tableau de variation de f sur [0 ; +∞[</title><rect x=\"4\" y=\"4\" width=\"302\" height=\"120\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"4\" y1=\"28\" x2=\"306\" y2=\"28\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"4\" y1=\"52\" x2=\"306\" y2=\"52\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"4\" x2=\"44\" y2=\"124\" stroke=\"#475569\" stroke-width=\"1.2\"/><text x=\"24\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">x</text><text x=\"24\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">f′(x)</text><text x=\"24\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">f(x)</text><text x=\"62\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">0</text><text x=\"172\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"282\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">+∞</text><text x=\"117\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">−</text><text x=\"227\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">+</text><text x=\"172\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">0</text><text x=\"62\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">3</text><text x=\"172\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">−13</text><text x=\"282\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">+∞</text><line x1=\"79\" y1=\"74\" x2=\"155\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"155,100 149,94 146,101\" fill=\"#b45309\"/><line x1=\"189\" y1=\"100\" x2=\"265\" y2=\"74\" stroke=\"#b45309\" stroke-width=\"1.8\"/><polygon points=\"265,74 256,73 259,80\" fill=\"#b45309\"/></svg>\nCalcule f(1).",
+      "answerKey": {
+        "value": -4
+      },
+      "explanation": "f(0) = 3 donne c = 3. f′(x) = 4ax³ + 2bx s'annule en 2 : b = −8a. f(2) = 16a + 4b + 3 = −13 donne −16a = −16, donc a = 1 et b = −8. Ainsi f(1) = 1 − 8 + 3 = −4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On définit f par :\nf(x) = 4 − x si x < 0\nf(x) = −x² + 2x + 4 si x ≥ 0\nPour quels réels α l'équation f(x) = α a-t-elle exactement trois solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]4 ; 5["
+        },
+        {
+          "id": "b",
+          "text": "[4 ; 5]"
+        },
+        {
+          "id": "c",
+          "text": "]5 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 4["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]−∞ ; 0[, f décroît et prend les valeurs de ]4 ; +∞[. Sur [0 ; +∞[, f monte de 4 à 5 puis descend vers −∞. Trois solutions pour 4 < α < 5. En α = 4 ou 5 il y en a deux ; au-delà de 5 une seule, comme en dessous de 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions de l'inéquation suivante ?\n−x³ + 4x² + 7x − 10 ≥ 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−2 ; 1] ∪ [5 ; +∞[",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "b",
+          "text": "]−∞ ; −2] ∪ [1 ; 5]"
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; −5] ∪ [−1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "[−2 ; 5]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 est solution apparente : l'expression vaut −(x − 1)(x + 2)(x − 5). Le tableau de signes, avec le coefficient −1, donne ]−∞ ; −2] ∪ [1 ; 5]. L'oubli du signe moins donne [−2 ; 1] ∪ [5 ; +∞[ ; des racines de signes opposés donnent ]−∞ ; −5] ∪ [−1 ; 2].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour quels réels m la droite y = mx coupe-t-elle la courbe de la fonction suivante en exactement trois points ?\nf(x) = x³ − 4x²",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−4 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[−4 ; 0[ ∪ ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−4 ; 0[ ∪ ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 0[ ∪ ]0 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x³ − 4x² = mx s'écrit x(x² − 4x − m) = 0 : 0 est solution. Il faut deux autres solutions, non nulles, de x² − 4x = m. La parabole y = x² − 4x a pour sommet (2 ; −4) : il y en a deux si m > −4. Pour m = 0, l'une d'elles est 0, d'où l'exclusion ; garder ]−4 ; +∞[ l'oublie. Pour m = −4, on n'a que x = 0 et x = 2. Exclure seulement 0 oublie la condition m > −4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de la fonction suivante a deux points d'inflexion. Les tangentes en ces deux points se coupent sur l'axe (O, j⃗). Calcule l'ordonnée de ce point commun.\nf(x) = x⁴ − 24x² + 7",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "f″(x) = 12x² − 48 change de signe en 2 et en −2. f(2) = −73 et f′(2) = 32 − 96 = −64. La tangente en 2 est y = −64(x − 2) − 73 = −64x + 55, et sa symétrique y = 64x + 55. Elles se coupent en (0 ; 55).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour chaque réel m, on pose fₘ(x) = x² + mx − 2m + 3. Toutes les courbes passent par un même point. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 7)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 4)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; 7)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit fₘ(x) = x² + 3 + m(x − 2). Le résultat ne dépend plus de m quand x = 2, et vaut alors 4 + 3 = 7. En x = 0 ou x = −2, le terme m(x − 2) dépend encore de m ; (2 ; 4) oublie le terme + 3.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "title": "Compréhension ⭐ : Droites et plans de l'espace",
+  "questions": [
+    {
+      "prompt": "Une tringle a la direction de l'axe (O, j⃗) et traverse le point A(3, 1, −2). Laquelle de ces écritures la décrit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3α ; y = 1 + α ; z = −2α",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        },
+        {
+          "id": "b",
+          "text": "x = 3 + α ; y = 1 ; z = −2",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "x = 3 ; y = 1 + α ; z = −2"
+        },
+        {
+          "id": "d",
+          "text": "x = 3 ; y = 1 ; z = −2 + α",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le vecteur directeur est j⃗(0, 1, 0) : seule l'ordonnée dépend de α, et x = 3 ; y = 1 + α ; z = −2. L'écriture x = 3α ; y = 1 + α ; z = −2α est celle d'une droite passant par (0, 1, 0) et dirigée par (3, 1, −2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel ensemble définit le système x + y − 1 = 0 et −2x − 2y + 2 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ensemble vide",
+          "misconceptionTag": "math.esp.plans-proportionnels-crus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une droite de l'espace"
+        },
+        {
+          "id": "c",
+          "text": "Un plan de l'espace"
+        },
+        {
+          "id": "d",
+          "text": "Un point de l'espace",
+          "misconceptionTag": "math.esp.deux-plans-crus-secants-en-un-point"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En multipliant x + y − 1 = 0 par −2, on obtient −2x − 2y + 2 = 0 : les deux équations sont celles du même plan. Le système définit donc ce plan tout entier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En quel point le plan P : 3x − y + 2z − 6 = 0 coupe-t-il l'axe (O, j⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, 6, 0)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "(2, 0, 0)",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "(0, 0, 3)",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "d",
+          "text": "(0, −6, 0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur l'axe (O, j⃗), x = 0 et z = 0 : −y − 6 = 0, donc y = −6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la position relative des plans P : x − 2y + 4 = 0 et Q : x − 2z + 4 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sécants suivant une droite"
+        },
+        {
+          "id": "b",
+          "text": "Confondus",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "Strictement parallèles"
+        },
+        {
+          "id": "d",
+          "text": "Sécants en un seul point",
+          "misconceptionTag": "math.esp.deux-plans-crus-secants-en-un-point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les triplets (1, −2, 0) et (1, 0, −2) ne sont pas proportionnels : les plans sont sécants, et deux plans sécants ont toute une droite en commun.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u⃗(1, 0, 2) et v⃗(0, 3, 1). Quel est l'ensemble des points M tels que AM⃗ = α.u⃗ + α.v⃗, avec α ∈ ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan P(A, u⃗, v⃗)",
+          "misconceptionTag": "math.esp.un-parametre-compte-pour-deux"
+        },
+        {
+          "id": "b",
+          "text": "La droite D(A, u⃗ + v⃗)"
+        },
+        {
+          "id": "c",
+          "text": "La droite D(A, u⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Les droites D(A, u⃗) et D(A, v⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AM⃗ = α.(u⃗ + v⃗) : un seul paramètre, donc une droite, dirigée par u⃗ + v⃗(1, 3, 3). Il faudrait deux paramètres indépendants pour parcourir le plan.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Parmi ces plans, lequel admet k⃗(0, 0, 1) comme vecteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 5",
+          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
+        },
+        {
+          "id": "b",
+          "text": "x + z = 5",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "x + y = 5"
+        },
+        {
+          "id": "d",
+          "text": "y − z = 0",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "k⃗(0, 0, 1) est un vecteur du plan quand le coefficient de z est nul : c'est le cas de x + y = 5. Pour z = 5, le test donne 1 ≠ 0.",
+      "difficulty": 2
+    }
+  ]
+}

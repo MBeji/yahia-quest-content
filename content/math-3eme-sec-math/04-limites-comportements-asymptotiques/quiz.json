@@ -1,0 +1,183 @@
+{
+  "title": "⭐ Compréhension : limites et asymptotes",
+  "questions": [
+    {
+      "prompt": "Que vaut lim x→−∞ (x − 5)³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞",
+          "misconceptionTag": "math.ana.puissance-moins-infini-parite"
+        },
+        {
+          "id": "b",
+          "text": "−125"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand x tend vers −∞, x − 5 prend des valeurs négatives de plus en plus grandes en valeur absolue. L'exposant 3 est impair, donc le cube reste négatif : la limite est −∞. La valeur −125 est celle en x = 0.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "f est une fonction et C sa courbe. Associe à chaque limite ce qu'elle dit de C.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "lim x→+∞ f(x) = 4"
+        },
+        {
+          "id": "l2",
+          "text": "lim x→4⁺ f(x) = +∞"
+        },
+        {
+          "id": "l3",
+          "text": "lim x→+∞ (f(x) − 4x) = 0"
+        },
+        {
+          "id": "l4",
+          "text": "lim x→+∞ (f(x) − x − 4) = 0"
+        },
+        {
+          "id": "r1",
+          "text": "La droite y = 4 est asymptote à C"
+        },
+        {
+          "id": "r2",
+          "text": "La droite x = 4 est asymptote à C"
+        },
+        {
+          "id": "r3",
+          "text": "La droite y = 4x est asymptote à C"
+        },
+        {
+          "id": "r4",
+          "text": "La droite y = x + 4 est asymptote à C"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Une limite finie à l'infini donne une asymptote horizontale y = 4. Une limite infinie en 4 donne une asymptote verticale x = 4. Quand f(x) − (αx + β) tend vers 0, la droite y = αx + β est asymptote oblique : ici y = 4x, puis y = x + 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur ]−∞, a]. Quelle phrase, où x désigne un réel de ]−∞, a], définit lim x→−∞ f(x) = −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout A > 0, il existe B < 0 tel que x < B entraîne f(x) > A"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout B < 0, il existe A < 0 tel que x < B entraîne f(x) < A"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout A < 0, il existe B < 0 tel que x > B entraîne f(x) < A"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout A < 0, il existe B < 0 tel que x < B entraîne f(x) < A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On se donne un seuil A négatif, aussi bas qu'on veut. On doit trouver B négatif tel que f(x) passe sous A dès que x est à gauche de B. Avec f(x) > A et A > 0, on définirait la limite +∞.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la limite en +∞ de la fonction f définie sur ]−2, +∞[ par f(x) = 7 − 3/(x + 2)² ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "(x + 2)² tend vers +∞, donc 3/(x + 2)² tend vers 0. Par différence, f(x) tend vers 7.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "g est définie sur ℝ \\ {−2} par g(x) = 1/(x + 2)³ et C est sa courbe. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim x→−2⁺ g(x) = +∞"
+        },
+        {
+          "id": "b",
+          "text": "lim x→−2⁻ g(x) = +∞"
+        },
+        {
+          "id": "c",
+          "text": "lim x→+∞ g(x) = 0"
+        },
+        {
+          "id": "d",
+          "text": "La droite x = −2 est asymptote à C"
+        },
+        {
+          "id": "e",
+          "text": "La droite y = −2 est asymptote à C"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "À droite de −2, (x + 2)³ est positif et proche de 0 : g(x) tend vers +∞. À gauche, il est négatif : g(x) tend vers −∞. En +∞, g(x) tend vers 0, donc l'asymptote horizontale est y = 0. La droite x = −2 est l'asymptote verticale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux fonctions f et g vérifient lim x→+∞ f(x) = +∞ et lim x→+∞ g(x) = −∞. Que peut-on dire de f + g en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme tend toujours vers le réel 0",
+          "misconceptionTag": "math.ana.infini-moins-infini-nul"
+        },
+        {
+          "id": "b",
+          "text": "Sa limite dépend des fonctions f et g"
+        },
+        {
+          "id": "c",
+          "text": "La somme tend toujours vers +∞ en +∞"
+        },
+        {
+          "id": "d",
+          "text": "La somme tend toujours vers −∞ en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les tableaux ne donnent rien pour ce cas. Avec f(x) = x + 1 et g(x) = −x, la somme tend vers 1. Avec f(x) = 2x et g(x) = −x, elle tend vers +∞. Il faut donc transformer l'expression de chaque somme.",
+      "difficulty": 2
+    }
+  ]
+}

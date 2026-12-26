@@ -1,0 +1,166 @@
+{
+  "title": "⭐⭐⭐ Boss : équations et angles orientés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien l'équation sin 2x = cos x a-t-elle de solutions dans ]−π, π] ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "sin 2x = 2 sin x cos x, donc cos x (2 sin x − 1) = 0. cos x = 0 donne −π/2 et π/2. sin x = 1/2 donne π/6 et 5π/6. Il y a 4 solutions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Résous cos x + √3 sin x = √3 dans ]−π, π]. Quel ensemble obtiens-tu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{π/6 ; π/2}"
+        },
+        {
+          "id": "b",
+          "text": "{−π/2 ; −π/6}",
+          "misconceptionTag": "math.trig.decalage-equation-mauvais-sens"
+        },
+        {
+          "id": "c",
+          "text": "{0 ; π/3}",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "d",
+          "text": "{π/2}",
+          "misconceptionTag": "math.trig.antecedent-symetrique-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos x + √3 sin x = 2 cos(x − π/3). L'équation s'écrit cos(x − π/3) = √3/2, donc x − π/3 = ±π/6 (modulo 2π). On obtient π/2 et π/6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct (O, i⃗, j⃗), les points A et B ont pour coordonnées polaires (4, π/12) et (6, 5π/12). Calcule AB².",
+      "answerKey": {
+        "value": 28
+      },
+      "explanation": "(OA⃗, OB⃗) ≡ 5π/12 − π/12 = π/3 [2π]. AB² = OA² + OB² − 2 OA⃗.OB⃗ = 16 + 36 − 2 × 24 × 1/2 = 28.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "u⃗ et v⃗ sont deux vecteurs non nuls du plan orienté. On donne le couple (u⃗.v⃗ ; dét(u⃗, v⃗)). Associe chaque couple à la mesure principale de (u⃗, v⃗).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(−1 ; √3)"
+        },
+        {
+          "id": "l2",
+          "text": "(√3 ; −1)"
+        },
+        {
+          "id": "l3",
+          "text": "(−2 ; −2)"
+        },
+        {
+          "id": "l4",
+          "text": "(0 ; −3)"
+        },
+        {
+          "id": "r3",
+          "text": "−3π/4"
+        },
+        {
+          "id": "r1",
+          "text": "2π/3"
+        },
+        {
+          "id": "r4",
+          "text": "−π/2"
+        },
+        {
+          "id": "r2",
+          "text": "−π/6"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le cosinus a le signe de u⃗.v⃗ et le sinus celui de dét(u⃗, v⃗). On divise les deux nombres par ‖u⃗‖ × ‖v⃗‖ = √((u⃗.v⃗)² + dét(u⃗, v⃗)²), puis on lit l'angle. Pour (−1 ; √3), on divise par √(1 + 3) = 2 : le cosinus vaut −1/2, le sinus √3/2, donc l'angle est 2π/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "x est un réel de ]π/2, π[ tel que cos x = −1/3. Que vaut sin 2x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4√2/9"
+        },
+        {
+          "id": "b",
+          "text": "−4√2/9"
+        },
+        {
+          "id": "c",
+          "text": "−2√2/9",
+          "misconceptionTag": "math.trig.formule-addition-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "4√2/3",
+          "misconceptionTag": "math.trig.formule-addition-mal-appliquee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur ]π/2, π[, sin x > 0 : sin x = √(1 − 1/9) = 2√2/3. Donc sin 2x = 2 sin x cos x = 2 × (2√2/3) × (−1/3) = −4√2/9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'inéquation sin(x + π/3) < 1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−π, π/6[ ∪ ]5π/6, π]"
+        },
+        {
+          "id": "b",
+          "text": "]−5π/6, π/2[",
+          "misconceptionTag": "math.trig.decalage-equation-mauvais-sens"
+        },
+        {
+          "id": "c",
+          "text": "]−π/6, π/2["
+        },
+        {
+          "id": "d",
+          "text": "]−π, −π/6[ ∪ ]π/2, π]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec X = x + π/3, sin X < 1/2 pour X dans ]5π/6, 13π/6[ à 2kπ près. Donc x est dans ]π/2, 11π/6[ à 2kπ près. Ramené à ]−π, π], cela donne ]−π, −π/6[ ∪ ]π/2, π].",
+      "difficulty": 3
+    }
+  ]
+}

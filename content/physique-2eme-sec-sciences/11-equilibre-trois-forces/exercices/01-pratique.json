@@ -1,0 +1,119 @@
+{
+  "title": "Pratique ⭐ : Trois forces en présence",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un solide est en équilibre sous trois forces. Dans des axes perpendiculaires, les coordonnées en newtons de deux d'entre elles sont F⃗₁(6 ; 0) et F⃗₂(−2 ; 3). Quelle est, en N, la valeur de F⃗₃ ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "La somme est nulle sur chaque axe : F₃ₓ = −(6 − 2) = −4 et F₃ᵧ = −(0 + 3) = −3. D'où ‖F⃗₃‖ = √(4² + 3²) = 5 N.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un tableau est suspendu par deux fils accrochés à deux clous différents. Prolongées, les droites des deux fils se coupent en un point I. Où se trouve le centre d'inertie G du tableau à l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur l'horizontale qui passe par I"
+        },
+        {
+          "id": "b",
+          "text": "Au milieu du segment joignant les clous"
+        },
+        {
+          "id": "c",
+          "text": "Sur la verticale qui passe par I"
+        },
+        {
+          "id": "d",
+          "text": "Forcément au point I lui-même"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois droites d'action sont concourantes : la droite du poids passe donc par I. Or le poids est vertical et appliqué en G : G est sur la verticale de I, sans être obligatoirement en I.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un lampion de 3,0 kg est accroché au milieu d'un câble tendu entre deux poteaux ; chaque moitié du câble fait 20° avec l'horizontale. ‖g⃗‖ = 10 N·kg⁻¹ (sin 20° ≈ 0,342). Quelle est, en N, au dixième, la tension d'une moitié ?",
+      "answerKey": {
+        "value": 43.9,
+        "tolerance": 0.2,
+        "unit": "N"
+      },
+      "explanation": "Poids : 30 N. Les deux tensions ont même valeur T par symétrie et leurs composantes verticales portent le poids : 2 T sin 20° = 30, donc T = 30 / 0,684 ≈ 43,9 N, plus que le poids lui-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide est retenu par un fil (tension T⃗₁) qui monte vers la gauche en faisant l'angle β avec l'horizontale, et par un fil horizontal tiré vers la droite (tension T⃗₂). Quelle équation obtient-on sur l'axe horizontal orienté vers la droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "‖T⃗₂‖ − ‖T⃗₁‖ cos β = 0"
+        },
+        {
+          "id": "b",
+          "text": "‖T⃗₂‖ − ‖T⃗₁‖ sin β = 0",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "c",
+          "text": "‖T⃗₂‖ + ‖T⃗₁‖ cos β = 0"
+        },
+        {
+          "id": "d",
+          "text": "‖T⃗₂‖ − ‖T⃗₁‖ = 0",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'angle β est mesuré avec l'horizontale : la composante horizontale de T⃗₁ vaut ‖T⃗₁‖ cos β, dirigée vers la gauche, donc négative : ‖T⃗₂‖ − ‖T⃗₁‖ cos β = 0. Le poids, vertical, n'intervient pas sur cet axe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une brique seule, sur une table, commence à glisser quand on la tire avec 6 N. On prend deux briques identiques : d'abord empilées, puis côte à côte et liées, tirées ensemble horizontalement. Quelles tractions limites obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 N empilées et 24 N côte à côte",
+          "misconceptionTag": "phys.equi.frottement-depend-aire"
+        },
+        {
+          "id": "b",
+          "text": "12 N empilées et 12 N côte à côte"
+        },
+        {
+          "id": "c",
+          "text": "6 N empilées et 12 N côte à côte",
+          "misconceptionTag": "phys.equi.frottement-depend-aire"
+        },
+        {
+          "id": "d",
+          "text": "6 N empilées et 6 N côte à côte"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La traction limite est proportionnelle à la force pressante et ne dépend pas de l'aire de contact. Dans les deux montages le poids est doublé : la limite vaut 12 N à chaque fois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une caisse de 30 kg est retenue sur une rampe sans frottement par un treuil qui tire parallèlement à la rampe. Le treuil ne peut pas fournir plus de 147 N. ‖g⃗‖ = 9,8 N·kg⁻¹. Quelle est, en degrés, l'inclinaison maximale de la rampe ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "Poids : 30 × 9,8 = 294 N. On doit avoir 294 × sin α ≤ 147, soit sin α ≤ 0,50 : α vaut au plus 30°.",
+      "difficulty": 2
+    }
+  ]
+}

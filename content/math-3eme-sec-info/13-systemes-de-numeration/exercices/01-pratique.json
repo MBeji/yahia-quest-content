@@ -1,0 +1,177 @@
+{
+  "title": "⭐ Exercice : Premiers changements de base",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Donner l'écriture décimale du nombre (247)ʰᵘⁱᵗ.",
+      "answerKey": {
+        "value": 167
+      },
+      "explanation": "(247)ʰᵘⁱᵗ = 2×8² + 4×8 + 7 = 128 + 32 + 7 = 167. Le chiffre de droite compte les unités, pas les huitaines.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est l'écriture en base deux du nombre décimal 37 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "101001",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "100101"
+        },
+        {
+          "id": "c",
+          "text": "100111"
+        },
+        {
+          "id": "d",
+          "text": "100001"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Divisions par 2 : 37 = 2×18 + 1, 18 = 2×9 + 0, 9 = 2×4 + 1, 4 = 2×2 + 0, 2 = 2×1 + 0, dernier quotient 1. En remontant : 100101 (32 + 4 + 1 = 37). L'écriture 101001 lit les restes dans l'ordre du calcul et vaut 41 ; 100111 vaut 39 et 100001 vaut 33.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque écriture à sa valeur en base dix.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(21)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "l2",
+          "text": "(21)ˢᵉⁱᶻᵉ"
+        },
+        {
+          "id": "l3",
+          "text": "(10101)ᵈᵉᵘˣ"
+        },
+        {
+          "id": "l4",
+          "text": "(B)ˢᵉⁱᶻᵉ"
+        },
+        {
+          "id": "r1",
+          "text": "11"
+        },
+        {
+          "id": "r2",
+          "text": "33"
+        },
+        {
+          "id": "r3",
+          "text": "17"
+        },
+        {
+          "id": "r4",
+          "text": "21"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r2"],
+          ["l3", "r4"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "(21)ʰᵘⁱᵗ = 2×8 + 1 = 17 ; (21)ˢᵉⁱᶻᵉ = 2×16 + 1 = 33 ; (10101)ᵈᵉᵘˣ = 16 + 4 + 1 = 21 ; le chiffre B vaut 11. Les mêmes chiffres « 21 » désignent des nombres différents selon la base.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sans passer par la base dix, trouver combien de chiffres compte l'écriture en base deux de (2035)ʰᵘⁱᵗ.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "On éclate chaque chiffre en bloc de trois : 2 donne 010, 0 donne 000, 3 donne 011 et 5 donne 101. Le zéro de tête s'efface : (10000011101)ᵈᵉᵘˣ, soit 2 + 3 × 3 = 11 chiffres. Compter 12 garde le zéro de tête ; les zéros intérieurs, eux, restent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est l'écriture en base deux de (E5)ˢᵉⁱᶻᵉ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1110101"
+        },
+        {
+          "id": "b",
+          "text": "1011110"
+        },
+        {
+          "id": "c",
+          "text": "11010101"
+        },
+        {
+          "id": "d",
+          "text": "11100101"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E vaut 14, soit 1110, et 5 s'écrit 0101 sur quatre chiffres : 11100101. Écrire 5 par 101 sans le zéro intérieur donne 1110101 ; 1011110 échange les deux chiffres (c'est 5E) ; 11010101 est l'écriture de D5.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger ces quatre nombres dans l'ordre croissant.",
+      "options": [
+        {
+          "id": "o2",
+          "text": "(2A)ˢᵉⁱᶻᵉ"
+        },
+        {
+          "id": "o4",
+          "text": "(40)ᵈⁱˣ"
+        },
+        {
+          "id": "o1",
+          "text": "(45)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "o3",
+          "text": "(100111)ᵈᵉᵘˣ"
+        }
+      ],
+      "answerKey": {
+        "order": ["o1", "o3", "o4", "o2"]
+      },
+      "explanation": "En base dix : (45)ʰᵘⁱᵗ = 37, (100111)ᵈᵉᵘˣ = 39, (40)ᵈⁱˣ = 40 et (2A)ˢᵉⁱᶻᵉ = 2×16 + 10 = 42. L'ordre croissant est donc 37, 39, 40, 42 : on ne compare pas les chiffres écrits sans regarder la base.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Effectuer en base deux l'addition suivante.\n(10110)ᵈᵉᵘˣ + (1101)ᵈᵉᵘˣ",
+      "options": [
+        {
+          "id": "a",
+          "text": "100011"
+        },
+        {
+          "id": "b",
+          "text": "11211",
+          "misconceptionTag": "math.base.retenue-en-base-dix"
+        },
+        {
+          "id": "c",
+          "text": "11011"
+        },
+        {
+          "id": "d",
+          "text": "100001"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De droite à gauche : 0+1 = 1 ; 1+0 = 1 ; 1+1 = 10 (pose 0, retiens 1) ; 0+1+1 = 10 ; 1+1 = 10. Résultat (100011)ᵈᵉᵘˣ, soit 22 + 13 = 35. 11211 additionne comme en base dix ; 11011 oublie toutes les retenues ; 100001 vaut 33, une retenue s'est perdue.",
+      "difficulty": 2
+    }
+  ]
+}

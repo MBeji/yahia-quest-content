@@ -1,0 +1,155 @@
+{
+  "title": "Test de compréhension ⭐ : La gestion des stocks",
+  "questions": [
+    {
+      "prompt": "Un magasin de pièces pour autos, qui a aussi son propre atelier de réparation, suit quatre pompes à eau. Laquelle le gestionnaire de stock compte-t-il encore dans son stock ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pompe vendue à un automobiliste, encore emballée dans son coffre",
+          "misconceptionTag": "gestion.stock.consommation-a-l-usage"
+        },
+        {
+          "id": "b",
+          "text": "La pompe passée de la réserve à une étagère de la surface de vente"
+        },
+        {
+          "id": "c",
+          "text": "La pompe remise à l'atelier contre un bon, pas encore sortie du carton",
+          "misconceptionTag": "gestion.stock.consommation-a-l-usage"
+        },
+        {
+          "id": "d",
+          "text": "La pompe montée par l'atelier sur la voiture d'un client, déjà repartie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Passée en rayon sans acheteur, la pompe n'a pas quitté le stock : la surface de vente en abrite une partie. Une pompe vendue ou remise à l'atelier contre un bon est sortie du stock, même si personne ne l'a encore utilisée.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Au dépôt d'une fromagerie, trois actions sont menées. Associe chacune au volet de la gestion des stocks.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Relever chaque matin la température de la cave à fromages"
+        },
+        {
+          "id": "l2",
+          "text": "Comparer les meules comptées en cave au nombre inscrit sur les fiches"
+        },
+        {
+          "id": "l3",
+          "text": "Décider de garder 80 meules au maximum"
+        },
+        {
+          "id": "r1",
+          "text": "Gestion matérielle"
+        },
+        {
+          "id": "r2",
+          "text": "Gestion comptable"
+        },
+        {
+          "id": "r3",
+          "text": "Gestion économique"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "Surveiller la température, c'est conserver : gestion matérielle. Vérifier les existants par rapport aux fiches : gestion comptable. Fixer un niveau à ne pas dépasser : gestion économique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle phrase emploie un mauvais nom pour le local de stockage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'usine de biscuits range sa farine dans son magasin"
+        },
+        {
+          "id": "b",
+          "text": "La grande surface range ses biscuits dans sa réserve"
+        },
+        {
+          "id": "c",
+          "text": "L'épicier de quartier range ses paquets dans sa réserve"
+        },
+        {
+          "id": "d",
+          "text": "Le grossiste en jus range ses caisses dans sa réserve"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une entreprise de distribution de gros stocke dans un entrepôt. La réserve est le local du détaillant, et le magasin celui de l'entreprise industrielle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une société a un magasin, un atelier et un service d'entretien. Lequel de ces mouvements d'ampoules se justifie par un bon signé à la fois par le magasinier et par un service receveur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le service d'entretien de la société vient chercher 20 ampoules"
+        },
+        {
+          "id": "b",
+          "text": "Un hôtel client reçoit les 20 ampoules qu'il nous avait commandées",
+          "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
+        },
+        {
+          "id": "c",
+          "text": "L'atelier de la société rapporte 20 ampoules au magasin",
+          "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Un fournisseur apporte les 20 ampoules commandées en mai",
+          "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le service d'entretien reçoit les ampoules : il signe le bon de sortie avec le magasinier. L'hôtel est un client, pas un service : la livraison se fait par bon de livraison. Quand l'atelier rapporte des ampoules, il est le service livreur. L'arrivée du fournisseur se note sur un bon de réception.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fiche de stock d'un marchand de pneus enregistre une sortie de 45 pneus, puis une entrée de 70 pneus. Après ces deux mouvements, elle affiche 130 pneus. Combien de pneus affichait-elle juste avant eux ?",
+      "answerKey": {
+        "value": 105,
+        "unit": "pneus"
+      },
+      "explanation": "On remonte le temps : on retire l'entrée et on rajoute la sortie. 130 − 70 + 45 = 105 pneus. Vérification : 105 − 45 + 70 = 130.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une librairie commande ses cartouches d'encre quatre fois par an. Chaque colis arrive huit jours après l'envoi de la commande. Quelle lecture de ces faits est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cadence : 8 commandes par an ; délai de livraison : 4 jours"
+        },
+        {
+          "id": "b",
+          "text": "Cadence : 8 jours d'attente ; délai de livraison : 4 commandes"
+        },
+        {
+          "id": "c",
+          "text": "Cadence : 4 commandes par an ; délai de livraison : 8 jours"
+        },
+        {
+          "id": "d",
+          "text": "Cadence : 4 commandes par an ; délai de livraison : 3 mois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La cadence est le nombre de commandes par an : 4. Le délai de livraison est le temps entre la commande et l'arrivée : 8 jours. Les trois mois séparent deux commandes, ce n'est pas le délai.",
+      "difficulty": 1
+    }
+  ]
+}

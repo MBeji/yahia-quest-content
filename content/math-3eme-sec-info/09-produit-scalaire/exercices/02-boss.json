@@ -1,0 +1,125 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : L'arpenteur des angles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé, m est un réel et l'on considère les droites\nD : (m + 1)x + 3y − 2 = 0\nD′ : mx − 2y + 5 = 0\nPour quelles valeurs de m sont-elles perpendiculaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −2/5",
+          "misconceptionTag": "math.vec.orthogonalite-colinearite-confondues"
+        },
+        {
+          "id": "b",
+          "text": "m = −2 ou m = 3"
+        },
+        {
+          "id": "c",
+          "text": "m = 2 ou m = −3"
+        },
+        {
+          "id": "d",
+          "text": "m = 6 seulement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les vecteurs normaux (m + 1 ; 3) et (m ; −2) doivent être orthogonaux : m(m + 1) − 6 = 0, soit m² + m − 6 = 0, donc m = 2 ou m = −3. La valeur −2/5 vient du test de colinéarité : elle rend les droites parallèles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un parallélogramme. On sait que l'angle BAD mesure 60°, que BD = 7 et que AC² = 97.\nQuelles sont les longueurs de ses deux côtés consécutifs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 et 4"
+        },
+        {
+          "id": "b",
+          "text": "9 et 2"
+        },
+        {
+          "id": "c",
+          "text": "8 et 3"
+        },
+        {
+          "id": "d",
+          "text": "6 et 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AC² = (AB⃗ + AD⃗)² et BD² = (AD⃗ − AB⃗)². En additionnant : 97 + 49 = 2(AB² + AD²), donc AB² + AD² = 73. En soustrayant : 97 − 49 = 4 AB⃗.AD⃗ = 4 × AB × AD × 0,5, donc AB × AD = 24. Alors (AB + AD)² = 73 + 48 = 121 : somme 11 et produit 24, soit 8 et 3. Les autres couples ont aussi la somme 11, mais leurs produits sont 28, 18 et 30.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(−1 ; 4), B(3 ; 1) et C(6 ; 5).\nQuelle est une équation du cercle de centre C tangent à la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x − 6)² + (y − 5)² = 5"
+        },
+        {
+          "id": "b",
+          "text": "(x − 6)² + (y − 5)² = 625"
+        },
+        {
+          "id": "c",
+          "text": "(x + 6)² + (y + 5)² = 25"
+        },
+        {
+          "id": "d",
+          "text": "(x − 6)² + (y − 5)² = 25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AB⃗(4 ; −3), donc (3 ; 4) est normal à (AB), qui a pour équation 3x + 4y − 13 = 0. Le rayon est la distance de C à (AB) : |18 + 20 − 13|/5 = 5, donc le second membre est 25. 625 = 25² oublie de diviser par la norme ; 5 n'élève pas le rayon au carré ; (x + 6) place le centre en (−6 ; −5).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "𝒞 est un cercle de centre I et de rayon 5. C est un point tel que IC = 13. Une droite passant par C est tangente à 𝒞 au point E.\nCalcule CE⃗.CI⃗.",
+      "answerKey": {
+        "value": 144
+      },
+      "explanation": "La tangente (CE) est perpendiculaire au rayon [IE] : E est donc le projeté orthogonal de I sur (CE), et CE⃗.CI⃗ = CE⃗.CE⃗ = CE². Par Pythagore dans CEI rectangle en E, CE² = 13² − 5² = 169 − 25 = 144. Le produit CE × CI = 12 × 13 = 156 oublie le cosinus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un triangle ABC, on donne\nAB = 2, AC = 1 + √3, BC = √6\nQuelle est la mesure de l'angle en C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30°"
+        },
+        {
+          "id": "b",
+          "text": "45°"
+        },
+        {
+          "id": "c",
+          "text": "60°"
+        },
+        {
+          "id": "d",
+          "text": "75°"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos Â = (AB² + AC² − BC²)/(2 AB × AC) = (2 + 2√3)/(4 + 4√3) = 1/2, donc Â = 60°. De même cos Ĉ = (CA² + CB² − AB²)/(2 CA × CB) = (6 + 2√3)/(2(1 + √3)√6) = √2/2, donc Ĉ = 45°. Les 60° sont ceux de l'angle en A et les 75° ceux de l'angle en B.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABC est rectangle en A. La médiane issue de B mesure 2√13 et celle issue de C mesure √73. La médiane issue de B aboutit au milieu de [AC], celle issue de C au milieu de [AB].\nCalcule BC.",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Posons b = AC et c = AB. Les triangles rectangles en A donnent c² + b²/4 = 52 et b² + c²/4 = 73. En additionnant : (5/4)(b² + c²) = 125, donc b² + c² = 100. Par Pythagore, BC² = 100 et BC = 10.",
+      "difficulty": 3
+    }
+  ]
+}

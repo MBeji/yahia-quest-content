@@ -1,0 +1,164 @@
+{
+  "title": "⭐⭐ Révision : Réduire, comparer, reconnaître",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, (u⃗, v⃗) ≡ −101π/6 [2π]. La mesure principale de (u⃗, v⃗) s'écrit kπ/6. Calculer k.",
+      "answerKey": {
+        "value": -5
+      },
+      "explanation": "−101π/6 + 16π = −101π/6 + 96π/6 = −5π/6, qui est dans ]−π, π]. Donc k = −5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCDEFGH est un octogone régulier de centre O ; ses sommets se suivent dans le sens direct. Quelle est la mesure principale de (OG⃗, OB⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5π/4",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "b",
+          "text": "−π/4",
+          "misconceptionTag": "math.trig.reduction-par-multiple-impair-de-pi"
+        },
+        {
+          "id": "c",
+          "text": "−3π/4",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "d",
+          "text": "3π/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De G à B, on avance de 3 sommets dans le sens direct (H, A, B), soit 3 × π/4 = 3π/4, qui est dans ]−π, π].",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "A, B, C, D sont des points du plan orienté, avec A ≠ B et C ≠ D. Coche toutes les conditions qui entraînent que les droites (AB) et (CD) sont parallèles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(AB⃗, CD⃗) ≡ 0 [2π]"
+        },
+        {
+          "id": "b",
+          "text": "(AB⃗, CD⃗) ≡ π [2π]"
+        },
+        {
+          "id": "c",
+          "text": "(AB⃗, CD⃗) ≡ −5π [2π]"
+        },
+        {
+          "id": "d",
+          "text": "(AB⃗, CD⃗) ≡ π/2 [2π]"
+        },
+        {
+          "id": "e",
+          "text": "(AB⃗, CD⃗) ≡ −3π/2 [2π]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "(AB) et (CD) sont parallèles quand la mesure est un multiple de π : 0, π, −5π. Les valeurs π/2 et −3π/2 donnent des droites perpendiculaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, (u⃗, v⃗) ≡ 4π/5 [2π]. Quelle est la mesure principale de (5u⃗, −2v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4π/5",
+          "misconceptionTag": "math.trig.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "b",
+          "text": "−π/5"
+        },
+        {
+          "id": "c",
+          "text": "−4π/5"
+        },
+        {
+          "id": "d",
+          "text": "9π/5",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "5 × (−2) < 0, donc (5u⃗, −2v⃗) ≡ π + 4π/5 = 9π/5 [2π], de mesure principale −π/5.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Dans le plan orienté, voici des mesures de quatre angles orientés. Range ces angles dans l'ordre croissant de leurs mesures principales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "11π/4"
+        },
+        {
+          "id": "b",
+          "text": "13π/3"
+        },
+        {
+          "id": "c",
+          "text": "−5π/2"
+        },
+        {
+          "id": "d",
+          "text": "−9π"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Les mesures principales sont : 3π/4 pour 11π/4, π/3 pour 13π/3, −π/2 pour −5π/2 et π pour −9π. D'où −π/2 < π/3 < 3π/4 < π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B, M, N sont quatre points distincts d'un cercle du plan orienté ; M est sur l'arc orienté A͡B et N sur l'arc orienté B͡A. On a (MA⃗, MB⃗) ≡ −3π/7 [2π]. Quelle est la mesure principale de (NA⃗, NB⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4π/7"
+        },
+        {
+          "id": "b",
+          "text": "−3π/7",
+          "misconceptionTag": "math.geo.angles-inscrits-cotes-opposes"
+        },
+        {
+          "id": "c",
+          "text": "3π/7"
+        },
+        {
+          "id": "d",
+          "text": "−4π/7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M et N sont sur des arcs différents : (MA⃗, MB⃗) ≡ (NA⃗, NB⃗) + π. Donc (NA⃗, NB⃗) ≡ −3π/7 − π ≡ 4π/7.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "title": "⭐⭐⭐ Boss : Variations, bornes et récurrence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On pose uₙ = (3n + a)/(n + 2) pour tout entier naturel n, où a est un entier. Quelle est la plus grande valeur de a pour laquelle la suite (uₙ) est croissante ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "uₙ₊₁ − uₙ = (6 − a)/((n + 2)(n + 3)). Le dénominateur est positif, donc la suite est croissante si a ≤ 6. Pour a = 6, elle est constante, donc croissante au sens de la définition. La plus grande valeur est 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut démontrer que la suite définie par uₙ = 2n + sin n, pour n ≥ 0, est croissante. Quelle justification est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = 2 + sin 1, qui est un réel strictement positif"
+        },
+        {
+          "id": "b",
+          "text": "2n croît et sin n croît aussi, donc leur somme est croissante"
+        },
+        {
+          "id": "c",
+          "text": "u₀ < u₁ < u₂ < u₃, donc la suite est croissante à tout rang",
+          "misconceptionTag": "math.suites.variations-jugees-sur-les-premiers-termes"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = 2 + sin(n + 1) − sin n ≥ 0 pour tout n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La différence vaut 2 + sin(n + 1) − sin n. Or sin(n + 1) ≥ −1 et −sin n ≥ −1, donc elle est ≥ 0. La suite (sin n) n'est pas croissante et sin(n + 1) n'est pas sin n + sin 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = 4 − x², décroissante sur [0, 2]. On découpe [0, 2] en n intervalles de longueur 2/n. Sur chacun, on construit deux rectangles : leurs hauteurs sont les valeurs de f aux deux bouts de l'intervalle. sₙ est la somme des aires des petits rectangles, Sₙ celle des grands, et l'aire A sous la courbe vérifie sₙ ≤ A ≤ Sₙ. Quel est le plus petit n tel que Sₙ − sₙ ≤ 0,01 ?",
+      "answerKey": {
+        "value": 800
+      },
+      "explanation": "f est décroissante : sur chaque intervalle, les deux rectangles ont pour hauteurs les valeurs de f aux deux bouts. La différence totale vaut (2/n) × (f(0) − f(2)) = 8/n. Il faut 8/n ≤ 0,01, donc n ≥ 800.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Chaque suite est définie sur les entiers naturels. Lesquelles sont bornées ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (√3 − 2)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (√5 − 1)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 4 + (−5)ⁿ/6ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 2ⁿ⁺³/3ⁿ"
+        },
+        {
+          "id": "e",
+          "text": "uₙ = (−7)ⁿ/5ⁿ"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Une suite géométrique de raison q telle que |q| ≤ 1 est bornée. Ici les raisons sont √3 − 2 ≈ −0,27, puis −5/6 et 2/3 ; ajouter 4 ne change pas le fait d'être bornée. En revanche √5 − 1 ≈ 1,24 et −7/5 ont une valeur absolue plus grande que 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un bassin contient u₀ = 800 m³ d'eau. Chaque jour, il perd 20 % de son contenu, puis reçoit 60 m³ : uₙ₊₁ = 0,8uₙ + 60. Au bout de combien de jours le volume passe-t-il pour la première fois sous 340 m³ ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "Le réel c tel que c = 0,8c + 60 est 300. La suite uₙ − 300 est géométrique de raison 0,8, donc uₙ = 300 + 500 × 0,8ⁿ. On veut 0,8ⁿ < 0,08 : 0,8¹¹ ≈ 0,086 et 0,8¹² ≈ 0,069. Il faut 12 jours.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit h(x) = 5 + 1/(5 + x), décroissante sur [0, +∞[. On a h(√26) = √26. La suite est définie par x₁ = 5 et xₙ₊₁ = h(xₙ). Quel encadrement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "515/101 ≤ √26 ≤ 51/10"
+        },
+        {
+          "id": "b",
+          "text": "5 ≤ √26 ≤ 515/101",
+          "misconceptionTag": "math.suites.variations-jugees-sur-les-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "51/10 ≤ √26 ≤ 521/101"
+        },
+        {
+          "id": "d",
+          "text": "5 ≤ √26 ≤ 509/100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x₂ = h(5) = 51/10 et x₃ = h(51/10) = 515/101. Comme x₁ ≤ √26 et que h est décroissante, x₂ ≥ √26, puis x₃ ≤ √26. Les termes ne montent pas tous : ils encadrent √26.",
+      "difficulty": 3
+    }
+  ]
+}

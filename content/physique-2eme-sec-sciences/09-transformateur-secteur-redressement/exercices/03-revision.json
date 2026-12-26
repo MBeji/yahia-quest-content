@@ -1,0 +1,122 @@
+{
+  "title": "Révision ⭐⭐ : Rapports, fuites et sens du courant",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un transformateur 220 V / 11 V est retourné : on alimente son bobinage « 11 V » avec un GBF. Quelle tension efficace, en volt, faut-il lui appliquer pour obtenir 24 V à l'autre bobinage ?",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.02,
+        "unit": "V"
+      },
+      "explanation": "Retourné, le rapport vaut η′ = 220 / 11 = 20. La tension à appliquer est 24 / 20 = 1,2 V. Sous 11 V, le même montage donnerait 220 V, une tension mortelle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour charger une batterie de voiture à partir d'une prise du secteur, quel enchaînement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un transformateur abaisseur puis un pont"
+        },
+        {
+          "id": "b",
+          "text": "un pont de diodes seul, sur la prise",
+          "misconceptionTag": "phys.transfo.abaissement-oublie"
+        },
+        {
+          "id": "c",
+          "text": "un transformateur abaisseur seul",
+          "misconceptionTag": "phys.redr.sortie-crue-continue"
+        },
+        {
+          "id": "d",
+          "text": "un pont puis un transformateur abaisseur",
+          "misconceptionTag": "phys.transfo.fonctionne-en-continu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut abaisser la tension en alternatif, puis la redresser : la batterie a besoin d'un courant de sens constant. Après le pont, le transformateur ne recevrait plus une tension alternative. Un pont branché seul sur la prise donnerait des arches d'environ 310 V, mortelles. En pratique, on utilise un chargeur du commerce, jamais un montage fait soi-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un transformateur élévateur en charge sur un résistor, quel bobinage est traversé par la plus grande intensité efficace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le secondaire",
+          "misconceptionTag": "phys.transfo.intensites-meme-rapport"
+        },
+        {
+          "id": "b",
+          "text": "le primaire"
+        },
+        {
+          "id": "c",
+          "text": "les deux également",
+          "misconceptionTag": "phys.transfo.puissance-creee"
+        },
+        {
+          "id": "d",
+          "text": "cela dépend du résistor",
+          "misconceptionTag": "phys.transfo.rapport-mal-compris"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I₂ / I₁ = 1 / η avec η > 1 : l'intensité au secondaire est la plus petite. L'élévateur de tension abaisse l'intensité, c'est donc le primaire qui est le plus parcouru.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pont de quatre diodes D₁ à D₄ est alimenté par le secteur à travers un transformateur. Pendant combien d'alternances la diode D₁ conduit-elle en 2,0 s ?",
+      "answerKey": {
+        "value": 100
+      },
+      "explanation": "Le secteur a une fréquence de 50 Hz, que le transformateur conserve : 100 périodes en 2,0 s. Une diode donnée du pont ne conduit que pendant une alternance par période, soit 100 alternances ; les 100 autres passent par l'autre couple de diodes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un différentiel de sensibilité 30 mA surveille une installation où la phase porte 3,250 A. Au-dessous de quelle intensité dans le neutre, en ampère, coupe-t-il ? (Réponse à 0,001 près.)",
+      "answerKey": {
+        "value": 3.22,
+        "tolerance": 0.001,
+        "unit": "A"
+      },
+      "explanation": "La coupure se produit dès que la différence atteint 30 mA = 0,030 A, donc quand le neutre ne ramène plus que 3,250 − 0,030 = 3,22 A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pont de diodes est alimenté par un GBF réglé à 1 Hz. Un ampèremètre à zéro central est placé en série avec R. Que fait son aiguille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle oscille de part et d'autre du zéro",
+          "misconceptionTag": "phys.redr.sens-change-dans-la-charge"
+        },
+        {
+          "id": "b",
+          "text": "elle reste fixe sur une valeur non nulle",
+          "misconceptionTag": "phys.redr.sortie-crue-continue"
+        },
+        {
+          "id": "c",
+          "text": "elle bat toujours d'un même côté du zéro"
+        },
+        {
+          "id": "d",
+          "text": "elle reste sur le zéro, sans bouger",
+          "misconceptionTag": "phys.redr.chemin-pont-mal-suivi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le pont impose le même sens dans R pendant les deux alternances, donc l'aiguille ne passe pas de l'autre côté ; la valeur varie, donc elle bat entre zéro et un maximum.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "title": "🛠️ Pratique ⭐ : Au quai de réception",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La société Nour Bureautique vérifie la présentation d'une facture. Coche toutes les mentions qui appartiennent au corps de la facture, et non à son en-tête.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La désignation des articles vendus"
+        },
+        {
+          "id": "b",
+          "text": "L'adresse du client"
+        },
+        {
+          "id": "c",
+          "text": "Le port facturé au client"
+        },
+        {
+          "id": "d",
+          "text": "Le délai de paiement accordé"
+        },
+        {
+          "id": "e",
+          "text": "Le nom du fournisseur"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le corps contient le tableau : désignations, quantités, prix, réductions et majorations comme le port. Les noms, adresses et conditions de vente sont dans l'en-tête.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Facture d'un magasin de Béja : net commercial des marchandises 3 000 D (TVA 18 %), port facturé 200 D HT (TVA 10 %), aucun escompte. Ces taux sont les données de l'exercice. Quel est le total de la TVA, en D ?",
+      "answerKey": {
+        "value": 560,
+        "unit": "D"
+      },
+      "explanation": "TVA des marchandises : 3 000 × 18 % = 540. TVA du port : 200 × 10 % = 20. Total : 560 D.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans laquelle de ces situations un acheteur fait-il une relance corrective ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La commande n'est pas encore envoyée au fournisseur"
+        },
+        {
+          "id": "b",
+          "text": "La livraison est prévue dans six jours et rien n'est arrivé",
+          "misconceptionTag": "gestion.suivi.relance-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Les marchandises sont arrivées à temps, mais le prix est faux"
+        },
+        {
+          "id": "d",
+          "text": "La date de livraison est passée de quatre jours sans colis"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La relance corrective intervient quand le délai est dépassé. Six jours avant la date, ce serait une relance préventive. Un prix faux est un litige de facturation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chez un marchand de jouets, la commande, la réception et la facture concordent. Qui déclenche en général la mise en paiement de cette facture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le magasinier qui a rangé les jouets"
+        },
+        {
+          "id": "b",
+          "text": "La comptabilité fournisseur"
+        },
+        {
+          "id": "c",
+          "text": "Le livreur qui a apporté les colis"
+        },
+        {
+          "id": "d",
+          "text": "Le service commercial du vendeur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est en général la comptabilité fournisseur du client qui déclenche le paiement d'une facture conforme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un fournisseur de peinture de Sousse propose quatre réductions à un client. Laquelle est un escompte de règlement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 % parce que la quantité commandée est importante"
+        },
+        {
+          "id": "b",
+          "text": "2 % parce que la teinte livrée présente un défaut"
+        },
+        {
+          "id": "c",
+          "text": "3 % parce que le client paie au comptant"
+        },
+        {
+          "id": "d",
+          "text": "1 % sur le total des achats faits dans l'année"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'escompte de règlement est la réduction financière : elle récompense un paiement rapide. Les trois autres sont des réductions commerciales.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier a commandé 150 bobines de fil. Le bon de livraison en annonce 140. Le magasinier en compte 137 et en refuse 5, abîmées. Combien de bobines utilisables manquent par rapport à la commande ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "bobines"
+      },
+      "explanation": "Quantité acceptée : 137 − 5 = 132. Manque par rapport à la commande : 150 − 132 = 18 bobines.",
+      "difficulty": 2
+    }
+  ]
+}

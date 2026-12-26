@@ -1,0 +1,136 @@
+{
+  "title": "⭐ Exercice : Termes, points et variations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La suite (uₙ) est définie sur les entiers naturels par uₙ = 2n² − 3. Quel est l'indice du terme égal à 47 ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "On résout 2n² − 3 = 47, soit n² = 25. Comme n est un entier naturel, n = 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les points Aₙ(n, uₙ) représentent les six premiers termes d'une suite. Quelle formule convient à tous les points ?\n<svg viewBox=\"0 0 264 230\"><title>Six points d'abscisses 0 à 5 d'ordonnées 6 ; 3 ; 2 ; 1,5 ; 1,2 et 1</title><line x1=\"74\" y1=\"202\" x2=\"74\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"114\" y1=\"202\" x2=\"114\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"154\" y1=\"202\" x2=\"154\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194\" y1=\"202\" x2=\"194\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"234\" y1=\"202\" x2=\"234\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"172\" x2=\"234\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"142\" x2=\"234\" y2=\"142\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"112\" x2=\"234\" y2=\"112\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"82\" x2=\"234\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"52\" x2=\"234\" y2=\"52\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"22\" x2=\"234\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"202\" x2=\"248.0\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"34\" y1=\"202\" x2=\"34\" y2=\"11.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"74\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"114\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"154\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"194\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">4</text><text x=\"234\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"27\" y=\"176\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"27\" y=\"146\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"27\" y=\"116\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"27\" y=\"86\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">4</text><text x=\"27\" y=\"56\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"27\" y=\"26\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">6</text><text x=\"27\" y=\"217\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"252\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">n</text><text x=\"44\" y=\"13\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">u</text><circle cx=\"34\" cy=\"22.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"74\" cy=\"112.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"114\" cy=\"142.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"154\" cy=\"157.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"194\" cy=\"166.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"234\" cy=\"172.0\" r=\"4\" fill=\"#0f6e56\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 6/(n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = 6 − 3n",
+          "misconceptionTag": "math.suites.variations-jugees-sur-les-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 6 × (1/2)ⁿ",
+          "misconceptionTag": "math.suites.variations-jugees-sur-les-premiers-termes"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = n² − 4n + 6",
+          "misconceptionTag": "math.suites.variations-jugees-sur-les-premiers-termes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La formule 6/(n + 1) donne 6 ; 3 ; 2 ; 1,5 ; 1,2 ; 1. Les trois autres donnent les premiers points, puis s'en écartent : il faut tester tous les points.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une suite (uₙ), définie sur les entiers naturels, vérifie uₙ₊₁ = 5²ⁿ⁺¹ pour tout n ≥ 0. On admet que la même formule donne aussi u₀. Que vaut uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5²ⁿ⁺³"
+        },
+        {
+          "id": "b",
+          "text": "5²ⁿ",
+          "misconceptionTag": "math.suites.indice-et-terme-confondus"
+        },
+        {
+          "id": "c",
+          "text": "5²ⁿ⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "5²ⁿ⁺²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On remplace n par n − 1 : uₙ = 5²⁽ⁿ⁻¹⁾⁺¹ = 5²ⁿ⁻¹. On vérifie : avec n + 1, cette formule redonne 5²ⁿ⁺¹.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe C d'une fonction f et la droite d'équation y = x sont tracées. La suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ). Lis u₃ sur le graphique.\n<svg viewBox=\"0 0 302 288\"><title>Ligne brisée C passant par (0, 2), (2, 5), (5, 6) et (7 ; 6,5), et droite d'équation y = x</title><line x1=\"68\" y1=\"260\" x2=\"68\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"102\" y1=\"260\" x2=\"102\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"136\" y1=\"260\" x2=\"136\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"170\" y1=\"260\" x2=\"170\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"204\" y1=\"260\" x2=\"204\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"238\" y1=\"260\" x2=\"238\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272\" y1=\"260\" x2=\"272\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"226\" x2=\"272\" y2=\"226\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"192\" x2=\"272\" y2=\"192\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"158\" x2=\"272\" y2=\"158\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"124\" x2=\"272\" y2=\"124\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"90\" x2=\"272\" y2=\"90\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"56\" x2=\"272\" y2=\"56\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"22\" x2=\"272\" y2=\"22\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"34\" y1=\"260\" x2=\"283.9\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"34\" y1=\"260\" x2=\"34\" y2=\"10.1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"68\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"102\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"136\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"170\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">4</text><text x=\"204\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"238\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">6</text><text x=\"272\" y=\"275\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">7</text><text x=\"27\" y=\"230\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"27\" y=\"196\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">2</text><text x=\"27\" y=\"162\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">3</text><text x=\"27\" y=\"128\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">4</text><text x=\"27\" y=\"94\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">5</text><text x=\"27\" y=\"60\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">6</text><text x=\"27\" y=\"26\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">7</text><text x=\"27\" y=\"275\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"290\" y=\"264\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">x</text><text x=\"44\" y=\"13\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">y</text><line x1=\"34\" y1=\"260\" x2=\"272\" y2=\"22\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/><polyline points=\"34,192 102,90 204,56 272,39.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"251.6\" y=\"62.1\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\">C</text><text x=\"175.0\" y=\"151.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">y = x</text></svg>",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "u₁ = f(0) = 2, puis u₂ = f(2) = 5, puis u₃ = f(5) = 6. Chaque terme lu devient l'abscisse suivante.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces suites définies sur les entiers naturels, lesquelles sont décroissantes ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 7 − 2n"
+        },
+        {
+          "id": "b",
+          "text": "u₀ = −4 et uₙ₊₁ = uₙ − 1/3"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 4n − 5"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (n − 9)/2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Une suite arithmétique décroît quand sa raison est négative. Les raisons sont ici −2, −1/3, 4 et 1/2. Le signe du premier terme n'intervient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi ces suites définies sur les entiers naturels, laquelle est bornée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 5 − n",
+          "misconceptionTag": "math.suites.bornee-d-un-seul-cote"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = 5 − cos(3n)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = n + cos(3n)",
+          "misconceptionTag": "math.suites.bornee-d-un-seul-cote"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (−3)ⁿ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme −1 ≤ cos(3n) ≤ 1, on a 4 ≤ 5 − cos(3n) ≤ 6. La suite 5 − n est seulement majorée, n + cos(3n) seulement minorée, et (−3)ⁿ n'est ni l'une ni l'autre.",
+      "difficulty": 1
+    }
+  ]
+}

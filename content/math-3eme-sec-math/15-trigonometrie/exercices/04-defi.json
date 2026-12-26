@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le tour du cercle",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calcule P = cos(π/9) × cos(2π/9) × cos(4π/9). On pourra d'abord calculer P × sin(π/9).",
+      "answerKey": {
+        "value": 0.125
+      },
+      "explanation": "P sin(π/9) : trois emplois de sin 2a = 2 sin a cos a donnent sin(8π/9)/8. Or sin(8π/9) = sin(π/9), non nul. Donc P = 1/8 = 0,125.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "M est un point d'un demi-cercle de diamètre [AB], avec AB = 10. Quelle est la plus grande valeur possible de 3 MA + 4 MB ?",
+      "answerKey": {
+        "value": 50
+      },
+      "explanation": "ABM est rectangle en M. Avec θ = angle MAB, dans [0, π/2], MA = 10 cos θ et MB = 10 sin θ. Alors 3 MA + 4 MB = 10(3 cos θ + 4 sin θ) = 50 cos(θ − φ), avec cos φ = 3/5 et sin φ = 4/5. La valeur 50 est atteinte en θ = φ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un losange du plan orienté. L'angle géométrique BÂD est obtus, son sinus vaut 3/5, et la mesure principale de (AB⃗, AD⃗) est négative. Quel est le couple (cos(BA⃗, BC⃗), sin(BA⃗, BC⃗)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4/5, 3/5)"
+        },
+        {
+          "id": "b",
+          "text": "(−4/5, −3/5)",
+          "misconceptionTag": "math.trig.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "c",
+          "text": "(4/5, −3/5)",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "d",
+          "text": "(−4/5, 3/5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'angle est obtus et la mesure de (AB⃗, AD⃗) est négative : cos(AB⃗, AD⃗) = −4/5 et sin(AB⃗, AD⃗) = −3/5. Or BC⃗ = AD⃗ et BA⃗ = −AB⃗, donc (BA⃗, BC⃗) ≡ π + (AB⃗, AD⃗). Les deux signes changent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On additionne toutes les solutions distinctes, dans ]−π, π], de l'équation sin 3x = cos 2x. La somme s'écrit kπ. Calcule k (nombre décimal).",
+      "answerKey": {
+        "value": 0.5
+      },
+      "explanation": "cos 2x = sin(π/2 − 2x). D'où x = π/10 + 2kπ/5 ou x = π/2 + 2kπ. Les solutions sont −7π/10, −3π/10, π/10, π/2 et 9π/10, la valeur π/2 comptant une fois. Leur somme est 5π/10, donc k = 0,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut prouver qu'aucun triangle équilatéral n'a, dans un repère orthonormé, les coordonnées de ses trois sommets entières. Remets le raisonnement dans l'ordre.",
+      "options": [
+        {
+          "id": "s4",
+          "text": "Or cette même aire vaut a²√3/4, où a² = AB² est un entier non nul."
+        },
+        {
+          "id": "s2",
+          "text": "Les composantes de AB⃗ et AC⃗ sont alors entières, donc dét(AB⃗, AC⃗) est un entier."
+        },
+        {
+          "id": "s5",
+          "text": "On en tire que √3 est rationnel, ce qui est faux : le triangle n'existe pas."
+        },
+        {
+          "id": "s1",
+          "text": "Supposons qu'un tel triangle ABC existe, de côté a."
+        },
+        {
+          "id": "s3",
+          "text": "L'aire, égale à la moitié de |dét(AB⃗, AC⃗)|, est donc un nombre rationnel."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "explanation": "On calcule l'aire de deux façons : par le déterminant, elle est rationnelle ; par la formule du triangle équilatéral, elle est un multiple non nul de √3 par un rationnel.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels m l'équation cos x − √3 sin x = m a-t-elle exactement deux solutions dans ]−π, π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ∈ [−2, 2]"
+        },
+        {
+          "id": "b",
+          "text": "m ∈ ]−1, 1["
+        },
+        {
+          "id": "c",
+          "text": "m ∈ ]−2, 2["
+        },
+        {
+          "id": "d",
+          "text": "m ∈ [−1, 1]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos x − √3 sin x = 2 cos(x + π/3). Quand x décrit ]−π, π], X = x + π/3 fait un tour complet. L'équation cos X = m/2 a deux solutions si −1 < m/2 < 1, une seule si m = ±2 et aucune sinon.",
+      "difficulty": 3
+    }
+  ]
+}

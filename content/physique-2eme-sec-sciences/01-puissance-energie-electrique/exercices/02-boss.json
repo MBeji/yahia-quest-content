@@ -1,0 +1,123 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du compteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une bouilloire branchée sur 220 V appelle 8 A ; elle chauffe pendant 3 minutes (relation 𝒫 = U·I valable ici). Calcule l'énergie consommée, en Wh (valeur exacte).",
+      "answerKey": {
+        "value": 88,
+        "tolerance": 0.05,
+        "unit": "Wh"
+      },
+      "explanation": "𝒫 = 220 × 8 = 1760 W. Δt = 3 min = 0,05 h. Eₑ = 1760 × 0,05 = 88 Wh.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lampe A est marquée 6 V-3 W et une lampe B 12 V-3 W. Chacune est sous sa tension nominale. Comparer les intensités.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I_A est la moitié de I_B",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "I_A est égale à I_B",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "I_A est quatre fois I_B"
+        },
+        {
+          "id": "d",
+          "text": "I_A est le double de I_B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I = 𝒫 / U : I_A = 3 / 6 = 0,5 A et I_B = 3 / 12 = 0,25 A. À puissance égale, la tension la plus faible impose l'intensité la plus grande : I_A est le double de I_B.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chez Amine, seul un radiateur de 1500 W fonctionne, pendant 12 minutes. La constante du compteur est c = 2 Wh/tr. Combien de tours le disque fait-il (valeur exacte) ?",
+      "answerKey": {
+        "value": 150,
+        "tolerance": 0,
+        "unit": "tours"
+      },
+      "explanation": "Δt = 12/60 = 0,2 h, donc Eₑ = 𝒫·Δt = 1500 × 0,2 = 300 Wh. Chaque tour vaut 2 Wh : n = Eₑ / c = 300 / 2 = 150 tours. Oublier de convertir les minutes en heures donnerait un nombre 60 fois trop grand.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur une ligne 220 V, un fer de 1650 W et un radiateur de 1100 W sont alimentés ensemble par une prise unique (chauffage : 𝒫 = U·I). Le calibre du fusible doit dépasser l'intensité normale, mais de 30 % au plus. Lequel choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calibre 10 A",
+          "misconceptionTag": "phys.fus.calibre-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "Calibre 16 A"
+        },
+        {
+          "id": "c",
+          "text": "Calibre 20 A",
+          "misconceptionTag": "phys.fus.calibre-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Calibre 32 A",
+          "misconceptionTag": "phys.fus.calibre-mal-choisi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La puissance totale vaut 1650 + 1100 = 2750 W, donc I = 2750 / 220 = 12,5 A. Avec 30 % de plus, la limite est 12,5 × 1,3 = 16,25 A. Le calibre 10 A fondrait en fonctionnement normal ; 20 A et 32 A dépassent la limite ; 16 A convient.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une lampe 6 V-5 W est alimentée sous 4 V et laisse passer 0,60 A. Un wattmètre mesure sa puissance. Quelle indication est cohérente, avec la bonne interprétation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 2,4 W, la lampe étant en surtension",
+          "misconceptionTag": "phys.pui.sous-surtension-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Environ 5 W, la puissance inscrite sur la lampe",
+          "misconceptionTag": "phys.pui.nominale-toujours-recue"
+        },
+        {
+          "id": "c",
+          "text": "Environ 2,4 W, la lampe étant en sous-tension"
+        },
+        {
+          "id": "d",
+          "text": "Environ 6,7 W, la lampe étant en surtension",
+          "misconceptionTag": "phys.pui.relation-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le wattmètre effectue U·I = 4 × 0,60 = 2,4 W. La tension 4 V est inférieure à 6 V : la lampe est en sous-tension et reçoit moins que sa puissance nominale. Le nombre 6,7 viendrait d'un quotient U / I.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chauffe-eau de 2 kW fonctionne 1 h 30 min par jour pendant 30 jours. Le kWh est facturé 116 millimes (tarif de l'énoncé), sans autres frais. Calcule le coût, en dinars, à 0,01 près (1 D = 1000 millimes).",
+      "answerKey": {
+        "value": 10.44,
+        "tolerance": 0.01,
+        "unit": "D"
+      },
+      "explanation": "Eₑ = 2 × 1,5 × 30 = 90 kWh. Coût : 90 × 116 = 10 440 millimes = 10,44 D.",
+      "difficulty": 3
+    }
+  ]
+}

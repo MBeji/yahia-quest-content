@@ -1,0 +1,103 @@
+{
+  "title": "🛠️ Pratique ⭐ : Premières prévisions",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une cirerie prévoit de vendre 2 000 bougies le mois prochain et les fabriquera ce même mois. Chaque bougie demande 150 g de cire. Elle a 80 kg de cire en stock et ne veut rien garder à la fin. Combien de kg de cire doit-elle acheter ?",
+      "answerKey": {
+        "value": 220,
+        "unit": "kg"
+      },
+      "explanation": "Besoin : 2 000 × 150 g = 300 000 g, soit 300 kg. Achat : 300 − 80 = 220 kg. L'achat se programme à partir de la vente prévue.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le gérant d'une boulangerie industrielle reçoit une seule prévision : 900 pains lundi, 850 mardi, 870 mercredi, 920 jeudi. Quelle décision peut-il prendre avec elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fixer le budget de fonctionnement de l'an prochain",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Choisir la farine à sortir pour le pain de mardi"
+        },
+        {
+          "id": "c",
+          "text": "Ouvrir une seconde boulangerie dans quatre ans",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        },
+        {
+          "id": "d",
+          "text": "Fixer l'objectif de ses vendeurs pour le semestre",
+          "misconceptionTag": "gestion.commercial.horizon-confondu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cette prévision couvre quatre jours : elle est immédiate et sert à programmer les activités de la semaine. Un semestre, un an ou quatre ans demandent des prévisions qui couvrent ces durées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les vendeurs d'un magasin prévoient 900 climatiseurs, comme l'été passé. Les spécialistes apprennent ensuite que le prix de vente montera de 25 %, les autres conditions restant les mêmes. Que doivent-ils envisager ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Baisser le chiffre, car des clients pourront renoncer"
+        },
+        {
+          "id": "b",
+          "text": "Monter le chiffre, car chaque appareil rapportera plus"
+        },
+        {
+          "id": "c",
+          "text": "Garder 900, car les vendeurs connaissent bien leur marché",
+          "misconceptionTag": "gestion.commercial.prevision-sans-ajustement"
+        },
+        {
+          "id": "d",
+          "text": "Garder 900, car le prix change les dinars seulement",
+          "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La variation du prix fait partie de l'environnement étudié. Une forte hausse risque de réduire la quantité vendue. Les vendeurs ont raisonné avec l'ancien prix.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une briqueterie prévoit de vendre 40 000 briques au premier semestre, à 0,400 D HT pièce, puis 50 000 au second, à un prix supérieur de 10 %. Quel chiffre d'affaires HT prévoit-elle pour l'année, en D ?",
+      "answerKey": {
+        "value": 38000,
+        "unit": "D"
+      },
+      "explanation": "Premier semestre : 40 000 × 0,400 = 16 000 D. Prix du second : 0,400 × 1,10 = 0,440 D, soit 50 000 × 0,440 = 22 000 D. Total : 38 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les ventes d'un magasin de meubles sont de 250 000 D en N-2, 265 000 D en N-1 et 290 000 D en N. Quel est le taux d'accroissement de N par rapport à N-2, en % ?",
+      "answerKey": {
+        "value": 16,
+        "unit": "%"
+      },
+      "explanation": "L'année de départ est N-2 : (290 000 − 250 000) ÷ 250 000 × 100 = 16 %. Le chiffre de N-1 ne sert pas ici.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société a trois représentants. Pour N+1, on prévoit que le premier fera 35 % des ventes, le deuxième 40 %, et le troisième 45 000 D. Quel chiffre d'affaires total prévoit-elle, en D ?",
+      "answerKey": {
+        "value": 180000,
+        "unit": "D"
+      },
+      "explanation": "Le troisième pèse 100 − 35 − 40 = 25 % du total. Total = 45 000 ÷ 0,25 = 180 000 D.",
+      "difficulty": 2
+    }
+  ]
+}

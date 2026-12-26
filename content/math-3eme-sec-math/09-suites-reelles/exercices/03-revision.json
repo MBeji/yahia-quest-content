@@ -1,0 +1,153 @@
+{
+  "title": "⭐⭐ Révision : Aires, quotients et propriétés",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé, uₙ est l'aire, en unités d'aire, du domaine limité par l'axe des abscisses, la droite y = 2x + 1 et les droites x = n et x = n + 1. Calcule u₀ + u₁ + … + u₉.",
+      "answerKey": {
+        "value": 110
+      },
+      "explanation": "Chaque domaine est un trapèze de largeur 1 : uₙ = ((2n + 1) + (2n + 3))/2 = 2n + 2. La suite est arithmétique, donc la somme vaut 10 × (2 + 20)/2 = 110.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose uₙ = n²/3ⁿ pour tout entier n ≥ 1. Pour quelle valeur de n le terme uₙ est-il le plus grand ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "uₙ₊₁/uₙ = (n + 1)²/(3n²). Ce quotient vaut 4/3 pour n = 1, puis il est inférieur à 1 dès n = 2. La suite croît de u₁ à u₂, puis décroît.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une seule de ces affirmations sur les suites est vraie. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une suite non bornée n'est pas majorée",
+          "misconceptionTag": "math.suites.bornee-d-un-seul-cote"
+        },
+        {
+          "id": "b",
+          "text": "Une suite non majorée n'est pas bornée"
+        },
+        {
+          "id": "c",
+          "text": "Une suite non croissante est décroissante"
+        },
+        {
+          "id": "d",
+          "text": "Toute suite géométrique est monotone",
+          "misconceptionTag": "math.suites.variations-geometrique-raison-seule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Être bornée exige d'être majorée : sans majorant, pas de borne. La suite (−n) est non bornée mais majorée. La suite ((−1)ⁿ) est géométrique, ni croissante ni décroissante.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Chaque suite est définie sur les entiers naturels par son premier terme et une relation. Lesquelles sont croissantes ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₀ = 1 et uₙ₊₁ = 2uₙ + 3"
+        },
+        {
+          "id": "b",
+          "text": "u₀ = 10 et uₙ₊₁ = 0,5uₙ + 1"
+        },
+        {
+          "id": "c",
+          "text": "u₀ = 0 et uₙ₊₁ = 0,9uₙ + 5"
+        },
+        {
+          "id": "d",
+          "text": "u₀ = −1 et uₙ₊₁ = 3uₙ + 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Pour uₙ₊₁ = auₙ + b avec a > 0, le signe de u₁ − u₀ donne le sens de variation. On trouve 4, −4, 5 et −1.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque suite, définie pour n ≥ 1, à sa propriété.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "uₙ = 4 − n²"
+        },
+        {
+          "id": "l2",
+          "text": "uₙ = √n"
+        },
+        {
+          "id": "l3",
+          "text": "uₙ = 2 + (−1)ⁿ/n"
+        },
+        {
+          "id": "l4",
+          "text": "uₙ = (−1)ⁿ × n"
+        },
+        {
+          "id": "r1",
+          "text": "majorée, non minorée"
+        },
+        {
+          "id": "r2",
+          "text": "minorée, non majorée"
+        },
+        {
+          "id": "r3",
+          "text": "bornée"
+        },
+        {
+          "id": "r4",
+          "text": "ni majorée ni minorée"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "4 − n² ≤ 3 et prend des valeurs aussi petites qu'on veut. √n ≥ 1 et dépasse tout réel. 2 + (−1)ⁿ/n reste entre 1 et 3. (−1)ⁿ × n prend de grandes valeurs des deux signes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose u₀ = 10 et uₙ₊₁ = 0,5uₙ + b pour tout entier naturel n. Le réel b est choisi pour que la suite uₙ − 6 soit géométrique. Calcule u₂.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Posons vₙ = uₙ − 6. Alors vₙ₊₁ = 0,5vₙ + b − 3 : la suite est géométrique si b = 3. Ainsi u₁ = 0,5 × 10 + 3 = 8 et u₂ = 0,5 × 8 + 3 = 7.",
+      "difficulty": 2
+    }
+  ]
+}

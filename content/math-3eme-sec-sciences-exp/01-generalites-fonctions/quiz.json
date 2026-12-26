@@ -1,0 +1,155 @@
+{
+  "title": "Test de compréhension ⭐ : Généralités sur les fonctions",
+  "questions": [
+    {
+      "prompt": "On restreint la fonction x ↦ x² − 4x à un intervalle. Pour quel choix obtient-on une fonction croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 3]"
+        },
+        {
+          "id": "b",
+          "text": "[2 ; 5]"
+        },
+        {
+          "id": "c",
+          "text": "[−1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1 ; 4]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = (x − 2)² − 4 : f décroît sur ]−∞ ; 2] puis croît sur [2 ; +∞[. La restriction à [2 ; 5] est donc croissante ✓. Chacun des autres intervalles contient des réels situés avant 2, où f décroît.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "E désigne la fonction partie entière. Que vaut E(−3,2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "−3",
+          "misconceptionTag": "math.fn.partie-entiere-mal-lue"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E(x) est le plus grand entier inférieur ou égal à x. Comme −4 ≤ −3,2 < −3, on a E(−3,2) = −4 ✓. Le nombre −3 est plus grand que −3,2 : il ne convient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur [0 ; 5], croissante sur [0 ; 2] et décroissante sur [2 ; 5]. Que peut-on dire de −f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "croissante sur [0 ; 2], décroissante sur [2 ; 5]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        },
+        {
+          "id": "b",
+          "text": "croissante sur [−5 ; −2], décroissante sur [−2 ; 0]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        },
+        {
+          "id": "c",
+          "text": "décroissante sur [0 ; 2], croissante sur [2 ; 5]"
+        },
+        {
+          "id": "d",
+          "text": "décroissante sur [−5 ; −2], croissante sur [−2 ; 0]",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Prendre l'opposé de chaque image renverse l'ordre : −f est décroissante sur [0 ; 2] puis croissante sur [2 ; 5] ✓. Les abscisses ne changent pas : −f reste définie sur [0 ; 5]. Sa courbe est symétrique de C_f par rapport à l'axe des abscisses.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = 3 − x² sur ℝ. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est minorée et non majorée"
+        },
+        {
+          "id": "b",
+          "text": "f est majorée et aussi minorée",
+          "misconceptionTag": "math.fn.majorant-confondu-avec-extremum"
+        },
+        {
+          "id": "c",
+          "text": "f n'est ni majorée ni minorée"
+        },
+        {
+          "id": "d",
+          "text": "f est majorée et non minorée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² ≥ 0 donne f(x) ≤ 3 : f est majorée. En revanche x² dépasse tout nombre quand x grandit, donc f(x) prend des valeurs aussi petites que l'on veut : f n'est pas minorée ✓. Avoir un maximum ne suffit pas pour être bornée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f et g sont croissantes sur ℝ. Laquelle de ces fonctions est à coup sûr croissante sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f + g"
+        },
+        {
+          "id": "b",
+          "text": "f − g"
+        },
+        {
+          "id": "c",
+          "text": "fg"
+        },
+        {
+          "id": "d",
+          "text": "|f|",
+          "misconceptionTag": "math.fn.transformation-de-courbe-confondue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On ajoute membre à membre deux inégalités de même sens : f + g est croissante ✓. Avec f(x) = x et g(x) = 2x, f − g vaut −x, fg vaut 2x² et |f| vaut |x| : aucune des trois n'est croissante sur ℝ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions est impaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x² − x sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x³ − x sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x³ sur [−1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ |x| + x sur ℝ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour f(x) = x³ − x, f(−x) = −x³ + x = −f(x) pour tout réel x : f est impaire ✓. Sur [−1 ; 2], x ↦ x³ ne l'est pas : 2 est dans l'ensemble de définition, −2 n'y est pas. Pour les deux autres, les images de 1 et de −1 ne sont pas opposées.",
+      "difficulty": 2
+    }
+  ]
+}

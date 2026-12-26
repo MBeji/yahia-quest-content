@@ -1,0 +1,161 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître du journal",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un grossiste vend au comptant : brut 8 000 D, remise 5 %, escompte 2 %, TVA 18 %, emballages consignés 200 D. Il écrit la facture (le règlement s'écrira à part). Quel est le total, en D, de la colonne « débit » de cette écriture ?",
+      "answerKey": {
+        "value": 9140.64,
+        "unit": "D"
+      },
+      "explanation": "Net commercial 7 600 ; escompte 152 ; net financier 7 448 ; TVA 1 340,640 ; 411 : 8 988,640. Débits : 411 + 65 = 8 988,640 + 152 = 9 140,640 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au journal d'une herboristerie, l'écriture d'une facture d'achat porte 54 D au crédit du 75 Produits financiers. La facture comportait une remise de 10 % puis un escompte de 3 %. Quel était son montant brut, en D ?",
+      "answerKey": {
+        "value": 2000,
+        "unit": "D"
+      },
+      "explanation": "L'escompte porte sur le net commercial : 54 ÷ 3 % = 1 800 D. Le net commercial vaut 90 % du brut : 1 800 ÷ 0,90 = 2 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Facture reçue par le grossiste Jlassi : brut 7 000 D, remise 10 %, escompte 2 %, TVA 18 %, emballages consignés 100 D. Un stagiaire propose cinq lignes d'écriture. Coche toutes les lignes fausses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "607 Achats de marchandises : débit 6 300"
+        },
+        {
+          "id": "b",
+          "text": "4366 Etat, TCA déductibles : débit 1 134"
+        },
+        {
+          "id": "c",
+          "text": "4096 Fournisseurs, créances pour emballages et matériel à rendre : crédit 100"
+        },
+        {
+          "id": "d",
+          "text": "75 Produits financiers : crédit 126"
+        },
+        {
+          "id": "e",
+          "text": "401 Fournisseurs d'exploitation : crédit 7 385,320"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La TVA porte sur le net financier : 6 174 × 18 % = 1 111,320, et non 1 134. Les emballages à rendre sont une créance de l'acheteur : le 4096 se débite. Les trois autres lignes sont justes.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Une parfumerie achète au comptant : brut 4 200 D, remise 5 %, escompte 2 %, TVA 18 %, port 200 D HT (TVA 10 %). Associe chaque compte de l'écriture de cette facture à son montant.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "607 Achats de marchandises"
+        },
+        {
+          "id": "l2",
+          "text": "4366 Etat, TCA déductibles"
+        },
+        {
+          "id": "l3",
+          "text": "75 Produits financiers"
+        },
+        {
+          "id": "l4",
+          "text": "401 Fournisseurs d'exploitation"
+        },
+        {
+          "id": "r1",
+          "text": "79,800"
+        },
+        {
+          "id": "r2",
+          "text": "4 834,036"
+        },
+        {
+          "id": "r3",
+          "text": "4 190,000"
+        },
+        {
+          "id": "r4",
+          "text": "723,836"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "607 : 3 990 + 200 = 4 190. 4366 : 703,836 + 20 = 723,836. 75 : 3 990 × 2 % = 79,800. 401 : 3 910,200 + 703,836 + 220 = 4 834,036.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un grossiste établit un avoir : son client lui renvoie des marchandises pour 400 D hors taxes (TVA 18 %) et des caisses consignées à 60 D. Quelle écriture le grossiste passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Débit 411 : 532 ; crédit 707 : 400, 4367 : 72, 4196 : 60",
+          "misconceptionTag": "gestion.ecriture.avoir-dans-le-sens-de-la-facture"
+        },
+        {
+          "id": "b",
+          "text": "Débit 707 : 400, 4367 : 82,800, 4196 : 60 ; crédit 411 : 542,800",
+          "misconceptionTag": "gestion.ecriture.tva-mal-imputee"
+        },
+        {
+          "id": "c",
+          "text": "Débit 707 : 400, 4367 : 72, 4196 : 60 ; crédit 411 : 532"
+        },
+        {
+          "id": "d",
+          "text": "Débit 707 : 400, 4367 : 72, 4096 : 60 ; crédit 411 : 532",
+          "misconceptionTag": "gestion.ecriture.consignation-avance-mal-imputee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'avoir inverse la vente : 707 et 4367 (72 D) au débit, la dette d'emballages 4196 est annulée, et la créance 411 diminue de 532 D. Les caisses ne portent pas de TVA.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin de Monastir reçoit deux factures à crédit. La première : brut 2 000 D, remise 10 %, franco domicile. La seconde : brut 1 500 D sans remise, escompte 2 %, port facturé 80 D HT. TVA 18 % sur les marchandises, 10 % sur le port. Quel est le total, en D, débité au 607 Achats de marchandises pour les deux ?",
+      "answerKey": {
+        "value": 3380,
+        "unit": "D"
+      },
+      "explanation": "Première : 1 800 D, rien pour le transport. Seconde : 1 500 (l'escompte va au 75, il ne réduit pas le 607) + 80 = 1 580 D. Total : 3 380 D.",
+      "difficulty": 3
+    }
+  ]
+}

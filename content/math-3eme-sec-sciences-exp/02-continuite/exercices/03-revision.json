@@ -1,0 +1,163 @@
+{
+  "title": "⭐⭐ Révision : Images et solutions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "f est continue sur [0 ; 4], avec f(0) = 3, f(2) = −1 et f(4) = 5. Que peut-on affirmer à coup sûr sur l'équation f(x) = 0 dans [0 ; 4] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune solution, car f(0) > 0 et f(4) > 0",
+          "misconceptionTag": "math.fn.absence-de-solution-conclue"
+        },
+        {
+          "id": "b",
+          "text": "Exactement une solution"
+        },
+        {
+          "id": "c",
+          "text": "Au moins deux solutions"
+        },
+        {
+          "id": "d",
+          "text": "Exactement deux solutions"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f change de signe sur [0 ; 2] et sur [2 ; 4] : une solution au moins dans chacun, et elles sont distinctes car f(2) ≠ 0. Rien n'interdit d'autres passages par 0 : on ne peut pas dire « exactement deux ». Deux images de même signe aux bornes ne prouvent pas l'absence de solution.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x² + 2x − 1. Quelle est l'image f([−3 ; 0]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−2 ; −1]"
+        },
+        {
+          "id": "b",
+          "text": "[−2 ; 2]"
+        },
+        {
+          "id": "c",
+          "text": "[−1 ; 2]",
+          "misconceptionTag": "math.fn.image-intervalle-par-les-bornes"
+        },
+        {
+          "id": "d",
+          "text": "[−2 ; 14]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = (x + 1)² − 2 décroît sur [−3 ; −1] puis croît sur [−1 ; 0]. f(−3) = 2, f(−1) = −2 et f(0) = −1 : l'image est [−2 ; 2]. [−1 ; 2] ne regarde que les bornes, [−2 ; −1] oublie le morceau de gauche et 14 vient de 2 × (−3) calculé avec le signe +.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = √(x + 4) − 1. Quelle est l'image f(]−3 ; 5]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 2[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 2[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "]1 ; 3]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue et strictement croissante. La borne −3 est exclue et la racine vaut 1 en −3 : f(x) > 0. La borne 5 est prise : f(5) = 3 − 1 = 2. L'image est ]0 ; 2]. ]1 ; 3] oublie de retrancher 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue sur ℝ, avec f(x) = x + 5 si x ≤ −2 et f(x) = x² − 4 si x ≥ 1. Sur ]−2 ; 1[, f est affine. Quelle est son expression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−x/2 + 2",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−2x + 1"
+        },
+        {
+          "id": "c",
+          "text": "−2x − 1"
+        },
+        {
+          "id": "d",
+          "text": "2x + 7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La continuité impose les valeurs f(−2) = 3 et f(1) = −3. La pente est (−3 − 3)/(1 − (−2)) = −2, et la droite passe par (−2 ; 3) : y = −2x − 1. La droite −x/2 + 2 inverse le quotient de la pente, −2x + 1 manque les deux points et 2x + 7 donne 9 en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "E désigne la partie entière et f(x) = x + E(x). Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue sur [1 ; 2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "b",
+          "text": "f est continue sur [1 ; 2["
+        },
+        {
+          "id": "c",
+          "text": "f est continue sur ]1 ; 2[, mais pas sur [1 ; 2["
+        },
+        {
+          "id": "d",
+          "text": "f est continue sur ]1 ; 3]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [1 ; 2[, E(x) = 1, donc f(x) = x + 1. En 1, seule la continuité à droite est demandée, et elle est vraie : f est continue sur [1 ; 2[, même si f saute quand on arrive en 1 par la gauche. En 2, f(2) = 4 alors que f(x) est proche de 3 juste avant : ni [1 ; 2] ni ]1 ; 3] ne conviennent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet que g(x) = x³ + 2x − 5 s'annule une seule fois sur [1 ; 2]. Après deux calculs en des milieux successifs, quel intervalle contient cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; 1,25]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        },
+        {
+          "id": "b",
+          "text": "[1,25 ; 1,5]"
+        },
+        {
+          "id": "c",
+          "text": "[1,5 ; 1,75]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        },
+        {
+          "id": "d",
+          "text": "[1,75 ; 2]",
+          "misconceptionTag": "math.fn.milieu-mauvaise-moitie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(1) = −2 et g(2) = 7. Premier milieu : g(1,5) = 1,375 > 0, on garde [1 ; 1,5]. Deuxième milieu : g(1,25) ≈ −0,55 < 0, on garde [1,25 ; 1,5].",
+      "difficulty": 2
+    }
+  ]
+}

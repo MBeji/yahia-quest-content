@@ -1,0 +1,91 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le bathyscaphe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un bathyscaphe est à 200 m sous la mer (ρ = 1 030 kg·m⁻³, ‖g⃗‖ = 9,8 N·kg⁻¹). Un hublot horizontal de 30 cm de diamètre a, côté cabine, de l'air à la pression atmosphérique. Au-dessus de la mer règne la même pression atmosphérique. Quelle est, en N, la valeur de la résultante des forces pressantes de l'eau et de l'air sur le hublot ?",
+      "answerKey": {
+        "value": 142700,
+        "tolerance": 1500,
+        "unit": "N"
+      },
+      "explanation": "La pression atmosphérique agit des deux côtés et se compense : reste ρ·‖g⃗‖·h = 1 030 × 9,8 × 200 ≈ 2,02·10⁶ Pa. Aire : π × 0,15² ≈ 0,0707 m². Force ≈ 1,427·10⁵ N, soit 142700 N.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La dénivellation d'une capsule est proportionnelle à l'écart entre la pression qu'elle reçoit et la pression atmosphérique. Dans l'eau (1 000 kg·m⁻³), à 12 cm de profondeur, elle vaut 4,0 cm ; dans une huile, à 18 cm de profondeur, elle vaut 5,1 cm. Quelle est la masse volumique de l'huile, en kg·m⁻³ ?",
+      "answerKey": {
+        "value": 850,
+        "tolerance": 5,
+        "unit": "kg·m⁻³"
+      },
+      "explanation": "L'écart de pression vaut ρ·‖g⃗‖·h, donc d est proportionnelle à ρ·h : ρ × 18 / (1 000 × 12) = 5,1 / 4,0, soit ρ = 850 kg·m⁻³.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux cylindres verticaux posés sur la même table sont reliés à leur base par un tube fin fermé par un robinet, de volume négligeable. Le cylindre A (section 100 cm²) contient 40 cm d'eau, le cylindre B (section 300 cm²) en contient 8 cm. On ouvre le robinet. Quelle est la hauteur d'eau finale, en cm ?",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Le volume total se conserve : 100 × 40 + 300 × 8 = 6 400 cm³. Au repos les deux niveaux sont égaux : h × (100 + 300) = 6 400, donc h = 16 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "De l'eau est enfermée sous un piston de section 25 cm². Un manomètre au fond indique 1,06·10⁵ Pa. On pose une masse sur le piston : il indique alors 1,18·10⁵ Pa. Quelle est cette masse, en kg ? (‖g⃗‖ = 10 N·kg⁻¹)",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.05,
+        "unit": "kg"
+      },
+      "explanation": "La variation au fond est celle créée sous le piston (Pascal) : Δp = 12 000 Pa. Force : 12 000 × 25·10⁻⁴ = 30 N, soit une masse de 30 / 10 = 3 kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le petit piston d'une presse hydraulique est un disque de 2,0 cm de diamètre. On veut que la force sur le grand piston, lui aussi circulaire, soit 25 fois celle exercée sur le petit. Quel diamètre faut-il pour le grand piston, en cm ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Il faut S/s = 25. L'aire d'un disque varie comme le carré du diamètre : (D / 2,0)² = 25, donc D / 2,0 = 5 et D = 10 cm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une bouteille à col étroit contient 1,2 L d'eau sur une hauteur de 25 cm ; son fond a une aire de 80 cm². Quelle est la valeur de la force pressante due à l'eau seule sur le fond ? (ρ = 1 000 kg·m⁻³, ‖g⃗‖ = 10 N·kg⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 N",
+          "misconceptionTag": "phys.hydro.pression-selon-quantite-de-liquide"
+        },
+        {
+          "id": "b",
+          "text": "200 N",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "20 N"
+        },
+        {
+          "id": "d",
+          "text": "8,0 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pression due à l'eau au fond vaut 1 000 × 10 × 0,25 = 2 500 Pa, et la force 2 500 × 80·10⁻⁴ = 20 N. C'est plus que le poids de l'eau (12 N), car la bouteille se rétrécit vers le haut.",
+      "difficulty": 3
+    }
+  ]
+}

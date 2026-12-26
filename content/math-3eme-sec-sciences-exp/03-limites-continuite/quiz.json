@@ -1,0 +1,190 @@
+{
+  "title": "Test de compréhension ⭐ : Limites et continuité",
+  "questions": [
+    {
+      "prompt": "Quelle condition sur x figure dans la définition de lim x→a f(x) = L, après « il existe α > 0 tel que » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|x − a| < α"
+        },
+        {
+          "id": "b",
+          "text": "0 < |x − L| < α"
+        },
+        {
+          "id": "c",
+          "text": "0 < |x − a| < α"
+        },
+        {
+          "id": "d",
+          "text": "0 < |f(x) − a| < α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La définition demande : si x ∈ I et 0 < |x − a| < α, alors |f(x) − L| < β ✓. L’inégalité 0 < |x − a| exclut x = a : la valeur en a ne compte pas. La condition |x − a| < α sans le 0 est celle de la continuité. Mettre L ou f(x) à la place de x mélange les antécédents et les images.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite en −2 de la fonction suivante.\nf(x) = (x² − 3x)/(x + 4)",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "f est rationnelle et définie en −2 : elle y est continue, donc la limite est f(−2). On a f(−2) = (4 + 6)/2 = 5 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la limite en −2 de f(x) = (x² + 5x + 6)/(x + 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "c",
+          "text": "−5"
+        },
+        {
+          "id": "d",
+          "text": "Aucune : f(−2) n’existe pas",
+          "misconceptionTag": "math.lim.non-definie-donc-sans-limite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x² + 5x + 6 = (x + 2)(x + 3). Pour x ≠ −2, f(x) = x + 3, fonction continue en −2 : la limite vaut −2 + 3 = 1 ✓. La réponse 0 ne lit que le numérateur. La réponse −5 calcule x − 3, avec un signe faux dans la factorisation. L’absence de f(−2) n’empêche pas la limite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On cherche à prolonger par continuité en 0 la fonction suivante. Que peut-on dire ?\nf(x) = |x² − 4x|/x",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur F(0) = 4 convient",
+          "misconceptionTag": "math.lim.un-seul-cote-teste"
+        },
+        {
+          "id": "b",
+          "text": "La valeur F(0) = −4 convient",
+          "misconceptionTag": "math.lim.un-seul-cote-teste"
+        },
+        {
+          "id": "c",
+          "text": "La valeur F(0) = 0 convient",
+          "misconceptionTag": "math.lim.zero-sur-zero-conclu"
+        },
+        {
+          "id": "d",
+          "text": "Aucune valeur ne convient"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 0 < x < 4, x² − 4x < 0 : f(x) = 4 − x, de limite 4. Pour x < 0, x² − 4x > 0 : f(x) = x − 4, de limite −4. Les deux limites diffèrent, f n’a pas de limite en 0 et ne se prolonge pas ✓. Retenir 4 ou −4 ne regarde qu’un côté ; 0 ne lit que le numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne lim a f = −2 et lim a g = 3. Que vaut la limite en a de (f × g + |f|)/g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−8/3"
+        },
+        {
+          "id": "b",
+          "text": "−4/3"
+        },
+        {
+          "id": "c",
+          "text": "−4"
+        },
+        {
+          "id": "d",
+          "text": "8/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f × g tend vers (−2) × 3 = −6 et |f| vers |−2| = 2. La somme tend vers −4 ; la limite de g étant 3, non nulle, le quotient tend vers −4/3 ✓. La valeur −8/3 remplace |f| par f. La valeur −4 oublie de diviser par g. La valeur 8/3 perd le signe du produit : (6 + 2)/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) est strictement positif pour tout x ≠ 2 et f admet pour limite L en 2. Que peut-on affirmer à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L > 0"
+        },
+        {
+          "id": "b",
+          "text": "L ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "L = 0"
+        },
+        {
+          "id": "d",
+          "text": "L = f(2)",
+          "misconceptionTag": "math.lim.valeur-en-a-prise-pour-limite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème donne L ≥ 0 ✓ : l’inégalité devient large à la limite. Pour f(x) = (x − 2)², f(x) > 0 si x ≠ 2 et pourtant L = 0 : on ne peut donc pas affirmer L > 0. Mais L = 0 n’est pas sûr non plus : f(x) = 1 a pour limite 1. Quant à L = f(2), il faudrait que f soit continue en 2, ce que rien ne dit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "E désigne la partie entière. Que vaut lim x→3⁻ (x + E(x)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.fn.partie-entiere-mal-lue"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x dans [2 ; 3[, E(x) = 2, donc x + E(x) = x + 2, de limite 5 en 3 à gauche ✓. La valeur 6 prend E(x) = 3, qui ne vaut que pour x ≥ 3. La valeur 3 oublie d’ajouter E(x) et la valeur 2 oublie d’ajouter x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f, définie sur ℝ, vérifie les égalités suivantes. Quelle affirmation est vraie ?\nlim x→2⁻ f(x) = 3, lim x→2⁺ f(x) = 3 et f(2) = 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim 2 f = 3 et f n’est pas continue en 2"
+        },
+        {
+          "id": "b",
+          "text": "lim 2 f = 4 et f est continue en 2",
+          "misconceptionTag": "math.lim.valeur-en-a-prise-pour-limite"
+        },
+        {
+          "id": "c",
+          "text": "lim 2 f = 3 et f est continue en 2"
+        },
+        {
+          "id": "d",
+          "text": "f n’a pas de limite en 2, puisque f(2) = 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les limites à gauche et à droite valent 3 : f a pour limite 3 en 2. Comme f(2) = 4 ≠ 3, f n’est pas continue en 2 ✓. La valeur f(2) n’intervient pas dans la limite, mais elle décide de la continuité.",
+      "difficulty": 2
+    }
+  ]
+}

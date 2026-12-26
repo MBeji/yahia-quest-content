@@ -1,0 +1,161 @@
+{
+  "title": "Compréhension ⭐ : Le produit scalaire",
+  "questions": [
+    {
+      "prompt": "u⃗ et v⃗ sont non nuls et u⃗.v⃗ = −‖u⃗‖ × ‖v⃗‖. Quelle est la mesure principale de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'égalité impose cos (u⃗, v⃗)^ = −1 : les vecteurs sont colinéaires et de sens contraires, la mesure principale est π. La valeur 0 donnerait +‖u⃗‖ × ‖v⃗‖, et 2π/3 seulement −(1/2)‖u⃗‖ × ‖v⃗‖.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ABC est isocèle en A, avec AB = AC = 10 et BC = 12. Que vaut BC⃗.BA⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "72"
+        },
+        {
+          "id": "b",
+          "text": "120",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "c",
+          "text": "96"
+        },
+        {
+          "id": "d",
+          "text": "−72",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le projeté orthogonal de A sur (BC) est le milieu H de [BC], avec BH = 6 et BH⃗ de même sens que BC⃗. Donc BC⃗.BA⃗ = 12 × 6 = 72. La hauteur AH = 8 n'intervient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le développement de (2u⃗ − v⃗)² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4u⃗² − 2u⃗.v⃗ + v⃗²",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "b",
+          "text": "4u⃗² − v⃗²",
+          "misconceptionTag": "math.alg.carre-difference-ecrit-difference-carres"
+        },
+        {
+          "id": "c",
+          "text": "2u⃗² − 4u⃗.v⃗ + v⃗²",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        },
+        {
+          "id": "d",
+          "text": "4u⃗² − 4u⃗.v⃗ + v⃗²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(2u⃗ − v⃗)² = (2u⃗)² − 2 × (2u⃗).v⃗ + v⃗² = 4u⃗² − 4u⃗.v⃗ + v⃗². Le réel 2 est élevé au carré dans le premier terme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(1 ; 2), B(4 ; 0) et C(3 ; 7). Que vaut BA⃗.BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−17",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "−23",
+          "misconceptionTag": "math.vec.ps-coordonnees-croisees"
+        },
+        {
+          "id": "d",
+          "text": "49",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "BA⃗(−3 ; 2) et BC⃗(−1 ; 7) : BA⃗.BC⃗ = (−3) × (−1) + 2 × 7 = 17. En prenant AB⃗ au lieu de BA⃗, on trouverait −17.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, u⃗(3 ; 4). Quel est l'ensemble des points M tels que u⃗.OM⃗ = 15 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite 3x + 4y = 15"
+        },
+        {
+          "id": "b",
+          "text": "La droite 4x − 3y = 15",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La droite 3x + 4y = 3"
+        },
+        {
+          "id": "d",
+          "text": "La droite 4x + 3y = 15",
+          "misconceptionTag": "math.vec.ps-coordonnees-croisees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec M(x ; y), u⃗.OM⃗ = 3x + 4y : l'ensemble est la droite 3x + 4y = 15, de vecteur normal u⃗. Elle est à la distance 15/5 = 3 de O, mais son équation garde 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B sont distincts. Où sont les points M tels que MA⃗.MB⃗ < 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strictement à l'extérieur du cercle de diamètre [AB]",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Strictement à l'intérieur du cercle de centre A passant par B"
+        },
+        {
+          "id": "c",
+          "text": "Strictement à l'intérieur du cercle de diamètre [AB]"
+        },
+        {
+          "id": "d",
+          "text": "Sur le segment [AB], extrémités exclues, et nulle part ailleurs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec O milieu de [AB] et AB = 2a, MA⃗.MB⃗ = MO² − a². Ce nombre est strictement négatif quand MO < a : M est strictement à l'intérieur du cercle de diamètre [AB].",
+      "difficulty": 2
+    }
+  ]
+}

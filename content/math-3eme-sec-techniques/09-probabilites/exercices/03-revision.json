@@ -1,0 +1,151 @@
+{
+  "title": "⭐⭐ Moyen : la table des évènements",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Trois évènements vérifient p(A) = p(B) = p(C) = 0,4 ; chacune des trois intersections deux à deux a la probabilité 0,1 ; et p(A ∪ B ∪ C) = 0,95. Que vaut p(A ∩ B ∩ C) ? Écrire un nombre décimal.",
+      "answerKey": {
+        "value": 0.05
+      },
+      "explanation": "La formule donne 0,95 = 1,2 − 0,3 + p(A ∩ B ∩ C), donc p(A ∩ B ∩ C) = 0,95 − 0,9 = 0,05.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un appareil a un défaut électrique avec la probabilité 0,12, un défaut mécanique avec la probabilité 0,09, et les deux avec la probabilité 0,04. Quelle est la probabilité qu'il ait exactement un de ces deux défauts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,21",
+          "misconceptionTag": "math.prob.intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "0,13"
+        },
+        {
+          "id": "c",
+          "text": "0,17",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "0,83",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Défaut électrique seul : 0,12 − 0,04 = 0,08. Défaut mécanique seul : 0,09 − 0,04 = 0,05. Ces cas sont incompatibles : 0,13. La valeur 0,17 est celle d'au moins un défaut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait que p(A) = 0,5, p(B) = 0,3 et p(A ∪ B) = 0,65. Que vaut p(A − B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20",
+          "misconceptionTag": "math.prob.difference-sans-intersection"
+        },
+        {
+          "id": "b",
+          "text": "0,15",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "0,65",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "0,35"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(A ∩ B) = 0,5 + 0,3 − 0,65 = 0,15, puis p(A − B) = p(A) − p(A ∩ B) = 0,5 − 0,15 = 0,35.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un dé cubique équilibré porte le chiffre 1 sur trois faces, le 2 sur deux faces et le 3 sur une face. On le lance deux fois. Quelle est la probabilité que la somme des chiffres soit 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "b",
+          "text": "7/36",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "c",
+          "text": "5/18"
+        },
+        {
+          "id": "d",
+          "text": "1/9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les 36 couples de faces sont équiprobables. Le couple de chiffres (1, 3) occupe 3 cas, (3, 1) 3 cas et (2, 2) 4 cas. p = 10/36 = 5/18.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient 5 fils rouges, 4 bleus et 3 verts, indiscernables au toucher. On en tire 2 simultanément. Quelle est la probabilité que les deux fils soient de la même couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "47/66",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "19/66"
+        },
+        {
+          "id": "c",
+          "text": "25/72",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "d",
+          "text": "5/33"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a C₁₂² = 66 tirages équiprobables. Même couleur : C₅² + C₄² + C₃² = 10 + 6 + 3 = 19. p = 19/66.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient 2 boules rouges et 8 noires, indiscernables au toucher. On note p₁ la probabilité d'obtenir une boule de chaque couleur en tirant 2 boules simultanément, et p₂ la même probabilité en tirant 2 boules successivement sans remise.\nQuelles sont les valeurs de p₁ et p₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p₁ = 16/45, p₂ = 16/45"
+        },
+        {
+          "id": "b",
+          "text": "p₁ = 32/45, p₂ = 16/45",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "p₁ = 16/45, p₂ = 8/45",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "d",
+          "text": "p₁ = 8/45, p₂ = 8/45"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Simultané : 2 × 8 = 16 paires sur C₁₀² = 45. Successif : deux ordres, soit 2 × 8 + 8 × 2 = 32 couples sur 10 × 9 = 90. Les deux modes donnent 16/45.",
+      "difficulty": 2
+    }
+  ]
+}

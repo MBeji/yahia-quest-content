@@ -1,0 +1,155 @@
+{
+  "title": "Pratique : taux, formules et tangentes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une réaction chimique a produit q(t) = 5 − 4/t grammes d'un corps après t minutes (t ≥ 1). Quel est le taux de production instantané à l'instant t = 4, en g/min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le taux de production instantané à l'instant 4 est q′(4). Le nombre dérivé de t ↦ 1/t en 4 vaut −1/4² = −1/16. Donc q′(4) = −4 × (−1/16) = 1/4 g/min ✓. La valeur 4 est q(4), la quantité déjà produite.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f et g sont dérivables en 2, avec f(2) = 3, f′(2) = −1, g(2) = 5 et g′(2) = 4. Calcule le nombre dérivé en 2 du produit fg.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "(fg)′(2) = f′(2)·g(2) + g′(2)·f(2) = (−1) × 5 + 4 × 3 = 7 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x³. Quelle est l'équation de la tangente à sa courbe au point d'abscisse −2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 12x − 8",
+          "misconceptionTag": "math.ana.tangente-sans-decalage"
+        },
+        {
+          "id": "b",
+          "text": "y = 12x − 32",
+          "misconceptionTag": "math.ana.tangente-sans-decalage"
+        },
+        {
+          "id": "c",
+          "text": "y = 12x + 16"
+        },
+        {
+          "id": "d",
+          "text": "y = −8x − 4",
+          "misconceptionTag": "math.ana.tangente-image-et-nombre-derive-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(−2) = −8 et f′(−2) = 3 × (−2)² = 12. La tangente a pour équation y = 12(x + 2) − 8, soit y = 12x + 16 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = (5x − 1)/(x + 2), définie pour x ≠ −2. Que vaut f′(−1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "5",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "d",
+          "text": "−11"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec f(x) = (αx + β)/(λx + γ) : f′(a) = (αγ − λβ)/(λa + γ)². Ici αγ − λβ = 5 × 2 − 1 × (−1) = 11 et (−1 + 2)² = 1. Donc f′(−1) = 11 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit h(x) = √(x² + 9), définie sur ℝ. Que vaut h′(4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/5"
+        },
+        {
+          "id": "b",
+          "text": "8/5"
+        },
+        {
+          "id": "c",
+          "text": "1/10",
+          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "4/25"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On pose u(x) = x² + 9. u(4) = 25 > 0 et u′(4) = 8. Donc h′(4) = u′(4)/(2√u(4)) = 8/10 = 4/5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie près de 3, avec f(3) = 1 et f′_d(3) = −2 (nombre dérivé à droite). Au point A d'abscisse 3, coche toutes les affirmations justes sur la demi-tangente à droite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son équation est y = −2x + 7, avec x ≥ 3"
+        },
+        {
+          "id": "b",
+          "text": "Son équation est y = −2x + 7, avec x ≤ 3"
+        },
+        {
+          "id": "c",
+          "text": "Le vecteur u(1 ; −2) la dirige"
+        },
+        {
+          "id": "d",
+          "text": "Le vecteur v(−1 ; 2) la dirige"
+        },
+        {
+          "id": "e",
+          "text": "Elle passe par le point B(4 ; −1)"
+        }
+      ],
+      "explanation": "La demi-tangente à droite a pour équation y = −2(x − 3) + 1 = −2x + 7, avec x ≥ 3. Elle part de A(3 ; 1) suivant u(1 ; −2) et passe donc par (4 ; −1). Le vecteur v(−1 ; 2) pointe vers la gauche.",
+      "difficulty": 1,
+      "type": "multi",
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      }
+    }
+  ]
+}

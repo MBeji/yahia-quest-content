@@ -1,0 +1,136 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : L'horizon sans fin",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une salle de sport a 900 abonnés, répartis entre les formules A et B ; 700 sont en A au départ. Chaque mois, 30 % des abonnés de A passent en B et 20 % de ceux de B passent en A. aₙ est le nombre d'abonnés en A après n mois.\nVers quel nombre tend (aₙ) ?",
+      "answerKey": {
+        "value": 360
+      },
+      "explanation": "aₙ₊₁ = 0,7aₙ + 0,2(900 − aₙ) = 0,5aₙ + 180. Avec α = 0,5α + 180, soit α = 360, on a aₙ = 360 + 340 × 0,5ⁿ. Comme 0,5ⁿ → 0, la limite est 360 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "u₀ = 10, uₙ₊₁ = 0,6uₙ + 2 et vₙ = uₙ − 5.\nVers quoi tend la somme v₀ + v₁ + … + vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "15/2",
+          "misconceptionTag": "math.suite.nombre-de-termes-decale"
+        },
+        {
+          "id": "c",
+          "text": "+∞",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "d",
+          "text": "25/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = 0,6vₙ et v₀ = 5. La somme tend vers 5/(1 − 0,6) = 25/2 ✓. 5 est la limite de uₙ, 15/2 part de v₁ = 3, et +∞ serait la limite de la somme des uₙ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit uₙ = (a² − 4)n² − 3n.\nQuel est l'ensemble des réels a pour lesquels la suite tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−2 ; 2[",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "[−2 ; 2]"
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; −2[ ∪ ]2 ; +∞[",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 2]",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si a² − 4 < 0, uₙ = n²((a² − 4) − 3/n) tend vers −∞. Si a² − 4 = 0, uₙ = −3n tend aussi vers −∞. Si a² − 4 > 0, uₙ → +∞. D'où a dans [−2 ; 2] ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le grand carré a pour côté 1. On joint les milieux de ses côtés, puis on recommence sans fin.\nVers quoi tend la somme des périmètres des n premiers carrés ?\n<svg viewBox=\"0 0 340 246\">\n<title>Des carrés emboîtés : les sommets de chaque carré sont les milieux des côtés du précédent</title>\n<polygon points=\"70.0,20.0 270.0,20.0 270.0,220.0 70.0,220.0\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,20.0 270.0,120.0 170.0,220.0 70.0,120.0\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"220.0,70.0 220.0,170.0 120.0,170.0 120.0,70.0\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"220.0,120.0 170.0,170.0 120.0,120.0 170.0,70.0\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"195.0,145.0 145.0,145.0 145.0,95.0 195.0,95.0\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,145.0 145.0,120.0 170.0,95.0 195.0,120.0\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<text x=\"170.0\" y=\"238.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">côté du grand carré : 1</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 + 4√2"
+        },
+        {
+          "id": "b",
+          "text": "8",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "4 + 4√2",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le côté est multiplié par √2/2 à chaque carré. La somme tend vers 4/(1 − √2/2) = 8/(2 − √2) = 8 + 4√2 ✓. 8 prend la raison 1/2, qui est celle des aires ; 4 + 4√2 oublie le premier carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n, wₙ = (uₙ − 1)/(uₙ + 2) et uₙ ≠ −2. On sait que lim wₙ = 1/4.\nQue vaut lim uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4",
+          "misconceptionTag": "math.suite.retour-a-la-suite-oublie"
+        },
+        {
+          "id": "b",
+          "text": "3/2",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "wₙ(uₙ + 2) = uₙ − 1 donne uₙ = (1 + 2wₙ)/(1 − wₙ). Le numérateur tend vers 3/2, le dénominateur vers 3/4 ≠ 0 : uₙ → 2 ✓. 3/2 est la limite du seul numérateur, et 1 vient de 4uₙ − 1 = uₙ + 2, où le 4 n'est pas distribué sur −1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour tout n ≥ 0, |uₙ₊₁ − 5| ≤ 0,5 × |uₙ − 5|, et u₀ = 9.\nÀ partir de quel plus petit rang n la majoration obtenue pour |uₙ − 5| garantit-elle |uₙ − 5| < 0,001 ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "De proche en proche, |uₙ − 5| ≤ 4 × 0,5ⁿ. Il faut 4 × 0,5ⁿ < 0,001, soit 2ⁿ > 4000 : 2¹¹ = 2048 et 2¹² = 4096. Le rang est 12 ✓, et la suite converge vers 5.",
+      "difficulty": 3
+    }
+  ]
+}

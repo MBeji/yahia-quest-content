@@ -1,0 +1,103 @@
+{
+  "title": "Révision ⭐⭐ : Adapter et calculer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une lampe marquée 3,5 V ; 0,20 A est branchée sur une pile plate de f.é.m. 4,5 V. Quelle doit être la résistance interne de la pile pour que l'adaptation soit bonne, en ohm ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "Ω"
+      },
+      "explanation": "On impose le point nominal : U = 3,5 V pour I = 0,20 A. La chute dans la pile vaut 4,5 − 3,5 = 1,0 V, donc r = 1,0 / 0,20 = 5 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "En réglant un rhéostat sur un générateur, on obtient la puissance maximale, 13,5 W, pour R = 1,5 Ω. Quelle est la f.é.m. du générateur, en V ?",
+      "answerKey": {
+        "value": 9,
+        "unit": "V"
+      },
+      "explanation": "Au maximum, r = R = 1,5 Ω et 𝒫_max = E² / (4r). Donc E² = 4 × 1,5 × 13,5 = 81 et E = 9 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pile réelle alimente un résistor. On le remplace par un résistor de résistance plus grande. Comment se déplace le point de fonctionnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I augmente et U diminue",
+          "misconceptionTag": "phys.adapt.point-mal-determine"
+        },
+        {
+          "id": "b",
+          "text": "I diminue et U augmente"
+        },
+        {
+          "id": "c",
+          "text": "I diminue et U diminue",
+          "misconceptionTag": "phys.adapt.point-mal-determine"
+        },
+        {
+          "id": "d",
+          "text": "I diminue et U ne change pas",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I = E / (r + R) diminue. La chute r·I diminue donc aussi, et U = E − r·I augmente : F remonte le long de la droite de la pile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor est branché sur une source de courant idéale. On le remplace par un résistor de résistance deux fois plus grande. Que devient la puissance reçue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est divisée par 2",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "Elle est multipliée par 4"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La source impose I = I₀, donc 𝒫 = R·I₀² : si R double, 𝒫 double. Une division par 2 correspondrait à une source de tension idéale, où 𝒫 = E² / R. Un facteur 4 suppose que l'intensité double aussi, alors qu'elle est imposée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une alimentation (9,0 V ; 1,0 Ω) charge un accumulateur (6,0 V ; 0,50 Ω) monté en opposition, à travers un résistor de 3,5 Ω. Quelle tension mesure-t-on aux bornes de l'accumulateur, en V ?",
+      "answerKey": {
+        "value": 6.3,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "I = (9,0 − 6,0) / (1,0 + 0,50 + 3,5) = 0,60 A. L'accumulateur reçoit le courant : U = 6,0 + 0,50 × 0,60 = 6,3 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile (9,0 V ; 1,0 Ω) alimente des électrolyseurs identiques (E′ = 2,0 V ; r′ = 0,50 Ω), tous en série. Combien peut-on en brancher au maximum pour qu'un courant circule encore ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "électrolyseurs"
+      },
+      "explanation": "Le courant ne passe que si E est supérieure à la somme des f.c.é.m. : 9,0 > n × 2,0, soit n < 4,5. On peut donc en brancher 4 ; avec 5, la somme des f.c.é.m. atteint 10 V et I = 0.",
+      "difficulty": 2
+    }
+  ]
+}

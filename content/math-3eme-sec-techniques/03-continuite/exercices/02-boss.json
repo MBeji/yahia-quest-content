@@ -1,0 +1,159 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien des raccords",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "f(x) = √(x + 7) si x ≤ 2, et f(x) = kx² − 5 si x > 2. Pour quel réel k la fonction f est-elle continue en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = −1/2",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "k = 3/4"
+        },
+        {
+          "id": "c",
+          "text": "k = 2"
+        },
+        {
+          "id": "d",
+          "text": "k = 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(2) = √9 = 3 et la limite à droite vaut 4k − 5. L'égalité 4k − 5 = 3 donne 4k = 8, soit k = 2. Contrôle : 2 × 4 − 5 = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions a pour domaine de continuité [3, +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ √(x − 3)/(x² − 16)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (x² − 4)/√(x − 3)",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ √(x − 3)/(x² − 4)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ √(3 − x)/(x² + 4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "√(x − 3) demande x ≥ 3, et x² − 4 ne s'annule qu'en −2 et 2, hors de [3, +∞[ : rien d'autre n'est à retirer. Avec x² − 16, on retire 4 ; avec √(x − 3) au dénominateur, on retire 3 ; √(3 − x) demande x ≤ 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [1, 6], avec f(1) = 4 et f(6) = −3. Sa courbe ne coupe pas l'axe des abscisses. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est décroissante sur [1, 6]"
+        },
+        {
+          "id": "b",
+          "text": "f n'est continue en aucun point de [1, 6]"
+        },
+        {
+          "id": "c",
+          "text": "f n'est pas continue sur [1, 6]"
+        },
+        {
+          "id": "d",
+          "text": "f est continue sur [1, 6]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une courbe continue sur [1, 6], avec f(1) et f(6) de signes contraires, couperait l'axe au moins une fois. Ce n'est pas le cas : f n'est pas continue sur [1, 6]. Un seul saut suffit, et rien n'impose que f soit décroissante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f et g sont définies sur ℝ ; f est continue en 3, mais g ne l'est pas. Quelle affirmation est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f + g est continue en 3"
+        },
+        {
+          "id": "b",
+          "text": "f + g n'est pas continue en 3"
+        },
+        {
+          "id": "c",
+          "text": "f × g n'est pas continue en 3"
+        },
+        {
+          "id": "d",
+          "text": "|g| n'est pas continue en 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si f + g était continue en 3, alors g = (f + g) − f le serait aussi : contradiction. En revanche, f × g est continue si f est la fonction nulle, et |g| l'est si g vaut −1 avant 3 et 1 ensuite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = |x + 3|/(x + 3) si x ≠ −3, et f(−3) = a. Que peut-on dire du réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur a = 1 rend f continue en −3",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "b",
+          "text": "La valeur a = −1 rend f continue en −3",
+          "misconceptionTag": "math.cont.un-seul-cote-verifie"
+        },
+        {
+          "id": "c",
+          "text": "Aucun réel a ne rend f continue en −3"
+        },
+        {
+          "id": "d",
+          "text": "La valeur a = 0 rend f continue en −3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > −3, f(x) = 1 ; pour x < −3, f(x) = −1. Les limites latérales diffèrent : f n'a pas de limite en −3, quel que soit a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f et g sont continues en 2, avec f(2) = 3 et g(2) = −3. Pour quelle fonction les théorèmes sur les opérations ne permettent-ils PAS de conclure en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f × g − f"
+        },
+        {
+          "id": "b",
+          "text": "|g|/f"
+        },
+        {
+          "id": "c",
+          "text": "f + |g|"
+        },
+        {
+          "id": "d",
+          "text": "g/(f + g)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La règle du quotient exige un dénominateur non nul en 2. Or f(2) + g(2) = 0 : elle ne s'applique pas à g/(f + g). Les trois autres ont un dénominateur non nul ou n'en ont pas.",
+      "difficulty": 3
+    }
+  ]
+}

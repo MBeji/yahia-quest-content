@@ -1,0 +1,159 @@
+{
+  "title": "Révision ⭐⭐ : De l'étagère à la fiche",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un dépôt code chaque casier ainsi : la lettre de l'allée, puis le numéro du meuble, puis le numéro du niveau. Associe chaque article à son code.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La peinture : allée B, meuble 2, niveau 3"
+        },
+        {
+          "id": "l2",
+          "text": "Les clous : allée C, meuble 3, niveau 1"
+        },
+        {
+          "id": "l3",
+          "text": "La colle : allée B, meuble 3, niveau 2"
+        },
+        {
+          "id": "r1",
+          "text": "B23"
+        },
+        {
+          "id": "r2",
+          "text": "C31"
+        },
+        {
+          "id": "r3",
+          "text": "B32"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "On écrit dans l'ordre allée, meuble, niveau : peinture B23, clous C31, colle B32. B23 et B32 ont les mêmes signes, mais désignent deux casiers différents.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chez un grossiste en pneus, une sortie de 12 pneus est ordonnée. Le magasinier rédige le bon, sort les pneus et met à jour la fiche de stock, mais oublie la fiche casier. Tout était exact avant. Que constate-t-on ensuite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fiche casier affiche 12 pneus de moins que le casier n'en contient"
+        },
+        {
+          "id": "b",
+          "text": "La fiche de stock affiche 12 pneus de plus que le casier n'en contient"
+        },
+        {
+          "id": "c",
+          "text": "La fiche de stock affiche 12 pneus de moins que le casier n'en contient"
+        },
+        {
+          "id": "d",
+          "text": "La fiche casier affiche 12 pneus de plus que le casier n'en contient"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les pneus ont quitté le casier, mais la fiche casier n'a pas retiré les 12 : elle affiche 12 de trop. La fiche de stock, mise à jour, correspond au casier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une huilerie tient une fiche de stock des olives, sa matière première, et une fiche de stock de l'huile, son produit fini. Quel événement s'inscrit en sortie sur la fiche des olives ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'huile est vendue à un épicier"
+        },
+        {
+          "id": "b",
+          "text": "Les olives partent vers le pressoir"
+        },
+        {
+          "id": "c",
+          "text": "L'huile pressée arrive dans les cuves"
+        },
+        {
+          "id": "d",
+          "text": "Les olives arrivent de chez l'agriculteur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les olives quittent le stock de matières pour l'atelier : c'est une sortie de la fiche des olives. Leur arrivée est une entrée. L'huile se suit sur la fiche des produits finis.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un commerçant a en stock initial 150 cafetières valant 2 100 D. Il en achète 250 : montant brut 4 000 D, remise 5 %, port 200 D HT. La TVA, à 18 % sur les cafetières et 10 % sur le port (données de l'exercice), est récupérable. Quel est le CUMP de fin de période, en D, à 3 décimales au plus ?",
+      "answerKey": {
+        "value": 15.25,
+        "unit": "D"
+      },
+      "explanation": "Net commercial = 4 000 − 5 % de 4 000 = 3 800 D. Coût d'achat = 3 800 + 200 = 4 000 D, sans la TVA. CUMP = (2 100 + 4 000) ÷ (150 + 250) = 6 100 ÷ 400 = 15,25 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un stagiaire classe quatre frais liés au stock d'un marchand de meubles. Quel classement est faux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salaire du gardien de nuit du dépôt : possession",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        },
+        {
+          "id": "b",
+          "text": "Appels pour négocier une nouvelle commande : passation",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        },
+        {
+          "id": "c",
+          "text": "Dédommagement d'un client non servi : possession"
+        },
+        {
+          "id": "d",
+          "text": "Ventes perdues faute de meubles en dépôt : rupture",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le client n'a pas été servi : le stock ne suffisait plus. Ce dédommagement est un frais de rupture. Le gardien tient à la détention du stock, les appels à la commande, les ventes perdues à la rupture.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une quincaillerie garde un stock de sécurité de cadenas. Le gérant envisage de l'augmenter. Lequel de ces faits justifie le mieux cette décision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fournisseur livre de plus en plus souvent en retard"
+        },
+        {
+          "id": "b",
+          "text": "Le gérant veut déclencher ses commandes à un niveau plus haut",
+          "misconceptionTag": "gestion.stock.niveaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le fournisseur propose une remise sur les grosses commandes"
+        },
+        {
+          "id": "d",
+          "text": "Passer une commande coûte désormais moins cher qu'avant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le stock de sécurité sert à faire face à un retard de livraison ou à une consommation qui s'accélère. Le niveau où l'on commande est le stock minimum, pas la sécurité. Une remise ou une commande moins chère ne rendent pas les imprévus plus fréquents.",
+      "difficulty": 2
+    }
+  ]
+}

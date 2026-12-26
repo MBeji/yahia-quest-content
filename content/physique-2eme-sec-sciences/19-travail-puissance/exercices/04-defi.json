@@ -1,0 +1,137 @@
+{
+  "title": "Défi ⭐⭐⭐⭐ : Plusieurs forces, plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 150,
+  "rewardCoins": 40,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une caisse descend seule, à vitesse constante, du haut au bas d'une rampe droite : son poids fournit 60 J. On la remonte ensuite jusqu'en haut, à vitesse constante, avec une force parallèle à la rampe. Le frottement garde la même valeur. Quel travail fournit cette force à la montée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 J"
+        },
+        {
+          "id": "b",
+          "text": "60 J",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "c",
+          "text": "120 J"
+        },
+        {
+          "id": "d",
+          "text": "180 J"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À la descente, le frottement fournit −60 J. À la montée, sur la même longueur, le poids fournit −60 J et le frottement encore −60 J. La somme des travaux est nulle : la force fournit 120 J.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ouvrier hisse une caisse de 80 kg sur un quai haut de 1,5 m, en la tirant à vitesse constante le long d'une rampe de 6,0 m. La corde est parallèle à la rampe et le frottement vaut 60 N (‖g⃗‖ = 10 N·kg⁻¹). Quelle force la corde exerce-t-elle, en N ?",
+      "answerKey": {
+        "value": 260,
+        "tolerance": 2,
+        "unit": "N"
+      },
+      "explanation": "Travaux à compenser : poids 800 × 1,5 = 1 200 J ; frottement 60 × 6,0 = 360 J. L'ouvrier fournit 1 560 J sur 6,0 m, soit 1 560 / 6,0 = 260 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un treuil de rendement 0,80 monte à vitesse constante une charge de 400 N. Relevé des hauteurs de la charge : à t = 0 s, 0 m ; à 2 s, 0,50 m ; à 4 s, 1,0 m ; à 6 s, 1,5 m. Quelle puissance l'opérateur fournit-il au treuil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 W",
+          "misconceptionTag": "phys.travail.rendement-inverse"
+        },
+        {
+          "id": "b",
+          "text": "100 W",
+          "misconceptionTag": "phys.travail.rendement-inverse"
+        },
+        {
+          "id": "c",
+          "text": "125 W"
+        },
+        {
+          "id": "d",
+          "text": "750 W",
+          "misconceptionTag": "phys.ener.puissance-energie-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Vitesse de la charge : 0,25 m·s⁻¹. Puissance restituée : 400 × 0,25 = 100 W. Puissance reçue, sur la même durée : 100 / 0,80 = 125 W.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un traîneau avance de 10 m en ligne droite, tiré par deux cordes horizontales de 100 N chacune, placées de part et d'autre à 30° de la direction du mouvement (cos 30° ≈ 0,87). Quel est le travail total des deux cordes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 740 J"
+        },
+        {
+          "id": "b",
+          "text": "870 J",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "c",
+          "text": "1 000 J",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        },
+        {
+          "id": "d",
+          "text": "2 000 J",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque corde fournit 100 × 10 × 0,87 = 870 J, et les travaux s'ajoutent : 1 740 J.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un camion de poids 200 000 N descend, moteur débrayé, une route droite inclinée de 3° sur l'horizontale, à la vitesse constante de 36 km/h (sin 3° ≈ 0,052 ; cos 3° ≈ 1,0). Quelle est, en valeur absolue, la puissance totale des forces résistantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 kW"
+        },
+        {
+          "id": "b",
+          "text": "104 kW"
+        },
+        {
+          "id": "c",
+          "text": "374 kW",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "2 000 kW",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V = 10 m·s⁻¹. L'angle entre le déplacement et le poids vaut 87° : 𝒫 = 200 000 × 10 × 0,052 = 104 000 W. À vitesse constante, la somme des travaux est nulle : les forces résistantes prélèvent autant que le poids fournit, soit 104 kW.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur fournit 600 W à un treuil de rendement 0,90. Le treuil monte à vitesse constante une charge de 1 080 N. Quelle est la vitesse de la charge, en m·s⁻¹ ?",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.01,
+        "unit": "m·s⁻¹"
+      },
+      "explanation": "Puissance restituée à la charge : 600 × 0,90 = 540 W. La tension vaut le poids, dans le sens du mouvement : V = 540 / 1 080 = 0,5 m·s⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

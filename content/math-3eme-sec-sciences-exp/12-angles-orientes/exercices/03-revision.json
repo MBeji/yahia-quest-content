@@ -1,0 +1,148 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Tours, arcs et cercle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile part de A sur un cercle trigonométrique et tourne toujours dans le sens direct jusqu'à M. La longueur du trajet est 47π/3.\nCombien de tours complets a-t-il effectués ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Un tour mesure 2π = 6π/3. Comme 47 = 6 × 7 + 5, le mobile fait 7 tours complets ✓, puis un arc de 5π/3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "mes ⌢MN ≡ −3π/5 [2π]. Une symétrie axiale transforme M en M′ et N en N′.\nQuelle est la mesure de ⌢N′M′ dans [0 ; 2π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7π/5"
+        },
+        {
+          "id": "b",
+          "text": "3π/5",
+          "misconceptionTag": "math.geo.symetrie-et-translation-orientation-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2π/5"
+        },
+        {
+          "id": "d",
+          "text": "8π/5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La symétrie oppose les mesures : mes ⌢M′N′ ≡ 3π/5. En échangeant origine et extrémité, on oppose encore : mes ⌢N′M′ ≡ −3π/5, soit 7π/5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "(u⃗, v⃗)^ ≡ −3π/8 [2π].\nLequel de ces réels est aussi une mesure de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "37π/8",
+          "misconceptionTag": "math.geo.angle-modulo-pi-au-lieu-de-2pi"
+        },
+        {
+          "id": "b",
+          "text": "19π/8",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "45π/8"
+        },
+        {
+          "id": "d",
+          "text": "21π/8",
+          "misconceptionTag": "math.geo.angle-modulo-pi-au-lieu-de-2pi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "45π/8 + 3π/8 = 6π, un nombre entier de tours ✓. Pour 37π/8 et 21π/8, l'écart avec −3π/8 est 5π ou 3π ; pour 19π/8, il vaut 11π/4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une aiguille est dirigée par u⃗, une autre par v⃗, avec (u⃗, v⃗)^ ≡ 2π/3. Chacune tourne de π/5 dans le sens direct et vient sur u′⃗, puis v′⃗.\nQue vaut la mesure principale de (u′⃗, v′⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16π/15",
+          "misconceptionTag": "math.geo.chasles-angles-mal-enchaines"
+        },
+        {
+          "id": "b",
+          "text": "2π/3"
+        },
+        {
+          "id": "c",
+          "text": "4π/15",
+          "misconceptionTag": "math.geo.chasles-angles-mal-enchaines"
+        },
+        {
+          "id": "d",
+          "text": "π/5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(u⃗, u′⃗)^ ≡ (v⃗, v′⃗)^ équivaut à (u⃗, v⃗)^ ≡ (u′⃗, v′⃗)^ : la réponse est 2π/3 ✓. Les deux vecteurs ont tourné du même angle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B, M ne sont pas alignés et (MA⃗, MB⃗)^ ≡ π/7 [2π].\nPour quelle valeur de (NA⃗, NB⃗)^ le point N est-il sur le cercle passant par A, B et M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/7",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "2π/7"
+        },
+        {
+          "id": "c",
+          "text": "5π/14"
+        },
+        {
+          "id": "d",
+          "text": "−6π/7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut 2(NA⃗, NB⃗)^ ≡ 2π/7 [2π]. Avec −6π/7, le double est −12π/7 ≡ 2π/7 ✓ : N est sur l'autre arc.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "AB = 4, AD = 6 et dét(AB⃗, AD⃗) = −12.\nLaquelle de ces valeurs peut être une mesure de (AB⃗, AD⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5π/6"
+        },
+        {
+          "id": "b",
+          "text": "π/6",
+          "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "2π/3",
+          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
+        },
+        {
+          "id": "d",
+          "text": "−π/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour −5π/6 : (u′⃗, AD⃗)^ ≡ −5π/6 − π/2 = −4π/3 ≡ 2π/3. L'angle géométrique vaut 2π/3, de cosinus −1/2, et 4 × 6 × (−1/2) = −12 ✓. π/6 donne +12 ; 2π/3 et −π/3 donnent 12√3 et −12√3.",
+      "difficulty": 3
+    }
+  ]
+}
