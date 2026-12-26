@@ -170,7 +170,7 @@ Un hôtel de Djerba doit refaire ses chambres avant la saison, qui commence en m
 Suffit-il de trouver l'argent le moins cher ?
 
 ::: definition
-La fonction financière doit **satisfaire les besoins financiers** en assurant **régulièrement** les fonds nécessaires. Les **fonds**, ou **capitaux**, sont l'argent que l'entreprise emploie. Ils doivent être :
+La fonction financière doit **satisfaire les besoins financiers** en assurant **régulièrement** (toute l'année, même les mois sans recettes) les fonds nécessaires. Les **fonds**, ou **capitaux**, sont l'argent que l'entreprise emploie. Ils doivent être :
 
 - **disponibles au moment opportun** : quand on en a besoin ;
 - obtenus **au moindre coût** : le **coût des fonds** est ce qu'on paie en plus de la somme reçue, comme les intérêts et les frais.

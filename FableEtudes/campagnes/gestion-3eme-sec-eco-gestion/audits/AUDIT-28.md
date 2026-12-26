@@ -216,3 +216,86 @@ Explication : « Ce contrôle de la rentabilité aurait montré que le kiosque p
 Seconde lecture, test du voisin et comparaison au cours faits sur chaque texte ci-dessus. Restent assez accessibles à un bon lecteur : quiz Q4 et M13 (l2, l3).
 Indépendance : 2 questions (quiz Q4, défi Q1). « Gérer les recettes », « identifier / analyser » et « régulièrement » sont désormais testés.
 Après corrections : 19 QCM et 11 questions hors QCM.
+
+## Contre-audit (2026-12-26, second auditeur en contexte vierge)
+
+**Verdict : NON LIVRABLE en l'état ; LIVRABLE dès la pose des retouches C1 à C4, sans nouvel audit.** 0 BLOCKER, 4 MAJOR, 2 MINOR.
+
+### Vérifié
+
+- 30 questions résolues avant lecture des clés : 30 clés sur 30 identiques. 0 clé strictement la plus longue sur 19 QCM (a 5, b 5, c 5, d 4).
+- B1, M1 à M15 et les MINOR : traités, souvent avec un texte de l'auteur. Quatre questions gardent ou prennent un défaut (C1 à C4).
+- **Textes de l'auteur qui tiennent** : `01-pratique` Q1 (critère « revient sans cesse » net pour chaque option) ; `02-boss` Q5 (date et électricité manquent, le bien est nommé, la banque et le livreur ne déterminent rien) ;
+  `04-defi` Q1 (une seule offre passe les quatre critères), Q4 (brebis gardées dix ans, juin après mai, une seule banque consultée) et Q5 (le mot « cause » écarte l'emprunt d'avance, qui ne soigne que le manque).
+- **`01-pratique` Q3** : il faut connaître la différence du cours entre « identifier » et « analyser » ; on garde, avec C6.
+- **Doublons** (01, 02, 23, 29, Bac) : aucune question identique. Figure rendue : juste et lisible.
+
+### C1 (MAJOR). `quiz` Q4 : la clé se trouve sans le cours
+
+« Laisse à la société toutes ses décisions » remplace le mot du cours par sa définition ; trois options sont des interdictions visibles, la quatrième parle d'argent. On rend le mot « indépendance » et on inverse : trois conditions
+ordinaires d'un prêt, une seule qui dicte l'activité. Remplacer (mcq, d2, clé **d**, sans étiquette) :
+
+« Quatre prêteurs posent chacun une condition à une société de Nabeul. Laquelle porte atteinte à l'indépendance de la société ? »
+
+- a Rembourser chaque mois, avec des frais en cas de retard
+- b Payer des intérêts plus élevés que dans les autres banques
+- c Montrer la facture de la machine que le prêt doit payer
+- d Prendre le fournisseur de matières choisi par le prêteur
+
+Explication : « L'indépendance se perd quand un tiers dicte l'activité : ici, le choix du fournisseur. Rembourser à date fixe, payer cher ou prouver l'emploi des fonds sont des obligations, mais la société décide toujours de ce qu'elle achète, produit et vend. »
+
+(Longueurs : 55, 58, 55 et 56 caractères ; la clé n'est pas la plus longue.)
+
+### C2 (MAJOR). `02-boss` Q2 : deux réponses défendables
+
+La somme est déjà déterminée « pour doubler la production » : acheter deux fois plus de lait y est donc déjà compté, et l'option b « ne change rien » non plus. De plus « acquérir et faire fonctionner » écarte le prêt par les mots.
+Remplacer (mcq, d3, clé **d**) :
+
+« Une laiterie veut doubler sa production de yaourts. Elle a déterminé son besoin : une cuve, et le lait, les pots et l'électricité en plus. Quatre nouvelles arrivent ensuite. Laquelle ne change pas le montant de ce besoin ? »
+
+- a Le local de la nouvelle cuve devra être aménagé
+- b Le lait coûtera plus cher que le prix prévu
+- c L'emballage occupera deux ouvriers de plus
+- d Un associé apportera la moitié de la somme
+
+Explication : « L'aménagement, la hausse du lait et les deux salaires ajoutent des sommes à dépenser. L'apport d'un associé est un moyen de satisfaire le besoin : il dit d'où vient l'argent, pas combien le projet demande. »
+Étiquette : `gestion.finance.besoin-mal-delimite` sur a, b, c (inchangée).
+
+(Pas d'intérêts dans la clé : ils sont comptés comme un besoin d'argent dans `03-revision` Q5.)
+
+### C3 (MAJOR). `03-revision` Q4 : le cas est impossible
+
+Si les recettes de septembre dépassent les dépenses de toute l'année, l'argent suffit encore en mai. Un retard « chaque année en mai » suppose que l'argent est parti ailleurs : gaspillage (option b) ou mauvais emploi deviennent défendables.
+Remplacer par une activité qui dépense avant sa première recette (mcq, d2, clé **a**) :
+
+« Une école de langues de Sfax ouvre en janvier. Ses élèves la paieront seulement en juin. Sur l'année, ses recettes dépasseront ses dépenses. Pourtant, dès avril, elle paie ses salariés en retard. Quel diagnostic ces faits montrent-ils ? »
+
+- a Ses fonds ne sont pas assurés régulièrement
+- b Ses fonds ne servent pas à ce qui était prévu
+- c Son activité rapporte trop peu sur l'année
+- d Ses fonds sont obtenus à un coût trop élevé
+
+Explication : « L'argent suffira sur l'année, mais il manque avant juin : la fonction financière doit assurer les fonds régulièrement, donc aussi pendant les mois sans recettes. Rien n'est dit sur l'emploi des fonds ni sur leur coût. »
+Étiquette : `gestion.finance.objectifs-confondus` sur b, c, d (retirer `exces-et-manque-mal-juges` de b).
+
+### C4 (MAJOR). `04-defi` Q3 : exemples du cours rejoués, paires trouvées par les mots
+
+« La camionnette sert aux vacances du gérant » est l'exemple de la boulangerie (« la voiture personnelle du patron ») ; « il faut un ouvrier de plus » est celui de la presse ; « ce que rapporte » et « en mars… en mai » nomment leur objectif.
+Garder l'énoncé, r1 à r4, les paires et la difficulté 3 ; remplacer les quatre histoires, où un point réussi masque le point manqué :
+
+- l1 (→ r1 Déterminer) : « Une tannerie obtient vite et à bas coût l'argent d'une cuve. À la livraison, elle découvre le prix du raccordement à l'eau. »
+- l2 (→ r2 Utilisation) : « Une vannerie reçoit à temps l'argent de son osier. Sa vitrine est refaite à neuf, mais l'osier n'est toujours pas acheté. »
+- l3 (→ r3 Moment opportun) : « Une poterie a bien chiffré son four et choisi le prêt le moins cher. Le four est là, mais son vendeur attend encore l'argent de la banque. »
+- l4 (→ r4 Rentabilité) : « Une forge a payé son marteau mécanique avec l'argent prévu pour lui. Elle ignore si les pièces vendues justifient cette dépense. »
+
+Explication : « Le raccordement faisait partie du besoin : il était mal déterminé. L'argent de l'osier a payé une vitrine : l'utilisation n'est pas contrôlée. Le prêt de la poterie est bon marché, mais il arrive trop tard. La forge a bien utilisé ses fonds, sans suivre leur rentabilité. »
+
+### C5 (MINOR). `cours.md`, « satisfaire, à temps et au moindre coût » : « régulièrement » n'est pas expliqué
+
+`03-revision` Q4 repose sur ce mot. Première phrase de la définition :
+
+« La fonction financière doit **satisfaire les besoins financiers** en assurant **régulièrement** (toute l'année, même les mois sans recettes) les fonds nécessaires. »
+
+### C6 (MINOR). `01-pratique` Q3 : « deux ouvriers » répond déjà à « combien »
+
+Écrire dans l'énoncé : « Il nous faudra une embouteilleuse, du sucre et des ouvriers. » Options, clé **b** et explication inchangées.
