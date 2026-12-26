@@ -328,7 +328,8 @@ Si a > 1, cos x ≥ a n'a pas de solution ; si a < −1, tout réel convient. Po
 Une inéquation large garde ses bornes, une inéquation stricte les exclut.
 :::
 
-::: verifie À toi : sin x ≥ −√3/2 dans [0 ; 2π[
+::: verifie À toi : une inégalité large
+Résoudre sin x ≥ −√3/2 dans [0 ; 2π[.
 
 ---
 
@@ -383,7 +384,8 @@ Sur la figure, l'arc à droite de la droite d'abscisse −1/2 passe par A : il c
 **Erreur : multiplier les deux membres par cos x sans connaître son signe.** Elle tente parce que la fraction disparaît. Mais un facteur négatif renverse l'inégalité : on étudie les signes, on ne multiplie pas.
 :::
 
-::: verifie À toi : sin x (2cos x − 1) > 0 dans ]0 ; 2π[
+::: verifie À toi : un produit
+Résoudre sin x (2cos x − 1) > 0 dans ]0 ; 2π[.
 
 ---
 

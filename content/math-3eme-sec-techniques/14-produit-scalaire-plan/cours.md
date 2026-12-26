@@ -66,7 +66,7 @@ AB⃗.AC⃗ = −AB × AH s'ils sont de sens contraires.
 ::: exemple Deux positions du point C
 
 1. AB = 6, AH = 4, H sur la demi-droite [AB) : AB⃗.AC⃗ = 6 × 4 = 24.
-2. Même longueurs, mais A entre H et B : les sens sont contraires, AB⃗.AC⃗ = −24.
+2. Mêmes longueurs, mais A entre H et B : les sens sont contraires, AB⃗.AC⃗ = −24.
 3. La hauteur CH n'intervient pas : déplacer C sur la perpendiculaire (CH) ne change rien.
 
 :::
