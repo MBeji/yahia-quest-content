@@ -10,3 +10,23 @@
 - H04 p. 62 : statut de Fiume contradictoire entre la carte (doc. 1) et la notice (doc. 3), non relevé → ajouté aux anomalies.
 - H04 p. 68 : 700 000 morts italiens contre 530 000 (p. 6) / 580 000 (p. 12), non relevé → ajouté aux anomalies ; liste des « responsables » différente p. 61 / p. 68 ajoutée.
 - H04 p. 65 : lecture « Kozi » confirmée au zoom, `[?]` retiré ; p. 59 et p. 75 : rubrique « للإبحار » omise → signalée (H03, H04).
+- H05 (p. 76-97 vues à l'image ; prose comparée mot à mot à la couche texte) : prose, dates et tableaux conformes.
+- H05 Synthèse 2 : la Sarre rangée parmi les échecs du الأمن الجماعي → retirée (p. 81/91 : référendum conforme au traité).
+- H05 Synthèse : « cause directe » (absent du manuel), « نقائص سلم 1919 », « apogée », et lien « guerre hors du sol américain → hégémonie économique » (non établi) → termes et liens du manuel (p. 90, 92, 93).
+- H05 anomalies ajoutées : الجمعية العامّة p. 89/94, محكمة العدل p. 89/94, ندوة جنيف p. 80/90, pertes américaines p. 86/93, pertes italiennes p. 78/6/12, Anschluss 13/15 مارس p. 82 ; rubrique « للإبحار » p. 97.
+- H06 (p. 98-117 vues à l'image, texte intégral comparé mot à mot) : prose, tableaux et total p. 105 conformes.
+- H06 p. 107 doc. 6 : résumé avec fragments → citation intégrale (la nuance « دون أن يحتاجوا لمساعدة اتّحاد النّقابات الفرنسيّة » manquait).
+- H06 Synthèse : « مجلس تشريعي تونسي » → « مجلس أكبر … بيده السلطة التشريعيّة » (p. 102, 110) ; « خيبة مبادئ ويلسن » → « تجاهل مبدإ حقّ الشعوب » (p. 110) ; « rattachement refusé » (non dit) → opposition de l'اتّحاد (p. 114) ; وفد الأربعين ajouté.
+- H06 anomalies ajoutées : cause et date de la révision du programme (p. 103/111), naissance du الحزب التّونسي (p. 102/110), sécheresse (p. 108/113).
+- H07 (p. 118-137 vues à l'image ; texte intégral comparé mot à mot) : chiffres, dates et الخلاصة conformes.
+- H07 p. 120 doc. 2, p. 123 doc. 6, p. 125 doc. 5 : résumés mêlés de fragments → citations intégrales (p. 123 : « الاعتراف بهم » → « الاعتراف بحزبهم » ; « الفئات التونسية المتطوّرة » manquait). P. 122 doc. 1, p. 125 doc. 6, p. 126 doc. 5 : coupes du lecteur, présentées comme celles du manuel, rétablies.
+- H07 Synthèse : « climat / marchés » → « عوامل طبيعية » / « ضيق السوق » ; chaînes de causes resserrées sur les étapes du manuel (quotas p. 128, scission p. 132, 8 et 9 avril p. 134).
+- H08 (p. 138-149 vues à l'image ; zooms cartes et frise) : tableaux, courbe, chiffres, dates, المذكرة (16 points) et الخلاصة conformes.
+- H08 p. 139, 140 doc. 3, 141 doc. 8, 142 doc. 2, 144 doc. 2, 145 docs 6 et 8 : résumés → citations intégrales (manquait notamment « ضحيّة التّفكير في نجاح القضيّة التونسيّة », l'argument de la « حرب خاطفة » de بن سليمان).
+- H08 culture générale retirée : Montoire (anomalie p. 142), massacres d'Algérie (Bornes).
+- H08 Synthèse : « commissions d'armistice » → « لجان ألمانية وإيطالية » ; causalités inventées retirées : التقسيط ← ارتفاع الأسعار (p. 146) ; خلع الباي ← توحّد الصفوف (le manuel : « لم تضعف... بل توحّدت », p. 147).
+- H09 (p. 150-175 vues à l'image) : الخلاصة (7 pages), tableau مارشال, frises et cartes conformes. P. 150-151 = présentation du محور الثاني, déjà rangée en tête de la fiche.
+- H09 p. 159 **récupérée** (flux PDF resynchronisé, rendu puis lu à l'image) : titre « أطوار الحرب الكورية (1950-1953) », doc. 4 « أزمة الصواريخ السّوفياتيّة بكوبا (1962) » et les 4 التعليمات, que la fiche donnait pour perdus. Légendes des cartes toujours manquantes [?].
+- H09 p. 162 **récupérée** : titre « النّزاعات الطرفيّة », texte « حرب فيتنام (1963-1973) » ; numéros rectifiés (فيتنام doc. 2 → 3 ; أمريكا اللاتينية وإفريقيا doc. 3 → 2 ; renvois inversés p. 163).
+- H09 docs p. 154 (1, 3), 155 (4, 5), 156 (1), 158 (1, 2), 160 (1, 2, 4), 161 (5, 7), 164 (1), 165 (7) : résumés → citations intégrales. Oublis p. 162 (المغرب ← الصحراء الغربية), p. 163 (photo أ), p. 174 (2 entrées) ajoutés.
+- H09 Synthèse : chaîne « الاحتواء ← جدانوف ← القطيعة » → « الاحتواء ← القطيعة », جدانوف étant la réponse (p. 166) ; culture générale retirée (FNI/INF, « date admise » de ترومان).

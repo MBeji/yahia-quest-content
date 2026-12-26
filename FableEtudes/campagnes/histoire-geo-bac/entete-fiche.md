@@ -16,7 +16,8 @@
 - `[sic]` : faute imprimée, à ne pas reprendre ; `[?]` : lecture douteuse, à ne pas interroger ; « estimée » : valeur lue à l'œil sur un
   graphique, à ne pas interroger. **Tout ce que la rubrique « Anomalies » d'une leçon cite est exclu des questions et des affirmations du
   cours.** Une note « à ma connaissance » du lecteur n'est pas une source.
-- Histoire, pages 159, 162 et 207 : le PDF du Drive est abîmé (titres, cartes du Vietnam et des indépendances africaines incomplets).
+- Histoire, pages 159, 162 et 207 : le PDF du Drive est abîmé. Pages 159 et 162 récupérées en resynchronisant le flux (`pdf-abime/` du
+  journal de campagne), sauf les légendes des cartes de Corée, de Cuba et du Vietnam ; page 207 : voir la leçon H11.
 
 ## 1. Cadre
 
