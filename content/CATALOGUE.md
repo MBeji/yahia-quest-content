@@ -77,7 +77,7 @@
 | `education-islamique-3eme` | التربية الإسلامية | 3eme-base | ar | 8 | 40 | 8 |
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
 | `gestion-3eme-sec-eco-gestion` | Gestion | 3eme-sec-eco-gestion | fr | 14 | 56 | 14 |
-| `math-3eme-sec-info` | Mathématiques | 3eme-sec-info | fr | 12 | 48 | 12 |
+| `math-3eme-sec-info` | Mathématiques | 3eme-sec-info | fr | 15 | 60 | 15 |
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 16 | 64 | 16 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 15 | 60 | 15 |
 | `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 23 | 92 | 23 |

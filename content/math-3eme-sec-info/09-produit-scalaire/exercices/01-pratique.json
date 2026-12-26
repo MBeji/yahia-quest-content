@@ -1,0 +1,150 @@
+{
+  "title": "⭐ Facile : Premiers produits scalaires",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "ABCD est le rectangle de la figure, avec AB = 8 et BC = 5.\n<svg viewBox=\"0 0 263 200\"><title>Rectangle ABCD</title><polygon points=\"47.5,152.5 215.5,152.5 215.5,47.5 47.5,47.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"47.5\" y1=\"47.5\" x2=\"215.5\" y2=\"152.5\" stroke=\"#475569\" stroke-width=\"1.2\"/><circle cx=\"47.5\" cy=\"152.5\" r=\"3\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"40.5\" y=\"166.5\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"215.5\" cy=\"152.5\" r=\"3\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"222.5\" y=\"166.5\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"215.5\" cy=\"47.5\" r=\"3\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"222.5\" y=\"43.5\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"47.5\" cy=\"47.5\" r=\"3\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"40.5\" y=\"43.5\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"131.5\" y=\"169.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><text x=\"228.1\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>\nQue vaut DB⃗.DC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "−64"
+        },
+        {
+          "id": "c",
+          "text": "64"
+        },
+        {
+          "id": "d",
+          "text": "89"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le projeté orthogonal de B sur (DC) est C : DB⃗.DC⃗ = DC⃗.DC⃗ = DC² = 64, et les vecteurs sont de même sens. 40 = 8 × 5 multiplie deux côtés perpendiculaires ; −64 se trompe de signe ; 89 = DB².",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "BCE est un triangle rectangle isocèle en C, avec BC = 7.\nCalcule BC⃗.BE⃗.",
+      "answerKey": {
+        "value": 49
+      },
+      "explanation": "Le projeté orthogonal de E sur (BC) est C, car l'angle en C est droit : BC⃗.BE⃗ = BC⃗.BC⃗ = 7² = 49. On retrouve ce résultat avec BE = 7√2 et un angle de 45° en B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne ‖u⃗‖ = 4, ‖v⃗‖ = 3 et u⃗.v⃗ = −2.\nQue vaut le réel\n(2u⃗ + v⃗).(u⃗ − 3v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5"
+        },
+        {
+          "id": "b",
+          "text": "5",
+          "misconceptionTag": "math.vec.norme-somme-sans-double-produit"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On développe : 2u⃗² − 6u⃗.v⃗ + u⃗.v⃗ − 3v⃗² = 2 × 16 − 5 × (−2) − 3 × 9 = 32 + 10 − 27 = 15. −5 se trompe sur le signe de −5u⃗.v⃗ ; 5 oublie les produits croisés ; 9 remplace ‖u⃗‖² et ‖v⃗‖² par ‖u⃗‖ et ‖v⃗‖ dans 2u⃗² − 3v⃗².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois vecteurs u⃗, v⃗, w⃗ vérifient\nu⃗.v⃗ = u⃗.w⃗\nQue peut-on affirmer à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⃗ est orthogonal au vecteur v⃗ − w⃗"
+        },
+        {
+          "id": "b",
+          "text": "u⃗ est nul, ou bien v⃗ est égal à w⃗"
+        },
+        {
+          "id": "c",
+          "text": "u⃗ est orthogonal à v⃗ et aussi à w⃗"
+        },
+        {
+          "id": "d",
+          "text": "v⃗ et w⃗ sont deux vecteurs colinéaires"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u⃗.v⃗ = u⃗.w⃗ équivaut à u⃗.v⃗ − u⃗.w⃗ = 0, soit u⃗.(v⃗ − w⃗) = 0 : u⃗ est orthogonal à v⃗ − w⃗. On ne simplifie pas par u⃗ : avec u⃗(1 ; 0), v⃗(2 ; 1) et w⃗(2 ; 5), les deux produits valent 2, et pourtant v⃗ ≠ w⃗, v⃗ et w⃗ ne sont pas colinéaires et aucun n'est orthogonal à u⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, on donne A(1 ; 2), B(5 ; 4) et C(4 ; 6).\nEn quel sommet le triangle ABC est-il rectangle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En A"
+        },
+        {
+          "id": "b",
+          "text": "En B"
+        },
+        {
+          "id": "c",
+          "text": "En C"
+        },
+        {
+          "id": "d",
+          "text": "En aucun des trois sommets"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En B : BA⃗(−4 ; −2) et BC⃗(−1 ; 2), donc BA⃗.BC⃗ = 4 − 4 = 0. En A, AB⃗.AC⃗ = 12 + 8 = 20 ; en C, CA⃗.CB⃗ = −3 + 8 = 5 : aucun de ces deux produits n'est nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, la droite Δ passe par A(3 ; −2) et admet N⃗(4 ; 5) pour vecteur normal.\nQuelle est une équation de Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4x + 5y − 2 = 0"
+        },
+        {
+          "id": "b",
+          "text": "4x + 5y + 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "5x − 4y − 23 = 0",
+          "misconceptionTag": "math.vec.orthogonalite-colinearite-confondues"
+        },
+        {
+          "id": "d",
+          "text": "3x − 2y − 2 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AM⃗.N⃗ = 0 donne 4(x − 3) + 5(y + 2) = 0, soit 4x + 5y − 2 = 0. La droite 5x − 4y − 23 = 0 prend N⃗ comme vecteur directeur ; 3x − 2y − 2 = 0 échange les rôles de A et N⃗ ; avec + 2, A n'est pas sur la droite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux forces de même intensité F, en newtons, s'exercent au même point. L'angle θ entre les deux vecteurs vérifie cos θ = 0,28 et leur résultante (la somme des deux vecteurs) a pour intensité 24 N.\nCalcule F.",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "‖u⃗ + v⃗‖² = u⃗² + 2u⃗.v⃗ + v⃗² = F² + 2F² × 0,28 + F² = 2,56 F². Donc 2,56 F² = 24² = 576, F² = 225 et F = 15 N. Prendre 24/2 = 12 suppose les deux forces de même direction et de même sens.",
+      "difficulty": 2
+    }
+  ]
+}
