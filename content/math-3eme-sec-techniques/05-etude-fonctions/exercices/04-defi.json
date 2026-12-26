@@ -31,30 +31,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x + 4/x, définie sur ℝ*. Quelle affirmation est juste ?",
+      "prompt": "Soit f(x) = x + 9/x, définie sur ℝ*. Quelle affirmation est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "f est décroissante sur [−2, 0[ ∪ ]0, 2]",
+          "text": "f est décroissante sur [−3, 0[ ∪ ]0, 3]",
           "misconceptionTag": "math.fn.variation-hors-intervalle"
         },
         {
           "id": "b",
-          "text": "f admet un minimum absolu en 2",
+          "text": "f admet un minimum absolu en 3",
           "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
         },
         {
           "id": "c",
-          "text": "f admet un maximum absolu en −2",
+          "text": "f admet un maximum absolu en −3",
           "misconceptionTag": "math.fn.extremum-local-absolu-confondus"
         },
         {
           "id": "d",
-          "text": "f est décroissante sur ]0, 2]"
+          "text": "f est décroissante sur ]0, 3]"
         }
       ],
       "correctOption": "d",
-      "explanation": "f'(x) = (x − 2)(x + 2)/x² est négative sur ]0, 2[. Comme f(−1) = −5 et f(1) = 5, f n'est pas décroissante sur la réunion, et les extremums en −2 et 2 sont seulement locaux.",
+      "explanation": "f'(x) = (x − 3)(x + 3)/x² est négative sur ]0, 3[. Comme f(−1) = −10 et f(1) = 10, f n'est pas décroissante sur la réunion, et les extremums en −3 et 3 sont seulement locaux.",
       "difficulty": 2
     },
     {
@@ -84,20 +84,20 @@
     },
     {
       "type": "numeric",
-      "prompt": "La courbe de x ↦ √(4x + 5) et la droite y = x ont un point commun. Quelle est son abscisse ? Saisir un nombre.",
+      "prompt": "Soit f(x) = √(ax + b). La tangente à sa courbe au point A(2, 5) a pour coefficient directeur 3/5. Que vaut b ? Saisir un nombre.",
       "answerKey": {
-        "value": 5
+        "value": 13
       },
-      "explanation": "√(4x + 5) = x impose x ≥ 0. En élevant au carré : x² − 4x − 5 = 0, soit x = 5 ou x = −1. Seul 5 convient.",
+      "explanation": "f(2) = 5 donne 2a + b = 25. De plus f'(2) = a/(2√(2a + b)) = a/10 = 3/5, donc a = 6. Alors b = 25 − 12 = 13.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Soit f(x) = x + a/(x − 2), avec a > 0. Son minimum local sur ]2, +∞[ vaut 8. Que vaut a ?",
+      "prompt": "Soit f(x) = (x² + ax + 1)/(x² + 1), avec a > 0. Son maximum sur ℝ vaut 4. Que vaut a ? Saisir un nombre.",
       "answerKey": {
-        "value": 9
+        "value": 6
       },
-      "explanation": "f'(x) = 1 − a/(x − 2)² s'annule en 2 + √a, où f change de sens. La valeur du minimum est 2 + 2√a = 8, donc √a = 3 et a = 9.",
+      "explanation": "f(x) = 1 + ax/(x² + 1), et f'(x) = a(1 − x)(1 + x)/(x² + 1)² passe de + à − en 1. Le maximum est f(1) = 1 + a/2 = 4, donc a = 6.",
       "difficulty": 3
     },
     {
@@ -118,8 +118,7 @@
         },
         {
           "id": "d",
-          "text": "Tout réel m",
-          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+          "text": "Tout réel m"
         }
       ],
       "correctOption": "b",

@@ -134,3 +134,12 @@ Distracteurs recalculés : 24 = 2x × 2f' (produit des dérivées) ; 32 = facteu
 ## Doublons examinés et gardés
 
 quiz Q5 / revision Q6 / defi Q6 neuf (produit, f(ax + b), puis cumul) ; boss Q5 / 06 boss Q4 (tangentes horizontales, mais équation du second degré contre comptage sur la courbe) ; pratique Q3 et boss Q2 / Bac pratique Q1 (sens inverse, puis variation seule) ; pratique Q4 / Bac pratique Q4 (domaine d'une somme / d'une racine). `math-2eme-sec-sciences-info` ne traite pas la dérivation. Aucun doublon avec 01, 02, 03 et 05.
+
+## Revérification (2026-12-26)
+
+**Verdict : peut partir.** 0 BLOCKER, 0 MAJOR, 0 MINOR restant. Contrôle fait sur les fichiers en place, limité aux points corrigés et aux questions réécrites.
+
+- **M1 à M4** : les quatre objets en place (boss Q1, revision Q3, revision Q4, defi Q6) sont identiques à ceux du rapport, figure comprise. Clés recalculées : (2 ; −1), 2, d, 44.
+- **m1** : étiquette présente sur boss Q3 b. **m2** : tangentes horizontales passées en Q4, difficulté 2 ; suite du boss 2, 2, 2, 2, 3, 3.
+- **m3** : profil renommé b partout (énoncé, titre du SVG, quatre étapes), aucun h(x) ni h'_g restant ; phrase sur la variation corrigée. **m4** : résumé corrigé.
+- **Gates** sur le corpus réel : `content:check` et `content:qa:strict` 0 erreur (l'avertissement « domaine unique » est de matière) ; clé la plus longue 0/24, positions a 6 · b 6 · c 6 · d 6, 0 paire proche.

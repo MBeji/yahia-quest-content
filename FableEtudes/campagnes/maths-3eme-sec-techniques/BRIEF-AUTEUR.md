@@ -47,3 +47,12 @@ Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à c
 - N'utilise ni `content:gates`, ni `content:catalogue`, ni `content:build`.
 
 Réponse finale courte : notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées, doutes.
+
+## Constats des audits 04 à 06 (à éviter dès l'écriture)
+
+- **Doublons avec les autres sujets** : avant de rendre, compare chaque question à celles de `content/math-bac-techniques/` et `content/math-2eme-sec-sciences-info/` sur la même notion (même tâche, même fonction ou même réponse = à changer), et aux chapitres 3ème déjà écrits.
+- **Dernière question du Défi** : elle enchaîne au moins deux notions du chapitre, jamais une seule étape.
+- **Rien d'utilisé sans être enseigné** : tableau de valeurs, signe, équation ou identité dont une question a besoin figure au cours ou dans un chapitre antérieur (cite lequel).
+- **Exemple qui masque un coefficient** (w = −1, a = 1) : prends une valeur qui montre le rôle du coefficient.
+- **Explication** : aucun rang (« les deux dernières ») ; une même lettre ne désigne pas deux objets dans une section.
+- `01-pratique` : difficulté 1, 50 / 10, comme les chapitres 01 à 04.

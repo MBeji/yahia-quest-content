@@ -1,9 +1,9 @@
 {
-  "title": "Mission ⭐⭐ : lire avant de tracer",
-  "difficulty": 2,
+  "title": "⭐ Facile : lire avant de tracer",
+  "difficulty": 1,
   "mode": "practice",
-  "xpReward": 75,
-  "rewardCoins": 15,
+  "xpReward": 50,
+  "rewardCoins": 10,
   "displayOrder": 1,
   "questions": [
     {
@@ -33,15 +33,6 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "La parabole d'équation y = ax² + bx + 3 a pour sommet S(2, −5). Que vaut a ?",
-      "answerKey": {
-        "value": 2
-      },
-      "explanation": "La dérivée s'annule en 2 : 4a + b = 0, soit b = −4a. Le sommet donne 4a + 2b + 3 = −5, donc −4a = −8 et a = 2.",
-      "difficulty": 2
-    },
-    {
       "prompt": "Soit f(x) = (3x + 2)/(x + 5). Quelle comparaison est juste ?",
       "options": [
         {
@@ -64,7 +55,7 @@
       ],
       "correctOption": "b",
       "explanation": "f croît sur ]−∞, −5[ et sur ]−5, +∞[, mais −6 et 0 ne sont pas dans le même intervalle. On calcule : f(−6) = 16 et f(0) = 0,4.",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "prompt": "Quelle fonction vérifie f(−1 − h) = f(−1 + h) pour tout réel h tel que les deux images existent ?",
@@ -90,6 +81,31 @@
       ],
       "correctOption": "d",
       "explanation": "L'égalité exprime l'axe de symétrie x = −1, qui est celui de la parabole de x² + 2x. Les courbes de x³ + 3x² + 3x et de 1/(x + 1) ont un centre de symétrie, pas un axe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien d'extremums la fonction bicarrée f(x) = x⁴ + 6x² − 2 a-t-elle sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.alg.division-par-inconnue-perd-solution"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f'(x) = 4x³ + 12x = 4x(x² + 3), et x² + 3 > 0 : f' a le signe de x. Il y a 1 seul extremum, le minimum f(0) = −2. Simplifier par x ferait perdre la racine 0 ; toutes les bicarrées n'ont pas une courbe en W.",
       "difficulty": 2
     },
     {

@@ -33,30 +33,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un mobile a pour loi horaire x(t) = 0,5 cos(6t + 1). Quelle égalité est vraie pour tout t ?",
+      "prompt": "Un mobile a pour loi horaire x(t) = a cos(wt + φ), avec a > 0 et w > 0. Que peut-on dire à un instant où il passe par le point x = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "x''(t) = −36 x(t)"
+          "text": "Sa vitesse est nulle, mais pas son accélération"
         },
         {
           "id": "b",
-          "text": "x''(t) = 36 x(t)",
-          "misconceptionTag": "math.der.signe-derivee-cosinus"
+          "text": "Son accélération est nulle, mais pas sa vitesse"
         },
         {
           "id": "c",
-          "text": "x''(t) = −6 x(t)",
-          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+          "text": "Sa vitesse et son accélération sont nulles"
         },
         {
           "id": "d",
-          "text": "x''(t) = 6 x(t)",
-          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+          "text": "Ni sa vitesse ni son accélération n'est nulle"
         }
       ],
-      "correctOption": "a",
-      "explanation": "x'(t) = −3 sin(6t + 1) puis x''(t) = −18 cos(6t + 1). Comme x(t) = 0,5 cos(6t + 1), on obtient x''(t) = −36 x(t).",
+      "correctOption": "b",
+      "explanation": "L'accélération x''(t) = −aw² cos(wt + φ) s'annule en même temps que le cosinus, donc quand x(t) = 0. Au même instant, le sinus vaut 1 ou −1 : la vitesse x'(t) = −aw sin(wt + φ) vaut −aw ou aw, elle n'est pas nulle.",
       "difficulty": 2
     },
     {
@@ -82,16 +79,16 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "cos 2x a pour période π et cos(2x + π) = −cos 2x : la valeur absolue répète le motif tous les π/2. π est aussi une période, mais pas la plus petite.",
+      "explanation": "cos 2x a pour période π : sur une période, sa courbe a une arche au-dessus de l'axe et une au-dessous, de même largeur π/2. La valeur absolue retourne la seconde : le motif se répète tous les π/2. π est aussi une période, mais pas la plus petite.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Sur [−π, 3π], combien la courbe du cosinus a-t-elle de tangentes horizontales, en comptant les extrémités ? Saisir un nombre.",
+      "prompt": "La fonction x ↦ a sin 2x + b, avec a > 0, a pour minimum −1 et pour maximum 5. Que vaut b ? Saisir un nombre.",
       "answerKey": {
-        "value": 5
+        "value": 2
       },
-      "explanation": "La tangente est horizontale quand −sin x = 0, c'est-à-dire en −π, 0, π, 2π et 3π : 5 points.",
+      "explanation": "a sin 2x varie de −a à a, donc a sin 2x + b varie de b − a à b + a. Les égalités b − a = −1 et b + a = 5 donnent 2b = 4, soit b = 2, puis a = 3.",
       "difficulty": 2
     },
     {

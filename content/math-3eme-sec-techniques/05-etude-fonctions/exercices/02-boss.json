@@ -7,29 +7,28 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Une fonction f, dérivable sur ℝ, a pour dérivée f'(x) = x²(x − 3). Combien f a-t-elle d'extremums, et où ?",
+      "prompt": "Soit f(x) = x³ − 3x + 1. Elle a un maximum local 3 en −1 et un minimum local −1 en 1. On sait aussi que f(2) = 3. Quel est l'ensemble des solutions de f(x) ≤ 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "Un seul, en 0",
-          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+          "text": "]−∞, 2]"
         },
         {
           "id": "b",
-          "text": "Deux, en 0 et en 3",
-          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+          "text": "[−1, 2]"
         },
         {
           "id": "c",
-          "text": "Un seul, en 3"
+          "text": "[2, +∞["
         },
         {
           "id": "d",
-          "text": "Aucun extremum"
+          "text": "]−∞, −1[ ∪ ]−1, 2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
         }
       ],
-      "correctOption": "c",
-      "explanation": "f' a le signe de x − 3, car x² ≥ 0. Elle ne change de signe qu'en 3 : un seul extremum, un minimum. En 0, f' s'annule sans changer de signe.",
+      "correctOption": "a",
+      "explanation": "La courbe est sous la droite y = 3 avant −1, la touche en −1, reste dessous jusqu'à 2, puis passe au-dessus : S = ]−∞, 2]. Le réel −1 convient, car f(−1) = 3 et l'inégalité est large.",
       "difficulty": 2
     },
     {
@@ -69,16 +68,16 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = (x² − 4x + 1)/(x − 2). Quelle est la position de sa courbe par rapport à son asymptote oblique D ?",
+      "prompt": "Soit f(x) = (x² + 3x − 1)/(x + 4). Quelle est la position de sa courbe par rapport à son asymptote oblique D ?",
       "options": [
         {
           "id": "a",
-          "text": "Au-dessous avant 2, au-dessus après 2",
-          "misconceptionTag": "math.fn.position-courbe-asymptote-inversee"
+          "text": "Au-dessous avant −4, au-dessus après −4"
         },
         {
           "id": "b",
-          "text": "Au-dessus avant 2, au-dessous après 2"
+          "text": "Au-dessus avant −4, au-dessous après −4",
+          "misconceptionTag": "math.fn.position-courbe-asymptote-inversee"
         },
         {
           "id": "c",
@@ -89,33 +88,33 @@
           "text": "Au-dessous de D sur tout le domaine"
         }
       ],
-      "correctOption": "b",
-      "explanation": "f(x) = x − 2 − 3/(x − 2), donc D : y = x − 2 et f(x) − (x − 2) = −3/(x − 2). Cet écart est positif si x < 2, négatif si x > 2.",
+      "correctOption": "a",
+      "explanation": "f(x) = x − 1 + 3/(x + 4), donc D : y = x − 1 et f(x) − (x − 1) = 3/(x + 4). Cet écart est négatif si x < −4, positif si x > −4.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans une tôle large de 40 cm, on relève les deux bords sur x cm pour former une gouttière à section rectangulaire. Quelle est l'aire maximale de cette section, en cm² ?",
+      "prompt": "Un générateur fournit à un résistor R (en Ω, R > 0) la puissance P(R) = 400R/(R + 5)², en watts. Quelle est la puissance maximale ?",
       "options": [
         {
           "id": "a",
-          "text": "200"
-        },
-        {
-          "id": "b",
-          "text": "10",
+          "text": "5 W",
           "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
+          "id": "b",
+          "text": "20 W"
+        },
+        {
           "id": "c",
-          "text": "400"
+          "text": "80 W"
         },
         {
           "id": "d",
-          "text": "800"
+          "text": "200 W"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La section a pour largeur 40 − 2x et pour hauteur x : S(x) = 40x − 2x². S'(x) = 40 − 4x s'annule en 10, d'où S(10) = 200. Le nombre 10 est la hauteur, pas l'aire.",
+      "correctOption": "b",
+      "explanation": "P'(R) = 400(5 − R)/(R + 5)³ passe de + à − en 5 : le maximum est P(5) = 2000/100 = 20 W. Le nombre 5 est la résistance, pas la puissance. Oublier le carré du dénominateur donnerait 200.",
       "difficulty": 3
     },
     {
