@@ -1,0 +1,146 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le laboratoire d'essais",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une série de mesures a un écart type non nul. On lui ajoute une nouvelle mesure, égale à sa moyenne. Que deviennent X̄ et σ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X̄ ne change pas et σ augmente"
+        },
+        {
+          "id": "b",
+          "text": "X̄ ne change pas et σ non plus"
+        },
+        {
+          "id": "c",
+          "text": "X̄ ne change pas et σ diminue"
+        },
+        {
+          "id": "d",
+          "text": "X̄ augmente et σ ne change pas"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme augmente de X̄ et l'effectif de 1 : la moyenne est conservée. La somme des carrés des écarts à X̄ est inchangée mais divisée par n + 1 : la variance diminue.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un lot de tiges est accepté si X̄ est dans [49,9 ; 50,1] mm et si σ ≤ 0,05 mm. Voici quatre lots, avec leur variance V en mm².\n\n| lot | A | B | C | D |\n| --- | --- | --- | --- | --- |\n| X̄ | 50,03 | 49,80 | 50,02 | 50,15 |\n| V | 0,0400 | 0,0009 | 0,0016 | 0,0004 |\n\nQuel lot est accepté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lot A",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le lot B"
+        },
+        {
+          "id": "c",
+          "text": "Le lot C"
+        },
+        {
+          "id": "d",
+          "text": "Le lot D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le lot C a X̄ = 50,02 et σ = √0,0016 = 0,04. Le lot A a σ = 0,2, trop grand ; les lots B et D ont une moyenne hors de l'intervalle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les polygones des effectifs cumulés croissants et décroissants d'une série continue de durées, en heures, se coupent au point (52 ; 75). Le polygone croissant passe aussi par le point (40 ; 36), 40 étant une borne de classe. Combien de valeurs sont supérieures ou égales à 40 ? Saisir un nombre.",
+      "answerKey": {
+        "value": 114
+      },
+      "explanation": "Au point commun, l'ordonnée est la moitié de l'effectif : n = 150. Le point (40 ; 36) dit que 36 valeurs sont inférieures à 40, il en reste donc 150 − 36 = 114.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux lots ont la même longueur moyenne, 50 mm. Le premier compte 30 pièces d'écart type 2 mm, le second 20 pièces d'écart type 3 mm. Quelle est la variance, en mm², des 50 pièces réunies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,5",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "b",
+          "text": "2,4",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "c",
+          "text": "2506",
+          "misconceptionTag": "math.stat.variance-sans-soustraire-le-carre-de-la-moyenne"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque lot a pour somme des carrés n(V + X̄²) : 30×2504 + 20×2509 = 125300. La moyenne des carrés vaut 2506, et V = 2506 − 50² = 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le tableau donne le nombre X de pièces défectueuses par boîte, pour deux chaînes.\n\n| X | chaîne A | chaîne B |\n| --- | --- | --- |\n| 1 | 4 | 5 |\n| 2 | 7 | 5 |\n| 3 | 6 | 8 |\n| 4 | 9 | 6 |\n\nQuelle est la médiane de la distribution marginale de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5",
+          "misconceptionTag": "math.stat.mediane-sans-tenir-compte-des-effectifs"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2,7",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "25,5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les effectifs marginaux sont 9, 12, 14 et 15, soit 50 boîtes. Les cumuls sont 9, 21, 35, 50 : les rangs 25 et 26 portent la valeur 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "X est la pression d'injection (lignes) et Y la masse de la pièce en grammes (colonnes).\n\n| X \\ Y | 50 | 60 |\n| --- | --- | --- |\n| 10 | 10 | 2 |\n| 20 | 4 | 8 |\n| 30 | 1 | 5 |\n\nLa droite Δ de coefficient directeur 0,5 passe par le point moyen G. Quelle est son ordonnée à l'origine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "55",
+          "misconceptionTag": "math.stat.point-moyen-pris-pour-ordonnee-a-l-origine"
+        },
+        {
+          "id": "b",
+          "text": "64"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "−9,5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Marges de X : 12, 12, 6, donc X̄ = 540/30 = 18. Marges de Y : 15, 15, donc Ȳ = 55. Puis b = 55 − 0,5×18 = 46.",
+      "difficulty": 3
+    }
+  ]
+}

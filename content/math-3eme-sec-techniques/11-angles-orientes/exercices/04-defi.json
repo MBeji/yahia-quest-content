@@ -1,0 +1,149 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La mécanique de précision",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un cercle trigonométrique, Mₙ vérifie (OA⃗, OMₙ⃗)^ = 5nπ/6, n entier. Quel est le plus petit n ≥ 1 pour lequel Mₙ est en A ? Saisir un nombre.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "Il faut 5nπ/6 = 2kπ, soit 5n = 12k. Comme 5 et 12 n'ont pas de diviseur commun autre que 1, le plus petit n est 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un triangle ABC vérifie (AB⃗, AC⃗)^ = π/5 et (BC⃗, BA⃗)^ = 3π/10. Quelle conclusion est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est rectangle en C et (CA⃗, CB⃗) est indirect",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il est rectangle en A et (AB⃗, AC⃗) est direct"
+        },
+        {
+          "id": "c",
+          "text": "Il est isocèle en C et (CA⃗, CB⃗) est direct"
+        },
+        {
+          "id": "d",
+          "text": "Il est rectangle en C et (CA⃗, CB⃗) est direct"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(CA⃗, CB⃗)^ = π − π/5 − 3π/10 = π/2 : angle droit direct en C. Les angles en A et B diffèrent, le triangle n'est pas isocèle en C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, A(−5 ; 0) et B(5 ; 0). Quel point M vérifie (MA⃗, MB⃗)^ = −π/2 + k.2π, k ∈ ℤ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M(3 ; 4)",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "M(3 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "M(3 ; 0)",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "d",
+          "text": "M(4 ; −4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M(3 ; −4) est à la distance 5 de O, donc sur le cercle de diamètre [AB], sous la droite (AB) : l'angle droit y est indirect. M(3 ; 4) donne π/2, M(3 ; 0) donne π, et M(4 ; −4) est hors du cercle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un carré direct et E, intérieur au carré, rend ABE équilatéral. Quelle est la mesure principale de (DE⃗, DC⃗) ?\n<svg viewBox=\"0 0 340 220\"><title>Carré ABCD et triangle équilatéral ABE intérieur au carré, E joint à D</title><line x1=\"90.0\" y1=\"190.0\" x2=\"250.0\" y2=\"190.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"250.0\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"90.0\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"30.0\" x2=\"90.0\" y2=\"190.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"190.0\" x2=\"170.0\" y2=\"51.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"170.0\" y2=\"51.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"30.0\" x2=\"170.0\" y2=\"51.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"90.0\" cy=\"190.0\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"250.0\" cy=\"190.0\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"250.0\" cy=\"30.0\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"90.0\" cy=\"30.0\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"170.0\" cy=\"51.4\" r=\"3.8\" fill=\"#0f172a\"/><text x=\"77.0\" y=\"200.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"263.0\" y=\"200.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"263.0\" y=\"30.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"77.0\" y=\"30.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"170.0\" y=\"74.9\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/12",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "b",
+          "text": "5π/12",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "π/12"
+        },
+        {
+          "id": "d",
+          "text": "π/6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le triangle ADE est isocèle en A, d'angle π/2 − π/3 = π/6 ; donc l'angle ADE vaut 5π/12 et l'angle EDC vaut π/12. De DE⃗ vers DC⃗ on tourne dans le sens direct.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "[Ox), [Oy), [Oz) vérifient (ox⃗, oy⃗)^ = 17π/6 et (oz⃗, oy⃗)^ = −11π/4. Quel est l'angle géométrique xOz^ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5π/12"
+        },
+        {
+          "id": "b",
+          "text": "π/12",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "c",
+          "text": "7π/12",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "d",
+          "text": "19π/12",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(ox⃗, oz⃗)^ = 17π/6 + 11π/4 = 67π/12. On retire 3 × 2π : −5π/12, donc xOz^ = 5π/12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(O, i⃗, j⃗) est un repère orthonormé indirect et (i⃗, u⃗)^ = π/3. Quelle est la mesure principale de (j⃗, u⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/6",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "π/6"
+        },
+        {
+          "id": "c",
+          "text": "5π/6"
+        },
+        {
+          "id": "d",
+          "text": "−5π/6",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le repère est indirect : (j⃗, i⃗)^ = π/2. Par Chasles, (j⃗, u⃗)^ = π/2 + π/3 = 5π/6. La valeur −π/6 suppose le repère direct.",
+      "difficulty": 3
+    }
+  ]
+}

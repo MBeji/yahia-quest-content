@@ -1,0 +1,164 @@
+{
+  "title": "Compréhension ⭐ : Le sens de la rotation",
+  "questions": [
+    {
+      "prompt": "Vue de face, laquelle de ces rotations se fait dans le sens direct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une trotteuse de montre qui passe de 12 vers 3",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Une roue dont le point le plus à droite monte"
+        },
+        {
+          "id": "c",
+          "text": "Une roue dont le point le plus haut va à droite",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "d",
+          "text": "Une roue dont le point le plus à gauche monte",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sens direct est contraire aux aiguilles d'une montre : à droite du centre, on monte. Dans les trois autres cas, la rotation suit les aiguilles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois de ces réels mesurent le même angle orienté. Lequel est l'intrus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/5"
+        },
+        {
+          "id": "b",
+          "text": "−9π/5"
+        },
+        {
+          "id": "c",
+          "text": "21π/5"
+        },
+        {
+          "id": "d",
+          "text": "6π/5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−9π/5 = π/5 − 2π et 21π/5 = π/5 + 2 × 2π. Mais 6π/5 = π/5 + π : un demi-tour mène à la demi-droite opposée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la mesure principale d'un angle orienté dont une mesure est −41π/6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5π/6",
+          "misconceptionTag": "math.angle.oriente-confondu-avec-geometrique"
+        },
+        {
+          "id": "b",
+          "text": "7π/6",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "π/6",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "d",
+          "text": "−5π/6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−41π/6 + 3 × 2π = −5π/6, qui appartient à ]−π, π]. 7π/6 est une mesure mais dépasse π ; ajouter 7π ferait un nombre impair de demi-tours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne (ox⃗, oy⃗)^ = π/3 et (oz⃗, oy⃗)^ = 3π/4, à 2π près. Quelle est la mesure principale de (ox⃗, oz⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5π/12"
+        },
+        {
+          "id": "b",
+          "text": "−11π/12",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "c",
+          "text": "5π/12",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "11π/12",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(oy⃗, oz⃗)^ = −3π/4. Par Chasles, (ox⃗, oz⃗)^ = π/3 − 3π/4 = −5π/12. La valeur 5π/12 est celle de (oz⃗, ox⃗).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les vecteurs u⃗ et v⃗ vérifient (u⃗, v⃗)^ = 2π/7 + k.2π, k ∈ ℤ. Quelle est la mesure principale de (v⃗, −u⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2π/7",
+          "misconceptionTag": "math.angle.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "b",
+          "text": "−5π/7",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "c",
+          "text": "5π/7"
+        },
+        {
+          "id": "d",
+          "text": "2π/7",
+          "misconceptionTag": "math.angle.vecteur-oppose-sans-pi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(v⃗, −u⃗)^ = (v⃗, u⃗)^ + π = −2π/7 + π = 5π/7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un repère orthonormé (O, i⃗, j⃗) vérifie (i⃗, j⃗)^ = 27π/2. Que peut-on dire de lui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est direct, car 27π/2 est un nombre positif",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il est direct, car 27π/2 vaut π/2 plus 13π",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Il est indirect, car 27π/2 se réduit à −π/2"
+        },
+        {
+          "id": "d",
+          "text": "Il est indirect, car 27π/2 dépasse la valeur π",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "27π/2 − 7 × 2π = −π/2 : le repère est indirect. Le signe ou la taille d'une mesure quelconque ne décident rien avant réduction.",
+      "difficulty": 2
+    }
+  ]
+}

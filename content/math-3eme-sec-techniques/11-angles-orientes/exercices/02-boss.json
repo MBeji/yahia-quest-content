@@ -1,0 +1,152 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître de la manivelle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour quel entier k le réel 100π/3 − 2kπ est-il une mesure principale ? Saisir un nombre.",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "Pour k = 17, on a 100π/3 − 34π = −2π/3, qui est dans ]−π, π]. Avec k = 16 on obtient 4π/3, qui dépasse π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une manivelle part de [OA) et tourne de 7 tours et un tiers de tour dans le sens indirect, jusqu'à [OM). Quelle est la mesure principale de (OA⃗, OM⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/3",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "4π/3",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "−π/3",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "d",
+          "text": "−2π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La rotation vaut −(7 × 2π + 2π/3). Les tours entiers disparaissent : il reste −2π/3. Un tiers de tour vaut 2π/3, non π/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "[Ox), [Oy), [Oz) vérifient (ox⃗, oy⃗)^ = π/9 et (ox⃗, oz⃗)^ = 5π/9. Par la symétrie d'axe Δ, elles deviennent [O′x′), [O′y′), [O′z′). Quelle est la mesure principale de (o′y′⃗, o′z′⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4π/9",
+          "misconceptionTag": "math.angle.image-symetrie-translation-confondues"
+        },
+        {
+          "id": "b",
+          "text": "−4π/9"
+        },
+        {
+          "id": "c",
+          "text": "−2π/3",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "d",
+          "text": "2π/3",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chasles : (oy⃗, oz⃗)^ = 5π/9 − π/9 = 4π/9. La symétrie orthogonale change cette mesure en son opposée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est isocèle de sommet principal A et (CA⃗, CB⃗)^ = 2π/7. Quelle est la mesure principale de (AB⃗, AC⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3π/7"
+        },
+        {
+          "id": "b",
+          "text": "4π/7",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "5π/7"
+        },
+        {
+          "id": "d",
+          "text": "−3π/7",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les angles à la base sont égaux : (BC⃗, BA⃗)^ = 2π/7. La somme des trois mesures vaut π, donc (AB⃗, AC⃗)^ = π − 4π/7 = 3π/7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B sont tels que AB = 4. Le point M vérifie (MA⃗, MB⃗)^ = k.2π, k ∈ ℤ, et MA = 3 × MB. Que vaut MB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MA⃗ et MB⃗ ont le même sens : M est hors du segment, au-delà de B puisque MA > MB. Alors MA − MB = 4, donc 2 MB = 4. La valeur 1 placerait M entre A et B.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(OA⃗, OM⃗)^ = 47π/6 et (OA⃗, ON⃗)^ = −19π/3, à 2π près. Quelle est la mesure principale de (OM⃗, ON⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "b",
+          "text": "5π/6",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "c",
+          "text": "−π/6"
+        },
+        {
+          "id": "d",
+          "text": "11π/6",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chasles : (OM⃗, ON⃗)^ = (OA⃗, ON⃗)^ − (OA⃗, OM⃗)^ = −19π/3 − 47π/6 = −85π/6. En ajoutant 7 × 2π, on trouve −π/6.",
+      "difficulty": 3
+    }
+  ]
+}
