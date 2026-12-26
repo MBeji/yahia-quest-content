@@ -1,0 +1,171 @@
+{
+  "title": "⭐ Exercice : Premiers réflexes dans ℕ",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Chacun de ces entiers est divisible par un seul des quatre nombres proposés. Associe chaque entier à ce diviseur, sans poser de division.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "2 312"
+        },
+        {
+          "id": "l2",
+          "text": "2 466"
+        },
+        {
+          "id": "l3",
+          "text": "4 215"
+        },
+        {
+          "id": "l4",
+          "text": "1 331"
+        },
+        {
+          "id": "r1",
+          "text": "8"
+        },
+        {
+          "id": "r2",
+          "text": "9"
+        },
+        {
+          "id": "r3",
+          "text": "15"
+        },
+        {
+          "id": "r4",
+          "text": "11"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "2 312 : ses trois derniers chiffres forment 312 = 8 × 39. 2 466 : la somme de ses chiffres vaut 18, donc 9 le divise. 4 215 se termine par 5 et la somme de ses chiffres vaut 12 : 15 le divise. 1 331 : (1 + 3) − (3 + 1) = 0, donc 11 le divise.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout entier naturel n non nul, on pose Sₙ = 1 + 3 + 5 + … + (2n − 1), la somme des n premiers entiers impairs. Quel terme faut-il ajouter à Sₙ pour obtenir Sₙ₊₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2n − 1"
+        },
+        {
+          "id": "b",
+          "text": "2n + 1"
+        },
+        {
+          "id": "c",
+          "text": "2n + 2"
+        },
+        {
+          "id": "d",
+          "text": "n + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dernier terme de Sₙ₊₁ s'obtient en remplaçant n par n + 1 dans 2n − 1 : 2(n + 1) − 1 = 2n + 1. C'est ce terme qui sert dans l'hérédité.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit a et b deux entiers naturels tels que 7 divise a et 7 ne divise pas b. Parmi ces entiers, lesquels ne sont sûrement pas divisibles par 7 ? Coche-les tous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a + b"
+        },
+        {
+          "id": "b",
+          "text": "7b"
+        },
+        {
+          "id": "c",
+          "text": "a + 7b"
+        },
+        {
+          "id": "d",
+          "text": "2a + b"
+        },
+        {
+          "id": "e",
+          "text": "ab"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "7 divise a, donc 2a. Si 7 ne divise pas b, alors 7 ne divise ni a + b ni 2a + b. En revanche 7b, a + 7b et ab sont des multiples de 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le reste de la division euclidienne d'un entier naturel n par 9 est 7. Quel est le reste de la division euclidienne de 5n + 4 par 9 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "39",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = 9q + 7, donc 5n + 4 = 45q + 39 = 9(5q + 4) + 3. Comme 0 ≤ 3 < 9, le reste est 3. Le nombre 39 n'est pas un reste : il dépasse le diviseur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien les entiers 2 024 et 748 ont-ils de diviseurs communs dans ℕ ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Les diviseurs communs sont les diviseurs du PGCD. Par l'algorithme d'Euclide : 2 024 = 748 × 2 + 528 ; 748 = 528 + 220 ; 528 = 220 × 2 + 88 ; 220 = 88 × 2 + 44 ; 88 = 44 × 2. Les diviseurs de 44 sont 1, 2, 4, 11, 22 et 44 : il y en a 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de chiffres comporte l'écriture de l'entier 1 000 dans le système de numération à base 4 ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Avec k chiffres, le premier étant non nul, on écrit en base 4 les entiers de 4ᵏ⁻¹ à 4ᵏ − 1. Or 4⁴ = 256 ≤ 1 000 < 4⁵ = 1 024 : il faut 5 chiffres.",
+      "difficulty": 2
+    }
+  ]
+}
