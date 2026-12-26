@@ -1,0 +1,167 @@
+{
+  "title": "Test de compréhension ⭐ : Nombre dérivé",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une fonction f vérifie, pour tout réel x : f(x) − f(3) = (x − 3)(x + 4). Calcule le nombre dérivé f′(3).",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Pour x ≠ 3, le taux (f(x) − f(3))/(x − 3) vaut x + 4. Sa limite quand x tend vers 3 est 7 ✓. Donc f′(3) = 7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère, la tangente à la courbe de f au point d'abscisse 2 a pour équation y = −4x + 7. Que valent f(2) et f′(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(2) = 7 et f′(2) = −4",
+          "misconceptionTag": "math.ana.tangente-sans-decalage"
+        },
+        {
+          "id": "b",
+          "text": "f(2) = −4 et f′(2) = −1",
+          "misconceptionTag": "math.ana.tangente-image-et-nombre-derive-confondus"
+        },
+        {
+          "id": "c",
+          "text": "f(2) = −1 et f′(2) = −4"
+        },
+        {
+          "id": "d",
+          "text": "f(2) = −1 et f′(2) = 7",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le point de contact est sur la tangente : f(2) = −4 × 2 + 7 = −1. La pente de la tangente est le nombre dérivé : f′(2) = −4 ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à son nombre dérivé en 3.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "f(x) = 7"
+        },
+        {
+          "id": "l2",
+          "text": "g(x) = 7x − 2"
+        },
+        {
+          "id": "l3",
+          "text": "h(x) = (x − 7)² + 1"
+        },
+        {
+          "id": "l4",
+          "text": "k(x) = 1/(x − 7)"
+        },
+        {
+          "id": "r1",
+          "text": "0"
+        },
+        {
+          "id": "r2",
+          "text": "7"
+        },
+        {
+          "id": "r3",
+          "text": "−8"
+        },
+        {
+          "id": "r4",
+          "text": "−1/16"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Une constante a pour nombre dérivé 0. Pour 7x − 2, on trouve 7. Pour (x − 7)² + 1, on trouve 2 × (3 − 7) = −8. Pour 1/(x − 7), on trouve −1/(3 − 7)² = −1/16.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est dérivable en 5, avec f(5) = 3 et f′(5) = −2. À l'aide de l'approximation affine, donne une valeur approchée de f(5,03). Donne deux décimales.",
+      "answerKey": {
+        "value": 2.94,
+        "tolerance": 0.001
+      },
+      "explanation": "f(5 + h) ≃ f(5) + f′(5)·h avec h = 0,03. On obtient 3 − 2 × 0,03 = 2,94 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue en 1, avec f′_g(1) = 3 (à gauche) et f′_d(1) = −3 (à droite). Quel raisonnement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue en 1, donc f est dérivable en 1",
+          "misconceptionTag": "math.ana.continue-donc-derivable"
+        },
+        {
+          "id": "b",
+          "text": "f′_g(1) et f′_d(1) existent, donc f est dérivable en 1",
+          "misconceptionTag": "math.ana.derivable-un-seul-cote"
+        },
+        {
+          "id": "c",
+          "text": "f′_g(1) ≠ f′_d(1), donc f n'est pas dérivable en 1"
+        },
+        {
+          "id": "d",
+          "text": "f′_d(1) est négatif, donc f n'est pas dérivable en 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f est dérivable en 1 si et seulement si f′_g(1) et f′_d(1) existent et sont égaux. Ici 3 ≠ −3 : f n'est pas dérivable en 1 ✓. La continuité ne suffit pas, et le signe de f′_d(1) ne prouve rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [−1, 4]. Elle est dérivable sur ]−1, 4[ et dérivable à droite en −1. Elle n'est pas dérivable à gauche en 4. Coche tous les intervalles sur lesquels f est dérivable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−1, 4["
+        },
+        {
+          "id": "b",
+          "text": "]−1, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[−1, 4]"
+        }
+      ],
+      "explanation": "Sur [−1, 4[, il faut la dérivabilité sur ]−1, 4[ et à droite en −1 : c'est acquis. Le segment [0, 3] est inclus dans ]−1, 4[. Tout intervalle qui contient 4 comme borne demande la dérivabilité à gauche en 4, qui manque.",
+      "difficulty": 2,
+      "type": "multi",
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      }
+    }
+  ]
+}

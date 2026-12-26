@@ -1,0 +1,211 @@
+{
+  "title": "⭐⭐ Révision : Périodes, preuves et arcs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à la période 2π/ω donnée par le cours.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ sin 4x"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ cos(x/4)"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ sin πx"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ cos(2πx/3)"
+        },
+        {
+          "id": "r1",
+          "text": "2"
+        },
+        {
+          "id": "r2",
+          "text": "8π"
+        },
+        {
+          "id": "r3",
+          "text": "3"
+        },
+        {
+          "id": "r4",
+          "text": "π/2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "On divise 2π par ω : 2π/4 = π/2 pour sin 4x ; 2π/(1/4) = 8π pour cos(x/4) ; 2π/π = 2 pour sin πx ; 2π/(2π/3) = 3 pour cos(2πx/3).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces fonctions, définies sur ℝ, est impaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ x sin x",
+          "misconceptionTag": "math.trig.parite-sin-cos-confondue"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x cos x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ sin|x|"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ cos x + sin x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour f(x) = x cos x : f(−x) = (−x) × cos x = −f(x), elle est impaire ✓. x sin x est le produit de deux impaires, donc paire ; sin|x| est paire ; cos x + sin x additionne une paire et une impaire, et n’est ni l’un ni l’autre.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l’ordre la preuve de : tan x ≥ x pour tout x de [0 ; π/2[.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On pose g(x) = tan x − x sur [0 ; π/2["
+        },
+        {
+          "id": "b",
+          "text": "Sa dérivée est g′(x) = (1 + tan²x) − 1 = tan²x"
+        },
+        {
+          "id": "c",
+          "text": "Cette dérivée est positive ou nulle, donc g est croissante"
+        },
+        {
+          "id": "d",
+          "text": "Par croissance, g(x) ≥ g(0) pour tout x de l’intervalle"
+        },
+        {
+          "id": "e",
+          "text": "Or g(0) = 0, donc tan x ≥ x"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On définit d’abord la différence, puis on la dérive. Le signe de g′ donne la croissance, la croissance compare g(x) à g(0), et le calcul de g(0) conclut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe ci-dessous est celle de f(x) = 2 sin(2x + φ) sur [0 ; π]. Quelle valeur de φ convient ?\n<svg viewBox=\"0 0 340 210\">\n<title>Courbe entre 0 et π, comprise entre −2 et 2 : elle part de la valeur √3 et coupe l’axe en π/6 en descendant</title>\n<line x1=\"10.0\" y1=\"106.6\" x2=\"334.0\" y2=\"106.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"52.7\" y1=\"200.0\" x2=\"52.7\" y2=\"6.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"334.0,106.6 326.0,102.6 326.0,110.6\" fill=\"#0f172a\"/>\n<polygon points=\"52.7,6.0 48.7,14.0 56.7,14.0\" fill=\"#0f172a\"/>\n<text x=\"330.0\" y=\"99.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text>\n<text x=\"62.7\" y=\"13.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text>\n<text x=\"44.7\" y=\"119.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text>\n<polyline points=\"52.7,50.6 54.1,51.9 55.5,53.3 57.0,54.8 58.4,56.3 59.9,58.0 61.3,59.7 62.7,61.5 64.2,63.3 65.6,65.2 67.1,67.2 68.5,69.3 69.9,71.4 71.4,73.5 72.8,75.7 74.3,78.0 75.7,80.3 77.1,82.6 78.6,85.0 80.0,87.4 81.5,89.9 82.9,92.3 84.3,94.8 85.8,97.3 87.2,99.9 88.7,102.4 90.1,104.9 91.5,107.5 93.0,110.0 94.4,112.5 95.9,115.1 97.3,117.6 98.7,120.1 100.2,122.6 101.6,125.0 103.1,127.4 104.5,129.8 105.9,132.2 107.4,134.5 108.8,136.8 110.3,139.0 111.7,141.2 113.1,143.3 114.6,145.3 116.0,147.4 117.5,149.3 118.9,151.2 120.3,153.0 121.8,154.7 123.2,156.4 124.7,158.0 126.1,159.5 127.5,160.9 129.0,162.2 130.4,163.5 131.9,164.7 133.3,165.7 134.7,166.7 136.2,167.6 137.6,168.4 139.1,169.1 140.5,169.7 141.9,170.3 143.4,170.7 144.8,171.0 146.3,171.2 147.7,171.3 149.1,171.3 150.6,171.3 152.0,171.1 153.5,170.8 154.9,170.4 156.3,169.9 157.8,169.4 159.2,168.7 160.7,167.9 162.1,167.0 163.5,166.1 165.0,165.0 166.4,163.9 167.9,162.7 169.3,161.4 170.7,160.0 172.2,158.5 173.6,156.9 175.1,155.3 176.5,153.6 177.9,151.8 179.4,149.9 180.8,148.0 182.3,146.0 183.7,144.0 185.1,141.9 186.6,139.7 188.0,137.5 189.5,135.2 190.9,132.9 192.3,130.6 193.8,128.2 195.2,125.8 196.7,123.4 198.1,120.9 199.5,118.4 201.0,115.9 202.4,113.4 203.9,110.9 205.3,108.3 206.7,105.8 208.2,103.2 209.6,100.7 211.1,98.2 212.5,95.7 213.9,93.2 215.4,90.7 216.8,88.2 218.3,85.8 219.7,83.4 221.1,81.1 222.6,78.8 224.0,76.5 225.5,74.3 226.9,72.1 228.3,70.0 229.8,67.9 231.2,65.9 232.7,63.9 234.1,62.1 235.5,60.3 237.0,58.5 238.4,56.9 239.9,55.3 241.3,53.8 242.7,52.3 244.2,51.0 245.6,49.7 247.1,48.6 248.5,47.5 249.9,46.5 251.4,45.6 252.8,44.8 254.3,44.1 255.7,43.5 257.1,43.0 258.6,42.6 260.0,42.2 261.5,42.0 262.9,41.9 264.3,41.9 265.8,42.0 267.2,42.2 268.7,42.4 270.1,42.8 271.5,43.3 273.0,43.9 274.4,44.6 275.9,45.3 277.3,46.2 278.7,47.1 280.2,48.2 281.6,49.3 283.1,50.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<circle cx=\"52.7\" cy=\"50.6\" r=\"3.6\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n<circle cx=\"91.1\" cy=\"106.6\" r=\"3.6\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n<line x1=\"49.7\" y1=\"50.6\" x2=\"55.7\" y2=\"50.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"45.7\" y=\"58.6\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">√3</text>\n<line x1=\"49.7\" y1=\"41.9\" x2=\"55.7\" y2=\"41.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"45.7\" y=\"37.9\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text>\n<line x1=\"49.7\" y1=\"171.3\" x2=\"55.7\" y2=\"171.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"45.7\" y=\"175.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text>\n<line x1=\"52.7\" y1=\"41.9\" x2=\"283.1\" y2=\"41.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<line x1=\"52.7\" y1=\"171.3\" x2=\"283.1\" y2=\"171.3\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n<line x1=\"91.1\" y1=\"103.6\" x2=\"91.1\" y2=\"109.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"103.1\" y=\"121.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">π/6</text>\n<line x1=\"283.1\" y1=\"103.6\" x2=\"283.1\" y2=\"109.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"283.1\" y=\"121.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">π</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "π/6",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2π/3"
+        },
+        {
+          "id": "d",
+          "text": "−π/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0) = √3 donne sin φ = √3/2 ; la courbe descend en 0, donc cos φ < 0 : φ = 2π/3 convient ✓. Avec π/3 la courbe monterait, π/6 donne f(0) = 1 et −π/3 donne f(0) = −√3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l’ensemble des solutions de sin x = √3/2 dans [0 ; 2π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{π/3 ; 5π/3}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "{π/3 ; 4π/3}",
+          "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "{π/6 ; 5π/6}",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "d",
+          "text": "{π/3 ; 2π/3}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "sin(π/3) = √3/2, et l’autre solution est π − π/3 = 2π/3 ✓. La paire avec 5π/3 suit la règle du cosinus, celle avec 4π/3 la règle de la tangente, et π/6 correspond à sin x = 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est l’équation de la tangente à la courbe de cos au point d’abscisse π/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −x + π/2"
+        },
+        {
+          "id": "b",
+          "text": "y = x − π/2",
+          "misconceptionTag": "math.der.formule-usuelle-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "y = −x",
+          "misconceptionTag": "math.der.tangente-sans-decalage"
+        },
+        {
+          "id": "d",
+          "text": "y = −x − π/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos(π/2) = 0 et la pente vaut −sin(π/2) = −1 : y = −(x − π/2) = −x + π/2 ✓. La pente +1 oublie le signe du cosinus dérivé, y = −x oublie le décalage et −x − π/2 le décale du mauvais côté.",
+      "difficulty": 2
+    }
+  ]
+}

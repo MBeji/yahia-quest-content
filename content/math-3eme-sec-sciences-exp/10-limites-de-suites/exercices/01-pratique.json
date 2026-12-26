@@ -1,0 +1,154 @@
+{
+  "title": "🌱 Pratique ⭐ : Vers où vont-ils ?",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit uₙ = 5 − (−1)ⁿ × 7/n, n ≥ 1.\nCombien de termes de la suite ne sont pas dans l'intervalle ]4,9 ; 5,1[ ?",
+      "answerKey": {
+        "value": 70
+      },
+      "explanation": "|uₙ − 5| = 7/n. Un terme est hors de l'intervalle quand 7/n ≥ 0,1, soit n ≤ 70 : il y en a 70 ✓. Au rang 70, uₙ = 4,9, borne exclue de l'intervalle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit wₙ = 3 + (2 cos n − 1)/n, n ≥ 1.\nQuelle majoration, vraie pour tout n ≥ 1, permet de trouver la limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|wₙ − 3| ≤ 1/n",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        },
+        {
+          "id": "b",
+          "text": "|wₙ − 3| ≤ 2/n",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        },
+        {
+          "id": "c",
+          "text": "|wₙ| ≤ 3/n",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        },
+        {
+          "id": "d",
+          "text": "|wₙ − 3| ≤ 3/n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−1 ≤ cos n ≤ 1 donne −3 ≤ 2 cos n − 1 ≤ 1, donc |2 cos n − 1| ≤ 3 et |wₙ − 3| ≤ 3/n ✓. La suite tend vers 3. Les bornes 1/n et 2/n sont dépassées quand cos n est proche de −1, et wₙ lui-même ne tend pas vers 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Tous les termes de (uₙ) sont strictement négatifs et lim 1/uₙ = 0.\nQue peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) tend vers +∞",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) tend vers −∞"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) tend vers 0",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) n'a pas de limite",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour une suite à termes strictement négatifs, uₙ tend vers −∞ si et seulement si 1/uₙ tend vers 0 ✓. Une limite L non nulle donnerait 1/uₙ → 1/L ≠ 0. Enfin, le signe constant exclut l'oscillation entre des valeurs positives et négatives, et 1/uₙ → 0 donne ici uₙ → −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "lim uₙ = +∞ et lim vₙ = −3.\nQuelles sont les limites de uₙ + vₙ et de uₙvₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "somme +∞, produit −∞"
+        },
+        {
+          "id": "b",
+          "text": "somme +∞, produit +∞",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "somme −3, produit −∞",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "somme −∞, produit −∞",
+          "misconceptionTag": "math.suite.regle-infini-ou-inverse-mal-appliquee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ajouter un nombre qui tend vers −3 n'arrête pas uₙ : la somme tend vers +∞. Le produit tend vers l'infini avec le signe de (+) × (−) : −∞ ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut la limite, quand n tend vers +∞, de la somme des n premiers termes\n8 − 4 + 2 − 1 + …",
+      "options": [
+        {
+          "id": "a",
+          "text": "16",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "0",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "16/3"
+        },
+        {
+          "id": "d",
+          "text": "8",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La raison est −1/2 et |−1/2| < 1. La limite vaut 8/(1 − (−1/2)) = 8/(3/2) = 16/3 ✓. 16 prend la raison 1/2 ; 0 est la limite des termes, pas de la somme ; 8 ne garde que le premier terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "uₙ₊₁ = 0,2uₙ − 4.\nPour quel réel α la suite vₙ = uₙ − α est-elle géométrique, quel que soit u₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = 5",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        },
+        {
+          "id": "b",
+          "text": "α = −4",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "α = −10/3",
+          "misconceptionTag": "math.suite.alpha-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "α = −5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "α vérifie α = 0,2α − 4, soit 0,8α = −4 et α = −5 ✓. Alors vₙ₊₁ = 0,2uₙ + 1 = 0,2(uₙ + 5). 5 change de signe, −4 garde b, et −10/3 divise par 1,2 au lieu de 0,8.",
+      "difficulty": 2
+    }
+  ]
+}

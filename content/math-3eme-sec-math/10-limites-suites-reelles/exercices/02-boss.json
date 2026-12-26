@@ -1,0 +1,119 @@
+{
+  "title": "⭐⭐⭐ Boss : Seuils et preuves",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On pose uₙ = n(4 + 2(−1)ⁿ) pour tout entier naturel n. Quel est le plus petit rang N tel que uₙ > 500 pour tout n ≥ N ?",
+      "answerKey": {
+        "value": 250
+      },
+      "explanation": "Si n est pair, uₙ = 6n ; si n est impair, uₙ = 2n. Pour n impair, il faut 2n > 500, donc n ≥ 251, et u₂₄₉ = 498 ne convient pas. À partir de 250, tout convient : u₂₅₀ = 1500, u₂₅₁ = 502. Donc N = 250. Le piège est de s'arrêter à u₈₄ = 504, le premier terme qui dépasse 500 : u₈₅ = 170.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, wₙ = 1/(n(3 + 2 sin n)). Quelle réponse donne la limite avec un raisonnement correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, car n(3 + 2 sin n) ≤ 5n, qui tend vers +∞",
+          "misconceptionTag": "math.suites.comparaison-mauvais-sens"
+        },
+        {
+          "id": "b",
+          "text": "1/3, car 2 sin n devient négligeable devant 3"
+        },
+        {
+          "id": "c",
+          "text": "0, car n(3 + 2 sin n) ≥ n, qui tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "Aucune, car la suite (sin n) n'a pas de limite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3 + 2 sin n ≥ 1, donc n(3 + 2 sin n) ≥ n > 0 : ce produit tend vers +∞ par comparaison, et son inverse tend vers 0. La majoration par 5n ne prouve rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la limite de uₙ = (2 × 5ⁿ + 3ⁿ)/(5ⁿ⁺¹ − 4ⁿ). Réponds en nombre décimal.",
+      "answerKey": {
+        "value": 0.4
+      },
+      "explanation": "On divise par 5ⁿ : uₙ = (2 + 0,6ⁿ)/(5 − 0,8ⁿ). Les puissances tendent vers 0, donc la limite est 2/5 = 0,4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est la limite de la suite uₙ = 3ⁿ − 4ⁿ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.ana.infini-moins-infini-nul"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ = 4ⁿ(0,75ⁿ − 1). 4ⁿ tend vers +∞ et la parenthèse vers −1 : le produit tend vers −∞.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose a₀ = 2, a₁ = 11 et, pour tout entier naturel n, aₙ₊₂ = (aₙ + aₙ₊₁)/2. En étudiant la suite xₙ = aₙ₊₁ − aₙ, trouve la limite de (aₙ).",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "xₙ₊₁ = aₙ₊₂ − aₙ₊₁ = (aₙ − aₙ₊₁)/2 = −xₙ/2 : (xₙ) est géométrique de raison −1/2, avec x₀ = 9. En additionnant, aₙ − a₀ = x₀ + x₁ + … + xₙ₋₁ = 9 × (1 − (−1/2)ⁿ)/(3/2) = 6(1 − (−1/2)ⁿ), qui tend vers 6. La limite est 2 + 6 = 8.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut prouver que uₙ = n²/2ⁿ (n ≥ 3) converge vers 0. Range les étapes dans l'ordre logique.",
+      "options": [
+        {
+          "id": "c",
+          "text": "On en déduit que, pour tout n ≥ 3, 0 < uₙ ≤ u₃ × (8/9)ⁿ⁻³"
+        },
+        {
+          "id": "a",
+          "text": "On calcule, pour n ≥ 3, uₙ₊₁/uₙ = (1 + 1/n)²/2"
+        },
+        {
+          "id": "d",
+          "text": "Comme (8/9)ⁿ⁻³ tend vers 0, la suite (uₙ) converge vers 0"
+        },
+        {
+          "id": "b",
+          "text": "On majore ce quotient : uₙ₊₁/uₙ ≤ 8/9"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le quotient se calcule, puis se majore par sa valeur en n = 3, soit (4/3)²/2 = 8/9. En multipliant ces inégalités de proche en proche, on obtient un majorant géométrique, qui tend vers 0.",
+      "difficulty": 3
+    }
+  ]
+}

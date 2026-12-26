@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des piles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La partie droite de la caractéristique d'une pile passe par (0,30 A ; 5,55 V) et (1,10 A ; 4,35 V). Quelle serait son intensité de court-circuit, en ampère, d'après cette droite ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "A"
+      },
+      "explanation": "r = |4,35 − 5,55| / (1,10 − 0,30) = 1,20 / 0,80 = 1,5 Ω. E = 5,55 + 1,5 × 0,30 = 6,0 V. Donc I_cc = E / r = 6,0 / 1,5 = 4 A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un générateur (9,0 V ; 1,5 Ω) alimente seul un moteur de f.c.é.m. 6,0 V ; l'intensité est 0,40 A. Que vaut la résistance interne r′ du moteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7,5 Ω",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "9,0 Ω",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        },
+        {
+          "id": "c",
+          "text": "6,0 Ω"
+        },
+        {
+          "id": "d",
+          "text": "21 Ω",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De I = (E − E′) / (r + r′) on tire r + r′ = (9,0 − 6,0) / 0,40 = 7,5 Ω, donc r′ = 7,5 − 1,5 = 6,0 Ω. 7,5 Ω oublie r, 9,0 Ω l'ajoute, et 21 Ω néglige la f.c.é.m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quatre éléments identiques (1,5 V ; 0,50 Ω) sont en série, mais l'un d'eux est retourné. L'ensemble débite 0,40 A dans le sens imposé par les trois autres. Quelle tension, en volt, a-t-on à ses bornes ?",
+      "answerKey": {
+        "value": 2.2,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Les f.é.m. donnent E = 3 × 1,5 − 1,5 = 3,0 V. Les quatre résistances internes s'ajoutent : r = 2,0 Ω. U = 3,0 − 2,0 × 0,40 = 2,2 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pile (4,5 V ; 1,5 Ω) débite 1,0 A. On lui associe en parallèle une pile identique ; l'ensemble débite toujours 1,0 A. Comment varie le rendement du générateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "il passe d'environ 67 % à 83 %"
+        },
+        {
+          "id": "b",
+          "text": "il reste voisin de 67 % dans les deux cas",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "il passe d'environ 67 % à 33 %",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        },
+        {
+          "id": "d",
+          "text": "il passe d'environ 67 % à 92 %",
+          "misconceptionTag": "phys.gen.fem-association-mal-composee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seule : ρ = 1 − 1,5 × 1,0 / 4,5 ≈ 67 %. En parallèle, E reste 4,5 V et r = 0,75 Ω, donc ρ = 1 − 0,75 × 1,0 / 4,5 ≈ 83 %. 33 % supposerait que les résistances internes s'ajoutent (3,0 Ω), et 92 % que les f.é.m. s'ajoutent (9,0 V) au lieu de rester à 4,5 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un accumulateur (f.é.m. 6,0 V ; résistance interne 0,20 Ω) est chargé sous une tension constante de 6,5 V à ses bornes. Au bout de combien d'heures 324 kJ ont-ils été transformés en énergie chimique ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "h"
+      },
+      "explanation": "En charge, U = E + r·I, donc I = (6,5 − 6,0) / 0,20 = 2,5 A. La puissance transformée en énergie chimique est E·I = 6,0 × 2,5 = 15 W. Δt = 324 000 / 15 = 21 600 s = 6 h. La puissance r·I² part en chaleur et n'est pas stockée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux générateurs, G₁ (9,0 V) et G₂ (6,0 V), sont reliés par leurs pôles (+), leurs pôles (−) étant réunis par un résistor. Lequel fonctionne en récepteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G₁, traversé de son + vers son −",
+          "misconceptionTag": "phys.gen.recepteur-en-opposition-mal-identifie"
+        },
+        {
+          "id": "b",
+          "text": "G₂, traversé de son − vers son +",
+          "misconceptionTag": "phys.gen.recepteur-en-opposition-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "aucun, les deux débitent ensemble",
+          "misconceptionTag": "phys.gen.opposition-mal-composee"
+        },
+        {
+          "id": "d",
+          "text": "G₂, traversé de son + vers son −"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "G₁ a la plus grande f.é.m. : il impose le sens du courant, qui sort de son pôle (+). Ce courant entre alors dans G₂ par son pôle (+) : G₂ se comporte en récepteur actif.",
+      "difficulty": 3
+    }
+  ]
+}

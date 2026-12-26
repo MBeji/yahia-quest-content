@@ -1,0 +1,192 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le conseil du gérant",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une imprimerie de Monastir répartit quatre tâches. Associe chaque tâche à la fonction dont elle relève.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Choisir un fournisseur de papier"
+        },
+        {
+          "id": "l2",
+          "text": "Relier les cahiers imprimés"
+        },
+        {
+          "id": "l3",
+          "text": "Visiter des écoles pour obtenir des commandes"
+        },
+        {
+          "id": "l4",
+          "text": "Organiser les congés du personnel"
+        },
+        {
+          "id": "r1",
+          "text": "Commerciale"
+        },
+        {
+          "id": "r2",
+          "text": "Ressources humaines"
+        },
+        {
+          "id": "r3",
+          "text": "Production"
+        },
+        {
+          "id": "r4",
+          "text": "Approvisionnement"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "On cherche le but de la tâche : acheter (approvisionnement), fabriquer (production), vendre (commerciale) ou gérer le personnel (ressources humaines).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux organismes appartiennent à l'État. Le premier vend de l'eau en bouteille aux épiceries. Le second vaccine gratuitement les élèves. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux sont des entreprises, car l'État les possède"
+        },
+        {
+          "id": "b",
+          "text": "Seul le premier est une entreprise : il vend sa production"
+        },
+        {
+          "id": "c",
+          "text": "Aucun n'est une entreprise, car leur capital est public",
+          "misconceptionTag": "gestion.organisation.statut-public-exclut-entreprise"
+        },
+        {
+          "id": "d",
+          "text": "Seul le second est une entreprise : il rend service à tous",
+          "misconceptionTag": "gestion.organisation.categorie-selon-l-apparence"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le premier vend sur le marché : c'est une entreprise publique. Le second offre un service non marchand : il relève de l'État et des établissements publics.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une usine de jus reçoit ce mois : une nouvelle norme d'hygiène pour toute l'industrie, une offre d'un fournisseur d'oranges, une baisse générale du pouvoir d'achat, la commande d'un hôtel et une nouvelle technique de conservation. Sélectionne tout ce qui relève de son macro-environnement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La norme d'hygiène"
+        },
+        {
+          "id": "b",
+          "text": "L'offre du fournisseur d'oranges"
+        },
+        {
+          "id": "c",
+          "text": "La baisse générale du pouvoir d'achat"
+        },
+        {
+          "id": "d",
+          "text": "La commande de l'hôtel"
+        },
+        {
+          "id": "e",
+          "text": "La nouvelle technique de conservation"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La norme (juridique), le pouvoir d'achat (économique) et la technique (technologique) touchent l'ensemble des entreprises. Le fournisseur et l'hôtel client sont en relation directe avec l'usine : micro-environnement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fromagerie de Béja vend un fromage 4,500 D, avec une marge brute de 0,900 D (ce que le prix ajoute au coût de revient). Le coût de revient comprend : lait 2,300 D, salaires 0,750 D, emballage 0,200 D et autres frais. À combien s'élèvent les autres frais, en D (trois décimales) ?",
+      "answerKey": {
+        "value": 0.35,
+        "unit": "D"
+      },
+      "explanation": "Coût de revient = 4,500 − 0,900 = 3,600 D. Autres frais = 3,600 − 2,300 − 0,750 − 0,200 = 0,350 D, soit 0,35 D ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un glacier a un coût de revient de 1,700 D par pot et vend à 2,400 D. Ses concurrents passent à 2,100 D. Il s'aligne sur leur prix, sans changer ses coûts. Quelle conclusion est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il vend à perte, puisque son prix a baissé"
+        },
+        {
+          "id": "b",
+          "text": "Il garde la même marge brute par pot qu'avant"
+        },
+        {
+          "id": "c",
+          "text": "Il gagne 0,300 D par pot, soit la baisse du prix"
+        },
+        {
+          "id": "d",
+          "text": "Il reste bénéficiaire, avec 0,400 D par pot"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Nouvelle marge brute = 2,100 − 1,700 = 0,400 D, contre 0,700 D avant : elle baisse de 0,300 D mais reste positive. Le montant de 0,300 D est la baisse du prix, pas la marge.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le gérant d'une imprimerie commande son papier le 2 du mois. Le 5, il reçoit le relevé de caisse du mois écoulé : chaque cahier vendu y est compté à l'unité. Quelle qualité manquait à cette information au moment de commander ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La disponibilité"
+        },
+        {
+          "id": "b",
+          "text": "La précision",
+          "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
+        },
+        {
+          "id": "c",
+          "text": "La fiabilité",
+          "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
+        },
+        {
+          "id": "d",
+          "text": "Le caractère récent",
+          "misconceptionTag": "gestion.decision.qualite-d-information-confondue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un relevé de caisse est fiable, le compte à l'unité est précis et il porte sur le mois qui vient de finir. Mais il arrive trois jours après la commande : il n'était pas disponible.",
+      "difficulty": 3
+    }
+  ]
+}

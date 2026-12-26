@@ -1,0 +1,162 @@
+{
+  "title": "Pratique : dériver et lire un signe",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit h(x) = x⁴ − 3x² + 5x − 1, définie sur ℝ. Calcule h′(−1).",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "h′(x) = 4x³ − 6x + 5. Donc h′(−1) = −4 + 6 + 5 = 7 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit q(x) = x²/(x − 3), définie pour x ≠ 3. En quels réels la tangente à sa courbe est-elle horizontale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 0 seulement",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "b",
+          "text": "En 0 et en 3"
+        },
+        {
+          "id": "c",
+          "text": "En 0 et en 6"
+        },
+        {
+          "id": "d",
+          "text": "En 3 et en 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "q′(x) = (2x(x − 3) − x²)/(x − 3)² = x(x − 6)/(x − 3)². La tangente est horizontale quand q′(x) = 0, donc en 0 et en 6 ✓. Dériver séparément le haut et le bas n'est pas permis.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Toutes ces fonctions sont définies sur ℝ. Associe chacune à sa dérivée.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "1/(x² + 1)"
+        },
+        {
+          "id": "l2",
+          "text": "(x² + 1)³"
+        },
+        {
+          "id": "l3",
+          "text": "√(x² + 1)"
+        },
+        {
+          "id": "l4",
+          "text": "1/(x² + 1)³"
+        },
+        {
+          "id": "r1",
+          "text": "−2x/(x² + 1)²"
+        },
+        {
+          "id": "r2",
+          "text": "6x(x² + 1)²"
+        },
+        {
+          "id": "r3",
+          "text": "x/√(x² + 1)"
+        },
+        {
+          "id": "r4",
+          "text": "−6x/(x² + 1)⁴"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Avec u = x² + 1 et u′ = 2x : (1/u)′ = −u′/u², (u³)′ = 3u′u², (√u)′ = u′/(2√u) et (1/u³)′ = −3u′/u⁴.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est dérivable sur ℝ, avec f(4) = 13 et f(8) = −3. On sait que f′ est positive sur ]−∞, 4] et négative sur [4, +∞[. Quel est le maximum de f, et où est-il atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4, atteint en 13",
+          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+        },
+        {
+          "id": "b",
+          "text": "13, atteint en 4"
+        },
+        {
+          "id": "c",
+          "text": "−3, atteint en 8"
+        },
+        {
+          "id": "d",
+          "text": "13, atteint en 8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est croissante jusqu'à 4, puis décroissante. Le maximum est donc la valeur f(4) = 13, et il est atteint en 4 ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile a pour position sur un axe x(t) = t³ − 9t² + 24t + 1, en mètres, avec t ≥ 0 en secondes. Sa vitesse instantanée s'annule deux fois. À quel instant s'annule-t-elle pour la seconde fois ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "v(t) = x′(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4). Elle s'annule à t = 2 puis à t = 4 : la réponse est 4 s ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 6x² + ax, définie sur ℝ, où a est un réel. Pour quelles valeurs de a la fonction f est-elle croissante sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a ≥ 12"
+        },
+        {
+          "id": "b",
+          "text": "a ≤ 12"
+        },
+        {
+          "id": "c",
+          "text": "a ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "a ≥ −12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut f′(x) = 3x² + 12x + a ≥ 0 pour tout x. Ce trinôme de coefficient positif le vérifie quand son discriminant 144 − 12a est négatif ou nul, soit a ≥ 12 ✓.",
+      "difficulty": 2
+    }
+  ]
+}

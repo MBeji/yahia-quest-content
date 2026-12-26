@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : La piste et la bascule",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un chariot part du point A, sans vitesse, avec E_M = 10 kJ. Entre deux points voisins, les frottements prélèvent 1 kJ. E_pp vaut : en B, 3 kJ ; en C, 8,5 kJ ; en D, 1 kJ. Les points se suivent dans l'ordre A, B, C, D. Que fait le chariot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il passe par B, C puis D, plus bas que A",
+          "misconceptionTag": "phys.ep.conservation-condition"
+        },
+        {
+          "id": "b",
+          "text": "Il atteint C et s'y arrête, sans aller en D",
+          "misconceptionTag": "phys.ep.conservation-condition"
+        },
+        {
+          "id": "c",
+          "text": "Il passe B mais n'atteint pas le point C"
+        },
+        {
+          "id": "d",
+          "text": "Il ne peut pas atteindre le point B",
+          "misconceptionTag": "phys.ep.conservation-condition"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En B il reste E_M = 9 kJ, plus que 3 kJ : il passe. En C il resterait 8 kJ, moins que les 8,5 kJ exigés : il n'y arrive pas, même si C est plus bas que A.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Sur la piste ci-dessous, le chariot est lâché sans vitesse en A, sans frottement.\n<svg viewBox=\"0 0 390 204\"><title>Profil d'une piste avec les altitudes des points A à E</title><path d=\"M20 180 L380 180\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40 60 C75 60 75 150 110 150 C150 150 150 96 190 96 C230 96 230 168 270 168 C305 168 305 120 340 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><path d=\"M40 60 L40 180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"40\" cy=\"60\" r=\"3.5\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"40\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"40\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m</text><path d=\"M110 150 L110 180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"110\" cy=\"150\" r=\"3.5\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"110\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"110\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 m</text><path d=\"M190 96 L190 180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"190\" cy=\"96\" r=\"3.5\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"190\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"190\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">14 m</text><path d=\"M270 168 L270 180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"270\" cy=\"168\" r=\"3.5\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"270\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"270\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 m</text><path d=\"M340 120 L340 180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"340\" cy=\"120\" r=\"3.5\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"1.5\"/><text x=\"340\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"340\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m</text></svg>\nRange les points A, B, C et E de la plus petite vitesse de passage à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Point A"
+        },
+        {
+          "id": "b",
+          "text": "Point B"
+        },
+        {
+          "id": "c",
+          "text": "Point C"
+        },
+        {
+          "id": "d",
+          "text": "Point E"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "c", "d", "b"]
+      },
+      "explanation": "E_M est conservée : plus le point est bas, plus E_pp est petite et plus E_c est grande. Altitudes : A 20 m, C 14 m, E 10 m, B 5 m. D'où A, C, E, B.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au cirque, un acrobate de 75 kg saute d'un plot sur une bascule qui projette son partenaire de 45 kg. Référence au sol : E_pp vaut 1,2 kJ pour le premier sur le plot et 1,4 kJ pour le second au sommet. Sans frottement, quelle énergie minimale le premier a-t-il dû ajouter par son appel, en kJ ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "kJ"
+      },
+      "explanation": "La chute du premier ne fournit que 1,2 kJ. Pour que le second ait 1,4 kJ, il manque au moins 1,4 − 1,2 = 0,2 kJ, apporté par l'appel : la bascule ne crée rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une balançoire sans frottement, référence au point le plus bas : E_pp = 90 J au sommet, où l'enfant est immobile. En un point M de la descente, E_c est le double de E_pp. Que vaut E_pp en M, en J ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "J"
+      },
+      "explanation": "E_M = 90 J est conservée. En M, E_c vaut deux fois E_pp : les 90 J se partagent en trois parts égales, une pour E_pp et deux pour E_c. Donc E_pp = 90 ÷ 3 = 30 J, et E_c = 60 J.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un gymnaste lâché de haut tombe sur un trampoline. Quatre relevés (E_c ; E_pp ; E_pe, en J) sont donnés en désordre. Range-les dans l'ordre de la chute.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(500 ; 150 ; 250)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 900 ; 0)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; 0 ; 900)"
+        },
+        {
+          "id": "d",
+          "text": "(600 ; 300 ; 0)"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "E_pp diminue pendant la chute : 900, 300, 150 puis 0 J. La toile ne se déforme qu'après le contact, et au plus bas E_c est nulle. La somme reste 900 J.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un saut à la perche est filmé ; on néglige les frottements et l'effort des bras. L'énergie mécanique vaut 2,8 kJ. Relevés de (E_c ; E_pp), en kJ. Instant 1, fin de l'élan : (2,8 ; 0). Instant 2 : (1,2 ; 0,6). Instant 3 : (0,5 ; 1,1). Instant 4 : (0,3 ; 2,3). Auquel de ces instants la perche est-elle la plus fléchie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'instant 1",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "À l'instant 2"
+        },
+        {
+          "id": "c",
+          "text": "À l'instant 3"
+        },
+        {
+          "id": "d",
+          "text": "À l'instant 4",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E_M = 2,8 kJ est conservée ; ce qui manque à E_c + E_pp est dans la perche : 0, puis 1,0, puis 1,2, puis 0,2 kJ. E_pe croît avec la déformation : la perche est la plus fléchie à l'instant 3.",
+      "difficulty": 3
+    }
+  ]
+}

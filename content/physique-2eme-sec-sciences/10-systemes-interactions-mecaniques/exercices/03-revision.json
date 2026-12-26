@@ -1,0 +1,116 @@
+{
+  "title": "Révision ⭐⭐ : Équilibrer les masses et les forces",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un schéma à l'échelle 1 cm pour 200 km, quelle serait, en km, la largeur réelle d'un objet dessiné avec une largeur de 1 mm ?",
+      "answerKey": {
+        "value": 20,
+        "unit": "km"
+      },
+      "explanation": "1 mm = 0,1 cm, qui représente 0,1 × 200 = 20 km. Un objet de quelques dizaines de mètres serait donc bien trop petit pour être dessiné : on le représente par un point.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quatre tiges très légères de même longueur portent des masses à leurs bouts A et B. Pour quel couple (m_A ; m_B) le centre d'inertie est-il le plus proche de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(200 g ; 100 g)"
+        },
+        {
+          "id": "b",
+          "text": "(90 g ; 60 g)"
+        },
+        {
+          "id": "c",
+          "text": "(30 g ; 10 g)"
+        },
+        {
+          "id": "d",
+          "text": "(50 g ; 40 g)",
+          "misconceptionTag": "phys.dyn.barycentre-cote-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "m_A·AG = m_B·GB : AG est d'autant plus petit que le rapport m_A / m_B est grand. Les rapports valent 2 ; 1,5 ; 3 et 1,25 : le plus grand est celui du couple (30 g ; 10 g). C'est le rapport qui compte, pas la plus grosse masse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois aimants posés sur une table, sans se toucher, s'attirent ou se repoussent deux à deux. Pour le système des trois aimants, combien y a-t-il de forces intérieures ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "forces"
+      },
+      "explanation": "Il y a 3 paires d'aimants, et chaque paire donne 2 forces directement opposées : 6 forces intérieures, d'ensemble équivalent à la force nulle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une personne marche en s'appuyant sur une canne. Pour S = {personne, canne}, on compte une force par flèche du diagramme traversant la frontière (air négligé, un seul appui des pieds). Combien de forces extérieures ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "forces"
+      },
+      "explanation": "Il y en a 4 : le poids de la personne, le poids de la canne, l'action du sol sur les pieds et l'action du sol sur la canne. Les actions entre la main et la canne sont intérieures.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une pointe placée à 5,0 cm de son bord gauche, une plaque bascule, bord droit vers le bas. Sur une pointe à 5,8 cm du bord gauche, elle bascule, bord gauche vers le bas. À quelle distance du bord gauche peut se trouver son centre d'inertie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,6 cm"
+        },
+        {
+          "id": "b",
+          "text": "5,4 cm"
+        },
+        {
+          "id": "c",
+          "text": "5,8 cm"
+        },
+        {
+          "id": "d",
+          "text": "6,2 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La plaque penche du côté où est G. Le premier essai place G à plus de 5,0 cm du bord gauche, le second à moins de 5,8 cm. Seule la valeur 5,4 cm convient aux deux ; posée exactement sous G, la plaque resterait horizontale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux chariots immobiles de 1 kg et 2 kg compriment un ressort retenu par un fil. On coupe le fil (les actions extérieures se compensent). Que fait le centre d'inertie de {chariots, ressort} ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il suit le chariot le plus lourd",
+          "misconceptionTag": "phys.sys.interieures-deplacent-centre-inertie"
+        },
+        {
+          "id": "b",
+          "text": "Il suit le chariot le plus léger",
+          "misconceptionTag": "phys.sys.interieures-deplacent-centre-inertie"
+        },
+        {
+          "id": "c",
+          "text": "Il se place au milieu des chariots",
+          "misconceptionTag": "phys.dyn.barycentre-moyenne-simple"
+        },
+        {
+          "id": "d",
+          "text": "Il reste à sa position de départ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les poussées du ressort sont des forces intérieures : elles déforment le système mais ne peuvent modifier ni la position ni la vitesse de son centre d'inertie.",
+      "difficulty": 2
+    }
+  ]
+}
