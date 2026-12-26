@@ -58,29 +58,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un lot de 15 roulements en contient 3 défectueux. On en prélève 3 simultanément. Combien de prélèvements contiennent au moins un défectueux ?",
+      "prompt": "Une boîte contient 10 jetons numérotés de 1 à 10. On en tire 3 simultanément. Combien de tirages donnent une somme paire ?",
       "options": [
         {
           "id": "a",
-          "text": "198"
+          "text": "360",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
         },
         {
           "id": "b",
-          "text": "273",
-          "misconceptionTag": "math.prob.au-moins-compte-en-double"
+          "text": "50",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "c",
-          "text": "220",
+          "text": "10",
           "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "d",
-          "text": "235"
+          "text": "60"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le contraire est « aucun défectueux » : C₁₂³ = 220. On a donc C₁₅³ − 220 = 455 − 220 = 235. Le calcul 3 × C₁₄² = 273 compte plusieurs fois les prélèvements à deux ou trois défectueux ; 198 n'en compte qu'un.",
+      "explanation": "La somme est paire avec 3 numéros pairs, C₅³ = 10 tirages, ou avec 2 impairs et 1 pair, C₅² × 5 = 50. Les deux cas sont séparés : 10 + 50 = 60.",
       "difficulty": 2
     },
     {
@@ -96,8 +97,7 @@
         },
         {
           "id": "c",
-          "text": "1080",
-          "misconceptionTag": "math.prob.au-moins-compte-en-double"
+          "text": "1080"
         },
         {
           "id": "d",

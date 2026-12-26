@@ -7,29 +7,28 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Que vaut A₈³ ?",
+      "prompt": "Quelle écriture est égale au produit 8 × 7 × 6 ?",
       "options": [
         {
           "id": "a",
-          "text": "56"
+          "text": "C₈³"
         },
         {
           "id": "b",
-          "text": "512",
+          "text": "8³",
           "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
         },
         {
           "id": "c",
-          "text": "336"
+          "text": "A₈³"
         },
         {
           "id": "d",
-          "text": "21",
-          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+          "text": "A₈⁶"
         }
       ],
       "correctOption": "c",
-      "explanation": "A₈³ = 8 × 7 × 6 = 336 : trois facteurs qui diminuent. Le nombre 512 = 8³ autorise les répétitions et 56 = C₈³ ne tient pas compte de l'ordre.",
+      "explanation": "Trois facteurs qui diminuent à partir de 8 : c'est A₈³. 8³ répète le même facteur, C₈³ divise ce produit par 3!, et A₈⁶ a six facteurs.",
       "difficulty": 1
     },
     {
@@ -57,29 +56,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Trois voyants sont alignés ; chacun est éteint, vert, orange ou rouge. Combien de signaux différents peut-on afficher ?",
+      "prompt": "Sur un pupitre, chaque voyant est allumé ou éteint. Quel nombre minimal de voyants permet de coder 40 messages différents ?",
       "options": [
         {
           "id": "a",
-          "text": "81",
-          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
+          "text": "5"
         },
         {
           "id": "b",
-          "text": "24",
-          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+          "text": "20"
         },
         {
           "id": "c",
-          "text": "12"
+          "text": "7",
+          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
         },
         {
           "id": "d",
-          "text": "64"
+          "text": "6"
         }
       ],
       "correctOption": "d",
-      "explanation": "Un signal est un triplet d'éléments d'un ensemble à 4 états : 4³ = 64. Le calcul 3⁴ = 81 échange les rôles, et 24 interdit à deux voyants d'avoir le même état.",
+      "explanation": "Avec p voyants on obtient 2ᵖ signaux. 2⁵ = 32 ne suffit pas et 2⁶ = 64 suffit : il en faut 6. Chercher p² ≥ 40, qui mène à 7, échange la base et l'exposant.",
       "difficulty": 1
     },
     {
@@ -137,11 +135,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'entier p est différent de 4 et vérifie C₃₀ᵖ = C₃₀⁴. Que vaut p ? Saisir un nombre.",
+      "prompt": "Que vaut C₄₀¹ + C₄₀³⁹ ? Saisir un nombre.",
       "answerKey": {
-        "value": 26
+        "value": 80
       },
-      "explanation": "La symétrie donne C₃₀⁴ = C₃₀³⁰⁻⁴ = C₃₀²⁶ : choisir 4 éléments revient à choisir les 26 qu'on laisse.",
+      "explanation": "C₄₀¹ = 40. Par symétrie, C₄₀³⁹ = C₄₀¹ = 40. La somme vaut donc 80.",
       "difficulty": 1
     }
   ]

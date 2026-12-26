@@ -1,0 +1,156 @@
+{
+  "title": "Compréhension ⭐ : le bureau des chances",
+  "questions": [
+    {
+      "prompt": "On note le nombre de voyants allumés sur un tableau de 6 voyants. On pose A « au moins 4 », B « au plus 1 », C « un nombre pair » et D « au plus 3 ».\nQuelle paire est formée d'évènements incompatibles mais NON contraires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et D"
+        },
+        {
+          "id": "b",
+          "text": "A et B"
+        },
+        {
+          "id": "c",
+          "text": "A et C"
+        },
+        {
+          "id": "d",
+          "text": "B et C"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A = {4, 5, 6} et B = {0, 1} n'ont rien en commun, mais leur réunion oublie 2 et 3. A et D sont contraires. A et C partagent 4 et 6 ; B et C partagent 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un capteur est dans un seul des trois états : actif, en veille ou en panne. La probabilité d'être actif vaut le triple de celle d'être en veille, et la panne a la probabilité 0,2. Quelle est la probabilité de la veille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/15"
+        },
+        {
+          "id": "b",
+          "text": "1/3",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "0,6",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "0,2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec v pour la veille : 3v + v + 0,2 = 1, donc 4v = 0,8 et v = 0,2. La valeur 0,6 est la probabilité de l'état actif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On sait que A ⊂ B et que p(A) = 0,7. Quelle valeur p(B) ne peut-elle PAS prendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "0,7"
+        },
+        {
+          "id": "c",
+          "text": "0,85"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A ⊂ B entraîne p(A) ≤ p(B), donc p(B) ≥ 0,7. La valeur 0,5 est impossible. L'égalité p(B) = 0,7 reste permise, par exemple si B = A.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux évènements vérifient p(A) = 0,6 et p(B) = 0,7. Quelle affirmation est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(A ∩ B) = 0,42"
+        },
+        {
+          "id": "b",
+          "text": "p(A ∪ B) = 1,30",
+          "misconceptionTag": "math.prob.intersection-non-retranchee"
+        },
+        {
+          "id": "c",
+          "text": "p(A ∩ B) ≥ 0,30"
+        },
+        {
+          "id": "d",
+          "text": "p(A ∩ B) = 0,00"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(A ∪ B) = 0,6 + 0,7 − p(A ∩ B) ne dépasse pas 1, donc p(A ∩ B) ≥ 0,30. Rien ne fixe sa valeur exacte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quelle expérience les résultats annoncés sont-ils équiprobables ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le numéro d'une bille parmi 7 indiscernables"
+        },
+        {
+          "id": "b",
+          "text": "La couleur d'une bille : 2 rouges et 5 noires",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre de piles avec deux pièces équilibrées",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "d",
+          "text": "La somme de deux dés cubiques équilibrés",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les 7 billes numérotées, indiscernables au toucher, ont la même chance. Les autres résultats regroupent des nombres de cas différents : par exemple « une pile » en regroupe deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient 4 fusibles bons et 2 grillés. On en tire deux au hasard, l'un après l'autre et sans remise. Quelle est la probabilité que le SECOND soit grillé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/5"
+        },
+        {
+          "id": "b",
+          "text": "2/5"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "1/15",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 6 × 5 = 30 couples équiprobables. Second grillé : 2 choix pour lui, puis 5 pour le premier, soit 10 cas. p = 10/30 = 1/3. La valeur 1/15 est celle de deux grillés.",
+      "difficulty": 2
+    }
+  ]
+}
