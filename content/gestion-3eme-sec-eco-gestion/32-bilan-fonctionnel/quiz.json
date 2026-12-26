@@ -2,29 +2,30 @@
   "title": "Test de compréhension ⭐ : Le bilan fonctionnel",
   "questions": [
     {
-      "prompt": "Une verrerie dispose seulement de son bilan comptable. Quatre personnes l'interrogent. Pour quelle question faut-il d'abord établir le bilan fonctionnel ?",
+      "prompt": "Une verrerie a des fours inscrits au bilan comptable pour 30 000 D nets, après 50 000 D d'amortissements. Elle veut comparer cet investissement à son financement. Que compare son bilan fonctionnel ?",
       "options": [
         {
           "id": "a",
-          "text": "Que valent aujourd'hui les fours, une fois leur usure déduite ?",
+          "text": "30 000 D d'emplois à des ressources sans les 50 000 D",
           "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
         },
         {
           "id": "b",
-          "text": "Les ressources durables couvrent-elles les achats de fours ?"
+          "text": "80 000 D d'emplois à des ressources avec les 50 000 D"
         },
         {
           "id": "c",
-          "text": "Que peut-on espérer encaisser des clients, pertes déduites ?",
-          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+          "text": "80 000 D d'emplois à des ressources sans les 50 000 D",
+          "misconceptionTag": "gestion.bilan.amortissements-oublies-des-ressources"
         },
         {
           "id": "d",
-          "text": "Quelle somme l'entreprise doit-elle encore à ses fournisseurs ?"
+          "text": "30 000 D d'emplois à des ressources avec les 50 000 D",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
         }
       ],
       "correctOption": "b",
-      "explanation": "Comparer les investissements et leur financement exige les valeurs d'origine et un classement par cycle : c'est le rôle du bilan fonctionnel. La valeur après usure, la créance après provision et la dette fournisseurs se lisent déjà sur le bilan comptable.",
+      "explanation": "Les fours figurent à leur valeur d'origine, 30 000 + 50 000 = 80 000 D. Les 50 000 D d'amortissements sont transférés dans les ressources stables : les deux côtés montent ensemble.",
       "difficulty": 2
     },
     {
@@ -72,29 +73,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Au bilan comptable d'une tannerie, les passifs non courants portent une ligne « Provisions : 4 000 D », pour un litige qui durera plusieurs années. Que devient cette somme au bilan fonctionnel ?",
+      "prompt": "Le bilan comptable d'une tannerie ne porte aucun amortissement ni provision à l'actif. Au passif non courant figurent 4 000 D de provisions pour un litige (un désaccord porté en justice). Comment se compare le total du bilan fonctionnel au total comptable ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle entre deux fois dans les ressources stables de la tannerie",
+          "text": "Il le dépasse de 4 000 D, la provision étant ajoutée",
           "misconceptionTag": "gestion.bilan.provision-du-passif-comptee-deux-fois"
         },
         {
           "id": "b",
-          "text": "Elle est retirée des actifs courants, comme une perte probable"
+          "text": "Il est plus petit de 4 000 D, la provision étant retirée"
         },
         {
           "id": "c",
-          "text": "Elle entre une seule fois dans les ressources stables"
+          "text": "Les deux totaux sont égaux, au dinar près"
         },
         {
           "id": "d",
-          "text": "Elle passe dans les passifs courants, avec les autres dettes",
-          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
+          "text": "Il le dépasse de 8 000 D, la provision comptant double",
+          "misconceptionTag": "gestion.bilan.provision-du-passif-comptee-deux-fois"
         }
       ],
       "correctOption": "c",
-      "explanation": "Cette provision du passif est déjà comprise dans les passifs non courants, donc dans les ressources stables. Seules les provisions déduites à l'actif sont à y ajouter.",
+      "explanation": "Seules les corrections de l'actif font grossir le total. La provision du passif est déjà dans les passifs non courants, donc dans les ressources stables : rien ne s'ajoute.",
       "difficulty": 2
     },
     {
@@ -115,7 +116,7 @@
         },
         {
           "id": "l4",
-          "text": "Les cotisations CNSS à verser le mois prochain"
+          "text": "La facture d'électricité à régler le mois prochain"
         },
         {
           "id": "r1",
@@ -154,17 +155,17 @@
           ]
         ]
       },
-      "explanation": "Le brevet est une immobilisation incorporelle : emploi stable. La provision sur stock est une correction de l'actif : ressource stable. Le stock reste un actif courant. La CNSS due bientôt est un passif courant.",
+      "explanation": "Le brevet est une immobilisation incorporelle : emploi stable. La provision sur stock est une correction de l'actif : ressource stable. Le stock reste un actif courant. La facture à régler bientôt est un passif courant.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "La mercerie Bouton-Opale relève à son bilan comptable du 31 décembre :\n• capital : 60 000 D ;\n• réserves : 8 000 D ;\n• résultat de l'exercice (bénéfice) : 5 000 D ;\n• emprunt à long terme : 20 000 D ;\n• dettes fournisseurs : 14 000 D ;\n• amortissements des immobilisations : 17 000 D ;\n• provision sur clients : 2 000 D.\nQuel est le total de ses ressources stables au bilan fonctionnel, en D ?",
+      "prompt": "La mercerie Bouton-Opale relève à son bilan comptable du 31 décembre :\n• capital : 60 000 D ;\n• réserves : 8 000 D ;\n• résultat de l'exercice (perte) : 5 000 D ;\n• emprunt à long terme : 20 000 D ;\n• provisions au passif non courant : 6 000 D ;\n• dettes fournisseurs : 14 000 D ;\n• amortissements des immobilisations : 17 000 D ;\n• provision sur clients : 2 000 D.\nQuel est le total de ses ressources stables au bilan fonctionnel, en D ?",
       "answerKey": {
-        "value": 112000,
+        "value": 108000,
         "unit": "D"
       },
-      "explanation": "Capitaux propres : 60 000 + 8 000 + 5 000 = 73 000 D. On ajoute l'emprunt (20 000) puis les amortissements et la provision de l'actif (19 000) : 112 000 D. Les fournisseurs restent en passifs courants.",
+      "explanation": "Capitaux propres : 60 000 + 8 000 − 5 000 = 63 000 D (la perte se retire). Passifs non courants : 20 000 + 6 000 = 26 000 D. Corrections de l'actif : 19 000 D. Total : 108 000 D. Les fournisseurs restent en passifs courants.",
       "difficulty": 2
     }
   ]

@@ -201,16 +201,19 @@ Actifs courants en brut ; passifs courants tels quels.
 
 ## 🏦 Les ressources stables
 
-La verrerie Brume-Cobalt a retiré l'usure de ses fours à l'actif. Si on remet les fours à leur valeur d'origine, que met-on en face pour équilibrer ?
+La verrerie Brume-Cobalt remet ses fours à leur valeur d'origine : le total de ses emplois grossit.
+Que met-on en face pour équilibrer ?
 
 ::: definition
 Les **ressources stables** sont les moyens de financement détenus normalement plus d'un an. Elles comprennent :
 
-- les **capitaux propres** : le **capital** (apports des associés), les **réserves** et les **résultats reportés** (bénéfices gardés des années passées) et le **résultat de l'exercice** (le bénéfice ou la perte de l'année) ;
+- les **capitaux propres** : le **capital** (apports des associés), les **réserves** et les **résultats reportés** (bénéfices gardés des années passées) et le **résultat de l'exercice** : un **bénéfice** (gain de l'année), qui s'ajoute, ou une **perte**, qui se retire ;
 - les **amortissements et les provisions de l'actif**, transférés ici ;
 - les **passifs non courants** : les **emprunts**, les **autres passifs financiers** et les **provisions** inscrites au passif.
 
 Les amortissements et les provisions ont pour fonction de financer le renouvellement des immobilisations et de couvrir des risques de pertes. On les traite donc comme des ressources de financement.
+
+Les amortissements et provisions déduits à l'actif sont appelés ici les **corrections de l'actif**.
 
 Une **provision du passif** est une somme prévue pour une dépense probable : elle est déjà dans les passifs non courants. Une **provision de l'actif** corrige un poste de l'actif : c'est elle qu'on transfère, même si elle porte sur des stocks ou des clients.
 :::

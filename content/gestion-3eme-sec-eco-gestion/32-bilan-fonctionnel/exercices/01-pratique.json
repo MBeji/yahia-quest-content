@@ -35,13 +35,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'atelier Feutrine-Opale lit dans les actifs courants de son bilan comptable :\n• stocks : 36 000 D nets, après une provision de 4 000 D ;\n• clients : 27 000 D nets, après une provision de 3 000 D ;\n• autres actifs courants : 2 500 D ;\n• liquidités : 6 500 D.\nQuel est le total des actifs courants au bilan fonctionnel, en D ?",
+      "prompt": "Le bilan fonctionnel de l'atelier Feutrine-Opale donne 79 000 D d'actifs courants. Son bilan comptable indique :\n• stocks : 36 000 D nets, après une provision de 4 000 D ;\n• clients : montant net effacé, après une provision de 3 000 D ;\n• autres actifs courants : 2 500 D ;\n• liquidités : 6 500 D.\nQuel est le montant net des clients, en D ?",
       "answerKey": {
-        "value": 79000,
+        "value": 27000,
         "unit": "D"
       },
-      "explanation": "On reprend les valeurs brutes : 36 000 + 4 000 = 40 000 D de stocks et 27 000 + 3 000 = 30 000 D de clients. Total : 40 000 + 30 000 + 2 500 + 6 500 = 79 000 D.",
-      "difficulty": 1
+      "explanation": "Clients bruts : 79 000 − 40 000 (stocks bruts) − 2 500 − 6 500 = 30 000 D. Au bilan comptable, ils sont nets : 30 000 − 3 000 = 27 000 D.",
+      "difficulty": 2
     },
     {
       "type": "multi",
@@ -79,30 +79,31 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une imprimerie a cumulé 25 000 D d'amortissements sur ses presses. Pourquoi ce montant entre-t-il dans les ressources stables de son bilan fonctionnel ?",
+      "prompt": "Une imprimerie a cumulé 25 000 D d'amortissements sur ses presses et a 3 000 D en banque. Que se passe-t-il quand elle établit son bilan fonctionnel ?",
       "options": [
         {
           "id": "a",
-          "text": "C'est une dette envers le vendeur, payable dans plus d'un an",
-          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
+          "text": "La banque passe à 28 000 D, avec la somme mise de côté",
+          "misconceptionTag": "gestion.bilan.amortissement-pris-pour-argent"
         },
         {
           "id": "b",
-          "text": "C'est une somme rangée dans un compte, réservée aux presses",
+          "text": "La banque passe à 25 000 D, le reste étant déjà dépensé",
           "misconceptionTag": "gestion.bilan.amortissement-pris-pour-argent"
         },
         {
           "id": "c",
-          "text": "C'est une perte probable que l'imprimerie paiera à un tiers"
+          "text": "Les passifs courants gagnent 25 000 D à payer plus tard",
+          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
         },
         {
           "id": "d",
-          "text": "C'est un moyen de financer le renouvellement des presses"
+          "text": "Les ressources gagnent 25 000 D, la banque ne bouge pas"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les amortissements sont traités comme une ressource de financement qui sert à renouveler les immobilisations. Ce n'est ni une dette, ni une somme placée à part.",
-      "difficulty": 1
+      "explanation": "Les amortissements sont traités comme une ressource stable, qui aide à renouveler les presses. Ce n'est pas de l'argent rangé à part : les liquidités ne changent pas.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -116,13 +117,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "La sellerie Boucle-Fauve relève au 31 décembre :\n• fournisseurs : 18 000 D ;\n• autres passifs courants : 4 500 D ;\n• concours bancaires : 2 500 D ;\n• emprunt à long terme : 30 000 D ;\n• provisions au passif non courant : 3 000 D ;\n• provision sur clients : 1 000 D.\nQuel est le total des passifs courants au bilan fonctionnel, en D ?",
+      "prompt": "La sellerie Boucle-Fauve relève à ses deux derniers bilans (fin N−1, puis fin N) :\n• fournisseurs : 18 000 D, puis 21 000 D ;\n• autres passifs courants : 4 500 D, puis 4 000 D ;\n• concours bancaires : 2 500 D, puis 6 000 D ;\n• emprunt à long terme : 30 000 D, puis 24 000 D ;\n• provision sur clients : 1 000 D, puis 1 800 D.\nDe combien les passifs courants du bilan fonctionnel ont-ils augmenté, en D ?",
       "answerKey": {
-        "value": 25000,
+        "value": 6000,
         "unit": "D"
       },
-      "explanation": "Passifs courants : 18 000 + 4 500 + 2 500 = 25 000 D. Les concours bancaires y restent. L'emprunt et les deux provisions sont dans les ressources stables.",
-      "difficulty": 1
+      "explanation": "Passifs courants : 18 000 + 4 500 + 2 500 = 25 000 D en N−1, puis 21 000 + 4 000 + 6 000 = 31 000 D en N. Hausse : 6 000 D. L'emprunt et la provision sont des ressources stables.",
+      "difficulty": 2
     }
   ]
 }

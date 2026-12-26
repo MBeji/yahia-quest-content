@@ -43,12 +43,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Les ressources stables d'une marbrerie totalisent 150 000 D au bilan fonctionnel. Elles comprennent :\n• capital : 70 000 D ;\n• réserves : 12 000 D ;\n• emprunts : 30 000 D ;\n• amortissements et provisions de l'actif : 27 000 D ;\n• le résultat de l'exercice, un bénéfice.\nIl n'y a rien d'autre. Quel est ce résultat, en D ?",
+      "prompt": "Les ressources stables d'une marbrerie totalisent 128 000 D au bilan fonctionnel. Elles comprennent :\n• capital : 70 000 D ;\n• réserves : 12 000 D ;\n• emprunts : 30 000 D ;\n• amortissements et provisions de l'actif : 27 000 D ;\n• le résultat de l'exercice.\nIl n'y a rien d'autre. L'exercice se termine par une perte. De combien, en D ?",
       "answerKey": {
         "value": 11000,
         "unit": "D"
       },
-      "explanation": "Somme des montants connus : 70 000 + 12 000 + 30 000 + 27 000 = 139 000 D. Résultat : 150 000 − 139 000 = 11 000 D.",
+      "explanation": "Sans le résultat, on obtient 70 000 + 12 000 + 30 000 + 27 000 = 139 000 D. Le total n'est que de 128 000 D : la perte est de 139 000 − 128 000 = 11 000 D.",
       "difficulty": 2
     },
     {
@@ -79,21 +79,21 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un apprenti comptable d'une mosaïcrie présente ce bilan fonctionnel équilibré, en D :\n• emplois stables : immobilisations 50 000 ;\n• actifs courants : stocks 18 000, clients 8 000, placements 4 000 ;\n• ressources stables : capital 40 000, résultat 6 000, emprunt 8 000, amortissements 12 000 ;\n• passifs courants : fournisseurs 10 000, provision sur clients 2 000, concours bancaires 2 000.\nQuel poste est mal placé ?",
+      "prompt": "Un apprenti comptable d'une mosaïcrie présente ce bilan fonctionnel équilibré, en D :\n• emplois stables : matériel 50 000, placements à court terme 4 000 ;\n• actifs courants : stocks 18 000, clients 8 000 ;\n• ressources stables : capital 40 000, résultat 6 000, emprunt 8 000, amortissements 12 000, provision sur clients 2 000 ;\n• passifs courants : fournisseurs 10 000, concours bancaires 2 000.\nQuel poste est mal placé ?",
       "options": [
         {
           "id": "a",
-          "text": "Les placements, de 4 000 D",
-          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
-        },
-        {
-          "id": "b",
           "text": "Les amortissements, de 12 000 D",
           "misconceptionTag": "gestion.bilan.amortissements-oublies-des-ressources"
         },
         {
+          "id": "b",
+          "text": "La provision sur clients, de 2 000 D",
+          "misconceptionTag": "gestion.bilan.provision-courante-mal-placee"
+        },
+        {
           "id": "c",
-          "text": "La provision clients, de 2 000 D"
+          "text": "Les placements, de 4 000 D"
         },
         {
           "id": "d",
@@ -102,17 +102,17 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La provision sur clients corrige l'actif : elle va dans les ressources stables, même si les clients sont un actif courant. Les totaux restent égaux, l'équilibre seul ne prouve donc pas que le classement est juste.",
+      "explanation": "Les placements à court terme sont des actifs courants, pas des emplois stables. Les totaux restent égaux malgré l'erreur : l'équilibre ne prouve pas que le classement est juste.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Le bilan comptable d'une biscotterie totalise 188 000 D. On y relève :\n• amortissements : 46 000 D ;\n• provisions sur immobilisations financières : 2 000 D ;\n• provisions sur stocks : 3 000 D ;\n• provisions sur clients : 4 000 D ;\n• provisions au passif non courant : 5 000 D.\nQuel sera le total de son bilan fonctionnel, en D ?",
+      "prompt": "Une biscotterie compare ses ressources de fin N−1 et de fin N :\n• capital : 60 000 D, puis 70 000 D ;\n• résultat de l'exercice : bénéfice de 8 000 D, puis perte de 3 000 D ;\n• emprunt à long terme : 25 000 D, puis 18 000 D ;\n• amortissements et provisions de l'actif : 30 000 D, puis 41 000 D.\nIl n'y a pas d'autre ressource stable. De combien les ressources stables ont-elles augmenté, en D ?",
       "answerKey": {
-        "value": 243000,
+        "value": 3000,
         "unit": "D"
       },
-      "explanation": "On ajoute au total comptable les seules corrections de l'actif : 188 000 + 46 000 + 2 000 + 3 000 + 4 000 = 243 000 D. La provision du passif est déjà comptée dans les 188 000 D.",
+      "explanation": "N−1 : 60 000 + 8 000 + 25 000 + 30 000 = 123 000 D. N : 70 000 − 3 000 + 18 000 + 41 000 = 126 000 D. Hausse : 3 000 D.",
       "difficulty": 2
     }
   ]
