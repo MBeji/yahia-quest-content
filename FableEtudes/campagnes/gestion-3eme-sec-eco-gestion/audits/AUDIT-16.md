@@ -118,3 +118,21 @@ contre 60 % en N. Elle vend plus, mais le total monte plus vite. »
 
 Composition attendue : 16 `numeric`, 10 QCM, 3 `multi`, 1 `ordering`. Refaire `extraire.py 16-previsions-des-ventes --mesure`, puis `content:check` et
 `qa:strict`. Révision Q5 (marge sur le coût d'achat) et l'`ordering` restent tels quels.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** 7 MAJOR sur 7 et 10 MINOR sur 10 appliqués. Deux retouches conseillées, non bloquantes.
+
+- **Questions remplacées ou modifiées**, relues sans clés puis recalculées : pratique Q2 b ; boss Q3 31,25 (écart 2,5 points), boss Q6 b et d ; révision
+  Q1 150, Q3 d, Q4 b, c, e ; défi Q4 c (54,78 %, soit 55 %), défi Q5 56 672 : toutes conformes aux clés, explications justes.
+- **Cours et résumé** : le taux passe en décimal avant « 1 + taux » ; la relation inverse de la part est énoncée comme au ch. 15 ; le résumé porte les
+  formules inverses et les deux marges. Exemples ajoutés (sucre 1 200 kg, cartes + 15 %) justes.
+- **Figures** : les 2 rendues et regardées, légendes conformes au dessin.
+- **Mesures** : 16 `numeric`, 10 QCM, 3 `multi`, 1 `ordering` ; clé la plus longue 0/10, la plus courte 1/10 ; positions a 2, b 3, c 3, d 2.
+  `content:check` passe ; `qa:strict` : seulement « not declared » (fusion à venir) et « not echoed » ; `figures:check` : rien.
+
+Retouches conseillées (seconde lecture possible ; les deux options venaient de cet audit) :
+1. `02-boss` Q6, e : un élève peut défendre qu'une usine se décide en dinars. Mettre « Les 10 % sont mal ajoutés au total des vendeurs », et finir
+   l'explication par « …sont des étapes normales, et 12 000 × 1,10 donne bien 13 200. »
+2. `03-revision` Q4, d : 60 % peut se lire « environ », pour 62,5 %. Mettre « Les tables apportent 1 800 D de plus que les chaises », et finir l'explication
+   par « tables : 100 × 90 = 9 000 D, soit 3 600 D de plus. »
