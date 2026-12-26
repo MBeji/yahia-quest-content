@@ -43,3 +43,13 @@ for _f in sorted(_g.glob(f"content/histoire-geo-bac/{_s.argv[1]}/quiz.json") + _
                 _m = min(len(_o[_a][1]), len(_o[_b][1]))
                 if _m >= 3 and len(_o[_a][1] & _o[_b][1]) / _m >= 0.8:
                     print("OPTIONS PROCHES", _f.split("/")[-1], "q", _i, _o[_a][0], _o[_b][0])
+
+# tableaux : chaque ligne a autant de cellules que l'en-tête
+for _f in ("cours.md", "resume.md"):
+    _n = None
+    for _k, _l in enumerate(open(f"content/histoire-geo-bac/{_s.argv[1]}/{_f}", encoding="utf-8"), 1):
+        if _l.startswith("|"):
+            _c = _l.count("|")
+            if _n is None: _n = _c
+            elif _c != _n: print("TABLEAU CASSÉ", _f, "ligne", _k, _c - 1, "cellules au lieu de", _n - 1)
+        else: _n = None

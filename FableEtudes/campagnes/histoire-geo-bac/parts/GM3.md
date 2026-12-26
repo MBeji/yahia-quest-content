@@ -197,9 +197,9 @@
 
 **Vocabulaire officiel** : المفتاح، السلّم الرقمي / الخطّي، الاتّجاه، الخرائط الطبوغرافيّة، الموضوعيّة (الغرضيّة)، الوصفيّة، التحليليّة، التأليفيّة، الزيغيّة، النموذج (المنمذجة)، منحنيات الارتفاع، الإحداثيّات الجغرافيّة، المستوى المجالي، رموز موضعيّة / نقاطيّة، خطّيّة، مساحيّة، المتغيّرات البصريّة (الحجم، القيمة، الحبّة، اللون، الاتّجاه، الشكل)، كساء الخريطة، خريطة نصف جاهزة، الإشكاليّة، المسوّدة.
 
-**Liens de cause établis par le manuel** : l'échelle graphique reste juste quand on agrandit ou réduit la carte ⇒ on la préfère ; choix des symboles par l'auteur ⇒ part de subjectivité ⇒ lecture critique ; nature du phénomène ⇒ type de symbole ; dessins figuratifs difficiles à répéter et à comparer ⇒ à éviter ; la carte prend plus de temps que le commentaire ⇒ 2/3 – 1/3.
+**Liens de cause établis par le manuel** : l'échelle graphique reste juste quand on agrandit ou réduit la carte ⇒ on la préfère ; la carte synthétique reflète la conception de son auteur, qui peut grossir ou réduire un phénomène par le choix des symboles ⇒ part de subjectivité ⇒ lecture critique ; nature du phénomène ⇒ type de symbole ; dessins figuratifs difficiles à répéter et à comparer ⇒ à éviter ; la carte prend plus de temps que le commentaire ⇒ 2/3 – 1/3.
 
-**Confusions possibles** : **petite échelle = grand espace**, grande échelle = petit espace ; carte **analytique** (un phénomène ou des données chiffrées) ≠ **synthétique** (plusieurs phénomènes) ; carte modèle ≠ carte simplifiée ; **الاتّجاه** : orientation de la carte (p. 304) ≠ variable visuelle (p. 309) ; **القيمة** : intensité de la teinte ≠ couleur ; ordre du dessin : points et lignes, puis surfaces, puis noms ; légende conçue **avant** les symboles ; commentaire : démarche **inverse** de la construction.
+**Confusions possibles** : **petite échelle = grand espace**, grande échelle = petit espace ; carte **analytique** (un phénomène ou des données chiffrées) ≠ **synthétique** (plusieurs phénomènes) ; carte modèle ≠ carte simplifiée ; **الاتّجاه** : orientation de la carte (p. 304) ≠ variable visuelle (p. 309) ; **القيمة** : variable visuelle (dégradé d'une même teinte sur le dessin) ≠ couleur ; le mot désigne aussi le caractère d'un phénomène classé par ordre (p. 309) ; ordre du dessin : points et lignes, puis surfaces, puis noms ; légende conçue **avant** les symboles ; commentaire : démarche **inverse** de la construction.
 
 **Bornes** : ✅ les étapes, dans l'ordre et les mots du manuel. ⛔ aucun corrigé, aucun barème, aucune durée d'épreuve n'est imprimé : ne pas les inventer. Contenu utile aux deux sujets : G19-G21 (Brésil), G22-G23 (Sahel). **Section** : rien de propre à une section.
 
@@ -207,7 +207,7 @@
 1. P. 304 : petite échelle « أكثر من 1/500.000 » et moyenne « إلى أكثر من 1/500,000 » : il s'agit du **dénominateur** (au-delà de 500 000) ; pris à la lettre, « plus de 1/500 000 » dit l'inverse. Les bornes se touchent, et rien n'est dit entre 1/50 000 et 1/100 000.
 2. P. 304 : « ثلاثة أنواع من المقاييس : » annonce le tableau, placé après deux autres puces.
 3. Lettres : p. 304 et 306, deux « **ب** » ; le titre أ annonce aussi les types, traités en ب. P. 311-312 : أ puis **ج** : pas de ب.
-4. P. 307 : échelle « **50** كم » alors que la carte de même fond (p. 287, 291) porte 500 كم : zéro sans doute perdu. Ne pas l'utiliser.
+4. P. 307 : échelle « **50** كم » alors que les cartes voisines du même espace (p. 278, 287, 291) portent 500 كم pour un trait comparable : 50 km est impossible. Ne pas l'utiliser ni la corriger en chiffre (la carte de même fond, p. 274, n'a pas d'échelle).
 5. P. 305 : tiret manquant entre « متجانسة » et « بناء » dans les quatre étapes ; « الأربعة » sic.
 6. P. 308 : troisième puce sans verbe (« محاور أو مجموعات كبرى »).
 7. P. 306 « الموضعيّة » et p. 309 « نقاطيّة » : deux mots pour les symboles ponctuels.
