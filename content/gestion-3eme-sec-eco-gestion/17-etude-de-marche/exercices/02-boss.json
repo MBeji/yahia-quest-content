@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Lire un marché",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Voici le marché d'un kilo de dattes (prix : quantité offerte / quantité demandée).\n• 4 D : 300 / 1 100\n• 5 D : 500 / 900\n• 6 D : 700 / 700\n• 7 D : 900 / 500\n• 8 D : 1 100 / 300\nAvant une fête, la demande augmente de 400 kg à chaque prix et l'offre ne change pas. Quel est le nouveau prix d'équilibre, en D ?",
+      "answerKey": {
+        "value": 7,
+        "unit": "D"
+      },
+      "explanation": "Nouvelles demandes : 1 500, 1 300, 1 100, 900 et 700 kg. L'offre égale la demande à 900 kg, au prix de 7 D. L'ancien équilibre de 6 D ne tient plus.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur le marché des montres connectées d'une ville, la marque Sami a 2 000 clients, ses concurrents 9 000 et il y a 6 000 non consommateurs relatifs. Après une campagne, Sami gagne 1 500 de ces non consommateurs et prend aussi 500 clients à ses concurrents. Quel est le nouveau marché actuel de la profession, en clients ?",
+      "answerKey": {
+        "value": 12500,
+        "unit": "clients"
+      },
+      "explanation": "Marché actuel au départ : 2 000 + 9 000 = 11 000. Les 1 500 nouveaux acheteurs l'agrandissent : 12 500 clients. Les 500 pris aux concurrents changent seulement de fournisseur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une équipe a interrogé 300 personnes sur « les boissons ». Au moment d'exploiter les réponses, elle découvre que les uns ont parlé de jus, d'autres de café, et que le public visé n'était pas fixé. Quelle phase a été manquée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'analyse des données recueillies",
+          "misconceptionTag": "gestion.marche.phases-de-l-etude-melangees"
+        },
+        {
+          "id": "b",
+          "text": "La collecte des données auprès du public",
+          "misconceptionTag": "gestion.marche.phases-de-l-etude-melangees"
+        },
+        {
+          "id": "c",
+          "text": "La définition de l'étude à mener"
+        },
+        {
+          "id": "d",
+          "text": "La rédaction du rapport pour la direction",
+          "misconceptionTag": "gestion.marche.phases-de-l-etude-melangees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le produit et le public devaient être délimités avant de chercher les données : c'est la définition de l'étude. Le défaut apparaît à l'analyse, mais il vient du début.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une fromagerie compare trois groupes de clients.\n• 18 à 25 ans : petites portions, un achat par semaine, au kiosque\n• 26 à 50 ans : petites portions, un achat par semaine, au kiosque\n• plus de 50 ans : grosses portions, un achat par mois, au marché\nCoche toutes les conclusions justes pour segmenter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux premiers groupes peuvent former un seul segment"
+        },
+        {
+          "id": "b",
+          "text": "Les âges diffèrent, donc il faut forcément trois segments"
+        },
+        {
+          "id": "c",
+          "text": "La même offre convient aux trois groupes observés"
+        },
+        {
+          "id": "d",
+          "text": "Les plus de 50 ans forment un segment distinct"
+        },
+        {
+          "id": "e",
+          "text": "Le critère du lieu d'achat ne sépare aucun de ces groupes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Les deux premiers se comportent de la même façon : un même segment. Les plus de 50 ans achètent autrement : segment distinct. L'âge seul n'impose pas trois segments, et le lieu d'achat les sépare bien.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une limonaderie observe la consommation moyenne par mois.\n• Femmes : 6,2 bouteilles ; hommes : 6 bouteilles\n• Moins de 25 ans : 10 bouteilles ; 25 ans et plus : 3 bouteilles\n• Nord : 6 bouteilles ; Sud : 6,3 bouteilles\nQuel critère est le plus utile pour segmenter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sexe des consommateurs",
+          "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
+        },
+        {
+          "id": "b",
+          "text": "L'âge des consommateurs"
+        },
+        {
+          "id": "c",
+          "text": "La région d'habitation",
+          "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
+        },
+        {
+          "id": "d",
+          "text": "Le nom de la marque bue",
+          "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les quantités changent fortement avec l'âge (10 contre 3) et très peu avec le sexe ou la région : seul l'âge sépare des comportements différents.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une enquête sur les foyers d'une ville donne ceci.\n• 96 % ont un réfrigérateur et s'en disent satisfaits.\n• 58 % n'arrivent pas à garder leur eau fraîche en déplacement.\n• 91 % ont une télévision qui leur suffit.\n• 89 % ont un four qui répond à leurs attentes.\nSur quel besoin un fabricant a-t-il le plus de chances de provoquer des achats ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La conservation des aliments à la maison"
+        },
+        {
+          "id": "b",
+          "text": "Le divertissement devant un écran à la maison"
+        },
+        {
+          "id": "c",
+          "text": "La cuisson des plats dans un four familial"
+        },
+        {
+          "id": "d",
+          "text": "Le maintien de l'eau fraîche hors du foyer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un besoin bien satisfait pousse peu à acheter. L'eau fraîche hors du foyer reste mal satisfaite pour 58 % des foyers : c'est là que la motivation subsiste.",
+      "difficulty": 3
+    }
+  ]
+}

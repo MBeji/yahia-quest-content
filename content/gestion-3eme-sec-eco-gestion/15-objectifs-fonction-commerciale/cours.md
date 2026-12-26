@@ -207,7 +207,7 @@ La même relation se lit dans l'autre sens, avec la part écrite en nombre déci
 1. L'an dernier : 300 000 bouteilles vendues sur un marché de 2 000 000. Part : 15 %.
 2. Cette année : 360 000 bouteilles sur 3 000 000. Part : 12 %.
 3. La laiterie vend plus, mais sa part perd 3 points : le marché a grandi plus vite qu'elle.
-4. En sens inverse : avec 12 % d'un marché de 200 000 bouteilles, on en vend 200 000 × 0,12 = 24 000.
+4. En sens inverse, pour une autre marque : avec 12 % d'un marché de 200 000 bouteilles, on en vend 200 000 × 0,12 = 24 000.
 
 :::
 
