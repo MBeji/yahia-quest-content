@@ -80,7 +80,7 @@
 | `math-3eme-sec-info` | Mathématiques | 3eme-sec-info | fr | 9 | 36 | 9 |
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 16 | 64 | 16 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 15 | 60 | 15 |
-| `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 20 | 80 | 20 |
+| `math-3eme-sec-math` | Mathématiques | 3eme-sec-math | fr | 23 | 92 | 23 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 12 | 48 | 12 |
 | `math-3eme-sec-sciences-exp` | Mathématiques | 3eme-sec-sciences-exp | fr | 20 | 80 | 20 |
