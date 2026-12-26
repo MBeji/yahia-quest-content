@@ -7,59 +7,49 @@
   "displayOrder": 4,
   "questions": [
     {
+      "type": "numeric",
+      "prompt": "Un hôtel compare deux offres de carreaux, au même niveau de qualité, hors taxe. Offre A : 30 D le m², franco domicile. Offre B : 27,500 D le m², départ usine ; l'hôtel louerait un camion à 400 D, quelle que soit la quantité. À partir de quel nombre entier de m² l'offre B coûte-t-elle moins cher que l'offre A ?",
+      "answerKey": {
+        "value": 161,
+        "unit": "m²"
+      },
+      "explanation": "B fait gagner 30 − 27,500 = 2,500 D par m², mais coûte 400 D de camion. À 400 ÷ 2,500 = 160 m², les deux offres valent 4 800 D. B est moins chère à partir de 161 m².",
+      "difficulty": 2
+    },
+    {
       "type": "multi",
-      "prompt": "Le traiteur Amira achetait son pain tout prêt. Il décide de le cuire lui-même dans ses locaux. Quelles conséquences en découlent ?",
+      "prompt": "Le 4 juin, une clinique envoie une demande de prix à trois ateliers. Le 12, l'atelier Lina propose 40 blouses à 30 D, livrées en 10 jours. Le 14, la clinique remplit et signe l'imprimé à l'en-tête de Lina, aux mêmes conditions. Le 16, Lina en renvoie un exemplaire signé. Quelles affirmations sont justes ?",
       "options": [
         {
           "id": "a",
-          "text": "Il achètera de la farine au lieu de ce produit fini"
+          "text": "Le 13, la clinique n'a encore rien commandé"
         },
         {
           "id": "b",
-          "text": "Il se recentre davantage sur son métier de traiteur"
+          "text": "L'imprimé du 14 est un bulletin de commande"
         },
         {
           "id": "c",
-          "text": "Il doit maîtriser une activité de plus"
+          "text": "Le 15, seul l'atelier Lina est engagé"
         },
         {
           "id": "d",
-          "text": "Sa fonction Achats n'a plus rien à lui procurer"
+          "text": "Le 17, chacun des deux est engagé"
+        },
+        {
+          "id": "e",
+          "text": "Le 5, la clinique doit acheter à chaque atelier"
         }
       ],
       "answerKey": {
-        "correct": ["a", "c"]
+        "correct": ["a", "b", "d"]
       },
-      "explanation": "Cuire son pain remplace l'achat d'un produit fini par l'achat de matières premières et ajoute un métier à maîtriser : c'est le contraire du recentrage. Les achats continuent.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans une entreprise, le magasinier et le chef d'atelier ont commandé chacun 500 boulons le même jour, sans le savoir. Sur quel point la procédure d'achat doit-elle être précisée ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La date de paiement de la facture"
-        },
-        {
-          "id": "b",
-          "text": "La personne qui passe les commandes"
-        },
-        {
-          "id": "c",
-          "text": "Le transporteur qui livre les boulons"
-        },
-        {
-          "id": "d",
-          "text": "Le compte où inscrire la dépense"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les procédures précisent quand, en quelle quantité et par qui les commandes sont passées. Ici deux personnes ont commandé : il manque la règle sur qui commande.",
-      "difficulty": 2
+      "explanation": "Avant le 14, la clinique a seulement consulté. L'imprimé à l'en-tête du vendeur est un bulletin ; en le signant, la clinique s'engage. L'exemplaire retourné le 16 engage aussi Lina. Une demande de prix n'oblige pas à acheter.",
+      "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Un bureau remet au service achats une demande d'achat : désignation « chaise de bureau à roulettes, tissu noir », quantité non remplie, délai « dès que possible », observation « livrer au dépôt de Sousse ». Quels défauts le service achats doit-il faire corriger ?",
+      "prompt": "Un bureau remet au service achats une demande d'achat : désignation « chaise de bureau à roulettes, modèle K-20, tissu noir, assise de 45 cm », quantité non remplie, délai « dès que possible », observation « livrer au dépôt de Sousse ». Quels défauts le service achats doit-il faire corriger ?",
       "options": [
         {
           "id": "a",
@@ -95,7 +85,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un grossiste veut 240 cafetières, livrées en 8 jours au plus, au comptant avec escompte. Nabli : 90 D, remise 5 %, escompte 2 %, port 200 D, 6 jours. Ferjani : 86 D, escompte 2 %, port 150 D, 12 jours. Gharbi : 88 D, remise 10 % si le brut dépasse 25 000 D, escompte 2 %, port 100 D, 7 jours. Mejri : 84 D, remise 5 %, escompte 2 %, port 100 D, 5 jours, 200 unités au plus. Qui retenir au moindre coût ?",
+      "prompt": "Un grossiste veut 240 cafetières, livrées en 8 jours au plus, au comptant avec escompte. Nabli : 90 D, remise 5 %, escompte 2 %, port 200 D, 6 jours. Ferjani : 85 D, escompte 2 %, port 150 D, 12 jours. Gharbi : 88 D, remise 10 % si le brut dépasse 25 000 D, escompte 2 %, port 100 D, 7 jours. Mejri : 84 D, remise 5 %, escompte 2 %, port 100 D, 5 jours, 200 unités au plus. Qui retenir au moindre coût ?",
       "options": [
         {
           "id": "a",
@@ -114,11 +104,11 @@
         {
           "id": "d",
           "text": "Mejri",
-          "misconceptionTag": "gestion.achats.exigence-ignoree"
+          "misconceptionTag": "gestion.achats.prix-seul-critere"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ferjani dépasse le délai et Mejri ne livre pas 240 unités. Nabli : 20 520 − 410,400 + 200 = 20 309,600 D. Gharbi : brut 21 120 D, sans remise ; 21 120 − 422,400 + 100 = 20 797,600 D. Nabli coûte moins.",
+      "explanation": "Ferjani coûterait 20 142 D, mais il livre en 12 jours. Mejri ne livre pas 240 unités. Nabli : 20 520 − 410,400 + 200 = 20 309,600 D. Gharbi : brut 21 120 D, sans remise ; 21 120 − 422,400 + 100 = 20 797,600 D. Nabli coûte moins.",
       "difficulty": 3
     },
     {

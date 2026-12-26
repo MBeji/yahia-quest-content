@@ -60,26 +60,26 @@ Que doit-il surveiller aujourd'hui ?
 La politique d'approvisionnement poursuit **six objectifs**, qui sont aussi six contraintes : **prix/coûts**, **qualité**, **continuité**, **sécurité**, **flexibilité** et **délais**. Ils portent sur les coûts, les délais, la sécurité et la performance de la gestion des flux. Le coût reste un critère essentiel, mais il n'est pas le seul.
 :::
 
-::: figure Les six objectifs partent tous de la politique d'approvisionnement
+::: figure Les six objectifs de l'approvisionnement
 <svg viewBox="0 0 360 240">
 <g fill="none" stroke="#0f6e56" stroke-width="2">
-<path d="M130 100 L112 45"/>
-<path d="M120 120 L112 120"/>
-<path d="M130 140 L112 195"/>
-<path d="M230 100 L248 45"/>
-<path d="M240 120 L248 120"/>
-<path d="M230 140 L248 195"/>
+<path d="M141 100 L112 45"/>
+<path d="M132 120 L112 120"/>
+<path d="M141 140 L112 195"/>
+<path d="M219 100 L248 45"/>
+<path d="M228 120 L248 120"/>
+<path d="M219 140 L248 195"/>
 </g>
 <g fill="#0f6e56">
-<path d="M112 45 L123 52 L115 57 Z"/>
+<path d="M112 45 L121 52 L112 56 Z"/>
 <path d="M112 120 L122 115 L122 125 Z"/>
-<path d="M112 195 L115 183 L123 188 Z"/>
-<path d="M248 45 L245 57 L237 52 Z"/>
+<path d="M112 195 L112 184 L121 188 Z"/>
+<path d="M248 45 L248 56 L239 52 Z"/>
 <path d="M248 120 L238 125 L238 115 Z"/>
-<path d="M248 195 L237 188 L245 183 Z"/>
+<path d="M248 195 L239 188 L248 184 Z"/>
 </g>
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
-<ellipse cx="180" cy="120" rx="60" ry="34"/>
+<ellipse cx="180" cy="120" rx="48" ry="34"/>
 <rect x="12" y="28" width="100" height="34" rx="6"/>
 <rect x="12" y="103" width="100" height="34" rx="6"/>
 <rect x="12" y="178" width="100" height="34" rx="6"/>
@@ -110,7 +110,7 @@ Chaque objectif se poursuit par des actions précises :
 | Flexibilité | choisir des fournisseurs qui s'adaptent vite à l'évolution des besoins, améliorer les relations clients/fournisseurs                                                                                     |
 | Délais      | assurer la régularité des livraisons, chercher à réduire les délais, s'assurer de la fiabilité du fournisseur et du transporteur                                                                         |
 
-Certaines actions se ressemblent, car les objectifs se complètent. Ainsi, la solidité d'un fournisseur protège la sécurité et la continuité.
+Certaines actions se ressemblent, car les objectifs se complètent. Pour les distinguer, regarde le but. La **continuité** vise des relations stables avec les fournisseurs. La **sécurité** vise à éviter les ruptures et à protéger ce qui est stocké. Les **délais** visent une livraison rapide et régulière. La solidité d'un fournisseur sert à la fois la continuité et la sécurité.
 
 ::: exemple Suivre le fournisseur de farine
 La farine était promise le 3 mars et arrive le 7 mars. Sur les 600 sacs reçus, 12 sont abîmés.
@@ -199,6 +199,8 @@ Le choix entre fabriquer, acheter et sous-traiter dépend largement des **coûts
 | Fournisseur unique     | des remises importantes                                    | la dépendance, et des difficultés si ce fournisseur défaille              |
 | Plusieurs fournisseurs | les atouts de chacun, moins de dépendance                  | de petites quantités chez chacun, donc prix et règlement moins favorables |
 
+Une remise de 10 % sur 5 000 D d'achats fait économiser 5 000 × 10 ÷ 100 = 500 D.
+
 À conditions égales, les acheteurs préfèrent les fournisseurs locaux.
 
 ::: exemple Le vrai coût d'une offre étrangère
@@ -232,7 +234,7 @@ Une laiterie achète un ferment très particulier et des cartons ordinaires.
 Faut-il acheter les deux de la même façon ?
 
 ::: definition
-Le **risque d'approvisionnement** est le risque de ne pas être servi comme prévu : rupture, retard, peu de fournisseurs. Le **profit espéré** est le gain que l'entreprise peut tirer d'une meilleure façon d'acheter ce produit. **Globaliser**, c'est regrouper les achats ; **internationaliser**, c'est chercher des fournisseurs à l'étranger.
+Le **risque d'approvisionnement** est le risque de ne pas être servi comme prévu (rupture, retard) ; il est fort quand peu de fournisseurs vendent le produit. Le **profit espéré** est le gain que l'entreprise peut tirer d'une meilleure façon d'acheter ce produit ; il est souvent fort quand le produit pèse lourd dans ses dépenses. **Globaliser**, c'est regrouper les achats ; **internationaliser**, c'est chercher des fournisseurs à l'étranger.
 :::
 
 La matrice croise les deux critères. Attention : sur l'axe du profit, « Fort » est à **gauche**.

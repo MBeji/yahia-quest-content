@@ -33,7 +33,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le chef de la cantine d'une usine remplit un imprimé avec les colonnes Code, Désignation, Quantité, Délai et Observation, puis la mention « Service demandeur ». Il le remet au service achats. Quel est ce document ?",
+      "prompt": "Le chef de la cantine d'une usine écrit : 30 plateaux, pour le 8 mai, à livrer en cuisine. Il remet la feuille à ses collègues chargés des achats. Quel document a-t-il rempli ?",
       "options": [
         {
           "id": "a",
@@ -64,36 +64,33 @@
       "prompt": "Une laiterie note cinq transporteurs de lait sur 5 critères (1 point par critère satisfait). Gafsa : 1, 1, 0, 1, 1. Kef : 1, 0, 1, 0, 1. Béja : 1, 1, 1, 1, 1. Siliana : 0, 1, 1, 1, 0. Jendouba : 1, 1, 1, 0, 1. Elle retient tous ceux qui ont au moins 4 points. Combien en retient-elle ?",
       "answerKey": {
         "value": 3,
-        "unit": "fournisseurs"
+        "unit": "transporteurs"
       },
       "explanation": "Totaux : Gafsa 4, Kef 3, Béja 5, Siliana 3, Jendouba 4. Trois atteignent 4 points : la réponse est 3.",
       "difficulty": 2
     },
     {
-      "type": "ordering",
-      "prompt": "Une clinique de Monastir veut acheter des blouses par appel d'offres. Remets ses actions dans l'ordre.",
+      "prompt": "Une clinique de Monastir veut des blouses. Le 2 mars, elle prépare un dossier avec cahier des charges et quantités. Le 4, elle l'envoie aux 25 ateliers de l'annuaire, sans tri. Le 20, elle note les 25 réponses dans une grille ; 19 viennent d'ateliers trop petits. Quelle étape a-t-elle sautée ?",
       "options": [
         {
           "id": "a",
-          "text": "Envoyer le dossier aux ateliers retenus"
+          "text": "Présélectionner les ateliers"
         },
         {
           "id": "b",
-          "text": "Écarter les ateliers qui remplissent mal les critères de départ"
+          "text": "Préparer le dossier d'appel d'offres"
         },
         {
           "id": "c",
-          "text": "Reporter les réponses reçues dans un tableau noté"
+          "text": "Envoyer le dossier aux ateliers"
         },
         {
           "id": "d",
-          "text": "Rassembler cahier des charges et quantités dans un dossier"
+          "text": "Comparer les offres dans une grille"
         }
       ],
-      "answerKey": {
-        "order": ["b", "d", "a", "c"]
-      },
-      "explanation": "On présélectionne d'abord, puis on prépare le dossier, on l'envoie, et enfin on compare les réponses dans la grille. Sans réponses reçues, il n'y a rien à comparer.",
+      "correctOption": "a",
+      "explanation": "Avant de préparer et d'envoyer le dossier, on présélectionne les fournisseurs sur des critères. La clinique a bien préparé, envoyé et comparé, mais elle a écrit à tout l'annuaire.",
       "difficulty": 2
     },
     {
@@ -106,8 +103,7 @@
         },
         {
           "id": "b",
-          "text": "Départ usine",
-          "misconceptionTag": "gestion.achats.transport-mauvais-payeur"
+          "text": "Départ usine"
         },
         {
           "id": "c",
@@ -132,8 +128,7 @@
         },
         {
           "id": "b",
-          "text": "Le vendeur seul",
-          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+          "text": "Le vendeur seul"
         },
         {
           "id": "c",
@@ -141,7 +136,7 @@
         },
         {
           "id": "d",
-          "text": "Le transporteur seul"
+          "text": "Personne pour l'instant"
         }
       ],
       "correctOption": "a",

@@ -7,6 +7,16 @@
   "displayOrder": 3,
   "questions": [
     {
+      "type": "numeric",
+      "prompt": "Une miroiterie accepte au plus 4 % de vitres défectueuses par lot. Elle reçoit un lot de 1 500 vitres. Combien de vitres défectueuses peut-il contenir au maximum ?",
+      "answerKey": {
+        "value": 60,
+        "unit": "vitres"
+      },
+      "explanation": "Le maximum vaut 4 % de la quantité reçue : 1 500 × 4 ÷ 100 = 60 vitres.",
+      "difficulty": 1
+    },
+    {
       "prompt": "Un stagiaire d'une usine de chaussures associe quatre actions à un objectif. Quelle association est fausse ?",
       "options": [
         {
@@ -21,7 +31,7 @@
         },
         {
           "id": "c",
-          "text": "Fermeture renforcée du dépôt : flexibilité"
+          "text": "Prévision des besoins de l'année : flexibilité"
         },
         {
           "id": "d",
@@ -30,38 +40,38 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Renforcer la sécurité du dépôt sert la sécurité et non la flexibilité, qui consiste à s'adapter à l'évolution des besoins.",
+      "explanation": "Prévoir ses besoins sert la continuité. La flexibilité consiste à s'adapter quand le besoin change.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "Des associés discutent d'un achat de moteurs à l'étranger. Coche toutes les affirmations exactes.",
+      "prompt": "Une société compare deux moteurs (données de l'exercice). Local : 900 D livré, délai de 5 jours, livraisons régulières. Étranger : 780 D affichés, plus 60 D de transport et 50 D de droits de douane, délai de 40 jours, deux retards l'an passé, technologie nouvelle absente du moteur local. Coche toutes les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Cet achat peut réduire le coût des approvisionnements"
+          "text": "Tous frais compris, le moteur étranger coûte moins cher"
         },
         {
           "id": "b",
-          "text": "Il peut donner accès à des innovations techniques"
+          "text": "L'écart de coût réel entre les deux dépasse 100 D"
         },
         {
           "id": "c",
-          "text": "Un prix affiché plus bas garantit un coût final plus bas"
+          "text": "Le moteur étranger donne accès à une innovation"
         },
         {
           "id": "d",
-          "text": "À conditions égales, l'acheteur préfère un vendeur local"
+          "text": "Le vendeur local est le plus sûr pour les livraisons"
         },
         {
           "id": "e",
-          "text": "Ces livraisons sont les plus sûres grâce à la distance"
+          "text": "Les conditions sont égales : l'usage est de choisir le local"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "d"]
+        "correct": ["a", "c", "d"]
       },
-      "explanation": "Acheter à l'étranger peut réduire les coûts et apporter des innovations, mais n'est ni toujours moins cher ni toujours plus sûr. À conditions égales, le local est préféré.",
+      "explanation": "Étranger : 780 + 60 + 50 = 890 D, soit 10 D de moins que le local, et non 120 D. Il apporte une innovation, mais ses livraisons sont moins sûres. Coût, délai et technique diffèrent : les conditions ne sont pas égales.",
       "difficulty": 2
     },
     {
@@ -89,27 +99,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un fabricant de sacs vendait des articles d'entrée de gamme. Il décide de passer au haut de gamme. Quel effet est logique sur ses objectifs d'approvisionnement ?",
+      "prompt": "Deux fabricants de sacs achètent le même cuir. P classe ses objectifs ainsi : qualité, délais, prix. R les classe ainsi : prix, délais, qualité. Quelle explication est la plus logique ?",
       "options": [
         {
           "id": "a",
-          "text": "Le prix d'achat cesse de compter parmi les objectifs"
+          "text": "P vend du haut de gamme, R affronte des rivaux à bas prix"
         },
         {
           "id": "b",
-          "text": "La qualité remonte dans le classement des objectifs"
+          "text": "P vise les petits budgets, R vend des modèles uniques et chers"
         },
         {
           "id": "c",
-          "text": "Les six objectifs deviennent compatibles entre eux"
+          "text": "P et R ont la même image et les mêmes concurrents"
         },
         {
           "id": "d",
-          "text": "Le classement des objectifs passe à ses fournisseurs"
+          "text": "R s'est trompé, car la qualité vient partout en premier"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les objectifs se classent selon les orientations et l'image de l'entreprise : avec le haut de gamme, la qualité prend plus de poids. Le coût reste à surveiller.",
+      "correctOption": "a",
+      "explanation": "Le classement dépend des orientations, de l'image et de la concurrence. Le haut de gamme pousse la qualité ; des rivaux à bas prix poussent les coûts. Aucun classement ne vaut pour tous.",
       "difficulty": 2
     },
     {
@@ -136,16 +146,6 @@
       ],
       "correctOption": "d",
       "explanation": "Le risque passe de fort à faible, le profit reste fort : la case conseille de standardiser, globaliser et mettre en concurrence. La concurrence est l'action nouvelle.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Une miroiterie accepte au plus 2 % de vitres défectueuses par lot. Elle reçoit un lot de 1 500 vitres. Combien de vitres défectueuses peut-il contenir au maximum ?",
-      "answerKey": {
-        "value": 30,
-        "unit": "vitres"
-      },
-      "explanation": "Le maximum vaut 2 % de la quantité reçue : 1 500 × 2 ÷ 100 = 30 vitres.",
       "difficulty": 2
     }
   ]

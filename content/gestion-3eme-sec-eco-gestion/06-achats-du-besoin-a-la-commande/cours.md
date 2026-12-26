@@ -99,6 +99,8 @@ Pour trouver un fournisseur, on peut consulter le **fournisseur habituel**, cons
 
 Le service achats étudie en permanence le marché des fournisseurs : il les recense et analyse leurs capacités. Il s'informe par les pages jaunes, les salons, les représentants de commerce, les catalogues et les dépliants. Il tient son répertoire à jour.
 
+L'acheteur peut garder ses fournisseurs actuels et négocier de meilleures conditions. Pour un marché important, il peut lancer un appel d'offres.
+
 La **grille de présélection** note 1 un critère satisfait et 0 un critère non satisfait. On additionne les points.
 
 | Critère                           | Verrier A | Verrier B | Verrier C | Verrier D |
@@ -218,10 +220,10 @@ Les coefficients sont : prix 9, délai 5, qualité 6.
 
 :::
 
-La grille est un **outil d'aide à la décision** : elle écarte les offres éloignées et prépare la négociation. Si un fournisseur modifie son offre, on refait ses notes et son total. Le choix définitif dépend aussi d'autres critères : rapport qualité/prix des services, relations commerciales, volonté de privilégier les fournisseurs locaux.
+La grille est un **outil d'aide à la décision** : elle écarte les offres éloignées et prépare la négociation. Il existe d'autres techniques : le tableau de comparaison, la notation et l'analyse financière des fournisseurs. Si un fournisseur modifie son offre, on refait ses notes et son total. Le choix définitif dépend aussi d'autres critères : rapport qualité/prix des services, relations commerciales, volonté de privilégier les fournisseurs locaux.
 
 ::: piege Additionner les notes sans les coefficients
-Une offre a les notes 3, 5 et 5 ; une autre 5, 4 et 3. On écrit « 13 contre 12, la première gagne ». Cela tente parce que l'addition est rapide. Avec les coefficients, on trouve 82 contre 83 : la seconde passe devant.
+Une offre a les notes 3, 5 et 5 (prix, délai, qualité) ; une autre 5, 4 et 3. On écrit « 13 contre 12, la première gagne ». Cela tente parce que l'addition est rapide. Avec les coefficients, on trouve 82 contre 83 : la seconde passe devant.
 :::
 
 ::: verifie
@@ -247,7 +249,7 @@ On **écarte** d'abord les offres qui ne respectent pas une exigence. On calcule
 montant brut − remise = net commercial ; net commercial − escompte = net financier ; net financier + port = coût H.T.V.A.
 :::
 
-La **remise** est une réduction sur le prix. L'**escompte** est accordé pour un paiement au comptant : il se calcule sur le net commercial. Le **port** est le prix du transport payé par l'acheteur. Certaines remises ne sont accordées que si le montant brut dépasse un seuil.
+La **remise** est une réduction sur le prix. L'**escompte** est accordé pour un paiement au comptant : il se calcule sur le net commercial. Le **port** est le prix du transport ; on l'ajoute quand il est à la charge de l'acheteur. Certaines remises ne sont accordées que si le montant brut dépasse un seuil.
 
 | Offre  | Prix unitaire | Remise                           | Escompte | Port | Délai    | Garantie |
 | ------ | ------------- | -------------------------------- | -------- | ---- | -------- | -------- |
@@ -263,6 +265,14 @@ Le magasin préfère la meilleure garantie si l'écart de coût ne dépasse pas 
 2. Amal : brut 4 800, au-dessus du seuil ; net commercial 4 320 ; escompte 129,600 ; coût 4 320 − 129,600 + 60 = 4 250,400 D.
 3. Badr : brut 4 480 ; net commercial 4 256 ; escompte 85,120 ; coût 4 210,880 D.
 4. Écart : 39,520 D, moins de 100 D. Amal offre la meilleure garantie : on retient Amal.
+
+:::
+
+::: exemple Retrouver un taux d'escompte
+
+1. Une offre a un net commercial de 5 000 D et un net financier de 4 850 D.
+2. L'escompte vaut 5 000 − 4 850 = 150 D.
+3. Il se calcule sur le net commercial : 150 ÷ 5 000 = 3 %.
 
 :::
 

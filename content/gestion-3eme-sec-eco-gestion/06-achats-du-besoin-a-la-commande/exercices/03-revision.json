@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un fournisseur propose 400 bidons à 48 D l'un, avec une remise de 10 % si le montant brut dépasse 20 000 D. Il accorde 2 % d'escompte pour le paiement au comptant, choisi par l'acheteur. Le port est de 240 D. Quel est le coût H.T.V.A, en D ?",
+      "prompt": "Un fournisseur vend des bidons à 48 D l'un, hors taxe. Il accorde une remise de 10 % si le montant brut dépasse 20 000 D. Combien de bidons faut-il commander au minimum pour obtenir la remise ?",
       "answerKey": {
-        "value": 19056,
-        "unit": "D"
+        "value": 417,
+        "unit": "bidons"
       },
-      "explanation": "Brut : 400 × 48 = 19 200 D, sous le seuil : pas de remise. Escompte : 19 200 × 2 % = 384 D. Coût : 19 200 − 384 + 240 = 19 056, soit 19056 D.",
+      "explanation": "Avec 416 bidons, le brut vaut 416 × 48 = 19 968 D : le seuil n'est pas dépassé. Avec 417 bidons, il vaut 20 016 D. Il en faut au moins 417.",
       "difficulty": 2
     },
     {
@@ -82,66 +82,40 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "La société Atlas a gardé les exemplaires habituels de sa commande de cartons. Associe chaque situation à l'exemplaire qui sert.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Les cartons arrivent et il faut compter ce qui est livré"
-        },
-        {
-          "id": "l2",
-          "text": "La facture arrive et il faut la vérifier"
-        },
-        {
-          "id": "l3",
-          "text": "Le fournisseur affirme n'avoir jamais reçu la commande"
-        },
-        {
-          "id": "r1",
-          "text": "L'exemplaire de la comptabilité"
-        },
-        {
-          "id": "r2",
-          "text": "L'exemplaire retourné signé par le fournisseur"
-        },
-        {
-          "id": "r3",
-          "text": "L'exemplaire du magasin"
-        }
-      ],
-      "answerKey": {
-        "pairs": [
-          ["l1", "r3"],
-          ["l2", "r1"],
-          ["l3", "r2"]
-        ]
-      },
-      "explanation": "Le magasin contrôle la réception, la comptabilité vérifie la facture, et l'exemplaire retourné signé prouve que le fournisseur a bien reçu la commande.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Le contrat d'achat d'une boulangerie prévoit une pénalité de retard. Le four commandé arrive huit jours après la date convenue. Comment cette pénalité s'applique-t-elle ?",
+      "type": "multi",
+      "prompt": "La société Atlas n'établit que trois exemplaires de sa commande de cartons : deux pour le fournisseur, un pour le carnet à souche. Quelles difficultés peut-elle rencontrer ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle s'ajoute au prix du four suivant"
+          "text": "Le magasin ne sait pas combien de cartons attendre"
         },
         {
           "id": "b",
-          "text": "Elle est versée par le client au transporteur du four"
+          "text": "La comptabilité n'a pas de commande à comparer à la facture"
         },
         {
           "id": "c",
-          "text": "Elle est déduite du net à payer sur la facture"
+          "text": "Le fournisseur ne sait pas ce qu'il doit livrer"
         },
         {
           "id": "d",
-          "text": "Elle devient une remise sur l'appel d'offres"
+          "text": "Le service achats ne garde aucune trace de la commande"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La pénalité de retard est calculée puis déduite du net à payer lors de la facturation du fournisseur.",
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Il manque l'exemplaire du magasin, pour contrôler la réception, et celui de la comptabilité, pour vérifier la facture. Le fournisseur a ses deux exemplaires et le service achats a le carnet à souche.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boulangerie commande deux fours. Son contrat prévoit une pénalité fixe de 150 D par livraison en retard (donnée de l'exercice). Le premier four arrive à la date convenue : net à payer 3 200 D. Le second arrive en retard : net à payer 2 900 D avant pénalité. Combien paie-t-elle en tout, en D ?",
+      "answerKey": {
+        "value": 5950,
+        "unit": "D"
+      },
+      "explanation": "La pénalité est déduite du net à payer du four en retard : 2 900 − 150 = 2 750 D. Total : 3 200 + 2 750 = 5 950, soit 5950 D.",
       "difficulty": 2
     }
   ]
