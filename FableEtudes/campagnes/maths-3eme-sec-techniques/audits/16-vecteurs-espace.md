@@ -439,3 +439,7 @@ E, F et G sont trois points. Simplifier EF⃗ − GF⃗ + GE⃗.
 ```
 
 **Contrôles.** V1 et V2 sont dans la copie hors dépôt (`/tmp/claude-0/s/353442659350/scratchpad/audit-16-vecteurs-espace/copie/`), refaite à partir des fichiers en place, appliqués ensemble ; `fix2.py`, dans le dossier parent, les applique. `content:check`, `content:qa:strict` (rien sur ce chapitre), `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) verts ; clé la plus longue 1/30, clés a 8 · b 7 · c 9 · d 6, 0 paire proche. Clés recalculées avec sympy, ainsi que les trois distracteurs de V1. Les deux questions ont été relues face aux exemples, pièges, cas limites et `::: verifie` du cours, et aux 28 autres questions : aucun rejeu, aucune tâche en double.
+
+## Clôture
+
+V1 et V2 reprises de la copie corrigée, libellé reporté au registre, calculs refaits à part ; fichiers identiques à la copie. Verdict : **peut partir**.

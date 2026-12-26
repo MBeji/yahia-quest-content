@@ -7,30 +7,28 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "A, B et C sont trois points et I le milieu de [AB]. Pour tout point M, à quel vecteur MA⃗ + MB⃗ − 2MC⃗ est-il égal ?",
+      "prompt": "ABCD est un tétraèdre et I est le milieu de [AB]. Quel est l'ensemble des points M de l'espace tels que MA⃗ + MB⃗ soit colinéaire à CD⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "2CI⃗"
+          "text": "La parallèle à (CD) passant par I"
         },
         {
           "id": "b",
-          "text": "2IC⃗",
-          "misconceptionTag": "math.vec.chasles-sens-inverse"
+          "text": "La parallèle à (CD) passant par A",
+          "misconceptionTag": "math.vec.chasles-relais-incomplet"
         },
         {
           "id": "c",
-          "text": "CI⃗",
-          "misconceptionTag": "math.alg.distribution-partielle"
+          "text": "La droite (IJ), où J est le milieu de [CD]"
         },
         {
           "id": "d",
-          "text": "2MI⃗",
-          "misconceptionTag": "math.vec.chasles-relais-incomplet"
+          "text": "Le plan passant par I et par (CD)"
         }
       ],
       "correctOption": "a",
-      "explanation": "MA⃗ + MB⃗ = 2MI⃗. Donc MA⃗ + MB⃗ − 2MC⃗ = 2(MI⃗ − MC⃗) = 2CI⃗ : le point M disparaît.",
+      "explanation": "MA⃗ + MB⃗ = 2MI⃗, donc la condition revient à : MI⃗ colinéaire à CD⃗. M est en I, ou bien (MI) est parallèle à (CD) : on obtient la parallèle à (CD) passant par I. Garder MA⃗ seul donnerait celle qui passe par A.",
       "difficulty": 2
     },
     {
