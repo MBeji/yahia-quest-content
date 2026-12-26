@@ -44,7 +44,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Le fabricant de jarres Ezzar facture des jarres à un client : remise de 8 %, TVA 18 %, caisses consignées, avance versée le mois précédent par ce client et déduite, pas d'escompte. Coche tous les comptes qu'Ezzar utilise pour écrire cette facture.",
+      "prompt": "Le grossiste Ezzar facture à un client des jarres achetées pour la revente : remise de 8 %, TVA 18 %, caisses consignées, ni escompte ni avance. Coche tous les comptes qu'Ezzar utilise pour écrire cette facture.",
       "options": [
         {
           "id": "a",
@@ -60,15 +60,15 @@
         },
         {
           "id": "d",
-          "text": "4196 Clients, dettes pour emballages consignés"
+          "text": "4196 Clients, dettes pour emballages et matériel consignés"
         },
         {
           "id": "e",
-          "text": "4191 Clients, avances et acomptes reçus"
+          "text": "709 Rabais, remises et ristournes accordés"
         },
         {
           "id": "f",
-          "text": "4096 Fournisseurs, emballages à rendre"
+          "text": "4096 Fournisseurs, créances pour emballages et matériel à rendre"
         }
       ],
       "answerKey": {
@@ -76,26 +76,25 @@
           "a",
           "b",
           "c",
-          "d",
-          "e"
+          "d"
         ]
       },
-      "explanation": "Vente : 411, 707, 4367. Les caisses consignées vont au 4196 et l'avance reçue est déduite au 4191. Le 4096 est un compte d'acheteur.",
+      "explanation": "Vente : 411, 707, 4367, et 4196 pour les caisses. La remise de la facture ne s'écrit pas : pas de 709. Le 4096 est un compte d'acheteur.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un hôtel a versé à une menuiserie deux avances pour deux commandes différentes : 200 D puis 350 D. La menuiserie livre la première commande et déduit sur sa facture l'avance de 200 D seulement. Après cette facture, quel montant d'avance, en D, reste inscrit à son compte 4191 ?",
+      "prompt": "Un hôtel a versé à une menuiserie 200 D d'avance pour une première commande, puis 350 D et 120 D pour une seconde. La menuiserie livre la première commande et déduit sur sa facture l'avance de 200 D seulement. Après cette facture, quel montant d'avance, en D, reste inscrit à son compte 4191 ?",
       "answerKey": {
-        "value": 350,
+        "value": 470,
         "unit": "D"
       },
-      "explanation": "Le 4191 avait reçu 550 D. La facture le débite de 200 D. Il reste 350 D, l'avance de la seconde commande.",
+      "explanation": "Le 4191 avait reçu 670 D. La facture le débite de 200 D. Il reste 470 D, pour la seconde commande.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Une maison de décoration achète à crédit des rideaux : net commercial 850 D, TVA 18 %, livraison franco domicile. Le fournisseur a payé 70 D hors taxes à un transporteur et ne les facture pas. Quel montant, en D, l'acheteur crédite-t-il au 401 Fournisseurs ?",
+      "prompt": "Une boutique de décoration achète à crédit, pour les revendre, des rideaux : net commercial 850 D, TVA 18 %, livraison franco domicile. Le fournisseur a payé 70 D hors taxes à un transporteur et ne les facture pas. Quel montant, en D, l'acheteur crédite-t-il au 401 Fournisseurs ?",
       "answerKey": {
         "value": 1003,
         "unit": "D"
@@ -104,28 +103,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un fournisseur de peinture découvre qu'il a oublié, sur une facture déjà enregistrée dans les deux journaux, la remise de 5 % promise au client. Que doit-il faire ?",
+      "prompt": "Une droguerie a déjà enregistré une facture d'achat de marchandises. Son fournisseur lui accorde ensuite un rabais de 100 D HT (TVA 18 %) pour un retard, et envoie un avoir. Quelle écriture la droguerie passe-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "Établir une facture d'avoir, écrite en sens inverse"
+          "text": "Débit 401 : 118 ; crédit 609 : 100, 4366 : 18"
         },
         {
           "id": "b",
-          "text": "Raturer au journal le montant déjà porté au 707"
+          "text": "Débit 401 : 118 ; crédit 709 : 100, 4367 : 18",
+          "misconceptionTag": "gestion.ecriture.achat-vente-inverses"
         },
         {
           "id": "c",
-          "text": "Baisser le prix de la prochaine vente, sans écriture"
+          "text": "Débit 609 : 100, 4366 : 18 ; crédit 401 : 118",
+          "misconceptionTag": "gestion.ecriture.avoir-dans-le-sens-de-la-facture"
         },
         {
           "id": "d",
-          "text": "Établir une seconde facture de doit pour la remise",
-          "misconceptionTag": "gestion.ecriture.avoir-dans-le-sens-de-la-facture"
+          "text": "Débit 401 : 100 ; crédit 609 : 100"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une réduction accordée après la facture donne lieu à un avoir, qui diminue la dette du client. On ne rature pas le journal, et une facture de doit augmenterait la dette.",
+      "explanation": "Le rabais arrive après la facture : il va au 609 chez l'acheteur. La TVA déductible baisse de 18 D et la dette de 118 D. Le 709 et le 4367 sont les comptes du vendeur.",
       "difficulty": 2
     }
   ]

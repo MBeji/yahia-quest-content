@@ -41,7 +41,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une facture de tissus porte en en-tête « Société Meriem Textiles » et la mention « Doit : Ben Amor Confection », paiement à 60 jours. Tu tiens le journal de Meriem Textiles. Quel compte débites-tu du net à payer ?",
+      "prompt": "Une facture de tissus porte en en-tête « Meriem Textiles, grossiste en tissus » et la mention « Doit : Mercerie Ben Amor », paiement à 60 jours. Tu tiens le journal de Meriem Textiles. Quel compte débites-tu du net à payer ?",
       "options": [
         {
           "id": "a",
@@ -90,21 +90,21 @@
       ],
       "correctOption": "c",
       "explanation": "Sur une vente, le 65 reçoit l'escompte accordé au client qui paie vite. Une remise de facture ne s'écrit pas, et un escompte obtenu irait au crédit du 75.",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Une papeterie de Bizerte achète à crédit. Facture : marchandises au net commercial 3 200 D (TVA 18 %), port facturé 150 D HT (TVA 10 %), emballages consignés 90 D, sans escompte. Quel montant, en D, débite-t-elle au compte 607 Achats de marchandises ?",
+      "prompt": "Une papeterie de Bizerte achète à crédit : marchandises au net commercial 3 200 D (TVA 18 %), port 150 D HT (TVA 10 %), emballages consignés 90 D, sans escompte. Son apprenti débite le 607 Achats de marchandises de 3 455 D. De combien, en D, ce montant est-il trop élevé ?",
       "answerKey": {
-        "value": 3350,
+        "value": 105,
         "unit": "D"
       },
-      "explanation": "Coût d'achat : net commercial 3 200 + port HT 150 = 3 350 D. La TVA va au 4366 et les emballages au 4096.",
+      "explanation": "Le 607 reçoit 3 200 + 150 = 3 350 D. L'apprenti y a ajouté la TVA du port (15 D, au 4366) et les emballages (90 D, au 4096) : 105 D de trop.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "La limonaderie Carthage a écrit une vente à crédit : 411 Clients débité de 1 920 D et 4367 Etat, TCA collectées crédité de 270 D. La TVA est de 18 % ; il n'y a ni port, ni escompte, ni avance. La facture comporte des emballages consignés. Quel montant, en D, figure au compte 4196 ?",
+      "prompt": "Le grossiste en boissons Carthage a écrit une vente à crédit : 411 Clients débité de 1 920 D et 4367 Etat, TCA collectées crédité de 270 D. La TVA est de 18 % ; il n'y a ni port, ni escompte, ni avance. La facture comporte des emballages consignés. Quel montant, en D, figure au compte 4196 ?",
       "answerKey": {
         "value": 150,
         "unit": "D"
@@ -114,7 +114,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un magasin de meubles a acheté à crédit pour 6 500 D de net commercial (TVA 18 %). Une semaine après la facture, le fournisseur lui accorde un rabais de 4 % sur ce net commercial et envoie un avoir. Le magasin n'a encore rien payé. Après la facture et l'avoir, quelle somme, en D, reste inscrite à son compte 401 pour ce fournisseur ?",
+      "prompt": "Un magasin de meubles a acheté à crédit, pour les revendre, des meubles d'un net commercial de 6 500 D (TVA 18 %). Une semaine après la facture, le fournisseur lui accorde un rabais de 4 % sur ce net commercial et envoie un avoir. Le magasin n'a encore rien payé. Après la facture et l'avoir, quelle somme, en D, reste inscrite à son compte 401 pour ce fournisseur ?",
       "answerKey": {
         "value": 7363.2,
         "unit": "D"

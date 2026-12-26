@@ -28,27 +28,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Facture reçue par la société Jlassi : brut 5 000 D, remise 10 %, escompte 2 %, TVA 18 %, emballages consignés 100 D. Un stagiaire propose cinq lignes d'écriture. Coche toutes les lignes fausses.",
+      "prompt": "Facture reçue par le grossiste Jlassi : brut 7 000 D, remise 10 %, escompte 2 %, TVA 18 %, emballages consignés 100 D. Un stagiaire propose cinq lignes d'écriture. Coche toutes les lignes fausses.",
       "options": [
         {
           "id": "a",
-          "text": "607 Achats de marchandises : débit 4 500"
+          "text": "607 Achats de marchandises : débit 6 300"
         },
         {
           "id": "b",
-          "text": "4366 Etat, TCA déductibles : débit 810"
+          "text": "4366 Etat, TCA déductibles : débit 1 134"
         },
         {
           "id": "c",
-          "text": "4096 Emballages à rendre : crédit 100"
+          "text": "4096 Fournisseurs, créances pour emballages et matériel à rendre : crédit 100"
         },
         {
           "id": "d",
-          "text": "75 Produits financiers : crédit 90"
+          "text": "75 Produits financiers : crédit 126"
         },
         {
           "id": "e",
-          "text": "401 Fournisseurs : crédit 5 303,800"
+          "text": "401 Fournisseurs d'exploitation : crédit 7 385,320"
         }
       ],
       "answerKey": {
@@ -57,7 +57,7 @@
           "c"
         ]
       },
-      "explanation": "La TVA porte sur le net financier : 4 410 × 18 % = 793,800, et non 810. Les emballages à rendre sont une créance de l'acheteur : le 4096 se débite. Les trois autres lignes sont justes.",
+      "explanation": "La TVA porte sur le net financier : 6 174 × 18 % = 1 111,320, et non 1 134. Les emballages à rendre sont une créance de l'acheteur : le 4096 se débite. Les trois autres lignes sont justes.",
       "difficulty": 3
     },
     {
@@ -121,7 +121,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un fournisseur établit un avoir : son client lui renvoie des marchandises pour 400 D hors taxes (TVA 18 %) et des caisses consignées à 60 D. Quelle écriture le fournisseur passe-t-il ?",
+      "prompt": "Un grossiste établit un avoir : son client lui renvoie des marchandises pour 400 D hors taxes (TVA 18 %) et des caisses consignées à 60 D. Quelle écriture le grossiste passe-t-il ?",
       "options": [
         {
           "id": "a",

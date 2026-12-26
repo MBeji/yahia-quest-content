@@ -8,7 +8,7 @@ Les entreprises et les chiffres sont inventés pour s'entraîner. Les montants s
 
 ## 🧾 La facture, pièce de l'écriture
 
-L'hôtel Dar Yasmine commande six tables à la menuiserie Ayadi. Trois papiers circulent : bon de commande, bon de livraison, facture.
+Le magasin de meubles Dar Yasmine commande six tables à un grossiste, pour les revendre. Trois papiers circulent : bon de commande, bon de livraison, facture.
 Lequel fait écrire une ligne au journal ?
 
 ::: definition
@@ -17,12 +17,12 @@ La **facture** est la principale **pièce comptable** de l'achat et de la vente.
 
 La même facture est enregistrée deux fois : par le **client** (c'est un achat) et par le **fournisseur** (c'est une vente).
 
-Le programme retient l'**intermittence de l'inventaire** : le stock n'est pas suivi à chaque mouvement, il est évalué à la fin de la période. L'autre méthode est la **permanence de l'inventaire**, qui fait le décompte des existants. Chez nous, un achat de marchandises s'inscrit donc dans un compte d'achats, le **607**.
+Le programme retient l'**intermittence de l'inventaire** : le stock n'est pas suivi à chaque mouvement, il est évalué à la fin de la période. L'autre méthode est la **permanence de l'inventaire**, qui fait le décompte des existants. Chez nous, un achat de marchandises s'inscrit donc dans un compte d'achats, le **607**. Une **marchandise** est achetée pour être revendue en l'état ; un bien gardé pour l'activité est une immobilisation, pas un 607.
 
-::: exemple Les tables de l'hôtel
-1. Le bon de commande des six tables : aucune écriture, ni à l'hôtel ni à la menuiserie.
+::: exemple Les tables du magasin
+1. Le bon de commande des six tables : aucune écriture, ni au magasin ni chez le grossiste.
 2. Le bon de livraison signé : aucune écriture non plus.
-3. La facture : l'hôtel écrit un achat, la menuiserie écrit une vente.
+3. La facture : le magasin écrit un achat, le grossiste écrit une vente.
 
 :::
 
@@ -39,12 +39,12 @@ Aucune : ce sont des informations. Aucune facture n'a été établie.
 :::
 
 ::: retenir
-On enregistre à partir de la facture, chez le client et chez le fournisseur. Les bons ne s'enregistrent pas.
+On enregistre à partir de la facture, chez le client et chez le fournisseur. Les bons ne s'enregistrent pas. Un versement d'argent, comme une avance, s'enregistre aussi, avec sa propre pièce.
 :::
 
 ## 🛒 L'achat chez le client
 
-L'électroménager Sahli reçoit une facture : brut 2 000 D, remise 10 %, TVA 18 %, paiement à 30 jours.
+Le magasin d'électroménager Sahli reçoit, pour des appareils à revendre, une facture : brut 2 000 D, remise 10 %, TVA 18 %, paiement à 30 jours.
 Que faut-il écrire, et la remise a-t-elle sa ligne ?
 
 ::: definition
@@ -91,8 +91,8 @@ Achat : 607 et 4366 au débit, 401 au crédit. La remise disparaît dans le net 
 
 ## 🏷️ La vente chez le fournisseur
 
-L'atelier de couture Lamis facture des nappes à un restaurant : brut 4 000 D, remise 5 %, TVA 18 %, à crédit.
-Comment l'atelier écrit-il la même opération, vue de son côté ?
+Le grossiste en linge Lamis facture des nappes à un magasin : brut 4 000 D, remise 5 %, TVA 18 %, à crédit.
+Comment le grossiste écrit-il la même opération, vue de son côté ?
 
 ::: definition
 Chez le fournisseur, la vente de marchandises se traduit par trois comptes :
@@ -113,7 +113,7 @@ La TVA **collectée** est celle que le vendeur fait payer à son client. Elle n'
 | La TVA                | 4366 au débit     | 4367 au crédit      |
 | Le net à payer        | 401 au crédit     | 411 au débit        |
 
-::: exemple La vente de l'atelier Lamis
+::: exemple La vente du grossiste Lamis
 1. Net commercial : 4 000 − 200 = 3 800.
 2. TVA collectée : 3 800 × 18 % = 684.
 3. Net à payer : 4 484.
@@ -213,11 +213,11 @@ Escompte : 65 au débit chez le fournisseur, 75 au crédit chez le client. 607 e
 
 ## 🚚 Le port dans l'achat
 
-La quincaillerie Hached reçoit des outils. Le fournisseur ajoute 200 D de transport sur la facture.
+La quincaillerie Hached reçoit des outils à revendre. Le fournisseur ajoute 200 D de transport sur la facture.
 Où inscrire ces 200 D et leur TVA ?
 
 ::: definition
-Le **coût d'achat** comprend le dernier net commercial et les **frais accessoires** hors taxes (port, droits de douane). Le **port** facturé au client s'ajoute donc au **607**. Sa TVA rejoint le **4366**.
+Le **coût d'achat** comprend le dernier net commercial et les **frais accessoires** hors taxes (port, droits de douane). Le **port** facturé au client s'ajoute donc au **607**. Sa TVA rejoint le **4366**. Chez le vendeur, le compte du port facturé n'est pas étudié ici.
 :::
 
 Si l'achat est **franco domicile**, le fournisseur supporte le transport : la facture ne demande rien au client, et le 607 ne change pas. En **port dû** ou **départ usine**, le transport est à la charge du client.
@@ -249,7 +249,7 @@ Port facturé à l'acheteur : HT au 607, TVA au 4366.
 
 ## 📦 Emballages consignés et avances
 
-La limonaderie Essid livre des bouteilles dans des caisses. Elle veut revoir ses caisses, et demande aussi une avance avant de livrer.
+Le grossiste en boissons Essid livre des bouteilles dans des caisses. Elle veut revoir ses caisses, et demande aussi une avance avant de livrer.
 Ces sommes sont-elles des achats et des ventes ?
 
 ::: definition
@@ -292,8 +292,8 @@ Les intitulés sont : **4096** Fournisseurs, créances pour emballages et matér
 
 Le versement de l'avance a sa propre écriture, avant la facture.
 
-::: exemple L'avance d'un café
-Le café Rihab verse un chèque de 400 D d'avance. Il reçoit ensuite la facture : net commercial 2 000 D, TVA 18 %, caisses consignées 150 D.
+::: exemple L'avance d'une épicerie
+L'épicerie Rihab verse un chèque de 400 D d'avance. Il reçoit ensuite la facture : net commercial 2 000 D, TVA 18 %, caisses consignées 150 D.
 
 1. Au versement : 4091 débit 400 ; 532 crédit 400.
 2. À la facture, le reste dû : 2 000 + 360 + 150 − 400 = 2 110.
@@ -332,10 +332,10 @@ Elle se fait pour un retour de marchandises, une réduction accordée après la 
 | Motif de l'avoir              | Chez le client                       | Chez le fournisseur                  |
 | ----------------------------- | ------------------------------------ | ------------------------------------ |
 | Retour de marchandises        | débit 401 ; crédit 607 et 4366       | débit 707 et 4367 ; crédit 411       |
-| Rabais accordé après facture  | débit 401 ; crédit 609 et 4366       | débit 709 et 4367 ; crédit 411       |
+| Rabais (commercial) après doit | débit 401 ; crédit 609 et 4366       | débit 709 et 4367 ; crédit 411       |
 | Retour d'emballages consignés | débit 401 ; crédit 4096              | débit 4196 ; crédit 411              |
 
-Le **609** reçoit les rabais, remises et ristournes obtenus sur achats. Le **709** reçoit ceux que l'entreprise accorde. Ils servent quand la réduction arrive **après** la facture de doit.
+Le **609** reçoit les rabais, remises et ristournes obtenus sur achats. Le **709** reçoit ceux que l'entreprise accorde. Ils servent quand une réduction **commerciale** arrive **après** la facture de doit.
 
 ::: exemple Les verres de Nadhir
 Le magasin rend des verres comptés 400 D au brut, sur une facture avec 10 % de remise et 18 % de TVA.
@@ -370,9 +370,17 @@ Que peut-il encore retrouver ?
 ::: methode
 1. Repère le camp : 607 et 401 signalent un achat ; 707 et 411, une vente.
 2. La TVA seule donne sa base : base = TVA ÷ taux (324 ÷ 0,18 = 1 800).
-3. Un montant TTC donne le hors taxes : on divise par 1,18 si la TVA est de 18 %.
+3. Pars du 401 ou du 411 : retire les emballages consignés et le port avec sa TVA, remets l'avance déduite. Il reste les marchandises TTC : divise par 1,18 si la TVA est de 18 %.
 4. Au 607, retire le port pour retrouver le net commercial.
 5. Vérifie l'égalité : total des débits = total des crédits.
+
+:::
+
+::: exemple Isoler les marchandises
+Un 401 de 1 030 D contient 50 D d'emballages, après déduction d'une avance de 200 D.
+
+1. Marchandises TTC : 1 030 − 50 + 200 = 1 180.
+2. Hors taxes : 1 180 ÷ 1,18 = 1 000.
 
 :::
 

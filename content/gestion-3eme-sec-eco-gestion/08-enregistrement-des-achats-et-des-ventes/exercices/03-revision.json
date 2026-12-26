@@ -8,17 +8,17 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La société Ksouri avait versé une avance de 700 D. Elle reçoit la facture : marchandises au net commercial 2 600 D (TVA 18 %), port 100 D HT (TVA 10 %), sans escompte. Elle écrit cette facture, avec le solde au 401. Quel est le total, en D, de la colonne « crédit » de l'écriture ?",
+      "prompt": "Le commerçant Ksouri avait versé une avance de 700 D à son fournisseur. Il reçoit la facture : marchandises au net commercial 2 600 D (TVA 18 %), port 100 D HT (TVA 10 %), sans escompte. Quel montant, en D, le fournisseur de Ksouri débite-t-il à son compte 411 Clients ?",
       "answerKey": {
-        "value": 3178,
+        "value": 2478,
         "unit": "D"
       },
-      "explanation": "Débits : 607 = 2 700 et 4366 = 478, soit 3 178. Les crédits font le même total : 4091 = 700 et 401 = 2 478.",
+      "explanation": "2 600 + 468 + 100 + 10 = 3 178 D, moins l'avance de 700 D : 2 478 D.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Une cave à huile a consigné à un client 40 caisses à 5 D l'une sur sa facture. Le client en rapporte 30, et la cave établit un avoir. Après cet avoir, quel montant, en D, reste au compte 4196 Clients, dettes pour emballages consignés, pour ce client ?",
+      "prompt": "Une cave à huile a consigné à un client 40 caisses à 5 D l'une sur sa facture. Le client en rapporte 30, et la cave établit un avoir. Après cet avoir, quel montant, en D, reste au compte 4196 Clients, dettes pour emballages et matériel consignés, pour ce client ?",
       "answerKey": {
         "value": 50,
         "unit": "D"
@@ -28,7 +28,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le bazar Nour achète à la société Amira, sans port ni emballages, TVA 18 %. Au journal du bazar : 607 est débité de 2 300 D et 75 est crédité de 46 D. De quel montant, en D, Amira débite-t-elle son compte 411 Clients pour cette facture ?",
+      "prompt": "Le bazar Nour achète au grossiste Amira, sans port ni emballages, TVA 18 %. Au journal du bazar : 607 est débité de 2 300 D et 75 est crédité de 46 D. De quel montant, en D, Amira débite-t-elle son compte 411 Clients pour cette facture ?",
       "answerKey": {
         "value": 2659.72,
         "unit": "D"
@@ -38,7 +38,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Voici cinq opérations de la société Mabrouk. Coche toutes celles dont l'écriture, chez Mabrouk, comporte le compte 4096 Fournisseurs, créances pour emballages à rendre.",
+      "prompt": "Voici cinq opérations du dépôt de boissons Mabrouk, qui achète et revend. Coche toutes celles dont l'écriture, au dépôt Mabrouk, comporte le compte 4096 Fournisseurs, créances pour emballages et matériel à rendre.",
       "options": [
         {
           "id": "a",
@@ -81,7 +81,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une facture d'achat porte : marchandises 900 D, TVA 162 D, caisses consignées 50 D. Un employé écrit : débit 607 : 900, 4366 : 162, 4096 : 50 ; crédit 401 : 1 062. Les totaux ne sont pas égaux. Pourquoi ?",
+      "prompt": "Une facture d'achat porte : marchandises 1 100 D, TVA 198 D, caisses consignées 70 D. Un employé écrit : débit 607 : 1 100, 4366 : 198, 4096 : 70 ; crédit 401 : 1 298. Les totaux ne sont pas égaux. Pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -90,7 +90,7 @@
         },
         {
           "id": "b",
-          "text": "Le 607 devait contenir les 50 D de caisses consignées",
+          "text": "Le 607 devait contenir les 70 D de caisses consignées",
           "misconceptionTag": "gestion.ecriture.consignation-avance-mal-imputee"
         },
         {
@@ -100,11 +100,11 @@
         },
         {
           "id": "d",
-          "text": "Le 401 devait contenir les 50 D de caisses consignées"
+          "text": "Le 401 devait contenir les 70 D de caisses consignées"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le net à payer comprend les caisses : 900 + 162 + 50 = 1 112 D au 401. Les débits font alors le même total.",
+      "explanation": "Le net à payer comprend les caisses : 1 100 + 198 + 70 = 1 368 D au 401. Les débits font alors le même total.",
       "difficulty": 2
     }
   ]
