@@ -1,0 +1,137 @@
+{
+  "title": "Mission ⭐ : Le magasinier débutant",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un magasinier de parapharmacie reçoit un colis de gels et de crèmes. Coche les gestes qui font partie du rangement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compter les tubes livrés et les comparer à la commande"
+        },
+        {
+          "id": "b",
+          "text": "Regarder sur l'ordinateur quelles étagères sont libres"
+        },
+        {
+          "id": "c",
+          "text": "Refuser un carton écrasé en inscrivant la raison du refus"
+        },
+        {
+          "id": "d",
+          "text": "Choisir l'armoire fraîche pour les produits sensibles"
+        },
+        {
+          "id": "e",
+          "text": "Noter sur la fiche : étagère 4, deuxième niveau"
+        },
+        {
+          "id": "f",
+          "text": "Relever chaque semaine l'humidité de la pièce"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "d", "e"]
+      },
+      "explanation": "Le rangement comprend la recherche du lieu adéquat, la note de l'emplacement et le suivi des places libres. Compter et refuser relèvent de la réception. Surveiller l'humidité relève de la conservation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un vendeur de climatiseurs de Gabès fait venir ses appareils d'un fournisseur qui met deux mois à livrer. Il en garde plusieurs en dépôt pour servir ses clients le jour même. Quel service ce stock lui rend-il d'abord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disposer du produit sans attendre la livraison"
+        },
+        {
+          "id": "b",
+          "text": "Acheter à bas prix pour revendre à la hausse"
+        },
+        {
+          "id": "c",
+          "text": "Profiter d'une réduction sur le prix unitaire"
+        },
+        {
+          "id": "d",
+          "text": "Grouper un transport impossible par petites quantités"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le fournisseur met deux mois à livrer : le stock permet de servir tout de suite, sans attendre. L'énoncé ne parle ni de hausse des prix, ni de réduction, ni de contrainte de transport.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 31 décembre, la fiche de stock d'un marchand de vélos affiche 87 vélos. Un bon de sortie de 5 vélos n'y a pas été reporté. L'inventaire compte 32 vélos en vitrine, 28 en réserve et 19 à l'entrepôt. Une fois le bon reporté, combien de vélos manquent encore sans explication ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "vélos"
+      },
+      "explanation": "La fiche corrigée affiche 87 − 5 = 82 vélos. L'inventaire compte 32 + 28 + 19 = 79 vélos. Il manque 82 − 79 = 3 vélos.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fiche de stock d'un article de droguerie commence avec 80 bidons le 1er mai. Mouvements : le 4, sortie de 25 ; le 9, entrée de 10 ; le 12, sortie de 20 ; le 18, sortie de 15 ; le 23, entrée de 40. La commande doit partir dès que le stock atteint 30 bidons ou passe en dessous. Quel jour de mai faut-il la passer ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "(jour de mai)"
+      },
+      "explanation": "Existants : 80 − 25 = 55 le 4 ; 65 le 9 ; 45 le 12 ; 30 le 18. Le seuil de 30 bidons est atteint le 18 mai.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un stagiaire cherche le CUMP de fin de période. Stock initial : 100 kg pour 2 000 D. Achat : 300 kg pour 7 200 D. Sortie : 150 kg. Il écrit 9 200 ÷ 250 = 36,800 D. Quelle erreur a-t-il faite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a oublié la quantité du stock initial"
+        },
+        {
+          "id": "b",
+          "text": "Il a retiré la sortie de la quantité totale"
+        },
+        {
+          "id": "c",
+          "text": "Il a ajouté la sortie à la quantité achetée"
+        },
+        {
+          "id": "d",
+          "text": "Il a oublié la valeur du stock initial"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "250, c'est 100 + 300 − 150. Le CUMP divise par les quantités du stock initial et des achats, sans retirer les sorties : 9 200 ÷ 400 = 23 D. La valeur 9 200 D est juste.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un marchand garde 40 calendriers de l'an passé, intacts, qu'aucun client ne demande plus. Ils occupent une étagère entière et l'argent de leur achat ne revient pas. Quel inconvénient du stock ce cas montre-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les frais engagés pour passer de nouvelles commandes"
+        },
+        {
+          "id": "b",
+          "text": "Les ventes manquées quand le stock ne suffit plus"
+        },
+        {
+          "id": "c",
+          "text": "La présence d'invendus qui gèlent de la trésorerie"
+        },
+        {
+          "id": "d",
+          "text": "La difficulté de conserver des produits périssables"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les calendriers sont intacts mais ne se vendent pas : ce sont des invendus. Ils gèlent l'argent de l'entreprise et encombrent le magasin. Rien ne manque et rien ne s'est abîmé.",
+      "difficulty": 1
+    }
+  ]
+}

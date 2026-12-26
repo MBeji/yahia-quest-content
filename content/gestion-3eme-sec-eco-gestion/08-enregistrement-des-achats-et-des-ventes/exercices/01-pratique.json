@@ -1,0 +1,132 @@
+{
+  "title": "🛠️ Pratique ⭐ : Au bureau du comptable",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une boutique de tapis de Kairouan vend à crédit pour 1 000 D hors taxes, TVA 18 %. Son apprenti propose : débit 411 : 1 180 ; crédit 707 : 1 180. Quelle correction faut-il apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Créditer le 707 de 820 et le 4367 de 180",
+          "misconceptionTag": "gestion.ecriture.tva-mal-imputee"
+        },
+        {
+          "id": "b",
+          "text": "Créditer le 707 de 1 000 et le 4366 de 180",
+          "misconceptionTag": "gestion.ecriture.achat-vente-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Débiter le 411 de 1 000 et créditer le 707 de 1 000"
+        },
+        {
+          "id": "d",
+          "text": "Créditer le 707 de 1 000 et le 4367 de 180"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le 707 reçoit le montant hors taxes, 1 000 D. La TVA collectée, 180 D, va au 4367. Le client doit toujours 1 180 D au 411.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un grossiste de Gafsa émet deux factures de vente à crédit le même jour. La première : brut 800 D, remise 10 %. La seconde : brut 1 240 D, sans réduction. La TVA est de 18 %. Quel est le total, en D, qu'il crédite au compte 707 Ventes de marchandises ?",
+      "answerKey": {
+        "value": 1960,
+        "unit": "D"
+      },
+      "explanation": "Le 707 reçoit les nets commerciaux, sans TVA : 720 + 1 240 = 1 960 D.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Le grossiste Ezzar facture à un client des jarres achetées pour la revente : remise de 8 %, TVA 18 %, caisses consignées, ni escompte ni avance. Coche tous les comptes qu'Ezzar utilise pour écrire cette facture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "411 Clients"
+        },
+        {
+          "id": "b",
+          "text": "707 Ventes de marchandises"
+        },
+        {
+          "id": "c",
+          "text": "4367 Etat, TCA collectées"
+        },
+        {
+          "id": "d",
+          "text": "4196 Clients, dettes pour emballages et matériel consignés"
+        },
+        {
+          "id": "e",
+          "text": "709 Rabais, remises et ristournes accordés"
+        },
+        {
+          "id": "f",
+          "text": "4096 Fournisseurs, créances pour emballages et matériel à rendre"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Vente : 411, 707, 4367, et 4196 pour les caisses. La remise de la facture ne s'écrit pas : pas de 709. Le 4096 est un compte d'acheteur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hôtel a versé à une menuiserie 200 D d'avance pour une première commande, puis 350 D et 120 D pour une seconde. La menuiserie livre la première commande et déduit sur sa facture l'avance de 200 D seulement. Après cette facture, quel montant d'avance, en D, reste inscrit à son compte 4191 ?",
+      "answerKey": {
+        "value": 470,
+        "unit": "D"
+      },
+      "explanation": "Le 4191 avait reçu 670 D. La facture le débite de 200 D. Il reste 470 D, pour la seconde commande.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boutique de décoration achète à crédit, pour les revendre, des rideaux : net commercial 850 D, TVA 18 %, livraison franco domicile. Le fournisseur a payé 70 D hors taxes à un transporteur et ne les facture pas. Quel montant, en D, l'acheteur crédite-t-il au 401 Fournisseurs ?",
+      "answerKey": {
+        "value": 1003,
+        "unit": "D"
+      },
+      "explanation": "Franco domicile : le fournisseur supporte le transport. Net à payer : 850 + 153 = 1 003 D.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une droguerie a déjà enregistré une facture d'achat de marchandises. Son fournisseur lui accorde ensuite un rabais de 100 D HT (TVA 18 %) pour un retard, et envoie un avoir. Quelle écriture la droguerie passe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Débit 401 : 118 ; crédit 609 : 100, 4366 : 18"
+        },
+        {
+          "id": "b",
+          "text": "Débit 401 : 118 ; crédit 709 : 100, 4367 : 18",
+          "misconceptionTag": "gestion.ecriture.achat-vente-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Débit 609 : 100, 4366 : 18 ; crédit 401 : 118",
+          "misconceptionTag": "gestion.ecriture.avoir-dans-le-sens-de-la-facture"
+        },
+        {
+          "id": "d",
+          "text": "Débit 401 : 100 ; crédit 609 : 100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rabais arrive après la facture : il va au 609 chez l'acheteur. La TVA déductible baisse de 18 D et la dette de 118 D. Le 709 et le 4367 sont les comptes du vendeur.",
+      "difficulty": 2
+    }
+  ]
+}

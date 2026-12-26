@@ -65,3 +65,11 @@ Réponse finale courte : notions, nombre de questions, taux de clé la plus long
 - Chaque piège de `coursePitfalls` est exécuté par au moins un distracteur étiqueté.
 - Une clé ne doit pas se trouver en testant un cas simple (n = 0) ni en écartant des options que l'énoncé interdit.
 - Une règle s'énonce avec sa condition, dans le cours et dans le résumé.
+
+## Constats des audits 10 et 11
+
+- **Vecteurs dans une figure** : jamais le caractère U+20D7 (i⃗) dans un `<text>` de SVG, il peut s'afficher « i□ ». Lettre seule dans `<text>`, flèche tracée : pour une lettre centrée en (x ; y), `<path d="M(x−6) (y−14) H(x+5) M(x+2) (y−17) L(x+6) (y−14) L(x+2) (y−11)" fill="none" stroke="…" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>` (coordonnées calculées). Dans le texte du cours, i⃗ reste permis.
+- **La figure trace les valeurs du texte** : si le texte dit π/3, l'angle dessiné fait 60°.
+- **Une option juste sous une autre convention** est une deuxième réponse juste : l'énoncé fixe la convention.
+- Une notion testée a un exemple calculé au cours.
+- Clés réparties dès l'écriture sur a, b, c, d.

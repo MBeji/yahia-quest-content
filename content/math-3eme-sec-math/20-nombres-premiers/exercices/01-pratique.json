@@ -1,0 +1,196 @@
+{
+  "title": "⭐ Exercice : Reconnaître les nombres premiers",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien y a-t-il de nombres premiers compris entre 60 et 80 ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "On écarte les pairs, puis les multiples de 3, 5 et 7 (81 > 80 suffit à s'arrêter là). Il reste 61, 67, 71, 73 et 79 : cinq nombres premiers.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque entier à son plus petit diviseur premier.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "119"
+        },
+        {
+          "id": "l2",
+          "text": "187"
+        },
+        {
+          "id": "l3",
+          "text": "221"
+        },
+        {
+          "id": "l4",
+          "text": "237"
+        },
+        {
+          "id": "r1",
+          "text": "7"
+        },
+        {
+          "id": "r2",
+          "text": "11"
+        },
+        {
+          "id": "r3",
+          "text": "13"
+        },
+        {
+          "id": "r4",
+          "text": "3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "119 = 7 × 17 ; 187 = 11 × 17 ; 221 = 13 × 17 ; 237 = 3 × 79.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un seul de ces quatre entiers est premier. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "209",
+          "misconceptionTag": "math.arith.primalite-test-arrete-trop-tot"
+        },
+        {
+          "id": "b",
+          "text": "253",
+          "misconceptionTag": "math.arith.primalite-test-arrete-trop-tot"
+        },
+        {
+          "id": "c",
+          "text": "247",
+          "misconceptionTag": "math.arith.primalite-test-arrete-trop-tot"
+        },
+        {
+          "id": "d",
+          "text": "223"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "209 = 11 × 19, 253 = 11 × 23 et 247 = 13 × 19. Pour 223, on a 15² = 225 : aucun des premiers 2, 3, 5, 7, 11, 13 ne le divise.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la décomposition canonique de 12³ × 15² en facteurs premiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4³ × 3⁵ × 5²",
+          "misconceptionTag": "math.arith.decomposition-facteur-non-premier"
+        },
+        {
+          "id": "b",
+          "text": "2⁶ × 3⁵ × 5²"
+        },
+        {
+          "id": "c",
+          "text": "2⁶ × 3³ × 15²",
+          "misconceptionTag": "math.arith.decomposition-facteur-non-premier"
+        },
+        {
+          "id": "d",
+          "text": "2⁵ × 3⁶ × 5²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "12 = 2² × 3 et 15 = 3 × 5. Donc 12³ × 15² = 2⁶ × 3³ × 3² × 5² = 2⁶ × 3⁵ × 5². Les bases 4 et 15 ne sont pas premières.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien l'entier naturel 7⁶ a-t-il de diviseurs dans ℕ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.arith.nombre-diviseurs-exposants-non-augmentes"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme 7 est premier, les diviseurs de 7⁶ sont 7⁰, 7¹, …, 7⁶ : il y en a 6 + 1 = 7.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On pose n = 2³ × 5² × 11. Parmi ces entiers, lesquels divisent n ? Coche-les tous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "55"
+        },
+        {
+          "id": "d",
+          "text": "125"
+        },
+        {
+          "id": "e",
+          "text": "100"
+        },
+        {
+          "id": "f",
+          "text": "121"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Un diviseur de n n'utilise que 2, 5 et 11, avec des exposants au plus 3, 2 et 1. C'est le cas de 40 = 2³ × 5, de 55 = 5 × 11 et de 100 = 2² × 5². En revanche 16 = 2⁴, 125 = 5³ et 121 = 11² dépassent.",
+      "difficulty": 1
+    }
+  ]
+}
