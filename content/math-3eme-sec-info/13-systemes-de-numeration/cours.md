@@ -54,7 +54,7 @@ Comment écrire ce nombre avec ces huit chiffres seulement ?
 En base a, on utilise a **chiffres** : 0, 1, …, a − 1. Si x = xₙaⁿ + … + x₁a + x₀, on écrit x = (xₙ…x₁x₀)ᵃ : c'est son **écriture dans le système de numération de base a**.
 :::
 
-Le compteur affiche donc les trois coefficients de 453 : (705)ʰᵘⁱᵗ, qu'on lit « sept, zéro, cinq en base huit ».
+Le compteur affiche donc les trois coefficients de 453 : (705)ʰᵘⁱᵗ, qu'on lit « sept, zéro, cinq en base huit ». Le petit mot en haut est le nom de la base, pas une puissance : (10)ᵃ se lit « un, zéro en base a », et non « 10 puissance a ». À la main, on trace aussi une barre au-dessus des chiffres.
 
 | base a | système     | chiffres                     |
 | ------ | ----------- | ---------------------------- |
@@ -177,11 +177,11 @@ Pour un caractère `c`, `ord(c)` donne son **code ASCII** : avec q := ord('A'), 
 :::
 
 ::: verifie
-Écris 300 en base seize.
+Écris 428 en base seize.
 
 ---
 
-300 = 16 × 18 + 12, et 12 s'écrit C. Puis 18 = 16 × 1 + 2, et 1 < 16. En remontant : 300 = (12C)ˢᵉⁱᶻᵉ.
+428 = 16 × 26 + 12, et 12 s'écrit C. Puis 26 = 16 × 1 + 10, et 10 s'écrit A ; enfin 1 < 16. En remontant : 428 = (1AC)ˢᵉⁱᶻᵉ.
 :::
 
 ::: retenir
@@ -284,7 +284,7 @@ Pour obtenir (235)ʰᵘⁱᵗ × (6)ʰᵘⁱᵗ, on voudrait éviter deux conver
 Peut-on poser cette multiplication directement en base huit ?
 
 ::: propriete
-La multiplication en base a suit les règles de la base dix. Pour chaque produit, on écrit le reste de sa division par a et on retient le quotient. Chaque ligne suivante est décalée d'un rang vers la gauche.
+La multiplication en base a suit les règles de la base dix. À chaque produit, on ajoute la retenue précédente ; on divise le total par a, on écrit le reste et on retient le quotient. Chaque ligne suivante est décalée d'un rang vers la gauche.
 :::
 
 La table de multiplication de la base sert d'aide : on ne l'apprend pas par cœur. En base huit, 6 × 5 = (36)ʰᵘⁱᵗ car 30 = 3 × 8 + 6.

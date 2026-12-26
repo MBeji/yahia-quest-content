@@ -89,28 +89,12 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quelle est l'écriture en base huit de (1101011)ᵈᵉᵘˣ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "651",
-          "misconceptionTag": "math.base.groupement-par-la-gauche"
-        },
-        {
-          "id": "b",
-          "text": "351"
-        },
-        {
-          "id": "c",
-          "text": "153"
-        },
-        {
-          "id": "d",
-          "text": "6B"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "On groupe par trois depuis la droite : 1 · 101 · 011, soit 1, 5 et 3 : (153)ʰᵘⁱᵗ. 651 vient de blocs formés depuis la gauche (110 · 101 · 1) ; 351 range les trois blocs à l'envers ; 6B est le résultat des blocs de quatre, donc l'écriture hexadécimale.",
+      "type": "numeric",
+      "prompt": "Sans passer par la base dix, trouver combien de chiffres compte l'écriture en base deux de (2035)ʰᵘⁱᵗ.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "On éclate chaque chiffre en bloc de trois : 2 donne 010, 0 donne 000, 3 donne 011 et 5 donne 101. Le zéro de tête s'efface : (10000011101)ᵈᵉᵘˣ, soit 2 + 3 × 3 = 11 chiffres. Compter 12 garde le zéro de tête ; les zéros intérieurs, eux, restent.",
       "difficulty": 1
     },
     {

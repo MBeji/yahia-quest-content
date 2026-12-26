@@ -38,30 +38,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "On veut écrire 200 en base huit. Quelle somme de puissances de 8 doit-on former pour cela ?",
+      "prompt": "Quel est le développement de 346 suivant les puissances de 8 ?",
       "options": [
         {
           "id": "a",
-          "text": "2×8² + 8×8 + 8",
+          "text": "4×8² + 11×8 + 2",
           "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
         },
         {
           "id": "b",
-          "text": "3×8² + 1×8 + 0"
+          "text": "5×8² + 3×8 + 2"
         },
         {
           "id": "c",
-          "text": "3×8³ + 1×8² + 0×8",
+          "text": "5×8³ + 3×8² + 2×8",
           "misconceptionTag": "math.base.puissance-decalee"
         },
         {
           "id": "d",
-          "text": "0×8² + 1×8 + 3",
+          "text": "2×8² + 3×8 + 5",
           "misconceptionTag": "math.base.restes-lus-a-l-envers"
         }
       ],
       "correctOption": "b",
-      "explanation": "200 = 8×25 + 0, puis 25 = 8×3 + 1, et 3 < 8 : 200 = 3×8² + 1×8 + 0. La somme 2×8² + 8×8 + 8 vaut bien 200, mais ses coefficients 8 ne sont pas strictement plus petits que 8. 3×8³ + … décale les puissances et 0×8² + 1×8 + 3 range les restes à l'envers.",
+      "explanation": "346 = 8×43 + 2, puis 43 = 8×5 + 3, et 5 < 8 : 346 = 5×8² + 3×8 + 2. La somme 4×8² + 11×8 + 2 vaut bien 346, mais son coefficient 11 n'est pas strictement plus petit que 8. 5×8³ + … décale les puissances et 2×8² + 3×8 + 5 range les restes dans l'ordre du calcul.",
       "difficulty": 1
     },
     {
@@ -74,28 +74,12 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quelle est l'écriture en base seize de (2535)ʰᵘⁱᵗ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "AB5",
-          "misconceptionTag": "math.base.groupement-par-la-gauche"
-        },
-        {
-          "id": "b",
-          "text": "D55"
-        },
-        {
-          "id": "c",
-          "text": "55D"
-        },
-        {
-          "id": "d",
-          "text": "5D5"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "On éclate chaque chiffre sur trois bits : 010 101 011 101. Par blocs de quatre depuis la droite : 101 · 0101 · 1101, soit 5, 5 et D : (55D)ˢᵉⁱᶻᵉ. AB5 groupe 10101011101 depuis la gauche ; D55 range les blocs à l'envers ; 5D5 intervertit les deux derniers blocs.",
+      "type": "numeric",
+      "prompt": "Un chiffre est effacé dans l'égalité suivante.\n(1□3)ʰᵘⁱᵗ = (73)ˢᵉⁱᶻᵉ\nQuel chiffre faut-il écrire à la place de □ ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "On éclate (73)ˢᵉⁱᶻᵉ en blocs de quatre : 0111 0011, soit 1110011. Par blocs de trois depuis la droite : 1 · 110 · 011, c'est-à-dire 1, 6 et 3. Le chiffre effacé est 6. Contrôle : 64 + 48 + 3 = 115 = 7 × 16 + 3.",
       "difficulty": 2
     },
     {
