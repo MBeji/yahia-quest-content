@@ -1,0 +1,113 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Stock ou commande",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un client veut sa porte sur mesure 21 jours au plus après sa commande. L'atelier mettra 6 jours à la fabriquer et 2 jours à la livrer. Avant elle, il doit terminer d'autres commandes, de 3 jours chacune. Combien de ces commandes, au maximum, peuvent passer avant la porte ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "commandes"
+      },
+      "explanation": "Attente possible : 21 − 6 − 2 = 13 jours. 13 ÷ 3 = 4,3 : quatre commandes prennent 12 jours, une cinquième ferait dépasser la date. Réponse : 4 commandes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre ateliers ont chacun 2 000 articles en stock au départ. Voici leurs quatre mois suivants. Lequel a un flux de production régulier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jouets : 100, 900, 50 puis 1 200 fabriqués ; 500 vendus chaque mois"
+        },
+        {
+          "id": "b",
+          "text": "Fanions : 0, 0, 2 000 puis 0 fabriqués ; 300 vendus chaque mois"
+        },
+        {
+          "id": "c",
+          "text": "Craies : 500 fabriquées par mois ; 100, 900, 50 puis 1 200 vendues"
+        },
+        {
+          "id": "d",
+          "text": "Masques : 800, 200, 0 puis 600 fabriqués ; 400 vendus chaque mois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le flux de production est ce qui sort des ateliers. Les craies sortent au rythme de 500 par mois ; le stock absorbe les ventes irrégulières. Les trois autres ont des ventes régulières, mais une fabrication irrégulière.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fabricant Aziz garde 200 lampes invendues, qui lui ont coûté 9 D l'une et se vendent 20 D. Le fabricant Badis en garde 90, coûtant 25 D l'une et vendues 30 D. Qui a le plus d'argent immobilisé dans ces lampes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Badis, avec 450 D de plus qu'Aziz"
+        },
+        {
+          "id": "b",
+          "text": "Aziz, avec 1 300 D de plus que Badis"
+        },
+        {
+          "id": "c",
+          "text": "Aziz, car il garde 110 lampes de plus"
+        },
+        {
+          "id": "d",
+          "text": "Badis, avec 900 D de plus qu'Aziz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'argent immobilisé se compte au coût de production. Aziz : 200 × 9 = 1 800 D. Badis : 90 × 25 = 2 250 D, soit 450 D de plus. Ni le prix de vente ni le seul nombre de lampes ne conviennent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier dispose de 5 400 D pour fabriquer des bavoirs. Un bavoir brodé au prénom coûte 45 D, un bavoir standard 36 D. Avec ce budget entier, combien de bavoirs de plus obtient-il en standard qu'en brodé ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "bavoirs"
+      },
+      "explanation": "Standard : 5 400 ÷ 36 = 150. Brodés : 5 400 ÷ 45 = 120. Écart : 150 − 120 = 30 bavoirs. C'est l'avantage de coût de l'article standard.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fabrique produit des ventilateurs sur stock. Fin juin, l'argent immobilisé dans ses ventilateurs finis dépasse ce qu'elle avait prévu. Quel fait peut l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a relevé le prix de vente de 5 D, sans effet sur les ventes"
+        },
+        {
+          "id": "b",
+          "text": "Elle a acheté d'avance des moteurs pour les prochains lots",
+          "misconceptionTag": "gestion.production.stock-de-matieres-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Elle a servi une commande imprévue avec des ventilateurs finis"
+        },
+        {
+          "id": "d",
+          "text": "Elle a vendu moins que prévu, sans ralentir la fabrication"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Fabriquer autant et vendre moins laisse plus de ventilateurs finis en magasin. L'argent immobilisé se compte au coût, pas au prix de vente. Les moteurs sont des matières, et une commande servie fait baisser le stock.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique de balais produit sur stock. Pour juillet, elle prévoyait de vendre 1 200 balais et de finir le mois avec 150 en stock. Elle a fabriqué exactement la quantité prévue, aucun balai n'est perdu, et il en reste 420 le 31 juillet. Combien en a-t-elle vendu en juillet ?",
+      "answerKey": {
+        "value": 930,
+        "unit": "balais"
+      },
+      "explanation": "La fabrication a suivi le programme : le stock en trop vient des ventes manquées. 420 − 150 = 270 balais de moins que prévu, donc 1 200 − 270 = 930 vendus.",
+      "difficulty": 2
+    }
+  ]
+}
