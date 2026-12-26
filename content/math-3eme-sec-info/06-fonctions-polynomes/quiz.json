@@ -1,0 +1,129 @@
+{
+  "title": "⭐ Compréhension : Fonctions polynômes",
+  "questions": [
+    {
+      "prompt": "La parabole d'équation y = x² est transformée par la translation de vecteur 3 i⃗ − 4 j⃗. Quelle est l'équation de la courbe obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (x + 3)² − 4",
+          "misconceptionTag": "math.ana.translation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "y = (x − 3)² − 4"
+        },
+        {
+          "id": "c",
+          "text": "y = (x − 3)² + 4"
+        },
+        {
+          "id": "d",
+          "text": "y = (x + 3)² + 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sommet (0 ; 0) va en (3 ; −4). La courbe est donc y = (x − 3)² − 4 : on retranche 3 à x et on ajoute −4 à l'ordonnée. Écrire x + 3 déplace le sommet vers la gauche, et + 4 le fait monter au lieu de descendre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est deux fois dérivable sur IR, et f″ s'annule en 2 en restant positive de part et d'autre. Que peut-on dire du point de la courbe d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce n'est pas un point d'inflexion de la courbe"
+        },
+        {
+          "id": "b",
+          "text": "C'est un maximum local, car f″ est positive"
+        },
+        {
+          "id": "c",
+          "text": "C'est un point d'inflexion, car f″(2) est nul",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "d",
+          "text": "C'est un centre de symétrie de toute la courbe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "D'après le théorème, il y a inflexion en x₀ si et seulement si f″ s'annule en changeant de signe. Ici le signe ne change pas. L'annulation seule ne suffit pas ; le signe de f″ ne désigne pas un maximum, et rien ne donne une symétrie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une équation ax³ + bx² + cx + d = 0, avec a ≠ 0, vérifie a − b + c − d = 0. Quel réel en est sûrement une solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "−d"
+        },
+        {
+          "id": "d",
+          "text": "−1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En x = −1, l'expression vaut −a + b − c + d = −(a − b + c − d) = 0 : −1 est solution. Le réel 1 convient quand a + b + c + d = 0, et 0 quand d = 0 ; −d n'est que l'opposé d'un coefficient, pas une solution à coup sûr.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En posant X = x², une équation bicarrée conduit aux deux valeurs X = 9 et X = −2. Quelles sont les solutions de l'équation bicarrée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 et −2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "−3 et 3"
+        },
+        {
+          "id": "c",
+          "text": "−3, 3 et −2"
+        },
+        {
+          "id": "d",
+          "text": "−3, 3, −√2 et √2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² = 9 donne x = −3 ou x = 3 ; x² = −2 n'a aucune solution réelle. « 9 et −2 » sont les valeurs de X, et √2 viendrait de x² = 2, où le signe a été perdu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle expression a la fonction suivante sur ]−∞ ; 5] ?\nf(x) = |x − 5| + 2x",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x − 5",
+          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
+        },
+        {
+          "id": "b",
+          "text": "x − 5"
+        },
+        {
+          "id": "c",
+          "text": "x + 5"
+        },
+        {
+          "id": "d",
+          "text": "3x + 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≤ 5, x − 5 est négatif ou nul, donc |x − 5| = 5 − x et f(x) = x + 5. 3x − 5 est l'expression sur [5 ; +∞[ ; les deux autres mélangent les signes.",
+      "difficulty": 2
+    }
+  ]
+}

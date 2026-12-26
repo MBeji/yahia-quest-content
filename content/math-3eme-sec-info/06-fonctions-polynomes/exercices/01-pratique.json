@@ -1,0 +1,170 @@
+{
+  "title": "⭐ Facile : Droites, paraboles et zéros",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une imprimerie facture 0,12 d la page pour les 200 premières pages d'une commande, puis 0,08 d pour chaque page au-delà. Combien coûte, en dinars, une commande de 350 pages ?",
+      "answerKey": {
+        "value": 36
+      },
+      "explanation": "Les 200 premières pages coûtent 200 × 0,12 = 24 d. Les 150 suivantes coûtent 150 × 0,08 = 12 d. Total : 36 d. La fonction du prix est affine par intervalles : le tarif réduit ne porte que sur les pages au-delà de 200.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le sommet de la parabole d'équation suivante ?\ny = −2x² + 12x − 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−3 ; −65)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; −11)"
+        },
+        {
+          "id": "c",
+          "text": "(6 ; −11)"
+        },
+        {
+          "id": "d",
+          "text": "(3 ; 7)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'abscisse du sommet est −b/(2a) = −12/(−4) = 3, et y = −18 + 36 − 11 = 7. (−3 ; −65) a le signe de l'abscisse faux ; (3 ; −11) garde le terme constant comme ordonnée ; (6 ; −11) prend −b/a.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "(C) est la courbe d'une fonction f. Associe chaque fonction à la façon d'obtenir sa courbe à partir de (C).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ −f(x)"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ f(x) + 3"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ |f(x)|"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ f(x) − 3"
+        },
+        {
+          "id": "r1",
+          "text": "On monte la courbe de 3 unités"
+        },
+        {
+          "id": "r2",
+          "text": "On replie ce qui est sous (O, i⃗)"
+        },
+        {
+          "id": "r3",
+          "text": "On descend la courbe de 3 unités"
+        },
+        {
+          "id": "r4",
+          "text": "Symétrie par rapport à (O, i⃗)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "−f(x) change le signe de toutes les ordonnées : symétrie d'axe (O, i⃗). |f(x)| ne change que les ordonnées négatives. f(x) + 3 et f(x) − 3 sont des translations de vecteurs 3 j⃗ et −3 j⃗.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe d'une fonction f est tracée ci-dessous.\n<svg viewBox=\"0 0 300 240\"><title>Courbe d’une fonction polynôme du troisième degré</title><line x1=\"16\" y1=\"163.6\" x2=\"284\" y2=\"163.6\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"95.4\" y1=\"224\" x2=\"95.4\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"284,163.6 277,160.1 277,167.1\" fill=\"#0f172a\"/><polygon points=\"95.4,16 91.9,23 98.9,23\" fill=\"#0f172a\"/><line x1=\"145\" y1=\"160.6\" x2=\"145\" y2=\"166.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"145\" y=\"177.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"194.7\" y1=\"160.6\" x2=\"194.7\" y2=\"166.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"194.7\" y=\"177.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"244.3\" y1=\"160.6\" x2=\"244.3\" y2=\"166.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"244.3\" y=\"177.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"92.4\" y1=\"197.2\" x2=\"98.4\" y2=\"197.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"89.4\" y=\"201.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"92.4\" y1=\"130.1\" x2=\"98.4\" y2=\"130.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"89.4\" y=\"134.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"92.4\" y1=\"96.5\" x2=\"98.4\" y2=\"96.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"89.4\" y=\"100.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"92.4\" y1=\"29.4\" x2=\"98.4\" y2=\"29.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"89.4\" y=\"33.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"280\" y=\"156.6\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"103.4\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><polyline points=\"44.8,203.3 46.2,194.9 47.5,186.8 48.9,179 50.3,171.5 51.6,164.3 53,157.4 54.4,150.7 55.7,144.4 57.1,138.3 58.5,132.5 59.9,127 61.2,121.7 62.6,116.7 64,111.9 65.3,107.4 66.7,103.1 68.1,99.1 69.4,95.3 70.8,91.8 72.2,88.5 73.6,85.4 74.9,82.5 76.3,79.8 77.7,77.4 79,75.1 80.4,73.1 81.8,71.3 83.1,69.6 84.5,68.2 85.9,66.9 87.2,65.8 88.6,64.9 90,64.2 91.4,63.7 92.7,63.3 94.1,63 95.5,63 96.8,63.1 98.2,63.3 99.6,63.7 100.9,64.2 102.3,64.8 103.7,65.6 105.1,66.5 106.4,67.6 107.8,68.7 109.2,70 110.5,71.4 111.9,72.9 113.3,74.4 114.6,76.1 116,77.9 117.4,79.8 118.8,81.7 120.1,83.8 121.5,85.9 122.9,88.1 124.2,90.3 125.6,92.7 127,95 128.3,97.5 129.7,100 131.1,102.5 132.5,105.1 133.8,107.7 135.2,110.4 136.6,113 137.9,115.8 139.3,118.5 140.7,121.2 142,124 143.4,126.8 144.8,129.5 146.1,132.3 147.5,135.1 148.9,137.9 150.3,140.6 151.6,143.4 153,146.1 154.4,148.8 155.7,151.4 157.1,154.1 158.5,156.7 159.8,159.2 161.2,161.7 162.6,164.2 164,166.6 165.3,168.9 166.7,171.2 168.1,173.4 169.4,175.6 170.8,177.6 172.2,179.6 173.5,181.5 174.9,183.3 176.3,185.1 177.7,186.7 179,188.2 180.4,189.6 181.8,190.9 183.1,192.1 184.5,193.2 185.9,194.2 187.2,195 188.6,195.7 190,196.3 191.4,196.7 192.7,197 194.1,197.1 195.5,197.1 196.8,197 198.2,196.6 199.6,196.1 200.9,195.5 202.3,194.7 203.7,193.6 205,192.4 206.4,191.1 207.8,189.5 209.2,187.7 210.5,185.8 211.9,183.6 213.3,181.3 214.6,178.7 216,175.9 217.4,172.9 218.7,169.6 220.1,166.2 221.5,162.5 222.9,158.5 224.2,154.4 225.6,150 227,145.3 228.3,140.4 229.7,135.2 231.1,129.8 232.4,124 233.8,118.1 235.2,111.8 236.6,105.3 237.9,98.5 239.3,91.4 240.7,84 242,76.3 243.4,68.3 244.8,60.1 246.1,51.5 247.5,42.5 248.9,33.3 250.3,23.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>\nCombien l'équation f(x) = −1 a-t-elle de solutions sur l'intervalle représenté ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "La droite y = −1 touche la courbe au minimum local (x = 2) et la coupe une fois à gauche, entre −1 et 0 : deux solutions. Toucher la courbe sans la traverser compte comme une solution.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On vérifie que −2 est solution de l'équation suivante. Quelles sont les deux autres ?\nx³ + 5x² + 2x − 8 = 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4 et 1"
+        },
+        {
+          "id": "b",
+          "text": "−1 et −4"
+        },
+        {
+          "id": "c",
+          "text": "−1 et 4"
+        },
+        {
+          "id": "d",
+          "text": "4 et 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "x³ + 5x² + 2x − 8 = (x + 2)(x² + 3x − 4), et x² + 3x − 4 = 0 donne −4 ou 1. −1 et 4 ont des signes opposés aux bons ; dans les deux autres couples, un seul signe est faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de la fonction suivante a un unique point d'inflexion. Quelle est son abscisse ?\nf(x) = 2x³ − 12x² + 5x + 1",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "f′(x) = 6x² − 24x + 5, puis f″(x) = 12x − 24. f″ s'annule en 2 en changeant de signe : l'abscisse du point d'inflexion est 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions de l'équation suivante ?\nx⁴ − 3x² − 10 = 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−2 ; 5}",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "{−√5 ; −√2 ; √2 ; √5}"
+        },
+        {
+          "id": "c",
+          "text": "{−√2 ; √2}"
+        },
+        {
+          "id": "d",
+          "text": "{−√5 ; √5}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec X = x² : X² − 3X − 10 = 0 donne X = 5 ou X = −2. Seul x² = 5 a des solutions : −√5 et √5. {−2 ; 5} donne les valeurs de X ; ajouter ±√2 oublie que x² = −2 est impossible.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : L'architecte des courbes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "P est la parabole d'équation y = x² dans un repère orthonormé, A est le point (0 ; 2) et M un point de P. Quelle est la plus petite valeur de la distance AM ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7/4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "√6/2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "√7/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AM² = x² + (x² − 2)² = x⁴ − 3x² + 4. Avec X = x², X² − 3X + 4 est minimal pour X = 3/2 et vaut 7/4. La distance minimale est √7/2. 7/4 est AM², √6/2 est l'abscisse de M, et 2 est la distance pour x = 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin accorde une remise de 10 % sur le montant d'un achat d'au plus 60 d, et de 20 % sur tout le montant s'il dépasse 60 d. Certains achats de plus de 60 d coûtent moins cher, remise faite, qu'un achat de 60 d. En dessous de quel montant avant remise, en dinars, est-ce le cas ?",
+      "answerKey": {
+        "value": 67.5
+      },
+      "explanation": "Un achat de 60 d coûte 0,9 × 60 = 54 d. Pour x > 60, on paie 0,8x. On résout 0,8x < 54 : x < 67,5. La fonction du prix à payer n'est pas continue en 60 : elle chute de 54 à 48.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose, pour tout réel x :\ng(x) = |x|³ − 6x² + 9|x|\nPour quelle valeur de m l'équation g(x) = m a-t-elle exactement quatre solutions ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "g est paire et, sur IR₊, g(x) = x³ − 6x² + 9x : maximum local 4 en 1, minimum local 0 en 3. Pour m = 4, les solutions positives sont 1 et 4, donc quatre avec leurs opposées. Pour 0 < m < 4 il y en a six, pour m = 0 trois, pour m > 4 deux.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On pose f(x) = x³ + 6x² + 9x, de courbe (C). Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(−2 ; −2) est centre de symétrie de (C)"
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessous de sa tangente en I après −2"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 0 a exactement deux solutions"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = −2 a exactement trois solutions"
+        },
+        {
+          "id": "e",
+          "text": "f est croissante sur [−3 ; −1]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "f(−4 − x) = −4 − f(x) : I(−2 ; −2) est centre. La tangente en I est y = −3x − 8 et f(x) + 3x + 8 = (x + 2)³ : (C) est au-dessus après −2. f(x) = x(x + 3)² : zéros 0 et −3. f monte jusqu'à f(−3) = 0, descend jusqu'à f(−1) = −4, puis remonte : −2 est pris trois fois.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x⁴ − 7x² + 10 et g(x) = 2x² − 4. Quel est l'ensemble des solutions de f(x) ≤ g(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−7 ; −2] ∪ [2 ; 7]",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "[−√7 ; √7]"
+        },
+        {
+          "id": "c",
+          "text": "[−√7 ; −√2] ∪ [√2 ; √7]"
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; −√7] ∪ [−√2 ; √2] ∪ [√7 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − g(x) = x⁴ − 9x² + 14 = (x² − 2)(x² − 7). Ce produit est négatif ou nul quand 2 ≤ x² ≤ 7. [−7 ; −2] ∪ [2 ; 7] borne X au lieu de x ; [−√7 ; √7] oublie X ≥ 2 ; la dernière réunion est la solution de f ≥ g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose f(x) = −x⁴ + bx² + c. Sa courbe a un point d'inflexion d'abscisse 1, et la tangente en ce point coupe l'axe (O, j⃗) au point d'ordonnée −1. Calcule le maximum de f sur IR.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "f″(x) = −12x² + 2b s'annule en 1 : b = 6. f(1) = c + 5 et f′(1) = −4 + 12 = 8, d'où la tangente y = 8(x − 1) + c + 5, qui vaut c − 3 en 0 : c = 2. f′(x) = −4x(x² − 3) : le maximum est atteint en ±√3 et vaut −9 + 18 + 2 = 11.",
+      "difficulty": 3
+    }
+  ]
+}
