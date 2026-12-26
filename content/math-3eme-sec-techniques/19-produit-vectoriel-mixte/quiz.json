@@ -29,30 +29,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "ABCDEFGH est un cube d'arête 1 et le repère (A, AB⃗, AD⃗, AE⃗) est orthonormé direct. Quel produit vectoriel est égal à AB⃗ ?",
+      "prompt": "ABCDEFGH est un cube d'arête 1 et le repère (A, AB⃗, AD⃗, AE⃗) est orthonormé direct. Quel vecteur est égal à AC⃗ ∧ AE⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "AD⃗ ∧ AE⃗"
+          "text": "DB⃗"
         },
         {
           "id": "b",
-          "text": "AE⃗ ∧ AD⃗",
+          "text": "BD⃗",
           "misconceptionTag": "math.vec.vectoriel-commutatif"
         },
         {
           "id": "c",
-          "text": "AB⃗ ∧ AE⃗",
-          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+          "text": "0⃗",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
         },
         {
           "id": "d",
-          "text": "AD⃗ ∧ AB⃗",
-          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+          "text": "CA⃗"
         }
       ],
       "correctOption": "a",
-      "explanation": "AD⃗ et AE⃗ sont orthogonaux, unitaires, tous deux perpendiculaires à (AB), et (AD⃗, AE⃗, AB⃗) se déduit de (AB⃗, AD⃗, AE⃗) par deux échanges : elle est directe.",
+      "explanation": "AC⃗ = AB⃗ + AD⃗. En distribuant, AB⃗ ∧ AE⃗ + AD⃗ ∧ AE⃗ = −AD⃗ + AB⃗ = DB⃗.",
       "difficulty": 2
     },
     {
@@ -108,57 +107,55 @@
       "difficulty": 2
     },
     {
-      "prompt": "u⃗ et v⃗ ne sont pas colinéaires et (u⃗ ∧ v⃗).w⃗ = 0. Qu'est-ce qui est alors certain ?",
+      "prompt": "u⃗ et v⃗ ne sont pas colinéaires. Laquelle de ces expressions est nulle quels que soient u⃗ et v⃗ de ce type ?",
       "options": [
         {
           "id": "a",
-          "text": "w⃗ est une combinaison de u⃗ et v⃗"
+          "text": "(u⃗ ∧ v⃗).(3u⃗ − 2v⃗)"
         },
         {
           "id": "b",
-          "text": "w⃗ est colinéaire au vecteur u⃗ ∧ v⃗",
-          "misconceptionTag": "math.vec.determinant-nul-mal-interprete"
+          "text": "(u⃗ ∧ v⃗).(v⃗ ∧ u⃗)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
         },
         {
           "id": "c",
-          "text": "w⃗ est colinéaire à u⃗ ou bien à v⃗",
-          "misconceptionTag": "math.vec.coplanaires-exige-deux-colineaires"
+          "text": "(u⃗ ∧ v⃗).(u⃗ ∧ v⃗)",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
         },
         {
           "id": "d",
-          "text": "w⃗ est nécessairement le vecteur nul",
-          "misconceptionTag": "math.vec.determinant-nul-mal-interprete"
+          "text": "(u⃗ + 3v⃗).(u⃗ − 3v⃗)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un produit mixte nul signifie que les trois vecteurs sont coplanaires. u⃗ et v⃗ n'étant pas colinéaires, w⃗ = αu⃗ + βv⃗ avec deux réels α et β.",
+      "explanation": "3u⃗ − 2v⃗ est coplanaire avec u⃗ et v⃗, donc orthogonal à u⃗ ∧ v⃗ : le produit mixte est nul. Les deux autres produits avec ∧ valent ±‖u⃗ ∧ v⃗‖², non nul.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans un repère orthonormé direct, un tétraèdre ABCD vérifie (AB⃗ ∧ AC⃗).AD⃗ = −18. Quel est son volume ?",
+      "prompt": "Dans un repère orthonormé direct, un tétraèdre ABCD a pour volume 5. Quelles valeurs peut prendre (AB⃗ ∧ AC⃗).AD⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "18",
-          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+          "text": "30 seulement",
+          "misconceptionTag": "math.num.valeur-absolue-une-seule-solution"
         },
         {
           "id": "b",
-          "text": "3"
+          "text": "−30 ou 30"
         },
         {
           "id": "c",
-          "text": "−3",
-          "misconceptionTag": "math.num.valeur-absolue-negative"
+          "text": "−15 ou 15",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
         },
         {
           "id": "d",
-          "text": "9",
-          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+          "text": "−5/6 ou 5/6"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le volume du tétraèdre est |−18|/6 = 3. Le signe du produit mixte dépend de l'ordre des sommets, jamais le volume.",
+      "explanation": "Le volume est |m|/6, où m est le produit mixte. |m| = 30 donne m = 30 ou m = −30, selon l'ordre des sommets.",
       "difficulty": 2
     }
   ]

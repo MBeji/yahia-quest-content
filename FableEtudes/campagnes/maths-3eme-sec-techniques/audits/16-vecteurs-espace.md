@@ -360,3 +360,82 @@ E, F et G sont trois points. Simplifier EF⃗ − GF⃗ + GE⃗.
   - `01-pratique.json` Q1 : l'option AB′⃗ exécute « même longueur donc égaux », ce qui suppose des faces rectangulaires. Écrire « est un parallélépipède rectangle. »
   - `resume.md` : le parallélisme manque. Deuxième puce, finir par « alignement : AB⃗ et AC⃗ colinéaires ; (AB) et (CD) parallèles ou confondues : AB⃗ et CD⃗ colinéaires. » ; septième puce, finir par « D ≠ 0 à une base ; (MN) est parallèle au plan (PQR), ou contenue dedans, si MN⃗, PQ⃗, PR⃗ sont coplanaires. »
 - **m11 — parallèles acceptés, rien à faire** : défi Q1 (MA⃗ + MB⃗ − 2MC⃗, M disparaît) est proche d'un exemple de 2ème (MA⃗ + 4MB⃗ − 5MC⃗), sans barycentre ici ; c'est le plus discutable. Défi Q6 et Bac 12 défi Q6 coupent tous deux un tétraèdre par un plan, avec d'autres données et une autre inconnue. Pratique Q5 et le `::: verifie` « base ou non » : ici on compare quatre triplets, sans Sarrus. Pratique Q6 est l'inverse du `::: verifie` « nouvelle origine ».
+
+## Revérification
+
+**Verdict : peut partir, une fois V1 et V2 appliqués.** Tel quel, il reste 2 MAJOR, tous deux dans des questions ou un ajout de cet audit.
+
+**Points corrigés, contrôlés sur les fichiers en place.** Comparés octet par octet à la copie corrigée : les 7 fichiers du chapitre et le libellé FR de `math.vec.sarrus-signes-confondus` sont identiques. M1 à M10 et m1 à m10 sont donc en place, avec les clés et les figures déjà contrôlées sur cette copie.
+
+**Rejeu : les 30 questions relues face au cours corrigé.** Deux rejouent le cours : révision Q3 et défi Q1. Les autres changent la méthode, la donnée de départ ou la notion.
+
+1. **Révision Q3 : rejeu, à changer (V1).** Écrire AM⃗ puis le système, c'est faire les étapes 2 et 3 du « repère du bras » avec d'autres nombres. M6 l'avait laissé passer à tort. Le sens inverse proposé est bon : on calcule une combinaison, sans système. Seul le triplet change, (−1, 1, −1) au lieu de (2, −1, 1), pour que l'erreur « résoudre quand même un système » tombe sur des entiers et serve de troisième distracteur. Pratique Q6 reste : même sens, mais axes inchangés, donc sans combinaison.
+2. **Défi Q1 : à changer (V2).** Avec MA⃗ + MB⃗ = 2MI⃗ au cours (ajout m6), il ne reste qu'un pas. La question proposée (K milieu de [IC]) est refusée : c'est 2ème, chapitre 6, révision Q2, où le barycentre de (A, 1), (B, 2), (C, 1) est le milieu de la médiane [BJ]. Remplacée par un ensemble de points de l'espace, qui enchaîne la formule et la colinéarité.
+3. **Boss Q1 : gardée.** Dans l'exemple 5/8, I et J sont sur deux arêtes issues de A et l'on factorise. Ici, J est sur [CD] : il faut d'abord écrire AJ⃗ avec deux vecteurs, et le résultat en compte trois.
+4. **Révision Q5 : gardée.** L'exemple fait une moyenne ; la question donne G et cherche un sommet, donc une équation à résoudre. Même rapport qu'entre quiz Q5 et la formule du milieu.
+
+### V1 — `03-revision.json` Q3, et un libellé
+
+```json
+{
+  "prompt": "Dans (O, i⃗, j⃗, k⃗), on donne A(2, 0, 1) et la base e₁⃗(1, 2, 0), e₂⃗(0, 1, 3), e₃⃗(−1, 0, 1). M a pour coordonnées (−1, 1, −1) dans (A, e₁⃗, e₂⃗, e₃⃗). Quelles sont ses coordonnées dans (O, i⃗, j⃗, k⃗) ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "(0, −1, 2)",
+      "misconceptionTag": "math.vec.repere-origine-oubliee"
+    },
+    {
+      "id": "b",
+      "text": "(3, −1, 3)",
+      "misconceptionTag": "math.vec.changement-base-sens-inverse"
+    },
+    {
+      "id": "c",
+      "text": "(1, 1, 0)",
+      "misconceptionTag": "math.vec.coordonnees-lues-dans-un-autre-repere"
+    },
+    {
+      "id": "d",
+      "text": "(2, −1, 3)"
+    }
+  ],
+  "correctOption": "d",
+  "explanation": "AM⃗ = −e₁⃗ + e₂⃗ − e₃⃗ = (0, −1, 2) : les nouvelles coordonnées sont connues, aucun système à résoudre. Puis OM⃗ = OA⃗ + AM⃗ = (2, −1, 3). Le point (1, 1, 0) ajoute (−1, 1, −1) à A sans tenir compte des nouveaux axes.",
+  "difficulty": 2
+}
+```
+
+`content/misconceptions.json`, `math.vec.changement-base-sens-inverse`, libellé FR : l'actuel (« les nouvelles coordonnées sont les inconnues du système ») serait un mauvais conseil quand elles sont connues. Écrire : « Tu prends le changement de repère à l'envers : les coefficients de e₁⃗, e₂⃗, e₃⃗ sont les nouvelles coordonnées, jamais les anciennes ». Il reste juste pour pratique Q6. EN et AR inchangés.
+
+### V2 — `04-defi.json` Q1
+
+```json
+{
+  "prompt": "ABCD est un tétraèdre et I est le milieu de [AB]. Quel est l'ensemble des points M de l'espace tels que MA⃗ + MB⃗ soit colinéaire à CD⃗ ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "La parallèle à (CD) passant par I"
+    },
+    {
+      "id": "b",
+      "text": "La parallèle à (CD) passant par A",
+      "misconceptionTag": "math.vec.chasles-relais-incomplet"
+    },
+    {
+      "id": "c",
+      "text": "La droite (IJ), où J est le milieu de [CD]"
+    },
+    {
+      "id": "d",
+      "text": "Le plan passant par I et par (CD)"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "MA⃗ + MB⃗ = 2MI⃗, donc la condition revient à : MI⃗ colinéaire à CD⃗. M est en I, ou bien (MI) est parallèle à (CD) : on obtient la parallèle à (CD) passant par I. Garder MA⃗ seul donnerait celle qui passe par A.",
+  "difficulty": 2
+}
+```
+
+**Contrôles.** V1 et V2 sont dans la copie hors dépôt (`/tmp/claude-0/s/353442659350/scratchpad/audit-16-vecteurs-espace/copie/`), refaite à partir des fichiers en place, appliqués ensemble ; `fix2.py`, dans le dossier parent, les applique. `content:check`, `content:qa:strict` (rien sur ce chapitre), `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) verts ; clé la plus longue 1/30, clés a 8 · b 7 · c 9 · d 6, 0 paire proche. Clés recalculées avec sympy, ainsi que les trois distracteurs de V1. Les deux questions ont été relues face aux exemples, pièges, cas limites et `::: verifie` du cours, et aux 28 autres questions : aucun rejeu, aucune tâche en double.

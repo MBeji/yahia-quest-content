@@ -29,7 +29,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "u⃗ ∧ v⃗ = (2, −2, −2), de norme 2√3, et (u⃗ ∧ v⃗).AB⃗ = 6 − 2h. Il faut |6 − 2h|/(2√3) = √3, soit |6 − 2h| = 6.",
+      "explanation": "u⃗ ∧ v⃗ = (2, −2, −2), de norme 2√3, et (u⃗ ∧ v⃗).AB⃗ = 6 − 2h. Il faut |6 − 2h|/(2√3) = √3, soit |6 − 2h| = 6 : h = 0 ou h = 6.",
       "difficulty": 3
     },
     {
@@ -46,13 +46,12 @@
         },
         {
           "id": "c",
-          "text": "−2",
-          "misconceptionTag": "math.vec.produit-mixte-reel-ou-vecteur-confondus"
+          "text": "−2"
         },
         {
           "id": "d",
           "text": "2",
-          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "b",
@@ -109,7 +108,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "En écrivant MB⃗ = MA⃗ + AB⃗ et MC⃗ = MA⃗ + AC⃗, tous les termes en MA⃗ s'éliminent : w⃗ = AB⃗ ∧ AC⃗, de norme deux fois l'aire.",
+      "explanation": "En écrivant MB⃗ = MA⃗ + AB⃗ et MC⃗ = MA⃗ + AC⃗, tous les termes en MA⃗ s'éliminent : w⃗ = AB⃗ ∧ AC⃗, de norme deux fois l'aire, soit 12.",
       "difficulty": 3
     },
     {
@@ -133,34 +132,34 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "(AB⃗ ∧ AC⃗) est orthogonal à AB⃗ et à AC⃗ : seul le terme 3AD⃗ reste. Le produit mixte, donc le volume, est multiplié par 3.",
+      "explanation": "(AB⃗ ∧ AC⃗) est orthogonal à AB⃗ et à AC⃗ : seul le terme 3AD⃗ reste. Le produit mixte, donc le volume, est multiplié par 3 : 21.",
       "difficulty": 3
     },
     {
-      "prompt": "A(1, 1, 0), B(2, 1, 1), C(1, 3, 1) et D(3, 0, 5), repère orthonormé direct. Quelle est la distance de D au plan (ABC) ?",
+      "prompt": "A(1, 1, 0), B(2, 1, 1), C(1, 3, 1) et D(3, 0, 6), repère orthonormé direct. Quel est le symétrique de D par rapport au plan (ABC) ?",
       "options": [
         {
           "id": "a",
-          "text": "7/3"
+          "text": "(7, 2, 2)"
         },
         {
           "id": "b",
-          "text": "7/9",
-          "misconceptionTag": "math.esp.distance-plan-denominateur-sans-racine"
+          "text": "(5, 1, 4)",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "c",
-          "text": "7",
-          "misconceptionTag": "math.vec.distance-droite-sans-diviser-par-la-norme"
+          "text": "(−1, −2, 10)",
+          "misconceptionTag": "math.esp.signe-perdu-dans-le-test"
         },
         {
           "id": "d",
-          "text": "4/3",
+          "text": "(17/3, 4/3, 10/3)",
           "misconceptionTag": "math.esp.point-pris-pour-vecteur"
         }
       ],
       "correctOption": "a",
-      "explanation": "n⃗ = AB⃗ ∧ AC⃗ = (−2, −1, 2), de norme 3, et n⃗.AD⃗ = −4 + 1 + 10 = 7. La distance est la hauteur : |7|/3 = 7/3.",
+      "explanation": "n⃗ = AB⃗ ∧ AC⃗ = (−2, −1, 2) et n⃗.AD⃗ = 9 = ‖n⃗‖². Le projeté de D est donc H = D − n⃗ = (5, 1, 4), et le symétrique est D − 2n⃗ = (7, 2, 2).",
       "difficulty": 3
     }
   ]

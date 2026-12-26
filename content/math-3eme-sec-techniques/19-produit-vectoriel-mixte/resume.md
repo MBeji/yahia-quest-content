@@ -7,4 +7,4 @@
 - **Aires** : parallélogramme ‖AB⃗ ∧ AC⃗‖, triangle la moitié ; A, B, C alignés si et seulement si ce produit est nul ; hauteur = aire/base.
 - **Plan** (u⃗, v⃗ non colinéaires) : M dans le plan par A si (u⃗ ∧ v⃗).AM⃗ = 0 ; le signe de ce réel donne le côté.
 - **Produit mixte** : (u⃗ ∧ v⃗).w⃗, réel ; déterminant en base orthonormée directe ; nul si et seulement si les trois vecteurs sont coplanaires.
-- **Volumes** : parallélépipède |(AB⃗ ∧ AD⃗).AE⃗|, tétraèdre ABDE le sixième ; perpendiculaire commune à deux droites non coplanaires : |(u⃗ ∧ u′⃗).AA′⃗|/‖u⃗ ∧ u′⃗‖.
+- **Volumes** : parallélépipède |(AB⃗ ∧ AD⃗).AE⃗|, tétraèdre ABDE le sixième ; longueur d'une perpendiculaire commune : la hauteur, volume |(u⃗ ∧ u′⃗).AA′⃗| divisé par l'aire ‖u⃗ ∧ u′⃗‖.

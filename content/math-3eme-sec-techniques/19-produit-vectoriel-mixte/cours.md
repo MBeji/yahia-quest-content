@@ -77,7 +77,14 @@ OA = 0,25 m, F = 80 N et l'angle entre OA⃗ et F⃗ mesure 2π/3.
 1. On utilise la norme : ‖OA⃗ ∧ F⃗‖ = OA × F × sin(2π/3).
 2. sin(2π/3) = √3/2.
 3. La norme vaut 0,25 × 80 × √3/2 = 10√3 N·m.
-4. Dans le cube ABCDEFGH d'arête 1, repère (A, AB⃗, AD⃗, AE⃗) orthonormé direct : AB⃗ ∧ AD⃗ = AE⃗.
+:::
+
+::: exemple Deux arêtes d'un cube
+ABCDEFGH est un cube d'arête 1, muni du repère orthonormé direct (A, AB⃗, AD⃗, AE⃗).
+
+1. AB⃗ et AD⃗ sont orthogonaux et unitaires : AB⃗ ∧ AD⃗ a pour norme 1.
+2. Il est orthogonal à la face ABCD, et (AB⃗, AD⃗, AE⃗) est directe.
+3. Donc AB⃗ ∧ AD⃗ = AE⃗.
 
 :::
 
@@ -206,8 +213,6 @@ D passe par A(1, 1, 0) et D′ par B(4, 1, 0), tous deux dirigés par u⃗(1, 2,
 3. ‖u⃗‖ = 3, donc d = 6√2/3 = 2√2.
 
 :::
-
-Pour un seul point B et la droite D, la même hauteur donne la distance de B à D : aire du parallélogramme divisée par la base.
 
 ::: piege
 **Erreur : donner ‖AB⃗ ∧ AC⃗‖ pour l'aire du triangle.** Elle tente parce que c'est le nombre qu'on vient de calculer. Il mesure le parallélogramme : le triangle en est la moitié.
