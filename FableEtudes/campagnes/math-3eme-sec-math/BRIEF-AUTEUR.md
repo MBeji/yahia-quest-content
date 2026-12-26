@@ -31,7 +31,7 @@ manuel. Un résultat que le manuel admet est annoncé « admis ».
 `04-defi.json` (d4, 300/60) : 6 questions chacun, en-têtes comme le modèle. Varie : au moins 8 questions `numeric`, `multi`,
 `matching` ou `ordering` sur le chapitre ; les autres en QCM à 4 options (`a` à `d`), clés réparties.
 
-- **Cours** : 5 à 8 notions, chacune au patron : ancrer (situation et question) → nommer (`::: definition`, `propriete`, `theoreme`)
+- **Cours** : 5 à 8 notions, chacune au patron : ancrer (situation et question) → nommer (`::: definition` ou `::: propriete` ; un théorème s'écrit dans `::: propriete`, le moteur refuse `::: theoreme`)
   → voir (figure SVG vraie quand c'est visuel) → `::: exemple` résolu → `> ⚠️ Piège classique` → `::: retenir` → `::: verifie`.
   Couvre TOUS les encadrés du manuel de ton chapitre, avec leurs hypothèses exactes (intervalle ouvert, a ≠ 0, plan orienté…).
 - **Étiquettes d'erreur** (`misconceptionTag` sur les distracteurs) : d'abord les ids existants, liste filtrée
@@ -91,3 +91,49 @@ Chapitre 01 (audit du 2026-12-25) :
 - Modèle de forme désormais : `content/math-3eme-sec-math/01-generalites-fonctions/` (8 notions au même patron, accroche courte, 14
   questions sur 30 hors QCM). Virgule décimale dans nos textes ; intervalles écrits comme au manuel : [a, b], ]a, +∞[ ; si une borne est
   décimale, écris [0,5 ; 2].
+
+Chapitre 02 :
+
+- **Vérifie qu'aucun distracteur n'est vrai** : résous l'énoncé, puis teste chaque option une par une (« exactement deux solutions » était vraie).
+- Un outil employé dans une question (partie entière, valeur absolue…) est cité dans le cours ou défini dans l'énoncé.
+- Fiche définitive : `content/programmes-officiels/programme/3eme-sec-math/mathematiques.md` (mêmes textes que `parts/NN.md`).
+
+Chapitres 03 à 08 :
+
+- **Doublons entre chapitres** : c'est le défaut le plus fréquent. Avant de rendre, cherche chaque question dans tous les chapitres déjà
+  écrits du sujet, dans la 2ᵉ (`math-2eme-sec-sciences-info`) et dans le Bac (`math-bac-math`) : même geste et mêmes étapes avec d'autres
+  nombres (ou en miroir, ou la même fonction écrite autrement) = doublon.
+- **`coursePitfalls`** : chaque étiquette citée est portée par au moins un distracteur de QCM (une option de `multi` n'en porte pas).
+- **Rien d'utilisé sans être donné** : toute technique, tout mot (« strictement monotone ») et toute formule d'un autre chapitre est
+  enseigné dans le cours, ou rappelé dans l'énoncé. Le théorème des gendarmes est exclu.
+- **Hypothèses complètes**, même quand le manuel les omet (continuité en a pour la demi-tangente verticale).
+- **Une option qui contient la clé est vraie aussi** ; la bonne option n'est pas la seule nuancée.
+- Un boss ou un défi n'est pas une application directe ; la difficulté d'une question va de 1 à 3.
+- **Figures** : 20 à 30 points par branche, coordonnées arrondies ; n'écris « orthonormé » que si les deux unités sont égales.
+
+Chapitres 09 à 13 :
+
+- **Le moteur mélange les options** (QCM et `multi`) : aucun énoncé, indice ou explication ne cite une option par sa lettre ou son rang
+  (« les trois premières », « l'option b »). Répartis quand même les clés entre a, b, c et d.
+- **Une valeur changée se propage** : après une correction, relis tout l'exemple, la figure, le résumé et les questions qui s'en servent
+  (ch. 09 : un ancien majorant était resté dans une preuve).
+- **Chaque lettre d'un énoncé est définie dans l'énoncé** (hauteurs, rₙ, G et G′).
+- **Un symbole d'un chapitre ultérieur** (n!, card) est défini avant usage, et une même lettre ne désigne pas deux choses.
+- Quand la règle du manuel diffère de celle de 2ᵉ (médiane), dis-le à l'élève et rappelle la règle dans l'énoncé.
+
+Chapitres 14 à 16 :
+
+- **Les `::: verifie` se recalculent par script comme les questions**, sens des rotations et des angles compris (ch. 16 : un sens inversé,
+  seul point bloquant de la campagne à ce jour).
+- **Deux options d'un QCM ne désignent jamais le même objet** : ensembles de solutions modulo kπ ou 2kπ, angles, fractions, vecteurs.
+- **« Admis » se dit seulement de ce que le manuel admet** ; si la preuve est annoncée, elle est dans le chapitre, et courte.
+- L'énoncé ne donne pas la réponse, même sous une autre lettre ou une autre écriture ; une donnée inutile est un indice, retire-la.
+- Un `::: verifie` ne reprend ni les nombres d'une question ni ceux d'un exemple.
+
+Chapitres 17 à 19 :
+
+- **Teste par script la vérité de CHAQUE option** d'un QCM ou d'un `multi`, pas seulement celle de la clé (ch. 19 : deux options vraies).
+- **Une méthode dont une mission se sert a son exemple développé dans le cours**, même si le manuel ne la donne que dans une activité.
+- Une propriété sans preuve le dit (« admise ici ») ; une preuve traite les cas 0 et 1, et l'ensemble est exact (ℕ ou ℕ*).
+- Les annales et devoirs du bac comptent dans la recherche de doublons : compare énoncé par énoncé, pas par mots-clés.
+- Dans les `multi`, le nombre de bonnes réponses varie d'une question à l'autre.

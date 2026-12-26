@@ -1,0 +1,105 @@
+{
+  "title": "⭐⭐⭐ Boss : Facteurs premiers et Fermat",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Par combien de zéros se termine l'écriture décimale de 60! = 1 × 2 × 3 × … × 60 ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "Chaque zéro vient d'un facteur 10 = 2 × 5, et les facteurs 2 sont plus nombreux. On compte les facteurs 5 : 12 multiples de 5, plus 2 multiples de 25 (25 et 50) qui en apportent un second. Total : 14.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Il existe un seul entier naturel p tel que p, p + 10 et p + 14 soient tous les trois premiers. Calcule la somme de ces trois nombres premiers.",
+      "answerKey": {
+        "value": 33
+      },
+      "explanation": "Par 3, les nombres p, p + 10 et p + 14 ont les mêmes restes que p, p + 1 et p + 2 : l'un d'eux est multiple de 3, donc égal à 3. Les cas p + 10 = 3 et p + 14 = 3 sont impossibles. Donc p = 3, et 3 + 13 + 17 = 33.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On considère les entiers de la forme 2ᵃ × 5ᵇ, avec a et b dans ℕ. Quel est le plus petit d'entre eux qui admet exactement 12 diviseurs dans ℕ ?",
+      "answerKey": {
+        "value": 160
+      },
+      "explanation": "Il faut (a + 1)(b + 1) = 12. Les choix (11, 0), (5, 1), (3, 2), (2, 3), (1, 5) et (0, 11) donnent 2 048, 160, 200, 500, 6 250 et 48 828 125. Le plus petit est 160.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Par lesquels de ces entiers le nombre n⁷ − n est-il divisible pour tout entier naturel n ? Coche-les tous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        },
+        {
+          "id": "e",
+          "text": "7"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "D'après Fermat, 7 divise n⁷ − n. De plus n⁷ − n = n(n − 1)(n + 1)(n⁴ + n² + 1) contient trois entiers consécutifs (pour n ≥ 1) : il est divisible par 2 et par 3. Pour n = 2, il vaut 126, que ni 4 ni 5 ne divisent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit a et b dans ℕ* et p un nombre premier qui divise à la fois a + b et ab. Quelle conclusion est toujours vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p divise a et aussi b"
+        },
+        {
+          "id": "b",
+          "text": "p divise a mais pas b"
+        },
+        {
+          "id": "c",
+          "text": "p² divise aussi a + b"
+        },
+        {
+          "id": "d",
+          "text": "p ne divise ni a ni b"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p divise ab, donc p divise a ou b. S'il divise a, il divise la différence (a + b) − a = b ; de même dans l'autre cas. En revanche, avec a = 2 et b = 4, p = 2 convient et 4 ne divise pas 6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = 4x³ + mx² + nx − 9, où m et n sont des entiers relatifs inconnus. Combien de fractions positives irréductibles peuvent, au vu des seuls coefficients 4 et −9, être racines de f ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "Si p/q, irréductible, est racine, alors en multipliant par q³ on voit que p divise 9 et que q divise 4. p vaut 1, 3 ou 9 et q vaut 1, 2 ou 4. Ces couples sont tous premiers entre eux : il y a 3 × 3 = 9 fractions.",
+      "difficulty": 3
+    }
+  ]
+}

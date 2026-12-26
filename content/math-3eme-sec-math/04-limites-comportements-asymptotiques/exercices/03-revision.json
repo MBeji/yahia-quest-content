@@ -1,0 +1,186 @@
+{
+  "title": "⭐⭐ Révision : limites à l'infini et près d'un réel",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe à chaque fonction sa limite en +∞.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x ↦ (x + 1)/(x² + 1)"
+        },
+        {
+          "id": "l2",
+          "text": "x ↦ (3x² + 1)/(x² + x)"
+        },
+        {
+          "id": "l3",
+          "text": "x ↦ x³/(x² + 1)"
+        },
+        {
+          "id": "l4",
+          "text": "x ↦ (1 − x³)/(x² + 2)"
+        },
+        {
+          "id": "r1",
+          "text": "0"
+        },
+        {
+          "id": "r2",
+          "text": "3"
+        },
+        {
+          "id": "r3",
+          "text": "+∞"
+        },
+        {
+          "id": "r4",
+          "text": "−∞"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "On garde le quotient des termes de plus haut degré : x/x² = 1/x tend vers 0 ; 3x²/x² = 3 ; x³/x² = x tend vers +∞ ; −x³/x² = −x tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→0⁻ |1/x³ + 2| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À gauche de 0, x³ est négatif et proche de 0, donc 1/x³ + 2 tend vers −∞. La valeur absolue d'une fonction qui tend vers −∞ tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur ]2, +∞[ par f(x) = 1 + 5/(x − 2). Quel est le plus petit réel B > 2 tel que, pour tout x > B, |f(x) − 1| < 0,01 ?",
+      "answerKey": {
+        "value": 502
+      },
+      "explanation": "|f(x) − 1| = 5/(x − 2) car x > 2. L'inégalité 5/(x − 2) < 0,01 équivaut à x − 2 > 500, soit x > 502. Le plus petit seuil est 502.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les fonctions qui tendent vers +∞ quand x tend vers −∞.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ −x³ + x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x⁴ + 5x³"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x² + x³"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ −2x⁶ + x"
+        },
+        {
+          "id": "e",
+          "text": "x ↦ 1 − 7x"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "On regarde le terme de plus haut degré en −∞. −x³ tend vers +∞, x⁴ aussi, et −7x aussi. En revanche x³ tend vers −∞, et −2x⁶ tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut lim x→+∞ x·(5/x² − 2/x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x tend vers +∞ et la parenthèse vers 0 : le tableau du produit ne conclut pas. On développe, pour x > 0 : x·(5/x² − 2/x) = 5/x − 2. Comme 5/x tend vers 0, la limite est −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour calculer lim x→−∞ √(x² + 3)/(x − 1), un élève écrit, avec x < 0 :\n① x² + 3 = x²(1 + 3/x²)\n② √(x² + 3) = x·√(1 + 3/x²)\n③ le quotient vaut √(1 + 3/x²)/(1 − 1/x)\n④ la limite vaut donc 1\nQuelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ①"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ②"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ③"
+        },
+        {
+          "id": "d",
+          "text": "L'étape ④"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "√(x²) vaut |x|, donc −x quand x est négatif. L'étape ② doit s'écrire √(x² + 3) = −x·√(1 + 3/x²). La limite cherchée est alors −1. Les étapes suivantes reprennent cette erreur.",
+      "difficulty": 2
+    }
+  ]
+}

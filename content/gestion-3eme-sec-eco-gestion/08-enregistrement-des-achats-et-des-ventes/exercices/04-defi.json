@@ -1,0 +1,159 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Les écritures à rebours",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'écriture d'une vente montre : 411 Clients débité de 4 228,400 D, 4191 débité de 500 D d'avance déjà reçue, 4196 crédité de 150 D d'emballages consignés. La facture comportait un escompte de 3 % et une TVA de 18 %, sans port. Quel montant, en D, figure au débit du 65 Charges financières ?",
+      "answerKey": {
+        "value": 120,
+        "unit": "D"
+      },
+      "explanation": "Marchandises TTC : 4 228,400 + 500 − 150 = 4 578,400. Net financier : 4 578,400 ÷ 1,18 = 3 880. Net commercial : 3 880 ÷ 0,97 = 4 000. Escompte : 120 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la réception d'un avoir, un client débite le 401 de 296 D. Cet avoir réunit des caisses consignées rendues pour 60 D et un rabais de 4 % sur le net commercial de la facture d'origine. TVA 18 %. Quel était ce net commercial, en D ?",
+      "answerKey": {
+        "value": 5000,
+        "unit": "D"
+      },
+      "explanation": "Sans les caisses : 296 − 60 = 236 D TTC. Rabais HT : 236 ÷ 1,18 = 200. Net commercial : 200 ÷ 4 % = 5 000 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un grossiste avait reçu une avance de 300 D. Facture : brut 2 000 D, remise 10 %, TVA 18 %, emballages 100 D consignés. Il écrit : débit 411 : 1 924, 4091 : 300 ; crédit 707 : 1 800, 4367 : 324, 4196 : 100. L'écriture est équilibrée. Quel est son défaut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le montant du net à payer porté au 411 est faux"
+        },
+        {
+          "id": "b",
+          "text": "Le compte choisi pour l'avance n'est pas le bon"
+        },
+        {
+          "id": "c",
+          "text": "Le montant des marchandises porté au 707 est faux"
+        },
+        {
+          "id": "d",
+          "text": "Le compte choisi pour les emballages n'est pas le bon",
+          "misconceptionTag": "gestion.ecriture.consignation-avance-mal-imputee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une avance reçue d'un client est au 4191 ; le 4091 est le compte des avances versées par un acheteur. Les montants sont justes : 1 800 + 324 + 100 − 300 = 1 924.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Le commerçant Gharsallah a passé quatre écritures. Associe chaque opération à l'ensemble des comptes mouvementés chez lui.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Il achète au comptant, avec escompte, sans emballage ni avance"
+        },
+        {
+          "id": "l2",
+          "text": "Il achète à crédit, avec casiers consignés et avance déjà versée"
+        },
+        {
+          "id": "l3",
+          "text": "Il vend avec escompte et casiers consignés"
+        },
+        {
+          "id": "l4",
+          "text": "Il renvoie des marchandises à son fournisseur"
+        },
+        {
+          "id": "r1",
+          "text": "401, 607, 4366"
+        },
+        {
+          "id": "r2",
+          "text": "411, 65, 707, 4367, 4196"
+        },
+        {
+          "id": "r3",
+          "text": "607, 4366, 75, 401"
+        },
+        {
+          "id": "r4",
+          "text": "607, 4366, 4096, 4091, 401"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Achat avec escompte : 75 en plus. Casiers et avance chez l'acheteur : 4096 et 4091. Vente : 411, 65, 707, 4367 et 4196. Retour : les comptes de l'achat en sens inverse.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La société de négoce Rym tient son journal. Coche toutes les opérations qui lui font inscrire un montant au crédit du 4366 Etat, TCA déductibles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle renvoie à son fournisseur une partie des marchandises achetées"
+        },
+        {
+          "id": "b",
+          "text": "Un client lui renvoie une partie des marchandises vendues"
+        },
+        {
+          "id": "c",
+          "text": "Son fournisseur lui accorde un rabais après la facture"
+        },
+        {
+          "id": "d",
+          "text": "Elle rend à son fournisseur des caisses consignées"
+        },
+        {
+          "id": "e",
+          "text": "Elle reçoit une facture d'achat avec un port facturé"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le retour au fournisseur et le rabais obtenu après facture diminuent la TVA déductible. Le retour d'un client touche le 4367, les caisses n'ont pas de TVA, et l'achat débite le 4366.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un grossiste vend à crédit 80 articles à 25 D HT avec 4 % de remise, TVA 18 %, et des caisses consignées pour 200 D. Puis le client renvoie 10 articles et toutes les caisses, et reçoit un avoir. Après ces deux écritures, quel montant, en D, le client doit-il encore au compte 411 ?",
+      "answerKey": {
+        "value": 1982.4,
+        "unit": "D"
+      },
+      "explanation": "Facture : 1 920 + 345,600 + 200 = 2 465,600. Avoir : 240 HT (remise comprise) + 43,200 + 200 = 483,200. Reste : 1 982,400 D.",
+      "difficulty": 3
+    }
+  ]
+}

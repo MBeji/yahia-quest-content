@@ -1,0 +1,106 @@
+{
+  "title": "Pratique ⭐ : Du primaire à la prise",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Le primaire d'un transformateur de rapport η = 0,10 est sous 220 V et l'interrupteur du secondaire est ouvert. Que mesure-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₂ = 22 V et I₁ presque nulle"
+        },
+        {
+          "id": "b",
+          "text": "U₂ = 22 V et I₁ comme en charge",
+          "misconceptionTag": "phys.transfo.a-vide-charge"
+        },
+        {
+          "id": "c",
+          "text": "U₂ = 0 V et I₁ presque nulle",
+          "misconceptionTag": "phys.transfo.a-vide-charge"
+        },
+        {
+          "id": "d",
+          "text": "U₂ = 220 V et I₁ presque nulle",
+          "misconceptionTag": "phys.transfo.rapport-mal-compris"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tension apparaît au secondaire même sans récepteur : U₂ = 0,10 × 220 = 22 V. Aucun courant n'y circule, et l'intensité au primaire est alors pratiquement nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une lampe de plafond est grillée. Que faut-il faire avant de la dévisser, pour ne pas risquer l'électrocution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ouvrir l'interrupteur",
+          "misconceptionTag": "phys.elec.lampe-eteinte-sans-danger"
+        },
+        {
+          "id": "b",
+          "text": "monter sur un escabeau en bois sec",
+          "misconceptionTag": "phys.elec.escabeau-isolant-suffit"
+        },
+        {
+          "id": "c",
+          "text": "vérifier que le différentiel marche"
+        },
+        {
+          "id": "d",
+          "text": "couper le disjoncteur général"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La coupure générale met toute l'installation hors tension. Interrupteur ouvert, la douille peut rester reliée à la phase. Un escabeau sec n'empêche pas le courant de passer d'une main à l'autre, et un différentiel ne réagit qu'à une fuite vers la terre.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le secondaire d'un transformateur de rapport η = 0,075 délivre une tension efficace de 9,0 V. Quelle tension efficace, en volt, applique-t-on au primaire ?",
+      "answerKey": {
+        "value": 120,
+        "unit": "V"
+      },
+      "explanation": "η = U₂ / U₁, donc U₁ = U₂ / η = 9,0 / 0,075 = 120 V. Multiplier 9,0 par η donnerait moins d'un volt, ce qui est impossible pour un abaisseur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un abaisseur de rapport η = 0,050 alimente un résistor. L'intensité efficace au primaire est 0,12 A. Quelle est l'intensité efficace au secondaire, en ampère ? (Pertes négligées.)",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "A"
+      },
+      "explanation": "I₂ / I₁ = 1 / η, donc I₂ = I₁ / η = 0,12 / 0,050 = 2,4 A. Un abaisseur de tension élève l'intensité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un GBF alimente une diode en série avec un résistor. On observe cet oscillogramme aux bornes du résistor. Quelle est la fréquence du GBF, en hertz ? (Réponse à 0,1 près.)\n<svg viewBox=\"0 0 340 195\"><title>Oscillogramme de la tension aux bornes du résistor</title><path d=\"M20 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M45 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M70 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M95 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M120 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M145 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M170 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M195 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M220 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M245 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M270 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M295 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M320 15 V165\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 15 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 40 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 65 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 90 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 115 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 140 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 165 H320\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.7\"/><path d=\"M20 90 H320\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M20 90 L23.1 85.1 L26.2 80.2 L29.4 75.5 L32.5 70.9 L35.6 66.4 L38.8 62.2 L41.9 58.3 L45 54.6 L48.1 51.3 L51.2 48.4 L54.4 45.9 L57.5 43.8 L60.6 42.2 L63.8 41 L66.9 40.2 L70 40 L73.1 40.2 L76.2 41 L79.4 42.2 L82.5 43.8 L85.6 45.9 L88.8 48.4 L91.9 51.3 L95 54.6 L98.1 58.3 L101.2 62.2 L104.4 66.4 L107.5 70.9 L110.6 75.5 L113.8 80.2 L116.9 85.1 L120 90 L123.1 90 L126.2 90 L129.4 90 L132.5 90 L135.6 90 L138.8 90 L141.9 90 L145 90 L148.1 90 L151.2 90 L154.4 90 L157.5 90 L160.6 90 L163.8 90 L166.9 90 L170 90 L173.1 90 L176.2 90 L179.4 90 L182.5 90 L185.6 90 L188.8 90 L191.9 90 L195 90 L198.1 90 L201.2 90 L204.4 90 L207.5 90 L210.6 90 L213.8 90 L216.9 90 L220 90 L223.1 85.1 L226.2 80.2 L229.4 75.5 L232.5 70.9 L235.6 66.4 L238.8 62.2 L241.9 58.3 L245 54.6 L248.1 51.3 L251.2 48.4 L254.4 45.9 L257.5 43.8 L260.6 42.2 L263.8 41 L266.9 40.2 L270 40 L273.1 40.2 L276.2 41 L279.4 42.2 L282.5 43.8 L285.6 45.9 L288.8 48.4 L291.9 51.3 L295 54.6 L298.1 58.3 L301.2 62.2 L304.4 66.4 L307.5 70.9 L310.6 75.5 L313.8 80.2 L316.9 85.1 L320 90\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\"/><text x=\"170\" y=\"185\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">base de temps : 2 ms par division</text></svg>",
+      "answerKey": {
+        "value": 62.5,
+        "tolerance": 0.1,
+        "unit": "Hz"
+      },
+      "explanation": "Un motif complet (une arche puis un palier à zéro) occupe 8 divisions : T = 8 × 2 = 16 ms. N = 1 / 0,016 = 62,5 Hz. La largeur d'une seule arche n'est que la moitié de la période.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un transformateur élévateur de rapport η = 8,0 reçoit au primaire une tension sinusoïdale d'amplitude 4,2 V. Quelle tension, en volt, lit un voltmètre alternatif au secondaire ? (Réponse à 0,1 près.)",
+      "answerKey": {
+        "value": 23.8,
+        "tolerance": 0.1,
+        "unit": "V"
+      },
+      "explanation": "L'amplitude au secondaire est 8,0 × 4,2 = 33,6 V. Le voltmètre indique la valeur efficace : 33,6 / √2 ≈ 23,8 V.",
+      "difficulty": 2
+    }
+  ]
+}

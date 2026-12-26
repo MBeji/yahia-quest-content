@@ -1,0 +1,141 @@
+{
+ "title": "🏆 Défi élite ⭐⭐⭐⭐ : Chemins et contraires",
+ "difficulty": 4,
+ "mode": "challenge",
+ "xpReward": 300,
+ "rewardCoins": 60,
+ "displayOrder": 4,
+ "questions": [
+  {
+   "type": "numeric",
+   "prompt": "À chaque essai, une machine réussit une soudure avec la probabilité 0,4, indépendamment des essais précédents.\nQuel est le plus petit nombre d'essais qui donne une probabilité supérieure à 0,9 d'obtenir au moins une réussite ?",
+   "answerKey": {
+    "value": 5
+   },
+   "explanation": "Il faut 1 − 0,6ⁿ > 0,9, soit 0,6ⁿ < 0,1. Or 0,6⁴ = 0,1296 et 0,6⁵ = 0,07776 : le plus petit n est 5 ✓.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Un sac contient 2 jetons gagnants et 5 perdants. Rim et Sami tirent à tour de rôle un jeton au hasard, sans le remettre, Rim en premier. Le premier qui tire un gagnant remporte la partie.\nQuelle est la probabilité que Sami gagne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "8/21",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
+     "id": "b",
+     "text": "3/7"
+    },
+    {
+     "id": "c",
+     "text": "5/21",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "1/2",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Sami gagne au 2e, 4e ou 6e tirage. 2e : 5/7 × 2/6 = 5/21. 4e : 5/7 × 4/6 × 3/5 × 2/4 = 3/21. 6e : 5/7 × 4/6 × 3/5 × 2/4 × 1/3 × 2/2 = 1/21. Somme : 9/21 = 3/7 ✓. 8/21 oublie le 6e tirage, 5/21 ne garde que le premier tour et 1/2 suppose le jeu équitable.",
+   "difficulty": 3
+  },
+  {
+   "type": "numeric",
+   "prompt": "Une urne contient 10 boules, dont r rouges. On en tire 2 simultanément, au hasard. La probabilité d'obtenir au moins une rouge est 2/3.\nCombien vaut r ?",
+   "answerKey": {
+    "value": 4
+   },
+   "explanation": "Contraire : aucune rouge, de probabilité 1/3. Donc C₁₀₋ᵣ²/C₁₀² = 1/3, soit C₁₀₋ᵣ² = 45/3 = 15 = C₆². Ainsi 10 − r = 6 et r = 4 ✓.",
+   "difficulty": 3
+  },
+  {
+   "type": "multi",
+   "prompt": "A et B sont deux événements d'une même épreuve, avec p(A) = 0,7 et p(B) = 0,6.\nCoche tout ce qu'on peut déduire à coup sûr.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A et B ne sont pas incompatibles."
+    },
+    {
+     "id": "b",
+     "text": "p(A ∩ B) ≥ 0,3."
+    },
+    {
+     "id": "c",
+     "text": "p(A ∩ B) = 0,42."
+    },
+    {
+     "id": "d",
+     "text": "p(A ∪ B) = 1."
+    },
+    {
+     "id": "e",
+     "text": "p(A ∩ B) ≤ 0,6."
+    }
+   ],
+   "answerKey": {
+    "correct": [
+     "a",
+     "b",
+     "e"
+    ]
+   },
+   "explanation": "p(A ∩ B) = p(A) + p(B) − p(A ∪ B) = 1,3 − p(A ∪ B). Comme p(A ∪ B) ≤ 1, p(A ∩ B) ≥ 0,3 : elle n'est pas nulle, donc A et B ne sont pas incompatibles. A ∩ B est incluse dans B, donc p(A ∩ B) ≤ 0,6. 0,42 = 0,7 × 0,6 multiplie comme pour des épreuves successives indépendantes, alors qu'il s'agit d'une seule épreuve, et p(A ∪ B) peut valoir moins que 1.",
+   "difficulty": 3
+  },
+  {
+   "prompt": "Trois candidats passent une épreuve, indépendamment les uns des autres. Leurs probabilités de réussite sont 1/2, 2/3 et 3/4.\nQuelle est la probabilité qu'au moins deux d'entre eux réussissent ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "11/24",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
+     "id": "b",
+     "text": "23/24"
+    },
+    {
+     "id": "c",
+     "text": "1/4"
+    },
+    {
+     "id": "d",
+     "text": "17/24"
+    }
+   ],
+   "correctOption": "d",
+   "explanation": "Deux réussites : 1/2 × 2/3 × 1/4 + 1/2 × 1/3 × 3/4 + 1/2 × 2/3 × 3/4 = 1/12 + 1/8 + 1/4 = 11/24. Trois réussites : 1/2 × 2/3 × 3/4 = 1/4. Total : 17/24 ✓. 11/24 compte « exactement deux », 1/4 les trois seulement et 23/24 « au moins un ».",
+   "difficulty": 3
+  },
+  {
+   "prompt": "Une urne contient 2 boules rouges et 3 vertes. On tire une boule au hasard, on la remet avec une autre boule de la même couleur, puis on tire une seconde boule au hasard.\nQuelle est la probabilité que les deux boules tirées soient de couleurs différentes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2/5"
+    },
+    {
+     "id": "b",
+     "text": "3/5",
+     "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+    },
+    {
+     "id": "c",
+     "text": "1/5",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "12/25"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "Après une rouge, l'urne a 6 boules dont 3 vertes : 2/5 × 3/6 = 1/5. Après une verte, 6 boules dont 2 rouges : 3/5 × 2/6 = 1/5. Total : 2/5 ✓. 12/25 ne rajoute pas de boule, 3/5 retire la première boule et 1/5 ne garde qu'un ordre.",
+   "difficulty": 3
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Test de compréhension ⭐ : Généralités sur les fonctions",
+  "questions": [
+    {
+      "prompt": "On note E la fonction partie entière. Que vaut E(−6,3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6",
+          "misconceptionTag": "math.ana.partie-entiere-negatif-tronquee"
+        },
+        {
+          "id": "b",
+          "text": "−7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E(−6,3) est le plus grand entier inférieur ou égal à −6,3. On a −7 ≤ −6,3 < −6, donc E(−6,3) = −7 ✓. L'entier −6 est plus grand que −6,3 : il ne convient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe d'une fonction f est tracée dans un repère orthogonal (O, i⃗, j⃗). Comment obtient-on la courbe de la fonction x ↦ |f(x)| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On symétrise, par rapport à (O, i⃗), la partie située sous cet axe"
+        },
+        {
+          "id": "b",
+          "text": "On symétrise, par rapport à (O, i⃗), la totalité de la courbe tracée",
+          "misconceptionTag": "math.ana.courbe-valeur-absolue-symetrie-totale"
+        },
+        {
+          "id": "c",
+          "text": "On symétrise, par rapport à (O, j⃗), la partie située à gauche de cet axe"
+        },
+        {
+          "id": "d",
+          "text": "On symétrise, par rapport à (O, j⃗), la totalité de la courbe tracée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Là où f(x) ≥ 0, |f(x)| = f(x) : la courbe ne change pas. Là où f(x) < 0, |f(x)| = −f(x) : on prend le symétrique par rapport à l'axe des abscisses (O, i⃗).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction f est définie sur ℝ par f(x) = |x − 8| + 3. Quel est le minimum de f sur ℝ ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Pour tout réel x, |x − 8| ≥ 0, donc f(x) ≥ 3. De plus f(8) = 3 : la borne est atteinte. Le minimum de f est 3, atteint en 8.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction f est définie sur ℝ par f(x) = |x + 2| − x. On note g sa restriction à l'intervalle ]−∞, −2]. Quelle est l'expression de g(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = 2x + 2"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = −2x + 2"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = −2x − 2"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur ]−∞, −2], x + 2 ≤ 0, donc |x + 2| = −x − 2. Alors g(x) = −x − 2 − x = −2x − 2 ✓. La valeur 2 est obtenue sur l'autre intervalle, [−2, +∞[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction h est définie par h(x) = √(x² − 9). Quel est son ensemble de définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−3, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[3, +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−∞, −3[ ∪ ]3, +∞["
+        },
+        {
+          "id": "d",
+          "text": "]−∞, −3] ∪ [3, +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut x² − 9 ≥ 0. Ce trinôme s'annule en −3 et 3, et il est positif à l'extérieur des racines. Les réels −3 et 3 conviennent, car la racine de 0 existe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction f est définie sur ℝ par f(x) = 3/(x² + 1). Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le réel 0 est le minimum de f sur ℝ",
+          "misconceptionTag": "math.ana.majorant-confondu-avec-maximum"
+        },
+        {
+          "id": "b",
+          "text": "Le réel 0 minore f sans être atteint"
+        },
+        {
+          "id": "c",
+          "text": "Le réel 3 majore f sans jamais être atteint"
+        },
+        {
+          "id": "d",
+          "text": "Le réel 1 est un majorant de f sur ℝ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) est strictement positif, donc 0 minore f, mais aucun x ne donne f(x) = 0 : ce n'est pas un minimum. En revanche f(0) = 3, donc 3 est atteint et 1 ne majore pas f.",
+      "difficulty": 2
+    }
+  ]
+}

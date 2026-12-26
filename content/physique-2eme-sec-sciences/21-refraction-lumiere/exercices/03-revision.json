@@ -1,0 +1,134 @@
+{
+  "title": "Révision ⭐⭐ : Couleurs et mirages",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "De l’air vers un liquide X, on mesure i₁ = 50° et i₂ = 33°. D’un liquide Y vers l’air, on mesure i₁ = 30° et i₂ = 50°. Lequel des deux liquides est le plus réfringent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le liquide X",
+          "misconceptionTag": "phys.opt.refringence-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Le liquide Y"
+        },
+        {
+          "id": "c",
+          "text": "Les deux autant"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas savoir"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut les deux indices par rapport à l’air. X : sin 50° / sin 33° = 1,41. Y, lu à l’envers : sin 50° / sin 30° = 1,53. Y est le plus réfringent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte à parois très minces, remplie d’acétone (indice 1,36), a la forme d’une équerre optique. Un faisceau entre normalement par une petite face. Que fait-il sur la grande face, atteinte sous 45° ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une partie la traverse et sort dans l’air"
+        },
+        {
+          "id": "b",
+          "text": "Il est totalement réfléchi, comme avec le verre",
+          "misconceptionTag": "phys.opt.reflexion-totale-sans-angle-critique"
+        },
+        {
+          "id": "c",
+          "text": "Il repart en sens inverse vers la face d’entrée"
+        },
+        {
+          "id": "d",
+          "text": "Il longe la grande face sans la quitter",
+          "misconceptionTag": "phys.opt.reflexion-totale-sans-angle-critique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour l’acétone, sin i_ℓ = 1/1,36 donne 47,3°. Avec 45°, l’angle limite n’est pas atteint : le faisceau est en partie réfracté dans l’air, en partie réfléchi. Le verre, lui, convient.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau de lumière blanche passe de l’air dans du verre flint avec i₁ = 60°. Indices : rouge 1,612 ; violet 1,671. Quel angle, en degrés (au dixième), sépare dans le verre les rayons rouge et violet ?",
+      "answerKey": {
+        "value": 1.3,
+        "tolerance": 0.1,
+        "unit": "°"
+      },
+      "explanation": "Rouge : sin i₂ = sin 60° / 1,612, soit 32,5°. Violet : sin 60° / 1,671, soit 31,2°. Écart : environ 1,3°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au-dessus d’une mer très froide, l’air près de l’eau est plus froid que l’air du dessus. Comment se courbent les rayons venant d’un bateau lointain, et où paraît-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le haut : le bateau paraît surélevé"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut : le bateau paraît enfoncé",
+          "misconceptionTag": "phys.opt.refringence-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Vers le bas : le bateau paraît enfoncé"
+        },
+        {
+          "id": "d",
+          "text": "Vers le bas : le bateau paraît surélevé"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L’air froid d’en bas est plus dense, donc plus réfringent : les rayons se courbent vers lui. L’œil prolonge le rayon qui descend et voit le bateau plus haut.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un faisceau blanc est dans du verre crown (rouge 1,504 ; jaune 1,507 ; violet 1,521). On augmente lentement son incidence sur la surface verre-air. Quelle couleur est totalement réfléchie la première ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rouge",
+          "misconceptionTag": "phys.opt.ordre-couleurs-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le jaune"
+        },
+        {
+          "id": "c",
+          "text": "Le violet"
+        },
+        {
+          "id": "d",
+          "text": "Les trois ensemble",
+          "misconceptionTag": "phys.opt.refraction-independante-couleur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "sin i_ℓ = 1/n : le violet, d’indice le plus grand, a le plus petit angle limite. L’incidence croissante l’atteint en premier.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau arrive de l’air sur l’eau (indice 1,33) avec i₁ = 53°. Quel angle, en degrés (au dixième), font entre eux le rayon réfléchi et le rayon réfracté ?",
+      "answerKey": {
+        "value": 90.1,
+        "tolerance": 0.3,
+        "unit": "°"
+      },
+      "explanation": "r = 53°, et sin i₂ = sin 53° / 1,33 donne i₂ = 36,9°. Les deux angles se comptent depuis des demi-normales opposées : 180 − 53 − 36,9 = 90,1°.",
+      "difficulty": 2
+    }
+  ]
+}

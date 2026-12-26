@@ -1,0 +1,147 @@
+{
+  "title": "🔥 Défi ⭐⭐⭐⭐ : Au sommet de la vague",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une échelle posée au sol s'appuie sur un muret de 1 m de haut et touche un mur situé 8 m derrière le muret. Si θ ∈ ]0, π/2[ est son angle avec le sol, sa longueur est L(θ) = 1/sin θ + 8/cos θ (en mètres). Calcule la valeur minimale de L, arrondie au dixième.",
+      "answerKey": {
+        "value": 11.2,
+        "tolerance": 0.05
+      },
+      "explanation": "L′(θ) = −cos θ/sin²θ + 8 sin θ/cos²θ s'annule quand tan³θ = 1/8, soit tan θ = 1/2, et passe du négatif au positif. Alors cos θ = 2/√5 et sin θ = 1/√5 : L = √5 + 4√5 = 5√5 ≈ 11,2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quelles valeurs du réel m la fonction x ↦ mx + sin(2x) est-elle croissante sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ≥ 1",
+          "misconceptionTag": "math.ana.derivee-affine-coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "m ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "m ≥ 2"
+        },
+        {
+          "id": "d",
+          "text": "m ≥ −2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée m + 2 cos(2x) doit être positive pour tout x. Sa plus petite valeur est m − 2, donc m ≥ 2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = cos(2x) + 2 cos x. Combien l'équation f(x) = −1 a-t-elle de solutions dans [0, 2π] ? (On rappelle : sin 2x = 2 sin x cos x.)",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "f′(x) = −2 sin x (2 cos x + 1). f décroît de 3 à −1,5 sur [0, 2π/3], croît jusqu'à −1 en π, décroît jusqu'à −1,5 en 4π/3, puis croît jusqu'à 3. La valeur −1 est atteinte une fois avant 2π/3, une fois en π et une fois après 4π/3 : 3 solutions ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut démontrer que sin x ≥ x − x³/6 pour tout x ≥ 0, sachant que sin x ≤ x sur cet intervalle. On pose h(x) = cos x − 1 + x²/2 et g(x) = sin x − x + x³/6. Remets le raisonnement dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "h′(x) = x − sin x est positif, donc h est croissante sur [0, +∞[."
+        },
+        {
+          "id": "b",
+          "text": "h(0) = 0, donc h(x) est positif pour tout x ≥ 0."
+        },
+        {
+          "id": "c",
+          "text": "g′ = h est positive, donc g est croissante sur [0, +∞[."
+        },
+        {
+          "id": "d",
+          "text": "g(0) = 0, donc sin x ≥ x − x³/6 pour tout x ≥ 0."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le signe de h′ donne les variations de h, puis h(0) = 0 donne son signe. Ce signe, qui est celui de g′, donne les variations de g, et g(0) = 0 conclut.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = 3 sin(ωx + a), avec ω > 0. Elle atteint un maximum en π/8, puis le minimum qui suit immédiatement en 5π/8. Quelle expression convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 sin(4x)",
+          "misconceptionTag": "math.trig.periode-omega-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "3 sin(2x − π/4)",
+          "misconceptionTag": "math.ana.translation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "3 cos(2x + π/4)"
+        },
+        {
+          "id": "d",
+          "text": "3 sin(2x + π/4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Entre un maximum et le minimum suivant il y a une demi-période : la période est π, donc ω = 2. Puis 2 × π/8 + a = π/2 donne a = π/4. L'amplitude vaut 3 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit f(x) = sin x / (2 + cos x), définie sur ℝ. Sélectionne les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est impaire"
+        },
+        {
+          "id": "b",
+          "text": "f est périodique de période π"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (2 cos x + 1)/(2 + cos x)²"
+        },
+        {
+          "id": "d",
+          "text": "f est croissante sur [0, π]"
+        },
+        {
+          "id": "e",
+          "text": "Le maximum de f sur ℝ est √3/3"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "f(−x) = −f(x). f(x + π) = −sin x/(2 − cos x), différent de f(x). f′(x) a le signe de 2 cos x + 1 : f croît sur [0, 2π/3] puis décroît. Le maximum est f(2π/3) = √3/3 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

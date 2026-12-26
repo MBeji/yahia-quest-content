@@ -17,4 +17,6 @@ cd $dst; git add -A; git commit -qm "$msg
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01DSbHgctLJHCdmXawhvE52D"
+# PUSH=1 : pousse avant les gates locaux, que la CI refait avant tout merge (main avance vite)
+[ "${PUSH:-}" = 1 ] && git push -q -u origin claude/svt-2eme-sec-sciences && echo "poussé $(git rev-parse --short HEAD)"
 cd /home/user/engine-liv; npm run -s content:gates -- --tranche --quiet

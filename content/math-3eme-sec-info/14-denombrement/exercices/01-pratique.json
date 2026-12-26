@@ -1,0 +1,202 @@
+{
+  "title": "⭐ Pratique : Les premiers comptages",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calculer le nombre suivant :\n11! / (9! × 2!)",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "11! = 11 × 10 × 9!, donc le quotient vaut (11 × 10) / 2! = 110 / 2 = 55.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un menu propose 3 entrées, 4 plats et 2 desserts.\nCombien de repas composés d'une entrée, d'un plat et d'un dessert peut-on former ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les trois choix se succèdent : 3 × 4 × 2 = 24. Répondre 9 additionne les choix ; 14 fait 3 × 4 + 2 ; 12 oublie le dessert.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une liste de lecture contient 5 chansons différentes, jouées chacune une fois.\nCombien d'ordres de passage sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "15",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "c",
+          "text": "3125",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "120"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C'est une permutation de 5 éléments : 5! = 120. 3125 = 5⁵ permet de rejouer une chanson ; 25 = 5² ne remplit que deux places ; 15 additionne 5 + 4 + 3 + 2 + 1.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque écriture à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "A₆²"
+        },
+        {
+          "id": "l2",
+          "text": "C₆²"
+        },
+        {
+          "id": "l3",
+          "text": "6²"
+        },
+        {
+          "id": "l4",
+          "text": "2⁶"
+        },
+        {
+          "id": "r1",
+          "text": "36"
+        },
+        {
+          "id": "r2",
+          "text": "64"
+        },
+        {
+          "id": "r3",
+          "text": "30"
+        },
+        {
+          "id": "r4",
+          "text": "15"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "A₆² = 6 × 5 = 30 ; C₆² = 30 / 2! = 15 ; 6² = 6 × 6 = 36 ; 2⁶ = 64.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On choisit une équipe de 4 élèves, tous avec le même rôle, parmi 9.\nCombien d'équipes différentes sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "126"
+        },
+        {
+          "id": "b",
+          "text": "3024",
+          "misconceptionTag": "math.denomb.arrangement-combinaison-confondus"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "6561",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une équipe sans rôle est une partie à 4 éléments : C₉⁴ = 3024 / 24 = 126. 3024 = A₉⁴ compte l'ordre ; 36 = 9 × 4 multiplie sans choisir ; 6561 = 9⁴ permet de reprendre un élève.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les égalités exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂₀⁰ = 1"
+        },
+        {
+          "id": "b",
+          "text": "0! = 0"
+        },
+        {
+          "id": "c",
+          "text": "C₁₅¹⁴ = 15"
+        },
+        {
+          "id": "d",
+          "text": "A₇⁷ = 7!"
+        },
+        {
+          "id": "e",
+          "text": "C₈³ = C₈⁴"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "C₂₀⁰ = 1 (la partie vide) ; C₁₅¹⁴ = C₁₅¹ = 15 ; A₇⁷ = 7!. En revanche 0! vaut 1 par convention, et C₈³ = 56 alors que C₈⁴ = 70 : la symétrie associe 3 à 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger ces nombres du plus petit au plus grand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4!"
+        },
+        {
+          "id": "b",
+          "text": "C₁₀²"
+        },
+        {
+          "id": "c",
+          "text": "2⁵"
+        },
+        {
+          "id": "d",
+          "text": "A₅²"
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "a", "c", "b"]
+      },
+      "explanation": "A₅² = 20 ; 4! = 24 ; 2⁵ = 32 ; C₁₀² = 45.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "title": "Révision ⭐⭐ : Partager, mesurer, chauffer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un montage de deux résistors en série alimenté en 12 V, un voltmètre lit 3,0 V aux bornes d'un résistor de 100 Ω. Quelle est, en ohm, la résistance du second résistor ?",
+      "answerKey": {
+        "value": 300,
+        "unit": "Ω"
+      },
+      "explanation": "Dans le résistor de 100 Ω, I = 3,0 / 100 = 0,030 A, et c'est aussi le courant du second. Celui-ci reçoit 12 − 3,0 = 9,0 V, donc sa résistance est 9,0 / 0,030 = 300 Ω.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un courant principal de 0,90 A arrive sur 30 Ω et 60 Ω montés en parallèle. Quelle intensité traverse le résistor de 30 Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,30 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "b",
+          "text": "0,45 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "c",
+          "text": "0,60 A"
+        },
+        {
+          "id": "d",
+          "text": "0,90 A",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Résistance équivalente : 20 Ω, donc U = 20 × 0,90 = 18 V et I = 18 / 30 = 0,60 A. La plus petite résistance reçoit le plus de courant ; 0,30 A est le courant de la branche de 60 Ω.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor de 100 Ω reste 5 min sous une tension de 12 V. Calculer l'énergie dégagée par effet Joule, en joule.",
+      "answerKey": {
+        "value": 432,
+        "unit": "J"
+      },
+      "explanation": "Δt = 300 s et E_th = U²·Δt / R = 144 × 300 / 100 = 432 J.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor de 100 Ω à 10 % est en série avec un résistor de 400 Ω à 5 %. Quelle est l'incertitude relative de l'association ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 %",
+          "misconceptionTag": "phys.assoc.tolerances-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "6 %"
+        },
+        {
+          "id": "c",
+          "text": "7,5 %"
+        },
+        {
+          "id": "d",
+          "text": "5 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les écarts en ohm s'ajoutent en série : 10 % de 100 Ω font 10 Ω, 5 % de 400 Ω font 20 Ω, soit 30 Ω pour 500 Ω. 30 / 500 = 6 %. Ni la somme (15 %) ni la moyenne (7,5 %) des tolérances ne convient.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Cinq mesures d'un résistor donnent 466, 470, 474, 468 et 472 Ω. On prend pour ΔR le plus grand écart à la moyenne. Calculer l'incertitude relative ΔR / R en pourcentage, au dixième.",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "La moyenne vaut 470 Ω et le plus grand écart 4 Ω. ΔR / R = 4 / 470 ≈ 0,0085, soit 0,9 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On relève pour un dipôle D (tension ; intensité) : (2 V ; 10 mA), (4 V ; 20 mA), (6 V ; 26 mA), (8 V ; 30 mA). D'après ces mesures, un résistor de 200 Ω peut-il remplacer D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, quelle que soit la tension",
+          "misconceptionTag": "phys.assoc.equivalence-un-seul-point"
+        },
+        {
+          "id": "b",
+          "text": "Oui, seulement au-delà de 6 V"
+        },
+        {
+          "id": "c",
+          "text": "Oui, seulement jusqu'à 4 V"
+        },
+        {
+          "id": "d",
+          "text": "Non, sous aucune tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le résistor de 200 Ω laisse passer 10, 20, 30 et 40 mA sous 2, 4, 6 et 8 V. Les points coïncident à 2 V et 4 V, puis s'écartent : l'équivalence n'est valable que sur ce petit intervalle.",
+      "difficulty": 2
+    }
+  ]
+}

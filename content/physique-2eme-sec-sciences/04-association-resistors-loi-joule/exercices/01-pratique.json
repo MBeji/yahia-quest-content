@@ -1,0 +1,120 @@
+{
+  "title": "Pratique ⭐ : Les premières réductions",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Trois résistors de 47 Ω, 68 Ω et 150 Ω sont montés en série. Calculer la résistance équivalente, en ohm.",
+      "answerKey": {
+        "value": 265,
+        "unit": "Ω"
+      },
+      "explanation": "R = 47 + 68 + 150 = 265 Ω : en série, les résistances s'ajoutent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On branche entre les deux mêmes points trois résistors de 20 Ω, 30 Ω et 60 Ω. Quelle résistance unique les remplace, en ohm ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "Ω"
+      },
+      "explanation": "1/R = 1/20 + 1/30 + 1/60 = 3/60 + 2/60 + 1/60 = 6/60, donc R = 10 Ω, inférieure à 20 Ω.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux résistors de 10 Ω et 20 Ω sont en série. Le courant dans celui de 10 Ω vaut 0,30 A. Et dans celui de 20 Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "b",
+          "text": "0,60 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "c",
+          "text": "0,30 A"
+        },
+        {
+          "id": "d",
+          "text": "0,10 A",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En série l'intensité est la même dans tous les résistors : 0,30 A. Seule la tension se partage, et le courant n'est pas consommé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une association en parallèle, quelle grandeur est la même pour tous les résistors ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'intensité",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        },
+        {
+          "id": "b",
+          "text": "La tension"
+        },
+        {
+          "id": "c",
+          "text": "La résistance",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La puissance",
+          "misconceptionTag": "phys.assoc.tension-intensite-mal-reparties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les résistors en parallèle sont branchés entre les deux mêmes points : ils ont la même tension. L'intensité se partage et la puissance dépend de R.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle association de deux résistors équivaut exactement à 250 Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 Ω et 150 Ω en parallèle",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "b",
+          "text": "500 Ω et 250 Ω en série"
+        },
+        {
+          "id": "c",
+          "text": "125 Ω et 125 Ω en parallèle",
+          "misconceptionTag": "phys.assoc.serie-parallele-confondues"
+        },
+        {
+          "id": "d",
+          "text": "100 Ω et 150 Ω en série"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "100 + 150 = 250 Ω en série. Le parallèle de 100 Ω et 150 Ω vaut 60 Ω, celui des deux 125 Ω vaut 62,5 Ω, et 500 + 250 vaut 750 Ω.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un résistor parcouru pendant 2 min par un courant de 0,50 A dégage 600 J. Calculer sa résistance, en ohm.",
+      "answerKey": {
+        "value": 20,
+        "unit": "Ω"
+      },
+      "explanation": "Δt = 120 s et R = E_th / (I²·Δt) = 600 / (0,25 × 120) = 600 / 30 = 20 Ω.",
+      "difficulty": 2
+    }
+  ]
+}

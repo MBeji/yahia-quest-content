@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # main a avancé : fusionne origin/main dans la branche de livraison. Conflits admis sur les seuls
-# fichiers communs : on prend la version de main, puis on y réapplique les lignes du couple. Ne pousse rien.
+# fichiers communs : on prend la version de main, puis on y réapplique les lignes du couple. Pousse aussitôt (main avance vite,
+# et la CI refait les gates avant tout merge), puis passe les gates en local.
 set -euo pipefail
 src=/home/user/yahia-quest-content; camp=FableEtudes/campagnes/svt-2eme-sec-sciences
 cd /home/user/livraison; git fetch -q origin main
@@ -15,4 +16,5 @@ cd /home/user/livraison; git add -A; git commit -q --no-edit -m "Merge origin/ma
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01DSbHgctLJHCdmXawhvE52D"
+git push -q origin claude/svt-2eme-sec-sciences; echo "poussé $(git rev-parse --short HEAD)"
 cd /home/user/engine-liv; npm run -s content:gates -- --tranche --quiet

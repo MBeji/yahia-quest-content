@@ -1,0 +1,163 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des oscillations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = sin x − x/2, définie sur [0, π]. Quelle est sa valeur maximale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/2 − π/6"
+        },
+        {
+          "id": "b",
+          "text": "√3/2 − π/3"
+        },
+        {
+          "id": "c",
+          "text": "π/3",
+          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+        },
+        {
+          "id": "d",
+          "text": "1 − π/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = cos x − 1/2 est positive avant π/3 et négative après. Le maximum est f(π/3) = √3/2 − π/6 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = 2 sin x + cos(2x) sur [0, 2π]. Combien de points de sa courbe ont une tangente horizontale ? (On rappelle : sin 2x = 2 sin x cos x.)",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "f′(x) = 2 cos x − 2 sin 2x = 2 cos x (1 − 2 sin x). cos x = 0 donne π/2 et 3π/2 ; sin x = 1/2 donne π/6 et 5π/6. Il y a 4 points ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit a > 0. La fonction f est définie par f(x) = (1 − cos(ax))/x² si x ≠ 0, et f(0) = 8. Pour quelle valeur de a est-elle continue en 0 ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Pour x ≠ 0, f(x) = a² × (1 − cos(ax))/(ax)², qui tend vers a²/2 en 0. Il faut a²/2 = 8, soit a² = 16. Comme a > 0, a = 4 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x + sin x. Les points de sa courbe où la tangente est parallèle à la droite y = 2x sont tous sur une même droite. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x"
+        },
+        {
+          "id": "b",
+          "text": "y = x + 1"
+        },
+        {
+          "id": "c",
+          "text": "y = x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = 1 + cos x = 2 donne cos x = 1, soit x = 2kπ. Alors f(2kπ) = 2kπ : ces points sont sur la droite y = x ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère tan sur ]−π/2, 3π/2[ privé de π/2. Quel est l'ensemble des solutions de tan x ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[π/4, π/2[ ∪ ]π/2, 3π/2[",
+          "misconceptionTag": "math.trig.tangente-croissante-sur-tout-le-domaine"
+        },
+        {
+          "id": "b",
+          "text": "[π/4, π/2[ ∪ [5π/4, 3π/2["
+        },
+        {
+          "id": "c",
+          "text": "[−π/4, π/2[ ∪ [3π/4, 3π/2["
+        },
+        {
+          "id": "d",
+          "text": "[π/4, π/2[",
+          "misconceptionTag": "math.trig.antecedent-symetrique-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur ]−π/2, π/2[, tan croît et vaut 1 en π/4 : les solutions sont [π/4, π/2[. La période π donne aussi [5π/4, 3π/2[ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque quotient à sa limite quand x tend vers 0.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x / tan(2x)"
+        },
+        {
+          "id": "l2",
+          "text": "sin(3x) / (√(x + 1) − 1)"
+        },
+        {
+          "id": "l3",
+          "text": "(sin x − tan x) / x³"
+        },
+        {
+          "id": "l4",
+          "text": "(1 − cos 2x) / (x sin x)"
+        },
+        {
+          "id": "r1",
+          "text": "1/2"
+        },
+        {
+          "id": "r2",
+          "text": "6"
+        },
+        {
+          "id": "r3",
+          "text": "−1/2"
+        },
+        {
+          "id": "r4",
+          "text": "2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "1) tan(2x)/x tend vers 2. 2) Le numérateur vaut environ 3x, le dénominateur x/2. 3) sin x − tan x = tan x (cos x − 1) ; tan x / x tend vers 1 et (cos x − 1)/x² vers −1/2. 4) (1 − cos 2x)/x² tend vers 2 et x/sin x vers 1.",
+      "difficulty": 3
+    }
+  ]
+}

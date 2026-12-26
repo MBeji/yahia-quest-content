@@ -1,0 +1,182 @@
+{
+ "title": "Test de compréhension ⭐ : Probabilités",
+ "questions": [
+  {
+   "prompt": "Sami lance un bouchon 80 fois et le voit s'arrêter debout 28 fois. Rim lance le même bouchon 2000 fois et obtient 540 fois « debout ».\nQuelle valeur estime le mieux la probabilité de « debout » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,35"
+    },
+    {
+     "id": "b",
+     "text": "0,27"
+    },
+    {
+     "id": "c",
+     "text": "0,50",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    },
+    {
+     "id": "d",
+     "text": "0,31"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "La fréquence observée sur le plus grand nombre de lancers donne la meilleure estimation : 540/2000 = 0,27 ✓. 0,35 = 28/80 repose sur peu d'essais, 0,31 donne le même poids aux deux séries et 0,50 suppose, sans raison, que « debout » et « pas debout » ont la même chance.",
+   "difficulty": 1
+  },
+  {
+   "prompt": "On lance un dé cubique équilibré. A est l'événement « obtenir 1 ou 2 ».\nQuel événement est incompatible avec A sans être son contraire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Obtenir 5 ou 6"
+    },
+    {
+     "id": "b",
+     "text": "Obtenir au moins 3",
+     "misconceptionTag": "math.prob.incompatibles-et-contraires-confondus"
+    },
+    {
+     "id": "c",
+     "text": "Obtenir un nombre pair"
+    },
+    {
+     "id": "d",
+     "text": "Obtenir 1 ou 5"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "{5 ; 6} n'a aucune issue commune avec {1 ; 2} et laisse de côté 3 et 4 ✓. « Au moins 3 » est le contraire de A ; « pair » contient 2 et « 1 ou 5 » contient 1, donc ces deux événements ne sont pas incompatibles avec A.",
+   "difficulty": 1
+  },
+  {
+   "prompt": "Une épreuve a quatre issues a, b, c, d avec p(a) = 0,12 ; p(b) = 0,4 et p(c) = p(d).\nQue vaut p(c) ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,48"
+    },
+    {
+     "id": "b",
+     "text": "0,25",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    },
+    {
+     "id": "c",
+     "text": "0,24"
+    },
+    {
+     "id": "d",
+     "text": "0,52"
+    }
+   ],
+   "correctOption": "c",
+   "explanation": "La somme des quatre probabilités vaut 1 : 0,12 + 0,4 + 2p(c) = 1, donc 2p(c) = 0,48 et p(c) = 0,24 ✓. 0,48 oublie de partager entre c et d, 0,25 suppose quatre issues équiprobables et 0,52 est p(a) + p(b).",
+   "difficulty": 1
+  },
+  {
+   "prompt": "A et B sont deux événements avec p(A) = 0,45 ; p(B) = 0,35 et p(A ∩ B) = 0,15.\nQuelle est la probabilité qu'au plus un des deux événements se réalise ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,50"
+    },
+    {
+     "id": "b",
+     "text": "0,85"
+    },
+    {
+     "id": "c",
+     "text": "0,65"
+    },
+    {
+     "id": "d",
+     "text": "0,35"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Le contraire de « au plus un » est « les deux », de probabilité 0,15 : 1 − 0,15 = 0,85 ✓. 0,65 est p(A ∪ B), 0,35 est « ni A ni B » et 0,50 est « exactement un des deux », qui oublie le cas où aucun ne se réalise.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "On lance deux dés cubiques équilibrés, un rouge et un vert.\nQuelle est la probabilité que le produit des deux nombres soit égal à 6 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1/9"
+    },
+    {
+     "id": "b",
+     "text": "2/21",
+     "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+    },
+    {
+     "id": "c",
+     "text": "1/18",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+    },
+    {
+     "id": "d",
+     "text": "1/6"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "Il y a 36 couples équiprobables. Ceux de produit 6 sont (1 ; 6), (6 ; 1), (2 ; 3) et (3 ; 2) : p = 4/36 = 1/9 ✓. 1/18 ne compte que deux de ces couples, 2/21 prend pour équiprobables les 21 paires sans ordre, qui ne le sont pas, et 1/6 = 6/36 prend la valeur du produit, 6, pour le nombre de couples.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Deux graines d'espèces différentes germent indépendamment, l'une avec la probabilité 0,7, l'autre avec la probabilité 0,4.\nQuelle est la probabilité que les deux graines aient le même sort : germer toutes les deux, ou aucune ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "0,28",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "b",
+     "text": "0,46"
+    },
+    {
+     "id": "c",
+     "text": "0,18",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "0,54"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Deux chemins conviennent. Les deux germent : 0,7 × 0,4 = 0,28. Aucune ne germe : 0,3 × 0,6 = 0,18. Somme : 0,46 ✓. 0,28 et 0,18 ne gardent qu'un chemin, et 0,54 est la probabilité du contraire : une seule des deux germe.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Une coupe contient 7 bonbons à la menthe et 3 au citron. Lina en prend un au hasard et le mange, puis en prend un second au hasard.\nQuelle est la probabilité d'avoir la menthe d'abord, puis le citron ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "21/100",
+     "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+    },
+    {
+     "id": "b",
+     "text": "1/15"
+    },
+    {
+     "id": "c",
+     "text": "7/15",
+     "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+    },
+    {
+     "id": "d",
+     "text": "7/30"
+    }
+   ],
+   "correctOption": "d",
+   "explanation": "Menthe d'abord : 7/10. Il reste alors 9 bonbons, dont 3 au citron : 7/10 × 3/9 = 7/30 ✓. 21/100 laisse le premier bonbon dans la coupe, 7/15 ajoute l'ordre « citron puis menthe » que la question exclut et 1/15 est la probabilité de deux citrons.",
+   "difficulty": 2
+  }
+ ]
+}

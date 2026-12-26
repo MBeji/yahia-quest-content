@@ -1,0 +1,126 @@
+{
+  "title": "⭐ Facile : premières pentes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Pour f(x) = x³, une copie écrit : « (f(1 + h) − f(1))/h = (1 + h³ − 1)/h = h², donc f'(1) = 0 ». Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle devait diviser par 1 au lieu de h"
+        },
+        {
+          "id": "b",
+          "text": "Elle devait remplacer h par 1, puis lire"
+        },
+        {
+          "id": "c",
+          "text": "Elle oublie de retrancher aussi f(0)"
+        },
+        {
+          "id": "d",
+          "text": "Elle oublie 3h + 3h² dans (1 + h)³"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(1 + h)³ = 1 + 3h + 3h² + h³. Le taux vaut donc 3 + 3h + h², et sa limite en 0 donne f'(1) = 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La tangente à la courbe de f au point d'abscisse 2 a pour équation y = 5x − 7. Que valent f(2) et f'(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(2) = −7 et f'(2) = 5"
+        },
+        {
+          "id": "b",
+          "text": "f(2) = 3 et f'(2) = 5"
+        },
+        {
+          "id": "c",
+          "text": "f(2) = 3 et f'(2) = −7",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        },
+        {
+          "id": "d",
+          "text": "f(2) = −7 et f'(2) = −7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le point de tangence est sur la droite : f(2) = 5 × 2 − 7 = 3. La pente de la tangente donne f'(2) = 5.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est dérivable en 5, avec f(5) = 4. L'approximation affine en 5 donne 3,94 comme valeur approchée de f(5,02). Que vaut f'(5) ? Saisir un nombre.",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "f(5 + h) est proche de f(5) + h f'(5). Avec h = 0,02 : 4 + 0,02 f'(5) = 3,94, donc f'(5) = −3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur quel ensemble la fonction x ↦ 1/x + √x est-elle dérivable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0, +∞[",
+          "misconceptionTag": "math.fn.domaine-condition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "ℝ"
+        },
+        {
+          "id": "c",
+          "text": "]0, +∞["
+        },
+        {
+          "id": "d",
+          "text": "ℝ \\ {0}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1/x est dérivable sur ℝ* et √x sur ]0, +∞[. La somme l'est là où les deux le sont : ]0, +∞[.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces fonctions a pour dérivée x ↦ 6x(x² + 1)² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x² + 1)³"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 3(x² + 1)³"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ (x³ + 1)²"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ 2(x² + 1)³"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(uⁿ)' = n u' uⁿ⁻¹ avec u(x) = x² + 1 et n = 3 : on obtient 3 × 2x × (x² + 1)², soit 6x(x² + 1)².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x ≠ −2, f(x) = (ax + 1)/(x + 2) a pour dérivée 5/(x + 2)². Quelle est la valeur du réel a ? Saisir un nombre.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le quotient donne f'(x) = [a(x + 2) − (ax + 1)]/(x + 2)² = (2a − 1)/(x + 2)². Il faut 2a − 1 = 5, donc a = 3.",
+      "difficulty": 2
+    }
+  ]
+}

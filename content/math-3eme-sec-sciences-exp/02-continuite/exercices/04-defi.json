@@ -1,0 +1,159 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : La chasse à la solution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une solution α d'une équation est dans [2 ; 3]. En prenant des milieux successifs, combien d'étapes faut-il au minimum pour obtenir un intervalle de longueur au plus 0,04 contenant α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 étapes"
+        },
+        {
+          "id": "b",
+          "text": "5 étapes"
+        },
+        {
+          "id": "c",
+          "text": "6 étapes"
+        },
+        {
+          "id": "d",
+          "text": "25 étapes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque étape divise la longueur par 2 : après n étapes elle vaut 1/2ⁿ. On a 1/16 = 0,0625 > 0,04 et 1/32 = 0,03125 ≤ 0,04 : il faut 5 étapes. 25 correspond à un balayage de pas 0,04, pas à des milieux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'équation x³ − x − 4 = 0 a une seule solution λ dans [1 ; 2]. Quelle est la valeur approchée de λ à 0,1 près par excès ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,6"
+        },
+        {
+          "id": "b",
+          "text": "1,7",
+          "misconceptionTag": "math.num.approximation-defaut-exces-confondues"
+        },
+        {
+          "id": "c",
+          "text": "1,8"
+        },
+        {
+          "id": "d",
+          "text": "1,9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) = x³ − x − 4 est continue ; f(1,7) = −0,787 < 0 et f(1,8) = 0,032 > 0, donc 1,7 < λ < 1,8. La valeur approchée par excès est 1,8, et 1,7 est celle par défaut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est impaire et continue sur ℝ. Elle est affine sur [−1 ; 1] et f(x) = (x − 3)² + 1 si x ≥ 1. Quelle est f([−2 ; 3]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−5 ; 2]"
+        },
+        {
+          "id": "b",
+          "text": "[−5 ; 5]"
+        },
+        {
+          "id": "c",
+          "text": "[−2 ; 1]",
+          "misconceptionTag": "math.fn.image-intervalle-par-les-bornes"
+        },
+        {
+          "id": "d",
+          "text": "[1 ; 5]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(1) = 5 et f est impaire, donc f(x) = 5x sur [−1 ; 1] : valeurs de −5 à 5. Sur [1 ; 3], f descend de 5 à 1. Sur [−2 ; −1], f(x) = −f(−x) avec f entre 2 et 5 sur [1 ; 2] : valeurs de −5 à −2. La réunion est [−5 ; 5]. Les seules images des bornes, f(−2) = −2 et f(3) = 1, donnent un intervalle bien trop petit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x + 2 si x < 0 et f(x) = x² − 1 si x ≥ 0. Pour quels réels k l'équation f(x) = k a-t-elle exactement deux solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k ∈ ]−∞ ; 2["
+        },
+        {
+          "id": "b",
+          "text": "k ∈ ]−1 ; 2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "k ∈ [−1 ; 2["
+        },
+        {
+          "id": "d",
+          "text": "k ∈ [−1 ; 2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x < 0, x + 2 prend une fois chaque valeur de ]−∞ ; 2[. Pour x ≥ 0, x² − 1 prend une fois chaque valeur de [−1 ; +∞[. Deux solutions exigent les deux à la fois : k ∈ [−1 ; 2[. Pour k = −1 il y a x = −3 et x = 0 ; pour k = 2, seulement x = √3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble sur lequel x ↦ √((x − 1)(4 − x)/(x + 2)) est définie et continue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; −2] ∪ [1 ; 4]",
+          "misconceptionTag": "math.fn.condition-de-definition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "]−2 ; 1] ∪ [4 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; 1] ∪ [4 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; −2[ ∪ [1 ; 4]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les signes changent en −2, 1 et 4. Le quotient est positif ou nul sur ]−∞ ; −2[ et sur [1 ; 4] ; −2 est exclu car il annule le dénominateur. La fraction étant rationnelle et positive sur cet ensemble, sa racine y est continue. ]−2 ; 1] ∪ [4 ; +∞[ est l'ensemble où le quotient est négatif ou nul.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f est continue en 2 et f(2) = −6. On veut un intervalle ]2 − α ; 2 + α[ où f reste strictement négative. Quelle valeur de β, dans la définition de la continuité, permet de le conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "β = 3"
+        },
+        {
+          "id": "b",
+          "text": "β = 8"
+        },
+        {
+          "id": "c",
+          "text": "β = 9"
+        },
+        {
+          "id": "d",
+          "text": "β = 12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec β = 3, il existe α tel que |f(x) + 6| < 3, c'est-à-dire −9 < f(x) < −3 : f reste négative. Avec β = 8, 9 ou 12, l'inégalité |f(x) + 6| < β autorise des valeurs positives de f(x), elle ne prouve donc rien sur le signe.",
+      "difficulty": 3
+    }
+  ]
+}

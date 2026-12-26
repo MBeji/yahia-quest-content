@@ -1,0 +1,177 @@
+{
+  "title": "⭐ Pratique : Vers quoi vont les termes ?",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Pour tout n ≥ 1, |uₙ| ≤ vₙ. Quel choix de vₙ permet de conclure que (uₙ) converge vers 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = 3 + 1/n"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = 3/√n"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = √n/3"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = 1,5ⁿ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut un majorant qui tend vers 0. C'est le cas de 3/√n ; les autres tendent vers 3 ou vers +∞.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque suite à son comportement.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "uₙ = 0,7ⁿ"
+        },
+        {
+          "id": "l2",
+          "text": "uₙ = (√3)ⁿ"
+        },
+        {
+          "id": "l3",
+          "text": "uₙ = −4 × 1,5ⁿ"
+        },
+        {
+          "id": "l4",
+          "text": "uₙ = (−7/5)ⁿ"
+        },
+        {
+          "id": "r3",
+          "text": "tend vers −∞"
+        },
+        {
+          "id": "r1",
+          "text": "converge vers 0"
+        },
+        {
+          "id": "r4",
+          "text": "n'a pas de limite"
+        },
+        {
+          "id": "r2",
+          "text": "tend vers +∞"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "0,7 < 1 ; √3 > 1 ; 1,5ⁿ tend vers +∞ et le facteur −4 donne −∞ ; −7/5 < −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout entier naturel n, −1 ≤ uₙ ≤ 1. Que peut-on affirmer de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle converge vers un nombre de [−1, 1]",
+          "misconceptionTag": "math.suites.bornee-crue-convergente"
+        },
+        {
+          "id": "b",
+          "text": "Elle converge ou bien tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne tend ni vers +∞ ni vers −∞"
+        },
+        {
+          "id": "d",
+          "text": "Elle diverge si elle n'est pas constante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aucun terme ne dépasse 1 ni ne descend sous −1 : une limite infinie est impossible. Être bornée ne suffit pas pour converger : (−1)ⁿ diverge. Et 1/(n + 1) converge sans être constante.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur [0, +∞[ et sa courbe admet en +∞ l'asymptote d'équation y = 7. On pose uₙ = f(n). Quelle est la limite de (uₙ² − uₙ) ?",
+      "answerKey": {
+        "value": 42
+      },
+      "explanation": "f tend vers 7 en +∞, donc lim uₙ = 7. Par produit et différence, la limite est 7² − 7 = 42.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout n, uₙ < 0, et la suite (uₙ) converge vers 0. Que vaut la limite de (1/uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La suite wₙ = 1/uₙ est strictement négative et 1/wₙ = uₙ tend vers 0 : d'après le théorème sur l'inverse, wₙ tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose vₙ = 2uₙ + 6. La suite (vₙ) est géométrique, de premier terme 4 et de raison 0,9. Quelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.suites.limite-auxiliaire-pour-limite"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "−6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|0,9| < 1, donc vₙ tend vers 0. Or uₙ = (vₙ − 6)/2, qui tend vers −6/2 = −3.",
+      "difficulty": 2
+    }
+  ]
+}

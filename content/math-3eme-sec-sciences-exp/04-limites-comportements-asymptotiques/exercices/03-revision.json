@@ -1,0 +1,137 @@
+{
+  "title": "⭐⭐ Révision : Retrouver les écritures",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour x ≠ 5, on veut 1/(x − 5)² > 400. Quel est le plus grand réel α tel que 0 < |x − 5| < α suffise ? (réponse décimale)",
+      "answerKey": {
+        "value": 0.05
+      },
+      "explanation": "1/(x − 5)² > 400 équivaut à (x − 5)² < 1/400, soit |x − 5| < 1/20. Le plus grand α est 0,05 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Comment ce quotient de polynômes se comporte-t-il au voisinage de +∞ ? Donne sa limite.\nf(x) = (2 − 5x³)/(x² + 1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "−5"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le quotient des termes de plus haut degré est −5x³/x² = −5x, qui tend vers −∞ ✓. La valeur −5 divise les coefficients sans regarder les degrés, +∞ perd le signe et 2 divise les termes constants.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour quelle valeur du réel a la droite y = 4 est-elle asymptote en +∞ à la courbe de la fonction suivante ?\nf(x) = (ax² + 1)/(3x² − x)",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "En +∞, f a la limite de ax²/(3x²) = a/3. On veut a/3 = 4, donc a = 12 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici les limites de f aux bornes de son ensemble de définition ℝ∖{3} :\nen −∞ : 1 ; à gauche de 3 : +∞ ; à droite de 3 : 2 ; en +∞ : −∞.\nQuelle liste d’asymptotes en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1 en −∞ et y = 3 à gauche",
+          "misconceptionTag": "math.lim.asymptotes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "y = 1 en −∞ et x = 3 à gauche"
+        },
+        {
+          "id": "c",
+          "text": "y = 1 en −∞ et x = 3 à droite"
+        },
+        {
+          "id": "d",
+          "text": "y = 2 en +∞ et x = 3 à gauche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La limite finie 1 en −∞ donne y = 1. La limite infinie à gauche de 3 donne x = 3 de ce côté ✓. À droite la limite est finie (2) : pas d’asymptote. En +∞ la limite est infinie, et 2 n’est pas une limite en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x reste positif et se rapproche de 0. Où part la différence suivante ?\nf(x) = 1/x − 1/x²",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux termes tendent vers +∞ : le tableau ne conclut pas. On réunit : f(x) = (x − 1)/x². Le numérateur tend vers −1 et le dénominateur vers 0 en restant positif, donc la limite est −∞ ✓. La valeur 0 soustrait deux infinis, +∞ applique en 0 la règle des termes de plus haut degré, réservée à l’infini, et −1 oublie le dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour quelles fonctions la droite y = x + 2 est-elle asymptote en +∞ ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 2 + 5/(x − 1)"
+        },
+        {
+          "id": "b",
+          "text": "x + 2 + x/(x + 1)"
+        },
+        {
+          "id": "c",
+          "text": "(x² + 2x + 3)/x"
+        },
+        {
+          "id": "d",
+          "text": "x + 2 + 1/√x"
+        },
+        {
+          "id": "e",
+          "text": "(x² + 3x)/x"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "L’écart à x + 2 doit tendre vers 0 : il vaut 5/(x − 1), puis 3/x puisque (x² + 2x + 3)/x = x + 2 + 3/x, puis 1/√x ✓. Dans x/(x + 1) l’écart tend vers 1, et (x² + 3x)/x = x + 3 a un écart constant égal à 1.",
+      "difficulty": 2
+    }
+  ]
+}

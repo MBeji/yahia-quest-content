@@ -1,0 +1,123 @@
+{
+  "title": "Pratique ⭐ : Lire un mouvement",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère (x ; y), un mobile en mouvement rectiligne uniforme est au point (1 m ; 2 m) à t = 1,0 s et au point (7 m ; 10 m) à t = 3,0 s. À quelle date, en s, passe-t-il au point (13 m ; 18 m) ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "s"
+      },
+      "explanation": "Entre les deux premiers points : √(6² + 8²) = 10 m en 2,0 s, soit 5,0 m·s⁻¹. Du deuxième au troisième, encore 10 m, donc 2,0 s de plus : t = 3,0 + 2,0 = 5 s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La vitesse d'un train en ligne droite diminue uniformément : de 20 m·s⁻¹ à 14 m·s⁻¹ en 8,0 s. Quelle est la constante a de v = a·t + v₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75 m·s⁻²"
+        },
+        {
+          "id": "b",
+          "text": "−1,75 m·s⁻²",
+          "misconceptionTag": "phys.cin.vitesse-initiale-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "−0,75 m·s⁻²"
+        },
+        {
+          "id": "d",
+          "text": "−6,00 m·s⁻²",
+          "misconceptionTag": "phys.cin.variation-non-divisee-par-duree"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "v₀ = 20 m·s⁻¹ et v = 14 m·s⁻¹ à t = 8,0 s : a = (14 − 20) / 8,0 = −0,75 m·s⁻².",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille lâchée sans vitesse initiale touche le sol à 7,0 m·s⁻¹. Chute libre, ‖g⃗‖ = 9,8 N·kg⁻¹. De quelle hauteur est-elle tombée, en m ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.02,
+        "unit": "m"
+      },
+      "explanation": "v² = 2·‖g⃗‖·x donne x = 7,0² / (2 × 9,8) = 49 / 19,6 = 2,5 m.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile parcourt un arc de 3,0 m pendant que le rayon qui le repère balaie 150°. Quel est le rayon de sa trajectoire, en m (à 0,01 m près) ?",
+      "answerKey": {
+        "value": 1.15,
+        "tolerance": 0.01,
+        "unit": "m"
+      },
+      "explanation": "150° = 150 × π / 180 ≈ 2,62 rad. Puis r = 𝓈 / α = 3,0 / 2,62 ≈ 1,15 m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pastille collée sur un plateau en rotation uniforme balaie un angle de 120° en 0,50 s. Quelle est la vitesse angulaire du plateau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,2 rad·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "240 rad·s⁻¹",
+          "misconceptionTag": "phys.cin.abscisse-curviligne-en-degres"
+        },
+        {
+          "id": "c",
+          "text": "0,67 rad·s⁻¹",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "d",
+          "text": "1,0 rad·s⁻¹",
+          "misconceptionTag": "phys.cin.angle-multiplie-par-duree"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "120° = 2π/3 rad ≈ 2,09 rad. ω = 2,09 / 0,50 ≈ 4,2 rad·s⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une courroie, sans glissement, relie une poulie de rayon 12 cm, à 5,0 Hz, à une poulie de rayon 3,0 cm. Quelle est la fréquence de la petite poulie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,25 Hz",
+          "misconceptionTag": "phys.rot.rapport-courroie-inverse"
+        },
+        {
+          "id": "b",
+          "text": "5,0 Hz",
+          "misconceptionTag": "phys.rot.courroie-meme-vitesse-angulaire"
+        },
+        {
+          "id": "c",
+          "text": "14 Hz",
+          "misconceptionTag": "phys.rot.rayons-en-difference"
+        },
+        {
+          "id": "d",
+          "text": "20 Hz"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les bords ont la même vitesse linéaire : N₁·R₁ = N₂·R₂, soit N₂ = 5,0 × 12 / 3,0 = 20 Hz.",
+      "difficulty": 1
+    }
+  ]
+}

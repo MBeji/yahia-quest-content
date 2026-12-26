@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître de l'infini",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Soit a > 0 et uₙ = √(4n² + an) − 2n.\nPour quelle valeur de a la limite de (uₙ) est-elle égale à 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "18",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ = an/(√(4n² + an) + 2n). Pour n ≥ 1, en divisant par n : a/(√(4 + a/n) + 2), qui tend vers a/4. Donc a/4 = 3 et a = 12 ✓. 6 oublie le +2n du dénominateur, 18 garde 4 au lieu de √4, et 3 confond a avec la limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des réels a pour lesquels la suite de terme général (a − 2)ⁿ converge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]1 ; 3[",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "b",
+          "text": "[1 ; 3]",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "c",
+          "text": "]−1 ; 1]",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "]1 ; 3]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "qⁿ converge quand −1 < q ≤ 1. Ici q = a − 2, donc 1 < a ≤ 3 ✓. En a = 3 la suite vaut 1 ; en a = 1 elle vaut (−1)ⁿ et diverge. ]−1 ; 1] donne les valeurs de q, pas de a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la limite de uₙ = 2ⁿ − 3ⁿ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.ana.infini-moins-infini-nul"
+        },
+        {
+          "id": "b",
+          "text": "−1",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.lim.cas-non-couvert-conclu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ = 3ⁿ((2/3)ⁿ − 1). Le premier facteur tend vers +∞ et le second vers −1 : le produit tend vers −∞ ✓. −1 oublie le facteur 3ⁿ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un triangle équilatéral de périmètre 3, on joint les milieux des côtés et on retire le triangle central. On recommence dans chaque triangle restant. La figure montre l'étape 2.\nQuand n tend vers +∞, que deviennent, à l'étape n, l'aire restante et la somme des périmètres des triangles restants ?\n<svg viewBox=\"0 -30 340 256\">\n<title>Le triangle après deux étapes : neuf petits triangles colorés</title>\n<polygon points=\"40.0,200.0 105.0,200.0 72.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,200.0 170.0,200.0 137.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"72.5,143.7 137.5,143.7 105.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,200.0 235.0,200.0 202.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"235.0,200.0 300.0,200.0 267.5,143.7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"202.5,143.7 267.5,143.7 235.0,87.4\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"105.0,87.4 170.0,87.4 137.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"170.0,87.4 235.0,87.4 202.5,31.1\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<polygon points=\"137.5,31.1 202.5,31.1 170.0,-25.2\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/>\n<text x=\"170.0\" y=\"216.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">étape 2</text>\n</svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "aire → 0, périmètres → 0",
+          "misconceptionTag": "math.suite.limite-qn-mal-classee"
+        },
+        {
+          "id": "b",
+          "text": "aire → 0, périmètres → +∞"
+        },
+        {
+          "id": "c",
+          "text": "aire → 2/3 de celle du départ, périmètres → +∞",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "aire → 2/3 de celle du départ, périmètres → 6",
+          "misconceptionTag": "math.suite.somme-limite-mal-calculee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À chaque étape, il reste 3 triangles sur 4 : l'aire est multipliée par 3/4 et tend vers 0. Il y a 3ⁿ triangles de périmètre 3 × (1/2)ⁿ, soit 3 × (3/2)ⁿ au total, qui tend vers +∞ ✓. 2/3 ne retire qu'un triangle central par étape, et 6 n'additionne qu'un petit triangle par étape.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une suite géométrique a pour premier terme 12 et pour raison q, avec |q| < 1. La somme de ses n premiers termes tend vers 30.\nCalcule q (écriture décimale).",
+      "answerKey": {
+        "value": 0.6
+      },
+      "explanation": "La limite est 12/(1 − q) = 30, donc 1 − q = 0,4 et q = 0,6 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit uₙ = (−1)ⁿ + 1/n, n ≥ 1.\nLaquelle de ces suites converge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la suite (uₙ²)"
+        },
+        {
+          "id": "b",
+          "text": "la suite (uₙ)",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        },
+        {
+          "id": "c",
+          "text": "la suite (uₙ − 1/n)",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        },
+        {
+          "id": "d",
+          "text": "la suite (n × uₙ)",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ² = 1 + 2 × (−1)ⁿ/n + 1/n². Comme |2 × (−1)ⁿ/n| = 2/n → 0, uₙ² tend vers 1 ✓. uₙ oscille près de 1 et de −1, uₙ − 1/n vaut (−1)ⁿ et n × uₙ vaut n × (−1)ⁿ + 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "⭐⭐⭐ Boss : La forteresse des ensembles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quel est l'ensemble de définition de f(x) = √(9 − x²)/(x − 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−3 ; 1[ ∪ ]1 ; 3]"
+        },
+        {
+          "id": "b",
+          "text": "]−3 ; 1[ ∪ ]1 ; 3[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "[−3 ; 3]"
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; −3] ∪ [3 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut 9 − x² ≥ 0, soit −3 ≤ x ≤ 3, et x ≠ 1. L'ensemble est [−3 ; 1[ ∪ ]1 ; 3] ✓. Aux bornes −3 et 3 le radicande est nul, ce qui est permis. Garder [−3 ; 3], c'est oublier que le dénominateur s'annule en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure donne la courbe C d'une fonction f ; un point plein est atteint, un point creux ne l'est pas.\n<svg viewBox=\"0 0 355 207\">\n<title>Deux segments : l'un du point plein (−4 ; −2) au point plein (−1 ; −0,5), l'autre du point plein (1 ; 0,5) au point creux (4 ; 2)</title>\n<line x1=\"20\" y1=\"103.4\" x2=\"332.8\" y2=\"103.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"176.4\" y1=\"191.8\" x2=\"176.4\" y2=\"15\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"332.8,103.4 324.8,99.4 324.8,107.4\" fill=\"#0f172a\"/>\n<polygon points=\"176.4,15 172.4,23 180.4,23\" fill=\"#0f172a\"/>\n<line x1=\"40.4\" y1=\"106.4\" x2=\"40.4\" y2=\"100.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"40.4\" y=\"96.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text>\n<line x1=\"142.4\" y1=\"106.4\" x2=\"142.4\" y2=\"100.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"142.4\" y=\"96.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text>\n<line x1=\"210.4\" y1=\"106.4\" x2=\"210.4\" y2=\"100.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"210.4\" y=\"118.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text>\n<line x1=\"312.4\" y1=\"106.4\" x2=\"312.4\" y2=\"100.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n<text x=\"312.4\" y=\"118.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text>\n<polyline points=\"210.4,86.4 211.25,85.98 212.1,85.55 212.95,85.12 213.8,84.7 214.65,84.28 215.5,83.85 216.35,83.43 217.2,83 218.05,82.58 218.9,82.15 219.75,81.73 220.6,81.3 221.45,80.88 222.3,80.45 223.15,80.03 224,79.6 224.85,79.18 225.7,78.75 226.55,78.33 227.4,77.9 228.25,77.47 229.1,77.05 229.95,76.62 230.8,76.2 231.65,75.78 232.5,75.35 233.35,74.93 234.2,74.5 235.05,74.08 235.9,73.65 236.75,73.22 237.6,72.8 238.45,72.38 239.3,71.95 240.15,71.53 241,71.1 241.85,70.68 242.7,70.25 243.55,69.83 244.4,69.4 245.25,68.97 246.1,68.55 246.95,68.12 247.8,67.7 248.65,67.28 249.5,66.85 250.35,66.43 251.2,66 252.05,65.58 252.9,65.15 253.75,64.72 254.6,64.3 255.45,63.88 256.3,63.45 257.15,63.03 258,62.6 258.85,62.18 259.7,61.75 260.55,61.33 261.4,60.9 262.25,60.48 263.1,60.05 263.95,59.62 264.8,59.2 265.65,58.78 266.5,58.35 267.35,57.93 268.2,57.5 269.05,57.08 269.9,56.65 270.75,56.23 271.6,55.8 272.45,55.38 273.3,54.95 274.15,54.53 275,54.1 275.85,53.68 276.7,53.25 277.55,52.83 278.4,52.4 279.25,51.98 280.1,51.55 280.95,51.12 281.8,50.7 282.65,50.28 283.5,49.85 284.35,49.43 285.2,49 286.05,48.58 286.9,48.15 287.75,47.73 288.6,47.3 289.45,46.88 290.3,46.45 291.15,46.03 292,45.6 292.85,45.18 293.7,44.75 294.55,44.33 295.4,43.9 296.25,43.48 297.1,43.05 297.95,42.62 298.8,42.2 299.65,41.78 300.5,41.35 301.35,40.93 302.2,40.5 303.05,40.08 303.9,39.65 304.75,39.23 305.6,38.8 306.45,38.38 307.3,37.95 308.15,37.53 309,37.1 309.85,36.68 310.7,36.25 311.55,35.83 312.4,35.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<polyline points=\"40.4,171.4 41.25,170.98 42.1,170.55 42.95,170.12 43.8,169.7 44.65,169.27 45.5,168.85 46.35,168.43 47.2,168 48.05,167.57 48.9,167.15 49.75,166.73 50.6,166.3 51.45,165.88 52.3,165.45 53.15,165.02 54,164.6 54.85,164.18 55.7,163.75 56.55,163.32 57.4,162.9 58.25,162.48 59.1,162.05 59.95,161.62 60.8,161.2 61.65,160.77 62.5,160.35 63.35,159.93 64.2,159.5 65.05,159.07 65.9,158.65 66.75,158.23 67.6,157.8 68.45,157.38 69.3,156.95 70.15,156.52 71,156.1 71.85,155.68 72.7,155.25 73.55,154.82 74.4,154.4 75.25,153.98 76.1,153.55 76.95,153.12 77.8,152.7 78.65,152.27 79.5,151.85 80.35,151.43 81.2,151 82.05,150.57 82.9,150.15 83.75,149.73 84.6,149.3 85.45,148.88 86.3,148.45 87.15,148.03 88,147.6 88.85,147.18 89.7,146.75 90.55,146.32 91.4,145.9 92.25,145.48 93.1,145.05 93.95,144.62 94.8,144.2 95.65,143.78 96.5,143.35 97.35,142.93 98.2,142.5 99.05,142.07 99.9,141.65 100.75,141.23 101.6,140.8 102.45,140.38 103.3,139.95 104.15,139.53 105,139.1 105.85,138.68 106.7,138.25 107.55,137.82 108.4,137.4 109.25,136.98 110.1,136.55 110.95,136.12 111.8,135.7 112.65,135.28 113.5,134.85 114.35,134.43 115.2,134 116.05,133.57 116.9,133.15 117.75,132.73 118.6,132.3 119.45,131.88 120.3,131.45 121.15,131.03 122,130.6 122.85,130.18 123.7,129.75 124.55,129.32 125.4,128.9 126.25,128.48 127.1,128.05 127.95,127.62 128.8,127.2 129.65,126.78 130.5,126.35 131.35,125.93 132.2,125.5 133.05,125.07 133.9,124.65 134.75,124.23 135.6,123.8 136.45,123.38 137.3,122.95 138.15,122.53 139,122.1 139.85,121.68 140.7,121.25 141.55,120.82 142.4,120.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n<circle cx=\"210.4\" cy=\"86.4\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n<circle cx=\"312.4\" cy=\"35.4\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n<circle cx=\"142.4\" cy=\"120.4\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n<circle cx=\"40.4\" cy=\"171.4\" r=\"3.8\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n<text x=\"268.2\" y=\"38.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text>\n<line x1=\"210.4\" y1=\"103.4\" x2=\"210.4\" y2=\"86.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<line x1=\"312.4\" y1=\"103.4\" x2=\"312.4\" y2=\"35.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<line x1=\"142.4\" y1=\"103.4\" x2=\"142.4\" y2=\"120.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<line x1=\"40.4\" y1=\"103.4\" x2=\"40.4\" y2=\"171.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n</svg>\nQuels sont l'ensemble de définition D de f et sa parité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D = [−4 ; −1] ∪ [1 ; 4] ; f est impaire",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "b",
+          "text": "D = [−4 ; −1] ∪ [1 ; 4[ ; f est impaire"
+        },
+        {
+          "id": "c",
+          "text": "D = [−4 ; −1] ∪ [1 ; 4[ ; f n'est ni paire ni impaire"
+        },
+        {
+          "id": "d",
+          "text": "D = ]−4 ; −1] ∪ [1 ; 4] ; f n'est ni paire ni impaire",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit les abscisses des arcs : de −4 (point plein) à −1, puis de 1 à 4 (point creux), donc D = [−4 ; −1] ∪ [1 ; 4[ ✓. Le réel −4 appartient à D et pas 4 : D ne contient pas l'opposé de chacun de ses réels, donc f n'est ni paire ni impaire, malgré l'allure symétrique des deux arcs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit k(x) = √(x² − 6x + 13) sur ℝ. Quel est le minimum de k ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "x² − 6x + 13 = (x − 3)² + 4 a pour minimum 4, atteint en 3. La racine carrée garde l'ordre des nombres positifs : le minimum de k est √4 = 2 ✓, et non 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = |x − 1| + |x + 3|. Pour quelles valeurs de x a-t-on f(x) = 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −2 ou x = 4"
+        },
+        {
+          "id": "b",
+          "text": "x = −4 ou x = 2"
+        },
+        {
+          "id": "c",
+          "text": "x = −4 ou x = 4"
+        },
+        {
+          "id": "d",
+          "text": "x = −2 ou x = 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≥ 1, f(x) = 2x + 2 = 6 donne x = 2. Pour x ≤ −3, f(x) = −2x − 2 = 6 donne x = −4. Entre −3 et 1, f vaut 4 et n'atteint pas 6. D'où x = −4 ou x = 2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g(x) = (2x² + 5)/(x² + 1) sur ℝ. Quels sont les extremums de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "maximum 5, minimum 2",
+          "misconceptionTag": "math.fn.majorant-confondu-avec-extremum"
+        },
+        {
+          "id": "b",
+          "text": "maximum 3, aucun minimum",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "minimum 2, aucun maximum"
+        },
+        {
+          "id": "d",
+          "text": "maximum 5, aucun minimum"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g(x) = 2 + 3/(x² + 1). Comme 0 < 3/(x² + 1) ≤ 3, on a 2 < g(x) ≤ 5. La valeur 5 est atteinte en 0 ; 2 est un minorant jamais atteint : il n'y a pas de minimum ✓. Le nombre 3 majore seulement le terme ajouté à 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels x la partie entière du nombre 2x + 1 est-elle égale à 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; 3/2["
+        },
+        {
+          "id": "b",
+          "text": "]1 ; 3/2]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "[1 ; 2["
+        },
+        {
+          "id": "d",
+          "text": "[3/2 ; 2["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E(2x + 1) = 3 équivaut à 3 ≤ 2x + 1 < 4, soit 2 ≤ 2x < 3, donc 1 ≤ x < 3/2 ✓. Il faut diviser les deux bornes par 2 après avoir retranché 1.",
+      "difficulty": 3
+    }
+  ]
+}

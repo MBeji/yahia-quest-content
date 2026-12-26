@@ -1,0 +1,200 @@
+{
+  "title": "⭐ Exercice : Premiers flux, premiers comptes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La librairie Zitouna reçoit un virement de 80 D d'un client. Dans ce flux de monnaie, que représente son compte Banque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La destination, donc l'emploi"
+        },
+        {
+          "id": "b",
+          "text": "L'origine, donc l'emploi",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+        },
+        {
+          "id": "c",
+          "text": "L'origine, donc la ressource"
+        },
+        {
+          "id": "d",
+          "text": "La destination, donc la ressource",
+          "misconceptionTag": "gestion.flux.emploi-ressource-inverses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'argent arrive sur le compte Banque : c'est le point d'arrivée du flux, donc la destination, et la destination implique un emploi.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La parfumerie Yasmina note cinq mouvements. Coche tous les flux réels.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La livraison de flacons par un grossiste"
+        },
+        {
+          "id": "b",
+          "text": "L'intervention d'un plombier dans la boutique"
+        },
+        {
+          "id": "c",
+          "text": "Le chèque remis au grossiste"
+        },
+        {
+          "id": "d",
+          "text": "Le transport de ses colis par un livreur"
+        },
+        {
+          "id": "e",
+          "text": "Le bon de commande envoyé au grossiste"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les flacons sont des biens ; la plomberie et le transport sont des services : ce sont des flux réels. Le chèque est un moyen de règlement : flux financier. Le bon de commande ne déplace encore rien : aucun flux.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Le fleuriste Mabrouk réalise quatre opérations. Associe chacune à son analyse.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Il achète des roses en espèces"
+        },
+        {
+          "id": "l2",
+          "text": "Il vend des bouquets contre un chèque déposé"
+        },
+        {
+          "id": "l3",
+          "text": "Il retire de l'argent de la banque pour la caisse"
+        },
+        {
+          "id": "l4",
+          "text": "Il paie le loyer par chèque"
+        },
+        {
+          "id": "r1",
+          "text": "Emploi : Achats ; ressource : Caisse"
+        },
+        {
+          "id": "r2",
+          "text": "Emploi : Banque ; ressource : Ventes"
+        },
+        {
+          "id": "r3",
+          "text": "Emploi : Caisse ; ressource : Banque"
+        },
+        {
+          "id": "r4",
+          "text": "Emploi : Loyer ; ressource : Banque"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Dans chaque cas, on cherche où arrive la valeur (emploi) et d'où elle part (ressource). Pour le retrait, l'argent quitte la banque et arrive dans la caisse.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes de la méthode d'analyse d'une opération.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer les flux et leur montant"
+        },
+        {
+          "id": "b",
+          "text": "Chercher si l'argent circule le jour même"
+        },
+        {
+          "id": "c",
+          "text": "Désigner l'emploi et la ressource"
+        },
+        {
+          "id": "d",
+          "text": "Vérifier l'égalité des débits et des crédits"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On part des faits (les flux), on regarde si le règlement est immédiat ou différé, on nomme les comptes, puis on contrôle l'égalité des totaux.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'atelier de couture Mejri règle trois opérations : tissu acheté 420 D par chèque, transport 35 D en espèces, salaire 600 D par virement. Quel est le total des emplois, en D ?",
+      "answerKey": {
+        "value": 1055,
+        "unit": "D"
+      },
+      "explanation": "Les emplois sont les destinations : Achats 420, Transport 35, Salaires 600. Total = 420 + 35 + 600 = 1 055 D. Les ressources (Banque et Caisse) font aussi 1 055 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La boulangerie Ayari sort de l'argent quatre fois. Laquelle de ces sorties est une charge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'achat d'un four à pain pour le fournil",
+          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
+        },
+        {
+          "id": "b",
+          "text": "La réparation du pétrin par un technicien"
+        },
+        {
+          "id": "c",
+          "text": "Le remboursement d'une part d'un emprunt",
+          "misconceptionTag": "gestion.flux.argent-pris-pour-charge-ou-produit"
+        },
+        {
+          "id": "d",
+          "text": "Le règlement d'une farine livrée à crédit",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La réparation est un service consommé : emploi définitif, donc charge. Le four dure des années. Rembourser l'emprunt et régler la farine diminuent des dettes : la farine a déjà été inscrite en achat à sa livraison.",
+      "difficulty": 2
+    }
+  ]
+}

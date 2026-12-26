@@ -1,0 +1,121 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de l'atelier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux mesures sur un moteur, dans la zone linéaire : (0,20 A ; 7,1 V) et (0,50 A ; 8,9 V). Quelle tension faut-il lui appliquer pour qu'il absorbe 0,80 A, en V, au dixième ?",
+      "answerKey": {
+        "value": 10.7,
+        "unit": "V"
+      },
+      "explanation": "r′ = (8,9 − 7,1) / (0,50 − 0,20) = 6,0 Ω ; E′ = 7,1 − 6,0 × 0,20 = 5,9 V. Pour 0,80 A : U = 5,9 + 6,0 × 0,80 = 10,7 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure montre les caractéristiques d'un même moteur, en marche (1) et bloqué (2). Que valent E′ et r′ ?\n<svg viewBox=\"0 0 290 245\"><title>Moteur en marche (1) et bloqué (2)</title><path d=\"M95.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M145.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M195.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M245.0 220.0 V28.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 172.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 124.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 76.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45.0 28.0 H245.0\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M45 220 H259.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M263.0 220.0 L254.0 224.5 L254.0 215.5 Z\" fill=\"#0f172a\"/><path d=\"M45 220 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M45.0 14.0 L49.5 23.0 L40.5 23.0 Z\" fill=\"#0f172a\"/><path d=\"M95.0 100 L245.0 28\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M95.0 100 L45 124\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M45 220 L245.0 124\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><g font-size=\"11\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"95.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,1</text><text x=\"145.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,2</text><text x=\"195.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,3</text><text x=\"245.0\" y=\"236.0\" text-anchor=\"middle\" fill=\"#0f172a\">0,4</text><text x=\"37.0\" y=\"176.0\" text-anchor=\"end\" fill=\"#0f172a\">2</text><text x=\"37.0\" y=\"128.0\" text-anchor=\"end\" fill=\"#0f172a\">4</text><text x=\"37.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#0f172a\">6</text><text x=\"37.0\" y=\"32.0\" text-anchor=\"end\" fill=\"#0f172a\">8</text><text x=\"53.0\" y=\"20.0\" text-anchor=\"start\" fill=\"#0f172a\">U (V)</text><text x=\"255.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#0f172a\">I (A)</text><text x=\"37.0\" y=\"234.0\" text-anchor=\"end\" fill=\"#0f172a\">0</text><text x=\"170.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f6e56\">(1)</text><text x=\"195.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#c2410c\">(2)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "E′ = 0 V et r′ = 10 Ω",
+          "misconceptionTag": "phys.rec.fcem-moteur-bloque"
+        },
+        {
+          "id": "b",
+          "text": "E′ = 4,0 V et r′ = 20 Ω",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        },
+        {
+          "id": "c",
+          "text": "E′ = 8,0 V et r′ = 10 Ω",
+          "misconceptionTag": "phys.rec.fcem-resistance-mal-lues"
+        },
+        {
+          "id": "d",
+          "text": "E′ = 4,0 V et r′ = 10 Ω"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E′ se lit en prolongeant la droite (1) : 4,0 V. r′ est la pente, commune aux deux droites : sur (2), 4,0 V pour 0,40 A donne 10 Ω. Le quotient 8,0 / 0,40 = 20 Ω n'est pas r′, car (1) ne passe pas par l'origine.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électrolyseur (E′ = 2,0 V, r′ = 2,0 Ω) est sous U = 5,0 V pendant 20 min. Quelle énergie est dégagée en chaleur par effet Joule, en J ?",
+      "answerKey": {
+        "value": 5400,
+        "unit": "J"
+      },
+      "explanation": "I = (U − E′) / r′ = (5,0 − 2,0) / 2,0 = 1,5 A. Durée : 20 min = 1 200 s. E_th = r′·I²·Δt = 2,0 × 1,5² × 1 200 = 5400 J.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur reste en zone linéaire, E′ inchangée. Son intensité double. Comment varient la puissance utile et la puissance Joule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utile × 2 ; Joule × 4"
+        },
+        {
+          "id": "b",
+          "text": "Utile × 2 ; Joule × 2",
+          "misconceptionTag": "phys.rec.puissances-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Utile × 4 ; Joule × 4",
+          "misconceptionTag": "phys.rec.puissances-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Utile × 4 ; Joule × 2",
+          "misconceptionTag": "phys.rec.puissances-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La puissance utile E′·I est proportionnelle à I : elle est multipliée par 2. La puissance Joule r′·I² dépend du carré de I : elle est multipliée par 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En 10 min, un électrolyseur traversé par 1,2 A sous 5,0 V transforme 1 440 J en énergie chimique. Quelle est sa résistance interne, en Ω, au dixième ?",
+      "answerKey": {
+        "value": 2.5,
+        "unit": "Ω"
+      },
+      "explanation": "E′ = E_u / (I·Δt) = 1 440 / (1,2 × 600) = 2,0 V. Puis r′ = (U − E′) / I = (5,0 − 2,0) / 1,2 = 2,5 Ω.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un moteur (E′ = 10 V en marche, r′ = 4,0 Ω) est sous 12 V et absorbe 0,50 A. Son arbre se bloque alors qu'il reste sous 12 V. Quelle intensité le traverse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50 A",
+          "misconceptionTag": "phys.rec.fcem-moteur-bloque"
+        },
+        {
+          "id": "b",
+          "text": "2,5 A",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "3,0 A"
+        },
+        {
+          "id": "d",
+          "text": "5,5 A",
+          "misconceptionTag": "phys.rec.chute-interne-oubliee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Bloqué, E′ = 0 : le moteur est un résistor r′, donc I = 12 / 4,0 = 3,0 A, soit six fois plus qu'en marche. Il s'échauffe fortement et peut se détériorer.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "⭐ Facile : Premiers décomptes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Quelle écriture est égale au produit 8 × 7 × 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₈³"
+        },
+        {
+          "id": "b",
+          "text": "8³",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "A₈³"
+        },
+        {
+          "id": "d",
+          "text": "A₈⁶"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Trois facteurs qui diminuent à partir de 8 : c'est A₈³. 8³ répète le même facteur, C₈³ divise ce produit par 3!, et A₈⁶ a six facteurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle égalité est vraie pour tout entier n ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n! = n(n − 1) × (n − 2)!"
+        },
+        {
+          "id": "b",
+          "text": "n!/(n − 2)! = (n/(n − 2))!"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)! = (n + 1) × n × (n − 2)!"
+        },
+        {
+          "id": "d",
+          "text": "(2n)! = 2 × n × (n − 1)!"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La factorielle n! commence par n puis (n − 1), suivis du produit (n − 2)!. Une fraction de factorielles ne se simplifie pas en factorielle d'une fraction ; (n + 1)! exige aussi le facteur n − 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un pupitre, chaque voyant est allumé ou éteint. Quel nombre minimal de voyants permet de coder 40 messages différents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "7",
+          "misconceptionTag": "math.prob.applications-base-exposant-inverses"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec p voyants on obtient 2ᵖ signaux. 2⁵ = 32 ne suffit pas et 2⁶ = 64 suffit : il en faut 6. Chercher p² ≥ 40, qui mène à 7, échange la base et l'exposant.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On prélève simultanément 2 résistances dans une boîte de 10. Une copie écrit : « 10 × 9 = 90 prélèvements ». Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle compte chaque paire deux fois"
+        },
+        {
+          "id": "b",
+          "text": "Elle permet de tirer deux fois la même",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Elle devait ajouter 10 et 9",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "Elle devait élever 10 au carré",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un prélèvement simultané n'a pas d'ordre : {r ; s} est compté une fois comme r puis s, et une fois comme s puis r. Il y en a C₁₀² = 90/2 = 45.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un lot contient 5 relais neufs et 4 relais usagés. On en prélève 3 simultanément. Quels prélèvements le calcul C₄¹ × C₅² + C₅³ compte-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ceux avec au moins un usagé",
+          "misconceptionTag": "math.prob.contraire-au-moins-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "Ceux avec au plus un usagé"
+        },
+        {
+          "id": "c",
+          "text": "Ceux avec exactement un usagé"
+        },
+        {
+          "id": "d",
+          "text": "Ceux avec au plus un neuf"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C₄¹ × C₅² compte 1 usagé et 2 neufs ; C₅³ compte 3 neufs, donc aucun usagé. Les deux cas réunis donnent 0 ou 1 usagé, c'est-à-dire au plus un usagé : 40 + 10 = 50 prélèvements.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Que vaut C₄₀¹ + C₄₀³⁹ ? Saisir un nombre.",
+      "answerKey": {
+        "value": 80
+      },
+      "explanation": "C₄₀¹ = 40. Par symétrie, C₄₀³⁹ = C₄₀¹ = 40. La somme vaut donc 80.",
+      "difficulty": 1
+    }
+  ]
+}

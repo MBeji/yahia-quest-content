@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐⭐ Boss : Le gardien des raccords",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = 1 si x ≥ 0 et f(x) = −1 si x < 0. Pour laquelle de ces fonctions g la somme f + g est-elle continue en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = 1 si x ≥ 0 et 1 si x < 0"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = 2 si x ≥ 0 et 0 si x < 0"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = 0 si x ≥ 0 et −2 si x < 0"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = 0 si x ≥ 0 et 2 si x < 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut que f + g prenne la même valeur des deux côtés de 0. Avec g = 0 puis 2, la somme vaut 1 + 0 = 1 à droite et −1 + 2 = 1 à gauche : elle est constante. Les autres sommes valent 2 et 0, 3 et −1, ou 1 et −3 : un saut subsiste. Une somme peut donc être continue sans que f le soit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = |x² − 4|. Quelle est l'image f([−1 ; 3]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−4 ; 5]"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 4]"
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 5]"
+        },
+        {
+          "id": "d",
+          "text": "[3 ; 5]",
+          "misconceptionTag": "math.fn.image-intervalle-par-les-bornes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction x ↦ x² − 4 décroît sur [−1 ; 0] puis croît sur [0 ; 3] : ses valeurs vont de −4 à 5. La valeur absolue transforme [−4 ; 0] en [0 ; 4], inclus dans [0 ; 5]. L'image est [0 ; 5]. [3 ; 5] ne garde que les images des bornes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "P(x) = 2x³ − 6x + 1 prend les valeurs −3, 5, 1, −3 et 5 en −2, −1, 0, 1 et 2. Combien l'équation P(x) = 0 a-t-elle de solutions réelles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "P est continu et change de signe sur [−2 ; −1], sur [0 ; 1] et sur [1 ; 2] : au moins trois solutions distinctes. Un polynôme de degré 3 en a au plus trois. Il y en a exactement trois. Comparer seulement P(−2) et P(2) n'en garantit qu'une. Le réel 1 est commun à deux intervalles, mais P(1) = −3 ≠ 0 : les solutions sont bien distinctes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose h(x) = √(x + 3) − x². Dans lequel de ces intervalles l'équation √(x + 3) = x² a-t-elle à coup sûr une solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−1 ; 0]"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "[1 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2 ; 3]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h est continue sur [−3 ; +∞[. h(−1) = √2 − 1 > 0, h(0) = √3 > 0, h(1) = 1 > 0, h(2) = √5 − 4 < 0 et h(3) = √6 − 9 < 0. Le changement de signe a lieu entre 1 et 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "E désigne la partie entière. Laquelle de ces fonctions est continue en 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x − 1) E(x)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ E(x) + (x − 2)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ E(x) − (x − 2)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (x − 2) E(x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En 2, (x − 2)E(x) vaut 0. Près de 2, E(x) vaut 1 ou 2 et x − 2 est petit : le produit reste proche de 0 des deux côtés. Les trois autres valent 2 en x = 2 si l'on compte E(2) = 2 (1 × 2, 2 + 0, 2 − 0), mais juste à gauche elles sont proches de 1 : elles sautent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = 5 − 2x si x < 1 et f(x) = √(3x + k) si x ≥ 1. Pour quelle valeur de k la fonction f est-elle continue sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = 0"
+        },
+        {
+          "id": "b",
+          "text": "k = 3"
+        },
+        {
+          "id": "c",
+          "text": "k = 6"
+        },
+        {
+          "id": "d",
+          "text": "k = 9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque morceau est continu ; il reste le raccord en 1. À gauche, les valeurs se rapprochent de 5 − 2 = 3 ; à droite, f(1) = √(3 + k). Il faut √(3 + k) = 3, donc 3 + k = 9 et k = 6. Oublier la racine (3 + k = 3) donne 0 ; résoudre √k = 3 donne 9. Prendre pour k la valeur 3 du côté gauche donne f(1) = √6, pas 3.",
+      "difficulty": 3
+    }
+  ]
+}

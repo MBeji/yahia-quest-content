@@ -1,0 +1,150 @@
+{
+  "title": "Révision ⭐⭐ : Réel ou virtuel",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Sur un disque gradué, un élève note pour i = 10°, 25°, 40°, 55° les valeurs r = 80°, 65°, 50°, 35°. Quelle erreur de mesure explique ce tableau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le faisceau incident a été envoyé en sens inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il lit r à partir du miroir et non de la normale"
+        },
+        {
+          "id": "c",
+          "text": "Le rayon réfléchi est sorti du plan d'incidence"
+        },
+        {
+          "id": "d",
+          "text": "Le miroir diffuse la lumière dans toutes les directions",
+          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À chaque ligne, r = 90° − i : c'est l'angle entre le rayon réfléchi et le miroir. Depuis la normale, on lirait r = i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un faisceau convergent se réfléchit sur un miroir plan (M₁) et se dirige vers un point B₁. Avant d'atteindre B₁, il rencontre un second miroir plan (M₂). Pour (M₂), quelle est la nature de B₁, et celle de l'image finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ est un objet réel, l'image finale est virtuelle",
+          "misconceptionTag": "phys.lent.reel-virtuel-confondus"
+        },
+        {
+          "id": "b",
+          "text": "B₁ est un objet réel, l'image finale est réelle",
+          "misconceptionTag": "phys.lent.reel-virtuel-confondus"
+        },
+        {
+          "id": "c",
+          "text": "B₁ est un objet virtuel, l'image finale est réelle"
+        },
+        {
+          "id": "d",
+          "text": "B₁ est un objet virtuel, l'image finale est virtuelle",
+          "misconceptionTag": "phys.lent.reel-virtuel-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après (M₁), le faisceau est encore convergent. (M₂) l'intercepte avant B₁ : seuls les prolongements des rayons passent par B₁, objet virtuel pour (M₂). Les rayons renvoyés par (M₂) se croisent vraiment : l'image finale est réelle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "De jour, depuis la rue, on voit surtout le reflet de la rue dans la vitre d'une pièce, et mal l'intérieur. La nuit, dans la rue sombre, on voit très bien la pièce éclairée à travers la même vitre. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le jour, le reflet de la rue couvre la faible lumière de la pièce"
+        },
+        {
+          "id": "b",
+          "text": "Le jour, la vitre réfléchit une plus grande part de la lumière"
+        },
+        {
+          "id": "c",
+          "text": "Le jour, la vitre diffuse dans tous les sens la lumière de la pièce",
+          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
+        },
+        {
+          "id": "d",
+          "text": "La nuit, la vitre ne réfléchit plus du tout la lumière qu'elle reçoit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La vitre fait toujours la même réflexion vitreuse, partielle. Ce qui change, c'est la lumière reçue : le jour, la rue est très éclairée et la part réfléchie l'emporte sur la lumière venue de la pièce ; la nuit, c'est l'inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une flèche de 3,0 cm est placée perpendiculairement à un miroir plan, sa pointe tournée vers lui. Comment est son image ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Longue de 3,0 cm, la pointe tournée à l'opposé du miroir",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Longue de 1,5 cm, la pointe tournée vers le miroir",
+          "misconceptionTag": "phys.opt.image-miroir-taille-changee"
+        },
+        {
+          "id": "c",
+          "text": "Longue de 3,0 cm, la pointe tournée vers le miroir"
+        },
+        {
+          "id": "d",
+          "text": "Longue de 6,0 cm, la pointe tournée vers le miroir",
+          "misconceptionTag": "phys.opt.image-miroir-taille-changee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La symétrie par rapport au plan du miroir conserve la longueur. La pointe, plus proche du miroir que la queue, a son image plus proche du miroir : les deux pointes se font face.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les yeux d'une élève sont à 1,66 m du sol. Le bord inférieur d'un grand miroir vertical est à 0,90 m du sol. À quelle hauteur au-dessus du sol, en m, est le point le plus bas de son corps qu'elle voit dans le miroir ?",
+      "answerKey": {
+        "value": 0.14,
+        "tolerance": 0.005,
+        "unit": "m"
+      },
+      "explanation": "Le point d'incidence du rayon est à mi-hauteur entre les yeux et le point vu. Au plus bas, (1,66 + h) / 2 = 0,90, soit h = 0,14 m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une glace est faite d'une plaque de verre dont la face arrière porte une couche de métal. En la regardant de biais, on voit d'une bougie une image vive et une image pâle, un peu décalées. D'où viennent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pâle : de la couche de métal ; vive : de la face avant du verre"
+        },
+        {
+          "id": "b",
+          "text": "Pâle : de la face avant du verre ; vive : de la couche de métal"
+        },
+        {
+          "id": "c",
+          "text": "Pâle : d'une diffusion par le métal ; vive : de la face avant",
+          "misconceptionTag": "phys.opt.diffusion-prise-pour-reflexion"
+        },
+        {
+          "id": "d",
+          "text": "Pâle : de la face arrière peinte ; vive : de la face avant du verre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La face avant du verre fait une réflexion vitreuse, partielle : image pâle. La couche métallique renvoie presque toute la lumière reçue : image vive.",
+      "difficulty": 2
+    }
+  ]
+}

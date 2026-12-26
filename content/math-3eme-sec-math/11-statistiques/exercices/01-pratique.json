@@ -1,0 +1,95 @@
+{
+  "title": "⭐ Exercice : Premiers indicateurs",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On a relevé 15 temps d'attente en minutes, rangés : 3, 5, 6, 8, 9, 9, 10, 12, 13, 15, 16, 18, 21, 22, 27. Le troisième quartile est la valeur de rang [3N/4] + 1. Donne Q₃.",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "[45/4] + 1 = 11 + 1 = 12. La 12ᵉ valeur est 18.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le diagramme en boite des durées d'appel, en minutes, d'un standard donne : plus petite valeur 8, Q₁ = 14, médiane 17, Q₃ = 26, plus grande valeur 40. Lequel de ces intervalles contient environ un quart des appels, les plus longs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[17, 26]"
+        },
+        {
+          "id": "b",
+          "text": "[14, 26]"
+        },
+        {
+          "id": "c",
+          "text": "[17, 40]"
+        },
+        {
+          "id": "d",
+          "text": "[26, 40]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Environ un quart des valeurs sont au-dessus de Q₃ = 26, jusqu'au maximum 40. [17, 40] en contient environ la moitié.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une machine remplit des bouteilles : la moyenne est 1 500 mL et l'écart type 18 mL. Calcule l'écart type relatif, en pourcentage.",
+      "answerKey": {
+        "value": 1.2
+      },
+      "explanation": "σ/X̄ = 18/1500 = 0,012, soit 1,2 %.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une ville, les températures d'un mois, en °C, ont pour moyenne 20 et pour écart type 5. On les convertit en degrés Fahrenheit par y = 1,8x + 32. Quels sont la moyenne et l'écart type obtenus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "68 et 9"
+        },
+        {
+          "id": "b",
+          "text": "68 et 41",
+          "misconceptionTag": "math.stat.ecart-type-modifie-par-translation"
+        },
+        {
+          "id": "c",
+          "text": "68 et 5"
+        },
+        {
+          "id": "d",
+          "text": "36 et 9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ȳ = 1,8 × 20 + 32 = 68. L'écart type est multiplié par 1,8 sans ajout de 32 : 9.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La production d'une fromagerie vaut 640 kg en 2012, année de base. Son indice en 2019 est 135. Quelle est la production de 2019, en kg ?",
+      "answerKey": {
+        "value": 864
+      },
+      "explanation": "L'indice 135 signifie 135 pour 100 de la base : 640 × 135/100 = 864 kg.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une droite d'ajustement d'une série double, obtenue avec deux points moyens G₁ et G₂, a pour équation y = 0,5x + 3. La moyenne de X est X̄ = 8. Que vaut Ȳ ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Cette droite passe par le point moyen G(X̄ ; Ȳ), donc Ȳ = 0,5 × 8 + 3 = 7.",
+      "difficulty": 1
+    }
+  ]
+}

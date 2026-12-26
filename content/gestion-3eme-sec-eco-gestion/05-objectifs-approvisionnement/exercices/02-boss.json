@@ -1,0 +1,152 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les décisions de l'acheteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Une fonderie achète tout son métal à un seul fournisseur, qui tombe en faillite. Remets les conséquences dans l'ordre où elles se produisent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les clients ne reçoivent pas leurs pièces à temps"
+        },
+        {
+          "id": "b",
+          "text": "Les livraisons de métal s'arrêtent"
+        },
+        {
+          "id": "c",
+          "text": "La réserve de métal s'épuise"
+        },
+        {
+          "id": "d",
+          "text": "Les fours de l'atelier s'arrêtent"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "c", "d", "a"]
+      },
+      "explanation": "La faillite arrête d'abord les livraisons. La réserve se vide ensuite, l'atelier s'arrête, puis les clients attendent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un article, un acheteur décide à la fois de chercher des vendeurs hors du pays, de regrouper ses commandes et de les mettre en concurrence. Selon la matrice, quel article est-ce ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vendu par beaucoup d'entreprises, avec un gain possible énorme",
+          "misconceptionTag": "gestion.approvisionnement.matrice-axes-mal-lus"
+        },
+        {
+          "id": "b",
+          "text": "Vendu par beaucoup d'entreprises, avec un gain possible faible"
+        },
+        {
+          "id": "c",
+          "text": "Vendu par un seul producteur, avec un gain possible minime"
+        },
+        {
+          "id": "d",
+          "text": "Vendu par un seul producteur, avec un gain possible élevé"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Internationaliser, globaliser et mettre en concurrence correspondent à un risque faible et à un profit espéré faible : beaucoup de vendeurs et peu à gagner.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un hôtel compare les retards de deux blanchisseries sur cinq livraisons. Chaque couple se lit (jour promis ; jour réel), en mai. P : (2 ; 2), (5 ; 8), (9 ; 9), (12 ; 16), (20 ; 22). Q : (2 ; 3), (5 ; 6), (9 ; 9), (12 ; 14), (20 ; 20). Combien de jours de retard au total P a-t-elle de plus que Q ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "jours"
+      },
+      "explanation": "Retards de P : 0 + 3 + 0 + 4 + 2 = 9 jours. Retards de Q : 1 + 1 + 0 + 2 + 0 = 4 jours. Écart : 9 − 4 = 5 jours.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un traiteur retient le fournisseur Z pour ses barquettes. X : 90 D le lot, très solides, 8 jours. Y : 70 D, solidité moyenne, 9 jours. Z : 85 D, solidité moyenne, 2 jours. Quel objectif a-t-il placé en premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix d'achat"
+        },
+        {
+          "id": "b",
+          "text": "La qualité"
+        },
+        {
+          "id": "c",
+          "text": "Les délais"
+        },
+        {
+          "id": "d",
+          "text": "La flexibilité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Z n'est ni le moins cher (Y) ni le plus solide (X), mais il livre de loin le plus vite : les délais passent en premier.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un fabricant de conserves peut acheter ses bocaux à Nabeul à 0,500 D ou à l'étranger à 0,480 D, tous frais compris. Qualité identique ; délai de 3 jours à Nabeul, 30 jours irrégulièrement à l'étranger. Il veut avant tout ne jamais arrêter sa chaîne. Que choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étranger, car le coût par bocal y est le plus bas",
+          "misconceptionTag": "gestion.approvisionnement.prix-seul-critere"
+        },
+        {
+          "id": "b",
+          "text": "L'étranger, car il peut apporter des innovations utiles"
+        },
+        {
+          "id": "c",
+          "text": "Nabeul, car à conditions égales on retient un vendeur local"
+        },
+        {
+          "id": "d",
+          "text": "Nabeul, car ses délais sont courts et sans surprise"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La priorité est la continuité des livraisons : des livraisons courtes et régulières la servent mieux qu'un gain de 0,020 D par bocal. L'étranger n'est pas toujours le plus sûr. Les conditions ne sont pas égales (prix et délais diffèrent) : la règle du vendeur local ne s'applique pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une boulangerie industrielle relit ses notes du mois. Coche tous les constats qui annoncent un risque de rupture des livraisons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son unique producteur de levure perd de l'argent depuis trois ans"
+        },
+        {
+          "id": "b",
+          "text": "Le sucre coûte 2 % de plus que l'an dernier, chez ses trois vendeurs"
+        },
+        {
+          "id": "c",
+          "text": "Les œufs livrés sont un peu plus petits que prévu"
+        },
+        {
+          "id": "d",
+          "text": "Personne n'a prévu les besoins de beurre pour la forte saison"
+        },
+        {
+          "id": "e",
+          "text": "La farine arrive à l'heure, dans un nouvel emballage"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d"]
+      },
+      "explanation": "Un producteur unique fragile peut cesser de livrer, et un besoin non prévu peut ne pas être servi à temps. Le sucre concerne le prix, les œufs la qualité ; la farine arrive normalement.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les secrets de l'infiniment petit",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur une photo au microscope électronique, la barre d'échelle marquée 0,3 µm mesure 15 mm et une mitochondrie mesure 60 mm de long (exemple d'illustration). Quelle est la longueur réelle de la mitochondrie, en µm ?",
+      "answerKey": {
+        "value": 1.2,
+        "unit": "µm",
+        "tolerance": 0.01
+      },
+      "explanation": "La mitochondrie vaut 60 ÷ 15 = 4 fois la barre : 4 × 0,3 = 1,2 µm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici un organite dessiné d'après une photo au microscope électronique. Quel est son rôle ?<svg viewBox=\"0 0 300 170\"><title>Un organite observé au microscope électronique, sans légende</title><path d=\"M70 60 Q150 38 230 60\" fill=\"none\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 82 Q150 60 222 82\" fill=\"none\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 104 Q150 82 214 104\" fill=\"none\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 126 Q150 104 206 126\" fill=\"none\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"66\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"244\" cy=\"60\" r=\"9\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"252\" cy=\"88\" r=\"7\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"98\" r=\"6\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"128\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"150\" r=\"7\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Produire de l'énergie par la respiration",
+          "misconceptionTag": "bio.cellule.organite-structure-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Synthétiser des substances à la lumière",
+          "misconceptionTag": "bio.cellule.organite-structure-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Stocker et faire mûrir des sécrétions"
+        },
+        {
+          "id": "d",
+          "text": "Intervenir dans la division cellulaire",
+          "misconceptionTag": "bio.cellule.organite-structure-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pile de sacs aplatis émettant des vésicules est l'appareil de Golgi : stockage et maturation des produits de sécrétion.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tout ce qu'on trouve aussi bien dans une cellule du pancréas que dans une cellule de feuille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des mitochondries"
+        },
+        {
+          "id": "b",
+          "text": "Un appareil de Golgi"
+        },
+        {
+          "id": "c",
+          "text": "Un réticulum endoplasmique"
+        },
+        {
+          "id": "d",
+          "text": "Une paroi squelettique"
+        },
+        {
+          "id": "e",
+          "text": "Des chloroplastes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Mitochondries, appareil de Golgi et réticulum existent dans les deux ; la paroi et les chloroplastes sont propres à la cellule végétale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Exemple d'illustration : sur des coupes de même surface, on compte 15 mitochondries dans une cellule X et 240 dans une cellule Y. Quelle interprétation est la plus cohérente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y fabrique plus de matière à la lumière",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Y consomme plus d'énergie que la cellule X"
+        },
+        {
+          "id": "c",
+          "text": "Y met plus d'eau en réserve que la cellule X",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        },
+        {
+          "id": "d",
+          "text": "Y est plus protégée par sa paroi que X",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les mitochondries sont le siège de la respiration, qui fournit l'énergie : elles sont nombreuses dans les cellules à activité intense. La fabrication à la lumière revient aux chloroplastes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une cellule qui sécrète des protéines, on bloque l'exocytose (expérience d'illustration). Où les protéines s'accumulent-elles d'abord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans les vésicules issues du Golgi"
+        },
+        {
+          "id": "b",
+          "text": "Dans les pores de la membrane nucléaire",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Sur les ribosomes, où elles naissent",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        },
+        {
+          "id": "d",
+          "text": "Dans les feuillets du réticulum",
+          "misconceptionTag": "bio.cellule.organite-role-confondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'exocytose est la dernière étape du trajet : les protéines sont encore fabriquées, transportées et mûries, mais les vésicules ne se vident plus. Elles s'accumulent donc d'abord dans ces vésicules.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève observe l'épiderme d'oignon, n'y voit aucun chloroplaste et conclut : « c'est une cellule animale ». Quelle réponse corrige le mieux son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a un noyau, ce que la cellule animale n'a pas",
+          "misconceptionTag": "bio.cellule.noyau-mal-compris"
+        },
+        {
+          "id": "b",
+          "text": "Les chloroplastes sont là, mais dépourvus de couleur",
+          "misconceptionTag": "bio.cellule.plastes-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Elle a une membrane, propre aux cellules végétales",
+          "misconceptionTag": "bio.cellule.paroi-membrane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Sa paroi la classe végétale, même sans chloroplaste"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La paroi squelettique caractérise la cellule végétale ; les chloroplastes, eux, ne sont que dans les cellules chlorophylliennes. Noyau et membrane existent dans les deux types.",
+      "difficulty": 3
+    }
+  ]
+}

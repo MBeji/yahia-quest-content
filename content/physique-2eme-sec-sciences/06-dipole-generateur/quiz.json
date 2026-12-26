@@ -1,0 +1,140 @@
+{
+  "title": "Test de compréhension ⭐ : Le dipôle générateur",
+  "questions": [
+    {
+      "prompt": "Une photopile posée au soleil fait tourner un petit ventilateur. Quelle conversion la photopile réalise-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "électrique en rayonnante",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "chimique en électrique",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "rayonnante en électrique"
+        },
+        {
+          "id": "d",
+          "text": "électrique en mécanique",
+          "misconceptionTag": "phys.gen.conversion-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La photopile reçoit le rayonnement solaire et fournit de l'énergie électrique. La conversion en énergie mécanique est faite ensuite par le moteur du ventilateur, et l'énergie chimique est celle d'une pile.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Tu veux mesurer la f.é.m. d'un générateur avec un voltmètre placé à ses bornes. Que faut-il brancher d'autre à ces bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rien : circuit ouvert"
+        },
+        {
+          "id": "b",
+          "text": "une lampe qui brille",
+          "misconceptionTag": "phys.gen.fem-lue-en-charge"
+        },
+        {
+          "id": "c",
+          "text": "un rhéostat réglé au minimum",
+          "misconceptionTag": "phys.gen.fem-lue-en-charge"
+        },
+        {
+          "id": "d",
+          "text": "un fil reliant P et N",
+          "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La f.é.m. est la tension entre les bornes quand le générateur ne débite aucun courant. Avec une lampe ou un rhéostat il débite et la tension est plus petite ; un fil entre P et N le met en court-circuit, avec une tension nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur de courant idéal (I₀ = 0,50 A) n'est utilisable que si la tension à ses bornes reste inférieure à 24 V. À partir de quelle résistance branchée à ses bornes n'est-il plus utilisable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 Ω",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "48 Ω"
+        },
+        {
+          "id": "c",
+          "text": "0,021 Ω",
+          "misconceptionTag": "phys.ohm.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "aucune, car I₀ est imposé",
+          "misconceptionTag": "phys.gen.ideal-tension-courant-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le générateur impose I₀ = 0,50 A, donc U = R·I₀ croît avec R. U atteint 24 V pour R = 24 / 0,50 = 48 Ω. 12 Ω multiplie 24 par 0,50 et 0,021 Ω inverse le quotient ; l'intensité est bien imposée, mais seulement tant que U reste sous sa limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pile de f.é.m. 9,0 V et de résistance interne 2,0 Ω débite 0,30 A. Quelle tension a-t-on à ses bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,6 V",
+          "misconceptionTag": "phys.gen.loi-generateur-signe"
+        },
+        {
+          "id": "b",
+          "text": "9,0 V",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "0,60 V",
+          "misconceptionTag": "phys.gen.chute-ohmique-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "8,4 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U = E − r·I = 9,0 − 2,0 × 0,30 = 8,4 V. 9,6 V ajoute la chute au lieu de la retrancher, 9,0 V l'ignore, et 0,60 V est la chute r·I seule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On associe en série, dans le même sens, des piles identiques (1,5 V ; 0,60 Ω) pour obtenir une f.é.m. de 6,0 V. Quelle est la résistance interne de l'ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,60 Ω",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        },
+        {
+          "id": "b",
+          "text": "0,15 Ω",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        },
+        {
+          "id": "c",
+          "text": "2,4 Ω"
+        },
+        {
+          "id": "d",
+          "text": "3,6 Ω",
+          "misconceptionTag": "phys.gen.fem-association-mal-composee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En série, les f.é.m. s'ajoutent : il faut 6,0 / 1,5 = 4 piles. Les résistances internes s'ajoutent aussi : r = 4 × 0,60 = 2,4 Ω. 0,60 Ω est celle d'une seule pile, 0,15 Ω celle de quatre piles en parallèle, et 3,6 Ω prend 6,0 pour le nombre de piles.",
+      "difficulty": 2
+    }
+  ]
+}

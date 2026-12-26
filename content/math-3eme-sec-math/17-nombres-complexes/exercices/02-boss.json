@@ -1,0 +1,113 @@
+{
+  "title": "⭐⭐⭐ Boss : Équations et lieux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Résous dans ℂ l'équation z⁴ − 3z² − 4 = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−1 ; 1 ; −2i ; 2i}"
+        },
+        {
+          "id": "b",
+          "text": "{−2 ; 2 ; −1 ; 1}",
+          "misconceptionTag": "math.cplx.carre-negatif-sans-i"
+        },
+        {
+          "id": "c",
+          "text": "{−4 ; 4 ; −i ; i}"
+        },
+        {
+          "id": "d",
+          "text": "{−2 ; 2 ; −i ; i}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On pose Z = z² : Z² − 3Z − 4 = (Z − 4)(Z + 1). Donc z² = 4 ou z² = −1, soit z = ±2 ou z = ±i.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), les points A, B et C ont pour affixes 2 + i, 6 + 3i et 4 + 7i. On note I le centre du cercle circonscrit au triangle ABC. Calcule le module de l'affixe de I.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "AB = |4 + 2i| = √20, BC = |−2 + 4i| = √20 et AC = |2 + 6i| = √40. ABC est rectangle en B, donc I est le milieu de [AC] : z_I = 3 + 4i, de module 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z tels que |(1 + i)z − 4| = 2√2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de centre d'affixe 2 − 2i et de rayon 2√2",
+          "misconceptionTag": "math.cplx.rayon-coefficient-non-factorise"
+        },
+        {
+          "id": "b",
+          "text": "Le cercle de centre d'affixe −2 + 2i et de rayon 2",
+          "misconceptionTag": "math.cplx.centre-cercle-signe"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de centre d'affixe 2 − 2i et de rayon 2"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de centre d'affixe 2 + 2i et de rayon 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|(1 + i)z − 4| = |1 + i| × |z − 4/(1 + i)| = √2 |z − (2 − 2i)|. La condition devient |z − (2 − 2i)| = 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La mesure principale d'un argument de z = sin(2π/7) − i cos(2π/7) s'écrit kπ/14. Calcule k.",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "On a sin x = cos(x − π/2) et −cos x = sin(x − π/2). Donc z = cos(2π/7 − π/2) + i sin(2π/7 − π/2), et 2π/7 − π/2 = −3π/14.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), A a pour affixe 2√3 + 2i. B est l'image de A par la rotation de centre O et d'angle 2π/3. Quelle est l'affixe de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2√3 + 2i"
+        },
+        {
+          "id": "b",
+          "text": "−4i",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "4i"
+        },
+        {
+          "id": "d",
+          "text": "−2 + 2i√3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_A a pour module 4 et pour argument π/6. Celui de z_B est π/6 + 2π/3 = 5π/6, donc z_B = 4(cos(5π/6) + i sin(5π/6)) = −2√3 + 2i.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), M décrit l'ensemble des points d'affixe z tels que |z − 2i| = 3, et A a pour affixe 6 + 10i. Quelle est la plus grande valeur possible de la distance AM ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "Soit Ω d'affixe 2i : ΩA = |6 + 8i| = 10. Par l'inégalité triangulaire, AM ≤ AΩ + ΩM = 13. L'égalité est atteinte quand M est sur la droite (AΩ), à l'opposé de A par rapport à Ω.",
+      "difficulty": 3
+    }
+  ]
+}
