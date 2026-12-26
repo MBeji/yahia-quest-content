@@ -26,6 +26,222 @@
     },
     "competency": "math.frac.comparaison"
   },
+  "math.fn.domaine-condition-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies une condition d’existence : chaque dénominateur doit être non nul et chaque radicande positif ou nul",
+      "en": "You forget a domain condition: every denominator must be non-zero and every radicand non-negative",
+      "ar": "تنسى شرطًا من شروط الوجود: كلّ مقام غير منعدم وكلّ ما تحت الجذر موجب أو منعدم"
+    }
+  },
+  "math.fn.extremum-local-absolu-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds extremum local et extremum absolu : le local se juge autour du point, l’absolu sur tout le domaine",
+      "en": "You confuse local and absolute extrema: local is judged near the point, absolute over the whole domain",
+      "ar": "تخلط بين الأقصى المحلّي والأقصى المطلق: المحلّي بجوار النقطة والمطلق على كامل المجال"
+    }
+  },
+  "math.fn.periode-mal-calculee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes sur la période : pour sin(ax + b) ou cos(ax + b) elle vaut 2π/|a|, et c’est le motif complet qui se répète",
+      "en": "You get the period wrong: for sin(ax + b) or cos(ax + b) it is 2π/|a|, and the whole pattern repeats",
+      "ar": "تخطئ في الدور: دور sin(ax + b) أو cos(ax + b) هو 2π/|a| والنمط يتكرّر كاملًا"
+    }
+  },
+  "math.lim.forme-indeterminee-concluse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus sur une forme indéterminée (∞ − ∞, ∞/∞, 0 × ∞, 0/0) : elle ne donne pas la limite, transforme d'abord l'écriture",
+      "en": "You conclude from an indeterminate form: transform the expression first",
+      "ar": "تستنتج النهاية من صيغة غير محدّدة: حوّل العبارة أوّلًا"
+    }
+  },
+  "math.lim.signe-du-denominateur-voisin": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne regardes pas le signe du dénominateur près de x₀ : 0⁺ et 0⁻ ne donnent pas le même infini",
+      "en": "You ignore the sign of the denominator near x₀: 0⁺ and 0⁻ give different infinities",
+      "ar": "تهمل إشارة المقام بجوار x₀: 0⁺ و0⁻ لا يعطيان نفس اللانهاية"
+    }
+  },
+  "math.lim.termes-negligeables-gardes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu gardes la limite d'un seul morceau, ou les termes constants, au lieu de voir ce qui compte réellement à la limite",
+      "en": "You keep a single piece or the constant terms instead of what matters at the limit",
+      "ar": "تحتفظ بجزء واحد أو بالحدود الثابتة بدل ما يحدّد النهاية"
+    }
+  },
+  "math.lim.valeur-et-limite-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds la limite en x₀ avec la valeur de f en un point : la limite regarde les x voisins de x₀",
+      "en": "You confuse the limit at x₀ with a value of f at a point",
+      "ar": "تخلط بين النهاية عند x₀ وقيمة الدالة في نقطة"
+    }
+  },
+  "math.cont.un-seul-cote-verifie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne vérifies qu'un seul côté : en x₀, il faut la continuité à droite et à gauche",
+      "en": "You check only one side: continuity at x₀ needs both right and left continuity",
+      "ar": "تتحقّق من جهة واحدة: الاستمرارية في x₀ تقتضي الاستمرارية على اليمين وعلى اليسار"
+    }
+  },
+  "math.cont.cotes-ou-morceaux-echanges": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu échanges la gauche et la droite : x < x₀ est à gauche, x > x₀ à droite, chacun avec sa formule",
+      "en": "You swap left and right: x < x₀ is the left side, x > x₀ the right side, each with its own formula",
+      "ar": "تخلط بين اليسار واليمين: x < x₀ على اليسار و x > x₀ على اليمين، ولكلّ عبارته"
+    }
+  },
+  "math.lim.un-seul-cote-regarde": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne calcules qu'un seul côté : f a une limite en x₀ si la limite à gauche et la limite à droite sont égales",
+      "en": "You compute only one side: f has a limit at x₀ when the left and right limits are equal",
+      "ar": "تحسب النهاية من جهة واحدة: للدالة نهاية عند x₀ إذا تساوت النهايتان على اليمين وعلى اليسار"
+    }
+  },
+  "math.deriv.facteur-interne-oublie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies de multiplier par la dérivée de l'expression intérieure (le facteur a de ax + b)",
+      "en": "You forget to multiply by the derivative of the inner expression (the factor a in ax + b)",
+      "ar": "تنسى الضرب في مشتقة العبارة الداخلية (المعامل a في ax + b)"
+    }
+  },
+  "math.deriv.valeur-et-nombre-derive-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds la valeur f(x₀) avec le nombre dérivé f'(x₀)",
+      "en": "You confuse the value f(x₀) with the derivative f'(x₀)",
+      "ar": "تخلط بين القيمة f(x₀) والعدد المشتق f'(x₀)"
+    }
+  },
+  "math.deriv.formule-terme-a-terme": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu dérives chaque morceau séparément au lieu d'appliquer la formule du produit ou de l'inverse",
+      "en": "You differentiate each piece separately instead of using the product or reciprocal rule",
+      "ar": "تشتقّ كلّ جزء على حدة بدل تطبيق قاعدة الجداء أو المقلوب"
+    }
+  },
+  "math.fn.annulation-sans-changement-de-signe": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus dès qu'une dérivée s'annule : un extremum ou un point d'inflexion demande un changement de signe",
+      "en": "You conclude as soon as a derivative vanishes: an extremum or an inflection point needs a change of sign",
+      "ar": "تستنتج بمجرّد انعدام المشتقة: القيمة القصوى أو نقطة الانعطاف تتطلّب تغيّر الإشارة"
+    }
+  },
+  "math.fn.variation-hors-intervalle": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu étends le sens de variation à une réunion d'intervalles : il vaut sur chaque intervalle séparément",
+      "en": "You extend monotonicity to a union of intervals: it holds on each interval separately",
+      "ar": "تعمّم اتجاه التغيّر على اتحاد مجالات: هو صالح على كل مجال على حدة"
+    }
+  },
+  "math.fn.axe-et-centre-de-symetrie-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds axe et centre de symétrie : l'axe donne f(2a − x) = f(x), le centre f(2a − x) = 2b − f(x)",
+      "en": "You mix up axis and centre of symmetry: an axis gives f(2a − x) = f(x), a centre gives f(2a − x) = 2b − f(x)",
+      "ar": "تخلط بين محور التناظر ومركز التناظر: المحور يعطي f(2a − x) = f(x) والمركز يعطي f(2a − x) = 2b − f(x)"
+    }
+  },
+  "math.fn.asymptotes-verticale-horizontale-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu échanges les asymptotes : x = a vient de la valeur interdite, y = b de la limite à l'infini",
+      "en": "You swap the asymptotes: x = a comes from the excluded value, y = b from the limit at infinity",
+      "ar": "تبادل بين المقاربين: x = a يأتي من القيمة الممنوعة و y = b من النهاية عند اللانهاية"
+    }
+  },
+  "math.fn.position-courbe-asymptote-inversee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu inverses la position : la courbe est au-dessus de l'asymptote là où f(x) − (ax + b) est positif",
+      "en": "You reverse the position: the curve is above the asymptote where f(x) − (ax + b) is positive",
+      "ar": "تعكس الوضعية: المنحنى فوق المقارب حيث يكون f(x) − (ax + b) موجبا"
+    }
+  },
+  "math.fn.asymptote-crue-jamais-coupee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois qu'une courbe ne coupe jamais son asymptote : l'asymptote ne décrit que le comportement à l'infini",
+      "en": "You think a curve never crosses its asymptote: the asymptote only describes behaviour at infinity",
+      "ar": "تظن أن المنحنى لا يقطع مقاربه أبدا: المقارب يصف السلوك عند اللانهاية فقط"
+    }
+  },
+  "math.fn.branches-infinies-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les branches infinies : regarde la limite de f(x), puis celle de f(x)/x",
+      "en": "You mix up infinite branches: check the limit of f(x), then that of f(x)/x",
+      "ar": "تخلط بين الفروع اللانهائية: انظر إلى نهاية f(x) ثم نهاية f(x)/x"
+    }
+  },
+  "math.fn.courbes-deduites-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les courbes déduites : |u(x)| change les ordonnées négatives, u(|x|) remplace la partie gauche",
+      "en": "You mix up derived curves: |u(x)| changes negative ordinates, u(|x|) replaces the left part",
+      "ar": "تخلط بين المنحنيات المستنتجة: |u(x)| يغيّر التراتيب السالبة و u(|x|) يعوّض الجزء الأيسر"
+    }
+  },
+  "math.fn.derivee-lue-comme-la-fonction": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis sur la courbe de f' les variations de f' au lieu de son signe",
+      "en": "You read the variations of f' on its graph instead of its sign",
+      "ar": "تقرأ على منحنى f' تغيّرات f' عوض إشارتها"
+    }
+  },
+  "math.trig.parite-sinus-cosinus-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les parités : le sinus est impair, sin(−x) = −sin x, le cosinus est pair, cos(−x) = cos x",
+      "en": "You mix up parities: sine is odd, sin(−x) = −sin x, cosine is even, cos(−x) = cos x",
+      "ar": "تخلط بين الزوجية والفردية: الجيب فردي sin(−x) = −sin x وجيب التمام زوجي cos(−x) = cos x"
+    }
+  },
+  "math.trig.coefficient-interne-oublie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies le coefficient de x dans sin(ax + b) ou cos(ax + b) : il intervient dans la dérivée, dans la limite et dans les abscisses",
+      "en": "You forget the coefficient of x in sin(ax + b) or cos(ax + b): it matters in the derivative, the limit and the abscissas",
+      "ar": "تنسى معامل x في sin(ax + b) أو cos(ax + b): له دور في المشتقة والنهاية والفواصل"
+    }
+  },
+  "math.trig.amplitude-mal-lue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis mal l'amplitude : c'est la distance de l'axe à une crête, et non l'écart entre le creux et la crête",
+      "en": "You misread the amplitude: it is the distance from the axis to a peak, not from trough to peak",
+      "ar": "تخطئ في قراءة السعة: هي المسافة من المحور إلى القمة وليست الفرق بين القاع والقمة"
+    }
+  },
+  "math.fn.translation-sens-inverse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu translates la courbe dans le mauvais sens : celle de f(x + k) est translatée de −k i⃗",
+      "en": "You shift the curve the wrong way: the graph of f(x + k) is translated by −k i⃗",
+      "ar": "تزيح المنحنى في الاتجاه الخاطئ: منحنى f(x + k) صورة منحنى f بالانسحاب −k i⃗"
+    }
+  },
+  "math.der.signe-derivee-cosinus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de signe en dérivant le cosinus : (cos x)' = −sin x, alors que (sin x)' = cos x",
+      "en": "You get the sign wrong when differentiating cosine: (cos x)' = −sin x, while (sin x)' = cos x",
+      "ar": "تخطئ في إشارة مشتقة جيب التمام: (cos x)' = −sin x بينما (sin x)' = cos x"
+    }
+  },
   "math.dec.compare-by-length": {
     "subject": "math",
     "labels": {
@@ -25158,6 +25374,550 @@
       "fr": "Tu composes mal le coût d'acquisition : net commercial plus les frais accessoires, sans les dépenses d'usage comme la vignette",
       "en": "You build the acquisition cost wrongly: net price plus incidental costs, without running expenses such as the road tax",
       "ar": "تُخطئ في تركيب كلفة الاقتناء: الصافي التجاري مع المصاريف الإضافية، دون مصاريف الاستعمال مثل معلوم الجولان"
+    }
+  },
+  "math.prob.reunion-intersection-non-retranchee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu additionnes p(A) et p(B) alors que A et B peuvent se réaliser ensemble : retranche p(A ∩ B)",
+      "en": "You add p(A) and p(B) although A and B can happen together: subtract p(A ∩ B)",
+      "ar": "تجمع p(A) و p(B) رغم أنّ A و B قد يتحقّقان معا: اطرح p(A ∩ B)"
+    }
+  },
+  "math.prob.contraire-au-moins-un-mal-nie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends « tous » ou « exactement un » pour le contraire de « au moins un » : le contraire est « aucun »",
+      "en": "You take \"all\" or \"exactly one\" as the opposite of \"at least one\": the opposite is \"none\"",
+      "ar": "تعتبر «الكلّ» أو «واحدا بالضبط» نقيض «واحد على الأقلّ»: النقيض هو «لا شيء»"
+    }
+  },
+  "math.prob.au-moins-un-somme-des-chances": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu additionnes les chances de chaque essai : pour « au moins une fois », calcule 1 − p(jamais)",
+      "en": "You add up the chances of each trial: for \"at least once\", compute 1 − p(never)",
+      "ar": "تجمع احتمالات المحاولات: لحساب «مرّة على الأقلّ» احسب 1 − احتمال «ولا مرّة»"
+    }
+  },
+  "math.prob.un-seul-chemin-compte": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne gardes qu'un seul chemin de l'arbre : additionne tous les chemins qui réalisent l'événement",
+      "en": "You keep only one path of the tree: add all the paths that produce the event",
+      "ar": "تكتفي بمسلك واحد من شجرة الاختيار: اجمع كلّ المسالك التي تحقّق الحدث"
+    }
+  },
+  "math.prob.somme-et-produit-inverses": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu échanges somme et produit : on multiplie le long d'un chemin, on additionne des cas incompatibles",
+      "en": "You swap sum and product: multiply along a path, add mutually exclusive cases",
+      "ar": "تخلط بين الجمع والضرب: نضرب على طول المسلك ونجمع الحالات المتنافية"
+    }
+  },
+  "math.vec.produit-scalaire-sans-cosinus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu multiplies les deux longueurs en oubliant le cosinus : u⃗.v⃗ = ‖u⃗‖ × ‖v⃗‖ × cos θ",
+      "en": "You multiply the two lengths and forget the cosine: u·v = |u| × |v| × cos θ",
+      "ar": "تضرب الطولين وتنسى جيب التمام: u⃗.v⃗ = ‖u⃗‖ × ‖v⃗‖ × cos θ"
+    }
+  },
+  "math.vec.produit-scalaire-angle-mal-place": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends l'angle entre deux vecteurs qui n'ont pas la même origine : ramène-les d'abord à un même point, sinon le signe change",
+      "en": "You take the angle between vectors with different starting points: bring them to the same point first, or the sign flips",
+      "ar": "تأخذ الزاوية بين شعاعين ليس لهما نفس الأصل: أرجعهما أولا إلى نفس النقطة وإلا تغيرت الإشارة"
+    }
+  },
+  "math.vec.projete-signe-oublie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies le signe avec le projeté : si OH⃗ est de sens contraire à OA⃗, alors OA⃗.OB⃗ = −OA × OH",
+      "en": "You drop the sign with the projection: if OH points opposite to OA, then OA·OB = −OA × OH",
+      "ar": "تنسى الإشارة مع المسقط العمودي: إذا كان OH⃗ عكس اتجاه OA⃗ فإن OA⃗.OB⃗ = −OA × OH"
+    }
+  },
+  "math.vec.norme-somme-sans-double-produit": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies le double produit : ‖u⃗ + v⃗‖² = ‖u⃗‖² + ‖v⃗‖² + 2u⃗.v⃗",
+      "en": "You forget the cross term: |u + v|² = |u|² + |v|² + 2u·v",
+      "ar": "تنسى الجداء المضاعف: ‖u⃗ + v⃗‖² = ‖u⃗‖² + ‖v⃗‖² + 2u⃗.v⃗"
+    }
+  },
+  "math.vec.mediane-demi-longueur-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Dans le théorème de la médiane, tu retranches BC² entier : c'est le carré de la demi-longueur, AB⃗.AC⃗ = AA'² − BC²/4",
+      "en": "In the median theorem you subtract the whole BC²: it is the square of half the side, AB·AC = AA'² − BC²/4",
+      "ar": "في مبرهنة الموسط تطرح BC² كاملا: المطروح هو مربع نصف الطول، AB⃗.AC⃗ = AA'² − BC²/4"
+    }
+  },
+  "math.trig.angle-oriente-ordre-ignore": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu inverses le sens d'un angle orienté : on tourne du premier vecteur vers le second, et (v⃗, u⃗) ≡ −(u⃗, v⃗) [2π]",
+      "en": "You reverse an oriented angle: you turn from the first vector to the second, and (v, u) ≡ −(u, v) mod 2π",
+      "ar": "تعكس اتجاه الزاوية الموجهة : ندور من الشعاع الأول إلى الثاني و (v⃗, u⃗) ≡ −(u⃗, v⃗) [2π]"
+    }
+  },
+  "math.trig.mesure-principale-hors-intervalle": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu donnes comme mesure principale un réel hors de ]−π, π] : ajoute ou retire encore 2π",
+      "en": "You give a principal measure outside ]−π, π]: add or subtract 2π once more",
+      "ar": "تعطي قيسا رئيسيا خارج المجال ]−π, π] : أضف أو اطرح 2π"
+    }
+  },
+  "math.trig.reduction-par-multiple-impair-de-pi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu réduis une mesure avec un multiple impair de π : seuls les multiples de 2π ne changent pas l'angle orienté",
+      "en": "You reduce a measure by an odd multiple of π: only multiples of 2π leave the oriented angle unchanged",
+      "ar": "تختزل القيس بمضاعف فردي لـ π : مضاعفات 2π وحدها لا تغيّر الزاوية الموجهة"
+    }
+  },
+  "math.trig.chasles-angles-mal-enchaine": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu additionnes des angles orientés qui ne s'enchaînent pas : (u⃗, w⃗) ≡ (u⃗, v⃗) + (v⃗, w⃗), sinon change d'abord le signe",
+      "en": "You add oriented angles that do not chain: (u, w) ≡ (u, v) + (v, w), otherwise change the sign first",
+      "ar": "تجمع زوايا موجهة غير متسلسلة : (u⃗, w⃗) ≡ (u⃗, v⃗) + (v⃗, w⃗) وإلا فغيّر الإشارة أولا"
+    }
+  },
+  "math.trig.vecteur-oppose-sans-pi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies qu'un seul vecteur retourné ajoute π : (−u⃗, v⃗) ≡ π + (u⃗, v⃗) [2π]",
+      "en": "You forget that reversing a single vector adds π: (−u, v) ≡ π + (u, v) mod 2π",
+      "ar": "تنسى أن عكس شعاع واحد يضيف π : (−u⃗, v⃗) ≡ π + (u⃗, v⃗) [2π]"
+    }
+  },
+  "math.geo.determinant-confondu-avec-produit-scalaire": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules u⃗.v⃗ au lieu de dét(u⃗, v⃗) : tourne d'abord u⃗ d'un quart de tour direct, puis fais le produit scalaire",
+      "en": "You compute u·v instead of det(u, v): first rotate u by a direct quarter turn, then take the dot product",
+      "ar": "تحسب u⃗.v⃗ عوض dét(u⃗, v⃗) : أدر أولا u⃗ بربع دورة في الاتجاه المباشر ثم احسب الجداء السلمي"
+    }
+  },
+  "phys.grav.reciprocite-masse-inegale": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que le corps le plus massif exerce la force la plus grande : les deux forces d'une interaction gravitationnelle ont la même intensité",
+      "en": "You think the more massive body exerts the larger force: the two forces of a gravitational interaction have the same magnitude",
+      "ar": "تظنّ أنّ الجسم الأكبر كتلة يسلّط القوّة الأكبر: قوّتا التأثير المتبادل التجاذبي لهما نفس الشدّة"
+    }
+  },
+  "phys.grav.portee-limitee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que la gravitation s'arrête dans le vide ou au-delà d'une certaine distance : elle agit à distance, sa portée est infinie et son intensité diminue seulement quand on s'éloigne",
+      "en": "You think gravity stops in a vacuum or beyond some distance: it acts at a distance, its range is infinite and it only gets weaker farther away",
+      "ar": "تظنّ أنّ الجاذبيّة تنعدم في الفراغ أو بعد مسافة معيّنة: إنّها تؤثّر عن بعد ومداها لا نهائي وشدّتها تنقص فقط بالابتعاد"
+    }
+  },
+  "phys.grav.force-dans-sens-du-mouvement": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places une force dans la direction du mouvement pour l'entretenir : l'attraction vise le centre de l'astre, et la vitesse n'est pas une force",
+      "en": "You put a force along the motion to keep it going: the attraction points to the centre of the body, and velocity is not a force",
+      "ar": "تضع قوّة في اتّجاه الحركة لتُبقيها: الجذب متّجه نحو مركز الجرم، والسرعة ليست قوّة"
+    }
+  },
+  "phys.grav.comparaison-un-seul-facteur": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu compares deux attractions en ne regardant qu'un facteur : il faut considérer les masses et la distance ensemble",
+      "en": "You compare two attractions using only one factor: masses and distance must be considered together",
+      "ar": "تقارن جذبين بالنظر إلى عامل واحد: يجب اعتبار الكتلتين والمسافة معًا"
+    }
+  },
+  "phys.grav.maree-un-seul-bourrelet": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places la marée haute du seul côté de la Lune : il y a deux bourrelets d'eau opposés",
+      "en": "You put high tide only on the side facing the Moon: there are two opposite bulges of water",
+      "ar": "تجعل المدّ في الجهة المقابلة للقمر فقط: يوجد انتفاخان مائيّان متقابلان"
+    }
+  },
+  "phys.atm.vide-aspire": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que le vide aspire ou tire : c'est l'air, du côté où la pression est la plus forte, qui pousse",
+      "en": "You think a vacuum sucks or pulls: it is the air, on the higher-pressure side, that pushes",
+      "ar": "تظنّ أنّ الفراغ يمتصّ أو يجذب: الهواء من جهة الضغط الأكبر هو الذي يدفع"
+    }
+  },
+  "phys.atm.air-appuie-vers-le-bas": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que l'air n'appuie que de haut en bas : ses forces pressantes agissent sur toute surface, perpendiculairement à elle",
+      "en": "You think air only pushes downward: its pressure forces act on every surface, at right angles to it",
+      "ar": "تظنّ أنّ الهواء يضغط من الأعلى إلى الأسفل فقط: قواه الضاغطة تؤثّر على كلّ سطح وبصفة متعامدة معه"
+    }
+  },
+  "phys.atm.unites-pression-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les unités de pression : 1 hPa = 1 mbar = 100 Pa et 1 bar = 10⁵ Pa",
+      "en": "You mix up pressure units: 1 hPa = 1 mbar = 100 Pa and 1 bar = 10⁵ Pa",
+      "ar": "تخلط بين وحدات الضغط: ‎1 hPa = 1 mbar = 100 Pa‎ و ‎1 bar = 10⁵ Pa‎"
+    }
+  },
+  "phys.atm.circulation-vent-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de sens pour le vent : l'air va des hautes vers les basses pressions et, dans l'hémisphère Nord, tourne dans le sens horaire autour d'un anticyclone",
+      "en": "You get the wind direction wrong: air goes from high to low pressure and, in the Northern Hemisphere, turns clockwise around an anticyclone",
+      "ar": "تخطئ في اتّجاه الريح: يتّجه الهواء من الضغط المرتفع إلى المنخفض ويدور في نصف الكرة الشمالي مع عقارب الساعة حول المرتفع الجوّي"
+    }
+  },
+  "phys.atm.code-station-mal-lu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu lis le code de la station comme une pression : les centaines, les milliers et la virgule sont omis, il faut les rétablir",
+      "en": "You read the station code as the pressure itself: hundreds, thousands and the decimal point are left out and must be restored",
+      "ar": "تقرأ رمز المحطّة كأنّه قيمة الضغط: رقما المئات والآلاف والفاصلة محذوفة ويجب إرجاعها"
+    }
+  },
+  "phys.atm.fronts-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds front froid et front chaud : triangles et averses brèves pour le froid, demi-cercles et pluie continue pour le chaud",
+      "en": "You confuse cold and warm fronts: triangles and short heavy showers for cold, half-circles and steady rain for warm",
+      "ar": "تخلط بين الجبهة الباردة والساخنة: مثلّثات وزخّات قويّة للباردة، وأنصاف دوائر ومطر متواصل للساخنة"
+    }
+  },
+  "math.trig.signe-hors-du-quadrant": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu choisis le mauvais signe de cos ou de sin : place d'abord le point sur le cercle et lis le signe de son abscisse et de son ordonnée",
+      "en": "You pick the wrong sign for cos or sin: place the point on the circle first and read the sign of its coordinates",
+      "ar": "تخطئ في إشارة cos أو sin: ضع النقطة على الدائرة أولا ثم اقرأ إشارة إحداثياتها"
+    }
+  },
+  "math.trig.angle-associe-mal-transforme": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu transformes mal un angle associé : avec π le nom reste, avec π/2 cosinus et sinus s'échangent, et le signe se lit sur le cercle",
+      "en": "You mishandle a related angle: with π the name stays, with π/2 cosine and sine swap, and the sign is read on the circle",
+      "ar": "تخطئ في تحويل الزوايا المرتبطة: مع π يبقى الاسم ومع π/2 يتبادل cos و sin وتقرأ الإشارة على الدائرة"
+    }
+  },
+  "math.trig.angle-polaire-mauvais-quadrant": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu trouves l'angle polaire avec une seule information : il faut le cosinus ET le sinus pour situer le point",
+      "en": "You find the polar angle from a single clue: both cosine and sine are needed to locate the point",
+      "ar": "تحدد الزاوية القطبية بمعلومة واحدة: يلزم cos و sin معا لتحديد موضع النقطة"
+    }
+  },
+  "math.trig.formule-addition-linearisee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu distribues le cosinus ou le sinus sur une somme : cos(a + b) n'est pas cos a + cos b, et sin 2a n'est pas 2 sin a",
+      "en": "You distribute cosine or sine over a sum: cos(a + b) is not cos a + cos b, and sin 2a is not 2 sin a",
+      "ar": "توزع cos أو sin على مجموع: cos(a + b) لا يساوي cos a + cos b و sin 2a لا يساوي 2 sin a"
+    }
+  },
+  "math.trig.formule-addition-mal-signee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de signe dans une formule d'addition : cos(a − b) prend un +, cos(a + b) un −",
+      "en": "You use the wrong sign in an addition formula: cos(a − b) takes a plus, cos(a + b) a minus",
+      "ar": "تخطئ في إشارة دستور الجمع: cos(a − b) بالزائد و cos(a + b) بالناقص"
+    }
+  },
+  "math.trig.bornes-hors-de-l-intervalle": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu donnes des valeurs justes mais hors de l'intervalle demandé : ramène-les dans cet intervalle",
+      "en": "Your values are right but outside the requested interval: bring them back into it",
+      "ar": "تعطي قيما صحيحة خارج المجال المطلوب: أرجعها إلى هذا المجال"
+    }
+  },
+  "math.trig.dephasage-sens-inverse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies le décalage ou tu l'appliques dans le mauvais sens : pose X = x + a, résous en X, puis retire a",
+      "en": "You forget the shift or apply it the wrong way: set X = x + a, solve for X, then subtract a",
+      "ar": "تنسى الإزاحة أو تطبقها في الاتجاه المعاكس: ضع X = x + a ثم حل في X ثم اطرح a"
+    }
+  },
+  "math.trig.arc-mal-choisi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu gardes le mauvais arc du cercle : teste un point de l'arc dans l'inéquation",
+      "en": "You keep the wrong arc of the circle: test a point of the arc in the inequality",
+      "ar": "تحتفظ بالقوس الخطأ من الدائرة: جرب نقطة من القوس في المتراجحة"
+    }
+  },
+  "math.cplx.partie-imaginaire-confondue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de partie imaginaire : dans z = a + ib, ℑm(z) est le réel b, sans i, après avoir regroupé tous les termes en i",
+      "en": "You pick the wrong imaginary part: for z = a + ib, Im(z) is the real number b, without i, once all i terms are gathered",
+      "ar": "تخطئ في الجزء التخيلي: في z = a + ib يكون ℑm(z) هو العدد الحقيقي b دون i، بعد تجميع كلّ حدود i"
+    }
+  },
+  "math.cplx.i-carre-mal-reduit": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu remplaces mal i² : i² vaut −1",
+      "en": "You replace i² wrongly: i² equals −1",
+      "ar": "تخطئ في تعويض i²: لدينا i² = −1"
+    }
+  },
+  "math.cplx.puissance-de-i-mal-reduite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes sur les puissances de i : seul compte le reste de l'exposant dans la division par 4",
+      "en": "You get the powers of i wrong: only the remainder of the exponent divided by 4 matters",
+      "ar": "تخطئ في قوى i: المهمّ هو باقي قسمة الأسّ على 4"
+    }
+  },
+  "math.cplx.quotient-mal-conduit": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules un produit ou un quotient de complexes partie par partie, ou avec le mauvais facteur : pour diviser par a + ib, multiplie en haut et en bas par a − ib",
+      "en": "You compute a complex product or quotient part by part or with the wrong factor: to divide by a + ib, multiply top and bottom by a − ib",
+      "ar": "تحسب جداء أو خارج أعداد مركّبة جزءًا جزءًا أو بعامل خاطئ: للقسمة على a + ib اضرب البسط والمقام في a − ib"
+    }
+  },
+  "math.cplx.conjugue-mal-forme": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu formes mal le conjugué : seule la partie imaginaire change de signe",
+      "en": "You form the conjugate wrongly: only the imaginary part changes sign",
+      "ar": "تخطئ في المرافق: تتغيّر إشارة الجزء التخيلي وحده"
+    }
+  },
+  "math.cplx.racines-reel-negatif-mal-ecrites": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu écris mal les solutions de z² = α : si α < 0, ce sont i√|α| et −i√|α|",
+      "en": "You write the solutions of z² = α wrongly: if α < 0 they are i√|α| and −i√|α|",
+      "ar": "تخطئ في كتابة حلول z² = α: إذا كان α < 0 فالحلّان i√|α| و −i√|α|"
+    }
+  },
+  "math.cplx.module-mal-calcule": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules mal un module ou une distance : |a + ib| = √(a² + b²), et les modules ne s'ajoutent pas en général",
+      "en": "You compute a modulus or distance wrongly: |a + ib| = √(a² + b²), and moduli do not simply add",
+      "ar": "تخطئ في حساب طويلة أو مسافة: |a + ib| = √(a² + b²) ولا تُجمع الأطوال عمومًا"
+    }
+  },
+  "math.cplx.lieu-mal-identifie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis mal l'ensemble de points : |z − z_A| est la distance AM, avec une différence et le bon centre",
+      "en": "You misread the set of points: |z − z_A| is the distance AM, written as a difference with the right centre",
+      "ar": "تخطئ في تعيين مجموعة النقاط: |z − z_A| هي المسافة AM، بصيغة فرق وبالمركز الصحيح"
+    }
+  },
+  "math.cplx.argument-quadrant-mal-choisi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu choisis mal l'argument : le signe de cos θ et celui de sin θ fixent ensemble le quadrant",
+      "en": "You choose the wrong argument: the signs of cos θ and sin θ together fix the quadrant",
+      "ar": "تخطئ في اختيار العمدة: إشارتا cos θ و sin θ معًا تحدّدان الربع"
+    }
+  },
+  "math.cplx.module-argument-regle-mal-appliquee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques mal la règle : dans un produit les modules se multiplient et les arguments s'ajoutent ; dans un quotient ils se divisent et se soustraient",
+      "en": "You misapply the rule: in a product moduli multiply and arguments add; in a quotient they divide and subtract",
+      "ar": "تطبّق القاعدة خطأً: في الجداء تُضرب الأطوال وتُجمع العمد، وفي الخارج تُقسم وتُطرح"
+    }
+  },
+  "math.cplx.transformation-mal-identifiee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les transformations : multiplier par i fait tourner d'un angle π/2 dans le sens direct",
+      "en": "You mix up the transformations: multiplying by i rotates by π/2 anticlockwise",
+      "ar": "تخلط بين التحويلات: الضرب في i دوران زاويته π/2 في الاتجاه المباشر"
+    }
+  },
+  "math.cplx.facteur-negatif-ignore": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies qu'un facteur réel négatif ajoute π à l'argument",
+      "en": "You forget that a negative real factor adds π to the argument",
+      "ar": "تنسى أنّ العامل الحقيقي السالب يضيف π إلى العمدة"
+    }
+  },
+  "math.vec.norme-signe-du-coefficient": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu sors le signe de la norme : ‖αu⃗‖ = |α| × ‖u⃗‖, une norme n'est jamais négative",
+      "en": "You keep the sign outside the norm: ‖αu⃗‖ = |α| × ‖u⃗‖, a norm is never negative",
+      "ar": "تُبقي إشارة العامل خارج المعيار: ‖αu⃗‖ = |α| × ‖u⃗‖ والمعيار لا يكون سالبًا"
+    }
+  },
+  "math.vec.paralleles-confondues-oubliees": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus trop vite : des directions compatibles donnent un parallélisme, strict ou non ; teste un point pour savoir",
+      "en": "You conclude too fast: matching directions give parallelism, strict or not; test a point to decide",
+      "ar": "تتسرّع في الاستنتاج: توافق الاتجاهات يعطي توازيًا، تامًّا أو غير تامّ؛ اختبر نقطة لتعرف"
+    }
+  },
+  "math.vec.colinearite-rapport-partiel": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu testes la colinéarité sur une partie des composantes : le même coefficient doit relier les trois",
+      "en": "You test collinearity on only some components: the same factor must link all three",
+      "ar": "تختبر التوازي على بعض المركّبات فقط: يجب أن يربط العامل نفسه المركّبات الثلاث"
+    }
+  },
+  "math.vec.liee-confondue-avec-colineaires": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois qu'une famille liée contient deux vecteurs colinéaires : il suffit que l'un soit combinaison des deux autres",
+      "en": "You think a dependent family must contain two collinear vectors: it is enough that one is a combination of the other two",
+      "ar": "تظنّ أنّ العائلة المرتبطة خطيًا تحتوي على متجهين متوازيين: يكفي أن يكون أحدها تأليفًا خطيًا للآخرين"
+    }
+  },
+  "math.vec.determinant-signe-oublie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Dans le développement du déterminant, tu oublies le signe moins devant le deuxième terme",
+      "en": "When expanding the determinant, you forget the minus sign before the second term",
+      "ar": "عند نشر المحدّد تنسى علامة الطرح أمام الحدّ الثاني"
+    }
+  },
+  "gestion.approvisionnement.mission-achat-logistique-confondues": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les deux missions : l'achat crée et entretient les relations avec les fournisseurs, la logistique organise les flux et les stocks",
+      "en": "You confuse the two missions: purchasing builds supplier relations, logistics organises flows and stocks",
+      "ar": "تخلط بين المهمتين: الشراء يبني العلاقة مع المزودين، واللوجستيك ينظم التدفقات والمخزونات"
+    }
+  },
+  "gestion.approvisionnement.action-mal-rattachee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu rattaches une action au mauvais objectif : demande-toi ce qu'elle protège ou améliore directement",
+      "en": "You link an action to the wrong objective: ask what it directly protects or improves",
+      "ar": "تربط الإجراء بالهدف الخطأ: اسأل ماذا يحمي أو يحسّن مباشرة"
+    }
+  },
+  "gestion.approvisionnement.prix-seul-critere": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu juges un achat à son seul prix, alors que qualité, délais, continuité, sécurité et flexibilité comptent aussi",
+      "en": "You judge a purchase on price alone, although quality, lead times, continuity, safety and flexibility also count",
+      "ar": "تحكم على الشراء بالسعر وحده، مع أن الجودة والآجال والاستمرارية والأمان والمرونة مهمة أيضا"
+    }
+  },
+  "gestion.approvisionnement.fournisseur-unique-effets-inverses": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu inverses les effets : un fournisseur unique apporte des remises mais crée la dépendance, plusieurs fournisseurs la réduisent mais avec de plus petits achats",
+      "en": "You swap the effects: a single supplier brings discounts but dependence, several suppliers reduce it but with smaller purchases",
+      "ar": "تعكس الآثار: المزود الوحيد يمنح تخفيضات لكنه يخلق التبعية، وتعدد المزودين يقلصها لكن بمشتريات أصغر"
+    }
+  },
+  "gestion.approvisionnement.sous-traiter-confondu": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds sous-traiter et acheter : sous-traiter, c'est confier la réalisation à une autre entreprise selon tes propres indications",
+      "en": "You confuse subcontracting with buying: subcontracting means another firm makes it to your own specifications",
+      "ar": "تخلط بين المناولة والشراء: المناولة تكليف مؤسسة أخرى بالإنجاز حسب تعليماتك"
+    }
+  },
+  "gestion.approvisionnement.matrice-axes-mal-lus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu lis mal la matrice : repère d'abord le risque, puis le profit espéré, qui est fort à gauche et faible à droite",
+      "en": "You misread the matrix: find the risk first, then the expected profit, which is high on the left and low on the right",
+      "ar": "تقرأ المصفوفة خطأ: حدد الخطر أولا ثم الربح المنتظر، وهو قوي على اليسار وضعيف على اليمين"
+    }
+  },
+  "gestion.achats.prix-seul-critere": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu choisis un fournisseur sur son seul prix, alors que l'offre doit d'abord répondre au besoin et être jugée sur plusieurs critères",
+      "en": "You pick a supplier on price alone, although the offer must first meet the need and be judged on several criteria",
+      "ar": "تختار المزوّد حسب السعر وحده، والحال أنّ العرض يجب أن يلبّي الحاجة أوّلا ويُقيَّم بعدّة معايير"
+    }
+  },
+  "gestion.achats.exigence-ignoree": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu retiens une offre qui manque une exigence, alors qu'il faut l'écarter avant de comparer les autres",
+      "en": "You keep an offer that fails a requirement, although it must be ruled out before the others are compared",
+      "ar": "تحتفظ بعرض لا يستجيب لشرط، والحال أنّه يجب استبعاده قبل مقارنة بقيّة العروض"
+    }
+  },
+  "gestion.achats.cout-mal-calcule": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu calcules mal le coût d'une offre : respecte le seuil de la remise, retire l'escompte du net commercial, puis ajoute le port",
+      "en": "You compute an offer's cost wrongly: check the discount threshold, take the cash discount off the net price, then add carriage",
+      "ar": "تُخطئ في حساب كلفة العرض: انتبه إلى عتبة التخفيض، واطرح خصم الدفع الفوري من الصافي التجاري، ثم أضف النقل"
+    }
+  },
+  "gestion.achats.transport-mauvais-payeur": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu te trompes sur le transport : départ usine et port dû, le client paie ; franco et port payé, le fournisseur paie d'abord",
+      "en": "You mistake who pays carriage: ex works and carriage forward, the customer pays; delivered free and carriage paid, the supplier pays first",
+      "ar": "تُخطئ في من يدفع النقل: في التسليم من المصنع والنقل غير المدفوع يدفع الحريف، وفي التسليم الخالص والنقل المدفوع يدفع المزوّد أوّلا"
+    }
+  },
+  "gestion.achats.documents-d-achat-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les documents d'achat : la demande d'achat reste interne, la demande de prix consulte, la commande engage",
+      "en": "You mix up purchasing documents: the requisition stays internal, the request for quotation consults, the order commits",
+      "ar": "تخلط بين وثائق الشراء: طلب الشراء داخلي، وطلب العروض استشارة، والطلبية التزام"
+    }
+  },
+  "gestion.suivi.relance-confondue": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les relances : la préventive se fait avant la date de livraison, la corrective après le délai dépassé",
+      "en": "You mix up reminders: a preventive one comes before the delivery date, a corrective one after the deadline has passed",
+      "ar": "تخلط بين التذكيرين: الوقائي يكون قبل موعد التسليم والتصحيحي بعد تجاوز الأجل"
+    }
+  },
+  "gestion.reception.documents-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les documents : le client émet la commande et le bon de réception, le fournisseur le bon de livraison et la facture",
+      "en": "You mix up the documents: the customer issues the order and receiving note, the supplier the delivery note and invoice",
+      "ar": "تخلط بين الوثائق: الحريف يصدر طلبية الشراء ووصل الاستلام، والمزود يصدر وصل التسليم والفاتورة"
+    }
+  },
+  "gestion.reception.paiement-sans-rapprochement": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu acceptes de payer sans tout rapprocher : la facture doit concorder avec ta commande et avec ton bon de réception",
+      "en": "You agree to pay without matching everything: the invoice must agree with your order and your receiving note",
+      "ar": "تقبل الدفع دون مقارنة كاملة: يجب أن تطابق الفاتورة طلبيتك ووصل استلامك"
+    }
+  },
+  "gestion.facture.tva-mauvaise-base": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu calcules la TVA sur le mauvais montant, alors qu'elle porte sur le dernier net, après toutes les réductions",
+      "en": "You compute VAT on the wrong amount, although it applies to the last net figure, after all reductions",
+      "ar": "تحتسب الأداء على القيمة المضافة على مبلغ خاطئ، والحال أنه يطبق على آخر صاف بعد كل التخفيضات"
+    }
+  },
+  "gestion.facture.reduction-mal-calculee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu calcules mal les réductions : la remise s'applique au brut, puis l'escompte au net commercial",
+      "en": "You compute reductions wrongly: the trade discount applies to the gross amount, then the cash discount to the net",
+      "ar": "تخطئ في احتساب التخفيضات: الحطيطة على المبلغ الخام ثم الخصم على الصافي التجاري"
     }
   }
 }

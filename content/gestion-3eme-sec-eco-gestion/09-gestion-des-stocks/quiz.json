@@ -2,29 +2,30 @@
   "title": "Test de compréhension ⭐ : La gestion des stocks",
   "questions": [
     {
-      "prompt": "Un magasin de pièces pour autos suit une pompe à eau. Dans quelle situation la pompe est-elle déjà consommée pour le magasin, mais pas encore pour son utilisateur final ?",
+      "prompt": "Un magasin de pièces pour autos, qui a aussi son propre atelier de réparation, suit quatre pompes à eau. Laquelle le gestionnaire de stock compte-t-il encore dans son stock ?",
       "options": [
         {
           "id": "a",
-          "text": "Le fabricant l'a livrée ce matin et elle attend dans la réserve du magasin"
+          "text": "La pompe vendue à un automobiliste, encore emballée dans son coffre",
+          "misconceptionTag": "gestion.stock.consommation-a-l-usage"
         },
         {
           "id": "b",
-          "text": "Le magasin l'a vendue à un automobiliste, qui la garde dans son coffre"
+          "text": "La pompe passée de la réserve à une étagère de la surface de vente"
         },
         {
           "id": "c",
-          "text": "L'automobiliste l'a fait monter et roule avec depuis déjà une semaine",
+          "text": "La pompe remise à l'atelier contre un bon, pas encore sortie du carton",
           "misconceptionTag": "gestion.stock.consommation-a-l-usage"
         },
         {
           "id": "d",
-          "text": "Le magasinier l'a comptée à l'inventaire et l'a laissée dans son casier"
+          "text": "La pompe montée par l'atelier sur la voiture d'un client, déjà repartie"
         }
       ],
       "correctOption": "b",
-      "explanation": "Vendue, la pompe est sortie du stock du magasin : elle est consommée pour lui. L'automobiliste ne l'utilise pas encore. Une pompe restée dans la réserve ou le casier n'est pas sortie. Une pompe montée et en service est consommée pour les deux.",
-      "difficulty": 1
+      "explanation": "Passée en rayon sans acheteur, la pompe n'a pas quitté le stock : la surface de vente en abrite une partie. Une pompe vendue ou remise à l'atelier contre un bon est sortie du stock, même si personne ne l'a encore utilisée.",
+      "difficulty": 2
     },
     {
       "type": "matching",
@@ -36,7 +37,7 @@
         },
         {
           "id": "l2",
-          "text": "Chiffrer en dinars les meules présentes au 31 décembre"
+          "text": "Comparer les meules comptées en cave au nombre inscrit sur les fiches"
         },
         {
           "id": "l3",
@@ -57,21 +58,12 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r1"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r3"
-          ]
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
         ]
       },
-      "explanation": "Surveiller la température, c'est conserver : gestion matérielle. Donner une valeur à l'existant : gestion comptable. Fixer un niveau à ne pas dépasser : gestion économique.",
+      "explanation": "Surveiller la température, c'est conserver : gestion matérielle. Vérifier les existants par rapport aux fiches : gestion comptable. Fixer un niveau à ne pas dépasser : gestion économique.",
       "difficulty": 1
     },
     {
@@ -99,30 +91,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Dans un atelier de confection, le magasin remet 30 rouleaux de tissu à l'atelier de coupe. Quel document prouve ce mouvement ?",
+      "prompt": "Une société a un magasin, un atelier et un service d'entretien. Pour lequel de ces mouvements d'ampoules le magasinier établit-il un bon de sortie ?",
       "options": [
         {
           "id": "a",
-          "text": "Un bon de sortie, signé par le magasinier et l'atelier de coupe"
+          "text": "Le service d'entretien de la société vient chercher 20 ampoules"
         },
         {
           "id": "b",
-          "text": "Un bon d'entrée, signé par le magasinier et l'atelier de coupe",
+          "text": "Un hôtel client reçoit les 20 ampoules qu'il avait commandées",
           "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
         },
         {
           "id": "c",
-          "text": "Un bon de livraison, remis à l'atelier de coupe comme à un client",
+          "text": "L'atelier de la société rapporte 20 ampoules au magasin",
           "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
         },
         {
           "id": "d",
-          "text": "Un bon de réception, établi comme pour un envoi d'un fournisseur",
+          "text": "Un fournisseur apporte les 20 ampoules commandées en mai",
           "misconceptionTag": "gestion.stock.documents-de-mouvement-confondus"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les rouleaux quittent le magasin pour un service de l'entreprise : on établit un bon de sortie, signé par le magasinier et le service receveur. Le bon de livraison concerne un client, le bon de réception un fournisseur, le bon d'entrée une arrivée.",
+      "explanation": "Les ampoules quittent le magasin pour un service de l'entreprise : bon de sortie, signé par le magasinier et le service receveur. La livraison à un client se fait par bon de livraison. Le retour de l'atelier et l'arrivée du fournisseur sont des entrées.",
       "difficulty": 2
     },
     {

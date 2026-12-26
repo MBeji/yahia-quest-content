@@ -19,11 +19,11 @@ Pour le gestionnaire de stock, un produit est **consommé** dès qu'il est **sor
 
 La gestion des stocks a trois volets :
 
-| Volet | La question posée | Chez l'épicier |
-| --- | --- | --- |
-| gestion **matérielle** | Comment recevoir, ranger, garder, sortir ? | ranger les boîtes à l'abri de l'humidité |
-| gestion **comptable** | Combien en reste-t-il, et pour quelle valeur ? | compter et chiffrer les boîtes restantes |
-| gestion **économique** | Combien garder, et quand racheter ? | décider de commander dix cartons |
+| Volet                  | La question posée                              | Chez l'épicier                           |
+| ---------------------- | ---------------------------------------------- | ---------------------------------------- |
+| gestion **matérielle** | Comment recevoir, ranger, garder, sortir ?     | ranger les boîtes à l'abri de l'humidité |
+| gestion **comptable**  | Combien en reste-t-il, et pour quelle valeur ? | compter et chiffrer les boîtes restantes |
+| gestion **économique** | Combien garder, et quand racheter ?            | décider de commander dix cartons         |
 
 ::: exemple La boîte de harissa, d'un stock à l'autre
 
@@ -64,28 +64,30 @@ Ces deux opérations ouvrent la chaîne matérielle du stock.
 
 ::: figure La vie matérielle d'un produit stocké : quatre opérations qui se suivent
 <svg viewBox="0 0 320 300">
-  <g fill="#0f6e56" opacity="0.12"><rect x="70" y="12" width="180" height="44" rx="8"/><rect x="70" y="90" width="180" height="44" rx="8"/><rect x="70" y="168" width="180" height="44" rx="8"/><rect x="70" y="246" width="180" height="44" rx="8"/></g>
-  <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="70" y="12" width="180" height="44" rx="8"/><rect x="70" y="90" width="180" height="44" rx="8"/><rect x="70" y="168" width="180" height="44" rx="8"/><rect x="70" y="246" width="180" height="44" rx="8"/><path d="M160 56 V84 M160 134 V162 M160 212 V240"/></g>
-  <path d="M154 80 L160 89 L166 80 Z M154 158 L160 167 L166 158 Z M154 236 L160 245 L166 236 Z" fill="#0f172a"/>
-  <g fill="#0f172a" font-size="16" font-weight="700" text-anchor="middle"><text x="160" y="40">Réception</text><text x="160" y="118">Rangement</text><text x="160" y="196">Conservation</text><text x="160" y="274">Sortie du stock</text></g>
+<g fill="#0f6e56" opacity="0.12"><rect x="70" y="12" width="180" height="44" rx="8"/><rect x="70" y="90" width="180" height="44" rx="8"/><rect x="70" y="168" width="180" height="44" rx="8"/><rect x="70" y="246" width="180" height="44" rx="8"/></g>
+<g fill="none" stroke="#0f172a" stroke-width="2"><rect x="70" y="12" width="180" height="44" rx="8"/><rect x="70" y="90" width="180" height="44" rx="8"/><rect x="70" y="168" width="180" height="44" rx="8"/><rect x="70" y="246" width="180" height="44" rx="8"/><path d="M160 56 V84 M160 134 V162 M160 212 V240"/></g>
+<path d="M154 80 L160 89 L166 80 Z M154 158 L160 167 L166 158 Z M154 236 L160 245 L166 236 Z" fill="#0f172a"/>
+<g fill="#0f172a" font-size="16" font-weight="700" text-anchor="middle"><text x="160" y="40">Réception</text><text x="160" y="118">Rangement</text><text x="160" y="196">Conservation</text><text x="160" y="274">Sortie du stock</text></g>
 </svg>
 :::
 
 Le local de stockage change de nom selon l'entreprise :
 
-| Entreprise | Nom du local |
-| --- | --- |
-| industrielle | magasin |
-| de distribution de gros | entrepôt |
-| de distribution de détail | réserve |
+| Entreprise                | Nom du local |
+| ------------------------- | ------------ |
+| industrielle              | magasin      |
+| de distribution de gros   | entrepôt     |
+| de distribution de détail | réserve      |
+
+Dans le commerce, les marchandises sont aussi stockées dans la surface de vente elle-même.
 
 L'organisation du stockage dépend de la nature des produits, des moyens financiers et des normes de sécurité. Pour retrouver vite un article, on lui donne un **code**, numérique (1220) ou alphanumérique (KL 326). C'est la **codification**.
 
 ::: figure Une aire de stockage codée : la lettre désigne l'allée, le chiffre désigne le casier
 <svg viewBox="0 0 320 180">
-  <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="70" y="30" width="200" height="40"/><rect x="70" y="120" width="200" height="40"/><path d="M120 30 V70 M170 30 V70 M220 30 V70 M120 120 V160 M170 120 V160 M220 120 V160"/></g>
-  <g fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle"><text x="95" y="55">A1</text><text x="145" y="55">A2</text><text x="195" y="55">A3</text><text x="245" y="55">A4</text><text x="95" y="145">B1</text><text x="145" y="145">B2</text><text x="195" y="145">B3</text><text x="245" y="145">B4</text><text x="36" y="55">Allée A</text><text x="36" y="145">Allée B</text></g>
-  <path d="M75 95 H265" stroke="#0f6e56" stroke-width="3" stroke-dasharray="8 6"/>
+<g fill="none" stroke="#0f172a" stroke-width="2"><rect x="70" y="30" width="200" height="40"/><rect x="70" y="120" width="200" height="40"/><path d="M120 30 V70 M170 30 V70 M220 30 V70 M120 120 V160 M170 120 V160 M220 120 V160"/></g>
+<g fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle"><text x="95" y="55">A1</text><text x="145" y="55">A2</text><text x="195" y="55">A3</text><text x="245" y="55">A4</text><text x="95" y="145">B1</text><text x="145" y="145">B2</text><text x="195" y="145">B3</text><text x="245" y="145">B4</text><text x="36" y="55">Allée A</text><text x="36" y="145">Allée B</text></g>
+<path d="M75 95 H265" stroke="#0f6e56" stroke-width="3" stroke-dasharray="8 6"/>
 </svg>
 :::
 
@@ -160,12 +162,12 @@ Quels papiers suivent les produits, et comment vérifier ce qu'ils disent ?
 ::: definition
 Chaque mouvement est justifié par un document :
 
-| Mouvement | Document | Qui le signe ou le remet |
-| --- | --- | --- |
-| entrée venant d'un fournisseur | bon de réception | établi à l'arrivée par le magasinier |
-| entrée venant d'un service de l'entreprise | bon d'entrée | magasinier et service livreur |
-| sortie vers un service de l'entreprise | bon de sortie | magasinier et service receveur |
-| sortie vers un client | bon de livraison | remis avec la marchandise |
+| Mouvement                                  | Document         | Qui le signe ou le remet             |
+| ------------------------------------------ | ---------------- | ------------------------------------ |
+| entrée venant d'un fournisseur             | bon de réception | établi à l'arrivée par le magasinier |
+| entrée venant d'un service de l'entreprise | bon d'entrée     | magasinier et service livreur        |
+| sortie vers un service de l'entreprise     | bon de sortie    | magasinier et service receveur       |
+| sortie vers un client                      | bon de livraison | remis avec la marchandise            |
 
 L'**inventaire physique** consiste à compter tous les biens présents en magasin. Il est obligatoire au moins une fois par an, en général en fin d'exercice.
 
@@ -212,13 +214,13 @@ En fin de période : **Stock final = stock initial + entrées − sorties**.
 
 :::
 
-| Dates | Libellés | Entrées | Sorties | Existants |
-| --- | --- | --- | --- | --- |
-| 01/06 | Stock initial | | | 40 |
-| 06/06 | Bon de sortie | | 15 | 25 |
-| 12/06 | Bon d'entrée | 60 | | 85 |
-| 20/06 | Bon de sortie | | 30 | 55 |
-| 30/06 | Totaux | 60 | 45 | 55 |
+| Dates | Libellés      | Entrées | Sorties | Existants |
+| ----- | ------------- | ------- | ------- | --------- |
+| 01/06 | Stock initial |         |         | 40        |
+| 06/06 | Bon de sortie |         | 15      | 25        |
+| 12/06 | Bon d'entrée  | 60      |         | 85        |
+| 20/06 | Bon de sortie |         | 30      | 55        |
+| 30/06 | Totaux        | 60      | 45      | 55        |
 
 La dernière ligne se contrôle : 40 + 60 − 45 = 55 sacs.
 
@@ -226,9 +228,9 @@ L'entreprise commerciale suit un stock de marchandises. L'entreprise industriell
 
 ::: figure Deux circuits : le commerçant tient une fiche, l'industriel en tient une avant l'atelier et une après
 <svg viewBox="0 0 340 200">
-  <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="115" y="22" width="110" height="38" rx="6"/><rect x="8" y="128" width="90" height="38" rx="6"/><rect x="127" y="128" width="86" height="38" rx="6"/><rect x="242" y="128" width="90" height="38" rx="6"/><path d="M45 41 H108 M225 41 H290 M98 147 H120 M213 147 H235"/></g>
-  <path d="M106 36 L115 41 L106 46 Z M290 36 L299 41 L290 46 Z M118 142 L127 147 L118 152 Z M233 142 L242 147 L233 152 Z" fill="#0f172a"/>
-  <g fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle"><text x="170" y="14">Commerce</text><text x="170" y="46">Marchandises</text><text x="60" y="32">achats</text><text x="262" y="32">ventes</text><text x="170" y="108">Industrie</text><text x="53" y="152">Matières</text><text x="170" y="152">Atelier</text><text x="287" y="152">Produits</text><text x="53" y="186">fiche</text><text x="287" y="186">fiche</text></g>
+<g fill="none" stroke="#0f172a" stroke-width="2"><rect x="115" y="22" width="110" height="38" rx="6"/><rect x="8" y="128" width="90" height="38" rx="6"/><rect x="127" y="128" width="86" height="38" rx="6"/><rect x="242" y="128" width="90" height="38" rx="6"/><path d="M45 41 H108 M225 41 H290 M98 147 H120 M213 147 H235"/></g>
+<path d="M106 36 L115 41 L106 46 Z M290 36 L299 41 L290 46 Z M118 142 L127 147 L118 152 Z M233 142 L242 147 L233 152 Z" fill="#0f172a"/>
+<g fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle"><text x="170" y="14">Commerce</text><text x="170" y="46">Marchandises</text><text x="60" y="32">achats</text><text x="262" y="32">ventes</text><text x="170" y="108">Industrie</text><text x="53" y="152">Matières</text><text x="170" y="152">Atelier</text><text x="287" y="152">Produits</text><text x="53" y="186">fiche</text><text x="287" y="186">fiche</text></g>
 </svg>
 :::
 
@@ -264,7 +266,7 @@ La torréfaction El Manar a acheté son café à trois prix différents. Un sac 
 Quel prix lui donner sur la fiche ?
 
 ::: definition
-Les **entrées** sont évaluées à leur **coût d'achat** : dernier net commercial plus frais accessoires hors taxe (port, droits de douane…).
+Les **entrées** sont évaluées à leur **coût d'achat** : dernier net commercial (le montant après les réductions comme la remise) plus frais accessoires hors taxe (port, droits de douane…).
 
 Les **sorties** et le **stock final** peuvent être évalués au **coût unitaire moyen pondéré (CUMP)**, calculé en général en fin de mois.
 
@@ -285,13 +287,13 @@ Stock initial : 200 kg à 12 D. Achats : 300 kg à 13 D le 6/03, puis 500 kg à 
 3. CUMP = 13 400 ÷ 1 000 = 13,400 D le kilo ; chaque kilo compte selon son prix et sa quantité.
 4. On reporte ce coût sur toutes les sorties du mois, même celle du 10/03.
 
-| Dates | Entrées : Qté | C.U | C.T | Sorties : Qté | C.U | C.T | Existants : Qté | C.T |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01/03 | | | | | | | 200 | 2 400,000 |
-| 06/03 | 300 | 13,000 | 3 900,000 | | | | 500 | 6 300,000 |
-| 10/03 | | | | 350 | 13,400 | 4 690,000 | 150 | 1 610,000 |
-| 18/03 | 500 | 14,200 | 7 100,000 | | | | 650 | 8 710,000 |
-| 25/03 | | | | 450 | 13,400 | 6 030,000 | 200 | 2 680,000 |
+| Dates | Entrées : Qté | C.U    | C.T       | Sorties : Qté | C.U    | C.T       | Existants : Qté | C.T       |
+| ----- | ------------- | ------ | --------- | ------------- | ------ | --------- | --------------- | --------- |
+| 01/03 |               |        |           |               |        |           | 200             | 2 400,000 |
+| 06/03 | 300           | 13,000 | 3 900,000 |               |        |           | 500             | 6 300,000 |
+| 10/03 |               |        |           | 350           | 13,400 | 4 690,000 | 150             | 1 610,000 |
+| 18/03 | 500           | 14,200 | 7 100,000 |               |        |           | 650             | 8 710,000 |
+| 25/03 |               |        |           | 450           | 13,400 | 6 030,000 | 200             | 2 680,000 |
 
 Le stock final est de 200 kg pour 2 680 D, soit bien 200 × 13,400.
 
@@ -346,14 +348,14 @@ Les stocks entraînent trois sortes de frais :
 
 :::
 
-| Le stock est utile pour… | Il a des inconvénients… |
-| --- | --- |
-| éviter la pénurie | des produits périssables, difficiles à conserver |
-| acheter bas pour revendre à la hausse (but spéculatif) | des invendus qui gèlent la trésorerie, encombrent et prennent du temps |
-| profiter d'une réduction de prix en achetant beaucoup | des ruptures, donc des ventes ou des clients perdus |
-| grouper les livraisons de produits impossibles à transporter en petites quantités | la nécessité de le garder et de le protéger |
-| disposer d'un produit sans attendre la livraison | |
-| éviter le dérangement d'achats trop fréquents | |
+| Le stock est utile pour…                                                          | Il a des inconvénients…                                                                      |
+| --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| éviter la pénurie                                                                 | des produits périssables, difficiles à conserver                                             |
+| acheter bas pour revendre à la hausse (but spéculatif)                            | des invendus qui gèlent la trésorerie (l'argent disponible), encombrent et prennent du temps |
+| profiter d'une réduction de prix en achetant beaucoup                             | des ruptures, donc des ventes ou des clients perdus                                          |
+| grouper les livraisons de produits impossibles à transporter en petites quantités | la nécessité de le garder et de le protéger                                                  |
+| disposer d'un produit sans attendre la livraison                                  |                                                                                              |
+| éviter le dérangement d'achats trop fréquents                                     |                                                                                              |
 
 Malgré ses inconvénients, le stock rend service. Gérer un stock, c'est le rendre toujours apte à répondre aux demandes, à un coût raisonnable. Il faut éviter deux dangers : la **rupture** et le **sur-investissement** (l'excès de stock coûte cher).
 
@@ -387,6 +389,7 @@ La pâtisserie Ennour commande sa farine. Le minotier ne livre pas le jour même
 À quel moment commander, et combien au plus ?
 
 ::: definition
+
 - **Stock maximum** : niveau à ne pas dépasser.
 - **Stock minimum** : niveau à partir duquel on déclenche le réapprovisionnement.
 - **Stock de sécurité** : réserve pour faire face à une consommation qui s'accélère pendant le délai, ou à un retard de livraison.
@@ -399,11 +402,11 @@ La commande part dès que le stock atteint le minimum, ou passe en dessous.
 
 ::: figure Le stock descend, la commande part au minimum, la livraison le fait remonter avant qu'il touche la réserve de sécurité
 <svg viewBox="0 0 340 210">
-  <path d="M40 15 V185 H325" fill="none" stroke="#0f172a" stroke-width="2"/>
-  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"><path d="M40 40 H265 M40 118 H265 M40 158 H265"/></g>
-  <path d="M40 40 L160 143 V40 L250 118" fill="none" stroke="#0f6e56" stroke-width="3" stroke-linejoin="round"/>
-  <circle cx="131" cy="118" r="5" fill="#0f172a"/>
-  <g fill="#0f172a" font-size="12" font-weight="700"><text x="270" y="44">maximum</text><text x="270" y="122">minimum</text><text x="270" y="162">sécurité</text><text x="44" y="200">temps</text><text x="46" y="20">stock</text><text x="88" y="111">commande</text><text x="168" y="34">livraison</text></g>
+<path d="M40 15 V185 H325" fill="none" stroke="#0f172a" stroke-width="2"/>
+<g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"><path d="M40 40 H265 M40 118 H265 M40 158 H265"/></g>
+<path d="M40 40 L160 143 V40 L250 118" fill="none" stroke="#0f6e56" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="131" cy="118" r="5" fill="#0f172a"/>
+<g fill="#0f172a" font-size="12" font-weight="700"><text x="270" y="44">maximum</text><text x="270" y="122">minimum</text><text x="270" y="162">sécurité</text><text x="44" y="200">temps</text><text x="46" y="20">stock</text><text x="88" y="111">commande</text><text x="168" y="34">livraison</text></g>
 </svg>
 :::
 

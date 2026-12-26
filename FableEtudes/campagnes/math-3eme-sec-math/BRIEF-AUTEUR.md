@@ -110,3 +110,13 @@ Chapitres 03 à 08 :
 - **Une option qui contient la clé est vraie aussi** ; la bonne option n'est pas la seule nuancée.
 - Un boss ou un défi n'est pas une application directe ; la difficulté d'une question va de 1 à 3.
 - **Figures** : 20 à 30 points par branche, coordonnées arrondies ; n'écris « orthonormé » que si les deux unités sont égales.
+
+Chapitres 09 à 13 :
+
+- **Le moteur mélange les options** (QCM et `multi`) : aucun énoncé, indice ou explication ne cite une option par sa lettre ou son rang
+  (« les trois premières », « l'option b »). Répartis quand même les clés entre a, b, c et d.
+- **Une valeur changée se propage** : après une correction, relis tout l'exemple, la figure, le résumé et les questions qui s'en servent
+  (ch. 09 : un ancien majorant était resté dans une preuve).
+- **Chaque lettre d'un énoncé est définie dans l'énoncé** (hauteurs, rₙ, G et G′).
+- **Un symbole d'un chapitre ultérieur** (n!, card) est défini avant usage, et une même lettre ne désigne pas deux choses.
+- Quand la règle du manuel diffère de celle de 2ᵉ (médiane), dis-le à l'élève et rappelle la règle dans l'énoncé.

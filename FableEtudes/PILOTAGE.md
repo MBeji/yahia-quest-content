@@ -173,7 +173,7 @@ Lecture des colonnes :
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 9/9 (2026-12-22) | — pas d'examen national | — |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
-| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 21/23 | — pas d'examen national | écrire les 23 chapitres (en cours) |
+| physique (`physique-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 23/23 | — pas d'examen national | — |
 | svt (`svt-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-25) | 15/15 | — pas d'examen national | — |
 
 ### 3ᵉ année secondaire (6 sections)
@@ -184,16 +184,16 @@ Lecture des colonnes :
 | chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 15/15 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
-| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | ❌ 0/19 | — pas d'examen national | écrire les 19 chapitres (réservé : `wip/math-3eme-sec-techniques`) |
+| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | 6/19 | — pas d'examen national | écrire les chapitres restants (en cours : `wip/math-3eme-sec-techniques`) |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
-| maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 12/20 | — pas d'examen national | écrire les 20 chapitres (en cours ; énoncés du manuel à ne pas reprendre marqués `[sic]` dans la fiche) |
-| mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 11/23 (01 à 11) | — pas d'examen national | écrire les chapitres 12 à 23 (campagne en cours) |
+| maths (`math-3eme-sec-sciences-exp`) | ✅ validée R-7 (2026-12-25) | 15/20 | — pas d'examen national | écrire les 20 chapitres (en cours ; énoncés du manuel à ne pas reprendre marqués `[sic]` dans la fiche) |
+| mathematiques (`math-3eme-sec-math`) | ✅ validée R-7 (2026-12-25) | 14/23 (01 à 14) | — pas d'examen national | écrire les chapitres 15 à 23 (campagne en cours) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
-| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 4/33 | — pas d'examen national | écrire les 29 chapitres restants (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 7/33 | — pas d'examen national | écrire les 26 chapitres restants (campagne en cours) |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 
