@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le recrutement à l'épreuve",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le profil d'un poste de magasinier demande : informatique 3, expérience 2, rigueur 4 (1 = faible, 4 = bien). Niveaux des candidats, dans le même ordre :\n• Anis : 4, 4, 3\n• Basma : 3, 2, 4\nLe chef choisit Anis : « 11 points contre 9. » Que vaut ce raisonnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est juste, car Anis a le total le plus élevé"
+        },
+        {
+          "id": "b",
+          "text": "Il est faux, car Anis reste sous la demande en rigueur"
+        },
+        {
+          "id": "c",
+          "text": "Il est juste, car son expérience compense sa rigueur"
+        },
+        {
+          "id": "d",
+          "text": "Il est faux, car Basma dépasse la demande sur chaque ligne"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le profil se lit ligne par ligne. Anis a 3 en rigueur pour 4 demandés : ce manque reste, malgré ses 11 points. Basma atteint chaque niveau demandé, sans le dépasser.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le profil d'une vendeuse de tissus demande : connaître les tissus, calculer vite la monnaie, garder patience. Trois responsables reçoivent la même candidate. Leurs avis : « elle a l'air honnête », « elle me plaît beaucoup », « je la sens motivée ». Quelle suite donner ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La retenir, car trois avis favorables se confirment",
+          "misconceptionTag": "gestion.rh.methode-selection-surestimee"
+        },
+        {
+          "id": "b",
+          "text": "La retenir, car l'entretien est la dernière étape"
+        },
+        {
+          "id": "c",
+          "text": "La revoir, car rien n'a porté sur le profil"
+        },
+        {
+          "id": "d",
+          "text": "L'écarter, car trois avis sans preuve valent un refus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois avis sont des impressions, et aucun ne porte sur les tissus, la monnaie ou la patience. Trois jugements subjectifs ne font pas une preuve : il faut interroger la candidate sur ce que le poste exige.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez un transporteur, une nouvelle employée est mise à son poste dès son arrivée. Une collègue lui apprend les procédures avec soin. Un mois après, elle ignore encore à quoi sert son service, où se trouvent les archives et qui sont les autres salariés. Quel moment de la troisième phase du recrutement a été sauté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La définition de poste"
+        },
+        {
+          "id": "b",
+          "text": "La période d'essai"
+        },
+        {
+          "id": "c",
+          "text": "L'accueil"
+        },
+        {
+          "id": "d",
+          "text": "L'apprentissage du poste",
+          "misconceptionTag": "gestion.rh.accueil-integration-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La troisième phase commence par l'accueil : on présente le site, les personnes et les activités du service. C'est ce qui a manqué. L'apprentissage des procédures a bien eu lieu, et la définition de poste relève de la première phase.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une fabrique de meubles, le montage est passé de 20 à 19 ouvriers en un an. Pendant cette année, 3 ouvriers y sont arrivés de la peinture, par mutation, et 4 ont été recrutés à l'extérieur. Parmi les ouvriers sortis du montage, 2 sont devenus magasiniers dans la fabrique ; les autres ont quitté la fabrique. Combien d'ouvriers du montage ont quitté la fabrique ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "ouvriers"
+      },
+      "explanation": "Entrées : 3 + 4 = 7. Sorties du montage : 20 + 7 − 19 = 8. Deux de ces 8 ouvriers ont seulement changé de poste, par mutation : 8 − 2 = 6 ont quitté la fabrique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Carnet d'un recrutement, dans l'ordre :\n① le chef de dépôt transmet sa demande par la hiérarchie ;\n② le service publie une annonce ;\n③ il lit les CV reçus ;\n④ il fixe les connaissances et les aptitudes exigées ;\n⑤ il reçoit des candidats en entretien.\nQuelle remarque est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape ④ devait précéder l'annonce et le tri"
+        },
+        {
+          "id": "b",
+          "text": "L'étape ④ devait se placer entre l'annonce et le tri",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        },
+        {
+          "id": "c",
+          "text": "L'étape ① devait venir après le choix des exigences",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        },
+        {
+          "id": "d",
+          "text": "L'ordre convient, car ④ précède bien les entretiens",
+          "misconceptionTag": "gestion.rh.etapes-recrutement-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'annonce indique déjà les conditions demandées au candidat, et le tri compare les CV aux exigences : il faut donc les fixer avant les deux. La demande, elle, ouvre le recrutement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société recrute un coursier à vélo et un futur chef de production, qu'elle formera pendant un an. Elle veut choisir les deux après un essai d'une journée à leur poste. Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'essai suffit pour les deux, car il montre le travail réel",
+          "misconceptionTag": "gestion.rh.methode-selection-surestimee"
+        },
+        {
+          "id": "b",
+          "text": "L'essai aide pour le coursier, car son métier s'apprend vite"
+        },
+        {
+          "id": "c",
+          "text": "L'essai aide pour le chef, car son poste est plus important"
+        },
+        {
+          "id": "d",
+          "text": "L'essai est inutile pour les deux, car une journée est courte"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'essai montre un savoir-faire immédiat : il renseigne sur le coursier. Le futur chef doit encore apprendre pendant un an : une journée à ce poste ne dit rien de son potentiel.",
+      "difficulty": 3
+    }
+  ]
+}
