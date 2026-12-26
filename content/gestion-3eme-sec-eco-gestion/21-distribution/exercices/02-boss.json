@@ -1,0 +1,155 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des circuits",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un sachet d'amandes coûte 0,990 D au consommateur. Le détaillant ajoute 20 % à son prix d'achat, le grossiste 10 % au sien. Le producteur vend au grossiste par cartons de 40 sachets ; un sachet lui coûte 0,600 D au total. Quelle marge réalise le producteur sur un carton, en D ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "D"
+      },
+      "explanation": "Détaillant : 0,990 ÷ 1,20 = 0,825 D. Producteur : 0,825 ÷ 1,10 = 0,750 D. Marge par sachet : 0,150 D, soit 0,150 × 40 = 6 D par carton.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une usine de Bizerte vend aujourd'hui ainsi : usine → grossiste → demi-grossiste → détaillant → client. Elle étudie cinq décisions. Coche celles qui réduisent le nombre d'intermédiaires sur ce chemin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acheter ses propres camions à la place d'un transporteur loué, avec les mêmes acheteurs"
+        },
+        {
+          "id": "b",
+          "text": "Fournir elle-même les détaillants, sans grossiste ni demi-grossiste"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer son grossiste par un autre grossiste"
+        },
+        {
+          "id": "d",
+          "text": "Obliger le grossiste à vendre directement aux détaillants"
+        },
+        {
+          "id": "e",
+          "text": "Changer de détaillants pour des magasins plus grands"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Seules la livraison aux détaillants par l'usine et la suppression du demi-grossiste retirent des intermédiaires. Changer de véhicule, de commerçant ou de magasin n'en retire aucun.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un grossiste achète une théière 8 D et la revend 10 D à un détaillant. Celui-ci la vend 12 D. Les taux de marge se calculent sur le prix d'achat. Qui applique le taux le plus élevé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le grossiste, car sa marge pèse plus sur son prix d'achat"
+        },
+        {
+          "id": "b",
+          "text": "Le détaillant, car son prix de vente est le plus élevé",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Aucun des deux, car chacun gagne 2 D par théière",
+          "misconceptionTag": "gestion.commercial.taux-montant-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le détaillant, car il achète plus cher que le grossiste",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Grossiste : 2 ÷ 8 = 25 %. Détaillant : 2 ÷ 10 = 20 %. La même marge en dinars ne donne pas le même taux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une laiterie de Béja vend 12 000 litres de lait : 1 500 à des familles à la ferme ; 6 000 à des hypermarchés qui les revendent ; 4 500 à un grossiste qui fournit des épiciers. Quel pourcentage des litres passe par un circuit long ?",
+      "answerKey": {
+        "value": 37.5,
+        "unit": "%"
+      },
+      "explanation": "Seule la voie du grossiste a deux intermédiaires. 4 500 ÷ 12 000 = 0,375, soit 37,5 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une marque de couscous vend dans trois points de vente :\n• Mini Sud, 600 m², fourni par un grossiste ;\n• Marché Nord, 2 500 m², fourni par l'usine ;\n• la boutique de l'usine, 90 m², qui vend aux particuliers.\nCoche les phrases exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marché Nord, fourni par l'usine, achète en circuit direct",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "Marché Nord est une grande surface placée dans un circuit court"
+        },
+        {
+          "id": "c",
+          "text": "La boutique de l'usine est une petite surface en circuit direct"
+        },
+        {
+          "id": "d",
+          "text": "Mini Sud, avec ses 600 m², est une grande surface",
+          "misconceptionTag": "gestion.distribution.magasin-mal-classe"
+        },
+        {
+          "id": "e",
+          "text": "Mini Sud est une moyenne surface placée dans un circuit long"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Marché Nord (plus de 1 000 m²) revend : il est un détaillant. Mini Sud (600 m²) est une moyenne surface, précédée d'un grossiste. La boutique de l'usine n'a aucun intermédiaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un fromage frais de Béja doit arriver chez le client en 3 jours au plus. Le fromager veut servir tout le gouvernorat. Vente à la ferme : 1 jour, mais quelques familles voisines seulement. Vente par des épiceries : 2 jours, dans tout le gouvernorat. Vente par grossiste puis épiceries : 5 jours, dans tout le pays. Que choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le circuit direct, car c'est le plus rapide des trois",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        },
+        {
+          "id": "b",
+          "text": "Le circuit long, car il couvre le plus grand territoire",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "Le circuit long, car le grossiste évite de livrer les épiceries",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        },
+        {
+          "id": "d",
+          "text": "Le circuit court, car il respecte le délai et la zone visée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Deux conditions comptent ensemble : au plus 3 jours et tout le gouvernorat. Le direct manque la zone, le long dépasse le délai.",
+      "difficulty": 3
+    }
+  ]
+}
