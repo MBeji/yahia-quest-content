@@ -1,0 +1,106 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les paramètres cachés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "f est une fonction croissante sur IR. Parmi ces fonctions, lesquelles sont croissantes sur IR, quelle que soit f ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ f(x) − f(−x)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ f(−x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f(x) + x³"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ x − f(x)"
+        },
+        {
+          "id": "e",
+          "text": "x ↦ 3f(x) + 5"
+        },
+        {
+          "id": "f",
+          "text": "x ↦ x × f(x)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Si x₁ < x₂, alors −x₂ < −x₁, donc f(−x₂) ≤ f(−x₁), soit −f(−x₁) ≤ −f(−x₂) : x ↦ −f(−x) est croissante, et f(x) − f(−x) est une somme de croissantes. f(x) + x³ et 3f(x) + 5 aussi. Pour f(x) = 2x, x − f(x) = −x décroît ; pour f(x) = x, x f(x) = x² n'est pas monotone.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f, fonction trinôme, passe par les trois points marqués : (0 ; −10), (1 ; 0) et (5 ; 0). La figure n'en montre qu'une partie.\n<svg viewBox=\"0 0 300 220\"><title>Portion de parabole passant par trois points marqués</title><line x1=\"16\" y1=\"66.1\" x2=\"284\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"49.5\" y1=\"204\" x2=\"49.5\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"284,66.1 277,62.6 277,69.6\" fill=\"#0f172a\"/><polygon points=\"49.5,16 46,23 53,23\" fill=\"#0f172a\"/><line x1=\"16\" y1=\"63.1\" x2=\"16\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"16\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"83\" y1=\"63.1\" x2=\"83\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"83\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"116.5\" y1=\"63.1\" x2=\"116.5\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"116.5\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"150\" y1=\"63.1\" x2=\"150\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"183.5\" y1=\"63.1\" x2=\"183.5\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"183.5\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"217\" y1=\"63.1\" x2=\"217\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"217\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"250.5\" y1=\"63.1\" x2=\"250.5\" y2=\"69.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"250.5\" y=\"80.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"46.5\" y1=\"191.5\" x2=\"52.5\" y2=\"191.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"43.5\" y=\"195.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−10</text><line x1=\"46.5\" y1=\"128.8\" x2=\"52.5\" y2=\"128.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"43.5\" y=\"132.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−5</text><text x=\"280\" y=\"59.1\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"57.5\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><polyline points=\"49.5,191.5 51.7,181.6 54,171.9 56.2,162.4 58.4,153.1 60.7,144.1 62.9,135.3 65.1,126.7 67.4,118.4 69.6,110.3 71.8,102.3 74.1,94.7 76.3,87.2 78.5,79.9 80.8,72.9 83,66.1 85.2,59.6 87.5,53.2 89.7,47.1 91.9,41.2 94.2,35.5 96.4,30 98.6,24.8 100.9,19.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"199.1,19.8 201.4,24.8 203.6,30 205.8,35.5 208.1,41.2 210.3,47.1 212.5,53.2 214.8,59.6 217,66.1 219.2,72.9 221.5,79.9 223.7,87.2 225.9,94.7 228.2,102.3 230.4,110.3 232.6,118.4 234.9,126.7 237.1,135.3 239.3,144.1 241.6,153.1 243.8,162.4 246,171.9 248.3,181.6 250.5,191.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"49.5\" cy=\"191.5\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"83\" cy=\"66.1\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"217\" cy=\"66.1\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nQuel est le maximum de f sur IR ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "f(x) = a(x − 1)(x − 5) et f(0) = 5a = −10 donne a = −2. Alors f(x) = 8 − 2(x − 3)², donc f(x) ≤ 8, avec égalité pour x = 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe ci-dessous représente une fonction f définie sur [−5 ; 5].\n<svg viewBox=\"0 0 320 210\"><title>Courbe d&#x27;une fonction f définie sur [−5 ; 5]</title><line x1=\"16\" y1=\"143.1\" x2=\"304\" y2=\"143.1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"194\" x2=\"160\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"304,143.1 297,139.6 297,146.6\" fill=\"#0f172a\"/><polygon points=\"160,16 156.5,23 163.5,23\" fill=\"#0f172a\"/><line x1=\"16\" y1=\"140.1\" x2=\"16\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"16\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><line x1=\"40\" y1=\"140.1\" x2=\"40\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"40\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−5</text><line x1=\"64\" y1=\"140.1\" x2=\"64\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"64\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><line x1=\"88\" y1=\"140.1\" x2=\"88\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"88\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><line x1=\"112\" y1=\"140.1\" x2=\"112\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"112\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"136\" y1=\"140.1\" x2=\"136\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"136\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"184\" y1=\"140.1\" x2=\"184\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"184\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"208\" y1=\"140.1\" x2=\"208\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"208\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"232\" y1=\"140.1\" x2=\"232\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"232\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"256\" y1=\"140.1\" x2=\"256\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"256\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"280\" y1=\"140.1\" x2=\"280\" y2=\"146.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"280\" y=\"157.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"157\" y1=\"194\" x2=\"163\" y2=\"194\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"198\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"157\" y1=\"168.6\" x2=\"163\" y2=\"168.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"172.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"157\" y1=\"117.7\" x2=\"163\" y2=\"117.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"121.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"157\" y1=\"92.3\" x2=\"163\" y2=\"92.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"96.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"157\" y1=\"66.9\" x2=\"163\" y2=\"66.9\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"70.9\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"157\" y1=\"41.4\" x2=\"163\" y2=\"41.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"45.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"300\" y=\"136.1\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"168\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><line x1=\"40\" y1=\"168.6\" x2=\"88\" y2=\"41.4\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><line x1=\"88\" y1=\"41.4\" x2=\"160\" y2=\"117.7\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><line x1=\"160\" y1=\"117.7\" x2=\"232\" y2=\"41.4\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><line x1=\"232\" y1=\"41.4\" x2=\"280\" y2=\"168.6\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"40\" cy=\"168.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"88\" cy=\"41.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"160\" cy=\"117.7\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"232\" cy=\"41.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"280\" cy=\"168.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nPour combien de valeurs entières de k l'équation f(x) = k a-t-elle exactement quatre solutions ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "La droite y = k coupe la courbe en quatre points pour 1 < k < 4, soit k = 2 ou 3. Pour k = 1, on n'a que trois solutions, et pour k = 4 seulement deux (les deux sommets).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La courbe de f admet le point I(2 ; b) pour centre de symétrie, avec :\nf(x) = x³ + ax² + 5x + 7\nDonne la valeur de a + b.",
+      "answerKey": {
+        "value": -5
+      },
+      "explanation": "I centre signifie f(4 − x) + f(x) = 2b pour tout x. En développant, f(4 − x) + f(x) = (12 + 2a)x² − (48 + 8a)x + (16a + 98). Les termes en x² et x disparaissent si a = −6 ; il reste 2b = 2, donc b = 1 et a + b = −5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose, pour x > 0 :\nf(x) = √x + 16/√x − 3\nOn pourra développer (√x − 4)²/√x. Quel est le minimum de f sur ]0 ; +∞[ ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "f(x) − 5 = √x − 8 + 16/√x = (√x − 4)²/√x, positif ou nul. Donc f(x) ≥ 5, et f(16) = 4 + 4 − 3 = 5 : le minimum est 5, atteint en 16.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose, pour x ≠ 2 :\nf(x) = |x² + x − 6|/(x − 2)\ng(x) = x + 3\nSur quel ensemble a-t-on f(x) = g(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; −3] ∪ [2 ; +∞[",
+          "misconceptionTag": "math.ana.condition-de-definition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "]−3 ; 2[ ∪ ]2 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; −3] ∪ ]2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]2 ; +∞[ seulement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x² + x − 6 = (x − 2)(x + 3) est positif ou nul pour x ≤ −3 ou x ≥ 2 : alors |…| est ce produit et f = g, sauf en 2 où f n'existe pas. Entre −3 et 2, f(x) = −(x + 3), différent de x + 3. L'oubli de x ≤ −3 laisse ]2 ; +∞[ seul.",
+      "difficulty": 3
+    }
+  ]
+}

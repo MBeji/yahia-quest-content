@@ -74,3 +74,15 @@ Proches mais acceptables (gestes de base du programme) : pratique 5 ↔ 05b prat
 ## Verdict
 
 **À corriger puis publiable** : aucune clé fausse ; appliquer M1 et M2, les MINOR dans la même passe, puis contre-vérifier les questions réécrites (pratique 4, révision 2 et 4, boss 7, défi 7).
+
+## Contre-vérification
+
+Commit relu : `059e06f36` (2026-12-26). Seuls les endroits modifiés ont été repris.
+
+- **M1, M2, m1 à m6 : tous appliqués**, textes conformes aux corrections demandées.
+- **Recalcul par script** : pratique 4 → 11 ; révision 2 → 5×8² + 3×8 + 2 ; révision 4 → 6 (seul chiffre possible de 0 à 7) ; boss 7 → 2116 ; boss 8 → 8 (seule base possible) ; défi 3 → 17 (seul couple : x = 2, y = 3) ; défi 7 → 4BF ; `::: verifie` 428 → 1AC. Toutes les clés sont justes et uniques.
+- **Erreurs citées, refaites** : boss 7 : 1666 (246 + 1420 en base huit), 1610 (46 × 35 en base dix), 460 (276 + 162 sans décalage) ; défi 7 : 43F (16F + 2D0), 21C (1EF + 2D), 1215 (valeur décimale) ; révision 2 : 4×8² + 11×8 + 2 vaut bien 346, les deux autres viennent du décalage et de l'ordre des restes. Chacune redonne son distracteur.
+- **Doublons** : recherche par script dans les énoncés de tous les sujets de maths, d'informatique et de technologie (bases, binaire, octal, hexadécimal, chiffre effacé, nombre de chiffres), puis `grep -r` de la numération octale sur tout le corpus. Aucun quasi-doublon des questions remplacées. Les plus proches, de tâche différente : pratique 4 ↔ 05b examen 2009 n° 1 (nombre de bits de 32, donné en décimal) ; révision 2 ↔ 05b défi 2 (écriture de 1000 en base 8, sans développement à choisir). Aucun chiffre effacé à retrouver ailleurs.
+- **Gates** : `content:check`, `content:qa:strict` (rien sur ce chapitre) et `content:tranche --strict-lessons` verts ; clé la plus longue 0/18, positions 5/6/3/4.
+
+**Verdict : publiable.** Aucun point ouvert, aucun nouveau défaut.

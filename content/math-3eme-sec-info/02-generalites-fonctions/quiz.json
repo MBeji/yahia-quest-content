@@ -1,0 +1,128 @@
+{
+  "questions": [
+    {
+      "prompt": "Quel est l'ensemble de définition de la fonction suivante ?\nf(x) = √(x − 2)/(x − 5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; 5[ ∪ ]5 ; +∞[",
+          "misconceptionTag": "math.ana.condition-de-definition-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "[2 ; 5[ ∪ ]5 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]2 ; 5[ ∪ ]5 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[2 ; +∞[",
+          "misconceptionTag": "math.ana.condition-de-definition-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La racine exige x − 2 ≥ 0, soit x ≥ 2, et le dénominateur exige x ≠ 5. D = [2 ; 5[ ∪ ]5 ; +∞[. Exclure 2 est une erreur : √0 existe ; et garder 5 oublie le dénominateur. Oublier la racine donne tous les réels sauf 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour f(x) = x², quel est le taux de variation de f entre 1 et 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T = (f(5) − f(1))/(5 − 1) = (25 − 1)/4 = 6. Le nombre 24 est seulement la différence des images, et 4 la différence des antécédents.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fonction f est croissante sur IR. Laquelle de ces fonctions est à coup sûr décroissante sur IR ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ −2f(x)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ 2f(x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f(x) + 2"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ f(x) − 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2f est croissante (produit par un réel positif), donc son opposé −2f est décroissante. Ajouter ou retrancher 2 ne change pas le sens : f(x) + 2 et f(x) − 2 restent croissantes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthogonal, quelle condition, vraie pour tout x de D (avec 4 − x dans D), fait de I(2 ; 1) un centre de symétrie de la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(4 − x) = −f(x)",
+          "misconceptionTag": "math.ana.centre-symetrie-ordonnee-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "f(2 − x) = 2 − f(x)"
+        },
+        {
+          "id": "c",
+          "text": "f(4 − x) = 2 − f(x)"
+        },
+        {
+          "id": "d",
+          "text": "f(2 − x) = −f(x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec a = 2 et b = 1, on écrit f(2a − x) = 2b − f(x), soit f(4 − x) = 2 − f(x). Écrire −f(x) seul oublie l'ordonnée du centre ; et 2 − x n'est pas le symétrique de x par rapport à 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait seulement que f(x) < 6 pour tout réel x. Qu'en déduit-on à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est minorée sur IR"
+        },
+        {
+          "id": "b",
+          "text": "f est majorée sur IR"
+        },
+        {
+          "id": "c",
+          "text": "6 est le maximum de f",
+          "misconceptionTag": "math.ana.majorant-confondu-avec-maximum"
+        },
+        {
+          "id": "d",
+          "text": "f est bornée sur IR"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "6 est un majorant : f est majorée. Rien ne dit que la valeur 6 est atteinte (ici elle ne l'est même pas), donc 6 n'est pas un maximum ; et aucune minoration n'est donnée, donc on ne peut dire ni minorée ni bornée.",
+      "difficulty": 1
+    }
+  ]
+}
