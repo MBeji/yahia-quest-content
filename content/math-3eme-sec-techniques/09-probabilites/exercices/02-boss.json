@@ -33,29 +33,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un tiroir contient 5 tournevis plats et 4 cruciformes. On en prend 3 simultanément, au hasard. Quelle est la probabilité d'avoir au moins deux tournevis plats ?",
+      "prompt": "Un tiroir contient 3 tournevis plats et 4 cruciformes. On en prend 3 simultanément, au hasard. Quelle est la probabilité d'avoir au moins deux tournevis plats ?",
       "options": [
         {
           "id": "a",
-          "text": "25/42"
+          "text": "12/35",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "b",
-          "text": "5/6",
-          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
+          "text": "13/35"
         },
         {
           "id": "c",
-          "text": "5/42"
+          "text": "3/7",
+          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
         },
         {
           "id": "d",
-          "text": "10/21",
+          "text": "22/35",
           "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Il y a C₉³ = 84 prises équiprobables. Exactement deux plats : C₅² × C₄¹ = 40 ; trois : C₅³ = 10. p = 50/84 = 25/42.",
+      "correctOption": "b",
+      "explanation": "Il y a C₇³ = 35 prises équiprobables. Exactement deux plats : C₃² × C₄¹ = 12 ; trois : C₃³ = 1. p = 13/35. La valeur 12/35 oublie le cas de trois plats.",
       "difficulty": 2
     },
     {
@@ -85,7 +86,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On tire simultanément 2 jetons parmi 10 jetons indiscernables numérotés de 1 à 10. Quelle est la probabilité que les deux numéros soient pairs ou tous deux supérieurs à 6 ?",
+      "prompt": "On tire simultanément 2 jetons parmi 10 jetons indiscernables au toucher, numérotés de 1 à 10. Quelle est la probabilité que les deux numéros soient tous deux pairs, ou tous deux supérieurs à 6 ?",
       "options": [
         {
           "id": "a",
@@ -111,33 +112,34 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un sac contient 2 jetons marqués 5 et 3 jetons marqués 1. On tire 2 jetons simultanément, au hasard ; X est la somme des deux nombres. Quelle est la probabilité de l'évènement « X ≥ 6 » ?",
+      "prompt": "Une roue bien équilibrée a quatre secteurs égaux, marqués 0, 0, 2 et 5 : ce sont des gains en dinars. On la fait tourner deux fois ; X est la somme des deux gains. Quelle est la probabilité de l'évènement « X ≥ 5 » ?",
       "options": [
         {
           "id": "a",
-          "text": "3/5"
-        },
-        {
-          "id": "b",
-          "text": "1/10",
+          "text": "9/16",
           "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
+          "id": "b",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
+        },
+        {
           "id": "c",
-          "text": "7/10"
+          "text": "7/16"
         },
         {
           "id": "d",
-          "text": "16/25",
-          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+          "text": "1/4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "c",
-      "explanation": "Il y a C₅² = 10 tirages équiprobables. X vaut 2 (3 tirages), 6 (6 tirages) ou 10 (1 tirage). p = (6 + 1)/10 = 7/10.",
+      "explanation": "Il y a 4² = 16 couples de secteurs équiprobables. Sans aucun 5, X vaut au plus 2 + 2 = 4 : cela fait 3 × 3 = 9 couples. p = 1 − 9/16 = 7/16. La valeur 1/4 est celle de « X = 5 ».",
       "difficulty": 3
     },
     {
-      "prompt": "Une urne contient 2 boules vertes et 3 blanches indiscernables. On tire successivement et avec remise 3 boules. Quelle est la probabilité que les trois boules n'aient PAS toutes la même couleur ?",
+      "prompt": "Une urne contient 2 boules vertes et 3 blanches, indiscernables au toucher. On tire successivement et avec remise 3 boules. Quelle est la probabilité que les trois boules n'aient PAS toutes la même couleur ?",
       "options": [
         {
           "id": "a",

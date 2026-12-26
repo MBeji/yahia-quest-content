@@ -361,3 +361,7 @@ Boss Q1 et défi Q6 (somme de termes aUₙ + b) sont voisins des missions Bac 20
 - **Gates** : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) à 0 erreur ; clé la plus longue 0/30 ; clés a 8, b 5, c 7, d 10. Le candidat gabarit signalé (révision Q3 et `02-notion-limite` défi Q1) est un faux positif : tâches différentes.
 
 **MINOR restant (m8)** — escalier : le halo de Δ coupe encore la droite D, car D passe juste sous la lettre. Dans ce seul SVG, remplacer `<text x="265.0" y="20.0" text-anchor="start"` par `<text x="238.0" y="20.0" text-anchor="end"` : Δ passe à gauche des deux droites (rendu vérifié). Non bloquant.
+
+## Clôture
+
+m8 (étiquette Δ de l'escalier, première des deux figures) appliqué tel quel. Verdict : **peut partir**.

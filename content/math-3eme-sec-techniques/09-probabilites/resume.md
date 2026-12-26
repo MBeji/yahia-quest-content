@@ -5,6 +5,6 @@
 - **Contraire et différence** : p(Ā) = 1 − p(A) ; p(A − B) = p(A) − p(A ∩ B) ; A ⊂ B entraîne p(A) ≤ p(B).
 - **Réunion** : p(A ∪ B) = p(A) + p(B) − p(A ∩ B) ; pour trois évènements, on retire les intersections deux à deux et on remet la triple.
 - **Équiprobabilité** : la justifier, puis p(A) = card A / card Ω.
-- **Tirage simultané** : Cₙᵖ ; « exactement » se compte par un produit, « au plus » par une somme, « au moins un » par le contraire.
+- **Tirage simultané** : p = cas favorables / Cₙᵖ ; « au plus » par une somme ou par le contraire, « au moins un » par le contraire : p(A) = 1 − p(Ā).
 - **Tirages successifs** : l'ordre compte ; Aₙᵖ sans remise, n^p avec remise.
 - **Gain et inconnue n** : lister les valeurs et les p{X = k} ; ne garder que les entiers n possibles.

@@ -26,11 +26,12 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un capteur est dans un seul des trois états : actif, en veille ou en panne. La probabilité d'être actif vaut le triple de celle d'être en veille, et la panne a la probabilité 0,2. Quelle est la probabilité de la veille ?",
+      "prompt": "Un capteur est dans un seul des trois états : actif, en veille ou en panne. La probabilité d'être actif vaut le triple de celle d'être en veille, et la panne a la probabilité 0,04. Quelle est la probabilité de la veille ?",
       "options": [
         {
           "id": "a",
-          "text": "4/15"
+          "text": "0,72",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "b",
@@ -39,16 +40,15 @@
         },
         {
           "id": "c",
-          "text": "0,6",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "0,32"
         },
         {
           "id": "d",
-          "text": "0,2"
+          "text": "0,24"
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec v pour la veille : 3v + v + 0,2 = 1, donc 4v = 0,8 et v = 0,2. La valeur 0,6 est la probabilité de l'état actif.",
+      "explanation": "Avec v pour la veille : 3v + v + 0,04 = 1, donc 4v = 0,96 et v = 0,24. La valeur 0,72 est la probabilité de l'état actif.",
       "difficulty": 1
     },
     {
@@ -80,12 +80,11 @@
       "options": [
         {
           "id": "a",
-          "text": "p(A ∩ B) = 0,42"
+          "text": "p(A ∪ B) ≤ 0,70"
         },
         {
           "id": "b",
-          "text": "p(A ∪ B) = 1,30",
-          "misconceptionTag": "math.prob.intersection-non-retranchee"
+          "text": "p(A ∩ B) ≤ 0,30"
         },
         {
           "id": "c",
@@ -93,11 +92,11 @@
         },
         {
           "id": "d",
-          "text": "p(A ∩ B) = 0,00"
+          "text": "p(A ∩ B) ≥ 0,60"
         }
       ],
       "correctOption": "c",
-      "explanation": "p(A ∪ B) = 0,6 + 0,7 − p(A ∩ B) ne dépasse pas 1, donc p(A ∩ B) ≥ 0,30. Rien ne fixe sa valeur exacte.",
+      "explanation": "p(A ∪ B) = 1,3 − p(A ∩ B) ne dépasse pas 1, donc p(A ∩ B) ≥ 0,30. Les autres bornes sont prises dans le mauvais sens : si A ⊂ B, p(A ∩ B) = 0,60 ; si A ∪ B = Ω, p(A ∪ B) = 1 et p(A ∩ B) = 0,30.",
       "difficulty": 2
     },
     {

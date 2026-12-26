@@ -178,7 +178,7 @@ p(A ∪ B) = p(A) + p(B) − p(A ∩ B) ; « aucun des deux » est le contraire 
 
 ## 🎯 Équiprobabilité : favorables sur possibles
 
-On lance deux dés tétraédriques parfaits, faces numérotées de 1 à 4, et on ajoute les deux numéros obtenus.
+On lance deux dés tétraédriques parfaits, faces numérotées de 1 à 4 ; le numéro obtenu est celui de la face posée. On ajoute les deux numéros.
 Quelle est la probabilité d'obtenir une somme égale à 5 ?
 
 ::: propriete
@@ -216,38 +216,38 @@ Le produit est impair seulement si les deux numéros sont impairs : 2 × 2 = 4 c
 Justifier l'équiprobabilité, puis p(A) = card A / card Ω.
 :::
 
-## 🫱 Tirage simultané : exactement, au moins, au plus
+## 🫱 Tirage simultané : quotient et évènement contraire
 
 Dans un sachet de 12 LED, 4 sont défectueuses. On en prend 3 au hasard, d'un seul geste.
 Quelle est la probabilité d'en avoir exactement une défectueuse ?
 
 ::: propriete Rappel du dénombrement
-Un tirage **simultané** de p objets parmi n est une partie : il y en a Cₙᵖ, et l'ordre ne compte pas.
+Un tirage **simultané** de p objets parmi n est une partie : il y en a Cₙᵖ, et l'ordre ne compte pas. Les cas « exactement k » se comptent comme au chapitre de dénombrement.
 :::
 
 ::: figure Les 220 tirages se répartissent selon le nombre de LED défectueuses : 56, 112, 48 et 4
 <svg viewBox="0 0 360 206"><title>Nombre de tirages pour 0, 1, 2 ou 3 LED défectueuses : 56, 112, 48 et 4</title><path d="M30 160 H330" stroke="#0f172a" stroke-width="1.5" fill="none"/><rect x="52" y="98.4" width="44" height="61.6" fill="#b45309" fill-opacity="0.35" stroke="#0f172a" stroke-width="1.2"/><text x="74" y="92.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">56</text><text x="74" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><rect x="124" y="36.8" width="44" height="123.2" fill="#0f6e56" fill-opacity="0.35" stroke="#0f172a" stroke-width="1.2"/><text x="146" y="30.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">112</text><text x="146" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><rect x="196" y="107.2" width="44" height="52.8" fill="#0f6e56" fill-opacity="0.35" stroke="#0f172a" stroke-width="1.2"/><text x="218" y="101.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">48</text><text x="218" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><rect x="268" y="155.6" width="44" height="4.4" fill="#0f6e56" fill-opacity="0.35" stroke="#0f172a" stroke-width="1.2"/><text x="290" y="149.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><text x="290" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><text x="180" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">nombre de LED défectueuses tirées</text></svg>
 :::
 
-« Au moins une » regroupe les barres 1, 2 et 3 ; « au plus une » regroupe les barres 0 et 1.
+« Au moins une » regroupe les barres 1, 2 et 3 ; « au plus deux » regroupe les barres 0, 1 et 2.
 
 ::: exemple Le sachet de LED
 
 1. Les LED sont prises au hasard : les C₁₂³ = 220 tirages sont équiprobables.
 2. Exactement une défectueuse : on choisit la défectueuse ET les deux bonnes, C₄¹ × C₈² = 4 × 28 = 112, d'où p = 112/220 = 28/55.
 3. Au moins une : le contraire est « aucune », C₈³ = 56 tirages, d'où p = 1 − 56/220 = 41/55.
-4. Au plus une : « aucune » ou « exactement une », cas incompatibles, d'où p = (56 + 112)/220 = 42/55.
+4. Au plus deux : « aucune », « une » ou « deux », cas incompatibles, d'où p = (56 + 112 + 48)/220 = 54/55. Par le contraire « trois » : 1 − 4/220, le même résultat.
 
 :::
 
 ::: piege
-**Erreur : compter « au moins une » par C₄¹ × C₁₁².** Elle tente : on prend une défectueuse, puis deux LED quelconques. Un tirage à deux défectueuses est alors compté deux fois. Ici on trouve 220 cas, soit une probabilité 1 : impossible, puisqu'on peut tirer trois bonnes.
+**Erreur : écrire p(au moins une) = 1 − p(exactement une).** Elle tente parce que les deux phrases parlent d'« une ». On obtient 1 − 28/55 = 27/55 : ce nombre garde « aucune » et perd « deux » et « trois ». Le contraire de « au moins une » est « aucune ».
 :::
 
 ::: methode
-1. « Exactement k » : choisir les k favorables, puis les autres parmi les non favorables, et multiplier.
-2. « Au plus k » : additionner les cas 0, 1, …, k.
-3. « Au moins un » : passer au contraire « aucun ».
+1. Justifier l'équiprobabilité ; le nombre de cas possibles Cₙᵖ est le dénominateur.
+2. Décrire l'évènement A et son contraire Ā ; choisir celui qui demande le moins de cas.
+3. Calculer p(A) = card A / card Ω, ou p(A) = 1 − p(Ā).
 :::
 
 ::: verifie À toi : des contacts oxydés
@@ -259,7 +259,7 @@ Les C₅² = 10 choix sont équiprobables. « Aucun » : les deux sont pris parm
 :::
 
 ::: retenir
-Tirage simultané : des Cₙᵖ ; on choisit chaque groupe à part et on multiplie.
+Tirage simultané : p = cas favorables / Cₙᵖ ; si le contraire a moins de cas, p(A) = 1 − p(Ā).
 :::
 
 ## 🔢 Tirages successifs : avec ou sans remise

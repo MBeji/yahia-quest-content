@@ -93,29 +93,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une résistance sur 5, dans un bac, est hors tolérance. On en tire une au hasard, on la remet, et on recommence : trois tirages en tout. Quelle est la probabilité de n'avoir tiré aucune résistance hors tolérance ?",
+      "prompt": "Un bac contient 4 résistances, dont une hors tolérance. On en tire une au hasard, on la remet, et on recommence : trois tirages en tout. Quelle est la probabilité de n'avoir jamais tiré la résistance hors tolérance ?",
       "options": [
         {
           "id": "a",
-          "text": "4/5"
+          "text": "3/4"
         },
         {
           "id": "b",
-          "text": "2/5",
-          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
-        },
-        {
-          "id": "c",
-          "text": "61/125",
+          "text": "37/64",
           "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
+          "id": "c",
+          "text": "27/64"
+        },
+        {
           "id": "d",
-          "text": "64/125"
+          "text": "1/4",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Avec remise, il y a 5³ = 125 suites équiprobables, dont 4³ = 64 sans la résistance défectueuse. p = 64/125. La valeur 61/125 est celle du contraire.",
+      "correctOption": "c",
+      "explanation": "Avec remise, il y a 4³ = 64 suites équiprobables, dont 3³ = 27 sans la résistance hors tolérance. p = 27/64. La valeur 37/64 est celle du contraire.",
       "difficulty": 1
     },
     {

@@ -7,29 +7,29 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Un dé tétraédrique porte 1, 2, 3 et 4. La probabilité qu'il se pose sur la face marquée k est proportionnelle à k. On additionne les numéros des trois faces visibles. Quelle est la probabilité que cette somme soit supérieure ou égale à 8 ?",
+      "prompt": "Un dé tétraédrique porte 1, 2, 3 et 6. La probabilité qu'il se pose sur une face est proportionnelle au numéro de cette face. On additionne les numéros des trois faces visibles. Quelle est la probabilité que cette somme soit supérieure ou égale à 10 ?",
       "options": [
         {
           "id": "a",
+          "text": "1/6"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
           "text": "1/2",
           "misconceptionTag": "math.prob.equiprobabilite-supposee"
         },
         {
-          "id": "b",
-          "text": "1/5"
-        },
-        {
-          "id": "c",
-          "text": "7/10",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
-        },
-        {
           "id": "d",
-          "text": "3/10"
+          "text": "3/4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Les quatre probabilités sont 1/10, 2/10, 3/10 et 4/10. La somme visible vaut 10 − k : elle atteint 8 quand k = 1 ou 2. p = 1/10 + 2/10 = 3/10.",
+      "correctOption": "b",
+      "explanation": "1 + 2 + 3 + 6 = 12 : les probabilités sont 1/12, 2/12, 3/12 et 6/12. Si le dé se pose sur k, la somme visible vaut 12 − k : elle atteint 10 quand k = 1 ou 2. p = 3/12 = 1/4. La valeur 1/6 ne compte que la somme 10.",
       "difficulty": 2
     },
     {
@@ -42,7 +42,8 @@
         },
         {
           "id": "b",
-          "text": "153/248"
+          "text": "153/248",
+          "misconceptionTag": "math.prob.intersection-non-retranchee"
         },
         {
           "id": "c",
@@ -63,7 +64,8 @@
       "options": [
         {
           "id": "a",
-          "text": "2/9"
+          "text": "2/9",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
         },
         {
           "id": "b",
@@ -80,7 +82,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "pₙ = n × 2n / C₃ₙ² ; comme C₃ₙ² = 3n(3n − 1)/2, on obtient pₙ = 4n/(3(3n − 1)), qui tend vers 4n/(9n), soit 4/9.",
+      "explanation": "pₙ = n × 2n / C₃ₙ² ; comme C₃ₙ² = 3n(3n − 1)/2, on obtient pₙ = 4n/(9n − 3). Sa limite est celle de 4n/(9n), soit 4/9.",
       "difficulty": 3
     },
     {
