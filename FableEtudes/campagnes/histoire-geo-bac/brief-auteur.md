@@ -103,3 +103,10 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 21. Une série de chiffres se donne entière : une valeur omise qui changerait la lecture est une faute.
 22. L'énoncé ne contient pas la clé ; une traduction de ta main porte « (ترجمتنا) ».
 23. Frise : vérifie l'ordre mois par mois, pas seulement année par année.
+
+## Leçons de l'audit du chapitre 05
+
+24. Une cause ne peut pas être postérieure à son effet : contrôle les dates (mois compris) de chaque « لأنّ » et de chaque exemple résolu.
+25. Relis la liste des consignes et « نقاط منهجية » de la leçon : chaque comparaison ou explication demandée (« قارن », « فسّر ») est traitée dans le cours.
+26. Un exemple résolu pose une question vraie : son titre n'affirme rien de faux.
+27. Varie la forme des questions d'un chapitre à l'autre : pas le même moule au même rang (quiz Q5 = remise en ordre, etc.).
