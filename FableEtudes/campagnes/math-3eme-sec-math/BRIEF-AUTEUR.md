@@ -129,3 +129,11 @@ Chapitres 14 à 16 :
 - **« Admis » se dit seulement de ce que le manuel admet** ; si la preuve est annoncée, elle est dans le chapitre, et courte.
 - L'énoncé ne donne pas la réponse, même sous une autre lettre ou une autre écriture ; une donnée inutile est un indice, retire-la.
 - Un `::: verifie` ne reprend ni les nombres d'une question ni ceux d'un exemple.
+
+Chapitres 17 à 19 :
+
+- **Teste par script la vérité de CHAQUE option** d'un QCM ou d'un `multi`, pas seulement celle de la clé (ch. 19 : deux options vraies).
+- **Une méthode dont une mission se sert a son exemple développé dans le cours**, même si le manuel ne la donne que dans une activité.
+- Une propriété sans preuve le dit (« admise ici ») ; une preuve traite les cas 0 et 1, et l'ensemble est exact (ℕ ou ℕ*).
+- Les annales et devoirs du bac comptent dans la recherche de doublons : compare énoncé par énoncé, pas par mots-clés.
+- Dans les `multi`, le nombre de bonnes réponses varie d'une question à l'autre.

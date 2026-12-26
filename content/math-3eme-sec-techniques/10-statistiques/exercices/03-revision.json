@@ -1,0 +1,146 @@
+{
+  "title": "⭐⭐ Révision : Du relevé au diagramme",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Pour quel couple de caractères, relevé sur des moteurs, peut-on tracer un nuage de points de coordonnées (xᵢ, yᵢ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La marque et la puissance absorbée"
+        },
+        {
+          "id": "b",
+          "text": "La marque et la couleur du carter"
+        },
+        {
+          "id": "c",
+          "text": "La couleur du carter et la masse"
+        },
+        {
+          "id": "d",
+          "text": "La tension et l'intensité du courant"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les coordonnées d'un point sont des nombres : il faut deux caractères quantitatifs. La tension et l'intensité le sont ; la marque et la couleur sont qualitatives.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On note la résistance, en Ω, de 11 bobines : 47, 45, 52, 49, 46, 55, 48, 50, 53, 47, 52. On trace le diagramme en boîte de cette série. Quelle est la longueur de la boîte, en Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "misconceptionTag": "math.stat.ecart-interquartile-et-etendue-confondus"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.stat.quartile-lu-comme-rang"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "math.stat.mediane-lue-sans-ranger"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Série rangée : 45, 46, 47, 47, 48, 49, 50, 52, 52, 53, 55. Q₁ a le rang 3 (11/4 = 2,75) et Q₃ le rang 9 (33/4 = 8,25) : Q₁ = 47 et Q₃ = 52. La boîte va de Q₁ à Q₃, donc sa longueur est 52 − 47 = 5. L'étendue 10 est l'écart entre les deux extrémités des traits.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici les fréquences des couples (X, Y), X en lignes.\n\n| X \\ Y | y₁ | y₂ | y₃ |\n| --- | --- | --- | --- |\n| x₁ | 0,15 | 0,22 | 0,08 |\n| x₂ | 0,25 | 0,18 | 0,12 |\n\nQue vaut la fréquence marginale f.₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,40"
+        },
+        {
+          "id": "b",
+          "text": "0,55",
+          "misconceptionTag": "math.stat.lignes-et-colonnes-inversees"
+        },
+        {
+          "id": "c",
+          "text": "0,18"
+        },
+        {
+          "id": "d",
+          "text": "0,22"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f.₂ est la somme de la colonne de y₂ : 0,22 + 0,18 = 0,40. La somme 0,55 est celle de la ligne de x₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur le polygone des effectifs cumulés croissants des masses de 50 pièces, en grammes, figure le point (40 ; 28). Que signifie-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28 pièces sont dans la classe qui finit à 40 g",
+          "misconceptionTag": "math.stat.effectif-cumule-non-cumule"
+        },
+        {
+          "id": "b",
+          "text": "28 pièces pèsent moins de 40 g"
+        },
+        {
+          "id": "c",
+          "text": "28 % des pièces pèsent moins de 40 g",
+          "misconceptionTag": "math.stat.effectif-frequence-confondus"
+        },
+        {
+          "id": "d",
+          "text": "40 pièces pèsent moins de 28 g",
+          "misconceptionTag": "math.vec.coordonnees-point-inversees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'abscisse est une borne de classe et l'ordonnée le nombre de valeurs situées en dessous : 28 pièces sur 50 pèsent moins de 40 g.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les cotes de 80 axes, en mm, sont réparties ainsi : [24,9 ; 25,0[ : 30 ; [25,0 ; 25,1[ : 40 ; [25,1 ; 25,2[ : 10. En supposant une répartition régulière dans chaque classe, combien d'axes dépassent 25,06 mm ? Saisir un nombre.",
+      "answerKey": {
+        "value": 26
+      },
+      "explanation": "Jusqu'à 25,06, on compte les 30 premiers puis les 6 dixièmes de la classe [25,0 ; 25,1[, soit 0,6 × 40 = 24. Il reste 80 − 54 = 26 axes au-dessus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour des pièces usinées, X (lignes) est la vitesse de coupe et Y (colonnes) la durée de vie de l'outil, toutes deux notées de 1 (faible) à 3 (forte).\n\n| X \\ Y | 1 | 2 | 3 |\n| --- | --- | --- | --- |\n| 1 | 1 | 3 | 9 |\n| 2 | 3 | 10 | 2 |\n| 3 | 8 | 3 | 1 |\n\nQue constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y tend à augmenter quand X augmente"
+        },
+        {
+          "id": "b",
+          "text": "Y tend à diminuer quand X augmente"
+        },
+        {
+          "id": "c",
+          "text": "Y reste le même quel que soit X"
+        },
+        {
+          "id": "d",
+          "text": "À chaque valeur de X correspond un seul Y"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À faible vitesse, les effectifs sont surtout en Y = 3 ; à forte vitesse, surtout en Y = 1. La durée de vie tend à diminuer quand la vitesse augmente, avec des exceptions.",
+      "difficulty": 2
+    }
+  ]
+}
