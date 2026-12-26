@@ -12,7 +12,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le loyer du local, à régler chaque mois"
+          "text": "Les affiches des promotions, imprimées chaque mois"
         },
         {
           "id": "b",
@@ -20,7 +20,7 @@
         },
         {
           "id": "c",
-          "text": "La réparation d'une panne de la machine à café"
+          "text": "L'entretien de la machine à café, fait chaque trimestre"
         },
         {
           "id": "d",
@@ -38,32 +38,32 @@
           "e"
         ]
       },
-      "explanation": "L'exploitation courante regroupe ce que l'activité fait revenir : loyer, réparations ordinaires, fournitures. La terrasse et la caisse servent longtemps : ce sont des investissements.",
+      "explanation": "L'exploitation courante regroupe ce que l'activité fait revenir : affiches du mois, entretien, fournitures. La terrasse et la caisse servent longtemps : ce sont des investissements.",
       "difficulty": 1
     },
     {
       "type": "multi",
-      "prompt": "Une librairie de Sfax a ouvert une seconde salle. Coche les travaux qui relèvent de l'aspect gestion de sa fonction financière.",
+      "prompt": "Une librairie de Sfax fait le point sur le mois de mai. Coche les faits qui lui apportent une recette ce mois-ci.",
       "options": [
         {
           "id": "a",
-          "text": "Comparer les offres de prêt de deux banques"
+          "text": "La banque lui verse un prêt de 10 000 D"
         },
         {
           "id": "b",
-          "text": "Dire si la librairie est plus fragile qu'avant"
+          "text": "Un client paie trois romans en espèces"
         },
         {
           "id": "c",
-          "text": "Calculer le prix total des nouveaux rayonnages"
+          "text": "Une école commande cent cahiers pour juin"
         },
         {
           "id": "d",
-          "text": "Demander à un proche d'apporter de l'argent"
+          "text": "Un associé apporte 5 000 D de plus"
         },
         {
           "id": "e",
-          "text": "Juger si ses dettes sont devenues trop lourdes"
+          "text": "Un lycée règle les livres livrés en avril"
         }
       ],
       "answerKey": {
@@ -72,31 +72,32 @@
           "e"
         ]
       },
-      "explanation": "L'aspect gestion apprécie la situation financière et son équilibre. Chiffrer un besoin et chercher de l'argent, même en comparant, relèvent de l'aspect technique.",
+      "explanation": "Une recette est une somme encaissée grâce à la vente. Le lycée paie en mai une vente d'avril : l'argent entre bien ce mois-ci. Un prêt et un apport ne viennent pas d'une vente ; une commande n'est pas encore encaissée.",
       "difficulty": 1
     },
     {
-      "prompt": "Pour lancer une limonade, un directeur répartit le travail.\n• Ligne 1 : la finance chiffre la somme du lancement.\n• Ligne 2 : la finance fixe avec le verrier le jour de livraison des bouteilles.\n• Ligne 3 : la finance cherche la somme.\n• Ligne 4 : la finance suit ce que le lancement rapporte.\nQuelle ligne est mal attribuée ?",
+      "prompt": "Pour lancer une limonade, un directeur note : « Il nous faudra une embouteilleuse, du sucre et deux ouvriers. » Il n'écrit rien d'autre. Qu'a-t-il fait des besoins financiers ?",
       "options": [
         {
           "id": "a",
-          "text": "La ligne 1"
+          "text": "Il a analysé les besoins, sans les identifier"
         },
         {
           "id": "b",
-          "text": "La ligne 2"
+          "text": "Il a identifié les besoins, sans les analyser"
         },
         {
           "id": "c",
-          "text": "La ligne 3"
+          "text": "Il a identifié et analysé tous les besoins"
         },
         {
           "id": "d",
-          "text": "La ligne 4"
+          "text": "Il a satisfait les besoins, sans les contrôler",
+          "misconceptionTag": "gestion.finance.objectifs-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "La ligne 2 est un travail d'achat : il revient à l'approvisionnement. La finance s'occupe de l'argent : chiffrer, trouver, contrôler.",
+      "explanation": "Identifier, c'est dire lesquels : la liste est faite. Analyser, c'est dire combien, quand et pourquoi : aucune somme ni aucune date n'est notée. Rien n'est encore satisfait, car aucun argent n'est trouvé.",
       "difficulty": 1
     },
     {
@@ -126,38 +127,37 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le patron d'une menuiserie est fier : il a acheté la scie la moins chère du marché, livrée à temps. Pour la payer, il a pris, sans comparer, le crédit le plus coûteux. Qu'est-ce qui reste à améliorer ?",
+      "prompt": "Le patron d'une menuiserie a négocié une scie à 9 000 D au lieu de 11 000 D. Il va emprunter les 9 000 D et dit : « J'ai donc obtenu mes fonds au moindre coût. » Que lui répondre ?",
       "options": [
         {
           "id": "a",
-          "text": "Obtenir les fonds au moindre coût"
+          "text": "C'est juste : le prix de la scie est le coût des fonds",
+          "misconceptionTag": "gestion.finance.besoin-mal-delimite"
         },
         {
           "id": "b",
-          "text": "Obtenir les fonds au moment opportun",
-          "misconceptionTag": "gestion.finance.objectifs-confondus"
+          "text": "C'est juste, si la scie est livrée à la date prévue"
         },
         {
           "id": "c",
-          "text": "Déterminer la nature du besoin"
+          "text": "C'est faux : il faut regarder les intérêts et les frais"
         },
         {
           "id": "d",
-          "text": "Obtenir un prix d'achat plus bas pour la scie",
-          "misconceptionTag": "gestion.finance.financement-juge-sur-un-critere"
+          "text": "C'est faux : il fallait attendre un prix encore plus bas"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Une scie bon marché ne rend pas l'argent bon marché. Le moindre coût vise ce que coûtent les fonds : ici le crédit n'a pas été comparé.",
+      "correctOption": "c",
+      "explanation": "Le coût des fonds est ce qu'on paie en plus de la somme reçue. Un bon prix d'achat réduit la somme à trouver, mais ne dit pas si le prêt choisi est le moins coûteux.",
       "difficulty": 1
     },
     {
       "type": "multi",
-      "prompt": "Une conserverie de Nabeul fait son bilan de l'année. Coche les faits qui signalent un manque de capitaux.",
+      "prompt": "Une conserverie de Nabeul fait le point sur son année. Coche les faits qui signalent un manque de capitaux.",
       "options": [
         {
           "id": "a",
-          "text": "La société a reçu plus de commandes que l'an dernier"
+          "text": "Une machine est arrêtée : la pièce n'est plus fabriquée"
         },
         {
           "id": "b",
@@ -165,15 +165,15 @@
         },
         {
           "id": "c",
-          "text": "Une grosse somme empruntée attend sur le compte"
+          "text": "Un contrat est refusé : son prix ne couvre pas les frais"
         },
         {
           "id": "d",
-          "text": "Un atelier voisin, offert à bas prix, est laissé faute d'argent"
+          "text": "Un atelier à vendre bon marché est laissé : aucune banque n'a prêté"
         },
         {
           "id": "e",
-          "text": "La société a acheté une seconde ligne jamais utilisée"
+          "text": "Une grosse somme empruntée attend sur le compte"
         }
       ],
       "answerKey": {
@@ -182,7 +182,7 @@
           "d"
         ]
       },
-      "explanation": "Le manque se voit quand l'argent empêche de travailler ou de saisir une occasion. Des commandes en hausse ne disent rien ; une somme qui dort ou une ligne inutile évoquent un excès.",
+      "explanation": "Le manque se voit quand l'argent empêche de payer l'activité ou de saisir une occasion. La pièce introuvable et le contrat à perte ont une autre cause. Une somme qui attend évoque plutôt un excès.",
       "difficulty": 1
     }
   ]

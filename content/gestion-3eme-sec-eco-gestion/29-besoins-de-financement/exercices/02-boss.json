@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un atelier de poterie a établi son devis d'extension :\n• atelier de 500 m² à 80 D le m² ;\n• fours : 45 000 D ;\n• tours : 18 000 D.\nÀ la réalisation, le m² revient à 95 D, l'installation des fours ajoute 6 000 D, les tours ne coûtent que 14 000 D et le prix des fours ne change pas. Quelle somme en plus du devis faut-il trouver, en D ?",
+      "prompt": "Un atelier de poterie a réuni 101 000 D, le montant exact de son devis d'extension (sans TVA) :\n• atelier de 500 m² à 80 D le m² ;\n• fours : 45 000 D ;\n• tours : 16 000 D.\nMais le m² coûte finalement 100 D, et l'installation des fours, oubliée, ajoute 5 000 D. Il garde les fours et les tours, et ne peut pas réunir plus. De combien de m² doit-il réduire l'atelier, en m² ?",
       "answerKey": {
-        "value": 9500,
-        "unit": "D"
+        "value": 150,
+        "unit": "m²"
       },
-      "explanation": "Bâtiment : 500 × (95 − 80) = 7 500 D de plus. Installation : 6 000 D de plus. Tours : 4 000 D de moins. Écart : 7 500 + 6 000 − 4 000 = 9 500 D.",
+      "explanation": "Reste pour l'atelier : 101 000 − 45 000 − 16 000 − 5 000 = 35 000 D. Surface possible : 35 000 ÷ 100 = 350 m². Réduction : 500 − 350 = 150 m².",
       "difficulty": 3
     },
     {
@@ -44,17 +44,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un menuisier engage pour chaque table 45 D de bois, 25 D de salaire et 10 D d'autres charges. Il la vend 130 D. Il avance les charges d'un lot entier avant d'être payé. Il passe d'un lot de 150 tables à un lot de 240 tables. Quelle somme supplémentaire doit-il avancer, en D ?",
+      "prompt": "Pour chaque table, un menuisier paie 45 D de bois à la réception, puis 25 D de salaire et 10 D d'autres charges pendant la fabrication. Il la vend 130 D (montants sans TVA). Aujourd'hui, il a :\n• le bois de 60 tables, pas encore commencées ;\n• 20 tables terminées, en magasin ;\n• 30 tables livrées, que les clients n'ont pas payées.\nQuelle somme est bloquée dans son exploitation, en D ?",
       "answerKey": {
-        "value": 7200,
+        "value": 6700,
         "unit": "D"
       },
-      "explanation": "Charges par table : 45 + 25 + 10 = 80 D. Tables en plus : 240 − 150 = 90. Somme en plus : 90 × 80 = 7 200 D. Le prix de vente n'est pas avancé.",
+      "explanation": "Pour les 60 tables à venir, seul le bois est payé : 60 × 45 = 2 700 D. Les 20 tables en magasin et les 30 tables livrées ont coûté chacune 45 + 25 + 10 = 80 D : 50 × 80 = 4 000 D. Total : 6 700 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Une agence de publicité de Tunis achète :\n• une camionnette à 32 000 D, l'ancienne étant hors d'usage ;\n• un ordinateur à 1 500 D pour un graphiste recruté, car les commandes débordent ;\n• un appareil photo à 4 000 D, bien plus performant que l'ancien qui fonctionne encore.\nCoche les affirmations justes.",
+      "prompt": "Une agence de publicité de Tunis achète :\n• une camionnette à 32 000 D, l'ancienne étant hors d'usage ;\n• un ordinateur à 1 500 D pour un graphiste recruté, car les commandes débordent ;\n• un appareil photo à 4 000 D, bien plus performant, qui réduit le coût de chaque photo, à la place d'un ancien qui fonctionne encore.\nMontants sans TVA. Coche les affirmations justes.",
       "options": [
         {
           "id": "a",
@@ -97,7 +97,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Relevé d'un grossiste en électroménager :\n• année 1 : ventes 120 000 D, argent bloqué dans l'exploitation 30 000 D ;\n• année 2 : ventes 360 000 D, argent bloqué 90 000 D ;\n• année 3 : ventes 360 000 D, argent bloqué 130 000 D.\nLes prix n'ont pas changé. Quelle cause peut expliquer la hausse de l'année 3 ?",
+      "prompt": "Relevé d'un grossiste en électroménager :\n• année 1 : ventes 120 000 D, argent bloqué dans l'exploitation 30 000 D ;\n• année 2 : ventes 360 000 D, argent bloqué 90 000 D ;\n• année 3 : ventes 360 000 D, argent bloqué 130 000 D.\nMontants sans TVA ; les prix n'ont pas changé. Quelle cause peut expliquer la hausse de l'année 3 ?",
       "options": [
         {
           "id": "a",

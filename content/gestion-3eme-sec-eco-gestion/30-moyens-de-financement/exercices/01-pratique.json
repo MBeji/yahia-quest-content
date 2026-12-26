@@ -1,0 +1,168 @@
+{
+  "title": "🛠️ Pratique ⭐ : Reconnaître les moyens",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La librairie Page-Turquoise doit 2 700 D à l'éditeur Encre-Fauve. La gérante signe un écrit : « Je paierai 2 700 D à Encre-Fauve le 30 juin. » Quel est cet effet, et quel rôle y tient la librairie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une lettre de change, dont elle est le tireur",
+          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une lettre de change, dont elle est le tiré",
+          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un billet à ordre, dont elle est le souscripteur"
+        },
+        {
+          "id": "d",
+          "text": "Un billet à ordre, dont elle est le bénéficiaire",
+          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le client s'engage lui-même à payer : c'est un billet à ordre et il en est le souscripteur. L'éditeur est le bénéficiaire. Dans une lettre de change, c'est le fournisseur qui donne l'ordre de payer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une traite de 5 000 D est escomptée. La banque retient 50 D d'escompte, 10 D de commission HT et 1,800 D de TVA. Quelle est la valeur actuelle de la traite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 940,000 D",
+          "misconceptionTag": "gestion.financement.agio-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "4 950,000 D"
+        },
+        {
+          "id": "c",
+          "text": "4 938,200 D",
+          "misconceptionTag": "gestion.financement.agio-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "4 988,200 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur actuelle retire seulement l'escompte : 5 000 − 50 = 4 950 D. La somme reçue après la commission et la TVA est la valeur nette : 4 938,200 D.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La coopérative Huile-Saphir place 7 200 D à 8 % l'an, à intérêt simple, du 20 janvier au 10 avril 2028, année bissextile. L'année commerciale a 360 jours ; le 20 janvier n'est pas compté, le 10 avril l'est. Quelle est la valeur acquise, au millime près, en D ?",
+      "answerKey": {
+        "value": 7329.6,
+        "unit": "D"
+      },
+      "explanation": "Jours : janvier 11, février 29, mars 31, avril 10, soit 81 jours. Intérêt : 7 200 × 8 × 81 ÷ 36 000 = 129,600 D. Valeur acquise : 7 200 + 129,600 = 7 329,600 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La quincaillerie Clou-Vermillon reçoit des outils le 3 mai 2027 ; la facture arrive le 10 mai. Le fournisseur accorde 60 jours à compter de la livraison. Le jour de la livraison n'est pas compté et chaque mois a sa durée réelle. Quelle est l'échéance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 1er juillet 2027",
+          "misconceptionTag": "gestion.financement.duree-mal-comptee"
+        },
+        {
+          "id": "b",
+          "text": "Le 3 juillet 2027",
+          "misconceptionTag": "gestion.financement.duree-mal-comptee"
+        },
+        {
+          "id": "c",
+          "text": "Le 9 juillet 2027"
+        },
+        {
+          "id": "d",
+          "text": "Le 2 juillet 2027"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le délai part de la livraison : mai 28 jours (31 − 3), juin 30, soit 58 ; il reste 2 jours en juillet. Échéance : 2 juillet. Partir de la facture donnerait le 9 juillet.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La chapellerie Feutre-Marine note ces opérations. Coche celles où elle est financée par un crédit fournisseurs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reçoit des rubans qu'elle paiera dans 60 jours"
+        },
+        {
+          "id": "b",
+          "text": "Elle livre des chapeaux à un hôtel qui paiera dans 60 jours"
+        },
+        {
+          "id": "c",
+          "text": "Elle signe un billet à ordre à 90 jours pour du feutre déjà livré"
+        },
+        {
+          "id": "d",
+          "text": "Elle paie comptant des cartons et obtient une réduction"
+        },
+        {
+          "id": "e",
+          "text": "Sa banque lui avance le montant d'une traite avant l'échéance"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le crédit fournisseurs est le délai reçu d'un fournisseur, sur facture ou sur effet. Avec l'hôtel, c'est elle qui accorde le délai ; le paiement comptant n'en donne aucun ; l'avance sur une traite est un escompte.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La menuiserie Chêne-Cobalt a 4 000 D de provision et un découvert autorisé de 3 000 D. Chaque chèque proposé est pris seul. Coche ceux qui restent dans l'autorisation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un chèque de 7 200 D"
+        },
+        {
+          "id": "b",
+          "text": "Un chèque de 6 500 D"
+        },
+        {
+          "id": "c",
+          "text": "Un chèque de 7 400 D"
+        },
+        {
+          "id": "d",
+          "text": "Un chèque de 3 500 D"
+        },
+        {
+          "id": "e",
+          "text": "Un chèque de 7 000 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Au plus : 4 000 D de provision et 3 000 D de découvert, soit 7 000 D. Le chèque de 7 000 D tient juste ; 7 200 et 7 400 D dépassent le montant fixé.",
+      "difficulty": 1
+    }
+  ]
+}

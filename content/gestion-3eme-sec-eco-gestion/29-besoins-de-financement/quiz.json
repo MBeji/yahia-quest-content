@@ -2,43 +2,43 @@
   "title": "Test de compréhension ⭐ : Les besoins de financement",
   "questions": [
     {
-      "prompt": "Un grossiste de Sousse paie ses marchandises à la réception. Elles restent 40 jours en magasin, puis ses clients paient 30 jours après la vente. Son directeur dit : « Nos fournisseurs sont réglés, nous n'avons plus rien à financer. » Quelle est son erreur ?",
+      "prompt": "Quatre commerçants de Sousse reçoivent chacun un lot au jour 0 et le revendent. Lequel n'a aucune somme à avancer pour cette opération ?",
       "options": [
         {
           "id": "a",
-          "text": "L'argent payé reste bloqué dans les stocks et les créances"
+          "text": "Il paie au jour 0, vend au jour 0 et est payé au jour 30",
+          "misconceptionTag": "gestion.cycle.fin-a-la-vente"
         },
         {
           "id": "b",
-          "text": "Le paiement tardif des clients apporte en réalité des fonds",
-          "misconceptionTag": "gestion.cycle.credits-inverses"
+          "text": "Il paie au jour 0, vend au jour 30 et est payé au jour 30"
         },
         {
           "id": "c",
-          "text": "Le magasin devra un jour être agrandi avec de nouveaux fonds"
+          "text": "Il paie au jour 60, vend au jour 20 et est payé au jour 50"
         },
         {
           "id": "d",
-          "text": "Le fournisseur payé à la réception finance encore les stocks"
+          "text": "Il paie au jour 30, vend au jour 45 et est payé au jour 45"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Régler le fournisseur fait sortir l'argent. Il ne revient qu'au paiement du client : en attendant, stocks et sommes dues par les clients doivent être financés. Un agrandissement serait un investissement, pas ce que dit la phrase.",
+      "correctOption": "c",
+      "explanation": "Il faut avancer une somme quand l'argent sort avant de rentrer. Un seul commerçant encaisse (jour 50) avant de payer (jour 60). Les trois autres paient d'abord : une vente faite n'est pas encore de l'argent reçu, et un délai du fournisseur trop court ne suffit pas.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Une fromagerie de Béja se crée. Elle prévoit :\n• un terrain : 40 000 D ;\n• un hangar de 600 m² à 90 D le m² ;\n• des cuves : 35 000 D ;\n• le lait à transformer le premier mois : 4 000 D.\nQuel est le montant du besoin de financement lié aux investissements, en D ?",
+      "prompt": "Une fromagerie de Béja hésite entre deux locaux de 300 m². Montants sans TVA :\n• construire sur un terrain qu'elle possède déjà : 150 D le m² ;\n• acheter un local existant : 38 000 D, plus 30 D de travaux par m².\nDans les deux cas, elle achète les mêmes cuves à 35 000 D. De combien le besoin d'investissement est-il plus élevé avec le local existant, en D ?",
       "answerKey": {
-        "value": 129000,
+        "value": 2000,
         "unit": "D"
       },
-      "explanation": "Hangar : 600 × 90 = 54 000 D. Total : 40 000 + 54 000 + 35 000 = 129 000 D. Le lait est transformé puis vendu : il relève de l'exploitation.",
+      "explanation": "Construire : 300 × 150 = 45 000 D. Local existant : 38 000 + 300 × 30 = 47 000 D. Écart : 47 000 − 45 000 = 2 000 D. Les cuves coûtent autant dans les deux cas : elles ne changent pas l'écart.",
       "difficulty": 2
     },
     {
       "type": "matching",
-      "prompt": "Une confiturerie de Nabeul fait le tour de ses locaux. Associe chaque élément au stock dont il fait partie.",
+      "prompt": "Une confiturerie de Nabeul revend aussi du miel acheté tout prêt. Associe chaque élément au stock dont il fait partie.",
       "options": [
         {
           "id": "l1",
@@ -50,11 +50,11 @@
         },
         {
           "id": "l3",
-          "text": "La confiture qui cuit encore"
+          "text": "La purée d'abricots cuite, à mettre en pot demain"
         },
         {
           "id": "l4",
-          "text": "Les pots étiquetés, à vendre"
+          "text": "Les pots de miel d'un apiculteur"
         },
         {
           "id": "r1",
@@ -70,7 +70,7 @@
         },
         {
           "id": "r4",
-          "text": "Produits finis"
+          "text": "Marchandises"
         }
       ],
       "answerKey": {
@@ -93,7 +93,7 @@
           ]
         ]
       },
-      "explanation": "Les abricots seront transformés et se retrouvent dans le produit. Le détergent sert à fabriquer sans entrer dans la confiture. La cuisson n'est pas terminée : produit en cours. Les pots sont prêts à la vente.",
+      "explanation": "Les abricots seront transformés et se retrouvent dans le produit. Le détergent sert à fabriquer sans entrer dans la confiture. La purée n'est pas encore un produit terminé : produit en cours. Le miel est revendu sans transformation : marchandise.",
       "difficulty": 2
     },
     {

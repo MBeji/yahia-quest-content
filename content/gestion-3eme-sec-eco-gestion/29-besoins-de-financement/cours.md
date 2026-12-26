@@ -78,7 +78,7 @@ L'**investissement** peut être défini de trois points de vue :
 | Économique   | un sacrifice de ressources aujourd'hui, dans l'espoir de résultats futurs d'un total supérieur à la dépense                       |
 | Financier    | un ensemble de dépenses qui, sur une période longue, générera des recettes dont le total permettra de couvrir la dépense initiale |
 
-L'investissement forme un **cycle long**, de plusieurs années : il commence à la création de l'entreprise, augmente avec sa croissance et s'arrête avec sa disparition.
+Le **cycle d'investissement** est un **cycle long**, de plusieurs années : il commence à la création de l'entreprise, augmente avec sa croissance et s'arrête avec sa disparition.
 :::
 
 ::: exemple Le tunnel de lavage
@@ -117,7 +117,7 @@ Selon leur **nature**, les investissements sont :
 | ----------------------- | ------------------------------------------------- | --------------------------------------------------------------- |
 | Corporels (matériels)   | un bien physique entre dans le patrimoine         | terrain, construction, matériel                                  |
 | Incorporels             | des frais importants, qui paieront dans des années | brevet, licence, grande campagne publicitaire, formation        |
-| Financiers              | de l'argent placé dans d'autres entreprises       | prise de participation (achat d'une part du capital), prêt long |
+| Financiers              | de l'argent placé dans d'autres entreprises       | prise de participation (achat d'actions, c'est-à-dire d'une part du capital), prêt long |
 
 Selon leur **objectif** (la raison de l'achat) :
 
@@ -125,6 +125,8 @@ Selon leur **objectif** (la raison de l'achat) :
 - **remplacement** : un équipement neuf prend la place d'un équipement ancien et usé ;
 - **modernisation** : un équipement plus performant, qui permet de produire davantage ou à moindre coût ;
 - **expansion** : des matériels en plus, pour augmenter la capacité de production ou fabriquer un produit nouveau.
+
+Une machine plus performante peut aussi faire produire plus. Regarde alors ce que l'entreprise cherche d'abord : un coût plus bas (modernisation) ou un volume plus grand (expansion).
 :::
 
 ::: exemple Les projets des autocars Route-Ambrée
@@ -159,6 +161,8 @@ Quelle somme doit-elle réunir ?
 
 ::: definition
 La réalisation d'un investissement provoque un besoin de financement. Le déterminer, c'est estimer les fonds nécessaires pour acquérir ou réaliser tous les investissements envisagés : on **additionne leurs coûts**, installation comprise.
+
+Un **devis** est l'estimation chiffrée d'un projet, faite avant sa réalisation.
 
 Un bâtiment prévu au mètre carré coûte : **surface × prix du m²**. L'estimation peut être dépassée : on refait alors le total.
 :::
@@ -205,6 +209,8 @@ Où son argent reste-t-il bloqué ?
 ::: definition
 Les machines ne suffisent pas : il faut aussi acheter des biens, pour les revendre directement (entreprise **commerciale**) ou les incorporer à la production (entreprise **industrielle**). L'exploitation engendre un besoin de financement par ses trois phases : **approvisionnement**, **production**, **commercialisation**.
 
+Voici le sens usuel de chaque stock :
+
 | Stock                 | Ce qu'il contient                                               | Présent chez          |
 | --------------------- | --------------------------------------------------------------- | --------------------- |
 | Marchandises          | biens revendus sans transformation                              | entreprise commerciale |
@@ -215,7 +221,7 @@ Les machines ne suffisent pas : il faut aussi acheter des biens, pour les revend
 
 Il faut financer les stocks tant qu'ils restent dans les magasins ou les ateliers. Il faut aussi financer le **cycle de commercialisation** : les biens sont partis, mais le client n'a pas encore payé.
 
-L'argent immobilisé est celui que l'entreprise a **dépensé** (les charges engagées : matières, salaires, autres frais), pas le prix de vente. Il grandit avec l'activité : plus de stocks et plus de clients à attendre.
+L'argent immobilisé est celui que l'entreprise a **dépensé** (les charges engagées : matières, salaires, autres frais), pas le prix de vente. Une **charge** est une dépense consommée par l'activité. Il grandit avec l'activité : plus de stocks et plus de clients à attendre.
 :::
 
 ::: exemple Un lot de matelas
@@ -249,7 +255,7 @@ Chez le fabricant de tuiles Toit-Safran, l'argile attend, puis devient tuile, qu
 Pendant combien de jours faut-il avancer l'argent ?
 
 ::: definition
-Quand les achats sont payés dès leur réception, la **durée à financer** du cycle d'exploitation va de ce paiement à l'encaissement du client. On additionne : stockage des matières + fabrication + stockage des produits finis + délai de paiement des clients. Sans fabrication, il reste le stockage des marchandises et le délai des clients. Un client qui paie au comptant ajoute 0 jour.
+Quand les achats sont payés dès leur réception, la **durée à financer** du cycle d'exploitation va de ce paiement à l'encaissement du client. On additionne : stockage des matières + fabrication + stockage des produits finis + délai de paiement des clients. Sans fabrication, il reste le stockage des marchandises et le délai des clients. Un client qui paie **au comptant** (tout de suite, à la vente) ajoute 0 jour.
 :::
 
 ::: figure La durée à financer des tuiles : quatre temps mis bout à bout
@@ -318,7 +324,7 @@ Un **encaissement** est une entrée d'argent, un **décaissement** une sortie. C
 - Cumul = cumul du mois précédent + solde du mois.
 - Un cumul **négatif** est un besoin de financement cumulé : un cumul de −3 000 D signifie un besoin de 3 000 D.
 
-La somme à trouver pour l'exploitation est le **plus fort** besoin cumulé de la période. Pour lancer un projet, on prévoit en plus le montant des investissements.
+La somme à trouver pour l'exploitation est le **plus fort** besoin cumulé de la période. Si des investissements sont payés dès le départ, on ajoute leur montant à ce plus fort besoin.
 :::
 
 ::: exemple Les premiers mois de l'imprimerie
@@ -334,6 +340,7 @@ Dès janvier : achats de 4 000 D par mois, payés à 30 jours ; salaires de 2 00
 
 1. Les achats de janvier sont réglés en février ; les ventes de février rentrent en avril.
 2. Le besoin monte jusqu'à 14 000 D fin mars, puis recule.
+3. Si elle paie aussi une presse de 20 000 D début janvier, elle doit prévoir 20 000 + 14 000 = 34 000 D en tout.
 
 :::
 

@@ -71,11 +71,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Le nom du directeur de chaque banque"
+          "text": "Le montant exact que le confiseur doit réunir"
         },
         {
           "id": "b",
-          "text": "La nature des machines achetées"
+          "text": "La sorte de besoin que créent les machines"
         },
         {
           "id": "c",
@@ -83,7 +83,7 @@
         },
         {
           "id": "d",
-          "text": "Les recettes obtenues par le confiseur l'an dernier",
+          "text": "Les recettes que les machines vont apporter au confiseur",
           "misconceptionTag": "gestion.finance.objectifs-confondus"
         }
       ],
@@ -127,29 +127,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une école de langues de Sfax encaisse ses frais en septembre seulement, mais paie loyer et salaires chaque mois. En octobre, sa caisse est très remplie. Que doit faire sa fonction financière ?",
+      "prompt": "Une école de langues de Sfax encaisse toutes ses recettes en septembre. Sur l'année, elles dépassent ses dépenses. Pourtant, chaque année en mai, elle paie ses salariés en retard. Quel est le diagnostic ?",
       "options": [
         {
           "id": "a",
-          "text": "Acheter un minibus avec l'argent qui dépasse le loyer d'octobre",
-          "misconceptionTag": "gestion.finance.exces-et-manque-mal-juges"
+          "text": "Ses fonds ne sont pas assurés régulièrement"
         },
         {
           "id": "b",
-          "text": "Attendre le printemps pour voir si la caisse se vide"
-        },
-        {
-          "id": "c",
-          "text": "Déclarer un excès, puisque la caisse dépasse le besoin du mois",
+          "text": "Ses fonds de septembre sont en excès",
           "misconceptionTag": "gestion.finance.exces-et-manque-mal-juges"
         },
         {
+          "id": "c",
+          "text": "Son activité n'est pas assez rentable sur l'année",
+          "misconceptionTag": "gestion.finance.objectifs-confondus"
+        },
+        {
           "id": "d",
-          "text": "Réserver de quoi payer chaque mois jusqu'à la rentrée"
+          "text": "Ses fonds sont obtenus à un coût trop élevé",
+          "misconceptionTag": "gestion.finance.objectifs-confondus"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Les fonds doivent être assurés régulièrement. La somme de septembre couvre les mois sans recettes : ce n'est pas un surplus, et attendre ferait découvrir le manque trop tard.",
+      "correctOption": "a",
+      "explanation": "L'argent suffit sur l'année, mais il manque en mai : la fonction financière doit assurer les fonds régulièrement. La somme de septembre n'est pas un excès, car elle doit couvrir les mois suivants.",
       "difficulty": 2
     },
     {
@@ -174,7 +175,7 @@
         },
         {
           "id": "e",
-          "text": "Le choix du quartier le plus agréable"
+          "text": "Les intérêts du prêt prévu pour construire"
         }
       ],
       "answerKey": {
@@ -184,7 +185,7 @@
           "d"
         ]
       },
-      "explanation": "Louer supprime la construction, pas l'activité : loyer, tissus et salaires restent à payer. Le choix d'un quartier n'est pas une somme à prévoir.",
+      "explanation": "Louer supprime la construction, pas l'activité : loyer, tissus et salaires restent à payer. Sans construction, ni ce prix ni ce prêt.",
       "difficulty": 2
     },
     {

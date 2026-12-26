@@ -24,4 +24,4 @@ Le responsable financier identifie, analyse et satisfait les besoins en capitaux
 
 ## Mots à connaître
 
-**Fonds** ou **capitaux** : argent employé. **Recettes** : sommes encaissées. **Coût des fonds** : ce qu'on paie en plus de la somme reçue. **Tiers** : personne extérieure. **Opportunité** : occasion favorable.
+**Fonds** ou **capitaux** : argent employé. **Recettes** : sommes encaissées. **Coût des fonds** : ce qu'on paie en plus de la somme reçue. **Tiers** : personne ou organisme extérieur. **Emprunt** ou **prêt** : somme reçue à rembourser. **Intérêts** : ce que le prêteur fait payer en plus. **Opportunité** : occasion favorable.

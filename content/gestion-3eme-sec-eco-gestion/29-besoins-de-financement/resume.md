@@ -9,4 +9,4 @@
 - **Besoin d'exploitation** : il vient des stocks (marchandises ; matières premières, consommables, en cours, produits finis) et du délai laissé aux clients ; phases : approvisionnement, production, commercialisation.
 - **Argent immobilisé** : les charges engagées, pas le prix de vente. Il grandit avec l'activité.
 - **Durée à financer** (achats payés à la réception) : stockage des matières + fabrication + stockage des produits finis + délai des clients.
-- **Tableau mensuel** : chaque somme au mois où l'argent bouge ; cumul négatif = besoin ; retiens le plus fort. Pour lancer un projet, ajoute les investissements.
+- **Tableau mensuel** : chaque somme au mois où l'argent bouge ; cumul négatif = besoin ; retiens le plus fort. Ajoute les investissements payés dès le départ.

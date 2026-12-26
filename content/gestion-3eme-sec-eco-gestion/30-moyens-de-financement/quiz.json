@@ -1,0 +1,155 @@
+{
+  "title": "Test de compréhension ⭐ : Les moyens de financement",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La marbrerie Marbre-Safrané réunit de l'argent pour agrandir son atelier. Coche les sommes qui viennent d'un financement externe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les bénéfices non distribués, gardés depuis deux ans"
+        },
+        {
+          "id": "b",
+          "text": "Les espèces qu'un nouvel associé apporte au capital"
+        },
+        {
+          "id": "c",
+          "text": "Le prêt sur six ans que lui accorde sa banque"
+        },
+        {
+          "id": "d",
+          "text": "L'argent de l'année resté dans l'entreprise après les dividendes"
+        },
+        {
+          "id": "e",
+          "text": "Le virement des associés actuels pour augmenter le capital"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Sont externes les sommes venues de l'extérieur : associés (nouveaux ou actuels) et banque. Les bénéfices gardés et ce qui reste après les dividendes viennent de l'activité : c'est de l'autofinancement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec l'accord de leur banque, deux entreprises ont un compte débiteur. La boulangerie Pain-Lavande : trois ou quatre jours à chaque fin de mois, avant des virements certains. La société Toile-Ocrée : presque sans interruption depuis cinq mois. Quel concours correspond à chacune, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Facilité de caisse, puis découvert"
+        },
+        {
+          "id": "b",
+          "text": "Découvert, puis facilité de caisse",
+          "misconceptionTag": "gestion.financement.concours-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Facilité de caisse dans les deux cas",
+          "misconceptionTag": "gestion.financement.concours-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Découvert bancaire dans les deux cas",
+          "misconceptionTag": "gestion.financement.concours-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La boulangerie couvre une courte pointe avant des rentrées certaines : facilité de caisse. La société reste débitrice longtemps et de façon continue : découvert.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le traiteur Saveur-d'Étain va remettre à l'escompte une traite d'un client. Coche ce qui diminuerait l'escompte lui-même, le reste ne changeant pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remettre la traite plus près de son échéance"
+        },
+        {
+          "id": "b",
+          "text": "Obtenir une commission fixe plus faible"
+        },
+        {
+          "id": "c",
+          "text": "Obtenir un taux d'escompte plus bas"
+        },
+        {
+          "id": "d",
+          "text": "Remettre une traite de même montant, à échéance plus lointaine"
+        },
+        {
+          "id": "e",
+          "text": "Payer une TVA à un taux plus faible sur la commission"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "L'escompte vaut A × t × n ÷ 36 000 : il baisse si le taux ou le nombre de jours baisse. La commission et la TVA changent l'agio, pas l'escompte.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour réunir 60 000 D, le tissage Lin-Azuré hésite entre un emprunt bancaire et un apport en numéraire d'un nouvel associé. Coche ce qui est vrai pour l'emprunt et faux pour l'apport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme devra être rendue à celui qui l'a avancée"
+        },
+        {
+          "id": "b",
+          "text": "Le capital social de l'entreprise augmente"
+        },
+        {
+          "id": "c",
+          "text": "La somme devient un financement interne"
+        },
+        {
+          "id": "d",
+          "text": "Des intérêts seront dus sur la somme avancée"
+        },
+        {
+          "id": "e",
+          "text": "La somme peut servir à payer des machines"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'emprunt se rembourse et coûte des intérêts. L'apport augmente le capital et n'est pas à rendre, sauf à la dissolution. Les deux sont externes, et les deux donnent de l'argent pour les machines.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La savonnerie Mousse-Grenat relève pour le mois de mai :\n• encaissements de ses ventes : 48 000 D ;\n• décaissements de son activité : 31 000 D ;\n• prêt reçu de sa banque : 20 000 D ;\n• dividendes à verser : 5 000 D.\nQuelle est sa capacité d'autofinancement du mois, en D ?",
+      "answerKey": {
+        "value": 17000,
+        "unit": "D"
+      },
+      "explanation": "La CAF ne compte que les flux de l'activité : 48 000 − 31 000 = 17 000 D. Le prêt n'en fait pas partie, et les dividendes se retirent ensuite pour obtenir l'autofinancement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'atelier de tissage Navette-d'Argile place 8 400 D pendant 5 mois à 6 % l'an, à intérêt simple. Quel intérêt reçoit-il, en D ?",
+      "answerKey": {
+        "value": 210,
+        "unit": "D"
+      },
+      "explanation": "La durée est en mois : I = 8 400 × 6 × 5 ÷ 1 200 = 210 D. Le diviseur 36 000 ne sert qu'à des jours.",
+      "difficulty": 1
+    }
+  ]
+}

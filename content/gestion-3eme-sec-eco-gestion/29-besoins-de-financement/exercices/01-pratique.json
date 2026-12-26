@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une minoterie de Kairouan paie chaque sac de farine 40 D de charges et le vend 65 D. Aujourd'hui, 150 sacs attendent en magasin et 90 sacs sont livrés mais pas encore payés par les clients. Quel montant doit-elle encore financer au titre de ces 240 sacs, en D ?",
+      "prompt": "Une minoterie de Kairouan paie chaque sac de farine 40 D de charges et le vend 65 D. Aujourd'hui, 150 sacs attendent en magasin et 90 sacs sont livrés mais pas encore payés par les clients. Quel montant doit-elle encore financer au titre de ces 240 sacs, en D ? (Montants sans TVA.)",
       "answerKey": {
         "value": 9600,
         "unit": "D"
@@ -18,7 +18,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une clinique de Monastir prévoit ces achats :\n• 4 lits médicaux à 1 250 D l'un ;\n• un échographe : 28 000 D ;\n• la licence d'un logiciel médical : 3 000 D ;\n• des actions d'un laboratoire : 10 000 D.\nQuel est le montant des seuls investissements corporels, en D ?",
+      "prompt": "Une clinique de Monastir prévoit ces achats :\n• 4 lits médicaux à 1 250 D l'un ;\n• un échographe : 28 000 D ;\n• la licence d'un logiciel médical : 3 000 D ;\n• des actions d'un laboratoire : 10 000 D.\nQuel est le montant des seuls investissements corporels, en D ? (Montants sans TVA.)",
       "answerKey": {
         "value": 33000,
         "unit": "D"
@@ -28,7 +28,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une conserverie paie ses fournisseurs à 60 jours. Ses achats sont :\n• janvier : 7 000 D ;\n• février : 9 000 D ;\n• mars : 11 000 D ;\n• avril : 13 000 D.\nQuel montant inscrire en règlements des fournisseurs dans la colonne d'avril, en D ? (30 jours = un mois)",
+      "prompt": "Une conserverie paie ses fournisseurs à 60 jours. Ses achats sont :\n• janvier : 7 000 D ;\n• février : 9 000 D ;\n• mars : 11 000 D ;\n• avril : 13 000 D.\nQuel montant inscrire en règlements des fournisseurs dans la colonne d'avril, en D ? (Montants sans TVA ; 30 jours = un mois.)",
       "answerKey": {
         "value": 9000,
         "unit": "D"
@@ -72,7 +72,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une savonnerie de Sfax verse 25 000 D à une inventrice pour avoir, pendant dix ans, le droit d'utiliser son procédé de séchage. Comment classer cette dépense ?",
+      "prompt": "Une savonnerie de Sfax verse 25 000 D à une inventrice pour avoir, pendant dix ans, le droit d'utiliser son procédé de séchage (montant sans TVA). Comment classer cette dépense ?",
       "options": [
         {
           "id": "a",
@@ -99,27 +99,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une société de nettoyage paie une longue formation à ses agents. Son comptable l'inscrit en charge ; son directeur parle d'un investissement au sens économique. Quel fait donne raison au directeur ?",
+      "prompt": "Deux phrases sur le nouveau four d'une pâtisserie de Sfax :\n• « Nous nous privons d'une somme, dans l'espoir de gagner davantage. »\n• « Les recettes des dix prochaines années couvriront son prix. »\nQuelle phrase exprime le troisième point de vue sur l'investissement ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle en attend, des années durant, des résultats supérieurs à la somme"
+          "text": "« Ce four restera à l'atelier, parmi nos biens durables. »"
         },
         {
           "id": "b",
-          "text": "Elle a réglé toute la somme au formateur, en un seul et même versement"
+          "text": "« Ce four sera remboursé par des années de ventes. »"
         },
         {
           "id": "c",
-          "text": "Elle y a consacré une somme qui dépasse le prix de son matériel"
+          "text": "« Ce four nous coûte, mais il rapportera plus que son prix. »"
         },
         {
           "id": "d",
-          "text": "Elle a formé des agents qui travaillaient déjà dans ses équipes"
+          "text": "« Ce four sera compté en charge, comme la farine. »",
+          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
         }
       ],
       "correctOption": "a",
-      "explanation": "Au point de vue économique, investir, c'est sacrifier des ressources aujourd'hui dans l'espoir de résultats futurs d'un total supérieur. Le mode de paiement, le montant et les personnes formées ne suffisent pas.",
+      "explanation": "La première phrase est économique (un sacrifice), la seconde est financière (des recettes qui couvrent la dépense). Il manque le point de vue comptable : le four est une immobilisation, un bien destiné à rester dans l'entreprise.",
       "difficulty": 1
     }
   ]

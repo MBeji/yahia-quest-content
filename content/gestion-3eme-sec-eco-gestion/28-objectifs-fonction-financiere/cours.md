@@ -37,13 +37,13 @@ Elle doit d'abord satisfaire les besoins : on paie souvent avant d'avoir vendu.
 </g>
 <g fill="#0f6e56">
 <path d="M87 49 L99 47 L95 57 Z"/>
-<path d="M148 68 L136 69 L139 59 Z"/>
+<path d="M148 66 L136 67 L139 57 Z"/>
 <path d="M273 49 L261 47 L265 57 Z"/>
-<path d="M212 68 L224 69 L221 59 Z"/>
+<path d="M212 66 L224 67 L221 57 Z"/>
 <path d="M87 120 L96 113 L99 123 Z"/>
-<path d="M148 104 L139 111 L136 101 Z"/>
+<path d="M148 106 L139 113 L136 103 Z"/>
 <path d="M273 120 L264 113 L261 123 Z"/>
-<path d="M212 104 L221 111 L224 101 Z"/>
+<path d="M212 106 L221 113 L224 103 Z"/>
 </g>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
 <text x="64" y="35">Approvisionnement</text>
@@ -175,7 +175,9 @@ La fonction financière doit **satisfaire les besoins financiers** en assurant *
 - **disponibles au moment opportun** : quand on en a besoin ;
 - obtenus **au moindre coût** : le **coût des fonds** est ce qu'on paie en plus de la somme reçue, comme les intérêts et les frais.
 
-Il faut aussi veiller à l'**indépendance** de l'entreprise : ne pas accepter qu'un **tiers** (une personne extérieure) dicte son activité en échange de l'argent.
+D'où peut venir l'argent ? D'un **emprunt**, aussi appelé **prêt** : une somme reçue d'un **prêteur**, comme une banque, et à rembourser. Les **intérêts** sont ce que le prêteur fait payer en plus, et la **mensualité** est la somme remboursée chaque mois. Un **associé**, lui, est un copropriétaire de l'entreprise : l'argent qu'il y met est son **apport**.
+
+Il faut aussi veiller à l'**indépendance** de l'entreprise : ne pas accepter qu'un **tiers** (une personne ou un organisme extérieur à l'entreprise) dicte son activité en échange de l'argent.
 :::
 
 ::: exemple Deux prêts pour l'hôtel
@@ -280,7 +282,7 @@ Un manque de capitaux, qui lui fait perdre une opportunité.
 :::
 
 ::: retenir
-Le bon montant est celui du besoin : l'excès gaspille, le manque bloque.
+Le bon montant est celui du besoin : l'excès peut gaspiller, le manque peut bloquer.
 :::
 
 > 🏆 Tu sais maintenant ce que la fonction financière doit faire : déterminer les besoins, les satisfaire au moindre coût, puis contrôler l'usage et la rentabilité des fonds.

@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une fabrique de cartons démarre. Ses ventes sont : 12 000 D en février, 15 000 D en mars, 20 000 D en avril. Elle prévoyait de laisser 60 jours à ses clients. Elle envisage 30 jours, sans rien changer aux ventes ni aux dépenses. Dans les deux cas, son cumul reste négatif à la fin d'avril. De combien ce besoin cumulé serait-il réduit avec 30 jours, en D ? (30 jours = un mois)",
+      "prompt": "Une fabrique de cartons démarre. Ses ventes sont : 12 000 D en février, 15 000 D en mars, 20 000 D en avril. Elle prévoyait de laisser 60 jours à ses clients. Elle envisage 30 jours, sans rien changer aux ventes ni aux dépenses. Dans les deux cas, son cumul reste négatif à la fin d'avril. De combien ce besoin cumulé serait-il réduit avec 30 jours, en D ? (Montants sans TVA ; 30 jours = un mois.)",
       "answerKey": {
         "value": 15000,
         "unit": "D"
@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un atelier de reliure se crée. Il achète des machines pour 60 000 D, installées pour 4 000 D en plus. Le cumul de son tableau mensuel d'exploitation, sans ces sommes, est :\n• mois 1 : −9 000 D ;\n• mois 2 : −21 000 D ;\n• mois 3 : −26 000 D ;\n• mois 4 : −18 000 D.\nQuelle somme totale doit-il prévoir pour ne jamais manquer d'argent sur ces quatre mois, en D ?",
+      "prompt": "Un atelier de reliure se crée avec 85 000 D. Au début du mois 1, il paie des machines à 60 000 D et leur installation à 4 000 D (sans TVA). Voici ensuite le solde de chaque mois de son tableau d'exploitation :\n• mois 1 : −9 000 D ;\n• mois 2 : −12 000 D ;\n• mois 3 : −5 000 D ;\n• mois 4 : +8 000 D.\nQuelle somme lui manquera au moment le plus difficile, en D ?",
       "answerKey": {
-        "value": 90000,
+        "value": 5000,
         "unit": "D"
       },
-      "explanation": "Investissement : 60 000 + 4 000 = 64 000 D. Exploitation : le plus fort besoin cumulé, 26 000 D au mois 3. Total : 90 000 D. Les cumuls ne s'additionnent pas entre eux.",
+      "explanation": "Reste après les machines : 85 000 − 64 000 = 21 000 D. Cumuls de l'exploitation : −9 000, −21 000, −26 000, −18 000. Le plus fort besoin est de 26 000 D, fin du mois 3. Il manque 26 000 − 21 000 = 5 000 D.",
       "difficulty": 3
     },
     {
@@ -32,7 +32,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aujourd'hui, la durée à financer est de 110 jours"
+          "text": "Z seule ramène la durée à 107 jours"
         },
         {
           "id": "b",
@@ -58,12 +58,12 @@
           "d"
         ]
       },
-      "explanation": "Durée : 30 + 6 + 14 + 60 = 110 jours. X gagne 12 jours, Y 15, Z 3 : X et Z font 15. Les trois gagnent 30 jours, soit 80 jours. La machine est un investissement à financer.",
+      "explanation": "Durée : 30 + 6 + 14 + 60 = 110 jours. X gagne 12 jours, Y 15, Z 3 (110 − 3 = 107 jours) : X et Z font 15. Les trois gagnent 30 jours, soit 80 jours. La machine est un investissement à financer.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une biscuiterie ouverte depuis six ans dépense cette année :\n• un second four, pareil au premier, car les commandes débordent : 19 500 D ;\n• une machine différente, pour lancer des biscuits salés : 40 000 D ;\n• un pétrin neuf à la place d'un pétrin usé, identique : 18 000 D ;\n• une emballeuse moins coûteuse à l'usage, à la place d'une autre en état : 25 000 D ;\n• de la farine : 6 000 D.\nQuel est le montant des investissements d'expansion, en D ?",
+      "prompt": "Une biscuiterie ouverte depuis six ans dépense cette année :\n• un second four, pareil au premier, car les commandes débordent : 19 500 D ;\n• une machine différente, pour lancer des biscuits salés : 40 000 D ;\n• un pétrin neuf à la place d'un pétrin usé, identique : 18 000 D ;\n• une emballeuse moins coûteuse à l'usage, à la place d'une autre en état : 25 000 D ;\n• de la farine : 6 000 D.\nQuel est le montant des investissements d'expansion, en D ? (Montants sans TVA.)",
       "answerKey": {
         "value": 59500,
         "unit": "D"
@@ -73,16 +73,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un fabricant de bougies dispose de 9 000 D pour avancer ses charges d'exploitation. Il en a déjà engagé 1 800 D pour le loyer de l'atelier. Chaque bougie demande 1,200 D de cire, 0,900 D de salaire et 0,300 D d'autres charges, et se vend 5 D. De combien de bougies peut-il encore avancer les charges ?",
+      "prompt": "Un fabricant de bougies a 5 000 D et aucun autre argent. Une bougie demande 2,500 D de charges et se vend 4 D (sans TVA). Au mois 1, il engage tout son argent dans un premier lot, qu'il livre en entier. La moitié des bougies est payée à la fin du mois 1, l'autre moitié le sera à la fin du mois 2. De combien de bougies peut-il avancer les charges au début du mois 2 ?",
       "answerKey": {
-        "value": 3000,
+        "value": 1600,
         "unit": "bougies"
       },
-      "explanation": "Reste : 9 000 − 1 800 = 7 200 D. Charges par bougie : 1,200 + 0,900 + 0,300 = 2,400 D. Nombre : 7 200 ÷ 2,4 = 3 000 bougies.",
+      "explanation": "Premier lot : 5 000 ÷ 2,5 = 2 000 bougies. Argent reçu à la fin du mois 1 : 1 000 × 4 = 4 000 D. Second lot : 4 000 ÷ 2,5 = 1 600 bougies. Les 1 000 bougies impayées bloquent encore de l'argent.",
       "difficulty": 3
     },
     {
-      "prompt": "Un atelier de couture étudie deux commandes, et paie leurs charges avant la fabrication :\n• A : 200 chemises, 30 D de charges et 40 D de prix par chemise, client à 20 jours ;\n• B : 80 vestes, 50 D de charges et 100 D de prix par veste, client à 90 jours.\nLes deux se fabriquent dans le même temps. Quelle analyse est juste ?",
+      "prompt": "Un atelier de couture étudie deux commandes, et paie leurs charges avant la fabrication :\n• A : 200 chemises, 30 D de charges et 40 D de prix par chemise, client à 20 jours ;\n• B : 80 vestes, 50 D de charges et 100 D de prix par veste, client à 90 jours.\nLes deux se fabriquent dans le même temps (montants sans TVA). Quelle analyse est juste ?",
       "options": [
         {
           "id": "a",
