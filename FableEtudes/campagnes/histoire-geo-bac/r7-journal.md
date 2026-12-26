@@ -1,0 +1,5 @@
+- H01 p. 8 (doc. 2) : zone d'influence italienne absente de « ما تبيّنه » → ajout « نفوذ إيطالي في جنوب غرب الأناضول ».
+- H01 p. 10 : titre imprimé du point méthode absent → « منهجية قراءة الخريطة التاريخيّة وشرحها ».
+- H01 anomalies : remarque extérieure au manuel sur la date d'ouverture de la conférence retirée ; guerre sous-marine p. 7 / p. 11 ajoutée.
+- H02 p. 29 : « تعبئة إيديولوجية أو 6 الأممية الثالثة الشيوعية بموسكو 1919 سياسية » (légende du doc. 6 mêlée au texte) → « تعبئة إيديولوجية أو سياسية » ; titre du point méthode ajouté.
+- H02 p. 28/25/34/324 : bornes divergentes de la guerre civile (1918-1920 / 1918-1921) ajoutées aux anomalies.
