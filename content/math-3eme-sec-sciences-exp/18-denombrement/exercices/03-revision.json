@@ -1,0 +1,169 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Choisir le modèle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Les lettres sont prises parmi 8 lettres différentes et les élèves sont distincts. Associe à chaque situation le nombre de résultats.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Code de 3 lettres, répétitions permises, ordre pris en compte"
+        },
+        {
+          "id": "l2",
+          "text": "3 rôles différents pour 3 élèves choisis parmi 8"
+        },
+        {
+          "id": "l3",
+          "text": "3 élèves choisis parmi 8, tous avec le même rôle"
+        },
+        {
+          "id": "l4",
+          "text": "File formée par 4 élèves désignés"
+        },
+        {
+          "id": "r1",
+          "text": "24"
+        },
+        {
+          "id": "r2",
+          "text": "56"
+        },
+        {
+          "id": "r3",
+          "text": "336"
+        },
+        {
+          "id": "r4",
+          "text": "512"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Code : 8³ = 512. Rôles différents, l'ordre compte : A₈³ = 336. Même rôle, sans ordre : C₈³ = 56. File de 4 élèves donnés : 4! = 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "E a 5 éléments et F a 3 éléments.\nCombien y a-t-il d'applications injectives de E vers F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "243",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "125",
+          "misconceptionTag": "math.prob.denombrement-puissance-mal-orientee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une injection envoie les 5 éléments de E sur 5 images différentes, mais F n'en a que 3 : leur nombre est 0 ✓. 243 = 3⁵ compte toutes les applications, 60 = A₅³ échange E et F et 125 = 5³.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de nombres de 3 chiffres (le premier n'est pas 0, les répétitions sont permises) contiennent au moins une fois le chiffre 7 ?",
+      "answerKey": {
+        "value": 252
+      },
+      "explanation": "Il y a 9 × 10 × 10 = 900 nombres de 3 chiffres. Sans aucun 7 : 8 × 9 × 9 = 648. Au moins un 7 : 900 − 648 = 252 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pizzeria propose 7 garnitures différentes. On en choisit au moins une, sans répéter une garniture ; l'ordre du choix ne compte pas.\nCombien de choix sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "128",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "127"
+        },
+        {
+          "id": "c",
+          "text": "5040",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "28",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Toutes les parties d'un ensemble à 7 éléments : 2⁷ = 128. On retire la partie vide : 127 ✓. 128 garde le cas sans garniture, 5040 = 7! range toutes les garnitures et 28 additionne 1 + 2 + … + 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dix équipes jouent un championnat : chaque paire d'équipes se rencontre deux fois, une fois chez chacune. Le lieu distingue les deux matchs.\nCombien de matchs sont joués ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "45",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "b",
+          "text": "100",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "20",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "90"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un match est un couple (équipe qui reçoit ; équipe invitée) de deux équipes distinctes : A₁₀² = 10 × 9 = 90 ✓. 45 ne compte qu'un match par paire, 100 fait jouer une équipe contre elle-même et 20 multiplie 10 par 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On trace 4 droites parallèles, puis 5 droites parallèles entre elles qui coupent les 4 premières.\nCombien de parallélogrammes ces droites forment-elles ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "Un parallélogramme est fixé par 2 droites de la première famille et 2 de la seconde, sans ordre : C₄² × C₅² = 6 × 10 = 60 ✓.",
+      "difficulty": 2
+    }
+  ]
+}

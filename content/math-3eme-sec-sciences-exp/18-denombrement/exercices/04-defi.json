@@ -1,0 +1,136 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Les pièges du comptage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un jeu de 20 cartes a 4 couleurs, dont le cœur, et dans chaque couleur 5 cartes : 10, valet, dame, roi, as. On tire 3 cartes simultanément.\nCombien de mains contiennent exactement un roi et exactement un cœur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "240",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "b",
+          "text": "210"
+        },
+        {
+          "id": "c",
+          "text": "144",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        },
+        {
+          "id": "d",
+          "text": "66",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec le roi de cœur : 2 cartes parmi les 12 qui ne sont ni rois ni cœurs, C₁₂² = 66. Sans lui : un autre roi (3), un autre cœur (4) et une carte ni roi ni cœur (12), soit 144. Total 210 ✓. 240 = 4 × 5 × 12 mêle les deux cas ; 66 et 144 n'en gardent qu'un.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On répartit 9 élèves en 3 groupes de 3. Les groupes n'ont ni nom ni numéro.\nCombien de répartitions sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1680",
+          "misconceptionTag": "math.prob.denombrement-elements-identiques-distingues"
+        },
+        {
+          "id": "b",
+          "text": "504",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "84",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "280"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Groupes numérotés : C₉³ × C₆³ × C₃³ = 84 × 20 × 1 = 1680. Sans numéro, les 3! = 6 numérotations donnent la même répartition : 1680/6 = 280 ✓. 504 = A₉³ et 84 ne forme qu'un groupe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un quadrillage de 5 carreaux de large et 4 de haut, on va de A, en bas à gauche, à B, en haut à droite, en avançant vers la droite ou vers le haut. M est à 2 carreaux à droite et 2 au-dessus de A ; N est à 3 carreaux à droite et 2 au-dessus de A.\nCombien de chemins n'empruntent pas le côté [MN] ?",
+      "answerKey": {
+        "value": 90
+      },
+      "explanation": "En tout : C₉⁴ = 126 chemins. Ceux qui empruntent [MN] vont de A à M (C₄² = 6), font le pas de M à N, puis vont de N à B : 2 pas à droite et 2 en haut (C₄² = 6). Cela fait 36, donc 126 − 36 = 90 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le développement de (1 + 2x)ⁿ, avec n ≥ 2, le coefficient de x² est égal à 112.\nQue vaut n ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Le terme en x² est Cₙ² (2x)², de coefficient 4 Cₙ². Donc Cₙ² = 28, soit n(n − 1) = 56 = 8 × 7 : n = 8 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que vaut la somme suivante ?\nS = C₇⁰ + 2 C₇¹ + 3 C₇² + … + 8 C₇⁷",
+      "options": [
+        {
+          "id": "a",
+          "text": "448",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "1024",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "576"
+        },
+        {
+          "id": "d",
+          "text": "128",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On écrit (k + 1) C₇ᵏ = k C₇ᵏ + C₇ᵏ. La somme des k C₇ᵏ vaut 7 × 2⁶ = 448 et celle des C₇ᵏ vaut 2⁷ = 128 : S = 576 ✓. 448 et 128 n'en gardent qu'une, et 1024 = 8 × 2⁷ applique le dernier facteur à tous les termes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mot de 7 lettres est formé de 4 lettres A et 3 lettres B ; les lettres identiques sont indiscernables.\nCombien de ces mots n'ont pas deux B côte à côte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "35",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "30",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-elements-identiques-distingues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit d'abord les 4 A : cela ouvre 5 places (avant, entre et après). On choisit 3 de ces places pour les B : C₅³ = 10 ✓. 35 = C₇³ ignore la condition, 30 n'écarte que les mots où les trois B se suivent et 60 = A₅³ distingue les B.",
+      "difficulty": 3
+    }
+  ]
+}

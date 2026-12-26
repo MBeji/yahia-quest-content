@@ -85,7 +85,7 @@ Un QCM a 5 questions ; à chacune, on coche une des 3 réponses A, B ou C.
 :::
 
 ::: propriete
-Des étapes qui se suivent **multiplient** les choix. Quand le nombre de choix change d'une étape à l'autre, on multiplie les cardinaux : card(E × F × G) = card E × card F × card G. Quand il reste le même, on obtient nᵖ.
+Des étapes qui se suivent **multiplient** les choix. Quand le nombre de choix change d'une étape à l'autre, on multiplie les cardinaux : card(E × F × G) = card E × card F × card G. Quand il reste le même, on obtient nᵖ. Ainsi, deux dés cubiques de couleurs différentes donnent 6² = 36 couples de résultats.
 :::
 
 ::: verifie À toi : un drapeau
@@ -220,7 +220,7 @@ Soit E un ensemble à n éléments et p un entier avec 0 ≤ p ≤ n. Une **comb
 Cₙᵖ = n!/(p! (n − p)!) = Aₙᵖ/p!.
 :::
 
-::: figure Les 12 couples ordonnés (R, V, B, J) se rangent en 6 cadres : un cadre, un mélange
+::: figure Les 12 couples ordonnés des couleurs rouge (R), vert (V), bleu (B) et jaune (J) se rangent en 6 cadres : un cadre, un mélange
 <svg viewBox="0 0 330 175"><title>Les douze couples de couleurs rangés dans six cadres, un cadre par paire de couleurs</title><rect x="15" y="20" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="60.0" y="46.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(R ; V)</text><text x="60.0" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(V ; R)</text><rect x="120" y="20" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="165.0" y="46.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(R ; B)</text><text x="165.0" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(B ; R)</text><rect x="225" y="20" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="46.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(R ; J)</text><text x="270.0" y="70.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(J ; R)</text><rect x="15" y="98" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="60.0" y="124.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(V ; B)</text><text x="60.0" y="148.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(B ; V)</text><rect x="120" y="98" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="165.0" y="124.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(V ; J)</text><text x="165.0" y="148.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(J ; V)</text><rect x="225" y="98" width="90" height="62" rx="8" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="124.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(B ; J)</text><text x="270.0" y="148.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(J ; B)</text></svg>
 :::
 
@@ -331,6 +331,7 @@ On cherche le coefficient de x³. Ici a = 2x et b = −1.
 
 ::: methode Des sommes de coefficients
 - **a = b = 1** : Cₙ⁰ + Cₙ¹ + … + Cₙⁿ = 2ⁿ. C'est aussi le nombre **de toutes les parties** d'un ensemble à n éléments (la partie vide et E compris).
+- La **somme des coefficients** d'un polynôme en x est sa valeur en x = 1 : pour (2x + 1)³, c'est 3³ = 27.
 - **a = 1, b = −1** (n ≥ 1) : la somme alternée Cₙ⁰ − Cₙ¹ + Cₙ² − … est nulle.
 - En dérivant (1 + x)ⁿ de deux façons, puis en prenant x = 1 : Cₙ¹ + 2Cₙ² + 3Cₙ³ + … + nCₙⁿ = n × 2ⁿ⁻¹. Pour n = 3 : 3 + 6 + 3 = 12 = 3 × 4.
 

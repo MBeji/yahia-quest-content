@@ -1,0 +1,154 @@
+{
+  "title": "🐉 Boss ⭐⭐⭐ : Compter sous condition",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un club de 5 filles et 7 garçons, on forme un comité de 4 personnes, sans rôle particulier.\nCombien de comités comptent au moins une fille et au moins un garçon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "460",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "1575",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "c",
+          "text": "175",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "455"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Total : C₁₂⁴ = 495. On retire les comités sans fille, C₇⁴ = 35, et les comités sans garçon, C₅⁴ = 5 ; ces deux cas sont disjoints. 495 − 35 − 5 = 455 ✓. 460 n'en retire qu'un, 1575 = 5 × 7 × C₁₀² compte plusieurs fois le même comité et 175 impose exactement une fille.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec les chiffres 0, 1, 2, 3, 4, 5, on forme des nombres pairs de 4 chiffres deux à deux distincts ; le premier chiffre n'est pas 0.\nCombien en obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "180",
+          "misconceptionTag": "math.prob.denombrement-zero-en-tete-compte"
+        },
+        {
+          "id": "b",
+          "text": "156"
+        },
+        {
+          "id": "c",
+          "text": "144",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "540",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux cas. Unités 0 : 5 × 4 × 3 = 60. Unités 2 ou 4 : le premier chiffre a 4 choix, puis 4, puis 3, soit 2 × 48 = 96. Total 156 ✓. 180 garde les nombres commençant par 0, 144 traite 0 comme 2 et 4, et 540 répète des chiffres.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le développement de (x + 2/x)⁶, avec x non nul, quel est le terme qui ne dépend pas de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "240",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "160"
+        },
+        {
+          "id": "d",
+          "text": "64",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le terme général est C₆ᵏ x⁶⁻ᵏ (2/x)ᵏ, où x a l'exposant 6 − 2k. Il est nul pour k = 3 : C₆³ × 2³ = 20 × 8 = 160 ✓. 20 oublie 2³, 240 prend k = 4 et 64 est le dernier terme sans son x⁶.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur le quadrillage, on va de A à B en avançant seulement vers la droite ou vers le haut, d'un carreau à chaque pas.\nCombien de chemins passent par M ?\n\n<svg viewBox=\"0 0 300 192\"><title>Quadrillage de cinq carreaux sur trois avec les points A, M et B</title><line x1=\"40.0\" y1=\"162.0\" x2=\"40.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"84.0\" y1=\"162.0\" x2=\"84.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"128.0\" y1=\"162.0\" x2=\"128.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"172.0\" y1=\"162.0\" x2=\"172.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"216.0\" y1=\"162.0\" x2=\"216.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"260.0\" y1=\"162.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"162.0\" x2=\"260.0\" y2=\"162.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"118.0\" x2=\"260.0\" y2=\"118.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"74.0\" x2=\"260.0\" y2=\"74.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><circle cx=\"40.0\" cy=\"162.0\" r=\"4.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"26.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"128.0\" cy=\"118.0\" r=\"4.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"116.0\" y=\"108.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"260.0\" cy=\"30.0\" r=\"4.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"274.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "13",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "56",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "26",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De A à M : 3 pas dont 1 vers le haut, C₃¹ = 3. De M à B : 5 pas dont 2 vers le haut, C₅² = 10. Les deux trajets se suivent : 3 × 10 = 30 ✓. 13 les additionne, 56 ignore M et 26 compte les chemins qui évitent M.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On écrit les anagrammes, ayant un sens ou non, du mot ORANGE, dont les six lettres sont distinctes.\nDans combien d'entre elles les trois voyelles O, A, E se suivent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "144"
+        },
+        {
+          "id": "b",
+          "text": "24",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "36",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "720",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On colle les voyelles en un bloc : avec R, N, G, cela fait 4 objets à ranger, 4! = 24. Dans le bloc, les voyelles se rangent de 3! = 6 façons : 24 × 6 = 144 ✓. 24 oublie l'ordre dans le bloc, 36 = 3! × 3! ne place pas le bloc et 720 ignore la condition.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entier n, supérieur ou égal à 2, vérifie Cₙ² = 66.\nQue vaut n ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "Cₙ² = n(n − 1)/2 = 66 donne n(n − 1) = 132 = 12 × 11. Donc n = 12 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "title": "Test de compréhension ⭐ : Dénombrement",
+  "questions": [
+    {
+      "prompt": "Un immeuble compte 45 familles. Parmi elles, 23 ont un vélo, 17 ont une moto et 8 ont les deux.\nCombien de familles ont exactement un de ces deux véhicules ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40",
+          "misconceptionTag": "math.prob.denombrement-intersection-comptee-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "32",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "15",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Vélo seul : 23 − 8 = 15. Moto seule : 17 − 8 = 9. Ces deux cas sont disjoints : 15 + 9 = 24 ✓. 40 = 23 + 17 garde les 8 familles communes, 32 les compte une fois et 15 oublie la moto seule.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'étiquette d'un casier porte une lettre parmi A, B, C, D, E, puis deux chiffres pris parmi 1, 2, 3, 4. Les deux chiffres peuvent être égaux et leur ordre compte.\nCombien d'étiquettes différentes existe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "80"
+        },
+        {
+          "id": "b",
+          "text": "13",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "c",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "40",
+          "misconceptionTag": "math.prob.denombrement-puissance-mal-orientee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Trois étapes qui se suivent : 5 × 4 × 4 = 80 ✓. 13 additionne les choix, 60 interdit à tort de répéter un chiffre (5 × 4 × 3) et 40 remplace 4² par 4 × 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit n un entier naturel non nul.\nÀ quoi est égal (n + 1)! − n! ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.prob.factorielle-mal-simplifiee"
+        },
+        {
+          "id": "b",
+          "text": "n + 1",
+          "misconceptionTag": "math.prob.factorielle-mal-simplifiee"
+        },
+        {
+          "id": "c",
+          "text": "n × n!"
+        },
+        {
+          "id": "d",
+          "text": "(n + 1) × n!"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(n + 1)! = (n + 1) × n!. On met n! en facteur : (n + 1) × n! − n! = n × n! ✓. 1 soustrait dans la factorielle comme si c'étaient des nombres, n + 1 est le quotient et non la différence, et (n + 1) × n! oublie de retrancher n!.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois prix différents (mathématiques, physique, arabe) sont attribués parmi 12 élèves ; un même élève reçoit au plus un prix.\nCombien d'attributions sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1728",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "220",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "36",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "1320"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les prix sont distincts, donc l'ordre compte, et un élève ne revient pas : A₁₂³ = 12 × 11 × 10 = 1320 ✓. 1728 = 12³ laisse un élève cumuler, 220 oublie que les prix diffèrent et 36 multiplie 12 par 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bibliothécaire choisit 4 romans parmi 7 romans différents pour les prêter à une classe ; l'ordre du choix n'a pas d'importance.\nCombien de choix sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "840",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "28",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "2401",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une partie à 4 éléments d'un ensemble à 7 : C₇⁴ = 7!/(4! × 3!) = 35 ✓. 840 = A₇⁴ compte les ordres, 28 multiplie 7 par 4 et 2401 = 7⁴ permet de reprendre un roman.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne C₁₁⁴ = 330 et C₁₁⁵ = 462.\nQue vaut C₁₂⁵ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "132",
+          "misconceptionTag": "math.prob.pascal-relation-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "924",
+          "misconceptionTag": "math.prob.pascal-relation-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "660",
+          "misconceptionTag": "math.prob.pascal-relation-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "792"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Relation de Pascal : C₁₂⁵ = C₁₁⁴ + C₁₁⁵ = 330 + 462 = 792 ✓. 132 soustrait les deux nombres ; 924 et 660 doublent l'un d'eux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On développe et on réduit (3x − 1)⁵.\nQue vaut la somme de tous les coefficients du polynôme obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "1024",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "243",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        },
+        {
+          "id": "d",
+          "text": "−1",
+          "misconceptionTag": "math.prob.binome-terme-mal-forme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La somme des coefficients est la valeur du polynôme en x = 1 : (3 − 1)⁵ = 2⁵ = 32 ✓. 1024 = (3 + 1)⁵ perd le signe, 243 = 3⁵ ne garde que le premier coefficient et −1 n'est que le terme constant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On écrit les anagrammes, ayant un sens ou non, du mot BOBINE ; les deux B sont indiscernables.\nCombien d'entre elles commencent par B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-elements-identiques-distingues"
+        },
+        {
+          "id": "b",
+          "text": "240",
+          "misconceptionTag": "math.prob.denombrement-elements-identiques-distingues"
+        },
+        {
+          "id": "c",
+          "text": "360",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "120"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un B est placé en tête. Il reste à ranger O, B, I, N, E, cinq lettres distinctes : 5! = 120 ✓. 60 divise encore par 2! alors qu'il ne reste qu'un B, 240 distingue les deux B et 360 compte toutes les anagrammes.",
+      "difficulty": 2
+    }
+  ]
+}
