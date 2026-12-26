@@ -12,7 +12,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Boutique A : 50 D TTC"
+          "text": "Boutique A : 46 D TTC"
         },
         {
           "id": "b",
@@ -29,13 +29,13 @@
       ],
       "answerKey": {
         "order": [
+          "a",
           "b",
           "d",
-          "c",
-          "a"
+          "c"
         ]
       },
-      "explanation": "Prix TTC payés : B = 40 × 1,18 = 47,200 D ; D = 45 × 0,90 × 1,18 = 47,790 D ; C = 52 × 0,95 = 49,400 D ; A = 50 D.",
+      "explanation": "Prix TTC payés : A = 46 D ; B = 40 × 1,18 = 47,200 D ; D = 45 × 0,90 × 1,18 = 47,790 D ; C = 52 × 0,95 = 49,400 D. Comparer 40 D HT à 46 D TTC tromperait : il faut les mêmes bases.",
       "difficulty": 2
     },
     {
@@ -43,8 +43,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Il empêche la marque de calculer son coût de revient",
-          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+          "text": "Il empêche la marque de calculer son coût de revient"
         },
         {
           "id": "b",
@@ -103,7 +102,7 @@
         },
         {
           "id": "d",
-          "text": "Un réfrigérateur et des chaussures du même magasin"
+          "text": "Un jean et une veste montrés dans la même vitrine"
         },
         {
           "id": "e",
@@ -117,34 +116,33 @@
           "e"
         ]
       },
-      "explanation": "Il y a vente liée quand acheter l'un entraîne l'achat de l'autre : lames, jeux et recharges propres au premier article. Deux riz rivaux se remplacent, et le réfrigérateur n'entraîne pas l'achat de chaussures.",
+      "explanation": "Il y a vente liée quand acheter l'un entraîne l'achat de l'autre : lames, jeux et recharges propres au premier article. Deux riz rivaux se remplacent, et le jean se porte sans la veste.",
       "difficulty": 2
     },
     {
-      "prompt": "Une chaise revient à 60 D. L'entreprise veut un bénéfice égal à 25 % du prix de vente HT. Un élève propose 75 D HT. Que dire de sa réponse ?",
+      "prompt": "Une chaise vendue 75 D HT revient à 45 D HT. La TVA est de 18 %. Le commerçant annonce « 40 % de bénéfice ». Sur quelle base a-t-il calculé ce taux ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle est juste, car 25 % de 60 D font bien 15 D",
+          "text": "Le coût de revient de la chaise",
           "misconceptionTag": "gestion.prix.base-du-taux-confondue"
         },
         {
           "id": "b",
-          "text": "Elle est fausse, car il fallait trouver 80 D HT"
+          "text": "Le prix de vente HT de la chaise"
         },
         {
           "id": "c",
-          "text": "Elle est fausse, car il fallait trouver 45 D HT",
-          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+          "text": "Le prix de vente TTC de la chaise",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
         },
         {
           "id": "d",
-          "text": "Elle est fausse, car il fallait trouver 88,500 D HT",
-          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+          "text": "Le coût de revient augmenté de la TVA"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le taux porte sur le prix de vente : le coût vaut 75 % du prix. 60 ÷ 0,75 = 80 D, et 80 − 60 = 20 D, soit bien 25 % de 80 D. L'élève a pris 25 % sur le coût.",
+      "explanation": "Bénéfice : 75 − 45 = 30 D. Or 30 ÷ 75 = 0,40 : le taux porte sur le prix de vente HT. Sur le coût, on aurait 30 ÷ 45, soit environ 67 %.",
       "difficulty": 2
     }
   ]

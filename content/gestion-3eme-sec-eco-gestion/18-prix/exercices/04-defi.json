@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une montre est affichée 70,800 D TTC (TVA 18 %) et revient au magasin à 46 D. Il en vend 300 par mois. Avec une remise de 10 % sur ce prix, il en vendrait 500. De combien son bénéfice total mensuel varierait-il, en D ? Mets un signe moins s'il baisse.",
+      "prompt": "Une montre est affichée 70,800 D TTC (TVA 18 %) et revient au magasin à 46 D HT. Il en vend 300 par mois. Avec une remise de 10 % sur ce prix, il en vendrait 500. De combien son bénéfice total mensuel varierait-il, en D ? Mets un signe moins s'il baisse.",
       "answerKey": {
         "value": -200,
         "unit": "D"
@@ -18,16 +18,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un fabricant veut que son jouet soit vendu en magasin 42,480 D TTC au plus (TVA 18 %). Le magasin garde une marge de 20 % de son prix de vente HT. Le fabricant veut un bénéfice de 25 % de son coût de revient. Quel coût de revient ne doit-il pas dépasser, en D ?",
+      "prompt": "Un fabricant de tables a vendu 300 tables à 90 D HT et 200 tables à 100 D HT. Une table lui revient à 70 D HT. Il veut maintenant un prix unique et prévoit de vendre 480 tables. Quel prix unique HT lui donne le même bénéfice total qu'avant, en D ?",
       "answerKey": {
-        "value": 23.04,
+        "value": 95,
         "unit": "D"
       },
-      "explanation": "Prix HT en magasin : 42,480 ÷ 1,18 = 36 D. Prix du fabricant : 36 × 0,80 = 28,800 D. Coût maximal : 28,800 ÷ 1,25 = 23,040 D.",
+      "explanation": "Bénéfice d'avant : 300 × 20 + 200 × 30 = 12 000 D. Par table prévue : 12 000 ÷ 480 = 25 D. Prix unique : 70 + 25 = 95 D. Le prix moyen d'avant, 47 000 ÷ 500 = 94 D, ne suffit pas : il se vend moins de tables.",
       "difficulty": 3
     },
     {
-      "prompt": "Une usine de sirop étudie trois prix HT par carton :\n• 20 D : 1 000 cartons vendus\n• 23 D : 850 cartons vendus\n• 27 D : 500 cartons vendus\nUn carton revient à 15 D si elle en vend au moins 800, sinon à 17 D. Parmi ces trois prix, lequel sert la conquête du marché, et lequel la rentabilité ?",
+      "prompt": "Une usine de sirop étudie trois prix HT par carton :\n• 20 D : 1 000 cartons vendus\n• 23 D : 850 cartons vendus\n• 27 D : 600 cartons vendus\nUn carton revient à 15 D si elle en vend au moins 800, sinon à 17 D. Parmi ces trois prix, lequel sert la conquête du marché, et lequel la rentabilité ?",
       "options": [
         {
           "id": "a",
@@ -50,20 +50,20 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Bénéfices : 1 000 × 5 = 5 000 D ; 850 × 8 = 6 800 D ; 500 × 10 = 5 000 D. Le plus grand volume est à 20 D, le plus grand bénéfice à 23 D.",
+      "explanation": "Bénéfices : 1 000 × 5 = 5 000 D ; 850 × 8 = 6 800 D ; 600 × (27 − 17) = 6 000 D, car 600 est sous 800 cartons. Le plus grand volume est à 20 D, le plus grand bénéfice à 23 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Un magasin fait passer un article de 13 D à 11 D HT. Les ventes mensuelles montent de 10 000 à 14 000 pièces et la pièce revient toujours à 9 D. Coche les affirmations exactes.",
+      "prompt": "Un magasin fait passer un article de 15 D à 13 D HT. Les ventes mensuelles montent de 8 000 à 11 000 pièces et la pièce revient toujours à 11 D HT. Coche les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Le chiffre d'affaires mensuel a augmenté de 24 000 D"
+          "text": "Le chiffre d'affaires mensuel a augmenté de 23 000 D"
         },
         {
           "id": "b",
-          "text": "Le bénéfice sur chaque pièce a été divisé par deux"
+          "text": "Le bénéfice sur chaque pièce a baissé du même pourcentage que le prix"
         },
         {
           "id": "c",
@@ -71,27 +71,26 @@
         },
         {
           "id": "d",
-          "text": "Le bénéfice total mensuel a diminué de 12 000 D"
+          "text": "Le bénéfice total mensuel a diminué de 10 000 D"
         },
         {
           "id": "e",
-          "text": "Il faudrait 20 000 pièces pour retrouver l'ancien bénéfice"
+          "text": "Il faudrait 16 000 pièces pour retrouver l'ancien bénéfice"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
           "d",
           "e"
         ]
       },
-      "explanation": "Chiffre d'affaires : 130 000 puis 154 000 D. Bénéfice unitaire : 4 puis 2 D. Bénéfice total : 40 000 puis 28 000 D. Pour retrouver 40 000 D à 2 D la pièce, il faut 20 000 pièces.",
+      "explanation": "Chiffre d'affaires : 120 000 puis 143 000 D. Bénéfice par pièce : 4 puis 2 D, soit moitié moins, alors que le prix ne perd que 2 D sur 15. Bénéfice total : 32 000 puis 22 000 D. Pour retrouver 32 000 D à 2 D la pièce, il faut 16 000 pièces.",
       "difficulty": 3
     },
     {
       "type": "ordering",
-      "prompt": "Une coopérative compare le bénéfice par unité de quatre produits. Le taux de TVA est de 18 %. Classe-les du bénéfice le plus élevé au plus faible.",
+      "prompt": "Une coopérative compare le bénéfice par unité de quatre produits. Le taux de TVA est de 18 %. Les coûts de revient sont HT. Classe-les du bénéfice le plus élevé au plus faible.",
       "options": [
         {
           "id": "a",
@@ -107,18 +106,18 @@
         },
         {
           "id": "d",
-          "text": "Tapis : prix de 55 D HT remisé de 10 %, coût de revient 35 D"
+          "text": "Tapis : prix de 55 D HT remisé de 10 %, coût de revient 38 D"
         }
       ],
       "answerKey": {
         "order": [
-          "d",
           "b",
+          "d",
           "a",
           "c"
         ]
       },
-      "explanation": "Tapis : 55 × 0,90 − 35 = 14,500 D. Huile : 20 % de 60 = 12 D. Miel : 25 % de 40 = 10 D. Savon : 82,600 ÷ 1,18 − 61 = 9 D.",
+      "explanation": "Huile : 20 % de 60 = 12 D. Tapis : 55 × 0,90 − 38 = 11,500 D. Miel : 25 % de 40 = 10 D. Savon : 82,600 ÷ 1,18 − 61 = 9 D.",
       "difficulty": 3
     },
     {

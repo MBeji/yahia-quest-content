@@ -13,6 +13,8 @@ Coût de revient (interne), consommateurs, concurrents, conjoncture, règles de 
 - Coût de revient unitaire = dépenses ÷ unités.
 - Prix HT = coût de revient + bénéfice. TVA à 18 % = 0,18 : TTC = HT × 1,18 ; HT = TTC ÷ 1,18.
 - Taux en décimal (25 % = 0,25). Base coût : prix = coût × (1 + taux). Base prix de vente : prix = coût ÷ (1 − taux).
+- Base coût : coût = prix ÷ (1 + taux). Base prix de vente : coût = prix × (1 − taux).
+- Bénéfice total = bénéfice par unité × quantité.
 - Remise : prix net = prix × (1 − taux).
 - Des taux successifs s'appliquent l'un après l'autre.
 
@@ -22,4 +24,4 @@ Chiffre d'affaires = quantité × prix. Prix moyen = chiffre d'affaires ÷ quant
 
 ## Objectifs et méthodes
 
-Conquête de part de marché, rentabilité, écrémage. Le prix doit être cohérent avec la politique commerciale. Les méthodes changent si la vente est liée à d'autres produits.
+Conquête de part de marché, rentabilité, écrémage (prix élevé, clientèle restreinte). Le prix doit être cohérent avec la politique commerciale. Les méthodes changent si la vente est liée à d'autres produits.

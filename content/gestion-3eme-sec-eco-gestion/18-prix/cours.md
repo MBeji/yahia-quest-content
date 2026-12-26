@@ -58,7 +58,7 @@ Que doit-il regarder avant de choisir son prix ?
 ::: definition
 Le **coût de revient** est tout ce qu'a coûté une unité jusqu'à sa vente.
 
-La **conjoncture** est la situation de l'économie à un moment donné ; elle peut être plus ou moins favorable aux ventes.
+La **conjoncture** est la situation de l'économie à un moment donné (emploi, revenus, hausse des prix) ; elle peut être plus ou moins favorable aux ventes.
 
 Fixer un prix est une décision complexe. Elle tient compte de **contraintes internes** (la structure des coûts de l'entreprise) et de **contraintes externes** (la demande, la concurrence). L'État peut aussi limiter un prix ou sa hausse : c'est une contrainte juridique, externe elle aussi.
 :::
@@ -153,7 +153,7 @@ La **marge commerciale** d'un revendeur est son prix de vente moins son coût d'
 <text x="288" y="57">Prix de</text>
 <text x="288" y="72">vente TTC</text>
 <text x="111" y="26">+ bénéfice</text>
-<text x="229" y="102">+ TVA</text>
+<text x="229" y="26">+ TVA</text>
 </g>
 </svg>
 :::
@@ -164,7 +164,7 @@ La **marge commerciale** d'un revendeur est son prix de vente moins son coût d'
 2. Coût de revient unitaire : 5 000 ÷ 200 = 25 D. Retour : 25 × 200 = 5 000 D de dépenses.
 3. Bénéfice de 20 % = 0,20 du coût : prix HT = 25 × (1 + 0,20) = 30 D.
 4. Prix TTC : 30 × 1,18 = 35,400 D.
-5. Retour : une étiquette à 35,400 D TTC donne 35,400 ÷ 1,18 = 30 D HT, dont 5,400 D de TVA. Et 30 ÷ 1,20 = 25 D de coût.
+5. Retour : une étiquette à 35,400 D TTC donne 35,400 ÷ 1,18 = 30 D HT, dont 5,400 D de TVA. Et 30 ÷ 1,20 = 25 D de coût. Le bénéfice de 5 D vaut 5 ÷ 25 = 0,20, soit 20 % du coût.
 
 :::
 
@@ -211,7 +211,7 @@ Son chiffre d'affaires monte-t-il à chaque fois ?
 ::: definition
 Le **prix moyen** d'un article vendu à plusieurs prix = chiffre d'affaires total ÷ quantité totale vendue. Donc chiffre d'affaires total = prix moyen × quantité totale.
 
-Le **bénéfice total** = bénéfice par unité × quantité. La quantité qui donne un bénéfice voulu = bénéfice voulu ÷ bénéfice par unité.
+Le **bénéfice total** = bénéfice par unité × quantité. Dans l'autre sens : bénéfice par unité = bénéfice total ÷ quantité. La quantité qui donne un bénéfice voulu = bénéfice voulu ÷ bénéfice par unité.
 
 Une **campagne publicitaire** dont l'effet dure plusieurs mois peut voir son coût réparti sur ces mois : part mensuelle = coût ÷ nombre de mois, et coût = part mensuelle × nombre de mois.
 :::
@@ -235,7 +235,7 @@ Une **campagne publicitaire** dont l'effet dure plusieurs mois peut voir son co�
 1. On vend 200 sacs à 10 D puis 300 sacs à 12 D, soit 2 000 + 3 600 = 5 600 D.
 2. Prix moyen : 5 600 ÷ 500 = 11,200 D. Retour : 11,200 × 500 = 5 600 D.
 3. Une publicité de 6 000 D, à effet sur 12 mois, pèse 6 000 ÷ 12 = 500 D par mois. Retour : 500 × 12 = 6 000 D.
-4. Pour 900 D de bénéfice à 3 D par sac, il faut vendre 900 ÷ 3 = 300 sacs.
+4. Pour 900 D de bénéfice à 3 D par sac, il faut vendre 900 ÷ 3 = 300 sacs. Retour : 900 D sur 300 sacs font 900 ÷ 300 = 3 D par sac.
 
 :::
 
