@@ -18,7 +18,7 @@ Pendant longtemps, un **chef du personnel** a réglé les questions jugées seco
 - **juridiques** : faire respecter les lois et les contrats ;
 - **disciplinaires** : faire respecter le règlement et sanctionner les fautes.
 
-Peu à peu, on a « géré » le personnel en pensant aussi à son **avenir**, à sa **carrière** (la suite des postes qu'une personne occupe) et à sa **formation** (ce qu'on lui fait apprendre). La fonction « personnel », de second ordre, est devenue la fonction **Ressources Humaines**, de premier ordre. Dans les grandes entreprises, le chef du personnel est bien souvent devenu **directeur des ressources humaines**.
+Peu à peu, on a « géré » le personnel en pensant aussi à son **avenir**, à sa **carrière** (la suite des postes qu'une personne occupe) et à sa **formation** (ce qu'on lui fait apprendre). La fonction « personnel », de second ordre, est devenue la fonction **Ressources Humaines**, de premier ordre. Dans les grandes entreprises, le chef du personnel est bien souvent devenu **directeur des ressources humaines**. La raison : la place des travailleurs dans l'entreprise a changé. Leur qualification et leur motivation sont devenues essentielles, et le facteur humain est entré dans l'organisation.
 :::
 
 ::: exemple La journée de M. Karim
@@ -57,7 +57,7 @@ Longtemps, l'entreprise n'a visé qu'une **finalité financière** : réaliser u
 Une entreprise réunit trois sortes de capital :
 
 - le **capital humain** : les personnes, avec leur qualification, leur savoir-faire et leur motivation (l'envie de bien faire) ;
-- le **capital technique** : les machines, les bâtiments, les outils et les logiciels ;
+- le **capital technique** : les machines, les bâtiments et les outils ;
 - le **capital financier** : l'argent disponible.
 
 Le personnel est une **ressource à optimiser**, c'est-à-dire à utiliser au mieux, et pas seulement un coût à diminuer.
@@ -71,12 +71,13 @@ Deux points de vue se complètent.
 | garantir des revenus, gérer les carrières | réduire les charges et les coûts |
 | susciter la motivation, résoudre les conflits (désaccords) | rester flexible, capable de s'adapter |
 
-::: exemple Une économie qui peut coûter cher
-Sucrelys peut économiser 3 000 D par mois en ne remplaçant pas une ouvrière habile. Chaque boîte non fabriquée lui fait perdre 25 D de bénéfice.
+::: exemple Un four neuf chez Sucrelys
+Sucrelys achète un four plus grand avec 20 000 D pris sur son compte.
 
-1. On cherche à partir de combien de boîtes perdues l'économie disparaît.
-2. 3 000 ÷ 25 = 120 boîtes par mois.
-3. Au-delà de 120 boîtes perdues, la décision coûte plus qu'elle ne rapporte.
+1. Le capital financier baisse de 20 000 D.
+2. Le capital technique augmente : il y a un four de plus.
+3. Le capital humain ne change pas : ce sont les mêmes pâtissières, avec le même savoir-faire.
+4. Le four ne rapportera que si elles l'utilisent bien : le personnel est une ressource à optimiser.
 
 :::
 
@@ -98,7 +99,7 @@ Profit et bien des personnes vont ensemble. Le savoir-faire d'une équipe est un
 
 ## 🗂️ Administrer, communiquer, gérer
 
-Chez Tissalia, à Monastir, les ouvrières apprennent par la rumeur que les horaires changent.
+Dans un atelier de tissage de Monastir, les ouvrières apprennent par la rumeur que les horaires changent.
 Quelle mission a été négligée ?
 
 ::: definition
@@ -110,7 +111,7 @@ La **fonction Ressources Humaines** gère le potentiel humain de l'organisation.
 
 :::
 
-::: exemple Trois actions chez Tissalia
+::: exemple Trois actions à l'atelier de tissage
 
 1. Déclarer une nouvelle ouvrière à la caisse de sécurité sociale : administrer.
 2. Remettre à chaque équipe le nouveau planning et recueillir ses remarques : communiquer.
@@ -145,14 +146,14 @@ L'**effectif** est le nombre de personnes employées. Le premier objectif est de
 - en **quantité** : assez de personnes pour les postes à tenir ;
 - en **qualité** : pour chaque poste, la personne qu'il faut. La **qualification** est la formation reconnue ; la **compétence** est ce que la personne sait réellement faire.
 
-Un **goulot d'étranglement** est ce qui limite toute la production, même si le reste suffit. Une **pénurie** de main-d'œuvre est un manque de personnes ayant un savoir-faire demandé. Le **rendement** est ce qu'une personne produit en un temps donné.
+Un **goulot d'étranglement** est ce qui limite toute la production, même si le reste suffit. Une **pénurie** de main-d'œuvre est un manque de personnes ayant un savoir-faire demandé. Le **rendement** est ce qu'une personne produit en un temps donné. À parts égales : rendement = quantité produite ÷ nombre de personnes.
 :::
 
 ::: exemple Les vendeurs et les mouleurs de Caséor
 
 1. Il y a 8 postes de vente et 7 vendeurs : en quantité, il manque 1 personne.
 2. Parmi les 7, seuls 5 savent conseiller les clients, comme le poste l'exige : 2 ne conviennent pas en qualité.
-3. Au moulage, chaque personne fait 40 fromages par jour. Avec 5 personnes : 5 × 40 = 200 fromages.
+3. Au moulage, 5 personnes font ensemble 200 fromages par jour : 200 ÷ 5 = 40 fromages chacune. Le moulage est le goulot d'étranglement.
 4. La demande est de 260 fromages. 260 ÷ 40 = 6,5 : il faut 7 personnes, car on ne découpe pas une personne.
 
 :::
@@ -211,7 +212,7 @@ Trouver ne suffit pas : il faut aussi que les personnes compétentes restent.
 
 ## 🚀 Troisième objectif : faire progresser et adapter
 
-Lumivolt, à Sousse, passe à des machines pilotées par ordinateur. Ses monteurs sont sérieux, mais ne savent pas encore s'en servir.
+Une usine de luminaires de Sousse passe à des machines pilotées par ordinateur. Ses monteurs sont sérieux, mais ne savent pas encore s'en servir.
 Comment préparer les personnes aux emplois de demain ?
 
 ::: definition
@@ -259,7 +260,7 @@ La **flexibilité** est la capacité de s'adapter : à court terme aux **fluctua
 </svg>
 :::
 
-::: exemple Lumivolt prépare sa nouvelle ligne
+::: exemple L'usine prépare sa nouvelle ligne
 
 1. Emplois : 4 postes de conduite sur ordinateur. Ressources : 1 personne sait le faire.
 2. Trois monteurs ont envie d'apprendre et apprennent vite : l'entreprise les prépare. Les 4 postes sont couverts.

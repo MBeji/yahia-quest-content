@@ -7,7 +7,7 @@ Le chef du personnel avait surtout des tâches administratives, juridiques et di
 ## Finalités et capital
 
 - Finalité **financière** (profit) et finalité **sociale** (les personnes).
-- Capital **humain** (personnes), **technique** (équipement et logiciels), **financier** (argent).
+- Capital **humain** (personnes), **technique** (équipement), **financier** (argent).
 - Le personnel est une ressource à optimiser, pas seulement un coût.
 
 ## Trois missions
@@ -19,6 +19,10 @@ Administrer selon la réglementation, communiquer (faire circuler l'information)
 - **Trouver** les personnes en **quantité** et en **qualité**.
 - **Garder** les meilleurs éléments et les employés compétents.
 - **Faire progresser** les cadres et employés à fort potentiel.
+
+## Mots à connaître
+
+**Qualification** : formation reconnue. **Compétence** : ce que l'on sait faire. **Pénurie** : manque d'un savoir-faire. **Goulot d'étranglement** : ce qui limite toute la production. **Rendement** : quantité produite ÷ nombre de personnes, à parts égales.
 
 ## Adéquation
 

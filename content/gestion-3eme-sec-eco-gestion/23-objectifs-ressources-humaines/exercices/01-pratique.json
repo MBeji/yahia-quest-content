@@ -12,19 +12,19 @@
       "options": [
         {
           "id": "l1",
-          "text": "Deux bureaux neufs de dessin sont encore sans personne"
+          "text": "On ne confie rien de plus à une employée capable de diriger"
         },
         {
           "id": "l2",
-          "text": "Tous les standards sont occupés, mais deux titulaires ne savent pas utiliser l'appareil"
+          "text": "Cinq magasiniers pour cinq postes, mais deux se trompent à chaque inventaire"
         },
         {
           "id": "l3",
-          "text": "Une acheteuse très efficace est partie de son plein gré chez un rival"
+          "text": "Trois personnes tiennent bien leur poste, le quatrième poste attend"
         },
         {
           "id": "l4",
-          "text": "Un vendeur doué fait la même tâche depuis six ans sans rien apprendre"
+          "text": "Deux soudeurs confirmés ont ouvert leur propre atelier"
         },
         {
           "id": "r1",
@@ -47,7 +47,7 @@
         "pairs": [
           [
             "l1",
-            "r3"
+            "r1"
           ],
           [
             "l2",
@@ -55,16 +55,16 @@
           ],
           [
             "l3",
-            "r4"
+            "r3"
           ],
           [
             "l4",
-            "r1"
+            "r4"
           ]
         ]
       },
-      "explanation": "Des postes vides : quantité. Des postes occupés par des personnes qui ne savent pas faire : qualité. Un départ volontaire : garder. Un talent qui stagne : faire progresser.",
-      "difficulty": 1
+      "explanation": "Un poste attend : quantité. Des erreurs répétées sur un poste tenu : qualité. Des soudeurs confirmés partis : garder. Une employée capable de plus, laissée au même point : faire progresser.",
+      "difficulty": 2
     },
     {
       "prompt": "Dans une entreprise de Nabeul, M. Anis porte le titre de directeur des ressources humaines. Il s'occupe seulement de la paie, des congés et des avertissements. Que peut-on dire de son travail ?",
@@ -84,7 +84,7 @@
         },
         {
           "id": "d",
-          "text": "Il remplit toute la fonction RH, puisque ces tâches touchent les salariés",
+          "text": "Il remplit la fonction RH, puisqu'il suit les salariés",
           "misconceptionTag": "gestion.rh.fonction-reduite-a-l-administratif"
         }
       ],
@@ -93,86 +93,86 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Une imprimerie de Tunis fait tourner 3 presses avec 2 équipes par jour. Chaque presse demande 1 conducteur par équipe, et chaque conducteur travaille dans une seule équipe. L'imprimerie emploie 4 conducteurs. Combien lui en manque-t-il ?",
-      "answerKey": {
-        "value": 2,
-        "unit": "conducteurs"
-      },
-      "explanation": "Postes à tenir : 3 × 2 = 6. Il manque 6 − 4 = 2 conducteurs : c'est un manque en quantité.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Un grossiste de Gafsa cherche, parmi quatre employés, celui qui a le plus fort potentiel. Lequel choisir ?",
+      "prompt": "Nizar a un diplôme de technicien du froid, mais reste sans solution devant une chambre froide en panne. Fethi n'a aucun diplôme et la répare. Qu'est-ce que cette panne montre ?",
       "options": [
         {
           "id": "a",
-          "text": "Sami, 22 ans de maison, fait bien sa tâche et refuse d'en apprendre une autre"
+          "text": "Nizar a la qualification, Fethi la compétence"
         },
         {
           "id": "b",
-          "text": "Rim, 2 ans de maison, apprend vite et a réussi à remplacer son chef un mois"
+          "text": "Nizar a la compétence, Fethi la qualification"
         },
         {
           "id": "c",
-          "text": "Walid, très diplômé, peine encore à faire les tâches simples de son poste"
+          "text": "Nizar a le potentiel, Fethi la qualification"
         },
         {
           "id": "d",
-          "text": "Olfa, la plus rapide à l'emballage, se perd dès que la tâche change"
+          "text": "Nizar a la compétence, Fethi le potentiel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La qualification est la formation reconnue : Nizar l'a. La compétence est ce que l'on sait réellement faire : Fethi la montre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un grossiste de Gafsa veut savoir si Olfa, magasinière, a un fort potentiel. Quel fait le renseigne le mieux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa note au dernier inventaire, la meilleure de l'équipe"
+        },
+        {
+          "id": "b",
+          "text": "Sa réussite à la caisse, un poste nouveau pour elle"
+        },
+        {
+          "id": "c",
+          "text": "Son diplôme, plus élevé que celui de son chef"
+        },
+        {
+          "id": "d",
+          "text": "Ses neuf années de présence sans un seul retard"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le potentiel est la capacité d'apprendre et d'assumer davantage. L'ancienneté, le diplôme ou la vitesse sur une seule tâche ne la prouvent pas.",
+      "explanation": "Le potentiel est la capacité d'apprendre et d'assumer davantage : réussir à un poste nouveau la montre. L'inventaire mesure son travail actuel ; le diplôme et la présence ne disent rien de ce qu'elle peut apprendre.",
       "difficulty": 1
     },
     {
-      "type": "multi",
-      "prompt": "Une menuiserie de Béja dresse la liste de ce qu'elle possède et de ce qui la fait avancer. Coche tout ce qui appartient à son capital humain.",
+      "prompt": "Une entreprise de Béja note l'effet de quatre décisions. Laquelle concilie le social et l'économique ?",
       "options": [
         {
           "id": "a",
-          "text": "Le tour de main de ses sculpteurs sur bois"
+          "text": "Prime de fête : salariés contents, bénéfice réduit de 4 000 D"
         },
         {
           "id": "b",
-          "text": "La scie à commande numérique"
+          "text": "Pauses supprimées : équipe épuisée, bénéfice accru de 6 000 D",
+          "misconceptionTag": "gestion.rh.personnel-vu-comme-cout"
         },
         {
           "id": "c",
-          "text": "L'envie de bien faire de son équipe"
+          "text": "Sièges réglables : dos soulagés, bénéfice accru de 2 000 D"
         },
         {
           "id": "d",
-          "text": "Le logiciel qui calcule les découpes"
-        },
-        {
-          "id": "e",
-          "text": "L'argent placé sur son compte"
-        },
-        {
-          "id": "f",
-          "text": "La qualification de son chef d'atelier"
+          "text": "Machine neuve : travail inchangé, bénéfice accru de 5 000 D"
         }
       ],
-      "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "f"
-        ]
-      },
-      "explanation": "Le capital humain est lié aux personnes : savoir-faire, motivation, qualification. La scie et le logiciel sont du capital technique ; l'argent est du capital financier.",
+      "correctOption": "c",
+      "explanation": "Concilier, c'est servir à la fois les personnes et les résultats. Les sièges font les deux. La prime ne sert que les personnes ; les deux autres décisions ne servent que le bénéfice.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Une vannerie de Nabeul emploie 8 artisans qui font ensemble 320 couffins par semaine, à parts égales. Les commandes montent à 450 couffins par semaine et les nouveaux auront le même rendement. Combien d'artisans faut-il embaucher au minimum ?",
+      "prompt": "Une vannerie de Nabeul emploie 8 artisans qui font ensemble 320 couffins par semaine, à parts égales. Les commandes montent à 360 couffins par semaine et elle n'embauche pas. De combien de couffins par semaine doit augmenter le rendement de chaque artisan ?",
       "answerKey": {
-        "value": 4,
-        "unit": "artisans"
+        "value": 5,
+        "unit": "couffins"
       },
-      "explanation": "Rendement : 320 ÷ 8 = 40 couffins. Besoin : 450 ÷ 40 = 11,25, soit 12 artisans. Il faut embaucher 12 − 8 = 4 personnes.",
+      "explanation": "Rendement actuel : 320 ÷ 8 = 40 couffins. Rendement nécessaire : 360 ÷ 8 = 45. Hausse : 45 − 40 = 5 couffins par artisan et par semaine.",
       "difficulty": 2
     }
   ]

@@ -161,3 +161,28 @@ Explication : « Une petite surface va jusqu'à 250 m². 250 − 185 = 65 m². �
 16 QCM (positions a 5, b 3, c 4, d 4), 6 `numeric`, 7 `multi`, 1 `ordering`. Prix le long du circuit : 6 questions, plus une phrase du défi Q3.
 Longueurs des options proposées et nouvelles clés chiffrées (50 ; 25 ; 65 ; 10) vérifiées par script : aucune clé proposée n'est strictement la plus longue.
 Relancer `extraire.py 21-distribution --mesure` et `content:check`. Ces textes sont de l'auditeur : les faire relire par un œil neuf.
+
+## Contre-audit
+
+2026-12-26, second auditeur, contexte vierge, chapitre relu après correction. **Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 2 MINOR facultatifs.
+
+- **Résolution à l'aveugle** : 30 clés sur 30 retrouvées, calculs refaits par script (50 % ; 65 ; 6 ; 37,5 ; 25 ; 20 ; 1 200 ; 25 % contre 20 % ; 10 D).
+- **Seconde lecture** : chaque distracteur défendu, aucun ne tient. Contrôlés de près : défi Q3 a (vendu 5 D, acheté 4 D : pas de perte), défi Q6 c (magasin, Nord, Sud :
+  trois canaux selon la règle du cours), révision Q5 (une seule option mène au circuit long), boss Q6 (un seul projet tient le délai et la zone).
+- **Sans le cours** : seul le quiz Q2 se resserre trop vite (c1).
+- **Cours et résumé** : la règle du « même canal », les rôles des intermédiaires, les seuils, les atouts et limites, le taux inversé et la vente à perte sont enseignés avant
+  d'être testés. Exemples et `verifie` recalculés. Aucune question ne rejoue un exemple ou un piège ; le boss Q1 prolonge la remontée de prix par deux étapes.
+- **Figure** rendue et regardée : juste, lisible. **Doublons** : aucun avec les chapitres voisins de ce sujet ni avec ceux de la terminale.
+- **Premier audit** : B1, B2, M1 à M11 et m1 à m9 sont traités. L'auteur s'est écarté du texte proposé en pratique Q4 c, défi Q3 d et e, défi Q6 (ordre des options) : ces versions sont
+  justes.
+- **Mesures** : 16 QCM, clé la plus longue 0/16, positions a 5, b 3, c 4, d 4 ; 6 `numeric`, 7 `multi`, 1 `ordering`. `content:check` passe ; `qa:strict` ne rend que les étiquettes
+  non fusionnées et le faux positif « 1200 » du défi Q2.
+
+### MINOR (facultatifs)
+
+**c1. `quiz` Q2 : une seule option porte « circuit direct ».** « Sans aucun commerçant » suffit donc à choisir, sans avoir trouvé l'utilisateur final. Remplacer l'option d par
+« L'acheteur du pain ; circuit direct » et retirer son étiquette (`intermediaires-mal-comptes` n'y mène plus). Clé a, énoncé et explication inchangés.
+
+**c2. `cours.md`, « Choisir un circuit » : les « modes de distribution » de la Synthèse manquent** (non testés). Ajouter au début de la définition, suivi d'une ligne vide :
+« Les **modes de distribution** sont les diverses possibilités dont dispose un producteur pour commercialiser son produit, selon le marché visé et le positionnement
+souhaité (l'image qu'il veut donner au produit face aux concurrents). »

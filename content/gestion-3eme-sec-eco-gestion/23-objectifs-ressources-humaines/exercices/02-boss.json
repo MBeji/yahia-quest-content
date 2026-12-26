@@ -7,23 +7,37 @@
   "displayOrder": 2,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Une société de services a deux équipes. L'accueil a 10 postes et 12 personnes qui conviennent à ces postes, mais à aucun poste de l'atelier. L'atelier a 9 postes et 9 personnes, dont 5 seulement conviennent. Combien de postes n'ont pas de personne qui convient ?",
-      "answerKey": {
-        "value": 4,
-        "unit": "postes"
-      },
-      "explanation": "L'accueil a assez de personnes qui conviennent : 0 poste manquant. L'atelier : 9 − 5 = 4. Le surplus de l'accueil ne sait pas tenir ces postes, même si le total des salariés (21) dépasse le total des postes (19).",
+      "prompt": "Bilan d'une année dans une usine :\n• le bénéfice augmente de 10 % ;\n• les cadences sont relevées sans discussion ;\n• six ouvriers compétents démissionnent, épuisés.\nQuelle lecture est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Finalité sociale atteinte, finalité financière négligée"
+        },
+        {
+          "id": "b",
+          "text": "Les deux finalités atteintes, car le bénéfice augmente"
+        },
+        {
+          "id": "c",
+          "text": "Aucune finalité atteinte, car des ouvriers sont partis"
+        },
+        {
+          "id": "d",
+          "text": "Finalité financière atteinte, finalité sociale négligée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le bénéfice monte : la finalité financière est servie. L'épuisement et les départs montrent que les besoins des personnes ne le sont pas. L'une peut avancer sans l'autre.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une société veut mesurer l'objectif « garder les employés compétents ». Départs de l'année :\n• une très bonne comptable part à la retraite ;\n• un excellent vendeur démissionne pour un rival ;\n• un magasinier est renvoyé pour vol ;\n• une saisonnière part à la fin prévue de son contrat ;\n• un régleur très compétent démissionne, faute de perspectives ;\n• une bonne infographiste démissionne à cause d'un conflit non réglé ;\n• un stagiaire termine son stage.\nCombien de ces départs montrent un échec de cet objectif ?",
+      "prompt": "Une société veut mesurer l'objectif « garder les employés compétents ». Mouvements de l'année :\n• Hédi, régleur sans aucune erreur, part ouvrir son affaire ;\n• Mouna, caissière aux erreurs répétées malgré l'aide reçue, démissionne ;\n• Skander, chauffeur sans accident en huit ans, part pour de meilleurs horaires ;\n• Rafik, magasinier efficace, atteint l'âge de la retraite ;\n• Ines, dessinatrice très demandée, passe dans un autre atelier de la société ;\n• Walid, soudeur dont aucune pièce n'est refusée, signe chez un rival.\nCombien de ces mouvements montrent un échec de cet objectif ?",
       "answerKey": {
         "value": 3,
-        "unit": "départs"
+        "unit": "mouvements"
       },
-      "explanation": "Il faut une personne compétente qui choisit de partir alors qu'on voulait la garder : le vendeur, le régleur et l'infographiste, soit 3 départs. La retraite, la fin de contrat, la fin de stage et le renvoi ne comptent pas.",
+      "explanation": "Hédi, Skander et Walid sont compétents et ont choisi de quitter la société : 3 échecs. Mouna ne tenait pas son poste, le départ de Rafik était prévu, Ines reste dans la société.",
       "difficulty": 3
     },
     {
@@ -44,7 +58,7 @@
         },
         {
           "id": "d",
-          "text": "Un fil de coton plus cher qu'avant, pour le même travail des mêmes personnes"
+          "text": "5 postes de guide et 5 guides qui conviennent, dont un veut d'autres horaires"
         },
         {
           "id": "e",
@@ -58,7 +72,7 @@
           "e"
         ]
       },
-      "explanation": "Il y a inadéquation quand les personnes sont mal préparées, trop nombreuses ou trop peu. Le prix du coton ne concerne ni les postes ni les personnes.",
+      "explanation": "Il y a inadéquation quand les personnes sont mal préparées, trop nombreuses ou trop peu. Les cinq guides conviennent : le souhait d'un seul ne crée pas d'inadéquation.",
       "difficulty": 3
     },
     {
@@ -81,7 +95,7 @@
         },
         {
           "id": "d",
-          "text": "Gérer les besoins en personnel et les aspirations"
+          "text": "Gérer les besoins et les aspirations"
         }
       ],
       "correctOption": "d",
@@ -89,13 +103,30 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Une conserverie supprime le poste d'un technicien et économise 2 400 D de salaire et charges par mois. Sans lui, les pannes augmentent : elle fabrique 150 boîtes de moins par mois, et chaque boîte perdue lui retire 22 D de bénéfice. Quelle perte nette par mois la décision entraîne-t-elle, en D ?",
-      "answerKey": {
-        "value": 900,
-        "unit": "D"
-      },
-      "explanation": "Bénéfice perdu : 150 × 22 = 3 300 D. Économie : 2 400 D. Perte nette : 3 300 − 2 400 = 900 D. Le personnel était une ressource, pas seulement un coût.",
+      "prompt": "Une conserverie remplace un technicien expérimenté par deux débutants, payés à eux deux le même salaire. Le directeur dit : « Même dépense, une personne de plus : nous y gagnons. » Que penser de ce raisonnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est juste, car le capital financier n'a pas diminué",
+          "misconceptionTag": "gestion.rh.personnel-vu-comme-cout"
+        },
+        {
+          "id": "b",
+          "text": "Il est faux, car le savoir-faire du technicien est parti"
+        },
+        {
+          "id": "c",
+          "text": "Il est juste, car l'effectif a gagné une personne de plus",
+          "misconceptionTag": "gestion.rh.quantite-qualite-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Il est faux, car le capital technique s'est affaibli",
+          "misconceptionTag": "gestion.rh.capitaux-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dépense est la même et l'effectif monte, mais le capital humain comprend aussi le savoir-faire. Celui du technicien est parti ; deux débutants ne l'apportent pas tout de suite.",
       "difficulty": 3
     },
     {

@@ -189,6 +189,8 @@ Meriem fabrique des bijoux en argent à Djerba. Elle hésite entre son atelier, 
 Sur quoi fonder son choix ?
 
 ::: definition
+Les **modes de distribution** sont les diverses possibilités dont dispose un producteur pour commercialiser son produit, selon le marché visé et le positionnement souhaité (l'image qu'il veut donner au produit face aux concurrents).
+
 Le choix tient compte de la **politique commerciale** et des **moyens** de l'entreprise, et de plusieurs contraintes :
 
 | Contrainte liée     | Ce qu'on regarde                                                              |

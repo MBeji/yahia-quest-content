@@ -7,27 +7,44 @@
   "displayOrder": 4,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Une usine de biscuits installe des emballeuses automatiques : il lui faudra 12 conducteurs de machine. Elle en a 5 qui conviennent. Elle a aussi 9 emballeurs à la main : 4 apprennent vite et veulent ce poste, et elle les préparera avec succès ; les 5 autres ne pourront pas le tenir. Combien de conducteurs devra-t-elle chercher à l'extérieur ?",
-      "answerKey": {
-        "value": 3,
-        "unit": "conducteurs"
-      },
-      "explanation": "Ressources internes : 5 conducteurs + 4 emballeurs préparés = 9. À trouver dehors : 12 − 9 = 3. Les 5 autres emballeurs ne comptent pas pour ces postes.",
+      "prompt": "Quatre faits relevés dans une laiterie, dans le désordre :\n• deux débutants, engagés depuis peu, se trompent souvent au réglage ;\n• les trois techniciens habiles qu'ils remplacent ont démissionné ;\n• le réglage ralentit maintenant toute la laiterie ;\n• les lettres de départ disent : « cinq ans au même geste ».\nQuel objectif, manqué le premier, explique les autres faits ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trouver en quantité, car trois postes se sont vidés",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Faire progresser, car les trois n'avançaient plus"
+        },
+        {
+          "id": "c",
+          "text": "Trouver en qualité, car les débutants se trompent",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Garder, car les trois techniciens ont démissionné",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Tout part des cinq ans au même geste : sans progression, les techniciens partent. Des débutants les remplacent, se trompent, et le réglage devient le goulot d'étranglement. Le départ est une conséquence, pas l'origine.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une société a 25 postes de technicien, tous occupés. Deux titulaires ne conviennent pas encore. Quatre autres, compétents, veulent partir : la nouvelle politique en retient trois, le quatrième s'en va et n'est pas remplacé. L'un des deux premiers apprend ce qui lui manque. Après ces changements, combien de postes n'ont pas de titulaire qui convient ?",
+      "prompt": "Une société a 25 postes de technicien, tous occupés. Deux titulaires ne conviennent pas encore. Quatre autres, compétents, pensaient partir : trois restent, un s'en va et n'est pas remplacé. L'un des deux premiers apprend ce qui lui manque. Après ces changements, combien de postes n'ont pas de titulaire qui convient ?",
       "answerKey": {
         "value": 2,
         "unit": "postes"
       },
-      "explanation": "Il reste 1 titulaire qui ne convient pas (2 − 1) et 1 poste vide (le départ non remplacé). Total : 2 postes. Les trois personnes retenues gardent leur poste.",
+      "explanation": "Il reste 1 titulaire qui ne convient pas (2 − 1) et 1 poste vide (le départ non remplacé). Total : 2 postes. Les trois personnes restées gardent leur poste.",
       "difficulty": 3
     },
     {
-      "prompt": "Une entreprise perd chaque année 10 personnes, dont 4 très compétentes. Elle teste deux plans :\n• plan X : 4 départs par an, dont les mêmes 4 très compétentes ;\n• plan Y : 8 départs par an, dont 1 très compétente.\nQuel plan sert le mieux l'objectif de garder le personnel compétent ?",
+      "prompt": "Une entreprise perd chaque année 10 personnes, dont 4 très compétentes. Elle teste deux plans :\n• plan X : 4 départs par an, dont les mêmes 4 très compétentes ;\n• plan Y : 8 départs par an, dont 1 très compétente.\nQuel plan sert le mieux le deuxième objectif de la fonction Ressources Humaines ?",
       "options": [
         {
           "id": "a",
@@ -48,75 +65,70 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'objectif vise d'abord les personnes compétentes. Avec X, aucune des 4 n'est retenue ; avec Y, 3 le sont, même si le total des départs baisse moins.",
+      "explanation": "Le deuxième objectif est de garder les meilleurs éléments. Avec X, aucune des 4 n'est retenue ; avec Y, 3 le sont, même si le total des départs baisse moins.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Portrait d'une société : les dossiers sont à jour et la loi respectée ; chaque poste est occupé par une personne qui convient ; personne ne demande aux salariés leurs souhaits ; les plus doués n'apprennent rien de nouveau et commencent à chercher ailleurs. Coche les constats exacts.",
+      "prompt": "Portrait d'une société de 30 postes :\n• 30 titulaires, dont un que les clients refusent pour ses erreurs ;\n• les déclarations sociales partent toujours à temps ;\n• deux jeunes très doués font la même tâche depuis quatre ans ;\n• aucun départ depuis deux ans.\nCoche les constats exacts.",
       "options": [
         {
           "id": "a",
-          "text": "L'administration du personnel est assurée"
+          "text": "Les effectifs suffisent en quantité, mais pas tout à fait en qualité"
         },
         {
           "id": "b",
-          "text": "Les effectifs conviennent aujourd'hui en quantité et en qualité"
+          "text": "Il manque une personne en quantité, car un titulaire ne convient pas"
         },
         {
           "id": "c",
-          "text": "La mission de gérer répond aux aspirations du personnel"
+          "text": "La mission d'administrer est assurée pour les déclarations"
         },
         {
           "id": "d",
-          "text": "L'objectif de faire progresser n'est pas atteint"
+          "text": "L'objectif de faire progresser est atteint, puisque personne ne part"
         },
         {
           "id": "e",
-          "text": "L'objectif de garder les meilleurs est menacé"
-        },
-        {
-          "id": "f",
-          "text": "La finalité sociale est pleinement atteinte"
+          "text": "L'absence de départs ne prouve pas que tous les objectifs sont atteints"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
-          "d",
+          "c",
           "e"
         ]
       },
-      "explanation": "Dossiers et loi : administration. Postes bien tenus : quantité et qualité. Les souhaits ignorés excluent de répondre aux aspirations et de dire la finalité sociale pleinement atteinte ; les talents stagnent et risquent de partir.",
+      "explanation": "30 titulaires pour 30 postes : la quantité y est, la qualité manque sur un poste. Les déclarations relèvent d'administrer. Les deux jeunes n'avancent pas : garder ne suffit pas à faire progresser.",
       "difficulty": 3
     },
     {
-      "prompt": "Un café de plage a besoin de 12 serveurs de septembre à juin et de 18 en juillet et août. Il a 12 serveurs permanents, et une personne embauchée en permanence reste toute l'année. Quelle décision ajuste le mieux les ressources aux emplois ?",
+      "prompt": "Une imprimerie a deux besoins. Chaque décembre, il lui faut 5 personnes de plus pour les calendriers. Et une presse numérique remplace pour toujours l'ancienne : il faudra 2 conducteurs. Les 2 conducteurs actuels peuvent apprendre à la conduire. Quel plan ajuste le mieux les ressources aux emplois ?",
       "options": [
         {
           "id": "a",
-          "text": "Engager 6 permanents de plus, pour être prêt en été"
+          "text": "Engager 7 permanents, capables de faire les deux travaux"
         },
         {
           "id": "b",
-          "text": "Engager 6 saisonniers pour les mois de juillet et août"
+          "text": "Engager 7 saisonniers, qui reviendront chaque décembre"
         },
         {
           "id": "c",
-          "text": "Engager 3 permanents, à mi-chemin entre les deux besoins"
+          "text": "Préparer les 2 conducteurs et 5 renforts pour décembre"
         },
         {
           "id": "d",
-          "text": "Garder 12 serveurs et refuser les clients en plus l'été"
+          "text": "Engager 2 conducteurs et garder 5 renforts toute l'année"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les saisonniers couvrent les 18 postes l'été sans surplus le reste de l'année. 6 permanents seraient en trop dix mois ; 3 permanents laisseraient un surplus puis un manque.",
+      "correctOption": "c",
+      "explanation": "Décembre est une fluctuation : des renforts passagers suffisent. La presse est une mutation technologique : on fait progresser les 2 conducteurs. Les autres plans laissent un surplus ou un poste mal tenu.",
       "difficulty": 3
     },
     {
-      "prompt": "Le patron d'une agence de voyages de Hammamet raisonne en quatre phrases :\n① « Nous créons cinq postes : il faut trouver du monde en quantité. »\n② « Ces postes demandent l'italien : il faudra vérifier que chacun le parle. »\n③ « Notre meilleure conseillère veut partir : en embaucher une autre, c'est l'avoir gardée. »\n④ « Un guide très doué pourra diriger une équipe après une préparation. »\nQuelle phrase est fausse ?",
+      "prompt": "Le patron d'une agence de voyages de Hammamet raisonne en quatre phrases :\n① « Nos cinq nouveaux postes sont pourvus : la quantité est atteinte. »\n② « L'un des cinq ne parle pas l'italien, que son poste exige : la qualité ne l'est pas. »\n③ « Notre conseillère est partie chez un rival, une autre aussi bonne la remplace : l'objectif de garder est atteint. »\n④ « Un guide arrivé il y a un an apprend tout très vite : son potentiel est fort. »\nQuelle phrase est fausse ?",
       "options": [
         {
           "id": "a",
@@ -136,7 +148,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Embaucher une autre personne répond à l'objectif de trouver. Garder veut dire que la conseillère compétente reste dans l'agence.",
+      "explanation": "La remplaçante répond à l'objectif de trouver. Garder veut dire que la conseillère compétente serait restée dans l'agence.",
       "difficulty": 3
     }
   ]

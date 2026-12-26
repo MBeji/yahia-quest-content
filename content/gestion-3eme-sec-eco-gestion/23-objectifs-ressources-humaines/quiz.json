@@ -2,38 +2,30 @@
   "title": "Test de compréhension ⭐ : Les objectifs des ressources humaines",
   "questions": [
     {
-      "type": "multi",
-      "prompt": "La responsable du personnel d'une société de transport de Gabès note ses tâches. Coche celles qui relevaient déjà de l'ancien chef du personnel.",
+      "prompt": "Une société de transport de Gabès dit être passée de la fonction « personnel » à la fonction « Ressources Humaines ». Quel changement le montre le mieux ?",
       "options": [
         {
           "id": "a",
-          "text": "Tenir à jour le registre des congés des chauffeurs"
+          "text": "Les demandes de congé passent désormais par un logiciel",
+          "misconceptionTag": "gestion.rh.fonction-reduite-a-l-administratif"
         },
         {
           "id": "b",
-          "text": "Préparer un chauffeur à devenir chef de parc"
+          "text": "Le règlement est désormais affiché dans tous les bus",
+          "misconceptionTag": "gestion.rh.fonction-reduite-a-l-administratif"
         },
         {
           "id": "c",
-          "text": "Sanctionner un refus de porter la tenue obligatoire"
+          "text": "Chacun parle une fois par an du poste qu'il vise"
         },
         {
           "id": "d",
-          "text": "Réfléchir aux savoir-faire qu'il faudra dans quatre ans"
-        },
-        {
-          "id": "e",
-          "text": "Vérifier que les temps de repos respectent la loi"
+          "text": "Un juriste relit désormais tous les contrats signés",
+          "misconceptionTag": "gestion.rh.fonction-reduite-a-l-administratif"
         }
       ],
-      "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
-      },
-      "explanation": "L'ancien chef du personnel avait des tâches administratives (registre), disciplinaires (sanction) et juridiques (loi). Préparer l'évolution d'un salarié et les savoir-faire futurs, c'est la nouveauté des ressources humaines.",
+      "correctOption": "c",
+      "explanation": "Congés, règlement et contrats étaient déjà les tâches du chef du personnel : on les fait seulement autrement. Penser à la carrière de chacun est la nouveauté.",
       "difficulty": 1
     },
     {
@@ -63,64 +55,65 @@
       "difficulty": 2
     },
     {
-      "prompt": "La direction d'une clinique de Sousse calcule qu'il lui manquera des infirmiers de nuit l'an prochain. Elle prépare la façon de combler ce besoin. Quelle mission des ressources humaines remplit-elle ?",
+      "prompt": "La directrice d'une clinique de Sousse apprend que quatre infirmiers de nuit partiront l'an prochain. Elle cherche dès maintenant les personnes qui occuperont ces postes. Quelle mission des ressources humaines remplit-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "Administrer le personnel selon les règles sociales",
+          "text": "Administrer, car il s'agit de respecter les horaires légaux",
           "misconceptionTag": "gestion.rh.missions-confondues"
         },
         {
           "id": "b",
-          "text": "Communiquer, c'est-à-dire faire circuler l'information",
+          "text": "Communiquer, car il s'agit de prévenir les équipes de nuit",
           "misconceptionTag": "gestion.rh.missions-confondues"
         },
         {
           "id": "c",
-          "text": "Gérer, c'est-à-dire répondre aux besoins en personnel"
+          "text": "Gérer, car il s'agit d'ajuster les personnes aux postes"
         },
         {
           "id": "d",
-          "text": "Aucune, car prévoir ce besoin revient à la production"
+          "text": "Aucune, car organiser ces nuits revient à la production"
         }
       ],
       "correctOption": "c",
-      "explanation": "Gérer couvre les besoins en personnel de l'entreprise et les aspirations du personnel. Ici, il s'agit d'un besoin : aucune règle à appliquer ni information à faire circuler.",
+      "explanation": "Gérer, c'est satisfaire les besoins en personnel et les aspirations. Ici, aucune règle n'est appliquée et aucune information n'est diffusée : on prépare les personnes dont les postes auront besoin.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un hôtel de Djerba a 14 postes de serveur. Il emploie 12 serveurs. Parmi eux, 3 ne parlent aucune langue étrangère, alors que leur poste l'exige. Combien de postes n'ont pas de titulaire qui convient, qu'ils soient vides ou mal tenus ?",
+      "prompt": "Un hôtel de Djerba compte 14 postes de serveur. Son bilan dit : « En quantité, il nous manque 2 personnes. En qualité, 3 serveurs en place ne conviennent pas à leur poste. » Combien de postes sont aujourd'hui tenus par une personne qui convient ?",
       "answerKey": {
-        "value": 5,
+        "value": 9,
         "unit": "postes"
       },
-      "explanation": "Postes vides : 14 − 12 = 2 (quantité). Postes mal tenus : 3 (qualité). Total : 2 + 3 = 5 postes.",
+      "explanation": "Il manque 2 personnes : 14 − 2 = 12 serveurs sont en place. Parmi eux, 3 ne conviennent pas : 12 − 3 = 9 postes sont bien tenus.",
       "difficulty": 2
     },
     {
-      "prompt": "Quatre ateliers de 40 personnes comptent leurs départs de l'année. Lequel montre le plus clairement que l'objectif « garder les employés compétents » n'est pas atteint ?",
+      "prompt": "Un directeur affirme : « Aucune démission cette année, donc l'objectif de garder est atteint. » Quel fait montre qu'il se trompe ?",
       "options": [
         {
           "id": "a",
-          "text": "Le premier : 9 saisonniers sont partis à la fin prévue de leur contrat"
+          "text": "En juin, la meilleure vendeuse a pris sa retraite à l'âge prévu"
         },
         {
           "id": "b",
-          "text": "Le deuxième : 7 salariés sont partis à la retraite à l'âge prévu"
+          "text": "Depuis mars, un poste créé pour la nouvelle ligne reste vide",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
         },
         {
           "id": "c",
-          "text": "Le troisième : 6 postes nouveaux attendent encore une première personne",
+          "text": "Au bout d'un mois, un apprenti ne sait pas tenir son poste",
           "misconceptionTag": "gestion.rh.objectifs-confondus"
         },
         {
           "id": "d",
-          "text": "Le quatrième : 4 très bons soudeurs ont démissionné pour un concurrent"
+          "text": "En fin de contrat, le meilleur technicien a refusé de rester"
         }
       ],
       "correctOption": "d",
-      "explanation": "Cet objectif vise les personnes compétentes qui choisissent de partir. Les fins de contrat et les retraites étaient prévues ; des postes neufs vides concernent l'objectif « trouver ».",
+      "explanation": "Le technicien était compétent et a choisi de partir : il n'a pas été gardé, même sans démission. La retraite était prévue ; le poste vide et l'apprenti concernent l'objectif de trouver.",
       "difficulty": 2
     },
     {
@@ -129,7 +122,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Des heures en plus la semaine qui précède l'Aïd"
+          "text": "Des heures en plus sur la machine numérique avant l'Aïd"
         },
         {
           "id": "b",
@@ -137,7 +130,7 @@
         },
         {
           "id": "c",
-          "text": "Des saisonniers embauchés pour la récolte d'été"
+          "text": "Des saisonniers sachant déjà conduire le robot, pour la récolte"
         },
         {
           "id": "d",
@@ -145,7 +138,7 @@
         },
         {
           "id": "e",
-          "text": "Des magasiniers prêtés à la caisse les jours d'affluence"
+          "text": "Des informaticiens prêtés à la caisse les jours d'affluence"
         }
       ],
       "answerKey": {
@@ -154,7 +147,7 @@
           "d"
         ]
       },
-      "explanation": "Le robot et le logiciel changent la technique : ce sont des mutations, à moyen terme. L'Aïd, la récolte et l'affluence sont des hausses passagères de l'activité.",
+      "explanation": "Dans les deux cas retenus, la technique change et le métier aussi, à moyen terme. L'Aïd, la récolte et l'affluence sont des hausses passagères : la machine ou le robot ne change pas.",
       "difficulty": 2
     }
   ]
