@@ -7,28 +7,27 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Soit f(x) = x|x − 3|. Quel est le couple (f'_g(3) ; f'_d(3)) ?",
+      "prompt": "La fonction f est définie sur IR par :\nf(x) = 2 − x si x ≤ 1\nf(x) = 1/x si x > 1\nQuel est son domaine de dérivabilité ?",
       "options": [
         {
           "id": "a",
-          "text": "(3 ; 3)",
-          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
+          "text": "IR − {1}"
         },
         {
           "id": "b",
-          "text": "(3 ; −3)"
+          "text": "IR − {0}"
         },
         {
           "id": "c",
-          "text": "(−3 ; 3)"
+          "text": "IR"
         },
         {
           "id": "d",
-          "text": "(−3 ; −3)"
+          "text": "]−∞ ; 1]"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(3) = 0, donc le quotient vaut x|x − 3|/(x − 3). Pour x < 3 il vaut −x, de limite −3 ; pour x > 3 il vaut x, de limite 3. Remplacer |x − 3| par x − 3 des deux côtés donne à tort (3 ; 3).",
+      "explanation": "En 1, f(1) = 1. À gauche, (2 − x − 1)/(x − 1) = −1 ; à droite, (1/x − 1)/(x − 1) = −1/x, de limite −1. Les deux nombres dérivés sont égaux : f'(1) = −1. Changer de formule en 1 n'empêche donc pas f d'y être dérivable. En 0, on utilise 2 − x et non 1/x : f y est dérivable. Le domaine est IR.",
       "difficulty": 2
     },
     {
@@ -44,7 +43,8 @@
         },
         {
           "id": "c",
-          "text": "y = 3x − 6, avec x ≤ 2"
+          "text": "y = 3x − 6, avec x ≤ 2",
+          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
         },
         {
           "id": "d",
@@ -57,7 +57,7 @@
     },
     {
       "type": "matching",
-      "prompt": "Au point d'abscisse x₀, le quotient (f(x) − f(x₀))/(x − x₀) a une limite infinie d'un côté. Associe chaque cas à sa demi-tangente.",
+      "prompt": "f est continue en x₀. Au point d'abscisse x₀, le quotient (f(x) − f(x₀))/(x − x₀) a une limite infinie d'un côté. Associe chaque cas à sa demi-tangente.",
       "options": [
         {
           "id": "l1",
@@ -117,11 +117,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "On pose f(3) = m et, pour x ≠ 3, f(x) = (x² + x − 12)/(x − 3). Pour quelle valeur de m la fonction f est-elle dérivable en 3 ?",
+      "prompt": "Dans un logiciel de géométrie, on trace la courbe (C) de f(x) = x² − 5x + 2, le point A(4 ; −2) de (C) et un point M mobile sur (C). Le logiciel affiche la pente de la droite (AM). Quelle est l'abscisse de M quand il affiche 3,5 ?",
       "answerKey": {
-        "value": 7
+        "value": 4.5
       },
-      "explanation": "x² + x − 12 = (x − 3)(x + 4), donc f(x) = x + 4 pour x ≠ 3. Pour être dérivable en 3, f doit y être continue : m = 7. Alors f(x) = x + 4 partout et f'(3) = 1.",
+      "explanation": "Pour x ≠ 4, la pente de (AM) est (f(x) − f(4))/(x − 4) = (x² − 5x + 4)/(x − 4) = x − 1. Elle vaut 3,5 pour x = 4,5. Quand M se rapproche de A, x tend vers 4 et la pente tend vers f'(4) = 3, la pente de la tangente en A.",
       "difficulty": 2
     },
     {
@@ -158,28 +158,12 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = −2x² + 12x − 5. En quel point sa courbe a-t-elle une tangente horizontale ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(3 ; 0)",
-          "misconceptionTag": "math.deriv.valeur-et-nombre-derive-confondus"
-        },
-        {
-          "id": "b",
-          "text": "(3 ; 13)"
-        },
-        {
-          "id": "c",
-          "text": "(−3 ; −59)"
-        },
-        {
-          "id": "d",
-          "text": "(6 ; −5)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "f'(x₀) = −4x₀ + 12 s'annule pour x₀ = 3, et f(3) = −18 + 36 − 5 = 13. (3 ; 0) donne la valeur de la dérivée pour ordonnée ; −3 se trompe de signe ; 6 oublie le facteur 2 de 2ax₀.",
+      "type": "numeric",
+      "prompt": "Soit a un réel et f(x) = 1/(x − a). On admet que, pour tout x₀ ≠ a, f'(x₀) = −1/(x₀ − a)². Les tangentes à la courbe de f aux points d'abscisses 0 et 6 sont parallèles. Que vaut a ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Deux tangentes parallèles ont la même pente : f'(0) = f'(6), donc a² = (6 − a)². On développe : a² = 36 − 12a + a², d'où 12a = 36 et a = 3.",
       "difficulty": 2
     }
   ]
