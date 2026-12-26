@@ -83,4 +83,8 @@ Périmètre : commit 5530d7830, endroits modifiés seulement. Les 11 questions d
   - explication : `p₁ = 20 000 + d ; p₂ = 0,8p₁ + d = 16 000 + 1,8d ; p₃ = 0,8p₂ + d = 12 800 + 2,44d. L'égalité 12 800 + 2,44d = 20 120 donne d = 7320/2,44 = 3000. On écrit 3000 dans la case.`
 - **MINOR**, `cours.md`, ajout de M3. ancien : `la différence vaut pour n ≥ 2 et u₁ = S₁.` → nouveau : `cette relation est vraie pour n ≥ 2, et u₁ = S₁.`
 
-Gates relancés : `content:check`, `figures:check` et `content:tranche` verts (clé la plus longue 0/22) ; `qa:strict` : voir la ligne suivante.
+Gates relancés : `content:check`, `figures:check` et `content:tranche` verts (clé la plus longue 0/22) ; `qa:strict` **non passé** : il s'arrête sur `content/misconceptions.json`, qui porte des marqueurs de conflit de fusion non résolus (lignes 25379, 25642 et 25857, constatés à 12:37 UTC). Ce fichier est hors du chapitre et n'a pas été touché ; à relancer une fois la fusion terminée.
+
+**Verdict : non publiable en l'état ; publiable dès que `04-defi` n° 6 est remplacé par le texte ci-dessus et que `qa:strict` est vert.** Réponse 3000 calculée par script (25 000 → 23 000 → 21 400 → 20 120). Reste : 0 BLOCKER, 1 MAJOR, 1 MINOR.
+
+**Suite donnée (orchestrateur, 2026-12-26)** : les deux textes ci-dessus sont appliqués tels quels ; calcul refait (25 000 → 23 000 → 21 400 → 20 120). `qa:strict` relancé sur l'arbre de livraison, voir la PR.

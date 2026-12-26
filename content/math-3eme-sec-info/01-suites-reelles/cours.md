@@ -139,7 +139,7 @@ Cas limite : pour n = p la somme se réduit à uₚ, et la formule donne bien 1 
 
 Retrouver un terme à partir des sommes : si Sₙ = u₀ + u₁ + … + uₙ, alors pour n ≥ 1, uₙ = Sₙ − Sₙ₋₁, car seul uₙ distingue les deux sommes. Le premier terme se lit à part : u₀ = S₀.
 
-Si la suite commence à u₁ et Sₙ = u₁ + … + uₙ, la différence vaut pour n ≥ 2 et u₁ = S₁.
+Si la suite commence à u₁ et Sₙ = u₁ + … + uₙ, cette relation est vraie pour n ≥ 2, et u₁ = S₁.
 :::
 
 ::: verifie À toi : de l'indice 5 à l'indice 14
