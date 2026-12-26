@@ -140,3 +140,5 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 40. Un chiffre du manuel se recoupe avec les autres leçons de la fiche (même grandeur, autre page) avant d'être enseigné : s'il est contredit, il ne devient ni affirmation ni question.
 41. Une date universellement établie (sciences, traités) que le manuel imprime autrement se donne juste, avec une phrase qui prévient l'élève ; la date d'un article cité n'est pas celle de l'événement.
 42. Toute notion ou personnalité listée dans les rubriques de fin de leçon du manuel est définie dans le cours.
+
+43. Séparateur décimal : le point (48.3), partout ; jamais la virgule.
