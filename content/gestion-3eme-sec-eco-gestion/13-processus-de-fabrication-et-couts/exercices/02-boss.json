@@ -1,0 +1,87 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le directeur de production",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier compare deux processus. A : 2 500 D de coûts fixes et 14 D de coût variable par pièce. Pour B, on connaît deux budgets : 13 000 D pour 500 pièces et 16 600 D pour 900 pièces, avec les mêmes coûts fixes et le même coût par pièce. À quelle quantité A et B coûtent-ils autant ?",
+      "answerKey": {
+        "value": 1200,
+        "unit": "pièces"
+      },
+      "explanation": "B : 3 600 D de plus pour 400 pièces, soit 9 D par pièce ; coûts fixes 13 000 − 4 500 = 8 500 D. Égalité : (8 500 − 2 500) ÷ (14 − 9) = 1 200 pièces.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine prévoit 2 000 lustres. En ateliers, elle aurait 6 000 D de coûts fixes et 18 D de coût variable par lustre. Une chaîne ramènerait le coût variable à 11 D. Quel montant de coûts fixes de la chaîne, en D, rendrait les deux processus aussi chers pour ces 2 000 lustres ?",
+      "answerKey": {
+        "value": 20000,
+        "unit": "D"
+      },
+      "explanation": "Ateliers : 6 000 + 18 × 2 000 = 42 000 D. Chaîne : coûts fixes + 22 000. Égalité : 42 000 − 22 000 = 20 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois processus pour des cadres. À l'unité : 1 500 D de coûts fixes, 30 D par cadre. Discontinu : 6 000 D et 18 D. Continu : 21 000 D et 10 D. La commande sera de 2 500 cadres. L'atelier est en discontinu et changer de processus coûterait en plus 1 200 D de formation, une seule fois. Combien gagne-t-il au mieux, en D, en changeant pour cette commande ?",
+      "answerKey": {
+        "value": 3800,
+        "unit": "D"
+      },
+      "explanation": "Pour 2 500 : à l'unité 76 500 D, discontinu 51 000 D, continu 46 000 D. Gain avec le continu : 51 000 − 46 000 − 1 200 = 3 800 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un fabricant de chaussures étudie : à l'unité, 2 000 D fixes et 12 D la paire ; discontinu, 5 000 D fixes et 10 D la paire ; continu, 6 000 D fixes et 6 D la paire. La quantité à produire est encore inconnue. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le discontinu est le moins cher entre 250 et 1 500 paires",
+          "misconceptionTag": "gestion.production.choix-sur-une-composante"
+        },
+        {
+          "id": "b",
+          "text": "L'unité reste la moins chère jusqu'à 1 500 paires produites",
+          "misconceptionTag": "gestion.production.choix-sur-une-composante"
+        },
+        {
+          "id": "c",
+          "text": "Le continu est le moins cher, quelle que soit la quantité",
+          "misconceptionTag": "gestion.production.choix-sur-une-composante"
+        },
+        {
+          "id": "d",
+          "text": "Le discontinu n'est le moins cher pour aucune quantité"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Discontinu et continu s'égalisent à 250 paires, mais l'unité y est alors moins chère. Unité et continu s'égalisent à environ 667 paires : en dessous l'unité gagne, au-dessus le continu.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise passe d'ateliers à trois lignes sans interruption, une par produit. Ligne 1 : découpe, perçage, peinture. Ligne 2 : découpe, cintrage, peinture. Ligne 3 : découpe, perçage, cintrage. Chaque ligne a sa propre machine pour chacune de ses étapes. Prix : découpe 8 000 D, perçage 3 000 D, cintrage 5 000 D, peinture 6 000 D. Ses ateliers possèdent déjà une machine de chaque sorte. Quel achat de machines faut-il, en D ?",
+      "answerKey": {
+        "value": 30000,
+        "unit": "D"
+      },
+      "explanation": "Les lignes demandent 3 découpes, 2 perçages, 2 cintrages et 2 peintures : 52 000 D. Les machines existantes valent 22 000 D à ces prix. Achat : 30 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fabricant de casques a 9 000 D de coûts fixes et 10 D de coût variable par casque. Un distributeur accepte d'en acheter seulement si le coût unitaire de production ne dépasse pas 25 D. Quelle quantité minimale de casques faut-il produire ?",
+      "answerKey": {
+        "value": 600,
+        "unit": "casques"
+      },
+      "explanation": "Chaque casque peut porter au plus 25 − 10 = 15 D de coûts fixes : 9 000 ÷ 15 = 600 casques.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "title": "🛠️ Pratique ⭐ : Reconnaître et calculer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une menuiserie travaille en ateliers. Parcours des portes : sciage, rabotage, perçage, vernissage. Parcours des tables : sciage, perçage, tournage, vernissage. Parcours des étagères : sciage, rabotage, vernissage. Combien d'ateliers reçoivent les trois produits ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "ateliers"
+      },
+      "explanation": "Seuls le sciage et le vernissage figurent dans les trois parcours : 2 ateliers.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une cimenterie, broyage, cuisson et refroidissement s'enchaînent sur une seule ligne, sans stock entre les postes. Le four tombe en panne pour deux jours. Quel effet est le plus probable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le ciment prend un autre four dans un atelier voisin",
+          "misconceptionTag": "gestion.production.processus-discontinu-continu-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Les postes suivant le four gardent leur rythme normal"
+        },
+        {
+          "id": "c",
+          "text": "La ligne entière se bloque, avant et après le four"
+        },
+        {
+          "id": "d",
+          "text": "Seul le four s'arrête et le reste de la ligne continue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sans interruption ni stock entre les postes, l'arrêt d'un poste bloque les précédents et prive les suivants de matière.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La poterie Zaïdi prévoit 200 jarres en mars. Par jarre : argile 1,200 D, émail 0,300 D, emballage 0,500 D. Pour le mois : loyer 750 D, publicité 100 D. Quel est le coût total de ces 200 jarres, en D ?",
+      "answerKey": {
+        "value": 1250,
+        "unit": "D"
+      },
+      "explanation": "Coût variable unitaire : 1,200 + 0,300 + 0,500 = 2 D. Coûts fixes : 750 + 100 = 850 D. Total : 850 + 2 × 200 = 1 250 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Trois producteurs sont décrits. Associe chacun au processus de fabrication qu'il suit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Un ébéniste réalise seul un coffre sculpté, de la planche au dernier clou, d'après les souhaits d'une famille"
+        },
+        {
+          "id": "l2",
+          "text": "Des raisins passent de pressoir en cuve puis en bouteille par une suite d'équipements reliés, sans pause"
+        },
+        {
+          "id": "l3",
+          "text": "Des sacs découpés attendent en bacs devant la salle de couture, qui traite aussi des tabliers"
+        },
+        {
+          "id": "r1",
+          "text": "Fabrication discontinue"
+        },
+        {
+          "id": "r2",
+          "text": "Fabrication à l'unité"
+        },
+        {
+          "id": "r3",
+          "text": "Fabrication continue"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Toutes les tâches autour d'un seul coffre : à l'unité. Équipements à la suite sans pause : continu. Atelier partagé et attente : discontinu.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La chemiserie Kammoun veut savoir quelles dépenses du mois resteront au même total, qu'elle couse 100 ou 400 chemises. Coche-les toutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les boutons posés sur chaque chemise"
+        },
+        {
+          "id": "b",
+          "text": "La location mensuelle de la machine à broder"
+        },
+        {
+          "id": "c",
+          "text": "Le fil qui sert à coudre les chemises"
+        },
+        {
+          "id": "d",
+          "text": "La publicité passée à la radio pour le mois"
+        },
+        {
+          "id": "e",
+          "text": "L'abonnement fixe au service de gardiennage"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La location, la publicité et le gardiennage ne dépendent pas du nombre de chemises. Les boutons et le fil augmentent avec lui.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "La confiturerie Dorra fabrique des pots de confiture de figues. Remets ces actions dans un ordre qui permet la fabrication.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coller l'étiquette sur le pot refroidi"
+        },
+        {
+          "id": "b",
+          "text": "Laver et couper les figues"
+        },
+        {
+          "id": "c",
+          "text": "Ranger les pots étiquetés dans les cartons"
+        },
+        {
+          "id": "d",
+          "text": "Cuire les figues avec le sucre"
+        },
+        {
+          "id": "e",
+          "text": "Verser la confiture chaude dans les pots"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On prépare le fruit, on cuit, on met en pots, on étiquette le pot refroidi, puis on emballe.",
+      "difficulty": 1
+    }
+  ]
+}
