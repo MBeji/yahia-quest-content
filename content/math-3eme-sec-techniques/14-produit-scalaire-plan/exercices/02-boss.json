@@ -1,0 +1,149 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître des efforts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux câbles tirent un anneau avec des forces de 8 N et de 3 N, faisant entre elles un angle de 2π/3. Quelle est l'intensité de la force résultante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 N"
+        },
+        {
+          "id": "b",
+          "text": "√97 N",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "√73 N",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "d",
+          "text": "11 N",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "‖F₁⃗ + F₂⃗‖² = 64 + 9 + 2 × 8 × 3 × (−1/2) = 49 : la résultante vaut 7 N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un triangle ABC, AB = 5, AC = 9 et I est le milieu de [BC]. Que vaut AI⃗.BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−28",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "2",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AI⃗ = (AB⃗ + AC⃗)/2 et BC⃗ = AC⃗ − AB⃗ : AI⃗.BC⃗ = (AC² − AB²)/2 = (81 − 25)/2 = 28.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a ‖u⃗‖ = 3 et ‖v⃗‖ = 2, et les vecteurs u⃗ + 2v⃗ et u⃗ − v⃗ sont orthogonaux. Que vaut u⃗.v⃗ ? Saisir un nombre.",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "(u⃗ + 2v⃗).(u⃗ − v⃗) = 0 s'écrit u⃗² + u⃗.v⃗ − 2v⃗² = 0, soit 9 + u⃗.v⃗ − 8 = 0. Donc u⃗.v⃗ = −1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(1 ; −2) et B(3 ; 4). Quelle est une équation de l'ensemble des points M tels que MA² − MB² = 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 3y − 5 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x + 3y − 6 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x + 3y + 6 = 0"
+        },
+        {
+          "id": "d",
+          "text": "3x − y − 5 = 0",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MA² − MB² = (x − 1)² + (y + 2)² − (x − 3)² − (y − 4)² = 4x + 12y − 20. L'égalité à 4 donne x + 3y − 6 = 0. La droite x + 3y − 5 = 0 correspond à MA = MB.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(−1 ; 0), B(5 ; 0) et C(1 ; 4). Quel est l'orthocentre du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5/3 ; 4/3)",
+          "misconceptionTag": "math.geo.droites-remarquables-confondues"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 1)",
+          "misconceptionTag": "math.geo.droites-remarquables-confondues"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La hauteur issue de C est x = 1. Celle issue de A vérifie AM⃗.BC⃗ = 0, soit −4(x + 1) + 4y = 0, donc y = x + 1. Elles se coupent en (1 ; 2). Le point (5/3 ; 4/3) est le centre de gravité, et (2 ; 1) le centre du cercle circonscrit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, pour quels réels m les droites mx + 2y − 1 = 0 et (m − 1)x − 3y + 4 = 0 sont-elles perpendiculaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 2 ou m = −3",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "b",
+          "text": "m = 3 seulement"
+        },
+        {
+          "id": "c",
+          "text": "m = −2 ou m = 3"
+        },
+        {
+          "id": "d",
+          "text": "m = 2/5 seulement",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les vecteurs normaux (m ; 2) et (m − 1 ; −3) sont orthogonaux quand m(m − 1) − 6 = 0, soit m = −2 ou m = 3. La valeur 2/5 rend les droites parallèles.",
+      "difficulty": 3
+    }
+  ]
+}

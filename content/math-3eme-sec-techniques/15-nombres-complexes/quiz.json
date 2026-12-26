@@ -1,0 +1,167 @@
+{
+  "title": "Compréhension ⭐ : Les bases des nombres complexes",
+  "questions": [
+    {
+      "prompt": "Quel couple (Re(z) ; Im(z)) correspond à z = 5i − 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 ; −8)",
+          "misconceptionTag": "math.cplx.parties-echangees"
+        },
+        {
+          "id": "b",
+          "text": "(−8 ; 5)"
+        },
+        {
+          "id": "c",
+          "text": "(−8 ; 5i)",
+          "misconceptionTag": "math.cplx.partie-imaginaire-avec-i"
+        },
+        {
+          "id": "d",
+          "text": "(5i ; −8)",
+          "misconceptionTag": "math.cplx.parties-echangees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z = −8 + 5i : la partie réelle est −8 et la partie imaginaire est le réel 5, sans le i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le point image d'un nombre z a une abscisse et une ordonnée strictement négatives. Dans quel intervalle se trouve son argument pris dans ]−π ; π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]π/2 ; π[",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        },
+        {
+          "id": "b",
+          "text": "]−π/2 ; 0[",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        },
+        {
+          "id": "c",
+          "text": "]−π ; −π/2["
+        },
+        {
+          "id": "d",
+          "text": "]0 ; π/2[",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M est dans le troisième quart, atteint depuis i⃗ en tournant dans le sens indirect de plus d'un quart de tour : ]−π ; −π/2[.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le conjugué de i(4 − 3i) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 + 4i",
+          "misconceptionTag": "math.cplx.conjugue-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−3 + 4i",
+          "misconceptionTag": "math.cplx.conjugue-mauvaise-partie"
+        },
+        {
+          "id": "c",
+          "text": "−3 − 4i",
+          "misconceptionTag": "math.cplx.i-carre-signe"
+        },
+        {
+          "id": "d",
+          "text": "3 − 4i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "i(4 − 3i) = 4i − 3i² = 3 + 4i. Le conjugué change le signe de la seule partie imaginaire : 3 − 4i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le vecteur AB⃗ a pour affixe −3 + 5i et le point B a pour affixe 1 + 2i. Quelle est l'affixe de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 − 3i"
+        },
+        {
+          "id": "b",
+          "text": "−4 + 3i",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "c",
+          "text": "−2 + 7i",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "4 + 7i",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_AB⃗ = z_B − z_A, donc z_A = z_B − z_AB⃗ = (1 + 2i) − (−3 + 5i) = 4 − 3i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M décrit le cercle de centre Ω d'affixe −1 + 4i et de rayon 2. Quelle égalité traduit cela ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|z − 1 + 4i| = 2",
+          "misconceptionTag": "math.cplx.centre-signe-apparent"
+        },
+        {
+          "id": "b",
+          "text": "|z + 1 + 4i| = 2",
+          "misconceptionTag": "math.cplx.centre-signe-apparent"
+        },
+        {
+          "id": "c",
+          "text": "|z + 1 − 4i| = 4",
+          "misconceptionTag": "math.cplx.rayon-cercle-mal-lu"
+        },
+        {
+          "id": "d",
+          "text": "|z + 1 − 4i| = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ΩM = |z − (−1 + 4i)| = |z + 1 − 4i|, et cette distance vaut le rayon 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel couple [r, θ] désigne le nombre 3(cos π/7 − i sin π/7) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3, π/7]",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        },
+        {
+          "id": "b",
+          "text": "[3, −π/7]"
+        },
+        {
+          "id": "c",
+          "text": "[−3, π/7]",
+          "misconceptionTag": "math.cplx.forme-trigo-module-negatif"
+        },
+        {
+          "id": "d",
+          "text": "[3, 6π/7]",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos(−π/7) = cos π/7 et sin(−π/7) = −sin π/7 : le nombre est 3(cos(−π/7) + i sin(−π/7)), avec 3 > 0.",
+      "difficulty": 2
+    }
+  ]
+}
