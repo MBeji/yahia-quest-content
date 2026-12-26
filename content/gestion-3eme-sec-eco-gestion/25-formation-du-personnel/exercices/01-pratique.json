@@ -33,30 +33,37 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une banque réunit trente de ses agents dans un hôtel, avec son propre formateur. Dix places restent vides. Quelle décision en ferait un séminaire inter-entreprises ?",
+      "type": "multi",
+      "prompt": "Cinq salariés se forment. Coche ceux qui suivent une formation à distance.",
       "options": [
         {
           "id": "a",
-          "text": "Faire venir le formateur d'un cabinet extérieur",
-          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+          "text": "Un soudeur de Tozeur passe deux mois d'études dans un institut de Marseille"
         },
         {
           "id": "b",
-          "text": "Proposer ces places à des agents d'autres banques"
+          "text": "Une comptable reçoit ses leçons par la poste et renvoie ses devoirs"
         },
         {
           "id": "c",
-          "text": "Tenir la séance dans un centre de formation",
-          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+          "text": "Une caissière va le soir à l'institut voisin, où le cours passe sur écran"
         },
         {
           "id": "d",
-          "text": "Proposer ces places aux agents de ses autres agences",
-          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+          "text": "Un agent écoute, dans une salle de sa société, un formateur venu de loin"
+        },
+        {
+          "id": "e",
+          "text": "Un chauffeur écoute, à ses pauses, des leçons enregistrées envoyées par un institut"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Inter-entreprises : des salariés de plusieurs entreprises sont dans la salle. Une autre agence appartient à la même banque. Le lieu et le formateur ne changent rien.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Une formation à distance se suit sans se rendre sur place : par courrier ou avec des leçons enregistrées, par exemple. Le soudeur et la caissière vont à l'institut, et l'agent a son formateur devant lui. Ni un lieu lointain ni un écran ne suffisent.",
       "difficulty": 1
     },
     {
@@ -146,11 +153,11 @@
         },
         {
           "id": "d",
-          "text": "Il remplace sa presse usée par une neuve, qui se conduit comme l'ancienne"
+          "text": "Il remplace ses quatre presses usées par des neuves du même modèle"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une machine neuve qui se conduit comme l'ancienne ne demande rien de nouveau. Une technologie nouvelle ou une autre organisation du travail demandent des compétences nouvelles, même sans achat.",
+      "explanation": "Des machines neuves du même modèle se conduisent comme les anciennes : il n'y a rien de nouveau à apprendre. Une technologie nouvelle ou une autre organisation du travail demandent des compétences nouvelles, même sans achat.",
       "difficulty": 1
     },
     {

@@ -1,0 +1,167 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Vérifier avant d'écrire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "À la menuiserie, les bulletins d'avril additionnés donnent 18 150 D de salaires bruts. L'état de paie global d'avril, pour le même personnel, en affiche 18 400. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écart anormal : chercher l'erreur avant d'écrire"
+        },
+        {
+          "id": "b",
+          "text": "Écart anormal : retenir le total le plus élevé des deux",
+          "misconceptionTag": "gestion.paie.documents-de-paie-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Écart normal : l'état ajoute au brut la part patronale",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Écart normal : le bulletin ôte du brut les avances",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'état de paie reproduit les mentions des bulletins : les totaux doivent concorder. Ni la part patronale ni les avances ne changent le salaire brut.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur le bulletin d'un magasinier : salaire brut 720 D ; CNSS 55,800 D ; IRPP 34,200 D ; une retenue d'avance illisible ; reste à payer 560 D. Aucune autre retenue. Quel est le montant de l'avance retenue, en D ?",
+      "answerKey": {
+        "value": 70,
+        "unit": "D"
+      },
+      "explanation": "Après la CNSS et l'IRPP, il reste 720 − 55,800 − 34,200 = 630 D. Le reste à payer étant de 560 D, l'avance retenue est de 70 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La paie d'une clinique comporte la CNSS, l'IRPP, une opposition et un acompte versé plus tôt, retenu en entier. Salaires, retenues et part patronale sont enregistrés, aucun règlement n'est fait. Coche les comptes dont le solde est une dette issue de cette paie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "425"
+        },
+        {
+          "id": "c",
+          "text": "421"
+        },
+        {
+          "id": "d",
+          "text": "432"
+        },
+        {
+          "id": "e",
+          "text": "453"
+        },
+        {
+          "id": "f",
+          "text": "427"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "Les dettes sont au crédit du 425 (personnel), du 432 (Trésor), du 453 (CNSS) et du 427 (tiers bénéficiaire de l'opposition). Le 64 est une charge, et le 421 est soldé par la retenue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Paie de février : salaires virés le 28 février, IRPP versé le 10 mars. La paie ne comporte que la CNSS et l'IRPP, et la CNSS du trimestre se verse en avril. Au 12 mars, quel compte porte encore une dette sur cette paie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "425",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "b",
+          "text": "432",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "c",
+          "text": "421",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "d",
+          "text": "453"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le 425 a été soldé par le virement et le 432 par le versement de l'IRPP. Les cotisations restent au 453 jusqu'au versement trimestriel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ligne d'état de paie porte : brut 880 D ; CNSS 68,200 D ; IRPP 31,800 D ; acompte 90 D ; reste à payer 780 D. Quelle erreur explique ce reste à payer ?",
+      "options": [
+        {
+          "id": "a",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee",
+          "text": "L'IRPP n'a pas été retranché"
+        },
+        {
+          "id": "b",
+          "text": "La CNSS n'a pas été retranchée",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "L'acompte n'a pas été retranché"
+        },
+        {
+          "id": "d",
+          "text": "La CNSS a été retranchée deux fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Reste exact : 880 − 68,200 − 31,800 − 90 = 690 D. L'écart avec 780 D est de 90 D : l'acompte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Bruts d'une savonnerie : 4 500 D ; retenues : 900 D. Le comptable écrit les salaires (64 au débit, 425 au crédit) pour 3 600 D, puis les retenues et le virement de 3 600 D correctement. Quel est le résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La charge manque de 900 D et le 425 reste créditeur de 900 D",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "b",
+          "text": "La charge manque de 900 D et le 425 reste débiteur de 900 D"
+        },
+        {
+          "id": "c",
+          "text": "La charge dépasse de 900 D et le 425 reste débiteur de 900 D",
+          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+        },
+        {
+          "id": "d",
+          "text": "La charge est juste et le 425 reste débiteur de 900 D",
+          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 64 devait porter 4 500 D. Le 425 est crédité de 3 600 D puis débité de 900 + 3 600 = 4 500 D : il reste débiteur de 900 D.",
+      "difficulty": 2
+    }
+  ]
+}

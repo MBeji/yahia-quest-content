@@ -1,0 +1,140 @@
+{
+  "title": "🧾 Quiz : documents et écritures de la paie",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La menuiserie Boisdune organise son service de paie. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fiche individuelle de salaire est le document qui remplace le bulletin remis au salarié"
+        },
+        {
+          "id": "b",
+          "text": "Sur son bulletin, un salarié peut connaître le total des cotisations patronales"
+        },
+        {
+          "id": "c",
+          "text": "Une entreprise qui tient un livre de paie est dispensée d'établir les bulletins"
+        },
+        {
+          "id": "d",
+          "text": "La fiche individuelle de salaire prépare la déclaration annuelle envoyée à la CNSS"
+        },
+        {
+          "id": "e",
+          "text": "L'état de paie global reprend les mentions qui figurent sur les bulletins"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Le bulletin détaille la paie d'un salarié et indique le total patronal ; l'état de paie reprend ses mentions. La fiche individuelle ne remplace pas le bulletin et sert à la déclaration annuelle destinée à l'administration fiscale. Le livre de paie s'ajoute aux bulletins.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "État de paie de mai de la confiserie Sucreline : salaires bruts 6 000 D ; CNSS salariale 465 D ; IRPP 310 D ; acomptes retenus 200 D ; reste à payer 5 025 D. Quel montant porte-t-on au débit du compte 64 pour la charge des salaires, avant la part patronale, en D ?",
+      "answerKey": {
+        "value": 6000,
+        "unit": "D"
+      },
+      "explanation": "La charge des salaires est le total des salaires bruts : 6 000 D. Les retenues ne la diminuent pas : elles partagent la somme due entre le personnel et d'autres bénéficiaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au journal de paie de l'hôtel Sable-Corail, l'écriture des retenues porte au crédit du compte 427 un montant de 75 D. Que raconte cette ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "75 D retenus sur une paie sont dus à un tiers"
+        },
+        {
+          "id": "b",
+          "text": "75 D prêtés à un salarié sont repris sur sa paie de ce mois",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "c",
+          "text": "75 D versés plus tôt à un salarié sont repris",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "d",
+          "text": "75 D d'impôt retenus doivent aller au Trésor",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le 427 reçoit les oppositions et cessions : des sommes retenues pour un tiers (un créancier, par exemple). Les avances et acomptes vont au 421, l'IRPP au 432.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À l'imprimerie Encrevive, l'écriture des charges patronales de juin porte 520 D au crédit du compte 453. Données : CNSS patronale 16 % et CNSS salariale 7,75 % du salaire brut. Quel montant a-t-on retenu sur les salariés au titre de la CNSS en juin, en D (3 décimales) ?",
+      "answerKey": {
+        "value": 251.875,
+        "unit": "D"
+      },
+      "explanation": "Salaires bruts : 520 ÷ 0,16 = 3 250 D. Retenue salariale : 3 250 × 0,0775 = 251,875 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonderie Ferlumine vire à la CNSS les cotisations d'un trimestre, déjà toutes enregistrées au compte 453. Le comptable écrit : débit 64 ; crédit 532. Quelle est la conséquence ?",
+      "options": [
+        {
+          "id": "a",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute",
+          "text": "La dette du 453 est soldée et la charge est seulement juste"
+        },
+        {
+          "id": "b",
+          "text": "La charge est comptée deux fois et la dette reste au 453"
+        },
+        {
+          "id": "c",
+          "text": "La charge est juste et la dette passe au compte 425",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "d",
+          "text": "La banque est juste et rien d'autre n'est faussé",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le versement éteint une dette : il fallait débiter le 453. En débitant le 64, on ajoute une seconde fois la charge et le 453 garde son solde créditeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Bulletin d'un soudeur : salaire brut 900 D ; CNSS 69,750 D ; salaire imposable 830,250 D ; IRPP 40,250 D ; acompte 100 D. Quelle somme écrit-on après « Arrêté la présente fiche de paie à la somme de » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "900 D",
+          "misconceptionTag": "gestion.ecriture.paie-charge-au-net"
+        },
+        {
+          "id": "b",
+          "text": "830,250 D",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "790 D",
+          "misconceptionTag": "gestion.paie.net-et-net-a-payer-confondus"
+        },
+        {
+          "id": "d",
+          "text": "690 D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On écrit le reste à payer : 830,250 − 40,250 − 100 = 690 D. Les 790 D sont le salaire net, avant l'acompte.",
+      "difficulty": 2
+    }
+  ]
+}

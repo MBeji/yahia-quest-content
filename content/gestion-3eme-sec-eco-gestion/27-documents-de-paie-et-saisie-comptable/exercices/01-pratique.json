@@ -1,0 +1,138 @@
+{
+  "title": "🛠️ Pratique ⭐ : Lire le journal de paie",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Le journal de la pépinière Semelune porte, le 12 du mois : débit 421 : 150 D ; crédit 532 : 150 D. Quelle opération a eu lieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La paie a retenu 150 D sur la somme due à un salarié",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Un salarié a reçu 150 D de la banque avant la paie"
+        },
+        {
+          "id": "c",
+          "text": "Un salarié a reçu 150 D en espèces avant la paie"
+        },
+        {
+          "id": "d",
+          "text": "Un créancier d'un salarié a reçu 150 D de la banque",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 421 est débité quand on verse d'avance au personnel ; le 532 montre que l'argent part de la banque. La caisse serait le 54.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le journal de la société de transport Routelongue porte : débit 427 : 60 D ; crédit 532 : 60 D. Quelle opération a eu lieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La paie a retenu 60 D pour le compte d'un tiers",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "b",
+          "text": "La banque a payé au Trésor les 60 D d'impôt retenus",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La banque a payé au tiers les 60 D retenus"
+        },
+        {
+          "id": "d",
+          "text": "La banque a versé à un salarié une avance de 60 D",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Débiter le 427 éteint la dette envers le tiers bénéficiaire de l'opposition ou de la cession, et le 532 montre le paiement. La retenue, elle, crédite le 427.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Paie de juillet de la société Laineclaire : salaires bruts 3 000 D ; CNSS salariale 7,75 % ; CNSS patronale 16 %. Après les écritures des salaires, des retenues et de la part patronale, quel est le total porté au débit du compte 64, en D ?",
+      "answerKey": {
+        "value": 3480,
+        "unit": "D"
+      },
+      "explanation": "Le 64 reçoit les salaires bruts (3 000 D) puis la part patronale (3 000 × 0,16 = 480 D) : 3 480 D. La part salariale est déjà dans le brut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la paie d'avril, on retient 50 D à une caissière pour rembourser une avance. Quel compte est crédité de ces 50 D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "427",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "b",
+          "text": "425",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "c",
+          "text": "421"
+        },
+        {
+          "id": "d",
+          "text": "532",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La retenue d'avance se crédite au 421 (avances et acomptes), qui diminue la créance sur la salariée. Le 425 est débité, et aucun argent ne sort.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le 15 juillet, une poterie vire 2 850 D à la CNSS pour le 2ᵉ trimestre, ce qui solde le compte 453. Pour juin, la retenue salariale était de 310 D et la part patronale de 640 D. Quel était le solde créditeur du 453 au 31 mai, en D ?",
+      "answerKey": {
+        "value": 1900,
+        "unit": "D"
+      },
+      "explanation": "Le versement couvre l'ancien solde et les deux parts de juin : 2 850 − 310 − 640 = 1 900 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un stagiaire écrit la part patronale CNSS ainsi : débit 425 ; crédit 453. Quel est l'effet de cette erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus",
+          "text": "Le dû au personnel baisse et la charge est comptée double"
+        },
+        {
+          "id": "b",
+          "text": "Le dû au personnel reste juste, mais la charge manque",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La dette envers la CNSS manque et la charge est juste",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "d",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus",
+          "text": "Le dû au personnel baisse à tort et la charge manque"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La part patronale est une charge de l'employeur : elle se débite au 64. Au 425, elle réduit à tort la dette envers le personnel, et le 64 n'enregistre pas cette charge.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : De la fiche de paie au règlement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Atelier au régime de 40 heures : +25 % pour les heures 41 à 48, +50 % au-delà. Un ouvrier à 3 D l'heure a fait 44, 40, 50 et 42 heures sur les quatre semaines du mois. Ses primes et indemnités font 58,500 D. CNSS salariale 7,75 % ; IRPP 23,500 D ; acompte 60 D. Quel montant lui virer, en D ?",
+      "answerKey": {
+        "value": 470,
+        "unit": "D"
+      },
+      "explanation": "Normales : 160 × 3 = 480 D. En plus à 25 % : 4 + 8 + 2 = 14 h, soit 52,500 D ; à 50 % : 2 h, soit 9 D. Brut : 480 + 52,500 + 9 + 58,500 = 600 D. Virement : 600 − 46,500 − 23,500 − 60 = 470 D.",
+      "difficulty": 4
+    },
+    {
+      "type": "multi",
+      "prompt": "Faits du mois : bruts 8 000 D ; CNSS salariale 620 D ; IRPP 330 D ; acompte 200 D retenu ; aucune opposition ; part patronale 1 280 D ; salaires virés ; IRPP payé par chèque. Coche les écritures fausses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "① débit 64 : 8 000 / crédit 425 : 8 000"
+        },
+        {
+          "id": "b",
+          "text": "② débit 425 : 1 150 / crédits 453 : 620, 432 : 330, 427 : 200"
+        },
+        {
+          "id": "c",
+          "text": "③ débit 64 : 1 280 / crédit 425 : 1 280"
+        },
+        {
+          "id": "d",
+          "text": "④ débit 425 : 6 850 / crédit 532 : 6 850"
+        },
+        {
+          "id": "e",
+          "text": "⑤ débit 453 : 330 / crédit 532 : 330"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "② l'acompte va au 421, pas au 427. ③ la part patronale se crédite au 453. ⑤ le paiement de l'IRPP débite le 432. ① est le brut et ④ vaut 8 000 − 1 150 = 6 850 D.",
+      "difficulty": 4
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 30 novembre, le compte 453 d'une société est créditeur de 4 100 D. En décembre : salaires de base 5 200 D, primes et indemnités 800 D, IRPP 410 D. CNSS : 7,75 % salariale, 16 % patronale. Quel montant virer à la CNSS le 15 janvier, pour le 4ᵉ trimestre, en D ?",
+      "answerKey": {
+        "value": 5525,
+        "unit": "D"
+      },
+      "explanation": "Brut de décembre : 5 200 + 800 = 6 000 D. Les deux parts : 6 000 × 0,2375 = 1 425 D. Virement : 4 100 + 1 425 = 5 525 D. L'IRPP va au Trésor.",
+      "difficulty": 4
+    },
+    {
+      "type": "numeric",
+      "prompt": "Paie d'un mois : bruts 6 000 D ; CNSS salariale 465 D ; IRPP 285 D ; opposition 150 D ; acompte 300 D, remis en espèces le 12 puis retenu ; part patronale 960 D. Une fois tous les règlements faits (salariés, tiers, Trésor, CNSS), quelle somme totale est sortie de la trésorerie pour cette paie, en D ?",
+      "answerKey": {
+        "value": 6960,
+        "unit": "D"
+      },
+      "explanation": "Sorties : acompte 300 + reste 4 800 + tiers 150 + Trésor 285 + CNSS 1 425 = 6 960 D, soit le brut plus la part patronale.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Bruts d'un trimestre : 16 000 D ; CNSS salariale 7,75 %, patronale 16 %. Toutes les écritures de paie sont passées. Après le versement à la CNSS, le 453 reste créditeur de 1 240 D. Quelle explication convient ?",
+      "options": [
+        {
+          "id": "a",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus",
+          "text": "La société a enregistré deux fois la part patronale"
+        },
+        {
+          "id": "b",
+          "text": "La société a versé la part retenue sans la part patronale",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La société a versé la part patronale sans la part retenue"
+        },
+        {
+          "id": "d",
+          "text": "La société a versé le total sans enregistrer la part patronale",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Parts : retenue 16 000 × 0,0775 = 1 240 D, patronale 2 560 D. Le solde égale la part retenue : seule la patronale a été versée. Les deux premières erreurs inversées laisseraient 2 560 D, la dernière un solde débiteur.",
+      "difficulty": 4
+    },
+    {
+      "type": "numeric",
+      "prompt": "Journal de paie d'une entreprise :\n• salaires : débit 64 : 4 800 ; crédit 425 : 4 800\n• retenues : CNSS 7,75 %, IRPP 208 D, opposition 40 D et un acompte non lisible\n• virement du reste à payer : débit 425 : 3 930 ; crédit 532 : 3 930\nLe 425 est soldé. Quel est le montant de l'acompte retenu, en D ?",
+      "answerKey": {
+        "value": 250,
+        "unit": "D"
+      },
+      "explanation": "Total des retenues : 4 800 − 3 930 = 870 D. CNSS : 4 800 × 0,0775 = 372 D. Acompte : 870 − 372 − 208 − 40 = 250 D.",
+      "difficulty": 4
+    }
+  ]
+}

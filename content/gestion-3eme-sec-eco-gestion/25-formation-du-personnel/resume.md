@@ -7,6 +7,8 @@
 - **Entreprise** : actualiser les connaissances, avoir une main-d'œuvre qualifiée, plus performante et responsable, motiver.
 - **Salariés** : améliorer qualification et situation (promotion, salaire) ; s'adapter ou se perfectionner (lacunes) ; se recycler ou se reconvertir (changement d'emploi).
 - Une formation **réussie** répond aux attentes des deux.
+- **Objectifs économiques** : production, qualité, délais, coûts. **Objectifs sociaux** : satisfaction, motivation, situation des personnes.
+- Les heures de formation mesurent l'effort, pas le résultat.
 
 ## Formation initiale : apprendre un métier
 
@@ -14,7 +16,7 @@ Dans un établissement pour le compte de l'entreprise, ou dans l'entreprise : **
 
 ## Formation continue : personnel en activité
 
-Interne ou chez un organisme : intra-entreprise (une seule entreprise), inter-entreprises (plusieurs), stages ou études, cours du soir, formation à distance.
+Interne ou chez un organisme : intra-entreprise (une seule entreprise), inter-entreprises (plusieurs), stages ou études, cours du soir, formation à distance (sans se rendre sur place).
 
 ## Aides (dispositif décrit à une date passée)
 
