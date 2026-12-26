@@ -1,6 +1,6 @@
 # 🧭 La boussole des angles droits — le produit scalaire
 
-> 💡 «Un seul nombre, et l'on sait si deux directions se coupent à angle droit.»
+> 💡 «Projeter, multiplier, lire le signe : un réel suffit à trahir l'angle.»
 
 ## 📏 Définir le produit scalaire par la projection
 
@@ -72,22 +72,22 @@ Pour **tous** vecteurs u⃗ et v⃗ (le vecteur nul compris) : u⃗ et v⃗ sont
 
 :::
 
-| angle BÂC   | cos(BÂC) | signe de AB⃗.AC⃗ |
-| ----------- | -------- | --------------- |
-| aigu        | positif  | positif         |
-| droit       | 0        | nul             |
-| obtus       | négatif  | négatif         |
+| angle BÂC | cos(BÂC) | signe de AB⃗.AC⃗ |
+| --------- | -------- | ---------------- |
+| aigu      | positif  | positif          |
+| droit     | 0        | nul              |
+| obtus     | négatif  | négatif          |
 
 ::: piege Oublier le cosinus
 **Erreur : AB⃗.AC⃗ = 5 × 6 = 30.** Ce produit des longueurs n'est juste que si les deux vecteurs sont colinéaires et de même sens (cosinus égal à 1).
 :::
 
 ::: verifie
-‖u⃗‖ = 4, ‖v⃗‖ = 5 et les vecteurs, ramenés à la même origine, font un angle de 60°. Que vaut u⃗.v⃗ ?
+‖u⃗‖ = 6, ‖v⃗‖ = 7 et les vecteurs, ramenés à la même origine, font un angle de 60°. Que vaut u⃗.v⃗ ?
 
 ---
 
-cos 60° = 0,5 : u⃗.v⃗ = 4 × 5 × 0,5 = 10. L'angle est aigu, le résultat est bien positif.
+cos 60° = 0,5 : u⃗.v⃗ = 6 × 7 × 0,5 = 21. L'angle est aigu, le résultat est bien positif.
 :::
 
 ::: retenir
@@ -96,7 +96,7 @@ u⃗.v⃗ = ‖u⃗‖ ‖v⃗‖ cos θ ; et u⃗.v⃗ = 0 caractérise les vec
 
 ## ➕ Les règles de calcul et le carré scalaire
 
-Deux forces de 3 N et 4 N s'exercent au même point et leur produit scalaire vaut 6.
+Deux forces de 4 N et 6 N s'exercent au même point et leur produit scalaire vaut 10.
 Quelle est l'intensité de leur résultante, la somme des deux vecteurs ?
 
 ::: propriete
@@ -111,24 +111,24 @@ Pour tous vecteurs u⃗, v⃗, w⃗ et tout réel α :
 
 On développe donc comme avec des nombres.
 
-| expression        | développement         |
-| ----------------- | --------------------- |
-| (u⃗ + v⃗)²         | u⃗² + 2u⃗.v⃗ + v⃗²       |
-| (u⃗ − v⃗)²         | u⃗² − 2u⃗.v⃗ + v⃗²       |
-| (u⃗ + v⃗).(u⃗ − v⃗)  | u⃗² − v⃗²              |
+| expression          | développement      |
+| ------------------- | ------------------ |
+| (u⃗ + v⃗)²          | u⃗² + 2u⃗.v⃗ + v⃗² |
+| (u⃗ − v⃗)²          | u⃗² − 2u⃗.v⃗ + v⃗² |
+| (u⃗ + v⃗).(u⃗ − v⃗) | u⃗² − v⃗²          |
 
-::: exemple La résultante des forces, avec ‖u⃗‖ = 3, ‖v⃗‖ = 4, u⃗.v⃗ = 6
+::: exemple La résultante des forces, avec ‖u⃗‖ = 4, ‖v⃗‖ = 6, u⃗.v⃗ = 10
 
 1. ‖u⃗ + v⃗‖² = (u⃗ + v⃗)², car un carré scalaire est le carré de la norme.
-2. On développe : 9 + 2 × 6 + 16 = 37.
-3. La norme est positive : ‖u⃗ + v⃗‖ = √37 ≈ 6,08 N.
+2. On développe : 16 + 2 × 10 + 36 = 72.
+3. La norme est positive : ‖u⃗ + v⃗‖ = √72 ≈ 8,49 N.
 
 :::
 
-L'**inégalité de Cauchy-Schwarz** borne tout produit scalaire : |u⃗.v⃗| ≤ ‖u⃗‖ ‖v⃗‖. L'égalité a lieu exactement quand les vecteurs sont colinéaires. Ici |6| ≤ 12 : les données sont possibles.
+L'**inégalité de Cauchy-Schwarz** borne tout produit scalaire : |u⃗.v⃗| ≤ ‖u⃗‖ ‖v⃗‖. L'égalité a lieu exactement quand les vecteurs sont colinéaires. Ici |10| ≤ 24 : les données sont possibles.
 
 ::: piege Oublier le double produit
-**Erreur : ‖u⃗ + v⃗‖² = 9 + 16 = 25.** Cette égalité n'est vraie que si u⃗.v⃗ = 0 : il manque le terme 2u⃗.v⃗.
+**Erreur : ‖u⃗ + v⃗‖² = 16 + 36 = 52.** Cette égalité n'est vraie que si u⃗.v⃗ = 0 : il manque le terme 2u⃗.v⃗.
 :::
 
 ::: verifie
@@ -171,23 +171,25 @@ Si u⃗ et v⃗ sont non nuls, cos θ = u⃗.v⃗ / (‖u⃗‖ ‖v⃗‖), où
 
 **Avec un tableur.** Les abscisses de A, B, C sont en A2, B2, C2 et leurs ordonnées en A4, B4, C4.
 
-| cellules   | contenu                        |
-| ---------- | ------------------------------ |
-| A6, B6, C6 | =B2-A2, =C2-A2, =C2-B2         |
-| A8, B8, C8 | =B4-A4, =C4-A4, =C4-B4         |
+| cellules   | contenu                |
+| ---------- | ---------------------- |
+| A6, B6, C6 | =B2-A2, =C2-A2, =C2-B2 |
+| A8, B8, C8 | =B4-A4, =C4-A4, =C4-B4 |
+| A10        | =A6*A6+A8*A8           |
+| A12        | =RACINE(A10)           |
 
-Les colonnes A, B, C des lignes 6 et 8 donnent donc AB⃗, AC⃗ et BC⃗. Pour BA⃗, on prend les opposés des coordonnées de AB⃗.
+Les colonnes A, B, C des lignes 6 et 8 donnent donc AB⃗, AC⃗ et BC⃗ ; A10 contient AB² et A12 la longueur AB. Pour BA⃗, on prend les opposés des coordonnées de AB⃗.
 
 ::: piege Confondre les deux tests
 **Erreur : déclarer u⃗(2 ; 3) et v⃗(4 ; 6) orthogonaux parce que 2 × 6 − 3 × 4 = 0.** Ce zéro-là prouve qu'ils sont colinéaires ; pour l'orthogonalité, on calcule 2 × 4 + 3 × 6 = 26.
 :::
 
 ::: verifie
-Les vecteurs u⃗(5 ; −2) et v⃗(4 ; 10) sont-ils orthogonaux ?
+Les vecteurs u⃗(7 ; −3) et v⃗(6 ; 14) sont-ils orthogonaux ?
 
 ---
 
-u⃗.v⃗ = 5 × 4 + (−2) × 10 = 20 − 20 = 0 : ils sont orthogonaux.
+u⃗.v⃗ = 7 × 6 + (−3) × 14 = 42 − 42 = 0 : ils sont orthogonaux.
 :::
 
 ::: retenir
@@ -212,13 +214,13 @@ Soit D : ax + by + c = 0, avec (a ; b) ≠ (0 ; 0). Le vecteur u⃗(−b ; a) es
 Dans un repère orthonormé :
 
 - M est sur la droite passant par A, de vecteur normal N⃗, si et seulement si AM⃗.N⃗ = 0 ;
-- deux droites sont **parallèles** si leurs vecteurs normaux sont colinéaires, **perpendiculaires** s'ils sont orthogonaux ;
+- deux droites sont **parallèles** si et seulement si leurs vecteurs normaux sont colinéaires, **perpendiculaires** si et seulement s'ils sont orthogonaux ;
 - la **distance** de A(x₀ ; y₀) à D est d = |ax₀ + by₀ + c| / √(a² + b²).
 
 :::
 
 ::: figure La distance de A à D est la longueur AH
-<svg viewBox="0 0 296 230"><title>Distance du point A à la droite D, mesurée jusqu&#x27;au projeté H</title><line x1="16" y1="181" x2="280" y2="181" stroke="#0f172a" stroke-width="1.6"/><line x1="49" y1="214" x2="49" y2="16" stroke="#0f172a" stroke-width="1.6"/><polygon points="280,181 273,177.5 273,184.5" fill="#0f172a"/><polygon points="49,16 45.5,23 52.5,23" fill="#0f172a"/><line x1="16" y1="178" x2="16" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="16" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text><line x1="82" y1="178" x2="82" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="82" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="115" y1="178" x2="115" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="115" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><line x1="148" y1="178" x2="148" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="148" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><line x1="181" y1="178" x2="181" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="181" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><line x1="214" y1="178" x2="214" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="214" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text><line x1="247" y1="178" x2="247" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="247" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">6</text><line x1="46" y1="214" x2="52" y2="214" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text><line x1="46" y1="148" x2="52" y2="148" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="152" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="46" y1="115" x2="52" y2="115" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="119" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><line x1="46" y1="82" x2="52" y2="82" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="86" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><line x1="46" y1="49" x2="52" y2="49" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="53" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><text x="276" y="174" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="57" y="24" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text><polyline points="16,57.2 17.3,58.2 18.6,59.2 20,60.2 21.3,61.2 22.6,62.2 23.9,63.2 25.2,64.2 26.6,65.2 27.9,66.2 29.2,67.2 30.5,68.1 31.8,69.1 33.2,70.1 34.5,71.1 35.8,72.1 37.1,73.1 38.4,74.1 39.8,75.1 41.1,76.1 42.4,77 43.7,78 45,79 46.4,80 47.7,81 49,82 50.3,83 51.6,84 53,85 54.3,86 55.6,87 56.9,87.9 58.2,88.9 59.6,89.9 60.9,90.9 62.2,91.9 63.5,92.9 64.8,93.9 66.2,94.9 67.5,95.9 68.8,96.9 70.1,97.8 71.4,98.8 72.8,99.8 74.1,100.8 75.4,101.8 76.7,102.8 78,103.8 79.4,104.8 80.7,105.8 82,106.8 83.3,107.7 84.6,108.7 86,109.7 87.3,110.7 88.6,111.7 89.9,112.7 91.2,113.7 92.6,114.7 93.9,115.7 95.2,116.6 96.5,117.6 97.8,118.6 99.2,119.6 100.5,120.6 101.8,121.6 103.1,122.6 104.4,123.6 105.8,124.6 107.1,125.6 108.4,126.5 109.7,127.5 111,128.5 112.4,129.5 113.7,130.5 115,131.5 116.3,132.5 117.6,133.5 119,134.5 120.3,135.5 121.6,136.5 122.9,137.4 124.2,138.4 125.6,139.4 126.9,140.4 128.2,141.4 129.5,142.4 130.8,143.4 132.2,144.4 133.5,145.4 134.8,146.4 136.1,147.3 137.4,148.3 138.8,149.3 140.1,150.3 141.4,151.3 142.7,152.3 144,153.3 145.4,154.3 146.7,155.3 148,156.2 149.3,157.2 150.6,158.2 152,159.2 153.3,160.2 154.6,161.2 155.9,162.2 157.2,163.2 158.6,164.2 159.9,165.2 161.2,166.2 162.5,167.1 163.8,168.1 165.2,169.1 166.5,170.1 167.8,171.1 169.1,172.1 170.4,173.1 171.8,174.1 173.1,175.1 174.4,176 175.7,177 177,178 178.4,179 179.7,180 181,181 182.3,182 183.6,183 185,184 186.3,185 187.6,186 188.9,186.9 190.2,187.9 191.6,188.9 192.9,189.9 194.2,190.9 195.5,191.9 196.8,192.9 198.2,193.9 199.5,194.9 200.8,195.8 202.1,196.8 203.4,197.8 204.8,198.8 206.1,199.8 207.4,200.8 208.7,201.8 210,202.8 211.4,203.8 212.7,204.8 214,205.8 215.3,206.7 216.6,207.7 218,208.7 219.3,209.7 220.6,210.7 221.9,211.7 223.2,212.7 224.6,213.7" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><line x1="214" y1="82" x2="154.6" y2="161.2" stroke="#b45309" stroke-width="2.2"/><line x1="160.5" y1="153.3" x2="152.6" y2="147.3" stroke="#0f172a" stroke-width="1.1"/><line x1="152.6" y1="147.3" x2="146.7" y2="155.3" stroke="#0f172a" stroke-width="1.1"/><circle cx="214" cy="82" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="221" y="79" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="154.6" cy="161.2" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="159.6" y="154.2" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="75.4" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="200.8" y="128.2" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">d</text></svg>
+<svg viewBox="0 0 296 230"><title>Distance du point A à la droite D, mesurée jusqu&#x27;au projeté H</title><line x1="16" y1="181" x2="280" y2="181" stroke="#0f172a" stroke-width="1.6"/><line x1="49" y1="214" x2="49" y2="16" stroke="#0f172a" stroke-width="1.6"/><polygon points="280,181 273,177.5 273,184.5" fill="#0f172a"/><polygon points="49,16 45.5,23 52.5,23" fill="#0f172a"/><line x1="16" y1="178" x2="16" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="16" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text><line x1="82" y1="178" x2="82" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="82" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="115" y1="178" x2="115" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="115" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><line x1="148" y1="178" x2="148" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="148" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><line x1="181" y1="178" x2="181" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="181" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><line x1="214" y1="178" x2="214" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="214" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text><line x1="247" y1="178" x2="247" y2="184" stroke="#0f172a" stroke-width="1.3"/><text x="247" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">6</text><line x1="46" y1="214" x2="52" y2="214" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text><line x1="46" y1="148" x2="52" y2="148" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="152" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="46" y1="115" x2="52" y2="115" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="119" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><line x1="46" y1="82" x2="52" y2="82" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="86" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><line x1="46" y1="49" x2="52" y2="49" stroke="#0f172a" stroke-width="1.3"/><text x="43" y="53" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><text x="276" y="174" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="57" y="24" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text><polyline points="16,57.2 17.3,58.2 18.6,59.2 20,60.2 21.3,61.2 22.6,62.2 23.9,63.2 25.2,64.2 26.6,65.2 27.9,66.2 29.2,67.2 30.5,68.1 31.8,69.1 33.2,70.1 34.5,71.1 35.8,72.1 37.1,73.1 38.4,74.1 39.8,75.1 41.1,76.1 42.4,77 43.7,78 45,79 46.4,80 47.7,81 49,82 50.3,83 51.6,84 53,85 54.3,86 55.6,87 56.9,87.9 58.2,88.9 59.6,89.9 60.9,90.9 62.2,91.9 63.5,92.9 64.8,93.9 66.2,94.9 67.5,95.9 68.8,96.9 70.1,97.8 71.4,98.8 72.8,99.8 74.1,100.8 75.4,101.8 76.7,102.8 78,103.8 79.4,104.8 80.7,105.8 82,106.8 83.3,107.7 84.6,108.7 86,109.7 87.3,110.7 88.6,111.7 89.9,112.7 91.2,113.7 92.6,114.7 93.9,115.7 95.2,116.6 96.5,117.6 97.8,118.6 99.2,119.6 100.5,120.6 101.8,121.6 103.1,122.6 104.4,123.6 105.8,124.6 107.1,125.6 108.4,126.5 109.7,127.5 111,128.5 112.4,129.5 113.7,130.5 115,131.5 116.3,132.5 117.6,133.5 119,134.5 120.3,135.5 121.6,136.5 122.9,137.4 124.2,138.4 125.6,139.4 126.9,140.4 128.2,141.4 129.5,142.4 130.8,143.4 132.2,144.4 133.5,145.4 134.8,146.4 136.1,147.3 137.4,148.3 138.8,149.3 140.1,150.3 141.4,151.3 142.7,152.3 144,153.3 145.4,154.3 146.7,155.3 148,156.2 149.3,157.2 150.6,158.2 152,159.2 153.3,160.2 154.6,161.2 155.9,162.2 157.2,163.2 158.6,164.2 159.9,165.2 161.2,166.2 162.5,167.1 163.8,168.1 165.2,169.1 166.5,170.1 167.8,171.1 169.1,172.1 170.4,173.1 171.8,174.1 173.1,175.1 174.4,176 175.7,177 177,178 178.4,179 179.7,180 181,181 182.3,182 183.6,183 185,184 186.3,185 187.6,186 188.9,186.9 190.2,187.9 191.6,188.9 192.9,189.9 194.2,190.9 195.5,191.9 196.8,192.9 198.2,193.9 199.5,194.9 200.8,195.8 202.1,196.8 203.4,197.8 204.8,198.8 206.1,199.8 207.4,200.8 208.7,201.8 210,202.8 211.4,203.8 212.7,204.8 214,205.8 215.3,206.7 216.6,207.7 218,208.7 219.3,209.7 220.6,210.7 221.9,211.7 223.2,212.7 224.6,213.7" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><line x1="214" y1="82" x2="154.6" y2="161.2" stroke="#b45309" stroke-width="2.2"/><line x1="160.5" y1="153.3" x2="152.6" y2="147.3" stroke="#0f172a" stroke-width="1.1"/><line x1="152.6" y1="147.3" x2="146.7" y2="155.3" stroke="#0f172a" stroke-width="1.1"/><circle cx="214" cy="82" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="221" y="79" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="154.6" cy="161.2" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="149.6" y="175.2" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="75.4" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="200.8" y="128.2" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">d</text></svg>
 :::
 
 ::: exemple La distance du maître-nageur
@@ -286,28 +288,28 @@ AM⃗.BM⃗ = 0 : M est sur le cercle de diamètre [AB].
 
 ## 🔺 Formules d'Alkashi et triangle rectangle
 
-Un arpenteur connaît AB = 8, AC = 5 et l'angle Â = 60°, mais un étang l'empêche de mesurer BC.
+Un arpenteur connaît AB = 21, AC = 16 et l'angle Â = 60°, mais un étang l'empêche de mesurer BC.
 Comment calculer ce troisième côté ?
 
 ::: propriete
 Dans tout triangle ABC (formules d'**Alkashi**) :
 
 BC² = AB² + AC²
- − 2 × AB × AC × cos(BÂC)
+− 2 × AB × AC × cos(BÂC)
 
 On fait de même pour les deux autres côtés, chaque fois avec l'angle **opposé** au côté cherché.
 
 :::
 
 ::: figure Deux côtés et l'angle compris fixent le troisième côté
-<svg viewBox="0 0 300 203.5"><title>Triangle ABC avec AB = 8, AC = 5 et un angle de 60 degrés en A</title><polygon points="42.8,160.7 257.2,160.7 109.8,44.7" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linejoin="round"/><polyline points="69.6,160.7 69.5,158.7 69.3,156.7 68.9,154.8 68.4,152.8 67.7,150.9 66.9,149.1 66,147.3 64.9,145.6 63.8,144 62.4,142.5 61,141.1 59.5,139.8 57.9,138.6 56.2,137.5" fill="none" stroke="#b45309" stroke-width="2"/><text x="84.3" y="144.6" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text><circle cx="42.8" cy="160.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="35.8" y="172.7" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="257.2" cy="160.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="264.2" y="172.7" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><circle cx="109.8" cy="44.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="107.8" y="35.7" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="150" y="174.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">8</text><text x="64.2" y="91" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text><text x="195.6" y="93.7" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">BC</text></svg>
+<svg viewBox="0 0 300 239"><title>Triangle ABC avec AB = 21, AC = 16 et un angle de 60 degrés en A</title><polygon points="42.8,196 257.2,196 124.5,54.5" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linejoin="round"/><polyline points="69.6,196.0 69.5,194.0 69.3,192.0 68.9,190.1 68.4,188.1 67.7,186.2 66.9,184.4 66,182.6 64.9,180.9 63.8,179.3 62.4,177.8 61,176.4 59.5,175.1 57.9,173.9 56.2,172.8" fill="none" stroke="#b45309" stroke-width="2"/><text x="84.3" y="179.9" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text><circle cx="42.8" cy="196" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="35.8" y="208.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="257.2" cy="196" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="264.2" y="208.0" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><circle cx="124.5" cy="54.5" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="122.5" y="45.5" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="150" y="209.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">21</text><text x="69.6" y="119.3" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">16</text><text x="204.8" y="119.3" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">BC</text></svg>
 :::
 
 ::: exemple Le troisième côté de l'arpenteur
 
 1. BC fait face à l'angle Â : on emploie la formule écrite ci-dessus.
-2. BC² = 64 + 25 − 2 × 8 × 5 × 0,5.
-3. BC² = 89 − 40 = 49, donc BC = 7.
+2. BC² = 441 + 256 − 2 × 21 × 16 × 0,5.
+3. BC² = 697 − 336 = 361, donc BC = 19.
 
 :::
 
@@ -318,15 +320,15 @@ Dans un triangle ABC, avec H le projeté orthogonal de A sur (BC), être **recta
 :::
 
 ::: piege Changer le signe du double produit
-**Erreur : BC² = 64 + 25 + 40 = 129.** Le terme est −2 × AB × AC × cos Â ; il n'augmente BC² que si le cosinus est négatif (angle obtus).
+**Erreur : BC² = 441 + 256 + 336 = 1033.** Le terme est −2 × AB × AC × cos Â ; il n'augmente BC² que si le cosinus est négatif (angle obtus).
 :::
 
 ::: verifie
-ABC est rectangle en A, AB = 15 et AC = 20. Que vaut AH ?
+ABC est rectangle en A, AB = 2√3 et AC = 2. Que vaut AH ?
 
 ---
 
-1/AH² = 1/225 + 1/400 = 25/3600 = 1/144, donc AH² = 144 et AH = 12.
+1/AH² = 1/12 + 1/4 = 4/12 = 1/3, donc AH² = 3 et AH = √3.
 :::
 
 ::: retenir
@@ -335,7 +337,7 @@ Alkashi : le carré d'un côté = somme des carrés des deux autres − 2 × leu
 
 ## 🎯 Théorème de la médiane et ensembles de points
 
-Au milieu I d'un côté [AB] de longueur 6, on connaît la médiane CI = 5.
+Au milieu I d'un côté [AB] de longueur 8, on connaît la médiane CI = 6.
 Peut-on en déduire CA² + CB² et CA⃗.CB⃗ sans connaître CA ni CB ?
 
 ::: propriete
@@ -352,16 +354,16 @@ Si de plus H est le projeté orthogonal de M sur (AB) : MA² − MB² = 2 AB⃗.
 <svg viewBox="0 0 282.7 220"><title>Médiane [CI] du triangle ABC, I milieu de [AB]</title><polygon points="47.3,172.7 235.3,172.7 78.7,47.3" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linejoin="round"/><line x1="78.7" y1="47.3" x2="141.3" y2="172.7" stroke="#b45309" stroke-width="2"/><circle cx="47.3" cy="172.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="40.3" y="184.7" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="235.3" cy="172.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="242.3" y="184.7" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><circle cx="78.7" cy="47.3" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="76.7" y="38.3" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><circle cx="141.3" cy="172.7" r="3" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="139.3" y="189.7" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">I</text></svg>
 :::
 
-::: exemple AB = 6 et CI = 5
+::: exemple AB = 8 et CI = 6
 
-1. MI = CI = 5 et AB² = 36.
-2. CA⃗.CB⃗ = 25 − 36/4 = 16.
-3. CA² + CB² = 2 × 25 + 36/2 = 68.
+1. MI = CI = 6 et AB² = 64.
+2. CA⃗.CB⃗ = 36 − 64/4 = 20.
+3. CA² + CB² = 2 × 36 + 64/2 = 104.
 
 :::
 
 ::: methode Trouver un ensemble de points
-Remplacer l'expression par sa forme en MI, puis lire : MI² = r > 0 donne le cercle de centre I de rayon √r ; MI² = 0 donne le seul point I ; MI² < 0 donne l'ensemble vide. Pour MA² − MB² = k, on trouve une droite perpendiculaire à (AB).
+Remplacer l'expression par sa forme en MI, puis lire : MI² = r > 0 donne le cercle de centre I de rayon √r ; MI² = 0 donne le seul point I ; MI² < 0 donne l'ensemble vide. Pour MA² − MB² = k, on trouve une droite perpendiculaire à (AB). Avec un autre point G, on écrit MA⃗ = MG⃗ + GA⃗ et MB⃗ = MG⃗ + GB⃗, puis on développe.
 :::
 
 ::: verifie

@@ -15,8 +15,7 @@
         },
         {
           "id": "b",
-          "text": "−64",
-          "misconceptionTag": "math.vec.projete-signe-oublie"
+          "text": "−64"
         },
         {
           "id": "c",
@@ -66,27 +65,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux vecteurs u⃗ et v⃗ vérifient ‖u⃗‖ = 2, ‖v⃗‖ = 7 et u⃗.v⃗ = −14.\nQue peut-on en conclure ?",
+      "prompt": "Trois vecteurs u⃗, v⃗, w⃗ vérifient\nu⃗.v⃗ = u⃗.w⃗\nQue peut-on affirmer à coup sûr ?",
       "options": [
         {
           "id": "a",
-          "text": "u⃗ et v⃗ sont colinéaires, de même sens"
+          "text": "u⃗ est orthogonal au vecteur v⃗ − w⃗"
         },
         {
           "id": "b",
-          "text": "u⃗ et v⃗ sont orthogonaux l'un à l'autre"
+          "text": "u⃗ est nul, ou bien v⃗ est égal à w⃗"
         },
         {
           "id": "c",
-          "text": "u⃗ et v⃗ font entre eux un angle géométrique de 120°"
+          "text": "u⃗ est orthogonal à v⃗ et aussi à w⃗"
         },
         {
           "id": "d",
-          "text": "u⃗ et v⃗ sont colinéaires, de sens contraires"
+          "text": "v⃗ et w⃗ sont deux vecteurs colinéaires"
         }
       ],
-      "correctOption": "d",
-      "explanation": "|u⃗.v⃗| = 14 = ‖u⃗‖ ‖v⃗‖ : c'est le cas d'égalité de Cauchy-Schwarz, donc les vecteurs sont colinéaires ; le signe − impose des sens contraires (cos θ = −1). Orthogonaux donnerait 0, et un angle de 120° donnerait −7.",
+      "correctOption": "a",
+      "explanation": "u⃗.v⃗ = u⃗.w⃗ équivaut à u⃗.v⃗ − u⃗.w⃗ = 0, soit u⃗.(v⃗ − w⃗) = 0 : u⃗ est orthogonal à v⃗ − w⃗. On ne simplifie pas par u⃗ : avec u⃗(1 ; 0), v⃗(2 ; 1) et w⃗(2 ; 5), les deux produits valent 2, et pourtant v⃗ ≠ w⃗, v⃗ et w⃗ ne sont pas colinéaires et aucun n'est orthogonal à u⃗.",
       "difficulty": 2
     },
     {
@@ -140,11 +139,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Deux forces de 3 N et 5 N s'exercent au même point. Leurs directions font un angle de 60°.\nCalcule, en newtons, l'intensité de leur résultante (la somme des deux vecteurs).",
+      "prompt": "Deux forces de même intensité F, en newtons, s'exercent au même point. L'angle θ de leurs directions vérifie cos θ = 0,28 et leur résultante (la somme des deux vecteurs) a pour intensité 24 N.\nCalcule F.",
       "answerKey": {
-        "value": 7
+        "value": 15
       },
-      "explanation": "‖u⃗ + v⃗‖² = u⃗² + 2u⃗.v⃗ + v⃗², avec u⃗.v⃗ = 3 × 5 × cos 60° = 7,5. Donc ‖u⃗ + v⃗‖² = 9 + 15 + 25 = 49 et l'intensité vaut 7 N, et non 3 + 5 = 8 N.",
+      "explanation": "‖u⃗ + v⃗‖² = u⃗² + 2u⃗.v⃗ + v⃗² = F² + 2F² × 0,28 + F² = 2,56 F². Donc 2,56 F² = 24² = 576, F² = 225 et F = 15 N. Prendre 24/2 = 12 suppose les deux forces de même direction et de même sens.",
       "difficulty": 2
     }
   ]
