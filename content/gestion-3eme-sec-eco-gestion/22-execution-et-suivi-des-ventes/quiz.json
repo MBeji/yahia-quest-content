@@ -1,0 +1,175 @@
+{
+  "title": "Test de compréhension ⭐ : L'exécution et le suivi des ventes",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Avant de visiter un client, le représentant d'une fabrique de bâches lit sa fiche :\n• responsable des achats : M. Trabelsi ;\n• remise accordée : 4 % ;\n• 18 bâches achetées l'an passé ;\n• paiement à 60 jours ;\n• livraison franco chez le client ;\n• une livraison arrivée en retard en mars.\nCoche les lignes qui sont des conditions commerciales accordées à ce client.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nom du responsable des achats"
+        },
+        {
+          "id": "b",
+          "text": "La remise accordée de 4 %"
+        },
+        {
+          "id": "c",
+          "text": "Les 18 bâches achetées l'an passé"
+        },
+        {
+          "id": "d",
+          "text": "Le paiement à 60 jours"
+        },
+        {
+          "id": "e",
+          "text": "La livraison franco chez le client"
+        },
+        {
+          "id": "f",
+          "text": "Le retard de livraison de mars"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Les conditions commerciales sont celles accordées pour vendre : prix, remise, paiement, livraison. Le contact, le volume et le retard sont d'autres informations de la fiche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux vendeurs d'une même machine préparent leur entretien. Hatem annonce 900 D et a fixé son butoir à 780 D. Rim annonce 1 000 D et a fixé son butoir à 920 D. Qui peut concéder le plus, et combien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rim, qui peut concéder 100 D",
+          "misconceptionTag": "gestion.vente.marge-et-butoir-mal-lus"
+        },
+        {
+          "id": "b",
+          "text": "Rim, qui peut concéder 220 D",
+          "misconceptionTag": "gestion.vente.marge-et-butoir-mal-lus"
+        },
+        {
+          "id": "c",
+          "text": "Hatem, qui peut concéder 120 D"
+        },
+        {
+          "id": "d",
+          "text": "Hatem, qui peut concéder 780 D",
+          "misconceptionTag": "gestion.vente.marge-et-butoir-mal-lus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La marge de négociation est l'écart entre le prix de départ et le butoir : 900 − 780 = 120 D pour Hatem, 1 000 − 920 = 80 D pour Rim.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le 5 mai, un atelier de couture reçoit ce bon de commande :\n• 30 vestes de travail, coloris bleu ;\n• prix unitaire : 62 D HT ;\n• montant : 1 860 D HT ;\n• livraison : le 12 mai.\nSon catalogue indique : veste de travail, tailles S à XL, coloris bleu ou noir, 62 D HT, livrée 10 jours après l'accusé de réception. Coche les points à régler avec le client avant d'accepter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coloris des vestes"
+        },
+        {
+          "id": "b",
+          "text": "La taille des vestes"
+        },
+        {
+          "id": "c",
+          "text": "Le prix unitaire"
+        },
+        {
+          "id": "d",
+          "text": "Le montant total"
+        },
+        {
+          "id": "e",
+          "text": "La date de livraison"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Le bon ne dit pas la taille, alors que le catalogue en propose plusieurs. Du 5 au 12 mai, il n'y a que 7 jours, et il en faut 10. Le coloris et le prix suivent le catalogue, et 30 × 62 = 1 860 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le 8 mars, Papet-Bizertine a 40 cartons de classeurs. Elle attend 25 cartons le 12 mars, doit en sortir 30 le 14 mars et attend encore 10 cartons le 20 mars. Un client veut une livraison le 18 mars, et l'entreprise garde un stock minimum de 8 cartons. Combien de cartons au plus peut-elle lui promettre ?",
+      "answerKey": {
+        "value": 27,
+        "unit": "cartons"
+      },
+      "explanation": "Au 18 mars, l'entrée du 20 n'est pas encore arrivée. Stock prévu : 40 + 25 − 30 = 35. En gardant 8 cartons : 35 − 8 = 27.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une conserverie organise cinq livraisons. Coche celles pour lesquelles un bon d'expédition remplace le bon de livraison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son chauffeur livre un épicier avec le camion de la conserverie"
+        },
+        {
+          "id": "b",
+          "text": "Une société de transport, payée par la conserverie, livre un grossiste"
+        },
+        {
+          "id": "c",
+          "text": "Son chauffeur livre un hôtel avec un camion loué pour la journée"
+        },
+        {
+          "id": "d",
+          "text": "Une entreprise de messagerie porte des cartons à un client de Tozeur"
+        },
+        {
+          "id": "e",
+          "text": "Son chauffeur parcourt 400 km pour livrer un client éloigné"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le bon d'expédition s'emploie quand le fournisseur fait appel à un transporteur. La location du camion ou la distance n'y changent rien si son propre chauffeur livre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un restaurateur de Sfax appelle un atelier : il dit qu'il prend 30 nappes, au prix du catalogue, pour le 12 mai. Aucun bon n'est rempli et l'atelier, qui a noté l'appel, n'a pas encore donné sa réponse. Quelle analyse est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a passé une commande, même sans écrit"
+        },
+        {
+          "id": "b",
+          "text": "Il n'a rien commandé, faute de bon signé"
+        },
+        {
+          "id": "c",
+          "text": "Le contrat est conclu, car le prix est connu",
+          "misconceptionTag": "gestion.vente.contrat-conclu-trop-tot"
+        },
+        {
+          "id": "d",
+          "text": "L'atelier est engagé, car il a reçu l'appel",
+          "misconceptionTag": "gestion.vente.contrat-conclu-trop-tot"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une commande peut être verbale : le client s'engage déjà. Mais l'atelier n'a pas confirmé son consentement : il n'est pas engagé, et le contrat n'est pas conclu.",
+      "difficulty": 2
+    }
+  ]
+}

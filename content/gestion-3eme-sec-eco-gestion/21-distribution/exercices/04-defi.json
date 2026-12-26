@@ -1,0 +1,153 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le stratège de la distribution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un producteur vend un paquet de dattes 0,900 D à un grossiste, qui ajoute 10 % à son prix d'achat et revend à un détaillant. Le paquet ne doit pas dépasser 1,188 D pour le client. Quel taux maximal de marge, en % de son prix d'achat, le détaillant peut-il appliquer ? On ne tient pas compte de la TVA.",
+      "answerKey": {
+        "value": 20,
+        "unit": "%"
+      },
+      "explanation": "Prix d'achat du détaillant : 0,900 × 1,10 = 0,990 D. Marge maximale : 1,188 − 0,990 = 0,198 D. Taux : 0,198 ÷ 0,990 = 20 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bouteille de sirop doit coûter 12 D au consommateur ; elle coûte 7 D à produire. Le producteur paie les frais de distribution. Deux projets (les taux portent sur le prix d'achat) :\n• A : par des détaillants (20 %), 1 D de frais de distribution par bouteille, 3 000 bouteilles ;\n• B : par un grossiste (25 %) puis des détaillants (20 %), 0,200 D de frais par bouteille, 9 000 bouteilles.\nOn ne tient pas compte de la TVA. De combien le résultat du producteur avec B dépasse-t-il celui avec A, en D ?",
+      "answerKey": {
+        "value": 1200,
+        "unit": "D"
+      },
+      "explanation": "A : prix reçu 12 ÷ 1,20 = 10 D ; (10 − 7 − 1) × 3 000 = 6 000 D. B : 10 ÷ 1,25 = 8 D ; (8 − 7 − 0,200) × 9 000 = 7 200 D. Écart : 1 200 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases fausses. On ne tient pas compte de la TVA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Baisser de 6 D à 5 D un pot que nous avons acheté 4 D n'est pas une vente à perte."
+        },
+        {
+          "id": "b",
+          "text": "Un détaillant vend 12 D, avec une marge de 20 % de son prix d'achat : il a payé 9,600 D."
+        },
+        {
+          "id": "c",
+          "text": "Ouvrir un second canal, en gardant le premier, agrandit notre réseau."
+        },
+        {
+          "id": "d",
+          "text": "Le poids et le volume d'un produit sont des contraintes liées aux clients."
+        },
+        {
+          "id": "e",
+          "text": "Un seul grossiste nous achète et fournit des épiciers : un seul client, donc circuit court."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Prix d'achat du détaillant : 12 ÷ 1,20 = 10 D, et non 9,600 D. Le poids et le volume concernent le produit. Grossiste puis épiciers : deux intermédiaires, circuit long. Un pot acheté 4 D et vendu 5 D rapporte encore 1 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une usine du Kef fabrique des chaudières. Ses acheteurs sont 60 hôtels de Sousse et de Hammamet, qui s'en servent eux-mêmes. Un technicien règle chaque appareil sur place ; l'usine en emploie huit, qui savent aussi vendre. Ses rivaux passent par des grossistes. Quel choix est le mieux justifié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le circuit long, car ses rivaux l'emploient déjà",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        },
+        {
+          "id": "b",
+          "text": "Le circuit court, car les hôtels sont des détaillants",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "Le circuit direct, car ses acheteurs sont peu nombreux"
+        },
+        {
+          "id": "d",
+          "text": "Le circuit long, car ses acheteurs sont loin de l'usine",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Soixante acheteurs regroupés dans deux villes, un réglage technique et huit techniciens qui savent vendre : l'usine peut traiter seule. Les hôtels se servent des chaudières, ils ne les revendent pas. L'exemple des rivaux ne suffit pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pâtisserie industrielle de Sfax a deux camionnettes et deux produits. Son pain de mie est acheté chaque jour par des familles de tout le pays. Ses gâteaux de mariage sont choisis avec son chef par des familles de Sfax. Quel réseau lui convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gâteaux : circuit direct ; pain : circuit long"
+        },
+        {
+          "id": "b",
+          "text": "Gâteaux : circuit court ; pain : circuit long"
+        },
+        {
+          "id": "c",
+          "text": "Gâteaux : circuit direct ; pain : circuit direct",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        },
+        {
+          "id": "d",
+          "text": "Gâteaux : circuit direct ; pain : circuit court",
+          "misconceptionTag": "gestion.distribution.choix-sur-un-seul-critere"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les gâteaux se décident avec le chef : vente directe. Le pain doit être partout chaque jour, et deux camionnettes ne servent pas tous les détaillants : circuit long.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le réseau d'une laiterie a trois canaux : sa boutique, qui sert les familles ; un magasin de 900 m² qu'elle fournit ; un grossiste qui fournit des épiciers du Nord et du Sud. Trois changements ont lieu : la boutique ferme ; le magasin passe à 1 200 m² ; au Sud seulement, un demi-grossiste s'ajoute entre le grossiste et les épiciers. Coche les phrases exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le réseau garde un circuit direct"
+        },
+        {
+          "id": "b",
+          "text": "Tout le lait passe désormais par au moins un intermédiaire"
+        },
+        {
+          "id": "c",
+          "text": "Le réseau compte toujours trois canaux"
+        },
+        {
+          "id": "d",
+          "text": "Le magasin fourni par la laiterie change de catégorie de surface"
+        },
+        {
+          "id": "e",
+          "text": "La vente au Sud passe d'un circuit court à un circuit long"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La boutique, seul circuit direct, disparaît. Le Nord et le Sud n'ont plus les mêmes intermédiaires : avec le magasin, cela fait trois canaux. Au Sud, le circuit était déjà long. De 900 à 1 200 m², le magasin passe de moyenne à grande surface.",
+      "difficulty": 3
+    }
+  ]
+}
