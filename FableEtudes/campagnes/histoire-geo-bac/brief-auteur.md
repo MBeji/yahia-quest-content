@@ -110,3 +110,11 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 25. Relis la liste des consignes et « نقاط منهجية » de la leçon : chaque comparaison ou explication demandée (« قارن », « فسّر ») est traitée dans le cours.
 26. Un exemple résolu pose une question vraie : son titre n'affirme rien de faux.
 27. Varie la forme des questions d'un chapitre à l'autre : pas le même moule au même rang (quiz Q5 = remise en ordre, etc.).
+
+## Leçons de l'audit du chapitre 06
+
+28. Un programme, une liste de revendications ou d'articles se donne point par point, dans l'ordre et la numérotation du manuel : jamais regroupé ni abrégé, même si la notion doit être scindée en deux.
+29. Une citation coupée ne doit pas changer de portée : donne la phrase entière avant d'en tirer une conclusion.
+30. Une accusation ou un qualificatif (« رجل موسكو ») est attribué à celui qui le prononce dans le manuel (presse des colons, résident général, parti), pas à « السلطات » en général.
+31. Une série chiffrée se donne avec toutes les années utiles : pas de tendance tirée de deux points si une année intermédiaire la dément.
+32. Chaque figure est commentée dans le cours (ce qu'on y lit, ce qu'on en conclut).
